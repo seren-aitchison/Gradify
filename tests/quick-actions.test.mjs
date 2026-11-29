@@ -157,3 +157,16 @@ test("delete: switching tabs does not commit it, but leaving the page does", asy
   await new Promise((r) => setTimeout(r, 5));
   assert.equal(committed, 1);
 });
+
+test("undo: the notice's Undo and ⌘Z at the same moment share one undo and its result", async () => {
+  const { undoable, undoLast, _undos } = await import("../kit/ui/quick-actions.js");
+  _undos().length = 0;
+  globalThis.CSS ??= { escape: (x) => String(x) };   // an earlier test gives this file a document but no CSS
+  let runs = 0, release;
+  undoable("x", () => new Promise((r) => { runs++; release = r; }));
+  const u = _undos().at(-1);
+  const a = u.run(), b = undoLast();
+  release();
+  assert.equal(await a, true); assert.equal(await b, true);
+  assert.equal(runs, 1);
+});

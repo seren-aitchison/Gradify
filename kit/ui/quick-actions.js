@@ -14,7 +14,7 @@
 import { esc, ensureStyles, isMac } from "./store.js";
 import { uiIcon } from "./icons.js";
 import { openModal } from "./overlay.js";
-import { toast } from "./feedback.js";
+import { toast, setUndoRouter } from "./feedback.js";
 import { shortcuts } from "./keys.js";
 import { createCollection, collections, addToCollection } from "../data/links.js";
 import { folderLabel } from "../data/organise.js";
@@ -26,25 +26,37 @@ const undos = [];
  * it's too late, and a rejection means it failed: then the entry stays, to be tried again.
  */
 export function undoable(html, undo, { label = "", ...opts } = {}) {
-  const u = { label, done: false, busy: false };
-  // resolves true (undone), false (too late) or "failed"; only a real undo uses the entry up
-  u.run = async () => {
-    if (u.done) return false;
-    if (u.busy) return "busy";
-    u.busy = true;
-    try { const r = await undo(); if (r === false) { u.done = true; return false; } u.done = true; return true; }
-    catch (e) { console.warn("undo", e); return "failed"; }
-    finally { u.busy = false; }
+  const u = { label, done: false, pending: null, seq: 0, close: null };
+  // resolves true (undone), false (too late) or "failed"; only a real undo uses the entry up. Two at once (the
+  // notice's button and ⌘Z) share the one undo and its result, so neither says "Undone" before it has happened
+  u.run = () => {
+    if (u.done) return Promise.resolve(false);
+    if (u.pending) return u.pending;
+    u.pending = (async () => {
+      try { const r = await undo(); u.done = true; return r !== false; }
+      catch (e) { console.warn("undo", e); return "failed"; }
+      finally { u.pending = null; }
+    })();
+    return u.pending;
   };
   undos.push(u); if (undos.length > 20) undos.shift();
-  return toast({ html }, { timeout: 7000, ...opts, undo: async () => { const r = await u.run(); if (r === "failed") throw new Error("undo failed"); return r !== false; } });
+  const t = toast({ html }, { timeout: 7000, ...opts, undo: async () => { const r = await u.run(); if (r === "failed") throw new Error("undo failed"); return r; } });
+  u.seq = t?.seq || 0; u.close = t?.close || null;
+  return t;
 }
+// ⌘Z: a change whose notice has gone, but which is newer than any notice still offering Undo, is the one undone
+setUndoRouter((visibleSeq) => {
+  const u = [...undos].reverse().find((x) => !x.done);
+  if (!u || u.seq <= visibleSeq) return false;
+  undoLast();
+  return true;
+});
 /** undo the latest change that can still be undone, and say what really happened */
 export async function undoLast() {
   const u = [...undos].reverse().find((x) => !x.done);
   if (!u) { toast("Nothing to undo."); return false; }
   const r = await u.run();
-  if (r === "busy") return false;
+  if (r === true) u.close?.(true);   // its notice, if still showing, goes: there's nothing left to undo on it
   if (r === "failed") { toast("Couldn't undo that. Try again.", { tone: "warn", key: "gx-undone" }); return false; }
   if (r === false) { toast("That can't be undone any more.", { key: "gx-undone" }); return false; }
   toast({ html: `Undone${u.label ? `: <b>${esc(u.label)}</b>` : ""}` }, { tone: "ok", key: "gx-undone", timeout: 2200, icon: "undo" });
