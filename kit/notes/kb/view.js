@@ -9,6 +9,8 @@
 //          #/notes/tag/<key>           a tag: its rems as a table, its properties and whether they make cards
 //          #/notes/cards, exams, exam/<id>, pdf/<id>, guided/<id>, ask, io, shared/<id>, help
 import * as M from "./model.js";
+import { lessonOfRid } from "../../ui/create.js";
+import { flowSignal } from "../../ui/workflow.js";
 import * as S from "./store.js";
 import { icon } from "../../core/icons.js";
 import { resource as gResource, rid as gRid, hrefOf } from "../../core/resource.js";
@@ -107,6 +109,8 @@ async function render() {
   // #/notes/from/<resource id>?t=<title>: notes on a lesson (or any resource). The page made from it before opens
   // again; otherwise a new document, titled after it, that remembers where it came from (a "made from" link)
   if (a === "from" && b) {
+    // notes on a lesson count towards that lesson's pathway, whether the page is new or opened again
+    { const L = lessonOfRid(b); if (L) flowSignal({ k: "notes", ...L }); }
     const made = linksOf(b).find((x) => x.by === "source" && x.dir === "made-into" && x.other.kind === "note" && kb.rems[x.other.rid.slice(5)]);
     if (made) { location.replace(`#/notes/${made.other.rid.slice(5)}`); return; }
     const title = new URLSearchParams(location.hash.split("?")[1] || "").get("t") || "Notes";

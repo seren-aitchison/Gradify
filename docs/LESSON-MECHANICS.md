@@ -18,7 +18,7 @@ One strip stays at the top while you read. It doesn't grow or move. It holds:
 
 - **Where you are.** The course outline, then the lesson's breadcrumb. Once you've scrolled into the notes, the
   section you're reading replaces the breadcrumb ("Genes without a nucleus").
-- **The lesson's actions,** labelled: **Notes · Flashcards · Questions · Bookmark · Schedule · Related.** Notes shows
+- **The lesson's actions,** labelled: **Notes · Flashcards · Questions · Bookmark · Create · Related.** Notes shows
   how many highlights, notes and bookmarked sections you have here.
 - **Reading** (Aa), a menu in three groups, with each option's key shown as in the ••• menu:
   - **Read it another way:** Key points only, Listen (L), Focus mode (F), Split screen (S).
@@ -27,8 +27,9 @@ One strip stays at the top while you read. It doesn't grow or move. It holds:
 - **•••**, the lesson's own menu: pin, save to a folder, tags, connections, schedule, note, share, history, report.
 
 When the strip is narrower, it gives up space in order. First the previous and next arrows go (they're also at the
-end of the lesson, in the rail and on ← →). Then the Outline label goes, then the labels of Bookmark, Schedule and
-Related, then every label. On a phone, Schedule and Related move into the menus. Every button keeps its tooltip and
+end of the lesson, in the rail and on ← →). Then the Outline label goes, then the labels of Bookmark, Create and
+Related, then every label. On a phone, Questions (a scroll away, and in Create) and Related move into the menus.
+Create (docs/WORKFLOWS.md) makes anything from the lesson, already set up for it. Every button keeps its tooltip and
 accessible name. The strip is nearly opaque, so the page never shows through its labels. It replaced the floating bar
 at the bottom, which repeated the same tools. On a phone, the dock's Tools button still opens that list.
 
@@ -100,7 +101,7 @@ once.
 | 225 | Section feedback | A section's menu › Report a problem: the report names the section |
 | 226 | Lesson feedback | ••• › Report a problem |
 | 227 | Lesson-to-practice CTA | Questions in the strip; Practise this lesson (check yourself, flashcards, interactives, the unit quiz, a target test) |
-| 228 | Lesson-to-revision CTA | Schedule in the strip: put revising it in your plan, ticked off when you complete the lesson |
+| 228 | Lesson-to-revision CTA | Create › Revision task in the strip: put revising it in your plan, ticked off when you complete the lesson (also Study plan block, and a pathway: docs/WORKFLOWS.md) |
 | 229 | Lesson-to-summary CTA | Reading › Summary (or **R**): the key ideas, terms and sections on one page |
 | 230 | Lesson completion action | Complete in the rail and at the end of the lesson, once the final check has been tried; it leads straight to what's next |
 

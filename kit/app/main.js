@@ -69,6 +69,8 @@ import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCs
 import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED } from "../data/learner-state.js";
 import { renderCollections, tagDialog } from "./collections-view.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
+import { mountPathwayBar, pathwaysPanel } from "../ui/workflow.js";
+import { encodeTest } from "../assess/target-test.js";
 import { clearDrafts, autosave, validate, conditional, wireTimeShortcuts, wireDateShortcuts, templates, valuesOf, combobox, chipSelect, nextQuarter, addMinutes, DURATIONS } from "../ui/forms.js";
 import { learningContext, prefill, nextQuestion, dismissedQuestions, dismissQuestion, BOARD_NAMES } from "../data/context.js";
 import { fingerprint } from "../data/importer.js";
@@ -173,6 +175,8 @@ function markLocks() {
 const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, sectionOf, icon, haptic, appName: SITE || "Gradify", afterPaint: () => markLocks(), advanced: ADVANCED, store: async () => store });
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
 mountQuickDock({ app: location.pathname, store: async () => store });
+// pathways (kit/ui/workflow.js): the live one on one line at the bottom, here as on every course page
+mountPathwayBar({ store: async () => store });
 mountQuickKeys({ app: location.pathname, store: async () => store });
 // the pricing page lives on getgradify.com; sub-sites served elsewhere link to it there
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
@@ -1197,6 +1201,14 @@ async function draftsInto(slot) {
   slot.onclick = (e) => { const b = e.target.closest("[data-drop]"); if (b) { dropDraft(b.dataset.drop); draftsInto(slot); } };
 }
 
+// the lesson the learner was last in (gradify.recent), as a pathway's context: for Today's one-tap pathway starts
+let pathsPanel = null;
+function lastLessonCtx() {
+  let list = []; try { list = JSON.parse(localStorage.getItem("gradify.recent") || "[]"); } catch { /* none */ }
+  const r = list.find((x) => /#\/lesson\/[\w-]+/.test(x?.href || "")); if (!r) return null;
+  const u = new URL(r.href, location.href), lesson = u.hash.match(/#\/lesson\/([\w-]+)/)[1];
+  return { coursePath: u.pathname, lesson, lessonTitle: r.title || r.course || "your last lesson", course: r.course, site: r.site, app: location.pathname, back: r.href, rid: `lesson:${u.pathname}${lesson}`, tests: encodeTest({ minutes: 5, scope: "lessons", lessons: [lesson] }) };
+}
 async function renderToday() {
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
@@ -1253,7 +1265,7 @@ async function renderToday() {
     ${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}
     ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
-    <div id="ctx-ask"></div><div id="drafts-slot"></div>
+    <div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
     ${firstRun ? welcomeHtml(profile.display_name) : ""}
     ${ACCESS.has("calendar") ? notifyAskHtml(M) : ""}
     ${ACCESS.has("intelligence") ? `${briefingHtml(M, { made: M.made || [] })}
@@ -1264,6 +1276,7 @@ async function renderToday() {
     ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
   </section>`;
   contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
+  pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireOffer(view);
   wireCockpit(view, cockpitCtx);
   wirePlanner(view, M);
@@ -1783,6 +1796,8 @@ async function renderPlan(arg) {
     const form = view.querySelector("#add-block"), toMin = (t) => { const [h, m] = String(t).split(":").map(Number); return h * 60 + m; };
     const ctx = await learningContext(profile, {}, { subjectName: subjectOf });
     const title = form.querySelector("[name=title]");
+    // opened from a lesson's Create › Study plan: the block is already named for it, ready for a day and a time
+    { const want = new URLSearchParams(location.hash.split("?")[1] || "").get("title"); if (want) { title.value = want.slice(0, 120); setTimeout(() => form.querySelector("[name=from]")?.focus(), 60); } }
     if (ctx.course?.name) title.placeholder = `What will you study? e.g. ${ctx.course.name} revision`;
     // the day and length are segmented choices (the design system's .gx-seg) writing to hidden fields the form submits
     const syncSegs = () => form.querySelectorAll(".gx-seg").forEach((g) => { const v = form.querySelector(`[name=${g.dataset.seg}]`).value; g.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === v))); });
