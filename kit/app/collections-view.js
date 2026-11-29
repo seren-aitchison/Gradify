@@ -21,6 +21,7 @@ import { setPageOps, renameInPlace, undoable, pickCollection, download, resource
 import { tree, pathOf, descendants, canNest, folderLabel, reorder, COLOURS, colourOf, FOLDER_ICONS, TEMPLATES, templatePlan, applyTemplate, createFolder, updateFolder, nestFolder, setFolderOrder, setItemOrder, itemOrder, archiveFolder,
   tagsOf, setTags, allTags, withTag, renameTag, deleteTag, normTag, tagMany, fileMany, placeFor, duplicateGroups, ownerOf, visibilityOf, trash, fromTrash, trashFolders, restoreFolders } from "../data/organise.js";
 import { organiseDialog } from "../ui/resource-actions.js";
+import { combobox } from "../ui/forms.js";
 
 const P = "collections";   // prefs scope
 const onList = () => routeKey() === "#/collections";
@@ -63,6 +64,7 @@ function editFolder(c, { onDone } = {}) {
     if (c.smart) patch.smart = { q: String(f.get("smart") || "").trim() || c.smart.q };
     updateFolder(c.id, patch); onDone?.();
   } }] });
+  combobox(m.box.querySelector("[name=parent]"), { placeholder: "Type a folder" });
   setTimeout(() => m.box.querySelector("input[name=name]")?.select(), 40);
 }
 /** a new folder (plain or smart), optionally inside another */
@@ -94,6 +96,7 @@ async function fromTemplate({ parent = null } = {}) {
   } }] });
   const sync = () => { const t = TEMPLATES.find((x) => x.id === m.box.querySelector("[name=t]:checked")?.value); m.box.querySelector(".cx-tplcourse").hidden = !t?.needsCourse; };
   m.box.addEventListener("change", sync); sync();
+  combobox(m.box.querySelector("[name=course]"), { placeholder: "Type a course" });
 }
 
 // ---------- the list of folders ----------
