@@ -12,7 +12,7 @@ import { sniff, parseRows, guessMapping, toCards, duplicates, batches, fingerpri
 import { combobox, autosave } from "../ui/forms.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
 
-const JOB = "gradify.importJob", LOG = "gradify.imports";
+const JOB = "gradify.importJob", LOG = "gradify.imports", PROBE = "gradify.importProbe";
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "null") ?? d; } catch { return d; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } };
 const drop = (k) => { try { localStorage.removeItem(k); } catch { /* storage unavailable: nothing to clean up */ } };
@@ -50,6 +50,7 @@ export async function renderImport(view, opts) {
   // an import that stopped part-way, from this device
   function paintResume() {
     job = read(JOB, null);
+    if (job && !Array.isArray(job.cards)) { drop(JOB); job = null; }   // not a job this screen can carry on (e.g. an older probe)
     $("#imp-resume").innerHTML = job && job.done < job.cards.length ? `<aside class="panel glass imp-resume" role="status"><p><b>An import stopped part-way:</b> ${plural(job.done, "card")} of ${plural(job.cards.length, "card")} from ${esc(job.name || "your file")} went into <a href="#/deck/${esc(job.setId)}">${esc(job.setTitle)}</a>${job.error ? ` (${esc(job.error)})` : ""}.</p><p class="row-actions"><button type="button" class="btn btn-primary lg btn-sm" data-resume><span>Carry on</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-forget><span>Leave it as it is</span></button></p></aside>` : "";
   }
   paintResume();
@@ -140,7 +141,9 @@ export async function renderImport(view, opts) {
       let setId = target, setTitle = docs.find((d) => d.id === target)?.title, made = null;
       const refused = () => toast("This browser isn't letting Gradify save the import's progress (storage is full or blocked), so nothing was imported. Free some space, or try a smaller file.", { tone: "warn" });
       // check the progress can be kept before making a new set, so a refusal doesn't leave an empty set behind
-      if (!write(JOB, { probe: true })) { refused(); return; }
+      // (a key of its own, so an unfinished import's checkpoint is never touched by the check)
+      if (!write(PROBE, 1)) { refused(); return; }
+      drop(PROBE);
       if (target === "new") { setTitle = $("#imp-title").value.trim() || "Imported cards"; made = await store.addDocument({ title: setTitle, site, file_name: name || null, pages: null, text: "" }); setId = made.id; }
       const j = { name, fp: fingerprint(text), setId, setTitle, cards: keep.map((c) => ({ front: c.front, back: c.back, topic: c.topic || subject || null })), done: 0, skipped: skipped.length + (cards.length - keep.length), at: Date.now() };
       // the job is kept on this device first, so it can carry on if it stops; without that, nothing is added
