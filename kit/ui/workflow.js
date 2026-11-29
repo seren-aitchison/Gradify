@@ -112,14 +112,20 @@ function savedSteps(f, edited, now = Date.now()) {
     const st = _i != null && f.steps[_i]?.k === s.k ? f.steps[_i] : null;
     return st ? { ...s, done: st.done, score: st.score, at: st.at, skipped: s.skipped || st.skipped } : { k: s.k, done: Boolean(s.done), at: s.at ?? null, score: s.score ?? null, skipped: Boolean(s.skipped) };
   });
-  const p = progress({ steps }), next = { ...f, steps, t: now };
+  // which steps already have a plan block follows each step to its new place; a new step has none
+  const booked = edited.map((s, j) => (s._i != null && f.steps[s._i]?.k === s.k && (f.booked || []).includes(s._i) ? j : null)).filter((j) => j != null);
+  const p = progress({ steps }), next = { ...f, steps, booked, t: now };
   if (p.finished && f.status !== "left") { next.status = "done"; next.doneAt = f.doneAt || now; }
   else if (!p.finished && f.status === "done") { next.status = "active"; delete next.doneAt; }
   return next;
 }
 
 /** the steps left, in the plan on spaced days (6pm, one after another), linked back to the pathway */
+const scheduling = new Set();
 export async function schedulePathway(flow, store) {
+  // one at a time for each pathway: a second tap while the first is saving adds nothing twice
+  if (scheduling.has(flow.id)) return;
+  scheduling.add(flow.id);
   try {
     const s = await store(), today = new Date(), day0 = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
     const at = {};
@@ -136,6 +142,7 @@ export async function schedulePathway(flow, store) {
     update(flow.id, (f) => ({ ...f, scheduled: Date.now() }));
     toast({ html: `${ic("calendar")} <b>${esc(flow.title)}</b> is in your plan, spaced over the next few days.` }, { tone: "ok", key: "flow", action: { label: "See the plan", run: () => go(`${flow.ctx.app || "/app.html"}#/plan`) } });
   } catch { toast("Couldn't add it to your plan just now. Try again in a moment.", { tone: "warn", key: "flow" }); }
+  finally { scheduling.delete(flow.id); }
 }
 
 // ---------- the bar ----------

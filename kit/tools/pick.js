@@ -22,8 +22,9 @@ export async function mountPicker(el, o) {
   let cat = [];
   try { cat = await catalogue(); } catch (e) { msg.textContent = e.message; }
   const go = async (fn, remember) => {
+    const k = kind; // the source asked for, even if the learner switches chips while it loads
     msg.textContent = "Loading…";
-    try { const m = await fn(); if (!m.sections.length && !m.cards.length && !m.terms.length) throw new Error("There's nothing to use in that yet. Try another."); msg.textContent = ""; save({ ...remember, kind }); o.onPick(m, { ...remember, kind }); }
+    try { const m = await fn(); if (!m.sections.length && !m.cards.length && !m.terms.length) throw new Error("There's nothing to use in that yet. Try another."); msg.textContent = ""; save({ ...remember, kind: k }); o.onPick(m, { ...remember, kind: k }); }
     catch (e) { msg.textContent = e.message; }
   };
   const opts = (list, sel) => list.map(([v, t]) => `<option value="${esc(v)}" ${v === sel ? "selected" : ""}>${esc(t)}</option>`).join("");
