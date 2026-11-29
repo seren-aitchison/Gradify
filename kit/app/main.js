@@ -1788,11 +1788,17 @@ async function renderPlan(arg) {
     const syncSegs = () => form.querySelectorAll(".gx-seg").forEach((g) => { const v = form.querySelector(`[name=${g.dataset.seg}]`).value; g.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === v))); });
     wireSegmented(form, (v, name) => { const el = form.querySelector(`[name=${name}]`); el.value = v; el.dispatchEvent(new Event("change", { bubbles: true })); tShort.repaint(); });
     const tShort = wireTimeShortcuts(form.querySelector("[name=from]"), { day: () => form.querySelector("[name=day]").value });
-    const draft = autosave(form, "plan:block", { start: valuesOf(form), onRestore: syncSegs });
+    // a draft from an earlier day may name a day that's gone: it comes back on today, which the day choice then shows
+    const keepDay = () => { const d = form.querySelector("[name=day]"); if (!days.includes(d.value)) d.value = days[0]; syncSegs(); };
+    const draft = autosave(form, "plan:block", { start: valuesOf(form), onRestore: keepDay });
     templates(form, "plan-block", { omit: ["day"], onApply: syncSegs, describe: (v) => `${v.from} for ${v.mins} minutes` });
     validate(form, {
+      // a block has to fit in the day: one starting at 23:59 would last no time at all
+      rules: { from: (t) => (t && toMin(t) > 23 * 60 + 45 ? "Choose 23:45 or earlier, so the block fits in the day" : "") },
       onValid: async (v) => {
+        if (!days.includes(v.day)) { v.day = days[0]; form.querySelector("[name=day]").value = v.day; syncSegs(); }
         const a = toMin(v.from), b = Math.min(24 * 60 - 1, a + Number(v.mins));
+        if (!(b > a)) return;
         await store.saveBlock({ day: v.day, start_min: a, end_min: b, title: String(v.title).trim(), cal: "study" });
         draft.clear();
         logEvent({ act: "created", href: `${location.pathname}#/plan`, title: String(v.title).trim() || "A study block", kind: "block", where: `Smart Plan · ${v.day}` });

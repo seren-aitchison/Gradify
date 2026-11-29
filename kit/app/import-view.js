@@ -19,7 +19,8 @@ const drop = (k) => { try { localStorage.removeItem(k); } catch { /* storage una
 const ROLES = [["front", "Question"], ["back", "Answer"], ["topic", "Topic"], ["", "Leave out"]];
 const plural = (n, one, many = `${one}s`) => `${n.toLocaleString("en-GB")} ${n === 1 ? one : many}`;
 
-export async function renderImport(view, { store, toast, site = "Gradify", subject = "" }) {
+export async function renderImport(view, opts) {
+  const { store, toast, site = "Gradify", subject = "" } = opts;
   const docs = await store.listDocuments().catch(() => []);
   let text = "", name = "", f = null, rows = [], m = null, job = read(JOB, null);
   view.innerHTML = `<section class="imp">
@@ -136,11 +137,18 @@ export async function renderImport(view, { store, toast, site = "Gradify", subje
       if (!dup || running || missing) return;
       const keep = dup.keep(Boolean($("#imp-skipdup")?.checked ?? true));
       const target = to.value;
-      let setId = target, setTitle = docs.find((d) => d.id === target)?.title;
-      if (target === "new") { setTitle = $("#imp-title").value.trim() || "Imported cards"; const doc = await store.addDocument({ title: setTitle, site, file_name: name || null, pages: null, text: "" }); setId = doc.id; }
+      let setId = target, setTitle = docs.find((d) => d.id === target)?.title, made = null;
+      const refused = () => toast("This browser isn't letting Gradify save the import's progress (storage is full or blocked), so nothing was imported. Free some space, or try a smaller file.", { tone: "warn" });
+      // check the progress can be kept before making a new set, so a refusal doesn't leave an empty set behind
+      if (!write(JOB, { probe: true })) { refused(); return; }
+      if (target === "new") { setTitle = $("#imp-title").value.trim() || "Imported cards"; made = await store.addDocument({ title: setTitle, site, file_name: name || null, pages: null, text: "" }); setId = made.id; }
       const j = { name, fp: fingerprint(text), setId, setTitle, cards: keep.map((c) => ({ front: c.front, back: c.back, topic: c.topic || subject || null })), done: 0, skipped: skipped.length + (cards.length - keep.length), at: Date.now() };
       // the job is kept on this device first, so it can carry on if it stops; without that, nothing is added
-      if (!write(JOB, j)) { toast("This browser isn't letting Gradify save the import's progress (storage is full or blocked), so nothing was imported. Free some space, or try a smaller file.", { tone: "warn" }); return; }
+      if (!write(JOB, j)) {
+        drop(JOB);
+        if (made) await store.deleteDocument(made.id).catch(() => {});   // only the set made just now, never one chosen
+        refused(); return;
+      }
       run(j);
     });
   }
@@ -188,7 +196,9 @@ export async function renderImport(view, { store, toast, site = "Gradify", subje
     const log = read(LOG, {}); log[j.fp] = { setId: j.setId, setTitle: j.setTitle, at: new Date().toISOString(), n: total }; write(LOG, log);
     preview.innerHTML = `<section class="panel glass imp-done" role="status" aria-labelledby="imp-dh"><h2 id="imp-dh">${icon("check")} Imported ${plural(total, "card")}</h2>
       <p>Into <a href="#/deck/${esc(j.setId)}">${esc(j.setTitle)}</a>.${j.skipped ? ` ${plural(j.skipped, "line")} ${j.skipped === 1 ? "was" : "were"} left out (no question or answer, or a duplicate).` : ""}</p>
-      <p class="row-actions"><a class="btn btn-primary lg" href="#/study/${esc(j.setId)}"><span>Study them now</span></a><a class="btn btn-ghost lg" href="#/deck/${esc(j.setId)}"><span>See and edit the set</span></a><a class="btn btn-ghost lg" href="#/import"><span>Import another file</span></a></p></section>`;
+      <p class="row-actions"><a class="btn btn-primary lg" href="#/study/${esc(j.setId)}"><span>Study them now</span></a><a class="btn btn-ghost lg" href="#/deck/${esc(j.setId)}"><span>See and edit the set</span></a><button type="button" class="btn btn-ghost lg" data-again><span>Import another file</span></button></p></section>`;
+    // a fresh start on the same screen: the chooser back, and a new draft
+    preview.querySelector("[data-again]").addEventListener("click", () => { renderImport(view, opts); });
   }
   // a draft of pasted text from before: restored by autosave's bar; analyse it straight away
   if ($("#imp-text").value) { text = $("#imp-text").value; name ||= "Pasted cards"; analyse(); }

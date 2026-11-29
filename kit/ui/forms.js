@@ -96,7 +96,12 @@ export function shows(cond, values) {
 // ---------- drafts (pure parts) ----------
 const DRAFTS = "gradify.drafts", MAX_DRAFTS = 30, DRAFT_DAYS = 14;
 /** forget every draft on this device, and the import kept part-way: on sign-out, so the next person can't open them */
+// every autosave on the page, so sign-out can stop them all before it forgets their drafts
+const LIVE = new Set();
+let frozen = false;
 export function clearDrafts() {
+  frozen = true;   // nothing on this page saves a draft again (a reload, as on sign-out, starts afresh)
+  for (const stop of [...LIVE]) stop();
   for (const k of [DRAFTS, "gradify.importJob"]) { try { localStorage.removeItem(k); } catch { /* storage unavailable */ } }
 }
 /** keep a draft (pure over the record): newest first, at most 30, none older than 14 days */
@@ -153,7 +158,7 @@ export function autosave(form, key, o = {}) {
   const show = (state, t) => { if (!pill) return; pill.dataset.state = state; pill.innerHTML = state === "saving" ? `${uiIcon("cloud")}<span>Saving draft…</span>` : state === "saved" ? `${uiIcon("check")}<span>Draft saved ${when(t)}</span>` : state === "unsaved" ? `${uiIcon("edit")}<span>Unsaved changes</span>` : state === "failed" ? `${uiIcon("alert")}<span>Couldn't keep a draft on this device</span>` : ""; };
   let timer = 0, done = false;
   const save = () => {
-    if (done) return;
+    if (done || frozen) return;
     const v = valuesOf(form);
     if (!worthKeeping(v, start)) { dropDraft(key); show(""); return; }
     show("saving");
@@ -166,6 +171,8 @@ export function autosave(form, key, o = {}) {
   const flush = () => { if (!done) { clearTimeout(timer); save(); } };
   addEventListener("pagehide", flush); document.addEventListener("visibilitychange", flush);
   addEventListener("hashchange", flush, { once: true });
+  const stop = () => { done = true; clearTimeout(timer); removeEventListener("pagehide", flush); document.removeEventListener("visibilitychange", flush); removeEventListener("hashchange", flush); LIVE.delete(stop); };
+  LIVE.add(stop);
   // an earlier draft of this same form comes straight back, with one quiet line to start fresh instead
   const was = drafts()[key];
   if (was && worthKeeping(was.v, start) && JSON.stringify(was.v) !== JSON.stringify(valuesOf(form))) {
@@ -178,7 +185,7 @@ export function autosave(form, key, o = {}) {
   }
   return {
     /** the form was submitted (or cancelled for good): the draft goes */
-    clear() { done = true; clearTimeout(timer); dropDraft(key); show(""); form.querySelector(".gx-draftnote")?.remove(); removeEventListener("pagehide", flush); document.removeEventListener("visibilitychange", flush); },
+    clear() { stop(); dropDraft(key); show(""); form.querySelector(".gx-draftnote")?.remove(); },
     save, show,
   };
 }
