@@ -42,7 +42,8 @@ export function undoable(html, undo, { label = "", ...opts } = {}) {
   undos.push(u); if (undos.length > 20) undos.shift();
   const t = toast({ html }, { timeout: 7000, ...opts, undo: async () => { const r = await u.run(); if (r === "failed") throw new Error("undo failed"); return r; } });
   u.seq = t?.seq || 0; u.close = t?.close || null; u.markUndone = t?.markUndone || null;
-  return t;
+  // retire: the change can't be undone any more (a delete that went through), so ⌘Z passes over it
+  return t ? Object.assign(t, { retire: () => { u.done = true; } }) : { retire: () => { u.done = true; } };
 }
 // ⌘Z: a change whose notice has gone, but which is newer than any notice still offering Undo, is the one undone.
 // It keeps the ⌘Z shortcut's own rules: never while a dialog is open, nor in Notes, whose ⌘Z is its own
@@ -76,13 +77,14 @@ export const _undos = () => undos;   // tests
  */
 export function deferredDelete({ html, label = "", hide, restore, commit, ms = 7000 }) {
   hide?.();
-  let settled = false;
+  let settled = false, notice = null;
   const off = () => removeEventListener("pagehide", now);
-  const now = () => { if (settled) return; settled = true; off(); Promise.resolve().then(commit).catch((e) => { console.warn("delete", e); restore?.(); toast(`Couldn't delete it: ${e.message || "try again"}`); }); };
+  // deleted for real: ⌘Z no longer offers this one (it would only say "too late", and could push out another notice)
+  const now = () => { if (settled) return; settled = true; off(); notice?.retire?.(); Promise.resolve().then(commit).catch((e) => { console.warn("delete", e); restore?.(); toast(`Couldn't delete it: ${e.message || "try again"}`); }); };
   // only leaving the page commits; switching tabs doesn't, so Undo still works on return (a delete that never
   // committed just leaves the item where it was)
   addEventListener("pagehide", now);
-  undoable(html, () => { if (settled) return false; settled = true; off(); restore?.(); }, { label, timeout: ms, onClose: ({ undone }) => { if (!undone) now(); } });
+  notice = undoable(html, () => { if (settled) return false; settled = true; off(); restore?.(); }, { label, timeout: ms, onClose: ({ undone }) => { if (!undone) now(); } });
   return { now };
 }
 

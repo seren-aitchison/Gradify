@@ -182,3 +182,17 @@ test("undo: one that fails at once (not after a wait) can still be tried again",
   assert.equal(await undoLast(), true);    // tried again, and done
   assert.equal(tries, 2);
 });
+
+test("undo: a delete that has gone through is passed over by ⌘Z, which undoes the change before it", async () => {
+  const { undoable, deferredDelete, undoLast, _undos } = await import("../kit/ui/quick-actions.js");
+  _undos().length = 0;
+  globalThis.CSS ??= { escape: (x) => String(x) };
+  let earlier = 0, committed = 0;
+  undoable("earlier", () => { earlier++; });
+  const d = deferredDelete({ html: "Deleted", hide() {}, restore() {}, commit() { committed++; } });
+  d.now();                                  // it went through (the notice went, or the page was left)
+  await new Promise((r) => setTimeout(r, 0));
+  assert.equal(committed, 1);
+  assert.equal(await undoLast(), true);     // not "too late": the earlier change is the one undone
+  assert.equal(earlier, 1);
+});
