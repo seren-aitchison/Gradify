@@ -27,7 +27,7 @@ export function handOff(ctx, { facts = null, pick = false, tool = null } = {}) {
 }
 /** the context a tool was opened with, if it was opened from a lesson in the last two hours, for this tool */
 export function createContext(tool = null, now = Date.now()) {
-  try { const c = JSON.parse(localStorage.getItem(KEY) || "null"); return c && now - (c.at || 0) < FRESH && (!tool || !c.tool || c.tool === tool) ? c : null; } catch { return null; }
+  try { const c = JSON.parse(localStorage.getItem(KEY) || "null"); return c && now - (c.at || 0) < FRESH && (!tool || c.tool === tool) ? c : null; } catch { return null; }
 }
 /** where it came from, in one quiet line, with the way back */
 export function fromBanner(ctx) {

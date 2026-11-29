@@ -37,7 +37,15 @@ const uid = () => `w${Date.now().toString(36)}${Math.random().toString(36).slice
 const sid = () => `s${Math.random().toString(36).slice(2, 9)}`;
 export const stepOf = (k) => ({ id: sid(), k, done: false, at: null, score: null, skipped: false });
 /** a pathway saved before steps had ids gets them (once; they're kept from then on) */
-export const withIds = (flow) => (flow?.steps?.every((s) => s.id) ? flow : { ...flow, steps: (flow?.steps || []).map((s, i) => (s.id ? s : { ...s, id: `${flow.id}-${i}` })) });
+// bookings saved as step positions (before ids) become the ids of the steps at those positions
+export function withIds(flow) {
+  if (!flow) return flow;
+  const fine = flow.steps?.every((s) => s.id) && (flow.booked || []).every((b) => typeof b === "string");
+  if (fine) return flow;
+  const steps = (flow.steps || []).map((s, i) => (s.id ? s : { ...s, id: `${flow.id}-${i}` }));
+  const booked = [...new Set((flow.booked || []).map((b) => (typeof b === "number" ? steps[b]?.id : b)).filter(Boolean))];
+  return { ...flow, steps, ...(flow.booked ? { booked } : {}) };
+}
 
 /**
  * A new pathway. ctx: { site, course (name), coursePath, slug, lesson (id), lessonTitle, unit, topic, spec: [ids],

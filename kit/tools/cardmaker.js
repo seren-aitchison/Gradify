@@ -36,7 +36,11 @@ export async function renderCardMaker(view, ctx, [id = "new", mode]) {
     history.replaceState(null, "", `#/tools/cards/${d.id}`);
     // the lesson's facts were all prose (no terms, formulas or bold leads): they're notes, so the deck would have no
     // cards. Gradify suggests cards from them straight away, rather than opening an empty deck.
-    if (picked.length && !parseDeck(d.text).length) { await editor(view, ctx, d); view.querySelector('[data-act="suggest"]')?.click(); return; }
+    if (picked.length && !parseDeck(d.text).length) {
+      const s = await suggestCards(d.text);
+      const note = s.length ? "# Cards suggested from the lesson's key points: edit or delete any of them." : "# The lesson's points are notes here. Example cards below: turn the notes into cards like these.";
+      d = saveDeck({ ...d, text: `${d.text.replace(/\s*$/, "")}\n\n${note}\n${s.length ? s.join("\n") : STARTER}\n` });
+    }
   }
   if (mode === "review") return review(view, ctx, d);
   return editor(view, ctx, d);

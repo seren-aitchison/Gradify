@@ -146,10 +146,19 @@ export async function schedulePathway(flow, store) {
     for (let n = 0; n < plan.length; n++) {
       const b = plan[n], i = left[n];
       const start = 18 * 60 + (at[b.day] || 0); at[b.day] = (at[b.day] || 0) + b.minutes + 5;
-      const now = flows().find((f) => f.id === flow.id);
-      if (!now?.steps.some((st) => st.id === i) || (now.booked || []).includes(i)) continue;
-      await s.saveBlock({ day: b.day, start_min: start, end_min: start + b.minutes, title: `${stepName(b.k)}: ${flow.ctx.lessonTitle || flow.title}`, cal: "study" });
-      update(flow.id, (f) => ({ ...f, booked: [...(f.booked || []), i] }));
+      // the step is reserved in shared storage before its block is saved, so another tab sees it taken; the
+      // reservation is released if the save fails (a reservation older than two minutes counts as abandoned)
+      let mine = false;
+      update(flow.id, (f) => {
+        const held = f.holding?.[i], live = held && Date.now() - held < 120e3;
+        if (!f.steps.some((st) => st.id === i) || (f.booked || []).includes(i) || live) return f;
+        mine = true; return { ...f, holding: { ...(f.holding || {}), [i]: Date.now() } };
+      });
+      if (!mine) continue;
+      const release = (booked) => update(flow.id, (f) => { const h = { ...(f.holding || {}) }; delete h[i]; return { ...f, holding: h, ...(booked ? { booked: [...new Set([...(f.booked || []), i])] } : {}) }; });
+      try { await s.saveBlock({ day: b.day, start_min: start, end_min: start + b.minutes, title: `${stepName(b.k)}: ${flow.ctx.lessonTitle || flow.title}`, cal: "study" }); }
+      catch (e) { release(false); throw e; }
+      release(true);
     }
     update(flow.id, (f) => ({ ...f, scheduled: Date.now() }));
     toast({ html: `${ic("calendar")} <b>${esc(flow.title)}</b> is in your plan, spaced over the next few days.` }, { tone: "ok", key: "flow", action: { label: "See the plan", run: () => go(`${flow.ctx.app || "/app.html"}#/plan`) } });

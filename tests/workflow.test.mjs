@@ -93,3 +93,13 @@ test("every step has its own id, kept through reordering, and older pathways get
   assert.deepEqual(withIds(old).steps.map((s) => s.id), ["w1-0", "w1-1"]);
   assert.equal(withIds(withIds(old)).steps[0].id, "w1-0");
 });
+
+test("bookings saved as step positions become step ids", async () => {
+  const { withIds } = await import("../kit/learning/workflow.js");
+  const old = { id: "w2", steps: [{ k: "learn" }, { k: "check" }, { k: "gaps" }], booked: [0, 2] };
+  assert.deepEqual(withIds(old).booked, ["w2-0", "w2-2"]);
+  const half = { id: "w3", steps: [{ id: "a", k: "learn" }, { id: "b", k: "check" }], booked: [1] };
+  assert.deepEqual(withIds(half).booked, ["b"], "even when the steps already have ids");
+  const now = { id: "w4", steps: [{ id: "a", k: "learn" }], booked: ["a"] };
+  assert.equal(withIds(now), now);
+});
