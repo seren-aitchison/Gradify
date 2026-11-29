@@ -13,7 +13,7 @@
 //   feedback    goes to the Gradify team. Offline or signed out, both wait on this device and are sent later (outbox)
 import { esc, ensureStyles, isMac } from "./store.js";
 import { uiIcon } from "./icons.js";
-import { openModal } from "./overlay.js";
+import { openModal, overlayOpen } from "./overlay.js";
 import { toast, setUndoRouter } from "./feedback.js";
 import { shortcuts } from "./keys.js";
 import { createCollection, collections, addToCollection } from "../data/links.js";
@@ -44,8 +44,11 @@ export function undoable(html, undo, { label = "", ...opts } = {}) {
   u.seq = t?.seq || 0; u.close = t?.close || null;
   return t;
 }
-// ⌘Z: a change whose notice has gone, but which is newer than any notice still offering Undo, is the one undone
+// ⌘Z: a change whose notice has gone, but which is newer than any notice still offering Undo, is the one undone.
+// It keeps the ⌘Z shortcut's own rules: never while a dialog is open, nor in Notes, whose ⌘Z is its own
+const keyUndoAllowed = () => !overlayOpen() && !routeKey().startsWith("#/notes");
 setUndoRouter((visibleSeq) => {
+  if (!keyUndoAllowed()) return false;
   const u = [...undos].reverse().find((x) => !x.done);
   if (!u || u.seq <= visibleSeq) return false;
   undoLast();
@@ -447,6 +450,6 @@ export function mountQuickKeys(o = {}) {
     { keys: "mod+s", label: "Save this to a collection", group: "Quick actions", run: menu("save"), when: () => Boolean(pageMenu()) },
     { keys: "F2", label: "Rename", group: "Quick actions", run: menu("rename"), when: has("rename") },
     { keys: "mod+Backspace", label: "Delete (you can undo it)", group: "Quick actions", run: menu("delete"), when: has("delete") },
-    { keys: "mod+z", label: "Undo the last change", group: "Quick actions", run: () => undoLast(), when: () => !routeKey().startsWith("#/notes") },
+    { keys: "mod+z", label: "Undo the last change", group: "Quick actions", run: () => undoLast(), when: keyUndoAllowed },
   ]);
 }
