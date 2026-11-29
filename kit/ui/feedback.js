@@ -98,7 +98,8 @@ export function toast(message, opts = {}) {
   el.querySelector("[data-act]")?.addEventListener("click", () => { close(); opts.action.run(); });
   el.querySelector(".gx-tx").addEventListener("click", () => close());
   arm();
-  return { close, el, seq: mySeq };
+  // markUndone: the change was undone some other way (⌘Z through quick-actions), so onClose hears undone: true
+  return { close, el, seq: mySeq, markUndone: () => { undone = true; } };
 }
 
 // ---------- the save indicator ----------

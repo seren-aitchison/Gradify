@@ -41,7 +41,7 @@ export function undoable(html, undo, { label = "", ...opts } = {}) {
   };
   undos.push(u); if (undos.length > 20) undos.shift();
   const t = toast({ html }, { timeout: 7000, ...opts, undo: async () => { const r = await u.run(); if (r === "failed") throw new Error("undo failed"); return r; } });
-  u.seq = t?.seq || 0; u.close = t?.close || null;
+  u.seq = t?.seq || 0; u.close = t?.close || null; u.markUndone = t?.markUndone || null;
   return t;
 }
 // ⌘Z: a change whose notice has gone, but which is newer than any notice still offering Undo, is the one undone.
@@ -59,7 +59,7 @@ export async function undoLast() {
   const u = [...undos].reverse().find((x) => !x.done);
   if (!u) { toast("Nothing to undo."); return false; }
   const r = await u.run();
-  if (r === true) u.close?.(true);   // its notice, if still showing, goes: there's nothing left to undo on it
+  if (r === true) { u.markUndone?.(); u.close?.(true); }   // its notice, if still showing, goes: there's nothing left to undo on it
   if (r === "failed") { toast("Couldn't undo that. Try again.", { tone: "warn", key: "gx-undone" }); return false; }
   if (r === false) { toast("That can't be undone any more.", { key: "gx-undone" }); return false; }
   toast({ html: `Undone${u.label ? `: <b>${esc(u.label)}</b>` : ""}` }, { tone: "ok", key: "gx-undone", timeout: 2200, icon: "undo" });
