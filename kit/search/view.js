@@ -12,6 +12,7 @@
 //   createSearchService({ store, app, site })   → { ready(), run(raw, chips, o), suggest(raw), refresh() }
 //   renderSearch(view, { store, app, site, screens, actions, toast })
 import { esc, ensureStyles, isMac } from "../ui/store.js";
+import { combobox } from "../ui/forms.js";
 import { uiIcon } from "../ui/icons.js";
 import { openDrawer } from "../ui/overlay.js";
 import { toast as defaultToast } from "../ui/feedback.js";
@@ -133,6 +134,8 @@ export async function renderSearch(view, ctx = {}) {
   const $ = (s) => view.querySelector(s);
   const form = $(".sx-bar"), input = form.querySelector("input"), scopeSel = form.querySelector("[name=scope]"), acEl = $("#sx-ac"), res = $(".sx-results");
   if (chips.scope.course) scopeSel.value = `course:${chips.scope.course}`; else if (chips.scope.folder) scopeSel.value = `folder:${chips.scope.folder}`;
+  // forty-odd courses and every folder: a searchable list rather than a long dropdown (kit/ui/forms.js)
+  const scopeCombo = combobox(scopeSel, { placeholder: "Everywhere, a course or a folder" });
 
   // ----- running a search -----
   // a whole query into the controls: its words in the box, its filters in the chips and menus, its scope in the scope
@@ -143,6 +146,7 @@ export async function renderSearch(view, ctx = {}) {
     Object.assign(chips, NO(), chipsOf(q2), { scope: { ...(sc.course ? { course: sc.course } : {}), ...(sc.folder ? { folder: sc.folder } : {}) } });
     raw = input.value = [q2.text, sc.lesson ? `in:lesson:${sc.lesson}` : ""].filter(Boolean).join(" ");
     scopeSel.value = chips.scope.course ? `course:${chips.scope.course}` : chips.scope.folder ? `folder:${chips.scope.folder}` : "";
+    scopeCombo?.refresh();
     syncFilterInputs();
   }
   const writeUrl = () => {

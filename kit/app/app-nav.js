@@ -105,6 +105,7 @@ export function appActions({ resume = null } = {}) {
   }
   a.push(
     { type: "action", t: "Create flashcards", k: "From your notes: a PDF, a file or pasted text", href: "#/new", words: "make add upload notes pack" },
+    { type: "action", t: "Import flashcards", k: "From a spreadsheet, Anki or Quizlet, with a preview first", href: "#/import", words: "csv anki quizlet upload spreadsheet tsv" },
     { type: "action", t: "Review due flashcards", k: "The cards that are due now", href: "#/study", words: "revise practise spaced repetition" },
     { type: "action", t: "Open my plan", k: "Today and this week, planned around your exam", href: "#/plan", words: "schedule revision calendar timetable" },
     { type: "action", t: "Start a timed test", k: "Against the clock, like the real exam", href: "#/tools/quiz/timed", words: "quiz exam mock timer" },

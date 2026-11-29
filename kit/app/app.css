@@ -1966,3 +1966,40 @@ html.onb .lo-shell { display: block; }   /* the sidebar's grid column goes with 
   .cx-head > div:first-child { gap: 10px; } .cx-head .cx-fic { width: 36px; height: 36px; border-radius: 11px; } .cx-head .cx-fic svg { width: 18px; height: 18px; }
   .cx-head h1 { font-size: 28px; } .cx-head .row-actions { gap: 6px; } .cx-head .row-actions .btn { padding-inline: 10px; }
 }
+
+/* ---------- step 8: one question at a time, unfinished drafts, import (kit/app/main.js, kit/app/import-view.js) ---------- */
+.ctx-q { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; margin: 12px 0; padding: 16px 18px; }
+.ctx-q h3 { margin: 2px 0 4px; } .ctx-q .sub { margin: 0 0 10px; }
+.ctx-q-form { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px; }
+.ctx-q-form label { display: grid; } .ctx-q-form .gx-fchips { flex-basis: 100%; order: 5; }
+.ctx-q-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.ctx-q-skip { flex: none; }
+.drafts-card { margin: 12px 0; padding: 14px 18px; }
+.drafts-card ul { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.drafts-card li { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.drafts-card li a { color: var(--fg); text-decoration: none; } .drafts-card li a:hover b { text-decoration: underline; }
+.drafts-card small { display: block; color: var(--mute); font-size: 12px; }
+.onb-known { display: flex; gap: 8px; align-items: flex-start; margin: 10px 0 0; font-size: 14px; color: var(--mute); }
+.onb-known svg { width: 16px; height: 16px; flex: none; color: var(--gx-ok, #16a34a); margin-top: 2px; }
+.new-ctx { display: flex; gap: 8px; align-items: center; margin: 0 0 10px; } .new-ctx svg { width: 16px; height: 16px; }
+.add-block [data-show-if][hidden] { display: none; }
+.imp { display: grid; gap: 14px; }
+.imp-in { display: grid; gap: 10px; padding: 16px; }
+.imp-p, .imp-run, .imp-done, .imp-resume { padding: 18px; }
+.imp-p h2, .imp-run h2, .imp-done h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 18px; }
+.imp-done h2 svg { width: 20px; height: 20px; color: var(--gx-ok, #16a34a); }
+.imp-map, .imp-dest { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; margin: 12px 0; align-items: end; }
+.imp-map label > span, .imp-dest label > span { display: block; font-size: 12.5px; color: var(--mute); margin-bottom: 4px; }
+.imp-map select, .imp-dest select, .imp-dest input { width: 100%; }
+.imp-chk { display: inline-flex; gap: 8px; align-items: center; font-size: 14px; }
+.imp-table { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+.imp-table table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.imp-table th, .imp-table td { padding: 8px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.imp-table th { font-size: 12px; color: var(--mute); font-weight: 600; }
+.imp-table td { overflow-wrap: anywhere; } .imp-table p { margin: 8px 10px; }
+.imp-skip { margin: 10px 0; font-size: 14px; } .imp-skip ul { margin: 6px 0 0; padding-left: 18px; color: var(--mute); }
+.imp-dupf { margin: 10px 0; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); } .imp-dupf legend { font-weight: 600; font-size: 14px; padding: 0 4px; } .imp-dupf p { margin: 4px 0; font-size: 14px; }
+.imp-bar { height: 10px; border-radius: 99px; background: rgba(var(--ink-rgb), .1); overflow: hidden; margin: 12px 0 6px; }
+.imp-bar i { display: block; height: 100%; background: var(--gx-ok, #16a34a); transition: width .2s; }
+.imp select, .imp input:not([type=checkbox]):not([type=file]), .imp textarea, .cx-edit select, .cx-edit input:not([type=radio]):not([type=checkbox]) { min-height: 40px; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line-strong); background: light-dark(#fff, #18181c); color: var(--fg); font: 500 14px var(--sans); }
+.imp textarea { font: 13px/1.5 var(--mono); }
