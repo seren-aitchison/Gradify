@@ -13,12 +13,12 @@ import { esc, ensureStyles } from "./store.js";
 import { uiIcon as ic } from "./icons.js";
 import { openModal } from "./overlay.js";
 import { toast } from "./feedback.js";
-import { STEPS, TEMPLATES, templateOf, startFlow, current, progress, hrefOf, signal, markDone, skip, move, removeStep, addStep, pause, resume, leave, duplicate, outcome, schedulePlan, listFlows, trimFlows } from "../learning/workflow.js";
+import { STEPS, TEMPLATES, templateOf, startFlow, current, progress, hrefOf, signal, markDone, skip, move, removeStep, addStep, pause, resume, leave, duplicate, outcome, schedulePlan, listFlows, trimFlows, withIds, stepOf } from "../learning/workflow.js";
 
 const KEY = "gradify.flows", EVT = "gradify:flows";
 // a copy in memory for when storage is off or full: the pathway then lasts as long as the page
 let memory = null;
-export function flows() { if (memory) return memory.map((f) => ({ ...f })); try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { return []; } }
+export function flows() { if (memory) return memory.map(withIds); try { return JSON.parse(localStorage.getItem(KEY) || "[]").map(withIds); } catch { return []; } }
 function saveFlows(list) {
   const kept = trimFlows(list);
   try { localStorage.setItem(KEY, JSON.stringify(kept)); memory = null; } catch { memory = kept; }
@@ -80,8 +80,8 @@ const addRow = () => `<label class="wf-add"><span>Add a step</span><select data-
 export function pathwayDialog(ctx, o = {}) {
   ensureStyles();
   const existing = o.edit ? flows().find((f) => f.id === o.edit) : null;
-  // each existing step remembers where it came from (_i), so saving keeps progress made while the dialog was open
-  let tid = existing?.tid || o.tid || "master", steps = existing ? existing.steps.map((s, i) => ({ ...s, _i: i })) : templateOf(tid).steps.map((k) => ({ k }));
+  // each step keeps its id through the dialog, so saving keeps progress made elsewhere while it was open
+  let tid = existing?.tid || o.tid || "master", steps = existing ? existing.steps.map((s) => ({ ...s })) : templateOf(tid).steps.map((k) => ({ k }));
   const m = openModal({ title: existing ? "Edit the steps" : `A pathway for ${ctx.lessonTitle || ctx.topic || "this lesson"}`, body: `<div class="wf-dlg">
       ${existing ? "" : `<p class="sub">Gradify suggests the next step as you go, and ticks steps off when you do them, in any tool. Change the order, skip a step or leave whenever you like: nothing is lost.</p>
       <div class="wf-tpls" role="radiogroup" aria-label="Pathways">${TEMPLATES.map((t) => `<label class="wf-tpl"><input type="radio" name="tpl" value="${t.id}" ${t.id === tid ? "checked" : ""}><span><b>${esc(t.name)}</b><small>${esc(t.line)}</small></span></label>`).join("")}</div>`}
@@ -108,12 +108,14 @@ export function pathwayDialog(ctx, o = {}) {
  * dialog was open stays done), and the pathway finishes, or opens again, by what's left.
  */
 function savedSteps(f, edited, now = Date.now()) {
-  const steps = edited.map(({ _i, ...s }) => {
-    const st = _i != null && f.steps[_i]?.k === s.k ? f.steps[_i] : null;
-    return st ? { ...s, done: st.done, score: st.score, at: st.at, skipped: s.skipped || st.skipped } : { k: s.k, done: Boolean(s.done), at: s.at ?? null, score: s.score ?? null, skipped: Boolean(s.skipped) };
+  // matched by id, never by position: a step reordered in another tab keeps its own progress
+  const stored = new Map(f.steps.map((s) => [s.id, s]));
+  const steps = edited.map((s) => {
+    const st = s.id && stored.get(s.id);
+    return st ? { ...st, skipped: s.skipped || st.skipped } : { ...stepOf(s.k), done: Boolean(s.done), skipped: Boolean(s.skipped) };
   });
-  // which steps already have a plan block follows each step to its new place; a new step has none
-  const booked = edited.map((s, j) => (s._i != null && f.steps[s._i]?.k === s.k && (f.booked || []).includes(s._i) ? j : null)).filter((j) => j != null);
+  // plan bookings are step ids too, so they follow their steps; a step that's gone takes its booking with it
+  const kept = new Set(steps.map((s) => s.id)), booked = (f.booked || []).filter((id) => kept.has(id));
   const p = progress({ steps }), next = { ...f, steps, booked, t: now };
   if (p.finished && f.status !== "left") { next.status = "done"; next.doneAt = f.doneAt || now; }
   else if (!p.finished && f.status === "done") { next.status = "active"; delete next.doneAt; }
@@ -130,12 +132,15 @@ export async function schedulePathway(flow, store) {
     const s = await store(), today = new Date(), day0 = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
     const at = {};
     // each step's block is recorded on the pathway once it's saved, so trying again after a failure adds no copies
-    const left = flow.steps.map((st, i) => (st.done || st.skipped ? null : i)).filter((i) => i != null);
+    // (by step id, so an edit made meanwhile can't move a booking onto another step)
+    flow = withIds(flow);
+    const left = flow.steps.filter((st) => !st.done && !st.skipped).map((st) => st.id);
     const plan = schedulePlan(flow, day0);
     for (let n = 0; n < plan.length; n++) {
       const b = plan[n], i = left[n];
       const start = 18 * 60 + (at[b.day] || 0); at[b.day] = (at[b.day] || 0) + b.minutes + 5;
-      if ((flows().find((f) => f.id === flow.id)?.booked || []).includes(i)) continue;
+      const now = flows().find((f) => f.id === flow.id);
+      if (!now?.steps.some((st) => st.id === i) || (now.booked || []).includes(i)) continue;
       await s.saveBlock({ day: b.day, start_min: start, end_min: start + b.minutes, title: `${stepName(b.k)}: ${flow.ctx.lessonTitle || flow.title}`, cal: "study" });
       update(flow.id, (f) => ({ ...f, booked: [...(f.booked || []), i] }));
     }

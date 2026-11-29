@@ -80,3 +80,16 @@ test("a skipped step isn't completed by a later result, and before/after follow 
   assert.equal(first.steps[0].k, "retest");
   assert.deepEqual(outcome(first), { before: 0.5, after: 0.8, change: 0.3 });
 });
+
+test("every step has its own id, kept through reordering, and older pathways get ids once", async () => {
+  const { withIds } = await import("../kit/learning/workflow.js");
+  const f = startFlow("master", { lesson: "l1" });
+  const ids = f.steps.map((s) => s.id);
+  assert.equal(new Set(ids).size, ids.length);
+  const moved = move(f, 0, 1);
+  assert.deepEqual(moved.steps.map((s) => s.id), [ids[1], ids[0], ...ids.slice(2)]);
+  assert.ok(addStep(f, "map").steps.at(-1).id);
+  const old = { id: "w1", steps: [{ k: "learn" }, { k: "check" }] };
+  assert.deepEqual(withIds(old).steps.map((s) => s.id), ["w1-0", "w1-1"]);
+  assert.equal(withIds(withIds(old)).steps[0].id, "w1-0");
+});

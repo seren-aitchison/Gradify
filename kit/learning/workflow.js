@@ -33,7 +33,11 @@ export const TEMPLATES = [
 export const templateOf = (id) => TEMPLATES.find((t) => t.id === id) || TEMPLATES[0];
 
 const uid = () => `w${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
-const stepOf = (k) => ({ k, done: false, at: null, score: null, skipped: false });
+// every step has an id of its own, so progress and plan bookings follow the step, wherever it's moved to
+const sid = () => `s${Math.random().toString(36).slice(2, 9)}`;
+export const stepOf = (k) => ({ id: sid(), k, done: false, at: null, score: null, skipped: false });
+/** a pathway saved before steps had ids gets them (once; they're kept from then on) */
+export const withIds = (flow) => (flow?.steps?.every((s) => s.id) ? flow : { ...flow, steps: (flow?.steps || []).map((s, i) => (s.id ? s : { ...s, id: `${flow.id}-${i}` })) });
 
 /**
  * A new pathway. ctx: { site, course (name), coursePath, slug, lesson (id), lessonTitle, unit, topic, spec: [ids],
