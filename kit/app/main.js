@@ -1954,7 +1954,7 @@ async function renderAccount() {
   });
   $("#google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
   // signing out forgets this device's recent and saved searches too, so the next person on it doesn't see them
-  $("#signout")?.addEventListener("click", async () => { await store.signOut(); (await import("../search/memory.js")).clearSearchMemory(); clearDrafts(); location.reload(); });
+  $("#signout")?.addEventListener("click", async () => { await store.signOut(); (await import("../search/memory.js")).clearSearchMemory(); clearDrafts(); (await import("../ui/workflow.js")).clearPathways(); location.reload(); });
 }
 
 // The learner's Gradify plan on the Account page: Free, Pro or Ultra, what needs doing, Manage billing, and Gradify AI used

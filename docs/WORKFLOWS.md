@@ -87,7 +87,8 @@ When a pathway finishes, it shows the before and after: the first check's score 
 
 ## Limits
 
-- Pathways are kept on this device (`gradify.flows` in local storage), not in your account. Syncing them would need
+- Pathways are kept on this device (`gradify.flows` in local storage), not in your account. Signing out removes them,
+  with any lesson hand-off, so the next person on a shared browser doesn't see them. Syncing them would need
   a new learner-state kind, and so a database migration.
 - The timed quiz is part of Gradify Pro. Without Pro, Create › Timed quiz shows what Pro includes, still with the
   "From" line.

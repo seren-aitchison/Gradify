@@ -25,6 +25,13 @@ function saveFlows(list) {
   dispatchEvent(new CustomEvent(EVT));
 }
 const update = (id, fn) => { const all = flows(), i = all.findIndex((f) => f.id === id); if (i < 0) return null; all[i] = fn(all[i]); saveFlows(all); return all[i]; };
+/** on sign-out: this device's pathways and any lesson hand-off go, so the next person on a shared browser sees none */
+export function clearPathways() {
+  memory = null;
+  for (const k of [KEY, "gradify.createCtx"]) { try { localStorage.removeItem(k); } catch { /* storage off */ } }
+  try { sessionStorage.removeItem("gradify.tools.pick"); } catch { /* storage off */ }
+  dispatchEvent(new CustomEvent(EVT));
+}
 export const onFlows = (f) => {
   const h = () => f(), st = (e) => { if (e.key === KEY) h(); };
   addEventListener(EVT, h); addEventListener("storage", st);
