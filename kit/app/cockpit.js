@@ -194,6 +194,7 @@ function comingUpCard({ blocks, profile, examIn }) {
   const items = blocks.filter((b) => !b.done && b.cal !== "allday" && (b.day > today || (b.day === today && b.end_min > nowMin)))
     .sort((a, b) => (a.day + String(a.start_min).padStart(4, "0")).localeCompare(b.day + String(b.start_min).padStart(4, "0")))
     .slice(0, 4).map((b) => ({ ico: b.cal === "exam" ? "flame" : b.cal === "deadline" ? "alert" : "clock", late: b.cal === "exam" || b.cal === "deadline", text: b.title,
+      id: (b.cal || "study") === "study" && b.end_min - b.start_min < 1440 ? b.id : null,
       when: `${new Date(b.day + "T12:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" })} · ${b.end_min - b.start_min >= 1440 ? "All day" : `${String(Math.floor(b.start_min / 60)).padStart(2, "0")}:${String(b.start_min % 60).padStart(2, "0")}`}` }));
   if (profile.exam_date && examIn != null && examIn >= 0 && !items.some((i) => /exam/i.test(i.text))) {
     items.unshift({ ico: "flame", late: true, text: `Your exam${examIn === 0 ? " is today" : ` in ${examIn} ${examIn === 1 ? "day" : "days"}`}`, when: new Date(profile.exam_date + "T12:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }) });
@@ -201,7 +202,7 @@ function comingUpCard({ blocks, profile, examIn }) {
   return `<article class="cp-card" aria-labelledby="cp-next-h">
     <div class="cp-head"><h2 id="cp-next-h">Coming up <sup>${items.length}</sup></h2><a class="cp-chip link" href="#/plan">Plan</a></div>
     ${!items.length ? `<p class="cp-empty">Add study blocks or an exam date in Plan and they show here.</p>`
-    : `<ul class="next-rows">${items.map((c) => `<li><a href="#/plan"><span class="next-ico ${c.late ? "late" : ""}" aria-hidden="true">${icon(c.ico)}</span><span class="next-text"><b class="truncate">${esc(c.text)}</b><span class="small muted">${esc(c.when)}</span></span><span class="next-go" aria-hidden="true">›</span></a></li>`).join("")}</ul>`}
+    : `<ul class="next-rows">${items.map((c) => `<li${c.id ? ' class="has-tick"' : ""}><a href="#/plan"><span class="next-ico ${c.late ? "late" : ""}" aria-hidden="true">${icon(c.ico)}</span><span class="next-text"><b class="truncate">${esc(c.text)}</b><span class="small muted">${esc(c.when)}</span></span><span class="next-go" aria-hidden="true">›</span></a>${c.id ? `<button type="button" class="next-tick" data-block-done="${esc(c.id)}" aria-label="Mark done: ${esc(c.text)}" title="Mark done">${icon("check")}</button>` : ""}</li>`).join("")}</ul>`}
   </article>`;
 }
 
@@ -240,6 +241,19 @@ function aiWidget() {
 /** Event handlers and the parts that need the page: the deck, the explainer, card search, the AI allowance. */
 export function wireCockpit(view, ctx) {
   const packs = packsOf(ctx);
+  // a planned session ticked off from Today (Coming up, or the upcoming-learning widget): the same record the
+  // calendar keeps. One listener on the view, reading the latest render's context.
+  view._cockpit = ctx;
+  if (!view._blockDoneWired) {
+    view._blockDoneWired = true;
+    view.addEventListener("click", async (e) => {
+      const t = e.target.closest("[data-block-done]"), c = view._cockpit; if (!t || !c?.store) return;
+      const b = c.blocks.find((x) => x.id === t.dataset.blockDone); if (!b) return;
+      t.disabled = true; haptic("tap");
+      await c.store.saveBlock({ ...b, done: true });
+      c.onDone?.(b);
+    });
+  }
   const deck = view.querySelector("[data-deck]");
   if (deck) {
     let order = packs.map((_, i) => i), leaving = false;

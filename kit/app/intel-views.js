@@ -364,6 +364,7 @@ export function calendarPanelHtml(m) {
       <button type="button" class="cp-pill dark" data-export>Export my Gradify plan</button>
       ${imported ? `<button type="button" class="cp-pill dark" data-cal-clear>Remove imported events</button>` : ""}
     </div>
+    <p class="cal-syncline small" data-sync-line aria-live="polite"></p>
     <div data-cal-review></div>
     <p class="small muted cal-keep">Your file is read on this device and isn't uploaded. Gradify keeps only when you're busy, labelled “Busy”, plus the exams and deadlines you tick. Titles of other events, locations, notes and guests aren't kept, and you can remove imported events at any time.</p>
     <details class="howto"><summary>Where do I find my calendar file?</summary><ul>${PROVIDERS.map(([n, d]) => `<li><b>${n}</b><span>${d}</span></li>`).join("")}</ul>
@@ -411,13 +412,29 @@ export function wireCalendar(view, m, ctx) {
     const n = await removeImported(ctx.store);
     ctx.toast(`Removed ${n} imported ${n === 1 ? "event" : "events"}.`); ctx.rerender();
   });
+  // whether the calendar you exported matches the plan (kit/intel/planner.js syncStatus); exporting again sends the
+  // changes, with removed sessions as cancelled, and every session keeps its id so nothing is duplicated
+  const syncLine = view.querySelector("[data-sync-line]");
+  const range = () => ctx.store.listBlocks(dayKey(m.now - 90 * DAY), dayKey(m.now + 60 * DAY)).catch(() => []);
+  const showSync = async () => {
+    if (!syncLine) return;
+    const { syncStatus } = await import("../intel/planner.js");
+    const exp = (ctx.intel?.() || m.intel).calExport, st = syncStatus(await range(), exp, m.today), n = st.added + st.changed + st.removed.length;
+    syncLine.innerHTML = !st.exported ? `${icon("calendar")} Not exported yet: export your plan to see it in your own calendar.`
+      : st.upToDate ? `${icon("check")} Your exported calendar is up to date (exported ${esc(ago(new Date(st.at).toISOString()))}).`
+      : `${icon("clock")} ${n} ${n === 1 ? "change" : "changes"} since you last exported (${esc(ago(new Date(st.at).toISOString()))}): ${[st.added && `${st.added} new`, st.changed && `${st.changed} moved or renamed`, st.removed.length && `${st.removed.length} removed`].filter(Boolean).join(", ")}. Export again to bring your calendar up to date.`;
+  };
+  showSync().catch(() => {});
   view.querySelector("[data-export]")?.addEventListener("click", async () => {
     const { toICS } = await import("../intel/ical.js");
-    const blocks = (await ctx.store.listBlocks(m.today, dayKey(m.now + 60 * DAY))).filter((b) => !b.done);
+    const { syncStatus, exportRecord, exportable } = await import("../intel/planner.js");
+    const all = await range(), st = syncStatus(all, (ctx.intel?.() || m.intel).calExport, m.today);
     const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([toICS(blocks)], { type: "text/calendar" }));
+    a.href = URL.createObjectURL(new Blob([toICS(exportable(all, m.today), { cancelled: st.removed })], { type: "text/calendar" }));
     a.download = "gradify-plan.ics"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
     haptic("tap");
+    await ctx.saveIntel?.({ calExport: exportRecord(all, m.today) });
+    showSync().catch(() => {});
   });
 }
 

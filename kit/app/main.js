@@ -192,7 +192,7 @@ const routes = { offer: renderOffer, today: renderToday, start: renderStart, new
 const SECTION_TABS = {
   today: [["overview", "Overview", ".cp-welcome, .notify-ask, .ap-brief, .ap-catch, .i-resched, .i-next"], ["widgets", "Widgets", ".board"]],
   intel: [["overview", "Overview", ".intel-strip"], ["readiness", "Readiness", ""], ["free", "Free time", ""], ["evidence", "Concepts", ""], ["cards", "Card coach", ""], ["learning", "How you study", ""], ["control", "Controls", ""], ["log", "Activity", ""]],
-  plan: [["day", "Day", ".ap-catch, .i-resched, .i-dayplan"], ["tell", "Tell Gradify", ".ap-tell"], ["week", "Week", "h2.lo-h, .add-block, .week-list"], ["month", "Month", ".cal-top"], ["calendars", "Calendars", ".cal-sync"]],
+  plan: [["day", "Day", ".ap-catch, .i-resched, .i-dayplan"], ["tell", "Tell Gradify", ".ap-tell"], ["week", "Calendar", "h2.lo-h, .add-block, .pc"], ["month", "Coming up", ".cal-top"], ["calendars", "Calendars", ".cal-sync"]],
   revise: [["queue", "Queue", ".seg-chips, .r-list, .revise-page > article.panel:not([data-pane])"], ["breakdown", "Break it down", ""], ["ease", "Ease off", ""]],
   knowledge: [["stages", "Stages", ".k-funnel, .k-grid, .knowledge-page > article.panel:not([data-pane])"], ["debt", "Knowledge debt", ""], ["courses", "Courses", ""]],
   progress: [["year", "Your year", ".today > article.panel, section > article.panel:first-of-type"], ["mastery", "Mastery", ".prog-grid"], ["journey", "Level and quests", ".lo-journey"]],
@@ -1249,7 +1249,7 @@ async function renderToday() {
   const hour = new Date().getHours();
   const courses = L?.courses || [];
   const examCourse = courses.find((c) => c.examDate) || null;
-  const cockpitCtx = { s, reviews, blocks: ahead, docs: s.docs, profile, examIn, mins, topicHref, studyHref, allowance };
+  const cockpitCtx = { s, reviews, blocks: ahead, docs: s.docs, profile, examIn, mins, topicHref, studyHref, allowance, store, onDone: (b) => { complete("Session done", { sub: b.title }); rerender(); } };
   const M = await model();
   // course steps from every site; steps from the learner's own notes are already in "what to do next"
   const acrossNext = (L?.next || []).filter((x) => x.site);
@@ -1724,20 +1724,6 @@ async function drawMyTree(acts) {
 
 // ---------- Plan ----------
 const hhmm = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
-// The next five weeks at a glance: study blocks, exam and deadline days (from the profile and from dates found in
-// notes), and today. Everything comes from plan_blocks and the profile; nothing new is stored.
-function monthGrid(blocksAhead, examDate) {
-  const start = new Date(); start.setHours(0, 0, 0, 0); start.setDate(start.getDate() - ((start.getDay() + 6) % 7));
-  const cells = [];
-  for (let i = 0; i < 35; i++) {
-    const d = dayKey(+start + i * DAY), list = blocksAhead.filter((b) => b.day === d);
-    const marks = [d === examDate || list.some((b) => b.cal === "exam") ? "exam" : "", list.some((b) => b.cal === "deadline") ? "deadline" : "", list.some((b) => b.cal === "goal") ? "goal" : "", list.some((b) => b.cal === "study") ? "study" : ""].filter(Boolean);
-    const past = d < today(), label = `${fmtDate(d, { weekday: "long", day: "numeric", month: "long" })}${marks.includes("exam") ? ", exam" : ""}${marks.includes("deadline") ? ", deadline" : ""}${marks.includes("goal") ? ", goal due" : ""}${list.filter((b) => b.cal !== "goal").length ? `, ${list.filter((b) => b.cal !== "goal").length} planned` : ""}`;
-    cells.push(`<li class="${past ? "past" : ""} ${d === today() ? "today" : ""}" title="${esc(label)}" aria-label="${esc(label)}"><span>${new Date(d).getDate()}</span>${marks.map((m) => `<i class="mk ${m}"></i>`).join("")}</li>`);
-  }
-  return `<ol class="month" role="list">${["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((w) => `<li class="wd" aria-hidden="true">${w}</li>`).join("")}${cells.join("")}</ol>
-    <p class="sub month-key"><i class="mk exam"></i> Exam <i class="mk deadline"></i> Deadline <i class="mk goal"></i> Goal due <i class="mk study"></i> Study planned</p>`;
-}
 
 async function renderPlan(arg) {
   const s = await stats();
@@ -1761,14 +1747,13 @@ async function renderPlan(arg) {
     ${smartPlanHtml(M, arg)}` : ""}
     ${ACCESS.has("calendar") || M.intel.calendars_retired?.seen === false || M.blocks.some((b) => ["external", "away", "allday", "ext-exam", "ext-deadline"].includes(b.cal)) ? calendarPanelHtml(M) : ""}
     <div class="cal-top">
-      <article class="panel glass"><div class="panel-head"><h3>Next five weeks</h3><span class="pill-dark">${fmtDate(Date.now(), { month: "long", year: "numeric" })}</span></div>${monthGrid([...ahead, ...goalDates.map((g) => ({ day: g.target_date, cal: "goal" }))], profile.exam_date)}</article>
       <article class="panel glass"><div class="panel-head"><h3>Coming up</h3></div>
         ${upcoming.length ? `<ul class="upcoming">${upcoming.map((u) => { const n = Math.ceil((new Date(u.day) - new Date(today())) / DAY); return `<li class="${u.kind}"><time><b>${new Date(u.day).getDate()}</b>${fmtDate(u.day, { month: "short" })}</time><span><b>${esc(u.title)}</b><em>${u.kind === "exam" ? "Exam" : u.kind === "goal" ? "Goal" : "Deadline"} · ${n === 0 ? "today" : n === 1 ? "tomorrow" : `in ${n} days`}</em></span></li>`; }).join("")}</ul>`
           : `<p class="sub">No exams or deadlines yet. Set your exam date in <a href="#/account">Account</a>; dates in notes you add (exams, deadlines) appear here too.</p>`}
         ${paced.length ? `<h4 class="brief-h">Course pace</h4><ul class="upcoming pace">${paced.map((c) => { const [tone, label] = PACE[c.pace.status] || ["", c.pace.status]; return `<li><span><b>${esc(c.name)}</b><em class="${tone}">${esc(label)}${c.pace.needPerDay ? ` · about ${Math.round(c.pace.needPerDay * 10) / 10} lessons a day` : ""}</em></span></li>`; }).join("")}</ul>` : ""}
       </article>
     </div>
-    <h2 class="lo-h">This week</h2>
+    <h2 class="lo-h">Your calendar</h2>
     <form class="panel glass add-block composer" id="add-block" aria-label="Add a study block">
       <div data-draft-note></div>
       <label class="composer-what"><span class="sr-only">What will you study?</span><input name="title" placeholder="What will you study?" required maxlength="80" data-required-msg="Say what you'll study, e.g. Physiology reading" autocomplete="off"></label>
@@ -1779,15 +1764,7 @@ async function renderPlan(arg) {
         <button class="btn btn-primary lg btn-sm composer-go" type="submit"><span>${icon("calendar")} Add to my week</span></button>
       </div>
     </form>
-    <div class="week-list">${days.map((d, k) => {
-      const list = blocks.filter((b) => b.day === d).sort((a, b) => a.start_min - b.start_min);
-      const exam = profile.exam_date === d;
-      return `<article class="panel glass day-col ${k === 0 ? "is-today" : ""}"><h3>${k === 0 ? "Today" : fmtDate(d, { weekday: "long" })} <em>${fmtDate(d)}</em></h3>
-        ${exam ? `<p class="exam-flag">${icon("flame")}Exam day</p>` : ""}
-        ${list.length ? `<ul class="blocks">${list.map((b) => `<li class="${b.done ? "done" : ""} cal-${b.cal}" data-id="${b.id}"><time>${hhmm(b.start_min)}–${hhmm(b.end_min)}</time><span>${esc(b.title)}</span>
-          <button type="button" class="icon-btn" data-act="done" aria-label="${b.done ? "Mark not done" : "Mark done"}">${icon("check")}</button><button type="button" class="icon-btn" data-act="del" aria-label="Delete block">${icon("x")}</button></li>`).join("")}</ul>` : `<p class="sub">Free</p>`}
-      </article>`;
-    }).join("")}</div>
+    <div class="pc" id="pcal" aria-label="Your calendar"><p class="sub">Loading your calendar…</p></div>
     ${ACCESS.has("intelligence") ? "" : plusPanelHtml("intelligence", { pricing: PRICING, compact: true })}
     ${ACCESS.has("calendar") ? "" : plusPanelHtml("calendar", { pricing: PRICING, compact: true })}
   </section>`;
@@ -1822,20 +1799,17 @@ async function renderPlan(arg) {
       },
     });
   }
-  view.querySelector(".week-list").addEventListener("click", async (e) => {
-    const li = e.target.closest("li[data-id]"), act = e.target.closest("[data-act]")?.dataset.act;
-    if (!li || !act) return;
-    const b = blocks.find((x) => x.id === li.dataset.id);
-    if (act === "del") await store.deleteBlock(b.id);
-    else {
-      await store.saveBlock({ ...b, done: !b.done });
-      if (!b.done) { complete("Session done", { sub: b.title }); record(store, { event: "plan_block_done", site: profile.site, detail: { title: b.title.slice(0, 120), mins: b.end_min - b.start_min, auto: Boolean(b.auto), start_min: b.start_min } }); }
-      if (!b.done) await store.logActivity({ site: profile.site, kind: "block", xp: Math.min(60, Math.round((b.end_min - b.start_min) / 3)), detail: { title: b.title } });
-    }
-    renderPlan();
-  });
+  // the calendar: day, week, month and agenda, drag and drop, editing in place, routines, recovery (kit/app/calendar-view.js)
+  {
+    const { mountCalendar } = await import("./calendar-view.js");
+    const subjects = [...new Set([...(L?.courses || []).map((c) => c.name), ...(profile.subjects || [])].filter(Boolean))];
+    mountCalendar(view.querySelector("#pcal"), {
+      store, toast, complete, rerender, saveIntel, intel: () => intelOf(learnerOf(profile)), items: () => M.prio.items, minutes: M.dailyMinutes, subjects, smart: ACCESS.has("intelligence"),
+      extraDates: [...(profile.exam_date ? [{ day: profile.exam_date, title: `Your exam${profile.site ? ` (${profile.site})` : ""}`, kind: "exam" }] : []), ...goalDates.map((g) => ({ day: g.target_date, title: g.title, kind: "goal" }))],
+    }).catch((e) => { console.warn("Calendar", e); view.querySelector("#pcal").innerHTML = `<p class="sub">The calendar couldn't load just now. Your plan is safe: try again in a moment.</p>`; });
+  }
   wireSmartPlan(view, M, { store, toast, rerender }, arg);
-  wireCalendar(view, M, { store, toast, saveIntel, rerender, complete });
+  wireCalendar(view, M, { store, toast, saveIntel, rerender, complete, intel: () => intelOf(learnerOf(profile)) });
   wireAutopilot(view, M, apctx());
   wireTell(view, M, apctx());
   $("#autoplan")?.addEventListener("click", async (e) => {
