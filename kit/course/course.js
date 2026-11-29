@@ -1933,10 +1933,10 @@ export function mountCourse(root, cfg) {
     const here = flowCtx(l), toApp = (hash) => { location.href = `${appHref}${hash}`; };
     // the making actions, shared by the menu and by a pathway's step (#/lesson/<id>?create=cards|map|quiz)
     createFrom = (k) => ({
-      cards: () => { if (!N) return; handOff(here, { facts: factsOf(N) }); toApp("#/tools/cards/new"); },
-      map: () => { if (!N) return; handOff(here, { facts: factsOf(N) }); toApp("#/tools/map/new"); },
-      questions: () => { handOff(here, { pick: true }); toApp("#/tools/quiz/practice"); },
-      quiz: () => { handOff(here, { pick: true }); toApp("#/tools/quiz/timed"); },
+      cards: () => { if (!N) return; handOff(here, { facts: factsOf(N), tool: "cards" }); toApp("#/tools/cards/new"); },
+      map: () => { if (!N) return; handOff(here, { facts: factsOf(N), tool: "map" }); toApp("#/tools/map/new"); },
+      questions: () => { handOff(here, { pick: true, tool: "quiz" }); toApp("#/tools/quiz/practice"); },
+      quiz: () => { handOff(here, { pick: true, tool: "quiz" }); toApp("#/tools/quiz/timed"); },
     }[k] || (() => {}))();
     createMenu?.stop(); createMenu = popMenu(main.querySelector("[data-strip-create]"), "", () => [
       "Make from this lesson",
@@ -2544,7 +2544,8 @@ export function mountCourse(root, cfg) {
       clearInterval(timer); routeStop = null;
       const n = rows.length, p = n ? rows.reduce((a, r) => a + r.score, 0) / n : 0, ms = Date.now() - t0, by = targetResults(rows);
       if (n) assessState(`Target test · ${scopeLabel}`, "target", { state: "completed", answered: n, total: items.length, score: Math.round(p * 100), pass: p >= 0.7 });
-      if (n) flowSignal({ k: "retest", coursePath, lessons: ids, score: p });
+      // credit only the lessons that were actually answered, not every lesson the test was asked to cover
+      if (n) flowSignal({ k: "retest", coursePath, lessons: [...new Set(rows.map((r) => r.lesson))], score: p });
       // XP for each question solved for the first time (as in the problem bank), paid once at the end
       let gain = 0; for (const r of rows) if (r.score >= 0.7 && !S.solved[r.key]) { S.solved[r.key] = Date.now(); gain += XP.problem; }
       if (gain) save();

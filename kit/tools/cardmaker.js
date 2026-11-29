@@ -29,11 +29,14 @@ export async function renderCardMaker(view, ctx, [id = "new", mode]) {
   if (!d) {
     const newId = uid("d");
     if (!(await useTool("cards", newId, ctx, view))) return;
-    const picked = takePicked(), from = takeContext();
+    const picked = takePicked(), from = takeContext("cards");
     // opened from a lesson's Create: the deck is named for it, starts with its facts, and remembers where it came from
     d = saveDeck({ id: newId, title: picked.length ? `${picked[0].lesson}` : from?.lessonTitle || "My flashcards", text: picked.length ? `# ${picked[0].lesson}\n${picked.map(lineOf).join("\n")}\n` : STARTER, style: "card", ...(from ? { from } : {}) });
     if (from) flowSignal({ k: "cards", coursePath: from.coursePath, lesson: from.lesson });
     history.replaceState(null, "", `#/tools/cards/${d.id}`);
+    // the lesson's facts were all prose (no terms, formulas or bold leads): they're notes, so the deck would have no
+    // cards. Gradify suggests cards from them straight away, rather than opening an empty deck.
+    if (picked.length && !parseDeck(d.text).length) { await editor(view, ctx, d); view.querySelector('[data-act="suggest"]')?.click(); return; }
   }
   if (mode === "review") return review(view, ctx, d);
   return editor(view, ctx, d);

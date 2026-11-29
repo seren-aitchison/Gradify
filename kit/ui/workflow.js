@@ -16,13 +16,20 @@ import { toast } from "./feedback.js";
 import { STEPS, TEMPLATES, templateOf, startFlow, current, progress, hrefOf, signal, markDone, skip, move, removeStep, addStep, pause, resume, leave, duplicate, outcome, schedulePlan, listFlows, trimFlows } from "../learning/workflow.js";
 
 const KEY = "gradify.flows", EVT = "gradify:flows";
-export function flows() { try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { return []; } }
+// a copy in memory for when storage is off or full: the pathway then lasts as long as the page
+let memory = null;
+export function flows() { if (memory) return memory.map((f) => ({ ...f })); try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { return []; } }
 function saveFlows(list) {
-  try { localStorage.setItem(KEY, JSON.stringify(trimFlows(list))); } catch { /* storage off: the pathway lives for this page only */ }
+  const kept = trimFlows(list);
+  try { localStorage.setItem(KEY, JSON.stringify(kept)); memory = null; } catch { memory = kept; }
   dispatchEvent(new CustomEvent(EVT));
 }
 const update = (id, fn) => { const all = flows(), i = all.findIndex((f) => f.id === id); if (i < 0) return null; all[i] = fn(all[i]); saveFlows(all); return all[i]; };
-export const onFlows = (f) => { const h = () => f(); addEventListener(EVT, h); addEventListener("storage", (e) => { if (e.key === KEY) h(); }); return () => removeEventListener(EVT, h); };
+export const onFlows = (f) => {
+  const h = () => f(), st = (e) => { if (e.key === KEY) h(); };
+  addEventListener(EVT, h); addEventListener("storage", st);
+  return () => { removeEventListener(EVT, h); removeEventListener("storage", st); };
+};
 /** the pathway on show: the live one changed most recently */
 export const activeFlow = () => listFlows(flows()).live.find((f) => f.status === "active") || null;
 const pct = (x) => `${Math.round(x * 100)}%`;
@@ -51,7 +58,9 @@ const go = (href) => { const u = new URL(href, location.href); if (u.pathname ==
 /** start a pathway and go to its first step */
 export function startPathway(tid, ctx, { steps = null, open = true } = {}) {
   const f = startFlow(tid, ctx, { steps });
-  saveFlows([f, ...flows().filter((x) => !(x.status === "active" && x.ctx.lesson && x.ctx.lesson === ctx.lesson && x.ctx.coursePath === ctx.coursePath))]);
+  // another pathway already live for this lesson is paused, not deleted: its steps and scores wait on Today
+  const same = (x) => x.status === "active" && x.ctx.lesson && x.ctx.lesson === ctx.lesson && x.ctx.coursePath === ctx.coursePath;
+  saveFlows([f, ...flows().map((x) => (same(x) ? pause(x) : x))]);
   if (open) go(hrefOf(f.steps[0].k, f.ctx));
   return f;
 }
@@ -71,12 +80,13 @@ const addRow = () => `<label class="wf-add"><span>Add a step</span><select data-
 export function pathwayDialog(ctx, o = {}) {
   ensureStyles();
   const existing = o.edit ? flows().find((f) => f.id === o.edit) : null;
-  let tid = existing?.tid || o.tid || "master", steps = existing ? existing.steps.map((s) => ({ ...s })) : templateOf(tid).steps.map((k) => ({ k }));
+  // each existing step remembers where it came from (_i), so saving keeps progress made while the dialog was open
+  let tid = existing?.tid || o.tid || "master", steps = existing ? existing.steps.map((s, i) => ({ ...s, _i: i })) : templateOf(tid).steps.map((k) => ({ k }));
   const m = openModal({ title: existing ? "Edit the steps" : `A pathway for ${ctx.lessonTitle || ctx.topic || "this lesson"}`, body: `<div class="wf-dlg">
       ${existing ? "" : `<p class="sub">Gradify suggests the next step as you go, and ticks steps off when you do them, in any tool. Change the order, skip a step or leave whenever you like: nothing is lost.</p>
       <div class="wf-tpls" role="radiogroup" aria-label="Pathways">${TEMPLATES.map((t) => `<label class="wf-tpl"><input type="radio" name="tpl" value="${t.id}" ${t.id === tid ? "checked" : ""}><span><b>${esc(t.name)}</b><small>${esc(t.line)}</small></span></label>`).join("")}</div>`}
       <div class="wf-box"></div>${addRow()}</div>`,
-    actions: existing ? [{ label: "Cancel" }, { label: "Save the steps", primary: true, run: () => { update(existing.id, (f) => ({ ...f, steps, t: Date.now() })); toast("Steps saved.", { key: "flow" }); } }]
+    actions: existing ? [{ label: "Cancel" }, { label: "Save the steps", primary: true, run: () => { update(existing.id, (f) => savedSteps(f, steps)); toast("Steps saved.", { key: "flow" }); } }]
       : [{ label: "Cancel" }, ...(o.store ? [{ label: "Schedule it", run: () => { const f = startPathway(tid, ctx, { steps: steps.map((s) => s.k), open: false }); schedulePathway(f, o.store); } }] : []), { label: "Start now", primary: true, run: () => { startPathway(tid, ctx, { steps: steps.map((s) => s.k) }); } }] });
   const box = m.box.querySelector(".wf-box"), paint = () => { box.innerHTML = stepRows(steps, { edit: true }); };
   paint();
@@ -93,14 +103,35 @@ export function pathwayDialog(ctx, o = {}) {
   return m;
 }
 
+/**
+ * The edited steps on the stored pathway: a step's progress is the stored one (a step done in another tab while the
+ * dialog was open stays done), and the pathway finishes, or opens again, by what's left.
+ */
+function savedSteps(f, edited, now = Date.now()) {
+  const steps = edited.map(({ _i, ...s }) => {
+    const st = _i != null && f.steps[_i]?.k === s.k ? f.steps[_i] : null;
+    return st ? { ...s, done: st.done, score: st.score, at: st.at, skipped: s.skipped || st.skipped } : { k: s.k, done: Boolean(s.done), at: s.at ?? null, score: s.score ?? null, skipped: Boolean(s.skipped) };
+  });
+  const p = progress({ steps }), next = { ...f, steps, t: now };
+  if (p.finished && f.status !== "left") { next.status = "done"; next.doneAt = f.doneAt || now; }
+  else if (!p.finished && f.status === "done") { next.status = "active"; delete next.doneAt; }
+  return next;
+}
+
 /** the steps left, in the plan on spaced days (6pm, one after another), linked back to the pathway */
 export async function schedulePathway(flow, store) {
   try {
     const s = await store(), today = new Date(), day0 = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
     const at = {};
-    for (const b of schedulePlan(flow, day0)) {
+    // each step's block is recorded on the pathway once it's saved, so trying again after a failure adds no copies
+    const left = flow.steps.map((st, i) => (st.done || st.skipped ? null : i)).filter((i) => i != null);
+    const plan = schedulePlan(flow, day0);
+    for (let n = 0; n < plan.length; n++) {
+      const b = plan[n], i = left[n];
       const start = 18 * 60 + (at[b.day] || 0); at[b.day] = (at[b.day] || 0) + b.minutes + 5;
+      if ((flows().find((f) => f.id === flow.id)?.booked || []).includes(i)) continue;
       await s.saveBlock({ day: b.day, start_min: start, end_min: start + b.minutes, title: `${stepName(b.k)}: ${flow.ctx.lessonTitle || flow.title}`, cal: "study" });
+      update(flow.id, (f) => ({ ...f, booked: [...(f.booked || []), i] }));
     }
     update(flow.id, (f) => ({ ...f, scheduled: Date.now() }));
     toast({ html: `${ic("calendar")} <b>${esc(flow.title)}</b> is in your plan, spaced over the next few days.` }, { tone: "ok", key: "flow", action: { label: "See the plan", run: () => go(`${flow.ctx.app || "/app.html"}#/plan`) } });
@@ -117,7 +148,11 @@ export function mountPathwayBar(o = {}) {
   const bar = document.createElement("div"); bar.className = "wf-bar"; bar.setAttribute("role", "region"); bar.setAttribute("aria-label", "Your pathway"); bar.hidden = true;
   document.body.append(bar);
   let open = false;
-  const here = (href) => { const u = new URL(href, location.href); return u.pathname === location.pathname && (location.hash || "#/").split("?")[0].startsWith(u.hash.split("?")[0]); };
+  // on the step's own page: the same path and route (a making step's ?create= must match too, or Go would never open the tool)
+  const here = (href) => {
+    const u = new URL(href, location.href), [want, q] = u.hash.split("?"), [is, iq] = (location.hash || "#/").split("?");
+    return u.pathname === location.pathname && is.startsWith(want) && (!q || new URLSearchParams(q).get("create") == null || new URLSearchParams(iq || "").get("create") === new URLSearchParams(q).get("create"));
+  };
   const paint = () => {
     const f = activeFlow(); bar.hidden = !f; document.documentElement.classList.toggle("has-wf", Boolean(f));
     if (!f) return;

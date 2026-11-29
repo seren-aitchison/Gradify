@@ -78,7 +78,8 @@ const about = (flow, ev) => (!ev.coursePath || !flow.ctx.coursePath || ev.course
  */
 export function signal(flow, ev, now = Date.now()) {
   if (!flow || flow.status === "left" || !ev?.k || !about(flow, ev)) return flow;
-  const i = flow.steps.findIndex((s) => s.k === ev.k && !s.done);
+  // a skipped step stays skipped: a later result belongs to the next open step of that kind
+  const i = flow.steps.findIndex((s) => s.k === ev.k && !s.done && !s.skipped);
   if (i < 0) return flow;
   const steps = flow.steps.map((s, j) => (j === i ? { ...s, done: true, skipped: false, at: now, score: ev.score ?? s.score ?? null } : s));
   const next = { ...flow, steps, t: now };
@@ -115,7 +116,8 @@ export const duplicate = (flow, ctx = flow.ctx, now = Date.now()) => startFlow(f
  * exist. Steps the learner marked done themselves carry no score, so they never make up a result.
  */
 export function outcome(flow) {
-  const scored = (flow?.steps || []).filter((s) => s.done && typeof s.score === "number");
+  // by when each was done, not where the step sits now: reordering steps never rewrites what happened
+  const scored = (flow?.steps || []).filter((s) => s.done && typeof s.score === "number").sort((a, b) => (a.at ?? 0) - (b.at ?? 0));
   const first = scored.find((s) => s.k === "check" || s.k === "retest"), last = [...scored].reverse().find((s) => s.k === "retest" && s !== first);
   const before = first ? first.score : null, after = last ? last.score : null;
   return { before, after, change: before != null && after != null ? Math.round((after - before) * 100) / 100 : null };

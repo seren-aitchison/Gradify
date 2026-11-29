@@ -63,3 +63,20 @@ test("scheduling spaces the steps left; one suggestion, not twenty; the list sta
   const L = listFlows([a, b, c, z]); assert.deepEqual(L.live.map((x) => x.id), [b.id, a.id]); assert.deepEqual(L.finished.map((x) => x.id), [c.id]);
   assert.equal(trimFlows([a, ...Array.from({ length: 30 }, (_, i) => ({ ...c, id: `x${i}`, t: i }))]).length, 21);
 });
+
+test("a skipped step isn't completed by a later result, and before/after follow when things were done, not the order", () => {
+  const ctx = { coursePath: "/c/", lesson: "l1" };
+  let f = startFlow("exam", ctx, { now: 1 });
+  f = skip(f, 0, 2);
+  f = signal(f, { k: "gaps", coursePath: "/c/", lesson: "l1" }, 3);
+  f = signal(f, { k: "revise", coursePath: "/c/" }, 4);
+  f = signal(f, { k: "retest", coursePath: "/c/", lessons: ["l1"], score: 0.7 }, 5);
+  assert.equal(f.steps[0].skipped, true); assert.equal(f.steps[0].done, false);
+  assert.equal(f.steps[3].done, true); assert.equal(f.status, "done");
+  let g = startFlow("master", ctx, { now: 1 });
+  g = signal(g, { k: "check", coursePath: "/c/", lesson: "l1", score: 0.5 }, 10);
+  g = signal(g, { k: "retest", coursePath: "/c/", lessons: ["l1"], score: 0.8 }, 20);
+  const moved = move(g, 4, -1); const again = move(moved, 3, -1); const first = move(move(again, 2, -1), 1, -1);
+  assert.equal(first.steps[0].k, "retest");
+  assert.deepEqual(outcome(first), { before: 0.5, after: 0.8, change: 0.3 });
+});

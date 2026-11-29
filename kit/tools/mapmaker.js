@@ -24,7 +24,7 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
     const newId = uid("m");
     if (!(await useTool("map", newId, ctx, view))) return;
     // opened from a lesson's Create: named for it, its ideas already on the map (below), and where it came from kept
-    const from = takeContext(), title = from?.lessonTitle || "My mind map";
+    const from = takeContext("map"), title = from?.lessonTitle || "My mind map";
     m = saveMap({ id: newId, title, data: { nodeData: { id: "root", topic: title, children: [] } }, ...(from ? { from } : {}) });
     if (from) flowSignal({ k: "map", coursePath: from.coursePath, lesson: from.lesson });
     history.replaceState(null, "", `#/tools/map/${m.id}`);

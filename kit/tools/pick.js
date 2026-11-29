@@ -23,7 +23,7 @@ export async function mountPicker(el, o) {
   try { cat = await catalogue(); } catch (e) { msg.textContent = e.message; }
   const go = async (fn, remember) => {
     msg.textContent = "Loading…";
-    try { const m = await fn(); if (!m.sections.length && !m.cards.length && !m.terms.length) throw new Error("There's nothing to use in that yet. Try another."); msg.textContent = ""; save({ ...remember, kind }); o.onPick(m); }
+    try { const m = await fn(); if (!m.sections.length && !m.cards.length && !m.terms.length) throw new Error("There's nothing to use in that yet. Try another."); msg.textContent = ""; save({ ...remember, kind }); o.onPick(m, { ...remember, kind }); }
     catch (e) { msg.textContent = e.message; }
   };
   const opts = (list, sel) => list.map(([v, t]) => `<option value="${esc(v)}" ${v === sel ? "selected" : ""}>${esc(t)}</option>`).join("");
