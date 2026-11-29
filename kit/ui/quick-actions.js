@@ -308,9 +308,12 @@ async function sending(m, go) {
 const REPORT_KINDS = [["wrong", "Something's wrong", "A fact, an answer or a mark scheme"], ["unclear", "It's unclear", "Hard to follow, or it skips a step"], ["typo", "A typo", "Spelling, a symbol, formatting"], ["broken", "Something's broken", "A diagram, a question or a button doesn't work"], ["other", "Something else", ""]];
 const SLUG = /^[a-z0-9-]{1,40}$/, QID = /^[a-z0-9-]{1,80}$/;
 /** the row a report saves (pure; tests): null when the lesson can't be named safely */
-export function reportRow({ site = null, subject, lesson, question = null, kind = "other", note = "" }) {
+export function reportRow({ site = null, subject, lesson, question = null, section = null, kind = "other", note = "" }) {
   if (!SLUG.test(subject || "") || !SLUG.test(lesson || "")) return null;
-  return { site: site ? String(site).slice(0, 40) : null, subject, lesson_id: lesson, question_id: question && QID.test(question) ? question : null, kind: REPORT_KINDS.some(([k]) => k === kind) ? kind : "other", note: String(note || "").trim().slice(0, 1000) || null };
+  // a report about one section says which, in front of the learner's words (the reviewers read it as one note)
+  const where = section ? `[Section: ${String(section).replace(/\s+/g, " ").trim().slice(0, 120)}] ` : "";
+  const text = `${where}${String(note || "").trim()}`.trim();
+  return { site: site ? String(site).slice(0, 40) : null, subject, lesson_id: lesson, question_id: question && QID.test(question) ? question : null, kind: REPORT_KINDS.some(([k]) => k === kind) ? kind : "other", note: text.slice(0, 1000) || null };
 }
 /** report a problem in a lesson or one of its questions. ctx: { site, subject, lesson, question, store } */
 export function reportDialog(r, ctx) {

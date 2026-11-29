@@ -3085,3 +3085,143 @@ details.cx-mod[open] > summary.cx-mt::before { transform: rotate(90deg); }
 .cx-w-yours button { display: grid; gap: 1px; width: 100%; padding: 8px 10px; border-radius: 11px; border: 1px solid var(--line); background: none; color: var(--fg); text-align: left; font: inherit; cursor: pointer; }
 .cx-w-yours button:hover { border-color: var(--line-strong); }
 .cx-w-yours small { color: var(--mute); font-size: 12px; }
+
+/* ---------- reading a lesson: the action strip and the learner's own layer (kit/course/reading-ui.js) ---------- */
+/* one strip, always within reach: where you are (the section, once you've scrolled into the notes), then the
+   lesson's actions, labelled while there's room and icons with tooltips when there isn't */
+.cx-lbar { container-type: inline-size; container-name: lbar; }
+/* the strip is read over moving text, so it's nearly opaque (the glass would let the page show through its labels) */
+.co.co-reading .cx-lbar.cx-lbar, :root .cx-lbar.cx-lbar { background: rgba(var(--surface-rgb), .95) !important; -webkit-backdrop-filter: blur(18px) saturate(1.3) !important; backdrop-filter: blur(18px) saturate(1.3) !important; }
+/* less transparency asked for: solid, and no blur */
+@media (prefers-reduced-transparency: reduce) { .co.co-reading .cx-lbar.cx-lbar, :root .cx-lbar.cx-lbar { background: rgb(var(--surface-rgb)) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; } }
+.cx-lrow:has(.cx-secname:not([hidden])) .cx-bc { display: none; }
+.cx-lrow .cx-secname:not([hidden]) { flex: 1 1 auto; max-width: none; min-width: 0; padding: 0 2px; background: none; color: var(--fg); font-weight: 650; font-size: 14px; }
+.cx-strip { gap: 2px; }
+.cx-sa { position: relative; display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 10px; border-radius: 10px; border: 1px solid transparent; background: none; color: var(--mute); font: 600 13px/1 var(--sans); white-space: nowrap; cursor: pointer; text-decoration: none; }
+.cx-sa .co-ic { width: 17px; height: 17px; flex: none; }
+.cx-sa:hover { color: var(--fg); background: rgba(var(--ink-rgb), .07); border-color: var(--line); }
+.cx-sa:focus-visible { outline: 2px solid var(--g-accent, currentColor); outline-offset: 1px; }
+.cx-sa[aria-pressed="true"] { color: var(--fg); }
+.cx-sa[aria-pressed="true"] .co-ic { color: #e0a100; }
+.cx-sa-n { min-width: 17px; height: 17px; padding: 0 5px; border-radius: 99px; background: var(--g-accent, #4641ff); color: #fff; font: 700 10.5px/17px var(--sans); text-align: center; font-style: normal; }
+.cx-sa-n[hidden] { display: none; }
+.cx-strip > .cx-ib[data-strip-view] { margin-left: 2px; }
+.cx-strip .gx-ra { margin-left: 0; }
+/* when room is short, the previous/next arrows go first (they're at the end of the lesson, in the rail and on ← →),
+   then the labels of the less-used actions, then every label; the tooltips and accessible names stay */
+@container lbar (max-width: 1060px) { .cx-lrow .cx-pn { display: none; } .cx-lrow .cx-ob span { display: none; } .cx-lrow .cx-ob { padding: 8px 10px; } .cx-lrow .cx-secname:not([hidden]) { min-width: 110px; } }
+@container lbar (max-width: 860px) { .cx-sa[data-strip-sched] span, .cx-sa[data-strip-related] span, .cx-sa[data-mark] span { display: none; } .cx-sa[data-strip-sched], .cx-sa[data-strip-related], .cx-sa[data-mark] { padding: 0 8px; } }
+@container lbar (max-width: 700px) { .cx-sa > span { display: none; } .cx-sa { padding: 0 8px; } .cx-sa-n { position: absolute; top: 1px; right: 0; } }
+@container lbar (max-width: 520px) { .cx-sa[data-strip-sched], .cx-sa[data-strip-related] { display: none; } }
+@media (pointer: coarse) { .cx-sa { height: 44px; min-width: 44px; justify-content: center; } }
+
+/* highlights: soft colour behind the words, never a box; the note in the margin beside the passage */
+mark.cx-hl { color: inherit; border-radius: 3px; padding: 0 1px; cursor: pointer; transition: background-color .2s, box-shadow .2s; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+mark.cx-hl.c-yellow { background: rgba(255, 205, 0, .34); } mark.cx-hl.c-green { background: rgba(52, 199, 89, .26); }
+mark.cx-hl.c-blue { background: rgba(10, 132, 255, .22); } mark.cx-hl.c-pink { background: rgba(255, 55, 140, .22); }
+mark.cx-hl.c-none { background: none; cursor: default; }
+mark.cx-hl:focus-visible { outline: 2px solid var(--g-accent, currentColor); outline-offset: 2px; }
+mark.cx-hl.cx-flash { animation: cx-flash 1.8s ease; }
+@keyframes cx-flash { 0%, 60% { box-shadow: 0 0 0 4px rgba(255, 205, 0, .55); } 100% { box-shadow: none; } }
+.cx-hlnote { display: inline-grid; place-items: center; width: 24px; height: 24px; margin: 0 1px 0 3px; padding: 0; border: 0; border-radius: 50%; background: rgba(var(--ink-rgb), .07); color: var(--mute); vertical-align: -5px; cursor: pointer; }
+.cx-hlnote .co-ic { width: 14px; height: 14px; }
+.cx-hlnote:hover, .cx-hlnote:focus-visible { color: var(--fg); background: rgba(var(--ink-rgb), .13); }
+
+
+/* the toolbar over a selection, or a highlight that's been tapped */
+.cx-selbar { position: fixed; z-index: 80; display: flex; align-items: center; gap: 2px; padding: 4px; border-radius: 14px; background: rgb(var(--surface-rgb)); color: var(--fg); border: 1px solid var(--line); box-shadow: 0 12px 34px rgba(0, 0, 0, .18), 0 2px 6px rgba(0, 0, 0, .08); }
+.cx-selbar[hidden] { display: none; }
+.cx-selbar > button { display: inline-flex; align-items: center; gap: 5px; height: 34px; padding: 0 9px; border: 0; border-radius: 10px; background: none; color: inherit; font: 600 12.5px/1 var(--sans); cursor: pointer; }
+.cx-selbar > button .co-ic { width: 16px; height: 16px; }
+.cx-selbar > button:hover, .cx-selbar > button:focus-visible { background: rgba(var(--ink-rgb), .08); }
+.cx-selbar .cx-seldel { color: var(--gx-bad, #d93025); }
+.cx-selc { display: inline-flex; gap: 4px; padding: 0 6px 0 4px; margin-right: 2px; border-right: 1px solid var(--line); }
+.cx-swatch { width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgb(var(--surface-rgb)); box-shadow: 0 0 0 1px var(--line); cursor: pointer; padding: 0; }
+.cx-swatch.c-yellow { background: #ffd21f; } .cx-swatch.c-green { background: #34c759; } .cx-swatch.c-blue { background: #0a84ff; } .cx-swatch.c-pink { background: #ff378c; }
+.cx-swatch[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--fg); }
+.cx-swatch:focus-visible { outline: 2px solid var(--g-accent, currentColor); outline-offset: 2px; }
+@media (max-width: 560px) { .cx-selbar > button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } .cx-selbar > button { padding: 0 9px; height: 40px; } }
+
+/* each section's heading: a bookmark and a menu, quiet until the section is pointed at (always faintly on touch) */
+.cx-sectools { display: inline-flex; gap: 2px; margin-left: 8px; vertical-align: middle; opacity: 0; transition: opacity .15s; }
+:is(section, h2, h3):hover > .cx-sectools, :is(section):hover > :is(h2, h3) .cx-sectools, .cx-sectools:focus-within, .cx-sectools:has([aria-pressed="true"]) { opacity: 1; }
+.cx-secb { display: inline-grid; place-items: center; width: 28px; height: 28px; border: 0; border-radius: 8px; background: none; color: var(--mute); cursor: pointer; }
+.cx-secb .co-ic { width: 16px; height: 16px; }
+.cx-secb:hover { color: var(--fg); background: rgba(var(--ink-rgb), .07); }
+.cx-secb[aria-pressed="true"] { color: #e0a100; }
+@media (hover: none) { .cx-sectools { opacity: .6; } .cx-secb { width: 40px; height: 40px; } }
+.cx-secmenu, .cx-popmenu { z-index: 90; min-width: 240px; }
+.cx-popmenu [role^="menuitem"] { position: relative; }
+.cx-pm-on { margin-left: auto; color: var(--gx-ok, #16a34a); }
+.cx-pm-on .co-ic { width: 15px; height: 15px; }
+
+/* the section being read aloud */
+.co-prose section.cx-speaking { position: relative; }
+.co-prose section.cx-speaking::before { content: ""; position: absolute; left: -18px; top: 4px; bottom: 4px; width: 3px; border-radius: 3px; background: var(--g-accent, #4641ff); }
+@media (max-width: 760px) { .co-prose section.cx-speaking::before { left: -10px; } }
+.cx-player { position: fixed; z-index: 70; left: 24px; bottom: 24px; display: flex; align-items: center; gap: 4px; max-width: calc(100vw - 32px); padding: 6px 8px 6px 14px; border-radius: 16px; background: rgb(var(--surface-rgb)); border: 1px solid var(--line); box-shadow: 0 14px 40px rgba(0, 0, 0, .2); }
+.cx-player > .co-ic { width: 18px; height: 18px; color: var(--g-accent, #4641ff); flex: none; }
+.cx-pl-t { display: grid; min-width: 0; margin: 0 8px; } .cx-pl-t small { font-size: 11px; color: var(--mute); } .cx-pl-t b { font-size: 13.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 34ch; }
+.cx-player button { display: inline-grid; place-items: center; min-width: 36px; height: 36px; border: 0; border-radius: 10px; background: none; color: var(--fg); font: 700 12.5px var(--sans); cursor: pointer; }
+.cx-player button:hover { background: rgba(var(--ink-rgb), .08); } .cx-player button:disabled { opacity: .35; cursor: default; }
+.cx-player button .co-ic { width: 17px; height: 17px; }
+@media (pointer: coarse) { .cx-player button { min-width: 44px; height: 44px; } }
+/* on a phone it sits above the course's dock, across the screen */
+@media (max-width: 760px) { .cx-player { left: 12px; right: 12px; bottom: calc(96px + env(safe-area-inset-bottom)); } .cx-pl-t { flex: 1; } }
+@media print { .cx-selbar, .cx-sectools, .cx-player, .cx-hlnote { display: none !important; } mark.cx-hl { background: none; text-decoration: underline; } }
+
+/* Your notes: the drawer */
+.cx-nmine textarea { width: 100%; min-height: 96px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: transparent; color: var(--fg); font: inherit; resize: vertical; }
+.cx-nmine h3, .cx-nsec h3 { margin: 18px 0 8px; font-size: 14px; }
+.cx-nsec h3 a { color: var(--fg); text-decoration: none; } .cx-nsec h3 a:hover { text-decoration: underline; }
+.cx-nmark { display: inline-flex; align-items: center; gap: 4px; margin-left: 6px; font-size: 12px; font-weight: 600; color: #b98500; }
+.cx-nmark .co-ic { width: 13px; height: 13px; }
+.cx-nsec ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.cx-nrow { display: flex; align-items: flex-start; gap: 4px; }
+.cx-nsec ul { gap: 2px; }
+.cx-njump { flex: 1; min-width: 0; display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border: 0; border-radius: 10px; background: none; color: var(--fg); font: 14px/1.45 var(--sans); text-align: left; cursor: pointer; }
+.cx-ndel { flex: none; display: inline-grid; place-items: center; width: 32px; height: 32px; margin-top: 2px; border: 0; border-radius: 9px; background: none; color: var(--mute); cursor: pointer; opacity: 0; }
+.cx-ndel .co-ic { width: 15px; height: 15px; }
+.cx-nrow:hover .cx-ndel, .cx-ndel:focus-visible { opacity: 1; } .cx-ndel:hover { color: var(--gx-bad, #d93025); background: rgba(var(--ink-rgb), .06); }
+@media (hover: none) { .cx-ndel { opacity: .7; width: 40px; height: 40px; } }
+.cx-njump:hover { background: rgba(var(--ink-rgb), .05); }
+.cx-njump em { display: block; margin-top: 4px; font-style: normal; color: var(--mute); font-size: 13px; }
+.cx-nsw { flex: none; width: 10px; height: 10px; margin-top: 6px; border-radius: 50%; background: #ffd21f; }
+.cx-nsw.c-green { background: #34c759; } .cx-nsw.c-blue { background: #0a84ff; } .cx-nsw.c-pink { background: #ff378c; } .cx-nsw.c-none { background: var(--line); }
+.cx-nempty { display: flex; gap: 10px; margin-top: 18px; padding: 14px; border-radius: 12px; background: rgba(var(--ink-rgb), .04); font-size: 14px; color: var(--mute); }
+.cx-nempty .co-ic { width: 20px; height: 20px; flex: none; } .cx-nempty b { color: var(--fg); }
+.cx-nfoot { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+.cx-nall { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; } .cx-nall .co-ic { width: 16px; height: 16px; }
+.cx-quote { margin: 0 0 12px; padding: 8px 12px; border-left: 3px solid #ffd21f; border-radius: 0 10px 10px 0; background: rgba(var(--ink-rgb), .04); font-size: 14px; }
+.cx-quote.c-green { border-color: #34c759; } .cx-quote.c-blue { border-color: #0a84ff; } .cx-quote.c-pink { border-color: #ff378c; } .cx-quote.c-none { border-color: var(--line); }
+.cx-noteform textarea, .cx-cardform textarea { width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: transparent; color: var(--fg); font: inherit; resize: vertical; }
+.cx-cardform { display: grid; gap: 12px; } .cx-cardform label > span { display: block; margin-bottom: 4px; font-size: 13px; font-weight: 600; color: var(--mute); }
+
+/* your own questions, under Check yourself; your note under a diagram; the panel's formulas */
+.cx-asks { margin-top: 22px; padding: 14px 16px; border-radius: 14px; border: 1px dashed var(--line); }
+.cx-asks h4 { display: flex; align-items: center; gap: 6px; margin: 0 0 8px; font-size: 14.5px; } .cx-asks h4 .co-ic { width: 16px; height: 16px; }
+.cx-asks ol { margin: 0; padding-left: 20px; display: grid; gap: 10px; } .cx-asks p { margin: 0; }
+.cx-asks details { margin-top: 4px; font-size: 14px; color: var(--mute); } .cx-asks summary { cursor: pointer; color: var(--g-accent, #4641ff); font-weight: 600; }
+.cx-fignote { margin: 6px 0 0; padding: 8px 12px; border-radius: 10px; background: rgba(255, 205, 0, .14); font-size: 14px; }
+.cx-fignote b { margin-right: 6px; }
+.cx-pformulas { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.cx-pformulas li { display: grid; gap: 3px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; }
+.cx-pformulas code { font-size: 15px; } .cx-pformulas small { color: var(--mute); }
+.cx-pformulas a { justify-self: start; font-size: 12.5px; color: var(--g-accent, #4641ff); }
+/* on a phone the lesson dots under the strip would wrap to three rows of targets too small to tap: the dock's
+   Previous and Next do their job there */
+@media (max-width: 760px) { .cx-lbar .co-steps { display: none; } }
+
+/* the Reading menu's group headings */
+.cx-pm-h { margin-top: 10px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.cx-popmenu .cx-pm-h:first-child { margin-top: 6px; }
+/* the lesson dots under the strip: equal cells, so a second row isn't a few stretched bars */
+.cx-lbar .co-steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(24px, 1fr)); gap: 4px; row-gap: 6px; }
+@media (max-width: 760px) { .cx-lbar .co-steps { display: none; } }
+/* phones: a section heading keeps only its menu (the bookmark is in it) unless it's bookmarked; the Listen player
+   is one tidy row */
+@media (max-width: 760px) {
+  .cx-sectools .cx-secb[data-secmark][aria-pressed="false"] { display: none; }
+  .cx-player { padding: 4px 4px 4px 12px; gap: 0; } .cx-player > .co-ic { display: none; }
+  .cx-pl-t { margin: 0 4px 0 0; } .cx-pl-t small { white-space: nowrap; } .cx-pl-t b { max-width: none; }
+}

@@ -3,6 +3,8 @@
 // Two copies can drift (two devices, or offline use), so they are merged rather than overwritten: nothing
 // completed on either device is ever lost. Assessment attempts are left out: they have their own table.
 
+import { newer as newerRecord, trimHighlights } from "./reading.js";
+
 const later = (a, b) => (b && (!a || b > a) ? b : a);
 const union = (a = {}, b = {}, pick = (x, y) => x ?? y) => {
   const out = { ...a };
@@ -47,6 +49,9 @@ export function mergeProgress(local = {}, cloud = {}) {
     mocks,
     // bookmarks: + time when added, − time when removed; the latest change wins, so a removal isn't undone by the other copy
     marks: union(local.marks, cloud.marks, (x, y) => (Math.abs(y) > Math.abs(x) ? y : x)),
+    // section bookmarks work the same way; highlights (and their removal) keep the newer record of each
+    secmarks: union(local.secmarks, cloud.secmarks, (x, y) => (Math.abs(y) > Math.abs(x) ? y : x)),
+    hl: trimHighlights(union(local.hl, cloud.hl, newerRecord)),
     // recently viewed lessons: newest visit to each, newest first
     // where each lesson was being read (kit/course/course.js resumeSec): the newer position wins, so another device
     // picks up at the same section

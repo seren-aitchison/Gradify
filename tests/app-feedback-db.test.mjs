@@ -44,4 +44,7 @@ test("what the app sends as a lesson report is what the lesson_reports table acc
   // a question key the table can't hold is left off rather than refusing the report
   assert.equal(reportRow({ subject: "biology", lesson: "u01-01", question: "u01/01:Q3" }).question_id, null);
   assert.equal(reportRow({ subject: "Biology!", lesson: "u01-01" }), null);
+  // a report about one section names it in front of the learner's words
+  assert.equal(reportRow({ subject: "biology", lesson: "u01-01", section: "Genes  without a nucleus", note: "Plasmids are circular" }).note, "[Section: Genes without a nucleus] Plasmids are circular");
+  assert.equal(reportRow({ subject: "biology", lesson: "u01-01", section: "Rates" }).note, "[Section: Rates]");
 });
