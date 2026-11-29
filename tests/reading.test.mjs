@@ -42,6 +42,8 @@ test("highlights and section bookmarks: removal wins over an older copy, and bot
   // a note added later to the same highlight wins
   const C = structuredClone(M); putHighlight(C, "u01", "h2", { note: "learn this" }, 300);
   const H = highlightsOf(mergeProgress(M, C), "u01")[0]; assert.equal(H.note, "learn this"); assert.equal(H.q, "diffusion");
-  // removals are forgotten once old
-  assert.deepEqual(Object.keys(trimHighlights({ "a/1": { del: true, t: 0 }, "a/2": { q: "x", t: 0 } }, 100 * 864e5)), ["a/2"]);
+  // a removal is kept however old, so a device offline for months can't bring the highlight back
+  assert.deepEqual(Object.keys(trimHighlights({ "a/1": { del: true, t: 0 }, "a/2": { q: "x", t: 0 }, "a/3": null })), ["a/1", "a/2"]);
+  const stale = { hl: { "u01/h9": { q: "old", t: 1 } }, updated: 1 }, now = { hl: { "u01/h9": { del: true, t: 5 } }, updated: 9 };
+  assert.deepEqual(highlightsOf(mergeProgress(now, stale), "u01"), []);
 });

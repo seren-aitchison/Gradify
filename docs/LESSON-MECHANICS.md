@@ -20,8 +20,10 @@ One strip stays at the top while you read. It doesn't grow or move. It holds:
   section you're reading replaces the breadcrumb ("Genes without a nucleus").
 - **The lesson's actions,** labelled: **Notes · Flashcards · Questions · Bookmark · Schedule · Related.** Notes shows
   how many highlights, notes and bookmarked sections you have here.
-- **Reading** (Aa), a menu: Summary, Definitions, formulas and specification, Key points only, Listen, Focus mode,
-  Split screen, Text and reading settings, Search.
+- **Reading** (Aa), a menu in three groups, with each option's key shown as in the ••• menu:
+  - **Read it another way:** Key points only, Listen (L), Focus mode (F), Split screen (S).
+  - **Look something up:** Summary (R), Definitions and formulas (P), Search the course (/).
+  - **Text and reading settings.**
 - **•••**, the lesson's own menu: pin, save to a folder, tags, connections, schedule, note, share, history, report.
 
 When the strip is narrower, it gives up space in order. First the previous and next arrows go (they're also at the
@@ -47,7 +49,8 @@ A highlight is kept as its words and a few words on each side, not as a position
 lesson being edited or rewrapped, and lands on the right occurrence when the same words appear twice. Highlights sync
 with your account like the rest of your course progress. Removing one on one device removes it everywhere.
 
-**Annotations.** A highlight with a note shows the note beside the passage, a tap away. Each section's menu adds a
+**Annotations.** A highlight with a note gets a small note mark beside the passage. Hovering shows the note and
+tapping opens it; it doesn't break up the sentence. Each section's menu adds a
 note on the whole section. A diagram's own buttons add "Your note", shown under the diagram.
 
 **From a passage:**
@@ -63,7 +66,7 @@ flashcards. Your own questions also appear under Check yourself, with "Show what
 - every highlight and note, by section;
 - every bookmarked section.
 
-Each one jumps back to its place and flashes it. "Make flashcards from every highlight" turns them all into cards at
+Highlights are listed in reading order. Each one jumps back to its place and flashes it. "Make flashcards from every highlight" turns them all into cards at
 once.
 
 ## The features (201–230)
@@ -73,7 +76,7 @@ once.
 | 201 | Sticky lesson navigation | The action strip, and the reading rail's "On this page" |
 | 202 | Section jump navigation | The rail's section list, the outline, and links to any section (`#/lesson/u02-02/co-s3`) |
 | 203 | Section completion | Sections tick off in the rail as you read past them; the reading ring and "Read · Check · Recall · Complete" steps |
-| 204 | Section-level bookmarking | A bookmark on every section heading, listed in Notes and synced across devices |
+| 204 | Section-level bookmarking | A bookmark on every section heading (it appears when the section is pointed at) and in the section's menu; on a phone, the heading shows only the menu unless the section is bookmarked. Listed in Notes and synced across devices |
 | 205 | Lesson bookmarking | Bookmark in the strip (or **B**) |
 | 206 | Resume position | The exact place: the section and how far into it, kept as you settle (not on every scroll), synced; "Continue where you stopped" lands on the same lines |
 | 207 | Lesson notes | Your note on the lesson, in Notes; longer notes in Gradify Notes, linked to the lesson |

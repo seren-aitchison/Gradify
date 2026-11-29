@@ -3092,6 +3092,8 @@ details.cx-mod[open] > summary.cx-mt::before { transform: rotate(90deg); }
 .cx-lbar { container-type: inline-size; container-name: lbar; }
 /* the strip is read over moving text, so it's nearly opaque (the glass would let the page show through its labels) */
 .co.co-reading .cx-lbar.cx-lbar, :root .cx-lbar.cx-lbar { background: rgba(var(--surface-rgb), .95) !important; -webkit-backdrop-filter: blur(18px) saturate(1.3) !important; backdrop-filter: blur(18px) saturate(1.3) !important; }
+/* less transparency asked for: solid, and no blur */
+@media (prefers-reduced-transparency: reduce) { .co.co-reading .cx-lbar.cx-lbar, :root .cx-lbar.cx-lbar { background: rgb(var(--surface-rgb)) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; } }
 .cx-lrow:has(.cx-secname:not([hidden])) .cx-bc { display: none; }
 .cx-lrow .cx-secname:not([hidden]) { flex: 1 1 auto; max-width: none; min-width: 0; padding: 0 2px; background: none; color: var(--fg); font-weight: 650; font-size: 14px; }
 .cx-strip { gap: 2px; }
@@ -3118,15 +3120,13 @@ mark.cx-hl { color: inherit; border-radius: 3px; padding: 0 1px; cursor: pointer
 mark.cx-hl.c-yellow { background: rgba(255, 205, 0, .34); } mark.cx-hl.c-green { background: rgba(52, 199, 89, .26); }
 mark.cx-hl.c-blue { background: rgba(10, 132, 255, .22); } mark.cx-hl.c-pink { background: rgba(255, 55, 140, .22); }
 mark.cx-hl.c-none { background: none; cursor: default; }
-mark.cx-hl.has-note:not(.c-none) { box-shadow: inset 0 -2px 0 rgba(var(--ink-rgb), .35); }
 mark.cx-hl:focus-visible { outline: 2px solid var(--g-accent, currentColor); outline-offset: 2px; }
 mark.cx-hl.cx-flash { animation: cx-flash 1.8s ease; }
 @keyframes cx-flash { 0%, 60% { box-shadow: 0 0 0 4px rgba(255, 205, 0, .55); } 100% { box-shadow: none; } }
-.cx-hlnote { display: inline-flex; align-items: center; gap: 4px; max-width: 100%; margin: 0 0 0 4px; padding: 1px 8px 1px 5px; border: 1px solid var(--line); border-radius: 99px; background: rgba(var(--surface-rgb), .9); color: var(--mute); font: 500 12px/1.5 var(--sans); vertical-align: 1px; cursor: pointer; }
-.cx-hlnote .co-ic { width: 13px; height: 13px; flex: none; }
-.cx-hlnote span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 28ch; }
-.cx-hlnote:hover { color: var(--fg); border-color: rgba(var(--ink-rgb), .3); }
-@media (min-width: 1280px) { .co-read .co-prose section { position: relative; } }
+.cx-hlnote { display: inline-grid; place-items: center; width: 24px; height: 24px; margin: 0 1px 0 3px; padding: 0; border: 0; border-radius: 50%; background: rgba(var(--ink-rgb), .07); color: var(--mute); vertical-align: -5px; cursor: pointer; }
+.cx-hlnote .co-ic { width: 14px; height: 14px; }
+.cx-hlnote:hover, .cx-hlnote:focus-visible { color: var(--fg); background: rgba(var(--ink-rgb), .13); }
+
 
 /* the toolbar over a selection, or a highlight that's been tapped */
 .cx-selbar { position: fixed; z-index: 80; display: flex; align-items: center; gap: 2px; padding: 4px; border-radius: 14px; background: rgb(var(--surface-rgb)); color: var(--fg); border: 1px solid var(--line); box-shadow: 0 12px 34px rgba(0, 0, 0, .18), 0 2px 6px rgba(0, 0, 0, .08); }
@@ -3136,11 +3136,11 @@ mark.cx-hl.cx-flash { animation: cx-flash 1.8s ease; }
 .cx-selbar > button:hover, .cx-selbar > button:focus-visible { background: rgba(var(--ink-rgb), .08); }
 .cx-selbar .cx-seldel { color: var(--gx-bad, #d93025); }
 .cx-selc { display: inline-flex; gap: 4px; padding: 0 6px 0 4px; margin-right: 2px; border-right: 1px solid var(--line); }
-.cx-sw { width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgb(var(--surface-rgb)); box-shadow: 0 0 0 1px var(--line); cursor: pointer; padding: 0; }
-.cx-sw.c-yellow { background: #ffd21f; } .cx-sw.c-green { background: #34c759; } .cx-sw.c-blue { background: #0a84ff; } .cx-sw.c-pink { background: #ff378c; }
-.cx-sw[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--fg); }
-.cx-sw:focus-visible { outline: 2px solid var(--g-accent, currentColor); outline-offset: 2px; }
-@media (max-width: 560px) { .cx-selbar > button span { display: none; } .cx-selbar > button { padding: 0 9px; height: 40px; } }
+.cx-swatch { width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgb(var(--surface-rgb)); box-shadow: 0 0 0 1px var(--line); cursor: pointer; padding: 0; }
+.cx-swatch.c-yellow { background: #ffd21f; } .cx-swatch.c-green { background: #34c759; } .cx-swatch.c-blue { background: #0a84ff; } .cx-swatch.c-pink { background: #ff378c; }
+.cx-swatch[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--fg); }
+.cx-swatch:focus-visible { outline: 2px solid var(--g-accent, currentColor); outline-offset: 2px; }
+@media (max-width: 560px) { .cx-selbar > button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } .cx-selbar > button { padding: 0 9px; height: 40px; } }
 
 /* each section's heading: a bookmark and a menu, quiet until the section is pointed at (always faintly on touch) */
 .cx-sectools { display: inline-flex; gap: 2px; margin-left: 8px; vertical-align: middle; opacity: 0; transition: opacity .15s; }
@@ -3156,7 +3156,9 @@ mark.cx-hl.cx-flash { animation: cx-flash 1.8s ease; }
 .cx-pm-on .co-ic { width: 15px; height: 15px; }
 
 /* the section being read aloud */
-.co-prose section.cx-speaking { box-shadow: -14px 0 0 -10px var(--g-accent, #4641ff); }
+.co-prose section.cx-speaking { position: relative; }
+.co-prose section.cx-speaking::before { content: ""; position: absolute; left: -18px; top: 4px; bottom: 4px; width: 3px; border-radius: 3px; background: var(--g-accent, #4641ff); }
+@media (max-width: 760px) { .co-prose section.cx-speaking::before { left: -10px; } }
 .cx-player { position: fixed; z-index: 70; left: 24px; bottom: 24px; display: flex; align-items: center; gap: 4px; max-width: calc(100vw - 32px); padding: 6px 8px 6px 14px; border-radius: 16px; background: rgb(var(--surface-rgb)); border: 1px solid var(--line); box-shadow: 0 14px 40px rgba(0, 0, 0, .2); }
 .cx-player > .co-ic { width: 18px; height: 18px; color: var(--g-accent, #4641ff); flex: none; }
 .cx-pl-t { display: grid; min-width: 0; margin: 0 8px; } .cx-pl-t small { font-size: 11px; color: var(--mute); } .cx-pl-t b { font-size: 13.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 34ch; }
@@ -3176,14 +3178,20 @@ mark.cx-hl.cx-flash { animation: cx-flash 1.8s ease; }
 .cx-nmark .co-ic { width: 13px; height: 13px; }
 .cx-nsec ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .cx-nrow { display: flex; align-items: flex-start; gap: 4px; }
-.cx-njump { flex: 1; display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border: 1px solid var(--line); border-radius: 12px; background: none; color: var(--fg); font: 14px/1.45 var(--sans); text-align: left; cursor: pointer; }
+.cx-nsec ul { gap: 2px; }
+.cx-njump { flex: 1; min-width: 0; display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border: 0; border-radius: 10px; background: none; color: var(--fg); font: 14px/1.45 var(--sans); text-align: left; cursor: pointer; }
+.cx-ndel { flex: none; display: inline-grid; place-items: center; width: 32px; height: 32px; margin-top: 2px; border: 0; border-radius: 9px; background: none; color: var(--mute); cursor: pointer; opacity: 0; }
+.cx-ndel .co-ic { width: 15px; height: 15px; }
+.cx-nrow:hover .cx-ndel, .cx-ndel:focus-visible { opacity: 1; } .cx-ndel:hover { color: var(--gx-bad, #d93025); background: rgba(var(--ink-rgb), .06); }
+@media (hover: none) { .cx-ndel { opacity: .7; width: 40px; height: 40px; } }
 .cx-njump:hover { background: rgba(var(--ink-rgb), .05); }
 .cx-njump em { display: block; margin-top: 4px; font-style: normal; color: var(--mute); font-size: 13px; }
 .cx-nsw { flex: none; width: 10px; height: 10px; margin-top: 6px; border-radius: 50%; background: #ffd21f; }
 .cx-nsw.c-green { background: #34c759; } .cx-nsw.c-blue { background: #0a84ff; } .cx-nsw.c-pink { background: #ff378c; } .cx-nsw.c-none { background: var(--line); }
 .cx-nempty { display: flex; gap: 10px; margin-top: 18px; padding: 14px; border-radius: 12px; background: rgba(var(--ink-rgb), .04); font-size: 14px; color: var(--mute); }
 .cx-nempty .co-ic { width: 20px; height: 20px; flex: none; } .cx-nempty b { color: var(--fg); }
-.cx-nfoot { margin-top: 18px; }
+.cx-nfoot { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+.cx-nall { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; } .cx-nall .co-ic { width: 16px; height: 16px; }
 .cx-quote { margin: 0 0 12px; padding: 8px 12px; border-left: 3px solid #ffd21f; border-radius: 0 10px 10px 0; background: rgba(var(--ink-rgb), .04); font-size: 14px; }
 .cx-quote.c-green { border-color: #34c759; } .cx-quote.c-blue { border-color: #0a84ff; } .cx-quote.c-pink { border-color: #ff378c; } .cx-quote.c-none { border-color: var(--line); }
 .cx-noteform textarea, .cx-cardform textarea { width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: transparent; color: var(--fg); font: inherit; resize: vertical; }
@@ -3203,3 +3211,17 @@ mark.cx-hl.cx-flash { animation: cx-flash 1.8s ease; }
 /* on a phone the lesson dots under the strip would wrap to three rows of targets too small to tap: the dock's
    Previous and Next do their job there */
 @media (max-width: 760px) { .cx-lbar .co-steps { display: none; } }
+
+/* the Reading menu's group headings */
+.cx-pm-h { margin-top: 10px; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.cx-popmenu .cx-pm-h:first-child { margin-top: 6px; }
+/* the lesson dots under the strip: equal cells, so a second row isn't a few stretched bars */
+.cx-lbar .co-steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(24px, 1fr)); gap: 4px; row-gap: 6px; }
+@media (max-width: 760px) { .cx-lbar .co-steps { display: none; } }
+/* phones: a section heading keeps only its menu (the bookmark is in it) unless it's bookmarked; the Listen player
+   is one tidy row */
+@media (max-width: 760px) {
+  .cx-sectools .cx-secb[data-secmark][aria-pressed="false"] { display: none; }
+  .cx-player { padding: 4px 4px 4px 12px; gap: 0; } .cx-player > .co-ic { display: none; }
+  .cx-pl-t { margin: 0 4px 0 0; } .cx-pl-t small { white-space: nowrap; } .cx-pl-t b { max-width: none; }
+}

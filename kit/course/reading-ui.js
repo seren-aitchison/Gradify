@@ -22,6 +22,8 @@ const SKIP = "button:not(.co-term), svg, figure, .co-ixslot, .aq, .cx-sectools, 
 const plain = (s) => String(s ?? "").replace(/\*\*|`/g, "").trim();
 const short = (s, n = 90) => { const t = String(s ?? "").replace(/\s+/g, " ").trim(); return t.length > n ? `${t.slice(0, n - 1)}…` : t; };
 const newId = () => Math.random().toString(36).slice(2, 9);
+/** a hint shown the first time something happens on this device, then never again (the change speaks for itself) */
+const once = (key, show) => { try { if (localStorage.getItem(`gradify.hint.${key}`)) return; localStorage.setItem(`gradify.hint.${key}`, "1"); } catch { /* storage off: show it */ } show(); };
 
 /** the text of a section as the walker sees it, and its text nodes with their offsets */
 function textOf(sec) {
@@ -71,20 +73,20 @@ export function mountReading(ctx) {
       if (!marks.length) continue;
       marks[0].tabIndex = 0; marks[0].setAttribute("role", "button"); marks[0].setAttribute("aria-label", `Your highlight${h.note ? ", with a note" : ""}: ${short(h.q, 60)}`);
       // an annotation: the note sits in the margin beside the passage it's about, a tap away
-      if (h.note) marks.at(-1).insertAdjacentHTML("afterend", `<button type="button" class="cx-hlnote" data-hlnote="${esc(h.id)}" aria-label="Your note on this passage">${ic("notes")}<span>${esc(short(h.note, 120))}</span></button>`);
+      if (h.note) marks.at(-1).insertAdjacentHTML("afterend", `<button type="button" class="cx-hlnote" data-hlnote="${esc(h.id)}" title="${esc(short(h.note, 200))}" aria-label="Your note: ${esc(short(h.note, 200))}">${ic("notes")}</button>`);
     }
   }
 
   // ---------- the selection toolbar ----------
   const bar = document.createElement("div");
   bar.className = "cx-selbar"; bar.setAttribute("role", "toolbar"); bar.setAttribute("aria-label", "Highlight and use this passage"); bar.hidden = true;
-  const tools = (forMark) => `<span class="cx-selc">${COLOURS.map(([c, n]) => `<button type="button" class="cx-sw c-${c}" data-c="${c}" aria-label="${forMark ? `Make it ${n.toLowerCase()}` : `Highlight in ${n.toLowerCase()}`}" title="${n}"></button>`).join("")}</span>
-    <button type="button" data-do="note">${ic("notes")}<span>Note</span></button>
-    <button type="button" data-do="card">${ic("cards")}<span>Flashcard</span></button>
-    <button type="button" data-do="ask">${ic("target")}<span>Question</span></button>
-    <button type="button" data-do="save">${ic("inbox")}<span>Save</span></button>
-    <button type="button" data-do="listen" ${globalThis.speechSynthesis ? "" : "hidden"}>${ic("listen")}<span>Listen</span></button>
-    ${forMark ? `<button type="button" data-do="remove" class="cx-seldel">${ic("trash")}<span>Remove</span></button>` : ""}`;
+  const tools = (forMark) => `<span class="cx-selc">${COLOURS.map(([c, n]) => `<button type="button" class="cx-swatch c-${c}" data-c="${c}" aria-label="${forMark ? `Make it ${n.toLowerCase()}` : `Highlight in ${n.toLowerCase()}`}" title="${n}"></button>`).join("")}</span>
+    <button type="button" data-do="note" aria-label="Add a note">${ic("notes")}<span>Note</span></button>
+    <button type="button" data-do="card" aria-label="Make a flashcard">${ic("cards")}<span>Flashcard</span></button>
+    <button type="button" data-do="ask" aria-label="Make a practice question">${ic("target")}<span>Question</span></button>
+    <button type="button" data-do="save" aria-label="Save to a folder">${ic("inbox")}<span>Save</span></button>
+    <button type="button" data-do="listen" aria-label="Listen to it" ${globalThis.speechSynthesis ? "" : "hidden"}>${ic("listen")}<span>Listen</span></button>
+    ${forMark ? `<button type="button" data-do="remove" class="cx-seldel" aria-label="Remove the highlight">${ic("trash")}<span>Remove</span></button>` : ""}`;
   document.body.append(bar);
   let pending = null;   // { sec, a, b } for a fresh selection, or { hl } for a tapped highlight
   const place = (rect) => {
@@ -157,7 +159,7 @@ export function mountReading(ctx) {
   function noteFor(h) {
     const m = openModal({ title: h.note ? "Your note" : "Add a note", body: `<form class="cx-noteform"><blockquote class="cx-quote c-${esc(h.c || "yellow")}">${esc(short(h.q, 280))}</blockquote>
       <label><span class="sr-only">Your note</span><textarea name="note" rows="4" maxlength="2000" placeholder="In your own words: what it means, why it matters, what to remember">${esc(h.note || "")}</textarea></label></form>`,
-      actions: [...(h.note ? [{ label: "Delete note", run: () => { putHighlight(S, id, h.id, { note: "" }); changed(); paintHighlights(); } }] : []), { label: "Cancel" }, { label: "Save note", primary: true, run: () => { const v = m.box.querySelector("textarea").value.trim(); putHighlight(S, id, h.id, { note: v }); changed(); paintHighlights(); if (v) toast("Note kept with the passage. All your notes are under Notes.", { key: "hl-note" }); } }] });
+      actions: [...(h.note ? [{ label: "Delete note", run: () => { putHighlight(S, id, h.id, { note: "" }); changed(); paintHighlights(); paintFigureNotes(); } }] : []), { label: "Cancel" }, { label: "Save note", primary: true, run: () => { const v = m.box.querySelector("textarea").value.trim(); putHighlight(S, id, h.id, { note: v }); changed(); paintHighlights(); paintFigureNotes(); if (v) once("hl-note", () => toast("Note kept with the passage. All your notes are under Notes.", { key: "hl-note" })); } }] });
     setTimeout(() => m.box.querySelector("textarea")?.focus(), 40);
   }
   // a flashcard (question → the passage) or a practice question (explain it → the passage), into the learner's own
@@ -200,9 +202,10 @@ export function mountReading(ctx) {
   function openMenu(btn, sec) {
     menuFor = sec; menuBtn = btn;
     const item = (k, icon, b, s = "") => `<button type="button" role="menuitem" data-sm="${k}">${ic(icon)}<span><b>${b}</b>${s ? `<small>${s}</small>` : ""}</span></button>`;
-    menu.innerHTML = `<p class="gx-ram-h">${esc(secTitle(sec))}</p>${item("note", "notes", "Add a note", "On the whole section")}${globalThis.speechSynthesis ? item("listen", "listen", "Listen from here") : ""}${item("link", "link", "Copy a link to it")}${item("card", "cards", "Flashcard from it", "Its heading and first lines")}<hr class="gx-ram-sep">${item("report", "alert", "Report a problem", "Something wrong or unclear here")}`;
+    const on = sectionMarked(S, id, sec.id);
+    menu.innerHTML = `<p class="gx-ram-h">${esc(secTitle(sec))}</p>${item("mark", on ? "bookmarked" : "bookmark", on ? "Remove the bookmark" : "Bookmark this section", "Find it again under Notes")}${item("note", "notes", "Add a note", "On the whole section")}${globalThis.speechSynthesis ? item("listen", "listen", "Listen from here") : ""}${item("link", "link", "Copy a link to it")}${item("card", "cards", "Flashcard from it", "Its heading and first lines")}<hr class="gx-ram-sep">${item("report", "alert", "Report a problem", "Something wrong or unclear here")}`;
     const r = btn.getBoundingClientRect(); menu.hidden = false;
-    menu.style.position = "fixed"; menu.style.top = `${Math.round(Math.min(r.bottom + 6, innerHeight - menu.offsetHeight - 8))}px`; menu.style.left = `${Math.round(Math.max(8, Math.min(r.right - menu.offsetWidth, innerWidth - menu.offsetWidth - 8)))}px`;
+    menu.style.position = "fixed"; menu.style.top = `${Math.round(r.bottom + 6 + menu.offsetHeight > innerHeight - 8 ? Math.max(8, r.top - menu.offsetHeight - 6) : r.bottom + 6)}px`; menu.style.left = `${Math.round(Math.max(8, Math.min(r.right - menu.offsetWidth, innerWidth - menu.offsetWidth - 8)))}px`;
     btn.setAttribute("aria-expanded", "true"); menu.querySelector("[role=menuitem]")?.focus();
   }
   menu.addEventListener("keydown", (e) => {
@@ -212,7 +215,8 @@ export function mountReading(ctx) {
   menu.addEventListener("click", (e) => {
     const b = e.target.closest("[data-sm]"); if (!b || !menuFor) return;
     const sec = menuFor, t = secTitle(sec); closeMenu();
-    if (b.dataset.sm === "link") ctx.copyLink(href(sec.id), "Link to this section copied");
+    if (b.dataset.sm === "mark") prose.querySelector(`[data-secmark="${CSS.escape(sec.id)}"]`)?.click();
+    else if (b.dataset.sm === "link") ctx.copyLink(href(sec.id), "Link to this section copied");
     else if (b.dataset.sm === "listen") listen(sec);
     else if (b.dataset.sm === "report") report(t);
     else if (b.dataset.sm === "note") {
@@ -230,7 +234,7 @@ export function mountReading(ctx) {
   document.addEventListener("click", onDocClick); stops.push(() => document.removeEventListener("click", onDocClick));
   prose.addEventListener("click", (e) => {
     const m = e.target.closest("[data-secmark]");
-    if (m) { const on = !sectionMarked(S, id, m.dataset.secmark); markSection(S, id, m.dataset.secmark, on); changed(); m.setAttribute("aria-pressed", String(on)); m.innerHTML = ic(on ? "bookmarked" : "bookmark"); toast(on ? "Section bookmarked. Find it under Notes." : "Bookmark removed.", { key: "secmark" }); return; }
+    if (m) { const on = !sectionMarked(S, id, m.dataset.secmark); markSection(S, id, m.dataset.secmark, on); changed(); m.setAttribute("aria-pressed", String(on)); m.innerHTML = ic(on ? "bookmarked" : "bookmark"); if (on) once("secmark", () => toast("Section bookmarked. Find it under Notes.", { key: "secmark" })); return; }
     const b = e.target.closest("[data-secmenu]"); if (b) { e.stopPropagation(); if (!menu.hidden && menuBtn === b) closeMenu(); else openMenu(b, document.getElementById(b.dataset.secmenu)); }
   });
 
@@ -245,7 +249,7 @@ export function mountReading(ctx) {
       if (h?.note) (fig.querySelector("figcaption") || fig).insertAdjacentHTML("afterend", `<p class="cx-fignote"><b>Your note</b> ${esc(h.note)} <button type="button" class="gx-link" data-fignote="${esc(key)}">Edit</button></p>`);
     });
   }
-  main.addEventListener("click", (e) => {
+  const onFigNote = (e) => {
     const b = e.target.closest("[data-fignote]"); if (!b) return;
     const fig = b.closest(".gd") || b.closest("figure"), sec = fig?.closest("section[id^='co-s']"); if (!sec) return;
     const key = b.dataset.fignote, cap = short(fig.querySelector("figcaption")?.textContent || "This diagram", 140);
@@ -253,14 +257,16 @@ export function mountReading(ctx) {
     if (was) { noteFor(was); return; }
     const hid = newId(); putHighlight(S, id, hid, { sec: sec.id, fig: key, q: cap, c: "none" });
     noteFor({ id: hid, q: cap, c: "none" });
-  });
+  };
+  main.addEventListener("click", onFigNote); stops.push(() => main.removeEventListener("click", onFigNote));   // main outlives the lesson
 
   // ---------- listen: the lesson read aloud, a section at a time ----------
   let player = null, speaking = null, rate = Number(ctx.pref?.("listenRate") || 1);
   const sayable = (sec) => { const c = sec.cloneNode(true); c.querySelectorAll(SKIP).forEach((x) => x.remove()); return c.textContent.replace(/\s+/g, " ").trim(); };
   function speakText(text, onend) {
     const synth = globalThis.speechSynthesis; if (!synth || !text) return;
-    synth.cancel(); const u = new SpeechSynthesisUtterance(text.slice(0, 6000)); u.lang = "en-GB"; u.rate = rate; if (onend) u.onend = onend; synth.speak(u);
+    synth.cancel(); if (synth.paused) synth.resume();   // speech queued while paused would never start
+    const u = new SpeechSynthesisUtterance(text.slice(0, 6000)); u.lang = "en-GB"; u.rate = rate; if (onend) u.onend = onend; synth.speak(u);
   }
   function listen(from = sections()[0]) {
     if (!globalThis.speechSynthesis || !from) { toast("This browser can't read aloud."); return; }
@@ -301,13 +307,15 @@ export function mountReading(ctx) {
   function paintCount() { main.querySelectorAll("[data-strip-notes] .cx-sa-n").forEach((n) => { const c = count(); n.textContent = c || ""; n.hidden = !c; }); }
   function openNotes() {
     const hs = highlightsOf(S, id), marks = sectionMarksOf(S, id), bySec = new Map();
-    for (const h of hs) { if (!bySec.has(h.sec)) bySec.set(h.sec, []); bySec.get(h.sec).push(h); }
+    // in reading order: by where each passage is in its section (a diagram's or a section's note first)
+    const at = (h) => { const sec = document.getElementById(h.sec); if (!sec || h.fig || h.whole) return -1; return locate(textOf(sec).text, h)?.[0] ?? 1e9; };
+    for (const h of [...hs].sort((a, b) => at(a) - at(b))) { if (!bySec.has(h.sec)) bySec.set(h.sec, []); bySec.get(h.sec).push(h); }
     const order = sections().map((s) => s.id).filter((s) => bySec.has(s) || marks.some((m) => m.sec === s));
-    const row = (h) => `<li class="cx-nrow"><button type="button" class="cx-njump" data-go-hl="${esc(h.id)}"><span class="cx-nsw c-${esc(h.c || "yellow")}" aria-hidden="true"></span><span>${h.fig ? `<b>Diagram</b> ` : h.whole ? `<b>The whole section</b> ` : ""}${esc(short(h.q, 160))}${h.note ? `<em>${esc(h.note)}</em>` : ""}</span></button><button type="button" class="cx-ib" data-del-hl="${esc(h.id)}" aria-label="Remove">${ic("trash")}</button></li>`;
+    const row = (h) => `<li class="cx-nrow"><button type="button" class="cx-njump" data-go-hl="${esc(h.id)}"><span class="cx-nsw c-${esc(h.c || "yellow")}" aria-hidden="true"></span><span>${h.fig ? `<b>Diagram</b> ` : h.whole ? `<b>The whole section</b> ` : ""}${esc(short(h.q, 160))}${h.note ? `<em>${esc(h.note)}</em>` : ""}</span></button><button type="button" class="cx-ndel" data-del-hl="${esc(h.id)}" aria-label="Remove this highlight" title="Remove">${ic("trash")}</button></li>`;
     const body = `<section class="cx-nmine"><h3>Your note on this lesson</h3><textarea class="cx-nlesson" rows="4" maxlength="4000" placeholder="Anything about the lesson as a whole: what to come back to, what clicked">${esc(ctx.noteOf())}</textarea><p class="gx-note">Kept with the lesson, and in Gradify wherever it's linked. <a href="${esc(ctx.notesHref)}">Write longer notes in Gradify Notes</a></p></section>
       ${order.length ? order.map((s) => `<section class="cx-nsec"><h3><a href="#${esc(s)}" data-go-sec="${esc(s)}">${esc(secTitle(document.getElementById(s)))}</a>${marks.some((m) => m.sec === s) ? ` <span class="cx-nmark">${ic("bookmarked")} Bookmarked</span>` : ""}</h3>${bySec.has(s) ? `<ul>${bySec.get(s).map(row).join("")}</ul>` : ""}</section>`).join("")
         : `<p class="cx-nempty">${ic("highlight")}<span><b>Nothing highlighted yet.</b> Select any words in the lesson to highlight them, add a note, or turn them into a flashcard or a question.</span></p>`}
-      ${hs.some((h) => h.c !== "none") ? `<p class="cx-nfoot"><button type="button" class="btn btn-ghost lg btn-sm" data-all-cards><span>${ic("cards")} Make flashcards from every highlight</span></button></p>` : ""}`;
+      ${hs.some((h) => h.c !== "none") ? `<p class="cx-nfoot"><button type="button" class="gx-link cx-nall" data-all-cards>${ic("cards")} Make flashcards from all your highlights</button></p>` : ""}`;
     const d = openDrawer({ title: "Your notes", side: "right", label: `Your notes: ${l.title}`, body });
     const box = d.box || d.el;
     const ta = box.querySelector(".cx-nlesson"); let t = 0;
@@ -352,14 +360,16 @@ export function mountReading(ctx) {
  */
 export function popMenu(btn, title, items) {
   const menu = document.createElement("div"); menu.className = "gx-ram cx-popmenu"; menu.setAttribute("role", "menu"); menu.hidden = true;
+  menu.setAttribute("aria-label", title || btn.getAttribute("aria-label") || "Menu");
   document.body.append(menu);
   const list = () => (typeof items === "function" ? items() : items).filter(Boolean);
   const close = (refocus) => { if (menu.hidden) return; menu.hidden = true; btn.setAttribute("aria-expanded", "false"); if (refocus) btn.focus(); };
   const open = () => {
     const xs = list();
-    menu.innerHTML = `<p class="gx-ram-h">${esc(title)}</p>${xs.map((x, i) => (x === "-" ? `<hr class="gx-ram-sep">` : `<button type="button" role="${x.pressed == null ? "menuitem" : "menuitemcheckbox"}" ${x.pressed == null ? "" : `aria-checked="${x.pressed}"`} data-i="${i}">${ic(x.icon)}<span><b>${esc(x.label)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ""}</span>${x.pressed ? `<span class="cx-pm-on" aria-hidden="true">${ic("check")}</span>` : ""}</button>`)).join("")}`;
+    // "-" is a divider; a string is a group's heading; a key shows as the ••• menu shows its keys
+    menu.innerHTML = `${title ? `<p class="gx-ram-h">${esc(title)}</p>` : ""}${xs.map((x, i) => (x === "-" ? `<hr class="gx-ram-sep">` : typeof x === "string" ? `<p class="gx-ram-h cx-pm-h" role="presentation">${esc(x)}</p>` : `<button type="button" role="${x.pressed == null ? "menuitem" : "menuitemcheckbox"}" ${x.pressed == null ? "" : `aria-checked="${x.pressed}"`} ${x.key ? `aria-keyshortcuts="${esc(x.key)}"` : ""} data-i="${i}">${ic(x.icon)}<span><b>${esc(x.label)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ""}</span>${x.pressed ? `<span class="cx-pm-on" aria-hidden="true">${ic("check")}</span>` : x.key ? `<kbd aria-hidden="true">${esc(x.key.toUpperCase())}</kbd>` : ""}</button>`)).join("")}`;
     menu.hidden = false; const r = btn.getBoundingClientRect();
-    menu.style.position = "fixed"; menu.style.top = `${Math.round(Math.min(r.bottom + 6, innerHeight - menu.offsetHeight - 8))}px`; menu.style.left = `${Math.round(Math.max(8, Math.min(r.right - menu.offsetWidth, innerWidth - menu.offsetWidth - 8)))}px`;
+    menu.style.position = "fixed"; menu.style.top = `${Math.round(r.bottom + 6 + menu.offsetHeight > innerHeight - 8 ? Math.max(8, r.top - menu.offsetHeight - 6) : r.bottom + 6)}px`; menu.style.left = `${Math.round(Math.max(8, Math.min(r.right - menu.offsetWidth, innerWidth - menu.offsetWidth - 8)))}px`;
     btn.setAttribute("aria-expanded", "true"); menu.querySelector("[data-i]")?.focus();
     menu.onclick = (e) => { const b = e.target.closest("[data-i]"); if (!b) return; close(true); xs[Number(b.dataset.i)]?.run?.(); };
   };

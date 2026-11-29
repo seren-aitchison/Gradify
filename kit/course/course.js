@@ -236,7 +236,8 @@ export function mountCourse(root, cfg) {
       const s = await store(); if (s.mode !== "cloud" || !s.getCourseProgress) return;
       const cloud = await s.getCourseProgress(cfg.slug);
       const before = JSON.stringify(cloudCopy(S));
-      if (cloud) S = mergeProgress(S, cloud);
+      // in place, so whatever holds the state (the reading layer of an open lesson) keeps writing to the same object
+      if (cloud) Object.assign(S, mergeProgress(S, cloud));
       // answers made on other devices, so mastery, Revisit and Your plan see every one
       let added = 0;
       try { const mine = (await s.listAttempts(400)).filter((a) => a.subject === cfg.slug), n = S.attempts.length; S.attempts = mergeAttempts(S.attempts, mine); added = S.attempts.length - n; } catch { /* attempts table not set up yet */ }
@@ -1911,18 +1912,21 @@ export function mountCourse(root, cfg) {
     main.querySelector("[data-strip-notes]")?.addEventListener("click", () => reading?.openNotes());
     main.querySelector("[data-strip-sched]")?.addEventListener("click", () => runResourceAction("schedule", lessonRes(l), { store, app: appHref }));
     main.querySelector("[data-strip-related]")?.addEventListener("click", () => relatedTopics());
-    viewMenu?.stop(); viewMenu = popMenu(main.querySelector("[data-strip-view]"), "Reading", () => {
+    viewMenu?.stop(); viewMenu = popMenu(main.querySelector("[data-strip-view]"), "", () => {
       const compact = Boolean(main.querySelector(".co-lesson.gx-compact"));
+      // grouped by what the learner wants: to read it another way, to look something up, or to change the text
       return [
-        N ? { icon: "notes", label: "Summary", sub: "The key ideas on one page (R)", run: () => revisionNotes() } : null,
-        { icon: "inbox", label: "Definitions, formulas and specification", sub: "The lesson panel (P)", run: () => lessonPanel() },
-        main.querySelector(".co-viewbar") ? { icon: "grid", label: "Key points only", sub: "Less detail: the first lines, lists and key ideas", pressed: compact, run: () => main.querySelector(`.co-viewbar [data-v="${compact ? "full" : "compact"}"]`)?.click() } : null,
+        "Read it another way",
+        main.querySelector(".co-viewbar") ? { icon: "grid", label: "Key points only", sub: "The first lines, lists and key ideas", pressed: compact, run: () => main.querySelector(`.co-viewbar [data-v="${compact ? "full" : "compact"}"]`)?.click() } : null,
+        globalThis.speechSynthesis && N ? { icon: "listen", label: "Listen", sub: "Read aloud, a section at a time", key: "l", run: () => reading?.listen(curReadSec()) } : null,
+        { icon: "expand", label: "Focus mode", sub: "Just the lesson", key: "f", pressed: focusOn(), run: () => setFocus(!focusOn()) },
+        N && (nQ || N.cards.length) && splitFits() ? { icon: "split", label: "Split screen", sub: "Notes beside questions", key: "s", pressed: splitOn(), run: () => setSplit(!splitOn()) } : null,
+        "Look something up",
+        N ? { icon: "notes", label: "Summary", sub: "The key ideas on one page", key: "r", run: () => revisionNotes() } : null,
+        { icon: "inbox", label: "Definitions and formulas", sub: "With the specification it covers", key: "p", run: () => lessonPanel() },
+        { icon: "search", label: "Search the course", key: "/", run: () => palette.open() },
         "-",
-        globalThis.speechSynthesis && N ? { icon: "listen", label: "Listen", sub: "Read aloud, a section at a time (L)", run: () => reading?.listen(curReadSec()) } : null,
-        { icon: "expand", label: "Focus mode", sub: "Just the lesson (F)", pressed: focusOn(), run: () => setFocus(!focusOn()) },
-        N && (nQ || N.cards.length) && splitFits() ? { icon: "split", label: "Split screen", sub: "Notes beside questions (S)", pressed: splitOn(), run: () => setSplit(!splitOn()) } : null,
         { icon: "text", label: "Text and reading settings", sub: "Size, font, spacing, line focus", run: () => import("../core/access-panel.js").then((m) => m.openAccessPanel(main.querySelector("[data-strip-view]"))) },
-        { icon: "search", label: "Search the course", sub: "/", run: () => palette.open() },
       ];
     });
     retitle(lessonRes(l).rid, l.title);   // a lesson renamed in the course: what links to it says the new name
@@ -1930,16 +1934,6 @@ export function mountCourse(root, cfg) {
     paintDock("lesson", l, prev && byId[prev.id], next && byId[next.id]);
     freshTree(true);
     wireReading(id, nQ, N, prev && byId[prev.id], next && byId[next.id]);
-    // the learner's own layer: highlights and their notes, cards and questions from a passage, section bookmarks and
-    // menus, diagram notes, Listen (kit/course/reading-ui.js)
-    reading?.stop(); reading = N ? mountReading({
-      main, S, save, lesson: l, N, store, toast, organise: organiseDialog, copyLink, jumpTo,
-      resource: (r) => makeResource(r.rid, r), href: (sec) => `${coursePath}#/lesson/${id}/${sec}`,
-      report: (section) => reportDialog({ ...lessonRes(l), title: `${l.title}: ${section}` }, { ...reportCtx(l), section }),
-      addCards: (cards) => addOwnCards(l, cards), noteOf: () => noteOf(lessonRes(l).rid), setNote: (t) => setNote(lessonRes(l), t),
-      notesHref: `${appHref}#/notes/from/${encodeURIComponent(lessonRes(l).rid)}?t=${encodeURIComponent(l.title)}`,
-      pref: (k) => pref(cfg.slug, k), setPref: (k, v) => setPref(cfg.slug, k, v),
-    }) : null;
     setTimeout(() => paintRings({ steps: stepsDone() }), 400);
     if (N) wireMaps(main, N, mapOpts(l));
     main.querySelectorAll("[data-cards]").forEach((b) => b.addEventListener("click", async () => { if (await gate("flashcards", `${cfg.slug}:${l.id}`, { store })) flashcards(N.cards, l, N); }));
@@ -1952,6 +1946,17 @@ export function mountCourse(root, cfg) {
       sectionFold?.stop(); sectionFold = wireSections(prose, { scope: cfg.slug, key: `shut:${id}`, allBtn: main.querySelector("[data-secall]") });
       wireDensity(main.querySelector(".co-viewbar"), { target: main.querySelector(".co-lesson"), scope: cfg.slug, key: "compact", onChange: (v) => { const n = main.querySelector(".co-compactnote"); if (n) n.hidden = v !== "compact"; } });
     }
+    // (after the sections fold, so each heading's own tools sit beside its fold button rather than inside it)
+    // the learner's own layer: highlights and their notes, cards and questions from a passage, section bookmarks and
+    // menus, diagram notes, Listen (kit/course/reading-ui.js)
+    reading?.stop(); reading = N ? mountReading({
+      main, S, save, lesson: l, N, store, toast, organise: organiseDialog, copyLink, jumpTo,
+      resource: (r) => makeResource(r.rid, r), href: (sec) => `${coursePath}#/lesson/${id}/${sec}`,
+      report: (section) => reportDialog({ ...lessonRes(l), title: `${l.title}: ${section}` }, { ...reportCtx(l), section }),
+      addCards: (cards) => addOwnCards(l, cards), noteOf: () => noteOf(lessonRes(l).rid), setNote: (t) => setNote(lessonRes(l), t),
+      notesHref: `${appHref}#/notes/from/${encodeURIComponent(lessonRes(l).rid)}?t=${encodeURIComponent(l.title)}`,
+      pref: (k) => pref(cfg.slug, k), setPref: (k, v) => setPref(cfg.slug, k, v),
+    }) : null;
     { const sw = main.querySelector("#co-next"); if (sw) wireActions(sw, res); ctxBar?.stop(); ctxBar = mountContextBar(root, res, { label: l.title, hideWhen: sw, after: Infinity }); }
     main.querySelector("[data-revnotes]")?.addEventListener("click", () => revisionNotes());
     main.querySelector("[data-split]")?.addEventListener("click", () => setSplit(!splitOn()));
@@ -3099,7 +3104,10 @@ export function mountCourse(root, cfg) {
       if (sec) setTimeout(() => {
         const el = document.getElementById(sec); if (!el) return;
         for (let d = el.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true;
-        scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90, behavior: "instant" });
+        // Continue learning lands on the same lines (how far into the section, S.pos f); a section link, on its heading
+        const f = how === "resume" && S.pos?.[arg]?.sec === sec ? Number(S.pos[arg].f) || 0 : 0;
+        const into = f > 0 ? Math.max(0, f * el.getBoundingClientRect().height - innerHeight * 0.3 + 90) : 0;
+        scrollTo({ top: el.getBoundingClientRect().top + scrollY - 90 + into, behavior: "instant" });
         // Continue learning lands on the section you were reading, and says so (one tap back to the top)
         const name = root.querySelector(`.co-toc a[data-jump="${sec}"]`)?.textContent || el.querySelector("h2, h3, h4")?.textContent || "";
         if (how === "resume") toast(`Picked up where you left off${name ? `: <b>${esc(name.trim())}</b>` : ""}`, { key: "resume", icon: "play", action: { label: "Start from the top", run: () => scrollTo({ top: 0 }) } });

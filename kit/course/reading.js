@@ -72,7 +72,10 @@ export function markSection(S, lesson, sec, on, now = Date.now()) { S.secmarks |
 
 /** the newer of two records of the same thing (a highlight or its removal) */
 export const newer = (x, y) => ((y?.t || 0) > (x?.t || 0) ? y : x);
-/** removed highlights are forgotten after 90 days: by then every device has seen the removal */
-export function trimHighlights(hl = {}, now = Date.now()) {
-  return Object.fromEntries(Object.entries(hl).filter(([, v]) => !(v?.del && now - (v.t || 0) > 90 * 864e5)));
+/**
+ * The highlight record as kept. A removal is kept for good (a few bytes each): a device that's been offline for months
+ * must still see it, or its old copy would bring the highlight back. Only empty entries are dropped.
+ */
+export function trimHighlights(hl = {}) {
+  return Object.fromEntries(Object.entries(hl).filter(([, v]) => v && typeof v === "object"));
 }
