@@ -69,7 +69,8 @@ import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCs
 import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED } from "../data/learner-state.js";
 import { renderCollections, tagDialog } from "./collections-view.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
-import { mountPathwayBar, pathwaysPanel } from "../ui/workflow.js";
+import { mountPathwayBar, pathwaysPanel, clearPathways } from "../ui/workflow.js";
+import { clearSearchMemory } from "../search/memory.js";
 import { encodeTest } from "../assess/target-test.js";
 import { clearDrafts, autosave, validate, conditional, wireTimeShortcuts, wireDateShortcuts, templates, valuesOf, combobox, chipSelect, nextQuarter, addMinutes, DURATIONS } from "../ui/forms.js";
 import { learningContext, prefill, nextQuestion, dismissedQuestions, dismissQuestion, BOARD_NAMES } from "../data/context.js";
@@ -1956,8 +1957,8 @@ async function renderAccount() {
   // signing out forgets this device's recent and saved searches too, so the next person on it doesn't see them
   // this device's personal leftovers go first, so the reload that follows sign-out can't leave any behind
   $("#signout")?.addEventListener("click", async () => {
-    const [mem, wf] = await Promise.all([import("../search/memory.js"), import("../ui/workflow.js")]);
-    mem.clearSearchMemory(); clearDrafts(); wf.clearPathways();
+    // static imports: nothing to fetch here, so a failed load can never stop sign-out
+    clearSearchMemory(); clearDrafts(); clearPathways();
     await store.signOut(); location.reload();
   });
 }
