@@ -87,6 +87,11 @@ test("importing: CSV with a header, Anki and Quizlet exports, and plain lines", 
   const qa = "Q: What is a cell?\nA: The basic unit of life\nQ: What is a tissue?\nA: Cells working together\n";
   assert.equal(toCards(parseRows(qa)).cards.length, 2);
   assert.deepEqual(splitDelimited('a,"b\nc"\n'), [["a", "b\nc"]]);
+  // plain text keeps its symbols; a topic column keeps its whole name; a tags column gives its first tag
+  const sym = toCards(parseRows("Front,Back,Topic\nIs 2 < 3 and 5 > 4?,Yes,Cell structure\n2+2,4,Cell division\n2-2,0,Cell division\n"));
+  assert.deepEqual(sym.cards.map((c) => [c.front, c.topic]), [["Is 2 < 3 and 5 > 4?", "Cell structure"], ["2+2", "Cell division"], ["2-2", "Cell division"]]);
+  assert.equal(duplicates(sym.cards, []).inFile.length, 0);
+  assert.equal(toCards(parseRows("Front,Back,Tags\nA,B,bio cells\n")).cards[0].topic, "bio");
 });
 
 test("importing: lines left out say why, duplicates are found, and work is done in resumable batches", () => {

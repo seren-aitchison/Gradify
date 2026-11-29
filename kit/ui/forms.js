@@ -1,8 +1,8 @@
 // Forms that don't get in the way (docs/FORMS.md): every Gradify form can use these, one line each.
 //
-//   const d = autosave(form, "goal:new", { status })   drafts saved as you type (and shown: Unsaved → Saving… → Draft
-//                                                       saved), offered back after a reload or leaving the page
-//                                                       ("Restore your draft from 10:42?"), cleared on submit: d.clear()
+//   const d = autosave(form, "goal:new")              drafts kept quietly as you type, and put back by themselves
+//                                                       after a reload ("Picked up where you left off · Start
+//                                                       fresh"); cleared on submit: d.clear(). { status } shows state
 //   validate(form, { rules })                           friendly messages under each field as it's left, and on submit
 //                                                       the first problem focused: "Choose a day", not "Invalid input"
 //   conditional(form)                                   <div data-show-if="kind=habit"> shows only when it applies
@@ -10,8 +10,8 @@
 //                                                       school · Evening, as chips beside the field
 //   combobox(select)                                    a long <select> becomes a searchable, keyboard-friendly list
 //   chipSelect(el, { options, value, onChange })        pick several (topics, tags, sets) as removable chips
-//   templates(form, "plan-block")                       "Save as a template" and "Use a template" for forms filled
-//                                                       the same way again and again
+//   templates(form, "plan-block")                       quick picks: one tap fills the form the way it was filled
+//                                                       before ("Evening chemistry · 19:00 · 45 min")
 //
 // The pure parts (dates, times, messages, conditions, drafts) are tested in tests/forms.test.mjs.
 import { esc, ensureStyles, readJson, writeJson } from "./store.js";
@@ -95,6 +95,10 @@ export function shows(cond, values) {
 
 // ---------- drafts (pure parts) ----------
 const DRAFTS = "gradify.drafts", MAX_DRAFTS = 30, DRAFT_DAYS = 14;
+/** forget every draft on this device, and the import kept part-way: on sign-out, so the next person can't open them */
+export function clearDrafts() {
+  for (const k of [DRAFTS, "gradify.importJob"]) { try { localStorage.removeItem(k); } catch { /* storage unavailable */ } }
+}
 /** keep a draft (pure over the record): newest first, at most 30, none older than 14 days */
 export function putDraft(rec = {}, key, values, now = Date.now()) {
   const out = { ...rec, [key]: { v: values, t: now } };
@@ -142,10 +146,11 @@ const when = (t) => { const m = Math.round((Date.now() - t) / 6e4); return m < 1
 export function autosave(form, key, o = {}) {
   ensureStyles();
   const start = o.start || valuesOf(form);
-  const pill = o.status || Object.assign(document.createElement("span"), { className: "gx-fstate" });
-  if (!o.status) (form.querySelector(".row-actions, .gx-factions, [data-form-actions]") || form).append(pill);
-  pill.setAttribute("role", "status"); pill.setAttribute("aria-live", "polite");
-  const show = (state, t) => { pill.dataset.state = state; pill.innerHTML = state === "saving" ? `${uiIcon("cloud")}<span>Saving draft…</span>` : state === "saved" ? `${uiIcon("check")}<span>Draft saved ${when(t)}</span>` : state === "unsaved" ? `${uiIcon("edit")}<span>Unsaved changes</span>` : state === "failed" ? `${uiIcon("alert")}<span>Couldn't keep a draft on this device</span>` : ""; };
+  // drafts stay out of sight: no state pill unless the form asks for one (o.status, or indicator: true)
+  const pill = o.status || (o.indicator ? Object.assign(document.createElement("span"), { className: "gx-fstate" }) : null);
+  if (pill && !o.status) (form.querySelector(".row-actions, .gx-factions, [data-form-actions]") || form).append(pill);
+  pill?.setAttribute("role", "status"); pill?.setAttribute("aria-live", "polite");
+  const show = (state, t) => { if (!pill) return; pill.dataset.state = state; pill.innerHTML = state === "saving" ? `${uiIcon("cloud")}<span>Saving draft…</span>` : state === "saved" ? `${uiIcon("check")}<span>Draft saved ${when(t)}</span>` : state === "unsaved" ? `${uiIcon("edit")}<span>Unsaved changes</span>` : state === "failed" ? `${uiIcon("alert")}<span>Couldn't keep a draft on this device</span>` : ""; };
   let timer = 0, done = false;
   const save = () => {
     if (done) return;
@@ -158,23 +163,22 @@ export function autosave(form, key, o = {}) {
   const onEdit = () => { if (done) return; show("unsaved"); clearTimeout(timer); timer = setTimeout(save, 600); };
   form.addEventListener("input", onEdit); form.addEventListener("change", onEdit);
   // leaving the page or the tab mid-way keeps what's there
-  const flush = () => { if (!done && pill.dataset.state === "unsaved") { clearTimeout(timer); save(); } };
+  const flush = () => { if (!done) { clearTimeout(timer); save(); } };
   addEventListener("pagehide", flush); document.addEventListener("visibilitychange", flush);
   addEventListener("hashchange", flush, { once: true });
-  // an earlier draft of this same form: offered, never forced
+  // an earlier draft of this same form comes straight back, with one quiet line to start fresh instead
   const was = drafts()[key];
   if (was && worthKeeping(was.v, start) && JSON.stringify(was.v) !== JSON.stringify(valuesOf(form))) {
-    const bar = document.createElement("div"); bar.className = "gx-draftbar"; bar.setAttribute("role", "status");
-    bar.innerHTML = `${uiIcon("undo")}<span>You have a draft from ${esc(when(was.t))}.</span><button type="button" class="btn btn-ghost btn-sm" data-restore>Restore it</button><button type="button" class="gx-link" data-discard>Discard</button>`;
-    form.prepend(bar);
-    bar.addEventListener("click", (e) => {
-      if (e.target.closest("[data-restore]")) { fill(form, was.v); o.onRestore?.(was.v); bar.remove(); show("saved", was.t); form.querySelector("input:not([type=hidden]), textarea, select")?.focus(); }
-      else if (e.target.closest("[data-discard]")) { dropDraft(key); bar.remove(); }
-    });
+    fill(form, was.v); o.onRestore?.(was.v);
+    const note = document.createElement("p"); note.className = "gx-draftnote"; note.setAttribute("role", "status");
+    note.innerHTML = `${uiIcon("undo")}<span>Picked up where you left off ${esc(when(was.t))}.</span><button type="button" class="gx-link" data-fresh>Start fresh</button>`;
+    (form.querySelector("[data-draft-note]") || form).prepend(note);
+    note.querySelector("[data-fresh]").addEventListener("click", () => { dropDraft(key); fill(form, start); o.onRestore?.(start); note.remove(); form.querySelector("input:not([type=hidden]), textarea, select")?.focus(); });
+    setTimeout(() => { note.classList.add("fade"); }, 12000);
   }
   return {
     /** the form was submitted (or cancelled for good): the draft goes */
-    clear() { done = true; clearTimeout(timer); dropDraft(key); show(""); removeEventListener("pagehide", flush); document.removeEventListener("visibilitychange", flush); },
+    clear() { done = true; clearTimeout(timer); dropDraft(key); show(""); form.querySelector(".gx-draftnote")?.remove(); removeEventListener("pagehide", flush); document.removeEventListener("visibilitychange", flush); },
     save, show,
   };
 }
@@ -220,7 +224,7 @@ export function conditional(form) {
 
 function chipsBeside(input, list, { label, onPick }) {
   ensureStyles();
-  const box = document.createElement("div"); box.className = "gx-fchips"; box.setAttribute("role", "group"); box.setAttribute("aria-label", label);
+  const box = document.createElement("div"); box.className = "gx-sugg"; box.setAttribute("role", "group"); box.setAttribute("aria-label", label);
   const paint = (items) => { box.innerHTML = items.map(([l, v]) => `<button type="button" data-v="${esc(v)}" aria-pressed="${input.value === v}">${esc(l)}</button>`).join(""); };
   paint(list());
   box.addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b) return; input.value = b.dataset.v; input.dispatchEvent(new Event("input", { bubbles: true })); input.dispatchEvent(new Event("change", { bubbles: true })); onPick?.(b.dataset.v); paint(list()); });
@@ -321,24 +325,28 @@ const TPL = "gradify.formTemplates";
 export const formTemplates = (kind) => readJson(TPL, {})[kind] || [];
 export function saveFormTemplate(kind, name, values) { const all = readJson(TPL, {}); const list = (all[kind] || []).filter((t) => t.name !== name); all[kind] = [{ name: String(name).slice(0, 60), values, t: Date.now() }, ...list].slice(0, 12); return writeJson(TPL, all); }
 export function deleteFormTemplate(kind, name) { const all = readJson(TPL, {}); all[kind] = (all[kind] || []).filter((t) => t.name !== name); writeJson(TPL, all); }
-export function templates(form, kind, { omit = [], onApply = null } = {}) {
+export function templates(form, kind, { omit = [], onApply = null, describe = (v) => v.title || "", host = null } = {}) {
   ensureStyles();
-  const bar = document.createElement("div"); bar.className = "gx-ftpl";
+  // "quick picks": the ways this form is usually filled, one tap each; remembering one appears only once there's
+  // something worth remembering
+  const bar = document.createElement("div"); bar.className = "gx-picks";
   const paint = () => {
-    const list = formTemplates(kind);
-    bar.innerHTML = `${list.length ? `<span>Use:</span>${list.map((t, i) => `<span class="gx-ftc"><button type="button" class="gx-chip" data-use="${i}">${esc(t.name)}</button><button type="button" class="gx-ftx" data-del="${i}" aria-label="Forget the template ${esc(t.name)}">${uiIcon("close")}</button></span>`).join("")}` : ""}<button type="button" class="gx-link" data-save>${uiIcon("bookmark")}Save as a template</button>`;
+    const list = formTemplates(kind), v = valuesOf(form), filled = worthKeeping(v, {}) && String(v.title || "").trim();
+    bar.innerHTML = `${list.length ? `<span class="gx-picks-k">Quick picks</span>${list.map((t, i) => `<span class="gx-pick"><button type="button" data-use="${i}" title="${esc(describe(t.values))}">${esc(t.name)}</button><button type="button" class="gx-pickx" data-del="${i}" aria-label="Forget the quick pick ${esc(t.name)}">${uiIcon("close")}</button></span>`).join("")}` : ""}${filled ? `<button type="button" class="gx-link gx-picks-save" data-save>${uiIcon("plus")}Remember as a quick pick</button>` : ""}`;
+    bar.hidden = !bar.innerHTML;
   };
   paint();
+  form.addEventListener("input", paint); form.addEventListener("change", paint);
   bar.addEventListener("click", (e) => {
     const list = formTemplates(kind);
-    const u = e.target.closest("[data-use]"); if (u) { const t = list[Number(u.dataset.use)]; fill(form, t.values); onApply?.(t.values); return; }
+    const u = e.target.closest("[data-use]"); if (u) { const t = list[Number(u.dataset.use)]; fill(form, t.values); onApply?.(t.values); paint(); return; }
     const d = e.target.closest("[data-del]"); if (d) { deleteFormTemplate(kind, list[Number(d.dataset.del)].name); paint(); return; }
     if (e.target.closest("[data-save]")) {
       const v = valuesOf(form); for (const k of omit) delete v[k];
-      const name = prompt("Name this template", v.title || ""); if (!name) return;
+      const name = prompt("Name this quick pick", v.title || ""); if (!name) return;
       saveFormTemplate(kind, name.trim(), v); paint();
     }
   });
-  form.prepend(bar);
+  (host || form).append(bar);
   return { repaint: paint };
 }

@@ -103,13 +103,20 @@ test("the RLS audit flags tables without RLS, without policies, readable by anon
 
 test("the RLS audit's query ignores restrictive policies (they only narrow), and names the two tables shared by design", async () => {
   const { RLS_AUDIT } = await import("../scripts/supabase-admin.mjs");
-  assert.equal((RLS_AUDIT.match(/p\.permissive = 'PERMISSIVE'/g) || []).length, 2);
+  assert.equal((RLS_AUDIT.match(/p\.permissive = 'PERMISSIVE'/g) || []).length, 4);
   const out = judgeRls([
     { table: "chat_messages", rls: true, learner_owned: true, policies: 3, anon_can_read: false, policy_not_owner_scoped: true },
     { table: "chat_messages", rls: true, learner_owned: true, policies: 3, anon_can_read: true, policy_not_owner_scoped: true },
   ]);
   assert.equal(out[0].ok, true); assert.match(out[0].note, /shared by design/);
   assert.equal(out[1].ok, false, "shared by design never excuses signed-out access");
+  // shared reading is fine; shared changing (anyone may delete anyone's messages) is not; only permissive policies grant access
+  const more = judgeRls([
+    { table: "chat_messages", rls: true, learner_owned: true, policies: 3, permissive_policies: 3, anon_can_read: false, policy_not_owner_scoped: true, change_not_owner_scoped: true },
+    { table: "cards", rls: true, learner_owned: true, policies: 1, permissive_policies: 0, anon_can_read: false, policy_not_owner_scoped: false },
+  ]);
+  assert.equal(more[0].ok, false); assert.match(more[0].problems.join(), /change policy/);
+  assert.equal(more[1].ok, false); assert.match(more[1].problems.join(), /no permissive policies/);
 });
 
 test("the tool refuses a malformed project ref and never needs a token in the repository", () => {

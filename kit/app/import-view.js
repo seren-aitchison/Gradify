@@ -10,10 +10,13 @@ import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { sniff, parseRows, guessMapping, toCards, duplicates, batches, fingerprint } from "../data/importer.js";
 import { combobox, autosave } from "../ui/forms.js";
+import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
 
 const JOB = "gradify.importJob", LOG = "gradify.imports";
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "null") ?? d; } catch { return d; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } };
+const drop = (k) => { try { localStorage.removeItem(k); } catch { /* storage unavailable: nothing to clean up */ } };
+const ROLES = [["front", "Question"], ["back", "Answer"], ["topic", "Topic"], ["", "Leave out"]];
 const plural = (n, one, many = `${one}s`) => `${n.toLocaleString("en-GB")} ${n === 1 ? one : many}`;
 
 export async function renderImport(view, { store, toast, site = "Gradify", subject = "" }) {
@@ -22,7 +25,9 @@ export async function renderImport(view, { store, toast, site = "Gradify", subje
   view.innerHTML = `<section class="imp">
     <span class="kicker lo-kicker">${icon("upload")}Library</span>
     <div class="deck-head"><div><h1>Import flashcards</h1><p class="sub">From a spreadsheet (CSV), Anki or Quizlet, or a list of “question - answer” lines. You'll see exactly what comes in before anything is added.</p></div></div>
+    <ol class="imp-steps" aria-label="Import steps"><li class="here" data-s="1"><i>1</i>Choose</li><li data-s="2"><i>2</i>Check</li><li data-s="3"><i>3</i>Import</li></ol>
     <div id="imp-resume"></div>
+    <div class="panel glass imp-src" id="imp-src" hidden></div>
     <form class="panel glass imp-in" id="imp-in">
       <label class="dropzone" id="imp-drop"><input type="file" id="imp-file" accept=".csv,.tsv,.txt,.json,text/csv,text/plain,application/json" data-no-draft><span class="dz-ico">${icon("upload")}</span><span><b>Drop a file here or choose one</b><em>CSV, TSV, Anki or Quizlet .txt export, JSON</em></span></label>
       <label class="sr-only" for="imp-text">Or paste</label>
@@ -32,6 +37,14 @@ export async function renderImport(view, { store, toast, site = "Gradify", subje
   </section>`;
   const $ = (s) => view.querySelector(s), preview = $("#imp-preview");
   const draft = autosave($("#imp-in"), "import");
+  const stepTo = (n) => view.querySelectorAll(".imp-steps li").forEach((li) => { const k = Number(li.dataset.s); li.className = k < n ? "done" : k === n ? "here" : ""; li.toggleAttribute("aria-current", k === n); });
+  // once a file is chosen, the drop zone folds into one line saying what it is, with a way to choose another
+  function showSource() {
+    const src = $("#imp-src"), fromFile = name && name !== "Pasted cards";
+    src.hidden = !fromFile; $("#imp-in").hidden = Boolean(fromFile);
+    if (fromFile) src.innerHTML = `<span class="imp-src-ic">${icon("layers")}</span><span><b>${esc(name)}</b><em>${esc(f?.label || "")}${rows.length ? ` · ${plural(rows.length, "line")}` : ""}</em></span><button type="button" class="btn btn-ghost lg btn-sm" data-other><span>Choose another</span></button>`;
+  }
+  $("#imp-src").addEventListener("click", (e) => { if (!e.target.closest("[data-other]")) return; name = ""; text = ""; $("#imp-text").value = ""; $("#imp-file").value = ""; preview.innerHTML = ""; showSource(); stepTo(1); $("#imp-file").click(); });
 
   // an import that stopped part-way, from this device
   function paintResume() {
@@ -41,7 +54,7 @@ export async function renderImport(view, { store, toast, site = "Gradify", subje
   paintResume();
   $("#imp-resume").addEventListener("click", (e) => {
     if (e.target.closest("[data-resume]")) run(job);
-    else if (e.target.closest("[data-forget]")) { localStorage.removeItem(JOB); paintResume(); }
+    else if (e.target.closest("[data-forget]")) { drop(JOB); paintResume(); }
   });
 
   async function take(file) {
@@ -50,68 +63,93 @@ export async function renderImport(view, { store, toast, site = "Gradify", subje
     name = file.name; text = await file.text(); $("#imp-text").value = text; analyse();
   }
   $("#imp-file").addEventListener("change", (e) => take(e.target.files[0]));
-  const drop = $("#imp-drop");
-  drop.addEventListener("dragover", (e) => { e.preventDefault(); drop.classList.add("over"); });
-  drop.addEventListener("dragleave", () => drop.classList.remove("over"));
-  drop.addEventListener("drop", (e) => { e.preventDefault(); drop.classList.remove("over"); take(e.dataTransfer.files[0]); });
+  const zone = $("#imp-drop");
+  zone.addEventListener("dragover", (e) => { e.preventDefault(); zone.classList.add("over"); });
+  zone.addEventListener("dragleave", () => zone.classList.remove("over"));
+  zone.addEventListener("drop", (e) => { e.preventDefault(); zone.classList.remove("over"); take(e.dataTransfer.files[0]); });
   let t = 0;
   $("#imp-text").addEventListener("input", (e) => { text = e.target.value; if (!name) name = "Pasted cards"; clearTimeout(t); t = setTimeout(analyse, 250); });
 
   function analyse() {
-    if (!text.trim()) { preview.innerHTML = ""; return; }
+    if (!text.trim()) { preview.innerHTML = ""; stepTo(1); return; }
     f = sniff(text, name); rows = parseRows(text, f); m = guessMapping(rows);
-    paint();
+    showSource(); stepTo(2); paint();
   }
+  // where the cards go, kept outside the preview so correcting a column doesn't reset it
+  let dest = "new", destId = "", setName = "", running = false;
   function paint() {
     const { cards, skipped } = toCards(rows, m);
     const fp = fingerprint(text), before = read(LOG, {})[fp];
-    const colSel = (key, label, allowNone) => `<label><span>${label}</span><select data-map="${key}">${allowNone ? `<option value="">None</option>` : ""}${m.columns.map((c, i) => `<option value="${i}" ${m[key] === i ? "selected" : ""}>${esc(c || `Column ${i + 1}`)}</option>`).join("")}</select></label>`;
+    const roleOf = (i) => (m.front === i ? "front" : m.back === i ? "back" : m.topic === i ? "topic" : "");
+    const body = rows.slice(m.header ? 1 : 0, (m.header ? 1 : 0) + 5), missing = m.front == null ? "question" : m.back == null ? "answer" : "";
+    // the file as it is, each column headed by what it becomes: mapping and preview are one table
+    const head = m.columns.map((c, i) => `<th class="r-${roleOf(i) || "none"}"><label><span class="sr-only">${esc(c || `Column ${i + 1}`)} becomes</span><select data-col="${i}">${ROLES.map(([v, t]) => `<option value="${v}" ${roleOf(i) === v ? "selected" : ""}>${t}</option>`).join("")}</select></label><small>${esc(c || `Column ${i + 1}`)}</small></th>`).join("");
+    const cell = (r, i) => `<td class="r-${roleOf(i) || "none"}">${esc(String(r[i] ?? "").slice(0, 160))}</td>`;
+    const look = cards.slice(0, 3).map((c) => `<article class="imp-card"><p class="imp-card-q">${esc(c.front)}</p><p class="imp-card-a">${esc(c.back)}</p>${c.topic || subject ? `<span class="imp-card-t">${esc(c.topic || subject)}</span>` : ""}</article>`).join("");
     preview.innerHTML = `<section class="panel glass imp-p" aria-labelledby="imp-ph">
-      <h2 id="imp-ph">What will come in</h2>
-      <p class="sub">${esc(f.label)} · ${plural(rows.length - (m.header ? 1 : 0), "line")} · <b>${plural(cards.length, "card")}</b>${skipped.length ? ` · ${plural(skipped.length, "line")} left out` : ""}</p>
+      <div class="imp-p-head"><h2 id="imp-ph">Check what comes in</h2><p class="imp-sum"><b>${plural(cards.length, "card")}</b>${skipped.length ? `<span>${plural(skipped.length, "line")} left out</span>` : ""}</p></div>
       ${before ? `<p class="gx-fmsg warn">You imported this same file on ${esc(new Date(before.at).toLocaleDateString("en-GB", { day: "numeric", month: "long" }))}, into <a href="#/deck/${esc(before.setId)}">${esc(before.setTitle)}</a>. Importing it again adds the cards again, unless duplicates are skipped below.</p>` : ""}
       ${m.notes?.length ? m.notes.map((n) => `<p class="sub">${esc(n)}</p>`).join("") : ""}
-      <div class="imp-map">${colSel("front", "Question", false)}${colSel("back", "Answer", false)}${colSel("topic", "Topic", true)}
-        <label class="imp-chk"><input type="checkbox" data-header ${m.header ? "checked" : ""}> The first line is column names</label></div>
-      <div class="imp-table" role="region" aria-label="The first cards" tabindex="0"><table><thead><tr><th>Question</th><th>Answer</th><th>Topic</th></tr></thead><tbody>${cards.slice(0, 8).map((c) => `<tr><td>${esc(c.front)}</td><td>${esc(c.back)}</td><td>${esc(c.topic || subject || "")}</td></tr>`).join("")}</tbody></table>${cards.length > 8 ? `<p class="sub">…and ${plural(cards.length - 8, "more card")}.</p>` : ""}</div>
-      ${skipped.length ? `<details class="imp-skip"><summary>${plural(skipped.length, "line")} left out</summary><ul>${skipped.slice(0, 30).map((x) => `<li>Line ${x.line}: ${esc(x.why)}${x.front ? ` (“${esc(x.front.slice(0, 60))}”)` : ""}</li>`).join("")}</ul></details>` : ""}
+      <p class="imp-hint">Each column's heading says what it becomes. Change any of them.</p>
+      <div class="imp-table" role="region" aria-label="Your file, and what each column becomes" tabindex="0"><table><thead><tr>${head}</tr></thead><tbody>${body.map((r) => `<tr>${m.columns.map((_, i) => cell(r, i)).join("")}</tr>`).join("")}</tbody></table></div>
+      <label class="imp-chk"><input type="checkbox" data-header ${m.header ? "checked" : ""}> The first line is column names</label>
+      ${missing ? `<p class="gx-fmsg">Choose which column is the ${missing}.</p>` : `<h3 class="imp-h3">How they'll look</h3><div class="imp-cards">${look}${cards.length > 3 ? `<p class="imp-more">and ${plural(cards.length - 3, "more")}</p>` : ""}</div>`}
+      ${skipped.length ? `<details class="imp-skip"><summary>Why ${plural(skipped.length, "line")} ${skipped.length === 1 ? "is" : "are"} left out</summary><ul>${skipped.slice(0, 30).map((x) => `<li>Line ${x.line}: ${esc(x.why)}${x.front ? ` (“${esc(x.front.slice(0, 60))}”)` : ""}</li>`).join("")}</ul></details>` : ""}
       <div id="imp-dups"></div>
       <div class="imp-dest">
-        <label><span>Put them in</span><select id="imp-to"><option value="new">A new set</option>${docs.map((d) => `<option value="${esc(d.id)}">${esc(d.title)}</option>`).join("")}</select></label>
-        <label id="imp-newname"><span>Name of the new set</span><input id="imp-title" maxlength="120" value="${esc(name ? name.replace(/\.[a-z0-9]+$/i, "").replace(/[_-]+/g, " ") : "Imported cards")}"></label>
-        <p class="sub">Topic for cards without one: <b>${esc(subject || "none")}</b> (from what you're studying).</p>
+        <div class="imp-dest-k">Put them in</div>
+        ${docs.length ? segmentedHtml("dest", [["new", "A new set"], ["existing", "A set I have"]], dest, "Where to put them") : ""}
+        <label id="imp-newname" ${dest === "new" ? "" : "hidden"}><span class="sr-only">Name of the new set</span><input id="imp-title" maxlength="120" value="${esc(setName || (name && name !== "Pasted cards" ? name.replace(/\.[a-z0-9]+$/i, "").replace(/[_-]+/g, " ") : "Imported cards"))}"></label>
+        <label id="imp-pick" ${dest === "new" ? "hidden" : ""}><span class="sr-only">Which set</span><select id="imp-to"><option value="new" hidden>A new set</option>${docs.map((d) => `<option value="${esc(d.id)}">${esc(d.title)}</option>`).join("")}</select></label>
+        ${subject ? `<p class="imp-hint">Cards without a topic go under <b>${esc(subject)}</b>, what you're studying.</p>` : ""}
       </div>
-      <p class="row-actions"><button type="button" class="btn btn-primary lg" id="imp-go" ${cards.length ? "" : "disabled"}><span>Import ${plural(cards.length, "card")}</span></button></p>
+      <p class="row-actions"><button type="button" class="btn btn-primary lg" id="imp-go" disabled><span>Import ${plural(cards.length, "card")}</span></button></p>
     </section>`;
-    const to = $("#imp-to"); if (docs.length > 6) combobox(to, { placeholder: "Type a set's name" });
-    to.addEventListener("change", () => { $("#imp-newname").hidden = to.value !== "new"; dupPaint(); });
-    preview.querySelectorAll("[data-map]").forEach((s) => s.addEventListener("change", () => { m[s.dataset.map] = s.value === "" ? null : Number(s.value); paint(); }));
+    preview.querySelectorAll("[data-col]").forEach((sel) => sel.addEventListener("change", () => {
+      const i = Number(sel.dataset.col), role = sel.value;
+      for (const k of ["front", "back", "topic"]) if (m[k] === i) m[k] = null;   // a column has one role
+      if (role) m[role] = i;                                                   // and a role one column
+      paint();
+    }));
+    const to = $("#imp-to"); to.value = dest === "new" ? "new" : (docs.some((d) => d.id === destId) ? destId : docs[0]?.id || "new");
+    $("#imp-title").addEventListener("input", (e) => { setName = e.target.value; });
+    if (docs.length > 6) combobox(to, { placeholder: "Type a set's name" });
+    to.addEventListener("change", () => { if (to.value !== "new") destId = to.value; dupPaint(); });
+    wireSegmented(preview, (v) => { dest = v; $("#imp-newname").hidden = v !== "new"; $("#imp-pick").hidden = v === "new"; to.value = v === "new" ? "new" : (docs.some((d) => d.id === destId) ? destId : docs[0]?.id || "new"); to.dispatchEvent(new Event("change")); if (v === "new") $("#imp-title").focus(); });
     preview.querySelector("[data-header]").addEventListener("change", (e) => { m = { ...guessMapping(e.target.checked ? rows : [rows[0].map((_, i) => `Column ${i + 1}`), ...rows]), front: m.front, back: m.back, topic: m.topic, header: e.target.checked }; if (!e.target.checked) m.columns = rows[0].map((_, i) => `Column ${i + 1}`); paint(); });
     // duplicates: against every card the learner has (or the chosen set), worked out once the cards are listed
-    let dup = null;
+    let dup = null, seq = 0;
     async function dupPaint() {
-      const target = to.value, all = await store.listCards(target === "new" ? {} : { documentId: target }).catch(() => []);
+      const mine = ++seq, target = to.value; dup = null; $("#imp-go").disabled = true;   // Import waits for the check
+      const all = await store.listCards(target === "new" ? {} : { documentId: target }).catch(() => []);
+      if (mine !== seq || !preview.contains(to)) return;   // a newer choice, or a repainted preview, has taken over
       dup = duplicates(cards, all.map((c) => c.front));
       $("#imp-dups").innerHTML = dup.inFile.length || dup.already.length ? `<fieldset class="imp-dupf"><legend>Possible duplicates</legend>
         ${dup.inFile.length ? `<p>${plural(dup.inFile.length, "card")} ${dup.inFile.length === 1 ? "is" : "are"} in the file twice (e.g. line ${dup.inFile[0].line}, same as line ${dup.inFile[0].first}): only the first is imported.</p>` : ""}
         ${dup.already.length ? `<label class="imp-chk"><input type="checkbox" id="imp-skipdup" checked> Skip ${plural(dup.already.length, "card")} already in ${target === "new" ? "your sets" : "this set"} (same question)</label>` : ""}</fieldset>` : "";
       const n = dup.keep(Boolean($("#imp-skipdup")?.checked ?? true)).length;
-      $("#imp-go span").textContent = `Import ${plural(n, "card")}`; $("#imp-go").disabled = !n;
+      $("#imp-go span").textContent = `Import ${plural(n, "card")}`; $("#imp-go").disabled = !n || Boolean(missing);
       $("#imp-skipdup")?.addEventListener("change", () => { const k = dup.keep($("#imp-skipdup").checked).length; $("#imp-go span").textContent = `Import ${plural(k, "card")}`; $("#imp-go").disabled = !k; });
     }
     dupPaint();
     $("#imp-go").addEventListener("click", async () => {
-      const keep = dup ? dup.keep(Boolean($("#imp-skipdup")?.checked ?? true)) : cards;
+      if (!dup || running || missing) return;
+      const keep = dup.keep(Boolean($("#imp-skipdup")?.checked ?? true));
       const target = to.value;
       let setId = target, setTitle = docs.find((d) => d.id === target)?.title;
       if (target === "new") { setTitle = $("#imp-title").value.trim() || "Imported cards"; const doc = await store.addDocument({ title: setTitle, site, file_name: name || null, pages: null, text: "" }); setId = doc.id; }
       const j = { name, fp: fingerprint(text), setId, setTitle, cards: keep.map((c) => ({ front: c.front, back: c.back, topic: c.topic || subject || null })), done: 0, skipped: skipped.length + (cards.length - keep.length), at: Date.now() };
-      write(JOB, j); run(j);
+      // the job is kept on this device first, so it can carry on if it stops; without that, nothing is added
+      if (!write(JOB, j)) { toast("This browser isn't letting Gradify save the import's progress (storage is full or blocked), so nothing was imported. Free some space, or try a smaller file.", { tone: "warn" }); return; }
+      run(j);
     });
   }
 
   async function run(j) {
-    const parts = batches(j.cards, 100), total = j.cards.length;
+    if (running) return;
+    running = true;
+    const parts = batches(j.cards, 100), total = j.cards.length, resumed = j.done > 0 || Boolean(j.error);
+    stepTo(3); $("#imp-src").hidden = true; $("#imp-in").hidden = true;
     preview.innerHTML = `<section class="panel glass imp-run" aria-labelledby="imp-rh"><h2 id="imp-rh">Importing into ${esc(j.setTitle)}</h2>
       <div class="imp-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${j.done}" aria-label="Cards imported"><i style="width:${(100 * j.done) / total}%"></i></div>
       <p class="sub" id="imp-count" aria-live="polite">${plural(j.done, "card")} of ${plural(total, "card")}</p></section>`;
@@ -119,18 +157,34 @@ export async function renderImport(view, { store, toast, site = "Gradify", subje
     const bar = preview.querySelector(".imp-bar"), count = $("#imp-count");
     try {
       for (let i = Math.floor(j.done / 100); i < parts.length; i++) {
-        await store.addCards(parts[i].map((c) => ({ document_id: j.setId, front: c.front, back: c.back, topic: c.topic, edited: true })));
-        j.done = Math.min(total, (i + 1) * 100); write(JOB, j);
+        let part = parts[i];
+        // carrying on: the batch that stopped may have been saved before the connection dropped, so leave out what's there
+        if (resumed && i === Math.floor(j.done / 100)) {
+          const have = new Set((await store.listCards({ documentId: j.setId })).map((c) => `${c.front}\u0000${c.back}`));
+          part = part.filter((c) => !have.has(`${c.front}\u0000${c.back}`));
+        }
+        if (part.length) await store.addCards(part.map((c) => ({ document_id: j.setId, front: c.front, back: c.back, topic: c.topic, edited: true })));
+        j.done = Math.min(total, (i + 1) * 100);
+        if (!write(JOB, j)) throw Object.assign(new Error("this browser stopped saving the import's progress"), { checkpoint: true });
         bar.setAttribute("aria-valuenow", String(j.done)); bar.querySelector("i").style.width = `${(100 * j.done) / total}%`;
         count.textContent = `${plural(j.done, "card")} of ${plural(total, "card")}`;
       }
     } catch (err) {
-      j.error = err.message || "the connection dropped"; write(JOB, j);
-      preview.innerHTML = ""; paintResume();
-      toast(`The import stopped after ${plural(j.done, "card")}. Carry on when you're ready: nothing is lost.`, { tone: "warn" });
+      running = false;
+      j.error = err.message || "the connection dropped";
+      const kept = write(JOB, j);
+      preview.innerHTML = "";
+      if (kept) { paintResume(); toast(`The import stopped after ${plural(j.done, "card")}. Carry on when you're ready: nothing is lost.`, { tone: "warn" }); }
+      else {
+        // the progress couldn't be kept on this device: say plainly where things stand, and offer the same job from here
+        job = j;
+        $("#imp-resume").innerHTML = `<aside class="panel glass imp-resume" role="alert"><p><b>The import stopped after ${plural(j.done, "card")}</b> of ${plural(total, "card")}, into <a href="#/deck/${esc(j.setId)}">${esc(j.setTitle)}</a>. This browser isn't saving its progress, so carry on now, before leaving this page.</p><p class="row-actions"><button type="button" class="btn btn-primary lg btn-sm" data-resume><span>Carry on</span></button></p></aside>`;
+      }
+      $("#imp-in").hidden = false; stepTo(2);
       return;
     }
-    localStorage.removeItem(JOB); draft.clear();
+    running = false;
+    drop(JOB); draft.clear();
     const log = read(LOG, {}); log[j.fp] = { setId: j.setId, setTitle: j.setTitle, at: new Date().toISOString(), n: total }; write(LOG, log);
     preview.innerHTML = `<section class="panel glass imp-done" role="status" aria-labelledby="imp-dh"><h2 id="imp-dh">${icon("check")} Imported ${plural(total, "card")}</h2>
       <p>Into <a href="#/deck/${esc(j.setId)}">${esc(j.setTitle)}</a>.${j.skipped ? ` ${plural(j.skipped, "line")} ${j.skipped === 1 ? "was" : "were"} left out (no question or answer, or a duplicate).` : ""}</p>

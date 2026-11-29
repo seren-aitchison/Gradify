@@ -285,9 +285,11 @@ select c.relname as table,
        c.relrowsecurity as rls,
        exists (select 1 from information_schema.columns k where k.table_schema = 'public' and k.table_name = c.relname and k.column_name in ('user_id')) or c.relname = 'profiles' as learner_owned,
        (select count(*) from pg_policies p where p.schemaname = 'public' and p.tablename = c.relname) as policies,
+       (select count(*) from pg_policies p where p.schemaname = 'public' and p.tablename = c.relname and p.permissive = 'PERMISSIVE') as permissive_policies,
        (select string_agg(p.policyname || ' [' || p.cmd || ' to ' || array_to_string(p.roles, ',') || ']', '; ') from pg_policies p where p.schemaname = 'public' and p.tablename = c.relname) as detail,
        exists (select 1 from pg_policies p where p.schemaname = 'public' and p.tablename = c.relname and p.permissive = 'PERMISSIVE' and p.cmd in ('SELECT', 'ALL') and (p.roles && array['anon', 'public']::name[])) as anon_can_read,
-       exists (select 1 from pg_policies p where p.schemaname = 'public' and p.tablename = c.relname and p.permissive = 'PERMISSIVE' and p.cmd in ('SELECT', 'ALL', 'UPDATE', 'DELETE') and coalesce(p.qual, '') not like '%auth.uid()%') as policy_not_owner_scoped
+       exists (select 1 from pg_policies p where p.schemaname = 'public' and p.tablename = c.relname and p.permissive = 'PERMISSIVE' and p.cmd in ('SELECT', 'ALL', 'UPDATE', 'DELETE') and coalesce(p.qual, '') not like '%auth.uid()%') as policy_not_owner_scoped,
+       exists (select 1 from pg_policies p where p.schemaname = 'public' and p.tablename = c.relname and p.permissive = 'PERMISSIVE' and p.cmd in ('ALL', 'UPDATE', 'DELETE') and coalesce(p.qual, '') not like '%auth.uid()%') as change_not_owner_scoped
 from pg_class c join pg_namespace n on n.oid = c.relnamespace
 where n.nspname = 'public' and c.relkind = 'r' order by 1;`;
 // Only PERMISSIVE policies can let anyone in: a RESTRICTIVE one (the "active device" rule, public.may_write) is ANDed
@@ -302,9 +304,11 @@ export function judgeRls(rows) {
   return rows.map((r) => {
     const problems = [], shared = SHARED_BY_DESIGN[r.table];
     if (!r.rls) problems.push("row-level security is OFF");
-    if (r.rls && Number(r.policies) === 0 && r.learner_owned) problems.push("RLS on but no policies (nobody can use it)");
+    // only a permissive policy grants access: restrictive ones only narrow it
+    if (r.rls && Number(r.permissive_policies ?? r.policies) === 0 && r.learner_owned) problems.push("RLS on but no permissive policies (nobody can use it)");
     if (r.learner_owned && r.anon_can_read) problems.push("signed-out visitors can read it");
-    if (r.learner_owned && r.policy_not_owner_scoped && !shared) problems.push("a read/change policy isn't limited to the row's owner");
+    // a shared table may be read by others (its note says who), but changes are still each learner's own
+    if (r.learner_owned && (shared ? r.change_not_owner_scoped : r.policy_not_owner_scoped)) problems.push(shared ? "a change policy isn't limited to the row's owner" : "a read/change policy isn't limited to the row's owner");
     return { ...r, ok: problems.length === 0, problems, note: problems.length === 0 && shared && r.policy_not_owner_scoped ? `shared by design: ${shared}` : "" };
   });
 }

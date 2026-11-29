@@ -162,7 +162,9 @@ function scheduleDialog(r, store) {
   // quick days and times beside the fields (kit/ui/forms.js); the start defaults to the next quarter hour
   const sf = m.box.querySelector("form");
   wireDateShortcuts(sf.querySelector("[name=day]"));
-  wireTimeShortcuts(sf.querySelector("[name=at]"), { day: () => sf.querySelector("[name=day]").value });
+  // the time chips follow the chosen day: times already past are left out only for today
+  const timeChips = wireTimeShortcuts(sf.querySelector("[name=at]"), { day: () => sf.querySelector("[name=day]").value });
+  sf.querySelector("[name=day]").addEventListener("change", timeChips.repaint);
   async function add() {
     const f = new FormData(m.box.querySelector("form")), [h, mi] = String(f.get("at")).split(":").map(Number), start = h * 60 + mi, end = Math.min(1440, start + Number(f.get("mins")));
     try {

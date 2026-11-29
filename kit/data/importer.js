@@ -10,7 +10,8 @@
 //   fingerprint(text)                           the same file, imported before?
 
 const norm = (s) => String(s ?? "").normalize("NFKC").replace(/\s+/g, " ").trim();
-export const frontKey = (s) => norm(s).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+// the same question asked the same way: case, spacing and closing punctuation don't count, but symbols do (2+2 ≠ 2-2)
+export const frontKey = (s) => norm(s).toLowerCase().replace(/[\s.?!:;,…]+$/u, "").replace(/^[\s"'“‘(]+|["'”’)]+$/gu, "").trim();
 
 /** CSV/TSV with quotes ("a, b" and "say ""hi"""), any line endings. Pure. */
 export function splitDelimited(text, d = ",") {
@@ -89,12 +90,16 @@ export function guessMapping(rows = []) {
   return { header, front, back, topic: topic >= 0 ? topic : null, columns: header ? first : Array.from({ length: width }, (_, i) => `Column ${i + 1}`), width };
 }
 
-const strip = (s) => norm(String(s ?? "").replace(/<br\s*\/?>/gi, "\n").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'"));
+// HTML from Anki or Quizlet becomes text; only real tags are removed ("<b>", "</div>"), so "2 < 3 and 5 > 4" stays as written
+const strip = (s) => norm(String(s ?? "").replace(/<br\s*\/?>/gi, "\n").replace(/<\/?[a-z][a-z0-9-]*(?:\s[^<>]*)?\/?>/gi, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'"));
+const topicOf = (v, tags) => (tags ? v.split(/[\s,;]+/)[0] || "" : v).replace(/::/g, " › ");
 /** the cards the mapping gives, and each line left out with the reason. Pure. */
 export function toCards(rows = [], m = guessMapping(rows), { maxFront = 500, maxBack = 2000 } = {}) {
   const cards = [], skipped = [];
+  // a tags column (Anki's, or one headed "Tags") gives its first tag; a topic column is kept whole ("Cell structure")
+  const tags = m.topic != null && (/^tags?$/i.test(String(m.columns?.[m.topic] ?? "").trim()) || m.tags === true);
   rows.slice(m.header ? 1 : 0).forEach((r, i) => {
-    const line = i + 1 + (m.header ? 1 : 0), front = strip(r[m.front]), back = m.back >= 0 ? strip(r[m.back]) : "", topic = m.topic != null ? strip(r[m.topic]).split(/[\s,;]+/)[0]?.replace(/::/g, " › ") || "" : "";
+    const line = i + 1 + (m.header ? 1 : 0), front = strip(r[m.front]), back = m.back >= 0 ? strip(r[m.back]) : "", topic = m.topic != null ? topicOf(strip(r[m.topic]), tags) : "";
     if (!front && !back) return;
     if (!front) { skipped.push({ line, why: "No question" }); return; }
     if (!back) { skipped.push({ line, why: "No answer", front }); return; }

@@ -68,7 +68,8 @@ import { openModal } from "../ui/overlay.js";
 import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
 import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED } from "../data/learner-state.js";
 import { renderCollections, tagDialog } from "./collections-view.js";
-import { autosave, validate, conditional, wireTimeShortcuts, wireDateShortcuts, templates, valuesOf, combobox, chipSelect, nextQuarter, addMinutes, DURATIONS } from "../ui/forms.js";
+import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
+import { clearDrafts, autosave, validate, conditional, wireTimeShortcuts, wireDateShortcuts, templates, valuesOf, combobox, chipSelect, nextQuarter, addMinutes, DURATIONS } from "../ui/forms.js";
 import { learningContext, prefill, nextQuestion, dismissedQuestions, dismissQuestion, BOARD_NAMES } from "../data/context.js";
 import { fingerprint } from "../data/importer.js";
 const readJsonSafe = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "null") ?? d; } catch { return d; } };
@@ -310,6 +311,11 @@ const SUBJECT = {
   ArtGradify: "Art and design", MusicGradify: "Music", SportGradify: "Sport and exercise science", CreateGradify: "Design and creativity",
   "TechGradify": "Coding, data science and AI",
 };
+// the same subjects as they're said in a sentence ("a Maths exam", "Law it is"); left out where no short name reads well
+const SPOKEN = { LawGradify: "Law", BusinessGradify: "Business", FinanceGradify: "Finance", MedGradify: "Medicine", DentalGradify: "Dentistry",
+  VetGradify: "Veterinary science", NurseGradify: "Nursing", PharmaGradify: "Pharmacy", PsychGradify: "Psychology", EngineerGradify: "Engineering",
+  MathGradify: "Maths", SciGradify: "Science", EcoGradify: "Ecology", SocGradify: "Sociology", HistoryGradify: "History", LitGradify: "English",
+  LanguageGradify: "Languages", ArtGradify: "Art and design", MusicGradify: "Music", SportGradify: "Sport science", TechGradify: "Computing", EduGradify: "Teaching" };
 const subjectOf = (n) => SUBJECT[canonicalSite(n)] || canonicalSite(String(n || ""));
 // how long a study block usually is: the learner's daily time, as one of the usual lengths (a smart default)
 const blockMinutes = () => { const d = Number(profile?.daily_minutes) || 25; return [15, 25, 45, 60, 90].reduce((a, b) => (Math.abs(b - d) < Math.abs(a - d) ? b : a), 25); };
@@ -428,31 +434,41 @@ async function renderStart(stepArg) {
   const order = [...(SITE || ctx.course?.site ? [] : ["subject"]), ...(levelKnown ? [] : ["level"]), "deadline"];
   if (!order.length) order.push("deadline");
   const step = Math.min(Math.max(Number(stepArg) || 1, 1), order.length), kind = order[step - 1];
-  picks.level ||= levelFor(picks.site, p);
+  // a site that says the level (Junior, Youth, Post, Pro) decides it, even over an older saved answer, since it isn't asked
+  picks.level ||= siteSays ? levelFor(picks.site, {}) : levelFor(picks.site, p);
   if (picks.deadline === undefined) picks.deadline = p.exam_date || (p.goal && !p.exam_date ? "" : undefined);
   picks.week ||= (WEEK.find((w) => w[3] >= Number(p.daily_minutes || 0)) || WEEK[1])[0];
   document.documentElement.classList.add("onb");
   addEventListener("hashchange", () => { if (!/^#\/start/.test(location.hash)) document.documentElement.classList.remove("onb"); }, { once: true });
+  // the questions are asked as a conversation: each one picks up what's already known ("Chemistry it is. …")
+  const spoken = SPOKEN[canonicalSite(picks.site || "")] || "", course = ctx.course?.name && (!SITE || ctx.course.site === SITE) ? ctx.course.name : spoken;
+  const lead = step > 1 && order[step - 2] === "subject" ? (spoken ? `${spoken} it is. ` : "Good choice. ") : step > 1 && order[step - 2] === "level" ? "Got it. " : "";
+  const an = (w) => (/^[aeiou]/i.test(w) ? "an" : "a");
   const card = (val, t, d, ic, on) => `<button type="button" class="onb-card" data-v="${esc(val)}" aria-pressed="${on ? "true" : "false"}">${ic ? `<span class="onb-ic">${icon(ic)}</span>` : ""}<b>${esc(t)}</b>${d ? `<span>${esc(d)}</span>` : ""}</button>`;
   const Q = {
-    subject: ["What do you want to learn first?", "You can add more subjects later.",
+    subject: ["What would you like to learn first?", "Pick one to start with. You can add more whenever you like.",
       `<div class="onb-cards">${POPULAR.map((n) => SITES.find((x) => x.n === n)).filter(Boolean).map((x) => card(x.n, subjectOf(x.n), x.who, x.i, picks.site === x.n)).join("")}</div>
        <label class="onb-search"><span class="sr-only">Search every subject</span><input id="onb-q-search" type="search" placeholder="Something else? Search, e.g. history, maths, nursing" autocomplete="off"></label>
        <div class="onb-cards onb-more" hidden>${SITES.filter((x) => x.n !== "Klerio" && !POPULAR.includes(x.n)).map((x) => card(x.n, subjectOf(x.n), x.who, x.i, picks.site === x.n).replace('class="onb-card"', `class="onb-card" data-s="${esc((subjectOf(x.n) + " " + x.n + " " + x.d).toLowerCase())}"`)).join("")}</div>`, () => picks.site],
-    level: ["What level are you studying at?", "So explanations and questions are pitched right.", `<div class="onb-cards">${ONB_LEVELS.map(([v, t, d, ic]) => card(v, t, d, ic, picks.level === v)).join("")}</div>`, () => picks.level],
-    deadline: ["Do you have an exam or deadline?", "Gradify plans backwards from it. No date? You'll learn at your own pace.",
-      `<div class="onb-cards">${card("yes", "Yes, I have a date", "An exam, an assessment or a deadline", "calendar", picks.deadline !== undefined && picks.deadline !== "")}${card("no", "No deadline", "I'm learning at my own pace", "sparkles", picks.deadline === "")}</div>
-       <label class="onb-date" ${picks.deadline ? "" : "hidden"}><span>When is it?</span><input type="date" id="onb-date" min="${today()}" value="${esc(picks.deadline || "")}"></label>`, () => picks.deadline === "" || Boolean(picks.deadline)],
+    level: [`${lead}What level are you studying ${course && !lead ? esc(course) : ""} at?`.replace("  ", " "), "So explanations and questions land at the right depth.", `<div class="onb-cards">${ONB_LEVELS.map(([v, t, d, ic]) => card(v, t, d, ic, picks.level === v)).join("")}</div>`, () => picks.level],
+    deadline: [`${lead}Is there ${course ? `${an(course)} ${esc(course)} exam` : "an exam or deadline"} coming up?`, "If there is, Gradify works backwards from the date. If not, you'll go at your own pace.",
+      `<div class="onb-cards">${card("yes", "Yes, there's a date", "An exam, an assessment or a deadline", "calendar", picks.deadline !== undefined && picks.deadline !== "")}${card("no", "Not right now", "I'll learn at my own pace", "route", picks.deadline === "")}</div>
+       <div class="onb-date" ${picks.deadline !== undefined && picks.deadline !== "" ? "" : "hidden"}><label><span>When is it?</span><input type="date" id="onb-date" min="${today()}" value="${esc(picks.deadline || "")}"></label><p class="onb-echo" aria-live="polite">${esc(untilText(picks.deadline, { short: true }))}</p></div>`, () => picks.deadline === "" || Boolean(picks.deadline)],
     time: ["How much time do you have each week?", "Your plan uses what you really have. You can change it any time.", `<div class="onb-cards">${WEEK.map(([v, t, d]) => card(v, t, d, "clock", picks.week === v)).join("")}</div>`, () => Boolean(picks.week)],
   }[kind];
+  // on the first screen, say what was worked out instead of asking it
+  const levelName = !order.includes("level") ? ONB_LEVELS.find(([v]) => v === picks.level)?.[1] || "" : "";
+  const fromCourse = !order.includes("subject") && !SITE && ctx.course?.name;
+  const knew = fromCourse ? `Starting with ${esc(ctx.course.name)}, the course you opened last${levelName ? `, at ${esc(levelName.toLowerCase())} level` : ""}.`
+    : [!order.includes("subject") && picks.site ? subjectOf(picks.site) : "", levelName].filter(Boolean).length ? `Already set from where you are: ${esc([!order.includes("subject") && picks.site ? subjectOf(picks.site) : "", levelName].filter(Boolean).join(", "))}.` : "";
+  const known = step === 1 && knew ? `<p class="onb-known">${icon("check")}<span>${knew} Change it any time in Settings.</span></p>` : "";
   view.innerHTML = `<section class="onb-screen" aria-labelledby="onb-q">
     <div class="onb-top"><a class="onb-back" href="${step > 1 ? `#/start/${step - 1}` : "#/today"}" aria-label="${step > 1 ? "Back" : "Leave set-up"}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <ol class="onb-prog" aria-label="Question ${step} of ${order.length}">${order.map((_, k) => `<li class="${k < step - 1 ? "done" : k === step - 1 ? "here" : ""}"></li>`).join("")}</ol></div>
-    <div class="onb-head"><span class="onb-mascot" aria-hidden="true">${icon("sparkles")}</span><div><h1 id="onb-q" tabindex="-1">${Q[0]}</h1><p>${Q[1]}</p></div></div>
+    <div class="onb-head"><span class="onb-mascot" aria-hidden="true">${icon("sparkles")}</span><div class="onb-say"><h1 id="onb-q" tabindex="-1">${Q[0]}</h1><p>${Q[1]}</p>${known}</div></div>
     ${Q[2]}
-    ${step === 1 && picks.site && !order.includes("subject") ? `<p class="onb-known">${icon("check")}<span>Already set from ${ctx.course?.name && !SITE ? `the course you opened, ${esc(ctx.course.name)}` : "where you are"}: ${[!order.includes("subject") && picks.site ? esc(subjectOf(picks.site)) : "", !order.includes("level") ? esc(ONB_LEVELS.find(([v]) => v === picks.level)?.[1] || "") : ""].filter(Boolean).join(", ")}. Change it any time in Settings.</span></p>` : ""}
     <div class="onb-foot"><button type="button" class="btn btn-primary lg onb-go" ${Q[3]() ? "" : "disabled"}>${step === order.length ? "Start learning" : "Continue"}</button>
-      <button type="button" class="onb-skip" id="next-skip">${step === order.length ? "Skip this question" : "Skip this question"}</button>
+      <button type="button" class="onb-skip" id="next-skip">Skip this question</button>
       <button type="button" class="onb-skip" id="skip">Skip set-up</button></div>
   </section>`;
   const go = view.querySelector(".onb-go"), ready = () => { go.disabled = !Q[3](); };
@@ -466,7 +482,11 @@ async function renderStart(stepArg) {
     else { const d = view.querySelector(".onb-date"); d.hidden = v !== "yes"; picks.deadline = v === "yes" ? (view.querySelector("#onb-date").value || null) : ""; if (v === "yes") view.querySelector("#onb-date").focus(); }
     ready();
   }));
-  view.querySelector("#onb-date")?.addEventListener("input", (e) => { picks.deadline = e.target.value || null; ready(); });
+  const dateIn = view.querySelector("#onb-date");
+  if (dateIn) {
+    wireDateShortcuts(dateIn, { kind: "deadline" });
+    dateIn.addEventListener("input", (e) => { picks.deadline = e.target.value || null; view.querySelector(".onb-echo").textContent = untilText(e.target.value, { short: true }); ready(); });
+  }
   view.querySelector("#onb-q-search")?.addEventListener("input", (e) => {
     const q = e.target.value.trim().toLowerCase(), more = view.querySelector(".onb-more"); more.hidden = !q;
     more.querySelectorAll(".onb-card").forEach((b) => { b.hidden = q && !b.dataset.s.includes(q); });
@@ -660,10 +680,11 @@ async function renderDeck(id) {
   });
   // several cards at once (bulk editing): give them a topic, move them to another set, mark them checked, or delete them
   if (cards.length > 1) {
-    const head = document.createElement("div"); head.className = "gx-ms-head"; view.querySelector(".deck-tools")?.after(head);
+    // the Select toggle sits with the set's other tools, so it's found where cards are added, not as a row of its own
+    const head = view.querySelector("#add-card");
     const pick = (ids) => cards.filter((c) => ids.includes(c.id));
     const again = () => { if (location.hash.split("?")[0] === `#/deck/${id}`) renderDeck(id); };
-    mountMultiSelect(view.querySelector(".deck"), { item: ".c-row", key: (el) => el.dataset.id, name: (el) => el.querySelector(".c-front")?.textContent || "", toggleHost: head, actions: [
+    mountMultiSelect(view.querySelector(".deck"), { item: ".c-row", key: (el) => el.dataset.id, name: (el) => el.querySelector(".c-front")?.textContent || "", toggleHost: head, toggleWhere: "afterend", actions: [
       { id: "topic", label: "Set topic…", icon: "flag", run: (ids) => bulkTopic(pick(ids), topics.filter((t) => t !== "Cards"), again) },
       { id: "move", label: "Move to a set…", icon: "inbox", run: (ids) => bulkMove(pick(ids), id, again) },
       { id: "ok", label: "Mark checked", icon: "check", run: async (ids) => { const xs = pick(ids), was = xs.map((c) => [c.id, c.grounded, c.edited]); await Promise.all(xs.map((c) => store.updateCard(c.id, { grounded: "yes", edited: true }))); undoable(`Marked ${xs.length} cards as checked.`, async () => { await Promise.all(was.map(([cid, g, ed]) => store.updateCard(cid, { grounded: g, edited: ed }))); again(); }, { label: "checked" }); again(); } },
@@ -769,9 +790,9 @@ function cardRow(c) {
 // ---------- several cards at once ----------
 function bulkTopic(xs, topics, after) {
   const m = openModal({ title: `Topic for ${xs.length} cards`, body: `<form class="cx-edit"><label><span>Topic</span><input name="topic" list="bt-list" maxlength="80" required placeholder="e.g. Cell structure" value="${esc(xs.every((c) => c.topic === xs[0].topic) ? xs[0].topic || "" : "")}"><datalist id="bt-list">${topics.map((t) => `<option value="${esc(t)}">`).join("")}</datalist></label>${topics.length ? `<p class="gx-org-sug">${topics.slice(0, 8).map((t) => `<button type="button" class="gx-chip" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</p>` : ""}</form>`,
-    actions: [{ label: "Cancel" }, { label: "Set topic", primary: true, run: () => go(m.box.querySelector("[name=topic]").value) }] });
+    actions: [{ label: "Cancel" }, { label: "Set topic", primary: true, run: () => { go(m.box.querySelector("[name=topic]").value); return false; } }] });
   const go = async (t) => {
-    const topic = String(t || "").trim().slice(0, 80); if (!topic) { m.box.querySelector("[name=topic]").focus(); return false; }
+    const topic = String(t || "").trim().slice(0, 80); if (!topic) { m.box.querySelector("[name=topic]").focus(); return false; }   // the dialog stays open
     const was = xs.map((c) => [c.id, c.topic]);
     await Promise.all(xs.map((c) => store.updateCard(c.id, { topic })));
     m.close?.(); undoable(`Set the topic of ${xs.length} cards to <b>${esc(topic)}</b>.`, async () => { await Promise.all(was.map(([cid, tp]) => store.updateCard(cid, { topic: tp }))); after(); }, { label: topic });
@@ -1131,30 +1152,49 @@ async function contextAskInto(slot) {
   const ctx = await learningContext(profile, {}, { subjectName: subjectOf });
   const q = nextQuestion(ctx, { dismissed: dismissedQuestions() });
   if (!q) { slot.innerHTML = ""; return; }
-  const body = q.key === "examDate" || q.key === "examPassed"
-    ? `<form class="ctx-q-form"><label><span class="sr-only">Exam date</span><input type="date" name="d" min="${today()}" required></label><button class="btn btn-primary lg btn-sm" type="submit"><span>Save</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-none><span>No exam: my own pace</span></button></form>`
-    : q.key === "board" ? `<div class="ctx-q-chips">${Object.entries(BOARD_NAMES).filter(([k]) => ["aqa", "edexcel", "ocr", "wjec", "eduqas", "sqa", "ccea"].includes(k)).map(([k, n]) => `<button type="button" class="gx-chip" data-board="${k}">${esc(n)}</button>`).join("")}<button type="button" class="gx-chip quiet" data-board="">Not sure</button></div>`
-    : `<p><a class="btn btn-primary lg btn-sm" href="#/start"><span>Choose a subject</span></a></p>`;
-  slot.innerHTML = `<aside class="panel glass ctx-q" aria-labelledby="ctx-q-h"><div><p class="wd-k">One quick question</p><h3 id="ctx-q-h">${esc(q.q)}</h3><p class="sub">${esc(q.why)}</p>${body}</div><button type="button" class="gx-link ctx-q-skip" data-skip>Not now</button></aside>`;
-  const done = async (msg) => { dismissQuestion(q.key); if (msg) toast(msg, { tone: "ok" }); await contextAskInto(slot); };
-  const date = slot.querySelector("input[type=date]");
-  if (date) wireDateShortcuts(date, { kind: "deadline" });
-  slot.querySelector(".ctx-q-form")?.addEventListener("submit", async (e) => { e.preventDefault(); if (!date.value) { date.focus(); return; } profile = await store.saveProfile({ exam_date: date.value, goal: profile.goal === "curious" ? "exam" : profile.goal || "exam" }); done(`Saved: your plan now works back from ${fmtDate(date.value, { day: "numeric", month: "long" })}. Change it any time in Settings.`); });
-  slot.addEventListener("click", async (e) => {
+  // the design system's action card, asking in a sentence, answered in place
+  const course = ctx.course?.name || ctx.subject;
+  const title = q.key === "examDate" ? (course ? `When's your ${course} exam?` : q.q) : q.key === "board" ? (course ? `Which board is your ${course} exam with?` : q.q) : q.q;
+  const actions = q.key === "examDate" || q.key === "examPassed" ? [{ label: "No exam: at my own pace", icon: "route", soft: true, attrs: "data-none" }, { label: "Not now", soft: true, attrs: "data-skip" }]
+    : q.key === "board" ? [{ label: "Not sure", soft: true, attrs: 'data-board=""' }, { label: "Not now", soft: true, attrs: "data-skip" }]
+    : [{ label: "Choose a subject", icon: "book", href: "#/start" }, { label: "Not now", soft: true, attrs: "data-skip" }];
+  slot.innerHTML = actionCard({ tag: "aside", cls: "ctx-q", kicker: "One quick question", title, why: q.why, iconSvg: icon(q.key === "board" ? "badge" : "calendar"), art: false, actions });
+  const text = slot.querySelector(".g-action-text"), acts = slot.querySelector(".g-action-buttons");
+  if (q.key === "examDate" || q.key === "examPassed") {
+    acts.insertAdjacentHTML("beforebegin", `<form class="ctx-q-form"><label><span class="sr-only">Exam date</span><input type="date" name="d" min="${today()}" required></label><button class="g-act" type="submit"><span>Save</span></button><p class="ctx-q-echo" aria-live="polite"></p></form>`);
+    const date = text.querySelector("input[type=date]"), echo = text.querySelector(".ctx-q-echo");
+    wireDateShortcuts(date, { kind: "deadline" });
+    // say back what the date means, so the answer feels heard
+    date.addEventListener("change", () => { echo.textContent = untilText(date.value); });
+    text.querySelector(".ctx-q-form").addEventListener("submit", async (e) => { e.preventDefault(); if (!date.value) { date.focus(); return; } profile = await store.saveProfile({ exam_date: date.value, goal: profile.goal === "curious" ? "exam" : profile.goal || "exam" }); done(`Saved: your plan works back from ${fmtDate(date.value, { day: "numeric", month: "long" })}. Change it any time in Settings.`); });
+  } else if (q.key === "board") {
+    acts.insertAdjacentHTML("beforebegin", `<div class="ctx-q-chips gx-sugg" role="group" aria-label="Exam boards">${Object.entries(BOARD_NAMES).map(([k, n]) => `<button type="button" data-board="${k}">${esc(n)}</button>`).join("")}</div>`);
+  }
+  async function done(msg) { dismissQuestion(q.key); if (msg) toast(msg, { tone: "ok" }); await contextAskInto(slot); }
+  slot.onclick = async (e) => {
     if (e.target.closest("[data-skip]")) { done(); return; }
     if (e.target.closest("[data-none]")) { profile = await store.saveProfile({ exam_date: null, goal: "curious" }); done("Saved: learning at your own pace. Add an exam date any time in Settings."); return; }
     const b = e.target.closest("[data-board]"); if (b) { await saveLearner(store, { board: b.dataset.board || null }); profile = await store.getProfile(); done(b.dataset.board ? `Saved: ${BOARD_NAMES[b.dataset.board]}. Search and specifications show its content first.` : ""); }
-  });
+  };
+}
+// says back what an exam date means, so the answer feels heard: "That's 6 weeks away: …"
+function untilText(v, { short = false } = {}) {
+  const days = v ? Math.round((Date.parse(`${v}T12:00`) - Date.now()) / 864e5) : 0;
+  if (days <= 0) return "";
+  const when = `That's ${days === 1 ? "tomorrow" : days < 14 ? `${days} days away` : `${Math.round(days / 7)} weeks away`}`;
+  return short ? `${when}.` : `${when}: your plan will aim to finish a little before it.`;
 }
 // drafts this device kept of forms left part-way (autosave in kit/ui/forms.js): where to finish them
 const DRAFT_PLACES = [[/^plan:block$/, "A study block", "#/plan"], [/^goal:new$/, "A new goal", "#/goal/new"], [/^goal:(.+)$/, "Changes to a goal", (m) => `#/goal/edit/${encodeURIComponent(m[1])}`], [/^notes:new$/, "Notes for flashcards", "#/new"], [/^import$/, "A flashcard import", "#/import"]];
 async function draftsInto(slot) {
   if (!slot) return;
   const { drafts, dropDraft } = await import("../ui/forms.js");
-  const list = Object.entries(drafts()).map(([k, d]) => { const p = DRAFT_PLACES.find(([re]) => re.test(k)); if (!p) return null; const m = k.match(p[0]); return { k, label: p[1], href: typeof p[2] === "function" ? p[2](m) : p[2], title: d.v.title || "", t: d.t }; }).filter(Boolean).slice(0, 4);
+  const list = Object.entries(drafts()).map(([k, d]) => { const p = DRAFT_PLACES.find(([re]) => re.test(k)); if (!p) return null; const m = k.match(p[0]); return { k, label: p[1], href: typeof p[2] === "function" ? p[2](m) : p[2], title: d.v.title || "", t: d.t }; }).filter(Boolean).sort((a, b) => b.t - a.t);
   if (!list.length) { slot.innerHTML = ""; return; }
-  slot.innerHTML = `<aside class="panel glass drafts-card" aria-labelledby="dr-h"><p class="wd-k" id="dr-h">Unfinished</p><ul>${list.map((d) => `<li><a href="${esc(d.href)}"><b>${esc(d.label)}</b>${d.title ? `: ${esc(d.title)}` : ""}<small>Draft from ${esc(fmtDate(new Date(d.t).toISOString().slice(0, 10), { weekday: "short", day: "numeric", month: "short" }))}</small></a><button type="button" class="gx-link" data-drop="${esc(d.k)}" aria-label="Discard the draft">Discard</button></li>`).join("")}</ul></aside>`;
-  slot.addEventListener("click", (e) => { const b = e.target.closest("[data-drop]"); if (b) { dropDraft(b.dataset.drop); draftsInto(slot); } }, { once: true });
+  // one quiet line, only when something was left part-way: carry on, or let it go
+  const d = list[0];
+  slot.innerHTML = `<p class="drafts-line">${icon("pencil")}<span>You left ${esc(d.label.toLowerCase())}${d.title ? ` (“${esc(d.title)}”)` : ""} part-way.${list.length > 1 ? ` <small>And ${list.length - 1} more.</small>` : ""}</span><a class="gx-link" href="${esc(d.href)}">Carry on</a><button type="button" class="gx-link" data-drop="${esc(d.k)}">Discard</button></p>`;
+  slot.onclick = (e) => { const b = e.target.closest("[data-drop]"); if (b) { dropDraft(b.dataset.drop); draftsInto(slot); } };
 }
 
 async function renderToday() {
@@ -1432,8 +1472,19 @@ async function renderGoalForm(arg, more = []) {
   wireDateShortcuts(form.target_date, { kind: "deadline" });
   combobox(form.course, { placeholder: "Type a course" });
   validate(form);
-  const gdraft = autosave(form, `goal:${g ? g.id : "new"}`, { onRestore: show });
   const stepRow = (t = "") => `<li data-id="" data-done=""><label><input type="checkbox"> <input class="gf-step" value="${esc(t)}" maxlength="120" aria-label="Step"></label><button type="button" class="icon-btn" data-del aria-label="Remove step">${icon("x")}</button></li>`;
+  // the checklist steps go into the draft too, through one hidden field, and are rebuilt when it's put back
+  form.insertAdjacentHTML("beforeend", `<input type="hidden" name="steps_draft">`);
+  const stepsField = form.steps_draft, syncSteps = (e) => { if (e?.target === stepsField) return; stepsField.value = JSON.stringify([...view.querySelectorAll("#gf-steps li")].map((li) => [li.querySelector(".gf-step").value, li.querySelector("input[type=checkbox]").checked, li.dataset.id || "", li.dataset.done || ""])); };
+  syncSteps();
+  form.addEventListener("input", syncSteps, true); form.addEventListener("change", syncSteps, true); form.addEventListener("click", () => setTimeout(syncSteps), true);
+  const restoreSteps = () => {
+    let rows; try { rows = JSON.parse(stepsField.value || "null"); } catch { rows = null; }
+    if (!Array.isArray(rows)) return;
+    const ul = view.querySelector("#gf-steps"); ul.innerHTML = rows.map(() => stepRow()).join("");
+    [...ul.children].forEach((li, i) => { const [t, done, id, at] = rows[i]; li.querySelector(".gf-step").value = t || ""; li.querySelector("input[type=checkbox]").checked = Boolean(done); li.dataset.id = id || ""; li.dataset.done = at || ""; });
+  };
+  const gdraft = autosave(form, `goal:${g ? g.id : "new"}`, { onRestore: () => { restoreSteps(); show(); } });
   view.querySelector("#gf-add").addEventListener("click", () => { view.querySelector("#gf-steps").insertAdjacentHTML("beforeend", stepRow()); view.querySelector("#gf-steps li:last-child .gf-step").focus(); });
   view.querySelector("#gf-steps").addEventListener("click", (e) => { if (e.target.closest("[data-del]")) e.target.closest("li").remove(); });
   form.addEventListener("submit", async (e) => {
@@ -1704,13 +1755,15 @@ async function renderPlan(arg) {
       </article>
     </div>
     <h2 class="lo-h">This week</h2>
-    <form class="panel glass add-block" id="add-block">
-      <label><span>Day</span><select name="day">${days.map((d, k) => `<option value="${d}">${k === 0 ? "Today" : fmtDate(d, { weekday: "long", day: "numeric" })}</option>`).join("")}</select></label>
-      <label><span>From</span><input type="time" name="from" value="${nextQuarter()}" step="900" required></label>
-      <label><span>For</span><select name="mins">${DURATIONS.map(([m, l]) => `<option value="${m}" ${m === blockMinutes() ? "selected" : ""}>${l}</option>`).join("")}<option value="custom">Until…</option></select></label>
-      <label data-show-if="mins=custom"><span>Until</span><input type="time" name="to" step="900" value="${addMinutes(nextQuarter(), blockMinutes())}"></label>
-      <label class="grow"><span>What</span><input name="title" placeholder="e.g. Physiology reading" required maxlength="80" data-required-msg="Say what you'll study, e.g. Physiology reading"></label>
-      <div class="row-actions"><button class="btn btn-light lg btn-sm" type="submit"><span>Add block</span></button></div>
+    <form class="panel glass add-block composer" id="add-block" aria-label="Add a study block">
+      <div data-draft-note></div>
+      <label class="composer-what"><span class="sr-only">What will you study?</span><input name="title" placeholder="What will you study?" required maxlength="80" data-required-msg="Say what you'll study, e.g. Physiology reading" autocomplete="off"></label>
+      <div class="composer-when">
+        <div class="composer-part"><span class="composer-k">On</span>${segmentedHtml("day", days.map((d, k) => [d, k === 0 ? "Today" : k === 1 ? "Tomorrow" : fmtDate(d, { weekday: "short" })]), days[0], "Day")}<input type="hidden" name="day" value="${days[0]}"></div>
+        <div class="composer-part"><label class="composer-k" for="ab-from">At</label><input id="ab-from" type="time" name="from" value="${nextQuarter()}" step="900" required></div>
+        <div class="composer-part"><span class="composer-k">For</span>${segmentedHtml("mins", DURATIONS.map(([m]) => [String(m), m < 60 ? `${m} min` : m === 60 ? "1 hr" : "1½ hr"]), String(blockMinutes()), "How long")}<input type="hidden" name="mins" value="${blockMinutes()}"></div>
+        <button class="btn btn-primary lg btn-sm composer-go" type="submit"><span>${icon("calendar")} Add to my week</span></button>
+      </div>
     </form>
     <div class="week-list">${days.map((d, k) => {
       const list = blocks.filter((b) => b.day === d).sort((a, b) => a.start_min - b.start_min);
@@ -1730,15 +1783,16 @@ async function renderPlan(arg) {
     const form = view.querySelector("#add-block"), toMin = (t) => { const [h, m] = String(t).split(":").map(Number); return h * 60 + m; };
     const ctx = await learningContext(profile, {}, { subjectName: subjectOf });
     const title = form.querySelector("[name=title]");
-    if (ctx.course?.name) title.placeholder = `e.g. ${ctx.course.name} revision`;
-    conditional(form);
-    wireTimeShortcuts(form.querySelector("[name=from]"), { day: () => form.querySelector("[name=day]").value });
-    const draft = autosave(form, "plan:block", { start: valuesOf(form) });
-    templates(form, "plan-block", { omit: ["day"] });
+    if (ctx.course?.name) title.placeholder = `What will you study? e.g. ${ctx.course.name} revision`;
+    // the day and length are segmented choices (the design system's .gx-seg) writing to hidden fields the form submits
+    const syncSegs = () => form.querySelectorAll(".gx-seg").forEach((g) => { const v = form.querySelector(`[name=${g.dataset.seg}]`).value; g.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.v === v))); });
+    wireSegmented(form, (v, name) => { const el = form.querySelector(`[name=${name}]`); el.value = v; el.dispatchEvent(new Event("change", { bubbles: true })); tShort.repaint(); });
+    const tShort = wireTimeShortcuts(form.querySelector("[name=from]"), { day: () => form.querySelector("[name=day]").value });
+    const draft = autosave(form, "plan:block", { start: valuesOf(form), onRestore: syncSegs });
+    templates(form, "plan-block", { omit: ["day"], onApply: syncSegs, describe: (v) => `${v.from} for ${v.mins} minutes` });
     validate(form, {
-      rules: { to: (v, f) => (f.querySelector("[name=mins]").value === "custom" && v && toMin(v) <= toMin(f.querySelector("[name=from]").value) ? "The end needs to be after the start" : "") },
       onValid: async (v) => {
-        const a = toMin(v.from), b = v.mins === "custom" ? toMin(v.to) : Math.min(24 * 60 - 1, a + Number(v.mins));
+        const a = toMin(v.from), b = Math.min(24 * 60 - 1, a + Number(v.mins));
         await store.saveBlock({ day: v.day, start_min: a, end_min: b, title: String(v.title).trim(), cal: "study" });
         draft.clear();
         logEvent({ act: "created", href: `${location.pathname}#/plan`, title: String(v.title).trim() || "A study block", kind: "block", where: `Smart Plan · ${v.day}` });
@@ -1808,7 +1862,7 @@ async function renderAccount() {
       <label data-show-if="goal=exam,qualification"><span>Exam date</span><input type="date" name="exam_date" value="${profile.exam_date || ""}"></label>
       <label data-show-if="level=school"><span>Exam board (optional)</span><select name="board"><option value="">Not sure, or none</option>${Object.entries(BOARD_NAMES).map(([k, n]) => `<option value="${k}" ${learnerOf(profile).board === k ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label>
       <div class="wide"><span class="gf-label">Your subjects</span><div id="pf-subjects"></div><small class="sub">Every Gradify site you study on. Search, the course switcher and new notes start with these.</small></div>
-      <label><span>Daily study time</span><select name="daily_minutes">${[10, 20, 30, 45, 60, 90].map((m) => `<option value="${m}" ${Number(profile.daily_minutes) === m ? "selected" : ""}>${m} minutes</option>`).join("")}</select></label>
+      <label><span>Daily study time</span><select name="daily_minutes">${[...new Set([10, 20, 25, 30, 45, 60, 90, Number(profile.daily_minutes) || 25])].sort((a, b) => a - b).map((m) => `<option value="${m}" ${(Number(profile.daily_minutes) || 25) === m ? "selected" : ""}>${m} minutes</option>`).join("")}</select></label>
       <label><span>Level</span><select name="level">${[["school", "School"], ["undergraduate", "University"], ["postgraduate", "Postgraduate"], ["professional", "Professional"]].map(([v, l]) => `<option value="${v}" ${profile.level === v ? "selected" : ""}>${l}</option>`).join("")}</select></label>
       <label><span>What you already know about ${esc(s.n)}</span><select name="prior">${PRIOR.map(([v, l]) => `<option value="${v}" ${(learnerOf(profile).prior[s.n] || "new") === v ? "selected" : ""}>${l}</option>`).join("")}</select></label>
       ${prefsFields(learnerOf(profile).prefs)}
@@ -1847,9 +1901,12 @@ async function renderAccount() {
         show("saved");
       } catch (err) { console.warn(err); show("failed"); }
     };
-    const queue = () => { show("unsaved"); clearTimeout(t); t = setTimeout(save, 500); };
+    // one save at a time, in order: each reads the form when it runs, so the last one sends what's there now
+    let pending = Promise.resolve();
+    const saveInOrder = () => (pending = pending.then(save, save));
+    const queue = () => { show("unsaved"); clearTimeout(t); t = setTimeout(saveInOrder, 500); };
     form.addEventListener("change", queue);
-    form.addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(t); save(); });
+    form.addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(t); saveInOrder(); });
   }
   $("#open-access")?.addEventListener("click", (e) => window.gradifyAccess?.open(e.currentTarget));
   $("#haptics")?.addEventListener("change", (e) => { setHaptics(e.target.checked); haptic("success"); });
@@ -1876,7 +1933,7 @@ async function renderAccount() {
   });
   $("#google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
   // signing out forgets this device's recent and saved searches too, so the next person on it doesn't see them
-  $("#signout")?.addEventListener("click", async () => { await store.signOut(); (await import("../search/memory.js")).clearSearchMemory(); location.reload(); });
+  $("#signout")?.addEventListener("click", async () => { await store.signOut(); (await import("../search/memory.js")).clearSearchMemory(); clearDrafts(); location.reload(); });
 }
 
 // The learner's Gradify plan on the Account page: Free, Pro or Ultra, what needs doing, Manage billing, and Gradify AI used
