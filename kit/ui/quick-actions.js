@@ -15,7 +15,7 @@ import { esc, ensureStyles, isMac } from "./store.js";
 import { uiIcon } from "./icons.js";
 import { openModal, overlayOpen } from "./overlay.js";
 import { toast, setUndoRouter } from "./feedback.js";
-import { shortcuts } from "./keys.js";
+import { shortcuts, typing } from "./keys.js";
 import { createCollection, collections, addToCollection } from "../data/links.js";
 import { folderLabel } from "../data/organise.js";
 
@@ -46,7 +46,8 @@ export function undoable(html, undo, { label = "", ...opts } = {}) {
 }
 // ⌘Z: a change whose notice has gone, but which is newer than any notice still offering Undo, is the one undone.
 // It keeps the ⌘Z shortcut's own rules: never while a dialog is open, nor in Notes, whose ⌘Z is its own
-const keyUndoAllowed = () => !overlayOpen() && !routeKey().startsWith("#/notes");
+// (and, as every shortcut does, it stands aside while the learner is typing or in a part of the page with its own keys)
+const keyUndoAllowed = () => !overlayOpen() && !routeKey().startsWith("#/notes") && !typing(document.activeElement);
 setUndoRouter((visibleSeq) => {
   if (!keyUndoAllowed()) return false;
   const u = [...undos].reverse().find((x) => !x.done);

@@ -38,7 +38,8 @@ export const withKey = (label, keys) => `${label} (${kbdParts(keys).filter((p) =
 
 const registry = new Set();
 let pending = null, pendingT = null, wired = false;
-const typing = (t) => Boolean(t?.closest?.("input, textarea, select, [contenteditable], [contenteditable=''], .co-ix, .co-lab"));
+/** is the learner typing (or working inside a part of a page that takes keys itself)? Shortcuts stand aside then */
+export const typing = (t) => Boolean(t?.closest?.("input, textarea, select, [contenteditable], [contenteditable=''], .co-ix, .co-lab"));
 
 function onKey(e) {
   if (e.defaultPrevented || e.isComposing) return;
