@@ -166,7 +166,19 @@ test("undo: the notice's Undo and ⌘Z at the same moment share one undo and its
   undoable("x", () => new Promise((r) => { runs++; release = r; }));
   const u = _undos().at(-1);
   const a = u.run(), b = undoLast();
+  await new Promise((r) => setTimeout(r, 0));   // the undo starts on the next turn
   release();
   assert.equal(await a, true); assert.equal(await b, true);
   assert.equal(runs, 1);
+});
+
+test("undo: one that fails at once (not after a wait) can still be tried again", async () => {
+  const { undoable, undoLast, _undos } = await import("../kit/ui/quick-actions.js");
+  _undos().length = 0;
+  globalThis.CSS ??= { escape: (x) => String(x) };
+  let tries = 0;
+  undoable("x", () => { tries++; if (tries === 1) throw new Error("sync failure"); });
+  assert.equal(await undoLast(), false);   // failed
+  assert.equal(await undoLast(), true);    // tried again, and done
+  assert.equal(tries, 2);
 });

@@ -32,11 +32,11 @@ export function undoable(html, undo, { label = "", ...opts } = {}) {
   u.run = () => {
     if (u.done) return Promise.resolve(false);
     if (u.pending) return u.pending;
-    u.pending = (async () => {
-      try { const r = await undo(); u.done = true; return r !== false; }
-      catch (e) { console.warn("undo", e); return "failed"; }
-      finally { u.pending = null; }
-    })();
+    // undo() runs only once pending is set, so an undo that throws at once still clears it and can be tried again
+    u.pending = Promise.resolve()
+      .then(() => undo())
+      .then((r) => { u.done = true; return r !== false; }, (e) => { console.warn("undo", e); return "failed"; })
+      .finally(() => { u.pending = null; });
     return u.pending;
   };
   undos.push(u); if (undos.length > 20) undos.shift();
