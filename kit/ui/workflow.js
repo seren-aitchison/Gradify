@@ -25,6 +25,16 @@ function saveFlows(list) {
   dispatchEvent(new CustomEvent(EVT));
 }
 const update = (id, fn) => { const all = flows(), i = all.findIndex((f) => f.id === id); if (i < 0) return null; all[i] = fn(all[i]); saveFlows(all); return all[i]; };
+/**
+ * Pathways belong to whoever made them on this device: when a different account (or no account, after one) is
+ * here, the last one's pathways and hand-off go, even if they never pressed Sign out (an expired session, say).
+ */
+export function bindPathways(userId) {
+  const OWNER = "gradify.flows.owner";
+  let was = null; try { was = localStorage.getItem(OWNER); } catch { /* storage off */ }
+  if (was && was !== (userId || "")) clearPathways();
+  try { if (userId) localStorage.setItem(OWNER, userId); else localStorage.removeItem(OWNER); } catch { /* storage off */ }
+}
 /** on sign-out: this device's pathways and any lesson hand-off go, so the next person on a shared browser sees none */
 export function clearPathways() {
   memory = null;
@@ -147,17 +157,22 @@ export async function schedulePathway(flow, store) {
       const b = plan[n], i = left[n];
       const start = 18 * 60 + (at[b.day] || 0); at[b.day] = (at[b.day] || 0) + b.minutes + 5;
       // the step is reserved in shared storage before its block is saved, so another tab sees it taken; the
-      // reservation is released if the save fails (a reservation older than two minutes counts as abandoned)
+      // reservation is released if the save fails (one held over ten minutes, by a tab that closed, is abandoned)
       let mine = false;
       update(flow.id, (f) => {
-        const held = f.holding?.[i], live = held && Date.now() - held < 120e3;
+        const held = f.holding?.[i], live = held && Date.now() - held < 600e3;
         if (!f.steps.some((st) => st.id === i) || (f.booked || []).includes(i) || live) return f;
         mine = true; return { ...f, holding: { ...(f.holding || {}), [i]: Date.now() } };
       });
       if (!mine) continue;
       const release = (booked) => update(flow.id, (f) => { const h = { ...(f.holding || {}) }; delete h[i]; return { ...f, holding: h, ...(booked ? { booked: [...new Set([...(f.booked || []), i])] } : {}) }; });
-      try { await s.saveBlock({ day: b.day, start_min: start, end_min: start + b.minutes, title: `${stepName(b.k)}: ${flow.ctx.lessonTitle || flow.title}`, cal: "study" }); }
-      catch (e) { release(false); throw e; }
+      // and the write is idempotent: if the plan already has this step's block (a save whose answer was lost, or
+      // another tab that got there first), it's recorded as booked instead of being added again
+      const title = `${stepName(b.k)}: ${flow.ctx.lessonTitle || flow.title}`;
+      try {
+        const there = (await s.listBlocks(b.day, b.day)).some((x) => x.title === title && !x.done);
+        if (!there) await s.saveBlock({ day: b.day, start_min: start, end_min: start + b.minutes, title, cal: "study" });
+      } catch (e) { release(false); throw e; }
       release(true);
     }
     update(flow.id, (f) => ({ ...f, scheduled: Date.now() }));

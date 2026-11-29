@@ -69,7 +69,7 @@ import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCs
 import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED } from "../data/learner-state.js";
 import { renderCollections, tagDialog } from "./collections-view.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
-import { mountPathwayBar, pathwaysPanel, clearPathways } from "../ui/workflow.js";
+import { mountPathwayBar, pathwaysPanel, clearPathways, bindPathways } from "../ui/workflow.js";
 import { clearSearchMemory } from "../search/memory.js";
 import { encodeTest } from "../assess/target-test.js";
 import { clearDrafts, autosave, validate, conditional, wireTimeShortcuts, wireDateShortcuts, templates, valuesOf, combobox, chipSelect, nextQuarter, addMinutes, DURATIONS } from "../ui/forms.js";
@@ -2157,6 +2157,7 @@ async function start() {
   if (user) recordFirstTouch(cloud.db, user);
   // the learner's record (pins, tabs, history, links, collections…) syncs with the account (kit/data/learner-state.js)
   if (user) attachAccount(cloud).catch(() => {});
+  bindPathways(user?.id || null);
   cloud?.onAuth((u) => { if (Boolean(u) !== Boolean(user)) location.reload(); });
   // on a sub-site, the app only sees that site's notes and progress
   if (SITE) { store = scopeToSite(store, SITE); picks.site = SITE; }
