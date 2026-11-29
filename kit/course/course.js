@@ -1807,12 +1807,12 @@ export function mountCourse(root, cfg) {
           <span class="cx-secname" aria-hidden="true" hidden></span>
           <div class="cx-lact cx-strip" role="toolbar" aria-label="This lesson">
             <span class="cx-save" hidden></span>
-            ${N ? `<button type="button" class="cx-sa" data-strip-notes title="Your notes, highlights and bookmarked sections (M)">${ic("notes")}<span>Notes</span><i class="cx-sa-n" hidden></i></button>` : ""}
-            ${N?.cards.length ? `<button type="button" class="cx-sa" data-cards title="This lesson's flashcards">${ic("cards")}<span>Flashcards</span></button>` : ""}
-            ${nQ ? `<a class="cx-sa" href="#co-check" data-jump="co-check" title="Check yourself: ${nQ} question${nQ > 1 ? "s" : ""}">${ic("target")}<span>Questions</span></a>` : ""}
-            <button type="button" class="cx-sa" data-mark aria-pressed="${marked(id)}" title="Bookmark this lesson (B)">${ic(marked(id) ? "bookmarked" : "bookmark")}<span>${marked(id) ? "Bookmarked" : "Bookmark"}</span></button>
-            <button type="button" class="cx-sa" data-strip-sched title="Put revising it in your plan">${ic("clock")}<span>Schedule</span></button>
-            <button type="button" class="cx-sa" data-strip-related title="What it builds on and connects to">${ic("link")}<span>Related</span></button>
+            ${N ? `<button type="button" class="cx-sa" data-strip-notes aria-label="Your notes" title="Your notes, highlights and bookmarked sections (M)">${ic("notes")}<span>Notes</span><i class="cx-sa-n" hidden></i></button>` : ""}
+            ${N?.cards.length ? `<button type="button" class="cx-sa" data-cards aria-label="Flashcards" title="This lesson's flashcards">${ic("cards")}<span>Flashcards</span></button>` : ""}
+            ${nQ ? `<a class="cx-sa" href="#co-check" data-jump="co-check" aria-label="Questions" title="Check yourself: ${nQ} question${nQ > 1 ? "s" : ""}">${ic("target")}<span>Questions</span></a>` : ""}
+            <button type="button" class="cx-sa" data-mark aria-pressed="${marked(id)}" aria-label="Bookmark this lesson" title="Bookmark this lesson (B)">${ic(marked(id) ? "bookmarked" : "bookmark")}<span>${marked(id) ? "Bookmarked" : "Bookmark"}</span></button>
+            <button type="button" class="cx-sa" data-strip-sched aria-label="Schedule revision" title="Put revising it in your plan">${ic("clock")}<span>Schedule</span></button>
+            <button type="button" class="cx-sa" data-strip-related aria-label="Related" title="What it builds on and connects to">${ic("link")}<span>Related</span></button>
             <button type="button" class="cx-ib" data-strip-view title="Reading: summary, key points, listen, focus, text settings" aria-label="Reading options">${ic("text")}</button>
             <span class="cx-pn">${prev ? `<a class="cx-ib" href="#/lesson/${prev.id}" title="Previous: ${esc(prev.title)} (←)" aria-label="Previous lesson">${ic("left")}</a>` : `<span class="cx-ib off">${ic("left")}</span>`}<small>${l.i + 1} / ${u.lessons.length}</small>${next ? `<a class="cx-ib" href="#/lesson/${next.id}" title="Next: ${esc(next.title)} (→)" aria-label="Next lesson">${ic("right")}</a>` : `<span class="cx-ib off">${ic("right")}</span>`}</span>
           </div>

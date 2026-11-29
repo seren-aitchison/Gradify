@@ -304,7 +304,10 @@ export function mountReading(ctx) {
 
   // ---------- Notes: everything the learner has added to this lesson ----------
   const count = () => highlightsOf(S, id).filter((h) => h.c !== "none" || h.note).length + sectionMarksOf(S, id).length + (ctx.noteOf() ? 1 : 0);
-  function paintCount() { main.querySelectorAll("[data-strip-notes] .cx-sa-n").forEach((n) => { const c = count(); n.textContent = c || ""; n.hidden = !c; }); }
+  function paintCount() {
+    const c = count();
+    main.querySelectorAll("[data-strip-notes]").forEach((b) => { b.setAttribute("aria-label", c ? `Your notes (${c})` : "Your notes"); const n = b.querySelector(".cx-sa-n"); if (n) { n.textContent = c || ""; n.hidden = !c; } });
+  }
   function openNotes() {
     const hs = highlightsOf(S, id), marks = sectionMarksOf(S, id), bySec = new Map();
     // in reading order: by where each passage is in its section (a diagram's or a section's note first)
