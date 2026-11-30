@@ -2,13 +2,14 @@
 // Graph and Twitter cards for link previews in group chats, visible breadcrumbs with matching BreadcrumbList structured
 // data, any other JSON-LD the page needs, a "Last updated" date, and the "Share with your study group" button.
 // Everything is static HTML, so search engines and AI crawlers read the whole page without running JavaScript.
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { hubHeader, hubFooter } from "../sync-headers.mjs";
 import { actionCard } from "../../kit/core/action-card.js";
 
 export const ORIGIN = "https://getgradify.com";
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 export const url = (path) => `${ORIGIN}/${String(path).replace(/^\//, "").replace(/(^|\/)index\.html$/, "$1")}`;
+import { TERM_EXTRAS } from "./term-extras.mjs";
 const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
 
 export const ORG = {
@@ -18,6 +19,30 @@ export const ORG = {
   sameAs: ["https://www.tiktok.com/@gradify7"],
   description: "Gradify turns your notes into flashcards and mind maps checked against what you wrote, and schedules revision with spaced repetition. Free courses across 30+ subjects.",
 };
+
+// ---------- internal links: the key terms a page mentions, linked to their pages ----------
+// Guides, tools, comparisons and checklists name terms that have their own pages (the study-technique glossary and
+// the hand-written key terms in term-extras.mjs) without linking them. Up to 8 per page, in the order first mentioned;
+// single words too generic to link safely ("capacity", "gradient") are left out.
+const GENERIC = new Set(["capacity", "tolerance", "saturation", "inference", "gradient", "autonomy", "sensitivity", "delegation", "heuristic"]);
+const LINKABLE = (() => {
+  const out = [];
+  try { for (const d of readdirSync(new URL("../../glossary/", import.meta.url))) if (!d.includes(".")) out.push({ href: `glossary/${d}/`, name: d.replace(/-/g, " ") }); } catch { /* first build */ }
+  for (const slug of Object.keys(TERM_EXTRAS)) if (!GENERIC.has(slug)) out.push({ href: `terms/${slug}/`, name: slug === "egfr" ? "eGFR" : slug === "p-value" ? "p-value" : slug.replace(/-/g, " ") });
+  return out.sort((a, b) => b.name.length - a.name.length);
+})();
+export function keyTermLinks(path, body) {
+  if (!/^(guides|tools|vs|compare|checklists|glossary)\//.test(path)) return "";
+  const text = String(body).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+  const here = path.replace(/index\.html$/, ""), found = [];
+  for (const t of LINKABLE) {
+    if (t.href === here || body.includes(`href="/${t.href}"`) || found.some((f) => f.name.includes(t.name))) continue;
+    const i = text.search(new RegExp(`\\b${t.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}s?\\b`, "i"));
+    if (i >= 0) found.push({ ...t, i });
+  }
+  const pick = found.sort((a, b) => a.i - b.i).slice(0, 8);
+  return pick.length ? `<section class="related" aria-label="Key terms on this page"><h2>Key terms on this page</h2><ul class="cards">${pick.map((t) => `<li><a href="/${t.href}">${esc(t.name.replace(/(^|\s)([a-z])/g, (m, s2, l) => s2 + l.toUpperCase()).replace(/^P-value$/, "p-value").replace(/^EGFR$/, "eGFR"))}</a></li>`).join("")}</ul></section>` : "";
+}
 
 /** "12 November 2026" from "2026-11-12" */
 export const longDate = (iso) => (/^\d{4}-\d{2}$/.test(iso) ? new Date(`${iso}-15T12:00:00Z`).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }) : new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }));
@@ -133,6 +158,7 @@ export function page({ path, title: rawTitle, description: rawDesc, crumbs = [],
     ${breadcrumbs}
     ${updated ? `<p class="updated">${esc(updatedLabel)} <time datetime="${updated}">${longDate(updated)}</time></p>` : ""}
     ${body}
+    ${keyTermLinks(path, body)}
     ${cite ? citeBlock(cite, canonical, updated || "2026-11-23") : ""}
     ${share ? `<p class="share-row"><button type="button" class="share-btn" data-share>Share with your study group</button><span class="share-msg" role="status" aria-live="polite"></span></p>` : ""}
     ${cta ? CTA : ""}
