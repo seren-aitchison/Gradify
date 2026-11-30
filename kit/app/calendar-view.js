@@ -422,8 +422,8 @@ export async function mountCalendar(host, ctx) {
         // another rebuild (or another one's recovery) in progress: this one waits, and says so
         // (on its own key, so this rebuild's Undo notice stays); a different rebuild's unfinished recovery goes first too
         if (!running && ((REBUILD.busy && REBUILD.owner !== me) || (REBUILD.retry && REBUILD.retryOf !== me))) {
-          say(REBUILD.busy ? "Your plan is still being rebuilt. Try again in a moment." : "Finish putting back the other rebuild first.", { key: "pc-wait", tone: "warn", ...(REBUILD.busy ? {} : { action: { label: "Try again", run: () => REBUILD.retry?.() } }) });
-          return Promise.resolve("failed");
+          say(REBUILD.busy ? "Your plan is still being rebuilt. Try again in a moment." : "Finish putting back the other rebuild first.", { key: "gx-undone", tone: "warn", ...(REBUILD.busy ? {} : { action: { label: "Try again", run: () => REBUILD.retry?.() } }) });
+          return Promise.resolve("busy");
         }
         return (running ||= (async () => {
         REBUILD.busy++;

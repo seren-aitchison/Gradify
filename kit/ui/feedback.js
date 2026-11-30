@@ -83,6 +83,8 @@ export function toast(message, opts = {}) {
     undoing = false;
     if (r === false) { close(); toast("That can't be undone any more.", { key: "gx-undone", timeout: 2600 }); return; }
     if (r === "failed") { toast("Couldn't undo that. Try again.", { tone: "warn", key: "gx-undone", timeout: 2600 }); return; }
+    // "busy": not now, and the undo has said why itself; the notice stays, with nothing added on top
+    if (r === "busy") return;
     undone = true; close();
     toast("Undone", { tone: "ok", key: "gx-undone", timeout: 1800, icon: "undo" });
   };
