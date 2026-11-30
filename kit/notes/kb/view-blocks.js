@@ -199,6 +199,7 @@ function drawingEditor(api, id, { onImage = false } = {}) {
     // and Redo does it again. ops and undone hold { add: stroke }, { erase: strokes } or { clear: strokes }; a drawing
     // opened with strokes already in it can still undo those one at a time once its own steps are used up
     $("#pu", el).onclick = () => {
+      end();   // a sweep or stroke still under another pointer is its own step first
       const op = ops.pop();
       if (op?.clear) { data.strokes = op.clear; undone.push(op); }
       else if (op?.erase) { data.strokes = op.before.slice(); undone.push(op); }   // as it was, in its original order
@@ -207,13 +208,14 @@ function drawingEditor(api, id, { onImage = false } = {}) {
       paint();
     };
     $("#pr", el).onclick = () => {
+      end();
       const op = undone.pop(); if (!op) return;
       if (op.clear) { op.clear = data.strokes; data.strokes = []; }
       else if (op.erase) data.strokes = op.before.filter((s) => !op.erase.includes(s));
       else data.strokes.push(op.add);
       ops.push(op); paint();
     };
-    $("#pc", el).onclick = () => { if (!data.strokes.length) return; ops.push({ clear: data.strokes }); data.strokes = []; undone.length = 0; paint(); };
+    $("#pc", el).onclick = () => { end(); if (!data.strokes.length) return; ops.push({ clear: data.strokes }); data.strokes = []; undone.length = 0; paint(); };
     $("#psave", el).onclick = () => {
       api.change(() => (onImage ? M.update(kb, id, { image: { ...kb.rems[id].image, ink: data } }) : M.update(kb, id, { drawing: data })));
       api.closeModal();
