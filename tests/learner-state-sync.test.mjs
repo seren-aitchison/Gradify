@@ -166,3 +166,14 @@ test("sign-out clears what another tab wrote just before, though this tab hasn't
   LS.reload(); other.reload();
   assert.equal(LS.list("life").length, 0, "the other tab's record is gone too");
 });
+
+test("a tab with Life still in memory can't write it back after another tab signed out", async () => {
+  fresh();
+  const other = await import("../kit/data/learner-state.js?tab=5"); other.reload();
+  LS.put("life", "r3", { id: "r3", title: "Therapy notes" });            // this tab has Life in memory
+  other.reload(); other.forgetLocal("life");                              // another tab signs out; no storage event here
+  LS.put("pin", "/x", { href: "/x", title: "X" });                        // a later, unrelated change in this tab
+  LS.reload();
+  assert.equal(LS.list("life").length, 0, "Life stays forgotten");
+  assert.equal(LS.get("pin", "/x").title, "X", "the unrelated change is kept");
+});

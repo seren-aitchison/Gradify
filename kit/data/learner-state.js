@@ -108,6 +108,8 @@ export function deviceId() {
   if (!d) { d = (globalThis.crypto?.randomUUID?.() || `${Date.now().toString(36)}${Math.random().toString(36).slice(2)}`).slice(0, 12); try { ls()?.setItem(DEV, d); } catch { /* private mode */ } }
   return d;
 }
+// the forget marker as it was when this tab read the record: a different one means a tab has since forgotten a kind
+let seenForgot = null;
 let cache = null, status = { state: "local", at: null, waiting: 0 };
 const listeners = new Set(), statusListeners = new Set();
 const emit = (kinds) => listeners.forEach((f) => { try { f(kinds); } catch { /* a listener's own problem */ } });
@@ -120,6 +122,7 @@ function writeMirror(rec) {
 }
 function load() {
   if (cache) return cache;
+  seenForgot = JSON.stringify(read(FORGOT, null));
   const rec = read(KEY, null);
   if (rec?.entries) {
     cache = rec;
@@ -136,6 +139,10 @@ function load() {
 /** forget the copy in memory (another tab or version changed the record): the next read loads it again */
 export function reload() { cache = null; }
 function save(kinds) {
+  // another tab forgot a kind (signing out) since this tab read the record: this tab's copy of it mustn't be written
+  // back (its storage event may not have arrived yet); a change of that kind made here meanwhile goes with it
+  const forgot = JSON.stringify(read(FORGOT, null));
+  if (forgot !== seenForgot) { const f = JSON.parse(forgot); if (f?.kind) for (const [k, e] of Object.entries(cache.entries)) if (e.kind === f.kind) delete cache.entries[k]; seenForgot = forgot; cache.pulled = null; }
   cache.entries = prune(cache.entries);
   writeMirror(cache);
   write(KEY, cache);
@@ -155,7 +162,7 @@ let last = 0; const stamp = () => (last = Math.max(Date.now(), last + 1));
 globalThis.addEventListener?.("storage", (e) => {
   if (e.key === KEY) { cache = null; emit(null); }
   // another tab is signing out and forgot a copy: this tab stops syncing too (or it would pull the copy straight back)
-  if (e.key === FORGOT && e.newValue) { account = null; clearTimeout(timer); }
+  if (e.key === FORGOT && e.newValue) { account = null; clearTimeout(timer); cache = null; emit(null); }
 });
 /** this device's changes of one kind not yet in the account */
 export const pendingOf = (kind) => Object.values(load().entries).filter((e) => e.kind === kind && e.dev === deviceId() && e.t > (load().pushed || 0)).length;
