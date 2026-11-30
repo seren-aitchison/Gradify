@@ -13,7 +13,7 @@ const T = (h, html, take = "", test = null) => ({ h, html, take, test });
 // { slug, group, title, description, h1, answer, sections: [T], faq, links: [[href, label]], howto?: [steps] }
 export const GUIDES2 = [
   // ---------- exam technique ----------
-  { slug: "command-words", group: "exam", title: "Exam Command Words Explained (State, Explain, Evaluate) · Gradify", description: "What state, describe, explain, compare, evaluate and 'to what extent' want, with weak vs full-mark answers. For GCSE, A level, IB and university exams.",
+  { slug: "command-words", group: "exam", title: "Exam Command Words Explained: State, Explain, Evaluate", description: "What state, describe, explain, compare, evaluate and 'to what extent' want, with weak vs full-mark answers. For GCSE, A level, IB and university exams.",
     h1: "Exam command words: what each one wants", answer: "The command word tells you what kind of answer earns the marks: 'state' wants a fact, 'describe' wants what happens, 'explain' wants why or how, and 'evaluate' wants a judgement backed by evidence on both sides. Most lost marks on short answers come from answering a different command word from the one asked.",
     sections: [
       T("What's the difference between describe and explain?", `<div class="scroll"><table><thead><tr><th>Question</th><th>Weak answer</th><th>Full-mark approach</th></tr></thead><tbody><tr><td>Describe the trend in the graph.</td><td>"It goes up because more enzyme is made."</td><td>"The rate increases steadily from 10 to 40 °C, peaks at 40 °C (2.4 units), then falls sharply to zero by 60 °C." (Data quoted, no reasons.)</td></tr><tr><td>Explain the trend.</td><td>"The rate increases then decreases."</td><td>"Rate rises because molecules have more kinetic energy, so more successful collisions; above 40 °C hydrogen bonds break, the active site changes shape and fewer enzyme-substrate complexes form."</td></tr></tbody></table></div>`, "Describe = what happens (with data). Explain = why it happens (a cause linked to its effect).", ["A question says 'Describe the results'. Should you give reasons?", "No. Describe asks what the data show: trends, peaks and values with units. Reasons are for 'explain'."]),
@@ -61,7 +61,7 @@ export const GUIDES2 = [
     ],
     faq: [["How do I learn definitions for exams?", "Make one flashcard per definition, answer it from memory word for word, and check every key term against the mark scheme or textbook."]],
     links: [["guides/command-words/", "Command words"], ["guides/long-answer-questions/", "Long-answer questions"], ["glossary/", "Study glossary"]] },
-  { slug: "mcq-traps", group: "exam", title: "Multiple-Choice Exam Traps and How to Spot Them · Gradify", description: "How multiple-choice distractors are built: true statements that don't answer the question, reversed cause and effect, absolutes like always or never, and unit slips.",
+  { slug: "mcq-traps", group: "exam", title: "Multiple-Choice Exam Tips: 4 Traps and How to Spot Them", description: "How multiple-choice distractors are built: true statements that don't answer the question, reversed cause and effect, absolutes like always or never, and unit slips.",
     h1: "Multiple-choice traps: how distractors are built", answer: "Wrong options in a good multiple-choice question are built to catch specific mistakes. The four most common traps are a true statement that doesn't answer the question, reversed cause and effect, extreme absolutes like 'always' or 'never', and a unit or scale slip. Name the trap and the wrong option loses its pull.",
     sections: [
       T("Trap 1: a true statement that doesn't answer the question", `<p>The option is correct science but answers a different question. Re-read the stem after choosing: does your option answer <i>this</i> question?</p>`, "True isn't enough: it has to answer this question."),
@@ -72,7 +72,7 @@ export const GUIDES2 = [
     ],
     faq: [["Is it better to guess on multiple choice?", "If there's no negative marking, never leave one blank: eliminate what you can and guess. Then treat every guess as a gap to revise, even if it was right."]],
     links: [["topics/", "Topic quizzes"], ["questions/", "Practice questions"], ["tools/mistake-log/", "Mistake log"]] },
-  { slug: "graph-reading", group: "exam", title: "How to Read Graphs and Data in Exams (4-Check Scan) · Gradify", description: "Stop losing marks on data questions: a fast 4-check scan of axes and units, scale and log axes, trend vs anomaly, and caveats like error bars and controls.",
+  { slug: "graph-reading", group: "exam", title: "How to Read Graphs in Exams: A 4-Check Method", description: "Stop losing marks on data questions: a fast 4-check scan of axes and units, scale and log axes, trend vs anomaly, and caveats like error bars and controls.",
     h1: "Reading graphs and data: the 4-check scan", answer: "Before you describe any graph, scan four things: the axes and their units, the scale (is it linear or logarithmic, does it start at zero?), the overall trend versus any anomaly, and the caveats (error bars, sample size, control group). Most data-question marks are lost on one of these four.",
     sections: [
       T("1. Axes and units", `<p>Read both axis labels and units aloud. Quote values with units in your answer: "rises from 2.0 to 6.5 mmol dm⁻³", not "goes up".</p>`, "Quote numbers with units every time."),
@@ -92,7 +92,7 @@ export const GUIDES2 = [
     ],
     faq: [["What is a control variable?", "A variable kept the same throughout an experiment so it can't affect the results. You should say how it's kept constant, not just name it."]],
     links: [["checklists/stem-practical/", "STEM practical checklist"], ["checklists/lab-report/", "Lab report checklist"], ["guides/graph-reading/", "Reading graphs"]] },
-  { slug: "unit-conversion", group: "exam", title: "Unit Conversion Traps in Science Exams (and the Fix) · Gradify", description: "The unit slips that cost marks in chemistry, biology, physics and pharmacology: mol vs mmol, µg vs mg, cm³ vs dm³, kJ vs J, and a 3-second sanity check.",
+  { slug: "unit-conversion", group: "exam", title: "Unit Conversion Mistakes in Science Exams (and the Fix)", description: "The unit slips that cost marks in chemistry, biology, physics and pharmacology: mol vs mmol, µg vs mg, cm³ vs dm³, kJ vs J, and a 3-second sanity check.",
     h1: "Unit conversion traps in science exams", answer: "Most unit mistakes are factor-of-1,000 slips: cm³ to dm³, mg to g, mmol to mol, J to kJ. The 3-second check: converting to a smaller unit gives a bigger number, and converting to a bigger unit gives a smaller one. The free unit converter shows the factor for any pair.",
     sections: [
       T("The top unit traps", `<ul><li><b>cm³ vs dm³</b>: titration volumes are in cm³; concentrations are mol dm⁻³. Divide cm³ by 1,000.</li><li><b>µg vs mg</b>: 1 mg = 1,000 µg. In drug doses this slip is a thousand-fold error.</li><li><b>mmol vs mol</b>: 1 mmol = 0.001 mol.</li><li><b>kJ vs J</b>: q = mcΔT gives joules; ΔH is usually quoted in kJ mol⁻¹.</li><li><b>°C vs K</b>: add 273 for kelvin in gas law and Arrhenius calculations.</li><li><b>Percent by mass vs molarity</b>: different quantities, not just different units.</li></ul>`, "A smaller unit always gives a bigger number. Check every answer against that."),
@@ -100,7 +100,7 @@ export const GUIDES2 = [
     ],
     faq: [["How do I convert cm³ to dm³?", "Divide by 1,000. 1 dm³ = 1,000 cm³ = 1 litre."]],
     links: [["tools/unit-converter/", "Unit converter"], ["vs/molarity-vs-molality/", "Molarity vs molality"], ["topics/chemistry/", "Chemistry topics"]] },
-  { slug: "open-book-exams", group: "exam", title: "How to Prepare for Open-Book and Take-Home Exams · Gradify", description: "Open-book exams still need revision. Build a one-page rapid-lookup index of formulas, definitions and where to find worked examples, and practise under time.",
+  { slug: "open-book-exams", group: "exam", title: "Open-Book Exam Tips: How to Prepare for Take-Home Exams", description: "Open-book exams still need revision. Build a one-page rapid-lookup index of formulas, definitions and where to find worked examples, and practise under time.",
     h1: "Open-book and take-home exams: how to prepare", answer: "Open-book exams test understanding and application, not memory, and the clock is the real enemy: students who haven't revised lose time flipping through PDFs. Revise as normal, then build a one-page index of formulas, definitions and where each worked example lives, and practise one timed paper with it.",
     sections: [
       T("Do you need to revise for an open-book exam?", `<p>Yes. Questions are harder because notes are allowed: they ask you to apply and evaluate. If you have to look up the basics, you won't have time to answer.</p>`, "Open book means harder questions, not less revision."),
@@ -119,7 +119,7 @@ export const GUIDES2 = [
     ],
     faq: [["How many hours should I revise over Christmas?", "For January exams, a common pattern is very little in the first week, 20 to 30 minutes a day in the middle, and 2 to 4 focused hours a day in the last two weeks."]],
     links: [["tools/winter-revision-planner/", "Winter revision planner"], ["guides/exam-resit-recovery/", "Exam resit recovery"], ["tools/exam-timetable-planner/", "Exam timetable planner"]] },
-  { slug: "freshers-study-system", group: "season", title: "A First-Year University Study System That Works · Gradify", description: "Set up a simple study system in freshers' week: one folder per module, notes the same day, weekly reviews, flashcards from the start, and a baseline quiz.",
+  { slug: "freshers-study-system", group: "season", title: "How to Study at University: A First-Year Study System", description: "Set up a simple study system in freshers' week: one folder per module, notes the same day, weekly reviews, flashcards from the start, and a baseline quiz.",
     h1: "A first-year study system: set it up in freshers' week", answer: "A simple system beats a perfect one: one folder per module, notes filed the same day, one weekly review session per module, and flashcards made as you go rather than in May. Set it up in an evening in the first week and you'll never face a semester of unread notes.",
     sections: [
       T("What should I set up before lectures start?", `<p>Module list with credits and assessment dates in your calendar, one folder per module, and a weekly review slot. The <a href="/checklists/semester-reset/">semester reset checklist</a> covers it.</p>`, "One folder per module, notes filed the same day, one review slot a week."),
@@ -169,7 +169,7 @@ export const GUIDES2 = [
     ],
     faq: [["What is the most effective study method?", "Practice testing (active recall) and distributed practice (spaced repetition) have the strongest research support. Other methods are ways of doing or scheduling those two."]],
     links: [["vs/active-recall-vs-spaced-repetition/", "Active recall vs spaced repetition"], ["guides/blurting-method/", "The blurting method"], ["guides/study-myths/", "Study myths"]] },
-  { slug: "blurting-method", group: "method", title: "The Blurting Method: How to Do It (with a Template) · Gradify", description: "The blurting revision method explained: write everything you remember on a blank page, check it in another colour, and target the gaps. With printable blurting sheets.",
+  { slug: "blurting-method", group: "method", title: "Blurting Method: How to Do It, With a Free Template", description: "The blurting revision method explained: write everything you remember on a blank page, check it in another colour, and target the gaps. With printable blurting sheets.",
     h1: "The blurting method: how to do it properly", answer: "Blurting is writing down everything you can remember about a topic on a blank page, without notes, then checking it against your notes in a different colour and filling the gaps. It's active recall for whole topics, and the gaps you fill in colour are exactly what to revise next.",
     sections: [
       T("How do I do the blurting method?", `<ol><li>Pick one topic and set a timer (10 to 15 minutes).</li><li>Write or draw everything you remember: definitions, processes, examples, diagrams.</li><li>Open your notes and check, adding what you missed in a different colour.</li><li>Make flashcards for the coloured parts.</li><li>Blurt the same topic again in two or three days: there should be less colour.</li></ol>`, "The coloured corrections are your revision list."),
@@ -178,7 +178,7 @@ export const GUIDES2 = [
     ],
     faq: [["Does blurting work?", "Yes: it's a form of retrieval practice, which has strong research support. Checking and correcting afterwards is essential."]],
     links: [["topics/", "Topic pages with blurting sheets"], ["guides/active-recall/", "Active recall guide"], ["vs/blurting-vs-flashcards/", "Blurting vs flashcards"]] },
-  { slug: "free-alternatives-to-paid-study-apps", group: "method", title: "Free Alternatives to Paid Study Apps (No Sign-Up Options) · Gradify", description: "Free ways to do what paid study subscriptions charge for: AI flashcards from notes, spaced repetition, mind maps, study planners and timers, some with no sign-up.",
+  { slug: "free-alternatives-to-paid-study-apps", group: "method", title: "Free Alternatives to Paid Study Apps (No Sign-Up Needed)", description: "Free ways to do what paid study subscriptions charge for: AI flashcards from notes, spaced repetition, mind maps, study planners and timers, some with no sign-up.",
     h1: "Free alternatives to paid study apps", answer: "Most of what study subscriptions charge for has a free option: Anki for spaced repetition, Gradify for flashcards and mind maps made from your notes (no account needed to try it), the free calculators and planners on this site, and your phone's built-in focus mode. Paid plans mostly buy convenience and limits removed.",
     sections: [
       T("Is there a free AI flashcard maker without sign-up?", `<p>Gradify's <a href="/pdf-to-flashcards/">PDF to flashcards</a> makes your first pack from a PDF or pasted notes with no account, and links each card to the line it came from. Anki is free (except on iPhone) but you type cards yourself or import them.</p>`, "Try before you pay: most paid features have a free version."),
@@ -206,7 +206,7 @@ export const GUIDES2 = [
     ],
     faq: [["How do you remember organic chemistry reactions?", "Understand the electron flow rather than memorising: identify nucleophile and electrophile, draw arrows from electron-rich to electron-poor, and practise from a blank page with spaced reviews."]],
     links: [["topics/chemistry/", "Chemistry topics"], ["guides/active-recall-for-science/", "Active recall for science"], ["guides/medicinal-chemistry-labs-survival/", "Medicinal chemistry labs guide"]] },
-  { slug: "history-source-essays", group: "survival", title: "How to Write a History Source Essay (Provenance, Content, Context) · Gradify", description: "Structure a history source or interpretation essay: provenance, content and context, judging value and reliability, and reaching a supported conclusion.",
+  { slug: "history-source-essays", group: "survival", title: "How to Write a History Source Essay: Provenance and Context", description: "Structure a history source or interpretation essay: provenance, content and context, judging value and reliability, and reaching a supported conclusion.",
     h1: "How to write a history source essay", answer: "Judge each source on three things: its provenance (who made it, when, why and for whom), its content (what it says and what it leaves out) and its context (what you know about the period). Then reach a judgement on how valuable it is for the specific question asked.",
     sections: [
       T("How do I analyse a historical source?", `<ul><li><b>Provenance</b>: author, date, type, audience, purpose. How does each affect what it says?</li><li><b>Content</b>: what it claims, its tone, its omissions.</li><li><b>Context</b>: your own knowledge that confirms or challenges it.</li></ul>`, "Every judgement about a source links provenance or context to the question."),
@@ -314,10 +314,20 @@ export const VS = [
     "Anaerobic happens when oxygen can't be supplied fast enough, such as in vigorous exercise.", "Saying anaerobic respiration 'makes energy': energy is released (transferred), not made.", [["topics/biology/", "Biology topics"]]],
 ];
 
+/** "Mitosis vs Meiosis: What's the Difference? (Simple Table)": both in title case, the question people ask, and the
+ *  side-by-side table every comparison page has; shortened to fit 60 characters */
+const tcase = (x) => String(x).split(" ").map((w, i) => (i && /^(and|of|the|in|on|for|to|or|a|an)$/i.test(w) ? w.toLowerCase() : w[0].toUpperCase() + w.slice(1))).join(" ");
+export function vsTitle(a, b) {
+  let A = tcase(a), B = tcase(b);
+  // "Aerobic Respiration vs Anaerobic Respiration" → "Aerobic vs Anaerobic Respiration", as people search it
+  const wa = A.split(" "), wb = B.split(" ");
+  if (wa.length > 1 && wb.length > 1 && wa.at(-1) === wb.at(-1)) { A = wa.slice(0, -1).join(" "); B = B; }
+  return [`${A} vs ${B}: What's the Difference? (Simple Table)`, `${A} vs ${B}: What's the Difference?`, `${A} vs ${B}: Differences Explained`, `${A} vs ${B}: Key Differences`, `${A} vs ${B}`].find((t) => t.length <= 60) || `${A} vs ${B}`;
+}
 function vsPage([slug, a, b, answer, rows, when, mix, links]) {
   const f = faq([[`What's the difference between ${a.toLowerCase()} and ${b.toLowerCase()}?`, answer]]);
   return {
-    path: `vs/${slug}/index.html`, cite: `${a} vs ${b}`, title: `${a} vs ${b}: The Difference Explained · Gradify`, description: `${answer.split(". ")[0]}. A side-by-side table, when to use each and the common exam mix-ups.`, updated: U,
+    path: `vs/${slug}/index.html`, cite: `${a} vs ${b}`, title: vsTitle(a, b), description: `${answer.split(". ")[0]}. A side-by-side table, when to use each and the common exam mix-ups.`, updated: U,
     crumbs: [["Concept comparisons", "vs/"], [`${a} vs ${b}`, `vs/${slug}/`]],
     schema: [{ "@type": "Article", headline: `${a} vs ${b}`, dateModified: U, author: AUTHOR, publisher: ORG, description: answer }, f.schema],
     body: `<h1>${esc(a)} vs ${esc(b)}</h1><p class="answer">${answer}</p>

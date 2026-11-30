@@ -72,7 +72,7 @@
   "Gizmo turns notes into AI quizzes with a game-style 'lives' system on its free plan, and sells an unlimited plan."
  ],
  "compare/gradify-vs-anki/index.html": [
-  "Gradify vs Anki: Easier Flashcards From Your Lecture Notes?",
+  "Gradify vs Anki (2026): Which Flashcard App Is Better?",
   "Gradify vs Anki, honestly compared: making cards, scheduling (both use FSRS), shared decks, add-ons, ease of use and price."
  ],
  "compare/gradify-vs-quizlet/index.html": [
@@ -368,11 +368,11 @@
   "The spacing effect is the finding that we remember more when study is spread over several sessions than when the same time is spent in one block (cramming)"
  ],
  "guides/active-recall-for-science/index.html": [
-  "How to Use Active Recall for Science Subjects · Gradify",
+  "Active Recall for Science: Biology, Chemistry and Physics",
   "Active recall for science: flashcards for definitions, blank-page diagrams for processes, and worked problems for calculations."
  ],
  "guides/active-recall-schedule-before-finals/index.html": [
-  "The Best Active Recall Schedule Before Finals · Gradify",
+  "Active Recall Revision Schedule: 6-Week Plan Before Finals",
   "A week-by-week active recall and spaced repetition schedule for the six weeks before university finals or A levels, with what to do each day and how to…"
  ],
  "guides/active-recall-vs-rereading/index.html": [
@@ -388,11 +388,11 @@
   "An honest comparison of the best study tools for university students in 2026: Anki, Quizlet, Notion, RemNote, Forest, Google NotebookLM and Gradify, with…"
  ],
  "guides/blurting-method/index.html": [
-  "The Blurting Method: How to Do It · Gradify",
+  "Blurting Method: How to Do It, With a Free Template",
   "The blurting revision method explained: write everything you remember on a blank page, check it in another colour, and target the gaps."
  ],
  "guides/command-words/index.html": [
-  "Exam Command Words Explained · Gradify",
+  "Exam Command Words Explained: State, Explain, Evaluate",
   "What state, describe, explain, compare, evaluate and 'to what extent' want, with weak vs full-mark answers. For GCSE, A level, IB and university exams."
  ],
  "guides/definitions-vs-explanations/index.html": [
@@ -412,11 +412,11 @@
   "Export a Quizlet set you made, import it into Anki or Gradify, and check every card against your notes. Step by step, with what to watch for."
  ],
  "guides/free-alternatives-to-paid-study-apps/index.html": [
-  "Free Alternatives to Paid Study Apps · Gradify",
+  "Free Alternatives to Paid Study Apps (No Sign-Up Needed)",
   "Free ways to do what paid study subscriptions charge for: AI flashcards from notes, spaced repetition, mind maps, study planners and timers, some with no…"
  ],
  "guides/freshers-study-system/index.html": [
-  "A First-Year University Study System That Works · Gradify",
+  "How to Study at University: A First-Year Study System",
   "Set up a simple study system in freshers' week: one folder per module, notes the same day, weekly reviews, flashcards from the start, and a baseline quiz."
  ],
  "guides/goodnotes-notion-pdf-to-mind-map/index.html": [
@@ -424,11 +424,11 @@
   "Export GoodNotes or Notion notes as PDF or Markdown and turn them into source-checked flashcards and a mind map, free. Step by step."
  ],
  "guides/graph-reading/index.html": [
-  "How to Read Graphs and Data in Exams · Gradify",
+  "How to Read Graphs in Exams: A 4-Check Method",
   "Stop losing marks on data questions: a fast 4-check scan of axes and units, scale and log axes, trend vs anomaly, and caveats like error bars and controls."
  ],
  "guides/history-source-essays/index.html": [
-  "How to Write a History Source Essay · Gradify",
+  "How to Write a History Source Essay: Provenance and Context",
   "Structure a history source or interpretation essay: provenance, content and context, judging value and reliability, and reaching a supported conclusion."
  ],
  "guides/how-to-make-good-flashcards/index.html": [
@@ -436,7 +436,7 @@
   "Nine rules for making effective flashcards: one idea per card, questions not topics, cloze deletions, images, and why your cards must match your own…"
  ],
  "guides/how-to-revise-in-two-weeks/index.html": [
-  "How to Revise in 2 Weeks · Gradify",
+  "How to Revise in 2 Weeks: Day-by-Day Plan (When It's Late)",
   "Two weeks until your exam? A realistic day-by-day plan: triage topics, turn notes into flashcards fast, use active recall and past papers, and protect…"
  ],
  "guides/index.html": [
@@ -448,7 +448,7 @@
   "Plan a 6- or 8-mark answer in 60 seconds: core point or mechanism, evidence or example, link back to the question, evaluation."
  ],
  "guides/mcq-traps/index.html": [
-  "Multiple-Choice Exam Traps and How to Spot Them · Gradify",
+  "Multiple-Choice Exam Tips: 4 Traps and How to Spot Them",
   "How multiple-choice distractors are built: true statements that don't answer the question, reversed cause and effect, absolutes like always or never, and…"
  ],
  "guides/medicinal-chemistry-labs-survival/index.html": [
@@ -460,7 +460,7 @@
   "A free Notion revision dashboard: modules, a study schedule, an active-recall tracker and links to free planners and timers."
  ],
  "guides/open-book-exams/index.html": [
-  "How to Prepare for Open-Book and Take-Home Exams · Gradify",
+  "Open-Book Exam Tips: How to Prepare for Take-Home Exams",
   "Open-book exams still need revision. Build a one-page rapid-lookup index of formulas, definitions and where to find worked examples, and practise under…"
  ],
  "guides/organic-mechanisms-revision/index.html": [
@@ -484,7 +484,7 @@
   "Highlighting, re-reading, learning styles, multitasking and trusting unchecked AI notes: what the research says about common study myths, and what to do…"
  ],
  "guides/unit-conversion/index.html": [
-  "Unit Conversion Traps in Science Exams · Gradify",
+  "Unit Conversion Mistakes in Science Exams (and the Fix)",
   "The unit slips that cost marks in chemistry, biology, physics and pharmacology: mol vs mmol, µg vs mg, cm³ vs dm³, kJ vs J, and a 3-second sanity check."
  ],
  "guides/variables-and-controls/index.html": [
@@ -888,27 +888,27 @@
   "Revise comparative anatomy, veterinary physiology, pathology and pharmacology across species, with a free veterinary course, flashcards and quizzes."
  ],
  "vs/accuracy-vs-precision/index.html": [
-  "Accuracy vs Precision: The Difference Explained · Gradify",
+  "Accuracy vs Precision: What's the Difference? (Simple Table)",
   "Accuracy is how close a measurement is to the true value; precision is how close repeated measurements are to each other."
  ],
  "vs/active-recall-vs-spaced-repetition/index.html": [
-  "Active recall vs Spaced repetition: The Difference Explained",
+  "Active Recall vs Spaced Repetition: What's the Difference?",
   "Active recall is how you study (testing yourself from memory); spaced repetition is when you study (reviews spread out at growing gaps)."
  ],
  "vs/aerobic-vs-anaerobic-respiration/index.html": [
-  "Aerobic respiration vs Anaerobic respiration",
+  "Aerobic vs Anaerobic Respiration: What's the Difference?",
   "Aerobic respiration uses oxygen and releases much more energy per glucose; anaerobic respiration doesn't use oxygen, releases far less, and in human…"
  ],
  "vs/blurting-vs-flashcards/index.html": [
-  "Blurting vs Flashcards: The Difference Explained · Gradify",
+  "Blurting vs Flashcards: What's the Difference?",
   "Blurting tests a whole topic at once and shows how ideas connect; flashcards test single facts and definitions precisely."
  ],
  "vs/correlation-vs-causation/index.html": [
-  "Correlation vs Causation: The Difference Explained · Gradify",
+  "Correlation vs Causation: What's the Difference?",
   "Correlation means two things change together; causation means one actually makes the other happen."
  ],
  "vs/essay-outline-vs-mind-map/index.html": [
-  "Essay outline vs Mind map: The Difference Explained",
+  "Essay Outline vs Mind Map: What's the Difference?",
   "A mind map is best for getting ideas out and seeing connections; an essay outline is best for putting them in an argued order with a word budget."
  ],
  "vs/index.html": [
@@ -916,19 +916,19 @@
   "Closely related ideas students mix up, side by side: active recall vs spaced repetition, molarity vs molality, correlation vs causation, mitosis vs…"
  ],
  "vs/mitosis-vs-meiosis/index.html": [
-  "Mitosis vs Meiosis: The Difference Explained · Gradify",
+  "Mitosis vs Meiosis: What's the Difference? (Simple Table)",
   "Mitosis is one division that makes two genetically identical diploid cells, for growth and repair; meiosis is two divisions that make four genetically…"
  ],
  "vs/molarity-vs-molality/index.html": [
-  "Molarity vs Molality: The Difference Explained · Gradify",
+  "Molarity vs Molality: What's the Difference? (Simple Table)",
   "Molarity is moles of solute per litre (dm³) of solution, so it changes slightly with temperature; molality is moles of solute per kilogram of solvent, so…"
  ],
  "vs/pomodoro-vs-time-blocking/index.html": [
-  "Pomodoro vs Time-blocking: The Difference Explained",
+  "Pomodoro vs Time-blocking: What's the Difference?",
   "Pomodoro splits work into short timed focus blocks with breaks (25/5 or 50/10); time-blocking assigns tasks to calendar slots across the day or week."
  ],
  "vs/validity-vs-reliability/index.html": [
-  "Validity vs Reliability: The Difference Explained · Gradify",
+  "Validity vs Reliability: What's the Difference?",
   "Validity is whether a method measures what it's meant to; reliability is whether it gives consistent results when repeated."
  ],
  "youthgradify/course/index.html": [

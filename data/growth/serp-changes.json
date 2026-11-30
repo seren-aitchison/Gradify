@@ -97,5 +97,49 @@
   ],
   "reason": "lead with the phrase students search rather than the tool's own name: \"how to revise for an exam in 48 hours\", \"pomodoro timer for studying\", \"dissertation word count breakdown\", \"how long to read 30 pages\", \"work out your module mark\", \"when to review\"; the old titles were over 60 characters and fitTitle was dropping their brackets",
   "evidence": "site-wide GSC 3 months to 2026-11-29: 16.6K impressions, 10 clicks, 0.1% CTR, average position 26.8; old built titles e.g. \"Pomodoro Study Timer with Brown Noise · Gradify\", \"Academic Reading Time Calculator (Pages or Text) · Gradify\""
+ },
+ {
+  "date": "2026-11-30",
+  "pages": [
+   "guides/active-recall-for-science/index.html",
+   "guides/active-recall-schedule-before-finals/index.html",
+   "guides/how-to-revise-in-two-weeks/index.html",
+   "guides/blurting-method/index.html",
+   "guides/command-words/index.html",
+   "guides/free-alternatives-to-paid-study-apps/index.html",
+   "guides/graph-reading/index.html",
+   "guides/history-source-essays/index.html",
+   "guides/unit-conversion/index.html"
+  ],
+  "reason": "the source titles were over 60 characters, so fitTitle dropped their brackets and lost the hook (\"(6-Week Plan)\", \"(with a Template)\", \"(Biology, Chemistry, Physics)\"); rewritten to fit with the hook kept",
+  "evidence": "built <title> before the change, e.g. \"The Best Active Recall Schedule Before Finals · Gradify\", \"The Blurting Method: How to Do It · Gradify\"; site-wide GSC 3 months: 0.1% CTR at average position 26.8"
+ },
+ {
+  "date": "2026-11-30",
+  "pages": [
+   "guides/freshers-study-system/index.html",
+   "guides/mcq-traps/index.html",
+   "guides/open-book-exams/index.html",
+   "compare/gradify-vs-anki/index.html"
+  ],
+  "reason": "lead with the searched phrase (\"how to study at university\", \"multiple-choice exam tips\", \"open-book exam tips\", \"which flashcard app is better\") and say what's inside (the guide covers 4 traps)",
+  "evidence": "site-wide GSC 3 months to 2026-11-29: 16.6K impressions, 10 clicks, 0.1% CTR, average position 26.8; page contents checked (mcq-traps has Trap 1 to Trap 4)"
+ },
+ {
+  "date": "2026-11-30",
+  "pages": [
+   "vs/accuracy-vs-precision/index.html",
+   "vs/active-recall-vs-spaced-repetition/index.html",
+   "vs/aerobic-vs-anaerobic-respiration/index.html",
+   "vs/blurting-vs-flashcards/index.html",
+   "vs/correlation-vs-causation/index.html",
+   "vs/essay-outline-vs-mind-map/index.html",
+   "vs/mitosis-vs-meiosis/index.html",
+   "vs/molarity-vs-molality/index.html",
+   "vs/pomodoro-vs-time-blocking/index.html",
+   "vs/validity-vs-reliability/index.html"
+  ],
+  "reason": "title case for both terms (titles read \"Active recall vs Spaced repetition\"), the question people ask (\"what's the difference\"), the side-by-side table each page has, and a shared last word said once (\"Aerobic vs Anaerobic Respiration\")",
+  "evidence": "built <title> before the change, e.g. \"Aerobic respiration vs Anaerobic respiration\", \"Essay outline vs Mind map: The Difference Explained\"; every vs page has a comparison table"
  }
 ]
