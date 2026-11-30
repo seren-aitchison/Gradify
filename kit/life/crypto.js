@@ -148,6 +148,9 @@ export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) }
     put(key, value) {
       // while locked, a sealed record can't change: not even to plaintext (an undo or rollback of an older copy)
       if (isOn() && !session && sealedAt(key)) throw new Error("Unlock your private records first");
+      // while locking, a private record (sealed, or with its save still under way) can't be replaced by anything, a
+      // plain copy included (an undo or rollback): it would cancel the save or put plaintext over the ciphertext
+      if (locking && (sealedAt(key) || open.has(key))) throw new Error("Your private records are locking. Unlock them again to change this.");
       if (isOn() && value && value.id && shouldSeal(value)) {
         if (!session) throw new Error("Unlock your private records first");
         // locking has started: a new private change would be sealed after the keys go, so it's refused, never lost quietly

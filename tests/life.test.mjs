@@ -644,6 +644,19 @@ test("the secure backend: locking refuses new private changes, retries failed se
   assert.equal(inner.list().some((e) => e.key === "new" || e.key === "x"), false);
 });
 
+test("the secure backend: while locking, a plain copy can't replace a private record or its save under way", async () => {
+  const { keyring } = await createKeyring("correct horse battery staple", { iterations: 1000 });
+  const inner = memoryBackend(), sb = secureBackend(inner);
+  await sb.unlock(await unlockKeyring(keyring, "correct horse battery staple"));
+  sb.put("old", rec({ id: "old", type: "sleep", domain: "health", private: true, value: 6 })); await sb.flush();
+  sb.put("fresh", rec({ id: "fresh", type: "sleep", domain: "health", private: true, value: 8 }));   // its seal still under way
+  const locking = sb.lockWhenWritten();
+  for (const k of ["old", "fresh"]) assert.throws(() => sb.put(k, rec({ id: k, type: "sleep", domain: "health", private: false, value: 1 })), /locking/, k);
+  sb.put("other", rec({ id: "other", type: "shopping", domain: "home", title: "Milk" }));             // unrelated plain records still save
+  assert.equal(await locking, 0);
+  for (const k of ["old", "fresh"]) assert.ok(inner.list().find((e) => e.key === k).value._enc, `${k} is still ciphertext`);
+});
+
 test("the secure backend: locked or locking, no private record is listed, a too-long plain one included", async () => {
   const { keyring } = await createKeyring("correct horse battery staple", { iterations: 1000 });
   const inner = memoryBackend(); inner.put("q", rec({ id: "q", title: "Long", type: "sleep", domain: "health", private: true, extra: { more: "z".repeat(13000) } }));
