@@ -863,6 +863,7 @@ mark.gx-find.on { background: #facc15; color: #111; box-shadow: 0 0 0 2px #facc1
 .gx-sugg { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
 .gx-sugg button { padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--mute); font: 500 12.5px var(--sans); cursor: pointer; transition: color .15s, border-color .15s; }
 .gx-sugg button:hover { color: var(--fg); border-color: var(--line-strong); }
+@media (pointer: coarse) { .gx-sugg { gap: 6px; } .gx-sugg button { min-height: 36px; padding: 6px 14px; font-size: 14px; } .gx-pickx { width: 32px; height: 32px; opacity: .8; } }
 .gx-sugg button[aria-pressed="true"] { background: var(--invert-bg, var(--fg)); color: var(--invert-fg, var(--fg)); border-color: transparent; }
 .gx-picks { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); font-size: 13px; }
 .gx-picks[hidden] { display: none; }

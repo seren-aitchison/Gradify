@@ -204,6 +204,13 @@ kbd { font: 11px var(--mono); padding: 1px 6px; border-radius: 5px; border: 1px 
   .goal-grid { grid-template-columns: 1fr; }
   .mode-chip span { display: none; }
 }
+/* a phone's top bar is one row. Light or dark is chosen in the Aa panel (Appearance), not with its own button, and
+   where the work is saved is the sync tick (a tap says it in words and offers Account; Settings is in the menu too) */
+@media (max-width: 480px) { .app-bar .theme-btn, .app-bar:has(.gx-sync) .mode-chip { display: none; } }
+@media (max-width: 400px) { .app-bar.bar { gap: 4px; padding-left: 10px; padding-right: 10px; } .app-bar :is(.lo-searchbtn, .access-btn) { width: 40px; height: 40px; } .app-bar .gx-sync { padding-left: 4px; padding-right: 4px; } }
+/* a phone can't drop a file: say what a tap does */
+.dz-touch { display: none; }
+@media (hover: none) and (pointer: coarse) { .dz-mouse { display: none; } .dz-touch { display: inline; } }
 
 /* ---------- Mastery Engine ---------- */
 /* How sure are you? (asked before the answer is shown) */
@@ -1748,6 +1755,7 @@ html.onb .lo-shell { display: block; }   /* the sidebar's grid column goes with 
 .hist-empty { margin-top: 18px; }
 
 /* "Pick up where you left off" on Today (kit/app/continue-view.js) */
+.ct-slot { display: contents; } .ct-slot[hidden] { display: none; }   /* where the tiles go, so one can arrive after Today has drawn (kit/app/main.js) */
 .ct-row { margin: 22px 0 6px; }
 .ct-row .lo-h { margin: 0 0 10px; font-size: 17px; }
 .ct-row ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
@@ -2108,6 +2116,7 @@ html.onb .lo-shell { display: block; }   /* the sidebar's grid column goes with 
 .pc-tick:hover { border-color: var(--pc-mine); color: var(--pc-mine); }
 .pc-tick[aria-pressed="true"] { background: var(--pc-mine); border-color: var(--pc-mine); color: var(--fg); }
 @media (pointer: coarse) { .pc-tick { width: 28px; height: 28px; } }
+@media (pointer: coarse) { .pc-chk input { width: 22px; height: 22px; margin-top: 0; } .pc-agenda h3 button { min-height: 36px; } }
 .pc-card.compact { padding: 4px 8px 4px 6px; align-items: center; }
 .pc-card.compact .pc-tick { width: 24px; height: 24px; margin: 0; }
 .pc-list { display: grid; gap: 6px; }
