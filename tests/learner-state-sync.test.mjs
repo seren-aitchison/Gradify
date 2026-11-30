@@ -177,3 +177,17 @@ test("a tab with Life still in memory can't write it back after another tab sign
   assert.equal(LS.list("life").length, 0, "Life stays forgotten");
   assert.equal(LS.get("pin", "/x").title, "X", "the unrelated change is kept");
 });
+
+test("a tab that reads the record mid-sign-out (after the first marker, before the clear) can't write Life back", async () => {
+  fresh();
+  const other = await import("../kit/data/learner-state.js?tab=6"); other.reload();
+  LS.put("life", "r4", { id: "r4", title: "Bank statement" });
+  // the other tab loads exactly when the first marker has been written but Life hasn't been cleared yet
+  const set0 = globalThis.localStorage.setItem; let once = true;
+  globalThis.localStorage.setItem = (k, v) => { set0(k, v); if (once && k === "gradify.state.forgot") { once = false; other.reload(); other.list("life"); } };
+  try { LS.forgetLocal("life"); } finally { globalThis.localStorage.setItem = set0; }
+  assert.equal(other.list("life").length, 1, "the other tab read the old copy");
+  other.put("pin", "/y", { href: "/y", title: "Y" });                      // it saves before its storage event arrives
+  LS.reload();
+  assert.equal(LS.list("life").length, 0, "Life stays forgotten"); assert.equal(LS.get("pin", "/y").title, "Y");
+});

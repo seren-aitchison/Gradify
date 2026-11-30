@@ -178,11 +178,15 @@ export function forgetLocal(kind) {
   cache = null;
   const rec = load(); let n = 0;
   for (const [k, e] of Object.entries(rec.entries)) if (e.kind === kind) { delete rec.entries[k]; n++; }
-  if (!n) return 0;
-  rec.pulled = null;
-  // only reported as forgotten once it's really written; otherwise the old copy would come back on reload
-  if (!write(KEY, rec)) { cache = null; throw new Error("Couldn't clear this browser's copy"); }
-  emit([kind]);
+  if (n) {
+    rec.pulled = null;
+    // only reported as forgotten once it's really written; otherwise the old copy would come back on reload
+    if (!write(KEY, rec)) { cache = null; throw new Error("Couldn't clear this browser's copy"); }
+  }
+  // and a second marker once it's done: a tab that read the record between the two (old copy, first marker) sees a
+  // different marker when it next saves, so it drops its copy too
+  write(FORGOT, { kind, at: stamp(), done: true }); seenForgot = JSON.stringify(read(FORGOT, null));
+  if (n) emit([kind]);
   return n;
 }
 /** everything kept, for the learner's own "Your data" (export) */
