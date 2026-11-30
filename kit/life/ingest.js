@@ -146,7 +146,7 @@ export function fromTaskCsv(rows) {
     const title = pick(r, ["content", "title", "task", "name", "subject"]); if (!title || /^(section|note)$/i.test(pick(r, ["type"]))) return null;
     const due = anyDate(pick(r, ["due date", "due", "deadline", "date"]));
     const pr = Number(pick(r, ["priority"])) || null;
-    return { type: "task", kind: "actionable", domain: "time", title, notes: pick(r, ["description", "notes"]), due: due ? due.toISOString() : null, priority: pr ? Math.max(1, Math.min(4, 5 - pr)) : 3, status: /done|complete|true|yes/i.test(pick(r, ["completed", "status", "done"])) ? "done" : "todo", source: "tasks" };
+    return { type: "task", kind: "actionable", domain: "time", title, notes: pick(r, ["description", "notes"]), due: due ? due.toISOString() : null, priority: pr ? Math.max(1, Math.min(4, 5 - pr)) : 3, status: /^(done|complete|completed|true|yes|y|x|1|closed|finished)$/i.test(String(pick(r, ["completed", "status", "done"])).trim()) ? "done" : "todo", source: "tasks" };
   }).filter(Boolean);
 }
 
@@ -182,7 +182,7 @@ export function fromEmail(text, { now = new Date() } = {}) {
     const tracking = s.match(/\btracking(?: (?:no|number|code|id))?[:#\s]+([A-Z0-9]{8,})/i)?.[1] || null;
     // "within 30 days" counts from delivery when it says so (or when the delivery date is known), else from today
     const rb = s.match(/return(?:s)?(?: it)? (?:by|before|within)\s+([^.\n]+)/i), nDays = rb && rb[1].match(/(\d+)\s*days?/);
-    const fromDelivery = nDays && at && (/(of|from|after) (delivery|receipt|arrival|receiving)/i.test(rb[1]) || !/(of|from) (purchase|order|today)/i.test(rb[1]));
+    const fromDelivery = nDays && at && (/(of|from|after) (delivery|receipt|arrival|receiving)/i.test(rb[1]) || !/(of|from|after) (purchase|purchasing|order|ordering|buying|today)/i.test(rb[1]));
     const rbDay = rb ? (nDays ? (() => { const d = new Date(fromDelivery ? at : now); d.setDate(d.getDate() + Number(nDays[1])); return d; })() : parseDay(rb[1], now)) : null;
     return [{ type: "order", kind: "actionable", domain: "home", title: subject.replace(/^(re|fwd?):\s*/i, ""), due: at?.toISOString() || null, ref, amount, source: "email", extra: { carrier, tracking, returnBy: rbDay ? new Date(rbDay).toISOString() : null } }];
   }
@@ -206,7 +206,8 @@ export function classify(inputs) {
 /** don't import the same thing twice: same type, title and date as something already there */
 export function dedupe(inputs, existing) {
   // stable on both sides: a record's own dates (never the time it was saved), and the type it would be saved as
-  const dated = (r) => r.start || r.due || r.renews || r.expires || r.birthday || (["transaction", "sleep", "weight", "steps", "heartrate", "mood"].includes(r.type) && r.created ? new Date(r.created).toISOString() : "");
+  // an emailed receipt has no date of its own (saving stamps one), so it's matched on its title, amount and reference
+  const dated = (r) => r.start || r.due || r.renews || r.expires || r.birthday || (r.source !== "email" && ["transaction", "sleep", "weight", "steps", "heartrate", "mood"].includes(r.type) && r.created ? new Date(r.created).toISOString() : "");
   // a timed start is kept to the minute (two 'Standup's at 09:00 and 16:00 are two events); other dates to the day
   const when = (r) => { const d = dated(r); if (!d) return ""; if (r.start && /T\d{2}:\d{2}/.test(String(r.start))) { const t = Date.parse(r.start); return Number.isFinite(t) ? new Date(t).toISOString().slice(0, 16) : String(d); } return String(d).slice(0, 10); };
   const key = (r) => `${TYPE_IDS.includes(r.type) ? r.type : "task"}|${String(r.title || "").trim().toLowerCase()}|${when(r)}|${r.amount ?? ""}|${r.ref || ""}`;

@@ -354,7 +354,9 @@ test("task views, plain-language search, bulk changes and saved views", () => {
   assert.ok(nw.includes("w") && !nw.includes("a"), "next week is the Monday-to-Sunday after this one");
   assert.deepEqual(search("#project", [rec({ id: "tg", title: "Tagged", tags: ["project"] }), rec({ id: "pj", type: "project", title: "A project" })], { now: NOW }).items.map((r) => r.id), ["tg"]);
   assert.equal(parseQuery("in:health #sleep").tag, "sleep");
-  const changed = bulk(items, ["a", "b"], "snooze", 2); assert.equal(new Date(changed[0].due).getDate(), 2);
+  // relative to a deadline still ahead (whatever today's real date): two days after it
+  const ahead = rec({ id: "ah", title: "Ahead", due: new Date(Date.now() + 10 * 864e5).toISOString() });
+  const changed = bulk([ahead], ["ah"], "snooze", 2); assert.equal(Date.parse(changed[0].due) - Date.parse(ahead.due), 2 * 864e5);
   assert.equal(bulk(items, ["c"], "area", "home")[0].domain, "home");
   assert.equal(makeView({ name: "Work", view: "context" }).view, "context");
 });
@@ -645,4 +647,14 @@ test("second review: travel over midnight, snooze to tomorrow, tomorrow's search
   assert.ok(taskView([planned], "calendar", { now: NOW })[1].items.some((r) => r.id === "p"));
   const repo = createRepo(memoryBackend()); const big = repo.save({ id: "b", title: "Big", extra: { blob: "x".repeat(15000) } }); repo.save({ ...big, title: "Big 2" });
   const h = repo.history().find((x) => x.what === "changed"); assert.ok(JSON.stringify(h).length < 16000); assert.equal(repo.rollback(h), false);
+});
+
+test("follow-ups: purchase-relative returns, a receipt pasted twice, task statuses", () => {
+  const [o] = fromEmail("Subject: Dispatched\nArriving Thursday. Return within 30 days after purchase.", { now: NOW });
+  assert.equal(new Date(o.extra.returnBy).toDateString(), new Date(2026, 11, 30).toDateString());
+  const mail = "Subject: Your receipt from Boots\nThanks for your order. You paid £12.50";
+  const repo = createRepo(memoryBackend()); for (const r of dedupe(fromEmail(mail, { now: NOW }), repo.all())) repo.save(r);
+  assert.equal(dedupe(fromEmail(mail, { now: NOW }), repo.all()).length, 0);
+  const t = fromTaskCsv(parseCsv("Title,Status\nA,incomplete\nB,Complete\nC,done"));
+  assert.deepEqual(t.map((x) => x.status), ["todo", "done", "done"]);
 });

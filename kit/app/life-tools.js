@@ -27,9 +27,12 @@ const DAY = 864e5;
 
 // ---------- voice: the browser's own speech recognition, where there is one (Safari, Chrome) ----------
 const Speech = typeof window !== "undefined" ? (window.SpeechRecognition || window.webkitSpeechRecognition) : null;
-let voiceAllowed = true;
-/** the Voice switch in Life settings › Connections: off means no microphone button anywhere in Life */
-export const setVoiceAllowed = (on) => { voiceAllowed = on !== false; };
+let voiceAllowed = true, listening = null;
+/** stop any dictation that's running (leaving the screen, or Voice switched off) */
+export const stopVoice = () => { try { listening?.abort?.() ?? listening?.stop?.(); } catch { /* already stopped */ } listening = null; };
+if (typeof addEventListener !== "undefined") addEventListener("hashchange", stopVoice);
+/** the Voice switch in Life settings › Connections: off means no microphone button anywhere in Life, and any dictation stops */
+export const setVoiceAllowed = (on) => { voiceAllowed = on !== false; if (!voiceAllowed) stopVoice(); };
 export const voiceButton = (id) => (Speech && voiceAllowed ? `<button type="button" class="l-mini l-voice" id="${id}" aria-label="Speak instead of typing" aria-pressed="false">${icon("mic")}</button>` : "");
 /** dictate into an input or textarea; on a phone, speech may be processed by the browser's maker (Apple, Google) */
 export function wireVoice(root, sel, input, { append = false, submit = false } = {}) {
@@ -37,10 +40,10 @@ export function wireVoice(root, sel, input, { append = false, submit = false } =
   let rec = null;
   b.addEventListener("click", () => {
     if (rec) { rec.stop(); return; }
-    rec = new Speech(); rec.lang = "en-GB"; rec.interimResults = true; rec.continuous = append;
+    stopVoice(); rec = new Speech(); listening = rec; rec.lang = "en-GB"; rec.interimResults = true; rec.continuous = append;
     const base = append ? `${input.value}${input.value ? " " : ""}` : "";
     rec.onresult = (e) => { input.value = base + [...e.results].map((r) => r[0].transcript).join(" "); input.dispatchEvent(new Event("input", { bubbles: true })); };
-    rec.onend = () => { b.setAttribute("aria-pressed", "false"); b.classList.remove("on"); rec = null; if (submit && input.value.trim()) input.form?.requestSubmit(); };
+    rec.onend = () => { b.setAttribute("aria-pressed", "false"); b.classList.remove("on"); if (listening === rec) listening = null; rec = null; if (submit && input.value.trim()) input.form?.requestSubmit(); };
     rec.onerror = () => rec?.stop();
     rec.start(); b.setAttribute("aria-pressed", "true"); b.classList.add("on"); haptic("tap");
   });
@@ -247,7 +250,7 @@ function renderSettings({ view, ctx }) {
   view.querySelector("#st-n").addEventListener("change", (e) => { const f = e.currentTarget; const areas = Object.fromEntries(ctx.enabled().map((d) => [d, [...f.querySelectorAll("[name=area]")].find((x) => x.value === d)?.checked !== false])); ctx.saveSettings({ notify: { mode: f.mode.value, quietFrom: mins(f.quietFrom.value), quietTo: mins(f.quietTo.value), cap: Number(f.cap.value) || 5, areas } }); haptic("select"); refreshNotices(ctx); });
   view.querySelector("#st-a").addEventListener("change", (e) => { const f = e.currentTarget; ctx.saveSettings({ a11y: { large: f.large.checked, contrast: f.contrast.checked, calm: f.calm.checked, haptics: f.haptics.checked, density: f.density.value, accent: f.accent.value } }); applyA11y(ctx.settings().a11y); haptic("select"); });
   view.querySelector("#st-ics").addEventListener("click", () => downloadIcs(ctx));
-  view.querySelectorAll("[data-conn]").forEach((c) => c.addEventListener("change", () => { ctx.saveSettings({ connectors: { ...(ctx.settings().connectors || {}), [c.dataset.conn]: c.checked }, ...(c.dataset.conn === "weather" && !c.checked ? { weather: false } : {}) }); haptic("select"); }));
+  view.querySelectorAll("[data-conn]").forEach((c) => c.addEventListener("change", () => { if (c.dataset.conn === "voice") setVoiceAllowed(c.checked); ctx.saveSettings({ connectors: { ...(ctx.settings().connectors || {}), [c.dataset.conn]: c.checked }, ...(c.dataset.conn === "weather" && !c.checked ? { weather: false } : {}) }); haptic("select"); }));
 }
 /** Life's reading and motion settings, as attributes life.css reads (scoped to .life-page, so the rest of the app is unchanged) */
 export function applyA11y(a = {}) {
@@ -537,13 +540,13 @@ export function areaDepth(id, recs, now) {
     if (allergies.length || symptoms.length) out.push(widget({ icon: "cross", title: "Allergies, conditions and symptoms", body: `${allergies.length ? `<p><b>${allergies.map((a) => esc(a.title)).join(", ")}</b></p>` : ""}${symptoms.length ? listHtml(symptoms) : ""}`, foot: "Private. Not medical advice: if a symptom worries you, call NHS 111 or your GP." }));
   }
   if (id === "home") {
-    const rm = rooms(mine), mu = meterUsage(mine), orders = mine.filter((r) => r.type === "order" && r.status !== "done");
+    const rm = rooms(mine), mu = meterUsage(mine), orders = mine.filter((r) => r.type === "order" && (r.status !== "done" || (r.extra?.returnBy && !r.extra.returned && Date.parse(r.extra.returnBy) >= now - 864e5)));
     if (rm.length) out.push(widget({ icon: "home", title: "Rooms", body: rm.map((x) => `<details><summary><b>${esc(x.room)}</b> <span class="sub">${x.items.length} item${x.items.length === 1 ? "" : "s"}${x.value ? ` · ${gbp(x.value)}` : ""}</span></summary>${listHtml(x.items, { actions: false })}</details>`).join(""), foot: "Set an item's room on its page. Useful for insurance and moving." }));
     out.push(widget({ icon: "trend", title: "Meter readings", state: mu.length ? "ready" : "empty", empty: "Add a meter reading now and then; Gradify works out what you use a day.", body: mu.map((u) => `<p><b>${esc(u.utility)}</b> <span class="sub">${u.perDay != null ? `${u.perDay} units a day lately` : "one reading so far"}${u.change != null ? ` · ${u.change > 0 ? "up" : "down"} ${Math.abs(u.change)}% on before` : ""} · last ${esc(when(u.latest.start || new Date(u.latest.created).toISOString(), { time: false }))}</span></p>`).join(""), actions: `<button class="l-mini" data-life="add" data-domain="home" data-type="meter">+ Reading</button>` }));
     if (orders.length) out.push(widget({ icon: "upload", title: "Deliveries and returns", body: orderRows(orders) }));
   }
   if (id === "lifestyle") {
-    const prods = mine.filter((r) => r.type === "product"), wish = mine.filter((r) => r.type === "wish"), orders = mine.filter((r) => r.type === "order" && r.status !== "done");
+    const prods = mine.filter((r) => r.type === "product"), wish = mine.filter((r) => r.type === "wish"), orders = mine.filter((r) => r.type === "order" && (r.status !== "done" || (r.extra?.returnBy && !r.extra.returned && Date.parse(r.extra.returnBy) >= now - 864e5)));
     if (prods.length) out.push(widget({ icon: "sparkles", title: "Products", body: `<ul class="l-list">${prods.sort((a, b) => (a.expires || "~").localeCompare(b.expires || "~")).map((p) => { const left = p.expires ? Math.ceil((Date.parse(p.expires) - now) / DAY) : null; return `<li data-id="${esc(p.id)}">${statusHtml(left == null ? "neutral" : left < 0 ? "critical" : left < 30 ? "caution" : "ok")}<a class="l-main" href="#/life/r/${esc(p.id)}"><b>${esc(p.title)}</b><small>${left == null ? "Set when you opened it" : left < 0 ? "Past its use-by: time for a new one" : `Use within ${left} days`}${p.stock != null ? ` · ${p.stock} spare` : ""}</small></a><button class="l-mini" data-life="shop">Restock</button></li>`; }).join("")}</ul>` }));
     out.push(widget({ icon: "star", title: "Wishlist", state: wish.length ? "ready" : "empty", empty: "Things you'd like, with prices: handy for birthdays, and for waiting a week before buying.", body: `<ul class="l-list">${wish.map((w) => `<li data-id="${esc(w.id)}"><a class="l-main" href="#/life/r/${esc(w.id)}"><b>${esc(w.title)}</b><small>${w.amount != null ? gbp(w.amount) : ""}${w.place ? ` · ${esc(w.place)}` : ""} · added ${Math.floor((now - w.created) / DAY)} days ago</small></a></li>`).join("")}</ul>`, actions: `<button class="l-mini" data-life="add" data-domain="lifestyle" data-type="wish">+ Wish</button>` }));
     if (orders.length) out.push(widget({ icon: "upload", title: "Deliveries and returns", body: orderRows(orders) }));
@@ -551,8 +554,10 @@ export function areaDepth(id, recs, now) {
   return out.join("");
 }
 const trackUrl = (o) => (o.extra?.tracking ? `https://www.google.com/search?q=${encodeURIComponent(`${o.extra.carrier || ""} tracking ${o.extra.tracking}`.trim())}` : null);
-const orderRows = (orders) => `<ul class="l-list">${orders.sort((a, b) => (a.due || "~").localeCompare(b.due || "~")).map((o) => `<li data-id="${esc(o.id)}"><button type="button" class="l-done" data-life="done" aria-label="Arrived: ${esc(o.title)}"></button><a class="l-main" href="#/life/r/${esc(o.id)}"><b>${esc(o.title)}</b><small>${o.due ? `Expected ${esc(when(o.due, { time: false }))}` : "No date"}${o.extra?.carrier ? ` · ${esc(o.extra.carrier)}` : ""}${o.extra?.returnBy ? ` · return by ${esc(when(o.extra.returnBy, { time: false }))}` : ""}</small></a>${trackUrl(o) ? `<a class="l-mini" href="${esc(trackUrl(o))}" target="_blank" rel="noopener">Track</a>` : ""}</li>`).join("")}</ul>`;
+const orderRows = (orders) => `<ul class="l-list">${orders.sort((a, b) => (a.due || "~").localeCompare(b.due || "~")).map((o) => `<li data-id="${esc(o.id)}">${o.status === "done" ? `<button type="button" class="l-mini" data-x-returned="${esc(o.id)}">Returned</button>` : `<button type="button" class="l-done" data-life="done" aria-label="Arrived: ${esc(o.title)}"></button>`}<a class="l-main" href="#/life/r/${esc(o.id)}"><b>${esc(o.title)}</b><small>${o.due ? `Expected ${esc(when(o.due, { time: false }))}` : "No date"}${o.extra?.carrier ? ` · ${esc(o.extra.carrier)}` : ""}${o.extra?.returnBy ? ` · return by ${esc(when(o.extra.returnBy, { time: false }))}` : ""}</small></a>${trackUrl(o) ? `<a class="l-mini" href="${esc(trackUrl(o))}" target="_blank" rel="noopener">Track</a>` : ""}</li>`).join("")}</ul>`;
 export function wireAreaDepth(view, ctx) {
+  // arrived orders stay listed for their return window; "Returned" closes it
+  view.querySelectorAll("[data-x-returned]").forEach((b) => b.addEventListener("click", () => { const r = ctx.repo.get(b.dataset.xReturned); if (!r) return; ctx.repo.save({ ...r, extra: { ...r.extra, returned: new Date().toISOString() } }, { what: "returned" }); haptic("success"); ctx.rerender(); }));
   view.querySelectorAll("[data-intake]").forEach((b) => b.addEventListener("click", () => {
     const type = b.dataset.intake;
     try { ctx.repo.save({ type, domain: "health", title: type === "water" ? "Water" : "Caffeine", value: 1, start: new Date().toISOString(), private: true }, { what: "logged" }); } catch (x) { ctx.say(x.message); return; }
