@@ -368,7 +368,7 @@ export async function mountCalendar(host, ctx) {
     // one rebuild at a time, and none while a failed one still has sessions to put back (kept across visits to Plan);
     // the recovery's Try again is offered again here, in case its notice was dismissed
     if (REBUILD.busy) { say("Your plan is still being rebuilt. One moment.", { key: "pc" }); return; }
-    if (REBUILD.retry) { REBUILD.notice?.close(); REBUILD.notice = say("Some sessions from the last rebuild haven't been put back yet.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => REBUILD.retry() } }); return; }
+    if (REBUILD.retry) { REBUILD.notice?.close(true); REBUILD.notice = say("Some sessions from the last rebuild haven't been put back yet.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => REBUILD.retry?.() } }); return; }
     let rest = [...(intel().rest || [])], days = 7;
     const names = [[1, "Mon"], [2, "Tue"], [3, "Wed"], [4, "Thu"], [5, "Fri"], [6, "Sat"], [0, "Sun"]];
     const dlg = openModal({ title: "Rebuild Gradify's plan", size: "lg", body: `<div class="pc-prop">
@@ -398,11 +398,14 @@ export async function mountCalendar(host, ctx) {
     const me = {};
     async function apply() {
       if (REBUILD.busy || REBUILD.retry) return replanFlow();
-      // the plan is read again first (an Undo elsewhere may have changed it); if it can't be read, nothing is applied
-      try { await load(); } catch { say("Couldn't check your plan just now, so nothing has changed. Try again in a moment.", { key: "pc", tone: "warn" }); return; }
-      if (planSig() !== seen) { say("Your plan changed since this preview, so here it is again with the changes.", { key: "pc" }); return replanFlow(); }
+      // the lock is taken before the plan is read again, so no Undo can start between the check and the changes
       REBUILD.busy++; REBUILD.owner = me;
-      try { await applyNow(); } finally { REBUILD.busy--; if (REBUILD.owner === me) REBUILD.owner = null; }
+      try {
+        // the plan is read again first (an Undo elsewhere may have changed it); if it can't be read, nothing is applied
+        try { await load(); } catch { say("Couldn't check your plan just now, so nothing has changed. Try again in a moment.", { key: "pc", tone: "warn" }); return; }
+        if (planSig() !== seen) { say("Your plan changed since this preview, so here it is again with the changes.", { key: "pc" }); setTimeout(replanFlow); return; }
+        await applyNow();
+      } finally { REBUILD.busy--; if (REBUILD.owner === me) REBUILD.owner = null; }
     }
     async function applyNow() {
       const prevRest = [...(intel().rest || [])];
@@ -435,8 +438,8 @@ export async function mountCalendar(host, ctx) {
         REBUILD.busy++;
         let ok = true;
         // once it has all gone back, it's finished: its notice goes, and any later Try again or Undo does nothing
-        try { await rollBack(); await then?.(); finished = true; REBUILD.notice?.close(); REBUILD.notice = null; REBUILD.retry = null; REBUILD.retryOf = null; }
-        catch { ok = false; REBUILD.retry = () => restore(then); REBUILD.retryOf = me; REBUILD.notice?.close(); REBUILD.notice = say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => restore(then) } }); }
+        try { await rollBack(); await then?.(); finished = true; REBUILD.notice?.close(true); REBUILD.notice = null; REBUILD.retry = null; REBUILD.retryOf = null; }
+        catch { ok = false; REBUILD.retry = () => restore(then); REBUILD.retryOf = me; REBUILD.notice?.close(true); REBUILD.notice = say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => restore(then) } }); }
         await refresh().catch(() => {});
         return ok ? undefined : "failed";
       })().finally(() => { running = null; REBUILD.busy--; }));
