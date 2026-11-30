@@ -143,10 +143,21 @@ export function syncMark(r, m) {
 }
 
 /** a course's whole list of marks (its S.marks, changed in place) reconciled with the folder, lesson by lesson
- *  (resOf: a lesson to its resource); true if any of the course's marks changed */
-export function syncCourseMarks(marks, lessons, resOf) {
+ *  (resOf: a lesson to its resource; seen: the lessons the folder has had, kept with the course); true if any of the
+ *  course's marks changed */
+export function syncCourseMarks(marks, lessons, resOf, seen = null) {
   let changed = false;
-  for (const l of lessons) { const next = syncMark(resOf(l), marks[l.id]); if (next !== undefined) { marks[l.id] = next; changed = true; } }
+  for (const l of lessons) {
+    const r = resOf(l);
+    // the folder has had this lesson's bookmark before and now has no record of it at all: it was removed and the
+    // removal has since been tidied away (a month on), or the workspace was cleared. The folder is right, not the
+    // course's older mark: the course records the removal (now, so its account copy carries it to its other devices
+    // too) rather than copying the mark back in.
+    if (seen?.[l.id] && !bookmarkStamp(r.rid)) { if (marks[l.id] > 0) marks[l.id] = -Date.now(); delete seen[l.id]; changed = true; continue; }
+    const next = syncMark(r, marks[l.id]);
+    if (next !== undefined) { marks[l.id] = next; changed = true; }
+    if (seen && bookmarkStamp(r.rid) && !seen[l.id]) { seen[l.id] = 1; changed = true; }
+  }
   return changed;
 }
 

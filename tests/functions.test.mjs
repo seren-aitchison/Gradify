@@ -59,8 +59,8 @@ test("an answer stays queued until the account confirms it, and a retry sends on
 });
 
 test("the device's queue and sync status never go to the account, and survive a merge", () => {
-  const S = { done: { l1: 1 }, attempts: [att("a", "1")], outbox: ["a"], sync: { ok: 5 } };
+  const S = { done: { l1: 1 }, attempts: [att("a", "1")], outbox: ["a"], sync: { ok: 5 }, marksSeen: { l1: 1 } };
   assert.deepEqual(Object.keys(cloudCopy(S)), ["done"]);
   const m = mergeProgress(S, { done: { l2: 2 }, updated: 9 });
-  assert.deepEqual(m.outbox, ["a"]); assert.deepEqual(m.done, { l1: 1, l2: 2 });
+  assert.deepEqual(m.outbox, ["a"]); assert.deepEqual(m.marksSeen, { l1: 1 }); assert.deepEqual(m.done, { l1: 1, l2: 2 });
 });

@@ -882,9 +882,9 @@ export function mountCourse(root, cfg) {
   // been merged (pullProgress), and when the folder changes.
   const marked = (id) => (S.marks?.[id] || 0) > 0;
   function syncMarks() {
-    S.marks ||= {};
+    S.marks ||= {}; S.marksSeen ||= {};
     // kit/data/links.js: lesson by lesson, the later change wins (tests/learner-state-sync.test.mjs)
-    if (syncCourseMarks(S.marks, lessons, lessonRes)) { save(); redrawTree?.(); if (curLesson) paintMark(marked(curLesson.id)); }
+    if (syncCourseMarks(S.marks, lessons, lessonRes, S.marksSeen)) { save(); redrawTree?.(); if (curLesson) paintMark(marked(curLesson.id)); }
   }
   // a bookmark changes at once and can be undone (no "are you sure?"); the lesson's own button follows
   function paintMark(on) { main.querySelectorAll("[data-mark]").forEach((b) => { b.setAttribute("aria-pressed", String(on)); b.querySelector("svg").outerHTML = ic(on ? "bookmarked" : "bookmark"); const t = b.querySelector("span"); if (t) t.textContent = on ? "Bookmarked" : "Bookmark"; }); }
