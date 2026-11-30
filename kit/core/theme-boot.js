@@ -48,13 +48,14 @@
 // Reading and accessibility settings (kit/core/access-panel.js has the panel and the details). Each setting is chosen
 // on its own, never bundled by diagnosis, and applied here before the first paint as attributes on <html>, which
 // kit/styles/base.css styles: data-a-size, data-a-font, data-a-spacing, data-a-lines, data-a-measure, data-a-tint,
-// data-a-contrast, data-a-motion, data-a-links, data-a-focus. Kept on this device, like the theme.
+// data-a-contrast, data-a-motion, data-a-links, data-a-focus, data-a-density and the distraction controls
+// (data-a-game, data-a-social, data-a-tips). Kept on this device, like the theme.
 (function () {
   var KEY = "gradify.access", root = document.documentElement;
   var FONTS = { hyperlegible: "Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400", lexend: "Lexend:wght@400;500;700" };
   function prefs() { try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; } }
   function apply() {
-    var p = prefs(), names = ["size", "font", "spacing", "lines", "measure", "tint", "contrast", "motion", "links", "focus", "readaloud"];
+    var p = prefs(), names = ["size", "font", "spacing", "lines", "measure", "tint", "contrast", "motion", "links", "focus", "readaloud", "density", "game", "social", "tips", "sound"];
     for (var i = 0; i < names.length; i++) { var v = p[names[i]]; if (v && v !== "default") root.setAttribute("data-a-" + names[i], v); else root.removeAttribute("data-a-" + names[i]); }
     if (p.font && FONTS[p.font] && !document.getElementById("a-font-" + p.font)) {
       var l = document.createElement("link"); l.rel = "stylesheet"; l.id = "a-font-" + p.font;
@@ -83,6 +84,8 @@
     else { var t = bar.querySelector(".theme-btn"); if (t) t.parentNode.insertBefore(b, t); else { var host = bar.querySelector(".right, .sub-right"); host ? host.insertBefore(b, host.firstChild) : bar.appendChild(b); } }
     // read aloud: select any text and a "Read aloud" button appears beside it
     if (prefs().readaloud === "on") import(base.replace(/theme-boot\.js(\?.*)?$/, "access-panel.js")).then(function (m) { m.readAloud(); });
+    // tooltips on every page: each title="…" hint shows on keyboard focus too, stays while hovered, Escape hides it
+    if (base) import(base.replace(/core\/theme-boot\.js(\?.*)?$/, "ui/tips.js")).then(function (m) { m.mountTips(); }).catch(function () { /* hints stay as titles */ });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount); else mount();
 })();
