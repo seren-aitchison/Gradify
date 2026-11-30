@@ -24,7 +24,7 @@ export const ORG = {
 // Guides, tools, comparisons and checklists name terms that have their own pages (the study-technique glossary and
 // the hand-written key terms in term-extras.mjs) without linking them. Up to 8 per page, in the order first mentioned;
 // single words too generic to link safely ("capacity", "gradient") are left out.
-const GENERIC = new Set(["capacity", "tolerance", "saturation", "inference", "gradient", "autonomy", "sensitivity", "delegation", "heuristic", "thesis", "discourse", "hypothesis", "buffer", "adaptation", "displacement", "specificity", "compensation", "insight", "syntax", "assent", "diversification", "correlation", "hormone"]);
+const GENERIC = new Set(["capacity", "tolerance", "saturation", "inference", "gradient", "autonomy", "sensitivity", "delegation", "heuristic", "thesis", "discourse", "hypothesis", "buffer", "adaptation", "displacement", "specificity", "compensation", "insight", "syntax", "assent", "diversification", "correlation", "hormone", "incidence", "prevalence", "anchoring", "screening", "stressor"]);
 const LINKABLE = (() => {
   const out = [];
   try { for (const d of readdirSync(new URL("../../glossary/", import.meta.url))) if (!d.includes(".")) out.push({ href: `glossary/${d}/`, name: d.replace(/-/g, " ") }); } catch { /* first build */ }
@@ -36,7 +36,7 @@ export function keyTermLinks(path, body) {
   const text = String(body).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
   const here = path.replace(/index\.html$/, ""), found = [];
   for (const t of LINKABLE) {
-    if (t.href === here || body.includes(`href="/${t.href}"`) || found.some((f) => f.name.includes(t.name))) continue;
+    if (t.href === here || t.href.split("/")[1] === here.split("/")[1] || body.includes(`href="/${t.href}"`) || found.some((f) => f.name.includes(t.name))) continue;
     const i = text.search(new RegExp(`\\b${t.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}s?\\b`, "i"));
     if (i >= 0) found.push({ ...t, i });
   }
