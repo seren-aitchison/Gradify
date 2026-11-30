@@ -16,7 +16,7 @@ import { toast as say } from "../ui/feedback.js";
 import { DAY, dayKey, hhmm, minuteOf } from "../intel/memory.js";
 import { windowsFor } from "../intel/schedule.js";
 import { findDate } from "../intel/nlp.js";
-import { TYPES, REPEATS, withMeta, typeOf, subjectOf, sourceOf, monthCells, rangeOf, stepDay, agenda, sortBlocks, filterBlocks, facets, conflicts, clashesWith, moveTo, fitLength, freeMinutes, expandRoutine, repeatDays, routineLine, missedOf, recover, regenerate, diffLine, deadlinesAhead, prepFor, explain, syncStatus, exportRecord, parseQuick, addDays, DATES, IMPORTED } from "../intel/planner.js";
+import { TYPES, REPEATS, withMeta, typeOf, subjectOf, sourceOf, monthCells, rangeOf, stepDay, agenda, sortBlocks, filterBlocks, facets, conflicts, clashesWith, moveTo, fitLength, freeMinutes, expandRoutine, repeatDays, routineLine, missedOf, recover, regenerate, diffLine, deadlinesAhead, prepFor, explain, syncStatus, exportRecord, parseQuick, addDays, DATES, IMPORTED, EXPORT_DAYS, exportable } from "../intel/planner.js";
 
 const VIEWS = [["day", "Day"], ["week", "Week"], ["month", "Month"], ["agenda", "Agenda"]];
 const SOURCES = [["mine", "Yours"], ["gradify", "Gradify's"], ["calendar", "Your calendar"], ["dates", "Exams and deadlines"]];
@@ -48,8 +48,12 @@ export async function mountCalendar(host, ctx) {
   // ---------- data ----------
   async function load() {
     const [from, to] = rangeOf(S.view, S.day);
-    const lo = [from, addDays(today, -7)].sort()[0], hi = [to, addDays(today, 60)].sort().reverse()[0];
-    let raw = await ctx.store.listBlocks(lo, hi).catch(() => []);
+    // the whole export window too, so what's shown, what's exported and the sync status all see the same plan
+    const lo = [from, addDays(today, -7)].sort()[0], hi = [to, addDays(today, EXPORT_DAYS)].sort().reverse()[0];
+    // a failed read is not an empty plan: the last good copy stays, marked stale, and nothing is exported from it
+    let raw;
+    try { raw = await ctx.store.listBlocks(lo, hi); S.stale = false; }
+    catch (e) { S.stale = true; throw e; }
     // routines: the next two weeks of each are always in the plan (made once; a day deleted from one stays deleted)
     const made = [];
     for (const r of routines()) for (const b of expandRoutine(r, withMeta(raw, bmeta()), today, addDays(today, 13))) {
@@ -70,7 +74,11 @@ export async function mountCalendar(host, ctx) {
   const setMeta = (id, patch) => setMetaMany([[id, patch]]);
   const strip = (b) => { const { m, ...row } = b; return row; };
   async function saveRow(b, patch) { return ctx.store.saveBlock({ ...strip(b), ...patch }); }
-  const refresh = async () => { await load(); paint(); };
+  const refresh = async () => {
+    try { await load(); }
+    catch { say("Couldn't load your plan just now. You're seeing the last copy; nothing has changed.", { key: "pc-load", tone: "warn", action: { label: "Try again", run: () => refresh() } }); }
+    paint();
+  };
 
   // ---------- painting ----------
   const subjects = () => [...new Set([...(ctx.subjects || []), ...Object.values(bmeta()).map((m) => m.subject).filter(Boolean)])];
@@ -126,7 +134,7 @@ export async function mountCalendar(host, ctx) {
       ${monthCells(S.day).map((d) => { const list = sortBlocks(vis.filter((b) => b.day === d)), shown = list.slice(0, 3);
         const dates = list.filter((b) => DATES.includes(b.cal));
         return `<div class="pc-cell${d.slice(0, 7) === mon ? "" : " out"}${d === today ? " today" : ""}${d < today ? " past" : ""}" data-drop-day="${d}">
-          <button type="button" class="pc-num" data-goto="${d}" aria-label="${esc(dl(d, { weekday: "long", day: "numeric", month: "long" }))}${list.length ? `, ${list.length} planned` : ""}${dates.length ? `, ${dates.map((x) => x.title).join(", ")}` : ""}">${Number(d.slice(8))}</button>
+          <button type="button" class="pc-num" data-goto="${d}" aria-label="${esc(dl(d, { weekday: "long", day: "numeric", month: "long" }))}${list.length ? `, ${list.length} planned` : ""}${dates.length ? `, ${esc(dates.map((x) => x.title).join(", "))}` : ""}">${Number(d.slice(8))}</button>
           ${shown.map((b) => `<div class="pc-chip src-${sourceOf(b)}${b.done ? " done" : ""}" data-id="${esc(b.id)}" ${sourceOf(b) === "calendar" || sourceOf(b) === "dates" ? "" : 'draggable="true"'} tabindex="0" role="button" aria-label="${esc(`${b.title}, ${allDay(b) ? "all day" : hhmm(b.start_min)}`)}">${allDay(b) ? "" : `<time>${hhmm(b.start_min)}</time>`}${esc(b.title)}</div>`).join("")}
           ${list.length > 3 ? `<button type="button" class="pc-more" data-goto="${d}">+${list.length - 3} more</button>` : ""}</div>`; }).join("")}</div>`;
   }
@@ -151,7 +159,7 @@ export async function mountCalendar(host, ctx) {
     const [from, to] = rangeOf(S.view, S.day), F = facets(S.all.filter((b) => b.day >= addDays(today, -7)), subjects());
     const title = S.view === "day" ? dl(S.day, { weekday: "long", day: "numeric", month: "long" }) : S.view === "month" ? dl(S.day, { month: "long", year: "numeric" }) : S.view === "week" ? `${dl(from, { day: "numeric", month: "short" })} – ${dl(to, { day: "numeric", month: "short" })}` : `From ${dl(from, { day: "numeric", month: "long" })}`;
     const nf = ["subject", "type", "source"].filter((k) => S.f[k]).length + (S.f.done === false ? 1 : 0);
-    const sync = intel().calExport ? syncStatus(S.all, intel().calExport, today) : null;
+    const sync = intel().calExport && !S.stale ? syncStatus(S.all, intel().calExport, today) : null;
     return `<div class="pc-bar">
       <div class="pc-nav"><button type="button" class="pc-ib" data-step="-1" aria-label="Earlier">${ic("left")}</button><button type="button" class="cp-pill" data-today>Today</button><button type="button" class="pc-ib" data-step="1" aria-label="Later">${ic("right")}</button><h3 class="pc-title" aria-live="polite">${esc(title)}</h3></div>
       <div class="gx-seg pc-views" role="group" aria-label="Calendar view">${VIEWS.map(([v, l]) => `<button type="button" data-view="${v}" aria-pressed="${S.view === v}">${l}</button>`).join("")}</div>
@@ -171,15 +179,21 @@ export async function mountCalendar(host, ctx) {
     const body = S.view === "day" ? dayHtml() : S.view === "month" ? monthHtml() : S.view === "agenda" ? agendaHtml() : weekHtml();
     const focus = document.activeElement?.closest?.("[data-id]")?.dataset.id;
     host.innerHTML = `${toolbarHtml()}<div class="pc-notes">${noticesHtml()}</div><div class="pc-body view-${S.view}">${body}</div>`;
-    if (focus) host.querySelector(`[data-id="${CSS.escape(focus)}"]`)?.focus();
+    if (focus) { const el = host.querySelector(`[data-id="${CSS.escape(focus)}"]`); (el?.querySelector(".pc-main") || el)?.focus(); }
     host.querySelector(".pc-dayview .pc-grid")?.querySelector(".pc-slot.avail")?.scrollIntoView?.({ block: "nearest" });
   }
   const remember = () => writePref({ view: S.view, f: S.f });
 
   // ---------- changing things (each with undo) ----------
   const byId = (id) => S.all.find((b) => b.id === id);
+  // a routine's session moved to another day: its own day is marked done-with, or the routine would make it again
+  async function leaveDay(b, newDay) {
+    if (!b.m?.rule || !newDay || newDay === b.day) return;
+    await ctx.saveIntel({ routines: routines().map((r) => (r.id === b.m.rule ? { ...r, skip: [...new Set([...(r.skip || []), b.day])].slice(-60) } : r)) });
+  }
   async function place(b, move, { why = "Moved", pin = true } = {}) {
     const { id: _id, ...patch } = move;
+    await leaveDay(b, patch.day);
     const before = { day: b.day, start_min: b.start_min, end_min: b.end_min };
     const next = { ...b, ...patch }, clashes = clashesWith(next, S.all);
     await saveRow(b, patch);
@@ -191,7 +205,7 @@ export async function mountCalendar(host, ctx) {
   }
   async function tick(b) {
     await saveRow(b, { done: !b.done });
-    if (!b.done) ctx.complete?.("Session done", { sub: b.title });
+    if (!b.done) { if (ctx.onDone) await ctx.onDone(strip(b)); else ctx.complete?.("Session done", { sub: b.title }); }
     await refresh();
   }
   async function remove(b) {
@@ -267,6 +281,7 @@ export async function mountCalendar(host, ctx) {
       dlg.close();
       if (b) {
         const moved = c.day !== b.day || c.start_min !== b.start_min;
+        await leaveDay(b, c.day);
         await saveRow(b, { ...c, title });
         await setMeta(b.id, { ...m, d: c.day, ...(moved && b.auto ? { pinned: true } : {}) });
         if (repeat) await addRoutine({ title, day: c.day, start: c.start_min, mins: c.end_min - c.start_min, repeat, m, first: b.id });
@@ -289,10 +304,18 @@ export async function mountCalendar(host, ctx) {
     const saved = await ctx.store.saveBlock({ ...row, cal: "study" });
     const clean = Object.fromEntries(Object.entries(m).filter(([, x]) => x != null));
     if (Object.keys(clean).length) await setMeta(saved.id, { ...clean, d: row.day });
-    if (repeat) await addRoutine({ title: row.title, day: row.day, start: row.start_min, mins: row.end_min - row.start_min, repeat, m, first: saved.id });
+    const routine = repeat ? await addRoutine({ title: row.title, day: row.day, start: row.start_min, mins: row.end_min - row.start_min, repeat, m, first: saved.id }) : null;
     await refresh();
     const cl = clashesWith(saved, S.all);
-    say({ html: `Added <b>${esc(row.title)}</b>: ${esc(dl(row.day))} ${hhmm(row.start_min)}, ${mins(row.end_min - row.start_min)}${repeat ? `, ${esc(REPEATS.find(([k]) => k === repeat)[1].toLowerCase())}` : ""}${cl.length ? `. It overlaps ${esc(cl[0].title)}` : ""}.` }, { key: "pc", undo: async () => { await ctx.store.deleteBlock(saved.id); await refresh(); } });
+    const undo = async () => {
+      if (routine) {
+        await ctx.saveIntel({ routines: routines().filter((r) => r.id !== routine.id) });
+        for (const x of S.all.filter((y) => y.m.rule === routine.id)) await ctx.store.deleteBlock(x.id);
+      }
+      await ctx.store.deleteBlock(saved.id).catch(() => {});
+      await refresh();
+    };
+    say({ html: `Added <b>${esc(row.title)}</b>: ${esc(dl(row.day))} ${hhmm(row.start_min)}, ${mins(row.end_min - row.start_min)}${repeat ? `, ${esc(REPEATS.find(([k]) => k === repeat)[1].toLowerCase())}` : ""}${cl.length ? `. It overlaps ${esc(cl[0].title)}` : ""}.` }, { key: "pc", undo });
   }
 
   // ---------- proposals: shown first, applied only when the learner says ----------
@@ -305,7 +328,7 @@ export async function mountCalendar(host, ctx) {
     const r = recover(missed, { blocks: S.all, intel: intel(), minutes: ctx.minutes, now: Date.now(), tomorrow });
     const rows = r.moves.map((x) => row("move", { ...byId(x.id), ...x.to }, ` (was ${dl(x.from.day)})`));
     proposal({ title: "New times for what you missed", intro: `Each one goes in your free time${tomorrow ? " from tomorrow" : ""}, without making any day longer than you study. Nothing else moves.${r.unplaced.length ? ` ${r.unplaced.length} didn't fit this week: ${esc(r.unplaced.map((x) => x.title).join(", "))}. You can let ${r.unplaced.length === 1 ? "it" : "them"} go.` : ""}`, rows,
-      apply: async () => { const undo = []; for (const x of r.moves) { const b = byId(x.id); undo.push([b, { day: b.day, start_min: b.start_min, end_min: b.end_min }]); await saveRow(b, x.to); } await refresh(); say(`Moved ${r.moves.length} ${r.moves.length === 1 ? "session" : "sessions"}.`, { key: "pc", undo: async () => { for (const [b, p] of undo) await saveRow(b, p); await refresh(); } }); } });
+      apply: async () => { const undo = []; for (const x of r.moves) { const b = byId(x.id); undo.push([b, { day: b.day, start_min: b.start_min, end_min: b.end_min }]); await leaveDay(b, x.to.day); await saveRow(b, x.to); } await refresh(); say(`Moved ${r.moves.length} ${r.moves.length === 1 ? "session" : "sessions"}.`, { key: "pc", undo: async () => { for (const [b, p] of undo) await saveRow(b, p); await refresh(); } }); } });
   }
   async function letGo() {
     const missed = missedOf(S.all.filter((b) => !b.m.letgo), Date.now());
@@ -346,20 +369,24 @@ export async function mountCalendar(host, ctx) {
     async function apply() {
       await ctx.saveIntel({ rest });
       const removed = [], made = [];
-      for (const b of diff.remove) { await ctx.store.deleteBlock(b.id); removed.push(b); }
-      for (const b of diff.add) { const { m, ...r } = b; const s = await ctx.store.saveBlock(r); made.push(s); if (m?.why || m?.link) await setMeta(s.id, { why: m.why, link: m.link, d: s.day }); }
+      const rollBack = async () => { for (const s of made) await ctx.store.deleteBlock(s.id).catch(() => {}); for (const b of removed) { const { id: _i, ...row } = strip(b); await ctx.store.saveBlock(row).catch(() => {}); } };
+      try {
+        // the new sessions first, then the old ones go: a failure part-way leaves the plan as it was
+        for (const b of diff.add) { const { m, ...r } = b; const s = await ctx.store.saveBlock(r); made.push(s); if (m?.why || m?.link) await setMeta(s.id, { why: m.why, link: m.link, d: s.day }); }
+        for (const b of diff.remove) { await ctx.store.deleteBlock(b.id); removed.push(b); }
+      } catch {
+        await rollBack(); await refresh();
+        say("Couldn't rebuild the plan just now, so nothing has changed. Try again in a moment.", { key: "pc", tone: "warn", action: { label: "Try again", run: () => replanFlow() } });
+        return;
+      }
       await refresh();
-      say({ html: `Plan rebuilt: ${esc(diffLine(diff))}.` }, { key: "pc", undo: async () => { for (const s of made) await ctx.store.deleteBlock(s.id); for (const b of removed) { const { id: _i, ...row } = strip(b); await ctx.store.saveBlock(row); } await refresh(); } });
+      say({ html: `Plan rebuilt: ${esc(diffLine(diff))}.` }, { key: "pc", undo: async () => { await rollBack(); await refresh(); } });
     }
   }
   async function exportNow() {
-    const { toICS } = await import("../intel/ical.js");
-    const st = syncStatus(S.all, intel().calExport, today);
-    const blocks = S.all.filter((b) => !IMPORTED.includes(b.cal) && !b.done && b.day >= today).map(strip);
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([toICS(blocks, { cancelled: st.removed })], { type: "text/calendar" }));
-    a.download = "gradify-plan.ics"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-    await ctx.saveIntel({ calExport: exportRecord(S.all, today) });
+    if (S.stale) { say("Your plan didn't load, so it can't be exported yet. Try again in a moment.", { key: "pc", tone: "warn", action: { label: "Try again", run: () => refresh() } }); return; }
+    try { await exportPlan(ctx.store, { intel: intel(), saveIntel: ctx.saveIntel, today }); }
+    catch { say("Couldn't read your plan to export it, so nothing was exported. Try again in a moment.", { key: "pc", tone: "warn" }); return; }
     paint();
     say("Exported. Open the file to update your calendar: each session keeps the same entry, so nothing is duplicated.", { key: "pc" });
   }
@@ -431,3 +458,19 @@ export async function mountCalendar(host, ctx) {
   return { refresh };
 }
 
+
+/**
+ * Export the plan as an .ics file: every session in the export window (the same one the calendar and the sync status
+ * use), with sessions removed since the last export sent as cancelled. A failed read throws before anything is
+ * downloaded or recorded, so it can never look like everything was removed.
+ */
+export async function exportPlan(store, { intel, saveIntel, today }) {
+  const { toICS } = await import("../intel/ical.js");
+  const all = await store.listBlocks(addDays(today, -7), addDays(today, EXPORT_DAYS));
+  const st = syncStatus(all, intel.calExport, today);
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([toICS(exportable(all, today), { cancelled: st.removed })], { type: "text/calendar" }));
+  a.download = "gradify-plan.ics"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  await saveIntel({ calExport: exportRecord(all, today) });
+  return st;
+}

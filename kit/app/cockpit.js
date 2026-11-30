@@ -7,6 +7,7 @@ import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { LEVELS } from "../learning/mastery.js";
 import { haptic } from "../core/haptics.js";
+import { toast as uiToast } from "../ui/feedback.js";
 import { art } from "../ui/art.js";
 
 const n = (x) => Number(x || 0).toLocaleString("en-GB");
@@ -250,7 +251,9 @@ export function wireCockpit(view, ctx) {
       const t = e.target.closest("[data-block-done]"), c = view._cockpit; if (!t || !c?.store) return;
       const b = c.blocks.find((x) => x.id === t.dataset.blockDone); if (!b) return;
       t.disabled = true; haptic("tap");
-      await c.store.saveBlock({ ...b, done: true });
+      // a failed save leaves the tick ready to try again, and says so
+      try { await c.store.saveBlock({ ...b, done: true }); }
+      catch { t.disabled = false; uiToast("Couldn't mark it done just now. Try again in a moment.", { tone: "warn", key: "block-done" }); return; }
       c.onDone?.(b);
     });
   }

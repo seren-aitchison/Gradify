@@ -18,6 +18,8 @@ import { freeIntervals, windowsFor, planDay } from "./schedule.js";
 export const TYPES = [["study", "Study"], ["review", "Flashcards"], ["practice", "Questions"], ["paper", "Past paper"], ["reading", "Reading"], ["task", "Task"]];
 export const IMPORTED = ["external", "away", "allday", "ext-exam", "ext-deadline"];
 export const DATES = ["exam", "deadline", "ext-exam", "ext-deadline"];
+/** how far ahead an export (and the calendar's own view of the plan) reaches */
+export const EXPORT_DAYS = 400;
 export const REPEATS = [["", "Doesn't repeat"], ["daily", "Every day"], ["weekdays", "Weekdays"], ["weekly", "Every week"]];
 
 const at = (day) => new Date(`${day}T12:00:00`);
@@ -179,7 +181,8 @@ export function recover(missed, { blocks = [], intel, minutes = 30, now = Date.n
     const l = len(b); let to = null;
     for (let k = tomorrow ? 1 : 0; k < horizon && !to; k++) {
       const d = addDays(today, k);
-      if (load(d) + l > Math.max(minutes * 1.25, l)) continue;
+      // never past the day's limit, even for one long session: one too long for any day stays unplaced
+      if (load(d) + l > minutes * 1.25) continue;
       const f = freeIntervals(d, { windows: windowsFor(d, intel), existing: taken, now }).find((x) => x.to - x.from >= l);
       if (f) to = { day: d, start_min: f.from, end_min: f.from + l };
     }
@@ -248,11 +251,12 @@ export function deadlinesAhead(blocks, { now = Date.now(), days = 60, extra = []
 export function prepFor(deadline, { blocks = [], intel, minutes = 30, now = Date.now(), sessions = 3, mins = 30 } = {}) {
   const today = dayKey(now), span = Math.max(1, deadline.daysLeft - 1), out = [];
   const taken = [...blocks];
-  const offsets = [...new Set(Array.from({ length: sessions }, (_, i) => Math.max(0, Math.round(span - (span * (sessions - i)) / sessions))))];
+  // spread from today to the day before the deadline, both ends included (one session: the day before)
+  const offsets = sessions <= 1 ? [span] : [...new Set(Array.from({ length: sessions }, (_, i) => Math.round((span * i) / (sessions - 1))))];
   for (const off of offsets) {
     for (let d = addDays(today, off), tries = 0; d < deadline.day && tries < 4; d = addDays(d, 1), tries++) {
       const load = taken.filter((b) => b.day === d && (b.cal || "study") === "study").reduce((a, b) => a + len(b), 0);
-      if (load + mins > Math.max(minutes * 1.25, mins)) continue;
+      if (load + mins > minutes * 1.25) continue;
       const f = freeIntervals(d, { windows: windowsFor(d, intel), existing: taken, now }).find((x) => x.to - x.from >= mins);
       if (!f) continue;
       const b = { day: d, start_min: f.from, end_min: f.from + mins, title: `Revise for ${deadline.title}`, cal: "study", m: { why: `${deadline.kind === "exam" ? "Exam" : "Deadline"} on ${at(deadline.day).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" })}: spaced revision before it, in your free time.`, prio: 1 } };

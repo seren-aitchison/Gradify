@@ -151,3 +151,15 @@ test("quick add reads a day, a time and a length, and keeps the rest as the titl
   assert.equal(q("Essay at 7").start, 19 * 60, "an evening hour, said briefly");
   assert.equal(addDays("2026-12-31", 1), "2027-01-01");
 });
+
+test("no day goes past its limit for one long session, and revision before a deadline ends the day before it", () => {
+  const long = withMeta([blk("big", "2026-11-28", 600, 690, "A 90-minute session")]);
+  const r = recover(missedOf(long, NOW), { blocks: long, intel: INTEL, minutes: 30, now: NOW });
+  assert.equal(r.moves.length, 0); assert.equal(r.unplaced.length, 1, "too long for any day at 30 minutes: left for the learner");
+  const dl = { day: "2026-12-20", title: "Physics exam", kind: "exam", daysLeft: 20 };
+  const prep = prepFor(dl, { blocks: [], intel: { ...INTEL, weekend: INTEL.weekday }, minutes: 60, now: NOW, sessions: 4, mins: 30 });
+  assert.equal(prep.length, 4);
+  assert.equal(prep.at(-1).day, "2026-12-19", "the last session the day before");
+  assert.equal(prep[0].day, TODAY);
+  assert.equal(prepFor({ ...dl, daysLeft: 3, day: "2026-12-03" }, { blocks: [], intel: INTEL, minutes: 60, now: NOW, sessions: 1, mins: 30 })[0].day, "2026-12-02", "one session: the day before");
+});

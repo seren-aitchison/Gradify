@@ -1249,7 +1249,7 @@ async function renderToday() {
   const hour = new Date().getHours();
   const courses = L?.courses || [];
   const examCourse = courses.find((c) => c.examDate) || null;
-  const cockpitCtx = { s, reviews, blocks: ahead, docs: s.docs, profile, examIn, mins, topicHref, studyHref, allowance, store, onDone: (b) => { complete("Session done", { sub: b.title }); rerender(); } };
+  const cockpitCtx = { s, reviews, blocks: ahead, docs: s.docs, profile, examIn, mins, topicHref, studyHref, allowance, store, onDone: async (b) => { await blockDone(b); rerender(); } };
   const M = await model();
   // course steps from every site; steps from the learner's own notes are already in "what to do next"
   const acrossNext = (L?.next || []).filter((x) => x.site);
@@ -1725,6 +1725,12 @@ async function drawMyTree(acts) {
 // ---------- Plan ----------
 const hhmm = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
 
+// a planned session done (in the calendar or from Today): the tick, the learning event and the XP, as always
+async function blockDone(b) {
+  complete("Session done", { sub: b.title });
+  record(store, { event: "plan_block_done", site: profile.site, detail: { title: String(b.title).slice(0, 120), mins: b.end_min - b.start_min, auto: Boolean(b.auto), start_min: b.start_min } });
+  await store.logActivity({ site: profile.site, kind: "block", xp: Math.min(60, Math.round((b.end_min - b.start_min) / 3)), detail: { title: b.title } }).catch(() => {});
+}
 async function renderPlan(arg) {
   const s = await stats();
   await ensureReviewBlock(s);
@@ -1804,7 +1810,7 @@ async function renderPlan(arg) {
     const { mountCalendar } = await import("./calendar-view.js");
     const subjects = [...new Set([...(L?.courses || []).map((c) => c.name), ...(profile.subjects || [])].filter(Boolean))];
     mountCalendar(view.querySelector("#pcal"), {
-      store, toast, complete, rerender, saveIntel, intel: () => intelOf(learnerOf(profile)), items: () => M.prio.items, minutes: M.dailyMinutes, subjects, smart: ACCESS.has("intelligence"),
+      store, toast, complete, rerender, saveIntel, onDone: blockDone, intel: () => intelOf(learnerOf(profile)), items: () => M.prio.items, minutes: M.dailyMinutes, subjects, smart: ACCESS.has("intelligence"),
       extraDates: [...(profile.exam_date ? [{ day: profile.exam_date, title: `Your exam${profile.site ? ` (${profile.site})` : ""}`, kind: "exam" }] : []), ...goalDates.map((g) => ({ day: g.target_date, title: g.title, kind: "goal" }))],
     }).catch((e) => { console.warn("Calendar", e); view.querySelector("#pcal").innerHTML = `<p class="sub">The calendar couldn't load just now. Your plan is safe: try again in a moment.</p>`; });
   }

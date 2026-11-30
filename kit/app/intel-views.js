@@ -415,25 +415,24 @@ export function wireCalendar(view, m, ctx) {
   // whether the calendar you exported matches the plan (kit/intel/planner.js syncStatus); exporting again sends the
   // changes, with removed sessions as cancelled, and every session keeps its id so nothing is duplicated
   const syncLine = view.querySelector("[data-sync-line]");
-  const range = () => ctx.store.listBlocks(dayKey(m.now - 90 * DAY), dayKey(m.now + 60 * DAY)).catch(() => []);
+  // the same window the calendar and its export use (kit/app/calendar-view.js exportPlan); a failed read says so
+  const range = async () => { const { EXPORT_DAYS, addDays } = await import("../intel/planner.js"); return ctx.store.listBlocks(addDays(m.today, -7), addDays(m.today, EXPORT_DAYS)); };
   const showSync = async () => {
     if (!syncLine) return;
     const { syncStatus } = await import("../intel/planner.js");
-    const exp = (ctx.intel?.() || m.intel).calExport, st = syncStatus(await range(), exp, m.today), n = st.added + st.changed + st.removed.length;
+    let all; try { all = await range(); } catch { syncLine.textContent = "Couldn't check your exported calendar just now."; return; }
+    const exp = (ctx.intel?.() || m.intel).calExport, st = syncStatus(all, exp, m.today), n = st.added + st.changed + st.removed.length;
     syncLine.innerHTML = !st.exported ? `${icon("calendar")} Not exported yet: export your plan to see it in your own calendar.`
       : st.upToDate ? `${icon("check")} Your exported calendar is up to date (exported ${esc(ago(new Date(st.at).toISOString()))}).`
       : `${icon("clock")} ${n} ${n === 1 ? "change" : "changes"} since you last exported (${esc(ago(new Date(st.at).toISOString()))}): ${[st.added && `${st.added} new`, st.changed && `${st.changed} moved or renamed`, st.removed.length && `${st.removed.length} removed`].filter(Boolean).join(", ")}. Export again to bring your calendar up to date.`;
   };
   showSync().catch(() => {});
   view.querySelector("[data-export]")?.addEventListener("click", async () => {
-    const { toICS } = await import("../intel/ical.js");
-    const { syncStatus, exportRecord, exportable } = await import("../intel/planner.js");
-    const all = await range(), st = syncStatus(all, (ctx.intel?.() || m.intel).calExport, m.today);
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([toICS(exportable(all, m.today), { cancelled: st.removed })], { type: "text/calendar" }));
-    a.download = "gradify-plan.ics"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    const { exportPlan } = await import("./calendar-view.js");
+    // a failed read stops here: nothing downloaded, the last export record kept as it was
+    try { await exportPlan(ctx.store, { intel: ctx.intel?.() || m.intel, saveIntel: ctx.saveIntel || (async () => {}), today: m.today }); }
+    catch { ctx.toast("Couldn't read your plan to export it, so nothing was exported. Try again in a moment."); return; }
     haptic("tap");
-    await ctx.saveIntel?.({ calExport: exportRecord(all, m.today) });
     showSync().catch(() => {});
   });
 }
