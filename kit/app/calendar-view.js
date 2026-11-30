@@ -38,7 +38,7 @@ function linkOptions() {
 }
 
 // rebuild state outlives one calendar: a rebuild in progress, or a recovery still to finish, holds across visits to Plan
-const REBUILD = { busy: 0, retry: null };
+const REBUILD = { busy: 0, retry: null, owner: null };
 
 export async function mountCalendar(host, ctx) {
   const pref = readPref(), phone = matchMedia("(max-width: 700px)").matches;
@@ -392,7 +392,13 @@ export async function mountCalendar(host, ctx) {
       if (d) { days = Number(d.dataset.days); dlg.box.querySelectorAll("[data-days]").forEach((x) => x.setAttribute("aria-pressed", String(x === d))); show(); }
     });
     show();
-    async function apply() { if (REBUILD.busy) return; REBUILD.busy++; try { await applyNow(); } finally { REBUILD.busy--; } }
+    // the preview can stay open while something else starts, so it checks again when applied
+    const me = {};
+    async function apply() {
+      if (REBUILD.busy || REBUILD.retry) return replanFlow();
+      REBUILD.busy++; REBUILD.owner = me;
+      try { await applyNow(); } finally { REBUILD.busy--; if (REBUILD.owner === me) REBUILD.owner = null; }
+    }
     async function applyNow() {
       const prevRest = [...(intel().rest || [])];
       const removed = [], made = [], metaLeft = [];
@@ -412,7 +418,10 @@ export async function mountCalendar(host, ctx) {
       // one recovery at a time: Undo and Try again share it, so a removed session is never put back twice
       let running = null;
       // an undo running counts as busy too, so no rebuild starts until it's finished
-      const restore = (then) => (running ||= (async () => {
+      const restore = (then) => {
+        // another rebuild (or another one's recovery) in progress: this one waits, and says so
+        if (!running && REBUILD.busy && REBUILD.owner !== me) { say("Your plan is still being rebuilt. Try again in a moment.", { key: "pc", tone: "warn" }); return Promise.resolve("failed"); }
+        return (running ||= (async () => {
         REBUILD.busy++;
         let ok = true;
         try { await rollBack(); await then?.(); REBUILD.retry = null; }
@@ -420,6 +429,7 @@ export async function mountCalendar(host, ctx) {
         await refresh().catch(() => {});
         return ok ? undefined : "failed";
       })().finally(() => { running = null; REBUILD.busy--; }));
+      };
       try {
         // the new sessions first, then the old ones go: a failure part-way leaves the plan as it was
         for (const b of diff.add) { const { m, ...r } = b; const s = await ctx.store.saveBlock(r); made.push(s); if (m?.why || m?.link) await setMeta(s.id, { why: m.why, link: m.link, d: s.day }); }
