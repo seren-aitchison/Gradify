@@ -86,3 +86,23 @@ test("an account without the table yet: the device's copy is the record, and not
   assert.match(s.note, /isn't switched on yet/);
   assert.equal(LS.get("pin", "/x").title, "X");
 });
+
+test("a course's older bookmark copied into the folder keeps its own time: a later removal from the account still wins, and it's still sent", async () => {
+  fresh();
+  const L = await import("../kit/data/links.js");
+  const r = { rid: "lesson:/sci/bio/u01-03", kind: "lesson", title: "Cells" };
+  LS.put("pin", "/x", { href: "/x", title: "X" });
+  await LS.attachAccount(account().store);                                // pushed once: later changes are compared with that
+  const marked = Date.now() - 60_000, removed = marked + 1000;            // bookmarked in the course a minute ago, removed on the phone after
+  L.setBookmark(r, true, { at: marked });                                 // the course copies its mark in before the account's removal arrives
+  assert.deepEqual(L.bookmarkStamp(r.rid), { on: true, t: marked });
+  // it reaches the account even though it's older than the last push
+  const a = account();
+  await LS.attachAccount(a.store);
+  assert.equal(a.table.get(`collitem|bookmarks|${r.rid}`)?.t, marked);
+  // the phone's later removal arrives: it wins, the copied bookmark doesn't come back
+  const b = account({ rows: [{ kind: "collitem", key: `bookmarks|${r.rid}`, value: null, t: removed, dev: "phone", del: true }] });
+  await LS.attachAccount(b.store);
+  assert.equal(L.isBookmarked(r.rid), false);
+  assert.equal(b.table.get(`collitem|bookmarks|${r.rid}`).del, true);
+});

@@ -886,7 +886,7 @@ export function mountCourse(root, cfg) {
     let changed = false;
     for (const l of lessons) {
       const m = S.marks[l.id] || 0, r = lessonRes(l), f = bookmarkStamp(r.rid);
-      if (m && (!f || Math.abs(m) > f.t)) { if (m > 0 !== Boolean(f?.on)) setBookmark(r, m > 0); }   // the course's change is newer
+      if (m && (!f || Math.abs(m) > f.t)) { if (m > 0 !== Boolean(f?.on)) setBookmark(r, m > 0, { at: Math.abs(m) }); }   // the course's change is newer: copied with its own time, so a later one still on its way wins
       else if (f && (m > 0) !== f.on) { S.marks[l.id] = f.on ? f.t : -f.t; changed = true; }        // the folder's is
     }
     if (changed) { save(); redrawTree?.(); if (curLesson) paintMark(marked(curLesson.id)); }

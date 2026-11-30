@@ -142,8 +142,11 @@ export const get = (kind, key) => { const e = load().entries[id(kind, key)]; ret
 export const list = (kind) => valuesOf(load().entries, kind);
 /** when an entry last changed, and whether that change removed it (null if it was never there): for reconciling with an older store */
 export const stampOf = (kind, key) => { const e = load().entries[id(kind, key)]; return e ? { t: e.t, del: Boolean(e.del) } : null; };
-export function put(kind, key, value) { load().entries[id(kind, key)] = entry(kind, key, value, { dev: deviceId(), t: stamp() }); save([kind]); return value; }
-export function del(kind, key) { if (!load().entries[id(kind, key)]) return; load().entries[id(kind, key)] = tombstone(kind, key, { dev: deviceId(), t: stamp() }); save([kind]); }
+// `at`: when the change was really made, for one copied in late from an older store (a course's own bookmarks), so a
+// later change made elsewhere still wins over it. It's sent to the account on the next sync all the same.
+const when = (kind, key, at) => { if (!(at > 0) || at >= Date.now()) return stamp(); const rec = load(), k = id(kind, key); rec.backdated = [...new Set([...(rec.backdated || []), k])]; return at; };
+export function put(kind, key, value, { at } = {}) { load().entries[id(kind, key)] = entry(kind, key, value, { dev: deviceId(), t: when(kind, key, at) }); save([kind]); return value; }
+export function del(kind, key, { at } = {}) { if (!load().entries[id(kind, key)]) return; load().entries[id(kind, key)] = tombstone(kind, key, { dev: deviceId(), t: when(kind, key, at) }); save([kind]); }
 /** several changes as one save */
 export function batch(fn) { const kinds = new Set(); fn({ put: (k, key, v) => { kinds.add(k); load().entries[id(k, key)] = entry(k, key, v, { dev: deviceId(), t: stamp() }); }, del: (k, key) => { kinds.add(k); load().entries[id(k, key)] = tombstone(k, key, { dev: deviceId(), t: stamp() }); } }); save([...kinds]); }
 export function subscribe(f) { listeners.add(f); return () => listeners.delete(f); }
@@ -158,7 +161,9 @@ export const exportState = () => ({ device: deviceId(), entries: Object.values(l
 // signed in, the record syncs with public.learner_state: pull what changed since last time, merge, push what this
 // device changed. Until the table exists (the migration isn't applied yet) it stays on the device and says so.
 let account = null, timer = 0, busy = false;
-const pendingCount = () => Object.values(load().entries).filter((e) => SYNCED.has(e.kind) && e.t > (load().pushed || 0) && e.dev === deviceId()).length;
+// this device's changes the account hasn't had: newer than the last push, or copied in with their earlier time since
+const unsent = (rec) => { const late = new Set(rec.backdated || []); return Object.entries(rec.entries).filter(([k, e]) => SYNCED.has(e.kind) && e.dev === deviceId() && (e.t > (rec.pushed || 0) || late.has(k))).map(([, e]) => e); };
+const pendingCount = () => unsent(load()).length;
 const setStatus = (s) => { status = { ...status, ...s }; statusListeners.forEach((f) => { try { f(status); } catch { /* */ } }); };
 export const syncStatus = () => status;
 export function onSyncStatus(f) { statusListeners.add(f); f(status); return () => statusListeners.delete(f); }
@@ -191,13 +196,15 @@ export async function syncNow() {
     if (data?.length) rec.pulled = data.at(-1).updated_at;
     writeMirror(rec);
     // push: what this device changed since its last push (the server keeps the newer of two changes: see the migration)
-    const mine = Object.values(rec.entries).filter((e) => SYNCED.has(e.kind) && e.dev === deviceId() && e.t > (rec.pushed || 0));
+    const mine = unsent(rec);
     for (let i = 0; i < mine.length; i += 200) {
       const rows = mine.slice(i, i + 200).map((e) => ({ user_id: account.user.id, kind: e.kind, key: e.key, value: e.value, t: e.t, dev: e.dev, del: e.del }));
       const r = await account.db.from("learner_state").upsert(rows, { onConflict: "user_id,kind,key" });
       if (r.error) throw r.error;
     }
     if (mine.length) rec.pushed = Math.max(rec.pushed || 0, ...mine.map((e) => e.t));
+    // the copied-in changes are sent, unless one changed again while this push was on its way
+    if (rec.backdated?.length) { const sent = new Set(mine); rec.backdated = rec.backdated.filter((k) => rec.entries[k] && !sent.has(rec.entries[k])); }
     write(KEY, rec);
     if (changed.length) emit([...new Set(changed.map((e) => e.kind))]);
     setStatus({ state: "saved", at: Date.now(), waiting: 0 });

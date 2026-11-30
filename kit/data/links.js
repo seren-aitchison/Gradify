@@ -104,8 +104,8 @@ export function createCollection(name) {
 }
 export const renameCollection = (id, name) => LS.put("collection", id, { ...(LS.get("collection", id) || {}), name: String(name).trim().slice(0, 80) });
 export function deleteCollection(id) { LS.batch((b) => { b.del("collection", id); for (const e of LS.list("collitem")) if (e.value.cid === id) b.del("collitem", e.key); }); forget(`collection:${id}`); }
-export const addToCollection = (cid, r) => LS.put("collitem", `${cid}|${r.rid}`, { cid, r: summary(r) });
-export const removeFromCollection = (cid, rid) => LS.del("collitem", `${cid}|${rid}`);
+export const addToCollection = (cid, r, opts) => LS.put("collitem", `${cid}|${r.rid}`, { cid, r: summary(r) }, opts);
+export const removeFromCollection = (cid, rid, opts) => LS.del("collitem", `${cid}|${rid}`, opts);
 // Bookmarks: one built-in folder (docs/CONVENTIONS.md, 332). Bookmarking anything, a lesson in a course, a notes page,
 // a flashcard set, a question, puts it here, so every bookmark is in one place on every device; a course's own list
 // of bookmarks is this folder seen from that course.
@@ -113,12 +113,13 @@ export const BOOKMARKS = "bookmarks";
 export const isBookmarked = (rid) => Boolean(rid && LS.get("collitem", `${BOOKMARKS}|${rid}`));
 /** the bookmark's last change: { on, t } (t: when), or null if it was never bookmarked or removed */
 export const bookmarkStamp = (rid) => { const s = rid ? LS.stampOf("collitem", `${BOOKMARKS}|${rid}`) : null; return s ? { on: !s.del, t: s.t } : null; };
-export function setBookmark(r, on) {
+// `at`: when it was really bookmarked or removed, for one copied in from a course's own older list
+export function setBookmark(r, on, { at } = {}) {
   if (!r?.rid) return false;
   if (on) {
     if (!LS.get("collection", BOOKMARKS)) LS.put("collection", BOOKMARKS, { name: "Bookmarks", icon: "bookmarked", builtin: true });
-    addToCollection(BOOKMARKS, r);
-  } else removeFromCollection(BOOKMARKS, r.rid);
+    addToCollection(BOOKMARKS, r, { at });
+  } else removeFromCollection(BOOKMARKS, r.rid, { at });
   return on;
 }
 
