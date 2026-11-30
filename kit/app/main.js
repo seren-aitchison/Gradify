@@ -187,10 +187,13 @@ mountQuickDock({ app: location.pathname, store: async () => store });
 // draws again only if that tile would change, not on every tab saved
 let todayAway = null;
 const awayKey = (t) => (t ? `${t.href}|${t.at}` : "");
+// only with an account: another device's tabs can only come from one, and a signed-out browser may still hold the
+// last account's record, which isn't the next person's to see
+const awayNow = () => (store?.mode === "cloud" ? pickUp() : null);
 subscribeState((kinds) => {
   if (kinds && !kinds.includes("tab")) return;
   const name = location.hash.replace(/^#\/?/, "").split(/[/?]/)[0] || "today";
-  if (name === "today" && awayKey(pickUp()) !== awayKey(todayAway)) route();
+  if (name === "today" && awayKey(awayNow()) !== awayKey(todayAway)) route();
 });
 document.addEventListener("click", (e) => {
   const a = e.target.closest?.("a.ct-tile[data-ws]"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
@@ -1326,7 +1329,7 @@ async function renderToday() {
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
       <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${streakDays ? `<span class="g-pts"> · ${streakDays}-day streak</span>` : ""}.` : "Nice to have you here."}</p></div>
       ${heroArt(firstRun ? "path" : streakDays ? "streak" : "cards", { cls: "today-art" })}</div>
-    ${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), away: (todayAway = pickUp()), here: thisDevice(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}
+    ${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), away: (todayAway = awayNow()), here: thisDevice(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}
     ${microHtml(s)}
     ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
