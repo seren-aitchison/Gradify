@@ -48,11 +48,12 @@ export function importLegacy({ pins = [], workspace = null, history = [] } = {},
   return out;
 }
 /** keep the record a sensible size: activity older than a year, and beyond the newest `cap`, goes (this device only) */
-export function prune(entries, { now = Date.now(), cap = 600, days = 365 } = {}) {
+export function prune(entries, { now = Date.now(), cap = 600, days = 365, keep = null } = {}) {
   const acts = Object.values(entries).filter((e) => e.kind === "activity").sort((a, b) => b.t - a.t);
   const drop = new Set(acts.filter((e, i) => i >= cap || now - e.t > days * 864e5).map((e) => id(e.kind, e.key)));
-  // tombstones are kept for a month, long enough for every device to have seen them
-  for (const e of Object.values(entries)) if (e.del && now - e.t > 30 * 864e5) drop.add(id(e.kind, e.key));
+  // tombstones are kept for a month, long enough for every device to have seen them; one copied in with its own
+  // earlier time (`keep`) stays until the account has had it, however old that time is
+  for (const e of Object.values(entries)) if (e.del && now - e.t > 30 * 864e5 && !keep?.has(id(e.kind, e.key))) drop.add(id(e.kind, e.key));
   if (!drop.size) return entries;
   return Object.fromEntries(Object.entries(entries).filter(([k]) => !drop.has(k)));
 }
@@ -132,7 +133,7 @@ function load() {
 /** forget the copy in memory (another tab or version changed the record): the next read loads it again */
 export function reload() { cache = null; }
 function save(kinds) {
-  cache.entries = prune(cache.entries);
+  cache.entries = prune(cache.entries, { keep: new Set(cache.backdated || []) });
   writeMirror(cache);
   write(KEY, cache);
   emit(kinds);

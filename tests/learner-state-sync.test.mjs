@@ -137,7 +137,9 @@ test("a course's mark reconciled with the folder (syncMarks): the account's late
   // the other way: a bookmark made on the phone after the course's removal comes into the course
   assert.deepEqual(L.reconcileMark(-1000, { on: true, t: 2000 }), { mark: 2000 });
   assert.deepEqual(L.reconcileMark(3000, { on: false, t: 2000 }), { folder: { on: true, at: 3000 } });
-  assert.equal(L.reconcileMark(3000, { on: true, t: 2000 }), null);
+  assert.deepEqual(L.reconcileMark(3000, { on: true, t: 2000 }), { folder: { on: true, at: 3000 } });   // agree, but the course's is later: the folder takes its time
+  assert.equal(L.reconcileMark(1000, { on: true, t: 2000 }), null);                                    // agree, and the folder's is later
+  assert.equal(L.reconcileMark(-3000, null), null);                                                    // a removal the folder never had
 });
 
 test("a course's marks (syncMarks): reconciled when it opens, then again once the account's later removal arrives", async () => {
@@ -164,4 +166,35 @@ test("a course's marks (syncMarks): reconciled when it opens, then again once th
   assert.match(body, /syncCourseMarks\(S\.marks, lessons, lessonRes\)/);
   assert.match(src, /Object\.assign\(S, mergeProgress\(S, cloud\)\);[\s\S]{0,200}if \(cloud\) syncMarks\(\);/);
   assert.match(src, /\n  syncMarks\(\);\n  onConnections\(\(\) => syncMarks\(\)\);/);
+});
+
+test("the course's later bookmark is the folder's latest change too: an older removal arriving from the account doesn't win", async () => {
+  fresh();
+  const L = await import("../kit/data/links.js");
+  const r = { rid: "lesson:/sci/bio/u01-07", kind: "lesson", title: "Specialised cells" };
+  const t1 = Date.now() - 90_000, t2 = t1 + 1000, t3 = t1 + 2000;     // folder add, a removal elsewhere, the course's add
+  L.setBookmark(r, true, { at: t1 });
+  await LS.attachAccount(account().store);
+  assert.equal(L.syncMark(r, t3), undefined);
+  assert.deepEqual(L.bookmarkStamp(r.rid), { on: true, t: t3 });
+  await LS.attachAccount(account({ rows: [{ kind: "collitem", key: `bookmarks|${r.rid}`, value: null, t: t2, dev: "phone", del: true }] }).store);
+  assert.equal(L.isBookmarked(r.rid), true);
+});
+
+test("a removal copied in with an old time (over the month tombstones are kept) still reaches the account, then goes", async () => {
+  fresh();
+  const L = await import("../kit/data/links.js");
+  const r = { rid: "lesson:/sci/bio/u01-08", kind: "lesson", title: "Stem cells" };
+  const added = Date.now() - 50 * 864e5, removed = Date.now() - 40 * 864e5;   // bookmarked 50 days ago, removed in the course 40 days ago
+  L.setBookmark(r, true, { at: added });
+  const a = account();
+  await LS.attachAccount(a.store);
+  assert.equal(a.table.get(`collitem|bookmarks|${r.rid}`).del, false);
+  assert.equal(L.syncMark(r, -removed), undefined);
+  assert.equal(L.isBookmarked(r.rid), false);
+  assert.deepEqual(L.bookmarkStamp(r.rid), { on: false, t: removed });   // kept on the device until it's sent
+  await LS.syncNow();
+  assert.equal(a.table.get(`collitem|bookmarks|${r.rid}`).del, true);    // the account has the removal
+  LS.put("pin", "/later", { href: "/later", title: "Later" });              // the next save tidies it away as usual
+  assert.equal(L.bookmarkStamp(r.rid), null);
 });

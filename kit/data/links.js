@@ -129,7 +129,9 @@ export function setBookmark(r, on, { at } = {}) {
  *  folder's change into the course; null when they agree. */
 export function reconcileMark(m, f) {
   m = m || 0;
-  if (m && (!f || Math.abs(m) > f.t)) return m > 0 !== Boolean(f?.on) ? { folder: { on: m > 0, at: Math.abs(m) } } : null;
+  // the course's change is newer: the folder takes it with its time, even when they already agree, so an older change
+  // still on its way from the account can't win over it (a removal the folder never had needs nothing)
+  if (m && (!f || Math.abs(m) > f.t)) return f || m > 0 ? { folder: { on: m > 0, at: Math.abs(m) } } : null;
   if (f && (m > 0) !== f.on) return { mark: f.on ? f.t : -f.t };
   return null;
 }
