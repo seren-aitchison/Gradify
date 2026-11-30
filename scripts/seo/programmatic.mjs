@@ -6,6 +6,7 @@
 // without JavaScript, each linking into the live lesson.
 import { readFile } from "node:fs/promises";
 import { esc, related, toc, faq, fitDesc } from "./shell.mjs";
+import { TERM_EXTRAS } from "./term-extras.mjs";
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
 import { parseNotes, inline } from "../../kit/course/notes.js";
 import { qualPhrase, qualTitle, audience, firstFit, titleCase } from "./serp.mjs";
@@ -275,17 +276,21 @@ function termPage(e, terms) {
   const card = (x) => x.l.cards.find(([q]) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(plain(q)));
   const near = [...new Set(e.uses.flatMap((x) => x.u.lessons.flatMap((l) => l.terms.map(([t]) => termKey(t)))))].filter((k) => k !== e.key && terms.get(k)?.indexed).slice(0, 10);
   const courseNames = [...byCourse.keys()].map((c) => c.name);
+  // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs)
+  const X = TERM_EXTRAS[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
   return {
     path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: `What is ${lower}?`, updated: "2026-11-23",
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
-    title: termTitle(name, courseNames),
-    description: termDesc(name, first.d, courseNames),
+    title: X.title || termTitle(name, courseNames),
+    description: X.desc || termDesc(name, first.d, courseNames),
     crumbs: [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
-    schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }],
-    body: `<h1>What is ${esc(lower)}?</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
+    schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
+    body: `<h1>What is ${esc(lower)}?</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
+    ${X.example ? `<h2>Example</h2><p>${esc(X.example)}</p>` : ""}${X.mistake ? `<h2>The common mistake</h2><p>${esc(X.mistake)}</p>` : ""}${X.exam ? `<h2>How to use it in an exam</h2><p>${esc(X.exam)}</p>` : ""}
     <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))}), and the meaning shifts a little with the subject` : ""}.</p>
     ${[...byCourse.entries()].slice(0, 6).map(([c, xs]) => { const cd = xs.map(card).find(Boolean); return `<h2>${esc(name)} in ${esc(c.name)}</h2><p>${esc(xs[0].d)}</p><ul>${[...new Map(xs.map((x) => [x.u.id, x])).values()].slice(0, 4).map((x) => `<li><a href="/topics/${c.slug}/${x.u.id}/">${esc(x.u.title)}</a>: ${esc(x.l.title)}</li>`).join("")}</ul>${cd ? `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>` : ""}`; }).join("")}
+    ${F ? F.html : ""}
     ${near.length ? `<h2>Related terms</h2><ul class="cards">${near.map((k) => `<li><a href="/terms/${terms.get(k).slug}/">${esc(terms.get(k).name)}</a></li>`).join("")}</ul>` : ""}
     <h2>How to remember it</h2><p>Write the definition from memory, then check it word for word: mark schemes reward the exact key terms. Turn it into a flashcard and review it after 1, 3 and 7 days (<a href="/glossary/spaced-repetition/">spaced repetition</a>), or <a href="/pdf-to-flashcards/">make cards from your own notes</a>.</p>`,
   };
@@ -296,6 +301,7 @@ function termsHub(terms) {
   return { path: "terms/index.html", ogType: "website", crumbs: [["Key terms", "terms/"]], title: "Key Terms A to Z: Definitions Across 30+ Subjects · Gradify",
     description: `${list.length} key terms from Gradify's free courses, each defined in plain English, with how the meaning changes between subjects and where to revise it.`,
     body: `<h1>Key terms A to Z</h1><p class="answer">${list.length} key terms that come up again and again in Gradify's courses, each defined in plain English, with how the meaning changes between subjects and the topics to revise it in. For study techniques (active recall, spaced repetition), see the <a href="/glossary/">study glossary</a>.</p>
+    <h2>Most looked-up</h2><ul class="cards">${Object.entries(TERM_EXTRAS).map(([slug, x]) => { const t = list.find((e) => e.slug === slug); return t ? `<li><a href="/terms/${slug}/">${esc(titleCase(t.name))}</a><span>${esc(x.title.split(": ")[1] || "")}</span></li>` : ""; }).join("")}</ul>
     <nav class="chips no-print" aria-label="Jump to a letter">${letters.map((x) => `<a class="chip" href="#t-${x}">${x}</a>`).join("")}</nav>
     ${letters.map((x) => `<h2 id="t-${x}">${x}</h2><ul class="term-list">${list.filter((e) => e.name[0].toUpperCase() === x).map((e) => `<li><a href="/terms/${e.slug}/">${esc(e.name)}</a></li>`).join("")}</ul>`).join("")}` };
 }
