@@ -79,12 +79,13 @@ export function parseTime(text) {
   const s = String(text).toLowerCase();
   if (/\bnoon|midday\b/.test(s)) return 720;
   if (/\bmidnight\b/.test(s)) return 0;
+  // each notation checked on its own terms (11:90pm and 25:00 aren't times), and a rejected HH:MM never falls through
   let m = s.match(/\b(\d{1,2})(?:[:.](\d{2}))?\s?(am|pm)\b/);
-  if (m) { let h = Number(m[1]) % 12; if (m[3] === "pm") h += 12; return h * 60 + Number(m[2] || 0); }
-  m = s.match(/\b([01]?\d|2[0-3]):([0-5]\d)\b/);
-  if (m) return Number(m[1]) * 60 + Number(m[2]);
+  if (m) { const h0 = Number(m[1]), mi = Number(m[2] || 0); if (h0 < 1 || h0 > 12 || mi > 59) return null; let h = h0 % 12; if (m[3] === "pm") h += 12; return h * 60 + mi; }
+  m = s.match(/\b(\d{1,2}):(\d{2})\b/);
+  if (m) { const h = Number(m[1]), mi = Number(m[2]); return h <= 23 && mi <= 59 ? h * 60 + mi : null; }
   m = s.match(/\bat (\d{1,2})\b(?!\s?(st|nd|rd|th|\/|%))/);
-  if (m) { const h = Number(m[1]); return (h >= 1 && h <= 7 ? h + 12 : h) * 60; }
+  if (m) { const h = Number(m[1]); if (h > 23) return null; return (h >= 1 && h <= 7 ? h + 12 : h) * 60; }
   if (/\bthis morning|in the morning\b/.test(s)) return 9 * 60;
   if (/\bthis afternoon|in the afternoon\b/.test(s)) return 14 * 60;
   if (/\btonight|this evening|in the evening\b/.test(s)) return 19 * 60;
@@ -102,6 +103,8 @@ export function parseDuration(text) {
 
 // the whole number: "£1250" is 1250, not 125 (a grouped match must not stop partway through the digits)
 const MONEY = /(?:£|\$|€)\s?(\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?(?![\d,])|\d+(?:\.\d{1,2})?(?!\d))|\b(\d+(?:\.\d{1,2})?)\s?(?:gbp|pounds|quid)\b/i;
+/** the currency named with an amount: GBP unless it says $ (USD) or € (EUR) */
+export const parseCurrency = (text) => { const m = String(text).match(MONEY); if (!m) return null; const sym = m[0].trim()[0]; return sym === "$" ? "USD" : sym === "€" ? "EUR" : "GBP"; };
 export const parseAmount = (text) => { const m = String(text).match(MONEY); return m ? Number((m[1] || m[2]).replace(/,/g, "")) : null; };
 
 /** which area a line belongs to (the first matching word list), "time" if none */
@@ -172,7 +175,7 @@ export function parseCapture(raw, { now = new Date() } = {}) {
   const recur = /\b(every day|daily|each (morning|night|day))\b/i.test(text) ? "daily" : /\bweekly|every week\b/i.test(text) ? "weekly" : /\bmonthly|every month\b/i.test(text) ? "monthly" : null;
   const title = cap(strip(text)) || cap(text);
   const subject = strip(text).replace(/^(buy|get|send|write)\s+/i, "") || "it";
-  const prerequisites = [];
+  const prerequisites = []; let matched = null;
   if (anchor) {
     for (const p of PREREQS) {
       if (!p.when.test(text)) continue;
@@ -182,12 +185,14 @@ export function parseCapture(raw, { now = new Date() } = {}) {
         place: spec.place || null, domain: p.domain,
       });
       prerequisites.push(one(p), ...(p.also || []).map((a) => one({ ...a, place: a.place || null })));
+      matched = p;
       break;
     }
   }
   // a line that's only a prerequisite ("birthday card for Sue, Friday 2pm") is about the moment, not a task at it:
   // the moment becomes an event and the work becomes the prerequisite
-  const isPrereqOnly = prerequisites.length && /\b(card|gift|present)\b/i.test(text);
+  // only a card or gift rule makes the line about the occasion ("flight Friday, bring gift" stays a flight)
+  const isPrereqOnly = prerequisites.length && matched && /card|gift|present/.test(String(matched.when));
   // "… at Dishoom Kings Cross", "… in Leeds": a place, when the words after "at" or "in" are capitalised (not "at 9")
   const at = ["event", "booking", "appointment"].includes(type) && !isPrereqOnly ? title.match(/\s+(?:at|in)\s+((?:the\s+)?[A-Z][\w'’&.-]*(?:\s+(?:[A-Z][\w'’&.-]*|of|on|the|&))*)\s*$/) : null;
   return {
@@ -200,7 +205,7 @@ export function parseCapture(raw, { now = new Date() } = {}) {
     start: anchor && ["event", "booking", "appointment"].includes(isPrereqOnly ? "event" : type) ? anchor.toISOString() : null,
     hasTime: time != null,
     mins: parseDuration(text),
-    amount: parseAmount(text),
+    amount: parseAmount(text), currency: parseCurrency(text),
     recur, tags, anchor: anchor ? anchor.toISOString() : null,
     prerequisites,
   };

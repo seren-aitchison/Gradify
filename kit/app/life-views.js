@@ -15,7 +15,7 @@ import { openModal } from "../ui/overlay.js";
 import { DOMAINS, TYPES, domainOf, typeOf } from "../life/domains.js";
 import { neighbourhood, link, unlink, RELS, filter } from "../life/model.js";
 import { parseCapture, describeCapture } from "../life/capture.js";
-import { briefing, radar, cardSummary, consistency, forecast, progressOf, nextBirthday, balance } from "../life/intel.js";
+import { briefing, radar, cardSummary, consistency, forecast, progressOf, nextBirthday, balance, localDay } from "../life/intel.js";
 import { STEPS, CONNECTIONS, BASELINE, RESET, areasFrom, buildDashboard, linesFrom, BASIC, rulesFrom, layoutFrom, commitmentsFrom } from "../life/onboarding.js";
 import { parseIcs, parseVcf, parseCsv, fromBankCsv, fromTaskCsv, fromHealthCsv, fromEmail, classify, dedupe } from "../life/ingest.js";
 import { dayKey, rank } from "../life/schedule.js";
@@ -34,9 +34,10 @@ export function saveCapture(ctx, text, { status, domain } = {}) {
   // nothing switches on a sensitive area without its consent: such a capture waits in the inbox instead
   const needsYes = (d) => domainOf(d)?.sensitive && !ctx.perms()[d]?.on && !ctx.settings().consent?.[d];
   if (!domain && (needsYes(p.domain) || p.prerequisites.some((x) => needsYes(x.domain || p.domain)))) { domain = "time"; status = status || "inbox"; }
-  if (domain) { p.domain = domain; p.type = "task"; p.prerequisites = p.prerequisites.map((x) => ({ ...x, domain })); }
+  // a fallback task keeps the named date as its deadline (an appointment's start becomes the task's due)
+  if (domain) { p.domain = domain; if (!p.due && p.start) p.due = p.start; p.start = null; p.type = "task"; p.prerequisites = p.prerequisites.map((x) => ({ ...x, domain })); }
   const vague = p.domain === "time" && !p.anchor && !p.amount && p.type === "task";
-  const main = ctx.repo.save({ title: p.title, domain: p.domain, type: p.type, due: p.due, start: p.start, mins: p.mins, place: p.place || null, amount: p.amount, recur: p.recur, tags: p.tags, status: status || (vague ? "inbox" : "todo"), source: "capture", notes: p.raw !== p.title ? p.raw : "" });
+  const main = ctx.repo.save({ title: p.title, domain: p.domain, type: p.type, due: p.due, start: p.start, mins: p.mins, place: p.place || null, ...(p.currency && p.currency !== "GBP" ? { extra: { currency: p.currency } } : {}), amount: p.amount, recur: p.recur, tags: p.tags, status: status || (vague ? "inbox" : "todo"), source: "capture", notes: p.raw !== p.title ? p.raw : "" });
   const pre = p.prerequisites.map((x) => ctx.repo.save({ title: x.title, domain: x.domain || main.domain, type: "errand", mins: x.mins, cutoff: x.cutoff, due: x.cutoff, place: x.place, source: "capture", links: [{ to: main.id, rel: "prerequisite_for" }], extra: { leadHours: x.leadHours } }));
   // capturing into an area that's off switches it on: nothing captured should disappear from view
   const doms = [...new Set([main, ...pre].map((r) => r.domain))].filter((d) => !ctx.perms()[d]?.on);
@@ -98,7 +99,9 @@ async function lighten(ctx) {
   for (const r of heavy) {
     // the record lets go of its block only once the block is gone
     if (r.extra.blockId && !(await ctx.store.deleteBlock(r.extra.blockId).then(() => true, () => false))) { stuck++; continue; }
-    const cur = ctx.repo.get(r.id); ctx.repo.save({ ...cur, status: "todo", extra: { ...cur.extra, blockId: null, block: null } }, { who: "suggestion", what: "moved off a low-energy day" }); moved++;
+    // still there, still planned on that block? (it may have been finished or deleted meanwhile)
+    const cur = ctx.repo.get(r.id); if (!cur || cur.status !== "scheduled" || cur.extra?.blockId !== r.extra.blockId) continue;
+    ctx.repo.save({ ...cur, status: "todo", extra: { ...cur.extra, blockId: null, block: null } }, { who: "suggestion", what: "moved off a low-energy day" }); moved++;
   }
   ctx.say(moved ? `Took ${moved} heavy block${moved === 1 ? "" : "s"} off today. Schedule them again when you're ready.${stuck ? ` ${stuck} couldn't be removed: try again.` : ""}` : stuck ? "Couldn't change your plan just now. Try again." : "Today has nothing heavy to move.");
 }
@@ -118,7 +121,7 @@ function areaTools(id, recs, now) {
   }
   if (id === "habits") {
     const hs = recs.filter((r) => r.type === "habit");
-    return widget({ icon: "flame", title: "Last 14 days", state: hs.length ? "ready" : "empty", empty: "Add a habit with the smallest version that still counts: “one page”, “five minutes”.", body: hs.map((h) => { const c = consistency(h, { now }); const days = [...Array(14)].map((_, i) => { const k = new Date(now - (13 - i) * DAY).toISOString().slice(0, 10); return `<i class="${(h.log || []).some((l) => l.done && l.at.slice(0, 10) === k) ? "on" : ""}" title="${k}"></i>`; }).join(""); return `<p><b>${esc(h.title)}</b> <span class="sub">${c.pct}% (${c.kept} of ${c.due} days)</span></p><div class="l-hgrid" aria-label="${esc(h.title)}: kept ${c.kept} of ${c.due} days">${days}</div>`; }).join(""), foot: "Consistency, not streaks: one missed day doesn't undo the rest." });
+    return widget({ icon: "flame", title: "Last 14 days", state: hs.length ? "ready" : "empty", empty: "Add a habit with the smallest version that still counts: “one page”, “five minutes”.", body: hs.map((h) => { const c = consistency(h, { now }); const days = [...Array(14)].map((_, i) => { const k = (() => { const d = new Date(now); d.setDate(d.getDate() - (13 - i)); return localDay(d); })(); return `<i class="${(h.log || []).some((l) => l.done && localDay(l.at) === k) ? "on" : ""}" title="${k}"></i>`; }).join(""); return `<p><b>${esc(h.title)}</b> <span class="sub">${c.pct}% (${c.kept} of ${c.due} days)</span></p><div class="l-hgrid" aria-label="${esc(h.title)}: kept ${c.kept} of ${c.due} days">${days}</div>`; }).join(""), foot: "Consistency, not streaks: one missed day doesn't undo the rest." });
   }
   if (id === "health") {
     const sl = recs.filter((r) => r.type === "sleep").sort((a, b) => a.created - b.created).slice(-14);
@@ -142,9 +145,9 @@ function areaTools(id, recs, now) {
     return widget({ icon: "globe", title: "Trips", state: trips.length ? "ready" : "empty", empty: "Add a trip; bookings, documents and packing link to it.", body: `<ul class="l-list">${trips.map((t) => `<li data-id="${esc(t.id)}"><span class="l-st info"></span><a class="l-main" href="#/life/r/${esc(t.id)}"><b>${esc(t.title)}</b><small>${esc(metaOf(t))}${t.start && Date.parse(t.start) > now ? ` · in ${Math.ceil((Date.parse(t.start) - now) / DAY)} days` : ""}</small></a></li>`).join("")}</ul>` });
   }
   if (id === "lifestyle") {
-    const days = [...Array(7)].map((_, i) => new Date(+now + i * DAY));
+    const days = [...Array(7)].map((_, i) => { const d = new Date(now); d.setDate(d.getDate() + i); return d; });
     const meals = recs.filter((r) => r.type === "meal");
-    return widget({ icon: "palette", title: "This week's meals", body: `<ul class="l-list">${days.map((d) => { const m = meals.filter((x) => x.start && x.start.slice(0, 10) === d.toISOString().slice(0, 10)); return `<li><span class="l-main"><b>${esc(d.toLocaleDateString("en-GB", { weekday: "long" }))}</b><small>${m.length ? m.map((x) => esc(x.title)).join(", ") : "Nothing planned"}</small></span></li>`; }).join("")}</ul>`, actions: `<button class="l-mini" data-life="add" data-domain="lifestyle" data-type="meal">Plan a meal</button>` });
+    return widget({ icon: "palette", title: "This week's meals", body: `<ul class="l-list">${days.map((d) => { const m = meals.filter((x) => x.start && localDay(x.start) === localDay(d)); return `<li><span class="l-main"><b>${esc(d.toLocaleDateString("en-GB", { weekday: "long" }))}</b><small>${m.length ? m.map((x) => esc(x.title)).join(", ") : "Nothing planned"}</small></span></li>`; }).join("")}</ul>`, actions: `<button class="l-mini" data-life="add" data-domain="lifestyle" data-type="meal">Plan a meal</button>` });
   }
   if (id === "career") {
     const apps = recs.filter((r) => r.type === "application");
@@ -225,7 +228,19 @@ async function renderRecord({ view, ctx }, id) {
   const rerender0 = ctx.rerender; ctx.rerender = () => { flush(); rerender0(); };
   form.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => { tm = 1; flush(); const sv = view.querySelector("#l-saved"); if (sv) sv.textContent = "Saved."; }, 450); });
   addEventListener("hashchange", flush, { once: true });
-  form.addEventListener("change", (e) => { if (["type", "domain"].includes(e.target.name)) { ctx.repo.save(readForm(form, ctx.repo.get(id))); ctx.rerender(); } });
+  // a type or area change saves once, with any pending edits, and the form is rebuilt from what was saved (so an older
+  // copy can't then clear the private flag); an area that's off is switched on only with consent, else nothing moves
+  form.addEventListener("change", async (e) => {
+    if (!["type", "domain"].includes(e.target.name)) return;
+    clearTimeout(tm); tm = 0;
+    const next = readForm(form, ctx.repo.get(id)), was = ctx.repo.get(id);
+    if (next.domain !== was.domain && !ctx.perms()[next.domain]?.on) {
+      if (!(await consent(ctx, next.domain))) { e.target.value = was.domain; return; }
+      const p = ctx.settings().perms || {}; ctx.saveSettings({ perms: { ...p, [next.domain]: { ai: !domainOf(next.domain).sensitive, share: false, ...(p[next.domain] || {}), on: true } } });
+    }
+    try { ctx.repo.save(next); } catch (x) { ctx.say(x.message); return; }
+    rerender0();
+  });
   form.addEventListener("submit", (e) => e.preventDefault());
   view.querySelector("#l-stage")?.addEventListener("change", (e) => { const cur = ctx.repo.get(id); ctx.repo.save({ ...cur, extra: { ...cur.extra, stage: e.target.value }, status: e.target.value === "Closed" ? "done" : cur.status }, { what: `stage: ${e.target.value}` }); haptic("select"); });
   const key = r.type === "goal" ? "milestones" : "checklist";
@@ -283,8 +298,9 @@ async function renderInbox({ view, ctx }) {
     try { r = ctx.repo.save({ ...got[0], status: got[0].status || "todo" }, { who: "import", what: "read from an email" }); } catch (x) { ctx.say(x.message); return; }
     // logged once it's saved, so the connection's health says what really happened
     import("../life/depth.js").then(({ logImport }) => ctx.saveSettings({ imports: logImport(ctx.settings().imports, "email", { found: read.length, added: 1, ...(r.type === "note" ? { note: "kept as a note: no booking, bill or delivery found" } : {}) }) }));
-    view.querySelector("#li-mail-out").innerHTML = `<p>${statusHtml("info")} Found a <b>${esc(typeOf(r.type).label.toLowerCase())}</b>: <a href="#/life/r/${esc(r.id)}">${esc(r.title)}</a> ${esc(metaOf(r))}. Check the details: an email can be read wrongly.</p>`;
-    e.target.reset(); haptic("success");
+    const shownOut = view.querySelector("#li-mail-out"); if (!shownOut) return; // moved on while the consent prompt was open
+    shownOut.innerHTML = `<p>${statusHtml("info")} Found a <b>${esc(typeOf(r.type).label.toLowerCase())}</b>: <a href="#/life/r/${esc(r.id)}">${esc(r.title)}</a> ${esc(metaOf(r))}. Check the details: an email can be read wrongly.</p>`;
+    e.target.reset?.(); haptic("success");
   });
 }
 
@@ -335,7 +351,13 @@ async function renderSetup({ view, ctx }, stepId = "you") {
     const f = view.querySelector("#ls-f");
     if (step.id === "you" && f) { const v = Object.fromEntries(new FormData(f)); ctx.saveSettings({ prefs: { ...prefs, name: v.name.trim().slice(0, 40), tz: v.tz, weekStart: Number(v.weekStart), wake: mins(v.wake), sleep: mins(v.sleep), workFrom: mins(v.workFrom), workTo: mins(v.workTo), work: v.work === "1", peak: v.peak, notify: v.notify }, dashboard: { ...(s.dashboard || {}), density: v.density }, notify: { ...(s.notify || {}), mode: v.notify }, a11y: { ...(s.a11y || {}), density: v.density, large: Boolean(v.a11y_large), contrast: Boolean(v.a11y_contrast), calm: Boolean(v.a11y_calm) } }); const { applyA11y } = await import("./life-tools.js"); applyA11y(ctx.settings().a11y); }
     if (step.id === "baseline" && f) { const v = Object.fromEntries(new FormData(f)); ctx.saveSettings({ baseline: v }); for (const k of ["goals", "priorities", "improve"]) for (const line of linesFrom(v[k])) if (!ctx.repo.all().some((r) => r.title === line)) ctx.repo.save({ title: line, type: k === "goals" ? "goal" : "task", domain: k === "goals" ? "goals" : "time", status: "inbox", source: "setup" });
-      for (const ev of commitmentsFrom(v.commitments, { now: new Date() })) if (!ctx.repo.all().some((r) => r.title === ev.title && r.start === ev.start)) ctx.repo.save(ev, { what: "from setup" });
+      for (const ev of commitmentsFrom(v.commitments, { now: new Date() })) {
+        if (ctx.repo.all().some((r) => r.title === ev.title && r.start === ev.start)) continue;
+        // a commitment in an area that's off and sensitive (football → Health) asks first; declined, it goes under Time
+        if (domainOf(ev.domain)?.sensitive && !ctx.perms()[ev.domain]?.on && !(await consent(ctx, ev.domain))) ev.domain = "time";
+        else if (!ctx.perms()[ev.domain]?.on) { const p = ctx.settings().perms || {}; ctx.saveSettings({ perms: { ...p, [ev.domain]: { ai: !domainOf(ev.domain).sensitive, share: false, ...(p[ev.domain] || {}), on: true } } }); }
+        ctx.repo.save(ev, { what: "from setup" });
+      }
       const turnOn = new Set(rulesFrom(v.automatic)); if (turnOn.size) { ctx.saveRules(ctx.rules().map((r) => (turnOn.has(r.id) ? { ...r, enabled: true } : r))); ctx.say(`Switched on ${turnOn.size} automation${turnOn.size === 1 ? "" : "s"}. Change them in Automations.`); } }
     if (step.id === "dashboard") { const dsh = buildDashboard({ areas: areasFrom(on), baseline: s.baseline || {} }); ctx.saveSettings({ dashboard: dsh, layout: layoutFrom(dsh), a11y: { ...(s.a11y || {}), density: s.a11y?.density || dsh.density } }); }
     if (step.id === "reset") { e.preventDefault(); if (planning) return; planning = true; finish(); try { const open = ctx.records().filter((r) => r.kind === "actionable" && r.status === "todo"); if (open.length) await ctx.schedule(rank(open, { now: new Date() }).slice(0, 5).map((x) => x.rec)); location.hash = "#/life"; } finally { planning = false; } }
@@ -361,7 +383,7 @@ async function renderSetup({ view, ctx }, stepId = "you") {
     if (ctx.settings().connectors?.[conn] === false) { ctx.say("That connection is switched off in Life settings › Connections."); inp.value = ""; return; }
     const { logImport } = await import("../life/depth.js");
     let got;
-    try { got = k === "ics" ? parseIcs(text) : k === "vcf" ? parseVcf(text) : k === "bank" ? fromBankCsv(parseCsv(text)) : k === "tasks" ? fromTaskCsv(parseCsv(text)) : k === "health" ? fromHealthCsv(parseCsv(text)) : k === "docs" ? docsFrom(parseCsv(text)) : k === "habits" ? linesFrom(text.replace(/\n/g, ";")).map((t) => ({ type: "habit", domain: "habits", title: t, recur: "daily", source: "import" })) : linesFrom(text.replace(/\n/g, ";")).map((t) => ({ title: t, status: "inbox", source: "import" }));
+    try { got = k === "ics" ? parseIcs(text) : k === "vcf" ? parseVcf(text) : k === "bank" ? fromBankCsv(parseCsv(text)) : k === "tasks" ? fromTaskCsv(parseCsv(text)) : k === "health" ? fromHealthCsv(parseCsv(text)) : k === "docs" ? docsFrom(parseCsv(text)) : k === "habits" ? fileLines(text).map((t) => ({ type: "habit", domain: "habits", title: t, recur: "daily", source: "import" })) : fileLines(text).map((t) => ({ title: t, status: "inbox", source: "import" }));
       if (!got.length) throw new Error("nothing Gradify could read in it");
     } catch (x) { ctx.saveSettings({ imports: logImport(ctx.settings().imports, conn, { found: 0, added: 0, error: String(x.message || x).slice(0, 120) }) }); view.querySelector("#ls-imp").innerHTML = `<p>${statusHtml("critical")} ${esc(f.name)}: ${esc(x.message || "couldn't read it")}. Check it's the right kind of file.</p>`; haptic("warn"); return; }
     let fresh = dedupe(got, ctx.repo.all());
@@ -369,19 +391,22 @@ async function renderSetup({ view, ctx }, stepId = "you") {
     let declined = 0;
     for (const d of new Set(fresh.map((r) => r.domain).filter((d) => domainOf(d)?.sensitive && !ctx.perms()[d]?.on))) if (!(await consent(ctx, d))) { declined += fresh.filter((r) => r.domain === d).length; fresh = fresh.filter((r) => r.domain !== d); }
     const c = classify(fresh);
-    for (const r of c.auto) { try { ctx.repo.save(r, { who: "import", what: `imported from ${f.name}` }); } catch { /* private while locked */ } }
-    ctx.saveSettings({ imports: logImport(ctx.settings().imports, conn, { found: got.length, added: c.auto.length, skipped: got.length - fresh.length, staged: c.staged.length + c.held.length }) });
+    let saved = 0;
+    for (const r of c.auto) { try { ctx.repo.save(r, { who: "import", what: `imported from ${f.name}` }); saved++; } catch { /* private while locked: not counted */ } }
+    ctx.saveSettings({ imports: logImport(ctx.settings().imports, conn, { found: got.length, added: saved, skipped: got.length - fresh.length, staged: c.staged.length + c.held.length }) });
     const doms = [...new Set(fresh.map((r) => r.domain).filter(Boolean))];
     const p = ctx.settings().perms || {}; ctx.saveSettings({ perms: { ...p, ...Object.fromEntries(doms.map((d) => [d, { ...(p[d] || {}), on: true }])) } });
     const out = view.querySelector("#ls-imp");
-    out.innerHTML = `<p>${statusHtml("ok")} ${esc(f.name)}: ${got.length} found, ${got.length - fresh.length} already here. <b>${c.auto.length}</b> added.${declined ? ` ${declined} skipped: their area is off.` : ""}</p>${c.staged.length ? `<p>${c.staged.length} would change your plan or lists: add them?</p><ul class="l-list">${c.staged.slice(0, 12).map((r) => `<li><span class="l-main"><b>${esc(r.title)}</b><small>${esc(typeOf(r.type).label)} ${esc(metaOf({ ...r, extra: {} }))}</small></span></li>`).join("")}</ul><button class="btn btn-light lg btn-sm" id="ls-stage"><span>Add ${c.staged.length}</span></button>` : ""}${c.held.length ? `<p class="sub">${c.held.length} look like payments to make. Gradify never pays anything: they're listed in Finances for you to act on.</p>` : ""}`;
+    out.innerHTML = `<p>${statusHtml("ok")} ${esc(f.name)}: ${got.length} found, ${got.length - fresh.length} already here. <b>${saved}</b> added${saved < c.auto.length ? ` (${c.auto.length - saved} private ones need your records unlocked first)` : ""}.${declined ? ` ${declined} skipped: their area is off.` : ""}</p>${c.staged.length ? `<p>${c.staged.length} would change your plan or lists: add them?</p><ul class="l-list">${c.staged.slice(0, 12).map((r) => `<li><span class="l-main"><b>${esc(r.title)}</b><small>${esc(typeOf(r.type).label)} ${esc(metaOf({ ...r, extra: {} }))}</small></span></li>`).join("")}</ul><button class="btn btn-light lg btn-sm" id="ls-stage"><span>Add ${c.staged.length}</span></button>` : ""}${c.held.length ? `<p class="sub">${c.held.length} look like payments to make. Gradify never pays anything: they're listed in Finances for you to act on.</p>` : ""}`;
     out.querySelector("#ls-stage")?.addEventListener("click", () => { for (const r of c.staged) ctx.repo.save(r, { who: "import", what: `imported from ${f.name}` }); for (const r of c.held) ctx.repo.save({ ...r, notes: `${r.notes || ""} (Gradify won't pay this: it's here so you can.)`.trim() }, { who: "import" }); ctx.say(`Added ${c.staged.length + c.held.length}.`); out.querySelector("#ls-stage").remove(); haptic("success"); });
     haptic("success");
   }));
 }
+/** a text file's lines (all of them: the 12-line cap is only for the setup questions) */
+const fileLines = (text) => String(text || "").split(/\r?\n/).map((s) => s.trim()).filter((s) => s.length > 2).slice(0, 2000);
 /** a documents CSV (name, expiry, number) → document records */
 function docsFrom(rows) {
-  return rows.map((r) => { const k = Object.fromEntries(Object.entries(r).map(([a, b]) => [a.toLowerCase().trim(), String(b || "").trim()])); const title = k.name || k.document || k.title; if (!title) return null; const exp = Date.parse(k.expiry || k.expires || k["expiry date"] || ""); return { type: "document", domain: /passport|visa/i.test(title) ? "travel" : "admin", title, expires: Number.isFinite(exp) ? new Date(exp).toISOString() : null, ref: k.number || k.ref || "", private: true, source: "import" }; }).filter(Boolean);
+  return rows.map((r) => { const k = Object.fromEntries(Object.entries(r).map(([a, b]) => [a.toLowerCase().trim(), String(b || "").trim()])); const title = k.name || k.document || k.title; if (!title) return null; const raw = k.expiry || k.expires || k["expiry date"] || "", exp = /^\d{4}-\d{2}-\d{2}$/.test(raw) ? Date.parse(`${raw}T12:00`) : Date.parse(raw); return { type: "document", domain: /passport|visa/i.test(title) ? "travel" : "admin", title, expires: Number.isFinite(exp) ? new Date(exp).toISOString() : null, ref: k.number || k.ref || "", private: true, source: "import" }; }).filter(Boolean);
 }
 /** the reset session: what's actually there for each step */
 function resetFor(k, recs) {
@@ -410,7 +435,7 @@ export async function renderLife(name, arg, more, { view, store, toast, rerender
   lifeStyles();
   const ctx = lifeContext({ store, toast, rerender });
   // a render that finishes after the learner has moved on must not write (or run automations): ctx.current()
-  const gen = ++generation; ctx.current = () => gen === generation;
+  const gen = ++generation, nav = globalThis.__gradifyRoute; ctx.current = () => gen === generation && nav === globalThis.__gradifyRoute;
   setVoiceAllowed(ctx.settings().connectors?.voice !== false);
   const env = { view, ctx };
   applyA11y(ctx.settings().a11y);

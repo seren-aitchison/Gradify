@@ -118,7 +118,7 @@ export function rooms(records) {
 export function intake(records, type, { now = new Date() } = {}) {
   const day = (t) => new Date(t).toDateString(), today = day(now);
   const rs = live(records).filter((r) => r.type === type && r.value != null);
-  const week = [...Array(7)].map((_, i) => { const d = day(+new Date(now) - (6 - i) * DAY); return { day: d, total: rs.filter((r) => day(r.start ? Date.parse(r.start) : r.created) === d).reduce((a, r) => a + Number(r.value), 0) }; });
+  const week = [...Array(7)].map((_, i) => { const x = new Date(now); x.setDate(x.getDate() - (6 - i)); const d = day(x); return { day: d, total: rs.filter((r) => day(r.start ? Date.parse(r.start) : r.created) === d).reduce((a, r) => a + Number(r.value), 0) }; });
   return { today: week.at(-1).total, week, avg: Math.round((week.reduce((a, x) => a + x.total, 0) / 7) * 10) / 10, todayKey: today };
 }
 
@@ -132,7 +132,14 @@ export function travelBlocks(records) {
   for (const r of live(records)) {
     const tr = Number(r.extra?.travel || 0); if (!tr || r.kind !== "temporal" || !r.start) continue;
     const s = Date.parse(r.start), e = r.end ? Date.parse(r.end) : s + (r.mins || 60) * 6e4;
-    for (const [a, b, label] of [[s - tr * 6e4, s, "Travel to"], [e, e + tr * 6e4, "Travel from"]]) out.push({ id: `travel-${r.id}-${label[7]}`, day: localDay(a), start_min: minsOf(a), end_min: Math.min(1440, minsOf(a) + Math.round((b - a) / 6e4)), title: `${label} ${r.title}`, cal: "travel", virtual: true });
+    for (const [a, b, label] of [[s - tr * 6e4, s, "Travel to"], [e, e + tr * 6e4, "Travel from"]]) {
+      // a journey over midnight is two blocks, one on each day
+      for (let from = a, part = 0; from < b && part < 3; part++) {
+        const midnight = new Date(from); midnight.setHours(24, 0, 0, 0); const to = Math.min(b, +midnight);
+        out.push({ id: `travel-${r.id}-${label[7]}${part ? `-${part}` : ""}`, day: localDay(from), start_min: minsOf(from), end_min: to === +midnight ? 1440 : minsOf(to), title: `${label} ${r.title}`, cal: "travel", virtual: true });
+        from = to;
+      }
+    }
   }
   return out;
 }

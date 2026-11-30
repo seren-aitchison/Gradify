@@ -35,10 +35,11 @@ const icsDate = (v, tz = null) => {
 export function addMonths(date, n) { const d = new Date(date), day = d.getDate(); d.setDate(1); d.setMonth(d.getMonth() + n); d.setDate(Math.min(day, new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate())); return d; }
 const BYDAY = { SU: 0, MO: 1, TU: 2, WE: 3, TH: 4, FR: 5, SA: 6 };
 /** the start times of a repeating event (RRULE: DAILY/WEEKLY/MONTHLY/YEARLY, INTERVAL, COUNT, UNTIL, BYDAY), bounded */
-function occurrences(start, rule, { horizonDays = 365, max = 100, exdates = [] } = {}) {
+function occurrences(start, rule, { horizonDays = 365, max = 100 } = {}) {
   const r = Object.fromEntries(String(rule).split(";").map((x) => x.split("=")));
   const every = Math.max(1, Number(r.INTERVAL) || 1), count = Number(r.COUNT) || Infinity, until = r.UNTIL ? icsDate(r.UNTIL) : null;
-  const stop = Math.min(+start + horizonDays * 864e5, until ? +until : Infinity), skip = new Set(exdates.map((d) => +d)), out = [];
+  // the rule's own instances (COUNT counts these); exclusions are applied afterwards by the caller
+  const stop = Math.min(+start + horizonDays * 864e5, until ? +until : Infinity), skip = new Set(), out = [];
   const days = r.BYDAY ? r.BYDAY.split(",").map((x) => BYDAY[x.slice(-2)]).filter((x) => x != null) : null;
   for (let i = 0, cur = new Date(start); out.length < Math.min(count, max) && +cur <= stop && i < 2000; i++) {
     if (r.FREQ === "WEEKLY" && days) {
@@ -58,6 +59,8 @@ function occurrences(start, rule, { horizonDays = 365, max = 100, exdates = [] }
   }
   return out.length ? out : [start];
 }
+/** a floating wall-clock date (device-local fields) read as that wall time in a named zone */
+const wallIn = (d, tz) => { const p = (n) => String(n).padStart(2, "0"); return icsDate(`${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}T${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}`, tz); };
 const icsText = (v) => String(v || "").replace(/\\n/g, " ").replace(/\\([,;\\])/g, "$1").trim();
 
 export function parseIcs(text, { limit = 2000 } = {}) {
@@ -69,7 +72,12 @@ export function parseIcs(text, { limit = 2000 } = {}) {
     const start = icsDate(get("DTSTART"), tzOf("DTSTART")); if (!start) continue;
     const end = icsDate(get("DTEND"), tzOf("DTEND") || tzOf("DTSTART")) || new Date(+start + 36e5), len = +end - +start;
     const ex = [...body.matchAll(/^EXDATE((?:;[^:\n]*)?):(.*)$/gm)].flatMap((m) => m[2].split(",").map((v) => icsDate(v, (m[1].match(/TZID=([^;:]+)/) || [])[1]))).filter(Boolean);
-    const starts = get("RRULE") ? occurrences(start, get("RRULE"), { exdates: ex }) : [start];
+    // a repeat in a named zone is expanded in that zone's wall time (09:00 New York stays 09:00 across DST), then each
+    // occurrence is resolved on its own; exclusions come after the rule's COUNT
+    const tz0 = tzOf("DTSTART"), wall0 = tz0 ? icsDate(get("DTSTART"), null) : null;
+    const series = get("RRULE") ? (tz0 && wall0 ? occurrences(wall0, get("RRULE")).map((d) => wallIn(d, tz0)) : occurrences(start, get("RRULE"))) : [start];
+    const skip = new Set(ex.map((d) => +d)), starts = series.filter((d) => !skip.has(+d));
+    if (!starts.length) continue;
     for (const st of starts) {
       out.push({ type: "event", kind: "temporal", domain: "time", title: icsText(get("SUMMARY")) || "Event", place: icsText(get("LOCATION")) || null, start: st.toISOString(), end: new Date(+st + len).toISOString(), mins: Math.round(len / 6e4), source: "calendar", ref: get("UID") ? `${get("UID")}${starts.length > 1 ? `@${st.toISOString()}` : ""}` : null, extra: { fixed: true, ...(starts.length > 1 ? { series: get("UID") || null } : {}) } });
       if (out.length >= limit) break;
@@ -146,7 +154,7 @@ export function fromHealthCsv(rows) {
   const out = [];
   for (const r of rows) {
     const when = anyDate(pick(r, ["date", "start", "day"])); if (!when) continue;
-    const sleep = Number(pick(r, ["sleep hours", "sleep (h)", "hours asleep", "sleep"], { not: /min/ })); // never a minutes column
+    const sleep = Number(pick(r, ["sleep hours", "sleep (h)", "hours asleep", "sleep duration", "sleep"], { not: /min|score|quality|%|efficiency|rating/ })); // durations in hours only
     const sleepMin = Number(pick(r, ["minutes asleep", "sleep minutes"]));
     const steps = Number(pick(r, ["steps"]));
     const weight = Number(pick(r, ["weight"]));
@@ -199,7 +207,9 @@ export function classify(inputs) {
 export function dedupe(inputs, existing) {
   // stable on both sides: a record's own dates (never the time it was saved), and the type it would be saved as
   const dated = (r) => r.start || r.due || r.renews || r.expires || r.birthday || (["transaction", "sleep", "weight", "steps", "heartrate", "mood"].includes(r.type) && r.created ? new Date(r.created).toISOString() : "");
-  const key = (r) => `${TYPE_IDS.includes(r.type) ? r.type : "task"}|${String(r.title || "").trim().toLowerCase()}|${String(dated(r)).slice(0, 10)}|${r.amount ?? ""}|${r.ref || ""}`;
+  // a timed start is kept to the minute (two 'Standup's at 09:00 and 16:00 are two events); other dates to the day
+  const when = (r) => { const d = dated(r); if (!d) return ""; if (r.start && /T\d{2}:\d{2}/.test(String(r.start))) { const t = Date.parse(r.start); return Number.isFinite(t) ? new Date(t).toISOString().slice(0, 16) : String(d); } return String(d).slice(0, 10); };
+  const key = (r) => `${TYPE_IDS.includes(r.type) ? r.type : "task"}|${String(r.title || "").trim().toLowerCase()}|${when(r)}|${r.amount ?? ""}|${r.ref || ""}`;
   const have = new Set(existing.map(key)), seen = new Set();
   return inputs.filter((r) => { const k = key(r); if (have.has(k) || seen.has(k)) return false; seen.add(k); return true; });
 }

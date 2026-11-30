@@ -565,8 +565,12 @@ test("the secure backend: no plaintext over a sealed record while locked, failed
   assert.throws(() => sb.put("p", rec({ id: "p", type: "sleep", domain: "health", value: 6, private: false })), /Unlock/);
   assert.ok(sb.keys().includes("p"), "sealed keys are listed for delete-all");
   await sb.unlock(await unlockKeyring(keyring, "correct horse battery staple"));
-  sb.put("big", rec({ id: "big", type: "sleep", domain: "health", private: true, notes: "y".repeat(3990), extra: { more: "z".repeat(12000) } }));
-  assert.equal(await sb.flush(), 1); assert.equal(sb.failures().length, 1);
+  // too big to seal is refused at once (nothing half-saved), and nothing is left failing in the background
+  assert.throws(() => sb.put("big", rec({ id: "big", type: "sleep", domain: "health", private: true, notes: "y".repeat(3990), extra: { more: "z".repeat(12000) } })), /too long to encrypt/);
+  assert.equal(await sb.flush(), 0); assert.equal(sb.failures().length, 0);
+  // a seal that finishes after a newer write or a delete is dropped
+  sb.put("o", rec({ id: "o", type: "sleep", domain: "health", private: true, notes: "x".repeat(5000) })); sb.del("o"); await sb.flush();
+  assert.equal(inner.list().some((e) => e.key === "o"), false);
   const bad = memoryBackend(); bad.put("q", rec({ id: "q", type: "sleep", domain: "health", private: true, extra: { more: "z".repeat(13000) } }));
   const sb2 = secureBackend(bad); sb2.enable(true);
   await assert.rejects(sb2.unlock(await unlockKeyring(keyring, "correct horse battery staple")));
@@ -609,4 +613,36 @@ test("receipts cover nested counts; weak passphrases are refused; debts that nev
   assert.equal(passphraseProblem("correct horse battery staple"), null);
   assert.equal(debtPayoff({ amount: 1000, extra: { rate: 1, payment: 1 } }).months, null);
   assert.equal(payoffPlan([rec({ type: "debt", domain: "finance", title: "Card", amount: 500, extra: { rate: 20 } })]).interest, null);
+});
+
+import { travelBlocks as tb2 } from "../kit/life/depth.js";
+import { commitmentsFrom as cf2 } from "../kit/life/onboarding.js";
+import { parseCurrency } from "../kit/life/capture.js";
+test("second review: repeats in their zone, exclusions after COUNT, same-day events, meridiems, weekdays, times, currency", () => {
+  const ny = parseIcs("BEGIN:VEVENT\nDTSTART;TZID=America/New_York:20260301T090000\nRRULE:FREQ=WEEKLY;COUNT=2\nUID:z\nSUMMARY:W\nEND:VEVENT");
+  assert.deepEqual(ny.map((e) => e.start), ["2026-03-01T14:00:00.000Z", "2026-03-08T13:00:00.000Z"], "09:00 New York both weeks, across DST");
+  const ex = parseIcs("BEGIN:VEVENT\nDTSTART:20261201T090000Z\nRRULE:FREQ=DAILY;COUNT=2\nEXDATE:20261202T090000Z\nUID:e\nSUMMARY:E\nEND:VEVENT");
+  assert.deepEqual(ex.map((e) => e.start), ["2026-12-01T09:00:00.000Z"]);
+  const two = parseIcs("BEGIN:VEVENT\nDTSTART:20261201T090000Z\nSUMMARY:Standup\nEND:VEVENT\nBEGIN:VEVENT\nDTSTART:20261201T160000Z\nSUMMARY:Standup\nEND:VEVENT");
+  assert.equal(dedupe(two, []).length, 2);
+  assert.equal(fromHealthCsv(parseCsv("Date,Sleep Score\n01/11/2026,85")).length, 0);
+  const w = cf2("Work Mon 9-5pm", { now: NOW })[0]; assert.equal(new Date(w.start).getHours(), 9); assert.equal(w.mins, 480);
+  assert.equal(cf2("Monthly reporting at 6pm", { now: NOW }).length, 0);
+  assert.equal(parseTime("at 25:00"), null); assert.equal(parseTime("11:90pm"), null); assert.equal(parseTime("14:00"), 840);
+  assert.equal(parseCapture("flight Friday 2pm, bring gift", { now: NOW }).type, "booking");
+  assert.equal(parseCapture("birthday card for Sue, Friday 2pm", { now: NOW }).type, "event");
+  assert.equal(parseCurrency("Pay invoice $65"), "USD"); assert.equal(parseCurrency("£40"), "GBP");
+});
+test("second review: travel over midnight, snooze to tomorrow, tomorrow's search, planned dates in the calendar, history size", () => {
+  const late = rec({ id: "l", type: "event", title: "Gig", start: new Date(2026, 11, 1, 22, 30).toISOString(), mins: 60, extra: { travel: 60 } });
+  const parts = tb2([late]).filter((b) => b.title.startsWith("Travel from"));
+  assert.deepEqual(parts.map((b) => [b.start_min, b.end_min]), [[1410, 1440], [0, 30]]);
+  const far = rec({ id: "f", title: "Far", due: new Date(2026, 11, 20, 9).toISOString() });
+  assert.equal(new Date(bulk([far], ["f"], "snoozeTo", 1)[0].due).getDate(), 1, "Tomorrow means tomorrow, not the day after its deadline");
+  const today = rec({ id: "t", title: "Today", due: new Date(2026, 10, 30, 18).toISOString() }), tom = rec({ id: "m", title: "Tom", due: new Date(2026, 11, 1, 10).toISOString() });
+  assert.deepEqual(search("tasks due tomorrow", [today, tom], { now: NOW }).items.map((r) => r.id), ["m"]);
+  const planned = rec({ id: "p", title: "Planned", due: new Date(2026, 11, 10).toISOString(), extra: { block: { day: dayKey(new Date(2026, 11, 1)), start: 600, end: 660 } } });
+  assert.ok(taskView([planned], "calendar", { now: NOW })[1].items.some((r) => r.id === "p"));
+  const repo = createRepo(memoryBackend()); const big = repo.save({ id: "b", title: "Big", extra: { blob: "x".repeat(15000) } }); repo.save({ ...big, title: "Big 2" });
+  const h = repo.history().find((x) => x.what === "changed"); assert.ok(JSON.stringify(h).length < 16000); assert.equal(repo.rollback(h), false);
 });

@@ -50,7 +50,7 @@ export function taskView(records, view = "today", { now = new Date() } = {}) {
     }
     case "timeline": return [{ key: "timeline", label: "In date order", items: openTasks.filter(dueOf).sort(byDue) }, { key: "nodate", label: "No date", items: openTasks.filter((r) => !dueOf(r)) }].filter((g) => g.items.length);
     case "calendar": {
-      const out = []; for (let i = 0; i < 7; i++) { const s = dayStart(now, i), e = dayStart(now, i + 1); out.push({ key: `d${i}`, label: new Date(s).toLocaleDateString("en-GB", { weekday: "short", day: "numeric" }), items: openTasks.filter((r) => { const x = dueOf(r) ? Date.parse(dueOf(r)) : r.extra?.block ? Date.parse(`${r.extra.block.day}T12:00`) : null; return x != null && x >= s && x < e; }).sort(byDue) }); }
+      const out = []; for (let i = 0; i < 7; i++) { const s = dayStart(now, i), e = dayStart(now, i + 1); out.push({ key: `d${i}`, label: new Date(s).toLocaleDateString("en-GB", { weekday: "short", day: "numeric" }), items: openTasks.filter((r) => { const xs = [dueOf(r) ? Date.parse(dueOf(r)) : null, r.extra?.block ? Date.parse(`${r.extra.block.day}T12:00`) : null]; return xs.some((x) => x != null && x >= s && x < e); }).sort(byDue) }); } // due or planned that day, once
       return out;
     }
     case "priority": return group((r) => r.priority, [[1, "Most important"], [2, "High"], [3, "Normal"], [4, "Low"]]);
@@ -78,7 +78,7 @@ export function parseQuery(q, { now = new Date() } = {}) {
   take(/\b(due )?this week\b/, () => { const dow = (new Date(now).getDay() + 6) % 7; out.dueFrom = 0; out.dueWithin = 6 - dow; });
   take(/\b(due )?next week\b/, () => { const dow = (new Date(now).getDay() + 6) % 7; out.dueFrom = 7 - dow; out.dueWithin = 13 - dow; });
   take(/\b(due )?(today)\b/, () => { out.dueWithin = 0; });
-  take(/\b(due )?(tomorrow)\b/, () => { out.dueWithin = 1; });
+  take(/\b(due )?(tomorrow)\b/, () => { out.dueFrom = 1; out.dueWithin = 1; });
   take(/\b(due )?this month\b/, () => { out.dueWithin = 31; });
   take(/\bhaven'?t (contacted|seen|spoken to|talked to)( in)? (\d+) (day|week|month)s?\b/, (m) => { out.notContactedDays = Number(m[3]) * ({ day: 1, week: 7, month: 30 })[m[4]]; out.kind = "people"; });
   take(/\b(completed|finished|done)\b/, () => { out.done = true; });
@@ -121,6 +121,8 @@ export function bulk(records, ids, op, value) {
       case "priority": return { ...r, priority: Number(value) };
       case "tag": return { ...r, tags: [...new Set([...r.tags, String(value).toLowerCase()])] };
       // n days from today, or from its due date if that's still ahead (an overdue task must not stay overdue)
+      // to a day counted from today (the "Tomorrow" and "Next week" buttons), keeping its time of day
+      case "snoozeTo": { const due = dueOf(r) ? new Date(dueOf(r)) : null, d = new Date(); d.setDate(d.getDate() + (Number(value) || 1)); if (due) d.setHours(due.getHours(), due.getMinutes(), 0, 0); else d.setHours(17, 0, 0, 0); return { ...r, due: d.toISOString(), cutoff: r.cutoff ? d.toISOString() : null }; }
       case "snooze": { const due = dueOf(r) ? new Date(dueOf(r)) : null, base = due && +due > Date.now() ? due : new Date(); if (due && base !== due) base.setHours(due.getHours(), due.getMinutes(), 0, 0); base.setDate(base.getDate() + (Number(value) || 1)); return { ...r, due: base.toISOString(), cutoff: r.cutoff ? base.toISOString() : null }; }
       default: return r;
     }

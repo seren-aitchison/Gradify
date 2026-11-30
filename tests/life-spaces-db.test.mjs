@@ -21,8 +21,9 @@ async function db() {
 }
 const count = async (as, uid, table) => (await as(uid, `select count(*)::int as n from public.${table}`))[0].n;
 
-test("a household shares a list: the owner makes a space, others join with its code, and everyone sees the items", async () => {
-  const { as } = await db();
+test("a household shares a list: the owner makes a space, others join with its code, and everyone sees the items", async (t) => {
+  const { d, as } = await db();
+  t.after(() => d.close());
   const [sp] = await as(ANA, `insert into public.life_spaces (name) values ('Flat 4') returning id, invite`);
   assert.equal(await count(as, ANA, "life_space_members"), 1, "the owner is the first member");
   assert.equal(await count(as, BEN, "life_spaces"), 0, "a space is invisible until you join it");
@@ -37,8 +38,9 @@ test("a household shares a list: the owner makes a space, others join with its c
   await assert.rejects(as(CAT, `insert into public.life_space_items (space_id, id, value) values ('${sp.id}', 'x', '{}')`), /row-level security/);
 });
 
-test("only the owner removes people or deletes the space; anyone can leave; joining is only with the code", async () => {
-  const { as, anon } = await db();
+test("only the owner removes people or deletes the space; anyone can leave; joining is only with the code", async (t) => {
+  const { d, as, anon } = await db();
+  t.after(() => d.close());
   const [sp] = await as(ANA, `insert into public.life_spaces (name) values ('Home') returning id, invite`);
   await as(BEN, `select public.join_life_space('${sp.invite}')`);
   await as(CAT, `select public.join_life_space('${sp.invite}')`);
@@ -57,18 +59,35 @@ test("only the owner removes people or deletes the space; anyone can leave; join
   assert.equal(await count(as, ANA, "life_spaces"), 0);
 });
 
-test("a shared item is a small record: over 16 KB is refused", async () => {
-  const { as } = await db();
+test("a shared item is a small record: over 16 KB is refused", async (t) => {
+  const { d, as } = await db();
+  t.after(() => d.close());
   const [sp] = await as(ANA, `insert into public.life_spaces (name) values ('Big') returning id`);
   await assert.rejects(as(ANA, `insert into public.life_space_items (space_id, id, value) values ('${sp.id}', 'big', jsonb_build_object('t', repeat('x', 17000)))`), /check/);
 });
 
-test("deleting a member's account clears their name from shared items, and the items stay", async () => {
+test("deleting a member's account clears their name from shared items, and the items stay", async (t) => {
   const { d, as } = await db();
+  t.after(() => d.close());
   const [sp] = await as(ANA, `insert into public.life_spaces (name) values ('Flat') returning id, invite`);
   await as(BEN, `select public.join_life_space('${sp.invite}')`);
   await as(BEN, `insert into public.life_space_items (space_id, id, value) values ('${sp.id}', 'milk', '{"title":"Milk"}')`);
   await d.sql(`delete from auth.users where id = '${BEN}'`);
   const rows = await as(ANA, `select value->>'title' as t, updated_by from public.life_space_items`);
   assert.deepEqual(rows.map((r) => [r.t, r.updated_by]), [["Milk", null]]);
+});
+
+test("the owner removes someone and the code changes in one step; a member of a full space can still get back in; items must have a title", async (t) => {
+  const { d, as } = await db();
+  t.after(() => d.close());
+  const [sp] = await as(ANA, `insert into public.life_spaces (name) values ('Home') returning id, invite`);
+  await as(BEN, `select public.join_life_space('${sp.invite}')`);
+  await assert.rejects(as(BEN, `select public.remove_life_member('${sp.id}', '${ANA}')`), /only the owner/);
+  await as(ANA, `select public.remove_life_member('${sp.id}', '${BEN}')`);
+  await assert.rejects(as(BEN, `select public.join_life_space('${sp.invite}')`), /no space/, "the old code stopped working with the removal");
+  const [{ invite }] = await as(ANA, `select invite from public.life_spaces`);
+  await as(BEN, `select public.join_life_space('${invite}')`);
+  assert.equal((await as(BEN, `select public.join_life_space('${invite}') as s`))[0].s, sp.id, "joining again just opens it");
+  await assert.rejects(as(ANA, `insert into public.life_space_items (space_id, id, value) values ('${sp.id}', 'n', 'null')`), /check/);
+  await assert.rejects(as(ANA, `insert into public.life_space_items (space_id, id, value) values ('${sp.id}', 'n', '{"title":""}')`), /check/);
 });

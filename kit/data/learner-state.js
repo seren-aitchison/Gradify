@@ -159,7 +159,11 @@ export const pendingOf = (kind) => Object.values(load().entries).filter((e) => e
 export function forgetLocal(kind) {
   const rec = load(); let n = 0;
   for (const [k, e] of Object.entries(rec.entries)) if (e.kind === kind) { delete rec.entries[k]; n++; }
-  if (n) { rec.pulled = null; write(KEY, rec); emit([kind]); }
+  if (!n) return 0;
+  rec.pulled = null;
+  // only reported as forgotten once it's really written; otherwise the old copy would come back on reload
+  if (!write(KEY, rec)) { cache = null; throw new Error("Couldn't clear this browser's copy"); }
+  emit([kind]);
   return n;
 }
 /** everything kept, for the learner's own "Your data" (export) */
@@ -180,13 +184,23 @@ export async function attachAccount(store) {
   if (!db || store.mode !== "cloud") { account = null; setStatus({ state: "local", waiting: 0 }); return status; }
   const user = await store.user?.().catch(() => null);
   if (!user?.id) { account = null; setStatus({ state: "local", waiting: 0 }); return status; }
+  // the record remembers whose it is: if a different account signs in on this browser, the last one's Life entries that
+  // never reached their account are dropped here, never uploaded under the new account
+  { const rec = load(); if (rec.owner && rec.owner !== user.id) { for (const [k, e] of Object.entries(rec.entries)) if (e.kind === "life") delete rec.entries[k]; rec.pulled = null; } rec.owner = user.id; write(KEY, rec); }
   account = { db, user };
   globalThis.addEventListener?.("online", () => soon(200));
   globalThis.document?.addEventListener?.("visibilitychange", () => { if (document.visibilityState === "hidden") syncNow(); else soon(200); });
   await syncNow();
   return status;
 }
+let inflight = null;
+/** sync now; if one is already running, wait for that one (so "sync, then forget" can't be overtaken by a pull) */
 export async function syncNow() {
+  if (busy && inflight) return inflight;
+  if (!account) return status;
+  inflight = doSync(); try { return await inflight; } finally { inflight = null; }
+}
+async function doSync() {
   if (!account || busy) return status;
   if (globalThis.navigator?.onLine === false) { setStatus({ state: "offline", waiting: pendingCount() }); return status; }
   busy = true; setStatus({ state: "saving" });

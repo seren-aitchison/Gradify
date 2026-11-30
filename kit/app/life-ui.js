@@ -72,13 +72,20 @@ export function lifeContext({ store, toast, rerender }) {
   const perms = () => permsOf(settings().perms);
   const enabled = () => DOMAINS.filter((d) => perms()[d.id].on).map((d) => d.id);
   const bioLocked = () => Boolean(settings().bioLock) && !bio.ok;
-  const records = () => visible(repo.all(), settings().perms).filter((r) => !bioLocked() || !isSensitive(r.domain));
+  // area or type: a subscription filed under Personal admin is still money
+  const records = () => visible(repo.all(), settings().perms).filter((r) => !bioLocked() || !isSensitive(r.domain, r.type));
   /** the plan's blocks; strict: a failed read throws (scheduling against a plan it couldn't read would double-book) */
   async function blocks(days = 14, back = 7, { strict = false } = {}) {
     const from = dayKey(Date.now() - back * DAY), to = dayKey(Date.now() + days * DAY);
     // travel to and from events is busy time too (never saved: worked out from each event's travel time)
     const travel = travelBlocks(records()).filter((b) => b.day >= from && b.day <= to);
-    try { return [...(await store.listBlocks(from, to)), ...travel]; } catch (e) { if (strict) throw e; return travel; }
+    // timed Life events are busy too (they aren't plan rows): worked out here, never saved
+    const events = records().filter((r) => r.kind === "temporal" && r.start && !r.archived && r.status !== "done").flatMap((r) => {
+      const s = new Date(r.start), e = new Date(r.end ? Date.parse(r.end) : +s + (r.mins || 60) * 6e4), day = dayKey(s);
+      if (day < from || day > to) return [];
+      return [{ id: `event-${r.id}`, day, start_min: s.getHours() * 60 + s.getMinutes(), end_min: dayKey(e) === day ? e.getHours() * 60 + e.getMinutes() : 1440, title: r.title, cal: "life-event", virtual: true }];
+    });
+    try { return [...(await store.listBlocks(from, to)), ...travel, ...events]; } catch (e) { if (strict) throw e; return [...travel, ...events]; }
   }
   const prefs = () => prefsOf(settings().prefs);
   const say = (msg, opts) => toast(esc(msg), opts);
@@ -149,10 +156,13 @@ export function lifeContext({ store, toast, rerender }) {
       const n = await sb.unlock(s); armIdle(settings().lockAfter); return n;
     },
     lock: lockLife,
-    async changePassphrase(pass) { const s = sb.session(); if (!s) throw new Error("Unlock first"); persistKeyring(await changePassphrase(s, pass)); },
+    // from the keyring as stored now (another device may have shredded an area since this one unlocked): a deleted key
+    // must never come back
+    async changePassphrase(pass) { const s = sb.session(); if (!s) throw new Error("Unlock first"); const stored = keyring(); if (stored) { s.kr = { ...s.kr, areas: { ...(stored.areas || {}) } }; for (const [area, id] of Object.entries(s.idOf)) if (!stored.areas?.[area]) { s.keys.delete(id); delete s.idOf[area]; } } persistKeyring(await changePassphrase(s, pass)); },
     /** crypto-shredding: delete the area's key, so its sealed records (and every backup of them) can't be read again */
     shred(area) { const kr = keyring(); if (!kr) return null; const { keyring: next, shreddedId } = shredArea(kr, area); persistKeyring(next); const s = sb.session(); if (s) { s.kr = next; s.keys.delete(shreddedId); delete s.idOf[area]; } return shreddedId; },
     flush: () => sb.flush(),
+    failures: () => sb.failures(),
   };
   try { localStorage.setItem("gradify.life.lockAfter", JSON.stringify(settings().lockAfter ?? 10)); } catch { /* private window */ }
   return { repo, settings, saveSettings, rules, saveRules, fired, addFired, perms, enabled, records, blocks, prefs, schedule, freeToday, freeOn, say, store, rerender, toast, crypt, bioLocked };
@@ -189,7 +199,7 @@ export function metaOf(r) {
   const bits = [];
   const d = r.cutoff || r.due || r.start || r.renews || r.expires;
   if (d) bits.push(r.renews && !r.due ? `Renews ${when(r.renews, { time: false })}` : r.expires && !r.due ? `Expires ${when(r.expires, { time: false })}` : when(d));
-  if (r.amount != null) bits.push(gbp(r.amount));
+  if (r.amount != null) bits.push(r.extra?.currency && r.extra.currency !== "GBP" ? `${{ USD: "$", EUR: "€" }[r.extra.currency] || ""}${Number(r.amount).toLocaleString("en-GB")} ${r.extra.currency}` : gbp(r.amount));
   if (r.mins) bits.push(`${r.mins} min`);
   if (r.extra?.block) bits.push(`Planned ${when(new Date(`${r.extra.block.day}T00:00`).getTime() + r.extra.block.start * 6e4)}`);
   if (r.place) bits.push(r.place);
@@ -293,6 +303,21 @@ export function addDialog(ctx, { domain = "time", type } = {}) {
   return m;
 }
 
+/**
+ * Mark something done (or undone), the one way every screen does it: a habit ticks today; a repeating task logs this
+ * time and moves to its next date; anything else becomes done. `extra` adds fields (Focus's actual minutes). Returns the
+ * saved record and whether it's now done.
+ */
+export function complete(ctx, r, { extra = {}, what } = {}) {
+  const keptToday = (r.log || []).some((l) => l.done && localDay(l.at) === localDay(Date.now()));
+  const done = r.type === "habit" ? !keptToday : r.status !== "done";
+  let saved;
+  if (r.type === "habit") { const at = new Date().toISOString(), today = localDay(at); const log = (r.log || []).filter((l) => localDay(l.at) !== today); saved = ctx.repo.save({ ...r, log: done ? [...log, { at, done: true }] : log, extra: { ...r.extra, ...extra } }, { what: what || (done ? "kept" : "unkept") }); }
+  else if (r.recur && done) { const day = r.extra?.recurDay || (r.due ? new Date(r.due).getDate() : null); saved = ctx.repo.save({ ...r, log: [...(r.log || []), { at: new Date().toISOString(), done: true }], due: nextDue(r), status: "todo", extra: { ...r.extra, ...extra, blockId: null, block: null, ...(day ? { recurDay: day } : {}) } }, { what: what || "done, next one set" }); }
+  else saved = ctx.repo.save({ ...r, status: done ? "done" : "todo", extra: { ...r.extra, ...extra } }, { what: what || (done ? "done" : "reopened") });
+  return { saved, done };
+}
+
 /** one click handler for the actions every Life list offers (data-life="done | schedule | archive | delete | …") */
 export function wireLife(root, ctx) {
   // the app's #view outlives each screen, so one handler at a time: a second would run every action twice
@@ -304,12 +329,7 @@ export function wireLife(root, ctx) {
     if (!r && act !== "undo") return;
     e.preventDefault();
     if (act === "done") {
-      // a habit is "done" for today when today's log has a tick (its status never changes)
-      const keptToday = (r.log || []).some((l) => l.done && localDay(l.at) === localDay(Date.now()));
-      const done = r.type === "habit" ? !keptToday : r.status !== "done";
-      if (r.type === "habit") { const at = new Date().toISOString(), today = localDay(at); const log = (r.log || []).filter((l) => localDay(l.at) !== today); ctx.repo.save({ ...r, log: done ? [...log, { at, done: true }] : log }, { what: done ? "kept" : "unkept" }); }
-      else if (r.recur && done) { const day = r.extra?.recurDay || (r.due ? new Date(r.due).getDate() : null); ctx.repo.save({ ...r, log: [...(r.log || []), { at: new Date().toISOString(), done: true }], due: nextDue(r), extra: { ...r.extra, ...(day ? { recurDay: day } : {}) } }, { what: "done, next one set" }); }
-      else ctx.repo.save({ ...r, status: done ? "done" : "todo" }, { what: done ? "done" : "reopened" });
+      const { done } = complete(ctx, r);
       haptic(done ? "complete" : "tap");
       ctx.say(done ? `Done: ${r.title}` : `Reopened: ${r.title}`, { undo: () => { ctx.repo.undo(); ctx.rerender(); } });
       ctx.rerender();

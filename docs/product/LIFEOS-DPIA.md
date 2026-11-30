@@ -35,7 +35,7 @@ imports keep only what Smart Plan already keeps; weather coordinates are rounded
 
 | Risk | Likelihood / severity | Measures | Residual |
 | --- | --- | --- | --- |
-| Breach of the account database exposes health or money records | Low / high | Optional end-to-end encryption: AES-256-GCM per-area keys, wrapped by a master key from a PBKDF2 (600,000 iterations) passphrase, padded to fixed sizes, bound to each record's id (kit/life/crypto.js); RLS; TLS | Low with E2EE on; medium without |
+| Breach of the account database exposes health or money records | Low / high | Optional end-to-end encryption: AES-256-GCM per-area keys, wrapped by a master key from a PBKDF2 (600,000 iterations) passphrase, padded to fixed sizes, bound to each record's id (kit/life/crypto.js); RLS; TLS | Low with E2EE on for record contents (settings, rules and area switches stay readable; plan blocks show only "Private: area"); medium without |
 | Someone with the unlocked phone reads private areas | Medium / medium | Device lock (WebAuthn, user verification), auto-lock after idle, a panic "Lock now" | Low |
 | A lost passphrase locks the learner out | Medium / medium | One-time recovery code; exports | Accepted, explained before turning it on |
 | An automation acts wrongly (sends, pays, deletes) | — / high | Three tiers: housekeeping runs and is logged; plan changes are suggested; messages, money and deletion are never automatic, only drafted (kit/life/automation.js) | Very low |

@@ -26,7 +26,8 @@ create index life_space_members_user on public.life_space_members (user_id);
 create table public.life_space_items (
   space_id uuid not null references public.life_spaces (id) on delete cascade,
   id text not null check (length(id) between 1 and 64),
-  value jsonb not null check (octet_length(value::text) <= 16384),
+  -- an object with a title (and, if present, a true/false done): what the app draws
+  value jsonb not null check (octet_length(value::text) <= 16384 and jsonb_typeof(value) = 'object' and jsonb_typeof(value -> 'title') = 'string' and length(value ->> 'title') between 1 and 200 and (not (value ? 'done') or jsonb_typeof(value -> 'done') = 'boolean')),
   updated_at timestamptz not null default now(),
   -- nullable so deleting a member's account can clear their name from what they changed (the item stays)
   updated_by uuid default auth.uid() references auth.users (id) on delete set null,
@@ -55,9 +56,20 @@ begin
   -- the space row is locked, so two joins at once can't both see 11 members and make 13
   select id into s from public.life_spaces where invite = code for update;
   if s is null then raise exception 'no space with that code'; end if;
+  -- already in it: just open it (a full space still lets its own members back in)
+  if exists (select 1 from public.life_space_members where space_id = s and user_id = auth.uid()) then return s; end if;
   if (select count(*) from public.life_space_members where space_id = s) >= 12 then raise exception 'that space is full'; end if;
   insert into public.life_space_members (space_id, user_id) values (s, auth.uid()) on conflict do nothing;
   return s;
+end $$;
+
+-- the owner removes someone and the invite code changes in the same transaction: both happen, or neither
+create function public.remove_life_member(s uuid, member uuid) returns void language plpgsql security definer set search_path = public as $$
+begin
+  if not exists (select 1 from public.life_spaces where id = s and owner = auth.uid() for update) then raise exception 'only the owner can remove people'; end if;
+  if member = auth.uid() then raise exception 'the owner can''t remove themselves'; end if;
+  delete from public.life_space_members where space_id = s and user_id = member and role <> 'owner';
+  update public.life_spaces set invite = replace(gen_random_uuid()::text, '-', '') where id = s;
 end $$;
 
 -- every change to an item is stamped by the server: who and when
@@ -98,8 +110,10 @@ revoke insert, update, truncate, references, trigger on table public.life_space_
 revoke all on function public.join_life_space(text) from public, anon;
 revoke all on function public.is_life_member(uuid) from public, anon;
 revoke all on function public.is_life_owner(uuid) from public, anon;
+revoke all on function public.remove_life_member(uuid, uuid) from public, anon;
 grant execute on function public.join_life_space(text) to authenticated;
 grant execute on function public.is_life_member(uuid) to authenticated;
 grant execute on function public.is_life_owner(uuid) to authenticated;
+grant execute on function public.remove_life_member(uuid, uuid) to authenticated;
 revoke all on function public.life_space_owner_joins() from public, anon, authenticated;
 revoke all on function public.life_space_item_stamp() from public, anon, authenticated;

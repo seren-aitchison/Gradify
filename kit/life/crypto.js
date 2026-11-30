@@ -19,7 +19,11 @@ const b64 = (buf) => { let s = ""; for (const x of new Uint8Array(buf)) s += Str
 const unb64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 const rand = (n) => crypto.getRandomValues(new Uint8Array(n));
 export const ITER = 600000;
-export const BUCKETS = [512, 1024, 2048, 4096, 8192, 12288];
+// the largest bucket keeps a sealed entry (base64 of bucket + 16-byte tag, plus id, key id and iv) under the account's
+// 16 KB per-entry limit: 11776 → about 15.8 KB stored
+export const BUCKETS = [512, 1024, 2048, 4096, 8192, 11776];
+/** too big to seal (checked before saving, so nothing is half-saved) */
+export const tooBigToSeal = (rec) => new TextEncoder().encode(JSON.stringify(rec)).length + 4 > BUCKETS.at(-1);
 
 async function kek(pass, salt, iterations) {
   const base = await crypto.subtle.importKey("raw", te.encode(pass), "PBKDF2", false, ["deriveKey"]);
@@ -113,26 +117,32 @@ export const isSealed = (v) => Boolean(v && v._enc && v._enc.ct);
 export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) } = {}) {
   let session = null, enabled = false, failed = new Map();
   const open = new Map(), pending = new Set();
+  // every write to a key gets a number; a seal that finishes after a newer write (or a delete) is dropped
+  const latest = new Map(), bump = (key) => { const n = (latest.get(key) || 0) + 1; latest.set(key, n); return n; };
   // a background seal that fails keeps its plaintext here (in memory only) and is retried by flush(); never unhandled
   const write = (key, value) => {
-    const p = sealRecord(session, value).then((x) => { inner.put(key, x); failed.delete(key); }, (e) => { failed.set(key, { value, error: e }); });
+    const n = bump(key);
+    const p = sealRecord(session, value).then((x) => { if (latest.get(key) !== n) return; inner.put(key, x); failed.delete(key); }, (e) => { if (latest.get(key) === n) failed.set(key, { value, error: e }); });
     pending.add(p); p.then(() => pending.delete(p)); return p;
   };
   const sealedEntries = () => inner.list().filter((e) => isSealed(e.value));
   const sealedAt = (key) => isSealed(inner.list().find((e) => e.key === key)?.value);
+  // on once enable() ran, or once a keyring is stored (for example, synced here from another device)
+  const isOn = () => enabled || inner.list().some((e) => e.key === "_keys");
   return {
     list() { return [...inner.list().filter((e) => !isSealed(e.value)).filter((e) => !open.has(e.key)), ...[...open].map(([key, value]) => ({ key, value }))]; },
     /** every stored key, sealed ones included (for deleting everything while locked) */
     keys() { return [...new Set([...inner.list().map((e) => e.key), ...open.keys()])]; },
     put(key, value) {
       // while locked, a sealed record can't change: not even to plaintext (an undo or rollback of an older copy)
-      if (enabled && !session && sealedAt(key)) throw new Error("Unlock your private records first");
-      if (enabled && value && value.id && shouldSeal(value)) {
+      if (isOn() && !session && sealedAt(key)) throw new Error("Unlock your private records first");
+      if (isOn() && value && value.id && shouldSeal(value)) {
         if (!session) throw new Error("Unlock your private records first");
+        if (tooBigToSeal(value)) throw new Error("This private record is too long to encrypt. Shorten its notes.");
         open.set(key, value); write(key, value);
-      } else { open.delete(key); failed.delete(key); inner.put(key, value); }
+      } else { bump(key); open.delete(key); failed.delete(key); inner.put(key, value); }
     },
-    del(key) { open.delete(key); failed.delete(key); inner.del(key); },
+    del(key) { bump(key); open.delete(key); failed.delete(key); inner.del(key); },
     async unlock(s) {
       const opened = new Map();
       try {

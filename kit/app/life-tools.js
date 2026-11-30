@@ -21,7 +21,7 @@ import { notices, toIcs, notifyPrefs } from "../life/notices.js";
 import { collisions } from "../life/intel.js";
 import { budgets, emergencyFund, netWorth, debtPayoff, payoffPlan, splitBalances, meterUsage, rooms, intake, TEMPLATES, fromTemplate, toTemplate, connectorHealth, leaveBy } from "../life/depth.js";
 import { passphraseProblem } from "../life/vault.js";
-import { widget, listHtml, rowHtml, wireLife, when, gbp, statusHtml, pageHead, bio } from "./life-ui.js";
+import { widget, listHtml, rowHtml, wireLife, when, gbp, statusHtml, pageHead, bio, complete } from "./life-ui.js";
 
 const DAY = 864e5;
 
@@ -48,12 +48,16 @@ export function wireVoice(root, sel, input, { append = false, submit = false } =
 
 // ---------- the locked banner (end-to-end encryption on, not unlocked yet) ----------
 export function lockedBanner(ctx) {
+  // changes that couldn't be encrypted yet are shown, never silently kept only in memory
+  const failed = ctx.crypt.on() && ctx.crypt.unlocked() ? ctx.crypt.failures() : [];
+  if (failed.length) return `<div class="panel glass lw l-locked"><div class="lw-head"><h3>${icon("lock")} ${failed.length} private change${failed.length === 1 ? "" : "s"} not saved yet</h3></div><p class="sub">They couldn't be encrypted (${esc(failed[0].error)}). They're kept on this screen until they are: try again, and keep this tab open.</p><div class="lw-acts"><button class="btn btn-light lg btn-sm" id="l-retry-seal"><span>Try again</span></button></div></div>`;
   if (!ctx.crypt.on() || ctx.crypt.unlocked()) return "";
   const n = ctx.crypt.lockedCount();
   return `<form class="panel glass lw l-locked" id="l-unlock">${`<div class="lw-head"><h3>${icon("lock")} ${n} private record${n === 1 ? "" : "s"} locked</h3></div><p class="sub">They're end-to-end encrypted. Unlock them on this device with your passphrase.</p>
     <div class="l-capture"><input name="p" type="password" autocomplete="current-password" aria-label="Passphrase" placeholder="Passphrase"><button class="btn btn-light lg btn-sm"><span>Unlock</span></button></div><p class="l-err sub" hidden></p>`}</form>`;
 }
 export function wireLocked(view, ctx) {
+  view.querySelector("#l-retry-seal")?.addEventListener("click", async () => { const left = await ctx.crypt.flush(); ctx.say(left ? `${left} still couldn't be encrypted.` : "Saved."); ctx.rerender(); });
   view.querySelector("#l-unlock")?.addEventListener("submit", async (e) => {
     e.preventDefault(); const err = e.target.querySelector(".l-err");
     try { await ctx.crypt.unlock(e.target.p.value); haptic("success"); ctx.rerender(); } catch (x) { err.hidden = false; err.textContent = x.message; haptic("warn"); }
@@ -111,7 +115,7 @@ async function renderTasks({ view, ctx }, which) {
       actions: `<button class="btn btn-ghost lg btn-sm" type="button" data-life="add" data-domain="time"><span>+ Task</span></button><button class="btn btn-ghost lg btn-sm" type="button" id="lt-tpl"><span>From a template</span></button><button class="btn btn-ghost lg btn-sm" type="button" id="lt-save"><span>Save this view</span></button>` })}
     <nav class="l-tabs" aria-label="Task views">${TASK_VIEWS.map(([k, l]) => `<a href="#/lifetasks/${k}" ${k === viewName && !sv ? 'aria-current="page"' : ""}>${esc(l)}</a>`).join("")}${saved.map((v) => `<a href="#/lifetasks/${esc(v.id)}" ${sv?.id === v.id ? 'aria-current="page"' : ""}>${icon("star")} ${esc(v.name)}</a>`).join("")}</nav>
     <div class="l-bulk" ${selected.size ? "" : "hidden"} role="toolbar" aria-label="Change selected"><b>${selected.size} selected</b>
-      <button class="l-mini" data-bulk="done">Done</button><button class="l-mini" data-bulk="snooze" data-v="1">Tomorrow</button><button class="l-mini" data-bulk="snooze" data-v="7">Next week</button>
+      <button class="l-mini" data-bulk="done">Done</button><button class="l-mini" data-bulk="snoozeTo" data-v="1">Tomorrow</button><button class="l-mini" data-bulk="snoozeTo" data-v="7">Next week</button>
       <select data-bulk="area" aria-label="Move to area"><option value="">Move to…</option>${ctx.enabled().map((d) => `<option value="${d}">${esc(domainOf(d).label)}</option>`).join("")}</select>
       <select data-bulk="priority" aria-label="Priority"><option value="">Priority…</option>${[1, 2, 3, 4].map((p) => `<option value="${p}">${["", "Most important", "High", "Normal", "Low"][p]}</option>`).join("")}</select>
       <button class="l-mini" data-bulk="schedule">Schedule</button><button class="l-mini" data-bulk="archive">Archive</button><button class="l-mini" data-bulk="clear">Clear</button></div>
@@ -132,7 +136,9 @@ async function renderTasks({ view, ctx }, which) {
     if (op === "clear") { selected.clear(); return renderTasks({ view, ctx }, which); }
     if (op === "schedule") { await ctx.schedule(sel().map((id) => ctx.repo.get(id)).filter(Boolean)); selected.clear(); return ctx.rerender(); }
     const before = sel().map((id) => ctx.repo.get(id)).filter(Boolean);
-    for (const r of bulk(before, sel(), op, v)) ctx.repo.save(r, { what: `bulk: ${op}` });
+    // done goes the one way every screen does it (a repeating task moves on to its next date)
+    if (op === "done") { for (const r of before) if (r.status !== "done") complete(ctx, r, { what: "bulk: done" }); }
+    else for (const r of bulk(before, sel(), op, v)) ctx.repo.save(r, { what: `bulk: ${op}` });
     haptic("success"); ctx.say(`Changed ${before.length}.`, { undo: () => { for (const r of before) ctx.repo.save(r, { what: "undid bulk change" }); ctx.rerender(); } });
     selected.clear(); ctx.rerender();
   };
@@ -158,8 +164,8 @@ function wireSwipe(view, ctx) {
       clearTimeout(hold); if (x0 == null) return; const dx = e.clientX - x0; x0 = null; li.style.transform = "";
       const r = ctx.repo.get(li.dataset.id); if (!r || Math.abs(dx) < 80) return;
       const before = { ...r };
-      if (dx > 0) { ctx.repo.save({ ...r, status: "done" }, { what: "done" }); haptic("complete"); ctx.say(`Done: ${r.title}`, { undo: () => { ctx.repo.save(before); ctx.rerender(); } }); }
-      else { ctx.repo.save(bulk([r], [r.id], "snooze", 1)[0], { what: "snoozed" }); haptic("tap"); ctx.say(`Snoozed to tomorrow: ${r.title}`, { undo: () => { ctx.repo.save(before); ctx.rerender(); } }); }
+      if (dx > 0) { if (r.status !== "done") complete(ctx, r); haptic("complete"); ctx.say(`Done: ${r.title}`, { undo: () => { ctx.repo.save(before); ctx.rerender(); } }); }
+      else { ctx.repo.save(bulk([r], [r.id], "snoozeTo", 1)[0], { what: "snoozed" }); haptic("tap"); ctx.say(`Snoozed to tomorrow: ${r.title}`, { undo: () => { ctx.repo.save(before); ctx.rerender(); } }); }
       ctx.rerender();
     };
     li.addEventListener("pointerup", end); li.addEventListener("pointercancel", () => { clearTimeout(hold); x0 = null; li.style.transform = ""; });
@@ -322,7 +328,9 @@ async function renderSecurity({ view, ctx }) {
   view.querySelector("#sc-bio-test")?.addEventListener("click", async () => ctx.say((await bioCheck(ctx)) ? "That's you." : "Not confirmed."));
   view.querySelector("#sc-bio-off")?.addEventListener("click", async () => { if (await bioCheck(ctx)) { ctx.saveSettings({ bioLock: null }); ctx.rerender(); } });
   view.querySelector("#sc-out-others")?.addEventListener("click", async () => { const { error } = await auth.signOut({ scope: "others" }).catch((x) => ({ error: x })); ctx.say(error ? "Couldn't reach the server. Try again when you're online." : "Signed out of every other device."); haptic(error ? "warn" : "success"); });
-  view.querySelector("#sc-out-all")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Sign out everywhere?", body: "Every device, including this one. Anything not yet synced on other devices waits there until they sign in again.", confirm: "Sign out everywhere" }))) return; await auth.signOut({ scope: "global" }).catch(() => {}); location.href = "index.html"; });
+  view.querySelector("#sc-out-all")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Sign out everywhere?", body: "Every device, including this one. Anything not yet synced on other devices waits there until they sign in again.", confirm: "Sign out everywhere" }))) return; // as the normal sign-out: once Life is safely in the account, this browser forgets its copy
+    try { const st = await import("../data/learner-state.js"); await st.syncNow(); if (!st.pendingOf("life")) st.forgetLocal("life"); } catch { /* sign out regardless */ }
+    await auth.signOut({ scope: "global" }).catch(() => {}); location.href = "index.html"; });
   view.querySelector("#sc-mfa-on")?.addEventListener("click", async () => {
     const box = view.querySelector("#sc-mfa");
     try {
@@ -336,13 +344,16 @@ async function renderSecurity({ view, ctx }) {
     const f = e.target.files[0]; if (!f) return;
     try {
       const b = JSON.parse(await f.text()); if (b.format !== "gradify-life/1" || !Array.isArray(b.records)) throw new Error("That isn't a Gradify Life export.");
+      // consent first: records for a sensitive area the learner declines are never written
+      const perms = b.permissions ? permsOf(b.permissions) : null, mine = ctx.settings().perms || {}, declined = new Set();
+      const sens = new Set(b.records.map((r) => r?.domain).filter((d) => domainOf(d)?.sensitive && !mine[d]?.on));
+      for (const d of sens) if (!(await consent(ctx, d))) { declined.add(d); if (perms?.[d]) perms[d] = { ...perms[d], on: false }; }
       let added = 0, kept = 0;
-      for (const r of b.records) { const cur = ctx.repo.get(r.id); if (cur && cur.updated >= r.updated) { kept++; continue; } try { ctx.repo.save(r, { who: "import", what: "restored" }); added++; } catch { kept++; } }
+      for (const r of b.records.filter((x) => x && !declined.has(x.domain))) { const cur = ctx.repo.get(r.id); if (cur && cur.updated >= r.updated) { kept++; continue; } try { ctx.repo.save(r, { who: "import", what: "restored" }); added++; } catch { kept++; } }
       if (Array.isArray(b.rules) && b.rules.length) ctx.saveRules(b.rules.map((r) => makeRule(r)).filter(Boolean).map((r) => ({ ...r, enabled: false })));
-      if (b.permissions) {
-        // only known areas and switches; a sensitive area stays off unless this device has its consent (ask now)
-        const perms = permsOf(b.permissions), mine = ctx.settings().perms || {};
-        for (const d of Object.keys(perms)) if (domainOf(d)?.sensitive && perms[d].on && !mine[d]?.on && !(await consent(ctx, d))) perms[d] = { ...perms[d], on: false };
+      if (perms) {
+        // only known areas and switches; a sensitive area stays off unless this device has its consent
+        for (const d of Object.keys(perms)) if (domainOf(d)?.sensitive && perms[d].on && !mine[d]?.on && !ctx.settings().consent?.[d]) perms[d] = { ...perms[d], on: false };
         ctx.saveSettings({ perms, prefs: { ...ctx.settings().prefs, ...(b.preferences && typeof b.preferences === "object" ? b.preferences : {}) }, setup: true });
       }
       // the vault comes back sealed, exactly as exported (Gradify can't open it); an existing one is replaced only on a yes
@@ -350,7 +361,7 @@ async function renderSecurity({ view, ctx }) {
         const has = ctx.repo.meta("_vault", null);
         if (!has || await confirmDestructive({ title: "Replace your vault?", body: "This device already has an emergency vault. The one in the backup will replace it, and the current one can't be got back.", confirm: "Replace it" })) ctx.repo.putMeta("_vault", { v: b.vault.v, salt: b.vault.salt, iv: b.vault.iv, ct: b.vault.ct, iterations: b.vault.iterations, at: b.vault.at });
       }
-      haptic("success"); ctx.say(`Restored ${added} record${added === 1 ? "" : "s"}${kept ? `; kept ${kept} newer here` : ""}.`); ctx.rerender();
+      haptic("success"); ctx.say(`Restored ${added} record${added === 1 ? "" : "s"}${kept ? `; kept ${kept} newer here` : ""}${declined.size ? `; skipped ${[...declined].map((d) => domainOf(d).label).join(", ")} (not switched on)` : ""}.`); ctx.rerender();
     } catch (x) { ctx.say(x.message || "Couldn't read that file."); haptic("warn"); }
   });
 }
@@ -466,7 +477,7 @@ async function renderShared({ view, ctx }, spaceId) {
   const q = async (p) => { const { data, error } = await p; if (error) throw error; return data; };
   let spaces = [];
   try { spaces = await q(db.from("life_spaces").select("id, name, owner, invite, created_at").order("created_at")); }
-  catch { view.innerHTML = `<section class="lifeos-page life-page">${head}${widget({ title: "Shared spaces", state: "error", error: "Couldn't reach your account. Check your connection and try again." })}</section>`; return; }
+  catch { if (ctx.current && !ctx.current()) return; view.innerHTML = `<section class="lifeos-page life-page">${head}${widget({ title: "Shared spaces", state: "error", error: "Couldn't reach your account. Check your connection and try again." })}</section>`; return; }
   if (ctx.current && !ctx.current()) return; // moved on while waiting
   const sp = spaces.find((x) => x.id === spaceId) || null;
   if (!sp) {
@@ -480,7 +491,10 @@ async function renderShared({ view, ctx }, spaceId) {
     view.querySelector("#sh-join").addEventListener("submit", async (e) => { e.preventDefault(); const { data, error } = await db.rpc("join_life_space", { code: e.target.c.value.trim() }); if (error) { const p = e.target.nextElementSibling; p.hidden = false; p.textContent = /full/.test(error.message) ? "That space is full." : "No space has that code."; haptic("warn"); return; } haptic("success"); location.hash = `#/lifeshared/${data}`; });
     return;
   }
-  const [items, members] = await Promise.all([q(db.from("life_space_items").select("id, value, updated_at, updated_by").eq("space_id", sp.id).order("updated_at", { ascending: false })).catch(() => []), q(db.from("life_space_members").select("user_id, role").eq("space_id", sp.id)).catch(() => [])]);
+  // a failed read says so (with a retry), never shows as an empty list
+  const [items, members] = await Promise.all([q(db.from("life_space_items").select("id, value, updated_at, updated_by").eq("space_id", sp.id).order("updated_at", { ascending: false })).catch(() => null), q(db.from("life_space_members").select("user_id, role").eq("space_id", sp.id)).catch(() => null)]);
+  if (ctx.current && !ctx.current()) return; // moved on while waiting
+  if (!items || !members) { view.innerHTML = `<section class="lifeos-page life-page">${head}${widget({ title: sp.name, state: "error", error: "Couldn't load this space just now.", actions: `<button class="l-mini" id="sh-retry">Try again</button>` })}</section>`; view.querySelector("#sh-retry").addEventListener("click", () => renderShared({ view, ctx }, sp.id)); return; }
   const owner = sp.owner === me, open = items.filter((i) => !i.value.done), done = items.filter((i) => i.value.done).slice(0, 20);
   const li = (i) => `<li data-sid="${esc(i.id)}"><button type="button" class="l-done" data-sh="tick" aria-pressed="${Boolean(i.value.done)}" aria-label="${esc(i.value.title)}">${i.value.done ? icon("check") : ""}</button><span class="l-main"><b>${esc(i.value.title)}</b><small>${esc(i.value.kind || "Shopping")}${i.updated_by === me ? " · you" : ""} · ${esc(when(i.updated_at))}</small></span><button class="l-mini" data-sh="del" aria-label="Remove">×</button></li>`;
   view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Shared space", kickerIcon: "people", title: sp.name, sub: `${members.length} member${members.length === 1 ? "" : "s"}. Everyone here sees and changes these, and nothing else of yours.`, actions: `<a class="btn btn-ghost lg btn-sm" href="#/lifeshared"><span>All spaces</span></a>` })}
@@ -498,10 +512,9 @@ async function renderShared({ view, ctx }, spaceId) {
   view.querySelectorAll("[data-sh]").forEach((b) => b.addEventListener("click", async () => { const id = b.closest("[data-sid]").dataset.sid, it = items.find((x) => x.id === id); if (!(await write(b.dataset.sh === "del" ? db.from("life_space_items").delete().eq("space_id", sp.id).eq("id", id) : db.from("life_space_items").update({ value: { ...it.value, done: !it.value.done } }).eq("space_id", sp.id).eq("id", id)))) return; haptic(b.dataset.sh === "del" ? "tap" : "complete"); reload(); }));
   view.querySelector("#sh-copy").addEventListener("click", () => { navigator.clipboard?.writeText(sp.invite); ctx.say("Code copied."); });
   view.querySelector("#sh-new-code")?.addEventListener("click", async () => { if (await write(db.from("life_spaces").update({ invite: crypto.randomUUID().replace(/-/g, "") }).eq("id", sp.id), "New code made: the old one no longer works.")) reload(); });
-  view.querySelectorAll("[data-kick]").forEach((b) => b.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Remove them from the space?", body: "They'll stop seeing this list straight away.", confirm: "Remove" }))) return; if (!(await write(db.from("life_space_members").delete().eq("space_id", sp.id).eq("user_id", b.dataset.kick)))) return;
-    // a removed member may still have the code: a new one stops them simply joining again
-    await write(db.from("life_spaces").update({ invite: crypto.randomUUID().replace(/-/g, "") }).eq("id", sp.id), "Removed. The invite code has changed, so share the new one with anyone still to join."); reload(); }));
-  view.querySelector("#sh-leave")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: `Leave ${sp.name}?`, body: "You'll need a new invite code to come back.", confirm: "Leave" }))) return; if (await write(db.from("life_space_members").delete().eq("space_id", sp.id).eq("user_id", me))) location.hash = "#/lifeshared"; });
+  view.querySelectorAll("[data-kick]").forEach((b) => b.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Remove them from the space?", body: "They'll stop seeing this list straight away.", confirm: "Remove" }))) return; // removal and a new invite code in one transaction (a removed member can't rejoin with the old code)
+    if (await write(db.rpc("remove_life_member", { s: sp.id, member: b.dataset.kick }), "Removed. The invite code has changed, so share the new one with anyone still to join.")) reload(); }));
+  view.querySelector("#sh-leave")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: `Leave ${sp.name}?`, body: "You'll need the space's current invite code to come back.", confirm: "Leave" }))) return; if (await write(db.from("life_space_members").delete().eq("space_id", sp.id).eq("user_id", me))) location.hash = "#/lifeshared"; });
   view.querySelector("#sh-delete")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: `Delete ${sp.name}?`, body: "Its list goes for everyone in it. This can't be undone.", confirm: "Delete the space" }))) return; if (await write(db.from("life_spaces").delete().eq("id", sp.id))) location.hash = "#/lifeshared"; });
 }
 
@@ -555,7 +568,7 @@ export function templatePicker(ctx, { onMade } = {}) {
   const list = document.querySelector("#tpl-list");
   list?.addEventListener("click", (e) => {
     const use = e.target.closest("[data-tpl]"), del = e.target.closest("[data-tpl-del]");
-    if (del) { ctx.saveSettings({ templates: mine.filter((t) => t.id !== del.dataset.tplDel) }); del.closest("li").remove(); return; }
+    if (del) { ctx.saveSettings({ templates: (ctx.settings().templates || []).filter((t) => t.id !== del.dataset.tplDel) }); del.closest("li").remove(); return; } // the current list each time
     if (!use) return;
     const t = [...mine, ...TEMPLATES].find((x) => x.id === use.dataset.tpl);
     try { const r = ctx.repo.save(fromTemplate(t, { now: new Date() }), { what: `from template: ${t.name}` }); haptic("success"); document.querySelector(".gx-dfoot button")?.click(); onMade ? onMade(r) : (location.hash = `#/life/r/${r.id}`); } catch (x) { ctx.say(x.message); }

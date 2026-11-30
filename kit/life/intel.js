@@ -204,10 +204,11 @@ export function balance({ stated = {}, minutes = {} } = {}) {
 
 /** the minutes spent in each area over a window: Life blocks by their record's area, study blocks as Education */
 export function minutesByDomain(blocks, records, { from, to } = {}) {
-  const byId = new Map(records.map((r) => [r.id, r])), out = {};
+  const byId = new Map(records.map((r) => [r.id, r])), byBlock = new Map(records.filter((r) => r.extra?.blockId != null).map((r) => [String(r.extra.blockId), r])), out = {};
   for (const b of blocks) {
     if ((from && b.day < from) || (to && b.day > to)) continue;
-    const d = b.cal === "study" || !b.cal ? "education" : b.cal === "life" ? (byId.get(b.life)?.domain || b.domain || "time") : "time";
+    if (b.virtual) continue; // travel and Life events worked out on the fly aren't planned time
+    const d = b.cal === "study" || !b.cal ? "education" : b.cal === "life" ? (byBlock.get(String(b.id))?.domain || byId.get(b.life)?.domain || b.domain || "time") : "time";
     out[d] = (out[d] || 0) + Math.max(0, b.end_min - b.start_min);
   }
   return out;
@@ -219,7 +220,7 @@ export function minutesByDomain(blocks, records, { from, to } = {}) {
  */
 export function weeklyReview(records, { now = new Date(), blocks = [] } = {}) {
   const weekAgo = +new Date(now) - 7 * DAY, all = live(records);
-  const done = records.filter((r) => r.status === "done" && r.updated >= weekAgo);
+  const done = records.filter((r) => r.status === "done" && (r.extra?.doneAt ? Date.parse(r.extra.doneAt) : r.updated) >= weekAgo); // when it was finished, not last edited
   const stale = all.filter((r) => r.kind === "actionable" && open(r) && r.created < weekAgo && !(r.due && t(r.due) > +new Date(now)));
   const coming = radar(all, { now, horizon: 14 });
   const areas = DOMAINS.map((d) => cardSummary(d.id, all, { now, blocks })).filter((c) => c.count);

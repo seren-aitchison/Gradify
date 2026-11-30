@@ -87,17 +87,22 @@ export function commitmentsFrom(text = "", { now = new Date() } = {}) {
   const out = [];
   for (const raw of String(text).split(/[\n;,]+/).map((x) => x.trim()).filter(Boolean)) {
     const s = raw.toLowerCase();
-    const range = s.match(/\b(mon|tue|wed|thu|fri|sat|sun)\w*\s*(?:-|–|to)\s*(mon|tue|wed|thu|fri|sat|sun)\w*/);
+    // whole weekday names or abbreviations only: "Monthly" isn't Monday
+    const range = s.match(/\b(mon(?:day)?|tue(?:s|sday)?|wed(?:nesday)?|thu(?:r|rs|rsday)?|fri(?:day)?|sat(?:urday)?|sun(?:day)?)\s*(?:-|–|to)\s*(mon(?:day)?|tue(?:s|sday)?|wed(?:nesday)?|thu(?:r|rs|rsday)?|fri(?:day)?|sat(?:urday)?|sun(?:day)?)\b/);
     let days = [];
-    if (range) { let d = DOW[range[1]]; for (let k = 0; k < 7; k++) { days.push(d); if (d === DOW[range[2]]) break; d = (d + 1) % 7; } }
+    if (range) { let d = DOW[range[1].slice(0, 3)]; for (let k = 0; k < 7; k++) { days.push(d); if (d === DOW[range[2].slice(0, 3)]) break; d = (d + 1) % 7; } }
     else if (/\bweekdays?\b/.test(s)) days = [1, 2, 3, 4, 5];
     else if (/\bweekends?\b/.test(s)) days = [6, 0];
-    else days = [...s.matchAll(/\b(mon|tue|wed|thu|fri|sat|sun)\w*/g)].map((m) => DOW[m[1]]);
+    else days = [...s.matchAll(/\b(mon(?:day)?|tue(?:s|sday)?|wed(?:nesday)?|thu(?:r|rs|rsday)?|fri(?:day)?|sat(?:urday)?|sun(?:day)?)\b/g)].map((m) => DOW[m[1].slice(0, 3)]);
     const t = s.match(/\b(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)?\s*(?:-|–|to|until)\s*(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)?/) || s.match(/\b(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)\b/);
     // 24-hour times stay as they are (14:00–17:00); am/pm, and "9-5" shorthand (an end before 8 is the afternoon), convert
     const toMin = (h, m, ap, ref) => { const n = Number(h); let x; if (ap) x = (n % 12) + (ap === "pm" ? 12 : 0); else if (n >= 13 || m) x = n; else x = ref != null && n < 8 ? n + 12 : n; return Math.min(23, x) * 60 + Number(m || 0); };
-    const start = t ? toMin(t[1], t[2], t[3] || t[6], 1) : null, end = t && t[4] ? toMin(t[4], t[5], t[6], start) : start != null ? start + 60 : null;
-    const title = raw.replace(/\b(mon|tue|wed|thu|fri|sat|sun)\w*\b|\bweekdays?\b|\bweekends?\b|\d{1,2}([:.]\d{2})?\s*(am|pm)?|[-–]|\bto\b|\buntil\b|\bon\b|\bevery\b|\bat\b|\bfrom\b/gi, " ").replace(/\s+/g, " ").trim();
+    // "9-5pm": the end's pm doesn't make the start 9pm; a start given no am/pm takes the end's only if it then comes first
+    const endM = t && t[4] ? toMin(t[4], t[5], t[6], 1) : null;
+    let start = t ? toMin(t[1], t[2], t[3] || (t[4] ? null : t[6]), 1) : null;
+    if (t && t[4] && !t[3] && t[6]) { const same = toMin(t[1], t[2], t[6], 1), am = toMin(t[1], t[2], "am", 1); start = same < endM ? same : am; }
+    const end = t && t[4] ? endM : start != null ? start + 60 : null;
+    const title = raw.replace(/\b(mon(?:day)?|tue(?:s|sday)?|wed(?:nesday)?|thu(?:r|rs|rsday)?|fri(?:day)?|sat(?:urday)?|sun(?:day)?)\b|\bweekdays?\b|\bweekends?\b|\d{1,2}([:.]\d{2})?\s*(am|pm)?|[-–]|\bto\b|\buntil\b|\bon\b|\bevery\b|\bat\b|\bfrom\b/gi, " ").replace(/\s+/g, " ").trim();
     if (!title || !days.length) continue;
     for (const d of [...new Set(days)]) {
       const day = new Date(now); day.setHours(0, 0, 0, 0); day.setDate(day.getDate() + ((d - day.getDay() + 7) % 7));

@@ -70,7 +70,8 @@ export function makeRule(input = {}) {
 }
 
 const fill = (s, r) => String(s || "{title}").replace(/\{title\}/g, r?.title || "");
-const today = (now) => new Date(now).toISOString().slice(0, 10);
+// the local calendar day: a daily rule mustn't fire twice when UTC's date changes mid-evening
+const today = (now) => { const d = new Date(now), p = (n) => String(n).padStart(2, "0"); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; };
 
 /** which occurrence a hit is about, so the next one (next year's birthday, running out again) isn't suppressed */
 function occurrence(rule, r, now) {

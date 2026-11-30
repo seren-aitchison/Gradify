@@ -47,12 +47,13 @@ function runRules(ctx, { energy } = {}) {
 const notifyLife = (ev) => import("../ui/inbox.js").then((m) => m.notify(ev)).catch(() => {});
 
 // ---------- weather: off unless switched on; one request an hour, the browser's own location, nothing stored ----------
-async function weather() {
+async function weather(allowed = () => true) {
   try {
     const cached = JSON.parse(sessionStorage.getItem("gradify.life.wx") || "null");
     if (cached && Date.now() - cached.at < 36e5) return cached;
   } catch { /* storage blocked */ }
   const pos = await new Promise((ok, no) => navigator.geolocation ? navigator.geolocation.getCurrentPosition(ok, no, { maximumAge: 36e5, timeout: 8000 }) : no(new Error("no geolocation")));
+  if (!allowed()) throw new Error("weather switched off"); // turned off while the browser was finding the location
   const lat = pos.coords.latitude.toFixed(2), lon = pos.coords.longitude.toFixed(2); // ~1km: enough for weather
   const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=1`);
   if (!r.ok) throw new Error("weather");
@@ -132,7 +133,7 @@ const W = {
   },
   money({ records, now }) {
     const m = moneyOf(records, { now }), week = records.filter((r) => r.type === "bill" && r.status !== "done" && r.due && Date.parse(r.due) - now < 7 * DAY).reduce((a, r) => a + Number(r.amount || 0), 0);
-    const any = m.spent || week || m.balance != null || m.monthlySubs;
+    const any = m.spent || week || m.billsLeft || m.balance != null || m.monthlySubs;
     return { icon: "coins", metric: gbp(m.spent || 0), metricLabel: "spent this month", state: any ? "ready" : "empty", empty: "Add an account or import a bank statement to see this.",
       body: `<div class="l-stats"><div><b>${gbp(week)}</b><span>bills this week</span></div><div><b>${gbp(m.billsLeft)}</b><span>bills left this month</span></div><div><b>${gbp(m.monthlySubs)}</b><span>subscriptions a month</span></div>${m.endOfMonth != null ? `<div><b>${gbp(m.endOfMonth)}</b><span>end of month <span class="l-tag est">Estimate</span></span></div>` : ""}</div>
         ${m.unusual.length ? `<p class="sub">${statusHtml("caution")} Unusual: ${m.unusual.map((r) => `${esc(r.title)} ${gbp(r.amount)}`).join(", ")}</p>` : ""}${m.waste.length ? `<p class="sub">${statusHtml("info")} Not used lately: ${m.waste.map((r) => esc(r.title)).join(", ")}</p>` : ""}`, foot: "Private: never sent to an AI." };
@@ -228,7 +229,7 @@ export async function renderDashboard({ view, ctx, captureBar, wireCapture, plan
   const data = { now, s, free, brief, rad, mood, habits, applied, pending, ans: view.dataset.ask || "", enabled, records: recs, todayBlocks, bal, trip, deckHtml };
   // two columns on a wide screen: the briefing and execution zones left, the rest right; the deck spans
   const left = new Set(["today", "briefing", "next", "nextup", "plan"]);
-  const draw = (list) => list.map((w, i) => drawWidget(w, data, { editing, i: shown.indexOf(w), total: shown.length })).join("");
+  const draw = (list) => list.map((w, i) => drawWidget(w, data, { editing, i, total: list.length })).join(""); // arrows within the column
   const deckW = shown.find((w) => w.id === "deck"), rest = shown.filter((w) => w.id !== "deck");
   const colA = rest.filter((w) => left.has(w.id) || w.pinned), colB = rest.filter((w) => !colA.includes(w));
   const hidden = layout.filter((w) => w.hidden);
@@ -251,7 +252,7 @@ export async function renderDashboard({ view, ctx, captureBar, wireCapture, plan
   wireLocked(view, ctx);
   wireVoice(view, "#l-ask-v", view.querySelector("#l-ask input"));
   wireWidgets({ view, ctx, layout, pending, free, planWeek, lighten });
-  if (s.weather && s.connectors?.weather !== false) weather().then((x) => { const el = view.querySelector("#l-wx"); if (el) el.innerHTML = `${esc(WX(x.code))}, ${x.t}° · high ${x.hi}°, low ${x.lo}°${x.rain >= 40 ? ` · ${x.rain}% chance of rain: take a coat` : ""}`; }).catch(() => { const el = view.querySelector("#l-wx"); if (el) el.textContent = "Weather unavailable (location off, or offline)."; });
+  if (s.weather && s.connectors?.weather !== false) weather(() => ctx.settings().weather && ctx.settings().connectors?.weather !== false).then((x) => { const el = view.querySelector("#l-wx"); if (el) el.innerHTML = `${esc(WX(x.code))}, ${x.t}° · high ${x.hi}°, low ${x.lo}°${x.rain >= 40 ? ` · ${x.rain}% chance of rain: take a coat` : ""}`; }).catch(() => { const el = view.querySelector("#l-wx"); if (el) el.textContent = "Weather unavailable (location off, or offline)."; });
 }
 
 function wireWidgets({ view, ctx, layout, pending, free, planWeek, lighten }) {
@@ -270,7 +271,8 @@ function wireWidgets({ view, ctx, layout, pending, free, planWeek, lighten }) {
     e.preventDefault(); const id = b.closest("[data-wid]").dataset.wid, w = layout.find((x) => x.id === id);
     const op = b.dataset.w;
     // past the next widget you can see (hidden ones in between don't count), within the same column
-    if (op === "up" || op === "down") { const vis = [...view.querySelectorAll(".lw-slot")].map((x) => x.dataset.wid).filter((x) => x !== "deck"), at = vis.indexOf(id), other = vis[at + (op === "up" ? -1 : 1)]; if (id === "deck" || !other) return; const rest = layout.filter((x) => x.id !== id), j = rest.findIndex((x) => x.id === other); save(moveWidget(layout, id, op === "up" ? j : j + 1)); }
+    // within the column it's drawn in, past the next widget you can see there
+    if (op === "up" || op === "down") { const col = b.closest(".life-col"), vis = [...(col || view).querySelectorAll(".lw-slot")].map((x) => x.dataset.wid).filter((x) => x !== "deck"), at = vis.indexOf(id), other = vis[at + (op === "up" ? -1 : 1)]; if (id === "deck" || !other) return; const rest = layout.filter((x) => x.id !== id), j = rest.findIndex((x) => x.id === other); save(moveWidget(layout, id, op === "up" ? j : j + 1)); }
     else if (op === "size") save(cycleSize(layout, id));
     else if (op === "pin") save(patchWidget(layout, id, { pinned: !w.pinned }));
     else if (op === "hide") save(patchWidget(layout, id, { hidden: true }), { undoable: true });
@@ -307,11 +309,13 @@ function wireWidgets({ view, ctx, layout, pending, free, planWeek, lighten }) {
       openModal({ title: "Gradify won't do this on its own", body: `<p class="gx-confirm">“${esc(h.rule.name)}” would ${esc(ACTIONS[h.action]?.label.toLowerCase() || "act")}. Sending messages, moving money and deleting records are always yours to do.${h.action === "message" ? " Gradify can open a draft in your email app for you to check and send, or" : " Gradify can"} make you a task to do it yourself.</p>`, actions: [{ label: "Not now", value: false }, ...(h.action === "message" || pl.draft ? [{ label: "Open a draft", run: () => { const d = draftMessage({ to: h.rec?.title || "", about: h.title || h.rule.name, from: ctx.settings().prefs?.name || "" }); ctx.addFired([key]); location.href = d.href; } }] : []), { label: "Make me a task", primary: true, run: () => { ctx.repo.save({ type: "task", domain: h.rec?.domain || "time", title: h.title || h.rec?.title || h.rule.name, links: h.rec?.id ? [{ to: h.rec.id, rel: "about" }] : [], source: "rule" }, { who: "suggestion" }); ctx.addFired([key]); ctx.rerender(); } }] });
       return;
     }
-    for (const sv of pl.saves || []) ctx.repo.save(sv, { who: "suggestion", what: h.rule.name });
-    if (pl.schedule) await ctx.schedule(pl.schedule);
+    try { for (const sv of pl.saves || []) ctx.repo.save(sv, { who: "suggestion", what: h.rule.name }); } catch (x) { ctx.say(x.message); return; }
+    // still on offer if the plan couldn't be changed (nothing scheduled), so it can be tried again
+    if (pl.schedule?.length) { const res = await ctx.schedule(pl.schedule); if (!res.made.length) return; }
     if (pl.lighten) await lighten(ctx);
-    if (pl.review) location.hash = "#/lifereview";
-    ctx.addFired([key]); haptic("success"); ctx.rerender();
+    for (const n of pl.notices || []) notifyLife({ key: n.key || `life-rule-${key}`, kind: "deadline", cat: "info", title: n.title || h.rule.name, body: n.body || "", href: n.href || "app.html#/life" });
+    ctx.addFired([key]); haptic("success");
+    if (pl.review) location.hash = "#/lifereview"; else ctx.rerender();
   }));
 }
 

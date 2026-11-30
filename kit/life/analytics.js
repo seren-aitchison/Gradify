@@ -20,14 +20,16 @@ const DAY = 864e5;
 const live = (rs) => rs.filter((r) => !r.archived);
 const mean = (xs) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
 const sd = (xs) => { const m = mean(xs); return xs.length > 1 ? Math.sqrt(mean(xs.map((x) => (x - m) ** 2))) : 0; };
-const monthKey = (t) => new Date(t).toISOString().slice(0, 7);
+const monthKey = (t) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`; }; // local month
 const ESSENTIAL = /\b(rent|mortgage|council|tax|energy|gas|electric|water|insurance|tesco|sainsbury|asda|aldi|lidl|morrisons|co-?op|pharmacy|tfl|rail|bus|phone|broadband|nursery)\b/i;
 
 export function timeByArea(blocks, records, { weeks = 4, now = new Date() } = {}) {
-  const byId = new Map(records.map((r) => [r.id, r])), out = [];
+  // a saved plan block keeps only its own columns: its Life record is found through the record's extra.blockId
+  const byId = new Map(records.map((r) => [r.id, r])), byBlock = new Map(records.filter((r) => r.extra?.blockId != null).map((r) => [String(r.extra.blockId), r])), out = [];
+  const back = (n) => { const d = new Date(now); d.setDate(d.getDate() - n); return dayKey(d); };
   for (let w = weeks - 1; w >= 0; w--) {
-    const from = dayKey(+new Date(now) - (w * 7 + 6) * DAY), to = dayKey(+new Date(now) - w * 7 * DAY), row = { from, to, areas: {} };
-    for (const b of blocks) if (b.day >= from && b.day <= to) { const d = b.cal === "life" ? (byId.get(b.life)?.domain || b.domain || "time") : b.cal === "study" || !b.cal ? "education" : "time"; row.areas[d] = (row.areas[d] || 0) + Math.max(0, b.end_min - b.start_min); }
+    const from = back(w * 7 + 6), to = back(w * 7), row = { from, to, areas: {} };
+    for (const b of blocks) if (b.day >= from && b.day <= to) { const d = b.cal === "life" ? (byBlock.get(String(b.id))?.domain || byId.get(b.life)?.domain || b.domain || "time") : b.cal === "study" || !b.cal ? "education" : "time"; row.areas[d] = (row.areas[d] || 0) + Math.max(0, b.end_min - b.start_min); }
     out.push(row);
   }
   return out;
@@ -51,14 +53,14 @@ export function completion(records, { days = 28, now = new Date() } = {}) {
 }
 
 export function money(records, { now = new Date() } = {}) {
-  const rs = live(records), tx = rs.filter((r) => r.type === "transaction" && r.amount != null && !r.extra?.income); // income isn't spending
+  const rs = live(records), tx = rs.filter((r) => r.type === "transaction" && r.amount != null && !r.extra?.income && (!r.extra?.currency || r.extra.currency === "GBP")); // income isn't spending; totals are in pounds
   const months = {}; for (const r of tx) { const k = monthKey(r.created); months[k] = (months[k] || 0) + Number(r.amount); }
   const cats = {}; const ess = { essential: 0, discretionary: 0 };
   const thisMonth = monthKey(now);
   for (const r of tx.filter((x) => monthKey(x.created) === thisMonth)) { const c = r.tags[0] || r.title.split(/\s+/)[0].toLowerCase(); cats[c] = (cats[c] || 0) + Number(r.amount); ess[ESSENTIAL.test(r.title) || r.tags.includes("essential") ? "essential" : "discretionary"] += Number(r.amount); }
   const spent = months[thisMonth] || 0, d = new Date(now), dim = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate();
   const projected = d.getDate() > 3 ? Math.round((spent / d.getDate()) * dim * 100) / 100 : null;
-  const billsLeft = rs.filter((r) => r.type === "bill" && r.status !== "done" && r.due && monthKey(r.due) === thisMonth).reduce((a, r) => a + Number(r.amount || 0), 0);
+  const billsLeft = rs.filter((r) => r.type === "bill" && r.status !== "done" && (!r.extra?.currency || r.extra.currency === "GBP") && r.due && monthKey(r.due) === thisMonth).reduce((a, r) => a + Number(r.amount || 0), 0);
   const balance = rs.filter((r) => r.type === "account" && r.amount != null).reduce((a, r) => a + Number(r.amount), 0);
   const income = rs.filter((r) => r.type === "transaction" && r.extra?.income && monthKey(r.created) === thisMonth).reduce((a, r) => a + Number(r.amount), 0);
   // unusual: more than mean + 2.5 sd of the last 90 days' payments
@@ -91,11 +93,11 @@ export function busyWeeks(blocks, prefs, { now = new Date(), weeks = 4 } = {}) {
   for (let w = 0; w < weeks; w++) {
     let committed = 0, free = 0; const heavy = [];
     for (let i = 0; i < 7; i++) {
-      const key = dayKey(+new Date(now) + (w * 7 + i) * DAY), day = blocks.filter((b) => b.day === key && b.end_min - b.start_min < 1440);
+      const key = (() => { const d = new Date(now); d.setDate(d.getDate() + w * 7 + i); return dayKey(d); })(), day = blocks.filter((b) => b.day === key && b.end_min - b.start_min < 1440);
       const c = day.reduce((a, b) => a + (b.end_min - b.start_min), 0); committed += c; free += freeMinutes(key, blocks, prefs);
       if (c > 9 * 60) heavy.push(key);
     }
-    out.push({ week: w, from: dayKey(+new Date(now) + w * 7 * DAY), committedH: Math.round(committed / 6) / 10, freeH: Math.round(free / 6) / 10, overloadedDays: heavy, status: heavy.length >= 2 || committed > 50 * 60 ? "critical" : heavy.length ? "caution" : "ok", estimate: true });
+    out.push({ week: w, from: (() => { const d = new Date(now); d.setDate(d.getDate() + w * 7); return dayKey(d); })(), committedH: Math.round(committed / 6) / 10, freeH: Math.round(free / 6) / 10, overloadedDays: heavy, status: heavy.length >= 2 || committed > 50 * 60 ? "critical" : heavy.length ? "caution" : "ok", estimate: true });
   }
   return out;
 }

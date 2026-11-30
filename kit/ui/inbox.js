@@ -57,7 +57,7 @@ export function clearInbox() { memory = null; live = []; for (const k of [KEY, S
 const minuteNow = () => { const d = new Date(); return d.getHours() * 60 + d.getMinutes(); };
 // studying: a lesson, a review or a quiz is open, focus mode is on, or Gradify Life's Focus Mode (#/focus) is open.
 // Only important things interrupt then
-const studying = () => /#\/(lesson|study|review|focus|target|tools\/quiz|tools\/cards\/[^/]+\/review)/.test(location.hash) || document.documentElement.classList.contains("co-reading") || document.documentElement.dataset.aFocus === "on" || document.documentElement.classList.contains("life-focus");
+const studying = () => /#\/(lesson|study|review|target|tools\/quiz|tools\/cards\/[^/]+\/review)/.test(location.hash) || document.documentElement.classList.contains("co-reading") || document.documentElement.dataset.aFocus === "on" || document.documentElement.classList.contains("life-focus"); // Life Focus: only while a session is open
 function maybePop(it) {
   // points, levels and streaks hidden (the reading panel): achievements wait quietly in the centre, never pop up
   if (it.kind === "progress" && document.documentElement.dataset.aGame === "hide") return;

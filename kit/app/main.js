@@ -289,6 +289,8 @@ function decorate(root) {
   // by characters, not UTF-16 units, so an emoji is never cut in half (that would make encodeURIComponent throw)
   if (shared) { try { history.replaceState(null, "", `${location.pathname}#/lifeinbox?add=${encodeURIComponent(Array.from(shared).slice(0, 500).join(""))}`); } catch { /* unreadable share: ignore it */ } } }
 async function route() {
+  // every navigation gets a number: work started for an earlier screen (a slow Life render) checks it before writing
+  globalThis.__gradifyRoute = (globalThis.__gradifyRoute || 0) + 1;
   // #/name/arg/…: each view gets its first argument, and any further parts of the route (#/goal/edit/<id>)
   // a query after the route (#/new?x=1) is not part of it
   const [name, arg, ...more] = (location.hash.replace(/^#\/?/, "").split("?")[0] || "today").split("/");
@@ -311,6 +313,8 @@ async function route() {
   // Google sign-in is offered only when the project has it switched on (see authProviders in kit/data/store.js)
   if (view.querySelector("#google, #save-google")) authProviders().then((p) => { if (!p.google) view.querySelectorAll("#google, #save-google").forEach((b) => { b.hidden = true; }); });
   view.focus({ preventScroll: true });
+  // "q" (capture into Life) from another screen: focus the capture box once this route has finished, if it's still the one asked for
+  if (globalThis.__lifeFocusCapture && globalThis.__lifeFocusCapture === location.hash.split("?")[0]) { globalThis.__lifeFocusCapture = null; view.querySelector(".l-cap input")?.focus(); }
   scrollTo(0, 0);
 }
 

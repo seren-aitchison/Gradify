@@ -132,7 +132,11 @@ export function createRepo(backend, { now = () => Date.now(), historyCap = 300 }
   const slim = (r) => (r ? { ...r, log: (r.log || []).slice(-60), notes: String(r.notes || "").slice(0, 1500), ...(String(r.notes || "").length > 1500 || (r.log || []).length > 60 ? { truncated: true } : {}) } : null);
   function record(entry) {
     const at = new Date(now()).toISOString(), key = `_h${now().toString(36)}${(n++).toString(36)}`;
-    backend.put(key, { at, n, key, ...entry, before: slim(entry.before) });
+    let value = { at, n, key, ...entry, before: slim(entry.before) };
+    // one history entry must fit the account's 16 KB per-entry limit (or it would hold up syncing): a big copy is
+    // replaced by a marked stub, which rollback refuses rather than deleting the record
+    if (JSON.stringify(value).length > 14000) value = { ...value, before: value.before ? { id: value.before.id, title: String(value.before.title || "").slice(0, 200), domain: value.before.domain, truncated: true } : null };
+    backend.put(key, value);
     const all = backend.list().filter((e) => String(e.key).startsWith("_h"));
     if (all.length > historyCap) all.map((e) => e.value).sort((a, b) => a.at.localeCompare(b.at)).slice(0, all.length - historyCap).forEach((v) => backend.del(v.key));
   }
@@ -183,7 +187,7 @@ export function createRepo(backend, { now = () => Date.now(), historyCap = 300 }
       // and their history, so nothing in the area can be rolled back or read again
       const ids = new Set(gone.map((r) => r.id));
       for (const e of backend.list()) if (String(e.key).startsWith("_h") && (e.value?.domain === domain || ids.has(e.value?.id))) backend.del(e.key);
-      for (let i = undoStack.length - 1; i >= 0; i--) if (ids.has(undoStack[i].id)) undoStack.splice(i, 1);
+      for (let i = undoStack.length - 1; i >= 0; i--) if (ids.has(undoStack[i].id) || undoStack[i].before?.domain === domain) undoStack.splice(i, 1);
       record({ who: "you", what: `erased ${gone.length} records`, id: "", title: domain, domain });
       return gone.length;
     },
