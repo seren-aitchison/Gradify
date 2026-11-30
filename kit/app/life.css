@@ -255,3 +255,4 @@ html[data-life-calm="1"] .life-page .glass { backdrop-filter: none; -webkit-back
 .l-stackbar { display: flex; height: 12px; border-radius: 999px; overflow: hidden; background: rgba(var(--ink-rgb), .06); }
 .l-stackbar i { display: block; height: 100%; }
 .l-key { display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: var(--hue); margin: 0 4px 0 10px; vertical-align: middle; }
+.l-wsel { font: inherit; font-size: 12px; padding: 4px 8px; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--fg); }

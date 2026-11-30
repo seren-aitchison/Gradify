@@ -48,6 +48,7 @@ export function radar(records, { now = new Date(), horizon = 30 } = {}) {
     if (r.kind === "actionable" && open(r) && (r.cutoff || r.due)) push(r, r.type === "bill" ? "bill" : "due", r.cutoff || r.due, r.type === "bill" ? `${r.amount != null ? `${gbp(r.amount)} ` : ""}due ${when(daysTo(r.cutoff || r.due, now))}` : `Due ${when(daysTo(r.cutoff || r.due, now))}`);
     if (r.renews) push(r, "renewal", r.renews, `Renews ${when(daysTo(r.renews, now))}${r.amount != null ? ` at ${gbp(r.amount)}` : ""}: still want it?`);
     if (r.expires) push(r, "expiry", r.expires, `Expires ${when(daysTo(r.expires, now))}`);
+    if (r.extra?.returnBy && open(r)) push(r, "return", r.extra.returnBy, `Return by ${when(daysTo(r.extra.returnBy, now))} for a refund`);
     if (r.type === "person" && r.birthday) { const b = nextBirthday(r.birthday, now); if (b) push(r, "birthday", b, `Birthday ${when(daysTo(b, now))}`); }
     if (r.type === "item" && r.stock != null && r.stock <= (r.extra?.low ?? 1)) out.push({ id: r.id, title: r.title, domain: r.domain, kind: "stock", days: 0, status: r.stock <= 0 ? "caution" : "info", line: r.stock <= 0 ? "Run out: on the shopping list?" : "Running low" });
     if ((r.kind === "temporal") && r.start && daysTo(r.start, now) >= 0) push(r, "event", r.start, `${new Date(r.start).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" })}, ${new Date(r.start).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}`);

@@ -455,3 +455,63 @@ test("with encryption on, the history of a private record is sealed too, and con
   const again = await unlockKeyring(s.kr, "correct horse battery staple"), sb2 = secureBackend(inner); await sb2.unlock(again);
   assert.equal(createRepo(sb2).get("m2").title, "Debt plan");
 });
+
+import { budgets, emergencyFund, netWorth, debtPayoff, payoffPlan, splitBalances, meterUsage, rooms, intake, travelBlocks, travelClashes, leaveBy, TEMPLATES, fromTemplate, toTemplate, widgetRecords, connectorHealth, logImport } from "../kit/life/depth.js";
+test("money in depth: budgets with rollover, emergency fund, net worth, debt payoff and the avalanche", () => {
+  const last = new Date(2026, 9, 10).getTime(), now = +NOW;
+  const recs = [rec({ id: "b", type: "budget", domain: "finance", title: "Groceries", amount: 200, extra: { rollover: true } }),
+    makeRecord({ type: "transaction", domain: "finance", title: "Tesco groceries", amount: 150 }, { now: last }),
+    makeRecord({ type: "transaction", domain: "finance", title: "Tesco groceries", amount: 120 }, { now: now - 864e5 }),
+    rec({ type: "account", domain: "finance", title: "Emergency savings", amount: 1500, tags: ["emergency"] }), rec({ type: "account", domain: "finance", title: "Current", amount: 500 }),
+    rec({ id: "c", type: "debt", domain: "finance", title: "Credit card", amount: 1000, extra: { rate: 24, payment: 100 } }), rec({ id: "l", type: "debt", domain: "finance", title: "Loan", amount: 2000, extra: { rate: 5, payment: 100 } })];
+  const [b] = budgets(recs, { now: NOW }); assert.equal(b.rolled, 50); assert.equal(b.limit, 250); assert.equal(b.spent, 120); assert.equal(b.left, 130);
+  assert.ok(emergencyFund(recs, { now: NOW }).months > 0);
+  assert.deepEqual(netWorth(recs), { assets: 2000, debts: 3000, net: -1000 });
+  const p = debtPayoff(recs.find((r) => r.id === "c")); assert.equal(p.months, 12); assert.ok(p.interest > 100 && p.interest < 140);
+  assert.equal(debtPayoff({ amount: 1000, extra: { rate: 24, payment: 10 } }).months, null);
+  const plan = payoffPlan(recs, { extra: 50 }); assert.equal(plan.order[0].id, "c"); assert.ok(plan.months > 0 && plan.order[0].clearedIn < plan.order[1].clearedIn);
+});
+test("shared costs settle in the fewest payments", () => {
+  const s = splitBalances([{ who: "Ana", amount: 90 }, { who: "Ben", amount: 30 }], ["Ana", "Ben", "Cat"]);
+  assert.deepEqual(s.balances, { Ana: 50, Ben: -10, Cat: -40 });
+  assert.deepEqual(s.payments, [{ from: "Cat", to: "Ana", amount: 40 }, { from: "Ben", to: "Ana", amount: 10 }]);
+  assert.deepEqual(splitBalances([{ who: "Ana", amount: 20, for: ["Ben"] }]).payments, [{ from: "Ben", to: "Ana", amount: 20 }]);
+});
+test("home and health in depth: meter usage, rooms, water and caffeine", () => {
+  const m = [0, 10, 20].map((d, i) => rec({ type: "meter", domain: "home", title: "Electric", value: [1000, 1080, 1180][i], start: new Date(2026, 10, 1 + d).toISOString(), extra: { utility: "Electricity" } }));
+  const u = meterUsage(m)[0]; assert.equal(u.perDay, 10); assert.equal(u.change, 25);
+  const rm = rooms([rec({ type: "item", title: "Sofa", amount: 400, extra: { room: "Lounge" } }), rec({ type: "item", title: "Kettle" })]);
+  assert.deepEqual(rm.map((x) => [x.room, x.value]), [["Lounge", 400], ["Not in a room yet", 0]]);
+  const w = intake([1, 2, 1].map((v) => makeRecord({ type: "water", domain: "health", value: v }, { now: +NOW })), "water", { now: NOW }); assert.equal(w.today, 4); assert.equal(w.week.length, 7);
+});
+test("travel time: busy before and after events, clashes, when to leave", () => {
+  const a = rec({ id: "a", type: "appointment", title: "Dentist", start: new Date(2026, 11, 1, 10).toISOString(), mins: 30, extra: { travel: 20 } });
+  const b = rec({ id: "b", type: "event", title: "Lunch", start: new Date(2026, 11, 1, 10, 45).toISOString(), extra: { travel: 15 } });
+  const tb = travelBlocks([a]); assert.equal(tb.length, 2); assert.equal(tb[0].start_min, 580); assert.equal(tb[1].start_min, 630); assert.equal(tb[1].end_min, 650);
+  assert.equal(travelClashes([a, b])[0].status, "caution");
+  assert.equal(new Date(leaveBy(a)).getMinutes(), 40);
+});
+test("templates, widget data sources and connection health", () => {
+  const t = fromTemplate(TEMPLATES.find((x) => x.id === "t-move"), { now: NOW }); assert.equal(t.type, "project"); assert.ok(t.extra.checklist.every((c) => !c.done));
+  const mine = toTemplate(rec({ title: "Gym bag", extra: { checklist: [{ text: "Towel", done: true }] } }), "Gym"); assert.equal(fromTemplate(mine).extra.checklist[0].done, false);
+  const recs = [rec({ domain: "home", title: "Soon", due: new Date(2026, 11, 2).toISOString() }), rec({ domain: "home", title: "Later", due: new Date(2027, 2, 1).toISOString() }), rec({ domain: "time", title: "Other" })];
+  assert.deepEqual(widgetRecords(recs, { area: "home", days: 7, now: NOW }).map((r) => r.title), ["Soon"]);
+  const log = logImport({}, "bank", { found: 10, added: 8 });
+  assert.equal(connectorHealth(log, { now: new Date() })[0].status, "ok");
+  assert.equal(connectorHealth(logImport({}, "bank", { found: 0, added: 0, error: "No date column" }))[0].status, "critical");
+});
+test("health logging commands and delivery emails", () => {
+  assert.equal(interpret("log 8,000 steps").record.value, 8000);
+  assert.equal(interpret("log resting heart rate 62").record.type, "heartrate");
+  assert.equal(interpret("log 2 glasses of water").record.value, 2);
+  assert.equal(interpret("log headache 4").record.type, "symptom");
+  const [o] = fromEmail("Subject: Your order has been dispatched\nOn its way with DPD. Tracking number: 15501234567890. Arriving Thursday. Return within 30 days.", { now: NOW });
+  assert.equal(o.type, "order"); assert.equal(o.extra.carrier, "DPD"); assert.equal(o.extra.tracking, "15501234567890"); assert.ok(o.extra.returnBy);
+  const r = radar([rec({ id: "o", type: "order", title: "Shoes", extra: { returnBy: new Date(2026, 11, 3).toISOString() } })], { now: NOW });
+  assert.ok(r.some((x) => x.kind === "return"));
+});
+test("capture finds a place in an event (and leaves times alone)", () => {
+  const p = parseCapture("Dinner with Sam friday 7pm at Dishoom Kings Cross", { now: NOW });
+  assert.equal(p.place, "Dishoom Kings Cross"); assert.equal(p.title, "Dinner with Sam");
+  assert.equal(parseCapture("meet Jo at 9 tomorrow", { now: NOW }).place, undefined);
+});

@@ -182,9 +182,12 @@ export function parseCapture(raw, { now = new Date() } = {}) {
   // a line that's only a prerequisite ("birthday card for Sue, Friday 2pm") is about the moment, not a task at it:
   // the moment becomes an event and the work becomes the prerequisite
   const isPrereqOnly = prerequisites.length && /\b(card|gift|present)\b/i.test(text);
+  // "… at Dishoom Kings Cross", "… in Leeds": a place, when the words after "at" or "in" are capitalised (not "at 9")
+  const at = ["event", "booking", "appointment"].includes(type) && !isPrereqOnly ? title.match(/\s+(?:at|in)\s+((?:the\s+)?[A-Z][\w'’&.-]*(?:\s+(?:[A-Z][\w'’&.-]*|of|on|the|&))*)\s*$/) : null;
   return {
     raw: text,
-    title: isPrereqOnly ? occasion(text) : title,
+    place: at ? at[1] : undefined,
+    title: isPrereqOnly ? occasion(text) : at ? title.slice(0, at.index).trim() : title,
     domain: isPrereqOnly ? "relationships" : domain,
     type: isPrereqOnly ? "event" : type,
     due: anchor && !["event", "booking", "appointment"].includes(isPrereqOnly ? "event" : type) ? anchor.toISOString() : null,

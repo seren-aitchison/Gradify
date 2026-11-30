@@ -16,6 +16,7 @@ import { createRepo, lifeBackend } from "../life/model.js";
 import { permsOf, visible } from "../life/privacy.js";
 import { STARTER_RULES } from "../life/automation.js";
 import { planItems, toBlockRow, dayKey, prefsOf, freeMinutes } from "../life/schedule.js";
+import { travelBlocks } from "../life/depth.js";
 import { secureBackend, unlockKeyring, createKeyring, changePassphrase, shredArea } from "../life/crypto.js";
 
 const DAY = 864e5;
@@ -27,7 +28,7 @@ export function lifeStyles() {
 }
 
 export const DEFAULT_SETTINGS = Object.freeze({ setup: false, perms: {}, prefs: {}, baseline: {}, dashboard: null, stated: {}, mode: "normal", aiOn: false, lastReview: null, receipts: [],
-  layout: null, preset: "balanced", notify: {}, a11y: {}, views: [], e2ee: false, lockAfter: 10, weather: false, consent: {}, connectors: {}, lastBackup: null, bioLock: null });
+  layout: null, preset: "balanced", notify: {}, a11y: {}, views: [], e2ee: false, lockAfter: 10, weather: false, consent: {}, connectors: {}, lastBackup: null, bioLock: null, imports: {}, templates: [] });
 
 // One secure backend for the session: private records are sealed with per-area keys (kit/life/crypto.js) once
 // end-to-end encryption is on, and stay readable only while unlocked. History entries about a private record are
@@ -67,7 +68,10 @@ export function lifeContext({ store, toast, rerender }) {
   const bioLocked = () => Boolean(settings().bioLock) && !bio.ok;
   const records = () => visible(repo.all(), settings().perms).filter((r) => !bioLocked() || !isSensitive(r.domain));
   async function blocks(days = 14, back = 7) {
-    try { return await store.listBlocks(dayKey(Date.now() - back * DAY), dayKey(Date.now() + days * DAY)); } catch { return []; }
+    const from = dayKey(Date.now() - back * DAY), to = dayKey(Date.now() + days * DAY);
+    // travel to and from events is busy time too (never saved: worked out from each event's travel time)
+    const travel = travelBlocks(records()).filter((b) => b.day >= from && b.day <= to);
+    try { return [...(await store.listBlocks(from, to)), ...travel]; } catch { return travel; }
   }
   const prefs = () => prefsOf(settings().prefs);
   const say = (msg, opts) => toast(esc(msg), opts);
@@ -178,14 +182,18 @@ const FIELDS = {
   birthday: ["Birthday (MM-DD)", "text"], every: ["Keep in touch every … days", "number"], expires: ["Expires", "date"], renews: ["Renews", "date"],
   stock: ["How many left", "number"], warranty: ["Warranty ends", "date"], target: ["Target", "number"], value: ["Value", "number"], when: ["When", "datetime-local"],
   minimum: ["Smallest version that still counts", "text"], wears: ["Times worn", "number"], priority: ["Priority", "priority"], load: ["Effort", "load"],
+  rate: ["Interest rate (APR %)", "number"], payment: ["Monthly payment (£)", "number"], utility: ["Meter", "utility"], carrier: ["Courier", "text"], tracking: ["Tracking number", "text"],
+  returnBy: ["Return by", "date"], opened: ["Opened", "date"], pao: ["Use within (months of opening)", "number"], travel: ["Travel time each way (minutes)", "number"], room: ["Room", "text"],
 };
 const local = (iso, type) => { if (!iso) return ""; const d = new Date(iso), p = (n) => String(n).padStart(2, "0"); const day = `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; return type === "date" ? day : `${day}T${p(d.getHours())}:${p(d.getMinutes())}`; };
-const fieldVal = (r, f) => (f === "warranty" ? r.expires : f === "when" ? (r.start || (r.created ? new Date(r.created).toISOString() : null)) : f === "minimum" || f === "wears" ? r.extra?.[f] : r[f]);
+const EXTRA_FIELDS = ["room", "minimum", "wears", "rate", "payment", "utility", "carrier", "tracking", "returnBy", "opened", "pao", "travel"];
+const fieldVal = (r, f) => (f === "warranty" ? r.expires : f === "when" ? (r.start || (r.created ? new Date(r.created).toISOString() : null)) : EXTRA_FIELDS.includes(f) ? r.extra?.[f] : r[f]);
 function fieldHtml(f, r) {
   const [label, kind] = FIELDS[f] || [f, "text"], v = fieldVal(r, f);
   if (kind === "recur") return `<label>${label}<select name="recur"><option value="">Doesn't repeat</option>${["daily", "weekdays", "weekly", "fortnightly", "monthly", "yearly"].map((x) => `<option ${r.recur === x ? "selected" : ""}>${x}</option>`).join("")}</select></label>`;
   if (kind === "priority") return `<label>${label}<select name="priority">${[[1, "Most important"], [2, "High"], [3, "Normal"], [4, "Low"]].map(([n, l]) => `<option value="${n}" ${r.priority === n ? "selected" : ""}>${l}</option>`).join("")}</select></label>`;
   if (kind === "load") return `<label>${label}<select name="load">${[["low", "Light"], ["medium", "Medium"], ["high", "Hard thinking"]].map(([n, l]) => `<option value="${n}" ${r.load === n ? "selected" : ""}>${l}</option>`).join("")}</select></label>`;
+  if (kind === "utility") return `<label>${label}<select name="utility">${["Electricity", "Gas", "Water"].map((x) => `<option ${v === x ? "selected" : ""}>${x}</option>`).join("")}</select></label>`;
   if (kind === "textarea") return `<label class="wide">${label}<textarea name="${f}">${esc(v || "")}</textarea></label>`;
   const val = kind === "datetime-local" || kind === "date" ? local(v, kind) : v ?? "";
   return `<label>${label}<input name="${f}" type="${kind}" ${kind === "number" ? 'step="any" inputmode="decimal"' : ""} value="${esc(val)}"></label>`;
@@ -215,7 +223,11 @@ export function readForm(root, base = {}) {
   if (get("when")) { const v = isoOf("when"); out.start = v; if (v && TYPES[out.type]?.kind === "metric") out.created = Date.parse(v); }
   for (const f of ["mins", "amount", "every", "stock", "target", "value", "priority"]) if (get(f)) out[f] = val(f) === "" ? null : Number(val(f));
   for (const f of ["place", "ref", "why", "birthday", "recur", "load"]) if (get(f)) out[f] = val(f) || null;
-  for (const f of ["minimum", "wears"]) if (get(f)) out.extra[f] = val(f);
+  for (const f of ["minimum", "wears", "carrier", "tracking", "utility", "room"]) if (get(f)) out.extra[f] = val(f);
+  for (const f of ["rate", "payment", "pao", "travel"]) if (get(f)) out.extra[f] = val(f) === "" ? null : Number(val(f));
+  for (const f of ["returnBy", "opened"]) if (get(f)) out.extra[f] = val(f) ? new Date(`${val(f)}T12:00`).toISOString() : null;
+  // a product's expiry follows from when it was opened and how long it lasts open
+  if (out.type === "product" && out.extra.opened && out.extra.pao) { const d = new Date(out.extra.opened); d.setMonth(d.getMonth() + out.extra.pao); out.expires = d.toISOString(); }
   return out;
 }
 
@@ -242,7 +254,9 @@ export function addDialog(ctx, { domain = "time", type } = {}) {
 
 /** one click handler for the actions every Life list offers (data-life="done | schedule | archive | delete | …") */
 export function wireLife(root, ctx) {
-  root.addEventListener("click", async (e) => {
+  // the app's #view outlives each screen, so one handler at a time: a second would run every action twice
+  if (root._lifeClick) root.removeEventListener("click", root._lifeClick);
+  root.addEventListener("click", root._lifeClick = async (e) => {
     const b = e.target.closest("[data-life]"); if (!b) return;
     const id = b.closest("[data-id]")?.dataset.id || b.dataset.id, r = id ? ctx.repo.get(id) : null, act = b.dataset.life;
     if (act === "add") { e.preventDefault(); addDialog(ctx, { domain: b.dataset.domain, type: b.dataset.type }); return; }

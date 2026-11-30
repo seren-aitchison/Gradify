@@ -21,6 +21,11 @@ export function interpret(raw, { now = new Date() } = {}) {
     const t = m[1], n = Number((t.match(/(\d+(?:\.\d+)?)/) || [])[1]);
     if (/\bsleep|slept\b/i.test(t)) return { intent: "log", record: { type: "sleep", domain: "health", title: "Sleep", value: n || null, private: true }, say: `Logged ${n}h sleep.` };
     if (/\b(weigh|kg)\b/i.test(t)) return { intent: "log", record: { type: "weight", domain: "health", title: "Weight", value: n || null, private: true }, say: `Logged ${n}kg.` };
+    if (/\bsteps?\b/i.test(t)) return { intent: "log", record: { type: "steps", domain: "health", title: "Steps", value: Number(String(t).replace(/,/g, "").match(/(\d+)/)?.[1]) || null, private: true }, say: "Logged your steps." };
+    if (/\b(heart ?rate|bpm|pulse)\b/i.test(t)) return { intent: "log", record: { type: "heartrate", domain: "health", title: "Resting heart rate", value: n || null, private: true }, say: `Logged ${n} bpm.` };
+    if (/\bwater\b/i.test(t)) return { intent: "log", record: { type: "water", domain: "health", title: "Water", value: n || 1, private: true }, say: `Logged ${n || 1} glass${(n || 1) === 1 ? "" : "es"} of water.` };
+    if (/\b(coffee|tea|caffeine|espresso|energy drink)\b/i.test(t)) return { intent: "log", record: { type: "caffeine", domain: "health", title: "Caffeine", value: n || 1, private: true }, say: "Logged." };
+    if (/\b(headache|migraine|pain|symptom|sick|nausea|cough)\b/i.test(t)) return { intent: "log", record: { type: "symptom", domain: "health", title: t.replace(/\b\d+\/?5?\b/, "").trim().replace(/^\w/, (c) => c.toUpperCase()), value: n && n <= 5 ? n : 3, private: true }, say: "Logged. If it worries you, call NHS 111." };
     if (/\b(mood|energy)\b/i.test(t)) return { intent: "log", record: { type: "mood", domain: "health", title: "Energy", value: Math.max(1, Math.min(5, n || 3)), private: true }, say: "Logged." };
     if (/£|\bspent|paid\b/i.test(t)) { const p = parseCapture(t, { now }); return { intent: "log", record: { type: "transaction", domain: "finance", title: t.replace(/£\s?[\d.,]+|\bspent|paid\b/gi, "").trim() || "Spending", amount: p?.amount ?? null, private: true }, say: "Logged the spending." }; }
     const mins = parseDuration(t);

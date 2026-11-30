@@ -10,15 +10,15 @@ export const SIZES = Object.freeze(["compact", "standard", "expanded"]);
 export const WIDGETS = Object.freeze({
   today: { title: "Today", zone: "briefing", sizes: SIZES, about: "Date, time, weather, how much of the day is left" },
   briefing: { title: "Daily briefing", zone: "briefing", sizes: ["standard", "expanded"], about: "What's happening, what changed, what you might not have noticed" },
-  next: { title: "What should I do next?", zone: "execution", sizes: SIZES, about: "One recommendation, and your daily 3" },
-  nextup: { title: "Next up", zone: "execution", sizes: SIZES, about: "Your next event, a countdown, and what to prepare" },
+  next: { title: "What should I do next?", zone: "execution", sizes: SIZES, about: "One recommendation, and your daily 3", filters: ["area"] },
+  nextup: { title: "Next up", zone: "execution", sizes: SIZES, about: "Your next event, a countdown, and what to prepare", filters: ["area"] },
   plan: { title: "Today's plan", zone: "execution", sizes: SIZES, about: "Your timeline, and how much time is free" },
-  radar: { title: "Radar", zone: "radar", sizes: SIZES, about: "Deadlines, bills, renewals, expiries, birthdays, low stock" },
+  radar: { title: "Radar", zone: "radar", sizes: SIZES, about: "Deadlines, bills, renewals, expiries, birthdays, low stock", filters: ["area", "days"] },
   pulse: { title: "Quick pulse", zone: "pulse", sizes: SIZES, about: "Energy, and today's habits" },
   proposals: { title: "Smart adjustments", zone: "pulse", sizes: SIZES, about: "What your automations suggest" },
   ask: { title: "Ask your LifeOS", zone: "pulse", sizes: SIZES, about: "Questions and commands, answered on this device" },
   scorecard: { title: "Life scorecard", zone: "radar", sizes: SIZES, about: "Every area's status at a glance" },
-  goals: { title: "Goals", zone: "radar", sizes: SIZES, about: "Progress towards active goals" },
+  goals: { title: "Goals", zone: "radar", sizes: SIZES, about: "Progress towards active goals", filters: ["area"] },
   money: { title: "Money", zone: "radar", sizes: SIZES, about: "Bills this week, spending this month" },
   habits: { title: "Habits", zone: "pulse", sizes: SIZES, about: "Consistency over the last two weeks" },
   inbox: { title: "Life inbox", zone: "pulse", sizes: SIZES, about: "What's captured but not yet sorted" },
@@ -43,7 +43,9 @@ export function normaliseLayout(saved, preset = "balanced") {
   const seen = new Set(), out = [];
   for (const w of list) {
     if (!WIDGETS[w?.id] || seen.has(w.id)) continue; seen.add(w.id);
-    out.push({ id: w.id, size: WIDGETS[w.id].sizes.includes(w.size) ? w.size : WIDGETS[w.id].sizes.includes("standard") ? "standard" : WIDGETS[w.id].sizes[0], hidden: Boolean(w.hidden), collapsed: Boolean(w.collapsed), pinned: Boolean(w.pinned) });
+    const f = WIDGETS[w.id].filters || [];
+    out.push({ id: w.id, size: WIDGETS[w.id].sizes.includes(w.size) ? w.size : WIDGETS[w.id].sizes.includes("standard") ? "standard" : WIDGETS[w.id].sizes[0], hidden: Boolean(w.hidden), collapsed: Boolean(w.collapsed), pinned: Boolean(w.pinned),
+      ...(f.includes("area") && typeof w.area === "string" && w.area ? { area: w.area.slice(0, 20) } : {}), ...(f.includes("days") && [7, 14, 30, 90].includes(Number(w.days)) ? { days: Number(w.days) } : {}) });
   }
   for (const id of Object.keys(WIDGETS)) if (!seen.has(id)) out.push({ id, size: "standard", hidden: true, collapsed: false, pinned: false });
   return out;
@@ -60,4 +62,9 @@ export function moveWidget(layout, id, to) {
 }
 export const nudge = (layout, id, by) => { const i = layout.findIndex((w) => w.id === id); return moveWidget(layout, id, i + by); };
 export const patchWidget = (layout, id, patch) => layout.map((w) => (w.id === id ? { ...w, ...patch, size: patch.size && !WIDGETS[id].sizes.includes(patch.size) ? w.size : (patch.size ?? w.size) } : w));
+/** a widget's own data source (an area) and timeframe (days ahead), where it offers them; "" clears */
+export function filterWidget(layout, id, { area, days } = {}) {
+  const f = WIDGETS[id]?.filters || [];
+  return layout.map((w) => { if (w.id !== id) return w; const x = { ...w }; if (f.includes("area") && area !== undefined) { if (area) x.area = area; else delete x.area; } if (f.includes("days") && days !== undefined) { if ([7, 14, 30, 90].includes(Number(days))) x.days = Number(days); else delete x.days; } return x; });
+}
 export const cycleSize = (layout, id) => { const w = layout.find((x) => x.id === id), s = WIDGETS[id].sizes; return patchWidget(layout, id, { size: s[(s.indexOf(w.size) + 1) % s.length] }); };

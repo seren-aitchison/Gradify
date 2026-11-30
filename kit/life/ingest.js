@@ -117,7 +117,13 @@ export function fromEmail(text, { now = new Date() } = {}) {
   if (/\b(flight|boarding|check.?in|hotel|reservation|booking confirm|train|e-?ticket)\b/i.test(s)) return [{ type: "booking", kind: "temporal", domain: "travel", title: subject, start: at?.toISOString() || null, ref, amount, source: "email" }];
   if (/\b(bill|invoice|payment due|amount due|direct debit|statement)\b/i.test(s)) return [{ type: "bill", kind: "actionable", domain: "finance", title: subject, due: at?.toISOString() || null, amount, ref, source: "email", private: true }];
   if (/\b(renew|subscription|membership)\b/i.test(s)) return [{ type: "subscription", kind: "entity", domain: "finance", title: subject, renews: at?.toISOString() || null, amount, source: "email", private: true }];
-  if (/\b(dispatched|delivery|out for delivery|tracking)\b/i.test(s)) return [{ type: "task", kind: "actionable", domain: "home", title: `Delivery: ${subject}`, due: at?.toISOString() || null, ref, source: "email", extra: { return: /return by/i.test(s) } }];
+  if (/\b(dispatched|delivery|out for delivery|tracking|on its way|shipped)\b/i.test(s)) {
+    // a delivery: when it's expected, the courier, the tracking number, and the last day to return it
+    const carrier = s.match(/\b(Royal Mail|DPD|DHL|Evri|Hermes|UPS|FedEx|Yodel|Amazon Logistics|Parcelforce|InPost)\b/i)?.[1] || null;
+    const tracking = s.match(/\btracking(?: (?:no|number|code|id))?[:#\s]+([A-Z0-9]{8,})/i)?.[1] || null;
+    const rb = s.match(/return(?:s)?(?: it)? (?:by|before|within)\s+([^.\n]+)/i), rbDay = rb ? (/(\d+)\s*days?/.test(rb[1]) ? new Date(+new Date(now) + Number(rb[1].match(/(\d+)\s*days?/)[1]) * 864e5) : parseDay(rb[1], now)) : null;
+    return [{ type: "order", kind: "actionable", domain: "home", title: subject.replace(/^(re|fwd?):\s*/i, ""), due: at?.toISOString() || null, ref, amount, source: "email", extra: { carrier, tracking, returnBy: rbDay ? new Date(rbDay).toISOString() : null } }];
+  }
   if (/\b(receipt|order confirm|thanks for your order|you paid)\b/i.test(s)) return [{ type: "transaction", kind: "metric", domain: "finance", title: subject, amount, ref, source: "email", private: true }];
   if (/\b(appointment|consultation|booked for)\b/i.test(s)) return [{ type: "appointment", kind: "temporal", domain: "health", title: subject, start: at?.toISOString() || null, source: "email" }];
   if (/\b(interview|application|recruit)\b/i.test(s)) return [{ type: "application", kind: "actionable", domain: "career", title: subject, due: at?.toISOString() || null, source: "email" }];

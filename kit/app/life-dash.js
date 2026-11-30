@@ -14,11 +14,13 @@ import { domainOf } from "../life/domains.js";
 import { briefing, radar, cardSummary, consistency, ask, minutesByDomain, balance } from "../life/intel.js";
 import { evaluate, plan as planHit, ACTIONS } from "../life/automation.js";
 import { currentSeason, arrange, MODES } from "../life/modes.js";
-import { dayKey, freeMinutes } from "../life/schedule.js";
-import { WIDGETS, PRESETS, normaliseLayout, visibleWidgets, moveWidget, nudge, patchWidget, cycleSize } from "../life/widgets.js";
+import { dayKey, freeMinutes, rank } from "../life/schedule.js";
+import { WIDGETS, PRESETS, normaliseLayout, visibleWidgets, moveWidget, nudge, patchWidget, cycleSize, filterWidget } from "../life/widgets.js";
+import { DOMAINS } from "../life/domains.js";
 import { money as moneyOf, goalIntelligence } from "../life/analytics.js";
 import { interpret, draftMessage, prepare, ingredientsFor } from "../life/assistant.js";
 import { search } from "../life/views.js";
+import { travelClashes, leaveBy, widgetRecords, RANGES } from "../life/depth.js";
 import { widget, listHtml, wireLife, when, gbp, hueOf, statusHtml, flagsHtml, pageHead } from "./life-ui.js";
 import { voiceButton, wireVoice, lockedBanner, wireLocked } from "./life-tools.js";
 
@@ -85,7 +87,7 @@ const W = {
     const prep = prepare(records, { now, target: "week" }).find((p) => p.rec.id === ev.id);
     const needs = prep ? [...prep.needs, ...prep.docs] : [];
     return { icon: "calendar", metric: d >= 1 ? `${d}d ${h % 24}h` : `${h}h ${Math.floor(ms / 6e4) % 60}m`, metricLabel: `until ${ev.title}`,
-      body: `<p class="sub" data-countdown="${esc(ev.start)}">${esc(when(ev.start))}${ev.place ? ` · ${esc(ev.place)}` : ""}</p>${needs.length ? `<h4 class="kicker">To get ready</h4>${listHtml(needs.slice(0, 4))}` : prep?.checklist.length ? `<p class="sub">${prep.checklist.length} checklist item${prep.checklist.length === 1 ? "" : "s"} left</p>` : ""}`,
+      body: `<p class="sub" data-countdown="${esc(ev.start)}">${esc(when(ev.start))}${ev.place ? ` · ${esc(ev.place)}` : ""}</p>${leaveBy(ev) ? `<p><b>Leave by ${esc(new Date(leaveBy(ev)).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }))}</b></p>` : ""}${needs.length ? `<h4 class="kicker">To get ready</h4>${listHtml(needs.slice(0, 4))}` : prep?.checklist.length ? `<p class="sub">${prep.checklist.length} checklist item${prep.checklist.length === 1 ? "" : "s"} left</p>` : ""}`,
       actions: `<a class="l-mini" href="#/life/r/${esc(ev.id)}">Open</a>` };
   },
   plan({ todayBlocks, free }) {
@@ -155,14 +157,22 @@ function habitRows(habits) {
 function drawWidget(w, data, { editing, i, total }) {
   const meta = WIDGETS[w.id], link = LINKS[w.id];
   let spec;
-  try { spec = w.id === "deck" ? null : W[w.id](data); } catch (e) { console.warn("life widget", w.id, e); spec = { state: "error", error: "Couldn't draw this. Your records are fine: try reloading." }; }
+  // the widget's own data source and timeframe, if it has them
+  const scoped = w.area || w.days ? { ...data, records: widgetRecords(data.records, { area: w.area, days: w.days, now: data.now }) } : data;
+  if (w.id === "radar" && (w.area || w.days)) scoped.rad = radar(scoped.records, { now: data.now, horizon: w.days || 14 }).slice(0, 12);
+  if (w.id === "next" && w.area) { const rk = rank(scoped.records.filter((r) => r.kind === "actionable" && ["todo", "inbox"].includes(r.status) && r.type !== "habit"), { now: data.now }); scoped.brief = { ...data.brief, next: rk[0] ? { rec: rk[0].rec, why: rk[0].why?.length ? rk[0].why : ["the most pressing in this area"] } : null, daily3: rk.slice(0, 3).map((x) => x.rec) }; }
+  try { spec = w.id === "deck" ? null : W[w.id](scoped); } catch (e) { console.warn("life widget", w.id, e); spec = { state: "error", error: "Couldn't draw this. Your records are fine: try reloading." }; }
   const tools = editing ? `<div class="lw-edit" role="toolbar" aria-label="${esc(meta.title)} controls">
       <span class="lw-grip" aria-hidden="true">⋮⋮</span>
       <button type="button" class="l-mini" data-w="up" ${i === 0 ? "disabled" : ""} aria-label="Move ${esc(meta.title)} up">↑</button><button type="button" class="l-mini" data-w="down" ${i === total - 1 ? "disabled" : ""} aria-label="Move ${esc(meta.title)} down">↓</button>
       ${meta.sizes.length > 1 ? `<button type="button" class="l-mini" data-w="size">${esc(w.size[0].toUpperCase() + w.size.slice(1))}</button>` : ""}
-      <button type="button" class="l-mini" data-w="pin" aria-pressed="${w.pinned}">${w.pinned ? "Pinned" : "Pin"}</button><button type="button" class="l-mini" data-w="hide">Hide</button></div>` : "";
+      <button type="button" class="l-mini" data-w="pin" aria-pressed="${w.pinned}">${w.pinned ? "Pinned" : "Pin"}</button><button type="button" class="l-mini" data-w="hide">Hide</button>
+      ${(meta.filters || []).includes("area") ? `<select class="l-wsel" data-wf="area" aria-label="${esc(meta.title)}: which area"><option value="">All areas</option>${DOMAINS.filter((d) => data.enabled.includes(d.id)).map((d) => `<option value="${d.id}" ${w.area === d.id ? "selected" : ""}>${esc(d.label)}</option>`).join("")}</select>` : ""}
+      ${(meta.filters || []).includes("days") ? `<select class="l-wsel" data-wf="days" aria-label="${esc(meta.title)}: how far ahead"><option value="">Default</option>${RANGES.map(([n, l]) => `<option value="${n}" ${w.days === n ? "selected" : ""}>${l}</option>`).join("")}</select>` : ""}</div>` : "";
   const collapse = `<button type="button" class="lw-fold" data-w="fold" aria-expanded="${!w.collapsed}" aria-label="${w.collapsed ? "Expand" : "Collapse"} ${esc(meta.title)}">${w.collapsed ? "▾" : "▴"}</button>`;
   if (w.id === "deck") return `<div class="lw-slot size-${w.size}${w.collapsed ? " folded" : ""}" data-wid="deck" ${editing ? 'draggable="true"' : ""}>${tools}<h2 class="lo-h">Your areas ${collapse}</h2>${w.collapsed ? "" : data.deckHtml}</div>`;
+  const scope = [w.area ? domainOf(w.area)?.label : null, w.days ? `next ${w.days} days` : null].filter(Boolean).join(" · ");
+  if (scope) spec.foot = `${spec.foot ? `${spec.foot} · ` : ""}Showing ${esc(scope)}`;
   const actions = `${spec.actions || ""}${link && !editing ? `<a class="l-mini lw-expand" href="${link}" aria-label="Open ${esc(meta.title)} in full">↗</a>` : ""}`;
   return `<div class="lw-slot size-${w.size}${w.collapsed ? " folded" : ""}" data-wid="${w.id}" ${editing ? 'draggable="true"' : ""}>${tools}${widget({ title: spec.title || meta.title, ...spec, body: w.collapsed ? "" : spec.body, foot: w.collapsed ? "" : spec.foot, actions: `${actions}${collapse}`, cls: `w-${w.id}` })}</div>`;
 }
@@ -181,6 +191,7 @@ export async function renderDashboard({ view, ctx, captureBar, wireCapture, plan
   const { applied, pending } = runRules(ctx, { energy: mood?.value });
   const recs = ctx.records();
   const brief = briefing({ records: recs, blocks: todayBlocks, now, freeMins: free, sleepHours: sleep && (now - sleep.created) < 1.5 * DAY ? sleep.value : null, energy: mood?.value ?? null, cash, season: season.label });
+  brief.collisions.push(...travelClashes(recs.filter((r) => r.start && Date.parse(r.start) > +now - DAY && Date.parse(r.start) < +now + 7 * DAY)));
   const rad = radar(recs, { now, horizon: 14 }).slice(0, 8);
   const enabled = ctx.enabled();
   const urgent = [...new Set(rad.filter((x) => x.status === "critical").map((x) => x.domain))];
@@ -245,6 +256,7 @@ function wireWidgets({ view, ctx, layout, pending, free, planWeek, lighten }) {
   view.querySelector("#l-wx-on")?.addEventListener("click", () => { ctx.saveSettings({ weather: true }); ctx.rerender(); });
   view.querySelectorAll("[data-preset]").forEach((b) => b.addEventListener("click", () => { const prev = { layout: ctx.settings().layout, preset: ctx.settings().preset }; ctx.saveSettings({ preset: b.dataset.preset, layout: null }); haptic("success"); ctx.say(`${PRESETS[b.dataset.preset].label} layout.`, { undo: () => { ctx.saveSettings(prev); ctx.rerender(); } }); ctx.rerender(); }));
   view.querySelectorAll("[data-show]").forEach((b) => b.addEventListener("click", () => save(patchWidget(layout, b.dataset.show, { hidden: false }))));
+  view.querySelectorAll("[data-wf]").forEach((sel) => sel.addEventListener("change", () => save(filterWidget(layout, sel.closest("[data-wid]").dataset.wid, { [sel.dataset.wf]: sel.value }))));
   view.querySelectorAll("[data-w]").forEach((b) => b.addEventListener("click", (e) => {
     e.preventDefault(); const id = b.closest("[data-wid]").dataset.wid, w = layout.find((x) => x.id === id);
     const op = b.dataset.w;
@@ -282,7 +294,7 @@ function wireWidgets({ view, ctx, layout, pending, free, planWeek, lighten }) {
     if (b.dataset.hit === "no") { ctx.addFired([key]); ctx.rerender(); return; }
     const pl = planHit(h);
     if (pl.needsConfirm) {
-      openModal({ title: "Gradify won't do this on its own", body: `<p class="gx-confirm">“${esc(h.rule.name)}” would ${esc(ACTIONS[h.action]?.label.toLowerCase() || "act")}. Sending messages, moving money and deleting records are always yours to do. Gradify can make you a task to do it yourself.</p>`, actions: [{ label: "Not now", value: false }, { label: "Make me a task", primary: true, run: () => { ctx.repo.save({ type: "task", domain: h.rec?.domain || "time", title: h.title || h.rec?.title || h.rule.name, links: h.rec?.id ? [{ to: h.rec.id, rel: "about" }] : [], source: "rule" }, { who: "suggestion" }); ctx.addFired([key]); ctx.rerender(); } }] });
+      openModal({ title: "Gradify won't do this on its own", body: `<p class="gx-confirm">“${esc(h.rule.name)}” would ${esc(ACTIONS[h.action]?.label.toLowerCase() || "act")}. Sending messages, moving money and deleting records are always yours to do.${h.action === "message" ? " Gradify can open a draft in your email app for you to check and send, or" : " Gradify can"} make you a task to do it yourself.</p>`, actions: [{ label: "Not now", value: false }, ...(h.action === "message" || pl.draft ? [{ label: "Open a draft", run: () => { const d = draftMessage({ to: h.rec?.title || "", about: h.title || h.rule.name, from: ctx.settings().prefs?.name || "" }); ctx.addFired([key]); location.href = d.href; } }] : []), { label: "Make me a task", primary: true, run: () => { ctx.repo.save({ type: "task", domain: h.rec?.domain || "time", title: h.title || h.rec?.title || h.rule.name, links: h.rec?.id ? [{ to: h.rec.id, rel: "about" }] : [], source: "rule" }, { who: "suggestion" }); ctx.addFired([key]); ctx.rerender(); } }] });
       return;
     }
     for (const sv of pl.saves || []) ctx.repo.save(sv, { who: "suggestion", what: h.rule.name });

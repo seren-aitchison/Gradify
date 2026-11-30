@@ -17,6 +17,7 @@ import { taskView, TASK_VIEWS, search, SEARCH_KINDS, bulk, makeView, CONTEXTS } 
 import { timeByArea, plannedVsActual, completion, money, wellbeing, busyWeeks, goalIntelligence, habitIntelligence, household, patterns } from "../life/analytics.js";
 import { notices, toIcs, notifyPrefs } from "../life/notices.js";
 import { collisions } from "../life/intel.js";
+import { budgets, emergencyFund, netWorth, debtPayoff, payoffPlan, splitBalances, meterUsage, rooms, intake, TEMPLATES, fromTemplate, toTemplate, connectorHealth, leaveBy } from "../life/depth.js";
 import { passphraseProblem } from "../life/vault.js";
 import { widget, listHtml, rowHtml, wireLife, when, gbp, statusHtml, pageHead, bio } from "./life-ui.js";
 
@@ -97,7 +98,7 @@ async function renderTasks({ view, ctx }, which) {
   const kanban = viewName === "kanban" && !sv?.q;
   const row = (r) => `<li class="l-swipe" data-id="${esc(r.id)}"><input type="checkbox" class="l-sel" aria-label="Select ${esc(r.title)}" ${selected.has(r.id) ? "checked" : ""}>${rowHtml(r, { showDomain: true }).replace(/^<li[^>]*>|<\/li>$/g, "")}</li>`;
   view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Gradify Life", kickerIcon: "checklist", title: sv?.name || TASK_VIEWS.find(([k]) => k === viewName)?.[1] || "Tasks", sub: "Every task from every area. On a phone, swipe right to finish and left to snooze a day; press and hold to edit.",
-      actions: `<button class="btn btn-ghost lg btn-sm" type="button" data-life="add" data-domain="time"><span>+ Task</span></button><button class="btn btn-ghost lg btn-sm" type="button" id="lt-save"><span>Save this view</span></button>` })}
+      actions: `<button class="btn btn-ghost lg btn-sm" type="button" data-life="add" data-domain="time"><span>+ Task</span></button><button class="btn btn-ghost lg btn-sm" type="button" id="lt-tpl"><span>From a template</span></button><button class="btn btn-ghost lg btn-sm" type="button" id="lt-save"><span>Save this view</span></button>` })}
     <nav class="l-tabs" aria-label="Task views">${TASK_VIEWS.map(([k, l]) => `<a href="#/lifetasks/${k}" ${k === viewName && !sv ? 'aria-current="page"' : ""}>${esc(l)}</a>`).join("")}${saved.map((v) => `<a href="#/lifetasks/${esc(v.id)}" ${sv?.id === v.id ? 'aria-current="page"' : ""}>${icon("star")} ${esc(v.name)}</a>`).join("")}</nav>
     <div class="l-bulk" ${selected.size ? "" : "hidden"} role="toolbar" aria-label="Change selected"><b>${selected.size} selected</b>
       <button class="l-mini" data-bulk="done">Done</button><button class="l-mini" data-bulk="snooze" data-v="1">Tomorrow</button><button class="l-mini" data-bulk="snooze" data-v="7">Next week</button>
@@ -109,6 +110,7 @@ async function renderTasks({ view, ctx }, which) {
     ${sv ? `<p><button class="l-mini danger" id="lt-del">Delete this saved view</button></p>` : ""}
   </section>`;
   wireLife(view, ctx);
+  view.querySelector("#lt-tpl").addEventListener("click", () => templatePicker(ctx));
   const sel = () => [...selected];
   view.querySelectorAll(".l-sel").forEach((c) => c.addEventListener("change", () => { const id = c.closest("[data-id]").dataset.id; c.checked ? selected.add(id) : selected.delete(id); haptic("select"); renderTasks({ view, ctx }, which); }));
   const applyBulk = async (op, v) => {
@@ -196,7 +198,7 @@ async function renderAnalytics({ view, ctx }) {
 const CONNECTORS = [["calendar", "Calendar files (.ics)", "Import and export events"], ["contacts", "Contacts (.vcf)", "Birthdays and people"], ["bank", "Bank statements (.csv)", "Spending and subscriptions, read here"], ["tasks", "Task lists (.csv)", "From Todoist, Things, Microsoft To Do"], ["health", "Health exports (.csv)", "Sleep, steps, workouts"], ["email", "Pasted emails", "Bookings, bills, receipts"], ["weather", "Weather (Open-Meteo)", "Your rounded location, once an hour"], ["voice", "Voice (your browser)", "Speech may be processed by your browser's maker"]];
 const ACCENTS = [["forest", "Forest"], ["teal", "Teal"], ["sage", "Sage"], ["blue", "Blue"], ["amber", "Amber"]];
 function renderSettings({ view, ctx }) {
-  const s = ctx.settings(), np = notifyPrefs(s.notify), a = s.a11y || {}, conn = s.connectors || {};
+  const s = ctx.settings(), np = notifyPrefs(s.notify), a = s.a11y || {}, conn = s.connectors || {}, health = connectorHealth(s.imports || {});
   const hmv = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
   view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Gradify Life", kickerIcon: "cog", title: "Life settings", sub: "Notifications, how Life looks and reads, and what it connects to. Every change saves at once." })}
     <div class="life-grid"><div class="life-col">
@@ -207,7 +209,7 @@ function renderSettings({ view, ctx }) {
         <fieldset class="wide"><legend class="sub">From these areas</legend><div class="l-chips">${ctx.enabled().map((d) => `<label class="l-mini"><input type="checkbox" name="area" value="${d}" ${np.areas[d] !== false ? "checked" : ""}> ${esc(domainOf(d).label)}</label>`).join("")}</div></fieldset></form>`,
         foot: "Quiet hours hold everything but important items. Focus mode holds everything until the session ends." })}
       ${widget({ icon: "calendar", title: "Calendar", body: `<p class="sub">Download your Life events, appointments and dated tasks as a calendar file for Apple, Google or Outlook Calendar.</p>`, actions: `<button class="l-mini" id="st-ics">Download .ics</button><a class="l-mini" href="#/lifesetup/import">Import</a>` })}
-      ${widget({ icon: "share", title: "Connections", body: `<ul class="l-list">${CONNECTORS.map(([k, l, sub]) => `<li><label class="l-main" style="flex-direction:row;gap:10px;align-items:center"><input type="checkbox" data-conn="${k}" ${conn[k] !== false ? "checked" : ""} style="width:20px;height:20px"><span><b>${esc(l)}</b><br><small>${esc(sub)}</small></span></label></li>`).join("")}</ul>`, foot: "Switching one off stops Gradify reading from it. Nothing connects to your accounts: imports are files you choose." })}
+      ${widget({ icon: "share", title: "Connections", body: `<ul class="l-list">${CONNECTORS.map(([k, l, sub]) => { const h = health.find((x) => x.id === k); return `<li><label class="l-main" style="flex-direction:row;gap:10px;align-items:center"><input type="checkbox" data-conn="${k}" ${conn[k] !== false ? "checked" : ""} style="width:20px;height:20px"><span><b>${esc(l)}</b><br><small>${esc(sub)}</small>${h ? `<br><small>${statusHtml(h.status)} ${esc(h.line)}</small>` : ""}${k === "calendar" ? `<br><small>Live calendar links are managed in <a href="#/plan">Smart Plan</a>.</small>` : ""}</span></label></li>`; }).join("")}</ul>`, foot: "Each connection's last import, what it added and any problem. Switching one off stops Gradify reading from it. Nothing connects to your accounts: imports are files you choose." })}
     </div><div class="life-col">
       ${widget({ icon: "feather", title: "Reading and motion", body: `<form id="st-a" class="l-form">
         <label class="wide"><input type="checkbox" name="large" ${a.large ? "checked" : ""}> Larger text</label>
@@ -364,6 +366,20 @@ export function recordExtras(r, ctx) {
   if (r.type === "recipe") out.push(widget({ icon: "leaf", title: "Recipe", body: `<p class="sub">One ingredient per line in the notes. “Build a shopping list” in Ask adds what you need for this week's meals.</p>`, actions: `<button class="l-mini" data-x-shop>Add ingredients to the shopping list</button>` }));
   if (r.type === "item") out.push(widget({ icon: "cog", title: "Looking after it", body: `<div class="l-form">${field("serviceEvery", "Service every (days)", "number")}${field("serviced", "Last serviced", "date")}${field("model", "Model or serial")}${field("supplier", "Bought from")}</div>`, actions: `<button class="l-mini" data-x-serviced>Serviced today</button>` }));
   if (r.type === "subscription") out.push(widget({ icon: "coins", title: "Is it worth it?", body: `<div class="l-form">${field("lastUsed", "Last used", "date")}${field("previousAmount", "Previous price", "number")}</div>`, actions: `<button class="l-mini" data-x-used>Used it today</button>` }));
+  if (r.type === "debt") { const p = debtPayoff(r); out.push(widget({ icon: "trend", title: "Paying it off", metric: p.months != null ? `${p.months} months` : "–", metricLabel: p.months != null ? "to clear at this payment" : "", body: `<p class="sub">${esc(p.line || "Set the interest rate and monthly payment.")}</p>`, foot: "An estimate: rates and payments change. Gradify never makes payments." })); }
+  if (["event", "trip", "booking"].includes(r.type)) {
+    const ex = r.extra?.split || [], ppl = [...new Set(ex.flatMap((e) => [e.who]).concat(r.extra?.people || []))], sb = ex.length ? splitBalances(ex, ppl.length ? ppl : null) : null;
+    out.push(widget({ icon: "people", title: r.type === "trip" ? "Who's coming, and shared costs" : "RSVP and shared costs", body: `${r.type !== "trip" ? `<label class="sub">Your reply <select data-x="rsvp">${[["", "Not replied"], ["yes", "Going"], ["maybe", "Maybe"], ["no", "Not going"]].map(([k, l]) => `<option value="${k}" ${(r.extra?.rsvp || "") === k ? "selected" : ""}>${l}</option>`).join("")}</select></label>` : ""}
+      <label class="sub">People (comma separated) <input data-x="peopleText" value="${esc((r.extra?.people || []).join(", "))}" placeholder="You, Sam, Priya"></label>
+      ${ex.length ? `<ul class="l-list">${ex.map((e, i) => `<li><span class="l-main"><b>${esc(e.what || "Cost")}: ${gbp(e.amount)}</b><small>paid by ${esc(e.who)}</small></span><button class="l-mini" data-split-del="${i}" aria-label="Remove">×</button></li>`).join("")}</ul>` : ""}
+      <form id="rx-split" class="l-form" style="grid-template-columns:1fr 90px 1fr auto"><input name="what" placeholder="What" maxlength="60" aria-label="What"><input name="amount" type="number" step="any" min="0" placeholder="£" aria-label="Amount" required><input name="who" placeholder="Paid by" maxlength="40" aria-label="Paid by" required><button class="l-mini">Add</button></form>
+      ${sb ? `<h4 class="kicker">To settle up</h4>${sb.payments.length ? `<ul class="l-notice">${sb.payments.map((p) => `<li>${esc(p.from)} pays ${esc(p.to)} ${gbp(p.amount)}</li>`).join("")}</ul>` : `<p class="sub">All square.</p>`}` : ""}`,
+      foot: "Split evenly between everyone listed. Gradify never moves money: this is who owes whom." }));
+  }
+  if (r.type === "order" && (r.extra?.tracking || r.extra?.returnBy)) out.push(widget({ icon: "upload", title: "Delivery", body: `<p class="sub">${r.extra?.carrier ? esc(r.extra.carrier) : "Courier"}${r.extra?.tracking ? ` · ${esc(r.extra.tracking)}` : ""}${r.extra?.returnBy ? ` · return by ${esc(when(r.extra.returnBy, { time: false }))}` : ""}</p>`, actions: trackUrl(r) ? `<a class="l-mini" href="${esc(trackUrl(r))}" target="_blank" rel="noopener">Track it</a>` : "" }));
+  if (r.place || leaveBy(r)) out.push(widget({ icon: "route", title: "Getting there", body: `${leaveBy(r) ? `<p><b>Leave by ${esc(new Date(leaveBy(r)).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }))}</b> <span class="sub">(${r.extra.travel} min each way; the planner keeps that time free)</span></p>` : `<p class="sub">Add a travel time and Gradify keeps it free before and after.</p>`}`, actions: r.place ? `<a class="l-mini" href="https://maps.apple.com/?q=${encodeURIComponent(r.place)}" target="_blank" rel="noopener">Apple Maps</a><a class="l-mini" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.place)}" target="_blank" rel="noopener">Google Maps</a>` : "", foot: r.place ? "Opens the map in a new tab; Gradify doesn't send your location anywhere." : "" }));
+  if (r.type === "budget") out.push(widget({ icon: "coins", title: "Budget settings", body: `<label class="sub"><input type="checkbox" data-x-bool="rollover" ${r.extra?.rollover ? "checked" : ""}> Roll what's left over into next month</label>` }));
+  out.push(`<p class="sub"><button type="button" class="l-mini" data-x-tpl>Save as a template</button></p>`);
   if (r.type === "routine") {
     const steps = r.extra?.checklist || [];
     out.push(widget({ icon: "flame", title: "Run this routine", body: steps.length ? `<p class="sub">${steps.length} steps${r.mins ? `, about ${r.mins} min` : ""}. Start it to tick them off one at a time; finishing logs the routine.</p>` : `<p class="sub">Add steps in the checklist, then run it.</p>`, actions: steps.length ? `<button class="btn btn-light lg btn-sm" data-x-run><span>Start</span></button>` : "" }));
@@ -373,8 +389,14 @@ export function recordExtras(r, ctx) {
 export function wireRecordExtras(view, ctx, id) {
   const cur = () => ctx.repo.get(id);
   const put = (patch, what = "edited") => { const r = cur(); ctx.repo.save({ ...r, extra: { ...r.extra, ...patch } }, { what }); };
+  view.querySelectorAll("[data-x-bool]").forEach((c) => c.addEventListener("change", () => { put({ [c.dataset.xBool]: c.checked }); haptic("select"); }));
+  view.querySelector("#rx-split")?.addEventListener("submit", (e) => { e.preventDefault(); const f = e.target; put({ split: [...(cur().extra?.split || []), { what: f.what.value.trim(), amount: Number(f.amount.value), who: f.who.value.trim() }] }, "shared cost"); haptic("success"); ctx.rerender(); });
+  view.querySelectorAll("[data-split-del]").forEach((b) => b.addEventListener("click", () => { const x = [...(cur().extra?.split || [])]; x.splice(Number(b.dataset.splitDel), 1); put({ split: x }); ctx.rerender(); }));
+  view.querySelector("[data-x-tpl]")?.addEventListener("click", () => { const t = toTemplate(cur()); ctx.saveSettings({ templates: [...(ctx.settings().templates || []), t].slice(-30) }); haptic("success"); ctx.say(`Saved “${t.name}” as a template.`); });
   view.querySelectorAll("[data-x]").forEach((el) => el.addEventListener("change", () => {
     let v = el.value; const k = el.dataset.x;
+    // redraw after the event that caused it (a change fires on blur; redrawing during it removes the field mid-blur)
+    if (k === "peopleText") { put({ people: v.split(",").map((x) => x.trim()).filter(Boolean).slice(0, 20) }); haptic("select"); setTimeout(ctx.rerender); return; }
     if (el.type === "number") v = v === "" ? null : Number(v);
     if (k === "remindAt") v = v ? new Date(v).toISOString() : null;
     if (["serviced", "lastUsed", "startDate"].includes(k)) v = v ? new Date(`${v}T12:00`).toISOString() : null;
@@ -443,6 +465,63 @@ async function renderShared({ view, ctx }, spaceId) {
   view.querySelectorAll("[data-kick]").forEach((b) => b.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Remove them from the space?", body: "They'll stop seeing this list straight away.", confirm: "Remove" }))) return; await db.from("life_space_members").delete().eq("space_id", sp.id).eq("user_id", b.dataset.kick); reload(); }));
   view.querySelector("#sh-leave")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: `Leave ${sp.name}?`, body: "You'll need a new invite code to come back.", confirm: "Leave" }))) return; await db.from("life_space_members").delete().eq("space_id", sp.id).eq("user_id", me); location.hash = "#/lifeshared"; });
   view.querySelector("#sh-delete")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: `Delete ${sp.name}?`, body: "Its list goes for everyone in it. This can't be undone.", confirm: "Delete the space" }))) return; await db.from("life_spaces").delete().eq("id", sp.id); location.hash = "#/lifeshared"; });
+}
+
+// ---------- each area's deeper tools (kit/life/depth.js) ----------
+const pct = (a, b) => (b ? Math.max(0, Math.min(100, Math.round((a / b) * 100))) : 0);
+export function areaDepth(id, recs, now) {
+  const mine = recs.filter((r) => !r.archived), out = [];
+  if (id === "finance") {
+    const bs = budgets(mine, { now }), ef = emergencyFund(mine, { now }), nw = netWorth(mine), debts = mine.filter((r) => r.type === "debt"), plan = debts.length > 1 ? payoffPlan(mine) : null;
+    out.push(widget({ icon: "coins", title: "Budgets", state: bs.length ? "ready" : "empty", empty: "Add a budget (Groceries £200 a month); spending tagged or named the same counts towards it. Tick “roll over” on its page to carry what's left into next month.",
+      body: bs.map((x) => `<p>${statusHtml(x.status)} <a href="#/life/r/${esc(x.b.id)}"><b>${esc(x.b.title)}</b></a> <span class="sub">${gbp(x.spent)} of ${gbp(x.limit)}${x.rolled ? ` (incl. ${gbp(x.rolled)} rolled over)` : ""} · ${x.left >= 0 ? `${gbp(x.left)} left` : `${gbp(-x.left)} over`}${x.projected != null ? ` · heading for ${gbp(x.projected)} <span class="l-tag est">Estimate</span>` : ""}</span></p><span class="l-bar"><i style="width:${x.pct > 100 ? 100 : x.pct}%"></i></span>`).join("") }));
+    out.push(widget({ icon: "shield", title: "Net worth and safety net", body: `<div class="l-stats"><div><b>${gbp(nw.net)}</b><span>net worth</span></div><div><b>${gbp(nw.assets)}</b><span>accounts and assets</span></div><div><b>${gbp(nw.debts)}</b><span>owed</span></div><div><b>${ef.months != null ? `${ef.months} months` : "–"}</b><span>emergency fund covers <span class="l-tag est">Estimate</span></span></div></div>${ef.monthly ? `<p class="sub">Three months of essentials is about ${gbp(ef.target)}. Tag a savings account “emergency” to count it.</p>` : ""}`, foot: "Private. Add accounts, savings, assets and debts as records." }));
+    if (debts.length) out.push(widget({ icon: "trend", title: "Paying off debt", body: `<ul class="l-list">${debts.map((d) => { const p = debtPayoff(d); return `<li><a class="l-main" href="#/life/r/${esc(d.id)}"><b>${esc(d.title)}: ${gbp(d.amount)}</b><small>${d.extra?.rate ?? "?"}% APR · ${d.extra?.payment ? `${gbp(d.extra.payment)} a month` : "no payment set"} · ${esc(p.line || "")}</small></a></li>`; }).join("")}</ul>${plan ? `<p class="sub">Clear the highest rate first (${plan.order.map((x) => esc(x.title)).join(" → ")}): all done in ${plan.months ?? "–"} months, ${gbp(plan.interest)} interest. <span class="l-tag est">Estimate</span></p>` : ""}`, foot: "Gradify never makes payments. For help with debt, StepChange and MoneyHelper are free." }));
+  }
+  if (id === "health") {
+    const w = intake(mine, "water", { now }), c = intake(mine, "caffeine", { now }), latest = (t) => mine.filter((r) => r.type === t && r.value != null).sort((a, b) => b.created - a.created)[0];
+    const hr = latest("heartrate"), st = latest("steps"), allergies = mine.filter((r) => r.type === "allergy"), symptoms = mine.filter((r) => r.type === "symptom").sort((a, b) => b.created - a.created).slice(0, 5);
+    out.push(widget({ icon: "heartbeat", title: "Today", body: `<div class="l-stats"><div><b>${w.today}</b><span>glasses of water</span></div><div><b>${c.today}</b><span>caffeinated drinks</span></div><div><b>${st ? Number(st.value).toLocaleString("en-GB") : "–"}</b><span>steps${st ? `, ${esc(new Date(st.created).toLocaleDateString("en-GB", { weekday: "short" }))}` : ""}</span></div><div><b>${hr ? `${hr.value}` : "–"}</b><span>resting heart rate</span></div></div>
+      <div class="lw-acts"><button class="l-mini" data-intake="water">+ Water</button><button class="l-mini" data-intake="caffeine">+ Coffee or tea</button></div>${c.today >= 4 ? `<p class="sub">${statusHtml("info")} That's ${c.today} caffeinated drinks today; it can make sleep harder.</p>` : ""}`, foot: `7-day average: ${w.avg} glasses, ${c.avg} caffeinated drinks. “log 8000 steps” or “log resting heart rate 62” in Ask.` }));
+    if (allergies.length || symptoms.length) out.push(widget({ icon: "cross", title: "Allergies, conditions and symptoms", body: `${allergies.length ? `<p><b>${allergies.map((a) => esc(a.title)).join(", ")}</b></p>` : ""}${symptoms.length ? listHtml(symptoms) : ""}`, foot: "Private. Not medical advice: if a symptom worries you, call NHS 111 or your GP." }));
+  }
+  if (id === "home") {
+    const rm = rooms(mine), mu = meterUsage(mine), orders = mine.filter((r) => r.type === "order" && r.status !== "done");
+    if (rm.length) out.push(widget({ icon: "home", title: "Rooms", body: rm.map((x) => `<details><summary><b>${esc(x.room)}</b> <span class="sub">${x.items.length} item${x.items.length === 1 ? "" : "s"}${x.value ? ` · ${gbp(x.value)}` : ""}</span></summary>${listHtml(x.items, { actions: false })}</details>`).join(""), foot: "Set an item's room on its page. Useful for insurance and moving." }));
+    out.push(widget({ icon: "trend", title: "Meter readings", state: mu.length ? "ready" : "empty", empty: "Add a meter reading now and then; Gradify works out what you use a day.", body: mu.map((u) => `<p><b>${esc(u.utility)}</b> <span class="sub">${u.perDay != null ? `${u.perDay} units a day lately` : "one reading so far"}${u.change != null ? ` · ${u.change > 0 ? "up" : "down"} ${Math.abs(u.change)}% on before` : ""} · last ${esc(when(u.latest.start || new Date(u.latest.created).toISOString(), { time: false }))}</span></p>`).join(""), actions: `<button class="l-mini" data-life="add" data-domain="home" data-type="meter">+ Reading</button>` }));
+    if (orders.length) out.push(widget({ icon: "upload", title: "Deliveries and returns", body: orderRows(orders) }));
+  }
+  if (id === "lifestyle") {
+    const prods = mine.filter((r) => r.type === "product"), wish = mine.filter((r) => r.type === "wish"), orders = mine.filter((r) => r.type === "order" && r.status !== "done");
+    if (prods.length) out.push(widget({ icon: "sparkles", title: "Products", body: `<ul class="l-list">${prods.sort((a, b) => (a.expires || "~").localeCompare(b.expires || "~")).map((p) => { const left = p.expires ? Math.ceil((Date.parse(p.expires) - now) / DAY) : null; return `<li data-id="${esc(p.id)}">${statusHtml(left == null ? "neutral" : left < 0 ? "critical" : left < 30 ? "caution" : "ok")}<a class="l-main" href="#/life/r/${esc(p.id)}"><b>${esc(p.title)}</b><small>${left == null ? "Set when you opened it" : left < 0 ? "Past its use-by: time for a new one" : `Use within ${left} days`}${p.stock != null ? ` · ${p.stock} spare` : ""}</small></a><button class="l-mini" data-life="shop">Restock</button></li>`; }).join("")}</ul>` }));
+    out.push(widget({ icon: "star", title: "Wishlist", state: wish.length ? "ready" : "empty", empty: "Things you'd like, with prices: handy for birthdays, and for waiting a week before buying.", body: `<ul class="l-list">${wish.map((w) => `<li data-id="${esc(w.id)}"><a class="l-main" href="#/life/r/${esc(w.id)}"><b>${esc(w.title)}</b><small>${w.amount != null ? gbp(w.amount) : ""}${w.place ? ` · ${esc(w.place)}` : ""} · added ${Math.floor((now - w.created) / DAY)} days ago</small></a></li>`).join("")}</ul>`, actions: `<button class="l-mini" data-life="add" data-domain="lifestyle" data-type="wish">+ Wish</button>` }));
+    if (orders.length) out.push(widget({ icon: "upload", title: "Deliveries and returns", body: orderRows(orders) }));
+  }
+  return out.join("");
+}
+const trackUrl = (o) => (o.extra?.tracking ? `https://www.google.com/search?q=${encodeURIComponent(`${o.extra.carrier || ""} tracking ${o.extra.tracking}`.trim())}` : null);
+const orderRows = (orders) => `<ul class="l-list">${orders.sort((a, b) => (a.due || "~").localeCompare(b.due || "~")).map((o) => `<li data-id="${esc(o.id)}"><button type="button" class="l-done" data-life="done" aria-label="Arrived: ${esc(o.title)}"></button><a class="l-main" href="#/life/r/${esc(o.id)}"><b>${esc(o.title)}</b><small>${o.due ? `Expected ${esc(when(o.due, { time: false }))}` : "No date"}${o.extra?.carrier ? ` · ${esc(o.extra.carrier)}` : ""}${o.extra?.returnBy ? ` · return by ${esc(when(o.extra.returnBy, { time: false }))}` : ""}</small></a>${trackUrl(o) ? `<a class="l-mini" href="${esc(trackUrl(o))}" target="_blank" rel="noopener">Track</a>` : ""}</li>`).join("")}</ul>`;
+export function wireAreaDepth(view, ctx) {
+  view.querySelectorAll("[data-intake]").forEach((b) => b.addEventListener("click", () => {
+    const type = b.dataset.intake;
+    try { ctx.repo.save({ type, domain: "health", title: type === "water" ? "Water" : "Caffeine", value: 1, start: new Date().toISOString(), private: true }, { what: "logged" }); } catch (x) { ctx.say(x.message); return; }
+    haptic("tap"); ctx.rerender();
+  }));
+}
+
+// ---------- templates ----------
+export function templatePicker(ctx, { onMade } = {}) {
+  const mine = ctx.settings().templates || [];
+  const row = (t, own) => `<li><span class="l-main"><b>${esc(t.name)}</b><small>${esc(domainOf(t.rec.domain)?.label || "")}${t.rec.extra?.checklist?.length ? ` · ${t.rec.extra.checklist.length} steps` : t.rec.extra?.milestones?.length ? ` · ${t.rec.extra.milestones.length} milestones` : ""}${own ? " · yours" : ""}</small></span><button type="button" class="l-mini" data-tpl="${esc(t.id)}">Use</button>${own ? `<button type="button" class="l-mini danger" data-tpl-del="${esc(t.id)}" aria-label="Delete template">×</button>` : ""}</li>`;
+  openModal({ title: "Start from a template", body: `<ul class="l-list" id="tpl-list">${[...mine.map((t) => row(t, true)), ...TEMPLATES.map((t) => row(t, false))].join("")}</ul><p class="sub">Save any record as a template from its page.</p>`, actions: [{ label: "Close", value: false }] });
+  const list = document.querySelector("#tpl-list");
+  list?.addEventListener("click", (e) => {
+    const use = e.target.closest("[data-tpl]"), del = e.target.closest("[data-tpl-del]");
+    if (del) { ctx.saveSettings({ templates: mine.filter((t) => t.id !== del.dataset.tplDel) }); del.closest("li").remove(); return; }
+    if (!use) return;
+    const t = [...mine, ...TEMPLATES].find((x) => x.id === use.dataset.tpl);
+    try { const r = ctx.repo.save(fromTemplate(t, { now: new Date() }), { what: `from template: ${t.name}` }); haptic("success"); document.querySelector(".gx-dfoot button")?.click(); onMade ? onMade(r) : (location.hash = `#/life/r/${r.id}`); } catch (x) { ctx.say(x.message); }
+  });
 }
 
 // ---------- the router's door for these screens ----------

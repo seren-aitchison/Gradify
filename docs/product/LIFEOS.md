@@ -54,6 +54,10 @@ change per entry, habit logs keep their last 200 ticks.
   habit intelligence, household servicing and restocking, and plain-English patterns with a confidence level.
 - **Assistant** (`assistant.js`): commands in the Ask box — plan, focus, log, remind, schedule, goal, checklist,
   shopping from meals, prepare, draft (a mailto draft, confirmed, never sent), search, capture.
+- **Areas in depth** (`depth.js`): budgets with roll-over, emergency fund, net worth, debt payoff and the avalanche
+  order, shared costs settled in the fewest payments, meter usage, rooms, water and caffeine, travel time as busy
+  time (with "leave by" and clashes), templates (built-in and saved), each widget's own area and timeframe, and the
+  health of each connection.
 - **Notices** (`notices.js`): reminders and the radar in the app's notification centre, per area, with quiet hours,
   digest mode and a cap; and the .ics export.
 

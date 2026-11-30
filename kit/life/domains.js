@@ -29,8 +29,8 @@ export const TYPES = Object.freeze({
   budget: T("budget", "Budget", "container", ["amount", "recur"], { sensitive: true }),
   habit: T("habit", "Habit", "actionable", ["recur", "mins", "minimum"]),
   routine: T("routine", "Routine", "container", ["recur", "mins"]),
-  event: T("event", "Event", "temporal", ["start", "mins", "place"]),
-  appointment: T("appointment", "Appointment", "temporal", ["start", "mins", "place"]),
+  event: T("event", "Event", "temporal", ["start", "mins", "place", "travel"]),
+  appointment: T("appointment", "Appointment", "temporal", ["start", "mins", "place", "travel"]),
   workout: T("workout", "Workout", "temporal", ["start", "mins"]),
   sleep: T("sleep", "Sleep", "metric", ["value", "when"], { unit: "h", sensitive: true }),
   mood: T("mood", "Mood or energy", "metric", ["value", "when"], { unit: "/5", sensitive: true }),
@@ -43,7 +43,7 @@ export const TYPES = Object.freeze({
   booking: T("booking", "Booking", "temporal", ["start", "ref", "place"]),
   person: T("person", "Person", "entity", ["birthday", "every"], { sensitive: true }),
   document: T("document", "Document", "entity", ["expires", "ref"]),
-  item: T("item", "Household item", "entity", ["stock", "warranty"]),
+  item: T("item", "Household item", "entity", ["stock", "warranty", "room", "amount"]),
   shopping: T("shopping", "Shopping", "actionable", ["amount"]),
   wardrobe: T("wardrobe", "Wardrobe item", "entity", ["amount", "wears"]),
   meal: T("meal", "Meal", "temporal", ["start"]),
@@ -57,19 +57,34 @@ export const TYPES = Object.freeze({
   memory: T("memory", "Milestone or memory", "temporal", ["start"]),
   season: T("season", "Life season", "container", ["start", "end"]),
   vision: T("vision", "Future self", "container", ["why"]),
+  // health depth
+  heartrate: T("heartrate", "Resting heart rate", "metric", ["value", "when"], { unit: "bpm", sensitive: true }),
+  steps: T("steps", "Steps", "metric", ["value", "when"], { unit: "steps", sensitive: true }),
+  symptom: T("symptom", "Symptom", "metric", ["value", "when"], { unit: "/5 severity", sensitive: true }),
+  allergy: T("allergy", "Allergy or condition", "entity", [], { sensitive: true }),
+  water: T("water", "Water", "metric", ["value", "when"], { unit: "glasses", sensitive: true }),
+  caffeine: T("caffeine", "Caffeine", "metric", ["value", "when"], { unit: "drinks", sensitive: true }),
+  // money depth
+  debt: T("debt", "Debt or loan", "entity", ["amount", "rate", "payment"], { sensitive: true }),
+  asset: T("asset", "Savings or asset", "entity", ["amount"], { sensitive: true }),
+  // home and lifestyle depth
+  meter: T("meter", "Meter reading", "metric", ["value", "when", "utility"], { unit: "" }),
+  order: T("order", "Order or delivery", "actionable", ["due", "amount", "carrier", "tracking", "returnBy"]),
+  product: T("product", "Beauty or care product", "entity", ["opened", "pao", "stock"]),
+  wish: T("wish", "Wishlist", "entity", ["amount", "place"]),
 });
 
 // the twelve areas, in the order the onboarding offers them
 const D = (id, label, icon, hue, types, extra = {}) => ({ id, label, icon, hue, types, ...extra });
 export const DOMAINS = Object.freeze([
   D("time", "Time & productivity", "clock", "4641ff", ["task", "event", "project", "note"], { blurb: "Your calendar, tasks and focus time" }),
-  D("health", "Health & fitness", "heartbeat", "40d4b1", ["workout", "sleep", "mood", "weight", "appointment", "medication"], { sensitive: true, blurb: "Sleep, training, appointments, how you feel" }),
-  D("finance", "Finances", "coins", "ffc002", ["bill", "subscription", "budget", "transaction", "account"], { sensitive: true, blurb: "Bills, budgets, spending and renewals" }),
+  D("health", "Health & fitness", "heartbeat", "40d4b1", ["workout", "sleep", "mood", "weight", "appointment", "medication", "heartrate", "steps", "symptom", "allergy", "water", "caffeine"], { sensitive: true, blurb: "Sleep, training, appointments, how you feel" }),
+  D("finance", "Finances", "coins", "ffc002", ["bill", "subscription", "budget", "transaction", "account", "debt", "asset"], { sensitive: true, blurb: "Bills, budgets, spending and renewals" }),
   D("career", "Career", "briefcase", "8c27ca", ["application", "task", "skill", "project"], { blurb: "Applications, skills and work projects" }),
   D("education", "Education", "cap", "f055dd", ["task", "reading", "milestone", "skill"], { blurb: "Courses, revision and deadlines in Gradify" }),
   D("relationships", "Relationships", "people", "e52153", ["person", "event", "task"], { sensitive: true, blurb: "People who matter, birthdays, plans" }),
-  D("home", "Home", "home", "ff5600", ["item", "errand", "task", "shopping"], { blurb: "Chores, supplies, repairs and warranties" }),
-  D("lifestyle", "Lifestyle", "palette", "f055dd", ["meal", "recipe", "wardrobe", "shopping", "event"], { blurb: "Meals, wardrobe, hobbies and experiences" }),
+  D("home", "Home", "home", "ff5600", ["item", "errand", "task", "shopping", "meter", "order"], { blurb: "Chores, supplies, repairs and warranties" }),
+  D("lifestyle", "Lifestyle", "palette", "f055dd", ["meal", "recipe", "wardrobe", "shopping", "event", "product", "wish", "order"], { blurb: "Meals, wardrobe, hobbies and experiences" }),
   D("goals", "Goals", "trophy", "40d4b1", ["goal", "milestone", "vision", "decision"], { blurb: "Ambitions, milestones and who you're becoming" }),
   D("travel", "Travel", "globe", "4641ff", ["trip", "booking", "document", "task"], { blurb: "Trips, bookings, documents and packing" }),
   D("admin", "Personal admin", "shield", "a3a3a3", ["document", "task", "subscription", "note"], { blurb: "Documents, renewals and paperwork" }),

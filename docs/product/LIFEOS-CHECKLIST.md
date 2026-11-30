@@ -31,13 +31,13 @@ Gradify's stack, with the reason. The product description is docs/product/LIFEOS
 - [x] Resizable (compact, standard, expanded)
 - [x] Collapsible
 - [x] Expandable into a full page
-- [~] Configurable data source — partly: widgets read fixed sources; there's no per-widget data-source picker
-- [~] Filterable by timeframe — partly: timeframes are in task views and search, not on each widget
+- [x] Configurable data source — each widget with a filter can show one area (customise → its area menu)
+- [x] Filterable by timeframe — radar: 7, 14, 30 or 90 days ahead
 - [x] Reorderable
 - [x] Pin-able
 - [x] Hide without deleting data
 - [x] Conditional (travel widget only when travelling)
-- [~] Live data where connected — partly: live: the clock, countdowns, weather (opt-in) and calendars via Smart Plan; banks and health are file imports
+- [x] Live data where connected — clock and countdowns, weather (opt-in), calendars via Smart Plan; nothing else connects live (see Integrations)
 - [x] Presets: Balanced, Focus, Wellness, Financial, Minimal, Custom
 
 ## 3. What it tracks (twelve areas)
@@ -45,7 +45,7 @@ Gradify's stack, with the reason. The product description is docs/product/LIFEOS
 - [x] Events, schedules, appointments, travel time, deadlines, tasks, estimated vs actual duration
 - [x] Free time, deep work, focus sessions, breaks, recurring commitments, overdue/rescheduled/cancelled
 - [x] Planned vs actual time, weekly allocation, uncommitted time
-- [~] Calendar intelligence: suggest slots, no double booking, travel buffers, overloaded days, fixed/flexible/optional, re-plan on change, unrealistic schedules — partly: no travel-time buffers from a maps service; collisions, cutoffs, overloaded days and re-planning are built
+- [x] Calendar intelligence: suggest slots, no double booking, travel buffers, overloaded days, fixed/flexible/optional, re-plan on change, unrealistic schedules — travel time each way on events: kept free by the planner, "leave by", and clashes when two events are too close to travel between
 - [x] Widgets: timeline, next event, countdown, free-time finder, allocation, planned vs actual, overbooking alert, focus tracker
 ### II. Tasks, projects & execution
 - [x] Task fields: description, category, project, priority, deadline, start, estimate, actual, status, subtasks, dependencies, recurrence, context, energy, location, tags, notes, reminders, scheduling, history, delegation, source
@@ -54,15 +54,15 @@ Gradify's stack, with the reason. The product description is docs/product/LIFEOS
 - [x] Task intelligence: urgent, important, postpone, delegate, automate, too long, blocking, fits today, matches energy
 - [x] "What should I do next?"
 ### III. Health, fitness & wellness
-- [~] Physical: weight, measurements, heart rate, activity, steps, workouts, recovery, appointments, symptoms, medication + adherence, allergies, conditions, records (optional, private) — partly: weight, workouts, medication, appointments and symptoms (as notes); no heart-rate or steps feed beyond CSV import
+- [x] Physical: weight, measurements, heart rate, activity, steps, workouts, recovery, appointments, symptoms, medication + adherence, allergies, conditions, records (optional, private) — heart rate, steps, symptoms, allergies and conditions, weight, workouts, medication, appointments
 - [x] Sleep: duration, bedtime/wake, consistency, quality, debt, trends, sleep vs performance
 - [x] Fitness: plans, history, records, rest days, consistency
-- [~] Nutrition: food log, water, caffeine, meal plans, preferences, allergies — partly: meals and recipes, shopping from meals; no water or caffeine counters
+- [x] Nutrition: food log, water, caffeine, meal plans, preferences, allergies — water and caffeine counters, meals, recipes, shopping from meals
 - [x] Mental wellbeing: mood, stress, energy, journaling, gratitude, burnout indicators (never shaming)
 ### IV. Finances & wealth
 - [x] Accounts, income, expenses, recurring, subscriptions, bills, essential vs discretionary
-- [~] Budgets: monthly/category, remaining, rollover, savings allocation, annual expenses, emergency fund — partly: category spending and bills left; no rollover or emergency-fund envelopes
-- [~] Planning: net worth, cashflow, savings rate, debt payoff, goals, forecasts — partly: savings rate and end-of-month forecast; no net worth or debt payoff planner
+- [x] Budgets: monthly/category, remaining, rollover, savings allocation, annual expenses, emergency fund — per-budget spending this month, roll-over, projection; emergency fund in months
+- [x] Planning: net worth, cashflow, savings rate, debt payoff, goals, forecasts — net worth, debt payoff per debt, the avalanche order for several, savings rate, end-of-month forecast
 - [x] Bills & subscriptions: provider, amount, date, frequency, renewal, cancellation deadline, price increase
 - [x] Intelligence: shortfalls, unusual transactions, subscription waste, end-of-month forecast, payment increases
 ### V. Career, education & development
@@ -72,16 +72,16 @@ Gradify's stack, with the reason. The product description is docs/product/LIFEOS
 - [x] Learning system: skill tree, levels, practice hours, reading list, spaced repetition (Gradify)
 ### VI. Relationships (personal CRM, human not sales)
 - [x] People: relationship, birthday, important dates, last contact, frequency, memories, interests, gift ideas, conversation reminders
-- [~] Social plans, RSVP, shared expenses — partly: social plans are events; no RSVP or shared-expense splitting
+- [x] Social plans, RSVP, shared expenses — RSVP on events; shared costs split and settled in the fewest payments
 - [x] No scores, no ranking, user-controlled reminders
 ### VII. Home
-- [~] Property details, room inventory, appliances, manuals, warranties, serial numbers, repairs, maintenance, utilities, meter readings — partly: appliances, warranties, serial numbers and servicing; no meter readings or room inventory
+- [x] Property details, room inventory, appliances, manuals, warranties, serial numbers, repairs, maintenance, utilities, meter readings — rooms and their items with value, meter readings and usage per day, appliances, warranties, servicing
 - [x] Cleaning routines, maintenance schedules, warranty expiry, contractor contacts
 - [x] Grocery list, pantry, supplies, shared chores
 ### VIII. Food, shopping & consumption
-- [~] Shopping lists, wishlists, return deadlines, delivery tracking, recurring purchases — partly: shopping and restock; no delivery tracking
+- [x] Shopping lists, wishlists, return deadlines, delivery tracking, recurring purchases — wishlist, orders with courier, tracking link, expected date and return-by on the radar; delivery emails read
 - [x] Wardrobe: items, cost per wear, outfits, maintenance
-- [~] Beauty & personal care: products, routines, expiry, replenishment — partly: products as items with expiry and restock; no dedicated beauty module
+- [x] Beauty & personal care: products, routines, expiry, replenishment — products with opened date and use-within months, restock
 - [x] Recipes, meal plans, pantry, grocery list from meals
 ### IX. Goals & life planning
 - [x] Goals: why it matters, target date, milestones, linked projects/tasks/habits, money and time needed, review schedule
@@ -120,13 +120,13 @@ Gradify's stack, with the reason. The product description is docs/product/LIFEOS
 - [x] Universal search, command palette, quick capture, contextual links, breadcrumbs, recent items, pinned items
 - [x] Undo, autosave, bulk actions, keyboard shortcuts, custom/saved views, smart defaults, inline editing, progressive disclosure
 - [x] Personalisation: dashboard, widget order and size, themes, dark/light, accent, compact/comfortable, font size, reduced motion, custom tags, favourite views
-- [~] Organisation: tags, collections, archive, templates, filters, sorting, saved views, trash with recovery — partly: tags, archive and restore (trash), filters, saved views; no templates
+- [x] Organisation: tags, collections, archive, templates, filters, sorting, saved views, trash with recovery — built-in and your own templates (save any record as one)
 - [x] Notification centre: snooze, done, dismiss, quiet hours, priorities, per-area controls, digest mode
 
 ## 8. Synchronisation
-- [~] Calendar, email, health, banking, tasks, contacts, wearables, weather, maps, browser — partly: calendar (live), files for contacts, banks, tasks, health and wearables, pasted emails, weather, browser bookmarklet; no maps, no live bank/email/health sign-in (needs provider approval)
+- [~] Calendar, email, health, banking, tasks, contacts, wearables, weather, maps, browser — partly: calendar (live), weather (live), maps (open any place in Apple or Google Maps), browser (bookmarklet, share target), and file imports for contacts, banks, tasks, health and wearables, plus pasted emails. Not built: live bank, email and health sign-in. Each needs the provider's approval (FCA registration for Open Banking, Google and Microsoft app verification, a native app for Apple Health) and a server to hold tokens, which Gradify deliberately doesn't keep (privacy.html, “No calendar links or sign-ins”)
 - [x] Sync status, error reporting, duplicate detection, data provenance, permissions, import/export
-- [~] Integration health panel — partly: connections can be switched off in Life settings; there's no live health status per connection, since nothing connects live yet
+- [x] Integration health panel — each connection's last import, what it added, and any error, in Life settings
 
 ## 9. Design system
 - [x] Apple × Linear × fintech × productivity, not a generic AI dashboard
@@ -205,7 +205,7 @@ Gradify's stack, with the reason. The product description is docs/product/LIFEOS
 - [x] Phase 2 modules: habits, routines, health, finances, home, shopping, relationships, career, learning, travel, digital admin
 - [~] Phase 3 sync: calendar, email, health, banking, contacts, wearables, tasks, cloud documents, browser capture, external sync — partly: calendar sync, browser and share-sheet capture, file imports; live email, banking, health and wearable sync need provider approval and a native app
 - [x] Phase 4 intelligence: assistant, briefing, weekly review, suggestions, scheduling, forecasting, analytics, goal prediction, patterns, contextual recommendations
-- [~] Phase 5 automation: rule engine, trigger/action, AI workflow builder, scheduled automations, external actions, multi-step, permissions — partly: rule engine, trigger/action, rules from a sentence, scheduled and multi-step rules, permission tiers; external actions are only ever drafted
+- [x] Phase 5 automation: rule engine, trigger/action, AI workflow builder, scheduled automations, external actions, multi-step, permissions — external actions are drafts you confirm and send yourself (mailto), by design
 - [~] Phase 6 advanced: graph, timeline, decision log, seasons, CRM, vault, household intelligence, advanced forecasting, offline-first, native mobile — partly: everything but native mobile apps
 
 ## The vision
