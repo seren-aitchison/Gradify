@@ -126,7 +126,7 @@ export async function clearAcademic(store) {
 export { learnerOf };
 
 // ---------- module management (MyGradify dashboard): every change returns a new academic object for saveAcademic ----------
-const sameUnit = (a, b) => (a.id && b.id ? a.id === b.id : a.name.trim().toLowerCase() === b.name.trim().toLowerCase());
+export const sameUnit = (a, b) => (a.id && b.id ? a.id === b.id : a.name.trim().toLowerCase() === b.name.trim().toLowerCase());
 /** Add a typed module (id: null). Refuses a duplicate or more than the cap. */
 export function addUnit(academic, { name, code } = {}) {
   const units = [...(academic?.units || [])], u = { id: null, name: String(name || "").trim(), ...(code && String(code).trim() ? { code: String(code).trim() } : {}) };

@@ -12,12 +12,16 @@ import { onSyncStatus, syncNow } from "../data/learner-state.js";
 import { dayKey } from "../intel/memory.js";
 import { summaryOf } from "./notify-views.js";
 
-let last = null, sync = { state: "local", waiting: 0, since: null }, timer = 0, lastArgs = {};
+let last = null, sync = { state: "local", waiting: 0, since: null }, timer = 0, lastArgs = {}, builtAt = 0;
+// the model is rebuilt (fresh cards, sessions and day) when the day changes, or every ten minutes; between those the
+// minute tick reuses it with the current time, so it doesn't read the store every minute
+const REBUILD_EVERY = 10 * 60e3;
 
 /** recompute the live items from a model (called whenever the app builds one, and every minute after) */
-export function feedInbox(m, { extraDates = [] } = {}) {
+export function feedInbox(m, { extraDates = [], rebuild = null } = {}) {
   if (!m) return;
-  last = m; lastArgs = { extraDates };
+  if (m !== last) builtAt = Date.now();
+  last = m; lastArgs = { extraDates, rebuild: rebuild || lastArgs.rebuild || null };
   const now = Date.now(), nowMin = new Date().getHours() * 60 + new Date().getMinutes();
   const sum = summaryOf(m), blocks = withMeta(m.blocks || [], m.intel?.bmeta || {});
   const missed = missedOf(blocks, now, 3);
@@ -31,7 +35,11 @@ export function feedInbox(m, { extraDates = [] } = {}) {
   }, now);
   setLive(items);
   clearInterval(timer);
-  timer = setInterval(() => feedInbox(last, lastArgs), 60e3);
+  timer = setInterval(() => {
+    const stale = dayKey(Date.now()) !== last?.today || Date.now() - builtAt >= REBUILD_EVERY;
+    if (stale && lastArgs.rebuild) Promise.resolve(lastArgs.rebuild()).catch(() => feedInbox(last, lastArgs));
+    else feedInbox(last, lastArgs);
+  }, 60e3);
 }
 
 /** sync failing (or offline with changes waiting) for five minutes becomes an item; getting back says so, quietly */
@@ -39,7 +47,8 @@ export function watchSync() {
   return onSyncStatus((s) => {
     const bad = s.state === "failed" || (s.state === "offline" && s.waiting > 0);
     const was = sync;
-    sync = { state: s.state, waiting: s.waiting || 0, since: bad ? was.since || Date.now() : null };
+    // a retry passes through "saving": the failure's start is kept through it, so a long outage still shows (and its end is noticed)
+    sync = { state: s.state, waiting: s.waiting || 0, since: bad ? was.since || Date.now() : s.state === "saving" ? was.since : null };
     if (!bad && was.since && Date.now() - was.since >= 5 * 60e3 && s.state === "saved")
       notify({ kind: "sync", key: `sync-ok:${dayKey(Date.now())}`, cat: "info", title: "Everything's synced again", body: "The changes saved on this device have reached your account.", href: "app.html#/account" }, { pop: false });
     if (last) feedInbox(last, lastArgs);

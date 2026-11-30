@@ -255,10 +255,10 @@ async function model({ autoMove = true } = {}) {
   if (!remindersStarted && m.intel.notify?.on) { remindersStarted = true; startReminders(() => model({ autoMove: false }), m.intel.notify); }
   // the notification centre's live items, and its quiet hours (the same as the phone's) mirrored onto this device
   try {
-    const goals = await store.listGoals().catch(() => []);
-    feedInbox(m, { extraDates: [...(profile.exam_date ? [{ day: profile.exam_date, title: "Your exam", kind: "exam" }] : []), ...goals.filter((g) => g.status === "active" && g.target_date).map((g) => ({ day: g.target_date, title: g.title, kind: "goal" }))] });
     const q = m.intel.notify ? { from: m.intel.notify.quietFrom ?? 21 * 60 + 30, to: m.intel.notify.quietTo ?? 8 * 60 } : { from: 21 * 60 + 30, to: 8 * 60 };
     const cur = inboxSettings(); if (!cur.quiet || cur.quiet.from !== q.from || cur.quiet.to !== q.to) saveInboxSettings({ ...cur, quiet: q });
+    const goals = await store.listGoals().catch(() => []);
+    feedInbox(m, { rebuild: () => model({ autoMove: false }), extraDates: [...(profile.exam_date ? [{ day: profile.exam_date, title: "Your exam", kind: "exam" }] : []), ...goals.filter((g) => g.status === "active" && g.target_date).map((g) => ({ day: g.target_date, title: g.title, kind: "goal" }))] });
   } catch (e) { console.warn("Notifications", e); }
   return m;
 }

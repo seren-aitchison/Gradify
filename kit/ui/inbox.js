@@ -14,7 +14,7 @@ import { esc, ensureStyles } from "./store.js";
 import { uiIcon as ic } from "./icons.js";
 import { openDrawer } from "./overlay.js";
 import { toast } from "./feedback.js";
-import { CATS, KIND, ACTIONS, visible, addEvent, mark, prune, grouped, unread, mayInterrupt, settingsOf } from "../intel/inbox.js";
+import { CATS, KIND, ACTIONS, visible, addEvent, mark, prune, grouped, unread, mayInterrupt, settingsOf, catOf } from "../intel/inbox.js";
 
 const KEY = "gradify.inbox", SET = "gradify.inbox.settings", EVT = "gradify:inbox";
 let memory = null, live = [], handler = null;
@@ -27,6 +27,13 @@ function write(rec) {
 export function inboxSettings() { try { return settingsOf(JSON.parse(localStorage.getItem(SET) || "null")); } catch { return settingsOf(null); } }
 export function saveInboxSettings(s) { try { localStorage.setItem(SET, JSON.stringify(settingsOf(s))); } catch { /* storage off */ } dispatchEvent(new CustomEvent(EVT)); }
 export const onInboxAction = (fn) => { handler = fn; };
+// Undo a dismissal: put back only what each item was before, in the record as it is now (anything added, read or
+// popped up since is kept)
+function undismiss(was) {
+  const rec = read(), items = { ...(rec.items || {}) };
+  for (const [k, d] of Object.entries(was)) if (items[k]) items[k] = { ...items[k], dismissed: d };
+  write({ ...rec, items });
+}
 export function clearInbox() { memory = null; live = []; for (const k of [KEY, SET]) { try { localStorage.removeItem(k); } catch { /* fine */ } } dispatchEvent(new CustomEvent(EVT)); }
 
 const minuteNow = () => { const d = new Date(); return d.getHours() * 60 + d.getMinutes(); };
@@ -35,7 +42,8 @@ const studying = () => /#\/(lesson|study|review|target|tools\/quiz|tools\/cards\
 function maybePop(it) {
   const s = inboxSettings(), rec = read();
   if (!mayInterrupt(it, { settings: s, quiet: s.quiet || null, minute: minuteNow(), focus: studying(), popped: rec.popped || [] })) return;
-  write({ ...rec, popped: [...(rec.popped || []), Date.now()] });
+  // the hourly limit counts only what it limits: an important pop-up isn't recorded against it
+  if (catOf(it) !== "important") write({ ...rec, popped: [...(rec.popped || []), Date.now()] });
   toast({ html: `<b>${esc(it.title)}</b>${it.body ? ` ${esc(it.body)}` : ""}` }, { key: `inbox:${it.key}`, tone: it.cat === "important" ? "warn" : "info", icon: KIND[it.kind]?.icon, timeout: 7000, ...(it.href ? { action: { label: "Open", run: () => open(it) } } : {}) });
 }
 
@@ -88,7 +96,7 @@ function prefsHtml() {
   const s = inboxSettings();
   return `<form class="ib-pf" data-ib-prefs>
     <table><thead><tr><th scope="col">Kind</th><th scope="col">Show</th><th scope="col">Pop up</th></tr></thead><tbody>
-    ${Object.entries(CATS).map(([k, v]) => `<tr><th scope="row"><b>${esc(v.label)}</b><small>${esc(v.line)}</small></th><td><input type="checkbox" name="show-${k}" aria-label="Show ${esc(v.label)}" ${s.show[k] ? "checked" : ""}></td><td><input type="checkbox" name="popup-${k}" aria-label="Pop up ${esc(v.label)}" ${s.popup[k] ? "checked" : ""} ${k === "optional" ? "" : ""}></td></tr>`).join("")}
+    ${Object.entries(CATS).map(([k, v]) => `<tr><th scope="row"><b>${esc(v.label)}</b><small>${esc(v.line)}</small></th><td><input type="checkbox" name="show-${k}" aria-label="Show ${esc(v.label)}" ${s.show[k] ? "checked" : ""}></td><td><input type="checkbox" name="popup-${k}" aria-label="Pop up ${esc(v.label)}" ${s.popup[k] && k !== "optional" ? "checked" : ""} ${k === "optional" ? "disabled title=\"Suggestions never pop up\"" : ""}></td></tr>`).join("")}
     </tbody></table>
     <label class="ib-row"><span>At most</span><select name="perHour">${[1, 2, 3, 5].map((n) => `<option value="${n}" ${s.perHour === n ? "selected" : ""}>${n}</option>`).join("")}</select><span>pop-ups an hour (important ones aren't counted)</span></label>
     <fieldset class="ib-kinds"><legend>Turn off a kind altogether</legend>${Object.entries(KIND).map(([k, v]) => `<label><input type="checkbox" name="kind-${k}" ${s.kinds[k] === false ? "" : "checked"}> ${esc(v.label)}</label>`).join("")}</fieldset>
@@ -100,7 +108,15 @@ export function openInbox() {
   ensureStyles();
   let tab = "all";
   let body = null;
-  const paint = () => { if (!body) return; const open = body.querySelector(".ib-prefs")?.open; body.innerHTML = bodyHtml(tab); if (open) body.querySelector(".ib-prefs").open = true; };
+  const paint = () => {
+    if (!body) return;
+    const open = body.querySelector(".ib-prefs")?.open;
+    // a change in the preferences repaints the drawer: keep focus on the same control, so the keyboard doesn't lose its place
+    const f = document.activeElement, keep = f && body.contains(f) && f.closest("[data-ib-prefs]") ? f.name || f.id : null;
+    body.innerHTML = bodyHtml(tab);
+    if (open) body.querySelector(".ib-prefs").open = true;
+    if (keep) body.querySelector(`[data-ib-prefs] [name="${CSS.escape(keep)}"], [data-ib-prefs] #${CSS.escape(keep)}`)?.focus();
+  };
   // however it closes (×, Escape, the backdrop), it stops listening
   const d = openDrawer({ title: "Notifications", body: bodyHtml(tab), onClose: () => removeEventListener(EVT, paint) });
   body = d.box.querySelector(".gx-body") || d.box;
@@ -111,9 +127,9 @@ export function openInbox() {
     if (all) {
       const L = listNow(), keys = (all === "read" ? L : L.filter((x) => x.read)).map((x) => x.key);
       if (!keys.length) return;
-      const before = read();
+      const was = Object.fromEntries(keys.map((k) => [k, read().items?.[k]?.dismissed || false]));
       write(mark(read(), keys, all === "read" ? { read: true } : { dismissed: true }));
-      if (all === "dismiss") toast(`Cleared ${keys.length}.`, { key: "ib", undo: () => write(before) });
+      if (all === "dismiss") toast(`Cleared ${keys.length}.`, { key: "ib", undo: () => undismiss(was) });
       return;
     }
     const b = e.target.closest("[data-ib]"); if (!b) return;
@@ -121,14 +137,19 @@ export function openInbox() {
     const a = b.dataset.ib;
     if (a === "open") { e.preventDefault(); d.close(); open(it); return; }
     if (a === "read") { write(mark(read(), it.key, { read: true })); return; }
-    if (a === "dismiss") { const before = read(); write(mark(read(), it.key, { dismissed: true })); toast("Dismissed.", { key: "ib", undo: () => write(before) }); return; }
+    if (a === "dismiss") { const was = { [it.key]: read().items?.[it.key]?.dismissed || false }; write(mark(read(), it.key, { dismissed: true })); toast("Dismissed.", { key: "ib", undo: () => undismiss(was) }); return; }
     if (a === "snooze") { write(mark(read(), it.key, { snoozed: Date.now() + 3 * 3600e3 })); toast("Back in three hours.", { key: "ib" }); return; }
     // done, tomorrow, plan, retry: the app does these (they change the plan or sync)
     if (!handler) { open(it); return; }
     b.disabled = true;
-    try { const ok = await handler(a, it); if (ok !== false) write(mark(read(), it.key, a === "retry" ? { read: true } : { read: true, dismissed: a !== "plan" })); }
-    catch (err) { b.disabled = false; toast(`Couldn't do that just now: ${err?.message || "try again"}.`, { tone: "warn", key: "ib", action: { label: "Try again", run: () => b.click() } }); }
+    await act(a, it.key, () => { b.disabled = false; });
   });
+  // an app action on an item, found by its key each time (a retry works even if the drawer has repainted meanwhile)
+  async function act(a, key, onFail = () => {}) {
+    const it = listNow().find((x) => x.key === key); if (!it) return;
+    try { const ok = await handler(a, it); if (ok !== false) write(mark(read(), key, a === "retry" ? { read: true } : { read: true, dismissed: a !== "plan" })); }
+    catch (err) { onFail(); toast(`Couldn't do that just now: ${err?.message || "try again"}.`, { tone: "warn", key: "ib", action: { label: "Try again", run: () => act(a, key) } }); }
+  }
   body.addEventListener("change", (e) => {
     const f = e.target.closest("[data-ib-prefs]"); if (!f) return;
     const s = inboxSettings(), fd = new FormData(f);

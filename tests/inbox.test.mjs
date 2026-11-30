@@ -57,8 +57,10 @@ test("settings hide categories and kinds; old events go, unread important ones s
   rec = addEvent(rec, { kind: "sync", key: "sync-lost", title: "Changes couldn't sync", cat: "important" }, NOW - 20 * 864e5);
   const V = visible(rec, [], null, NOW);
   assert.deepEqual(V.map((x) => x.key), ["sync-lost"]);
+  // the old progress event goes; the unread important one stays until it's read, then it goes too
   const pr = prune(rec, [], NOW + 30 * 864e5);
-  assert.equal(Object.keys(pr.items).length, 0, "pruned in the end");
+  assert.deepEqual(Object.keys(pr.items), ["sync-lost"]);
+  assert.equal(Object.keys(prune(mark(pr, "sync-lost", { read: true }), [], NOW + 30 * 864e5).items).length, 0);
 });
 
 test("grouping: related items together, with one title", () => {
@@ -87,4 +89,21 @@ test("interrupting: never in quiet hours, not optional ones, not while studying 
   assert.equal(mayInterrupt(info, { minute: 600, popped, now: NOW, settings: { perHour: 5 } }), true);
   assert.equal(mayInterrupt(info, { settings: { popup: { info: false } } }), false);
   assert.equal(settingsOf({ show: { info: false } }).show.important, true);
+});
+
+test("suggestions and turned-off kinds never pop up; important ones aren't counted; unread important events are kept", async () => {
+  const { mayInterrupt, prune } = await import("../kit/intel/inbox.js");
+  const now = Date.UTC(2026, 10, 30, 12);
+  const opt = { key: "f", kind: "fading", cat: "optional" };
+  assert.equal(mayInterrupt(opt, { settings: { popup: { optional: true } }, now }), false);
+  const sess = { key: "s", kind: "session", cat: "info" };
+  assert.equal(mayInterrupt(sess, { settings: { kinds: { session: false } }, now }), false);
+  assert.equal(mayInterrupt(sess, { settings: {}, now }), true);
+  // three recent pop-ups use up the hourly limit for informational ones; important ones still may
+  assert.equal(mayInterrupt(sess, { settings: {}, popped: [now - 1e3, now - 2e3, now - 3e3], now }), false);
+  assert.equal(mayInterrupt({ key: "i", kind: "import", cat: "important" }, { settings: {}, popped: [now - 1e3, now - 2e3, now - 3e3], now }), true);
+  // a 60-day-old unread important event stays; a read one, or an old informational one, goes
+  const old = now - 60 * 864e5;
+  const rec = prune({ items: { a: { key: "a", event: true, at: old, cat: "important", read: false }, b: { key: "b", event: true, at: old, cat: "important", read: true }, c: { key: "c", event: true, at: old, cat: "info", read: false } } }, [], now);
+  assert.deepEqual(Object.keys(rec.items), ["a"]);
 });

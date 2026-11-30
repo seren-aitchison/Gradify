@@ -180,18 +180,28 @@ function drawingEditor(api, id, { onImage = false } = {}) {
       cur.p.push(p);
       g.strokeStyle = cur.c; g.globalAlpha = cur.a; g.lineWidth = cur.w; g.lineCap = g.lineJoin = "round"; g.beginPath(); g.moveTo(...last); g.lineTo(...p); g.stroke(); g.globalAlpha = 1;
     });
-    const end = () => { if (cur && !cur.erase && cur.p.length) data.strokes.push(cur); cur = null; paint(); };
+    const ops = [];
+    const end = () => { if (cur && !cur.erase && cur.p.length) { data.strokes.push(cur); ops.push({ add: cur }); } cur = null; paint(); };
     cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
     el.addEventListener("click", (e) => {
       const c = e.target.closest("[data-c]")?.dataset.c; if (c) { pen.c = c; if (pen.tool === "erase") pen.tool = "pen"; }
       const t = e.target.closest("[data-t]")?.dataset.t; if (t) { pen.tool = t; $$("[data-t]", el).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.t === t))); }
     });
     $("#pw", el).oninput = (e) => { pen.w = Number(e.target.value); };
-    // clearing is undoable like any stroke: Undo straight after brings the whole drawing back
-    let cleared = null;
-    $("#pu", el).onclick = () => { if (!data.strokes.length && cleared) { data.strokes = cleared; cleared = null; paint(); return; } const s = data.strokes.pop(); if (s) undone.push(s); paint(); };
-    $("#pr", el).onclick = () => { const s = undone.pop(); if (s) data.strokes.push(s); paint(); };
-    $("#pc", el).onclick = () => { if (!data.strokes.length) return; cleared = data.strokes; data.strokes = []; undone.length = 0; paint(); };
+    // history: each Undo takes back one step (a stroke, or a Clear, which brings the whole drawing back), and Redo puts
+    // it again (a redone Clear clears again). ops and undone hold { add: stroke } or { clear: strokes }
+    $("#pu", el).onclick = () => {
+      const op = ops.pop();
+      if (op?.clear) { data.strokes = op.clear; undone.push(op); paint(); return; }
+      const s = data.strokes.pop(); if (s) undone.push({ add: s }); paint();
+    };
+    $("#pr", el).onclick = () => {
+      const op = undone.pop(); if (!op) return;
+      if (op.clear) { op.clear = data.strokes; data.strokes = []; ops.push(op); }
+      else { data.strokes.push(op.add); ops.push(op); }
+      paint();
+    };
+    $("#pc", el).onclick = () => { if (!data.strokes.length) return; ops.push({ clear: data.strokes }); data.strokes = []; undone.length = 0; paint(); };
     $("#psave", el).onclick = () => {
       api.change(() => (onImage ? M.update(kb, id, { image: { ...kb.rems[id].image, ink: data } }) : M.update(kb, id, { drawing: data })));
       api.closeModal();

@@ -106,7 +106,8 @@ export function mark(rec = {}, keys, patch, now = Date.now()) {
 export function prune(rec = {}, liveKeys = [], now = Date.now()) {
   const keep = new Set(liveKeys), items = {};
   for (const [k, v] of Object.entries(rec.items || {})) {
-    if (v.event ? now - v.at < EVENT_LIFE * 2 : keep.has(k) || now - (v.t || 0) < 3 * DAY) items[k] = v;
+    // an important event stays until it's been read, however old (a failed import mustn't vanish unseen)
+    if (v.event ? now - v.at < EVENT_LIFE * 2 || (!v.read && !v.dismissed && catOf(v) === "important") : keep.has(k) || now - (v.t || 0) < 3 * DAY) items[k] = v;
   }
   return { ...rec, items, popped: (rec.popped || []).filter((t) => now - t < 3600e3) };
 }
@@ -138,9 +139,12 @@ export const unread = (list) => list.filter((x) => !x.read).length;
  */
 export function mayInterrupt(it, { settings, quiet = null, minute = 0, focus = false, popped = [], now = Date.now() } = {}) {
   const st = settingsOf(settings), cat = catOf(it);
+  // suggestions never pop up, whatever the settings say; a kind turned off doesn't either
+  if (cat === "optional" || st.kinds[it.kind] === false) return false;
   if (it.read || it.dismissed || !st.popup[cat]) return false;
   if (quiet && inQuiet(minute, quiet)) return false;
   if (focus && cat !== "important") return false;
+  // only pop-ups that count towards the hourly limit are recorded in popped (important ones aren't)
   const recent = popped.filter((t) => now - t < 3600e3).length;
   return cat === "important" || recent < st.perHour;
 }

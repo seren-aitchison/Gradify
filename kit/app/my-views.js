@@ -5,7 +5,7 @@
 import { icon } from "../core/icons.js";
 import { actionCard } from "../core/action-card.js";
 import { createCatalogue, describeStatus } from "../data/catalogue.js";
-import { academicOf, completeness, saveAcademic, addUnit, updateUnit, removeUnit, sourceLabel, MODES } from "../data/academic.js";
+import { academicOf, completeness, saveAcademic, addUnit, updateUnit, removeUnit, sameUnit, sourceLabel, MODES } from "../data/academic.js";
 import { learnerOf } from "../data/profile.js";
 import { esc } from "../core/text.js";
 
@@ -111,7 +111,10 @@ async function renderModule(i, a, ctx) {
   });
   view.querySelector("[data-remove]").addEventListener("click", async () => {
     // reversible, so no question first: it goes at once, with Undo
-    try { await saveAcademic(ctx.store, removeUnit(a, i)); await ctx.refresh(); location.hash = "#/my"; ctx.toast(`Removed <b>${esc(u.name)}</b>. Your notes and progress stay.`, { undo: async () => { await saveAcademic(ctx.store, a); await ctx.refresh(); ctx.rerender?.(); } }); }
+    try { await saveAcademic(ctx.store, removeUnit(a, i)); await ctx.refresh(); location.hash = "#/my"; ctx.toast(`Removed <b>${esc(u.name)}</b>. Your notes and progress stay.`, { undo: async () => { // put back only this module, at its place, into the list as it is now (a module added since stays)
+      const cur = academicOf(learnerOf(ctx.profile())), units = [...(cur.units || [])];
+      if (!units.some((x) => sameUnit(x, u))) units.splice(Math.min(i, units.length), 0, u);
+      await saveAcademic(ctx.store, { ...cur, units }); await ctx.refresh(); ctx.rerender?.(); } }); }
     catch (err) { ctx.toast(esc(err.message)); }
   });
 }
