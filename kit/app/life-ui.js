@@ -15,6 +15,7 @@ import { DOMAINS, TYPES, STATUS, domainOf, typeOf, isSensitive } from "../life/d
 import { createRepo, lifeBackend } from "../life/model.js";
 import { permsOf, visible } from "../life/privacy.js";
 import { STARTER_RULES } from "../life/automation.js";
+import { lifeScreenOf } from "./life-routes.js";
 import { planItems, toBlockRow, dayKey, prefsOf, freeMinutes, eventBlocks } from "../life/schedule.js";
 import { travelBlocks } from "../life/depth.js";
 import { localDay } from "../life/intel.js";
@@ -48,7 +49,8 @@ function secureLayer() {
 /** before signing out: finish (or count) private saves under way and lock, so nothing is still being written when the copy is cleared */
 export async function settleLife() { return secure?.isUnlocked() ? secure.lockWhenWritten().catch(() => 0) : 0; }
 // a Life screen on show is drawn again (the router re-runs it), so what it shows follows the lock at once
-const repaintLife = () => { if (typeof location !== "undefined" && /^#\/life/.test(location.hash)) dispatchEvent(new HashChangeEvent("hashchange")); };
+// (every Life screen, the journal, focus and timeline included: kit/app/life-routes.js)
+const repaintLife = () => { if (typeof location !== "undefined" && lifeScreenOf(location.hash)) dispatchEvent(new HashChangeEvent("hashchange")); };
 /** lock private records now (the panic lock, and after being idle); resolves with how many changes couldn't be kept */
 export function lockLife() {
   let done = Promise.resolve(0);

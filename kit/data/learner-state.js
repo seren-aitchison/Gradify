@@ -164,12 +164,13 @@ export const pendingOf = (kind) => Object.values(load().entries).filter((e) => e
  * browser doesn't see it. No tombstones are written, so nothing is deleted anywhere; the next pull fetches it all again.
  */
 export function forgetLocal(kind) {
+  // told to the other tabs first (even when this tab holds none: another tab's pull may be on its way), so a sync of
+  // theirs that's still running sees it before it writes; if they can't be told, the forgetting hasn't happened
+  if (!write(FORGOT, { kind, at: stamp() })) throw new Error("Couldn't clear this browser's copy");
   const rec = load(); let n = 0;
   for (const [k, e] of Object.entries(rec.entries)) if (e.kind === kind) { delete rec.entries[k]; n++; }
   if (!n) return 0;
   rec.pulled = null;
-  // told to the other tabs first, so a sync of theirs that's still running sees it before it writes
-  write(FORGOT, { kind, at: stamp() });
   // only reported as forgotten once it's really written; otherwise the old copy would come back on reload
   if (!write(KEY, rec)) { cache = null; throw new Error("Couldn't clear this browser's copy"); }
   emit([kind]);

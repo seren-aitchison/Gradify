@@ -66,6 +66,7 @@ import { mountAppNav, allScreens, appActions } from "./app-nav.js";
 import { mountQuickDock, startTimer } from "../ui/quick-dock.js";
 import { openModal } from "../ui/overlay.js";
 import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
+import { LIFE_SCREENS } from "./life-routes.js";
 import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED } from "../data/learner-state.js";
 import { renderCollections, tagDialog } from "./collections-view.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
@@ -2150,7 +2151,7 @@ function mistakesHtml() {
 }
 routes.session = () => renderSession({ view, store, toast });
 // Gradify Life (kit/app/life-views.js): loaded the first time a Life screen opens, so studying stays as fast as it was
-for (const name of ["life", "lifeinbox", "lifesetup", "lifereview", "focus", "timeline", "graph", "journal", "decisions", "future", "seasons", "vault", "automations", "balance", "lifeprivacy", "lifetasks", "lifesearch", "lifeanalytics", "lifesettings", "lifesecurity", "lifeshared"]) {
+for (const name of LIFE_SCREENS) {
   routes[name] = async (arg, more = []) => (await import("./life-views.js")).renderLife(name, arg, more, { view, store, toast, rerender });
 }
 // Life's reminders and deadlines reach the notification centre on any screen, once Life is set up (and every 10 minutes)

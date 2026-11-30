@@ -525,7 +525,8 @@ test("a return window closes at the end of its last local day, for the radar and
   assert.equal(radar([o], { now: new Date(2026, 11, 4, 9).getTime() }).some((x) => x.kind === "return"), false);
   assert.equal(returnOpen({ ...o, extra: { ...o.extra, returned: true } }, new Date(2026, 11, 2).getTime()), false);
 });
-test("filing a fallback task later keeps the time it was captured for, not a re-read of \"Friday\"", () => {
+test("filing a fallback task later keeps the time it was captured for, not a re-read of \"Friday\"", (t) => {
+  t.mock.timers.enable({ apis: ["Date"], now: new Date(2026, 11, 4, 18) });   // the system clock says Friday too
   const thu = new Date(2026, 11, 3, 10), fri3 = new Date(2026, 11, 4, 15).toISOString();
   const r = rec({ id: "t", type: "task", domain: "time", title: "dentist appointment", notes: "dentist appointment Friday 3pm", due: fri3, created: thu.getTime() });
   const fri = new Date(2026, 11, 4, 18).getTime();                      // filed on the Friday itself

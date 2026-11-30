@@ -132,3 +132,27 @@ test("sign-out in one tab: another tab's sync still on its way doesn't write the
   assert.equal(other.list("life").length, 0);
   sync.resume();
 });
+
+test("sign-out from a tab holding no Life still tells the others, so a late pull elsewhere can't write it back", async () => {
+  fresh();
+  const other = await import("../kit/data/learner-state.js?tab=3"); other.reload();
+  const row = { kind: "life", key: "r9", value: { id: "r9", title: "Payslip" }, t: Date.now() + 10, dev: "phone", del: false, updated_at: new Date().toISOString() };
+  let release, pulling; const gate = new Promise((ok) => { release = ok; }), asked = new Promise((ok) => { pulling = ok; });
+  const db = { from: () => ({ select: () => { const q = { gt: () => q, order: () => q, limit: () => q, then: (ok) => { pulling(); gate.then(() => ok({ data: [row], error: null })); } }; return q; }, upsert: async () => ({ error: null }) }) };
+  const attaching = other.attachAccount({ mode: "cloud", db, user: async () => ({ id: "u1" }) });
+  await asked;                                                            // its first pull is on its way
+  assert.equal(LS.list("life").length, 0, "this tab has no Life at all");
+  assert.equal(LS.forgetLocal("life"), 0);
+  release(); await attaching;
+  LS.reload(); other.reload();
+  assert.equal(LS.list("life").length, 0); assert.equal(other.list("life").length, 0);
+});
+
+test("if the other tabs can't be told, the copy isn't reported forgotten (and sign-out stops)", () => {
+  fresh();
+  LS.put("life", "r1", { id: "r1", title: "Dentist" });
+  const set0 = globalThis.localStorage.setItem;
+  globalThis.localStorage.setItem = (k, v) => { if (k === "gradify.state.forgot") throw new Error("quota"); return set0(k, v); };
+  try { assert.throws(() => LS.forgetLocal("life"), /Couldn't clear/); } finally { globalThis.localStorage.setItem = set0; }
+  LS.reload(); assert.equal(LS.list("life").length, 1, "nothing half-done: the copy is still there, and the caller knows");
+});
