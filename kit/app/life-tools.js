@@ -19,7 +19,7 @@ import { makeRecord } from "../life/model.js";
 import { taskView, TASK_VIEWS, search, SEARCH_KINDS, bulk, makeView, CONTEXTS } from "../life/views.js";
 import { timeByArea, plannedVsActual, completion, money, wellbeing, busyWeeks, goalIntelligence, habitIntelligence, household, patterns } from "../life/analytics.js";
 import { notices, toIcs, notifyPrefs } from "../life/notices.js";
-import { collisions } from "../life/intel.js";
+import { collisions, returnOpen } from "../life/intel.js";
 import { budgets, emergencyFund, netWorth, debtPayoff, payoffPlan, splitBalances, meterUsage, rooms, intake, TEMPLATES, fromTemplate, toTemplate, connectorHealth, leaveBy } from "../life/depth.js";
 import { passphraseProblem } from "../life/vault.js";
 import { widget, listHtml, rowHtml, wireLife, when, gbp, statusHtml, pageHead, bio, complete } from "./life-ui.js";
@@ -30,7 +30,7 @@ const DAY = 864e5;
 const Speech = typeof window !== "undefined" ? (window.SpeechRecognition || window.webkitSpeechRecognition) : null;
 let voiceAllowed = true, listening = null;
 /** stop any dictation that's running (leaving the screen, or Voice switched off) */
-export const stopVoice = () => { try { listening?.abort?.() ?? listening?.stop?.(); } catch { /* already stopped */ } listening = null; };
+export const stopVoice = () => { try { if (listening?.abort) listening.abort(); else listening?.stop?.(); } catch { /* already stopped */ } listening = null; };
 if (typeof addEventListener !== "undefined") addEventListener("hashchange", stopVoice);
 /** the Voice switch in Life settings › Connections: off means no microphone button anywhere in Life, and any dictation stops */
 export const setVoiceAllowed = (on) => { voiceAllowed = on !== false; if (!voiceAllowed) stopVoice(); };
@@ -548,13 +548,13 @@ export function areaDepth(id, recs, now) {
     if (allergies.length || symptoms.length) out.push(widget({ icon: "cross", title: "Allergies, conditions and symptoms", body: `${allergies.length ? `<p><b>${allergies.map((a) => esc(a.title)).join(", ")}</b></p>` : ""}${symptoms.length ? listHtml(symptoms) : ""}`, foot: "Private. Not medical advice: if a symptom worries you, call NHS 111 or your GP." }));
   }
   if (id === "home") {
-    const rm = rooms(mine), mu = meterUsage(mine), orders = mine.filter((r) => r.type === "order" && (r.status !== "done" || (r.extra?.returnBy && !r.extra.returned && Date.parse(r.extra.returnBy) >= now - 864e5)));
+    const rm = rooms(mine), mu = meterUsage(mine), orders = mine.filter((r) => r.type === "order" && (r.status !== "done" || returnOpen(r, now)));
     if (rm.length) out.push(widget({ icon: "home", title: "Rooms", body: rm.map((x) => `<details><summary><b>${esc(x.room)}</b> <span class="sub">${x.items.length} item${x.items.length === 1 ? "" : "s"}${x.value ? ` · ${gbp(x.value)}` : ""}</span></summary>${listHtml(x.items, { actions: false })}</details>`).join(""), foot: "Set an item's room on its page. Useful for insurance and moving." }));
     out.push(widget({ icon: "trend", title: "Meter readings", state: mu.length ? "ready" : "empty", empty: "Add a meter reading now and then; Gradify works out what you use a day.", body: mu.map((u) => `<p><b>${esc(u.utility)}</b> <span class="sub">${u.perDay != null ? `${u.perDay} units a day lately` : "one reading so far"}${u.change != null ? ` · ${u.change > 0 ? "up" : "down"} ${Math.abs(u.change)}% on before` : ""} · last ${esc(when(u.latest.start || new Date(u.latest.created).toISOString(), { time: false }))}</span></p>`).join(""), actions: `<button class="l-mini" data-life="add" data-domain="home" data-type="meter">+ Reading</button>` }));
     if (orders.length) out.push(widget({ icon: "upload", title: "Deliveries and returns", body: orderRows(orders) }));
   }
   if (id === "lifestyle") {
-    const prods = mine.filter((r) => r.type === "product"), wish = mine.filter((r) => r.type === "wish"), orders = mine.filter((r) => r.type === "order" && (r.status !== "done" || (r.extra?.returnBy && !r.extra.returned && Date.parse(r.extra.returnBy) >= now - 864e5)));
+    const prods = mine.filter((r) => r.type === "product"), wish = mine.filter((r) => r.type === "wish"), orders = mine.filter((r) => r.type === "order" && (r.status !== "done" || returnOpen(r, now)));
     if (prods.length) out.push(widget({ icon: "sparkles", title: "Products", body: `<ul class="l-list">${prods.sort((a, b) => (a.expires || "~").localeCompare(b.expires || "~")).map((p) => { const left = p.expires ? Math.ceil((Date.parse(p.expires) - now) / DAY) : null; return `<li data-id="${esc(p.id)}">${statusHtml(left == null ? "neutral" : left < 0 ? "critical" : left < 30 ? "caution" : "ok")}<a class="l-main" href="#/life/r/${esc(p.id)}"><b>${esc(p.title)}</b><small>${left == null ? "Set when you opened it" : left < 0 ? "Past its use-by: time for a new one" : `Use within ${left} days`}${p.stock != null ? ` · ${p.stock} spare` : ""}</small></a><button class="l-mini" data-life="shop">Restock</button></li>`; }).join("")}</ul>` }));
     out.push(widget({ icon: "star", title: "Wishlist", state: wish.length ? "ready" : "empty", empty: "Things you'd like, with prices: handy for birthdays, and for waiting a week before buying.", body: `<ul class="l-list">${wish.map((w) => `<li data-id="${esc(w.id)}"><a class="l-main" href="#/life/r/${esc(w.id)}"><b>${esc(w.title)}</b><small>${w.amount != null ? gbp(w.amount) : ""}${w.place ? ` · ${esc(w.place)}` : ""} · added ${Math.floor((now - w.created) / DAY)} days ago</small></a></li>`).join("")}</ul>`, actions: `<button class="l-mini" data-life="add" data-domain="lifestyle" data-type="wish">+ Wish</button>` }));
     if (orders.length) out.push(widget({ icon: "upload", title: "Deliveries and returns", body: orderRows(orders) }));

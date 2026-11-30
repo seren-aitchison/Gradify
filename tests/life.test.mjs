@@ -5,7 +5,7 @@ import { DOMAINS, TYPES, STATUS, domainOf, isSensitive } from "../kit/life/domai
 import { makeRecord, link, neighbourhood, filter, createRepo, memoryBackend, lifeBackend, KINDS } from "../kit/life/model.js";
 import { parseCapture, parseDay, parseTime, parseDuration, parseAmount, scrub, describeCapture } from "../kit/life/capture.js";
 import { capacity, freeWindows, findSlot, rank, planItems, toBlockRow, dayKey } from "../kit/life/schedule.js";
-import { radar, collisions, briefing, cardSummary, balance, minutesByDomain, weeklyReview, forecast, consistency, resetPlan, timeline, ask, nextBirthday } from "../kit/life/intel.js";
+import { radar, collisions, briefing, cardSummary, balance, minutesByDomain, weeklyReview, forecast, consistency, resetPlan, timeline, ask, nextBirthday, returnOpen } from "../kit/life/intel.js";
 import { evaluate, plan, makeRule, STARTER_RULES, tierOf } from "../kit/life/automation.js";
 import { currentSeason, arrange, SEASONS, MODES } from "../kit/life/modes.js";
 import { permsOf, aiMayRead, visible, inventory, exportBundle, receipt, verifyReceipt, SAFEGUARDS } from "../kit/life/privacy.js";
@@ -517,6 +517,13 @@ test("health logging commands and delivery emails", () => {
   assert.equal(o.type, "order"); assert.equal(o.extra.carrier, "DPD"); assert.equal(o.extra.tracking, "15501234567890"); assert.ok(o.extra.returnBy);
   const r = radar([rec({ id: "o", type: "order", title: "Shoes", extra: { returnBy: new Date(2026, 11, 3).toISOString() } })], { now: NOW });
   assert.ok(r.some((x) => x.kind === "return"));
+});
+test("a return window closes at the end of its last local day, for the radar and the Deliveries widget alike", () => {
+  const o = rec({ id: "o", type: "order", title: "Shoes", status: "done", extra: { returnBy: new Date(2026, 11, 3, 18).toISOString() } });
+  assert.equal(returnOpen(o, new Date(2026, 11, 3, 23, 59).getTime()), true, "the last day itself");
+  assert.equal(returnOpen(o, new Date(2026, 11, 4, 9).getTime()), false, "the next morning, though under 24 hours later");
+  assert.equal(radar([o], { now: new Date(2026, 11, 4, 9).getTime() }).some((x) => x.kind === "return"), false);
+  assert.equal(returnOpen({ ...o, extra: { ...o.extra, returned: true } }, new Date(2026, 11, 2).getTime()), false);
 });
 test("capture finds a place in an event (and leaves times alone)", () => {
   const p = parseCapture("Dinner with Sam friday 7pm at Dishoom Kings Cross", { now: NOW });

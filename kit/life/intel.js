@@ -23,6 +23,8 @@ const midnight = (v) => { const d = new Date(v); d.setHours(0, 0, 0, 0); return 
 /** calendar days from today to v (local dates, so "tomorrow" is tomorrow whatever the hour or the clocks) */
 const daysTo = (v, now) => Math.round((midnight(t(v)) - midnight(now)) / DAY);
 /** the local calendar day of an instant, YYYY-MM-DD */
+/** an order's return window is still open: not yet returned, and its last day is today or later (local calendar days) */
+export const returnOpen = (r, now = Date.now()) => !!(r.extra?.returnBy && !r.extra.returned && !r.archived && daysTo(r.extra.returnBy, now) >= 0);
 export const localDay = (v) => { const d = new Date(v), p = (n) => String(n).padStart(2, "0"); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; };
 const gbp = (n) => `£${Number(n || 0).toLocaleString("en-GB", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })}`;
 const when = (days) => (days < 0 ? `${-days} day${days === -1 ? "" : "s"} overdue` : days === 0 ? "today" : days === 1 ? "tomorrow" : `in ${days} days`);
@@ -55,7 +57,7 @@ export function radar(records, { now = new Date(), horizon = 30 } = {}) {
     if (r.renews) push(r, "renewal", r.renews, `Renews ${when(daysTo(r.renews, now))}${r.amount != null ? ` at ${gbp(r.amount)}` : ""}: still want it?`);
     if (r.expires) push(r, "expiry", r.expires, `Expires ${when(daysTo(r.expires, now))}`);
     // a return matters most after the order arrives (done); it stops once returned or the window has closed
-    if (r.extra?.returnBy && !r.extra.returned && !r.archived && daysTo(r.extra.returnBy, now) >= 0) push(r, "return", r.extra.returnBy, `Return by ${when(daysTo(r.extra.returnBy, now))} for a refund`);
+    if (returnOpen(r, now)) push(r, "return", r.extra.returnBy, `Return by ${when(daysTo(r.extra.returnBy, now))} for a refund`);
     if (r.type === "person" && r.birthday) { const b = nextBirthday(r.birthday, now); if (b) push(r, "birthday", b, `Birthday ${when(daysTo(b, now))}`); }
     if (r.type === "item" && r.stock != null && r.stock <= (r.extra?.low ?? 1)) out.push({ id: r.id, title: r.title, domain: r.domain, kind: "stock", days: 0, status: r.stock <= 0 ? "caution" : "info", line: r.stock <= 0 ? "Run out: on the shopping list?" : "Running low" });
     if ((r.kind === "temporal") && r.start && daysTo(r.start, now) >= 0) push(r, "event", r.start, `${new Date(r.start).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" })}, ${new Date(r.start).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}`);

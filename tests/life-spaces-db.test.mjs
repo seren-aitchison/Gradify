@@ -95,3 +95,17 @@ test("the owner removes someone and the code changes in one step; a member of a 
   await as(BEN, `delete from public.life_space_members where user_id = '${ANA}'`); // not the owner's to delete: no effect
   assert.equal((await as(ANA, `select count(*)::int as n from public.life_space_members where user_id = '${ANA}'`))[0].n, 1);
 });
+
+test("a space holds 12 people: a member of a full space can open it again, a 13th person can't join", async (t) => {
+  const { d, as } = await db();
+  t.after(() => d.close());
+  const extra = Array.from({ length: 10 }, (_, i) => `00000000-0000-4000-8000-0000000001${String(i).padStart(2, "0")}`);
+  await d.sql(`insert into auth.users (id, email) values ${extra.map((u, i) => `('${u}', 'm${i}@x')`).join(", ")}`);
+  const [sp] = await as(ANA, `insert into public.life_spaces (name) values ('Big house') returning id, invite`);
+  await as(BEN, `select public.join_life_space('${sp.invite}')`);
+  for (const u of extra) await as(u, `select public.join_life_space('${sp.invite}')`);
+  assert.equal(await count(as, ANA, "life_space_members"), 12);
+  assert.equal((await as(BEN, `select public.join_life_space('${sp.invite}') as s`))[0].s, sp.id, "already in: opens it");
+  await assert.rejects(as(CAT, `select public.join_life_space('${sp.invite}')`), /that space is full/);
+  assert.equal(await count(as, ANA, "life_space_members"), 12);
+});
