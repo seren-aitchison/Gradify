@@ -947,8 +947,8 @@ export const TERM_EXTRAS = {
     ],
   },
   "limiting-factor": {
-    title: "Limiting Factors: Meaning, Graphs and Photosynthesis",
-    desc: "Limiting factors explained: light, carbon dioxide and temperature in photosynthesis, how to read limiting factor graphs, and how greenhouses use them.",
+    title: "Limiting Factors in Photosynthesis: Meaning and Examples",
+    desc: "Limiting factors explained: light, carbon dioxide and temperature in photosynthesis, how to interpret rate changes, and how greenhouses use them.",
     example: "On a cool, bright morning, raising the temperature speeds up photosynthesis, so temperature was the limiting factor. Once the rate stops rising with more warmth, something else, such as carbon dioxide concentration, has become the limit.",
     mistake: "Naming the factor on the x-axis after the graph has levelled off. Where the line is still rising, the factor on the x-axis is limiting; where it's flat, another factor is.",
     exam: "On a graph, identify where the rate is limited by the x-axis factor (rising section) and by another factor (plateau). Explain greenhouse farming: heaters, lighting and extra carbon dioxide raise yield, but only while the extra cost is covered by the extra crop.",
@@ -1157,7 +1157,7 @@ export const TERM_EXTRAS = {
   },
   specificity: {
     title: "Specificity: Meaning, Formula and Example (Diagnostic Tests)",
-    desc: "Specificity explained: the formula TN ÷ (TN + FP), a worked 2 by 2 table example, SpPin, and how specificity differs from sensitivity.",
+    desc: "Specificity explained: the formula TN ÷ (TN + FP), a worked example, SpPin, and how specificity differs from sensitivity.",
     example: "Of 200 people without a disease, a test correctly gives 180 a negative result and wrongly gives 20 a positive one. Specificity = 180 ÷ 200 = 90%: it correctly rules out 90% of people who don't have the disease.",
     mistake: "Mixing it up with positive predictive value. Specificity is about people who don't have the condition; how likely a positive result is to be right also depends on how common the condition is.",
     exam: "Use the 2 by 2 table: specificity = true negatives ÷ (true negatives + false positives). Explain the trade-off with sensitivity and use SpPin: a highly specific test, when positive, helps rule a condition in.",
@@ -1582,7 +1582,7 @@ export const TERM_EXTRAS = {
     ],
   },
   synapse: {
-    title: "Synapse: Meaning, How It Works and Diagram Steps",
+    title: "Synapse: Meaning and How Synaptic Transmission Works",
     desc: "Synapses explained: the junction between neurones, step-by-step synaptic transmission, neurotransmitters, and how drugs affect synapses.",
     example: "When an impulse reaches the end of a neurone, calcium ions enter, vesicles release acetylcholine into the synaptic cleft, it binds to receptors on the next neurone and triggers a new impulse. The enzyme acetylcholinesterase then breaks it down so the signal stops.",
     mistake: "Saying the electrical impulse jumps across the gap. Transmission across the synaptic cleft is chemical: neurotransmitter molecules diffuse across and bind to receptors.",
@@ -2140,7 +2140,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "reflex-arc": {
-    title: "Reflex Arc: Meaning, Steps and Diagram Explained",
+    title: "Reflex Arc: Meaning, Steps and Examples",
     desc: "The reflex arc explained step by step: receptor, sensory, relay and motor neurones, effector, with a hot-pan example and why reflexes are fast.",
     example: "You touch a hot pan. Pain receptors in your skin send an impulse along a sensory neurone to the spinal cord, where a relay neurone passes it to a motor neurone. The motor neurone triggers your biceps to contract, pulling your hand away before you consciously feel pain.",
     mistake: "Saying the brain decides the response. In a simple reflex arc, the signal passes through the spinal cord (or brainstem), bypassing conscious thought, which is why it's so fast.",
@@ -2468,7 +2468,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "notifiable-disease": {
-    title: "Notifiable Diseases: Meaning, UK List and Examples",
+    title: "Notifiable Diseases: Meaning and UK Examples",
     desc: "Notifiable diseases explained: which diseases doctors must report in England, examples such as measles and TB, and why notification matters.",
     lead: "In England, registered medical practitioners must notify suspected cases to the UK Health Security Agency (UKHSA) under the Health Protection (Notification) Regulations 2010.",
     example: "A GP suspects measles in an unvaccinated child with a rash and fever. They notify the local health protection team without waiting for test results, so contacts can be traced and vulnerable people offered protection.",
@@ -2710,8 +2710,8 @@ export const TERM_EXTRAS = {
     ],
   },
   "activation-energy": {
-    title: "Activation Energy: Meaning, Diagram and Examples",
-    desc: "Activation energy explained: the minimum energy needed to react, reading energy profile diagrams, and how catalysts and enzymes lower it.",
+    title: "Activation Energy: Meaning, Examples and Catalysts",
+    desc: "Activation energy explained: the minimum energy needed to react, energy profiles, and how catalysts and enzymes lower it.",
     example: "A match doesn't light on its own at room temperature, even though burning releases lots of energy. Striking it supplies the activation energy to start the reaction; after that, the heat released keeps it going.",
     mistake: "Saying a catalyst gives reactants more energy. A catalyst provides an alternative pathway with a lower activation energy, so more collisions have enough energy to react.",
     exam: "Label an energy profile diagram (reactants, products, activation energy from reactants to the peak, overall energy change), explain with collision theory and the Maxwell-Boltzmann distribution why raising temperature or adding a catalyst increases rate, and link to enzymes.",
@@ -2954,7 +2954,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "carrying-capacity": {
-    title: "Carrying Capacity: Meaning, Graph and Examples",
+    title: "Carrying Capacity: Meaning and Examples",
     desc: "Carrying capacity explained: the maximum population an environment can support, the logistic growth curve, limiting factors and real examples.",
     example: "A small number of deer are introduced to an island. Their numbers grow quickly at first, then slow as food runs short, and level off at the largest population the island's plants can support: its carrying capacity.",
     mistake: "Thinking carrying capacity is fixed. It changes with conditions, such as a drought reducing food or humans increasing it with farming and technology.",
@@ -2979,8 +2979,8 @@ export const TERM_EXTRAS = {
     ],
   },
   "conditional-probability": {
-    title: "Conditional Probability: Formula, Examples, Tree Diagrams",
-    desc: "Conditional probability explained: P(A given B), the formula, worked examples with tables and tree diagrams, and how it links to independence.",
+    title: "Conditional Probability: Formula and Worked Examples",
+    desc: "Conditional probability explained: P(A given B), the formula, worked examples, and how it links to independence.",
     example: "In a class of 30, 12 study biology and 8 of those also study chemistry. Given a student studies biology, the probability they study chemistry is 8 ÷ 12 = 2/3. Without the condition, the probability for any student depends on the whole class.",
     mistake: "Mixing up P(A given B) with P(B given A). The probability a positive test means disease is very different from the probability someone with the disease tests positive.",
     exam: "Use P(A given B) = P(A and B) ÷ P(B), read it from two-way tables, Venn diagrams or tree diagrams (the second branches are conditional), and test independence: A and B are independent if P(A given B) = P(A).",
@@ -2991,7 +2991,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "covalent-bond": {
-    title: "Covalent Bond: Meaning, Examples and Dot and Cross Diagrams",
+    title: "Covalent Bonds: Meaning, Examples and Properties",
     desc: "Covalent bonding explained: shared pairs of electrons, dot and cross diagrams, simple molecules vs giant covalent structures, and their properties.",
     example: "In a water molecule, oxygen shares one pair of electrons with each hydrogen atom, giving every atom a full outer shell. Water is a simple molecule, so it has a low boiling point; diamond is a giant covalent structure, so it's very hard with a very high melting point.",
     mistake: "Saying simple molecular substances have low melting points because covalent bonds are weak. The covalent bonds are strong; it's the weak intermolecular forces between molecules that break on melting.",
@@ -3163,7 +3163,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "never-event": {
-    title: "Never Events: Meaning, Examples and NHS List",
+    title: "Never Events: Meaning, Examples and Prevention",
     desc: "Never events explained: serious, largely preventable patient safety incidents in the NHS, examples such as wrong-site surgery, and how they're prevented.",
     lead: "NHS England publishes the never events list and policy framework; in 2024 never events were brought under the Patient Safety Incident Response Framework (PSIRF).",
     example: "A surgical swab is left inside a patient after an operation, found weeks later when she returns with pain and infection. Retained foreign objects after surgery are on the never events list because counting and checking procedures should prevent them.",
@@ -3297,8 +3297,8 @@ export const TERM_EXTRAS = {
     ],
   },
   "hydrogen-bond": {
-    title: "Hydrogen Bonding: Meaning, Examples and Diagrams",
-    desc: "Hydrogen bonds explained: when they form, how to draw them, why water has a high boiling point, and their role in DNA and proteins.",
+    title: "Hydrogen Bonding: Meaning, Examples and Effects",
+    desc: "Hydrogen bonds explained: when they form, how they form, why water has a high boiling point, and their role in DNA and proteins.",
     example: "In water, the slightly positive hydrogen of one molecule is attracted to a lone pair on the oxygen of another. These hydrogen bonds explain why water boils at 100 °C, far higher than hydrogen sulfide, and why ice floats.",
     mistake: "Calling the O-H bond inside a water molecule a hydrogen bond. That's a covalent bond; hydrogen bonds are the weaker attractions between molecules.",
     exam: "State the conditions (hydrogen bonded to N, O or F, and a lone pair on N, O or F in another molecule), draw it with partial charges, lone pairs and a dashed line at about 180°, and use it to explain boiling points, ice density, solubility and the structure of DNA and proteins.",
@@ -3526,7 +3526,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "risk-register": {
-    title: "Risk Register: Meaning, Example and Template Columns",
+    title: "Risk Register: Meaning, Columns and Example",
     desc: "Risk registers explained: what to record (risk, likelihood, impact, owner, actions), a worked example, risk scoring, and how to use one.",
     example: "A student project's risk register lists: key participant drops out (likelihood 3, impact 4, score 12; owner: project lead; action: recruit two reserves), and laptop failure (2 × 5 = 10; action: daily cloud backups).",
     mistake: "Writing the register once and never updating it. Risks change, so the register should be reviewed regularly and actions tracked.",
@@ -3949,7 +3949,7 @@ export const TERM_EXTRAS = {
     ],
   },
   smart: {
-    title: "SMART Goals: Meaning, Examples and Template",
+    title: "SMART Goals: Meaning and Examples",
     desc: "SMART goals explained: specific, measurable, achievable, relevant and time-bound, with worked examples for study, nursing and work, and common mistakes.",
     example: "Vague: get better at statistics. SMART: complete 20 practice questions on t-tests and chi-square, scoring at least 80%, by Friday 12 December, to prepare for my research methods exam.",
     mistake: "Writing a goal that's specific but not measurable, such as understand anatomy better. Add a measure (score, number, completion) so you know when you've achieved it.",
@@ -4888,7 +4888,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "yerkesdodson-law": {
-    title: "Yerkes-Dodson Law: Meaning, Graph and Examples",
+    title: "Yerkes-Dodson Law: Meaning, Inverted U and Examples",
     desc: "The Yerkes-Dodson law explained: the inverted-U relationship between arousal and performance, task difficulty, examples in exams and sport, and criticisms.",
     example: "With no exam pressure, a student can't get started; with moderate pressure they work well; when panicked the night before, they can't focus. Performance peaks at a moderate level of arousal and drops off either side.",
     mistake: "Thinking the optimal level of arousal is the same for every task. Complex or new tasks are best done at lower arousal; simple, well-practised tasks can tolerate higher arousal.",
@@ -4960,7 +4960,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "glasgow-coma-scale": {
-    title: "Glasgow Coma Scale (GCS): Scoring, Table and Example",
+    title: "Glasgow Coma Scale (GCS): Scoring and Worked Example",
     desc: "The Glasgow Coma Scale explained: eye, verbal and motor scores, how to calculate GCS, what scores mean, a worked example and common errors.",
     example: "A patient opens their eyes to voice (E3), is confused (V4) and localises to pain (M5). GCS = 3 + 4 + 5 = 12, recorded as E3 V4 M5 = 12.",
     mistake: "Giving only the total. Always record each component, because the same total can mean very different conditions, and note if a component can't be tested (such as V with an endotracheal tube).",
@@ -5009,8 +5009,8 @@ export const TERM_EXTRAS = {
     ],
   },
   endothermic: {
-    title: "Endothermic Reactions: Meaning, Examples and Diagrams",
-    desc: "Endothermic reactions explained: taking in energy from the surroundings, examples, energy profile diagrams, positive ΔH, and vs exothermic reactions.",
+    title: "Endothermic Reactions: Meaning and Examples",
+    desc: "Endothermic reactions explained: taking in energy from the surroundings, examples, energy profiles, positive ΔH, and vs exothermic reactions.",
     example: "Dissolving ammonium nitrate in water makes the solution feel cold, which is why it's used in instant cold packs. Thermal decomposition of calcium carbonate and photosynthesis are also endothermic.",
     mistake: "Saying the reaction mixture gets hotter because it takes in heat. Endothermic reactions take energy from the surroundings, so the surroundings (and usually the thermometer) get colder.",
     exam: "Define it (energy taken in from the surroundings, ΔH positive), draw the energy profile (products higher than reactants, activation energy labelled), explain in bond terms (more energy needed to break bonds than released making them) and give examples and uses.",
@@ -5021,8 +5021,8 @@ export const TERM_EXTRAS = {
     ],
   },
   exothermic: {
-    title: "Exothermic Reactions: Meaning, Examples and Diagrams",
-    desc: "Exothermic reactions explained: releasing energy to the surroundings, examples, energy profile diagrams, negative ΔH, bond energies, and vs endothermic.",
+    title: "Exothermic Reactions: Meaning, Examples and ΔH",
+    desc: "Exothermic reactions explained: releasing energy to the surroundings, examples, energy profiles, negative ΔH, bond energies, and vs endothermic.",
     example: "Burning methane in a gas cooker, neutralisation of acids and alkalis, and respiration all release energy to the surroundings. Hand warmers use the exothermic oxidation of iron.",
     mistake: "Saying making bonds takes in energy. Making bonds releases energy; breaking bonds takes it in. A reaction is exothermic when more energy is released making new bonds than taken in breaking old ones.",
     exam: "Define it (energy transferred to surroundings, temperature rises, ΔH negative), draw the energy profile (products lower than reactants), calculate ΔH from bond energies (bonds broken minus bonds formed), and give examples and uses.",
@@ -6081,7 +6081,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "reactivity-series": {
-    title: "Reactivity Series: Order, Mnemonic and Displacement",
+    title: "Reactivity Series: Order, Reactions and Displacement",
     desc: "The reactivity series explained: the order of metals, reactions with water and acids, displacement, and extraction methods.",
     example: "Magnesium is more reactive than copper, so magnesium displaces copper from copper sulfate: Mg + CuSO4 → MgSO4 + Cu. The blue solution fades and brown copper forms.",
     mistake: "Forgetting where carbon and hydrogen sit. Carbon (between aluminium and zinc) decides which metals can be extracted by reduction with carbon; hydrogen (between lead and copper) decides which metals react with dilute acids.",

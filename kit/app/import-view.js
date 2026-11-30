@@ -31,7 +31,7 @@ export async function renderImport(view, opts) {
     <div id="imp-resume"></div>
     <div class="panel glass imp-src" id="imp-src" hidden></div>
     <form class="panel glass imp-in" id="imp-in">
-      <label class="dropzone" id="imp-drop"><input type="file" id="imp-file" accept=".csv,.tsv,.txt,.json,text/csv,text/plain,application/json" data-no-draft><span class="dz-ico">${icon("upload")}</span><span><b>Drop a file here or choose one</b><em>CSV, TSV, Anki or Quizlet .txt export, JSON</em></span></label>
+      <label class="dropzone" id="imp-drop"><input type="file" id="imp-file" accept=".csv,.tsv,.txt,.json,text/csv,text/plain,application/json" data-no-draft><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a file here or choose one</span><span class="dz-touch">Choose a file</span></b><em>CSV, TSV, Anki or Quizlet .txt export, JSON</em></span></label>
       <label class="sr-only" for="imp-text">Or paste</label>
       <textarea id="imp-text" name="text" rows="6" placeholder="…or paste: one card per line, e.g.\nmitosis - cell division making two identical cells"></textarea>
     </form>
