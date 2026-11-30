@@ -48,12 +48,15 @@ export function importLegacy({ pins = [], workspace = null, history = [] } = {},
   return out;
 }
 /** keep the record a sensible size: activity older than a year, and beyond the newest `cap`, goes (this device only) */
+const isBookmarkRecord = (e) => e.kind === "collitem" && String(e.key).startsWith("bookmarks|");
 export function prune(entries, { now = Date.now(), cap = 600, days = 365, keep = null } = {}) {
   const acts = Object.values(entries).filter((e) => e.kind === "activity").sort((a, b) => b.t - a.t);
   const drop = new Set(acts.filter((e, i) => i >= cap || now - e.t > days * 864e5).map((e) => id(e.kind, e.key)));
   // tombstones are kept for a month, long enough for every device to have seen them; one copied in with its own
-  // earlier time (`keep`) stays until the account has had it, however old that time is
-  for (const e of Object.values(entries)) if (e.del && now - e.t > 30 * 864e5 && !keep?.has(id(e.kind, e.key))) drop.add(id(e.kind, e.key));
+  // earlier time (`keep`) stays until the account has had it, however old that time is. A bookmark's removal is
+  // kept for good: a course closed for longer still holds its own older mark of it, and needs the removal's real
+  // time to know which came last (one small record per lesson ever bookmarked).
+  for (const e of Object.values(entries)) if (e.del && now - e.t > 30 * 864e5 && !keep?.has(id(e.kind, e.key)) && !isBookmarkRecord(e)) drop.add(id(e.kind, e.key));
   if (!drop.size) return entries;
   return Object.fromEntries(Object.entries(entries).filter(([k]) => !drop.has(k)));
 }

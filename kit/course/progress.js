@@ -20,8 +20,7 @@ const dedupe = (list, key) => { const seen = new Set(); return list.filter((x) =
 
 // the part of the course state that goes to the account
 export function cloudCopy(S) {
-  // attempts have their own table; outbox, sync status and which bookmarks this device's folder has had are per device
-  const { attempts, outbox, sync, marksSeen, ...rest } = S;
+  const { attempts, outbox, sync, ...rest } = S;   // attempts have their own table; outbox and sync status are per device
   return rest;
 }
 

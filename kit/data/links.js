@@ -143,28 +143,11 @@ export function syncMark(r, m) {
 }
 
 /** a course's whole list of marks (its S.marks, changed in place) reconciled with the folder, lesson by lesson
- *  (resOf: a lesson to its resource; seen: the lessons the folder has had, kept with the course); true if any of the
- *  course's marks changed */
-export function syncCourseMarks(marks, lessons, resOf, seen = null) {
+ *  (resOf: a lesson to its resource); true if any of the course's marks changed. The folder keeps a bookmark's
+ *  removal for good (learner-state prune), so the course always has the real time of the folder's last change. */
+export function syncCourseMarks(marks, lessons, resOf) {
   let changed = false;
-  for (const l of lessons) {
-    const r = resOf(l);
-    // the folder has had this lesson's bookmark before and now has no record of it at all: it was removed and the
-    // removal has since been tidied away (a month on), or the workspace was cleared. The folder is right, not the
-    // course's older mark: the course records the removal rather than copying the mark back in. It's dated just after
-    // the folder's last change this device saw (seen), which is when it can first have happened: later than any mark
-    // the course had then, so its account copy carries it to its other copies, and earlier than a bookmark made again
-    // since, which still wins when it arrives.
-    if (seen?.[l.id] && !bookmarkStamp(r.rid)) {
-      const at = Number(seen[l.id]) + 1;
-      if (marks[l.id] > 0 && marks[l.id] < at) marks[l.id] = -at;
-      delete seen[l.id]; changed = true; continue;
-    }
-    const next = syncMark(r, marks[l.id]);
-    if (next !== undefined) { marks[l.id] = next; changed = true; }
-    const f = seen && bookmarkStamp(r.rid);
-    if (f && seen[l.id] !== f.t) { seen[l.id] = f.t; changed = true; }   // the folder's latest change this device has seen
-  }
+  for (const l of lessons) { const next = syncMark(resOf(l), marks[l.id]); if (next !== undefined) { marks[l.id] = next; changed = true; } }
   return changed;
 }
 
