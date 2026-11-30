@@ -205,4 +205,8 @@ test("the cloud store reads a whole plan, whatever the server caps a page at, or
   assert.equal((await read(250)).length, 1234);
   assert.equal((await read(1000)).length, 1234);
   await assert.rejects(read(250, 1300), /didn't load completely/);
+  // no total from the server: no way to tell a capped page from a short plan, so it fails
+  await assert.rejects(read(250, null), /didn't load completely/);
+  rows.length = 0;
+  assert.equal((await read(250, 0)).length, 0);
 });

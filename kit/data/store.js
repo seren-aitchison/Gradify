@@ -265,11 +265,12 @@ export class CloudStore {
     for (let total = Infinity; out.length < total;) {
       const { data, error, count } = await this.db.from("plan_blocks").select("*", { count: "exact" }).gte("day", fromDay).lte("day", toDay).order("day").order("id").range(out.length, out.length + PAGE - 1);
       if (error) throw error;
-      if (typeof count === "number") total = count;
+      // without a total there's no telling a short plan from a capped page, so the read fails rather than guess
+      if (typeof count !== "number") throw new Error("Your plan didn't load completely. Try again in a moment.");
+      total = count;
       const rows = canonicalSites(data || []);
-      if (!rows.length) { if (total === Infinity || out.length >= total) break; throw new Error("Your plan didn't load completely. Try again in a moment."); }
+      if (!rows.length) { if (out.length >= total) break; throw new Error("Your plan didn't load completely. Try again in a moment."); }
       out.push(...rows);
-      if (total === Infinity && rows.length < PAGE) break;
     }
     return out;
   }
