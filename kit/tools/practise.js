@@ -9,6 +9,8 @@ import { catalogue, sampleMaterial, fromDeck, shuffle, termQuestions, plain } fr
 import { decks } from "./store.js";
 import { backLink, esc, useTool } from "./tools.js";
 import { access, plusPanelHtml } from "../data/plan.js";
+import { createContext, takeContext, fromBanner } from "../ui/create.js";
+import { flowSignal } from "../ui/workflow.js";
 
 const head = (kicker, title, line) => `${backLink()}<div class="deck-head"><div><span class="kicker lo-kicker">${esc(kicker)}</span><h1>${esc(title)}</h1><p class="sub">${line}</p></div></div>`;
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
@@ -126,11 +128,14 @@ async function quiz(view, ctx) {
   view.innerHTML = `<div class="tl">${head("Practise", "Quizzes and question bank", "Multiple-choice questions from any lesson, unit, your flashcards or your notes, with feedback on every answer.")}
     <div class="seg-chips qz-modes">${[["practice", "Practice"], ["timed", "Timed quiz"], ["adaptive", "Adaptive"], ["bank", "Question bank"]].map(([k, t]) => `<a class="chip" href="#/tools/quiz/${k}" aria-pressed="${k === mode0}">${t}${k === "timed" || k === "bank" ? ' <small class="qz-plan">Pro</small>' : k === "adaptive" ? ' <small class="qz-plan">Pro</small>' : ""}</a>`).join("")}</div>
     <p class="sub qz-line"></p><div class="tl-pickbox"></div><div class="tl-out"></div></div>`;
+  // opened from a lesson's Create: the lesson is already chosen in the picker; say where it came from
+  const from = createContext("quiz");
+  if (from) view.querySelector(".qz-line").insertAdjacentHTML("beforebegin", fromBanner(from));
   const LINES = { practice: "Answer at your own pace. Every answer is marked, with why.", timed: "Against the clock, like the real exam: a minute a question by default. Your score and time at the end.", adaptive: "Get two right in a row and the questions get harder; get one wrong and they get easier. Your level at the end shows where you are.", bank: "Every practice question in a subject, filtered by unit and difficulty. Answer any of them, in any order." };
   view.querySelector(".qz-line").textContent = LINES[mode0] || LINES.practice;
   if (mode0 !== "practice" && !has()) { view.querySelector(".tl-out").innerHTML = plusPanelHtml("exams", { pricing: ctx.pricing }); return; }
   if (mode0 === "bank") return bank(view, ctx);
-  await mountPicker(view.querySelector(".tl-pickbox"), { label: "Start the quiz", auto: false, onPick: async (m) => {
+  await mountPicker(view.querySelector(".tl-pickbox"), { label: "Start the quiz", auto: false, onPick: async (m, src = {}) => {
     if (!(await useTool("quiz", `${mode0}:${m.title}`, ctx))) return;
     const pool = quizQuestions(m), out = view.querySelector(".tl-out");
     if (pool.length < 3) { out.innerHTML = `<p class="sub">There aren't enough questions in that for a quiz. Try a whole unit, or a lesson with key terms.</p>`; return; }
@@ -162,6 +167,8 @@ async function quiz(view, ctx) {
       clearInterval(timer); timer = 0;
       const right = log.filter((x) => x.right).length, secs = Math.round((Date.now() - t0) / 1000);
       const weak = [...new Set(log.filter((x) => !x.right).map((x) => x.q.term || x.q.q))].slice(0, 6);
+      // a quiz on the lesson it was opened from counts towards that lesson's pathway
+      if (from && src.kind === "lesson" && src.lesson === from.lesson && src.slug === from.slug && log.length) { takeContext("quiz"); flowSignal({ k: "quiz", coursePath: from.coursePath, lesson: from.lesson, score: right / log.length }); }
       out.innerHTML = `<div class="qz panel glass qz-done"><span class="tl-k">${timeUp ? "Time's up" : "Finished"}</span><h2>${right} / ${log.length} right${log.length ? ` · ${Math.round((right / log.length) * 100)}%` : ""}</h2>
         <p class="sub">${mode0 === "timed" ? `In ${Math.floor(secs / 60)} min ${secs % 60} s. ` : ""}${mode0 === "adaptive" ? `You finished at <b>${["", "foundation", "intermediate", "advanced"][level]}</b> level. ` : ""}+${right * 5} XP</p>
         ${weak.length ? `<h3>Look at these again</h3><ul>${weak.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>` : ""}
@@ -218,7 +225,7 @@ export function hideLetters(term, rand = Math.random) {
 }
 async function games(view, ctx) {
   view.innerHTML = `<div class="tl">${head("Practise", "Key-term games", "Quick games for learning the key terms of any topic. <b>Match</b>: pair each term with its meaning against the clock. <b>Speed round</b>: as many as you can in 60 seconds. <b>Missing letters</b>: spell the term from its meaning.")}<div class="tl-pickbox"></div><div class="tl-out"></div></div>`;
-  await mountPicker(view.querySelector(".tl-pickbox"), { label: "Play", onPick: async (m) => {
+  await mountPicker(view.querySelector(".tl-pickbox"), { label: "Play", onPick: async (m, src = {}) => {
     const terms = (m.terms.length >= 4 ? m.terms : m.cards.filter(([q, a]) => q.length < 70 && a.length < 160)).filter(([t, d]) => t && d);
     const out = view.querySelector(".tl-out");
     if (terms.length < 4) { out.innerHTML = `<p class="sub">That has fewer than four key terms. Pick a whole unit, or another lesson.</p>`; return; }

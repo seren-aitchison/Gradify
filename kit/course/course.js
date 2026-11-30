@@ -91,6 +91,10 @@ import { subjectById } from "../curriculum/subjects.js";
 import { STRATEGIES, explain as explainWay, available as waysFor, rank as rankWays, stats as wayStats, record as wayRecord, shown as wayShown, answered as wayAnswered } from "../learning/explain.js";
 import { lessonSteps, LEARN_PILOTS, finalCheck, untried } from "./blocks.js";
 import { mountReading, popMenu } from "./reading-ui.js";
+import { flowSignal, mountPathwayBar, pathwayDialog, activeFlow } from "../ui/workflow.js";
+import { suggest, STEPS, hrefOf } from "../learning/workflow.js";
+import { handOff } from "../ui/create.js";
+import { factsOf } from "../tools/search.js";
 import { formulasOf, placeIn } from "./reading.js";
 
 const DAY = 864e5;
@@ -547,6 +551,16 @@ export function mountCourse(root, cfg) {
   mountResourceActions(root.querySelector(".cx-headrow"), courseRes, { store, app: appHref, label: `${cfg.name}: more actions`, page: true });
   // the floating quick tools (timer, quick note, capture, search), here as in the study app
   mountQuickDock({ app: appHref, store }).classList.add("qd-course");
+  // pathways (kit/ui/workflow.js): the live one on one line at the bottom of every page, here and in the app
+  mountPathwayBar({ store });
+  // everything Gradify knows about where the learner is, for a pathway or for creating something from here
+  const flowCtx = (l) => {
+    const g = groupsOf(l.unit).find((x) => x.lessons.some((y) => y.id === l.id));
+    return { site: cfg.site, course: cfg.name, coursePath, slug: cfg.slug, app: appHref, lesson: l.id, lessonTitle: l.title, unit: l.unit.id, topic: g?.title || l.unit.title,
+      spec: pointsOf(l.id), board: prof?.learner?.board ? String(prof.learner.board).toUpperCase() : null, level: prof?.level || null, rid: lessonRes(l).rid, back: `${coursePath}#/lesson/${l.id}`,
+      tests: encodeTest({ minutes: 5, scope: "lessons", lessons: [l.id] }) };
+  };
+  const signalHere = (k, extra = {}) => { if (curLesson) flowSignal({ k, coursePath, lesson: curLesson.id, ...extra }); };
   mountQuickKeys({ app: appHref, store });
   sendOrKeep(store);   // reports and feedback that waited on this device
   // the rail's "Yours here" stays current: a mistake made, a note saved or a link added while reading shows at once
@@ -568,7 +582,7 @@ export function mountCourse(root, cfg) {
   });
   // the learner's other courses, one click away from this one's header (kit/ui/switcher.js)
   mountCourseSwitcher(root.querySelector(".cx-headrow"), { current: location.pathname, where: "afterbegin" });
-  let ctxBar = null, placeTitle = "", sectionFold = null, reading = null, viewMenu = null;
+  let ctxBar = null, placeTitle = "", sectionFold = null, reading = null, viewMenu = null, createMenu = null, createFrom = () => {};
   // the section being read now (the rail marks it), so Listen starts there
   const curReadSec = () => { const a = root.querySelector(".co-toc a.on"); const el = a && document.getElementById(a.dataset.jump); return el?.matches("section[id^='co-s']") ? el : undefined; };
   addSave(root.querySelector(".co-head .cx-save"));
@@ -1392,6 +1406,9 @@ export function mountCourse(root, cfg) {
   let ringsT = 0;
   const peekRings = () => { const r = root.querySelector(".cx-rings"); if (!r) return; r.classList.add("peek"); clearTimeout(ringsT); ringsT = setTimeout(() => r.classList.remove("peek"), 2600); };
   function lightStep(k) {
+    // a pathway's steps complete here too: reading is Learn, recalling the cards is Revision (checking passes its score)
+    if (!loop[k] && k === "read") signalHere("learn");
+    if (!loop[k] && k === "recall") signalHere("revise");
     if (k !== "done") loop[k] = true;
     setTimeout(() => paintRings({ steps: stepsDone() }), 0);
     root.querySelectorAll(`.cx-step[data-step="${k}"]`).forEach((el) => { if (el.classList.contains("on")) return; el.classList.add("on", "pop"); el.querySelector("svg").outerHTML = ic("check"); });
@@ -1484,7 +1501,7 @@ export function mountCourse(root, cfg) {
       if (!nQ) return;
       const ok = main.querySelectorAll(".co-check .aq.solved").length;
       root.querySelectorAll(".co-checkn").forEach((el) => { el.textContent = ok ? `${ok} of ${nQ} right${ok === nQ ? " · all done" : ""}` : `${nQ} question${nQ > 1 ? "s" : ""} · none answered yet`; el.classList.toggle("all", ok === nQ); });
-      if (ok && ok >= Math.ceil(nQ / 2)) lightStep("check");
+      if (ok && ok >= Math.ceil(nQ / 2)) { if (!loop.check) signalHere("check", { score: ok / nQ }); lightStep("check"); }
       paintRings({ check: ok / nQ });
     };
     const mo = new MutationObserver(count); main.querySelectorAll(".co-check").forEach((chk) => mo.observe(chk, { subtree: true, attributes: true, attributeFilter: ["class"] }));
@@ -1749,7 +1766,7 @@ export function mountCourse(root, cfg) {
     main.querySelector("[data-done]")?.addEventListener("click", async (e) => {
       if (S.done[id]) return;
       if (untried(F.prove.map((q) => N.items[q.n].key), S.attempts, id).length) { location.hash = href(steps.findIndex((x) => x.kind === "prove")); return; }
-      S.done[id] = Date.now(); save(); track("lesson_complete", cfg.site);
+      S.done[id] = Date.now(); save(); track("lesson_complete", cfg.site); flowSignal({ k: "learn", coursePath, lesson: id });
       ledger({ event: "lesson_completed", concept: `${cfg.slug}:${id}`, source: "course", detail: { mode: "learn", seconds: Math.round((lt.current()?.ms || 0) / 1000) + (S.time?.[id]?.s || 0) } });
       await award(XP.lesson, "lesson", id, `${cfg.name}: ${l.title}`); shareProgress(l);
       e.currentTarget.remove(); viewStep(id, n);
@@ -1811,7 +1828,7 @@ export function mountCourse(root, cfg) {
             ${N?.cards.length ? `<button type="button" class="cx-sa" data-cards aria-label="Flashcards" title="This lesson's flashcards">${ic("cards")}<span>Flashcards</span></button>` : ""}
             ${nQ ? `<a class="cx-sa" href="#co-check" data-jump="co-check" aria-label="Questions" title="Check yourself: ${nQ} question${nQ > 1 ? "s" : ""}">${ic("target")}<span>Questions</span></a>` : ""}
             <button type="button" class="cx-sa" data-mark aria-pressed="${marked(id)}" aria-label="Bookmark this lesson" title="Bookmark this lesson (B)">${ic(marked(id) ? "bookmarked" : "bookmark")}<span>${marked(id) ? "Bookmarked" : "Bookmark"}</span></button>
-            <button type="button" class="cx-sa" data-strip-sched aria-label="Schedule revision" title="Put revising it in your plan">${ic("clock")}<span>Schedule</span></button>
+            <button type="button" class="cx-sa" data-strip-create aria-label="Create from this lesson" title="Flashcards, a mind map, a quiz, notes, a plan or a pathway, already set up for this lesson">${ic("plus")}<span>Create</span></button>
             <button type="button" class="cx-sa" data-strip-related aria-label="Related" title="What it builds on and connects to">${ic("link")}<span>Related</span></button>
             <button type="button" class="cx-ib" data-strip-view title="Reading: summary, key points, listen, focus, text settings" aria-label="Reading options">${ic("text")}</button>
             <span class="cx-pn">${prev ? `<a class="cx-ib" href="#/lesson/${prev.id}" title="Previous: ${esc(prev.title)} (←)" aria-label="Previous lesson">${ic("left")}</a>` : `<span class="cx-ib off">${ic("left")}</span>`}<small>${l.i + 1} / ${u.lessons.length}</small>${next ? `<a class="cx-ib" href="#/lesson/${next.id}" title="Next: ${esc(next.title)} (→)" aria-label="Next lesson">${ic("right")}</a>` : `<span class="cx-ib off">${ic("right")}</span>`}</span>
@@ -1834,6 +1851,7 @@ export function mountCourse(root, cfg) {
           ${nQ ? `<a class="cx-kc" href="#co-check" data-jump="co-check"><span>${ic("target")}</span><b>Check yourself</b><small>${nQ} question${nQ > 1 ? "s" : ""}</small></a>` : ""}
           ${N.cards.length ? `<button type="button" class="cx-kc cx-deck" data-cards style="--n:${Math.min(3, N.cards.length - 1)}"><span>${ic("cards")}</span><b>Flashcards</b><small>${N.cards.length} card${N.cards.length > 1 ? "s" : ""}</small></button>` : ""}
           ${nIx ? `<a class="cx-kc" href="#co-trylab" data-jump="co-trylab" data-kit-lab><span>${ic("cube")}</span><b>${PL === "Lab" ? "Interactive" : esc(PL)}</b><small>${nIx} to try</small></a>` : ""}
+          <button type="button" class="cx-kc" data-pathway><span>${ic("route")}</span><b>Master it</b><small>Learn · check · fix · re-test</small></button>
           <a class="cx-kc" href="#/quiz/${u.id}"><span>${ic("trophy")}</span><b>${U} quiz</b><small>${qz ? `best ${pc(qz.best)}` : `+${XP.quiz} XP`}</small></a>
           <a class="cx-kc" href="#/target/${encodeTest({ minutes: 5, scope: "lessons", lessons: (g?.lessons || [l]).map((x) => x.id) })}"><span>${ic("bolt")}</span><b>Target test</b><small>5 min · ${esc(g?.title || "this lesson")}</small></a>
         </nav>` : ""}
@@ -1910,8 +1928,34 @@ export function mountCourse(root, cfg) {
     main.querySelector("[data-mark]").addEventListener("click", () => toggleMark(id));
     // the strip's own actions (Notes, Schedule, Related) and its Reading menu: everything about how the lesson is read
     main.querySelector("[data-strip-notes]")?.addEventListener("click", () => reading?.openNotes());
-    main.querySelector("[data-strip-sched]")?.addEventListener("click", () => runResourceAction("schedule", lessonRes(l), { store, app: appHref }));
+    // Create: every tool opens already set up for this lesson (kit/ui/create.js): the subject, course, exam board,
+    // topic, lesson and its specification points are known, so nothing is asked again
+    const here = flowCtx(l), toApp = (hash) => { location.href = `${appHref}${hash}`; };
+    // the making actions, shared by the menu and by a pathway's step (#/lesson/<id>?create=cards|map|quiz)
+    createFrom = (k) => ({
+      cards: () => { if (!N) return; handOff(here, { facts: factsOf(N), tool: "cards" }); toApp("#/tools/cards/new"); },
+      map: () => { if (!N) return; handOff(here, { facts: factsOf(N), tool: "map" }); toApp("#/tools/map/new"); },
+      questions: () => { handOff(here, { pick: true, tool: "quiz" }); toApp("#/tools/quiz/practice"); },
+      quiz: () => { handOff(here, { pick: true, tool: "quiz" }); toApp("#/tools/quiz/timed"); },
+    }[k] || (() => {}))();
+    createMenu?.stop(); createMenu = popMenu(main.querySelector("[data-strip-create]"), "", () => [
+      "Make from this lesson",
+      N ? { icon: "cards", label: "Flashcards", sub: "Its key facts as cards, ready to edit", run: () => createFrom("cards") } : null,
+      N ? { icon: "grid", label: "Mind map", sub: "Its ideas on a map, ready to arrange", run: () => createFrom("map") } : null,
+      { icon: "notes", label: "Notes", sub: "A page that remembers this lesson", run: () => toApp(`#/notes/from/${encodeURIComponent(here.rid)}?t=${encodeURIComponent(l.title)}`) },
+      N ? { icon: "inbox", label: "Summary", sub: "The key ideas on one page", run: () => revisionNotes() } : null,
+      "Practise",
+      { icon: "target", label: "Question set", sub: "Questions from this lesson, at your own pace", run: () => createFrom("questions") },
+      { icon: "clock", label: "Timed quiz", sub: "Against the clock, like the exam", run: () => createFrom("quiz") },
+      "Organise",
+      { icon: "calendar", label: "Revision task", sub: "Revise it on a day you choose", run: () => runResourceAction("schedule", lessonRes(l), { store, app: appHref }) },
+      { icon: "clock", label: "Study plan block", sub: "A block in your plan, named for it", run: () => toApp(`#/plan?title=${encodeURIComponent(`Revise ${l.title}`)}`) },
+      { icon: "inbox", label: "Collection", sub: "Keep it in a folder", run: () => organiseDialog(lessonRes(l), "folders") },
+      "-",
+      { icon: "route", label: "A pathway", sub: "Learn, check, fix the gaps, re-test: step by step", run: () => pathwayDialog(here, { store }) },
+    ]);
     main.querySelector("[data-strip-related]")?.addEventListener("click", () => relatedTopics());
+    main.querySelector("[data-pathway]")?.addEventListener("click", () => pathwayDialog(flowCtx(l), { store }));
     viewMenu?.stop(); viewMenu = popMenu(main.querySelector("[data-strip-view]"), "", () => {
       const compact = Boolean(main.querySelector(".co-lesson.gx-compact"));
       // grouped by what the learner wants: to read it another way, to look something up, or to change the text
@@ -1977,7 +2021,7 @@ export function mountCourse(root, cfg) {
         q?.closest(".co-qn")?.scrollIntoView({ behavior: "smooth", block: "center" }); q?.querySelector("input, button")?.focus({ preventScroll: true });
         return;
       }
-      S.done[id] = Date.now(); save(); track("lesson_complete", cfg.site);
+      S.done[id] = Date.now(); save(); track("lesson_complete", cfg.site); flowSignal({ k: "learn", coursePath, lesson: id });
       // put into the plan from its ••• menu: the plan block is ticked off too
       for (const b of scheduledFor(lessonRes(l).rid)) store().then(async (st) => { const blk = (await st.listBlocks(b.day, b.day)).find((x) => x.id === b.id); if (blk && !blk.done) { await st.saveBlock({ ...blk, done: true }); toast("Ticked off in your plan too.", { key: "plan-tick", icon: "check" }); } if (!blk) unschedule(b.id); }).catch(() => {});
       ledger({ event: "lesson_completed", concept: `${cfg.slug}:${id}`, source: "course", detail: { seconds: Math.round((lt.current()?.ms || 0) / 1000) + (S.time?.[id]?.s || 0) } }); e.currentTarget.disabled = true; e.currentTarget.querySelector("span").textContent = "Completed ✓";
@@ -2019,6 +2063,14 @@ export function mountCourse(root, cfg) {
       <div class="cx-donelv"><span>Level ${L.n}${ups ? " · level up!" : ""}</span><div class="co-bar"><i style="width:${from * 100}%"></i></div><small>${(L.to - xp).toLocaleString()} XP to level ${L.n + 1}</small></div>
       ${topicStrip(l, { fresh: true })}
       <p class="cx-doneunit">${dot(statusOf(l.id))} ${STATUS[statusOf(l.id)].label} · ${U} ${l.unit.n}: ${r.done} of ${r.total} lessons done${comboBest >= 3 ? ` · best run ${comboBest} in a row` : ""}</p>
+      ${(() => {
+        // one useful next step, not twenty: what this lesson most needs now (kit/learning/workflow.js suggest)
+        const openM = mistakes().filter((m) => !m.resolved && m.lesson?.rid === lessonRes(l).rid).length;
+        const k = suggest({ read: true, done: true, checked: Boolean(nQ) && right >= Math.ceil(nQ / 2), mistakes: openM });
+        if (k === "learn") return "";
+        const ctx = flowCtx(l), live = activeFlow();
+        return `<div class="cx-donestep"><span>${ic(STEPS[k].icon)}</span><p><b>Next: ${esc(STEPS[k].verb)}</b><small>${esc(STEPS[k].line)}</small></p><a class="btn btn-ghost lg btn-sm" href="${esc(hrefOf(k, ctx))}" data-close><span>Go</span></a>${live ? "" : `<button type="button" class="gx-link" data-donepath>Or make it a pathway</button>`}</div>`;
+      })()}
       ${nQ && right < nQ ? `<p class="cx-donetip">${ic("target")} ${nQ - right} question${nQ - right === 1 ? "" : "s"} still to get right. They'll come back in Revise, or <a href="#co-check" data-close data-jump="co-check">try them now</a>.</p>` : ""}
       <div class="co-row cx-donego">${next ? "" : `<a class="btn btn-light lg" href="#/learn" data-close><span>Back to the syllabus</span></a>`}
         ${cardsLeft ? `<button type="button" class="btn btn-ghost lg" data-recall><span>${ic("cards")} Recall the ${N.cards.length} flashcards</span></button>` : ""}
@@ -2043,7 +2095,7 @@ export function mountCourse(root, cfg) {
       d.addEventListener("click", (e) => { if (e.target.closest("[data-stopnext]")) stop(); });
       d.addEventListener("keydown", (e) => { if (e.key !== "Enter") stop(); }, { once: true });
     }
-    d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close]")) close(); if (e.target.closest("[data-recall]")) { close(); flashcards(N.cards, l, N); } });
+    d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close]")) close(); if (e.target.closest("[data-recall]")) { close(); flashcards(N.cards, l, N); } if (e.target.closest("[data-donepath]")) { close(); pathwayDialog(flowCtx(l), { store }); } });
     addEventListener("keydown", key, true);
     document.body.append(d); confetti();
     d.querySelector(".cx-donenext, .cx-donego a, .cx-donego button").focus();
@@ -2272,6 +2324,7 @@ export function mountCourse(root, cfg) {
   // them weakest, foundations first where the course has a concept graph. Answers count as ordinary practice.
   const weakTargets = () => weaknessTargets(S.attempts || [], { exploration: EXPLORE, levels: cfg.levels || null, graph, limit: 5 });
   async function viewWeak() {
+    flowSignal({ k: "gaps", coursePath });
     const targets = weakTargets();
     if (!targets.length) { main.innerHTML = `<div class="co-panel"><span class="co-kicker">Target my weaknesses</span><h2>No weak spots measured yet</h2><p>Gradify only calls something weak when your own answers show it: a lesson where you've got most questions wrong, one whose recent answers are worse than before, or a lab challenge you've tried and not met. Answer a few more check questions and come back.</p><a class="btn btn-light lg btn-sm" href="#/learn"><span>Continue learning</span></a></div>`; return; }
     main.innerHTML = `<div class="co-panel"><p>Building your practice set…</p></div>`;
@@ -2338,7 +2391,7 @@ export function mountCourse(root, cfg) {
       shown = false; attempt = ""; grade = null; sure = null; t0 = Date.now(); step();
     };
     const step = () => {
-      if (k >= due.length) { ctl.abort(); main.innerHTML = `<div class="co-panel co-result"><div class="co-burst">${ic("cards")}</div><h2>${done} cards reviewed</h2><p>+${done * XP.review} XP. Come back tomorrow for the next batch.</p><a class="btn btn-light lg btn-sm" href="#/learn"><span>Back to the path</span></a> ${revisitLink()}</div>`; save(); return; }
+      if (k >= due.length) { ctl.abort(); if (done) flowSignal({ k: "revise", coursePath }); main.innerHTML = `<div class="co-panel co-result"><div class="co-burst">${ic("cards")}</div><h2>${done} cards reviewed</h2><p>+${done * XP.review} XP. Come back tomorrow for the next batch.</p><a class="btn btn-light lg btn-sm" href="#/learn"><span>Back to the path</span></a> ${revisitLink()}</div>`; save(); return; }
       const c = due[k], st = S.cards[c.id] || {}, pv = preview(st, { now: at }), l = byId[c.lesson];
       main.innerHTML = `<section class="co-revsess study-session"><div class="co-crumbs"><span>Review · ${k + 1} of ${due.length}</span><a href="#/lesson/${c.lesson}">${esc(l.title)}</a></div><div class="co-qbar"><i style="width:${(k / due.length) * 100}%"></i></div>
         <article class="flash-card ${shown ? "shown" : ""}" aria-live="polite">
@@ -2491,6 +2544,8 @@ export function mountCourse(root, cfg) {
       clearInterval(timer); routeStop = null;
       const n = rows.length, p = n ? rows.reduce((a, r) => a + r.score, 0) / n : 0, ms = Date.now() - t0, by = targetResults(rows);
       if (n) assessState(`Target test · ${scopeLabel}`, "target", { state: "completed", answered: n, total: items.length, score: Math.round(p * 100), pass: p >= 0.7 });
+      // credit only the lessons that were actually answered, not every lesson the test was asked to cover
+      if (n) flowSignal({ k: "retest", coursePath, lessons: [...new Set(rows.map((r) => r.lesson))], score: p });
       // XP for each question solved for the first time (as in the problem bank), paid once at the end
       let gain = 0; for (const r of rows) if (r.score >= 0.7 && !S.solved[r.key]) { S.solved[r.key] = Date.now(); gain += XP.problem; }
       if (gain) save();
@@ -3089,7 +3144,7 @@ export function mountCourse(root, cfg) {
     paintCrumbs(view, arg);
     const fpref = (() => { try { return localStorage.getItem(FK) === "1"; } catch { return false; } })();
     if (view === "lesson") { if (fpref !== focusOn()) setFocus(fpref); } else if (focusOn()) { document.documentElement.classList.remove("cx-focus"); document.querySelector(".cx-focusx")?.remove(); }
-    ctxBar?.stop(); ctxBar = null; sectionFold?.stop(); sectionFold = null; reading?.stop(); reading = null; viewMenu?.stop(); viewMenu = null;
+    ctxBar?.stop(); ctxBar = null; sectionFold?.stop(); sectionFold = null; reading?.stop(); reading = null; viewMenu?.stop(); viewMenu = null; createMenu?.stop(); createMenu = null;
     paintDock(view);
     // the trail of places (kit/ui/places.js): coming back to the previous place puts you where you were on it
     const arrived = arriveHere({ href: location.hash || "#/", kind: view, title: "" });
@@ -3101,6 +3156,8 @@ export function mountCourse(root, cfg) {
     else if (view === "step") await viewStep(arg, Number(sec) || 0);
     else if (view === "lesson") {
       await viewLesson(arg);
+      // a pathway's making step: open the tool already set up from this lesson
+      { const k = new URLSearchParams(location.hash.split("?")[1] || "").get("create"); if (k) { history.replaceState(null, "", location.hash.split("?")[0]); createFrom(k); return; } }
       if (sec) setTimeout(() => {
         const el = document.getElementById(sec); if (!el) return;
         for (let d = el.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true;

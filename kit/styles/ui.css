@@ -874,3 +874,61 @@ mark.gx-find.on { background: #facc15; color: #111; box-shadow: 0 0 0 2px #facc1
 .gx-pickx .gx-ic { width: 10px; height: 10px; }
 .gx-picks-save { margin-left: auto; font-size: 13px; }
 .gx-picks-save .gx-ic { width: 13px; height: 13px; }
+
+/* ---------- pathways (kit/ui/workflow.js): the live one, one line at the bottom of every page ---------- */
+.wf-bar { position: fixed; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 70; display: flex; align-items: center; gap: 4px; max-width: min(460px, calc(100vw - 32px)); padding: 5px; border-radius: 16px; color: var(--fg); background: light-dark(#ffffff, #1b1b20); border: 1px solid var(--line-strong); box-shadow: 0 14px 36px -16px rgba(0, 0, 0, .5); }
+.wf-bar[hidden] { display: none; }
+.wf-main { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; padding: 4px 8px; border: 0; border-radius: 11px; background: none; color: inherit; text-align: left; cursor: pointer; }
+.wf-main:hover { background: rgba(var(--ink-rgb), .06); }
+.wf-t { display: grid; min-width: 0; } .wf-t small { font-size: 11.5px; color: var(--mute); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .wf-t b { font-size: 13.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wf-ring { flex: none; width: 26px; height: 26px; border-radius: 50%; background: conic-gradient(var(--gx-ok, #16a34a) calc(var(--p, 0) * 360deg), rgba(var(--ink-rgb), .12) 0); -webkit-mask: radial-gradient(circle, transparent 8px, #000 8.5px); mask: radial-gradient(circle, transparent 8px, #000 8.5px); }
+.wf-go { flex: none; display: inline-flex; align-items: center; gap: 5px; height: 36px; padding: 0 12px; border: 0; border-radius: 11px; background: var(--invert-bg, #111); color: var(--invert-fg, var(--fg)); font: 700 13px var(--sans); text-decoration: none; cursor: pointer; }
+.wf-go .gx-ic { width: 15px; height: 15px; }
+.wf-x { flex: none; display: inline-grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 10px; background: none; color: var(--mute); cursor: pointer; }
+.wf-x:hover { color: var(--fg); background: rgba(var(--ink-rgb), .07); } .wf-x .gx-ic { width: 15px; height: 15px; }
+.wf-panel { position: absolute; left: 0; bottom: calc(100% + 8px); width: min(360px, calc(100vw - 32px)); padding: 10px; border-radius: 16px; background: light-dark(#ffffff, #1b1b20); border: 1px solid var(--line-strong); box-shadow: 0 18px 44px -18px rgba(0, 0, 0, .5); }
+.wf-panel[hidden] { display: none; }
+.wf-acts { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 4px 2px; font-size: 13px; }
+/* on a phone it sits beside the quick-actions button (48px, 12px in from the right), never under it; open, it comes above */
+@media (max-width: 760px) { .wf-bar { left: 12px; right: 72px; max-width: none; bottom: calc(92px + env(safe-area-inset-bottom)); } }
+.wf-bar:has(.wf-panel:not([hidden])) { z-index: 130; }
+@media (pointer: coarse) { .wf-go { height: 44px; } .wf-x { width: 44px; height: 44px; } }
+@media print { .wf-bar { display: none !important; } }
+/* the Listen player and the session pill sit above the bar when both are there */
+html.has-wf .cx-player { bottom: calc(84px + env(safe-area-inset-bottom)); }
+@media (max-width: 760px) { html.has-wf .cx-player { bottom: calc(164px + env(safe-area-inset-bottom)); } }
+
+/* a pathway's steps: in the bar's panel, the start dialog and Edit the steps */
+.wf-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.wf-step { display: flex; align-items: center; gap: 10px; padding: 7px 8px; border-radius: 11px; }
+.wf-step.on { background: rgba(var(--ink-rgb), .06); }
+.wf-ic { flex: none; display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 9px; background: rgba(var(--ink-rgb), .06); color: var(--mute); }
+.wf-ic .gx-ic { width: 15px; height: 15px; }
+.wf-step.done .wf-ic, .wf-ok { background: color-mix(in srgb, var(--gx-ok, #16a34a) 15%, transparent); color: var(--gx-ok, #16a34a); }
+.wf-step.skipped { opacity: .55; }
+.wf-st { flex: 1; display: grid; min-width: 0; } .wf-st b { font-size: 14px; } .wf-st small { font-size: 12px; color: var(--mute); }
+.wf-ed { display: inline-flex; gap: 2px; }
+.wf-mini { display: inline-grid; place-items: center; width: 30px; height: 30px; border: 0; border-radius: 8px; background: none; color: var(--mute); cursor: pointer; }
+.wf-mini:hover:not(:disabled) { color: var(--fg); background: rgba(var(--ink-rgb), .07); } .wf-mini:disabled { opacity: .3; cursor: default; }
+.wf-mini .gx-ic { width: 14px; height: 14px; } .wf-down .gx-ic { transform: rotate(180deg); }
+.wf-dlg { display: grid; gap: 12px; } .wf-dlg > .sub { margin: 0; }
+.wf-tpls { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.wf-tpl { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line-strong); border-radius: 12px; cursor: pointer; }
+.wf-tpl:has(input:checked) { border-color: var(--fg); background: rgba(var(--ink-rgb), .04); }
+.wf-tpl input { margin-top: 3px; } .wf-tpl span { display: grid; gap: 2px; } .wf-tpl b { font-size: 14px; } .wf-tpl small { font-size: 12.5px; color: var(--mute); }
+.wf-box { padding: 4px; border-radius: 14px; border: 1px solid var(--line); }
+.wf-add { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--mute); }
+.wf-add select { min-height: 36px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: inherit; }
+@media (pointer: coarse) { .wf-mini { width: 44px; height: 44px; } }
+
+/* Today: pathways to carry on, finished ones and their outcome, one-tap starts */
+.wf-today .wf-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 4px; }
+.wf-row { display: flex; align-items: center; gap: 12px; padding: 8px 4px; }
+.wf-row .wf-t { flex: 1; } .wf-row .wf-t b { font-size: 14.5px; } .wf-row .wf-t small { font-size: 12.5px; }
+.wf-quick { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 12px; }
+.wf-quick .chip { cursor: pointer; }
+.wf-h4 { margin: 14px 0 0; font-size: 13px; color: var(--mute); font-weight: 600; }
+
+/* where something was made from (kit/ui/create.js) */
+.gx-from { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 14px; margin: 0 0 12px; padding: 8px 12px; border-radius: 12px; background: rgba(var(--ink-rgb), .05); font-size: 13.5px; color: var(--mute); }
+.gx-from b { color: var(--fg); } .gx-from a { font-weight: 600; color: var(--fg); }
