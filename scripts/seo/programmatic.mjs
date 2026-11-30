@@ -66,7 +66,7 @@ function mindMap(c, u) {
   <details class="mm-outline"><summary>The mind map as an outline</summary><ul><li><b>${esc(u.title)}</b><ul>${[...groups.entries()].map(([name, ls]) => `<li>${esc(name)}${ls.length > 1 || ls[0] !== name ? `<ul>${ls.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}</li>`).join("")}</ul></li></ul></details>`;
 }
 
-let SHARED_UNIT_TITLES = new Set();
+let SHARED_UNIT_TITLES = new Set(), SHARED_PLAN_NAMES = new Set();
 function unitPage(c, u) {
   const cards = u.lessons.reduce((s, l) => s + l.cards.length, 0), sample = sampleCards(u);
   const terms = u.lessons.flatMap((l) => l.terms.slice(0, 1)).slice(0, 14);
@@ -203,8 +203,12 @@ function planPage(c, p) {
   const plan = []; let wk = 1, load = 0;
   for (const u of units) { let left = u.count; while (left > 0) { const take = Math.min(left, perWeek - load); (plan[wk - 1] ||= []).push(`${u.title}${take < u.count ? ` (${take} lessons)` : ""}`); left -= take; load += take; if (load >= perWeek) { wk++; load = 0; } } }
   const fam = familyOf(c.slug), tips = TIPS[fam];
-  const named = p.name.toLowerCase().includes(c.name.toLowerCase().split(" ")[0]) ? p.name : `${c.name}: ${p.name}`;
-  const title = [`${named} Study Plan: ${weeks}-Week Timetable · Gradify`, `${named} Study Plan (${weeks} Weeks)`, `${named} Study Plan`, named].find((t) => t.length <= 60) || `${named.slice(0, 57)}…`;
+  // title case ("A level" → "A Level"), "revision timetable" (searched alongside "study plan"), and the plan's own name
+  // without its course when no other course has a plan with that name, rather than cutting it off
+  const P = titleCase(p.name).replace(/\bA level\b/i, "A Level"), own = p.name.toLowerCase().includes(c.name.toLowerCase().split(" ")[0]);
+  const named = own ? P : `${c.name}: ${P}`, alone = !own && !SHARED_PLAN_NAMES.has(p.name.toLowerCase()) ? P : null;
+  const title = firstFit([`${named} Study Plan: Free ${weeks}-Week Revision Timetable`, `${named} Study Plan: ${weeks}-Week Revision Timetable`, `${named} Revision Timetable (${weeks} Weeks)`, `${named} Study Plan (${weeks} Weeks)`, `${named} Study Plan`,
+    ...(alone ? [`${alone} Study Plan: ${weeks}-Week Revision Timetable`, `${alone} Study Plan (${weeks} Weeks)`, `${alone} Study Plan`] : []), named.length <= 60 ? named : `${named.slice(0, 57).replace(/\s+\S*$/, "")}…`]);
   const description = `A free ${weeks}-week ${p.name} study plan: ${plural(total, "lesson")} across ${plural(units.length, "topic")} in order, with flashcards and practice questions, and revision tips for ${c.name}.`;
   return {
     path: `study-plan/${c.slug}-${p.id}/index.html`, title, description, noindex: thin, updated: "2026-11-23", crumbs: [["Study plans", "study-plan/"], [p.name, `study-plan/${c.slug}-${p.id}/`]],
@@ -367,6 +371,8 @@ export async function programmaticPages() {
   // unit names used by more than one course keep their subject in the title (unitPage)
   const seen = new Map(); for (const c of all) for (const t of new Set(c.units.map((u) => u.title.toLowerCase()))) seen.set(t, (seen.get(t) || 0) + 1);
   SHARED_UNIT_TITLES = new Set([...seen].filter(([, n]) => n > 1).map(([t]) => t));
+  const seenPlans = new Map(); for (const c of all) for (const t of new Set((c.paths || []).map((p) => p.name.toLowerCase()))) seenPlans.set(t, (seenPlans.get(t) || 0) + 1);
+  SHARED_PLAN_NAMES = new Set([...seenPlans].filter(([, n]) => n > 1).map(([t]) => t));
   for (const e of terms.values()) pages.push(termPage(e, terms));
   pages.push(termsHub(terms));
   pages.push(researchPage(all, terms));
@@ -380,7 +386,7 @@ export async function programmaticPages() {
   // drop plan links to plans that weren't made (a path with no lessons)
   const made = new Set(pages.map((p) => p.path.replace(/index\.html$/, "")));
   for (const pg of pages) pg.body = pg.body.replace(/<li><a href="\/(study-plan\/[^"]+)">[\s\S]*?<\/li>/g, (m, h) => (made.has(h) ? m : ""));
-  const hub = (folder, name, has, line) => ({ path: `${folder}/index.html`, ogType: "website", crumbs: [[name, `${folder}/`]], title: `${name}: Free, by Subject · Gradify`,
+  const hub = (folder, name, has, line) => ({ path: `${folder}/index.html`, ogType: "website", crumbs: [[name, `${folder}/`]], title: { questions: "Free Practice Questions With Answers, by Subject", "exam-traps": "Common Exam Mistakes by Subject and How to Avoid Them" }[folder] || `${name}: Free, by Subject · Gradify`,
     description: `Free ${name.toLowerCase()} for ${all.filter(has).length} subjects, from GCSE and A level to university, taken from Gradify's course notes.`,
     body: `<h1>${name}</h1><p class="lead">${line}</p><ul class="cards">${all.filter(has).map((c) => `<li><a href="/${folder}/${c.slug}/">${esc(c.name)}</a><span>${esc(c.site)}</span></li>`).join("")}</ul>` });
   pages.push(hub("questions", "Practice questions", (c) => c.hasQ, "Practice questions with answers and explanations, from foundation recall to stretch. Answer first, then reveal."));

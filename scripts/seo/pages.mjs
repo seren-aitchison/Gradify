@@ -1,5 +1,11 @@
 // Comparison pages, the study glossary, printable templates, and the About and Ambassadors pages.
 import { faq, related, optIn, esc, ORG } from "./shell.mjs";
+import { titleCase, firstFit } from "./serp.mjs";
+/** "What Is the Feynman Technique? Definition and How to Use It": title case, "the" before a named method, ≤ 60 */
+export function glossaryTitle(term) {
+  const T = titleCase(term.replace(/ \(.*\)/, "")), is = /[a-z][^s]s$/.test(T) ? "Are" : "Is", the = /(technique|method|system|effect|curve|principle|rule|matrix|model|loop)$/i.test(T) ? "the " : "";
+  return firstFit([`What ${is} ${the}${T}? Definition and How to Use It`, `What ${is} ${the}${T}? Definition`, `${T}: Definition and How to Use It`, T]);
+}
 import { ALTS } from "./guides2.mjs";
 
 const U = "2026-11-23";
@@ -78,7 +84,7 @@ export function glossaryPages() {
   const name = Object.fromEntries(TERMS.map(([s, n]) => [s, n]));
   const set = { "@type": "DefinedTermSet", "@id": "https://getgradify.com/glossary/#set", name: "Gradify study glossary" };
   const pages = TERMS.map(([slug, term, def, more, inGradify, rel]) => ({
-    path: `glossary/${slug}/index.html`, title: `What Is ${term.replace(/ \(.*\)/, "")}? Definition and How to Use It · Gradify`, description: def.slice(0, 155), updated: U, crumbs: [["Glossary", "glossary/"], [term, `glossary/${slug}/`]],
+    path: `glossary/${slug}/index.html`, title: glossaryTitle(term), description: def.slice(0, 155), updated: U, crumbs: [["Glossary", "glossary/"], [term, `glossary/${slug}/`]],
     schema: [{ "@type": "DefinedTerm", name: term, description: def, url: `https://getgradify.com/glossary/${slug}/`, inDefinedTermSet: set }],
     body: `<h1>What is ${esc(term.replace(/ \(.*\)/, "").replace(/^(\w)/, (c) => c.toLowerCase()))}?</h1><p class="answer">${def}</p><h2>Why it matters</h2><p>${more}</p><h2>How to use it in Gradify</h2><p>${inGradify}</p>
     ${related("Related terms", rel.map((r) => [`glossary/${r}/`, name[r], ""]).concat([["guides/active-recall/", "The complete guide to active recall", ""]]))}`,
@@ -100,7 +106,7 @@ export const TEMPLATES = [
 ];
 export function templatePages() {
   const pages = TEMPLATES.map(([slug, name, desc, table]) => ({
-    path: `templates/${slug}/index.html`, title: `${name} (Free Printable PDF) · Gradify`, description: desc, updated: U, crumbs: [["Templates", "templates/"], [name, `templates/${slug}/`]],
+    path: `templates/${slug}/index.html`, title: ((N) => firstFit([/template$/i.test(N) ? `${N}: Free Printable PDF` : `${N}: Free Printable PDF Template`, `${N} (Free Printable PDF)`, N]))(titleCase(name).replace(/(\d)-day\b/i, "$1-Day")), description: desc, updated: U, crumbs: [["Templates", "templates/"], [name, `templates/${slug}/`]],
     schema: [{ "@type": "CreativeWork", name, description: desc, isAccessibleForFree: true, license: "https://creativecommons.org/licenses/by/4.0/", creator: { "@id": "https://getgradify.com/#org" } }],
     body: `<h1>${name}</h1><p class="answer">${desc} Free to print or save as a PDF, and free to share with credit.</p>
     <p class="no-print"><button type="button" class="btn btn-primary lg" data-print><span>Print or save as PDF</span></button></p>
