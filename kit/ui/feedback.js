@@ -38,6 +38,15 @@ function regionEl() {
  *   onClose({ undone }) when it goes, however it goes }. undo() may return a promise; false means too late, and a
  *   rejection that it failed (the notice stays, to try again)
  */
+/** which notice goes when a new one (`added`) makes too many: the oldest plain one (no Undo, not kept until dealt with);
+ * if there's none, nothing goes until there are more than five, then the oldest that isn't kept until dealt with */
+export function evictFrom(kids, added) {
+  if (kids.length <= 3) return null;
+  const plain = kids.find((x) => !x._sticky && !x._undo && x !== added);
+  if (plain) return plain;
+  return kids.length > 5 ? kids.find((x) => !x._sticky && x !== added) || kids[0] : null;
+}
+
 export function toast(message, opts = {}) {
   if (typeof document === "undefined") return { close() {} };
   const box = regionEl();
@@ -56,8 +65,7 @@ export function toast(message, opts = {}) {
   // past three, the oldest plain notice goes; if there's none, Undos and recoveries stay (up to five at most, then
   // the oldest of those goes, so the stack can't grow without end)
   while (box.children.length > 3) {
-    const kids = [...box.children], plain = kids.find((x) => !x._sticky && !x._undo && x !== el);
-    const old = plain || (kids.length > 5 ? kids.find((x) => !x._sticky && x !== el) || box.firstElementChild : null);
+    const old = evictFrom([...box.children], el);
     if (!old) break;
     if (old._close) old._close(true); else old.remove();
   }

@@ -174,3 +174,18 @@ test("feedback moments: every one has a haptic; sounds and haptics are learner s
   assert.equal(SETTINGS.find((s) => s.k === "sound").opts[0][1], "Off", "sounds are off unless turned on");
   assert.equal(SETTINGS.find((s) => s.k === "haptics").opts[0][1], "On");
 });
+
+test("the notice limit removes plain notices first and keeps Undo and recovery notices", async () => {
+  const { evictFrom } = await import("../kit/ui/feedback.js");
+  const n = (name, o = {}) => ({ name, _sticky: Boolean(o.sticky), _undo: Boolean(o.undo) });
+  // plain, rebuild Undo, recovery, then a blocked-Undo message: the plain one goes
+  let kids = [n("plain"), n("rebuild undo", { undo: true }), n("recovery", { sticky: true }), n("blocked")];
+  assert.equal(evictFrom(kids, kids[3]).name, "plain");
+  // rebuild Undo, recovery, another Undo, then the blocked message: nothing goes
+  kids = [n("rebuild undo", { undo: true }), n("recovery", { sticky: true }), n("other undo", { undo: true }), n("blocked")];
+  assert.equal(evictFrom(kids, kids[3]), null);
+  // past five, the oldest that isn't kept until dealt with goes (never the recovery)
+  kids = [n("recovery", { sticky: true }), n("u1", { undo: true }), n("u2", { undo: true }), n("u3", { undo: true }), n("u4", { undo: true }), n("new")];
+  assert.equal(evictFrom(kids, kids[5]).name, "u1");
+  assert.equal(evictFrom(kids.slice(0, 3), null), null);
+});
