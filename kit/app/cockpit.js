@@ -244,16 +244,18 @@ export function wireCockpit(view, ctx) {
   const packs = packsOf(ctx);
   // a planned session ticked off from Today (Coming up, or the upcoming-learning widget): the same record the
   // calendar keeps. One listener on the view, reading the latest render's context.
-  view._cockpit = ctx;
+  view._cockpit = ctx; view._blocksDone = new Set();
   if (!view._blockDoneWired) {
     view._blockDoneWired = true;
     view.addEventListener("click", async (e) => {
       const t = e.target.closest("[data-block-done]"), c = view._cockpit; if (!t || !c?.store) return;
       const b = c.blocks.find((x) => x.id === t.dataset.blockDone); if (!b) return;
-      t.disabled = true; haptic("tap");
-      // a failed save leaves the tick ready to try again, and says so
-      try { await c.store.saveBlock({ ...b, done: true }); }
-      catch { t.disabled = false; uiToast("Couldn't mark it done just now. Try again in a moment.", { tone: "warn", key: "block-done" }); return; }
+      // the same session can have two ticks on Today: one save each, and once done it stays done until Today reloads
+      const busy = (view._blocksDone ||= new Set()); if (busy.has(b.id)) return;
+      busy.add(b.id); t.disabled = true; haptic("tap");
+      // only `done` changes, so a session Autopilot has just moved keeps its new time; a failed save can be retried
+      try { await c.store.saveBlock({ id: b.id, done: true }); }
+      catch { busy.delete(b.id); t.disabled = false; uiToast("Couldn't mark it done just now. Try again in a moment.", { tone: "warn", key: "block-done" }); return; }
       c.onDone?.(b);
     });
   }

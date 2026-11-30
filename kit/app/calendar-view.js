@@ -46,7 +46,10 @@ export async function mountCalendar(host, ctx) {
   const routines = () => intel().routines || [];
 
   // ---------- data ----------
-  async function load() {
+  // one load at a time: two at once could each make the same routine session before either records it
+  let loading = Promise.resolve();
+  function load() { const run = loading.then(loadNow); loading = run.catch(() => {}); return run; }
+  async function loadNow() {
     const [from, to] = rangeOf(S.view, S.day);
     // the whole export window too, so what's shown, what's exported and the sync status all see the same plan
     const lo = [from, addDays(today, -7)].sort()[0], hi = [to, addDays(today, EXPORT_DAYS)].sort().reverse()[0];
@@ -159,7 +162,7 @@ export async function mountCalendar(host, ctx) {
     const [from, to] = rangeOf(S.view, S.day), F = facets(S.all.filter((b) => b.day >= addDays(today, -7)), subjects());
     const title = S.view === "day" ? dl(S.day, { weekday: "long", day: "numeric", month: "long" }) : S.view === "month" ? dl(S.day, { month: "long", year: "numeric" }) : S.view === "week" ? `${dl(from, { day: "numeric", month: "short" })} – ${dl(to, { day: "numeric", month: "short" })}` : `From ${dl(from, { day: "numeric", month: "long" })}`;
     const nf = ["subject", "type", "source"].filter((k) => S.f[k]).length + (S.f.done === false ? 1 : 0);
-    const sync = intel().calExport && !S.stale ? syncStatus(S.all, intel().calExport, today) : null;
+    const sync = intel().calExport && !S.stale ? syncStatus(S.all.filter((b) => b.day >= addDays(today, -7) && b.day <= addDays(today, EXPORT_DAYS)), intel().calExport, today) : null;
     return `<div class="pc-bar">
       <div class="pc-nav"><button type="button" class="pc-ib" data-step="-1" aria-label="Earlier">${ic("left")}</button><button type="button" class="cp-pill" data-today>Today</button><button type="button" class="pc-ib" data-step="1" aria-label="Later">${ic("right")}</button><h3 class="pc-title" aria-live="polite">${esc(title)}</h3></div>
       <div class="gx-seg pc-views" role="group" aria-label="Calendar view">${VIEWS.map(([v, l]) => `<button type="button" data-view="${v}" aria-pressed="${S.view === v}">${l}</button>`).join("")}</div>
@@ -203,10 +206,16 @@ export async function mountCalendar(host, ctx) {
     await refresh();
     say({ html: `${why}: <b>${esc(b.title)}</b> → ${esc(dl(next.day))}${allDay(next) ? "" : ` ${hhmm(next.start_min)}`}${clashes.length ? `. It overlaps ${esc(clashes[0].title)}` : ""}.` }, { key: "pc", undo: async () => { await saveRow({ ...b, ...patch }, before); await refresh(); } });
   }
+  // a second click while the first is saving does nothing (so completion is never recorded twice)
+  const ticking = new Set();
   async function tick(b) {
-    await saveRow(b, { done: !b.done });
-    if (!b.done) { if (ctx.onDone) await ctx.onDone(strip(b)); else ctx.complete?.("Session done", { sub: b.title }); }
-    await refresh();
+    if (ticking.has(b.id)) return;
+    ticking.add(b.id);
+    try {
+      await saveRow(b, { done: !b.done });
+      if (!b.done) { if (ctx.onDone) await ctx.onDone(strip(b)); else ctx.complete?.("Session done", { sub: b.title }); }
+      await refresh();
+    } finally { ticking.delete(b.id); }
   }
   async function remove(b) {
     await ctx.store.deleteBlock(b.id);
@@ -367,20 +376,28 @@ export async function mountCalendar(host, ctx) {
     });
     show();
     async function apply() {
-      await ctx.saveIntel({ rest });
+      const prevRest = [...(intel().rest || [])];
       const removed = [], made = [];
-      const rollBack = async () => { for (const s of made) await ctx.store.deleteBlock(s.id).catch(() => {}); for (const b of removed) { const { id: _i, ...row } = strip(b); await ctx.store.saveBlock(row).catch(() => {}); } };
+      // putting a removed session back keeps its extras (link, task type, why) under its new id
+      const rollBack = async () => {
+        for (const s of made) await ctx.store.deleteBlock(s.id).catch(() => {});
+        const back = [];
+        for (const b of removed) { const { id: _i, ...row } = strip(b); const s = await ctx.store.saveBlock(row).catch(() => null); if (s && Object.keys(b.m || {}).length) back.push([s.id, { ...b.m, d: s.day }]); }
+        if (back.length) await setMetaMany(back).catch(() => {});
+      };
       try {
         // the new sessions first, then the old ones go: a failure part-way leaves the plan as it was
         for (const b of diff.add) { const { m, ...r } = b; const s = await ctx.store.saveBlock(r); made.push(s); if (m?.why || m?.link) await setMeta(s.id, { why: m.why, link: m.link, d: s.day }); }
         for (const b of diff.remove) { await ctx.store.deleteBlock(b.id); removed.push(b); }
+        // the rest days are kept only once the plan has changed, so a failure leaves them as they were too
+        await ctx.saveIntel({ rest });
       } catch {
         await rollBack(); await refresh();
         say("Couldn't rebuild the plan just now, so nothing has changed. Try again in a moment.", { key: "pc", tone: "warn", action: { label: "Try again", run: () => replanFlow() } });
         return;
       }
       await refresh();
-      say({ html: `Plan rebuilt: ${esc(diffLine(diff))}.` }, { key: "pc", undo: async () => { await rollBack(); await refresh(); } });
+      say({ html: `Plan rebuilt: ${esc(diffLine(diff))}.` }, { key: "pc", undo: async () => { await rollBack(); await ctx.saveIntel({ rest: prevRest }); await refresh(); } });
     }
   }
   async function exportNow() {

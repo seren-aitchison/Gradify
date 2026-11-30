@@ -55,7 +55,7 @@ export async function loadModel(store, profile, { courseNext = [], courses = [],
   const todays = blocks.filter((b) => b.day === today);
   const plannedMins = todays.filter((b) => (b.cal || "study") === "study").reduce((a, b) => a + b.end_min - b.start_min, 0);
   const plan = planDay({ items: prio.items, day: today, minutes: Math.max(0, dailyMinutes - plannedMins), intel, existing: todays, now });
-  const missed = reschedule({ blocks, minutes: dailyMinutes, intel, now });
+  const missed = reschedule({ blocks: blocks.map((b) => ({ ...b, m: chosen.bmeta?.[b.id] || {} })), minutes: dailyMinutes, intel, now });
   // the ledger adds what the tables can't show (abandoned sessions, forgetting, stages reached, recommendations followed)
   const LEDGER_ONLY = ["session_abandoned", "forgotten", "stage_reached", "misconception_fixed", "recommendation_followed", "mode_changed", "autopilot_change", "change_undone", "plan_accepted", "tell_applied", "calendar_synced", "notification_opened"];
   const events = [...eventStream({ cards, reviews, activity, blocks, now }), ...(ledger || []).filter((e) => LEDGER_ONLY.includes(e.event))].sort((a, b) => Date.parse(b.at) - Date.parse(a.at));

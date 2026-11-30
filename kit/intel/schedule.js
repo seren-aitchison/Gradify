@@ -74,7 +74,8 @@ export function planDay({ items = [], day, minutes = 20, intel = INTEL_DEFAULTS,
  */
 export function reschedule({ blocks = [], minutes = 20, intel = INTEL_DEFAULTS, now = Date.now(), horizon = 7 } = {}) {
   const today = dayKey(now), nowMin = minuteOf(now);
-  const missed = blocks.filter((b) => b.auto && !b.done && (b.cal || "study") === "study" && (b.day < today || (b.day === today && b.end_min <= nowMin)) && b.day >= dayKey(now - 7 * DAY));
+  // a session the learner pinned, marked a priority or made part of a routine stays where it is
+  const missed = blocks.filter((b) => b.auto && !b.done && !b.m?.pinned && !b.m?.prio && !b.m?.rule && (b.cal || "study") === "study" && (b.day < today || (b.day === today && b.end_min <= nowMin)) && b.day >= dayKey(now - 7 * DAY));
   const taken = blocks.filter((b) => !missed.includes(b) && b.day >= today);
   const load = (d) => taken.filter((b) => b.day === d && (b.cal || "study") === "study").reduce((a, b) => a + b.end_min - b.start_min, 0);
   const moves = [], unplaced = [];

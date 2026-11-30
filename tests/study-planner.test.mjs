@@ -163,3 +163,11 @@ test("no day goes past its limit for one long session, and revision before a dea
   assert.equal(prep[0].day, TODAY);
   assert.equal(prepFor({ ...dl, daysLeft: 3, day: "2026-12-03" }, { blocks: [], intel: INTEL, minutes: 60, now: NOW, sessions: 1, mins: 30 })[0].day, "2026-12-02", "one session: the day before");
 });
+
+test("reschedule leaves pinned, priority and routine sessions where they are", async () => {
+  const { reschedule } = await import("../kit/intel/schedule.js");
+  const now = Date.parse("2026-03-04T20:00:00"), y = "2026-03-03";
+  const mk = (id, m) => ({ id, day: y, start_min: 600, end_min: 630, title: id, auto: true, done: false, m });
+  const r = reschedule({ blocks: [mk("a", {}), mk("p", { pinned: true }), mk("q", { prio: true }), mk("r", { rule: "x" })], minutes: 120, now });
+  assert.deepEqual(r.missed.map((b) => b.id), ["a"]);
+});
