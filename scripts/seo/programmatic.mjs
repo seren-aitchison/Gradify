@@ -5,7 +5,7 @@
 // The course pages themselves are an app (hash routes); these are static HTML that search engines and AI crawlers read
 // without JavaScript, each linking into the live lesson.
 import { readFile } from "node:fs/promises";
-import { esc, related, toc, faq } from "./shell.mjs";
+import { esc, related, toc, faq, fitDesc } from "./shell.mjs";
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
 import { parseNotes, inline } from "../../kit/course/notes.js";
 import { qualPhrase, qualTitle, audience, firstFit, titleCase } from "./serp.mjs";
@@ -248,6 +248,27 @@ function crossLinks(all) {
     u.cross = [...score.values()].filter((r) => r.n >= 2).sort((a, b) => b.n - a.n).slice(0, 4);
   }
 }
+/** "Prevention Paradox: Meaning in Psychology & Sociology · Gradify", shortened to fit 60 characters */
+export function termTitle(name, courseNames = []) {
+  const N = titleCase(name), [a, b] = courseNames, n = courseNames.length;
+  return firstFit(n > 1
+    ? [`${N}: Meaning in ${a} & ${b} · Gradify`, `${N}: Meaning in ${n} Subjects, Explained · Gradify`, `${N}: Meaning in ${n} Subjects, Explained`, `${N}: Definition and Examples · Gradify`, `${N}: Definition and Examples`, `${N}: Meaning and Examples`, N]
+    : [`${N}: Definition for ${a} Students · Gradify`, `${N}: Definition for ${a} Students`, `${N}: Definition and Examples · Gradify`, `${N}: Definition and Examples`, N]);
+}
+/** "Prevention Paradox, explained simply: <definition>. See how it's used in 3 subjects, with tips to remember it.",
+ *  falling back to shorter wording so the whole definition fits in 155 characters; only a very long one is cut */
+export function termDesc(name, def, courseNames = []) {
+  const N = titleCase(name), n = courseNames.length, d = String(def).trim().replace(/\.+$/, "");
+  const where = n > 1 ? `See how it's used in ${n} subjects` : n === 1 ? `See how ${courseNames[0]} uses it` : "With examples";
+  const fit = firstFit([
+    `${N}, explained simply: ${d}. ${where}, with tips to remember it.`,
+    `${N}: ${d}. ${where}, with tips to remember it.`,
+    `${N}: ${d}. ${where}, plus memory tips.`,
+    `${N}: ${d}. With examples and memory tips.`,
+    `${N}: ${d}.`,
+  ], 155);
+  return fit.length <= 155 ? fit : fitDesc(`${N}: ${d}.`);
+}
 function termPage(e, terms) {
   const byCourse = new Map(); for (const x of e.uses) { if (!byCourse.has(x.c)) byCourse.set(x.c, []); byCourse.get(x.c).push(x); }
   const first = e.uses[0], name = e.name, lower = /^[A-Z][a-z]+(?: [a-z]+)*$/.test(name) ? name.toLowerCase() : name;
@@ -256,8 +277,10 @@ function termPage(e, terms) {
   const courseNames = [...byCourse.keys()].map((c) => c.name);
   return {
     path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: `What is ${lower}?`, updated: "2026-11-23",
-    title: `What Is ${lower === name ? name : name}? Meaning and Examples · Gradify`,
-    description: `${name}: ${first.d.replace(/\.?$/, ".")} ${courseNames.length > 1 ? `How it's used in ${courseNames.slice(0, 3).join(", ")}.` : "What it means, and where to revise it."}`,
+    // a title and description that earn the click, not just repeat the answer: the term in title case, what's
+    // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
+    title: termTitle(name, courseNames),
+    description: termDesc(name, first.d, courseNames),
     crumbs: [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }],
     body: `<h1>What is ${esc(lower)}?</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
