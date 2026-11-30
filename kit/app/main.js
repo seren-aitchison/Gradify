@@ -113,7 +113,8 @@ const INTEL_WIDGETS = new Set(["s-ready", "w-forecast", "w-tell", "w-opps", "w-d
 
 // ---------- Toast ----------
 // the shared toast (kit/ui/feedback.js): the same on every Gradify page; opts.undo adds Undo
-function toast(msg, opts = {}) { return uiToast({ html: msg }, { timeout: 4500, ...opts }); }
+// the app's messages are written as HTML; a tool handed this toast may pass the shared { html } form too
+function toast(msg, opts = {}) { return uiToast(typeof msg === "string" ? { html: msg } : msg, { timeout: 4500, ...opts }); }
 
 // ---------- Derived numbers (one place, used by every screen) ----------
 async function stats() {

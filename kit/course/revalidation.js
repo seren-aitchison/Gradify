@@ -5,6 +5,7 @@
 // guidance (https://www.nmc.org.uk/revalidation/), which the NMC can change.
 // Records live in the learner's account (revalidation_entries table) or on this device when signed out.
 import { esc } from "../core/text.js";
+import { confirmDestructive } from "../ui/overlay.js";
 
 // the requirements, per three-year revalidation period (NMC, How to revalidate with the NMC)
 export const REQUIREMENTS = {
@@ -110,7 +111,7 @@ export async function mountRevalidation(main, store, { accountHref }) {
     });
     main.querySelector(".rv-root").addEventListener("click", async (e) => {
       const del = e.target.closest("[data-del]");
-      if (del && confirm("Delete this entry?")) { await store.deleteRevalidation(del.dataset.del); entries = entries.filter((x) => x.id !== del.dataset.del); paint(); }
+      if (del && (await confirmDestructive({ title: "Delete this entry?", body: "It goes from your revalidation record for good.", confirm: "Delete the entry" }))) { await store.deleteRevalidation(del.dataset.del); entries = entries.filter((x) => x.id !== del.dataset.del); paint(); }
       if (e.target.closest("[data-print]")) print();
       if (e.target.closest("[data-download]")) {
         const blob = new Blob([JSON.stringify({ exported: new Date().toISOString(), entries }, null, 2)], { type: "application/json" });

@@ -56,6 +56,11 @@ html.gx-lock { overflow: hidden; }
 .gx-x:hover { background: rgba(var(--ink-rgb), .12); }
 .gx-body { flex: 1; overflow: auto; padding: 4px 20px 20px; overscroll-behavior: contain; }
 .gx-dfoot { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; padding: 14px 20px 18px; border-top: 1px solid var(--line); }
+.gx-ask { display: grid; gap: 6px; font-size: 14px; } .gx-ask > span { font-weight: 600; }
+.gx-ask-in { width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line-strong, var(--line)); background: var(--bg); color: var(--fg); font: inherit; font-size: 16px; }
+.gx-ask-in:focus-visible { outline: 2px solid var(--accent, #4641ff); outline-offset: 1px; }
+textarea.gx-ask-in { resize: vertical; min-height: 80px; }
+.gx-confirm { margin: 0; color: var(--mute); }
 .gx-danger { color: #ff6b7d !important; color: light-dark(#c4122f, #ff6b7d) !important; }
 .gx-note { margin: 14px 0 0; font-size: 13px; color: var(--mute); }
 .gx-drawer .gx-panel { position: absolute; top: 0; bottom: 0; width: min(380px, 88vw); animation: gx-slide-r .22s var(--gx-ease); }

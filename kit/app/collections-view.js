@@ -13,7 +13,7 @@
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
 import { uiIcon } from "../ui/icons.js";
-import { openModal } from "../ui/overlay.js";
+import { openModal, askText } from "../ui/overlay.js";
 import { pref, setPref } from "../ui/prefs.js";
 import { collections, itemsOf, renameCollection, removeFromCollection, addToCollection, noteOf } from "../data/links.js";
 import { KINDS, resource } from "../core/resource.js";
@@ -443,8 +443,8 @@ function renderTags(view, ctx) {
     <div class="deck-head"><div><h1>Tags</h1><p class="sub">Your own labels for what something is like: difficult, priority, homework. Add them from any ••• menu, or to several things at once from a folder. A tag isn't a folder: it doesn't say where something is kept.</p></div></div>
     ${tags.length ? `<ul class="cx-taglist">${tags.map((t) => `<li><a class="gx-tagc" href="#/collections/tag/${encodeURIComponent(t.tag)}">#${esc(t.tag)}</a><small>${plural(t.n, "thing")}</small><button type="button" class="gx-link" data-ren="${esc(t.tag)}">Rename</button><button type="button" class="gx-link" data-del="${esc(t.tag)}">Delete</button></li>`).join("")}</ul>`
       : `<div class="panel glass hist-empty"><h3>No tags yet</h3><p class="sub">Choose ••• on a lesson, a set or a note, then “Tags”.</p></div>`}</section>`;
-  view.querySelector(".cols").addEventListener("click", (e) => {
-    const r = e.target.closest("[data-ren]"); if (r) { const to = prompt(`Rename #${r.dataset.ren} to`, r.dataset.ren); if (to && normTag(to)) { const n = renameTag(r.dataset.ren, to); ctx.toast?.(`Renamed on ${plural(n, "thing")}.`); renderTags(view, ctx); } return; }
+  view.querySelector(".cols").addEventListener("click", async (e) => {
+    const r = e.target.closest("[data-ren]"); if (r) { const to = await askText({ title: `Rename #${r.dataset.ren}`, label: "New name", value: r.dataset.ren, confirm: "Rename" }); if (to && normTag(to)) { const n = renameTag(r.dataset.ren, to); ctx.toast?.(`Renamed on ${plural(n, "thing")}.`); renderTags(view, ctx); } return; }
     const d = e.target.closest("[data-del]"); if (d) { const undo = deleteTag(d.dataset.del); undoable(`Deleted the tag <b>#${esc(d.dataset.del)}</b>. The things it was on are unchanged.`, () => { undo(); renderTags(view, ctx); }, { label: `#${d.dataset.del}` }); renderTags(view, ctx); }
   });
 }

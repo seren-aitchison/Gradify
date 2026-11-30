@@ -100,7 +100,6 @@
 .bi-hist header b { color: var(--fg); font-weight: 600; }
 .bi-hist header span { margin-left: auto; }
 .bi-hist p { margin: 6px 0 0; font: 400 13px/1.5 var(--sans); color: #ddd; }
-.bi-toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); padding: 10px 16px; border-radius: 12px; background: var(--invert-bg); color: var(--invert-fg); font: 600 14px var(--sans); z-index: 50; box-shadow: 0 10px 40px rgba(0, 0, 0, .5); }
 
 @media (max-width: 960px) {
   .bi { grid-template-columns: 1fr; }
