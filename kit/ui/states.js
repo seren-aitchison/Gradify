@@ -1,7 +1,8 @@
-// Every page state designed, not just the happy one: empty, loading.
+// Every page state designed, not just the happy one: empty, loading, and something gone wrong.
 //
 //   emptyState({ icon: "cards", title: "No flashcards due", body: "…", actions: [{ label: "Study a lesson", href: "#/learn", primary: true }] })
 //   skeleton("lesson")  skeleton("list", 6)  skeleton("cards", 4)  skeleton("text", 5)
+//   errorState({ what: "Your plan didn't load", why: err.message, retry: true, back: { label: "Back to Today", href: "#/today" } })
 //
 // An empty page always says why it's empty and offers the next step. A loading page shows the shape of what's
 // coming (no spinners), and announces itself to screen readers once (aria-busy).
@@ -16,6 +17,15 @@ export function emptyState({ icon = "sparkles", title, body = "", actions = [], 
   return `<div class="gx-empty${compact ? " compact" : ""}">${pic}<b>${esc(title)}</b>${body ? `<p>${body}</p>` : ""}${actions.length ? `<div class="gx-eacts">${actions.map((a, i) => a.href
     ? `<a class="btn ${a.primary ? "btn-light" : "btn-ghost"} lg btn-sm" href="${esc(a.href)}"><span>${esc(a.label)}</span></a>`
     : `<button type="button" class="btn ${a.primary ? "btn-light" : "btn-ghost"} lg btn-sm" data-empty-act="${i}"><span>${esc(a.label)}</span></button>`).join("")}</div>` : ""}</div>`;
+}
+/**
+ * Something went wrong: what didn't work, in plain words; why, if known; and always a way on (docs/CONVENTIONS.md,
+ * 343). retry: a Try again button (wire it with wireEmpty(el, [{ run }])); back: a link out. Nothing on the page is lost
+ * by showing it, and it never blames the learner.
+ */
+export function errorState({ what = "That didn't work", why = "", retry = true, back = null } = {}) {
+  const actions = [...(retry ? [{ label: "Try again", primary: true }] : []), ...(back ? [{ label: back.label, href: back.href }] : [])];
+  return emptyState({ icon: "alert", art: false, title: what, body: why ? esc(why) : `Nothing you've done is lost. ${retry ? "Try again, or come back" : "Come back"} to it in a moment.`, actions }).replace('class="gx-empty', 'role="alert" class="gx-empty gx-error');
 }
 /** wire the button actions of an empty state drawn into el (links need nothing) */
 export function wireEmpty(el, actions = []) {

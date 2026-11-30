@@ -2,6 +2,7 @@
 // Every screen reads and writes the same store, so they always agree.
 import { heroArt } from "../ui/art.js";
 import { toast as uiToast } from "../ui/feedback.js";
+import { errorState, wireEmpty } from "../ui/states.js";
 import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
@@ -340,7 +341,12 @@ async function route() {
   const seq = ++routeSeq;
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
   routeStage = stageFor(seq);
-  try { await (routes[name] || renderToday)(arg, more, routeStage); } catch (e) { if (seq !== routeSeq) return; console.error(e); view.innerHTML = `<div class="panel glass"><h3>Something went wrong</h3><p class="sub">${esc(e.message)}</p></div>`; }
+  try { await (routes[name] || renderToday)(arg, more, routeStage); } catch (e) {
+    if (seq !== routeSeq) return; console.error(e);
+    // the same error state as every tool: what went wrong, and Try again (this screen once more) or back to Today
+    view.innerHTML = errorState({ what: `${screenLabel(name) || "This screen"} didn't load`, why: /fetch|network|load failed|import/i.test(String(e?.message)) ? "Gradify couldn't reach it just now: check your connection." : e?.message || "", back: name === "today" ? null : { label: "Back to Today", href: "#/today" } });
+    wireEmpty(view, [{ run: () => route() }]);
+  }
   if (seq !== routeSeq) return;
   decorate(view);
   tabify(name);
