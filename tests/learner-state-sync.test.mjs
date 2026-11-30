@@ -156,3 +156,13 @@ test("if the other tabs can't be told, the copy isn't reported forgotten (and si
   try { assert.throws(() => LS.forgetLocal("life"), /Couldn't clear/); } finally { globalThis.localStorage.setItem = set0; }
   LS.reload(); assert.equal(LS.list("life").length, 1, "nothing half-done: the copy is still there, and the caller knows");
 });
+
+test("sign-out clears what another tab wrote just before, though this tab hasn't heard about it yet", async () => {
+  fresh();
+  const other = await import("../kit/data/learner-state.js?tab=4"); other.reload();
+  LS.list("life");                                                         // this tab has its (empty) copy in memory
+  other.put("life", "r2", { id: "r2", title: "GP appointment" });          // another tab writes; no storage event here
+  LS.forgetLocal("life");
+  LS.reload(); other.reload();
+  assert.equal(LS.list("life").length, 0, "the other tab's record is gone too");
+});

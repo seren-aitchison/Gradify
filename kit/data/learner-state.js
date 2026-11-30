@@ -167,6 +167,8 @@ export function forgetLocal(kind) {
   // told to the other tabs first (even when this tab holds none: another tab's pull may be on its way), so a sync of
   // theirs that's still running sees it before it writes; if they can't be told, the forgetting hasn't happened
   if (!write(FORGOT, { kind, at: stamp() })) throw new Error("Couldn't clear this browser's copy");
+  // read from storage, not this tab's copy in memory: another tab may have written since (its storage event not here yet)
+  cache = null;
   const rec = load(); let n = 0;
   for (const [k, e] of Object.entries(rec.entries)) if (e.kind === kind) { delete rec.entries[k]; n++; }
   if (!n) return 0;
