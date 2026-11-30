@@ -84,5 +84,18 @@
   ],
   "reason": "the built titles were lowercase and fitTitle cut off the year (\"GCSE exam countdown: Days Left and Revision Hours\"); now title case, with the year and the question students search (\"how many days until GCSEs / A levels\")",
   "evidence": "built <title> before the change: \"GCSE exam countdown: Days Left and Revision Hours · Gradify\", \"A level exam countdown: Days Left and Revision Hours\"; site-wide GSC 3 months: 0.1% CTR at average position 26.8"
+ },
+ {
+  "date": "2026-11-30",
+  "pages": [
+   "tools/cram-planner/index.html",
+   "tools/study-timer/index.html",
+   "tools/dissertation-word-count/index.html",
+   "tools/reading-time-calculator/index.html",
+   "tools/weighted-grade-calculator/index.html",
+   "tools/spaced-repetition-schedule/index.html"
+  ],
+  "reason": "lead with the phrase students search rather than the tool's own name: \"how to revise for an exam in 48 hours\", \"pomodoro timer for studying\", \"dissertation word count breakdown\", \"how long to read 30 pages\", \"work out your module mark\", \"when to review\"; the old titles were over 60 characters and fitTitle was dropping their brackets",
+  "evidence": "site-wide GSC 3 months to 2026-11-29: 16.6K impressions, 10 clicks, 0.1% CTR, average position 26.8; old built titles e.g. \"Pomodoro Study Timer with Brown Noise · Gradify\", \"Academic Reading Time Calculator (Pages or Text) · Gradify\""
  }
 ]
