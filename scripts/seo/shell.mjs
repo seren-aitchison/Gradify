@@ -31,8 +31,14 @@ export function fitTitle(t, max = 60) {
   for (const f of steps) { if (x.length <= max) return x; x = f(x).trim(); }
   if (x.length <= max) return x;
   const colon = x.indexOf(":"); if (colon >= 20 && colon <= max) return x.slice(0, colon);
-  return x.slice(0, max + 1).replace(/[\s,;:·–-]+\S*$/, "");
+  // cut at the last natural break that fits (", " " · " " – " " ("), never mid-phrase; failing that, at a word, and
+  // never leaving a dangling "with", "and", "Your" or "No" on the end
+  const head = x.slice(0, max + 1), brk = Math.max(...[", ", " · ", " – ", " - ", " ("].map((b) => head.lastIndexOf(b)));
+  let out = brk >= 25 ? head.slice(0, brk) : head.replace(/[\s,;:·–-]+\S*$/, "");
+  while (DANGLING.test(out)) out = out.replace(DANGLING, "");
+  return out.trim();
 }
+const DANGLING = /[\s,;:·–-]+(?:a|an|and|at|by|for|from|in|into|no|not|of|on|or|the|to|vs|with|without|your|our|their|&)$/i;
 /** a meta description that isn't truncated (≤ 155 characters): whole sentences if possible, else whole words */
 export function fitDesc(d, max = 155) {
   const x = String(d).replace(/\s+/g, " ").trim(); if (x.length <= max) return x;
@@ -48,7 +54,9 @@ const OG_SECTIONS = ["tools", "topics", "guides", "checklists", "compare", "vs",
 const OG = (() => { try { return JSON.parse(readFileSync(new URL("../../assets/og/manifest.json", import.meta.url), "utf8")).alt || {}; } catch { return {}; } })();
 const ogFile = (path) => {
   const p = String(path), m = p.match(/^features\/([^/]+)\//) , l = p.match(/^lessons\/([^/]+)\/([^/]+)\//), t = p.match(/^(?:topics|questions|exam-traps|lessons)\/([^/]+)\//);
-  for (const f of [m && `assets/og/features/${m[1]}.jpg`, l && `assets/og/lessons/${l[1]}-${l[2]}.jpg`, t && `assets/og/subjects/${t[1]}.jpg`]) if (f && OG[f]) return f;
+  // a tool, comparison or landing page's own card (its name and an icon for what it does)
+  const own = p.match(/^(tools|compare)\/([^/]+)\/index\.html$/), land = p.match(/^([a-z0-9]+(?:-[a-z0-9]+)*-to-[a-z0-9-]+)\/index\.html$/);
+  for (const f of [m && `assets/og/features/${m[1]}.jpg`, l && `assets/og/lessons/${l[1]}-${l[2]}.jpg`, own && `assets/og/${own[1]}/${own[2]}.jpg`, land && `assets/og/pages/${land[1]}.jpg`, t && `assets/og/subjects/${t[1]}.jpg`]) if (f && OG[f]) return f;
   return null;
 };
 export const ogFor = (path) => { const f = ogFile(path); if (f) return `${ORIGIN}/${f}`; const s = String(path).split("/")[0]; const k = s === "vs" ? "compare" : s === "exam-traps" ? "questions" : s; return OG_SECTIONS.includes(k) ? `${ORIGIN}/assets/og/${k}.png` : `${ORIGIN}/assets/og.png`; };
