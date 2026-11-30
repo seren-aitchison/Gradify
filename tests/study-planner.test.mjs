@@ -220,3 +220,35 @@ test("the cloud store reads a whole plan, whatever the server caps a page at, ev
   assert.ok(got.some((b) => b.id === "b0500"));
   assert.deepEqual(await store([], 250).listBlocks("2026-01-01", "9999-12-31"), []);
 });
+
+test("cloud export: a session past the first capped page isn't cancelled; a failed page downloads and records nothing", async () => {
+  const { CloudStore } = await import("../kit/data/store.js");
+  const today = "2026-12-01";
+  const rows = Array.from({ length: 700 }, (_, i) => ({ id: `b${String(i).padStart(4, "0")}`, day: "2026-12-05", start_min: 600, end_min: 630, title: `S${i}`, cal: "study", done: false, auto: true }));
+  const store = (failAt) => {
+    let pages = 0; const s = Object.create(CloudStore.prototype);
+    s.db = { from: () => {
+      const f = { after: null };
+      const q = { select() { return q; }, gte() { return q; }, lte() { return q; }, order() { return q; }, limit() { return q; },
+        or(e) { const [, d, id] = e.match(/day\.gt\.([^,]+),and\(day\.eq\.[^,]+,id\.gt\.([^)]+)\)/); f.after = { d, id }; return q; },
+        then(r) { if (++pages === failAt) return r({ data: null, error: new Error("network") }); r({ data: rows.filter((x) => !f.after || x.day > f.after.d || (x.day === f.after.d && x.id > f.after.id)).slice(0, 250), error: null }); } };
+      return q; } };
+    return s;
+  };
+  // a browser just enough for the download
+  const files = [];
+  globalThis.document = { createElement: () => ({ click() { files.push(this.href); } }) };
+  const origURL = globalThis.URL.createObjectURL; globalThis.URL.createObjectURL = (b) => { files.push(b); return "blob:x"; }; globalThis.URL.revokeObjectURL = () => {};
+  try {
+    const { exportPlan } = await import("../kit/app/calendar-view.js");
+    const prev = { at: "2026-11-30T00:00:00Z", sig: exportRecord(rows, today).sig };
+    let saved = null; const saveIntel = async (p) => { saved = p; };
+    const st = await exportPlan(store(0), { intel: { calExport: prev }, saveIntel, today });
+    assert.deepEqual(st.removed, []);
+    assert.ok(saved.calExport.sig.b0699, "the last session, on the third page, is still in the record");
+    files.length = 0; saved = null;
+    await assert.rejects(exportPlan(store(2), { intel: { calExport: prev }, saveIntel, today }));
+    assert.equal(files.length, 0, "nothing downloaded");
+    assert.equal(saved, null, "nothing recorded");
+  } finally { delete globalThis.document; globalThis.URL.createObjectURL = origURL; }
+});
