@@ -273,10 +273,11 @@ export class CloudStore {
   }
   async saveBlock(b) { return b.id ? this.q(this.db.from("plan_blocks").update(b).eq("id", b.id).select().single()) : this.q(this.db.from("plan_blocks").insert(b).select().single()); }
   async deleteBlock(id) { await this.q(this.db.from("plan_blocks").delete().eq("id", id)); }
-  // exact rows by id, whatever their day (an export checks each session it is about to cancel this way)
+  // exact rows by id, whatever their day (an export checks each session it is about to cancel this way). One id per
+  // request, so no server row cap can drop a live one from the answer; the list is only the would-be cancellations
   async blocksById(ids) {
     const out = [];
-    for (let i = 0; i < ids.length; i += 100) out.push(...await this.q(this.db.from("plan_blocks").select("*").in("id", ids.slice(i, i + 100))));
+    for (const id of ids) out.push(...await this.q(this.db.from("plan_blocks").select("*").eq("id", id).limit(1)));
     return out;
   }
   // NMC revalidation record: one row per entry, the fields in jsonb (revalidation_entries table)

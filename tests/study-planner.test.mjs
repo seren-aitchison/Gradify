@@ -229,7 +229,7 @@ test("cloud export: a session past the first capped page isn't cancelled; a fail
     let pages = 0; const s = Object.create(CloudStore.prototype);
     s.db = { from: () => {
       const f = { after: null, ids: null };
-      const q = { select() { return q; }, gte() { return q; }, lte() { return q; }, order() { return q; }, limit() { return q; }, in(_, ids) { f.ids = ids; return q; },
+      const q = { select() { return q; }, gte() { return q; }, lte() { return q; }, order() { return q; }, limit() { return q; }, in(_, ids) { f.ids = ids; return q; }, eq(_, id) { f.ids = [id]; return q; },
         or(e) { const [, d, id] = e.match(/day\.gt\.([^,]+),and\(day\.eq\.[^,]+,id\.gt\.([^)]+)\)/); f.after = { d, id }; return q; },
         then(r) {
           if (f.ids) return r({ data: rows.filter((x) => f.ids.includes(x.id)), error: null });
