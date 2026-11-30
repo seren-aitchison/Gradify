@@ -312,6 +312,9 @@ function decorate(root) {
   boxes.forEach((el, i) => { el.style.setProperty("--i", Math.min(i, 14)); el.classList.add("flow"); });
 }
 
+// each opening of a screen has a number: one that finishes after another has started (its data was slow, and the
+// learner moved on) doesn't put its error, tabs or arrival over the screen that's showing now
+let routeSeq = 0;
 async function route() {
   // #/name/arg/…: each view gets its first argument, and any further parts of the route (#/goal/edit/<id>)
   // a query after the route (#/new?x=1) is not part of it
@@ -324,8 +327,10 @@ async function route() {
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
+  const seq = ++routeSeq;
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
-  try { await (routes[name] || renderToday)(arg, more); } catch (e) { console.error(e); view.innerHTML = `<div class="panel glass"><h3>Something went wrong</h3><p class="sub">${esc(e.message)}</p></div>`; }
+  try { await (routes[name] || renderToday)(arg, more); } catch (e) { console.error(e); if (seq === routeSeq) view.innerHTML = `<div class="panel glass"><h3>Something went wrong</h3><p class="sub">${esc(e.message)}</p></div>`; }
+  if (seq !== routeSeq) return;
   decorate(view);
   tabify(name);
   appNav.arrived(name);
