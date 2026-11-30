@@ -9,6 +9,7 @@ import { deck as loadDeck, saveDeck, deleteDeck, schedules, saveSchedule, addIma
 import { schedule, preview, isDue, fmtInterval, RATINGS } from "../learning/srs.js";
 import { takeContext, fromBanner } from "../ui/create.js";
 import { flowSignal } from "../ui/workflow.js";
+import { confirmDestructive } from "../ui/overlay.js";
 
 const STARTER = `# My flashcards
 Type a card on each line. Notes without a card are fine too: Gradify can suggest cards for them.
@@ -142,7 +143,7 @@ async function editor(view, ctx, d) {
       }
     }
   });
-  view.querySelector('[data-act="delete"]').addEventListener("click", () => { if (confirm(`Delete "${d.title}" and its review history? This can't be undone.`)) { deleteDeck(d.id); location.hash = "#/tools"; } });
+  view.querySelector('[data-act="delete"]').addEventListener("click", async () => { if (await confirmDestructive({ title: `Delete "${d.title}"?`, body: "The deck and its review history go for good.", confirm: "Delete the deck" })) { deleteDeck(d.id); location.hash = "#/tools"; } });
   paint();
 }
 

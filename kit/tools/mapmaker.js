@@ -11,6 +11,7 @@ import { resource, rid } from "../core/resource.js";
 import { loadIndex as lessonIndex } from "./search.js";
 import { takeContext, fromBanner } from "../ui/create.js";
 import { flowSignal } from "../ui/workflow.js";
+import { confirmDestructive } from "../ui/overlay.js";
 
 const hash = (s) => { let h = 2166136261; for (const ch of String(s)) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return (h >>> 0).toString(36); };
 const idOf = { lesson: (slug, l) => `L${hash(`${slug}/${l}`)}`, section: (slug, l, s) => `S${hash(`${slug}/${l}/${s}`)}`, fact: (key) => `F${hash(key)}` };
@@ -105,7 +106,7 @@ export async function renderMapMaker(view, ctx, [id = "new"]) {
     else if (act === "svg") download(new Blob([toSvg(shot())], { type: "image/svg+xml" }), "svg");
     else if (act === "png") { b.disabled = true; try { download(await toPng(shot()), "png"); } finally { b.disabled = false; } }
     else if (act === "md") download(new Blob([markdownOf(mind.getData().nodeData)], { type: "text/markdown" }), "md");
-    else if (act === "delete" && confirm(`Delete "${m.title}"? This can't be undone.`)) { deleteMap(m.id); location.hash = "#/tools"; }
+    else if (act === "delete" && (await confirmDestructive({ title: `Delete "${m.title}"?`, body: "The mind map goes for good.", confirm: "Delete the map" }))) { deleteMap(m.id); location.hash = "#/tools"; }
   });
 }
 

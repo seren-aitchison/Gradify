@@ -187,9 +187,11 @@ function drawingEditor(api, id, { onImage = false } = {}) {
       const t = e.target.closest("[data-t]")?.dataset.t; if (t) { pen.tool = t; $$("[data-t]", el).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.t === t))); }
     });
     $("#pw", el).oninput = (e) => { pen.w = Number(e.target.value); };
-    $("#pu", el).onclick = () => { const s = data.strokes.pop(); if (s) undone.push(s); paint(); };
+    // clearing is undoable like any stroke: Undo straight after brings the whole drawing back
+    let cleared = null;
+    $("#pu", el).onclick = () => { if (!data.strokes.length && cleared) { data.strokes = cleared; cleared = null; paint(); return; } const s = data.strokes.pop(); if (s) undone.push(s); paint(); };
     $("#pr", el).onclick = () => { const s = undone.pop(); if (s) data.strokes.push(s); paint(); };
-    $("#pc", el).onclick = () => { if (confirm("Clear the whole drawing?")) { data.strokes = []; paint(); } };
+    $("#pc", el).onclick = () => { if (!data.strokes.length) return; cleared = data.strokes; data.strokes = []; undone.length = 0; paint(); };
     $("#psave", el).onclick = () => {
       api.change(() => (onImage ? M.update(kb, id, { image: { ...kb.rems[id].image, ink: data } }) : M.update(kb, id, { drawing: data })));
       api.closeModal();

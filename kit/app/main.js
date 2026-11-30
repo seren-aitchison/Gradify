@@ -71,6 +71,8 @@ import { renderCollections, tagDialog } from "./collections-view.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
 import { mountPathwayBar, pathwaysPanel, clearPathways, bindPathways } from "../ui/workflow.js";
 import { clearSearchMemory } from "../search/memory.js";
+import { mountInbox, clearInbox, saveInboxSettings, inboxSettings } from "../ui/inbox.js";
+import { feedInbox, watchSync, inboxActions } from "./inbox-feed.js";
 import { encodeTest } from "../assess/target-test.js";
 import { clearDrafts, autosave, validate, conditional, wireTimeShortcuts, wireDateShortcuts, templates, valuesOf, combobox, chipSelect, nextQuarter, addMinutes, DURATIONS } from "../ui/forms.js";
 import { learningContext, prefill, nextQuestion, dismissedQuestions, dismissQuestion, BOARD_NAMES } from "../data/context.js";
@@ -85,6 +87,7 @@ import { logEvent, history as activity } from "../ui/history.js";
 import { continueItems, continueHtml } from "./continue-view.js";
 import { myCourses } from "../ui/global-nav.js";
 import { renderHistory } from "./history-view.js";
+import { confirmDestructive } from "../ui/overlay.js";
 const DAY = 864e5;
 const dayKey = (d) => { const x = new Date(d); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
 const today = () => dayKey(new Date());
@@ -178,6 +181,10 @@ const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, s
 mountQuickDock({ app: location.pathname, store: async () => store });
 // pathways (kit/ui/workflow.js): the live one on one line at the bottom, here as on every course page
 mountPathwayBar({ store: async () => store });
+// the notification centre (kit/ui/inbox.js): a bell beside the sync status, with what's worth knowing and what to do
+mountInbox(document.querySelector(".gx-sync") || document.querySelector(".lo-searchbtn"));
+watchSync();
+inboxActions({ store: { listBlocks: (...a) => store.listBlocks(...a), saveBlock: (b) => store.saveBlock(b) }, rerender: () => rerender(), onDone: (b) => blockDone(b) });
 mountQuickKeys({ app: location.pathname, store: async () => store });
 // the pricing page lives on getgradify.com; sub-sites served elsewhere link to it there
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
@@ -246,6 +253,13 @@ async function model({ autoMove = true } = {}) {
   m.L = L;
   m.storeMode = store.mode;
   if (!remindersStarted && m.intel.notify?.on) { remindersStarted = true; startReminders(() => model({ autoMove: false }), m.intel.notify); }
+  // the notification centre's live items, and its quiet hours (the same as the phone's) mirrored onto this device
+  try {
+    const goals = await store.listGoals().catch(() => []);
+    feedInbox(m, { extraDates: [...(profile.exam_date ? [{ day: profile.exam_date, title: "Your exam", kind: "exam" }] : []), ...goals.filter((g) => g.status === "active" && g.target_date).map((g) => ({ day: g.target_date, title: g.title, kind: "goal" }))] });
+    const q = m.intel.notify ? { from: m.intel.notify.quietFrom ?? 21 * 60 + 30, to: m.intel.notify.quietTo ?? 8 * 60 } : { from: 21 * 60 + 30, to: 8 * 60 };
+    const cur = inboxSettings(); if (!cur.quiet || cur.quiet.from !== q.from || cur.quiet.to !== q.to) saveInboxSettings({ ...cur, quiet: q });
+  } catch (e) { console.warn("Notifications", e); }
   return m;
 }
 let remindersStarted = false;
@@ -1403,7 +1417,7 @@ function wireGoalActions(goals) {
     if (act === "resume") return changeGoal(g, { status: "active", done_at: null });
     if (act === "done") return changeGoal(g, { status: "done", done_at: new Date().toISOString(), pinned: false }, "Goal complete. Well done.");
     if (act === "archive") return changeGoal(g, { status: "archived", pinned: false }, "Archived.");
-    if (act === "delete") { if (!confirm(`Delete "${g.title}"? This can't be undone.`)) return; await store.deleteGoal(g.id); toast("Deleted."); route(); }
+    if (act === "delete") { if (!(await confirmDestructive({ title: `Delete "${g.title}"?`, body: "The goal and its progress go for good. (Archive it instead to keep it out of the way.)", confirm: "Delete the goal" }))) return; await store.deleteGoal(g.id); toast("Deleted."); route(); }
   }));
 }
 
@@ -1923,7 +1937,7 @@ async function renderAccount() {
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   });
   $("#wipe").addEventListener("click", async () => {
-    if (!confirm("Delete all your notes, cards and progress? This can't be undone.")) return;
+    if (!(await confirmDestructive({ title: "Delete everything?", body: "All your notes, flashcards, review history, plan and progress go for good. Export them first if you might want them.", confirm: "Delete everything" }))) return;
     await store.wipe();
     clearJots();   // quick notes live beside the store, on this device (kit/notes/jot.js)
     profile = await store.getProfile();
@@ -1938,7 +1952,7 @@ async function renderAccount() {
   // this device's personal leftovers go first, so the reload that follows sign-out can't leave any behind
   $("#signout")?.addEventListener("click", async () => {
     // static imports: nothing to fetch here, so a failed load can never stop sign-out
-    clearSearchMemory(); clearDrafts(); clearPathways();
+    clearSearchMemory(); clearDrafts(); clearPathways(); clearInbox();
     await store.signOut(); location.reload();
   });
 }
@@ -2060,8 +2074,8 @@ function wireWorkspaceData() {
     const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([JSON.stringify(exportState(), null, 2)], { type: "application/json" })), download: "gradify-workspace.json" });
     a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   });
-  view.querySelector("#ws-clear")?.addEventListener("click", () => {
-    if (!confirm("Clear your pins, workspace tabs, history, links, collections, notes on resources and mistakes to revisit, on every device? Your notes, flashcards, plan and progress aren't affected.")) return;
+  view.querySelector("#ws-clear")?.addEventListener("click", async () => {
+    if (!(await confirmDestructive({ title: "Clear your workspace on every device?", body: "Your pins, workspace tabs, history, links, collections, notes on resources and mistakes to revisit go. Your notes, flashcards, plan and progress aren't affected.", confirm: "Clear my workspace" }))) return;
     stateBatch((b) => { for (const k of SYNCED) for (const e of stateList(k)) b.del(k, e.key); });
     toast("Workspace record cleared."); route();
   });
@@ -2137,7 +2151,8 @@ async function start() {
   if (user) recordFirstTouch(cloud.db, user);
   // the learner's record (pins, tabs, history, links, collections…) syncs with the account (kit/data/learner-state.js)
   if (user) attachAccount(cloud).catch(() => {});
-  bindPathways(user?.id || null);
+  // another account (or none) on this device: the last one's pathways and notifications go
+  if (bindPathways(user?.id || null)) clearInbox();
   cloud?.onAuth((u) => { if (Boolean(u) !== Boolean(user)) location.reload(); });
   // on a sub-site, the app only sees that site's notes and progress
   if (SITE) { store = scopeToSite(store, SITE); picks.site = SITE; }

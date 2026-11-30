@@ -932,3 +932,56 @@ html.has-wf .cx-player { bottom: calc(84px + env(safe-area-inset-bottom)); }
 /* where something was made from (kit/ui/create.js) */
 .gx-from { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 14px; margin: 0 0 12px; padding: 8px 12px; border-radius: 12px; background: rgba(var(--ink-rgb), .05); font-size: 13.5px; color: var(--mute); }
 .gx-from b { color: var(--fg); } .gx-from a { font-weight: 600; color: var(--fg); }
+
+/* ---------- the notification centre (kit/ui/inbox.js, docs/NOTIFICATIONS.md) ----------
+   A bell with a quiet count (amber only when something important is waiting), and a drawer of what's worth knowing,
+   each with what can be done about it. Nothing here flashes or shouts. */
+.ib-bell { position: relative; display: inline-grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 999px; border: 1px solid transparent; background: none; color: var(--mute); cursor: pointer; }
+.ib-bell:hover { border-color: var(--line); color: var(--fg); }
+.ib-bell:focus-visible { outline: 2px solid var(--g-accent, currentColor); outline-offset: 2px; }
+.ib-bell .gx-ic { width: 18px; height: 18px; }
+.ib-bell em { position: absolute; top: 2px; right: 0; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 99px; background: var(--invert-bg); color: var(--invert-fg); font: 700 10px/16px var(--sans); font-style: normal; text-align: center; }
+.ib-bell em.imp { background: light-dark(#a35a00, #f2b560); color: light-dark(#fff, #1b1206); }
+.ib { display: grid; gap: 12px; }
+.ib-tabs { flex-wrap: wrap; }
+.ib-tabs em { font-style: normal; min-width: 16px; padding: 0 4px; border-radius: 99px; background: rgba(var(--ink-rgb), .12); font-size: 11px; }
+.ib-top { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.ib-groups { display: grid; gap: 10px; }
+.ib-g > summary { cursor: pointer; padding: 4px 2px; color: var(--mute); font-size: 13px; }
+.ib-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.ib-it { display: grid; grid-template-columns: auto 1fr; gap: 10px; padding: 10px 12px; border-radius: 14px; border: 1px solid var(--line); background: rgba(var(--ink-rgb), .03); }
+.ib-it.cat-important { border-left: 3px solid light-dark(#a35a00, #f2b560); }
+.ib-it.read { background: none; }
+.ib-it.read .ib-main b { font-weight: 550; }
+.ib-ic { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; background: rgba(var(--ink-rgb), .07); color: var(--mute); }
+.ib-ic .gx-ic { width: 16px; height: 16px; }
+.ib-main { display: grid; gap: 3px; min-width: 0; font-size: 13.5px; }
+.ib-main b a { color: inherit; text-decoration: none; }
+.ib-main b a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.ib-main > span { color: var(--mute); }
+.ib-main small { color: var(--mute); font-size: 11.5px; }
+.ib-acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.ib-a { min-height: 32px; padding: 5px 12px; border-radius: 99px; border: 1px solid var(--line-strong); background: rgba(var(--ink-rgb), .06); color: var(--fg); font: 600 12.5px var(--sans); cursor: pointer; }
+.ib-a.ib-open { background: var(--invert-bg); color: var(--invert-fg); border-color: transparent; }
+.ib-a.quiet { background: none; border-color: transparent; color: var(--mute); text-decoration: underline; text-underline-offset: 3px; }
+.ib-a:focus-visible { outline: 2px solid var(--g-accent, currentColor); outline-offset: 2px; }
+.ib-a:disabled { opacity: .55; cursor: default; }
+.ib-empty { display: flex; gap: 10px; margin: 4px 0; padding: 14px; border-radius: 14px; background: rgba(var(--ink-rgb), .04); color: var(--mute); font-size: 13.5px; }
+.ib-empty b { color: var(--fg); }
+.ib-empty .gx-ic { flex: none; width: 18px; height: 18px; margin-top: 1px; }
+.ib-prefs { border-top: 1px solid var(--line); padding-top: 10px; }
+.ib-prefs > summary { display: flex; align-items: center; gap: 8px; cursor: pointer; font: 600 13px var(--sans); color: var(--mute); }
+.ib-prefs > summary .gx-ic { width: 15px; height: 15px; }
+.ib-pf { display: grid; gap: 12px; margin-top: 10px; font-size: 13px; }
+.ib-pf table { width: 100%; border-collapse: collapse; }
+.ib-pf th, .ib-pf td { padding: 6px 4px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.ib-pf thead th { color: var(--mute); font-size: 11.5px; font-weight: 600; }
+.ib-pf td { width: 56px; text-align: center; }
+.ib-pf tbody th small { display: block; color: var(--mute); font-weight: 400; }
+.ib-pf input[type=checkbox] { width: 18px; height: 18px; }
+.ib-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.ib-row select { min-height: 34px; border-radius: 9px; border: 1px solid var(--line-strong); background: var(--inset); color: var(--fg); padding: 4px 8px; }
+.ib-kinds { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 12px; }
+.ib-kinds legend { padding: 0 4px; color: var(--mute); font-size: 12px; }
+.ib-kinds label { display: inline-flex; align-items: center; gap: 6px; }
+@media print { .ib-bell { display: none; } }

@@ -68,6 +68,17 @@ export function openModal({ title, body = "", actions = [], size = "md", label =
   return attach(api, body);
 }
 
+/**
+ * Asking first, only for what can't be undone (deleting for good, clearing everything): a small dialog that names
+ * what goes and what stays, with the destructive choice spelt out ("Delete the deck", not "OK") and Cancel focused.
+ * Anything reversible is done at once with Undo instead (kit/ui/feedback.js toast). Resolves true to go ahead.
+ *   if (!(await confirmDestructive({ title: "Delete this deck?", body: "Its cards and review history go for good.", confirm: "Delete the deck" }))) return;
+ */
+export function confirmDestructive({ title, body = "", confirm = "Delete", cancel = "Cancel" } = {}) {
+  const m = openModal({ title, size: "sm", body: body ? `<p class="gx-confirm">${esc(body)}</p>` : "", actions: [{ label: cancel, value: false, primary: true }, { label: confirm, value: true, danger: true }] });
+  return m.done.then((v) => v === true);
+}
+
 /** a slide-out drawer from the left or right (navigation, contextual tools) */
 export function openDrawer({ title, body = "", side = "right", label = title, onClose } = {}) {
   const api = layer({ cls: `gx-drawer gx-${side}`, label, onClose, inner: `<div class="gx-panel" tabindex="-1">

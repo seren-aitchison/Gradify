@@ -32,8 +32,10 @@ const update = (id, fn) => { const all = flows(), i = all.findIndex((f) => f.id 
 export function bindPathways(userId) {
   const OWNER = "gradify.flows.owner";
   let was = null; try { was = localStorage.getItem(OWNER); } catch { /* storage off */ }
-  if (was && was !== (userId || "")) clearPathways();
+  const changed = Boolean(was && was !== (userId || ""));
+  if (changed) clearPathways();
   try { if (userId) localStorage.setItem(OWNER, userId); else localStorage.removeItem(OWNER); } catch { /* storage off */ }
+  return changed;
 }
 /** on sign-out: this device's pathways and any lesson hand-off go, so the next person on a shared browser sees none */
 export function clearPathways() {
@@ -65,6 +67,7 @@ export function flowSignal(ev) {
   if (moved.status === "done") {
     const o = outcome(moved);
     toast({ html: `${ic("check")} <b>${esc(moved.title)}</b> complete${o.change != null ? `: ${pct(o.before)} → ${pct(o.after)}` : ""}.` }, { tone: "ok", key: "flow" });
+    import("./inbox.js").then((m) => m.notify({ kind: "pathway", key: `pathway:${moved.id}`, title: `Pathway complete: ${moved.title}`, body: o.change != null ? `${pct(o.before)} → ${pct(o.after)}.` : "Every step done.", href: `${moved.ctx.app || "/app.html"}#/today` }, { pop: false })).catch(() => {});
   } else if (i >= 0) {
     const k = moved.steps[i].k;
     toast({ html: `${ic("check")} ${esc(stepName(ev.k))} done. Next: <b>${esc(stepName(k))}</b>` }, { key: "flow", action: { label: "Go", run: () => go(hrefOf(k, moved.ctx)) } });

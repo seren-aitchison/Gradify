@@ -13,6 +13,7 @@ import { dayKey, hhmm, DAY } from "../intel/memory.js";
 import { askCoach } from "../intel/coach.js";
 import { record } from "../intel/ledger.js";
 import { modeOf, fillFocus, FOCUS } from "../intel/autopilot.js";
+import { confirmDestructive } from "../ui/overlay.js";
 const pct = (v) => (v == null ? "–" : `${Math.round(v * 100)}%`);
 const enc = encodeURIComponent;
 const dateLabel = (d, o = { weekday: "short", day: "numeric", month: "short" }) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", o);
@@ -407,7 +408,7 @@ export function wireCalendar(view, m, ctx) {
     await finish(confirmed);
   });
   view.querySelector("[data-cal-clear]")?.addEventListener("click", async () => {
-    if (!confirm("Remove every event imported from a calendar file? Gradify's own sessions stay.")) return;
+    if (!(await confirmDestructive({ title: "Remove the imported events?", body: "Every event imported from a calendar file goes (import the file again to bring them back). Gradify's own sessions and yours stay.", confirm: "Remove them" }))) return;
     const { removeImported } = await import("../intel/calsync.js");
     const n = await removeImported(ctx.store);
     ctx.toast(`Removed ${n} imported ${n === 1 ? "event" : "events"}.`); ctx.rerender();

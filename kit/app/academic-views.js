@@ -9,6 +9,7 @@ import { createCatalogue, describeStatus, statusOf } from "../data/catalogue.js"
 import { COUNTRIES, REGIONS, MODES, stagesFor, validateAcademic, saveAcademic, clearAcademic, academicOf, completeness, summary, FIELDS } from "../data/academic.js";
 import { learnerOf } from "../data/profile.js";
 import { esc } from "../core/text.js";
+import { confirmDestructive } from "../ui/overlay.js";
 
 const CHILD = /^(JuniorGradify|YouthGradify)$/;
 const DRAFT = "gradify.academic.draft";
@@ -249,7 +250,7 @@ export function academicPanelHtml(learner, { site } = {}) {
 }
 export function wireAcademicPanel(view, ctx) {
   view.querySelector("[data-ac-remove]")?.addEventListener("click", async () => {
-    if (!confirm("Remove your course details? Your notes, progress and plans stay.")) return;
+    if (!(await confirmDestructive({ title: "Remove your course details?", body: "Your degree, year and modules go. Your notes, progress and plans stay.", confirm: "Remove them" }))) return;
     await clearAcademic(ctx.store); dropDraft(); await ctx.refresh(); ctx.toast("Course details removed."); ctx.rerender();
   });
 }

@@ -110,8 +110,8 @@ async function renderModule(i, a, ctx) {
     catch (err) { ctx.toast(esc(err.message)); }
   });
   view.querySelector("[data-remove]").addEventListener("click", async () => {
-    if (!confirm(`Remove ${u.name} from this year's modules? Your notes and progress stay.`)) return;
-    try { await saveAcademic(ctx.store, removeUnit(a, i)); await ctx.refresh(); ctx.toast("Module removed."); location.hash = "#/my"; }
+    // reversible, so no question first: it goes at once, with Undo
+    try { await saveAcademic(ctx.store, removeUnit(a, i)); await ctx.refresh(); location.hash = "#/my"; ctx.toast(`Removed <b>${esc(u.name)}</b>. Your notes and progress stay.`, { undo: async () => { await saveAcademic(ctx.store, a); await ctx.refresh(); ctx.rerender?.(); } }); }
     catch (err) { ctx.toast(esc(err.message)); }
   });
 }

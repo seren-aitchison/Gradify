@@ -8,6 +8,7 @@
 import { pages, page, savePage, deletePage, deck, saveDeck } from "./store.js";
 import { parseDeck } from "./cards.js";
 import { backLink, esc } from "./tools.js";
+import { confirmDestructive } from "../ui/overlay.js";
 
 const NOTEBOOK_DECK = "dnotebook";
 export const TEMPLATES = {
@@ -104,6 +105,6 @@ export async function renderNotebook(view, ctx, [act, arg]) {
   });
   view.querySelector(".nb-colours").addEventListener("click", (e) => { const b = e.target.closest("[data-colour]"); if (!b) return; cur = savePage({ ...cur, colour: b.dataset.colour }); view.querySelector(".nb-head").style.setProperty("--c", cur.colour); view.querySelectorAll("[data-colour]").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); paintList(); });
   view.querySelector(".nb-emoji").addEventListener("click", (e) => { const E = ["📄", "📘", "🧪", "🧠", "⚖️", "🩺", "📐", "🎵", "🌍", "💡", "✅", "⭐"], i = (E.indexOf(cur.emoji) + 1) % E.length; cur = savePage({ ...cur, emoji: E[i] }); e.currentTarget.textContent = E[i]; paintList(); });
-  view.querySelector("[data-del]").addEventListener("click", () => { if (!confirm(`Delete "${cur.title}"? This can't be undone.`)) return; deletePage(cur.id); location.hash = "#/tools/notebook"; });
+  view.querySelector("[data-del]").addEventListener("click", async () => { if (!(await confirmDestructive({ title: `Delete "${cur.title}"?`, body: "The page goes for good.", confirm: "Delete the page" }))) return; deletePage(cur.id); location.hash = "#/tools/notebook"; });
   ta.focus();
 }
