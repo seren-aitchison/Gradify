@@ -378,9 +378,11 @@ export async function mountCalendar(host, ctx) {
         <p class="small muted">Up to ${mins(ctx.minutes)} a day, in your study hours (${esc((intel().weekday || []).map((w) => `${hhmm(w.from)}–${hhmm(w.to)}`).join(", ") || "none")} on weekdays). <a href="#/intel">Change your hours</a>.</p></div>
       <h4 class="brief-h">What would change</h4><p class="pc-sum" data-sum></p><ul class="pc-diff" data-diff></ul></div>`,
       actions: [{ label: "Cancel" }, { label: "Make these changes", primary: true, run: () => { apply(); } }] });
-    let diff = null;
+    let diff = null, seen = "";
+    // what the preview was built from: if the plan changes before it's applied, it's shown again instead
+    const planSig = () => S.all.map((b) => `${b.id}:${b.day}:${b.start_min}:${b.end_min}:${b.done ? 1 : 0}`).sort().join("|");
     const show = () => {
-      const intel2 = { ...intel(), rest };
+      const intel2 = { ...intel(), rest }; seen = planSig();
       diff = regenerate({ blocks: S.all, items: ctx.items(), intel: intel2, minutes: ctx.minutes, now: Date.now(), days });
       dlg.box.querySelector("[data-sum]").textContent = `${diffLine(diff)}.`;
       const all = [...diff.remove.map((b) => ["remove", b]), ...diff.add.map((b) => ["add", b])].sort((x, y) => (x[1].day + String(x[1].start_min).padStart(4, "0")).localeCompare(y[1].day + String(y[1].start_min).padStart(4, "0")));
@@ -396,6 +398,7 @@ export async function mountCalendar(host, ctx) {
     const me = {};
     async function apply() {
       if (REBUILD.busy || REBUILD.retry) return replanFlow();
+      if (planSig() !== seen) { say("Your plan changed since this preview, so here it is again with the changes.", { key: "pc" }); return replanFlow(); }
       REBUILD.busy++; REBUILD.owner = me;
       try { await applyNow(); } finally { REBUILD.busy--; if (REBUILD.owner === me) REBUILD.owner = null; }
     }
@@ -416,7 +419,7 @@ export async function mountCalendar(host, ctx) {
       // undoing, after a failure or on request: if it can't finish, say so and keep a way to finish it
       // (it resolves to "failed" then, so the Undo notice doesn't claim it was undone)
       // one recovery at a time: Undo and Try again share it, so a removed session is never put back twice
-      let running = null;
+      let running = null, finished = false, notice = null;
       // an undo running counts as busy too, so no rebuild starts until it's finished
       const restore = (then) => {
         // another rebuild (or another one's recovery) in progress: this one waits, and says so
@@ -425,11 +428,13 @@ export async function mountCalendar(host, ctx) {
           say(REBUILD.busy ? "Your plan is still being rebuilt. Try again in a moment." : "Finish putting back the other rebuild first.", { key: "gx-undone", tone: "warn", ...(REBUILD.busy ? {} : { action: { label: "Try again", run: () => REBUILD.retry?.() } }) });
           return Promise.resolve("busy");
         }
+        if (finished) return Promise.resolve();
         return (running ||= (async () => {
         REBUILD.busy++;
         let ok = true;
-        try { await rollBack(); await then?.(); REBUILD.retry = null; REBUILD.retryOf = null; }
-        catch { ok = false; REBUILD.retry = () => restore(then); REBUILD.retryOf = me; say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => restore(then) } }); }
+        // once it has all gone back, it's finished: its notice goes, and any later Try again or Undo does nothing
+        try { await rollBack(); await then?.(); finished = true; notice?.close(); REBUILD.retry = null; REBUILD.retryOf = null; }
+        catch { ok = false; REBUILD.retry = () => restore(then); REBUILD.retryOf = me; notice = say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => restore(then) } }); }
         await refresh().catch(() => {});
         return ok ? undefined : "failed";
       })().finally(() => { running = null; REBUILD.busy--; }));

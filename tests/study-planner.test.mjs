@@ -195,6 +195,9 @@ test("a routine isn't expanded again over an unlinked copy left by an interrupte
   assert.equal(expandRoutine(r, [{ ...orphan, end_min: 1030 }], "2026-03-02", "2026-03-06").length, 5);
   // and the copy is found, to be linked back to the routine
   assert.deepEqual(orphansOf(r, [orphan, { ...orphan, id: "y", end_min: 1030 }], "2026-03-02", "2026-03-06").map((b) => b.id), ["x"]);
+  // a session outside the routine's own dates is never claimed by it (stopping the routine would delete it)
+  assert.deepEqual(orphansOf({ ...r, from: "2026-03-04" }, [orphan], "2026-03-02", "2026-03-06"), []);
+  assert.deepEqual(orphansOf({ ...r, until: "2026-03-02" }, [orphan], "2026-03-02", "2026-03-06"), []);
 });
 
 test("the cloud store reads a whole plan, whatever the server caps a page at, even with rows removed mid-read", async () => {
