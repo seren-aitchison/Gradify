@@ -42,7 +42,7 @@ export const GUIDES = [
   },
   {
     slug: "active-recall-for-science", updated: "2026-11-23",
-    title: "How to Use Active Recall for Science Subjects (Biology, Chemistry, Physics) · Gradify",
+    title: "Active Recall for Science: Biology, Chemistry and Physics",
     description: "Active recall for science: flashcards for definitions, blank-page diagrams for processes, and worked problems for calculations. A method for GCSE, A level and university sciences.",
     h1: "How to use active recall for science subjects",
     answer: "In science, use flashcards for definitions and facts, draw processes and diagrams from memory on a blank page, and practise calculations as unseen problems. Each type of knowledge needs its own kind of recall.",
@@ -57,7 +57,7 @@ export const GUIDES = [
   },
   {
     slug: "active-recall-schedule-before-finals", updated: "2026-11-23",
-    title: "The Best Active Recall Schedule Before Finals (6-Week Plan) · Gradify",
+    title: "Active Recall Revision Schedule: 6-Week Plan Before Finals",
     description: "A week-by-week active recall and spaced repetition schedule for the six weeks before university finals or A levels, with what to do each day and how to fit in past papers.",
     h1: "The best active recall schedule before finals",
     answer: "Spend the first four weeks covering every topic with active recall and spaced reviews, then use the last two weeks for timed past papers and your weakest topics. Every topic should be recalled at least three times, on different days, before the exam.",
@@ -84,7 +84,7 @@ export const GUIDES = [
   },
   {
     slug: "how-to-revise-in-two-weeks", updated: "2026-11-23", season: "Ahead of January and May exams",
-    title: "How to Revise in 2 Weeks (When You've Left It Late) · Gradify",
+    title: "How to Revise in 2 Weeks: Day-by-Day Plan (When It's Late)",
     description: "Two weeks until your exam? A realistic day-by-day plan: triage topics, turn notes into flashcards fast, use active recall and past papers, and protect your sleep.",
     h1: "How to revise in two weeks",
     answer: "Triage first: list every topic, rank them by how likely they are to come up and how weak you are, and cut what you can't cover. Then spend each day on active recall of the top topics and finish with timed past papers.",
