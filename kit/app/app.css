@@ -1755,6 +1755,7 @@ html.onb .lo-shell { display: block; }   /* the sidebar's grid column goes with 
 .hist-empty { margin-top: 18px; }
 
 /* "Pick up where you left off" on Today (kit/app/continue-view.js) */
+.ct-slot { display: contents; } .ct-slot[hidden] { display: none; }   /* where the tiles go, so one can arrive after Today has drawn (kit/app/main.js) */
 .ct-row { margin: 22px 0 6px; }
 .ct-row .lo-h { margin: 0 0 10px; font-size: 17px; }
 .ct-row ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }

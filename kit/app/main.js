@@ -195,15 +195,17 @@ subscribeState((kinds) => {
   const name = location.hash.replace(/^#\/?/, "").split(/[/?]/)[0] || "today";
   const away = awayNow();
   if (name !== "today" || awayKey(away) === awayKey(todayAway)) return;
-  const list = view.querySelector(".ct-row ul");
-  if (!list) return;   // Today's tiles aren't drawn (yet): the next drawing of Today picks it up
+  const slot = view.querySelector(".today .ct-slot");
+  if (!slot) return;   // Today isn't drawn (yet): its next drawing picks the tab up
   todayAway = away;
-  list.querySelector("a.k-away")?.closest("li")?.remove();
+  const list = slot.querySelector(".ct-row ul");
+  list?.querySelector("a.k-away")?.closest("li")?.remove();
+  if (list && !list.children.length) slot.innerHTML = "";   // that was the only tile
   if (!away) return;
-  const tile = continueItems({ away, here: thisDevice() })[0];
-  const li = document.createElement("div");
-  li.innerHTML = continueHtml([tile], { appPath: location.pathname });
-  const made = li.querySelector("li"); if (made) list.prepend(made);
+  const html = continueHtml([continueItems({ away, here: thisDevice() })[0]], { appPath: location.pathname });
+  if (!list || !slot.querySelector(".ct-row ul")) { slot.innerHTML = html; return; }   // no tiles yet: the row with just this one
+  const box = document.createElement("div"); box.innerHTML = html;
+  const made = box.querySelector("li"); if (made) slot.querySelector(".ct-row ul").prepend(made);
 });
 document.addEventListener("click", (e) => {
   const a = e.target.closest?.("a.ct-tile[data-ws]"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
@@ -1334,12 +1336,14 @@ async function renderToday() {
   // the widget board: its data (also rebuilt for one widget's refresh: boardData) and the learner's widgets, in order
   const boardD = { m: M, s, G, L, streak: streakDays, xp: gxp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
   const boardIds = (Array.isArray(M.intel.widgets) ? M.intel.widgets : DEFAULT_WIDGETS).filter((id) => ACCESS.has("intelligence") || !INTEL_WIDGETS.has(id));
+  // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
+  if ((location.hash.replace(/^#\/?/, "").split(/[/?]/)[0] || "today") !== "today") return;
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
       <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${streakDays ? `<span class="g-pts"> · ${streakDays}-day streak</span>` : ""}.` : "Nice to have you here."}</p></div>
       ${heroArt(firstRun ? "path" : streakDays ? "streak" : "cards", { cls: "today-art" })}</div>
-    ${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), away: (todayAway = awayNow()), here: thisDevice(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}
+    <div class="ct-slot" data-pane="overview">${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), away: (todayAway = awayNow()), here: thisDevice(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}</div>
     ${microHtml(s)}
     ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
