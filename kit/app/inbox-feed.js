@@ -13,9 +13,9 @@ import { dayKey } from "../intel/memory.js";
 import { summaryOf } from "./notify-views.js";
 
 let last = null, sync = { state: "local", waiting: 0, since: null }, timer = 0, lastArgs = {}, builtAt = 0;
-// the model is rebuilt (fresh cards, sessions and day) when the day changes, or every ten minutes; between those the
+// the model is rebuilt (fresh cards, sessions and day) when the day changes, or every five minutes; between those the
 // minute tick reuses it with the current time, so it doesn't read the store every minute
-const REBUILD_EVERY = 10 * 60e3;
+const REBUILD_EVERY = 5 * 60e3;
 
 /** recompute the live items from a model (called whenever the app builds one, and every minute after) */
 export function feedInbox(m, { extraDates = [], rebuild = null } = {}) {
