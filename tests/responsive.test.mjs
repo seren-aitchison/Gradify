@@ -31,6 +31,12 @@ test("work is offered from another device only when that device used it last, an
   assert.equal(got.id, "b"); assert.equal(got.on, "phone"); assert.equal(got.at, now - 10);
   // more than a week ago is too long to call it "where you were"
   assert.equal(awayTab([tab("b", now - 8 * 864e5, "phone1")], "me", { now }), null);
+  // what counts is the visit (the tab's own time and who opened it), not who last re-saved the strip: here this
+  // device closed a tab and so re-saved "a", which the phone opened most recently
+  const visited = [{ ...tab("a", now - 5, "me", { t: now - 100, by: "phone1" }) }, tab("b", now - 50, "me", { t: now - 200, by: "me" })];
+  assert.equal(awayTab(visited, "me", { now }).id, "a");
+  assert.equal(awayTab(visited, "me", { now }).at, now - 100);
+  assert.equal(awayTab([tab("c", now - 5, "phone1", { t: now - 9, by: "me" })], "me", { now }), null);   // opened here, re-saved there
 });
 
 test("the page is put back at the same share of its length on a different kind of device", () => {

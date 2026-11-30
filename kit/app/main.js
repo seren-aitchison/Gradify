@@ -183,8 +183,8 @@ const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, s
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
 mountQuickDock({ app: location.pathname, store: async () => store });
 // "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
-// and when the other device's tabs arrive after Today has drawn (the first sync after opening), Today shows them: it
-// draws again only if that tile would change, not on every tab saved
+// and when the other device's tabs arrive after Today has drawn (the first sync after opening), Today shows them. Only
+// that tile changes, in place and at once: nothing waits on data, so it can't land on a screen opened meanwhile
 let todayAway = null;
 const awayKey = (t) => (t ? `${t.href}|${t.at}` : "");
 // only with an account: another device's tabs can only come from one, and a signed-out browser may still hold the
@@ -193,7 +193,17 @@ const awayNow = () => (store?.mode === "cloud" ? pickUp() : null);
 subscribeState((kinds) => {
   if (kinds && !kinds.includes("tab")) return;
   const name = location.hash.replace(/^#\/?/, "").split(/[/?]/)[0] || "today";
-  if (name === "today" && awayKey(awayNow()) !== awayKey(todayAway)) route();
+  const away = awayNow();
+  if (name !== "today" || awayKey(away) === awayKey(todayAway)) return;
+  const list = view.querySelector(".ct-row ul");
+  if (!list) return;   // Today's tiles aren't drawn (yet): the next drawing of Today picks it up
+  todayAway = away;
+  list.querySelector("a.k-away")?.closest("li")?.remove();
+  if (!away) return;
+  const tile = continueItems({ away, here: thisDevice() })[0];
+  const li = document.createElement("div");
+  li.innerHTML = continueHtml([tile], { appPath: location.pathname });
+  const made = li.querySelector("li"); if (made) list.prepend(made);
 });
 document.addEventListener("click", (e) => {
   const a = e.target.closest?.("a.ct-tile[data-ws]"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;

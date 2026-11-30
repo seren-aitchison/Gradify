@@ -38,7 +38,8 @@ export function openTab(ws = { tabs: [], active: null }, place, { max = MAX, now
   const keepY = i >= 0 && tabs[i].href === place.href ? tabs[i].y || 0 : 0;
   const same = i >= 0 && tabs[i].href === place.href;
   const tab = { id: slot, href: place.href, title: place.title || KINDS[place.kind][0], kind: place.kind, scope: place.scope || "", scopeLabel: place.scopeLabel || "", y: keepY, t: now,
-    ...(same && tabs[i].f != null ? { f: tabs[i].f, ...(tabs[i].w ? { w: tabs[i].w } : {}) } : {}), ...(place.on ? { on: place.on } : same && tabs[i].on ? { on: tabs[i].on } : {}) };
+    ...(same && tabs[i].f != null ? { f: tabs[i].f, ...(tabs[i].w ? { w: tabs[i].w } : {}) } : {}), ...(place.on ? { on: place.on } : same && tabs[i].on ? { on: tabs[i].on } : {}),
+    ...(place.by ? { by: place.by } : {}) };
   if (i >= 0) tabs[i] = tab; else tabs.push(tab);
   // too many: the longest unused tab that isn't this one goes
   while (tabs.length > max) { const old = tabs.filter((t) => t.id !== slot).sort((a, b) => a.t - b.t)[0]; tabs.splice(tabs.indexOf(old), 1); }
@@ -65,9 +66,12 @@ export function noteScroll(ws, y, { f = null, on = null, w = null } = {}) {
  * long ago. entries: the record's tab entries ({ value, t, dev }); me: this device's id. Pure.
  */
 export function awayTab(entries = [], me, { now = Date.now(), days = 7 } = {}) {
-  const newest = [...entries].filter((e) => e?.value?.href).sort((a, b) => b.t - a.t)[0];
-  if (!newest || !newest.dev || newest.dev === me || now - newest.t > days * 864e5) return null;
-  return { ...newest.value, at: newest.t };
+  // a tab's visit (its own t, and by: the device that opened it), not the record's last write: closing a tab on one
+  // device re-saves the others' places in the strip, which isn't using them
+  const when = (e) => e.value.t || e.t, who = (e) => e.value.by || e.dev;
+  const newest = [...entries].filter((e) => e?.value?.href).sort((a, b) => when(b) - when(a))[0];
+  if (!newest || !who(newest) || who(newest) === me || now - when(newest) > days * 864e5) return null;
+  return { ...newest.value, at: when(newest) };
 }
 /** where to put the page on arrival: the same pixels on a screen of the same width (w: the width the position was
  *  read at), else the same share of the page: two phones, or a laptop and a tablet, lay the page out differently.
@@ -167,7 +171,7 @@ export function mountWorkspace(host, { where = "beforebegin" } = {}) {
     /** after a place has drawn: open or move its tab, and if we came here by switching tabs, put the page back */
     arrived(place) {
       const href = place.href || here();
-      saveWs(openTab(workspace(), { ...place, href, on: thisDevice() }));
+      saveWs(openTab(workspace(), { ...place, href, on: thisDevice(), by: LS.deviceId() }));
       const r = readJson(RESTORE, null, session());
       if (r?.href === href) {
         writeJson(RESTORE, null, session());
