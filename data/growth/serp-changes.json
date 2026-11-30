@@ -39,5 +39,40 @@
   "field": "title and description",
   "reason": "Owner request: use the words students search with. Course pages now answer \"free <subject> course\" searches (\"Free Law Course for SQE and Law Degrees\"), so they stop competing with the /topics/<subject>/ hubs, which take \"<subject> revision notes\". Qualifications are named only where kit/curriculum/coverage.js claims them.",
   "evidence": "No Search Console or keyword-volume data yet (autocomplete endpoints blocked from the build environment). Live search sample, 2026-11-25: pages ranking for subject revision searches are titled \"<topic> (<board> <level> <subject>): Revision Note\" (Save My Exams); course-intent results lead with \"Free <subject> course\". Re-measure in Search Console after 28 days (from 2026-12-23) and revert any page whose CTR falls."
+ },
+ {
+  "date": "2026-11-30",
+  "pages": [
+   "compare/gradify-vs-quizlet/index.html",
+   "pdf-to-flashcards/index.html"
+  ],
+  "reason": "the title was cut off mid-phrase in search results (\"…Revising From Your\", \"…Your Notes, No\"); fitTitle now cuts at a natural break and never ends on a dangling word, and both source titles were rewritten to fit 60 characters",
+  "evidence": "built <title> before the change: \"Gradify vs Quizlet: Which Is Better for Revising From Your\" and \"PDF to Flashcards: Free, Checked Against Your Notes, No\""
+ },
+ {
+  "date": "2026-11-30",
+  "pages": [
+   "compare/turbolearn-studyfetch-alternatives/index.html"
+  ],
+  "reason": "lead with StudyFetch, the name searchers use: the page's one converting query is \"study fetch alternatives\"",
+  "evidence": "GSC 3 months to 2026-11-29: query \"study fetch alternatives\" 2 impressions, 2 clicks (100% CTR)"
+ },
+ {
+  "date": "2026-11-30",
+  "pages": [
+   "compare/gizmo-alternatives/index.html",
+   "compare/knowt-alternatives/index.html",
+   "compare/quizlet-plus-alternatives/index.html"
+  ],
+  "reason": "title case for the product name in the title (\"Knowt alternatives\" → \"Knowt Alternatives\"), matching the other comparison titles; wording otherwise unchanged",
+  "evidence": "consistency with compare/quizlet-alternatives (\"Best Free Quizlet Alternatives in 2026\"); site-wide GSC 3 months: 0.1% CTR at average position 26.8"
+ },
+ {
+  "date": "2026-11-30",
+  "pages": [
+   "tools/degree-classification-calculator/index.html"
+  ],
+  "reason": "target the words students search with (\"uni grade calculator\", \"university grade calculator\", \"what do I need for a First\") and describe what the tool now does (average so far, what each class needs, next best action)",
+  "evidence": "owner's keyword request 2026-11-30; site-wide GSC 3 months: 16.6K impressions, 10 clicks, 0.1% CTR, average position 26.8; the tracker gained Goals and Plan pages since the old description was written"
  }
 ]

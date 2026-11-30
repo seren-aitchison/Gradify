@@ -89,7 +89,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [TechGradify](https://getgradify.com/techgradify/): Hands-on coding, data science and AI engineering, with instant feedback.
 
 ## Free tools
-- [UK degree classification calculator](https://getgradify.com/tools/degree-classification-calculator/): Work out a 1st, 2:1, 2:2 or 3rd from your module marks.
+- [Uni grade calculator (UK degree)](https://getgradify.com/tools/degree-classification-calculator/): Your average, classification and what you need for a First or 2:1.
 - [Final exam grade calculator](https://getgradify.com/tools/final-grade-calculator/): The mark you need on the final to hit your target.
 - [Weighted grade calculator](https://getgradify.com/tools/weighted-grade-calculator/): Your module average from assessments of different weights.
 - [GPA calculator (4.0 scale)](https://getgradify.com/tools/gpa-calculator/): Your grade point average from letter grades and credits.
@@ -188,7 +188,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Free Quizlet Plus alternatives](https://getgradify.com/compare/quizlet-plus-alternatives/)
 - [Knowt alternatives](https://getgradify.com/compare/knowt-alternatives/)
 - [Gizmo AI alternatives](https://getgradify.com/compare/gizmo-alternatives/)
-- [TurboLearn and StudyFetch alternatives](https://getgradify.com/compare/turbolearn-studyfetch-alternatives/)
+- [StudyFetch and TurboLearn alternatives](https://getgradify.com/compare/turbolearn-studyfetch-alternatives/)
 
 ## Reference
 - [Study glossary](https://getgradify.com/glossary/): active recall, spaced repetition, FSRS and more

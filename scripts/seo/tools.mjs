@@ -19,10 +19,10 @@ const META = {
 
 export const TOOLS = [
   {
-    slug: "degree-classification-calculator", name: "UK degree classification calculator", line: "Work out a 1st, 2:1, 2:2 or 3rd from your module marks.",
-    title: "UK Degree Classification Calculator (1st, 2:1, 2:2) · Free · Gradify",
-    description: "Free UK degree calculator: enter your module marks and credits for year 2 and your final year, choose the weighting, and see your classification, with borderline cases flagged.",
-    body: () => `<h1>UK degree classification calculator</h1>
+    slug: "degree-classification-calculator", name: "Uni grade calculator (UK degree)", line: "Your average, classification and what you need for a First or 2:1.",
+    title: "Uni Grade Calculator: UK Degree Classification (1st, 2:1)",
+    description: "Free uni grade calculator for UK degrees: add your module marks to see your average, your classification and exactly what you need for a First or 2:1.",
+    body: () => `<h1>Uni grade calculator: your UK degree classification</h1>
     <p class="answer">Enter your module marks and credits, choose how your university weights year 2 against your final year, and the calculator shows your degree average so far, how much of your degree is marked, and the average you need on the rest for a First, 2:1 or 2:2. In most UK universities 70%+ is a First, 60–69% a 2:1, 50–59% a 2:2 and 40–49% a Third.</p>
     <div class="tool" data-tool="degree" data-layout="dash" data-view="overview">
       <p class="sr-only" role="status" aria-live="polite" data-live></p>
@@ -93,8 +93,12 @@ export const TOOLS = [
     <h2>What is a borderline mark?</h2>
     <p>If your average lands just under a boundary (often within 1 or 2 marks, such as 68.5%), many universities look again. A common rule is <b>preponderance</b>: if more than half of your final-year credits are in the higher class, you're moved up. Others use your final-year average alone, or an exam board's discretion. The calculator flags anything within 2 marks; your own university's regulations decide.</p>
     <h2>Worked example</h2>
-    <p>Year 2 average 62%, final-year average 68%, weighted 40/60: (62 × 0.4) + (68 × 0.6) = 24.8 + 40.8 = <b>65.6%, a 2:1</b>.</p>`,
+    <p>Year 2 average 62%, final-year average 68%, weighted 40/60: (62 × 0.4) + (68 × 0.6) = 24.8 + 40.8 = <b>65.6%, a 2:1</b>.</p>
+    <h2>A university grade calculator that tells you what to do next</h2>
+    <p>Most degree calculators stop at a number. This one also works out the average you need across the rest of your degree for each class, ranks the modules you haven't had back by how much they move your final mark, and turns the top one into a plan: revision sessions in your calendar, or flashcards from your notes. Your marks stay in your browser.</p>`,
     faq: [
+      ["How do I calculate my uni grade?", "Work out a credit-weighted average for each year that counts (each module's mark times its credits, added up, divided by the year's credits), then combine the years using your university's weighting, often 40/60 between year 2 and the final year. The calculator above does it as you type."],
+      ["What do I need to get a First?", "An overall average of 70% or more. The Goals page in the calculator shows the average you need across the rest of your degree for a First, 2:1 and 2:2, based on what's already marked."],
       ["Does first year count towards my degree?", "At most UK universities, no: first year has to be passed but its marks don't count towards your classification. Some four-year courses and a few universities are exceptions, so check your programme handbook."],
       ["What percentage is a 2:1?", "A 2:1 (upper second-class honours) is an overall average of 60% to 69%. A First starts at 70%."],
       ["Is a 69.5% a First?", "Often yes, after rounding: many universities round to the nearest whole mark, so 69.5% becomes 70%. Others don't round, but review it as a borderline case. Check your regulations."],
@@ -214,13 +218,13 @@ const EMBED = `<!doctype html>
 export const LANDINGS = [
   {
     slug: "pdf-to-flashcards", name: "PDF to flashcards", line: "Upload a lecture PDF, get checked flashcards.",
-    title: "PDF to Flashcards: Free, Checked Against Your Notes, No Signup · Gradify",
+    title: "PDF to Flashcards Free: Make Revision Cards From Your Notes",
     description: "Turn a lecture PDF into flashcards free in about a minute. Every card is matched to the line in your notes it came from, so nothing is made up. No account needed.",
     h1: "Turn a PDF into flashcards, checked against your notes", cta: ["/app.html#/new", "Upload a PDF"],
     answer: "Upload a PDF of your lecture notes or slides and Gradify turns it into flashcards in about a minute, free and without an account. Every card links to the exact line in your notes it came from, and any card that doesn't fully match is marked <em>to check</em>.",
     steps: [["Upload your PDF", "Drop in a PDF with selectable text (most lecture slides and typed notes), a .txt or .md file, or paste your notes."], ["Get flashcards and a mind map", "Gradify picks out definitions, processes, causes and key facts, and writes question-and-answer cards, plus a mind map of the topic."], ["Check every card", "Each card shows the line it came from. Edit, regenerate or delete any card marked to check."], ["Revise at the right time", "Rate each card as you go and spaced repetition brings it back just before you'd forget, paced to your exam date."]],
     why: "Generic AI tools can invent facts that aren't in your course. Gradify's cards come only from what you uploaded, and you can see the evidence for each one, so you revise what your lecturer actually taught.",
-    faq: [["Can I turn a PDF into flashcards for free?", "Yes. Gradify makes flashcards from a PDF free, with no card and no account needed for your first pack."], ["Does it work with scanned PDFs or handwriting?", "PDFs need selectable text. For handwriting or photos, use Handwriting to text in Gradify's tools first."], ["Can I export to Anki?", "Your cards and packs can be downloaded from your account. See the <a href=\"/compare/gradify-vs-anki/\">Gradify vs Anki</a> page for how the two fit together."]],
+    faq: [["Can I make AQA Biology flashcards with it?", "Yes. Upload your AQA Biology notes, revision guide pages or the specification as a PDF, and the cards come only from what you uploaded, so they follow your board. The same works for OCR, Edexcel and WJEC subjects, and for university modules."], ["Can I turn a PDF into flashcards for free?", "Yes. Gradify makes flashcards from a PDF free, with no card and no account needed for your first pack."], ["Does it work with scanned PDFs or handwriting?", "PDFs need selectable text. For handwriting or photos, use Handwriting to text in Gradify's tools first."], ["Can I export to Anki?", "Your cards and packs can be downloaded from your account. See the <a href=\"/compare/gradify-vs-anki/\">Gradify vs Anki</a> page for how the two fit together."]],
   },
   {
     slug: "lecture-notes-to-mind-map", name: "Lecture notes to mind map", line: "Paste your notes, get a mind map you can edit.",

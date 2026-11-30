@@ -60,6 +60,22 @@ export async function cards() {
       });
     }
   }
+  // every indexed free tool, comparison and "notes → study material" landing page, from the built page itself: its
+  // heading, the first sentence of its description, and an icon for what it does
+  const page = (f) => readFileSync(new URL(f, root), "utf8");
+  const built = execFileSync("git", ["ls-files", "tools/*/index.html", "compare/*/index.html", "*-to-*/index.html"], { cwd: R }).toString().trim().split("\n").filter(Boolean);
+  for (const f of built) {
+    // git's * crosses folders: keep tools/<x>/, compare/<x>/ and top-level landing pages only (not features/handwriting-to-text/)
+    if (!/^(?:(?:tools|compare)\/[^/]+|[^/]+-to-[^/]+)\/index\.html$/.test(f)) continue;
+    const html = page(f); if (/<meta name="robots" content="noindex/.test(html)) continue;
+    const h1 = (html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1] || "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#39;/g, "'").trim();
+    const desc = (html.match(/<meta name="description" content="([^"]*)"/)?.[1] || "").replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"');
+    if (!h1) continue;
+    const parts = f.split("/"), section = parts.length === 3 ? parts[0] : "pages", slug = parts.length === 3 ? parts[1] : parts[0];
+    const icon = /degree|uni-grade/.test(slug) ? "cap" : /grade|gpa|calculator|boundar/.test(slug) ? "trend" : /countdown|timer|clock/.test(slug) ? "clock" : /plan|schedule|timetable|deadline|cram/.test(slug) ? "calendar" : /flashcard|cards/.test(slug) ? "layers" : /mind-map|map/.test(slug) ? "route" : /alternative|vs-|compare/.test(slug) || section === "compare" ? "scales" : /essay|citation|writing|word|outline|lit-review|research/.test(slug) ? "feather" : /viva|seminar|presentation/.test(slug) ? "people" : "sparkles";
+    const colours = section === "compare" ? ["#9b3cf0", "#f055dd"] : ["#4641ff", "#ff6a2b"];
+    out.push({ file: `assets/og/${section}/${slug}.jpg`, kicker: section === "compare" ? "Gradify · Honest comparison" : "Gradify · Free study tool", title: h1.length > 60 ? `${h1.slice(0, 57).replace(/\s+\S*$/, "")}…` : h1, line: first(desc), url: `getgradify.com/${parts.slice(0, -1).join("/")}/`, visual: { icon, seed: slug }, colours, alt: `${h1}: ${first(desc)}` });
+  }
   return out;
 }
 
@@ -89,7 +105,10 @@ p { margin: 26px 0 0; font-size: 29px; line-height: 1.3; color: #cfcfd6; display
 ${visual}<div class="rule"></div><div class="url">${esc(c.url)} · free</div></div></body></html>`;
 }
 // a card's fingerprint: re-render only when what's on it changes
-export const fp = (c) => createHash("sha256").update(cardHtml(c) + (c.visual.diagram ? readFileSync(new URL(`kit/diagrams/svg/${c.visual.diagram}.wide.svg`, root)) : "")).digest("hex").slice(0, 16);
+// From the card's data and the template's source, not its rendered HTML: the glass icons keep an id counter between
+// calls, so the same card's HTML differs with how many were drawn before it, and a fingerprint of it wouldn't repeat.
+const TEMPLATE = cardHtml.toString() + glassSymbol.toString();
+export const fp = (c) => createHash("sha256").update(JSON.stringify(c) + TEMPLATE + (c.visual.diagram ? readFileSync(new URL(`kit/diagrams/svg/${c.visual.diagram}.wide.svg`, root)) : "")).digest("hex").slice(0, 16);
 
 async function render(list) {
   const { chromium } = createRequire(import.meta.url)("playwright");
@@ -112,9 +131,12 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const list = await cards(), all = process.argv.includes("--all");
   const manifestPath = new URL("assets/og/manifest.json", root), old = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, "utf8")) : { alt: {}, fp: {} };
   const oi = process.argv.indexOf("--only"), only = oi > 0 ? process.argv[oi + 1] : null;   // --only <part of a path>: try a design
-  const todo = list.filter((c) => (only ? c.file.includes(only) : all || !existsSync(new URL(c.file, root)) || old.fp?.[c.file] !== fp(c)));
+  // fingerprints first: drawing a card advances the glass icons' id counter, so a fingerprint taken after rendering
+  // wouldn't match one taken fresh (tests/og.test.mjs)
+  const fps = Object.fromEntries(list.map((c) => [c.file, fp(c)]));
+  const todo = list.filter((c) => (only ? c.file.includes(only) : all || !existsSync(new URL(c.file, root)) || old.fp?.[c.file] !== fps[c.file]));
   if (todo.length) await render(todo);
   if (only) { console.log(`${todo.length} rendered (trial; manifest unchanged).`); process.exit(0); }
-  writeFileSync(manifestPath, `${JSON.stringify({ alt: Object.fromEntries(list.map((c) => [c.file, c.alt])), fp: Object.fromEntries(list.map((c) => [c.file, fp(c)])) }, null, 1)}\n`);
+  writeFileSync(manifestPath, `${JSON.stringify({ alt: Object.fromEntries(list.map((c) => [c.file, c.alt])), fp: fps }, null, 1)}\n`);
   console.log(`${list.length} images (${todo.length} rendered).`);
 }
