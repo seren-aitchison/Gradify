@@ -139,3 +139,29 @@ test("a course's mark reconciled with the folder (syncMarks): the account's late
   assert.deepEqual(L.reconcileMark(3000, { on: false, t: 2000 }), { folder: { on: true, at: 3000 } });
   assert.equal(L.reconcileMark(3000, { on: true, t: 2000 }), null);
 });
+
+test("a course's marks (syncMarks): reconciled when it opens, then again once the account's later removal arrives", async () => {
+  fresh();
+  const L = await import("../kit/data/links.js");
+  const lessons = [{ id: "u01-05", title: "Organs" }, { id: "u01-06", title: "Systems" }];
+  const resOf = (l) => ({ rid: `lesson:/sci/bio/${l.id}`, kind: "lesson", title: l.title });
+  const marked = Date.now() - 60_000;
+  const S = { marks: { "u01-05": marked, "u01-06": marked + 10 } };   // both bookmarked in an older course
+  await LS.attachAccount(account().store);
+  // the course opens before the account's copy has been pulled: both go into the folder, each with its own time
+  assert.equal(L.syncCourseMarks(S.marks, lessons, resOf), false);   // the course's marks didn't need to change
+  assert.deepEqual(lessons.map((l) => L.bookmarkStamp(resOf(l).rid)), [{ on: true, t: marked }, { on: true, t: marked + 10 }]);
+  // the phone removed u01-05 after: the account's copy arrives, then the course reconciles again (as after pullProgress)
+  await LS.attachAccount(account({ rows: [{ kind: "collitem", key: `bookmarks|${resOf(lessons[0]).rid}`, value: null, t: marked + 1000, dev: "phone", del: true }] }).store);
+  assert.equal(L.syncCourseMarks(S.marks, lessons, resOf), true);
+  assert.equal(S.marks["u01-05"], -(marked + 1000));                  // the course says removed, at the phone's time
+  assert.equal(S.marks["u01-06"], marked + 10);                       // the other is untouched
+  assert.equal(L.isBookmarked(resOf(lessons[0]).rid), false);         // and the folder agrees
+  assert.equal(L.isBookmarked(resOf(lessons[1]).rid), true);
+  // and kit/course/course.js reconciles its own marks this way: when it opens, after the account's copy, and when the folder changes
+  const { readFileSync } = await import("node:fs");
+  const src = readFileSync("kit/course/course.js", "utf8"), body = src.slice(src.indexOf("function syncMarks()"), src.indexOf("function syncMarks()") + 400);
+  assert.match(body, /syncCourseMarks\(S\.marks, lessons, lessonRes\)/);
+  assert.match(src, /Object\.assign\(S, mergeProgress\(S, cloud\)\);[\s\S]{0,200}if \(cloud\) syncMarks\(\);/);
+  assert.match(src, /\n  syncMarks\(\);\n  onConnections\(\(\) => syncMarks\(\)\);/);
+});

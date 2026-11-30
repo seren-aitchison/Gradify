@@ -140,6 +140,14 @@ export function syncMark(r, m) {
   return d?.mark;
 }
 
+/** a course's whole list of marks (its S.marks, changed in place) reconciled with the folder, lesson by lesson
+ *  (resOf: a lesson to its resource); true if any of the course's marks changed */
+export function syncCourseMarks(marks, lessons, resOf) {
+  let changed = false;
+  for (const l of lessons) { const next = syncMark(resOf(l), marks[l.id]); if (next !== undefined) { marks[l.id] = next; changed = true; } }
+  return changed;
+}
+
 export const noteOf = (rid) => LS.get("note", rid)?.text || "";
 export function setNote(r, text) { const t = String(text || "").trim(); if (!t) LS.del("note", r.rid); else LS.put("note", r.rid, { text: t.slice(0, 4000), r: summary(r) }); }
 export const allNotes = () => LS.list("note").map((e) => ({ ...e.value, t: e.t }));

@@ -70,7 +70,7 @@ import { mountContextBar } from "../ui/context-bar.js";
 import { mountCourseSwitcher } from "../ui/switcher.js";
 import { attachAccount } from "../data/learner-state.js";
 import { resource as makeResource, rid as makeRid } from "../core/resource.js";
-import { recordMistake, resolveMistake, scheduledFor, unschedule, retitle, mistakes, noteOf, setNote, linksOf, collectionsOf, onConnections, setBookmark, syncMark } from "../data/links.js";
+import { recordMistake, resolveMistake, scheduledFor, unschedule, retitle, mistakes, noteOf, setNote, linksOf, collectionsOf, onConnections, setBookmark, syncCourseMarks } from "../data/links.js";
 import { mountQuickDock } from "../ui/quick-dock.js";
 import { mountQuickKeys, reportDialog, sendOrKeep } from "../ui/quick-actions.js";
 import { mountFind } from "../search/find.js";
@@ -883,12 +883,8 @@ export function mountCourse(root, cfg) {
   const marked = (id) => (S.marks?.[id] || 0) > 0;
   function syncMarks() {
     S.marks ||= {};
-    let changed = false;
-    for (const l of lessons) {
-      const next = syncMark(lessonRes(l), S.marks[l.id]);   // kit/data/links.js reconcileMark: the later change wins
-      if (next !== undefined) { S.marks[l.id] = next; changed = true; }
-    }
-    if (changed) { save(); redrawTree?.(); if (curLesson) paintMark(marked(curLesson.id)); }
+    // kit/data/links.js: lesson by lesson, the later change wins (tests/learner-state-sync.test.mjs)
+    if (syncCourseMarks(S.marks, lessons, lessonRes)) { save(); redrawTree?.(); if (curLesson) paintMark(marked(curLesson.id)); }
   }
   // a bookmark changes at once and can be undone (no "are you sure?"); the lesson's own button follows
   function paintMark(on) { main.querySelectorAll("[data-mark]").forEach((b) => { b.setAttribute("aria-pressed", String(on)); b.querySelector("svg").outerHTML = ic(on ? "bookmarked" : "bookmark"); const t = b.querySelector("span"); if (t) t.textContent = on ? "Bookmarked" : "Bookmark"; }); }
