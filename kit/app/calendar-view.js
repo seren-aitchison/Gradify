@@ -212,8 +212,11 @@ export async function mountCalendar(host, ctx) {
     if (ticking.has(b.id)) return;
     ticking.add(b.id);
     try {
-      await saveRow(b, { done: !b.done });
-      if (!b.done) { if (ctx.onDone) await ctx.onDone(strip(b)); else ctx.complete?.("Session done", { sub: b.title }); }
+      const was = b.done;
+      await saveRow(b, { done: !was });
+      // the saved state is kept here at once, so a reload that fails can't leave it looking undone (and countable again)
+      for (const x of [S.all, S.blocks]) { const y = x.find((z) => z.id === b.id); if (y) y.done = !was; }
+      if (!was) { if (ctx.onDone) await ctx.onDone(strip(b)); else ctx.complete?.("Session done", { sub: b.title }); }
       await refresh();
     } finally { ticking.delete(b.id); }
   }
@@ -390,10 +393,13 @@ export async function mountCalendar(host, ctx) {
         if (metaLeft.length) { await setMetaMany(metaLeft); metaLeft.length = 0; }
       };
       // undoing, after a failure or on request: if it can't finish, say so and keep a way to finish it
+      // (it resolves to "failed" then, so the Undo notice doesn't claim it was undone)
       const restore = async (then) => {
+        let ok = true;
         try { await rollBack(); await then?.(); }
-        catch { say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc", tone: "warn", action: { label: "Try again", run: () => restore(then) } }); }
+        catch { ok = false; say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc", tone: "warn", action: { label: "Try again", run: () => restore(then) } }); }
         await refresh().catch(() => {});
+        return ok ? undefined : "failed";
       };
       try {
         // the new sessions first, then the old ones go: a failure part-way leaves the plan as it was

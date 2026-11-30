@@ -256,7 +256,16 @@ export class CloudStore {
     return rows.map((r) => ({ schema: r.schema, id: r.id, at: r.created_at, site: r.site, subject: r.subject, context: r.context, contextId: r.context_id, question: { id: r.question_id, v: r.question_version, type: r.question_type, d: r.difficulty, objectives: r.objectives || [] }, lesson: r.lesson_id, module: r.module, unit: r.unit_id, response: r.response, score: Number(r.score), correct: r.correct, attempt: r.attempt, confidence: r.confidence, ms: r.ms, misconception: r.misconception, marking: { method: r.marking_method, status: r.marking_status } }));
   }
   async listActivity(sinceDays = 400) { return this.shared(`activity:${sinceDays}`, () => this.q(this.db.from("activity").select("*").gte("at", new Date(Date.now() - sinceDays * 864e5).toISOString()))); }
-  async listBlocks(fromDay, toDay) { return this.q(this.db.from("plan_blocks").select("*").gte("day", fromDay).lte("day", toDay)); }
+  // read in pages, so a plan bigger than the server's row limit comes back whole (an export decides what was deleted
+  // from what's missing, so a short read must never pass for a complete one)
+  async listBlocks(fromDay, toDay) {
+    const PAGE = 500, out = [];
+    for (let at = 0; ; at += PAGE) {
+      const rows = await this.q(this.db.from("plan_blocks").select("*").gte("day", fromDay).lte("day", toDay).order("day").order("id").range(at, at + PAGE - 1));
+      out.push(...rows);
+      if (rows.length < PAGE) return out;
+    }
+  }
   async saveBlock(b) { return b.id ? this.q(this.db.from("plan_blocks").update(b).eq("id", b.id).select().single()) : this.q(this.db.from("plan_blocks").insert(b).select().single()); }
   async deleteBlock(id) { await this.q(this.db.from("plan_blocks").delete().eq("id", id)); }
   // NMC revalidation record: one row per entry, the fields in jsonb (revalidation_entries table)
