@@ -244,14 +244,17 @@ export function wireCockpit(view, ctx) {
   const packs = packsOf(ctx);
   // a planned session ticked off from Today (Coming up, or the upcoming-learning widget): the same record the
   // calendar keeps. One listener on the view, reading the latest render's context.
-  view._cockpit = ctx; view._blocksDone = new Set();
+  view._cockpit = ctx;
+  // ticks being saved, or saved but not yet shown as done, carry across renders; one is let go once Today shows it done
+  const busy = (view._blocksDone ||= new Set());
+  for (const id of [...busy]) if (ctx.blocks?.some((b) => b.id === id && b.done)) busy.delete(id);
   if (!view._blockDoneWired) {
     view._blockDoneWired = true;
     view.addEventListener("click", async (e) => {
       const t = e.target.closest("[data-block-done]"), c = view._cockpit; if (!t || !c?.store) return;
       const b = c.blocks.find((x) => x.id === t.dataset.blockDone); if (!b) return;
       // the same session can have two ticks on Today: one save each, and once done it stays done until Today reloads
-      const busy = (view._blocksDone ||= new Set()); if (busy.has(b.id)) return;
+      const busy = view._blocksDone; if (busy.has(b.id)) return;
       busy.add(b.id); t.disabled = true; haptic("tap");
       // only `done` changes, so a session Autopilot has just moved keeps its new time; a failed save can be retried
       try { await c.store.saveBlock({ id: b.id, done: true }); }

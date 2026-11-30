@@ -67,8 +67,9 @@ export function toast(message, opts = {}) {
     if (now === true) el.remove(); else { el.classList.add("out"); setTimeout(() => el.remove(), 220); }
   };
   el._close = close;
-  const arm = () => { started = Date.now(); timer = setTimeout(close, left); };
-  const hold = () => { clearTimeout(timer); left = Math.max(1500, left - (Date.now() - started)); };
+  // timeout: Infinity keeps a notice until it's dismissed or acted on (for a recovery the learner mustn't lose)
+  const arm = () => { started = Date.now(); if (left !== Infinity) timer = setTimeout(close, left); };
+  const hold = () => { clearTimeout(timer); if (left !== Infinity) left = Math.max(1500, left - (Date.now() - started)); };
   el.addEventListener("pointerenter", hold); el.addEventListener("pointerleave", arm);
   el.addEventListener("focusin", hold); el.addEventListener("focusout", arm);
   let undone = false, undoing = false;

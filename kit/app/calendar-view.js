@@ -63,7 +63,11 @@ export async function mountCalendar(host, ctx) {
       const { m, ...row } = b; const saved = await ctx.store.saveBlock(row).catch(() => null);
       if (saved) { made.push([saved.id, { ...m, d: saved.day }]); raw.push(saved); }
     }
-    if (made.length) await setMetaMany(made);
+    // if the routine links can't be kept, the new sessions go again: unlinked, the next load would make them twice
+    if (made.length) {
+      try { await setMetaMany(made); }
+      catch (e) { for (const [id] of made) await ctx.store.deleteBlock(id).catch(() => {}); throw e; }
+    }
     S.all = withMeta(raw, bmeta());
     S.blocks = S.all.filter((b) => b.day >= from && b.day <= to);
   }
@@ -397,7 +401,7 @@ export async function mountCalendar(host, ctx) {
       const restore = async (then) => {
         let ok = true;
         try { await rollBack(); await then?.(); }
-        catch { ok = false; say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc", tone: "warn", action: { label: "Try again", run: () => restore(then) } }); }
+        catch { ok = false; say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => restore(then) } }); }
         await refresh().catch(() => {});
         return ok ? undefined : "failed";
       };
@@ -408,7 +412,8 @@ export async function mountCalendar(host, ctx) {
         // the rest days are kept only once the plan has changed, so a failure leaves them as they were too
         await ctx.saveIntel({ rest });
       } catch {
-        await restore(() => say("Couldn't rebuild the plan just now, so nothing has changed. Try again in a moment.", { key: "pc", tone: "warn", action: { label: "Try again", run: () => replanFlow() } }));
+        // the rest days go back too, in case they were saved before the failure (a write that landed but didn't reload)
+        await restore(async () => { await ctx.saveIntel({ rest: prevRest }); say("Couldn't rebuild the plan just now, so nothing has changed. Try again in a moment.", { key: "pc", tone: "warn", action: { label: "Try again", run: () => replanFlow() } }); });
         return;
       }
       await refresh();
