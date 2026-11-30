@@ -10,11 +10,17 @@
 // every device. Which tab is open is this device's own ("gradify.workspace.active"). The list helpers are pure
 // (tests/workspace.test.mjs).
 //
+// Across devices: each tab also keeps which kind of device last used it (on: phone, tablet or computer) and how far
+// down the page it was as a fraction (f), since a phone's pixels aren't a laptop's. Work last touched on another
+// device is offered on Today ("From your phone", awayTab), and switching to it puts the page at the same point.
+//
 //   const ws = mountWorkspace(host, { label: "Biology" });   ws.arrived({ href, title, kind, scope, scopeLabel })
+//   pickUp()   the tab to carry on with from another device, or null
 import { esc, readJson, writeJson, local, session, ensureStyles } from "./store.js";
 import { uiIcon } from "./icons.js";
 import { shortcuts } from "./keys.js";
 import * as LS from "../data/learner-state.js";
+import { thisDevice } from "./responsive.js";
 
 // the kinds of place that get a tab, what they're called and their icon
 export const KINDS = { lesson: ["Lesson", "book"], notes: ["Notes", "notes"], plan: ["Plan", "clock"], questions: ["Questions", "target"], flashcards: ["Flashcards", "cards"] };
@@ -30,7 +36,10 @@ export function openTab(ws = { tabs: [], active: null }, place, { max = MAX, now
   if (!slot) return { ...ws, active: null };
   const tabs = [...(ws.tabs || [])], i = tabs.findIndex((t) => t.id === slot);
   const keepY = i >= 0 && tabs[i].href === place.href ? tabs[i].y || 0 : 0;
-  const tab = { id: slot, href: place.href, title: place.title || KINDS[place.kind][0], kind: place.kind, scope: place.scope || "", scopeLabel: place.scopeLabel || "", y: keepY, t: now };
+  const same = i >= 0 && tabs[i].href === place.href;
+  const tab = { id: slot, href: place.href, title: place.title || KINDS[place.kind][0], kind: place.kind, scope: place.scope || "", scopeLabel: place.scopeLabel || "", y: keepY, t: now,
+    ...(same && tabs[i].f != null ? { f: tabs[i].f, ...(tabs[i].w ? { w: tabs[i].w } : {}) } : {}), ...(place.on ? { on: place.on } : same && tabs[i].on ? { on: tabs[i].on } : {}),
+    ...(place.by ? { by: place.by } : {}) };
   if (i >= 0) tabs[i] = tab; else tabs.push(tab);
   // too many: the longest unused tab that isn't this one goes
   while (tabs.length > max) { const old = tabs.filter((t) => t.id !== slot).sort((a, b) => a.t - b.t)[0]; tabs.splice(tabs.indexOf(old), 1); }
@@ -45,10 +54,33 @@ export function closeTab(ws = { tabs: [], active: null }, id) {
   const go = tabs[Math.min(i, tabs.length - 1)] || null;
   return { ws: { tabs, active: go?.id || null }, go };
 }
-/** remember the scroll position on the active tab */
-export function noteScroll(ws, y) {
+/** remember the scroll position on the active tab: y in pixels, and f (0–1) as a share of how far the page scrolls,
+ *  which is what another device goes by; on: the device it was read on */
+export function noteScroll(ws, y, { f = null, on = null, w = null } = {}) {
   if (!ws?.active) return ws;
-  return { ...ws, tabs: ws.tabs.map((t) => (t.id === ws.active ? { ...t, y: Math.max(0, Math.round(y)) } : t)) };
+  const extra = { ...(f != null && Number.isFinite(f) ? { f: Math.round(Math.min(1, Math.max(0, f)) * 1000) / 1000 } : {}), ...(on ? { on } : {}), ...(w ? { w: Math.round(w) } : {}) };
+  return { ...ws, tabs: ws.tabs.map((t) => (t.id === ws.active ? { ...t, y: Math.max(0, Math.round(y)), ...extra } : t)) };
+}
+/**
+ * Where to carry on from another device: the most recently used tab, if another device used it last and not too
+ * long ago. entries: the record's tab entries ({ value, t, dev }); me: this device's id. Pure.
+ */
+export function awayTab(entries = [], me, { now = Date.now(), days = 7 } = {}) {
+  // a tab's visit (its own t, and by: the device that opened it), not the record's last write: closing a tab on one
+  // device re-saves the others' places in the strip, which isn't using them
+  const when = (e) => e.value.t || e.t, who = (e) => e.value.by || e.dev;
+  const newest = [...entries].filter((e) => e?.value?.href).sort((a, b) => when(b) - when(a))[0];
+  if (!newest || !who(newest) || who(newest) === me || now - when(newest) > days * 864e5) return null;
+  return { ...newest.value, at: when(newest) };
+}
+/** where to put the page on arrival: the same pixels on a screen of the same width (w: the width the position was
+ *  read at), else the same share of the page: two phones, or a laptop and a tablet, lay the page out differently.
+ *  An older record without the width goes by the kind of device (on), and one without a share by its pixels. */
+export function restoreY(r, { here, w = null, max }) {
+  if (!r) return 0;
+  const moved = r.w && w ? Math.round(r.w) !== Math.round(w) : Boolean(r.on && r.on !== here);
+  if (r.f != null && moved && max > 0) return Math.round(r.f * max);
+  return r.y || 0;
 }
 /** the tab `step` along from the active one, wrapping round */
 export function stepTab(ws, step) {
@@ -70,14 +102,20 @@ function saveWs(ws) {
   writeJson(ACTIVE, ws.active, local());
 }
 
+const scrolled = () => { const max = document.documentElement.scrollHeight - innerHeight; return { f: max > 0 ? scrollY / max : 0, on: thisDevice(), w: innerWidth }; };
+/** the tab to carry on with, last used on another device (Today's "From your phone") */
+export const pickUp = () => awayTab(LS.list("tab"), LS.deviceId());
+
 /** go to a tab: where it was, put back at its scroll position once the page has drawn (see arrived) */
 export function switchTo(tab) {
   if (!tab) return;
-  saveWs(noteScroll(workspace(), scrollY));
-  writeJson(RESTORE, { href: tab.href, y: tab.y || 0 }, session());
-  const here = `${location.pathname}${location.hash}`;
+  // the page being left keeps its place, if it's the active tab (after closing the active tab, the neighbour that took
+  // over isn't the page on screen, and mustn't be given its position)
+  const ws = workspace(), here = `${location.pathname}${location.hash}`;
+  if (ws.tabs.find((t) => t.id === ws.active)?.href === here) saveWs(noteScroll(ws, scrollY, scrolled()));
+  writeJson(RESTORE, { href: tab.href, y: tab.y || 0, f: tab.f ?? null, on: tab.on || null, w: tab.w || null }, session());
   const [path, hash = ""] = tab.href.split("#");
-  if (tab.href === here) { scrollTo({ top: tab.y || 0, behavior: "instant" }); writeJson(RESTORE, null, session()); return; }
+  if (tab.href === here) { scrollTo({ top: restoreY(tab, { here: thisDevice(), w: innerWidth, max: document.documentElement.scrollHeight - innerHeight }), behavior: "instant" }); writeJson(RESTORE, null, session()); return; }
   if (path === location.pathname) location.hash = hash; else location.href = tab.href;
 }
 
@@ -120,7 +158,7 @@ export function mountWorkspace(host, { where = "beforebegin" } = {}) {
   });
   // the scroll position is kept as the learner reads, so a tab switched away from by any route comes back to it
   let timer = 0;
-  addEventListener("scroll", () => { clearTimeout(timer); timer = setTimeout(() => { const ws = workspace(); if (ws.active && ws.tabs.find((t) => t.id === ws.active)?.href === here()) saveWs(noteScroll(ws, scrollY)); }, 250); }, { passive: true });
+  addEventListener("scroll", () => { clearTimeout(timer); timer = setTimeout(() => { const ws = workspace(); if (ws.active && ws.tabs.find((t) => t.id === ws.active)?.href === here()) saveWs(noteScroll(ws, scrollY, scrolled())); }, 250); }, { passive: true });
   LS.subscribe((kinds) => { if (!kinds || kinds.includes("tab")) paint(); });
   addEventListener("resize", () => strip.querySelector("ul")?.dispatchEvent(new Event("scroll")), { passive: true });
   if (!wiredKeys) {
@@ -135,11 +173,11 @@ export function mountWorkspace(host, { where = "beforebegin" } = {}) {
     /** after a place has drawn: open or move its tab, and if we came here by switching tabs, put the page back */
     arrived(place) {
       const href = place.href || here();
-      saveWs(openTab(workspace(), { ...place, href }));
+      saveWs(openTab(workspace(), { ...place, href, on: thisDevice(), by: LS.deviceId() }));
       const r = readJson(RESTORE, null, session());
       if (r?.href === href) {
         writeJson(RESTORE, null, session());
-        requestAnimationFrame(() => requestAnimationFrame(() => scrollTo({ top: r.y || 0, behavior: "instant" })));
+        requestAnimationFrame(() => requestAnimationFrame(() => scrollTo({ top: restoreY(r, { here: thisDevice(), w: innerWidth, max: document.documentElement.scrollHeight - innerHeight }), behavior: "instant" })));
       }
       paint();
     },

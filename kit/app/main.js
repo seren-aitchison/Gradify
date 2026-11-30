@@ -66,7 +66,7 @@ import { mountAppNav, allScreens, appActions } from "./app-nav.js";
 import { mountQuickDock, startTimer } from "../ui/quick-dock.js";
 import { openModal } from "../ui/overlay.js";
 import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
-import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED } from "../data/learner-state.js";
+import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED, subscribe as subscribeState } from "../data/learner-state.js";
 import { renderCollections, tagDialog } from "./collections-view.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
 import { mountPathwayBar, pathwaysPanel, clearPathways, bindPathways } from "../ui/workflow.js";
@@ -85,6 +85,8 @@ import { mountResourceActions } from "../ui/resource-actions.js";
 import { mistakes, mistakesByLesson, forget, retitle } from "../data/links.js";
 import { resource, rid as makeRid } from "../core/resource.js";
 import { logEvent, history as activity } from "../ui/history.js";
+import { pickUp, switchTo, workspace } from "../ui/workspace.js";
+import { thisDevice } from "../ui/responsive.js";
 import { continueItems, continueHtml } from "./continue-view.js";
 import { myCourses } from "../ui/global-nav.js";
 import { renderHistory } from "./history-view.js";
@@ -180,6 +182,31 @@ function markLocks() {
 const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, sectionOf, icon, haptic, appName: SITE || "Gradify", afterPaint: () => markLocks(), advanced: ADVANCED, store: async () => store });
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
 mountQuickDock({ app: location.pathname, store: async () => store });
+// "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
+// and when the other device's tabs arrive after Today has drawn (the first sync after opening), Today shows them. Only
+// that tile changes, in place and at once: nothing waits on data, so it can't land on a screen opened meanwhile
+let todayAway = null, todayBlocks = null;
+// what "Pick up where you left off" is made from; blocks: today's plan, which Today has already loaded
+const contInputs = (blocks) => ({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), away: (todayAway = awayNow()), here: thisDevice(),
+  session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks });
+const awayKey = (t) => (t ? `${t.href}|${t.at}` : "");
+// only with an account: another device's tabs can only come from one, and a signed-out browser may still hold the
+// last account's record, which isn't the next person's to see
+const awayNow = () => (store?.mode === "cloud" ? pickUp() : null);
+subscribeState((kinds) => {
+  if (kinds && !kinds.includes("tab")) return;
+  if (awayKey(awayNow()) === awayKey(todayAway)) return;
+  const slot = view.querySelector(".today .ct-slot");
+  if (!slot || !todayBlocks) return;   // Today isn't drawn (yet): its next drawing picks the tab up
+  // the whole list again, from the same inputs as Today's own drawing, so one place is never offered twice and a
+  // tile the other device's had stood in for comes back when it goes
+  slot.innerHTML = continueHtml(continueItems(contInputs(todayBlocks)), { appPath: location.pathname });
+});
+document.addEventListener("click", (e) => {
+  const a = e.target.closest?.("a.ct-tile[data-ws]"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+  const tab = workspace().tabs.find((t) => t.id === a.dataset.ws); if (!tab) return;
+  e.preventDefault(); switchTo(tab);
+});
 // pathways (kit/ui/workflow.js): the live one on one line at the bottom, here as on every course page
 mountPathwayBar({ store: async () => store });
 // the notification centre (kit/ui/inbox.js): a bell beside the sync status, with what's worth knowing and what to do
@@ -280,6 +307,9 @@ function decorate(root) {
   boxes.forEach((el, i) => { el.style.setProperty("--i", Math.min(i, 14)); el.classList.add("flow"); });
 }
 
+// each opening of a screen has a number: one that finishes after another has started (its data was slow, and the
+// learner moved on) doesn't put its error, tabs or arrival over the screen that's showing now
+let routeSeq = 0;
 async function route() {
   // #/name/arg/…: each view gets its first argument, and any further parts of the route (#/goal/edit/<id>)
   // a query after the route (#/new?x=1) is not part of it
@@ -292,8 +322,10 @@ async function route() {
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
+  const seq = ++routeSeq;
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
-  try { await (routes[name] || renderToday)(arg, more); } catch (e) { console.error(e); view.innerHTML = `<div class="panel glass"><h3>Something went wrong</h3><p class="sub">${esc(e.message)}</p></div>`; }
+  try { await (routes[name] || renderToday)(arg, more); } catch (e) { console.error(e); if (seq === routeSeq) view.innerHTML = `<div class="panel glass"><h3>Something went wrong</h3><p class="sub">${esc(e.message)}</p></div>`; }
+  if (seq !== routeSeq) return;
   decorate(view);
   tabify(name);
   appNav.arrived(name);
@@ -547,7 +579,7 @@ async function renderNew(arg) {
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them.</span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
       ${needsSetup(profile) ? "" : `<p class="sub new-ctx">${icon("book")}<span>For <b>${esc(subjectOf(profile.site || s.n))}</b>${profile.level ? ` · ${esc((ONB_LEVELS.find(([v]) => v === profile.level) || [, ""])[1])}` : ""}: the questions are pitched to it. <a href="#/account">Change</a></span></p>`}
-      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.txt,.md,application/pdf,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b>Drop a PDF here or choose a file</b><em>PDF, .txt or .md · one lecture or topic works best</em></span></label>
+      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.txt,.md,application/pdf,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a PDF here or choose a file</span><span class="dz-touch">Choose a PDF or a text file</span></b><em>PDF, .txt or .md · one lecture or topic works best</em></span></label>
       <label class="sr-only" for="text">Or paste your notes</label>
       <textarea id="text" name="text" rows="8" placeholder="…or paste your notes here"></textarea>
       <label class="title-field"><span>Title</span><input id="title" name="title" placeholder="e.g. Cardiac cycle, lecture 4" maxlength="120"></label>
@@ -1257,6 +1289,7 @@ function lastLessonCtx() {
   return { coursePath: u.pathname, lesson, lessonTitle: r.title || r.course || "your last lesson", course: r.course, site: r.site, app: location.pathname, back: r.href, rid: `lesson:${u.pathname}${lesson}`, tests: encodeTest({ minutes: 5, scope: "lessons", lessons: [lesson] }) };
 }
 async function renderToday() {
+  const mine = routeSeq;   // the route() call that asked for Today (or fell back to it for an unknown route)
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
@@ -1304,12 +1337,14 @@ async function renderToday() {
   // the widget board: its data (also rebuilt for one widget's refresh: boardData) and the learner's widgets, in order
   const boardD = { m: M, s, G, L, streak: streakDays, xp: gxp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
   const boardIds = (Array.isArray(M.intel.widgets) ? M.intel.widgets : DEFAULT_WIDGETS).filter((id) => ACCESS.has("intelligence") || !INTEL_WIDGETS.has(id));
+  // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
+  if (mine !== routeSeq) return;
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
       <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${streakDays ? `<span class="g-pts"> · ${streakDays}-day streak</span>` : ""}.` : "Nice to have you here."}</p></div>
       ${heroArt(firstRun ? "path" : streakDays ? "streak" : "cards", { cls: "today-art" })}</div>
-    ${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}
+    <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${microHtml(s)}
     ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}

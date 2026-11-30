@@ -51,6 +51,9 @@ kbd { font: 500 11px var(--mono); padding: 1px 5px; border-radius: 5px; border: 
 @keyframes kb-flash { 0%, 40% { background: rgba(255, 214, 10, .35); } 100% { background: transparent; } }
 .kb-fold, .kb-fold-sp { width: 18px; height: 28px; flex: none; border: 0; background: none; color: var(--faint); cursor: pointer; font-size: 11px; padding: 0; opacity: 0; }
 .kb-line:hover .kb-fold, .kb-fold:focus-visible, [aria-expanded="false"] > .kb-line .kb-fold { opacity: 1; }
+/* a touch screen has no hover: the fold arrows stay in sight, and wide enough for a finger */
+@media (hover: none) { [aria-expanded] > .kb-line .kb-fold { opacity: .6; } }
+@media (pointer: coarse) { .kb-fold, .kb-fold-sp { width: 28px; } }
 .kb-bullet { flex: none; width: 22px; height: 28px; display: grid; place-items: center; color: var(--mute); text-decoration: none; font-size: 13px; cursor: grab; position: relative; }
 .kb-bullet:empty::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
 .kb-bullet.has-hidden::after { content: ""; position: absolute; width: 16px; height: 16px; border-radius: 50%; background: rgba(var(--ink-rgb), .14); }

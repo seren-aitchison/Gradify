@@ -64,6 +64,9 @@
     try { document.dispatchEvent(new CustomEvent("gradify:access", { detail: p })); } catch (e) { /* old browser */ }
   }
   apply();
+  // the device, before anything draws (kit/ui/responsive.js deviceKind keeps it up to date): a finger as the main
+  // pointer on a short screen is a phone, on a longer one a tablet; anything else is a computer
+  try { var coarse = matchMedia("(pointer: coarse)").matches, short = Math.min(screen.width, screen.height); root.setAttribute("data-device", !coarse ? "computer" : short < 600 ? "phone" : "tablet"); } catch (e) { /* old browser */ }
   window.addEventListener("storage", function (e) { if (e.key === KEY) apply(); });
   var base = (document.currentScript && document.currentScript.src) || "";
   function open(from) { import(base.replace(/theme-boot\.js(\?.*)?$/, "access-panel.js")).then(function (m) { m.openAccessPanel(from); }); }
@@ -86,6 +89,8 @@
     if (prefs().readaloud === "on") import(base.replace(/theme-boot\.js(\?.*)?$/, "access-panel.js")).then(function (m) { m.readAloud(); });
     // tooltips on every page: each title="…" hint shows on keyboard focus too, stays while hovered, Escape hides it
     if (base) import(base.replace(/core\/theme-boot\.js(\?.*)?$/, "ui/tips.js")).then(function (m) { m.mountTips(); }).catch(function () { /* hints stay as titles */ });
+    // tables that would be wider than the screen scroll by themselves, not the page (and the device stays current)
+    if (base) import(base.replace(/core\/theme-boot\.js(\?.*)?$/, "ui/responsive.js")).then(function (m) { m.mountResponsive(); }).catch(function () { /* tables as they are */ });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount); else mount();
 })();
