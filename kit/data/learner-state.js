@@ -5,6 +5,8 @@
 //
 //   put("link", key, value)   get("pin", key)   list("activity")   del("collection", key)   subscribe(f)
 //   attachAccount(store)      // signed in: pull, merge, push, and keep doing so as things change
+//   bindOwner(userId | null)  // whose record this is: another account's (or a signed-out visitor's) never sees it
+//   signOutState()            // sign-out: a last sync, then the record leaves this device
 //   syncStatus()              // { state: "local" | "saving" | "saved" | "offline" | "failed", at, waiting }
 //
 // Each entry is { kind, key, value, t, dev, del }: t is when it last changed (ms), dev the device that changed it.
@@ -18,7 +20,7 @@
 // own labels on a resource, kit/data/organise.js).
 // merge, the entry helpers and importLegacy are pure (tests/learner-state.test.mjs).
 
-const KEY = "gradify.state", DEV = "gradify.device";
+const KEY = "gradify.state", DEV = "gradify.device", ASIDE = "gradify.state.aside";
 export const SYNCED = new Set(["pin", "tab", "activity", "link", "collection", "collitem", "note", "mistake", "sched", "tag"]);
 const id = (kind, key) => `${kind}|${key}`;
 
@@ -131,6 +133,61 @@ function load() {
 }
 /** forget the copy in memory (another tab or version changed the record): the next read loads it again */
 export function reload() { cache = null; }
+
+// ---------- whose record this is ----------
+// rec.owner is the account the record belongs to. A record made signed out has none, and the first account to sign
+// in adopts it (that's how a signed-out learner's work moves into their new account). A record owned by one account
+// is never shown to, merged into or pushed to another: it's set aside (kept on this device, unshown, under ASIDE) and
+// the newcomer starts from an empty record that the account fills. No tombstones are written, so nothing is deleted
+// from anyone's account. When the owner comes back, what was set aside comes back with it.
+const hasEntries = (rec) => Object.keys(rec?.entries || {}).length > 0;
+const blank = (owner) => ({ v: 1, entries: {}, pushed: 0, pulled: null, ...(owner ? { owner } : {}) });
+/** the record now in use, and whether it's the given account's own */
+export const owner = () => load().owner || null;
+export function bindOwner(userId) {
+  userId = userId || null;
+  const rec = load();
+  const was = rec.owner || null;
+  if (was === userId) return false;
+  // signed out, or made signed out: the first account to sign in adopts it
+  if (!was) { if (userId) { rec.owner = userId; write(KEY, rec); } return false; }
+  // another account's record (or an empty one: nothing to keep, nothing to show)
+  const aside = read(ASIDE, {}) || {};
+  if (hasEntries(rec)) aside[was] = rec;
+  let next = blank(userId);
+  const back = userId && aside[userId];
+  if (back?.entries) { next = { ...back, owner: userId }; delete aside[userId]; }
+  if (Object.keys(aside).length) write(ASIDE, aside); else { try { ls()?.removeItem(ASIDE); } catch { /* storage off */ } }
+  cache = next;
+  writeMirror(next); write(KEY, next);
+  emit(null);
+  return true;
+}
+/** sign-out: one last sync, then this device forgets the record (an unsynced one is kept aside for its owner only) */
+export async function signOutState({ timeout = 4000 } = {}) {
+  const rec = load(), who = account?.user?.id || rec.owner || null;
+  let saved = !account || pendingCount() === 0;
+  if (account && !saved) {
+    const s = await Promise.race([syncNow(), new Promise((ok) => { const t = setTimeout(() => ok(null), timeout); t?.unref?.(); })]);
+    saved = s?.state === "saved" && pendingCount() === 0;
+  }
+  account = null; clearTimeout(timer);
+  const aside = read(ASIDE, {}) || {};
+  for (const k of Object.keys(aside)) delete aside[k];
+  // what didn't reach the account stays for its owner (unshown), rather than being lost
+  if (!saved && who && hasEntries(rec)) aside[who] = { ...rec, owner: who };
+  try {
+    const s = ls();
+    s?.removeItem(KEY);
+    for (const k of [...Object.values(LEGACY), "gradify.workspace.active"]) s?.removeItem(k);
+    if (Object.keys(aside).length) write(ASIDE, aside); else s?.removeItem(ASIDE);
+  } catch { /* storage off */ }
+  // the next read starts empty and unowned (the older keys are gone too, so nothing is brought back from them)
+  cache = blank(null); writeMirror(cache); write(KEY, cache);
+  setStatus({ state: "local", waiting: 0 });
+  emit(null);
+  return { saved };
+}
 function save(kinds) {
   cache.entries = prune(cache.entries);
   writeMirror(cache);
@@ -156,7 +213,10 @@ export const exportState = () => ({ device: deviceId(), entries: Object.values(l
 // signed in, the record syncs with public.learner_state: pull what changed since last time, merge, push what this
 // device changed. Until the table exists (the migration isn't applied yet) it stays on the device and says so.
 let account = null, timer = 0, busy = false;
-const pendingCount = () => Object.values(load().entries).filter((e) => SYNCED.has(e.kind) && e.t > (load().pushed || 0) && e.dev === deviceId()).length;
+// only the signed-in account's own record is ever counted or pushed
+const owns = (rec) => Boolean(account?.user?.id) && rec.owner === account.user.id;
+const pendingOf = (rec) => (owns(rec) ? Object.values(rec.entries).filter((e) => SYNCED.has(e.kind) && e.t > (rec.pushed || 0) && e.dev === deviceId()) : []);
+const pendingCount = () => pendingOf(load()).length;
 const setStatus = (s) => { status = { ...status, ...s }; statusListeners.forEach((f) => { try { f(status); } catch { /* */ } }); };
 export const syncStatus = () => status;
 export function onSyncStatus(f) { statusListeners.add(f); f(status); return () => statusListeners.delete(f); }
@@ -168,6 +228,8 @@ export async function attachAccount(store) {
   const user = await store.user?.().catch(() => null);
   if (!user?.id) { account = null; setStatus({ state: "local", waiting: 0 }); return status; }
   account = { db, user };
+  // another account's record is set aside before anything syncs; a signed-out one is adopted
+  bindOwner(user.id);
   globalThis.addEventListener?.("online", () => soon(200));
   globalThis.document?.addEventListener?.("visibilitychange", () => { if (document.visibilityState === "hidden") syncNow(); else soon(200); });
   await syncNow();
@@ -178,22 +240,27 @@ export async function syncNow() {
   if (globalThis.navigator?.onLine === false) { setStatus({ state: "offline", waiting: pendingCount() }); return status; }
   busy = true; setStatus({ state: "saving" });
   try {
+    // another tab may have changed whose record this is
+    bindOwner(account.user.id);
     const rec = load(), since = rec.pulled || "1970-01-01T00:00:00Z";
     // pull: everything that reached the account since the last pull, by the server's own clock (a device whose clock
     // is behind still has its changes picked up); which change wins is still decided by t
     const { data, error } = await account.db.from("learner_state").select("kind,key,value,t,dev,del,updated_at").gt("updated_at", since).order("updated_at", { ascending: true }).limit(5000);
     if (error) throw error;
+    // the record changed hands (or was cleared) while the account answered: this pull isn't for it
+    if (!account || cache !== rec || !owns(rec)) return status;
     const theirs = Object.fromEntries((data || []).map((r) => [id(r.kind, r.key), { kind: r.kind, key: r.key, value: r.value, t: Number(r.t), dev: r.dev, del: r.del }]));
     const { entries, changed } = merge(rec.entries, theirs);
     rec.entries = entries;
     if (data?.length) rec.pulled = data.at(-1).updated_at;
     writeMirror(rec);
     // push: what this device changed since its last push (the server keeps the newer of two changes: see the migration)
-    const mine = Object.values(rec.entries).filter((e) => SYNCED.has(e.kind) && e.dev === deviceId() && e.t > (rec.pushed || 0));
+    const mine = pendingOf(rec);
     for (let i = 0; i < mine.length; i += 200) {
       const rows = mine.slice(i, i + 200).map((e) => ({ user_id: account.user.id, kind: e.kind, key: e.key, value: e.value, t: e.t, dev: e.dev, del: e.del }));
       const r = await account.db.from("learner_state").upsert(rows, { onConflict: "user_id,kind,key" });
       if (r.error) throw r.error;
+      if (cache !== rec) return status;   // signed out partway: the record is gone from this device
     }
     if (mine.length) rec.pushed = Math.max(rec.pushed || 0, ...mine.map((e) => e.t));
     write(KEY, rec);

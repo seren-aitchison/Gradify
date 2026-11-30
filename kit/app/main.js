@@ -66,7 +66,7 @@ import { mountAppNav, allScreens, appActions } from "./app-nav.js";
 import { mountQuickDock, startTimer } from "../ui/quick-dock.js";
 import { openModal } from "../ui/overlay.js";
 import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
-import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED } from "../data/learner-state.js";
+import { attachAccount, bindOwner, signOutState, exportState, list as stateList, batch as stateBatch, SYNCED } from "../data/learner-state.js";
 import { renderCollections, tagDialog } from "./collections-view.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
 import { mountPathwayBar, pathwaysPanel, clearPathways, bindPathways } from "../ui/workflow.js";
@@ -1987,6 +1987,8 @@ async function renderAccount() {
   $("#signout")?.addEventListener("click", async () => {
     // static imports: nothing to fetch here, so a failed load can never stop sign-out
     clearSearchMemory(); clearDrafts(); clearPathways(); clearInbox();
+    // the workspace record gets a last sync, then leaves this device (bounded: sign-out never waits long on it)
+    await signOutState().catch(() => {});
     await store.signOut(); location.reload();
   });
 }
@@ -2183,7 +2185,9 @@ async function start() {
   // goals made on this device move into the account; retried on every signed-in visit until they're all there
   if (user) { try { const r = await cloud.moveGoals(local); if (r.moved) toast(`Moved ${r.moved} goal${r.moved === 1 ? "" : "s"} from this device into your account.`); } catch (e) { console.warn("Goals stay on this device for now", e?.message); } }
   if (user) recordFirstTouch(cloud.db, user);
-  // the learner's record (pins, tabs, history, links, collections…) syncs with the account (kit/data/learner-state.js)
+  // the learner's record (pins, tabs, history, links, collections…) is this account's own, before anything shows it:
+  // another account's is set aside, one made signed out is adopted; then it syncs (kit/data/learner-state.js)
+  bindOwner(user?.id || null);
   if (user) attachAccount(cloud).catch(() => {});
   // another account (or none) on this device: the last one's pathways and notifications go
   if (bindPathways(user?.id || null)) clearInbox();
