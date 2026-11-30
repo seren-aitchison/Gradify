@@ -154,13 +154,17 @@ const SECTIONS = [
   ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"]]],
   ["library", "Library", "book", [["notes", "Notes", "feather"], ["library", "Your library", "book"], ["collections", "Collections", "board"], ["new", "Add notes", "upload"], ["community", "Community", "people"]]],
   ["progress", "Progress", "trend", [["progress", "Progress", "trend"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"]]],
+  // Gradify Life: the rest of a life in the same plan (kit/app/life-views.js, docs/product/LIFEOS.md)
+  ["life", "Life", "sparkles", [["life", "Life", "home"], ["lifeinbox", "Life inbox", "upload"], ["lifereview", "Weekly review", "checklist"], ["focus", "Focus", "clock"],
+    ["balance", "Reality check", "scales"], ["timeline", "Timeline", "route"], ["graph", "Connections", "share"], ["journal", "Journal", "feather"], ["decisions", "Decisions", "scales"],
+    ["future", "Future self", "star"], ["seasons", "Seasons", "leaf"], ["automations", "Automations", "forge"], ["vault", "Emergency vault", "lock"], ["lifeprivacy", "Life privacy", "shield"]]],
 ];
 const SETTINGS = ["account", "Settings", "cog"];
 // progressive disclosure: these wait behind each section's "N more" in the sidebar until the learner opens the extras
 // or uses one, then stay (kit/app/app-nav.js). The rest are what most learners need most days.
-const ADVANCED = new Set(["my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history"]);
+const ADVANCED = new Set(["my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history", "balance", "timeline", "graph", "journal", "decisions", "future", "seasons", "automations", "vault", "lifeprivacy"]);
 // screens that belong to another screen's place in the navigation (a pack lives in your library, a topic in Progress)
-const SCREEN_OF = { academic: "my", deck: "library", import: "library", jot: "notes", topic: "progress", goal: "goals", session: "study" };
+const SCREEN_OF = { academic: "my", deck: "library", import: "library", jot: "notes", topic: "progress", goal: "goals", session: "study", lifesetup: "life" };
 const screenOf = (route) => SCREEN_OF[route] || route;
 const sectionOf = (route) => SECTIONS.find(([, , , screens]) => screens.some(([r]) => r === screenOf(route)))?.[0] || null;
 const screenLabel = (route) => (route === "account" ? SETTINGS[1] : SECTIONS.flatMap(([, , , x]) => x).find(([r]) => r === screenOf(route))?.[1]) || "";
@@ -2088,6 +2092,10 @@ function mistakesHtml() {
     <ul class="r-mistl">${groups.slice(0, 8).map((g) => `<li><a href="${esc(g.items[0].href || g.lesson?.href || "#")}"><b>${esc(g.lesson?.title || "A lesson")}</b><small>${g.items.length} question${g.items.length === 1 ? "" : "s"} · ${esc(g.lesson?.sub || "")}</small></a></li>`).join("")}</ul></article>`;
 }
 routes.session = () => renderSession({ view, store, toast });
+// Gradify Life (kit/app/life-views.js): loaded the first time a Life screen opens, so studying stays as fast as it was
+for (const name of ["life", "lifeinbox", "lifesetup", "lifereview", "focus", "timeline", "graph", "journal", "decisions", "future", "seasons", "vault", "automations", "balance", "lifeprivacy"]) {
+  routes[name] = async (arg, more = []) => (await import("./life-views.js")).renderLife(name, arg, more, { view, store, toast, rerender });
+}
 routes.curriculum = async () => (await import("./curriculum-views.js")).renderCurriculum({ view, store, toast, profile: await store.getProfile() });
 
 // ---------- Free on a second device ----------

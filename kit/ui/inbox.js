@@ -52,7 +52,8 @@ export function clearInbox() { memory = null; live = []; for (const k of [KEY, S
 
 const minuteNow = () => { const d = new Date(); return d.getHours() * 60 + d.getMinutes(); };
 // studying: a lesson, a review or a quiz is open. Only important things interrupt then
-const studying = () => /#\/(lesson|study|review|target|tools\/quiz|tools\/cards\/[^/]+\/review)/.test(location.hash) || document.documentElement.classList.contains("co-reading");
+// Gradify Life's Focus Mode (#/focus) holds what can wait, like studying does
+const studying = () => /#\/(lesson|study|review|focus|target|tools\/quiz|tools\/cards\/[^/]+\/review)/.test(location.hash) || document.documentElement.classList.contains("co-reading") || document.documentElement.classList.contains("life-focus");
 function maybePop(it) {
   const s = inboxSettings(), rec = read();
   if (!mayInterrupt(it, { settings: s, quiet: s.quiet || null, minute: minuteNow(), focus: studying(), popped: rec.popped || [] })) return;

@@ -1,0 +1,124 @@
+// Gradify Life: "When X happens, do Y" (docs/product/LIFEOS.md, "Automation").
+//
+// A rule is { id, name, on, when: { domain?, type?, days? }, then: { do, title?, domain?, mins? }, enabled }.
+// evaluate(rules, records, { now }) finds what each enabled rule would do now, and sorts it by who decides:
+//   tier 1  quiet housekeeping, done at once and logged (tag, link, add to the shopping list, a reminder)
+//   tier 2  a proposal shown as one card to approve or dismiss (schedule a block, make a task)
+//   tier 3  never without an explicit yes: anything that sends a message, moves money or deletes a record
+// Nothing a rule does is silent: every action goes in the history with what it changed, so it can be rolled back.
+// Rules don't fire twice for the same record and day (the `fired` keys). Pure (tests/life.test.mjs).
+import { radar } from "./intel.js";
+
+export const TRIGGERS = Object.freeze({
+  added: "A record is added",
+  due_soon: "Something is due within N days",
+  birthday_soon: "A birthday is within N days",
+  trip_soon: "A trip starts within N days",
+  low_stock: "A household item runs low",
+  renewal_soon: "A subscription renews within N days",
+  expiry_soon: "A document expires within N days",
+  habit_missed: "A habit is missed for N days",
+  low_energy: "You log low energy",
+});
+export const ACTIONS = Object.freeze({
+  task: { label: "Create a task", tier: 2 },
+  remind: { label: "Remind me", tier: 1 },
+  shopping: { label: "Add to the shopping list", tier: 1 },
+  tag: { label: "Tag it", tier: 1 },
+  schedule: { label: "Find time in the plan", tier: 2 },
+  checklist: { label: "Start a checklist", tier: 2 },
+  lighten: { label: "Lighten today's plan", tier: 2 },
+  message: { label: "Draft a message", tier: 3 },
+  pay: { label: "Pay or move money", tier: 3 },
+  delete: { label: "Delete it", tier: 3 },
+});
+export const tierOf = (action) => ACTIONS[action]?.tier ?? 3;
+
+/** rules every new LifeOS starts with, all switched off until the learner turns them on (nothing runs by surprise) */
+export const STARTER_RULES = Object.freeze([
+  { id: "r-birthday", name: "A week before a birthday, plan a card", on: "birthday_soon", when: { days: 7 }, then: { do: "task", title: "Card or message for {title}", domain: "relationships", mins: 20 }, enabled: false },
+  { id: "r-stock", name: "When something runs out, add it to the shopping list", on: "low_stock", when: {}, then: { do: "shopping", title: "{title}", domain: "home" }, enabled: false },
+  { id: "r-trip", name: "Two weeks before a trip, start a packing checklist", on: "trip_soon", when: { days: 14 }, then: { do: "checklist", title: "Pack for {title}", domain: "travel", items: ["Passport and documents", "Chargers", "Medication", "Travel insurance", "Currency"] }, enabled: false },
+  { id: "r-renew", name: "Before a subscription renews, ask whether to keep it", on: "renewal_soon", when: { days: 5 }, then: { do: "task", title: "Keep or cancel {title}?", domain: "finance", mins: 10 }, enabled: false },
+  { id: "r-expiry", name: "Two months before a document expires, start renewing it", on: "expiry_soon", when: { days: 60 }, then: { do: "task", title: "Renew {title}", domain: "admin", mins: 30 }, enabled: false },
+  { id: "r-energy", name: "On a low-energy day, suggest a lighter plan", on: "low_energy", when: {}, then: { do: "lighten" }, enabled: false },
+  { id: "r-bill", name: "Three days before a bill, find ten minutes to pay it", on: "due_soon", when: { days: 3, type: "bill" }, then: { do: "schedule", mins: 10 }, enabled: false },
+]);
+
+/** a rule from any input, checked: unknown triggers or actions are refused (null) */
+export function makeRule(input = {}) {
+  if (!TRIGGERS[input.on] || !ACTIONS[input.then?.do]) return null;
+  return {
+    id: String(input.id || `r${Date.now().toString(36)}`),
+    name: String(input.name || `${TRIGGERS[input.on]}: ${ACTIONS[input.then.do].label.toLowerCase()}`).slice(0, 120),
+    on: input.on,
+    when: { days: input.when?.days != null ? Math.max(0, Math.min(365, Number(input.when.days) || 0)) : undefined, domain: input.when?.domain || undefined, type: input.when?.type || undefined },
+    then: { ...input.then, title: input.then.title ? String(input.then.title).slice(0, 120) : undefined },
+    enabled: Boolean(input.enabled),
+  };
+}
+
+const fill = (s, r) => String(s || "{title}").replace(/\{title\}/g, r?.title || "");
+const today = (now) => new Date(now).toISOString().slice(0, 10);
+
+/** which records set a rule off now */
+export function matches(rule, records, { now = new Date(), energy = null, since = null } = {}) {
+  const w = rule.when || {}, live = records.filter((r) => !r.archived && (!w.domain || r.domain === w.domain) && (!w.type || r.type === w.type));
+  const rad = radar(live, { now, horizon: Math.max(0, w.days ?? 7) });
+  switch (rule.on) {
+    case "added": return live.filter((r) => since != null && r.created >= since);
+    case "due_soon": return rad.filter((x) => ["due", "bill"].includes(x.kind) && x.days >= 0).map((x) => live.find((r) => r.id === x.id));
+    case "birthday_soon": return [...rad.filter((x) => x.kind === "birthday").map((x) => live.find((r) => r.id === x.id)),
+      // a birthday captured as an event ("Sue's birthday, Friday"), not only a saved person's birthday
+      ...live.filter((r) => r.kind === "temporal" && /\bbirthday\b/i.test(r.title) && r.start && Date.parse(r.start) >= +new Date(now) && (Date.parse(r.start) - +new Date(now)) / 864e5 <= (w.days ?? 7))];
+    case "renewal_soon": return rad.filter((x) => x.kind === "renewal" && x.days >= 0).map((x) => live.find((r) => r.id === x.id));
+    case "expiry_soon": return rad.filter((x) => x.kind === "expiry").map((x) => live.find((r) => r.id === x.id));
+    case "trip_soon": return live.filter((r) => r.type === "trip" && r.start && (Date.parse(r.start) - +new Date(now)) / 864e5 <= (w.days ?? 14) && Date.parse(r.start) >= +new Date(now));
+    case "low_stock": return live.filter((r) => r.type === "item" && r.stock != null && r.stock <= (r.extra?.low ?? 1));
+    case "habit_missed": {
+      const n = w.days ?? 3;
+      return live.filter((r) => r.type === "habit" && !(r.log || []).some((l) => l.done && (+new Date(now) - Date.parse(l.at)) / 864e5 < n) && (+new Date(now) - r.created) / 864e5 >= n);
+    }
+    case "low_energy": return energy != null && energy <= 2 ? [{ id: `energy-${today(now)}`, title: "today" }] : [];
+    default: return [];
+  }
+}
+
+/**
+ * What every enabled rule would do now, not yet done: [{ key, rule, rec, action, tier, title, summary }].
+ * `fired` (a Set of keys) holds what's already been done or dismissed, so nothing repeats. Pure.
+ */
+export function evaluate(rules, records, { now = new Date(), fired = new Set(), energy = null, since = null } = {}) {
+  const out = [];
+  for (const rule of rules) {
+    if (!rule.enabled) continue;
+    for (const rec of matches(rule, records, { now, energy, since })) {
+      if (!rec) continue;
+      const key = `${rule.id}:${rec.id}:${rule.on === "low_energy" ? today(now) : ""}`;
+      if (fired.has(key)) continue;
+      const tier = tierOf(rule.then.do);
+      out.push({ key, rule, rec, action: rule.then.do, tier, title: fill(rule.then.title, rec), summary: `${rule.name}: ${ACTIONS[rule.then.do].label.toLowerCase()}${rule.then.title ? ` “${fill(rule.then.title, rec)}”` : ""}` });
+    }
+  }
+  return out.sort((a, b) => a.tier - b.tier);
+}
+
+/**
+ * The record changes an action makes, for the repository to save (and log, with who: "rule"). Actions that leave
+ * Gradify (message, pay) or destroy data (delete) return { needsConfirm: true } and nothing else: the screen asks
+ * first and, for messages and payments, only drafts. Pure.
+ */
+export function plan(hit, { now = new Date() } = {}) {
+  const t = hit.rule.then, src = hit.rec;
+  const base = { domain: t.domain || src.domain || "time", source: "rule", ai: false, links: src.id && !String(src.id).startsWith("energy-") ? [{ to: src.id, rel: "about" }] : [], extra: { rule: hit.rule.id } };
+  switch (hit.action) {
+    case "task": return { saves: [{ ...base, type: "task", title: hit.title, mins: t.mins || 20, due: src.due || src.start || null }] };
+    case "remind": return { saves: [{ ...base, type: "task", title: hit.title || `Reminder: ${src.title}`, mins: 5, due: new Date(+new Date(now) + 36e5).toISOString() }] };
+    case "shopping": return { saves: [{ ...base, type: "shopping", domain: "home", title: hit.title || src.title }] };
+    case "tag": return { saves: [{ ...src, tags: [...(src.tags || []), t.tag || "auto"] }] };
+    case "checklist": return { saves: [{ ...base, type: "task", title: hit.title, mins: 45, due: src.start || null, extra: { ...base.extra, checklist: (t.items || []).map((x) => ({ text: x, done: false })) } }] };
+    case "schedule": return { schedule: [src] };
+    case "lighten": return { lighten: true };
+    default: return { needsConfirm: true };
+  }
+}
