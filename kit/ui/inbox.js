@@ -29,11 +29,25 @@ export function saveInboxSettings(s) { try { localStorage.setItem(SET, JSON.stri
 export const onInboxAction = (fn) => { handler = fn; };
 // Undo a dismissal: put back only what each item was before, in the record as it is now (anything added, read or
 // popped up since is kept)
+// a selector that finds the same control again after the drawer repaints
+function selectorOf(el) {
+  const q = (v) => CSS.escape(v);
+  if (el.dataset.tab) return `[data-tab="${q(el.dataset.tab)}"]`;
+  if (el.dataset.ibAll) return `[data-ib-all="${q(el.dataset.ibAll)}"]`;
+  const key = el.closest("[data-key]")?.dataset.key;
+  if (el.dataset.ib && key) return `[data-key="${q(key)}"] [data-ib="${q(el.dataset.ib)}"]`;
+  if (el.closest("[data-ib-prefs]") && el.name) return `[data-ib-prefs] [name="${q(el.name)}"]`;
+  if (el.matches(".ib-prefs > summary")) return ".ib-prefs > summary";
+  return null;
+}
+// was: { key: { dismissed, item } }. An item pruned meanwhile (dismissing an old event lets it go at once) comes back
+// from the copy kept when it was dismissed
 function undismiss(was) {
   const rec = read(), items = { ...(rec.items || {}) };
-  for (const [k, d] of Object.entries(was)) if (items[k]) items[k] = { ...items[k], dismissed: d };
+  for (const [k, { dismissed, item }] of Object.entries(was)) items[k] = { ...(items[k] || item || { key: k }), dismissed };
   write({ ...rec, items });
 }
+const before = (keys) => Object.fromEntries(keys.map((k) => { const it = read().items?.[k]; return [k, { dismissed: it?.dismissed || false, item: it ? { ...it } : null }]; }));
 export function clearInbox() { memory = null; live = []; for (const k of [KEY, SET]) { try { localStorage.removeItem(k); } catch { /* fine */ } } dispatchEvent(new CustomEvent(EVT)); }
 
 const minuteNow = () => { const d = new Date(); return d.getHours() * 60 + d.getMinutes(); };
@@ -111,11 +125,12 @@ export function openInbox() {
   const paint = () => {
     if (!body) return;
     const open = body.querySelector(".ib-prefs")?.open;
-    // a change in the preferences repaints the drawer: keep focus on the same control, so the keyboard doesn't lose its place
-    const f = document.activeElement, keep = f && body.contains(f) && f.closest("[data-ib-prefs]") ? f.name || f.id : null;
+    // a repaint replaces the drawer's controls: keep focus on the same one (a tab, an item's action, a preference), or
+    // if that one has gone (its item was dismissed), on the list's first control, so the keyboard doesn't lose its place
+    const f = document.activeElement, inside = f && body.contains(f) ? f : null, sel = inside && selectorOf(inside);
     body.innerHTML = bodyHtml(tab);
     if (open) body.querySelector(".ib-prefs").open = true;
-    if (keep) body.querySelector(`[data-ib-prefs] [name="${CSS.escape(keep)}"], [data-ib-prefs] #${CSS.escape(keep)}`)?.focus();
+    if (inside) (sel && body.querySelector(sel) || body.querySelector(".ib-it [data-ib], [data-tab][aria-pressed='true'], [data-tab]"))?.focus();
   };
   // however it closes (×, Escape, the backdrop), it stops listening
   const d = openDrawer({ title: "Notifications", body: bodyHtml(tab), onClose: () => removeEventListener(EVT, paint) });
@@ -127,7 +142,7 @@ export function openInbox() {
     if (all) {
       const L = listNow(), keys = (all === "read" ? L : L.filter((x) => x.read)).map((x) => x.key);
       if (!keys.length) return;
-      const was = Object.fromEntries(keys.map((k) => [k, read().items?.[k]?.dismissed || false]));
+      const was = before(keys);
       write(mark(read(), keys, all === "read" ? { read: true } : { dismissed: true }));
       if (all === "dismiss") toast(`Cleared ${keys.length}.`, { key: "ib", undo: () => undismiss(was) });
       return;
@@ -137,7 +152,7 @@ export function openInbox() {
     const a = b.dataset.ib;
     if (a === "open") { e.preventDefault(); d.close(); open(it); return; }
     if (a === "read") { write(mark(read(), it.key, { read: true })); return; }
-    if (a === "dismiss") { const was = { [it.key]: read().items?.[it.key]?.dismissed || false }; write(mark(read(), it.key, { dismissed: true })); toast("Dismissed.", { key: "ib", undo: () => undismiss(was) }); return; }
+    if (a === "dismiss") { const was = before([it.key]); write(mark(read(), it.key, { dismissed: true })); toast("Dismissed.", { key: "ib", undo: () => undismiss(was) }); return; }
     if (a === "snooze") { write(mark(read(), it.key, { snoozed: Date.now() + 3 * 3600e3 })); toast("Back in three hours.", { key: "ib" }); return; }
     // done, tomorrow, plan, retry: the app does these (they change the plan or sync)
     if (!handler) { open(it); return; }

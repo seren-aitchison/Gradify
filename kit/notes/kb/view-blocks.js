@@ -168,7 +168,7 @@ function drawingEditor(api, id, { onImage = false } = {}) {
       if (e.pointerType === "pen") penSeen = true; else if (penSeen && e.pointerType === "touch") return;   // palm rejection
       cv.setPointerCapture(e.pointerId);
       const p = at(e);
-      if (pen.tool === "erase") { cur = { erase: true, gone: [] }; eraseAt(p); undone = []; return; }
+      if (pen.tool === "erase") { cur = { erase: true, gone: [], before: data.strokes.slice() }; eraseAt(p); return; }
       cur = { c: pen.c, w: pen.tool === "hl" ? pen.w * 4 : Math.max(1, pen.w * (e.pressure > 0 && e.pointerType === "pen" ? 0.5 + e.pressure : 1)), a: pen.tool === "hl" ? 0.35 : 1, p: [p] };
       undone = [];
     });
@@ -184,7 +184,8 @@ function drawingEditor(api, id, { onImage = false } = {}) {
     // what the eraser takes in one sweep is one history step, so Undo puts it back and the steps stay in line
     function eraseAt(p) { const hit = data.strokes.filter((s) => s.p.some(([x, y]) => Math.hypot(x - p[0], y - p[1]) < 14)); if (!hit.length) return; data.strokes = data.strokes.filter((s) => !hit.includes(s)); cur.gone.push(...hit); paint(); }
     const end = () => {
-      if (cur?.erase) { if (cur.gone.length) ops.push({ erase: cur.gone }); }
+      // a sweep that took nothing isn't a step, and leaves Redo as it was; one that did keeps the order it found
+      if (cur?.erase) { if (cur.gone.length) { ops.push({ erase: cur.gone, before: cur.before }); undone = []; } }
       else if (cur && cur.p.length) { data.strokes.push(cur); ops.push({ add: cur }); }
       cur = null; paint();
     };
@@ -200,7 +201,7 @@ function drawingEditor(api, id, { onImage = false } = {}) {
     $("#pu", el).onclick = () => {
       const op = ops.pop();
       if (op?.clear) { data.strokes = op.clear; undone.push(op); }
-      else if (op?.erase) { data.strokes = [...data.strokes, ...op.erase]; undone.push(op); }
+      else if (op?.erase) { data.strokes = op.before.slice(); undone.push(op); }   // as it was, in its original order
       else if (op?.add) { data.strokes = data.strokes.filter((s) => s !== op.add); undone.push(op); }
       else { const s = data.strokes.pop(); if (s) undone.push({ add: s }); }
       paint();
@@ -208,7 +209,7 @@ function drawingEditor(api, id, { onImage = false } = {}) {
     $("#pr", el).onclick = () => {
       const op = undone.pop(); if (!op) return;
       if (op.clear) { op.clear = data.strokes; data.strokes = []; }
-      else if (op.erase) data.strokes = data.strokes.filter((s) => !op.erase.includes(s));
+      else if (op.erase) data.strokes = op.before.filter((s) => !op.erase.includes(s));
       else data.strokes.push(op.add);
       ops.push(op); paint();
     };
