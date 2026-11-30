@@ -405,6 +405,27 @@ header.bar.glass, header.sub-nav.glass {
 :root[data-a-focus="on"] *, :root[data-a-focus="on"] *::before { animation-play-state: paused !important; }
 :root[data-a-focus="on"] :focus-visible, :root[data-a-contrast="high"] :focus-visible { outline: 3px solid var(--fg) !important; outline-offset: 3px !important; }
 :root[data-a-focus="on"] .btn-primary { box-shadow: 0 0 0 3px rgba(var(--ink-rgb), .35); }
+/* …and in the app, only what today asks for: the widget board, offers, art and upgrade panels step aside, leaving
+   "pick up where you left off", what to do next and the plan */
+:root[data-a-focus="on"] :is(.today .board, .today .offer-card, .today .plus-lock, .g-hero-art, .today .wave, .gx-pins) { display: none !important; }
+
+/* distraction controls, each on its own: points, levels and streaks; the community; Gradify's suggestion panels */
+:root[data-a-game="hide"] :is([data-w="s-streak"], [data-w="s-goal"], [data-w="s-level"], .gj-badge, .gj-xp, a[href$="journey.html"], .lo-streak, .xp-chip) { display: none !important; }
+:root[data-a-social="hide"] :is(a[href*="#/community"], a[href*="community.html"], .community-route, [data-w="w-social"]) { display: none !important; }
+:root[data-a-tips="hide"] :is(.today .board, .offer-card, .plus-lock, .wd-tip, .setup-nudge, #ctx-ask, .g-hero-art) { display: none !important; }
+
+/* information density: compact fits more on the screen, spacious gives each thing more room (text size is "Page
+   size"; this is the space around it) */
+:root[data-a-density="compact"] :is(.panel, .cp-card, .wd, .card) { padding-block: 10px !important; }
+:root[data-a-density="compact"] :is(.today, .board-s, .board-w, .board-b, .cp-grid, .stack) { gap: 10px !important; }
+:root[data-a-density="compact"] :is(.panel, .cp-card, .wd) :is(p.small.muted, .sub) { font-size: .92em; margin-block: 2px; }
+:root[data-a-density="spacious"] :is(.panel, .cp-card, .wd, .card) { padding-block: 26px !important; }
+:root[data-a-density="spacious"] :is(.today, .board-s, .board-w, .board-b, .cp-grid, .stack) { gap: 26px !important; }
+:root[data-a-density="spacious"] :is(.panel, .cp-card, .wd) p { line-height: 1.7; }
+
+/* accessible tooltips (kit/ui/tips.js): shown on hover and on keyboard focus, stay while hovered, Escape hides */
+.gx-tip { position: fixed; z-index: 2147483200; max-width: min(320px, calc(100vw - 16px)); padding: 6px 10px; border-radius: 10px; font-size: 13px; line-height: 1.35; color: var(--bg); background: var(--fg); box-shadow: 0 6px 20px rgba(0, 0, 0, .25); pointer-events: auto; }
+.gx-tip[hidden] { display: none; }
 
 /* the panel */
 .access-btn svg { width: 20px; height: 20px; }
@@ -421,6 +442,9 @@ header.bar.glass, header.sub-nav.glass {
 .a-chip { padding: 6px 12px; border-radius: 99px; border: 1px dashed var(--line-strong); background: transparent; color: var(--fg); font: inherit; font-size: 13px; cursor: pointer; }
 .a-set { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 0; display: grid; gap: 8px; }
 .a-set legend { font-weight: 700; padding: 0 4px; }
+.a-more { display: grid; gap: 12px; }
+.a-more > summary { cursor: pointer; font-weight: 700; padding: 10px 14px; border: 1px solid var(--line); border-radius: 14px; list-style-position: inside; }
+.a-more[open] > summary { margin-bottom: 4px; }
 .a-why { margin: 0; font-size: 13px; color: var(--mute); }
 .a-opts { display: flex; flex-wrap: wrap; gap: 6px; }
 .a-opt { position: relative; }

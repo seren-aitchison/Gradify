@@ -72,6 +72,7 @@ import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
 import { mountPathwayBar, pathwaysPanel, clearPathways, bindPathways } from "../ui/workflow.js";
 import { clearSearchMemory } from "../search/memory.js";
 import { mountInbox, clearInbox, saveInboxSettings, inboxSettings } from "../ui/inbox.js";
+import { mountTips } from "../ui/tips.js";
 import { feedInbox, watchSync, inboxActions } from "./inbox-feed.js";
 import { encodeTest } from "../assess/target-test.js";
 import { clearDrafts, autosave, validate, conditional, wireTimeShortcuts, wireDateShortcuts, templates, valuesOf, combobox, chipSelect, nextQuarter, addMinutes, DURATIONS } from "../ui/forms.js";
@@ -183,6 +184,8 @@ mountQuickDock({ app: location.pathname, store: async () => store });
 mountPathwayBar({ store: async () => store });
 // the notification centre (kit/ui/inbox.js): a bell beside the sync status, with what's worth knowing and what to do
 mountInbox(document.querySelector(".gx-sync") || document.querySelector(".lo-searchbtn"));
+// every hint written as title="…" becomes a tooltip that shows on keyboard focus too, stays while hovered and Escape hides
+mountTips();
 watchSync();
 inboxActions({ store: { listBlocks: (...a) => store.listBlocks(...a), saveBlock: (b) => store.saveBlock(b) }, rerender: () => rerender(), onDone: (b) => blockDone(b) });
 mountQuickKeys({ app: location.pathname, store: async () => store });
@@ -211,7 +214,8 @@ function tabify(name) {
   const bar = document.querySelector(".app-nav");
   const tabs = SECTION_TABS[name], root = view.querySelector(":scope > section") || view;
   const label = screenLabel(name);
-  if (!tabs) { if (bar) bar.innerHTML = label ? `<span class="tab-title">${esc(label)}</span>` : ""; return; }
+  // no tabs on this screen: just its name, and no longer a tablist (a tablist with no tabs misleads screen readers)
+  if (!tabs) { if (bar) { bar.removeAttribute("role"); bar.innerHTML = label ? `<span class="tab-title">${esc(label)}</span>` : ""; } return; }
   const ids = tabs.map(([id]) => id);
   const paneOf = (el) => {
     if (el.dataset.pane && ids.includes(el.dataset.pane)) return el.dataset.pane;
@@ -957,6 +961,9 @@ async function renderStudy(arg) {
   const topicKey = arg?.startsWith("t:") ? decodeURIComponent(arg.slice(2)) : null;
   // #/study/kb:<rem id>|<mode>: cards from Gradify Notes (kit/notes/kb/view-study.js studyQueue)
   const kbSpec = arg?.startsWith("kb:") ? decodeURIComponent(arg.slice(3)) : null;
+  // #/study/min:<n>: a micro-session, the due cards that fit in n minutes (2, 5, 10…), for when there's only a moment
+  const minSpec = arg?.startsWith("min:") ? Math.max(1, Math.min(60, Number(arg.slice(4)) || 5)) : null;
+  if (minSpec) arg = null;
   const deckId = kbSpec ? null : topicKey ? topicKey.split("|")[0] : arg;
   // Free: 5 flashcard sets in all (kit/data/limits.js), once Pro is on sale
   const { gate, lockedHtml } = await import("../data/limits.js");
@@ -975,7 +982,8 @@ async function renderStudy(arg) {
     practice = !queue.length && deckId;
     if (practice) queue = [...all].sort(() => Math.random() - 0.5);
   }
-  const cap = Math.max(10, Math.round(((profile.daily_minutes || 20) * 60) / SEC_PER_CARD));
+  // a session fits the learner's daily time, or the few minutes they chose (a micro-session: at least 3 cards)
+  const cap = minSpec ? Math.max(3, Math.round((minSpec * 60) / SEC_PER_CARD)) : Math.max(10, Math.round(((profile.daily_minutes || 20) * 60) / SEC_PER_CARD));
   // Intelligence 3.0 card order (kit/intel/order.js): fading and important cards first, foundations before what
   // builds on them, sure-but-wrong cards early, new cards capped, topics interleaved, fitted to the learner's minutes.
   // Practice and topic sessions keep their own order.
@@ -984,7 +992,7 @@ async function renderStudy(arg) {
     try {
       const reviews = await store.listReviews(400), concepts = learnerMemory({ cards: all, reviews, examDate: profile.exam_date || null });
       const edges = usable(weightedGraph({ noteEdges: dependencyGraph(all), concepts }));
-      queue = orderCards(queue, { concepts, edges, reviews, examDate: profile.exam_date || null, minutes: profile.daily_minutes || 20 }).queue;
+      queue = orderCards(queue, { concepts, edges, reviews, examDate: profile.exam_date || null, minutes: minSpec || profile.daily_minutes || 20 }).queue;
       ordered = true;
     } catch (e) { console.warn("Card ordering fell back to due date", e); }
   }
@@ -1146,6 +1154,27 @@ async function reviewOne(c, r, ms = null) {
   await store.logActivity({ site: profile.site, kind: "review", xp: r === "again" ? 1 : 2, detail: { cards: 1, from: "widget" } });
   logEvent({ act: "studied", href: `${location.pathname}#/study`, title: "Flashcards", kind: "flashcards", where: "Quick flashcards", n: 1, unit: "cards" });
 }
+// Micro-sessions and gentle recovery, on Today. After three or more days away, a calm welcome back that starts small
+// (no backlog to clear, no streak lost, nothing to catch up on in one go). Otherwise, when cards are due, a short
+// "Got a few minutes?" row: each choice is a review that fits that time (#/study/min:<n>), done in one tap.
+// Pure apart from the dismissed day, kept on this device.
+const WB_KEY = "gradify.welcomeback";
+export function microHtml(s, now = Date.now()) {
+  if (!s.cards.length) return "";
+  const days = Object.keys(s.byDay || {}).sort(), last = days.at(-1);
+  const away = last ? Math.floor((new Date(dayKey(now)) - new Date(last)) / DAY) : 0;
+  let dismissed = ""; try { dismissed = localStorage.getItem(WB_KEY) || ""; } catch { /* none */ }
+  const fits = (m) => Math.min(s.due.length, Math.max(3, Math.round((m * 60) / SEC_PER_CARD)));
+  if (away >= 3 && dismissed !== dayKey(now)) {
+    return `<article class="panel glass micro welcome-back" aria-labelledby="wb-h"><h2 id="wb-h">Welcome back</h2>
+      <p>Good to see you. There's nothing to catch up on in one go: each session only takes what fits, and the rest waits for another day.${s.due.length ? " A few minutes is a good start." : ""}</p>
+      <div class="row-actions">${s.due.length ? `<a class="btn btn-primary" href="#/study/min:5"><span>Start with 5 minutes</span></a>` : ""}<button type="button" class="cp-pill" data-wb-close>Just look around</button></div></article>`;
+  }
+  if (!s.due.length) return "";
+  return `<div class="micro micro-row" role="group" aria-labelledby="micro-h"><span id="micro-h" class="micro-k">Got a few minutes?</span>
+    ${[2, 5, 10].map((m) => `<a class="cp-pill" href="#/study/min:${m}">${m} min <small>${fits(m)} ${fits(m) === 1 ? "card" : "cards"}</small></a>`).join("")}</div>`;
+}
+
 function heatmap(byDay, weeks = 16) {
   const end = new Date(); const start = new Date(+end - (weeks * 7 - 1) * DAY);
   start.setDate(start.getDate() - ((start.getDay() + 6) % 7));
@@ -1278,6 +1307,7 @@ async function renderToday() {
       <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${streakDays ? ` · ${streakDays}-day streak` : ""}.` : "Nice to have you here."}</p></div>
       ${heroArt(firstRun ? "path" : streakDays ? "streak" : "cards", { cls: "today-art" })}</div>
     ${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}
+    ${microHtml(s)}
     ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
     <div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
@@ -1293,6 +1323,7 @@ async function renderToday() {
   contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireOffer(view);
+  view.querySelector("[data-wb-close]")?.addEventListener("click", (e) => { try { localStorage.setItem(WB_KEY, dayKey(Date.now())); } catch { /* this visit only */ } e.target.closest(".welcome-back")?.remove(); });
   wireCockpit(view, cockpitCtx);
   wirePlanner(view, M);
   wireIntel(view, M, { store, toast, rerender });

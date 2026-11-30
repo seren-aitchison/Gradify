@@ -51,9 +51,11 @@ const before = (keys) => Object.fromEntries(keys.map((k) => { const it = read().
 export function clearInbox() { memory = null; live = []; for (const k of [KEY, SET]) { try { localStorage.removeItem(k); } catch { /* fine */ } } dispatchEvent(new CustomEvent(EVT)); }
 
 const minuteNow = () => { const d = new Date(); return d.getHours() * 60 + d.getMinutes(); };
-// studying: a lesson, a review or a quiz is open. Only important things interrupt then
-const studying = () => /#\/(lesson|study|review|target|tools\/quiz|tools\/cards\/[^/]+\/review)/.test(location.hash) || document.documentElement.classList.contains("co-reading");
+// studying: a lesson, a review or a quiz is open, or focus mode is on. Only important things interrupt then
+const studying = () => /#\/(lesson|study|review|target|tools\/quiz|tools\/cards\/[^/]+\/review)/.test(location.hash) || document.documentElement.classList.contains("co-reading") || document.documentElement.dataset.aFocus === "on";
 function maybePop(it) {
+  // points, levels and streaks hidden (the reading panel): achievements wait quietly in the centre, never pop up
+  if (it.kind === "progress" && document.documentElement.dataset.aGame === "hide") return;
   const s = inboxSettings(), rec = read();
   if (!mayInterrupt(it, { settings: s, quiet: s.quiet || null, minute: minuteNow(), focus: studying(), popped: rec.popped || [] })) return;
   // the hourly limit counts only what it limits: an important pop-up isn't recorded against it
