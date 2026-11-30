@@ -310,6 +310,20 @@ function decorate(root) {
 // each opening of a screen has a number: one that finishes after another has started (its data was slow, and the
 // learner moved on) doesn't put its error, tabs or arrival over the screen that's showing now
 let routeSeq = 0;
+// …and its own view of the page. While it's the latest opening, its view is the page (#view); once another has
+// started, the same object quietly becomes a detached element, so a screen whose data came late finishes drawing off
+// the page instead of over the one now showing. Every screen writes through it: the screens here take it as their
+// own `view`, the others are handed it. (The module's `view` stays the page itself, for what runs between screens.)
+let routeStage = view;
+function stageFor(seq) {
+  const page = view, off = document.createElement("div");
+  const at = () => (seq === routeSeq ? page : off);
+  return new Proxy(page, {
+    get(_, k) { const t = at(), v = Reflect.get(t, k, t); return typeof v === "function" ? v.bind(t) : v; },
+    set(_, k, v) { return Reflect.set(at(), k, v); },
+    has(_, k) { return k in at(); },
+  });
+}
 async function route() {
   // #/name/arg/…: each view gets its first argument, and any further parts of the route (#/goal/edit/<id>)
   // a query after the route (#/new?x=1) is not part of it
@@ -324,7 +338,8 @@ async function route() {
   document.querySelector("dialog.plus-prompt")?.close();
   const seq = ++routeSeq;
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
-  try { await (routes[name] || renderToday)(arg, more); } catch (e) { console.error(e); if (seq === routeSeq) view.innerHTML = `<div class="panel glass"><h3>Something went wrong</h3><p class="sub">${esc(e.message)}</p></div>`; }
+  routeStage = stageFor(seq);
+  try { await (routes[name] || renderToday)(arg, more, routeStage); } catch (e) { if (seq !== routeSeq) return; console.error(e); view.innerHTML = `<div class="panel glass"><h3>Something went wrong</h3><p class="sub">${esc(e.message)}</p></div>`; }
   if (seq !== routeSeq) return;
   decorate(view);
   tabify(name);
@@ -438,6 +453,7 @@ function offerCardHtml() {
   </article>`;
 }
 async function renderOffer() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const o = currentOffer({ includeDismissed: true });
   if (!o) { location.replace("#/today"); return; }
   view.innerHTML = `<section class="offer-page">
@@ -477,6 +493,7 @@ function wireOffer(root) {
 // any exam or deadline, and time per week. The goal is inferred from the answers; it saves the same profile fields
 // as before (goal, site, level, exam_date, daily_minutes, and the learner record), so nothing downstream changes.
 async function renderStart(stepArg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   // onboarding without a questionnaire: only what Gradify can't already tell (kit/data/context.js). The subject comes
   // from the site, or the course the learner opened last; the level from the site when it says (Junior, Youth, Post,
   // Pro) or what's known; study time starts at a sensible 25 minutes. Each question can be skipped, and every answer
@@ -567,6 +584,7 @@ async function renderStart(stepArg) {
 
 // ---------- Add notes ----------
 async function renderNew(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const s = siteOf(profile.site);
   // Gradify AI reads the notes only when it's switched on for this learner, not just because they're signed in
   const user = store.mode === "cloud" && (await store.user());
@@ -675,6 +693,7 @@ const GROUNDED = {
   bonus: ["info", "Extra from Gradify AI, not in your notes"],
 };
 async function renderDeck(id) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const docs = await store.listDocuments();
   const doc = docs.find((d) => d.id === id);
   if (!id || !doc || hiddenPacks.has(id)) return renderNotes();
@@ -938,6 +957,7 @@ async function duplicatePacks(docs) {
 }
 
 async function renderNotes() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const [allDocs, cards, reviews, L] = await Promise.all([store.listDocuments(), store.listCards(), store.listReviews(400), learnerAcross()]);
   const docs = allDocs.filter((d) => !hiddenPacks.has(d.id));
   stopMultiSelect();   // drawn again: the last selection ends, whether or not this one offers selecting
@@ -979,16 +999,17 @@ async function renderNotes() {
 }
 routes.library = renderNotes;
 // Gradify Notes (kit/notes/kb): the knowledge base, loaded when opened. It reads the rest of the hash itself.
-routes.notes = async () => (await import("../notes/kb/view.js")).renderNotesKb(view, { store, toast, site: profile.site || SITE || "Gradify", profile });
-routes.jot = (arg) => renderJot(view, arg, { toast });
+routes.notes = async (arg, more, view) => (await import("../notes/kb/view.js")).renderNotesKb(view, { store, toast, site: profile.site || SITE || "Gradify", profile });
+routes.jot = (arg, more, view) => renderJot(view, arg, { toast });
 // Tools (kit/tools): the lesson search, mind map creator, flashcard creator and notes converter, loaded when opened
-routes.tools = async () => (await import("../tools/tools.js")).renderTools(view, { store, toast, site: profile.site || "Gradify", pricing: PRICING });
+routes.tools = async (arg, more, view) => (await import("../tools/tools.js")).renderTools(view, { store, toast, site: profile.site || "Gradify", pricing: PRICING });
 
 // ---------- Revision session ----------
 // Answering a card: first say how sure you are (that's evidence too: confident wrong answers point
 // to misconceptions), then see the answer and rate it.
 const SURE_BUTTONS = [["sure", "I know it", "J"], ["unsure", "Not sure", "K"], ["guess", "No idea", "L"]];
 async function renderStudy(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   // #/study/<deck id>, or #/study/t:<topic key> for a targeted practice session on one topic
   const topicKey = arg?.startsWith("t:") ? decodeURIComponent(arg.slice(2)) : null;
   // #/study/kb:<rem id>|<mode>: cards from Gradify Notes (kit/notes/kb/view-study.js studyQueue)
@@ -1289,6 +1310,7 @@ function lastLessonCtx() {
   return { coursePath: u.pathname, lesson, lessonTitle: r.title || r.course || "your last lesson", course: r.course, site: r.site, app: location.pathname, back: r.href, rid: `lesson:${u.pathname}${lesson}`, tests: encodeTest({ minutes: 5, scope: "lessons", lessons: [lesson] }) };
 }
 async function renderToday() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const mine = routeSeq;   // the route() call that asked for Today (or fell back to it for an unknown route)
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
@@ -1491,6 +1513,7 @@ function wireGoalActions(goals) {
 }
 
 async function renderGoals() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const { goals, progress, unavailable } = await loadGoals();
   const by = (st) => goals.filter((g) => g.status === st);
   const active = [...by("active")].sort((a, b) => (b.pinned - a.pinned) || ((progress[a.id].daysLeft ?? 9999) - (progress[b.id].daysLeft ?? 9999)));
@@ -1510,6 +1533,7 @@ routes.goals = renderGoals;
 
 // create or edit one goal
 async function renderGoalForm(arg, more = []) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   // #/goal/new, or #/goal/edit/<id> (the id arrives as the route's next part)
   const mode = arg || "new", id = more[0] || "";
   const goals = await store.listGoals().catch(() => []);
@@ -1627,6 +1651,7 @@ function goalsPanel({ goals, progress, unavailable }) {
 
 // ---------- My Learning ----------
 async function renderLearning() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const [L, s] = await Promise.all([learnerAcross(), stats()]);
   const courses = L?.courses || [];
   view.innerHTML = `<section class="lifeos-page">
@@ -1665,6 +1690,7 @@ const SIX_HOW = {
   retention: "Measured when you answer a card again a day or more after last seeing it.",
 };
 async function renderTopic(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const key = decodeURIComponent(arg || "");
   const s = await stats();
   const t = s.topics.find((x) => x.key === key);
@@ -1705,6 +1731,7 @@ async function renderTopic(arg) {
 
 // ---------- Progress ----------
 async function renderProgress() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const s = await stats();
   const docs = s.docs;
   const forecast = Array.from({ length: 7 }, (_, k) => {
@@ -1815,6 +1842,7 @@ async function blockDone(b) {
   await store.logActivity({ site: profile.site, kind: "block", xp: Math.min(60, Math.round((b.end_min - b.start_min) / 3)), detail: { title: b.title } }).catch(() => {});
 }
 async function renderPlan(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const s = await stats();
   await ensureReviewBlock(s);
   const M = await model();
@@ -1913,10 +1941,12 @@ async function renderPlan(arg) {
 // ---------- Account ----------
 // ---------- MyGradify: your course (kit/app/academic-views.js) ----------
 async function renderMyRoute(arg, more = []) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   await renderMy(arg, more, { view, store, site: SITE || profile.site, toast, profile: () => profile, refresh: async () => { profile = await store.getProfile(); syncMirror(profile); }, rerender: () => route() });
 }
 let academicFromStart = false;
 async function renderAcademicRoute(step) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   await renderAcademic(step, {
     view, store, site: SITE || profile.site, toast,
     profile: () => profile,
@@ -1926,6 +1956,7 @@ async function renderAcademicRoute(step) {
   });
 }
 async function renderAccount() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const consentNow = await consent(store).catch(() => null);
   const user = store.mode === "cloud" ? await store.user() : null;
   const s = siteOf(profile.site);
@@ -2055,6 +2086,7 @@ async function renderBillingPlan() {
 // Each built Gradify site has a learning map (kit/earth/subject-map.js) that sorts the learner's own topics into the
 // subject's areas. Here it's shown inside LifeOS, for the subject they're studying, with a switch between subjects.
 async function renderEarth(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const L = await learnerAcross().catch(() => null);
   const mine = [...new Set([profile.site, ...learnerOf(profile).subjects, ...(L?.courses || []).map((c) => c.site)])].map(siteOf).filter((x) => x.built);
   const choice = mine.find((x) => x.n === decodeURIComponent(arg || "")) || mine[0];
@@ -2072,6 +2104,7 @@ routes.earth = renderEarth;
 
 // ---------- Gradify AI: what it does for you, and how much of this month's allowance is left ----------
 async function renderAi(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const M = await model({ autoMove: false });
   const user = store.mode === "cloud" ? await store.user() : null;
   const uses = user ? await myAllowance(store).catch(() => []) : [];
@@ -2102,15 +2135,16 @@ async function renderAi(arg) {
 routes.ai = renderAi;
 
 // ---------- Intelligence, My Knowledge, Revision Centre (kit/app/intel-views.js) ----------
-routes.intel = async () => {
+routes.intel = async (arg, more, view) => {
   if (!ACCESS.has("intelligence")) { view.innerHTML = `<section class="intel-page"><div class="deck-head"><div><span class="kicker lo-kicker">${icon("sparkles")}Gradify Intelligence</span><h1>Let Gradify run your studying</h1></div></div>${plusPanelHtml("intelligence", { pricing: PRICING })}${plusPanelHtml("calendar", { pricing: PRICING, compact: true })}</section>`; promptPlus("intelligence", { pricing: PRICING, signedIn: store.mode === "cloud" }); return; }
   const m = await model(); renderIntelPage(view, m, { toast, saveIntel, modes: modesHtml(m) }); view.querySelector(".intel-page .learned")?.insertAdjacentHTML("beforebegin", notifyPanelHtml(m)); mountIntel3(view, m, apctx()); wireAutopilot(view, m, apctx()); wireNotify(view, m, apctx()); };
-routes.knowledge = async () => { const m = await model({ autoMove: false }); renderKnowledgePage(view, m, { courses: m.L?.courses || [] }); };
-routes.revise = async (arg) => { const m = await model({ autoMove: false }); renderRevisePage(view, m, arg); view.querySelector(".revise-page .seg-chips")?.insertAdjacentHTML("beforebegin", mistakesHtml() + decomposeHtml()); wireDecompose(view, m, apctx()); };
+routes.knowledge = async (arg, more, view) => { const m = await model({ autoMove: false }); renderKnowledgePage(view, m, { courses: m.L?.courses || [] }); };
+routes.revise = async (arg, more, view) => { const m = await model({ autoMove: false }); renderRevisePage(view, m, arg); view.querySelector(".revise-page .seg-chips")?.insertAdjacentHTML("beforebegin", mistakesHtml() + decomposeHtml()); wireDecompose(view, m, apctx()); };
 
 // ---------- Community (kit/app/community.js): chats, study groups, friends' and school leaderboards, tutors, mentors, internships ----------
 let catalogueP = null;
 async function renderCommunity(arg) {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   catalogueP ||= fetch(new URL("../api/v1/catalogue.json", import.meta.url)).then((r) => r.json()).catch(() => ({ courses: [] }));
   const [{ renderCommunity: draw }, cat] = await Promise.all([import("./community.js"), catalogueP]);
   const courses = (cat.courses || []).map((c) => ({ slug: c.slug, name: c.name, site: c.site }));
@@ -2122,13 +2156,13 @@ async function renderCommunity(arg) {
   wireSharePanel();
 }
 routes.community = renderCommunity;
-routes.history = () => renderHistory(view, { toast });
+routes.history = (arg, more, view) => renderHistory(view, { toast });
 // Search (kit/search/view.js): everything in Gradify and everything of the learner's, grouped, filtered and previewed
-routes.search = async () => (await import("../search/view.js")).renderSearch(view, { store: async () => store, app: location.pathname, site: SITE || null, toast,
+routes.search = async (arg, more, view) => (await import("../search/view.js")).renderSearch(view, { store: async () => store, app: location.pathname, site: SITE || null, toast,
   screens: allScreens(SECTIONS, SETTINGS), actions: appActions() });
 // Import flashcards (kit/app/import-view.js): preview, column matching, duplicates, progress, resume, confirmation
-routes.import = async () => (await import("./import-view.js")).renderImport(view, { store, toast, site: profile.site || SITE || "Gradify", subject: (await learningContext(profile, {}, { subjectName: subjectOf })).course?.name || "" });
-routes.collections = (arg, more) => renderCollections(view, arg, { toast, more, store: async () => store, restorePack });
+routes.import = async (arg, more, view) => (await import("./import-view.js")).renderImport(view, { store, toast, site: profile.site || SITE || "Gradify", subject: (await learningContext(profile, {}, { subjectName: subjectOf })).course?.name || "" });
+routes.collections = (arg, more, view) => renderCollections(view, arg, { toast, more, store: async () => store, restorePack });
 // Settings › Your data: the learner's workspace record (kit/data/learner-state.js), what's in it, a copy of it, and
 // removing it from every device. Not content: notes, cards and progress are listed and deleted above.
 const STATE_NAMES = { pin: "pins", tab: "workspace tabs", activity: "history lines", link: "links between resources", collection: "collections", collitem: "items in collections", note: "notes on resources", mistake: "mistakes to revisit", sched: "scheduled resources" };
@@ -2156,8 +2190,8 @@ function mistakesHtml() {
   return `<article class="panel glass r-mist"><div class="panel-head"><div><h3>${icon("alert")} Mistakes to revisit</h3><p class="sub">${n} question${n === 1 ? "" : "s"} you got wrong in your courses and haven't got right since. Each goes when you answer it correctly.</p></div></div>
     <ul class="r-mistl">${groups.slice(0, 8).map((g) => `<li><a href="${esc(g.items[0].href || g.lesson?.href || "#")}"><b>${esc(g.lesson?.title || "A lesson")}</b><small>${g.items.length} question${g.items.length === 1 ? "" : "s"} · ${esc(g.lesson?.sub || "")}</small></a></li>`).join("")}</ul></article>`;
 }
-routes.session = () => renderSession({ view, store, toast });
-routes.curriculum = async () => (await import("./curriculum-views.js")).renderCurriculum({ view, store, toast, profile: await store.getProfile() });
+routes.session = (arg, more, view) => renderSession({ view, store, toast });
+routes.curriculum = async (arg, more, view) => (await import("./curriculum-views.js")).renderCurriculum({ view, store, toast, profile: await store.getProfile() });
 
 // ---------- Free on a second device ----------
 function showDeviceBanner(cloud, device) {
