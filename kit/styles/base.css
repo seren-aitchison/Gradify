@@ -410,7 +410,7 @@ header.bar.glass, header.sub-nav.glass {
 :root[data-a-focus="on"] :is(.today .board, .today .offer-card, .today .plus-lock, .g-hero-art, .today .wave, .gx-pins) { display: none !important; }
 
 /* distraction controls, each on its own: points, levels and streaks; the community; Gradify's suggestion panels */
-:root[data-a-game="hide"] :is([data-w="s-streak"], [data-w="s-goal"], [data-w="s-level"], .gj-badge, .gj-xp, a[href$="journey.html"], .lo-streak, .xp-chip) { display: none !important; }
+:root[data-a-game="hide"] :is([data-w="s-streak"], [data-w="s-goal"], [data-w="s-level"], .gj-badge, .gj-xp, a[href$="journey.html"], .lo-streak, .xp-chip, .g-pts) { display: none !important; }
 :root[data-a-social="hide"] :is(a[href*="#/community"], a[href*="community.html"], .community-route, [data-w="w-social"]) { display: none !important; }
 :root[data-a-tips="hide"] :is(.today .board, .offer-card, .plus-lock, .wd-tip, .setup-nudge, #ctx-ask, .g-hero-art) { display: none !important; }
 

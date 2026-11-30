@@ -992,8 +992,10 @@ async function renderStudy(arg) {
     try {
       const reviews = await store.listReviews(400), concepts = learnerMemory({ cards: all, reviews, examDate: profile.exam_date || null });
       const edges = usable(weightedGraph({ noteEdges: dependencyGraph(all), concepts }));
-      queue = orderCards(queue, { concepts, edges, reviews, examDate: profile.exam_date || null, minutes: minSpec || profile.daily_minutes || 20 }).queue;
-      ordered = true;
+      const fitted = orderCards(queue, { concepts, edges, reviews, examDate: profile.exam_date || null, minutes: minSpec || profile.daily_minutes || 20 }).queue;
+      // a slow learner's two minutes can fit no card by the estimate: then it's still the due cards, a few of them,
+      // not "all caught up"
+      if (fitted.length) { queue = fitted; ordered = true; }
     } catch (e) { console.warn("Card ordering fell back to due date", e); }
   }
   // image occlusion cards from Gradify Notes show their image
@@ -1061,7 +1063,7 @@ async function renderStudy(arg) {
     if (!practice) {
       if (reschedule) await store.updateCard(c.id, next);
       await store.addReview({ card_id: c.id, rating: r, interval_days: next.interval_days ?? null, ms: Date.now() - t0, confidence: sure, mode: reschedule ? "scheduled" : "practice" });
-      if (r === "again" && !again.includes(c.id)) { again.push(c.id); queue.push({ ...c, ...next }); }
+      if (r === "again" && !again.includes(c.id) && (!minSpec || queue.length < cap)) { again.push(c.id); queue.push({ ...c, ...next }); }   // a short session stays short: the rest come back when due
     }
     i++; shown = false; sure = null; attempt = ""; grade = null; t0 = Date.now();
     if (i >= queue.length) return finish();
@@ -1077,8 +1079,9 @@ async function renderStudy(arg) {
     record(store, { event: "session_finished", site: profile.site, concept: topicKey, detail: { answered, ...results } });
     globalThis.gradifyConsent?.event("flashcard_session_complete", { cards: answered, practice: Boolean(practice) });
     if (before) { const after = learnerMemory({ cards: await store.listCards(deckId ? { documentId: deckId } : {}), reviews: await store.listReviews(400) }); for (const e of stageEvents(before, after, profile.site)) record(store, e); }
-    // tick off today's review block in the plan
-    const blocks = await store.listBlocks(today(), today());
+    // tick off today's review block in the plan, once nothing is left due (a few minutes' session isn't the whole review)
+    const stillDue = (await store.listCards()).some((c) => isDue(c) && !c.suspended);
+    const blocks = stillDue ? [] : await store.listBlocks(today(), today());
     for (const b of blocks) if (b.auto && !b.done && /review/i.test(b.title)) await store.saveBlock({ ...b, done: true });
     profile = await store.getProfile();
     const s = await stats();
@@ -1088,12 +1091,12 @@ async function renderStudy(arg) {
     view.innerHTML = `<section class="done-screen">
       <div class="done-burst">${icon("check")}</div>
       <h1>Session done</h1>
-      <p class="sub">${answered} ${answered === 1 ? "answer" : "answers"} · ${Math.round((right / answered) * 100)}% right first time · +${Math.min(xp, 500)} XP</p>
+      <p class="sub">${answered} ${answered === 1 ? "answer" : "answers"} · ${Math.round((right / answered) * 100)}% right first time<span class="g-pts"> · +${Math.min(xp, 500)} XP</span></p>
       <div class="deck-stats">
-        <div><b>${s.streak}</b><span>day streak ${icon("flame")}</span></div>
+        <div class="g-pts"><b>${s.streak}</b><span>day streak ${icon("flame")}</span></div>
         <div><b>${s.learned.length}</b><span>cards learned</span></div>
         <div><b>${s.due.length}</b><span>still due</span></div>
-        <div><b>Level ${levelOf(s.xp)}</b><span>${s.xp} XP</span></div>
+        <div class="g-pts"><b>Level ${levelOf(s.xp)}</b><span>${s.xp} XP</span></div>
       </div>
       <div class="rate-sum">${RATINGS.map((r) => `<span class="r-${r}"><b>${results[r]}</b>${r}</span>`).join("")}</div>
       ${topicKey ? `<div class="row-actions"><a class="btn btn-primary lg" href="#/topic/${encodeURIComponent(topicKey)}"><span>See ${esc(topicName)}'s mastery</span></a><a class="btn btn-ghost lg" href="#/today"><span>Back to Today</span></a></div>`
@@ -1304,7 +1307,7 @@ async function renderToday() {
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
-      <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${streakDays ? ` · ${streakDays}-day streak` : ""}.` : "Nice to have you here."}</p></div>
+      <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${streakDays ? `<span class="g-pts"> · ${streakDays}-day streak</span>` : ""}.` : "Nice to have you here."}</p></div>
       ${heroArt(firstRun ? "path" : streakDays ? "streak" : "cards", { cls: "today-art" })}</div>
     ${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}
     ${microHtml(s)}

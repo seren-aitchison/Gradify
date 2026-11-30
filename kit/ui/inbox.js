@@ -37,8 +37,8 @@ function selectorOf(el) {
   const key = el.closest("[data-key]")?.dataset.key;
   // the title link and the Open button share an action: the tag tells them apart
   if (el.dataset.ib && key) return `[data-key="${q(key)}"] ${el.localName}[data-ib="${q(el.dataset.ib)}"]`;
-  const g = el.matches(".ib-g > summary") && el.closest(".ib-groups");
-  if (g) return `.ib-groups > :nth-child(${[...g.children].indexOf(el.parentElement) + 1}) > summary`;
+  // a group by its own key, not its place: groups reorder as items come and go
+  if (el.matches(".ib-g > summary") && el.parentElement.dataset.group) return `.ib-g[data-group="${q(el.parentElement.dataset.group)}"] > summary`;
   if (el.closest("[data-ib-prefs]") && el.name) return `[data-ib-prefs] [name="${q(el.name)}"]`;
   if (el.matches(".ib-prefs > summary")) return ".ib-prefs > summary";
   if (el.matches("a[href]")) return `a[href="${q(el.getAttribute("href"))}"]`;
@@ -108,7 +108,7 @@ function bodyHtml(tab) {
   return `<div class="ib">
     <div class="gx-seg ib-tabs" role="group" aria-label="Show">${[["all", "All"], ...Object.entries(CATS).map(([k, v]) => [k, v.label])].map(([k, l]) => `<button type="button" data-tab="${k}" aria-pressed="${tab === k}">${esc(l)}${k !== "all" && counts[k] ? ` <em>${counts[k]}</em>` : ""}</button>`).join("")}</div>
     ${list.length ? `<div class="ib-top"><button type="button" class="ib-a quiet" data-ib-all="read">Mark all read</button><button type="button" class="ib-a quiet" data-ib-all="dismiss">Clear the read ones</button></div>
-      <div class="ib-groups">${G.map((g) => g.title ? `<details class="ib-g" open><summary><b>${esc(g.title)}</b></summary><ul class="ib-list">${g.items.map(itemHtml).join("")}</ul></details>` : `<ul class="ib-list">${g.items.map(itemHtml).join("")}</ul>`).join("")}</div>`
+      <div class="ib-groups">${G.map((g) => g.title ? `<details class="ib-g" data-group="${esc(g.group)}" open><summary><b>${esc(g.title)}</b></summary><ul class="ib-list">${g.items.map(itemHtml).join("")}</ul></details>` : `<ul class="ib-list">${g.items.map(itemHtml).join("")}</ul>`).join("")}</div>`
     : `<p class="ib-empty">${ic("check")}<span><b>You're all caught up.</b> Deadlines, imports, sync problems and what's due will show here, and only the important ones pop up.</span></p>`}
     <details class="ib-prefs"><summary>${ic("bell")} What shows here, and what pops up</summary>${prefsHtml()}</details></div>`;
 }

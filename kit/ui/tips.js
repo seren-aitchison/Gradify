@@ -28,11 +28,12 @@ export function hintOf(el) {
 
 function hide() {
   clearTimeout(timer);
-  if (owner) { const d = (owner.getAttribute("aria-describedby") || "").split(" ").filter((x) => x && x !== "gx-tip"); d.length ? owner.setAttribute("aria-describedby", d.join(" ")) : owner.removeAttribute("aria-describedby"); }
+  if (owner) unlink(owner);
   owner = null; overTip = false;
   if (tip) tip.hidden = true;
 }
 
+const unlink = (el) => { const ids = (el.getAttribute("aria-describedby") || "").split(" ").filter((x) => x && x !== "gx-tip"); if (ids.length) el.setAttribute("aria-describedby", ids.join(" ")); else el.removeAttribute("aria-describedby"); };
 function show(el) {
   const text = hintOf(el); if (!text) return;
   if (!tip) {
@@ -42,6 +43,8 @@ function show(el) {
     tip.addEventListener("pointerleave", () => { overTip = false; setTimeout(() => { if (!overTip && owner && !owner.matches(":hover") && owner !== document.activeElement) hide(); }, 120); });
     document.body.append(tip);
   }
+  // the tooltip moves to another control: the one it leaves stops pointing at it (its other descriptions stay)
+  if (owner && owner !== el) unlink(owner);
   owner = el;
   tip.textContent = text; tip.hidden = false;
   // the hint describes the control, unless it's already its name (an icon-only button): then it would be read twice
@@ -69,9 +72,9 @@ export function mountTips() {
     if (el.contains(e.relatedTarget)) return;
     clearTimeout(timer);
     // a moment to move onto the tooltip itself before it goes
-    setTimeout(() => { if (owner === el && !overTip && el !== document.activeElement) hide(); }, 120);
+    setTimeout(() => { if (owner === el && !overTip && !el.matches(":hover") && el !== document.activeElement) hide(); }, 120);
   });
-  document.addEventListener("focusin", (e) => { const el = target(e); if (el && el.matches(":focus-visible")) show(el); else if (owner) hide(); });
+  document.addEventListener("focusin", (e) => { const el = target(e); if (el && el.matches(":focus-visible")) { clearTimeout(timer); show(el); } else if (owner) hide(); });
   document.addEventListener("focusout", (e) => { if (owner && e.target === owner) hide(); });
   // Escape hides a showing tooltip first, and only that (the dialog or menu it sits in stays open for the next Escape)
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && tip && !tip.hidden) { e.stopPropagation(); hide(); } }, true);
