@@ -47,20 +47,27 @@ function secureLayer() {
 }
 /** before signing out: finish (or count) private saves under way and lock, so nothing is still being written when the copy is cleared */
 export async function settleLife() { return secure?.isUnlocked() ? secure.lockWhenWritten().catch(() => 0) : 0; }
-/** lock private records now (the panic lock, and after being idle) */
+// a Life screen on show is drawn again (the router re-runs it), so what it shows follows the lock at once
+const repaintLife = () => { if (typeof location !== "undefined" && /^#\/life/.test(location.hash)) dispatchEvent(new HashChangeEvent("hashchange")); };
+/** lock private records now (the panic lock, and after being idle); resolves with how many changes couldn't be kept */
 export function lockLife() {
-  // seals already under way finish first (so a save just made isn't lost), then the keys go
-  // a change that still couldn't be encrypted can't be kept once the keys go: the learner is told, never left guessing
+  let done = Promise.resolve(0);
   if (secure?.isUnlocked()) {
-    // a failure while finishing can't stop the lock: the keys go whatever happens (lockWhenWritten locks in finally)
-    secure.lockWhenWritten().catch(() => 0).then((lost) => {
+    // private records stop being listed the moment locking starts (the screen is redrawn without them); seals already
+    // under way finish first, so a save just made isn't lost, then the keys go whatever happens (locked in finally)
+    done = secure.lockWhenWritten().catch(() => 0).then((lost) => {
+      // a change that still couldn't be encrypted can't be kept once the keys go: the learner is told, never left guessing
       if (lost) import("../ui/feedback.js").then((m) => m.toast(`Locked. ${lost} private change${lost === 1 ? "" : "s"} couldn't be encrypted, so ${lost === 1 ? "it wasn't" : "they weren't"} saved.`)).catch(() => {});
       dispatchEvent(new CustomEvent("life-locked", { detail: { lost } }));
+      repaintLife();
+      return lost;
     });
   }
   bio.ok = false;
+  repaintLife();
   // notices may name private records: they go from the notification centre with the lock
   import("./inbox-feed.js").then((m) => m.setLifeLive([])).catch(() => {});
+  return done;
 }
 function armIdle(minutes) {
   if (typeof addEventListener === "undefined") return;

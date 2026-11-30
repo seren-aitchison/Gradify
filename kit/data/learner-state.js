@@ -20,6 +20,9 @@
 // merge, the entry helpers and importLegacy are pure (tests/learner-state.test.mjs).
 
 const KEY = "gradify.state", DEV = "gradify.device";
+// set when this browser forgets a kind (signing out): every tab stops syncing, and a sync still running in any tab
+// doesn't write its older copy back
+const FORGOT = "gradify.state.forgot";
 export const SYNCED = new Set(["pin", "tab", "activity", "link", "collection", "collitem", "note", "mistake", "sched", "tag", "life"]);
 const id = (kind, key) => `${kind}|${key}`;
 
@@ -149,7 +152,11 @@ export function subscribe(f) { listeners.add(f); return () => listeners.delete(f
 // times only go forwards on one device, even within a millisecond, so "newer" is never ambiguous here
 let last = 0; const stamp = () => (last = Math.max(Date.now(), last + 1));
 // another tab changed the record: read it again and tell this one
-globalThis.addEventListener?.("storage", (e) => { if (e.key === KEY) { cache = null; emit(null); } });
+globalThis.addEventListener?.("storage", (e) => {
+  if (e.key === KEY) { cache = null; emit(null); }
+  // another tab is signing out and forgot a copy: this tab stops syncing too (or it would pull the copy straight back)
+  if (e.key === FORGOT && e.newValue) { account = null; clearTimeout(timer); }
+});
 /** this device's changes of one kind not yet in the account */
 export const pendingOf = (kind) => Object.values(load().entries).filter((e) => e.kind === kind && e.dev === deviceId() && e.t > (load().pushed || 0)).length;
 /**
@@ -161,6 +168,8 @@ export function forgetLocal(kind) {
   for (const [k, e] of Object.entries(rec.entries)) if (e.kind === kind) { delete rec.entries[k]; n++; }
   if (!n) return 0;
   rec.pulled = null;
+  // told to the other tabs first, so a sync of theirs that's still running sees it before it writes
+  write(FORGOT, { kind, at: stamp() });
   // only reported as forgotten once it's really written; otherwise the old copy would come back on reload
   if (!write(KEY, rec)) { cache = null; throw new Error("Couldn't clear this browser's copy"); }
   emit([kind]);
@@ -213,6 +222,8 @@ async function doSync() {
   if (!account || busy) return status;
   if (globalThis.navigator?.onLine === false) { setStatus({ state: "offline", waiting: pendingCount() }); return status; }
   busy = true; setStatus({ state: "saving" });
+  // a copy forgotten in any tab while this sync was waiting on the network mustn't be written back
+  const forgot0 = JSON.stringify(read(FORGOT, null)), forgotten = () => JSON.stringify(read(FORGOT, null)) !== forgot0;
   try {
     const rec = load(), since = rec.pulled || "1970-01-01T00:00:00Z";
     // pull: everything that reached the account since the last pull, by the server's own clock (a device whose clock
@@ -220,6 +231,7 @@ async function doSync() {
     const { data, error } = await account.db.from("learner_state").select("kind,key,value,t,dev,del,updated_at").gt("updated_at", since).order("updated_at", { ascending: true }).limit(5000);
     if (error) throw error;
     const theirs = Object.fromEntries((data || []).map((r) => [id(r.kind, r.key), { kind: r.kind, key: r.key, value: r.value, t: Number(r.t), dev: r.dev, del: r.del }]));
+    if (forgotten()) { cache = null; account = null; return status; }
     const { entries, changed } = merge(rec.entries, theirs);
     rec.entries = entries;
     if (data?.length) rec.pulled = data.at(-1).updated_at;
@@ -232,6 +244,7 @@ async function doSync() {
       if (r.error) throw r.error;
     }
     if (mine.length) rec.pushed = Math.max(rec.pushed || 0, ...mine.map((e) => e.t));
+    if (forgotten()) { cache = null; account = null; return status; }
     write(KEY, rec);
     if (changed.length) emit([...new Set(changed.map((e) => e.kind))]);
     setStatus({ state: "saved", at: Date.now(), waiting: 0 });

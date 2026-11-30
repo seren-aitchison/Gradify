@@ -108,3 +108,27 @@ test("sign-out: once sync is paused, a pull can't bring a forgotten Life copy ba
   sync.resume(); await LS.syncNow();                      // sign-out didn't go ahead: syncing carries on
   assert.equal(LS.list("life").length, 1);
 });
+
+test("sign-out in one tab: another tab's sync still on its way doesn't write the forgotten Life copy back", async () => {
+  fresh();
+  const other = await import("../kit/data/learner-state.js?tab=2");     // a second tab: its own module, the same storage
+  other.reload();
+  const row = { kind: "life", key: "r1", value: { id: "r1", title: "Dentist" }, t: Date.now() + 10, dev: "phone", del: false, updated_at: new Date().toISOString() };
+  let release; const gate = new Promise((ok) => { release = ok; });
+  let slow = false;
+  const db = () => ({ from: () => ({
+    select: () => { const q = { gt: () => q, order: () => q, limit: () => q, then: (ok) => { const done = () => ok({ data: [row], error: null }); if (slow) gate.then(done); else done(); } }; return q; },
+    upsert: async () => ({ error: null }),
+  }) });
+  await LS.attachAccount({ mode: "cloud", db: db(), user: async () => ({ id: "u1" }) });
+  await other.attachAccount({ mode: "cloud", db: db(), user: async () => ({ id: "u1" }) });
+  assert.equal(LS.list("life").length, 1);
+  slow = true;
+  const late = other.syncNow();                                         // tab 2's pull is still on its way…
+  const sync = await LS.pauseSync(); LS.forgetLocal("life");            // …when tab 1 signs out and forgets Life
+  release(); await late;
+  LS.reload(); other.reload();
+  assert.equal(LS.list("life").length, 0, "the late sync didn't write Life back");
+  assert.equal(other.list("life").length, 0);
+  sync.resume();
+});

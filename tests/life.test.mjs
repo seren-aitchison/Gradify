@@ -528,10 +528,13 @@ test("a return window closes at the end of its last local day, for the radar and
 test("filing a fallback task later keeps the time it was captured for, not a re-read of \"Friday\"", () => {
   const thu = new Date(2026, 11, 3, 10), fri3 = new Date(2026, 11, 4, 15).toISOString();
   const r = rec({ id: "t", type: "task", domain: "time", title: "dentist appointment", notes: "dentist appointment Friday 3pm", due: fri3, created: thu.getTime() });
-  const f = filed(r, "health");
+  const fri = new Date(2026, 11, 4, 18).getTime();                      // filed on the Friday itself
+  const f = filed(r, "health", { now: fri });
   assert.equal(f.type, "appointment"); assert.equal(f.start, fri3, "the saved time, though filed on a later day"); assert.equal(f.due, null);
-  const nothingSaved = filed({ ...r, due: null }, "health");
+  const nothingSaved = filed({ ...r, due: null }, "health", { now: fri });
   assert.equal(nothingSaved.start, fri3, "with nothing saved, the words are read as of when they were captured");
+  const moved = new Date(2026, 11, 5, 10).toISOString();                 // the saved time was changed to Saturday 10:00
+  assert.equal(filed({ ...r, due: moved }, "health", { now: fri }).start, moved, "the saved time wins over the words");
   assert.equal(filed(rec({ id: "u", type: "task", domain: "time", title: "renew passport", due: fri3 }), "admin").due, fri3, "a task stays a task with its due");
 });
 test("capture finds a place in an event (and leaves times alone)", () => {
@@ -611,6 +614,17 @@ test("the secure backend: a record too long to seal is reported as stored unencr
   sb.put("q", rec({ id: "q", title: "Long note", type: "sleep", domain: "health", private: true, notes: "short now" }));
   assert.equal(await sb.flush(), 0); assert.equal(sb.failures().length, 0, "the warning goes once it's encrypted");
   assert.ok(bad.list().find((e) => e.key === "q").value._enc);
+});
+
+test("the secure backend: the too-long warning is rebuilt on unlock (another device may have fixed or deleted it)", async () => {
+  const { keyring } = await createKeyring("correct horse battery staple", { iterations: 1000 });
+  const inner = memoryBackend(); inner.put("q", rec({ id: "q", title: "Long", type: "sleep", domain: "health", private: true, extra: { more: "z".repeat(13000) } }));
+  const sb = secureBackend(inner); sb.enable(true);
+  await sb.unlock(await unlockKeyring(keyring, "correct horse battery staple"));
+  assert.equal(sb.failures().length, 1);
+  sb.lock(); inner.del("q");                                             // synced in: deleted on another device
+  await sb.unlock(await unlockKeyring(keyring, "correct horse battery staple"));
+  assert.equal(sb.failures().length, 0); assert.equal(await sb.flush(), 0);
 });
 
 test("the secure backend: locking refuses new private changes, retries failed seals, and says how many were lost", async () => {

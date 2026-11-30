@@ -163,6 +163,8 @@ export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) }
         for (const e of sealedEntries()) { try { opened.set(e.key, await openRecord(s, e.value)); } catch { /* its area was shredded: unreadable by design */ } }
         // anything private still in plain text (from before encryption was on) is encrypted now
         const plain = inner.list().filter((e) => !isSealed(e.value) && e.value?.id && shouldSeal(e.value));
+        // rebuilt from what's stored now: another device may have shortened, sealed or deleted one while this was locked
+        tooBig.clear();
         // one too big to seal (from before encryption, or another device) is left as it is and reported, never blocks unlocking
         for (const e of plain) { if (tooBigToSeal(e.value)) { tooBig.set(e.key, e.value.title || e.key); continue; } const x = await sealRecord(s, e.value); inner.put(e.key, x); opened.set(e.key, e.value); }
       } catch (e) { lockSession(s); throw e; } // nothing half-open: no session, no plaintext kept

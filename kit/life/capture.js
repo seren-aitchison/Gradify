@@ -223,8 +223,8 @@ export function describeCapture(p) {
  * event, its saved time moves back to start (so it reserves that time). The saved due wins: words like "Friday" are
  * only re-read, as of when they were captured, if nothing was saved.
  */
-export function filed(r, domain) {
-  const p = parseCapture(r.notes || r.title, { now: new Date(r.created || Date.now()) });
+export function filed(r, domain, { now = Date.now() } = {}) {
+  const p = parseCapture(r.notes || r.title, { now: new Date(r.created || now) });
   const type = p?.domain === domain ? p.type : r.type, timed = typeOf(type).kind === "temporal";
   const start = r.due || p?.start;
   return { ...r, domain, status: "todo", type, ...(timed && !r.start && start ? { start, due: null } : {}) };
