@@ -125,7 +125,8 @@
 .sess-top { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; }
 .sess-top .goal-bar i { background: var(--spectrum); }
 .reveal { align-self: center; gap: 12px; }
-kbd { font: 11px var(--mono); padding: 1px 6px; border-radius: 5px; border: 1px solid currentColor; opacity: .5; }
+/* keys read as quieter than the text around them, but stay at full contrast (a faded key fails WCAG 1.4.3) */
+kbd { font: 11px var(--mono); padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-strong); color: var(--mute); }
 .done-screen { align-items: center; text-align: center; max-width: 720px; margin: 0 auto; }
 .done-screen .deck-stats { width: 100%; }
 @keyframes pop { from { transform: scale(.4) rotate(-10deg); opacity: 0; } }
@@ -2209,3 +2210,10 @@ html.onb .lo-shell { display: block; }   /* the sidebar's grid column goes with 
 .cal-syncline .ico { width: 15px; height: 15px; flex: none; margin-top: 2px; }
 .wd-tl li:has(.wd-tick) { position: relative; padding-right: 40px; }
 .wd-tick.next-tick { right: 0; }
+
+/* micro-sessions and the welcome back (kit/app/main.js microHtml) */
+.micro-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 4px 0 14px; }
+.micro-k { font-weight: 600; margin-right: 4px; }
+.micro-row .cp-pill small { opacity: .75; margin-left: 4px; font-weight: 400; }
+.welcome-back h2 { margin: 0 0 6px; font-size: 1.15rem; }
+.welcome-back p { margin: 0 0 12px; color: var(--mute); max-width: 62ch; }
