@@ -193,3 +193,16 @@ test("a routine isn't expanded again over an unlinked copy left by an interrupte
   // something else at another time doesn't count
   assert.equal(expandRoutine(r, [{ ...orphan, start_min: 600 }], "2026-03-02", "2026-03-06").length, 5);
 });
+
+test("the cloud store reads a whole plan, whatever the server caps a page at, or fails", async () => {
+  const { CloudStore } = await import("../kit/data/store.js");
+  const rows = Array.from({ length: 1234 }, (_, i) => ({ id: `b${String(i).padStart(4, "0")}`, day: "2026-12-01" }));
+  const read = async (cap, count = rows.length) => {
+    const q = { gte() { return this; }, lte() { return this; }, order() { return this; }, select() { return this; }, range(a, b) { this.f = a; this.t = Math.min(b, a + cap - 1); return this; }, then(r) { r({ data: rows.slice(this.f, this.t + 1), count, error: null }); } };
+    const s = Object.create(CloudStore.prototype); s.db = { from: () => Object.create(q) };
+    return s.listBlocks("2026-01-01", "9999-12-31");
+  };
+  assert.equal((await read(250)).length, 1234);
+  assert.equal((await read(1000)).length, 1234);
+  await assert.rejects(read(250, 1300), /didn't load completely/);
+});

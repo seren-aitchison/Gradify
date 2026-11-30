@@ -258,13 +258,20 @@ export class CloudStore {
   async listActivity(sinceDays = 400) { return this.shared(`activity:${sinceDays}`, () => this.q(this.db.from("activity").select("*").gte("at", new Date(Date.now() - sinceDays * 864e5).toISOString()))); }
   // read in pages, so a plan bigger than the server's row limit comes back whole (an export decides what was deleted
   // from what's missing, so a short read must never pass for a complete one)
+  // whatever the server caps a page at: the total is asked for, and the read goes on until it has that many (a page
+  // that comes back empty first means the read can't be trusted, so it fails rather than return a short plan)
   async listBlocks(fromDay, toDay) {
     const PAGE = 500, out = [];
-    for (let at = 0; ; at += PAGE) {
-      const rows = await this.q(this.db.from("plan_blocks").select("*").gte("day", fromDay).lte("day", toDay).order("day").order("id").range(at, at + PAGE - 1));
+    for (let total = Infinity; out.length < total;) {
+      const { data, error, count } = await this.db.from("plan_blocks").select("*", { count: "exact" }).gte("day", fromDay).lte("day", toDay).order("day").order("id").range(out.length, out.length + PAGE - 1);
+      if (error) throw error;
+      if (typeof count === "number") total = count;
+      const rows = canonicalSites(data || []);
+      if (!rows.length) { if (total === Infinity || out.length >= total) break; throw new Error("Your plan didn't load completely. Try again in a moment."); }
       out.push(...rows);
-      if (rows.length < PAGE) return out;
+      if (total === Infinity && rows.length < PAGE) break;
     }
+    return out;
   }
   async saveBlock(b) { return b.id ? this.q(this.db.from("plan_blocks").update(b).eq("id", b.id).select().single()) : this.q(this.db.from("plan_blocks").insert(b).select().single()); }
   async deleteBlock(id) { await this.q(this.db.from("plan_blocks").delete().eq("id", id)); }
