@@ -412,7 +412,7 @@ header.bar.glass, header.sub-nav.glass {
 /* distraction controls, each on its own: points, levels and streaks; the community; Gradify's suggestion panels */
 :root[data-a-game="hide"] :is([data-w="s-streak"], [data-w="s-goal"], [data-w="s-level"], .gj-badge, .gj-xp, a[href$="journey.html"], .lo-streak, .xp-chip, .g-pts) { display: none !important; }
 :root[data-a-social="hide"] :is(a[href*="#/community"], a[href*="community.html"], .community-route, [data-w="w-social"]) { display: none !important; }
-:root[data-a-tips="hide"] :is(.today .board, .offer-card, .plus-lock, .wd-tip, .setup-nudge, #ctx-ask, .g-hero-art) { display: none !important; }
+:root[data-a-tips="hide"] :is(.today .board, .offer-card, .today .plus-lock, .wd-tip, .setup-nudge, #ctx-ask, .g-hero-art) { display: none !important; }
 
 /* information density: compact fits more on the screen, spacious gives each thing more room (text size is "Page
    size"; this is the space around it) */
