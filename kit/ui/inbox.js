@@ -35,9 +35,13 @@ function selectorOf(el) {
   if (el.dataset.tab) return `[data-tab="${q(el.dataset.tab)}"]`;
   if (el.dataset.ibAll) return `[data-ib-all="${q(el.dataset.ibAll)}"]`;
   const key = el.closest("[data-key]")?.dataset.key;
-  if (el.dataset.ib && key) return `[data-key="${q(key)}"] [data-ib="${q(el.dataset.ib)}"]`;
+  // the title link and the Open button share an action: the tag tells them apart
+  if (el.dataset.ib && key) return `[data-key="${q(key)}"] ${el.localName}[data-ib="${q(el.dataset.ib)}"]`;
+  const g = el.matches(".ib-g > summary") && el.closest(".ib-groups");
+  if (g) return `.ib-groups > :nth-child(${[...g.children].indexOf(el.parentElement) + 1}) > summary`;
   if (el.closest("[data-ib-prefs]") && el.name) return `[data-ib-prefs] [name="${q(el.name)}"]`;
   if (el.matches(".ib-prefs > summary")) return ".ib-prefs > summary";
+  if (el.matches("a[href]")) return `a[href="${q(el.getAttribute("href"))}"]`;
   return null;
 }
 // was: { key: { dismissed, item } }. An item pruned meanwhile (dismissing an old event lets it go at once) comes back
@@ -132,7 +136,8 @@ export function openInbox() {
     const f = document.activeElement, inside = f && body.contains(f) ? f : null, sel = inside && selectorOf(inside);
     body.innerHTML = bodyHtml(tab);
     if (open) body.querySelector(".ib-prefs").open = true;
-    if (inside) (sel && body.querySelector(sel) || body.querySelector(".ib-it [data-ib], [data-tab][aria-pressed='true'], [data-tab]"))?.focus();
+    // each in turn: a comma list would take whichever comes first on the page, and the tabs come before the items
+    if (inside) [sel, ".ib-it [data-ib]", "[data-tab][aria-pressed='true']", "[data-tab]"].map((x) => x && body.querySelector(x)).find(Boolean)?.focus();
   };
   // however it closes (×, Escape, the backdrop), it stops listening
   const d = openDrawer({ title: "Notifications", body: bodyHtml(tab), onClose: () => removeEventListener(EVT, paint) });
