@@ -185,27 +185,22 @@ mountQuickDock({ app: location.pathname, store: async () => store });
 // "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
 // and when the other device's tabs arrive after Today has drawn (the first sync after opening), Today shows them. Only
 // that tile changes, in place and at once: nothing waits on data, so it can't land on a screen opened meanwhile
-let todayAway = null;
+let todayAway = null, todayBlocks = null;
+// what "Pick up where you left off" is made from; blocks: today's plan, which Today has already loaded
+const contInputs = (blocks) => ({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), away: (todayAway = awayNow()), here: thisDevice(),
+  session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks });
 const awayKey = (t) => (t ? `${t.href}|${t.at}` : "");
 // only with an account: another device's tabs can only come from one, and a signed-out browser may still hold the
 // last account's record, which isn't the next person's to see
 const awayNow = () => (store?.mode === "cloud" ? pickUp() : null);
 subscribeState((kinds) => {
   if (kinds && !kinds.includes("tab")) return;
-  const name = location.hash.replace(/^#\/?/, "").split(/[/?]/)[0] || "today";
-  const away = awayNow();
-  if (name !== "today" || awayKey(away) === awayKey(todayAway)) return;
+  if (awayKey(awayNow()) === awayKey(todayAway)) return;
   const slot = view.querySelector(".today .ct-slot");
-  if (!slot) return;   // Today isn't drawn (yet): its next drawing picks the tab up
-  todayAway = away;
-  const list = slot.querySelector(".ct-row ul");
-  list?.querySelector("a.k-away")?.closest("li")?.remove();
-  if (list && !list.children.length) slot.innerHTML = "";   // that was the only tile
-  if (!away) return;
-  const html = continueHtml([continueItems({ away, here: thisDevice() })[0]], { appPath: location.pathname });
-  if (!list || !slot.querySelector(".ct-row ul")) { slot.innerHTML = html; return; }   // no tiles yet: the row with just this one
-  const box = document.createElement("div"); box.innerHTML = html;
-  const made = box.querySelector("li"); if (made) slot.querySelector(".ct-row ul").prepend(made);
+  if (!slot || !todayBlocks) return;   // Today isn't drawn (yet): its next drawing picks the tab up
+  // the whole list again, from the same inputs as Today's own drawing, so one place is never offered twice and a
+  // tile the other device's had stood in for comes back when it goes
+  slot.innerHTML = continueHtml(continueItems(contInputs(todayBlocks)), { appPath: location.pathname });
 });
 document.addEventListener("click", (e) => {
   const a = e.target.closest?.("a.ct-tile[data-ws]"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
@@ -1294,6 +1289,7 @@ function lastLessonCtx() {
   return { coursePath: u.pathname, lesson, lessonTitle: r.title || r.course || "your last lesson", course: r.course, site: r.site, app: location.pathname, back: r.href, rid: `lesson:${u.pathname}${lesson}`, tests: encodeTest({ minutes: 5, scope: "lessons", lessons: [lesson] }) };
 }
 async function renderToday() {
+  const mine = routeSeq;   // the route() call that asked for Today (or fell back to it for an unknown route)
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
@@ -1342,13 +1338,13 @@ async function renderToday() {
   const boardD = { m: M, s, G, L, streak: streakDays, xp: gxp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
   const boardIds = (Array.isArray(M.intel.widgets) ? M.intel.widgets : DEFAULT_WIDGETS).filter((id) => ACCESS.has("intelligence") || !INTEL_WIDGETS.has(id));
   // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
-  if ((location.hash.replace(/^#\/?/, "").split(/[/?]/)[0] || "today") !== "today") return;
+  if (mine !== routeSeq) return;
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
       <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${streakDays ? `<span class="g-pts"> · ${streakDays}-day streak</span>` : ""}.` : "Nice to have you here."}</p></div>
       ${heroArt(firstRun ? "path" : streakDays ? "streak" : "cards", { cls: "today-art" })}</div>
-    <div class="ct-slot" data-pane="overview">${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), away: (todayAway = awayNow()), here: thisDevice(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}</div>
+    <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${microHtml(s)}
     ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
