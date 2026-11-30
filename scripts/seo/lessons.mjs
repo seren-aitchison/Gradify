@@ -10,6 +10,7 @@ import { esc, related, fitDesc } from "./shell.mjs";
 import { notation } from "./coursepages.mjs";
 import { qualPhrase, firstFit, contents, titleCase, caseName } from "./serp.mjs";
 import { parseNotes, lessonHtml, lessonFrame, lessonText, inline } from "../../kit/course/notes.js";
+import { courses as courseData, termIndex, termKey } from "./programmatic.mjs";
 
 const root = new URL("../../", import.meta.url);
 // course slug → units in the pilot (a spread of content: diagrams and structures, equations and worked examples,
@@ -98,6 +99,8 @@ export function questionsFor(L, skip = new Set()) {
 
 export async function lessonPages() {
   const diagrams = await json("kit/diagrams/manifest.json"), cat = (await json("kit/api/v1/catalogue.json")).courses, pages = [];
+  // the key-term pages (terms/…), so each lesson links the terms it teaches
+  const TERMS = termIndex(await courseData());
   for (const [slug, unitIds] of Object.entries(PILOT)) {
     const c = cat.find((x) => x.slug === slug), api = await json(`kit/api/v1/courses/${slug}.json`); if (!c?.page) continue;
     const U = api.unitWord || "Unit";
@@ -131,6 +134,7 @@ export async function lessonPages() {
     ${mcq.length ? `<section><h2>Check your understanding</h2><ol class="qbank">${mcq.map((m) => `<li><b>${inline(m.q)}</b><ul class="opts">${[m.right, ...m.wrong].sort((a, b) => a.localeCompare(b)).map((o) => `<li>${inline(o)}</li>`).join("")}</ul><details><summary>Show the answer</summary><p><b>${inline(m.right)}.</b> ${inline(m.why || "")}</p></details></li>`).join("")}</ol></section>` : ""}
     ${frame(f.refs)}
     <nav class="unit-nav" aria-label="Previous and next lessons">${prev ? `<a href="/lessons/${slug}/${prev.id}/">← ${esc(prev.title)}</a>` : `<a href="/topics/${slug}/${uid}/">← ${esc(unit.title)} overview</a>`}${next ? `<a href="/lessons/${slug}/${next.id}/">Next: ${esc(next.title)} →</a>` : `<a href="${c.page}">Back to the ${esc(api.name)} course →</a>`}</nav>
+    ${(() => { const linked = [...new Map(L.terms.map(([t]) => [termKey(t), TERMS.get(termKey(t))]).filter(([, e]) => e?.indexed)).values()].slice(0, 12); return linked.length ? `<section class="related" aria-label="Key terms in this lesson"><h2>Key terms in this lesson</h2><ul class="cards">${linked.map((e) => `<li><a href="/terms/${e.slug}/">${esc(titleCase(e.name))}</a></li>`).join("")}</ul></section>` : ""; })()}
     ${related("Keep going", [[`topics/${slug}/${uid}/`, `${unit.title}: topic overview`, "key terms, a quick quiz and a mind map"], [`${c.page.slice(1)}`, `The ${api.name} course`, `${api.site}, free`], [`topics/${slug}/`, `All ${api.name} topics`, ""]])}
     </article>`,
         });
