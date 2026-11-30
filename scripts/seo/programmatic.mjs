@@ -1,3 +1,4 @@
+import { actionCard } from "../../kit/core/action-card.js";
 // Pages generated from Gradify's own courses, so every unit of every live course has a crawlable page:
 //   topics/<course>/<unit>/      a unit's lessons, key terms and five sample flashcards, straight from its notes
 //   topics/<course>/             the course's units          topics/   every course
@@ -279,6 +280,12 @@ export function termDesc(name, def, courseNames = []) {
   ], 155);
   return fit.length <= 155 ? fit : fitDesc(`${N}: ${d}.`);
 }
+// straight after the definition: the lesson the term comes from, so a searcher who wants more than a definition can
+// start revising it in one tap (search visitors land on term pages far more than on any other page type)
+function termCta(lower, x) {
+  return actionCard({ kicker: "Revise it now", title: `Learn ${lower} in a free ${x.c.name} lesson`, why: x.l.title.toLowerCase() === lower.toLowerCase() ? "A short lesson, flashcards and practice questions." : `From the lesson “${x.l.title}”, with flashcards and practice questions.`, art: false, cls: "compact",
+    actions: [{ label: "Start the lesson", icon: "book", href: `${x.c.page}#/lesson/${x.l.id}`, attrs: 'data-cta="term-lesson"' }, { label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", soft: true, attrs: 'data-cta="term-notes"' }] });
+}
 function termPage(e, terms) {
   const byCourse = new Map(); for (const x of e.uses) { if (!byCourse.has(x.c)) byCourse.set(x.c, []); byCourse.get(x.c).push(x); }
   const first = e.uses[0], name = e.name, lower = /^[A-Z][a-z]+(?: [a-z]+)*$/.test(name) ? name.toLowerCase() : name;
@@ -295,7 +302,8 @@ function termPage(e, terms) {
     description: X.desc || termDesc(name, first.d, courseNames),
     crumbs: [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
-    body: `<h1>What is ${esc(lower)}?</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
+    body: `<h1>What is ${esc(lower)}?</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
+    ${termCta(lower, first)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
     ${X.example ? `<h2>Example</h2><p>${esc(X.example)}</p>` : ""}${X.mistake ? `<h2>The common mistake</h2><p>${esc(X.mistake)}</p>` : ""}${X.exam ? `<h2>How to use it in an exam</h2><p>${esc(X.exam)}</p>` : ""}
     <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))}), and the meaning shifts a little with the subject` : ""}.</p>
     ${[...byCourse.entries()].slice(0, 6).map(([c, xs]) => { const cd = xs.map(card).find(Boolean); return `<h2>${esc(name)} in ${esc(c.name)}</h2><p>${esc(xs[0].d)}</p><ul>${[...new Map(xs.map((x) => [x.u.id, x])).values()].slice(0, 4).map((x) => `<li><a href="/topics/${c.slug}/${x.u.id}/">${esc(x.u.title)}</a>: ${esc(x.l.title)}</li>`).join("")}</ul>${cd ? `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>` : ""}`; }).join("")}
