@@ -103,6 +103,7 @@ export class LocalStore {
   async listBlocks(fromDay, toDay) { return this.mem.blocks.filter((b) => b.day >= fromDay && b.day <= toDay); }
   async saveBlock(b) { if (b.id) { Object.assign(this.mem.blocks.find((x) => x.id === b.id), b); } else { b = { id: uid(), created_at: now(), done: false, auto: false, ...b }; this.mem.blocks.push(b); } this.save(); return b; }
   async deleteBlock(id) { this.mem.blocks = this.mem.blocks.filter((b) => b.id !== id); this.save(); }
+  async blocksById(ids) { const want = new Set(ids); return this.mem.blocks.filter((b) => want.has(b.id)); }
   // NMC revalidation record (kit/course/revalidation.js)
   async listRevalidation() { return [...(this.mem.revalidation ||= [])]; }
   async saveRevalidation(e) {
@@ -256,9 +257,29 @@ export class CloudStore {
     return rows.map((r) => ({ schema: r.schema, id: r.id, at: r.created_at, site: r.site, subject: r.subject, context: r.context, contextId: r.context_id, question: { id: r.question_id, v: r.question_version, type: r.question_type, d: r.difficulty, objectives: r.objectives || [] }, lesson: r.lesson_id, module: r.module, unit: r.unit_id, response: r.response, score: Number(r.score), correct: r.correct, attempt: r.attempt, confidence: r.confidence, ms: r.ms, misconception: r.misconception, marking: { method: r.marking_method, status: r.marking_status } }));
   }
   async listActivity(sinceDays = 400) { return this.shared(`activity:${sinceDays}`, () => this.q(this.db.from("activity").select("*").gte("at", new Date(Date.now() - sinceDays * 864e5).toISOString()))); }
-  async listBlocks(fromDay, toDay) { return this.q(this.db.from("plan_blocks").select("*").gte("day", fromDay).lte("day", toDay)); }
+  // read in pages, so a plan bigger than the server's row limit comes back whole (an export decides what was deleted
+  // from what's missing, so a short read must never pass for a complete one)
+  // read in pages by position in (day, id) order, each one starting after the last row seen: a page the server caps
+  // short, or a row added or removed elsewhere mid-read, can't make it skip a row; the read ends at an empty page
+  async listBlocks(fromDay, toDay) {
+    const PAGE = 500, out = [];
+    for (let last = null; ;) {
+      let q = this.db.from("plan_blocks").select("*").gte("day", fromDay).lte("day", toDay);
+      if (last) q = q.or(`day.gt.${last.day},and(day.eq.${last.day},id.gt.${last.id})`);
+      const rows = await this.q(q.order("day").order("id").limit(PAGE));
+      if (!rows.length) return out;
+      out.push(...rows); last = rows[rows.length - 1];
+    }
+  }
   async saveBlock(b) { return b.id ? this.q(this.db.from("plan_blocks").update(b).eq("id", b.id).select().single()) : this.q(this.db.from("plan_blocks").insert(b).select().single()); }
   async deleteBlock(id) { await this.q(this.db.from("plan_blocks").delete().eq("id", id)); }
+  // exact rows by id, whatever their day (an export checks each session it is about to cancel this way). One id per
+  // request, so no server row cap can drop a live one from the answer; the list is only the would-be cancellations
+  async blocksById(ids) {
+    const out = [];
+    for (const id of ids) out.push(...await this.q(this.db.from("plan_blocks").select("*").eq("id", id).limit(1)));
+    return out;
+  }
   // NMC revalidation record: one row per entry, the fields in jsonb (revalidation_entries table)
   async listRevalidation() { return (await this.q(this.db.from("revalidation_entries").select("*").order("occurred_on"))).map((r) => ({ ...r.entry, id: r.id, kind: r.kind, date: r.occurred_on })); }
   async saveRevalidation(e) {

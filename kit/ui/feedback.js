@@ -38,6 +38,15 @@ function regionEl() {
  *   onClose({ undone }) when it goes, however it goes }. undo() may return a promise; false means too late, and a
  *   rejection that it failed (the notice stays, to try again)
  */
+/** which notice goes when a new one (`added`) makes too many: the oldest plain one (no Undo, not kept until dealt with);
+ * if there's none, nothing goes until there are more than five, then the oldest that isn't kept until dealt with */
+export function evictFrom(kids, added) {
+  if (kids.length <= 3) return null;
+  const plain = kids.find((x) => !x._sticky && !x._undo && x !== added);
+  if (plain) return plain;
+  return kids.length > 5 ? kids.find((x) => !x._sticky && x !== added) || kids[0] : null;
+}
+
 export function toast(message, opts = {}) {
   if (typeof document === "undefined") return { close() {} };
   const box = regionEl();
@@ -50,7 +59,16 @@ export function toast(message, opts = {}) {
   el.innerHTML = `${ic ? uiIcon(ic) : ""}<span class="gx-tmsg">${html}</span>${opts.undo ? `<button type="button" class="gx-tbtn" data-undo title="Undo (${isMac() ? "⌘" : "Ctrl+"}Z)">${uiIcon("undo")}Undo</button>` : ""}${opts.action ? `<button type="button" class="gx-tbtn" data-act>${esc(opts.action.label)}</button>` : ""}<button type="button" class="gx-tx" aria-label="Dismiss">${uiIcon("close")}</button>`;
   box.append(el);
   // at most three: the oldest goes, closed properly (its Undo stops, and whoever's waiting on it hears it closed)
-  while (box.children.length > 3) { const old = box.firstElementChild; if (old._close) old._close(true); else old.remove(); }
+  // a notice kept until it's dealt with (timeout: Infinity), or one whose Undo is still open, is never the one that
+  // goes while a plainer one can (an Undo the learner may still need isn't pushed out by a passing message)
+  el._sticky = opts.timeout === Infinity; el._undo = Boolean(opts.undo);
+  // past three, the oldest plain notice goes; if there's none, Undos and recoveries stay (up to five at most, then
+  // the oldest of those goes, so the stack can't grow without end)
+  while (box.children.length > 3) {
+    const old = evictFrom([...box.children], el);
+    if (!old) break;
+    if (old._close) old._close(true); else old.remove();
+  }
   notices.unshift({ text: el.querySelector(".gx-tmsg").textContent, tone: opts.tone || "info", t: Date.now() }); notices.length = Math.min(notices.length, 20);
 
   let timer = null, left = opts.timeout ?? (opts.undo || opts.action ? 7000 : 4000), started = Date.now();
@@ -67,8 +85,9 @@ export function toast(message, opts = {}) {
     if (now === true) el.remove(); else { el.classList.add("out"); setTimeout(() => el.remove(), 220); }
   };
   el._close = close;
-  const arm = () => { started = Date.now(); timer = setTimeout(close, left); };
-  const hold = () => { clearTimeout(timer); left = Math.max(1500, left - (Date.now() - started)); };
+  // timeout: Infinity keeps a notice until it's dismissed or acted on (for a recovery the learner mustn't lose)
+  const arm = () => { started = Date.now(); if (left !== Infinity) timer = setTimeout(close, left); };
+  const hold = () => { clearTimeout(timer); if (left !== Infinity) left = Math.max(1500, left - (Date.now() - started)); };
   el.addEventListener("pointerenter", hold); el.addEventListener("pointerleave", arm);
   el.addEventListener("focusin", hold); el.addEventListener("focusout", arm);
   let undone = false, undoing = false;
@@ -80,6 +99,8 @@ export function toast(message, opts = {}) {
     undoing = false;
     if (r === false) { close(); toast("That can't be undone any more.", { key: "gx-undone", timeout: 2600 }); return; }
     if (r === "failed") { toast("Couldn't undo that. Try again.", { tone: "warn", key: "gx-undone", timeout: 2600 }); return; }
+    // "busy": not now, and the undo has said why itself; the notice stays, with nothing added on top
+    if (r === "busy") return;
     undone = true; close();
     toast("Undone", { tone: "ok", key: "gx-undone", timeout: 1800, icon: "undo" });
   };

@@ -209,7 +209,11 @@ export function toBlocks(events, { confirmed = new Map() } = {}) {
 const esc = (s) => String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n");
 const stamp = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
 const local = (day, min) => `${day.replace(/-/g, "")}T${String(Math.floor(min / 60)).padStart(2, "0")}${String(min % 60).padStart(2, "0")}00`;
-export function toICS(blocks, { name = "Gradify plan", now = new Date() } = {}) {
+// every export gives each block the same UID (its id), so opening a newer export updates events instead of adding
+// copies; SEQUENCE rises with time so the newer copy wins; blocks removed since the last export (`cancelled`, their
+// ids) are sent as cancelled events, which Apple Calendar and Outlook remove
+export function toICS(blocks, { name = "Gradify plan", now = new Date(), cancelled = [] } = {}) {
+  const seq = `SEQUENCE:${Math.max(0, Math.floor((now.getTime() - Date.UTC(2026, 0, 1)) / 60000))}`;
   const fold = (l) => (l.length <= 74 ? l : l.match(/.{1,74}/g).join("\r\n "));
   const ev = blocks.filter((b) => !IMPORTED.includes(b.cal)).map((b) => [
     "BEGIN:VEVENT", `UID:${b.id || `${b.day}-${b.start_min}-${b.title}`.replace(/\W+/g, "")}@getgradify.com`, `DTSTAMP:${stamp(now)}`,
@@ -217,6 +221,7 @@ export function toICS(blocks, { name = "Gradify plan", now = new Date() } = {}) 
     b.end_min - b.start_min >= 1440 ? null : `DTEND:${local(b.day, b.end_min)}`,
     `SUMMARY:${esc(b.cal === "exam" ? `Exam: ${b.title}` : b.cal === "deadline" ? `Deadline: ${b.title}` : b.title)}`,
     `DESCRIPTION:${esc(b.auto ? "Planned by Gradify. Open getgradify.com/app.html to start." : "From your Gradify calendar.")}`,
-    "END:VEVENT"].filter(Boolean).map(fold).join("\r\n"));
-  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Gradify//Smart Plan//EN", "CALSCALE:GREGORIAN", `X-WR-CALNAME:${esc(name)}`, ...ev, "END:VCALENDAR"].join("\r\n") + "\r\n";
+    seq, "END:VEVENT"].filter(Boolean).map(fold).join("\r\n"));
+  const gone = cancelled.map((id) => ["BEGIN:VEVENT", `UID:${id}@getgradify.com`, `DTSTAMP:${stamp(now)}`, `DTSTART:${stamp(now)}`, "SUMMARY:Removed from your Gradify plan", "STATUS:CANCELLED", seq, "END:VEVENT"].join("\r\n"));
+  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Gradify//Smart Plan//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", `X-WR-CALNAME:${esc(name)}`, ...ev, ...gone, "END:VCALENDAR"].join("\r\n") + "\r\n";
 }

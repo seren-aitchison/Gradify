@@ -14,7 +14,8 @@ export const INTEL_DEFAULTS = {
 };
 export const intelOf = (learner) => ({ ...INTEL_DEFAULTS, ...(learner?.intel || {}) });
 const isWeekend = (day) => [0, 6].includes(new Date(`${day}T12:00:00`).getDay());
-export const windowsFor = (day, intel) => (isWeekend(day) ? intel.weekend : intel.weekday) || [];
+// a rest day (intel.rest: weekdays, 0 = Sunday) has no study time: Gradify never plans on it, so not every day is filled
+export const windowsFor = (day, intel) => (intel.rest?.includes(new Date(`${day}T12:00:00`).getDay()) ? [] : (isWeekend(day) ? intel.weekend : intel.weekday) || []);
 
 // free intervals: the availability windows, minus anything already in the calendar, minus time already gone
 export function freeIntervals(day, { windows, existing = [], now = Date.now() }) {
@@ -73,7 +74,8 @@ export function planDay({ items = [], day, minutes = 20, intel = INTEL_DEFAULTS,
  */
 export function reschedule({ blocks = [], minutes = 20, intel = INTEL_DEFAULTS, now = Date.now(), horizon = 7 } = {}) {
   const today = dayKey(now), nowMin = minuteOf(now);
-  const missed = blocks.filter((b) => b.auto && !b.done && (b.cal || "study") === "study" && (b.day < today || (b.day === today && b.end_min <= nowMin)) && b.day >= dayKey(now - 7 * DAY));
+  // a session the learner pinned, marked a priority or made part of a routine stays where it is
+  const missed = blocks.filter((b) => b.auto && !b.done && !b.m?.pinned && !b.m?.prio && !b.m?.rule && (b.cal || "study") === "study" && (b.day < today || (b.day === today && b.end_min <= nowMin)) && b.day >= dayKey(now - 7 * DAY));
   const taken = blocks.filter((b) => !missed.includes(b) && b.day >= today);
   const load = (d) => taken.filter((b) => b.day === d && (b.cal || "study") === "study").reduce((a, b) => a + b.end_min - b.start_min, 0);
   const moves = [], unplaced = [];
