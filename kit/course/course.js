@@ -70,7 +70,7 @@ import { mountContextBar } from "../ui/context-bar.js";
 import { mountCourseSwitcher } from "../ui/switcher.js";
 import { attachAccount } from "../data/learner-state.js";
 import { resource as makeResource, rid as makeRid } from "../core/resource.js";
-import { recordMistake, resolveMistake, scheduledFor, unschedule, retitle, mistakes, noteOf, setNote, linksOf, collectionsOf, onConnections } from "../data/links.js";
+import { recordMistake, resolveMistake, scheduledFor, unschedule, retitle, mistakes, noteOf, setNote, linksOf, collectionsOf, onConnections, isBookmarked, setBookmark } from "../data/links.js";
 import { mountQuickDock } from "../ui/quick-dock.js";
 import { mountQuickKeys, reportDialog, sendOrKeep } from "../ui/quick-actions.js";
 import { mountFind } from "../search/find.js";
@@ -872,9 +872,28 @@ export function mountCourse(root, cfg) {
   root.addEventListener("click", (e) => { if (e.target.closest("[data-pal-open]")) { e.preventDefault(); palette.open(); } });
   dock.addEventListener("click", (e) => { if (e.target.closest("[data-ai-open]")) { e.preventDefault(); document.querySelector(".gai-fab")?.click(); } if (e.target.closest("[data-ctx-open]")) ctxBar?.toggle(); });
   // bookmarks (S.marks: + time on, − time off, so the latest change wins across devices) and recently viewed lessons
+  // A course's bookmarks are the learner's Bookmarks folder seen from this course (kit/data/links.js, one folder for
+  // every tool and device); S.marks follows it, for the course's own lists. The course's earlier bookmarks move in once.
   const marked = (id) => (S.marks?.[id] || 0) > 0;
+  function syncMarks() {
+    S.marks ||= {};
+    let changed = false;
+    if (!S.marksMoved) {
+      for (const [id, t] of Object.entries(S.marks)) if (t > 0 && byId[id]?.unit) setBookmark(lessonRes(byId[id]), true);
+      S.marksMoved = true; changed = true;
+    }
+    for (const l of lessons) {
+      const on = isBookmarked(lessonRes(l).rid);
+      if (on !== marked(l.id)) { S.marks[l.id] = on ? Date.now() : -Date.now(); changed = true; }
+    }
+    if (changed) { save(); redrawTree?.(); if (curLesson) paintMark(marked(curLesson.id)); }
+  }
   // a bookmark changes at once and can be undone (no "are you sure?"); the lesson's own button follows
-  function setMark(id, on) { S.marks ||= {}; S.marks[id] = on ? Date.now() : -Date.now(); save(); redrawTree?.(); main.querySelectorAll("[data-mark]").forEach((b) => { b.setAttribute("aria-pressed", String(on)); b.querySelector("svg").outerHTML = ic(on ? "bookmarked" : "bookmark"); const t = b.querySelector("span"); if (t) t.textContent = on ? "Bookmarked" : "Bookmark"; }); }
+  function paintMark(on) { main.querySelectorAll("[data-mark]").forEach((b) => { b.setAttribute("aria-pressed", String(on)); b.querySelector("svg").outerHTML = ic(on ? "bookmarked" : "bookmark"); const t = b.querySelector("span"); if (t) t.textContent = on ? "Bookmarked" : "Bookmark"; }); }
+  function setMark(id, on) { S.marks ||= {}; S.marks[id] = on ? Date.now() : -Date.now(); if (byId[id]?.unit) setBookmark(lessonRes(byId[id]), on); save(); redrawTree?.(); paintMark(on); }
+  // bookmarked or not from anywhere else (the Library, another device, any ••• menu): this course shows it too
+  syncMarks();
+  onConnections(() => syncMarks());
   function toggleMark(id) {
     const on = !marked(id); setMark(id, on);
     toast(`${on ? "Bookmarked" : "Bookmark removed"}: <b>${esc(byId[id].title)}</b>`, { tone: on ? "ok" : undefined, icon: on ? "bookmarked" : null, key: "mark", undo: () => setMark(id, !on) });

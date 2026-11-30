@@ -106,6 +106,19 @@ export const renameCollection = (id, name) => LS.put("collection", id, { ...(LS.
 export function deleteCollection(id) { LS.batch((b) => { b.del("collection", id); for (const e of LS.list("collitem")) if (e.value.cid === id) b.del("collitem", e.key); }); forget(`collection:${id}`); }
 export const addToCollection = (cid, r) => LS.put("collitem", `${cid}|${r.rid}`, { cid, r: summary(r) });
 export const removeFromCollection = (cid, rid) => LS.del("collitem", `${cid}|${rid}`);
+// Bookmarks: one built-in folder (docs/CONVENTIONS.md, 332). Bookmarking anything, a lesson in a course, a notes page,
+// a flashcard set, a question, puts it here, so every bookmark is in one place on every device; a course's own list
+// of bookmarks is this folder seen from that course.
+export const BOOKMARKS = "bookmarks";
+export const isBookmarked = (rid) => Boolean(rid && LS.get("collitem", `${BOOKMARKS}|${rid}`));
+export function setBookmark(r, on) {
+  if (!r?.rid) return false;
+  if (on) {
+    if (!LS.get("collection", BOOKMARKS)) LS.put("collection", BOOKMARKS, { name: "Bookmarks", icon: "bookmarked", builtin: true });
+    addToCollection(BOOKMARKS, r);
+  } else removeFromCollection(BOOKMARKS, r.rid);
+  return on;
+}
 
 export const noteOf = (rid) => LS.get("note", rid)?.text || "";
 export function setNote(r, text) { const t = String(text || "").trim(); if (!t) LS.del("note", r.rid); else LS.put("note", r.rid, { text: t.slice(0, 4000), r: summary(r) }); }

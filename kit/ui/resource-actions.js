@@ -13,7 +13,7 @@ import { uiIcon } from "./icons.js";
 import { openModal, openDrawer } from "./overlay.js";
 import { toast } from "./feedback.js";
 import { pin, pinned, pins, setPins, restoreAt } from "./places.js";
-import { collections, itemsOf, createCollection, addToCollection, removeFromCollection, collectionsOf, noteOf, setNote, schedule, mistakes } from "../data/links.js";
+import { collections, itemsOf, createCollection, addToCollection, removeFromCollection, collectionsOf, noteOf, setNote, schedule, mistakes, isBookmarked, setBookmark } from "../data/links.js";
 import { wireDateShortcuts, wireTimeShortcuts, nextQuarter } from "./forms.js";
 import { tree, folderLabel, tagsOf, setTags, allTags, autoTags, STARTER_TAGS, normTag, placeFor, ownerOf, visibilityOf } from "../data/organise.js";
 import { mountConnections } from "./connections.js";
@@ -23,7 +23,7 @@ import { EXTRA, MENU_KEYS, registerPageMenu } from "./quick-actions.js";
 // has no history of its own and doesn't offer one.
 export const HAS_HISTORY = new Set(["course", "unit", "lesson", "quiz", "test", "spec", "pack", "note", "map", "collection", "screen", "page"]);
 /** the actions a resource's menu offers, in order (pure; tests/links.test.mjs) */
-export const actionsFor = (r, { canSchedule = false, ops = {} } = {}) => ["pin", "save", "tag", "link", ...(canSchedule ? ["schedule"] : []), "note", "share", ...(HAS_HISTORY.has(r?.kind) ? ["history"] : []), ...EXTRA.map(([a]) => a).filter((a) => typeof ops?.[a] === "function")];
+export const actionsFor = (r, { canSchedule = false, ops = {} } = {}) => ["pin", "bookmark", "save", "tag", "link", ...(canSchedule ? ["schedule"] : []), "note", "share", ...(HAS_HISTORY.has(r?.kind) ? ["history"] : []), ...EXTRA.map(([a]) => a).filter((a) => typeof ops?.[a] === "function")];
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 const abs = (href) => { try { return new URL(href, location.href).href; } catch { return href; } };
 
@@ -39,11 +39,12 @@ export function mountResourceActions(host, getRes, { store = null, app = "/app.h
   const acts = () => { const r = getRes(); return r ? actionsFor(r, { canSchedule: Boolean(store), ops: opsNow() }) : []; };
   function paint() {
     const r = getRes(); if (!r) return;
-    const on = pinned(r.href), inCols = collectionsOf(r.rid).length, hasNote = Boolean(noteOf(r.rid)), tags = tagsOf(r.rid);
+    const on = pinned(r.href), marked = isBookmarked(r.rid), inCols = collectionsOf(r.rid).length, hasNote = Boolean(noteOf(r.rid)), tags = tagsOf(r.rid);
     const it = (act, ic, text, sub = "") => `<button type="button" role="menuitem" data-ra="${act}" aria-keyshortcuts="${esc(MENU_KEYS[act] || "")}">${uiIcon(ic)}<span><b>${text}</b>${sub ? `<small>${sub}</small>` : ""}</span>${MENU_KEYS[act] ? `<kbd aria-hidden="true">${esc(MENU_KEYS[act].toUpperCase())}</kbd>` : ""}</button>`;
     // one list of actions for every resource (actionsFor), so every menu offers the same things in the same order
     const ITEM = {
       pin: () => it("pin", on ? "pinned" : "pin", on ? "Unpin" : "Pin", on ? "Pinned to your sidebar and home" : "Keep it in your sidebar and home"),
+      bookmark: () => it("bookmark", marked ? "bookmarked" : "bookmark", marked ? "Remove bookmark" : "Bookmark", marked ? "In your Bookmarks" : "Keep it in your Bookmarks, on every device"),
       save: () => it("save", "inbox", "Save to a folder", inCols ? `In ${inCols} folder${inCols > 1 ? "s" : ""}` : "Keep it with things from any tool"),
       tag: () => it("tag", "flag", "Tags", tags.length ? tags.slice(0, 3).map((t) => `#${esc(t)}`).join(" ") : "Label it: difficult, priority, homework…"),
       link: () => it("link", "link", "Connections", "Link it to notes, flashcards, lessons…"),
@@ -94,6 +95,11 @@ export async function runResourceAction(what, r, { store = null, app = "/app.htm
   if (what === "pin") {
     const x = pin({ href: r.href, title: r.title, sub: r.sub || r.label, kind: r.kind });
     toast({ html: `${x.pinned ? "Pinned" : "Unpinned"} <b>${esc(r.title)}</b>` }, { undo: () => setPins(x.pinned ? pins().filter((p) => p.href !== r.href) : restoreAt(pins(), x.item, x.index)) });
+  } else if (what === "bookmark") {
+    // the same everywhere: at once, with Undo (no "are you sure?")
+    const on = setBookmark(r, !isBookmarked(r.rid));
+    toast({ html: `${on ? "Bookmarked" : "Bookmark removed"}: <b>${esc(r.title)}</b>` }, { tone: on ? "ok" : undefined, key: "bookmark", undo: () => setBookmark(r, !on) });
+    document.dispatchEvent(new CustomEvent("gradify:bookmark", { detail: { rid: r.rid, on } }));
   } else if (what === "save") organiseDialog(r, "folders");
   else if (what === "tag") organiseDialog(r, "tags");
   else if (what === "link") openConnections(r, app);
