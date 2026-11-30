@@ -66,7 +66,7 @@ import { mountAppNav, allScreens, appActions } from "./app-nav.js";
 import { mountQuickDock, startTimer } from "../ui/quick-dock.js";
 import { openModal } from "../ui/overlay.js";
 import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
-import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED } from "../data/learner-state.js";
+import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED, subscribe as subscribeState } from "../data/learner-state.js";
 import { renderCollections, tagDialog } from "./collections-view.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
 import { mountPathwayBar, pathwaysPanel, clearPathways, bindPathways } from "../ui/workflow.js";
@@ -183,6 +183,15 @@ const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, s
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
 mountQuickDock({ app: location.pathname, store: async () => store });
 // "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
+// and when the other device's tabs arrive after Today has drawn (the first sync after opening), Today shows them: it
+// draws again only if that tile would change, not on every tab saved
+let todayAway = null;
+const awayKey = (t) => (t ? `${t.href}|${t.at}` : "");
+subscribeState((kinds) => {
+  if (kinds && !kinds.includes("tab")) return;
+  const name = location.hash.replace(/^#\/?/, "").split(/[/?]/)[0] || "today";
+  if (name === "today" && awayKey(pickUp()) !== awayKey(todayAway)) route();
+});
 document.addEventListener("click", (e) => {
   const a = e.target.closest?.("a.ct-tile[data-ws]"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
   const tab = workspace().tabs.find((t) => t.id === a.dataset.ws); if (!tab) return;
@@ -1317,7 +1326,7 @@ async function renderToday() {
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
       <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${streakDays ? `<span class="g-pts"> · ${streakDays}-day streak</span>` : ""}.` : "Nice to have you here."}</p></div>
       ${heroArt(firstRun ? "path" : streakDays ? "streak" : "cards", { cls: "today-art" })}</div>
-    ${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), away: pickUp(), here: thisDevice(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}
+    ${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), away: (todayAway = pickUp()), here: thisDevice(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}
     ${microHtml(s)}
     ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}

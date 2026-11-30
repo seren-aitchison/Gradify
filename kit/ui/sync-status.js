@@ -23,9 +23,13 @@ export function mountSyncStatus(host, { where = "beforeend" } = {}) {
   // isn't going to the account, the way to change that is one tap away
   let last = null;
   el.addEventListener("click", () => {
+    // say what was showing when it was tapped; syncNow() turns it to "Saving…" at once, unless it finds the device
+    // offline, which is worth saying instead
+    const shown = last;
     syncNow();
-    if (!last) return;
-    const l = syncLabel(last), away = last.state === "local" || last.state === "signed-out";
+    const said = last?.state === "offline" ? last : shown;
+    if (!said) return;
+    const l = syncLabel(said), away = said.state === "local" || said.state === "signed-out";
     toast(l.title || l.text, { key: "gx-sync", tone: l.tone === "warn" ? "warn" : "info", ...(away ? { action: { label: "Account", run: () => { location.href = `${location.pathname.endsWith("app.html") ? "" : "/app.html"}#/account`; } } } : {}) });
   });
   return onSyncStatus((s) => {

@@ -35,18 +35,21 @@ test("work is offered from another device only when that device used it last, an
 
 test("the page is put back at the same share of its length on a different kind of device", () => {
   assert.equal(restoreY({ y: 900, f: 0.5, on: "phone" }, { here: "computer", max: 3000 }), 1500);
-  assert.equal(restoreY({ y: 900, f: 0.5, on: "computer" }, { here: "computer", max: 3000 }), 900);   // same kind: the pixels
+  assert.equal(restoreY({ y: 900, f: 0.5, on: "computer" }, { here: "computer", max: 3000 }), 900);   // an older record, same kind: the pixels
+  // with the width it was read at: two phones of different widths go by the share, the same width by the pixels
+  assert.equal(restoreY({ y: 900, f: 0.5, on: "phone", w: 390 }, { here: "phone", w: 430, max: 3000 }), 1500);
+  assert.equal(restoreY({ y: 900, f: 0.5, on: "phone", w: 390 }, { here: "computer", w: 390, max: 3000 }), 900);
   assert.equal(restoreY({ y: 900 }, { here: "phone", max: 3000 }), 900);   // saved before fractions were kept
   assert.equal(restoreY(null, { here: "phone", max: 3000 }), 0);
 });
 
 test("scrolling keeps the share of the page and the device; opening the same place keeps them", () => {
   let ws = openTab({ tabs: [] }, { href: "/a#/lesson/x", title: "X", kind: "lesson", scope: "/a", on: "phone" }, { now: 1 });
-  ws = noteScroll(ws, 820.4, { f: 0.41234, on: "phone" });
-  assert.deepEqual([ws.tabs[0].y, ws.tabs[0].f, ws.tabs[0].on], [820, 0.412, "phone"]);
+  ws = noteScroll(ws, 820.4, { f: 0.41234, on: "phone", w: 390.4 });
+  assert.deepEqual([ws.tabs[0].y, ws.tabs[0].f, ws.tabs[0].on, ws.tabs[0].w], [820, 0.412, "phone", 390]);
   assert.equal(noteScroll(ws, 10, { f: 7 }).tabs[0].f, 1);   // clamped
   const again = openTab(ws, { href: "/a#/lesson/x", title: "X", kind: "lesson", scope: "/a" }, { now: 2 });
-  assert.deepEqual([again.tabs[0].y, again.tabs[0].f, again.tabs[0].on], [820, 0.412, "phone"]);
+  assert.deepEqual([again.tabs[0].y, again.tabs[0].f, again.tabs[0].on, again.tabs[0].w], [820, 0.412, "phone", 390]);
   const moved = openTab(ws, { href: "/a#/lesson/y", title: "Y", kind: "lesson", scope: "/a", on: "computer" }, { now: 3 });
   assert.deepEqual([moved.tabs[0].y, moved.tabs[0].f, moved.tabs[0].on], [0, undefined, "computer"]);
 });

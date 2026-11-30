@@ -63,7 +63,12 @@ export function mountResponsive() {
   let queued = new Set(), timer = 0;
   const flush = () => { timer = 0; const q = queued; queued = new Set(); q.forEach(fitAll); };
   new MutationObserver((recs) => {
-    for (const r of recs) for (const n of r.addedNodes) if (n.nodeType === 1 && (n.localName === "table" || n.querySelector?.("table"))) queued.add(n);
+    for (const r of recs) for (const n of r.addedNodes) {
+      if (n.nodeType !== 1) continue;
+      if (n.localName === "table" || n.querySelector?.("table")) queued.add(n);
+      const host = n.parentElement?.closest?.("table");   // a row or cell added to a table that already fitted
+      if (host) queued.add(host);
+    }
     if (queued.size && !timer) timer = setTimeout(flush, 200);
   }).observe(document.documentElement, { childList: true, subtree: true });
   let rt = 0;
