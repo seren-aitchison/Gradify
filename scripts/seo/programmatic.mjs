@@ -66,15 +66,18 @@ function mindMap(c, u) {
   <details class="mm-outline"><summary>The mind map as an outline</summary><ul><li><b>${esc(u.title)}</b><ul>${[...groups.entries()].map(([name, ls]) => `<li>${esc(name)}${ls.length > 1 || ls[0] !== name ? `<ul>${ls.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}</li>`).join("")}</ul></li></ul></details>`;
 }
 
+let SHARED_UNIT_TITLES = new Set();
 function unitPage(c, u) {
   const cards = u.lessons.reduce((s, l) => s + l.cards.length, 0), sample = sampleCards(u);
   const terms = u.lessons.flatMap((l) => l.terms.slice(0, 1)).slice(0, 14);
   const modules = [...new Set(u.lessons.map((l) => l.module).filter(Boolean))];
   const i = c.units.indexOf(u), prev = c.units[i - 1], next = c.units[i + 1];
   const thin = u.lessons.length < MIN_LESSONS || unitWords(u) < MIN_WORDS;
-  // the subject always stays in the title, so units with the same name in two courses never share one
-  // search wording (scripts/seo/serp.mjs): "<topic> revision notes", "<subject> flashcards", "quiz"
-  const title = [`${u.title}: ${c.name} Revision Notes and Flashcards`, `${u.title}: ${c.name} Revision Notes and Quiz`, `${u.title}: ${c.name} Revision Notes`, `${u.title}: ${c.name} Revision`, `${u.title} · ${c.name}`].find((t) => t.length <= 60) || `${u.title.slice(0, 56 - c.name.length).replace(/\s+\S*$/, "")}… · ${c.name}`;
+  // search wording (scripts/seo/serp.mjs): "<topic> revision notes", "flashcards", "quiz". The subject goes in only
+  // when another course has a unit with the same name, so titles never repeat it ("Foundations of Biology: Biology…")
+  // and never share one; "flashcards" only when the unit has some
+  const T = u.title, S = SHARED_UNIT_TITLES.has(T.toLowerCase()) ? ` (${c.name})` : "";
+  const title = firstFit([...(cards ? [`${T}${S}: Revision Notes, Flashcards and Quiz`, `${T}${S}: Free Revision Notes and Flashcards`, `${T}${S}: Revision Notes and Flashcards`] : []), `${T}${S}: Free Revision Notes and Quiz`, `${T}${S}: Revision Notes and Quiz`, `${T}${S}: Revision Notes`, `${T}${S} Revision`, `${T.slice(0, 56 - S.length).replace(/\s+\S*$/, "")}…${S}`]);
   const q = qualPhrase(c.slug, c.name);
   const who = audience(c.site);
   const description = [`${u.title} revision notes${q ? ` for ${q}` : who ? ` for ${who}` : ""}: ${plural(u.lessons.length, "lesson")}, key terms, ${cards || "practice"} flashcards and a quiz with answers. Free; try five sample cards now.`,
@@ -147,7 +150,8 @@ function unitPage(c, u) {
 function courseHubTitle(c) {
   const q = qualPhrase(c.slug, c.name);
   const qt = qualTitle(c.slug);
-  return firstFit([...(q ? [`${c.name} Revision Notes for ${titleCase(q)}`, `${c.name} Revision Notes: ${qt}`] : []), `${c.name} Revision Notes: Free Topics and Flashcards · Gradify`, `${c.name} Revision Notes: Free Topics and Flashcards`, `${c.name} Revision Notes and Flashcards`]);
+  const inName = (x) => c.name.toLowerCase().includes(String(x).toLowerCase());
+  return firstFit([...(q && !inName(q) ? [`${c.name} Revision Notes for ${titleCase(q)}`, `${c.name} Revision Notes: ${qt}`] : []), `${c.name} Revision Notes: Free Topics and Flashcards · Gradify`, `${c.name} Revision Notes: Free Topics and Flashcards`, `${c.name} Revision Notes and Flashcards`]);
 }
 function courseHubDesc(c, lessons) {
   const q = qualPhrase(c.slug, c.name), who = audience(c.site);
@@ -360,6 +364,9 @@ export async function programmaticPages() {
   for (const c of all) { c.hasQ = qItems(c).length >= 8; c.hasTraps = trapItems(c).length >= 6; }
   const terms = termIndex(all); for (const c of all) c.terms = terms;
   crossLinks(all);
+  // unit names used by more than one course keep their subject in the title (unitPage)
+  const seen = new Map(); for (const c of all) for (const t of new Set(c.units.map((u) => u.title.toLowerCase()))) seen.set(t, (seen.get(t) || 0) + 1);
+  SHARED_UNIT_TITLES = new Set([...seen].filter(([, n]) => n > 1).map(([t]) => t));
   for (const e of terms.values()) pages.push(termPage(e, terms));
   pages.push(termsHub(terms));
   pages.push(researchPage(all, terms));

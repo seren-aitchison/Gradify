@@ -122,7 +122,7 @@ export const TOOLS = [
   },
   {
     slug: "weighted-grade-calculator", name: "Weighted grade calculator", line: "Your module average from assessments of different weights.",
-    title: "Weighted Grade Calculator for Modules and Courses · Free · Gradify",
+    title: "Weighted Grade Calculator: Work Out Your Module Mark",
     description: "Free weighted grade calculator: add each assessment's score and weight to see your current module average, the marks banked so far, and how much is left to play for.",
     body: () => `<h1>Weighted grade calculator</h1>
     <p class="answer">Add each assessment's score and its weight. Your weighted average is the sum of score × weight, divided by the total weight you've entered.</p>
@@ -163,7 +163,7 @@ export const TOOLS = [
   },
   {
     slug: "spaced-repetition-schedule", name: "Spaced repetition schedule generator", line: "Review dates for any topic, as a calendar file.",
-    title: "Spaced Repetition Schedule Generator (with Calendar File) · Gradify",
+    title: "Spaced Repetition Schedule: When to Review (Free Tool)",
     description: "Free spaced repetition schedule: enter when you learn a topic and your exam date, get review dates at 1, 3, 7, 14 and 30 days, and download them to your calendar.",
     body: () => `<h1>Spaced repetition schedule generator</h1>
     <p class="answer">Pick the day you first learn a topic and your exam date. You get review dates at expanding gaps (1, 3, 7, 14, 30 and 60 days) plus the day before the exam, as a list or a calendar file.</p>
