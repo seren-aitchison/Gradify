@@ -191,3 +191,11 @@ test("a tab that reads the record mid-sign-out (after the first marker, before t
   LS.reload();
   assert.equal(LS.list("life").length, 0, "Life stays forgotten"); assert.equal(LS.get("pin", "/y").title, "Y");
 });
+
+test("if the closing marker can't be written, sign-out stops (a tab caught between could still write Life back)", () => {
+  fresh();
+  LS.put("life", "r5", { id: "r5", title: "Prescription" });
+  const set0 = globalThis.localStorage.setItem; let n = 0;
+  globalThis.localStorage.setItem = (k, v) => { if (k === "gradify.state.forgot" && ++n === 2) throw new Error("quota"); return set0(k, v); };
+  try { assert.throws(() => LS.forgetLocal("life"), /Couldn't clear/); } finally { globalThis.localStorage.setItem = set0; }
+});

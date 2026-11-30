@@ -185,7 +185,9 @@ export function forgetLocal(kind) {
   }
   // and a second marker once it's done: a tab that read the record between the two (old copy, first marker) sees a
   // different marker when it next saves, so it drops its copy too
-  write(FORGOT, { kind, at: stamp(), done: true }); seenForgot = JSON.stringify(read(FORGOT, null));
+  // (if it can't be written, a tab caught between could still write its copy back: sign-out stops, as for a failed clear)
+  if (!write(FORGOT, { kind, at: stamp(), done: true })) throw new Error("Couldn't clear this browser's copy");
+  seenForgot = JSON.stringify(read(FORGOT, null));
   if (n) emit([kind]);
   return n;
 }
