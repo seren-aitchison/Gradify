@@ -66,7 +66,7 @@ function mindMap(c, u) {
   <details class="mm-outline"><summary>The mind map as an outline</summary><ul><li><b>${esc(u.title)}</b><ul>${[...groups.entries()].map(([name, ls]) => `<li>${esc(name)}${ls.length > 1 || ls[0] !== name ? `<ul>${ls.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}</li>`).join("")}</ul></li></ul></details>`;
 }
 
-let SHARED_UNIT_TITLES = new Set();
+let SHARED_UNIT_TITLES = new Set(), SHARED_PLAN_NAMES = new Set();
 function unitPage(c, u) {
   const cards = u.lessons.reduce((s, l) => s + l.cards.length, 0), sample = sampleCards(u);
   const terms = u.lessons.flatMap((l) => l.terms.slice(0, 1)).slice(0, 14);
@@ -124,7 +124,7 @@ function unitPage(c, u) {
       <span class="topic-msg" role="status" aria-live="polite"></span>
     </div>
     ${toc([["glance", "Key terms"], ["cards", "Flashcards"], ["quiz", "Quiz"], ["drill", "60-second drill"], ["map", "Mind map"], ["lessons", "Lessons"], ["check-in", "Check-in"]])}
-    ${glance.length ? `<section class="glance" id="glance"><h2>Key terms and formulas at a glance</h2><dl>${glance.slice(0, 12).map(([t, d]) => `<div><dt>${esc(t)}</dt>${d ? `<dd>${esc(d)}</dd>` : ""}<button type="button" class="mini no-print" data-copy="${esc(d ? `${t}: ${d}` : t)}" aria-label="Copy ${esc(t)}">Copy</button></div>`).join("")}</dl></section>` : ""}
+    ${glance.length ? `<section class="glance" id="glance"><h2>Key terms and formulas at a glance</h2><dl>${glance.slice(0, 12).map(([t, d]) => { const ge = c.terms?.get(termKey(t)); return `<div><dt>${ge?.indexed ? `<a href="/terms/${ge.slug}/">${esc(t)}</a>` : esc(t)}</dt>${d ? `<dd>${esc(d)}</dd>` : ""}<button type="button" class="mini no-print" data-copy="${esc(d ? `${t}: ${d}` : t)}" aria-label="Copy ${esc(t)}">Copy</button></div>`; }).join("")}</dl></section>` : ""}
     ${sample.length ? `<section id="cards"><h2>Five sample flashcards</h2><p>Answer each from memory, then open it to check. Still foggy? Each card has the plain-English version.</p>${sample.map((s, k) => `<details class="flash" id="card-${k + 1}"><summary>${inline(s.q)}</summary><p>${inline(s.a)} <a href="${at(s.lesson)}">From “${esc(s.lesson.title)}” →</a></p>${s.lesson.lead ? `<p class="plain"><b>In plain English:</b> ${esc(firstSentence(s.lesson.lead))}${s.lesson.keys[0] ? ` <b>Key idea:</b> ${esc(plain(s.lesson.keys[0]))}` : ""}</p>` : ""}</details>`).join("")}</section>` : ""}
     ${mcq.length ? `<section class="quiz" id="quiz"><h2>Quick quiz: test yourself on ${esc(u.title)}</h2><p>${mcq.length} questions from the course, from foundation recall to stretch. Pick an answer, then say whether you knew it or guessed.</p><div class="quiz-live" hidden></div><ol class="quiz-static">${mcq.map((m) => `<li><b>${inline(m.q)}</b> <small>(${LEVEL[m.d][1]})</small><details><summary>Show the answer</summary><p>${inline(m.right)}.${m.why ? ` ${inline(m.why)}` : ""}</p></details></li>`).join("")}</ol></section>` : ""}
     ${drill.length >= 5 ? `<section id="drill"><h2>60-second rapid recall drill</h2><p>Race the clock through ${drill.length} cards. Press <kbd>Space</kbd> to flip, then <kbd>1</kbd> if you got it or <kbd>2</kbd> if you didn't.</p><div class="drill" data-drill><button type="button" class="btn btn-primary" data-drill-start><span>Start the drill</span></button></div></section>` : ""}
@@ -134,6 +134,10 @@ function unitPage(c, u) {
     <section id="lessons"><h2>Lessons in this ${esc(c.unitWord.toLowerCase())}</h2>
     <ol>${u.lessons.map((l) => `<li><a href="${at(l)}"><b>${esc(l.title)}</b></a>${l.lead ? `<br>${esc(firstSentence(l.lead))}` : ""}</li>`).join("")}</ol></section>
     ${terms.length ? `<h2>Key terms</h2><dl>${terms.map(([t, d]) => { const e = c.terms?.get(termKey(t)); return `<dt>${e?.indexed ? `<a href="/terms/${e.slug}/">${inline(t)}</a>` : inline(t)}</dt><dd>${inline(d)}</dd>`; }).join("")}</dl>` : ""}
+    ${(() => { // every key term in the topic's lessons that has its own page, not just the first of each lesson
+      const shown = new Set(terms.map(([t]) => termKey(t))), all = [...new Map(u.lessons.flatMap((l) => l.terms).map(([t]) => [termKey(t), c.terms?.get(termKey(t))]).filter(([k, e]) => e?.indexed && !shown.has(k))).values()].slice(0, 24);
+      return all.length ? `<section class="related" aria-label="All key terms in ${esc(u.title)}"><h2>All key terms in this topic</h2><ul class="cards">${all.map((e) => `<li><a href="/terms/${e.slug}/">${esc(titleCase(e.name))}</a></li>`).join("")}</ul></section>` : "";
+    })()}
     ${u.cross?.length ? `<h2>The same ideas in other subjects</h2><ul class="cards">${u.cross.map((r) => `<li><a href="/topics/${r.c.slug}/${r.u.id}/">${esc(r.u.title)}</a><span>${esc(r.c.name)} · shares ${r.terms.slice(0, 3).map((k) => esc(c.terms?.get(k)?.name || k)).join(", ")}</span></li>`).join("")}</ul>` : ""}
     ${paa.html}
     ${prereq.length ? `<h2>Check these first</h2><p>This ${esc(c.unitWord.toLowerCase())} builds on:</p><ul>${prereq.map((t) => { const hit = allLessons.get(t); return `<li>${hit ? `<a href="/topics/${c.slug}/${hit.unit.id}/">${esc(t)}</a> <small>(${esc(hit.unit.title)})</small>` : esc(t)}</li>`; }).join("")}</ul>` : ""}
@@ -203,8 +207,12 @@ function planPage(c, p) {
   const plan = []; let wk = 1, load = 0;
   for (const u of units) { let left = u.count; while (left > 0) { const take = Math.min(left, perWeek - load); (plan[wk - 1] ||= []).push(`${u.title}${take < u.count ? ` (${take} lessons)` : ""}`); left -= take; load += take; if (load >= perWeek) { wk++; load = 0; } } }
   const fam = familyOf(c.slug), tips = TIPS[fam];
-  const named = p.name.toLowerCase().includes(c.name.toLowerCase().split(" ")[0]) ? p.name : `${c.name}: ${p.name}`;
-  const title = [`${named} Study Plan: ${weeks}-Week Timetable · Gradify`, `${named} Study Plan (${weeks} Weeks)`, `${named} Study Plan`, named].find((t) => t.length <= 60) || `${named.slice(0, 57)}…`;
+  // title case ("A level" → "A Level"), "revision timetable" (searched alongside "study plan"), and the plan's own name
+  // without its course when no other course has a plan with that name, rather than cutting it off
+  const P = titleCase(p.name).replace(/\bA level\b/i, "A Level"), own = p.name.toLowerCase().includes(c.name.toLowerCase().split(" ")[0]);
+  const named = own ? P : `${c.name}: ${P}`, alone = !own && !SHARED_PLAN_NAMES.has(p.name.toLowerCase()) ? P : null;
+  const title = firstFit([`${named} Study Plan: Free ${weeks}-Week Revision Timetable`, `${named} Study Plan: ${weeks}-Week Revision Timetable`, `${named} Revision Timetable (${weeks} Weeks)`, `${named} Study Plan (${weeks} Weeks)`, `${named} Study Plan`,
+    ...(alone ? [`${alone} Study Plan: ${weeks}-Week Revision Timetable`, `${alone} Study Plan (${weeks} Weeks)`, `${alone} Study Plan`] : []), named.length <= 60 ? named : `${named.slice(0, 57).replace(/\s+\S*$/, "")}…`]);
   const description = `A free ${weeks}-week ${p.name} study plan: ${plural(total, "lesson")} across ${plural(units.length, "topic")} in order, with flashcards and practice questions, and revision tips for ${c.name}.`;
   return {
     path: `study-plan/${c.slug}-${p.id}/index.html`, title, description, noindex: thin, updated: "2026-11-23", crumbs: [["Study plans", "study-plan/"], [p.name, `study-plan/${c.slug}-${p.id}/`]],
@@ -367,6 +375,8 @@ export async function programmaticPages() {
   // unit names used by more than one course keep their subject in the title (unitPage)
   const seen = new Map(); for (const c of all) for (const t of new Set(c.units.map((u) => u.title.toLowerCase()))) seen.set(t, (seen.get(t) || 0) + 1);
   SHARED_UNIT_TITLES = new Set([...seen].filter(([, n]) => n > 1).map(([t]) => t));
+  const seenPlans = new Map(); for (const c of all) for (const t of new Set((c.paths || []).map((p) => p.name.toLowerCase()))) seenPlans.set(t, (seenPlans.get(t) || 0) + 1);
+  SHARED_PLAN_NAMES = new Set([...seenPlans].filter(([, n]) => n > 1).map(([t]) => t));
   for (const e of terms.values()) pages.push(termPage(e, terms));
   pages.push(termsHub(terms));
   pages.push(researchPage(all, terms));
@@ -380,7 +390,7 @@ export async function programmaticPages() {
   // drop plan links to plans that weren't made (a path with no lessons)
   const made = new Set(pages.map((p) => p.path.replace(/index\.html$/, "")));
   for (const pg of pages) pg.body = pg.body.replace(/<li><a href="\/(study-plan\/[^"]+)">[\s\S]*?<\/li>/g, (m, h) => (made.has(h) ? m : ""));
-  const hub = (folder, name, has, line) => ({ path: `${folder}/index.html`, ogType: "website", crumbs: [[name, `${folder}/`]], title: `${name}: Free, by Subject · Gradify`,
+  const hub = (folder, name, has, line) => ({ path: `${folder}/index.html`, ogType: "website", crumbs: [[name, `${folder}/`]], title: { questions: "Free Practice Questions With Answers, by Subject", "exam-traps": "Common Exam Mistakes by Subject and How to Avoid Them" }[folder] || `${name}: Free, by Subject · Gradify`,
     description: `Free ${name.toLowerCase()} for ${all.filter(has).length} subjects, from GCSE and A level to university, taken from Gradify's course notes.`,
     body: `<h1>${name}</h1><p class="lead">${line}</p><ul class="cards">${all.filter(has).map((c) => `<li><a href="/${folder}/${c.slug}/">${esc(c.name)}</a><span>${esc(c.site)}</span></li>`).join("")}</ul>` });
   pages.push(hub("questions", "Practice questions", (c) => c.hasQ, "Practice questions with answers and explanations, from foundation recall to stretch. Answer first, then reveal."));

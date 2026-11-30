@@ -8,7 +8,7 @@
   "Become a Gradify Campus Ambassador: share a free study tool with your course and societies, get free Gradify Pro, an official title for your CV and…"
  ],
  "app.html": [
-  "Gradify app: turn your notes into checked flashcards",
+  "Gradify App: Make Flashcards From Your Notes (Free)",
   "Bring your notes into Gradify. Turn them into flashcards you can trust, revise them, and see your progress."
  ],
  "artgradify/course/index.html": [
@@ -140,7 +140,7 @@
   "Revise engineering maths, statics, dynamics, materials and systems with worked problems, flashcards and quizzes in a free engineering course."
  ],
  "explore.html": [
-  "Explore · Gradify",
+  "Explore 30+ Free Courses and Every Topic · Gradify",
   "Browse every Gradify course: chapters, topics and lessons, with estimated study time and your progress. Open anything."
  ],
  "features/3d-visuals-on-demand/index.html": [
@@ -304,35 +304,35 @@
   "Revise double entry, financial statements, valuation and corporate finance with worked problems, flashcards and quizzes in a free accounting course."
  ],
  "glossary/active-recall/index.html": [
-  "What Is Active recall? Definition and How to Use It",
+  "What Is Active Recall? Definition and How to Use It",
   "Active recall is studying by retrieving information from memory, for example answering a flashcard or writing what you know on a blank page, instead of re-"
  ],
  "glossary/cornell-notes/index.html": [
-  "What Is Cornell notes? Definition and How to Use It",
+  "What Are Cornell Notes? Definition and How to Use It",
   "Cornell notes divide a page into a wide notes column, a narrow cue column for questions or keywords, and a summary at the bottom."
  ],
  "glossary/desirable-difficulties/index.html": [
-  "What Is Desirable difficulties? Definition and How to Use It",
+  "What Are Desirable Difficulties? Definition",
   "Desirable difficulties are study conditions that make learning feel harder in the moment but improve long-term memory, such as testing, spacing and interle"
  ],
  "glossary/dual-coding/index.html": [
-  "What Is Dual coding? Definition and How to Use It · Gradify",
+  "What Is Dual Coding? Definition and How to Use It",
   "Dual coding is combining words with visuals, such as diagrams, timelines and mind maps, so the same idea is stored both verbally and visually."
  ],
  "glossary/elaborative-interrogation/index.html": [
-  "What Is Elaborative interrogation? Definition and How to Use",
+  "What Is Elaborative Interrogation? Definition",
   "Elaborative interrogation is asking yourself why and how a fact is true, and answering from what you already know."
  ],
  "glossary/feynman-technique/index.html": [
-  "What Is Feynman technique? Definition and How to Use It",
+  "What Is the Feynman Technique? Definition and How to Use It",
   "The Feynman technique is learning by explaining a topic in simple words, as if teaching a beginner, then going back to the source wherever the explanation"
  ],
  "glossary/forgetting-curve/index.html": [
-  "What Is Forgetting curve? Definition and How to Use It",
+  "What Is the Forgetting Curve? Definition and How to Use It",
   "The forgetting curve shows how quickly memory fades after learning: steeply in the first hours and days, then more slowly."
  ],
  "glossary/fsrs/index.html": [
-  "What Is FSRS? Definition and How to Use It · Gradify",
+  "What Is FSRS? Definition and How to Use It",
   "FSRS is an open-source spaced repetition algorithm that predicts how likely you are to remember each card and schedules the next review for when that chanc"
  ],
  "glossary/index.html": [
@@ -340,11 +340,11 @@
   "Active recall, spaced repetition, the forgetting curve, the Leitner system, interleaving, FSRS and more: learning science terms explained in plain English."
  ],
  "glossary/interleaving/index.html": [
-  "What Is Interleaving? Definition and How to Use It · Gradify",
+  "What Is Interleaving? Definition and How to Use It",
   "Interleaving is mixing different topics or problem types in one study session (A, B, C, A, C, B) instead of practising one type at a time (A, A, A, B, B, B"
  ],
  "glossary/leitner-system/index.html": [
-  "What Is Leitner system? Definition and How to Use It",
+  "What Is the Leitner System? Definition and How to Use It",
   "The Leitner system is a paper flashcard method using numbered boxes: a card you answer correctly moves up a box and is reviewed less often; a card you miss"
  ],
  "glossary/metacognition/index.html": [
@@ -352,19 +352,19 @@
   "Metacognition is thinking about your own thinking: judging what you know, planning how to learn and checking whether it's working."
  ],
  "glossary/pomodoro-technique/index.html": [
-  "What Is Pomodoro technique? Definition and How to Use It",
+  "What Is the Pomodoro Technique? Definition and How to Use It",
   "The Pomodoro technique is working in focused 25-minute blocks with a 5-minute break after each, and a longer break after four."
  ],
  "glossary/retrieval-practice/index.html": [
-  "What Is Retrieval practice? Definition and How to Use It",
+  "What Is Retrieval Practice? Definition and How to Use It",
   "Retrieval practice is the research term for learning by recalling information, also called the testing effect: being tested on material improves later memo"
  ],
  "glossary/spaced-repetition/index.html": [
-  "What Is Spaced repetition? Definition and How to Use It",
+  "What Is Spaced Repetition? Definition and How to Use It",
   "Spaced repetition is reviewing material at increasing intervals, such as after 1, 3, 7 and 14 days, timed so each review comes just before you'd forget."
  ],
  "glossary/spacing-effect/index.html": [
-  "What Is Spacing effect? Definition and How to Use It",
+  "What Is the Spacing Effect? Definition and How to Use It",
   "The spacing effect is the finding that we remember more when study is spread over several sessions than when the same time is spent in one block (cramming)"
  ],
  "guides/active-recall-for-science/index.html": [
@@ -452,7 +452,7 @@
   "How multiple-choice distractors are built: true statements that don't answer the question, reversed cause and effect, absolutes like always or never, and…"
  ],
  "guides/medicinal-chemistry-labs-survival/index.html": [
-  "First-Year Medicinal Chemistry and Pharmacology Labs",
+  "Medicinal Chemistry Labs: A First-Year Survival Guide",
   "How to survive first-year medicinal chemistry and pharmacology labs: pre-lab prep, lab books, calculations, write-ups and revising mechanisms and drug…"
  ],
  "guides/notion-study-template/index.html": [
@@ -512,7 +512,7 @@
   "Revise British, European and world history from medieval Britain to the modern world, with sources, interpretations, flashcards and essay practice."
  ],
  "index.html": [
-  "Gradify · Turn your notes into flashcards, free",
+  "Gradify: Free Flashcard Maker From Your Notes, Checked",
   "Upload your notes and Gradify turns them into flashcards checked against what you wrote, then schedules your revision around your exam. Free, no card."
  ],
  "internshipgradify/course/index.html": [
@@ -532,7 +532,7 @@
   "Learn how markets, asset classes, portfolios, valuation and risk work in a free investing course, with calculators. Education, not financial advice."
  ],
  "journey.html": [
-  "Your learning journey · Gradify",
+  "Your Learning Journey: Progress and Next Steps · Gradify",
   "Your Gradify level, streak, daily goal, quests, achievements and progress in every subject, in one place."
  ],
  "juniorgradify/course/index.html": [
@@ -636,7 +636,7 @@
   "Plan your dissertation, organise your reading and turn papers into flashcards, with a free course on research questions, design, methods and writing up."
  ],
  "pricing.html": [
-  "Pricing · Gradify",
+  "Gradify Pricing: Free, Pro and Ultra Plans Compared",
   "Every Gradify course, lesson, lab and quiz is free. Gradify Pro organises and manages your learning for £10 a month. Gradify Ultra adds Gradify AI."
  ],
  "privacy.html": [
@@ -660,7 +660,7 @@
   "Revise cognitive, biological and social psychology, research methods and statistics with interactive experiments, flashcards and quizzes. Free."
  ],
  "quality.html": [
-  "Quality and coverage · Gradify",
+  "How Gradify Checks Its Lessons: Quality and Coverage",
   "How Gradify holds its lessons to account: the Quality Constitution, an audit of every lesson on nine dimensions, and the qualifications it can honestly claim."
  ],
  "scigradify/biology/index.html": [
@@ -700,15 +700,15 @@
   "Revise functional anatomy, exercise physiology, energy systems, training principles and coaching with a free sport science course and a 3D body view."
  ],
  "templates/7-day-exam-plan/index.html": [
-  "7-day active recall exam plan (Free Printable PDF) · Gradify",
+  "7-Day Active Recall Exam Plan: Free Printable PDF Template",
   "A day-by-day plan for the last week before an exam: what to recall, when to do past papers, and how to protect sleep."
  ],
  "templates/active-recall-tracker/index.html": [
-  "Active recall tracker (Free Printable PDF) · Gradify",
+  "Active Recall Tracker: Free Printable PDF Template",
   "Track each topic's recall sessions over spaced days: tick when you can recall it from a blank page, and see what needs another round."
  ],
  "templates/cornell-notes/index.html": [
-  "Cornell notes template (Free Printable PDF) · Gradify",
+  "Cornell Notes Template: Free Printable PDF",
   "A printable Cornell notes page: a cue column for questions, a notes column and a summary box, for turning lecture notes into a self-test."
  ],
  "templates/index.html": [
@@ -716,7 +716,7 @@
   "Free printable revision templates: weekly revision timetable, Cornell notes, active recall tracker and a 7-day exam plan. Print or save as PDF."
  ],
  "templates/revision-timetable/index.html": [
-  "Weekly revision timetable (Free Printable PDF) · Gradify",
+  "Weekly Revision Timetable: Free Printable PDF Template",
   "A one-week revision timetable to print: morning, afternoon and evening blocks for each day, with space for due reviews."
  ],
  "terms.html": [
