@@ -109,9 +109,11 @@ export const pickUp = () => awayTab(LS.list("tab"), LS.deviceId());
 /** go to a tab: where it was, put back at its scroll position once the page has drawn (see arrived) */
 export function switchTo(tab) {
   if (!tab) return;
-  saveWs(noteScroll(workspace(), scrollY, scrolled()));
+  // the page being left keeps its place, if it's the active tab (after closing the active tab, the neighbour that took
+  // over isn't the page on screen, and mustn't be given its position)
+  const ws = workspace(), here = `${location.pathname}${location.hash}`;
+  if (ws.tabs.find((t) => t.id === ws.active)?.href === here) saveWs(noteScroll(ws, scrollY, scrolled()));
   writeJson(RESTORE, { href: tab.href, y: tab.y || 0, f: tab.f ?? null, on: tab.on || null, w: tab.w || null }, session());
-  const here = `${location.pathname}${location.hash}`;
   const [path, hash = ""] = tab.href.split("#");
   if (tab.href === here) { scrollTo({ top: restoreY(tab, { here: thisDevice(), w: innerWidth, max: document.documentElement.scrollHeight - innerHeight }), behavior: "instant" }); writeJson(RESTORE, null, session()); return; }
   if (path === location.pathname) location.hash = hash; else location.href = tab.href;
