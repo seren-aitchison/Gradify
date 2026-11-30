@@ -181,3 +181,15 @@ test("an exported session moved far ahead is still read, so it isn't cancelled",
   assert.equal(lo, "2026-02-25");
   assert.deepEqual(syncStatus(read, exp, today).removed, []);
 });
+
+test("a routine isn't expanded again over an unlinked copy left by an interrupted load", () => {
+  const r = { id: "r1", title: "Spanish", days: [1, 2, 3, 4, 5], start_min: 1020, mins: 30, from: "2026-03-02" };
+  const all = expandRoutine(r, [], "2026-03-02", "2026-03-06");
+  assert.equal(all.length, 5);
+  // the metadata save failed and so did the clean-up: Tuesday's row is there, unlinked
+  const orphan = { id: "x", day: "2026-03-03", start_min: 1020, end_min: 1050, title: "Spanish", cal: "study", m: {} };
+  const again = expandRoutine(r, [orphan], "2026-03-02", "2026-03-06");
+  assert.deepEqual(again.map((b) => b.day), ["2026-03-02", "2026-03-04", "2026-03-05", "2026-03-06"]);
+  // something else at another time doesn't count
+  assert.equal(expandRoutine(r, [{ ...orphan, start_min: 600 }], "2026-03-02", "2026-03-06").length, 5);
+});

@@ -147,7 +147,10 @@ export function fitLength(b, { intel, blocks = [], now = Date.now() }) {
  * day the learner deleted from it stays deleted: it's in skip).
  */
 export function expandRoutine(r, blocks, from, to) {
-  const out = [], have = new Set(blocks.filter((b) => b.m?.rule === r.id).map((b) => b.day));
+  // an occurrence is there if a block is linked to the routine, or if an unlinked one matches it exactly (one an
+  // interrupted load made but couldn't link): either way it isn't made again
+  const twin = (b) => !b.m?.rule && b.title === r.title && b.start_min === r.start_min && (b.cal || "study") === "study";
+  const out = [], have = new Set(blocks.filter((b) => b.m?.rule === r.id || twin(b)).map((b) => b.day));
   for (let d = from > (r.from || from) ? from : r.from || from; d <= to && (!r.until || d <= r.until); d = addDays(d, 1)) {
     if (!r.days.includes(weekday(d)) || have.has(d) || r.skip?.includes(d)) continue;
     out.push({ day: d, start_min: r.start_min, end_min: Math.min(1440, r.start_min + r.mins), title: r.title, cal: "study", m: { rule: r.id, type: r.type, link: r.link } });
