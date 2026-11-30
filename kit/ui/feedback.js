@@ -50,9 +50,10 @@ export function toast(message, opts = {}) {
   el.innerHTML = `${ic ? uiIcon(ic) : ""}<span class="gx-tmsg">${html}</span>${opts.undo ? `<button type="button" class="gx-tbtn" data-undo title="Undo (${isMac() ? "⌘" : "Ctrl+"}Z)">${uiIcon("undo")}Undo</button>` : ""}${opts.action ? `<button type="button" class="gx-tbtn" data-act>${esc(opts.action.label)}</button>` : ""}<button type="button" class="gx-tx" aria-label="Dismiss">${uiIcon("close")}</button>`;
   box.append(el);
   // at most three: the oldest goes, closed properly (its Undo stops, and whoever's waiting on it hears it closed)
-  // a notice kept until it's dealt with (timeout: Infinity) is never the one that goes
-  el._sticky = opts.timeout === Infinity;
-  while (box.children.length > 3) { const old = [...box.children].find((x) => !x._sticky) || box.firstElementChild; if (old._close) old._close(true); else old.remove(); }
+  // a notice kept until it's dealt with (timeout: Infinity), or one whose Undo is still open, is never the one that
+  // goes while a plainer one can (an Undo the learner may still need isn't pushed out by a passing message)
+  el._sticky = opts.timeout === Infinity; el._undo = Boolean(opts.undo);
+  while (box.children.length > 3) { const kids = [...box.children]; const old = kids.find((x) => !x._sticky && !x._undo && x !== el) || kids.find((x) => !x._sticky && x !== el) || box.firstElementChild; if (old._close) old._close(true); else old.remove(); }
   notices.unshift({ text: el.querySelector(".gx-tmsg").textContent, tone: opts.tone || "info", t: Date.now() }); notices.length = Math.min(notices.length, 20);
 
   let timer = null, left = opts.timeout ?? (opts.undo || opts.action ? 7000 : 4000), started = Date.now();
