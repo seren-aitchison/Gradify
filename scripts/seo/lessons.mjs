@@ -40,7 +40,7 @@ const frame = (html) => html.replace(/<h3>/g, "<h2>").replace(/<\/h3>/g, "</h2>"
 function lessonTitle(title, api, c) {
   const t = titleCase(title), n = api.name, sep = /\?$/.test(t) ? " " : ": ", k = c.cases.length;
   const extra = k ? `Notes and Key Case${k > 1 ? "s" : ""}` : c.diagrams ? `Revision Notes and Diagram${c.diagrams > 1 ? "s" : ""}` : c.examples ? "Revision Notes and Worked Examples" : "Revision Notes and Questions";
-  return firstFit([`${t}${sep}${n} ${extra}`, `${t}${sep}${n} Revision Notes`, `${t} Revision Notes`, t]);
+  return firstFit([...(sep === ": " ? [`${t} Explained: ${n} ${extra}`] : []), `${t}${sep}${n} ${extra}`, `${t}${sep}${n} Revision Notes`, `${t} Revision Notes`, t]);
 }
 // the description: the search phrase and what's on the page first (they're what a searcher scans for), then the key
 // cases by name (searched as "<case> case summary"), then the lesson's own first sentence if there's room
