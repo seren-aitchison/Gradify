@@ -19,10 +19,24 @@ export const SECTIONS = Object.freeze([
   ["instructions", "If something happens", "What you'd want someone to do"],
 ]);
 
+const COMMON = /(password|passw0rd|123456|qwerty|asdfgh|zxcvbn|letmein|iloveyou|welcome|admin|monkey|dragon|football|abc123|gradify)/i;
+/** a rough strength estimate: bits ≈ length × log2(the alphabet it draws on), less for repeats and keyboard runs */
+export function passphraseBits(p) {
+  const s = String(p || ""); if (!s) return 0;
+  const pool = (/[a-z]/.test(s) ? 26 : 0) + (/[A-Z]/.test(s) ? 26 : 0) + (/\d/.test(s) ? 10 : 0) + (/[^a-zA-Z0-9]/.test(s) ? 33 : 0);
+  const unique = new Set(s.toLowerCase()).size;
+  // a repeated chunk ("abababababab") counts once
+  const chunk = (s.match(/^(.+?)\1+$/) || [])[1];
+  const effective = chunk ? chunk.length + 2 : Math.min(s.length, unique * 2.5);
+  return Math.round(effective * Math.log2(Math.max(pool, 2)));
+}
 export function passphraseProblem(p) {
   const s = String(p || "");
   if (s.length < 12) return "Use at least 12 characters: a few unrelated words is easiest to remember.";
-  if (/^(.)\1+$/.test(s) || /^(password|123456)/i.test(s)) return "That's too easy to guess.";
+  if (/^(.)\1+$/.test(s) || COMMON.test(s)) return "That's too easy to guess: avoid common words and keyboard patterns.";
+  if (/^(.+?)\1+$/.test(s)) return "That repeats itself. Try three or four unrelated words.";
+  if (new Set(s.toLowerCase()).size < 6) return "Use more different letters: three or four unrelated words works well.";
+  if (passphraseBits(s) < 50) return "That could be guessed. Make it longer, or add unrelated words.";
   return null;
 }
 

@@ -53,13 +53,14 @@ export function suggestLinks(records, { limit = 8 } = {}) {
   for (const p of people) {
     const first = p.title.split(" ")[0]; if (first.length < 3) continue;
     const re = new RegExp(`\\b${first.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
-    for (const r of live) if (r !== p && !has(r, p) && re.test(`${r.title} ${r.notes}`)) out.push({ from: r.id, to: p.id, rel: "with", because: `mentions ${first}` });
+    for (const r of live) { if (r !== p && !has(r, p) && re.test(`${r.title} ${r.notes}`)) out.push({ from: r.id, to: p.id, rel: "with", because: `mentions ${first}` }); if (out.length >= limit) return out; }
   }
   for (let i = 0; i < live.length; i++) for (let j = i + 1; j < live.length; j++) {
     const a = live[i], b = live[j]; if (has(a, b)) continue;
     const tag = a.tags.find((x) => b.tags.includes(x));
     if (tag) out.push({ from: a.id, to: b.id, rel: "linked", because: `both tagged #${tag}` });
     else if (a.place && a.place === b.place) out.push({ from: a.id, to: b.id, rel: "linked", because: `both at ${a.place}` });
+    if (out.length >= limit) return out;
   }
   return out.slice(0, limit);
 }

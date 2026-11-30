@@ -43,7 +43,7 @@ export function makeRecord(input = {}, { now = Date.now(), id } = {}) {
   const created = input.created || now;
   const rec = {
     id: input.id || id || newId(now),
-    kind: KINDS.includes(input.kind) ? input.kind : def.kind,
+    kind: def.kind, // always the type's: a note filed as shopping becomes actionable
     type: t,
     domain,
     title: clampStr(input.title, 200) || def.label,
@@ -127,7 +127,9 @@ export function createRepo(backend, { now = () => Date.now(), historyCap = 300 }
   // each change is its own small entry ("_h…"), since the account keeps entries under 16 KB each; the oldest go
   const history = () => backend.list().filter((e) => String(e.key).startsWith("_h")).map((e) => e.value).filter(Boolean).sort((a, b) => a.at.localeCompare(b.at) || a.n - b.n);
   let n = 0;
-  const slim = (r) => (r ? { ...r, log: (r.log || []).slice(-60), notes: String(r.notes || "").slice(0, 1500) } : null);
+  // a history copy must fit the account's 16 KB entries: long notes are cut, and such a copy is marked so it can't
+  // be rolled back over the full record
+  const slim = (r) => (r ? { ...r, log: (r.log || []).slice(-60), notes: String(r.notes || "").slice(0, 1500), ...(String(r.notes || "").length > 1500 || (r.log || []).length > 60 ? { truncated: true } : {}) } : null);
   function record(entry) {
     const at = new Date(now()).toISOString(), key = `_h${now().toString(36)}${(n++).toString(36)}`;
     backend.put(key, { at, n, key, ...entry, before: slim(entry.before) });
@@ -137,7 +139,12 @@ export function createRepo(backend, { now = () => Date.now(), historyCap = 300 }
 
   function save(input, { who = "you", what } = {}) {
     const before = read().find((r) => r.id === input.id) || null;
-    const rec = makeRecord({ ...(before || {}), ...input, updated: now() }, { now: now() });
+    const merged = { ...(before || {}), ...input, updated: now() };
+    // moving into a sensitive area makes a record private (so it's sealed when encryption is on); moving out keeps it
+    if (before && merged.domain !== before.domain && isSensitive(merged.domain, merged.type)) merged.private = true;
+    // when it was finished (for "completed this year"), kept apart from when it was last edited
+    if (merged.status === "done" && before?.status !== "done") merged.extra = { ...(merged.extra || {}), doneAt: new Date(now()).toISOString() };
+    const rec = makeRecord(merged, { now: now() });
     backend.put(rec.id, rec);
     undoStack.push({ id: rec.id, before });
     record({ who, what: what || (before ? "changed" : "added"), id: rec.id, title: rec.title, domain: rec.domain, private: Boolean(rec.private || before?.private), before });
@@ -160,7 +167,7 @@ export function createRepo(backend, { now = () => Date.now(), historyCap = 300 }
   }
   /** put a record back as it was before one history entry (rollback of a rule or suggestion) */
   function rollback(entry) {
-    if (!entry?.id) return false;
+    if (!entry?.id || entry.before?.truncated) return false; // a shortened copy would lose text: refuse
     if (entry.before) backend.put(entry.id, entry.before); else backend.del(entry.id);
     record({ who: "you", what: "rolled back", id: entry.id, title: entry.title || "", domain: entry.domain, private: Boolean(entry.private) });
     return true;
@@ -173,10 +180,15 @@ export function createRepo(backend, { now = () => Date.now(), historyCap = 300 }
     eraseDomain(domain) {
       const gone = read().filter((r) => r.domain === domain);
       for (const r of gone) backend.del(r.id);
+      // and their history, so nothing in the area can be rolled back or read again
+      const ids = new Set(gone.map((r) => r.id));
+      for (const e of backend.list()) if (String(e.key).startsWith("_h") && (e.value?.domain === domain || ids.has(e.value?.id))) backend.del(e.key);
+      for (let i = undoStack.length - 1; i >= 0; i--) if (ids.has(undoStack[i].id)) undoStack.splice(i, 1);
       record({ who: "you", what: `erased ${gone.length} records`, id: "", title: domain, domain });
       return gone.length;
     },
-    eraseAll() { for (const e of backend.list()) backend.del(e.key); return true; },
+    // every entry, including ones the backend can't show (sealed while locked)
+    eraseAll() { for (const k of backend.keys ? backend.keys() : backend.list().map((e) => e.key)) backend.del(k); undoStack.length = 0; return true; },
     clearHistory() { for (const e of backend.list()) if (String(e.key).startsWith("_h")) backend.del(e.key); },
   };
 }

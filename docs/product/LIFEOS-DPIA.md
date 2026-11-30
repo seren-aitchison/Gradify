@@ -54,5 +54,7 @@ similarly significant effects; suggestions are always the learner's to accept.
 
 ## 5. Sign-off
 
-To be signed off by Gradify Ltd's data protection lead before Gradify Life is offered to learners under 18, and
-reviewed before any live bank, email or health connection, or any cloud AI for Life, is added.
+To be signed off by Gradify Ltd's data protection lead before Gradify Life is released to anyone (adults included:
+health data is processed whatever the learner's age), with an extra review before it is offered to learners under 18.
+Reviewed again before any live bank, email or health connection, or any cloud AI for Life, is added. Until signed off,
+Life stays unreleased: the privacy notice's Life section describes it, but the feature should not be promoted.

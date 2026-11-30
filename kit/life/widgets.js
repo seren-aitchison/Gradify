@@ -42,7 +42,7 @@ export function normaliseLayout(saved, preset = "balanced") {
   const list = Array.isArray(saved) && saved.length ? saved : base;
   const seen = new Set(), out = [];
   for (const w of list) {
-    if (!WIDGETS[w?.id] || seen.has(w.id)) continue; seen.add(w.id);
+    if (typeof w?.id !== "string" || !Object.hasOwn(WIDGETS, w.id) || seen.has(w.id)) continue; seen.add(w.id); // own keys only ("constructor" isn't a widget)
     const f = WIDGETS[w.id].filters || [];
     out.push({ id: w.id, size: WIDGETS[w.id].sizes.includes(w.size) ? w.size : WIDGETS[w.id].sizes.includes("standard") ? "standard" : WIDGETS[w.id].sizes[0], hidden: Boolean(w.hidden), collapsed: Boolean(w.collapsed), pinned: Boolean(w.pinned),
       ...(f.includes("area") && typeof w.area === "string" && w.area ? { area: w.area.slice(0, 20) } : {}), ...(f.includes("days") && [7, 14, 30, 90].includes(Number(w.days)) ? { days: Number(w.days) } : {}) });

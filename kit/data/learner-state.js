@@ -150,6 +150,18 @@ export function subscribe(f) { listeners.add(f); return () => listeners.delete(f
 let last = 0; const stamp = () => (last = Math.max(Date.now(), last + 1));
 // another tab changed the record: read it again and tell this one
 globalThis.addEventListener?.("storage", (e) => { if (e.key === KEY) { cache = null; emit(null); } });
+/** this device's changes of one kind not yet in the account */
+export const pendingOf = (kind) => Object.values(load().entries).filter((e) => e.kind === kind && e.dev === deviceId() && e.t > (load().pushed || 0)).length;
+/**
+ * This device forgets its copy of one kind (the account keeps it), e.g. Life on sign-out, so the next person on a shared
+ * browser doesn't see it. No tombstones are written, so nothing is deleted anywhere; the next pull fetches it all again.
+ */
+export function forgetLocal(kind) {
+  const rec = load(); let n = 0;
+  for (const [k, e] of Object.entries(rec.entries)) if (e.kind === kind) { delete rec.entries[k]; n++; }
+  if (n) { rec.pulled = null; write(KEY, rec); emit([kind]); }
+  return n;
+}
 /** everything kept, for the learner's own "Your data" (export) */
 export const exportState = () => ({ device: deviceId(), entries: Object.values(load().entries).filter((e) => !e.del) });
 

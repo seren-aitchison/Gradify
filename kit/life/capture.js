@@ -60,13 +60,18 @@ export function parseDay(text, now = new Date()) {
   m = s.match(/\b(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]* (\d{1,2})(?:st|nd|rd|th)?\b/);
   if (m) return nextOf(Number(m[2]), MONTHS.findIndex((x) => x.startsWith(m[1].slice(0, 3))), base);
   m = s.match(/\b(\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))?\b/); // UK: day/month
-  if (m) { const y = m[3] ? (m[3].length === 2 ? 2000 + Number(m[3]) : Number(m[3])) : null; return y ? new Date(y, Number(m[2]) - 1, Number(m[1])) : nextOf(Number(m[1]), Number(m[2]) - 1, base); }
+  if (m) { const y = m[3] ? (m[3].length === 2 ? 2000 + Number(m[3]) : Number(m[3])) : null; if (!y) return nextOf(Number(m[1]), Number(m[2]) - 1, base); const d = new Date(y, Number(m[2]) - 1, Number(m[1])); return d.getDate() === Number(m[1]) && d.getMonth() === Number(m[2]) - 1 ? d : null; }
   return null;
 }
+/** the next day/month on or after base; null for a date that doesn't exist (31/02), except 29 Feb, which waits for a leap year */
 function nextOf(day, month, base) {
-  let d = new Date(base.getFullYear(), month, day);
-  if (d < base) d = new Date(base.getFullYear() + 1, month, day);
-  return d;
+  if (!(month >= 0 && month <= 11) || day < 1 || day > 31) return null;
+  for (let y = base.getFullYear(); y <= base.getFullYear() + 8; y++) {
+    const d = new Date(y, month, day);
+    if (d.getMonth() !== month || d.getDate() !== day) { if (day === 29 && month === 1) continue; return null; }
+    if (d >= base) return d;
+  }
+  return null;
 }
 
 /** "2pm", "2:30 pm", "14:00", "noon", "midnight", "at 9" → minutes after midnight, or null */
@@ -95,7 +100,8 @@ export function parseDuration(text) {
   return m ? Number(m[1]) : null;
 }
 
-const MONEY = /(?:£|\$|€)\s?(\d{1,3}(?:,\d{3})*(?:\.\d{1,2})?|\d+(?:\.\d{1,2})?)|\b(\d+(?:\.\d{1,2})?)\s?(?:gbp|pounds|quid)\b/i;
+// the whole number: "£1250" is 1250, not 125 (a grouped match must not stop partway through the digits)
+const MONEY = /(?:£|\$|€)\s?(\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?(?![\d,])|\d+(?:\.\d{1,2})?(?!\d))|\b(\d+(?:\.\d{1,2})?)\s?(?:gbp|pounds|quid)\b/i;
 export const parseAmount = (text) => { const m = String(text).match(MONEY); return m ? Number((m[1] || m[2]).replace(/,/g, "")) : null; };
 
 /** which area a line belongs to (the first matching word list), "time" if none */

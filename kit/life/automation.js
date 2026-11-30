@@ -65,18 +65,34 @@ export function makeRule(input = {}) {
       every: ["daily", "weekly"].includes(input.when?.every) ? input.when.every : undefined, dow: input.when?.dow != null ? Number(input.when.dow) % 7 : undefined, at: input.when?.at != null ? Math.max(0, Math.min(1439, Number(input.when.at))) : undefined },
     then: { ...input.then, title: input.then.title ? String(input.then.title).slice(0, 120) : undefined, steps: Array.isArray(input.then.steps) ? input.then.steps.filter((x) => ACTIONS[x?.do]).slice(0, 6) : undefined },
     enabled: Boolean(input.enabled),
+    since: Number(input.since) || Date.now(), // "a record is added" means added after the rule was made
   };
 }
 
 const fill = (s, r) => String(s || "{title}").replace(/\{title\}/g, r?.title || "");
 const today = (now) => new Date(now).toISOString().slice(0, 10);
 
+/** which occurrence a hit is about, so the next one (next year's birthday, running out again) isn't suppressed */
+function occurrence(rule, r, now) {
+  switch (rule.on) {
+    case "low_energy": case "overdue": return today(now);
+    case "due_soon": return String(r.cutoff || r.due || "").slice(0, 10);
+    case "renewal_soon": return String(r.renews || "").slice(0, 10);
+    case "expiry_soon": return String(r.expires || "").slice(0, 10);
+    case "trip_soon": return String(r.start || "").slice(0, 10);
+    case "birthday_soon": { if (r.kind === "temporal") return String(r.start || "").slice(0, 10); const b = String(r.birthday || "").match(/(\d{1,2})-(\d{1,2})$/); if (!b) return ""; const y = new Date(now).getFullYear(), d = new Date(y, +b[1] - 1, +b[2]); return String(d < new Date(new Date(now).setHours(0, 0, 0, 0)) ? y + 1 : y); }
+    case "low_stock": return String(r.extra?.restockedAt || "");
+    case "habit_missed": return String((r.log || []).filter((l) => l.done).map((l) => l.at).sort().at(-1) || "");
+    default: return "";
+  }
+}
+
 /** which records set a rule off now */
 export function matches(rule, records, { now = new Date(), energy = null, since = null } = {}) {
   const w = rule.when || {}, live = records.filter((r) => !r.archived && (!w.domain || r.domain === w.domain) && (!w.type || r.type === w.type));
   const rad = radar(live, { now, horizon: Math.max(0, w.days ?? 7) });
   switch (rule.on) {
-    case "added": return live.filter((r) => since != null && r.created >= since);
+    case "added": { const from = rule.since ?? since; return from != null ? live.filter((r) => r.created >= from) : []; }
     case "due_soon": return rad.filter((x) => ["due", "bill"].includes(x.kind) && x.days >= 0).map((x) => live.find((r) => r.id === x.id));
     case "birthday_soon": return [...rad.filter((x) => x.kind === "birthday").map((x) => live.find((r) => r.id === x.id)),
       // a birthday captured as an event ("Sue's birthday, Friday"), not only a saved person's birthday
@@ -111,7 +127,7 @@ export function evaluate(rules, records, { now = new Date(), fired = new Set(), 
     if (!rule.enabled) continue;
     for (const rec of matches(rule, records, { now, energy, since })) {
       if (!rec) continue;
-      const key = `${rule.id}:${rec.id}:${rule.on === "low_energy" || rule.on === "overdue" ? today(now) : ""}`;
+      const key = `${rule.id}:${rec.id}:${occurrence(rule, rec, now)}`;
       if (fired.has(key)) continue;
       const tier = ruleTier(rule);
       out.push({ key, rule, rec, action: rule.then.do, tier, title: fill(rule.then.title, rec), summary: `${rule.name}: ${ACTIONS[rule.then.do].label.toLowerCase()}${rule.then.title ? ` “${fill(rule.then.title, rec)}”` : ""}` });

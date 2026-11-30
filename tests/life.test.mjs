@@ -158,7 +158,7 @@ test("the briefing keeps facts apart from estimates and names three things for t
   const b = briefing({ records: items, blocks: [], now: NOW, freeMins: 200, sleepHours: 6 });
   assert.equal(b.daily3[0].title, "Report"); assert.equal(b.stats.length, 4);
   assert.ok(b.facts.length >= 2); assert.match(b.estimates[0], /Capacity today/);
-  assert.ok(b.notice.some((n) => /gap today/.test(n)));
+  assert.ok(b.notice.some((n) => /free today: time for/.test(n)));
 });
 
 test("each area's card has a status, a metric and what's next", () => {
@@ -348,7 +348,11 @@ test("task views, plain-language search, bulk changes and saved views", () => {
   assert.deepEqual(search("notes about Sydney", items, { now: NOW }).items.map((r) => r.id), ["f"]);
   assert.deepEqual(search("people I haven't contacted in 2 months", items, { now: NOW }).items.map((r) => r.id), ["e"]);
   assert.deepEqual(search("completed projects this year", items, { now: NOW }).items.map((r) => r.id), ["g"]);
-  assert.ok(search("tasks due next week", items, { now: NOW }).items.some((r) => r.id === "a"));
+  assert.ok(search("tasks due this week", items, { now: NOW }).items.some((r) => r.id === "a"));
+  const nextWed = rec({ id: "w", title: "Next Wednesday", due: new Date(2026, 11, 9, 12).toISOString() });
+  const nw = search("tasks due next week", [...items, nextWed], { now: NOW }).items.map((r) => r.id);
+  assert.ok(nw.includes("w") && !nw.includes("a"), "next week is the Monday-to-Sunday after this one");
+  assert.deepEqual(search("#project", [rec({ id: "tg", title: "Tagged", tags: ["project"] }), rec({ id: "pj", type: "project", title: "A project" })], { now: NOW }).items.map((r) => r.id), ["tg"]);
   assert.equal(parseQuery("in:health #sleep").tag, "sleep");
   const changed = bulk(items, ["a", "b"], "snooze", 2); assert.equal(new Date(changed[0].due).getDate(), 2);
   assert.equal(bulk(items, ["c"], "area", "home")[0].domain, "home");
@@ -514,4 +518,95 @@ test("capture finds a place in an event (and leaves times alone)", () => {
   const p = parseCapture("Dinner with Sam friday 7pm at Dishoom Kings Cross", { now: NOW });
   assert.equal(p.place, "Dishoom Kings Cross"); assert.equal(p.title, "Dinner with Sam");
   assert.equal(parseCapture("meet Jo at 9 tomorrow", { now: NOW }).place, undefined);
+});
+test("imports: time zones, repeats, signed statements, sleep minutes, stable duplicates, returns after delivery", () => {
+  const tz = parseIcs("BEGIN:VEVENT\nDTSTART;TZID=America/New_York:20261201T100000\nDTEND;TZID=America/New_York:20261201T110000\nSUMMARY:NY call\nEND:VEVENT");
+  assert.equal(tz[0].start, "2026-12-01T15:00:00.000Z");
+  const rep = parseIcs("BEGIN:VEVENT\nDTSTART:20261201T090000Z\nDTEND:20261201T100000Z\nRRULE:FREQ=DAILY;COUNT=3\nUID:x1\nSUMMARY:Standup\nEND:VEVENT");
+  assert.equal(rep.length, 3); assert.equal(rep[2].start, "2026-12-03T09:00:00.000Z");
+  const wk = parseIcs("BEGIN:VEVENT\nDTSTART:20261130T090000Z\nRRULE:FREQ=WEEKLY;BYDAY=MO,WE;COUNT=4\nUID:x2\nSUMMARY:Lecture\nEND:VEVENT");
+  assert.deepEqual(wk.map((e) => e.start.slice(0, 10)), ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09"]);
+  const bank = fromBankCsv(parseCsv("Date,Description,Amount\n01/11/2026,Salary,2000\n02/11/2026,Tesco,-23.10"));
+  assert.deepEqual(bank.map((r) => r.title), ["Tesco"]);
+  const split = fromBankCsv(parseCsv("Date,Description,Paid out,Paid in\n01/11/2026,Salary,,2000\n02/11/2026,Tesco,23.10,"));
+  assert.deepEqual(split.map((r) => r.amount), [23.1]);
+  assert.equal(fromHealthCsv(parseCsv("Date,Minutes Asleep\n01/11/2026,420"))[0].value, 7);
+  const vcf = "BEGIN:VCARD\nFN:Sue Smith\nBDAY:1990-12-04\nEND:VCARD";
+  const repo = createRepo(memoryBackend()); for (const r of dedupe(parseVcf(vcf), repo.all())) repo.save(r);
+  assert.equal(dedupe(parseVcf(vcf), repo.all()).length, 0, "the same contacts file twice adds nothing");
+  const [o] = fromEmail("Subject: Dispatched\nOn its way. Arriving Thursday. Return within 30 days of delivery.", { now: NOW });
+  assert.equal(new Date(o.extra.returnBy).toDateString(), new Date(2027, 0, 2).toDateString());
+  assert.equal(parseAmount("Pay rent £1250"), 1250);
+});
+
+// ---------- review fixes ----------
+import { normaliseLayout as normLayout } from "../kit/life/widgets.js";
+test("history: a shortened copy isn't rolled back over the full record; erasing an area takes its history too", () => {
+  const repo = createRepo(memoryBackend());
+  const r = repo.save({ id: "n", title: "Long", notes: "x".repeat(3000) });
+  repo.save({ ...r, title: "Renamed" });
+  const h = repo.history().find((x) => x.id === "n" && x.what === "changed");
+  assert.equal(repo.rollback(h), false); assert.equal(repo.get("n").notes.length, 3000);
+  repo.save({ id: "m", title: "Dentist", type: "appointment", domain: "health" });
+  repo.eraseDomain("health");
+  assert.ok(!repo.history().some((x) => x.id === "m"));
+  assert.equal(repo.save({ id: "k", title: "Milk", type: "note" }).kind, "entity");
+  assert.equal(repo.save({ id: "k", type: "shopping" }).kind, "actionable", "kind follows a new type");
+  assert.equal(repo.save({ id: "k", domain: "health" }).private, true, "moving into a sensitive area makes it private");
+  assert.ok(repo.save({ id: "k", status: "done" }).extra.doneAt);
+});
+
+test("the secure backend: no plaintext over a sealed record while locked, failed seals don't throw, half unlocks don't stick", async () => {
+  const inner = memoryBackend(), sb = secureBackend(inner);
+  const { keyring } = await createKeyring("correct horse battery staple", { iterations: 1000 });
+  await sb.unlock(await unlockKeyring(keyring, "correct horse battery staple"));
+  sb.put("p", rec({ id: "p", type: "sleep", domain: "health", value: 6, private: true })); await sb.flush();
+  sb.lock();
+  assert.throws(() => sb.put("p", rec({ id: "p", type: "sleep", domain: "health", value: 6, private: false })), /Unlock/);
+  assert.ok(sb.keys().includes("p"), "sealed keys are listed for delete-all");
+  await sb.unlock(await unlockKeyring(keyring, "correct horse battery staple"));
+  sb.put("big", rec({ id: "big", type: "sleep", domain: "health", private: true, notes: "y".repeat(3990), extra: { more: "z".repeat(12000) } }));
+  assert.equal(await sb.flush(), 1); assert.equal(sb.failures().length, 1);
+  const bad = memoryBackend(); bad.put("q", rec({ id: "q", type: "sleep", domain: "health", private: true, extra: { more: "z".repeat(13000) } }));
+  const sb2 = secureBackend(bad); sb2.enable(true);
+  await assert.rejects(sb2.unlock(await unlockKeyring(keyring, "correct horse battery staple")));
+  assert.equal(sb2.isUnlocked(), false);
+});
+
+test("automations: each occurrence fires once, added-record rules have a watermark", () => {
+  const rule = makeRule({ on: "low_stock", then: { do: "shopping" }, enabled: true });
+  const item = rec({ id: "i", type: "item", title: "Milk", stock: 0 });
+  const [h1] = evaluate([rule], [item], { now: NOW });
+  const again = evaluate([rule], [{ ...item, extra: { restockedAt: "2026-12-01T10:00:00.000Z" } }], { now: NOW, fired: new Set([h1.key]) });
+  assert.equal(again.length, 1, "running out again after a restock is a new occurrence");
+  const added = makeRule({ on: "added", then: { do: "tag", tag: "new" }, enabled: true, since: +NOW - 1000 });
+  assert.equal(evaluate([added], [makeRecord({ title: "x" }, { now: +NOW })], { now: NOW }).length, 1);
+  assert.equal(evaluate([added], [makeRecord({ title: "old" }, { now: +NOW - 864e5 })], { now: NOW }).length, 0);
+});
+
+test("dates and numbers from the review: overdue today, impossible dates, weekly habits, overlaps, money", () => {
+  const r = radar([rec({ id: "a", title: "Was due", due: new Date(+NOW - 36e5).toISOString() })], { now: NOW });
+  assert.equal(r[0].status, "critical");
+  assert.equal(parseDay("31/02", NOW), null);
+  const weekly = { recur: "weekly", created: +NOW - 30 * 864e5, log: [7, 14].map((d) => ({ at: new Date(+NOW - d * 864e5).toISOString(), done: true })) };
+  assert.equal(consistency(weekly, { now: NOW }).pct, 100);
+  assert.equal(consistency(weekly, { now: +NOW + 864e5 }).pct, 100, "a day later, still kept every week");
+  const at = (h) => new Date(2026, 11, 1, h).toISOString();
+  const cols = collisions({ records: [rec({ id: "A", type: "event", title: "A", start: at(9), end: at(17) }), rec({ id: "B", type: "event", title: "B", start: at(10), end: at(11) }), rec({ id: "C", type: "event", title: "C", start: at(12), end: at(13) })], now: NOW });
+  assert.ok(cols.some((c) => /“A” and “C”/.test(c.headline)));
+  const m = money([makeRecord({ type: "transaction", domain: "finance", title: "Salary", amount: 1000, extra: { income: true } }, { now: +NOW }), makeRecord({ type: "transaction", domain: "finance", title: "Tesco", amount: 100 }, { now: +NOW })], { now: NOW });
+  assert.equal(m.spent, 100); assert.equal(m.savingsRate, 90);
+  const c = completion([makeRecord({ title: "old", status: "done" }, { now: +NOW - 60 * 864e5 }), makeRecord({ title: "new" }, { now: +NOW })], { now: NOW });
+  assert.ok(c.rate <= 100);
+  assert.deepEqual(arrange(["travel", "education", "time"], { season: SEASONS.exams || Object.values(SEASONS)[0], mode: MODES.travel || MODES.normal }).order.length, 3);
+  assert.equal(normLayout([{ id: "constructor" }]).some((w) => w.id === "constructor"), false);
+});
+
+test("receipts cover nested counts; weak passphrases are refused; debts that never clear say so", async () => {
+  const r = await receipt({ op: "erase", domain: "x", counts: { records: { total: 3 } } });
+  assert.equal(await verifyReceipt({ ...r, counts: { records: { total: 4 } } }), false);
+  for (const p of ["abababababab", "qwertyuiop12", "aaaaaabbbbbb"]) assert.ok(passphraseProblem(p), p);
+  assert.equal(passphraseProblem("correct horse battery staple"), null);
+  assert.equal(debtPayoff({ amount: 1000, extra: { rate: 1, payment: 1 } }).months, null);
+  assert.equal(payoffPlan([rec({ type: "debt", domain: "finance", title: "Card", amount: 500, extra: { rate: 20 } })]).interest, null);
 });

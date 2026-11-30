@@ -62,3 +62,13 @@ test("a shared item is a small record: over 16 KB is refused", async () => {
   const [sp] = await as(ANA, `insert into public.life_spaces (name) values ('Big') returning id`);
   await assert.rejects(as(ANA, `insert into public.life_space_items (space_id, id, value) values ('${sp.id}', 'big', jsonb_build_object('t', repeat('x', 17000)))`), /check/);
 });
+
+test("deleting a member's account clears their name from shared items, and the items stay", async () => {
+  const { d, as } = await db();
+  const [sp] = await as(ANA, `insert into public.life_spaces (name) values ('Flat') returning id, invite`);
+  await as(BEN, `select public.join_life_space('${sp.invite}')`);
+  await as(BEN, `insert into public.life_space_items (space_id, id, value) values ('${sp.id}', 'milk', '{"title":"Milk"}')`);
+  await d.sql(`delete from auth.users where id = '${BEN}'`);
+  const rows = await as(ANA, `select value->>'title' as t, updated_by from public.life_space_items`);
+  assert.deepEqual(rows.map((r) => [r.t, r.updated_by]), [["Milk", null]]);
+});

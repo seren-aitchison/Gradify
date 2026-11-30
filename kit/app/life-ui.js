@@ -17,6 +17,7 @@ import { permsOf, visible } from "../life/privacy.js";
 import { STARTER_RULES } from "../life/automation.js";
 import { planItems, toBlockRow, dayKey, prefsOf, freeMinutes } from "../life/schedule.js";
 import { travelBlocks } from "../life/depth.js";
+import { localDay } from "../life/intel.js";
 import { secureBackend, unlockKeyring, createKeyring, changePassphrase, shredArea } from "../life/crypto.js";
 
 const DAY = 864e5;
@@ -45,7 +46,12 @@ function secureLayer() {
   return secure;
 }
 /** lock private records now (the panic lock, and after being idle) */
-export function lockLife() { if (secure?.isUnlocked()) { secure.lock(); dispatchEvent(new CustomEvent("life-locked")); } bio.ok = false; }
+export function lockLife() {
+  if (secure?.isUnlocked()) { secure.lock(); dispatchEvent(new CustomEvent("life-locked")); }
+  bio.ok = false;
+  // notices may name private records: they go from the notification centre with the lock
+  import("./inbox-feed.js").then((m) => m.setLifeLive([])).catch(() => {});
+}
 function armIdle(minutes) {
   if (typeof addEventListener === "undefined") return;
   clearTimeout(idleTimer);
@@ -67,29 +73,49 @@ export function lifeContext({ store, toast, rerender }) {
   const enabled = () => DOMAINS.filter((d) => perms()[d.id].on).map((d) => d.id);
   const bioLocked = () => Boolean(settings().bioLock) && !bio.ok;
   const records = () => visible(repo.all(), settings().perms).filter((r) => !bioLocked() || !isSensitive(r.domain));
-  async function blocks(days = 14, back = 7) {
+  /** the plan's blocks; strict: a failed read throws (scheduling against a plan it couldn't read would double-book) */
+  async function blocks(days = 14, back = 7, { strict = false } = {}) {
     const from = dayKey(Date.now() - back * DAY), to = dayKey(Date.now() + days * DAY);
     // travel to and from events is busy time too (never saved: worked out from each event's travel time)
     const travel = travelBlocks(records()).filter((b) => b.day >= from && b.day <= to);
-    try { return [...(await store.listBlocks(from, to)), ...travel]; } catch { return travel; }
+    try { return [...(await store.listBlocks(from, to)), ...travel]; } catch (e) { if (strict) throw e; return travel; }
   }
   const prefs = () => prefsOf(settings().prefs);
   const say = (msg, opts) => toast(esc(msg), opts);
 
   /** put records into free time in the plan; one Undo takes every block back out */
   async function schedule(list, { quiet = false } = {}) {
-    const bl = await blocks();
-    const { placed, unplaced } = planItems(list, { blocks: bl, prefs: prefs(), now: new Date() });
+    let bl;
+    try { bl = await blocks(14, 7, { strict: true }); } catch { say("Couldn't read your plan just now, so nothing was scheduled. Try again in a moment."); haptic("warn"); return { made: [], unplaced: [], placed: [] }; }
+    // the records as they are now (the list may be an older copy)
+    const current = list.map((r) => repo.get(r.id) || r).filter((r) => !r.archived && r.status !== "done");
+    const { placed, unplaced } = planItems(current, { blocks: bl, prefs: prefs(), now: new Date() });
     const made = [];
     for (const { rec, block } of placed) {
-      const saved = await store.saveBlock(toBlockRow(block)).catch(() => null);
+      // a private record goes into the plan under a generic label: its title stays inside Life's encryption
+      const row = toBlockRow(rec.private ? { ...block, title: `Private: ${domainOf(rec.domain)?.label || "Life"}` } : block);
+      const saved = await store.saveBlock(row).catch(() => null);
       if (!saved) continue;
-      made.push({ id: saved.id, rec });
-      repo.save({ ...rec, status: "scheduled", extra: { ...rec.extra, blockId: saved.id, block: { day: block.day, start: block.start_min, end: block.end_min }, why: block.why } }, { what: "scheduled" });
+      const now = repo.get(rec.id);
+      // deleted, finished or already planned while we were saving: take the new block back out
+      if (!now || now.archived || now.status === "done" || now.extra?.blockId) { await store.deleteBlock(saved.id).catch(() => {}); continue; }
+      made.push({ id: saved.id, rec: now });
+      repo.save({ ...now, status: "scheduled", extra: { ...now.extra, blockId: saved.id, block: { day: block.day, start: block.start_min, end: block.end_min }, why: block.why } }, { what: "scheduled" });
     }
     if (!quiet) {
       const line = made.length ? `Put ${made.length} into your plan${unplaced.length ? `; ${unplaced.length} didn't fit before ${unplaced.length === 1 ? "it's" : "they're"} needed` : ""}.` : unplaced.length ? `No free time before ${unplaced[0].rec.title} is needed. Move something in Smart Plan, or change when it's due.` : "Nothing to schedule.";
-      say(line, made.length ? { undo: async () => { for (const m of made) { await store.deleteBlock(m.id).catch(() => {}); repo.save({ ...repo.get(m.rec.id), status: "todo", extra: { ...repo.get(m.rec.id).extra, blockId: null, block: null } }, { what: "unscheduled" }); } rerender(); } } : {});
+      say(line, made.length ? { undo: async () => {
+        let stuck = 0;
+        for (const m of made) {
+          // the link goes only once the block has: a block that couldn't be removed keeps its record
+          const ok = await store.deleteBlock(m.id).then(() => true, () => false);
+          const cur = repo.get(m.rec.id);
+          if (!ok) { stuck++; continue; }
+          if (cur && cur.extra?.blockId === m.id) repo.save({ ...cur, status: "todo", extra: { ...cur.extra, blockId: null, block: null } }, { what: "unscheduled" });
+        }
+        if (stuck) say(`Couldn't remove ${stuck} block${stuck === 1 ? "" : "s"} from your plan. Try again, or remove ${stuck === 1 ? "it" : "them"} in Smart Plan.`);
+        rerender();
+      } } : {});
     }
     haptic(made.length ? "success" : "warn");
     return { made, unplaced, placed };
@@ -105,12 +131,18 @@ export function lifeContext({ store, toast, rerender }) {
     lockedCount: () => sb.lockedCount(),
     /** switch it on: a keyring with a key for every area, the recovery code to show once, and every private record sealed */
     async enable(pass) {
+      // once only: a second keyring would strand whatever the first one already sealed. Sync first, so a keyring made
+      // on another device is found here rather than replaced
+      await state.syncNow?.().catch(() => {});
+      if (keyring()) throw new Error("Encryption is already on. Unlock with your passphrase or recovery code instead.");
       const { keyring: kr, recovery } = await createKeyring(pass, { areas: DOMAINS.map((d) => d.id) });
-      persistKeyring(kr); sb.enable(true);
-      const s = await unlockKeyring(kr, pass); s.onKeyring = persistKeyring;
-      await sb.unlock(s); await sb.flush();
-      saveSettings({ e2ee: true }); armIdle(settings().lockAfter);
-      return recovery;
+      persistKeyring(kr); sb.enable(true); saveSettings({ e2ee: true });
+      // the recovery code is returned even if sealing stops partway: the next unlock seals whatever is left
+      let problem = null;
+      try { const s = await unlockKeyring(kr, pass); s.onKeyring = persistKeyring; await sb.unlock(s); if (await sb.flush()) problem = "Some records couldn't be encrypted yet; Gradify will retry."; }
+      catch (x) { problem = `Encryption is on, but sealing stopped: ${x.message}. Unlock again to finish.`; }
+      armIdle(settings().lockAfter);
+      return { recovery, problem };
     },
     async unlock(secret, { recovery = false } = {}) {
       const s = await unlockKeyring(keyring(), secret, { recovery }); s.onKeyring = persistKeyring;
@@ -119,7 +151,7 @@ export function lifeContext({ store, toast, rerender }) {
     lock: lockLife,
     async changePassphrase(pass) { const s = sb.session(); if (!s) throw new Error("Unlock first"); persistKeyring(await changePassphrase(s, pass)); },
     /** crypto-shredding: delete the area's key, so its sealed records (and every backup of them) can't be read again */
-    shred(area) { const kr = keyring(); if (!kr) return null; const { keyring: next, shreddedId } = shredArea(kr, area); persistKeyring(next); const s = sb.session(); if (s) { s.kr = next; delete s.idOf[area]; } return shreddedId; },
+    shred(area) { const kr = keyring(); if (!kr) return null; const { keyring: next, shreddedId } = shredArea(kr, area); persistKeyring(next); const s = sb.session(); if (s) { s.kr = next; s.keys.delete(shreddedId); delete s.idOf[area]; } return shreddedId; },
     flush: () => sb.flush(),
   };
   try { localStorage.setItem("gradify.life.lockAfter", JSON.stringify(settings().lockAfter ?? 10)); } catch { /* private window */ }
@@ -218,16 +250,18 @@ export function readForm(root, base = {}) {
   const out = { ...base, title: val("title"), type: val("type") || base.type, domain: val("domain") || base.domain, notes: val("notes") ?? base.notes,
     tags: (val("tags") ?? (base.tags || []).join(",")).split(",").map((s) => s.trim()).filter(Boolean), private: get("private") ? get("private").checked : base.private, extra: { ...(base.extra || {}) } };
   for (const f of ["due", "start", "end"]) { const v = isoOf(f); if (v !== undefined) out[f] = v; }
-  for (const f of ["expires", "renews"]) { const v = isoOf(f); if (v !== undefined) out[f] = v; }
-  if (get("warranty")) out.expires = isoOf("warranty");
+  // date-only fields are local calendar dates: noon local, so no time zone moves them a day
+  const dateOf = (n) => { const v = val(n); return v ? new Date(`${v}T12:00`).toISOString() : (get(n) ? null : undefined); };
+  for (const f of ["expires", "renews"]) { const v = dateOf(f); if (v !== undefined) out[f] = v; }
+  if (get("warranty")) out.expires = dateOf("warranty");
   if (get("when")) { const v = isoOf("when"); out.start = v; if (v && TYPES[out.type]?.kind === "metric") out.created = Date.parse(v); }
   for (const f of ["mins", "amount", "every", "stock", "target", "value", "priority"]) if (get(f)) out[f] = val(f) === "" ? null : Number(val(f));
   for (const f of ["place", "ref", "why", "birthday", "recur", "load"]) if (get(f)) out[f] = val(f) || null;
-  for (const f of ["minimum", "wears", "carrier", "tracking", "utility", "room"]) if (get(f)) out.extra[f] = val(f);
-  for (const f of ["rate", "payment", "pao", "travel"]) if (get(f)) out.extra[f] = val(f) === "" ? null : Number(val(f));
+  for (const f of ["minimum", "carrier", "tracking", "utility", "room"]) if (get(f)) out.extra[f] = val(f);
+  for (const f of ["wears", "rate", "payment", "pao", "travel"]) if (get(f)) out.extra[f] = val(f) === "" ? null : Number(val(f));
   for (const f of ["returnBy", "opened"]) if (get(f)) out.extra[f] = val(f) ? new Date(`${val(f)}T12:00`).toISOString() : null;
   // a product's expiry follows from when it was opened and how long it lasts open
-  if (out.type === "product" && out.extra.opened && out.extra.pao) { const d = new Date(out.extra.opened); d.setMonth(d.getMonth() + out.extra.pao); out.expires = d.toISOString(); }
+  if (out.type === "product" && out.extra.opened && out.extra.pao) out.expires = addMonthsClamped(out.extra.opened, out.extra.pao).toISOString();
   return out;
 }
 
@@ -241,10 +275,17 @@ export function addDialog(ctx, { domain = "time", type } = {}) {
   draw();
   box.addEventListener("change", (e) => { if (e.target.name === "type" || e.target.name === "domain") { rec = readForm(box, rec); draw(); } });
   const m = openModal({ title: `Add to ${d.label}`, body: box, actions: [{ label: "Cancel", value: false }, { label: "Save", primary: true, run: () => { box.requestSubmit(); return false; } }] });
-  box.addEventListener("submit", (e) => {
+  box.addEventListener("submit", async (e) => {
     e.preventDefault();
     const next = readForm(box, rec); if (!String(next.title || "").trim()) { box.querySelector("[name=title]").focus(); return; }
-    const saved = ctx.repo.save(next);
+    // health, money and people: an explicit yes before anything lands in an area that's off
+    if (domainOf(next.domain)?.sensitive && !ctx.perms()[next.domain]?.on) {
+      const { consent } = await import("./life-tools.js");
+      if (!(await consent(ctx, next.domain))) return;
+      const p = ctx.settings().perms || {}; ctx.saveSettings({ perms: { ...p, [next.domain]: { ai: false, share: false, ...(p[next.domain] || {}), on: true } } });
+    }
+    let saved;
+    try { saved = ctx.repo.save(next); } catch (x) { ctx.say(x.message); return; }
     haptic("success"); m.close(true);
     ctx.say(`Added “${saved.title}” to ${domainOf(saved.domain).label}.`, { undo: () => { ctx.repo.remove(saved.id); ctx.rerender(); }, ...(saved.kind === "actionable" ? { action: { label: "Schedule it", run: () => ctx.schedule([saved]).then(ctx.rerender) } } : {}) });
     ctx.rerender();
@@ -263,9 +304,11 @@ export function wireLife(root, ctx) {
     if (!r && act !== "undo") return;
     e.preventDefault();
     if (act === "done") {
-      const done = r.status !== "done";
-      if (r.type === "habit") { const at = new Date().toISOString(), today = at.slice(0, 10); const log = (r.log || []).filter((l) => l.at.slice(0, 10) !== today); ctx.repo.save({ ...r, log: done ? [...log, { at, done: true }] : log }, { what: done ? "kept" : "unkept" }); }
-      else if (r.recur && done) { ctx.repo.save({ ...r, log: [...(r.log || []), { at: new Date().toISOString(), done: true }], due: nextDue(r) }, { what: "done, next one set" }); }
+      // a habit is "done" for today when today's log has a tick (its status never changes)
+      const keptToday = (r.log || []).some((l) => l.done && localDay(l.at) === localDay(Date.now()));
+      const done = r.type === "habit" ? !keptToday : r.status !== "done";
+      if (r.type === "habit") { const at = new Date().toISOString(), today = localDay(at); const log = (r.log || []).filter((l) => localDay(l.at) !== today); ctx.repo.save({ ...r, log: done ? [...log, { at, done: true }] : log }, { what: done ? "kept" : "unkept" }); }
+      else if (r.recur && done) { const day = r.extra?.recurDay || (r.due ? new Date(r.due).getDate() : null); ctx.repo.save({ ...r, log: [...(r.log || []), { at: new Date().toISOString(), done: true }], due: nextDue(r), extra: { ...r.extra, ...(day ? { recurDay: day } : {}) } }, { what: "done, next one set" }); }
       else ctx.repo.save({ ...r, status: done ? "done" : "todo" }, { what: done ? "done" : "reopened" });
       haptic(done ? "complete" : "tap");
       ctx.say(done ? `Done: ${r.title}` : `Reopened: ${r.title}`, { undo: () => { ctx.repo.undo(); ctx.rerender(); } });
@@ -276,20 +319,26 @@ export function wireLife(root, ctx) {
     else if (act === "delete") {
       if (!(await confirmDestructive({ title: `Delete “${r.title}”?`, body: "It goes from every device. Archive it instead to keep it out of the way.", confirm: "Delete it" }))) return;
       ctx.repo.remove(r.id); haptic("warn"); location.hash = `#/life/${r.domain}`;
-    } else if (act === "stock") { ctx.repo.save({ ...r, stock: Math.max(0, (r.stock || 0) + Number(b.dataset.by)) }); haptic("tap"); ctx.rerender(); }
+    } else if (act === "stock") { const by = Number(b.dataset.by); ctx.repo.save({ ...r, stock: Math.max(0, (r.stock || 0) + by), ...(by > 0 ? { extra: { ...r.extra, restockedAt: new Date().toISOString() } } : {}) }); haptic("tap"); ctx.rerender(); }
     else if (act === "contact") { ctx.repo.save({ ...r, extra: { ...r.extra, lastContact: new Date().toISOString() } }, { what: "in touch" }); haptic("success"); ctx.say(`Noted: in touch with ${r.title}.`); ctx.rerender(); }
     else if (act === "shop") { const s = ctx.repo.save({ type: "shopping", domain: "home", title: r.title, links: [{ to: r.id, rel: "about" }] }); haptic("tap"); ctx.say(`“${s.title}” is on the shopping list.`, { undo: () => { ctx.repo.remove(s.id); ctx.rerender(); } }); ctx.rerender(); }
     else if (act === "focus") location.hash = `#/focus/${r.id}`;
   });
 }
 
-/** the next date a repeating item is due */
+/** add months and keep the day inside the target month; `day` is the day it should land on when the month has it */
+export function addMonthsClamped(date, n, day = new Date(date).getDate()) {
+  const d = new Date(date); d.setDate(1); d.setMonth(d.getMonth() + n);
+  d.setDate(Math.min(day, new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate()));
+  return d;
+}
+/** the next date a repeating item is due (a monthly one on the 31st is due on the 28th, 30th or 31st, then the 31st again) */
 export function nextDue(r) {
   const d = new Date(r.due || Date.now());
   const step = { daily: 1, weekdays: 1, weekly: 7, fortnightly: 14 }[r.recur];
-  if (step) { d.setDate(d.getDate() + step); if (r.recur === "weekdays") while ([0, 6].includes(d.getDay())) d.setDate(d.getDate() + 1); }
-  else if (r.recur === "monthly") d.setMonth(d.getMonth() + 1);
-  else if (r.recur === "yearly") d.setFullYear(d.getFullYear() + 1);
+  if (step) { d.setDate(d.getDate() + step); if (r.recur === "weekdays") while ([0, 6].includes(d.getDay())) d.setDate(d.getDate() + 1); return d.toISOString(); }
+  if (r.recur === "monthly") return addMonthsClamped(d, 1, r.extra?.recurDay || d.getDate()).toISOString();
+  if (r.recur === "yearly") return addMonthsClamped(d, 12, r.extra?.recurDay || d.getDate()).toISOString();
   return d.toISOString();
 }
 

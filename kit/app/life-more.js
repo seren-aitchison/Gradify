@@ -16,7 +16,7 @@ import { icon } from "../core/icons.js";
 import { haptic } from "../core/haptics.js";
 import { openModal, confirmDestructive } from "../ui/overlay.js";
 import { DOMAINS, domainOf } from "../life/domains.js";
-import { weeklyReview, timeline, balance, minutesByDomain, resetPlan } from "../life/intel.js";
+import { weeklyReview, timeline, balance, minutesByDomain, resetPlan, localDay } from "../life/intel.js";
 import { rank, dayKey } from "../life/schedule.js";
 import { graphOf, layout, suggestLinks } from "../life/graph.js";
 import { TRIGGERS, ACTIONS, makeRule, tierOf, evaluate, ruleFromText, ruleTier } from "../life/automation.js";
@@ -49,7 +49,8 @@ function renderReview({ view, ctx }) {
 // ---------- focus mode ----------
 let focusTimer = null;
 function renderFocus({ view, ctx }, id) {
-  const rec = (id && ctx.repo.get(id)) || rank(ctx.records(), { now: new Date() })[0]?.rec;
+  // through the same visibility as every Life screen (areas that are off, the device lock)
+  const rec = (id && ctx.records().find((r) => r.id === id)) || rank(ctx.records(), { now: new Date() })[0]?.rec;
   clearInterval(focusTimer);
   if (!rec) { view.innerHTML = `<section class="lifeos-page life-page">${widget({ title: "Focus", state: "empty", empty: "Nothing open to focus on. Capture something on the Life dashboard.", actions: `<a class="btn btn-light lg btn-sm" href="#/life"><span>Life</span></a>` })}</section>`; return; }
   const steps = rec.extra?.checklist || [], nextStep = steps.find((x) => !x.done)?.text || "";
@@ -72,9 +73,9 @@ function renderFocus({ view, ctx }, id) {
     if (running) { stop(); return; }
     running = true; since = Date.now(); go.querySelector("span").textContent = "Pause"; haptic("tap");
     const end = Date.now() + left * 1000;
-    focusTimer = setInterval(() => { left = Math.max(0, Math.round((end - Date.now()) / 1000)); clock.textContent = fmt(left); if (!left) { stop(); haptic("complete"); clock.textContent = "Time"; ctx.say(`Focus block finished: ${rec.title}`); } }, 500);
+    focusTimer = setInterval(() => { left = Math.max(0, Math.round((end - Date.now()) / 1000)); clock.textContent = fmt(left); if (!left) { stop(); haptic("complete"); clock.textContent = "Time"; go.querySelector("span").textContent = "Start another"; go.disabled = true; ctx.say(`Focus block finished: ${rec.title}. Pick a length to start another.`); } }, 500);
   });
-  view.querySelectorAll("[data-m]").forEach((b) => b.addEventListener("click", () => { if (running) return; left = Number(b.dataset.m) * 60; clock.textContent = fmt(left); view.querySelectorAll("[data-m]").forEach((x) => x.classList.toggle("on", x === b)); haptic("select"); }));
+  view.querySelectorAll("[data-m]").forEach((b) => b.addEventListener("click", () => { if (running) return; left = Number(b.dataset.m) * 60; go.disabled = false; go.querySelector("span").textContent = "Start"; clock.textContent = fmt(left); view.querySelectorAll("[data-m]").forEach((x) => x.classList.toggle("on", x === b)); haptic("select"); }));
   view.querySelector("#fc-done").addEventListener("click", () => { clearInterval(focusTimer); tally(); const cur = ctx.repo.get(rec.id), actual = Math.round(worked / 60); ctx.repo.save({ ...cur, status: "done", extra: { ...cur.extra, ...(actual ? { actualMins: (cur.extra?.actualMins || 0) + actual } : {}) } }, { what: actual ? `done in Focus (${actual} min)` : "done in Focus" }); haptic("complete"); ctx.say(`Done: ${rec.title}`, { undo: () => { ctx.repo.undo(); } }); location.hash = "#/life"; });
   addEventListener("hashchange", () => { clearInterval(focusTimer); document.documentElement.classList.remove("life-focus"); }, { once: true });
 }
@@ -107,9 +108,9 @@ function renderGraph({ view, ctx }) {
 const PROMPTS = ["What went well today, and why?", "What drained you, and what would make it lighter?", "What did you learn today?", "Who made your day better?", "What are you looking forward to?", "What would you tell yourself a week ago?", "What's one thing you'd do differently?"];
 function renderJournal({ view, ctx }) {
   const entries = ctx.repo.all().filter((r) => r.type === "journal" && !r.archived).sort((a, b) => b.created - a.created);
-  const todays = entries.find((e) => new Date(e.created).toISOString().slice(0, 10) === new Date().toISOString().slice(0, 10));
+  const todays = entries.find((e) => localDay(e.created) === localDay(Date.now())); // the local day, not UTC's
   const prompt = PROMPTS[new Date().getDate() % PROMPTS.length];
-  const months = new Map(); for (const e of entries) { const k = new Date(e.created).toISOString().slice(0, 7); (months.get(k) || months.set(k, []).get(k)).push(e); }
+  const months = new Map(); for (const e of entries) { const k = localDay(e.created).slice(0, 7); (months.get(k) || months.set(k, []).get(k)).push(e); }
   view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Journal and reflection", kickerIcon: "feather", title: "Today's reflection", sub: "Private: never shared, never sent to an AI." })}
     <div class="life-grid"><div class="life-col">${widget({ title: prompt, body: `<form id="jn" class="l-form"><label class="wide">Mood<div class="l-pulse">${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-mood="${n}" aria-pressed="${todays?.value === n}">${["", "Rough", "Low", "OK", "Good", "Great"][n]}</button>`).join("")}</div></label>
       <label class="wide">Reflection ${voiceButton("jn-v")}<textarea name="notes" placeholder="Write or speak as much or as little as you like.">${esc(todays?.notes || "")}</textarea></label>
@@ -151,13 +152,20 @@ function renderSeasons({ view, ctx }) {
   view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Life seasons", kickerIcon: "leaf", title: cur.label, sub: `${esc(cur.blurb)}${cur.rec?.end ? `, until ${esc(when(cur.rec.end, { time: false }))}` : ""}.` })}
     <div class="life-grid"><div class="life-col">${widget({ title: "Declare a season", body: `<form id="ss" class="l-form"><label>Season<select name="k">${Object.entries(SEASONS).map(([k, v]) => `<option value="${k}" ${k === cur.key ? "selected" : ""}>${esc(v.label)}</option>`).join("")}</select></label><label>From<input type="date" name="start" value="${dayKey(new Date())}"></label><label>Until<input type="date" name="end"></label><button class="btn btn-light lg btn-sm"><span>Start this season</span></button></form><ul class="l-list">${Object.values(SEASONS).map((v) => `<li><span class="l-main"><b>${esc(v.label)}</b><small>${esc(v.blurb)}</small></span></li>`).join("")}</ul>` })}</div>
     <div class="life-col">${widget({ title: "Mode, for now", body: `<div class="l-picks">${Object.entries(MODES).map(([k, v]) => `<button type="button" class="l-pick" data-mode="${k}" aria-pressed="${(s.mode || "normal") === k}"><span>${esc(v.label)}<small>${esc(v.blurb || "Everything as usual")}</small></span></button>`).join("")}</div>`, foot: "Modes reorder your areas and quieten the rest. Nothing is deleted or hidden for good." })}</div></div></section>`;
-  view.querySelector("#ss").addEventListener("submit", (e) => { e.preventDefault(); const f = new FormData(e.target), k = f.get("k"); for (const r of ctx.repo.all().filter((x) => x.type === "season" && !x.archived && (!x.end || Date.parse(x.end) >= Date.now()))) ctx.repo.save({ ...r, end: new Date().toISOString() }, { what: "season ended" }); ctx.repo.save({ type: "season", domain: "goals", title: SEASONS[k].label, start: new Date(`${f.get("start")}T00:00`).toISOString(), end: f.get("end") ? new Date(`${f.get("end")}T23:59`).toISOString() : null, extra: { season: k } }); haptic("success"); ctx.rerender(); });
+  view.querySelector("#ss").addEventListener("submit", (e) => { e.preventDefault(); const f = new FormData(e.target), k = f.get("k");
+    // check the new season first; the current one ends only if the new one is valid
+    const st = Date.parse(`${f.get("start")}T00:00`), en = f.get("end") ? Date.parse(`${f.get("end")}T23:59`) : null;
+    if (!SEASONS[k] || !Number.isFinite(st) || (en != null && !(en > st))) { ctx.say("Give the season a start date, and an end after it (or no end)."); haptic("warn"); return; }
+    for (const r of ctx.repo.all().filter((x) => x.type === "season" && !x.archived && (!x.end || Date.parse(x.end) >= Date.now()))) ctx.repo.save({ ...r, end: new Date().toISOString() }, { what: "season ended" }); ctx.repo.save({ type: "season", domain: "goals", title: SEASONS[k].label, start: new Date(`${f.get("start")}T00:00`).toISOString(), end: f.get("end") ? new Date(`${f.get("end")}T23:59`).toISOString() : null, extra: { season: k } }); haptic("success"); ctx.rerender(); });
   view.querySelectorAll("[data-mode]").forEach((b) => b.addEventListener("click", () => { ctx.saveSettings({ mode: b.dataset.mode }); haptic("select"); if (b.dataset.mode === "focus") location.hash = "#/focus"; else ctx.rerender(); }));
 }
 
 // ---------- emergency vault ----------
-let vaultPass = null, vaultOpen = null;
+let vaultPass = null, vaultOpen = null, vaultVisit = 0;
 function renderVault({ view, ctx }) {
+  // an unlock that finishes after the learner has left this visit is thrown away, never shown later
+  const visit = ++vaultVisit, here = () => visit === vaultVisit && location.hash.startsWith("#/vault");
+  addEventListener("hashchange", () => { if (!location.hash.startsWith("#/vault")) { vaultVisit++; vaultPass = null; vaultOpen = null; } }, { once: true });
   const sealed = ctx.repo.meta("_vault", null);
   const lockOnLeave = () => addEventListener("hashchange", () => { vaultPass = null; vaultOpen = null; }, { once: true });
   const head = pageHead({ kicker: "Emergency and important information", kickerIcon: "lock", title: "Your vault", sub: "Encrypted on this device with your passphrase (AES-256, PBKDF2). Gradify stores only ciphertext and can't open it. Forget the passphrase and nobody can, including Gradify." });
@@ -166,19 +174,33 @@ function renderVault({ view, ctx }) {
     view.querySelector("#vt").addEventListener("submit", async (e) => {
       e.preventDefault(); const f = new FormData(e.target), p = String(f.get("p")), err = view.querySelector("#vt-err");
       try {
-        if (!sealed) { if (p !== f.get("p2")) throw new Error("Those don't match."); const pr = passphraseProblem(p); if (pr) throw new Error(pr); vaultOpen = {}; vaultPass = p; ctx.repo.putMeta("_vault", await seal({}, p)); }
-        else { vaultOpen = await unseal(sealed, p); vaultPass = p; }
+        let opened;
+        if (!sealed) { if (p !== f.get("p2")) throw new Error("Those don't match."); const pr = passphraseProblem(p); if (pr) throw new Error(pr); ctx.repo.putMeta("_vault", await seal({}, p)); opened = {}; }
+        else opened = await unseal(sealed, p);
+        if (!here()) return; // left while it was working
+        vaultOpen = opened; vaultPass = p; // only once it's saved (or opened) and still this visit
         haptic("success"); renderVault({ view, ctx });
       } catch (x) { err.hidden = false; err.textContent = x.message; haptic("warn"); }
     });
     return;
   }
   lockOnLeave();
-  view.innerHTML = `<section class="lifeos-page life-page l-vault">${head}<form id="vt-e">${VAULT.map(([k, t, sub]) => widget({ title: t, body: `<div class="l-form"><label class="wide">${esc(sub)}<textarea name="${k}" maxlength="2500">${esc(vaultOpen[k] || "")}</textarea></label></div>` })).join("")}
+  view.innerHTML = `<section class="lifeos-page life-page l-vault">${head}<form id="vt-e">${VAULT.map(([k, t, sub]) => widget({ title: t, body: `<div class="l-form"><label class="wide">${esc(sub)}<textarea name="${k}" maxlength="1000">${esc(vaultOpen[k] || "")}</textarea></label></div>` })).join("")}
     <div class="row-actions"><button class="btn btn-light lg btn-sm"><span>Save and lock</span></button><button type="button" class="btn btn-ghost lg btn-sm" id="vt-print"><span>Print an emergency sheet</span></button><button type="button" class="btn btn-ghost lg btn-sm" id="vt-lock"><span>Lock without saving</span></button></div></form></section>`;
-  view.querySelector("#vt-e").addEventListener("submit", async (e) => { e.preventDefault(); const c = Object.fromEntries(new FormData(e.target)); ctx.repo.putMeta("_vault", await seal(c, vaultPass)); vaultOpen = null; vaultPass = null; haptic("success"); ctx.say("Vault encrypted and locked."); renderVault({ view, ctx }); });
+  view.querySelector("#vt-e").addEventListener("submit", async (e) => { e.preventDefault(); const c = Object.fromEntries(new FormData(e.target)); const sealedNow = await seal(c, vaultPass);
+    // the account keeps entries under 16 KB, and encryption makes text bigger: too big would never sync
+    if (JSON.stringify(sealedNow).length > 15000) { ctx.say("That's more than the vault can keep in one piece. Shorten a section (emoji and accents take more room)."); haptic("warn"); return; }
+    ctx.repo.putMeta("_vault", sealedNow); vaultOpen = null; vaultPass = null; haptic("success"); ctx.say("Vault encrypted and locked."); renderVault({ view, ctx }); });
   view.querySelector("#vt-lock").addEventListener("click", () => { vaultOpen = null; vaultPass = null; renderVault({ view, ctx }); });
-  view.querySelector("#vt-print").addEventListener("click", () => { const c = Object.fromEntries(new FormData(view.querySelector("#vt-e"))); const w = open("", "_blank", "noopener"); if (!w) return; w.document.write(`<title>Emergency information</title><body style="font:15px/1.5 system-ui;padding:24px">${VAULT.map(([k, t]) => `<h2>${esc(t)}</h2><p style="white-space:pre-wrap">${esc(c[k] || "–")}</p>`).join("")}</body>`); w.document.close(); w.print(); });
+  // printed from this page (a print-only sheet), so no popup is needed; the sheet is removed straight after
+  view.querySelector("#vt-print").addEventListener("click", () => {
+    const c = Object.fromEntries(new FormData(view.querySelector("#vt-e")));
+    const sheet = Object.assign(document.createElement("div"), { className: "l-print-sheet" });
+    sheet.innerHTML = `<h1>Emergency information</h1>${VAULT.map(([k, t]) => `<h2>${esc(t)}</h2><p>${esc(c[k] || "–")}</p>`).join("")}`;
+    document.body.append(sheet); document.documentElement.classList.add("l-printing");
+    const done = () => { sheet.remove(); document.documentElement.classList.remove("l-printing"); };
+    addEventListener("afterprint", done, { once: true }); print(); setTimeout(done, 60e3);
+  });
 }
 
 // ---------- automations ----------
@@ -193,13 +215,14 @@ function renderAutomations({ view, ctx }) {
   view.querySelectorAll("[data-del]").forEach((b) => b.addEventListener("click", () => { const list = ctx.rules(); const [gone] = list.splice(Number(b.dataset.del), 1); ctx.saveRules(list); ctx.say(`Deleted “${gone.name}”.`, { undo: () => { ctx.saveRules([...ctx.rules(), gone]); ctx.rerender(); } }); ctx.rerender(); }));
   view.querySelector("#ab-say").addEventListener("submit", (e) => { e.preventDefault(); const r = ruleFromText(e.target.t.value); const out = view.querySelector("#ab-say-out");
     if (!r) { out.textContent = "I couldn't turn that into a rule. Start with “When…” or “Every…”, or use the builder below."; haptic("warn"); return; }
-    const tier = ruleTier(r); ctx.saveRules([...ctx.rules(), { ...r, enabled: tier < 3 }]); haptic("success"); ctx.say(`Rule added: ${r.name}${tier === 3 ? " (off: it would send or pay, so Gradify only drafts it)" : ""}.`); ctx.rerender(); });
-  view.querySelector("#ab").addEventListener("submit", (e) => { e.preventDefault(); const f = Object.fromEntries(new FormData(e.target)); const r = makeRule({ on: f.on, when: { days: Number(f.days), domain: f.domain || undefined }, then: { do: f.do, title: f.title, domain: f.domain || undefined }, enabled: true }); if (!r) return; ctx.saveRules([...ctx.rules(), r]); haptic("success"); ctx.rerender(); });
+    const tier = ruleTier(r); ctx.saveRules([...ctx.rules(), { ...r, enabled: false }]); haptic("success"); ctx.say(`Rule added, switched off: “${r.name}”. Tick it to turn it on${tier === 3 ? " (it would send or pay, so Gradify only drafts it)" : ""}.`); ctx.rerender(); });
+  view.querySelector("#ab").addEventListener("submit", (e) => { e.preventDefault(); const f = Object.fromEntries(new FormData(e.target)); const r = makeRule({ on: f.on, when: { days: Number(f.days), domain: f.domain || undefined }, then: { do: f.do, title: f.title, domain: f.domain || undefined }, enabled: false }); if (!r) return; ctx.saveRules([...ctx.rules(), r]); haptic("success"); ctx.say(`Rule added, switched off. Tick it to turn it on.`); ctx.rerender(); });
 }
 
 // ---------- reality check ----------
 async function renderBalance({ view, ctx }) {
   const s = ctx.settings(), on = ctx.enabled(), bl = await ctx.blocks(0, 28);
+  if (ctx.current && !ctx.current()) return; // moved on while waiting
   const minutes = minutesByDomain(bl, ctx.repo.all(), { from: dayKey(Date.now() - 28 * DAY), to: dayKey(new Date()) });
   for (const r of ctx.records()) if (r.status === "done" && r.mins && r.updated > Date.now() - 28 * DAY && !r.extra?.blockId) minutes[r.domain] = (minutes[r.domain] || 0) + r.mins;
   const stated = Object.fromEntries(on.map((d) => [d, s.stated?.[d] ?? 5]));
@@ -236,16 +259,21 @@ async function renderPrivacy({ view, ctx }) {
     const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([JSON.stringify(bundle, null, 2)], { type: "application/json" })), download: `gradify-life-${dayKey(new Date())}.json` });
     document.body.append(a); a.click(); a.remove(); haptic("success"); ctx.rerender();
   });
+  // deleting needs every record visible: while private records are locked, unlock first (or they'd be missed)
+  const lockedOut = () => { if (ctx.crypt.on() && !ctx.crypt.unlocked()) { ctx.say("Unlock your private records first, so nothing is missed."); haptic("warn"); return true; } return false; };
   view.querySelectorAll("[data-erase]").forEach((b) => b.addEventListener("click", async () => {
+    if (lockedOut()) return;
     const dom = b.dataset.erase, n = ctx.repo.all().filter((r) => r.domain === dom).length;
     if (!(await confirmDestructive({ title: `Delete everything in ${domainOf(dom).label}?`, body: `${n} record${n === 1 ? "" : "s"} go from every device. This can't be undone. Export first if you might want them.`, confirm: `Delete ${n} record${n === 1 ? "" : "s"}` }))) return;
+    await ctx.crypt.flush(); // no pending encrypted write lands after the delete
     const gone = ctx.repo.eraseDomain(dom); const shredded = ctx.crypt.shred(dom); await addReceipt("erase", dom, { records: gone, ...(shredded ? { keyShredded: 1 } : {}) });
     const c2 = { ...(ctx.settings().consent || {}) }; delete c2[dom]; ctx.saveSettings({ consent: c2 }); haptic("warn"); ctx.rerender();
   }));
   view.querySelector("#pv-all").addEventListener("click", async () => {
+    if (lockedOut()) return;
     const n = ctx.repo.all().length;
     if (!(await confirmDestructive({ title: "Delete all of Life?", body: `Every Life record (${n}), rule, setting, the vault and its history go from every device. Your studying, notes and flashcards stay.`, confirm: "Delete all of Life" }))) return;
-    ctx.repo.eraseAll(); const r = await receipt({ op: "erase", domain: "all", counts: { records: n } }); ctx.saveSettings({ receipts: [r] }); haptic("warn"); location.hash = "#/life";
+    await ctx.crypt.flush(); ctx.repo.eraseAll(); const r = await receipt({ op: "erase", domain: "all", counts: { records: n } }); ctx.saveSettings({ receipts: [r] }); haptic("warn"); location.hash = "#/life";
   });
   view.querySelectorAll("[data-withdraw]").forEach((b) => b.addEventListener("click", () => { const d = b.dataset.withdraw, c2 = { ...(ctx.settings().consent || {}) }; delete c2[d]; const p = ctx.settings().perms || {}; ctx.saveSettings({ consent: c2, perms: { ...p, [d]: { ...(p[d] || {}), on: false } } }); haptic("select"); ctx.say(`Consent withdrawn: ${domainOf(d).label} is off.`); ctx.rerender(); }));
   view.querySelector("#pv-who")?.addEventListener("change", (e) => { const who = e.target.value; view.querySelectorAll("[data-who]").forEach((li) => { li.hidden = Boolean(who) && li.dataset.who !== who; }); });

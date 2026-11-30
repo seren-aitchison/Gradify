@@ -111,31 +111,50 @@ export const isSealed = (v) => Boolean(v && v._enc && v._enc.ct);
  * it). While locked, sealed records aren't listed at all (lockedCount() says how many there are) and can't change.
  */
 export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) } = {}) {
-  let session = null, enabled = false;
+  let session = null, enabled = false, failed = new Map();
   const open = new Map(), pending = new Set();
-  const write = (p) => { pending.add(p); p.finally(() => pending.delete(p)); return p; };
+  // a background seal that fails keeps its plaintext here (in memory only) and is retried by flush(); never unhandled
+  const write = (key, value) => {
+    const p = sealRecord(session, value).then((x) => { inner.put(key, x); failed.delete(key); }, (e) => { failed.set(key, { value, error: e }); });
+    pending.add(p); p.then(() => pending.delete(p)); return p;
+  };
   const sealedEntries = () => inner.list().filter((e) => isSealed(e.value));
+  const sealedAt = (key) => isSealed(inner.list().find((e) => e.key === key)?.value);
   return {
     list() { return [...inner.list().filter((e) => !isSealed(e.value)).filter((e) => !open.has(e.key)), ...[...open].map(([key, value]) => ({ key, value }))]; },
+    /** every stored key, sealed ones included (for deleting everything while locked) */
+    keys() { return [...new Set([...inner.list().map((e) => e.key), ...open.keys()])]; },
     put(key, value) {
+      // while locked, a sealed record can't change: not even to plaintext (an undo or rollback of an older copy)
+      if (enabled && !session && sealedAt(key)) throw new Error("Unlock your private records first");
       if (enabled && value && value.id && shouldSeal(value)) {
         if (!session) throw new Error("Unlock your private records first");
-        open.set(key, value); write(sealRecord(session, value).then((s) => inner.put(key, s)));
-      } else { open.delete(key); inner.put(key, value); }
+        open.set(key, value); write(key, value);
+      } else { open.delete(key); failed.delete(key); inner.put(key, value); }
     },
-    del(key) { open.delete(key); inner.del(key); },
+    del(key) { open.delete(key); failed.delete(key); inner.del(key); },
     async unlock(s) {
-      session = s; enabled = true; open.clear();
-      for (const e of sealedEntries()) { try { open.set(e.key, await openRecord(s, e.value)); } catch { /* its area was shredded: unreadable by design */ } }
-      // anything private still in plain text (from before encryption was on) is encrypted now
-      for (const e of inner.list()) if (!isSealed(e.value) && e.value?.id && shouldSeal(e.value)) { open.set(e.key, e.value); await write(sealRecord(s, e.value).then((x) => inner.put(e.key, x))); }
+      const opened = new Map();
+      try {
+        for (const e of sealedEntries()) { try { opened.set(e.key, await openRecord(s, e.value)); } catch { /* its area was shredded: unreadable by design */ } }
+        // anything private still in plain text (from before encryption was on) is encrypted now
+        const plain = inner.list().filter((e) => !isSealed(e.value) && e.value?.id && shouldSeal(e.value));
+        for (const e of plain) { const x = await sealRecord(s, e.value); inner.put(e.key, x); opened.set(e.key, e.value); }
+      } catch (e) { lockSession(s); throw e; } // nothing half-open: no session, no plaintext kept
+      session = s; enabled = true; open.clear(); for (const [k, v] of opened) open.set(k, v);
       return open.size;
     },
-    lock() { lockSession(session); session = null; open.clear(); },
+    lock() { lockSession(session); session = null; open.clear(); failed.clear(); },
     enable(on) { enabled = on; },
     isUnlocked: () => Boolean(session),
     lockedCount: () => (session ? 0 : sealedEntries().filter((e) => !String(e.key).startsWith("_")).length), // records, not their history
-    flush: () => Promise.all([...pending]),
+    /** wait for every pending seal; retry any that failed; resolves with how many still couldn't be stored */
+    async flush() {
+      await Promise.all([...pending]);
+      if (session) for (const [k, f] of [...failed]) await write(k, f.value);
+      return failed.size;
+    },
+    failures: () => [...failed].map(([key, f]) => ({ key, error: String(f.error?.message || f.error) })),
     session: () => session,
   };
 }

@@ -28,7 +28,8 @@ export function inventory(records, perms) {
 
 const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
 export async function sha256(text) { return hex(await globalThis.crypto.subtle.digest("SHA-256", new TextEncoder().encode(text))); }
-const canon = (v) => JSON.stringify(v, Object.keys(v).sort());
+// keys sorted at every level, so a nested count is covered by the digest too
+const canon = (v) => JSON.stringify(v, (k, x) => (x && typeof x === "object" && !Array.isArray(x) ? Object.fromEntries(Object.keys(x).sort().map((key) => [key, x[key]])) : x));
 
 /** the learner's whole LifeOS as one portable file */
 export function exportBundle({ records = [], rules = [], perms = {}, prefs = {}, history = [], now = new Date() } = {}) {

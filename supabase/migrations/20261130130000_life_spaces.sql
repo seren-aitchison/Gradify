@@ -28,7 +28,8 @@ create table public.life_space_items (
   id text not null check (length(id) between 1 and 64),
   value jsonb not null check (octet_length(value::text) <= 16384),
   updated_at timestamptz not null default now(),
-  updated_by uuid not null default auth.uid() references auth.users (id) on delete set null,
+  -- nullable so deleting a member's account can clear their name from what they changed (the item stays)
+  updated_by uuid default auth.uid() references auth.users (id) on delete set null,
   primary key (space_id, id)
 );
 
@@ -51,7 +52,8 @@ create function public.join_life_space(code text) returns uuid language plpgsql 
 declare s uuid;
 begin
   if auth.uid() is null then raise exception 'sign in first'; end if;
-  select id into s from public.life_spaces where invite = code;
+  -- the space row is locked, so two joins at once can't both see 11 members and make 13
+  select id into s from public.life_spaces where invite = code for update;
   if s is null then raise exception 'no space with that code'; end if;
   if (select count(*) from public.life_space_members where space_id = s) >= 12 then raise exception 'that space is full'; end if;
   insert into public.life_space_members (space_id, user_id) values (s, auth.uid()) on conflict do nothing;
@@ -60,7 +62,12 @@ end $$;
 
 -- every change to an item is stamped by the server: who and when
 create function public.life_space_item_stamp() returns trigger language plpgsql security definer set search_path = public as $$
-begin new.updated_at := now(); new.updated_by := auth.uid(); return new; end $$;
+begin
+  -- a member's edit is stamped by the server; the database's own clean-up (an account deleted, no user) keeps the null
+  new.updated_at := now();
+  if auth.uid() is not null then new.updated_by := auth.uid(); elsif tg_op = 'INSERT' then new.updated_by := null; end if;
+  return new;
+end $$;
 create trigger life_space_item_stamp before insert or update on public.life_space_items for each row execute function public.life_space_item_stamp();
 
 alter table public.life_spaces enable row level security;

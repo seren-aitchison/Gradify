@@ -8,13 +8,15 @@
 //   bulk(records, ids, op)             the same change to many records: done, archive, move area, priority, tag
 // Pure (tests/life.test.mjs).
 import { DOMAINS, domainOf, TYPES } from "./domains.js";
-import { rank } from "./schedule.js";
+import { rank, dayKey } from "./schedule.js";
 
 const DAY = 864e5;
 const live = (r) => !r.archived;
 const open = (r) => !["done", "skipped", "archived"].includes(r.status);
 const dueOf = (r) => r.cutoff || r.due || (r.kind === "temporal" ? r.start : null);
 const startOfDay = (d) => { const x = new Date(d); x.setHours(0, 0, 0, 0); return +x; };
+/** local midnight n calendar days after d's (a daylight-saving day is 23 or 25 hours, so never d + n × 24h) */
+const dayStart = (d, n = 0) => { const x = new Date(d); x.setHours(0, 0, 0, 0); x.setDate(x.getDate() + n); return +x; };
 export const CONTEXTS = Object.freeze(["home", "computer", "phone", "out", "work", "campus", "anywhere"]);
 
 export const TASK_VIEWS = Object.freeze([
@@ -26,12 +28,12 @@ export function taskView(records, view = "today", { now = new Date() } = {}) {
   const t = +new Date(now), d0 = startOfDay(now);
   const tasks = records.filter((r) => live(r) && r.kind === "actionable");
   const openTasks = tasks.filter(open);
-  const within = (n) => openTasks.filter((r) => dueOf(r) && Date.parse(dueOf(r)) < d0 + (n + 1) * DAY);
+  const within = (n) => openTasks.filter((r) => dueOf(r) && Date.parse(dueOf(r)) < dayStart(now, n + 1));
   const byDue = (a, b) => (dueOf(a) || "~").localeCompare(dueOf(b) || "~");
   const group = (fn, order) => { const m = new Map(order.map((k) => [k[0], { key: k[0], label: k[1], items: [] }])); for (const r of openTasks) { const k = fn(r); (m.get(k) || m.set(k, { key: k, label: String(k), items: [] }).get(k)).items.push(r); } return [...m.values()].filter((g) => g.items.length).map((g) => ({ ...g, items: g.items.sort(byDue) })); };
   switch (view) {
     case "today": {
-      const due = openTasks.filter((r) => (dueOf(r) && Date.parse(dueOf(r)) < d0 + DAY) || r.extra?.block?.day === new Date(now).toISOString().slice(0, 10) || (r.type === "habit"));
+      const due = openTasks.filter((r) => (dueOf(r) && Date.parse(dueOf(r)) < dayStart(now, 1)) || r.extra?.block?.day === dayKey(now) || (r.type === "habit"));
       const best = rank(openTasks.filter((r) => !due.includes(r)), { now }).slice(0, 3).map((x) => x.rec);
       return [{ key: "today", label: "Due or planned today", items: due.sort(byDue) }, { key: "suggested", label: "If there's time", items: best }].filter((g) => g.items.length);
     }
@@ -48,7 +50,7 @@ export function taskView(records, view = "today", { now = new Date() } = {}) {
     }
     case "timeline": return [{ key: "timeline", label: "In date order", items: openTasks.filter(dueOf).sort(byDue) }, { key: "nodate", label: "No date", items: openTasks.filter((r) => !dueOf(r)) }].filter((g) => g.items.length);
     case "calendar": {
-      const out = []; for (let i = 0; i < 7; i++) { const s = d0 + i * DAY; out.push({ key: `d${i}`, label: new Date(s).toLocaleDateString("en-GB", { weekday: "short", day: "numeric" }), items: openTasks.filter((r) => { const x = dueOf(r) ? Date.parse(dueOf(r)) : r.extra?.block ? Date.parse(`${r.extra.block.day}T12:00`) : null; return x != null && x >= s && x < s + DAY; }).sort(byDue) }); }
+      const out = []; for (let i = 0; i < 7; i++) { const s = dayStart(now, i), e = dayStart(now, i + 1); out.push({ key: `d${i}`, label: new Date(s).toLocaleDateString("en-GB", { weekday: "short", day: "numeric" }), items: openTasks.filter((r) => { const x = dueOf(r) ? Date.parse(dueOf(r)) : r.extra?.block ? Date.parse(`${r.extra.block.day}T12:00`) : null; return x != null && x >= s && x < e; }).sort(byDue) }); }
       return out;
     }
     case "priority": return group((r) => r.priority, [[1, "Most important"], [2, "High"], [3, "Normal"], [4, "Low"]]);
@@ -66,18 +68,21 @@ const KIND_OF = { tasks: (r) => r.kind === "actionable", events: (r) => r.kind =
 export function parseQuery(q, { now = new Date() } = {}) {
   let s = ` ${String(q || "").toLowerCase().trim()} `; const out = { kind: "all", words: [] };
   const take = (re, fn) => { const m = s.match(re); if (m) { fn(m); s = s.replace(re, " "); } };
+  // explicit filters first, so "#project" is a tag, not the kind "projects"
+  take(/#([\w-]+)/, (m) => { out.tag = m[1]; });
+  take(/\bin:(\w+)/, (m) => { out.area = DOMAINS.find((d) => d.id.startsWith(m[1]) || d.label.toLowerCase().startsWith(m[1]))?.id; });
   take(/\b(tasks?|events?|notes?|people|persons?|documents?|docs?|projects?|bills?|money|spending)\b/, (m) => { const w = m[1]; out.kind = /task/.test(w) ? "tasks" : /event/.test(w) ? "events" : /note/.test(w) ? "notes" : /people|person/.test(w) ? "people" : /doc/.test(w) ? "documents" : /project/.test(w) ? "projects" : "money"; if (/bill/.test(w)) out.type = "bill"; });
   take(/\b(over|above|more than) £?(\d+(?:\.\d+)?)/, (m) => { out.overAmount = Number(m[2]); });
   take(/\b(under|below|less than) £?(\d+(?:\.\d+)?)/, (m) => { out.underAmount = Number(m[2]); });
-  take(/\b(due )?(next|this) week\b/, () => { out.dueWithin = 7; });
+  // this week: today to Sunday; next week: the Monday after to the Sunday after (UK weeks)
+  take(/\b(due )?this week\b/, () => { const dow = (new Date(now).getDay() + 6) % 7; out.dueFrom = 0; out.dueWithin = 6 - dow; });
+  take(/\b(due )?next week\b/, () => { const dow = (new Date(now).getDay() + 6) % 7; out.dueFrom = 7 - dow; out.dueWithin = 13 - dow; });
   take(/\b(due )?(today)\b/, () => { out.dueWithin = 0; });
   take(/\b(due )?(tomorrow)\b/, () => { out.dueWithin = 1; });
   take(/\b(due )?this month\b/, () => { out.dueWithin = 31; });
   take(/\bhaven'?t (contacted|seen|spoken to|talked to)( in)? (\d+) (day|week|month)s?\b/, (m) => { out.notContactedDays = Number(m[3]) * ({ day: 1, week: 7, month: 30 })[m[4]]; out.kind = "people"; });
   take(/\b(completed|finished|done)\b/, () => { out.done = true; });
   take(/\bthis year\b/, () => { out.thisYear = new Date(now).getFullYear(); });
-  take(/#([\w-]+)/, (m) => { out.tag = m[1]; });
-  take(/\bin:(\w+)/, (m) => { out.area = DOMAINS.find((d) => d.id.startsWith(m[1]) || d.label.toLowerCase().startsWith(m[1]))?.id; });
   take(/\b(about|for|with|mentioning)\b/, () => {});
   out.words = s.split(/\s+/).filter((w) => w.length > 1 && !["i", "me", "my", "the", "a", "an", "all", "show", "find", "and", "of", "due"].includes(w));
   return out;
@@ -93,10 +98,10 @@ export function search(query, records, { now = new Date(), kind = null } = {}) {
     if (q.tag && !r.tags.includes(q.tag)) return false;
     if (q.overAmount != null && !(Number(r.amount) > q.overAmount)) return false;
     if (q.underAmount != null && !(r.amount != null && Number(r.amount) < q.underAmount)) return false;
-    if (q.dueWithin != null) { const d = dueOf(r) || r.renews || r.expires; if (!d || Date.parse(d) >= d0 + (q.dueWithin + 1) * DAY || (open(r) === false)) return false; }
+    if (q.dueWithin != null) { const d = dueOf(r) || r.renews || r.expires; if (!d || Date.parse(d) >= dayStart(now, q.dueWithin + 1) || (q.dueFrom && Date.parse(d) < dayStart(now, q.dueFrom)) || (open(r) === false)) return false; }
     if (q.notContactedDays != null) { const last = r.extra?.lastContact ? Date.parse(r.extra.lastContact) : r.created; if ((t - last) / DAY < q.notContactedDays) return false; }
     if (q.done && r.status !== "done") return false;
-    if (q.thisYear && new Date(r.updated).getFullYear() !== q.thisYear) return false;
+    if (q.thisYear && new Date(q.done ? (r.extra?.doneAt ? Date.parse(r.extra.doneAt) : r.updated) : r.updated).getFullYear() !== q.thisYear) return false;
     const hay = `${r.title} ${r.notes} ${r.tags.join(" ")} ${r.place || ""} ${r.ref || ""} ${r.why || ""} ${JSON.stringify(r.extra?.checklist || "")} ${domainOf(r.domain)?.label || ""} ${TYPES[r.type]?.label || ""}`.toLowerCase();
     return q.words.every((w) => hay.includes(w));
   });
@@ -115,7 +120,8 @@ export function bulk(records, ids, op, value) {
       case "area": return { ...r, domain: value };
       case "priority": return { ...r, priority: Number(value) };
       case "tag": return { ...r, tags: [...new Set([...r.tags, String(value).toLowerCase()])] };
-      case "snooze": { const d = new Date(dueOf(r) || Date.now()); d.setDate(d.getDate() + (Number(value) || 1)); return { ...r, due: d.toISOString(), cutoff: r.cutoff ? d.toISOString() : null }; }
+      // n days from today, or from its due date if that's still ahead (an overdue task must not stay overdue)
+      case "snooze": { const due = dueOf(r) ? new Date(dueOf(r)) : null, base = due && +due > Date.now() ? due : new Date(); if (due && base !== due) base.setHours(due.getHours(), due.getMinutes(), 0, 0); base.setDate(base.getDate() + (Number(value) || 1)); return { ...r, due: base.toISOString(), cutoff: r.cutoff ? base.toISOString() : null }; }
       default: return r;
     }
   });

@@ -401,7 +401,8 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
     { keys: "g i", label: "Life inbox", group: "Life", run: go("lifeinbox") },
     { keys: "g k", label: "Life tasks", group: "Life", run: go("lifetasks/today") },
     { keys: "g a", label: "Life analytics", group: "Life", run: go("lifeanalytics") },
-    { keys: "q", label: "Capture anything into Life", group: "Life", run: () => { const f = () => document.querySelector(".l-cap input")?.focus(); if (document.querySelector(".l-cap input")) f(); else { location.hash = "#/lifeinbox"; setTimeout(f, 400); } } },
+    // focus the capture box as soon as it's drawn (the first Life screen loads its code first), however long that takes
+    { keys: "q", label: "Capture anything into Life", group: "Life", run: () => { const f = () => document.querySelector(".l-cap input")?.focus(); if (document.querySelector(".l-cap input")) { f(); return; } location.hash = "#/lifeinbox"; const view = document.querySelector("#view") || document.body, mo = new MutationObserver(() => { if (document.querySelector(".l-cap input")) { mo.disconnect(); f(); } }); mo.observe(view, { childList: true, subtree: true }); setTimeout(() => mo.disconnect(), 10e3); } },
   ]);
 
   // ----- phones and tablets: the five sections in the tab bar, each opening its first screen -----

@@ -22,7 +22,7 @@ import { dayKey, rank } from "../life/schedule.js";
 import { lifeContext, lifeStyles, widget, listHtml, recordForm, readForm, wireLife, when, gbp, hueOf, statusHtml, flagsHtml, pageHead, metaOf } from "./life-ui.js";
 import { renderMore, MORE_ROUTES } from "./life-more.js";
 import { areaDepth, wireAreaDepth } from "./life-tools.js";
-import { TOOL_ROUTES, renderTool, voiceButton, wireVoice, consent, recordExtras, wireRecordExtras, applyA11y, refreshNotices, bioCheck } from "./life-tools.js";
+import { TOOL_ROUTES, renderTool, setVoiceAllowed, voiceButton, wireVoice, consent, recordExtras, wireRecordExtras, applyA11y, refreshNotices, bioCheck } from "./life-tools.js";
 
 const DAY = 864e5;
 const todayIso = () => new Date().toISOString().slice(0, 10);
@@ -31,13 +31,16 @@ const todayIso = () => new Date().toISOString().slice(0, 10);
 /** save a captured line: the thing itself, and any prerequisites linked to it with their cutoffs */
 export function saveCapture(ctx, text, { status, domain } = {}) {
   const p = parseCapture(text, { now: new Date() }); if (!p) return null;
+  // nothing switches on a sensitive area without its consent: such a capture waits in the inbox instead
+  const needsYes = (d) => domainOf(d)?.sensitive && !ctx.perms()[d]?.on && !ctx.settings().consent?.[d];
+  if (!domain && (needsYes(p.domain) || p.prerequisites.some((x) => needsYes(x.domain || p.domain)))) { domain = "time"; status = status || "inbox"; }
   if (domain) { p.domain = domain; p.type = "task"; p.prerequisites = p.prerequisites.map((x) => ({ ...x, domain })); }
   const vague = p.domain === "time" && !p.anchor && !p.amount && p.type === "task";
   const main = ctx.repo.save({ title: p.title, domain: p.domain, type: p.type, due: p.due, start: p.start, mins: p.mins, place: p.place || null, amount: p.amount, recur: p.recur, tags: p.tags, status: status || (vague ? "inbox" : "todo"), source: "capture", notes: p.raw !== p.title ? p.raw : "" });
   const pre = p.prerequisites.map((x) => ctx.repo.save({ title: x.title, domain: x.domain || main.domain, type: "errand", mins: x.mins, cutoff: x.cutoff, due: x.cutoff, place: x.place, source: "capture", links: [{ to: main.id, rel: "prerequisite_for" }], extra: { leadHours: x.leadHours } }));
   // capturing into an area that's off switches it on: nothing captured should disappear from view
   const doms = [...new Set([main, ...pre].map((r) => r.domain))].filter((d) => !ctx.perms()[d]?.on);
-  if (doms.length) { const perms = ctx.settings().perms || {}; ctx.saveSettings({ perms: { ...perms, ...Object.fromEntries(doms.map((d) => [d, { ai: !domainOf(d).sensitive, share: false, ...(perms[d] || {}), on: true }])) } }); }
+  if (doms.length && doms.every((d) => !needsYes(d))) { const perms = ctx.settings().perms || {}; ctx.saveSettings({ perms: { ...perms, ...Object.fromEntries(doms.map((d) => [d, { ai: !domainOf(d).sensitive, share: false, ...(perms[d] || {}), on: true }])) } }); }
   return { p, main, pre, turnedOn: doms };
 }
 function captureBar(id = "lc") {
@@ -91,8 +94,13 @@ async function planWeek(ctx) {
 /** a lighter day: today's heavy Life blocks move to tomorrow's free time (one Undo puts them back) */
 async function lighten(ctx) {
   const heavy = ctx.records().filter((r) => r.status === "scheduled" && r.load === "high" && r.extra?.block?.day === dayKey(new Date()));
-  for (const r of heavy) { if (r.extra.blockId) await ctx.store.deleteBlock(r.extra.blockId).catch(() => {}); ctx.repo.save({ ...r, status: "todo", extra: { ...r.extra, blockId: null, block: null } }, { who: "suggestion", what: "moved off a low-energy day" }); }
-  ctx.say(heavy.length ? `Took ${heavy.length} heavy block${heavy.length === 1 ? "" : "s"} off today. Schedule them again when you're ready.` : "Today has nothing heavy to move.");
+  let moved = 0, stuck = 0;
+  for (const r of heavy) {
+    // the record lets go of its block only once the block is gone
+    if (r.extra.blockId && !(await ctx.store.deleteBlock(r.extra.blockId).then(() => true, () => false))) { stuck++; continue; }
+    const cur = ctx.repo.get(r.id); ctx.repo.save({ ...cur, status: "todo", extra: { ...cur.extra, blockId: null, block: null } }, { who: "suggestion", what: "moved off a low-energy day" }); moved++;
+  }
+  ctx.say(moved ? `Took ${moved} heavy block${moved === 1 ? "" : "s"} off today. Schedule them again when you're ready.${stuck ? ` ${stuck} couldn't be removed: try again.` : ""}` : stuck ? "Couldn't change your plan just now. Try again." : "Today has nothing heavy to move.");
 }
 
 // ---------- one area ----------
@@ -159,7 +167,7 @@ async function renderArea({ view, ctx }, id) {
     return;
   }
   const now = Date.now(), all = ctx.repo.all().filter((r) => r.domain === id), live = all.filter((r) => !r.archived);
-  const sel = view.dataset.lifeType || "";
+  const sel = view.dataset.lifeTypeArea === id && d.types.includes(view.dataset.lifeType) ? view.dataset.lifeType : ""; // per area
   const shown = filter(live, { type: sel || undefined });
   const c = cardSummary(id, live, { now: new Date(now) });
   const groups = d.types.map((t) => [t, shown.filter((r) => r.type === t)]).filter(([, x]) => x.length);
@@ -181,14 +189,15 @@ async function renderArea({ view, ctx }, id) {
     </div></section>`;
   wireLife(view, ctx);
   wireAreaDepth(view, ctx);
-  view.querySelectorAll("[data-type]").forEach((b) => b.addEventListener("click", () => { view.dataset.lifeType = b.dataset.type; haptic("select"); renderArea({ view, ctx }, id); }));
+  view.querySelectorAll("[data-type]").forEach((b) => b.addEventListener("click", () => { view.dataset.lifeType = b.dataset.type; view.dataset.lifeTypeArea = id; haptic("select"); renderArea({ view, ctx }, id); }));
 }
 
 // ---------- one record ----------
 async function renderRecord({ view, ctx }, id) {
   const r = ctx.repo.get(id);
   if (!r) { view.innerHTML = `<section class="lifeos-page life-page">${widget({ title: "Not found", state: "empty", empty: "This record was deleted, or is on another device that hasn't synced yet.", actions: `<a class="btn btn-light lg btn-sm" href="#/life"><span>Back to Life</span></a>` })}</section>`; return; }
-  const d = domainOf(r.domain), all = ctx.repo.all(), n = neighbourhood(id, all), hist = ctx.repo.history().filter((h) => h.id === id).slice(-12).reverse();
+  // while the device lock is on, sensitive records stay out of these lists too (ctx.records() applies it)
+  const d = domainOf(r.domain), all = ctx.bioLocked() ? [r, ...ctx.records().filter((x) => x.id !== r.id)] : ctx.repo.all(), n = neighbourhood(id, all), hist = ctx.repo.history().filter((h) => h.id === id).slice(-12).reverse();
   const checklist = r.extra?.checklist || [];
   const others = all.filter((x) => x.id !== id && !x.archived).sort((a, b) => a.title.localeCompare(b.title));
   view.innerHTML = `<section class="lifeos-page life-page" style="--hue:${hueOf(r.domain)}">
@@ -210,8 +219,12 @@ async function renderRecord({ view, ctx }, id) {
     </div></section>`;
   wireLife(view, ctx);
   wireRecordExtras(view, ctx, id);
-  const form = view.querySelector("#l-rec"); let tm;
-  form.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => { const next = readForm(form, ctx.repo.get(id)); if (!String(next.title || "").trim()) return; ctx.repo.save(next, { what: "edited" }); view.querySelector("#l-saved").textContent = "Saved."; }, 450); });
+  const form = view.querySelector("#l-rec"); let tm = 0;
+  // a pending edit is saved now, before anything redraws the form; a form that's gone never writes
+  const flush = () => { if (!tm) return; clearTimeout(tm); tm = 0; if (!form.isConnected) return; const next = readForm(form, ctx.repo.get(id)); if (!String(next.title || "").trim()) return; try { ctx.repo.save(next, { what: "edited" }); } catch (x) { ctx.say(x.message); } };
+  const rerender0 = ctx.rerender; ctx.rerender = () => { flush(); rerender0(); };
+  form.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => { tm = 1; flush(); const sv = view.querySelector("#l-saved"); if (sv) sv.textContent = "Saved."; }, 450); });
+  addEventListener("hashchange", flush, { once: true });
   form.addEventListener("change", (e) => { if (["type", "domain"].includes(e.target.name)) { ctx.repo.save(readForm(form, ctx.repo.get(id))); ctx.rerender(); } });
   form.addEventListener("submit", (e) => e.preventDefault());
   view.querySelector("#l-stage")?.addEventListener("change", (e) => { const cur = ctx.repo.get(id); ctx.repo.save({ ...cur, extra: { ...cur.extra, stage: e.target.value }, status: e.target.value === "Closed" ? "done" : cur.status }, { what: `stage: ${e.target.value}` }); haptic("select"); });
@@ -224,7 +237,7 @@ async function renderRecord({ view, ctx }, id) {
 
 // ---------- Life inbox zero ----------
 async function renderInbox({ view, ctx }) {
-  const items = ctx.repo.all().filter((r) => r.status === "inbox" && !r.archived);
+  const items = (ctx.bioLocked() ? ctx.records() : ctx.repo.all()).filter((r) => r.status === "inbox" && !r.archived);
   view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Gradify Life", kickerIcon: "upload", title: "Life inbox", sub: "Thoughts, tasks, receipts, bookings, ideas: capture first, organise later. Gradify suggests where each one goes." })}
     ${captureBar("li-cap")}
     <div class="life-grid"><div class="life-col">
@@ -240,10 +253,15 @@ async function renderInbox({ view, ctx }) {
     </div></div></section>`;
   wireCapture(view, ctx, "#li-cap");
   wireLife(view, ctx);
-  const file = (id, domain) => { const r = ctx.repo.get(id), p = parseCapture(r.notes || r.title, { now: new Date() }); ctx.repo.save({ ...r, domain, status: "todo", type: p?.domain === domain ? p.type : r.type }, { what: `filed in ${domainOf(domain).label}` }); };
-  view.querySelectorAll("[data-file]").forEach((b) => b.addEventListener("click", () => { file(b.closest("[data-id]").dataset.id, b.dataset.file); haptic("success"); ctx.rerender(); }));
-  view.querySelectorAll("[data-move]").forEach((s) => s.addEventListener("change", () => { if (!s.value) return; file(s.closest("[data-id]").dataset.id, s.value); haptic("success"); ctx.rerender(); }));
-  view.querySelector("#li-all")?.addEventListener("click", () => { let n = 0; view.querySelectorAll("[data-file]").forEach((b) => { file(b.closest("[data-id]").dataset.id, b.dataset.file); n++; }); ctx.say(`Filed ${n}.`); ctx.rerender(); });
+  // filing into an area that's off switches it on (asking first for health, money and people); declining keeps it here
+  const file = async (id, domain) => {
+    if (!ctx.perms()[domain]?.on) { if (!(await consent(ctx, domain))) return false; const p = ctx.settings().perms || {}; ctx.saveSettings({ perms: { ...p, [domain]: { ai: !domainOf(domain).sensitive, share: false, ...(p[domain] || {}), on: true } } }); }
+    const r = ctx.repo.get(id), p = parseCapture(r.notes || r.title, { now: new Date() });
+    try { ctx.repo.save({ ...r, domain, status: "todo", type: p?.domain === domain ? p.type : r.type }, { what: `filed in ${domainOf(domain).label}` }); return true; } catch (x) { ctx.say(x.message); return false; }
+  };
+  view.querySelectorAll("[data-file]").forEach((b) => b.addEventListener("click", async () => { if (await file(b.closest("[data-id]").dataset.id, b.dataset.file)) { haptic("success"); ctx.rerender(); } }));
+  view.querySelectorAll("[data-move]").forEach((s) => s.addEventListener("change", async () => { if (!s.value) return; if (await file(s.closest("[data-id]").dataset.id, s.value)) { haptic("success"); ctx.rerender(); } }));
+  view.querySelector("#li-all")?.addEventListener("click", async () => { let n = 0; for (const b of view.querySelectorAll("[data-file]")) if (await file(b.closest("[data-id]").dataset.id, b.dataset.file)) n++; ctx.say(`Filed ${n}.`); ctx.rerender(); });
   view.querySelector("#li-tpl").addEventListener("click", async () => (await import("./life-tools.js")).templatePicker(ctx));
   view.querySelector("#li-img").addEventListener("change", async (e) => {
     const f = e.target.files?.[0]; if (!f) return;
@@ -255,12 +273,16 @@ async function renderInbox({ view, ctx }) {
   });
   view.querySelector("#li-mail").addEventListener("submit", async (e) => {
     e.preventDefault();
-    const got = dedupe(fromEmail(e.target.t.value, { now: new Date() }), ctx.repo.all());
-    import("../life/depth.js").then(({ logImport }) => ctx.saveSettings({ imports: logImport(ctx.settings().imports, "email", { found: got.length, added: got.length ? 1 : 0, ...(got.length ? {} : { error: "no booking, bill, receipt or delivery found" }) }) }));
-    if (!got.length) { view.querySelector("#li-mail-out").innerHTML = `<p class="sub">Couldn't find a booking, bill, receipt or delivery in that. Capture it in one line instead.</p>`; return; }
+    if (ctx.settings().connectors?.email === false) { ctx.say("Pasted emails are switched off in Life settings › Connections."); return; }
+    const read = fromEmail(e.target.t.value, { now: new Date() }), got = dedupe(read, ctx.repo.all()), out = view.querySelector("#li-mail-out");
+    // fromEmail always finds something (a note at worst): nothing left means it's already here
+    if (!got.length) { out.innerHTML = `<p class="sub">${statusHtml("info")} That's already in Life.</p>`; return; }
     const dom = got[0].domain;
     if (dom && !ctx.perms()[dom]?.on) { if (!(await consent(ctx, dom))) return; const p = ctx.settings().perms || {}; ctx.saveSettings({ perms: { ...p, [dom]: { ai: !domainOf(dom).sensitive, share: false, ...(p[dom] || {}), on: true } } }); }
-    const r = ctx.repo.save({ ...got[0], status: got[0].status || "todo" }, { who: "import", what: "read from an email" });
+    let r;
+    try { r = ctx.repo.save({ ...got[0], status: got[0].status || "todo" }, { who: "import", what: "read from an email" }); } catch (x) { ctx.say(x.message); return; }
+    // logged once it's saved, so the connection's health says what really happened
+    import("../life/depth.js").then(({ logImport }) => ctx.saveSettings({ imports: logImport(ctx.settings().imports, "email", { found: read.length, added: 1, ...(r.type === "note" ? { note: "kept as a note: no booking, bill or delivery found" } : {}) }) }));
     view.querySelector("#li-mail-out").innerHTML = `<p>${statusHtml("info")} Found a <b>${esc(typeOf(r.type).label.toLowerCase())}</b>: <a href="#/life/r/${esc(r.id)}">${esc(r.title)}</a> ${esc(metaOf(r))}. Check the details: an email can be read wrongly.</p>`;
     e.target.reset(); haptic("success");
   });
@@ -308,6 +330,7 @@ async function renderSetup({ view, ctx }, stepId = "you") {
   </section>`;
   const finish = () => { if (!ctx.settings().setup) ctx.saveSettings({ setup: true, perms: { ...ctx.settings().perms, ...Object.fromEntries((on.length ? [] : BASIC).map((d) => [d, { on: true }])) } }); };
   view.querySelector("#ls-skip").addEventListener("click", () => { if (step.id === "reset") finish(); });
+  let planning = false;
   view.querySelector("#ls-next").addEventListener("click", async (e) => {
     const f = view.querySelector("#ls-f");
     if (step.id === "you" && f) { const v = Object.fromEntries(new FormData(f)); ctx.saveSettings({ prefs: { ...prefs, name: v.name.trim().slice(0, 40), tz: v.tz, weekStart: Number(v.weekStart), wake: mins(v.wake), sleep: mins(v.sleep), workFrom: mins(v.workFrom), workTo: mins(v.workTo), work: v.work === "1", peak: v.peak, notify: v.notify }, dashboard: { ...(s.dashboard || {}), density: v.density }, notify: { ...(s.notify || {}), mode: v.notify }, a11y: { ...(s.a11y || {}), density: v.density, large: Boolean(v.a11y_large), contrast: Boolean(v.a11y_contrast), calm: Boolean(v.a11y_calm) } }); const { applyA11y } = await import("./life-tools.js"); applyA11y(ctx.settings().a11y); }
@@ -315,7 +338,7 @@ async function renderSetup({ view, ctx }, stepId = "you") {
       for (const ev of commitmentsFrom(v.commitments, { now: new Date() })) if (!ctx.repo.all().some((r) => r.title === ev.title && r.start === ev.start)) ctx.repo.save(ev, { what: "from setup" });
       const turnOn = new Set(rulesFrom(v.automatic)); if (turnOn.size) { ctx.saveRules(ctx.rules().map((r) => (turnOn.has(r.id) ? { ...r, enabled: true } : r))); ctx.say(`Switched on ${turnOn.size} automation${turnOn.size === 1 ? "" : "s"}. Change them in Automations.`); } }
     if (step.id === "dashboard") { const dsh = buildDashboard({ areas: areasFrom(on), baseline: s.baseline || {} }); ctx.saveSettings({ dashboard: dsh, layout: layoutFrom(dsh), a11y: { ...(s.a11y || {}), density: s.a11y?.density || dsh.density } }); }
-    if (step.id === "reset") { e.preventDefault(); finish(); const open = ctx.records().filter((r) => r.kind === "actionable" && r.status === "todo"); if (open.length) await ctx.schedule(rank(open, { now: new Date() }).slice(0, 5).map((x) => x.rec)); location.hash = "#/life"; }
+    if (step.id === "reset") { e.preventDefault(); if (planning) return; planning = true; finish(); try { const open = ctx.records().filter((r) => r.kind === "actionable" && r.status === "todo"); if (open.length) await ctx.schedule(rank(open, { now: new Date() }).slice(0, 5).map((x) => x.rec)); location.hash = "#/life"; } finally { planning = false; } }
     haptic("tap");
   });
   view.querySelectorAll("[data-area]").forEach((b) => b.addEventListener("click", async () => {
@@ -335,18 +358,23 @@ async function renderSetup({ view, ctx }, stepId = "you") {
     const f = inp.files?.[0]; if (!f) return;
     if (f.size > 5e6) { ctx.say("That file is over 5 MB. Export a shorter date range."); return; }
     const text = await f.text(), k = inp.dataset.imp, conn = { ics: "calendar", vcf: "contacts" }[k] || k;
+    if (ctx.settings().connectors?.[conn] === false) { ctx.say("That connection is switched off in Life settings › Connections."); inp.value = ""; return; }
     const { logImport } = await import("../life/depth.js");
     let got;
     try { got = k === "ics" ? parseIcs(text) : k === "vcf" ? parseVcf(text) : k === "bank" ? fromBankCsv(parseCsv(text)) : k === "tasks" ? fromTaskCsv(parseCsv(text)) : k === "health" ? fromHealthCsv(parseCsv(text)) : k === "docs" ? docsFrom(parseCsv(text)) : k === "habits" ? linesFrom(text.replace(/\n/g, ";")).map((t) => ({ type: "habit", domain: "habits", title: t, recur: "daily", source: "import" })) : linesFrom(text.replace(/\n/g, ";")).map((t) => ({ title: t, status: "inbox", source: "import" }));
       if (!got.length) throw new Error("nothing Gradify could read in it");
     } catch (x) { ctx.saveSettings({ imports: logImport(ctx.settings().imports, conn, { found: 0, added: 0, error: String(x.message || x).slice(0, 120) }) }); view.querySelector("#ls-imp").innerHTML = `<p>${statusHtml("critical")} ${esc(f.name)}: ${esc(x.message || "couldn't read it")}. Check it's the right kind of file.</p>`; haptic("warn"); return; }
-    const fresh = dedupe(got, ctx.repo.all()), c = classify(fresh);
-    for (const r of c.auto) ctx.repo.save(r, { who: "import", what: `imported from ${f.name}` });
+    let fresh = dedupe(got, ctx.repo.all());
+    // sensitive areas that are off need an explicit yes before anything is imported into them; declined, they're skipped
+    let declined = 0;
+    for (const d of new Set(fresh.map((r) => r.domain).filter((d) => domainOf(d)?.sensitive && !ctx.perms()[d]?.on))) if (!(await consent(ctx, d))) { declined += fresh.filter((r) => r.domain === d).length; fresh = fresh.filter((r) => r.domain !== d); }
+    const c = classify(fresh);
+    for (const r of c.auto) { try { ctx.repo.save(r, { who: "import", what: `imported from ${f.name}` }); } catch { /* private while locked */ } }
     ctx.saveSettings({ imports: logImport(ctx.settings().imports, conn, { found: got.length, added: c.auto.length, skipped: got.length - fresh.length, staged: c.staged.length + c.held.length }) });
     const doms = [...new Set(fresh.map((r) => r.domain).filter(Boolean))];
     const p = ctx.settings().perms || {}; ctx.saveSettings({ perms: { ...p, ...Object.fromEntries(doms.map((d) => [d, { ...(p[d] || {}), on: true }])) } });
     const out = view.querySelector("#ls-imp");
-    out.innerHTML = `<p>${statusHtml("ok")} ${esc(f.name)}: ${got.length} found, ${got.length - fresh.length} already here. <b>${c.auto.length}</b> added.</p>${c.staged.length ? `<p>${c.staged.length} would change your plan or lists: add them?</p><ul class="l-list">${c.staged.slice(0, 12).map((r) => `<li><span class="l-main"><b>${esc(r.title)}</b><small>${esc(typeOf(r.type).label)} ${esc(metaOf({ ...r, extra: {} }))}</small></span></li>`).join("")}</ul><button class="btn btn-light lg btn-sm" id="ls-stage"><span>Add ${c.staged.length}</span></button>` : ""}${c.held.length ? `<p class="sub">${c.held.length} look like payments to make. Gradify never pays anything: they're listed in Finances for you to act on.</p>` : ""}`;
+    out.innerHTML = `<p>${statusHtml("ok")} ${esc(f.name)}: ${got.length} found, ${got.length - fresh.length} already here. <b>${c.auto.length}</b> added.${declined ? ` ${declined} skipped: their area is off.` : ""}</p>${c.staged.length ? `<p>${c.staged.length} would change your plan or lists: add them?</p><ul class="l-list">${c.staged.slice(0, 12).map((r) => `<li><span class="l-main"><b>${esc(r.title)}</b><small>${esc(typeOf(r.type).label)} ${esc(metaOf({ ...r, extra: {} }))}</small></span></li>`).join("")}</ul><button class="btn btn-light lg btn-sm" id="ls-stage"><span>Add ${c.staged.length}</span></button>` : ""}${c.held.length ? `<p class="sub">${c.held.length} look like payments to make. Gradify never pays anything: they're listed in Finances for you to act on.</p>` : ""}`;
     out.querySelector("#ls-stage")?.addEventListener("click", () => { for (const r of c.staged) ctx.repo.save(r, { who: "import", what: `imported from ${f.name}` }); for (const r of c.held) ctx.repo.save({ ...r, notes: `${r.notes || ""} (Gradify won't pay this: it's here so you can.)`.trim() }, { who: "import" }); ctx.say(`Added ${c.staged.length + c.held.length}.`); out.querySelector("#ls-stage").remove(); haptic("success"); });
     haptic("success");
   }));
@@ -377,15 +405,21 @@ const mins = (s) => { const [h, m] = String(s || "0:0").split(":").map(Number); 
 export const LIFE_ROUTES = ["life", "lifeinbox", "lifesetup", ...MORE_ROUTES, ...TOOL_ROUTES];
 const SENSITIVE_ROUTES = new Set(["health", "finance", "relationships"]);
 /** draw a Life route into the app's view: (name, arg, more) as kit/app/main.js passes them */
+let generation = 0;
 export async function renderLife(name, arg, more, { view, store, toast, rerender }) {
   lifeStyles();
   const ctx = lifeContext({ store, toast, rerender });
+  // a render that finishes after the learner has moved on must not write (or run automations): ctx.current()
+  const gen = ++generation; ctx.current = () => gen === generation;
+  setVoiceAllowed(ctx.settings().connectors?.voice !== false);
   const env = { view, ctx };
   applyA11y(ctx.settings().a11y);
   refreshNotices(ctx);
   // "Add to Gradify Life" from the share sheet, a bookmarklet or a shortcut: #/lifeinbox?add=…
   const add = new URLSearchParams(location.hash.split("?")[1] || "").get("add");
-  if (add && name === "lifeinbox") { try { saveCapture(ctx, add.slice(0, 500), { status: "inbox" }); toast(esc(`In your Life inbox: “${add.slice(0, 80)}”`)); } catch (x) { toast(esc(x.message)); } history.replaceState(null, "", "#/lifeinbox"); }
+  // a link can't save anything by itself: it fills the capture box, and you press Add
+  const shared = add && name === "lifeinbox" ? Array.from(add).slice(0, 500).join("") : null;
+  if (add) history.replaceState(null, "", "#/lifeinbox");
   // the device lock: sensitive areas, and records in them, need Face ID / Touch ID / a passkey first on this device
   const target = name === "life" && arg === "r" ? ctx.repo.get(more[0])?.domain : name === "life" ? arg : null;
   if (ctx.bioLocked() && target && SENSITIVE_ROUTES.has(target)) {
@@ -396,7 +430,7 @@ export async function renderLife(name, arg, more, { view, store, toast, rerender
   if (name === "life" && arg === "r" && more[0]) return renderRecord(env, more[0]);
   if (name === "life" && arg && domainOf(arg)) return renderArea(env, arg);
   if (name === "life") return renderDashboard(env);
-  if (name === "lifeinbox") return renderInbox(env);
+  if (name === "lifeinbox") { await renderInbox(env); if (shared) { const i = view.querySelector("#li-cap input"); if (i) { i.value = shared; i.dispatchEvent(new Event("input", { bubbles: true })); i.focus(); } } return; }
   if (name === "lifesetup") return renderSetup(env, arg || "you");
   if (TOOL_ROUTES.includes(name)) return renderTool(name, arg, more, env);
   return renderMore(name, arg, more, env);

@@ -19,7 +19,11 @@ const DAY = 864e5;
 const t = (v) => (v ? Date.parse(v) : null);
 const live = (records) => records.filter((r) => !r.archived);
 const open = (r) => !["done", "skipped", "archived"].includes(r.status);
-const daysTo = (v, now) => Math.ceil((t(v) - +new Date(now)) / DAY);
+const midnight = (v) => { const d = new Date(v); d.setHours(0, 0, 0, 0); return d; };
+/** calendar days from today to v (local dates, so "tomorrow" is tomorrow whatever the hour or the clocks) */
+const daysTo = (v, now) => Math.round((midnight(t(v)) - midnight(now)) / DAY);
+/** the local calendar day of an instant, YYYY-MM-DD */
+export const localDay = (v) => { const d = new Date(v), p = (n) => String(n).padStart(2, "0"); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; };
 const gbp = (n) => `£${Number(n || 0).toLocaleString("en-GB", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })}`;
 const when = (days) => (days < 0 ? `${-days} day${days === -1 ? "" : "s"} overdue` : days === 0 ? "today" : days === 1 ? "tomorrow" : `in ${days} days`);
 
@@ -42,13 +46,16 @@ export function radar(records, { now = new Date(), horizon = 30 } = {}) {
   const out = [];
   const push = (r, kind, date, line) => {
     const days = daysTo(date, now); if (days > horizon) return;
-    out.push({ id: r.id, title: r.title, domain: r.domain, kind, days, date: new Date(date).toISOString(), status: days < 0 ? "critical" : days <= 2 ? "caution" : "info", line });
+    // overdue is from the moment, not the calendar day: due an hour ago is overdue, not "due today"
+    const past = t(date) < +new Date(now), late = past && ["due", "bill"].includes(kind);
+    out.push({ id: r.id, title: r.title, domain: r.domain, kind, days, date: new Date(date).toISOString(), status: late || days < 0 ? "critical" : days <= 2 ? "caution" : "info", line: late && days === 0 ? line.replace(/today/, "earlier today: overdue") : line });
   };
   for (const r of live(records)) {
     if (r.kind === "actionable" && open(r) && (r.cutoff || r.due)) push(r, r.type === "bill" ? "bill" : "due", r.cutoff || r.due, r.type === "bill" ? `${r.amount != null ? `${gbp(r.amount)} ` : ""}due ${when(daysTo(r.cutoff || r.due, now))}` : `Due ${when(daysTo(r.cutoff || r.due, now))}`);
     if (r.renews) push(r, "renewal", r.renews, `Renews ${when(daysTo(r.renews, now))}${r.amount != null ? ` at ${gbp(r.amount)}` : ""}: still want it?`);
     if (r.expires) push(r, "expiry", r.expires, `Expires ${when(daysTo(r.expires, now))}`);
-    if (r.extra?.returnBy && open(r)) push(r, "return", r.extra.returnBy, `Return by ${when(daysTo(r.extra.returnBy, now))} for a refund`);
+    // a return matters most after the order arrives (done); it stops once returned or the window has closed
+    if (r.extra?.returnBy && !r.extra.returned && !r.archived && daysTo(r.extra.returnBy, now) >= 0) push(r, "return", r.extra.returnBy, `Return by ${when(daysTo(r.extra.returnBy, now))} for a refund`);
     if (r.type === "person" && r.birthday) { const b = nextBirthday(r.birthday, now); if (b) push(r, "birthday", b, `Birthday ${when(daysTo(b, now))}`); }
     if (r.type === "item" && r.stock != null && r.stock <= (r.extra?.low ?? 1)) out.push({ id: r.id, title: r.title, domain: r.domain, kind: "stock", days: 0, status: r.stock <= 0 ? "caution" : "info", line: r.stock <= 0 ? "Run out: on the shopping list?" : "Running low" });
     if ((r.kind === "temporal") && r.start && daysTo(r.start, now) >= 0) push(r, "event", r.start, `${new Date(r.start).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" })}, ${new Date(r.start).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}`);
@@ -83,7 +90,8 @@ export function collisions({ records = [], freeHoursWeek = null, cash = null, ho
   // two fixed things at once
   const timed = live(records).filter((r) => r.kind === "temporal" && r.start && daysTo(r.start, now) >= 0 && daysTo(r.start, now) <= horizonDays)
     .map((r) => ({ r, s: t(r.start), e: t(r.end) || t(r.start) + (r.mins || 60) * 6e4 })).sort((a, b) => a.s - b.s);
-  for (let i = 1; i < timed.length; i++) if (timed[i].s < timed[i - 1].e) out.push({ id: `clash-${timed[i].r.id}`, kind: "clash", status: "caution", estimate: false, headline: `“${timed[i - 1].r.title}” and “${timed[i].r.title}” overlap`, detail: new Date(timed[i].s).toLocaleString("en-GB", { weekday: "long", hour: "2-digit", minute: "2-digit" }) });
+  // each event against every earlier one still running (09–17 overlaps 10–11 and 12–13)
+  for (let i = 1; i < timed.length; i++) for (let j = i - 1; j >= 0; j--) if (timed[i].s < timed[j].e) out.push({ id: `clash-${timed[j].r.id}-${timed[i].r.id}`, kind: "clash", status: "caution", estimate: false, headline: `“${timed[j].r.title}” and “${timed[i].r.title}” overlap`, detail: new Date(timed[i].s).toLocaleString("en-GB", { weekday: "long", hour: "2-digit", minute: "2-digit" }) });
   return out;
 }
 
@@ -115,13 +123,26 @@ export const progressOf = (g) => {
 
 /** a habit kept on a share of the days it was due over a window: { pct, kept, due } (missing a day costs a little) */
 export function consistency(habit, { days = 14, now = new Date() } = {}) {
-  const done = new Set((habit.log || []).filter((l) => l.done).map((l) => l.at.slice(0, 10)));
+  // local calendar days throughout: a tick at 23:30 belongs to that evening's day, wherever the device is
+  const done = new Set((habit.log || []).filter((l) => l.done).map((l) => localDay(l.at)));
+  const dayAt = (i) => { const d = midnight(now); d.setDate(d.getDate() - i); return d; };
+  const since = habit.created ? localDay(habit.created) : "";
   let due = 0, kept = 0;
+  if (habit.recur === "weekly") {
+    // weekly: each 7-day period ending today counts once, kept if any day in it was; this week isn't missed until it's over
+    for (let w = 0; w < Math.floor(days / 7); w++) {
+      const ks = [...Array(7)].map((_, j) => localDay(dayAt(w * 7 + j))).filter((k) => k >= since);
+      if (!ks.length) continue;
+      const hit = ks.some((k) => done.has(k));
+      if (w === 0 && !hit) continue;
+      due++; if (hit) kept++;
+    }
+    return { pct: due ? Math.round(kept / due * 100) : 100, kept, due };
+  }
   for (let i = 0; i < days; i++) {
-    const d = new Date(+new Date(now) - i * DAY), k = d.toISOString().slice(0, 10), dow = d.getDay();
+    const d = dayAt(i), k = localDay(d), dow = d.getDay();
     if (habit.recur === "weekdays" && (dow === 0 || dow === 6)) continue;
-    if (habit.recur === "weekly" && i % 7) continue;
-    if (habit.created && k < new Date(habit.created).toISOString().slice(0, 10)) continue;
+    if (k < since) continue;
     if (i === 0 && !done.has(k)) continue; // today isn't missed until it's over
     due++; if (done.has(k)) kept++;
   }
@@ -141,12 +162,13 @@ export function briefing({ records = [], blocks = [], now = new Date(), freeMins
   const top3 = ranked.slice(0, 3).map((x) => x.rec);
   const dueWeek = rad.filter((x) => ["due", "bill"].includes(x.kind)).length;
   const habits = live(records).filter((r) => r.type === "habit");
-  const keptToday = habits.filter((h) => (h.log || []).some((l) => l.done && l.at.slice(0, 10) === new Date(now).toISOString().slice(0, 10))).length;
+  const keptToday = habits.filter((h) => (h.log || []).some((l) => l.done && localDay(l.at) === localDay(now))).length;
   const notice = [];
   for (const x of rad.filter((y) => y.kind === "renewal").slice(0, 1)) notice.push(`${x.title} ${x.line.toLowerCase()}`);
   for (const x of rad.filter((y) => y.kind === "expiry").slice(0, 1)) notice.push(`${x.title} ${x.line.toLowerCase()}.`);
   for (const x of rad.filter((y) => y.kind === "birthday").slice(0, 1)) notice.push(`${x.title}'s ${x.line.toLowerCase()}. A card or a message?`);
-  if (freeMins != null && freeMins >= 90 && top3[0]) notice.push(`You have a ${Math.floor(freeMins / 60)}h${freeMins % 60 ? ` ${freeMins % 60}m` : ""} gap today that fits “${top3[0].title}”.`);
+  // the total free time, not a claim that one gap fits (two 1h gaps don't fit a 90-minute task)
+  if (freeMins != null && freeMins >= 90 && top3[0]) notice.push(`You have ${Math.floor(freeMins / 60)}h${freeMins % 60 ? ` ${freeMins % 60}m` : ""} free today: time for “${top3[0].title}”${top3[0].mins ? " if a long enough gap is free" : ""}.`);
   for (const x of rad.filter((y) => y.kind === "stock").slice(0, 1)) notice.push(`${x.title}: ${x.line.toLowerCase()}`);
   const headline = cols.some((c) => c.status === "critical") ? "Something needs a decision" : rad.some((x) => x.status === "critical") ? "A few things are overdue" : "On track";
   return {

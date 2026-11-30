@@ -13,6 +13,8 @@ import { icon } from "../core/icons.js";
 import { haptic } from "../core/haptics.js";
 import { openModal, confirmDestructive } from "../ui/overlay.js";
 import { domainOf } from "../life/domains.js";
+import { permsOf } from "../life/privacy.js";
+import { makeRule } from "../life/automation.js";
 import { taskView, TASK_VIEWS, search, SEARCH_KINDS, bulk, makeView, CONTEXTS } from "../life/views.js";
 import { timeByArea, plannedVsActual, completion, money, wellbeing, busyWeeks, goalIntelligence, habitIntelligence, household, patterns } from "../life/analytics.js";
 import { notices, toIcs, notifyPrefs } from "../life/notices.js";
@@ -25,10 +27,13 @@ const DAY = 864e5;
 
 // ---------- voice: the browser's own speech recognition, where there is one (Safari, Chrome) ----------
 const Speech = typeof window !== "undefined" ? (window.SpeechRecognition || window.webkitSpeechRecognition) : null;
-export const voiceButton = (id) => (Speech ? `<button type="button" class="l-mini l-voice" id="${id}" aria-label="Speak instead of typing" aria-pressed="false">${icon("mic")}</button>` : "");
+let voiceAllowed = true;
+/** the Voice switch in Life settings › Connections: off means no microphone button anywhere in Life */
+export const setVoiceAllowed = (on) => { voiceAllowed = on !== false; };
+export const voiceButton = (id) => (Speech && voiceAllowed ? `<button type="button" class="l-mini l-voice" id="${id}" aria-label="Speak instead of typing" aria-pressed="false">${icon("mic")}</button>` : "");
 /** dictate into an input or textarea; on a phone, speech may be processed by the browser's maker (Apple, Google) */
 export function wireVoice(root, sel, input, { append = false, submit = false } = {}) {
-  const b = root.querySelector(sel); if (!b || !Speech || !input) return;
+  const b = root.querySelector(sel); if (!b || !Speech || !input || !voiceAllowed) return;
   let rec = null;
   b.addEventListener("click", () => {
     if (rec) { rec.stop(); return; }
@@ -61,8 +66,10 @@ const WHY = { health: "Health records (sleep, mood, weight, medication, appointm
 export function consent(ctx, area) {
   const d = domainOf(area);
   if (!d?.sensitive || ctx.settings().consent?.[area]) return Promise.resolve(true);
-  return new Promise((ok) => openModal({ title: `Turn on ${d.label}?`, body: `<p class="gx-confirm">${esc(WHY[area] || "This area holds sensitive information.")} Gradify keeps it private: it's never shared, never used for adverts, and never sent to an AI. It syncs to your account so it's on your other devices; turn on end-to-end encryption in Security so only you can read it. You can withdraw this, and delete everything in the area, at any time in Life privacy.</p>`,
-    actions: [{ label: "Not now", value: false, run: () => ok(false) }, { label: `Yes, turn on ${d.label}`, primary: true, run: () => { ctx.saveSettings({ consent: { ...(ctx.settings().consent || {}), [area]: new Date().toISOString() } }); ok(true); } }] }));
+  // only an explicit yes counts: "Not now", Escape or the close button all leave the area off
+  const modal = openModal({ title: `Turn on ${d.label}?`, body: `<p class="gx-confirm">${esc(WHY[area] || "This area holds sensitive information.")} Gradify keeps it private: it's never shared, never used for adverts, and never sent to an AI. It syncs to your account so it's on your other devices; turn on end-to-end encryption in Security so only you can read it. You can withdraw this, and delete everything in the area, at any time in Life privacy.</p>`,
+    actions: [{ label: "Not now", value: false }, { label: `Yes, turn on ${d.label}`, primary: true, value: true }] });
+  return modal.done.then((v) => { if (v !== true) return false; ctx.saveSettings({ consent: { ...(ctx.settings().consent || {}), [area]: new Date().toISOString() } }); return true; });
 }
 
 // ---------- notifications: Life's notices in the app's notification centre ----------
@@ -93,7 +100,10 @@ async function renderTasks({ view, ctx }, which) {
   const s = ctx.settings(), saved = s.views || [];
   const sv = saved.find((v) => v.id === which), viewName = sv?.view || (TASK_VIEWS.some(([k]) => k === which) ? which : "today");
   const recs = ctx.records();
-  const groups = sv?.q ? [{ key: "q", label: sv.name, items: search(sv.q, recs, { kind: sv.kind }).items.filter((r) => r.kind === "actionable") }] : taskView(recs, viewName, { now: new Date() });
+  // a saved view with a base view keeps that view's groups and dates, filtered by its query; a query alone is a search
+  const matching = sv?.q ? new Set(search(sv.q, recs, { kind: sv.kind === "all" ? null : sv.kind }).items.map((r) => r.id)) : null;
+  const groups = sv?.q && !sv.view ? [{ key: "q", label: sv.name, items: recs.filter((r) => matching.has(r.id) && r.kind === "actionable") }]
+    : taskView(recs, viewName, { now: new Date() }).map((g) => (matching ? { ...g, items: g.items.filter((r) => matching.has(r.id)) } : g)).filter((g) => g.items.length || viewName === "kanban");
   const ids = new Set(groups.flatMap((g) => g.items.map((r) => r.id))); selected = new Set([...selected].filter((id) => ids.has(id)));
   const kanban = viewName === "kanban" && !sv?.q;
   const row = (r) => `<li class="l-swipe" data-id="${esc(r.id)}"><input type="checkbox" class="l-sel" aria-label="Select ${esc(r.title)}" ${selected.has(r.id) ? "checked" : ""}>${rowHtml(r, { showDomain: true }).replace(/^<li[^>]*>|<\/li>$/g, "")}</li>`;
@@ -112,7 +122,11 @@ async function renderTasks({ view, ctx }, which) {
   wireLife(view, ctx);
   view.querySelector("#lt-tpl").addEventListener("click", () => templatePicker(ctx));
   const sel = () => [...selected];
-  view.querySelectorAll(".l-sel").forEach((c) => c.addEventListener("change", () => { const id = c.closest("[data-id]").dataset.id; c.checked ? selected.add(id) : selected.delete(id); haptic("select"); renderTasks({ view, ctx }, which); }));
+  view.querySelectorAll(".l-sel").forEach((c) => c.addEventListener("change", async () => {
+    const id = c.closest("[data-id]").dataset.id; c.checked ? selected.add(id) : selected.delete(id); haptic("select");
+    await renderTasks({ view, ctx }, which);
+    view.querySelector(`[data-id="${CSS.escape(id)}"] .l-sel`)?.focus(); // keyboard users keep their place
+  }));
   const applyBulk = async (op, v) => {
     if (!selected.size) return;
     if (op === "clear") { selected.clear(); return renderTasks({ view, ctx }, which); }
@@ -172,6 +186,7 @@ function renderSearch({ view, ctx }) {
 // ---------- analytics ----------
 async function renderAnalytics({ view, ctx }) {
   const now = new Date(), recs = ctx.records(), bl = await ctx.blocks(28, 28);
+  if (ctx.current && !ctx.current()) return; // moved on while waiting
   const t = timeByArea(bl, recs, { now }), c = completion(recs, { now }), pv = plannedVsActual(recs), m = money(recs, { now }), w = wellbeing(recs, { now });
   const bw = busyWeeks(bl, ctx.prefs(), { now }), gi = goalIntelligence(recs, { now }), hi = habitIntelligence(recs, { now }), hh = household(recs, { now }), pat = patterns(recs, bl, { now });
   const areas = [...new Set(t.flatMap((x) => Object.keys(x.areas)))];
@@ -209,7 +224,7 @@ function renderSettings({ view, ctx }) {
         <fieldset class="wide"><legend class="sub">From these areas</legend><div class="l-chips">${ctx.enabled().map((d) => `<label class="l-mini"><input type="checkbox" name="area" value="${d}" ${np.areas[d] !== false ? "checked" : ""}> ${esc(domainOf(d).label)}</label>`).join("")}</div></fieldset></form>`,
         foot: "Quiet hours hold everything but important items. Focus mode holds everything until the session ends." })}
       ${widget({ icon: "calendar", title: "Calendar", body: `<p class="sub">Download your Life events, appointments and dated tasks as a calendar file for Apple, Google or Outlook Calendar.</p>`, actions: `<button class="l-mini" id="st-ics">Download .ics</button><a class="l-mini" href="#/lifesetup/import">Import</a>` })}
-      ${widget({ icon: "share", title: "Connections", body: `<ul class="l-list">${CONNECTORS.map(([k, l, sub]) => { const h = health.find((x) => x.id === k); return `<li><label class="l-main" style="flex-direction:row;gap:10px;align-items:center"><input type="checkbox" data-conn="${k}" ${conn[k] !== false ? "checked" : ""} style="width:20px;height:20px"><span><b>${esc(l)}</b><br><small>${esc(sub)}</small>${h ? `<br><small>${statusHtml(h.status)} ${esc(h.line)}</small>` : ""}${k === "calendar" ? `<br><small>Live calendar links are managed in <a href="#/plan">Smart Plan</a>.</small>` : ""}</span></label></li>`; }).join("")}</ul>`, foot: "Each connection's last import, what it added and any problem. Switching one off stops Gradify reading from it. Nothing connects to your accounts: imports are files you choose." })}
+      ${widget({ icon: "share", title: "Connections", body: `<ul class="l-list">${CONNECTORS.map(([k, l, sub]) => { const h = health.find((x) => x.id === k); return `<li><label class="l-main" style="flex-direction:row;gap:10px;align-items:center"><input type="checkbox" data-conn="${k}" ${conn[k] !== false ? "checked" : ""} style="width:20px;height:20px"><span><b>${esc(l)}</b><br><small>${esc(sub)}</small>${h ? `<br><small>${statusHtml(h.status)} ${esc(h.line)}</small>` : ""}${k === "calendar" ? `<br><small>Live calendar links are managed in <a href="#/plan">Smart Plan</a>.</small>` : ""}</span></label></li>`; }).join("")}</ul>`, foot: "Each connection's last import, what it added and any problem. Switching one off turns off its import, voice or weather in Life. Nothing connects to your accounts: imports are files you choose." })}
     </div><div class="life-col">
       ${widget({ icon: "feather", title: "Reading and motion", body: `<form id="st-a" class="l-form">
         <label class="wide"><input type="checkbox" name="large" ${a.large ? "checked" : ""}> Larger text</label>
@@ -253,8 +268,10 @@ function deviceLine() {
 }
 async function renderSecurity({ view, ctx }) {
   const s = ctx.settings(), auth = ctx.store.db?.auth, session = ctx.store.current || null;
-  let factors = [];
-  try { if (auth?.mfa) factors = (await auth.mfa.listFactors()).data?.totp || []; } catch { /* offline */ }
+  // "Off" only after a lookup that worked; a failed one says so (a verified factor may well exist)
+  let factors = [], mfaKnown = !auth?.mfa;
+  try { if (auth?.mfa) { const { data, error } = await auth.mfa.listFactors(); if (!error) { factors = data?.totp || []; mfaKnown = true; } } } catch { /* offline */ }
+  if (ctx.current && !ctx.current()) return; // moved on while waiting
   const e2ee = ctx.crypt.on(), unlocked = ctx.crypt.unlocked();
   const backupAge = s.lastBackup ? Math.floor((Date.now() - Date.parse(s.lastBackup)) / DAY) : null;
   view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Gradify Life", kickerIcon: "lock", title: "Security", sub: "Who can read your Life records, which devices are signed in, and how you'd get back in. Changes here never touch your studying." })}
@@ -277,21 +294,22 @@ async function renderSecurity({ view, ctx }) {
     </div><div class="life-col">
       ${widget({ icon: "people", title: "Signed in", body: auth ? `<ul class="l-list"><li>${statusHtml("ok")}<span class="l-main"><b>This device: ${esc(deviceLine())}</b><small>${session?.user?.last_sign_in_at ? `Signed in ${esc(when(session.user.last_sign_in_at))}` : "Signed in"}${session?.user?.email ? ` · ${esc(session.user.email.replace(/^(.).*(@.*)$/, "$1…$2"))}` : ""}</small></span></li></ul>` : `<p class="sub">You're using Gradify without an account, so everything is on this device only (${esc(deviceLine())}).</p>`,
         actions: auth ? `<button class="l-mini" id="sc-out-others">Sign out other devices</button><button class="l-mini danger" id="sc-out-all">Sign out everywhere</button>` : "" })}
-      ${widget({ icon: "shield", title: "Two-step sign-in", status: factors.some((f) => f.status === "verified") ? "ok" : "caution", body: auth?.mfa ? (factors.some((f) => f.status === "verified") ? `<p>On: you'll be asked for a code from your authenticator app when you sign in.</p>` : `<p>Off. Add an authenticator app (Apple Passwords, Google Authenticator, 1Password) so a stolen password isn't enough.</p><div id="sc-mfa"></div>`) : `<p class="sub">Available when you're signed in to an account.</p>`,
+      ${!mfaKnown ? widget({ icon: "shield", title: "Two-step sign-in", status: "neutral", body: `<p class="sub">Couldn't check your two-step sign-in just now (offline, or the server didn't answer).</p>`, actions: `<button class="l-mini" id="sc-mfa-retry">Try again</button>` }) : widget({ icon: "shield", title: "Two-step sign-in", status: factors.some((f) => f.status === "verified") ? "ok" : "caution", body: auth?.mfa ? (factors.some((f) => f.status === "verified") ? `<p>On: you'll be asked for a code from your authenticator app when you sign in.</p>` : `<p>Off. Add an authenticator app (Apple Passwords, Google Authenticator, 1Password) so a stolen password isn't enough.</p><div id="sc-mfa"></div>`) : `<p class="sub">Available when you're signed in to an account.</p>`,
         actions: auth?.mfa ? (factors.some((f) => f.status === "verified") ? `<button class="l-mini danger" id="sc-mfa-off" data-f="${esc(factors.find((f) => f.status === "verified").id)}">Turn off</button>` : `<button class="l-mini" id="sc-mfa-on">Set up</button>`) : "" })}
       ${widget({ icon: "alert", title: "Security monitoring", body: `<ul class="l-notice"><li>Every change to Life is in the history, with who made it (you, an automation or a suggestion), and can be rolled back.</li><li>Gradify signs you out after a long time away and refreshes sign-in tokens automatically.</li><li>Unusual sign-ins are checked by our authentication provider; if you notice anything odd, sign out everywhere above and change your password.</li></ul>`, actions: `<a class="l-mini" href="#/lifeprivacy">History</a>` })}
     </div></div></section>`;
+  view.querySelector("#sc-mfa-retry")?.addEventListener("click", () => renderSecurity({ view, ctx }));
   const err = (form, x) => { const p = form.querySelector(".l-err"); if (p) { p.hidden = false; p.textContent = x.message; } haptic("warn"); };
   view.querySelector("#sc-on")?.addEventListener("submit", async (e) => {
     e.preventDefault(); const f = e.target, p = f.p.value;
     try {
       if (p !== f.p2.value) throw new Error("Those don't match."); const pr = passphraseProblem(p); if (pr) throw new Error(pr);
       f.querySelector("button").disabled = true; f.querySelector("button span").textContent = "Encrypting…";
-      const code = await ctx.crypt.enable(p); haptic("success");
-      openModal({ title: "Your recovery code", body: `<p class="gx-confirm">Write this down or keep it in a password manager. It's shown once. With it you can get in if you forget your passphrase.</p><p class="l-code">${esc(code)}</p>`, actions: [{ label: "I've kept it safe", primary: true, run: () => ctx.rerender() }] });
+      const { recovery: code, problem } = await ctx.crypt.enable(p); haptic(problem ? "warn" : "success");
+      openModal({ title: "Your recovery code", body: `<p class="gx-confirm">Write this down or keep it in a password manager. It's shown once. With it you can get in if you forget your passphrase.</p><p class="l-code">${esc(code)}</p>${problem ? `<p class="l-err">${esc(problem)}</p>` : ""}`, actions: [{ label: "I've kept it safe", primary: true, run: () => ctx.rerender() }] });
     } catch (x) { err(f, x); f.querySelector("button").disabled = false; }
   });
-  view.querySelector("#sc-un")?.addEventListener("submit", async (e) => { e.preventDefault(); try { await ctx.crypt.unlock(e.target.p.value.trim(), { recovery: e.target.rec.checked }); haptic("success"); ctx.rerender(); } catch (x) { err(e.target, x); } });
+  view.querySelector("#sc-un")?.addEventListener("submit", async (e) => { e.preventDefault(); try { await ctx.crypt.unlock(e.target.rec.checked ? e.target.p.value.trim() : e.target.p.value, { recovery: e.target.rec.checked }); haptic("success"); ctx.rerender(); } catch (x) { err(e.target, x); } });
   view.querySelector("#sc-cp")?.addEventListener("submit", async (e) => { e.preventDefault(); const pr = passphraseProblem(e.target.p.value); if (pr) { ctx.say(pr); return; } await ctx.crypt.changePassphrase(e.target.p.value); haptic("success"); ctx.say("Passphrase changed. Your recovery code still works."); e.target.reset(); });
   view.querySelector("#sc-after")?.addEventListener("change", (e) => { ctx.saveSettings({ lockAfter: Number(e.target.value) }); try { localStorage.setItem("gradify.life.lockAfter", e.target.value); } catch { /* fine */ } haptic("select"); });
   view.querySelector("#sc-panic")?.addEventListener("click", () => { ctx.crypt.lock(); bio.ok = false; haptic("heavy"); ctx.say("Locked."); ctx.rerender(); });
@@ -320,14 +338,26 @@ async function renderSecurity({ view, ctx }) {
       const b = JSON.parse(await f.text()); if (b.format !== "gradify-life/1" || !Array.isArray(b.records)) throw new Error("That isn't a Gradify Life export.");
       let added = 0, kept = 0;
       for (const r of b.records) { const cur = ctx.repo.get(r.id); if (cur && cur.updated >= r.updated) { kept++; continue; } try { ctx.repo.save(r, { who: "import", what: "restored" }); added++; } catch { kept++; } }
-      if (Array.isArray(b.rules) && b.rules.length) ctx.saveRules(b.rules);
-      if (b.permissions) ctx.saveSettings({ perms: b.permissions, prefs: { ...ctx.settings().prefs, ...(b.preferences || {}) }, setup: true });
+      if (Array.isArray(b.rules) && b.rules.length) ctx.saveRules(b.rules.map((r) => makeRule(r)).filter(Boolean).map((r) => ({ ...r, enabled: false })));
+      if (b.permissions) {
+        // only known areas and switches; a sensitive area stays off unless this device has its consent (ask now)
+        const perms = permsOf(b.permissions), mine = ctx.settings().perms || {};
+        for (const d of Object.keys(perms)) if (domainOf(d)?.sensitive && perms[d].on && !mine[d]?.on && !(await consent(ctx, d))) perms[d] = { ...perms[d], on: false };
+        ctx.saveSettings({ perms, prefs: { ...ctx.settings().prefs, ...(b.preferences && typeof b.preferences === "object" ? b.preferences : {}) }, setup: true });
+      }
+      // the vault comes back sealed, exactly as exported (Gradify can't open it); an existing one is replaced only on a yes
+      if (b.vault?.ct && b.vault?.iv && b.vault?.salt) {
+        const has = ctx.repo.meta("_vault", null);
+        if (!has || await confirmDestructive({ title: "Replace your vault?", body: "This device already has an emergency vault. The one in the backup will replace it, and the current one can't be got back.", confirm: "Replace it" })) ctx.repo.putMeta("_vault", { v: b.vault.v, salt: b.vault.salt, iv: b.vault.iv, ct: b.vault.ct, iterations: b.vault.iterations, at: b.vault.at });
+      }
       haptic("success"); ctx.say(`Restored ${added} record${added === 1 ? "" : "s"}${kept ? `; kept ${kept} newer here` : ""}.`); ctx.rerender();
     } catch (x) { ctx.say(x.message || "Couldn't read that file."); haptic("warn"); }
   });
 }
 
 // ---------- each record type's own tools (the record page) ----------
+/** an instant as a datetime-local value, from its own local date and time (not today's offset) */
+const localInput = (iso) => { const d = new Date(iso), p = (n) => String(n).padStart(2, "0"); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`; };
 const cpw = (r) => (r.amount && r.extra?.wears ? gbp(Math.round((r.amount / r.extra.wears) * 100) / 100) : null);
 export function recordExtras(r, ctx) {
   const all = ctx.repo.all(), linked = all.filter((x) => !x.archived && (x.links.some((l) => l.to === r.id) || r.links.some((l) => l.to === x.id)));
@@ -336,7 +366,7 @@ export function recordExtras(r, ctx) {
   const area = (k, label) => `<label class="wide">${esc(label)}<textarea data-x="${k}" maxlength="2000">${esc(r.extra?.[k] || "")}</textarea></label>`;
   const out = [];
   // every actionable: reminders, delegation, start date, dependencies, context
-  if (r.kind === "actionable") out.push(widget({ icon: "bell", title: "Planning", body: `<div class="l-form">${field("remindAt", "Remind me", "datetime-local", r.extra?.remindAt ? new Date(Date.parse(r.extra.remindAt) - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 16) : "")}${field("startDate", "Don't start before", "date")}
+  if (r.kind === "actionable") out.push(widget({ icon: "bell", title: "Planning", body: `<div class="l-form">${field("remindAt", "Remind me", "datetime-local", r.extra?.remindAt ? localInput(r.extra.remindAt) : "")}${field("startDate", "Don't start before", "date")}
     <label>Where<select data-x="context"><option value="">Anywhere</option>${CONTEXTS.filter((c) => c !== "anywhere").map((c) => `<option ${r.extra?.context === c ? "selected" : ""}>${c}</option>`).join("")}</select></label>${field("delegate", "Waiting on / delegated to")}
     <label class="wide">Can't start until<select data-x="after"><option value="">Nothing</option>${all.filter((x) => x.kind === "actionable" && x.id !== r.id && x.status !== "done" && !x.archived).map((x) => `<option value="${esc(x.id)}" ${r.extra?.after === x.id ? "selected" : ""}>${esc(x.title)}</option>`).join("")}</select></label></div>`, foot: r.extra?.actualMins ? `Took ${r.extra.actualMins} min in Focus${r.mins ? ` (estimated ${r.mins})` : ""}.` : "" }));
   if (r.type === "project") {
@@ -392,16 +422,19 @@ export function wireRecordExtras(view, ctx, id) {
   view.querySelectorAll("[data-x-bool]").forEach((c) => c.addEventListener("change", () => { put({ [c.dataset.xBool]: c.checked }); haptic("select"); }));
   view.querySelector("#rx-split")?.addEventListener("submit", (e) => { e.preventDefault(); const f = e.target; put({ split: [...(cur().extra?.split || []), { what: f.what.value.trim(), amount: Number(f.amount.value), who: f.who.value.trim() }] }, "shared cost"); haptic("success"); ctx.rerender(); });
   view.querySelectorAll("[data-split-del]").forEach((b) => b.addEventListener("click", () => { const x = [...(cur().extra?.split || [])]; x.splice(Number(b.dataset.splitDel), 1); put({ split: x }); ctx.rerender(); }));
-  view.querySelector("[data-x-tpl]")?.addEventListener("click", () => { const t = toTemplate(cur()); ctx.saveSettings({ templates: [...(ctx.settings().templates || []), t].slice(-30) }); haptic("success"); ctx.say(`Saved “${t.name}” as a template.`); });
+  view.querySelector("[data-x-tpl]")?.addEventListener("click", () => {
+    // templates live in plain settings: a private record's content mustn't go there
+    if (cur().private) { ctx.say("Private records can't be templates: their content would leave Life's encryption. Untick “Private” first if it's fine to share."); haptic("warn"); return; }
+    const t = toTemplate(cur()); ctx.saveSettings({ templates: [...(ctx.settings().templates || []), t].slice(-30) }); haptic("success"); ctx.say(`Saved “${t.name}” as a template.`); });
   view.querySelectorAll("[data-x]").forEach((el) => el.addEventListener("change", () => {
-    let v = el.value; const k = el.dataset.x;
+    let v = el.value; const k = el.dataset.x, prevAfter = cur().extra?.after || "";
     // redraw after the event that caused it (a change fires on blur; redrawing during it removes the field mid-blur)
     if (k === "peopleText") { put({ people: v.split(",").map((x) => x.trim()).filter(Boolean).slice(0, 20) }); haptic("select"); setTimeout(ctx.rerender); return; }
     if (el.type === "number") v = v === "" ? null : Number(v);
     if (k === "remindAt") v = v ? new Date(v).toISOString() : null;
     if (["serviced", "lastUsed", "startDate"].includes(k)) v = v ? new Date(`${v}T12:00`).toISOString() : null;
     put({ [k]: v || (v === 0 ? 0 : null) }); haptic("select");
-    if (k === "after" && v) { const r = cur(); if (!r.links.some((l) => l.to === v)) ctx.repo.save({ ...r, links: [...r.links, { to: v, rel: "depends_on" }] }, { what: "linked" }); }
+    if (k === "after") { /* the link this picker owns follows it: the old one goes, the new one comes */ const r = cur(), prev = prevAfter; const links = r.links.filter((l) => !(l.rel === "depends_on" && l.to === prev)); if (v && !links.some((l) => l.to === v && l.rel === "depends_on")) links.push({ to: v, rel: "depends_on" }); ctx.repo.save({ ...r, links }, { what: v ? "depends on" : "unlinked" }); }
     view.querySelector("#l-saved") && (view.querySelector("#l-saved").textContent = "Saved.");
   }));
   view.querySelector("#rx-gift")?.addEventListener("submit", (e) => { e.preventDefault(); const g = e.target.g.value.trim(); if (!g) return; put({ gifts: [...(cur().extra?.gifts || []), g] }); ctx.rerender(); });
@@ -421,7 +454,7 @@ export function wireRecordExtras(view, ctx, id) {
 /** a routine, one step at a time; the last step logs the routine as done today */
 function runRoutine(ctx, r) {
   const steps = (r.extra?.checklist || []).map((c) => c.text); let i = 0;
-  const step = () => openModal({ title: `${r.title}: ${i + 1} of ${steps.length}`, body: `<p class="l-step">${esc(steps[i])}</p>`, actions: [{ label: "Stop", value: false }, { label: i === steps.length - 1 ? "Finish" : "Next", primary: true, run: () => { haptic("success"); i++; if (i < steps.length) setTimeout(step, 50); else { ctx.repo.save({ ...ctx.repo.get(r.id), log: [...(r.log || []), { at: new Date().toISOString(), done: true }] }, { what: "routine done" }); haptic("complete"); ctx.say(`${r.title}: done.`); ctx.rerender(); } } }] });
+  const step = () => openModal({ title: `${r.title}: ${i + 1} of ${steps.length}`, body: `<p class="l-step">${esc(steps[i])}</p>`, actions: [{ label: "Stop", value: false }, { label: i === steps.length - 1 ? "Finish" : "Next", primary: true, run: () => { haptic("success"); i++; if (i < steps.length) setTimeout(step, 50); else { const now = ctx.repo.get(r.id); if (now) ctx.repo.save({ ...now, log: [...(now.log || []), { at: new Date().toISOString(), done: true }] }, { what: "routine done" }); haptic("complete"); ctx.say(`${r.title}: done.`); ctx.rerender(); } } }] });
   step();
 }
 
@@ -434,6 +467,7 @@ async function renderShared({ view, ctx }, spaceId) {
   let spaces = [];
   try { spaces = await q(db.from("life_spaces").select("id, name, owner, invite, created_at").order("created_at")); }
   catch { view.innerHTML = `<section class="lifeos-page life-page">${head}${widget({ title: "Shared spaces", state: "error", error: "Couldn't reach your account. Check your connection and try again." })}</section>`; return; }
+  if (ctx.current && !ctx.current()) return; // moved on while waiting
   const sp = spaces.find((x) => x.id === spaceId) || null;
   if (!sp) {
     view.innerHTML = `<section class="lifeos-page life-page">${head}<div class="life-grid"><div class="life-col">
@@ -458,13 +492,17 @@ async function renderShared({ view, ctx }, spaceId) {
       ${widget({ icon: "people", title: "Members", body: `<ul class="l-list">${members.map((m) => `<li><span class="l-main"><b>${m.user_id === me ? "You" : "A member"}</b><small>${m.role === "owner" ? "Made this space" : "Member"}</small></span>${owner && m.role !== "owner" ? `<button class="l-mini danger" data-kick="${esc(m.user_id)}">Remove</button>` : ""}</li>`).join("")}</ul>`, actions: owner ? `<button class="l-mini danger" id="sh-delete">Delete the space</button>` : `<button class="l-mini danger" id="sh-leave">Leave</button>` })}
     </div></div></section>`;
   const reload = () => renderShared({ view, ctx }, sp.id);
-  view.querySelector("#sh-add").addEventListener("submit", async (e) => { e.preventDefault(); const t = e.target.t.value.trim(); if (!t) return; await db.from("life_space_items").insert({ space_id: sp.id, id: `i${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`, value: { title: t, kind: e.target.k.value } }); haptic("success"); reload(); });
-  view.querySelectorAll("[data-sh]").forEach((b) => b.addEventListener("click", async () => { const id = b.closest("[data-sid]").dataset.sid, it = items.find((x) => x.id === id); if (b.dataset.sh === "del") await db.from("life_space_items").delete().eq("space_id", sp.id).eq("id", id); else await db.from("life_space_items").update({ value: { ...it.value, done: !it.value.done } }).eq("space_id", sp.id).eq("id", id); haptic(b.dataset.sh === "del" ? "tap" : "complete"); reload(); }));
+  // every write is checked: a failure keeps the screen and says so, never reports success it didn't have
+  const write = async (p, ok) => { const { error } = await p; if (error) { ctx.say("That didn't save: check your connection and try again."); haptic("warn"); return false; } if (ok) ctx.say(ok); return true; };
+  view.querySelector("#sh-add").addEventListener("submit", async (e) => { e.preventDefault(); const t = e.target.t.value.trim(); if (!t) return; if (await write(db.from("life_space_items").insert({ space_id: sp.id, id: `i${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`, value: { title: t, kind: e.target.k.value } }))) { haptic("success"); reload(); } });
+  view.querySelectorAll("[data-sh]").forEach((b) => b.addEventListener("click", async () => { const id = b.closest("[data-sid]").dataset.sid, it = items.find((x) => x.id === id); if (!(await write(b.dataset.sh === "del" ? db.from("life_space_items").delete().eq("space_id", sp.id).eq("id", id) : db.from("life_space_items").update({ value: { ...it.value, done: !it.value.done } }).eq("space_id", sp.id).eq("id", id)))) return; haptic(b.dataset.sh === "del" ? "tap" : "complete"); reload(); }));
   view.querySelector("#sh-copy").addEventListener("click", () => { navigator.clipboard?.writeText(sp.invite); ctx.say("Code copied."); });
-  view.querySelector("#sh-new-code")?.addEventListener("click", async () => { await db.from("life_spaces").update({ invite: crypto.randomUUID().replace(/-/g, "") }).eq("id", sp.id); ctx.say("New code made: the old one no longer works."); reload(); });
-  view.querySelectorAll("[data-kick]").forEach((b) => b.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Remove them from the space?", body: "They'll stop seeing this list straight away.", confirm: "Remove" }))) return; await db.from("life_space_members").delete().eq("space_id", sp.id).eq("user_id", b.dataset.kick); reload(); }));
-  view.querySelector("#sh-leave")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: `Leave ${sp.name}?`, body: "You'll need a new invite code to come back.", confirm: "Leave" }))) return; await db.from("life_space_members").delete().eq("space_id", sp.id).eq("user_id", me); location.hash = "#/lifeshared"; });
-  view.querySelector("#sh-delete")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: `Delete ${sp.name}?`, body: "Its list goes for everyone in it. This can't be undone.", confirm: "Delete the space" }))) return; await db.from("life_spaces").delete().eq("id", sp.id); location.hash = "#/lifeshared"; });
+  view.querySelector("#sh-new-code")?.addEventListener("click", async () => { if (await write(db.from("life_spaces").update({ invite: crypto.randomUUID().replace(/-/g, "") }).eq("id", sp.id), "New code made: the old one no longer works.")) reload(); });
+  view.querySelectorAll("[data-kick]").forEach((b) => b.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Remove them from the space?", body: "They'll stop seeing this list straight away.", confirm: "Remove" }))) return; if (!(await write(db.from("life_space_members").delete().eq("space_id", sp.id).eq("user_id", b.dataset.kick)))) return;
+    // a removed member may still have the code: a new one stops them simply joining again
+    await write(db.from("life_spaces").update({ invite: crypto.randomUUID().replace(/-/g, "") }).eq("id", sp.id), "Removed. The invite code has changed, so share the new one with anyone still to join."); reload(); }));
+  view.querySelector("#sh-leave")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: `Leave ${sp.name}?`, body: "You'll need a new invite code to come back.", confirm: "Leave" }))) return; if (await write(db.from("life_space_members").delete().eq("space_id", sp.id).eq("user_id", me))) location.hash = "#/lifeshared"; });
+  view.querySelector("#sh-delete")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: `Delete ${sp.name}?`, body: "Its list goes for everyone in it. This can't be undone.", confirm: "Delete the space" }))) return; if (await write(db.from("life_spaces").delete().eq("id", sp.id))) location.hash = "#/lifeshared"; });
 }
 
 // ---------- each area's deeper tools (kit/life/depth.js) ----------
@@ -476,7 +514,7 @@ export function areaDepth(id, recs, now) {
     out.push(widget({ icon: "coins", title: "Budgets", state: bs.length ? "ready" : "empty", empty: "Add a budget (Groceries £200 a month); spending tagged or named the same counts towards it. Tick “roll over” on its page to carry what's left into next month.",
       body: bs.map((x) => `<p>${statusHtml(x.status)} <a href="#/life/r/${esc(x.b.id)}"><b>${esc(x.b.title)}</b></a> <span class="sub">${gbp(x.spent)} of ${gbp(x.limit)}${x.rolled ? ` (incl. ${gbp(x.rolled)} rolled over)` : ""} · ${x.left >= 0 ? `${gbp(x.left)} left` : `${gbp(-x.left)} over`}${x.projected != null ? ` · heading for ${gbp(x.projected)} <span class="l-tag est">Estimate</span>` : ""}</span></p><span class="l-bar"><i style="width:${x.pct > 100 ? 100 : x.pct}%"></i></span>`).join("") }));
     out.push(widget({ icon: "shield", title: "Net worth and safety net", body: `<div class="l-stats"><div><b>${gbp(nw.net)}</b><span>net worth</span></div><div><b>${gbp(nw.assets)}</b><span>accounts and assets</span></div><div><b>${gbp(nw.debts)}</b><span>owed</span></div><div><b>${ef.months != null ? `${ef.months} months` : "–"}</b><span>emergency fund covers <span class="l-tag est">Estimate</span></span></div></div>${ef.monthly ? `<p class="sub">Three months of essentials is about ${gbp(ef.target)}. Tag a savings account “emergency” to count it.</p>` : ""}`, foot: "Private. Add accounts, savings, assets and debts as records." }));
-    if (debts.length) out.push(widget({ icon: "trend", title: "Paying off debt", body: `<ul class="l-list">${debts.map((d) => { const p = debtPayoff(d); return `<li><a class="l-main" href="#/life/r/${esc(d.id)}"><b>${esc(d.title)}: ${gbp(d.amount)}</b><small>${d.extra?.rate ?? "?"}% APR · ${d.extra?.payment ? `${gbp(d.extra.payment)} a month` : "no payment set"} · ${esc(p.line || "")}</small></a></li>`; }).join("")}</ul>${plan ? `<p class="sub">Clear the highest rate first (${plan.order.map((x) => esc(x.title)).join(" → ")}): all done in ${plan.months ?? "–"} months, ${gbp(plan.interest)} interest. <span class="l-tag est">Estimate</span></p>` : ""}`, foot: "Gradify never makes payments. For help with debt, StepChange and MoneyHelper are free." }));
+    if (debts.length) out.push(widget({ icon: "trend", title: "Paying off debt", body: `<ul class="l-list">${debts.map((d) => { const p = debtPayoff(d); return `<li><a class="l-main" href="#/life/r/${esc(d.id)}"><b>${esc(d.title)}: ${gbp(d.amount)}</b><small>${d.extra?.rate ?? "?"}% APR · ${d.extra?.payment ? `${gbp(d.extra.payment)} a month` : "no payment set"} · ${esc(p.line || "")}</small></a></li>`; }).join("")}</ul>${plan ? (plan.months != null ? `<p class="sub">Clear the highest rate first (${plan.order.map((x) => esc(x.title)).join(" → ")}): all done in ${plan.months} months, ${gbp(plan.interest)} interest. <span class="l-tag est">Estimate</span></p>` : `<p class="sub">Set a monthly payment on each debt (one that covers its interest) to see when they'd all be clear.</p>`) : ""}`, foot: "Gradify never makes payments. For help with debt, StepChange and MoneyHelper are free." }));
   }
   if (id === "health") {
     const w = intake(mine, "water", { now }), c = intake(mine, "caffeine", { now }), latest = (t) => mine.filter((r) => r.type === t && r.value != null).sort((a, b) => b.created - a.created)[0];

@@ -59,6 +59,7 @@ export function debtPayoff(debt) {
   if (!pay || pay <= bal * r) return { months: null, interest: null, line: "The payment doesn't cover the interest, so this won't go down." };
   let months = 0, interest = 0;
   while (bal > 0.005 && months < 1200) { const i = bal * r; interest += i; bal = bal + i - pay; months++; }
+  if (bal > 0.005) return { months: null, interest: null, line: "At this payment it would take over 100 years to clear: the payment barely covers the interest." };
   return { months, interest: round2(interest), line: `Clear in ${months} month${months === 1 ? "" : "s"}, paying ${round2(interest).toLocaleString("en-GB", { style: "currency", currency: "GBP" })} interest` };
 }
 /** several debts: pay the minimums, put any extra on the highest rate first (the avalanche: least interest overall) */
@@ -72,7 +73,8 @@ export function payoffPlan(records, { extra = 0 } = {}) {
     for (const id of order) { const d = ds.find((x) => x.id === id); if (d.bal <= 0.005 || spare <= 0) continue; const use = Math.min(spare, d.bal); d.bal -= use; spare -= use; }
     for (const d of ds) if (d.bal <= 0.005 && d.done == null) d.done = month;
   }
-  return { order: order.map((id) => ds.find((d) => d.id === id)).map((d) => ({ id: d.id, title: d.title, clearedIn: d.done })), months: ds.every((d) => d.done != null) ? month : null, interest: round2(interest), estimate: true };
+  const finished = ds.every((d) => d.done != null);
+  return { order: order.map((id) => ds.find((d) => d.id === id)).map((d) => ({ id: d.id, title: d.title, clearedIn: d.done })), months: finished ? month : null, interest: finished ? round2(interest) : null, estimate: true };
 }
 /** shared costs: [{ who, amount, for?: [names] }] → each person's balance and the payments that settle it */
 export function splitBalances(expenses, people = null) {

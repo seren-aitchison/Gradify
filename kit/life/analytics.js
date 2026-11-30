@@ -41,15 +41,17 @@ export function plannedVsActual(records) {
 
 export function completion(records, { days = 28, now = new Date() } = {}) {
   const since = +new Date(now) - days * DAY, rs = live(records).filter((r) => r.kind === "actionable");
-  const added = rs.filter((r) => r.created >= since).length, done = rs.filter((r) => r.status === "done" && r.updated >= since);
-  const hours = Array(24).fill(0); for (const r of done) hours[new Date(r.updated).getHours()]++;
+  // the rate is of the same cohort: tasks added in the window, and how many of those are done
+  const cohort = rs.filter((r) => r.created >= since), added = cohort.length, doneAt = (r) => (r.extra?.doneAt ? Date.parse(r.extra.doneAt) : r.updated);
+  const done = rs.filter((r) => r.status === "done" && doneAt(r) >= since), doneOfAdded = cohort.filter((r) => r.status === "done").length;
+  const hours = Array(24).fill(0); for (const r of done) hours[new Date(doneAt(r)).getHours()]++;
   const parts = { morning: hours.slice(5, 12).reduce((a, b) => a + b, 0), afternoon: hours.slice(12, 17).reduce((a, b) => a + b, 0), evening: hours.slice(17, 24).reduce((a, b) => a + b, 0) };
   const best = done.length >= 5 ? Object.entries(parts).sort((a, b) => b[1] - a[1])[0][0] : null;
-  return { added, done: done.length, rate: added ? Math.round((done.length / added) * 100) : null, best, parts };
+  return { added, done: done.length, doneOfAdded, rate: added ? Math.round((doneOfAdded / added) * 100) : null, best, parts };
 }
 
 export function money(records, { now = new Date() } = {}) {
-  const rs = live(records), tx = rs.filter((r) => r.type === "transaction" && r.amount != null);
+  const rs = live(records), tx = rs.filter((r) => r.type === "transaction" && r.amount != null && !r.extra?.income); // income isn't spending
   const months = {}; for (const r of tx) { const k = monthKey(r.created); months[k] = (months[k] || 0) + Number(r.amount); }
   const cats = {}; const ess = { essential: 0, discretionary: 0 };
   const thisMonth = monthKey(now);

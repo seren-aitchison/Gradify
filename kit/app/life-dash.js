@@ -11,11 +11,11 @@ import { icon } from "../core/icons.js";
 import { haptic } from "../core/haptics.js";
 import { openModal } from "../ui/overlay.js";
 import { domainOf } from "../life/domains.js";
-import { briefing, radar, cardSummary, consistency, ask, minutesByDomain, balance } from "../life/intel.js";
+import { localDay, briefing, radar, cardSummary, consistency, ask, minutesByDomain, balance } from "../life/intel.js";
 import { evaluate, plan as planHit, ACTIONS } from "../life/automation.js";
 import { currentSeason, arrange, MODES } from "../life/modes.js";
 import { dayKey, freeMinutes, rank } from "../life/schedule.js";
-import { WIDGETS, PRESETS, normaliseLayout, visibleWidgets, moveWidget, nudge, patchWidget, cycleSize, filterWidget } from "../life/widgets.js";
+import { WIDGETS, PRESETS, normaliseLayout, visibleWidgets, moveWidget, patchWidget, cycleSize, filterWidget } from "../life/widgets.js";
 import { DOMAINS } from "../life/domains.js";
 import { money as moneyOf, goalIntelligence } from "../life/analytics.js";
 import { interpret, draftMessage, prepare, ingredientsFor } from "../life/assistant.js";
@@ -25,18 +25,26 @@ import { widget, listHtml, wireLife, when, gbp, hueOf, statusHtml, flagsHtml, pa
 import { voiceButton, wireVoice, lockedBanner, wireLocked } from "./life-tools.js";
 
 const DAY = 864e5;
-const todayIso = () => new Date().toISOString().slice(0, 10);
+const todayIso = () => localDay(Date.now()); // the local calendar day (a UTC date would merge two evenings' entries)
 const hm = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
 const LINKS = { briefing: "#/lifereview", next: "#/lifetasks", nextup: "#/timeline", plan: "#/plan", radar: "#/lifetasks/upcoming30", pulse: "#/life/health", proposals: "#/automations", ask: "#/lifesearch", scorecard: "#/lifeanalytics", goals: "#/life/goals", money: "#/life/finance", habits: "#/life/habits", inbox: "#/lifeinbox", trip: "#/life/travel", balance: "#/balance", today: "#/plan" };
 
 // ---------- automations: tier 1 runs, tiers 2 and 3 wait ----------
 function runRules(ctx, { energy } = {}) {
   const hits = evaluate(ctx.rules(), ctx.records(), { now: new Date(), fired: ctx.fired(), energy });
-  const quiet = hits.filter((h) => h.tier === 1), done = [];
-  for (const h of quiet) { const pl = planHit(h); for (const s of pl.saves || []) { try { ctx.repo.save(s, { who: "rule", what: `${h.rule.name}` }); } catch { /* private and locked */ } } done.push(h.key); }
+  const quiet = hits.filter((h) => h.tier === 1), done = [], applied = [];
+  for (const h of quiet) {
+    const pl = planHit(h);
+    // fired only once its work is done: a save that fails (a private record while locked) is tried again next time
+    try { for (const s of pl.saves || []) ctx.repo.save(s, { who: "rule", what: `${h.rule.name}` }); } catch { continue; }
+    for (const n of pl.notices || []) notifyLife({ key: n.key || `life-rule-${h.key}`, kind: "deadline", cat: "info", title: n.title || h.rule.name, body: n.body || "", href: n.href || "app.html#/life" });
+    done.push(h.key); applied.push(h);
+  }
   if (done.length) ctx.addFired(done);
-  return { applied: quiet, pending: hits.filter((h) => h.tier > 1) };
+  return { applied, pending: hits.filter((h) => h.tier > 1) };
 }
+
+const notifyLife = (ev) => import("../ui/inbox.js").then((m) => m.notify(ev)).catch(() => {});
 
 // ---------- weather: off unless switched on; one request an hour, the browser's own location, nothing stored ----------
 async function weather() {
@@ -61,7 +69,7 @@ const W = {
     const mins = now.getHours() * 60 + now.getMinutes(), wake = 7 * 60, bed = 23 * 60, pct = Math.max(0, Math.min(100, Math.round(((mins - wake) / (bed - wake)) * 100)));
     return { icon: "globe", metric: now.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }), metricLabel: now.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }),
       body: `<div class="l-dayprog" role="img" aria-label="${pct}% of your waking day gone"><i style="width:${pct}%"></i></div><p class="sub">${Math.max(0, Math.floor((bed - mins) / 60))}h ${Math.max(0, (bed - mins) % 60)}m of today left · ${Math.floor(free / 60)}h ${free % 60}m of it free</p>
-        <div id="l-wx" class="sub">${s.weather ? "Checking the weather…" : `<button type="button" class="l-mini" id="l-wx-on">Show the weather</button> <small>Uses your location once an hour, rounded to about 1km, sent to Open-Meteo. Nothing is stored.</small>`}</div>` };
+        <div id="l-wx" class="sub">${s.connectors?.weather === false ? `Weather is off in <a href="#/lifesettings">Life settings › Connections</a>.` : s.weather ? "Checking the weather…" : `<button type="button" class="l-mini" id="l-wx-on">Show the weather</button> <small>Uses your location once an hour, rounded to about 1km, sent to Open-Meteo. Nothing is stored.</small>`}</div>` };
   },
   briefing({ brief }) {
     return { icon: "sparkles", status: brief.collisions.some((c) => c.status === "critical") ? "critical" : brief.headline === "On track" ? "ok" : "caution",
@@ -150,7 +158,7 @@ const W = {
   },
 };
 function habitRows(habits) {
-  return `<ul class="l-list">${habits.map((h) => { const k = (h.log || []).some((l) => l.done && l.at.slice(0, 10) === todayIso()), c = consistency(h); return `<li data-id="${esc(h.id)}"><button type="button" class="l-done" data-life="done" aria-pressed="${k}" aria-label="${esc(h.title)}">${k ? icon("check") : ""}</button><span class="l-main"><b>${esc(h.title)}</b><small>${c.due ? `${c.pct}% kept, last 14 days` : "New: tick it off when it's done"}${h.extra?.minimum ? ` · smallest version: ${esc(h.extra.minimum)}` : ""}</small></span></li>`; }).join("")}</ul>`;
+  return `<ul class="l-list">${habits.map((h) => { const k = (h.log || []).some((l) => l.done && localDay(l.at) === todayIso()), c = consistency(h); return `<li data-id="${esc(h.id)}"><button type="button" class="l-done" data-life="done" aria-pressed="${k}" aria-label="${esc(h.title)}">${k ? icon("check") : ""}</button><span class="l-main"><b>${esc(h.title)}</b><small>${c.due ? `${c.pct}% kept, last 14 days` : "New: tick it off when it's done"}${h.extra?.minimum ? ` · smallest version: ${esc(h.extra.minimum)}` : ""}</small></span></li>`; }).join("")}</ul>`;
 }
 
 /** one widget, safely: its own error state if it throws; its customise controls when editing */
@@ -182,10 +190,11 @@ const skeleton = () => `<section class="lifeos-page life-page" aria-busy="true">
 export async function renderDashboard({ view, ctx, captureBar, wireCapture, planWeek, lighten }) {
   if (!view.querySelector(".life-page")) view.innerHTML = skeleton(); // loading state first, while the plan is read
   const s = ctx.settings(), now = new Date(), records = ctx.records(), bl = await ctx.blocks(14, 14);
+  if (ctx.current && !ctx.current()) return; // the learner moved on while the plan was read: no automations, no drawing
   const todayBlocks = bl.filter((b) => b.day === dayKey(now));
   const free = freeMinutes(dayKey(now), bl, ctx.prefs(), { now });
   const latest = (type) => records.filter((r) => r.type === type).sort((a, b) => b.created - a.created)[0];
-  const sleep = latest("sleep"), mood = records.find((r) => r.type === "mood" && new Date(r.created).toISOString().slice(0, 10) === todayIso() && !r.extra?.metric);
+  const sleep = latest("sleep"), mood = records.find((r) => r.type === "mood" && localDay(r.created) === todayIso() && !r.extra?.metric);
   const season = currentSeason(records, now), mode = MODES[s.mode] || MODES.normal;
   const cash = records.filter((r) => r.type === "account" && r.amount != null).reduce((a, r) => a + r.amount, 0) || null;
   const { applied, pending } = runRules(ctx, { energy: mood?.value });
@@ -242,7 +251,7 @@ export async function renderDashboard({ view, ctx, captureBar, wireCapture, plan
   wireLocked(view, ctx);
   wireVoice(view, "#l-ask-v", view.querySelector("#l-ask input"));
   wireWidgets({ view, ctx, layout, pending, free, planWeek, lighten });
-  if (s.weather) weather().then((x) => { const el = view.querySelector("#l-wx"); if (el) el.innerHTML = `${esc(WX(x.code))}, ${x.t}° · high ${x.hi}°, low ${x.lo}°${x.rain >= 40 ? ` · ${x.rain}% chance of rain: take a coat` : ""}`; }).catch(() => { const el = view.querySelector("#l-wx"); if (el) el.textContent = "Weather unavailable (location off, or offline)."; });
+  if (s.weather && s.connectors?.weather !== false) weather().then((x) => { const el = view.querySelector("#l-wx"); if (el) el.innerHTML = `${esc(WX(x.code))}, ${x.t}° · high ${x.hi}°, low ${x.lo}°${x.rain >= 40 ? ` · ${x.rain}% chance of rain: take a coat` : ""}`; }).catch(() => { const el = view.querySelector("#l-wx"); if (el) el.textContent = "Weather unavailable (location off, or offline)."; });
 }
 
 function wireWidgets({ view, ctx, layout, pending, free, planWeek, lighten }) {
@@ -253,14 +262,15 @@ function wireWidgets({ view, ctx, layout, pending, free, planWeek, lighten }) {
     ctx.rerender();
   };
   view.querySelector("#l-edit").addEventListener("click", () => { view.dataset.editing = view.dataset.editing === "1" ? "" : "1"; haptic("tap"); ctx.rerender(); });
-  view.querySelector("#l-wx-on")?.addEventListener("click", () => { ctx.saveSettings({ weather: true }); ctx.rerender(); });
+  view.querySelector("#l-wx-on")?.addEventListener("click", () => { ctx.saveSettings({ weather: true, connectors: { ...(ctx.settings().connectors || {}), weather: true } }); ctx.rerender(); });
   view.querySelectorAll("[data-preset]").forEach((b) => b.addEventListener("click", () => { const prev = { layout: ctx.settings().layout, preset: ctx.settings().preset }; ctx.saveSettings({ preset: b.dataset.preset, layout: null }); haptic("success"); ctx.say(`${PRESETS[b.dataset.preset].label} layout.`, { undo: () => { ctx.saveSettings(prev); ctx.rerender(); } }); ctx.rerender(); }));
   view.querySelectorAll("[data-show]").forEach((b) => b.addEventListener("click", () => save(patchWidget(layout, b.dataset.show, { hidden: false }))));
   view.querySelectorAll("[data-wf]").forEach((sel) => sel.addEventListener("change", () => save(filterWidget(layout, sel.closest("[data-wid]").dataset.wid, { [sel.dataset.wf]: sel.value }))));
   view.querySelectorAll("[data-w]").forEach((b) => b.addEventListener("click", (e) => {
     e.preventDefault(); const id = b.closest("[data-wid]").dataset.wid, w = layout.find((x) => x.id === id);
     const op = b.dataset.w;
-    if (op === "up" || op === "down") save(nudge(layout, id, op === "up" ? -1 : 1));
+    // past the next widget you can see (hidden ones in between don't count), within the same column
+    if (op === "up" || op === "down") { const vis = [...view.querySelectorAll(".lw-slot")].map((x) => x.dataset.wid).filter((x) => x !== "deck"), at = vis.indexOf(id), other = vis[at + (op === "up" ? -1 : 1)]; if (id === "deck" || !other) return; const rest = layout.filter((x) => x.id !== id), j = rest.findIndex((x) => x.id === other); save(moveWidget(layout, id, op === "up" ? j : j + 1)); }
     else if (op === "size") save(cycleSize(layout, id));
     else if (op === "pin") save(patchWidget(layout, id, { pinned: !w.pinned }));
     else if (op === "hide") save(patchWidget(layout, id, { hidden: true }), { undoable: true });
@@ -283,7 +293,7 @@ function wireWidgets({ view, ctx, layout, pending, free, planWeek, lighten }) {
     else location.hash = `#/life/${sp.dataset.spine}`;
   });
   view.querySelectorAll("[data-energy]").forEach((b) => b.addEventListener("click", () => {
-    const v = Number(b.dataset.energy), mood = ctx.records().find((r) => r.type === "mood" && new Date(r.created).toISOString().slice(0, 10) === todayIso() && !r.extra?.metric);
+    const v = Number(b.dataset.energy), mood = ctx.records().find((r) => r.type === "mood" && localDay(r.created) === todayIso() && !r.extra?.metric);
     try { if (mood) ctx.repo.save({ ...mood, value: v }); else ctx.repo.save({ type: "mood", domain: "health", title: "Energy", value: v, private: true }); } catch (x) { ctx.say(x.message); return; }
     haptic("select"); ctx.rerender();
   }));
@@ -306,9 +316,12 @@ function wireWidgets({ view, ctx, layout, pending, free, planWeek, lighten }) {
 }
 
 /** the Ask box: a question is answered; a command says what it will do, and does it (consequential ones are confirmed) */
+let asked = 0;
 export async function command(ctx, text, out, { free = 0, planWeek } = {}) {
   const it = interpret(text, { now: new Date() }); if (!it || !out) return;
-  const show = (html) => { out.innerHTML = html; };
+  // only the latest question writes its answer (an older one finishing later mustn't replace it)
+  const mine = ++asked;
+  const show = (html) => { if (mine === asked && out.isConnected) out.innerHTML = html; };
   const save = (r, what) => { try { return ctx.repo.save(r, { what }); } catch (x) { ctx.say(x.message); return null; } };
   // a command that writes into an area holding special category data asks first, as capture does
   const area = it.record?.domain || it.parsed?.domain;

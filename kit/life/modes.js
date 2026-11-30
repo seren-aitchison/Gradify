@@ -38,7 +38,8 @@ export function currentSeason(records, now = new Date()) {
 export function arrange(enabled, { season = SEASONS.balanced, mode = MODES.normal, urgent = [] } = {}) {
   const on = DOMAIN_IDS.filter((d) => enabled.includes(d));
   const lead = [...new Set([...urgent, ...(mode.lead || []), ...(season.lead || [])])].filter((d) => on.includes(d));
-  const quiet = new Set([...(season.quiet || []), ...(mode.mutes ? [] : mode.quiet || [])].filter((d) => on.includes(d) && !urgent.includes(d)));
+  // a leader is never also quiet (exam season leads with Education; a travel day would quiet it): leading wins
+  const quiet = new Set([...(season.quiet || []), ...(mode.mutes ? [] : mode.quiet || [])].filter((d) => on.includes(d) && !urgent.includes(d) && !lead.includes(d)));
   const middle = on.filter((d) => !lead.includes(d) && !quiet.has(d));
   const order = [...lead, ...middle, ...on.filter((d) => quiet.has(d))];
   const note = quiet.size ? `${season.label !== "Balanced" ? season.label : mode.label}: ${[...quiet].length} area${quiet.size === 1 ? " is" : "s are"} quieter for now. Nothing's hidden for good.` : "";

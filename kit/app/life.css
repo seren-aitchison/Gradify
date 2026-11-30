@@ -200,7 +200,8 @@ html[data-life-calm="1"] .life-page .glass { backdrop-filter: none; -webkit-back
 
 /* the dashboard: widget slots, sizes, customise mode */
 .lw-slot { min-width: 0; display: flex; flex-direction: column; gap: var(--life-s2); }
-.lw-slot.size-compact .lw-body { max-height: 160px; overflow: hidden; -webkit-mask: linear-gradient(#000 70%, transparent); mask: linear-gradient(#000 70%, transparent); }
+/* compact: shorter, and scrollable (never clipped), so a control reached with Tab is always visible */
+.lw-slot.size-compact .lw-body { max-height: 160px; overflow-y: auto; overscroll-behavior: contain; }
 .lw-slot.size-compact .lw-metric { font-size: var(--life-t4); }
 .lw-slot.size-expanded .lw-metric { font-size: 38px; }
 .lw-slot.folded .lw-body, .lw-slot.folded .lw-foot, .lw-slot.folded .lw-metric { display: none; }
@@ -256,3 +257,6 @@ html[data-life-calm="1"] .life-page .glass { backdrop-filter: none; -webkit-back
 .l-stackbar i { display: block; height: 100%; }
 .l-key { display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: var(--hue); margin: 0 4px 0 10px; vertical-align: middle; }
 .l-wsel { font: inherit; font-size: 12px; padding: 4px 8px; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--fg); }
+/* the vault's emergency sheet prints from this page: only the sheet, in plain black on white */
+.l-print-sheet { display: none; }
+@media print { html.l-printing body > *:not(.l-print-sheet) { display: none !important; } html.l-printing .l-print-sheet:not(.theme-tokens-skip) { display: block; color: black; background: white; font: 15px/1.5 system-ui, sans-serif; padding: 24px; } .l-print-sheet p { white-space: pre-wrap; } }

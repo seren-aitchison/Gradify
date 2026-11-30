@@ -70,7 +70,8 @@ const PEAKS = { morning: [8 * 60, 12 * 60], afternoon: [13 * 60, 17 * 60], eveni
 export function findSlot({ mins, from = new Date(), cutoff = null, blocks = [], prefs = {}, load = "medium", days = 14, now = null }) {
   const p = prefsOf(prefs), need = Math.max(5, Math.round(mins || 30));
   const start = new Date(from), limit = cutoff ? new Date(cutoff) : new Date(start.getTime() + days * DAY);
-  for (let d = new Date(start); dayKey(d) <= dayKey(limit); d = new Date(d.getTime() + DAY)) {
+  // by calendar date, not 24h steps: a daylight-saving day is 23 or 25 hours
+  for (let d = new Date(start); dayKey(d) <= dayKey(limit); d = (() => { const n = new Date(d); n.setDate(n.getDate() + 1); n.setHours(0, 0, 0, 0); return n; })()) {
     const key = dayKey(d);
     let wins = freeWindows(key, blocks, p, { now: now || (dayKey(start) === key ? start : null) });
     if (key === dayKey(start)) wins = wins.map((w) => ({ ...w, start: Math.max(w.start, minsOf(start)) })).filter((w) => w.end - w.start >= need);

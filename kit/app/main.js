@@ -286,7 +286,8 @@ function decorate(root) {
 
 // shared to Gradify from another app (manifest share_target): it goes into the Life inbox
 { const q = new URLSearchParams(location.search); const shared = [q.get("title"), q.get("text"), q.get("url")].filter(Boolean).join(" ").trim();
-  if (shared) { history.replaceState(null, "", `${location.pathname}#/lifeinbox?add=${encodeURIComponent(shared.slice(0, 500))}`); } }
+  // by characters, not UTF-16 units, so an emoji is never cut in half (that would make encodeURIComponent throw)
+  if (shared) { try { history.replaceState(null, "", `${location.pathname}#/lifeinbox?add=${encodeURIComponent(Array.from(shared).slice(0, 500).join(""))}`); } catch { /* unreadable share: ignore it */ } } }
 async function route() {
   // #/name/arg/…: each view gets its first argument, and any further parts of the route (#/goal/edit/<id>)
   // a query after the route (#/new?x=1) is not part of it
@@ -1994,6 +1995,9 @@ async function renderAccount() {
   $("#signout")?.addEventListener("click", async () => {
     // static imports: nothing to fetch here, so a failed load can never stop sign-out
     clearSearchMemory(); clearDrafts(); clearPathways(); clearInbox();
+    // Gradify Life is the most personal part: once it's safely in the account, this browser forgets its copy (if
+    // anything couldn't sync yet, the copy stays rather than lose it)
+    try { const st = await import("../data/learner-state.js"); await st.syncNow(); if (!st.pendingOf("life")) st.forgetLocal("life"); } catch { /* sign out regardless */ }
     await store.signOut(); location.reload();
   });
 }
