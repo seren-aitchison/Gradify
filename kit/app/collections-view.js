@@ -22,6 +22,7 @@ import { tree, pathOf, descendants, canNest, folderLabel, reorder, COLOURS, colo
   tagsOf, setTags, allTags, withTag, renameTag, deleteTag, normTag, tagMany, fileMany, placeFor, duplicateGroups, ownerOf, visibilityOf, trash, fromTrash, trashFolders, restoreFolders } from "../data/organise.js";
 import { organiseDialog } from "../ui/resource-actions.js";
 import { combobox } from "../ui/forms.js";
+import { confirmDestructive } from "../ui/overlay.js";
 
 const P = "collections";   // prefs scope
 const onList = () => routeKey() === "#/collections";
@@ -477,6 +478,6 @@ function renderTrash(view, ctx) {
       else { restoreFolders(entry); ctx.toast?.(`Restored <b>${esc(entry.label)}</b>.`); }
       renderTrash(view, ctx); return;
     }
-    const p = e.target.closest("[data-purge]"); if (p && confirm("Delete it for good? This can't be undone.")) { fromTrash(p.dataset.purge); renderTrash(view, ctx); }
+    const p = e.target.closest("[data-purge]"); if (p && (await confirmDestructive({ title: "Delete it for good?", body: "It leaves the bin and can't be restored.", confirm: "Delete for good" }))) { fromTrash(p.dataset.purge); renderTrash(view, ctx); }
   });
 }

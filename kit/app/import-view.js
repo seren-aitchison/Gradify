@@ -7,6 +7,7 @@
 //                                         failure (offline, a closed tab) can carry on from where it stopped.
 //   4. What happened.                     How many came in, how many were skipped and why, and where they are.
 import { esc } from "../core/text.js";
+import { notify } from "../ui/inbox.js";
 import { icon } from "../core/icons.js";
 import { sniff, parseRows, guessMapping, toCards, duplicates, batches, fingerprint } from "../data/importer.js";
 import { combobox, autosave } from "../ui/forms.js";
@@ -181,6 +182,8 @@ export async function renderImport(view, opts) {
       j.error = err.message || "the connection dropped";
       const kept = write(JOB, j);
       preview.innerHTML = "";
+      // kept in the notification centre too, so it's there to come back to from anywhere
+      notify({ kind: "import", key: `import:${j.fp}`, cat: "important", title: `Import stopped after ${plural(j.done, "card")}`, body: `Of ${plural(total, "card")}, into ${j.setTitle}. Carry on from where it stopped: nothing is lost.`, href: "app.html#/import", actions: ["open"] }, { pop: false });
       if (kept) { paintResume(); toast(`The import stopped after ${plural(j.done, "card")}. Carry on when you're ready: nothing is lost.`, { tone: "warn" }); }
       else {
         // the progress couldn't be kept on this device: say plainly where things stand, and offer the same job from here
@@ -193,6 +196,8 @@ export async function renderImport(view, opts) {
     running = false;
     drop(JOB); draft.clear();
     const log = read(LOG, {}); log[j.fp] = { setId: j.setId, setTitle: j.setTitle, at: new Date().toISOString(), n: total }; write(LOG, log);
+    // the outcome stays in the notification centre (the screen here already shows it, so no pop-up)
+    notify({ kind: "import", key: `import:${j.fp}`, title: `Imported ${plural(total, "card")}`, body: `Into ${j.setTitle}.${j.skipped ? ` ${plural(j.skipped, "line")} left out.` : ""}`, href: `app.html#/study/${encodeURIComponent(j.setId)}` }, { pop: false });
     preview.innerHTML = `<section class="panel glass imp-done" role="status" aria-labelledby="imp-dh"><h2 id="imp-dh">${icon("check")} Imported ${plural(total, "card")}</h2>
       <p>Into <a href="#/deck/${esc(j.setId)}">${esc(j.setTitle)}</a>.${j.skipped ? ` ${plural(j.skipped, "line")} ${j.skipped === 1 ? "was" : "were"} left out (no question or answer, or a duplicate).` : ""}</p>
       <p class="row-actions"><a class="btn btn-primary lg" href="#/study/${esc(j.setId)}"><span>Study them now</span></a><a class="btn btn-ghost lg" href="#/deck/${esc(j.setId)}"><span>See and edit the set</span></a><button type="button" class="btn btn-ghost lg" data-again><span>Import another file</span></button></p></section>`;

@@ -32,8 +32,10 @@ const update = (id, fn) => { const all = flows(), i = all.findIndex((f) => f.id 
 export function bindPathways(userId) {
   const OWNER = "gradify.flows.owner";
   let was = null; try { was = localStorage.getItem(OWNER); } catch { /* storage off */ }
-  if (was && was !== (userId || "")) clearPathways();
+  const changed = Boolean(was && was !== (userId || ""));
+  if (changed) clearPathways();
   try { if (userId) localStorage.setItem(OWNER, userId); else localStorage.removeItem(OWNER); } catch { /* storage off */ }
+  return changed;
 }
 /** on sign-out: this device's pathways and any lesson hand-off go, so the next person on a shared browser sees none */
 export function clearPathways() {
@@ -54,10 +56,10 @@ const stepName = (k) => STEPS[k]?.label || k;
 
 /** something was done: every live pathway it belongs to moves on, and the learner is told what's next (once) */
 export function flowSignal(ev) {
-  const all = flows(); let moved = null;
+  const all = flows(); let moved = null; const done = [];
   const next = all.map((f) => {
     if (f.status !== "active" && f.status !== "paused") return f;
-    const g = signal(f, ev); if (g !== f) moved = g; return g;
+    const g = signal(f, ev); if (g !== f) { moved = g; if (g.status === "done") done.push(g); } return g;
   });
   if (!moved) return;
   saveFlows(next);
@@ -68,6 +70,11 @@ export function flowSignal(ev) {
   } else if (i >= 0) {
     const k = moved.steps[i].k;
     toast({ html: `${ic("check")} ${esc(stepName(ev.k))} done. Next: <b>${esc(stepName(k))}</b>` }, { key: "flow", action: { label: "Go", run: () => go(hrefOf(k, moved.ctx)) } });
+  }
+  // one event can finish more than one pathway: each one finished goes in the notification centre
+  for (const d of done) {
+    const o = outcome(d);
+    import("./inbox.js").then((m) => m.notify({ kind: "pathway", key: `pathway:${d.id}`, title: `Pathway complete: ${d.title}`, body: o.change != null ? `${pct(o.before)} → ${pct(o.after)}.` : "Every step done.", href: `${d.ctx.app || "/app.html"}#/today` }, { pop: false })).catch(() => {});
   }
 }
 const go = (href) => { const u = new URL(href, location.href); if (u.pathname === location.pathname) location.hash = u.hash; else location.href = u.href; };

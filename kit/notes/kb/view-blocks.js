@@ -168,28 +168,54 @@ function drawingEditor(api, id, { onImage = false } = {}) {
       if (e.pointerType === "pen") penSeen = true; else if (penSeen && e.pointerType === "touch") return;   // palm rejection
       cv.setPointerCapture(e.pointerId);
       const p = at(e);
-      if (pen.tool === "erase") { data.strokes = data.strokes.filter((s) => !s.p.some(([x, y]) => Math.hypot(x - p[0], y - p[1]) < 14)); paint(); cur = { erase: true }; return; }
+      if (pen.tool === "erase") { cur = { erase: true, gone: [], before: data.strokes.slice() }; eraseAt(p); return; }
       cur = { c: pen.c, w: pen.tool === "hl" ? pen.w * 4 : Math.max(1, pen.w * (e.pressure > 0 && e.pointerType === "pen" ? 0.5 + e.pressure : 1)), a: pen.tool === "hl" ? 0.35 : 1, p: [p] };
       undone = [];
     });
     cv.addEventListener("pointermove", (e) => {
       if (!cur) return;
       const p = at(e);
-      if (cur.erase) { const n = data.strokes.length; data.strokes = data.strokes.filter((s) => !s.p.some(([x, y]) => Math.hypot(x - p[0], y - p[1]) < 14)); if (n !== data.strokes.length) paint(); return; }
+      if (cur.erase) { eraseAt(p); return; }
       const last = cur.p.at(-1); if (Math.hypot(p[0] - last[0], p[1] - last[1]) < 2) return;
       cur.p.push(p);
       g.strokeStyle = cur.c; g.globalAlpha = cur.a; g.lineWidth = cur.w; g.lineCap = g.lineJoin = "round"; g.beginPath(); g.moveTo(...last); g.lineTo(...p); g.stroke(); g.globalAlpha = 1;
     });
-    const end = () => { if (cur && !cur.erase && cur.p.length) data.strokes.push(cur); cur = null; paint(); };
+    const ops = [];
+    // what the eraser takes in one sweep is one history step, so Undo puts it back and the steps stay in line
+    function eraseAt(p) { const hit = data.strokes.filter((s) => s.p.some(([x, y]) => Math.hypot(x - p[0], y - p[1]) < 14)); if (!hit.length) return; data.strokes = data.strokes.filter((s) => !hit.includes(s)); cur.gone.push(...hit); paint(); }
+    const end = () => {
+      // a sweep that took nothing isn't a step, and leaves Redo as it was; one that did keeps the order it found
+      if (cur?.erase) { if (cur.gone.length) { ops.push({ erase: cur.gone, before: cur.before }); undone = []; } }
+      else if (cur && cur.p.length) { data.strokes.push(cur); ops.push({ add: cur }); }
+      cur = null; paint();
+    };
     cv.addEventListener("pointerup", end); cv.addEventListener("pointercancel", end);
     el.addEventListener("click", (e) => {
       const c = e.target.closest("[data-c]")?.dataset.c; if (c) { pen.c = c; if (pen.tool === "erase") pen.tool = "pen"; }
       const t = e.target.closest("[data-t]")?.dataset.t; if (t) { pen.tool = t; $$("[data-t]", el).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.t === t))); }
     });
     $("#pw", el).oninput = (e) => { pen.w = Number(e.target.value); };
-    $("#pu", el).onclick = () => { const s = data.strokes.pop(); if (s) undone.push(s); paint(); };
-    $("#pr", el).onclick = () => { const s = undone.pop(); if (s) data.strokes.push(s); paint(); };
-    $("#pc", el).onclick = () => { if (confirm("Clear the whole drawing?")) { data.strokes = []; paint(); } };
+    // history: each Undo takes back one step (a stroke, an eraser sweep, or a Clear, which brings the whole drawing back),
+    // and Redo does it again. ops and undone hold { add: stroke }, { erase: strokes } or { clear: strokes }; a drawing
+    // opened with strokes already in it can still undo those one at a time once its own steps are used up
+    $("#pu", el).onclick = () => {
+      end();   // a sweep or stroke still under another pointer is its own step first
+      const op = ops.pop();
+      if (op?.clear) { data.strokes = op.clear; undone.push(op); }
+      else if (op?.erase) { data.strokes = op.before.slice(); undone.push(op); }   // as it was, in its original order
+      else if (op?.add) { data.strokes = data.strokes.filter((s) => s !== op.add); undone.push(op); }
+      else { const s = data.strokes.pop(); if (s) undone.push({ add: s }); }
+      paint();
+    };
+    $("#pr", el).onclick = () => {
+      end();
+      const op = undone.pop(); if (!op) return;
+      if (op.clear) { op.clear = data.strokes; data.strokes = []; }
+      else if (op.erase) data.strokes = op.before.filter((s) => !op.erase.includes(s));
+      else data.strokes.push(op.add);
+      ops.push(op); paint();
+    };
+    $("#pc", el).onclick = () => { end(); if (!data.strokes.length) return; ops.push({ clear: data.strokes }); data.strokes = []; undone.length = 0; paint(); };
     $("#psave", el).onclick = () => {
       api.change(() => (onImage ? M.update(kb, id, { image: { ...kb.rems[id].image, ink: data } }) : M.update(kb, id, { drawing: data })));
       api.closeModal();

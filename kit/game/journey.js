@@ -2,6 +2,7 @@
 // Reads each course's own progress from this device (kit/course/course.js keeps it under "gradify.course.<slug>"),
 // computes everything with the game engine, and keeps only its own reward ledger ("gradify.game").
 import { toast as uiToast } from "../ui/feedback.js";
+import { notify } from "../ui/inbox.js";
 import { gameState, claim, dayKey, weekStart, DAY, unsynced, rewardKind, outsideCourses } from "./engine.js";
 import { quests, nextSteps } from "./quests.js";
 import { achievements, nextAchievement } from "./achievements.js";
@@ -81,7 +82,7 @@ export async function mountJourney(root, { embedded = false, store = null } = {}
     game = next; write(GAME_KEY, game);
     const after = state();
     toast(`${ic("bolt")} +${reward.xp} XP · ${esc(label || reward.title)}`);
-    if (after.level.n > before.level.n) celebrate(`Level ${after.level.n}`, `You reached level ${after.level.n}: ${esc(after.rank.name)}.`);
+    if (after.level.n > before.level.n) { celebrate(`Level ${after.level.n}`, `You reached level ${after.level.n}: ${esc(after.rank.name)}.`); notify({ kind: "progress", key: `level:${after.level.n}`, title: `Level ${after.level.n}: ${after.rank.name}`, body: "Your level and quests are in Progress.", href: "app.html#/progress" }, { pop: false }); }
     paint();
   };
 
@@ -93,6 +94,7 @@ export async function mountJourney(root, { embedded = false, store = null } = {}
       for (const a of fresh) game = claim(game, a, Date.now());
       write(GAME_KEY, game); syncRewards();
       fresh.slice(0, 2).forEach(unlock);
+      for (const a of fresh) notify({ kind: "progress", key: a.key || `ach:${a.name}`, title: `Achievement: ${a.name}`, body: a.d, href: "app.html#/progress" }, { pop: false });
       if (fresh.length > 2) toast(`${ic("award")} ${fresh.length - 2} more achievement${fresh.length > 3 ? "s" : ""} unlocked: see your collection`);
       return paint();
     }

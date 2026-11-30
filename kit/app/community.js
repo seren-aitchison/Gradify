@@ -11,6 +11,7 @@
 // message reported by three people is hidden for everyone. Blocking someone hides them on this device.
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
+import { confirmDestructive } from "../ui/overlay.js";
 
 const TABS = [["chats", "Subject chats", "share"], ["groups", "Study groups", "people"], ["friends", "Friends and leaderboards", "trophy"], ["tutors", "Tutors", "cap"], ["mentors", "Student mentors", "people"], ["internships", "InternshipGradify", "briefcase"]];
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
@@ -119,7 +120,7 @@ function chatBox(el, C, room) {
     const li = e.target.closest(".cm-msg"); if (!li) return;
     if (e.target.closest("[data-del]")) { await C.db.from("chat_messages").delete().eq("id", li.dataset.id); li.remove(); }
     if (e.target.closest("[data-report]")) { const why = prompt("What's wrong with this message? (optional)") ?? null; if (why === null) return; const { error } = await C.db.from("chat_reports").insert({ message_id: +li.dataset.id, reason: why.slice(0, 300) }); C.toast(error && !/duplicate/.test(error.message) ? esc(error.message) : "Reported. Thank you. Messages reported by several people are hidden straight away."); }
-    if (e.target.closest("[data-block]")) { if (!confirm("Block this person? You won't see their messages on this device.")) return; blocked.add(li.dataset.u); write("gradify.community.blocked", [...blocked]); list.querySelectorAll(`[data-u="${CSS.escape(li.dataset.u)}"]`).forEach((x) => x.remove()); }
+    if (e.target.closest("[data-block]")) { if (!(await confirmDestructive({ title: "Block this person?", body: "You won't see their messages on this device.", confirm: "Block" }))) return; blocked.add(li.dataset.u); write("gradify.community.blocked", [...blocked]); list.querySelectorAll(`[data-u="${CSS.escape(li.dataset.u)}"]`).forEach((x) => x.remove()); }
   });
 }
 
@@ -158,8 +159,8 @@ async function group(C, id) {
   chatBox(C.body.querySelector(".cm-gchat"), C, `group:${id}`);
   board(C.body.querySelector(".cm-gboard"), C, `group:${id}`, "No XP yet this week.");
   C.body.querySelector("[data-share]").addEventListener("click", () => { const t = `Join my Gradify study group "${g.name}": open Community → Study groups and enter the code ${g.code}`; if (navigator.share) navigator.share({ text: t, url: "https://getgradify.com/app.html#/community/groups" }).catch(() => {}); else navigator.clipboard?.writeText(t).then(() => C.toast("Copied.")); });
-  C.body.querySelector("[data-leave]")?.addEventListener("click", async () => { if (!confirm("Leave this group?")) return; await C.db.from("group_members").delete().eq("group_id", id).eq("user_id", C.me.user_id); location.hash = "#/community/groups"; });
-  C.body.querySelector("[data-close]")?.addEventListener("click", async () => { if (!confirm("Close this group for everyone? Its chat is deleted.")) return; await C.db.from("chat_messages").delete().eq("room", `group:${id}`); await C.db.from("study_groups").delete().eq("id", id); location.hash = "#/community/groups"; });
+  C.body.querySelector("[data-leave]")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Leave this group?", body: "You can join again if it's open, or be invited back.", confirm: "Leave the group" }))) return; await C.db.from("group_members").delete().eq("group_id", id).eq("user_id", C.me.user_id); location.hash = "#/community/groups"; });
+  C.body.querySelector("[data-close]")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Close this group for everyone?", body: "The group and its chat are deleted for every member.", confirm: "Close the group" }))) return; await C.db.from("chat_messages").delete().eq("room", `group:${id}`); await C.db.from("study_groups").delete().eq("id", id); location.hash = "#/community/groups"; });
 }
 
 async function friends(C) {
