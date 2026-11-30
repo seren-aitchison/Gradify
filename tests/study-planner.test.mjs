@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { withMeta, typeOf, subjectOf, sourceOf, movable, weekOf, monthCells, rangeOf, stepDay, agenda, filterBlocks, facets, conflicts, clashesWith, moveTo, resize, fitLength, expandRoutine, repeatDays, routineLine, missedOf, recover, regenerate, diffLine, deadlinesAhead, prepFor, explain, syncStatus, exportRecord, parseQuick, addDays } from "../kit/intel/planner.js";
+import { withMeta, typeOf, subjectOf, sourceOf, movable, weekOf, monthCells, rangeOf, stepDay, agenda, filterBlocks, facets, conflicts, clashesWith, moveTo, resize, fitLength, expandRoutine, repeatDays, routineLine, missedOf, recover, regenerate, diffLine, deadlinesAhead, prepFor, explain, syncStatus, exportRecord, parseQuick, addDays, orphansOf } from "../kit/intel/planner.js";
 import { windowsFor, INTEL_DEFAULTS } from "../kit/intel/schedule.js";
 import { findDate } from "../kit/intel/nlp.js";
 import { toICS } from "../kit/intel/ical.js";
@@ -190,23 +190,33 @@ test("a routine isn't expanded again over an unlinked copy left by an interrupte
   const orphan = { id: "x", day: "2026-03-03", start_min: 1020, end_min: 1050, title: "Spanish", cal: "study", m: {} };
   const again = expandRoutine(r, [orphan], "2026-03-02", "2026-03-06");
   assert.deepEqual(again.map((b) => b.day), ["2026-03-02", "2026-03-04", "2026-03-05", "2026-03-06"]);
-  // something else at another time doesn't count
+  // something else at another time, or for a different length, doesn't count
   assert.equal(expandRoutine(r, [{ ...orphan, start_min: 600 }], "2026-03-02", "2026-03-06").length, 5);
+  assert.equal(expandRoutine(r, [{ ...orphan, end_min: 1030 }], "2026-03-02", "2026-03-06").length, 5);
+  // and the copy is found, to be linked back to the routine
+  assert.deepEqual(orphansOf(r, [orphan, { ...orphan, id: "y", end_min: 1030 }], "2026-03-02", "2026-03-06").map((b) => b.id), ["x"]);
 });
 
-test("the cloud store reads a whole plan, whatever the server caps a page at, or fails", async () => {
+test("the cloud store reads a whole plan, whatever the server caps a page at, even with rows removed mid-read", async () => {
   const { CloudStore } = await import("../kit/data/store.js");
-  const rows = Array.from({ length: 1234 }, (_, i) => ({ id: `b${String(i).padStart(4, "0")}`, day: "2026-12-01" }));
-  const read = async (cap, count = rows.length) => {
-    const q = { gte() { return this; }, lte() { return this; }, order() { return this; }, select() { return this; }, range(a, b) { this.f = a; this.t = Math.min(b, a + cap - 1); return this; }, then(r) { r({ data: rows.slice(this.f, this.t + 1), count, error: null }); } };
-    const s = Object.create(CloudStore.prototype); s.db = { from: () => Object.create(q) };
-    return s.listBlocks("2026-01-01", "9999-12-31");
+  const make = (n) => Array.from({ length: n }, (_, i) => ({ id: `b${String(i).padStart(4, "0")}`, day: i < n / 2 ? "2026-12-01" : "2026-12-02" }));
+  // a fake client: filters by day range and the keyset, sorts by (day, id), and caps each page
+  const store = (rows, cap, onPage) => {
+    const s = Object.create(CloudStore.prototype);
+    s.db = { from: () => {
+      const f = { lo: "", hi: "", after: null, n: Infinity };
+      const q = { select() { return q; }, gte(_, v) { f.lo = v; return q; }, lte(_, v) { f.hi = v; return q; }, order() { return q; }, limit(n) { f.n = n; return q; },
+        or(expr) { const [, d, id] = expr.match(/day\.gt\.([^,]+),and\(day\.eq\.[^,]+,id\.gt\.([^)]+)\)/); f.after = { d, id }; return q; },
+        then(r) { onPage?.(); const page = rows.filter((x) => x.day >= f.lo && x.day <= f.hi && (!f.after || x.day > f.after.d || (x.day === f.after.d && x.id > f.after.id))).sort((x, y) => (x.day + x.id).localeCompare(y.day + y.id)).slice(0, Math.min(f.n, cap)); r({ data: page, error: null }); } };
+      return q; } };
+    return s;
   };
-  assert.equal((await read(250)).length, 1234);
-  assert.equal((await read(1000)).length, 1234);
-  await assert.rejects(read(250, 1300), /didn't load completely/);
-  // no total from the server: no way to tell a capped page from a short plan, so it fails
-  await assert.rejects(read(250, null), /didn't load completely/);
-  rows.length = 0;
-  assert.equal((await read(250, 0)).length, 0);
+  assert.equal((await store(make(1234), 250).listBlocks("2026-01-01", "9999-12-31")).length, 1234);
+  assert.equal((await store(make(1234), 1000).listBlocks("2026-01-01", "9999-12-31")).length, 1234);
+  // a row already read is deleted on another device between pages: nothing after it is skipped
+  const rows = make(501); let pages = 0;
+  const got = await store(rows, 1000, () => { if (++pages === 2) rows.splice(0, 1); }).listBlocks("2026-01-01", "9999-12-31");
+  assert.equal(got.length, 501);
+  assert.ok(got.some((b) => b.id === "b0500"));
+  assert.deepEqual(await store([], 250).listBlocks("2026-01-01", "9999-12-31"), []);
 });

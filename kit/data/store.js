@@ -258,21 +258,17 @@ export class CloudStore {
   async listActivity(sinceDays = 400) { return this.shared(`activity:${sinceDays}`, () => this.q(this.db.from("activity").select("*").gte("at", new Date(Date.now() - sinceDays * 864e5).toISOString()))); }
   // read in pages, so a plan bigger than the server's row limit comes back whole (an export decides what was deleted
   // from what's missing, so a short read must never pass for a complete one)
-  // whatever the server caps a page at: the total is asked for, and the read goes on until it has that many (a page
-  // that comes back empty first means the read can't be trusted, so it fails rather than return a short plan)
+  // read in pages by position in (day, id) order, each one starting after the last row seen: a page the server caps
+  // short, or a row added or removed elsewhere mid-read, can't make it skip a row; the read ends at an empty page
   async listBlocks(fromDay, toDay) {
     const PAGE = 500, out = [];
-    for (let total = Infinity; out.length < total;) {
-      const { data, error, count } = await this.db.from("plan_blocks").select("*", { count: "exact" }).gte("day", fromDay).lte("day", toDay).order("day").order("id").range(out.length, out.length + PAGE - 1);
-      if (error) throw error;
-      // without a total there's no telling a short plan from a capped page, so the read fails rather than guess
-      if (typeof count !== "number") throw new Error("Your plan didn't load completely. Try again in a moment.");
-      total = count;
-      const rows = canonicalSites(data || []);
-      if (!rows.length) { if (out.length >= total) break; throw new Error("Your plan didn't load completely. Try again in a moment."); }
-      out.push(...rows);
+    for (let last = null; ;) {
+      let q = this.db.from("plan_blocks").select("*").gte("day", fromDay).lte("day", toDay);
+      if (last) q = q.or(`day.gt.${last.day},and(day.eq.${last.day},id.gt.${last.id})`);
+      const rows = await this.q(q.order("day").order("id").limit(PAGE));
+      if (!rows.length) return out;
+      out.push(...rows); last = rows[rows.length - 1];
     }
-    return out;
   }
   async saveBlock(b) { return b.id ? this.q(this.db.from("plan_blocks").update(b).eq("id", b.id).select().single()) : this.q(this.db.from("plan_blocks").insert(b).select().single()); }
   async deleteBlock(id) { await this.q(this.db.from("plan_blocks").delete().eq("id", id)); }

@@ -16,7 +16,7 @@ import { toast as say } from "../ui/feedback.js";
 import { DAY, dayKey, hhmm, minuteOf } from "../intel/memory.js";
 import { windowsFor } from "../intel/schedule.js";
 import { findDate } from "../intel/nlp.js";
-import { TYPES, REPEATS, withMeta, typeOf, subjectOf, sourceOf, monthCells, rangeOf, stepDay, agenda, sortBlocks, filterBlocks, facets, conflicts, clashesWith, moveTo, fitLength, freeMinutes, expandRoutine, repeatDays, routineLine, missedOf, recover, regenerate, diffLine, deadlinesAhead, prepFor, explain, syncStatus, exportRecord, parseQuick, addDays, DATES, IMPORTED, exportRange, exportable } from "../intel/planner.js";
+import { TYPES, REPEATS, withMeta, typeOf, subjectOf, sourceOf, monthCells, rangeOf, stepDay, agenda, sortBlocks, filterBlocks, facets, conflicts, clashesWith, moveTo, fitLength, freeMinutes, expandRoutine, repeatDays, routineLine, missedOf, recover, regenerate, diffLine, deadlinesAhead, prepFor, explain, syncStatus, exportRecord, parseQuick, addDays, DATES, IMPORTED, exportRange, exportable, orphansOf } from "../intel/planner.js";
 
 const VIEWS = [["day", "Day"], ["week", "Week"], ["month", "Month"], ["agenda", "Agenda"]];
 const SOURCES = [["mine", "Yours"], ["gradify", "Gradify's"], ["calendar", "Your calendar"], ["dates", "Exams and deadlines"]];
@@ -59,6 +59,9 @@ export async function mountCalendar(host, ctx) {
     catch (e) { S.stale = true; throw e; }
     // routines: the next two weeks of each are always in the plan (made once; a day deleted from one stays deleted)
     const made = [];
+    // a copy an interrupted load made but couldn't link gets its link back, so moving or deleting it works as usual
+    const orphans = routines().flatMap((r) => orphansOf(r, withMeta(raw, bmeta()), today, addDays(today, 13)).map((b) => [b.id, { rule: r.id, type: r.type, link: r.link, d: b.day }]));
+    if (orphans.length) await setMetaMany(orphans).catch(() => {});
     for (const r of routines()) for (const b of expandRoutine(r, withMeta(raw, bmeta()), today, addDays(today, 13))) {
       const { m, ...row } = b; const saved = await ctx.store.saveBlock(row).catch(() => null);
       if (saved) { made.push([saved.id, { ...m, d: saved.day }]); raw.push(saved); }
@@ -358,7 +361,10 @@ export async function mountCalendar(host, ctx) {
     proposal({ title: `Revision for ${x.title}`, intro: `Spaced out before ${dl(x.day, { weekday: "long", day: "numeric", month: "long" })}, in your free time, each marked a priority so it isn't moved. Change or remove any of them afterwards.${adds.length ? "" : " There's no free time before it: add study time in your hours, or plan it yourself."}`, rows: adds.map((b) => row("add", b)), applyLabel: "Add these sessions",
       apply: async () => { const made = []; for (const b of adds) { const { m, ...r } = b; const s = await ctx.store.saveBlock(r); made.push(s); await setMeta(s.id, { ...m, d: s.day }); } await refresh(); say(`Added ${made.length} revision ${made.length === 1 ? "session" : "sessions"}.`, { key: "pc", undo: async () => { for (const s of made) await ctx.store.deleteBlock(s.id); await refresh(); } }); } });
   }
+  // while a failed rebuild still has sessions to put back, another rebuild waits (its recovery would replace this one's)
+  let recovering = false;
   function replanFlow() {
+    if (recovering) { say("Finish putting your plan back first: use Try again on the notice below.", { key: "pc", tone: "warn" }); return; }
     let rest = [...(intel().rest || [])], days = 7;
     const names = [[1, "Mon"], [2, "Tue"], [3, "Wed"], [4, "Thu"], [5, "Fri"], [6, "Sat"], [0, "Sun"]];
     const dlg = openModal({ title: "Rebuild Gradify's plan", size: "lg", body: `<div class="pc-prop">
@@ -398,13 +404,15 @@ export async function mountCalendar(host, ctx) {
       };
       // undoing, after a failure or on request: if it can't finish, say so and keep a way to finish it
       // (it resolves to "failed" then, so the Undo notice doesn't claim it was undone)
-      const restore = async (then) => {
+      // one recovery at a time: Undo and Try again share it, so a removed session is never put back twice
+      let running = null;
+      const restore = (then) => (running ||= (async () => {
         let ok = true;
-        try { await rollBack(); await then?.(); }
-        catch { ok = false; say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => restore(then) } }); }
+        try { await rollBack(); await then?.(); recovering = false; }
+        catch { ok = false; recovering = true; say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => restore(then) } }); }
         await refresh().catch(() => {});
         return ok ? undefined : "failed";
-      };
+      })().finally(() => { running = null; }));
       try {
         // the new sessions first, then the old ones go: a failure part-way leaves the plan as it was
         for (const b of diff.add) { const { m, ...r } = b; const s = await ctx.store.saveBlock(r); made.push(s); if (m?.why || m?.link) await setMeta(s.id, { why: m.why, link: m.link, d: s.day }); }

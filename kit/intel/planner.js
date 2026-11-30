@@ -146,10 +146,13 @@ export function fitLength(b, { intel, blocks = [], now = Date.now() }) {
  * The blocks it needs between from and to that aren't there yet (one per day, so it never makes duplicates, and a
  * day the learner deleted from it stays deleted: it's in skip).
  */
+const isTwin = (r, b) => !b.m?.rule && b.title === r.title && b.start_min === r.start_min && b.end_min === Math.min(1440, r.start_min + r.mins) && (b.cal || "study") === "study" && r.days.includes(weekday(b.day));
+/** unlinked copies of a routine's sessions in a range (left by an interrupted load), to link back */
+export const orphansOf = (r, blocks, from, to) => blocks.filter((b) => b.day >= from && b.day <= to && !r.skip?.includes(b.day) && isTwin(r, b));
 export function expandRoutine(r, blocks, from, to) {
   // an occurrence is there if a block is linked to the routine, or if an unlinked one matches it exactly (one an
   // interrupted load made but couldn't link): either way it isn't made again
-  const twin = (b) => !b.m?.rule && b.title === r.title && b.start_min === r.start_min && (b.cal || "study") === "study";
+  const twin = (b) => isTwin(r, b);
   const out = [], have = new Set(blocks.filter((b) => b.m?.rule === r.id || twin(b)).map((b) => b.day));
   for (let d = from > (r.from || from) ? from : r.from || from; d <= to && (!r.until || d <= r.until); d = addDays(d, 1)) {
     if (!r.days.includes(weekday(d)) || have.has(d) || r.skip?.includes(d)) continue;
