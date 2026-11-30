@@ -8,7 +8,7 @@
 // Facts only from well-established sources; name the source where a claim depends on one. Keep the text HTML-safe.
 export const TERM_EXTRAS = {
   "prevention-paradox": {
-    title: "Prevention Paradox: Meaning, Examples and Rose (1981)",
+    title: "Prevention Paradox: Definition, Examples and Rose (1981)",
     desc: "The prevention paradox explained: why measures that help a population offer little to each person, with Geoffrey Rose's examples and exam tips.",
     lead: "Named by the epidemiologist Geoffrey Rose (BMJ, 1981), who developed it in his 1985 paper Sick individuals and sick populations.",
     example: "Most heart attacks happen in people with only moderately raised blood pressure or cholesterol, simply because there are far more of them than people at very high risk. Lowering everyone's salt intake a little prevents more heart attacks across the population than treating only the high-risk few, yet any one person's chance of benefiting is tiny. Seatbelt laws work the same way: most drivers will never crash, but across millions of journeys the law saves many lives.",
@@ -21,7 +21,7 @@ export const TERM_EXTRAS = {
     ],
   },
   nudge: {
-    title: "Nudge: Meaning, Examples and Nudge Theory Explained",
+    title: "Nudge Theory Explained: Definition and Real Examples",
     desc: "What a nudge is, with real examples (defaults, opt-out pensions, fruit at eye level), the biases nudges use, and how to evaluate nudge theory in exams.",
     lead: "Popularised by Richard Thaler and Cass Sunstein in their 2008 book Nudge; the UK set up its Behavioural Insights Team, the first government nudge unit, in 2010.",
     example: "Making workplace pension saving the default, as UK auto-enrolment has done since 2012: people can still opt out, but far more end up saving. Opt-out organ donation and putting fruit at eye level in a canteen are nudges too. Each changes how the choice is presented, not which choices exist.",
@@ -34,7 +34,7 @@ export const TERM_EXTRAS = {
     ],
   },
   validity: {
-    title: "Validity: Meaning, Types and Examples (Psychology)",
+    title: "Validity in Psychology: Types, Definition and Examples",
     desc: "Validity explained: internal, external, ecological, face and concurrent validity, with examples, how it differs from reliability and how to improve it.",
     example: "A stress questionnaire has face validity if its questions look like they measure stress, and concurrent validity if its scores agree with an established stress scale. A lab experiment on memory for word lists may have high internal validity but low ecological validity, because remembering lists isn't much like remembering in everyday life.",
     mistake: "Mixing up validity and reliability. Reliability is consistency (getting the same result again); validity is accuracy (measuring the right thing). A test can be reliable without being valid.",
@@ -46,7 +46,7 @@ export const TERM_EXTRAS = {
     ],
   },
   delegation: {
-    title: "Delegation: Meaning in Business and Nursing, With Examples",
+    title: "Delegation: Definition, Examples and the 5 Rights",
     desc: "Delegation explained: passing on authority but not responsibility, with business and nursing examples, the five rights of delegation and exam tips.",
     example: "A ward nurse asks a healthcare assistant to take a patient's observations. The assistant is accountable for doing it properly; the nurse stays accountable for the decision to delegate and for checking it was done. In a business, a manager might let a team leader approve overtime: the authority is passed down, but the manager is still answerable for the results.",
     mistake: "Thinking delegation passes on responsibility. Authority and tasks are passed down; the person who delegates keeps overall responsibility (in nursing, accountability for the decision to delegate).",
@@ -58,7 +58,7 @@ export const TERM_EXTRAS = {
     ],
   },
   capacity: {
-    title: "Capacity: the 4-Part Test and the Mental Capacity Act",
+    title: "Mental Capacity Act: The 4-Part Capacity Test Explained",
     desc: "Mental capacity explained: the four-part test, the five principles of the Mental Capacity Act 2005 with examples, plus what capacity means in maths.",
     lead: "In health and social care in England and Wales, capacity is defined by the Mental Capacity Act 2005. In maths, capacity is how much a container holds.",
     example: "A patient with dementia refuses a hip operation. Staff can't assume they lack capacity: they test it for this decision, at this time, giving information in a way the patient can follow. If the patient understands the risks, remembers them long enough, weighs them up and says no, the refusal stands, even if staff think it unwise.",
@@ -71,7 +71,7 @@ export const TERM_EXTRAS = {
     ],
   },
   saturation: {
-    title: "Saturation: Meaning in Chemistry, Biology and Art",
+    title: "Saturation: Definition in Chemistry, Biology and Art",
     desc: "Saturation explained: saturated solutions and hydrocarbons in chemistry, oxygen saturation in biology, and colour saturation in art, with examples.",
     example: "Stir sugar into tea until no more dissolves and crystals sit at the bottom: the tea is a saturated solution at that temperature. In the body, haemoglobin in healthy lungs is about 95 to 100% saturated with oxygen. In art, a pure red is fully saturated; mixing in grey lowers its saturation.",
     mistake: "Mixing up the chemistry meanings. A saturated solution holds as much solute as it can; a saturated fat or hydrocarbon has no carbon to carbon double bonds. They're unrelated ideas that share a word.",
@@ -83,7 +83,7 @@ export const TERM_EXTRAS = {
     ],
   },
   tolerance: {
-    title: "Tolerance: Meaning in Biology, Pharmacology and Engineering",
+    title: "Tolerance: Definition in Biology, Drugs and Engineering",
     desc: "Tolerance explained: immune tolerance, drug tolerance, ecological range of tolerance and engineering tolerances, with examples and common mistakes.",
     example: "Drug tolerance: someone taking an opioid for weeks needs a higher dose for the same pain relief. Engineering tolerance: a shaft specified as 20 ± 0.1 mm passes inspection anywhere from 19.9 to 20.1 mm. Ecology: a fish survives only within a range of water temperatures, its range of tolerance.",
     mistake: "Confusing tolerance with dependence. Tolerance is needing more of a drug for the same effect; dependence is the body or mind relying on it, with withdrawal symptoms when it stops.",
@@ -95,7 +95,7 @@ export const TERM_EXTRAS = {
     ],
   },
   heuristic: {
-    title: "Heuristic: Meaning and Examples in Psychology and Computing",
+    title: "Heuristics Explained: Definition and Examples",
     desc: "Heuristics explained: mental shortcuts like availability and anchoring, heuristics in A* search, and why good-enough answers often win, with examples.",
     lead: "In psychology the idea is linked to Amos Tversky and Daniel Kahneman, whose 1974 paper described the availability, representativeness and anchoring heuristics.",
     example: "After news of a plane crash, people overrate the risk of flying: the availability heuristic judges likelihood by how easily examples come to mind. In route-finding software, straight-line distance to the destination is a heuristic that steers the search towards the goal without checking every road.",
@@ -108,7 +108,7 @@ export const TERM_EXTRAS = {
     ],
   },
   plasmid: {
-    title: "Plasmid: Meaning, Function and Use in Genetic Engineering",
+    title: "Plasmid: Definition, Function and Genetic Engineering",
     desc: "Plasmids explained: small circular DNA in bacteria, how they're used as vectors to make insulin, and how they spread antibiotic resistance.",
     example: "To make human insulin, the insulin gene is cut out with a restriction enzyme, a plasmid is cut with the same enzyme, and DNA ligase joins the gene into the plasmid. Bacteria take up the recombinant plasmid, copy it as they divide and make insulin.",
     mistake: "Thinking a plasmid is the bacterium's main chromosome. Plasmids are small extra loops of DNA, copied independently and often carrying useful extra genes such as antibiotic resistance.",
@@ -120,7 +120,7 @@ export const TERM_EXTRAS = {
     ],
   },
   radian: {
-    title: "Radian: Meaning, Converting Degrees and Why We Use Radians",
+    title: "Radians Explained: Definition and Degrees to Radians",
     desc: "Radians explained: what one radian is, how to convert degrees to radians (multiply by π/180), arc length and sector formulas, with worked examples.",
     example: "Half a turn is π radians (180°) and a right angle is π/2. To convert 60° to radians, multiply by π/180: 60 × π/180 = π/3, about 1.047 rad. On a circle of radius 5 cm, an angle of 0.8 rad cuts an arc of 5 × 0.8 = 4 cm.",
     mistake: "Leaving the calculator in degree mode for a radians question, or the other way round. Also: arc length s = rθ and sector area ½r²θ only work with θ in radians.",
@@ -132,7 +132,7 @@ export const TERM_EXTRAS = {
     ],
   },
   confidentiality: {
-    title: "Confidentiality: Meaning, When It Can Be Broken, Examples",
+    title: "Confidentiality: Definition and When It Can Be Broken",
     desc: "Confidentiality explained for health, law and research: when it can be broken, the Caldicott principles, and how to answer exam and placement questions.",
     example: "A patient tells a nurse they're being harmed at home and asks her to keep it secret. She can't promise that: a safeguarding concern is shared, on a need-to-know basis, with the people who can act, and she explains to the patient why.",
     mistake: "Promising absolute confidentiality. It can be broken with the person's consent, when the law requires it (such as a court order or a notifiable disease), or in the public interest, for example to prevent serious harm.",
@@ -144,7 +144,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "reasonable-adjustment": {
-    title: "Reasonable Adjustments: Examples and the Equality Act",
+    title: "Reasonable Adjustments: Definition, Examples and the Law",
     desc: "Reasonable adjustments explained: the Equality Act 2010 duty, real examples at work, in exams and in healthcare, and what makes an adjustment reasonable.",
     lead: "In Great Britain the duty to make reasonable adjustments for disabled people comes from the Equality Act 2010.",
     example: "A student with dyslexia gets 25% extra time and a reader in exams. An employee with a back condition gets an adjustable chair and a phased return to work. A hospital sends appointment letters in large print for a patient with sight loss. Each change removes a disadvantage the person would otherwise face.",
@@ -157,7 +157,7 @@ export const TERM_EXTRAS = {
     ],
   },
   reliability: {
-    title: "Reliability: Meaning, Types and How to Improve It",
+    title: "Reliability in Psychology: Types, Definition, Examples",
     desc: "Reliability explained: test-retest, inter-rater and internal reliability, how to check them (a correlation of +0.8), and how it differs from validity.",
     example: "Give a personality questionnaire to the same people two weeks apart: if their scores correlate strongly (often +0.8 or above is taken as reliable), it has good test-retest reliability. Two observers coding the same playground behaviour and agreeing closely shows good inter-rater reliability.",
     mistake: "Mixing up reliability and validity. Reliability is consistency; validity is whether you're measuring the right thing. A broken scale that always reads 2 kg too heavy is reliable but not valid.",
@@ -169,7 +169,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "informed-consent": {
-    title: "Informed Consent: Meaning, Ethics and Examples",
+    title: "Informed Consent: Definition, Examples and Valid Consent",
     desc: "Informed consent explained for research and healthcare: what makes consent valid, the right to withdraw, Gillick competence and deception studies.",
     example: "Before a psychology experiment, participants read what they'll do, any risks, that their data stays confidential and that they can withdraw at any time, then sign to agree. Before surgery, a patient is told the benefits, risks and alternatives, and agrees freely.",
     mistake: "Thinking a signature is the consent. Consent is valid only if it's voluntary, informed and given by someone with capacity; a form just records it, and consent can be withdrawn at any time.",
@@ -181,7 +181,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "negative-feedback": {
-    title: "Negative Feedback: Meaning and Examples in Biology",
+    title: "Negative Feedback in Biology: Definition and Examples",
     desc: "Negative feedback explained: how the body reverses a change to keep conditions stable, with blood glucose and temperature examples and exam tips.",
     example: "After a meal, blood glucose rises; the pancreas releases insulin, cells take up glucose and the level falls back. If it drops too low, glucagon makes the liver release glucose. Body temperature works the same way: overheat and you sweat and your skin's blood vessels widen; get cold and you shiver.",
     mistake: "Thinking negative feedback means something bad, or that it stops a change completely. It reverses a change back towards the set point, so levels keep fluctuating within a narrow range.",
@@ -193,7 +193,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "positive-feedback": {
-    title: "Positive Feedback: Meaning and Examples in Biology",
+    title: "Positive Feedback in Biology: Definition and Examples",
     desc: "Positive feedback explained: how a change is amplified to an endpoint, with childbirth, blood clotting and nerve impulse examples.",
     example: "In childbirth, the baby's head presses on the cervix, which triggers oxytocin release; oxytocin strengthens contractions, which press harder and release more oxytocin, until the baby is born. Blood clotting is similar: activated platelets release chemicals that activate more platelets.",
     mistake: "Thinking positive feedback is good and negative feedback is bad. The names describe direction: positive feedback amplifies a change, and it's only useful when there's a clear endpoint that stops it.",
@@ -205,7 +205,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "half-life": {
-    title: "Half-Life: Meaning, Calculations and Examples",
+    title: "Half-Life: Definition, Formula and Worked Examples",
     desc: "Half-life explained: radioactive decay and drug half-life, how to calculate how much is left after n half-lives, with carbon-14 and worked examples.",
     example: "A sample has 800 undecayed nuclei and a half-life of 2 hours. After 2 hours 400 remain, after 4 hours 200, after 6 hours 100. Carbon-14's half-life is about 5,730 years, which is why it can date things up to around 50,000 years old. Drugs have half-lives too: after about five half-lives, only around 3% of a dose is left.",
     mistake: "Thinking everything has decayed after two half-lives. Each half-life halves what's left, so after two half-lives a quarter remains, after three an eighth.",
@@ -217,7 +217,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "confidence-interval": {
-    title: "Confidence Interval: Meaning, Examples and How to Read One",
+    title: "Confidence Intervals Explained Simply (With Examples)",
     desc: "Confidence intervals explained: what a 95% CI means, how to read one, when it shows a significant result, and the most common misinterpretation.",
     example: "A trial finds a drug lowers blood pressure by 5 mmHg (95% CI 2 to 8). The best estimate is 5, and values from 2 to 8 are plausible. Because the interval doesn't include 0 (no effect), the result is statistically significant at the 5% level.",
     mistake: "Saying there's a 95% probability the true value lies in this interval. Strictly, 95% means that if the study were repeated many times, 95% of the intervals calculated would contain the true value.",
@@ -229,7 +229,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "standard-deviation": {
-    title: "Standard Deviation: Meaning, Formula and Examples",
+    title: "Standard Deviation Explained Simply: Formula and Examples",
     desc: "Standard deviation explained: what it tells you about spread, how to calculate it step by step, the 68-95 rule and how it differs from range and variance.",
     example: "Two classes both average 60%. In one, most marks are between 55 and 65 (a small standard deviation); in the other they range from 30 to 90 (a large one). For normally distributed data, about 68% of values lie within one standard deviation of the mean and about 95% within two.",
     mistake: "Confusing standard deviation with range or variance. Range uses only the two extreme values; variance is the average squared distance from the mean; standard deviation is the square root of the variance, in the same units as the data.",
@@ -241,7 +241,7 @@ export const TERM_EXTRAS = {
     ],
   },
   sensitivity: {
-    title: "Sensitivity and Specificity: Meaning, Formula, Examples",
+    title: "Sensitivity and Specificity Explained Simply (Formula)",
     desc: "Sensitivity explained: the share of true cases a test detects, how to calculate it, how it differs from specificity, and why it matters for screening.",
     example: "Of 100 people who have a disease, a screening test is positive in 90 and misses 10. Its sensitivity is 90 ÷ 100 = 90%. If 1,000 healthy people take it and 950 test negative, its specificity is 95%.",
     mistake: "Mixing up sensitivity and specificity. Sensitivity is about people who have the condition (how many the test catches); specificity is about people who don't (how many it correctly clears).",
@@ -253,7 +253,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "intrinsic-motivation": {
-    title: "Intrinsic Motivation: Meaning, Examples and Theory",
+    title: "Intrinsic Motivation: Definition, Examples and Theory",
     desc: "Intrinsic motivation explained: doing something for its own sake, self-determination theory, the overjustification effect and examples.",
     lead: "The best-known account is self-determination theory (Deci and Ryan), which links intrinsic motivation to autonomy, competence and relatedness.",
     example: "A student who reads extra chemistry because they find it fascinating is intrinsically motivated; one who revises only to earn a reward is extrinsically motivated. In a classic study (Lepper, Greene and Nisbett, 1973), children who expected a reward for drawing later chose to draw less than those who weren't rewarded: the overjustification effect.",
@@ -266,7 +266,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "relative-risk": {
-    title: "Relative Risk: Meaning, Formula and Worked Example",
+    title: "Relative Risk: Definition, Formula and Worked Example",
     desc: "Relative risk explained: how to calculate it, how to read RR above and below 1, and why relative and absolute risk can tell very different stories.",
     example: "If 2 in 100 smokers and 1 in 100 non-smokers develop a disease, the relative risk is 2% ÷ 1% = 2: smokers are twice as likely to get it. The absolute risk difference is only 1 percentage point, so about 100 people would need to avoid the exposure to prevent one case.",
     mistake: "Reporting a relative risk without the absolute risk. Doubling a tiny risk still leaves a small risk, and headlines that say a risk has doubled can mislead.",
@@ -278,7 +278,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "systematic-review": {
-    title: "Systematic Review: Meaning, Steps and vs Literature Review",
+    title: "Systematic Review: Definition, Steps and Examples",
     desc: "Systematic reviews explained: the steps from protocol to synthesis, PRISMA, meta-analysis, and how they differ from literature reviews.",
     example: "To ask whether exercise reduces depression, reviewers register a protocol, search several databases with set terms, screen thousands of results against inclusion criteria, appraise the quality of each included trial, and combine the results, sometimes statistically in a meta-analysis. Cochrane reviews are well-known examples.",
     mistake: "Calling any summary of studies a systematic review. A systematic review follows a predefined, transparent and reproducible method; an ordinary literature review picks and discusses studies without one.",
@@ -290,7 +290,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "p-value": {
-    title: "p-value: Meaning, Significance and Common Mistakes",
+    title: "P-Value Explained Simply: Meaning and Common Mistakes",
     desc: "p-values explained in plain English: what p = 0.03 means, the 0.05 threshold, what a p-value does not tell you, and how to report one in an exam.",
     example: "A study finds students who used flashcards scored higher, with p = 0.03. If there were really no difference, results at least this extreme would turn up about 3% of the time, so at the usual 0.05 level the result counts as statistically significant.",
     mistake: "Thinking the p-value is the probability the null hypothesis is true, or that a small p means a large or important effect. It's the probability of data this extreme if the null were true, and it says nothing about the size of the effect.",
@@ -302,7 +302,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "null-hypothesis": {
-    title: "Null Hypothesis: Meaning, Examples and How to Write One",
+    title: "Null Hypothesis: Definition, Examples and How to Write One",
     desc: "The null hypothesis explained: how to write one, examples, how it differs from the alternative hypothesis, and Type I and Type II errors.",
     example: "Research question: does caffeine improve reaction time? Null hypothesis: there will be no difference in reaction time between people who drink caffeine and people who don't. Alternative hypothesis: people who drink caffeine will have faster reaction times.",
     mistake: "Saying you've proved the null hypothesis. A test can reject it or fail to reject it; not finding a difference isn't proof that none exists.",
@@ -314,7 +314,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "retrieval-practice": {
-    title: "Retrieval Practice: Meaning, Evidence and How to Use It",
+    title: "Retrieval Practice: Definition, Evidence and Examples",
     desc: "Retrieval practice explained: why testing yourself beats rereading, the research behind it, and ways to use it with flashcards and quizzes.",
     lead: "Also called the testing effect. In a well-known study (Roediger and Karpicke, 2006), students who practised recalling a text remembered more of it a week later than students who reread it.",
     example: "Instead of rereading your notes on the heart, close them and write down everything you remember about the cardiac cycle, then check and fill the gaps. Flashcards, past paper questions and blank-page brain dumps are all retrieval practice.",
@@ -327,7 +327,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "protected-characteristic": {
-    title: "Protected Characteristics: the 9 in the Equality Act 2010",
+    title: "The 9 Protected Characteristics (Equality Act 2010)",
     desc: "The nine protected characteristics under the Equality Act 2010, listed and explained, with examples of direct and indirect discrimination.",
     lead: "The Equality Act 2010 (Great Britain) protects people from discrimination because of nine protected characteristics.",
     example: "Refusing a job to someone because of their age is direct discrimination. A rule that all staff must work Saturdays might be indirect religious discrimination if it disadvantages people whose faith observes a Saturday sabbath and can't be justified.",
@@ -340,7 +340,7 @@ export const TERM_EXTRAS = {
     ],
   },
   homeostasis: {
-    title: "Homeostasis: Meaning, Examples and How It Works",
+    title: "Homeostasis: Definition, Examples and How It Works",
     desc: "Homeostasis explained: keeping temperature, blood glucose and water balance stable by negative feedback, with receptors and effectors.",
     example: "Body temperature stays close to 37°C. When you get too hot, the thermoregulatory centre in the hypothalamus triggers sweating and wider blood vessels in the skin; when you're cold, shivering and narrower vessels. Blood glucose (insulin and glucagon) and water balance (ADH and the kidneys) are kept stable the same way.",
     mistake: "Thinking conditions are kept exactly constant. They're kept within narrow limits, fluctuating around a set point, mainly by negative feedback.",
@@ -352,7 +352,7 @@ export const TERM_EXTRAS = {
     ],
   },
   safeguarding: {
-    title: "Safeguarding: Meaning, Types of Abuse and Examples",
+    title: "Safeguarding: Definition, Types of Abuse and Examples",
     desc: "Safeguarding explained for education, health and care: what it means, the main types of abuse and neglect, what to do with a concern, and the key UK laws.",
     lead: "In England, safeguarding children is set out in the Children Act 1989 and 2004 and the Working Together to Safeguard Children guidance; for adults, in the Care Act 2014.",
     example: "A pupil tells a teacher they're often left alone without food. The teacher listens, doesn't promise to keep it secret, writes down what was said in the child's words, and reports it to the school's designated safeguarding lead that day.",
@@ -365,7 +365,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "number-needed-to-treat": {
-    title: "Number Needed to Treat (NNT): Meaning, Formula, Example",
+    title: "Number Needed to Treat (NNT): Definition and Formula",
     desc: "NNT explained: how to calculate the number needed to treat from absolute risk reduction, what a good NNT is, and how it compares with relative risk.",
     example: "Without a drug, 10% of patients have a stroke within five years; with it, 8% do. The absolute risk reduction is 2 percentage points (0.02), so NNT = 1 ÷ 0.02 = 50: fifty people must take the drug for five years to prevent one stroke.",
     mistake: "Calculating NNT from the relative risk reduction. It comes from the absolute risk reduction (ARR), and it's always for a stated time period.",
@@ -377,7 +377,7 @@ export const TERM_EXTRAS = {
     ],
   },
   diffusion: {
-    title: "Diffusion: Meaning, Examples and Factors Affecting Rate",
+    title: "Diffusion: Definition, Examples and Factors Affecting Rate",
     desc: "Diffusion explained: net movement from high to low concentration, lung and leaf examples, the factors affecting rate and facilitated diffusion.",
     example: "In the lungs, oxygen diffuses from the air in the alveoli (high concentration) into the blood (lower concentration), and carbon dioxide diffuses the other way. In a leaf, carbon dioxide diffuses through the stomata into the air spaces and into the cells.",
     mistake: "Saying particles move only from high to low concentration. They move randomly in all directions; diffusion is the net movement from high to low, and it needs no energy from the cell.",
@@ -389,7 +389,7 @@ export const TERM_EXTRAS = {
     ],
   },
   signposting: {
-    title: "Signposting: Meaning and Examples in Essays and Talks",
+    title: "Signposting: Definition and Examples for Essays and Talks",
     desc: "Signposting explained: phrases that show the structure of an essay or presentation, with examples to copy, plus what signposting means in health and care.",
     example: "In a presentation: \"I'll cover three things: what caused the crisis, how the government responded, and whether it worked. First, the causes.\" In an essay: \"Having shown that the policy reduced costs, this essay now turns to its effect on patients.\"",
     mistake: "Signposting so much that the content gets lost, or promising a structure the essay doesn't follow. Short, accurate signposts at the start of the piece and at each turn are enough.",
@@ -401,7 +401,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "conflict-of-interest": {
-    title: "Conflict of Interest: Meaning, Examples and How to Manage It",
+    title: "Conflict of Interest: Definition, Examples, How to Manage",
     desc: "Conflicts of interest explained: what counts as one, real examples in healthcare, business and research, and how to declare and manage them.",
     example: "A doctor recommending a drug made by a company that pays them for talks has a conflict of interest. So does a manager on an interview panel for a job their partner has applied for, or a researcher funded by a company whose product they're testing.",
     mistake: "Thinking a conflict of interest means someone has done something wrong. Having one isn't misconduct; failing to declare and manage it is.",
@@ -413,7 +413,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "generative-ai": {
-    title: "Generative AI: Meaning, Examples and Use at University",
+    title: "Generative AI Explained: Definition and Examples",
     desc: "Generative AI explained: how tools like ChatGPT and Claude create text and images, what they're good and bad at, and university rules on using them.",
     example: "Large language models such as ChatGPT, Claude and Gemini generate text by predicting the next word from patterns learned in huge amounts of training data. Image generators such as DALL-E and Midjourney turn a text prompt into a picture.",
     mistake: "Treating generative AI as a search engine that looks facts up. It produces plausible text, which can be wrong (a hallucination), so anything factual needs checking against a reliable source.",
@@ -425,7 +425,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "risk-assessment": {
-    title: "Risk Assessment: Meaning, the 5 Steps and an Example",
+    title: "Risk Assessment: The 5 Steps Explained (With Example)",
     desc: "Risk assessment explained: the HSE's five steps, a worked example, the difference between a hazard and a risk, and how to write one for coursework.",
     lead: "In Great Britain, employers must assess risks under the Management of Health and Safety at Work Regulations 1999; the Health and Safety Executive (HSE) sets out five steps.",
     example: "For a school chemistry practical heating copper sulfate: the hazard is hot glassware and a toxic solid; people at risk are students; controls are goggles, heating gently, letting equipment cool and washing hands; record it and review it before the next class.",
@@ -438,7 +438,7 @@ export const TERM_EXTRAS = {
     ],
   },
   hallucination: {
-    title: "AI Hallucination: Meaning, Examples and How to Spot It",
+    title: "AI Hallucinations Explained: Definition and Examples",
     desc: "AI hallucinations explained: why chatbots invent facts and references, real examples, and how to check AI output before you rely on it in your work.",
     example: "Asked for sources on a topic, a chatbot lists journal articles with real-sounding authors and titles that don't exist. In 2023, lawyers in a US case were sanctioned after submitting a brief that cited court cases ChatGPT had made up.",
     mistake: "Thinking a confident, detailed answer must be accurate. Language models are built to produce plausible text, not to check it, so confident and wrong look the same.",
@@ -450,7 +450,7 @@ export const TERM_EXTRAS = {
     ],
   },
   burnout: {
-    title: "Burnout: Meaning, Signs and the WHO Definition",
+    title: "Burnout: The 3 Signs, Causes and the WHO Definition",
     desc: "Burnout explained: the WHO's definition, the three signs (exhaustion, cynicism, reduced efficacy), its causes, and how it differs from stress.",
     lead: "The World Health Organization's ICD-11 describes burnout as an occupational phenomenon resulting from chronic workplace stress that hasn't been successfully managed, not as a medical condition.",
     example: "A nurse who once enjoyed the job now feels drained before every shift, has become detached and cynical about patients and colleagues, and feels they're no longer doing anything well. All three dimensions are present.",
@@ -463,7 +463,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "implementation-intention": {
-    title: "Implementation Intentions: If-Then Plans That Work",
+    title: "Implementation Intentions: If-Then Plans (With Examples)",
     desc: "Implementation intentions explained: if-then plans that turn goals into action, the research behind them, and examples you can use for revision.",
     lead: "Introduced by the psychologist Peter Gollwitzer; a 2006 meta-analysis (Gollwitzer and Sheeran) found if-then plans had a medium-to-large effect on reaching goals.",
     example: "Instead of \"I'll revise more\", plan: \"If it's 4pm on a weekday, then I'll do 25 minutes of chemistry flashcards at my desk.\" Or for a barrier: \"If I pick up my phone during revision, then I'll put it in another room.\"",
@@ -476,7 +476,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "psychological-safety": {
-    title: "Psychological Safety: Meaning, Examples and Why It Matters",
+    title: "Psychological Safety: Definition, Examples, Why It Matters",
     desc: "Psychological safety explained: Amy Edmondson's definition, Google's Project Aristotle, examples in healthcare and teams, and how leaders build it.",
     lead: "The term comes from Amy Edmondson's research on teams (1999). Google's Project Aristotle later found it was the most important factor in its effective teams.",
     example: "A junior nurse notices a dose looks wrong and says so straight away, knowing the senior doctor will thank her rather than snap. In a low-safety team, the same nurse might stay quiet, and the error reaches the patient.",
@@ -489,7 +489,7 @@ export const TERM_EXTRAS = {
     ],
   },
   egfr: {
-    title: "eGFR: Meaning, Normal Range and CKD Stages",
+    title: "eGFR Explained: Normal Range and CKD Stages",
     desc: "eGFR explained: what estimated glomerular filtration rate measures, the normal range, the CKD stages, and when eGFR isn't reliable for drug dosing.",
     example: "A blood test reports an eGFR of 52 mL/min/1.73m². On its own, one result doesn't diagnose kidney disease, but if it stays below 60 for more than three months, that meets the definition of chronic kidney disease (stage G3a: 45 to 59).",
     mistake: "Trusting eGFR when kidney function is changing quickly. It assumes stable function, so it's unreliable in acute kidney injury; for some drugs, dosing uses creatinine clearance (the Cockcroft-Gault equation) instead.",
@@ -501,7 +501,7 @@ export const TERM_EXTRAS = {
     ],
   },
   autonomy: {
-    title: "Autonomy: Meaning in Ethics, With Examples",
+    title: "Autonomy in Ethics: Definition and Examples",
     desc: "Autonomy explained: respecting people's right to decide for themselves, the four principles of ethics, informed consent and capacity, with examples.",
     lead: "One of Beauchamp and Childress's four principles of biomedical ethics, alongside beneficence, non-maleficence and justice.",
     example: "A patient with capacity refuses a blood transfusion for religious reasons. Respecting autonomy means accepting the refusal, after making sure they understand the consequences, even though staff believe the transfusion would help.",
@@ -514,7 +514,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "absolute-risk": {
-    title: "Absolute Risk: Meaning, Examples and vs Relative Risk",
+    title: "Absolute Risk vs Relative Risk: Definition and Examples",
     desc: "Absolute risk explained: what it is, how to calculate absolute risk reduction, and why it matters more to patients than relative risk, with examples.",
     example: "If 4 in 1,000 people develop a condition over ten years, the absolute risk is 0.4%. A treatment that lowers it to 2 in 1,000 halves the relative risk (a 50% reduction), but the absolute risk reduction is only 0.2 percentage points.",
     mistake: "Reading a big relative change as a big absolute one. A 50% fall in risk sounds large, but halving a very small risk changes little for each person.",
@@ -526,7 +526,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "leading-question": {
-    title: "Leading Questions: Meaning, Examples and Loftus and Palmer",
+    title: "Leading Questions: Definition, Examples, Loftus and Palmer",
     desc: "Leading questions explained: how wording shapes answers, Loftus and Palmer's smashed versus hit study, and how to avoid leading questions in research.",
     lead: "Loftus and Palmer (1974) showed the effect in eyewitness testimony: people who heard the cars \"smashed\" estimated a higher speed than those who heard \"hit\" or \"contacted\".",
     example: "\"You enjoyed the course, didn't you?\" leads; \"How would you rate the course?\" doesn't. In Loftus and Palmer's study, the verb \"smashed\" gave an average speed estimate of about 41 mph, against about 32 mph for \"contacted\".",
@@ -539,7 +539,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "interquartile-range": {
-    title: "Interquartile Range: Meaning, How to Find It, Examples",
+    title: "Interquartile Range (IQR): How to Find It, With Examples",
     desc: "Interquartile range explained: how to find Q1, Q3 and the IQR step by step, why it ignores outliers, and how to read it from a box plot.",
     example: "For 3, 5, 7, 8, 9, 11, 14, 20: the lower quartile (Q1) is 6 and the upper quartile (Q3) is 12.5, so the IQR is 12.5 − 6 = 6.5. The middle half of the data spans 6.5.",
     mistake: "Subtracting the smallest value from the largest (that's the range), or forgetting to order the data first. The IQR uses only the quartiles, which is why outliers don't affect it.",
@@ -551,7 +551,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "antimicrobial-stewardship": {
-    title: "Antimicrobial Stewardship: Meaning, Principles, Examples",
+    title: "Antimicrobial Stewardship: Definition and Principles",
     desc: "Antimicrobial stewardship explained: why it matters for resistance, the Start Smart then Focus approach, and what prescribers, pharmacists and nurses do.",
     lead: "In England, hospital practice follows the Start Smart then Focus toolkit: start the right antibiotic promptly, then review it at 48 to 72 hours.",
     example: "A patient is started on broad-spectrum intravenous antibiotics for suspected sepsis. At the 48-hour review, blood cultures show a sensitive organism, so the team switches to a narrow-spectrum oral antibiotic and sets a stop date.",
@@ -564,7 +564,7 @@ export const TERM_EXTRAS = {
     ],
   },
   reproducibility: {
-    title: "Reproducibility: Meaning, the Replication Crisis, Examples",
+    title: "Reproducibility: Definition and the Replication Crisis",
     desc: "Reproducibility explained: how it differs from repeatability, the replication crisis in psychology, and what researchers do to make results reproducible.",
     lead: "In 2015 the Open Science Collaboration repeated 100 published psychology studies and found statistically significant results in only about 36% of them, a key moment in the replication crisis.",
     example: "One lab finds a training programme improves memory. If other labs, using the same method with new participants, get the same result, the finding is reproducible. If they don't, the original may have been a false positive.",
@@ -577,7 +577,7 @@ export const TERM_EXTRAS = {
     ],
   },
   inference: {
-    title: "Inference: Meaning and Examples in Source Analysis",
+    title: "Inference: Definition and Examples (Source Analysis)",
     desc: "Inference explained: working out what a source suggests beyond what it says, with history and English examples, and how to write inferences in exams.",
     example: "A 1915 recruitment poster shows a child asking \"Daddy, what did YOU do in the Great War?\". It says nothing directly about guilt, but you can infer the government was trying to shame men into volunteering, so recruitment may have been falling.",
     mistake: "Just describing or copying what the source says. An inference goes beyond the content: it's what you can work out from it, supported by a detail you quote.",
@@ -589,7 +589,7 @@ export const TERM_EXTRAS = {
     ],
   },
   gradient: {
-    title: "Gradient: Meaning, Formula and How to Find It",
+    title: "Gradient: Formula and How to Find It (With Examples)",
     desc: "Gradient explained: change in y over change in x, finding it from two points or a graph, gradients of curves, and parallel and perpendicular lines.",
     example: "The line through (1, 3) and (4, 9) has gradient (9 − 3) ÷ (4 − 1) = 6 ÷ 3 = 2. On a graph of product formed against time, the gradient is the rate of reaction; for a curve, draw a tangent at the point and find its gradient.",
     mistake: "Putting x over y, or mixing the order of points. Always change in y over change in x, with the same point first on top and bottom; a line going down from left to right has a negative gradient.",
@@ -601,7 +601,7 @@ export const TERM_EXTRAS = {
     ],
   },
   stakeholder: {
-    title: "Stakeholders: Meaning, Examples and Internal vs External",
+    title: "Stakeholders: Definition, Examples, Internal vs External",
     desc: "Stakeholders explained: internal and external stakeholders with examples, stakeholder vs shareholder, conflicting objectives and Mendelow's matrix.",
     example: "For a supermarket opening a new store: employees want job security and fair pay, shareholders want profit, customers want low prices, local residents worry about traffic, suppliers want reliable orders, and the council wants jobs and planning rules followed.",
     mistake: "Using stakeholder and shareholder as if they mean the same thing. Shareholders own part of the company and are one kind of stakeholder; stakeholders include anyone affected by or affecting the business.",
@@ -613,7 +613,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "social-model-of-disability": {
-    title: "Social Model of Disability: Meaning, Examples, vs Medical",
+    title: "Social Model of Disability: Definition and Examples",
     desc: "The social model of disability explained: barriers in society rather than impairments, examples, and how it differs from the medical model.",
     lead: "The social model grew out of the disabled people's movement in the UK in the 1970s and was named by the academic Mike Oliver in 1983.",
     example: "A wheelchair user can't get into a building. The medical model locates the problem in the person's legs; the social model locates it in the steps. Put in a ramp and a lift and the disabling barrier is gone, though the impairment remains.",
@@ -626,7 +626,7 @@ export const TERM_EXTRAS = {
     ],
   },
   "randomised-controlled-trial": {
-    title: "Randomised Controlled Trial (RCT): Meaning and Examples",
+    title: "Randomised Controlled Trial (RCT): Definition and Examples",
     desc: "Randomised controlled trials explained: randomisation, control groups and blinding, why RCTs are the gold standard, and their limitations.",
     example: "To test a new blood pressure drug, 600 volunteers are randomly allocated to the drug or a placebo. Neither patients nor doctors know who gets which (double-blind). After six months, the drop in blood pressure is compared between the groups.",
     mistake: "Thinking any study with a control group is an RCT. The randomisation is what matters: it makes the groups alike in both known and unknown factors, so differences in outcome can be put down to the treatment.",

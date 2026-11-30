@@ -249,15 +249,12 @@ function crossLinks(all) {
     u.cross = [...score.values()].filter((r) => r.n >= 2).sort((a, b) => b.n - a.n).slice(0, 4);
   }
 }
-/** "Prevention Paradox: Meaning in Psychology & Sociology · Gradify", shortened to fit 60 characters */
-export function termTitle(name, courseNames = []) {
-  const N = titleCase(name), [a, b] = courseNames, n = courseNames.length;
-  return firstFit(n > 1
-    ? [`${N}: Meaning in ${a} & ${b} · Gradify`, `${N}: Meaning in ${n} Subjects, Explained · Gradify`, `${N}: Meaning in ${n} Subjects, Explained`, `${N}: Definition and Examples · Gradify`, `${N}: Definition and Examples`, `${N}: Meaning and Examples`, N]
-    : [`${N}: Definition for ${a} Students · Gradify`, `${N}: Definition for ${a} Students`, `${N}: Definition and Examples · Gradify`, `${N}: Definition and Examples`, N]);
+/** "What Is Zoonosis? Simple Definition and Examples": the words people add to a term when they search for it
+ *  (what is, definition, meaning, examples, simple), shortened to fit 60 characters */
+export function termTitle(name) {
+  const N = titleCase(name);
+  return firstFit([`What Is ${N}? Simple Definition and Examples`, `${N}: Simple Definition and Examples`, `${N}: Definition and Examples`, `${N}: Definition and Meaning`, `${N} Definition`, N]);
 }
-/** "Prevention Paradox, explained simply: <definition>. See how it's used in 3 subjects, with tips to remember it.",
- *  falling back to shorter wording so the whole definition fits in 155 characters; only a very long one is cut */
 export function termDesc(name, def, courseNames = []) {
   const N = titleCase(name), n = courseNames.length, d = String(def).trim().replace(/\.+$/, "");
   const where = n > 1 ? `See how it's used in ${n} subjects` : n === 1 ? `See how ${courseNames[0]} uses it` : "With examples";
@@ -282,7 +279,7 @@ function termPage(e, terms) {
     path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: `What is ${lower}?`, updated: "2026-11-23",
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
-    title: X.title || termTitle(name, courseNames),
+    title: X.title || termTitle(name),
     description: X.desc || termDesc(name, first.d, courseNames),
     crumbs: [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
