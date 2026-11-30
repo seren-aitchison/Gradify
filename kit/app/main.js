@@ -312,6 +312,7 @@ function decorate(root) {
 // each opening of a screen has a number: one that finishes after another has started (its data was slow, and the
 // learner moved on) doesn't put its error, tabs or arrival over the screen that's showing now
 let routeSeq = 0;
+let studySession = null;   // the study session answering the keyboard, so a newer opening can stop it
 // …and its own view of the page. While it's the latest opening, its view is the page (#view); once another has
 // started, the same object quietly becomes a detached element, so a screen whose data came late finishes drawing off
 // the page instead of over the one now showing. Every screen writes through it: the screens here take it as their
@@ -339,6 +340,7 @@ async function route() {
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
   const seq = ++routeSeq;
+  studySession?.abort();   // a study session stops answering the keyboard as soon as another opening starts
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
   routeStage = stageFor(seq);
   try { await (routes[name] || renderToday)(arg, more, routeStage); } catch (e) {
@@ -976,6 +978,8 @@ async function duplicatePacks(docs) {
 async function renderNotes(view = routeStage) {   // this screen's own view: stands in for the page only while it's the latest (see route)
   const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const [allDocs, cards, reviews, L] = await Promise.all([store.listDocuments(), store.listCards(), store.listReviews(400), learnerAcross()]);
+  // another screen opened while these loaded: this opening leaves the page, and its selection, alone
+  if (view !== routeStage) return;
   const docs = allDocs.filter((d) => !hiddenPacks.has(d.id));
   stopMultiSelect();   // drawn again: the last selection ends, whether or not this one offers selecting
   const courseCards = (L?.courses || []).filter((c) => c.cards || c.revisit);
@@ -1025,7 +1029,6 @@ routes.tools = async (arg, more, view) => (await import("../tools/tools.js")).re
 // Answering a card: first say how sure you are (that's evidence too: confident wrong answers point
 // to misconceptions), then see the answer and rate it.
 const SURE_BUTTONS = [["sure", "I know it", "J"], ["unsure", "Not sure", "K"], ["guess", "No idea", "L"]];
-let studySession = null;   // the study session answering the keyboard, so a newer one can stop it
 async function renderStudy(arg) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
@@ -1790,11 +1793,11 @@ async function renderProgress() {
     </div>
     <section class="gj lo-journey" id="lo-journey" aria-label="Level, quests and achievements"><p class="sub">Loading your level, quests and achievements…</p></section>
   </section>`;
-  drawMyTree(s.acts).catch((e) => console.warn("Tree", e));
-  document.getElementById("share-progress")?.addEventListener("click", () => progressCard(s, forecast).catch((e) => { console.warn("Share card", e); toast("Couldn't make the image."); }));
+  drawMyTree(view, s.acts).catch((e) => console.warn("Tree", e));
+  $("#share-progress")?.addEventListener("click", () => progressCard(s, forecast).catch((e) => { console.warn("Share card", e); toast("Couldn't make the image."); }));
   // the Journey (kit/game/journey.js) lives here too, with its own styles, loaded once
   if (!document.querySelector("link[data-game-css]")) document.head.insertAdjacentHTML("beforeend", `<link rel="stylesheet" data-game-css href="${new URL("../styles/game.css", import.meta.url)}">`);
-  mountJourney(document.getElementById("lo-journey"), { embedded: true, store }).catch((e) => { console.warn("Journey", e); });
+  mountJourney($("#lo-journey"), { embedded: true, store }).catch((e) => { console.warn("Journey", e); });
 }
 
 // "Share my progress": a 1080×1350 image of the learner's active days, Gradify Tree, top topics by mastery and reviews
@@ -1846,13 +1849,13 @@ export function treeData(acts, now = Date.now()) {
   const bars = Array.from({ length: 60 }, (_, i) => { const day = new Date(now - (59 - i) * DAY).toDateString(); return acts.filter((a) => new Date(a.at).toDateString() === day).length; });
   return { sites, bars };
 }
-async function drawMyTree(acts) {
-  const el = document.getElementById("lo-tree-svg"); if (!el) return;
+async function drawMyTree(view, acts) {   // into the Progress opening's own view
+  const el = view.querySelector("#lo-tree-svg"); if (!el) return;
   const { drawTree } = await import("../lifeos/tree.js");
   const { sites, bars } = treeData(acts);
   let seed = 7; const rand = () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   drawTree(el, { sites: sites.length ? sites : [{ n: "Gradify", c: "4641ff", act: 0, k: 0, creds: [] }], bars, rand });
-  const side = document.getElementById("lo-tree-side"); if (!side) return;
+  const side = view.querySelector("#lo-tree-side"); if (!side) return;
   const L3 = sites.reduce((a, x) => ({ lesson: a.lesson + x.leaves.lesson, flashcard: a.flashcard + x.leaves.flashcard, quiz: a.quiz + x.leaves.quiz }), { lesson: 0, flashcard: 0, quiz: 0 });
   const leaves = L3.lesson + L3.flashcard + L3.quiz, fruit = sites.reduce((a, x) => a + x.creds.length, 0);
   side.innerHTML = sites.length ? `<div class="grow-stats"><div><b>${leaves}</b><span>leaves · last 30 days</span></div><div><b>${fruit}</b><span>gold fruit (500 XP each)</span></div><div><b>${bars.slice(-7).reduce((a, b) => a + b, 0)}</b><span>activities this week</span></div></div>

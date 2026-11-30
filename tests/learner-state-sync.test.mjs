@@ -207,7 +207,8 @@ test("a course closed for over a month doesn't bring back a bookmark removed els
   const S = { marks: { "u01-09": Date.now() - 90 * 864e5 }, marksSeen: {} };   // bookmarked in the course 90 days ago
   L.syncCourseMarks(S.marks, lessons, resOf, S.marksSeen);
   assert.equal(L.isBookmarked(resOf(lessons[0]).rid), true);
-  assert.deepEqual(S.marksSeen, { "u01-09": 1 });
+  const seenAt = L.bookmarkStamp(resOf(lessons[0]).rid).t;
+  assert.deepEqual(S.marksSeen, { "u01-09": seenAt });            // the folder's latest change this device has seen
   // removed elsewhere while the course was closed; a month on, that removal's record has gone from this device
   const rec = JSON.parse(globalThis.localStorage.getItem("gradify.state"));
   delete rec.entries[`collitem|bookmarks|${resOf(lessons[0]).rid}`];
@@ -216,10 +217,32 @@ test("a course closed for over a month doesn't bring back a bookmark removed els
   // the course opens again: its old mark isn't copied back
   assert.equal(L.syncCourseMarks(S.marks, lessons, resOf, S.marksSeen), true);
   assert.equal(L.isBookmarked(resOf(lessons[0]).rid), false);
-  assert.ok(S.marks["u01-09"] < 0, "the course records the removal, so its other copies don't bring the mark back");
+  assert.equal(S.marks["u01-09"], -(seenAt + 1), "the course records the removal, just after the last change it saw");
   assert.equal(L.syncCourseMarks(S.marks, lessons, resOf, S.marksSeen), false);   // and it's settled
   // and a new bookmark from then on works as usual
   S.marks["u01-09"] = Date.now();
+  L.syncCourseMarks(S.marks, lessons, resOf, S.marksSeen);
+  assert.equal(L.isBookmarked(resOf(lessons[0]).rid), true);
+});
+
+test("a removal the course works out for itself doesn't beat a bookmark made again since, still on its way", async () => {
+  fresh();
+  const L = await import("../kit/data/links.js");
+  const lessons = [{ id: "u01-10", title: "Enzymes" }];
+  const resOf = (l) => ({ rid: `lesson:/sci/bio/${l.id}`, kind: "lesson", title: l.title });
+  const was = Date.now() - 90 * 864e5, S = { marks: { "u01-10": was }, marksSeen: {} };
+  L.syncCourseMarks(S.marks, lessons, resOf, S.marksSeen);
+  // removed elsewhere and tidied away here; meanwhile bookmarked again on the phone, through an older course (its mark)
+  const rec = JSON.parse(globalThis.localStorage.getItem("gradify.state"));
+  delete rec.entries[`collitem|bookmarks|${resOf(lessons[0]).rid}`];
+  globalThis.localStorage.setItem("gradify.state", JSON.stringify(rec)); LS.reload();
+  L.syncCourseMarks(S.marks, lessons, resOf, S.marksSeen);
+  const again = Date.now() - 864e5;                                 // the phone's bookmark, a day ago
+  assert.ok(Math.abs(S.marks["u01-10"]) < again);
+  // the course's account copy brings the phone's mark (latest wins, as mergeProgress does)
+  const { mergeProgress } = await import("../kit/course/progress.js");
+  Object.assign(S, mergeProgress(S, { marks: { "u01-10": again } }));
+  assert.equal(S.marks["u01-10"], again);
   L.syncCourseMarks(S.marks, lessons, resOf, S.marksSeen);
   assert.equal(L.isBookmarked(resOf(lessons[0]).rid), true);
 });

@@ -151,12 +151,19 @@ export function syncCourseMarks(marks, lessons, resOf, seen = null) {
     const r = resOf(l);
     // the folder has had this lesson's bookmark before and now has no record of it at all: it was removed and the
     // removal has since been tidied away (a month on), or the workspace was cleared. The folder is right, not the
-    // course's older mark: the course records the removal (now, so its account copy carries it to its other devices
-    // too) rather than copying the mark back in.
-    if (seen?.[l.id] && !bookmarkStamp(r.rid)) { if (marks[l.id] > 0) marks[l.id] = -Date.now(); delete seen[l.id]; changed = true; continue; }
+    // course's older mark: the course records the removal rather than copying the mark back in. It's dated just after
+    // the folder's last change this device saw (seen), which is when it can first have happened: later than any mark
+    // the course had then, so its account copy carries it to its other copies, and earlier than a bookmark made again
+    // since, which still wins when it arrives.
+    if (seen?.[l.id] && !bookmarkStamp(r.rid)) {
+      const at = Number(seen[l.id]) + 1;
+      if (marks[l.id] > 0 && marks[l.id] < at) marks[l.id] = -at;
+      delete seen[l.id]; changed = true; continue;
+    }
     const next = syncMark(r, marks[l.id]);
     if (next !== undefined) { marks[l.id] = next; changed = true; }
-    if (seen && bookmarkStamp(r.rid) && !seen[l.id]) { seen[l.id] = 1; changed = true; }
+    const f = seen && bookmarkStamp(r.rid);
+    if (f && seen[l.id] !== f.t) { seen[l.id] = f.t; changed = true; }   // the folder's latest change this device has seen
   }
   return changed;
 }
