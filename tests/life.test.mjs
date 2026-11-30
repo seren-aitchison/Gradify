@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { DOMAINS, TYPES, STATUS, domainOf, isSensitive } from "../kit/life/domains.js";
 import { makeRecord, link, neighbourhood, filter, createRepo, memoryBackend, lifeBackend, KINDS } from "../kit/life/model.js";
 import { parseCapture, parseDay, parseTime, parseDuration, parseAmount, scrub, describeCapture, filed } from "../kit/life/capture.js";
-import { capacity, freeWindows, findSlot, rank, planItems, toBlockRow, dayKey } from "../kit/life/schedule.js";
+import { capacity, freeWindows, findSlot, rank, planItems, toBlockRow, dayKey, eventBlocks } from "../kit/life/schedule.js";
 import { radar, collisions, briefing, cardSummary, balance, minutesByDomain, weeklyReview, forecast, consistency, resetPlan, timeline, ask, nextBirthday, returnOpen } from "../kit/life/intel.js";
 import { evaluate, plan, makeRule, STARTER_RULES, tierOf } from "../kit/life/automation.js";
 import { currentSeason, arrange, SEASONS, MODES } from "../kit/life/modes.js";
@@ -628,6 +628,53 @@ test("the secure backend: locking refuses new private changes, retries failed se
   assert.equal(sb.isUnlocked(), false); assert.equal(sb.failures().length, 0, "nothing private kept in memory once locked");
   assert.ok(inner.list().find((e) => e.key === "ok").value._enc, "the good save was stored");
   assert.equal(inner.list().some((e) => e.key === "new" || e.key === "x"), false);
+});
+
+test("the secure backend: locked or locking, no private record is listed, a too-long plain one included", async () => {
+  const { keyring } = await createKeyring("correct horse battery staple", { iterations: 1000 });
+  const inner = memoryBackend(); inner.put("q", rec({ id: "q", title: "Long", type: "sleep", domain: "health", private: true, extra: { more: "z".repeat(13000) } }));
+  inner.put("pub", rec({ id: "pub", title: "Milk", type: "shopping", domain: "home" }));
+  const sb = secureBackend(inner); sb.enable(true);
+  assert.deepEqual(sb.list().map((e) => e.key), ["pub"], "locked: the plain private record isn't shown");
+  await sb.unlock(await unlockKeyring(keyring, "correct horse battery staple"));
+  sb.put("p", rec({ id: "p", type: "sleep", domain: "health", private: true, value: 7 }));
+  assert.ok(sb.list().some((e) => e.key === "q") && sb.list().some((e) => e.key === "p"));
+  const locking = sb.lockWhenWritten();
+  assert.deepEqual(sb.list().map((e) => e.key), ["pub"], "from the moment locking is asked for");
+  await locking;
+  assert.deepEqual(sb.list().map((e) => e.key).sort(), ["pub"]);
+});
+
+test("the secure backend: a store that fails can't hang the lock", async () => {
+  const { keyring } = await createKeyring("correct horse battery staple", { iterations: 1000 });
+  const inner = memoryBackend(), put0 = inner.put; let refuse = false;
+  inner.put = (k, v) => { if (refuse && v?._enc) throw new Error("storage full"); return put0(k, v); };
+  const sb = secureBackend(inner);
+  await sb.unlock(await unlockKeyring(keyring, "correct horse battery staple"));
+  refuse = true; sb.put("p", rec({ id: "p", type: "sleep", domain: "health", private: true, value: 7 }));
+  assert.equal(await sb.lockWhenWritten(), 1, "the failed store is counted");
+  assert.equal(sb.isUnlocked(), false);
+});
+
+test("changing the passphrase survives a lock during the wait", async () => {
+  const { keyring } = await createKeyring("correct horse battery staple", { iterations: 1000 });
+  const s = await unlockKeyring(keyring, "correct horse battery staple");
+  const sealed = await sealRecord(s, rec({ id: "m", type: "sleep", domain: "health", private: true, value: 6 }));
+  const changing = changePassphrase(s, "a brand new passphrase", { iterations: 1000 });
+  s.masterRaw.fill(0); // what a lock does to the session meanwhile
+  const kr2 = await changing;
+  const s2 = await unlockKeyring(kr2, "a brand new passphrase");
+  assert.equal((await openRecord(s2, sealed)).value, 6, "the new passphrase opens the real master, not zeros");
+});
+
+test("a long event is busy on every day of the range it covers, overnight ones split at midnight", () => {
+  const r = rec({ id: "c", kind: "temporal", type: "event", title: "Conference", start: new Date(2026, 11, 1, 9).toISOString(), end: new Date(2026, 11, 20, 17).toISOString() });
+  const b = eventBlocks(r, new Date(2026, 11, 15), "2026-12-29");
+  assert.deepEqual(b.map((x) => x.day), ["2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]);
+  assert.equal(b[0].start_min, 0); assert.equal(b.at(-1).end_min, 17 * 60);
+  const n = eventBlocks(rec({ id: "n", kind: "temporal", type: "event", title: "Night", start: new Date(2026, 11, 1, 23, 30).toISOString(), end: new Date(2026, 11, 2, 9, 30).toISOString() }), new Date(2026, 10, 25), "2026-12-29");
+  assert.deepEqual(n.map((x) => [x.day, x.start_min, x.end_min]), [["2026-12-01", 1410, 1440], ["2026-12-02", 0, 570]]);
+  assert.equal(new Set(b.map((x) => x.id)).size, b.length, "every block has its own id");
 });
 
 test("automations: each occurrence fires once, added-record rules have a watermark", () => {

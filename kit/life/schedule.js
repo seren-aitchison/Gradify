@@ -13,6 +13,19 @@
 // Pure (tests/life.test.mjs).
 
 const DAY = 864e5;
+/**
+ * A timed event as busy blocks: one for each local day it covers (23:30–09:30 is two), from the later of its start and
+ * `first` (a Date) up to its end or the day `to` (YYYY-MM-DD), however long it runs. Never saved: worked out each time.
+ */
+export function eventBlocks(r, first, to) {
+  const s = new Date(r.start), e = new Date(r.end ? Date.parse(r.end) : +s + (r.mins || 60) * 6e4), out = [];
+  for (let a = new Date(Math.max(+s, +first)); +a < +e && dayKey(a) <= to;) {
+    const mid = new Date(a); mid.setHours(24, 0, 0, 0); const b = new Date(Math.min(+e, +mid)), day = dayKey(a);
+    out.push({ id: `event-${r.id}${+a === +s ? "" : `-${day}`}`, day, start_min: a.getHours() * 60 + a.getMinutes(), end_min: +b === +mid ? 1440 : b.getHours() * 60 + b.getMinutes(), title: r.title, cal: "life-event", virtual: true });
+    a = b;
+  }
+  return out;
+}
 export const dayKey = (d) => { const x = new Date(d); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
 const minsOf = (d) => { const x = new Date(d); return x.getHours() * 60 + x.getMinutes(); };
 const atMins = (key, m) => { const [y, mo, d] = key.split("-").map(Number); const x = new Date(y, mo - 1, d); x.setMinutes(m); return x; };

@@ -22,7 +22,7 @@ import { notices, toIcs, notifyPrefs } from "../life/notices.js";
 import { collisions, returnOpen } from "../life/intel.js";
 import { budgets, emergencyFund, netWorth, debtPayoff, payoffPlan, splitBalances, meterUsage, rooms, intake, TEMPLATES, fromTemplate, toTemplate, connectorHealth, leaveBy } from "../life/depth.js";
 import { passphraseProblem } from "../life/vault.js";
-import { widget, listHtml, rowHtml, wireLife, when, gbp, statusHtml, pageHead, bio, complete } from "./life-ui.js";
+import { widget, listHtml, rowHtml, wireLife, when, gbp, statusHtml, pageHead, bio, complete, settleLife } from "./life-ui.js";
 
 const DAY = 864e5;
 
@@ -337,6 +337,7 @@ async function renderSecurity({ view, ctx }) {
   view.querySelector("#sc-out-others")?.addEventListener("click", async () => { const { error } = await auth.signOut({ scope: "others" }).catch((x) => ({ error: x })); ctx.say(error ? "Couldn't reach the server. Try again when you're online." : "Signed out of every other device."); haptic(error ? "warn" : "success"); });
   view.querySelector("#sc-out-all")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Sign out everywhere?", body: "Every device, including this one. Anything not yet synced on other devices waits there until they sign in again.", confirm: "Sign out everywhere" }))) return; // as the normal sign-out: once Life is safely in the account, this browser forgets its copy
     try {
+      await settleLife();
       const st = await import("../data/learner-state.js"); await st.syncNow();
       const left = st.pendingOf("life");
       if (left && !(await confirmDestructive({ title: "Remove unsynced Life changes too?", body: `${left} Life change${left === 1 ? " hasn't" : "s haven't"} reached your account yet. Signing out removes ${left === 1 ? "it" : "them"} from this browser.`, confirm: "Sign out and remove" }))) return;

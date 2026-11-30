@@ -1998,13 +1998,13 @@ async function renderAccount() {
   // signing out forgets this device's recent and saved searches too, so the next person on it doesn't see them
   // this device's personal leftovers go first, so the reload that follows sign-out can't leave any behind
   $("#signout")?.addEventListener("click", async () => {
-    // static imports: nothing to fetch here, so a failed load can never stop sign-out
-    clearSearchMemory(); clearDrafts(); clearPathways(); clearInbox();
     // Gradify Life is the most personal part: once it's safely in the account, this browser forgets its copy (if
     // anything couldn't sync yet, the copy stays rather than lose it)
     // the next person on this browser must never see this learner's Life: once synced it's forgotten here; changes that
     // couldn't sync are named, and signing out removes them (or stay signed in to keep them); a failed clear stops sign-out
     try {
+      // private saves still being encrypted finish first (and Life locks), so every change is counted before the clear
+      await import("./life-ui.js").then((m) => m.settleLife()).catch(() => {});
       const st = await import("../data/learner-state.js"); await st.syncNow();
       const left = st.pendingOf("life");
       if (left && !(await confirmDestructive({ title: "Sign out and remove unsynced Life changes?", body: `${left} Life change${left === 1 ? " hasn't" : "s haven't"} reached your account yet (you may be offline). Signing out removes ${left === 1 ? "it" : "them"} from this browser, so nobody else using it can see ${left === 1 ? "it" : "them"}. Stay signed in to keep ${left === 1 ? "it" : "them"} until ${left === 1 ? "it syncs" : "they sync"}.`, confirm: "Sign out and remove" }))) return;
@@ -2012,6 +2012,8 @@ async function renderAccount() {
       const sync = await st.pauseSync();
       try { st.forgetLocal("life"); } catch (x) { sync.resume(); throw x; }
     } catch { toast(esc("Couldn't clear Life from this browser, so you're still signed in. Try again.")); return; }
+    // only once sign-out is going ahead: cancelling above keeps drafts and everything else (static imports: nothing to fetch)
+    clearSearchMemory(); clearDrafts(); clearPathways(); clearInbox();
     await store.signOut(); location.reload();
   });
 }

@@ -85,7 +85,9 @@ export async function areaKey(session, area) {
 export async function changePassphrase(session, pass, { iterations = ITER } = {}) {
   if (String(pass || "").length < 12) throw new Error("Use at least 12 characters.");
   const salt = rand(16);
-  const master = await wrapRaw(await kek(pass, salt, iterations), session.masterRaw, "master");
+  // a copy, taken before the wait: a lock meanwhile zeroes session.masterRaw, and wrapping zeros would lose the keyring
+  const raw = session.masterRaw.slice();
+  let master; try { master = await wrapRaw(await kek(pass, salt, iterations), raw, "master"); } finally { raw.fill(0); }
   // the keyring as it is now, after the wait (an area shredded meanwhile stays shredded)
   session.kr = { ...session.kr, salt: b64(salt), iter: iterations, master };
   return session.kr;
@@ -126,15 +128,21 @@ export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) }
   const write = (key, value) => {
     const n = bump(key), s = session;
     // a failure after the session has ended (locked) isn't kept: nothing private stays in memory once locked
-    const p = sealRecord(s, value).then((x) => { if (latest.get(key) !== n) return; inner.put(key, x); failed.delete(key); tooBig.delete(key); }, (e) => { if (latest.get(key) === n && session === s) failed.set(key, { value, error: e }); });
-    pending.add(p); p.then(() => pending.delete(p)); return p;
+    const fail = (e) => { if (latest.get(key) === n && session === s) failed.set(key, { value, error: e }); };
+    // never rejects (a failed store counts as a failed seal), and always leaves pending, so locking can't hang on it
+    const p = sealRecord(s, value).then((x) => { if (latest.get(key) !== n) return; try { inner.put(key, x); failed.delete(key); tooBig.delete(key); } catch (e) { fail(e); } }, fail);
+    pending.add(p); p.finally(() => pending.delete(p)); return p;
   };
   const sealedEntries = () => inner.list().filter((e) => isSealed(e.value));
   const sealedAt = (key) => isSealed(inner.list().find((e) => e.key === key)?.value);
   // on once enable() ran, or once a keyring is stored (for example, synced here from another device)
   const isOn = () => enabled || inner.list().some((e) => e.key === "_keys");
   return {
-    list() { return [...inner.list().filter((e) => !isSealed(e.value)).filter((e) => !open.has(e.key)), ...[...open].map(([key, value]) => ({ key, value }))]; },
+    list() {
+      // locked (or locking): no private record is listed, not even one still in plain text (too long to seal)
+      if (isOn() && (!session || locking)) return inner.list().filter((e) => !isSealed(e.value) && !(e.value?.id && shouldSeal(e.value)));
+      return [...inner.list().filter((e) => !isSealed(e.value)).filter((e) => !open.has(e.key)), ...[...open].map(([key, value]) => ({ key, value }))];
+    },
     /** every stored key, sealed ones included (for deleting everything while locked) */
     keys() { return [...new Set([...inner.list().map((e) => e.key), ...open.keys()])]; },
     put(key, value) {
@@ -181,14 +189,15 @@ export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) }
      */
     async lockWhenWritten() {
       if (!session) return 0;
+      // reads and private changes stop at once; the keys stay only until the seals under way have finished
       locking = true;
+      let lost = 0;
       try {
         while (pending.size) await Promise.all([...pending]);
         for (const [k, f] of [...failed]) await write(k, f.value);
-        const lost = failed.size;
-        this.lock();
-        return lost;
-      } finally { locking = false; }
+        lost = failed.size;
+      } finally { this.lock(); locking = false; }
+      return lost;
     },
     session: () => session,
   };

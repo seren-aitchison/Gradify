@@ -15,7 +15,7 @@ import { DOMAINS, TYPES, STATUS, domainOf, typeOf, isSensitive } from "../life/d
 import { createRepo, lifeBackend } from "../life/model.js";
 import { permsOf, visible } from "../life/privacy.js";
 import { STARTER_RULES } from "../life/automation.js";
-import { planItems, toBlockRow, dayKey, prefsOf, freeMinutes } from "../life/schedule.js";
+import { planItems, toBlockRow, dayKey, prefsOf, freeMinutes, eventBlocks } from "../life/schedule.js";
 import { travelBlocks } from "../life/depth.js";
 import { localDay } from "../life/intel.js";
 import { secureBackend, unlockKeyring, createKeyring, changePassphrase, shredArea } from "../life/crypto.js";
@@ -45,12 +45,15 @@ function secureLayer() {
   }
   return secure;
 }
+/** before signing out: finish (or count) private saves under way and lock, so nothing is still being written when the copy is cleared */
+export async function settleLife() { return secure?.isUnlocked() ? secure.lockWhenWritten().catch(() => 0) : 0; }
 /** lock private records now (the panic lock, and after being idle) */
 export function lockLife() {
   // seals already under way finish first (so a save just made isn't lost), then the keys go
   // a change that still couldn't be encrypted can't be kept once the keys go: the learner is told, never left guessing
   if (secure?.isUnlocked()) {
-    secure.lockWhenWritten().then((lost) => {
+    // a failure while finishing can't stop the lock: the keys go whatever happens (lockWhenWritten locks in finally)
+    secure.lockWhenWritten().catch(() => 0).then((lost) => {
       if (lost) import("../ui/feedback.js").then((m) => m.toast(`Locked. ${lost} private change${lost === 1 ? "" : "s"} couldn't be encrypted, so ${lost === 1 ? "it wasn't" : "they weren't"} saved.`)).catch(() => {});
       dispatchEvent(new CustomEvent("life-locked", { detail: { lost } }));
     });
@@ -87,16 +90,8 @@ export function lifeContext({ store, toast, rerender }) {
     // travel to and from events is busy time too (never saved: worked out from each event's travel time)
     const travel = travelBlocks(records()).filter((b) => b.day >= from && b.day <= to);
     // timed Life events are busy too (they aren't plan rows): worked out here, never saved
-    const events = records().filter((r) => r.kind === "temporal" && r.start && !r.archived && r.status !== "done").flatMap((r) => {
-      // one busy interval for each local day the event covers (23:30–09:30 is two)
-      const s = new Date(r.start), e = new Date(r.end ? Date.parse(r.end) : +s + (r.mins || 60) * 6e4), out = [];
-      for (let a = new Date(s), part = 0; +a < +e && part < 14; part++) {
-        const mid = new Date(a); mid.setHours(24, 0, 0, 0); const b = new Date(Math.min(+e, +mid)), day = dayKey(a);
-        if (day >= from && day <= to) out.push({ id: `event-${r.id}${part ? `-${part}` : ""}`, day, start_min: a.getHours() * 60 + a.getMinutes(), end_min: +b === +mid ? 1440 : b.getHours() * 60 + b.getMinutes(), title: r.title, cal: "life-event", virtual: true });
-        a = b;
-      }
-      return out;
-    });
+    const first = new Date(Date.now() - back * DAY); first.setHours(0, 0, 0, 0);
+    const events = records().filter((r) => r.kind === "temporal" && r.start && !r.archived && r.status !== "done").flatMap((r) => eventBlocks(r, first, to));
     try { return [...(await store.listBlocks(from, to)), ...travel, ...events]; } catch (e) { if (strict) throw e; return [...travel, ...events]; }
   }
   const prefs = () => prefsOf(settings().prefs);
