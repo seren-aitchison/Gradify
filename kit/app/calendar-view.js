@@ -517,7 +517,13 @@ export async function mountCalendar(host, ctx) {
 export async function exportPlan(store, { intel, saveIntel, today }) {
   const { toICS } = await import("../intel/ical.js");
   const all = await store.listBlocks(...exportRange(today));
-  const st = syncStatus(all, intel.calExport, today);
+  // a session is cancelled only once it's confirmed gone: each one the read didn't return is looked up by id, so a
+  // session moved (or added) elsewhere mid-read is kept, not cancelled
+  let st = syncStatus(all, intel.calExport, today);
+  if (st.removed.length && store.blocksById) {
+    const back = (await store.blocksById(st.removed)).filter((b) => b.day >= exportRange(today)[0] && !all.some((x) => x.id === b.id));
+    if (back.length) { all.push(...back); st = syncStatus(all, intel.calExport, today); }
+  }
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([toICS(exportable(all, today), { cancelled: st.removed })], { type: "text/calendar" }));
   a.download = "gradify-plan.ics"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);

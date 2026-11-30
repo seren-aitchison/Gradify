@@ -225,13 +225,19 @@ test("cloud export: a session past the first capped page isn't cancelled; a fail
   const { CloudStore } = await import("../kit/data/store.js");
   const today = "2026-12-01";
   const rows = Array.from({ length: 700 }, (_, i) => ({ id: `b${String(i).padStart(4, "0")}`, day: "2026-12-05", start_min: 600, end_min: 630, title: `S${i}`, cal: "study", done: false, auto: true }));
-  const store = (failAt) => {
+  const store = (failAt, onPage) => {
     let pages = 0; const s = Object.create(CloudStore.prototype);
     s.db = { from: () => {
-      const f = { after: null };
-      const q = { select() { return q; }, gte() { return q; }, lte() { return q; }, order() { return q; }, limit() { return q; },
+      const f = { after: null, ids: null };
+      const q = { select() { return q; }, gte() { return q; }, lte() { return q; }, order() { return q; }, limit() { return q; }, in(_, ids) { f.ids = ids; return q; },
         or(e) { const [, d, id] = e.match(/day\.gt\.([^,]+),and\(day\.eq\.[^,]+,id\.gt\.([^)]+)\)/); f.after = { d, id }; return q; },
-        then(r) { if (++pages === failAt) return r({ data: null, error: new Error("network") }); r({ data: rows.filter((x) => !f.after || x.day > f.after.d || (x.day === f.after.d && x.id > f.after.id)).slice(0, 250), error: null }); } };
+        then(r) {
+          if (f.ids) return r({ data: rows.filter((x) => f.ids.includes(x.id)), error: null });
+          if (++pages === failAt) return r({ data: null, error: new Error("network") });
+          onPage?.(pages);
+          const sorted = [...rows].sort((x, y) => (x.day + x.id).localeCompare(y.day + y.id));
+          r({ data: sorted.filter((x) => !f.after || x.day > f.after.d || (x.day === f.after.d && x.id > f.after.id)).slice(0, 250), error: null });
+        } };
       return q; } };
     return s;
   };
@@ -250,5 +256,11 @@ test("cloud export: a session past the first capped page isn't cancelled; a fail
     await assert.rejects(exportPlan(store(2), { intel: { calExport: prev }, saveIntel, today }));
     assert.equal(files.length, 0, "nothing downloaded");
     assert.equal(saved, null, "nothing recorded");
+    // another device moves an unread session to a day before the cursor mid-read: the read misses it, but the export
+    // looks it up by id before cancelling, so it stays
+    const moved = rows.find((x) => x.id === "b0600");
+    const st2 = await exportPlan(store(0, (n) => { if (n === 2) moved.day = "2026-12-02"; }), { intel: { calExport: prev }, saveIntel, today });
+    assert.deepEqual(st2.removed, []);
+    assert.ok(saved.calExport.sig.b0600, "the moved session is still in the record");
   } finally { delete globalThis.document; globalThis.URL.createObjectURL = origURL; }
 });

@@ -103,6 +103,7 @@ export class LocalStore {
   async listBlocks(fromDay, toDay) { return this.mem.blocks.filter((b) => b.day >= fromDay && b.day <= toDay); }
   async saveBlock(b) { if (b.id) { Object.assign(this.mem.blocks.find((x) => x.id === b.id), b); } else { b = { id: uid(), created_at: now(), done: false, auto: false, ...b }; this.mem.blocks.push(b); } this.save(); return b; }
   async deleteBlock(id) { this.mem.blocks = this.mem.blocks.filter((b) => b.id !== id); this.save(); }
+  async blocksById(ids) { const want = new Set(ids); return this.mem.blocks.filter((b) => want.has(b.id)); }
   // NMC revalidation record (kit/course/revalidation.js)
   async listRevalidation() { return [...(this.mem.revalidation ||= [])]; }
   async saveRevalidation(e) {
@@ -272,6 +273,12 @@ export class CloudStore {
   }
   async saveBlock(b) { return b.id ? this.q(this.db.from("plan_blocks").update(b).eq("id", b.id).select().single()) : this.q(this.db.from("plan_blocks").insert(b).select().single()); }
   async deleteBlock(id) { await this.q(this.db.from("plan_blocks").delete().eq("id", id)); }
+  // exact rows by id, whatever their day (an export checks each session it is about to cancel this way)
+  async blocksById(ids) {
+    const out = [];
+    for (let i = 0; i < ids.length; i += 100) out.push(...await this.q(this.db.from("plan_blocks").select("*").in("id", ids.slice(i, i + 100))));
+    return out;
+  }
   // NMC revalidation record: one row per entry, the fields in jsonb (revalidation_entries table)
   async listRevalidation() { return (await this.q(this.db.from("revalidation_entries").select("*").order("occurred_on"))).map((r) => ({ ...r.entry, id: r.id, kind: r.kind, date: r.occurred_on })); }
   async saveRevalidation(e) {
