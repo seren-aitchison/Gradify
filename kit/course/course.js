@@ -70,7 +70,7 @@ import { mountContextBar } from "../ui/context-bar.js";
 import { mountCourseSwitcher } from "../ui/switcher.js";
 import { attachAccount } from "../data/learner-state.js";
 import { resource as makeResource, rid as makeRid } from "../core/resource.js";
-import { recordMistake, resolveMistake, scheduledFor, unschedule, retitle, mistakes, noteOf, setNote, linksOf, collectionsOf, onConnections, setBookmark, bookmarkStamp } from "../data/links.js";
+import { recordMistake, resolveMistake, scheduledFor, unschedule, retitle, mistakes, noteOf, setNote, linksOf, collectionsOf, onConnections, setBookmark, syncMark } from "../data/links.js";
 import { mountQuickDock } from "../ui/quick-dock.js";
 import { mountQuickKeys, reportDialog, sendOrKeep } from "../ui/quick-actions.js";
 import { mountFind } from "../search/find.js";
@@ -885,9 +885,8 @@ export function mountCourse(root, cfg) {
     S.marks ||= {};
     let changed = false;
     for (const l of lessons) {
-      const m = S.marks[l.id] || 0, r = lessonRes(l), f = bookmarkStamp(r.rid);
-      if (m && (!f || Math.abs(m) > f.t)) { if (m > 0 !== Boolean(f?.on)) setBookmark(r, m > 0, { at: Math.abs(m) }); }   // the course's change is newer: copied with its own time, so a later one still on its way wins
-      else if (f && (m > 0) !== f.on) { S.marks[l.id] = f.on ? f.t : -f.t; changed = true; }        // the folder's is
+      const next = syncMark(lessonRes(l), S.marks[l.id]);   // kit/data/links.js reconcileMark: the later change wins
+      if (next !== undefined) { S.marks[l.id] = next; changed = true; }
     }
     if (changed) { save(); redrawTree?.(); if (curLesson) paintMark(marked(curLesson.id)); }
   }

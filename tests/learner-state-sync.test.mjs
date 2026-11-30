@@ -118,3 +118,24 @@ test("the built-in Bookmarks folder keeps its name, whichever way it's edited; i
   assert.equal(c.builtin, true);
   assert.equal(c.desc, "Lessons to come back to");
 });
+
+test("a course's mark reconciled with the folder (syncMarks): the account's later removal, arriving after, wins in both", async () => {
+  fresh();
+  const L = await import("../kit/data/links.js");
+  const r = { rid: "lesson:/sci/bio/u01-04", kind: "lesson", title: "Tissues" };
+  const marked = Date.now() - 60_000, marks = { l4: marked };            // bookmarked in an older course a minute ago
+  await LS.attachAccount(account().store);
+  // the course opens before the account's removal has been pulled: the mark goes into the folder with its own time
+  assert.equal(L.syncMark(r, marks.l4), undefined);
+  assert.deepEqual(L.bookmarkStamp(r.rid), { on: true, t: marked });
+  // the phone removed it after: the pull brings that in, and the next reconciliation takes it into the course
+  await LS.attachAccount(account({ rows: [{ kind: "collitem", key: `bookmarks|${r.rid}`, value: null, t: marked + 1000, dev: "phone", del: true }] }).store);
+  assert.equal(L.isBookmarked(r.rid), false);
+  const next = L.syncMark(r, marks.l4); if (next !== undefined) marks.l4 = next;
+  assert.equal(marks.l4, -(marked + 1000), "the course's mark now says removed, at the phone's time");
+  assert.equal(L.isBookmarked(r.rid), false);                             // and the folder still does
+  // the other way: a bookmark made on the phone after the course's removal comes into the course
+  assert.deepEqual(L.reconcileMark(-1000, { on: true, t: 2000 }), { mark: 2000 });
+  assert.deepEqual(L.reconcileMark(3000, { on: false, t: 2000 }), { folder: { on: true, at: 3000 } });
+  assert.equal(L.reconcileMark(3000, { on: true, t: 2000 }), null);
+});

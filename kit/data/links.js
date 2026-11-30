@@ -123,6 +123,23 @@ export function setBookmark(r, on, { at } = {}) {
   return on;
 }
 
+/** a course's own mark (S.marks: + time bookmarked, − time removed, 0 never) against the folder's last change
+ *  (bookmarkStamp): whichever changed last wins. { folder: { on, at } } copies the course's change into the folder with
+ *  its own time (so a later change still on its way from the account wins when it arrives); { mark } brings the
+ *  folder's change into the course; null when they agree. */
+export function reconcileMark(m, f) {
+  m = m || 0;
+  if (m && (!f || Math.abs(m) > f.t)) return m > 0 !== Boolean(f?.on) ? { folder: { on: m > 0, at: Math.abs(m) } } : null;
+  if (f && (m > 0) !== f.on) return { mark: f.on ? f.t : -f.t };
+  return null;
+}
+/** reconcile one lesson: does what reconcileMark says, and returns the course's new mark if it changed */
+export function syncMark(r, m) {
+  const d = reconcileMark(m, bookmarkStamp(r.rid));
+  if (d?.folder) setBookmark(r, d.folder.on, { at: d.folder.at });
+  return d?.mark;
+}
+
 export const noteOf = (rid) => LS.get("note", rid)?.text || "";
 export function setNote(r, text) { const t = String(text || "").trim(); if (!t) LS.del("note", r.rid); else LS.put("note", r.rid, { text: t.slice(0, 4000), r: summary(r) }); }
 export const allNotes = () => LS.list("note").map((e) => ({ ...e.value, t: e.t }));
