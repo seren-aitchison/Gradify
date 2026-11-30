@@ -416,7 +416,7 @@ export function wireCalendar(view, m, ctx) {
   // changes, with removed sessions as cancelled, and every session keeps its id so nothing is duplicated
   const syncLine = view.querySelector("[data-sync-line]");
   // the same window the calendar and its export use (kit/app/calendar-view.js exportPlan); a failed read says so
-  const range = async () => { const { EXPORT_DAYS, addDays } = await import("../intel/planner.js"); return ctx.store.listBlocks(addDays(m.today, -7), addDays(m.today, EXPORT_DAYS)); };
+  const range = async () => { const { exportRange } = await import("../intel/planner.js"); return ctx.store.listBlocks(...exportRange(m.today)); };
   const showSync = async () => {
     if (!syncLine) return;
     const { syncStatus } = await import("../intel/planner.js");

@@ -16,7 +16,7 @@ import { toast as say } from "../ui/feedback.js";
 import { DAY, dayKey, hhmm, minuteOf } from "../intel/memory.js";
 import { windowsFor } from "../intel/schedule.js";
 import { findDate } from "../intel/nlp.js";
-import { TYPES, REPEATS, withMeta, typeOf, subjectOf, sourceOf, monthCells, rangeOf, stepDay, agenda, sortBlocks, filterBlocks, facets, conflicts, clashesWith, moveTo, fitLength, freeMinutes, expandRoutine, repeatDays, routineLine, missedOf, recover, regenerate, diffLine, deadlinesAhead, prepFor, explain, syncStatus, exportRecord, parseQuick, addDays, DATES, IMPORTED, EXPORT_DAYS, exportable } from "../intel/planner.js";
+import { TYPES, REPEATS, withMeta, typeOf, subjectOf, sourceOf, monthCells, rangeOf, stepDay, agenda, sortBlocks, filterBlocks, facets, conflicts, clashesWith, moveTo, fitLength, freeMinutes, expandRoutine, repeatDays, routineLine, missedOf, recover, regenerate, diffLine, deadlinesAhead, prepFor, explain, syncStatus, exportRecord, parseQuick, addDays, DATES, IMPORTED, exportRange, exportable } from "../intel/planner.js";
 
 const VIEWS = [["day", "Day"], ["week", "Week"], ["month", "Month"], ["agenda", "Agenda"]];
 const SOURCES = [["mine", "Yours"], ["gradify", "Gradify's"], ["calendar", "Your calendar"], ["dates", "Exams and deadlines"]];
@@ -52,7 +52,7 @@ export async function mountCalendar(host, ctx) {
   async function loadNow() {
     const [from, to] = rangeOf(S.view, S.day);
     // the whole export window too, so what's shown, what's exported and the sync status all see the same plan
-    const lo = [from, addDays(today, -7)].sort()[0], hi = [to, addDays(today, EXPORT_DAYS)].sort().reverse()[0];
+    const [elo, ehi] = exportRange(today), lo = [from, elo].sort()[0], hi = [to, ehi].sort().reverse()[0];
     // a failed read is not an empty plan: the last good copy stays, marked stale, and nothing is exported from it
     let raw;
     try { raw = await ctx.store.listBlocks(lo, hi); S.stale = false; }
@@ -162,7 +162,7 @@ export async function mountCalendar(host, ctx) {
     const [from, to] = rangeOf(S.view, S.day), F = facets(S.all.filter((b) => b.day >= addDays(today, -7)), subjects());
     const title = S.view === "day" ? dl(S.day, { weekday: "long", day: "numeric", month: "long" }) : S.view === "month" ? dl(S.day, { month: "long", year: "numeric" }) : S.view === "week" ? `${dl(from, { day: "numeric", month: "short" })} – ${dl(to, { day: "numeric", month: "short" })}` : `From ${dl(from, { day: "numeric", month: "long" })}`;
     const nf = ["subject", "type", "source"].filter((k) => S.f[k]).length + (S.f.done === false ? 1 : 0);
-    const sync = intel().calExport && !S.stale ? syncStatus(S.all.filter((b) => b.day >= addDays(today, -7) && b.day <= addDays(today, EXPORT_DAYS)), intel().calExport, today) : null;
+    const sync = intel().calExport && !S.stale ? syncStatus(S.all.filter((b) => b.day >= exportRange(today)[0]), intel().calExport, today) : null;
     return `<div class="pc-bar">
       <div class="pc-nav"><button type="button" class="pc-ib" data-step="-1" aria-label="Earlier">${ic("left")}</button><button type="button" class="cp-pill" data-today>Today</button><button type="button" class="pc-ib" data-step="1" aria-label="Later">${ic("right")}</button><h3 class="pc-title" aria-live="polite">${esc(title)}</h3></div>
       <div class="gx-seg pc-views" role="group" aria-label="Calendar view">${VIEWS.map(([v, l]) => `<button type="button" data-view="${v}" aria-pressed="${S.view === v}">${l}</button>`).join("")}</div>
@@ -377,13 +377,23 @@ export async function mountCalendar(host, ctx) {
     show();
     async function apply() {
       const prevRest = [...(intel().rest || [])];
-      const removed = [], made = [];
-      // putting a removed session back keeps its extras (link, task type, why) under its new id
+      const removed = [], made = [], metaLeft = [];
+      // putting a removed session back keeps its extras (link, task type, why) under its new id. Each step that
+      // works is crossed off, so if one fails the learner is told and can try again for just what's left.
       const rollBack = async () => {
-        for (const s of made) await ctx.store.deleteBlock(s.id).catch(() => {});
-        const back = [];
-        for (const b of removed) { const { id: _i, ...row } = strip(b); const s = await ctx.store.saveBlock(row).catch(() => null); if (s && Object.keys(b.m || {}).length) back.push([s.id, { ...b.m, d: s.day }]); }
-        if (back.length) await setMetaMany(back).catch(() => {});
+        for (const s of [...made]) { await ctx.store.deleteBlock(s.id); made.splice(made.indexOf(s), 1); }
+        for (const b of [...removed]) {
+          const { id: _i, ...row } = strip(b); const s = await ctx.store.saveBlock(row);
+          removed.splice(removed.indexOf(b), 1);
+          if (Object.keys(b.m || {}).length) metaLeft.push([s.id, { ...b.m, d: s.day }]);
+        }
+        if (metaLeft.length) { await setMetaMany(metaLeft); metaLeft.length = 0; }
+      };
+      // undoing, after a failure or on request: if it can't finish, say so and keep a way to finish it
+      const restore = async (then) => {
+        try { await rollBack(); await then?.(); }
+        catch { say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc", tone: "warn", action: { label: "Try again", run: () => restore(then) } }); }
+        await refresh().catch(() => {});
       };
       try {
         // the new sessions first, then the old ones go: a failure part-way leaves the plan as it was
@@ -392,12 +402,11 @@ export async function mountCalendar(host, ctx) {
         // the rest days are kept only once the plan has changed, so a failure leaves them as they were too
         await ctx.saveIntel({ rest });
       } catch {
-        await rollBack(); await refresh();
-        say("Couldn't rebuild the plan just now, so nothing has changed. Try again in a moment.", { key: "pc", tone: "warn", action: { label: "Try again", run: () => replanFlow() } });
+        await restore(() => say("Couldn't rebuild the plan just now, so nothing has changed. Try again in a moment.", { key: "pc", tone: "warn", action: { label: "Try again", run: () => replanFlow() } }));
         return;
       }
       await refresh();
-      say({ html: `Plan rebuilt: ${esc(diffLine(diff))}.` }, { key: "pc", undo: async () => { await rollBack(); await ctx.saveIntel({ rest: prevRest }); await refresh(); } });
+      say({ html: `Plan rebuilt: ${esc(diffLine(diff))}.` }, { key: "pc", undo: () => restore(() => ctx.saveIntel({ rest: prevRest })) });
     }
   }
   async function exportNow() {
@@ -483,7 +492,7 @@ export async function mountCalendar(host, ctx) {
  */
 export async function exportPlan(store, { intel, saveIntel, today }) {
   const { toICS } = await import("../intel/ical.js");
-  const all = await store.listBlocks(addDays(today, -7), addDays(today, EXPORT_DAYS));
+  const all = await store.listBlocks(...exportRange(today));
   const st = syncStatus(all, intel.calExport, today);
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([toICS(exportable(all, today), { cancelled: st.removed })], { type: "text/calendar" }));

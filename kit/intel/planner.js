@@ -19,7 +19,9 @@ export const TYPES = [["study", "Study"], ["review", "Flashcards"], ["practice",
 export const IMPORTED = ["external", "away", "allday", "ext-exam", "ext-deadline"];
 export const DATES = ["exam", "deadline", "ext-exam", "ext-deadline"];
 /** how far ahead an export (and the calendar's own view of the plan) reaches */
-export const EXPORT_DAYS = 400;
+// what an export covers: everything from a week ago onwards, with no far end, so a session exported once and
+// later moved however far ahead is still read, and is never mistaken for one that was deleted
+export const exportRange = (today) => [addDays(today, -7), "9999-12-31"];
 export const REPEATS = [["", "Doesn't repeat"], ["daily", "Every day"], ["weekdays", "Weekdays"], ["weekly", "Every week"]];
 
 const at = (day) => new Date(`${day}T12:00:00`);

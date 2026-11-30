@@ -171,3 +171,13 @@ test("reschedule leaves pinned, priority and routine sessions where they are", a
   const r = reschedule({ blocks: [mk("a", {}), mk("p", { pinned: true }), mk("q", { prio: true }), mk("r", { rule: "x" })], minutes: 120, now });
   assert.deepEqual(r.missed.map((b) => b.id), ["a"]);
 });
+
+test("an exported session moved far ahead is still read, so it isn't cancelled", async () => {
+  const { exportRange } = await import("../kit/intel/planner.js");
+  const today = "2026-03-04", [lo, hi] = exportRange(today);
+  const far = { id: "f", day: "2028-06-01", start_min: 600, end_min: 630, title: "Far", cal: "study", done: false };
+  const exp = { at: "2026-03-01T00:00:00Z", sig: exportRecord([{ ...far, day: "2026-03-10" }], today).sig };
+  const read = [far].filter((b) => b.day >= lo && b.day <= hi);
+  assert.equal(lo, "2026-02-25");
+  assert.deepEqual(syncStatus(read, exp, today).removed, []);
+});
