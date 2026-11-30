@@ -111,6 +111,8 @@ export const removeFromCollection = (cid, rid) => LS.del("collitem", `${cid}|${r
 // of bookmarks is this folder seen from that course.
 export const BOOKMARKS = "bookmarks";
 export const isBookmarked = (rid) => Boolean(rid && LS.get("collitem", `${BOOKMARKS}|${rid}`));
+/** the bookmark's last change: { on, t } (t: when), or null if it was never bookmarked or removed */
+export const bookmarkStamp = (rid) => { const s = rid ? LS.stampOf("collitem", `${BOOKMARKS}|${rid}`) : null; return s ? { on: !s.del, t: s.t } : null; };
 export function setBookmark(r, on) {
   if (!r?.rid) return false;
   if (on) {

@@ -98,7 +98,7 @@ export async function runResourceAction(what, r, { store = null, app = "/app.htm
   } else if (what === "bookmark") {
     // the same everywhere: at once, with Undo (no "are you sure?")
     const on = setBookmark(r, !isBookmarked(r.rid));
-    toast({ html: `${on ? "Bookmarked" : "Bookmark removed"}: <b>${esc(r.title)}</b>` }, { tone: on ? "ok" : undefined, key: "bookmark", undo: () => setBookmark(r, !on) });
+    toast({ html: `${on ? "Bookmarked" : "Bookmark removed"}: <b>${esc(r.title)}</b>` }, { tone: on ? "ok" : undefined, key: "bookmark", undo: () => { setBookmark(r, !on); } });
     document.dispatchEvent(new CustomEvent("gradify:bookmark", { detail: { rid: r.rid, on } }));
   } else if (what === "save") organiseDialog(r, "folders");
   else if (what === "tag") organiseDialog(r, "tags");

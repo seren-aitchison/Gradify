@@ -224,7 +224,10 @@ async function later(view, root, all, ctx) {
 }
 const resOf = (d) => resource(d.id.includes(":") && !/^(jot|tooldeck|toolnote|qset|deck|module|spec|qual|board|screen|action):/.test(d.id) ? d.id : `page:${d.href}`, { title: d.title, sub: d.sub, href: d.href, subject: d.subject }) || { rid: d.id, kind: "page", title: d.title, href: d.href };
 
-function del(cs, after, ctx) {
+function del(all, after, ctx) {
+  // Bookmarks is built in and stays; its things are removed one by one
+  const cs = all.filter((c) => !c.builtin);
+  if (!cs.length) { ctx?.toast?.("Bookmarks stays: remove its things one by one instead."); return; }
   const n = cs.length + cs.reduce((a, c) => a + descendants(collections(), c.id).length, 0);
   trashFolders(cs.map((c) => c.id));
   const entry = trash()[0];
@@ -339,7 +342,7 @@ async function renderOne(view, c, ctx) {
   const redraw = () => { if (routeKey() === `#/collections/${c.id}`) { const now = collections().find((x) => x.id === c.id); if (now) renderOne(view, now, ctx); else location.hash = "#/collections"; } };
   const rename = () => renameInPlace(view.querySelector(".cx-head h1"), c.name, (t) => { renameCollection(c.id, t); c.name = t; }, { label: "Folder name" });
   const remove = () => del([c], () => { if (routeKey() === `#/collections/${c.id}`) location.hash = c.parent ? `#/collections/${c.parent}` : "#/collections"; else redraw(); }, ctx);
-  setPageOps({ rename, duplicate: () => { location.hash = `#/collections/${duplicate(c)}`; }, export: () => exportMd(c, items), delete: remove });
+  setPageOps(c.builtin ? { export: () => exportMd(c, items) } : { rename, duplicate: () => { location.hash = `#/collections/${duplicate(c)}`; }, export: () => exportMd(c, items), delete: remove });   // Bookmarks is built in: not renamed or deleted
   root.addEventListener("click", (e) => {
     const r = e.target.closest("[data-remove]");
     if (r) { const it = items.find((x) => x.rid === r.dataset.remove); removeFromCollection(c.id, r.dataset.remove); undoable(`Took <b>${esc(it?.title || "it")}</b> out of <b>${esc(c.name)}</b>.`, () => { if (it) addToCollection(c.id, it); redraw(); }, { label: it?.title }); redraw(); return; }

@@ -47,8 +47,9 @@ test("one way to draw a screen (336, 341): every app screen draws through its ro
   for (const n of new Set(named)) {
     const at = src.search(new RegExp(`^(async )?function ${n}\\(`, "m"));
     assert.ok(at >= 0, `${n} is defined`);
-    const firstLine = src.slice(src.indexOf("\n", at) + 1).split("\n")[0];
-    assert.match(firstLine, /const view = routeStage;/, `${n} starts by taking its route's own view (a slow screen then can't draw over a later one)`);
+    const head = src.slice(at, src.indexOf("\n", at)), firstLine = src.slice(src.indexOf("\n", at) + 1).split("\n")[0];
+    // its route's own view: taken as its first line, or as a parameter defaulting to it (for a screen another hands on to)
+    assert.ok(/const view = routeStage;/.test(firstLine) || /\bview = routeStage\b/.test(head), `${n} starts by taking its route's own view (a slow screen then can't draw over a later one)`);
   }
   // the routes written in place take it as their third argument
   for (const m of src.matchAll(/^routes\.(\w+) = (async )?\(([^)]*)\) =>/gm)) assert.match(m[3], /\bview\b/, `routes.${m[1]} takes its route's view`);

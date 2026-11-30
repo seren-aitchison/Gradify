@@ -106,7 +106,8 @@ export function askText({ title, label = title, value = "", confirm = "Save", ca
   const input = m.box.querySelector(`#${id}`);
   // the text is ready to type over; Enter goes ahead (a new line in a longer answer needs Shift+Enter)
   requestAnimationFrame(() => { input.focus(); input.select?.(); });
-  input.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); if (take()) m.close(true); } });
+  input.addEventListener("keydown", (e) => { if (e.isComposing || e.keyCode === 229) return;   // Enter that picks a word while composing (Japanese, Chinese…) isn't a submit
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); if (take()) m.close(true); } });
   return m.done.then((v) => (v === true ? result : null));
 }
 

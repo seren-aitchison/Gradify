@@ -592,6 +592,8 @@ async function renderStart(stepArg) {
 // ---------- Add notes ----------
 async function renderNew(arg) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  // its own elements only: an opening of New that a newer one has replaced wires the form it drew (off the page), never the newer one's
+  const $ = (sel, el = view) => el.querySelector(sel);
   const s = siteOf(profile.site);
   // Gradify AI reads the notes only when it's switched on for this learner, not just because they're signed in
   const user = store.mode === "cloud" && (await store.user());
@@ -703,7 +705,7 @@ async function renderDeck(id) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
   const docs = await store.listDocuments();
   const doc = docs.find((d) => d.id === id);
-  if (!id || !doc || hiddenPacks.has(id)) return renderNotes();
+  if (!id || !doc || hiddenPacks.has(id)) return renderNotes(view);
   const [cards, pack] = await Promise.all([store.listCards({ documentId: id }), store.getPack(id)]);
   const st = pack?.stats || {};
   const flagged = cards.filter((c) => c.grounded === "no" || c.grounded === "partly");
@@ -963,8 +965,7 @@ async function duplicatePacks(docs) {
   }
 }
 
-async function renderNotes() {
-  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+async function renderNotes(view = routeStage) {   // this screen's own view: stands in for the page only while it's the latest (see route)
   const [allDocs, cards, reviews, L] = await Promise.all([store.listDocuments(), store.listCards(), store.listReviews(400), learnerAcross()]);
   const docs = allDocs.filter((d) => !hiddenPacks.has(d.id));
   stopMultiSelect();   // drawn again: the last selection ends, whether or not this one offers selecting
@@ -1173,6 +1174,8 @@ async function renderStudy(arg) {
   };
   // listeners last only as long as this session; otherwise a second session in the same visit
   // would also answer for the first
+  // a newer opening has started while this one loaded: it doesn't take the keyboard (it's drawing off the page)
+  if (view !== routeStage) return;
   const session = new AbortController();
   addEventListener("keydown", keys, { signal: session.signal });
   addEventListener("hashchange", () => session.abort(), { once: true });

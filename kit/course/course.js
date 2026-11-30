@@ -70,7 +70,7 @@ import { mountContextBar } from "../ui/context-bar.js";
 import { mountCourseSwitcher } from "../ui/switcher.js";
 import { attachAccount } from "../data/learner-state.js";
 import { resource as makeResource, rid as makeRid } from "../core/resource.js";
-import { recordMistake, resolveMistake, scheduledFor, unschedule, retitle, mistakes, noteOf, setNote, linksOf, collectionsOf, onConnections, isBookmarked, setBookmark } from "../data/links.js";
+import { recordMistake, resolveMistake, scheduledFor, unschedule, retitle, mistakes, noteOf, setNote, linksOf, collectionsOf, onConnections, setBookmark, bookmarkStamp } from "../data/links.js";
 import { mountQuickDock } from "../ui/quick-dock.js";
 import { mountQuickKeys, reportDialog, sendOrKeep } from "../ui/quick-actions.js";
 import { mountFind } from "../search/find.js";
@@ -242,6 +242,8 @@ export function mountCourse(root, cfg) {
       const before = JSON.stringify(cloudCopy(S));
       // in place, so whatever holds the state (the reading layer of an open lesson) keeps writing to the same object
       if (cloud) Object.assign(S, mergeProgress(S, cloud));
+      // bookmarks that came with the account's copy reach the Bookmarks folder (unless the folder has a newer change)
+      if (cloud) syncMarks();
       // answers made on other devices, so mastery, Revisit and Your plan see every one
       let added = 0;
       try { const mine = (await s.listAttempts(400)).filter((a) => a.subject === cfg.slug), n = S.attempts.length; S.attempts = mergeAttempts(S.attempts, mine); added = S.attempts.length - n; } catch { /* attempts table not set up yet */ }
@@ -873,18 +875,19 @@ export function mountCourse(root, cfg) {
   dock.addEventListener("click", (e) => { if (e.target.closest("[data-ai-open]")) { e.preventDefault(); document.querySelector(".gai-fab")?.click(); } if (e.target.closest("[data-ctx-open]")) ctxBar?.toggle(); });
   // bookmarks (S.marks: + time on, − time off, so the latest change wins across devices) and recently viewed lessons
   // A course's bookmarks are the learner's Bookmarks folder seen from this course (kit/data/links.js, one folder for
-  // every tool and device); S.marks follows it, for the course's own lists. The course's earlier bookmarks move in once.
+  // every tool and device). S.marks (+ time on, − time off) is kept too, for the course's own lists and for older
+  // versions of the course, and the two are reconciled by time: whichever changed last wins, the course's mark or the
+  // folder. So a bookmark made in an older course, or one arriving with the account's copy of the course, moves into
+  // the folder; one removed from the folder later stays removed. Run when the course opens, when its account copy has
+  // been merged (pullProgress), and when the folder changes.
   const marked = (id) => (S.marks?.[id] || 0) > 0;
   function syncMarks() {
     S.marks ||= {};
     let changed = false;
-    if (!S.marksMoved) {
-      for (const [id, t] of Object.entries(S.marks)) if (t > 0 && byId[id]?.unit) setBookmark(lessonRes(byId[id]), true);
-      S.marksMoved = true; changed = true;
-    }
     for (const l of lessons) {
-      const on = isBookmarked(lessonRes(l).rid);
-      if (on !== marked(l.id)) { S.marks[l.id] = on ? Date.now() : -Date.now(); changed = true; }
+      const m = S.marks[l.id] || 0, r = lessonRes(l), f = bookmarkStamp(r.rid);
+      if (m && (!f || Math.abs(m) > f.t)) { if (m > 0 !== Boolean(f?.on)) setBookmark(r, m > 0); }   // the course's change is newer
+      else if (f && (m > 0) !== f.on) { S.marks[l.id] = f.on ? f.t : -f.t; changed = true; }        // the folder's is
     }
     if (changed) { save(); redrawTree?.(); if (curLesson) paintMark(marked(curLesson.id)); }
   }

@@ -140,6 +140,8 @@ function save(kinds) {
 }
 export const get = (kind, key) => { const e = load().entries[id(kind, key)]; return e && !e.del ? e.value : null; };
 export const list = (kind) => valuesOf(load().entries, kind);
+/** when an entry last changed, and whether that change removed it (null if it was never there): for reconciling with an older store */
+export const stampOf = (kind, key) => { const e = load().entries[id(kind, key)]; return e ? { t: e.t, del: Boolean(e.del) } : null; };
 export function put(kind, key, value) { load().entries[id(kind, key)] = entry(kind, key, value, { dev: deviceId(), t: stamp() }); save([kind]); return value; }
 export function del(kind, key) { if (!load().entries[id(kind, key)]) return; load().entries[id(kind, key)] = tombstone(kind, key, { dev: deviceId(), t: stamp() }); save([kind]); }
 /** several changes as one save */
