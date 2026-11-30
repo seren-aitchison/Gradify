@@ -406,7 +406,8 @@ function savePanel(title, line) {
     <button type="button" class="btn btn-light lg btn-sm" id="save-google"><span>Continue with Google</span></button>
     <p class="sub save-fine">Free. No password, no card. Everything on this device moves into your account.</p></article>`;
 }
-function wireSavePanel() {
+function wireSavePanel(root) {
+  const $ = (sel) => root.querySelector(sel);   // the caller's own view
   $("#save-signin")?.addEventListener("submit", async (e) => {
     e.preventDefault();
     const btn = e.target.querySelector("button");
@@ -421,8 +422,8 @@ function sharePanel() {
   return `<article class="panel glass share-panel"><div><h3>Revising with friends?</h3><p class="sub">Send them Gradify. They can turn their own notes into checked flashcards in about a minute, free.</p></div>
     <button type="button" class="btn btn-light lg btn-sm" id="share-gradify"><span>Share Gradify</span></button></article>`;
 }
-function wireSharePanel() {
-  $("#share-gradify")?.addEventListener("click", async () => {
+function wireSharePanel(root) {
+  root.querySelector("#share-gradify")?.addEventListener("click", async () => {
     const url = "https://getgradify.com/?utm_source=invite&utm_medium=share";
     const text = "I'm using Gradify to turn my notes into flashcards. It's free:";
     try { if (navigator.share) { await navigator.share({ title: "Gradify", text, url }); return; } } catch { return; /* cancelled */ }
@@ -461,6 +462,7 @@ function offerCardHtml() {
 }
 async function renderOffer() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const o = currentOffer({ includeDismissed: true });
   if (!o) { location.replace("#/today"); return; }
   view.innerHTML = `<section class="offer-page">
@@ -501,6 +503,7 @@ function wireOffer(root) {
 // as before (goal, site, level, exam_date, daily_minutes, and the learner record), so nothing downstream changes.
 async function renderStart(stepArg) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   // onboarding without a questionnaire: only what Gradify can't already tell (kit/data/context.js). The subject comes
   // from the site, or the course the learner opened last; the level from the site when it says (Junior, Youth, Post,
   // Pro) or what's known; study time starts at a sensible 25 minutes. Each question can be skipped, and every answer
@@ -703,6 +706,7 @@ const GROUNDED = {
 };
 async function renderDeck(id) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const docs = await store.listDocuments();
   const doc = docs.find((d) => d.id === id);
   if (!id || !doc || hiddenPacks.has(id)) return renderNotes(view);
@@ -743,8 +747,8 @@ async function renderDeck(id) {
       <button type="button" class="btn btn-ghost lg btn-sm danger" id="del-deck"><span>Delete these notes</span></button></div>
     ${topics.map((t) => `<h3 class="topic-h">${esc(t)}</h3><div class="card-list">${cards.filter((c) => (c.topic || "Cards") === t).map(cardRow).join("")}</div>`).join("")}
   </section>`;
-  wireSavePanel();
-  wireSharePanel();
+  wireSavePanel(view);
+  wireSharePanel(view);
   // what this set goes with: the lessons on the same topic in every course, and whatever the learner linked it to
   retitle(makeRid("pack", id), doc.title);
   {
@@ -970,6 +974,7 @@ async function duplicatePacks(docs) {
 }
 
 async function renderNotes(view = routeStage) {   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const [allDocs, cards, reviews, L] = await Promise.all([store.listDocuments(), store.listCards(), store.listReviews(400), learnerAcross()]);
   const docs = allDocs.filter((d) => !hiddenPacks.has(d.id));
   stopMultiSelect();   // drawn again: the last selection ends, whether or not this one offers selecting
@@ -1020,8 +1025,10 @@ routes.tools = async (arg, more, view) => (await import("../tools/tools.js")).re
 // Answering a card: first say how sure you are (that's evidence too: confident wrong answers point
 // to misconceptions), then see the answer and rate it.
 const SURE_BUTTONS = [["sure", "I know it", "J"], ["unsure", "Not sure", "K"], ["guess", "No idea", "L"]];
+let studySession = null;   // the study session answering the keyboard, so a newer one can stop it
 async function renderStudy(arg) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   // #/study/<deck id>, or #/study/t:<topic key> for a targeted practice session on one topic
   const topicKey = arg?.startsWith("t:") ? decodeURIComponent(arg.slice(2)) : null;
   // #/study/kb:<rem id>|<mode>: cards from Gradify Notes (kit/notes/kb/view-study.js studyQueue)
@@ -1180,7 +1187,9 @@ async function renderStudy(arg) {
   // would also answer for the first
   // a newer opening has started while this one loaded: it doesn't take the keyboard (it's drawing off the page)
   if (view !== routeStage) return;
-  const session = new AbortController();
+  // and the earlier session stops answering: Undo can open the same study screen again without the address changing
+  studySession?.abort();
+  const session = studySession = new AbortController();
   addEventListener("keydown", keys, { signal: session.signal });
   addEventListener("hashchange", () => session.abort(), { once: true });
   view.addEventListener("click", (e) => {
@@ -1325,6 +1334,7 @@ function lastLessonCtx() {
 }
 async function renderToday() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const mine = routeSeq;   // the route() call that asked for Today (or fell back to it for an unknown route)
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
@@ -1528,6 +1538,7 @@ function wireGoalActions(goals) {
 
 async function renderGoals() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const { goals, progress, unavailable } = await loadGoals();
   const by = (st) => goals.filter((g) => g.status === st);
   const active = [...by("active")].sort((a, b) => (b.pinned - a.pinned) || ((progress[a.id].daysLeft ?? 9999) - (progress[b.id].daysLeft ?? 9999)));
@@ -1548,6 +1559,7 @@ routes.goals = renderGoals;
 // create or edit one goal
 async function renderGoalForm(arg, more = []) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   // #/goal/new, or #/goal/edit/<id> (the id arrives as the route's next part)
   const mode = arg || "new", id = more[0] || "";
   const goals = await store.listGoals().catch(() => []);
@@ -1666,6 +1678,7 @@ function goalsPanel({ goals, progress, unavailable }) {
 // ---------- My Learning ----------
 async function renderLearning() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const [L, s] = await Promise.all([learnerAcross(), stats()]);
   const courses = L?.courses || [];
   view.innerHTML = `<section class="lifeos-page">
@@ -1705,6 +1718,7 @@ const SIX_HOW = {
 };
 async function renderTopic(arg) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const key = decodeURIComponent(arg || "");
   const s = await stats();
   const t = s.topics.find((x) => x.key === key);
@@ -1746,6 +1760,7 @@ async function renderTopic(arg) {
 // ---------- Progress ----------
 async function renderProgress() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const s = await stats();
   const docs = s.docs;
   const forecast = Array.from({ length: 7 }, (_, k) => {
@@ -1857,6 +1872,7 @@ async function blockDone(b) {
 }
 async function renderPlan(arg) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const s = await stats();
   await ensureReviewBlock(s);
   const M = await model();
@@ -1926,7 +1942,7 @@ async function renderPlan(arg) {
         await store.saveBlock({ day: v.day, start_min: a, end_min: b, title: String(v.title).trim(), cal: "study" });
         draft.clear();
         logEvent({ act: "created", href: `${location.pathname}#/plan`, title: String(v.title).trim() || "A study block", kind: "block", where: `Smart Plan · ${v.day}` });
-        renderPlan();
+        if (view === routeStage) renderPlan();   // only while the plan is still the screen showing
       },
     });
   }
@@ -1948,7 +1964,7 @@ async function renderPlan(arg) {
     const made = await planWeek(M, store, s.cards);
     if (made) complete("Week planned", { sub: `${made} ${made === 1 ? "session" : "sessions"} in your free time` });
     else toast("Your week already has Gradify sessions, or no free time is set.");
-    renderPlan(arg);
+    if (view === routeStage) renderPlan(arg);
   });
 }
 
@@ -1956,11 +1972,13 @@ async function renderPlan(arg) {
 // ---------- MyGradify: your course (kit/app/academic-views.js) ----------
 async function renderMyRoute(arg, more = []) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   await renderMy(arg, more, { view, store, site: SITE || profile.site, toast, profile: () => profile, refresh: async () => { profile = await store.getProfile(); syncMirror(profile); }, rerender: () => route() });
 }
 let academicFromStart = false;
 async function renderAcademicRoute(step) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   await renderAcademic(step, {
     view, store, site: SITE || profile.site, toast,
     profile: () => profile,
@@ -1971,6 +1989,7 @@ async function renderAcademicRoute(step) {
 }
 async function renderAccount() {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const consentNow = await consent(store).catch(() => null);
   const user = store.mode === "cloud" ? await store.user() : null;
   const s = siteOf(profile.site);
@@ -2042,7 +2061,7 @@ async function renderAccount() {
   $("#haptics")?.addEventListener("change", (e) => { setHaptics(e.target.checked); haptic("success"); });
   { const nm = { intel: intelOf(learnerOf(profile)), storeMode: store.mode }; const slot = $("#notify-slot"); if (slot) { slot.outerHTML = notifyPanelHtml(nm); wireNotify(view, nm, apctx()); } }
   wireConsent(view, store, toast);
-  wireWorkspaceData();
+  wireWorkspaceData(view);
   $("#export").addEventListener("click", async () => {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([JSON.stringify({ ...(await store.exportAll()), quick_notes: exportJots() }, null, 2)], { type: "application/json" }));
@@ -2101,6 +2120,7 @@ async function renderBillingPlan() {
 // subject's areas. Here it's shown inside LifeOS, for the subject they're studying, with a switch between subjects.
 async function renderEarth(arg) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const L = await learnerAcross().catch(() => null);
   const mine = [...new Set([profile.site, ...learnerOf(profile).subjects, ...(L?.courses || []).map((c) => c.site)])].map(siteOf).filter((x) => x.built);
   const choice = mine.find((x) => x.n === decodeURIComponent(arg || "")) || mine[0];
@@ -2119,6 +2139,7 @@ routes.earth = renderEarth;
 // ---------- Gradify AI: what it does for you, and how much of this month's allowance is left ----------
 async function renderAi(arg) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   const M = await model({ autoMove: false });
   const user = store.mode === "cloud" ? await store.user() : null;
   const uses = user ? await myAllowance(store).catch(() => []) : [];
@@ -2159,6 +2180,7 @@ routes.revise = async (arg, more, view) => { const m = await model({ autoMove: f
 let catalogueP = null;
 async function renderCommunity(arg) {
   const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
   catalogueP ||= fetch(new URL("../api/v1/catalogue.json", import.meta.url)).then((r) => r.json()).catch(() => ({ courses: [] }));
   const [{ renderCommunity: draw }, cat] = await Promise.all([import("./community.js"), catalogueP]);
   const courses = (cat.courses || []).map((c) => ({ slug: c.slug, name: c.name, site: c.site }));
@@ -2167,7 +2189,7 @@ async function renderCommunity(arg) {
   const subjects = [...new Set([...courses.filter((c) => profile.site && c.site === profile.site).map((c) => c.slug), ...started])];
   await draw({ view, store, toast, courses, subjects, appProfile: profile }, arg);
   view.querySelector(".community-route")?.insertAdjacentHTML("beforeend", sharePanel());
-  wireSharePanel();
+  wireSharePanel(view);
 }
 routes.community = renderCommunity;
 routes.history = (arg, more, view) => renderHistory(view, { toast });
@@ -2186,7 +2208,7 @@ function workspaceDataHtml() {
     <p class="sub">What Gradify keeps so it can pick up where you left off: ${counts.length ? counts.map(([k, n]) => `${n} ${STATE_NAMES[k]}`).join(", ") : "nothing yet"}. Signed in, it's kept in your account so it's the same on every device; it holds titles, places and states, never the content of your notes or answers.</p>
     <div class="row-actions"><button type="button" class="btn btn-light lg btn-sm" id="ws-export"><span>Download it</span></button><button type="button" class="btn btn-ghost lg btn-sm danger" id="ws-clear"><span>Clear it everywhere</span></button></div></article>`;
 }
-function wireWorkspaceData() {
+function wireWorkspaceData(view) {   // the caller's own view
   view.querySelector("#ws-export")?.addEventListener("click", () => {
     const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([JSON.stringify(exportState(), null, 2)], { type: "application/json" })), download: "gradify-workspace.json" });
     a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);

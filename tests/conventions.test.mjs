@@ -50,6 +50,9 @@ test("one way to draw a screen (336, 341): every app screen draws through its ro
     const head = src.slice(at, src.indexOf("\n", at)), firstLine = src.slice(src.indexOf("\n", at) + 1).split("\n")[0];
     // its route's own view: taken as its first line, or as a parameter defaulting to it (for a screen another hands on to)
     assert.ok(/const view = routeStage;/.test(firstLine) || /\bview = routeStage\b/.test(head), `${n} starts by taking its route's own view (a slow screen then can't draw over a later one)`);
+    // and looks things up only in that view, so an opening a newer one replaced never wires the newer one's controls
+    const top = src.slice(at).split("\n").slice(1, 4).join("\n");
+    assert.match(top, /const \$ = \(sel, el = view\) => el\.querySelector\(sel\);/, `${n} scopes $() to its own view`);
   }
   // the routes written in place take it as their third argument
   for (const m of src.matchAll(/^routes\.(\w+) = (async )?\(([^)]*)\) =>/gm)) assert.match(m[3], /\bview\b/, `routes.${m[1]} takes its route's view`);
