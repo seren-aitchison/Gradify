@@ -53,7 +53,14 @@ export function toast(message, opts = {}) {
   // a notice kept until it's dealt with (timeout: Infinity), or one whose Undo is still open, is never the one that
   // goes while a plainer one can (an Undo the learner may still need isn't pushed out by a passing message)
   el._sticky = opts.timeout === Infinity; el._undo = Boolean(opts.undo);
-  while (box.children.length > 3) { const kids = [...box.children]; const old = kids.find((x) => !x._sticky && !x._undo && x !== el) || kids.find((x) => !x._sticky && x !== el) || box.firstElementChild; if (old._close) old._close(true); else old.remove(); }
+  // past three, the oldest plain notice goes; if there's none, Undos and recoveries stay (up to five at most, then
+  // the oldest of those goes, so the stack can't grow without end)
+  while (box.children.length > 3) {
+    const kids = [...box.children], plain = kids.find((x) => !x._sticky && !x._undo && x !== el);
+    const old = plain || (kids.length > 5 ? kids.find((x) => !x._sticky && x !== el) || box.firstElementChild : null);
+    if (!old) break;
+    if (old._close) old._close(true); else old.remove();
+  }
   notices.unshift({ text: el.querySelector(".gx-tmsg").textContent, tone: opts.tone || "info", t: Date.now() }); notices.length = Math.min(notices.length, 20);
 
   let timer = null, left = opts.timeout ?? (opts.undo || opts.action ? 7000 : 4000), started = Date.now();
