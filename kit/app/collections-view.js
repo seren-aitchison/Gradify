@@ -52,7 +52,7 @@ const barHtml = (p, label) => (p.can ? `<span class="cx-prog" role="img" aria-la
 function editFolder(c, { onDone } = {}) {
   const all = collections(), may = all.filter((x) => x.id !== c.id && !x.smart && canNest(all, c.id, x.id));
   const body = `<form class="cx-edit">
-    <label><span>Name</span><input name="name" maxlength="80" value="${esc(c.name)}" required></label>
+    <label><span>Name</span><input name="name" maxlength="80" value="${esc(c.name)}" required${c.builtin ? ` readonly aria-describedby="cx-builtin"><small class="sub" id="cx-builtin">Bookmarks keeps its name: it's where every tool's Bookmark goes.</small` : ""}></label>
     <label><span>Description</span><textarea name="desc" rows="2" maxlength="280" placeholder="What goes in it, e.g. Everything for the chemistry mock on 9 December">${esc(c.desc || "")}</textarea></label>
     ${c.smart ? `<label><span>Filled automatically by</span><input name="smart" maxlength="300" value="${esc(c.smart.q)}" placeholder="tag:difficult done:no"><small class="sub">A search: <code>type:flashcards</code> <code>tag:priority</code> <code>in:course:chemistry</code> <code>done:no</code> <code>after:7d</code> and any words.</small></label>` : ""}
     <fieldset class="cx-sw"><legend>Colour</legend>${COLOURS.map(([n, hex]) => `<label title="${esc(n || "None")}"><input type="radio" name="colour" value="${esc(n)}" ${(c.colour || "") === n ? "checked" : ""}><span style="${n ? `background:${hex}` : ""}" class="${n ? "" : "none"}"></span><span class="sr-only">${esc(n || "No colour")}</span></label>`).join("")}</fieldset>
@@ -60,13 +60,13 @@ function editFolder(c, { onDone } = {}) {
     <label><span>Inside</span><select name="parent"><option value="">Collections (the top)</option>${may.map((x) => `<option value="${esc(x.id)}" ${c.parent === x.id ? "selected" : ""}>${esc(folderLabel(all, x.id))}</option>`).join("")}</select></label>
   </form>`;
   const m = openModal({ title: c.id ? `Edit “${c.name}”` : "New folder", body, actions: [{ label: "Cancel" }, { label: "Save", primary: true, run: () => {
-    const f = new FormData(m.box.querySelector("form")), name = String(f.get("name") || "").trim(); if (!name) return false;
+    const f = new FormData(m.box.querySelector("form")), name = c.builtin ? c.name : String(f.get("name") || "").trim(); if (!name) return false;   // built in: never renamed
     const patch = { name, desc: String(f.get("desc") || "").trim() || null, colour: f.get("colour") || null, icon: f.get("icon") || null, parent: f.get("parent") || null };
     if (c.smart) patch.smart = { q: String(f.get("smart") || "").trim() || c.smart.q };
     updateFolder(c.id, patch); onDone?.();
   } }] });
   combobox(m.box.querySelector("[name=parent]"), { placeholder: "Type a folder" });
-  setTimeout(() => m.box.querySelector("input[name=name]")?.select(), 40);
+  setTimeout(() => m.box.querySelector(c.builtin ? "textarea[name=desc]" : "input[name=name]")?.[c.builtin ? "focus" : "select"](), 40);
 }
 /** a new folder (plain or smart), optionally inside another */
 function newFolder({ parent = null, smart = false, then } = {}) {

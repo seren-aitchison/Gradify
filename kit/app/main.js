@@ -707,6 +707,10 @@ async function renderDeck(id) {
   const doc = docs.find((d) => d.id === id);
   if (!id || !doc || hiddenPacks.has(id)) return renderNotes(view);
   const [cards, pack] = await Promise.all([store.listCards({ documentId: id }), store.getPack(id)]);
+  // another screen opened while this one's cards loaded: it neither draws nor registers its page actions there
+  if (view !== routeStage) return;
+  // after a save or an edit, draw this set again, but only while it's still the screen showing
+  const redraw = () => (view === routeStage ? renderDeck(id) : undefined);
   const st = pack?.stats || {};
   const flagged = cards.filter((c) => c.grounded === "no" || c.grounded === "partly");
   const due = cards.filter((c) => isDue(c) && !c.suspended);
@@ -766,7 +770,7 @@ async function renderDeck(id) {
     // the Select toggle sits with the set's other tools, so it's found where cards are added, not as a row of its own
     const head = view.querySelector("#add-card");
     const pick = (ids) => cards.filter((c) => ids.includes(c.id));
-    const again = () => { if (location.hash.split("?")[0] === `#/deck/${id}`) renderDeck(id); };
+    const again = () => redraw();
     mountMultiSelect(view.querySelector(".deck"), { item: ".c-row", key: (el) => el.dataset.id, name: (el) => el.querySelector(".c-front")?.textContent || "", toggleHost: head, toggleWhere: "afterend", actions: [
       { id: "topic", label: "Set topic…", icon: "flag", run: (ids) => bulkTopic(pick(ids), topics.filter((t) => t !== "Cards"), again) },
       { id: "move", label: "Move to a set…", icon: "inbox", run: (ids) => bulkMove(pick(ids), id, again) },
@@ -783,7 +787,7 @@ async function renderDeck(id) {
     const act = e.target.closest("[data-act]")?.dataset.act;
     if (e.target.closest("#add-card")) {
       const [c] = await store.addCards([{ document_id: id, topic: "My cards", front: "New question", back: "Answer", kind: "definition", grounded: "bonus", edited: true }]);
-      await renderDeck(id);
+      await redraw();
       const el = view.querySelector(`[data-id="${c.id}"]`);
       el?.querySelector('[data-act="edit"]').click();
       return;
@@ -798,12 +802,12 @@ async function renderDeck(id) {
           .filter((c) => !have.has(c.front.trim().toLowerCase()));
         if (!fresh.length) {
           toast(store.mode === "cloud" ? "No new questions this time. Try again, or add your own." : "These notes don't give Gradify enough to write new explain or apply questions on this device. Sign in to use Gradify AI, or add your own.");
-          renderDeck(id); return;
+          redraw(); return;
         }
         await store.addCards(fresh.map((c) => ({ document_id: id, topic: c.topic, front: c.front, back: c.back, kind: c.kind, source_quote: c.sourceQuote, source_page: c.sourcePage, grounded: c.grounded })));
         toast(`Added ${fresh.length} ${fresh.length === 1 ? "question" : "questions"}.`);
-        renderDeck(id);
-      } catch (err) { toast(esc(err.message)); renderDeck(id); }
+        redraw();
+      } catch (err) { toast(esc(err.message)); redraw(); }
       return;
     }
     if (e.target.closest("#del-deck")) { deletePacks([doc], { leave: true }); return; }
@@ -814,7 +818,7 @@ async function renderDeck(id) {
       row.querySelector(".c-body").innerHTML = `<label><span>Type</span><select class="e-kind">${[["definition", "Recall"], ["cloze", "Fill the gap"], ["why", "Explain why"], ["apply", "Apply it"]].map(([k, l]) => `<option value="${k}" ${(card.kind === k || (k === "definition" && !["cloze", "why", "apply"].includes(card.kind))) ? "selected" : ""}>${l}</option>`).join("")}</select></label><label><span>Question</span><textarea class="e-front" rows="2">${esc(card.front)}</textarea></label><label><span>Answer</span><textarea class="e-back" rows="3">${esc(card.back)}</textarea></label>
         <div class="row-actions"><button type="button" class="btn btn-light lg btn-sm" data-act="save"><span>Save</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-act="cancel"><span>Cancel</span></button></div>`;
       row.querySelector(".e-front").focus();
-    } else if (act === "cancel") renderDeck(id);
+    } else if (act === "cancel") redraw();
     else if (act === "save") {
       const front = row.querySelector(".e-front").value.trim(), back = row.querySelector(".e-back").value.trim();
       if (!front || !back) { toast("A card needs a question and an answer."); return; }
@@ -823,13 +827,13 @@ async function renderDeck(id) {
       await store.updateCard(card.id, { front, back, edited: true, kind: kind === "definition" && card.kind === "reverse" ? "reverse" : kind, grounded: card.grounded === "no" || card.grounded === "partly" ? "bonus" : card.grounded });
       toast("Saved.");
       logEvent({ act: "edited", href: `${location.pathname}#/deck/${id}`, title: view.querySelector("h1")?.textContent?.trim() || "A study pack", kind: "pack", where: "Study pack · flashcards", n: 1, unit: "cards" });
-      renderDeck(id);
+      redraw();
     } else if (act === "regen") {
       e.target.closest("button").disabled = true;
       try {
         const next = await regenerateCard({ card, notes: doc.text || "", store });
         await store.updateCard(card.id, { ...next, edited: true });
-        renderDeck(id);
+        redraw();
       } catch (err) { toast(esc(err.message)); e.target.closest("button").disabled = false; }
     } else if (act === "del") {
       await store.deleteCard(card.id);
@@ -838,7 +842,7 @@ async function renderDeck(id) {
       toast("Card deleted.");
     } else if (act === "ok") {
       await store.updateCard(card.id, { grounded: "yes", edited: true });
-      renderDeck(id);
+      redraw();
     }
   });
 }

@@ -102,7 +102,7 @@ export function createCollection(name) {
   LS.put("collection", id, { name: String(name).trim().slice(0, 80) || "Untitled collection" });
   return id;
 }
-export const renameCollection = (id, name) => LS.put("collection", id, { ...(LS.get("collection", id) || {}), name: String(name).trim().slice(0, 80) });
+export const renameCollection = (id, name) => { const c = LS.get("collection", id) || {}; return c.builtin ? c : LS.put("collection", id, { ...c, name: String(name).trim().slice(0, 80) }); };   // Bookmarks keeps its name
 export function deleteCollection(id) { LS.batch((b) => { b.del("collection", id); for (const e of LS.list("collitem")) if (e.value.cid === id) b.del("collitem", e.key); }); forget(`collection:${id}`); }
 export const addToCollection = (cid, r, opts) => LS.put("collitem", `${cid}|${r.rid}`, { cid, r: summary(r) }, opts);
 export const removeFromCollection = (cid, rid, opts) => LS.del("collitem", `${cid}|${rid}`, opts);

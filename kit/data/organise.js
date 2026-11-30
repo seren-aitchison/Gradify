@@ -216,6 +216,7 @@ export function folderOf(id) { const c = LS.get("collection", id); return c ? { 
 export function updateFolder(id, patch) {
   const c = LS.get("collection", id); if (!c) return null;
   const next = { ...c, ...patch };
+  if (c.builtin) { next.name = c.name; next.builtin = true; }   // Bookmarks: its name and its place stay
   for (const k of Object.keys(next)) if (next[k] == null || next[k] === "") delete next[k];
   if (next.name) next.name = String(next.name).trim().slice(0, 80);
   if (next.desc) next.desc = String(next.desc).trim().slice(0, 280);

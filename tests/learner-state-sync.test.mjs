@@ -106,3 +106,15 @@ test("a course's older bookmark copied into the folder keeps its own time: a lat
   assert.equal(L.isBookmarked(r.rid), false);
   assert.equal(b.table.get(`collitem|bookmarks|${r.rid}`).del, true);
 });
+
+test("the built-in Bookmarks folder keeps its name, whichever way it's edited; its description can change", async () => {
+  fresh();
+  const L = await import("../kit/data/links.js"), O = await import("../kit/data/organise.js");
+  L.setBookmark({ rid: "lesson:/sci/bio/u01-01", kind: "lesson", title: "Cells" }, true);
+  O.updateFolder("bookmarks", { name: "Mine now", desc: "Lessons to come back to" });
+  L.renameCollection("bookmarks", "Also mine");
+  const c = LS.get("collection", "bookmarks");
+  assert.equal(c.name, "Bookmarks");
+  assert.equal(c.builtin, true);
+  assert.equal(c.desc, "Lessons to come back to");
+});
