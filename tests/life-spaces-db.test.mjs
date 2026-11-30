@@ -50,7 +50,7 @@ test("only the owner removes people or deletes the space; anyone can leave; join
   await as(BEN, `update public.life_spaces set name = 'Mine now' where id = '${sp.id}'`);
   assert.equal((await as(ANA, `select name from public.life_spaces`))[0].name, "Home");
   await as(CAT, `delete from public.life_space_members where user_id = '${CAT}'`);                              // leaving
-  await as(ANA, `delete from public.life_space_members where user_id = '${BEN}'`);                              // the owner removes
+  await as(ANA, `select public.remove_life_member('${sp.id}', '${BEN}')`);                                    // the owner removes (and the code changes)
   assert.equal(await count(as, ANA, "life_space_members"), 1);
   await as(ANA, `delete from public.life_space_members where user_id = '${ANA}'`);                              // the owner can't leave their own space
   assert.equal(await count(as, ANA, "life_space_members"), 1);
@@ -90,4 +90,8 @@ test("the owner removes someone and the code changes in one step; a member of a 
   assert.equal((await as(BEN, `select public.join_life_space('${invite}') as s`))[0].s, sp.id, "joining again just opens it");
   await assert.rejects(as(ANA, `insert into public.life_space_items (space_id, id, value) values ('${sp.id}', 'n', 'null')`), /check/);
   await assert.rejects(as(ANA, `insert into public.life_space_items (space_id, id, value) values ('${sp.id}', 'n', '{"title":""}')`), /check/);
+  await assert.rejects(as(ANA, `insert into public.life_space_items (space_id, id, value) values ('${sp.id}', 'n', '{}')`), /check/, "an object with no title");
+  await as(ANA, `insert into public.life_space_items (space_id, id, value) values ('${sp.id}', 'ok', '{"title":"Milk"}')`);
+  await as(BEN, `delete from public.life_space_members where user_id = '${ANA}'`); // not the owner's to delete: no effect
+  assert.equal((await as(ANA, `select count(*)::int as n from public.life_space_members where user_id = '${ANA}'`))[0].n, 1);
 });

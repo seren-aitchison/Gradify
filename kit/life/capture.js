@@ -215,5 +215,5 @@ export function parseCapture(raw, { now = new Date() } = {}) {
 export function describeCapture(p) {
   if (!p) return "";
   const when = p.anchor ? `${new Date(p.anchor).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" })}${p.hasTime ? ` ${pad(new Date(p.anchor).getHours())}:${pad(new Date(p.anchor).getMinutes())}` : ""}` : "No date";
-  return [when, p.amount != null ? `£${p.amount.toFixed(2)}` : "", p.mins ? `${p.mins} min` : "", p.prerequisites.length ? `${p.prerequisites.length} thing${p.prerequisites.length === 1 ? "" : "s"} to do before it` : ""].filter(Boolean).join(" · ");
+  return [when, p.amount != null ? `${{ USD: "$", EUR: "€" }[p.currency] || "£"}${p.amount.toFixed(2)}` : "", p.mins ? `${p.mins} min` : "", p.prerequisites.length ? `${p.prerequisites.length} thing${p.prerequisites.length === 1 ? "" : "s"} to do before it` : ""].filter(Boolean).join(" · ");
 }

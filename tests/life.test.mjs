@@ -355,8 +355,10 @@ test("task views, plain-language search, bulk changes and saved views", () => {
   assert.deepEqual(search("#project", [rec({ id: "tg", title: "Tagged", tags: ["project"] }), rec({ id: "pj", type: "project", title: "A project" })], { now: NOW }).items.map((r) => r.id), ["tg"]);
   assert.equal(parseQuery("in:health #sleep").tag, "sleep");
   // relative to a deadline still ahead (whatever today's real date): two days after it
-  const ahead = rec({ id: "ah", title: "Ahead", due: new Date(Date.now() + 10 * 864e5).toISOString() });
-  const changed = bulk([ahead], ["ah"], "snooze", 2); assert.equal(Date.parse(changed[0].due) - Date.parse(ahead.due), 2 * 864e5);
+  // a fixed clock, and calendar days (a daylight-saving day is 23 or 25 hours)
+  const ahead = rec({ id: "ah", title: "Ahead", due: new Date(2026, 11, 10, 17).toISOString() });
+  const want = new Date(2026, 11, 10, 17); want.setDate(want.getDate() + 2);
+  const changed = bulk([ahead], ["ah"], "snooze", 2, { now: NOW }); assert.equal(Date.parse(changed[0].due), +want);
   assert.equal(bulk(items, ["c"], "area", "home")[0].domain, "home");
   assert.equal(makeView({ name: "Work", view: "context" }).view, "context");
 });
@@ -575,8 +577,12 @@ test("the secure backend: no plaintext over a sealed record while locked, failed
   assert.equal(inner.list().some((e) => e.key === "o"), false);
   const bad = memoryBackend(); bad.put("q", rec({ id: "q", type: "sleep", domain: "health", private: true, extra: { more: "z".repeat(13000) } }));
   const sb2 = secureBackend(bad); sb2.enable(true);
-  await assert.rejects(sb2.unlock(await unlockKeyring(keyring, "correct horse battery staple")));
-  assert.equal(sb2.isUnlocked(), false);
+  // an old private record too big to seal doesn't block unlocking: it's left as it is and reported
+  await sb2.unlock(await unlockKeyring(keyring, "correct horse battery staple"));
+  assert.equal(sb2.isUnlocked(), true); assert.match(sb2.failures()[0].error, /too long to encrypt/);
+  // locking straight after a save waits for its seal (nothing lost, nothing left in memory)
+  sb2.put("late", rec({ id: "late", type: "sleep", domain: "health", private: true, value: 8 })); await sb2.lockWhenWritten();
+  assert.ok(bad.list().find((e) => e.key === "late").value._enc); assert.equal(sb2.isUnlocked(), false);
 });
 
 test("automations: each occurrence fires once, added-record rules have a watermark", () => {
@@ -640,7 +646,7 @@ test("second review: travel over midnight, snooze to tomorrow, tomorrow's search
   const parts = tb2([late]).filter((b) => b.title.startsWith("Travel from"));
   assert.deepEqual(parts.map((b) => [b.start_min, b.end_min]), [[1410, 1440], [0, 30]]);
   const far = rec({ id: "f", title: "Far", due: new Date(2026, 11, 20, 9).toISOString() });
-  assert.equal(new Date(bulk([far], ["f"], "snoozeTo", 1)[0].due).getDate(), 1, "Tomorrow means tomorrow, not the day after its deadline");
+  assert.equal(new Date(bulk([far], ["f"], "snoozeTo", 1, { now: NOW })[0].due).toDateString(), new Date(2026, 11, 1).toDateString(), "Tomorrow means tomorrow, not the day after its deadline");
   const today = rec({ id: "t", title: "Today", due: new Date(2026, 10, 30, 18).toISOString() }), tom = rec({ id: "m", title: "Tom", due: new Date(2026, 11, 1, 10).toISOString() });
   assert.deepEqual(search("tasks due tomorrow", [today, tom], { now: NOW }).items.map((r) => r.id), ["m"]);
   const planned = rec({ id: "p", title: "Planned", due: new Date(2026, 11, 10).toISOString(), extra: { block: { day: dayKey(new Date(2026, 11, 1)), start: 600, end: 660 } } });

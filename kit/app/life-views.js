@@ -272,7 +272,9 @@ async function renderInbox({ view, ctx }) {
   const file = async (id, domain) => {
     if (!ctx.perms()[domain]?.on) { if (!(await consent(ctx, domain))) return false; const p = ctx.settings().perms || {}; ctx.saveSettings({ perms: { ...p, [domain]: { ai: !domainOf(domain).sensitive, share: false, ...(p[domain] || {}), on: true } } }); }
     const r = ctx.repo.get(id), p = parseCapture(r.notes || r.title, { now: new Date() });
-    try { ctx.repo.save({ ...r, domain, status: "todo", type: p?.domain === domain ? p.type : r.type }, { what: `filed in ${domainOf(domain).label}` }); return true; } catch (x) { ctx.say(x.message); return false; }
+    // filed as an appointment or event, the captured time goes back to its start (so it reserves its time)
+    const type = p?.domain === domain ? p.type : r.type, timed = typeOf(type).kind === "temporal";
+    try { ctx.repo.save({ ...r, domain, status: "todo", type, ...(timed && !r.start && (r.due || p?.start) ? { start: p?.start || r.due, due: null } : {}) }, { what: `filed in ${domainOf(domain).label}` }); return true; } catch (x) { ctx.say(x.message); return false; }
   };
   view.querySelectorAll("[data-file]").forEach((b) => b.addEventListener("click", async () => { if (await file(b.closest("[data-id]").dataset.id, b.dataset.file)) { haptic("success"); ctx.rerender(); } }));
   view.querySelectorAll("[data-move]").forEach((s) => s.addEventListener("change", async () => { if (!s.value) return; if (await file(s.closest("[data-id]").dataset.id, s.value)) { haptic("success"); ctx.rerender(); } }));

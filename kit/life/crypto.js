@@ -85,7 +85,9 @@ export async function areaKey(session, area) {
 export async function changePassphrase(session, pass, { iterations = ITER } = {}) {
   if (String(pass || "").length < 12) throw new Error("Use at least 12 characters.");
   const salt = rand(16);
-  session.kr = { ...session.kr, salt: b64(salt), iter: iterations, master: await wrapRaw(await kek(pass, salt, iterations), session.masterRaw, "master") };
+  const master = await wrapRaw(await kek(pass, salt, iterations), session.masterRaw, "master");
+  // the keyring as it is now, after the wait (an area shredded meanwhile stays shredded)
+  session.kr = { ...session.kr, salt: b64(salt), iter: iterations, master };
   return session.kr;
 }
 /** crypto-shredding: the area's key goes from the keyring, so its records can never be decrypted again */
@@ -116,13 +118,15 @@ export const isSealed = (v) => Boolean(v && v._enc && v._enc.ct);
  */
 export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) } = {}) {
   let session = null, enabled = false, failed = new Map();
+  const tooBig = new Map(); // key → title of a private record still in plain text because it's too big to seal
   const open = new Map(), pending = new Set();
   // every write to a key gets a number; a seal that finishes after a newer write (or a delete) is dropped
   const latest = new Map(), bump = (key) => { const n = (latest.get(key) || 0) + 1; latest.set(key, n); return n; };
   // a background seal that fails keeps its plaintext here (in memory only) and is retried by flush(); never unhandled
   const write = (key, value) => {
-    const n = bump(key);
-    const p = sealRecord(session, value).then((x) => { if (latest.get(key) !== n) return; inner.put(key, x); failed.delete(key); }, (e) => { if (latest.get(key) === n) failed.set(key, { value, error: e }); });
+    const n = bump(key), s = session;
+    // a failure after the session has ended (locked) isn't kept: nothing private stays in memory once locked
+    const p = sealRecord(s, value).then((x) => { if (latest.get(key) !== n) return; inner.put(key, x); failed.delete(key); }, (e) => { if (latest.get(key) === n && session === s) failed.set(key, { value, error: e }); });
     pending.add(p); p.then(() => pending.delete(p)); return p;
   };
   const sealedEntries = () => inner.list().filter((e) => isSealed(e.value));
@@ -142,14 +146,15 @@ export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) }
         open.set(key, value); write(key, value);
       } else { bump(key); open.delete(key); failed.delete(key); inner.put(key, value); }
     },
-    del(key) { bump(key); open.delete(key); failed.delete(key); inner.del(key); },
+    del(key) { bump(key); open.delete(key); failed.delete(key); tooBig.delete(key); inner.del(key); },
     async unlock(s) {
       const opened = new Map();
       try {
         for (const e of sealedEntries()) { try { opened.set(e.key, await openRecord(s, e.value)); } catch { /* its area was shredded: unreadable by design */ } }
         // anything private still in plain text (from before encryption was on) is encrypted now
         const plain = inner.list().filter((e) => !isSealed(e.value) && e.value?.id && shouldSeal(e.value));
-        for (const e of plain) { const x = await sealRecord(s, e.value); inner.put(e.key, x); opened.set(e.key, e.value); }
+        // one too big to seal (from before encryption, or another device) is left as it is and reported, never blocks unlocking
+        for (const e of plain) { if (tooBigToSeal(e.value)) { tooBig.set(e.key, e.value.title || e.key); continue; } const x = await sealRecord(s, e.value); inner.put(e.key, x); opened.set(e.key, e.value); }
       } catch (e) { lockSession(s); throw e; } // nothing half-open: no session, no plaintext kept
       session = s; enabled = true; open.clear(); for (const [k, v] of opened) open.set(k, v);
       return open.size;
@@ -164,7 +169,9 @@ export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) }
       if (session) for (const [k, f] of [...failed]) await write(k, f.value);
       return failed.size;
     },
-    failures: () => [...failed].map(([key, f]) => ({ key, error: String(f.error?.message || f.error) })),
+    failures: () => [...[...failed].map(([key, f]) => ({ key, error: String(f.error?.message || f.error) })), ...[...tooBig].map(([key, title]) => ({ key, error: `“${title}” is too long to encrypt: shorten its notes` }))],
+    /** wait for seals in flight, then lock (so a save just made isn't lost by locking straight after it) */
+    async lockWhenWritten() { await Promise.all([...pending]); this.lock(); },
     session: () => session,
   };
 }

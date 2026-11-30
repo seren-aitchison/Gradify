@@ -110,7 +110,7 @@ export function search(query, records, { now = new Date(), kind = null } = {}) {
 }
 
 /** the same change to many records, returned (nothing saved here) */
-export function bulk(records, ids, op, value) {
+export function bulk(records, ids, op, value, { now = Date.now() } = {}) {
   const set = new Set(ids);
   return records.filter((r) => set.has(r.id)).map((r) => {
     switch (op) {
@@ -122,8 +122,8 @@ export function bulk(records, ids, op, value) {
       case "tag": return { ...r, tags: [...new Set([...r.tags, String(value).toLowerCase()])] };
       // n days from today, or from its due date if that's still ahead (an overdue task must not stay overdue)
       // to a day counted from today (the "Tomorrow" and "Next week" buttons), keeping its time of day
-      case "snoozeTo": { const due = dueOf(r) ? new Date(dueOf(r)) : null, d = new Date(); d.setDate(d.getDate() + (Number(value) || 1)); if (due) d.setHours(due.getHours(), due.getMinutes(), 0, 0); else d.setHours(17, 0, 0, 0); return { ...r, due: d.toISOString(), cutoff: r.cutoff ? d.toISOString() : null }; }
-      case "snooze": { const due = dueOf(r) ? new Date(dueOf(r)) : null, base = due && +due > Date.now() ? due : new Date(); if (due && base !== due) base.setHours(due.getHours(), due.getMinutes(), 0, 0); base.setDate(base.getDate() + (Number(value) || 1)); return { ...r, due: base.toISOString(), cutoff: r.cutoff ? base.toISOString() : null }; }
+      case "snoozeTo": { const due = dueOf(r) ? new Date(dueOf(r)) : null, d = new Date(now); d.setDate(d.getDate() + (Number(value) || 1)); if (due) d.setHours(due.getHours(), due.getMinutes(), 0, 0); else d.setHours(17, 0, 0, 0); return { ...r, due: d.toISOString(), cutoff: r.cutoff ? d.toISOString() : null }; }
+      case "snooze": { const due = dueOf(r) ? new Date(dueOf(r)) : null, base = due && +due > +new Date(now) ? due : new Date(now); if (due && base !== due) base.setHours(due.getHours(), due.getMinutes(), 0, 0); base.setDate(base.getDate() + (Number(value) || 1)); return { ...r, due: base.toISOString(), cutoff: r.cutoff ? base.toISOString() : null }; }
       default: return r;
     }
   });

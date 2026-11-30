@@ -35,32 +35,42 @@ const icsDate = (v, tz = null) => {
 export function addMonths(date, n) { const d = new Date(date), day = d.getDate(); d.setDate(1); d.setMonth(d.getMonth() + n); d.setDate(Math.min(day, new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate())); return d; }
 const BYDAY = { SU: 0, MO: 1, TU: 2, WE: 3, TH: 4, FR: 5, SA: 6 };
 /** the start times of a repeating event (RRULE: DAILY/WEEKLY/MONTHLY/YEARLY, INTERVAL, COUNT, UNTIL, BYDAY), bounded */
-function occurrences(start, rule, { horizonDays = 365, max = 100 } = {}) {
+/**
+ * The start times of a repeating event (RRULE: DAILY/WEEKLY/MONTHLY/YEARLY, INTERVAL, COUNT, UNTIL, BYDAY), bounded.
+ * utc: the dates are "floating" wall times held in UTC fields (so this device's own clock changes can't move them);
+ * then UNTIL is left to the caller, which applies it after converting each one to its real zone.
+ */
+function occurrences(start, rule, { horizonDays = 365, max = 100, utc = false } = {}) {
   const r = Object.fromEntries(String(rule).split(";").map((x) => x.split("=")));
-  const every = Math.max(1, Number(r.INTERVAL) || 1), count = Number(r.COUNT) || Infinity, until = r.UNTIL ? icsDate(r.UNTIL) : null;
+  const day = (d) => (utc ? d.getUTCDay() : d.getDay()), addDays = (d, n) => { const x = new Date(d); if (utc) x.setUTCDate(x.getUTCDate() + n); else x.setDate(x.getDate() + n); return x; };
+  const months = (d, n) => { if (!utc) return addMonths(d, n); const x = new Date(d), dd = x.getUTCDate(); x.setUTCDate(1); x.setUTCMonth(x.getUTCMonth() + n); x.setUTCDate(Math.min(dd, new Date(Date.UTC(x.getUTCFullYear(), x.getUTCMonth() + 1, 0)).getUTCDate())); return x; };
+  const every = Math.max(1, Number(r.INTERVAL) || 1), count = Number(r.COUNT) || Infinity, until = r.UNTIL && !utc ? icsDate(r.UNTIL) : null;
   // the rule's own instances (COUNT counts these); exclusions are applied afterwards by the caller
-  const stop = Math.min(+start + horizonDays * 864e5, until ? +until : Infinity), skip = new Set(), out = [];
+  const stop = Math.min(+start + horizonDays * 864e5, until ? +until : Infinity), out = [];
   const days = r.BYDAY ? r.BYDAY.split(",").map((x) => BYDAY[x.slice(-2)]).filter((x) => x != null) : null;
   for (let i = 0, cur = new Date(start); out.length < Math.min(count, max) && +cur <= stop && i < 2000; i++) {
     if (r.FREQ === "WEEKLY" && days) {
       // each week of the cycle: every listed weekday at the event's time
-      for (const wd of days.sort((a, b) => ((a - start.getDay() + 7) % 7) - ((b - start.getDay() + 7) % 7))) {
-        const d = new Date(cur); d.setDate(d.getDate() + ((wd - cur.getDay() + 7) % 7));
-        if (+d >= +start && +d <= stop && !skip.has(+d) && out.length < Math.min(count, max)) out.push(d);
+      for (const wd of [...days].sort((a, b) => ((a - day(start) + 7) % 7) - ((b - day(start) + 7) % 7))) {
+        const d = addDays(cur, (wd - day(cur) + 7) % 7);
+        if (+d >= +start && +d <= stop && out.length < Math.min(count, max)) out.push(d);
       }
-      cur = new Date(cur); cur.setDate(cur.getDate() + 7 * every); continue;
+      cur = addDays(cur, 7 * every); continue;
     }
-    if (!skip.has(+cur)) out.push(new Date(cur));
-    if (r.FREQ === "DAILY") { cur = new Date(cur); cur.setDate(cur.getDate() + every); }
-    else if (r.FREQ === "WEEKLY") { cur = new Date(cur); cur.setDate(cur.getDate() + 7 * every); }
-    else if (r.FREQ === "MONTHLY") cur = addMonths(start, (i + 1) * every);
-    else if (r.FREQ === "YEARLY") cur = addMonths(start, 12 * (i + 1) * every);
+    out.push(new Date(cur));
+    if (r.FREQ === "DAILY") cur = addDays(cur, every);
+    else if (r.FREQ === "WEEKLY") cur = addDays(cur, 7 * every);
+    else if (r.FREQ === "MONTHLY") cur = months(start, (i + 1) * every);
+    else if (r.FREQ === "YEARLY") cur = months(start, 12 * (i + 1) * every);
     else break;
   }
   return out.length ? out : [start];
 }
 /** a floating wall-clock date (device-local fields) read as that wall time in a named zone */
-const wallIn = (d, tz) => { const p = (n) => String(n).padStart(2, "0"); return icsDate(`${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}T${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}`, tz); };
+/** a floating wall time (held in UTC fields) read as that wall time in a named zone */
+const wallIn = (d, tz) => { const p = (n) => String(n).padStart(2, "0"); return icsDate(`${d.getUTCFullYear()}${p(d.getUTCMonth() + 1)}${p(d.getUTCDate())}T${p(d.getUTCHours())}${p(d.getUTCMinutes())}${p(d.getUTCSeconds())}`, tz); };
+/** an iCalendar local date-time as a floating wall time in UTC fields */
+const floating = (v) => { const m = String(v || "").match(/(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2})(\d{2})?)?/); return m ? new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0), +(m[6] || 0))) : null; };
 const icsText = (v) => String(v || "").replace(/\\n/g, " ").replace(/\\([,;\\])/g, "$1").trim();
 
 export function parseIcs(text, { limit = 2000 } = {}) {
@@ -74,8 +84,9 @@ export function parseIcs(text, { limit = 2000 } = {}) {
     const ex = [...body.matchAll(/^EXDATE((?:;[^:\n]*)?):(.*)$/gm)].flatMap((m) => m[2].split(",").map((v) => icsDate(v, (m[1].match(/TZID=([^;:]+)/) || [])[1]))).filter(Boolean);
     // a repeat in a named zone is expanded in that zone's wall time (09:00 New York stays 09:00 across DST), then each
     // occurrence is resolved on its own; exclusions come after the rule's COUNT
-    const tz0 = tzOf("DTSTART"), wall0 = tz0 ? icsDate(get("DTSTART"), null) : null;
-    const series = get("RRULE") ? (tz0 && wall0 ? occurrences(wall0, get("RRULE")).map((d) => wallIn(d, tz0)) : occurrences(start, get("RRULE"))) : [start];
+    const tz0 = tzOf("DTSTART"), wall0 = tz0 ? floating(get("DTSTART")) : null, rule = get("RRULE");
+    const untilAt = rule && /UNTIL=([^;]+)/.test(rule) ? icsDate(rule.match(/UNTIL=([^;]+)/)[1], tz0) : null;
+    const series = rule ? (tz0 && wall0 ? occurrences(wall0, rule, { utc: true }).map((d) => wallIn(d, tz0)).filter((d) => !untilAt || +d <= +untilAt) : occurrences(start, rule)) : [start];
     const skip = new Set(ex.map((d) => +d)), starts = series.filter((d) => !skip.has(+d));
     if (!starts.length) continue;
     for (const st of starts) {

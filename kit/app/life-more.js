@@ -151,6 +151,7 @@ function renderFuture({ view, ctx }) {
 }
 
 // ---------- seasons and modes ----------
+const x0 = (r) => (r.start ? Date.parse(r.start) : null);
 function renderSeasons({ view, ctx }) {
   const cur = currentSeason(ctx.records(), new Date()), s = ctx.settings();
   view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Life seasons", kickerIcon: "leaf", title: cur.label, sub: `${esc(cur.blurb)}${cur.rec?.end ? `, until ${esc(when(cur.rec.end, { time: false }))}` : ""}.` })}
@@ -161,7 +162,10 @@ function renderSeasons({ view, ctx }) {
     const st = Date.parse(`${f.get("start")}T00:00`), en = f.get("end") ? Date.parse(`${f.get("end")}T23:59`) : null;
     if (!SEASONS[k] || !Number.isFinite(st) || (en != null && !(en > st))) { ctx.say("Give the season a start date, and an end after it (or no end)."); haptic("warn"); return; }
     // the current season runs until the new one starts (no gap); one scheduled for later than that is left alone
-    for (const r of ctx.repo.all().filter((x) => x.type === "season" && !x.archived && (!x.end || Date.parse(x.end) >= st) && (!x.start || Date.parse(x.start) < st))) ctx.repo.save({ ...r, end: new Date(st - 6e4).toISOString() }, { what: "season ended" }); ctx.repo.save({ type: "season", domain: "goals", title: SEASONS[k].label, start: new Date(`${f.get("start")}T00:00`).toISOString(), end: f.get("end") ? new Date(`${f.get("end")}T23:59`).toISOString() : null, extra: { season: k } }); haptic("success"); ctx.rerender(); });
+    for (const r of ctx.repo.all().filter((x) => x.type === "season" && !x.archived && (!x.end || Date.parse(x.end) >= st) && (!x.start || Date.parse(x.start) <= st))) {
+      // one that starts at the same moment is replaced; an earlier one ends just before the new one
+      if (x0(r) === st) ctx.repo.archive(r.id); else ctx.repo.save({ ...r, end: new Date(st - 6e4).toISOString() }, { what: "season ended" });
+    } ctx.repo.save({ type: "season", domain: "goals", title: SEASONS[k].label, start: new Date(`${f.get("start")}T00:00`).toISOString(), end: f.get("end") ? new Date(`${f.get("end")}T23:59`).toISOString() : null, extra: { season: k } }); haptic("success"); ctx.rerender(); });
   view.querySelectorAll("[data-mode]").forEach((b) => b.addEventListener("click", () => { ctx.saveSettings({ mode: b.dataset.mode }); haptic("select"); if (b.dataset.mode === "focus") location.hash = "#/focus"; else ctx.rerender(); }));
 }
 

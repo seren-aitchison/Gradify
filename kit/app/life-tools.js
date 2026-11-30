@@ -15,6 +15,7 @@ import { openModal, confirmDestructive } from "../ui/overlay.js";
 import { domainOf } from "../life/domains.js";
 import { permsOf } from "../life/privacy.js";
 import { makeRule } from "../life/automation.js";
+import { makeRecord } from "../life/model.js";
 import { taskView, TASK_VIEWS, search, SEARCH_KINDS, bulk, makeView, CONTEXTS } from "../life/views.js";
 import { timeByArea, plannedVsActual, completion, money, wellbeing, busyWeeks, goalIntelligence, habitIntelligence, household, patterns } from "../life/analytics.js";
 import { notices, toIcs, notifyPrefs } from "../life/notices.js";
@@ -140,7 +141,7 @@ async function renderTasks({ view, ctx }, which) {
     if (op === "schedule") { await ctx.schedule(sel().map((id) => ctx.repo.get(id)).filter(Boolean)); selected.clear(); return ctx.rerender(); }
     const before = sel().map((id) => ctx.repo.get(id)).filter(Boolean);
     // done goes the one way every screen does it (a repeating task moves on to its next date)
-    if (op === "done") { for (const r of before) if (r.status !== "done") complete(ctx, r, { what: "bulk: done" }); }
+    if (op === "done") { for (const r of before) if (r.status !== "done") complete(ctx, r, { what: "bulk: done", onlyDone: true }); }
     else for (const r of bulk(before, sel(), op, v)) ctx.repo.save(r, { what: `bulk: ${op}` });
     haptic("success"); ctx.say(`Changed ${before.length}.`, { undo: () => { for (const r of before) ctx.repo.save(r, { what: "undid bulk change" }); ctx.rerender(); } });
     selected.clear(); ctx.rerender();
@@ -167,7 +168,7 @@ function wireSwipe(view, ctx) {
       clearTimeout(hold); if (x0 == null) return; const dx = e.clientX - x0; x0 = null; li.style.transform = "";
       const r = ctx.repo.get(li.dataset.id); if (!r || Math.abs(dx) < 80) return;
       const before = { ...r };
-      if (dx > 0) { if (r.status !== "done") complete(ctx, r); haptic("complete"); ctx.say(`Done: ${r.title}`, { undo: () => { ctx.repo.save(before); ctx.rerender(); } }); }
+      if (dx > 0) { if (r.status !== "done") complete(ctx, r, { onlyDone: true }); haptic("complete"); ctx.say(`Done: ${r.title}`, { undo: () => { ctx.repo.save(before); ctx.rerender(); } }); }
       else { ctx.repo.save(bulk([r], [r.id], "snoozeTo", 1)[0], { what: "snoozed" }); haptic("tap"); ctx.say(`Snoozed to tomorrow: ${r.title}`, { undo: () => { ctx.repo.save(before); ctx.rerender(); } }); }
       ctx.rerender();
     };
@@ -332,7 +333,12 @@ async function renderSecurity({ view, ctx }) {
   view.querySelector("#sc-bio-off")?.addEventListener("click", async () => { if (await bioCheck(ctx)) { ctx.saveSettings({ bioLock: null }); ctx.rerender(); } });
   view.querySelector("#sc-out-others")?.addEventListener("click", async () => { const { error } = await auth.signOut({ scope: "others" }).catch((x) => ({ error: x })); ctx.say(error ? "Couldn't reach the server. Try again when you're online." : "Signed out of every other device."); haptic(error ? "warn" : "success"); });
   view.querySelector("#sc-out-all")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Sign out everywhere?", body: "Every device, including this one. Anything not yet synced on other devices waits there until they sign in again.", confirm: "Sign out everywhere" }))) return; // as the normal sign-out: once Life is safely in the account, this browser forgets its copy
-    try { const st = await import("../data/learner-state.js"); await st.syncNow(); if (!st.pendingOf("life")) st.forgetLocal("life"); } catch { /* sign out regardless */ }
+    try {
+      const st = await import("../data/learner-state.js"); await st.syncNow();
+      const left = st.pendingOf("life");
+      if (left && !(await confirmDestructive({ title: "Remove unsynced Life changes too?", body: `${left} Life change${left === 1 ? " hasn't" : "s haven't"} reached your account yet. Signing out removes ${left === 1 ? "it" : "them"} from this browser.`, confirm: "Sign out and remove" }))) return;
+      st.forgetLocal("life");
+    } catch { ctx.say("Couldn't clear Life from this browser, so you're still signed in. Try again."); return; }
     await auth.signOut({ scope: "global" }).catch(() => {}); location.href = "index.html"; });
   view.querySelector("#sc-mfa-on")?.addEventListener("click", async () => {
     const box = view.querySelector("#sc-mfa");
@@ -349,7 +355,9 @@ async function renderSecurity({ view, ctx }) {
       const b = JSON.parse(await f.text()); if (b.format !== "gradify-life/1" || !Array.isArray(b.records)) throw new Error("That isn't a Gradify Life export.");
       // consent first: records for a sensitive area the learner declines are never written
       const perms = b.permissions ? permsOf(b.permissions) : null, mine = ctx.settings().perms || {}, declined = new Set();
-      const sens = new Set(b.records.map((r) => r?.domain).filter((d) => domainOf(d)?.sensitive && !mine[d]?.on));
+      // each record as it would be saved (a sleep record with no area is Health), so consent is asked about the real area
+      b.records = b.records.filter((r) => r && typeof r === "object").map((r) => makeRecord(r));
+      const sens = new Set(b.records.map((r) => r.domain).filter((d) => domainOf(d)?.sensitive && !mine[d]?.on));
       for (const d of sens) if (!(await consent(ctx, d))) { declined.add(d); if (perms?.[d]) perms[d] = { ...perms[d], on: false }; }
       let added = 0, kept = 0;
       for (const r of b.records.filter((x) => x && !declined.has(x.domain))) { const cur = ctx.repo.get(r.id); if (cur && cur.updated >= r.updated) { kept++; continue; } try { ctx.repo.save(r, { who: "import", what: "restored" }); added++; } catch { kept++; } }

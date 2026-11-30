@@ -47,7 +47,8 @@ function secureLayer() {
 }
 /** lock private records now (the panic lock, and after being idle) */
 export function lockLife() {
-  if (secure?.isUnlocked()) { secure.lock(); dispatchEvent(new CustomEvent("life-locked")); }
+  // seals already under way finish first (so a save just made isn't lost), then the keys go
+  if (secure?.isUnlocked()) { secure.lockWhenWritten().then(() => dispatchEvent(new CustomEvent("life-locked"))); }
   bio.ok = false;
   // notices may name private records: they go from the notification centre with the lock
   import("./inbox-feed.js").then((m) => m.setLifeLive([])).catch(() => {});
@@ -81,9 +82,14 @@ export function lifeContext({ store, toast, rerender }) {
     const travel = travelBlocks(records()).filter((b) => b.day >= from && b.day <= to);
     // timed Life events are busy too (they aren't plan rows): worked out here, never saved
     const events = records().filter((r) => r.kind === "temporal" && r.start && !r.archived && r.status !== "done").flatMap((r) => {
-      const s = new Date(r.start), e = new Date(r.end ? Date.parse(r.end) : +s + (r.mins || 60) * 6e4), day = dayKey(s);
-      if (day < from || day > to) return [];
-      return [{ id: `event-${r.id}`, day, start_min: s.getHours() * 60 + s.getMinutes(), end_min: dayKey(e) === day ? e.getHours() * 60 + e.getMinutes() : 1440, title: r.title, cal: "life-event", virtual: true }];
+      // one busy interval for each local day the event covers (23:30–09:30 is two)
+      const s = new Date(r.start), e = new Date(r.end ? Date.parse(r.end) : +s + (r.mins || 60) * 6e4), out = [];
+      for (let a = new Date(s), part = 0; +a < +e && part < 14; part++) {
+        const mid = new Date(a); mid.setHours(24, 0, 0, 0); const b = new Date(Math.min(+e, +mid)), day = dayKey(a);
+        if (day >= from && day <= to) out.push({ id: `event-${r.id}${part ? `-${part}` : ""}`, day, start_min: a.getHours() * 60 + a.getMinutes(), end_min: +b === +mid ? 1440 : b.getHours() * 60 + b.getMinutes(), title: r.title, cal: "life-event", virtual: true });
+        a = b;
+      }
+      return out;
     });
     try { return [...(await store.listBlocks(from, to)), ...travel, ...events]; } catch (e) { if (strict) throw e; return [...travel, ...events]; }
   }
@@ -308,9 +314,11 @@ export function addDialog(ctx, { domain = "time", type } = {}) {
  * time and moves to its next date; anything else becomes done. `extra` adds fields (Focus's actual minutes). Returns the
  * saved record and whether it's now done.
  */
-export function complete(ctx, r, { extra = {}, what } = {}) {
+export function complete(ctx, r, { extra = {}, what, onlyDone = false } = {}) {
   const keptToday = (r.log || []).some((l) => l.done && localDay(l.at) === localDay(Date.now()));
   const done = r.type === "habit" ? !keptToday : r.status !== "done";
+  // "Done" from bulk or a swipe only ever completes: a habit already kept today stays kept
+  if (onlyDone && !done) return { saved: r, done: true };
   let saved;
   if (r.type === "habit") { const at = new Date().toISOString(), today = localDay(at); const log = (r.log || []).filter((l) => localDay(l.at) !== today); saved = ctx.repo.save({ ...r, log: done ? [...log, { at, done: true }] : log, extra: { ...r.extra, ...extra } }, { what: what || (done ? "kept" : "unkept") }); }
   else if (r.recur && done) { const day = r.extra?.recurDay || (r.due ? new Date(r.due).getDate() : null); saved = ctx.repo.save({ ...r, log: [...(r.log || []), { at: new Date().toISOString(), done: true }], due: nextDue(r), status: "todo", extra: { ...r.extra, ...extra, blockId: null, block: null, ...(day ? { recurDay: day } : {}) } }, { what: what || "done, next one set" }); }

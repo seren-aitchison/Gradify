@@ -27,7 +27,7 @@ create table public.life_space_items (
   space_id uuid not null references public.life_spaces (id) on delete cascade,
   id text not null check (length(id) between 1 and 64),
   -- an object with a title (and, if present, a true/false done): what the app draws
-  value jsonb not null check (octet_length(value::text) <= 16384 and jsonb_typeof(value) = 'object' and jsonb_typeof(value -> 'title') = 'string' and length(value ->> 'title') between 1 and 200 and (not (value ? 'done') or jsonb_typeof(value -> 'done') = 'boolean')),
+  value jsonb not null check (octet_length(value::text) <= 16384 and jsonb_typeof(value) = 'object' and value ? 'title' and jsonb_typeof(value -> 'title') = 'string' and length(value ->> 'title') between 1 and 200 and (not (value ? 'done') or jsonb_typeof(value -> 'done') = 'boolean')),
   updated_at timestamptz not null default now(),
   -- nullable so deleting a member's account can clear their name from what they changed (the item stays)
   updated_by uuid default auth.uid() references auth.users (id) on delete set null,
@@ -92,7 +92,8 @@ create policy "spaces: owner changes" on public.life_spaces for update to authen
 create policy "spaces: owner deletes" on public.life_spaces for delete to authenticated using (owner = auth.uid());
 
 create policy "members: see each other" on public.life_space_members for select to authenticated using (public.is_life_member(space_id));
-create policy "members: leave, or owner removes" on public.life_space_members for delete to authenticated using ((user_id = auth.uid() and role <> 'owner') or (public.is_life_owner(space_id) and role <> 'owner'));
+-- members only leave themselves; the owner removes someone with remove_life_member(), which also changes the invite code
+create policy "members: leave" on public.life_space_members for delete to authenticated using (user_id = auth.uid() and role <> 'owner');
 
 create policy "items: members read" on public.life_space_items for select to authenticated using (public.is_life_member(space_id));
 create policy "items: members add" on public.life_space_items for insert to authenticated with check (public.is_life_member(space_id));

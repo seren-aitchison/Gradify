@@ -135,7 +135,7 @@ export function createRepo(backend, { now = () => Date.now(), historyCap = 300 }
     let value = { at, n, key, ...entry, before: slim(entry.before) };
     // one history entry must fit the account's 16 KB per-entry limit (or it would hold up syncing): a big copy is
     // replaced by a marked stub, which rollback refuses rather than deleting the record
-    if (JSON.stringify(value).length > 14000) value = { ...value, before: value.before ? { id: value.before.id, title: String(value.before.title || "").slice(0, 200), domain: value.before.domain, truncated: true } : null };
+    if (new TextEncoder().encode(JSON.stringify(value)).length > 14000) value = { ...value, before: value.before ? { id: value.before.id, title: String(value.before.title || "").slice(0, 200), domain: value.before.domain, truncated: true } : null };
     backend.put(key, value);
     const all = backend.list().filter((e) => String(e.key).startsWith("_h"));
     if (all.length > historyCap) all.map((e) => e.value).sort((a, b) => a.at.localeCompare(b.at)).slice(0, all.length - historyCap).forEach((v) => backend.del(v.key));

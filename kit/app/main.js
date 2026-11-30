@@ -291,6 +291,7 @@ function decorate(root) {
 async function route() {
   // every navigation gets a number: work started for an earlier screen (a slow Life render) checks it before writing
   globalThis.__gradifyRoute = (globalThis.__gradifyRoute || 0) + 1;
+  const nav = globalThis.__gradifyRoute;
   // #/name/arg/…: each view gets its first argument, and any further parts of the route (#/goal/edit/<id>)
   // a query after the route (#/new?x=1) is not part of it
   const [name, arg, ...more] = (location.hash.replace(/^#\/?/, "").split("?")[0] || "today").split("/");
@@ -314,7 +315,7 @@ async function route() {
   if (view.querySelector("#google, #save-google")) authProviders().then((p) => { if (!p.google) view.querySelectorAll("#google, #save-google").forEach((b) => { b.hidden = true; }); });
   view.focus({ preventScroll: true });
   // "q" (capture into Life) from another screen: focus the capture box once this route has finished, if it's still the one asked for
-  if (globalThis.__lifeFocusCapture && globalThis.__lifeFocusCapture === location.hash.split("?")[0]) { globalThis.__lifeFocusCapture = null; view.querySelector(".l-cap input")?.focus(); }
+  if (nav === globalThis.__gradifyRoute && globalThis.__lifeFocusCapture && globalThis.__lifeFocusCapture === location.hash.split("?")[0]) { globalThis.__lifeFocusCapture = null; view.querySelector(".l-cap input")?.focus(); }
   scrollTo(0, 0);
 }
 
@@ -2001,7 +2002,14 @@ async function renderAccount() {
     clearSearchMemory(); clearDrafts(); clearPathways(); clearInbox();
     // Gradify Life is the most personal part: once it's safely in the account, this browser forgets its copy (if
     // anything couldn't sync yet, the copy stays rather than lose it)
-    try { const st = await import("../data/learner-state.js"); await st.syncNow(); if (!st.pendingOf("life")) st.forgetLocal("life"); } catch { /* sign out regardless */ }
+    // the next person on this browser must never see this learner's Life: once synced it's forgotten here; changes that
+    // couldn't sync are named, and signing out removes them (or stay signed in to keep them); a failed clear stops sign-out
+    try {
+      const st = await import("../data/learner-state.js"); await st.syncNow();
+      const left = st.pendingOf("life");
+      if (left && !(await confirmDestructive({ title: "Sign out and remove unsynced Life changes?", body: `${left} Life change${left === 1 ? " hasn't" : "s haven't"} reached your account yet (you may be offline). Signing out removes ${left === 1 ? "it" : "them"} from this browser, so nobody else using it can see ${left === 1 ? "it" : "them"}. Stay signed in to keep ${left === 1 ? "it" : "them"} until ${left === 1 ? "it syncs" : "they sync"}.`, confirm: "Sign out and remove" }))) return;
+      st.forgetLocal("life");
+    } catch { toast(esc("Couldn't clear Life from this browser, so you're still signed in. Try again.")); return; }
     await store.signOut(); location.reload();
   });
 }
