@@ -38,7 +38,7 @@ function linkOptions() {
 }
 
 // rebuild state outlives one calendar: a rebuild in progress, or a recovery still to finish, holds across visits to Plan
-const REBUILD = { busy: 0, retry: null, owner: null };
+const REBUILD = { busy: 0, retry: null, owner: null, retryOf: null };
 
 export async function mountCalendar(host, ctx) {
   const pref = readPref(), phone = matchMedia("(max-width: 700px)").matches;
@@ -420,12 +420,16 @@ export async function mountCalendar(host, ctx) {
       // an undo running counts as busy too, so no rebuild starts until it's finished
       const restore = (then) => {
         // another rebuild (or another one's recovery) in progress: this one waits, and says so
-        if (!running && REBUILD.busy && REBUILD.owner !== me) { say("Your plan is still being rebuilt. Try again in a moment.", { key: "pc", tone: "warn" }); return Promise.resolve("failed"); }
+        // (on its own key, so this rebuild's Undo notice stays); a different rebuild's unfinished recovery goes first too
+        if (!running && ((REBUILD.busy && REBUILD.owner !== me) || (REBUILD.retry && REBUILD.retryOf !== me))) {
+          say(REBUILD.busy ? "Your plan is still being rebuilt. Try again in a moment." : "Finish putting back the other rebuild first.", { key: "pc-wait", tone: "warn", ...(REBUILD.busy ? {} : { action: { label: "Try again", run: () => REBUILD.retry?.() } }) });
+          return Promise.resolve("failed");
+        }
         return (running ||= (async () => {
         REBUILD.busy++;
         let ok = true;
-        try { await rollBack(); await then?.(); REBUILD.retry = null; }
-        catch { ok = false; REBUILD.retry = () => restore(then); say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => restore(then) } }); }
+        try { await rollBack(); await then?.(); REBUILD.retry = null; REBUILD.retryOf = null; }
+        catch { ok = false; REBUILD.retry = () => restore(then); REBUILD.retryOf = me; say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => restore(then) } }); }
         await refresh().catch(() => {});
         return ok ? undefined : "failed";
       })().finally(() => { running = null; REBUILD.busy--; }));
