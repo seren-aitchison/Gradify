@@ -2008,7 +2008,9 @@ async function renderAccount() {
       const st = await import("../data/learner-state.js"); await st.syncNow();
       const left = st.pendingOf("life");
       if (left && !(await confirmDestructive({ title: "Sign out and remove unsynced Life changes?", body: `${left} Life change${left === 1 ? " hasn't" : "s haven't"} reached your account yet (you may be offline). Signing out removes ${left === 1 ? "it" : "them"} from this browser, so nobody else using it can see ${left === 1 ? "it" : "them"}. Stay signed in to keep ${left === 1 ? "it" : "them"} until ${left === 1 ? "it syncs" : "they sync"}.`, confirm: "Sign out and remove" }))) return;
-      st.forgetLocal("life");
+      // no sync may start (or still be running) once the copy is cleared, or it could pull Life straight back in
+      const sync = await st.pauseSync();
+      try { st.forgetLocal("life"); } catch (x) { sync.resume(); throw x; }
     } catch { toast(esc("Couldn't clear Life from this browser, so you're still signed in. Try again.")); return; }
     await store.signOut(); location.reload();
   });

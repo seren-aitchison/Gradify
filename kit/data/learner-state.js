@@ -172,12 +172,21 @@ export const exportState = () => ({ device: deviceId(), entries: Object.values(l
 // ---------- the account ----------
 // signed in, the record syncs with public.learner_state: pull what changed since last time, merge, push what this
 // device changed. Until the table exists (the migration isn't applied yet) it stays on the device and says so.
-let account = null, timer = 0, busy = false;
+let account = null, timer = 0, busy = false, paused = false;
 const pendingCount = () => Object.values(load().entries).filter((e) => SYNCED.has(e.kind) && e.t > (load().pushed || 0) && e.dev === deviceId()).length;
 const setStatus = (s) => { status = { ...status, ...s }; statusListeners.forEach((f) => { try { f(status); } catch { /* */ } }); };
 export const syncStatus = () => status;
 export function onSyncStatus(f) { statusListeners.add(f); f(status); return () => statusListeners.delete(f); }
-const soon = (ms = 1500) => { clearTimeout(timer); timer = setTimeout(syncNow, ms); timer?.unref?.(); };
+const soon = (ms = 1500) => { if (paused) return; clearTimeout(timer); timer = setTimeout(syncNow, ms); timer?.unref?.(); };
+/**
+ * Stop syncing, and wait for a sync already running to finish: after this nothing can pull records back in, so a copy
+ * forgotten on sign-out stays forgotten. resume() starts again (when sign-out didn't go ahead).
+ */
+export async function pauseSync() {
+  paused = true; clearTimeout(timer); timer = 0;
+  while (inflight) await inflight.catch(() => {});
+  return { resume() { paused = false; soon(200); } };
+}
 
 export async function attachAccount(store) {
   const db = store?.db || store?.cloud?.db;
@@ -197,7 +206,7 @@ let inflight = null;
 /** sync now; if one is already running, wait for that one (so "sync, then forget" can't be overtaken by a pull) */
 export async function syncNow() {
   if (busy && inflight) return inflight;
-  if (!account) return status;
+  if (!account || paused) return status;
   inflight = doSync(); try { return await inflight; } finally { inflight = null; }
 }
 async function doSync() {

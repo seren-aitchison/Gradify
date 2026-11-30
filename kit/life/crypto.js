@@ -117,7 +117,7 @@ export const isSealed = (v) => Boolean(v && v._enc && v._enc.ct);
  * it). While locked, sealed records aren't listed at all (lockedCount() says how many there are) and can't change.
  */
 export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) } = {}) {
-  let session = null, enabled = false, failed = new Map();
+  let session = null, enabled = false, failed = new Map(), locking = false;
   const tooBig = new Map(); // key → title of a private record still in plain text because it's too big to seal
   const open = new Map(), pending = new Set();
   // every write to a key gets a number; a seal that finishes after a newer write (or a delete) is dropped
@@ -126,7 +126,7 @@ export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) }
   const write = (key, value) => {
     const n = bump(key), s = session;
     // a failure after the session has ended (locked) isn't kept: nothing private stays in memory once locked
-    const p = sealRecord(s, value).then((x) => { if (latest.get(key) !== n) return; inner.put(key, x); failed.delete(key); }, (e) => { if (latest.get(key) === n && session === s) failed.set(key, { value, error: e }); });
+    const p = sealRecord(s, value).then((x) => { if (latest.get(key) !== n) return; inner.put(key, x); failed.delete(key); tooBig.delete(key); }, (e) => { if (latest.get(key) === n && session === s) failed.set(key, { value, error: e }); });
     pending.add(p); p.then(() => pending.delete(p)); return p;
   };
   const sealedEntries = () => inner.list().filter((e) => isSealed(e.value));
@@ -142,9 +142,11 @@ export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) }
       if (isOn() && !session && sealedAt(key)) throw new Error("Unlock your private records first");
       if (isOn() && value && value.id && shouldSeal(value)) {
         if (!session) throw new Error("Unlock your private records first");
+        // locking has started: a new private change would be sealed after the keys go, so it's refused, never lost quietly
+        if (locking) throw new Error("Your private records are locking. Unlock them again to change this.");
         if (tooBigToSeal(value)) throw new Error("This private record is too long to encrypt. Shorten its notes.");
         open.set(key, value); write(key, value);
-      } else { bump(key); open.delete(key); failed.delete(key); inner.put(key, value); }
+      } else { bump(key); open.delete(key); failed.delete(key); tooBig.delete(key); inner.put(key, value); }
     },
     del(key) { bump(key); open.delete(key); failed.delete(key); tooBig.delete(key); inner.del(key); },
     async unlock(s) {
@@ -163,15 +165,31 @@ export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) }
     enable(on) { enabled = on; },
     isUnlocked: () => Boolean(session),
     lockedCount: () => (session ? 0 : sealedEntries().filter((e) => !String(e.key).startsWith("_")).length), // records, not their history
-    /** wait for every pending seal; retry any that failed; resolves with how many still couldn't be stored */
+    /** wait for every pending seal; retry any that failed; resolves with how many private records still aren't
+     *  encrypted (failed seals, and ones too long to seal, which stay in plain text until they're shortened) */
     async flush() {
-      await Promise.all([...pending]);
+      while (pending.size) await Promise.all([...pending]);
       if (session) for (const [k, f] of [...failed]) await write(k, f.value);
-      return failed.size;
+      return failed.size + tooBig.size;
     },
-    failures: () => [...[...failed].map(([key, f]) => ({ key, error: String(f.error?.message || f.error) })), ...[...tooBig].map(([key, title]) => ({ key, error: `“${title}” is too long to encrypt: shorten its notes` }))],
-    /** wait for seals in flight, then lock (so a save just made isn't lost by locking straight after it) */
-    async lockWhenWritten() { await Promise.all([...pending]); this.lock(); },
+    /** what isn't encrypted yet: kind "seal" (a change not stored at all, kept in memory) or "tooBig" (stored, in plain text) */
+    failures: () => [...[...failed].map(([key, f]) => ({ key, kind: "seal", error: String(f.error?.message || f.error) })), ...[...tooBig].map(([key, title]) => ({ key, kind: "tooBig", title, error: `“${title}” is too long to encrypt: shorten its notes` }))],
+    /**
+     * Lock once every seal in flight (including ones started while waiting) has finished, and failed ones have been
+     * retried. New private changes are refused meanwhile. Resolves with how many changes still couldn't be encrypted:
+     * those are dropped with the keys (nothing private stays in memory once locked), and the caller must say so.
+     */
+    async lockWhenWritten() {
+      if (!session) return 0;
+      locking = true;
+      try {
+        while (pending.size) await Promise.all([...pending]);
+        for (const [k, f] of [...failed]) await write(k, f.value);
+        const lost = failed.size;
+        this.lock();
+        return lost;
+      } finally { locking = false; }
+    },
     session: () => session,
   };
 }

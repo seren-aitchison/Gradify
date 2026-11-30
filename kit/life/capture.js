@@ -10,7 +10,7 @@
 // tasks, linked to the event, with a cutoff before it and a lead time that leaves room for a delay.
 // scrub() removes emails, phone numbers and keys before a line is ever sent to an AI (only if the learner allows it).
 // Pure (tests/life.test.mjs).
-import { DOMAIN_WORDS } from "./domains.js";
+import { DOMAIN_WORDS, typeOf } from "./domains.js";
 
 const DAYS = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"];
 const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
@@ -216,4 +216,16 @@ export function describeCapture(p) {
   if (!p) return "";
   const when = p.anchor ? `${new Date(p.anchor).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" })}${p.hasTime ? ` ${pad(new Date(p.anchor).getHours())}:${pad(new Date(p.anchor).getMinutes())}` : ""}` : "No date";
   return [when, p.amount != null ? `${{ USD: "$", EUR: "€" }[p.currency] || "£"}${p.amount.toFixed(2)}` : "", p.mins ? `${p.mins} min` : "", p.prerequisites.length ? `${p.prerequisites.length} thing${p.prerequisites.length === 1 ? "" : "s"} to do before it` : ""].filter(Boolean).join(" · ");
+}
+
+/**
+ * A fallback inbox task filed into an area: it takes the type its words meant there, and filed as an appointment or
+ * event, its saved time moves back to start (so it reserves that time). The saved due wins: words like "Friday" are
+ * only re-read, as of when they were captured, if nothing was saved.
+ */
+export function filed(r, domain) {
+  const p = parseCapture(r.notes || r.title, { now: new Date(r.created || Date.now()) });
+  const type = p?.domain === domain ? p.type : r.type, timed = typeOf(type).kind === "temporal";
+  const start = r.due || p?.start;
+  return { ...r, domain, status: "todo", type, ...(timed && !r.start && start ? { start, due: null } : {}) };
 }

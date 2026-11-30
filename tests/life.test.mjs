@@ -3,7 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DOMAINS, TYPES, STATUS, domainOf, isSensitive } from "../kit/life/domains.js";
 import { makeRecord, link, neighbourhood, filter, createRepo, memoryBackend, lifeBackend, KINDS } from "../kit/life/model.js";
-import { parseCapture, parseDay, parseTime, parseDuration, parseAmount, scrub, describeCapture } from "../kit/life/capture.js";
+import { parseCapture, parseDay, parseTime, parseDuration, parseAmount, scrub, describeCapture, filed } from "../kit/life/capture.js";
 import { capacity, freeWindows, findSlot, rank, planItems, toBlockRow, dayKey } from "../kit/life/schedule.js";
 import { radar, collisions, briefing, cardSummary, balance, minutesByDomain, weeklyReview, forecast, consistency, resetPlan, timeline, ask, nextBirthday, returnOpen } from "../kit/life/intel.js";
 import { evaluate, plan, makeRule, STARTER_RULES, tierOf } from "../kit/life/automation.js";
@@ -525,6 +525,15 @@ test("a return window closes at the end of its last local day, for the radar and
   assert.equal(radar([o], { now: new Date(2026, 11, 4, 9).getTime() }).some((x) => x.kind === "return"), false);
   assert.equal(returnOpen({ ...o, extra: { ...o.extra, returned: true } }, new Date(2026, 11, 2).getTime()), false);
 });
+test("filing a fallback task later keeps the time it was captured for, not a re-read of \"Friday\"", () => {
+  const thu = new Date(2026, 11, 3, 10), fri3 = new Date(2026, 11, 4, 15).toISOString();
+  const r = rec({ id: "t", type: "task", domain: "time", title: "dentist appointment", notes: "dentist appointment Friday 3pm", due: fri3, created: thu.getTime() });
+  const f = filed(r, "health");
+  assert.equal(f.type, "appointment"); assert.equal(f.start, fri3, "the saved time, though filed on a later day"); assert.equal(f.due, null);
+  const nothingSaved = filed({ ...r, due: null }, "health");
+  assert.equal(nothingSaved.start, fri3, "with nothing saved, the words are read as of when they were captured");
+  assert.equal(filed(rec({ id: "u", type: "task", domain: "time", title: "renew passport", due: fri3 }), "admin").due, fri3, "a task stays a task with its due");
+});
 test("capture finds a place in an event (and leaves times alone)", () => {
   const p = parseCapture("Dinner with Sam friday 7pm at Dishoom Kings Cross", { now: NOW });
   assert.equal(p.place, "Dishoom Kings Cross"); assert.equal(p.title, "Dinner with Sam");
@@ -590,6 +599,35 @@ test("the secure backend: no plaintext over a sealed record while locked, failed
   // locking straight after a save waits for its seal (nothing lost, nothing left in memory)
   sb2.put("late", rec({ id: "late", type: "sleep", domain: "health", private: true, value: 8 })); await sb2.lockWhenWritten();
   assert.ok(bad.list().find((e) => e.key === "late").value._enc); assert.equal(sb2.isUnlocked(), false);
+});
+
+test("the secure backend: a record too long to seal is reported as stored unencrypted, and clears once shortened", async () => {
+  const { keyring } = await createKeyring("correct horse battery staple", { iterations: 1000 });
+  const bad = memoryBackend(); bad.put("q", rec({ id: "q", title: "Long note", type: "sleep", domain: "health", private: true, extra: { more: "z".repeat(13000) } }));
+  const sb = secureBackend(bad); sb.enable(true);
+  await sb.unlock(await unlockKeyring(keyring, "correct horse battery staple"));
+  assert.deepEqual(sb.failures().map((f) => [f.kind, f.title]), [["tooBig", "Long note"]]);
+  assert.equal(await sb.flush(), 1, "a retry doesn't report it as saved");
+  sb.put("q", rec({ id: "q", title: "Long note", type: "sleep", domain: "health", private: true, notes: "short now" }));
+  assert.equal(await sb.flush(), 0); assert.equal(sb.failures().length, 0, "the warning goes once it's encrypted");
+  assert.ok(bad.list().find((e) => e.key === "q").value._enc);
+});
+
+test("the secure backend: locking refuses new private changes, retries failed seals, and says how many were lost", async () => {
+  const { keyring } = await createKeyring("correct horse battery staple", { iterations: 1000 });
+  const inner = memoryBackend(), sb = secureBackend(inner);
+  await sb.unlock(await unlockKeyring(keyring, "correct horse battery staple"));
+  // a record whose seal always fails (it can be measured once, then won't serialise again)
+  let calls = 0; const poison = { ...rec({ id: "x", type: "sleep", domain: "health", private: true }), extra: { toJSON() { if (calls++) throw new Error("boom"); return {}; } } };
+  sb.put("ok", rec({ id: "ok", type: "sleep", domain: "health", private: true, value: 7 }));
+  sb.put("x", poison);
+  const locking = sb.lockWhenWritten();
+  assert.throws(() => sb.put("new", rec({ id: "new", type: "sleep", domain: "health", private: true, value: 5 })), /locking/, "no new private change starts once locking has");
+  assert.equal(await locking, 1, "the change that couldn't be encrypted is counted, not dropped silently");
+  assert.ok(calls >= 3, "it was retried before locking");
+  assert.equal(sb.isUnlocked(), false); assert.equal(sb.failures().length, 0, "nothing private kept in memory once locked");
+  assert.ok(inner.list().find((e) => e.key === "ok").value._enc, "the good save was stored");
+  assert.equal(inner.list().some((e) => e.key === "new" || e.key === "x"), false);
 });
 
 test("automations: each occurrence fires once, added-record rules have a watermark", () => {

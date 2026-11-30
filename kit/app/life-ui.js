@@ -48,7 +48,13 @@ function secureLayer() {
 /** lock private records now (the panic lock, and after being idle) */
 export function lockLife() {
   // seals already under way finish first (so a save just made isn't lost), then the keys go
-  if (secure?.isUnlocked()) { secure.lockWhenWritten().then(() => dispatchEvent(new CustomEvent("life-locked"))); }
+  // a change that still couldn't be encrypted can't be kept once the keys go: the learner is told, never left guessing
+  if (secure?.isUnlocked()) {
+    secure.lockWhenWritten().then((lost) => {
+      if (lost) import("../ui/feedback.js").then((m) => m.toast(`Locked. ${lost} private change${lost === 1 ? "" : "s"} couldn't be encrypted, so ${lost === 1 ? "it wasn't" : "they weren't"} saved.`)).catch(() => {});
+      dispatchEvent(new CustomEvent("life-locked", { detail: { lost } }));
+    });
+  }
   bio.ok = false;
   // notices may name private records: they go from the notification centre with the lock
   import("./inbox-feed.js").then((m) => m.setLifeLive([])).catch(() => {});
@@ -152,7 +158,7 @@ export function lifeContext({ store, toast, rerender }) {
       persistKeyring(kr); sb.enable(true); saveSettings({ e2ee: true });
       // the recovery code is returned even if sealing stops partway: the next unlock seals whatever is left
       let problem = null;
-      try { const s = await unlockKeyring(kr, pass); s.onKeyring = persistKeyring; await sb.unlock(s); if (await sb.flush()) problem = "Some records couldn't be encrypted yet; Gradify will retry."; }
+      try { const s = await unlockKeyring(kr, pass); s.onKeyring = persistKeyring; await sb.unlock(s); if (await sb.flush()) problem = "Some private records aren't encrypted yet: see the notice on Life."; }
       catch (x) { problem = `Encryption is on, but sealing stopped: ${x.message}. Unlock again to finish.`; }
       armIdle(settings().lockAfter);
       return { recovery, problem };

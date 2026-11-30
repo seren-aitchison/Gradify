@@ -86,3 +86,25 @@ test("an account without the table yet: the device's copy is the record, and not
   assert.match(s.note, /isn't switched on yet/);
   assert.equal(LS.get("pin", "/x").title, "X");
 });
+
+test("sign-out: once sync is paused, a pull can't bring a forgotten Life copy back", async () => {
+  fresh();
+  const row = { kind: "life", key: "r1", value: { id: "r1", title: "Dentist" }, t: Date.now() + 10, dev: "phone", del: false, updated_at: new Date().toISOString() };
+  let pulls = 0, slow = false;
+  const db = { from: () => ({
+    select: () => { const q = { gt: () => q, order: () => q, limit: () => q, then: (ok) => { pulls++; const done = () => ok({ data: [row], error: null }); if (slow) setTimeout(done, 50); else done(); } }; return q; },
+    upsert: async () => ({ error: null }),
+  }) };
+  await LS.attachAccount({ mode: "cloud", db, user: async () => ({ id: "u1" }) });
+  assert.equal(LS.list("life").length, 1);
+  slow = true;
+  const late = LS.syncNow();                              // a pull already on its way when sign-out starts
+  const sync = await LS.pauseSync();                      // waits for it to land…
+  LS.forgetLocal("life");                                 // …so clearing after it really clears
+  await late;
+  const n = pulls; await LS.syncNow();
+  assert.equal(pulls, n, "no new pull while paused");
+  assert.equal(LS.list("life").length, 0, "the copy stays forgotten");
+  sync.resume(); await LS.syncNow();                      // sign-out didn't go ahead: syncing carries on
+  assert.equal(LS.list("life").length, 1);
+});

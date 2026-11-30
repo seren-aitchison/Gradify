@@ -54,14 +54,17 @@ export function wireVoice(root, sel, input, { append = false, submit = false } =
 export function lockedBanner(ctx) {
   // changes that couldn't be encrypted yet are shown, never silently kept only in memory
   const failed = ctx.crypt.on() && ctx.crypt.unlocked() ? ctx.crypt.failures() : [];
-  if (failed.length) return `<div class="panel glass lw l-locked"><div class="lw-head"><h3>${icon("lock")} ${failed.length} private change${failed.length === 1 ? "" : "s"} not saved yet</h3></div><p class="sub">They couldn't be encrypted (${esc(failed[0].error)}). They're kept on this screen until they are: try again, and keep this tab open.</p><div class="lw-acts"><button class="btn btn-light lg btn-sm" id="l-retry-seal"><span>Try again</span></button></div></div>`;
+  // a change not stored at all (kept on this screen) and a record stored in plain text because it's too long are told apart
+  const unsaved = failed.filter((f) => f.kind !== "tooBig"), long = failed.filter((f) => f.kind === "tooBig");
+  if (unsaved.length) return `<div class="panel glass lw l-locked"><div class="lw-head"><h3>${icon("lock")} ${unsaved.length} private change${unsaved.length === 1 ? "" : "s"} not saved yet</h3></div><p class="sub">They couldn't be encrypted (${esc(unsaved[0].error)}). They're kept on this screen until they are: try again, and keep this tab open.</p><div class="lw-acts"><button class="btn btn-light lg btn-sm" id="l-retry-seal"><span>Try again</span></button></div></div>`;
+  if (long.length) return `<div class="panel glass lw l-locked"><div class="lw-head"><h3>${icon("lock")} ${long.length} private record${long.length === 1 ? " isn't" : "s aren't"} encrypted</h3></div><p class="sub">${long.length === 1 ? "It's" : "They're"} saved, but too long to encrypt, so ${long.length === 1 ? "it's" : "they're"} stored unencrypted until you shorten ${long.length === 1 ? "its" : "their"} notes: ${long.map((f) => `<a href="#/life/r/${esc(f.key)}">${esc(f.title)}</a>`).join(", ")}.</p></div>`;
   if (!ctx.crypt.on() || ctx.crypt.unlocked()) return "";
   const n = ctx.crypt.lockedCount();
   return `<form class="panel glass lw l-locked" id="l-unlock">${`<div class="lw-head"><h3>${icon("lock")} ${n} private record${n === 1 ? "" : "s"} locked</h3></div><p class="sub">They're end-to-end encrypted. Unlock them on this device with your passphrase.</p>
     <div class="l-capture"><input name="p" type="password" autocomplete="current-password" aria-label="Passphrase" placeholder="Passphrase"><button class="btn btn-light lg btn-sm"><span>Unlock</span></button></div><p class="l-err sub" hidden></p>`}</form>`;
 }
 export function wireLocked(view, ctx) {
-  view.querySelector("#l-retry-seal")?.addEventListener("click", async () => { const left = await ctx.crypt.flush(); ctx.say(left ? `${left} still couldn't be encrypted.` : "Saved."); ctx.rerender(); });
+  view.querySelector("#l-retry-seal")?.addEventListener("click", async () => { await ctx.crypt.flush(); const left = ctx.crypt.failures().filter((f) => f.kind !== "tooBig").length; ctx.say(left ? `${left} still couldn't be encrypted.` : "Saved."); ctx.rerender(); });
   view.querySelector("#l-unlock")?.addEventListener("submit", async (e) => {
     e.preventDefault(); const err = e.target.querySelector(".l-err");
     try { await ctx.crypt.unlock(e.target.p.value); haptic("success"); ctx.rerender(); } catch (x) { err.hidden = false; err.textContent = x.message; haptic("warn"); }
@@ -337,7 +340,9 @@ async function renderSecurity({ view, ctx }) {
       const st = await import("../data/learner-state.js"); await st.syncNow();
       const left = st.pendingOf("life");
       if (left && !(await confirmDestructive({ title: "Remove unsynced Life changes too?", body: `${left} Life change${left === 1 ? " hasn't" : "s haven't"} reached your account yet. Signing out removes ${left === 1 ? "it" : "them"} from this browser.`, confirm: "Sign out and remove" }))) return;
-      st.forgetLocal("life");
+      // no sync may start (or still be running) once the copy is cleared, or it could pull Life straight back in
+      const sync = await st.pauseSync();
+      try { st.forgetLocal("life"); } catch (x) { sync.resume(); throw x; }
     } catch { ctx.say("Couldn't clear Life from this browser, so you're still signed in. Try again."); return; }
     await auth.signOut({ scope: "global" }).catch(() => {}); location.href = "index.html"; });
   view.querySelector("#sc-mfa-on")?.addEventListener("click", async () => {
