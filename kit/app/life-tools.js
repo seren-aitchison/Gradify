@@ -1,0 +1,453 @@
+// Gradify Life: tasks, search, analytics, settings and security (docs/product/LIFEOS.md).
+//
+//   #/lifetasks/<view>   every task view (today, upcoming, overdue, inbox, kanban, list, timeline, calendar, by
+//                        priority, context, energy or area), saved views, bulk changes, swipe to finish or snooze
+//   #/lifesearch?q=…     one search across every area, with kinds and plain queries ("bills over £100")
+//   #/lifeanalytics      time, completion, planned vs actual, money, wellbeing, busy weeks, goals, habits, home
+//   #/lifesettings       notifications (per area, quiet hours, digest), accessibility, density, accent, connectors
+//   #/lifesecurity       end-to-end encryption, the device lock, sessions, two-step sign-in, devices, backups
+// And what other Life screens share: voice capture, the "private records are locked" banner, Article 9 consent,
+// the notices fed to the notification centre, the calendar export, and each record type's own tools.
+import { esc } from "../core/text.js";
+import { icon } from "../core/icons.js";
+import { haptic } from "../core/haptics.js";
+import { openModal, confirmDestructive } from "../ui/overlay.js";
+import { domainOf } from "../life/domains.js";
+import { taskView, TASK_VIEWS, search, SEARCH_KINDS, bulk, makeView, CONTEXTS } from "../life/views.js";
+import { timeByArea, plannedVsActual, completion, money, wellbeing, busyWeeks, goalIntelligence, habitIntelligence, household, patterns } from "../life/analytics.js";
+import { notices, toIcs, notifyPrefs } from "../life/notices.js";
+import { collisions } from "../life/intel.js";
+import { passphraseProblem } from "../life/vault.js";
+import { widget, listHtml, rowHtml, wireLife, when, gbp, statusHtml, pageHead, bio } from "./life-ui.js";
+
+const DAY = 864e5;
+
+// ---------- voice: the browser's own speech recognition, where there is one (Safari, Chrome) ----------
+const Speech = typeof window !== "undefined" ? (window.SpeechRecognition || window.webkitSpeechRecognition) : null;
+export const voiceButton = (id) => (Speech ? `<button type="button" class="l-mini l-voice" id="${id}" aria-label="Speak instead of typing" aria-pressed="false">${icon("mic")}</button>` : "");
+/** dictate into an input or textarea; on a phone, speech may be processed by the browser's maker (Apple, Google) */
+export function wireVoice(root, sel, input, { append = false, submit = false } = {}) {
+  const b = root.querySelector(sel); if (!b || !Speech || !input) return;
+  let rec = null;
+  b.addEventListener("click", () => {
+    if (rec) { rec.stop(); return; }
+    rec = new Speech(); rec.lang = "en-GB"; rec.interimResults = true; rec.continuous = append;
+    const base = append ? `${input.value}${input.value ? " " : ""}` : "";
+    rec.onresult = (e) => { input.value = base + [...e.results].map((r) => r[0].transcript).join(" "); input.dispatchEvent(new Event("input", { bubbles: true })); };
+    rec.onend = () => { b.setAttribute("aria-pressed", "false"); b.classList.remove("on"); rec = null; if (submit && input.value.trim()) input.form?.requestSubmit(); };
+    rec.onerror = () => rec?.stop();
+    rec.start(); b.setAttribute("aria-pressed", "true"); b.classList.add("on"); haptic("tap");
+  });
+}
+
+// ---------- the locked banner (end-to-end encryption on, not unlocked yet) ----------
+export function lockedBanner(ctx) {
+  if (!ctx.crypt.on() || ctx.crypt.unlocked()) return "";
+  const n = ctx.crypt.lockedCount();
+  return `<form class="panel glass lw l-locked" id="l-unlock">${`<div class="lw-head"><h3>${icon("lock")} ${n} private record${n === 1 ? "" : "s"} locked</h3></div><p class="sub">They're end-to-end encrypted. Unlock them on this device with your passphrase.</p>
+    <div class="l-capture"><input name="p" type="password" autocomplete="current-password" aria-label="Passphrase" placeholder="Passphrase"><button class="btn btn-light lg btn-sm"><span>Unlock</span></button></div><p class="l-err sub" hidden></p>`}</form>`;
+}
+export function wireLocked(view, ctx) {
+  view.querySelector("#l-unlock")?.addEventListener("submit", async (e) => {
+    e.preventDefault(); const err = e.target.querySelector(".l-err");
+    try { await ctx.crypt.unlock(e.target.p.value); haptic("success"); ctx.rerender(); } catch (x) { err.hidden = false; err.textContent = x.message; haptic("warn"); }
+  });
+}
+
+// ---------- Article 9: health, money and people need an explicit yes ----------
+const WHY = { health: "Health records (sleep, mood, weight, medication, appointments) are special category data under UK GDPR Article 9.", finance: "Money records can reveal a lot about you, so they're treated with the same care.", relationships: "Records about people include other people's details (birthdays, contact notes). Keep only what they'd expect you to." };
+/** ask before an area holding special category data is switched on; remembered, and withdrawable in Privacy */
+export function consent(ctx, area) {
+  const d = domainOf(area);
+  if (!d?.sensitive || ctx.settings().consent?.[area]) return Promise.resolve(true);
+  return new Promise((ok) => openModal({ title: `Turn on ${d.label}?`, body: `<p class="gx-confirm">${esc(WHY[area] || "This area holds sensitive information.")} Gradify keeps it private: it's never shared, never used for adverts, and never sent to an AI. It syncs to your account so it's on your other devices; turn on end-to-end encryption in Security so only you can read it. You can withdraw this, and delete everything in the area, at any time in Life privacy.</p>`,
+    actions: [{ label: "Not now", value: false, run: () => ok(false) }, { label: `Yes, turn on ${d.label}`, primary: true, run: () => { ctx.saveSettings({ consent: { ...(ctx.settings().consent || {}), [area]: new Date().toISOString() } }); ok(true); } }] }));
+}
+
+// ---------- notifications: Life's notices in the app's notification centre ----------
+export async function refreshNotices(ctx) {
+  try {
+    const { setLifeLive } = await import("./inbox-feed.js");
+    if (!ctx.settings().setup) { setLifeLive([]); return; }
+    const recs = ctx.records(), now = new Date();
+    const items = notices(recs, { now, prefs: ctx.settings().notify, collisions: collisions({ records: recs, blocks: [], now }) });
+    // a monthly nudge to download a backup, once there's something worth keeping
+    const last = ctx.settings().lastBackup, month = now.toISOString().slice(0, 7);
+    if (recs.length >= 20 && (!last || now - Date.parse(last) > 30 * DAY) && notifyPrefs(ctx.settings().notify).mode !== "off") items.push({ key: `life-backup-${month}`, kind: "deadline", cat: "info", title: "Back up your Life records", body: "A copy you keep, in case you ever need it. Life privacy › Export.", href: "app.html#/lifeprivacy" });
+    setLifeLive(items);
+  } catch (e) { console.warn("life notices", e); }
+}
+
+/** the calendar file: every dated Life record, for Apple, Google or Outlook Calendar */
+export function downloadIcs(ctx) {
+  const blob = new Blob([toIcs(ctx.records())], { type: "text/calendar" });
+  const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: "gradify-life.ics" });
+  document.body.append(a); a.click(); a.remove(); haptic("success");
+}
+
+// ---------- tasks ----------
+const hashQuery = () => new URLSearchParams(location.hash.split("?")[1] || "");
+let selected = new Set();
+async function renderTasks({ view, ctx }, which) {
+  const s = ctx.settings(), saved = s.views || [];
+  const sv = saved.find((v) => v.id === which), viewName = sv?.view || (TASK_VIEWS.some(([k]) => k === which) ? which : "today");
+  const recs = ctx.records();
+  const groups = sv?.q ? [{ key: "q", label: sv.name, items: search(sv.q, recs, { kind: sv.kind }).items.filter((r) => r.kind === "actionable") }] : taskView(recs, viewName, { now: new Date() });
+  const ids = new Set(groups.flatMap((g) => g.items.map((r) => r.id))); selected = new Set([...selected].filter((id) => ids.has(id)));
+  const kanban = viewName === "kanban" && !sv?.q;
+  const row = (r) => `<li class="l-swipe" data-id="${esc(r.id)}"><input type="checkbox" class="l-sel" aria-label="Select ${esc(r.title)}" ${selected.has(r.id) ? "checked" : ""}>${rowHtml(r, { showDomain: true }).replace(/^<li[^>]*>|<\/li>$/g, "")}</li>`;
+  view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Gradify Life", kickerIcon: "checklist", title: sv?.name || TASK_VIEWS.find(([k]) => k === viewName)?.[1] || "Tasks", sub: "Every task from every area. On a phone, swipe right to finish and left to snooze a day; press and hold to edit.",
+      actions: `<button class="btn btn-ghost lg btn-sm" type="button" data-life="add" data-domain="time"><span>+ Task</span></button><button class="btn btn-ghost lg btn-sm" type="button" id="lt-save"><span>Save this view</span></button>` })}
+    <nav class="l-tabs" aria-label="Task views">${TASK_VIEWS.map(([k, l]) => `<a href="#/lifetasks/${k}" ${k === viewName && !sv ? 'aria-current="page"' : ""}>${esc(l)}</a>`).join("")}${saved.map((v) => `<a href="#/lifetasks/${esc(v.id)}" ${sv?.id === v.id ? 'aria-current="page"' : ""}>${icon("star")} ${esc(v.name)}</a>`).join("")}</nav>
+    <div class="l-bulk" ${selected.size ? "" : "hidden"} role="toolbar" aria-label="Change selected"><b>${selected.size} selected</b>
+      <button class="l-mini" data-bulk="done">Done</button><button class="l-mini" data-bulk="snooze" data-v="1">Tomorrow</button><button class="l-mini" data-bulk="snooze" data-v="7">Next week</button>
+      <select data-bulk="area" aria-label="Move to area"><option value="">Move to…</option>${ctx.enabled().map((d) => `<option value="${d}">${esc(domainOf(d).label)}</option>`).join("")}</select>
+      <select data-bulk="priority" aria-label="Priority"><option value="">Priority…</option>${[1, 2, 3, 4].map((p) => `<option value="${p}">${["", "Most important", "High", "Normal", "Low"][p]}</option>`).join("")}</select>
+      <button class="l-mini" data-bulk="schedule">Schedule</button><button class="l-mini" data-bulk="archive">Archive</button><button class="l-mini" data-bulk="clear">Clear</button></div>
+    ${kanban ? `<div class="l-kanban">${groups.map((g) => `<section class="panel glass lw" data-col="${g.key}"><div class="lw-head"><h3>${esc(g.label)}</h3><span class="sub">${g.items.length}</span></div><ul class="l-list">${g.items.map(row).join("")}</ul></section>`).join("")}</div>`
+      : groups.length ? `<div class="life-col">${groups.map((g) => widget({ title: g.label, metric: null, body: `<ul class="l-list">${g.items.map(row).join("")}</ul>` })).join("")}</div>` : widget({ title: "Nothing here", state: "empty", empty: "Nothing in this view. Capture something on the Life dashboard." })}
+    ${sv ? `<p><button class="l-mini danger" id="lt-del">Delete this saved view</button></p>` : ""}
+  </section>`;
+  wireLife(view, ctx);
+  const sel = () => [...selected];
+  view.querySelectorAll(".l-sel").forEach((c) => c.addEventListener("change", () => { const id = c.closest("[data-id]").dataset.id; c.checked ? selected.add(id) : selected.delete(id); haptic("select"); renderTasks({ view, ctx }, which); }));
+  const applyBulk = async (op, v) => {
+    if (!selected.size) return;
+    if (op === "clear") { selected.clear(); return renderTasks({ view, ctx }, which); }
+    if (op === "schedule") { await ctx.schedule(sel().map((id) => ctx.repo.get(id)).filter(Boolean)); selected.clear(); return ctx.rerender(); }
+    const before = sel().map((id) => ctx.repo.get(id)).filter(Boolean);
+    for (const r of bulk(before, sel(), op, v)) ctx.repo.save(r, { what: `bulk: ${op}` });
+    haptic("success"); ctx.say(`Changed ${before.length}.`, { undo: () => { for (const r of before) ctx.repo.save(r, { what: "undid bulk change" }); ctx.rerender(); } });
+    selected.clear(); ctx.rerender();
+  };
+  view.querySelectorAll("button[data-bulk]").forEach((b) => b.addEventListener("click", () => applyBulk(b.dataset.bulk, b.dataset.v)));
+  view.querySelectorAll("select[data-bulk]").forEach((s2) => s2.addEventListener("change", () => s2.value && applyBulk(s2.dataset.bulk, s2.value)));
+  view.querySelector("#lt-save").addEventListener("click", () => openModal({ title: "Save this view", body: `<form class="l-form" id="lt-sv"><label class="wide">Name<input name="n" maxlength="40" required value="${esc(sv?.name || TASK_VIEWS.find(([k]) => k === viewName)?.[1] || "")}"></label><label class="wide">Only things matching (optional)<input name="q" maxlength="200" placeholder="e.g. #uni, in:home, due this week"></label></form>`,
+    actions: [{ label: "Cancel", value: false }, { label: "Save", primary: true, run: () => { const f = document.querySelector("#lt-sv"); const v = makeView({ name: f.n.value, view: viewName, q: f.q.value }); ctx.saveSettings({ views: [...saved, v].slice(-20) }); haptic("success"); location.hash = `#/lifetasks/${v.id}`; } }] }));
+  view.querySelector("#lt-del")?.addEventListener("click", () => { ctx.saveSettings({ views: saved.filter((v) => v.id !== sv.id) }); location.hash = "#/lifetasks/today"; });
+  // kanban: drag a card to another column
+  if (kanban) {
+    view.querySelectorAll(".l-kanban li").forEach((li) => { li.draggable = true; li.addEventListener("dragstart", (e) => e.dataTransfer.setData("text/plain", li.dataset.id)); });
+    view.querySelectorAll("[data-col]").forEach((col) => { col.addEventListener("dragover", (e) => e.preventDefault()); col.addEventListener("drop", (e) => { e.preventDefault(); const r = ctx.repo.get(e.dataTransfer.getData("text/plain")); if (!r) return; ctx.repo.save({ ...r, status: col.dataset.col }, { what: `moved to ${col.dataset.col}` }); haptic("select"); ctx.rerender(); }); });
+  }
+  wireSwipe(view, ctx);
+}
+/** swipe right: done; swipe left: snooze a day; press and hold: open it */
+function wireSwipe(view, ctx) {
+  view.querySelectorAll(".l-swipe").forEach((li) => {
+    let x0 = null, y0 = 0, hold = 0;
+    li.addEventListener("pointerdown", (e) => { if (e.pointerType !== "touch") return; x0 = e.clientX; y0 = e.clientY; hold = setTimeout(() => { haptic("heavy"); location.hash = `#/life/r/${li.dataset.id}`; }, 600); }, { passive: true });
+    li.addEventListener("pointermove", (e) => { if (x0 == null) return; const dx = e.clientX - x0; if (Math.abs(dx) > 8 || Math.abs(e.clientY - y0) > 8) clearTimeout(hold); if (Math.abs(dx) > Math.abs(e.clientY - y0)) li.style.transform = `translateX(${Math.max(-90, Math.min(90, dx))}px)`; }, { passive: true });
+    const end = (e) => {
+      clearTimeout(hold); if (x0 == null) return; const dx = e.clientX - x0; x0 = null; li.style.transform = "";
+      const r = ctx.repo.get(li.dataset.id); if (!r || Math.abs(dx) < 80) return;
+      const before = { ...r };
+      if (dx > 0) { ctx.repo.save({ ...r, status: "done" }, { what: "done" }); haptic("complete"); ctx.say(`Done: ${r.title}`, { undo: () => { ctx.repo.save(before); ctx.rerender(); } }); }
+      else { ctx.repo.save(bulk([r], [r.id], "snooze", 1)[0], { what: "snoozed" }); haptic("tap"); ctx.say(`Snoozed to tomorrow: ${r.title}`, { undo: () => { ctx.repo.save(before); ctx.rerender(); } }); }
+      ctx.rerender();
+    };
+    li.addEventListener("pointerup", end); li.addEventListener("pointercancel", () => { clearTimeout(hold); x0 = null; li.style.transform = ""; });
+  });
+}
+
+// ---------- search ----------
+function renderSearch({ view, ctx }) {
+  const q = hashQuery().get("q") || "", kind = hashQuery().get("kind") || "all";
+  const res = q ? search(q, ctx.records(), { kind: kind === "all" ? null : kind }) : null;
+  const understood = res ? Object.entries(res.query).filter(([k, v]) => k !== "words" && v != null && v !== "all" && v !== false).map(([k, v]) => `${k}: ${v}`).join(" · ") : "";
+  view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Gradify Life", kickerIcon: "search", title: "Search everything", sub: "Tasks, events, notes, people, documents, projects and money, at once. Plain questions work: “bills over £100”, “notes about Sydney”, “people I haven't contacted in 2 months”, “completed projects this year”, “#uni”, “in:health”." })}
+    <form id="ls-f" class="l-capture" role="search"><input name="q" value="${esc(q)}" aria-label="Search Life" placeholder="Search Life" autofocus>${voiceButton("ls-v")}<select name="kind" aria-label="Only">${SEARCH_KINDS.map(([k, l]) => `<option value="${k}" ${k === kind ? "selected" : ""}>${esc(l)}</option>`).join("")}</select><button class="l-mini">Search</button></form>
+    ${res ? widget({ title: `${res.items.length} result${res.items.length === 1 ? "" : "s"}`, body: listHtml(res.items.slice(0, 100), { showDomain: true }), state: res.items.length ? "ready" : "empty", empty: `Nothing matches “${q}”.`, foot: understood ? `Understood as ${esc(understood)}${res.query.words.length ? ` · words: ${esc(res.query.words.join(", "))}` : ""}` : "" }) : ""}
+    ${q ? `<p><button class="l-mini" id="ls-save">Save as a task view</button></p>` : ""}
+  </section>`;
+  wireLife(view, ctx);
+  const f = view.querySelector("#ls-f");
+  wireVoice(view, "#ls-v", f.q, { submit: true });
+  f.addEventListener("submit", (e) => { e.preventDefault(); location.hash = `#/lifesearch?q=${encodeURIComponent(f.q.value)}&kind=${f.kind.value}`; });
+  view.querySelector("#ls-save")?.addEventListener("click", () => { const v = makeView({ name: q, q, kind }); ctx.saveSettings({ views: [...(ctx.settings().views || []), v].slice(-20) }); location.hash = `#/lifetasks/${v.id}`; });
+}
+
+// ---------- analytics ----------
+async function renderAnalytics({ view, ctx }) {
+  const now = new Date(), recs = ctx.records(), bl = await ctx.blocks(28, 28);
+  const t = timeByArea(bl, recs, { now }), c = completion(recs, { now }), pv = plannedVsActual(recs), m = money(recs, { now }), w = wellbeing(recs, { now });
+  const bw = busyWeeks(bl, ctx.prefs(), { now }), gi = goalIntelligence(recs, { now }), hi = habitIntelligence(recs, { now }), hh = household(recs, { now }), pat = patterns(recs, bl, { now });
+  const areas = [...new Set(t.flatMap((x) => Object.keys(x.areas)))];
+  const maxW = Math.max(1, ...t.map((x) => Object.values(x.areas).reduce((a, b) => a + b, 0)));
+  const bars = (obj) => { const mx = Math.max(1, ...Object.values(obj)); return `<div class="l-bal">${Object.entries(obj).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([k, v]) => `<span>${esc(k)}</span><span class="l-bar"><i style="width:${Math.round((v / mx) * 100)}%"></i></span><span class="sub">${gbp(v)}</span>`).join("")}</div>`; };
+  view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Gradify Life", kickerIcon: "trend", title: "Analytics and forecasts", sub: "Worked out on this device from your records and plan. Facts are counts; anything forward-looking is labelled an estimate." })}
+    <div class="life-grid"><div class="life-col">
+      ${widget({ icon: "clock", title: "Time by area", body: areas.length ? `<div class="l-stack">${t.map((wk) => `<div class="l-stackrow"><span class="sub">w/c ${esc(new Date(wk.from).toLocaleDateString("en-GB", { day: "numeric", month: "short" }))}</span><span class="l-stackbar">${Object.entries(wk.areas).map(([a, v]) => `<i style="width:${(v / maxW) * 100}%;background:#${domainOf(a)?.hue || "999"}" title="${esc(domainOf(a)?.label || a)}: ${Math.round(v / 6) / 10}h"></i>`).join("")}</span></div>`).join("")}</div><p class="sub">${areas.map((a) => `<span class="l-key" style="--hue:#${domainOf(a)?.hue || "999"}"></span>${esc(domainOf(a)?.label || a)}`).join(" ")}</p>` : "", state: areas.length ? "ready" : "empty", empty: "Plan some time first: this fills in from your Smart Plan." })}
+      ${widget({ icon: "check", title: "Getting things done", metric: c.rate != null ? `${c.rate}%` : "–", metricLabel: "of what you added in 4 weeks is done", body: `<p>${c.done} finished${c.best ? `, mostly in the ${esc(c.best)}` : ""}.</p><p class="sub">${esc(pv.line)}</p>` })}
+      ${widget({ icon: "calendar", title: "The next four weeks", body: `<ul class="l-list">${bw.map((x) => `<li>${statusHtml(x.status)}<span class="l-main"><b>w/c ${esc(new Date(x.from).toLocaleDateString("en-GB", { day: "numeric", month: "short" }))}</b><small>${x.committedH}h planned · ${x.freeH}h free${x.overloadedDays.length ? ` · ${x.overloadedDays.length} overloaded day${x.overloadedDays.length === 1 ? "" : "s"}` : ""}</small></span></li>`).join("")}</ul>`, foot: `<span class="l-tag est">Estimate</span> From what's planned so far.` })}
+      ${widget({ icon: "bulb", title: "Patterns", body: pat.length ? `<ul class="l-notice">${pat.map((p) => `<li>${esc(p.text)} <span class="l-tag">${esc(p.confidence)} confidence</span></li>`).join("")}</ul>` : "", state: pat.length ? "ready" : "empty", empty: "Patterns appear after a couple of weeks of records." })}
+    </div><div class="life-col">
+      ${widget({ icon: "coins", title: "Money", metric: gbp(m.spent || 0), metricLabel: "spent this month", body: `<div class="l-stats"><div><b>${m.projected != null ? gbp(m.projected) : "–"}</b><span>projected this month <span class="l-tag est">Estimate</span></span></div><div><b>${gbp(m.essential.essential)}</b><span>essential</span></div><div><b>${gbp(m.essential.discretionary)}</b><span>everything else</span></div><div><b>${m.savingsRate != null ? `${m.savingsRate}%` : "–"}</b><span>saved of income</span></div></div>${Object.keys(m.categories).length ? bars(m.categories) : ""}
+        ${m.rises.length ? `<p>${statusHtml("caution")} Price rises: ${m.rises.map((r) => `${esc(r.title)} ${gbp(r.extra.previousAmount)} → ${gbp(r.amount)}`).join(", ")}</p>` : ""}${m.waste.length ? `<p>${statusHtml("info")} Paying for but not using: ${m.waste.map((r) => `${esc(r.title)} (${gbp(r.amount)})`).join(", ")}</p>` : ""}`, foot: "Private: worked out here, never sent anywhere." })}
+      ${widget({ icon: "heartbeat", title: "Wellbeing", body: w.nights ? `<div class="l-stats"><div><b>${w.sleepAvg}h</b><span>average sleep</span></div><div><b>${w.sleepConsistency ?? "–"}${w.sleepConsistency != null ? "%" : ""}</b><span>consistency</span></div><div><b>${w.sleepDebt}h</b><span>short of 7.5h, 2 weeks</span></div><div><b>${esc(w.moodTrend || "–")}</b><span>mood</span></div></div>${w.burnout ? `<p>${statusHtml("caution")} Short sleep and low mood for a while. Lighten the week if you can; if it keeps up, talk to someone you trust or your GP. Gradify isn't a medical service.</p>` : ""}` : "", state: w.nights ? "ready" : "empty", empty: "Log sleep (“log 7h sleep” in Ask) to see this." })}
+      ${widget({ icon: "trophy", title: "Goals", body: gi.goals.length ? `${listHtml(gi.goals.map((x) => x.g))}${gi.noActions.length ? `<p>${statusHtml("caution")} No next step: ${gi.noActions.map((g) => esc(g.title)).join(", ")}</p>` : ""}${gi.behind.length ? `<p>${statusHtml("critical")} Behind: ${gi.behind.map((g) => esc(g.title)).join(", ")}</p>` : ""}${gi.stale.length ? `<p>${statusHtml("info")} Untouched for 6 weeks: ${gi.stale.map((g) => esc(g.title)).join(", ")}</p>` : ""}${gi.clash.map(([a, b]) => `<p>${statusHtml("caution")} ${esc(a.title)} and ${esc(b.title)} land close together and both need a lot of time.</p>`).join("")}` : "", state: gi.goals.length ? "ready" : "empty", empty: "No active goals." })}
+      ${widget({ icon: "flame", title: "Habits", body: hi.length ? `<ul class="l-list">${hi.map((x) => `<li><span class="l-main"><b>${esc(x.h.title)}</b><small>${x.pct}% kept${x.trend ? ` · ${x.trend > 0 ? "up" : "down"} ${Math.abs(x.trend)} points` : ""}${x.best ? ` · best on ${esc(x.best)}` : ""}${x.abandoned ? " · not kept in 2 weeks" : ""}</small>${x.suggestion ? `<small>${esc(x.suggestion)}</small>` : ""}</span></li>`).join("")}</ul>` : "", state: hi.length ? "ready" : "empty", empty: "No habits yet." })}
+      ${widget({ icon: "home", title: "Home", body: [...hh.service, ...hh.warranty].length || hh.restock.length ? `${listHtml([...hh.service, ...hh.warranty].map((x) => ({ ...x.r, notes: x.line })))}${hh.restock.map((x) => `<p>${statusHtml("info")} ${esc(x.title)}: ${esc(x.line)} <span class="l-tag est">Estimate</span></p>`).join("")}` : "", state: [...hh.service, ...hh.warranty, ...hh.restock].length ? "ready" : "empty", empty: "Add appliances (with how often they need a service) and warranties in Home." })}
+    </div></div></section>`;
+  wireLife(view, ctx);
+}
+
+// ---------- settings: notifications, accessibility, look, connectors ----------
+const CONNECTORS = [["calendar", "Calendar files (.ics)", "Import and export events"], ["contacts", "Contacts (.vcf)", "Birthdays and people"], ["bank", "Bank statements (.csv)", "Spending and subscriptions, read here"], ["tasks", "Task lists (.csv)", "From Todoist, Things, Microsoft To Do"], ["health", "Health exports (.csv)", "Sleep, steps, workouts"], ["email", "Pasted emails", "Bookings, bills, receipts"], ["weather", "Weather (Open-Meteo)", "Your rounded location, once an hour"], ["voice", "Voice (your browser)", "Speech may be processed by your browser's maker"]];
+const ACCENTS = [["forest", "Forest"], ["teal", "Teal"], ["sage", "Sage"], ["blue", "Blue"], ["amber", "Amber"]];
+function renderSettings({ view, ctx }) {
+  const s = ctx.settings(), np = notifyPrefs(s.notify), a = s.a11y || {}, conn = s.connectors || {};
+  const hmv = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
+  view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Gradify Life", kickerIcon: "cog", title: "Life settings", sub: "Notifications, how Life looks and reads, and what it connects to. Every change saves at once." })}
+    <div class="life-grid"><div class="life-col">
+      ${widget({ icon: "bell", title: "Notifications", body: `<form id="st-n" class="l-form">
+        <label class="wide">How much<select name="mode">${[["all", "Everything worth knowing"], ["important", "Only important things"], ["digest", "One daily digest"], ["off", "Nothing from Life"]].map(([k, l]) => `<option value="${k}" ${np.mode === k ? "selected" : ""}>${l}</option>`).join("")}</select></label>
+        <label>Quiet from<input type="time" name="quietFrom" value="${hmv(np.quietFrom)}"></label><label>Until<input type="time" name="quietTo" value="${hmv(np.quietTo)}"></label>
+        <label class="wide">At most at once<input type="number" name="cap" min="1" max="20" value="${np.cap}"></label>
+        <fieldset class="wide"><legend class="sub">From these areas</legend><div class="l-chips">${ctx.enabled().map((d) => `<label class="l-mini"><input type="checkbox" name="area" value="${d}" ${np.areas[d] !== false ? "checked" : ""}> ${esc(domainOf(d).label)}</label>`).join("")}</div></fieldset></form>`,
+        foot: "Quiet hours hold everything but important items. Focus mode holds everything until the session ends." })}
+      ${widget({ icon: "calendar", title: "Calendar", body: `<p class="sub">Download your Life events, appointments and dated tasks as a calendar file for Apple, Google or Outlook Calendar.</p>`, actions: `<button class="l-mini" id="st-ics">Download .ics</button><a class="l-mini" href="#/lifesetup/import">Import</a>` })}
+      ${widget({ icon: "share", title: "Connections", body: `<ul class="l-list">${CONNECTORS.map(([k, l, sub]) => `<li><label class="l-main" style="flex-direction:row;gap:10px;align-items:center"><input type="checkbox" data-conn="${k}" ${conn[k] !== false ? "checked" : ""} style="width:20px;height:20px"><span><b>${esc(l)}</b><br><small>${esc(sub)}</small></span></label></li>`).join("")}</ul>`, foot: "Switching one off stops Gradify reading from it. Nothing connects to your accounts: imports are files you choose." })}
+    </div><div class="life-col">
+      ${widget({ icon: "feather", title: "Reading and motion", body: `<form id="st-a" class="l-form">
+        <label class="wide"><input type="checkbox" name="large" ${a.large ? "checked" : ""}> Larger text</label>
+        <label class="wide"><input type="checkbox" name="contrast" ${a.contrast ? "checked" : ""}> Higher contrast</label>
+        <label class="wide"><input type="checkbox" name="calm" ${a.calm ? "checked" : ""}> Calm motion (no movement or glass effects)</label>
+        <label class="wide"><input type="checkbox" name="haptics" ${a.haptics !== false ? "checked" : ""}> Haptics on tap</label>
+        <label class="wide">Density<select name="density">${[["compact", "Compact: more on screen"], ["comfortable", "Comfortable: more space"]].map(([k, l]) => `<option value="${k}" ${(a.density || "compact") === k ? "selected" : ""}>${l}</option>`).join("")}</select></label>
+        <label class="wide">Accent<select name="accent">${ACCENTS.map(([k, l]) => `<option value="${k}" ${(a.accent || "forest") === k ? "selected" : ""}>${l}</option>`).join("")}</select></label></form>`,
+        foot: "These apply to Life. Your system's reduced-motion and contrast settings are always respected too." })}
+      ${widget({ icon: "people", title: "Shared spaces", body: `<p class="sub">Share a shopping list, chores and plans with the people you live with. Only what you put in a space is shared.</p>`, actions: `<a class="l-mini" href="#/lifeshared">Shared spaces</a>` })}
+      ${widget({ icon: "lock", title: "Security", body: `<p class="sub">End-to-end encryption, the device lock, signed-in devices and two-step sign-in.</p>`, actions: `<a class="l-mini" href="#/lifesecurity">Security</a><a class="l-mini" href="#/lifeprivacy">Privacy</a>` })}
+    </div></div></section>`;
+  const mins = (v) => { const [h, m] = String(v).split(":").map(Number); return (h || 0) * 60 + (m || 0); };
+  view.querySelector("#st-n").addEventListener("change", (e) => { const f = e.currentTarget; const areas = Object.fromEntries(ctx.enabled().map((d) => [d, [...f.querySelectorAll("[name=area]")].find((x) => x.value === d)?.checked !== false])); ctx.saveSettings({ notify: { mode: f.mode.value, quietFrom: mins(f.quietFrom.value), quietTo: mins(f.quietTo.value), cap: Number(f.cap.value) || 5, areas } }); haptic("select"); refreshNotices(ctx); });
+  view.querySelector("#st-a").addEventListener("change", (e) => { const f = e.currentTarget; ctx.saveSettings({ a11y: { large: f.large.checked, contrast: f.contrast.checked, calm: f.calm.checked, haptics: f.haptics.checked, density: f.density.value, accent: f.accent.value } }); applyA11y(ctx.settings().a11y); haptic("select"); });
+  view.querySelector("#st-ics").addEventListener("click", () => downloadIcs(ctx));
+  view.querySelectorAll("[data-conn]").forEach((c) => c.addEventListener("change", () => { ctx.saveSettings({ connectors: { ...(ctx.settings().connectors || {}), [c.dataset.conn]: c.checked }, ...(c.dataset.conn === "weather" && !c.checked ? { weather: false } : {}) }); haptic("select"); }));
+}
+/** Life's reading and motion settings, as attributes life.css reads (scoped to .life-page, so the rest of the app is unchanged) */
+export function applyA11y(a = {}) {
+  const el = document.documentElement;
+  el.dataset.lifeLarge = a.large ? "1" : ""; el.dataset.lifeContrast = a.contrast ? "1" : ""; el.dataset.lifeCalm = a.calm ? "1" : ""; el.dataset.lifeAccent = a.accent || "";
+  try { localStorage.setItem("gradify.life.haptics", a.haptics === false ? "0" : "1"); } catch { /* fine */ }
+}
+
+// ---------- security ----------
+const b64u = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const unb64u = (s) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
+/** the device lock: Face ID, Touch ID, Windows Hello or a passkey, via WebAuthn (user verification required) */
+export async function bioCheck(ctx) {
+  const lock = ctx.settings().bioLock; if (!lock) return true;
+  try {
+    await navigator.credentials.get({ publicKey: { challenge: crypto.getRandomValues(new Uint8Array(32)), allowCredentials: [{ type: "public-key", id: unb64u(lock.id) }], userVerification: "required", timeout: 60000 } });
+    bio.ok = true; haptic("success"); return true;
+  } catch { haptic("warn"); return false; }
+}
+function deviceLine() {
+  const ua = navigator.userAgent, os = /iPhone|iPad/.test(ua) ? "iPhone or iPad" : /Android/.test(ua) ? "Android" : /Mac/.test(ua) ? "Mac" : /Windows/.test(ua) ? "Windows" : /Linux/.test(ua) ? "Linux" : "this device";
+  const br = /Edg\//.test(ua) ? "Edge" : /Chrome\//.test(ua) ? "Chrome" : /Firefox\//.test(ua) ? "Firefox" : /Safari\//.test(ua) ? "Safari" : "a browser";
+  return `${br} on ${os}`;
+}
+async function renderSecurity({ view, ctx }) {
+  const s = ctx.settings(), auth = ctx.store.db?.auth, session = ctx.store.current || null;
+  let factors = [];
+  try { if (auth?.mfa) factors = (await auth.mfa.listFactors()).data?.totp || []; } catch { /* offline */ }
+  const e2ee = ctx.crypt.on(), unlocked = ctx.crypt.unlocked();
+  const backupAge = s.lastBackup ? Math.floor((Date.now() - Date.parse(s.lastBackup)) / DAY) : null;
+  view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Gradify Life", kickerIcon: "lock", title: "Security", sub: "Who can read your Life records, which devices are signed in, and how you'd get back in. Changes here never touch your studying." })}
+    <div class="life-grid"><div class="life-col">
+      ${widget({ icon: "lock", title: "End-to-end encryption", status: e2ee ? (unlocked ? "ok" : "caution") : "neutral",
+        body: e2ee ? `<p>On. Private records (health, money, people, and anything marked private) are encrypted on this device with keys only you hold, one per area, before they sync. Gradify's servers store ciphertext padded to fixed sizes, so even their length is hidden.</p>
+            <p class="sub">${unlocked ? "Unlocked on this device." : `${ctx.crypt.lockedCount()} records locked.`} It locks itself after ${s.lockAfter || 10} minutes without use.</p>
+            ${unlocked ? `<form id="sc-cp" class="l-form"><label class="wide">New passphrase<input name="p" type="password" autocomplete="new-password" minlength="12" required></label><button class="l-mini">Change passphrase</button></form>
+              <label class="sub">Lock after <select id="sc-after">${[5, 10, 30, 60, 0].map((m) => `<option value="${m}" ${(s.lockAfter ?? 10) === m ? "selected" : ""}>${m ? `${m} minutes` : "never (not recommended)"}</option>`).join("")}</select></label>` : `<form id="sc-un" class="l-form"><label class="wide">Passphrase, or your recovery code<input name="p" type="password" autocomplete="current-password" required></label><label class="wide"><input type="checkbox" name="rec"> It's the recovery code</label><button class="btn btn-light lg btn-sm"><span>Unlock</span></button><p class="l-err sub wide" hidden></p></form>`}`
+          : `<p>Off. Life records are encrypted in transit and at rest by the database, which means Gradify could technically read them. Turn this on and private records are encrypted on your devices first, so only you can.</p>
+            <form id="sc-on" class="l-form"><label class="wide">Passphrase (12 characters or more)<input name="p" type="password" autocomplete="new-password" minlength="12" required></label><label class="wide">Again<input name="p2" type="password" autocomplete="new-password" required></label><button class="btn btn-light lg btn-sm"><span>Turn on encryption</span></button><p class="l-err sub wide" hidden></p></form>
+            <p class="sub">You'll get a recovery code once. Lose both and nobody, including Gradify, can read those records.</p>`,
+        actions: e2ee && unlocked ? `<button class="btn btn-ghost lg btn-sm" id="sc-panic"><span>${icon("lock")} Lock now</span></button>` : "" })}
+      ${widget({ icon: "shield", title: "Device lock", body: `<p class="sub">Ask for Face ID, Touch ID, Windows Hello or your device passcode before Health, Money and People open on this device.</p>${s.bioLock ? `<p>${statusHtml("ok")} On for this device since ${esc(when(s.bioLock.at))}.</p>` : ""}`,
+        actions: typeof PublicKeyCredential !== "undefined" ? (s.bioLock ? `<button class="l-mini" id="sc-bio-test">Test it</button><button class="l-mini danger" id="sc-bio-off">Turn off</button>` : `<button class="l-mini" id="sc-bio-on">Turn on</button>`) : `<span class="sub">This browser can't do this.</span>`,
+        foot: "This is a lock on this device's screen. It sits on top of your account sign-in and your encryption passphrase, not instead of them." })}
+      ${widget({ icon: "upload", title: "Backup and recovery", status: backupAge == null || backupAge > 30 ? "caution" : "ok", body: `<p>${backupAge == null ? "You haven't downloaded a backup yet." : `Last backup ${backupAge === 0 ? "today" : `${backupAge} day${backupAge === 1 ? "" : "s"} ago`}.`} Your records also sync to your account, so a lost phone loses nothing.</p>
+          <p class="sub">Restore puts back records from a Life export. Records that already exist and are newer here are kept.</p><label class="l-mini">Restore from an export<input type="file" id="sc-restore" accept="application/json,.json" hidden></label>`,
+        actions: `<a class="l-mini" href="#/lifeprivacy">Download a backup</a>`, foot: "A monthly reminder appears in your notifications when a backup is over a month old." })}
+    </div><div class="life-col">
+      ${widget({ icon: "people", title: "Signed in", body: auth ? `<ul class="l-list"><li>${statusHtml("ok")}<span class="l-main"><b>This device: ${esc(deviceLine())}</b><small>${session?.user?.last_sign_in_at ? `Signed in ${esc(when(session.user.last_sign_in_at))}` : "Signed in"}${session?.user?.email ? ` · ${esc(session.user.email.replace(/^(.).*(@.*)$/, "$1…$2"))}` : ""}</small></span></li></ul>` : `<p class="sub">You're using Gradify without an account, so everything is on this device only (${esc(deviceLine())}).</p>`,
+        actions: auth ? `<button class="l-mini" id="sc-out-others">Sign out other devices</button><button class="l-mini danger" id="sc-out-all">Sign out everywhere</button>` : "" })}
+      ${widget({ icon: "shield", title: "Two-step sign-in", status: factors.some((f) => f.status === "verified") ? "ok" : "caution", body: auth?.mfa ? (factors.some((f) => f.status === "verified") ? `<p>On: you'll be asked for a code from your authenticator app when you sign in.</p>` : `<p>Off. Add an authenticator app (Apple Passwords, Google Authenticator, 1Password) so a stolen password isn't enough.</p><div id="sc-mfa"></div>`) : `<p class="sub">Available when you're signed in to an account.</p>`,
+        actions: auth?.mfa ? (factors.some((f) => f.status === "verified") ? `<button class="l-mini danger" id="sc-mfa-off" data-f="${esc(factors.find((f) => f.status === "verified").id)}">Turn off</button>` : `<button class="l-mini" id="sc-mfa-on">Set up</button>`) : "" })}
+      ${widget({ icon: "alert", title: "Security monitoring", body: `<ul class="l-notice"><li>Every change to Life is in the history, with who made it (you, an automation or a suggestion), and can be rolled back.</li><li>Gradify signs you out after a long time away and refreshes sign-in tokens automatically.</li><li>Unusual sign-ins are checked by our authentication provider; if you notice anything odd, sign out everywhere above and change your password.</li></ul>`, actions: `<a class="l-mini" href="#/lifeprivacy">History</a>` })}
+    </div></div></section>`;
+  const err = (form, x) => { const p = form.querySelector(".l-err"); if (p) { p.hidden = false; p.textContent = x.message; } haptic("warn"); };
+  view.querySelector("#sc-on")?.addEventListener("submit", async (e) => {
+    e.preventDefault(); const f = e.target, p = f.p.value;
+    try {
+      if (p !== f.p2.value) throw new Error("Those don't match."); const pr = passphraseProblem(p); if (pr) throw new Error(pr);
+      f.querySelector("button").disabled = true; f.querySelector("button span").textContent = "Encrypting…";
+      const code = await ctx.crypt.enable(p); haptic("success");
+      openModal({ title: "Your recovery code", body: `<p class="gx-confirm">Write this down or keep it in a password manager. It's shown once. With it you can get in if you forget your passphrase.</p><p class="l-code">${esc(code)}</p>`, actions: [{ label: "I've kept it safe", primary: true, run: () => ctx.rerender() }] });
+    } catch (x) { err(f, x); f.querySelector("button").disabled = false; }
+  });
+  view.querySelector("#sc-un")?.addEventListener("submit", async (e) => { e.preventDefault(); try { await ctx.crypt.unlock(e.target.p.value.trim(), { recovery: e.target.rec.checked }); haptic("success"); ctx.rerender(); } catch (x) { err(e.target, x); } });
+  view.querySelector("#sc-cp")?.addEventListener("submit", async (e) => { e.preventDefault(); const pr = passphraseProblem(e.target.p.value); if (pr) { ctx.say(pr); return; } await ctx.crypt.changePassphrase(e.target.p.value); haptic("success"); ctx.say("Passphrase changed. Your recovery code still works."); e.target.reset(); });
+  view.querySelector("#sc-after")?.addEventListener("change", (e) => { ctx.saveSettings({ lockAfter: Number(e.target.value) }); try { localStorage.setItem("gradify.life.lockAfter", e.target.value); } catch { /* fine */ } haptic("select"); });
+  view.querySelector("#sc-panic")?.addEventListener("click", () => { ctx.crypt.lock(); bio.ok = false; haptic("heavy"); ctx.say("Locked."); ctx.rerender(); });
+  view.querySelector("#sc-bio-on")?.addEventListener("click", async () => {
+    try {
+      const cred = await navigator.credentials.create({ publicKey: { challenge: crypto.getRandomValues(new Uint8Array(32)), rp: { name: "Gradify", id: location.hostname }, user: { id: crypto.getRandomValues(new Uint8Array(16)), name: "Gradify Life", displayName: "Gradify Life lock" }, pubKeyCredParams: [{ type: "public-key", alg: -7 }, { type: "public-key", alg: -257 }], authenticatorSelection: { authenticatorAttachment: "platform", userVerification: "required", residentKey: "discouraged" }, timeout: 60000 } });
+      ctx.saveSettings({ bioLock: { id: b64u(cred.rawId), at: new Date().toISOString() } }); bio.ok = true; haptic("success"); ctx.rerender();
+    } catch { ctx.say("The device lock wasn't set up. Your browser or device may not support it."); }
+  });
+  view.querySelector("#sc-bio-test")?.addEventListener("click", async () => ctx.say((await bioCheck(ctx)) ? "That's you." : "Not confirmed."));
+  view.querySelector("#sc-bio-off")?.addEventListener("click", async () => { if (await bioCheck(ctx)) { ctx.saveSettings({ bioLock: null }); ctx.rerender(); } });
+  view.querySelector("#sc-out-others")?.addEventListener("click", async () => { const { error } = await auth.signOut({ scope: "others" }).catch((x) => ({ error: x })); ctx.say(error ? "Couldn't reach the server. Try again when you're online." : "Signed out of every other device."); haptic(error ? "warn" : "success"); });
+  view.querySelector("#sc-out-all")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Sign out everywhere?", body: "Every device, including this one. Anything not yet synced on other devices waits there until they sign in again.", confirm: "Sign out everywhere" }))) return; await auth.signOut({ scope: "global" }).catch(() => {}); location.href = "index.html"; });
+  view.querySelector("#sc-mfa-on")?.addEventListener("click", async () => {
+    const box = view.querySelector("#sc-mfa");
+    try {
+      const { data, error } = await auth.mfa.enroll({ factorType: "totp", friendlyName: `Gradify ${new Date().toISOString().slice(0, 10)}` }); if (error) throw error;
+      box.innerHTML = `<p class="sub">Scan this with your authenticator app, or type the key, then enter the 6-digit code it shows.</p><img class="l-qr" alt="QR code for your authenticator app" src="${esc(data.totp.qr_code)}"><p class="l-code">${esc(data.totp.secret)}</p><form id="sc-mfa-v" class="l-capture"><input name="c" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" aria-label="Code" placeholder="123456" required><button class="l-mini">Verify</button></form>`;
+      box.querySelector("#sc-mfa-v").addEventListener("submit", async (e) => { e.preventDefault(); const { error: er } = await auth.mfa.challengeAndVerify({ factorId: data.id, code: e.target.c.value }); if (er) { ctx.say("That code didn't match. Check the time on your phone and try again."); haptic("warn"); return; } haptic("success"); ctx.say("Two-step sign-in is on."); ctx.rerender(); });
+    } catch { ctx.say("Two-step sign-in isn't available right now."); }
+  });
+  view.querySelector("#sc-mfa-off")?.addEventListener("click", async (e) => { if (!(await confirmDestructive({ title: "Turn off two-step sign-in?", body: "Your password alone will be enough to sign in.", confirm: "Turn it off" }))) return; await auth.mfa.unenroll({ factorId: e.target.dataset.f }).catch(() => {}); ctx.rerender(); });
+  view.querySelector("#sc-restore")?.addEventListener("change", async (e) => {
+    const f = e.target.files[0]; if (!f) return;
+    try {
+      const b = JSON.parse(await f.text()); if (b.format !== "gradify-life/1" || !Array.isArray(b.records)) throw new Error("That isn't a Gradify Life export.");
+      let added = 0, kept = 0;
+      for (const r of b.records) { const cur = ctx.repo.get(r.id); if (cur && cur.updated >= r.updated) { kept++; continue; } try { ctx.repo.save(r, { who: "import", what: "restored" }); added++; } catch { kept++; } }
+      if (Array.isArray(b.rules) && b.rules.length) ctx.saveRules(b.rules);
+      if (b.permissions) ctx.saveSettings({ perms: b.permissions, prefs: { ...ctx.settings().prefs, ...(b.preferences || {}) }, setup: true });
+      haptic("success"); ctx.say(`Restored ${added} record${added === 1 ? "" : "s"}${kept ? `; kept ${kept} newer here` : ""}.`); ctx.rerender();
+    } catch (x) { ctx.say(x.message || "Couldn't read that file."); haptic("warn"); }
+  });
+}
+
+// ---------- each record type's own tools (the record page) ----------
+const cpw = (r) => (r.amount && r.extra?.wears ? gbp(Math.round((r.amount / r.extra.wears) * 100) / 100) : null);
+export function recordExtras(r, ctx) {
+  const all = ctx.repo.all(), linked = all.filter((x) => !x.archived && (x.links.some((l) => l.to === r.id) || r.links.some((l) => l.to === x.id)));
+  const tasks = linked.filter((x) => x.kind === "actionable"), done = tasks.filter((x) => x.status === "done").length;
+  const field = (k, label, type = "text", v = r.extra?.[k] ?? "") => `<label>${esc(label)}<input data-x="${k}" type="${type}" value="${esc(type === "date" && v ? String(v).slice(0, 10) : v)}"></label>`;
+  const area = (k, label) => `<label class="wide">${esc(label)}<textarea data-x="${k}" maxlength="2000">${esc(r.extra?.[k] || "")}</textarea></label>`;
+  const out = [];
+  // every actionable: reminders, delegation, start date, dependencies, context
+  if (r.kind === "actionable") out.push(widget({ icon: "bell", title: "Planning", body: `<div class="l-form">${field("remindAt", "Remind me", "datetime-local", r.extra?.remindAt ? new Date(Date.parse(r.extra.remindAt) - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 16) : "")}${field("startDate", "Don't start before", "date")}
+    <label>Where<select data-x="context"><option value="">Anywhere</option>${CONTEXTS.filter((c) => c !== "anywhere").map((c) => `<option ${r.extra?.context === c ? "selected" : ""}>${c}</option>`).join("")}</select></label>${field("delegate", "Waiting on / delegated to")}
+    <label class="wide">Can't start until<select data-x="after"><option value="">Nothing</option>${all.filter((x) => x.kind === "actionable" && x.id !== r.id && x.status !== "done" && !x.archived).map((x) => `<option value="${esc(x.id)}" ${r.extra?.after === x.id ? "selected" : ""}>${esc(x.title)}</option>`).join("")}</select></label></div>`, foot: r.extra?.actualMins ? `Took ${r.extra.actualMins} min in Focus${r.mins ? ` (estimated ${r.mins})` : ""}.` : "" }));
+  if (r.type === "project") {
+    const ms = r.extra?.milestones || [], spent = linked.filter((x) => x.type === "transaction").reduce((a, x) => a + Number(x.amount || 0), 0);
+    const next = tasks.filter((x) => x.status !== "done").sort((a, b) => (a.due || "~").localeCompare(b.due || "~"))[0];
+    out.push(widget({ icon: "board", title: "Project", metric: tasks.length ? `${Math.round((done / tasks.length) * 100)}%` : null, metricLabel: `of ${tasks.length} linked tasks done`,
+      body: `${next ? `<p><b>Next action:</b> <a href="#/life/r/${esc(next.id)}">${esc(next.title)}</a></p>` : `<p class="sub">No open tasks linked. Link some below, or capture one.</p>`}
+        <p class="sub">${ms.filter((m) => m.done).length}/${ms.length} milestones${r.amount ? ` · budget ${gbp(r.amount)}, spent ${gbp(spent)}${spent > r.amount ? " · over" : ""}` : ""}</p>
+        <div class="l-form">${area("risks", "Risks and blockers")}${area("decisions", "Decisions made")}</div>${tasks.length ? listHtml(tasks) : ""}` }));
+  }
+  if (r.type === "trip") {
+    const days = r.start ? Math.ceil((Date.parse(r.start) - Date.now()) / DAY) : null, list = r.extra?.checklist || [];
+    const docs = all.filter((x) => x.type === "document" && !x.archived), cost = linked.filter((x) => ["booking", "transaction"].includes(x.type)).reduce((a, x) => a + Number(x.amount || 0), 0);
+    out.push(widget({ icon: "route", title: "Trip", metric: days != null ? (days > 0 ? `${days} days` : days === 0 ? "Today" : "Done") : null, metricLabel: days > 0 ? "to go" : "",
+      body: `<p class="sub">${list.filter((c) => c.done).length}/${list.length} packed${r.amount ? ` · budget ${gbp(r.amount)}, booked ${gbp(cost)}` : cost ? ` · booked ${gbp(cost)}` : ""}</p>
+        ${linked.filter((x) => x.type === "booking" || x.kind === "temporal").length ? `<h4 class="kicker">Itinerary</h4>${listHtml(linked.filter((x) => x.type === "booking" || x.kind === "temporal").sort((a, b) => (a.start || "").localeCompare(b.start || "")))}` : `<p class="sub">Link bookings and events to build the itinerary.</p>`}
+        ${docs.length ? `<h4 class="kicker">Documents</h4><ul class="l-list">${docs.map((d) => `<li>${statusHtml(d.expires && r.end && Date.parse(d.expires) < Date.parse(r.end) + 180 * DAY ? "critical" : "ok")}<a class="l-main" href="#/life/r/${esc(d.id)}"><b>${esc(d.title)}</b><small>${d.expires ? `expires ${esc(when(d.expires, { time: false }))}` : "no expiry set"}</small></a></li>`).join("")}</ul>` : ""}`,
+      actions: list.length ? "" : `<button class="l-mini" data-x-pack>Add a packing list</button>` }));
+  }
+  if (r.type === "person") {
+    const gifts = r.extra?.gifts || [];
+    out.push(widget({ icon: "people", title: "About them", body: `<div class="l-form">${area("interests", "Interests and things they love")}${area("memories", "Memories and things to remember")}${area("ask", "Ask them about next time")}</div>
+      <h4 class="kicker">Gift ideas</h4><ul class="l-list">${gifts.map((g, i) => `<li><span class="l-main"><b>${esc(g)}</b></span><button class="l-mini" data-gift-del="${i}" aria-label="Remove">×</button></li>`).join("")}</ul><form id="rx-gift" class="l-capture"><input name="g" placeholder="A gift idea" maxlength="120" aria-label="Gift idea"><button class="l-mini">Add</button></form>`,
+      actions: `<button class="l-mini" data-life="contact" data-id="${esc(r.id)}">I was in touch today</button>`, foot: r.extra?.lastContact ? `Last in touch ${esc(when(r.extra.lastContact, { time: false }))}` : "" }));
+  }
+  if (r.type === "wardrobe") out.push(widget({ icon: "palette", title: "Wardrobe", metric: cpw(r), metricLabel: cpw(r) ? "cost per wear" : "", body: `<p>Worn ${r.extra?.wears || 0} time${r.extra?.wears === 1 ? "" : "s"}${r.extra?.lastWorn ? `, last ${esc(when(r.extra.lastWorn, { time: false }))}` : ""}.</p><div class="l-form">${field("outfits", "Goes with")}${field("season", "Season")}</div>`, actions: `<button class="l-mini" data-x-wear>Wore it today</button>` }));
+  if (r.type === "recipe") out.push(widget({ icon: "leaf", title: "Recipe", body: `<p class="sub">One ingredient per line in the notes. “Build a shopping list” in Ask adds what you need for this week's meals.</p>`, actions: `<button class="l-mini" data-x-shop>Add ingredients to the shopping list</button>` }));
+  if (r.type === "item") out.push(widget({ icon: "cog", title: "Looking after it", body: `<div class="l-form">${field("serviceEvery", "Service every (days)", "number")}${field("serviced", "Last serviced", "date")}${field("model", "Model or serial")}${field("supplier", "Bought from")}</div>`, actions: `<button class="l-mini" data-x-serviced>Serviced today</button>` }));
+  if (r.type === "subscription") out.push(widget({ icon: "coins", title: "Is it worth it?", body: `<div class="l-form">${field("lastUsed", "Last used", "date")}${field("previousAmount", "Previous price", "number")}</div>`, actions: `<button class="l-mini" data-x-used>Used it today</button>` }));
+  if (r.type === "routine") {
+    const steps = r.extra?.checklist || [];
+    out.push(widget({ icon: "flame", title: "Run this routine", body: steps.length ? `<p class="sub">${steps.length} steps${r.mins ? `, about ${r.mins} min` : ""}. Start it to tick them off one at a time; finishing logs the routine.</p>` : `<p class="sub">Add steps in the checklist, then run it.</p>`, actions: steps.length ? `<button class="btn btn-light lg btn-sm" data-x-run><span>Start</span></button>` : "" }));
+  }
+  return out.join("");
+}
+export function wireRecordExtras(view, ctx, id) {
+  const cur = () => ctx.repo.get(id);
+  const put = (patch, what = "edited") => { const r = cur(); ctx.repo.save({ ...r, extra: { ...r.extra, ...patch } }, { what }); };
+  view.querySelectorAll("[data-x]").forEach((el) => el.addEventListener("change", () => {
+    let v = el.value; const k = el.dataset.x;
+    if (el.type === "number") v = v === "" ? null : Number(v);
+    if (k === "remindAt") v = v ? new Date(v).toISOString() : null;
+    if (["serviced", "lastUsed", "startDate"].includes(k)) v = v ? new Date(`${v}T12:00`).toISOString() : null;
+    put({ [k]: v || (v === 0 ? 0 : null) }); haptic("select");
+    if (k === "after" && v) { const r = cur(); if (!r.links.some((l) => l.to === v)) ctx.repo.save({ ...r, links: [...r.links, { to: v, rel: "depends_on" }] }, { what: "linked" }); }
+    view.querySelector("#l-saved") && (view.querySelector("#l-saved").textContent = "Saved.");
+  }));
+  view.querySelector("#rx-gift")?.addEventListener("submit", (e) => { e.preventDefault(); const g = e.target.g.value.trim(); if (!g) return; put({ gifts: [...(cur().extra?.gifts || []), g] }); ctx.rerender(); });
+  view.querySelectorAll("[data-gift-del]").forEach((b) => b.addEventListener("click", () => { const g = [...(cur().extra?.gifts || [])]; g.splice(Number(b.dataset.giftDel), 1); put({ gifts: g }); ctx.rerender(); }));
+  view.querySelector("[data-x-wear]")?.addEventListener("click", () => { put({ wears: (cur().extra?.wears || 0) + 1, lastWorn: new Date().toISOString() }, "worn"); haptic("success"); ctx.rerender(); });
+  view.querySelector("[data-x-serviced]")?.addEventListener("click", () => { put({ serviced: new Date().toISOString() }, "serviced"); haptic("success"); ctx.rerender(); });
+  view.querySelector("[data-x-used]")?.addEventListener("click", () => { put({ lastUsed: new Date().toISOString() }, "used"); haptic("success"); ctx.rerender(); });
+  view.querySelector("[data-x-pack]")?.addEventListener("click", () => { put({ checklist: ["Passport and documents", "Chargers and adaptor", "Medication", "Clothes", "Toiletries", "Travel insurance details", "Bank cards"].map((text) => ({ text, done: false })) }); ctx.rerender(); });
+  view.querySelector("[data-x-shop]")?.addEventListener("click", () => {
+    const r = cur(), have = new Set(ctx.repo.all().filter((x) => x.type === "shopping" && x.status !== "done").map((x) => x.title.toLowerCase()));
+    const lines = String(r.notes || "").split("\n").map((x) => x.replace(/^[-•*]\s*/, "").trim()).filter((x) => x && !have.has(x.toLowerCase()));
+    const made = lines.map((t) => ctx.repo.save({ type: "shopping", domain: "home", title: t, links: [{ to: r.id, rel: "about" }] }));
+    haptic("success"); ctx.say(made.length ? `Added ${made.length} to the shopping list.` : "They're all on the list already (or the notes are empty).", made.length ? { undo: () => { made.forEach((m) => ctx.repo.remove(m.id)); ctx.rerender(); } } : {});
+  });
+  view.querySelector("[data-x-run]")?.addEventListener("click", () => runRoutine(ctx, cur()));
+}
+/** a routine, one step at a time; the last step logs the routine as done today */
+function runRoutine(ctx, r) {
+  const steps = (r.extra?.checklist || []).map((c) => c.text); let i = 0;
+  const step = () => openModal({ title: `${r.title}: ${i + 1} of ${steps.length}`, body: `<p class="l-step">${esc(steps[i])}</p>`, actions: [{ label: "Stop", value: false }, { label: i === steps.length - 1 ? "Finish" : "Next", primary: true, run: () => { haptic("success"); i++; if (i < steps.length) setTimeout(step, 50); else { ctx.repo.save({ ...ctx.repo.get(r.id), log: [...(r.log || []), { at: new Date().toISOString(), done: true }] }, { what: "routine done" }); haptic("complete"); ctx.say(`${r.title}: done.`); ctx.rerender(); } } }] });
+  step();
+}
+
+// ---------- shared spaces: a household's shopping list, chores and plans (supabase/migrations/20261130130000_life_spaces.sql) ----------
+async function renderShared({ view, ctx }, spaceId) {
+  const db = ctx.store.db, me = ctx.store.current?.user?.id;
+  const head = pageHead({ kicker: "Gradify Life", kickerIcon: "people", title: "Shared spaces", sub: "A space for a household, a couple or a flat: a shopping list, chores and plans everyone in it can see and change. Nothing else in your Life is shared." });
+  if (!db) { view.innerHTML = `<section class="lifeos-page life-page">${head}${widget({ title: "Sign in to share", state: "empty", empty: "Shared spaces need an account, so the others can see the same list." })}</section>`; return; }
+  const q = async (p) => { const { data, error } = await p; if (error) throw error; return data; };
+  let spaces = [];
+  try { spaces = await q(db.from("life_spaces").select("id, name, owner, invite, created_at").order("created_at")); }
+  catch { view.innerHTML = `<section class="lifeos-page life-page">${head}${widget({ title: "Shared spaces", state: "error", error: "Couldn't reach your account. Check your connection and try again." })}</section>`; return; }
+  const sp = spaces.find((x) => x.id === spaceId) || null;
+  if (!sp) {
+    view.innerHTML = `<section class="lifeos-page life-page">${head}<div class="life-grid"><div class="life-col">
+      ${widget({ icon: "people", title: "Your spaces", state: spaces.length ? "ready" : "empty", empty: "You're not in any shared space yet.", body: `<ul class="l-list">${spaces.map((x) => `<li><a class="l-main" href="#/lifeshared/${esc(x.id)}"><b>${esc(x.name)}</b><small>${x.owner === me ? "You made this" : "Shared with you"}</small></a></li>`).join("")}</ul>` })}
+    </div><div class="life-col">
+      ${widget({ icon: "sparkles", title: "Make a space", body: `<form id="sh-new" class="l-capture"><input name="n" maxlength="60" required placeholder="e.g. Flat 4, Home, Us" aria-label="Name"><button class="l-mini">Make it</button></form>` })}
+      ${widget({ icon: "share", title: "Join one", body: `<form id="sh-join" class="l-capture"><input name="c" maxlength="64" required placeholder="Invite code" aria-label="Invite code" autocomplete="off"><button class="l-mini">Join</button></form><p class="l-err sub" hidden></p>` })}
+    </div></div></section>`;
+    view.querySelector("#sh-new").addEventListener("submit", async (e) => { e.preventDefault(); try { const [x] = await q(db.from("life_spaces").insert({ name: e.target.n.value.trim() }).select("id")); haptic("success"); location.hash = `#/lifeshared/${x.id}`; } catch { ctx.say("Couldn't make the space. Try again."); } });
+    view.querySelector("#sh-join").addEventListener("submit", async (e) => { e.preventDefault(); const { data, error } = await db.rpc("join_life_space", { code: e.target.c.value.trim() }); if (error) { const p = e.target.nextElementSibling; p.hidden = false; p.textContent = /full/.test(error.message) ? "That space is full." : "No space has that code."; haptic("warn"); return; } haptic("success"); location.hash = `#/lifeshared/${data}`; });
+    return;
+  }
+  const [items, members] = await Promise.all([q(db.from("life_space_items").select("id, value, updated_at, updated_by").eq("space_id", sp.id).order("updated_at", { ascending: false })).catch(() => []), q(db.from("life_space_members").select("user_id, role").eq("space_id", sp.id)).catch(() => [])]);
+  const owner = sp.owner === me, open = items.filter((i) => !i.value.done), done = items.filter((i) => i.value.done).slice(0, 20);
+  const li = (i) => `<li data-sid="${esc(i.id)}"><button type="button" class="l-done" data-sh="tick" aria-pressed="${Boolean(i.value.done)}" aria-label="${esc(i.value.title)}">${i.value.done ? icon("check") : ""}</button><span class="l-main"><b>${esc(i.value.title)}</b><small>${esc(i.value.kind || "Shopping")}${i.updated_by === me ? " · you" : ""} · ${esc(when(i.updated_at))}</small></span><button class="l-mini" data-sh="del" aria-label="Remove">×</button></li>`;
+  view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Shared space", kickerIcon: "people", title: sp.name, sub: `${members.length} member${members.length === 1 ? "" : "s"}. Everyone here sees and changes these, and nothing else of yours.`, actions: `<a class="btn btn-ghost lg btn-sm" href="#/lifeshared"><span>All spaces</span></a>` })}
+    <div class="life-grid"><div class="life-col">
+      ${widget({ icon: "checklist", title: "To get or do", metric: String(open.length), metricLabel: "open", body: `<form id="sh-add" class="l-form" style="grid-template-columns:1fr auto auto"><input name="t" maxlength="120" required placeholder="Milk, bin day, book the plumber" aria-label="Add"><select name="k" aria-label="Kind"><option>Shopping</option><option>Chore</option><option>Plan</option></select><button class="l-mini">Add</button></form><ul class="l-list">${open.map(li).join("")}</ul>` })}
+      ${done.length ? widget({ title: "Done", body: `<ul class="l-list">${done.map(li).join("")}</ul>` }) : ""}
+    </div><div class="life-col">
+      ${widget({ icon: "share", title: "Invite someone", body: `<p class="sub">Send them this code. Anyone with it can join, up to 12 people.</p><p class="l-code">${esc(sp.invite)}</p>`, actions: owner ? `<button class="l-mini" id="sh-copy">Copy</button><button class="l-mini" id="sh-new-code">New code</button>` : `<button class="l-mini" id="sh-copy">Copy</button>` })}
+      ${widget({ icon: "people", title: "Members", body: `<ul class="l-list">${members.map((m) => `<li><span class="l-main"><b>${m.user_id === me ? "You" : "A member"}</b><small>${m.role === "owner" ? "Made this space" : "Member"}</small></span>${owner && m.role !== "owner" ? `<button class="l-mini danger" data-kick="${esc(m.user_id)}">Remove</button>` : ""}</li>`).join("")}</ul>`, actions: owner ? `<button class="l-mini danger" id="sh-delete">Delete the space</button>` : `<button class="l-mini danger" id="sh-leave">Leave</button>` })}
+    </div></div></section>`;
+  const reload = () => renderShared({ view, ctx }, sp.id);
+  view.querySelector("#sh-add").addEventListener("submit", async (e) => { e.preventDefault(); const t = e.target.t.value.trim(); if (!t) return; await db.from("life_space_items").insert({ space_id: sp.id, id: `i${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`, value: { title: t, kind: e.target.k.value } }); haptic("success"); reload(); });
+  view.querySelectorAll("[data-sh]").forEach((b) => b.addEventListener("click", async () => { const id = b.closest("[data-sid]").dataset.sid, it = items.find((x) => x.id === id); if (b.dataset.sh === "del") await db.from("life_space_items").delete().eq("space_id", sp.id).eq("id", id); else await db.from("life_space_items").update({ value: { ...it.value, done: !it.value.done } }).eq("space_id", sp.id).eq("id", id); haptic(b.dataset.sh === "del" ? "tap" : "complete"); reload(); }));
+  view.querySelector("#sh-copy").addEventListener("click", () => { navigator.clipboard?.writeText(sp.invite); ctx.say("Code copied."); });
+  view.querySelector("#sh-new-code")?.addEventListener("click", async () => { await db.from("life_spaces").update({ invite: crypto.randomUUID().replace(/-/g, "") }).eq("id", sp.id); ctx.say("New code made: the old one no longer works."); reload(); });
+  view.querySelectorAll("[data-kick]").forEach((b) => b.addEventListener("click", async () => { if (!(await confirmDestructive({ title: "Remove them from the space?", body: "They'll stop seeing this list straight away.", confirm: "Remove" }))) return; await db.from("life_space_members").delete().eq("space_id", sp.id).eq("user_id", b.dataset.kick); reload(); }));
+  view.querySelector("#sh-leave")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: `Leave ${sp.name}?`, body: "You'll need a new invite code to come back.", confirm: "Leave" }))) return; await db.from("life_space_members").delete().eq("space_id", sp.id).eq("user_id", me); location.hash = "#/lifeshared"; });
+  view.querySelector("#sh-delete")?.addEventListener("click", async () => { if (!(await confirmDestructive({ title: `Delete ${sp.name}?`, body: "Its list goes for everyone in it. This can't be undone.", confirm: "Delete the space" }))) return; await db.from("life_spaces").delete().eq("id", sp.id); location.hash = "#/lifeshared"; });
+}
+
+// ---------- the router's door for these screens ----------
+export const TOOL_ROUTES = ["lifetasks", "lifesearch", "lifeanalytics", "lifesettings", "lifesecurity", "lifeshared"];
+export function renderTool(name, arg, more, env) {
+  const f = { lifetasks: (e) => renderTasks(e, arg || "today"), lifesearch: renderSearch, lifeanalytics: renderAnalytics, lifesettings: renderSettings, lifesecurity: renderSecurity, lifeshared: (e) => renderShared(e, arg) }[name];
+  return f ? f(env) : null;
+}

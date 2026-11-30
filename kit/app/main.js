@@ -155,14 +155,14 @@ const SECTIONS = [
   ["library", "Library", "book", [["notes", "Notes", "feather"], ["library", "Your library", "book"], ["collections", "Collections", "board"], ["new", "Add notes", "upload"], ["community", "Community", "people"]]],
   ["progress", "Progress", "trend", [["progress", "Progress", "trend"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"]]],
   // Gradify Life: the rest of a life in the same plan (kit/app/life-views.js, docs/product/LIFEOS.md)
-  ["life", "Life", "sparkles", [["life", "Life", "home"], ["lifeinbox", "Life inbox", "upload"], ["lifereview", "Weekly review", "checklist"], ["focus", "Focus", "clock"],
+  ["life", "Life", "sparkles", [["life", "Life", "home"], ["lifeinbox", "Life inbox", "upload"], ["lifetasks", "Tasks", "checklist"], ["lifesearch", "Search", "search"], ["lifereview", "Weekly review", "checklist"], ["focus", "Focus", "clock"], ["lifeanalytics", "Analytics", "trend"],
     ["balance", "Reality check", "scales"], ["timeline", "Timeline", "route"], ["graph", "Connections", "share"], ["journal", "Journal", "feather"], ["decisions", "Decisions", "scales"],
-    ["future", "Future self", "star"], ["seasons", "Seasons", "leaf"], ["automations", "Automations", "forge"], ["vault", "Emergency vault", "lock"], ["lifeprivacy", "Life privacy", "shield"]]],
+    ["future", "Future self", "star"], ["seasons", "Seasons", "leaf"], ["automations", "Automations", "forge"], ["vault", "Emergency vault", "lock"], ["lifeprivacy", "Life privacy", "shield"], ["lifeshared", "Shared spaces", "people"], ["lifesecurity", "Life security", "lock"], ["lifesettings", "Life settings", "cog"]]],
 ];
 const SETTINGS = ["account", "Settings", "cog"];
 // progressive disclosure: these wait behind each section's "N more" in the sidebar until the learner opens the extras
 // or uses one, then stay (kit/app/app-nav.js). The rest are what most learners need most days.
-const ADVANCED = new Set(["my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history", "balance", "timeline", "graph", "journal", "decisions", "future", "seasons", "automations", "vault", "lifeprivacy"]);
+const ADVANCED = new Set(["my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history", "balance", "timeline", "graph", "journal", "decisions", "future", "seasons", "automations", "vault", "lifeprivacy", "lifeanalytics", "lifesecurity", "lifesettings", "lifeshared"]);
 // screens that belong to another screen's place in the navigation (a pack lives in your library, a topic in Progress)
 const SCREEN_OF = { academic: "my", deck: "library", import: "library", jot: "notes", topic: "progress", goal: "goals", session: "study", lifesetup: "life" };
 const screenOf = (route) => SCREEN_OF[route] || route;
@@ -280,6 +280,9 @@ function decorate(root) {
   boxes.forEach((el, i) => { el.style.setProperty("--i", Math.min(i, 14)); el.classList.add("flow"); });
 }
 
+// shared to Gradify from another app (manifest share_target): it goes into the Life inbox
+{ const q = new URLSearchParams(location.search); const shared = [q.get("title"), q.get("text"), q.get("url")].filter(Boolean).join(" ").trim();
+  if (shared) { history.replaceState(null, "", `${location.pathname}#/lifeinbox?add=${encodeURIComponent(shared.slice(0, 500))}`); } }
 async function route() {
   // #/name/arg/…: each view gets its first argument, and any further parts of the route (#/goal/edit/<id>)
   // a query after the route (#/new?x=1) is not part of it
@@ -2093,9 +2096,12 @@ function mistakesHtml() {
 }
 routes.session = () => renderSession({ view, store, toast });
 // Gradify Life (kit/app/life-views.js): loaded the first time a Life screen opens, so studying stays as fast as it was
-for (const name of ["life", "lifeinbox", "lifesetup", "lifereview", "focus", "timeline", "graph", "journal", "decisions", "future", "seasons", "vault", "automations", "balance", "lifeprivacy"]) {
+for (const name of ["life", "lifeinbox", "lifesetup", "lifereview", "focus", "timeline", "graph", "journal", "decisions", "future", "seasons", "vault", "automations", "balance", "lifeprivacy", "lifetasks", "lifesearch", "lifeanalytics", "lifesettings", "lifesecurity", "lifeshared"]) {
   routes[name] = async (arg, more = []) => (await import("./life-views.js")).renderLife(name, arg, more, { view, store, toast, rerender });
 }
+// Life's reminders and deadlines reach the notification centre on any screen, once Life is set up (and every 10 minutes)
+const lifeNotices = async () => { try { const st = await import("../data/learner-state.js"); if (!st.get("life", "_set")?.setup) return; const [{ lifeContext }, { refreshNotices }] = await Promise.all([import("./life-ui.js"), import("./life-tools.js")]); refreshNotices(lifeContext({ store, toast, rerender })); } catch { /* Life not used */ } };
+setTimeout(lifeNotices, 4000); setInterval(lifeNotices, 10 * 60e3);
 routes.curriculum = async () => (await import("./curriculum-views.js")).renderCurriculum({ view, store, toast, profile: await store.getProfile() });
 
 // ---------- Free on a second device ----------

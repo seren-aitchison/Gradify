@@ -11,11 +11,12 @@ import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { haptic } from "../core/haptics.js";
 import { openModal, confirmDestructive } from "../ui/overlay.js";
-import { DOMAINS, TYPES, STATUS, domainOf, typeOf } from "../life/domains.js";
+import { DOMAINS, TYPES, STATUS, domainOf, typeOf, isSensitive } from "../life/domains.js";
 import { createRepo, lifeBackend } from "../life/model.js";
 import { permsOf, visible } from "../life/privacy.js";
 import { STARTER_RULES } from "../life/automation.js";
 import { planItems, toBlockRow, dayKey, prefsOf, freeMinutes } from "../life/schedule.js";
+import { secureBackend, unlockKeyring, createKeyring, changePassphrase, shredArea } from "../life/crypto.js";
 
 const DAY = 864e5;
 let stylesOn = false;
@@ -25,10 +26,36 @@ export function lifeStyles() {
   document.head.append(Object.assign(document.createElement("link"), { id: "life-css", rel: "stylesheet", href: new URL("./life.css", import.meta.url).href }));
 }
 
-export const DEFAULT_SETTINGS = Object.freeze({ setup: false, perms: {}, prefs: {}, baseline: {}, dashboard: null, stated: {}, mode: "normal", aiOn: false, lastReview: null, receipts: [] });
+export const DEFAULT_SETTINGS = Object.freeze({ setup: false, perms: {}, prefs: {}, baseline: {}, dashboard: null, stated: {}, mode: "normal", aiOn: false, lastReview: null, receipts: [],
+  layout: null, preset: "balanced", notify: {}, a11y: {}, views: [], e2ee: false, lockAfter: 10, weather: false, consent: {}, connectors: {}, lastBackup: null, bioLock: null });
+
+// One secure backend for the session: private records are sealed with per-area keys (kit/life/crypto.js) once
+// end-to-end encryption is on, and stay readable only while unlocked. History entries about a private record are
+// sealed too (they carry a copy of it). The keyring (wrapped keys only) lives in the record's "_keys" entry.
+let secure = null, idleTimer = null;
+/** the device lock (kit/app/life-tools.js bioCheck): until it's passed, sensitive areas stay out of view on this device */
+export const bio = { ok: false };
+const shouldSeal = (v) => Boolean(v?.private || v?.before?.private);
+function secureLayer() {
+  if (!secure) {
+    secure = secureBackend(lifeBackend(state), { shouldSeal });
+    if (secure.list().some((e) => e.key === "_keys")) secure.enable(true);
+  }
+  return secure;
+}
+/** lock private records now (the panic lock, and after being idle) */
+export function lockLife() { if (secure?.isUnlocked()) { secure.lock(); dispatchEvent(new CustomEvent("life-locked")); } bio.ok = false; }
+function armIdle(minutes) {
+  if (typeof addEventListener === "undefined") return;
+  clearTimeout(idleTimer);
+  if (!minutes || !secure?.isUnlocked()) return;
+  idleTimer = setTimeout(lockLife, minutes * 60e3);
+}
+if (typeof addEventListener !== "undefined") for (const ev of ["pointerdown", "keydown"]) addEventListener(ev, () => { if (secure?.isUnlocked()) armIdle(Number(JSON.parse(localStorage.getItem("gradify.life.lockAfter") || "10"))); }, { passive: true });
 
 export function lifeContext({ store, toast, rerender }) {
-  const repo = createRepo(lifeBackend(state));
+  const sb = secureLayer();
+  const repo = createRepo(sb);
   const settings = () => ({ ...DEFAULT_SETTINGS, ...(repo.meta("_set", {}) || {}) });
   const saveSettings = (patch) => repo.putMeta("_set", { ...settings(), ...patch });
   const rules = () => { const saved = repo.meta("_rules", null); return Array.isArray(saved) ? saved : STARTER_RULES.map((r) => ({ ...r })); };
@@ -37,7 +64,8 @@ export function lifeContext({ store, toast, rerender }) {
   const addFired = (keys) => repo.putMeta("_fired", [...new Set([...fired(), ...keys])].slice(-400));
   const perms = () => permsOf(settings().perms);
   const enabled = () => DOMAINS.filter((d) => perms()[d.id].on).map((d) => d.id);
-  const records = () => visible(repo.all(), settings().perms);
+  const bioLocked = () => Boolean(settings().bioLock) && !bio.ok;
+  const records = () => visible(repo.all(), settings().perms).filter((r) => !bioLocked() || !isSensitive(r.domain));
   async function blocks(days = 14, back = 7) {
     try { return await store.listBlocks(dayKey(Date.now() - back * DAY), dayKey(Date.now() + days * DAY)); } catch { return []; }
   }
@@ -64,7 +92,34 @@ export function lifeContext({ store, toast, rerender }) {
   }
   async function freeToday() { const bl = await blocks(1, 0); return freeMinutes(dayKey(new Date()), bl, prefs(), { now: new Date() }); }
   async function freeOn(offset) { const bl = await blocks(offset + 1, 0); const d = new Date(Date.now() + offset * DAY); return freeMinutes(dayKey(d), bl, prefs()); }
-  return { repo, settings, saveSettings, rules, saveRules, fired, addFired, perms, enabled, records, blocks, prefs, schedule, freeToday, freeOn, say, store, rerender, toast };
+  // ---- end-to-end encryption ----
+  const keyring = () => repo.meta("_keys", null);
+  const persistKeyring = (kr) => repo.putMeta("_keys", kr);
+  const crypt = {
+    on: () => Boolean(keyring()),
+    unlocked: () => sb.isUnlocked(),
+    lockedCount: () => sb.lockedCount(),
+    /** switch it on: a keyring with a key for every area, the recovery code to show once, and every private record sealed */
+    async enable(pass) {
+      const { keyring: kr, recovery } = await createKeyring(pass, { areas: DOMAINS.map((d) => d.id) });
+      persistKeyring(kr); sb.enable(true);
+      const s = await unlockKeyring(kr, pass); s.onKeyring = persistKeyring;
+      await sb.unlock(s); await sb.flush();
+      saveSettings({ e2ee: true }); armIdle(settings().lockAfter);
+      return recovery;
+    },
+    async unlock(secret, { recovery = false } = {}) {
+      const s = await unlockKeyring(keyring(), secret, { recovery }); s.onKeyring = persistKeyring;
+      const n = await sb.unlock(s); armIdle(settings().lockAfter); return n;
+    },
+    lock: lockLife,
+    async changePassphrase(pass) { const s = sb.session(); if (!s) throw new Error("Unlock first"); persistKeyring(await changePassphrase(s, pass)); },
+    /** crypto-shredding: delete the area's key, so its sealed records (and every backup of them) can't be read again */
+    shred(area) { const kr = keyring(); if (!kr) return null; const { keyring: next, shreddedId } = shredArea(kr, area); persistKeyring(next); const s = sb.session(); if (s) { s.kr = next; delete s.idOf[area]; } return shreddedId; },
+    flush: () => sb.flush(),
+  };
+  try { localStorage.setItem("gradify.life.lockAfter", JSON.stringify(settings().lockAfter ?? 10)); } catch { /* private window */ }
+  return { repo, settings, saveSettings, rules, saveRules, fired, addFired, perms, enabled, records, blocks, prefs, schedule, freeToday, freeOn, say, store, rerender, toast, crypt, bioLocked };
 }
 
 // ---------- drawing ----------

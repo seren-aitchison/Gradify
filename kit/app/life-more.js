@@ -19,12 +19,13 @@ import { DOMAINS, domainOf } from "../life/domains.js";
 import { weeklyReview, timeline, balance, minutesByDomain, resetPlan } from "../life/intel.js";
 import { rank, dayKey } from "../life/schedule.js";
 import { graphOf, layout, suggestLinks } from "../life/graph.js";
-import { TRIGGERS, ACTIONS, makeRule, tierOf, evaluate } from "../life/automation.js";
+import { TRIGGERS, ACTIONS, makeRule, tierOf, evaluate, ruleFromText, ruleTier } from "../life/automation.js";
 import { SEASONS, MODES, currentSeason } from "../life/modes.js";
 import { inventory, exportBundle, receipt, verifyReceipt, SAFEGUARDS } from "../life/privacy.js";
 import { SECTIONS as VAULT, seal, open as unseal, passphraseProblem } from "../life/vault.js";
 import { link } from "../life/model.js";
 import { widget, listHtml, wireLife, when, hueOf, statusHtml, pageHead } from "./life-ui.js";
+import { voiceButton, wireVoice, consent } from "./life-tools.js";
 
 const DAY = 864e5;
 export const MORE_ROUTES = ["lifereview", "focus", "timeline", "graph", "journal", "decisions", "future", "seasons", "vault", "automations", "balance", "lifeprivacy"];
@@ -52,7 +53,8 @@ function renderFocus({ view, ctx }, id) {
   clearInterval(focusTimer);
   if (!rec) { view.innerHTML = `<section class="lifeos-page life-page">${widget({ title: "Focus", state: "empty", empty: "Nothing open to focus on. Capture something on the Life dashboard.", actions: `<a class="btn btn-light lg btn-sm" href="#/life"><span>Life</span></a>` })}</section>`; return; }
   const steps = rec.extra?.checklist || [], nextStep = steps.find((x) => !x.done)?.text || "";
-  let left = (rec.mins || 25) * 60, running = false;
+  let left = (rec.mins || 25) * 60, running = false, worked = 0, since = 0; // seconds actually spent, for planned vs actual
+  const tally = () => { if (since) { worked += (Date.now() - since) / 1000; since = 0; } };
   const fmt = (s) => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
   document.documentElement.classList.add("life-focus");
   view.innerHTML = `<div class="l-focus" role="dialog" aria-modal="true" aria-label="Focus mode"><div class="l-focus-in">
@@ -65,15 +67,15 @@ function renderFocus({ view, ctx }, id) {
     <div class="row-actions"><button class="btn btn-light lg" id="fc-go"><span>Start</span></button><button class="btn btn-ghost lg" id="fc-done" data-id="${esc(rec.id)}"><span>Done</span></button><a class="btn btn-ghost lg" href="#/life" id="fc-exit"><span>Leave Focus</span></a></div>
     <p class="sub">Notifications that can wait are held until you leave.</p></div></div>`;
   const clock = view.querySelector("#fc-clock"), go = view.querySelector("#fc-go");
-  const stop = () => { clearInterval(focusTimer); running = false; go.querySelector("span").textContent = "Resume"; };
+  const stop = () => { clearInterval(focusTimer); tally(); running = false; go.querySelector("span").textContent = "Resume"; };
   go.addEventListener("click", () => {
     if (running) { stop(); return; }
-    running = true; go.querySelector("span").textContent = "Pause"; haptic("tap");
+    running = true; since = Date.now(); go.querySelector("span").textContent = "Pause"; haptic("tap");
     const end = Date.now() + left * 1000;
     focusTimer = setInterval(() => { left = Math.max(0, Math.round((end - Date.now()) / 1000)); clock.textContent = fmt(left); if (!left) { stop(); haptic("complete"); clock.textContent = "Time"; ctx.say(`Focus block finished: ${rec.title}`); } }, 500);
   });
   view.querySelectorAll("[data-m]").forEach((b) => b.addEventListener("click", () => { if (running) return; left = Number(b.dataset.m) * 60; clock.textContent = fmt(left); view.querySelectorAll("[data-m]").forEach((x) => x.classList.toggle("on", x === b)); haptic("select"); }));
-  view.querySelector("#fc-done").addEventListener("click", () => { clearInterval(focusTimer); ctx.repo.save({ ...ctx.repo.get(rec.id), status: "done" }, { what: "done in Focus" }); haptic("complete"); ctx.say(`Done: ${rec.title}`, { undo: () => { ctx.repo.undo(); } }); location.hash = "#/life"; });
+  view.querySelector("#fc-done").addEventListener("click", () => { clearInterval(focusTimer); tally(); const cur = ctx.repo.get(rec.id), actual = Math.round(worked / 60); ctx.repo.save({ ...cur, status: "done", extra: { ...cur.extra, ...(actual ? { actualMins: (cur.extra?.actualMins || 0) + actual } : {}) } }, { what: actual ? `done in Focus (${actual} min)` : "done in Focus" }); haptic("complete"); ctx.say(`Done: ${rec.title}`, { undo: () => { ctx.repo.undo(); } }); location.hash = "#/life"; });
   addEventListener("hashchange", () => { clearInterval(focusTimer); document.documentElement.classList.remove("life-focus"); }, { once: true });
 }
 
@@ -110,9 +112,10 @@ function renderJournal({ view, ctx }) {
   const months = new Map(); for (const e of entries) { const k = new Date(e.created).toISOString().slice(0, 7); (months.get(k) || months.set(k, []).get(k)).push(e); }
   view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Journal and reflection", kickerIcon: "feather", title: "Today's reflection", sub: "Private: never shared, never sent to an AI." })}
     <div class="life-grid"><div class="life-col">${widget({ title: prompt, body: `<form id="jn" class="l-form"><label class="wide">Mood<div class="l-pulse">${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-mood="${n}" aria-pressed="${todays?.value === n}">${["", "Rough", "Low", "OK", "Good", "Great"][n]}</button>`).join("")}</div></label>
-      <label class="wide">Reflection<textarea name="notes" placeholder="Write as much or as little as you like.">${esc(todays?.notes || "")}</textarea></label>
+      <label class="wide">Reflection ${voiceButton("jn-v")}<textarea name="notes" placeholder="Write or speak as much or as little as you like.">${esc(todays?.notes || "")}</textarea></label>
       <label class="wide">Lesson learned (optional)<input name="lesson" value="${esc(todays?.extra?.lesson || "")}"></label><button class="btn btn-light lg btn-sm"><span>Save</span></button></form>` })}</div>
     <div class="life-col">${[...months].slice(0, 6).map(([m, list]) => { const moods = list.filter((e) => e.value).map((e) => e.value); return widget({ title: new Date(`${m}-01T12:00`).toLocaleDateString("en-GB", { month: "long", year: "numeric" }), metric: String(list.length), metricLabel: `entr${list.length === 1 ? "y" : "ies"}${moods.length ? ` · average mood ${(moods.reduce((a, b) => a + b, 0) / moods.length).toFixed(1)}/5` : ""}`, body: `<ul class="l-notice">${list.filter((e) => e.extra?.lesson).slice(0, 5).map((e) => `<li>${esc(e.extra.lesson)}</li>`).join("") || "<li class=\"sub\">No lessons noted.</li>"}</ul>` }); }).join("") || widget({ title: "Your months", state: "empty", empty: "Monthly summaries appear as you write." })}</div></div></section>`;
+  wireVoice(view, "#jn-v", view.querySelector("#jn textarea"), { append: true });
   let mood = todays?.value ?? null;
   view.querySelectorAll("[data-mood]").forEach((b) => b.addEventListener("click", () => { mood = Number(b.dataset.mood); view.querySelectorAll("[data-mood]").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); haptic("select"); }));
   view.querySelector("#jn").addEventListener("submit", (e) => { e.preventDefault(); const f = new FormData(e.target); ctx.repo.save({ ...(todays || {}), type: "journal", domain: "goals", title: `Journal, ${new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short" })}`, value: mood, notes: f.get("notes"), private: true, extra: { ...(todays?.extra || {}), lesson: f.get("lesson"), prompt } }); haptic("success"); ctx.say("Saved to your journal."); ctx.rerender(); });
@@ -185,9 +188,12 @@ function renderAutomations({ view, ctx }) {
   view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Life automation builder", kickerIcon: "forge", title: "When this happens, do that", sub: "Every rule starts off. Quiet housekeeping happens by itself and is logged; changes to your plan are suggested; messages, money and deleting are never done for you." })}
     <div class="life-grid"><div class="life-col">${widget({ title: "Your rules", body: `<ul class="l-list">${rules.map((r, i) => `<li><label class="l-main" style="flex-direction:row;align-items:center;gap:10px"><input type="checkbox" data-rule="${i}" ${r.enabled ? "checked" : ""} style="width:20px;height:20px"><span><b>${esc(r.name)}</b><br><small>${esc(TRIGGERS[r.on])}${r.when?.days != null ? ` (${r.when.days} days)` : ""} → ${esc(ACTIONS[r.then.do].label)} · ${esc(tierWord(tierOf(r.then.do)))}</small></span></label><button class="l-mini" data-del="${i}" aria-label="Delete rule">×</button></li>`).join("")}</ul>`,
       foot: hits.length ? `${hits.length} would act now. They show on the Life dashboard.` : "Nothing would act right now." })}</div>
-    <div class="life-col">${widget({ title: "Build a rule", body: `<form id="ab" class="l-form"><label>When<select name="on">${Object.entries(TRIGGERS).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("")}</select></label><label>N days<input name="days" type="number" min="0" max="365" value="3"></label><label>In area<select name="domain"><option value="">Any</option>${DOMAINS.map((d) => `<option value="${d.id}">${esc(d.label)}</option>`).join("")}</select></label><label>Then<select name="do">${Object.entries(ACTIONS).map(([k, v]) => `<option value="${k}">${esc(v.label)} (${esc(tierWord(v.tier))})</option>`).join("")}</select></label><label class="wide">Title ({title} is the record's name)<input name="title" value="{title}"></label><button class="btn btn-light lg btn-sm"><span>Add rule</span></button></form>` })}</div></div></section>`;
+    <div class="life-col">${widget({ icon: "sparkles", title: "Describe a rule", body: `<form id="ab-say" class="l-capture"><input name="t" maxlength="200" placeholder="When a birthday is 7 days away, create a task to buy a card" aria-label="Describe a rule"><button class="l-mini">Make it</button></form><p class="sub" id="ab-say-out">Or “Every Sunday at 6pm start my weekly review”, “When a bill is 3 days away, schedule 10 minutes”.</p>` })}${widget({ title: "Build a rule", body: `<form id="ab" class="l-form"><label>When<select name="on">${Object.entries(TRIGGERS).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("")}</select></label><label>N days<input name="days" type="number" min="0" max="365" value="3"></label><label>In area<select name="domain"><option value="">Any</option>${DOMAINS.map((d) => `<option value="${d.id}">${esc(d.label)}</option>`).join("")}</select></label><label>Then<select name="do">${Object.entries(ACTIONS).map(([k, v]) => `<option value="${k}">${esc(v.label)} (${esc(tierWord(v.tier))})</option>`).join("")}</select></label><label class="wide">Title ({title} is the record's name)<input name="title" value="{title}"></label><button class="btn btn-light lg btn-sm"><span>Add rule</span></button></form>` })}</div></div></section>`;
   view.querySelectorAll("[data-rule]").forEach((c) => c.addEventListener("change", () => { const list = ctx.rules(); list[c.dataset.rule] = { ...list[c.dataset.rule], enabled: c.checked }; ctx.saveRules(list); haptic("select"); }));
   view.querySelectorAll("[data-del]").forEach((b) => b.addEventListener("click", () => { const list = ctx.rules(); const [gone] = list.splice(Number(b.dataset.del), 1); ctx.saveRules(list); ctx.say(`Deleted “${gone.name}”.`, { undo: () => { ctx.saveRules([...ctx.rules(), gone]); ctx.rerender(); } }); ctx.rerender(); }));
+  view.querySelector("#ab-say").addEventListener("submit", (e) => { e.preventDefault(); const r = ruleFromText(e.target.t.value); const out = view.querySelector("#ab-say-out");
+    if (!r) { out.textContent = "I couldn't turn that into a rule. Start with “When…” or “Every…”, or use the builder below."; haptic("warn"); return; }
+    const tier = ruleTier(r); ctx.saveRules([...ctx.rules(), { ...r, enabled: tier < 3 }]); haptic("success"); ctx.say(`Rule added: ${r.name}${tier === 3 ? " (off: it would send or pay, so Gradify only drafts it)" : ""}.`); ctx.rerender(); });
   view.querySelector("#ab").addEventListener("submit", (e) => { e.preventDefault(); const f = Object.fromEntries(new FormData(e.target)); const r = makeRule({ on: f.on, when: { days: Number(f.days), domain: f.domain || undefined }, then: { do: f.do, title: f.title, domain: f.domain || undefined }, enabled: true }); if (!r) return; ctx.saveRules([...ctx.rules(), r]); haptic("success"); ctx.rerender(); });
 }
 
@@ -206,7 +212,7 @@ async function renderBalance({ view, ctx }) {
 
 // ---------- privacy, data and history ----------
 async function renderPrivacy({ view, ctx }) {
-  const s = ctx.settings(), inv = inventory(ctx.repo.all(), s.perms), hist = ctx.repo.history().slice(-40).reverse(), receipts = s.receipts || [];
+  const s = ctx.settings(), inv = inventory(ctx.repo.all(), s.perms), hist = ctx.repo.history().slice(-80).reverse(), receipts = s.receipts || [];
   const checked = await Promise.all(receipts.map((r) => verifyReceipt(r)));
   view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Privacy, security and trust", kickerIcon: "shield", title: "Your data, your rules", sub: "Each area has its own switches. Health, money and people start private. Your Life records sync with your account, encrypted in transit and at rest; the vault is encrypted on this device before it goes anywhere." })}
     <div class="life-grid"><div class="life-col">${widget({ title: "Each area", body: `<ul class="l-list">${inv.map((d) => `<li data-dom="${d.domain}"><span class="l-main"><b>${esc(d.label)}</b><small>${d.count} record${d.count === 1 ? "" : "s"}${d.privateCount ? ` · ${d.privateCount} private` : ""}${d.sensitive ? " · sensitive" : ""}</small></span>
@@ -214,28 +220,35 @@ async function renderPrivacy({ view, ctx }) {
       foot: `<label><input type="checkbox" id="pv-ai" ${s.aiOn ? "checked" : ""}> Allow cloud AI for Life at all. Off by default: everything on these screens works on this device without it.</label>` })}
       ${widget({ icon: "shield", title: "What Gradify will never do on its own", body: `<ul class="l-notice">${SAFEGUARDS.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` })}</div>
     <div class="life-col">${widget({ icon: "upload", title: "Export or delete", body: `<p class="sub">Download everything in Life as one file (records, rules, settings, history; the vault only encrypted). Each export and deletion gets a receipt you can verify.</p>${receipts.length ? `<ul class="l-list">${receipts.slice(-6).reverse().map((r, i) => `<li><span class="l-st ${checked[receipts.length - 1 - i] ? "ok" : "critical"}"></span><span class="l-main"><b>${esc(r.op)}${r.domain ? `: ${esc(r.domain)}` : ""}</b><small>${esc(when(r.at))} · ${esc(r.id)} · ${checked[receipts.length - 1 - i] ? "verified" : "doesn't verify"}</small></span></li>`).join("")}</ul>` : ""}`, actions: `<button class="btn btn-light lg btn-sm" id="pv-exp"><span>Export everything</span></button><button class="btn btn-ghost lg btn-sm danger" id="pv-all"><span>Delete all of Life</span></button>` })}
-      ${widget({ icon: "clock", title: "History", body: hist.length ? `<ul class="l-list">${hist.map((h) => `<li><span class="l-main"><b>${esc(h.what)}: ${esc(h.title || "")}</b><small>${esc(when(h.at))} · ${esc(h.who === "rule" ? "an automation" : h.who === "suggestion" ? "a suggestion you accepted" : h.who)}</small></span>${h.id && h.what !== "rolled back" && h.what !== "undid" ? `<button class="l-mini" data-rb="${esc(h.key)}">Roll back</button>` : ""}</li>`).join("")}</ul>` : "", state: hist.length ? "ready" : "empty", empty: "Every change to Life, by you, an automation or a suggestion, is listed here.", foot: "Roll back puts a record back as it was before that change." })}</div></div></section>`;
-  view.querySelectorAll("[data-p]").forEach((c) => c.addEventListener("change", () => { const dom = c.closest("[data-dom]").dataset.dom, p = ctx.settings().perms || {}; ctx.saveSettings({ perms: { ...p, [dom]: { ...(p[dom] || {}), [c.dataset.p]: c.checked } } }); haptic("select"); }));
+      ${widget({ icon: "shield", title: "How your data is used", body: `<ul class="l-notice"><li><b>Stored:</b> in your Gradify account, encrypted in transit and at rest${ctx.crypt.on() ? ", and private records end-to-end encrypted with your keys" : ""}. Signed out, it's on this device only.</li><li><b>Used for:</b> your dashboard, plan, reminders and answers, worked out on your device.</li><li><b>Never:</b> sold, used for adverts, used to train AI, or shared without you choosing to.</li><li><b>AI:</b> ${s.aiOn ? "allowed for areas you've ticked, never for private records or sensitive areas" : "off: nothing from Life goes to any AI"}.</li><li><b>Kept:</b> until you delete it. Deleted records go from every device as soon as they sync${ctx.crypt.on() ? "; deleting an area also destroys its key, so any copy left in a backup can never be read" : ""}.</li></ul>`, actions: `<a class="l-mini" href="privacy.html#life">Privacy notice</a><a class="l-mini" href="#/lifesecurity">Security</a>` })}
+      ${Object.keys(s.consent || {}).length ? widget({ icon: "check", title: "Your consents", body: `<ul class="l-list">${Object.entries(s.consent).map(([d, at]) => `<li><span class="l-main"><b>${esc(domainOf(d)?.label || d)}</b><small>Explicit consent given ${esc(when(at))}</small></span><button class="l-mini" data-withdraw="${esc(d)}">Withdraw</button></li>`).join("")}</ul>`, foot: "Withdrawing switches the area off. Its records stay until you delete them." }) : ""}
+      ${widget({ icon: "clock", title: "History", actions: `<select id="pv-who" aria-label="Show changes by"><option value="">Everyone</option><option value="you">You</option><option value="rule">Automations</option><option value="suggestion">Suggestions you accepted</option><option value="import">Imports</option></select>`, body: hist.length ? `<ul class="l-list">${hist.map((h) => `<li data-who="${esc(h.who)}"><span class="l-main"><b>${esc(h.what)}: ${esc(h.title || "")}</b><small>${esc(when(h.at))} · ${esc(h.who === "rule" ? "an automation" : h.who === "suggestion" ? "a suggestion you accepted" : h.who)}</small></span>${h.id && h.what !== "rolled back" && h.what !== "undid" ? `<button class="l-mini" data-rb="${esc(h.key)}">Roll back</button>` : ""}</li>`).join("")}</ul>` : "", state: hist.length ? "ready" : "empty", empty: "Every change to Life, by you, an automation or a suggestion, is listed here.", foot: "Roll back puts a record back as it was before that change." })}</div></div></section>`;
+  view.querySelectorAll("[data-p]").forEach((c) => c.addEventListener("change", async () => { const dom = c.closest("[data-dom]").dataset.dom, p = ctx.settings().perms || {};
+    if (c.dataset.p === "on" && c.checked && !(await consent(ctx, dom))) { c.checked = false; return; } ctx.saveSettings({ perms: { ...p, [dom]: { ...(p[dom] || {}), [c.dataset.p]: c.checked } } }); haptic("select"); }));
   view.querySelector("#pv-ai").addEventListener("change", (e) => { ctx.saveSettings({ aiOn: e.target.checked }); haptic("select"); });
   const addReceipt = async (op, domain, counts) => { const r = await receipt({ op, domain, counts }); ctx.saveSettings({ receipts: [...(ctx.settings().receipts || []), r].slice(-30) }); return r; };
   view.querySelector("#pv-exp").addEventListener("click", async () => {
     const all = ctx.repo.all(), bundle = exportBundle({ records: all, rules: ctx.rules(), perms: ctx.settings().perms, prefs: ctx.settings().prefs, history: ctx.repo.history() });
     bundle.vault = ctx.repo.meta("_vault", null);
     const r = await addReceipt("export", null, { records: all.length });
-    bundle.receipt = r;
+    bundle.receipt = r; ctx.saveSettings({ lastBackup: new Date().toISOString() });
+    if (ctx.crypt.on() && !ctx.crypt.unlocked()) bundle.note += " Private records were locked when this was made, so they aren't in it: unlock them first for a full backup.";
     const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([JSON.stringify(bundle, null, 2)], { type: "application/json" })), download: `gradify-life-${dayKey(new Date())}.json` });
     document.body.append(a); a.click(); a.remove(); haptic("success"); ctx.rerender();
   });
   view.querySelectorAll("[data-erase]").forEach((b) => b.addEventListener("click", async () => {
     const dom = b.dataset.erase, n = ctx.repo.all().filter((r) => r.domain === dom).length;
     if (!(await confirmDestructive({ title: `Delete everything in ${domainOf(dom).label}?`, body: `${n} record${n === 1 ? "" : "s"} go from every device. This can't be undone. Export first if you might want them.`, confirm: `Delete ${n} record${n === 1 ? "" : "s"}` }))) return;
-    const gone = ctx.repo.eraseDomain(dom); await addReceipt("erase", dom, { records: gone }); haptic("warn"); ctx.rerender();
+    const gone = ctx.repo.eraseDomain(dom); const shredded = ctx.crypt.shred(dom); await addReceipt("erase", dom, { records: gone, ...(shredded ? { keyShredded: 1 } : {}) });
+    const c2 = { ...(ctx.settings().consent || {}) }; delete c2[dom]; ctx.saveSettings({ consent: c2 }); haptic("warn"); ctx.rerender();
   }));
   view.querySelector("#pv-all").addEventListener("click", async () => {
     const n = ctx.repo.all().length;
     if (!(await confirmDestructive({ title: "Delete all of Life?", body: `Every Life record (${n}), rule, setting, the vault and its history go from every device. Your studying, notes and flashcards stay.`, confirm: "Delete all of Life" }))) return;
     ctx.repo.eraseAll(); const r = await receipt({ op: "erase", domain: "all", counts: { records: n } }); ctx.saveSettings({ receipts: [r] }); haptic("warn"); location.hash = "#/life";
   });
+  view.querySelectorAll("[data-withdraw]").forEach((b) => b.addEventListener("click", () => { const d = b.dataset.withdraw, c2 = { ...(ctx.settings().consent || {}) }; delete c2[d]; const p = ctx.settings().perms || {}; ctx.saveSettings({ consent: c2, perms: { ...p, [d]: { ...(p[d] || {}), on: false } } }); haptic("select"); ctx.say(`Consent withdrawn: ${domainOf(d).label} is off.`); ctx.rerender(); }));
+  view.querySelector("#pv-who")?.addEventListener("change", (e) => { const who = e.target.value; view.querySelectorAll("[data-who]").forEach((li) => { li.hidden = Boolean(who) && li.dataset.who !== who; }); });
   view.querySelectorAll("[data-rb]").forEach((b) => b.addEventListener("click", () => { const h = ctx.repo.history().find((x) => x.key === b.dataset.rb); if (h && ctx.repo.rollback(h)) { haptic("success"); ctx.say(`Rolled back: ${h.title}`); ctx.rerender(); } }));
 }
 

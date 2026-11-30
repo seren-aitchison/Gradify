@@ -140,14 +140,14 @@ export function createRepo(backend, { now = () => Date.now(), historyCap = 300 }
     const rec = makeRecord({ ...(before || {}), ...input, updated: now() }, { now: now() });
     backend.put(rec.id, rec);
     undoStack.push({ id: rec.id, before });
-    record({ who, what: what || (before ? "changed" : "added"), id: rec.id, title: rec.title, domain: rec.domain, before });
+    record({ who, what: what || (before ? "changed" : "added"), id: rec.id, title: rec.title, domain: rec.domain, private: Boolean(rec.private || before?.private), before });
     return rec;
   }
   function remove(id, { who = "you" } = {}) {
     const before = read().find((r) => r.id === id); if (!before) return false;
     backend.del(id);
     undoStack.push({ id, before });
-    record({ who, what: "deleted", id, title: before.title, domain: before.domain, before });
+    record({ who, what: "deleted", id, title: before.title, domain: before.domain, private: Boolean(before.private), before });
     return true;
   }
   const archive = (id, opts) => { const r = read().find((x) => x.id === id); return r ? save({ ...r, archived: now(), status: "archived" }, { ...opts, what: "archived" }) : null; };
@@ -155,14 +155,14 @@ export function createRepo(backend, { now = () => Date.now(), historyCap = 300 }
   function undo() {
     const last = undoStack.pop(); if (!last) return null;
     if (last.before) backend.put(last.id, last.before); else backend.del(last.id);
-    record({ who: "you", what: "undid", id: last.id, title: last.before?.title || "" });
+    record({ who: "you", what: "undid", id: last.id, title: last.before?.title || "", domain: last.before?.domain, private: Boolean(last.before?.private) });
     return last;
   }
   /** put a record back as it was before one history entry (rollback of a rule or suggestion) */
   function rollback(entry) {
     if (!entry?.id) return false;
     if (entry.before) backend.put(entry.id, entry.before); else backend.del(entry.id);
-    record({ who: "you", what: "rolled back", id: entry.id, title: entry.title || "" });
+    record({ who: "you", what: "rolled back", id: entry.id, title: entry.title || "", domain: entry.domain, private: Boolean(entry.private) });
     return true;
   }
   return {

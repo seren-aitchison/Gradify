@@ -1,0 +1,141 @@
+// Gradify Life: end-to-end encryption for private records (docs/product/LIFEOS.md, "Security").
+//
+// When the learner turns it on, every private record (health, money, people, journal, anything marked private) is
+// encrypted on the device before it's saved or synced. The account, the database and anyone holding a copy see only
+// { id, _enc: { k, iv, ct } }: which key, a nonce, ciphertext. Not the area, not the title, not the size (padded).
+//
+// Keys:
+//   passphrase ──PBKDF2-SHA256 (600k)──▶ KEK ──wraps──▶ master key (AES-256)
+//   recovery key (32 random bytes, shown once) ──wraps──▶ the same master key, so a forgotten passphrase isn't fatal
+//   master key ──wraps──▶ one data key per area, each with an opaque id: deleting an area's wrapped key makes every
+//   record in it unreadable for good (crypto-shredding), without touching the others
+// Each record's ciphertext is bound to its id and key id (AES-GCM additional data), so a ciphertext can't be moved to
+// another record unnoticed. Changing the passphrase re-wraps the master key only (fast; nothing is re-encrypted).
+// Keys are non-extractable CryptoKeys in memory, cleared on lock. crypto.subtle (browsers, Node 20+).
+// tests/life.test.mjs
+
+const te = new TextEncoder(), td = new TextDecoder();
+const b64 = (buf) => { let s = ""; for (const x of new Uint8Array(buf)) s += String.fromCharCode(x); return btoa(s); };
+const unb64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+const rand = (n) => crypto.getRandomValues(new Uint8Array(n));
+export const ITER = 600000;
+export const BUCKETS = [512, 1024, 2048, 4096, 8192, 12288];
+
+async function kek(pass, salt, iterations) {
+  const base = await crypto.subtle.importKey("raw", te.encode(pass), "PBKDF2", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt, iterations }, base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+}
+const importAes = (raw, usages = ["encrypt", "decrypt"]) => crypto.subtle.importKey("raw", raw, { name: "AES-GCM", length: 256 }, false, usages);
+async function wrapRaw(key, raw, aad) { const iv = rand(12); return { iv: b64(iv), ct: b64(await crypto.subtle.encrypt({ name: "AES-GCM", iv, additionalData: te.encode(aad) }, key, raw)) }; }
+async function unwrapRaw(key, w, aad) { return new Uint8Array(await crypto.subtle.decrypt({ name: "AES-GCM", iv: unb64(w.iv), additionalData: te.encode(aad) }, key, unb64(w.ct))); }
+const recoveryText = (bytes) => b64(bytes).replace(/[^A-Za-z0-9]/g, "").slice(0, 40).match(/.{1,5}/g).join("-");
+const recoveryBytes = async (text) => new Uint8Array(await crypto.subtle.digest("SHA-256", te.encode(String(text).replace(/[^A-Za-z0-9]/g, ""))));
+
+/** pad to a fixed bucket so the ciphertext's length doesn't give away what kind of record it is (ISO 7816-4) */
+export function pad(bytes) {
+  const size = BUCKETS.find((b) => b >= bytes.length + 1); if (!size) throw new Error("Record too large to encrypt");
+  const out = new Uint8Array(size); out.set(bytes); out[bytes.length] = 0x80; return out;
+}
+export function unpad(bytes) {
+  let i = bytes.length - 1; while (i >= 0 && bytes[i] === 0) i--;
+  if (i < 0 || bytes[i] !== 0x80) throw new Error("Bad padding"); return bytes.slice(0, i);
+}
+
+/**
+ * A new keyring from a passphrase: { keyring (store it: wrapped keys only), recovery (show it once) }.
+ * keyring = { v, salt, iter, master: {iv,ct}, rescue: {iv,ct}, areas: { [area]: { id, iv, ct } } }
+ */
+export async function createKeyring(pass, { iterations = ITER, areas = [] } = {}) {
+  if (String(pass || "").length < 12) throw new Error("Use at least 12 characters.");
+  const salt = rand(16), masterRaw = rand(32), recovery = rand(32), recoveryCode = recoveryText(recovery);
+  const kr = { v: 1, salt: b64(salt), iter: iterations, master: await wrapRaw(await kek(pass, salt, iterations), masterRaw, "master"),
+    rescue: await wrapRaw(await importAes(await recoveryBytes(recoveryCode)), masterRaw, "rescue"), areas: {} };
+  const master = await importAes(masterRaw);
+  for (const a of areas) kr.areas[a] = await newAreaKey(master, a);
+  masterRaw.fill(0);
+  return { keyring: kr, recovery: recoveryCode };
+}
+async function newAreaKey(master, area) { const id = b64(rand(9)).replace(/[^A-Za-z0-9]/g, "x"); const raw = rand(32); const w = await wrapRaw(master, raw, `area:${id}`); raw.fill(0); return { id, ...w, area }; }
+
+/** open a keyring with the passphrase or the recovery code: { master, keys: Map(id → CryptoKey), idOf: area → id } */
+export async function unlockKeyring(kr, secret, { recovery = false } = {}) {
+  let masterRaw;
+  try {
+    masterRaw = recovery ? await unwrapRaw(await importAes(await recoveryBytes(secret)), kr.rescue, "rescue") : await unwrapRaw(await kek(secret, unb64(kr.salt), kr.iter), kr.master, "master");
+  } catch { throw new Error(recovery ? "That recovery code doesn't match" : "Wrong passphrase"); }
+  const session = { kr, masterRaw, master: await importAes(masterRaw), keys: new Map(), idOf: {} };
+  for (const [area, w] of Object.entries(kr.areas)) { const raw = await unwrapRaw(session.master, w, `area:${w.id}`); session.keys.set(w.id, await importAes(raw)); session.idOf[area] = w.id; raw.fill(0); }
+  return session;
+}
+/** the area's key in an open session, making one (and adding it to the keyring) if the area has none yet */
+export async function areaKey(session, area) {
+  // two records sealed at once in a new area must share one key, not mint two (one would be lost on reload)
+  session.making ||= new Map();
+  if (!session.idOf[area]) {
+    if (!session.making.has(area)) session.making.set(area, (async () => { const w = await newAreaKey(session.master, area); session.kr.areas = { ...session.kr.areas, [area]: w }; const raw = await unwrapRaw(session.master, w, `area:${w.id}`); session.keys.set(w.id, await importAes(raw)); raw.fill(0); session.idOf[area] = w.id; session.onKeyring?.(session.kr); })().finally(() => session.making.delete(area)));
+    await session.making.get(area);
+  }
+  return { id: session.idOf[area], key: session.keys.get(session.idOf[area]) };
+}
+/** a new passphrase: the master key is re-wrapped; records and the recovery code are unchanged */
+export async function changePassphrase(session, pass, { iterations = ITER } = {}) {
+  if (String(pass || "").length < 12) throw new Error("Use at least 12 characters.");
+  const salt = rand(16);
+  session.kr = { ...session.kr, salt: b64(salt), iter: iterations, master: await wrapRaw(await kek(pass, salt, iterations), session.masterRaw, "master") };
+  return session.kr;
+}
+/** crypto-shredding: the area's key goes from the keyring, so its records can never be decrypted again */
+export function shredArea(kr, area) { const { [area]: gone, ...rest } = kr.areas || {}; return { keyring: { ...kr, areas: rest }, shreddedId: gone?.id || null }; }
+export function lockSession(session) { if (session?.masterRaw) session.masterRaw.fill(0); if (session) { session.keys.clear(); session.master = null; } }
+
+/** encrypt one record: { id, _enc: { k, iv, ct } } (the id stays, so sync can merge it; nothing else is readable) */
+export async function sealRecord(session, rec) {
+  const { id: k, key } = await areaKey(session, rec.domain);
+  const iv = rand(12), body = pad(te.encode(JSON.stringify(rec)));
+  const ct = await crypto.subtle.encrypt({ name: "AES-GCM", iv, additionalData: te.encode(`${rec.id}|${k}`) }, key, body);
+  return { id: rec.id, _enc: { k, iv: b64(iv), ct: b64(ct) } };
+}
+export async function openRecord(session, sealed) {
+  const key = session.keys.get(sealed._enc.k); if (!key) throw new Error("No key for this record (its area was deleted)");
+  const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: unb64(sealed._enc.iv), additionalData: te.encode(`${sealed.id}|${sealed._enc.k}`) }, key, unb64(sealed._enc.ct));
+  const rec = JSON.parse(td.decode(unpad(new Uint8Array(pt))));
+  if (rec.id !== sealed.id) throw new Error("Record id mismatch");
+  return rec;
+}
+export const isSealed = (v) => Boolean(v && v._enc && v._enc.ct);
+
+/**
+ * A backend that keeps private records encrypted (kit/life/model.js createRepo takes it in place of lifeBackend).
+ * The repository is synchronous, so: unlock() decrypts every sealed record into memory once; list() serves plain
+ * and decrypted records; put() updates memory at once and writes the ciphertext straight after (flush() waits for
+ * it). While locked, sealed records aren't listed at all (lockedCount() says how many there are) and can't change.
+ */
+export function secureBackend(inner, { shouldSeal = (v) => Boolean(v?.private) } = {}) {
+  let session = null, enabled = false;
+  const open = new Map(), pending = new Set();
+  const write = (p) => { pending.add(p); p.finally(() => pending.delete(p)); return p; };
+  const sealedEntries = () => inner.list().filter((e) => isSealed(e.value));
+  return {
+    list() { return [...inner.list().filter((e) => !isSealed(e.value)).filter((e) => !open.has(e.key)), ...[...open].map(([key, value]) => ({ key, value }))]; },
+    put(key, value) {
+      if (enabled && value && value.id && shouldSeal(value)) {
+        if (!session) throw new Error("Unlock your private records first");
+        open.set(key, value); write(sealRecord(session, value).then((s) => inner.put(key, s)));
+      } else { open.delete(key); inner.put(key, value); }
+    },
+    del(key) { open.delete(key); inner.del(key); },
+    async unlock(s) {
+      session = s; enabled = true; open.clear();
+      for (const e of sealedEntries()) { try { open.set(e.key, await openRecord(s, e.value)); } catch { /* its area was shredded: unreadable by design */ } }
+      // anything private still in plain text (from before encryption was on) is encrypted now
+      for (const e of inner.list()) if (!isSealed(e.value) && e.value?.id && shouldSeal(e.value)) { open.set(e.key, e.value); await write(sealRecord(s, e.value).then((x) => inner.put(e.key, x))); }
+      return open.size;
+    },
+    lock() { lockSession(session); session = null; open.clear(); },
+    enable(on) { enabled = on; },
+    isUnlocked: () => Boolean(session),
+    lockedCount: () => (session ? 0 : sealedEntries().filter((e) => !String(e.key).startsWith("_")).length), // records, not their history
+    flush: () => Promise.all([...pending]),
+    session: () => session,
+  };
+}

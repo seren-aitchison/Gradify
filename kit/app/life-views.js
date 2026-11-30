@@ -15,22 +15,22 @@ import { openModal } from "../ui/overlay.js";
 import { DOMAINS, TYPES, domainOf, typeOf } from "../life/domains.js";
 import { neighbourhood, link, unlink, RELS, filter } from "../life/model.js";
 import { parseCapture, describeCapture } from "../life/capture.js";
-import { briefing, radar, cardSummary, consistency, forecast, progressOf, ask, nextBirthday, minutesByDomain, balance } from "../life/intel.js";
-import { evaluate, plan as planHit, ACTIONS } from "../life/automation.js";
-import { currentSeason, arrange, MODES } from "../life/modes.js";
-import { STEPS, CONNECTIONS, BASELINE, RESET, areasFrom, buildDashboard, linesFrom, BASIC } from "../life/onboarding.js";
+import { briefing, radar, cardSummary, consistency, forecast, progressOf, nextBirthday, balance } from "../life/intel.js";
+import { STEPS, CONNECTIONS, BASELINE, RESET, areasFrom, buildDashboard, linesFrom, BASIC, rulesFrom, layoutFrom, commitmentsFrom } from "../life/onboarding.js";
 import { parseIcs, parseVcf, parseCsv, fromBankCsv, fromTaskCsv, fromHealthCsv, fromEmail, classify, dedupe } from "../life/ingest.js";
-import { dayKey, freeMinutes, rank } from "../life/schedule.js";
-import { lifeContext, lifeStyles, widget, rowHtml, listHtml, recordForm, readForm, wireLife, addDialog, when, gbp, hueOf, statusHtml, flagsHtml, pageHead, metaOf } from "./life-ui.js";
+import { dayKey, rank } from "../life/schedule.js";
+import { lifeContext, lifeStyles, widget, listHtml, recordForm, readForm, wireLife, when, gbp, hueOf, statusHtml, flagsHtml, pageHead, metaOf } from "./life-ui.js";
 import { renderMore, MORE_ROUTES } from "./life-more.js";
+import { TOOL_ROUTES, renderTool, voiceButton, wireVoice, consent, recordExtras, wireRecordExtras, applyA11y, refreshNotices, bioCheck } from "./life-tools.js";
 
 const DAY = 864e5;
 const todayIso = () => new Date().toISOString().slice(0, 10);
 
 // ---------- capture: one line from anywhere ----------
 /** save a captured line: the thing itself, and any prerequisites linked to it with their cutoffs */
-export function saveCapture(ctx, text, { status } = {}) {
+export function saveCapture(ctx, text, { status, domain } = {}) {
   const p = parseCapture(text, { now: new Date() }); if (!p) return null;
+  if (domain) { p.domain = domain; p.type = "task"; p.prerequisites = p.prerequisites.map((x) => ({ ...x, domain })); }
   const vague = p.domain === "time" && !p.anchor && !p.amount && p.type === "task";
   const main = ctx.repo.save({ title: p.title, domain: p.domain, type: p.type, due: p.due, start: p.start, mins: p.mins, amount: p.amount, recur: p.recur, tags: p.tags, status: status || (vague ? "inbox" : "todo"), source: "capture", notes: p.raw !== p.title ? p.raw : "" });
   const pre = p.prerequisites.map((x) => ctx.repo.save({ title: x.title, domain: x.domain || main.domain, type: "errand", mins: x.mins, cutoff: x.cutoff, due: x.cutoff, place: x.place, source: "capture", links: [{ to: main.id, rel: "prerequisite_for" }], extra: { leadHours: x.leadHours } }));
@@ -40,15 +40,23 @@ export function saveCapture(ctx, text, { status } = {}) {
   return { p, main, pre, turnedOn: doms };
 }
 function captureBar(id = "lc") {
-  return `<form class="l-cap" id="${id}" autocomplete="off"><div class="l-capture"><input name="q" aria-label="Capture anything" placeholder="Capture anything: “birthday card for Sue, Friday 2pm”, “pay rent £650 on the 1st”" maxlength="500"><button class="btn btn-light btn-sm lg" type="submit"><span>Add</span></button></div><p class="l-preview" aria-live="polite"></p></form>`;
+  return `<form class="l-cap" id="${id}" autocomplete="off"><div class="l-capture"><input name="q" aria-label="Capture anything" placeholder="Capture anything: “birthday card for Sue, Friday 2pm”, “pay rent £650 on the 1st”" maxlength="500">${voiceButton(`${id}-v`)}<button class="btn btn-light btn-sm lg" type="submit"><span>Add</span></button></div><p class="l-preview" aria-live="polite"></p></form>`;
 }
 function wireCapture(root, ctx, sel = ".l-cap") {
   const f = root.querySelector(sel); if (!f) return;
   const inp = f.querySelector("input"), pv = f.querySelector(".l-preview");
+  wireVoice(f, `#${f.id}-v`, inp);
   inp.addEventListener("input", () => { const p = parseCapture(inp.value, { now: new Date() }); pv.textContent = p ? `${domainOf(p.domain)?.label} · ${typeOf(p.type).label} · ${describeCapture(p)}` : ""; });
   f.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const r = saveCapture(ctx, inp.value); if (!r) return;
+    // an area with special category data (health, money, people) needs a yes before anything lands in it
+    const p0 = parseCapture(inp.value, { now: new Date() }); if (!p0) return;
+    let r;
+    try {
+      if (domainOf(p0.domain)?.sensitive && !ctx.perms()[p0.domain]?.on && !(await consent(ctx, p0.domain))) r = saveCapture(ctx, inp.value, { status: "inbox", domain: "time" });
+      else r = saveCapture(ctx, inp.value);
+    } catch (x) { ctx.say(x.message); return; }
+    if (!r) return;
     haptic("success"); inp.value = ""; pv.textContent = "";
     const work = [...r.pre, ...(r.main.kind === "actionable" ? [r.main] : [])];
     ctx.say(`${r.main.status === "inbox" ? "In your Life inbox" : `Added to ${domainOf(r.main.domain).label}`}: “${r.main.title}”${r.pre.length ? ` and ${r.pre.length} thing${r.pre.length === 1 ? "" : "s"} to do before it` : ""}.${r.turnedOn.length ? ` ${r.turnedOn.map((d) => domainOf(d).label).join(", ")} switched on.` : ""}`,
@@ -57,16 +65,7 @@ function wireCapture(root, ctx, sel = ".l-cap") {
   });
 }
 
-// ---------- automations: tier 1 runs, tiers 2 and 3 wait ----------
-function runRules(ctx, { energy } = {}) {
-  const hits = evaluate(ctx.rules(), ctx.records(), { now: new Date(), fired: ctx.fired(), energy });
-  const quiet = hits.filter((h) => h.tier === 1), done = [];
-  for (const h of quiet) { const pl = planHit(h); for (const s of pl.saves || []) ctx.repo.save(s, { who: "rule", what: `${h.rule.name}` }); done.push(h.key); }
-  if (done.length) ctx.addFired(done);
-  return { applied: quiet, pending: hits.filter((h) => h.tier > 1) };
-}
-
-// ---------- the dashboard ----------
+// ---------- the dashboard (drawn from the widget registry in kit/app/life-dash.js) ----------
 async function renderDashboard({ view, ctx }) {
   const s = ctx.settings();
   if (!s.setup) {
@@ -76,106 +75,8 @@ async function renderDashboard({ view, ctx }) {
     view.querySelector("#l-basic").addEventListener("click", () => { ctx.saveSettings({ setup: true, perms: Object.fromEntries(BASIC.map((d) => [d, { on: true, ai: true }])) }); haptic("success"); ctx.rerender(); });
     return;
   }
-  const now = new Date(), records = ctx.records(), bl = await ctx.blocks(14, 14);
-  const todayBlocks = bl.filter((b) => b.day === dayKey(now));
-  const free = freeMinutes(dayKey(now), bl, ctx.prefs(), { now });
-  const latest = (type) => records.filter((r) => r.type === type).sort((a, b) => b.created - a.created)[0];
-  const sleep = latest("sleep"), mood = records.find((r) => r.type === "mood" && new Date(r.created).toISOString().slice(0, 10) === todayIso() && !r.extra?.metric);
-  const season = currentSeason(records, now), mode = MODES[s.mode] || MODES.normal;
-  const cash = records.filter((r) => r.type === "account" && r.amount != null).reduce((a, r) => a + r.amount, 0) || null;
-  const { applied, pending } = runRules(ctx, { energy: mood?.value });
-  const brief = briefing({ records: ctx.records(), blocks: todayBlocks, now, freeMins: free, sleepHours: sleep && (now - sleep.created) < 1.5 * DAY ? sleep.value : null, energy: mood?.value ?? null, cash, season: season.label });
-  const rad = radar(ctx.records(), { now, horizon: 14 }).slice(0, 8);
-  const enabled = ctx.enabled();
-  const urgent = [...new Set(rad.filter((x) => x.status === "critical").map((x) => x.domain))];
-  const order = arrange(enabled, { season, mode, urgent }), dash = s.dashboard;
-  const deckOrder = dash?.order ? [...new Set([...urgent, ...dash.order.filter((d) => enabled.includes(d) && !order.quiet.has(d)), ...order.order])] : order.order;
-  const next = brief.next;
-  const ans = view.dataset.ask || "";
-  const habits = ctx.records().filter((r) => r.type === "habit");
-  const bal = balance({ stated: s.stated, minutes: minutesByDomain(bl.filter((b) => b.day >= dayKey(now - 14 * DAY) && b.day <= dayKey(now)), ctx.records()) }).filter((x) => x.stated || x.actual).slice(0, 4);
-
-  const card = (id, i) => {
-    const d = domainOf(id), c = cardSummary(id, ctx.records(), { now, capacity: brief.capacity, blocks: todayBlocks });
-    return `<li class="lc panel glass lw${order.quiet.has(id) ? " quiet" : ""}" style="--hue:${hueOf(id)};--n:${i}" data-domain="${id}">
-      <button type="button" class="lc-spine" data-spine="${id}" aria-label="${esc(d.label)}: ${esc(c.metric)} ${esc(c.metricLabel)}"><h3>${icon(d.icon)}${esc(d.label)}</h3>${statusHtml(c.status)}</button>
-      <div class="lw-metric">${esc(c.metric)}<small>${esc(c.metricLabel)}</small></div>
-      ${c.next.length ? listHtml(c.next, { actions: false }) : `<p class="lw-empty">${esc(d.blurb)}</p>`}
-      <div class="lw-acts"><a class="l-mini" href="#/life/${id}">Open</a><button type="button" class="l-mini" data-life="add" data-domain="${id}">+ Add</button></div>
-      ${c.impact ? `<div class="lw-foot lc-impact">${esc(c.impact)}</div>` : ""}
-    </li>`;
-  };
-
-  view.innerHTML = `<section class="lifeos-page life-page" data-density="${esc(dash?.density || "compact")}">
-    ${pageHead({ kicker: new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }), kickerIcon: "home", title: s.prefs?.name ? `Hey, ${s.prefs.name}` : "Your life today",
-      sub: `<span class="l-season">${icon("leaf")} ${esc(season.label)}${season.rec?.end ? ` until ${esc(when(season.rec.end, { time: false }))}` : ""} · ${esc(mode.label)} mode <a class="l-mini" href="#/seasons">Change</a></span>`,
-      actions: `<a class="btn btn-ghost lg btn-sm" href="#/focus"><span>${icon("clock")} Focus</span></a><button class="btn btn-light lg btn-sm" type="button" id="l-plan"><span>Plan my week</span></button>` })}
-    ${captureBar()}
-    ${order.note ? `<p class="sub">${esc(order.note)}</p>` : ""}
-    <div class="life-grid">
-      <div class="life-col">
-        ${widget({ icon: "sparkles", title: "Daily briefing", status: brief.collisions.some((c) => c.status === "critical") ? "critical" : brief.headline === "On track" ? "ok" : "caution",
-          body: `<p><b>${esc(brief.headline)}.</b> ${esc(brief.focus)}</p>
-            <div class="l-stats">${brief.stats.map((x) => `<div><b>${esc(x.value)}</b><span>${esc(x.label)}</span></div>`).join("")}</div>
-            ${brief.notice.length ? `<h4 class="kicker">Things you might not have noticed</h4><ul class="l-notice">${brief.notice.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}
-            <div class="l-split"><div><h4>${icon("check")} Facts</h4>${brief.facts.length ? `<ul>${brief.facts.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : `<p class="sub">Nothing dated this week.</p>`}</div>
-            <div><h4>${icon("trend")} Estimates</h4><ul>${brief.estimates.map((f) => `<li>${esc(f)} <span class="l-tag est">Estimate</span></li>`).join("")}</ul></div></div>
-            ${brief.collisions.length ? brief.collisions.map((c) => `<p>${statusHtml(c.status)} <b>${esc(c.headline)}</b><br><span class="sub">${esc(c.detail)}</span></p>`).join("") : ""}`,
-          foot: "Built on this device from your records and plan. Facts are what's in them; estimates are labelled." })}
-        ${widget({ icon: "route", title: "What should I do next?", body: next ? `<div class="l-next" data-id="${esc(next.rec.id)}"><b>${esc(next.rec.title)}</b><span class="sub">${esc(domainOf(next.rec.domain).label)}${next.rec.mins ? ` · ${next.rec.mins} min` : ""} ${flagsHtml(next.rec)}</span><span class="l-why">Because: ${esc(next.why.join(", "))}</span>
-            <div class="lw-acts"><button type="button" class="btn btn-light lg btn-sm" data-life="focus"><span>Start in Focus</span></button><button type="button" class="l-mini" data-life="schedule">Schedule</button><button type="button" class="l-mini" data-life="done">Done</button></div></div>
-            ${brief.daily3.length > 1 ? `<h4 class="kicker">Your daily 3</h4>${listHtml(brief.daily3, { showDomain: true })}` : ""}`
-          : "", state: next ? "ready" : "empty", empty: "Nothing open. Capture what's on your mind above." })}
-        <h2 class="lo-h">Your areas</h2>
-        <ul class="life-deck" aria-label="Areas of your life">${deckOrder.map(card).join("")}</ul>
-        <p class="sub"><a href="#/lifesetup/areas">Add or remove areas</a> · <a href="#/lifeprivacy">Privacy for each area</a></p>
-      </div>
-      <div class="life-col">
-        ${widget({ icon: "bell", title: "Radar", metric: rad.length ? String(rad.length) : null, metricLabel: "coming up or overdue, next 14 days", body: rad.length ? `<ul class="l-list">${rad.map((x) => `<li data-id="${esc(x.id)}">${statusHtml(x.status)}<a class="l-main" href="#/life/r/${esc(x.id)}"><b>${esc(x.title)}</b><small>${esc(domainOf(x.domain).label)} · ${esc(x.line)}</small></a></li>`).join("")}</ul>` : "", state: rad.length ? "ready" : "empty", empty: "Bills, renewals, expiring documents, birthdays and deadlines will show here." })}
-        ${widget({ icon: "heartbeat", title: "Quick pulse", body: `<p class="sub">How's your energy? It shapes what Gradify suggests today.</p><div class="l-pulse" role="group" aria-label="Energy">${[1, 2, 3, 4, 5].map((n) => `<button type="button" data-energy="${n}" aria-pressed="${mood?.value === n}">${["", "Drained", "Low", "OK", "Good", "Great"][n]}</button>`).join("")}</div>
-          ${habits.length ? `<h4 class="kicker">Habits today</h4><ul class="l-list">${habits.map((h) => { const k = (h.log || []).some((l) => l.done && l.at.slice(0, 10) === todayIso()); return `<li data-id="${esc(h.id)}"><button type="button" class="l-done" data-life="done" aria-pressed="${k}" aria-label="${esc(h.title)}">${k ? icon("check") : ""}</button><span class="l-main"><b>${esc(h.title)}</b><small>${consistency(h).due ? `${consistency(h).pct}% kept, last 14 days` : "New: tick it off when it's done"}${h.extra?.minimum ? ` · smallest version: ${esc(h.extra.minimum)}` : ""}</small></span></li>`; }).join("")}</ul>` : ""}`,
-          foot: `Capacity today: ${brief.capacity}/100 <span class="l-tag est">Estimate</span>` })}
-        ${pending.length || applied.length ? widget({ icon: "bulb", title: pending.length ? `Review ${pending.length} smart adjustment${pending.length === 1 ? "" : "s"}` : "Automations", body: `${pending.map((h) => `<div class="l-check" data-key="${esc(h.key)}"><span class="l-main" style="flex:1"><b>${esc(h.title || h.rec.title)}</b><small>${esc(h.rule.name)} · ${h.tier === 3 ? "Needs your yes: Gradify only drafts this" : "A suggestion"}</small></span><button class="l-mini" data-hit="yes">${h.tier === 3 ? "Review" : "Yes"}</button><button class="l-mini" data-hit="no">Dismiss</button></div>`).join("")}
-          ${applied.length ? `<p class="sub">Done quietly just now: ${applied.map((h) => esc(h.summary)).join("; ")}. <a href="#/lifeprivacy">History</a></p>` : ""}`, actions: `<a class="l-mini" href="#/automations">Automations</a>` }) : ""}
-        ${widget({ icon: "search", title: "Ask your LifeOS", body: `<form id="l-ask" class="l-capture"><input name="q" aria-label="Ask a question" placeholder="What's due this week? Bills over £100? What can I do in 20 minutes?" value="${esc(ans)}"><button class="l-mini" type="submit">Ask</button></form><div id="l-ans"></div>`, foot: "Answered on this device from your records. Nothing is sent anywhere." })}
-        ${bal.length ? widget({ icon: "scales", title: "Reality check", body: `<div class="l-bal">${bal.map((b) => `<span>${esc(b.label)}</span><span class="l-bar" title="Stated ${b.stated}%, actual ${b.actual}%"><i style="width:${b.actual}%"></i><i class="stated" style="width:${b.stated}%"></i></span><span class="sub">${esc(b.word)}</span>`).join("")}</div>`, actions: `<a class="l-mini" href="#/balance">See it all</a>`, foot: "Filled bar: where your planned time went in the last 14 days. Outline: what you said matters." }) : ""}
-        ${widget({ icon: "calendar", title: "Today's plan", metric: `${Math.floor(free / 60)}h ${free % 60}m`, metricLabel: "free today, outside your plan and sleep", body: todayBlocks.length ? `<ul class="l-list">${todayBlocks.sort((a, b) => a.start_min - b.start_min).map((b) => `<li><span class="l-st ${b.cal === "life" ? "info" : "ok"}"></span><span class="l-main"><b>${esc(b.title)}</b><small>${String(Math.floor(b.start_min / 60)).padStart(2, "0")}:${String(b.start_min % 60).padStart(2, "0")}–${String(Math.floor(b.end_min / 60)).padStart(2, "0")}:${String(b.end_min % 60).padStart(2, "0")} · ${b.cal === "life" ? "Life" : b.cal === "study" ? "Study" : "Calendar"}</small></span></li>`).join("")}</ul>` : "", state: todayBlocks.length ? "ready" : "empty", empty: "Nothing planned today.", actions: `<a class="l-mini" href="#/plan">Smart Plan</a><a class="l-mini" href="#/lifereview">Weekly review</a>` })}
-      </div>
-    </div>
-  </section>`;
-  wireCapture(view, ctx);
-  wireLife(view, ctx);
-  // the deck on a phone: tapping a card's header brings it to the top of the pile
-  view.querySelector(".life-deck").addEventListener("click", (e) => {
-    const sp = e.target.closest("[data-spine]"); if (!sp) return;
-    const li = sp.closest(".lc"); haptic("select");
-    if (matchMedia("(max-width: 700px)").matches) { view.querySelectorAll(".lc.open").forEach((x) => x !== li && x.classList.remove("open")); li.classList.toggle("open"); li.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); }
-    else location.hash = `#/life/${sp.dataset.spine}`;
-  });
-  view.querySelectorAll("[data-energy]").forEach((b) => b.addEventListener("click", () => {
-    const v = Number(b.dataset.energy);
-    if (mood) ctx.repo.save({ ...mood, value: v }); else ctx.repo.save({ type: "mood", domain: "health", title: "Energy", value: v, private: true });
-    haptic("select"); ctx.rerender();
-  }));
-  view.querySelector("#l-plan").addEventListener("click", () => planWeek(ctx));
-  view.querySelector("#l-ask").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const q = e.target.q.value, a = ask(q, ctx.records(), { now: new Date(), freeToday: free, freeTomorrow: await ctx.freeOn(1) });
-    view.querySelector("#l-ans").innerHTML = a ? `<p>${esc(a.answer)}</p>${listHtml(a.items.filter(Boolean).slice(0, 8), { showDomain: true })}` : `<p class="sub">I can answer questions about what's due, money, free time, people and what to do next. Try “bills over £50”.</p>`;
-  });
-  view.querySelectorAll("[data-hit]").forEach((b) => b.addEventListener("click", async () => {
-    const key = b.closest("[data-key]").dataset.key, h = pending.find((x) => x.key === key);
-    if (b.dataset.hit === "no") { ctx.addFired([key]); ctx.rerender(); return; }
-    const pl = planHit(h);
-    if (pl.needsConfirm) {
-      openModal({ title: "Gradify won't do this on its own", body: `<p class="gx-confirm">“${esc(h.rule.name)}” would ${esc(ACTIONS[h.action].label.toLowerCase())}. Sending messages, moving money and deleting records are always yours to do. Gradify can make you a task to do it yourself.</p>`, actions: [{ label: "Not now", value: false }, { label: "Make me a task", primary: true, run: () => { ctx.repo.save({ type: "task", domain: h.rec.domain || "time", title: h.title || h.rec.title, links: h.rec.id ? [{ to: h.rec.id, rel: "about" }] : [], source: "rule" }, { who: "suggestion" }); ctx.addFired([key]); ctx.rerender(); } }] });
-      return;
-    }
-    for (const sv of pl.saves || []) ctx.repo.save(sv, { who: "suggestion", what: h.rule.name });
-    if (pl.schedule) await ctx.schedule(pl.schedule);
-    if (pl.lighten) await lighten(ctx);
-    ctx.addFired([key]); haptic("success"); ctx.rerender();
-  }));
+  const { renderDashboard: draw } = await import("./life-dash.js");
+  return draw({ view, ctx, captureBar, wireCapture, planWeek, lighten });
 }
 
 /** "Plan my week": the best few open items into free time, shown first as one card to approve */
@@ -301,10 +202,13 @@ async function renderRecord({ view, ctx }, id) {
       <div class="life-col">
         ${widget({ icon: "share", title: "Connected", body: `${n.related.length ? `<ul class="l-list">${[...n.out.map((l) => [l, "out"]), ...n.in.map((l) => [l, "in"])].map(([l, dir]) => `<li><a class="l-main" href="#/life/r/${esc(l.rec.id)}"><b>${esc(l.rec.title)}</b><small>${esc(dir === "out" ? RELS[l.rel] : `${RELS[l.rel]} this`)} · ${esc(domainOf(l.rec.domain).label)}</small></a>${dir === "out" ? `<button class="l-mini" data-unlink="${esc(l.rec.id)}" data-rel="${l.rel}" aria-label="Remove link">×</button>` : ""}</li>`).join("")}</ul>` : `<p class="lw-empty">Link this to a goal it moves forward, a person, a trip, a bill: anything.</p>`}
           <form id="l-link" class="l-form" style="grid-template-columns:1fr 1fr auto"><select name="rel" aria-label="How they're connected">${Object.entries(RELS).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("")}</select><select name="to" aria-label="Record">${others.map((o) => `<option value="${esc(o.id)}">${esc(o.title)} (${esc(domainOf(o.domain).label)})</option>`).join("")}</select><button class="l-mini">Link</button></form>`, actions: `<a class="l-mini" href="#/graph">See the graph</a>` })}
+        ${r.extra?.image ? widget({ icon: "upload", title: "Picture", body: `<img class="l-photo" src="${esc(r.extra.image)}" alt="${esc(r.title)}">` }) : ""}
+        ${recordExtras(r, ctx)}
         ${widget({ icon: "clock", title: "History", body: hist.length ? `<ul class="l-list">${hist.map((h) => `<li><span class="l-main"><b>${esc(h.what)}</b><small>${esc(when(h.at))} · by ${esc(h.who === "you" ? "you" : h.who === "rule" ? "an automation" : h.who)}</small></span></li>`).join("")}</ul>` : "", state: hist.length ? "ready" : "empty", empty: "No changes yet." })}
       </div>
     </div></section>`;
   wireLife(view, ctx);
+  wireRecordExtras(view, ctx, id);
   const form = view.querySelector("#l-rec"); let tm;
   form.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => { const next = readForm(form, ctx.repo.get(id)); if (!String(next.title || "").trim()) return; ctx.repo.save(next, { what: "edited" }); view.querySelector("#l-saved").textContent = "Saved."; }, 450); });
   form.addEventListener("change", (e) => { if (["type", "domain"].includes(e.target.name)) { ctx.repo.save(readForm(form, ctx.repo.get(id))); ctx.rerender(); } });
@@ -324,11 +228,13 @@ async function renderInbox({ view, ctx }) {
     ${captureBar("li-cap")}
     <div class="life-grid"><div class="life-col">
       ${widget({ icon: "checklist", title: items.length ? `${items.length} to sort` : "Inbox zero", metric: items.length ? String(items.length) : null, metricLabel: "waiting", state: items.length ? "ready" : "empty", empty: "Nothing waiting. Everything you've captured has a home.",
-        body: `<ul class="l-list">${items.map((r) => { const p = parseCapture(r.notes || r.title, { now: new Date() }); const sug = p && p.domain !== "time" ? p.domain : null; return `<li data-id="${esc(r.id)}"><a class="l-main" href="#/life/r/${esc(r.id)}"><b>${esc(r.title)}</b><small>${esc(sug ? `Looks like ${domainOf(sug).label}` : "No area yet")} · from ${esc(r.source)}</small></a>${sug ? `<button class="l-mini" data-file="${sug}">File in ${esc(domainOf(sug).label)}</button>` : ""}<select class="l-mini" data-move aria-label="Move to"><option value="">Move to…</option>${DOMAINS.map((d) => `<option value="${d.id}">${esc(d.label)}</option>`).join("")}</select><button class="l-mini" data-life="schedule">Schedule</button><button class="l-mini" data-life="archive">Let it go</button></li>`; }).join("")}</ul>`,
+        body: `<ul class="l-list">${items.map((r) => { const thumb = r.extra?.image ? `<img class="l-thumb" src="${esc(r.extra.image)}" alt="">` : ""; const p = parseCapture(r.notes || r.title, { now: new Date() }); const sug = p && p.domain !== "time" ? p.domain : null; return `<li data-id="${esc(r.id)}">${thumb}<a class="l-main" href="#/life/r/${esc(r.id)}"><b>${esc(r.title)}</b><small>${esc(sug ? `Looks like ${domainOf(sug).label}` : "No area yet")} · from ${esc(r.source)}</small></a>${sug ? `<button class="l-mini" data-file="${sug}">File in ${esc(domainOf(sug).label)}</button>` : ""}<select class="l-mini" data-move aria-label="Move to"><option value="">Move to…</option>${DOMAINS.map((d) => `<option value="${d.id}">${esc(d.label)}</option>`).join("")}</select><button class="l-mini" data-life="schedule">Schedule</button><button class="l-mini" data-life="archive">Let it go</button></li>`; }).join("")}</ul>`,
         actions: items.length ? `<button class="l-mini" id="li-all">File every suggestion</button>` : "" })}
     </div><div class="life-col">
       ${widget({ icon: "feather", title: "Paste an email", body: `<form id="li-mail" class="l-form"><label class="wide">A booking, bill, receipt or delivery email<textarea name="t" placeholder="Paste it here. It's read on this device; nothing is sent."></textarea></label><button class="btn btn-light lg btn-sm"><span>Read it</span></button></form><div id="li-mail-out"></div>` })}
+      ${widget({ icon: "upload", title: "A screenshot or receipt", body: `<p class="sub">Snap a receipt, ticket or screenshot. A small preview is kept with it (shrunk on this device) so you can sort it later.</p><label class="btn btn-ghost lg btn-sm"><span>Add a picture</span><input type="file" id="li-img" accept="image/*" capture="environment" hidden></label>` })}
       ${widget({ icon: "upload", title: "Import files", body: `<p class="sub">Calendars, contacts, bank statements, tasks and health data.</p>`, actions: `<a class="l-mini" href="#/lifesetup/import">Import</a>` })}
+      ${widget({ icon: "share", title: "Capture from anywhere", body: `<p class="sub">On iPhone, add Gradify to your Home Screen, then share text or a link to it. On a computer, drag this to your bookmarks bar and click it on any page:</p><p><a class="l-mini" href="javascript:void(open('${location.origin}${location.pathname}#/lifeinbox?add='+encodeURIComponent((getSelection()+'')||document.title+' '+location.href)))">Add to Gradify Life</a></p>` })}
     </div></div></section>`;
   wireCapture(view, ctx, "#li-cap");
   wireLife(view, ctx);
@@ -336,6 +242,14 @@ async function renderInbox({ view, ctx }) {
   view.querySelectorAll("[data-file]").forEach((b) => b.addEventListener("click", () => { file(b.closest("[data-id]").dataset.id, b.dataset.file); haptic("success"); ctx.rerender(); }));
   view.querySelectorAll("[data-move]").forEach((s) => s.addEventListener("change", () => { if (!s.value) return; file(s.closest("[data-id]").dataset.id, s.value); haptic("success"); ctx.rerender(); }));
   view.querySelector("#li-all")?.addEventListener("click", () => { let n = 0; view.querySelectorAll("[data-file]").forEach((b) => { file(b.closest("[data-id]").dataset.id, b.dataset.file); n++; }); ctx.say(`Filed ${n}.`); ctx.rerender(); });
+  view.querySelector("#li-img").addEventListener("change", async (e) => {
+    const f = e.target.files?.[0]; if (!f) return;
+    try {
+      const image = await thumbnail(f);
+      ctx.repo.save({ title: f.name.replace(/\.[a-z]+$/i, "").replace(/[_-]+/g, " ").slice(0, 80) || "Picture", status: "inbox", source: "capture", extra: { image } }, { what: "picture added" });
+      haptic("success"); ctx.rerender();
+    } catch { ctx.say("Couldn't read that picture."); }
+  });
   view.querySelector("#li-mail").addEventListener("submit", (e) => {
     e.preventDefault();
     const got = dedupe(fromEmail(e.target.t.value, { now: new Date() }), ctx.repo.all()); if (!got.length) return;
@@ -343,6 +257,17 @@ async function renderInbox({ view, ctx }) {
     view.querySelector("#li-mail-out").innerHTML = `<p>${statusHtml("info")} Found a <b>${esc(typeOf(r.type).label.toLowerCase())}</b>: <a href="#/life/r/${esc(r.id)}">${esc(r.title)}</a> ${esc(metaOf(r))}. Check the details: an email can be read wrongly.</p>`;
     e.target.reset(); haptic("success");
   });
+}
+
+/** a picture shrunk to a small JPEG data URL (≤ ~10 KB, under the account's 16 KB per-entry limit) */
+async function thumbnail(file) {
+  const img = await createImageBitmap(file);
+  for (const [w, q] of [[320, 0.6], [240, 0.5], [160, 0.45]]) {
+    const scale = Math.min(1, w / Math.max(img.width, img.height)), c = Object.assign(document.createElement("canvas"), { width: Math.round(img.width * scale), height: Math.round(img.height * scale) });
+    c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+    const url = c.toDataURL("image/jpeg", q); if (url.length < 10500) return url;
+  }
+  throw new Error("too big");
 }
 
 // ---------- setup: seven steps ----------
@@ -361,13 +286,13 @@ async function renderSetup({ view, ctx }, stepId = "you") {
     <label>Hard thinking goes best<select name="peak">${["morning", "afternoon", "evening"].map((x) => `<option ${prefs.peak === x ? "selected" : ""}>${x}</option>`).join("")}</select></label>
     <label>Notifications<select name="notify"><option value="digest">One daily digest</option><option value="important" ${prefs.notify === "important" ? "selected" : ""}>Only what's important</option><option value="all" ${prefs.notify === "all" ? "selected" : ""}>As things happen</option></select></label>
     <label>Density<select name="density"><option value="compact">Compact</option><option value="comfortable" ${s.dashboard?.density === "comfortable" ? "selected" : ""}>Comfortable</option></select></label>
-    <label class="wide">Accessibility: reduced motion, larger text and high contrast follow your device settings, and <a href="#/account">Settings › Preferences</a>.</label></form>`;
+    <fieldset class="wide"><legend class="sub">Accessibility (your device's reduced-motion and contrast settings always apply too)</legend><div class="l-chips">${[["large", "Larger text"], ["contrast", "Higher contrast"], ["calm", "Calm motion"]].map(([k, l]) => `<label class="l-mini"><input type="checkbox" name="a11y_${k}" ${s.a11y?.[k] ? "checked" : ""}> ${l}</label>`).join("")}</div></fieldset></form>`;
   if (step.id === "areas") body = `<div class="l-picks" role="group" aria-label="Areas">${DOMAINS.map((d) => `<button type="button" class="l-pick" data-area="${d.id}" aria-pressed="${on.includes(d.id)}" style="--hue:${hueOf(d.id)}">${icon(d.icon)}<span>${esc(d.label)}<small>${esc(d.blurb)}${d.sensitive ? " · private by default" : ""}</small></span></button>`).join("")}</div>`;
   if (step.id === "connect") body = `<ul class="l-list">${CONNECTIONS.map((c) => `<li><span class="l-main"><b>${esc(c.label)}</b><small>${esc(c.how)}</small></span><a class="l-mini" href="${c.route}">Set up</a></li>`).join("")}</ul><p class="sub">Live sign-in to banks, email and health accounts needs each provider's approval; until then every connection reads files you choose, on this device.</p>`;
-  if (step.id === "import") body = `<div class="l-form">${[["ics", "Calendar (.ics)", ".ics,text/calendar"], ["vcf", "Contacts (.vcf)", ".vcf,text/vcard"], ["bank", "Bank statement (.csv)", ".csv,text/csv"], ["tasks", "Tasks (.csv)", ".csv,text/csv"], ["health", "Health or wearable (.csv)", ".csv,text/csv"], ["notes", "Notes or goals (.txt, one per line)", ".txt,text/plain"]].map(([k, l, a]) => `<label>${l}<input type="file" data-imp="${k}" accept="${a}"></label>`).join("")}</div><div id="ls-imp"></div>`;
-  if (step.id === "baseline") body = `<form id="ls-f" class="l-form">${BASELINE.map(([k, q]) => `<label class="wide">${esc(q)}<textarea name="${k}">${esc(s.baseline?.[k] || "")}</textarea></label>`).join("")}</form><p class="sub">Goals and priorities you write here go into your Life inbox, one per line, ready to sort.</p>`;
+  if (step.id === "import") body = `<div class="l-form">${[["ics", "Calendar (.ics)", ".ics,text/calendar"], ["vcf", "Contacts (.vcf)", ".vcf,text/vcard"], ["bank", "Bank statement (.csv)", ".csv,text/csv"], ["tasks", "Tasks (.csv)", ".csv,text/csv"], ["health", "Health or wearable (.csv)", ".csv,text/csv"], ["notes", "Notes or goals (.txt, one per line)", ".txt,text/plain"], ["docs", "Documents list (.csv: name, expiry, number)", ".csv,text/csv"], ["habits", "Habits (.txt, one per line)", ".txt,text/plain"]].map(([k, l, a]) => `<label>${l}<input type="file" data-imp="${k}" accept="${a}"></label>`).join("")}</div><p><button type="button" class="l-mini" id="ls-goals">Bring in my Gradify study goals</button></p><div id="ls-imp"></div>`;
+  if (step.id === "baseline") body = `<form id="ls-f" class="l-form">${BASELINE.map(([k, q]) => `<label class="wide">${esc(q)}<textarea name="${k}">${esc(s.baseline?.[k] || "")}</textarea></label>`).join("")}</form><p class="sub">Goals and priorities go into your Life inbox, one per line, ready to sort. Commitments with days and times (“lectures Mon–Fri 9–5; football Wed 6pm”) become weekly events Gradify plans around. What you'd like handled switches on the matching automations, which you can change later.</p>`;
   if (step.id === "dashboard") { const dsh = buildDashboard({ areas: areasFrom(on), baseline: s.baseline || {} }); body = `<p>Your deck will lead with <b>${esc(dsh.order.slice(0, 3).map((d) => domainOf(d).label).join(", "))}</b>, in <b>${esc(dsh.density)}</b> density, with ${esc(dsh.widgets.join(", "))}.</p><ul class="life-deck">${dsh.order.map((d, n) => `<li class="lc panel glass lw" style="--hue:${hueOf(d)};--n:${n}"><div class="lc-spine"><h3>${icon(domainOf(d).icon)}${esc(domainOf(d).label)}</h3></div><p class="lw-empty">${esc(domainOf(d).blurb)}</p></li>`).join("")}</ul>`; }
-  if (step.id === "reset") body = `<div>${RESET.map(([k, t, sub]) => `<label class="l-check"><input type="checkbox" data-reset="${k}" ${(s.resetDone || []).includes(k) ? "checked" : ""}><span><b>${esc(t)}</b><br><span class="sub">${esc(sub)}</span>${k === "forgotten" ? `<form class="l-cap" id="ls-cap"><div class="l-capture"><input name="q" placeholder="What's on your mind?"><button class="l-mini">Add</button></div><p class="l-preview"></p></form>` : ""}</span></label>`).join("")}</div>`;
+  if (step.id === "reset") body = `<div>${RESET.map(([k, t, sub]) => `<label class="l-check"><input type="checkbox" data-reset="${k}" ${(s.resetDone || []).includes(k) ? "checked" : ""}><span><b>${esc(t)}</b><br><span class="sub">${esc(sub)}</span>${resetFor(k, ctx.records())}${k === "forgotten" ? `<form class="l-cap" id="ls-cap"><div class="l-capture"><input name="q" placeholder="What's on your mind?"><button class="l-mini">Add</button></div><p class="l-preview"></p></form>` : ""}</span></label>`).join("")}</div>`;
   view.innerHTML = `<section class="lifeos-page life-page setup">
     <div class="l-steps" aria-label="Step ${i + 1} of ${STEPS.length}">${STEPS.map((_, n) => `<i class="${n <= i ? "on" : ""}"></i>`).join("")}</div>
     ${pageHead({ kicker: `Step ${i + 1} of ${STEPS.length}`, title: step.title, sub: esc(step.sub) })}
@@ -378,24 +303,32 @@ async function renderSetup({ view, ctx }, stepId = "you") {
   view.querySelector("#ls-skip").addEventListener("click", () => { if (step.id === "reset") finish(); });
   view.querySelector("#ls-next").addEventListener("click", async (e) => {
     const f = view.querySelector("#ls-f");
-    if (step.id === "you" && f) { const v = Object.fromEntries(new FormData(f)); ctx.saveSettings({ prefs: { ...prefs, name: v.name.trim().slice(0, 40), tz: v.tz, weekStart: Number(v.weekStart), wake: mins(v.wake), sleep: mins(v.sleep), workFrom: mins(v.workFrom), workTo: mins(v.workTo), work: v.work === "1", peak: v.peak, notify: v.notify }, dashboard: { ...(s.dashboard || {}), density: v.density } }); }
-    if (step.id === "baseline" && f) { const v = Object.fromEntries(new FormData(f)); ctx.saveSettings({ baseline: v }); for (const k of ["goals", "priorities", "improve"]) for (const line of linesFrom(v[k])) if (!ctx.repo.all().some((r) => r.title === line)) ctx.repo.save({ title: line, type: k === "goals" ? "goal" : "task", domain: k === "goals" ? "goals" : "time", status: "inbox", source: "setup" }); }
-    if (step.id === "dashboard") ctx.saveSettings({ dashboard: buildDashboard({ areas: areasFrom(on), baseline: s.baseline || {} }) });
+    if (step.id === "you" && f) { const v = Object.fromEntries(new FormData(f)); ctx.saveSettings({ prefs: { ...prefs, name: v.name.trim().slice(0, 40), tz: v.tz, weekStart: Number(v.weekStart), wake: mins(v.wake), sleep: mins(v.sleep), workFrom: mins(v.workFrom), workTo: mins(v.workTo), work: v.work === "1", peak: v.peak, notify: v.notify }, dashboard: { ...(s.dashboard || {}), density: v.density }, notify: { ...(s.notify || {}), mode: v.notify }, a11y: { ...(s.a11y || {}), density: v.density, large: Boolean(v.a11y_large), contrast: Boolean(v.a11y_contrast), calm: Boolean(v.a11y_calm) } }); const { applyA11y } = await import("./life-tools.js"); applyA11y(ctx.settings().a11y); }
+    if (step.id === "baseline" && f) { const v = Object.fromEntries(new FormData(f)); ctx.saveSettings({ baseline: v }); for (const k of ["goals", "priorities", "improve"]) for (const line of linesFrom(v[k])) if (!ctx.repo.all().some((r) => r.title === line)) ctx.repo.save({ title: line, type: k === "goals" ? "goal" : "task", domain: k === "goals" ? "goals" : "time", status: "inbox", source: "setup" });
+      for (const ev of commitmentsFrom(v.commitments, { now: new Date() })) if (!ctx.repo.all().some((r) => r.title === ev.title && r.start === ev.start)) ctx.repo.save(ev, { what: "from setup" });
+      const turnOn = new Set(rulesFrom(v.automatic)); if (turnOn.size) { ctx.saveRules(ctx.rules().map((r) => (turnOn.has(r.id) ? { ...r, enabled: true } : r))); ctx.say(`Switched on ${turnOn.size} automation${turnOn.size === 1 ? "" : "s"}. Change them in Automations.`); } }
+    if (step.id === "dashboard") { const dsh = buildDashboard({ areas: areasFrom(on), baseline: s.baseline || {} }); ctx.saveSettings({ dashboard: dsh, layout: layoutFrom(dsh), a11y: { ...(s.a11y || {}), density: s.a11y?.density || dsh.density } }); }
     if (step.id === "reset") { e.preventDefault(); finish(); const open = ctx.records().filter((r) => r.kind === "actionable" && r.status === "todo"); if (open.length) await ctx.schedule(rank(open, { now: new Date() }).slice(0, 5).map((x) => x.rec)); location.hash = "#/life"; }
     haptic("tap");
   });
-  view.querySelectorAll("[data-area]").forEach((b) => b.addEventListener("click", () => {
+  view.querySelectorAll("[data-area]").forEach((b) => b.addEventListener("click", async () => {
     const id = b.dataset.area, p = ctx.settings().perms || {}, now = b.getAttribute("aria-pressed") !== "true", d = domainOf(id);
+    if (now && d.sensitive) { const { consent } = await import("./life-tools.js"); if (!(await consent(ctx, id))) return; }
     ctx.saveSettings({ setup: true, perms: { ...p, [id]: { ai: !d.sensitive, share: false, ...(p[id] || {}), on: now } } });
     b.setAttribute("aria-pressed", String(now)); haptic("select");
   }));
   view.querySelectorAll("[data-reset]").forEach((c) => c.addEventListener("change", () => { const set = new Set(ctx.settings().resetDone || []); c.checked ? set.add(c.dataset.reset) : set.delete(c.dataset.reset); ctx.saveSettings({ resetDone: [...set] }); haptic("tap"); }));
   wireCapture(view, ctx, "#ls-cap");
+  view.querySelector("#ls-goals")?.addEventListener("click", async () => {
+    const goals = await ctx.store.listGoals().catch(() => []), have = new Set(ctx.repo.all().map((r) => r.extra?.gradifyGoal).filter(Boolean));
+    const made = goals.filter((g) => g.status !== "archived" && !have.has(g.id)).map((g) => ctx.repo.save({ type: "goal", domain: "education", title: g.title, due: g.target_date ? new Date(`${g.target_date}T12:00`).toISOString() : null, why: g.why || "", source: "import", extra: { gradifyGoal: g.id } }, { who: "import", what: "from your study goals" }));
+    view.querySelector("#ls-imp").innerHTML = `<p>${statusHtml(made.length ? "ok" : "info")} ${made.length ? `Brought in ${made.length} study goal${made.length === 1 ? "" : "s"}. They stay in Goals too.` : "No new study goals to bring in."}</p>`; haptic(made.length ? "success" : "tap");
+  });
   view.querySelectorAll("[data-imp]").forEach((inp) => inp.addEventListener("change", async () => {
     const f = inp.files?.[0]; if (!f) return;
     if (f.size > 5e6) { ctx.say("That file is over 5 MB. Export a shorter date range."); return; }
     const text = await f.text(), k = inp.dataset.imp;
-    const got = k === "ics" ? parseIcs(text) : k === "vcf" ? parseVcf(text) : k === "bank" ? fromBankCsv(parseCsv(text)) : k === "tasks" ? fromTaskCsv(parseCsv(text)) : k === "health" ? fromHealthCsv(parseCsv(text)) : linesFrom(text.replace(/\n/g, ";")).map((t) => ({ title: t, status: "inbox", source: "import" }));
+    const got = k === "ics" ? parseIcs(text) : k === "vcf" ? parseVcf(text) : k === "bank" ? fromBankCsv(parseCsv(text)) : k === "tasks" ? fromTaskCsv(parseCsv(text)) : k === "health" ? fromHealthCsv(parseCsv(text)) : k === "docs" ? docsFrom(parseCsv(text)) : k === "habits" ? linesFrom(text.replace(/\n/g, ";")).map((t) => ({ type: "habit", domain: "habits", title: t, recur: "daily", source: "import" })) : linesFrom(text.replace(/\n/g, ";")).map((t) => ({ title: t, status: "inbox", source: "import" }));
     const fresh = dedupe(got, ctx.repo.all()), c = classify(fresh);
     for (const r of c.auto) ctx.repo.save(r, { who: "import", what: `imported from ${f.name}` });
     const doms = [...new Set(fresh.map((r) => r.domain).filter(Boolean))];
@@ -406,20 +339,53 @@ async function renderSetup({ view, ctx }, stepId = "you") {
     haptic("success");
   }));
 }
+/** a documents CSV (name, expiry, number) → document records */
+function docsFrom(rows) {
+  return rows.map((r) => { const k = Object.fromEntries(Object.entries(r).map(([a, b]) => [a.toLowerCase().trim(), String(b || "").trim()])); const title = k.name || k.document || k.title; if (!title) return null; const exp = Date.parse(k.expiry || k.expires || k["expiry date"] || ""); return { type: "document", domain: /passport|visa/i.test(title) ? "travel" : "admin", title, expires: Number.isFinite(exp) ? new Date(exp).toISOString() : null, ref: k.number || k.ref || "", private: true, source: "import" }; }).filter(Boolean);
+}
+/** the reset session: what's actually there for each step */
+function resetFor(k, recs) {
+  const now = Date.now(), soon = (d, days) => d && Date.parse(d) > now - DAY && Date.parse(d) < now + days * DAY, open = (r) => !["done", "archived"].includes(r.status) && !r.archived;
+  const pick = {
+    calendar: () => recs.filter((r) => r.kind === "temporal" && soon(r.start, 14) && !recs.some((x) => x.links.some((l) => l.to === r.id && l.rel === "prerequisite_for"))),
+    tasks: () => recs.filter((r) => r.kind === "actionable" && open(r) && r.created < now - 7 * DAY),
+    finances: () => recs.filter((r) => ["bill", "subscription"].includes(r.type) && open(r) && (soon(r.due, 31) || soon(r.renews, 31))),
+    goals: () => recs.filter((r) => r.type === "goal" && open(r)),
+    home: () => recs.filter((r) => r.domain === "home" && open(r) && ((r.stock != null && r.stock <= (r.extra?.low ?? 1)) || r.type === "item")),
+    commitments: () => recs.filter((r) => (["appointment", "trip", "booking"].includes(r.type) && soon(r.start, 31)) || (r.type === "person" && r.birthday && nextBirthday(r.birthday) && +nextBirthday(r.birthday) - now < 31 * DAY)),
+  }[k];
+  if (!pick) return "";
+  const list = pick();
+  return list.length ? `<ul class="l-list">${list.slice(0, 6).map((r) => `<li><a class="l-main" href="#/life/r/${esc(r.id)}"><b>${esc(r.title)}</b><small>${esc(metaOf(r))}</small></a></li>`).join("")}</ul>${list.length > 6 ? `<span class="sub">and ${list.length - 6} more</span>` : ""}` : `<br><span class="sub">${icon("check")} Nothing here.</span>`;
+}
 const hm = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
 const mins = (s) => { const [h, m] = String(s || "0:0").split(":").map(Number); return (h || 0) * 60 + (m || 0); };
 
 // ---------- the router's door ----------
-export const LIFE_ROUTES = ["life", "lifeinbox", "lifesetup", ...MORE_ROUTES];
+export const LIFE_ROUTES = ["life", "lifeinbox", "lifesetup", ...MORE_ROUTES, ...TOOL_ROUTES];
+const SENSITIVE_ROUTES = new Set(["health", "finance", "relationships"]);
 /** draw a Life route into the app's view: (name, arg, more) as kit/app/main.js passes them */
 export async function renderLife(name, arg, more, { view, store, toast, rerender }) {
   lifeStyles();
   const ctx = lifeContext({ store, toast, rerender });
   const env = { view, ctx };
+  applyA11y(ctx.settings().a11y);
+  refreshNotices(ctx);
+  // "Add to Gradify Life" from the share sheet, a bookmarklet or a shortcut: #/lifeinbox?add=…
+  const add = new URLSearchParams(location.hash.split("?")[1] || "").get("add");
+  if (add && name === "lifeinbox") { try { saveCapture(ctx, add.slice(0, 500), { status: "inbox" }); toast(esc(`In your Life inbox: “${add.slice(0, 80)}”`)); } catch (x) { toast(esc(x.message)); } history.replaceState(null, "", "#/lifeinbox"); }
+  // the device lock: sensitive areas, and records in them, need Face ID / Touch ID / a passkey first on this device
+  const target = name === "life" && arg === "r" ? ctx.repo.get(more[0])?.domain : name === "life" ? arg : null;
+  if (ctx.bioLocked() && target && SENSITIVE_ROUTES.has(target)) {
+    view.innerHTML = `<section class="lifeos-page life-page">${pageHead({ kicker: "Gradify Life", kickerIcon: "lock", title: `${domainOf(target).label} is locked`, sub: "This device asks for Face ID, Touch ID or your passcode before showing private areas." })}${widget({ icon: "lock", title: "Confirm it's you", body: `<p class="sub">Change this in Life security.</p>`, actions: `<button class="btn btn-light lg btn-sm" id="l-bio"><span>Unlock</span></button>` })}</section>`;
+    view.querySelector("#l-bio").addEventListener("click", async () => { if (await bioCheck(ctx)) rerender(); });
+    return;
+  }
   if (name === "life" && arg === "r" && more[0]) return renderRecord(env, more[0]);
   if (name === "life" && arg && domainOf(arg)) return renderArea(env, arg);
   if (name === "life") return renderDashboard(env);
   if (name === "lifeinbox") return renderInbox(env);
   if (name === "lifesetup") return renderSetup(env, arg || "you");
+  if (TOOL_ROUTES.includes(name)) return renderTool(name, arg, more, env);
   return renderMore(name, arg, more, env);
 }

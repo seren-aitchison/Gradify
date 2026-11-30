@@ -9,8 +9,9 @@ Every area feeds the same engine; none is a mini-app with its own tasks, reminde
 | Layer | Files |
 | --- | --- |
 | Engine (pure, tested in `tests/life.test.mjs`) | `kit/life/*.js` |
-| Screens in the study app | `kit/app/life-views.js`, `kit/app/life-more.js`, `kit/app/life-ui.js`, `kit/app/life.css` |
-| Storage and sync | the learner's record (`kit/data/learner-state.js`), kind `life`; migration `supabase/migrations/20261130120000_learner_state_life.sql` |
+| Screens in the study app | `kit/app/life-views.js`, `life-dash.js` (dashboard), `life-tools.js` (tasks, search, analytics, settings, security, shared spaces), `life-more.js`, `life-ui.js`, `life.css` |
+| Storage and sync | the learner's record (`kit/data/learner-state.js`), kind `life`; migration `supabase/migrations/20261130120000_learner_state_life.sql`; shared spaces `20261130130000_life_spaces.sql` (tested in `tests/life-spaces-db.test.mjs`) |
+| Checklist and DPIA | `docs/product/LIFEOS-CHECKLIST.md`, `docs/product/LIFEOS-DPIA.md` |
 | Navigation | a **Life** section in `kit/app/main.js` (`SECTIONS`); the phone tab bar and ⌘K search pick it up automatically |
 
 Life records work signed out and offline (they're in the service worker shell), sync to the account when signed in,
@@ -40,6 +41,21 @@ change per entry, habit logs keep their last 200 ticks.
   SHA-256 receipts), **vault** (`vault.js`: AES-256-GCM, PBKDF2-SHA256 600k iterations; only ciphertext is stored),
   **onboarding** (`onboarding.js`: seven skippable steps), **ingest** (`ingest.js`: .ics, .vcf, bank/task/health CSV,
   pasted emails; deduplicated and sorted into the same three tiers), **graph** (`graph.js`).
+- **Encryption** (`crypto.js`): optional end-to-end encryption of private records. A master key wrapped by a
+  passphrase key (PBKDF2, 600k) and separately by a one-time recovery code; one AES-256-GCM key per area, so deleting
+  an area destroys its key (crypto-shredding); records padded to fixed sizes and bound to their id. History entries
+  about private records are sealed too. Auto-lock when idle, a panic lock, passphrase change without re-encrypting.
+- **Views and search** (`views.js`): fourteen task views, plain-language search ("bills over £100", "people I haven't
+  contacted in 2 months"), bulk changes, saved views.
+- **Widgets** (`widgets.js`): the registry every dashboard widget comes from, five presets, and safe layouts
+  (reorder, resize, collapse, pin, hide; situational widgets such as an upcoming trip).
+- **Analytics** (`analytics.js`): time by area, completion, planned vs actual (from Focus), money (projection,
+  essential vs discretionary, unusual payments, unused subscriptions, price rises), wellbeing, busy weeks, goal and
+  habit intelligence, household servicing and restocking, and plain-English patterns with a confidence level.
+- **Assistant** (`assistant.js`): commands in the Ask box — plan, focus, log, remind, schedule, goal, checklist,
+  shopping from meals, prepare, draft (a mailto draft, confirmed, never sent), search, capture.
+- **Notices** (`notices.js`): reminders and the radar in the app's notification centre, per area, with quiet hours,
+  digest mode and a cap; and the .ics export.
 
 ## Screens
 
@@ -47,14 +63,17 @@ change per entry, habit logs keep their last 200 ticks.
 and the area deck — on a phone, a stack of cards, one per area, whose headers pile up as you scroll) ·
 `#/life/<area>` · `#/life/r/<id>` · `#/lifeinbox` · `#/lifesetup/<step>` · `#/lifereview` · `#/focus` ·
 `#/timeline` · `#/graph` · `#/journal` · `#/decisions` · `#/future` · `#/seasons` · `#/vault` · `#/automations` ·
-`#/balance` · `#/lifeprivacy`.
+`#/balance` · `#/lifeprivacy` · `#/lifetasks/<view>` · `#/lifesearch` · `#/lifeanalytics` · `#/lifesettings` ·
+`#/lifesecurity` · `#/lifeshared/<space>`.
 
 ## Not built, and why
 
 - **Live connections to banks, email and health accounts** need each provider's approval (Open Banking, Gmail and
   Microsoft verification, HealthKit needs a native app) and a server to hold tokens. Until then every connection reads
   files or pasted text on the device. Calendars already sync live through Smart Plan › Calendars.
-- **Drag-and-drop and resizable widgets**: the dashboard is the fixed four-zone layout (briefing, execution, radar,
-  pulse) plus the deck, ordered by season, mode and what's urgent; density is comfortable or compact.
-- **Lock-screen and home-screen widgets, voice capture**: need the native app.
+- **Home-screen and lock-screen widgets** need a native app. The web app has app shortcuts, a share target and a
+  bookmarklet for capture instead.
 - **Cloud AI**: off by default and not wired into Life. Health, money and people records can never be sent to it.
+- **The device lock** (WebAuthn) guards the screen on this device; it doesn't derive the encryption key, so the
+  passphrase is still needed to unlock end-to-end encrypted records.
+- Smaller gaps are listed, with reasons, as `[~]` items in `LIFEOS-CHECKLIST.md`.

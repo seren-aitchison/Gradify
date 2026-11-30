@@ -287,3 +287,171 @@ test("the knowledge graph lays out the same way every time and suggests links", 
 test("every area has a domain record shape the add form can draw", () => {
   for (const d of DOMAINS) assert.ok(domainOf(d.id).types.every((t) => Array.isArray(TYPES[t].fields)));
 });
+
+// ---------- round two: encryption, views, search, widgets, analytics, assistant, rules, notices ----------
+import { createKeyring, unlockKeyring, sealRecord, openRecord, secureBackend, changePassphrase, shredArea, pad, unpad } from "../kit/life/crypto.js";
+import { taskView, search, parseQuery, bulk, TASK_VIEWS, makeView } from "../kit/life/views.js";
+import { WIDGETS, PRESETS, normaliseLayout, visibleWidgets, moveWidget, nudge, cycleSize, patchWidget } from "../kit/life/widgets.js";
+import { timeByArea, completion, money, wellbeing, busyWeeks, goalIntelligence, habitIntelligence, household, patterns, plannedVsActual } from "../kit/life/analytics.js";
+import { interpret, draftMessage, prepare, ingredientsFor } from "../kit/life/assistant.js";
+import { ruleFromText, ruleTier } from "../kit/life/automation.js";
+import { notices, toIcs } from "../kit/life/notices.js";
+
+test("private records are end-to-end encrypted: padded, bound to their id, per-area keys, recovery code, shredding", async () => {
+  const { keyring, recovery } = await createKeyring("correct horse battery staple", { iterations: 1000 });
+  const s = await unlockKeyring(keyring, "correct horse battery staple");
+  const r = rec({ id: "s1", type: "sleep", domain: "health", value: 6 });
+  const sealed = await sealRecord(s, r);
+  assert.doesNotMatch(JSON.stringify(sealed), /health|sleep/i);
+  assert.equal(sealed._enc.ct.length, (await sealRecord(s, rec({ id: "s2", type: "sleep", domain: "health", value: 7, notes: "a bit longer" }))) ._enc.ct.length, "padding hides length");
+  assert.deepEqual((await openRecord(s, sealed)).value, 6);
+  await assert.rejects(openRecord(s, { ...sealed, id: "other" }), "a ciphertext moved to another record fails");
+  await assert.rejects(unlockKeyring(keyring, "wrong passphrase here"), /Wrong passphrase/);
+  const viaRecovery = await unlockKeyring(keyring, recovery, { recovery: true });
+  assert.equal((await openRecord(viaRecovery, sealed)).value, 6);
+  const kr2 = await changePassphrase(s, "a brand new passphrase", { iterations: 1000 });
+  assert.equal((await openRecord(await unlockKeyring(kr2, "a brand new passphrase"), sealed)).value, 6);
+  const { keyring: kr3 } = shredArea(kr2, "health");
+  await assert.rejects(openRecord(await unlockKeyring(kr3, "a brand new passphrase"), sealed), /No key/);
+  assert.deepEqual([...unpad(pad(new Uint8Array([1, 2, 3])))], [1, 2, 3]);
+});
+
+test("the secure backend keeps private records sealed at rest and readable only while unlocked", async () => {
+  const inner = memoryBackend(), sb = secureBackend(inner);
+  const { keyring } = await createKeyring("correct horse battery staple", { iterations: 1000 });
+  const repo = createRepo(sb);
+  repo.save({ id: "plain", title: "Buy milk", domain: "home" });
+  inner.put("old", rec({ id: "old", type: "bill", domain: "finance", title: "Rent", amount: 650 })); // private, from before
+  await sb.unlock(await unlockKeyring(keyring, "correct horse battery staple"));
+  repo.save({ id: "p", title: "Therapy", type: "appointment", domain: "health" });
+  await sb.flush();
+  assert.ok(inner.list().find((e) => e.key === "p").value._enc); assert.ok(inner.list().find((e) => e.key === "old").value._enc);
+  assert.equal(inner.list().find((e) => e.key === "plain").value.title, "Buy milk");
+  assert.equal(repo.get("p").title, "Therapy");
+  sb.lock(); assert.equal(repo.get("p"), null); assert.equal(sb.lockedCount(), 2); assert.equal(repo.get("plain").title, "Buy milk");
+  assert.throws(() => repo.save({ id: "q", title: "x", type: "sleep", domain: "health" }), /Unlock/);
+});
+
+test("task views, plain-language search, bulk changes and saved views", () => {
+  const items = [rec({ id: "a", title: "Essay", due: new Date(2026, 10, 30, 17).toISOString(), priority: 1, load: "high", extra: { context: "computer" } }),
+    rec({ id: "b", title: "Old form", due: new Date(2026, 10, 20).toISOString() }), rec({ id: "c", title: "Idea", status: "inbox" }),
+    rec({ id: "d", type: "bill", domain: "finance", title: "Insurance", amount: 320, due: new Date(2026, 11, 3).toISOString() }),
+    rec({ id: "e", type: "person", domain: "relationships", title: "Sam", extra: { lastContact: new Date(2026, 7, 1).toISOString() } }),
+    rec({ id: "f", type: "note", title: "Sydney flats", notes: "Bondi or Newtown" }), rec({ id: "g", type: "project", title: "Portfolio", status: "done" })];
+  assert.equal(TASK_VIEWS.length, 14);
+  assert.ok(taskView(items, "today", { now: NOW })[0].items.some((r) => r.id === "a"));
+  assert.equal(taskView(items, "overdue", { now: NOW })[0].items[0].id, "b");
+  assert.equal(taskView(items, "kanban", { now: NOW }).length, 4);
+  assert.equal(taskView(items, "context", { now: NOW }).find((g) => g.key === "computer").items[0].id, "a");
+  assert.equal(taskView(items, "calendar", { now: NOW }).length, 7);
+  assert.deepEqual(search("bills over £100", items, { now: NOW }).items.map((r) => r.id), ["d"]);
+  assert.deepEqual(search("notes about Sydney", items, { now: NOW }).items.map((r) => r.id), ["f"]);
+  assert.deepEqual(search("people I haven't contacted in 2 months", items, { now: NOW }).items.map((r) => r.id), ["e"]);
+  assert.deepEqual(search("completed projects this year", items, { now: NOW }).items.map((r) => r.id), ["g"]);
+  assert.ok(search("tasks due next week", items, { now: NOW }).items.some((r) => r.id === "a"));
+  assert.equal(parseQuery("in:health #sleep").tag, "sleep");
+  const changed = bulk(items, ["a", "b"], "snooze", 2); assert.equal(new Date(changed[0].due).getDate(), 2);
+  assert.equal(bulk(items, ["c"], "area", "home")[0].domain, "home");
+  assert.equal(makeView({ name: "Work", view: "context" }).view, "context");
+});
+
+test("widgets: presets, safe layouts, reorder, resize, pin, hide and situational widgets", () => {
+  assert.deepEqual(Object.keys(PRESETS), ["balanced", "focus", "wellness", "financial", "minimal"]);
+  let l = normaliseLayout([{ id: "nope" }, { id: "radar", size: "giant" }]);
+  assert.equal(l[0].id, "radar"); assert.equal(l[0].size, "standard"); assert.equal(l.length, Object.keys(WIDGETS).length);
+  l = normaliseLayout(null, "balanced");
+  assert.ok(!visibleWidgets(l).some((w) => w.id === "trip")); assert.ok(visibleWidgets(l, { situations: { trip: true } }).some((w) => w.id === "trip"));
+  l = patchWidget(l, "deck", { pinned: true }); assert.equal(visibleWidgets(l)[0].id, "deck");
+  l = moveWidget(l, "radar", 0); assert.equal(l[0].id, "radar"); l = nudge(l, "radar", 1); assert.equal(l[1].id, "radar");
+  assert.equal(cycleSize(l, "radar").find((w) => w.id === "radar").size, "expanded");
+  assert.equal(patchWidget(l, "deck", { size: "compact" }).find((w) => w.id === "deck").size, "standard", "a size it doesn't come in is refused");
+});
+
+test("analytics: time, completion, money, wellbeing, busy weeks, goals, habits, household and patterns", () => {
+  const tx = [10, 12, 11, 9, 10, 13, 12, 10, 11, 250].map((a, i) => makeRecord({ type: "transaction", domain: "finance", title: i === 9 ? "Laptop" : "Tesco", amount: a, tags: i < 9 ? ["groceries"] : [] }, { now: +NOW - (9 - i) * 2 * 864e5 }));
+  const m = money([...tx, rec({ type: "account", domain: "finance", title: "Current", amount: 1000 }), rec({ type: "subscription", domain: "finance", title: "Gym", amount: 30, recur: "monthly", extra: { lastUsed: "2026-08-01T00:00:00.000Z", previousAmount: 25 } })], { now: NOW });
+  assert.ok(m.unusual.some((r) => r.title === "Laptop")); assert.equal(m.waste.length, 1); assert.equal(m.rises.length, 1); assert.equal(m.monthlySubs, 30); assert.ok(m.essential.essential > 0);
+  const sleep = [5, 5.5, 6, 5, 5.5].map((v, i) => makeRecord({ type: "sleep", domain: "health", value: v }, { now: +NOW - i * 864e5 }));
+  const moods = [4, 4, 2, 2].map((v, i) => makeRecord({ type: "mood", domain: "health", value: v }, { now: +NOW - (3 - i) * 4 * 864e5 }));
+  const w = wellbeing([...sleep, ...moods], { now: NOW }); assert.equal(w.moodTrend, "falling"); assert.ok(w.sleepDebt > 5); assert.equal(w.burnout, true);
+  const bw = busyWeeks([{ day: dayKey(NOW), start_min: 480, end_min: 1100, cal: "study" }], {}, { now: NOW }); assert.equal(bw.length, 4); assert.equal(bw[0].overloadedDays.length, 1);
+  const goal = rec({ id: "g", type: "goal", domain: "goals", title: "Run 10k" });
+  assert.equal(goalIntelligence([goal], { now: NOW }).noActions.length, 1);
+  const habit = makeRecord({ type: "habit", domain: "habits", title: "Read", recur: "daily" }, { now: +NOW - 20 * 864e5 });
+  assert.equal(habitIntelligence([habit], { now: NOW })[0].abandoned, true);
+  const boiler = rec({ type: "item", domain: "home", title: "Boiler", extra: { serviceEvery: 365, serviced: "2025-12-01T00:00:00.000Z" } });
+  assert.equal(household([boiler], { now: NOW }).service.length, 1);
+  assert.ok(household(tx, { now: NOW }).restock.some((x) => x.title === "tesco"));
+  assert.ok(Array.isArray(patterns([...sleep, ...moods], [], { now: NOW })));
+  assert.equal(timeByArea([{ day: dayKey(NOW), start_min: 600, end_min: 660, cal: "study" }], [], { now: NOW }).at(-1).areas.education, 60);
+  assert.equal(completion([], { now: NOW }).rate, null); assert.match(plannedVsActual([]).line, /Focus/);
+});
+
+test("the assistant turns commands into actions, and only drafts messages", () => {
+  assert.equal(interpret("plan my week").intent, "plan");
+  assert.equal(interpret("log 5km run", { now: NOW }).record.type, "workout");
+  assert.equal(interpret("log 7.5h sleep").record.value, 7.5);
+  assert.equal(interpret("remind me to call mum at 6pm", { now: NOW }).intent, "remind");
+  const sch = interpret("schedule 2 hours for my dissertation"); assert.equal(sch.record.mins, 120); assert.equal(sch.record.title, "Dissertation");
+  assert.equal(interpret("create a goal to save £5,000 by June", { now: NOW }).record.target, 5000);
+  assert.equal(interpret("find my passport").q, "passport");
+  assert.equal(interpret("start a focus session").intent, "focus");
+  assert.equal(interpret("what's due this week?").intent, "ask");
+  const d = interpret("draft an email to Sue about Friday"); assert.equal(d.intent, "draft"); assert.ok(d.consequential);
+  assert.match(draftMessage({ to: "Sue", about: "Friday" }).href, /^mailto:/);
+  const ev = rec({ id: "ev", type: "event", title: "Interview", start: new Date(2026, 11, 1, 10).toISOString() });
+  const prep = rec({ id: "pp", title: "Prepare", links: [{ to: "ev", rel: "prerequisite_for" }] });
+  assert.equal(prepare([ev, prep], { now: NOW })[0].needs[0].id, "pp");
+  const recipe = rec({ id: "rc", type: "recipe", title: "Chilli", notes: "- beans\n- rice" });
+  assert.deepEqual(ingredientsFor([recipe, rec({ type: "meal", title: "Chilli", start: new Date(2026, 11, 1, 19).toISOString(), links: [{ to: "rc", rel: "linked" }] })], { now: NOW }), ["beans", "rice"]);
+});
+
+test("rules from a sentence, scheduled rules and multi-step rules", () => {
+  const r = ruleFromText("When a birthday is 7 days away, create a task to buy a card for {title}");
+  assert.equal(r.on, "birthday_soon"); assert.equal(r.then.do, "task"); assert.equal(r.when.days, 7);
+  const s = ruleFromText("Every Sunday at 6pm start my weekly review"); assert.equal(s.on, "schedule"); assert.equal(s.when.dow, 0); assert.equal(s.when.at, 1080); assert.equal(s.then.do, "review");
+  assert.equal(ruleFromText("hello there"), null);
+  const sunday = new Date(2026, 11, 6, 19); // a Sunday, 19:00
+  assert.equal(evaluate([{ ...s, enabled: true }], [], { now: sunday }).length, 1);
+  assert.equal(evaluate([{ ...s, enabled: true }], [], { now: NOW }).length, 0);
+  const multi = makeRule({ on: "overdue", then: { do: "snooze", steps: [{ do: "snooze" }, { do: "message" }] }, enabled: true });
+  assert.equal(ruleTier(multi), 3);
+  const hits = evaluate([multi], [rec({ title: "Late", due: new Date(2026, 10, 1).toISOString() })], { now: NOW });
+  assert.ok(plan(hits[0]).needsConfirm);
+});
+
+test("notifications respect areas, mode, quiet hours and a cap; Life exports as a calendar", () => {
+  const items = [rec({ id: "x", title: "Late", due: new Date(2026, 10, 25).toISOString() }), rec({ id: "y", type: "bill", domain: "finance", title: "Rent", amount: 650, due: new Date(2026, 11, 1).toISOString() }), rec({ id: "z", title: "Call", extra: { remindAt: new Date(2026, 10, 30, 10).toISOString() } })];
+  const n = notices(items, { now: NOW, prefs: { mode: "all" } }); assert.ok(n.some((x) => x.title === "Call")); assert.ok(n.every((x) => x.key && x.href));
+  assert.equal(notices(items, { now: NOW, prefs: { mode: "all", areas: { finance: false } } }).some((x) => x.title === "Rent"), false);
+  assert.equal(notices(items, { now: NOW, prefs: { mode: "digest" } }).length, 1);
+  assert.equal(notices(items, { now: NOW, prefs: { mode: "off" } }).length, 0);
+  assert.ok(notices(items, { now: NOW, prefs: { mode: "all", cap: 1 } }).length === 1);
+  const ics = toIcs([rec({ title: "Dentist, check-up", start: new Date(2026, 11, 2, 15).toISOString(), mins: 30 })], { now: NOW });
+  assert.match(ics, /BEGIN:VEVENT[\s\S]*SUMMARY:Dentist\\, check-up/);
+});
+
+import { rulesFrom, layoutFrom, commitmentsFrom } from "../kit/life/onboarding.js";
+test("setup answers become rules, a layout and weekly commitments", () => {
+  assert.deepEqual(rulesFrom("pay my bills, birthdays, and stop me forgetting things"), ["r-birthday", "r-bill", "r-overdue"]);
+  const l = layoutFrom({ widgets: ["briefing", "next", "radar", "deck", "money"] });
+  assert.equal(l.find((w) => w.id === "money").hidden, false); assert.equal(l.find((w) => w.id === "habits").hidden, true);
+  const ev = commitmentsFrom("lectures Mon-Fri 9-5; football Wed 6pm", { now: NOW });
+  assert.equal(ev.filter((e) => e.title === "Lectures").length, 5); assert.equal(ev.find((e) => e.title === "Football").mins, 60);
+  assert.equal(new Date(ev.find((e) => e.title === "Football").start).getHours(), 18); assert.equal(ev[0].domain, "education");
+});
+
+test("with encryption on, the history of a private record is sealed too, and concurrent new-area keys don't clash", async () => {
+  const inner = memoryBackend(), sb = secureBackend(inner, { shouldSeal: (v) => Boolean(v?.private || v?.before?.private) });
+  const { keyring } = await createKeyring("correct horse battery staple", { iterations: 1000 });
+  const s = await unlockKeyring(keyring, "correct horse battery staple"); await sb.unlock(s);
+  const repo = createRepo(sb);
+  repo.save({ id: "m1", title: "Therapy", type: "appointment", domain: "health", private: true });
+  repo.save({ id: "m2", title: "Debt plan", type: "budget", domain: "finance", private: true });
+  await sb.flush();
+  assert.doesNotMatch(JSON.stringify(inner.list()), /Therapy|Debt plan/);
+  assert.ok(repo.history().some((h) => h.title === "Therapy"));
+  assert.equal(new Set(Object.values(s.kr.areas).map((a) => a.id)).size, Object.keys(s.kr.areas).length);
+  const again = await unlockKeyring(s.kr, "correct horse battery staple"), sb2 = secureBackend(inner); await sb2.unlock(again);
+  assert.equal(createRepo(sb2).get("m2").title, "Debt plan");
+});

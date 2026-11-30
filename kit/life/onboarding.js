@@ -66,3 +66,44 @@ export function buildDashboard({ areas = BASIC, baseline = {}, connected = [] } 
 
 /** turn a baseline answer into captured lines for the inbox ("Pass my driving test, save £2k" → two lines) */
 export const linesFrom = (text) => String(text || "").split(/\n|;|,(?![^(]*\))| and (?=[a-z])/i).map((s) => s.trim()).filter((s) => s.length > 2).slice(0, 12);
+
+// ---------- from the baseline answers to a working setup ----------
+const RULE_WORDS = [["r-birthday", /\b(birthday|card|gift)s?\b/i], ["r-stock", /\b(shopping|groceries|run(ning)? out|stock|supplies)\b/i], ["r-trip", /\b(trip|travel|pack(ing)?|holiday)s?\b/i],
+  ["r-renew", /\b(subscriptions?|renewals?)\b/i], ["r-expiry", /\b(passport|licen[cs]e|expir\w*|documents?)\b/i], ["r-energy", /\b(energy|tired|burn ?out|rest)\b/i],
+  ["r-bill", /\b(bills?|rent|pay(ments?)?)\b/i], ["r-sunday", /\b(review|plan(ning)? (my|the) week|weekly)\b/i], ["r-overdue", /\b(overdue|late|forget\w*|reschedul\w*)\b/i]];
+/** "What would you like Gradify to handle?" → the starter rules to switch on */
+export const rulesFrom = (text = "") => RULE_WORDS.filter(([, re]) => re.test(text)).map(([id]) => id);
+
+/** the dashboard step's widgets → a widget-registry layout (kit/life/widgets.js) */
+export function layoutFrom(dash) {
+  const want = new Set(["today", ...(dash?.widgets || []).map((w) => (w === "free" ? "plan" : w)), "pulse", "proposals", "ask"]);
+  const order = ["today", "briefing", "next", "nextup", "plan", "radar", "pulse", "proposals", "money", "goals", "habits", "trip", "ask", "balance", "scorecard", "inbox", "deck"];
+  return order.map((id) => ({ id, size: "standard", hidden: !(want.has(id) || id === "nextup" || id === "trip" || id === "deck"), collapsed: false, pinned: false }));
+}
+
+const DOW = { mon: 1, tue: 2, wed: 3, thu: 4, fri: 5, sat: 6, sun: 0 };
+/** "lectures Mon–Fri 9–5; football Wed 6pm; care for mum Sat" → weekly events, one per line or clause */
+export function commitmentsFrom(text = "", { now = new Date() } = {}) {
+  const out = [];
+  for (const raw of String(text).split(/[\n;,]+/).map((x) => x.trim()).filter(Boolean)) {
+    const s = raw.toLowerCase();
+    const range = s.match(/\b(mon|tue|wed|thu|fri|sat|sun)\w*\s*(?:-|–|to)\s*(mon|tue|wed|thu|fri|sat|sun)\w*/);
+    let days = [];
+    if (range) { let d = DOW[range[1]]; for (let k = 0; k < 7; k++) { days.push(d); if (d === DOW[range[2]]) break; d = (d + 1) % 7; } }
+    else if (/\bweekdays?\b/.test(s)) days = [1, 2, 3, 4, 5];
+    else if (/\bweekends?\b/.test(s)) days = [6, 0];
+    else days = [...s.matchAll(/\b(mon|tue|wed|thu|fri|sat|sun)\w*/g)].map((m) => DOW[m[1]]);
+    const t = s.match(/\b(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)?\s*(?:-|–|to|until)\s*(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)?/) || s.match(/\b(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)\b/);
+    const toMin = (h, m, ap, ref) => { let x = Number(h) % 12; if (ap === "pm" || (!ap && ref != null && Number(h) < 8)) x += 12; else if (!ap && Number(h) === 12) x = 12; return x * 60 + Number(m || 0); };
+    const start = t ? toMin(t[1], t[2], t[3] || t[6], 1) : null, end = t && t[4] ? toMin(t[4], t[5], t[6], start) : start != null ? start + 60 : null;
+    const title = raw.replace(/\b(mon|tue|wed|thu|fri|sat|sun)\w*\b|\bweekdays?\b|\bweekends?\b|\d{1,2}([:.]\d{2})?\s*(am|pm)?|[-–]|\bto\b|\buntil\b|\bon\b|\bevery\b|\bat\b|\bfrom\b/gi, " ").replace(/\s+/g, " ").trim();
+    if (!title || !days.length) continue;
+    for (const d of [...new Set(days)]) {
+      const day = new Date(now); day.setHours(0, 0, 0, 0); day.setDate(day.getDate() + ((d - day.getDay() + 7) % 7));
+      const st = new Date(day); if (start != null) st.setMinutes(start);
+      out.push({ type: "event", domain: /lecture|class|seminar|uni|study/i.test(title) ? "education" : /work|shift|job/i.test(title) ? "career" : /care|mum|dad|family|kids?/i.test(title) ? "relationships" : /gym|football|run|sport|swim|training/i.test(title) ? "health" : "time",
+        title: title.replace(/^\w/, (c) => c.toUpperCase()), start: start != null ? st.toISOString() : null, mins: start != null ? end - start : null, recur: "weekly", source: "setup", status: "todo" });
+    }
+  }
+  return out;
+}
