@@ -37,6 +37,9 @@ function linkOptions() {
   return [...out, { href: "#/review", title: "Flashcards due" }, { href: "#/revise", title: "Revision Centre" }];
 }
 
+// rebuild state outlives one calendar: a rebuild in progress, or a recovery still to finish, holds across visits to Plan
+const REBUILD = { busy: false, retry: null };
+
 export async function mountCalendar(host, ctx) {
   const pref = readPref(), phone = matchMedia("(max-width: 700px)").matches;
   const today = dayKey(Date.now());
@@ -361,10 +364,11 @@ export async function mountCalendar(host, ctx) {
     proposal({ title: `Revision for ${x.title}`, intro: `Spaced out before ${dl(x.day, { weekday: "long", day: "numeric", month: "long" })}, in your free time, each marked a priority so it isn't moved. Change or remove any of them afterwards.${adds.length ? "" : " There's no free time before it: add study time in your hours, or plan it yourself."}`, rows: adds.map((b) => row("add", b)), applyLabel: "Add these sessions",
       apply: async () => { const made = []; for (const b of adds) { const { m, ...r } = b; const s = await ctx.store.saveBlock(r); made.push(s); await setMeta(s.id, { ...m, d: s.day }); } await refresh(); say(`Added ${made.length} revision ${made.length === 1 ? "session" : "sessions"}.`, { key: "pc", undo: async () => { for (const s of made) await ctx.store.deleteBlock(s.id); await refresh(); } }); } });
   }
-  // while a failed rebuild still has sessions to put back, another rebuild waits (its recovery would replace this one's)
-  let recovering = false;
   function replanFlow() {
-    if (recovering) { say("Finish putting your plan back first: use Try again on the notice below.", { key: "pc", tone: "warn" }); return; }
+    // one rebuild at a time, and none while a failed one still has sessions to put back (kept across visits to Plan);
+    // the recovery's Try again is offered again here, in case its notice was dismissed
+    if (REBUILD.busy) { say("Your plan is still being rebuilt. One moment.", { key: "pc" }); return; }
+    if (REBUILD.retry) { say("Some sessions from the last rebuild haven't been put back yet.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => REBUILD.retry() } }); return; }
     let rest = [...(intel().rest || [])], days = 7;
     const names = [[1, "Mon"], [2, "Tue"], [3, "Wed"], [4, "Thu"], [5, "Fri"], [6, "Sat"], [0, "Sun"]];
     const dlg = openModal({ title: "Rebuild Gradify's plan", size: "lg", body: `<div class="pc-prop">
@@ -388,7 +392,8 @@ export async function mountCalendar(host, ctx) {
       if (d) { days = Number(d.dataset.days); dlg.box.querySelectorAll("[data-days]").forEach((x) => x.setAttribute("aria-pressed", String(x === d))); show(); }
     });
     show();
-    async function apply() {
+    async function apply() { if (REBUILD.busy) return; REBUILD.busy = true; try { await applyNow(); } finally { REBUILD.busy = false; } }
+    async function applyNow() {
       const prevRest = [...(intel().rest || [])];
       const removed = [], made = [], metaLeft = [];
       // putting a removed session back keeps its extras (link, task type, why) under its new id. Each step that
@@ -408,8 +413,8 @@ export async function mountCalendar(host, ctx) {
       let running = null;
       const restore = (then) => (running ||= (async () => {
         let ok = true;
-        try { await rollBack(); await then?.(); recovering = false; }
-        catch { ok = false; recovering = true; say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => restore(then) } }); }
+        try { await rollBack(); await then?.(); REBUILD.retry = null; }
+        catch { ok = false; REBUILD.retry = () => restore(then); say("Couldn't put your plan back just now. Some sessions may be missing until it finishes.", { key: "pc-recover", tone: "warn", timeout: Infinity, action: { label: "Try again", run: () => restore(then) } }); }
         await refresh().catch(() => {});
         return ok ? undefined : "failed";
       })().finally(() => { running = null; }));
