@@ -110,6 +110,14 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Dilution calculator (C₁V₁ = C₂V₂)](https://getgradify.com/tools/dilution-calculator/): Leave one box blank and it solves for it.
 - [Standard deviation calculator](https://getgradify.com/tools/standard-deviation-calculator/): Sample and population SD, mean, variance and standard error.
 - [Magnification calculator](https://getgradify.com/tools/magnification-calculator/): Image size, actual size or magnification: give two, get the third.
+- [pH calculator](https://getgradify.com/tools/ph-calculator/): pH from [H⁺] or [OH⁻], or [H⁺] from pH, with pOH.
+- [Percentage yield calculator](https://getgradify.com/tools/percentage-yield-calculator/): Actual over theoretical, with what over 100% means.
+- [Atom economy calculator](https://getgradify.com/tools/atom-economy-calculator/): How much of the reactants ends up in the product you want.
+- [Percentage change calculator](https://getgradify.com/tools/percentage-change-calculator/): Increase or decrease from the original value.
+- [Hardy–Weinberg calculator](https://getgradify.com/tools/hardy-weinberg-calculator/): Allele and genotype frequencies from the recessive phenotype.
+- [Chi-squared calculator](https://getgradify.com/tools/chi-squared-calculator/): χ², degrees of freedom and the critical value at p = 0.05.
+- [Specific heat capacity calculator (Q = mcΔT)](https://getgradify.com/tools/specific-heat-capacity-calculator/): Leave one of Q, m, c or ΔT blank and it solves for it.
+- [Significant figures calculator](https://getgradify.com/tools/significant-figures-calculator/): Round to any number of significant figures, with standard form.
 - [Study timer (Pomodoro, 50/10)](https://getgradify.com/tools/study-timer/): Focus timer with brown noise, break ideas and a reflection log.
 - [Shared focus room](https://getgradify.com/tools/focus-room/): A synced 50/10 timer anyone with the link sees.
 - [Exam stress calm reset](https://getgradify.com/tools/calm-reset/): 60 seconds of paced breathing, then one small task.

@@ -207,6 +207,74 @@ export function magnification({ image, imageUnit = "mm", actual, actualUnit = "�
   if (A === null) return { solved: "actual", actualUm: iu / M, actual: iu / M / MICRO[actualUnit], mag: M };
   return { solved: "image", imageUm: au * M, image: (au * M) / MICRO[imageUnit], mag: M };
 }
+// ---------- more science and maths calculators ----------
+/** pH at 25 °C from [H+], [OH−] or pH itself (Kw = 1.0 × 10⁻¹⁴) */
+export function phCalc({ kind = "h", value }) {
+  const v = num(value); if (v === null) return null;
+  let h;
+  if (kind === "h") { if (!(v > 0)) return null; h = v; }
+  else if (kind === "oh") { if (!(v > 0)) return null; h = 1e-14 / v; }
+  else { if (v < -2 || v > 16) return null; h = 10 ** -v; }
+  const ph = -Math.log10(h);
+  return { ph, poh: 14 - ph, h, oh: 1e-14 / h, nature: ph < 7 ? "acidic" : ph > 7 ? "alkaline" : "neutral" };
+}
+/** percentage yield = actual ÷ theoretical × 100 (same units) */
+export function percentYield({ actual, theoretical }) {
+  const a = num(actual), t = num(theoretical);
+  if (!(a >= 0) || !(t > 0)) return null;
+  return { pct: (a / t) * 100 };
+}
+/** atom economy = Mr of the desired product ÷ total Mr of all reactants × 100 (use the balanced equation's amounts) */
+export function atomEconomy({ desired, total }) {
+  const d = num(desired), t = num(total);
+  if (!(d > 0) || !(t > 0) || d > t) return null;
+  return { pct: (d / t) * 100, waste: t - d };
+}
+/** percentage change from an original value to a new one */
+export function percentChange({ from, to }) {
+  const a = num(from), b = num(to);
+  if (a === null || b === null || a === 0) return null;
+  return { pct: ((b - a) / Math.abs(a)) * 100, diff: b - a };
+}
+/** Hardy–Weinberg from the percentage showing the recessive phenotype (q²) */
+export function hardyWeinberg({ recessivePct }) {
+  const r = num(recessivePct); if (r === null || r < 0 || r > 100) return null;
+  const q2 = r / 100, q = Math.sqrt(q2), p = 1 - q;
+  return { q2, q, p, p2: p * p, pq2: 2 * p * q };
+}
+// chi-squared critical values at p = 0.05 for 1–30 degrees of freedom
+export const CHI_05 = [3.841, 5.991, 7.815, 9.488, 11.070, 12.592, 14.067, 15.507, 16.919, 18.307, 19.675, 21.026, 22.362, 23.685, 24.996, 26.296, 27.587, 28.869, 30.144, 31.410, 32.671, 33.924, 35.172, 36.415, 37.652, 38.885, 40.113, 41.337, 42.557, 43.773];
+const list = (v) => String(v || "").split(/[\s,;]+/).map(num).filter((x) => x !== null);
+/** chi-squared goodness of fit: observed counts against expected ones (blank expected = equal split) */
+export function chiSquared({ observed, expected }) {
+  const o = list(observed); let e = list(expected);
+  if (o.length < 2 || o.some((x) => x < 0)) return null;
+  const total = o.reduce((a, b) => a + b, 0);
+  if (!e.length) e = o.map(() => total / o.length);
+  if (e.length !== o.length || e.some((x) => !(x > 0))) return null;
+  const parts = o.map((x, i) => ((x - e[i]) ** 2) / e[i]);
+  const chi = parts.reduce((a, b) => a + b, 0), df = o.length - 1, crit = CHI_05[df - 1] ?? null;
+  return { chi, df, crit, significant: crit === null ? null : chi > crit, parts, expected: e, smallExpected: e.some((x) => x < 5) };
+}
+/** Q = m c ΔT: give three, find the fourth (Q in J, m in kg, c in J/kg °C, ΔT in °C) */
+export function heatEnergy({ q, m, c, dt }) {
+  const x = { q: num(q), m: num(m), c: num(c), dt: num(dt) };
+  const blank = Object.keys(x).filter((k) => x[k] === null);
+  if (blank.length !== 1) return null;
+  const k = blank[0];
+  if (Object.entries(x).some(([kk, v]) => v !== null && kk !== "q" && kk !== "dt" && !(v > 0))) return null;
+  const v = k === "q" ? x.m * x.c * x.dt : k === "m" ? x.q / (x.c * x.dt) : k === "c" ? x.q / (x.m * x.dt) : x.q / (x.m * x.c);
+  if (!Number.isFinite(v)) return null;
+  return { solved: k, value: v, ...x, [k]: v };
+}
+/** round to n significant figures, with standard form */
+export function sigFigs({ value, sf }) {
+  const v = num(value), n = Math.round(num(sf) ?? 0);
+  if (v === null || !(n >= 1 && n <= 15)) return null;
+  if (v === 0) return { rounded: "0", standard: "0", n };
+  const [mant, exp] = v.toExponential(n - 1).split("e");
+  return { rounded: Number(v.toPrecision(n)).toLocaleString("en-GB", { maximumSignificantDigits: n, minimumSignificantDigits: n, useGrouping: false }), standard: `${mant} × 10^${Number(exp)}`, n };
+}
 const out = (root) => root.querySelector(".result");
 const TOOLS = {
   cram(root) {
@@ -278,6 +346,76 @@ const TOOLS = {
       const raw = Number(f.raw), max = Number(f.max) || 0, g = gradeFor(raw, b);
       out(root).innerHTML = `<span class="big">${esc(g.grade)}</span>${max ? `${raw} out of ${max} is ${fmt((raw / max) * 100)}%. ` : ""}${g.next ? `You're <b>${g.toNext} mark${g.toNext === 1 ? "" : "s"}</b> off ${esc(g.next)}.` : "That's the top grade."}`;
       setNext(root, g.next ? `${g.toNext} marks is one or two questions: <a href="/tools/mistake-log/">log the ones you dropped</a> and ${NOTES}.` : "");
+    });
+  },
+  ph(root) {
+    formTool(root, "ph", (f) => {
+      const r = phCalc(f);
+      if (!r) { out(root).textContent = "Enter a concentration above zero (mol/dm³), or a pH."; return; }
+      const sf = (v) => v.toLocaleString("en-GB", { minimumSignificantDigits: 3, maximumSignificantDigits: 3 }), e = (v) => v.toExponential(2).replace(/e([+-]?\d+)/, " × 10^$1");
+      out(root).innerHTML = `<span class="big">pH ${r.ph.toFixed(2)}</span>${r.nature.replace(/^./, (c) => c.toUpperCase())}. [H⁺] = ${e(r.h)} mol/dm³; [OH⁻] = ${e(r.oh)} mol/dm³; pOH = ${r.poh.toFixed(2)}. pH = −log₁₀[H⁺]; at 25 °C, pH + pOH = 14 (Kw = 1.0 × 10⁻¹⁴). For a strong acid, [H⁺] is the acid's concentration (× 2 for H₂SO₄ if fully dissociated).`;
+      setNext(root, `revise it in <a href="/topics/chemistry/">Chemistry topics</a>, or ${NOTES}.`);
+    });
+  },
+  yield(root) {
+    formTool(root, "yield", (f) => {
+      const r = percentYield(f);
+      if (!r) { out(root).textContent = "Enter the actual yield and the theoretical yield (above zero), in the same units."; return; }
+      out(root).innerHTML = `<span class="big">${r.pct.toLocaleString("en-GB", { maximumFractionDigits: 1 })}%</span>Percentage yield = actual ÷ theoretical × 100 = ${f.actual} ÷ ${f.theoretical} × 100.${r.pct > 100 ? " Over 100% usually means the product is still wet or impure." : ""}`;
+      setNext(root, `compare it with the <a href="/tools/atom-economy-calculator/">atom economy</a> of the reaction.`);
+    });
+  },
+  atom(root) {
+    formTool(root, "atom", (f) => {
+      const r = atomEconomy(f);
+      if (!r) { out(root).textContent = "Enter the Mr of the desired product and the total Mr of the reactants (the product can't be more than the total)."; return; }
+      out(root).innerHTML = `<span class="big">${r.pct.toLocaleString("en-GB", { maximumFractionDigits: 1 })}%</span>Atom economy = Mr of desired product ÷ total Mr of reactants × 100 = ${f.desired} ÷ ${f.total} × 100. ${r.waste.toLocaleString("en-GB", { maximumFractionDigits: 2 })} of the ${f.total} ends up in by-products. Multiply each Mr by its number in the balanced equation first.`;
+      setNext(root, `work out how much you actually made with the <a href="/tools/percentage-yield-calculator/">percentage yield calculator</a>.`);
+    });
+  },
+  pchange(root) {
+    formTool(root, "pchange", (f) => {
+      const r = percentChange(f);
+      if (!r) { out(root).textContent = "Enter the original value (not zero) and the new value."; return; }
+      const p = r.pct.toLocaleString("en-GB", { maximumFractionDigits: 2 });
+      out(root).innerHTML = `<span class="big">${r.pct > 0 ? "+" : ""}${p}%</span>${r.pct >= 0 ? "An increase" : "A decrease"} of ${Math.abs(r.diff).toLocaleString("en-GB", { maximumFractionDigits: 4 })}. Percentage change = (new − original) ÷ original × 100. Always divide by the original value, not the new one.`;
+      setNext(root, `check your spread of results with the <a href="/tools/standard-deviation-calculator/">standard deviation calculator</a>.`);
+    });
+  },
+  hw(root) {
+    formTool(root, "hw", (f) => {
+      const r = hardyWeinberg(f);
+      if (!r) { out(root).textContent = "Enter the percentage of the population showing the recessive trait (0 to 100)."; return; }
+      const s = (v) => v.toLocaleString("en-GB", { minimumSignificantDigits: 3, maximumSignificantDigits: 3 }), pc = (v) => (v * 100).toLocaleString("en-GB", { maximumFractionDigits: 1 });
+      out(root).innerHTML = `<span class="big">${pc(r.pq2)}% carriers</span><table><tbody><tr><th>q² (homozygous recessive)</th><td>${s(r.q2)} (${pc(r.q2)}%)</td></tr><tr><th>q (recessive allele)</th><td>${s(r.q)}</td></tr><tr><th>p = 1 − q (dominant allele)</th><td>${s(r.p)}</td></tr><tr><th>p² (homozygous dominant)</th><td>${s(r.p2)} (${pc(r.p2)}%)</td></tr><tr><th>2pq (heterozygous carriers)</th><td>${s(r.pq2)} (${pc(r.pq2)}%)</td></tr></tbody></table>Assumes Hardy–Weinberg equilibrium: a large population, random mating, and no selection, mutation or migration.`;
+      setNext(root, `test whether results fit a prediction with the <a href="/tools/chi-squared-calculator/">chi-squared calculator</a>.`);
+    });
+  },
+  chi(root) {
+    formTool(root, "chi", (f) => {
+      const r = chiSquared(f);
+      if (!r) { out(root).textContent = "Enter at least two observed counts, and either the same number of expected counts or leave expected blank for an equal split."; return; }
+      const s = (v) => v.toLocaleString("en-GB", { maximumFractionDigits: 3 });
+      out(root).innerHTML = `<span class="big">χ² = ${s(r.chi)}</span>Degrees of freedom = ${r.df} (categories − 1). ${r.crit === null ? "For more than 30 degrees of freedom, look up the critical value in a full table." : `Critical value at p = 0.05: ${r.crit}. ${r.significant ? `${s(r.chi)} is bigger, so the difference is <b>significant</b>: reject the null hypothesis (the observed results don't fit the expected ones).` : `${s(r.chi)} is smaller, so the difference is <b>not significant</b>: accept the null hypothesis (any difference is likely to be chance).`}`}${r.smallExpected ? " Careful: some expected counts are below 5, which makes the test unreliable." : ""} χ² = Σ (O − E)² ÷ E.`;
+      setNext(root, `read about <a href="/terms/p-value/">p-values</a> and <a href="/terms/null-hypothesis/">the null hypothesis</a>.`);
+    });
+  },
+  shc(root) {
+    formTool(root, "shc", (f) => {
+      const r = heatEnergy(f);
+      if (!r) { out(root).textContent = "Fill in three of the four boxes (mass and c above zero), leaving the one you want blank."; return; }
+      const names = { q: "Energy, Q", m: "Mass, m", c: "Specific heat capacity, c", dt: "Temperature change, ΔT" }, units = { q: "J", m: "kg", c: "J/kg °C", dt: "°C" };
+      const s = (v) => v.toLocaleString("en-GB", { minimumSignificantDigits: 3, maximumSignificantDigits: 3 });
+      out(root).innerHTML = `<span class="big">${names[r.solved]} = ${s(r.value)} ${units[r.solved]}</span>Q = m × c × ΔT: ${s(r.q)} J = ${s(r.m)} kg × ${s(r.c)} J/kg °C × ${s(r.dt)} °C. Mass must be in kg (grams ÷ 1,000).`;
+      setNext(root, `revise it in <a href="/terms/specific-heat-capacity/">specific heat capacity explained</a>.`);
+    });
+  },
+  sigfig(root) {
+    formTool(root, "sigfig", (f) => {
+      const r = sigFigs(f);
+      if (!r) { out(root).textContent = "Enter a number and how many significant figures (1 to 15)."; return; }
+      out(root).innerHTML = `<span class="big">${esc(r.rounded)}</span>${esc(String(f.value))} to ${r.n} significant figure${r.n === 1 ? "" : "s"}. In standard form: ${esc(r.standard)}. Leading zeros never count; zeros between digits, and trailing zeros after a decimal point, do.`;
+      setNext(root, `see the rules in <a href="/terms/significant-figures/">significant figures explained</a>.`);
     });
   },
   conc(root) {
