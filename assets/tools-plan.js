@@ -276,6 +276,12 @@ export function sigFigs({ value, sf }) {
   return { rounded: Number(v.toPrecision(n)).toLocaleString("en-GB", { maximumSignificantDigits: n, minimumSignificantDigits: n, useGrouping: false }), standard: `${mant} × 10^${Number(exp)}`, n };
 }
 const out = (root) => root.querySelector(".result");
+// "turn this working into flashcards": the calculator's result, as notes, opens in the app ready to make a study pack
+if (typeof document !== "undefined") document.addEventListener("click", (e) => {
+  const a = e.target.closest?.("a[data-save-result]"); if (!a) return;
+  const text = a.closest(".tool, form, section, main")?.querySelector(".result")?.innerText?.trim();
+  if (text) a.href = `/app.html#/new?title=${encodeURIComponent(a.dataset.saveResult)}&text=${encodeURIComponent(text.slice(0, 3000))}`;
+});
 const TOOLS = {
   cram(root) {
     formTool(root, "cram", (f) => {
@@ -354,7 +360,7 @@ const TOOLS = {
       if (!r) { out(root).textContent = "Enter a concentration above zero (mol/dm³), or a pH."; return; }
       const sf = (v) => v.toLocaleString("en-GB", { minimumSignificantDigits: 3, maximumSignificantDigits: 3 }), e = (v) => v.toExponential(2).replace(/e([+-]?\d+)/, " × 10^$1");
       out(root).innerHTML = `<span class="big">pH ${r.ph.toFixed(2)}</span>${r.nature.replace(/^./, (c) => c.toUpperCase())}. [H⁺] = ${e(r.h)} mol/dm³; [OH⁻] = ${e(r.oh)} mol/dm³; pOH = ${r.poh.toFixed(2)}. pH = −log₁₀[H⁺]; at 25 °C, pH + pOH = 14 (Kw = 1.0 × 10⁻¹⁴). For a strong acid, [H⁺] is the acid's concentration (× 2 for H₂SO₄ if fully dissociated).`;
-      setNext(root, `revise it in <a href="/topics/chemistry/">Chemistry topics</a>, or ${NOTES}.`);
+      setNext(root, `revise it in <a href="/topics/chemistry/">Chemistry topics</a>, or ${NOTES}. Or <a href="/app.html#/new" data-save-result="pH calculation">turn this working into flashcards</a>.`);
     });
   },
   yield(root) {
@@ -362,7 +368,7 @@ const TOOLS = {
       const r = percentYield(f);
       if (!r) { out(root).textContent = "Enter the actual yield and the theoretical yield (above zero), in the same units."; return; }
       out(root).innerHTML = `<span class="big">${r.pct.toLocaleString("en-GB", { maximumFractionDigits: 1 })}%</span>Percentage yield = actual ÷ theoretical × 100 = ${f.actual} ÷ ${f.theoretical} × 100.${r.pct > 100 ? " Over 100% usually means the product is still wet or impure." : ""}`;
-      setNext(root, `compare it with the <a href="/tools/atom-economy-calculator/">atom economy</a> of the reaction.`);
+      setNext(root, `compare it with the <a href="/tools/atom-economy-calculator/">atom economy</a> of the reaction. Or <a href="/app.html#/new" data-save-result="Percentage yield">turn this working into flashcards</a>.`);
     });
   },
   atom(root) {
@@ -370,7 +376,7 @@ const TOOLS = {
       const r = atomEconomy(f);
       if (!r) { out(root).textContent = "Enter the Mr of the desired product and the total Mr of the reactants (the product can't be more than the total)."; return; }
       out(root).innerHTML = `<span class="big">${r.pct.toLocaleString("en-GB", { maximumFractionDigits: 1 })}%</span>Atom economy = Mr of desired product ÷ total Mr of reactants × 100 = ${f.desired} ÷ ${f.total} × 100. ${r.waste.toLocaleString("en-GB", { maximumFractionDigits: 2 })} of the ${f.total} ends up in by-products. Multiply each Mr by its number in the balanced equation first.`;
-      setNext(root, `work out how much you actually made with the <a href="/tools/percentage-yield-calculator/">percentage yield calculator</a>.`);
+      setNext(root, `work out how much you actually made with the <a href="/tools/percentage-yield-calculator/">percentage yield calculator</a>. Or <a href="/app.html#/new" data-save-result="Atom economy">turn this working into flashcards</a>.`);
     });
   },
   pchange(root) {
@@ -379,7 +385,7 @@ const TOOLS = {
       if (!r) { out(root).textContent = "Enter the original value (not zero) and the new value."; return; }
       const p = r.pct.toLocaleString("en-GB", { maximumFractionDigits: 2 });
       out(root).innerHTML = `<span class="big">${r.pct > 0 ? "+" : ""}${p}%</span>${r.pct >= 0 ? "An increase" : "A decrease"} of ${Math.abs(r.diff).toLocaleString("en-GB", { maximumFractionDigits: 4 })}. Percentage change = (new − original) ÷ original × 100. Always divide by the original value, not the new one.`;
-      setNext(root, `check your spread of results with the <a href="/tools/standard-deviation-calculator/">standard deviation calculator</a>.`);
+      setNext(root, `check your spread of results with the <a href="/tools/standard-deviation-calculator/">standard deviation calculator</a>. Or <a href="/app.html#/new" data-save-result="Percentage change">turn this working into flashcards</a>.`);
     });
   },
   hw(root) {
@@ -388,7 +394,7 @@ const TOOLS = {
       if (!r) { out(root).textContent = "Enter the percentage of the population showing the recessive trait (0 to 100)."; return; }
       const s = (v) => v.toLocaleString("en-GB", { minimumSignificantDigits: 3, maximumSignificantDigits: 3 }), pc = (v) => (v * 100).toLocaleString("en-GB", { maximumFractionDigits: 1 });
       out(root).innerHTML = `<span class="big">${pc(r.pq2)}% carriers</span><table><tbody><tr><th>q² (homozygous recessive)</th><td>${s(r.q2)} (${pc(r.q2)}%)</td></tr><tr><th>q (recessive allele)</th><td>${s(r.q)}</td></tr><tr><th>p = 1 − q (dominant allele)</th><td>${s(r.p)}</td></tr><tr><th>p² (homozygous dominant)</th><td>${s(r.p2)} (${pc(r.p2)}%)</td></tr><tr><th>2pq (heterozygous carriers)</th><td>${s(r.pq2)} (${pc(r.pq2)}%)</td></tr></tbody></table>Assumes Hardy–Weinberg equilibrium: a large population, random mating, and no selection, mutation or migration.`;
-      setNext(root, `test whether results fit a prediction with the <a href="/tools/chi-squared-calculator/">chi-squared calculator</a>.`);
+      setNext(root, `test whether results fit a prediction with the <a href="/tools/chi-squared-calculator/">chi-squared calculator</a>. Or <a href="/app.html#/new" data-save-result="Hardy-Weinberg">turn this working into flashcards</a>.`);
     });
   },
   chi(root) {
@@ -397,7 +403,7 @@ const TOOLS = {
       if (!r) { out(root).textContent = "Enter at least two observed counts, and either the same number of expected counts or leave expected blank for an equal split."; return; }
       const s = (v) => v.toLocaleString("en-GB", { maximumFractionDigits: 3 });
       out(root).innerHTML = `<span class="big">χ² = ${s(r.chi)}</span>Degrees of freedom = ${r.df} (categories − 1). ${r.crit === null ? "For more than 30 degrees of freedom, look up the critical value in a full table." : `Critical value at p = 0.05: ${r.crit}. ${r.significant ? `${s(r.chi)} is bigger, so the difference is <b>significant</b>: reject the null hypothesis (the observed results don't fit the expected ones).` : `${s(r.chi)} is smaller, so the difference is <b>not significant</b>: accept the null hypothesis (any difference is likely to be chance).`}`}${r.smallExpected ? " Careful: some expected counts are below 5, which makes the test unreliable." : ""} χ² = Σ (O − E)² ÷ E.`;
-      setNext(root, `read about <a href="/terms/p-value/">p-values</a> and <a href="/terms/null-hypothesis/">the null hypothesis</a>.`);
+      setNext(root, `read about <a href="/terms/p-value/">p-values</a> and <a href="/terms/null-hypothesis/">the null hypothesis</a>. Or <a href="/app.html#/new" data-save-result="Chi-squared test">turn this working into flashcards</a>.`);
     });
   },
   shc(root) {
@@ -407,7 +413,7 @@ const TOOLS = {
       const names = { q: "Energy, Q", m: "Mass, m", c: "Specific heat capacity, c", dt: "Temperature change, ΔT" }, units = { q: "J", m: "kg", c: "J/kg °C", dt: "°C" };
       const s = (v) => v.toLocaleString("en-GB", { minimumSignificantDigits: 3, maximumSignificantDigits: 3 });
       out(root).innerHTML = `<span class="big">${names[r.solved]} = ${s(r.value)} ${units[r.solved]}</span>Q = m × c × ΔT: ${s(r.q)} J = ${s(r.m)} kg × ${s(r.c)} J/kg °C × ${s(r.dt)} °C. Mass must be in kg (grams ÷ 1,000).`;
-      setNext(root, `revise it in <a href="/terms/specific-heat-capacity/">specific heat capacity explained</a>.`);
+      setNext(root, `revise it in <a href="/terms/specific-heat-capacity/">specific heat capacity explained</a>. Or <a href="/app.html#/new" data-save-result="Specific heat capacity (Q = mcΔT)">turn this working into flashcards</a>.`);
     });
   },
   sigfig(root) {
@@ -415,7 +421,7 @@ const TOOLS = {
       const r = sigFigs(f);
       if (!r) { out(root).textContent = "Enter a number and how many significant figures (1 to 15)."; return; }
       out(root).innerHTML = `<span class="big">${esc(r.rounded)}</span>${esc(String(f.value))} to ${r.n} significant figure${r.n === 1 ? "" : "s"}. In standard form: ${esc(r.standard)}. Leading zeros never count; zeros between digits, and trailing zeros after a decimal point, do.`;
-      setNext(root, `see the rules in <a href="/terms/significant-figures/">significant figures explained</a>.`);
+      setNext(root, `see the rules in <a href="/terms/significant-figures/">significant figures explained</a>. Or <a href="/app.html#/new" data-save-result="Significant figures">turn this working into flashcards</a>.`);
     });
   },
   conc(root) {
@@ -424,7 +430,7 @@ const TOOLS = {
       if (!r) { out(root).textContent = "Enter the mass, Mr and volume (all above zero)."; return; }
       const sig = (v) => v.toLocaleString("en-GB", { minimumSignificantDigits: 3, maximumSignificantDigits: 3 });
       out(root).innerHTML = `<span class="big">${sig(r.molar)} mol/dm³</span>Moles = mass ÷ Mr = ${sig(Number(f.mass))} ÷ ${sig(Number(f.mr))} = <b>${sig(r.moles)} mol</b>. Volume = ${sig(Number(f.volume))} cm³ = ${sig(r.dm3)} dm³. Concentration = moles ÷ volume = ${sig(r.molar)} mol/dm³ (${sig(r.gPerDm3)} g/dm³). Given to 3 significant figures.`;
-      setNext(root, `check the units with the <a href="/tools/unit-converter/">unit converter</a>, or ${NOTES}.`);
+      setNext(root, `check the units with the <a href="/tools/unit-converter/">unit converter</a>, or ${NOTES}. Or <a href="/app.html#/new" data-save-result="Molarity calculation">turn this working into flashcards</a>.`);
     });
   },
   dilute(root) {
@@ -434,7 +440,7 @@ const TOOLS = {
       const names = { c1: "starting concentration (C₁)", v1: "volume of stock (V₁)", c2: "final concentration (C₂)", v2: "final volume (V₂)" };
       const sig = (v) => v.toLocaleString("en-GB", { minimumSignificantDigits: 3, maximumSignificantDigits: 3 });
       out(root).innerHTML = `<span class="big">${names[r.solved].replace(/^./, (c) => c.toUpperCase())} = ${sig(r.value)}</span>C₁V₁ = C₂V₂: ${sig(r.c1)} × ${sig(r.v1)} = ${sig(r.c2)} × ${sig(r.v2)}.${r.solved === "v1" ? ` Take ${sig(r.v1)} of the stock and make it up to ${sig(r.v2)} with solvent (add ${sig(r.v2 - r.v1)}).` : ""} Use the same units on both sides.`;
-      setNext(root, `work out a stock concentration with the <a href="/tools/molarity-calculator/">molarity calculator</a>.`);
+      setNext(root, `work out a stock concentration with the <a href="/tools/molarity-calculator/">molarity calculator</a>. Or <a href="/app.html#/new" data-save-result="Dilution calculation (C1V1 = C2V2)">turn this working into flashcards</a>.`);
     });
   },
   sd(root) {
@@ -443,7 +449,7 @@ const TOOLS = {
       if (!r) { out(root).textContent = "Enter at least two numbers, separated by commas, spaces or new lines."; return; }
       const s = (v) => Number(v.toPrecision(4)).toLocaleString("en-GB", { maximumSignificantDigits: 4 });
       out(root).innerHTML = `<span class="big">s = ${s(r.sd)}</span><table><tbody><tr><th>Values (n)</th><td>${r.n}</td></tr><tr><th>Mean</th><td>${s(r.mean)}</td></tr><tr><th>Median</th><td>${s(r.median)}</td></tr><tr><th>Sample standard deviation (n − 1)</th><td>${s(r.sd)}</td></tr><tr><th>Population standard deviation (n)</th><td>${s(r.sdPop)}</td></tr><tr><th>Variance (sample)</th><td>${s(r.variance)}</td></tr><tr><th>Standard error of the mean</th><td>${s(r.se)}</td></tr><tr><th>Range</th><td>${s(r.min)} to ${s(r.max)}</td></tr></tbody></table>Use the sample standard deviation for data from an experiment or survey; the population one only when you have every member of the group.`;
-      setNext(root, `read what it means in <a href="/terms/standard-deviation/">standard deviation explained</a> and <a href="/terms/standard-error/">standard error</a>.`);
+      setNext(root, `read what it means in <a href="/terms/standard-deviation/">standard deviation explained</a> and <a href="/terms/standard-error/">standard error</a>. Or <a href="/app.html#/new" data-save-result="Standard deviation">turn this working into flashcards</a>.`);
     });
   },
   mag(root) {
@@ -454,7 +460,7 @@ const TOOLS = {
       out(root).innerHTML = r.solved === "mag" ? `<span class="big">×${s(r.mag)}</span>Magnification = image size ÷ actual size = ${s(r.imageUm)} µm ÷ ${s(r.actualUm)} µm. Both sizes converted to µm first.`
         : r.solved === "actual" ? `<span class="big">${s(r.actual)} ${esc(f.actualUnit)}</span>Actual size = image size ÷ magnification = ${s(r.actualUm)} µm${f.actualUnit !== "µm" ? ` (${s(r.actual)} ${esc(f.actualUnit)})` : ""}.`
         : `<span class="big">${s(r.image)} ${esc(f.imageUnit)}</span>Image size = actual size × magnification = ${s(r.imageUm)} µm${f.imageUnit !== "µm" ? ` (${s(r.image)} ${esc(f.imageUnit)})` : ""}.`;
-      setNext(root, `convert other units with the <a href="/tools/unit-converter/">unit converter</a>, or ${NOTES}.`);
+      setNext(root, `convert other units with the <a href="/tools/unit-converter/">unit converter</a>, or ${NOTES}. Or <a href="/app.html#/new" data-save-result="Magnification calculation">turn this working into flashcards</a>.`);
     });
   },
   units(root) {
