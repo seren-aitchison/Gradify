@@ -89,7 +89,7 @@ import { specMastery } from "../learning/spec-mastery.js";
 import { specPageHtml, topicPageHtml, pointPageHtml, specSummaryHtml } from "./spec-view.js";
 import { subjectById } from "../curriculum/subjects.js";
 import { STRATEGIES, explain as explainWay, available as waysFor, rank as rankWays, stats as wayStats, record as wayRecord, shown as wayShown, answered as wayAnswered } from "../learning/explain.js";
-import { lessonSteps, LEARN_PILOTS, finalCheck, untried } from "./blocks.js";
+import { lessonSteps, finalCheck, untried } from "./blocks.js";
 import { mountReading, popMenu } from "./reading-ui.js";
 import { flowSignal, mountPathwayBar, pathwayDialog, activeFlow } from "../ui/workflow.js";
 import { suggest, STEPS, hrefOf } from "../learning/workflow.js";
@@ -828,6 +828,9 @@ export function mountCourse(root, cfg) {
   shortcuts([
     { keys: "ArrowLeft", label: "Previous lesson", group: "In a lesson", when: () => inLesson() && Boolean(curPN.prev), run: () => go(`lesson/${curPN.prev.id}`) },
     { keys: "ArrowRight", label: "Next lesson", group: "In a lesson", when: () => inLesson() && Boolean(curPN.next), run: () => go(`lesson/${curPN.next.id}`) },
+    // Learn mode: the arrow keys move between steps; Next waits, like Continue, until the step's questions are answered
+    { keys: "ArrowLeft", label: "Previous step", group: "Step by step", when: () => root.dataset.view === "step" && Boolean(main.querySelector(".ls-back")), run: () => main.querySelector(".ls-back").click() },
+    { keys: "ArrowRight", label: "Next step", group: "Step by step", when: () => root.dataset.view === "step" && Boolean(main.querySelector(".ls-go:not(.off)")), run: () => main.querySelector(".ls-go").click() },
     { keys: "n", label: "The recommended next step", group: "In a lesson", when: inLesson, run: () => main.querySelector(".gx-switch .gx-res.primary")?.click() },
     { keys: "b", label: "Bookmark the lesson", group: "In a lesson", when: inLesson, run: () => toggleMark(curLesson.id) },
     { keys: "f", label: "Focus mode", group: "In a lesson", when: inLesson, run: () => setFocus(!focusOn()) },
@@ -1841,7 +1844,7 @@ export function mountCourse(root, cfg) {
           <span class="kicker">${esc(t.name)} · ${U} ${u.n}${l.module ? ` · ${esc(l.module)}` : ""}</span><h1>${esc(l.title)}</h1>${N?.lead ? `<p class="mv-lead">${inline(N.lead)}</p>` : ""}
           <div class="mv-chips"><span class="co-chip cx-stchip s-${statusOf(id)}">${dot(statusOf(id))} ${STATUS[statusOf(id)].label}</span>${S.done[id] ? "" : `<span class="co-chip">${ic("bolt")} +${XP.lesson} XP</span>`}${mins ? `<span class="co-chip">${ic("clock")} About ${mins} min</span>` : ""}${N?.level ? `<span class="co-chip">${esc(N.level)}</span>` : ""}</div></header>
         ${N && cfg.reviewLine ? `<p class="co-reviewed">${reviewLine(u)}</p>` : ""}
-        ${N && (LEARN_PILOTS[cfg.slug] || []).includes(id) ? `<a class="btn btn-light lg co-learnstep" href="#/step/${id}/0">${ic("play")} Learn it step by step <small>New · one idea at a time, with a check after each</small></a>` : ""}
+        ${N && N.blocks.filter((b) => b.t === "h").length >= 2 ? `<a class="btn btn-light lg co-learnstep" href="#/step/${id}/0">${ic("play")} Learn it step by step <small>One idea at a time, with a check after each</small></a>` : ""}
         ${buildsOnHtml(id)}
         ${N ? F.top.replace(/<(\/?)h3>/g, "<$1h2>") : ""}
         ${N && N.blocks.filter((b) => b.t === "h").length > 1 ? `<div class="co-viewbar">${densityHtml("lesson-view")}<button type="button" class="gx-link" data-secall aria-pressed="false">Collapse all sections</button></div><p class="co-compactnote" hidden>Key points only: the first paragraph, lists, key ideas and equations of each section. Worked examples, mistakes and diagrams are in the full lesson.</p>` : ""}
