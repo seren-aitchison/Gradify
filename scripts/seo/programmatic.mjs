@@ -8,6 +8,7 @@ import { actionCard } from "../../kit/core/action-card.js";
 import { readFile } from "node:fs/promises";
 import { esc, related, toc, faq, fitDesc } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
+import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
 import { parseNotes, inline } from "../../kit/course/notes.js";
 import { qualPhrase, qualTitle, audience, firstFit, titleCase } from "./serp.mjs";
@@ -172,12 +173,51 @@ function coursePage(c) {
     body: `<h1>${esc(c.name)} revision notes by topic</h1><p class="answer">${plural(lessons, "free lesson")} in ${plural(c.units.length, c.unitWord.toLowerCase())}, each with flashcards, practice questions and mind maps. Pick a topic to see its lessons, key terms and sample flashcards.</p>
     <p><a class="btn btn-primary lg" href="${c.page}"><span>Open the ${esc(c.name)} course</span></a></p>
     ${starterKit(familyOf(c.slug), c.name)}
-    <ul class="cards">${c.units.map((u) => `<li><a href="/topics/${c.slug}/${u.id}/">${esc(u.title)}</a><span>${esc(c.unitWord)} ${u.n} · ${plural(u.lessons.length, "lesson")}</span></li>`).join("")}</ul>
+    <h2>Topics</h2><ul class="cards">${c.units.map((u) => `<li><a href="/topics/${c.slug}/${u.id}/">${esc(u.title)}</a><span>${esc(c.unitWord)} ${u.n} · ${plural(u.lessons.length, "lesson")}</span></li>`).join("")}</ul>
     ${c.paths.length ? `<h2>Study plans</h2><ul class="cards">${c.paths.map((p) => `<li><a href="/study-plan/${c.slug}-${p.id}/">${esc(p.name)}</a><span>${esc(p.sub || "")}</span></li>`).join("")}</ul>` : ""}
+    ${subjectExtras(c)}
     ${stagesBlock()}`,
   };
 }
+// the rest of a subject hub, all from what exists: how closely the course matches a qualification (only what
+// kit/curriculum/coverage.js can back up), where to practise, the subject's key terms, and exam preparation
+function subjectExtras(c) {
+  const cov = coverageOf(c.slug).serves;
+  const covHtml = cov.map((x) => x.q ? `<li><b>${esc(QUALIFICATIONS[x.q]?.name || x.q)}</b>: ${esc(STATUS[x.status].name)}. <span>${esc(x.note || STATUS[x.status].line)}</span></li>` : `<li><b>${esc(STATUS.gradify.name)}</b>. <span>${esc(STATUS.gradify.line)}</span></li>`).join("");
+  const keyTerms = [...(c.terms?.values() || [])].filter((e) => e.indexed && e.courses.includes(c.slug))
+    .sort((a, b) => Number(Boolean(TERM_EXTRAS[b.slug])) - Number(Boolean(TERM_EXTRAS[a.slug])) || b.uses.length - a.uses.length).slice(0, 18);
+  const practise = [[c.page.replace(/^\//, ""), `The ${c.name} course`, "lessons, flashcards and progress"], ...(c.hasQ ? [[`questions/${c.slug}/`, `${c.name} practice questions`, "with answers"]] : []), ...(c.hasTraps ? [[`exam-traps/${c.slug}/`, `${c.name} exam traps`, "the mistakes that cost marks"]] : [])];
+  return `<h2>How closely it matches your qualification</h2><ul class="coverage">${covHtml}</ul><p class="small">Always check your own specification. <a href="/exam-boards/">How Gradify labels coverage</a>.</p>
+    <h2>Practise and check</h2><ul class="cards">${practise.map(([u, n, d]) => `<li><a href="/${u}">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul>
+    ${keyTerms.length ? `<h2>Key ${esc(c.name)} terms</h2><ul class="cards">${keyTerms.map((e) => `<li><a href="/terms/${e.slug}/">${esc(titleCase(e.name))}</a></li>`).join("")}</ul><p><a href="/terms/">Every key term A to Z</a></p>` : ""}
+    <h2>Exam preparation</h2><ul class="cards"><li><a href="/exam-prep/">Exam preparation</a><span>planners, technique and practice in order</span></li><li><a href="/guides/command-words/">Command words</a><span>what state, explain and evaluate want</span></li><li><a href="/guides/active-recall/">Active recall</a><span>the revision method that works</span></li></ul>`;
+}
 
+// /subjects/: every subject on one page, with each kind of free resource it has and how closely it matches a
+// qualification (from kit/curriculum/coverage.js). The subject hubs themselves are the /topics/<subject>/ pages.
+const SUBJECT_GROUPS = () => [
+  ["Sciences, health and medicine", FAMILY.science],
+  ["Maths, finance and computing", [...FAMILY.maths, "computing"]],
+  ["Humanities, arts and social sciences", FAMILY.words],
+  ["Languages", FAMILY.language],
+];
+function subjectsIndex(all) {
+  const rank = ["verified", "mapped", "aligned", "gradify"];
+  const label = (c) => { const sv = coverageOf(c.slug).serves, best = [...sv].sort((a, b) => rank.indexOf(a.status) - rank.indexOf(b.status))[0];
+    return best.status === "gradify" ? "Gradify curriculum" : `${STATUS[best.status].name}: ${sv.filter((x) => x.status === best.status).map((x) => QUALIFICATIONS[x.q]?.name.replace(/ \(.*\)$/, "") || x.q).join(", ")}`; };
+  const row = (c) => `<li><a href="/topics/${c.slug}/">${esc(c.name)}</a><span>${plural(c.units.reduce((n, u) => n + u.lessons.length, 0), "lesson")} · <a href="${c.page}">course</a>${c.hasQ ? ` · <a href="/questions/${c.slug}/">questions</a>` : ""}${c.hasTraps ? ` · <a href="/exam-traps/${c.slug}/">exam traps</a>` : ""}${c.paths.length ? ` · ${plural(c.paths.length, "study plan")}` : ""} · ${esc(label(c))}</span></li>`;
+  const placed = new Set(SUBJECT_GROUPS().flatMap(([, l]) => l));
+  const groups = [...SUBJECT_GROUPS().map(([h, l]) => [h, all.filter((c) => l.includes(c.slug))]), ["Study skills, school and careers", all.filter((c) => !placed.has(c.slug))]].filter(([, l]) => l.length);
+  const lessons = all.reduce((n, c) => n + c.units.reduce((m, u) => m + u.lessons.length, 0), 0);
+  return {
+    path: "subjects/index.html", title: "All Subjects: Free Revision Notes, Courses and Questions", ogType: "website", updated: "2026-12-01",
+    description: fitDesc(`Every subject on Gradify: ${all.length} free courses and ${lessons.toLocaleString("en-GB")} lessons, with revision notes, practice questions, exam traps and study plans.`),
+    crumbs: [["Subjects", "subjects/"]],
+    body: `<h1>All subjects</h1><p class="answer">${all.length} free courses with ${lessons.toLocaleString("en-GB")} lessons. Each subject has revision notes by topic, flashcards, practice questions with answers, its common exam mistakes and week-by-week study plans. Each also says honestly how closely it matches a qualification.</p>
+    ${groups.map(([h, list]) => `<h2>${esc(h)}</h2><ul class="cards">${list.map(row).join("")}</ul>`).join("\n    ")}
+    <p class="small">What the labels mean: <a href="/exam-boards/">exam boards and qualifications</a>. Verified means checked outcome by outcome against the official specification; no course is verified yet.</p>`,
+  };
+}
 // ---------- study plans ----------
 const FAMILY = {
   science: ["biology", "chemistry", "physics", "ecology", "engineering", "medicine", "dentistry", "veterinary", "nursing", "pharmacy", "health", "sport"],
@@ -399,6 +439,7 @@ export async function programmaticPages() {
   for (const e of terms.values()) pages.push(termPage(e, terms));
   pages.push(termsHub(terms));
   pages.push(researchPage(all, terms));
+  pages.push(subjectsIndex(all));
   for (const c of all) {
     if (c.hasQ) pages.push(questionsPage(c));
     if (c.hasTraps) pages.push(trapsPage(c));
