@@ -1,4 +1,5 @@
 path,url,category,indexable,inSitemap,title,description,canonical,types,h1,issues
+exam-prep/index.html,https://getgradify.com/exam-prep/,resource,true,true,"Exam Preparation: Free Revision Planners, Guides and Tips","Prepare for exams step by step: revision planners and countdowns, study methods, a 48-hour cram plan, exam technique and practice questions. All free.",https://getgradify.com/exam-prep/,BreadcrumbList,1,
 404.html,https://getgradify.com/404.html,hub page,false,false,Page not found · Gradify,This page doesn't exist on getgradify.com. Find the Gradify site or course you were looking for.,,,1,
 about.html,https://getgradify.com/about.html,hub page,true,true,About Gradify: Who Builds It and How Lessons Are Checked,"About Gradify: who builds it, why, and how every lesson and flashcard is checked. Turn your notes into flashcards checked against what you wrote.",https://getgradify.com/about.html,BreadcrumbList; AboutPage; EducationalOrganization,1,
 ai-usage.html,https://getgradify.com/ai-usage.html,hub page,false,false,Gradify AI usage,"For Gradify's owners: Gradify AI requests, tokens and spend against the budgets.",,,1,
