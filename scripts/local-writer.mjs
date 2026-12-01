@@ -36,8 +36,8 @@ const { parseNotes } = await import(join(ROOT, "kit/course/notes.js"));
 const say = (s) => console.log(s);
 
 // ---------- the brief: everything the model needs, as short as it can be (sent with every lesson) ----------
-const BRIEF = `You rewrite one lesson for Gradify, a UK revision site. Output ONLY the lesson in this plain-text format, then END.
-Keep every fact of the original that is correct; fix anything wrong; explain clearly for the level in LV. UK spelling.
+const BRIEF = `You rewrite the teaching text of one lesson for Gradify, a UK revision site. Output ONLY the lesson in this plain-text format, then END.
+Keep every correct fact of the original; fix anything wrong; explain clearly for the level in LV. British spelling (behaviour, organise, colour).
 Lines (one per line, tag then colon):
 ## <exact title given>
 LV: <keep the original>
@@ -47,19 +47,15 @@ H: section heading (3-5 sections; each followed by P: paragraphs or - bullets)
 P: explanation
 K: one key idea (1-2 lines)
 !: common mistake and the correct idea (1-2 lines)
-X: worked example question, then lines starting "> " for each step, last step is the answer (if the topic has calculations or methods)
+X: worked example question, then lines starting "> " for each step, last step is the answer (only if the topic has calculations or methods)
 T: term | definition (3-6 lines)
 Q: flashcard question | answer (6-10 lines, one fact each)
-M1: easy question | right answer | wrong | wrong | wrong | why the right answer is right
-M2: medium question, same format
-M3: hard reasoning question, same format
-TF: statement | true or false | why
 SUM: summary point (3 lines)
-Copy any D:, DIA:, IX:, SRC:, READ:, REQ: lines from the original exactly. If there are fewer than 3 D:/DIA: lines, add DNEED: lines saying what each missing diagram must show and label, to make 3.
-Rules: no markdown except **bold**; never put the answer inside a question; wrong options must be plausible and similar in length to the right one; every M question needs its why.`;
+Do NOT write quiz questions (M1:, M2:, M3:, TF:, MS:, SEQ:, MATCH:, SA:, NUM:) or D:, IX:, SRC: lines: they are kept from the original automatically.
+No markdown except **bold**. Each line once.`;
 
 // ---------- the course hard checks (scripts/qa-courses.mjs), for one lesson ----------
-function check(text, title) {
+function check(text, title, origQs = null) {
   const L = parseNotes(text)[0], e = [];
   if (!L) return ["no '## Title' line"];
   if (L.title.trim() !== title.trim()) e.push(`title must be exactly "## ${title}"`);
@@ -72,6 +68,7 @@ function check(text, title) {
   if (new Set(L.cards.map(([q]) => q.toLowerCase())).size < 6) e.push("need at least 6 different Q: flashcards (question | answer)");
   if (L.summary.length < 3) e.push("need 3 SUM: lines");
   const mcq = L.mcq;
+  if (origQs !== null) return e;   // quiz questions are the original's, unchanged: the course QA already covers them
   if (mcq.length < 3) e.push("need M1:, M2: and M3: questions (question | right | wrong | wrong | wrong | why)");
   for (const m of mcq) {
     if (m.wrong.length < 3) e.push(`question "${m.q.slice(0, 40)}…" needs 3 wrong options`);
@@ -82,6 +79,23 @@ function check(text, title) {
   const dia = L.blocks.filter((b) => b.t === "dg" || b.t === "dia").length + L.needs.length;
   if (dia < 3) e.push("need 3 diagrams: keep D:/DIA: lines and add DNEED: lines");
   return e;
+}
+// what the model may write; everything else in its reply is dropped
+const MODEL_TAGS = /^(## |LV:|S:|O:|H:|P:|- |K:|!:|X:|> |T:|Q:|SUM:|DNEED:|E:|DEEP:)/;
+const QUESTION = /^(M[123]?|TF|MS|SEQ|MATCH|SA|NUM)[123]?(#[a-z0-9-]+)?(@[\d,]+)?:/;
+const UK = [["behavior", "behaviour"], ["color", "colour"], ["favor", "favour"], ["honor", "honour"], ["labor", "labour"], ["neighbor", "neighbour"], ["center", "centre"], ["fiber", "fibre"], ["liter", "litre"], ["meter", "metre"], ["organiz", "organis"], ["recogniz", "recognis"], ["realiz", "realis"], ["analyz", "analys"], ["catalog", "catalogue"], ["defense", "defence"], ["aluminum", "aluminium"], ["sulfur", "sulphur"], ["fetus", "foetus"], ["estrogen", "oestrogen"], ["hemoglobin", "haemoglobin"], ["anemia", "anaemia"], ["esophag", "oesophag"]];
+const british = (t) => UK.reduce((x, [us, uk]) => x.replace(new RegExp(`\\b${us}`, "g"), uk).replace(new RegExp(`\\b${us[0].toUpperCase()}${us.slice(1)}`, "g"), uk[0].toUpperCase() + uk.slice(1)), t);
+function sanitise(reply, orig, title) {
+  const seen = new Set(), out = [];
+  for (let l of reply.split("\n")) {
+    l = l.trim(); if (!l || !MODEL_TAGS.test(l) || QUESTION.test(l)) continue;
+    if (l.startsWith("## ")) { if (out.length) break; l = `## ${title}`; }   // one lesson only, with the exact title
+    const k = l.toLowerCase(); if (seen.has(k)) continue; seen.add(k); out.push(british(l));
+  }
+  if (!out.length || !out[0].startsWith("## ")) out.unshift(`## ${title}`);
+  // the original's quiz questions (permanent ids), diagrams, interactives and sources, verbatim and in order
+  const kept = orig.split("\n").map((x) => x.trim()).filter((x) => QUESTION.test(x) || KEEP.test(x));
+  return [...out, ...kept].join("\n");
 }
 // lines a model may not drop: diagrams, interactives, sources, requirement links
 const KEEP = /^(D|DIA|IX|SRC|READ|REQ|TIER):/;
@@ -144,27 +158,31 @@ const TOPUP = [
   [/T: terms/, "3 more T: lines (term | definition)"],
   [/SUM:/, "3 SUM: summary lines"], [/O: objectives/, "3 O: objective lines starting with a verb"],
   [/K: key idea/, "1 K: key idea line"], [/!: common mistake/, "1 !: common mistake line"],
-  [/M1:, M2: and M3:/, "the missing M1:, M2: and M3: lines (question | right | wrong | wrong | wrong | why)"],
   [/diagrams/, "DNEED: lines, one per missing diagram, saying what it must show and label"],
 ];
 async function rewriteLesson(L, label) {
   let tokens = 0, secs = 0, calls = 0;
   const go = async (prompt, max) => { const r = await ask(prompt, { label, max }); tokens += r.tokens; secs += r.secs; calls++; return r.text; };
-  const clean = (t) => keepLines(L.text, t.startsWith("## ") ? t : t.slice(Math.max(0, t.indexOf("## "))));
-  let draft = mergeOriginal(L.text, clean(await go(`Title: ${L.title}\nOriginal lesson:\n${L.text}\n\nRewrite it now.`, 2200)));
-  let errs = check(draft, L.title);
+  const clean = (t) => sanitise(t, L.text, L.title);
+  const dia = L.text.split("\n").filter((x) => /^(D|DIA):/.test(x.trim())).length;
+  const diaAsk = dia >= 3 ? "" : `\nThe original has ${dia} diagram${dia === 1 ? "" : "s"}: add ${3 - dia} DNEED: line${3 - dia === 1 ? "" : "s"} saying what each missing diagram must show and label.`;
+  let draft = mergeOriginal(L.text, clean(await go(`Title: ${L.title}\nOriginal lesson:\n${L.text.split("\n").filter((x) => !QUESTION.test(x.trim())).join("\n")}\n\nRewrite the teaching text now.${diaAsk}`, 1600)));
+  let errs = check(draft, L.title, true);
   for (let t = 1; errs.length && t < TRIES; t++) {
     const asks = TOPUP.filter(([re]) => errs.some((e) => re.test(e))).map(([, w]) => w);
     const structural = errs.filter((e) => !TOPUP.some(([re]) => re.test(e)));
     if (!structural.length && asks.length) {
       // small, fast request: only the missing lines
       const add = await go(`Lesson "${L.title}":\n${draft}\n\nWrite ONLY these extra lines, in the same tagged format, nothing else:\n- ${asks.join("\n- ")}`, 700);
-      const lines = add.split("\n").map((x) => x.trim()).filter((x) => /^(Q|T|SUM|O|K|!|M[123]|TF|DNEED):/.test(x));
-      draft = draft.replace(/\n*$/, "\n" + lines.join("\n") + "\n");
+      const have = new Set(draft.split("\n").map((x) => x.trim().toLowerCase()));
+      const lines = add.split("\n").map((x) => british(x.trim())).filter((x) => /^(Q|T|SUM|O|K|!|DNEED):/.test(x) && !have.has(x.toLowerCase()));
+      // insert before the kept question/asset lines so the teaching text stays together
+      const parts = draft.split("\n"), at = parts.findIndex((x) => QUESTION.test(x) || KEEP.test(x));
+      parts.splice(at < 0 ? parts.length : at, 0, ...lines); draft = parts.join("\n");
     } else {
-      draft = mergeOriginal(L.text, clean(await go(`Your lesson below fails these checks:\n- ${errs.join("\n- ")}\nReturn the whole corrected lesson.\n\n${draft}`, 2200)));
+      draft = mergeOriginal(L.text, clean(await go(`Your lesson below fails these checks:\n- ${errs.join("\n- ")}\nReturn the whole corrected teaching text.\n\n${draft.split("\n").filter((x) => !QUESTION.test(x.trim()) && !KEEP.test(x.trim())).join("\n")}`, 1600)));
     }
-    errs = check(draft, L.title);
+    errs = check(draft, L.title, true);
   }
   return { ok: !errs.length, text: draft, tries: calls, errors: errs, tokens, secs };
 }
