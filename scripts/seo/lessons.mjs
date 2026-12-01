@@ -57,11 +57,12 @@ function lessonDesc(title, lead, slug, api, c) {
     if (first) opts.push(`${name(true)}: ${first}${cases} Free, with ${h}.`, `${name(false)}: ${first}${cases} Free, with ${h}.`);
   }
   // the answer first: a searcher asking "what are prokaryotic cells" sees the answer in the snippet, then what's on the page
-  if (first) for (const h of has) opts.push(`${first}${cases} Free revision notes with ${h}.`, `${first}${cases} Free notes with ${h}.`);
-  if (first) opts.push(`${first}${cases} Free notes and questions.`);
+  // (always "revision notes": it's the phrase students search with, tests/seo.test.mjs)
+  if (first) for (const h of has) opts.push(`${first}${cases} Free revision notes with ${h}.`);
+  if (first) opts.push(`${first}${cases} Free revision notes and questions.`, `${first}${cases} Revision notes and questions.`);
   // a long first sentence, cut where it says the main thing ("Ribosomes are the cell's protein factories: they read…")
   const clause = first.match(/^(.{30,}?)(?::|;| —) /)?.[1];
-  if (clause) for (const h of has) opts.push(`${clause}.${cases} Free revision notes with ${h}.`, `${clause}.${cases} Free notes with ${h}.`);
+  if (clause) for (const h of has) opts.push(`${clause}.${cases} Free revision notes with ${h}.`);
   for (const h of has) opts.push(k ? `${name(true)}.${cases} Free, with ${h}.` : `${name(true)}, free, with ${h}.`, k ? `${name(false)}.${cases} Free, with ${h}.` : `${name(false)}, free, with ${h}.`);
   return opts.find((x) => x.length <= 155) || fitDesc(opts.at(-1));
 }

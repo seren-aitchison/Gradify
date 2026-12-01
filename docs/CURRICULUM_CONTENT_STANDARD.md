@@ -30,7 +30,7 @@ Inline: `**bold**`, `*italic*`, `` `code` ``, `x^{2}`, `v_{0}`. Don't use `|` in
 
 ## Size follows the topic (standard 3)
 
-There is no lesson template. Each lesson is as long as the topic needs, with as many worked examples, diagrams and flashcards as the topic needs. Lessons that all have the same shape are a warning sign, not a standard: `npm run qa` reports how much of each course shares one skeleton (see *Shape report* below).
+The lesson template (`prompts/lesson-template.md`, 1 Dec 2026) fixes the teaching sequence for rebuilt lessons, not their shape or size. Each lesson is as long as the topic needs, with as many worked examples, diagrams and flashcards as the topic needs. Lessons that all have the same shape are a warning sign, not a standard: `npm run qa` reports how much of each course shares one skeleton (see *Shape report* below).
 
 **Floors** (enforced by `npm run qa` and the tests, unchanged): a lead (`S:`) over 60 characters; at least four blocks in at least two sections (`H:`); at least one `K:` key point; at least two flashcards and two check questions, each check question with an explanation. Floors stop a lesson being empty. They are not targets.
 

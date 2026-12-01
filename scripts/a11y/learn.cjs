@@ -47,11 +47,21 @@ const server = http.createServer((req, res) => {
   for (const scheme of ["light", "dark"]) for (const [vw, vp] of [["desktop", { width: 1280, height: 860 }], ["phone", { width: 390, height: 844 }]]) {
     const ctx = await browser.newContext({ colorScheme: scheme, viewport: vp, reducedMotion: "reduce" }), page = await ctx.newPage();
     for (const p of pilots) {
+      // the topic check comes first: a new learner starting the unit is offered it (#/check/<unit>). Its intro, a
+      // question and the results, answering "I don't know yet" throughout; once taken, the lesson opens normally
+      const unit = p.id.split("-")[0];
+      await page.goto(`${BASE}/${PAGES[p.slug]}#/check/${unit}`); await page.waitForSelector("[data-tcstart]"); await settle(page);
+      await check(page, `${scheme} ${vw} ${p.slug} ${unit} topic check intro`);
+      await page.click("[data-tcstart]"); await page.waitForSelector("[data-tcidk]"); await settle(page);
+      await check(page, `${scheme} ${vw} ${p.slug} ${unit} topic check question`);
+      for (let k = 0; k < 20 && (await page.locator("[data-tcidk]").count()); k++) { await page.click("[data-tcidk]"); await page.waitForTimeout(150); }
+      await page.waitForSelector(".tc-list"); await settle(page);
+      await check(page, `${scheme} ${vw} ${p.slug} ${unit} topic check results`);
       for (let n = 0; n < p.steps.length; n++) {
         await page.goto(`${BASE}/${PAGES[p.slug]}#/step/${p.id}/${n}`); await page.waitForSelector(".ls-title"); await settle(page);
         await check(page, `${scheme} ${vw} ${p.slug} ${p.id} step ${n} (${p.steps[n].kind})`);
       }
-      await page.goto(`${BASE}/${PAGES[p.slug]}#/lesson/${p.id}`); await page.waitForSelector(".co-complete"); await settle(page);
+      await page.goto(`${BASE}/${PAGES[p.slug]}#/lesson/${p.id}?notes`); await page.waitForSelector(".co-complete"); await settle(page);
       await check(page, `${scheme} ${vw} ${p.slug} ${p.id} notes`);
     }
     // onboarding: each screen, choosing the first card to move on

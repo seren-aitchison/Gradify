@@ -32,7 +32,7 @@ difficulty (its questions' levels), its sources (the lesson's `SRC:`) and its ve
 | Function | Built from |
 |---|---|
 | Orient | title, lead, objectives, prerequisites, estimated time, concept count |
-| Diagnose | up to two easy (level 1) questions not used elsewhere; skipped when there are none to spare |
+| Diagnose | none in a lesson since 1 Dec 2026: what a learner knows is checked once, when they start a unit, by the topic check (`kit/learning/topic-check.js`, `#/check/<unit>`). `lessonFlow(L, { diagnose: true })` brings back up to two easy questions |
 | Teach | one concept block per `H:` section, in order |
 | Check (in each block) | The block's question, by the most trusted basis available (below). A block with no confident check has none |
 | Practise | the questions not used elsewhere, easiest first |
@@ -114,6 +114,36 @@ added to reach the count.
 A subject adds components, never an engine. Question types register through `kit/assess/` (`register`), interactives
 attach to lessons with `IX:`, and diagram renderers live in `kit/diagrams/renderers.js`. Each new component must have
 keyboard and screen-reader support, a text alternative that teaches, reduced-motion behaviour and a phone layout.
+
+## The topic check
+
+When a learner opens the first lesson of a unit they haven't started, they're offered a check across the whole unit
+(once: taken or skipped, it isn't offered again; the unit page links to it and its results). It is adaptive:
+
+- **The model.** The main belief is where the learner's knowledge ends in the unit's sequence of lessons (a frontier,
+  as in knowledge space theory), so choosing the most informative question is close to a binary search. A second
+  model treats each lesson on its own, for learners who know a later lesson but not an earlier one; Bayesian model
+  averaging trusts each by how well it has predicted the answers.
+- **The evidence.** Each answer allows for lucky guesses (one in the number of options) and slips. "How sure are
+  you?" changes its weight (a guessed right answer counts for little; a sure wrong answer is a confident
+  misconception), and "I don't know yet" is strong evidence with no guess in it (it isn't recorded as an attempt).
+- **The questions.** The lessons' own auto-marked questions, never their final check (so a lesson is still completed
+  by its own final check). A lesson's first question is level 2; a second is harder after a right answer, easier after a
+  wrong one. At most two per lesson, about two for every three lessons, never more than 15.
+- **The result.** Each lesson is known (shown in the learner's own answer), probably known (from the answers around
+  it), refresh or new; where to start; the mistakes, with each wrong option's reason, confident ones first; and how
+  well their confidence matched their answers. A known lesson's first step offers its final check straight away.
+
+Right or wrong is shown only at the end. Tests: `tests/topic-check.test.mjs` (simulated learners).
+
+## Rebuilding lessons: the template
+
+`prompts/lesson-template.md` is the instruction for rebuilding every lesson (for a cloud model or a local one), with
+an example (`prompts/examples/template--prokaryotic-cells.txt`) and a checker
+(`node scripts/content/template-check.mjs <file>`, `tests/lesson-template.test.mjs`) whose `FIX` lines go back to the
+model as its repair list. It fixes the teaching sequence (tagged concept blocks, each with its check; a level 2
+question per objective for the topic check; a reason on every wrong option; practice; a final check; a lead whose
+first sentence is the search snippet), not the size, which still follows the topic. On 1 Dec 2026 no lesson met it yet.
 
 ## Writing for v2
 

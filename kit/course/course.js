@@ -90,6 +90,7 @@ import { specPageHtml, topicPageHtml, pointPageHtml, specSummaryHtml } from "./s
 import { subjectById } from "../curriculum/subjects.js";
 import { STRATEGIES, explain as explainWay, available as waysFor, rank as rankWays, stats as wayStats, record as wayRecord, shown as wayShown, answered as wayAnswered } from "../learning/explain.js";
 import { lessonSteps, finalCheck, untried } from "./blocks.js";
+import { createCheck, nextQuestion, answer as tcAnswer, results as tcResults, priorFor, minutesFor } from "../learning/topic-check.js";
 import { mountReading, popMenu } from "./reading-ui.js";
 import { flowSignal, mountPathwayBar, pathwayDialog, activeFlow } from "../ui/workflow.js";
 import { suggest, STEPS, hrefOf } from "../learning/workflow.js";
@@ -506,7 +507,7 @@ export function mountCourse(root, cfg) {
   const MORE = [...(cfg.overview ? [["overview", "About this course"]] : []), ["review", "Flashcard review"], ["problems", "Problem bank"], ...(cfg.authorities ? [["cases", cfg.authorities]] : []), ...(cfg.writing?.length ? [["write", "Written practice"]] : []), ...(cfg.revalidation ? [["revalidation", "Revalidation"]] : []), ["paths", "Paths"], ["tracks", `${TW}s`], ["leaderboard", "Leaderboard"], ["features", "Features"]];
   const VIEWS = [...PRIMARY, ...MORE];
   // which tab a view belongs to
-  const TAB_OF = { lesson: "learn", quiz: "learn", review: "revise", target: "revise", problems: "revise", exam: "exams", overview: "home" };
+  const TAB_OF = { check: "learn", lesson: "learn", quiz: "learn", review: "revise", target: "revise", problems: "revise", exam: "exams", overview: "home" };
   roadDefs();
   root.classList.add("co");
   if (cfg.theme) { root.classList.add("co-themed"); if (cfg.theme.spectrum) root.style.setProperty("--spectrum", cfg.theme.spectrum); if (cfg.theme.accent) root.style.setProperty("--co-accent", cfg.theme.accent); }
@@ -1111,6 +1112,7 @@ export function mountCourse(root, cfg) {
     for (let i = 0; i < mods.length; i += per) { const m = mods.slice(i, i + per); shelves.push(`<div class="cx-shelf" style="--n:${per}"><div class="cx-shelfrow">${m.map((x) => x.folder).join("")}</div><div class="cx-plank" aria-hidden="true"></div>${m.map((x) => x.panel).join("")}</div>`); }
     return `${shelves.length ? `<div class="cx-folders cx-shelves">${shelves.join("")}</div>` : `<p class="co-empty">No lessons in this ${u1} match that filter.</p>`}
       <div class="cx-uacts">${nl ? `<a class="btn btn-light lg btn-sm" href="#/lesson/${nl.id}"><span>${r.done ? "Continue" : "Start"}: ${esc(nl.title)}</span></a>` : ""}
+        ${tcCard(u)}
         <a class="btn btn-ghost lg btn-sm" href="#/quiz/${u.id}"><span>${ic("trophy")} ${U} quiz${qz ? ` · best ${pc(qz.best)}` : ""}</span></a>
         ${r.done ? `<a class="btn btn-ghost lg btn-sm" href="#/target/${encodeTest({ minutes: 10, scope: "units", units: [u.id] })}"><span>${ic("target")} Target test</span></a>` : ""}</div>`;
   }
@@ -1690,10 +1692,133 @@ export function mountCourse(root, cfg) {
   const resumeStep = (id) => (S.done[id] ? 0 : S.step?.[id] || 0);
   document.addEventListener("click", (e) => { const a = e.target.closest?.("[data-lview]"); if (a) try { localStorage.setItem(LVK, a.dataset.lview); } catch {} });
 
+  // ---------- the topic check (kit/learning/topic-check.js): what a learner already knows, asked once, when they
+  // start a unit, instead of a quick check before every lesson (owner, 1 Dec 2026). #/check/<unit> introduces it,
+  // #/check/<unit>/go asks one question at a time (each answer chooses the next), #/check/<unit>/done shows the result.
+  // Answers are recorded like any other (context "diagnostic"); right or wrong is shown only at the end, with why.
+  // Each lesson's final check is left out, so a lesson is still completed by its own final check.
+  const TC_STATUS = {
+    known: ["Known", "You showed you know it: go straight to its final check."],
+    likely: ["Probably known", "Your other answers suggest you know it: go through it quickly."],
+    refresh: ["Refresh", "You know some of it: learn it, it'll be quick."],
+    new: ["New", "New to you: this is what the lesson is for."],
+  };
+  const TC_TYPE = { mcq: "mcq", sba: "mcq", choice: "mcq", tf: "tf", multi: "ms", order: "seq", match: "match", num: "num" };
+  const unitStarted = (u) => u.lessons.some((l) => S.done[l.id] || S.step?.[l.id]) || (S.attempts || []).some((a) => a.unit === u.id);
+  // a unit gets a check when it has at least three lessons with questions the check can ask
+  async function tcLessons(u) {
+    const notes = await unitNotes(u);
+    return u.lessons.map((l) => {
+      const N = notes[l.id], first = new Map();
+      for (const a of S.attempts || []) if (a.lesson === l.id && a.question?.id && !first.has(a.question.id)) first.set(a.question.id, Boolean(a.correct));
+      const prior = S.done[l.id] || first.size ? priorFor({ done: Boolean(S.done[l.id]), firstTries: [...first.values()] }) : undefined;
+      if (!N?.items) return { id: l.id, title: l.title, questions: [], prior };
+      const fin = new Set(finalCheck(N));
+      const questions = N.items.map((it, n) => ({ it, n })).filter(({ it, n }) => !fin.has(n) && TC_TYPE[it.Q?.type] && !S.solved[it.key])
+        .map(({ it }) => ({ key: it.key, d: it.Q.d || 2, type: TC_TYPE[it.Q.type], options: it.Q.options?.length || 0, it }));
+      return { id: l.id, title: l.title, questions, prior };
+    });
+  }
+  let tcRun = null;
+  const tcCard = (u) => `<a class="btn btn-ghost lg btn-sm" href="#/check/${u.id}${S.tc?.[u.id]?.at ? "/done" : ""}"><span>${ic("target")} ${S.tc?.[u.id]?.at ? "Topic check results" : "Topic check"}</span></a>`;
+
+  async function viewCheck(uid, phase) {
+    const u = units.find((x) => x.id === uid); if (!u) return go("learn");
+    const t = trackOf(u), from = new URLSearchParams(location.hash.split("?")[1] || "").get("from");
+    const firstL = u.lessons[0], after = from && byId[from] ? from : firstL?.id;
+    root.classList.add("co-stepmode");
+    const shell = (bar, body, foot = "") => { main.innerHTML = `<article class="ls tc" style="--a:${t.from};--b:${t.to}"><header class="ls-bar">${bar}</header><div class="ls-body">${body}</div>${foot}</article>`; scrollTo(0, 0); main.querySelector(".ls-title")?.focus({ preventScroll: true }); };
+    const back = `<a class="ls-back" href="#/learn/${u.id}" aria-label="Back to ${esc(u.title)}">${ic("left")}</a>`;
+
+    if (phase === "done") {
+      const R = S.tc?.[uid]; if (!R?.at) return go(`check/${uid}`);
+      titled("Your results", "Topic check", u.title);
+      const notes = await unitNotes(u), itemOf = new Map(Object.values(notes).flatMap((N) => (N?.items || []).map((it) => [it.key, it])));
+      const start = R.start && byId[R.start];
+      const lead = !start ? `You know this topic well. Each lesson's final check will confirm it and finish the lesson.`
+        : start.id === firstL.id ? `Start at the beginning: the lessons will take you through it, and the check has shown which parts to focus on.`
+        : `Start at <b>${esc(start.title)}</b>: you've shown you know what comes before it.`;
+      const review = (R.review || []).map((x) => ({ ...x, it: itemOf.get(x.key) })).filter((x) => x.it && !x.correct && !x.dontKnow);
+      const optWhy = (Q, v) => Q.options?.find((o) => o.text === v)?.why || "";
+      const right = (Q) => Q.options ? Q.options.filter((o) => o.correct).map((o) => o.text).join("; ") : Q.steps ? Q.steps.join(" → ") : Q.answer != null ? `${Q.answer}${Q.unit ? ` ${Q.unit}` : ""}` : "";
+      const C = R.calibration || {};
+      shell(back, `<span class="ls-kicker">Topic check · ${U} ${u.n}</span><h1 class="ls-title" tabindex="-1">Your ${esc(u.title)} check</h1>
+        <p class="ls-lead">${R.right} of ${R.n} right. ${lead}</p>
+        ${C.sure ? `<p class="tc-calib">${ic("target")} You were sure of ${C.sure} answer${C.sure === 1 ? "" : "s"} and right on ${C.sureRight}.${C.sure - C.sureRight > 0 ? " The ones you were sure of but got wrong are the most worth fixing: they're listed first below." : " Your confidence is a good guide."}</p>` : ""}
+        <section class="ls-card"><h2>Lesson by lesson</h2><ul class="tc-list">${u.lessons.map((l) => { const st = R.lessons?.[l.id] || "new", [lab, what] = TC_STATUS[st];
+          return `<li class="tc-${st}"><span class="tc-chip">${lab}</span><a href="#/step/${l.id}/0">${esc(l.title)}</a><small>${what}</small></li>`; }).join("")}</ul></section>
+        ${review.length ? `<section class="ls-card"><h2>Mistakes to fix</h2><p>What you answered, the right answer and why. Each one is also in your mistakes to revisit.</p><ol class="tc-review">${review.sort((a, b) => (b.confidence === 3) - (a.confidence === 3)).map((x) => { const Q = x.it.Q, w = optWhy(Q, x.response);
+          return `<li>${x.confidence === 3 ? `<span class="tc-sure">You were sure</span>` : ""}<p class="tc-q">${inline(Q.q)}</p>${typeof x.response === "string" ? `<p><small>You answered</small> ${inline(x.response)}</p>` : ""}${right(Q) ? `<p><small>Right answer</small> <b>${inline(right(Q))}</b></p>` : ""}${w || Q.why ? `<p class="tc-why">${inline(w || Q.why)}</p>` : ""}<a class="ls-tool" href="#/step/${x.it.l.id}/0">${ic("book")} Learn it: ${esc(x.it.l.title)}</a></li>`; }).join("")}</ol></section>` : ""}`,
+        `<footer class="ls-foot"><a class="btn btn-light lg ls-go" href="#/step/${start?.id || firstL.id}/0">${start ? `Start: ${esc(start.title)}` : "Go to the first lesson"}</a><p class="ls-why"><a href="#/check/${uid}" data-tcagain>Take the check again</a></p></footer>`);
+      return;
+    }
+
+    if (phase !== "go") {
+      tcRun = null;
+      const lessons = await tcLessons(u), n = lessons.filter((l) => l.questions.length).length, mins = minutesFor(u.lessons.length);
+      titled("Topic check", u.title);
+      const prev = S.tc?.[uid];
+      if (n < 3) { S.tc ||= {}; S.tc[uid] ||= { skipped: Date.now(), few: true }; save(true); location.replace(`#/step/${after}/0`); return; }
+      shell(back, `<span class="ls-kicker">${U} ${u.n} · ${u.lessons.length} lessons</span><h1 class="ls-title" tabindex="-1">Starting ${esc(u.title)}? See what you already know</h1>
+        <p class="ls-lead">A short check across the whole topic, about ${mins} minutes. Each answer chooses the next question, so it's short whether you know a lot or are new to it.</p>
+        <section class="ls-card"><ul class="ls-objs tc-promise"><li><span class="ls-ob">1</span>Finds where to start, so you skip what you already know</li><li><span class="ls-ob">2</span>Shows the mistakes worth fixing, with why</li><li><span class="ls-ob">3</span>Doesn't count against you, and right or wrong is shown only at the end</li></ul></section>
+        <p class="tc-note">Say how sure you are with each answer, and use <b>I don't know yet</b> rather than guessing: both make the result more accurate.</p>
+        ${prev?.at ? `<p class="tc-note">You took it ${ago(prev.at)}. <a href="#/check/${uid}/done">See those results</a>.</p>` : ""}`,
+        `<footer class="ls-foot"><a class="btn btn-light lg ls-go" href="#/check/${uid}/go${from ? `?from=${from}` : ""}" data-tcstart>Start the check</a><p class="ls-why"><a href="#/step/${after}/0" data-tcskip>Skip it and start learning</a></p></footer>`);
+      main.querySelector("[data-tcskip]").addEventListener("click", () => { if (!S.tc?.[uid]?.at) { S.tc ||= {}; S.tc[uid] = { skipped: Date.now() }; save(true); } });
+      return;
+    }
+
+    // asking: one question at a time, each chosen by the answers so far
+    if (!tcRun || tcRun.uid !== uid) { const lessons = await tcLessons(u); tcRun = { uid, st: createCheck(lessons), items: new Map(lessons.flatMap((l) => l.questions.map((q) => [q.key, q.it]))), review: [] }; }
+    const R = tcRun, st = R.st;
+    const finish = () => {
+      const res = tcResults(st);
+      S.tc ||= {}; S.tc[uid] = { at: Date.now(), start: res.start, n: res.questions, right: res.right, calibration: res.calibration,
+        lessons: Object.fromEntries(res.lessons.map((l) => [l.id, l.status])), review: R.review.slice(0, 15) };
+      save(); track("topic_check", cfg.site);
+      ledger({ event: "topic_check", concept: `${cfg.slug}:${uid}`, source: "course", detail: { questions: res.questions, right: res.right, known: res.known.length, start: res.start } });
+      tcRun = null; location.hash = `#/check/${uid}/done`;
+    };
+    const ask = () => {
+      const next = nextQuestion(st); if (!next) return finish();
+      const it = R.items.get(next.question.key), k = st.asked.length + 1;
+      titled(`Question ${k}`, "Topic check", u.title);
+      shell(`<a class="ls-back" href="#/check/${uid}" aria-label="Stop the check">${ic("left")}</a>
+          <div class="tc-meter" role="progressbar" aria-label="Topic check progress" aria-valuemin="0" aria-valuemax="${st.max}" aria-valuenow="${k - 1}" aria-valuetext="Question ${k}, at most ${st.max}"><i style="width:${Math.round(((k - 1) / st.max) * 100)}%"></i></div>
+          <span class="ls-count" aria-hidden="true">${k}</span>`,
+        // the lesson's title isn't shown: it would often give the answer away ("Lysosomes" above "which organelle…")
+        `<span class="ls-kicker">Topic check · Question ${k}</span><h1 class="ls-title sr-only" tabindex="-1">Question ${k} of the topic check</h1>
+        <fieldset class="aq-conf tc-conf"><legend>How sure are you? <small>(choose before or after answering)</small></legend>${["Guessing", "Unsure", "Sure"].map((c, i) => `<label><input type="radio" name="tc-conf" value="${i + 1}"><span>${c}</span></label>`).join("")}</fieldset>
+        <div class="ls-q">${qHtml(it, { mode: "exam" })}</div>`,
+        `<footer class="ls-foot"><button type="button" class="btn btn-light lg ls-go off" aria-disabled="true" aria-describedby="ls-why" data-tcnext>Next</button><p class="ls-why" id="ls-why" aria-live="polite">Choose an answer, or <button type="button" class="gx-link" data-tcidk>I don't know yet</button></p></footer>`);
+      let pending = null;
+      const btn = main.querySelector("[data-tcnext]");
+      wireQuestions(main, (key) => pageQs.get(key)?.Q, (Q, res, firstTry, box, meta) => {
+        pending = { res, response: meta.response };
+        if (btn.classList.contains("off")) { btn.classList.remove("off"); btn.removeAttribute("aria-disabled"); main.querySelector("#ls-why").firstChild.textContent = "Ready. Not sure? "; }
+      });
+      const conf = () => Number(main.querySelector(".tc-conf input:checked")?.value) || null;
+      const commit = (dontKnow) => {
+        const c = conf();
+        if (!dontKnow) { record(it, "diagnostic", uid, pending.res, { response: pending.response, confidence: c }); }
+        const Q = it.Q, picked = !dontKnow && !pending.res.correct ? Q.options?.find((o) => o.text === pending.response) : null;
+        tcAnswer(st, { lesson: next.lesson, key: it.key, correct: !dontKnow && pending.res.correct, confidence: c, dontKnow, misconception: picked?.why || null });
+        R.review.push({ key: it.key, response: dontKnow ? null : pending.response, correct: !dontKnow && pending.res.correct, confidence: c, dontKnow });
+        ask();
+      };
+      btn.addEventListener("click", () => { if (pending) commit(false); else main.querySelector(".aq-opts button, .aq input, .aq select")?.focus(); });
+      main.querySelector("[data-tcidk]").addEventListener("click", () => commit(true));
+    };
+    ask();
+  }
+
   async function viewStep(id, at = 0) {
     const l = byId[id]; if (!l) return go("learn");
     if (!(await gate("lesson", id, { course: cfg.slug, store }))) { main.innerHTML = lockedHtml("lesson"); return; }
     const N = await notesFor(l); if (!N) { location.replace(`#/lesson/${id}`); return; }
+    // starting a topic: offer the topic check once, before its first lesson (skipped or taken, it isn't offered again)
+    if (!at && !S.tc?.[l.unit.id] && !unitStarted(l.unit) && l.unit.lessons.length >= 3) { location.replace(`#/check/${l.unit.id}?from=${id}`); return; }
     curLesson = l; curN = N; lt.start(id);
     const { flow: F, steps } = lessonSteps(N), u = l.unit, t = trackOf(u), n = Math.max(0, Math.min(steps.length - 1, at || 0)), s = steps[n];
     S.step ||= {}; if (n > (S.step[id] || 0)) { S.step[id] = n; save(true); }
@@ -1708,6 +1833,8 @@ export function mountCourse(root, cfg) {
     if (s.kind === "orient") {
       body = `<span class="ls-kicker">${esc(cfg.name)} · ${U} ${u.n}${l.module ? ` · ${esc(l.module)}` : ""}</span><h1 class="ls-title" tabindex="-1">${esc(l.title)}</h1>${N.lead ? `<p class="ls-lead">${inline(N.lead)}</p>` : ""}
         <p class="ls-meta"><span>${ic("clock")} About ${mins} min</span><span>${ic("grid")} ${F.blocks.length} concept${F.blocks.length === 1 ? "" : "s"}</span>${N.level ? `<span>${esc(N.level)}</span>` : ""}</p>
+        ${(() => { const st = S.tc?.[u.id]?.lessons?.[id], pv = steps.findIndex((x) => x.kind === "prove"); if (!st || st === "new" || S.done[id]) return "";
+          return `<section class="ls-card tc-here tc-${st}"><h2>${ic("target")} ${st === "known" ? "You've shown you know this" : st === "likely" ? "You probably know this" : "A quick refresh"}</h2><p>${st === "known" ? "Your topic check found it. Go straight to the final check to finish the lesson, or learn it anyway." : st === "likely" ? "Your topic check suggests it. Go through it quickly: each step's check will confirm it." : "Your topic check found you know some of it. Watch for the parts you're unsure of."}</p>${st === "known" && pv > 0 ? `<a class="btn btn-ghost lg btn-sm" href="${href(pv)}">${ic("target")} Go to the final check</a>` : ""}</section>`; })()}
         ${N.objectives.length ? `<section class="ls-card"><h2>By the end you can</h2><ul class="ls-objs">${objList(N.objectives.map((_, k) => k + 1))}</ul></section>` : ""}
         ${buildsOnHtml(id)}`;
       primary = F.diagnose.length ? "Start with a quick check" : "Start";
@@ -3145,7 +3272,7 @@ export function mountCourse(root, cfg) {
     const home = cfg.overview && !started ? "overview" : "home";
     // a query after the route (#/lesson/x/co-check?q=…) names one thing on the page; it isn't part of the route
     const [v0, arg, sec, how] = location.hash.replace(/^#\/?/, "").split("?")[0].split("/"), v = v0 || home;
-    const view = VIEWS.some(([id]) => id === v) || ["lesson", "step", "quiz", "exam", "target"].includes(v) ? v : home;
+    const view = VIEWS.some(([id]) => id === v) || ["lesson", "step", "check", "quiz", "exam", "target"].includes(v) ? v : home;
     const tab = TAB_OF[view] || view;
     // the static course overview below the app belongs to the course's front page, not to lessons, quizzes and the rest
     document.querySelector(".course-overview")?.toggleAttribute("hidden", !["home", "overview"].includes(view));
@@ -3160,10 +3287,10 @@ export function mountCourse(root, cfg) {
     // the course outline stays beside a lesson or a quiz (a drawer on smaller screens)
     showTree(view === "lesson" || view === "quiz");
     // reading a lesson: the course's header, progress and tabs fold away so the lesson starts at the top
-    root.classList.toggle("co-reading", view === "lesson" || view === "step");
-    if (view !== "step") root.classList.remove("co-stepmode");
+    root.classList.toggle("co-reading", view === "lesson" || view === "step" || view === "check");
+    if (view !== "step" && view !== "check") root.classList.remove("co-stepmode");
     root.dataset.view = view;
-    if (view !== "lesson" && view !== "step") document.title = BASE_TITLE;
+    if (view !== "lesson" && view !== "step" && view !== "check") document.title = BASE_TITLE;
     paintCrumbs(view, arg);
     const fpref = (() => { try { return localStorage.getItem(FK) === "1"; } catch { return false; } })();
     if (view === "lesson") { if (fpref !== focusOn()) setFocus(fpref); } else if (focusOn()) { document.documentElement.classList.remove("cx-focus"); document.querySelector(".cx-focusx")?.remove(); }
@@ -3177,6 +3304,7 @@ export function mountCourse(root, cfg) {
     if (moved && (view === "lesson" || view === "quiz" || view === "exam")) globalThis.gradifyConsent?.event(view === "lesson" ? "lesson_start" : `${view}_start`);
     if (view === "learn") { if (arg) openUnit(arg); viewLearn(arg); }
     else if (view === "step") await viewStep(arg, Number(sec) || 0);
+    else if (view === "check") await viewCheck(arg, sec);
     else if (view === "lesson") {
       await viewLesson(arg);
       // a pathway's making step: open the tool already set up from this lesson

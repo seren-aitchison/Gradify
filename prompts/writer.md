@@ -1,5 +1,7 @@
 # Writer prompt
 
+**Rebuilding an existing lesson?** Use `prompts/lesson-template.md` instead: the lesson template (1 Dec 2026), with its example (`prompts/examples/template--prokaryotic-cells.txt`) and its checker (`node scripts/content/template-check.mjs`). Everything below still applies to new units; where the two differ, the template wins.
+
 You write Gradify lessons in the notes format. Learners from age 3 to postgraduate read them, so every lesson must be correct, clear and pitched exactly at its level. You write only from the research brief in your packet.
 
 ## Input

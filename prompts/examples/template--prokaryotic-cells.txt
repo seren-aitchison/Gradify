@@ -1,0 +1,76 @@
+# example · the lesson template (prompts/lesson-template.md) · A level biology · rebuilt from kit/courses/biology/notes/u02.js
+## Prokaryotic cells
+S: Prokaryotic cells are cells with no nucleus and no membrane-bound organelles: the bacteria and archaea. They are tiny and simply built, yet they are the most numerous and chemically varied living things on Earth.
+LV: A level
+O: Describe the structures of a prokaryotic cell and what each one does
+O: Explain how prokaryotes keep, use and share their genetic material
+O: Explain why small size suits prokaryotic life
+O: Distinguish bacteria from archaea
+PRE: Cell theory
+H: What is inside a prokaryotic cell @1
+HOOK: A bacterium has no nucleus. Where do you think its DNA is, and what keeps it from floating away?
+P: Every prokaryotic cell has a **plasma membrane** around its **cytoplasm**, and **ribosomes** that make its proteins. Its DNA is one long, usually circular **chromosome**, packed into a region called the **nucleoid**. The nucleoid is not wrapped in a membrane: the DNA is held in place by proteins that fold it tightly.
+- **Cell wall**: outside the membrane in almost all prokaryotes; in bacteria it is made of **peptidoglycan** and stops the cell bursting when water moves in.
+- **70S ribosomes**: smaller than the 80S ribosomes in the cytoplasm of eukaryotic cells, which is why some antibiotics can block bacterial ribosomes without harming ours.
+- Often present: **plasmids** (small extra loops of DNA), a **capsule** (a sticky outer layer that protects the cell and helps it cling to surfaces), **pili** (thin threads for attaching to surfaces and to other cells) and one or more **flagella** (whip-like tails that spin to move the cell).
+D: bio-prokaryotic-cell
+K: A prokaryotic cell has a membrane, cytoplasm, 70S ribosomes and a nucleoid, and usually a cell wall; it has no nucleus and no membrane-bound organelles.
+!: Saying prokaryotes have no DNA structure, or no ribosomes. They have a chromosome and thousands of ribosomes; what they lack is a nucleus and membrane-bound organelles.
+ALT: analogy | Think of a eukaryotic cell as a house with rooms and doors, and a prokaryotic cell as a studio flat: everything happens in one room, but the furniture (ribosomes, DNA, enzymes) is all still there.
+MORE: The 70S figure is a sedimentation coefficient, a measure of how fast a particle settles in a centrifuge; it reflects size and shape, so the two subunits (50S and 30S) don't add up to 70.
+M1@1: Which of these is found in every prokaryotic cell? | Ribosomes | A nucleus :: Prokaryotes have no nucleus; their DNA sits in the nucleoid without a membrane around it. | Mitochondria :: Mitochondria are membrane-bound organelles, and prokaryotes have none. | Plasmids :: Many prokaryotes have plasmids, but not all; they are extra DNA, not an essential part. | Every cell needs ribosomes to make proteins, so prokaryotes have them, of the smaller 70S type.
+H: Genes without a nucleus @2
+HOOK: In your cells, an mRNA has to leave the nucleus before a ribosome can read it. What could change if there were no nucleus in the way?
+P: Because no nuclear envelope separates the DNA from the ribosomes, a ribosome can start translating an mRNA while the mRNA is still being transcribed. Making a protein therefore starts sooner, which helps a bacterium respond within minutes when its surroundings change.
+P: Many prokaryotes also carry **plasmids**. They are copied independently of the chromosome and often carry genes that help in particular conditions, such as resistance to an antibiotic. A plasmid can be passed from one cell to another through a pilus, in a process called **conjugation**, even between different species. This is called horizontal gene transfer.
+X: Tracing how resistance spreads through a gut population.
+> One bacterium carries a plasmid with a gene for an enzyme that breaks down an antibiotic.
+> It forms a pilus to a neighbouring cell of a different species and passes a copy of the plasmid across.
+> Both cells now carry the gene. When the antibiotic is taken, the bacteria without the plasmid die and these survive.
+> The survivors divide, so within days most of the population carries the resistance gene.
+K: With no nucleus, transcription and translation happen together; plasmids carry extra genes and can be shared between cells, even of different species.
+!: Thinking antibiotic resistance spreads only when parents pass it to offspring. Plasmid transfer moves resistance sideways between living cells, which is why it can spread so fast.
+DEEP: Exam detail | Examiners reward naming the process (conjugation) and the structure involved (the pilus), and linking it to natural selection: the antibiotic selects the cells that already carry the gene.
+M2@2: A resistance gene first seen in one species of gut bacterium appears a week later in a different species living alongside it. What is the most likely explanation? | A plasmid carrying the gene was passed between them by conjugation | The antibiotic caused the same mutation in both species :: Antibiotics select resistant cells that already exist; they don't cause the same mutation to appear in two species. | The gene moved through the nucleus of each cell :: Prokaryotes have no nucleus, so the gene can't travel through one. | Mitochondria carried the gene from cell to cell :: Prokaryotes have no mitochondria, and mitochondria don't move between cells. | Plasmids can pass between bacteria of different species through a pilus, so a gene can spread sideways in days.
+H: Why prokaryotes are so small @3
+HOOK: A cell gets everything it needs through its surface. If a cell doubled in width, would its surface keep up with what is inside it?
+P: Most prokaryotes are 0.5–5 µm long. A small cell has a large **surface area to volume ratio**, so nutrients and oxygen can diffuse in, and wastes out, fast enough to reach every part of the cell. Prokaryotes have no internal transport system, so they depend on diffusion, and diffusion is only fast over short distances.
+P: This is part of why bacteria grow so quickly. They reproduce by **binary fission**, copying the chromosome and splitting in two; under ideal conditions *E. coli* can divide about every 20 minutes.
+X: Comparing the surface area to volume ratio of two cube-shaped cells.
+> A cube of side 1 µm has a surface area of 6 × 1 × 1 = 6 µm² and a volume of 1 µm³, so its ratio is 6 : 1.
+> A cube of side 10 µm has a surface area of 6 × 10 × 10 = 600 µm² and a volume of 1,000 µm³, so its ratio is 0.6 : 1.
+> The larger cell has ten times less surface for each unit of volume, so diffusion supplies its interior far more slowly.
+K: Small size gives a large surface area to volume ratio, so diffusion alone can supply the whole cell and support fast growth.
+!: Giving size as a structural difference between prokaryotic and eukaryotic cells. Size is a difference, but exam questions on structure want features such as the nucleus, organelles and ribosome type.
+ALT: simpler | The bigger a cell gets, the further the middle is from the outside. A tiny cell has no middle that is far from the edge, so food and oxygen get everywhere quickly.
+M2@3: Cell A is a cube with sides of 2 µm and cell B is a cube with sides of 4 µm. How does cell B's surface area to volume ratio compare with cell A's? | It is half of cell A's | It is double cell A's :: Surface area grows with the square of the side but volume with the cube, so the ratio falls as the cell grows. | It is the same as cell A's :: The ratio changes with size: it is 3 : 1 for A and 1.5 : 1 for B. | It is a quarter of cell A's :: A quarter would mean the ratio fell with the square of the size; it falls in direct proportion to the side length. | A has 24 µm² over 8 µm³ (3 : 1); B has 96 µm² over 64 µm³ (1.5 : 1), so B's ratio is half of A's.
+H: Two kinds of prokaryote @4
+HOOK: Bacteria and archaea both lack a nucleus. Does that make them close relatives?
+P: Bacteria and archaea are both prokaryotes, but they are as different from each other as either is from us. Archaeal membranes are built from **ether-linked** lipids, while bacteria and eukaryotes use **ester-linked** lipids. Archaeal cell walls contain no peptidoglycan. Some of the enzymes archaea use to copy and read DNA are more like those of eukaryotes than those of bacteria.
+P: Many archaea live in extreme places such as hot springs and salt lakes, but they are also common in soil, the oceans and the human gut.
+K: Bacteria and archaea are both prokaryotes, but they differ in membrane lipids, cell walls and the enzymes that handle DNA.
+!: Thinking all prokaryotes are bacteria. Archaea are a separate domain of prokaryotes, with their own chemistry.
+M2@4: A microbiologist finds a prokaryote in a hot spring. Which test result would show it is a bacterium, not an archaeon? | Its cell wall contains peptidoglycan | It has no nucleus around its chromosome :: Neither bacteria nor archaea have a nucleus, so this can't tell them apart. | Its ribosomes are the 70S type :: Bacteria and archaea both have 70S ribosomes. | It has a membrane around its cytoplasm :: Every cell has a plasma membrane; what differs is the lipid it is made of. | Archaeal walls contain no peptidoglycan; it is a feature of bacterial walls.
+T: Prokaryote | A cell, or an organism made of one, with no nucleus or membrane-bound organelles: bacteria and archaea
+T: Nucleoid | The region of a prokaryotic cell that holds its chromosome, with no membrane around it
+T: Plasmid | A small, usually circular DNA molecule, separate from the chromosome, that can be passed between cells
+T: Conjugation | The transfer of a plasmid from one prokaryotic cell to another through a pilus
+T: Surface area to volume ratio | The surface area of a cell divided by its volume; it falls as a cell gets bigger
+SUM: A prokaryotic cell has a membrane, cytoplasm, 70S ribosomes and a nucleoid, and usually a cell wall, but no nucleus or membrane-bound organelles.
+SUM: Without a nucleus, transcription and translation happen together, and plasmids let prokaryotes share genes, such as antibiotic resistance, between cells.
+SUM: Small size gives a large surface area to volume ratio, so diffusion supplies the whole cell and supports fast growth by binary fission.
+SUM: Bacteria and archaea are both prokaryotes but differ in their membrane lipids, cell walls and DNA-handling enzymes.
+Q: Name four structures found in every prokaryotic cell. | Plasma membrane, cytoplasm, ribosomes and a chromosome in a nucleoid. Almost all also have a cell wall.
+Q: Why can transcription and translation happen together in bacteria? | There is no nuclear envelope between the DNA and the ribosomes, so ribosomes can read an mRNA while it is still being made.
+Q: What is a plasmid? | A small, usually circular loop of DNA separate from the chromosome, often carrying genes such as antibiotic resistance.
+Q: How does a plasmid pass between bacteria? | By conjugation: a copy is passed through a pilus from one cell to another, even of a different species.
+Q: Why does a small cell exchange substances faster than a large one? | It has a larger surface area to volume ratio, so diffusion reaches every part of it quickly.
+Q: How do archaeal membranes differ from bacterial membranes? | Archaeal membranes use ether-linked lipids; bacterial membranes use ester-linked lipids.
+Q: Why can some antibiotics kill bacteria without harming human cells? | They target 70S ribosomes or peptidoglycan walls, which bacteria have and human cells don't.
+M2@1,3: A student says bacteria stay small because, with no nucleus, they have too little DNA to build a bigger cell. What is the best correction? | A bigger cell's surface area to volume ratio would be too small for diffusion to supply it | Their cell wall is too rigid to stretch, so it stops the cell growing any larger :: Walls grow as the cell grows; the limit is how far substances must diffuse. | The student is right: a bacterium with more DNA could build a much larger cell :: Some small bacteria have large genomes; the amount of DNA isn't what limits size. | Staying small lets them hide from the protists that hunt and eat bacteria :: That gives the cell an aim; the real limit is physical, the rate of diffusion. | With no internal transport, a prokaryote is supplied by diffusion, which is only fast enough while the surface area to volume ratio is large.
+M3@1,2: A new antibiotic stops 70S ribosomes working. Why does it kill bacteria but leave human cells unharmed? | Human cytoplasmic ribosomes are the larger 80S type, so the drug doesn't bind them | Human cells make their proteins without using any ribosomes at all :: Human cells have millions of ribosomes; they are the 80S type. | Human ribosomes are kept safe inside the nucleus, where the drug can't reach them :: Ribosomes work in the cytoplasm and on the rough ER, not inside the nucleus. | Bacteria have more ribosomes than human cells :: The number doesn't matter; the drug works because it binds only the 70S type. | The drug binds a structure only bacteria have; human cytoplasmic ribosomes are 80S, so they keep working.
+M3@3: A biologist finds a bacterium 600 µm long, far larger than usual. Which feature would best explain how it survives? | Its cytoplasm is a thin layer round a large vacuole, so nothing is far from the surface | It divides much more slowly, so it needs fewer nutrients each hour :: Dividing slowly doesn't shorten the distance substances have to diffuse. | It has a thicker cell wall that lets more substances pass through quickly :: A thicker wall adds no surface and makes exchange slower, not faster. | It carries many more plasmids, so it can make more of the enzymes it needs :: Plasmids carry genes; they don't change how far substances must diffuse. | Giant bacteria keep their living cytoplasm in a thin layer at the surface, so diffusion distances stay short.
+SA3@2: Explain why antibiotic resistance can spread through a population of bacteria faster than through a population of animals. | Bacteria reproduce by binary fission, as often as every 20 minutes, so a resistant cell's descendants multiply quickly. Resistance genes on plasmids also pass sideways between living cells by conjugation, even between species. The antibiotic is a selection pressure: it kills the cells without the gene, so resistant cells come to dominate. | Fast reproduction by binary fission ; Plasmids carry resistance genes ; Conjugation passes plasmids between living cells, even of different species ; The antibiotic selects the resistant cells
+EV: established | The structure of prokaryotic cells, coupled transcription and translation, and plasmid transfer by conjugation are well established.
+SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells" | secondary | 2018 | https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells
+SRC: OpenStax, Microbiology, section 3.3 "Unique Characteristics of Prokaryotic Cells" | secondary | 2016 | https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells

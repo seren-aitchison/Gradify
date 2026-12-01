@@ -3,7 +3,9 @@
 // lesson in the library: no lesson is rewritten to get the new experience.
 //
 //   orient       title, lead, objectives, prerequisites, time
-//   diagnose     up to two easy questions on prior knowledge, asked before teaching (skipped when there are none spare)
+//   diagnose     none by default: what a learner already knows is checked once, when they start a topic (the topic
+//                check, kit/learning/topic-check.js; owner, 1 Dec 2026). { diagnose: true } brings back up to two easy
+//                questions before teaching
 //   blocks       concept blocks: one per headed section, each with its parts (explanation, examples, key ideas,
 //                misconceptions, diagrams, interactives), its hook, its deeper detail, its written alternative
 //                explanations, the objectives it teaches and its check (the question that tests those objectives)
@@ -74,7 +76,7 @@ export function objectiveBlocks(L, blocks = conceptBlocks(L)) {
 const qText = (Q) => [Q.q, Q.prompt, Q.stem, ...(Q.options || []).filter((x) => x?.correct).map((x) => x.text), typeof Q.answer === "string" ? Q.answer : null].filter((x) => typeof x === "string").join(" ");
 
 /** the lesson as the Learn mode's flow (see the top of this file) */
-export function lessonFlow(L, { checksPerBlock = 1 } = {}) {
+export function lessonFlow(L, { checksPerBlock = 1, diagnose: withDiagnose = false } = {}) {
   const blocks = conceptBlocks(L), objBlock = objectiveBlocks(L, blocks), qs = questionsOf(L), used = new Set();
   const hasSections = L.blocks.some((b) => b.t === "h"), placedInside = qs.some((q) => q.sec !== null && q.sec > 0 && q.sec < blocks.length);
   const bw = blockSets(L, blocks);
@@ -106,7 +108,7 @@ export function lessonFlow(L, { checksPerBlock = 1 } = {}) {
   });
   const prove = qs.filter((q) => proveIds.has(q.n) && !used.has(q.n)); prove.forEach((q) => used.add(q.n));
   // a diagnostic needs questions to spare: up to two easy ones nobody else uses
-  const diagnose = qs.filter((q) => !used.has(q.n) && q.d <= 1).sort(easiest).slice(0, 2); diagnose.forEach((q) => used.add(q.n));
+  const diagnose = withDiagnose ? qs.filter((q) => !used.has(q.n) && q.d <= 1).sort(easiest).slice(0, 2) : []; diagnose.forEach((q) => used.add(q.n));
   const practise = qs.filter((q) => !used.has(q.n)).sort(easiest);
   const pitfalls = L.blocks.filter((b) => b.t === "pit").map((b) => b.x);
   return {
