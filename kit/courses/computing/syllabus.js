@@ -249,7 +249,7 @@ export const TRACKS = [
 ];
 
 export const PATHS = [
-  { id: "gcse", name: "GCSE Computer Science", sub: "The core of AQA and OCR GCSE: computational thinking, Python, searching and sorting, data representation, architecture, networks, security and the law.", units: [1, 2, 3, 4, 6, 7, 9, 12] },
+  { id: "gcse", name: "GCSE Computer Science", sub: "Core GCSE Computer Science topics: computational thinking, Python, searching and sorting, data representation, architecture, networks, security and the law.", units: [1, 2, 3, 4, 6, 7, 9, 12] },
   { id: "alevel", name: "A level Computer Science", sub: "The whole A level: all of GCSE plus data structures, Big O, graph algorithms, operating systems, databases, OOP and the limits of computation.", units: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] },
   { id: "year1", name: "University year 1", sub: "The first-year core of a computer science degree, after ACM CS2023: programming, algorithms and complexity, data structures, systems, databases and software engineering.", units: [2, 3, 4, 5, 8, 10, 11] },
   { id: "programmer", name: "Learn to program", sub: "From your first Python program to tested, object-oriented code that reads files and uses the right data structures.", units: [1, 2, 3, 11] },
