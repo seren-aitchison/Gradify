@@ -128,6 +128,58 @@ async function ask(prompt, { label = "", max = 2200 } = {}) {
   return { text: text.replace(/^```[a-z]*\n?|```\s*$/gm, "").replace(/\nEND\s*$/, "").trim(), tokens: (last.prompt_eval_count || 0) + (last.eval_count || n), secs: (last.total_duration || (Date.now() - t0) * 1e6) / 1e9 };
 }
 
+// ---------- the specification points each lesson must teach (content/rewrite/specs.json, local only) ----------
+const SPECS = existsSync(join(OUT, "specs.json")) ? JSON.parse(readFileSync(join(OUT, "specs.json"), "utf8")) : null;
+const EMBED = process.env.LW_EMBED || "nomic-embed-text";
+async function embed(texts) {
+  const out = [];
+  for (let i = 0; i < texts.length; i += 32) {
+    const r = await fetch(`${HOST}/api/embed`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ model: EMBED, input: texts.slice(i, i + 32).map((t) => t.slice(0, 1500)), keep_alive: "5m" }) });
+    if (!r.ok) throw new Error(`Ollama embed ${r.status}: ${(await r.text()).slice(0, 200)}`);
+    out.push(...(await r.json()).embeddings);
+    if (process.stdout.isTTY) process.stdout.write(`\r  running locally · matching to the spec · ${out.length}/${texts.length}   `);
+  }
+  if (process.stdout.isTTY) process.stdout.write("\r\x1b[K");
+  return out;
+}
+const cos = (a, b) => { let d = 0, x = 0, y = 0; for (let i = 0; i < a.length; i++) { d += a[i] * b[i]; x += a[i] * a[i]; y += b[i] * b[i]; } return d / Math.sqrt(x * y || 1); };
+const mapFile = (slug) => join(OUT, slug, "spec-map.json");
+// every spec point goes to the lesson it fits best (so each is taught somewhere); a lesson keeps at most 6
+async function mapCourse(slug) {
+  if (existsSync(mapFile(slug))) return JSON.parse(readFileSync(mapFile(slug), "utf8"));
+  const pts = SPECS?.[slug] || [];
+  if (!pts.length) return { lessons: {}, gaps: [] };
+  const lessons = [];
+  for (const u of await units(slug)) for (const [i, L] of split(await notesText(slug, u)).entries()) {
+    const P = parseNotes(L.text)[0] || { lead: "", objectives: [], blocks: [] };
+    lessons.push({ key: `${u}/${i}`, text: [L.title, P.lead, ...P.objectives, ...P.blocks.filter((b) => b.t === "h").map((b) => b.x)].join(". ") });
+  }
+  const le = await embed(lessons.map((l) => `search_document: ${l.text}`)), pe = await embed(pts.map((p) => `search_query: ${p.sec}. ${p.t}`));
+  const by = {}, gaps = [];
+  pts.forEach((p, j) => {
+    let best = -1, bi = -1; le.forEach((v, i) => { const c = cos(pe[j], v); if (c > best) { best = c; bi = i; } });
+    if (best < Number(process.env.LW_MIN_SIM || 0.5)) gaps.push(p.id); else (by[lessons[bi].key] ||= []).push([best, j]);
+  });
+  const map = { lessons: Object.fromEntries(Object.entries(by).map(([k, v]) => [k, v.sort((a, b) => b[0] - a[0]).slice(0, 6).map(([, j]) => pts[j])])), gaps };
+  mkdirSync(join(OUT, slug), { recursive: true }); writeFileSync(mapFile(slug), JSON.stringify(map));
+  say(`running locally · ${slug}: ${pts.length} spec points matched to ${Object.keys(map.lessons).length} lessons; ${gaps.length} with no close lesson (listed in ${mapFile(slug).replace(ROOT + "/", "")})`);
+  return map;
+}
+// spec checks: taught (most of its key words appear) and not copied (8+ words in a row)
+const STOP = new Set("the and for that with from this these those their which what when where how into onto over under about between within without should could would able know understand describe explain including include such using used use also have has been being are was were will can may must more most than then them they there other each both some many much very only just such".split(" "));
+const words = (t) => t.toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(/\s+/).filter(Boolean);
+const keyw = (t) => [...new Set(words(t).filter((w) => w.length > 4 && !STOP.has(w)))];
+function specErrors(draft, pts) {
+  const dw = new Set(words(draft)), e = [];
+  for (const p of pts) { const k = keyw(p.t); if (k.length && k.filter((w) => dw.has(w)).length / k.length < 0.5) e.push({ kind: "cover", p }); }
+  const lines = draft.split("\n");
+  for (const p of pts) {
+    const pw = words(p.t), grams = new Set(pw.map((_, i) => pw.slice(i, i + 8).join(" ")).filter((g) => g.split(" ").length === 8));
+    for (const l of lines) { if (QUESTION.test(l) || KEEP.test(l)) continue; const lw = words(l); if (lw.some((_, i) => grams.has(lw.slice(i, i + 8).join(" ")))) e.push({ kind: "copy", line: l }); }
+  }
+  return e;
+}
+
 // ---------- courses, units, lessons ----------
 const COURSES = () => readdirSync(join(ROOT, "kit/courses")).filter((s) => existsSync(join(ROOT, "kit/courses", s, "course.js"))).sort();
 async function units(slug) {
@@ -160,13 +212,13 @@ const TOPUP = [
   [/K: key idea/, "1 K: key idea line"], [/!: common mistake/, "1 !: common mistake line"],
   [/diagrams/, "DNEED: lines, one per missing diagram, saying what it must show and label"],
 ];
-async function rewriteLesson(L, label) {
+async function rewriteLesson(L, label, pts = []) {
   let tokens = 0, secs = 0, calls = 0;
   const go = async (prompt, max) => { const r = await ask(prompt, { label, max }); tokens += r.tokens; secs += r.secs; calls++; return r.text; };
   const clean = (t) => sanitise(t, L.text, L.title);
   const dia = L.text.split("\n").filter((x) => /^(D|DIA):/.test(x.trim())).length;
   const diaAsk = dia >= 3 ? "" : `\nThe original has ${dia} diagram${dia === 1 ? "" : "s"}: add ${3 - dia} DNEED: line${3 - dia === 1 ? "" : "s"} saying what each missing diagram must show and label.`;
-  let draft = mergeOriginal(L.text, clean(await go(`Title: ${L.title}\nOriginal lesson:\n${L.text.split("\n").filter((x) => !QUESTION.test(x.trim())).join("\n")}\n\nRewrite the teaching text now.${diaAsk}`, 1600)));
+  let draft = mergeOriginal(L.text, clean(await go(`Title: ${L.title}\nOriginal lesson:\n${L.text.split("\n").filter((x) => !QUESTION.test(x.trim())).join("\n")}\n\n${pts.length ? `Spec points this lesson must teach (in your own words, never copying 8 or more words in a row):\n${pts.map((p) => `- ${p.t}`).join("\n")}\n\n` : ""}Rewrite the teaching text now.${diaAsk}`, 1600)));
   let errs = check(draft, L.title, true);
   for (let t = 1; errs.length && t < TRIES; t++) {
     const asks = TOPUP.filter(([re]) => errs.some((e) => re.test(e))).map(([, w]) => w);
@@ -184,7 +236,27 @@ async function rewriteLesson(L, label) {
     }
     errs = check(draft, L.title, true);
   }
-  return { ok: !errs.length, text: draft, tries: calls, errors: errs, tokens, secs };
+  // the spec: teach what's missing, rephrase anything copied (small requests), then link each point with a REQ: line
+  for (let t = 0; pts.length && t < 2; t++) {
+    const se = specErrors(draft, pts); if (!se.length) break;
+    const miss = se.filter((x) => x.kind === "cover").map((x) => x.p.t), copied = [...new Set(se.filter((x) => x.kind === "copy").map((x) => x.line))];
+    if (miss.length) {
+      const add = await go(`Lesson "${L.title}" doesn't yet teach these spec points. Write ONLY new P: or - lines (2-4 per point) that teach them, in your own words:\n- ${miss.join("\n- ")}`, 600);
+      const lines = add.split("\n").map((x) => british(x.trim())).filter((x) => /^(P:|- )/.test(x));
+      const parts = draft.split("\n"), at = parts.findIndex((x) => /^(K|!|T|Q|SUM|X):/.test(x) || QUESTION.test(x) || KEEP.test(x));
+      parts.splice(at < 0 ? parts.length : at, 0, ...lines); draft = parts.join("\n");
+    }
+    for (const line of copied) {
+      const re = (await go(`Rewrite this line in your own words, keeping its tag and meaning. Reply with the one line only:\n${line}`, 200)).split("\n").map((x) => x.trim()).find((x) => x.slice(0, 3) === line.slice(0, 3));
+      if (re) draft = draft.replace(line, british(re));
+    }
+  }
+  const left = pts.length ? specErrors(draft, pts) : [];
+  if (left.some((x) => x.kind === "copy")) errs = [...errs, "copies 8+ words of the specification"];
+  const have = new Set((draft.match(/^REQ: \S+/gm) || []).map((x) => x.slice(5)));
+  const reqs = pts.filter((p) => !left.some((x) => x.kind === "cover" && x.p === p) && !have.has(p.id)).map((p) => `REQ: ${p.id}`);
+  if (reqs.length) draft = draft.replace(/\n*$/, "\n" + reqs.join("\n") + "\n");
+  return { ok: !errs.length, text: draft, tries: calls, errors: errs, tokens, secs, spec: `${reqs.length}/${pts.length}` };
 }
 
 async function run() {
@@ -193,17 +265,23 @@ async function run() {
     if (!tags.some((n) => n === MODEL || n.startsWith(MODEL + ":") || n === MODEL + ":latest")) { say(`Model ${MODEL} isn't pulled yet. Run: ollama pull ${MODEL}`); process.exit(1); } }
   catch { say(`Can't reach Ollama at ${HOST}. Start it (ollama serve, or open the Ollama app) and try again.`); process.exit(1); }
   let n = 0;
-  for (const slug of only ? [only] : COURSES()) for (const u of await units(slug)) {
+  if (!SPECS) say("No content/rewrite/specs.json: lessons are rewritten without spec points. Put the specs file there to write to the spec.");
+  else { const t = await (await fetch(`${HOST}/api/tags`)).json(); if (!t.models?.some((m) => m.name.startsWith(EMBED))) { say(`To match lessons to the spec, first run: ollama pull ${EMBED}`); process.exit(1); } }
+  for (const slug of only ? [only] : COURSES()) {
+   const map = SPECS ? await mapCourse(slug) : { lessons: {} };
+   for (const u of await units(slug)) {
     if (unitOnly && u !== unitOnly) continue;
     const lessons = split(await notesText(slug, u)), s = load(slug, u);
     for (const [i, L] of lessons.entries()) {
       if (s.lessons[i]?.ok || (s.lessons[i] && !argv.includes("--retry")) || n >= limit) continue;
-      const r = await rewriteLesson(L, `${slug}/${u} ${i + 1}/${lessons.length}`); n++;
+      const r = await rewriteLesson(L, `${slug}/${u} ${i + 1}/${lessons.length}`, map.lessons[`${u}/${i}`] || []); n++;
       s.lessons[i] = { title: L.title, ok: r.ok, tries: r.tries, errors: r.errors, text: r.text, tokens: r.tokens };
       save(slug, u, s);
-      say(`running locally · ${MODEL} · ${slug}/${u} ${i + 1}/${lessons.length} · ${r.ok ? "ok" : "FAILED"} · ${r.tries} call${r.tries === 1 ? "" : "s"} · ${Math.round(r.secs)}s · ${L.title.slice(0, 50)}${r.ok ? "" : " · " + r.errors[0]}`);
+      say(`running locally · ${MODEL} · ${slug}/${u} ${i + 1}/${lessons.length} · ${r.ok ? "ok" : "FAILED"} · ${r.tries} call${r.tries === 1 ? "" : "s"} · ${Math.round(r.secs)}s · spec ${r.spec} · ${L.title.slice(0, 50)}${r.ok ? "" : " · " + r.errors[0]}`);
     }
     if (n >= limit) break;
+   }
+   if (n >= limit) break;
   }
   say(n ? `running locally · ${n} lesson${n === 1 ? "" : "s"} written this run` : "Nothing left to write for that selection (failed lessons are skipped: add --retry to try them again).");
 }
