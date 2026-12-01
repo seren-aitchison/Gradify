@@ -105,10 +105,23 @@ test("dismissing an offer that only the account knows (another device) keeps it,
   assert.deepEqual(offerForAccount(kept), { offer: { code: "GRADIFY48", at: "2026-11-19T10:00:00Z", dismissed: true } }, "what's saved back keeps the code");
 });
 
-test("billing-checkout opens monthly checkouts only", async () => {
+test("billing-checkout bills yearly only with a yearly price, and the checkout note matches the interval and any trial", async () => {
   const src = await (await import("node:fs/promises")).readFile(new URL("../supabase/functions/billing-checkout/index.ts", import.meta.url), "utf8");
-  assert.match(src, /\(body\.interval \?\? "month"\) !== "month"\) return json\(req, \{ error: "Choose monthly billing\." \}, 400\)/);
-  assert.match(src, /priceFor\(plan, "month", env\)/);
+  // the interval comes from the request but needs its own price secret: priceFor refuses a yearly checkout without one
+  assert.match(src, /const interval = body\.interval === "year" \? "year" : "month";/);
+  assert.match(src, /priceFor\(plan, interval, env\)/);
+  assert.match(src, /renewalNote\(unit, [^)]*\{ codeEntry: [^}]*interval, trialDays \}\)/);
+  const { priceFor, renewalNote, trialDaysFor } = await import("../supabase/functions/_shared/billing.js");
+  assert.throws(() => priceFor("plus", "year", { STRIPE_PRICE_PLUS_MONTH: "price_m" }), /isn't on sale yet/);
+  assert.equal(priceFor("plus", "year", { STRIPE_PRICE_PLUS_YEAR: "price_y" }), "price_y");
+  assert.match(renewalNote(6000, null, { interval: "year" }), /^A yearly membership: £60 a year \(VAT included\), taken automatically each year/);
+  assert.equal(renewalNote(1000, null, { trialDays: 7 }),
+    "Free for 7 days, then £10 a month (VAT included), taken automatically each month until you cancel. Cancel before the trial ends and you won't be charged. Cancel any time from Manage billing on your Gradify Account page.");
+  // one trial per person, and only when the owner has switched it on (1 to 31 days)
+  assert.equal(trialDaysFor({}), 0);
+  assert.equal(trialDaysFor({ GRADIFY_TRIAL_DAYS: "7" }), 7);
+  assert.equal(trialDaysFor({ GRADIFY_TRIAL_DAYS: "7" }, { stripe_subscription_id: "sub_old" }), 0, "subscribed before: no second trial");
+  assert.equal(trialDaysFor({ GRADIFY_TRIAL_DAYS: "90" }), 0, "out of range is off");
 });
 
 test("Pricing keeps the campaign's tracking tags, so sign-ups from each post can be counted", async () => {

@@ -36,7 +36,7 @@ import { loadLearner, COURSES, LIVE_COURSES, leafKind } from "../learning/learne
 import { mountJourney, journeySummary } from "../game/journey.js";
 import { AREAS, METRICS, PERIODS, HABIT_MODES, validateGoal, goalProgress, focusGoals } from "../learning/goals.js";
 import { goalData } from "../learning/goal-data.js";
-import { PLUS_ON_SALE } from "../data/billing.js";
+import { PLUS_ON_SALE, TRIAL_DAYS } from "../data/billing.js";
 import { cockpitHtml, wireCockpit, welcomeHtml } from "./cockpit.js";
 import { hydrate as glassIcons } from "../core/glass-icons.js";
 import { haptic, hapticsOn, setHaptics, hapticsSupported } from "../core/haptics.js";
@@ -617,6 +617,8 @@ async function renderNew(arg) {
   view.querySelector("[data-sample-top]")?.addEventListener("click", () => { $("#sample").click(); $("#upload").requestSubmit(); });
   // a quick note sent here to become flashcards (kit/notes/jot.js)
   { const d = takePackDraft(); if (d) { $("#text").value = d.text; $("#title").value = d.title; status.textContent = "Your note is ready. Press “Make my study pack”."; } }
+  // working sent from a free calculator (/tools/…): #/new?title=…&text=… (assets/tools-plan.js, "turn this working into flashcards")
+  { const q = new URLSearchParams(location.hash.split("?")[1] || ""), t = q.get("text"); if (t) { $("#text").value = t.slice(0, 4000); $("#title").value = (q.get("title") || "").slice(0, 120); status.textContent = "Your calculation is ready. Press “Make my study pack” to turn it into flashcards."; } }
   // pasted notes are kept as a draft (an accidental reload doesn't lose them), and the same notes made into a set before
   // are noticed before making another (kit/ui/forms.js, kit/data/importer.js fingerprint)
   const notesDraft = autosave($("#upload"), "notes:new");
@@ -674,6 +676,28 @@ const GROUNDED = {
   no: ["bad", "Couldn't find this in your notes. Check it"],
   bonus: ["info", "Extra from Gradify AI, not in your notes"],
 };
+// The moment of value: a study pack has just been made. Learners on Free see what Gradify Pro would do with it, once a
+// week at most (a "Not now" hides it for 7 days). Only when Pro is on sale and plans are enforced for this learner.
+const UPSELL_KEY = "gradify.upsell.deck";
+function deckUpgradeHtml(n) {
+  if (store.mode !== "cloud" || !PLUS_ON_SALE || !ACCESS.enforced || ACCESS.plan !== "free" || n < 3) return "";
+  const hidden = Number(readJsonSafe(UPSELL_KEY, 0)) || 0;
+  if (Date.now() - hidden < 7 * 864e5) return "";
+  return actionCard({ cls: "deck-upgrade", kicker: "Gradify Pro", title: `Let Gradify plan when to revise these ${n} cards`, iconSvg: icon("calendar"),
+    why: "Gradify Pro builds your revision plan around your exam date, puts it in your calendar, reminds you when it's time, and works on every device.",
+    actions: [{ label: TRIAL_DAYS > 0 ? `Try Pro free for ${TRIAL_DAYS} days` : "Get Gradify Pro", icon: "sparkles", attrs: "data-upgrade" }, { label: "Not now", soft: true, attrs: "data-upgrade-later" }] });
+}
+function wireDeckUpgrade() {
+  const card = view.querySelector(".deck-upgrade"); if (!card) return;
+  card.querySelector("[data-upgrade]")?.addEventListener("click", async (e) => {
+    const b = e.currentTarget, label = b.querySelector("span"), was = label.textContent;
+    globalThis.gradifyConsent?.event("upgrade_prompt_click", { where: "deck" });
+    b.disabled = true; label.textContent = "Opening Stripe…";
+    try { await startCheckout(store, "plus", "month", "/pricing.html"); }
+    catch (err) { b.disabled = false; label.textContent = was; toast(esc(err.message)); }
+  });
+  card.querySelector("[data-upgrade-later]")?.addEventListener("click", () => { try { localStorage.setItem(UPSELL_KEY, JSON.stringify(Date.now())); } catch { /* private mode */ } card.remove(); });
+}
 async function renderDeck(id) {
   const docs = await store.listDocuments();
   const doc = docs.find((d) => d.id === id);
@@ -697,6 +721,7 @@ async function renderDeck(id) {
       <div class="${flagged.length ? "warn" : ""}"><b>${flagged.length}</b><span>to check</span></div>
       <div><b>${cards.filter(isLearned).length}</b><span>learned</span></div>
     </div>
+    ${deckUpgradeHtml(cards.length)}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it schedules these cards and your next ones around it. About a minute.") : ""}
     ${store.mode !== "cloud" && cloudConfigured() ? savePanel(`Save these ${cards.length} cards to your free account`, "Keep this pack on every device, and let Gradify plan your revision around your exam.") : ""}
     ${store.mode === "cloud" ? sharePanel() : ""}
@@ -713,6 +738,7 @@ async function renderDeck(id) {
   </section>`;
   wireSavePanel();
   wireSharePanel();
+  wireDeckUpgrade();
   // what this set goes with: the lessons on the same topic in every course, and whatever the learner linked it to
   retitle(makeRid("pack", id), doc.title);
   {
