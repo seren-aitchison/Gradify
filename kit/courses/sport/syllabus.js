@@ -279,7 +279,7 @@ export const TRACKS = [
 ];
 
 export const PATHS = [
-  { id: "alevel", name: "A level Physical Education", sub: "The theory core of AQA and OCR A level PE: applied anatomy and physiology, energy systems, biomechanics, training, skill acquisition, sport psychology and sport and society.", units: [1, 2, 3, 5, 6, 9, 10, 12] },
+  { id: "alevel", name: "A level Physical Education", sub: "Core A level PE theory topics: applied anatomy and physiology, energy systems, biomechanics, training, skill acquisition, sport psychology and sport and society.", units: [1, 2, 3, 5, 6, 9, 10, 12] },
   { id: "year1", name: "University year 1", sub: "The first-year core of a sport and exercise science degree: anatomy, physiology, metabolism, biomechanics, testing and psychology.", units: [1, 2, 3, 5, 7, 9] },
   { id: "sc", name: "Strength and conditioning", sub: "The science behind programming: muscle, energy systems, adaptation, training methods, testing, nutrition and injury risk.", units: [1, 3, 4, 6, 7, 8, 11] },
   { id: "coaching", name: "Coaching", sub: "How people learn and perform skills, how to motivate and lead them, plan sessions and seasons, and keep athletes safe.", units: [10, 9, 6, 11] },
