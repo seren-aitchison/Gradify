@@ -1,0 +1,197 @@
+#!/usr/bin/env node
+// local-writer: rewrite every Gradify lesson with a local model (Ollama), one lesson per call, so it runs on an
+// 8 GB GPU and costs no Claude tokens. Drafts go to content/rewrite/ and never touch the live course until `apply`.
+//
+//   node scripts/local-writer.mjs status [--course c]                 one line per course: done / failed / left
+//   node scripts/local-writer.mjs run [--course c] [--unit u03] [--limit n] [--model m]
+//                                                                      rewrite the next lessons (resumable; Ctrl-C safe)
+//   node scripts/local-writer.mjs apply --course c [--unit u03]       put finished units into kit/courses/<c>/notes/
+//   node scripts/local-writer.mjs show --course c --unit u03 --lesson 4   print one draft (for checking by eye)
+//
+// Model: qwen2.5:3b on machines with 12 GB of memory or less (about 2 GB, so it fits beside other open apps on an
+// 8 GB Mac), qwen2.5:7b otherwise. Set OLLAMA_HOST to use another machine's Ollama, LW_MODEL or --model to pick
+// another model, LW_CTX for the context size. Start Ollama with OLLAMA_FLASH_ATTENTION=1 OLLAMA_KV_CACHE_TYPE=q8_0
+// to halve the memory its context uses.
+//
+// Per lesson: the current lesson + a compressed format brief go to the model; the reply is parsed with the site's own
+// parser (kit/course/notes.js) and checked against the course hard checks; if it fails, only the errors and the draft
+// go back for one or two repair passes. A lesson that still fails keeps its current text and is marked failed.
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { totalmem } from "node:os";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const OUT = join(ROOT, "content/rewrite");
+const argv = process.argv.slice(2), cmd = argv[0] || "status";
+const opt = (k, d = null) => { const i = argv.indexOf(`--${k}`); return i >= 0 && argv[i + 1] ? argv[i + 1] : d; };
+// 8 GB machines (a MacBook Air shares its 8 GB between macOS, open apps and the model): the 3B model (about 2 GB).
+// More memory: the 7B model (about 4.7 GB), which writes better. --model or LW_MODEL overrides either.
+const SMALL = totalmem() <= 12 * 2 ** 30;
+const MODEL = opt("model", process.env.LW_MODEL || (SMALL ? "qwen2.5:3b" : "qwen2.5:7b"));
+const HOST = (process.env.OLLAMA_HOST || "http://127.0.0.1:11434").replace(/\/$/, "").replace(/^(?!https?:)/, "http://");
+const CTX = Number(process.env.LW_CTX || (SMALL ? 6144 : 8192)), TRIES = Number(opt("tries", 3));
+const { parseNotes } = await import(join(ROOT, "kit/course/notes.js"));
+const say = (s) => console.log(s);
+
+// ---------- the brief: everything the model needs, as short as it can be (sent with every lesson) ----------
+const BRIEF = `You rewrite one lesson for Gradify, a UK revision site. Output ONLY the lesson in this plain-text format, then END.
+Keep every fact of the original that is correct; fix anything wrong; explain clearly for the level in LV. UK spelling.
+Lines (one per line, tag then colon):
+## <exact title given>
+LV: <keep the original>
+S: 1-2 sentence lead
+O: objective (3 lines, start with a verb)
+H: section heading (3-5 sections; each followed by P: paragraphs or - bullets)
+P: explanation
+K: one key idea (1-2 lines)
+!: common mistake and the correct idea (1-2 lines)
+X: worked example question, then lines starting "> " for each step, last step is the answer (if the topic has calculations or methods)
+T: term | definition (3-6 lines)
+Q: flashcard question | answer (6-10 lines, one fact each)
+M1: easy question | right answer | wrong | wrong | wrong | why the right answer is right
+M2: medium question, same format
+M3: hard reasoning question, same format
+TF: statement | true or false | why
+SUM: summary point (3 lines)
+Copy any D:, DIA:, IX:, SRC:, READ:, REQ: lines from the original exactly. If there are fewer than 3 D:/DIA: lines, add DNEED: lines saying what each missing diagram must show and label, to make 3.
+Rules: no markdown except **bold**; never put the answer inside a question; wrong options must be plausible and similar in length to the right one; every M question needs its why.`;
+
+// ---------- the course hard checks (scripts/qa-courses.mjs), for one lesson ----------
+function check(text, title) {
+  const L = parseNotes(text)[0], e = [];
+  if (!L) return ["no '## Title' line"];
+  if (L.title.trim() !== title.trim()) e.push(`title must be exactly "## ${title}"`);
+  if (!L.lead) e.push("missing S: lead");
+  if (L.objectives.length < 2) e.push("need 3 O: objectives");
+  if (L.blocks.filter((b) => b.t === "h").length < 3) e.push("need at least 3 H: sections");
+  if (!L.blocks.some((b) => b.t === "key")) e.push("missing K: key idea");
+  if (!L.blocks.some((b) => b.t === "pit")) e.push("missing !: common mistake");
+  if (L.terms.length < 3) e.push("need at least 3 T: terms (term | definition)");
+  if (new Set(L.cards.map(([q]) => q.toLowerCase())).size < 6) e.push("need at least 6 different Q: flashcards (question | answer)");
+  if (L.summary.length < 3) e.push("need 3 SUM: lines");
+  const mcq = L.mcq;
+  if (mcq.length < 3) e.push("need M1:, M2: and M3: questions (question | right | wrong | wrong | wrong | why)");
+  for (const m of mcq) {
+    if (m.wrong.length < 3) e.push(`question "${m.q.slice(0, 40)}…" needs 3 wrong options`);
+    if (!m.why || m.why.length < 20) e.push(`question "${m.q.slice(0, 40)}…" needs a full why`);
+    if (m.right && m.q.toLowerCase().includes(m.right.toLowerCase()) && m.right.length > 3) e.push(`question "${m.q.slice(0, 40)}…" gives its answer away`);
+  }
+  if (new Set(mcq.map((m) => m.q.toLowerCase())).size < mcq.length) e.push("two M questions are the same");
+  const dia = L.blocks.filter((b) => b.t === "dg" || b.t === "dia").length + L.needs.length;
+  if (dia < 3) e.push("need 3 diagrams: keep D:/DIA: lines and add DNEED: lines");
+  return e;
+}
+// lines a model may not drop: diagrams, interactives, sources, requirement links
+const KEEP = /^(D|DIA|IX|SRC|READ|REQ|TIER):/;
+function keepLines(orig, draft) {
+  const have = new Set(draft.split("\n").map((l) => l.trim()));
+  const missing = orig.split("\n").map((l) => l.trim()).filter((l) => KEEP.test(l) && !have.has(l));
+  return missing.length ? draft.replace(/\n*$/, "\n" + missing.join("\n") + "\n") : draft;
+}
+
+// ---------- Ollama ----------
+async function ask(prompt) {
+  const r = await fetch(`${HOST}/api/generate`, { method: "POST", headers: { "content-type": "application/json" },
+    body: JSON.stringify({ model: MODEL, system: BRIEF, prompt, stream: false, keep_alive: "30m",
+      options: { num_ctx: CTX, num_predict: 3000, temperature: 0.4, top_p: 0.9, repeat_penalty: 1.08, stop: ["\nEND"] } }) });
+  if (!r.ok) throw new Error(`Ollama ${r.status}: ${(await r.text()).slice(0, 200)}`);
+  const j = await r.json();
+  return { text: String(j.response || "").replace(/^```[a-z]*\n?|```\s*$/gm, "").replace(/\nEND\s*$/, "").trim(), tokens: (j.prompt_eval_count || 0) + (j.eval_count || 0), secs: (j.total_duration || 0) / 1e9 };
+}
+
+// ---------- courses, units, lessons ----------
+const COURSES = () => readdirSync(join(ROOT, "kit/courses")).filter((s) => existsSync(join(ROOT, "kit/courses", s, "course.js"))).sort();
+async function units(slug) {
+  const c = (await import(join(ROOT, "kit/courses", slug, "course.js"))).default;
+  return (c.written || []).filter((u) => existsSync(join(ROOT, "kit/courses", slug, "notes", `${u}.js`)));
+}
+const notesText = async (slug, u) => (await import(join(ROOT, "kit/courses", slug, "notes", `${u}.js`))).default;
+// split a unit's text into lessons, keeping each lesson's exact lines
+function split(text) {
+  const out = []; let cur = null;
+  for (const l of String(text).split("\n")) { if (l.startsWith("## ")) { cur = { title: l.slice(3).trim(), lines: [l] }; out.push(cur); } else if (cur) cur.lines.push(l); }
+  return out.map((x) => ({ title: x.title, text: x.lines.join("\n").trim() }));
+}
+const stateFile = (slug, u) => join(OUT, slug, `${u}.json`);
+const load = (slug, u) => (existsSync(stateFile(slug, u)) ? JSON.parse(readFileSync(stateFile(slug, u), "utf8")) : { lessons: {} });
+const save = (slug, u, s) => { mkdirSync(join(OUT, slug), { recursive: true }); writeFileSync(stateFile(slug, u), JSON.stringify(s, null, 1)); };
+
+async function rewriteLesson(L) {
+  let draft = "", errs = [], tokens = 0, secs = 0;
+  for (let t = 1; t <= TRIES; t++) {
+    const prompt = t === 1
+      ? `Title: ${L.title}\nOriginal lesson:\n${L.text}\n\nRewrite it now.`
+      : `Your lesson below fails these checks:\n- ${errs.join("\n- ")}\nReturn the whole corrected lesson.\n\n${draft}`;
+    const r = await ask(prompt); tokens += r.tokens; secs += r.secs;
+    draft = keepLines(L.text, r.text.startsWith("## ") ? r.text : r.text.slice(Math.max(0, r.text.indexOf("## "))));
+    errs = check(draft, L.title);
+    if (!errs.length) return { ok: true, text: draft, tries: t, tokens, secs };
+  }
+  return { ok: false, text: draft, tries: TRIES, errors: errs, tokens, secs };
+}
+
+async function run() {
+  const only = opt("course"), unitOnly = opt("unit"), limit = Number(opt("limit", Infinity));
+  try { const t = await fetch(`${HOST}/api/tags`); const tags = (await t.json()).models?.map((m) => m.name) || [];
+    if (!tags.some((n) => n === MODEL || n.startsWith(MODEL + ":") || n === MODEL + ":latest")) { say(`Model ${MODEL} isn't pulled yet. Run: ollama pull ${MODEL}`); process.exit(1); } }
+  catch { say(`Can't reach Ollama at ${HOST}. Start it (ollama serve, or open the Ollama app) and try again.`); process.exit(1); }
+  let n = 0;
+  for (const slug of only ? [only] : COURSES()) for (const u of await units(slug)) {
+    if (unitOnly && u !== unitOnly) continue;
+    const lessons = split(await notesText(slug, u)), s = load(slug, u);
+    for (const [i, L] of lessons.entries()) {
+      if (s.lessons[i]?.ok || n >= limit) continue;
+      const r = await rewriteLesson(L); n++;
+      s.lessons[i] = { title: L.title, ok: r.ok, tries: r.tries, errors: r.errors, text: r.text, tokens: r.tokens };
+      save(slug, u, s);
+      say(`running locally · ${MODEL} · ${slug}/${u} ${i + 1}/${lessons.length} · ${r.ok ? "ok" : "FAILED"} · ${r.tries} tr · ${Math.round(r.secs)}s · ${L.title.slice(0, 50)}${r.ok ? "" : " · " + r.errors[0]}`);
+    }
+    if (n >= limit) break;
+  }
+  say(n ? `running locally · ${n} lesson${n === 1 ? "" : "s"} written this run` : "Nothing left to write for that selection.");
+}
+
+async function status() {
+  const only = opt("course"); let T = [0, 0, 0];
+  for (const slug of only ? [only] : COURSES()) {
+    let done = 0, bad = 0, left = 0;
+    for (const u of await units(slug)) {
+      const n = split(await notesText(slug, u)).length, s = load(slug, u), v = Object.values(s.lessons);
+      done += v.filter((x) => x.ok).length; bad += v.filter((x) => !x.ok).length; left += n - v.length;
+    }
+    T = [T[0] + done, T[1] + bad, T[2] + left];
+    if (done || bad || only) say(`${slug.padEnd(13)} done ${String(done).padStart(4)} · failed ${String(bad).padStart(3)} · left ${left}`);
+  }
+  say(`all          done ${T[0]} · failed ${T[1]} · left ${T[2]}`);
+}
+
+// ---------- apply: finished units into the live course files ----------
+const esc = (s) => s.replace(/\\/g, "\\\\").replace(/`/g, "\\`").replace(/\$\{/g, "\\${");
+async function apply() {
+  const slug = opt("course"), unitOnly = opt("unit");
+  if (!slug) { say("Which course? --course biology"); process.exit(1); }
+  let applied = 0, skipped = [];
+  for (const u of await units(slug)) {
+    if (unitOnly && u !== unitOnly) continue;
+    const lessons = split(await notesText(slug, u)), s = load(slug, u);
+    if (!lessons.every((_, i) => s.lessons[i]?.ok)) { skipped.push(`${u} (${lessons.filter((_, i) => s.lessons[i]?.ok).length}/${lessons.length})`); continue; }
+    const f = join(ROOT, "kit/courses", slug, "notes", `${u}.js`), head = readFileSync(f, "utf8").split("\n").filter((l) => l.startsWith("//"));
+    const body = lessons.map((_, i) => s.lessons[i].text.trim()).join("\n\n");
+    writeFileSync(f, `${head.join("\n")}${head.length ? "\n" : ""}// Rewritten with a local model (scripts/local-writer.mjs, ${MODEL}), checked by the course hard checks.\nexport default \`\n${esc(body)}\n\`;\n`);
+    // read it back through the real loader: the same titles, in the same order
+    const back = parseNotes((await import(f + `?v=${Date.now()}`)).default).map((L) => L.title), want = lessons.map((L) => L.title);
+    if (back.join("\n") !== want.join("\n")) { say(`${slug}/${u}: titles changed on the way in. Stopping; restore with: git checkout -- ${f.replace(ROOT + "/", "")}`); process.exit(1); }
+    applied++;
+  }
+  say(`${slug}: ${applied} unit${applied === 1 ? "" : "s"} applied${skipped.length ? `; not finished yet: ${skipped.join(", ")}` : ""}. Next: npm run qa, then commit.`);
+}
+
+function show() {
+  const s = load(opt("course"), opt("unit")), L = s.lessons[Number(opt("lesson", 1)) - 1];
+  say(L ? `${L.ok ? "ok" : "FAILED: " + (L.errors || []).join("; ")}\n\n${L.text}` : "No draft for that lesson yet.");
+}
+
+const C = { run, status, apply, show };
+if (!C[cmd]) { say(`Commands: ${Object.keys(C).join(", ")}`); process.exit(1); }
+await C[cmd]();

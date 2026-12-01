@@ -27,3 +27,6 @@ content/inbox/
 content/queue/**/*.req.txt
 # content engine: templates for an external model quote specification text (gradify template); never committed
 content/templates/
+
+# local-writer drafts (scripts/local-writer.mjs): stay on the machine until apply
+content/rewrite/
