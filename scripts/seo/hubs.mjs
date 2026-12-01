@@ -3,6 +3,7 @@
 // opens (send.html), CreateGradify design briefs, InvestorGradify's compound-interest tool, the RSS feed and
 // .well-known/security.txt.
 import { faq, related, esc, ORIGIN, longDate } from "./shell.mjs";
+import { actionCard } from "../../kit/core/action-card.js";
 import { LANDINGS } from "./tools.mjs";
 import { QUALIFICATIONS, COURSES, STATUS, SYSTEMS } from "../../kit/curriculum/coverage.js";
 import { readFileSync } from "node:fs";
@@ -156,8 +157,63 @@ Canonical: ${ORIGIN}/.well-known/security.txt
 Policy: ${ORIGIN}/privacy.html
 `;
 
+// exam preparation: one place that gathers the planners, guides, checklists and practice already on the site, by how
+// long is left (search intent "exam preparation", "how to prepare for exams")
+const PREP = [
+  ["Months to go: make a plan", "Work out the time you have, then spend it on the topics that matter most.", [
+    ["tools/study-hours-calculator/", "Study hours calculator", "how long to revise for each exam"],
+    ["tools/exam-timetable-planner/", "Exam timetable planner", "revise for back-to-back exams"],
+    ["tools/topic-prioritiser/", "Topic prioritiser", "what to revise first"],
+    ["tools/syllabus-checker/", "Syllabus coverage checker", "have you revised everything?"],
+    ["tools/exam-countdown/", "Exam countdown", "days and revision hours left"],
+    ["guides/active-recall-schedule-before-finals/", "6-week active recall schedule", "a plan before finals"],
+    ["guides/winter-revision-plan/", "Winter break revision plan", "for January exams and resits"]]],
+  ["Weeks to go: revise the way that works", "Test yourself and space it out, rather than rereading.", [
+    ["guides/how-to-revise-in-two-weeks/", "How to revise in two weeks", "a day-by-day plan"],
+    ["guides/active-recall/", "Active recall", "the complete guide"],
+    ["guides/study-methods/", "Study methods compared", "active recall, blurting, Pomodoro"],
+    ["guides/study-myths/", "7 study myths", "what wastes revision time"],
+    ["glossary/", "Study methods A to Z", "spaced repetition, interleaving and more"]]],
+  ["The last 48 hours", "Make the final stretch count and arrive calm.", [
+    ["tools/cram-planner/", "Cram planner", "revise for an exam in 48 hours"],
+    ["checklists/final-48-hours/", "Final 48 hours checklist", "what to do and skip"],
+    ["checklists/exam-day/", "Exam day checklist", "what to bring and do"],
+    ["tools/calm-reset/", "60-second stress reset", "breathe, then one task"]]],
+  ["In the exam: technique that earns marks", "Read the question for what it wants, then answer that.", [
+    ["guides/exam-technique/", "Exam technique", "timing, planning and checking"],
+    ["guides/command-words/", "Command words", "state, explain, evaluate"],
+    ["guides/long-answer-questions/", "6-mark and 8-mark questions", "how to structure them"],
+    ["guides/mcq-traps/", "Multiple-choice traps", "how distractors are built"],
+    ["guides/definitions-vs-explanations/", "Definitions vs explanations", "matching the mark scheme"],
+    ["guides/graph-reading/", "Reading graphs", "a 4-check method"],
+    ["guides/unit-conversion/", "Unit conversion mistakes", "and the fix"],
+    ["guides/open-book-exams/", "Open-book exams", "how to prepare"],
+    ["tools/question-deconstructor/", "Exam question breakdown", "command words and marks"],
+    ["tools/mark-scheme-checker/", "Mark scheme checker", "compare your answer"]]],
+  ["Practise by subject", "Free questions with answers, and the mistakes examiners see most.", [
+    ["questions/", "Practice questions", "with answers, by subject"],
+    ["exam-traps/", "Common exam mistakes", "by subject"],
+    ["topics/", "Revision topics", "flashcards and quizzes for every topic"],
+    ["study-plan/", "Study plans", "week by week, by course"]]],
+  ["After the exam", "Learn from the result and plan what's next.", [
+    ["tools/mistake-log/", "Mistake log", "track why you lose marks"],
+    ["tools/final-grade-calculator/", "Final grade calculator", "what you need on your final"],
+    ["tools/grade-boundaries/", "Grade boundary checker", "for past papers"],
+    ["guides/exam-resit-recovery/", "Resit recovery plan", "after a failed exam"],
+    ["guides/resits-and-compensation/", "University resits and compensation", "capped marks explained"]]],
+];
+function examPrep() {
+  return {
+    path: "exam-prep/index.html", title: "Exam Preparation: Free Revision Planners, Guides and Tips", ogType: "website", updated: "2026-12-01",
+    description: "Prepare for exams step by step: revision planners and countdowns, study methods, a 48-hour cram plan, exam technique and practice questions. All free.",
+    crumbs: [["Exam preparation", "exam-prep/"]],
+    body: `<h1>Exam preparation</h1><p class="answer">Everything Gradify has for getting ready for an exam, in the order you'll need it: plan the time you have, revise by testing yourself, use the last 48 hours well, then answer what the question asks. Every tool and guide here is free, with no sign-up.</p>
+    ${actionCard({ kicker: "Start with your notes", title: "Turn your notes into a revision pack", why: "Upload or paste your notes: Gradify makes flashcards and practice questions and schedules your reviews before the exam.", art: false, cls: "compact", actions: [{ label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", attrs: 'data-cta="exam-prep-notes"' }, { label: "Try sample notes", icon: "sparkles", href: "/app.html#/new/sample", soft: true, attrs: 'data-cta="exam-prep-sample"' }] })}
+    ${PREP.map(([h, line, items]) => `<h2>${esc(h)}</h2><p>${esc(line)}</p><ul class="cards">${items.map(([u, n, d]) => `<li><a href="/${u}">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul>`).join("\n    ")}`,
+  };
+}
 export function hubPages() {
-  return [examBoards(), changelog(), bookmarklet(), briefs(), investorTools(),
+  return [examBoards(), examPrep(), changelog(), bookmarklet(), briefs(), investorTools(),
     { raw: true, path: "send.html", html: SEND },
     { raw: true, path: ".well-known/security.txt", html: SECURITY }];
 }
