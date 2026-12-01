@@ -106,6 +106,10 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Module grade calculator](https://getgradify.com/tools/module-grade-calculator/): Coursework in: what the exam needs for a 2:1 or First.
 - [Grade boundary checker](https://getgradify.com/tools/grade-boundaries/): Your past-paper score against the boundaries.
 - [Science unit converter](https://getgradify.com/tools/unit-converter/): mol to mmol, µg to mg, cm³ to dm³, with a sanity check.
+- [Molarity calculator](https://getgradify.com/tools/molarity-calculator/): Mass, Mr and volume to moles and mol/dm³, with the working.
+- [Dilution calculator (C₁V₁ = C₂V₂)](https://getgradify.com/tools/dilution-calculator/): Leave one box blank and it solves for it.
+- [Standard deviation calculator](https://getgradify.com/tools/standard-deviation-calculator/): Sample and population SD, mean, variance and standard error.
+- [Magnification calculator](https://getgradify.com/tools/magnification-calculator/): Image size, actual size or magnification: give two, get the third.
 - [Study timer (Pomodoro, 50/10)](https://getgradify.com/tools/study-timer/): Focus timer with brown noise, break ideas and a reflection log.
 - [Shared focus room](https://getgradify.com/tools/focus-room/): A synced 50/10 timer anyone with the link sees.
 - [Exam stress calm reset](https://getgradify.com/tools/calm-reset/): 60 seconds of paced breathing, then one small task.

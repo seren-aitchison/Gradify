@@ -2,7 +2,7 @@
 // the topic pages' quiz and export helpers (assets/topic.js) and what the browser remembers (assets/memory.js).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { cramPlan, deadlinePlan, timetable, studyHours, readingTime, prioritise, moduleNeed, gradeFor, convert, splitWords, growth, winterPlan, mistakeBreakdown, roomPhase, icsEvents } from "../assets/tools-plan.js";
+import { cramPlan, deadlinePlan, timetable, studyHours, readingTime, prioritise, moduleNeed, gradeFor, convert, splitWords, growth, winterPlan, mistakeBreakdown, roomPhase, icsEvents, concentration, dilution, describe, magnification } from "../assets/tools-plan.js";
 import { coverage, cite, essayOutline, presentationPlan, researchQuestions, litGroups, groupSplit, deconstruct, vivaQuestions, seminarPrep } from "../assets/tools-write.js";
 import { options, quizSummary, cardsCsv, speakMinutes } from "../assets/topic.js";
 import { streakOf, dueList, dayKey } from "../assets/memory.js";
@@ -127,4 +127,22 @@ test("memory: the streak counts back from today or yesterday, and due reviews co
   assert.equal(streakOf([k(3)], t), 0);
   const due = dueList({ "/a": { due: "2026-11-20", level: "strong" }, "/b": { due: "2026-11-22", level: "low" }, "/c": { due: "2026-12-01", level: "low" } }, "2026-11-23");
   assert.deepEqual(due.map((x) => x.path), ["/b", "/a"]);
+});
+
+test("science calculators: concentration, dilution, standard deviation and magnification match textbook answers", () => {
+  const c = concentration({ mass: "10.6", mr: "106", volume: "500" });
+  assert.ok(Math.abs(c.moles - 0.1) < 1e-12 && Math.abs(c.molar - 0.2) < 1e-12 && Math.abs(c.gPerDm3 - 21.2) < 1e-9);
+  assert.equal(concentration({ mass: "5", mr: "0", volume: "100" }), null);
+  const d = dilution({ c1: "1.0", v1: "", c2: "0.25", v2: "250" });
+  assert.equal(d.solved, "v1"); assert.equal(d.value, 62.5);
+  assert.equal(dilution({ c1: "1", v1: "", c2: "", v2: "250" }), null, "two blanks can't be solved");
+  assert.equal(dilution({ c1: "2", v1: "10", c2: "", v2: "40" }).value, 0.5);
+  const s = describe("2, 4, 4, 4, 5, 5, 7, 9");
+  assert.equal(s.mean, 5); assert.equal(s.sdPop, 2); assert.ok(Math.abs(s.sd - Math.sqrt(32 / 7)) < 1e-12); assert.equal(s.median, 4.5);
+  assert.equal(describe("7"), null);
+  assert.equal(magnification({ image: "50", imageUnit: "mm", actual: "100", actualUnit: "µm", mag: "" }).mag, 500);
+  const a = magnification({ image: "36", imageUnit: "mm", actual: "", actualUnit: "µm", mag: "1500" });
+  assert.equal(a.solved, "actual"); assert.equal(a.actual, 24);
+  assert.equal(magnification({ image: "", imageUnit: "mm", actual: "2", actualUnit: "µm", mag: "400" }).image, 0.8);
+  assert.equal(magnification({ image: "1", actual: "1", mag: "1" }), null, "all three given: nothing to solve");
 });

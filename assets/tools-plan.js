@@ -169,6 +169,44 @@ function chime() { try { const c = new (window.AudioContext || window.webkitAudi
 export const BREAK_IDEAS = ["Stand up and stretch", "Refill your water", "Step outside for fresh air", "Look at something far away for 20 seconds", "Review 3 flashcards", "Tidy your desk"];
 
 // ---------- on the page ----------
+// ---------- science calculators: concentration, dilution, standard deviation, magnification ----------
+const num = (v) => (v === "" || v === null || v === undefined || !Number.isFinite(Number(v)) ? null : Number(v));
+/** moles = mass ÷ Mr; concentration = moles ÷ volume in dm³ (mol/dm³), and in g/dm³ */
+export function concentration({ mass, mr, volume }) {
+  const m = num(mass), M = num(mr), v = num(volume);
+  if (!(m > 0) || !(M > 0) || !(v > 0)) return null;
+  const moles = m / M, dm3 = v / 1000;
+  return { moles, dm3, molar: moles / dm3, gPerDm3: m / dm3 };
+}
+/** C1V1 = C2V2: give three of the four (same units on both sides) and the blank one is found */
+export function dilution({ c1, v1, c2, v2 }) {
+  const x = { c1: num(c1), v1: num(v1), c2: num(c2), v2: num(v2) };
+  const blank = Object.keys(x).filter((k) => x[k] === null);
+  if (blank.length !== 1 || Object.values(x).some((v) => v !== null && !(v > 0))) return null;
+  const k = blank[0];
+  const value = k === "c1" ? (x.c2 * x.v2) / x.v1 : k === "v1" ? (x.c2 * x.v2) / x.c1 : k === "c2" ? (x.c1 * x.v1) / x.v2 : (x.c1 * x.v1) / x.c2;
+  return { solved: k, value, ...x, [k]: value };
+}
+/** mean, sample and population standard deviation, variance and standard error of a list of numbers */
+export function describe(values) {
+  const xs = (Array.isArray(values) ? values : String(values).split(/[\s,;]+/)).map(num).filter((v) => v !== null);
+  const n = xs.length; if (n < 2) return null;
+  const mean = xs.reduce((a, b) => a + b, 0) / n, ss = xs.reduce((a, b) => a + (b - mean) ** 2, 0);
+  const sorted = [...xs].sort((a, b) => a - b), mid = Math.floor(n / 2);
+  const sd = Math.sqrt(ss / (n - 1));
+  return { n, mean, median: n % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2, min: sorted[0], max: sorted[n - 1], sd, sdPop: Math.sqrt(ss / n), variance: ss / (n - 1), se: sd / Math.sqrt(n) };
+}
+const MICRO = { mm: 1000, "µm": 1, nm: 0.001 };
+/** magnification = image size ÷ actual size: give two of the three (sizes in mm, µm or nm) */
+export function magnification({ image, imageUnit = "mm", actual, actualUnit = "µm", mag }) {
+  const I = num(image), A = num(actual), M = num(mag);
+  const known = [I, A, M].filter((v) => v !== null).length;
+  if (known !== 2 || [I, A, M].some((v) => v !== null && !(v > 0))) return null;
+  const iu = I !== null ? I * MICRO[imageUnit] : null, au = A !== null ? A * MICRO[actualUnit] : null;
+  if (M === null) return { solved: "mag", mag: iu / au, imageUm: iu, actualUm: au };
+  if (A === null) return { solved: "actual", actualUm: iu / M, actual: iu / M / MICRO[actualUnit], mag: M };
+  return { solved: "image", imageUm: au * M, image: (au * M) / MICRO[imageUnit], mag: M };
+}
 const out = (root) => root.querySelector(".result");
 const TOOLS = {
   cram(root) {
@@ -240,6 +278,45 @@ const TOOLS = {
       const raw = Number(f.raw), max = Number(f.max) || 0, g = gradeFor(raw, b);
       out(root).innerHTML = `<span class="big">${esc(g.grade)}</span>${max ? `${raw} out of ${max} is ${fmt((raw / max) * 100)}%. ` : ""}${g.next ? `You're <b>${g.toNext} mark${g.toNext === 1 ? "" : "s"}</b> off ${esc(g.next)}.` : "That's the top grade."}`;
       setNext(root, g.next ? `${g.toNext} marks is one or two questions: <a href="/tools/mistake-log/">log the ones you dropped</a> and ${NOTES}.` : "");
+    });
+  },
+  conc(root) {
+    formTool(root, "conc", (f) => {
+      const r = concentration(f);
+      if (!r) { out(root).textContent = "Enter the mass, Mr and volume (all above zero)."; return; }
+      const sig = (v) => v.toLocaleString("en-GB", { minimumSignificantDigits: 3, maximumSignificantDigits: 3 });
+      out(root).innerHTML = `<span class="big">${sig(r.molar)} mol/dm³</span>Moles = mass ÷ Mr = ${sig(Number(f.mass))} ÷ ${sig(Number(f.mr))} = <b>${sig(r.moles)} mol</b>. Volume = ${sig(Number(f.volume))} cm³ = ${sig(r.dm3)} dm³. Concentration = moles ÷ volume = ${sig(r.molar)} mol/dm³ (${sig(r.gPerDm3)} g/dm³). Given to 3 significant figures.`;
+      setNext(root, `check the units with the <a href="/tools/unit-converter/">unit converter</a>, or ${NOTES}.`);
+    });
+  },
+  dilute(root) {
+    formTool(root, "dilute", (f) => {
+      const r = dilution(f);
+      if (!r) { out(root).textContent = "Fill in three of the four boxes, leaving the one you want blank."; return; }
+      const names = { c1: "starting concentration (C₁)", v1: "volume of stock (V₁)", c2: "final concentration (C₂)", v2: "final volume (V₂)" };
+      const sig = (v) => v.toLocaleString("en-GB", { minimumSignificantDigits: 3, maximumSignificantDigits: 3 });
+      out(root).innerHTML = `<span class="big">${names[r.solved].replace(/^./, (c) => c.toUpperCase())} = ${sig(r.value)}</span>C₁V₁ = C₂V₂: ${sig(r.c1)} × ${sig(r.v1)} = ${sig(r.c2)} × ${sig(r.v2)}.${r.solved === "v1" ? ` Take ${sig(r.v1)} of the stock and make it up to ${sig(r.v2)} with solvent (add ${sig(r.v2 - r.v1)}).` : ""} Use the same units on both sides.`;
+      setNext(root, `work out a stock concentration with the <a href="/tools/molarity-calculator/">molarity calculator</a>.`);
+    });
+  },
+  sd(root) {
+    formTool(root, "sd", (f) => {
+      const r = describe(f.values || "");
+      if (!r) { out(root).textContent = "Enter at least two numbers, separated by commas, spaces or new lines."; return; }
+      const s = (v) => Number(v.toPrecision(4)).toLocaleString("en-GB", { maximumSignificantDigits: 4 });
+      out(root).innerHTML = `<span class="big">s = ${s(r.sd)}</span><table><tbody><tr><th>Values (n)</th><td>${r.n}</td></tr><tr><th>Mean</th><td>${s(r.mean)}</td></tr><tr><th>Median</th><td>${s(r.median)}</td></tr><tr><th>Sample standard deviation (n − 1)</th><td>${s(r.sd)}</td></tr><tr><th>Population standard deviation (n)</th><td>${s(r.sdPop)}</td></tr><tr><th>Variance (sample)</th><td>${s(r.variance)}</td></tr><tr><th>Standard error of the mean</th><td>${s(r.se)}</td></tr><tr><th>Range</th><td>${s(r.min)} to ${s(r.max)}</td></tr></tbody></table>Use the sample standard deviation for data from an experiment or survey; the population one only when you have every member of the group.`;
+      setNext(root, `read what it means in <a href="/terms/standard-deviation/">standard deviation explained</a> and <a href="/terms/standard-error/">standard error</a>.`);
+    });
+  },
+  mag(root) {
+    formTool(root, "mag", (f) => {
+      const r = magnification(f);
+      if (!r) { out(root).textContent = "Fill in two of the three: image size, actual size, magnification."; return; }
+      const s = (v) => v.toLocaleString("en-GB", { minimumSignificantDigits: 3, maximumSignificantDigits: 3 });
+      out(root).innerHTML = r.solved === "mag" ? `<span class="big">×${s(r.mag)}</span>Magnification = image size ÷ actual size = ${s(r.imageUm)} µm ÷ ${s(r.actualUm)} µm. Both sizes converted to µm first.`
+        : r.solved === "actual" ? `<span class="big">${s(r.actual)} ${esc(f.actualUnit)}</span>Actual size = image size ÷ magnification = ${s(r.actualUm)} µm${f.actualUnit !== "µm" ? ` (${s(r.actual)} ${esc(f.actualUnit)})` : ""}.`
+        : `<span class="big">${s(r.image)} ${esc(f.imageUnit)}</span>Image size = actual size × magnification = ${s(r.imageUm)} µm${f.imageUnit !== "µm" ? ` (${s(r.image)} ${esc(f.imageUnit)})` : ""}.`;
+      setNext(root, `convert other units with the <a href="/tools/unit-converter/">unit converter</a>, or ${NOTES}.`);
     });
   },
   units(root) {
