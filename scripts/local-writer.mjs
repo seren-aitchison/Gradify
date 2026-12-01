@@ -93,6 +93,10 @@ function sanitise(reply, orig, title) {
     const k = l.toLowerCase(); if (seen.has(k)) continue; seen.add(k); out.push(british(l));
   }
   if (!out.length || !out[0].startsWith("## ")) out.unshift(`## ${title}`);
+  const lv = orig.split("\n").find((x) => x.trim().startsWith("LV:"));
+  for (let i = out.length - 1; i >= 0; i--) if (out[i].startsWith("LV:")) out.splice(i, 1);
+  if (lv) out.splice(1, 0, lv.trim());
+  for (let i = 0; i < out.length; i++) if (out[i].startsWith("DNEED:")) out[i] = "DNEED: " + out[i].replace(/\bDNEED:\s*/g, "").replace(/^(The \w+ )?(diagram \d+:?\s*)/i, "").trim().slice(0, 220);
   // the original's quiz questions (permanent ids), diagrams, interactives and sources, verbatim and in order
   const kept = orig.split("\n").map((x) => x.trim()).filter((x) => QUESTION.test(x) || KEEP.test(x));
   return [...out, ...kept].join("\n");
@@ -147,18 +151,19 @@ const mapFile = (slug) => join(OUT, slug, "spec-map.json");
 // every spec point goes to the lesson it fits best (so each is taught somewhere); a lesson keeps at most 6
 async function mapCourse(slug) {
   if (existsSync(mapFile(slug))) return JSON.parse(readFileSync(mapFile(slug), "utf8"));
-  const pts = SPECS?.[slug] || [];
+  const META = /^(each section|these specifications?|this specification|the codes in|the (left|right)-hand column|students will be (expected|required) to (study|cover)|overview|candidates|learners will be assessed|the content (of|in) this|this (section|unit|component) (covers|is))/i;
+  const pts = (SPECS?.[slug] || []).filter((p) => !META.test(p.t) && !/\b(scheme of assessment|non-exam assessment|assessment objectives?)\b/i.test(p.t));
   if (!pts.length) return { lessons: {}, gaps: [] };
   const lessons = [];
   for (const u of await units(slug)) for (const [i, L] of split(await notesText(slug, u)).entries()) {
     const P = parseNotes(L.text)[0] || { lead: "", objectives: [], blocks: [] };
     lessons.push({ key: `${u}/${i}`, text: [L.title, P.lead, ...P.objectives, ...P.blocks.filter((b) => b.t === "h").map((b) => b.x)].join(". ") });
   }
-  const le = await embed(lessons.map((l) => `search_document: ${l.text}`)), pe = await embed(pts.map((p) => `search_query: ${p.sec}. ${p.t}`));
+  const le = await embed(lessons.map((l) => `search_document: ${l.text}`)), pe = await embed(pts.map((p) => `search_query: ${p.t}`));
   const by = {}, gaps = [];
   pts.forEach((p, j) => {
     let best = -1, bi = -1; le.forEach((v, i) => { const c = cos(pe[j], v); if (c > best) { best = c; bi = i; } });
-    if (best < Number(process.env.LW_MIN_SIM || 0.5)) gaps.push(p.id); else (by[lessons[bi].key] ||= []).push([best, j]);
+    if (best < Number(process.env.LW_MIN_SIM || 0.78)) gaps.push(p.id); else (by[lessons[bi].key] ||= []).push([best, j]);
   });
   const map = { lessons: Object.fromEntries(Object.entries(by).map(([k, v]) => [k, v.sort((a, b) => b[0] - a[0]).slice(0, 6).map(([, j]) => pts[j])])), gaps };
   mkdirSync(join(OUT, slug), { recursive: true }); writeFileSync(mapFile(slug), JSON.stringify(map));
@@ -243,7 +248,8 @@ async function rewriteLesson(L, label, pts = []) {
     if (miss.length) {
       const add = await go(`Lesson "${L.title}" doesn't yet teach these spec points. Write ONLY new P: or - lines (2-4 per point) that teach them, in your own words:\n- ${miss.join("\n- ")}`, 600);
       const lines = add.split("\n").map((x) => british(x.trim())).filter((x) => /^(P:|- )/.test(x));
-      const parts = draft.split("\n"), at = parts.findIndex((x) => /^(K|!|T|Q|SUM|X):/.test(x) || QUESTION.test(x) || KEEP.test(x));
+      const parts = draft.split("\n"); let at = parts.findIndex((x) => /^K:/.test(x));
+      if (at < 0) at = parts.findIndex((x) => /^(!|T|Q|SUM):/.test(x) || QUESTION.test(x) || KEEP.test(x));
       parts.splice(at < 0 ? parts.length : at, 0, ...lines); draft = parts.join("\n");
     }
     for (const line of copied) {
