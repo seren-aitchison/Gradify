@@ -20,6 +20,7 @@
     "supabase:admin": "node scripts/supabase-admin.mjs",
     "check:live": "node scripts/check-live.cjs",
     "check:consent": "node scripts/check-consent.cjs",
+    "check:life": "node scripts/check-life-lock.mjs",
     "labs": "node scripts/lab-coverage.mjs",
     "bench": "node scripts/bench.mjs",
     "audit:quality": "node scripts/quality-audit.mjs",

@@ -12,6 +12,9 @@ import { onSyncStatus, syncNow } from "../data/learner-state.js";
 import { dayKey } from "../intel/memory.js";
 import { summaryOf } from "./notify-views.js";
 
+let lifeLive = [], studyLive = [];
+/** Gradify Life's notices (kit/life/notices.js), kept alongside the study app's own live items */
+export function setLifeLive(items = []) { lifeLive = items; setLive([...studyLive, ...lifeLive]); }
 let last = null, sync = { state: "local", waiting: 0, since: null }, timer = 0, lastArgs = {}, builtAt = 0;
 // the model is rebuilt (fresh cards, sessions and day) when the day changes, or every five minutes; between those the
 // minute tick reuses it with the current time, so it doesn't read the store every minute
@@ -33,7 +36,8 @@ export function feedInbox(m, { extraDates = [], rebuild = null } = {}) {
     dueCards: sum.dueCards, fading: sum.fading, streak: sum.streak, studiedToday: sum.studiedToday,
     sync,
   }, now);
-  setLive(items);
+  studyLive = items;
+  setLive([...items, ...lifeLive]);
   clearInterval(timer);
   timer = setInterval(() => {
     const stale = dayKey(Date.now()) !== last?.today || Date.now() - builtAt >= REBUILD_EVERY;

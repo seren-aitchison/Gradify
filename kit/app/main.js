@@ -66,6 +66,7 @@ import { mountAppNav, allScreens, appActions } from "./app-nav.js";
 import { mountQuickDock, startTimer } from "../ui/quick-dock.js";
 import { openModal } from "../ui/overlay.js";
 import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
+import { LIFE_SCREENS } from "./life-routes.js";
 import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED, subscribe as subscribeState } from "../data/learner-state.js";
 import { renderCollections, tagDialog } from "./collections-view.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
@@ -157,13 +158,17 @@ const SECTIONS = [
   ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"]]],
   ["library", "Library", "book", [["notes", "Notes", "feather"], ["library", "Your library", "book"], ["collections", "Collections", "board"], ["new", "Add notes", "upload"], ["community", "Community", "people"]]],
   ["progress", "Progress", "trend", [["progress", "Progress", "trend"], ["intel", "Intelligence", "sparkles"], ["history", "History", "clock"]]],
+  // Gradify Life: the rest of a life in the same plan (kit/app/life-views.js, docs/product/LIFEOS.md)
+  ["life", "Life", "sparkles", [["life", "Life", "home"], ["lifeinbox", "Life inbox", "upload"], ["lifetasks", "Tasks", "checklist"], ["lifesearch", "Search", "search"], ["lifereview", "Weekly review", "checklist"], ["focus", "Focus", "clock"], ["lifeanalytics", "Analytics", "trend"],
+    ["balance", "Reality check", "scales"], ["timeline", "Timeline", "route"], ["graph", "Connections", "share"], ["journal", "Journal", "feather"], ["decisions", "Decisions", "scales"],
+    ["future", "Future self", "star"], ["seasons", "Seasons", "leaf"], ["automations", "Automations", "forge"], ["vault", "Emergency vault", "lock"], ["lifeprivacy", "Life privacy", "shield"], ["lifeshared", "Shared spaces", "people"], ["lifesecurity", "Life security", "lock"], ["lifesettings", "Life settings", "cog"]]],
 ];
 const SETTINGS = ["account", "Settings", "cog"];
 // progressive disclosure: these wait behind each section's "N more" in the sidebar until the learner opens the extras
 // or uses one, then stay (kit/app/app-nav.js). The rest are what most learners need most days.
-const ADVANCED = new Set(["my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history"]);
+const ADVANCED = new Set(["my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history", "balance", "timeline", "graph", "journal", "decisions", "future", "seasons", "automations", "vault", "lifeprivacy", "lifeanalytics", "lifesecurity", "lifesettings", "lifeshared"]);
 // screens that belong to another screen's place in the navigation (a pack lives in your library, a topic in Progress)
-const SCREEN_OF = { academic: "my", deck: "library", import: "library", jot: "notes", topic: "progress", goal: "goals", session: "study" };
+const SCREEN_OF = { academic: "my", deck: "library", import: "library", jot: "notes", topic: "progress", goal: "goals", session: "study", lifesetup: "life" };
 const screenOf = (route) => SCREEN_OF[route] || route;
 const sectionOf = (route) => SECTIONS.find(([, , , screens]) => screens.some(([r]) => r === screenOf(route)))?.[0] || null;
 const screenLabel = (route) => (route === "account" ? SETTINGS[1] : SECTIONS.flatMap(([, , , x]) => x).find(([r]) => r === screenOf(route))?.[1]) || "";
@@ -307,10 +312,17 @@ function decorate(root) {
   boxes.forEach((el, i) => { el.style.setProperty("--i", Math.min(i, 14)); el.classList.add("flow"); });
 }
 
+// shared to Gradify from another app (manifest share_target): it goes into the Life inbox
+{ const q = new URLSearchParams(location.search); const shared = [q.get("title"), q.get("text"), q.get("url")].filter(Boolean).join(" ").trim();
+  // by characters, not UTF-16 units, so an emoji is never cut in half (that would make encodeURIComponent throw)
+  if (shared) { try { history.replaceState(null, "", `${location.pathname}#/lifeinbox?add=${encodeURIComponent(Array.from(shared).slice(0, 500).join(""))}`); } catch { /* unreadable share: ignore it */ } } }
 // each opening of a screen has a number: one that finishes after another has started (its data was slow, and the
 // learner moved on) doesn't put its error, tabs or arrival over the screen that's showing now
 let routeSeq = 0;
 async function route() {
+  // every navigation gets a number: work started for an earlier screen (a slow Life render) checks it before writing
+  globalThis.__gradifyRoute = (globalThis.__gradifyRoute || 0) + 1;
+  const nav = globalThis.__gradifyRoute;
   // #/name/arg/…: each view gets its first argument, and any further parts of the route (#/goal/edit/<id>)
   // a query after the route (#/new?x=1) is not part of it
   const [name, arg, ...more] = (location.hash.replace(/^#\/?/, "").split("?")[0] || "today").split("/");
@@ -335,6 +347,8 @@ async function route() {
   // Google sign-in is offered only when the project has it switched on (see authProviders in kit/data/store.js)
   if (view.querySelector("#google, #save-google")) authProviders().then((p) => { if (!p.google) view.querySelectorAll("#google, #save-google").forEach((b) => { b.hidden = true; }); });
   view.focus({ preventScroll: true });
+  // "q" (capture into Life) from another screen: focus the capture box once this route has finished, if it's still the one asked for
+  if (nav === globalThis.__gradifyRoute && globalThis.__lifeFocusCapture && globalThis.__lifeFocusCapture === location.hash.split("?")[0]) { globalThis.__lifeFocusCapture = null; view.querySelector(".l-cap input")?.focus(); }
   scrollTo(0, 0);
 }
 
@@ -2020,7 +2034,21 @@ async function renderAccount() {
   // signing out forgets this device's recent and saved searches too, so the next person on it doesn't see them
   // this device's personal leftovers go first, so the reload that follows sign-out can't leave any behind
   $("#signout")?.addEventListener("click", async () => {
-    // static imports: nothing to fetch here, so a failed load can never stop sign-out
+    // Gradify Life is the most personal part: once it's safely in the account, this browser forgets its copy (if
+    // anything couldn't sync yet, the copy stays rather than lose it)
+    // the next person on this browser must never see this learner's Life: once synced it's forgotten here; changes that
+    // couldn't sync are named, and signing out removes them (or stay signed in to keep them); a failed clear stops sign-out
+    try {
+      // private saves still being encrypted finish first (and Life locks), so every change is counted before the clear
+      await import("./life-ui.js").then((m) => m.settleLife()).catch(() => {});
+      const st = await import("../data/learner-state.js"); await st.syncNow();
+      const left = st.pendingOf("life");
+      if (left && !(await confirmDestructive({ title: "Sign out and remove unsynced Life changes?", body: `${left} Life change${left === 1 ? " hasn't" : "s haven't"} reached your account yet (you may be offline). Signing out removes ${left === 1 ? "it" : "them"} from this browser, so nobody else using it can see ${left === 1 ? "it" : "them"}. Stay signed in to keep ${left === 1 ? "it" : "them"} until ${left === 1 ? "it syncs" : "they sync"}.`, confirm: "Sign out and remove" }))) return;
+      // no sync may start (or still be running) once the copy is cleared, or it could pull Life straight back in
+      const sync = await st.pauseSync();
+      try { st.forgetLocal("life"); } catch (x) { sync.resume(); throw x; }
+    } catch { toast(esc("Couldn't clear Life from this browser, so you're still signed in. Try again.")); return; }
+    // only once sign-out is going ahead: cancelling above keeps drafts and everything else (static imports: nothing to fetch)
     clearSearchMemory(); clearDrafts(); clearPathways(); clearInbox();
     await store.signOut(); location.reload();
   });
@@ -2157,6 +2185,13 @@ function mistakesHtml() {
     <ul class="r-mistl">${groups.slice(0, 8).map((g) => `<li><a href="${esc(g.items[0].href || g.lesson?.href || "#")}"><b>${esc(g.lesson?.title || "A lesson")}</b><small>${g.items.length} question${g.items.length === 1 ? "" : "s"} · ${esc(g.lesson?.sub || "")}</small></a></li>`).join("")}</ul></article>`;
 }
 routes.session = () => renderSession({ view, store, toast });
+// Gradify Life (kit/app/life-views.js): loaded the first time a Life screen opens, so studying stays as fast as it was
+for (const name of LIFE_SCREENS) {
+  routes[name] = async (arg, more = []) => (await import("./life-views.js")).renderLife(name, arg, more, { view, store, toast, rerender });
+}
+// Life's reminders and deadlines reach the notification centre on any screen, once Life is set up (and every 10 minutes)
+const lifeNotices = async () => { try { const st = await import("../data/learner-state.js"); if (!st.get("life", "_set")?.setup) return; const [{ lifeContext }, { refreshNotices }] = await Promise.all([import("./life-ui.js"), import("./life-tools.js")]); refreshNotices(lifeContext({ store, toast, rerender })); } catch { /* Life not used */ } };
+setTimeout(lifeNotices, 4000); setInterval(lifeNotices, 10 * 60e3);
 routes.curriculum = async () => (await import("./curriculum-views.js")).renderCurriculum({ view, store, toast, profile: await store.getProfile() });
 
 // ---------- Free on a second device ----------
