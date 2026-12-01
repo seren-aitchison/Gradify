@@ -3,8 +3,9 @@
 // 8 GB GPU and costs no Claude tokens. Drafts go to content/rewrite/ and never touch the live course until `apply`.
 //
 //   node scripts/local-writer.mjs status [--course c]                 one line per course: done / failed / left
-//   node scripts/local-writer.mjs run [--course c] [--unit u03] [--limit n] [--model m]
-//                                                                      rewrite the next lessons (resumable; Ctrl-C safe)
+//   node scripts/local-writer.mjs run [--course c] [--unit u03] [--limit n] [--model m] [--retry]
+//                                                                      rewrite the next lessons (resumable; Ctrl-C safe);
+//                                                                      failed lessons are skipped unless --retry
 //   node scripts/local-writer.mjs apply --course c [--unit u03]       put finished units into kit/courses/<c>/notes/
 //   node scripts/local-writer.mjs show --course c --unit u03 --lesson 4   print one draft (for checking by eye)
 //
@@ -91,13 +92,26 @@ function keepLines(orig, draft) {
 }
 
 // ---------- Ollama ----------
-async function ask(prompt) {
+async function ask(prompt, { label = "", max = 2200 } = {}) {
   const r = await fetch(`${HOST}/api/generate`, { method: "POST", headers: { "content-type": "application/json" },
-    body: JSON.stringify({ model: MODEL, system: BRIEF, prompt, stream: false, keep_alive: "30m",
-      options: { num_ctx: CTX, num_predict: 3000, temperature: 0.4, top_p: 0.9, repeat_penalty: 1.08, stop: ["\nEND"] } }) });
+    body: JSON.stringify({ model: MODEL, system: BRIEF, prompt, stream: true, keep_alive: "30m",
+      options: { num_ctx: CTX, num_predict: max, temperature: 0.4, top_p: 0.9, repeat_penalty: 1.08, stop: ["\nEND"] } }) });
   if (!r.ok) throw new Error(`Ollama ${r.status}: ${(await r.text()).slice(0, 200)}`);
-  const j = await r.json();
-  return { text: String(j.response || "").replace(/^```[a-z]*\n?|```\s*$/gm, "").replace(/\nEND\s*$/, "").trim(), tokens: (j.prompt_eval_count || 0) + (j.eval_count || 0), secs: (j.total_duration || 0) / 1e9 };
+  // the reply streams one JSON object per line; show a live count so a slow machine never looks stuck
+  let text = "", n = 0, last = {}, buf = "", t0 = Date.now();
+  const dec = new TextDecoder();
+  for await (const chunk of r.body) {
+    buf += dec.decode(chunk, { stream: true });
+    let i;
+    while ((i = buf.indexOf("\n")) >= 0) {
+      const line = buf.slice(0, i).trim(); buf = buf.slice(i + 1);
+      if (!line) continue;
+      const j = JSON.parse(line); text += j.response || ""; n++; if (j.done) last = j;
+      if (process.stdout.isTTY && n % 10 === 0) process.stdout.write(`\r  running locally · ${label} · ${n} words-ish · ${Math.round((Date.now() - t0) / 1000)}s   `);
+    }
+  }
+  if (process.stdout.isTTY) process.stdout.write("\r\x1b[K");
+  return { text: text.replace(/^```[a-z]*\n?|```\s*$/gm, "").replace(/\nEND\s*$/, "").trim(), tokens: (last.prompt_eval_count || 0) + (last.eval_count || n), secs: (last.total_duration || (Date.now() - t0) * 1e6) / 1e9 };
 }
 
 // ---------- courses, units, lessons ----------
@@ -117,18 +131,42 @@ const stateFile = (slug, u) => join(OUT, slug, `${u}.json`);
 const load = (slug, u) => (existsSync(stateFile(slug, u)) ? JSON.parse(readFileSync(stateFile(slug, u), "utf8")) : { lessons: {} });
 const save = (slug, u, s) => { mkdirSync(join(OUT, slug), { recursive: true }); writeFileSync(stateFile(slug, u), JSON.stringify(s, null, 1)); };
 
-async function rewriteLesson(L) {
-  let draft = "", errs = [], tokens = 0, secs = 0;
-  for (let t = 1; t <= TRIES; t++) {
-    const prompt = t === 1
-      ? `Title: ${L.title}\nOriginal lesson:\n${L.text}\n\nRewrite it now.`
-      : `Your lesson below fails these checks:\n- ${errs.join("\n- ")}\nReturn the whole corrected lesson.\n\n${draft}`;
-    const r = await ask(prompt); tokens += r.tokens; secs += r.secs;
-    draft = keepLines(L.text, r.text.startsWith("## ") ? r.text : r.text.slice(Math.max(0, r.text.indexOf("## "))));
+// lines from the original that are already right: added to the draft where it has fewer than it needs
+const MERGE = /^(Q|T|O|SUM):/;
+function mergeOriginal(orig, draft) {
+  const have = new Set(draft.split("\n").map((l) => l.trim().toLowerCase()));
+  const extra = orig.split("\n").map((l) => l.trim()).filter((l) => MERGE.test(l) && !have.has(l.toLowerCase()));
+  return extra.length ? draft.replace(/\n*$/, "\n" + extra.join("\n") + "\n") : draft;
+}
+// errors a short top-up can fix: ask for just those lines and append them
+const TOPUP = [
+  [/flashcards/, "6 more Q: lines (question | answer), each a different fact from the lesson"],
+  [/T: terms/, "3 more T: lines (term | definition)"],
+  [/SUM:/, "3 SUM: summary lines"], [/O: objectives/, "3 O: objective lines starting with a verb"],
+  [/K: key idea/, "1 K: key idea line"], [/!: common mistake/, "1 !: common mistake line"],
+  [/M1:, M2: and M3:/, "the missing M1:, M2: and M3: lines (question | right | wrong | wrong | wrong | why)"],
+  [/diagrams/, "DNEED: lines, one per missing diagram, saying what it must show and label"],
+];
+async function rewriteLesson(L, label) {
+  let tokens = 0, secs = 0, calls = 0;
+  const go = async (prompt, max) => { const r = await ask(prompt, { label, max }); tokens += r.tokens; secs += r.secs; calls++; return r.text; };
+  const clean = (t) => keepLines(L.text, t.startsWith("## ") ? t : t.slice(Math.max(0, t.indexOf("## "))));
+  let draft = mergeOriginal(L.text, clean(await go(`Title: ${L.title}\nOriginal lesson:\n${L.text}\n\nRewrite it now.`, 2200)));
+  let errs = check(draft, L.title);
+  for (let t = 1; errs.length && t < TRIES; t++) {
+    const asks = TOPUP.filter(([re]) => errs.some((e) => re.test(e))).map(([, w]) => w);
+    const structural = errs.filter((e) => !TOPUP.some(([re]) => re.test(e)));
+    if (!structural.length && asks.length) {
+      // small, fast request: only the missing lines
+      const add = await go(`Lesson "${L.title}":\n${draft}\n\nWrite ONLY these extra lines, in the same tagged format, nothing else:\n- ${asks.join("\n- ")}`, 700);
+      const lines = add.split("\n").map((x) => x.trim()).filter((x) => /^(Q|T|SUM|O|K|!|M[123]|TF|DNEED):/.test(x));
+      draft = draft.replace(/\n*$/, "\n" + lines.join("\n") + "\n");
+    } else {
+      draft = mergeOriginal(L.text, clean(await go(`Your lesson below fails these checks:\n- ${errs.join("\n- ")}\nReturn the whole corrected lesson.\n\n${draft}`, 2200)));
+    }
     errs = check(draft, L.title);
-    if (!errs.length) return { ok: true, text: draft, tries: t, tokens, secs };
   }
-  return { ok: false, text: draft, tries: TRIES, errors: errs, tokens, secs };
+  return { ok: !errs.length, text: draft, tries: calls, errors: errs, tokens, secs };
 }
 
 async function run() {
@@ -141,15 +179,15 @@ async function run() {
     if (unitOnly && u !== unitOnly) continue;
     const lessons = split(await notesText(slug, u)), s = load(slug, u);
     for (const [i, L] of lessons.entries()) {
-      if (s.lessons[i]?.ok || n >= limit) continue;
-      const r = await rewriteLesson(L); n++;
+      if (s.lessons[i]?.ok || (s.lessons[i] && !argv.includes("--retry")) || n >= limit) continue;
+      const r = await rewriteLesson(L, `${slug}/${u} ${i + 1}/${lessons.length}`); n++;
       s.lessons[i] = { title: L.title, ok: r.ok, tries: r.tries, errors: r.errors, text: r.text, tokens: r.tokens };
       save(slug, u, s);
-      say(`running locally · ${MODEL} · ${slug}/${u} ${i + 1}/${lessons.length} · ${r.ok ? "ok" : "FAILED"} · ${r.tries} tr · ${Math.round(r.secs)}s · ${L.title.slice(0, 50)}${r.ok ? "" : " · " + r.errors[0]}`);
+      say(`running locally · ${MODEL} · ${slug}/${u} ${i + 1}/${lessons.length} · ${r.ok ? "ok" : "FAILED"} · ${r.tries} call${r.tries === 1 ? "" : "s"} · ${Math.round(r.secs)}s · ${L.title.slice(0, 50)}${r.ok ? "" : " · " + r.errors[0]}`);
     }
     if (n >= limit) break;
   }
-  say(n ? `running locally · ${n} lesson${n === 1 ? "" : "s"} written this run` : "Nothing left to write for that selection.");
+  say(n ? `running locally · ${n} lesson${n === 1 ? "" : "s"} written this run` : "Nothing left to write for that selection (failed lessons are skipped: add --retry to try them again).");
 }
 
 async function status() {
