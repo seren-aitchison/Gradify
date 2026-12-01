@@ -89,7 +89,7 @@ import { specMastery } from "../learning/spec-mastery.js";
 import { specPageHtml, topicPageHtml, pointPageHtml, specSummaryHtml } from "./spec-view.js";
 import { subjectById } from "../curriculum/subjects.js";
 import { STRATEGIES, explain as explainWay, available as waysFor, rank as rankWays, stats as wayStats, record as wayRecord, shown as wayShown, answered as wayAnswered } from "../learning/explain.js";
-import { lessonSteps, LEARN_PILOTS, finalCheck, untried } from "./blocks.js";
+import { lessonSteps, finalCheck, untried } from "./blocks.js";
 import { mountReading, popMenu } from "./reading-ui.js";
 import { flowSignal, mountPathwayBar, pathwayDialog, activeFlow } from "../ui/workflow.js";
 import { suggest, STEPS, hrefOf } from "../learning/workflow.js";
@@ -825,7 +825,10 @@ export function mountCourse(root, cfg) {
   // keyboard shortcuts (kit/ui/keys.js): one registry, so ? lists them all and every Gradify page writes them the same
   let curPN = { prev: null, next: null };
   const inLesson = () => Boolean(curLesson && root.dataset.view === "lesson");
+  const inStep = () => Boolean(curLesson && root.dataset.view === "step");
   shortcuts([
+    { keys: "ArrowLeft", label: "Previous step", group: "Step by step", when: () => inStep() && Boolean(main.querySelector(".ls-back")), run: () => main.querySelector(".ls-back").click() },
+    { keys: "ArrowRight", label: "Next step (once its check is answered)", group: "Step by step", when: () => inStep() && Boolean(main.querySelector(".ls-go")), run: () => main.querySelector(".ls-go").click() },
     { keys: "ArrowLeft", label: "Previous lesson", group: "In a lesson", when: () => inLesson() && Boolean(curPN.prev), run: () => go(`lesson/${curPN.prev.id}`) },
     { keys: "ArrowRight", label: "Next lesson", group: "In a lesson", when: () => inLesson() && Boolean(curPN.next), run: () => go(`lesson/${curPN.next.id}`) },
     { keys: "n", label: "The recommended next step", group: "In a lesson", when: inLesson, run: () => main.querySelector(".gx-switch .gx-res.primary")?.click() },
@@ -1675,6 +1678,15 @@ export function mountCourse(root, cfg) {
   // The same notes as the lesson page, as orient → diagnose → concept blocks → practise → consolidate → prove → next.
   // One thing to do per screen and one primary action (Continue). Answers are recorded exactly as on the lesson page
   // (wirePractice), progress is saved on every step, and the lesson page stays available as Notes mode.
+  // Step-by-step is how a lesson with two or more sections opens, unless the learner chose to read lessons as notes
+  // (the notes icon in step mode, or "Read as notes"); "Learn it step by step" on the lesson page switches back.
+  // The choice is per device and covers every course.
+  const LVK = "gradify:lessonView";
+  const lessonViewPref = () => { try { return localStorage.getItem(LVK) || "step"; } catch { return "step"; } };
+  const stepped = (N) => lessonSteps(N).flow.blocks.length >= 2;
+  const resumeStep = (id) => (S.done[id] ? 0 : S.step?.[id] || 0);
+  document.addEventListener("click", (e) => { const a = e.target.closest?.("[data-lview]"); if (a) try { localStorage.setItem(LVK, a.dataset.lview); } catch {} });
+
   async function viewStep(id, at = 0) {
     const l = byId[id]; if (!l) return go("learn");
     if (!(await gate("lesson", id, { course: cfg.slug, store }))) { main.innerHTML = lockedHtml("lesson"); return; }
@@ -1725,13 +1737,13 @@ export function mountCourse(root, cfg) {
         ${N.objectives.length ? `<section class="ls-card"><h2>What you've shown</h2><ul class="ls-objs">${N.objectives.map((o, k) => { const ok = shown.has(k + 1), at = ok ? -1 : steps.findIndex((x) => x.kind === "block" && x.block.objectives.includes(k + 1));
           return `<li class="${ok ? "ok" : ""}"><span class="ls-ob">${ok ? "✓" : k + 1}</span>${inline(o)}<small>${ok ? "Shown in your answers" : at >= 0 ? `Not shown yet · <a href="${href(at)}">Revisit this concept</a>` : "Not shown yet"}</small></li>`; }).join("")}</ul></section>` : ""}
         ${(() => { const b = buildsOnHtml(id); return b && b.includes("review first") ? `<section class="ls-card"><h2>Worth revisiting first</h2><p>This lesson builds on these. Your answers there suggest a quick review would help.</p>${b}</section>` : ""; })()}
-        <div class="ls-tools">${S.done[id] ? "" : `<button type="button" class="btn btn-light lg" data-done>Complete lesson · +${XP.lesson} XP</button>`}${nextL ? `<a class="btn btn-ghost lg" href="${href(0).replace(id, nextL.id)}">Next lesson: ${esc(nextL.title)}</a>` : ""}<a class="ls-tool" href="#/lesson/${id}">${ic("notes")} Read as notes</a></div>`;
+        <div class="ls-tools">${S.done[id] ? "" : `<button type="button" class="btn btn-light lg" data-done>Complete lesson · +${XP.lesson} XP</button>`}${nextL ? `<a class="btn btn-ghost lg" href="${href(0).replace(id, nextL.id)}">Next lesson: ${esc(nextL.title)}</a>` : ""}<a class="ls-tool" href="#/lesson/${id}?notes" data-lview="notes">${ic("notes")} Read as notes</a></div>`;
       primary = "";
     }
     main.innerHTML = `<article class="ls" style="--a:${t.from};--b:${t.to}">
-      <header class="ls-bar"><a class="ls-back" href="${n ? href(n - 1) : `#/lesson/${id}`}" aria-label="${n ? "Previous step" : "Back to the lesson"}">${ic("left")}</a>
+      <header class="ls-bar"><a class="ls-back" href="${n ? href(n - 1) : `#/learn/${u.id}`}" aria-label="${n ? "Previous step" : `Back to ${esc(u.title)}`}">${ic("left")}</a>
         <ol class="ls-prog" aria-label="Step ${n + 1} of ${steps.length}">${steps.map((x, k) => `<li class="${k < n ? "done" : k === n ? "here" : ""}"><a href="${href(k)}" tabindex="${k <= (S.step[id] || 0) ? 0 : -1}" aria-label="Step ${k + 1}${k === n ? " (current)" : ""}"></a></li>`).join("")}</ol>
-        <a class="ls-close" href="#/lesson/${id}" aria-label="Leave step-by-step and read as notes">${ic("notes")}</a></header>
+        <a class="ls-close" href="#/lesson/${id}?notes" data-lview="notes" aria-label="Leave step-by-step and read as notes" title="Read as notes">${ic("notes")}</a></header>
       <div class="ls-body">${body}</div>
       ${primary ? `<footer class="ls-foot"><a class="btn btn-light lg ls-go${needsAnswer ? " off" : ""}" href="${href(n + 1)}" ${needsAnswer ? 'aria-disabled="true"' : ""}>${esc(primary)}</a>${needsAnswer ? `<p class="ls-why">Answer ${needsAnswer === 1 ? "the question" : "each question"} to continue</p>` : ""}</footer>` : ""}
     </article>`;
@@ -1786,6 +1798,9 @@ export function mountCourse(root, cfg) {
     lt.start(id);
     if (S.done[id] || S.time?.[id]?.v) ledger({ event: "lesson_revisited", concept: `${cfg.slug}:${id}`, source: "course", detail: { visits: (S.time?.[id]?.v || 0) + 1, done: Boolean(S.done[id]) } });
     const u = l.unit, t = trackOf(u), N = await notesFor(l); clearTimeout(skT);
+    // a plain lesson link opens step by step; a link to a section, a search hit or "Read as notes" opens the notes
+    { const [, , sec] = location.hash.replace(/^#\/?/, "").split("?")[0].split("/"), q = location.hash.split("?")[1] || "";
+      if (N && !sec && !/(^|&)(notes|create|q)(=|&|$)/.test(q) && lessonViewPref() === "step" && stepped(N)) { location.replace(`#/step/${id}/${resumeStep(id)}`); return; } }
     const prev = u.lessons[l.i - 1], next = u.lessons[l.i + 1] || units[u.n]?.lessons[0];
     const F = N ? lessonFrame(N) : null, nQ = N?.items?.length || 0;
     // complete, in every mode, once the final check has been tried (kit/course/blocks.js finalCheck; owner, 25 Nov 2026)
@@ -1841,7 +1856,7 @@ export function mountCourse(root, cfg) {
           <span class="kicker">${esc(t.name)} · ${U} ${u.n}${l.module ? ` · ${esc(l.module)}` : ""}</span><h1>${esc(l.title)}</h1>${N?.lead ? `<p class="mv-lead">${inline(N.lead)}</p>` : ""}
           <div class="mv-chips"><span class="co-chip cx-stchip s-${statusOf(id)}">${dot(statusOf(id))} ${STATUS[statusOf(id)].label}</span>${S.done[id] ? "" : `<span class="co-chip">${ic("bolt")} +${XP.lesson} XP</span>`}${mins ? `<span class="co-chip">${ic("clock")} About ${mins} min</span>` : ""}${N?.level ? `<span class="co-chip">${esc(N.level)}</span>` : ""}</div></header>
         ${N && cfg.reviewLine ? `<p class="co-reviewed">${reviewLine(u)}</p>` : ""}
-        ${N && (LEARN_PILOTS[cfg.slug] || []).includes(id) ? `<a class="btn btn-light lg co-learnstep" href="#/step/${id}/0">${ic("play")} Learn it step by step <small>New · one idea at a time, with a check after each</small></a>` : ""}
+        ${N && stepped(N) ? `<a class="btn btn-light lg co-learnstep" href="#/step/${id}/${resumeStep(id)}" data-lview="step">${ic("play")} Learn it step by step <small>One idea at a time, with a check after each</small></a>` : ""}
         ${buildsOnHtml(id)}
         ${N ? F.top.replace(/<(\/?)h3>/g, "<$1h2>") : ""}
         ${N && N.blocks.filter((b) => b.t === "h").length > 1 ? `<div class="co-viewbar">${densityHtml("lesson-view")}<button type="button" class="gx-link" data-secall aria-pressed="false">Collapse all sections</button></div><p class="co-compactnote" hidden>Key points only: the first paragraph, lists, key ideas and equations of each section. Worked examples, mistakes and diagrams are in the full lesson.</p>` : ""}

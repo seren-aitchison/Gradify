@@ -3010,7 +3010,11 @@ body:has(.co-modal) .cx-dock { visibility: hidden; }
 .ls-q { margin: 0 0 18px; }
 .ls-foot { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; display: grid; justify-items: center; gap: 6px; padding: 14px max(16px, env(safe-area-inset-right, 0px)) calc(14px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: linear-gradient(transparent, var(--bg, #fff) 30%); }
 .ls-go { width: min(720px, 100%); justify-content: center; font-size: 17px; min-height: 54px; }
-.ls-go.off { opacity: .45; cursor: not-allowed; }
+/* locked Continue: solid, so the lesson text never shows through the button */
+:root .ls-go.btn-light.lg.off, .ls-go.off { opacity: 1; cursor: not-allowed; --glow: 0, 0, 0; background: color-mix(in srgb, var(--fg) 38%, var(--bg, #fff)); border-color: transparent; color: var(--bg, #fff); box-shadow: none; }
+/* the quick-tools button (kit/ui/quick-dock.js) sits above Continue; on a phone it would cover the text, so it steps aside (C still opens it) */
+:root:has(.co.co-stepmode) .qd { bottom: calc(120px + env(safe-area-inset-bottom, 0px)); }
+@media (max-width: 760px) { :root:has(.co.co-stepmode) .qd { display: none; } }
 .ls-why { margin: 0; font-size: 13px; color: var(--mute); }
 .co-learnstep { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; margin: 4px 0 18px; width: fit-content; max-width: 100%; }
 .co-learnstep small { font-weight: 500; opacity: .8; }
