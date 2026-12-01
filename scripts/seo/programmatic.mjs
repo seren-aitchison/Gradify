@@ -181,6 +181,21 @@ function coursePage(c) {
 }
 // the rest of a subject hub, all from what exists: how closely the course matches a qualification (only what
 // kit/curriculum/coverage.js can back up), where to practise, the subject's key terms, and exam preparation
+// free calculators that fit a subject (only tools that exist under /tools/)
+const SUBJECT_TOOLS = {
+  chemistry: [["molarity-calculator", "Molarity calculator"], ["dilution-calculator", "Dilution calculator"], ["unit-converter", "Science unit converter"], ["standard-deviation-calculator", "Standard deviation calculator"]],
+  biology: [["magnification-calculator", "Magnification calculator"], ["standard-deviation-calculator", "Standard deviation calculator"], ["unit-converter", "Science unit converter"]],
+  physics: [["unit-converter", "Science unit converter"], ["standard-deviation-calculator", "Standard deviation calculator"]],
+  pharmacy: [["dilution-calculator", "Dilution calculator"], ["molarity-calculator", "Molarity calculator"], ["unit-converter", "Science unit converter"]],
+  medicine: [["unit-converter", "Science unit converter"], ["dilution-calculator", "Dilution calculator"]],
+  nursing: [["unit-converter", "Science unit converter"], ["dilution-calculator", "Dilution calculator"]],
+  ecology: [["standard-deviation-calculator", "Standard deviation calculator"], ["magnification-calculator", "Magnification calculator"]],
+  psychology: [["standard-deviation-calculator", "Standard deviation calculator"]],
+  sociology: [["standard-deviation-calculator", "Standard deviation calculator"]],
+  maths: [["standard-deviation-calculator", "Standard deviation calculator"]],
+  research: [["standard-deviation-calculator", "Standard deviation calculator"]],
+  sport: [["standard-deviation-calculator", "Standard deviation calculator"]],
+};
 function subjectExtras(c) {
   const cov = coverageOf(c.slug).serves;
   const covHtml = cov.map((x) => x.q ? `<li><b>${esc(QUALIFICATIONS[x.q]?.name || x.q)}</b>: ${esc(STATUS[x.status].name)}. <span>${esc(x.note || STATUS[x.status].line)}</span></li>` : `<li><b>${esc(STATUS.gradify.name)}</b>. <span>${esc(STATUS.gradify.line)}</span></li>`).join("");
@@ -190,6 +205,7 @@ function subjectExtras(c) {
   return `<h2>How closely it matches your qualification</h2><ul class="coverage">${covHtml}</ul><p class="small">Always check your own specification. <a href="/exam-boards/">How Gradify labels coverage</a>.</p>
     <h2>Practise and check</h2><ul class="cards">${practise.map(([u, n, d]) => `<li><a href="/${u}">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul>
     ${keyTerms.length ? `<h2>Key ${esc(c.name)} terms</h2><ul class="cards">${keyTerms.map((e) => `<li><a href="/terms/${e.slug}/">${esc(titleCase(e.name))}</a></li>`).join("")}</ul><p><a href="/terms/">Every key term A to Z</a></p>` : ""}
+    ${SUBJECT_TOOLS[c.slug] ? `<h2>Free ${esc(c.name)} calculators</h2><ul class="cards">${SUBJECT_TOOLS[c.slug].map(([t, n]) => `<li><a href="/tools/${t}/">${esc(n)}</a></li>`).join("")}</ul>` : ""}
     <h2>Exam preparation</h2><ul class="cards"><li><a href="/exam-prep/">Exam preparation</a><span>planners, technique and practice in order</span></li><li><a href="/guides/command-words/">Command words</a><span>what state, explain and evaluate want</span></li><li><a href="/guides/active-recall/">Active recall</a><span>the revision method that works</span></li></ul>`;
 }
 
