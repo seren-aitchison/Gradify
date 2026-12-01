@@ -232,6 +232,8 @@ function planPage(c, p) {
 // ---------- key terms across every course: term pages (getgradify.com/terms/…) and "same topic elsewhere" links ----------
 export const termKey = (t) => plain(t).replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim().toLowerCase();
 export const termSlug = (k) => k.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9\s-]/g, "").trim().replace(/[\s-]+/g, "-").slice(0, 60).replace(/-$/, "");
+// study methods with their own /glossary/ page: the override above mustn't add a second page competing for the same search
+const GLOSSARY_TWIN = new Set(["dual-coding", "forgetting-curve", "metacognition", "retrieval-practice", "spaced-repetition", "spacing-effect", "active-recall", "interleaving", "feynman-technique", "leitner-system", "cornell-notes", "desirable-difficulties", "elaborative-interrogation", "pomodoro-technique", "fsrs"]);
 /** every key term (T: lines) → where it's used; a page for terms in 3+ lessons, indexed only with enough substance */
 export function termIndex(all) {
   const idx = new Map();
@@ -246,7 +248,9 @@ export function termIndex(all) {
     const slug = termSlug(e.key); if (slug.length < 3 || taken.has(slug)) continue; taken.add(slug);
     const courses = [...new Set(e.uses.map((x) => x.c.slug))], defs = [...new Set(e.uses.map((x) => x.d))];
     const words = defs.join(" ").split(/\s+/).length;
-    out.set(e.key, { ...e, slug, courses, defs, indexed: words >= 40 && (courses.length >= 2 || e.uses.length >= 4) });
+    out.set(e.key, { ...e, slug, courses, defs, // a term with hand-written depth (example, common mistake, exam use, FAQs: scripts/seo/term-extras.mjs) has
+    // plenty of its own content, so it clears the quality floor however few lessons use it
+    indexed: (Boolean(TERM_EXTRAS[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
   }
   return out;
 }
@@ -351,6 +355,11 @@ function researchPage(all, terms) {
 // ---------- practice questions and exam traps, one page per course ----------
 const qItems = (c) => c.units.flatMap((u) => [1, 2, 3].flatMap((d) => u.lessons.flatMap((l) => l.mcq.filter((m) => m.d === d).map((m) => ({ ...m, l, u }))).slice(0, 1)));
 const trapItems = (c) => c.units.flatMap((u) => u.lessons.flatMap((l) => l.pits.map((x) => ({ x, l, u }))).slice(0, 4));
+// near the top of a course's question and trap pages: the course itself, one tap away
+function courseCta(c, kind) {
+  return actionCard({ kicker: "Keep practising", title: `Practise every ${c.name} topic in the free course`, why: "Short lessons with flashcards and more practice questions for each topic.", art: false, cls: "compact",
+    actions: [{ label: `Open the ${c.name} course`, icon: "book", href: c.page, attrs: `data-cta="${kind}-course"` }, { label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", soft: true, attrs: `data-cta="${kind}-notes"` }] });
+}
 function questionsPage(c) {
   const items = qItems(c), byUnit = new Map(); for (const it of items) { if (!byUnit.has(it.u)) byUnit.set(it.u, []); byUnit.get(it.u).push(it); }
   return {
@@ -359,6 +368,7 @@ function questionsPage(c) {
     crumbs: [["Practice questions", "questions/"], [c.name, `questions/${c.slug}/`]],
     schema: [{ "@type": "Quiz", name: `${c.name} practice questions`, about: c.name, hasPart: items.slice(0, 60).map((m) => ({ "@type": "Question", eduQuestionType: "Multiple choice", text: plain(m.q), acceptedAnswer: { "@type": "Answer", text: plain(m.right) } })) }],
     body: `<h1>${esc(c.name)} practice questions with answers</h1><p class="answer">${items.length} questions from Gradify's free ${esc(c.name)} course, with the answer and why behind each reveal. Answer before you open it: that's what makes it stick.</p>
+    ${courseCta(c, "questions")}
     ${[...byUnit.entries()].map(([u, list]) => `<h2>${esc(u.title)}</h2><ol class="qbank">${list.map((m) => `<li><b>${inline(m.q)}</b> <small>(${LEVEL[m.d][1]})</small><ul class="opts">${[m.right, ...m.wrong].sort((a, b) => a.localeCompare(b)).map((o) => `<li>${inline(o)}</li>`).join("")}</ul><details><summary>Reveal the answer and mark-scheme reasoning</summary><p><b>${inline(m.right)}.</b> ${inline(m.why || "")} <a href="/topics/${c.slug}/${u.id}/">Revise ${esc(u.title)} →</a></p></details></li>`).join("")}</ol>`).join("")}
     ${related("Keep going", [[`topics/${c.slug}/`, `${c.name} topics`, "flashcards, quizzes and mind maps"], ...(c.hasTraps ? [[`exam-traps/${c.slug}/`, `${c.name} exam traps`, "the mistakes that cost marks"]] : []), ["guides/command-words/", "Exam command words", "what describe, explain and evaluate want"]])}`,
   };
@@ -370,6 +380,7 @@ function trapsPage(c) {
     description: `The ${items.length} most common ${c.name} mistakes, topic by topic, from Gradify's course notes: what students get wrong and the right idea instead.`,
     crumbs: [["Exam traps", "exam-traps/"], [c.name, `exam-traps/${c.slug}/`]],
     body: `<h1>${esc(c.name)}: common exam mistakes</h1><p class="answer">These are the mistakes our ${esc(c.name)} lessons warn about most, grouped by topic. Read each trap, then cover it and explain the right idea from memory.</p>
+    ${courseCta(c, "traps")}
     ${[...byUnit.entries()].map(([u, list]) => `<h2>${esc(u.title)}</h2><ul class="pits">${list.map((t) => `<li>${inline(t.x)} <small><a href="${c.page}#/lesson/${t.l.id}">From “${esc(t.l.title)}”</a></small></li>`).join("")}</ul>`).join("")}
     ${related("Keep going", [[`topics/${c.slug}/`, `${c.name} topics`, ""], ...(c.hasQ ? [[`questions/${c.slug}/`, `${c.name} practice questions`, ""]] : []), ["guides/mcq-traps/", "Multiple-choice traps", "how distractors are built"], ["tools/mistake-log/", "Mistake log", "track your own errors"]])}`,
   };

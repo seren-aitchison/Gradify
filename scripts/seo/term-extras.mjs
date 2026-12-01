@@ -4947,18 +4947,6 @@ export const TERM_EXTRAS = {
       ["What are criticisms of the triple bottom line?", "Social and environmental impacts are hard to measure and compare, and companies can report selectively to appear responsible."],
     ],
   },
-  "thesis-statement": {
-    title: "Thesis Statement: Meaning, Examples and How to Write One",
-    desc: "Thesis statements explained: what makes a strong one, examples for essays, where it goes, and common mistakes that weaken your argument.",
-    example: "Weak: This essay will discuss social media and mental health. Strong: Although social media can provide support, heavy passive use is more strongly linked to poor mental health in teenagers than active use, so interventions should target how, not whether, young people use it.",
-    mistake: "Writing an announcement of the topic instead of a position. A thesis takes an arguable stance that the rest of the essay supports.",
-    exam: "Make it specific, arguable and answer the question directly, place it at the end of the introduction, and make every topic sentence support it. Revise it after drafting, if your argument has shifted.",
-    faq: [
-      ["What is a thesis statement?", "One or two sentences, usually at the end of the introduction, stating the main argument your essay will make."],
-      ["What makes a good thesis statement?", "It's specific, arguable, answers the question and gives a sense of the reasons that support it."],
-      ["Can a thesis statement be more than one sentence?", "Yes. In longer university essays, it can be two or three sentences if needed for clarity."],
-    ],
-  },
   "glasgow-coma-scale": {
     title: "Glasgow Coma Scale (GCS): Scoring and Worked Example",
     desc: "The Glasgow Coma Scale explained: eye, verbal and motor scores, how to calculate GCS, what scores mean, a worked example and common errors.",
