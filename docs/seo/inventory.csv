@@ -1,4 +1,5 @@
 path,url,category,indexable,inSitemap,title,description,canonical,types,h1,issues
+subjects/index.html,https://getgradify.com/subjects/,resource,true,true,"All Subjects: Free Revision Notes, Courses and Questions","Every subject on Gradify: 34 free courses and 9,979 lessons, with revision notes, practice questions, exam traps and study plans.",https://getgradify.com/subjects/,BreadcrumbList,1,
 404.html,https://getgradify.com/404.html,hub page,false,false,Page not found · Gradify,This page doesn't exist on getgradify.com. Find the Gradify site or course you were looking for.,,,1,
 about.html,https://getgradify.com/about.html,hub page,true,true,About Gradify: Who Builds It and How Lessons Are Checked,"About Gradify: who builds it, why, and how every lesson and flashcard is checked. Turn your notes into flashcards checked against what you wrote.",https://getgradify.com/about.html,BreadcrumbList; AboutPage; EducationalOrganization,1,
 ai-usage.html,https://getgradify.com/ai-usage.html,hub page,false,false,Gradify AI usage,"For Gradify's owners: Gradify AI requests, tokens and spend against the budgets.",,,1,

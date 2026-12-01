@@ -194,6 +194,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Study glossary](https://getgradify.com/glossary/): active recall, spaced repetition, FSRS and more
 - [Revision topics](https://getgradify.com/topics/): every unit of 34 free courses with key terms, sample flashcards, a quick quiz and a mind map
 - [Practice questions](https://getgradify.com/questions/): multiple-choice questions with answers and explanations, by subject
+- [All subjects](https://getgradify.com/subjects/): every course with its notes, questions, exam traps, study plans and coverage
 - [Exam preparation](https://getgradify.com/exam-prep/): planners, guides, technique and practice in the order you need them
 - [Exam traps](https://getgradify.com/exam-traps/): the common mistakes in each subject
 - [Exam boards and qualifications](https://getgradify.com/exam-boards/): which qualifications the courses serve, and how strong each claim is
