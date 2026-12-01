@@ -1813,6 +1813,47 @@ export function mountCourse(root, cfg) {
     ask();
   }
 
+  // ---------- in a lesson: a warm-up from earlier lessons, terms to tap, listen, and the mistakes again ----------
+  // Warm-up (Rosenshine's daily review; Oak's starter quiz; Sparx's spaced retrieval): up to two questions from other
+  // lessons that the spaced-review queue (kit/learning/mastery.js revisionQueue) says are due, the ones got wrong first.
+  // On the lesson's first step, optional, so the step numbers never change.
+  async function warmupItems(l, n = 2) {
+    const due = revisionQueue(S.attempts || [], { limit: 40 }).filter((q) => q.lesson && q.lesson !== l.id && byId[q.lesson]);
+    const out = [];
+    for (const q of due) {
+      if (out.length >= n) break;
+      const N = await notesFor(byId[q.lesson]).catch(() => null), it = N?.items?.find((x) => x.key === q.id);
+      if (it && TC_TYPE[it.Q?.type]) out.push({ it, why: q.reason === "wrong" ? "You got this wrong last time" : "Due for review", from: byId[q.lesson].title });
+    }
+    return out;
+  }
+  // a key term in the teaching, in bold the first time it's used: tap it for its definition, shown in place
+  function wireTerms(el, N) {
+    const defs = new Map((N.terms || []).map(([t, d]) => [plain(t).toLowerCase(), d])); if (!defs.size) return;
+    const seen = new Set();
+    el.querySelectorAll(".ls-teach b, .ls-teach strong").forEach((b, k) => {
+      const t = b.textContent.trim().toLowerCase(), key = defs.has(t) ? t : defs.has(t.replace(/s$/, "")) ? t.replace(/s$/, "") : null;
+      if (!key || seen.has(key)) return; seen.add(key);
+      const btn = document.createElement("button"); btn.type = "button"; btn.className = "ls-term"; btn.setAttribute("aria-expanded", "false"); btn.setAttribute("aria-controls", `ls-def-${k}`);
+      btn.innerHTML = b.innerHTML; b.replaceChildren(btn);
+      const def = document.createElement("span"); def.className = "ls-def"; def.id = `ls-def-${k}`; def.hidden = true; def.setAttribute("role", "note"); def.innerHTML = inline(defs.get(key));
+      b.after(def);
+      btn.addEventListener("click", () => { const open = def.hidden; def.hidden = !open; btn.setAttribute("aria-expanded", String(open)); });
+    });
+  }
+  // listen: the step read aloud (questions' options are left out; they're read by the screen as they're answered)
+  const stopSpeech = () => { try { globalThis.speechSynthesis?.cancel(); } catch { /* none */ } };
+  function wireListen(el) {
+    const btn = el.querySelector("[data-listen]"); if (!btn) return;
+    btn.addEventListener("click", () => {
+      const synth = globalThis.speechSynthesis;
+      if (synth.speaking) { stopSpeech(); btn.setAttribute("aria-pressed", "false"); return; }
+      const c = el.querySelector(".ls-body").cloneNode(true); c.querySelectorAll(".aq-opts, .aq-tools, .aq-result, .aq-conf, .ls-tools, .ls-explain, button, details:not([open]), .gx-rab").forEach((x) => x.remove());
+      const u = new SpeechSynthesisUtterance(c.textContent.replace(/\s+/g, " ").trim().slice(0, 8000)); u.lang = "en-GB";
+      u.onend = () => btn.setAttribute("aria-pressed", "false"); btn.setAttribute("aria-pressed", "true"); synth.cancel(); synth.speak(u);
+    });
+  }
+
   async function viewStep(id, at = 0) {
     const l = byId[id]; if (!l) return go("learn");
     if (!(await gate("lesson", id, { course: cfg.slug, store }))) { main.innerHTML = lockedHtml("lesson"); return; }
@@ -1829,6 +1870,7 @@ export function mountCourse(root, cfg) {
     const href = (k) => `#/step/${id}/${k}`;
     const qBlock = (qs, opts = {}) => qs.map((q, k) => `<div class="ls-q" data-qn="${q.n}">${qHtml(N.items[q.n], { confidence: true, ...opts })}</div>`).join("");
     const objList = (os) => os.map((o) => `<li><span class="ls-ob">${o}</span>${inline(N.objectives[o - 1] || "")}</li>`).join("");
+    const warm = s.kind === "orient" && !S.done[id] ? await warmupItems(l) : [];
     let body = "", needsAnswer = 0, primary = n < steps.length - 1 ? "Continue" : "";
     if (s.kind === "orient") {
       body = `<span class="ls-kicker">${esc(cfg.name)} · ${U} ${u.n}${l.module ? ` · ${esc(l.module)}` : ""}</span><h1 class="ls-title" tabindex="-1">${esc(l.title)}</h1>${N.lead ? `<p class="ls-lead">${inline(N.lead)}</p>` : ""}
@@ -1836,7 +1878,8 @@ export function mountCourse(root, cfg) {
         ${(() => { const st = S.tc?.[u.id]?.lessons?.[id], pv = steps.findIndex((x) => x.kind === "prove"); if (!st || st === "new" || S.done[id]) return "";
           return `<section class="ls-card tc-here tc-${st}"><h2>${ic("target")} ${st === "known" ? "You've shown you know this" : st === "likely" ? "You probably know this" : "A quick refresh"}</h2><p>${st === "known" ? "Your topic check found it. Go straight to the final check to finish the lesson, or learn it anyway." : st === "likely" ? "Your topic check suggests it. Go through it quickly: each step's check will confirm it." : "Your topic check found you know some of it. Watch for the parts you're unsure of."}</p>${st === "known" && pv > 0 ? `<a class="btn btn-ghost lg btn-sm" href="${href(pv)}">${ic("target")} Go to the final check</a>` : ""}</section>`; })()}
         ${N.objectives.length ? `<section class="ls-card"><h2>By the end you can</h2><ul class="ls-objs">${objList(N.objectives.map((_, k) => k + 1))}</ul></section>` : ""}
-        ${buildsOnHtml(id)}`;
+        ${buildsOnHtml(id)}
+        ${warm.length ? `<section class="ls-card ls-warm" aria-labelledby="ls-warm-h"><h2 id="ls-warm-h">${ic("bolt")} Warm-up <small>optional · from earlier lessons</small></h2><p>Recalling something from before, just before learning something new, helps both stick.</p>${warm.map((w) => `<div class="ls-q"><p class="ls-warmwhy"><small>${esc(w.why)} · ${esc(w.from)}</small></p>${qHtml(w.it, { confidence: false })}</div>`).join("")}</section>` : ""}`;
       primary = F.diagnose.length ? "Start with a quick check" : "Start";
     } else if (s.kind === "diagnose") {
       body = `<span class="ls-kicker">Before you start</span><h1 class="ls-title" tabindex="-1">What do you already know?</h1><p class="ls-lead">A quick check. It doesn't count against you: it shows what to focus on.</p>${qBlock(s.questions)}`;
@@ -1865,9 +1908,13 @@ export function mountCourse(root, cfg) {
       needsAnswer = s.questions.length;
     } else {
       const shown = new Set((S.attempts || []).filter((a) => a.lesson === id && a.score >= 0.7).flatMap((a) => a.question?.objectives || []));
+      // questions in this lesson got wrong at the first try and not got right since: once more, now they've had a moment
+      const firstWrong = new Set((S.attempts || []).filter((a) => a.lesson === id && (a.attempt || 1) === 1 && !(a.score >= 0.7)).map((a) => a.question?.id));
+      const again = N.items.filter((it) => firstWrong.has(it.key) && !S.solved[it.key]).slice(0, 3);
       body = `<span class="ls-kicker">Next</span><h1 class="ls-title" tabindex="-1">${S.done[id] ? "Lesson complete" : "Almost there"}</h1>
         ${N.objectives.length ? `<section class="ls-card"><h2>What you've shown</h2><ul class="ls-objs">${N.objectives.map((o, k) => { const ok = shown.has(k + 1), at = ok ? -1 : steps.findIndex((x) => x.kind === "block" && x.block.objectives.includes(k + 1));
           return `<li class="${ok ? "ok" : ""}"><span class="ls-ob">${ok ? "✓" : k + 1}</span>${inline(o)}<small>${ok ? "Shown in your answers" : at >= 0 ? `Not shown yet · <a href="${href(at)}">Revisit this concept</a>` : "Not shown yet"}</small></li>`; }).join("")}</ul></section>` : ""}
+        ${again.length ? `<section class="ls-card ls-again"><h2>${ic("target")} Try these again</h2><p>You missed ${again.length === 1 ? "this one" : "these"} earlier in the lesson. Having another go now, after a short gap, is one of the best ways to make it stick.</p>${again.map((it) => `<div class="ls-q">${qHtml(it, { confidence: true })}</div>`).join("")}</section>` : ""}
         ${(() => { const b = buildsOnHtml(id); return b && b.includes("review first") ? `<section class="ls-card"><h2>Worth revisiting first</h2><p>This lesson builds on these. Your answers there suggest a quick review would help.</p>${b}</section>` : ""; })()}
         <div class="ls-tools">${S.done[id] ? "" : `<button type="button" class="btn btn-light lg" data-done>Complete lesson · +${XP.lesson} XP</button>`}${nextL ? `<a class="btn btn-ghost lg" href="${href(0).replace(id, nextL.id)}">Next lesson: ${esc(nextL.title)}</a>` : ""}<a class="ls-tool" href="#/lesson/${id}?notes" data-lview="notes">${ic("notes")} Read as notes</a></div>`;
       primary = "";
@@ -1877,11 +1924,12 @@ export function mountCourse(root, cfg) {
         <ol class="ls-prog" aria-label="Lesson steps">${steps.map((x, k) => `<li class="${k < n ? "done" : k === n ? "here" : ""}"><a href="${href(k)}" tabindex="${k <= (S.step[id] || 0) ? 0 : -1}" aria-label="Step ${k + 1} of ${steps.length}${k === n ? "" : k <= (S.step[id] || 0) ? ", reached" : ", not reached yet"}"${k === n ? ' aria-current="step"' : ""}></a></li>`).join("")}</ol>
         <span class="ls-count" aria-hidden="true">${n + 1}/${steps.length}</span>
         <a class="ls-close" href="#/lesson/${id}?notes" data-lview="notes" aria-label="Leave step-by-step and read as notes" title="Read as notes">${ic("notes")}</a></header>
-      <div class="ls-body">${body}</div>
+      <div class="ls-body">${globalThis.speechSynthesis ? `<button type="button" class="ls-tool ls-listen" data-listen aria-pressed="false" title="Read this step aloud">${ic("listen")} Listen</button>` : ""}${body}</div>
       ${primary ? `<footer class="ls-foot"><a class="btn btn-light lg ls-go${needsAnswer ? " off" : ""}" href="${href(n + 1)}" ${needsAnswer ? 'aria-disabled="true" aria-describedby="ls-why"' : ""}>${esc(primary)}</a><p class="ls-why" id="ls-why" aria-live="polite">${needsAnswer ? `Answer ${needsAnswer === 1 ? "the question" : "each question"} to continue` : ""}</p></footer>` : ""}
     </article>`;
     root.classList.add("co-stepmode");
     hydrateDiagrams(main); mountIxSlots(main); glassIcons(main, cfg.site).catch(() => {});
+    wireTerms(main, N); wireListen(main);
     // Continue unlocks once every question on the step has an answer (right or wrong: the feedback teaches)
     const answered = new Set(), go_ = main.querySelector(".ls-go");
     const pits = s.kind === "block" ? s.block.parts.filter((p) => p.t === "pit").map((p) => p.x) : [];
@@ -3261,7 +3309,7 @@ export function mountCourse(root, cfg) {
     const moved = location.hash !== routedHash;
     if (moved) { endTries(); routedHash = location.hash; labLeave(labTries); }
     unmountIx();
-    lt.stop();
+    lt.stop(); stopSpeech();
     lessonRail = null; readStop?.(); routeStop?.(); routeStop = null;
     // a dialog belongs to the view it opened on (the lesson-complete summary, a celebration, flashcards): moving to
     // another place by link, Back or the search closes it, so it never sits over the next page

@@ -41,6 +41,8 @@ export function templateProblems(L, { ixIds } = {}) {
     const teach = B.parts.filter((p) => p.t === "p" || p.t === "ul").map((p) => p.x || (p.items || []).join(" ")).join(" ");
     warn(words(teach) <= 260, `${name} teaches ${words(teach)} words: over about 250, split it or move detail to MORE:`);
     warn(words(teach) >= 40, `${name} teaches only ${words(teach)} words`);
+    // a worked example and a problem like it: the block's check after an X: applies the method (level 2)
+    if (B.parts.some((p) => p.t === "ex") && B.checks[0]) warn((B.checks[0].d || 2) >= 2, `${name} has a worked example, but its check is level 1: make it a level 2 problem using the same method`);
   });
   fail(blocks.some((B) => B.hook), "no HOOK: line: at least one block opens with a prediction or question");
   warn(blocks.filter((B) => B.hook).length >= Math.ceil(blocks.length / 2), "fewer than half the blocks open with a HOOK:");
@@ -65,6 +67,10 @@ export function templateProblems(L, { ixIds } = {}) {
   fail(L.cards.length >= 4, `${L.cards.length} flashcards (Q:): at least 4`);
   for (const [q, a] of L.cards) fail(words(plain(a)) <= 40, `flashcard "${plain(q).slice(0, 40)}": answer over 40 words`);
   fail(new Set(L.cards.map(([q]) => plain(q).toLowerCase())).size === L.cards.length, "two flashcards ask the same question");
+
+  // key terms, bold where first taught, so the app can show each one's definition when it's tapped
+  const bolds = new Set([...L.blocks.map((b) => [b.x, ...(b.items || [])].join(" ")).join(" ").matchAll(/\*\*([^*]+)\*\*/g)].map((m) => m[1].trim().toLowerCase()));
+  for (const [t] of L.terms) { const k = plain(t).trim().toLowerCase(); warn(bolds.has(k) || bolds.has(`${k}s`), `key term "${plain(t)}" isn't in bold, spelled the same, where it's taught (so it can't be tapped for its definition)`); }
 
   // diagrams: the content standard asks for three distinct ones where the topic is a structure, process or mechanism
   const dg = new Set(L.blocks.filter((b) => ["dg", "dia", "dneed"].includes(b.t)).map((b) => b.id || b.x || JSON.stringify(b))).size + L.needs.length;

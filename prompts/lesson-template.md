@@ -92,11 +92,15 @@ SRC: <citation> | <kind> | <year> | <https link>
   the block then resolves ("If a cell doubled in width, would its surface keep up with what is inside it?"). Not a
   rhetorical question, and not "Have you ever wondered…".
 - **Teaching** (`P:` and `-` bullets): about 60 to 250 words a block. Start concrete (an example, a case, a number),
-  then the general idea. Define every term the first time, in bold. Short sentences. One idea per paragraph.
+  then the general idea. Short sentences. One idea per paragraph.
+- **Key terms in bold, spelled exactly as in their `T:` line**, the first time each is used (`**nucleoid**` for
+  `T: Nucleoid | …`). In the app, a learner taps a bold key term to see its definition in place.
 - **`K:`** in every block: the one sentence the learner must keep. It should still make sense on its own in a
   revision list.
 - **`X:`** for every method, calculation, process or application: as many `> ` steps as the solution really has, each
-  checkable on its own, the last one giving the answer. Use real, correct numbers.
+  checkable on its own, the last one giving the answer. Use real, correct numbers. **Pair it with a problem:** the
+  block's check straight after a worked example is a level 2 question that uses the same method on new numbers or a
+  new case (a worked example followed by a similar problem teaches far better than either alone).
 - **`!:`** at least two in the lesson, each in the block it belongs to: the mistake real learners make, then the
   correction. Take them from the brief or exam reports, not imagination.
 - **Diagrams**: where the idea is a structure, process, mechanism, cycle, graph or comparison, put one in the block it
@@ -174,7 +178,8 @@ The checker fails a lesson on any of these, so check them yourself first:
 
 - [ ] Lead's first sentence answers "what is it?" in under 160 characters; no "This lesson".
 - [ ] 2–6 objectives; 2–7 blocks; every block tagged `@n`; every objective taught by a block.
-- [ ] Every block has a `K:` and one check question (level 1 or 2) inside it.
+- [ ] Every block has a `K:` and one check question (level 1 or 2) inside it; after an `X:`, that check is level 2.
+- [ ] Every `T:` term appears in bold, spelled the same, where it's first taught.
 - [ ] At least one `HOOK:` (aim for half the blocks), one `ALT:`, two `!:`.
 - [ ] Every objective has a level 2 question; questions at levels 1, 2 and 3; every question tagged `@n`.
 - [ ] Every wrong option has ` :: ` and its reason; the right answer isn't conspicuously the longest.
