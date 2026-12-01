@@ -18,6 +18,8 @@ import { tile, ink } from "../core/colour.js";
 import { actionCard } from "../core/action-card.js";
 import { GROUPS } from "../core/sites.js";
 import { pathOf } from "../core/site.js";
+import { choose, forget, studying } from "../core/studying.js";
+import { subjectById } from "../curriculum/subjects.js";
 import { buildGraph, KINDS, subjectQualifications, bodyQualifications, alternatives, jurisdictionsOf } from "../curriculum/graph.js";
 
 const KIND_ICON = { country: "globe", jurisdiction: "landmark", award: "award", qualification: "award", body: "badge", org: "shield", spec: "checklist", topic: "layers", subject: "book", course: "cap", site: "home", stage: "route" };
@@ -88,7 +90,7 @@ export function renderPathway(root, hash, { g, lessonTitle, crumbs }) {
   // ---------- the start page and the lists ----------
   if (view === "pathways") {
     page(null, `<header class="gx-ex-head"><h1>Start anywhere</h1><p>Pick a subject, an exam board, a country, a stage or a profession, and follow it to everything it connects to.</p>${searchHtml}</header>
-      <div class="gx-pw-body">${grid(STARTS.map(([v, t, s, i, c]) => card({ kind: "site", name: t, sub: s, icon: i, colour: c }, { href: `#/${v}`, kicker: "Start", meta: s })))}
+      <div class="gx-pw-body"><div data-study-picker></div>${grid(STARTS.map(([v, t, s, i, c]) => card({ kind: "site", name: t, sub: s, icon: i, colour: c }, { href: `#/${v}`, kicker: "Start", meta: s })))}
       ${actionCard({ kicker: "At university?", title: "Add your own course and modules", why: "Universities and their modules aren't in Gradify's registry yet. Add yours in MyGradify, and your plan and revision follow it.", actions: [{ label: "Add your course", icon: "cap", href: "/app.html#/academic/1" }], cls: "gx-pw-act" })}</div>`);
     return "Pathways";
   }
@@ -98,7 +100,9 @@ export function renderPathway(root, hash, { g, lessonTitle, crumbs }) {
     return "Subjects";
   }
   if (view === "boards") {
-    page("Exam boards", `<header class="gx-ex-head"><h1>Exam boards</h1><p>The awarding bodies in Gradify's registry, with the specifications it holds for each.</p>${searchHtml}</header><div class="gx-pw-body">${grid(list("body").map((n) => card(n, { trail: [], meta: `${n.sub} · ${g.out(n.id, "awards").length} specifications` })))}</div>`);
+    const KIND = [["exam-board", "Exam boards"], ["government", "National curricula and subject content"], ["higher-education", "Universities"], ["regulator", "Professional regulators"]];
+    const bodies = list("body").map((n) => ({ n, c: g.out(n.id, "awards").length })).filter((x) => x.c).sort((x, y) => y.c - x.c);
+    page("Exam boards", `<header class="gx-ex-head"><h1>Exam boards</h1><p>Every awarding body in Gradify's specification index, with what it publishes. Open one to choose your qualification and subject.</p>${searchHtml}</header><div class="gx-pw-body">${KIND.map(([k, h]) => sec(h, grid(bodies.filter((x) => (x.n.bkind || "exam-board") === k).map(({ n: b, c }) => card(b, { trail: [], meta: `${c} specifications` }))))).join("")}</div>`);
     return "Exam boards";
   }
   if (view === "countries") {
@@ -174,10 +178,13 @@ export function renderPathway(root, hash, { g, lessonTitle, crumbs }) {
   } else if (n.kind === "spec") {
     const bd = node(`body:${n.bodyKey}`), q = node(`qualification:${n.qualKey}`), subj = node(`subject:${n.subjectKey}`), juris = jurisdictionsOf(g, n.id), alts = alternatives(g, n.key);
     const mapped = g.out(n.id, "mapped-to")[0], course = mapped && node(mapped.to), topics = outs(n.id, "topic").map((x) => x.n);
-    const status = n.mastery ? `${n.mastery.points} points mapped to Gradify's lessons · ${mapped?.note || ""}` : n.confirmed ? "Code and version checked against the board's document · not yet mapped to lessons" : "Listed from public information · not yet checked or mapped";
+    const status = n.mastery ? `${n.mastery.points} points mapped to Gradify's lessons · ${mapped?.note || ""}` : n.cat?.sections ? `${n.cat.sections} sections from the board's published specification · ${n.cat.linked} matched to Gradify lessons` : n.confirmed ? "Code and version checked against the board's document · not yet mapped to lessons" : n.cat ? "From the board's published specification · its sections aren't listed here yet" : "Listed from public information · not yet checked or mapped";
+    const wb = n.cat?.sections ? n.cat : null, wbCourse = wb?.course || subjectById(n.subjectKey)?.courses?.[0] || null;
     body = `${head(n, `<p class="gx-pw-facts">${[bd && `<a href="${esc(hrefOf(bd, trail))}">${esc(bd.name)}</a>`, q && `<a href="${esc(hrefOf(q, trail))}">${esc(q.name)}</a>`, subj && `<a href="${esc(hrefOf(subj, trail))}">${esc(subj.name)}</a>`, ...juris.map((j) => `<a href="${esc(hrefOf(j, trail))}">${esc(j.name)}</a>`)].filter(Boolean).join(" · ")}</p><p class="gx-pw-status">${esc(status)}</p>`)}
       ${course && n.mastery ? actionCard({ kicker: "Your specification", title: `Specification Mastery for ${n.name}`, why: "Every point of the specification, and how far your own answers show you can meet it.", actions: [{ label: "Open Specification Mastery", icon: "checklist", href: `${course.page}#/spec` }, { label: "Open the course", soft: true, href: course.page }], art: false, cls: "compact gx-pw-act" }) : ""}
-      ${sec("Topics", topics.length ? grid(topics.map((t) => nav(t, { kicker: `Topic ${t.ref}`, meta: `${t.points} points · ${t.lessons.length} lessons` }))) : none("Not mapped to Gradify's lessons yet", subj ? `Gradify's ${subj.name.toLowerCase()} lessons are ready to study; this specification's points haven't been mapped to them yet.` : "", course || subj ? [{ label: `Study ${subj?.name || "the subject"}`, href: subj ? hrefOf(subj, trail) : "#/pathways", primary: true }] : []))}
+      ${specMine(n, wbCourse)}
+      ${wb ? `<section class="gx-ex-sec gx-pw-sec" data-wb-sections="${esc(wb.id)}" data-course="${esc(wbCourse || "")}"><h2>Topics and lessons</h2><p class="gx-ex-sub">Loading the topics…</p></section>` : ""}
+      ${wb ? "" : sec("Topics", topics.length ? grid(topics.map((t) => nav(t, { kicker: `Topic ${t.ref}`, meta: `${t.points} points · ${t.lessons.length} lessons` }))) : none("Not mapped to Gradify's lessons yet", subj ? `Gradify's ${subj.name.toLowerCase()} lessons are ready to study; this specification's points haven't been mapped to them yet.` : "", course || subj ? [{ label: `Study ${subj?.name || "the subject"}`, href: subj ? hrefOf(subj, trail) : "#/pathways", primary: true }] : []))}
       ${sec("Switch to another board", grid(alts.map((s) => nav(s, { trail: from, kicker: node(`body:${s.bodyKey}`)?.name || "Specification", meta: jurisdictionsOf(g, s.id).map((j) => j.name).join(", "), tag: s.mastery ? "Mapped on Gradify" : "" }))), alts.length ? "Other specifications for the same subject and qualification. They ask for different things: your progress stays with the lessons you've done, and nothing moves when you switch." : "")}
       ${n.source ? `<p class="gx-pw-honest"><a href="${esc(n.source)}" target="_blank" rel="noopener">The board's specification ↗</a></p>` : ""}`;
   } else if (n.kind === "topic") {
@@ -202,7 +209,55 @@ export function renderPathway(root, hash, { g, lessonTitle, crumbs }) {
     return n.name;
   }
   page(n.name, body);
+  if (n.kind === "spec") wireSpec(root, n, lessonTitle, new Map(g.out(n.id, "topic").map((e) => g.get(e.to)).filter(Boolean).map((t) => [t.ref, t.name])));
   return n.name;
+}
+
+// ---------- a specification as the student's home: "this is my course", its topics, the lessons for each ----------
+const courseDone = (slug) => { try { return JSON.parse(localStorage.getItem(`gradify.course.${slug}`) || "{}").done || {}; } catch { return {}; } };
+/** the "This is what I'm studying" bar (pure HTML; wireSpec makes it work) */
+export function specMine(n, course) {
+  const on = typeof localStorage !== "undefined" && studying().some((x) => x.spec === n.key);
+  return `<div class="gx-pw-mine" data-mine="${esc(n.key)}" data-course="${esc(course || "")}">${on
+    ? `<span class="gx-pw-minetag">✓ One of your courses</span><button type="button" class="gx-link" data-mine-off>Remove</button>`
+    : `<button type="button" class="btn btn-light lg" data-mine-on>This is what I'm studying</button><small>Saved on this device. Gradify then puts it first, and shows which lessons are on it.</small>`}</div>`;
+}
+/** sections grouped by their topic: "4.1.1.1" under "4.1", "B1.2" under "B1", "Topic 3" on its own (pure) */
+export function groupSections(sections) {
+  const keyOf = (ref) => { const p = ref.split("."); return p.length >= 3 ? p.slice(0, 2).join(".") : p.length === 2 ? p[0] : ref; };
+  const groups = [];
+  for (const x of sections) {
+    const k = keyOf(x.ref), last = groups.at(-1);
+    if (x.ref === k && (!last || last.key !== k)) { groups.push({ key: k, title: x.title, sections: [x] }); continue; }
+    if (last && last.key === k) last.sections.push(x); else groups.push({ key: k, title: sections.find((y) => y.ref === k)?.title || `Topic ${k}`, sections: [x] });
+  }
+  return groups;
+}
+function wireSpec(root, n, lessonTitle, topicNames = new Map()) {
+  const bar = root.querySelector?.("[data-mine]");
+  if (bar) {
+    bar.querySelector("[data-mine-on]")?.addEventListener("click", () => {
+      choose({ spec: n.key, name: n.name, board: n.bodyKey, qual: n.qualKey, level: n.level || null, subject: n.subjectKey, course: bar.dataset.course || null, cat: n.cat?.sections ? n.cat.id : null });
+      bar.outerHTML = specMine(n, bar.dataset.course); wireSpec(root, n, lessonTitle, topicNames);
+    });
+    bar.querySelector("[data-mine-off]")?.addEventListener("click", () => { forget(n.key); bar.outerHTML = specMine(n, bar.dataset.course); wireSpec(root, n, lessonTitle, topicNames); });
+  }
+  const box = root.querySelector?.("[data-wb-sections]:not([data-filled])"); if (!box || typeof fetch === "undefined") return;
+  box.dataset.filled = "1";
+  fetch(new URL(`../curriculum/catalogue/${box.dataset.wbSections}.json`, import.meta.url)).then((r) => (r.ok ? r.json() : null)).then((d) => {
+    if (!d) { box.querySelector("p").textContent = "The topics didn't load. Try again in a moment."; return; }
+    const course = d.course || box.dataset.course, done = course ? courseDone(course) : {};
+    const L = (id) => lessonTitle.get(`${course}:${id}`);
+    const all = d.sections.flatMap((x) => x.lessons.map((l) => l.id)).filter((id, i, a) => a.indexOf(id) === i && L(id));
+    const doneN = all.filter((id) => done[id]).length, next = all.find((id) => !done[id]);
+    const groups = groupSections(d.sections).map((gr) => ({ ...gr, title: topicNames.get(gr.key) || gr.title })), firstOpen = groups.findIndex((gr) => gr.sections.some((x) => x.lessons.some((l) => L(l.id) && !done[l.id])));
+    const row = (x) => { const ls = x.lessons.filter((l) => L(l.id));
+      return `<li><span class="gx-pw-ref">${esc(x.ref)}</span><div><b>${esc(x.title)}</b>${ls.length ? `<span class="gx-pw-ls">${ls.map((l) => `<a href="${esc(L(l.id).href)}"${done[l.id] ? ' class="done"' : ""}>${done[l.id] ? "✓ " : ""}${esc(L(l.id).title)}</a>`).join("")}</span>` : `<small>No Gradify lesson for this yet</small>`}</div></li>`; };
+    box.innerHTML = `<h2>Topics and lessons</h2>
+      ${all.length ? `<div class="gx-pw-progress"><div><b>${doneN} of ${all.length}</b> lessons done</div><span class="gx-pw-bar"><i style="width:${Math.round((doneN / all.length) * 100)}%"></i></span>${next ? `<a class="btn btn-light lg" href="${esc(L(next).href)}">${doneN ? "Continue" : "Start"}: ${esc(L(next).title)}</a>` : `<span>Every matched lesson done ✓</span>`}</div>` : ""}
+      ${groups.map((gr, i) => `<details class="gx-pw-topic"${i === (firstOpen < 0 ? 0 : firstOpen) ? " open" : ""}><summary><span class="gx-pw-ref">${esc(gr.key)}</span> ${esc(gr.title)} <small>${gr.sections.filter((x) => x.lessons.some((l) => L(l.id))).length}/${gr.sections.length}</small></summary><ol class="gx-pw-secs">${gr.sections.map(row).join("")}</ol></details>`).join("")}
+      <p class="gx-pw-honest">Section numbers and headings are from the board's published specification. The lessons were matched to each section automatically from its wording and haven't been checked by a teacher yet: use the board's own document as the final word.</p>`;
+  }).catch(() => { box.querySelector("p").textContent = "The topics didn't load. Try again in a moment."; });
 }
 
 /** pathway hits for Explore's own search box: subjects, boards, qualifications, countries and professional bodies */

@@ -3235,3 +3235,12 @@ mark.cx-hl.cx-flash { animation: cx-flash 1.8s ease; }
 .cx-donestep > span { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: rgba(var(--ink-rgb), .06); } .cx-donestep > span .co-ic { width: 17px; height: 17px; }
 .cx-donestep p { flex: 1; min-width: 160px; margin: 0; display: grid; } .cx-donestep small { color: var(--mute); }
 .cx-donestep .gx-link { flex-basis: 100%; text-align: right; font-size: 13px; }
+
+/* the student's own specification (course.js mineChip, paintFit) */
+.co-mine { text-decoration: none; color: inherit; }
+.co-mine.off { border-style: dashed; }
+.co-specfit { display: flex; gap: 8px; align-items: flex-start; margin: 12px 0 0; padding: 10px 14px; border-radius: 12px; background: rgba(106, 168, 79, .12); font-size: 14.5px; line-height: 1.5; max-width: 70ch; }
+.co-specfit.off { background: rgba(230, 145, 56, .14); }
+.co-specfit .co-ic { width: 18px; height: 18px; flex: none; margin-top: 2px; }
+.co-specfit[hidden] { display: none; }
+.co-herogo + .co-mine, .cx-herol > .co-mine { margin: 10px 0 4px; display: inline-flex; width: fit-content; }

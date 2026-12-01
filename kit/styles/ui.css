@@ -393,6 +393,25 @@ html[data-motion="reduce"] :is(.gx-toast, .gx-layer, .gx-dialog, .gx-panel, .gx-
 .gx-pw-lessons a { display: grid; gap: 2px; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line); text-decoration: none; color: inherit; background: rgba(var(--ink-rgb), .03); }
 .gx-pw-lessons a:hover { background: rgba(var(--ink-rgb), .06); }
 .gx-pw-lessons small { color: var(--mute); }
+/* a specification as the student's home (kit/ui/pathways.js wireSpec): mine, progress, topics → sections → lessons */
+.gx-pw-mine { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 14px 0 6px; }
+.gx-pw-mine small { color: var(--mute); font-size: 13.5px; flex: 1 1 220px; }
+.gx-pw-minetag { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: rgba(106, 168, 79, .16); font-weight: 700; }
+.gx-pw-progress { display: grid; gap: 10px; padding: 16px; border-radius: 16px; border: 1.5px solid var(--line-strong, var(--line)); margin: 0 0 14px; }
+.gx-pw-progress .btn { justify-self: start; max-width: 100%; white-space: normal; text-align: left; }
+.gx-pw-bar { display: block; height: 8px; border-radius: 99px; background: rgba(var(--ink-rgb), .1); overflow: hidden; }
+.gx-pw-bar i { display: block; height: 100%; background: var(--a, #4641ff); border-radius: inherit; }
+.gx-pw-topic { border: 1px solid var(--line); border-radius: 14px; margin: 0 0 8px; background: rgba(var(--ink-rgb), .02); }
+.gx-pw-topic > summary { cursor: pointer; padding: 12px 14px; font-weight: 700; display: flex; gap: 8px; align-items: baseline; min-height: 44px; }
+.gx-pw-topic > summary small { margin-left: auto; color: var(--mute); font-weight: 500; }
+.gx-pw-secs { list-style: none; margin: 0; padding: 0 14px 10px; display: grid; gap: 10px; }
+.gx-pw-secs li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 8px; padding-top: 10px; border-top: 1px solid var(--line); }
+.gx-pw-secs small { color: var(--mute); }
+.gx-pw-ref { font: 600 12.5px var(--mono, ui-monospace, monospace); color: var(--mute); overflow-wrap: anywhere; }
+.gx-pw-ls { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.gx-pw-ls a { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 12px; border-radius: 10px; border: 1px solid var(--line); text-decoration: none; color: inherit; font-size: 14px; }
+.gx-pw-ls a:hover { border-color: var(--a); }
+.gx-pw-ls a.done { background: rgba(106, 168, 79, .14); border-color: transparent; }
 .gx-pw-results { margin-top: 12px; }
 .gx-pw-hits { margin-bottom: 10px; }
 /* breadcrumbs collapse on a phone: Gradify, then the last two steps */

@@ -7,6 +7,8 @@ import { actionCard } from "../../kit/core/action-card.js";
 import { LANDINGS } from "./tools.mjs";
 import { QUALIFICATIONS, COURSES, STATUS, SYSTEMS } from "../../kit/curriculum/coverage.js";
 import { readFileSync } from "node:fs";
+import { BOARDS as WB_BOARDS, QUALS as WB_QUALS, SPEC_ROWS } from "../../kit/curriculum/catalogue.js";
+import { LEVELS } from "../../kit/curriculum/levels.js";
 
 const U = "2026-11-23";
 const stats = JSON.parse(readFileSync(new URL("../../kit/api/v1/stats.json", import.meta.url), "utf8"));
@@ -41,7 +43,16 @@ function examBoards() {
     description: "Which qualifications Gradify's free courses are written for (GCSE, A level, degree, SQE, NMC, GPhC, MLA), how strong each claim is, and the exam boards to check against.",
     crumbs: [["Exam boards", "exam-boards/"]],
     body: `<h1>Exam boards and qualifications</h1><p class="answer">Gradify's courses say honestly how closely they match each qualification: <b>verified</b> (checked outcome by outcome against the official specification), <b>mapped</b>, <b>aligned</b> (written with it in mind) or Gradify's own curriculum. None is yet verified against an exam board's specification, so always check your own board's spec, for example with the <a href="/tools/syllabus-checker/">syllabus coverage checker</a>.</p>
-    <h2>The exam boards and regulators</h2><div class="scroll"><table><thead><tr><th>Where</th><th>Boards and regulators</th></tr></thead><tbody>${SYSTEMS.map((s) => `<tr><th scope="row">${esc(s.system)}</th><td>${esc(s.bodies.join(", "))}</td></tr>`).join("")}</tbody></table></div>
+    <div data-study-picker><p><a href="/explore.html#/pathways">Find your exact specification by level, subject and exam board</a></p></div>
+    ${(() => {
+      // every body in the specification index, by kind, each with what it publishes and a link to its live page
+      const KIND = [["exam-board", "Exam boards"], ["government", "National curricula and subject content"], ["higher-education", "University subject benchmarks"], ["regulator", "Professional regulators"]];
+      const qualsOf = (b) => [...new Set(SPEC_ROWS.filter((r) => r[1] === b.key).map((r) => WB_QUALS.find((q) => q.key === r[2])?.name).filter(Boolean))];
+      return `<h2>Every exam board and awarding body</h2><p>${SPEC_ROWS.length.toLocaleString("en-GB")} specifications from ${WB_BOARDS.length} bodies, each with its official page. Open one to see its qualifications and subjects.</p>
+        ${KIND.map(([k, h]) => { const list = WB_BOARDS.filter((b) => b.kind === k); return list.length ? `<h3>${esc(h)}</h3><ul class="cards">${list.map((b) => `<li><a href="/explore.html#/body/${esc(b.key)}"><b>${esc(b.name)}</b></a> <span class="small">${b.specs} specifications · ${esc(qualsOf(b).slice(0, 6).join(", "))}${qualsOf(b).length > 6 ? "…" : ""}</span></li>`).join("")}</ul>` : ""; }).join("")}
+        <h2>By level</h2><ul class="cards">${LEVELS.map((l) => `<li><b>${esc(l.name)}</b> <span class="small">${esc(l.sub)} · ${SPEC_ROWS.filter((r) => WB_QUALS.find((q) => q.key === r[2])?.level === l.key).length} specifications</span></li>`).join("")}</ul>`;
+    })()}
+    <h2>The exam boards and regulators, by nation</h2><div class="scroll"><table><thead><tr><th>Where</th><th>Boards and regulators</th></tr></thead><tbody>${SYSTEMS.map((s) => `<tr><th scope="row">${esc(s.system)}</th><td>${esc(s.bodies.join(", "))}</td></tr>`).join("")}</tbody></table></div>
     ${Object.entries(byQ).map(([q, list]) => `<h2>${esc(QUALIFICATIONS[q]?.name || q)}</h2><p class="small">${esc(QUALIFICATIONS[q]?.level || "")}${QUALIFICATIONS[q]?.body ? ` · ${esc(QUALIFICATIONS[q].body)}` : ""}</p><ul>${list.map((x) => `<li><a href="/topics/${x.slug}/">${esc(name(x.slug))}</a>: ${esc(STATUS[x.status].name)}${x.note ? `. <small>${esc(x.note)}</small>` : ""}</li>`).join("")}</ul>`).join("")}
     <h2>What do the levels mean?</h2><ul>${Object.values(STATUS).map((s) => `<li><b>${esc(s.name)}</b>: ${esc(s.line)}</li>`).join("")}</ul>
     <p>More on how lessons are checked: <a href="/quality.html">quality and coverage</a>.</p>
