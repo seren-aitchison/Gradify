@@ -130,6 +130,13 @@ export function mountGlobalNav({ site = null, button = null } = {}) {
     button.prepend(b);
   }
   shortcuts([{ keys: "g h", label: site ? `${site} home` : "Gradify home", group: "Go to", run: () => { location.href = site ? "./" : "/"; } }]);
+  // the keyboard way to do what drag and drop does, listed so it can be found (handled by each list itself: these
+  // entries only show on the ? sheet and never take the keys)
+  shortcuts([
+    { keys: "alt+ArrowUp", label: "Move the focused item up (pins, folders, calendar sessions)", group: "Organising", when: () => false, show: true, run: () => {} },
+    { keys: "alt+ArrowDown", label: "Move the focused item down", group: "Organising", when: () => false, show: true, run: () => {} },
+    { keys: "Escape", label: "Close a tooltip, menu or dialog", group: "General", when: () => false, show: true, run: () => {} },
+  ]);
   return pal;
 }
 

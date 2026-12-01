@@ -24,11 +24,15 @@ export const ORG = {
 // Guides, tools, comparisons and checklists name terms that have their own pages (the study-technique glossary and
 // the hand-written key terms in term-extras.mjs) without linking them. Up to 8 per page, in the order first mentioned;
 // single words too generic to link safely ("capacity", "gradient") are left out.
-const GENERIC = new Set(["capacity", "tolerance", "saturation", "inference", "gradient", "autonomy", "sensitivity", "delegation", "heuristic", "thesis", "discourse", "hypothesis", "buffer", "adaptation", "displacement", "specificity", "compensation", "insight", "syntax", "assent", "diversification", "correlation", "hormone", "incidence", "prevalence", "anchoring", "screening", "stressor", "adherence", "schema", "niche", "patent", "gearing", "prejudice", "copyright", "ecosystem", "hydrolysis"]);
+const GENERIC = new Set(["capacity", "tolerance", "saturation", "inference", "gradient", "autonomy", "sensitivity", "delegation", "heuristic", "thesis", "discourse", "hypothesis", "buffer", "adaptation", "displacement", "specificity", "compensation", "insight", "syntax", "assent", "diversification", "correlation", "hormone", "incidence", "prevalence", "anchoring", "screening", "stressor", "adherence", "schema", "niche", "patent", "gearing", "prejudice", "copyright", "ecosystem", "hydrolysis", "abstract", "accountability", "bias", "habit", "canon", "emergence", "impairment", "incorporation", "ice", "mania", "biome", "appraisal", "anonymity", "deception", "debrief", "smart", "randomisation", "bibliography", "hazard", "gratitude", "flourishing", "replicability", "generalisability", "stereotype", "weathering", "catalyst", "biodiversity", "delirium", "urbanisation", "troponin", "annuity", "goodwill", "handover", "hegemony", "isotope", "stigma", "collectivism", "habituation", "positivism", "phenomenology", "executor", "ligand", "metadata", "parallelism", "satire", "simile", "subtext", "tangent", "reflexivity", "individualism", "ethnocentrism", "biosecurity"]);
 const LINKABLE = (() => {
   const out = [];
   try { for (const d of readdirSync(new URL("../../glossary/", import.meta.url))) if (!d.includes(".")) out.push({ href: `glossary/${d}/`, name: d.replace(/-/g, " ") }); } catch { /* first build */ }
-  for (const slug of Object.keys(TERM_EXTRAS)) if (!GENERIC.has(slug)) out.push({ href: `terms/${slug}/`, name: slug === "egfr" ? "eGFR" : slug === "p-value" ? "p-value" : slug.replace(/-/g, " ") });
+  for (const slug of Object.keys(TERM_EXTRAS)) if (!GENERIC.has(slug)) {
+    // keep an acronym's capitals ("PICO", "HbA1c") when the page title names the term exactly
+    const plain = slug.replace(/-/g, " "), head = TERM_EXTRAS[slug].title.split(":")[0].replace(/\s*\([^)]*\)/g, "").trim();
+    out.push({ href: `terms/${slug}/`, name: slug === "egfr" ? "eGFR" : slug === "p-value" ? "p-value" : head.toLowerCase() === plain && /[A-Z]{2}/.test(head) ? head : plain });
+  }
   return out.sort((a, b) => b.name.length - a.name.length);
 })();
 export function keyTermLinks(path, body) {
@@ -41,7 +45,7 @@ export function keyTermLinks(path, body) {
     if (i >= 0) found.push({ ...t, i });
   }
   const pick = found.sort((a, b) => a.i - b.i).slice(0, 8);
-  return pick.length ? `<section class="related" aria-label="Key terms on this page"><h2>Key terms on this page</h2><ul class="cards">${pick.map((t) => `<li><a href="/${t.href}">${esc(t.name.replace(/(^|\s)([a-z])/g, (m, s2, l) => s2 + l.toUpperCase()).replace(/^P-value$/, "p-value").replace(/^EGFR$/, "eGFR"))}</a></li>`).join("")}</ul></section>` : "";
+  return pick.length ? `<section class="related" aria-label="Key terms on this page"><h2>Key terms on this page</h2><ul class="cards">${pick.map((t) => `<li><a href="/${t.href}">${esc((/[A-Z]{2}/.test(t.name) ? t.name : t.name.replace(/(^|\s)([a-z])/g, (m, s2, l) => s2 + l.toUpperCase()).replace(/^P-value$/, "p-value").replace(/^EGFR$/, "eGFR")))}</a></li>`).join("")}</ul></section>` : "";
 }
 
 /** "12 November 2026" from "2026-11-12" */

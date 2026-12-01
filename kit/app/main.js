@@ -66,12 +66,13 @@ import { mountAppNav, allScreens, appActions } from "./app-nav.js";
 import { mountQuickDock, startTimer } from "../ui/quick-dock.js";
 import { openModal } from "../ui/overlay.js";
 import { mountQuickKeys, setPageOps, deferredDelete, undoable, download, cardsCsv, fileName, mountMultiSelect, stopMultiSelect, saveMany, sendOrKeep, renameInPlace } from "../ui/quick-actions.js";
-import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED } from "../data/learner-state.js";
+import { attachAccount, exportState, list as stateList, batch as stateBatch, SYNCED, subscribe as subscribeState } from "../data/learner-state.js";
 import { renderCollections, tagDialog } from "./collections-view.js";
 import { segmentedHtml, wireSegmented } from "../ui/disclosure.js";
 import { mountPathwayBar, pathwaysPanel, clearPathways, bindPathways } from "../ui/workflow.js";
 import { clearSearchMemory } from "../search/memory.js";
 import { mountInbox, clearInbox, saveInboxSettings, inboxSettings } from "../ui/inbox.js";
+import { mountTips } from "../ui/tips.js";
 import { feedInbox, watchSync, inboxActions } from "./inbox-feed.js";
 import { encodeTest } from "../assess/target-test.js";
 import { clearDrafts, autosave, validate, conditional, wireTimeShortcuts, wireDateShortcuts, templates, valuesOf, combobox, chipSelect, nextQuarter, addMinutes, DURATIONS } from "../ui/forms.js";
@@ -84,6 +85,8 @@ import { mountResourceActions } from "../ui/resource-actions.js";
 import { mistakes, mistakesByLesson, forget, retitle } from "../data/links.js";
 import { resource, rid as makeRid } from "../core/resource.js";
 import { logEvent, history as activity } from "../ui/history.js";
+import { pickUp, switchTo, workspace } from "../ui/workspace.js";
+import { thisDevice } from "../ui/responsive.js";
 import { continueItems, continueHtml } from "./continue-view.js";
 import { myCourses } from "../ui/global-nav.js";
 import { renderHistory } from "./history-view.js";
@@ -179,10 +182,37 @@ function markLocks() {
 const appNav = mountAppNav({ sections: SECTIONS, settings: SETTINGS, screenOf, sectionOf, icon, haptic, appName: SITE || "Gradify", afterPaint: () => markLocks(), advanced: ADVANCED, store: async () => store });
 // the floating quick tools: a timer that keeps running between screens, a quick note, capture and search
 mountQuickDock({ app: location.pathname, store: async () => store });
+// "From your phone" on Today: the workspace tab opens at the same point on the page it was at on the other device
+// and when the other device's tabs arrive after Today has drawn (the first sync after opening), Today shows them. Only
+// that tile changes, in place and at once: nothing waits on data, so it can't land on a screen opened meanwhile
+let todayAway = null, todayBlocks = null;
+// what "Pick up where you left off" is made from; blocks: today's plan, which Today has already loaded
+const contInputs = (blocks) => ({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), away: (todayAway = awayNow()), here: thisDevice(),
+  session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks });
+const awayKey = (t) => (t ? `${t.href}|${t.at}` : "");
+// only with an account: another device's tabs can only come from one, and a signed-out browser may still hold the
+// last account's record, which isn't the next person's to see
+const awayNow = () => (store?.mode === "cloud" ? pickUp() : null);
+subscribeState((kinds) => {
+  if (kinds && !kinds.includes("tab")) return;
+  if (awayKey(awayNow()) === awayKey(todayAway)) return;
+  const slot = view.querySelector(".today .ct-slot");
+  if (!slot || !todayBlocks) return;   // Today isn't drawn (yet): its next drawing picks the tab up
+  // the whole list again, from the same inputs as Today's own drawing, so one place is never offered twice and a
+  // tile the other device's had stood in for comes back when it goes
+  slot.innerHTML = continueHtml(continueItems(contInputs(todayBlocks)), { appPath: location.pathname });
+});
+document.addEventListener("click", (e) => {
+  const a = e.target.closest?.("a.ct-tile[data-ws]"); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+  const tab = workspace().tabs.find((t) => t.id === a.dataset.ws); if (!tab) return;
+  e.preventDefault(); switchTo(tab);
+});
 // pathways (kit/ui/workflow.js): the live one on one line at the bottom, here as on every course page
 mountPathwayBar({ store: async () => store });
 // the notification centre (kit/ui/inbox.js): a bell beside the sync status, with what's worth knowing and what to do
 mountInbox(document.querySelector(".gx-sync") || document.querySelector(".lo-searchbtn"));
+// every hint written as title="…" becomes a tooltip that shows on keyboard focus too, stays while hovered and Escape hides
+mountTips();
 watchSync();
 inboxActions({ store: { listBlocks: (...a) => store.listBlocks(...a), saveBlock: (b) => store.saveBlock(b) }, rerender: () => rerender(), onDone: (b) => blockDone(b) });
 mountQuickKeys({ app: location.pathname, store: async () => store });
@@ -211,7 +241,8 @@ function tabify(name) {
   const bar = document.querySelector(".app-nav");
   const tabs = SECTION_TABS[name], root = view.querySelector(":scope > section") || view;
   const label = screenLabel(name);
-  if (!tabs) { if (bar) bar.innerHTML = label ? `<span class="tab-title">${esc(label)}</span>` : ""; return; }
+  // no tabs on this screen: just its name, and no longer a tablist (a tablist with no tabs misleads screen readers)
+  if (!tabs) { if (bar) { bar.removeAttribute("role"); bar.innerHTML = label ? `<span class="tab-title">${esc(label)}</span>` : ""; } return; }
   const ids = tabs.map(([id]) => id);
   const paneOf = (el) => {
     if (el.dataset.pane && ids.includes(el.dataset.pane)) return el.dataset.pane;
@@ -276,6 +307,9 @@ function decorate(root) {
   boxes.forEach((el, i) => { el.style.setProperty("--i", Math.min(i, 14)); el.classList.add("flow"); });
 }
 
+// each opening of a screen has a number: one that finishes after another has started (its data was slow, and the
+// learner moved on) doesn't put its error, tabs or arrival over the screen that's showing now
+let routeSeq = 0;
 async function route() {
   // #/name/arg/…: each view gets its first argument, and any further parts of the route (#/goal/edit/<id>)
   // a query after the route (#/new?x=1) is not part of it
@@ -288,8 +322,10 @@ async function route() {
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
+  const seq = ++routeSeq;
   view.innerHTML = '<div class="loading" aria-busy="true"></div>';
-  try { await (routes[name] || renderToday)(arg, more); } catch (e) { console.error(e); view.innerHTML = `<div class="panel glass"><h3>Something went wrong</h3><p class="sub">${esc(e.message)}</p></div>`; }
+  try { await (routes[name] || renderToday)(arg, more); } catch (e) { console.error(e); if (seq === routeSeq) view.innerHTML = `<div class="panel glass"><h3>Something went wrong</h3><p class="sub">${esc(e.message)}</p></div>`; }
+  if (seq !== routeSeq) return;
   decorate(view);
   tabify(name);
   appNav.arrived(name);
@@ -543,7 +579,7 @@ async function renderNew(arg) {
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them.</span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
       ${needsSetup(profile) ? "" : `<p class="sub new-ctx">${icon("book")}<span>For <b>${esc(subjectOf(profile.site || s.n))}</b>${profile.level ? ` · ${esc((ONB_LEVELS.find(([v]) => v === profile.level) || [, ""])[1])}` : ""}: the questions are pitched to it. <a href="#/account">Change</a></span></p>`}
-      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.txt,.md,application/pdf,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b>Drop a PDF here or choose a file</b><em>PDF, .txt or .md · one lecture or topic works best</em></span></label>
+      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.txt,.md,application/pdf,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a PDF here or choose a file</span><span class="dz-touch">Choose a PDF or a text file</span></b><em>PDF, .txt or .md · one lecture or topic works best</em></span></label>
       <label class="sr-only" for="text">Or paste your notes</label>
       <textarea id="text" name="text" rows="8" placeholder="…or paste your notes here"></textarea>
       <label class="title-field"><span>Title</span><input id="title" name="title" placeholder="e.g. Cardiac cycle, lecture 4" maxlength="120"></label>
@@ -957,6 +993,9 @@ async function renderStudy(arg) {
   const topicKey = arg?.startsWith("t:") ? decodeURIComponent(arg.slice(2)) : null;
   // #/study/kb:<rem id>|<mode>: cards from Gradify Notes (kit/notes/kb/view-study.js studyQueue)
   const kbSpec = arg?.startsWith("kb:") ? decodeURIComponent(arg.slice(3)) : null;
+  // #/study/min:<n>: a micro-session, the due cards that fit in n minutes (2, 5, 10…), for when there's only a moment
+  const minSpec = arg?.startsWith("min:") ? Math.max(1, Math.min(60, Number(arg.slice(4)) || 5)) : null;
+  if (minSpec) arg = null;
   const deckId = kbSpec ? null : topicKey ? topicKey.split("|")[0] : arg;
   // Free: 5 flashcard sets in all (kit/data/limits.js), once Pro is on sale
   const { gate, lockedHtml } = await import("../data/limits.js");
@@ -975,7 +1014,8 @@ async function renderStudy(arg) {
     practice = !queue.length && deckId;
     if (practice) queue = [...all].sort(() => Math.random() - 0.5);
   }
-  const cap = Math.max(10, Math.round(((profile.daily_minutes || 20) * 60) / SEC_PER_CARD));
+  // a session fits the learner's daily time, or the few minutes they chose (a micro-session: at least 3 cards)
+  const cap = minSpec ? Math.max(3, Math.round((minSpec * 60) / SEC_PER_CARD)) : Math.max(10, Math.round(((profile.daily_minutes || 20) * 60) / SEC_PER_CARD));
   // Intelligence 3.0 card order (kit/intel/order.js): fading and important cards first, foundations before what
   // builds on them, sure-but-wrong cards early, new cards capped, topics interleaved, fitted to the learner's minutes.
   // Practice and topic sessions keep their own order.
@@ -984,8 +1024,10 @@ async function renderStudy(arg) {
     try {
       const reviews = await store.listReviews(400), concepts = learnerMemory({ cards: all, reviews, examDate: profile.exam_date || null });
       const edges = usable(weightedGraph({ noteEdges: dependencyGraph(all), concepts }));
-      queue = orderCards(queue, { concepts, edges, reviews, examDate: profile.exam_date || null, minutes: profile.daily_minutes || 20 }).queue;
-      ordered = true;
+      const fitted = orderCards(queue, { concepts, edges, reviews, examDate: profile.exam_date || null, minutes: minSpec || profile.daily_minutes || 20 }).queue;
+      // a slow learner's two minutes can fit no card by the estimate: then it's still the due cards, a few of them,
+      // not "all caught up"
+      if (fitted.length) { queue = fitted; ordered = true; }
     } catch (e) { console.warn("Card ordering fell back to due date", e); }
   }
   // image occlusion cards from Gradify Notes show their image
@@ -1053,7 +1095,7 @@ async function renderStudy(arg) {
     if (!practice) {
       if (reschedule) await store.updateCard(c.id, next);
       await store.addReview({ card_id: c.id, rating: r, interval_days: next.interval_days ?? null, ms: Date.now() - t0, confidence: sure, mode: reschedule ? "scheduled" : "practice" });
-      if (r === "again" && !again.includes(c.id)) { again.push(c.id); queue.push({ ...c, ...next }); }
+      if (r === "again" && !again.includes(c.id) && (!minSpec || queue.length < cap)) { again.push(c.id); queue.push({ ...c, ...next }); }   // a short session stays short: the rest come back when due
     }
     i++; shown = false; sure = null; attempt = ""; grade = null; t0 = Date.now();
     if (i >= queue.length) return finish();
@@ -1069,23 +1111,24 @@ async function renderStudy(arg) {
     record(store, { event: "session_finished", site: profile.site, concept: topicKey, detail: { answered, ...results } });
     globalThis.gradifyConsent?.event("flashcard_session_complete", { cards: answered, practice: Boolean(practice) });
     if (before) { const after = learnerMemory({ cards: await store.listCards(deckId ? { documentId: deckId } : {}), reviews: await store.listReviews(400) }); for (const e of stageEvents(before, after, profile.site)) record(store, e); }
-    // tick off today's review block in the plan
-    const blocks = await store.listBlocks(today(), today());
+    // tick off today's review block in the plan, once nothing is left due (a few minutes' session isn't the whole review)
+    const stillDue = (await store.listCards()).some((c) => isDue(c) && !c.suspended);
+    const blocks = stillDue ? [] : await store.listBlocks(today(), today());
     for (const b of blocks) if (b.auto && !b.done && /review/i.test(b.title)) await store.saveBlock({ ...b, done: true });
     profile = await store.getProfile();
     const s = await stats();
     const right = answered - results.again;
-    complete("Session complete", { sub: `${answered} ${answered === 1 ? "card" : "cards"} · +${Math.min(xp, 500)} XP` });
+    complete("Session complete", { sub: `${answered} ${answered === 1 ? "card" : "cards"}${document.documentElement.dataset.aGame === "hide" ? "" : ` · +${Math.min(xp, 500)} XP`}` });   // no points when they're hidden
     setTimeout(() => offerInstall({ reason: "Your next reviews will be ready tomorrow. Get the Gradify app for iPhone, iPad and Mac." }), 1900);
     view.innerHTML = `<section class="done-screen">
       <div class="done-burst">${icon("check")}</div>
       <h1>Session done</h1>
-      <p class="sub">${answered} ${answered === 1 ? "answer" : "answers"} · ${Math.round((right / answered) * 100)}% right first time · +${Math.min(xp, 500)} XP</p>
+      <p class="sub">${answered} ${answered === 1 ? "answer" : "answers"} · ${Math.round((right / answered) * 100)}% right first time<span class="g-pts"> · +${Math.min(xp, 500)} XP</span></p>
       <div class="deck-stats">
-        <div><b>${s.streak}</b><span>day streak ${icon("flame")}</span></div>
+        <div class="g-pts"><b>${s.streak}</b><span>day streak ${icon("flame")}</span></div>
         <div><b>${s.learned.length}</b><span>cards learned</span></div>
         <div><b>${s.due.length}</b><span>still due</span></div>
-        <div><b>Level ${levelOf(s.xp)}</b><span>${s.xp} XP</span></div>
+        <div class="g-pts"><b>Level ${levelOf(s.xp)}</b><span>${s.xp} XP</span></div>
       </div>
       <div class="rate-sum">${RATINGS.map((r) => `<span class="r-${r}"><b>${results[r]}</b>${r}</span>`).join("")}</div>
       ${topicKey ? `<div class="row-actions"><a class="btn btn-primary lg" href="#/topic/${encodeURIComponent(topicKey)}"><span>See ${esc(topicName)}'s mastery</span></a><a class="btn btn-ghost lg" href="#/today"><span>Back to Today</span></a></div>`
@@ -1146,6 +1189,27 @@ async function reviewOne(c, r, ms = null) {
   await store.logActivity({ site: profile.site, kind: "review", xp: r === "again" ? 1 : 2, detail: { cards: 1, from: "widget" } });
   logEvent({ act: "studied", href: `${location.pathname}#/study`, title: "Flashcards", kind: "flashcards", where: "Quick flashcards", n: 1, unit: "cards" });
 }
+// Micro-sessions and gentle recovery, on Today. After three or more days away, a calm welcome back that starts small
+// (no backlog to clear, no streak lost, nothing to catch up on in one go). Otherwise, when cards are due, a short
+// "Got a few minutes?" row: each choice is a review that fits that time (#/study/min:<n>), done in one tap.
+// Pure apart from the dismissed day, kept on this device.
+const WB_KEY = "gradify.welcomeback";
+export function microHtml(s, now = Date.now()) {
+  if (!s.cards.length) return "";
+  const days = Object.keys(s.byDay || {}).sort(), last = days.at(-1);
+  const away = last ? Math.floor((new Date(dayKey(now)) - new Date(last)) / DAY) : 0;
+  let dismissed = ""; try { dismissed = localStorage.getItem(WB_KEY) || ""; } catch { /* none */ }
+  const fits = (m) => Math.min(s.due.length, Math.max(3, Math.round((m * 60) / SEC_PER_CARD)));
+  if (away >= 3 && dismissed !== dayKey(now)) {
+    return `<article class="panel glass micro welcome-back" aria-labelledby="wb-h"><h2 id="wb-h">Welcome back</h2>
+      <p>Good to see you. There's nothing to catch up on in one go: each session only takes what fits, and the rest waits for another day.${s.due.length ? " A few minutes is a good start." : ""}</p>
+      <div class="row-actions">${s.due.length ? `<a class="btn btn-primary" href="#/study/min:5"><span>Start with 5 minutes</span></a>` : ""}<button type="button" class="cp-pill" data-wb-close>Just look around</button></div></article>`;
+  }
+  if (!s.due.length) return "";
+  return `<div class="micro micro-row" role="group" aria-labelledby="micro-h"><span id="micro-h" class="micro-k">Got a few minutes?</span>
+    ${[2, 5, 10].map((m) => `<a class="cp-pill" href="#/study/min:${m}">${m} min <small>${fits(m)} ${fits(m) === 1 ? "card" : "cards"}</small></a>`).join("")}</div>`;
+}
+
 function heatmap(byDay, weeks = 16) {
   const end = new Date(); const start = new Date(+end - (weeks * 7 - 1) * DAY);
   start.setDate(start.getDate() - ((start.getDay() + 6) % 7));
@@ -1225,6 +1289,7 @@ function lastLessonCtx() {
   return { coursePath: u.pathname, lesson, lessonTitle: r.title || r.course || "your last lesson", course: r.course, site: r.site, app: location.pathname, back: r.href, rid: `lesson:${u.pathname}${lesson}`, tests: encodeTest({ minutes: 5, scope: "lessons", lessons: [lesson] }) };
 }
 async function renderToday() {
+  const mine = routeSeq;   // the route() call that asked for Today (or fell back to it for an unknown route)
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
@@ -1272,12 +1337,15 @@ async function renderToday() {
   // the widget board: its data (also rebuilt for one widget's refresh: boardData) and the learner's widgets, in order
   const boardD = { m: M, s, G, L, streak: streakDays, xp: gxp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
   const boardIds = (Array.isArray(M.intel.widgets) ? M.intel.widgets : DEFAULT_WIDGETS).filter((id) => ACCESS.has("intelligence") || !INTEL_WIDGETS.has(id));
+  // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
+  if (mine !== routeSeq) return;
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
-      <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${streakDays ? ` · ${streakDays}-day streak` : ""}.` : "Nice to have you here."}</p></div>
+      <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${streakDays ? `<span class="g-pts"> · ${streakDays}-day streak</span>` : ""}.` : "Nice to have you here."}</p></div>
       ${heroArt(firstRun ? "path" : streakDays ? "streak" : "cards", { cls: "today-art" })}</div>
-    ${continueHtml(continueItems({ course: myCourses()[0] || null, hist: activity(), mistakes: mistakes(), session: (() => { try { return JSON.parse(localStorage.getItem("gradify.session")); } catch { return null; } })(), blocks: ahead.filter((b) => b.day === today()) }), { appPath: location.pathname })}
+    <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
+    ${microHtml(s)}
     ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
     <div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
@@ -1293,6 +1361,7 @@ async function renderToday() {
   contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireOffer(view);
+  view.querySelector("[data-wb-close]")?.addEventListener("click", (e) => { try { localStorage.setItem(WB_KEY, dayKey(Date.now())); } catch { /* this visit only */ } e.target.closest(".welcome-back")?.remove(); });
   wireCockpit(view, cockpitCtx);
   wirePlanner(view, M);
   wireIntel(view, M, { store, toast, rerender });

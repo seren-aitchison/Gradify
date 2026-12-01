@@ -185,10 +185,13 @@ export class CloudStore {
   async signInWithEmail(email) {
     const { error } = await this.db.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + location.pathname } });
     if (error) throw error;
+    // the funnel step between "clicked a button" and sign_up / login: an email link was sent (never the address)
+    globalThis.gradifyConsent?.event("signup_started", { method: "email" });
   }
   async signInWithGoogle() {
     const p = await authProviders();
     if (!p.google) throw Object.assign(new Error(p.checked ? "Google sign-in isn't switched on for Gradify yet. Use the email link: it takes a few seconds." : "Couldn't check Google sign-in just now. Use the email link, or try again in a moment."), { disabled: true });
+    globalThis.gradifyConsent?.event("signup_started", { method: "google" });
     const { error } = await this.db.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } });
     if (error) throw error;
   }

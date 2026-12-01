@@ -22,7 +22,7 @@ function layer({ cls, label, inner, onClose, closeOnBackdrop = true }) {
   const box = el.firstElementChild;
   box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-label", label);
   let resolve; const done = new Promise((r) => (resolve = r));
-  const inerted = [...document.body.children].filter((c) => !c.inert && !c.classList.contains("gx-layer") && !c.classList.contains("gx-toasts"));
+  const inerted = [...document.body.children].filter((c) => !c.inert && !c.classList.contains("gx-layer") && !c.classList.contains("gx-toasts") && c.id !== "gx-tip");   // the tooltip stays readable over a drawer or modal
   const close = (value = null) => {
     if (!el.isConnected) return;
     const i = stack.indexOf(api); if (i >= 0) stack.splice(i, 1);

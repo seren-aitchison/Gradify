@@ -8,6 +8,8 @@
 //                     or one finished under its pass mark in the last fortnight ("available to retry"). Opening one
 //                     and answering nothing is "not started" and isn't offered; a pass is "completed" and isn't either.
 //   Today's plan      study blocks still to do today
+//   From your phone   what the learner was last doing on another device (a lesson, notes, a question set, their
+//                     flashcards, their plan: kit/ui/workspace.js pickUp), opening at the same point on the page
 //   Notes             the last page or folder they opened in Notes
 //   Last subject      the subject they were last in, if it isn't the last lesson's
 //
@@ -41,12 +43,19 @@ const hm = (m) => `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 6
  * course: the courses' list's newest entry ({ title, href, course, site, course_pct, t }); hist: kit/ui/history.js
  * entries, newest first; session: { steps, i } or null; blocks: today's plan blocks; now: for "today".
  */
-export function continueItems({ course = null, hist = [], session = null, blocks = [], mistakes = [], limit = 6, now = Date.now() } = {}) {
+const AWAY_ICON = { lesson: "book", notes: "notes", plan: "clock", questions: "target", flashcards: "cards" };
+const ON = { phone: "phone", tablet: "tablet", computer: "computer" };
+export function continueItems({ course = null, hist = [], session = null, blocks = [], mistakes = [], away = null, here = null, limit = 6, now = Date.now() } = {}) {
   const out = [], seen = new Set();
   const add = (x) => { if (!x?.href || seen.has(x.href)) return; seen.add(x.href); out.push(x); };
   if (session && session.i < session.steps?.length) {
     const step = session.steps[session.i];
     add({ kind: "session", icon: "play", label: "Study session", title: `Step ${session.i + 1} of ${session.steps.length}${step?.title ? `: ${step.title}` : ""}`, sub: "Carry on where you stopped", href: "#/session", t: Infinity });
+  }
+  // the exact place they were on another device (a workspace tab; here: this device's kind)
+  if (away?.href) {
+    const on = ON[away.on], other = on && on === here ? `other ${on}` : on;
+    add({ kind: "away", icon: AWAY_ICON[away.kind] || "right", label: other ? `From your ${other}` : "From your other device", title: away.title, sub: [away.scopeLabel, "carry on where you stopped"].filter(Boolean).join(" · "), href: away.href, ws: away.id, t: Infinity - 0.5 });
   }
   const total = blocks.filter(mine), left = total.filter((b) => !b.done);
   if (left.length) {
@@ -85,5 +94,5 @@ export function continueHtml(items, { appPath = "" } = {}) {
   if (!items.length) return "";
   const local = (h) => (appPath && h.startsWith(`${appPath}#`) ? h.slice(appPath.length) : h);
   return `<section class="ct-row" data-pane="overview" aria-label="Pick up where you left off"><h2 class="lo-h">Pick up where you left off</h2>
-    <ul>${items.map((x) => `<li><a class="ct-tile k-${esc(x.kind)}" href="${esc(local(x.href))}"><span class="ct-ic" aria-hidden="true">${uiIcon(x.icon)}</span><span class="ct-tx"><small>${esc(x.label)}</small><b>${esc(x.title)}</b>${x.sub ? `<em>${esc(x.sub)}</em>` : ""}</span><span class="ct-go" aria-hidden="true">${uiIcon("right")}</span></a></li>`).join("")}</ul></section>`;
+    <ul>${items.map((x) => `<li><a class="ct-tile k-${esc(x.kind)}" href="${esc(local(x.href))}"${x.ws ? ` data-ws="${esc(x.ws)}"` : ""}><span class="ct-ic" aria-hidden="true">${uiIcon(x.icon)}</span><span class="ct-tx"><small>${esc(x.label)}</small><b>${esc(x.title)}</b>${x.sub ? `<em>${esc(x.sub)}</em>` : ""}</span><span class="ct-go" aria-hidden="true">${uiIcon("right")}</span></a></li>`).join("")}</ul></section>`;
 }
