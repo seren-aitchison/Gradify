@@ -1682,6 +1682,9 @@ export function mountCourse(root, cfg) {
   // (the notes icon in step mode, or "Read as notes"); "Learn it step by step" on the lesson page switches back.
   // The choice is per device and covers every course.
   const LVK = "gradify:lessonView";
+  // the tab's title names the place (a lesson, a step of it): screen readers announce it, history and bookmarks list it
+  const BASE_TITLE = document.title, titled = (...parts) => { document.title = [...parts.filter(Boolean), BASE_TITLE].join(" · "); };
+  const smooth = () => (matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.dataset.aMotion === "reduce" ? "auto" : "smooth");
   const lessonViewPref = () => { try { return localStorage.getItem(LVK) || "step"; } catch { return "step"; } };
   const stepped = (N) => lessonSteps(N).flow.blocks.length >= 2;
   const resumeStep = (id) => (S.done[id] ? 0 : S.step?.[id] || 0);
@@ -1694,6 +1697,8 @@ export function mountCourse(root, cfg) {
     curLesson = l; curN = N; lt.start(id);
     const { flow: F, steps } = lessonSteps(N), u = l.unit, t = trackOf(u), n = Math.max(0, Math.min(steps.length - 1, at || 0)), s = steps[n];
     S.step ||= {}; if (n > (S.step[id] || 0)) { S.step[id] = n; save(true); }
+    { const STEPNAME = { orient: "", diagnose: "Quick check", practise: "Practise", consolidate: "What to remember", prove: "Final check", next: "Finish" };
+      const what = s.kind === "block" ? plain(s.block.title || "") : STEPNAME[s.kind] ?? ""; titled(what, `Step ${n + 1} of ${steps.length}`, l.title); }
     const mins = Math.max(2, Math.round(lessonText(N).split(/\s+/).length / 200 + (N.items?.length || 0) * 0.75));
     const nextL = u.lessons[l.i + 1] && byId[u.lessons[l.i + 1].id];
     const href = (k) => `#/step/${id}/${k}`;
@@ -1742,10 +1747,11 @@ export function mountCourse(root, cfg) {
     }
     main.innerHTML = `<article class="ls" style="--a:${t.from};--b:${t.to}">
       <header class="ls-bar"><a class="ls-back" href="${n ? href(n - 1) : `#/learn/${u.id}`}" aria-label="${n ? "Previous step" : `Back to ${esc(u.title)}`}">${ic("left")}</a>
-        <ol class="ls-prog" aria-label="Step ${n + 1} of ${steps.length}">${steps.map((x, k) => `<li class="${k < n ? "done" : k === n ? "here" : ""}"><a href="${href(k)}" tabindex="${k <= (S.step[id] || 0) ? 0 : -1}" aria-label="Step ${k + 1}${k === n ? " (current)" : ""}"></a></li>`).join("")}</ol>
+        <ol class="ls-prog" aria-label="Lesson steps">${steps.map((x, k) => `<li class="${k < n ? "done" : k === n ? "here" : ""}"><a href="${href(k)}" tabindex="${k <= (S.step[id] || 0) ? 0 : -1}" aria-label="Step ${k + 1} of ${steps.length}${k === n ? "" : k <= (S.step[id] || 0) ? ", reached" : ", not reached yet"}"${k === n ? ' aria-current="step"' : ""}></a></li>`).join("")}</ol>
+        <span class="ls-count" aria-hidden="true">${n + 1}/${steps.length}</span>
         <a class="ls-close" href="#/lesson/${id}?notes" data-lview="notes" aria-label="Leave step-by-step and read as notes" title="Read as notes">${ic("notes")}</a></header>
       <div class="ls-body">${body}</div>
-      ${primary ? `<footer class="ls-foot"><a class="btn btn-light lg ls-go${needsAnswer ? " off" : ""}" href="${href(n + 1)}" ${needsAnswer ? 'aria-disabled="true"' : ""}>${esc(primary)}</a>${needsAnswer ? `<p class="ls-why">Answer ${needsAnswer === 1 ? "the question" : "each question"} to continue</p>` : ""}</footer>` : ""}
+      ${primary ? `<footer class="ls-foot"><a class="btn btn-light lg ls-go${needsAnswer ? " off" : ""}" href="${href(n + 1)}" ${needsAnswer ? 'aria-disabled="true" aria-describedby="ls-why"' : ""}>${esc(primary)}</a><p class="ls-why" id="ls-why" aria-live="polite">${needsAnswer ? `Answer ${needsAnswer === 1 ? "the question" : "each question"} to continue` : ""}</p></footer>` : ""}
     </article>`;
     root.classList.add("co-stepmode");
     hydrateDiagrams(main); mountIxSlots(main); glassIcons(main, cfg.site).catch(() => {});
@@ -1758,10 +1764,10 @@ export function mountCourse(root, cfg) {
       // to the explanation. Never a penalty: Continue still unlocks.
       const box = main.querySelector(`.aq[data-key="${CSS.escape(it.key)}"]`);
       if (s.kind === "block" && !res.correct && !res.self && box && !box.querySelector(".ls-rethink")) { box.insertAdjacentHTML("beforeend", `<div class="ls-rethink" role="note"><b>Before you go on</b>${pits.length ? `<p>A common slip here:</p><ul>${pits.map((x) => `<li>${inline(x)}</li>`).join("")}</ul>` : ""}<p><button type="button" class="ls-tool" data-reread>${ic("book")} Re-read the explanation</button></p></div>`);
-        box.querySelector("[data-reread]").addEventListener("click", () => { const t = main.querySelector(".ls-teach"); t?.scrollIntoView({ behavior: "smooth", block: "start" }); t?.setAttribute("tabindex", "-1"); t?.focus({ preventScroll: true }); }); }
-      if (go_ && answered.size >= needsAnswer) { go_.classList.remove("off"); go_.removeAttribute("aria-disabled"); main.querySelector(".ls-why")?.remove(); }
+        box.querySelector("[data-reread]").addEventListener("click", () => { const t = main.querySelector(".ls-teach"); t?.scrollIntoView({ behavior: smooth(), block: "start" }); t?.setAttribute("tabindex", "-1"); t?.focus({ preventScroll: true }); }); }
+      if (go_ && go_.classList.contains("off") && answered.size >= needsAnswer) { go_.classList.remove("off"); go_.removeAttribute("aria-disabled"); go_.removeAttribute("aria-describedby"); const w = main.querySelector(".ls-why"); if (w) { w.textContent = `${primary} is ready`; w.classList.add("sr-only"); } }
     });
-    go_?.addEventListener("click", (e) => { if (go_.classList.contains("off")) { e.preventDefault(); main.querySelector(".ls-q .aq, .ls-q")?.scrollIntoView({ behavior: "smooth", block: "center" }); } });
+    go_?.addEventListener("click", (e) => { if (go_.classList.contains("off")) { e.preventDefault(); const q = main.querySelector(".ls-q .aq, .ls-q"); q?.scrollIntoView({ behavior: smooth(), block: "center" }); q?.querySelector("button, input, textarea, select")?.focus({ preventScroll: true }); } });
     main.querySelector("[data-capture]")?.addEventListener("click", (e) => saveLesson(l, N, e.currentTarget));
     main.querySelectorAll("[data-cards]").forEach((b) => b.addEventListener("click", async () => { if (await gate("flashcards", `${cfg.slug}:${l.id}`, { store })) flashcards(N.cards, l, N); }));
     // Explain it differently: the block's own written alternatives first, then the ways built from the lesson's notes
@@ -1801,6 +1807,7 @@ export function mountCourse(root, cfg) {
     // a plain lesson link opens step by step; a link to a section, a search hit or "Read as notes" opens the notes
     { const [, , sec] = location.hash.replace(/^#\/?/, "").split("?")[0].split("/"), q = location.hash.split("?")[1] || "";
       if (N && !sec && !/(^|&)(notes|create|q)(=|&|$)/.test(q) && lessonViewPref() === "step" && stepped(N)) { location.replace(`#/step/${id}/${resumeStep(id)}`); return; } }
+    titled(l.title);
     const prev = u.lessons[l.i - 1], next = u.lessons[l.i + 1] || units[u.n]?.lessons[0];
     const F = N ? lessonFrame(N) : null, nQ = N?.items?.length || 0;
     // complete, in every mode, once the final check has been tried (kit/course/blocks.js finalCheck; owner, 25 Nov 2026)
@@ -3156,6 +3163,7 @@ export function mountCourse(root, cfg) {
     root.classList.toggle("co-reading", view === "lesson" || view === "step");
     if (view !== "step") root.classList.remove("co-stepmode");
     root.dataset.view = view;
+    if (view !== "lesson" && view !== "step") document.title = BASE_TITLE;
     paintCrumbs(view, arg);
     const fpref = (() => { try { return localStorage.getItem(FK) === "1"; } catch { return false; } })();
     if (view === "lesson") { if (fpref !== focusOn()) setFocus(fpref); } else if (focusOn()) { document.documentElement.classList.remove("cx-focus"); document.querySelector(".cx-focusx")?.remove(); }

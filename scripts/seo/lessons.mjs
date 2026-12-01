@@ -56,6 +56,12 @@ function lessonDesc(title, lead, slug, api, c) {
   for (const h of has) {
     if (first) opts.push(`${name(true)}: ${first}${cases} Free, with ${h}.`, `${name(false)}: ${first}${cases} Free, with ${h}.`);
   }
+  // the answer first: a searcher asking "what are prokaryotic cells" sees the answer in the snippet, then what's on the page
+  if (first) for (const h of has) opts.push(`${first}${cases} Free revision notes with ${h}.`, `${first}${cases} Free notes with ${h}.`);
+  if (first) opts.push(`${first}${cases} Free notes and questions.`);
+  // a long first sentence, cut where it says the main thing ("Ribosomes are the cell's protein factories: they read…")
+  const clause = first.match(/^(.{30,}?)(?::|;| —) /)?.[1];
+  if (clause) for (const h of has) opts.push(`${clause}.${cases} Free revision notes with ${h}.`, `${clause}.${cases} Free notes with ${h}.`);
   for (const h of has) opts.push(k ? `${name(true)}.${cases} Free, with ${h}.` : `${name(true)}, free, with ${h}.`, k ? `${name(false)}.${cases} Free, with ${h}.` : `${name(false)}, free, with ${h}.`);
   return opts.find((x) => x.length <= 155) || fitDesc(opts.at(-1));
 }
@@ -97,6 +103,14 @@ export function questionsFor(L, skip = new Set()) {
   return out;
 }
 
+/** Education Q&A markup (Google's flashcard Quiz): the "Questions this page answers" shown on the page, each one
+ *  flashcard, so a lesson can appear in the Q&A carousel. Only questions that are on the page, in their wording. */
+export function eduQA(title, subject, level, qa) {
+  return { "@type": "Quiz", name: `${plain(title)}: questions and answers`, about: { "@type": "Thing", name: plain(title) },
+    educationalAlignment: [{ "@type": "AlignmentObject", alignmentType: "educationalSubject", targetName: subject }, ...(level ? [{ "@type": "AlignmentObject", alignmentType: "educationalLevel", targetName: plain(level) }] : [])],
+    hasPart: qa.map(([q, a]) => ({ "@type": "Question", eduQuestionType: "Flashcard", text: plain(q), acceptedAnswer: { "@type": "Answer", text: plain(a) } })) };
+}
+
 export async function lessonPages() {
   const diagrams = await json("kit/diagrams/manifest.json"), cat = (await json("kit/api/v1/catalogue.json")).courses, pages = [];
   // the key-term pages (terms/…), so each lesson links the terms it teaches
@@ -120,7 +134,7 @@ export async function lessonPages() {
           title: lessonTitle(meta.title, api, counts),
           description: lessonDesc(meta.title, lead, slug, api, counts),
           crumbs: [["Topics", "topics/"], [api.name, `topics/${slug}/`], [unit.title, `topics/${slug}/${uid}/`], [meta.title, `lessons/${slug}/${meta.id}/`]],
-          schema: [{ "@type": "LearningResource", name: meta.title, description: lead, learningResourceType: "Lesson", keywords: [...new Set([meta.title, ...L.terms.map(([t]) => plain(t)), ...counts.cases].filter(Boolean))].join(", ") || undefined, educationalLevel: L.level || undefined, inLanguage: "en-GB", isAccessibleForFree: true, teaches: L.objectives.map(plain), url: `https://getgradify.com/lessons/${slug}/${meta.id}/`, isPartOf: { "@type": "Course", name: api.name, url: `https://getgradify.com${c.page}` }, provider: { "@id": "https://getgradify.com/#org" } }],
+          schema: [...(qa.length >= 2 ? [eduQA(meta.title, api.name, L.level, qa)] : []), { "@type": "LearningResource", name: meta.title, description: lead, learningResourceType: "Lesson", keywords: [...new Set([meta.title, ...L.terms.map(([t]) => plain(t)), ...counts.cases].filter(Boolean))].join(", ") || undefined, educationalLevel: L.level || undefined, inLanguage: "en-GB", isAccessibleForFree: true, teaches: L.objectives.map(plain), url: `https://getgradify.com/lessons/${slug}/${meta.id}/`, isPartOf: { "@type": "Course", name: api.name, url: `https://getgradify.com${c.page}` }, provider: { "@id": "https://getgradify.com/#org" } }],
           body: `<article class="lesson-page">
     <p class="lesson-kicker">${esc(api.name)} revision notes · ${esc(U)} ${unit.n}: ${esc(unit.title)}${meta.module ? ` · ${esc(meta.module)}` : ""}${L.level ? ` · ${esc(L.level)}` : ""}</p>
     <h1>${esc(meta.title)}</h1>
