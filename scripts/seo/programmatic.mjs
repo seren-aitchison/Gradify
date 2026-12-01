@@ -183,17 +183,17 @@ function coursePage(c) {
 // kit/curriculum/coverage.js can back up), where to practise, the subject's key terms, and exam preparation
 // free calculators that fit a subject (only tools that exist under /tools/)
 const SUBJECT_TOOLS = {
-  chemistry: [["molarity-calculator", "Molarity calculator"], ["dilution-calculator", "Dilution calculator"], ["unit-converter", "Science unit converter"], ["standard-deviation-calculator", "Standard deviation calculator"]],
-  biology: [["magnification-calculator", "Magnification calculator"], ["standard-deviation-calculator", "Standard deviation calculator"], ["unit-converter", "Science unit converter"]],
-  physics: [["unit-converter", "Science unit converter"], ["standard-deviation-calculator", "Standard deviation calculator"]],
+  chemistry: [["ph-calculator", "pH calculator"], ["percentage-yield-calculator", "Percentage yield calculator"], ["atom-economy-calculator", "Atom economy calculator"], ["specific-heat-capacity-calculator", "Specific heat capacity calculator"], ["significant-figures-calculator", "Significant figures calculator"], ["molarity-calculator", "Molarity calculator"], ["dilution-calculator", "Dilution calculator"], ["unit-converter", "Science unit converter"], ["standard-deviation-calculator", "Standard deviation calculator"]],
+  biology: [["chi-squared-calculator", "Chi-squared calculator"], ["hardy-weinberg-calculator", "Hardy–Weinberg calculator"], ["percentage-change-calculator", "Percentage change calculator"], ["magnification-calculator", "Magnification calculator"], ["standard-deviation-calculator", "Standard deviation calculator"], ["unit-converter", "Science unit converter"]],
+  physics: [["specific-heat-capacity-calculator", "Specific heat capacity calculator"], ["significant-figures-calculator", "Significant figures calculator"], ["percentage-change-calculator", "Percentage change calculator"], ["unit-converter", "Science unit converter"], ["standard-deviation-calculator", "Standard deviation calculator"]],
   pharmacy: [["dilution-calculator", "Dilution calculator"], ["molarity-calculator", "Molarity calculator"], ["unit-converter", "Science unit converter"]],
   medicine: [["unit-converter", "Science unit converter"], ["dilution-calculator", "Dilution calculator"]],
   nursing: [["unit-converter", "Science unit converter"], ["dilution-calculator", "Dilution calculator"]],
-  ecology: [["standard-deviation-calculator", "Standard deviation calculator"], ["magnification-calculator", "Magnification calculator"]],
-  psychology: [["standard-deviation-calculator", "Standard deviation calculator"]],
+  ecology: [["chi-squared-calculator", "Chi-squared calculator"], ["standard-deviation-calculator", "Standard deviation calculator"], ["magnification-calculator", "Magnification calculator"]],
+  psychology: [["chi-squared-calculator", "Chi-squared calculator"], ["standard-deviation-calculator", "Standard deviation calculator"]],
   sociology: [["standard-deviation-calculator", "Standard deviation calculator"]],
-  maths: [["standard-deviation-calculator", "Standard deviation calculator"]],
-  research: [["standard-deviation-calculator", "Standard deviation calculator"]],
+  maths: [["percentage-change-calculator", "Percentage change calculator"], ["significant-figures-calculator", "Significant figures calculator"], ["chi-squared-calculator", "Chi-squared calculator"], ["standard-deviation-calculator", "Standard deviation calculator"]],
+  research: [["chi-squared-calculator", "Chi-squared calculator"], ["standard-deviation-calculator", "Standard deviation calculator"]],
   sport: [["standard-deviation-calculator", "Standard deviation calculator"]],
 };
 function subjectExtras(c) {
