@@ -1,3 +1,4 @@
+import { actionCard } from "../../kit/core/action-card.js";
 // Comparison pages, the study glossary, printable templates, and the About and Ambassadors pages.
 import { faq, related, optIn, esc, ORG } from "./shell.mjs";
 import { titleCase, firstFit } from "./serp.mjs";
@@ -86,12 +87,12 @@ export function glossaryPages() {
   const pages = TERMS.map(([slug, term, def, more, inGradify, rel]) => ({
     path: `glossary/${slug}/index.html`, title: glossaryTitle(term), description: def.slice(0, 155), updated: U, crumbs: [["Glossary", "glossary/"], [term, `glossary/${slug}/`]],
     schema: [{ "@type": "DefinedTerm", name: term, description: def, url: `https://getgradify.com/glossary/${slug}/`, inDefinedTermSet: set }],
-    body: `<h1>What is ${esc(term.replace(/ \(.*\)/, "").replace(/^(\w)/, (c) => c.toLowerCase()))}?</h1><p class="answer">${def}</p><h2>Why it matters</h2><p>${more}</p><h2>How to use it in Gradify</h2><p>${inGradify}</p>
+    body: `<h1>What is ${esc(term.replace(/ \(.*\)/, "").replace(/^(\w)/, (c) => c.toLowerCase()))}?</h1><p class="answer">${def}</p>${actionCard({ kicker: "Try it now", title: "Put it into practice with your own notes", why: "Paste or upload your notes: Gradify makes flashcards and practice questions from them and schedules your reviews. Free.", art: false, cls: "compact", actions: [{ label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", attrs: 'data-cta="glossary-notes"' }, { label: "Try sample notes", icon: "sparkles", href: "/app.html#/new/sample", soft: true, attrs: 'data-cta="glossary-sample"' }] })}<h2>Why it matters</h2><p>${more}</p><h2>How to use it in Gradify</h2><p>${inGradify}</p>
     ${related("Related terms", rel.map((r) => [`glossary/${r}/`, name[r], ""]).concat([["guides/active-recall/", "The complete guide to active recall", ""]]))}`,
   }));
-  pages.push({ path: "glossary/index.html", title: "Study Glossary: Learning Science Terms in Plain English · Gradify", description: "Active recall, spaced repetition, the forgetting curve, the Leitner system, interleaving, FSRS and more: learning science terms explained in plain English.", crumbs: [["Glossary", "glossary/"]], ogType: "website",
+  pages.push({ path: "glossary/index.html", title: "Study Methods A to Z: Active Recall, Spaced Repetition", description: "Study methods and learning-science terms explained in plain English: active recall, spaced repetition, interleaving, the Feynman technique, Pomodoro and more.", crumbs: [["Study methods", "glossary/"]], ogType: "website",
     schema: [{ ...set, hasDefinedTerm: TERMS.map(([s, n, d]) => ({ "@type": "DefinedTerm", name: n, description: d, url: `https://getgradify.com/glossary/${s}/` })) }],
-    body: `<h1>Study glossary</h1><p class="lead">The learning-science terms behind good revision, in plain English.</p><dl>${[...TERMS].sort((a, b) => a[1].localeCompare(b[1])).map(([s, n, d]) => `<dt><a href="/glossary/${s}/">${n}</a></dt><dd>${d}</dd>`).join("")}</dl>` });
+    body: `<h1>Study methods A to Z</h1><p class="lead">The study methods and learning-science terms behind good revision, in plain English, each with how to use it.</p><dl>${[...TERMS].sort((a, b) => a[1].localeCompare(b[1])).map(([s, n, d]) => `<dt><a href="/glossary/${s}/">${n}</a></dt><dd>${d}</dd>`).join("")}</dl>` });
   return pages;
 }
 

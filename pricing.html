@@ -224,7 +224,7 @@
       <div class="hub-foot-cols">
         <div class="hub-foot-brand"><b>Gradify™</b><p>Turn your notes into flashcards checked against what you wrote, and revise them at the right time.</p></div>
         <nav aria-label="Gradify"><b>Gradify</b><a href="/explore.html">Explore</a><a href="/#find">Sites</a><a href="/journey.html">Journey</a><a href="/pricing.html">Pricing</a><a href="/app.html">Open Gradify</a></nav>
-        <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
+        <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/subjects/">All subjects</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-prep/">Exam preparation</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
         <nav aria-label="Popular tools"><b>Popular tools</b><a href="/tools/degree-classification-calculator/">Degree calculator</a><a href="/tools/final-grade-calculator/">Final grade needed</a><a href="/tools/cram-planner/">Cram planner</a><a href="/tools/study-timer/">Study timer</a><a href="/tools/citation-helper/">Citation helper</a><a href="/pdf-to-flashcards/">PDF to flashcards</a></nav>
         <nav aria-label="About Gradify"><b>About</b><a href="/about.html">About</a><a href="/quality.html">Quality</a><a href="/ambassadors.html">Ambassadors</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/site-map.html">Site map</a><a href="mailto:hello@getgradify.com">Contact</a><a href="https://www.tiktok.com/@gradify7" rel="me noopener" target="_blank">TikTok</a></nav>
       </div>
@@ -237,7 +237,7 @@
   <script type="module">
     import { SUPABASE_URL, SUPABASE_ANON_KEY } from "/gradify.config.js";
     import { joinWaitlist, PRO_LIST, PLUS_LIST } from "/kit/data/waitlist.js";
-    import { PLAN_PRICES, PLUS_ON_SALE, PRO_ON_SALE, AI_ALLOWANCES, uses, planOf, describePlan, clientStore, mySubscription, startCheckout, openPortal } from "/kit/data/billing.js";
+    import { PLAN_PRICES, PLUS_ON_SALE, PRO_ON_SALE, AI_ALLOWANCES, uses, planOf, describePlan, clientStore, mySubscription, startCheckout, openPortal, trialFor, PLUS_YEAR_PENCE } from "/kit/data/billing.js";
     import { FREE } from "/kit/data/limits.js";
     import { track } from "/kit/core/analytics.js";
     // the Plus funnel: this page opened (anonymous count; kit/core/analytics.js)
@@ -314,9 +314,12 @@
       if (current === "pro" && plan === "plus") return `<p>Included in your Gradify Ultra.</p>`;
       if (!canBuy[plan]) return notifyForm(`notify-${plan}`, plan === "plus" ? PLUS_LIST : PRO_LIST);
       const o = plan === "plus" && offer();
-      if (!signedIn) return `<a class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" href="/app.html#/account">Sign in to get ${name}</a><p>Sign in first so ${name} is added to your account.${o ? " Your £5 offer stays with you." : ""}</p>`;
+      const trial = plan === "plus" && !o ? trialFor(sub) : 0;
+      if (!signedIn) return `<a class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" href="/app.html#/account">${trial ? `Sign in to start your ${trial}-day free trial` : `Sign in to get ${name}`}</a><p>Sign in first so ${name} is added to your account.${o ? " Your £5 offer stays with you." : ""}</p>`;
+      const yearly = plan === "plus" && PLUS_YEAR_PENCE ? `<button class="btn btn-ghost lg" data-buy="plus" data-interval="year" type="button">Or ${pounds(PLUS_YEAR_PENCE)} a year${PLAN_PRICES.plus.month * 12 > PLUS_YEAR_PENCE ? ` (save ${pounds(PLAN_PRICES.plus.month * 12 - PLUS_YEAR_PENCE)})` : ""}</button>` : "";
+      if (trial) return `<button class="btn btn-primary lg" data-buy="plus" type="button">Start your ${trial}-day free trial</button>${yearly}<p>Free for ${trial} days, then ${pounds(PLAN_PRICES.plus.month)} a month. Stripe asks for a card; cancel before the trial ends and you won't be charged.</p>`;
       if (o) return `<button class="btn btn-primary lg" data-buy="plus" data-promo="${OFFER.code}" type="button">Get ${name} · £5 first month</button><p>Code ${OFFER.code} is applied at checkout. Then ${pounds(PLAN_PRICES.plus.month)} a month. Cancel any time.</p>`;
-      return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-buy="${plan}" type="button">Get ${name} · ${pounds(PLAN_PRICES[plan].month)} a month</button><p>Secure checkout by Stripe. Cancel any time.</p>`;
+      return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-buy="${plan}" type="button">Get ${name} · ${pounds(PLAN_PRICES[plan].month)} a month</button>${yearly}<p>Secure checkout by Stripe. Cancel any time.</p>`;
     }
     function renderOffer() {
       const o = canBuy.plus && offer(), box = $("#offer");
@@ -343,7 +346,7 @@
         catch (err) { msg.textContent = err.invalid ? err.message : "Sorry, that didn't work. Please try again in a moment."; input.focus(); }
         finally { btn.disabled = false; }
       }));
-      document.querySelectorAll("[data-buy]").forEach((b) => b.addEventListener("click", (e) => go(e.currentTarget, () => (track("checkout_start", "Gradify", { path: `/plus/checkout/${b.dataset.buy}` }), startCheckout(store, b.dataset.buy, "month", "/pricing.html", b.dataset.promo)))));
+      document.querySelectorAll("[data-buy]").forEach((b) => b.addEventListener("click", (e) => go(e.currentTarget, () => (track("checkout_start", "Gradify", { path: `/plus/checkout/${b.dataset.buy}` }), startCheckout(store, b.dataset.buy, b.dataset.interval === "year" ? "year" : "month", "/pricing.html", b.dataset.promo)))));
       document.querySelectorAll("[data-manage]").forEach((b) => b.addEventListener("click", (e) => go(e.currentTarget, () => openPortal(store, "/pricing.html"))));
     }
 

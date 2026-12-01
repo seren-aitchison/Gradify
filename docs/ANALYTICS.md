@@ -74,6 +74,8 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `experiment_exposure` | `kit/core/experiments.js`, when a consenting visitor sees a running experiment | `experiment`, `variant`; `cta_click` and `first_learning_action` then carry `exp` (`id:variant`) |
 | `first_learning_action` | `kit/core/consent.js`, once per browser, after the first `lesson_complete`, `quiz_complete`, `quiz_finish`, `exam_finish`, `flashcard_session_complete` or `study_plan_block_done` (activation: a sign-up alone never counts) | `kind` (which of those it was) |
 | `study_plan_block_done` | `kit/lifeos/calendar.js` | `minutes` |
+| `upgrade_prompt_click` | `kit/app/main.js`, the Gradify Pro card on a study pack (Free learners) | `where` |
+| `signup_started` | `kit/data/store.js`, when an email sign-in link is sent or Google sign-in begins (new and returning people alike; `sign_up` vs `login` then says which finished) | `method` |
 | `sign_up` / `login` | `kit/data/store.js`, once, on return from an email link or Google | `method` |
 | `begin_checkout` | `kit/data/billing.js` | `plan`, `billing_interval`, `currency` |
 | `purchase` | `pricing.html`, once per tab after Stripe returns | `plan`, `value` (monthly price, GBP), `currency` |

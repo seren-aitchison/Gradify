@@ -49,7 +49,7 @@ export function sectionOf(u) {
   if (["pdf-to-flashcards", "lecture-notes-to-mind-map", "notes-to-cheat-sheet", "youtube-to-flashcards", "notes-to-study-chant"].includes(f)) return "tools";
   if (f === "study-plan") return "study-plans";
   if (f === "features") return "features";
-  if (["guides", "vs", "checklists", "compare", "glossary", "templates", "research", "exam-boards", "changelog"].includes(f)) return "guides";
+  if (["guides", "vs", "checklists", "compare", "glossary", "templates", "research", "exam-boards", "exam-prep", "subjects", "changelog"].includes(f)) return "guides";
   return "pages";
 }
 export const SECTIONS = ["pages", "sites", "features", "tools", "topics", "lessons", "terms", "guides", "questions", "study-plans"];

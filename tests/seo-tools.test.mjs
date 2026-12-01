@@ -2,7 +2,7 @@
 // the topic pages' quiz and export helpers (assets/topic.js) and what the browser remembers (assets/memory.js).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { cramPlan, deadlinePlan, timetable, studyHours, readingTime, prioritise, moduleNeed, gradeFor, convert, splitWords, growth, winterPlan, mistakeBreakdown, roomPhase, icsEvents } from "../assets/tools-plan.js";
+import { cramPlan, deadlinePlan, timetable, studyHours, readingTime, prioritise, moduleNeed, gradeFor, convert, splitWords, growth, winterPlan, mistakeBreakdown, roomPhase, icsEvents, concentration, dilution, describe, magnification, phCalc, percentYield, atomEconomy, percentChange, hardyWeinberg, chiSquared, heatEnergy, sigFigs } from "../assets/tools-plan.js";
 import { coverage, cite, essayOutline, presentationPlan, researchQuestions, litGroups, groupSplit, deconstruct, vivaQuestions, seminarPrep } from "../assets/tools-write.js";
 import { options, quizSummary, cardsCsv, speakMinutes } from "../assets/topic.js";
 import { streakOf, dueList, dayKey } from "../assets/memory.js";
@@ -127,4 +127,43 @@ test("memory: the streak counts back from today or yesterday, and due reviews co
   assert.equal(streakOf([k(3)], t), 0);
   const due = dueList({ "/a": { due: "2026-11-20", level: "strong" }, "/b": { due: "2026-11-22", level: "low" }, "/c": { due: "2026-12-01", level: "low" } }, "2026-11-23");
   assert.deepEqual(due.map((x) => x.path), ["/b", "/a"]);
+});
+
+test("science calculators: concentration, dilution, standard deviation and magnification match textbook answers", () => {
+  const c = concentration({ mass: "10.6", mr: "106", volume: "500" });
+  assert.ok(Math.abs(c.moles - 0.1) < 1e-12 && Math.abs(c.molar - 0.2) < 1e-12 && Math.abs(c.gPerDm3 - 21.2) < 1e-9);
+  assert.equal(concentration({ mass: "5", mr: "0", volume: "100" }), null);
+  const d = dilution({ c1: "1.0", v1: "", c2: "0.25", v2: "250" });
+  assert.equal(d.solved, "v1"); assert.equal(d.value, 62.5);
+  assert.equal(dilution({ c1: "1", v1: "", c2: "", v2: "250" }), null, "two blanks can't be solved");
+  assert.equal(dilution({ c1: "2", v1: "10", c2: "", v2: "40" }).value, 0.5);
+  const s = describe("2, 4, 4, 4, 5, 5, 7, 9");
+  assert.equal(s.mean, 5); assert.equal(s.sdPop, 2); assert.ok(Math.abs(s.sd - Math.sqrt(32 / 7)) < 1e-12); assert.equal(s.median, 4.5);
+  assert.equal(describe("7"), null);
+  assert.equal(magnification({ image: "50", imageUnit: "mm", actual: "100", actualUnit: "µm", mag: "" }).mag, 500);
+  const a = magnification({ image: "36", imageUnit: "mm", actual: "", actualUnit: "µm", mag: "1500" });
+  assert.equal(a.solved, "actual"); assert.equal(a.actual, 24);
+  assert.equal(magnification({ image: "", imageUnit: "mm", actual: "2", actualUnit: "µm", mag: "400" }).image, 0.8);
+  assert.equal(magnification({ image: "1", actual: "1", mag: "1" }), null, "all three given: nothing to solve");
+});
+
+test("more calculators: pH, yields, percentage change, Hardy-Weinberg, chi-squared, Q = mcΔT, significant figures", () => {
+  assert.equal(phCalc({ kind: "h", value: "0.01" }).ph, 2);
+  assert.ok(Math.abs(phCalc({ kind: "oh", value: "0.05" }).ph - 12.69897) < 1e-4);
+  assert.equal(phCalc({ kind: "h", value: "0" }), null);
+  assert.ok(Math.abs(percentYield({ actual: "18.4", theoretical: "23.0" }).pct - 80) < 1e-9);
+  assert.ok(Math.abs(atomEconomy({ desired: "56", total: "100" }).pct - 56) < 1e-9);
+  assert.equal(atomEconomy({ desired: "120", total: "100" }), null, "product can't outweigh the reactants");
+  assert.equal(percentChange({ from: "80", to: "100" }).pct, 25);
+  assert.equal(percentChange({ from: "0", to: "5" }), null);
+  const hw = hardyWeinberg({ recessivePct: "0.04" });
+  assert.ok(Math.abs(hw.q - 0.02) < 1e-12 && Math.abs(hw.pq2 - 0.0392) < 1e-12);
+  const c = chiSquared({ observed: "315, 108, 101, 32", expected: "312.75, 104.25, 104.25, 34.75" });
+  assert.equal(c.df, 3); assert.equal(c.crit, 7.815); assert.equal(c.significant, false); assert.ok(Math.abs(c.chi - 0.470) < 1e-3);
+  assert.equal(chiSquared({ observed: "30, 10", expected: "" }).chi, 10, "equal split: (30−20)²/20 + (10−20)²/20 = 10");
+  assert.equal(chiSquared({ observed: "30, 10", expected: "" }).significant, true);
+  assert.equal(heatEnergy({ q: "", m: "0.5", c: "900", dt: "30" }).value, 13500);
+  assert.equal(heatEnergy({ q: "84000", m: "2", c: "", dt: "10" }).value, 4200);
+  assert.equal(sigFigs({ value: "0.0045678", sf: "3" }).rounded, "0.00457");
+  assert.equal(sigFigs({ value: "34567", sf: "2" }).rounded, "35000");
 });

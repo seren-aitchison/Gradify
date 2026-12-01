@@ -1,3 +1,4 @@
+import { actionCard } from "../../kit/core/action-card.js";
 // Pages generated from Gradify's own courses, so every unit of every live course has a crawlable page:
 //   topics/<course>/<unit>/      a unit's lessons, key terms and five sample flashcards, straight from its notes
 //   topics/<course>/             the course's units          topics/   every course
@@ -7,6 +8,7 @@
 import { readFile } from "node:fs/promises";
 import { esc, related, toc, faq, fitDesc } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
+import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
 import { parseNotes, inline } from "../../kit/course/notes.js";
 import { qualPhrase, qualTitle, audience, firstFit, titleCase } from "./serp.mjs";
@@ -171,12 +173,67 @@ function coursePage(c) {
     body: `<h1>${esc(c.name)} revision notes by topic</h1><p class="answer">${plural(lessons, "free lesson")} in ${plural(c.units.length, c.unitWord.toLowerCase())}, each with flashcards, practice questions and mind maps. Pick a topic to see its lessons, key terms and sample flashcards.</p>
     <p><a class="btn btn-primary lg" href="${c.page}"><span>Open the ${esc(c.name)} course</span></a></p>
     ${starterKit(familyOf(c.slug), c.name)}
-    <ul class="cards">${c.units.map((u) => `<li><a href="/topics/${c.slug}/${u.id}/">${esc(u.title)}</a><span>${esc(c.unitWord)} ${u.n} · ${plural(u.lessons.length, "lesson")}</span></li>`).join("")}</ul>
+    <h2>Topics</h2><ul class="cards">${c.units.map((u) => `<li><a href="/topics/${c.slug}/${u.id}/">${esc(u.title)}</a><span>${esc(c.unitWord)} ${u.n} · ${plural(u.lessons.length, "lesson")}</span></li>`).join("")}</ul>
     ${c.paths.length ? `<h2>Study plans</h2><ul class="cards">${c.paths.map((p) => `<li><a href="/study-plan/${c.slug}-${p.id}/">${esc(p.name)}</a><span>${esc(p.sub || "")}</span></li>`).join("")}</ul>` : ""}
+    ${subjectExtras(c)}
     ${stagesBlock()}`,
   };
 }
+// the rest of a subject hub, all from what exists: how closely the course matches a qualification (only what
+// kit/curriculum/coverage.js can back up), where to practise, the subject's key terms, and exam preparation
+// free calculators that fit a subject (only tools that exist under /tools/)
+const SUBJECT_TOOLS = {
+  chemistry: [["ph-calculator", "pH calculator"], ["percentage-yield-calculator", "Percentage yield calculator"], ["atom-economy-calculator", "Atom economy calculator"], ["specific-heat-capacity-calculator", "Specific heat capacity calculator"], ["significant-figures-calculator", "Significant figures calculator"], ["molarity-calculator", "Molarity calculator"], ["dilution-calculator", "Dilution calculator"], ["unit-converter", "Science unit converter"], ["standard-deviation-calculator", "Standard deviation calculator"]],
+  biology: [["chi-squared-calculator", "Chi-squared calculator"], ["hardy-weinberg-calculator", "Hardy–Weinberg calculator"], ["percentage-change-calculator", "Percentage change calculator"], ["magnification-calculator", "Magnification calculator"], ["standard-deviation-calculator", "Standard deviation calculator"], ["unit-converter", "Science unit converter"]],
+  physics: [["specific-heat-capacity-calculator", "Specific heat capacity calculator"], ["significant-figures-calculator", "Significant figures calculator"], ["percentage-change-calculator", "Percentage change calculator"], ["unit-converter", "Science unit converter"], ["standard-deviation-calculator", "Standard deviation calculator"]],
+  pharmacy: [["dilution-calculator", "Dilution calculator"], ["molarity-calculator", "Molarity calculator"], ["unit-converter", "Science unit converter"]],
+  medicine: [["unit-converter", "Science unit converter"], ["dilution-calculator", "Dilution calculator"]],
+  nursing: [["unit-converter", "Science unit converter"], ["dilution-calculator", "Dilution calculator"]],
+  ecology: [["chi-squared-calculator", "Chi-squared calculator"], ["standard-deviation-calculator", "Standard deviation calculator"], ["magnification-calculator", "Magnification calculator"]],
+  psychology: [["chi-squared-calculator", "Chi-squared calculator"], ["standard-deviation-calculator", "Standard deviation calculator"]],
+  sociology: [["standard-deviation-calculator", "Standard deviation calculator"]],
+  maths: [["percentage-change-calculator", "Percentage change calculator"], ["significant-figures-calculator", "Significant figures calculator"], ["chi-squared-calculator", "Chi-squared calculator"], ["standard-deviation-calculator", "Standard deviation calculator"]],
+  research: [["chi-squared-calculator", "Chi-squared calculator"], ["standard-deviation-calculator", "Standard deviation calculator"]],
+  sport: [["standard-deviation-calculator", "Standard deviation calculator"]],
+};
+function subjectExtras(c) {
+  const cov = coverageOf(c.slug).serves;
+  const covHtml = cov.map((x) => x.q ? `<li><b>${esc(QUALIFICATIONS[x.q]?.name || x.q)}</b>: ${esc(STATUS[x.status].name)}. <span>${esc(x.note || STATUS[x.status].line)}</span></li>` : `<li><b>${esc(STATUS.gradify.name)}</b>. <span>${esc(STATUS.gradify.line)}</span></li>`).join("");
+  const keyTerms = [...(c.terms?.values() || [])].filter((e) => e.indexed && e.courses.includes(c.slug))
+    .sort((a, b) => Number(Boolean(TERM_EXTRAS[b.slug])) - Number(Boolean(TERM_EXTRAS[a.slug])) || b.uses.length - a.uses.length).slice(0, 18);
+  const practise = [[c.page.replace(/^\//, ""), `The ${c.name} course`, "lessons, flashcards and progress"], ...(c.hasQ ? [[`questions/${c.slug}/`, `${c.name} practice questions`, "with answers"]] : []), ...(c.hasTraps ? [[`exam-traps/${c.slug}/`, `${c.name} exam traps`, "the mistakes that cost marks"]] : [])];
+  return `<h2>How closely it matches your qualification</h2><ul class="coverage">${covHtml}</ul><p class="small">Always check your own specification. <a href="/exam-boards/">How Gradify labels coverage</a>.</p>
+    <h2>Practise and check</h2><ul class="cards">${practise.map(([u, n, d]) => `<li><a href="/${u}">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul>
+    ${keyTerms.length ? `<h2>Key ${esc(c.name)} terms</h2><ul class="cards">${keyTerms.map((e) => `<li><a href="/terms/${e.slug}/">${esc(titleCase(e.name))}</a></li>`).join("")}</ul><p><a href="/terms/">Every key term A to Z</a></p>` : ""}
+    ${SUBJECT_TOOLS[c.slug] ? `<h2>Free ${esc(c.name)} calculators</h2><ul class="cards">${SUBJECT_TOOLS[c.slug].map(([t, n]) => `<li><a href="/tools/${t}/">${esc(n)}</a></li>`).join("")}</ul>` : ""}
+    <h2>Exam preparation</h2><ul class="cards"><li><a href="/exam-prep/">Exam preparation</a><span>planners, technique and practice in order</span></li><li><a href="/guides/command-words/">Command words</a><span>what state, explain and evaluate want</span></li><li><a href="/guides/active-recall/">Active recall</a><span>the revision method that works</span></li></ul>`;
+}
 
+// /subjects/: every subject on one page, with each kind of free resource it has and how closely it matches a
+// qualification (from kit/curriculum/coverage.js). The subject hubs themselves are the /topics/<subject>/ pages.
+const SUBJECT_GROUPS = () => [
+  ["Sciences, health and medicine", FAMILY.science],
+  ["Maths, finance and computing", [...FAMILY.maths, "computing"]],
+  ["Humanities, arts and social sciences", FAMILY.words],
+  ["Languages", FAMILY.language],
+];
+function subjectsIndex(all) {
+  const rank = ["verified", "mapped", "aligned", "gradify"];
+  const label = (c) => { const sv = coverageOf(c.slug).serves, best = [...sv].sort((a, b) => rank.indexOf(a.status) - rank.indexOf(b.status))[0];
+    return best.status === "gradify" ? "Gradify curriculum" : `${STATUS[best.status].name}: ${sv.filter((x) => x.status === best.status).map((x) => QUALIFICATIONS[x.q]?.name.replace(/ \(.*\)$/, "") || x.q).join(", ")}`; };
+  const row = (c) => `<li><a href="/topics/${c.slug}/">${esc(c.name)}</a><span>${plural(c.units.reduce((n, u) => n + u.lessons.length, 0), "lesson")} · <a href="${c.page}">course</a>${c.hasQ ? ` · <a href="/questions/${c.slug}/">questions</a>` : ""}${c.hasTraps ? ` · <a href="/exam-traps/${c.slug}/">exam traps</a>` : ""}${c.paths.length ? ` · ${plural(c.paths.length, "study plan")}` : ""} · ${esc(label(c))}</span></li>`;
+  const placed = new Set(SUBJECT_GROUPS().flatMap(([, l]) => l));
+  const groups = [...SUBJECT_GROUPS().map(([h, l]) => [h, all.filter((c) => l.includes(c.slug))]), ["Study skills, school and careers", all.filter((c) => !placed.has(c.slug))]].filter(([, l]) => l.length);
+  const lessons = all.reduce((n, c) => n + c.units.reduce((m, u) => m + u.lessons.length, 0), 0);
+  return {
+    path: "subjects/index.html", title: "All Subjects: Free Revision Notes, Courses and Questions", ogType: "website", updated: "2026-12-01",
+    description: fitDesc(`Every subject on Gradify: ${all.length} free courses and ${lessons.toLocaleString("en-GB")} lessons, with revision notes, practice questions, exam traps and study plans.`),
+    crumbs: [["Subjects", "subjects/"]],
+    body: `<h1>All subjects</h1><p class="answer">${all.length} free courses with ${lessons.toLocaleString("en-GB")} lessons. Each subject has revision notes by topic, flashcards, practice questions with answers, its common exam mistakes and week-by-week study plans. Each also says honestly how closely it matches a qualification.</p>
+    ${groups.map(([h, list]) => `<h2>${esc(h)}</h2><ul class="cards">${list.map(row).join("")}</ul>`).join("\n    ")}
+    <p class="small">What the labels mean: <a href="/exam-boards/">exam boards and qualifications</a>. Verified means checked outcome by outcome against the official specification; no course is verified yet.</p>`,
+  };
+}
 // ---------- study plans ----------
 const FAMILY = {
   science: ["biology", "chemistry", "physics", "ecology", "engineering", "medicine", "dentistry", "veterinary", "nursing", "pharmacy", "health", "sport"],
@@ -231,6 +288,8 @@ function planPage(c, p) {
 // ---------- key terms across every course: term pages (getgradify.com/terms/…) and "same topic elsewhere" links ----------
 export const termKey = (t) => plain(t).replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim().toLowerCase();
 export const termSlug = (k) => k.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9\s-]/g, "").trim().replace(/[\s-]+/g, "-").slice(0, 60).replace(/-$/, "");
+// study methods with their own /glossary/ page: the override above mustn't add a second page competing for the same search
+const GLOSSARY_TWIN = new Set(["dual-coding", "forgetting-curve", "metacognition", "retrieval-practice", "spaced-repetition", "spacing-effect", "active-recall", "interleaving", "feynman-technique", "leitner-system", "cornell-notes", "desirable-difficulties", "elaborative-interrogation", "pomodoro-technique", "fsrs"]);
 /** every key term (T: lines) → where it's used; a page for terms in 3+ lessons, indexed only with enough substance */
 export function termIndex(all) {
   const idx = new Map();
@@ -245,7 +304,9 @@ export function termIndex(all) {
     const slug = termSlug(e.key); if (slug.length < 3 || taken.has(slug)) continue; taken.add(slug);
     const courses = [...new Set(e.uses.map((x) => x.c.slug))], defs = [...new Set(e.uses.map((x) => x.d))];
     const words = defs.join(" ").split(/\s+/).length;
-    out.set(e.key, { ...e, slug, courses, defs, indexed: words >= 40 && (courses.length >= 2 || e.uses.length >= 4) });
+    out.set(e.key, { ...e, slug, courses, defs, // a term with hand-written depth (example, common mistake, exam use, FAQs: scripts/seo/term-extras.mjs) has
+    // plenty of its own content, so it clears the quality floor however few lessons use it
+    indexed: (Boolean(TERM_EXTRAS[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
   }
   return out;
 }
@@ -279,6 +340,12 @@ export function termDesc(name, def, courseNames = []) {
   ], 155);
   return fit.length <= 155 ? fit : fitDesc(`${N}: ${d}.`);
 }
+// straight after the definition: the lesson the term comes from, so a searcher who wants more than a definition can
+// start revising it in one tap (search visitors land on term pages far more than on any other page type)
+function termCta(lower, x) {
+  return actionCard({ kicker: "Revise it now", title: `Learn ${lower} in a free ${x.c.name} lesson`, why: x.l.title.toLowerCase() === lower.toLowerCase() ? "A short lesson, flashcards and practice questions." : `From the lesson “${x.l.title}”, with flashcards and practice questions.`, art: false, cls: "compact",
+    actions: [{ label: "Start the lesson", icon: "book", href: `${x.c.page}#/lesson/${x.l.id}`, attrs: 'data-cta="term-lesson"' }, { label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", soft: true, attrs: 'data-cta="term-notes"' }] });
+}
 function termPage(e, terms) {
   const byCourse = new Map(); for (const x of e.uses) { if (!byCourse.has(x.c)) byCourse.set(x.c, []); byCourse.get(x.c).push(x); }
   const first = e.uses[0], name = e.name, lower = /^[A-Z][a-z]+(?: [a-z]+)*$/.test(name) ? name.toLowerCase() : name;
@@ -295,7 +362,8 @@ function termPage(e, terms) {
     description: X.desc || termDesc(name, first.d, courseNames),
     crumbs: [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
-    body: `<h1>What is ${esc(lower)}?</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
+    body: `<h1>What is ${esc(lower)}?</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
+    ${termCta(lower, first)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
     ${X.example ? `<h2>Example</h2><p>${esc(X.example)}</p>` : ""}${X.mistake ? `<h2>The common mistake</h2><p>${esc(X.mistake)}</p>` : ""}${X.exam ? `<h2>How to use it in an exam</h2><p>${esc(X.exam)}</p>` : ""}
     <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))}), and the meaning shifts a little with the subject` : ""}.</p>
     ${[...byCourse.entries()].slice(0, 6).map(([c, xs]) => { const cd = xs.map(card).find(Boolean); return `<h2>${esc(name)} in ${esc(c.name)}</h2><p>${esc(xs[0].d)}</p><ul>${[...new Map(xs.map((x) => [x.u.id, x])).values()].slice(0, 4).map((x) => `<li><a href="/topics/${c.slug}/${x.u.id}/">${esc(x.u.title)}</a>: ${esc(x.l.title)}</li>`).join("")}</ul>${cd ? `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>` : ""}`; }).join("")}
@@ -343,6 +411,11 @@ function researchPage(all, terms) {
 // ---------- practice questions and exam traps, one page per course ----------
 const qItems = (c) => c.units.flatMap((u) => [1, 2, 3].flatMap((d) => u.lessons.flatMap((l) => l.mcq.filter((m) => m.d === d).map((m) => ({ ...m, l, u }))).slice(0, 1)));
 const trapItems = (c) => c.units.flatMap((u) => u.lessons.flatMap((l) => l.pits.map((x) => ({ x, l, u }))).slice(0, 4));
+// near the top of a course's question and trap pages: the course itself, one tap away
+function courseCta(c, kind) {
+  return actionCard({ kicker: "Keep practising", title: `Practise every ${c.name} topic in the free course`, why: "Short lessons with flashcards and more practice questions for each topic.", art: false, cls: "compact",
+    actions: [{ label: `Open the ${c.name} course`, icon: "book", href: c.page, attrs: `data-cta="${kind}-course"` }, { label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", soft: true, attrs: `data-cta="${kind}-notes"` }] });
+}
 function questionsPage(c) {
   const items = qItems(c), byUnit = new Map(); for (const it of items) { if (!byUnit.has(it.u)) byUnit.set(it.u, []); byUnit.get(it.u).push(it); }
   return {
@@ -351,6 +424,7 @@ function questionsPage(c) {
     crumbs: [["Practice questions", "questions/"], [c.name, `questions/${c.slug}/`]],
     schema: [{ "@type": "Quiz", name: `${c.name} practice questions`, about: c.name, hasPart: items.slice(0, 60).map((m) => ({ "@type": "Question", eduQuestionType: "Multiple choice", text: plain(m.q), acceptedAnswer: { "@type": "Answer", text: plain(m.right) } })) }],
     body: `<h1>${esc(c.name)} practice questions with answers</h1><p class="answer">${items.length} questions from Gradify's free ${esc(c.name)} course, with the answer and why behind each reveal. Answer before you open it: that's what makes it stick.</p>
+    ${courseCta(c, "questions")}
     ${[...byUnit.entries()].map(([u, list]) => `<h2>${esc(u.title)}</h2><ol class="qbank">${list.map((m) => `<li><b>${inline(m.q)}</b> <small>(${LEVEL[m.d][1]})</small><ul class="opts">${[m.right, ...m.wrong].sort((a, b) => a.localeCompare(b)).map((o) => `<li>${inline(o)}</li>`).join("")}</ul><details><summary>Reveal the answer and mark-scheme reasoning</summary><p><b>${inline(m.right)}.</b> ${inline(m.why || "")} <a href="/topics/${c.slug}/${u.id}/">Revise ${esc(u.title)} →</a></p></details></li>`).join("")}</ol>`).join("")}
     ${related("Keep going", [[`topics/${c.slug}/`, `${c.name} topics`, "flashcards, quizzes and mind maps"], ...(c.hasTraps ? [[`exam-traps/${c.slug}/`, `${c.name} exam traps`, "the mistakes that cost marks"]] : []), ["guides/command-words/", "Exam command words", "what describe, explain and evaluate want"]])}`,
   };
@@ -362,6 +436,7 @@ function trapsPage(c) {
     description: `The ${items.length} most common ${c.name} mistakes, topic by topic, from Gradify's course notes: what students get wrong and the right idea instead.`,
     crumbs: [["Exam traps", "exam-traps/"], [c.name, `exam-traps/${c.slug}/`]],
     body: `<h1>${esc(c.name)}: common exam mistakes</h1><p class="answer">These are the mistakes our ${esc(c.name)} lessons warn about most, grouped by topic. Read each trap, then cover it and explain the right idea from memory.</p>
+    ${courseCta(c, "traps")}
     ${[...byUnit.entries()].map(([u, list]) => `<h2>${esc(u.title)}</h2><ul class="pits">${list.map((t) => `<li>${inline(t.x)} <small><a href="${c.page}#/lesson/${t.l.id}">From “${esc(t.l.title)}”</a></small></li>`).join("")}</ul>`).join("")}
     ${related("Keep going", [[`topics/${c.slug}/`, `${c.name} topics`, ""], ...(c.hasQ ? [[`questions/${c.slug}/`, `${c.name} practice questions`, ""]] : []), ["guides/mcq-traps/", "Multiple-choice traps", "how distractors are built"], ["tools/mistake-log/", "Mistake log", "track your own errors"]])}`,
   };
@@ -380,6 +455,7 @@ export async function programmaticPages() {
   for (const e of terms.values()) pages.push(termPage(e, terms));
   pages.push(termsHub(terms));
   pages.push(researchPage(all, terms));
+  pages.push(subjectsIndex(all));
   for (const c of all) {
     if (c.hasQ) pages.push(questionsPage(c));
     if (c.hasTraps) pages.push(trapsPage(c));
