@@ -96,6 +96,40 @@ const copied = (summary, bullets) => {
   return false;
 };
 
+async function writeResult(w, list) {
+    if (!w) return 0; const id = w.id; let rejected = 0;
+    const prev = fs.existsSync(path.join(OUT, `${id}.json`)) ? JSON.parse(fs.readFileSync(path.join(OUT, `${id}.json`), "utf8")) : {};
+    if (w.mode === "topics") {
+      const topics = list.find(([p]) => p === "t")?.[1].topics || [];
+      const lessons = await lessonsFor(w.course), titleOf = new Map(lessons.map((x) => [x.id, new Set(tokens(x.L.title))]));
+      const clean = [];
+      for (const t of topics) {
+        const bullets = t.bullets.map((i) => w.bullets[i]).filter(Boolean);
+        if (copied(t.summary, w.bullets)) { rejected++; continue; }
+        let ls = [];
+        if (lessons.length && bullets.length) {
+          const p = propose(bullets.map((text, k) => ({ ref: `t#${k}`, section: "t", title: t.heading, text })), lessons, { top: 3, context: () => t.heading });
+          const score = new Map(); for (const x of p) for (const cnd of x.candidates.filter((y) => y.band !== "weak")) score.set(cnd.id, (score.get(cnd.id) || 0) + cnd.score);
+          const head = new Set(tokens(`${t.heading} ${t.summary}`));
+          ls = [...score].sort((a, b) => b[1] - a[1]).filter(([lid]) => [...(titleOf.get(lid) || [])].some((x) => head.has(x))).slice(0, 3).map(([lid]) => ({ id: lid, band: "moderate" }));
+        }
+        clean.push({ heading: t.heading.slice(0, 90), summary: t.summary.slice(0, 600), lessons: ls });
+      }
+      fs.writeFileSync(path.join(OUT, `${id}.json`), JSON.stringify({ id, model: MODEL, at: new Date().toISOString().slice(0, 10), topics: clean }) + "\n");
+    } else {
+      const bulletsOf = new Map(w.sections.map((x) => [x.ref, x.bullets])), refs = new Set(w.sections.map((x) => x.ref));
+      const got = new Map((prev.sections || []).map((x) => [x.ref, x]));
+      for (const [, data] of list) for (const x of data.sections || []) {
+        if (!refs.has(x.ref)) continue;
+        if (copied(x.summary, bulletsOf.get(x.ref) || [])) { rejected++; x.summary = ""; }
+        const cand = new Set(w.sections.find((y) => y.ref === x.ref)?.candidates || []);
+        got.set(x.ref, { ref: x.ref, heading: x.heading.slice(0, 90), summary: x.summary.slice(0, 600), lessons: x.lessons.filter((l) => cand.has(l.id)) });
+      }
+      fs.writeFileSync(path.join(OUT, `${id}.json`), JSON.stringify({ id, model: MODEL, at: new Date().toISOString().slice(0, 10), sections: w.sections.map((x) => got.get(x.ref)).filter(Boolean) }) + "\n");
+    }
+    return rejected;
+}
+
 const client = async () => { const { default: Anthropic } = await import("@anthropic-ai/sdk"); return new Anthropic(); };
 
 if (cmd === "estimate") {
@@ -132,40 +166,43 @@ if (cmd === "estimate") {
     }
     s.collected = new Date().toISOString();
   }
-  for (const [id, list] of parts) {
-    const w = byWork.get(id); if (!w) continue;
-    const prev = fs.existsSync(path.join(OUT, `${id}.json`)) ? JSON.parse(fs.readFileSync(path.join(OUT, `${id}.json`), "utf8")) : {};
-    if (w.mode === "topics") {
-      const topics = list.find(([p]) => p === "t")?.[1].topics || [];
-      const lessons = await lessonsFor(w.course), titleOf = new Map(lessons.map((x) => [x.id, new Set(tokens(x.L.title))]));
-      const clean = [];
-      for (const t of topics) {
-        const bullets = t.bullets.map((i) => w.bullets[i]).filter(Boolean);
-        if (copied(t.summary, w.bullets)) { rejected++; continue; }
-        let ls = [];
-        if (lessons.length && bullets.length) {
-          const p = propose(bullets.map((text, k) => ({ ref: `t#${k}`, section: "t", title: t.heading, text })), lessons, { top: 3, context: () => t.heading });
-          const score = new Map(); for (const x of p) for (const cnd of x.candidates.filter((y) => y.band !== "weak")) score.set(cnd.id, (score.get(cnd.id) || 0) + cnd.score);
-          const head = new Set(tokens(`${t.heading} ${t.summary}`));
-          ls = [...score].sort((a, b) => b[1] - a[1]).filter(([lid]) => [...(titleOf.get(lid) || [])].some((x) => head.has(x))).slice(0, 3).map(([lid]) => ({ id: lid, band: "moderate" }));
-        }
-        clean.push({ heading: t.heading.slice(0, 90), summary: t.summary.slice(0, 600), lessons: ls });
-      }
-      fs.writeFileSync(path.join(OUT, `${id}.json`), JSON.stringify({ id, model: MODEL, at: new Date().toISOString().slice(0, 10), topics: clean }) + "\n");
-    } else {
-      const bulletsOf = new Map(w.sections.map((x) => [x.ref, x.bullets])), refs = new Set(w.sections.map((x) => x.ref));
-      const got = new Map((prev.sections || []).map((x) => [x.ref, x]));
-      for (const [, data] of list) for (const x of data.sections || []) {
-        if (!refs.has(x.ref)) continue;
-        if (copied(x.summary, bulletsOf.get(x.ref) || [])) { rejected++; x.summary = ""; }
-        const cand = new Set(w.sections.find((y) => y.ref === x.ref)?.candidates || []);
-        got.set(x.ref, { ref: x.ref, heading: x.heading.slice(0, 90), summary: x.summary.slice(0, 600), lessons: x.lessons.filter((l) => cand.has(l.id)) });
-      }
-      fs.writeFileSync(path.join(OUT, `${id}.json`), JSON.stringify({ id, model: MODEL, at: new Date().toISOString().slice(0, 10), sections: w.sections.map((x) => got.get(x.ref)).filter(Boolean) }) + "\n");
-    }
-  }
+  for (const [id, list] of parts) rejected += await writeResult(byWork.get(id), list);
   fs.writeFileSync(STATE, JSON.stringify(state, null, 2));
   console.log(`${ok} requests read, ${bad} failed (re-run submit with --only for those), ${rejected} summaries rejected as too close to the board's wording. Now run workbook.mjs again to fold them in.`);
+} else if (cmd === "jobs") {
+  // the same work for Claude in this session (subagents) instead of the API: the prompts in job files of about 50,000
+  // tokens each, Gradify's own courses first. Each subagent reads one job file and writes one raw result per request
+  // to data/curriculum/workbook/raw/<custom_id>.json; `ingest` checks and imports them
+  const JOBS = path.join(root, "data/curriculum/workbook/jobs"), RAW = path.join(root, "data/curriculum/workbook/raw");
+  fs.rmSync(JOBS, { recursive: true, force: true }); fs.mkdirSync(JOBS, { recursive: true }); fs.mkdirSync(RAW, { recursive: true });
+  const done = new Set(fs.readdirSync(RAW).map((f) => f.replace(/\.json$/, "")));
+  let { list, reqs } = await allRequests();
+  const course = new Map(list.map((w) => [w.id, w.course]));
+  reqs = reqs.filter((r) => !done.has(r.custom_id)).sort((a, b) => Number(!course.get(a.custom_id.split("~")[0])) - Number(!course.get(b.custom_id.split("~")[0])));
+  const budget = Number(opt("chars") || 180000), jobs = []; let cur = [], size = 0;
+  for (const r of reqs) { const n = r.params.messages[0].content.length; if (cur.length && size + n > budget) { jobs.push(cur); cur = []; size = 0; } cur.push(r); size += n; }
+  if (cur.length) jobs.push(cur);
+  jobs.forEach((j, i) => {
+    const schema = (r) => JSON.stringify(r.params.output_config.format.schema);
+    fs.writeFileSync(path.join(JOBS, `job-${String(i + 1).padStart(3, "0")}.md`), `# Job ${i + 1} of ${jobs.length}: ${j.length} requests\n\n${SYSTEM}\n\nFor each request below, write ONLY a JSON object matching its schema to the file named, with the Write tool. One file per request.\n\n${j.map((r) => `---\n## Request ${r.custom_id}\nWrite to: ${path.join(RAW, `${r.custom_id}.json`)}\nSchema: ${schema(r)}\n\n${r.params.messages[0].content}`).join("\n\n")}\n`);
+  });
+  console.log(`${reqs.length} requests left in ${jobs.length} job files (${JOBS}); the first ${jobs.findIndex((j) => j.some((r) => !course.get(r.custom_id.split("~")[0]))) + 1 || jobs.length} cover Gradify's own courses`);
+} else if (cmd === "ingest") {
+  // check and import what the subagents wrote: every result is validated, copied wording is rejected, and lesson
+  // verdicts are kept only for lessons that were offered
+  const RAW = path.join(root, "data/curriculum/workbook/raw"), byWork = new Map(works().map((w) => [w.id, w])), parts = new Map();
+  let ok = 0, bad = 0, rejected = 0;
+  for (const f of fs.readdirSync(RAW).filter((x) => x.endsWith(".json"))) {
+    const cid = f.replace(/\.json$/, ""), [id, part] = cid.split("~");
+    let data; try { data = JSON.parse(fs.readFileSync(path.join(RAW, f), "utf8")); } catch { bad++; console.warn(`${cid}: not JSON`); fs.unlinkSync(path.join(RAW, f)); continue; }
+    const valid = part === "t" ? Array.isArray(data.topics) && data.topics.every((t) => typeof t.heading === "string" && typeof t.summary === "string" && Array.isArray(t.bullets))
+      : Array.isArray(data.sections) && data.sections.every((x) => typeof x.ref === "string" && typeof x.heading === "string" && typeof x.summary === "string" && Array.isArray(x.lessons));
+    if (!valid) { bad++; console.warn(`${cid}: wrong shape`); fs.unlinkSync(path.join(RAW, f)); continue; }
+    if (!parts.has(id)) parts.set(id, []); parts.get(id).push([part, data]); ok++;
+  }
+  fs.mkdirSync(OUT, { recursive: true });
+  for (const [id, list] of parts) rejected += await writeResult(byWork.get(id), list);
+  console.log(`${ok} results imported for ${parts.size} specifications, ${bad} removed (re-run jobs for them), ${rejected} summaries rejected as too close to the board's wording.`);
 } else {
   console.log("Usage: workbook-ai.mjs estimate | submit [--only <ids>] [--course <slug>] | collect");
 }
