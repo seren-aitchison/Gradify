@@ -223,7 +223,7 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const routes = { library: () => renderMyLibrary({ view, store, esc, toast, signedIn: store?.mode === "cloud" }), review: () => renderReview({ view, store, esc, toast, signedIn: store?.mode === "cloud" }), "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
+const routes = { library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -449,6 +449,9 @@ async function renderShared() {
   location.replace(`#/deck/${doc.id}`);
 }
 
+// #/library (your submissions) and #/review (moderators): kit/app/library-views.js
+function renderLibraryRoute() { return renderMyLibrary({ view, store, esc, toast, signedIn: store?.mode === "cloud" }); }
+function renderReviewRoute() { return renderReview({ view, store, esc, toast, signedIn: store?.mode === "cloud" }); }
 // #/import-plan: a timetable made with the free revision timetable generator (tools/revision-timetable-generator/)
 // becomes study blocks in the learner's plan. Checked on the way in; anything already in the plan isn't added twice.
 async function renderImportPlan() {
