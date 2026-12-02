@@ -2231,6 +2231,7 @@ async function start() {
   markLocks();
   sendOrKeep(async () => store).catch(() => {});   // reports and feedback that waited on this device
   syncMirror(profile);   // the account's settings, for every site in this browser
+  import("../core/studying.js").then((m) => m.syncStudying(store)).catch(() => {});   // "Your courses", on every device
   // calendar links saved before November 2026 are removed from the account and this browser (a feed link works like
   // a password); events already imported from them stay in the plan, and the calendar panel says so once
   {

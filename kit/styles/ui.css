@@ -412,6 +412,8 @@ html[data-motion="reduce"] :is(.gx-toast, .gx-layer, .gx-dialog, .gx-panel, .gx-
 .gx-pw-ls a { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 12px; border-radius: 10px; border: 1px solid var(--line); text-decoration: none; color: inherit; font-size: 14px; }
 .gx-pw-ls a:hover { border-color: var(--a); }
 .gx-pw-ls a.done { background: rgba(106, 168, 79, .14); border-color: transparent; }
+.gx-pw-ls a.partly { border-style: dashed; }
+.gx-pw-sum { margin: 4px 0 0; color: var(--mute); font-size: 14.5px; line-height: 1.5; max-width: 64ch; }
 .gx-pw-results { margin-top: 12px; }
 .gx-pw-hits { margin-bottom: 10px; }
 /* breadcrumbs collapse on a phone: Gradify, then the last two steps */

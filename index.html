@@ -166,6 +166,9 @@
           <a class="ds-btn" href="app.html#/new">Turn my notes into flashcards</a>
           <a class="ds-more" href="#how">See how it works</a>
         </div>
+        <!-- What are you studying? Level → subject → exam board specification (kit/ui/study-picker.js), in the hero so a
+             student finds their own course on the first screen -->
+        <div class="home-study" id="studying" aria-label="Find your course"><div data-study-picker><p><a href="/explore.html#/pathways">Find your course by subject, exam board or country</a></p></div></div>
         <p class="hero-who">For students from GCSE to postgraduate, teachers and self-learners. No sign-up to start: <a href="/tools/">free grade calculators and planners</a> · <a href="/topics/">topic quizzes in 30+ subjects</a> · <a href="/tools/study-timer/">a study timer</a></p>
         <div class="resume-home" data-resume></div>
         <ul class="hero-proof" aria-label="What's included">
@@ -182,11 +185,7 @@
     <!-- Continue learning: the last lessons opened in any Gradify course on this device (kit/core/continue.js) -->
     <section class="continue-strip" id="continue" hidden></section>
 
-    <!-- What are you studying? Level → subject → exam board specification (kit/ui/study-picker.js) -->
-    <section class="home-study" id="studying" aria-label="Find your course" style="max-width:1100px;margin:8px auto 28px;padding:0 16px">
-      <div data-study-picker><p><a href="/explore.html#/pathways">Find your course by subject, exam board or country</a></p></div>
-    </section>
-    <script type="module">import("/kit/ui/study-picker.js").then((m) => m.mountStudyPicker(document.querySelector("#studying [data-study-picker]"))).catch(() => {});</script>
+    <script type="module">import("/kit/ui/study-picker.js").then((m) => m.mountStudyPicker(document.querySelector("#studying [data-study-picker]"), { sub: "Pick your level, subject and exam board: Gradify shows exactly what's on your course." })).catch(() => {});</script>
 
     <!-- How Gradify works -->
     <section class="how" id="how" aria-labelledby="how-title">

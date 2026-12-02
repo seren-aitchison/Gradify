@@ -88,7 +88,7 @@ import { specsFor } from "../specs/index.js";
 import { specMastery } from "../learning/spec-mastery.js";
 import { specPageHtml, topicPageHtml, pointPageHtml, specSummaryHtml } from "./spec-view.js";
 import { subjectById } from "../curriculum/subjects.js";
-import { current as studyingNow } from "../core/studying.js";
+import { current as studyingNow, syncStudying } from "../core/studying.js";
 import { specFit } from "../core/spec-fit.js";
 import { STRATEGIES, explain as explainWay, available as waysFor, rank as rankWays, stats as wayStats, record as wayRecord, shown as wayShown, answered as wayAnswered } from "../learning/explain.js";
 import { lessonSteps, finalCheck, untried } from "./blocks.js";
@@ -274,6 +274,9 @@ export function mountCourse(root, cfg) {
   trackView(cfg.site);
   let prof = null;
   const GOAL_FOR = (m) => (m <= 10 ? 20 : m <= 20 ? 30 : m <= 45 ? 50 : 100);
+  // "Your courses" follows a signed-in learner between devices (kit/core/studying.js); the chip redraws if it changed
+  store().then((st) => syncStudying(st)).catch(() => {});
+  addEventListener("gradify:studying-synced", () => { if (["home", "overview", "lesson"].includes(root.dataset.view)) route(); });
   store().then((st) => st.getProfile()).then((p) => { prof = { ...p, learner: learnerOf(p) }; if (!S.goalChosen && p?.daily_minutes) S.goal = GOAL_FOR(p.daily_minutes); paintSide(); }).catch(() => {});
 
   // notes, loaded a unit at a time

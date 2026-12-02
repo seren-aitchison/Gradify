@@ -62,9 +62,46 @@ test("the workbook index holds facts and headings only, and every row is complet
     assert.deepEqual(Object.keys(d).sort(), ["course", "id", "note", "sections"], f);
     assert.ok(ids.has(d.id) && f === `${d.id}.json`, f);
     for (const x of d.sections) {
-      assert.deepEqual(Object.keys(x).sort(), ["lessons", "ref", "title"], f);
+      assert.ok(Object.keys(x).every((k) => ["lessons", "ref", "title", "summary"].includes(k)), `${f}: ${Object.keys(x)}`);
+      assert.ok(!x.summary || x.summary.length <= 600, `${f} ${x.ref}: a summary, not a passage`);
       assert.ok(x.title.length <= 90 && x.ref.length <= 20, `${f} ${x.ref}: a heading`);
-      for (const l of x.lessons) assert.ok(/^u\d{2}-\d{2}$/.test(l.id) && ["strong", "moderate"].includes(l.band), `${f} ${x.ref}`);
+      for (const l of x.lessons) assert.ok(/^u\d{2}-\d{2}$/.test(l.id) && ["strong", "moderate", "checked", "partly"].includes(l.band), `${f} ${x.ref}`);
+    }
+  }
+});
+
+test("your courses follow the account: newest change wins, removals stick, both sides end up the same", async () => {
+  const { mergeStudying, syncStudying, studying, choose, forget } = await import("../kit/core/studying.js");
+  const e = (spec, at) => ({ spec, name: spec, at });
+  // union, newest first; a choice newer than a removal survives it; an older one doesn't
+  const m = mergeStudying({ list: [e("a", 10), e("b", 20)], removed: { c: 25 } }, { list: [e("c", 30), e("b", 5), e("d", 1)], removed: { d: 2 } });
+  assert.deepEqual(m.list.map((x) => [x.spec, x.at]), [["c", 30], ["b", 20], ["a", 10]]);
+  assert.equal(mergeStudying({ list: Array.from({ length: 9 }, (_, i) => e(`s${i}`, i + 1)) }, {}).list.length, 6);
+  // a device and an account: the device's new choice reaches the account, the account's reaches the device
+  const mem = new Map();
+  globalThis.localStorage = { getItem: (k) => mem.get(k) ?? null, setItem: (k, v) => mem.set(k, String(v)), removeItem: (k) => mem.delete(k) };
+  globalThis.addEventListener = () => {}; globalThis.dispatchEvent = () => {}; globalThis.CustomEvent = class { constructor(t, o) { this.type = t; this.detail = o?.detail; } };
+  let profile = { learner: { studying: { list: [e("sqa-higher-chemistry", Date.now() - 1000)], removed: {} } } };
+  const store = { getProfile: async () => profile, saveProfile: async (p) => { profile = { ...profile, ...p }; return profile; } };
+  choose({ spec: "aqa-gcse-biology", name: "AQA GCSE Biology" });
+  await syncStudying(store);
+  assert.deepEqual(studying().map((x) => x.spec), ["aqa-gcse-biology", "sqa-higher-chemistry"], "the device has both");
+  assert.deepEqual(profile.learner.studying.list.map((x) => x.spec), ["aqa-gcse-biology", "sqa-higher-chemistry"], "the account has both");
+  // removed on this device: gone from the account at the next sync, and not brought back
+  forget("sqa-higher-chemistry"); await syncStudying(store);
+  assert.deepEqual(profile.learner.studying.list.map((x) => x.spec), ["aqa-gcse-biology"]);
+  for (const k of ["localStorage", "addEventListener", "dispatchEvent", "CustomEvent"]) delete globalThis[k];
+});
+
+test("Claude's results hold Gradify's own words and lesson verdicts only, never the board's bullet text", () => {
+  const dir = new URL("../kit/curriculum/catalogue-ai/", import.meta.url);
+  let files = []; try { files = readdirSync(dir); } catch { return; }   // the pass hasn't run yet
+  for (const f of files) {
+    const d = JSON.parse(readFileSync(new URL(f, dir), "utf8"));
+    assert.ok(Object.keys(d).every((k) => ["id", "model", "at", "sections", "topics"].includes(k)), f);
+    for (const x of [...(d.sections || []), ...(d.topics || [])]) {
+      assert.ok(Object.keys(x).every((k) => ["ref", "heading", "summary", "lessons"].includes(k)), `${f}: ${Object.keys(x)}`);
+      assert.ok(x.heading.length <= 90 && x.summary.length <= 600, f);
     }
   }
 });

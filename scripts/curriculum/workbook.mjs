@@ -16,7 +16,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { propose } from "./engine.mjs";
+import { propose, tokens } from "./engine.mjs";
 import { lessonsOf } from "../growth/lesson-readiness.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
@@ -130,6 +130,17 @@ function cleanSection(ref, title) {
   return { ref, title: title.replace(/^[A-Z][A-Z ,'&-]{6,}$/, (x) => x[0] + x.slice(1).toLowerCase()) };
 }
 
+/** a line that is a heading: short, title-like, not a sentence or an instruction (a heading or null) */
+const NOT_HEADING = /^(content|contents|introduction|overview|aims?|this covers|candidates|learners|students|note|notes|guidance|further|full|assessment|the |a |an |and |or |to |in |of |for |with |by |as |at |on |is |are |be |use |using |recall |describe |explain |identify |know |understand |include|including|e\.g|i\.e|page|version|copyright|©)/i;
+function headingLine(t) {
+  t = t.replace(/\s+/g, " ").trim();
+  const words = t.split(" ");
+  if (/\b(Press|Penguin|Heinemann|Publish\w*|Books?|edited|eds?\.|Chapters?|Volume|Edition|Psalm|Genesis|Romans|Summa)\b|\d+[.:]\d+|, [A-Z][a-z]+ [A-Z]/.test(t)) return null;
+  if (t.length < 4 || t.length > 60 || words.length > 7 || /[.;,:?!]$|[0-9]{3,}|•/.test(t) || NOT_HEADING.test(t)) return null;
+  if (!/^[A-Z]/.test(t) || words.filter((w) => /^[a-z]/.test(w) && !/^(and|of|the|in|for|to|with|on|at|a|an|or)$/.test(w)).length > 3) return null;
+  return t;
+}
+
 // ---------- read ----------
 const sources = table(path.join(dir, "Sources.csv"));
 const catalogue = JSON.parse(fs.readFileSync(path.join(root, "kit/api/v1/catalogue.json"), "utf8")).courses;
@@ -151,22 +162,55 @@ const lessonCache = new Map();
 const lessonsFor = async (slugName) => { if (!lessonCache.has(slugName)) lessonCache.set(slugName, await lessonsOf([slugName]).catch(() => [])); return lessonCache.get(slugName); };
 fs.mkdirSync(path.join(root, "kit/curriculum/catalogue"), { recursive: true });
 for (const f of fs.readdirSync(path.join(root, "kit/curriculum/catalogue"))) if (f.endsWith(".json")) fs.unlinkSync(path.join(root, "kit/curriculum/catalogue", f));
-let mapped = 0;
+let mapped = 0; const STATS = { kept: 0, dropped: 0 };
+const BOARD_NAME = (k) => Object.values(BOARD).find((b) => b[0] === k)?.[1] || k;
+// private: bullet text for the Claude pass. data/curriculum/workbook/ is in .gitignore
+const WORK = path.join(root, "data/curriculum/workbook/work"); fs.mkdirSync(WORK, { recursive: true });
+const writeWork = (w) => fs.writeFileSync(path.join(WORK, `${w.id}.json`), JSON.stringify(w));
+// public: what the Claude pass wrote (Gradify's own words, lesson verdicts): kit/curriculum/catalogue-ai/<id>.json
+const readAi = (id) => { try { return JSON.parse(fs.readFileSync(path.join(root, "kit/curriculum/catalogue-ai", `${id}.json`), "utf8")); } catch { return null; } };
+const writeOut = (s, out, note) => fs.writeFileSync(path.join(root, "kit/curriculum/catalogue", `${s.id}.json`), JSON.stringify({ ...out, course: s.course, note }) + "\n");
 for (const tab of tabs) {
   const file = tabFile(tab); if (!file) { console.warn("no CSV for tab", tab); continue; }
   const per = new Map();
   for (const r of table(file)) {
     const s = byKey.get(keyOf(r)); if (!s) continue;
-    const e = per.get(s.id) || per.set(s.id, { secs: new Map(), bullets: [] }).get(s.id);
+    const e = per.get(s.id) || per.set(s.id, { secs: new Map(), bullets: [], alt: new Map(), altBullets: [], cur: null, all: [] }).get(s.id);
     const sec = cleanSection(r["Section"] || "", r["Section title"] || "");
     if (sec && !e.secs.has(sec.ref)) e.secs.set(sec.ref, sec.title);
     const text = `${r["Topic / label"] || ""} ${r["Specification bullet"] || ""} ${r["Guidance"] || ""}`.trim();
     if (sec && text) e.bullets.push({ ref: `${sec.ref}#${e.bullets.length}`, section: sec.ref, title: sec.title, text });
+    if (text && e.all.length < 400) e.all.push(text.slice(0, 400));
+    // where the document has no numbered sections, its headings were read as short lines of their own ("Locational
+    // knowledge", "Scope of study"): those become the topics, numbered in order, and the lines after belong to them
+    if (!sec) {
+      const h = headingLine(r["Specification bullet"] || "");
+      if (h && ![...e.alt.values()].includes(h)) { e.cur = `Part ${e.alt.size + 1}`; e.alt.set(e.cur, h); }
+      else if (e.cur && text) e.altBullets.push({ ref: `${e.cur}#${e.altBullets.length}`, section: e.cur, title: e.alt.get(e.cur), text });
+    }
   }
   for (const s of specs.filter((x) => x.tab === tab)) {
-    const e = per.get(s.id); const secs = e ? [...e.secs].slice(0, 160) : [];
+    const e = per.get(s.id);
+    // too few numbered sections: use the headings read as lines of their own, when there are enough of them
+    if (e && e.secs.size < 3 && e.alt.size >= 3) { e.secs = e.alt; e.bullets = e.altBullets; s.headings = "lines"; }
+    const secs = e ? [...e.secs].slice(0, 160) : [];
     s.sections = secs.length;
-    if (secs.length < 3 || s.quality === "thin") { s.sections = 0; continue; }   // too few clean headings to be worth a list
+    const listable = secs.length >= 3 && s.quality !== "thin" && s.board !== "qaa";
+    // the private work file the Claude pass reads (scripts/curriculum/workbook-ai.mjs): bullet text, never committed
+    const work = { id: s.id, name: `${BOARD_NAME(s.board)} ${s.q.name} ${s.name}`, years: s.years, course: s.course, mode: listable ? "sections" : "topics",
+      sections: listable ? secs.map(([ref, title]) => ({ ref, title, bullets: e.bullets.filter((b) => b.section === ref).slice(0, 30).map((b) => b.text.slice(0, 400)), candidates: [] })) : [],
+      bullets: listable ? [] : (e?.all || []) };
+    const ai = readAi(s.id);
+    if (!listable) {
+      writeWork(work);
+      // no usable headings in the document: the topics Claude wrote from its bullets, when that pass has run
+      if (ai?.topics?.length) {
+        const out = { id: s.id, sections: ai.topics.map((t, i) => ({ ref: String(i + 1), title: t.heading, summary: t.summary, lessons: (t.lessons || []).slice(0, 3) })) };
+        s.sections = out.sections.length; s.linked = out.sections.filter((x) => x.lessons.length).length; if (s.linked) mapped++;
+        writeOut(s, out, "Topics and summaries written by Gradify from the board's specification; lessons matched automatically, not yet checked by a teacher.");
+      } else s.sections = 0;
+      continue;
+    }
     const out = { id: s.id, sections: secs.map(([ref, title]) => ({ ref, title, lessons: [] })) };
     const lessons = s.course ? await lessonsFor(s.course) : [];
     if (lessons.length && e.bullets.length) {
@@ -179,21 +223,47 @@ for (const tab of tabs) {
           m.set(c.id, [v[0] + c.score, c.band === "strong" || v[1] === "strong" ? "strong" : "moderate"]);
         }
       }
+      // a sense check on every suggestion: the lesson's own title must share a word with the section (its heading and
+      // its bullets). The matcher scores whole lessons, so a lesson that only mentions the topic in passing ("B
+      // lymphocytes" under "Cell differentiation") can rank; its title gives it away
+      const titleOf = new Map(lessons.map((x) => [x.id, new Set(tokens(x.L.title))]));
+      const vocab = new Map(); for (const b of e.bullets) { const v = vocab.get(b.section) || vocab.set(b.section, new Set(tokens(b.title))).get(b.section); for (const w of tokens(b.text)) v.add(w); }
+      const cand = new Map(); for (const p of props) { const sec = p.ref.split("#")[0], m = cand.get(sec) || cand.set(sec, new Map()).get(sec); for (const c of p.candidates) m.set(c.id, (m.get(c.id) || 0) + c.score); }
+      for (const w of work.sections) w.candidates = [...(cand.get(w.ref) || [])].sort((a, b) => b[1] - a[1]).slice(0, 5).map(([id]) => id);
       for (const x of out.sections) {
         const m = votes.get(x.ref); if (!m) continue;
-        x.lessons = [...m].sort((a, b) => b[1][0] - a[1][0]).slice(0, 3).map(([id, [, band]]) => ({ id, band }));
+        const v = vocab.get(x.ref) || new Set();
+        const ranked = [...m].sort((a, b) => b[1][0] - a[1][0]);
+        const head = new Set(tokens(x.title));
+        const keep = ranked.filter(([id, [, band]]) => { const t = [...(titleOf.get(id) || [])]; return t.some((w) => head.has(w)) || (band === "strong" && t.some((w) => v.has(w))); });
+        STATS.kept += Math.min(3, keep.length); STATS.dropped += Math.min(3, ranked.length) - Math.min(3, keep.length);
+        x.lessons = keep.slice(0, 3).map(([id, [, band]]) => ({ id, band }));
       }
+    }
+    writeWork(work);
+    let note = "Section headings from the official specification; lessons are matcher suggestions, not yet checked by a person.";
+    // Claude's pass, when it has run: a summary of each section in Gradify's own words, a clearer heading where the
+    // document's was cut off, and only the candidate lessons it judged to teach the section
+    if (ai?.sections?.length) {
+      const by = new Map(ai.sections.map((x) => [x.ref, x]));
+      for (const x of out.sections) {
+        const a = by.get(x.ref); if (!a) continue;
+        if (a.heading) x.title = a.heading.slice(0, 90);
+        if (a.summary) x.summary = a.summary.slice(0, 600);
+        x.lessons = (a.lessons || []).filter((l) => l.verdict === "teaches" || l.verdict === "partly").slice(0, 3).map((l) => ({ id: l.id, band: l.verdict === "teaches" ? "checked" : "partly" }));
+      }
+      if (out.sections.filter((x) => by.has(x.ref)).length >= 0.9 * out.sections.length) note = "Section numbers from the official specification; summaries written by Gradify; lessons checked by AI against the specification, not yet by a teacher.";
     }
     s.linked = out.sections.filter((x) => x.lessons.length).length;
     if (s.linked) mapped++;
-    fs.writeFileSync(path.join(root, "kit/curriculum/catalogue", `${s.id}.json`), JSON.stringify({ ...out, course: s.course, note: "Section headings from the official specification; lessons are matcher suggestions, not yet checked by a person." }) + "\n");
+    writeOut(s, out, note);
   }
   process.stdout.write(`${tab}: ${specs.filter((x) => x.tab === tab).length} specifications\n`);
 }
 
 // ---------- one row per specification: a document listed twice keeps the copy with more sections ----------
 { const best = new Map(); for (const s of specs) { const k = [s.board, s.q.key, s.name, s.code].join("|"), o = best.get(k); if (!o || (s.sections || 0) > (o.sections || 0)) best.set(k, s); }
-  for (let i = specs.length - 1; i >= 0; i--) { const s = specs[i]; if (best.get([s.board, s.q.key, s.name, s.code].join("|")) !== s) { specs.splice(i, 1); const f = path.join(root, "kit/curriculum/catalogue", `${s.id}.json`); if (fs.existsSync(f)) fs.unlinkSync(f); } } }
+  for (let i = specs.length - 1; i >= 0; i--) { const s = specs[i]; if (best.get([s.board, s.q.key, s.name, s.code].join("|")) !== s) { specs.splice(i, 1); const f = path.join(root, "kit/curriculum/catalogue", `${s.id}.json`), w = path.join(WORK, `${s.id}.json`); for (const x of [f, w]) if (fs.existsSync(x)) fs.unlinkSync(x); } } }
 
 // ---------- write the index ----------
 const boards = Object.values(BOARD).map(([key, name, kind]) => ({ key, name, kind, specs: specs.filter((s) => s.board === key).length })).filter((b) => b.specs);
@@ -206,4 +276,5 @@ const head = `// Generated by node scripts/curriculum/workbook.mjs from the spec
 //   SPEC row: [id, board, qualification, name, code, years, subject tab, Gradify course, official page, read quality, sections, sections with suggested lessons]
 `;
 fs.writeFileSync(path.join(root, "kit/curriculum/catalogue.js"), `${head}export const BOARDS = ${JSON.stringify(boards)};\nexport const QUALS = ${JSON.stringify(quals)};\nexport const SPEC_ROWS = ${JSON.stringify(compact).replace(/\],\[/g, "],\n[")};\n`);
+console.log(`sense check: kept ${STATS.kept} suggestions, dropped ${STATS.dropped}`);
 console.log(`\n${specs.length} specifications, ${boards.length} bodies, ${quals.length} qualifications; ${specs.filter((s) => s.sections).length} with sections, ${mapped} with suggested lessons`);
