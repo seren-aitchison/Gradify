@@ -222,7 +222,7 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const routes = { shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
+const routes = { "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -446,6 +446,27 @@ async function renderShared() {
   globalThis.gradifyConsent?.event("pack_saved", { cards: pack.cards.length });
   toast(`Saved ${pack.cards.length} cards to your Gradify.`);
   location.replace(`#/deck/${doc.id}`);
+}
+
+// #/import-plan: a timetable made with the free revision timetable generator (tools/revision-timetable-generator/)
+// becomes study blocks in the learner's plan. Checked on the way in; anything already in the plan isn't added twice.
+async function renderImportPlan() {
+  let raw = null; try { raw = JSON.parse(localStorage.getItem("gradify.import.plan") || "null"); localStorage.removeItem("gradify.import.plan"); } catch { raw = null; }
+  const blocks = (Array.isArray(raw?.blocks) ? raw.blocks : []).filter((b) => /^\d{4}-\d{2}-\d{2}$/.test(b?.day || "") && b.day >= today()
+    && Number.isInteger(b.start_min) && Number.isInteger(b.end_min) && b.start_min >= 0 && b.end_min > b.start_min && b.end_min <= 1440 && typeof b.title === "string").slice(0, 400);
+  if (!blocks.length) { view.innerHTML = `<div class="panel glass"><h3>No timetable to add</h3><p class="sub">Make one with the free revision timetable generator, then press “add this timetable to your Smart Plan”.</p><a class="btn btn-primary lg" href="/tools/revision-timetable-generator/"><span>Make a revision timetable</span></a></div>`; return; }
+  view.innerHTML = '<div class="loading" aria-busy="true"></div>';
+  const have = await store.listBlocks(blocks[0].day, blocks.at(-1).day).catch(() => []);
+  const key = (b) => `${b.day}|${b.start_min}|${String(b.title).trim().toLowerCase()}`, seen = new Set(have.map(key));
+  let added = 0;
+  for (const b of blocks) {
+    if (seen.has(key(b))) continue;
+    try { await store.saveBlock({ day: b.day, start_min: b.start_min, end_min: b.end_min, title: b.title.slice(0, 120), cal: "study" }); added++; seen.add(key(b)); }
+    catch (e) { console.warn("Block not added", e?.message); break; }
+  }
+  globalThis.gradifyConsent?.event("timetable_imported", { blocks: added });
+  toast(added ? `Added ${added} study blocks to your Smart Plan.` : "Your timetable is already in your Smart Plan.");
+  location.replace("#/plan");
 }
 
 // ---------- The Gradify Pro launch offer ----------
@@ -719,12 +740,13 @@ const GROUNDED = {
 // The moment of value: a study pack has just been made. Learners on Free see what Gradify Pro would do with it, once a
 // week at most (a "Not now" hides it for 7 days). Only when Pro is on sale and plans are enforced for this learner.
 const UPSELL_KEY = "gradify.upsell.deck";
-function deckUpgradeHtml(n) {
+function deckUpgradeHtml(n, title = "this pack") {
   if (store.mode !== "cloud" || !PLUS_ON_SALE || !ACCESS.enforced || ACCESS.plan !== "free" || n < 3) return "";
   const hidden = Number(readJsonSafe(UPSELL_KEY, 0)) || 0;
   if (Date.now() - hidden < 7 * 864e5) return "";
-  return actionCard({ cls: "deck-upgrade", kicker: "Gradify Pro", title: `Let Gradify plan when to revise these ${n} cards`, iconSvg: icon("calendar"),
-    why: "Gradify Pro builds your revision plan around your exam date, puts it in your calendar, reminds you when it's time, and works on every device.",
+  // the outcome, in the context of what they've just made; the price, the free plan and the confirmation step all said plainly
+  return actionCard({ cls: "deck-upgrade", kicker: "Take your revision further", title: `Turn these ${n} cards into a revision schedule`, iconSvg: icon("calendar"),
+    why: `You've made “${String(title).slice(0, 60)}”. Gradify Pro schedules when to revise it around your exam, shows the topics that need more practice, tracks your progress across subjects, and lets you make unlimited study packs. £${PLAN_PRICES.plus.month / 100}/month, cancel anytime. The free plan stays available, and no subscription starts until you confirm it at checkout.`,
     actions: [{ label: TRIAL_DAYS > 0 ? `Try Pro free for ${TRIAL_DAYS} days` : "Get Gradify Pro", icon: "sparkles", attrs: "data-upgrade" }, { label: "Not now", soft: true, attrs: "data-upgrade-later" }] });
 }
 function wireDeckUpgrade() {
@@ -761,7 +783,7 @@ async function renderDeck(id) {
       <div class="${flagged.length ? "warn" : ""}"><b>${flagged.length}</b><span>to check</span></div>
       <div><b>${cards.filter(isLearned).length}</b><span>learned</span></div>
     </div>
-    ${deckUpgradeHtml(cards.length)}
+    ${deckUpgradeHtml(cards.length, doc.title)}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it schedules these cards and your next ones around it. About a minute.") : ""}
     ${store.mode !== "cloud" && cloudConfigured() ? savePanel(`Save these ${cards.length} cards to your free account`, "Keep this pack on every device, and let Gradify plan your revision around your exam.") : ""}
     ${cards.length ? packShareHtml(cards.length) : sharePanel()}
