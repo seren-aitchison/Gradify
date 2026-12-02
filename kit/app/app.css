@@ -2274,3 +2274,5 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 .wel-acts a > span:last-child { display: grid; gap: 2px; font-size: 14px; }
 .wel-acts em { font-style: normal; font-size: 12px; color: #7c3aed; }
 @media (max-width: 560px) { .onb-cards.sm { grid-template-columns: repeat(2, minmax(0, 1fr)); } .onb-cards.sm .onb-card { min-height: 96px; } }
+.wel-chips-solo { max-width: 760px; margin: 0 auto; width: 100%; justify-content: center; }
+.wel-chips-solo.wel-claims { text-align: center; }

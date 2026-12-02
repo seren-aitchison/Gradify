@@ -76,8 +76,8 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `study_plan_block_done` | `kit/lifeos/calendar.js` | `minutes` |
 | `upgrade_prompt_click` | `kit/app/main.js`, the Gradify Pro card on a study pack (Free learners) | `where` |
 | `signup_started` | `kit/data/store.js`, when an email sign-in link is sent or Google sign-in begins (new and returning people alike; `sign_up` vs `login` then says which finished) | `method` |
-| `welcome_view` | `kit/app/welcome-view.js`, each screen of the welcome (#/welcome) as it opens | `step` (prefs, goal, easier, preview, account, first), `n`, `variant` |
-| `welcome_answer` | the same, when a question screen is answered (choices only, never free text) | `step`; prefs: `styles`, `session`, `planning`; goal: `level`, `aim`, `subjects` (a count), `has_date`; easier: `easier` |
+| `welcome_view` | `kit/app/welcome-view.js`, each screen of the welcome (#/welcome) as it opens | `step` (prefs, level, subjects, aim, easier, preview, account, first), `n`, `variant` |
+| `welcome_answer` | the same, when a question screen is answered (choices only, never free text) | `step`; prefs: `styles`, `session`, `planning`; level: `level`; subjects: `subjects` (a count), `first`; aim: `aim`, `has_date`; easier: `easier` |
 | `welcome_skip` / `welcome_skip_all` | "Skip this question" / "Skip set-up" | `step` |
 | `welcome_setup_saved` | the answers saved to the profile (after screen 3) | `level`, `subjects` |
 | `welcome_account` / `welcome_account_later` | the account screen: email link or Google / "Not now" | `method` |
