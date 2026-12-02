@@ -41,7 +41,7 @@ test("one toast (331, 346): no tool keeps its own toast region", () => {
 test("one way to draw a screen (336, 341): every app screen draws through its route's own view", () => {
   const src = readFileSync("kit/app/main.js", "utf8");
   // the screens named in the route table, and the ones added to it later
-  const table = src.match(/const routes = \{([^}]*)\}/)[1];
+  const table = src.match(/^const routes = \{(.*)\};$/m)[1];
   const named = [...table.matchAll(/:\s*(render\w+)/g), ...src.matchAll(/^routes\.\w+ = (render\w+);/gm)].map((m) => m[1]);
   assert.ok(named.length > 15, "found the app's screens");
   for (const n of new Set(named)) {
@@ -54,8 +54,9 @@ test("one way to draw a screen (336, 341): every app screen draws through its ro
     const top = src.slice(at).split("\n").slice(1, 4).join("\n");
     assert.match(top, /const \$ = \(sel, el = view\) => el\.querySelector\(sel\);/, `${n} scopes $() to its own view`);
   }
-  // the routes written in place take it as their third argument
+  // the routes written in place, in the table or added to it, take it as their third argument
   for (const m of src.matchAll(/^routes\.(\w+) = (async )?\(([^)]*)\) =>/gm)) assert.match(m[3], /\bview\b/, `routes.${m[1]} takes its route's view`);
+  for (const m of table.matchAll(/(\w+):\s*(async )?\(([^)]*)\) =>/g)) assert.match(m[3], /\bview\b/, `routes.${m[1]} takes its route's view and passes it on`);
 });
 
 test("errors (343): what went wrong, why, and always a way on", () => {

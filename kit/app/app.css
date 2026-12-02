@@ -2226,3 +2226,53 @@ html.onb .lo-shell { display: block; }   /* the sidebar's grid column goes with 
 .micro-row .cp-pill small { opacity: .75; margin-left: 4px; font-weight: 400; }
 .welcome-back h2 { margin: 0 0 6px; font-size: 1.15rem; }
 .welcome-back p { margin: 0 0 12px; color: var(--mute); max-width: 62ch; }
+
+/* the preference-led welcome (#/welcome, kit/app/welcome-view.js): the set-up screen's look, with smaller cards
+   so three short questions fit on one screen, subject chips, and the study-space preview */
+.wel-group { border: 0; margin: 0 auto; padding: 0; max-width: 760px; width: 100%; display: grid; gap: 12px; }
+.wel-group legend { padding: 0; margin-bottom: 12px; font-size: 17px; }
+.wel-group legend span { color: var(--mute, #5b6478); font-size: 14px; font-weight: 400; }
+.onb-cards.sm { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+.onb-cards.sm .onb-card { min-height: 112px; padding: 16px 12px; gap: 6px; border-radius: 18px; }
+.onb-cards.sm .onb-ic { width: 40px; height: 40px; border-radius: 12px; }
+.onb-cards.sm .onb-ic svg { width: 22px; height: 22px; }
+.wel-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.wel-chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border-radius: 99px; border: 2px solid transparent; background: rgba(var(--ink-rgb, 17, 24, 39), .055); color: var(--fg); font: inherit; font-weight: 600; cursor: pointer; }
+.wel-chip small { font-size: 12px; font-weight: 500; color: var(--mute, #5b6478); }
+.wel-chip[aria-pressed="true"] { border-color: #8b5cf6; background: rgba(139, 92, 246, .16); }
+.wel-chip:focus-visible { outline: 3px solid #8b5cf6; outline-offset: 2px; }
+.wel-claims { display: grid; gap: 4px; margin: 4px 0 0; font-size: 13px; color: var(--mute, #5b6478); }
+.wel-claims:empty { display: none; }
+.wel-preview { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; max-width: 820px; margin: 0 auto; width: 100%; }
+.wel-preview .panel, .wel-recall, .wel-account, .wel-pro { padding: 22px; display: grid; gap: 10px; align-content: start; }
+.wel-next h2, .wel-pro h2 { margin: 0; font-size: 22px; }
+.wel-why { display: flex; gap: 8px; align-items: center; margin: 0; font-size: 14px; color: #7c3aed; }
+.wel-why svg, .wel-then svg, .wel-fine svg, .wel-win svg { width: 18px; height: 18px; flex: none; }
+.wel-then { list-style: none; margin: 6px 0 0; padding: 12px 0 0; border-top: 1px solid rgba(var(--ink-rgb, 17, 24, 39), .1); display: grid; gap: 8px; font-size: 15px; }
+.wel-then li { display: flex; gap: 10px; align-items: center; }
+.wel-q { margin: 0; font-size: 19px; font-weight: 600; }
+.wel-a { margin: 0; font-size: 16px; }
+.wel-rate { display: flex; gap: 8px; flex-wrap: wrap; }
+.wel-win { display: flex; gap: 8px; align-items: center; margin: 0; font-weight: 600; color: var(--gx-ok, #16a34a); }
+.wel-account, .wel-pro { max-width: 560px; margin: 0 auto; width: 100%; }
+.wel-account .signin { display: grid; gap: 10px; }
+.wel-account .signin input { min-height: 50px; border-radius: 14px; border: 1.5px solid rgba(var(--ink-rgb, 17, 24, 39), .18); padding: 0 16px; font: inherit; background: transparent; color: var(--fg); }
+.wel-fine { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 8px; font-size: 14px; color: var(--mute, #5b6478); }
+.wel-fine li { display: flex; gap: 8px; align-items: flex-start; }
+.wel-fine svg { color: var(--gx-ok, #16a34a); margin-top: 1px; }
+.wel-price { margin: 0; font-weight: 600; }
+.wel .wel-recall { max-width: 820px; margin: 0 auto; width: 100%; }
+a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
+.wel-today { padding: 18px 20px; display: grid; gap: 12px; }
+.wel-today-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.wel-today-head h2 { margin: 0; font-size: 18px; }
+.wel-acts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.wel-acts a { display: flex; gap: 12px; align-items: flex-start; padding: 12px; border-radius: 16px; background: rgba(var(--ink-rgb, 17, 24, 39), .045); color: var(--fg); text-decoration: none; height: 100%; }
+.wel-acts a:hover { background: rgba(var(--ink-rgb, 17, 24, 39), .08); }
+.wel-acts .onb-ic { width: 40px; height: 40px; border-radius: 12px; }
+.wel-acts .onb-ic svg { width: 22px; height: 22px; }
+.wel-acts a > span:last-child { display: grid; gap: 2px; font-size: 14px; }
+.wel-acts em { font-style: normal; font-size: 12px; color: #7c3aed; }
+@media (max-width: 560px) { .onb-cards.sm { grid-template-columns: repeat(2, minmax(0, 1fr)); } .onb-cards.sm .onb-card { min-height: 96px; } }
+.wel-chips-solo { max-width: 760px; margin: 0 auto; width: 100%; justify-content: center; }
+.wel-chips-solo.wel-claims { text-align: center; }

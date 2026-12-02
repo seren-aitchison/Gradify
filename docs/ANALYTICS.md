@@ -76,11 +76,49 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `study_plan_block_done` | `kit/lifeos/calendar.js` | `minutes` |
 | `upgrade_prompt_click` | `kit/app/main.js`, the Gradify Pro card on a study pack (Free learners) | `where` |
 | `signup_started` | `kit/data/store.js`, when an email sign-in link is sent or Google sign-in begins (new and returning people alike; `sign_up` vs `login` then says which finished) | `method` |
+| `welcome_view` | `kit/app/welcome-view.js`, each screen of the welcome (#/welcome) as it opens | `step` (prefs, level, subjects, aim, easier, preview, account, first), `n`, `variant` |
+| `welcome_answer` | the same, when a question screen is answered (choices only, never free text) | `step`; prefs: `styles`, `session`, `planning`; level: `level`; subjects: `subjects` (a count), `first`; aim: `aim`, `has_date`; easier: `easier` |
+| `welcome_skip` / `welcome_skip_all` | "Skip this question" / "Skip set-up" | `step` |
+| `welcome_setup_saved` | the answers saved to the profile (after screen 3) | `level`, `subjects` |
+| `welcome_account` / `welcome_account_later` | the account screen: email link or Google / "Not now" | `method` |
+| `welcome_first_action` | the first win: a recall question answered, or a first action chosen | `action` (recall, notes, lesson, practice), `result`, `where` |
+| `welcome_pro_view` / `welcome_pro_click` / `welcome_continue_free` | the Pro card after a first win (Free learners, Pro on sale) | |
+| `welcome_complete` | "Go to my study space" | |
+| `pack_share` | `kit/app/main.js`, "Share this pack" on a study pack | `cards` |
+| `pack_open` / `pack_study_start` / `pack_study_done` / `pack_save` | `pack.html`, a shared pack opened, its first card revealed, all cards seen, "Save to my Gradify" | `cards` |
+| `pack_saved` | `kit/app/main.js` (#/shared), the shared pack added to the learner's own Gradify | `cards` |
 | `sign_up` / `login` | `kit/data/store.js`, once, on return from an email link or Google | `method` |
 | `begin_checkout` | `kit/data/billing.js` | `plan`, `billing_interval`, `currency` |
 | `purchase` | `pricing.html`, once per tab after Stripe returns | `plan`, `value` (monthly price, GBP), `currency` |
 
 Pricing page visits are `page_view`s of `/pricing.html`.
+
+## Does each welcome question help?
+
+The welcome's answers are saved with the learner (`profiles.learner->'welcome'`: styles, session, planning, level,
+subjects, aim, examDate, easier), so they can be read next to what the learner went on to do. For each question,
+compare learners by their answer, and those who skipped it (the key is missing or empty), on:
+
+- activation: a study pack made, or a study session finished, within 7 days of sign-up
+- paid conversion: a `trialing` or `active` subscription within 30 days
+
+```sql
+-- Supabase SQL editor: activation and paid conversion by the "what would make studying easier" answers
+select coalesce(nullif(p.learner->'welcome'->>'easier', '[]'), 'skipped') as easier,
+       count(*) as learners,
+       count(*) filter (where exists (select 1 from documents d where d.user_id = p.id and d.created_at < p.created_at + interval '7 days')) as made_a_pack,
+       count(*) filter (where exists (select 1 from subscriptions s where s.user_id = p.id and s.status in ('trialing', 'active'))) as paid
+from profiles p where p.created_at > '2026-12-02'
+group by 1 order by 2 desc;
+```
+
+Swap `easier` for `session`, `planning`, `aim` or `level` to read another question. In Google Analytics, `welcome_view`
+by `step` is the screen-by-screen funnel, and `welcome_skip` by `step` shows which question people don't want to
+answer. A question that changes neither activation nor conversion, and is often skipped, should go: fewer screens is
+better. With small numbers (dozens of sign-ups), read these as direction, not proof.
+
+The welcome itself against the old first screen is the `welcome-first-screen` experiment in `kit/core/experiments.js`
+(a draft: it runs only once approved, with consenting visitors).
 
 ## Testing
 
