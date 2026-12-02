@@ -122,9 +122,13 @@ async function writeResult(w, list) {
     } else {
       const bulletsOf = new Map(w.sections.map((x) => [x.ref, x.bullets])), refs = new Set(w.sections.map((x) => x.ref));
       const got = new Map((prev.sections || []).map((x) => [x.ref, x]));
+      // a subagent may return the whole "## <ref> <heading>" line as the ref: map it back to the longest ref it starts with
+      const byLength = [...refs].sort((a, b) => b.length - a.length);
+      const refOf = (r) => { r = String(r).trim(); return refs.has(r) ? r : byLength.find((x) => r.startsWith(`${x} `)) || null; };
       for (const [, data] of list) for (const x of data.sections || []) {
-        if (!refs.has(x.ref)) continue;
+        x.ref = refOf(x.ref); if (!x.ref) continue;
         if (copied(x.summary, bulletsOf.get(x.ref) || [])) { rejected++; x.summary = ""; }
+        if (!(bulletsOf.get(x.ref) || []).length) x.summary = "";   // nothing was read for it: a summary would be a guess
         const cand = new Set(w.sections.find((y) => y.ref === x.ref)?.candidates || []);
         got.set(x.ref, { ref: x.ref, heading: x.heading.slice(0, 90), summary: x.summary.slice(0, 600), lessons: x.lessons.filter((l) => cand.has(l.id)) });
       }
@@ -179,7 +183,16 @@ if (cmd === "estimate") {
   const JOBS = path.join(root, "data/curriculum/workbook/jobs"), RAW = path.join(root, "data/curriculum/workbook/raw");
   fs.rmSync(JOBS, { recursive: true, force: true }); fs.mkdirSync(JOBS, { recursive: true }); fs.mkdirSync(RAW, { recursive: true });
   const done = new Set(fs.readdirSync(RAW).map((f) => f.replace(/\.json$/, "")));
+  // requests already imported (in catalogue-ai/) are done too, so a fresh checkout doesn't redo them: a topics request
+  // once its specification has a result, a sections request once every one of its sections has one
+  const imported = (cid) => {
+    const [id, part] = cid.split("~"), f = path.join(OUT, `${id}.json`); if (!fs.existsSync(f)) return false;
+    if (part === "t") return true;
+    const have = new Set((JSON.parse(fs.readFileSync(f, "utf8")).sections || []).map((x) => x.ref)), w = list.find((x) => x.id === id);
+    return !!w && w.sections.slice(Number(part) * CHUNK, (Number(part) + 1) * CHUNK).every((x) => have.has(x.ref));
+  };
   let { list, reqs } = await allRequests();
+  reqs = reqs.filter((r) => !imported(r.custom_id));
   const course = new Map(list.map((w) => [w.id, w.course]));
   reqs = reqs.filter((r) => !done.has(r.custom_id)).sort((a, b) => Number(!course.get(a.custom_id.split("~")[0])) - Number(!course.get(b.custom_id.split("~")[0])));
   const budget = Number(opt("chars") || 180000), jobs = []; let cur = [], size = 0;
@@ -196,6 +209,8 @@ if (cmd === "estimate") {
   const RAW = path.join(root, "data/curriculum/workbook/raw"), byWork = new Map(works().map((w) => [w.id, w])), parts = new Map();
   let ok = 0, bad = 0, rejected = 0;
   for (const f of fs.readdirSync(RAW).filter((x) => x.endsWith(".json"))) {
+    // a subagent may still be writing a file from the last two minutes: leave it for the next ingest
+    if (Date.now() - fs.statSync(path.join(RAW, f)).mtimeMs < 120_000) continue;
     const cid = f.replace(/\.json$/, ""), [id, part] = cid.split("~");
     let data; try { data = JSON.parse(fs.readFileSync(path.join(RAW, f), "utf8")); } catch { bad++; console.warn(`${cid}: not JSON`); fs.unlinkSync(path.join(RAW, f)); continue; }
     const valid = part === "t" ? Array.isArray(data.topics) && data.topics.every((t) => typeof t.heading === "string" && typeof t.summary === "string" && Array.isArray(t.bullets))
