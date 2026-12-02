@@ -116,6 +116,115 @@ export const CLUSTERS = [
       ["What is the total resistance of 4 Ω and 6 Ω in series, and in parallel?", "10 Ω in series; 2.4 Ω in parallel (1/R = 1/4 + 1/6)"]],
     checklist: ["Recall and rearrange speed, acceleration, V = IR, Q = It, P = VI and E = Pt", "Convert units before substituting", "Work out total resistance in series and parallel", "Explain why parallel resistance is less than either branch", "Give answers with units and sensible significant figures"],
   },
+  {
+    slug: "chemical-bonding", course: "chemistry", subject: "Chemistry",
+    title: "Chemical Bonding: Ionic, Covalent and Metallic Explained", h1: "Chemical bonding: ionic, covalent and metallic",
+    description: "Ionic, covalent and metallic bonding, giant and simple structures, and why their properties differ: key ideas, common mistakes and practice questions.",
+    answer: "Atoms bond to reach more stable arrangements of electrons. In ionic bonding a metal transfers electrons to a non-metal, making oppositely charged ions held together by strong electrostatic forces in a giant lattice. In covalent bonding non-metal atoms share pairs of electrons. In metallic bonding positive metal ions sit in a sea of delocalised electrons. The type of bonding and structure explains melting points, conductivity and hardness.",
+    tools: [["relative-formula-mass-calculator", "Mr of a compound"], ["chemical-equation-balancer", "Balance an equation"]],
+    lessons: ["u04-01", "u04-02", "u04-03", "u04-04", "u04-05", "u04-11", "u04-13", "u04-14", "u04-17", "u04-26"],
+    ideas: [["Ionic bonding", "Electrons transfer from metal atoms to non-metal atoms, giving ions with full outer shells. The ions attract strongly in all directions, forming a giant ionic lattice."],
+      ["Properties of ionic compounds", "High melting and boiling points; they conduct electricity when molten or dissolved, because the ions can move, but not as solids."],
+      ["Covalent bond", "A shared pair of electrons between two non-metal atoms."],
+      ["Simple molecular substances", "Strong covalent bonds inside each molecule but weak intermolecular forces between molecules, so low melting and boiling points; they don't conduct electricity."],
+      ["Giant covalent structures", "Diamond (each carbon bonded to four others: very hard, very high melting point, doesn't conduct), graphite (each carbon bonded to three, in layers, with delocalised electrons that conduct) and silicon dioxide."],
+      ["Metallic bonding", "Positive metal ions in a sea of delocalised electrons. Metals conduct, and are malleable because layers of ions can slide over each other."],
+      ["Electronegativity and polar bonds", "An atom's attraction for the shared electrons in a bond. Unequal sharing makes a polar bond."],
+      ["Hydrogen bonding", "A strong intermolecular force between molecules where hydrogen is bonded to nitrogen, oxygen or fluorine."]],
+    worked: ["Why does sodium chloride have a high melting point, but conduct electricity only when molten or dissolved?", "It's a giant ionic lattice: lots of energy is needed to overcome the strong electrostatic forces between the oppositely charged ions. In the solid the ions are fixed in place; when it's molten or dissolved they're free to move and carry the charge."],
+    mistakes: ["Saying covalent bonds break when a simple molecular substance melts: it's the weak forces between molecules that are overcome.", "Saying electrons carry the current in molten ionic compounds: it's the ions.", "Calling an ionic lattice a molecule.", "Forgetting why graphite conducts: each carbon forms three bonds, leaving one delocalised electron.", "Not balancing the charges in an ionic formula: magnesium chloride is MgCl₂, not MgCl."],
+    questions: [["What type of bonding is in magnesium oxide, and how does it form?", "Ionic: magnesium transfers two electrons to oxygen, forming Mg²⁺ and O²⁻ ions"],
+      ["What is the formula of the compound of aluminium ions (Al³⁺) and oxide ions (O²⁻)?", "Al₂O₃ (2 × +3 = +6 balances 3 × −2 = −6)"],
+      ["Why does methane have a low boiling point?", "It's made of simple molecules with weak intermolecular forces, so little energy is needed to separate them; no covalent bonds break"],
+      ["Why does graphite conduct electricity but diamond doesn't?", "In graphite each carbon forms three bonds, leaving delocalised electrons free to move; in diamond all four outer electrons are in bonds"],
+      ["Why are metals malleable?", "Layers of positive ions can slide over each other, while the delocalised electrons keep holding them together"],
+      ["How many covalent bonds does a carbon atom normally form?", "Four"],
+      ["Which can form hydrogen bonds between its molecules: CH₄, NH₃ or HCl?", "NH₃, because hydrogen is bonded to nitrogen"]],
+    checklist: ["Describe ionic, covalent and metallic bonding", "Work out ionic formulae from the charges on the ions", "Explain the properties of giant ionic, simple molecular, giant covalent and metallic substances", "Compare diamond and graphite", "Explain polar bonds and hydrogen bonding (A level)"],
+  },
+  {
+    slug: "cell-biology", course: "biology", subject: "Biology",
+    title: "Cell Biology: Structure, Transport and Revision Questions", h1: "Cell biology: structure and transport",
+    description: "Animal, plant and bacterial cells, organelles, microscopy and magnification, diffusion, osmosis and active transport: key ideas and practice questions.",
+    answer: "All living things are made of cells. Animal and plant cells are eukaryotic, with their DNA inside a nucleus; bacteria are prokaryotic, with no nucleus and their DNA loose in the cytoplasm. Cells exchange substances by diffusion, osmosis and active transport, and microscopes with the magnification formula let you work out how big they really are.",
+    tools: [["magnification-calculator", "Magnification"], ["percentage-change-calculator", "Percentage change (osmosis practical)"], ["standard-deviation-calculator", "Standard deviation"]],
+    lessons: ["u02-02", "u02-03", "u02-04", "u02-05", "u02-07", "u02-08", "u02-10", "u02-12", "u02-17", "u02-20", "u02-21", "u02-23", "u02-25", "u02-26"],
+    ideas: [["Eukaryotic and prokaryotic cells", "Eukaryotic cells (animals, plants, fungi) have a nucleus; prokaryotic cells (bacteria) don't, and are much smaller."],
+      ["Animal cell structures", "Nucleus (genetic material), cytoplasm (where most reactions happen), cell membrane (controls what goes in and out), mitochondria (aerobic respiration) and ribosomes (protein synthesis)."],
+      ["Plant cells also have", "A cellulose cell wall (strengthens the cell), chloroplasts (photosynthesis) and a permanent vacuole filled with cell sap."],
+      ["Bacterial cells", "Cell wall, cell membrane, cytoplasm and ribosomes, with a single loop of DNA and often small rings of DNA called plasmids."],
+      ["Magnification", "Magnification = image size ÷ actual size. Convert to the same units first: 1 mm = 1,000 µm."],
+      ["Diffusion", "The net movement of particles from an area of higher concentration to an area of lower concentration. It needs no energy from the cell."],
+      ["Osmosis", "The movement of water from a dilute solution to a more concentrated one through a partially permeable membrane."],
+      ["Active transport", "Moving substances against a concentration gradient, using energy from respiration, as root hair cells do with mineral ions."],
+      ["Specialised and stem cells", "Cells differentiate to do particular jobs. Stem cells are undifferentiated and can become many kinds of cell."]],
+    worked: ["A cell is 50 mm long in a drawing at ×2,000. How long is it really, in micrometres?", "Convert first: 50 mm = 50,000 µm. Actual size = image size ÷ magnification = 50,000 ÷ 2,000 = 25 µm."],
+    mistakes: ["Saying plant cells have chloroplasts instead of mitochondria: they have both.", "Saying ribosomes make energy: they make proteins; mitochondria release energy.", "Describing osmosis as the movement of salt or sugar: osmosis is the movement of water.", "Forgetting that active transport needs energy from respiration.", "Dividing sizes in different units: convert mm to µm before using the magnification formula."],
+    questions: [["Name three structures found in plant cells but not animal cells.", "Cell wall, chloroplasts and a permanent vacuole"],
+      ["Where is the DNA in a bacterial cell?", "In a single loop in the cytoplasm, plus small rings called plasmids; there's no nucleus"],
+      ["An image is 40 mm long at a magnification of ×800. What is the actual size in µm?", "50 µm (40,000 µm ÷ 800)"],
+      ["What is the function of mitochondria?", "They're where aerobic respiration happens, releasing energy for the cell"],
+      ["A potato piece goes from 2.50 g to 2.20 g in a salt solution. What is the percentage change, and why did it happen?", "−12%: water left the potato by osmosis, because the solution was more concentrated than the potato cells"],
+      ["How is active transport different from diffusion?", "It moves substances against a concentration gradient and needs energy from respiration"],
+      ["What is a stem cell?", "An undifferentiated cell that can divide and become many types of specialised cell"]],
+    checklist: ["Label animal, plant and bacterial cells and give each part's function", "Compare eukaryotic and prokaryotic cells", "Use magnification = image ÷ actual, converting units", "Define diffusion, osmosis and active transport and give an example of each", "Explain the osmosis practical and calculate percentage change in mass"],
+  },
+  {
+    slug: "algebra", course: "maths", subject: "Maths",
+    title: "Algebra Revision: Equations, Expressions and Worked Examples", h1: "Algebra revision: expressions and equations",
+    description: "Expanding, factorising, linear, simultaneous and quadratic equations, rearranging formulae and inequalities: worked examples and practice questions.",
+    answer: "Algebra uses letters for numbers so you can describe patterns and solve problems. Most questions come down to a few skills: expanding and factorising expressions, solving equations (linear, simultaneous and quadratic) by doing the same to both sides, rearranging formulae, and solving inequalities. Check every answer by substituting it back in.",
+    tools: [["quadratic-equation-solver", "Quadratic equations"], ["percentage-change-calculator", "Percentage change"], ["significant-figures-calculator", "Rounding and standard form"]],
+    lessons: ["u03-03", "u03-04", "u03-05", "u03-06", "u03-07", "u03-08", "u03-09", "u03-10", "u03-11", "u03-13", "u03-16", "u01-25"],
+    ideas: [["Expression, equation, formula", "An expression has no equals sign (3x + 2); an equation can be solved (3x + 2 = 11); a formula links quantities (A = πr²)."],
+      ["Expanding brackets", "Multiply every term inside by the term outside: 3(x + 4) = 3x + 12. For two brackets, multiply every term by every term."],
+      ["Factorising", "The reverse: take out common factors, use the difference of two squares (x² − 9 = (x + 3)(x − 3)), or find two numbers for a quadratic."],
+      ["Solving linear equations", "Do the same to both sides until the letter is on its own."],
+      ["Rearranging formulae", "Make a different letter the subject with the same inverse operations."],
+      ["Simultaneous equations", "Two equations, two unknowns: eliminate one letter by adding or subtracting, or substitute one equation into the other."],
+      ["Quadratic equations", "Rearrange to = 0, then factorise, use the quadratic formula or complete the square. Most have two solutions."],
+      ["Inequalities", "Solve like equations, but flip the sign when you multiply or divide by a negative number."],
+      ["Linear sequences", "The nth term is (common difference) × n + (first term − difference)."]],
+    worked: ["Solve simultaneously: 2x + y = 11 and x − y = 1.", "Add the equations to eliminate y: 3x = 12, so x = 4. Substitute into x − y = 1: 4 − y = 1, so y = 3. Check in the first: 2 × 4 + 3 = 11. ✓"],
+    mistakes: ["Sign errors when expanding a negative bracket: −2(x − 1) = −2x + 2, not −2x − 2.", "Dividing only one term: (6x + 4) ÷ 2 is 3x + 2, not 3x + 4.", "Forgetting to flip an inequality when multiplying or dividing by a negative.", "Writing (a + b)² as a² + b²: it's a² + 2ab + b².", "Stopping a quadratic at one solution, or forgetting the negative square root."],
+    questions: [["Expand and simplify 3(x + 4) − 2(x − 1).", "x + 14"],
+      ["Factorise x² + 5x + 6.", "(x + 2)(x + 3)"],
+      ["Solve 5x − 7 = 2x + 8.", "x = 5"],
+      ["Solve simultaneously: 2x + y = 11 and x − y = 1.", "x = 4, y = 3"],
+      ["Make r the subject of A = πr².", "r = √(A ÷ π)"],
+      ["Solve x² − 9 = 0.", "x = 3 or x = −3"],
+      ["Solve −2x > 6.", "x < −3 (the sign flips when you divide by −2)"],
+      ["Find the nth term of 5, 8, 11, 14, …", "3n + 2"]],
+    checklist: ["Expand single and double brackets", "Factorise, including quadratics and the difference of two squares", "Solve linear and quadratic equations", "Solve simultaneous equations by elimination and substitution", "Rearrange formulae", "Solve linear inequalities", "Find the nth term of a linear sequence"],
+  },
+  {
+    slug: "organic-chemistry", course: "chemistry", subject: "Chemistry",
+    title: "Organic Chemistry Revision: Functional Groups and Reactions", h1: "Organic chemistry: functional groups and reactions",
+    description: "Alkanes, alkenes, alcohols, carboxylic acids and esters, naming, isomers and the key reactions and mechanisms, with common mistakes and practice questions.",
+    answer: "Organic chemistry is the chemistry of carbon compounds. They're grouped into homologous series by their functional group, the group of atoms that decides how they react: alkanes (single C–C bonds, saturated), alkenes (a C=C double bond, unsaturated), alcohols (–OH), carboxylic acids (–COOH) and esters. Know the functional groups and their typical reactions, and most questions follow.",
+    tools: [["chemical-equation-balancer", "Balance combustion equations"], ["atom-economy-calculator", "Atom economy"], ["percentage-yield-calculator", "Percentage yield"]],
+    lessons: ["u12-01", "u12-04", "u12-05", "u12-09", "u12-10", "u12-11", "u13-08", "u13-11", "u13-14", "u14-01", "u14-06", "u14-09", "u14-14", "u17-04"],
+    ideas: [["Homologous series", "A family with the same functional group and general formula, similar chemical properties, and a trend in physical properties; each member differs by CH₂."],
+      ["Naming", "The stem gives the number of carbons: meth (1), eth (2), prop (3), but (4), pent (5); the ending gives the series: -ane, -ene, -ol, -oic acid."],
+      ["Alkanes", "CₙH₂ₙ₊₂: saturated, fairly unreactive, used as fuels. Complete combustion gives carbon dioxide and water."],
+      ["Alkenes", "CₙH₂ₙ, with a C=C double bond: unsaturated, so they take part in addition reactions. They turn bromine water from orange to colourless."],
+      ["Alcohols", "Contain –OH. Ethanol is made by fermenting sugars or by adding steam to ethene."],
+      ["Carboxylic acids and esters", "Carboxylic acids (–COOH) are weak acids. An alcohol and a carboxylic acid make an ester and water, with an acid catalyst."],
+      ["Isomers", "Compounds with the same molecular formula but a different structural formula."],
+      ["Addition polymers", "Alkene monomers join as their double bonds open, as ethene makes poly(ethene)."],
+      ["Reaction types (A level)", "Substitution, addition and elimination, driven by nucleophiles (electron-pair donors) and electrophiles (electron-pair acceptors)."]],
+    worked: ["How can you tell hexane from hex-1-ene?", "Shake each with bromine water. Hex-1-ene, an alkene, decolourises it from orange to colourless, because bromine adds across the C=C double bond. Hexane, an alkane, has no double bond, so the bromine water stays orange."],
+    mistakes: ["Saying bromine water goes \"clear\": clear can be coloured; the answer is colourless.", "Mixing up the general formulae: alkanes CₙH₂ₙ₊₂, alkenes CₙH₂ₙ.", "Naming esters the wrong way round: ethanol and ethanoic acid make ethyl ethanoate, with the alcohol part first.", "Miscounting carbons in a name, especially in branched chains.", "Calling two compounds isomers when their molecular formulae differ."],
+    questions: [["What is the general formula of the alkanes?", "CₙH₂ₙ₊₂"],
+      ["What is the molecular formula of butane?", "C₄H₁₀"],
+      ["What is the test for a C=C double bond, and the result?", "Bromine water turns from orange to colourless"],
+      ["Name the ester made from ethanol and ethanoic acid.", "Ethyl ethanoate"],
+      ["Write the balanced equation for the complete combustion of methane.", "CH₄ + 2O₂ → CO₂ + 2H₂O"],
+      ["What type of reaction makes ethanol from ethene and steam?", "Addition (hydration)"],
+      ["How many structural isomers does C₄H₁₀ have?", "Two: butane and methylpropane"],
+      ["What is a homologous series?", "A family of compounds with the same functional group and general formula, similar chemical properties, each member differing by CH₂"]],
+    checklist: ["Name and draw the first five alkanes and alkenes", "Recognise alkanes, alkenes, alcohols, carboxylic acids and esters from their functional groups", "Write combustion equations", "Describe the bromine water test", "Explain addition polymerisation", "Identify structural isomers", "Classify reactions as substitution, addition or elimination (A level)"],
+  },
 ];
 
 // the text a question set becomes in the app: "Q: … A: …" lines make clean flashcards
@@ -142,7 +251,7 @@ function clusterPage(c) {
     <h2>Learn it properly: free ${esc(course.name)} lessons</h2><ul class="cards">${lessons.map((l) => `<li><a href="${course.page}#/lesson/${l.id}" data-cta="cluster-lesson">${esc(l.title)}</a><span>${esc(l.unit.title)}</span></li>`).join("")}</ul>
     <p>Flashcards and a quiz for each unit: ${unitPages.map((u) => { const unit = syl.units.find((x) => x.id === u); return `<a href="/topics/${c.course}/${u}/">${esc(unit.title)}</a>`; }).join(", ")}.</p>
     <h2>Revision checklist</h2><p>Can you…</p><ul class="cluster-check">${c.checklist.map((x) => `<li>${esc(x)}?</li>`).join("")}</ul>
-    <h2>More revision topics</h2><ul class="cards">${CLUSTERS.filter((x) => x !== c).map((x) => `<li><a href="/revision/${x.slug}/">${esc(x.h1)}</a></li>`).join("")}</ul>`,
+    <h2>More revision topics</h2><ul class="cards">${PUBLISHED().filter((x) => x !== c && x.subject === c.subject).concat(PUBLISHED().filter((x) => x !== c && x.subject !== c.subject)).slice(0, 6).map((x) => `<li><a href="/revision/${x.slug}/">${esc(x.h1)}</a></li>`).join("")}</ul>`,
   };
 }
 
@@ -151,10 +260,13 @@ function clusterIndex() {
     path: "revision/index.html", title: "Revision Topics: Calculators, Questions and Lessons", description: "Free revision topics for GCSE and A level: each brings together calculators, key formulae, worked examples, common mistakes and practice questions with answers.", updated: U, ogType: "website",
     crumbs: [["Revision topics", "revision/"]],
     body: `<h1>Revision topics</h1><p class="answer">Each topic brings everything together in one place: free calculators that show the working, the key ideas and formulae, a worked example, the mistakes that cost marks, practice questions with answers, and the lessons that teach it. Turn any question set into flashcards in one tap.</p>
-    <ul class="cards">${CLUSTERS.map((c) => `<li><a href="/revision/${c.slug}/">${esc(c.h1)}</a><span>${esc(c.subject)} · ${c.tools.length} calculators · ${c.questions.length} practice questions</span></li>`).join("")}</ul>
+    <ul class="cards">${PUBLISHED().map((c) => `<li><a href="/revision/${c.slug}/">${esc(c.h1)}</a><span>${esc(c.subject)} · ${c.tools.length} calculators · ${c.questions.length} practice questions</span></li>`).join("")}</ul>
     <p>Looking for something else? Browse <a href="/subjects/">every subject</a>, the <a href="/tools/">free study tools</a> or <a href="/exam-prep/">exam preparation</a>.</p>`,
   };
 }
 
-export const clusterOfTool = (slug) => CLUSTERS.find((c) => c.tools.some(([t]) => t === slug)) || null;
-export function clusterPages() { return [clusterIndex(), ...CLUSTERS.map(clusterPage)]; }
+export const clusterOfTool = (slug) => PUBLISHED().find((c) => c.tools.some(([t]) => t === slug)) || null;
+// registry fields each cluster carries (defaults): status "published" (only these are built and linked), level, reviewed
+for (const c of CLUSTERS) { c.status ||= "published"; c.level ||= "GCSE and A level"; c.reviewed ||= U; }
+export const PUBLISHED = () => CLUSTERS.filter((c) => c.status === "published");
+export function clusterPages() { return [clusterIndex(), ...PUBLISHED().map(clusterPage)]; }

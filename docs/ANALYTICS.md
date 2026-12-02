@@ -89,11 +89,33 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `pack_saved` | `kit/app/main.js` (#/shared), the shared pack added to the learner's own Gradify | `cards` |
 | `timetable_import` | `assets/tools-plan.js`, "add this timetable to your Smart Plan" on the revision timetable generator | `blocks` |
 | `timetable_imported` | `kit/app/main.js` (#/import-plan), the timetable's blocks added to the learner's plan | `blocks` |
+| `revision_hub_view` | `assets/seo.js`, a revision topic hub (/revision/<topic>/) opened | `topic` |
+| `revision_lesson_click` / `revision_tool_click` | a lesson or calculator opened from a hub | `topic` |
+| `revision_question_reveal` | a practice question's answer opened on a hub | `topic`, `question` (its number) |
+| `revision_flashcards_start` / `revision_plan_start` | "Make my flashcards" / "Plan my revision" on a hub | `topic` |
 | `sign_up` / `login` | `kit/data/store.js`, once, on return from an email link or Google | `method` |
 | `begin_checkout` | `kit/data/billing.js` | `plan`, `billing_interval`, `currency` |
 | `purchase` | `pricing.html`, once per tab after Stripe returns | `plan`, `value` (monthly price, GBP), `currency` |
 
 Pricing page visits are `page_view`s of `/pricing.html`.
+
+## Which revision hub brings paying students?
+
+A learner's first landing page is saved with their account (`auth.users.raw_user_meta_data->'first_touch'->>'landing'`,
+kit/core/attribution.js), so first-touch sign-ups and paid subscriptions can be counted per hub:
+
+```sql
+-- Supabase SQL editor: sign-ups and paying subscribers whose first visit was a revision hub
+select u.raw_user_meta_data->'first_touch'->>'landing' as first_page,
+       count(*) as signups,
+       count(*) filter (where s.status in ('trialing', 'active')) as paying
+from auth.users u left join subscriptions s on s.user_id = u.id
+where u.raw_user_meta_data->'first_touch'->>'landing' like '/revision/%'
+group by 1 order by paying desc, signups desc;
+```
+
+That's first-touch only. Assisted conversions (a hub visited later, before a purchase) show in Google Analytics: the
+`revision_*` events and `purchase` from the same user, in a path exploration. Small numbers are direction, not proof.
 
 ## Does each welcome question help?
 

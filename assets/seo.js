@@ -75,6 +75,20 @@ function foldLessonPage(page) {
 import("/kit/core/vitals.js").then((m) => m.watchVitals("Gradify")).catch(() => {});
 import("/kit/core/attribution.js").then((m) => m.captureFirstTouch()).catch(() => {});
 
+// ---------- revision topic hubs (/revision/<topic>/, scripts/seo/clusters.mjs): what visitors do there, by topic ----------
+// Google Analytics, with consent (kit/core/consent.js). Sign-ups, checkouts and payments are tied back to the hub a
+// learner first landed on through the account's first-touch record (kit/core/attribution.js; docs/ANALYTICS.md).
+if (pageType === "revision") {
+  const topic = location.pathname.split("/")[2] || "index", ev = (name, p = {}) => globalThis.gradifyConsent?.event(name, { topic, ...p });
+  const KIND = { "cluster-lesson": "revision_lesson_click", "cluster-tool": "revision_tool_click", "cluster-cards": "revision_flashcards_start", "cluster-plan": "revision_plan_start" };
+  ev("revision_hub_view");
+  document.addEventListener("click", (e) => { const a = e.target.closest?.("a[data-cta]"); if (a && KIND[a.dataset.cta]) ev(KIND[a.dataset.cta]); });
+  document.addEventListener("toggle", (e) => {
+    if (!e.target.matches?.("ol.cluster-qs details") || !e.target.open) return;
+    ev("revision_question_reveal", { question: [...document.querySelectorAll("ol.cluster-qs details")].indexOf(e.target) + 1 });
+  }, true);
+}
+
 // ---------- copy ----------
 export async function copy(text, msgEl, done = "Copied.") {
   try { await navigator.clipboard.writeText(text); if (msgEl) msgEl.textContent = done; return true; }
