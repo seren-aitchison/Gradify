@@ -8,7 +8,7 @@ import { esc } from "./store.js";
 
 const CSS = `
 .gx-shelf { --shelf-tilt: 34deg; display: grid; gap: 14px; padding: 6px 0 10px; perspective: 900px; perspective-origin: 50% 40%; list-style: none; margin: 0; }
-.gx-spine { --c: #6c63ff; --t: 0deg; position: relative; display: block; height: 104px; border-radius: 16px; color: #fff; text-decoration: none;
+.gx-spine { --c: #6c63ff; --t: 0deg; position: relative; display: block; height: 104px; border-radius: 12px; color: #fff; text-decoration: none;
   transform: rotateX(var(--t)); transform-origin: 50% 50%; transform-style: preserve-3d; transition: transform .12s linear; will-change: transform;
   background: linear-gradient(135deg, color-mix(in srgb, var(--c) 92%, #fff 8%), color-mix(in srgb, var(--c) 62%, #000 38%));
   box-shadow: 0 1px 0 rgba(255,255,255,.35) inset, 0 -1px 0 rgba(0,0,0,.25) inset, 0 22px 40px -22px color-mix(in srgb, var(--c) 80%, #000); }

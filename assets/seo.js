@@ -38,6 +38,13 @@ function foldLessonPage(page) {
   };
   const group = (cls = "") => { const g = document.createElement("div"); g.className = `lp-folds ${cls}`.trim(); return g; };
   const n = (k, w) => `${k} ${w}${k === 1 ? "" : "s"}`;
+  // the header: kicker, title, answer and the course button on one dark tile
+  const h1 = page.querySelector(":scope > h1");
+  if (h1) {
+    const hero = document.createElement("header"); hero.className = "lp-hero";
+    const parts = [page.querySelector(":scope > .lesson-kicker"), h1, page.querySelector(":scope > .answer"), page.querySelector(":scope > p:has(> .btn)")].filter(Boolean);
+    parts[0].before(hero); hero.append(...parts);
+  }
   // the goals (open) and what to know first (folded)
   const top = page.querySelector(":scope > .co-frame:not(.co-end):not(.co-refs)");
   if (top) {
@@ -68,6 +75,9 @@ function foldLessonPage(page) {
     if (end) { const names = [...end.querySelectorAll(":scope > section > h2")].map((h) => h.textContent.trim()); g.append(fold(names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1).toLowerCase()}` : names[0] || "Summary", "The lesson in a few lines", [end])); }
     if (refs) g.append(fold("Sources and further reading", "", [refs]));
   }
+  // the notes as varied, figure-led sections (kit/course/layout.js), loaded when needed
+  const notes = page.querySelector(".lesson-notes");
+  if (notes) import("/kit/course/layout.js").then((m) => m.layoutLesson([...notes.querySelectorAll(":scope > section")])).catch(() => {});
   const openHash = () => { const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!el) return; for (let d = el.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true; el.scrollIntoView(); };
   openHash(); addEventListener("hashchange", openHash);
 }

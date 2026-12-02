@@ -2058,6 +2058,9 @@ export function mountCourse(root, cfg) {
       const prose = main.querySelector(".co-prose");
       wireSteps(prose);
       sectionFold?.stop(); sectionFold = wireSections(prose, { scope: cfg.slug, key: `shut:${id}`, allBtn: main.querySelector("[data-secall]") });
+      // the reading as varied, figure-led sections (kit/course/layout.js): loaded when needed, laid out inside each
+      // section's fold body, and only while this lesson is still the one on screen
+      if (prose) import("./layout.js").then((m) => { if (curLesson === l && prose.isConnected) m.layoutLesson([...prose.querySelectorAll("section[id^='co-s']")], { hostOf: (s) => s.querySelector(":scope > .gx-secb") || s }); }).catch(() => {});
       wireDensity(main.querySelector(".co-viewbar"), { target: main.querySelector(".co-lesson"), scope: cfg.slug, key: "compact", onChange: (v) => { const n = main.querySelector(".co-compactnote"); if (n) n.hidden = v !== "compact"; } });
     }
     // (after the sections fold, so each heading's own tools sit beside its fold button rather than inside it)
