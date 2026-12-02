@@ -5,6 +5,7 @@ import { toast as uiToast } from "../ui/feedback.js";
 import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
+import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
 import { actionCard } from "../core/action-card.js";
 import { tile, ink } from "../core/colour.js";
@@ -221,7 +222,7 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const routes = { welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
+const routes = { shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -418,6 +419,33 @@ function wireSharePanel() {
     try { if (navigator.share) { await navigator.share({ title: "Gradify", text, url }); return; } } catch { return; /* cancelled */ }
     try { await navigator.clipboard.writeText(`${text} ${url}`); toast("Link copied. Paste it in your group chat."); } catch { toast(url); }
   });
+}
+
+// a study pack sent as a link (kit/data/share-pack.js): the friend studies it free, then saves it to their own Gradify
+function packShareHtml(n) {
+  return `<article class="panel glass share-panel"><div><h3>Revising with friends?</h3><p class="sub">Send them this pack. They can study ${n > 60 ? "the first 60" : `all ${n}`} cards free, no account needed, and save them to their own Gradify.</p></div>
+    <button type="button" class="btn btn-light lg btn-sm" id="share-pack"><span>Share this pack</span></button></article>`;
+}
+function wirePackShare(title, cards) {
+  $("#share-pack")?.addEventListener("click", async () => {
+    const url = await shareLink(title, cards, location.origin.includes("localhost") ? location.origin : "https://getgradify.com");
+    globalThis.gradifyConsent?.event("pack_share", { cards: Math.min(cards.length, 60) });
+    const text = `${title}: flashcards to revise with. Free on Gradify:`;
+    try { if (navigator.share) { await navigator.share({ title, text, url }); return; } } catch { return; /* cancelled */ }
+    try { await navigator.clipboard.writeText(url); toast("Link copied. Paste it in your group chat."); } catch { toast("Couldn't copy the link on this browser."); }
+  });
+}
+// #/shared: a pack saved from pack.html becomes the learner's own study pack, then opens
+async function renderShared() {
+  let raw = null;
+  try { raw = sessionStorage.getItem(PENDING_PACK) || localStorage.getItem(PENDING_PACK); sessionStorage.removeItem(PENDING_PACK); localStorage.removeItem(PENDING_PACK); } catch { /* storage blocked */ }
+  let pack = null; try { pack = cardsFrom({ v: 1, t: JSON.parse(raw).title, c: JSON.parse(raw).cards.map((c) => [c.front, c.back, c.topic]) }); } catch { pack = null; }
+  if (!pack) { view.innerHTML = `<div class="panel glass"><h3>No shared pack to save</h3><p class="sub">Open the link you were sent again, then press “Save to my Gradify”.</p><a class="btn btn-primary lg" href="#/new"><span>Make a pack from my notes</span></a></div>`; return; }
+  const doc = await store.addDocument({ title: pack.title, site: profile.site, file_name: null, pages: null, text: "" });
+  await store.addCards(pack.cards.map((c) => ({ document_id: doc.id, topic: c.topic, front: c.front, back: c.back, kind: "definition", grounded: "bonus" })));
+  globalThis.gradifyConsent?.event("pack_saved", { cards: pack.cards.length });
+  toast(`Saved ${pack.cards.length} cards to your Gradify.`);
+  location.replace(`#/deck/${doc.id}`);
 }
 
 // ---------- The Gradify Pro launch offer ----------
@@ -736,7 +764,7 @@ async function renderDeck(id) {
     ${deckUpgradeHtml(cards.length)}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it schedules these cards and your next ones around it. About a minute.") : ""}
     ${store.mode !== "cloud" && cloudConfigured() ? savePanel(`Save these ${cards.length} cards to your free account`, "Keep this pack on every device, and let Gradify plan your revision around your exam.") : ""}
-    ${store.mode === "cloud" ? sharePanel() : ""}
+    ${cards.length ? packShareHtml(cards.length) : sharePanel()}
     ${(pack?.pack?.unclear || []).length ? `<div class="unclear panel glass"><b>${icon("bell")}Gradify AI noticed</b><ul>${pack.pack.unclear.map((u) => `<li>${esc(u)}</li>`).join("")}</ul></div>` : ""}
     ${flagged.length ? `<p class="sub">Cards marked <span class="g-pill warn">to check</span> couldn't be fully matched to your notes. Edit them, regenerate them or delete them before you revise.</p>` : ""}
     <div class="deeper panel glass">
@@ -750,6 +778,7 @@ async function renderDeck(id) {
   </section>`;
   wireSavePanel();
   wireSharePanel();
+  wirePackShare(doc.title, cards);
   wireDeckUpgrade();
   // what this set goes with: the lessons on the same topic in every course, and whatever the learner linked it to
   retitle(makeRid("pack", id), doc.title);
