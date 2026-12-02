@@ -167,3 +167,38 @@ test("more calculators: pH, yields, percentage change, Hardy-Weinberg, chi-squar
   assert.equal(sigFigs({ value: "0.0045678", sf: "3" }).rounded, "0.00457");
   assert.equal(sigFigs({ value: "34567", sf: "2" }).rounded, "35000");
 });
+
+test("new calculators: UCAS points, formula mass, empirical formula, balancing, speed and Ohm's law give textbook answers", async () => {
+  const m = await import("../assets/tools-plan.js");
+  const src = (await import("node:fs")).readFileSync(new URL("../scripts/seo/tools2.mjs", import.meta.url), "utf8");
+  const page = JSON.parse(src.match(/const UCAS_TABLE = (\{.*?\});/)[1].replace(/([{,]\s*)([A-Za-z]+)\s*:/g, '$1"$2":'));
+  assert.deepEqual(page, m.UCAS, "the page's grade list matches the calculator's table");
+  assert.equal(m.ucasPoints(["A level|A", "A level|A", "A level|A"]).total, 144);
+  assert.equal(m.ucasPoints(["A level|A*", "A level|A", "A level|B", "EPQ|A", "", "Nonsense|Z"]).total, 168);
+  assert.equal(m.formulaMass({ formula: "H2O" }).mr, 18);
+  assert.equal(m.formulaMass({ formula: "Ca(OH)2" }).mr, 74);
+  assert.equal(m.formulaMass({ formula: "CuSO4.5H2O" }).mr, 249.5);
+  assert.equal(m.formulaMass({ formula: "(NH4)2SO4" }).mr, 132);
+  assert.equal(m.formulaMass({ formula: "C₆H₁₂O₆" }).mr, 180);
+  assert.deepEqual(m.formulaMass({ formula: "Qx2" }).unknown, ["Qx"]);
+  assert.equal(m.formulaMass({ formula: "Ca(OH" }), null);
+  const e = m.empiricalFormula({ elements: [{ el: "C", value: 40 }, { el: "H", value: 6.7 }, { el: "O", value: 53.3 }], mr: 180 });
+  assert.equal(e.formula, "CH₂O"); assert.equal(e.molecular, "C₆H₁₂O₆");
+  assert.equal(m.empiricalFormula({ elements: [{ el: "Fe", value: 72.4 }, { el: "O", value: 27.6 }] }).formula, "Fe₃O₄");
+  assert.equal(m.empiricalFormula({ elements: [{ el: "Mg", value: 0.24 }, { el: "O", value: 0.16 }] }).formula, "MgO");
+  const b = (q) => m.balanceEquation({ equation: q });
+  assert.equal(b("Fe + O2 -> Fe2O3").balanced, "4Fe + 3O₂ → 2Fe₂O₃");
+  assert.equal(b("C3H8 + O2 → CO2 + H2O").balanced, "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O");
+  assert.equal(b("KMnO4 + HCl -> KCl + MnCl2 + H2O + Cl2").balanced, "2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 8H₂O + 5Cl₂");
+  assert.equal(b("Al+CuSO4->Al2(SO4)3+Cu").balanced, "2Al + 3CuSO₄ → Al₂(SO₄)₃ + 3Cu");
+  assert.equal(b("2H2 + O2 -> 2H2O").balanced, "2H₂ + O₂ → 2H₂O");
+  assert.match(b("H2O -> H2O2").error, /can't be balanced/);
+  assert.match(b("Na + Cl2 -> NaCl + O2").error, /only one side/);
+  assert.match(b("H2 + O2 -> H2O2 + H2O").error, /more than one way/);
+  assert.match(b("H2 + O2").error, /arrow/);
+  assert.ok(Math.abs(m.speedDistanceTime({ distance: 100, time: 9.58 }).ms - 10.438) < 0.001);
+  assert.equal(m.speedDistanceTime({ speed: 70, speedUnit: "km/h", time: 30, timeUnit: "min" }).km, 35);
+  assert.equal(m.speedDistanceTime({ speed: 10, distance: 100, time: 10 }), null);
+  assert.deepEqual(m.ohmsLaw({ voltage: 12, resistance: 4 }), { find: "current", V: 12, I: 3, R: 4, P: 36 });
+  assert.equal(m.ohmsLaw({ current: 0.5, resistance: 460 }).V, 230);
+});

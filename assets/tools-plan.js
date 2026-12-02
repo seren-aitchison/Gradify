@@ -275,6 +275,129 @@ export function sigFigs({ value, sf }) {
   const [mant, exp] = v.toExponential(n - 1).split("e");
   return { rounded: Number(v.toPrecision(n)).toLocaleString("en-GB", { maximumSignificantDigits: n, minimumSignificantDigits: n, useGrouping: false }), standard: `${mant} × 10^${Number(exp)}`, n };
 }
+// ---------- UCAS Tariff points (UCAS Tariff tables, for qualifications taken from 2017) ----------
+export const UCAS = {
+  "A level": { "A*": 56, A: 48, B: 40, C: 32, D: 24, E: 16 },
+  "AS level": { A: 20, B: 16, C: 12, D: 10, E: 6 },
+  "EPQ": { "A*": 28, A: 24, B: 20, C: 16, D: 12, E: 8 },
+  "Scottish Higher": { A: 33, B: 27, C: 21, D: 15 },
+  "Scottish Advanced Higher": { A: 56, B: 48, C: 40, D: 32 },
+  "BTEC Extended Diploma": { "D*D*D*": 168, "D*D*D": 160, "D*DD": 152, DDD: 144, DDM: 128, DMM: 112, MMM: 96, MMP: 80, MPP: 64, PPP: 48 },
+};
+/** total UCAS points for a list of "Qualification|Grade" picks (blank picks ignored) */
+export function ucasPoints(picks) {
+  const rows = (picks || []).filter(Boolean).map((p) => { const [q, g] = String(p).split("|"); const pts = UCAS[q]?.[g]; return pts === undefined ? null : { q, g, pts }; }).filter(Boolean);
+  return { rows, total: rows.reduce((a, r) => a + r.pts, 0) };
+}
+
+// ---------- formulae: relative formula mass, empirical formula, balancing equations ----------
+// relative atomic masses as rounded on GCSE and A level data sheets (Cl 35.5, Cu 63.5)
+export const AR = { H: 1, He: 4, Li: 7, Be: 9, B: 11, C: 12, N: 14, O: 16, F: 19, Ne: 20, Na: 23, Mg: 24, Al: 27, Si: 28, P: 31, S: 32, Cl: 35.5, Ar: 40, K: 39, Ca: 40,
+  Ti: 48, V: 51, Cr: 52, Mn: 55, Fe: 56, Co: 59, Ni: 59, Cu: 63.5, Zn: 65, Ga: 70, Ge: 73, As: 75, Se: 79, Br: 80, Kr: 84, Rb: 85, Sr: 88, Ag: 108, Sn: 119, I: 127, Xe: 131, Cs: 133, Ba: 137, Pt: 195, Au: 197, Hg: 201, Pb: 207 };
+const SUBS = { "₀": "0", "₁": "1", "₂": "2", "₃": "3", "₄": "4", "₅": "5", "₆": "6", "₇": "7", "₈": "8", "₉": "9" };
+/** element counts in a formula: brackets, and water of crystallisation after · or . (CuSO4·5H2O). null if it can't be read */
+export function parseFormula(text) {
+  const src = String(text || "").replace(/[₀-₉]/g, (c) => SUBS[c]).replace(/\s+/g, "");
+  if (!src || !/^[A-Za-z0-9()[\]·.*]+$/.test(src)) return null;
+  const parts = src.split(/[·.*]/), total = {};
+  for (const part of parts) {
+    const m = part.match(/^(\d*)(.+)$/); if (!m || !m[2]) return null;
+    const mult = Number(m[1] || 1), stack = [{}]; let i = 0; const f = m[2];
+    while (i < f.length) {
+      const ch = f[i];
+      if (ch === "(" || ch === "[") { stack.push({}); i++; continue; }
+      if (ch === ")" || ch === "]") {
+        if (stack.length < 2) return null; i++; let d = ""; while (/\d/.test(f[i] || "")) d += f[i++];
+        const inner = stack.pop(), k = Number(d || 1); for (const [e, c] of Object.entries(inner)) stack.at(-1)[e] = (stack.at(-1)[e] || 0) + c * k; continue;
+      }
+      const em = f.slice(i).match(/^([A-Z][a-z]?)(\d*)/); if (!em) return null;
+      stack.at(-1)[em[1]] = (stack.at(-1)[em[1]] || 0) + Number(em[2] || 1); i += em[0].length;
+    }
+    if (stack.length !== 1) return null;
+    for (const [e, c] of Object.entries(stack[0])) total[e] = (total[e] || 0) + c * mult;
+  }
+  return Object.keys(total).length ? total : null;
+}
+/** Mr of a formula, with each element's share; unknown elements are named */
+export function formulaMass({ formula }) {
+  const counts = parseFormula(formula); if (!counts) return null;
+  const unknown = Object.keys(counts).filter((e) => !(e in AR)); if (unknown.length) return { unknown };
+  const parts = Object.entries(counts).map(([el, n]) => ({ el, n, ar: AR[el], sub: AR[el] * n }));
+  const mr = parts.reduce((a, p) => a + p.sub, 0);
+  return { mr: Math.round(mr * 100) / 100, parts: parts.map((p) => ({ ...p, pct: (p.sub / mr) * 100 })) };
+}
+const gcd = (a, b) => { a = Math.abs(a); b = Math.abs(b); while (b) [a, b] = [b, a % b]; return a; };
+const SUB_OUT = (s) => s.replace(/\d/g, (d) => "₀₁₂₃₄₅₆₇₈₉"[d]);
+/** empirical formula from masses or percentages of each element; molecular formula too when the Mr is given */
+export function empiricalFormula({ elements, mr }) {
+  const rows = (elements || []).map(({ el, value }) => ({ el: String(el || "").trim(), v: num(value) })).filter((r) => r.el && r.v !== null);
+  if (rows.length < 2 || rows.some((r) => !(r.el in AR) || !(r.v > 0))) return null;
+  const moles = rows.map((r) => ({ ...r, mol: r.v / AR[r.el] })), min = Math.min(...moles.map((r) => r.mol));
+  const ratio = moles.map((r) => ({ ...r, ratio: r.mol / min }));
+  let k = 1; for (; k <= 8; k++) if (ratio.every((r) => Math.abs(r.ratio * k - Math.round(r.ratio * k)) < 0.1)) break;
+  if (k > 8) return null;
+  const whole = ratio.map((r) => ({ ...r, n: Math.round(r.ratio * k) }));
+  const text = whole.map((r) => r.el + (r.n > 1 ? r.n : "")).join(""), emr = whole.reduce((a, r) => a + AR[r.el] * r.n, 0);
+  const res = { rows: whole, k, formula: SUB_OUT(text), empiricalMr: emr };
+  const M = num(mr);
+  if (M > 0) { const f = Math.round(M / emr); if (f >= 1 && Math.abs(M / emr - f) < 0.05) res.molecular = SUB_OUT(whole.map((r) => r.el + (r.n * f > 1 ? r.n * f : "")).join("")), res.factor = f; else res.mismatch = true; }
+  return res;
+}
+/** balance a chemical equation ("Fe + O2 -> Fe2O3"): the smallest whole-number coefficients, or why it can't */
+export function balanceEquation({ equation }) {
+  const sides = String(equation || "").replace(/→|⟶|=|-->/g, "->").split("->");
+  if (sides.length !== 2) return { error: "Write it with an arrow, e.g. Fe + O2 -> Fe2O3." };
+  const species = sides.map((s) => s.split(/\s*\+\s*/).map((x) => x.trim().replace(/^\d+(?=[A-Z(])/, "")).filter(Boolean));
+  if (!species[0].length || !species[1].length) return { error: "Put at least one substance on each side." };
+  const all = [...species[0], ...species[1]], counts = all.map(parseFormula);
+  if (counts.some((c) => !c)) return { error: `Couldn't read ${all[counts.findIndex((c) => !c)]}. Use symbols like H2O, Ca(OH)2 or CuSO4.5H2O.` };
+  const els = [...new Set(counts.flatMap((c) => Object.keys(c)))];
+  const left = new Set(counts.slice(0, species[0].length).flatMap((c) => Object.keys(c))), right = new Set(counts.slice(species[0].length).flatMap((c) => Object.keys(c)));
+  const missing = els.filter((e) => !left.has(e) || !right.has(e));
+  if (missing.length) return { error: `${missing.join(", ")} appear${missing.length === 1 ? "s" : ""} on only one side, so it can't balance. Check the formulas.` };
+  // rows: elements; columns: species (products negative). Find the null space by exact fraction elimination.
+  const F = (n, d = 1n) => { const g = (a, b) => { a = a < 0n ? -a : a; b = b < 0n ? -b : b; while (b) [a, b] = [b, a % b]; return a; }; if (d < 0n) { n = -n; d = -d; } const k = g(n, d) || 1n; return [n / k, d / k]; };
+  const sub = (a, b) => F(a[0] * b[1] - b[0] * a[1], a[1] * b[1]), mul = (a, b) => F(a[0] * b[0], a[1] * b[1]), div = (a, b) => F(a[0] * b[1], a[1] * b[0]);
+  const cols = all.length, m = els.map((e) => counts.map((c, j) => F(BigInt((c[e] || 0) * (j < species[0].length ? 1 : -1)))));
+  const pivots = []; let r = 0;
+  for (let c = 0; c < cols && r < m.length; c++) {
+    const p = m.findIndex((row, i) => i >= r && row[c][0] !== 0n); if (p < 0) continue;
+    [m[r], m[p]] = [m[p], m[r]]; const pv = m[r][c]; m[r] = m[r].map((x) => div(x, pv));
+    for (let i = 0; i < m.length; i++) if (i !== r && m[i][c][0] !== 0n) { const f = m[i][c]; m[i] = m[i].map((x, j) => sub(x, mul(f, m[r][j]))); }
+    pivots.push(c); r++;
+  }
+  const free = [...Array(cols).keys()].filter((c) => !pivots.includes(c));
+  if (free.length !== 1) return { error: free.length ? "This equation can be balanced in more than one way (it's really two reactions). Split it up, or check the formulas." : "This equation can't be balanced. Check the formulas." };
+  const fc = free[0], x = Array(cols).fill(null); x[fc] = F(1n);
+  pivots.forEach((c, i) => { x[c] = F(-m[i][fc][0], m[i][fc][1]); });
+  const lcm = x.reduce((a, v) => (a * v[1]) / (() => { let p = a, q = v[1]; while (q) [p, q] = [q, p % q]; return p; })(), 1n);
+  let ints = x.map((v) => Number((v[0] * lcm) / v[1]));
+  if (ints.every((v) => v < 0)) ints = ints.map((v) => -v);
+  if (ints.some((v) => v <= 0)) return { error: "This equation can't be balanced with these substances on these sides. Check the formulas." };
+  const g = ints.reduce((a, b) => gcd(a, b)); ints = ints.map((v) => v / g);
+  const nL = species[0].length, show = (list, off) => list.map((sp, i) => `${ints[off + i] > 1 ? ints[off + i] : ""}${SUB_OUT(sp)}`).join(" + ");
+  return { coefficients: ints, balanced: `${show(species[0], 0)} → ${show(species[1], nL)}`, elements: els.map((e) => ({ el: e, n: counts.slice(0, nL).reduce((a, c, i) => a + (c[e] || 0) * ints[i], 0) })) };
+}
+
+// ---------- physics: speed, distance and time; Ohm's law ----------
+const DIST = { m: 1, km: 1000 }, TIME = { s: 1, min: 60, h: 3600 }, SPEED = { "m/s": 1, "km/h": 1000 / 3600 };
+/** give two of speed, distance and time (any units listed) and get the third, in SI and everyday units */
+export function speedDistanceTime({ speed, speedUnit = "m/s", distance, distanceUnit = "m", time, timeUnit = "s" }) {
+  const v = num(speed), d = num(distance), t = num(time), known = [v, d, t].filter((x) => x !== null).length;
+  if (known !== 2 || [v, d, t].some((x) => x !== null && !(x > 0))) return null;
+  const vs = v !== null ? v * SPEED[speedUnit] : null, ds = d !== null ? d * DIST[distanceUnit] : null, ts = t !== null ? t * TIME[timeUnit] : null;
+  if (vs === null) return { find: "speed", ms: ds / ts, kmh: (ds / ts) * 3.6, ds, ts };
+  if (ds === null) return { find: "distance", m: vs * ts, km: (vs * ts) / 1000, vs, ts };
+  return { find: "time", s: ds / vs, ds, vs };
+}
+/** Ohm's law: give two of voltage, current and resistance; power too */
+export function ohmsLaw({ voltage, current, resistance }) {
+  const V = num(voltage), I = num(current), R = num(resistance), known = [V, I, R].filter((x) => x !== null).length;
+  if (known !== 2 || [V, I, R].some((x) => x !== null && !(x > 0))) return null;
+  if (V === null) return { find: "voltage", V: I * R, I, R, P: I * I * R };
+  if (I === null) return { find: "current", V, I: V / R, R, P: (V * V) / R };
+  return { find: "resistance", V, I, R: V / I, P: V * I };
+}
 const out = (root) => root.querySelector(".result");
 // "turn this working into flashcards": the calculator's result, as notes, opens in the app ready to make a study pack
 if (typeof document !== "undefined") document.addEventListener("click", (e) => {
@@ -282,7 +405,63 @@ if (typeof document !== "undefined") document.addEventListener("click", (e) => {
   const text = a.closest(".tool, form, section, main")?.querySelector(".result")?.innerText?.trim();
   if (text) a.href = `/app.html#/new?title=${encodeURIComponent(a.dataset.saveResult)}&text=${encodeURIComponent(text.slice(0, 3000))}`;
 });
+const fx = (v, d = 3) => Number(v).toLocaleString("en-GB", { maximumSignificantDigits: d });
+const saveLink = (t) => ` Or <a href="/app.html#/new" data-save-result="${t}">turn this working into flashcards</a>.`;
 const TOOLS = {
+  ucas(root) {
+    formTool(root, "ucas", (f) => {
+      const r = ucasPoints([1, 2, 3, 4, 5].map((k) => f[`g${k}`]));
+      if (!r.rows.length) { out(root).textContent = "Choose a qualification and grade in at least one box."; return; }
+      out(root).innerHTML = `<span class="big">${r.total} UCAS points</span>${r.rows.map((x) => `${esc(x.q)} ${esc(x.g)}: ${x.pts}`).join(" · ")}. Universities may ask for grades (such as AAB) rather than points, so check each course's entry requirements on its page or on UCAS.`;
+      setNext(root, `plan the months before your exams with the <a href="/tools/a-level-exam-countdown/">A level exam countdown</a>.${saveLink("UCAS points")}`);
+    });
+  },
+  mr(root) {
+    formTool(root, "mr", (f) => {
+      const r = formulaMass(f);
+      if (!r) { out(root).textContent = "Type a formula using element symbols, e.g. H2O, Ca(OH)2 or CuSO4.5H2O."; return; }
+      if (r.unknown) { out(root).textContent = `Gradify doesn't have a relative atomic mass for ${r.unknown.join(", ")}. Check the capital letters (Co is cobalt, CO is carbon monoxide).`; return; }
+      out(root).innerHTML = `<span class="big">Mr = ${fx(r.mr, 6)}</span>${r.parts.map((p) => `${p.el}: ${p.n} × ${p.ar} = ${fx(p.sub, 6)} (${p.pct.toFixed(1)}%)`).join("<br>")}<br>Add them up: ${r.parts.map((p) => fx(p.sub, 6)).join(" + ")} = ${fx(r.mr, 6)}. Mr has no units; the molar mass is ${fx(r.mr, 6)} g/mol.`;
+      setNext(root, `use it to find the concentration with the <a href="/tools/molarity-calculator/">molarity calculator</a>.${saveLink("Relative formula mass")}`);
+    });
+  },
+  empirical(root) {
+    formTool(root, "empirical", (f) => {
+      const elements = [1, 2, 3, 4].map((k) => ({ el: f[`el${k}`], value: f[`v${k}`] }));
+      const r = empiricalFormula({ elements, mr: f.mr });
+      if (!r) { out(root).textContent = "Enter at least two elements (symbols like C, H, O) and their masses or percentages, above zero."; return; }
+      out(root).innerHTML = `<span class="big">Empirical formula: ${r.formula}</span><ol>${r.rows.map((x) => `<li>${esc(x.el)}: ${x.v} ÷ ${AR[x.el]} = ${fx(x.mol, 4)} mol, ÷ smallest = ${fx(x.ratio, 3)}${r.k > 1 ? `, × ${r.k} = ${fx(x.ratio * r.k, 3)}` : ""} → ${x.n}</li>`).join("")}</ol>${r.molecular ? `Empirical formula mass = ${fx(r.empiricalMr, 5)}; ${f.mr} ÷ ${fx(r.empiricalMr, 5)} = ${r.factor}, so the molecular formula is <b>${r.molecular}</b>.` : r.mismatch ? `The Mr you gave isn't a whole-number multiple of ${fx(r.empiricalMr, 5)}: check it.` : "Add the Mr to get the molecular formula."}`;
+      setNext(root, `check the Mr with the <a href="/tools/relative-formula-mass-calculator/">relative formula mass calculator</a>.${saveLink("Empirical formula")}`);
+    });
+  },
+  balance(root) {
+    formTool(root, "balance", (f) => {
+      const r = balanceEquation(f);
+      if (r.error) { out(root).textContent = r.error; return; }
+      out(root).innerHTML = `<span class="big">${esc(r.balanced)}</span>Atoms on each side: ${r.elements.map((x) => `${x.el} ${x.n}`).join(" · ")}. The numbers in front (coefficients) change; the formulas never do.`;
+      setNext(root, `find the masses involved with the <a href="/tools/relative-formula-mass-calculator/">relative formula mass calculator</a>.${saveLink("Balanced equation")}`);
+    });
+  },
+  sdt(root) {
+    formTool(root, "sdt", (f) => {
+      const r = speedDistanceTime(f);
+      if (!r) { out(root).textContent = "Fill in exactly two of speed, distance and time (above zero), and leave the one you want blank."; return; }
+      out(root).innerHTML = r.find === "speed" ? `<span class="big">${fx(r.ms)} m/s</span>(${fx(r.kmh)} km/h). Speed = distance ÷ time = ${fx(r.ds, 6)} m ÷ ${fx(r.ts, 6)} s.`
+        : r.find === "distance" ? `<span class="big">${fx(r.m)} m</span>(${fx(r.km)} km). Distance = speed × time = ${fx(r.vs, 4)} m/s × ${fx(r.ts, 6)} s.`
+        : `<span class="big">${fx(r.s)} s</span>(${fx(r.s / 60)} minutes, ${fx(r.s / 3600)} hours). Time = distance ÷ speed = ${fx(r.ds, 6)} m ÷ ${fx(r.vs, 4)} m/s.`;
+      setNext(root, `convert other units with the <a href="/tools/unit-converter/">unit converter</a>.${saveLink("Speed, distance and time")}`);
+    });
+  },
+  ohm(root) {
+    formTool(root, "ohm", (f) => {
+      const r = ohmsLaw(f);
+      if (!r) { out(root).textContent = "Fill in exactly two of voltage, current and resistance (above zero), and leave the one you want blank."; return; }
+      const big = r.find === "voltage" ? `${fx(r.V)} V` : r.find === "current" ? `${fx(r.I)} A` : `${fx(r.R)} Ω`;
+      const how = r.find === "voltage" ? `V = I × R = ${fx(r.I, 6)} × ${fx(r.R, 6)}` : r.find === "current" ? `I = V ÷ R = ${fx(r.V, 6)} ÷ ${fx(r.R, 6)}` : `R = V ÷ I = ${fx(r.V, 6)} ÷ ${fx(r.I, 6)}`;
+      out(root).innerHTML = `<span class="big">${big}</span>${how}. Power = V × I = ${fx(r.P)} W.`;
+      setNext(root, `practise rearranging with the <a href="/tools/speed-distance-time-calculator/">speed, distance and time calculator</a>.${saveLink("Ohm's law")}`);
+    });
+  },
   cram(root) {
     formTool(root, "cram", (f) => {
       const topics = String(f.topics || "").split(/\n|,/).map((t) => t.trim()).filter(Boolean);
