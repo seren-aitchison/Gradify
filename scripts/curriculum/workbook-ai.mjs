@@ -89,6 +89,7 @@ async function allRequests() {
   return { list, reqs };
 }
 
+const ADMIN = /\b(editions?|course titles?|qualification titles?|assessment (objectives|arrangements|overview)|entry (codes|requirements)|administration|introduction to (the|this) (specification|qualification)|how (it|this) is assessed|weightings?|grading|resits?|key dates)\b/i;
 /** eight consecutive words shared with the bullets means copied, not summarised */
 const copied = (summary, bullets) => {
   const w = summary.toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(/\s+/).filter(Boolean), src = ` ${bullets.join(" ").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ")} `;
@@ -106,6 +107,8 @@ async function writeResult(w, list) {
       for (const t of topics) {
         const bullets = t.bullets.map((i) => w.bullets[i]).filter(Boolean);
         if (copied(t.summary, w.bullets)) { rejected++; continue; }
+        // a topic about the course's administration isn't something to learn ("Choosing editions for study", "Course titles")
+        if (ADMIN.test(t.heading)) continue;
         let ls = [];
         if (lessons.length && bullets.length) {
           const p = propose(bullets.map((text, k) => ({ ref: `t#${k}`, section: "t", title: t.heading, text })), lessons, { top: 3, context: () => t.heading });
