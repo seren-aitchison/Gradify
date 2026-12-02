@@ -801,12 +801,22 @@ export function mountCourse(root, cfg) {
   scrim.addEventListener("click", () => drawer(false));
   // on a wide screen the outline can be put away to give the lesson more room (remembered); smaller screens use the drawer
   const wideScreen = () => matchMedia("(min-width: 1281px)").matches;
-  const setTreeOff = (off) => { root.classList.toggle("cx-treeoff", off); setPref(cfg.slug, "outlineOff", off || null); if (!off) catchUpTree(); };
+  // a lesson opens with the outline put away, so the lesson has the whole width; the ☰ button in the lesson bar opens
+  // it, and once opened it stays open from lesson to lesson for this visit (not saved: the next visit starts closed).
+  // Other pages (a quiz) keep the saved choice.
+  let lessonTree = false;
+  const inLessonView = () => root.dataset.view === "lesson";
+  const setTreeOff = (off, remember = true) => {
+    root.classList.toggle("cx-treeoff", off);
+    if (remember) { if (inLessonView()) lessonTree = !off; else setPref(cfg.slug, "outlineOff", off || null); }
+    root.querySelectorAll(".cx-ob").forEach((b) => b.setAttribute("aria-expanded", String(!off)));
+    if (!off) catchUpTree();
+  };
   new ResizeObserver(catchUpTree).observe(root);
   setTreeOff(Boolean(pref(cfg.slug, "outlineOff")));
   const toggleOutline = () => { if (wideScreen()) setTreeOff(!root.classList.contains("cx-treeoff")); else drawer(!treeEl.classList.contains("open")); };
   root.addEventListener("click", (e) => {
-    if (e.target.closest("[data-tree-open]")) { e.preventDefault(); if (wideScreen() && root.classList.contains("cx-treeoff")) setTreeOff(false); else drawer(true); }
+    if (e.target.closest("[data-tree-open]")) { e.preventDefault(); if (wideScreen()) setTreeOff(!root.classList.contains("cx-treeoff")); else drawer(true); }
     else if (e.target.closest("[data-tree-close]")) { if (treeEl.classList.contains("open")) drawer(false); else if (wideScreen()) setTreeOff(true); }
   });
   treeEl.addEventListener("click", (e) => {
@@ -1876,7 +1886,7 @@ export function mountCourse(root, cfg) {
     main.innerHTML = `<article class="co-lesson co-read" style="--a:${t.from};--b:${t.to}">
       <div class="co-lbar cx-lbar">
         <div class="cx-lrow">
-          <button type="button" class="cx-ob" data-tree-open aria-label="Course outline">${ic("menu")}<span>Outline</span></button>
+          <button type="button" class="cx-ob" data-tree-open aria-label="Course outline" aria-expanded="${!root.classList.contains("cx-treeoff")}" title="Course outline">${ic("menu")}<span>Outline</span></button>
           <nav class="cx-bc" aria-label="Breadcrumb"><a href="#/home">${esc(cfg.name)}</a><a href="#/learn/${u.id}">${U} ${u.n}<span class="cx-bcl">: ${esc(u.title)}</span></a>${g?.title ? `<a href="#/learn/${u.id}" class="cx-bcm">${u.n}.${gi + 1} ${esc(g.title)}</a>` : ""}<span aria-current="page">${esc(l.title)}</span></nav>
           <span class="cx-secname" aria-hidden="true" hidden></span>
           <div class="cx-lact cx-strip" role="toolbar" aria-label="This lesson">
@@ -3194,6 +3204,8 @@ export function mountCourse(root, cfg) {
     const wide = ["home", "me", "spec", "features", "leaderboard", "tracks", "paths", "exams", "exam", "practice", "overview", "target", cfg.workspace?.route].includes(view);
     side.hidden = wide; root.querySelector(".co-body").classList.toggle("wide", wide);
     // the course outline stays beside a lesson or a quiz (a drawer on smaller screens)
+    root.dataset.view = view;
+    if (wideScreen()) setTreeOff(view === "lesson" ? !lessonTree : Boolean(pref(cfg.slug, "outlineOff")), false);
     showTree(view === "lesson" || view === "quiz");
     // reading a lesson: the course's header, progress and tabs fold away so the lesson starts at the top
     root.classList.toggle("co-reading", view === "lesson" || view === "step");
