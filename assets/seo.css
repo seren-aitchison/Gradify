@@ -645,3 +645,6 @@ main.seo .lesson-page .related li span { color: var(--lp-sub); }
 main.seo .lesson-page .answer { overflow: visible !important; }
 :root[data-theme="dark"] main.seo .lesson-page .btn.btn-primary { background: #4641ff !important; }
 body:has(article.lesson-page) .g-motifs { display: none !important; }
+.result .rt-days { max-height: 480px; } .result .rt-days ul { margin: 4px 0 8px; padding-left: 18px; } .result .rt-tip { color: var(--mute); font-size: .9em; }
+@media print { .result .rt-days { max-height: none; overflow: visible; } }
+.result table.pq { border-collapse: collapse; margin: 8px 0; font-variant-numeric: tabular-nums; } .result table.pq th, .result table.pq td { border: 1px solid var(--line); padding: 6px 10px; text-align: center; } .result table.pq th { background: var(--panel); }
