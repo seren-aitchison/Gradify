@@ -26,6 +26,52 @@ export const act = (event) => counts().then((m) => m?.track(event, "Gradify", { 
 counts().then((m) => m?.trackView("Gradify"));
 // start fetching the drag-up sheet now, in parallel with the tool's own code, so it's ready the moment the tool is
 if (document.querySelector("[data-sheet]")) import("/assets/sheet.js").catch(() => {});
+// ---------- revision-note lessons (/lessons/…): less open at once ----------
+// The page is written in full (search engines and no-script readers get everything); here the goals, the "Questions
+// this page answers" flashcards, the summary and key terms, and the sources fold into grouped accordions, styled in
+// assets/seo.css ("Lessons, Apple-style"). A link to a question (#q-…) opens it.
+function foldLessonPage(page) {
+  const fold = (title, sub, nodes, { open = false, id = "" } = {}) => {
+    const d = document.createElement("details"); d.className = "lp-fold"; d.open = open; if (id) d.id = id;
+    d.innerHTML = `<summary><span class="lp-ft"><b>${esc(title)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</span><i class="lp-chev" aria-hidden="true"></i></summary><div class="lp-fb"></div>`;
+    d.querySelector(".lp-fb").append(...nodes); return d;
+  };
+  const group = (cls = "") => { const g = document.createElement("div"); g.className = `lp-folds ${cls}`.trim(); return g; };
+  const n = (k, w) => `${k} ${w}${k === 1 ? "" : "s"}`;
+  // the goals (open) and what to know first (folded)
+  const top = page.querySelector(":scope > .co-frame:not(.co-end):not(.co-refs)");
+  if (top) {
+    const g = group("lp-goals");
+    [...top.querySelectorAll(":scope > section")].forEach((s, i) => {
+      const h = s.querySelector("h2, h3"), t = h?.textContent.trim() || "Before you start", li = s.querySelectorAll("li").length; h?.remove();
+      g.append(fold(t, i ? `${n(li, "thing")} to know first` : n(li, "goal"), [...s.childNodes], { open: i === 0 }));
+    });
+    top.replaceWith(g);
+  }
+  // questions this page answers: each one a row you open to check yourself
+  const qa = page.querySelector(".lesson-qa");
+  if (qa) {
+    const hs = [...qa.querySelectorAll(":scope > h3")];
+    if (hs.length) {
+      const g = group();
+      hs.forEach((h) => {
+        const body = []; for (let x = h.nextElementSibling; x && x.tagName !== "H3"; x = x.nextElementSibling) body.push(x);
+        const d = fold(h.textContent.trim(), "", body, { id: h.id }); h.remove(); g.append(d);
+      });
+      qa.append(g);
+    }
+  }
+  // the summary, key terms and sources, folded together near the end
+  const end = page.querySelector(":scope > .co-end"), refs = page.querySelector(":scope > .co-refs");
+  if (end || refs) {
+    const g = group(); (end || refs).before(g);
+    if (end) { const names = [...end.querySelectorAll(":scope > section > h2")].map((h) => h.textContent.trim()); g.append(fold(names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1).toLowerCase()}` : names[0] || "Summary", "The lesson in a few lines", [end])); }
+    if (refs) g.append(fold("Sources and further reading", "", [refs]));
+  }
+  const openHash = () => { const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!el) return; for (let d = el.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true; el.scrollIntoView(); };
+  openHash(); addEventListener("hashchange", openHash);
+}
+{ const page = document.querySelector("article.lesson-page"); if (page) foldLessonPage(page); }
 import("/kit/core/vitals.js").then((m) => m.watchVitals("Gradify")).catch(() => {});
 import("/kit/core/attribution.js").then((m) => m.captureFirstTouch()).catch(() => {});
 
