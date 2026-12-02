@@ -80,7 +80,7 @@ export function fitDesc(d, max = 155) {
 
 // a link-preview image per section, so a shared tool, topic or guide doesn't look like every other page
 // each revision topic's subject (kept in step with scripts/seo/clusters.mjs by tests/clusters.test.mjs)
-export const REVISION_SUBJECT = { "quantitative-chemistry": "chemistry", "genetic-crosses": "biology", "ecology-sampling": "ecology", "physics-calculations": "physics" };
+export const REVISION_SUBJECT = { "quantitative-chemistry": "chemistry", "genetic-crosses": "biology", "ecology-sampling": "ecology", "physics-calculations": "physics", "chemical-bonding": "chemistry", "cell-biology": "biology", algebra: "maths", "organic-chemistry": "chemistry" };
 const OG_SECTIONS = ["tools", "topics", "guides", "checklists", "compare", "vs", "terms", "questions", "study-plan"];
 // the most specific preview image a page has (scripts/og/build-og.mjs): its feature, its lesson's diagram, its subject;
 // then its section's image; then the site's. Alt text comes from the images' manifest.
