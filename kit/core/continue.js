@@ -22,7 +22,7 @@ export function resumeBar({ site = null } = {}) {
   const after = document.querySelector("header.hub-bar, header.sub-nav");
   (after?.parentElement || document.body).insertBefore(bar, after ? after.nextSibling : document.body.firstChild);
   if (!document.getElementById("gx-resume-css")) document.head.insertAdjacentHTML("beforeend", `<style id="gx-resume-css">
-    .gx-resume { display: flex; align-items: center; gap: 16px; margin: 14px 0 0; padding: 14px 14px 14px 20px; border-radius: 24px; }
+    .gx-resume { display: flex; align-items: center; gap: 16px; margin: 14px 0 0; padding: 14px 14px 14px 20px; border-radius: 12px; }
     .gx-resume > div { flex: 1; min-width: 0; display: grid; gap: 2px; }
     .gx-resume small { font-size: 13px; color: var(--mute); }
     .gx-resume b { font-size: 18px; letter-spacing: -.01em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

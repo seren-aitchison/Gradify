@@ -56,18 +56,18 @@ let uid = 0;
 // hub: the heading at the centre, a branch to each term
 function hubSvg(center, terms) {
   const ts = terms.slice(0, 6), n = ts.length, lbl = `Concept map: ${center}, with ${ts.join(", ")}`;
-  const W = 720, H = 380, cx = W / 2, cy = H / 2;
-  let wide = `<circle cx="${cx}" cy="${cy}" r="70" class="ll-core"/>${T(cx, cy, center, { w: 12, size: 16, weight: 700, cls: "ll-on" })}`;
+  const W = 720, H = 320, cx = W / 2, cy = H / 2;
+  let wide = `<circle cx="${cx}" cy="${cy}" r="70" class="ll-core"/>${T(cx, cy, center, { w: 12, size: 17, weight: 700, cls: "ll-on" })}`;
   ts.forEach((t, i) => {
-    const a = -Math.PI / 2 + (i * 2 * Math.PI) / n, nx = cx + Math.cos(a) * 255, ny = cy + Math.sin(a) * 128, c = PAL[i % PAL.length];
+    const a = -Math.PI / 2 + (i * 2 * Math.PI) / n, nx = cx + Math.cos(a) * 255, ny = cy + Math.sin(a) * 112, c = PAL[i % PAL.length];
     const ex = cx + Math.cos(a) * 72, ey = cy + Math.sin(a) * 72;
     wide += `<line x1="${ex.toFixed(1)}" y1="${ey.toFixed(1)}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="${c}" stroke-width="2" stroke-opacity=".55"/>`;
     wide += `<rect x="${(nx - 88).toFixed(1)}" y="${(ny - 28).toFixed(1)}" width="176" height="56" rx="12" class="ll-bg"/><rect x="${(nx - 88).toFixed(1)}" y="${(ny - 28).toFixed(1)}" width="176" height="56" rx="12" fill="${c}" fill-opacity=".12" stroke="${c}" stroke-width="1.5"/><circle cx="${(nx - 70).toFixed(1)}" cy="${ny.toFixed(1)}" r="5" fill="${c}"/>`;
-    wide += T(nx + 8, ny, t, { w: 16, max: 2, size: 14, weight: 650 });
+    wide += T(nx + 8, ny, t, { w: 16, max: 2, size: 15.5, weight: 650 });
   });
   const NH = 120 + n * 62;
   let nar = `<circle cx="70" cy="62" r="50" class="ll-core"/>${T(70, 62, center, { w: 10, size: 13, weight: 700, cls: "ll-on" })}<line x1="70" y1="112" x2="70" y2="${100 + n * 62}" stroke="currentColor" stroke-opacity=".2" stroke-width="2"/>`;
-  ts.forEach((t, i) => { const y = 140 + i * 62, c = PAL[i % PAL.length]; nar += `<line x1="70" y1="${y}" x2="112" y2="${y}" stroke="${c}" stroke-width="2"/><rect x="112" y="${y - 24}" width="236" height="48" rx="11" fill="${c}" fill-opacity=".12" stroke="${c}" stroke-width="1.5"/>${T(230, y, t, { w: 24, max: 2, size: 14, weight: 650 })}`; });
+  ts.forEach((t, i) => { const y = 140 + i * 62, c = PAL[i % PAL.length]; nar += `<line x1="70" y1="${y}" x2="112" y2="${y}" stroke="${c}" stroke-width="2"/><rect x="112" y="${y - 24}" width="236" height="48" rx="11" fill="${c}" fill-opacity=".12" stroke="${c}" stroke-width="1.5"/>${T(230, y, t, { w: 24, max: 2, size: 15, weight: 650 })}`; });
   return pair(svg(W, H, wide, lbl, "ll-w"), svg(360, NH, nar, lbl, "ll-n"));
 }
 
@@ -75,16 +75,16 @@ function hubSvg(center, terms) {
 function layersSvg(terms) {
   const ts = terms.slice(0, 4), lbl = `Layers: ${ts.map((t) => t.term).join(", ")}`;
   const draw = (W, px, pw, tw, cls) => {
-    const gap = 92, H = 70 + ts.length * gap; let b = "";
+    const gap = 80, H = 40 + ts.length * gap; let b = "";
     ts.forEach((t, i) => {
-      const y = 60 + i * gap, c = PAL[[0, 1, 2, 4][i]], h = pw * 0.29;
+      const y = 44 + i * gap, c = PAL[[0, 1, 2, 4][i]], h = pw * 0.29;
       b += `<polygon points="${px},${(y - h + 9).toFixed(1)} ${px + pw},${y + 9} ${px},${(y + h + 9).toFixed(1)} ${px - pw},${y + 9}" fill="${c}" fill-opacity=".3"/>`;
       b += `<polygon points="${px},${(y - h).toFixed(1)} ${px + pw},${y} ${px},${(y + h).toFixed(1)} ${px - pw},${y}" fill="${c}" fill-opacity=".9" stroke="#fff" stroke-opacity=".6" stroke-width="1.5"/>`;
       if (i) b += `<line x1="${px}" y1="${(y - gap + h + 12).toFixed(1)}" x2="${px}" y2="${(y - h - 4).toFixed(1)}" stroke="currentColor" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="3 4"/>`;
       const lx = px + pw + 22;
       b += `<line x1="${px + pw}" y1="${y}" x2="${lx + 6}" y2="${y}" stroke="currentColor" stroke-opacity=".35" stroke-width="1.2"/><circle cx="${px + pw}" cy="${y}" r="3" fill="currentColor"/>`;
-      b += `<text x="${lx + 12}" y="${y - (t.note ? 9 : 0)}" font-size="16" font-weight="700" dominant-baseline="middle">${esc(t.term)}</text>`;
-      if (t.note) b += T(lx + 12, y + 14, t.note, { w: tw, max: 2, size: 13, anchor: "start", cls: "ll-soft" });
+      b += `<text x="${lx + 12}" y="${y - (t.note ? 9 : 0)}" font-size="17" font-weight="700" dominant-baseline="middle">${esc(t.term)}</text>`;
+      if (t.note) b += T(lx + 12, y + 14, t.note, { w: tw, max: 2, size: 14, anchor: "start", cls: "ll-soft" });
     });
     return svg(W, H, b, lbl, cls);
   };
@@ -94,19 +94,19 @@ function layersSvg(terms) {
 // flow: numbered boxes joined by arrows (across on a wide screen, down on a phone)
 function flowSvg(steps) {
   const xs = steps.slice(0, 5), n = xs.length, id = `llar${++uid}`, lbl = `Flow: ${xs.join(" → ")}`;
-  const bw = Math.min(190, (720 - (n - 1) * 34) / n), W = n * bw + (n - 1) * 34, H = 190;
+  const bw = Math.min(190, (720 - (n - 1) * 34) / n), W = n * bw + (n - 1) * 34, H = 176;
   let wide = arrowDef(id);
   xs.forEach((s, i) => {
     const x = i * (bw + 34), c = PAL[i % PAL.length];
     wide += `<rect x="${x.toFixed(1)}" y="30" width="${bw.toFixed(1)}" height="140" rx="12" fill="${c}" fill-opacity=".1" stroke="${c}" stroke-width="1.5"/><circle cx="${(x + 24).toFixed(1)}" cy="30" r="15" fill="${c}"/><text x="${(x + 24).toFixed(1)}" y="31" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="middle" fill="#fff">${i + 1}</text>`;
-    wide += T(x + bw / 2, 104, s, { w: Math.floor(bw / 8.2), max: 5, size: 13.5 });
+    wide += T(x + bw / 2, 100, s, { w: Math.floor(bw / 8.8), max: 5, size: 14.5 });
     if (i < n - 1) wide += `<line x1="${(x + bw + 5).toFixed(1)}" y1="100" x2="${(x + bw + 28).toFixed(1)}" y2="100" stroke="currentColor" stroke-opacity=".5" stroke-width="1.8" marker-end="url(#${id})"/>`;
   });
   const NH = n * 104; let nar = arrowDef(`${id}n`);
   xs.forEach((s, i) => {
     const y = i * 104, c = PAL[i % PAL.length];
     nar += `<rect x="4" y="${y + 4}" width="352" height="74" rx="12" fill="${c}" fill-opacity=".1" stroke="${c}" stroke-width="1.5"/><circle cx="34" cy="${y + 41}" r="14" fill="${c}"/><text x="34" y="${y + 42}" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="middle" fill="#fff">${i + 1}</text>`;
-    nar += T(60, y + 41, s, { w: 36, max: 3, size: 13.5, anchor: "start" });
+    nar += T(60, y + 41, s, { w: 34, max: 3, size: 14.5, anchor: "start" });
     if (i < n - 1) nar += `<line x1="180" y1="${y + 80}" x2="180" y2="${y + 100}" stroke="currentColor" stroke-opacity=".5" stroke-width="1.8" marker-end="url(#${id}n)"/>`;
   });
   return pair(svg(W, H, wide, lbl, "ll-w"), svg(360, NH, nar, lbl, "ll-n"));
@@ -135,10 +135,10 @@ function scaleSvg(lo, hi, unit, sentence) {
 
 // share: a ring filled to the proportion, the share in the middle
 function shareSvg(p, label, sentence) {
-  const r = 70, C = 2 * Math.PI * r, lbl = `${label}. ${sentence}`;
-  const ring = (cx, cy) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="currentColor" stroke-opacity=".1" stroke-width="26"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" class="ll-arc" stroke-width="26" stroke-dasharray="${(C * p).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 ${cx} ${cy})"/><text x="${cx}" y="${cy + 1}" font-size="30" font-weight="750" text-anchor="middle" dominant-baseline="middle">${esc(label)}</text>`;
+  const lbl = `${label}. ${sentence}`;
+  const ring = (cx, cy, r = 70) => { const C = 2 * Math.PI * r; return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="currentColor" stroke-opacity=".1" stroke-width="26"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" class="ll-arc" stroke-width="26" stroke-dasharray="${(C * p).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 ${cx} ${cy})"/><text x="${cx}" y="${cy + 1}" font-size="30" font-weight="750" text-anchor="middle" dominant-baseline="middle">${esc(label)}</text>`; };
   return pair(svg(720, 200, `${ring(120, 100)}${T(230, 100, sentence, { w: 52, max: 4, size: 16, anchor: "start" })}`, lbl, "ll-w"),
-    svg(360, 300, `${ring(180, 100)}${T(180, 236, sentence, { w: 40, max: 4, size: 14 })}`, lbl, "ll-n"));
+    svg(360, 230, `${ring(180, 72, 54)}${T(180, 186, sentence, { w: 40, max: 3, size: 14.5 })}`, lbl, "ll-n"));
 }
 
 // timeline: each year on a line, what happened under it
