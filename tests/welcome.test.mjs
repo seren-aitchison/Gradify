@@ -8,8 +8,9 @@ import { COURSES } from "../kit/curriculum/coverage.js";
 const cat = JSON.parse(readFileSync(new URL("../kit/api/v1/catalogue.json", import.meta.url))).courses;
 const syllabus = (slug) => JSON.parse(readFileSync(new URL(`../kit/api/v1/courses/${slug}.json`, import.meta.url)));
 
-test("welcome: six screens at most, with the account screen before the first win", () => {
-  assert.ok(STEPS.length >= 4 && STEPS.length <= 6);
+test("welcome: one question per screen, with the account screen before the first win", () => {
+  assert.ok(STEPS.length >= 4 && STEPS.length <= 8);
+  assert.ok(["level", "subjects", "aim"].every((s) => STEPS.includes(s)));
   assert.ok(STEPS.indexOf("account") < STEPS.indexOf("first"));
 });
 
@@ -66,8 +67,10 @@ test("welcome: answers are cleaned, and saved as the profile fields Gradify alre
 });
 
 test("welcome: Analytics parameters carry choices only, never free text", () => {
-  const e = answerEvent("goal", { level: "gcse", aim: "exam", subjects: ["maths", "biology"], examDate: "2027-05-14" });
-  assert.deepEqual(e, { step: "goal", level: "gcse", aim: "exam", subjects: 2, has_date: 1 });
+  const a = { level: "gcse", aim: "exam", subjects: ["maths", "biology"], examDate: "2027-05-14" };
+  assert.deepEqual(answerEvent("level", a), { step: "level", level: "gcse" });
+  assert.deepEqual(answerEvent("subjects", a), { step: "subjects", level: "gcse", subjects: 2, first: "maths" });
+  assert.deepEqual(answerEvent("aim", a), { step: "aim", aim: "exam", has_date: 1 });
   assert.equal(answerEvent("easier", { easier: ["focus", "next"] }).easier, "focus+next");
   for (const v of Object.values(answerEvent("prefs", { styles: ["visual"] }))) assert.ok(String(v).length <= 100);
 });

@@ -2,17 +2,19 @@
 // and the study space the answers build. Pure, so tests check that every answer changes something real.
 //
 //   1  How do you like to learn?          style (multi), session length, guided plan or choose yourself
-//   2  What are you studying for?          level, subjects, aim (exam prep, catching up, improving), optional exam date
-//   3  What would make studying easier?    up to six, and they reorder the dashboard (studySetup below)
-//   4  Your study space                    a preview built from the answers, with a real recall question
-//   5  Save it                              a free account, said plainly (no card, no subscription)
-//   6  First win                           one real action in under a minute, then what Pro adds
+//   2  What level are you studying at?     GCSE, A level, university, something else
+//   3  Which subjects?                     up to six, each described only as coverage allows
+//   4  What are you working towards?       exam prep (with an optional date), catching up, improving
+//   5  What would make studying easier?    up to six, and they reorder the dashboard (studySetup below)
+//   6  Your study space                    a preview built from the answers, with a real recall question
+//   7  Save it                              a free account, said plainly (no card, no subscription)
+//   8  First win                           one real action in under a minute, then what Pro adds
 //
 // Coverage: a subject is described only as strongly as kit/curriculum/coverage.js allows. Nothing here says a course
 // covers an exam board or a specification unless coverage.js marks it verified (none are yet).
 import { coverageOf, QUALIFICATIONS, STATUS } from "../curriculum/coverage.js";
 
-export const STEPS = ["prefs", "goal", "easier", "preview", "account", "first"];
+export const STEPS = ["prefs", "level", "subjects", "aim", "easier", "preview", "account", "first"];
 
 export const STYLES = [
   ["visual", "Visual", "Diagrams, maps and pictures", "palette"],
@@ -150,7 +152,9 @@ export function profilePatch(raw, course = null) {
 export function answerEvent(step, raw) {
   const a = cleanAnswers(raw);
   if (step === "prefs") return { step, styles: a.styles.join("+") || "none", session: a.session || "none", planning: a.planning || "none" };
-  if (step === "goal") return { step, level: a.level || "none", aim: a.aim || "none", subjects: a.subjects.length, has_date: a.examDate ? 1 : 0 };
+  if (step === "level") return { step, level: a.level || "none" };
+  if (step === "subjects") return { step, level: a.level || "none", subjects: a.subjects.length, first: a.subjects[0] || "none" };
+  if (step === "aim") return { step, aim: a.aim || "none", has_date: a.examDate ? 1 : 0 };
   if (step === "easier") return { step, easier: a.easier.join("+") || "none" };
   return { step };
 }

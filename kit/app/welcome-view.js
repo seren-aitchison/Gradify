@@ -71,11 +71,13 @@ export async function renderWelcome(stepArg, d) {
       group("I learn best with", "Choose any", cards("styles", STYLES, (v) => ans.styles.includes(v), true))
       + group("I prefer", "", cards("session", SESSIONS, (v) => ans.session === v, false))
       + group("When it comes to planning", "", cards("planning", PLANNING, (v) => ans.planning === v, false))],
-    goal: ["What are you studying for?", "So your study space starts with the right subjects.",
-      group("Level", "", cards("level", LEVELS, (v) => ans.level === v, false))
-      + (ans.level ? group("Subjects", "Choose up to 6", `<div class="wel-chips">${courses.map((c) => `<button type="button" class="wel-chip" data-g="subjects" data-multi="1" data-v="${esc(c.slug)}" aria-pressed="${ans.subjects.includes(c.slug) ? "true" : "false"}">${esc(c.name)}${c.claim.status === "aligned" || c.claim.status === "verified" || c.claim.status === "mapped" ? `<small>${c.claim.status === "verified" ? "Verified" : c.claim.status === "mapped" ? "Mapped" : `Written for ${ans.level === "a-level" ? "A level" : ans.level === "gcse" ? "GCSE" : "degrees"}`}</small>` : ""}</button>`).join("")}</div>
-          <p class="wel-claims" aria-live="polite">${claimsHtml(ans, cat, esc)}</p>`) : "")
-      + group("Right now I'm", "", cards("aim", AIMS, (v) => ans.aim === v, false))
+    level: ["What level are you studying at?", "So explanations and questions land at the right depth.",
+      cards("level", LEVELS, (v) => ans.level === v, false, "")],
+    subjects: ["Which subjects are you studying?", "Choose up to 6. Your study space starts with these, and you can add more later.",
+      `<div class="wel-chips wel-chips-solo">${courses.map((c) => `<button type="button" class="wel-chip" data-g="subjects" data-multi="1" data-v="${esc(c.slug)}" aria-pressed="${ans.subjects.includes(c.slug) ? "true" : "false"}">${esc(c.name)}${c.claim.status === "aligned" || c.claim.status === "verified" || c.claim.status === "mapped" ? `<small>${c.claim.status === "verified" ? "Verified" : c.claim.status === "mapped" ? "Mapped" : `Written for ${ans.level === "a-level" ? "A level" : ans.level === "gcse" ? "GCSE" : "degrees"}`}</small>` : ""}</button>`).join("")}</div>
+       <p class="wel-claims wel-chips-solo" aria-live="polite">${claimsHtml(ans, cat, esc)}</p>`],
+    aim: ["What are you working towards right now?", "Gradify sets your plan's pace from this.",
+      cards("aim", AIMS, (v) => ans.aim === v, false, "")
       + (ans.aim === "exam" ? `<div class="onb-date"><label><span>Exam date <em>(optional)</em></span><input type="date" id="wel-date" value="${esc(ans.examDate || "")}"></label></div>` : "")],
     easier: ["What would make studying easier?", "Choose any. Your dashboard puts these first.",
       `<div class="onb-cards sm">${EASIER.map(([v, t, ic]) => card("easier", [v, t, "", ic], ans.easier.includes(v), true)).join("")}</div>`],
@@ -122,17 +124,17 @@ export async function renderWelcome(stepArg, d) {
       if (g === "subjects") { const c = view.querySelector(".wel-claims"); if (c) c.innerHTML = claimsHtml(now(), cat, esc); }
     } else {
       b.closest(".onb-cards").querySelectorAll("[data-g]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-      // a new level means a new subject list; choosing exams opens the optional date
+      // a new level means a new subject list (the next screen); choosing exams opens the optional date
       const patch = { [g]: v };
       if (g === "level" && cur.level !== v) patch.subjects = [];
       await save(patch);
-      if ((g === "level" && cur.level !== v) || (g === "aim" && (cur.aim === "exam") !== (v === "exam"))) { const y = scrollY; await renderWelcome(step, d); scrollTo(0, y); }
+      if ((g === "aim" && (cur.aim === "exam") !== (v === "exam"))) { const y = scrollY; await renderWelcome(step, d); scrollTo(0, y); }
     }
   }));
   view.querySelector("#wel-date")?.addEventListener("change", (e) => save({ examDate: e.target.value || null }));
 
   const next = async () => {
-    if (["prefs", "goal", "easier"].includes(kind)) ga("welcome_answer", answerEvent(kind, now()));
+    if (["prefs", "level", "subjects", "aim", "easier"].includes(kind)) ga("welcome_answer", answerEvent(kind, now()));
     if (kind === "easier") await finishSetup(d, cat);
     location.hash = `#/welcome/${step + 1}`;
   };
