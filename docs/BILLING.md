@@ -184,3 +184,34 @@ delete from public.waitlist where email = lower('<address>');
 Contact addresses (privacy.html): privacy@getgradify.com for data requests and removals, hello@getgradify.com for
 everything else. Both are Cloudflare Email Routing addresses (getgradify.com DNS is on Cloudflare) forwarding to the
 owner's inbox; they receive only. Removal requests: delete the row (SQL above) and reply from the owner's inbox.
+
+
+## Free trial (off until you switch it on)
+
+A free trial on a learner's **first** Gradify Pro subscription. Stripe takes their card at checkout and charges nothing
+until the trial ends; the checkout note says so ("Free for 7 days, then £10 a month… Cancel before the trial ends and you
+won't be charged."). One trial per person: anyone who has subscribed before pays from day one. A trial replaces any
+promotion code. While trialing, `status = 'trialing'` counts as Pro everywhere (`plan_of()`, `planOf()`).
+
+To switch it on (7 days shown; 1 to 31 allowed):
+1. Supabase › Edge Functions › Secrets: add `GRADIFY_TRIAL_DAYS = 7`.
+2. Deploy the function: `supabase functions deploy billing-checkout`.
+3. Set `TRIAL_DAYS = 7` in `kit/data/billing.js` (the pricing page and the in-app prompt then say "free trial") and deploy the site.
+4. Test once with a tester account: checkout shows "7 days free", Account shows "Free trial until …".
+
+To switch it off: remove the secret and set `TRIAL_DAYS = 0`.
+
+## Yearly price (off until a yearly price exists)
+
+1. Stripe › Products › Gradify Pro › Add price: recurring, yearly, GBP, VAT included, at the price you choose.
+2. Supabase secret `STRIPE_PRICE_PLUS_YEAR = price_…`, then `supabase functions deploy billing-checkout`.
+3. Set `PLUS_YEAR_PENCE` in `kit/data/billing.js` to the same amount in pence (e.g. `6000` for £60) and deploy the site.
+
+The pricing page then offers "Or £60 a year (save £60)" under the monthly button; checkout's note says "A yearly
+membership: £60 a year…". Without the secret, a yearly checkout is refused ("isn't on sale yet").
+
+## Upgrade prompt after a study pack
+
+Learners on Free (plans enforced, Pro on sale) see a Gradify Pro card on a study pack's page: what Pro would do with
+that pack, and a button straight to checkout (with the trial when it's on). "Not now" hides it for 7 days. GA4 event:
+`upgrade_prompt_click` (`where: deck`).

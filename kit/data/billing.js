@@ -23,6 +23,15 @@ export const PLUS_ON_SALE = true;
  *  (GRADIFY_PRO_ON_SALE), so this only decides what the page shows. */
 export const PRO_ON_SALE = false;
 
+/** Free trial days on a learner's first Gradify Pro subscription. 0 = off. Must match the GRADIFY_TRIAL_DAYS secret on
+ *  the billing-checkout function (docs/BILLING.md, "Free trial"): the server decides, this only sets the page's words. */
+export const TRIAL_DAYS = 0;
+/** Gradify Pro's yearly price in pence, or null while there's no yearly price. Must match the Stripe price in the
+ *  STRIPE_PRICE_PLUS_YEAR secret (docs/BILLING.md, "Yearly price"). */
+export const PLUS_YEAR_PENCE = null;
+/** The trial this learner would get: none once they've subscribed before (the server checks the same). */
+export const trialFor = (row) => (TRIAL_DAYS > 0 && !row?.stripe_subscription_id ? TRIAL_DAYS : 0);
+
 /** Gradify AI uses a month, by plan (monthly on yearly billing too: public.ai_period). Must match public.ai_limits (tests check the migration's seed). */
 export const AI_ALLOWANCES = [
   { feature: "tutor", label: "AI tutor conversations", one: "AI tutor conversation", many: "AI tutor conversations", free: 5, pro: 40 },
