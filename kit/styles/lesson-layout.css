@@ -39,7 +39,7 @@
 
 /* --- the drawings --- */
 .ll-svg { width: 100%; height: auto; display: block; overflow: visible; color: var(--fg); }
-.ll-svg text { fill: currentColor; }
+.ll-svg:not(.ll-dg) text { fill: currentColor; }
 .ll-svg .ll-soft { fill-opacity: .78; }
 .ll-svg .ll-on { fill: #fff; }
 .ll-svg .ll-core { fill: var(--ll-c); }
@@ -83,3 +83,58 @@
   .ll-cards > li > b { font-size: 15px; }
   .ll-cards > li > span:not(.ll-ic) { font-size: 13.5px; }
 }
+
+/* --- more bullet points: a lead sentence, then the rest as a list --- */
+.ll-sec .ll-lead { font-weight: 500; }
+.ll-sec ul.ll-points { margin: 4px 0 14px !important; padding-left: 22px !important; display: grid; gap: 6px; }
+.ll-sec ul.ll-points > li { padding-left: 4px; }
+.ll-sec ul.ll-points > li::marker { color: var(--ll-c-ink); font-size: 1.1em; }
+
+/* --- folds: "More on …", a worked example's working, the files --- */
+.ll-more, .ll-files { margin: 14px 0 8px; border: 1px solid rgba(var(--ink-rgb), .22); border-radius: var(--ll-r); background: var(--bg); }
+.ll-files { margin: 0; }
+:is(.ll-more, .ll-files) > summary { display: flex; align-items: center; gap: 12px; padding: 12px 16px; cursor: pointer; list-style: none; border-radius: var(--ll-r); }
+:is(.ll-more, .ll-files) > summary::-webkit-details-marker { display: none; }
+:is(.ll-more, .ll-files) > summary:hover { background: rgba(var(--ink-rgb), .04); }
+:is(.ll-more, .ll-files, .ll-working) > summary:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.ll-ft { display: flex; flex-direction: column; gap: 1px; flex: 1; min-width: 0; }
+.ll-ft b { font-size: 15.5px; font-weight: 650; color: var(--fg); }
+.ll-ft small { font-size: 13px; color: rgba(var(--ink-rgb), .74); }
+.ll-chev { flex: none; width: 24px; height: 24px; border-radius: 50%; background: rgba(var(--ink-rgb), .08); position: relative; }
+.ll-chev::before { content: ""; position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; border: solid var(--fg); border-width: 0 1.8px 1.8px 0; transform: translate(-50%, -70%) rotate(45deg); transition: transform .25s; }
+details[open] > summary .ll-chev::before { transform: translate(-50%, -30%) rotate(-135deg); }
+.ll-more[open] { padding-bottom: 6px; }
+.ll-more > :not(summary) { margin-inline: 16px !important; }
+.ll-more[open] > summary { border-bottom: 1px solid rgba(var(--ink-rgb), .14); border-radius: var(--ll-r) var(--ll-r) 0 0; margin-bottom: 12px; }
+.ll-working { margin-top: 10px; }
+.ll-working > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 980px; cursor: pointer; list-style: none;
+  font-size: 14px; font-weight: 650; color: var(--fg); background: var(--bg); border: 1px solid rgba(var(--ink-rgb), .28); }
+.ll-working > summary::-webkit-details-marker { display: none; }
+.ll-working > summary small { font-weight: 500; color: rgba(var(--ink-rgb), .7); }
+.ll-working[open] > summary { margin-bottom: 8px; }
+@media (prefers-reduced-motion: reduce) { .ll-chev::before { transition: none; } }
+
+/* --- files --- */
+.ll-filelist { list-style: none; margin: 0; padding: 0 8px 8px; display: grid; gap: 0; }
+.ll-filelist li { display: flex; align-items: center; gap: 12px; padding: 10px 8px; border-top: 1px solid rgba(var(--ink-rgb), .12); }
+.ll-ftype { flex: none; width: 40px; height: 40px; border-radius: 9px; display: grid; place-items: center; font-size: 11px; font-weight: 800; letter-spacing: .02em; color: #fff; background: #5e5ce6; }
+.ll-filelist li:nth-child(4n+2) .ll-ftype { background: #248a3d; }
+.ll-filelist li:nth-child(4n+3) .ll-ftype { background: #c93400; }
+.ll-filelist li:nth-child(4n) .ll-ftype { background: #1d1d1f; }
+:root[data-theme="dark"] .ll-filelist li:nth-child(4n) .ll-ftype { background: #48484a; }
+.ll-fname { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.ll-fname b { font-size: 15px; font-weight: 650; color: var(--fg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ll-fname small { font-size: 13px; color: rgba(var(--ink-rgb), .74); }
+.ll-fget { flex: none; display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border-radius: 980px; border: 0; cursor: pointer; text-decoration: none;
+  font: 650 14px var(--sans, inherit); color: #fff; background: #1d1d1f; }
+:root[data-theme="dark"] .ll-fget { color: #000; background: #f5f5f7; }
+.ll-fget:hover { opacity: .86; }
+.ll-fget:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+@media print { .ll-more { border: 0; } .ll-more > summary, .ll-files, .ll-working > summary { display: none; } .ll-more > *, .ll-working > * { display: block !important; } }
+
+/* a lesson's own drawn diagram, put inline on the free pages: on a white card in both themes, like the course's */
+.ll-real > figure.lesson-dg .ll-figbody { background: #fff; border-radius: var(--ll-r-sm); padding: 12px; color: #151826; --vx-card: #fff; }
+.ll-real > figure.lesson-dg .ll-svg.ll-dg { max-height: 420px; }
+/* the download buttons keep their colours inside any page's link styles */
+a.ll-fget, a.ll-fget:visited, button.ll-fget { color: #fff !important; background: #1d1d1f !important; text-decoration: none !important; opacity: 1; }
+:root[data-theme="dark"] :is(a.ll-fget, a.ll-fget:visited, button.ll-fget) { color: #000 !important; background: #f5f5f7 !important; }

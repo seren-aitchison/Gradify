@@ -182,7 +182,8 @@ function boldTerms(p) {
     let after = ""; for (let n = b.nextSibling; n && after.length < 160; n = n.nextSibling) { if (n.nodeType === 1 && n.matches("b, strong")) break; after += n.textContent; }
     const br = after.match(/^\s*\(([^)]{3,120})\)/);
     const clause = br ? br[1] : clean(after).replace(/^[,:;—–-]\s*/, "").split(/[,;.]\s|\sand the\s/)[0];
-    return { term: clean(b.textContent), note: cut(clause, 60) };
+    const note = cut(clause, 60);
+    return { term: clean(b.textContent), note: /^(and|or|but|the|a|an|of|to|with|in)?$/i.test(note) || note.length < 4 ? "" : note };
   });
 }
 const num = (s) => Number(String(s).replace(/,/g, ""));
@@ -213,10 +214,123 @@ export function drawFor(title, { paras = [], lists = [] } = {}) {
 }
 const KIND_NAME = { hub: "Concept map", layers: "Layers", venn: "Compared", timeline: "Timeline", scale: "To scale", share: "Proportion", flow: "How it fits together" };
 
+
+// ---------- more bullet points: a long paragraph as a lead sentence and a list ----------
+// The paragraph's own words and markup (bold, links, glossary terms) are moved into the list, never rewritten.
+function textPos(root, offset) {
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n, seen = 0, last = null;
+  while ((n = w.nextNode())) { const len = n.data.length; if (seen + len >= offset) return [n, offset - seen]; seen += len; last = n; }
+  return last ? [last, last.data.length] : [root, root.childNodes.length];
+}
+function bulletise(p) {
+  const t = p.textContent, re = /(?<=[a-z0-9)%\]][.!?])\s+(?=[A-Z(])/g, cuts = [0];
+  for (const m of t.matchAll(re)) cuts.push(m.index + m[0].length);
+  if (cuts.length < 3 || t.length < 260 || p.querySelector("math, .katex, code, br")) return null;
+  cuts.push(t.length);
+  const parts = [];
+  for (let i = cuts.length - 2; i >= 0; i--) {
+    const r = document.createRange(), [a, ao] = textPos(p, cuts[i]), [b, bo] = textPos(p, cuts[i + 1]);
+    r.setStart(a, ao); r.setEnd(b, bo); parts.unshift(r.extractContents());
+  }
+  const lead = document.createElement("p"); lead.className = "ll-lead"; lead.append(parts[0]);
+  const ul = document.createElement("ul"); ul.className = "ll-points";
+  for (const f of parts.slice(1)) { const li = document.createElement("li"); li.append(f); if (clean(li.textContent)) ul.append(li); }
+  p.replaceWith(lead, ul);
+  return [lead, ul];
+}
+// a worked example's working, folded under its question ("Show the working"), where the page doesn't already
+// reveal it a step at a time
+function foldWorking(ex) {
+  if (ex.dataset.stepsWired || ex.querySelector("details")) return;
+  const ol = ex.querySelector(".lx-b > ol"); if (!ol) return;
+  const d = document.createElement("details"); d.className = "ll-working";
+  d.innerHTML = `<summary>Show the working <small>${ol.children.length} step${ol.children.length === 1 ? "" : "s"}</small></summary>`;
+  ol.before(d); d.append(ol);
+}
+// the long tail of a section (what comes after its band) folds into "More on …", so the page reads as its key text
+// and its boxes, with the rest a tap away (a jump or a search into it opens it)
+function foldTail(sec, title, text, from) {
+  const tail = text.slice(from).filter((x) => x.isConnected);
+  if (!tail.length || words(tail) < 40 || words(text) < 80) return;
+  const d = document.createElement("details"); d.className = "ll-more";
+  d.innerHTML = `<summary><span class="ll-ft"><b>More on ${esc(title.charAt(0).toLowerCase() + title.slice(1))}</b><small>${Math.max(1, Math.round(words(tail) / 200))} min read · ${tail.length} part${tail.length === 1 ? "" : "s"}</small></span><i class="ll-chev" aria-hidden="true"></i></summary>`;
+  tail[0].before(d); d.append(...tail);
+}
+const words = (els) => els.reduce((a, e) => a + (e.textContent.match(/\S+/g) || []).length, 0);
+
+// ---------- files: the lesson to keep ----------
+/** A "Files" panel: the notes as Markdown, the flashcards as CSV (Anki and Quizlet import it), every diagram as an
+ *  SVG, and print or save as PDF. `notes` is the element holding the lesson's text; `cards` are [question, answer]. */
+export function filesPanel({ title = "Lesson", notes = null, cards = [], figures = [] } = {}) {
+  ensureStyles();
+  const slug = clean(title).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "lesson";
+  const md = () => {
+    const out = [`# ${clean(title)}`, ""];
+    for (const el of notes?.querySelectorAll("h2, h3, p, li, dt, dd") || []) {
+      if (el.closest("figure, .ll-band svg, nav, button, summary, .gx-stepbar, [hidden]")) continue;
+      const tx = clean(el.textContent); if (!tx) continue;
+      if (/^H[23]$/.test(el.tagName)) out.push("", `## ${tx}`, ""); else if (el.tagName === "LI") out.push(`- ${tx}`); else if (el.tagName === "DT") out.push(`**${tx}**`); else out.push(tx, "");
+    }
+    return out.join("\n").replace(/\n{3,}/g, "\n\n");
+  };
+  const csv = () => cards.map(([q, a]) => [q, a].map((x) => `"${clean(x).replace(/"/g, '""')}"`).join(",")).join("\n");
+  const items = [
+    notes ? { k: "notes", icon: "MD", label: "Revision notes", sub: "Every section, as a Markdown file", file: `${slug}-notes.md`, type: "text/markdown", make: md } : null,
+    cards.length ? { k: "cards", icon: "CSV", label: "Flashcards", sub: `${cards.length} card${cards.length === 1 ? "" : "s"} · imports into Anki and Quizlet`, file: `${slug}-flashcards.csv`, type: "text/csv", make: csv } : null,
+    ...figures.map((f, i) => ({ k: `fig${i}`, icon: "SVG", label: f.title, sub: "Diagram · scalable picture", file: `${slug}-${i + 1}.svg`, href: f.href, type: "image/svg+xml", make: f.make })),
+    { k: "print", icon: "PDF", label: "Print or save as PDF", sub: "The lesson, laid out for paper", print: true },
+  ].filter(Boolean);
+  const d = document.createElement("details"); d.className = "ll-files";
+  d.innerHTML = `<summary><span class="ll-ft"><b>Files</b><small>${items.length} to download: notes, flashcards, diagrams</small></span><i class="ll-chev" aria-hidden="true"></i></summary>
+    <ul class="ll-filelist">${items.map((x) => `<li><span class="ll-ftype" aria-hidden="true">${x.icon}</span><span class="ll-fname"><b>${esc(x.label)}</b><small>${esc(x.sub)}</small></span>${x.href ? `<a class="ll-fget" href="${esc(x.href)}" download="${esc(x.file)}">Download<span class="sr-only"> ${esc(x.label)}</span></a>` : `<button type="button" class="ll-fget" data-file="${x.k}">${x.print ? "Print" : "Download"}<span class="sr-only"> ${esc(x.label)}</span></button>`}</li>`).join("")}</ul>`;
+  d.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-file]"); if (!b) return;
+    const x = items.find((i) => i.k === b.dataset.file); if (!x) return;
+    if (x.print) { print(); return; }
+    const url = URL.createObjectURL(new Blob([x.make()], { type: `${x.type};charset=utf-8` }));
+    const a = document.createElement("a"); a.href = url; a.download = x.file; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 4000);
+  });
+  return d;
+}
+/** The diagrams on a laid-out page, for filesPanel: a lesson's own drawn diagrams by link, the drawn ones as SVG. */
+export function figuresOf(root) {
+  return [...root.querySelectorAll(".ll-figbox")].map((box) => {
+    const img = box.querySelector("figure.lesson-dg :is(img, svg)"), vx = box.querySelector("figure.vx"), cap = clean((box.querySelector("figcaption > b") || box.querySelector("figcaption"))?.textContent || "Diagram");
+    if (img) { const src = box.querySelector("figure.lesson-dg")?.dataset.src || img.getAttribute("src"); if (src) return { title: cut(cap.replace(/\.$/, ""), 60), href: src }; }
+    if (vx?.dataset.dg) return { title: cut(cap.replace(/\.$/, ""), 60), href: `/kit/diagrams/svg/${vx.dataset.dg}.wide.svg` };
+    const svgEl = box.querySelector(".ll-svg.ll-w"); if (!svgEl) return null;
+    const fc = box.querySelector("figcaption"), fn = clean(fc?.querySelector(".ll-fn")?.textContent || ""), kind = fn.replace(/^Figure \d+ · /, "");
+    const name = clean(fc?.textContent || "Diagram").slice(fn.length).trim() || "Diagram";
+    return { title: cut(`${name}${kind ? ` (${kind.toLowerCase()})` : ""}`, 60), make: () => {
+      const c = svgEl.cloneNode(true); c.setAttribute("xmlns", "http://www.w3.org/2000/svg"); c.setAttribute("font-family", "Inter, Helvetica, Arial, sans-serif");
+      const ink = getComputedStyle(svgEl).color, cc = getComputedStyle(box).getPropertyValue("--ll-c").trim() || "#4641ff";
+      c.insertAdjacentHTML("afterbegin", `<style>text{fill:${ink}}.ll-soft{fill-opacity:.78}.ll-on{fill:#fff}.ll-core,.ll-range{fill:${cc}}.ll-cink{fill:${cc}}.ll-arc{stroke:${cc}}.ll-bg{fill:#f2f2f4}</style>`);
+      return new XMLSerializer().serializeToString(c);
+    } };
+  }).filter(Boolean);
+}
+
+// a lesson's own drawn diagram, shown as <img> on the free pages, is put inline (both its wide and narrow drawings) so
+// its labels use the site's typeface and colours, like the course; the picture stays if it can't be fetched
+async function inlineDiagram(fig) {
+  const img = fig.querySelector("img"), src = img?.getAttribute("src") || "";
+  if (!/^\/kit\/diagrams\/svg\/[\w-]+\.wide\.svg$/.test(src)) return;
+  try {
+    const [w, n] = await Promise.all([src, src.replace(".wide.svg", ".narrow.svg")].map((u) => fetch(u).then((r) => (r.ok ? r.text() : Promise.reject()))));
+    const box = document.createElement("div"); box.className = "ll-figbody"; box.innerHTML = w + n;
+    const [sw, sn] = box.querySelectorAll(":scope > svg"); if (!sw || !sn || box.querySelector("script, foreignObject")) return;
+    sw.classList.add("ll-svg", "ll-w", "ll-dg"); sn.classList.add("ll-svg", "ll-n", "ll-dg");
+    for (const x of [sw, sn]) { x.removeAttribute("width"); x.removeAttribute("height"); }
+    fig.dataset.src = src; fig.querySelector("picture, img").replaceWith(box);
+  } catch { /* keep the picture */ }
+}
 /** Lay out a lesson's sections. `sections` are the section elements; `hostOf(section)` is where its text lives (the
  *  section itself, or its fold body). Returns how many diagrams it drew. */
+let printing = false;
 export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
   ensureStyles();
+  // printing (or saving as PDF) shows everything: every fold opens first
+  if (!printing && typeof addEventListener === "function") { printing = true; addEventListener("beforeprint", () => document.querySelectorAll("details.ll-more, details.ll-working, details.lp-fold, details.cx-fold").forEach((d) => { d.open = true; })); }
   let n = start - 1, turn = 0;
   for (const sec of sections) {
     const host = hostOf(sec); if (!host || host.dataset.laid) continue; host.dataset.laid = "1"; host.classList.add("ll-sec");
@@ -237,10 +351,14 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
       const g = document.createElement("div"); g.innerHTML = `<ul class="ll-cards" data-n="${termList.children.length}">${termItems(termList).map((x) => `<li><span class="ll-ic" aria-hidden="true">${esc(x.term.charAt(0).toUpperCase())}</span><b>${esc(x.term)}</b><span>${esc(x.rest)}</span></li>`).join("")}</ul>`;
       const cards = g.firstElementChild; termList.replaceWith(cards); text[text.indexOf(termList)] = cards;
     }
-    if (!figure && !calls.length) continue;
+    // worked examples: the working folded under the question
+    calls.filter((c) => c.matches(".lx-ex, .co-ex")).forEach(foldWorking);
+    // more bullet points: long paragraphs become a lead sentence and a list (after the figure has read them)
+    for (const p of text.filter((x) => x.matches("p"))) { const r = bulletise(p); if (r) text.splice(text.indexOf(p), 1, ...r); }
+    if (!figure && !calls.length) { foldTail(sec, title, text, 1); continue; }
     // the band: the figure and the callouts as boxes, the full width and all the same height, between the text
     const boxes = [];
-    if (figure) { const b = document.createElement("div"); b.className = `ll-box ll-figbox${real ? " ll-real" : ""}`; b.append(figure); boxes.push(b); }
+    if (figure) { const b = document.createElement("div"); b.className = `ll-box ll-figbox${real ? " ll-real" : ""}`; b.append(figure); boxes.push(b); if (real?.matches("figure.lesson-dg")) inlineDiagram(real); }
     for (const c of calls) { const b = document.createElement("div"); b.className = "ll-box ll-callbox"; b.append(c); boxes.push(b); }
     // at most three boxes to a band: with more callouts, the figure has a band of its own and they go in the next
     const rows = boxes.length > 3 && figure ? [[boxes[0]], boxes.slice(1, 4), boxes.slice(4)] : [boxes.slice(0, 3), boxes.slice(3, 6)];
@@ -256,6 +374,7 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
     // after the section's opening text (about half of it), so the boxes sit between layers of text
     const k = text.length <= 1 ? text.length : Math.ceil(text.length / 2), anchor = text[k - 1];
     if (anchor) anchor.after(...bands); else host.prepend(...bands);
+    foldTail(sec, title, text, k);
   }
   return n - (start - 1);
 }

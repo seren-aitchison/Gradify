@@ -506,6 +506,7 @@ P: Lysosomes are vesicles containing about 50 kinds of **hydrolytic enzymes**, w
 - **Autolysis**: digesting the cell's own contents after death, and remodelling tissues in development.
 H: Peroxisomes
 P: Peroxisomes contain oxidative enzymes. They break down very-long-chain fatty acids and some amino acids, help make certain lipids (including those in myelin), and detoxify substances such as alcohol in the liver. These reactions produce **hydrogen peroxide**, which the enzyme **catalase** immediately converts to water and oxygen.
+D: bio-lysosome-peroxisome
 H: When they fail
 P: In **lysosomal storage disorders**, one enzyme is missing and its substrate accumulates. In Tay–Sachs disease, lack of hexosaminidase A lets a lipid (GM2 ganglioside) build up in nerve cells. In Zellweger syndrome, peroxisomes fail to form properly, with severe effects on the brain and liver.
 K: Lysosomes digest with acid hydrolases; peroxisomes oxidise fatty acids and destroy hydrogen peroxide with catalase.
@@ -535,10 +536,12 @@ H: Three kinds of filament
 - **Microfilaments** (about 7 nm): two twisted chains of **actin**. They support the cell surface, form microvilli, and with myosin cause muscle contraction, cell crawling and the furrow that divides cells in cytokinesis.
 - **Intermediate filaments** (about 10 nm): rope-like proteins such as **keratin** in skin cells and **lamins** in the nucleus. They resist tension and anchor cells together.
 - **Microtubules** (about 25 nm): hollow tubes of **tubulin**, growing from the centrosome. They act as tracks for transport, form the spindle that separates chromosomes, and make up cilia and flagella.
+D: bio-cytoskeleton-filaments
 H: Motor proteins
 P: Motor proteins use ATP to walk along filaments. **Kinesin** and **dynein** carry vesicles and organelles along microtubules, for example along a nerve cell's axon, which can be a metre long. **Myosin** pulls on actin filaments in muscle.
 H: Cilia and flagella
 P: Eukaryotic cilia and flagella have a core of nine pairs of microtubules around a central pair (the "9 + 2" pattern). Dynein arms slide neighbouring pairs past each other, bending the structure. Cilia lining the airways sweep mucus upwards; a sperm cell swims with a flagellum.
+D: bio-cilium-axoneme
 P: Eukaryotic flagella are completely different from bacterial flagella, which are rigid protein spirals turned by a rotary motor in the membrane.
 K: Actin microfilaments, intermediate filaments and tubulin microtubules give the cell shape and strength, and with motor proteins they move cargo, chromosomes and whole cells.
 !: Thinking the cytoskeleton is fixed like a bony skeleton. Microfilaments and microtubules are built and dismantled constantly as the cell changes shape and divides.
