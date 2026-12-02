@@ -1,102 +1,76 @@
-/* A lesson, laid out (kit/course/layout.js): figure-led sections in varied layouts, in the course's lessons and on the
-   free /lessons/ pages. apple.com finish: light grey tiles, 12px corners, big tight type, solid colour in small doses;
-   Brilliant-style cards, Save My Exams-style indented blocks. Loaded by layout.js itself. */
-.ll-sec, .ll-grid {
+/* A lesson, laid out (kit/course/layout.js): layers of lesson-wide text with bands of boxes between them, in the
+   course's lessons and on the free /lessons/ pages. apple.com finish: light grey tiles, 12px corners, big tight type,
+   solid colour in small doses. A band is the full width of the lesson and every box in it is the same height, its
+   content centred in it. Loaded by layout.js itself. */
+.ll-sec {
   --ll-c: var(--ap-c, var(--lp-c, #4641ff));
   --ll-c-ink: color-mix(in oklab, var(--ll-c) 62%, var(--fg));
   --ll-panel: #f5f5f7;
-  --ll-r: 12px; --ll-r-sm: 8px;
+  --ll-r: 12px; --ll-r-sm: 8px; --ll-pad: clamp(20px, 2.8vw, 32px);
   --ll-1: #5e5ce6; --ll-2: #ff9500; --ll-3: #248a3d; --ll-4: #ff2d55; --ll-5: #007aff; --ll-6: #af52de; --ll-7: #c93400; --ll-8: #0a8f8f;
 }
-:root[data-theme="dark"] :is(.ll-sec, .ll-grid) { --ll-panel: #161618; --ll-3: #30b350; }
+:root[data-theme="dark"] .ll-sec { --ll-panel: #161618; --ll-3: #30b350; }
+/* text runs the width of the lesson */
+.ll-sec > :is(p, ul, ol) { max-width: none !important; }
 
-/* --- the layouts --- */
-.ll-grid { display: grid; gap: 24px 40px; align-items: start; margin: 18px 0 8px; }
-.ll-grid.ll-left { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
-.ll-grid.ll-right { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
-.ll-grid.ll-center { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr); gap: 24px 28px; }
-.ll-grid.ll-indent { grid-template-columns: minmax(0, 1fr); }
-.ll-grid :is(.ll-left, .ll-right) > .ll-figwrap, .ll-grid.ll-left > .ll-figwrap, .ll-grid.ll-right > .ll-figwrap { position: sticky; top: 112px; }
-.ll-text > :first-child { margin-top: 0 !important; }
-.ll-text > :last-child { margin-bottom: 0 !important; }
-.ll-center .ll-text :is(p, li) { font-size: 16px !important; line-height: 1.65 !important; }
-/* indented: a Save My Exams-style block with a rule in the course's colour, the figure under it */
-.ll-indented { margin-left: clamp(0px, 3vw, 36px); padding: 4px 0 4px 24px; border-left: 3px solid var(--ll-c); }
-.ll-indent > .ll-figwrap { margin-left: clamp(0px, 3vw, 36px); max-width: 680px; }
-.ll-solo { margin: 14px 0; max-width: 76ch; }
-/* a lesson's own drawn diagram beside its text: half and half, the diagram on a white tile */
-.ll-grid.ll-real.ll-left { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
-.ll-grid.ll-real.ll-right { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
-/* text with its callouts in a side column */
-.ll-grid.ll-aside { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
-.ll-notes { display: grid; gap: 12px; }
-.ll-notes > * { margin: 0 !important; }
-.ll-real .ll-figwrap > figure.lesson-dg { margin: 0 !important; padding: 16px; border-radius: var(--ll-r) !important; background: var(--ll-panel); }
-.ll-real .ll-figwrap img { width: 100%; height: auto; display: block; border-radius: var(--ll-r-sm); }
-.ll-real .ll-figwrap figcaption { font-size: 13px !important; margin-top: 10px; }
+/* --- a band of boxes --- */
+.ll-band { display: grid; gap: 12px; align-items: stretch; margin: 26px 0 28px; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+.ll-band.ll-n2.ll-hasfig.ll-figfirst { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); grid-auto-flow: row; }
+.ll-band.ll-n2.ll-hasfig:not(.ll-figfirst) { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); grid-auto-flow: row; }
+.ll-band.ll-n3.ll-hasfig { grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr) minmax(0, 1fr); grid-auto-flow: row; }
+.ll-box { display: flex; min-width: 0; }
+.ll-box > * { flex: 1; min-width: 0; margin: 0 !important; max-width: none !important; }
+/* a figure box: the grey tile fills the box, the drawing centred in it */
+.ll-fig { display: flex; flex-direction: column; background: var(--ll-panel); border-radius: var(--ll-r); padding: var(--ll-pad); }
+.ll-figbody { flex: 1; display: grid; place-items: center; min-height: 0; }
+.ll-fig figcaption { margin-top: 16px; font-size: 13px; line-height: 1.45; color: rgba(var(--ink-rgb), .68); }
+.ll-fn { color: var(--ll-c-ink); font-weight: 650; margin-right: 6px; }
+/* a callout box: the callout fills the box, its words centred top to bottom */
+.ll-callbox > * { display: flex !important; flex-direction: column; justify-content: center; padding: var(--ll-pad) !important; border-radius: var(--ll-r) !important; }
+/* a lesson's own drawn diagram: its card fills the box */
+.ll-real > figure { display: flex; flex-direction: column; justify-content: center; border-radius: var(--ll-r) !important; }
+.ll-real > figure.lesson-dg { padding: var(--ll-pad); background: var(--ll-panel); }
+.ll-real > figure.lesson-dg img { width: 100%; height: auto; display: block; border-radius: var(--ll-r-sm); }
+.ll-real > figure.lesson-dg figcaption { font-size: 13px !important; margin-top: 12px; }
 @media (max-width: 860px) {
-  .ll-grid.ll-left, .ll-grid.ll-right, .ll-grid.ll-center, .ll-grid.ll-aside, .ll-grid.ll-real { grid-template-columns: minmax(0, 1fr) !important; gap: 18px; }
-  .ll-grid > .ll-figwrap { order: -1; position: static !important; }
-  .ll-indented { margin-left: 0; padding-left: 16px; }
-  .ll-indent > .ll-figwrap { margin-left: 0; }
+  .ll-band, .ll-band.ll-hasfig { grid-auto-flow: row !important; grid-template-columns: minmax(0, 1fr) !important; }
+  .ll-band > .ll-figbox { order: -1; }
 }
 
-/* --- a figure: a light grey tile, its caption under it --- */
-.ll-fig { margin: 0; }
-.ll-figbody { background: var(--ll-panel); border-radius: var(--ll-r); padding: clamp(20px, 2.6vw, 28px); }
-.ll-fig figcaption { margin-top: 10px; font-size: 13px; line-height: 1.45; color: rgba(var(--ink-rgb), .68); }
-.ll-fig figcaption .ll-fn { color: var(--ll-c-ink); font-weight: 650; margin-right: 4px; }
-.ll-k { display: block; margin-bottom: 12px; font-size: 12px; font-weight: 650; letter-spacing: .04em; text-transform: uppercase; color: rgba(var(--ink-rgb), .62); }
+/* --- the drawings --- */
+.ll-svg { width: 100%; height: auto; display: block; overflow: visible; color: var(--fg); }
+.ll-svg text { fill: currentColor; }
+.ll-svg .ll-soft { fill-opacity: .66; }
+.ll-svg .ll-on { fill: #fff; }
+.ll-svg .ll-core { fill: var(--ll-c); }
+.ll-svg .ll-cink { fill: var(--ll-c-ink); }
+.ll-svg .ll-range { fill: var(--ll-c); fill-opacity: .85; }
+.ll-svg .ll-arc { stroke: var(--ll-c); }
+.ll-svg .ll-bg { fill: var(--ll-panel); }
+/* two bands in a row (a figure, then its callouts) sit closer together */
+.ll-band + .ll-band { margin-top: -14px; }
+.ll-svg.ll-n { display: none; max-width: 420px; margin-inline: auto; }
+.ll-figbody > .ll-svg.ll-w { max-width: 760px; }
+/* the narrow drawing whenever its box is narrow (a phone, or the middle of three boxes), so labels stay readable */
+.ll-figbody { container-type: inline-size; width: 100%; }
+@container (max-width: 560px) { .ll-svg.ll-w { display: none; } .ll-svg.ll-n { display: block; } }
+@supports not (container-type: inline-size) { @media (max-width: 640px) { .ll-svg.ll-w { display: none; } .ll-svg.ll-n { display: block; } } }
 
-/* layers: one plate per key term, stacked like an exploded view */
-.ll-stack { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
-.ll-stack li { display: grid; grid-template-columns: 96px minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 14px; align-items: center; min-height: 64px; }
-.ll-stack li > b { grid-column: 2; align-self: end; font-size: 16px; font-weight: 650; letter-spacing: -.01em; color: var(--fg); }
-.ll-stack li > small { grid-column: 2; align-self: start; font-size: 13.5px; line-height: 1.4; color: rgba(var(--ink-rgb), .7); }
-.ll-plate { grid-row: 1 / span 2; justify-self: center; width: 74px; height: 74px; border-radius: 14px; position: relative;
-  --pc: var(--ll-1); background: linear-gradient(135deg, color-mix(in srgb, var(--pc) 70%, #fff), var(--pc));
-  transform: perspective(240px) rotateX(58deg) rotateZ(-42deg); box-shadow: 0 18px 22px -12px color-mix(in srgb, var(--pc) 70%, transparent), inset 0 1px 0 rgba(255, 255, 255, .5); }
-.ll-stack li:nth-child(2) .ll-plate { --pc: var(--ll-4); }
-.ll-stack li:nth-child(3) .ll-plate { --pc: var(--ll-2); }
-.ll-stack li:nth-child(4) .ll-plate { --pc: var(--ll-5); }
-.ll-stack li + li { position: relative; }
-.ll-stack li + li::before { content: ""; position: absolute; left: 47px; top: -14px; height: 16px; border-left: 2px dotted rgba(var(--ink-rgb), .25); }
-
-/* stat: one big number and the sentence it comes from */
-.ll-statcard { display: grid; gap: 6px; }
-.ll-statcard .ll-k { margin-bottom: 0; }
-.ll-big { font-size: clamp(48px, 6vw, 76px); line-height: 1; font-weight: 750; letter-spacing: -.045em;
-  background: linear-gradient(100deg, color-mix(in oklab, var(--ll-c) 85%, var(--fg)), var(--ll-c) 55%, color-mix(in oklab, var(--ll-c) 75%, #fff)); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; padding-bottom: 4px; display: block; }
-.ll-statcard p { margin: 4px 0 0 !important; font-size: 15.5px !important; line-height: 1.55 !important; color: var(--fg) !important; }
-
-/* steps / in brief: numbered dots on a line */
-.ll-track { list-style: none; margin: 0; padding: 0; counter-reset: st; display: grid; gap: 0; }
-.ll-track li { counter-increment: st; position: relative; padding: 0 0 18px 44px; font-size: 15px; line-height: 1.5; color: var(--fg); }
-.ll-track li:last-child { padding-bottom: 0; }
-.ll-track li::before { content: counter(st); position: absolute; left: 0; top: -2px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
-  font-size: 13px; font-weight: 700; color: #fff; background: var(--ll-c); box-shadow: 0 0 0 4px var(--ll-panel); }
-.ll-track li:not(:last-child)::after { content: ""; position: absolute; left: 13px; top: 28px; bottom: 0; border-left: 2px solid color-mix(in srgb, var(--ll-c) 30%, transparent); }
-
-/* cards: a list of terms, as a grid of tiles with a solid colour initial */
+/* --- cards: a list of terms as a grid of tiles with a solid colour initial --- */
 .ll-cards { list-style: none !important; max-width: none !important; margin: 18px 0 8px !important; padding: 0 !important; display: grid !important; gap: 12px !important;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
-.ll-cards[data-n="4"] { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
-.ll-cards > li { margin: 0 !important; padding: 18px !important; border-radius: var(--ll-r); background: var(--ll-panel); display: grid; gap: 6px; align-content: start; }
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+.ll-cards > li { margin: 0 !important; padding: 20px !important; border-radius: var(--ll-r); background: var(--ll-panel); display: grid; gap: 6px; align-content: start; }
 .ll-cards > li::marker { content: none; }
+.ll-cards > li::before { content: none !important; }
 .ll-cards > li > b { font-size: 16px; font-weight: 650; letter-spacing: -.01em; color: var(--fg); }
 .ll-cards > li > span:not(.ll-ic) { font-size: 14.5px; line-height: 1.5; color: rgba(var(--ink-rgb), .76); }
 .ll-ic { width: 36px; height: 36px; border-radius: 9px; display: grid; place-items: center; margin-bottom: 6px; font-size: 16px; font-weight: 750; color: #fff; background: var(--ll-1); }
-.ll-cards > li:nth-child(8n+2) .ll-ic { background: var(--ll-2); }
-.ll-cards > li:nth-child(8n+3) .ll-ic { background: var(--ll-3); }
-.ll-cards > li:nth-child(8n+4) .ll-ic { background: var(--ll-4); }
+.ll-cards > li:nth-child(8n+2) .ll-ic { background: var(--ll-4); }
+.ll-cards > li:nth-child(8n+3) .ll-ic { background: var(--ll-2); }
+.ll-cards > li:nth-child(8n+4) .ll-ic { background: var(--ll-3); }
 .ll-cards > li:nth-child(8n+5) .ll-ic { background: var(--ll-5); }
 .ll-cards > li:nth-child(8n+6) .ll-ic { background: var(--ll-6); }
 .ll-cards > li:nth-child(8n+7) .ll-ic { background: var(--ll-7); }
 .ll-cards > li:nth-child(8n) .ll-ic { background: var(--ll-8); }
 
-/* reading width: sections that are laid out use the whole column; plain text keeps a comfortable measure */
-.ll-sec > :is(p, ul:not(.ll-cards), ol, .lx-call) { max-width: 72ch; }
-@media print { .ll-grid { display: block; } .ll-figwrap { break-inside: avoid; margin: 12px 0; } }
-/* nothing in a column may be wider than the column (a drawn diagram's card on a phone) */
-.ll-grid > *, .ll-figwrap, .ll-text { min-width: 0; }
-.ll-figwrap > figure { max-width: 100%; box-sizing: border-box; }
+@media print { .ll-band { display: block; } .ll-box { break-inside: avoid; margin: 12px 0; } .ll-svg.ll-n { display: none; } }
