@@ -3639,3 +3639,22 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 :root .co.co-reading .co-read .co-learnstep:hover { background: var(--ap-c-wash-2) !important; }
 :root .co.co-reading .co-read .co-learnstep { flex-direction: row !important; justify-content: flex-start !important; }
 :root .co.co-reading .co-read .co-learnstep > * { display: inline !important; margin: 0 !important; }
+/* a laid-out lesson (kit/course/layout.js, kit/styles/lesson-layout.css) uses the lesson's full width */
+:root .co.co-reading .co-read :is(.co-prose, .mv-cols):has(.ll-sec) { max-width: none; }
+
+/* ---------- one corner size across the course (owner, 2 Dec 2026): 12px on boxes, 8px inside them ----------
+   The lesson's 12px corners on every course page: home, syllabus, revise, progress, the outline and the rail. */
+.co.co { --lg-r: 12px; --lg-r-md: 12px; --lg-r-sm: 12px; --lg-r-xs: 8px; --radius: 12px; --tile-r: 12px; }
+:root .co :is(.co-panel, .cx-panel, .cx-ucard, .cx-sylhead, .cx-hero, .co-hero, .cx-fpanel, .cx-tt, .cx-folder, .cx-fsum, .cx-fcard,
+  .cx-ffront, .cx-fback, .cx-rcard, .cx-sess, .cx-habit, .co-tabs, .co-school, .co-pcard, .gx-mm-scroll, .co-notice, .gx-res, .gx-ccard,
+  .cx-widget, .cx-tree, .cx-lbar, .co-pncard, .co-finish, .sm-measure, .sm-note, .co-frame, .co-lab, .co-trylab, .gx-switch, .aq, .co-dialog,
+  .cx-kc, .co-intro, .co-unit, .co-card, .glass) { border-radius: 12px !important; }
+:root .co :is(.gx-mm-node, .cx-l, .cx-step, .gx-rico, .co-chip:not(.cx-stchip), .cx-tf, .co-search) { border-radius: 8px !important; }
+/* laid-out lessons (kit/course/layout.js): callouts in a side column sit close together; the small recall cards
+   (Numbers to know, Fill the gap, Quick check) are grey tiles like the figures */
+:root .co.co-reading .co-read .co-prose .ll-notes > :is(.lx-call, .mv-key, .co-pit, .mv-clin) { margin: 0 !important; }
+:root .co.co-reading .co-read .co-prose .gd-mini { border: 0 !important; border-radius: 12px !important; background: #f5f5f7 !important; box-shadow: none !important; max-width: 72ch; }
+:root[data-theme="dark"] .co.co-reading .co-read .co-prose .gd-mini { background: #161618 !important; }
+:root .co.co-reading .co-read .co-prose .gd-mini::before, :root .co.co-reading .co-read .co-prose .gd-mini::after { content: none !important; }
+:root .co.co-reading .co-read .co-prose .gd-mini .gd-mhead { color: color-mix(in oklab, var(--ap-c) 62%, var(--fg)) !important; }
+:root .co.co-reading .co-read .co-prose .gd-mini :is(.gd-item, li, .gd-row) { border-left-color: transparent !important; }
