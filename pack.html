@@ -42,7 +42,10 @@
     .empty { text-align: center; padding: 40px 0; }
     .done { color: #16a34a; font-weight: 650; margin: 0; }
   </style>
-</head>
+
+  <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
+  <link rel="modulepreload" href="/kit/data/share-pack.js">
+  <!-- /module-preload --></head>
 <body>
   <header class="top"><a class="brand" href="/">Gradify</a><a class="btn btn-light btn-sm" href="/app.html#/new" data-cta="pack-own">Make your own</a></header>
   <main id="pack" aria-live="polite"><p class="sub">Opening the study pack…</p></main>
