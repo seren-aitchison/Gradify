@@ -202,3 +202,42 @@ test("new calculators: UCAS points, formula mass, empirical formula, balancing, 
   assert.deepEqual(m.ohmsLaw({ voltage: 12, resistance: 4 }), { find: "current", V: 12, I: 3, R: 4, P: 36 });
   assert.equal(m.ohmsLaw({ current: 0.5, resistance: 460 }).V, 230);
 });
+
+test("revision timetable generator: hard and close subjects get more, a final review the evening before, nothing after an exam", async () => {
+  const m = await import("../assets/tools-plan.js");
+  const d = (s) => new Date(`${s}T00:00`), from = d("2027-04-26");
+  const r = m.revisionTimetable({ subjects: [{ name: "Biology", date: d("2027-05-14"), difficulty: 4 }, { name: "Maths", date: d("2027-05-20"), difficulty: 3 }, { name: "History", date: d("2027-05-10"), difficulty: 2 }], from, weekdayMins: 90, weekendMins: 180, blockMins: 45, restDay: 0 });
+  const by = Object.fromEntries(r.bySubject.map((x) => [x.name, x.blocks]));
+  assert.ok(by.Biology > by.History, "harder subject gets more time");
+  const blocks = r.days.flatMap((x) => x.blocks.map((b) => ({ ...b, day: x.day })));
+  for (const [name, date] of [["Biology", "2027-05-14"], ["Maths", "2027-05-20"], ["History", "2027-05-10"]]) {
+    assert.ok(blocks.filter((b) => b.subject === name).every((b) => b.day < date), `${name}: nothing on or after the exam`);
+    assert.equal(blocks.find((b) => b.subject === name).kind, "Learn");
+  }
+  assert.equal(r.days.find((x) => x.day === "2027-05-09").rest, false, "no rest day the day before an exam");
+  assert.equal(r.days.find((x) => x.day === "2027-05-09").blocks[0].kind, "Final review");
+  assert.equal(r.days.find((x) => x.day === "2027-05-02").rest, true);
+  assert.equal(r.days.find((x) => x.day === "2027-04-27").blocks.length, 2, "1½ hours fits two 45-minute blocks");
+  assert.ok(r.days.every((x) => x.blocks.every((b, i) => i === 0 || b.start_min >= x.blocks[i - 1].end_min)), "blocks don't overlap");
+  assert.equal(m.revisionTimetable({ subjects: [{ name: "Past", date: d("2020-01-01") }], from }), null);
+});
+
+test("chemistry, maths and biology calculators: moles, titration, quadratics, Punnett squares, Lincoln and Simpson's indexes", async () => {
+  const m = await import("../assets/tools-plan.js");
+  assert.equal(m.moles({ find: "moles", mass: "10", formula: "CaCO3" }).n, 0.1);
+  assert.ok(Math.abs(m.moles({ find: "gas", volume: "1.2", formula: "CO2" }).m - 2.2) < 1e-9);
+  const t = m.titration({ titres: "25.60, 24.45, 24.50, 24.40", cTitrant: "0.100", vAnalyte: "25", ratioAnalyte: "1", ratioTitrant: "2" });
+  assert.deepEqual(t.used, [24.4, 24.45, 24.5]); assert.ok(Math.abs(t.conc - 0.0489) < 1e-9);
+  assert.deepEqual(m.quadratic({ a: 2, b: 3, c: -2 }).exact, ["-2", "1/2"]);
+  assert.equal(m.quadratic({ a: 1, b: 2, c: -1 }).surd, "(-2 ± √8) / 2");
+  assert.equal(m.quadratic({ a: 1, b: -4, c: 4 }).real, 1);
+  assert.deepEqual(m.quadratic({ a: 1, b: 2, c: 5 }).complex, { re: -1, im: 2 });
+  assert.equal(m.quadratic({ a: 0, b: 2, c: 5 }), null);
+  assert.deepEqual(m.punnett({ p1: "Aa", p2: "Aa" }).phenotypes, [["A_", 3], ["aa", 1]]);
+  assert.deepEqual(m.punnett({ p1: "AaBb", p2: "AaBb" }).phenotypes.map((x) => x[1]), [9, 3, 3, 1]);
+  assert.equal(m.punnett({ p1: "Ab", p2: "Aa" }), null);
+  assert.equal(m.lincoln({ first: 64, second: 50, marked: 8 }).N, 400);
+  assert.equal(m.lincoln({ first: 10, second: 5, marked: 6 }), null);
+  assert.ok(Math.abs(m.simpson({ counts: "10, 10, 10" }).D - 0.6897) < 1e-4);
+  assert.ok(Math.abs(m.simpson({ counts: "28 2 1" }).D - 0.1849) < 1e-4);
+});

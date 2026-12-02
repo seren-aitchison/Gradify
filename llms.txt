@@ -97,6 +97,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Spaced repetition schedule generator](https://getgradify.com/tools/spaced-repetition-schedule/): Review dates for any topic, as a calendar file.
 - [Cram planner (revision panic mode)](https://getgradify.com/tools/cram-planner/): 48 hours left? A triage plan for the hours you have.
 - [Coursework deadline planner](https://getgradify.com/tools/deadline-planner/): Work back from a deadline, with a 48-hour buffer.
+- [Revision timetable generator](https://getgradify.com/tools/revision-timetable-generator/): Your subjects, exam dates and free time, turned into a day-by-day timetable.
 - [Exam timetable planner](https://getgradify.com/tools/exam-timetable-planner/): Several exams close together? The revision order.
 - [Study hours calculator](https://getgradify.com/tools/study-hours-calculator/): How many hours to revise a module, a week.
 - [Reading time calculator](https://getgradify.com/tools/reading-time-calculator/): How long a reading list or PDF really takes.
@@ -122,6 +123,12 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Relative formula mass (Mr) calculator](https://getgradify.com/tools/relative-formula-mass-calculator/): Type a formula, get its Mr and each element's share.
 - [Empirical formula calculator](https://getgradify.com/tools/empirical-formula-calculator/): Masses or percentages to the simplest ratio, and the molecular formula.
 - [Chemical equation balancer](https://getgradify.com/tools/chemical-equation-balancer/): Type an equation, get the smallest whole-number balance.
+- [Moles calculator](https://getgradify.com/tools/moles-calculator/): Mass to moles, moles to mass, and gas volumes at RTP.
+- [Titration calculator](https://getgradify.com/tools/titration-calculator/): Concordant mean titre to the unknown concentration.
+- [Quadratic equation solver](https://getgradify.com/tools/quadratic-equation-solver/): Roots, discriminant and turning point, exact where possible.
+- [Punnett square calculator](https://getgradify.com/tools/punnett-square-calculator/): Monohybrid and dihybrid crosses, with the ratios.
+- [Lincoln index calculator (mark-release-recapture)](https://getgradify.com/tools/lincoln-index-calculator/): Estimate a population from two samples.
+- [Simpson's diversity index calculator](https://getgradify.com/tools/simpsons-diversity-index-calculator/): Species counts to D, with the working.
 - [Speed, distance and time calculator](https://getgradify.com/tools/speed-distance-time-calculator/): Give two, get the third, in m/s and km/h.
 - [Ohm's law calculator (V = IR)](https://getgradify.com/tools/ohms-law-calculator/): Voltage, current or resistance, plus power.
 - [Study timer (Pomodoro, 50/10)](https://getgradify.com/tools/study-timer/): Focus timer with brown noise, break ideas and a reflection log.

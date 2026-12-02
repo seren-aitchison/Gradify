@@ -553,3 +553,6 @@ main.seo .feature-shot figcaption { font-size: 13px; color: var(--faint); margin
 .lesson-qa h3 { font-size: 17px; margin: 20px 0 4px; scroll-margin-top: 80px; }
 .lesson-qa h3 + p { margin-top: 0; }
 .lesson-notes li[id] { scroll-margin-top: 80px; }
+.result .rt-days { max-height: 480px; } .result .rt-days ul { margin: 4px 0 8px; padding-left: 18px; } .result .rt-tip { color: var(--mute); font-size: .9em; }
+@media print { .result .rt-days { max-height: none; overflow: visible; } }
+.result table.pq { border-collapse: collapse; margin: 8px 0; font-variant-numeric: tabular-nums; } .result table.pq th, .result table.pq td { border: 1px solid var(--line); padding: 6px 10px; text-align: center; } .result table.pq th { background: var(--panel); }

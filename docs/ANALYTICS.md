@@ -87,6 +87,8 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `pack_share` | `kit/app/main.js`, "Share this pack" on a study pack | `cards` |
 | `pack_open` / `pack_study_start` / `pack_study_done` / `pack_save` | `pack.html`, a shared pack opened, its first card revealed, all cards seen, "Save to my Gradify" | `cards` |
 | `pack_saved` | `kit/app/main.js` (#/shared), the shared pack added to the learner's own Gradify | `cards` |
+| `timetable_import` | `assets/tools-plan.js`, "add this timetable to your Smart Plan" on the revision timetable generator | `blocks` |
+| `timetable_imported` | `kit/app/main.js` (#/import-plan), the timetable's blocks added to the learner's plan | `blocks` |
 | `sign_up` / `login` | `kit/data/store.js`, once, on return from an email link or Google | `method` |
 | `begin_checkout` | `kit/data/billing.js` | `plan`, `billing_interval`, `currency` |
 | `purchase` | `pricing.html`, once per tab after Stripe returns | `plan`, `value` (monthly price, GBP), `currency` |
