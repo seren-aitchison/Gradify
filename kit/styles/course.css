@@ -3231,3 +3231,351 @@ mark.cx-hl.cx-flash { animation: cx-flash 1.8s ease; }
 .cx-donestep > span { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: rgba(var(--ink-rgb), .06); } .cx-donestep > span .co-ic { width: 17px; height: 17px; }
 .cx-donestep p { flex: 1; min-width: 160px; margin: 0; display: grid; } .cx-donestep small { color: var(--mute); }
 .cx-donestep .gx-link { flex-basis: 100%; text-align: right; font-size: 13px; }
+
+/* ---------- Lessons, Apple-style: flat, quiet and folded (owner, 2 Dec 2026) ----------
+   The lesson reads like the homepage: white (or black) page, near-black type, tight headings, hairlines instead of
+   glass, 12px corners on boxes and 8px inside them, and no glows, rims or tinted panels. Colour is kept for meaning
+   only (a callout's label, right and wrong answers, the one primary button). Less is open at once: the goals, the
+   recap and the end of the lesson are grouped accordions (kit/course/course.js foldLesson), styled like the
+   homepage's Questions list. Everything here is scoped to a lesson (.co.co-reading) and comes last, so it wins. */
+:root .co.co-reading {
+  --ap-r: 12px; --ap-r-sm: 8px; --ap-pill: 980px;
+  --ap-line: rgba(var(--ink-rgb), .12);
+  --ap-line-soft: rgba(var(--ink-rgb), .08);
+  --ap-fill: rgba(var(--ink-rgb), .04);
+  --ap-fill-2: rgba(var(--ink-rgb), .07);
+  --ap-sub: var(--faint);
+  --ap-accent: var(--g-btn, #4641ff);
+  --ap-on-accent: #fff;
+  --ap-ease: cubic-bezier(.25, .1, .25, 1);
+}
+/* no ambient light or drifting motifs behind a lesson: the page is the page */
+body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
+
+/* --- the panes: outline, toolbar, rail widgets, prev/next: flat, hairline, 12px --- */
+:root .co.co-reading :is(.cx-tree, .cx-lbar, .cx-widget, .co-pncard) {
+  background: var(--bg) !important; border: 1px solid var(--ap-line) !important; border-radius: var(--ap-r) !important;
+  box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+}
+:root .co.co-reading :is(.cx-tree, .cx-lbar, .cx-widget, .co-pncard, .co-read .co-notes)::before,
+:root .co.co-reading :is(.cx-tree, .cx-widget, .co-pncard, .co-read .co-notes)::after { content: none !important; animation: none !important; }
+/* the toolbar floats over the text: frosted like the homepage's bar */
+:root .co.co-reading .cx-lbar {
+  background: color-mix(in srgb, var(--bg) 82%, transparent) !important;
+  -webkit-backdrop-filter: saturate(180%) blur(20px) !important; backdrop-filter: saturate(180%) blur(20px) !important;
+  padding: 6px 10px 8px !important;
+}
+:root .co.co-reading .cx-lbar .co-steps a { border-radius: 2px; }
+:root .co.co-reading .co-pncard:hover { background: var(--ap-fill) !important; transform: none; }
+:root .co.co-reading .co-pncard small { color: var(--ap-sub); font-weight: 500; }
+:root .co.co-reading .cx-widget .co-kicker { color: var(--ap-sub); text-transform: none; letter-spacing: 0; font-weight: 500; }
+
+/* --- the reading sheet: no card at all, the lesson sits on the page --- */
+:root .co.co-reading .co-read .co-notes {
+  background: none !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important;
+  padding: 8px clamp(0px, 2vw, 24px) 24px !important;
+}
+:root .co.co-reading .co-lhead { padding-bottom: 28px !important; border-bottom: 1px solid var(--ap-line-soft); margin-bottom: 8px; }
+:root .co.co-reading .co-lhead .kicker { color: var(--ap-sub) !important; font-weight: 500; letter-spacing: 0; text-transform: none; font-size: 14px; }
+:root .co.co-reading .co-lhead h1 { font-size: clamp(36px, 4.6vw, 56px); line-height: 1.05; letter-spacing: -.035em; font-weight: 700; margin: 10px 0 16px; }
+:root .co.co-reading .co-lhead .mv-lead { font-size: clamp(19px, 1.6vw, 21px); line-height: 1.5; letter-spacing: -.01em; color: var(--mute) !important; font-weight: 400; }
+:root .co.co-reading .co-lart { opacity: .9; }
+/* status, XP and time: one quiet line of text, not pills */
+:root .co.co-reading .co-lhead .mv-chips { gap: 0 14px; margin-top: 18px; }
+:root .co.co-reading .co-lhead .mv-chips > :is(span, button) {
+  background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important;
+  font-size: 13.5px !important; font-weight: 500; color: var(--ap-sub) !important;
+}
+:root .co.co-reading .co-lhead .mv-chips .co-ic { width: 14px; height: 14px; }
+
+/* --- section headings: big, tight type; the number is a quiet label, not a badge --- */
+:root .co.co-reading .co-read .co-prose section[id] { padding-top: 40px; }
+:root .co.co-reading .co-read .co-prose section[id] h3 { font-size: clamp(24px, 2.4vw, 30px); font-weight: 700; letter-spacing: -.025em; line-height: 1.15; }
+:root .co.co-reading .co-read .co-prose section[id] h3::before {
+  background: none !important; border: 0 !important; padding: 0 !important; transform: none !important;
+  color: var(--ap-sub) !important; font: 500 13px var(--sans) !important; letter-spacing: .02em; align-self: center;
+  width: auto !important; height: auto !important; box-shadow: none !important; display: inline !important; border-radius: 0 !important;
+}
+:root .co.co-reading .co-read :is(.co-prose, .co-recap, .co-check) .gx-sech .gx-chev,
+:root .co.co-reading .co-read .gx-sech > svg:last-child { color: var(--ap-sub); }
+:root .co.co-reading .co-read .co-prose p,
+:root .co.co-reading .co-read .co-prose ul { font-size: 17px; line-height: 1.7; }
+:root .co.co-reading .co-read .co-prose li::marker { color: var(--ap-sub); }
+/* part headings (Quick check, Recap, Check yourself, Practise): plain type, no gradient squircle */
+:root .co.co-reading .co-read .co-part { font-size: clamp(24px, 2.4vw, 30px) !important; font-weight: 700; letter-spacing: -.025em; }
+:root .co.co-reading .co-read .co-part :is(.co-ic, .gi, img, .g3d) { display: none !important; }
+:root .co.co-reading .co-read :is(.co-recap, .co-check:not(.co-quick)) { border-top: 1px solid var(--ap-line-soft); padding-top: 40px; margin-top: 48px; }
+
+/* --- the view bar: an Apple segmented control --- */
+:root .co.co-reading .co-viewbar .gx-seg { background: var(--ap-fill-2); border: 0; border-radius: 9px; padding: 2px; box-shadow: none; }
+:root .co.co-reading .co-viewbar .gx-seg button { border-radius: 7px; min-height: 30px; padding: 0 14px; font-size: 13px; font-weight: 500; }
+:root .co.co-reading .co-viewbar .gx-seg button[aria-pressed="true"] { background: var(--bg); color: var(--fg); box-shadow: 0 1px 3px rgba(0, 0, 0, .12), 0 0 0 .5px rgba(0, 0, 0, .04); }
+
+/* --- callouts: a soft grey panel, the label in its colour, no stripe, no squircle --- */
+:root .co.co-reading .co-read .co-prose .lx-call {
+  border: 0 !important; border-radius: var(--ap-r) !important; background: var(--ap-fill) !important;
+  padding: 18px 22px !important; margin: 24px 0 !important; box-shadow: none !important; font-weight: 400;
+}
+:root .co.co-reading .co-read .co-prose .lx-call::before { content: none !important; }
+:root .co.co-reading .co-read .co-prose .lx-ic { width: auto !important; height: auto !important; background: none !important; box-shadow: none !important; color: var(--k) !important; border-radius: 0; }
+:root .co.co-reading .co-read .co-prose .lx-ic svg { width: 16px; height: 16px; }
+:root .co.co-reading .co-read .co-prose .lx-h { margin-bottom: 6px; gap: 8px; }
+:root .co.co-reading .co-read .co-prose .lx-h b { text-transform: none !important; letter-spacing: 0 !important; font-size: 14px !important; font-weight: 600 !important; }
+:root .co.co-reading .co-read .co-prose .lx-ex ol li::before { width: 24px !important; height: 24px !important; font-size: 12px !important; color: var(--bg) !important; background: var(--fg) !important; }
+:root .co.co-reading .co-read .co-prose :is(.cx-fig, .cx-part2) { border-radius: var(--ap-r); box-shadow: none; }
+:root .co.co-reading .co-read .co-prose .gd-card { border-radius: var(--ap-r) !important; box-shadow: none !important; }
+
+/* --- grouped accordions (.cx-folds): one hairline list, like the homepage's Questions --- */
+:root .co.co-reading .co-read .cx-folds {
+  margin: 24px 0; padding: 0 !important; border: 1px solid var(--ap-line) !important; border-radius: var(--ap-r) !important;
+  background: var(--bg) !important; box-shadow: none !important; overflow: hidden; display: block;
+}
+:root .co.co-reading .co-read .cx-folds::before, :root .co.co-reading .co-read .cx-folds::after { content: none !important; }
+:root .co.co-reading .co-read .cx-folds > .cx-fold { margin: 0 !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; background: none !important; box-shadow: none !important; }
+:root .co.co-reading .co-read .cx-folds > .cx-fold + .cx-fold { border-top: 1px solid var(--ap-line-soft) !important; }
+:root .co.co-reading .co-read .cx-fold > summary {
+  display: flex; align-items: center; gap: 14px; padding: 16px 20px; cursor: pointer; list-style: none;
+  transition: background-color .2s var(--ap-ease);
+}
+:root .co.co-reading .co-read .cx-fold > summary::-webkit-details-marker { display: none; }
+:root .co.co-reading .co-read .cx-fold > summary:hover { background: var(--ap-fill); }
+:root .co.co-reading .co-read .cx-fold > summary:focus-visible { outline: 2px solid var(--ap-accent); outline-offset: -2px; border-radius: var(--ap-r); }
+:root .co.co-reading .co-read .cx-foldt { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; }
+:root .co.co-reading .co-read .cx-foldt :is(b, .cx-foldh) { margin: 0 !important; padding: 0 !important; font: 600 16.5px/1.35 var(--sans) !important; letter-spacing: -.01em !important; color: var(--fg) !important; text-transform: none !important; }
+:root .co.co-reading .co-read .cx-foldt .cx-foldh::before { content: none !important; }
+:root .co.co-reading .co-read .cx-foldt small { font-size: 13.5px; color: var(--ap-sub); line-height: 1.4; }
+:root .co.co-reading .co-read .cx-fold > summary .cx-chev {
+  margin-left: auto; flex: none; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--ap-fill-2); color: var(--fg); transform: rotate(90deg); transition: transform .3s var(--ap-ease);
+}
+:root .co.co-reading .co-read .cx-fold > summary .cx-chev .co-ic { width: 14px; height: 14px; }
+:root .co.co-reading .co-read .cx-fold[open] > summary .cx-chev { transform: rotate(-90deg); }
+:root .co.co-reading .co-read .cx-fold > .cx-accbody { padding: 2px 20px 20px !important; }
+:root .co.co-reading .co-read .cx-fold[open] > .cx-accbody { animation: ap-open .35s var(--ap-ease); }
+@keyframes ap-open { from { opacity: 0; transform: translateY(-4px); } }
+@media (prefers-reduced-motion: reduce) { :root .co.co-reading .co-read .cx-fold[open] > .cx-accbody { animation: none; } :root .co.co-reading .co-read .cx-fold > summary .cx-chev { transition: none; } }
+/* what goes inside a fold loses its own box */
+:root .co.co-reading .co-read .cx-fold :is(.co-end, .co-refs, .co-tutor, .gx-resgrid) { background: none !important; border: 0 !important; box-shadow: none !important; }
+:root .co.co-reading .co-read .cx-fold :is(.co-end, .co-refs) { padding: 0 !important; margin: 0 !important; border-radius: 0 !important; }
+:root .co.co-reading .co-read .cx-fold :is(.co-end, .co-refs) h3 { font-size: 13px !important; font-weight: 600; color: var(--ap-sub); text-transform: none; letter-spacing: 0; margin: 16px 0 8px; }
+:root .co.co-reading .co-read .cx-fold :is(.co-end, .co-refs) > section:first-child h3 { margin-top: 4px; }
+:root .co.co-reading .co-read .cx-fold ul { margin: 4px 0 0; padding-left: 20px; display: grid; gap: 8px; }
+:root .co.co-reading .co-read .cx-fold li { line-height: 1.55; }
+:root .co.co-reading .co-read .co-frame.cx-folds li::marker { color: var(--ap-sub); }
+:root .co.co-reading .co-read .co-frame.cx-folds :is(li, ul) { list-style: disc; }
+:root .co.co-reading .co-read .co-frame.cx-folds li::before { content: none !important; }
+:root .co.co-reading .co-read #co-top.co-frame.cx-folds { background: var(--bg) !important; border: 1px solid var(--ap-line) !important; box-shadow: none !important; display: block; margin-top: 28px !important; }
+:root .co.co-reading .co-read #co-top.co-frame.cx-folds li { padding-left: 2px !important; color: var(--fg); }
+:root .co.co-reading .co-read #co-top.co-frame.cx-folds ul { padding-left: 20px !important; }
+:root .co.co-reading .co-read .cx-fold .co-terms { border: 1px solid var(--ap-line-soft) !important; border-radius: var(--ap-sm, 8px); overflow: hidden; background: var(--bg) !important; }
+:root .co.co-reading .co-read .cx-fold .co-terms dt { background: var(--ap-fill) !important; }
+:root .co.co-reading .co-read .cx-fold .co-tutor { padding: 0 !important; }
+
+/* --- the recap's cover-and-recall cards, inside their folds --- */
+:root .co.co-reading .co-read .cx-fold .gd { margin: 0 !important; }
+:root .co.co-reading .co-read .cx-fold .gd-card { border: 0 !important; background: none !important; box-shadow: none !important; padding: 0 !important; }
+:root .co.co-reading .co-read .cx-fold .gd-head { display: none; }
+:root .co.co-reading .co-read .co-recap :is(.gd-item, .gd-flow > li, .gd-rows > li, li.gd-qa) {
+  border: 1px solid var(--ap-line-soft) !important; border-radius: var(--ap-r-sm) !important; background: var(--bg) !important; box-shadow: none !important;
+}
+:root .co.co-reading .co-read .co-recap :is(.gd-item, li) :is(b, strong, .gd-t) { color: var(--fg) !important; }
+:root .co.co-reading .co-read .co-recap .gd-item::before, :root .co.co-reading .co-read .co-recap li.gd-qa::before { display: none !important; }
+:root .co.co-reading .co-read .co-recap :is(.gd-ico, .gd-chk, .gd-n) { background: var(--ap-fill-2) !important; color: var(--fg) !important; box-shadow: none !important; }
+/* the cover: a solid grey band, not coloured stripes */
+:root .co.co-reading .co-read .gd.quiz .gd-a:not(.seen) { background: var(--ap-fill-2) !important; border-radius: 6px; }
+:root .co.co-reading .co-read .gd.quiz .gd-a:not(.seen):hover { background: rgba(var(--ink-rgb), .11) !important; }
+:root .co.co-reading .co-read :is(.gd-foot, .gd-acts) { border-color: var(--ap-line-soft) !important; }
+:root .co.co-reading .co-read .gd-btn { border: 1px solid var(--ap-line) !important; background: var(--bg) !important; color: var(--fg) !important; min-height: 32px; font-weight: 500; font-size: 13px; }
+:root .co.co-reading .co-read .gd-btn:hover { background: var(--ap-fill) !important; }
+:root .co.co-reading .co-read .gd-btn.gd-main { background: var(--fg) !important; color: var(--bg) !important; border-color: transparent !important; }
+:root .co.co-reading .co-read .co-recapintro { color: var(--ap-sub); font-size: 15px; margin: 6px 0 0; }
+
+/* --- practise this lesson: one row of quiet tiles --- */
+:root .co.co-reading .co-read .cx-kit { gap: 8px; margin-top: 48px; }
+:root .co.co-reading .co-read .cx-kc {
+  border: 1px solid var(--ap-line) !important; border-radius: var(--ap-r) !important; background: var(--bg) !important;
+  box-shadow: none !important; transform: none !important; padding: 14px 16px; min-height: 0;
+}
+:root .co.co-reading .co-read .cx-kc::before, :root .co.co-reading .co-read .cx-kc::after { content: none !important; }
+:root .co.co-reading .co-read .cx-kc:hover { background: var(--ap-fill) !important; }
+:root .co.co-reading .co-read .cx-kc > span:first-child { background: var(--ap-fill-2) !important; color: var(--fg) !important; box-shadow: none !important; border-radius: var(--ap-r-sm) !important; }
+:root .co.co-reading .co-read .cx-kc > span:first-child :is(.gi, img, canvas) { display: none !important; }
+:root .co.co-reading .co-read .cx-kc > span:first-child .co-ic { display: block !important; color: var(--fg); }
+:root .co.co-reading .co-read .cx-kc b { font-weight: 600; font-size: 15px; }
+:root .co.co-reading .co-read .cx-kc small { color: var(--ap-sub); }
+
+/* --- questions: a hairline card, plain answer rows with a letter --- */
+:root .co.co-reading .co-read .co-qn > .aq { border-radius: var(--ap-r) !important; border: 1px solid var(--ap-line) !important; background: var(--bg) !important; box-shadow: none !important; padding: 24px; }
+:root .co.co-reading .co-read .aq-opts { gap: 8px; }
+:root .co.co-reading .co-read .aq-opts > button { border-radius: var(--ap-r-sm) !important; border: 1px solid var(--ap-line) !important; background: var(--bg) !important; min-height: 48px; font-size: 15.5px; }
+:root .co.co-reading .co-read .aq-opts > button::before { width: 26px; height: 26px; border-radius: 6px; font-size: 12px; background: var(--ap-fill-2); }
+:root .co.co-reading .co-read .aq-opts > button:hover:not(:disabled) { border-color: rgba(var(--ink-rgb), .3) !important; background: var(--ap-fill) !important; }
+:root .co.co-reading .co-read .aq-opts > :is(button.picked, button[aria-pressed="true"]) { border-color: var(--fg) !important; }
+:root .co.co-reading .co-read .aq .right { border-color: var(--ls-ok) !important; background: color-mix(in srgb, var(--ls-ok) 7%, var(--bg)) !important; }
+:root .co.co-reading .co-read .aq .wrong { border-color: var(--ls-bad) !important; background: color-mix(in srgb, var(--ls-bad) 6%, var(--bg)) !important; }
+:root .co.co-reading .co-read .aq-conf label { border-radius: var(--ap-pill); border-color: var(--ap-line); background: none; font-weight: 500; }
+:root .co.co-reading .co-read :is(.co-qn::before, .co-finalq) { color: var(--ap-sub) !important; }
+:root .co.co-reading .co-read .co-finalq { background: none !important; border: 0 !important; padding: 0 !important; text-transform: none; letter-spacing: 0; font-weight: 600; }
+:root .co.co-reading .co-read .co-checkn { border-radius: var(--ap-pill); background: none; border-color: var(--ap-line); color: var(--ap-sub); }
+:root .co.co-reading .co-read .co-qn[data-n]::before { color: var(--ap-sub) !important; font-weight: 500; }
+
+/* --- what next, inside its fold: a plain list of rows --- */
+:root .co.co-reading .co-read .cx-fold.gx-switch .gx-resgrid { gap: 6px; padding: 0 !important; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)) !important; }
+:root .co.co-reading .co-read .cx-fold :is(.mm-card, .co-ask, .co-tctx) { border-radius: var(--ap-r) !important; box-shadow: none !important; }
+:root .co.co-reading .co-read .cx-fold .mm-card { border: 1px solid var(--ap-line-soft) !important; background: var(--bg) !important; }
+:root .co.co-reading .co-read .cx-fold .mm-card:hover { background: var(--ap-fill) !important; transform: none !important; }
+:root .co.co-reading .co-read .cx-fold .mm-sketch { border-radius: var(--ap-r-sm) !important; }
+:root .co.co-reading .co-read .cx-fold .gx-res {
+  border: 1px solid var(--ap-line-soft) !important; border-radius: var(--ap-r-sm) !important; background: var(--bg) !important; box-shadow: none !important; min-height: 0; padding: 12px 14px;
+}
+:root .co.co-reading .co-read .cx-fold .gx-res:hover { background: var(--ap-fill) !important; }
+:root .co.co-reading .co-read .cx-fold .gx-res.primary { border-color: var(--ap-accent) !important; }
+:root .co.co-reading .co-read .cx-fold .gx-res .gx-rico { background: var(--ap-fill-2) !important; color: var(--fg) !important; border-radius: var(--ap-r-sm) !important; box-shadow: none !important; }
+:root .co.co-reading .co-read .cx-fold .gx-res.primary .gx-rico { background: var(--ap-accent) !important; color: var(--ap-on-accent) !important; }
+:root .co.co-reading .co-read .cx-fold .gx-res em { color: var(--ap-sub); font-style: normal; font-weight: 500; }
+:root .co.co-reading .co-read .cx-endfolds { margin-top: 48px; }
+
+/* --- the finish: a grey panel, one accent button --- */
+:root .co.co-reading .co-read .co-finish {
+  border: 0 !important; border-radius: var(--ap-r) !important; background: var(--ap-fill) !important; box-shadow: none !important; margin-top: 32px; padding: 24px;
+}
+:root .co.co-reading .co-read .co-finish::before, :root .co.co-reading .co-read .co-finish::after { content: none !important; }
+:root .co.co-reading .co-read .co-finish .co-finish-txt b { font-size: 21px; letter-spacing: -.02em; }
+:root .co.co-reading .co-read .co-finish .btn { border-radius: var(--ap-pill) !important; box-shadow: none !important; font-weight: 500; }
+:root .co.co-reading .co-read .co-finish .btn::before, :root .co.co-reading .co-read .co-finish .btn::after { content: none !important; display: none !important; }
+:root .co.co-reading .co-read .co-finish .co-complete { background: var(--ap-accent) !important; color: var(--ap-on-accent) !important; border: 0 !important; }
+:root .co.co-reading .co-read .co-finish .co-complete:disabled { background: var(--ap-fill-2) !important; color: var(--fg) !important; }
+:root .co.co-reading .co-read .co-finish .btn-ghost { background: var(--bg) !important; border: 1px solid var(--ap-line) !important; color: var(--fg) !important; }
+:root .co.co-reading .co-read .co-finish .co-steps a, :root .co.co-reading .co-read .co-finish [class*="topic"] i { border-radius: 2px; }
+:root .co.co-reading .co-read :is(.co-draft, .co-reviewed, .co-tier) { background: none !important; border: 0 !important; padding: 0 !important; color: var(--ap-sub) !important; font-size: 13px; }
+
+/* --- the outline beside the lesson --- */
+:root .co.co-reading .cx-tree :is(input, .cx-tf) { border-radius: var(--ap-r-sm) !important; background: var(--ap-fill) !important; border: 0 !important; box-shadow: none !important; }
+:root .co.co-reading .cx-tree .cx-l { border-radius: var(--ap-r-sm); }
+:root .co.co-reading .cx-tree .cx-l.here { background: var(--ap-fill-2) !important; color: var(--fg) !important; box-shadow: none !important; }
+:root .co.co-reading .cx-tree :is(.cx-step, .cx-chip, .cx-lchip) { border-radius: 6px !important; background: none !important; }
+:root .co.co-reading .cx-tree summary, :root .co.co-reading .cx-tree .cx-u { border-radius: var(--ap-r-sm) !important; box-shadow: none !important; }
+:root .co.co-reading .cx-widget :is(.btn, button.cx-wb, .cx-wbtn) { border-radius: var(--ap-r-sm) !important; box-shadow: none !important; }
+:root .co.co-reading .cx-widget :is(.btn, button)::before, :root .co.co-reading .cx-widget :is(.btn, button)::after { content: none !important; }
+
+@media (max-width: 760px) {
+  :root .co.co-reading .co-read .co-notes { padding: 4px 0 20px !important; }
+  :root .co.co-reading .co-read .cx-fold > summary { padding: 14px 16px; }
+  :root .co.co-reading .co-read .cx-fold > .cx-accbody { padding: 2px 16px 16px !important; }
+  :root .co.co-reading .co-read .co-qn > .aq { padding: 18px; }
+}
+
+/* ---------- Lessons, second pass: more contrast, a few colour blocks, clearer side bars (owner, 2 Dec 2026) ----------
+   apple.com's big type and white space with Coursera's clear structure. Ink is near-black, secondary text is darker,
+   and colour comes in blocks that mean something: the goals in the course's colour, callouts in their own colour,
+   solid colour icon tiles (like iOS Settings) for the things you can do, and a dark tile to finish. The outline starts
+   put away (kit/course/course.js setTreeOff): the ☰ button in the lesson bar opens and closes it, and the lesson takes
+   the room. --ap-c-ink mixes the course colour towards the text colour, so it reads in both themes. */
+:root .co.co-reading {
+  --ap-sub: rgba(var(--ink-rgb), .68);
+  --ap-line: rgba(var(--ink-rgb), .14);
+  --ap-c: var(--la, var(--ap-accent));
+  --ap-c-ink: color-mix(in oklab, var(--ap-c) 55%, var(--fg));
+  --ap-c-wash: color-mix(in srgb, var(--ap-c) 10%, var(--bg));
+  --ap-c-wash-2: color-mix(in srgb, var(--ap-c) 18%, var(--bg));
+  --ap-tile: #1d1d1f; --ap-tile-fg: #f5f5f7; --ap-tile-sub: #b4b4bb; --ap-tile-line: rgba(255, 255, 255, .16);
+  /* iOS system colours for the icon tiles */
+  --ap-i1: #5e5ce6; --ap-i2: #ff9500; --ap-i3: #248a3d; --ap-i4: #ff2d55; --ap-i5: #007aff; --ap-i6: #af52de; --ap-i7: #c93400;
+}
+:root[data-theme="dark"] .co.co-reading { --ap-tile: #1c1c1e; --ap-i3: #30b350; }
+
+/* --- text: near-black ink, firmer secondary text --- */
+:root .co.co-reading .co-read .co-prose :is(p, li, ul, ol) { color: var(--fg) !important; }
+:root .co.co-reading .co-lhead .mv-lead { color: rgba(var(--ink-rgb), .78) !important; }
+:root .co.co-reading .co-lhead .kicker { color: var(--ap-c-ink) !important; font-weight: 600; }
+:root .co.co-reading .co-lhead .mv-chips > :is(span, button) { color: rgba(var(--ink-rgb), .74) !important; }
+:root .co.co-reading .co-read .co-prose section[id] h3::before { color: var(--ap-c-ink) !important; font-weight: 650 !important; }
+:root .co.co-reading .co-read .co-prose b, :root .co.co-reading .co-read .co-prose strong { color: var(--fg); font-weight: 650; }
+
+/* --- the lesson bar: the ☰ button always there, the step bar in the course's colour --- */
+:root .co.co-reading .cx-lbar .cx-ob { display: inline-flex !important; border: 0; background: var(--ap-fill-2); border-radius: var(--ap-r-sm); color: var(--fg); }
+:root .co.co-reading .cx-lbar .cx-ob[aria-expanded="true"] { background: var(--ap-c-wash-2); color: var(--fg); }
+:root .co.co-reading .cx-lbar .cx-ob:hover { background: rgba(var(--ink-rgb), .12); }
+
+:root .co.co-reading .cx-lbar .co-steps a { background: rgba(var(--ink-rgb), .12); }
+:root .co.co-reading .cx-lbar .co-steps a.done { background: var(--ap-c); }
+:root .co.co-reading .cx-lbar .co-steps a.here { background: var(--fg); }
+/* with the outline away, the lesson and its bar use the room (the column was capped for a three-pane layout) */
+@media (min-width: 1281px) {
+  :root .co.co-reading.cx-treeoff .co-lesson { max-width: 1120px; margin-inline: auto; width: 100%; }
+}
+/* a comfortable measure for the reading itself, a little wider than before now there's room */
+:root .co.co-reading .co-read :is(.co-prose, .mv-cols) { max-width: 76ch; }
+
+/* --- colour blocks --- */
+/* the goals: the course's colour, solid, no border */
+:root .co.co-reading .co-read #co-top.co-frame.cx-folds { background: var(--ap-c-wash) !important; border-color: transparent !important; }
+:root .co.co-reading .co-read #co-top .cx-fold > summary:hover { background: var(--ap-c-wash-2); }
+:root .co.co-reading .co-read #co-top .cx-fold + .cx-fold { border-top-color: color-mix(in srgb, var(--ap-c) 22%, transparent) !important; }
+:root .co.co-reading .co-read #co-top li::marker { color: var(--ap-c-ink); }
+:root .co.co-reading .co-read #co-top .cx-chev { background: var(--bg); }
+/* callouts: tinted in their own colour, the label and icon in a readable shade of it */
+:root .co.co-reading .co-read .co-prose .lx-call { background: color-mix(in srgb, var(--k) 9%, var(--bg)) !important; }
+:root .co.co-reading .co-read .co-prose .lx-ic, :root .co.co-reading .co-read .co-prose .lx-h b { color: color-mix(in oklab, var(--k) 72%, var(--fg)) !important; }
+/* icon tiles: solid colour squares with a white glyph */
+:root .co.co-reading .co-read :is(.cx-kc > span:first-child, .cx-fold .gx-res .gx-rico) { color: #fff !important; border-radius: 9px !important; }
+:root .co.co-reading .co-read :is(.cx-kc > span:first-child, .cx-fold .gx-res .gx-rico) .co-ic,
+:root .co.co-reading .co-read .cx-fold .gx-res .gx-rico svg { color: #fff !important; stroke: currentColor; }
+:root .co.co-reading .co-read .cx-kc:nth-child(7n+2) > span:first-child, :root .co.co-reading .co-read .cx-fold .gx-res:nth-child(7n+1) .gx-rico { background: var(--ap-i1) !important; }
+:root .co.co-reading .co-read .cx-kc:nth-child(7n+3) > span:first-child, :root .co.co-reading .co-read .cx-fold .gx-res:nth-child(7n+2) .gx-rico { background: var(--ap-i2) !important; }
+:root .co.co-reading .co-read .cx-kc:nth-child(7n+4) > span:first-child, :root .co.co-reading .co-read .cx-fold .gx-res:nth-child(7n+3) .gx-rico { background: var(--ap-i3) !important; }
+:root .co.co-reading .co-read .cx-kc:nth-child(7n+5) > span:first-child, :root .co.co-reading .co-read .cx-fold .gx-res:nth-child(7n+4) .gx-rico { background: var(--ap-i4) !important; }
+:root .co.co-reading .co-read .cx-kc:nth-child(7n+6) > span:first-child, :root .co.co-reading .co-read .cx-fold .gx-res:nth-child(7n+5) .gx-rico { background: var(--ap-i5) !important; }
+:root .co.co-reading .co-read .cx-kc:nth-child(7n) > span:first-child, :root .co.co-reading .co-read .cx-fold .gx-res:nth-child(7n+6) .gx-rico { background: var(--ap-i6) !important; }
+:root .co.co-reading .co-read .cx-kc:nth-child(7n+1) > span:first-child, :root .co.co-reading .co-read .cx-fold .gx-res:nth-child(7n) .gx-rico { background: var(--ap-i7) !important; }
+:root .co.co-reading .co-read .cx-fold .gx-res.primary { border-width: 1.5px !important; border-color: var(--fg) !important; }
+/* the finish: a dark tile, like apple.com's product tiles */
+:root .co.co-reading .co-read .co-finish { background: var(--ap-tile) !important; color: var(--ap-tile-fg); padding: 32px !important; }
+:root[data-theme="dark"] .co.co-reading .co-read .co-finish { border: 1px solid var(--ap-tile-line) !important; }
+:root .co.co-reading .co-read .co-finish :is(b, .co-finish-txt b) { color: var(--ap-tile-fg) !important; }
+:root .co.co-reading .co-read .co-finish :is(span, small, p, .cx-tstrip *) { color: var(--ap-tile-sub) !important; }
+:root .co.co-reading .co-read .co-finish .cx-tstrip b { color: var(--ap-tile-fg) !important; }
+:root .co.co-reading .co-read .co-finish .cx-tstrip li { background: rgba(255, 255, 255, .18) !important; border: 0 !important; box-shadow: none !important; }
+:root .co.co-reading .co-read .co-finish .cx-tstrip li.here { background: rgba(255, 255, 255, .42) !important; }
+:root .co.co-reading .co-read .co-finish .cx-tstrip li::after { background: var(--ap-c) !important; }
+:root .co.co-reading .co-read .co-finish .btn span { color: inherit !important; }
+:root .co.co-reading .co-read .co-finish .btn-ghost { background: transparent !important; border: 1px solid var(--ap-tile-line) !important; color: var(--ap-tile-fg) !important; }
+:root .co.co-reading .co-read .co-finish .btn-ghost:hover { background: rgba(255, 255, 255, .08) !important; }
+:root .co.co-reading .co-read .co-finish .co-complete:disabled { background: rgba(255, 255, 255, .14) !important; color: var(--ap-tile-fg) !important; }
+/* question labels and the recap's coloured term names: one ink */
+:root .co.co-reading .co-read .co-qn[data-n]::before, :root .co.co-reading .co-read .co-finalq { color: var(--ap-c-ink) !important; font-weight: 600; }
+:root .co.co-reading .co-read .co-recap .gd :is(.gd-t, .gd-cue, dt, .gd-item > b:first-child) { color: var(--fg) !important; }
+
+/* --- side bars, easier to read --- */
+/* the outline */
+:root .co.co-reading .cx-tree { padding: 14px 10px !important; }
+:root .co.co-reading .cx-tree .cx-treehead b { font-size: 17px; letter-spacing: -.01em; color: var(--fg); }
+:root .co.co-reading .cx-tree :is(.co-kicker, .cx-treehead small) { color: var(--ap-sub) !important; font-size: 12.5px; }
+:root .co.co-reading .cx-tree .cx-tg { font-size: 12px; font-weight: 600; color: var(--ap-sub); text-transform: uppercase; letter-spacing: .04em; margin: 16px 8px 6px; }
+:root .co.co-reading .cx-tree .cx-unit > summary { background: none !important; padding: 8px !important; }
+:root .co.co-reading .cx-tree .cx-ut { font-size: 15px; font-weight: 650; color: var(--fg); }
+:root .co.co-reading .cx-tree .cx-un { background: var(--fg) !important; color: var(--bg) !important; border-radius: 6px !important; }
+:root .co.co-reading .cx-tree .cx-mt { padding: 10px 8px 4px !important; }
+:root .co.co-reading .cx-tree .cx-mtt { font-size: 13.5px; font-weight: 650; color: var(--fg); }
+:root .co.co-reading .cx-tree :is(.cx-mt small, .cx-n, .cx-up) { color: var(--ap-sub); }
+:root .co.co-reading .cx-tree .cx-l { font-size: 14.5px; line-height: 1.4; color: rgba(var(--ink-rgb), .86) !important; padding: 7px 10px !important; }
+:root .co.co-reading .cx-tree .cx-l:hover { background: var(--ap-fill) !important; color: var(--fg) !important; }
+:root .co.co-reading .cx-tree .cx-l.here { background: var(--ap-c-wash) !important; color: var(--fg) !important; font-weight: 650; box-shadow: inset 3px 0 0 var(--ap-c) !important; }
+:root .co.co-reading .cx-tree .cx-here { padding-left: 10px; gap: 4px 12px; }
+:root .co.co-reading .cx-tree .cx-here > * { border: 0 !important; background: none !important; padding: 2px 0 !important; color: var(--ap-c-ink) !important; font-size: 13px; font-weight: 600; }
+/* the rail: On this page, your steps, this topic */
+:root .co.co-reading .cx-widget { padding: 16px !important; }
+:root .co.co-reading .cx-widget .co-kicker { font-size: 12px !important; font-weight: 600 !important; color: var(--ap-sub) !important; text-transform: uppercase !important; letter-spacing: .04em !important; }
+:root .co.co-reading .cx-widget :is(.co-readpct, .cx-w-title) { font-size: 17px; color: var(--fg); }
+:root .co.co-reading .co-toc a { font-size: 14px; color: rgba(var(--ink-rgb), .8); padding-block: 7px; border-left-width: 2px; }
+:root .co.co-reading .co-toc a:hover { color: var(--fg); background: var(--ap-fill); }
+:root .co.co-reading .co-toc a.on { color: var(--fg); font-weight: 650; border-left-color: var(--ap-c); background: var(--ap-c-wash); }
+:root .co.co-reading .co-toc a.past { color: var(--fg); }
+:root .co.co-reading .cx-widget .co-checkn { font-size: 13px; color: var(--fg); background: var(--ap-fill) !important; border: 0 !important; border-radius: var(--ap-r-sm) !important; }
+:root .co.co-reading .cx-widget .cx-step { border-radius: var(--ap-r-sm) !important; border-color: var(--ap-line) !important; background: var(--bg) !important; color: var(--fg); }
+:root .co.co-reading .cx-widget .cx-step small { font-size: 13px; font-weight: 600; color: var(--fg); }
+:root .co.co-reading .cx-widget .co-railgo { background: var(--ap-accent) !important; color: var(--ap-on-accent) !important; border: 0 !important; border-radius: var(--ap-pill) !important; }
+:root .co.co-reading .cx-widget .co-railgo span { color: inherit !important; }
+:root .co.co-reading .cx-w-dots a { border-color: var(--ap-line) !important; }
+:root .co.co-reading .cx-w-dots a.done { background: var(--ap-c) !important; border-color: var(--ap-c) !important; }
+:root .co.co-reading .cx-w-dots a.here { border-color: var(--fg) !important; border-width: 2px !important; }

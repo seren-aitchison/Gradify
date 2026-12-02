@@ -803,12 +803,22 @@ export function mountCourse(root, cfg) {
   scrim.addEventListener("click", () => drawer(false));
   // on a wide screen the outline can be put away to give the lesson more room (remembered); smaller screens use the drawer
   const wideScreen = () => matchMedia("(min-width: 1281px)").matches;
-  const setTreeOff = (off) => { root.classList.toggle("cx-treeoff", off); setPref(cfg.slug, "outlineOff", off || null); if (!off) catchUpTree(); };
+  // a lesson opens with the outline put away, so the lesson has the whole width; the ☰ button in the lesson bar opens
+  // it, and once opened it stays open from lesson to lesson for this visit (not saved: the next visit starts closed).
+  // Other pages (a quiz) keep the saved choice.
+  let lessonTree = false;
+  const inLessonView = () => root.dataset.view === "lesson";
+  const setTreeOff = (off, remember = true) => {
+    root.classList.toggle("cx-treeoff", off);
+    if (remember) { if (inLessonView()) lessonTree = !off; else setPref(cfg.slug, "outlineOff", off || null); }
+    root.querySelectorAll(".cx-ob").forEach((b) => b.setAttribute("aria-expanded", String(!off)));
+    if (!off) catchUpTree();
+  };
   new ResizeObserver(catchUpTree).observe(root);
   setTreeOff(Boolean(pref(cfg.slug, "outlineOff")));
   const toggleOutline = () => { if (wideScreen()) setTreeOff(!root.classList.contains("cx-treeoff")); else drawer(!treeEl.classList.contains("open")); };
   root.addEventListener("click", (e) => {
-    if (e.target.closest("[data-tree-open]")) { e.preventDefault(); if (wideScreen() && root.classList.contains("cx-treeoff")) setTreeOff(false); else drawer(true); }
+    if (e.target.closest("[data-tree-open]")) { e.preventDefault(); if (wideScreen()) setTreeOff(!root.classList.contains("cx-treeoff")); else drawer(true); }
     else if (e.target.closest("[data-tree-close]")) { if (treeEl.classList.contains("open")) drawer(false); else if (wideScreen()) setTreeOff(true); }
   });
   treeEl.addEventListener("click", (e) => {
@@ -1347,6 +1357,65 @@ export function mountCourse(root, cfg) {
     const minis = new Map(); for (const m of minisFor(N, { skipQ: recallQs })) minis.set(m.at, [...(minis.get(m.at) || []), m]);
     return lessonHtml(N, { after: (i) => (minis.get(i) || []).map((m) => miniCard(m, { key: `${cfg.slug}:${lid}:${m.kind}-${m.at}` })).join("") });
   };
+  // ---------- a lesson, folded (kit/styles/course.css, "Lessons, Apple-style") ----------
+  // Less open at once: the goals, the recap and everything after the questions become grouped accordions (one
+  // hairline list, like the homepage's Questions). Nothing is removed, the ids the rail and jumps use stay, and a jump
+  // into a folded row opens it (kit/ui/motion.js jumpTo).
+  // each row's title is a real heading at its place in the outline (h2 for the goals, h3 at the end, h4 in the recap),
+  // so the page's headings still step down one level at a time (axe heading-order; scripts/a11y/learn.cjs)
+  const foldRow = (d, title, sub = "", level = 3) => {
+    d.classList.add("cx-fold");
+    const s = d.querySelector(":scope > summary") || d.insertBefore(document.createElement("summary"), d.firstChild);
+    s.innerHTML = `<span class="cx-foldt"><h${level} class="cx-foldh">${esc(title)}</h${level}>${sub ? `<small>${esc(sub)}</small>` : ""}</span><span class="cx-chev" aria-hidden="true">${ic("right")}</span>`;
+    return d;
+  };
+  const newFold = (title, sub, nodes, open = false, level = 3) => {
+    const d = document.createElement("details"); d.open = open;
+    const b = document.createElement("div"); b.className = "cx-accbody"; b.append(...nodes);
+    d.append(b); return foldRow(d, title, sub, level);
+  };
+  const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+  function foldLesson(main) {
+    // Before you start: the goals open, what you need to know already folded
+    const top = main.querySelector(".co-notes > .co-frame:not(.co-end):not(.co-refs)");
+    if (top) {
+      top.classList.add("cx-folds");
+      [...top.querySelectorAll(":scope > section")].forEach((s, k) => {
+        const h = s.querySelector(":scope > h2, :scope > h3"), title = h?.textContent.trim() || "Before you start"; h?.remove();
+        const n = s.querySelectorAll("li").length;
+        s.replaceWith(newFold(title, k ? plural(n, "thing") + " to know first" : plural(n, "goal"), [...s.childNodes], k === 0, 2));
+      });
+    }
+    // Recap: each covered card is a row, then the summary and key terms in full
+    const recap = main.querySelector("#co-recap");
+    if (recap) {
+      const g = document.createElement("div"); g.className = "cx-folds";
+      const SUB = { "Key terms": "Cover the meanings, then reveal", Summary: "Finish each line from memory", "Test yourself": "Answer in your head first" };
+      recap.querySelectorAll(":scope > .gd").forEach((fig) => {
+        const kind = fig.querySelector(".gd-kind")?.textContent.trim() || "Recall", n = fig.querySelectorAll(".gd-a").length;
+        g.append(newFold(kind, [SUB[kind], n ? `${n} to reveal` : ""].filter(Boolean).join(" · "), [fig], false, 4));
+      });
+      const end = recap.querySelector(":scope > .co-end");
+      if (end) {
+        const names = [...end.querySelectorAll(":scope > section > h3")].map((h) => h.textContent.trim());
+        g.append(newFold(names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1).toLowerCase()}` : names[0] || "Summary", "Everything, uncovered", [end], false, 4));
+      }
+      if (g.children.length) (recap.querySelector(".co-recapintro") || recap.querySelector(".co-part")).after(g);
+    }
+    // the end of the lesson: what next, going deeper and the sources in one list, folded
+    const next = main.querySelector("#co-next"), deeper = main.querySelector("#co-deeper"), refs = main.querySelector("#co-refs");
+    if (next || deeper || refs) {
+      const g = document.createElement("div"); g.className = "cx-folds cx-endfolds";
+      (next || deeper || refs).before(g);
+      if (next) {
+        const grid = next.querySelector(".gx-resgrid"), first = next.querySelector(".gx-res.primary b")?.textContent.trim();
+        const d = newFold(next.querySelector("h3")?.textContent.trim() || "What next?", first ? `Suggested: ${first}` : "", [grid]);
+        d.classList.add("gx-switch"); next.removeAttribute("id"); d.id = "co-next"; next.replaceWith(d); g.append(d);
+      }
+      if (deeper) { deeper.classList.remove("cx-acc"); g.append(foldRow(deeper, "Go deeper", "Ask the AI tutor · mind maps")); }
+      if (refs) { refs.classList.remove("cx-acc"); g.append(foldRow(refs, "Sources and further reading")); }
+    }
+  }
   const recapHtml = (N, lid) => { const xs = recapDiagrams(N, lid); return xs.length ? `<p class="co-recapintro">Before you read the recap, see what you can remember: each card starts covered. Tap a band, or press Enter, to check yourself.</p>${xs.map((x) => glassDiagram(x.d, { ...x.opts, quiz: true })).join("")}` : ""; };
   const mapOpts = (l) => ({ id: `${cfg.slug}:${l.id}`, kicker: `${cfg.name || cfg.site} · ${l.title}`, site: cfg.site, store, labTitle: (x) => ixs.find((i) => i.id === x)?.title || x });
   // ---------- reading a lesson: the rail beside it ("On this page"), reading progress and the question count ----------
@@ -1836,7 +1905,7 @@ export function mountCourse(root, cfg) {
     main.innerHTML = `<article class="co-lesson co-read" style="--a:${t.from};--b:${t.to}">
       <div class="co-lbar cx-lbar">
         <div class="cx-lrow">
-          <button type="button" class="cx-ob" data-tree-open aria-label="Course outline">${ic("menu")}<span>Outline</span></button>
+          <button type="button" class="cx-ob" data-tree-open aria-label="Course outline" aria-expanded="${!root.classList.contains("cx-treeoff")}" title="Course outline">${ic("menu")}<span>Outline</span></button>
           <nav class="cx-bc" aria-label="Breadcrumb"><a href="#/home">${esc(cfg.name)}</a><a href="#/learn/${u.id}">${U} ${u.n}<span class="cx-bcl">: ${esc(u.title)}</span></a>${g?.title ? `<a href="#/learn/${u.id}" class="cx-bcm">${u.n}.${gi + 1} ${esc(g.title)}</a>` : ""}<span aria-current="page">${esc(l.title)}</span></nav>
           <span class="cx-secname" aria-hidden="true" hidden></span>
           <div class="cx-lact cx-strip" role="toolbar" aria-label="This lesson">
@@ -1942,6 +2011,7 @@ export function mountCourse(root, cfg) {
     }
     mountIxSlots(main);
     { const lab = main.querySelector(".co-trylab, .co-lesson .co-lab"); if (lab) lab.id ||= "co-trylab"; else main.querySelector("[data-kit-lab]")?.remove(); }
+    foldLesson(main);
     main.querySelector("[data-mark]").addEventListener("click", () => toggleMark(id));
     // the strip's own actions (Notes, Schedule, Related) and its Reading menu: everything about how the lesson is read
     main.querySelector("[data-strip-notes]")?.addEventListener("click", () => reading?.openNotes());
@@ -3153,6 +3223,8 @@ export function mountCourse(root, cfg) {
     const wide = ["home", "me", "spec", "features", "leaderboard", "tracks", "paths", "exams", "exam", "practice", "overview", "target", cfg.workspace?.route].includes(view);
     side.hidden = wide; root.querySelector(".co-body").classList.toggle("wide", wide);
     // the course outline stays beside a lesson or a quiz (a drawer on smaller screens)
+    root.dataset.view = view;
+    if (wideScreen()) setTreeOff(view === "lesson" ? !lessonTree : Boolean(pref(cfg.slug, "outlineOff")), false);
     showTree(view === "lesson" || view === "quiz");
     // reading a lesson: the course's header, progress and tabs fold away so the lesson starts at the top
     root.classList.toggle("co-reading", view === "lesson" || view === "step");
