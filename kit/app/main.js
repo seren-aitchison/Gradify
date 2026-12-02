@@ -5,6 +5,7 @@ import { toast as uiToast } from "../ui/feedback.js";
 import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
+import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
 import { actionCard } from "../core/action-card.js";
 import { tile, ink } from "../core/colour.js";
 import { SAMPLE, readFile } from "../notes/studio.js";
@@ -220,7 +221,7 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const routes = { offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
+const routes = { welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -307,6 +308,11 @@ function decorate(root) {
   boxes.forEach((el, i) => { el.style.setProperty("--i", Math.min(i, 14)); el.classList.add("flow"); });
 }
 
+// what the welcome screens need from the app (kit/app/welcome-view.js)
+const welcomeDeps = () => ({ view, store, icon, esc, toast, saveLearner, learnerOf, getProfile: () => profile, setProfile: (p) => { profile = p; },
+  cloudReady: () => cloudConfigured(), signedIn: () => store?.mode === "cloud", proOnSale: () => PLUS_ON_SALE,
+  onFree: () => ACCESS.enforced && ACCESS.plan === "free", priceLabel: () => `£${PLAN_PRICES.plus.month / 100}/month` });
+
 // each opening of a screen has a number: one that finishes after another has started (its data was slow, and the
 // learner moved on) doesn't put its error, tabs or arrival over the screen that's showing now
 let routeSeq = 0;
@@ -318,7 +324,13 @@ async function route() {
   // Opening the app itself ("Open Gradify", "Start free": no screen named) lands someone new on Bring your notes.
   // Any screen they ask for opens directly: set-up (#/start, "What do you want to achieve?") is never put in front of
   // a destination. It's offered instead, as a card on Today and from Account (docs/product/UX-SPEC.md, onboarding).
-  if (needsSetup(profile) && !location.hash.replace(/^#\/?/, "")) { location.replace("#/new"); return; }
+  // Someone new gets the welcome (#/welcome: how they like to learn, then their study space). Once the
+  // "welcome-first-screen" experiment is approved and running, half of consenting visitors go straight to Bring your
+  // notes instead, so the welcome is measured against the old first screen (kit/core/experiments.js). A subject's own
+  // app (/lawgradify/app.html) already knows the subject, so it keeps Bring your notes first.
+  // Back from a sign-in link made on the welcome's account screen, they carry on where they were.
+  if (!location.hash.replace(/^#\/?/, "")) { const back = welcomeResume(); if (back) { location.replace(back); return; } }
+  if (needsSetup(profile) && !location.hash.replace(/^#\/?/, "")) { location.replace(SITE || welcomeVariant() === "notes-first" ? "#/new" : "#/welcome/1"); return; }
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
@@ -1250,7 +1262,7 @@ function heatmap(byDay, weeks = 16) {
 // Set-up, offered and never imposed: someone who hasn't said what they're working towards sees this card (on Today and
 // under a new study pack); nothing is put in front of the screen they asked for (route()).
 function setupNudgeHtml(why) {
-  return actionCard({ tag: "aside", cls: "setup-nudge", kicker: "Your next step", title: "Want Gradify to plan your revision?", why, iconSvg: icon("calendar"), actions: [{ label: "Plan my revision", icon: "calendar", href: "#/start" }] });
+  return actionCard({ tag: "aside", cls: "setup-nudge", kicker: "Your next step", title: "Want Gradify to plan your revision?", why, iconSvg: icon("calendar"), actions: [{ label: "Set up my study space", icon: "calendar", href: "#/welcome/1" }] });
 }
 
 // ---------- one question at a time, and unfinished forms (docs/FORMS.md) ----------
@@ -1364,6 +1376,8 @@ async function renderToday() {
   const boardD = { m: M, s, G, L, streak: streakDays, xp: gxp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
   const boardIds = (Array.isArray(M.intel.widgets) ? M.intel.widgets : DEFAULT_WIDGETS).filter((id) => ACCESS.has("intelligence") || !INTEL_WIDGETS.has(id));
   // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
+  // the welcome's answers put their actions first (kit/app/welcome.js studySetup), with the first chosen course
+  const wel = learnerOf(profile).welcome, welcomeCourse = wel?.subjects?.length ? (await loadCatalogue()).find((c) => c.slug === wel.subjects[0]) || null : null;
   if (mine !== routeSeq) return;
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
@@ -1372,6 +1386,7 @@ async function renderToday() {
       ${heroArt(firstRun ? "path" : streakDays ? "streak" : "cards", { cls: "today-art" })}</div>
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${microHtml(s)}
+    ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
     ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
     <div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
