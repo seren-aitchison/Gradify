@@ -2276,3 +2276,12 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 @media (max-width: 560px) { .onb-cards.sm { grid-template-columns: repeat(2, minmax(0, 1fr)); } .onb-cards.sm .onb-card { min-height: 96px; } }
 .wel-chips-solo { max-width: 760px; margin: 0 auto; width: 100%; justify-content: center; }
 .wel-chips-solo.wel-claims { text-align: center; }
+
+/* the library (kit/app/library-views.js) */
+.lib-form { display: grid; gap: 12px; margin-top: 12px; } .lib-form label { display: grid; gap: 6px; font-weight: 600; } .lib-form label.check { display: flex; gap: 10px; font-weight: 400; align-items: flex-start; }
+.lib-form input:not([type=checkbox]), .lib-form select, .lib-form textarea, .lib-item input, .lib-item textarea { min-height: 44px; border-radius: 12px; border: 1.5px solid var(--line, rgba(var(--sink-rgb), .15)); padding: 8px 12px; font: inherit; background: transparent; color: var(--fg); }
+.lib-problems { margin: 0; color: #b45309; font-size: 14px; } .lib-problems:empty { display: none; }
+.lib-list { list-style: none; padding: 0; display: grid; gap: 10px; } .lib-list li { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 14px 16px; border: 1px solid var(--line, rgba(var(--sink-rgb), .12)); border-radius: 14px; }
+.lib-list li > div { display: grid; gap: 4px; } .lib-item { display: grid; gap: 10px; padding: 20px; margin-bottom: 16px; } .lib-item label { display: grid; gap: 6px; font-weight: 600; }
+.lib-cards { display: grid; gap: 8px; max-height: 360px; overflow: auto; padding-left: 22px; } .lib-cards li span { display: block; color: var(--mute); }
+.lib-flag { margin: 0; color: #b45309; } .lib-reports { padding: 10px 14px; border-radius: 12px; background: rgba(239, 68, 68, .08); }
