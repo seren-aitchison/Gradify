@@ -3578,3 +3578,63 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 :root .co.co-reading .cx-w-dots a { border-color: var(--ap-line) !important; }
 :root .co.co-reading .cx-w-dots a.done { background: var(--ap-c) !important; border-color: var(--ap-c) !important; }
 :root .co.co-reading .cx-w-dots a.here { border-color: var(--fg) !important; border-width: 2px !important; }
+
+/* ---------- Lessons, third pass: a colour header, grey section panels, less on the rail (owner, 2 Dec 2026) ----------
+   The header is a solid band in the course's colour with white type (a Coursera course header, an apple.com tile);
+   the Recap and Check yourself sit on light grey panels holding white cards, the way apple.com alternates its
+   sections; the rail's steps are a plain checklist; the confidence picker is quieter. */
+:root .co.co-reading {
+  --ap-hero: #111114;
+  --ap-panel: #f5f5f7;
+  --ap-line: rgba(var(--ink-rgb), .16);
+}
+:root[data-theme="dark"] .co.co-reading { --ap-panel: #141416; --ap-hero: #1c1c1e; }
+/* the header band */
+:root .co.co-reading .co-read .co-lhead {
+  background: var(--ap-hero) !important; color: #fff; border: 0 !important; border-radius: var(--ap-r) !important;
+  padding: clamp(28px, 4vw, 48px) clamp(24px, 4vw, 48px) clamp(26px, 3.4vw, 40px) !important; margin: 0 0 8px !important;
+  background-image: radial-gradient(70% 120% at 100% 0%, color-mix(in srgb, var(--ap-c) 38%, transparent), transparent 62%) !important;
+  overflow: hidden;
+}
+:root .co.co-reading .co-read .co-lhead .kicker { color: color-mix(in oklab, var(--ap-c) 70%, #fff) !important; opacity: 1 !important; font-weight: 600; }
+:root .co.co-reading .co-read .co-lhead :is(h1, .kicker, .mv-lead, .mv-chips > *, .mv-chips .co-ic) { color: #fff !important; }
+:root .co.co-reading .co-read .co-lhead .mv-lead { opacity: .9; max-width: 60ch; }
+:root .co.co-reading .co-read .co-lhead .mv-chips > * { opacity: .85; }
+:root .co.co-reading .co-read .co-lhead .co-lart { filter: drop-shadow(0 10px 24px rgba(0, 0, 0, .25)); }
+:root .co.co-reading .co-read .co-lhead .co-lart :is(ellipse:first-child) { opacity: .2; }
+:root .co.co-reading .co-read .co-lhead .co-chip .dot, :root .co.co-reading .co-read .co-lhead .cx-stchip i { background: #fff !important; }
+@media (max-width: 760px) { :root .co.co-reading .co-read .co-lhead { border-radius: var(--ap-r) !important; } }
+/* the goals sit just under it */
+:root .co.co-reading .co-read #co-top.co-frame.cx-folds { margin-top: 16px !important; }
+/* grey section panels with white cards */
+:root .co.co-reading .co-read :is(.co-recap, .co-check:not(.co-quick)) {
+  background: var(--ap-panel); border: 0 !important; border-radius: var(--ap-r); padding: clamp(24px, 3.4vw, 40px) !important; margin-top: 48px !important;
+}
+:root .co.co-reading .co-read :is(.co-recap, .co-check) :is(.cx-folds, .co-qn > .aq) { background: var(--bg) !important; border-color: transparent !important; box-shadow: 0 1px 2px rgba(0, 0, 0, .04) !important; }
+:root .co.co-reading .co-read .co-check:not(.co-quick) > header { border-bottom: 0 !important; padding-bottom: 0; margin-bottom: 8px; }
+:root .co.co-reading .co-read .co-check .co-checkn { background: var(--bg) !important; border: 0 !important; color: var(--fg) !important; font-weight: 600; }
+:root .co.co-reading .co-read .co-recap .co-recapintro { color: rgba(var(--ink-rgb), .72); }
+:root .co.co-reading .co-read .co-quick { background: none; padding: 0 !important; }
+/* the confidence picker: quieter, a line of small choices */
+:root .co.co-reading .co-read .aq-conf { gap: 6px; font-size: 13px; }
+:root .co.co-reading .co-read .aq-conf label { min-height: 30px !important; padding: 0 12px !important; font-size: 13px !important; background: var(--ap-fill) !important; border: 0 !important; }
+:root .co.co-reading .co-read .aq-conf label:has(input:checked) { background: var(--fg) !important; color: var(--bg) !important; }
+/* the rail: steps as a plain checklist, one button */
+:root .co.co-reading .cx-widget .cx-loop { display: grid !important; grid-template-columns: 1fr 1fr; gap: 2px 10px !important; }
+:root .co.co-reading .cx-widget .cx-step { border: 0 !important; background: none !important; padding: 5px 0 !important; min-height: 0 !important; justify-content: flex-start !important; gap: 8px; }
+:root .co.co-reading .cx-widget .cx-step svg { width: 16px; height: 16px; color: var(--ap-sub); }
+:root .co.co-reading .cx-widget .cx-step:is(.on, .done, [aria-checked="true"]) svg { color: var(--ap-c-ink); }
+:root .co.co-reading .cx-widget .co-railq { margin: 0 0 8px; }
+:root .co.co-reading .cx-widget .co-checkn { background: none !important; padding: 0 !important; color: var(--ap-sub) !important; font-weight: 500; }
+/* "Learn it step by step": a plain row under the header, not a glossy pill */
+:root .co.co-reading .co-read .co-learnstep {
+  display: flex !important; align-items: center; gap: 4px 12px; flex-wrap: wrap; width: 100%; margin: 12px 0 0 !important; padding: 14px 18px !important;
+  background: var(--ap-c-wash) !important; color: var(--fg) !important; border: 0 !important; border-radius: var(--ap-r) !important; box-shadow: none !important;
+  font-weight: 650; text-align: left;
+}
+:root .co.co-reading .co-read .co-learnstep::before, :root .co.co-reading .co-read .co-learnstep::after { content: none !important; display: none !important; }
+:root .co.co-reading .co-read .co-learnstep small { color: var(--ap-sub) !important; font-weight: 500; }
+:root .co.co-reading .co-read .co-learnstep .co-ic { color: var(--ap-c-ink); }
+:root .co.co-reading .co-read .co-learnstep:hover { background: var(--ap-c-wash-2) !important; }
+:root .co.co-reading .co-read .co-learnstep { flex-direction: row !important; justify-content: flex-start !important; }
+:root .co.co-reading .co-read .co-learnstep > * { display: inline !important; margin: 0 !important; }

@@ -38,6 +38,13 @@ function foldLessonPage(page) {
   };
   const group = (cls = "") => { const g = document.createElement("div"); g.className = `lp-folds ${cls}`.trim(); return g; };
   const n = (k, w) => `${k} ${w}${k === 1 ? "" : "s"}`;
+  // the header: kicker, title, answer and the course button on one dark tile
+  const h1 = page.querySelector(":scope > h1");
+  if (h1) {
+    const hero = document.createElement("header"); hero.className = "lp-hero";
+    const parts = [page.querySelector(":scope > .lesson-kicker"), h1, page.querySelector(":scope > .answer"), page.querySelector(":scope > p:has(> .btn)")].filter(Boolean);
+    parts[0].before(hero); hero.append(...parts);
+  }
   // the goals (open) and what to know first (folded)
   const top = page.querySelector(":scope > .co-frame:not(.co-end):not(.co-refs)");
   if (top) {

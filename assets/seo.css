@@ -648,3 +648,24 @@ body:has(article.lesson-page) .g-motifs { display: none !important; }
 .result .rt-days { max-height: 480px; } .result .rt-days ul { margin: 4px 0 8px; padding-left: 18px; } .result .rt-tip { color: var(--mute); font-size: .9em; }
 @media print { .result .rt-days { max-height: none; overflow: visible; } }
 .result table.pq { border-collapse: collapse; margin: 8px 0; font-variant-numeric: tabular-nums; } .result table.pq th, .result table.pq td { border: 1px solid var(--line); padding: 6px 10px; text-align: center; } .result table.pq th { background: var(--panel); }
+
+/* ---------- /lessons/, third pass: a dark header tile, grey panels for the questions (matches course.css) ---------- */
+main.seo .lesson-page { --lp-panel: #f5f5f7; --lp-hero: #111114; }
+:root[data-theme="dark"] main.seo .lesson-page { --lp-panel: #141416; --lp-hero: #1c1c1e; }
+main.seo .lesson-page .lp-hero {
+  margin: 8px 0 0; padding: clamp(28px, 5vw, 48px) clamp(22px, 5vw, 48px) clamp(26px, 4vw, 40px); border-radius: var(--lp-r); color: #fff; overflow: hidden;
+  background: radial-gradient(70% 120% at 100% 0%, color-mix(in srgb, var(--lp-c) 45%, transparent), transparent 62%), var(--lp-hero);
+}
+main.seo .lesson-page .lp-hero :is(h1, .answer) { color: #fff !important; }
+main.seo .lesson-page .lp-hero h1 { margin-top: 10px; }
+main.seo .lesson-page .lp-hero .lesson-kicker { color: #c9c8ff !important; margin: 0; }
+main.seo .lesson-page .lp-hero .answer { opacity: .9; }
+main.seo .lesson-page .lp-hero > p:has(> .btn) { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
+main.seo .lesson-page .lp-hero > p:has(> .btn) small { color: rgba(255, 255, 255, .72); }
+main.seo .lesson-page .lp-hero .btn.btn-primary { background: #fff !important; color: #111114 !important; }
+main.seo .lesson-page .lp-goals { margin-top: 16px !important; }
+/* the questions on grey panels, white cards on them */
+main.seo .lesson-page :is(.lesson-qa, section:has(> .qbank)) { margin-top: 48px; padding: clamp(22px, 4vw, 36px); border-radius: var(--lp-r); background: var(--lp-panel); }
+main.seo .lesson-page :is(.lesson-qa, section:has(> .qbank)) > h2 { margin-top: 0; }
+main.seo .lesson-page :is(.lesson-qa, section:has(> .qbank)) :is(.lp-folds, .qbank > li) { background: var(--bg); border-color: transparent; box-shadow: 0 1px 2px rgba(0, 0, 0, .04); }
+main.seo .lesson-page .lesson-qa > p { color: rgba(var(--ink-rgb), .72); }
