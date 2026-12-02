@@ -118,6 +118,12 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Chi-squared calculator](https://getgradify.com/tools/chi-squared-calculator/): χ², degrees of freedom and the critical value at p = 0.05.
 - [Specific heat capacity calculator (Q = mcΔT)](https://getgradify.com/tools/specific-heat-capacity-calculator/): Leave one of Q, m, c or ΔT blank and it solves for it.
 - [Significant figures calculator](https://getgradify.com/tools/significant-figures-calculator/): Round to any number of significant figures, with standard form.
+- [UCAS points calculator](https://getgradify.com/tools/ucas-points-calculator/): A levels, AS, EPQ, Highers and BTEC to UCAS Tariff points.
+- [Relative formula mass (Mr) calculator](https://getgradify.com/tools/relative-formula-mass-calculator/): Type a formula, get its Mr and each element's share.
+- [Empirical formula calculator](https://getgradify.com/tools/empirical-formula-calculator/): Masses or percentages to the simplest ratio, and the molecular formula.
+- [Chemical equation balancer](https://getgradify.com/tools/chemical-equation-balancer/): Type an equation, get the smallest whole-number balance.
+- [Speed, distance and time calculator](https://getgradify.com/tools/speed-distance-time-calculator/): Give two, get the third, in m/s and km/h.
+- [Ohm's law calculator (V = IR)](https://getgradify.com/tools/ohms-law-calculator/): Voltage, current or resistance, plus power.
 - [Study timer (Pomodoro, 50/10)](https://getgradify.com/tools/study-timer/): Focus timer with brown noise, break ideas and a reflection log.
 - [Shared focus room](https://getgradify.com/tools/focus-room/): A synced 50/10 timer anyone with the link sees.
 - [Exam stress calm reset](https://getgradify.com/tools/calm-reset/): 60 seconds of paced breathing, then one small task.
