@@ -556,3 +556,6 @@ main.seo .feature-shot figcaption { font-size: 13px; color: var(--faint); margin
 .result .rt-days { max-height: 480px; } .result .rt-days ul { margin: 4px 0 8px; padding-left: 18px; } .result .rt-tip { color: var(--mute); font-size: .9em; }
 @media print { .result .rt-days { max-height: none; overflow: visible; } }
 .result table.pq { border-collapse: collapse; margin: 8px 0; font-variant-numeric: tabular-nums; } .result table.pq th, .result table.pq td { border: 1px solid var(--line); padding: 6px 10px; text-align: center; } .result table.pq th { background: var(--panel); }
+dl.cluster-ideas { display: grid; gap: 4px 0; } dl.cluster-ideas dt { font-weight: 650; margin-top: 10px; } dl.cluster-ideas dd { margin: 0; color: var(--mute); }
+ol.cluster-qs > li { margin: 0 0 14px; } ol.cluster-qs p { margin: 0 0 4px; } ol.cluster-qs details summary { cursor: pointer; color: var(--fg); font-weight: 600; min-height: 32px; }
+ul.cluster-check li::marker { content: "☐ "; } .cluster-link { padding: 12px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }

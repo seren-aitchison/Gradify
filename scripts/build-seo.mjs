@@ -26,6 +26,7 @@ import { TOOLS2, tools2Pages } from "./seo/tools2.mjs";
 import { CHECKLISTS, checklistPages } from "./seo/checklists.mjs";
 import { GUIDES2, GROUPS, VS, ALTS, guides2Pages } from "./seo/guides2.mjs";
 import { hubPages, feedXml, CHANGES } from "./seo/hubs.mjs";
+import { clusterPages } from "./seo/clusters.mjs";
 import { registry, applySeo } from "./seo/registry.mjs";
 import { featurePages, FEATURE_PAGES } from "./seo/features.mjs";
 import { FEATURES, featureSlug } from "../kit/data/features.js";
@@ -51,7 +52,7 @@ function siteMapPage(pages, courses) {
     <h2>Study guides</h2>${list([...GUIDES.map((g) => [`guides/${g.slug}/`, g.h1]), ...GUIDES2.map((g) => [`guides/${g.slug}/`, g.h1])])}
     <h2>Concept comparisons</h2>${list(VS.map(([s, a, b]) => [`vs/${s}/`, `${a} vs ${b}`]))}
     <h2>Comparisons</h2>${list([...COMPARE.map((c) => [`compare/${c.slug}/`, c.name]), ...ALTS.map((c) => [`compare/${c.slug}/`, c.name])])}
-    <h2>Practice and exams</h2>${list([["subjects/", "All subjects"], ["exam-prep/", "Exam preparation"], ["questions/", "Practice questions"], ["exam-traps/", "Exam traps"], ["exam-boards/", "Exam boards and qualifications"], ["terms/", "Key terms A to Z"], ["research/", "Research: common mistakes across subjects"], ["creategradify/briefs/", "Design briefs"], ["changelog/", "What's new"]])}
+    <h2>Practice and exams</h2>${list([["subjects/", "All subjects"], ["revision/", "Revision topics"], ["exam-prep/", "Exam preparation"], ["questions/", "Practice questions"], ["exam-traps/", "Exam traps"], ["exam-boards/", "Exam boards and qualifications"], ["terms/", "Key terms A to Z"], ["research/", "Research: common mistakes across subjects"], ["creategradify/briefs/", "Design briefs"], ["changelog/", "What's new"]])}
     <h2>Glossary</h2>${list(TERMS.map(([s, n]) => [`glossary/${s}/`, n]))}
     <h2>Templates</h2>${list(TEMPLATES.map(([s, n]) => [`templates/${s}/`, n]))}
     <h2>Topics by subject</h2>${list(courses.map((p) => [p.path.replace(/index\.html$/, ""), p.title.replace(/ Revision( Notes)?\b.*$/, "")]))}
@@ -105,6 +106,7 @@ ${l("topics/", "Revision topics", `every unit of ${courses.length} free courses 
 ${l("questions/", "Practice questions", "multiple-choice questions with answers and explanations, by subject")}
 ${l("subjects/", "All subjects", "every course with its notes, questions, exam traps, study plans and coverage")}
 ${l("exam-prep/", "Exam preparation", "planners, guides, technique and practice in the order you need them")}
+${l("revision/", "Revision topics", "calculators, formulae, common mistakes and practice questions, topic by topic")}
 ${l("exam-traps/", "Exam traps", "the common mistakes in each subject")}
 ${l("exam-boards/", "Exam boards and qualifications", "which qualifications the courses serve, and how strong each claim is")}
 ${l("terms/", "Key terms A to Z", "plain-English definitions, and how meanings change between subjects")}
@@ -228,7 +230,7 @@ ${pick(/^terms\/[^/]+\/index\.html$/).map(([p, h]) => `- ${text(h.match(/<p clas
 export async function outputs() {
   const prog = await programmaticPages();
   const lessons = await lessonPages();
-  const specs = [...lessons, ...featurePages(), ...hubPages(), ...toolPages(), ...tools2Pages(), ...landingPages(), ...checklistPages(), ...guidePages(), ...guides2Pages(), ...comparePages(), ...glossaryPages(), ...templatePages(), ...aboutPages(), ...prog];
+  const specs = [...lessons, ...featurePages(), ...hubPages(), ...clusterPages(), ...toolPages(), ...tools2Pages(), ...landingPages(), ...checklistPages(), ...guidePages(), ...guides2Pages(), ...comparePages(), ...glossaryPages(), ...templatePages(), ...aboutPages(), ...prog];
   const files = new Map(specs.map((s) => [s.path, s.raw ? s.html : page(s)]));
   const courses = prog.filter((p) => /^topics\/[^/]+\/index\.html$/.test(p.path));
   files.set("site-map.html", siteMapPage(specs, courses));

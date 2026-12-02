@@ -2,6 +2,7 @@
 // answers first (what it does, three steps, who it's for), then the tool, a worked example you can load into it, a
 // short FAQ and the tools that usually come next. The tool's code: assets/tools-plan.js or assets/tools-write.js
 // (data-mod), run by assets/seo.js, which adds Try an example, Reset, Copy summary, Share link, Print and Embed.
+import { clusterOfTool } from "./clusters.mjs";
 import { faq, related, esc } from "./shell.mjs";
 import { toolExtraHtml, seriesNav } from "./links.mjs";
 
@@ -461,7 +462,7 @@ export function toolPage(t, all) {
       <noscript><p>This tool runs in your browser and needs JavaScript. The worked example below shows the method.</p></noscript>
     </div>
     <h2>Worked example</h2><p>${t.worked}</p>${t.example ? '<p class="no-print"><button type="button" class="mini" data-load-example>Load this example into the tool</button></p>' : ""}
-    ${toolExtraHtml(t.slug)}
+    ${toolExtraHtml(t.slug)}${(() => { const c = clusterOfTool(t.slug); return c ? `<p class="cluster-link"><b>Revising this topic?</b> <a href="/revision/${c.slug}/" data-cta="tool-cluster">${esc(c.h1)}</a>: the key formulae, common mistakes and ${c.questions.length} practice questions with answers.</p>` : ""; })()}
     <h2>Who it's for</h2><p>${esc(t.best)}. Free, no account, and nothing you type leaves your browser: it's saved on this device so it's here next time.</p>
     ${seriesNav(`tools/${t.slug}/`)}${f.html}${related("What to use next", [...nextLinks.map(([h, l]) => [h, l, ""]), ...sameCat].slice(0, 6))}
     <p class="hub-back"><a href="/tools/">← All free study tools</a></p>`,
