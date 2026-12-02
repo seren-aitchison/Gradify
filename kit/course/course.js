@@ -1344,16 +1344,18 @@ export function mountCourse(root, cfg) {
   // Less open at once: the goals, the recap and everything after the questions become grouped accordions (one
   // hairline list, like the homepage's Questions). Nothing is removed, the ids the rail and jumps use stay, and a jump
   // into a folded row opens it (kit/ui/motion.js jumpTo).
-  const foldRow = (d, title, sub = "") => {
+  // each row's title is a real heading at its place in the outline (h2 for the goals, h3 at the end, h4 in the recap),
+  // so the page's headings still step down one level at a time (axe heading-order; scripts/a11y/learn.cjs)
+  const foldRow = (d, title, sub = "", level = 3) => {
     d.classList.add("cx-fold");
     const s = d.querySelector(":scope > summary") || d.insertBefore(document.createElement("summary"), d.firstChild);
-    s.innerHTML = `<span class="cx-foldt"><b>${esc(title)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</span><span class="cx-chev" aria-hidden="true">${ic("right")}</span>`;
+    s.innerHTML = `<span class="cx-foldt"><h${level} class="cx-foldh">${esc(title)}</h${level}>${sub ? `<small>${esc(sub)}</small>` : ""}</span><span class="cx-chev" aria-hidden="true">${ic("right")}</span>`;
     return d;
   };
-  const newFold = (title, sub, nodes, open = false) => {
+  const newFold = (title, sub, nodes, open = false, level = 3) => {
     const d = document.createElement("details"); d.open = open;
     const b = document.createElement("div"); b.className = "cx-accbody"; b.append(...nodes);
-    d.append(b); return foldRow(d, title, sub);
+    d.append(b); return foldRow(d, title, sub, level);
   };
   const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
   function foldLesson(main) {
@@ -1364,7 +1366,7 @@ export function mountCourse(root, cfg) {
       [...top.querySelectorAll(":scope > section")].forEach((s, k) => {
         const h = s.querySelector(":scope > h2, :scope > h3"), title = h?.textContent.trim() || "Before you start"; h?.remove();
         const n = s.querySelectorAll("li").length;
-        s.replaceWith(newFold(title, k ? plural(n, "thing") + " to know first" : plural(n, "goal"), [...s.childNodes], k === 0));
+        s.replaceWith(newFold(title, k ? plural(n, "thing") + " to know first" : plural(n, "goal"), [...s.childNodes], k === 0, 2));
       });
     }
     // Recap: each covered card is a row, then the summary and key terms in full
@@ -1374,12 +1376,12 @@ export function mountCourse(root, cfg) {
       const SUB = { "Key terms": "Cover the meanings, then reveal", Summary: "Finish each line from memory", "Test yourself": "Answer in your head first" };
       recap.querySelectorAll(":scope > .gd").forEach((fig) => {
         const kind = fig.querySelector(".gd-kind")?.textContent.trim() || "Recall", n = fig.querySelectorAll(".gd-a").length;
-        g.append(newFold(kind, [SUB[kind], n ? `${n} to reveal` : ""].filter(Boolean).join(" · "), [fig]));
+        g.append(newFold(kind, [SUB[kind], n ? `${n} to reveal` : ""].filter(Boolean).join(" · "), [fig], false, 4));
       });
       const end = recap.querySelector(":scope > .co-end");
       if (end) {
         const names = [...end.querySelectorAll(":scope > section > h3")].map((h) => h.textContent.trim());
-        g.append(newFold(names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1).toLowerCase()}` : names[0] || "Summary", "Everything, uncovered", [end]));
+        g.append(newFold(names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1).toLowerCase()}` : names[0] || "Summary", "Everything, uncovered", [end], false, 4));
       }
       if (g.children.length) (recap.querySelector(".co-recapintro") || recap.querySelector(".co-part")).after(g);
     }
