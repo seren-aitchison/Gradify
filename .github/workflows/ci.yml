@@ -209,6 +209,11 @@ jobs:
       - name: Assemble the site from the allowlist
         run: node scripts/build-site.mjs "$RUNNER_TEMP/site"
 
+      # the student library's approved packs (docs/LIBRARY.md): read with the public key, which row-level security
+      # limits to approved content; if Supabase can't be reached the repository's library index is published as it is
+      - name: Library pages from approved packs
+        run: node scripts/build-library.mjs "$RUNNER_TEMP/site"
+
       # which commit this build is, so the step after the deploy can check the live site really serves it
       - name: Stamp the build
         run: echo "${{ github.sha }}" > "$RUNNER_TEMP/site/build.txt"
