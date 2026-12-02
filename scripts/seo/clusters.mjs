@@ -15,7 +15,7 @@ export const CLUSTERS = [
   {
     slug: "quantitative-chemistry", course: "chemistry", subject: "Chemistry",
     title: "Quantitative Chemistry Revision: Moles, Yield and Questions", h1: "Quantitative chemistry revision",
-    description: "Quantitative chemistry made clear: moles, Mr, concentration, reacting masses, yield and atom economy, with free calculators, worked examples and practice questions.",
+    description: "Moles, Mr, concentration, reacting masses, yield and atom economy: free calculators, a worked example, common mistakes and practice questions.",
     answer: "Quantitative chemistry is the maths of chemistry: working out how much of a substance you have (moles), how much reacts and forms (reacting masses), how concentrated a solution is, and how efficient a reaction is (percentage yield and atom economy). Almost every calculation goes through moles: moles = mass ÷ Mr.",
     tools: [["relative-formula-mass-calculator", "Relative formula mass (Mr)"], ["moles-calculator", "Moles and gas volumes"], ["chemical-equation-balancer", "Balance an equation"], ["molarity-calculator", "Concentration"], ["titration-calculator", "Titration"], ["dilution-calculator", "Dilution"], ["percentage-yield-calculator", "Percentage yield"], ["atom-economy-calculator", "Atom economy"], ["empirical-formula-calculator", "Empirical formula"]],
     lessons: ["u01-11", "u01-12", "u01-13", "u01-14", "u01-15", "u01-16", "u01-17", "u01-18", "u01-19", "u01-20", "u01-21", "u09-14"],
@@ -43,7 +43,7 @@ export const CLUSTERS = [
   {
     slug: "genetic-crosses", course: "biology", subject: "Biology",
     title: "Genetic Crosses and Inheritance: Punnett Squares Explained", h1: "Genetic crosses and inheritance",
-    description: "Genetic crosses explained: alleles, genotypes, Punnett squares, 3 : 1 and 9 : 3 : 3 : 1 ratios, codominance and sex linkage, with free calculators and practice questions.",
+    description: "Alleles, Punnett squares, 3 : 1 and 9 : 3 : 3 : 1 ratios, codominance and sex linkage: free calculators, worked examples and practice questions.",
     answer: "A genetic cross predicts the offspring of two parents. Write each parent's gametes, combine them in a Punnett square, then count the genotypes and phenotypes. Two heterozygous parents (Aa × Aa) give a 3 : 1 ratio of dominant to recessive phenotypes; a dihybrid cross of two double heterozygotes (AaBb × AaBb) gives 9 : 3 : 3 : 1.",
     tools: [["punnett-square-calculator", "Punnett squares"], ["chi-squared-calculator", "Chi-squared test"], ["hardy-weinberg-calculator", "Hardy–Weinberg"]],
     lessons: ["u04-06", "u04-20", "u04-21", "u04-22", "u04-23", "u04-24", "u04-25", "u04-26", "u04-27", "u04-30"],
@@ -70,7 +70,7 @@ export const CLUSTERS = [
   {
     slug: "ecology-sampling", course: "ecology", subject: "Ecology",
     title: "Ecology Sampling and Biodiversity: Methods and Calculations", h1: "Ecology sampling and biodiversity calculations",
-    description: "Ecology fieldwork made simple: quadrats, transects, mark-release-recapture and Simpson's diversity index, with free calculators, worked examples and practice questions.",
+    description: "Quadrats, transects, mark-release-recapture and Simpson's diversity index: free calculators, a worked example and practice questions.",
     answer: "Ecologists can't count every organism, so they sample: quadrats placed at random coordinates to estimate how many plants live in an area, transects to see how a distribution changes along a gradient, and mark-release-recapture to estimate the size of a population of animals. Diversity indices such as Simpson's combine how many species there are with how evenly individuals are spread between them.",
     tools: [["lincoln-index-calculator", "Mark-release-recapture"], ["simpsons-diversity-index-calculator", "Simpson's diversity index"], ["standard-deviation-calculator", "Standard deviation"], ["chi-squared-calculator", "Chi-squared test"]],
     lessons: ["u02-02", "u02-04", "u06-01", "u06-02", "u06-13", "u09-06", "u09-07", "u09-08", "u09-09", "u09-10"],
@@ -94,7 +94,7 @@ export const CLUSTERS = [
   {
     slug: "physics-calculations", course: "physics", subject: "Physics",
     title: "Physics Calculations: Speed, Ohm's Law and Power Practice", h1: "Physics calculations: motion and electricity",
-    description: "Physics equations made simple: speed, acceleration, V = IR, charge, power and energy, series and parallel resistance, with free calculators and practice questions.",
+    description: "Speed, acceleration, V = IR, charge, power, energy and resistance in circuits: free calculators, worked examples and practice questions.",
     answer: "Most motion and electricity questions use a handful of equations: speed = distance ÷ time, acceleration = change in velocity ÷ time, V = IR, Q = It, P = VI and E = Pt. The marks are usually lost on units, not the physics: convert km to m, minutes to seconds and mA to A before you substitute.",
     tools: [["speed-distance-time-calculator", "Speed, distance and time"], ["ohms-law-calculator", "Ohm's law and power"], ["specific-heat-capacity-calculator", "Specific heat capacity"], ["unit-converter", "Unit converter"], ["significant-figures-calculator", "Significant figures"]],
     lessons: ["u04-01", "u04-02", "u04-03", "u04-21", "u15-09", "u16-01", "u16-02", "u16-03", "u16-05", "u16-09"],
