@@ -193,6 +193,7 @@ const PREP = [
   ["Practise by subject", "Free questions with answers, and the mistakes examiners see most.", [
     ["questions/", "Practice questions", "with answers, by subject"],
     ["exam-traps/", "Common exam mistakes", "by subject"],
+    ["revision/", "Topic revision hubs", "calculators, formulae, mistakes and practice questions"],
     ["topics/", "Revision topics", "flashcards and quizzes for every topic"],
     ["study-plan/", "Study plans", "week by week, by course"]]],
   ["After the exam", "Learn from the result and plan what's next.", [

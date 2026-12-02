@@ -1,3 +1,4 @@
+import { CLUSTERS } from "./clusters.mjs";
 import { actionCard } from "../../kit/core/action-card.js";
 // Pages generated from Gradify's own courses, so every unit of every live course has a crawlable page:
 //   topics/<course>/<unit>/      a unit's lessons, key terms and five sample flashcards, straight from its notes
@@ -205,6 +206,7 @@ function subjectExtras(c) {
   return `<h2>How closely it matches your qualification</h2><ul class="coverage">${covHtml}</ul><p class="small">Always check your own specification. <a href="/exam-boards/">How Gradify labels coverage</a>.</p>
     <h2>Practise and check</h2><ul class="cards">${practise.map(([u, n, d]) => `<li><a href="/${u}">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul>
     ${keyTerms.length ? `<h2>Key ${esc(c.name)} terms</h2><ul class="cards">${keyTerms.map((e) => `<li><a href="/terms/${e.slug}/">${esc(titleCase(e.name))}</a></li>`).join("")}</ul><p><a href="/terms/">Every key term A to Z</a></p>` : ""}
+    ${CLUSTERS.some((x) => x.course === c.slug) ? `<h2>${esc(c.name)} revision topics</h2><ul class="cards">${CLUSTERS.filter((x) => x.course === c.slug).map((x) => `<li><a href="/revision/${x.slug}/">${esc(x.h1)}</a><span>calculators, formulae and ${x.questions.length} practice questions</span></li>`).join("")}</ul>` : ""}
     ${SUBJECT_TOOLS[c.slug] ? `<h2>Free ${esc(c.name)} calculators</h2><ul class="cards">${SUBJECT_TOOLS[c.slug].map(([t, n]) => `<li><a href="/tools/${t}/">${esc(n)}</a></li>`).join("")}</ul>` : ""}
     <h2>Exam preparation</h2><ul class="cards"><li><a href="/exam-prep/">Exam preparation</a><span>planners, technique and practice in order</span></li><li><a href="/guides/command-words/">Command words</a><span>what state, explain and evaluate want</span></li><li><a href="/guides/active-recall/">Active recall</a><span>the revision method that works</span></li></ul>`;
 }
