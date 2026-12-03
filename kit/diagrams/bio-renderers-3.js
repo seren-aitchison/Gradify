@@ -128,11 +128,19 @@ function axonemeDraw(spec, W, narrow) {
   // labels, with leader lines, kept clear of the drawing
   const lab = (tx, ty, sx, sy, t, c = col("ink"), anchor = "start") => line(sx, sy, tx + (anchor === "start" ? -6 : 6), ty, { stroke: col("line"), w: 1.2 }) + `<circle cx="${f1(sx)}" cy="${f1(sy)}" r="2.6" fill="${col("ink")}"/>` + text(tx, ty, t, { size: fs, weight: 650, anchor, fill: c, halo: true });
   if (narrow) {
+    // on a phone the labels don't fit beside the drawing: numbered markers on the drawing and a numbered key, so the
+    // key never relies on colour alone
+    const badge = (x, y, n) => `<circle cx="${f1(x)}" cy="${f1(y)}" r="10" fill="${col("ink")}"/>` + text(x, y + 0.5, String(n), { size: 12, weight: 800, fill: "#fff" });
+    const p1 = pts[1], p2 = pts[2], ma = 2.4;
+    s += badge(p1.x - Math.cos(p1.a) * mr * 2.6, p1.y - Math.sin(p1.a) * mr * 2.6, 1);   // inside the ring, by its pair
+    s += badge(p2.armx - mr * 1.2, p2.army + mr * 0.2, 2);
+    s += badge(cx, cy - cr * 2.6, 3);
+    s += badge(cx + (R + mr * 2.6) * Math.cos(ma), cy + (R + mr * 2.6) * Math.sin(ma), 4);
     const yb = cy + R + mr * 2.6 + 30;
     const rows = [[L.pair, col("a1")], [L.dynein, col("a2")], [L.central, col("a3")], [L.membrane, col("ink")]];
-    rows.forEach(([t, c], i) => { s += `<rect x="18" y="${f1(yb + i * 24 - 7)}" width="14" height="14" rx="4" fill="${c}" fill-opacity=".85"/>` + text(40, yb + i * 24, t, { size: fs, anchor: "start" }); });
+    rows.forEach(([t, c], i) => { const y = yb + i * 26; s += badge(28, y, i + 1) + `<rect x="46" y="${f1(y - 6)}" width="12" height="12" rx="3" fill="${c}" fill-opacity=".85"/>` + text(66, y, t, { size: fs, anchor: "start" }); });
     s += text(W / 2, 20, spec.pattern, { size: fs + 6, weight: 800 });
-    return { H: yb + rows.length * 24 + 4, s };
+    return { H: yb + rows.length * 26 + 4, s };
   }
   const rx = W * 0.7, p1 = pts[1], p2 = pts[2];
   s += lab(rx, cy - R + 6, p1.x + mr * 1.2, p1.y - mr * 0.6, L.pair, col("a1"));
@@ -185,12 +193,13 @@ function breakdownDraw(spec, W, narrow) {
     s += text(mx + Math.cos(a) * 40, my + Math.sin(a) * 40, "H^{+}", { size: fs, weight: 700, fill: col("a3") });
   }
   s += text(lx, ly - r - 34, Ly.pump, { size: fs - 1.5, fill: col("soft") });
-  // what arrives to be digested
-  Ly.routes.forEach((ro, i) => {
+  // what arrives to be digested (left out where the lesson lists it beside the diagram: "showRoutes": false)
+  const routes = Ly.showRoutes === false ? [] : Ly.routes;
+  routes.forEach((ro, i) => {
     const yy = ly + r + 30 + i * (fs + 10);
     s += text(lx, yy, `${ro.process}: ${ro.label}`, { size: fs - 1, anchor: "middle", fill: col("ink") });
   });
-  s += text(lx, ly + r + 30 + Ly.routes.length * (fs + 10) + 4, `cytosol around it: about pH ${spec.cytosol.ph}`, { size: fs - 1.5, fill: col("soft") });
+  s += text(lx, ly + r + 30 + routes.length * (fs + 10) + 4, `cytosol around it: about pH ${spec.cytosol.ph}`, { size: fs - 1.5, fill: col("soft") });
   // ---- peroxisome
   s += text(px, py - r - 58, P.name, { size: fs + 4, weight: 800 });
   s += blob(px, py, r, col("a4"));
@@ -202,7 +211,7 @@ function breakdownDraw(spec, W, narrow) {
   s += text(px, py + r + 26, `${P.catalase.name}: ${P.product} → ${P.catalase.products.join(" + ")}`, { size: fs - 0.5, weight: 650 });
   s += text(px, py - r - 34, "oxidises fatty acids, detoxifies", { size: fs - 1.5, fill: col("soft") });
   if (!narrow) s += line(W / 2, 30, W / 2, ly + r + 80, { stroke: col("grid"), w: 1.2 });
-  const H = narrow ? py + r + 44 : ly + r + 30 + Ly.routes.length * (fs + 10) + 24;
+  const H = narrow ? py + r + 44 : ly + r + 30 + routes.length * (fs + 10) + 24;
   return { H, s };
 }
 function breakdownChecks(spec, lessonText = "") {

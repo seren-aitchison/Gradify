@@ -6,7 +6,7 @@
  "lesson": "Lysosomes and peroxisomes",
  "title": "Lysosomes and peroxisomes",
  "caption": "A lysosome digests with hydrolytic enzymes kept at about pH 4.5–5 by proton pumps; a peroxisome oxidises fatty acids, and catalase turns the hydrogen peroxide this makes into water and oxygen.",
- "alt": "Two small membrane-bound organelles side by side. Left, a lysosome with hydrolytic enzymes inside, proton pumps pushing H+ in and pH 4.5–5 marked, with phagocytosis and autophagy listed below. Right, a peroxisome with oxidative enzymes, fatty acids turning into hydrogen peroxide, and catalase converting it to water and oxygen.",
+ "alt": "Two small membrane-bound organelles side by side. Left, a lysosome with hydrolytic enzymes inside, proton pumps pushing H+ in and pH 4.5–5 marked, more acid than the cytosol around it at about pH 7. Right, a peroxisome with oxidative enzymes, fatty acids turning into hydrogen peroxide, and catalase converting it to water and oxygen.",
  "description": [
   "The lysosome is a vesicle of hydrolytic enzymes.",
   "Proton pumps in its membrane push hydrogen ions in, keeping the inside at about pH 4.5–5, more acid than the neutral cytosol around it.",
@@ -20,16 +20,31 @@
   "enzymes": "hydrolytic enzymes",
   "pump": "proton pumps keep it acid",
   "routes": [
-   { "process": "Phagocytosis", "label": "engulfed bacteria" },
-   { "process": "Autophagy", "label": "worn-out organelles" }
-  ]
+   {
+    "process": "Phagocytosis",
+    "label": "engulfed bacteria"
+   },
+   {
+    "process": "Autophagy",
+    "label": "worn-out organelles"
+   }
+  ],
+  "showRoutes": false
  },
- "cytosol": { "ph": 7 },
+ "cytosol": {
+  "ph": 7
+ },
  "peroxisome": {
   "name": "Peroxisome",
   "enzymes": "oxidative enzymes",
   "substrates": "fatty acids",
   "product": "hydrogen peroxide",
-  "catalase": { "name": "catalase", "products": ["water", "oxygen"] }
+  "catalase": {
+   "name": "catalase",
+   "products": [
+    "water",
+    "oxygen"
+   ]
+  }
  }
 }
