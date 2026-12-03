@@ -7,7 +7,6 @@
 //
 // The diagram is the lesson's own drawn diagram when the section has one (kit/diagrams, placed by D: lines).
 // Otherwise it is drawn here from the section's own words, never anything the text doesn't say:
-//   hub       a list of "**Term**: meaning": the heading at the centre, a branch to each term (the list becomes cards)
 //   layers    a paragraph naming three or more key terms in bold: an exploded stack, one plate per term
 //   venn      a section headed "X and Y" that says what both share: two overlapping circles
 //   timeline  two or more dates: each year on a line, with what happened
@@ -52,24 +51,6 @@ const svg = (w, h, body, label, cls) => `<svg class="ll-svg ${cls}" viewBox="0 0
 const pair = (wide, narrow) => wide + narrow;   // CSS shows one: .ll-w above 640px, .ll-n below
 const arrowDef = (id) => `<defs><marker id="${id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 9 5 1 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>`;
 let uid = 0;
-
-// hub: the heading at the centre, a branch to each term
-function hubSvg(center, terms) {
-  const ts = terms.slice(0, 6), n = ts.length, lbl = `Concept map: ${center}, with ${ts.join(", ")}`;
-  const W = 720, H = 320, cx = W / 2, cy = H / 2;
-  let wide = `<circle cx="${cx}" cy="${cy}" r="70" class="ll-core"/>${T(cx, cy, center, { w: 12, size: 17, weight: 700, cls: "ll-on" })}`;
-  ts.forEach((t, i) => {
-    const a = -Math.PI / 2 + (i * 2 * Math.PI) / n, nx = cx + Math.cos(a) * 255, ny = cy + Math.sin(a) * 112, c = PAL[i % PAL.length];
-    const ex = cx + Math.cos(a) * 72, ey = cy + Math.sin(a) * 72;
-    wide += `<line x1="${ex.toFixed(1)}" y1="${ey.toFixed(1)}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="${c}" stroke-width="2" stroke-opacity=".55"/>`;
-    wide += `<rect x="${(nx - 88).toFixed(1)}" y="${(ny - 28).toFixed(1)}" width="176" height="56" rx="12" class="ll-bg"/><rect x="${(nx - 88).toFixed(1)}" y="${(ny - 28).toFixed(1)}" width="176" height="56" rx="12" fill="${c}" fill-opacity=".12" stroke="${c}" stroke-width="1.5"/><circle cx="${(nx - 70).toFixed(1)}" cy="${ny.toFixed(1)}" r="5" fill="${c}"/>`;
-    wide += T(nx + 8, ny, t, { w: 16, max: 2, size: 15.5, weight: 650 });
-  });
-  const NH = 120 + n * 62;
-  let nar = `<circle cx="70" cy="62" r="50" class="ll-core"/>${T(70, 62, center, { w: 10, size: 13, weight: 700, cls: "ll-on" })}<line x1="70" y1="112" x2="70" y2="${100 + n * 62}" stroke="currentColor" stroke-opacity=".2" stroke-width="2"/>`;
-  ts.forEach((t, i) => { const y = 140 + i * 62, c = PAL[i % PAL.length]; nar += `<line x1="70" y1="${y}" x2="112" y2="${y}" stroke="${c}" stroke-width="2"/><rect x="112" y="${y - 24}" width="236" height="48" rx="11" fill="${c}" fill-opacity=".12" stroke="${c}" stroke-width="1.5"/>${T(230, y, t, { w: 24, max: 2, size: 15, weight: 650 })}`; });
-  return pair(svg(W, H, wide, lbl, "ll-w"), svg(360, NH, nar, lbl, "ll-n"));
-}
 
 // layers: an exploded stack of plates, one per key term, labels to the right
 function layersSvg(terms) {
@@ -190,8 +171,8 @@ const num = (s) => Number(String(s).replace(/,/g, ""));
 /** The diagram a section's own words support, or null. Exported for tests. */
 export function drawFor(title, { paras = [], lists = [] } = {}) {
   const text = paras.map((p) => p.textContent).join(" "), ss = sentences(text);
-  const termList = lists.find((l) => l.matches("ul") && l.children.length >= 3 && l.children.length <= 6 && termItems(l));
-  if (termList) return { kind: "hub", html: hubSvg(title, termItems(termList).map((x) => x.term)) };
+  // (a list of terms becomes cards, not also a concept map: a map of the same terms round the heading told the reader
+  // nothing the cards don't; a section gets a figure only from what the list doesn't already show)
   const boldP = paras.find((p) => boldTerms(p).length >= 3);
   if (boldP) return { kind: "layers", html: layersSvg(boldTerms(boldP)) };
   const vs = title.match(/^(.{2,30}?) (?:and|vs\.?|versus) (.{2,30})$/i), bothS = ss.find((s) => /^Both\b/i.test(s));
@@ -212,7 +193,7 @@ export function drawFor(title, { paras = [], lists = [] } = {}) {
   if (ss.length >= 4) return { kind: "flow", html: flowSvg(ss.map((s) => gist(s, 80))) };
   return null;
 }
-const KIND_NAME = { hub: "Concept map", layers: "Layers", venn: "Compared", timeline: "Timeline", scale: "To scale", share: "Proportion", flow: "How it fits together" };
+const KIND_NAME = { layers: "Layers", venn: "Compared", timeline: "Timeline", scale: "To scale", share: "Proportion", flow: "How it fits together" };
 
 
 // ---------- more bullet points: a long paragraph as a lead sentence and a list ----------

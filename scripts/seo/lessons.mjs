@@ -65,7 +65,6 @@ const INTERROGATIVE = /^(what|why|how|which|when|where|who|whose|is|are|does|do|
 /** the questions a lesson answers, worded as a student would ask them, each with its answer from the lesson itself:
  *  every flashcard phrased as a question, "What is …?" for each key term, and for law, what happened in each case and
  *  the principle it stands for. Questions shown in "Check your understanding" aren't repeated. */
-const PLURAL = /[^su]s$/i, IRREGULAR = new Set(["mitochondria", "bacteria", "criteria", "phenomena", "data", "media", "cilia", "flagella", "fungi", "nuclei", "stimuli"]);
 /** "Golgi apparatus" stays capitalised (the lesson writes "the Golgi" mid-sentence); "Nucleus" becomes "nucleus" */
 function lowerUnlessProper(name, L) {
   const first = name.split(/\s+/)[0];
@@ -85,13 +84,8 @@ export function questionsFor(L, skip = new Set()) {
   }
   for (const [t, d] of L.terms) if (!L.authorities.some((c) => caseName(c.name) === plain(t))) add(`What does “${lowerUnlessProper(plain(t), L)}” mean?`, d);
   for (const [q, a] of L.cards) if (INTERROGATIVE.test(plain(q)) && !/^Case card:|^Which case is authority/.test(plain(q))) add(q.trim(), a);
-  // a named part described in a list ("**Lysosomes**: digest worn-out parts…"): "What are lysosomes?"
-  for (const b of L.blocks.filter((x) => x.t === "ul")) for (const item of b.items || []) {
-    const m = String(item).match(/^\*\*([^*]{2,60})\*\*:\s*(.{20,})$/); if (!m) continue;
-    const name = plain(m[1]); if (name.split(/\s+/).length > 6 || /(al|ive|ing|ed|ly)$/i.test(name)) continue;
-    const n = lowerUnlessProper(name, L), many = PLURAL.test(name) || IRREGULAR.has(name.toLowerCase());
-    add(many ? `What are ${n}?` : `What is the ${n}?`, item);
-  }
+  // (no questions are made from list items: "**X**: …" can't tell a part from a process, a verb or a fragment, and gave
+  // "What are phagocytosis?", "What is the against?". Every question here is written in the notes: terms, cards, checks.)
   // check questions not already on the page, with the right answer and why
   for (const m of L.mcq) if (INTERROGATIVE.test(plain(m.q))) add(m.q.trim(), `**${m.right}.** ${m.why || ""}`.trim());
   return out;

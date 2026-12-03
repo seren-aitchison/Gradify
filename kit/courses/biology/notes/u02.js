@@ -510,7 +510,7 @@ D: bio-lysosome-peroxisome
 H: When they fail
 P: In **lysosomal storage disorders**, one enzyme is missing and its substrate accumulates. In Tay–Sachs disease, lack of hexosaminidase A lets a lipid (GM2 ganglioside) build up in nerve cells. In Zellweger syndrome, peroxisomes fail to form properly, with severe effects on the brain and liver.
 K: Lysosomes digest with acid hydrolases; peroxisomes oxidise fatty acids and destroy hydrogen peroxide with catalase.
-!: Thinking lysosomes are found only in animal cells that eat bacteria. All animal cells use lysosomes for recycling; plant vacuoles do a similar job.
+!: Thinking lysosomes are found only in animal cells that eat bacteria. Nearly all animal cells use lysosomes for recycling (mature red blood cells, which lose their organelles, have none); plant vacuoles do a similar job.
 T: Lysosome | A membrane-bound vesicle of acid hydrolase enzymes that digests materials in the cell
 T: Autophagy | The digestion of a cell's own worn-out components by lysosomes
 T: Catalase | An enzyme in peroxisomes that breaks down hydrogen peroxide into water and oxygen
