@@ -2,7 +2,7 @@
 // kit/styles/base.css in each page's <head>, so the theme is set before the first paint and a page never flashes the
 // wrong colours.
 //
-//   localStorage "gradify.theme" = "system" (the default: follow the device) | "light" | "dark"
+//   localStorage "gradify.theme" = "light" (the default) | "dark" | "system" (follow the device)
 //   <html data-theme="dark|light">  the resolved theme; the colours are tokens in kit/styles/base.css
 //
 // It's a choice for this device, like the device's own appearance setting, so it isn't synced to the account.
@@ -10,8 +10,8 @@
 (function () {
   var KEY = "gradify.theme", root = document.documentElement;
   var media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
-  // until someone chooses, follow the device: a phone set to light (most are, by day) gets light mode first
-  function choice() { try { var v = localStorage.getItem(KEY); return v === "light" || v === "dark" ? v : "system"; } catch (e) { return "system"; } }
+  // light until someone chooses otherwise: dark, or "Match my device" in Settings
+  function choice() { try { var v = localStorage.getItem(KEY); return v === "dark" || v === "system" ? v : "light"; } catch (e) { return "light"; } }
   function resolved(c) { return c === "system" ? (media && media.matches ? "light" : "dark") : c; }
   function apply() {
     var t = resolved(choice());
