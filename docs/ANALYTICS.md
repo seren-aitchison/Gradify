@@ -93,6 +93,9 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `revision_lesson_click` / `revision_tool_click` | a lesson or calculator opened from a hub | `topic` |
 | `revision_question_reveal` | a practice question's answer opened on a hub | `topic`, `question` (its number) |
 | `revision_flashcards_start` / `revision_plan_start` | "Make my flashcards" / "Plan my revision" on a hub | `topic` |
+| `referral_click` | `kit/core/attribution.js`, a page opened from someone's invite link (`?ref=`) | `page` |
+| `referral_link_share` / `referral_link_copy` | the invite link shared or copied (`#/invite`, the share panel) | `where` |
+| `referral_signup` | `kit/data/referrals.js`, a new account recorded its friend's invite (server-side, once) | |
 | `sign_up` / `login` | `kit/data/store.js`, once, on return from an email link or Google | `method` |
 | `begin_checkout` | `kit/data/billing.js` | `plan`, `billing_interval`, `currency` |
 | `purchase` | `pricing.html`, once per tab after Stripe returns | `plan`, `value` (monthly price, GBP), `currency` |

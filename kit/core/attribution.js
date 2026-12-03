@@ -37,8 +37,23 @@ export function touchFrom(loc = globalThis.location, doc = globalThis.document) 
   return t;
 }
 
+// a friend's invite code (?ref=, kit/data/referrals.js) is kept on its own, latest link first, for 30 days: someone who
+// visited before may still join through a friend. The account claims it after sign-up (claim_referral, server-side).
+const REF = "gradify.ref";
+export const refCode = (v) => (/^[a-z0-9]{8}$/i.test(String(v || "")) ? String(v).toLowerCase() : null);
+export function readReferral(now = Date.now()) {
+  try { const r = JSON.parse(localStorage.getItem(REF) || "null"); return r && now - r.at < 30 * 864e5 ? r.code : null; } catch { return null; }
+}
+function captureReferral(loc = globalThis.location) {
+  const code = refCode(new URLSearchParams(loc?.search || "").get("ref"));
+  if (!code) return;
+  try { localStorage.setItem(REF, JSON.stringify({ code, at: Date.now() })); } catch { /* storage blocked */ }
+  try { globalThis.gradifyConsent?.event("referral_click", { page: String(loc?.pathname || "/").slice(0, 80) }); } catch { /* analytics off */ }
+}
+
 // call on every page load: keeps the first record only (tagged links win over a bare referrer)
 export function captureFirstTouch() {
+  captureReferral();
   try {
     const t = touchFrom();
     if (!t) return;
