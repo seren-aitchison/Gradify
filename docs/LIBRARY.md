@@ -36,11 +36,21 @@ being reviewed.
 
 ## Keeping pages in step with moderation
 
-Pages are rebuilt on every deploy. Between deploys, each set's page asks Supabase on load whether it's still published
-and, if not, shows "This set has been removed" and marks itself `noindex`. A scheduled rebuild (every two hours, from
-the commit that's live) would remove taken-down pages from the site itself sooner; it isn't switched on, because it
-would publish to the live site on a schedule rather than after the tests. To have one, approve it and it can be added
-as `.github/workflows/library.yml`.
+Pages are rebuilt on every deploy, and by the **Library refresh** (`.github/workflows/library.yml`, approved
+3 Dec 2026) every two hours at 17 minutes past, or on demand from the Actions tab ("Run workflow"):
+
+- it runs the whole "Test and deploy" pipeline (`ci.yml`) on the latest `main`: every required test and the
+  signed-in journey, then the deploy. If any required check fails, nothing is deployed and the live site is unchanged.
+- only approved sets are read (`library_published`); pending, rejected and withdrawn submissions are never in it.
+- runs queue rather than overlap, and every deploy shares one queue (`pages`), so scheduled, manual and push deploys
+  never race. A newer run on `main` may cancel an older one's tests; the newer one then deploys the newer commit.
+- each run's summary shows how many sets were published; GitHub emails the owner when a scheduled run fails.
+- `tests/library-workflow.test.mjs` fails if the refresh is ever changed to deploy without the tests.
+
+Cost: about 12 full pipeline runs a day of Actions minutes. To pause it, disable "Library refresh" in the Actions tab.
+
+Between rebuilds, each set's page also asks Supabase on load whether it's still published and, if not, shows "This
+set has been removed" and marks itself `noindex`.
 
 ## Analytics
 
