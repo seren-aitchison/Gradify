@@ -1,0 +1,85 @@
+/* A lesson, laid out (kit/course/layout.js): layers of lesson-wide text with bands of boxes between them, in the
+   course's lessons and on the free /lessons/ pages. apple.com finish: light grey tiles, 12px corners, big tight type,
+   solid colour in small doses. A band is the full width of the lesson and every box in it is the same height, its
+   content centred in it. Loaded by layout.js itself. */
+.ll-sec {
+  --ll-c: var(--ap-c, var(--lp-c, #4641ff));
+  --ll-c-ink: color-mix(in oklab, var(--ll-c) 62%, var(--fg));
+  --ll-panel: #f2f2f4;
+  --ll-r: 12px; --ll-r-sm: 8px; --ll-pad: clamp(16px, 2vw, 22px);
+  --ll-1: #5e5ce6; --ll-2: #ff9500; --ll-3: #248a3d; --ll-4: #ff2d55; --ll-5: #007aff; --ll-6: #af52de; --ll-7: #c93400; --ll-8: #0a8f8f;
+}
+:root[data-theme="dark"] .ll-sec { --ll-panel: #161618; --ll-3: #30b350; }
+/* text runs the width of the lesson */
+.ll-sec > :is(p, ul, ol) { max-width: none !important; }
+
+/* --- a band of boxes --- */
+.ll-band { display: grid; gap: 10px; align-items: stretch; margin: 16px 0 18px; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+.ll-band.ll-n2.ll-hasfig.ll-figfirst { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); grid-auto-flow: row; }
+.ll-band.ll-n2.ll-hasfig:not(.ll-figfirst) { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); grid-auto-flow: row; }
+.ll-band.ll-n3.ll-hasfig { grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr) minmax(0, 1fr); grid-auto-flow: row; }
+.ll-box { display: flex; min-width: 0; }
+.ll-box > * { flex: 1; min-width: 0; margin: 0 !important; max-width: none !important; }
+/* a figure box: the grey tile fills the box, the drawing centred in it */
+.ll-fig { display: flex; flex-direction: column; background: var(--ll-panel); border-radius: var(--ll-r); padding: var(--ll-pad); }
+.ll-figbody { flex: 1; display: grid; place-items: center; min-height: 0; }
+.ll-fig figcaption { margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(var(--ink-rgb), .14); font-size: 13px; line-height: 1.45; color: rgba(var(--ink-rgb), .78); }
+.ll-fn { color: var(--ll-c-ink); font-weight: 650; margin-right: 6px; }
+/* a callout box: the callout fills the box, its words centred top to bottom */
+.ll-callbox > * { display: flex !important; flex-direction: column; justify-content: flex-start; padding: 18px 20px !important; border-radius: var(--ll-r) !important; }
+/* a lesson's own drawn diagram: its card fills the box */
+.ll-real > figure { display: flex; flex-direction: column; justify-content: center; border-radius: var(--ll-r) !important; }
+.ll-real > figure.lesson-dg { padding: var(--ll-pad); background: var(--ll-panel); }
+.ll-real > figure.lesson-dg img { width: 100%; height: auto; display: block; border-radius: var(--ll-r-sm); }
+.ll-real > figure.lesson-dg figcaption { font-size: 13px !important; margin-top: 12px; }
+@media (max-width: 860px) {
+  .ll-band, .ll-band.ll-hasfig { grid-auto-flow: row !important; grid-template-columns: minmax(0, 1fr) !important; }
+  .ll-band > .ll-figbox { order: -1; }
+}
+
+/* --- the drawings --- */
+.ll-svg { width: 100%; height: auto; display: block; overflow: visible; color: var(--fg); }
+.ll-svg text { fill: currentColor; }
+.ll-svg .ll-soft { fill-opacity: .78; }
+.ll-svg .ll-on { fill: #fff; }
+.ll-svg .ll-core { fill: var(--ll-c); }
+.ll-svg .ll-cink { fill: var(--ll-c-ink); }
+.ll-svg .ll-range { fill: var(--ll-c); fill-opacity: .85; }
+.ll-svg .ll-arc { stroke: var(--ll-c); }
+.ll-svg .ll-bg { fill: var(--ll-panel); }
+/* two bands in a row (a figure, then its callouts) sit closer together */
+.ll-band + .ll-band { margin-top: -14px; }
+.ll-svg.ll-n { display: none; max-width: 420px; margin-inline: auto; }
+.ll-figbody > .ll-svg.ll-w { max-width: 760px; max-height: 340px; }
+.ll-figbody > .ll-svg.ll-n { max-height: 520px; }
+/* the narrow drawing whenever its box is narrow (a phone, or the middle of three boxes), so labels stay readable */
+.ll-figbody { container-type: inline-size; width: 100%; }
+@container (max-width: 560px) { .ll-svg.ll-w { display: none; } .ll-svg.ll-n { display: block; } }
+@supports not (container-type: inline-size) { @media (max-width: 640px) { .ll-svg.ll-w { display: none; } .ll-svg.ll-n { display: block; } } }
+
+/* --- cards: a list of terms as a grid of tiles with a solid colour initial --- */
+.ll-cards { list-style: none !important; max-width: none !important; margin: 12px 0 6px !important; padding: 0 !important; display: grid !important; gap: 12px !important;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+.ll-cards > li { margin: 0 !important; padding: 16px !important; border-radius: var(--ll-r); background: var(--ll-panel); display: grid; gap: 6px; align-content: start; }
+.ll-cards > li::marker { content: none; }
+.ll-cards > li::before { content: none !important; }
+.ll-cards > li > b { font-size: 16px; font-weight: 650; letter-spacing: -.01em; color: var(--fg); }
+.ll-cards > li > span:not(.ll-ic) { font-size: 14.5px; line-height: 1.5; color: rgba(var(--ink-rgb), .82); }
+.ll-ic { width: 36px; height: 36px; border-radius: 9px; display: grid; place-items: center; margin-bottom: 6px; font-size: 16px; font-weight: 750; color: #fff; background: var(--ll-1); }
+.ll-cards > li:nth-child(8n+2) .ll-ic { background: var(--ll-4); }
+.ll-cards > li:nth-child(8n+3) .ll-ic { background: var(--ll-2); }
+.ll-cards > li:nth-child(8n+4) .ll-ic { background: var(--ll-3); }
+.ll-cards > li:nth-child(8n+5) .ll-ic { background: var(--ll-5); }
+.ll-cards > li:nth-child(8n+6) .ll-ic { background: var(--ll-6); }
+.ll-cards > li:nth-child(8n+7) .ll-ic { background: var(--ll-7); }
+.ll-cards > li:nth-child(8n) .ll-ic { background: var(--ll-8); }
+
+@media print { .ll-band { display: block; } .ll-box { break-inside: avoid; margin: 12px 0; } .ll-svg.ll-n { display: none; } }
+/* phones: term cards two to a row, compact */
+@media (max-width: 640px) {
+  .ll-cards { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
+  .ll-cards > li { padding: 12px !important; gap: 4px; }
+  .ll-ic { width: 28px; height: 28px; border-radius: 8px; font-size: 14px; margin-bottom: 4px; }
+  .ll-cards > li > b { font-size: 15px; }
+  .ll-cards > li > span:not(.ll-ic) { font-size: 13.5px; }
+}
