@@ -3704,3 +3704,5 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 /* the band: callouts hold their words, not air */
 :root .co.co-reading .co-read .co-prose .ll-callbox > :is(.lx-call, .mv-key, .co-pit, .mv-clin) { padding: 18px 20px !important; justify-content: flex-start !important; }
 :root .co.co-reading .co-read .co-prose .ll-callbox .lx-b, :root .co.co-reading .co-read .co-prose .ll-callbox .lx-b :is(p, li) { font-size: 15.5px !important; line-height: 1.55 !important; }
+/* the lesson's files, under the end list (kit/course/layout.js filesPanel) */
+:root .co.co-reading .co-read #co-files { margin: 10px 0 0; border-color: var(--ap-line); }

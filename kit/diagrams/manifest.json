@@ -76987,5 +76987,310 @@
     "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
+ },
+ "bio-cytoskeleton-filaments": {
+  "title": "The three kinds of cytoskeletal filament",
+  "caption": "Drawn to one scale: actin microfilaments (about 7 nm) are two twisted chains, intermediate filaments (about 10 nm) are rope-like, and microtubules (about 25 nm) are hollow tubes of tubulin.",
+  "alt": "Three filaments side by side at the same scale: a thin double chain of actin beads labelled about 7 nm, a rope of twisted strands labelled about 10 nm, and a wide hollow tube of tubulin beads with its cut end showing a ring, labelled about 25 nm.",
+  "description": [
+   "Microfilaments, about 7 nm across, are two twisted chains of actin.",
+   "Intermediate filaments, about 10 nm across, are rope-like proteins such as keratin and lamins.",
+   "Microtubules, about 25 nm across, are hollow tubes of tubulin: the cut end shows a ring with a hollow middle.",
+   "All three are drawn to the same scale, so the microtubule is more than three times as wide as a microfilament."
+  ],
+  "course": "biology",
+  "lesson": "Cytoskeleton",
+  "also": [],
+  "renderer": "filaments",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u02.js: Cytoskeleton"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "three kinds of filament",
+    "ok": true,
+    "detail": "3"
+   },
+   {
+    "name": "the widths rise from first to last, as the lesson lists them",
+    "ok": true,
+    "detail": "7 < 10 < 25"
+   },
+   {
+    "name": "each filament is drawn in proportion to its diameter",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson names Microfilaments",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson gives Microfilaments as about 7 nm",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson names the protein actin",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson names Intermediate filaments",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson gives Intermediate filaments as about 10 nm",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson names the protein keratin",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson names the protein lamins",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson names Microtubules",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson gives Microtubules as about 25 nm",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson names the protein tubulin",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cilium-axoneme": {
+  "title": "A cilium cut across: the 9 + 2 pattern",
+  "caption": "Nine pairs of microtubules ring a central pair. Dynein arms on each pair slide neighbouring pairs past each other, which bends the cilium or flagellum.",
+  "alt": "A cross section of a cilium: a membrane-bound circle containing a ring of nine pairs of microtubules, each with a small dynein arm, around two central microtubules.",
+  "description": [
+   "The plasma membrane surrounds the core.",
+   "Nine pairs of microtubules form a ring.",
+   "Each pair carries a dynein arm that reaches towards the next pair.",
+   "Two single microtubules sit in the middle: the 9 + 2 pattern.",
+   "Dynein uses ATP to slide neighbouring pairs past each other, bending the structure."
+  ],
+  "course": "biology",
+  "lesson": "Cytoskeleton",
+  "also": [],
+  "renderer": "axoneme",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u02.js: Cytoskeleton"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the drawing has the lesson's 9 + 2: 9 outer pairs and 2 central microtubules",
+    "ok": true,
+    "detail": "9 + 2"
+   },
+   {
+    "name": "the lesson states the 9 + 2 pattern",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every outer pair has a dynein arm",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson names dynein arms",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson says the outer microtubules are in pairs",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-lysosome-peroxisome": {
+  "title": "Lysosomes and peroxisomes",
+  "caption": "A lysosome digests with hydrolytic enzymes kept at about pH 4.5–5 by proton pumps; a peroxisome oxidises fatty acids, and catalase turns the hydrogen peroxide this makes into water and oxygen.",
+  "alt": "Two small membrane-bound organelles side by side. Left, a lysosome with hydrolytic enzymes inside, proton pumps pushing H+ in and pH 4.5–5 marked, with phagocytosis and autophagy listed below. Right, a peroxisome with oxidative enzymes, fatty acids turning into hydrogen peroxide, and catalase converting it to water and oxygen.",
+  "description": [
+   "The lysosome is a vesicle of hydrolytic enzymes.",
+   "Proton pumps in its membrane push hydrogen ions in, keeping the inside at about pH 4.5–5, more acid than the neutral cytosol around it.",
+   "It digests engulfed bacteria (phagocytosis) and worn-out organelles (autophagy).",
+   "The peroxisome's oxidative enzymes break down very-long-chain fatty acids, producing hydrogen peroxide.",
+   "Catalase immediately converts the hydrogen peroxide into water and oxygen."
+  ],
+  "course": "biology",
+  "lesson": "Lysosomes and peroxisomes",
+  "also": [],
+  "renderer": "breakdown",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u02.js: Lysosomes and peroxisomes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the lesson gives the lysosome's pH as 4.5–5",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lysosome is more acid than the cytosol round it",
+    "ok": true,
+    "detail": "pH 4.5–5 against about 7"
+   },
+   {
+    "name": "the lesson calls the cytosol neutral",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson names catalase",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson says catalase makes water and oxygen",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson names hydrogen peroxide",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson names Phagocytosis",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson names Autophagy",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-motor-proteins": {
+  "title": "Kinesin and dynein on a microtubule",
+  "caption": "A microtubule's minus end is anchored at the centrosome and its plus end grows towards the cell's edge. Kinesin carries cargo towards the plus end (outwards); dynein carries it towards the minus end (inwards).",
+  "alt": "A microtubule drawn as a row of tubulin beads, its minus end at a centrosome on the left and its plus end on the right towards the cell edge. Kinesin stands on top carrying a vesicle, with an arrow pointing right to the plus end. Dynein hangs below carrying a vesicle, with an arrow pointing left to the minus end.",
+  "description": [
+   "The microtubule runs from its minus end, anchored at the centrosome, to its plus end near the cell's edge.",
+   "Kinesin walks towards the plus end, carrying its vesicle outwards.",
+   "Dynein walks towards the minus end, carrying its vesicle inwards, back towards the centrosome.",
+   "Both use ATP for each step."
+  ],
+  "course": "biology",
+  "lesson": "Cytoskeleton",
+  "also": [],
+  "renderer": "motors",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u02.js: Cytoskeleton"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "two motors that go opposite ways",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson says kinesin walks towards the plus end",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson says dynein walks towards the minus end",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson puts the minus end at the centrosome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson puts the plus end towards the cell's edge",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
  }
 }

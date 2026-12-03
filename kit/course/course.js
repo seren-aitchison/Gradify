@@ -2060,7 +2060,13 @@ export function mountCourse(root, cfg) {
       sectionFold?.stop(); sectionFold = wireSections(prose, { scope: cfg.slug, key: `shut:${id}`, allBtn: main.querySelector("[data-secall]") });
       // the reading as varied, figure-led sections (kit/course/layout.js): loaded when needed, laid out inside each
       // section's fold body, and only while this lesson is still the one on screen
-      if (prose) import("./layout.js").then((m) => { if (curLesson === l && prose.isConnected) m.layoutLesson([...prose.querySelectorAll("section[id^='co-s']")], { hostOf: (s) => s.querySelector(":scope > .gx-secb") || s }); }).catch(() => {});
+      if (prose) import("./layout.js").then((m) => {
+        if (curLesson !== l || !prose.isConnected) return;
+        m.layoutLesson([...prose.querySelectorAll("section[id^='co-s']")], { hostOf: (s) => s.querySelector(":scope > .gx-secb") || s });
+        // files: the notes, the flashcards and the diagrams to keep, under the end of the lesson
+        const end = main.querySelector(".cx-endfolds");
+        if (end && N) end.after(Object.assign(m.filesPanel({ title: l.title, notes: prose, cards: N.cards || [], figures: m.figuresOf(prose) }), { id: "co-files" }));
+      }).catch(() => {});
       wireDensity(main.querySelector(".co-viewbar"), { target: main.querySelector(".co-lesson"), scope: cfg.slug, key: "compact", onChange: (v) => { const n = main.querySelector(".co-compactnote"); if (n) n.hidden = v !== "compact"; } });
     }
     // (after the sections fold, so each heading's own tools sit beside its fold button rather than inside it)

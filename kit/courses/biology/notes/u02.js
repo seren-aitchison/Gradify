@@ -506,10 +506,11 @@ P: Lysosomes are vesicles containing about 50 kinds of **hydrolytic enzymes**, w
 - **Autolysis**: digesting the cell's own contents after death, and remodelling tissues in development.
 H: Peroxisomes
 P: Peroxisomes contain oxidative enzymes. They break down very-long-chain fatty acids and some amino acids, help make certain lipids (including those in myelin), and detoxify substances such as alcohol in the liver. These reactions produce **hydrogen peroxide**, which the enzyme **catalase** immediately converts to water and oxygen.
+D: bio-lysosome-peroxisome
 H: When they fail
 P: In **lysosomal storage disorders**, one enzyme is missing and its substrate accumulates. In Tay–Sachs disease, lack of hexosaminidase A lets a lipid (GM2 ganglioside) build up in nerve cells. In Zellweger syndrome, peroxisomes fail to form properly, with severe effects on the brain and liver.
 K: Lysosomes digest with acid hydrolases; peroxisomes oxidise fatty acids and destroy hydrogen peroxide with catalase.
-!: Thinking lysosomes are found only in animal cells that eat bacteria. All animal cells use lysosomes for recycling; plant vacuoles do a similar job.
+!: Thinking lysosomes are found only in animal cells that eat bacteria. Nearly all animal cells use lysosomes for recycling (mature red blood cells, which lose their organelles, have none); plant vacuoles do a similar job.
 T: Lysosome | A membrane-bound vesicle of acid hydrolase enzymes that digests materials in the cell
 T: Autophagy | The digestion of a cell's own worn-out components by lysosomes
 T: Catalase | An enzyme in peroxisomes that breaks down hydrogen peroxide into water and oxygen
@@ -535,10 +536,14 @@ H: Three kinds of filament
 - **Microfilaments** (about 7 nm): two twisted chains of **actin**. They support the cell surface, form microvilli, and with myosin cause muscle contraction, cell crawling and the furrow that divides cells in cytokinesis.
 - **Intermediate filaments** (about 10 nm): rope-like proteins such as **keratin** in skin cells and **lamins** in the nucleus. They resist tension and anchor cells together.
 - **Microtubules** (about 25 nm): hollow tubes of **tubulin**, growing from the centrosome. They act as tracks for transport, form the spindle that separates chromosomes, and make up cilia and flagella.
+D: bio-cytoskeleton-filaments
 H: Motor proteins
 P: Motor proteins use ATP to walk along filaments. **Kinesin** and **dynein** carry vesicles and organelles along microtubules, for example along a nerve cell's axon, which can be a metre long. **Myosin** pulls on actin filaments in muscle.
+P: Each microtubule has a **minus (−) end**, anchored at the centrosome near the middle of the cell, and a **plus (+) end** that grows out towards the cell's edge. Kinesin walks towards the plus end, carrying cargo outwards, for example from a nerve cell's body down its axon. Dynein walks towards the minus end, carrying cargo inwards, back towards the centrosome.
+D: bio-motor-proteins
 H: Cilia and flagella
 P: Eukaryotic cilia and flagella have a core of nine pairs of microtubules around a central pair (the "9 + 2" pattern). Dynein arms slide neighbouring pairs past each other, bending the structure. Cilia lining the airways sweep mucus upwards; a sperm cell swims with a flagellum.
+D: bio-cilium-axoneme
 P: Eukaryotic flagella are completely different from bacterial flagella, which are rigid protein spirals turned by a rotary motor in the membrane.
 K: Actin microfilaments, intermediate filaments and tubulin microtubules give the cell shape and strength, and with motor proteins they move cargo, chromosomes and whole cells.
 !: Thinking the cytoskeleton is fixed like a bony skeleton. Microfilaments and microtubules are built and dismantled constantly as the cell changes shape and divides.
@@ -551,6 +556,7 @@ SUM: Eukaryotic cilia and flagella have a 9 + 2 arrangement of microtubules.
 SRC: OpenStax, Biology 2e, section 4.5 "The Cytoskeleton" | secondary | 2018 | https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton
 Q: Which cytoskeletal filament forms the spindle in cell division? | Microtubules.
 Q: What do kinesin and dynein do? | They are motor proteins that move cargo such as vesicles along microtubules, using ATP.
+Q: Which way do kinesin and dynein carry cargo along a microtubule? | Kinesin walks towards the plus end, outwards to the cell's edge; dynein walks towards the minus end, inwards to the centrosome.
 M1#biology-u02-16-q1: Which protein makes up microtubules? | Tubulin | Actin | Keratin | Collagen | Microtubules are hollow tubes of tubulin; actin forms microfilaments and keratin intermediate filaments.
 M2#biology-u02-16-q2: People with primary ciliary dyskinesia have faulty dynein arms in their cilia. Which problem would you expect? | Repeated chest infections, because airway cilia can't clear mucus | Weak bones | Inability to digest starch | Faster wound healing | Without working dynein, cilia can't beat, so mucus and trapped microbes stay in the airways.
 M3#biology-u02-16-q3: Colchicine stops microtubules from forming. Why does it block cell division? | The spindle that separates chromosomes is made of microtubules | It destroys actin in the cleavage furrow | It prevents DNA replication | It removes the nuclear envelope | Without microtubules there is no spindle, so chromosomes can't be separated and the cell is stuck in mitosis.
