@@ -855,3 +855,43 @@ body.ds { font-family: var(--ds-font-text); }
 :root[data-theme="dark"] .g-art { --art-p: #ff6aa8; --art-o: #ff9a4d; --art-c: #ffcc33; --art-t: #3fd6c6; }
 .g-art { --art-a: color-mix(in oklab, var(--accent, #4641ff) 92%, #1b1b26); }
 :root[data-theme="dark"] .g-art { --art-a: color-mix(in oklab, var(--accent, #6d74d6) 85%, #fff); }
+
+/* ---------- The top bar, on every page (hub header and every site's header) ----------
+   One calm bar: a frosted surface in the page's own colour with a hairline edge and a soft shadow, and no coloured
+   ring. The brand colour is in one place only, the small gradient under the current section. The controls on it
+   (search, reading settings, theme, menu) are one quiet shape: a round, borderless button that tints on hover. The
+   primary action keeps its fill but loses the glow, so the bar doesn't compete with the page below it. */
+:root { --bar-frost: rgba(16, 16, 20, .82); --bar-edge: rgba(255, 255, 255, .1); --bar-shadow: 0 1px 0 rgba(255, 255, 255, .03), 0 10px 28px -18px rgba(0, 0, 0, .7); }
+:root:not([data-theme="dark"]) { --bar-frost: rgba(255, 255, 255, .86); --bar-edge: rgba(22, 22, 48, .1); --bar-shadow: 0 1px 2px rgba(22, 22, 48, .04), 0 10px 28px -18px rgba(22, 22, 48, .28); }
+:root header.bar.glass, :root header.sub-nav.glass {
+  border: 1px solid var(--bar-edge) !important; background: var(--bar-frost) !important; box-shadow: var(--bar-shadow) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(1.5); backdrop-filter: blur(20px) saturate(1.5);
+}
+:root :is(header.bar.glass, header.sub-nav.glass)::before, :root :is(header.bar.glass, header.sub-nav.glass)::after { content: none !important; animation: none !important; }
+@media (prefers-reduced-transparency: reduce) { :root header.bar.glass, :root header.sub-nav.glass { background: var(--bg) !important; } }
+/* the same height on every site, so moving between Gradify and a subject site doesn't jolt the page */
+:root header.bar.glass, :root header.sub-nav.glass { height: 58px; }
+@media (max-width: 960px) { :root header.bar.glass, :root header.sub-nav.glass { height: 56px; } }
+/* the controls: round, borderless, quiet */
+:root :is(header.bar, header.sub-nav) :is(.icon-btn, .theme-btn, .a11y-btn, .access-btn:not(.access-named), .menu-btn) {
+  width: 38px !important; height: 38px !important; border-radius: 50% !important; border: 0 !important;
+  background: transparent !important; box-shadow: none !important; color: var(--fg); transform: none !important;
+}
+:root :is(header.bar, header.sub-nav) .access-btn.access-named { height: 38px !important; border: 0 !important; background: transparent !important; box-shadow: none !important; }
+:root :is(header.bar, header.sub-nav) :is(.icon-btn, .theme-btn, .a11y-btn, .access-btn, .menu-btn):hover { background: rgba(var(--ink-rgb), .07) !important; }
+:root :is(header.bar, header.sub-nav) :is(.icon-btn, .theme-btn, .a11y-btn, .access-btn, .menu-btn)[aria-expanded="true"] { background: rgba(var(--ink-rgb), .1) !important; }
+:root :is(header.bar, header.sub-nav) :is(.icon-btn, .theme-btn, .a11y-btn, .access-btn, .menu-btn) svg { width: 18px; height: 18px; }
+@media (pointer: coarse) { :root :is(header.bar, header.sub-nav) :is(.icon-btn, .theme-btn, .a11y-btn, .access-btn:not(.access-named), .menu-btn) { width: 44px !important; height: 44px !important; } }
+/* search: a soft field on wide screens, and on a phone the same round icon button as the others */
+:is(header.bar, header.sub-nav) .gx-searchbtn { height: 38px; border: 1px solid transparent; background: rgba(var(--ink-rgb), .05); border-radius: 999px; padding: 0 10px 0 14px; box-shadow: none; }
+:is(header.bar, header.sub-nav) .gx-searchbtn:hover { background: rgba(var(--ink-rgb), .08); border-color: transparent; }
+@media (max-width: 640px) { :is(header.bar, header.sub-nav) .gx-searchbtn { width: 44px; height: 44px; min-width: 44px; padding: 0; justify-content: center; background: transparent; border-radius: 50%; } }
+/* sign in: readable, not faint */
+:is(header.bar, header.sub-nav) :is(.hub-signin, .signin, .right .link) { color: var(--fg) !important; font-weight: 500; font-size: 14.5px; padding: 8px 6px; border-radius: 8px; }
+:is(header.bar, header.sub-nav) :is(.hub-signin, .signin, .right .link):hover { background: rgba(var(--ink-rgb), .06); }
+/* the one primary action: filled, compact, no glow */
+:is(header.bar, header.sub-nav) .btn.lg { padding: 9px 18px; font-size: 14.5px; }
+:is(header.bar, header.sub-nav) .btn.lg::after { content: none; }
+:is(header.bar, header.sub-nav) .btn.lg { box-shadow: 0 1px 2px rgba(0, 0, 0, .12) !important; }
+/* the logo: one size everywhere */
+.bar .brand svg { width: 30px; height: 30px; }
