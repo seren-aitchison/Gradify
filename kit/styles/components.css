@@ -1647,7 +1647,7 @@ dialog.plus-prompt::backdrop { background: rgba(var(--sink-rgb), .6); -webkit-ba
 @media print { .vx-practice, .vx-talkbar { display: none !important; } .vx text.vx-cov { visibility: visible !important; } .vx-band { display: none; } .vx-talk li.todo { font-size: inherit; color: inherit !important; background: none; } }
 @media (prefers-reduced-motion: reduce) { .vx-badge.vx-fresh { animation: none; } .vx-band { transition: none; } }
 .vx.vx.vx.vx.vx .vx-checks li.ok { color: var(--vx-good); } .vx.vx.vx.vx.vx .vx-checks li.no { color: var(--vx-bad); }
-.vx-art { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; cursor: zoom-in; border-radius: 12px; }
+.vx-art { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: zoom-in; border-radius: 12px; }
 .vx-art:focus-visible { outline: 3px solid var(--vx-a1); outline-offset: 3px; }
 .vx-art svg { display: block; width: 100%; height: auto; max-height: 75vh; }
 .vx-narrow { display: none; }

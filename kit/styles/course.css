@@ -3731,3 +3731,14 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 :root .co.co-reading .co-read .co-examintro { margin: 0 0 12px; font-size: 15px; color: rgba(var(--ink-rgb), .78); }
 /* focus moves to the mark scheme's heading when it opens (for screen readers); no ring on a heading nobody tabbed to */
 .aq-scheme > b:focus:not(:focus-visible), .aq-scheme > b[tabindex="-1"]:focus { outline: none; }
+/* one exam question card on both pages: marks and command word above the question */
+.aq.aq-type-exam { display: flex; flex-direction: column; }
+.aq.aq-type-exam > .aq-exam-meta { order: -1; }
+.aq-paper { display: inline-flex; align-items: center; gap: 8px; margin: 8px 0 0; font-size: 14px; color: rgba(var(--ink-rgb), .78); }
+.aq-paper input { width: 16px; height: 16px; accent-color: #1d1d1f; }
+.aq-type-exam .aq-submit:disabled { opacity: .5; cursor: not-allowed; }
+.aq-yours { padding: 10px 12px; border-radius: 8px; background: var(--bg); border: 1px dashed rgba(var(--ink-rgb), .28); }
+.aq-yours > span { display: block; font-size: 12.5px; font-weight: 650; color: rgba(var(--ink-rgb), .7); margin-bottom: 2px; }
+.aq-yours > p { margin: 0; font-size: 15px; line-height: 1.5; white-space: pre-wrap; }
+.aq-pre { display: block; margin-top: 4px; font-size: 13px; color: rgba(var(--ink-rgb), .74); }
+.aq-scheme .aq-link em { font-style: normal; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 980px; color: var(--bg); background: var(--fg); margin-left: 6px; white-space: nowrap; }

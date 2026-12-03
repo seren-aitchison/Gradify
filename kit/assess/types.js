@@ -192,23 +192,28 @@ export const TYPES = {
     // An exam-style written question: the marks, the command word and what it asks for, a box to write in, then the
     // mark scheme (one mark a point), a model answer and how marks are usually lost. Marked by the learner against
     // the scheme, so the result is provisional, as for short answers. Who wrote and checked it is always shown.
-    //   EXAM[d][#id][@objectives]: question | marks | model answer | point ; point | how marks are lost ; … | checked by
+    //   EXAM[d][#id][@objectives]: question | marks | model answer | point ; → linking point ; … | how marks are lost ; … | checked by
+    // A point written "→ …" is a linking point, as in a real mark scheme: full marks need it, and without it the score
+    // stops one short of full ("acid pH" and "neutral cytosol" alone are 1 of 2; "so the leaked enzymes do little" links them).
     label: "Exam-style question", auto: false,
     parse(body) {
       const [q, marksRaw, model, pts = "", lost = "", checked = ""] = body.split(" | ").map((x) => x.trim());
-      const marks = Number(String(marksRaw || "").match(/\d+/)?.[0]), points = splitList(pts);
-      if (!q || !model || !(marks > 0) || !points.length) return null;
+      const marks = Number(String(marksRaw || "").match(/\d+/)?.[0]), raw = splitList(pts);
+      if (!q || !model || !(marks > 0) || !raw.length) return null;
+      const links = raw.map((p, i) => (/^→\s*/.test(p) ? i : -1)).filter((i) => i >= 0), points = raw.map((p) => p.replace(/^→\s*/, ""));
       const word = q.split(/\s+/)[0].replace(/[^A-Za-z]/g, "");
-      return { type: "exam", q, marks, command: COMMANDS[word.toLowerCase()] ? word : "", model, points, lost: splitList(lost), checked, why: "" };
+      return { type: "exam", q, marks, command: COMMANDS[word.toLowerCase()] ? word : "", model, points, links, lost: splitList(lost), checked, why: "" };
     },
     render(Q, ctx) {
-      const k = esc(ctx.key), cmd = Q.command ? COMMANDS[Q.command.toLowerCase()] : "";
+      const k = esc(ctx.key), cmd = Q.command ? COMMANDS[Q.command.toLowerCase()] : "", links = Q.links || [];
       return `<p class="aq-exam-meta"><span class="aq-marks">${Q.marks} mark${Q.marks === 1 ? "" : "s"}</span>${cmd ? `<span class="aq-cmd"><b>${esc(Q.command)}</b> ${esc(cmd)}</span>` : ""}</p>
         <label class="sr-only" for="${k}-ex">Your answer</label><textarea id="${k}-ex" class="aq-text" rows="5" placeholder="Write your answer as you would in the exam."></textarea>
-        <button type="button" class="btn btn-ghost lg btn-sm aq-submit"><span>Show the mark scheme</span></button>
+        <label class="aq-paper"><input type="checkbox" class="aq-onpaper"> I answered on paper</label>
+        <button type="button" class="btn btn-ghost lg btn-sm aq-submit" disabled><span>Show the mark scheme</span></button>
         <div class="aq-model aq-scheme" hidden>
           <b>Mark scheme</b>
-          <fieldset><legend class="aq-tick">Tick each point your answer makes (1 mark each, up to ${Q.marks}):</legend>${Q.points.map((p, i) => `<label><input type="checkbox" data-pt="${i}"><span>${inline(p)}</span></label>`).join("")}</fieldset>
+          <div class="aq-yours" hidden><span>Your answer</span><p></p></div>
+          <fieldset><legend class="aq-tick">Tick each point your answer makes (1 mark each, up to ${Q.marks}). <span class="aq-pre" hidden>Points are ticked where your answer uses their key words: check each one.</span></legend>${Q.points.map((p, i) => `<label${links.includes(i) ? ' class="aq-link"' : ""}><input type="checkbox" data-pt="${i}"><span>${inline(p)}${links.includes(i) ? ` <em>Linking mark: needed for full marks</em>` : ""}</span></label>`).join("")}</fieldset>
           <p class="aq-score" aria-live="polite">0 out of ${Q.marks} marks</p>
           <button type="button" class="btn btn-ghost lg btn-sm aq-self"><span>Record my mark</span></button>
           <details class="aq-more"><summary>Model answer</summary><p>${inline(Q.model)}</p></details>
@@ -217,19 +222,53 @@ export const TYPES = {
         </div>`;
     },
     wire(box, Q, emit) {
-      const got = () => Math.min(Q.marks, box.querySelectorAll("[data-pt]:checked").length);
-      box.querySelector(".aq-submit").addEventListener("click", () => { box.querySelector(".aq-scheme").hidden = false; box.querySelector(".aq-submit").hidden = true; const b = box.querySelector(".aq-scheme > b"); b.setAttribute("tabindex", "-1"); b.focus(); });
-      box.querySelectorAll("[data-pt]").forEach((x) => x.addEventListener("change", () => { box.querySelector(".aq-score").textContent = `${got()} out of ${Q.marks} mark${Q.marks === 1 ? "" : "s"}`; }));
-      box.querySelector(".aq-self").addEventListener("click", () => emit({ text: box.querySelector(".aq-text").value, points: [...box.querySelectorAll("[data-pt]:checked")].map((x) => Number(x.dataset.pt)) }));
+      const text = box.querySelector(".aq-text"), paper = box.querySelector(".aq-onpaper"), show = box.querySelector(".aq-submit");
+      const ticked = () => [...box.querySelectorAll("[data-pt]:checked")].map((x) => Number(x.dataset.pt));
+      const paint = () => { const n = examScore(Q, ticked()), capped = (Q.links || []).length && !ticked().some((i) => Q.links.includes(i)) && Math.min(Q.marks, ticked().length) >= Q.marks;
+        box.querySelector(".aq-score").textContent = `${n} out of ${Q.marks} mark${Q.marks === 1 ? "" : "s"}${capped ? ": full marks need the linking point" : ""}`; };
+      // nothing to mark until there's an answer, written here or on paper
+      const ready = () => { show.disabled = !(text.value.trim() || paper.checked); };
+      text.addEventListener("input", ready); paper.addEventListener("change", ready);
+      show.addEventListener("click", () => {
+        box.querySelector(".aq-scheme").hidden = false; show.hidden = true;
+        // mark against evidence: the answer beside the points, and a point pre-ticked only where the answer uses its key words
+        const said = text.value.trim();
+        if (said) {
+          box.querySelector(".aq-yours").hidden = false; box.querySelector(".aq-yours p").textContent = said;
+          let any = false;
+          box.querySelectorAll("[data-pt]").forEach((x) => { if (usesKeyWords(said, Q.points[Number(x.dataset.pt)])) { x.checked = true; any = true; } });
+          box.querySelector(".aq-pre").hidden = !any;
+        }
+        paint();
+        const b = box.querySelector(".aq-scheme > b"); b.setAttribute("tabindex", "-1"); b.focus();
+      });
+      box.querySelectorAll("[data-pt]").forEach((x) => x.addEventListener("change", paint));
+      box.querySelector(".aq-self").addEventListener("click", () => emit({ text: text.value, onPaper: paper.checked, points: ticked() }));
     },
-    restore(box, Q, v) { if (v?.text) box.querySelector(".aq-text").value = v.text; },
-    mark(Q, v) { const pts = Array.isArray(v) ? v : v?.points || [], got = Math.min(Q.marks, pts.length); return { score: got / Q.marks, correct: got / Q.marks >= 0.7, detail: `${got} out of ${Q.marks} marks, self-marked against the mark scheme`, self: true, status: "provisional", method: "self" }; },
-    feedback() { return `<p class="aq-note">Self-marked, so provisional: it shows you what to revise, and an examiner may mark differently.</p>`; },
+    restore(box, Q, v) { if (v?.text) { box.querySelector(".aq-text").value = v.text; box.querySelector(".aq-submit").disabled = false; } },
+    mark(Q, v) { const pts = Array.isArray(v) ? v : v?.points || [], got = examScore(Q, pts); return { score: got / Q.marks, correct: got >= Q.marks, detail: `${got} out of ${Q.marks} marks, self-marked against the mark scheme`, self: true, status: "provisional", method: "self" }; },
+    feedback() { return `<p class="aq-note">Self-marked, so provisional: it shows you what to revise, and an examiner may mark differently. Anything short of full marks comes back in Revise.</p>`; },
     paint() {},
     answer: (Q) => Q.model,
   },
+
 };
 
+/** An exam answer's marks from the points ticked: one a point, up to the question's marks, and one short of full
+ *  marks when the scheme has a linking point and none of them is ticked. */
+export function examScore(Q, ticked = []) {
+  const got = Math.min(Q.marks, ticked.length);
+  return (Q.links || []).length && !ticked.some((i) => Q.links.includes(i)) ? Math.min(got, Q.marks - 1) : got;
+}
+// whether an answer uses a marking point's key words (most of its longer words, matched on their stems)
+const STEM = (w) => w.toLowerCase().replace(/[.–-]+$/, "").replace(/(ing|ed|es|s|ly)$/, "");   // "neutral." is "neutral"; "4.5" stays
+const KEYSTOP = new Set("about which their there these those with from into they them than then that this have does being much less more very also only each".split(" "));
+export function usesKeyWords(answer, point) {
+  const words = new Set(String(answer).toLowerCase().match(/[a-z0-9.–-]{3,}/g)?.map(STEM) || []);
+  const keys = [...new Set((String(point).replace(/\([^)]*\)/g, " ").toLowerCase().match(/[a-z0-9.–-]{4,}/g) || []).filter((w) => !KEYSTOP.has(w)).map(STEM))];
+  if (!keys.length) return false;
+  return keys.filter((k) => words.has(k)).length / keys.length >= 0.6;
+}
 // exam command words and what each asks for (the common ground of the UK exam boards' command word lists)
 export const COMMANDS = {
   state: "give a short answer, with no explanation", name: "give the name, with no explanation", give: "give a short answer, with no explanation",

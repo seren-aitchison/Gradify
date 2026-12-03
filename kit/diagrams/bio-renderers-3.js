@@ -133,7 +133,9 @@ function axonemeDraw(spec, W, narrow) {
     const badge = (x, y, n) => `<circle cx="${f1(x)}" cy="${f1(y)}" r="10" fill="${col("ink")}"/>` + text(x, y + 0.5, String(n), { size: 12, weight: 800, fill: "#fff" });
     const p1 = pts[1], p2 = pts[2], ma = 2.4;
     s += badge(p1.x - Math.cos(p1.a) * mr * 2.6, p1.y - Math.sin(p1.a) * mr * 2.6, 1);   // inside the ring, by its pair
-    s += badge(p2.armx - mr * 1.2, p2.army + mr * 0.2, 2);
+    // badge 2 on a leader to the arm's tip, outside the ring of pairs, so it points at the arm and not at a pair
+    { const a = pts[2].a, tipx = pts[2].armx, tipy = pts[2].army, bx = tipx - Math.cos(a) * mr * 3.2, by = tipy - Math.sin(a) * mr * 3.2;
+      s += line(bx, by, tipx, tipy, { stroke: col("a2"), w: 1.6 }) + badge(bx, by, 2); }
     s += badge(cx, cy - cr * 2.6, 3);
     s += badge(cx + (R + mr * 2.6) * Math.cos(ma), cy + (R + mr * 2.6) * Math.sin(ma), 4);
     const yb = cy + R + mr * 2.6 + 30;

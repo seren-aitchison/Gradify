@@ -723,3 +723,9 @@ main.seo .lesson-page .ex-points li { font-weight: 600; }
 main.seo .lesson-page .ex-prov { font-size: 12.5px !important; color: rgba(var(--ink-rgb), .7); }
 main.seo .lesson-page .exambank details > p:not(.ex-k):not(.ex-prov) { padding: 0; background: none; }
 main.seo .lesson-page .exambank details > p { background: none !important; padding: 0 !important; border-radius: 0 !important; }
+/* one exam question card on both pages: the answer box before the scheme, no arrows on the open scheme, a link to mark it */
+main.seo .lesson-page .exambank details > summary::after { content: none !important; }
+main.seo .lesson-page .ex-text { display: block; width: 100%; margin: 12px 0 0; padding: 12px 14px; border-radius: 8px; border: 1px solid rgba(var(--ink-rgb), .22); background: var(--bg); color: var(--fg); font: 15.5px/1.5 var(--sans, inherit); resize: vertical; }
+main.seo .lesson-page .ex-text:focus-visible { outline: 2px solid var(--fg); outline-offset: 1px; }
+main.seo .lesson-page .ex-link { font-style: normal; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 980px; color: var(--bg); background: var(--fg); margin-left: 6px; }
+main.seo .lesson-page .ex-try { display: inline-flex; margin-top: 12px; font-size: 14.5px; font-weight: 650; color: var(--accent); }
