@@ -1410,6 +1410,7 @@ export function mountCourse(root, cfg) {
       ...heads,
       ...(main.querySelector("#co-recap") ? [["co-recap", "Recap"]] : []),
       ...(nQ ? [["co-check", `Check yourself (${nQ})`]] : []),
+      ...(main.querySelector("#co-exam") ? [["co-exam", "Exam practice"]] : []),
       ...(main.querySelector(".co-trylab") ? [["co-trylab", "Try it yourself"]] : []),
       ...(N ? [["co-deeper", "Go deeper"]] : []),
       ...(main.querySelector("#co-refs") ? [["co-refs", "Sources"]] : []),
@@ -1980,6 +1981,15 @@ export function mountCourse(root, cfg) {
         const at = secs[Math.min(1, secs.length - 1)];
         at.insertAdjacentHTML("afterend", `<section class="co-check co-quick" id="co-quick" aria-label="Quick check"><h3 class="co-part">${ic("bolt")} Quick check</h3></section>`);
         at.nextElementSibling.append(q1);
+      }
+    }
+    // exam practice: the lesson's exam-style questions (EXAM: in the notes, kit/assess/types.js) in their own part
+    // after the checks, answered as in the exam and marked against the mark scheme
+    {
+      const ex = [...main.querySelectorAll("#co-check .co-qn")].filter((q) => q.querySelector(".aq-type-exam"));
+      if (ex.length) {
+        main.querySelector("#co-check").insertAdjacentHTML("afterend", `<section class="co-check co-exam" id="co-exam" aria-label="Exam practice"><header><h3 class="co-part">${ic("notes")} Exam practice</h3></header><p class="co-examintro">Answer as you would in the exam, then open the mark scheme and tick the points you made. ${ex.length} question${ex.length > 1 ? "s" : ""}, ${ex.reduce((a, q) => a + Number(q.querySelector(".aq-marks")?.textContent.match(/\d+/)?.[0] || 0), 0)} marks.</p></section>`);
+        main.querySelector("#co-exam").append(...ex);
       }
     }
     wirePractice(main, "lesson", id);

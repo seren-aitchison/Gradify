@@ -188,8 +188,57 @@ export const TYPES = {
     paint() {},
     answer: (Q) => Q.model,
   },
+  exam: {
+    // An exam-style written question: the marks, the command word and what it asks for, a box to write in, then the
+    // mark scheme (one mark a point), a model answer and how marks are usually lost. Marked by the learner against
+    // the scheme, so the result is provisional, as for short answers. Who wrote and checked it is always shown.
+    //   EXAM[d][#id][@objectives]: question | marks | model answer | point ; point | how marks are lost ; … | checked by
+    label: "Exam-style question", auto: false,
+    parse(body) {
+      const [q, marksRaw, model, pts = "", lost = "", checked = ""] = body.split(" | ").map((x) => x.trim());
+      const marks = Number(String(marksRaw || "").match(/\d+/)?.[0]), points = splitList(pts);
+      if (!q || !model || !(marks > 0) || !points.length) return null;
+      const word = q.split(/\s+/)[0].replace(/[^A-Za-z]/g, "");
+      return { type: "exam", q, marks, command: COMMANDS[word.toLowerCase()] ? word : "", model, points, lost: splitList(lost), checked, why: "" };
+    },
+    render(Q, ctx) {
+      const k = esc(ctx.key), cmd = Q.command ? COMMANDS[Q.command.toLowerCase()] : "";
+      return `<p class="aq-exam-meta"><span class="aq-marks">${Q.marks} mark${Q.marks === 1 ? "" : "s"}</span>${cmd ? `<span class="aq-cmd"><b>${esc(Q.command)}</b> ${esc(cmd)}</span>` : ""}</p>
+        <label class="sr-only" for="${k}-ex">Your answer</label><textarea id="${k}-ex" class="aq-text" rows="5" placeholder="Write your answer as you would in the exam."></textarea>
+        <button type="button" class="btn btn-ghost lg btn-sm aq-submit"><span>Show the mark scheme</span></button>
+        <div class="aq-model aq-scheme" hidden>
+          <b>Mark scheme</b>
+          <fieldset><legend class="aq-tick">Tick each point your answer makes (1 mark each, up to ${Q.marks}):</legend>${Q.points.map((p, i) => `<label><input type="checkbox" data-pt="${i}"><span>${inline(p)}</span></label>`).join("")}</fieldset>
+          <p class="aq-score" aria-live="polite">0 out of ${Q.marks} marks</p>
+          <button type="button" class="btn btn-ghost lg btn-sm aq-self"><span>Record my mark</span></button>
+          <details class="aq-more"><summary>Model answer</summary><p>${inline(Q.model)}</p></details>
+          ${Q.lost.length ? `<details class="aq-more"><summary>How marks are lost</summary><ul>${Q.lost.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></details>` : ""}
+          <p class="aq-prov">Written by Gradify${Q.checked ? ` · checked by ${esc(Q.checked)}` : " · not yet checked by a teacher"}</p>
+        </div>`;
+    },
+    wire(box, Q, emit) {
+      const got = () => Math.min(Q.marks, box.querySelectorAll("[data-pt]:checked").length);
+      box.querySelector(".aq-submit").addEventListener("click", () => { box.querySelector(".aq-scheme").hidden = false; box.querySelector(".aq-submit").hidden = true; const b = box.querySelector(".aq-scheme > b"); b.setAttribute("tabindex", "-1"); b.focus(); });
+      box.querySelectorAll("[data-pt]").forEach((x) => x.addEventListener("change", () => { box.querySelector(".aq-score").textContent = `${got()} out of ${Q.marks} mark${Q.marks === 1 ? "" : "s"}`; }));
+      box.querySelector(".aq-self").addEventListener("click", () => emit({ text: box.querySelector(".aq-text").value, points: [...box.querySelectorAll("[data-pt]:checked")].map((x) => Number(x.dataset.pt)) }));
+    },
+    restore(box, Q, v) { if (v?.text) box.querySelector(".aq-text").value = v.text; },
+    mark(Q, v) { const pts = Array.isArray(v) ? v : v?.points || [], got = Math.min(Q.marks, pts.length); return { score: got / Q.marks, correct: got / Q.marks >= 0.7, detail: `${got} out of ${Q.marks} marks, self-marked against the mark scheme`, self: true, status: "provisional", method: "self" }; },
+    feedback() { return `<p class="aq-note">Self-marked, so provisional: it shows you what to revise, and an examiner may mark differently.</p>`; },
+    paint() {},
+    answer: (Q) => Q.model,
+  },
 };
 
+// exam command words and what each asks for (the common ground of the UK exam boards' command word lists)
+export const COMMANDS = {
+  state: "give a short answer, with no explanation", name: "give the name, with no explanation", give: "give a short answer, with no explanation",
+  identify: "pick out the right one", define: "say exactly what the term means", outline: "set out the main points briefly",
+  describe: "say what something is like or what happens, in order", explain: "give the reasons why or how something happens",
+  suggest: "use what you know to give a sensible answer to something new", compare: "give similarities and differences, both sides at once",
+  evaluate: "weigh up the evidence for and against, then judge", discuss: "set out different points of view, then conclude",
+  calculate: "work out a value and show your working", predict: "say what will happen, with a reason", justify: "give evidence that supports your answer",
+};
 // the handler for a question's type ("sba" and "mcq" share the choice handler)
 export const handlerFor = (Q) => TYPES[Q.type === "sba" || Q.type === "mcq" ? "choice" : Q.type];
-export const LABELS = { sba: "Single best answer", mcq: "Multiple choice", tf: "True or false", multi: "Choose all that apply", order: "Put in order", match: "Match the pairs", short: "Short answer", num: "Calculation" };
+export const LABELS = { sba: "Single best answer", mcq: "Multiple choice", tf: "True or false", multi: "Choose all that apply", order: "Put in order", match: "Match the pairs", short: "Short answer", num: "Calculation", exam: "Exam-style question" };

@@ -15,3 +15,14 @@ test("a measured range becomes a scale, a share a ring, and plain text no diagra
   assert.equal(drawFor("In the world", { paras: [el("p", "The Haber process helps feed roughly half of the world's population. It uses iron.")] })?.kind, "share");
   assert.equal(drawFor("Plain", { paras: [el("p", "A short paragraph with nothing to draw.")] }), null);
 });
+
+test("an exam question parses its marks, command word, mark scheme and how marks are lost", async () => {
+  const { parseQuestion } = await import("../kit/assess/model.js");
+  const Q = parseQuestion("EXAM2#x-e1@1", "Explain why X. | 2 | Model. | Point a ; Point b ; Point c | Lost a ; Lost b");
+  assert.equal(Q.type, "exam"); assert.equal(Q.marks, 2); assert.equal(Q.command, "Explain");
+  assert.deepEqual(Q.points, ["Point a", "Point b", "Point c"]); assert.equal(Q.lost.length, 2); assert.equal(Q.checked, "");
+  const { TYPES } = await import("../kit/assess/types.js");
+  assert.equal(TYPES.exam.mark(Q, { points: [0, 1, 2] }).score, 1, "marks are capped at the question's marks");
+  assert.equal(TYPES.exam.mark(Q, { points: [0] }).status, "provisional", "self-marking is provisional");
+  assert.equal(parseQuestion("EXAM2", "No marks here. | | Model. | Point"), null, "a question without marks is refused");
+});
