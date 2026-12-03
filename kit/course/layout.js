@@ -265,6 +265,67 @@ function keepTogether(root) {
     if (t !== n.data) n.data = t;
   }
 }
+// ---------- mini diagrams: small drawings in the corner of a term card or a callout ----------
+// The same drawing language as the lesson's diagrams (2px outlines, a pale fill of the same colour, rounded ends), on
+// a clear background, coloured by the box they sit in (--mc). Each is chosen from what the box is about; a term with no
+// fitting picture gets none rather than a decoration. Classes: s = outline, f = outline with a pale fill, d = solid.
+const MINI = [
+  [/phagocyt|engulf/i, '<path class="f" d="M40 12a20 20 0 1 0 10 36l-8-6a11 11 0 1 1-2-24z"/><rect class="d" x="34" y="27" width="14" height="8" rx="4"/>'],
+  [/autophag/i, '<circle class="f" cx="32" cy="32" r="22"/><circle class="s" cx="32" cy="32" r="17"/><ellipse class="s" cx="32" cy="32" rx="10" ry="6"/><path class="s" d="M24 32c3-4 5 4 8 0s5 4 8 0"/>'],
+  [/autolys|lysis\b/i, '<path class="f" d="M32 10a22 22 0 1 1-21 15" stroke-dasharray="6 5"/><path class="d" d="M8 14l6 2-3 5zM50 50l6 1-2 5zM10 46l5-2 1 6z"/>'],
+  [/lysosom|hydrolytic|acid hydrolase/i, '<circle class="f" cx="32" cy="32" r="22"/><path class="d" d="M24 24l4-7 4 7zM36 30l4-7 4 7zM22 38l4-7 4 7zM34 44l4-7 4 7z"/>'],
+  [/peroxisom|catalase|hydrogen peroxide/i, '<circle class="f" cx="32" cy="32" r="22"/><circle class="d" cx="24" cy="28" r="3"/><circle class="d" cx="40" cy="28" r="3"/><path class="s" d="M32 34v10m-4-4 4 4 4-4"/>'],
+  [/mitochondri/i, '<ellipse class="f" cx="32" cy="32" rx="25" ry="15"/><path class="s" d="M14 32c3-8 5 8 8 0s5 8 8 0 5 8 8 0 5 8 8 0 5 8 6 0"/>'],
+  [/ribosom/i, '<ellipse class="f" cx="32" cy="24" rx="16" ry="10"/><ellipse class="f" cx="32" cy="42" rx="12" ry="8"/>'],
+  [/nucleoid|nucleus|nuclear/i, '<circle class="f" cx="32" cy="32" r="22"/><circle class="f" cx="36" cy="28" r="7"/>'],
+  [/microfilament|\bactin\b|myosin/i, '<path class="s" d="M6 32c6-10 12 10 18 0s12 10 18 0 12 10 18 0"/><path class="s" d="M6 32c6 10 12-10 18 0s12-10 18 0 12-10 18 0"/>'],
+  [/microtubul|tubulin|spindle/i, '<rect class="f" x="6" y="22" width="40" height="20" rx="6"/><circle class="s" cx="50" cy="32" r="10"/>'],
+  [/intermediate filament|keratin|\blamins?\b/i, '<path class="s" d="M6 26c8 0 8 12 16 12s8-12 16-12 8 12 16 12"/><path class="s" d="M6 38c8 0 8-12 16-12s8 12 16 12 8-12 16-12"/>'],
+  [/kinesin|dynein|motor protein/i, '<path class="s" d="M6 44h52"/><circle class="f" cx="34" cy="20" r="9"/><path class="s" d="M30 29l-3 15m10-15 3 15"/><path class="s" d="M46 12h10m-4-4 4 4-4 4"/>'],
+  [/\bcili(a|um|ary)\b|flagell|9 \+ 2/i, '<circle class="f" cx="32" cy="32" r="24"/>' + [...Array(9)].map((_, i) => { const a = (i / 9) * 2 * Math.PI; return `<circle class="s" cx="${(32 + 16 * Math.cos(a)).toFixed(1)}" cy="${(32 + 16 * Math.sin(a)).toFixed(1)}" r="3"/>`; }).join("") + '<circle class="d" cx="29" cy="32" r="2.6"/><circle class="d" cx="35" cy="32" r="2.6"/>'],
+  [/membrane|phospholipid|bilayer/i, [12, 24, 36, 48].map((x) => `<circle class="f" cx="${x}" cy="16" r="5"/><path class="s" d="M${x - 2} 21v8m4-8v8"/><circle class="f" cx="${x}" cy="48" r="5"/><path class="s" d="M${x - 2} 35v8m4-8v8"/>`).join("")],
+  [/\bdna\b|\bgenes?\b|genetic|chromosom|helix/i, '<path class="s" d="M20 6c0 13 24 13 24 26S20 45 20 58M44 6c0 13-24 13-24 26s24 13 24 26"/><path class="s" d="M24 14h16M24 50h16M28 32h8"/>'],
+  [/enzyme|active site|substrate/i, '<path class="f" d="M10 18h30l-8 14 8 14H10z"/><path class="d" d="M38 32l10-12h8v24h-8z"/>'],
+  [/bacteri|prokaryot/i, '<rect class="f" x="8" y="20" width="40" height="24" rx="12"/><path class="s" d="M48 32c4-4 6 4 10 0"/><path class="s" d="M20 32c3-4 6 4 9 0"/>'],
+  [/vesicle|vacuole|organelle/i, '<circle class="f" cx="32" cy="32" r="20"/><circle class="s" cx="32" cy="32" r="12"/>'],
+  [/eukaryot|\bcell\b|cells/i, '<rect class="f" x="8" y="12" width="48" height="40" rx="14"/><circle class="f" cx="30" cy="32" r="9"/><ellipse class="s" cx="46" cy="24" rx="5" ry="3"/>'],
+  [/\batoms?\b|atomic|electron|\bprotons?\b|neutron|isotope/i, '<circle class="d" cx="32" cy="32" r="5"/><ellipse class="s" cx="32" cy="32" rx="26" ry="10"/><ellipse class="s" cx="32" cy="32" rx="26" ry="10" transform="rotate(60 32 32)"/><ellipse class="s" cx="32" cy="32" rx="26" ry="10" transform="rotate(-60 32 32)"/>'],
+  [/inorganic|metal|\bsalt|ionic|lattice/i, [16, 32, 48].map((x) => [16, 32, 48].map((y) => `<circle class="${(x + y) % 32 ? "f" : "d"}" cx="${x}" cy="${y}" r="5"/>`).join("")).join("")],
+  [/organic|\bcarbon\b|hydrocarbon/i, '<path class="f" d="M32 8l20 12v24L32 56 12 44V20z"/>'],
+  [/molecule|compound|covalent|\bbond/i, '<circle class="f" cx="18" cy="38" r="11"/><circle class="f" cx="46" cy="26" r="9"/><path class="s" d="M28 34l9-4"/>'],
+  [/reaction|reactant|\bproducts?\b|chemical change/i, '<circle class="f" cx="12" cy="32" r="7"/><path class="s" d="M24 32h16m-5-5 5 5-5 5"/><circle class="f" cx="50" cy="26" r="6"/><circle class="f" cx="52" cy="40" r="5"/>'],
+  [/mixture|element|pure substance|\bparticles?\b|\bmatter\b/i, '<rect class="s" x="6" y="6" width="52" height="52" rx="8"/><circle class="d" cx="18" cy="20" r="4"/><circle class="f" cx="40" cy="18" r="5"/><circle class="d" cx="28" cy="40" r="4"/><circle class="f" cx="46" cy="42" r="5"/>'],
+  [/\b(solid|liquid|gas|states? of matter)\b/i, [14, 26, 38, 50].map((x) => [22, 34, 46].map((y) => `<circle class="f" cx="${x}" cy="${y}" r="5"/>`).join("")).join("")],
+  [/physical chemistry|energy|\brates?\b|equilibri/i, '<path class="s" d="M6 50h52M6 50V8"/><path class="s" d="M8 42c10 0 12-26 22-26s12 18 26 18"/>'],
+  [/analytical|sample|titrat|spectro/i, '<path class="f" d="M24 8h16M28 8v18L14 52h36L36 26V8"/>'],
+  [/\bwaves?\b|\blight\b|frequency/i, '<path class="s" d="M4 32c6-16 10-16 14 0s8 16 14 0 8-16 14 0 8 16 14 0"/>'],
+  [/court|\blaws?\b|legal|statute|\bcontracts?\b|rights|justice|judge/i, '<path class="s" d="M32 8v46M18 54h28M12 16h40"/><path class="f" d="M6 34l6-18 6 18a6 6 0 0 1-12 0zM46 34l6-18 6 18a6 6 0 0 1-12 0z"/>'],
+  [/\border\b|security|\bcrimes?\b|criminal|\bdeter(s|red|rent|rence)?\b/i, '<path class="f" d="M32 6l20 8v16c0 12-8 20-20 26-12-6-20-14-20-26V14z"/>'],
+  [/dispute|resolution|tribunal|\bmediat|arbitrat/i, '<rect class="f" x="4" y="10" width="30" height="20" rx="6"/><rect class="f" x="30" y="32" width="30" height="20" rx="6"/>'],
+  [/regulat|rule|policy|safety/i, '<rect class="f" x="12" y="6" width="40" height="52" rx="6"/><path class="s" d="M20 20l4 4 8-8M20 36l4 4 8-8M38 22h8M38 38h8"/>'],
+  [/change|reform|social/i, '<path class="s" d="M8 48l14-14 10 8 22-24"/><path class="s" d="M44 18h10v10"/>'],
+];
+const GENERIC = {
+  pit: '<rect class="f" x="4" y="14" width="24" height="36" rx="6"/><path class="s" d="M10 26l12 12m0-12L10 38"/><rect class="f" x="36" y="14" width="24" height="36" rx="6"/><path class="s" d="M42 32l5 5 9-11"/>',
+  key: '<path class="f" d="M32 6a16 16 0 0 1 9 29v7H23v-7A16 16 0 0 1 32 6z"/><path class="s" d="M24 48h16M27 54h10"/>',
+  ex: '<circle class="f" cx="12" cy="14" r="7"/><circle class="f" cx="12" cy="32" r="7"/><circle class="f" cx="12" cy="50" r="7"/><path class="s" d="M24 14h32M24 32h26M24 50h30"/>',
+};
+const miniSvg = (body, label = "") => `<svg class="ll-mini" viewBox="0 0 64 64" aria-hidden="true" focusable="false"${label ? ` data-mini="${esc(label)}"` : ""}>${body}</svg>`;
+/** The mini drawing for a piece of text, or "" (the first entry whose words it mentions; the term first, then the rest). */
+export function miniFor(...texts) {
+  for (const t of texts) for (const [re, body] of MINI) if (re.test(t)) return miniSvg(body, re.source.split("|")[0].replace(/\\b|\W/g, ""));
+  return "";
+}
+// a callout's corner drawing: its topic's picture (a mistake's with a small ✕ marker), else one for its kind
+function calloutMini(box) {
+  const kind = box.matches(".lx-pit, .co-pit, .mv-clin") ? "pit" : box.matches(".lx-ex, .co-ex") ? "ex" : box.matches(".lx-key, .mv-key") ? "key" : "";
+  if (!kind || box.querySelector(":scope > .ll-mini")) return;
+  const text = box.querySelector(".lx-b")?.textContent || box.textContent;
+  let svg = kind === "ex" ? "" : miniFor(text);
+  if (svg && kind === "pit") svg = svg.replace("</svg>", '<circle class="x" cx="52" cy="12" r="10"/><path class="xs" d="M48 8l8 8m0-8-8 8"/></svg>');
+  box.insertAdjacentHTML("afterbegin", svg || miniSvg(GENERIC[kind], kind));
+  box.classList.add("ll-hasmini");
+}
 /** Lay out a lesson's sections. `sections` are the section elements; `hostOf(section)` is where its text lives (the
  *  section itself, or its fold body). Returns how many diagrams it drew. */
 let printing = false;
@@ -290,7 +351,7 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
     // (the figure shows them; cards would say it again)
     const termList = !real && lists.find((l) => l.matches("ul") && l.children.length >= 3 && l.children.length <= 8 && termItems(l));
     if (termList) {
-      const g = document.createElement("div"); g.innerHTML = `<ul class="ll-cards" data-n="${termList.children.length}">${termItems(termList).map((x) => `<li><span class="ll-ic" aria-hidden="true">${esc(x.term.charAt(0).toUpperCase())}</span><b>${esc(x.term)}</b><span>${esc(x.rest)}</span></li>`).join("")}</ul>`;
+      const g = document.createElement("div"); g.innerHTML = `<ul class="ll-cards" data-n="${termList.children.length}">${termItems(termList).map((x) => `<li${miniFor(x.term) ? ' class="ll-hasmini"' : ""}>${miniFor(x.term)}<span class="ll-ic" aria-hidden="true">${esc(x.term.charAt(0).toUpperCase())}</span><b>${esc(x.term)}</b><span>${esc(x.rest)}</span></li>`).join("")}</ul>`;
       const cards = g.firstElementChild; termList.replaceWith(cards); text[text.indexOf(termList)] = cards;
     }
     // worked examples: the working folded under the question
@@ -334,6 +395,8 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
     }
   }
   for (const h of sections.map((s) => hostOf(s)).filter(Boolean)) keepTogether(h);
+  // corner drawings on every callout
+  for (const h of sections.map((s) => hostOf(s)).filter(Boolean)) h.querySelectorAll(".ll-callbox > *").forEach(calloutMini);
   // the lesson's key idea is its big picture: it opens the lesson rather than sitting under one section
   const keys = sections.flatMap((s) => [...(hostOf(s)?.querySelectorAll(".ll-callbox > :is(.lx-key, .mv-key)") || [])]);
   if (keys.length === 1 && sections[0]?.isConnected) {

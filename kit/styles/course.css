@@ -3756,3 +3756,6 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 .cx-rcard.off .cx-rgo { opacity: .55; }
 /* phones: nothing shows above the lesson toolbar either (it sits 10px below the top) */
 @media (max-width: 1099px) { :root .co.co-reading .cx-lbar { box-shadow: 0 -12px 0 0 var(--bg) !important; } }
+/* room for a callout's corner drawing (kit/styles/lesson-layout.css "mini diagrams") */
+:root .co.co-reading .co-read .co-prose :is(.ll-callbox, .ll-bigidea) > .ll-hasmini, :root .co.co-reading .co-read .ll-bigidea > .ll-hasmini { padding-right: 84px !important; }
+@media (max-width: 640px) { :root .co.co-reading .co-read :is(.ll-callbox, .ll-bigidea) > .ll-hasmini { padding-right: 62px !important; } }

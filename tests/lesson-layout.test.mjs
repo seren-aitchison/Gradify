@@ -26,3 +26,12 @@ test("an exam question parses its marks, command word, mark scheme and how marks
   assert.equal(TYPES.exam.mark(Q, { points: [0] }).status, "provisional", "self-marking is provisional");
   assert.equal(parseQuestion("EXAM2", "No marks here. | | Model. | Point"), null, "a question without marks is refused");
 });
+
+test("corner drawings match what a card is about, and nothing that only contains the letters", async () => {
+  const { miniFor } = await import("../kit/course/layout.js");
+  const kind = (t) => miniFor(t).match(/data-mini="([^"]*)"/)?.[1] || "";
+  assert.equal(kind("Phagocytosis"), "phagocyt");
+  assert.equal(kind("Inorganic chemistry"), "inorganic", "inorganic isn't organic");
+  assert.equal(kind("Organic chemistry"), "organic");
+  for (const t of ["Facilitation", "Muscle contraction", "General principles", "Anatomy", "Storage disorders"]) assert.equal(miniFor(t), "", `"${t}" gets no picture`);
+});

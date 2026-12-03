@@ -200,3 +200,31 @@ a.ll-fget, a.ll-fget:visited, button.ll-fget { color: #fff !important; backgroun
 /* a lesson's own diagram card is flat in a band: no backdrop blur (it smudged the line of text above its top edge) */
 .ll-band figure.vx { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; background: #fff !important; box-shadow: 0 1px 2px rgba(22, 22, 48, .08) !important; }
 .ll-band figure.vx::before { content: none !important; }
+
+/* ---------- mini diagrams in the corners of cards and callouts (kit/course/layout.js miniFor): the diagrams' own
+   drawing style, no background, coloured by their box ---------- */
+.ll-mini { position: absolute; top: 12px; right: 12px; width: 52px; height: 52px; overflow: visible; pointer-events: none;
+  fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.ll-mini .s { fill: none; stroke: var(--mc); }
+.ll-mini .f { fill: var(--mc); fill-opacity: .14; stroke: var(--mc); }
+.ll-mini .d { fill: var(--mc); stroke: none; }
+.ll-mini .x { fill: var(--mc); stroke: var(--bg, #fff); stroke-width: 2.5; }
+.ll-mini .xs { fill: none; stroke: #fff; stroke-width: 2.6; }
+.ll-cards > li.ll-hasmini { position: relative; }
+.ll-cards > li.ll-hasmini > b { padding-right: 48px; }
+.ll-cards > li { --mc: var(--ll-1); }
+.ll-cards > li:nth-child(8n+2) { --mc: var(--ll-4); }
+.ll-cards > li:nth-child(8n+3) { --mc: var(--ll-2); }
+.ll-cards > li:nth-child(8n+4) { --mc: var(--ll-3); }
+.ll-cards > li:nth-child(8n+5) { --mc: var(--ll-5); }
+.ll-cards > li:nth-child(8n+6) { --mc: var(--ll-6); }
+.ll-cards > li:nth-child(8n+7) { --mc: var(--ll-7); }
+.ll-cards > li:nth-child(8n) { --mc: var(--ll-8); }
+.ll-hasmini:is(.lx-call, .mv-key, .co-pit, .mv-clin, .co-ex) { position: relative; padding-right: 80px !important; --mc: var(--k, #4641ff); }
+.ll-hasmini:is(.lx-call, .mv-key, .co-pit, .mv-clin, .co-ex) > .ll-mini { top: 14px; right: 16px; width: 56px; height: 56px; }
+@media (max-width: 640px) {
+  .ll-mini { width: 40px; height: 40px; top: 10px; right: 10px; }
+  .ll-hasmini:is(.lx-call, .mv-key, .co-pit, .mv-clin, .co-ex) { padding-right: 60px !important; }
+  .ll-hasmini:is(.lx-call, .mv-key, .co-pit, .mv-clin, .co-ex) > .ll-mini { width: 42px; height: 42px; }
+}
+@media print { .ll-mini { display: none; } }

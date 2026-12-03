@@ -732,3 +732,5 @@ main.seo .lesson-page .ex-try { display: inline-flex; margin-top: 12px; font-siz
 /* full width again (lesson-layout.css "the look, restored") */
 main.seo .lesson-page :is(.lp-goals, .lp-folds, .lp-files, .lesson-qa, section:has(> .qbank), .lesson-exam, .unit-nav, .related) { max-width: none; }
 main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: none; }
+main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini { padding-right: 84px !important; }
+@media (max-width: 640px) { main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini { padding-right: 62px !important; } }
