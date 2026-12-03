@@ -207,5 +207,41 @@
   "reason": "the hub lists study methods (active recall, spaced repetition, Pomodoro, Feynman technique), so it's named for what students search for: study methods, not a 'study glossary'",
   "evidence": "built <title> before the change: \"Study Glossary: Learning Science Terms in Plain English\"; Search Console 22-28 Nov: the glossary pages had 95 impressions and 0 clicks",
   "override": "owner asked on 2026-11-30 to ignore the 28-day rule and optimise every page title"
+ },
+ {
+  "date": "2026-12-03",
+  "pages": [
+   "terms/prevention-paradox/index.html",
+   "terms/saturation/index.html",
+   "terms/nudge/index.html",
+   "terms/validity/index.html",
+   "terms/delegation/index.html",
+   "terms/capacity/index.html",
+   "terms/tolerance/index.html",
+   "terms/heuristic/index.html",
+   "terms/radian/index.html",
+   "terms/autonomy/index.html",
+   "terms/discourse/index.html",
+   "terms/rf-value/index.html",
+   "terms/news2/index.html",
+   "terms/hyperkalaemia/index.html",
+   "terms/sampling-distribution/index.html",
+   "terms/active-transport/index.html",
+   "terms/relative-risk/index.html",
+   "terms/informed-consent/index.html"
+  ],
+  "field": "title and description",
+  "reason": "page-1 definition searches with no clicks: titles now use the words searchers type (meaning, what is, full form, the US spelling) and descriptions open with the definition itself, so the result answers the query before the click and shows it's the clearest explanation",
+  "evidence": "Search Console, last 3 months to 2026-11-30: these 18 pages had about 8,900 impressions and 2 clicks at average positions 6 to 11, e.g. prevention paradox 3,065 impressions, 0 clicks, position 9.3; saturation 730, 1 click, 7.4; nudge 701, 0, 7.7; NEWS2 searched as 'news medical full form'; hyperkalaemia searched as 'hyperkalemia' (position 5.9). Titles and descriptions before the change: {\"prevention-paradox\": [\"Prevention Paradox: Definition, Examples and Rose (1981)\", \"The prevention paradox explained: why measures that help a population offer little to each person, with Geoffrey Rose's examples and exam tips.\"], \"saturation\": [\"Saturation: Definition in Chemistry, Biology and Art\", \"Saturation explained: saturated solutions and hydrocarbons in chemistry, oxygen saturation in biology, and colour saturation in art, with examples.\"], \"nudge\": [\"Nudge Theory Explained: Definition and Real Examples\", \"What a nudge is, with real examples (defaults, opt-out pensions, fruit at eye level), the biases nudges use, and how to evaluate nudge theory in exams.\"], \"validity\": [\"Validity in Psychology: Types, Definition and Examples\", \"Validity explained: internal, external, ecological, face and concurrent validity, with examples, how it differs from reliability and how to improve it.\"], \"delegation\": [\"Delegation: Definition, Examples and the 5 Rights\", \"Delegation explained: passing on authority but not responsibility, with business and nursing examples, the five rights of delegation and exam tips.\"], \"capacity\": [\"Mental Capacity Act: The 4-Part Capacity Test Explained\", \"Mental capacity explained: the four-part test, the five principles of the Mental Capacity Act 2005 with examples, plus what capacity means in maths.\"], \"tolerance\": [\"Tolerance: Definition in Biology, Drugs and Engineering\", \"Tolerance explained: immune tolerance, drug tolerance, ecological range of tolerance and engineering tolerances, with examples and common mistakes.\"], \"heuristic\": [\"Heuristics Explained: Definition and Examples\", \"Heuristics explained: mental shortcuts like availability and anchoring, heuristics in A* search, and why good-enough answers often win, with examples.\"], \"radian\": [\"Radians Explained: Definition and Degrees to Radians\", \"Radians explained: what one radian is, how to convert degrees to radians (multiply by π/180), arc length and sector formulas, with worked examples.\"], \"autonomy\": [\"Autonomy in Ethics: Definition and Examples\", \"Autonomy explained: respecting people's right to decide for themselves, the four principles of ethics, informed consent and capacity, with examples.\"], \"discourse\": [\"What Is Discourse? Meaning, Foucault and Examples\", \"Discourse explained: language in use, and Foucault's idea of discourse as a system that shapes what can be known, with examples and discourse analysis.\"], \"rf-value\": [\"Rf Value: Meaning, Formula and Worked Example\", \"Rf values explained: the formula, a worked chromatography example, how to measure distances correctly, and how Rf values identify substances.\"], \"news2\": [\"NEWS2: Meaning, Parameters and Scoring Explained\", \"NEWS2 explained: the National Early Warning Score 2, its six physiological parameters, how the score triggers a response, and a worked nursing example.\"], \"hyperkalaemia\": [\"Hyperkalaemia: Meaning, Causes, ECG Changes, Treatment\", \"Hyperkalaemia explained: high blood potassium, common causes, ECG changes, why it's dangerous for the heart, and emergency treatment.\"], \"sampling-distribution\": [\"Sampling Distribution: Meaning and Central Limit Theorem\", \"Sampling distributions explained: how a statistic varies across samples, the central limit theorem, standard error, and a worked example.\"], \"active-transport\": [\"Active Transport: Meaning, Examples and vs Diffusion\", \"Active transport explained: moving substances against a concentration gradient using ATP and carrier proteins, examples in roots and the gut.\"], \"relative-risk\": [\"Relative Risk: Definition, Formula and Worked Example\", \"Relative risk explained: how to calculate it, how to read RR above and below 1, and why relative and absolute risk can tell very different stories.\"], \"informed-consent\": [\"Informed Consent: Definition, Examples and Valid Consent\", \"Informed consent explained for research and healthcare: what makes consent valid, the right to withdraw, Gillick competence and deception studies.\"]}",
+  "override": "owner asked on 2026-12-03 to improve the search results"
+ },
+ {
+  "date": "2026-12-03",
+  "pages": [
+   "terms/* (key terms without hand-written titles)"
+  ],
+  "field": "title",
+  "reason": "the automatic key-term title adds 'Meaning' (the word searchers add most) and reads 'What Is a Census?' rather than 'What Is Census?' when the definition shows the term is countable",
+  "evidence": "Search Console, last 3 months to 2026-11-30: 'meaning' is the most common modifier on Gradify's definition queries (e.g. nudge meaning 58, turning point meaning 37, autonomy meaning 15, delegation meaning 16 impressions); pattern before: 'What Is X? Simple Definition and Examples'"
  }
 ]
