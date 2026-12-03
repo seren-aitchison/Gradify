@@ -261,7 +261,7 @@ export function examScore(Q, ticked = []) {
   return (Q.links || []).length && !ticked.some((i) => Q.links.includes(i)) ? Math.min(got, Q.marks - 1) : got;
 }
 // whether an answer uses a marking point's key words (most of its longer words, matched on their stems)
-const STEM = (w) => w.toLowerCase().replace(/[.–-]+$/, "").replace(/(ing|ed|es|s|ly)$/, "");   // "neutral." is "neutral"; "4.5" stays
+const STEM = (w) => w.toLowerCase().replace(/[.–-]+$/, "").replace(/(ing|ed|es|s|ly)$/, "").replace(/e$/, "");   // "neutral." is "neutral"; "4.5" stays
 const KEYSTOP = new Set("about which their there these those with from into they them than then that this have does being much less more very also only each".split(" "));
 export function usesKeyWords(answer, point) {
   const words = new Set(String(answer).toLowerCase().match(/[a-z0-9.–-]{3,}/g)?.map(STEM) || []);
