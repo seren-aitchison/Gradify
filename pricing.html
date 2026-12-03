@@ -38,8 +38,8 @@
     .notice .ic { flex: none; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font: 700 13px var(--sans); background: rgba(255, 255, 255, .1); }
     .notice.ok { border-color: #5fe3a166; } .notice.ok .ic { background: #5fe3a1; color: #000; }
     .notice.warn { border-color: #ffc00266; } .notice.warn .ic { background: #ffc002; color: #000; }
-    .offer-banner { max-width: 900px; margin: 0 auto 24px; padding: 2px; border-radius: 20px; background: linear-gradient(135deg, #4641ff, #f055dd 35%, #ff5600 70%, #ffc002); }
-    .offer-banner > div { border-radius: 18px; background: #0b0b0e; padding: 20px 22px; display: grid; gap: 6px; }
+    .offer-banner { max-width: 900px; margin: 0 auto 24px; padding: 2px; border-radius: 12px; background: linear-gradient(135deg, #4641ff, #f055dd 35%, #ff5600 70%, #ffc002); }
+    .offer-banner > div { border-radius: 12px; background: #0b0b0e; padding: 20px 22px; display: grid; gap: 6px; }
     .offer-banner .k { font: 600 12px var(--sans); letter-spacing: 1.5px; text-transform: uppercase; color: #ffc002; }
     .offer-banner h2 { margin: 0; font-size: 22px; } .offer-banner p { margin: 0; color: var(--mute); line-height: 1.5; }
     .offer-banner code { font: 700 15px var(--mono, monospace); letter-spacing: 2px; color: #fff; border: 1px dashed #f055dd; border-radius: 8px; padding: 2px 8px; }
@@ -49,7 +49,7 @@
     .plan .tag { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--mute); }
     .plan h4 { margin: 6px 0 -4px; font-size: 13px; letter-spacing: .02em; color: var(--fg); }
     .plan .soon { font: 600 11px var(--sans); letter-spacing: .04em; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line-strong); color: var(--mute); }
-    .plan { position: relative; padding: 28px; border-radius: 18px; display: flex; flex-direction: column; gap: 18px; }
+    .plan { position: relative; padding: 28px; border-radius: 12px; display: flex; flex-direction: column; gap: 18px; }
     .plan h2 { margin: 0; font-size: 22px; letter-spacing: -.01em; display: flex; align-items: center; gap: 10px; }
     .plan .for { margin: 4px 0 0; color: var(--mute); line-height: 1.5; }
     .price { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
@@ -85,7 +85,7 @@
     td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
     tbody th { font-weight: 500; }
     .faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-    .faq details { padding: 6px 18px; border-radius: 20px; background: var(--g-tile) !important; border: 1px solid var(--g-edge) !important; box-shadow: var(--g-shadow) !important; align-self: start; }
+    .faq details { padding: 6px 18px; border-radius: 12px; background: var(--g-tile) !important; border: 1px solid var(--g-edge) !important; box-shadow: var(--g-shadow) !important; align-self: start; }
     .faq details::before, .faq details::after { display: none !important; }
     .faq summary { cursor: pointer; font-weight: 600; line-height: 1.4; padding: 11px 0; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--g-ink); }
     .faq summary::-webkit-details-marker { display: none; }
@@ -224,7 +224,7 @@
       <div class="hub-foot-cols">
         <div class="hub-foot-brand"><b>Gradify™</b><p>Turn your notes into flashcards checked against what you wrote, and revise them at the right time.</p></div>
         <nav aria-label="Gradify"><b>Gradify</b><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html">Pricing</a><a href="/#find">Gradify sites</a><a href="/journey.html">Journey</a><a href="/app.html">Open Gradify</a></nav>
-        <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/subjects/">All subjects</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-prep/">Exam preparation</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
+        <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/revision/">Revision topics</a><a href="/library/">Student library</a><a href="/subjects/">All subjects</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-prep/">Exam preparation</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
         <nav aria-label="Popular tools"><b>Popular tools</b><a href="/tools/degree-classification-calculator/">Degree calculator</a><a href="/tools/final-grade-calculator/">Final grade needed</a><a href="/tools/cram-planner/">Cram planner</a><a href="/tools/study-timer/">Study timer</a><a href="/tools/citation-helper/">Citation helper</a><a href="/pdf-to-flashcards/">PDF to flashcards</a></nav>
         <nav aria-label="About Gradify"><b>About</b><a href="/about.html">About</a><a href="/quality.html">Quality</a><a href="/ambassadors.html">Ambassadors</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/site-map.html">Site map</a><a href="mailto:hello@getgradify.com">Contact</a><a href="https://www.tiktok.com/@gradify7" rel="me noopener" target="_blank">TikTok</a></nav>
       </div>

@@ -29,7 +29,7 @@
   --bar-bg: rgba(14, 14, 16, .9);
   /* a spectrum made from the Gradify brand colours, used sparingly */
   --spectrum: linear-gradient(90deg, #4641ff, #8c27ca 20%, #f055dd 38%, #e52153 54%, #ff5600 70%, #ffc002 84%, #40d4b1);
-  --radius: 14px;
+  --radius: 12px;
   --page: 1680px;      /* page width: wide, close to the edges, like TechGradify */
   --gutter: 32px;      /* space between the content and the window edge */
   --bar-bleed: 20px;   /* the top bar reaches this much further than the content */
@@ -227,7 +227,7 @@ a { color: inherit; }
 .skip-link { position: absolute; left: 16px; top: -64px; z-index: 70; padding: 8px 14px; border-radius: 10px; background: var(--invert-bg); color: var(--invert-fg); font-weight: 600; text-decoration: none; }
 .skip-link:focus { top: 12px; }
 /* the hub footer (scripts/sync-headers.mjs): the same on every hub page */
-.hub-foot { margin: 64px 0 28px; padding: 28px 28px 22px; border-radius: 20px; font-size: 14px; color: var(--mute); }
+.hub-foot { margin: 64px 0 28px; padding: 28px 28px 22px; border-radius: 12px; font-size: 14px; color: var(--mute); }
 .hub-foot-cols { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 24px; }
 .hub-foot-brand b { font-size: 18px; color: var(--fg); }
 .hub-foot-brand p { margin: 6px 0 0; max-width: 26em; }
@@ -243,7 +243,7 @@ a { color: inherit; }
   position: sticky; top: 10px; z-index: 10;
   margin-top: 10px;
   display: flex; align-items: center; gap: 16px;
-  padding: 8px 8px 8px 16px; border-radius: 16px;
+  padding: 8px 8px 8px 16px; border-radius: 12px;
   margin-inline: calc(-1 * var(--bar-bleed));
 }
 .brand { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 600; text-decoration: none; font-size: 17px; letter-spacing: -.01em; }
@@ -283,7 +283,7 @@ a { color: inherit; }
 .menu-btn { display: none; }
 .menu {
   position: absolute; top: calc(100% + 8px); right: 0; width: min(300px, 100%); z-index: 20;
-  display: flex; flex-direction: column; padding: 10px; border-radius: 14px;
+  display: flex; flex-direction: column; padding: 10px; border-radius: 12px;
   background: #0e0e0e;
   background: light-dark(#ffffff, #0e0e0e); border: 1px solid var(--line-strong);
   box-shadow: inset 0 1px 0 var(--edge), 0 24px 50px -20px rgba(0, 0, 0, .9);
@@ -463,10 +463,10 @@ header.bar.glass, header.sub-nav.glass {
 .a-suggest { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; color: var(--mute); }
 .a-suggest span { flex-basis: 100%; }
 .a-chip { padding: 6px 12px; border-radius: 99px; border: 1px dashed var(--line-strong); background: transparent; color: var(--fg); font: inherit; font-size: 13px; cursor: pointer; }
-.a-set { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 0; display: grid; gap: 8px; }
+.a-set { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 0; display: grid; gap: 8px; }
 .a-set legend { font-weight: 700; padding: 0 4px; }
 .a-more { display: grid; gap: 12px; }
-.a-more > summary { cursor: pointer; font-weight: 700; padding: 10px 14px; border: 1px solid var(--line); border-radius: 14px; list-style-position: inside; }
+.a-more > summary { cursor: pointer; font-weight: 700; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; list-style-position: inside; }
 .a-more[open] > summary { margin-bottom: 4px; }
 .a-why { margin: 0; font-size: 13px; color: var(--mute); }
 .a-opts { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -510,7 +510,7 @@ header.bar.glass, header.sub-nav.glass {
    the screen, so the footer doesn't show and then jump down twice */
 #course { min-height: 100vh; min-height: 100dvh; }
 #course:empty::before {
-  content: ""; display: block; height: 260px; margin-top: 24px; border-radius: 22px; border: 1px solid var(--line);
+  content: ""; display: block; height: 260px; margin-top: 24px; border-radius: 12px; border: 1px solid var(--line);
   background: linear-gradient(100deg, rgba(var(--ink-rgb), .03) 30%, rgba(var(--ink-rgb), .08) 50%, rgba(var(--ink-rgb), .03) 70%) 0 0 / 300% 100%;
   animation: course-wait 1.4s ease-in-out infinite;
 }
@@ -538,7 +538,7 @@ header.bar.glass, header.sub-nav.glass {
    the accent colour, a bold title, a muted reason and pill buttons. docs/DESIGN-SYSTEM.md, "Action card". */
 :root { --g-brand: linear-gradient(135deg, #4641ff 0%, #9b3cf0 42%, #e0409f 72%, #ff6a2b 100%); --g-accent: #8a87ff; --g-btn: #5b55ff; --g-tile: #16161f; --g-ink: #fff; --g-sub: #b4b4c8; --g-edge: rgba(255, 255, 255, .08); --g-shadow: none; }
 :root:not([data-theme="dark"]) { --g-accent: #4641ff; --g-btn: #4641ff; --g-tile: #fff; --g-ink: #0d0d1f; --g-sub: #4a4a63; --g-edge: rgba(22, 22, 48, .07); --g-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 4px 14px rgba(22, 22, 48, .05); }
-.g-action { position: relative; display: flex; gap: 14px; align-items: flex-start; padding: 18px; border-radius: 22px; background: var(--g-tile); color: var(--g-ink); border: 1px solid var(--g-edge); box-shadow: var(--g-shadow); }
+.g-action { position: relative; display: flex; gap: 14px; align-items: flex-start; padding: 18px; border-radius: 12px; background: var(--g-tile); color: var(--g-ink); border: 1px solid var(--g-edge); box-shadow: var(--g-shadow); }
 .g-action::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; background: var(--g-brand); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
 .g-sq { width: 40px; height: 40px; flex: none; border-radius: 12px; display: grid; place-items: center; color: #fff; background: var(--g-brand); }
 .g-sq svg { width: 22px; height: 22px; }
@@ -562,7 +562,7 @@ header.bar.glass, header.sub-nav.glass {
    muted line; the whole tile is the link. Colours cycle indigo, pink, orange, amber, or set --k on an <li>. ---------- */
 .g-tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; text-align: left; }
 .g-tiles > li { --k: #4641ff; } .g-tiles > li:nth-child(4n+2) { --k: #c42a8c; } .g-tiles > li:nth-child(4n+3) { --k: #e1540f; } .g-tiles > li:nth-child(4n+4) { --k: #b97a00; }
-.g-tiles a { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 12px; row-gap: 2px; align-items: center; height: 100%; box-sizing: border-box; padding: 14px 16px; border-radius: 20px;
+.g-tiles a { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 12px; row-gap: 2px; align-items: center; height: 100%; box-sizing: border-box; padding: 14px 16px; border-radius: 12px;
   background: var(--g-tile); border: 1px solid var(--g-edge); box-shadow: var(--g-shadow); color: var(--g-ink); text-decoration: none;
   transition: transform .32s cubic-bezier(.32, .72, 0, 1), box-shadow .32s cubic-bezier(.32, .72, 0, 1); }
 .g-tiles a:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgba(22, 22, 48, .06), 0 12px 28px rgba(22, 22, 48, .1); }
@@ -702,7 +702,7 @@ html:root body, html:root body.sub-page { background: transparent; }
    course's illustration sits; the edge gleams in the course's colour. The header's copy of the drawing steps aside. ---------- */
 :root .co :is(.co-hero, .cx-hero) {
   --gleam: color-mix(in oklab, var(--a, #4641ff) 82%, var(--fg));
-  position: relative; border: 0; border-radius: 22px; overflow: hidden;
+  position: relative; border: 0; border-radius: 12px; overflow: hidden;
   background:
     linear-gradient(118deg, transparent 18%, rgba(255, 255, 255, .55) 27%, transparent 38%),
     linear-gradient(100deg, color-mix(in srgb, var(--a, #4641ff) 13%, #fff) 0%, color-mix(in srgb, var(--b, #f055dd) 7%, #fff) 30%, #fff 56%, #fff 100%);

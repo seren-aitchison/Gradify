@@ -18,7 +18,7 @@
   --ds-caption: 14px;
   --ds-space-1: 4px; --ds-space-2: 8px; --ds-space-3: 12px; --ds-space-4: 16px; --ds-space-5: 24px; --ds-space-6: 32px;
   --ds-space-7: 48px; --ds-space-8: 64px; --ds-space-9: 96px; --ds-space-10: 128px; --ds-space-section: clamp(88px, 11vw, 160px);
-  --ds-radius-sm: 12px; --ds-radius-md: 18px; --ds-radius-lg: 28px; --ds-radius-pill: 980px;
+  --ds-radius-sm: 12px; --ds-radius-md: 12px; --ds-radius-lg: 12px; --ds-radius-pill: 980px;
   --ds-width-text: 760px; --ds-width-content: 1080px; --ds-width-wide: 1360px;
   --ds-ease: cubic-bezier(0.28, 0.11, 0.32, 1); --ds-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ds-fast: 180ms; --ds-base: 320ms; --ds-slow: 700ms; --ds-reveal-distance: 28px;

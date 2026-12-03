@@ -79,6 +79,8 @@ export function fitDesc(d, max = 155) {
 }
 
 // a link-preview image per section, so a shared tool, topic or guide doesn't look like every other page
+// each revision topic's subject (kept in step with scripts/seo/clusters.mjs by tests/clusters.test.mjs)
+export const REVISION_SUBJECT = { "quantitative-chemistry": "chemistry", "genetic-crosses": "biology", "ecology-sampling": "ecology", "physics-calculations": "physics", "chemical-bonding": "chemistry", "cell-biology": "biology", algebra: "maths", "organic-chemistry": "chemistry" };
 const OG_SECTIONS = ["tools", "topics", "guides", "checklists", "compare", "vs", "terms", "questions", "study-plan"];
 // the most specific preview image a page has (scripts/og/build-og.mjs): its feature, its lesson's diagram, its subject;
 // then its section's image; then the site's. Alt text comes from the images' manifest.
@@ -87,7 +89,9 @@ const ogFile = (path) => {
   const p = String(path), m = p.match(/^features\/([^/]+)\//) , l = p.match(/^lessons\/([^/]+)\/([^/]+)\//), t = p.match(/^(?:topics|questions|exam-traps|lessons)\/([^/]+)\//);
   // a tool, comparison or landing page's own card (its name and an icon for what it does)
   const own = p.match(/^(tools|compare)\/([^/]+)\/index\.html$/), land = p.match(/^([a-z0-9]+(?:-[a-z0-9]+)*-to-[a-z0-9-]+)\/index\.html$/);
-  for (const f of [m && `assets/og/features/${m[1]}.jpg`, l && `assets/og/lessons/${l[1]}-${l[2]}.jpg`, own && `assets/og/${own[1]}/${own[2]}.jpg`, land && `assets/og/pages/${land[1]}.jpg`, t && `assets/og/subjects/${t[1]}.jpg`]) if (f && OG[f]) return f;
+  // a revision topic (scripts/seo/clusters.mjs) uses its subject's card
+  const rev = p.match(/^revision\/([^/]+)\//), revSubject = rev && REVISION_SUBJECT[rev[1]];
+  for (const f of [revSubject && `assets/og/subjects/${revSubject}.jpg`, m && `assets/og/features/${m[1]}.jpg`, l && `assets/og/lessons/${l[1]}-${l[2]}.jpg`, own && `assets/og/${own[1]}/${own[2]}.jpg`, land && `assets/og/pages/${land[1]}.jpg`, t && `assets/og/subjects/${t[1]}.jpg`]) if (f && OG[f]) return f;
   return null;
 };
 export const ogFor = (path) => { const f = ogFile(path); if (f) return `${ORIGIN}/${f}`; const s = String(path).split("/")[0]; const k = s === "vs" ? "compare" : s === "exam-traps" ? "questions" : s; return OG_SECTIONS.includes(k) ? `${ORIGIN}/assets/og/${k}.png` : `${ORIGIN}/assets/og.png`; };

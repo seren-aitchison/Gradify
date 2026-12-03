@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A Study Pack Shared With You · Gradify</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="A flashcard study pack a friend made with Gradify. Study it free in your browser, then save it to your own Gradify.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gradify">
+  <meta property="og:title" content="A study pack shared with you on Gradify">
+  <meta property="og:description" content="Flashcards from a friend's notes. Study them free, then save them to your own Gradify.">
+  <meta property="og:image" content="https://getgradify.com/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/icons/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/kit/styles/base.css">
+  <script src="/kit/core/theme-boot.js"></script>
+  <style>
+    body { background: var(--bg); }
+    .top { max-width: 760px; margin: 0 auto; padding: 18px 16px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .brand { font-weight: 800; font-size: 19px; color: var(--fg); text-decoration: none; letter-spacing: -.01em; }
+    main { max-width: 760px; margin: 0 auto; padding: 28px 16px 80px; display: grid; gap: 22px; }
+    .kicker { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); margin: 0; }
+    h1 { font-size: clamp(28px, 5vw, 42px); letter-spacing: -.02em; line-height: 1.1; margin: 6px 0 6px; text-wrap: balance; }
+    .sub { color: var(--mute); margin: 0; }
+    .study { border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 26px 22px; display: grid; gap: 16px; min-height: 260px; align-content: start; }
+    .study-top { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; color: var(--mute); }
+    .front { font-size: clamp(20px, 3.2vw, 26px); font-weight: 650; line-height: 1.3; margin: 0; }
+    .back { font-size: 18px; line-height: 1.5; margin: 0; padding-top: 14px; border-top: 1px solid var(--line); }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .bar { height: 6px; border-radius: 99px; background: var(--line); overflow: hidden; }
+    .bar i { display: block; height: 100%; width: 0; background: #22c55e; transition: width .25s; }
+    .save { border-radius: 12px; padding: 22px; display: grid; gap: 10px; background: linear-gradient(160deg, rgba(139, 92, 246, .10), rgba(34, 197, 94, .10)); border: 1px solid var(--line); }
+    .save h2 { margin: 0; font-size: 22px; }
+    .fine { font-size: 13px; color: var(--mute); margin: 0; }
+    details { border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; background: var(--panel); }
+    summary { cursor: pointer; font-weight: 650; min-height: 32px; }
+    ol.all { margin: 10px 0 0; padding-left: 22px; display: grid; gap: 10px; }
+    ol.all b { display: block; } ol.all span { color: var(--mute); }
+    .empty { text-align: center; padding: 40px 0; }
+    .done { color: #16a34a; font-weight: 650; margin: 0; }
+  </style>
+
+  <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
+  <link rel="modulepreload" href="/kit/data/share-pack.js">
+  <!-- /module-preload --></head>
+<body>
+  <header class="top"><a class="brand" href="/">Gradify</a><a class="btn btn-light btn-sm" href="/app.html#/new" data-cta="pack-own">Make your own</a></header>
+  <main id="pack" aria-live="polite"><p class="sub">Opening the study pack…</p></main>
+  <script type="module">
+    import { decodePack, PENDING } from "/kit/data/share-pack.js";
+    const root = document.getElementById("pack");
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const ga = (n, p = {}) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
+    const code = new URLSearchParams(location.hash.slice(1)).get("p");
+    const pack = code ? await decodePack(code) : null;
+    if (!pack) {
+      root.innerHTML = `<div class="empty"><h1>This link doesn't open a study pack</h1><p class="sub">It may have been cut short when it was copied. Ask for the link again, or make a pack from your own notes.</p><p class="row" style="justify-content:center;margin-top:18px"><a class="btn btn-primary lg" href="/app.html#/new">Make a study pack</a></p></div>`;
+    } else {
+      document.title = `${pack.title}: ${pack.cards.length} Flashcards · Gradify`;
+      ga("pack_open", { cards: pack.cards.length });
+      let i = 0, seen = 0, shown = false;
+      root.innerHTML = `
+        <div><p class="kicker">A study pack shared with you</p><h1>${esc(pack.title)}</h1><p class="sub">${pack.cards.length} flashcards, made with Gradify from a friend's notes. Study them here, free.</p></div>
+        <section class="study" aria-label="Study the cards">
+          <div class="study-top"><span id="pos"></span><span>Tap “Show answer”, then go on</span></div>
+          <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+          <p class="front" id="front"></p>
+          <p class="back" id="back" hidden></p>
+          <div class="row"><button type="button" class="btn btn-primary lg" id="flip">Show answer</button><button type="button" class="btn btn-light lg" id="next" hidden>Next card</button></div>
+        </section>
+        <section class="save" aria-labelledby="save-h">
+          <h2 id="save-h">Keep this pack, and remember it for good</h2>
+          <p class="sub">Save it to your own Gradify and it brings each card back just before you'd forget it. It turns your own notes into packs like this one, too.</p>
+          <div class="row"><button type="button" class="btn btn-primary lg" id="save">Save to my Gradify, free</button><a class="btn btn-ghost lg" href="/app.html#/new" data-cta="pack-own">Make a pack from my notes</a></div>
+          <p class="fine">Free, no card. Saved on this device straight away; create a free account any time to keep it on every device.</p>
+        </section>
+        <details><summary>See all ${pack.cards.length} cards</summary><ol class="all">${pack.cards.map((c) => `<li><b>${esc(c.front)}</b><span>${esc(c.back)}</span></li>`).join("")}</ol></details>
+        <p class="fine">Made by a Gradify student from their own notes. Gradify hasn't checked these cards, so check anything that matters against your course.</p>`;
+      const $ = (id) => document.getElementById(id);
+      const show = () => {
+        const c = pack.cards[i]; shown = false;
+        $("pos").textContent = `Card ${i + 1} of ${pack.cards.length}`; $("bar").style.width = `${(seen / pack.cards.length) * 100}%`;
+        $("front").textContent = c.front; $("back").textContent = c.back; $("back").hidden = true; $("flip").hidden = false; $("next").hidden = true;
+      };
+      $("flip").addEventListener("click", () => {
+        $("back").hidden = false; $("flip").hidden = true; $("next").hidden = false; $("next").focus();
+        if (!shown) { shown = true; seen = Math.max(seen, i + 1); $("bar").style.width = `${(seen / pack.cards.length) * 100}%`; if (seen === 1) ga("pack_study_start", { cards: pack.cards.length }); }
+      });
+      $("next").addEventListener("click", () => {
+        if (i + 1 < pack.cards.length) { i++; show(); return; }
+        ga("pack_study_done", { cards: pack.cards.length });
+        $("next").hidden = true;
+        $("back").insertAdjacentHTML("afterend", `<p class="done">You've been through all ${pack.cards.length} cards. Save the pack and Gradify brings back the ones you need, when you need them.</p>`);
+        $("save").scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+      $("save").addEventListener("click", () => {
+        const json = JSON.stringify(pack);
+        try { sessionStorage.setItem(PENDING, json); } catch { /* storage blocked */ }
+        try { localStorage.setItem(PENDING, json); } catch { /* storage blocked */ }
+        ga("pack_save", { cards: pack.cards.length });
+        location.href = "/app.html#/shared";
+      });
+      show();
+    }
+  </script>
+</body>
+</html>

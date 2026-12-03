@@ -5,6 +5,10 @@ import { toast as uiToast } from "../ui/feedback.js";
 import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
+import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
+import { claimIfReferred, myCode, myStats, linkFor, REWARDS_ON } from "../data/referrals.js";
+import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
+import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
 import { actionCard } from "../core/action-card.js";
 import { tile, ink } from "../core/colour.js";
 import { SAMPLE, readFile } from "../notes/studio.js";
@@ -220,7 +224,7 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const routes = { offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
+const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -307,6 +311,11 @@ function decorate(root) {
   boxes.forEach((el, i) => { el.style.setProperty("--i", Math.min(i, 14)); el.classList.add("flow"); });
 }
 
+// what the welcome screens need from the app (kit/app/welcome-view.js)
+const welcomeDeps = () => ({ view, store, icon, esc, toast, saveLearner, learnerOf, getProfile: () => profile, setProfile: (p) => { profile = p; },
+  cloudReady: () => cloudConfigured(), signedIn: () => store?.mode === "cloud", proOnSale: () => PLUS_ON_SALE,
+  onFree: () => ACCESS.enforced && ACCESS.plan === "free", priceLabel: () => `£${PLAN_PRICES.plus.month / 100}/month` });
+
 // each opening of a screen has a number: one that finishes after another has started (its data was slow, and the
 // learner moved on) doesn't put its error, tabs or arrival over the screen that's showing now
 let routeSeq = 0;
@@ -318,7 +327,13 @@ async function route() {
   // Opening the app itself ("Open Gradify", "Start free": no screen named) lands someone new on Bring your notes.
   // Any screen they ask for opens directly: set-up (#/start, "What do you want to achieve?") is never put in front of
   // a destination. It's offered instead, as a card on Today and from Account (docs/product/UX-SPEC.md, onboarding).
-  if (needsSetup(profile) && !location.hash.replace(/^#\/?/, "")) { location.replace("#/new"); return; }
+  // Someone new gets the welcome (#/welcome: how they like to learn, then their study space). Once the
+  // "welcome-first-screen" experiment is approved and running, half of consenting visitors go straight to Bring your
+  // notes instead, so the welcome is measured against the old first screen (kit/core/experiments.js). A subject's own
+  // app (/lawgradify/app.html) already knows the subject, so it keeps Bring your notes first.
+  // Back from a sign-in link made on the welcome's account screen, they carry on where they were.
+  if (!location.hash.replace(/^#\/?/, "")) { const back = welcomeResume(); if (back) { location.replace(back); return; } }
+  if (needsSetup(profile) && !location.hash.replace(/^#\/?/, "")) { location.replace(SITE || welcomeVariant() === "notes-first" ? "#/new" : "#/welcome/1"); return; }
   appNav.markCurrent();
   // a Pro prompt belongs to the screen that opened it: leaving the screen closes it
   document.querySelector("dialog.plus-prompt")?.close();
@@ -397,15 +412,87 @@ function wireSavePanel() {
 // once signed in: an easy way to bring a study group along (tagged, so invites show up in first_touch)
 function sharePanel() {
   return `<article class="panel glass share-panel"><div><h3>Revising with friends?</h3><p class="sub">Send them Gradify. They can turn their own notes into checked flashcards in about a minute, free.</p></div>
-    <button type="button" class="btn btn-light lg btn-sm" id="share-gradify"><span>Share Gradify</span></button></article>`;
+    <button type="button" class="btn btn-light lg btn-sm" id="share-gradify"><span>Share Gradify</span></button>${store?.mode === "cloud" ? `<a class="sub" href="#/invite">Your invite link and friends who joined</a>` : ""}</article>`;
 }
 function wireSharePanel() {
   $("#share-gradify")?.addEventListener("click", async () => {
-    const url = "https://getgradify.com/?utm_source=invite&utm_medium=share";
+    const url = store?.mode === "cloud" ? await myCode(store).then(linkFor).catch(() => "https://getgradify.com/?utm_source=invite&utm_medium=share") : "https://getgradify.com/?utm_source=invite&utm_medium=share";
+    globalThis.gradifyConsent?.event("referral_link_share", { where: "panel" });
     const text = "I'm using Gradify to turn my notes into flashcards. It's free:";
     try { if (navigator.share) { await navigator.share({ title: "Gradify", text, url }); return; } } catch { return; /* cancelled */ }
     try { await navigator.clipboard.writeText(`${text} ${url}`); toast("Link copied. Paste it in your group chat."); } catch { toast(url); }
   });
+}
+
+// a study pack sent as a link (kit/data/share-pack.js): the friend studies it free, then saves it to their own Gradify
+function packShareHtml(n) {
+  return `<article class="panel glass share-panel"><div><h3>Revising with friends?</h3><p class="sub">Send them this pack. They can study ${n > 60 ? "the first 60" : `all ${n}`} cards free, no account needed, and save them to their own Gradify.</p></div>
+    <button type="button" class="btn btn-light lg btn-sm" id="share-pack"><span>Share this pack</span></button></article>`;
+}
+function wirePackShare(title, cards) {
+  $("#share-pack")?.addEventListener("click", async () => {
+    const url = await shareLink(title, cards, location.origin.includes("localhost") ? location.origin : "https://getgradify.com");
+    globalThis.gradifyConsent?.event("pack_share", { cards: Math.min(cards.length, 60) });
+    const text = `${title}: flashcards to revise with. Free on Gradify:`;
+    try { if (navigator.share) { await navigator.share({ title, text, url }); return; } } catch { return; /* cancelled */ }
+    try { await navigator.clipboard.writeText(url); toast("Link copied. Paste it in your group chat."); } catch { toast("Couldn't copy the link on this browser."); }
+  });
+}
+// #/shared: a pack saved from pack.html becomes the learner's own study pack, then opens
+async function renderShared() {
+  let raw = null;
+  try { raw = sessionStorage.getItem(PENDING_PACK) || localStorage.getItem(PENDING_PACK); sessionStorage.removeItem(PENDING_PACK); localStorage.removeItem(PENDING_PACK); } catch { /* storage blocked */ }
+  let pack = null; try { pack = cardsFrom({ v: 1, t: JSON.parse(raw).title, c: JSON.parse(raw).cards.map((c) => [c.front, c.back, c.topic]) }); } catch { pack = null; }
+  if (!pack) { view.innerHTML = `<div class="panel glass"><h3>No shared pack to save</h3><p class="sub">Open the link you were sent again, then press “Save to my Gradify”.</p><a class="btn btn-primary lg" href="#/new"><span>Make a pack from my notes</span></a></div>`; return; }
+  const doc = await store.addDocument({ title: pack.title, site: profile.site, file_name: null, pages: null, text: "" });
+  await store.addCards(pack.cards.map((c) => ({ document_id: doc.id, topic: c.topic, front: c.front, back: c.back, kind: "definition", grounded: "bonus" })));
+  globalThis.gradifyConsent?.event("pack_saved", { cards: pack.cards.length });
+  toast(`Saved ${pack.cards.length} cards to your Gradify.`);
+  location.replace(`#/deck/${doc.id}`);
+}
+
+// #/invite: the learner's own invite link and how many friends joined and subscribed (counts only). Rewards are off
+// until the owner switches them on (kit/data/referrals.js REWARDS_ON), so nothing here promises one.
+async function renderInvite() {
+  if (store?.mode !== "cloud") { view.innerHTML = `<div class="panel glass"><h3>Invite friends</h3><p class="sub">Sign in to get your own invite link.</p><a class="btn btn-primary lg" href="#/account"><span>Sign in</span></a></div>`; return; }
+  const [code, st] = await Promise.all([myCode(store), myStats(store).catch(() => ({ joined: 0, paying: 0, rewarded: 0 }))]);
+  const url = linkFor(code);
+  view.innerHTML = `<section class="invite"><h1>Invite friends to Gradify</h1>
+    <p class="sub">Revising is easier together. Send your link: your friends get the same free Gradify, and you can see how many joined.</p>
+    <div class="panel glass invite-link"><input readonly value="${esc(url)}" aria-label="Your invite link"><div class="row-actions"><button type="button" class="btn btn-primary lg" id="inv-share"><span>Share my link</span></button><button type="button" class="btn btn-light lg" id="inv-copy"><span>Copy</span></button></div></div>
+    <div class="deck-stats"><div><b>${st.joined}</b><span>friends joined</span></div><div><b>${st.paying}</b><span>on Gradify Pro</span></div>${REWARDS_ON ? `<div><b>${st.rewarded}</b><span>rewards earned</span></div>` : ""}</div>
+    <p class="sub">${REWARDS_ON ? "" : "We only count friends who join through your link. You'll see their number, never who they are."}</p></section>`;
+  const text = "I revise with Gradify: free notes-to-flashcards, revision plans and calculators. Join me:";
+  $("#inv-copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText(url); toast("Copied. Paste it in your group chat."); globalThis.gradifyConsent?.event("referral_link_copy"); } catch { toast(esc(url)); } });
+  $("#inv-share").addEventListener("click", async () => {
+    globalThis.gradifyConsent?.event("referral_link_share", { where: "invite" });
+    try { if (navigator.share) { await navigator.share({ title: "Gradify", text, url }); return; } } catch { return; }
+    try { await navigator.clipboard.writeText(`${text} ${url}`); toast("Copied. Paste it in your group chat."); } catch { toast(esc(url)); }
+  });
+}
+
+// #/library (your submissions) and #/review (moderators): kit/app/library-views.js
+function renderLibraryRoute() { return renderMyLibrary({ view, store, esc, toast, signedIn: store?.mode === "cloud" }); }
+function renderReviewRoute() { return renderReview({ view, store, esc, toast, signedIn: store?.mode === "cloud" }); }
+// #/import-plan: a timetable made with the free revision timetable generator (tools/revision-timetable-generator/)
+// becomes study blocks in the learner's plan. Checked on the way in; anything already in the plan isn't added twice.
+async function renderImportPlan() {
+  let raw = null; try { raw = JSON.parse(localStorage.getItem("gradify.import.plan") || "null"); localStorage.removeItem("gradify.import.plan"); } catch { raw = null; }
+  const blocks = (Array.isArray(raw?.blocks) ? raw.blocks : []).filter((b) => /^\d{4}-\d{2}-\d{2}$/.test(b?.day || "") && b.day >= today()
+    && Number.isInteger(b.start_min) && Number.isInteger(b.end_min) && b.start_min >= 0 && b.end_min > b.start_min && b.end_min <= 1440 && typeof b.title === "string").slice(0, 400);
+  if (!blocks.length) { view.innerHTML = `<div class="panel glass"><h3>No timetable to add</h3><p class="sub">Make one with the free revision timetable generator, then press “add this timetable to your Smart Plan”.</p><a class="btn btn-primary lg" href="/tools/revision-timetable-generator/"><span>Make a revision timetable</span></a></div>`; return; }
+  view.innerHTML = '<div class="loading" aria-busy="true"></div>';
+  const have = await store.listBlocks(blocks[0].day, blocks.at(-1).day).catch(() => []);
+  const key = (b) => `${b.day}|${b.start_min}|${String(b.title).trim().toLowerCase()}`, seen = new Set(have.map(key));
+  let added = 0;
+  for (const b of blocks) {
+    if (seen.has(key(b))) continue;
+    try { await store.saveBlock({ day: b.day, start_min: b.start_min, end_min: b.end_min, title: b.title.slice(0, 120), cal: "study" }); added++; seen.add(key(b)); }
+    catch (e) { console.warn("Block not added", e?.message); break; }
+  }
+  globalThis.gradifyConsent?.event("timetable_imported", { blocks: added });
+  toast(added ? `Added ${added} study blocks to your Smart Plan.` : "Your timetable is already in your Smart Plan.");
+  location.replace("#/plan");
 }
 
 // ---------- The Gradify Pro launch offer ----------
@@ -679,12 +766,13 @@ const GROUNDED = {
 // The moment of value: a study pack has just been made. Learners on Free see what Gradify Pro would do with it, once a
 // week at most (a "Not now" hides it for 7 days). Only when Pro is on sale and plans are enforced for this learner.
 const UPSELL_KEY = "gradify.upsell.deck";
-function deckUpgradeHtml(n) {
+function deckUpgradeHtml(n, title = "this pack") {
   if (store.mode !== "cloud" || !PLUS_ON_SALE || !ACCESS.enforced || ACCESS.plan !== "free" || n < 3) return "";
   const hidden = Number(readJsonSafe(UPSELL_KEY, 0)) || 0;
   if (Date.now() - hidden < 7 * 864e5) return "";
-  return actionCard({ cls: "deck-upgrade", kicker: "Gradify Pro", title: `Let Gradify plan when to revise these ${n} cards`, iconSvg: icon("calendar"),
-    why: "Gradify Pro builds your revision plan around your exam date, puts it in your calendar, reminds you when it's time, and works on every device.",
+  // the outcome, in the context of what they've just made; the price, the free plan and the confirmation step all said plainly
+  return actionCard({ cls: "deck-upgrade", kicker: "Take your revision further", title: `Turn these ${n} cards into a revision schedule`, iconSvg: icon("calendar"),
+    why: `You've made “${String(title).slice(0, 60)}”. Gradify Pro schedules when to revise it around your exam, shows the topics that need more practice, tracks your progress across subjects, and lets you make unlimited study packs. £${PLAN_PRICES.plus.month / 100}/month, cancel anytime. The free plan stays available, and no subscription starts until you confirm it at checkout.`,
     actions: [{ label: TRIAL_DAYS > 0 ? `Try Pro free for ${TRIAL_DAYS} days` : "Get Gradify Pro", icon: "sparkles", attrs: "data-upgrade" }, { label: "Not now", soft: true, attrs: "data-upgrade-later" }] });
 }
 function wireDeckUpgrade() {
@@ -721,10 +809,11 @@ async function renderDeck(id) {
       <div class="${flagged.length ? "warn" : ""}"><b>${flagged.length}</b><span>to check</span></div>
       <div><b>${cards.filter(isLearned).length}</b><span>learned</span></div>
     </div>
-    ${deckUpgradeHtml(cards.length)}
+    ${deckUpgradeHtml(cards.length, doc.title)}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it schedules these cards and your next ones around it. About a minute.") : ""}
     ${store.mode !== "cloud" && cloudConfigured() ? savePanel(`Save these ${cards.length} cards to your free account`, "Keep this pack on every device, and let Gradify plan your revision around your exam.") : ""}
-    ${store.mode === "cloud" ? sharePanel() : ""}
+    ${cards.length ? packShareHtml(cards.length) : sharePanel()}
+    ${publishPanelHtml({ signedIn: store.mode === "cloud", title: doc.title, n: cards.length, esc })}
     ${(pack?.pack?.unclear || []).length ? `<div class="unclear panel glass"><b>${icon("bell")}Gradify AI noticed</b><ul>${pack.pack.unclear.map((u) => `<li>${esc(u)}</li>`).join("")}</ul></div>` : ""}
     ${flagged.length ? `<p class="sub">Cards marked <span class="g-pill warn">to check</span> couldn't be fully matched to your notes. Edit them, regenerate them or delete them before you revise.</p>` : ""}
     <div class="deeper panel glass">
@@ -738,6 +827,8 @@ async function renderDeck(id) {
   </section>`;
   wireSavePanel();
   wireSharePanel();
+  wirePackShare(doc.title, cards);
+  if (view.querySelector("#lib-panel")) loadCatalogue().then((catalogue) => wirePublishPanel({ view, store, cards, catalogue, toast, esc }));
   wireDeckUpgrade();
   // what this set goes with: the lessons on the same topic in every course, and whatever the learner linked it to
   retitle(makeRid("pack", id), doc.title);
@@ -1250,7 +1341,7 @@ function heatmap(byDay, weeks = 16) {
 // Set-up, offered and never imposed: someone who hasn't said what they're working towards sees this card (on Today and
 // under a new study pack); nothing is put in front of the screen they asked for (route()).
 function setupNudgeHtml(why) {
-  return actionCard({ tag: "aside", cls: "setup-nudge", kicker: "Your next step", title: "Want Gradify to plan your revision?", why, iconSvg: icon("calendar"), actions: [{ label: "Plan my revision", icon: "calendar", href: "#/start" }] });
+  return actionCard({ tag: "aside", cls: "setup-nudge", kicker: "Your next step", title: "Want Gradify to plan your revision?", why, iconSvg: icon("calendar"), actions: [{ label: "Set up my study space", icon: "calendar", href: "#/welcome/1" }] });
 }
 
 // ---------- one question at a time, and unfinished forms (docs/FORMS.md) ----------
@@ -1364,6 +1455,8 @@ async function renderToday() {
   const boardD = { m: M, s, G, L, streak: streakDays, xp: gxp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
   const boardIds = (Array.isArray(M.intel.widgets) ? M.intel.widgets : DEFAULT_WIDGETS).filter((id) => ACCESS.has("intelligence") || !INTEL_WIDGETS.has(id));
   // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
+  // the welcome's answers put their actions first (kit/app/welcome.js studySetup), with the first chosen course
+  const wel = learnerOf(profile).welcome, welcomeCourse = wel?.subjects?.length ? (await loadCatalogue()).find((c) => c.slug === wel.subjects[0]) || null : null;
   if (mine !== routeSeq) return;
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
@@ -1372,6 +1465,7 @@ async function renderToday() {
       ${heroArt(firstRun ? "path" : streakDays ? "streak" : "cards", { cls: "today-art" })}</div>
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${microHtml(s)}
+    ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
     ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
     <div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
@@ -2244,6 +2338,7 @@ async function start() {
   // goals made on this device move into the account; retried on every signed-in visit until they're all there
   if (user) { try { const r = await cloud.moveGoals(local); if (r.moved) toast(`Moved ${r.moved} goal${r.moved === 1 ? "" : "s"} from this device into your account.`); } catch (e) { console.warn("Goals stay on this device for now", e?.message); } }
   if (user) recordFirstTouch(cloud.db, user);
+  if (user) claimIfReferred(cloud, user).catch(() => {});   // a friend's invite link (kit/data/referrals.js)
   // the learner's record (pins, tabs, history, links, collections…) syncs with the account (kit/data/learner-state.js)
   if (user) attachAccount(cloud).catch(() => {});
   // another account (or none) on this device: the last one's pathways and notifications go
