@@ -110,6 +110,9 @@ const rng = (s) => () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
 export const levelOf = gameLevelOf;
 // the icons are the shared set (kit/ui/icons.js), so an icon means the same thing on every Gradify page
 const ICON = ICONS;
+// AI marking of exam-practice answers (wireExam): off until the exam events show exam practice is used, since each
+// marking is a paid model call (at most 20 a learner a day, the tutor's "mark" limit)
+const EXAM_AI = false;
 const ic = (n, cls = "") => `<svg class="co-ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
 
 const BADGES = [
@@ -2032,6 +2035,7 @@ export function mountCourse(root, cfg) {
       if (ex.length) {
         main.querySelector("#co-check").insertAdjacentHTML("afterend", `<section class="co-check co-exam" id="co-exam" aria-label="Exam practice"><header><h3 class="co-part">${ic("notes")} Exam practice</h3></header><p class="co-examintro">Answer as you would in the exam, then open the mark scheme and tick the points you made. ${ex.length} question${ex.length > 1 ? "s" : ""}, ${ex.reduce((a, q) => a + Number(q.querySelector(".aq-marks")?.textContent.match(/\d+/)?.[0] || 0), 0)} marks.</p></section>`);
         main.querySelector("#co-exam").append(...ex);
+        wireExam(main.querySelector("#co-exam"), l);
       }
     }
     wirePractice(main, "lesson", id);
@@ -2236,6 +2240,41 @@ export function mountCourse(root, cfg) {
   // One request to the course-tutor function (kit/data/functions.js turns every failure into a clear message)
   // teaching experiments (kit/intel/experiments.js): the first use of each tutor mode on a lesson, per page view
   const tutorLogged = new Set();
+  // Exam practice: counted (anonymously, kit/core/analytics.js EXAM_EVENTS) when a mark scheme is shown and a mark
+  // recorded, to see whether it's used. With EXAM_AI on, a written answer can also be marked by Gradify AI (the
+  // tutor's "mark" mode, supabase/functions/_shared/tutor.js): the marking points are its rubric, so each point it
+  // rates "met" is ticked, the rest are left for the learner to check, and the mark is still theirs to record.
+  function wireExam(sec, l) {
+    sec.addEventListener("click", (e) => {
+      if (e.target.closest(".aq-submit")) track("exam_scheme", cfg.site);
+      else if (e.target.closest(".aq-self")) track("exam_marked", cfg.site);
+    });
+    if (!EXAM_AI) return;
+    sec.querySelectorAll(".aq-type-exam").forEach((box) => {
+      const it = pageQs.get(box.dataset.key), Q = it?.Q;
+      if (!Q || Q.points.length > 12) return;
+      box.querySelector(".aq-score")?.insertAdjacentHTML("afterend", `<div class="aq-ai"><button type="button" class="btn btn-light lg btn-sm" data-exam-ai><span>${ic("ai")} Mark it with Gradify AI</span></button><div class="aq-ai-out" aria-live="polite"></div></div>`);
+      const btn = box.querySelector("[data-exam-ai]"), out = box.querySelector(".aq-ai-out"), text = box.querySelector(".aq-text");
+      btn.addEventListener("click", async () => {
+        const answer = text.value.trim();
+        // the tutor needs a written answer of a few sentences (an answer on paper is self-marked)
+        if (answer.length < 40) { out.innerHTML = `<p class="co-empty">Write a fuller answer here first (a few sentences), or tick the points yourself.</p>`; return; }
+        btn.disabled = true; out.innerHTML = `<p class="co-empty">Gradify AI is marking your answer…</p>`; track("exam_ai", cfg.site);
+        try {
+          const brief = `A ${Q.marks}-mark exam-style question: one mark for each marking point made, up to ${Q.marks}${Q.links.length ? "; full marks need the linking point" : ""}. Each rubric criterion is one marking point.`;
+          const { feedback } = await askTutor({ mode: "mark", task: { title: l.title, brief, prompt: Q.q, rubric: Q.points, model: Q.model }, answer });
+          // a criterion's rating ticks its point: by position, as the tutor is asked to keep the rubric's order
+          Q.points.forEach((p, i) => {
+            const c = feedback.criteria?.[i], x = box.querySelector(`[data-pt="${i}"]`);
+            if (c && x) { x.checked = c.rating === "met"; x.dispatchEvent(new Event("change")); }
+          });
+          box.dataset.ai = "1";
+          out.innerHTML = feedbackHtml(feedback);
+        } catch (err) { out.innerHTML = err.signin ? signinLine("Marking with AI", "tick the points yourself") : `<p class="co-empty">${esc(err.message)}</p>`; }
+        btn.disabled = false;
+      });
+    });
+  }
   async function askTutor(body) {
     const lid = body.lesson?.id, k = `${body.mode}:${lid}`;
     if (lid && body.mode && !tutorLogged.has(k)) { tutorLogged.add(k); ledger(tutorEvent({ site: cfg.site, subject: cfg.slug, lesson: lid, mode: body.mode })); }
