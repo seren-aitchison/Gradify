@@ -986,3 +986,19 @@ html.has-wf .cx-player { bottom: calc(84px + env(safe-area-inset-bottom)); }
 .ib-kinds legend { padding: 0 4px; color: var(--mute); font-size: 12px; }
 .ib-kinds label { display: inline-flex; align-items: center; gap: 6px; }
 @media print { .ib-bell { display: none; } }
+
+/* ---------- floating buttons never cover text (owner, 3 Dec 2026): the quick tools (.qd), the AI orb (.gai-fab) and a
+   course's phone dock (.cx-dock) ----------
+   Wide screens: the page keeps a right-hand gutter the buttons sit in, so content ends before them.
+   Phones: no room for a gutter, so they slide away while you scroll down and come back on the way up (quick-dock.js
+   sets html.gx-scrolldown), and the page ends with room for them, so its last lines can always be scrolled clear. */
+@media (min-width: 1100px) {
+  body:has(.qd, .gai-fab, .gx-totop) .wrap { padding-right: max(0px, 92px - (100vw - min(var(--page, 1680px), 100vw - 2 * var(--gutter, 32px))) / 2); }
+}
+@media (max-width: 1099px) {
+  body:has(.qd, .gai-fab, .cx-dock) { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+  :is(.qd, .gai-fab, .cx-dock, .gx-totop) { transition: transform .25s ease, opacity .2s ease; }
+  html.gx-scrolldown :is(.qd, .gai-fab:not([aria-expanded="true"]), .cx-dock, .gx-totop) { transform: translateY(calc(100% + 120px)); opacity: 0; pointer-events: none; }
+  html.gx-scrolldown .qd:has(.qd-p:not([hidden])) { transform: none; opacity: 1; pointer-events: auto; }
+}
+@media (prefers-reduced-motion: reduce) { :is(.qd, .gai-fab, .cx-dock, .gx-totop) { transition: opacity .01s; } }

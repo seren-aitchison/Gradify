@@ -3742,3 +3742,7 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 .aq-yours > p { margin: 0; font-size: 15px; line-height: 1.5; white-space: pre-wrap; }
 .aq-pre { display: block; margin-top: 4px; font-size: 13px; color: rgba(var(--ink-rgb), .74); }
 .aq-scheme .aq-link em { font-style: normal; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 980px; color: var(--bg); background: var(--fg); margin-left: 6px; white-space: nowrap; }
+/* the lesson toolbar is near-solid, so the text scrolling under it doesn't show through */
+:root .co.co-reading .cx-lbar { background: color-mix(in srgb, var(--bg) 96%, transparent) !important; }
+/* on a phone the toolbar is solid: nothing scrolling under it shows through */
+@media (max-width: 1099px) { :root .co.co-reading .cx-lbar { background: var(--bg) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; } }

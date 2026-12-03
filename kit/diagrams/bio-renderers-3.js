@@ -132,7 +132,9 @@ function axonemeDraw(spec, W, narrow) {
     // key never relies on colour alone
     const badge = (x, y, n) => `<circle cx="${f1(x)}" cy="${f1(y)}" r="10" fill="${col("ink")}"/>` + text(x, y + 0.5, String(n), { size: 12, weight: 800, fill: "#fff" });
     const p1 = pts[1], p2 = pts[2], ma = 2.4;
-    s += badge(p1.x - Math.cos(p1.a) * mr * 2.6, p1.y - Math.sin(p1.a) * mr * 2.6, 1);   // inside the ring, by its pair
+    // badge 1 inside the ring, with a leader to its pair (like badge 2's to the arm)
+    { const bx = p1.x - Math.cos(p1.a) * mr * 3.4, by = p1.y - Math.sin(p1.a) * mr * 3.4;
+      s += line(bx, by, p1.x - Math.cos(p1.a) * mr * 1.1, p1.y - Math.sin(p1.a) * mr * 1.1, { stroke: col("a1"), w: 1.6 }) + badge(bx, by, 1); }
     // badge 2 on a leader to the arm's tip, outside the ring of pairs, so it points at the arm and not at a pair
     { const a = pts[2].a, tipx = pts[2].armx, tipy = pts[2].army, bx = tipx - Math.cos(a) * mr * 3.2, by = tipy - Math.sin(a) * mr * 3.2;
       s += line(bx, by, tipx, tipy, { stroke: col("a2"), w: 1.6 }) + badge(bx, by, 2); }
