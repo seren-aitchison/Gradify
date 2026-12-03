@@ -250,6 +250,21 @@ async function inlineDiagram(fig) {
     fig.dataset.src = src; fig.querySelector("picture, img").replaceWith(box);
   } catch { /* keep the picture */ }
 }
+// values and formulas never break across a line: "9 + 2", "pH 4.5–5", "about 7 nm", "0.5–5 µm" keep their spaces
+// unbreakable. Only text nodes change (a space for a no-break space, same length), so nothing else in the page moves.
+const KEEP = [
+  /(\d)\s([+−×÷=<>≈–-])\s(?=\d)/g,                                              // 9 + 2, 3 × 10
+  /(\d)\s(?=(?:nm|µm|μm|mm|cm|km|m|g|kg|mg|mol|K|J|kJ|°C|s|min|h|%)\b)/g,           // 7 nm, 20 min
+  /\b(pH|about|around|roughly)\s(?=\d)/g,                                         // pH 4.5, about 7
+];
+function keepTogether(root) {
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.parentElement?.closest("svg, script, style, code, textarea") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT) });
+  for (let n; (n = w.nextNode());) {
+    let t = n.data; if (!/\d/.test(t)) continue;
+    for (const re of KEEP) t = t.replace(re, (m, a, b) => (b !== undefined && /[+−×÷=<>≈–-]/.test(b) ? `${a}\u00a0${b}\u00a0` : `${a}\u00a0`));
+    if (t !== n.data) n.data = t;
+  }
+}
 /** Lay out a lesson's sections. `sections` are the section elements; `hostOf(section)` is where its text lives (the
  *  section itself, or its fold body). Returns how many diagrams it drew. */
 let printing = false;
@@ -318,6 +333,7 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
       const from = box.parentElement; list.append(box); if (!from.children.length) from.remove();
     }
   }
+  for (const h of sections.map((s) => hostOf(s)).filter(Boolean)) keepTogether(h);
   // the lesson's key idea is its big picture: it opens the lesson rather than sitting under one section
   const keys = sections.flatMap((s) => [...(hostOf(s)?.querySelectorAll(".ll-callbox > :is(.lx-key, .mv-key)") || [])]);
   if (keys.length === 1 && sections[0]?.isConnected) {

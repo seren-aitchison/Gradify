@@ -3706,3 +3706,7 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 :root .co.co-reading .co-read .co-prose .ll-callbox .lx-b, :root .co.co-reading .co-read .co-prose .ll-callbox .lx-b :is(p, li) { font-size: 15.5px !important; line-height: 1.55 !important; }
 /* the lesson's files, under the end list (kit/course/layout.js filesPanel) */
 :root .co.co-reading .co-read #co-files { margin: 10px 0 0; border-color: var(--ap-line); }
+/* one column width (kit/styles/lesson-layout.css): the goals, view bar, recap, questions, practice, end folds, files
+   and finish share the text column; only diagrams and the header band go wider */
+:root .co.co-reading .co-read :is(#co-top, .co-viewbar, .co-recap, .co-check, .cx-kit, .cx-endfolds, #co-files, .co-finish, .co-trylab) { max-width: var(--ll-measure, 46rem) !important; }
+:root .co.co-reading .co-read .co-prose .ll-sec > :is(p, ul, ol) { max-width: var(--ll-measure, 46rem) !important; }

@@ -706,3 +706,6 @@ main.seo .lesson-page .lesson-notes .ll-callbox :is(.lx-b, .lx-b p) { font-size:
 main.seo .lesson-page .lp-files { margin: -12px 0 24px; }
 
 main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: 72ch; }
+/* one column width: the goals, the end folds, the files and the question panels share the text column (lesson-layout.css) */
+main.seo .lesson-page :is(.lp-goals, .lp-folds, .lp-files, .lesson-qa, section:has(> .qbank), .unit-nav, .related) { max-width: var(--ll-measure, 46rem); }
+main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: var(--ll-measure, 46rem); }

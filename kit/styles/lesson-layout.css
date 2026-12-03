@@ -155,3 +155,25 @@ a.ll-fget, a.ll-fget:visited, button.ll-fget { color: #fff !important; backgroun
 /* callouts end at their last line: no paragraph margin left at the bottom */
 :is(.ll-callbox, .ll-bigidea) :is(.lx-b, .lx-b > p, .lx-b > ol, .lx-b > ul):last-child { margin-bottom: 0 !important; }
 :is(.ll-callbox, .ll-bigidea) > * { justify-content: flex-start !important; }
+
+/* ---------- one column width (owner, 3 Dec 2026): text, boxes, cards and folds share the text column; only diagrams
+   (and the lesson's header band) go wider, so the right edge doesn't jump in and out ---------- */
+:root { --ll-measure: 46rem; }
+.ll-sec > :is(p, ul, ol, .ll-lead, .ll-points, .ll-cards, .ll-calls, details.ll-more),
+.ll-sec > details.ll-more > :is(p, ul, ol, .ll-lead, .ll-points),
+.ll-calls > .ll-callbox, .ll-bigidea, .ll-files { max-width: var(--ll-measure) !important; }
+.ll-sec > details.ll-more > :not(summary) { max-width: calc(var(--ll-measure) - 32px) !important; }
+/* term cards: a compact list in the text column, term then meaning, not boxes that wrap to four lines */
+.ll-cards { display: block !important; padding: 2px 0 !important; border-radius: var(--ll-r); background: var(--ll-panel); }
+.ll-cards > li { display: grid !important; grid-template-columns: minmax(9rem, 13rem) minmax(0, 1fr); gap: 4px 18px !important; align-items: baseline;
+  padding: 11px 18px !important; border-radius: 0 !important; background: none !important; }
+.ll-cards > li + li { border-top: 1px solid rgba(var(--ink-rgb), .12); }
+.ll-cards > li > b { font-size: 15.5px !important; }
+.ll-cards > li > span:not(.ll-ic) { font-size: 15px !important; color: var(--fg) !important; }
+@media (max-width: 640px) { .ll-cards { display: block !important; } .ll-cards > li { grid-template-columns: minmax(0, 1fr) !important; padding: 10px 14px !important; gap: 2px !important; } }
+/* phones: a lesson's own diagram gets the width, not two layers of padding, so its labels stay readable */
+@media (max-width: 640px) {
+  .ll-real > figure.lesson-dg { padding: 8px !important; }
+  .ll-real > figure.lesson-dg .ll-figbody { padding: 4px !important; }
+  .ll-band { margin-inline: -8px; }
+}
