@@ -1603,7 +1603,7 @@ dialog.plus-prompt::backdrop { background: rgba(var(--sink-rgb), .6); -webkit-ba
 /* the sheen along the top edge, the same shape as the card */
 .vx::before { content: ""; position: absolute; inset: 1px; z-index: -1; border-radius: inherit; pointer-events: none;
   background: linear-gradient(180deg, rgba(255, 255, 255, .7), rgba(255, 255, 255, 0) 30%); }
-:root[data-theme="light"] .vx { border-color: rgba(22, 22, 48, .08); }
+:root:not([data-theme="dark"]) .vx { border-color: rgba(22, 22, 48, .08); }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .vx { background: #fff; } }
 @media (prefers-reduced-transparency: reduce) { .vx { -webkit-backdrop-filter: none; backdrop-filter: none; background: #fff; } }
 :root[data-a-contrast="high"] .vx { -webkit-backdrop-filter: none; backdrop-filter: none; background: #fff; border: 1px solid #151826; box-shadow: none; }

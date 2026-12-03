@@ -58,7 +58,6 @@ const CSS = `
 .sp-more{display:flex;flex-wrap:wrap;gap:6px 16px;margin:14px 0 0;font-size:14px}
 .sp-more a{color:var(--fg,#111)}
 .sp-wait{color:var(--mute,#666);font-size:14px;padding:8px 0}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sp-tag{color:#9fd88a}}
 :root[data-theme="dark"] .sp-tag{color:#9fd88a}`;
 
 export function mountStudyPicker(el, { title = "What are you studying?", sub = "Pick your level, subject and exam board to see exactly what's on your specification, and the lessons for each part.", more = true } = {}) {

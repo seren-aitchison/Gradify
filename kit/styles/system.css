@@ -27,7 +27,7 @@
   --ds-accent: #5b55ff; --ds-accent-fg: #ffffff; --ds-link: #a29fff; --ds-tile-dark: #161617;
   --ds-surface: #1d1d1f; --ds-success: #5fd39a; --ds-success-bg: #11291d; --ds-warning: #f0b24a; --ds-warning-bg: #2c2210; --ds-danger: #ff7b93; --ds-danger-bg: #2d1218; --ds-focus: #a29fff; --ds-field: #7c7c80;
 }
-:root[data-theme="light"] {
+:root:not([data-theme="dark"]) {
   --ds-bg: #ffffff; --ds-bg-alt: #ffffff; --ds-fg: #1d1d1f; --ds-fg-2: #6e6e73; --ds-line: #d2d2d7;
   --ds-accent: #4641ff; --ds-accent-fg: #ffffff; --ds-link: #3c35f0; --ds-tile-dark: #000000;
   --ds-surface: #ffffff; --ds-success: #0f7b47; --ds-success-bg: #e6f5ec; --ds-warning: #8a5300; --ds-warning-bg: #fdf1dc; --ds-danger: #b4233c; --ds-danger-bg: #fbe8ec; --ds-focus: #4641ff; --ds-field: #86868b;
@@ -54,7 +54,7 @@ body.ds :is(h1, h2, h3) { font-family: var(--ds-font-display); }
 .ds-spectrum { background: linear-gradient(90deg, #4641ff, #8c27ca 25%, #f055dd 50%, #ff5600 78%, #ffc002); -webkit-background-clip: text; background-clip: text; color: transparent; }
 /* light theme: deeper stops of the same hues, every one at least 3.8:1 on white (WCAG AA for large text; the
    bright pink, orange and yellow were 3.0, 3.2 and 1.6:1) */
-:root[data-theme="light"] .ds-spectrum { background-image: linear-gradient(90deg, #4641ff, #8c27ca 25%, #c233b0 50%, #d9480f 78%, #b86e00); }
+:root:not([data-theme="dark"]) .ds-spectrum { background-image: linear-gradient(90deg, #4641ff, #8c27ca 25%, #c233b0 50%, #d9480f 78%, #b86e00); }
 .ds-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--ds-space-4) var(--ds-space-6); margin-top: var(--ds-space-7); }
 .ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 26px; border-radius: var(--ds-radius-pill); border: 1px solid transparent;
   font: 500 17px/1 var(--ds-font-text); letter-spacing: -0.01em; text-decoration: none; cursor: pointer; color: var(--ds-accent-fg); background: var(--ds-accent);
