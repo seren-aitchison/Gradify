@@ -13,6 +13,10 @@
 //               peroxide, which catalase turns into water and oxygen). The checks find the pH range, the catalase
 //               products and every named process in the lesson's notes, and that the lysosome is more acid than
 //               the cytosol it sits in.
+//   motors      motor proteins on a microtubule: the minus end at the centrosome, the plus end towards the cell's
+//               edge, kinesin carrying a vesicle towards the plus end and dynein carrying one towards the minus end.
+//               The checks: the two motors go opposite ways, each goes the way the lesson says, and the lesson puts
+//               the minus end at the centrosome.
 import { register, text, line, arrow, col, check, wrap, f1 } from "./renderers.js";
 
 const inText = (lessonText, s) => String(lessonText).toLowerCase().includes(String(s).toLowerCase());
@@ -215,8 +219,52 @@ function breakdownChecks(spec, lessonText = "") {
   return out;
 }
 
+// ======================================================================== motors
+// spec: track: { minus, plus, minusAt, plusAt }, motors: [{ name, toward: "plus" | "minus", cargo }]
+function motorsDraw(spec, W, narrow) {
+  const fs = narrow ? 12.5 : 14, t = spec.track, x0 = narrow ? 72 : 120, x1 = W - (narrow ? 24 : 60), ty = narrow ? 164 : 178, r = narrow ? 5 : 6.5;
+  let s = "";
+  // the centrosome at the minus end: two short barrels at right angles
+  const cx = x0 - (narrow ? 30 : 52);
+  s += `<rect x="${f1(cx - 10)}" y="${f1(ty - 22)}" width="20" height="44" rx="6" fill="${col("a5")}" fill-opacity=".25" stroke="${col("a5")}" stroke-width="2"/>`;
+  s += `<rect x="${f1(cx - 22)}" y="${f1(ty - 8)}" width="44" height="16" rx="6" fill="${col("a5")}" fill-opacity=".25" stroke="${col("a5")}" stroke-width="2"/>`;
+  s += text(narrow ? 8 : cx, ty + (narrow ? 40 : 44), t.minusAt, { size: fs - 1, weight: 650, fill: col("a5"), anchor: narrow ? "start" : "middle" });
+  // the microtubule: two rows of tubulin beads, alternating shades
+  for (let row = 0; row < 2; row++) for (let x = x0, j = 0; x <= x1; x += r * 2, j++) s += `<circle cx="${f1(x + row * r)}" cy="${f1(ty - r + row * r * 2)}" r="${f1(r * 0.95)}" fill="${col("a1")}" fill-opacity="${(j + row) % 2 ? 0.45 : 0.9}"/>`;
+  s += text(x0 - 4, ty - r * 2 - 14, t.minus, { size: fs, weight: 800, anchor: "start" });
+  s += text(x1 + r, ty - r * 2 - 14, t.plus, { size: fs, weight: 800, anchor: "end" });
+  s += text(x1 + r, ty + r * 2 + (narrow ? 40 : 44), t.plusAt, { size: fs - 1, anchor: "end", fill: col("soft") });
+  // a motor: two feet on the track, a stalk to its cargo, and an arrow the way it walks
+  const motor = (m, mx, up) => {
+    const dir = m.toward === "plus" ? 1 : -1, c = m.toward === "plus" ? col("a2") : col("a3"), sy = up ? -1 : 1, foot = ty + sy * (r * 2 + 4);
+    let g = `<ellipse cx="${f1(mx - 7)}" cy="${f1(foot)}" rx="7" ry="5" fill="${c}"/><ellipse cx="${f1(mx + 7)}" cy="${f1(foot + sy * 2)}" rx="7" ry="5" fill="${c}"/>`;
+    const top = foot + sy * (narrow ? 30 : 42), vr = narrow ? 24 : 26;
+    g += line(mx - 4, foot + sy * 4, mx, top, { stroke: c, w: 3 }) + line(mx + 6, foot + sy * 4, mx, top, { stroke: c, w: 3 });
+    const vy = top + sy * vr;
+    g += `<circle cx="${f1(mx)}" cy="${f1(vy)}" r="${vr}" fill="${col("panel")}" stroke="${c}" stroke-width="2.2"/>` + text(mx, vy, m.cargo, { size: narrow ? 10.5 : 12, weight: 650 });
+    const ay = vy + sy * (vr + (narrow ? 16 : 20)), len = narrow ? 70 : 110;
+    g += arrow(mx - dir * len / 2, ay, mx + dir * len / 2, ay, { stroke: c, w: 2.6, head: 10 });
+    g += text(mx, ay + sy * (narrow ? 16 : 20), `${m.name}: towards the ${m.toward === "plus" ? t.plus : t.minus}`, { size: fs, weight: 750, fill: c });
+    return g;
+  };
+  const kin = spec.motors.find((m) => m.toward === "plus"), dyn = spec.motors.find((m) => m.toward === "minus");
+  const mid = (x0 + x1) / 2;
+  s += motor(kin, mid + (narrow ? 40 : 90), true);
+  s += motor(dyn, mid - (narrow ? 40 : 90), false);
+  return { H: ty + (narrow ? 166 : 180), s };
+}
+function motorsChecks(spec, lessonText = "") {
+  const m = spec.motors || [], low = String(lessonText).toLowerCase();
+  const out = [check("two motors that go opposite ways", m.length === 2 && new Set(m.map((x) => x.toward)).size === 2)];
+  for (const x of m) out.push(check(`the lesson says ${x.name} walks towards the ${x.toward} end`, low.includes(`${x.name} walks towards the ${x.toward} end`)));
+  out.push(check("the lesson puts the minus end at the centrosome", /minus \(−\) end\*?\*?, anchored at the centrosome/i.test(lessonText)));
+  out.push(check("the lesson puts the plus end towards the cell's edge", /plus \(\+\) end\*?\*? that grows out towards the cell's edge/i.test(lessonText)));
+  return out;
+}
+
 register({
   filaments: { draw: filamentsDraw, checks: filamentsChecks, widths: [760, 380] },
   axoneme: { draw: axonemeDraw, checks: axonemeChecks, widths: [700, 380] },
   breakdown: { draw: breakdownDraw, checks: breakdownChecks, widths: [760, 380] },
+  motors: { draw: motorsDraw, checks: motorsChecks, widths: [760, 380] },
 });

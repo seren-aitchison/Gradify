@@ -149,3 +149,9 @@ a.ll-fget, a.ll-fget:visited, button.ll-fget { color: #fff !important; backgroun
 .ll-bigidea .lx-h b::after { content: " · the big picture"; font-weight: 500; opacity: .8; }
 .ll-cards > li { gap: 4px; }
 .ll-cards > li > b { font-size: 16px; }
+/* reading measure: text runs about 70 characters a line; figures, cards and the "More on" fold stay full width */
+.ll-sec > :is(p, ul, ol, .ll-lead, .ll-points), .ll-sec > details.ll-more > :is(p, ul, ol, .ll-lead, .ll-points) { max-width: 72ch !important; }
+.ll-calls > .ll-callbox, .ll-bigidea { max-width: 80ch; }
+/* callouts end at their last line: no paragraph margin left at the bottom */
+:is(.ll-callbox, .ll-bigidea) :is(.lx-b, .lx-b > p, .lx-b > ol, .lx-b > ul):last-child { margin-bottom: 0 !important; }
+:is(.ll-callbox, .ll-bigidea) > * { justify-content: flex-start !important; }

@@ -284,11 +284,15 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
     for (const p of text.filter((x) => x.matches("p"))) { const r = bulletise(p); if (r) text.splice(text.indexOf(p), 1, ...r); }
     // one fixed shape for every section: its opening text; the figure, full width; the rest of its text; then its
     // callouts (common mistake, worked example), each full width under the section they belong to
-    const k = !figure ? 1 : text.length <= 1 ? text.length : Math.ceil(text.length / 2);
+    // (a lesson's own drawn diagram stays where the notes put it, after the text it illustrates; a drawn figure goes
+    // about halfway through the section's text)
+    let k = !figure ? 1 : text.length <= 1 ? text.length : Math.ceil(text.length / 2);
     if (figure) {
       const band = document.createElement("div"); band.className = "ll-band ll-n1 ll-hasfig ll-figfirst";
-      const box = document.createElement("div"); box.className = `ll-box ll-figbox${real ? " ll-real" : ""}`; box.append(figure); band.append(box);
-      const anchor = text[k - 1]; if (anchor) anchor.after(band); else host.prepend(band);
+      const box = document.createElement("div"); box.className = `ll-box ll-figbox${real ? " ll-real" : ""}`;
+      if (real) { real.replaceWith(band); k = text.filter((t) => band.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_PRECEDING).length || 1; }
+      else { const anchor = text[k - 1]; if (anchor) anchor.after(band); else host.prepend(band); }
+      box.append(figure); band.append(box);
       if (real?.matches("figure.lesson-dg")) inlineDiagram(real);
     }
     if (calls.length) {
@@ -297,6 +301,22 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
       (text.at(-1) || host.lastElementChild)?.after(list);
     }
     foldTail(sec, title, text, k);
+  }
+  // a common mistake written at the end of the notes (most are) goes under the section it is about: the one whose
+  // words it shares most, so it is read with the idea it corrects
+  const hosts = sections.map((s) => hostOf(s)).filter(Boolean), last = hosts.at(-1);
+  if (hosts.length > 1 && last) {
+    const STOP = new Set("that this with from have they their them than then what when where which while thinking because about there these those into only also such very much more most some many will would could should does being been were".split(" "));
+    const bag = (t) => new Set((String(t).toLowerCase().match(/[a-z]{4,}/g) || []).map((w) => w.replace(/(ies)$/, "y").replace(/(es|s)$/, "")).filter((w) => !STOP.has(w)));
+    const textOf = (h) => [...h.children].filter((x) => !x.matches(".ll-calls, .ll-band, details.ll-more")).map((x) => x.textContent).join(" ") + " " + [...h.querySelectorAll(":scope > details.ll-more")].map((d) => d.textContent).join(" ");
+    const bags = hosts.map((h) => bag(`${h.closest("section")?.querySelector("h2, h3")?.textContent || ""} ${textOf(h)}`));
+    for (const box of [...last.querySelectorAll(":scope > .ll-calls > .ll-callbox")].filter((b) => b.querySelector(".lx-pit, .co-pit"))) {
+      const words = bag(box.textContent), score = bags.map((b) => [...words].filter((w) => b.has(w)).length);
+      const best = score.indexOf(Math.max(...score)); if (best < 0 || best === hosts.length - 1 || score[best] <= score.at(-1)) continue;
+      const to = hosts[best]; let list = to.querySelector(":scope > .ll-calls");
+      if (!list) { list = document.createElement("div"); list.className = "ll-calls"; const more = to.querySelector(":scope > details.ll-more"); (more || [...to.children].filter((x) => x.matches(TEXT) || x.matches(".ll-band, .ll-cards, .ll-lead, .ll-points")).at(-1) || to.lastElementChild)?.after(list); }
+      const from = box.parentElement; list.append(box); if (!from.children.length) from.remove();
+    }
   }
   // the lesson's key idea is its big picture: it opens the lesson rather than sitting under one section
   const keys = sections.flatMap((s) => [...(hostOf(s)?.querySelectorAll(".ll-callbox > :is(.lx-key, .mv-key)") || [])]);

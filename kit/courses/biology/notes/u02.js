@@ -539,6 +539,8 @@ H: Three kinds of filament
 D: bio-cytoskeleton-filaments
 H: Motor proteins
 P: Motor proteins use ATP to walk along filaments. **Kinesin** and **dynein** carry vesicles and organelles along microtubules, for example along a nerve cell's axon, which can be a metre long. **Myosin** pulls on actin filaments in muscle.
+P: Each microtubule has a **minus (−) end**, anchored at the centrosome near the middle of the cell, and a **plus (+) end** that grows out towards the cell's edge. Kinesin walks towards the plus end, carrying cargo outwards, for example from a nerve cell's body down its axon. Dynein walks towards the minus end, carrying cargo inwards, back towards the centrosome.
+D: bio-motor-proteins
 H: Cilia and flagella
 P: Eukaryotic cilia and flagella have a core of nine pairs of microtubules around a central pair (the "9 + 2" pattern). Dynein arms slide neighbouring pairs past each other, bending the structure. Cilia lining the airways sweep mucus upwards; a sperm cell swims with a flagellum.
 D: bio-cilium-axoneme
@@ -554,6 +556,7 @@ SUM: Eukaryotic cilia and flagella have a 9 + 2 arrangement of microtubules.
 SRC: OpenStax, Biology 2e, section 4.5 "The Cytoskeleton" | secondary | 2018 | https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton
 Q: Which cytoskeletal filament forms the spindle in cell division? | Microtubules.
 Q: What do kinesin and dynein do? | They are motor proteins that move cargo such as vesicles along microtubules, using ATP.
+Q: Which way do kinesin and dynein carry cargo along a microtubule? | Kinesin walks towards the plus end, outwards to the cell's edge; dynein walks towards the minus end, inwards to the centrosome.
 M1#biology-u02-16-q1: Which protein makes up microtubules? | Tubulin | Actin | Keratin | Collagen | Microtubules are hollow tubes of tubulin; actin forms microfilaments and keratin intermediate filaments.
 M2#biology-u02-16-q2: People with primary ciliary dyskinesia have faulty dynein arms in their cilia. Which problem would you expect? | Repeated chest infections, because airway cilia can't clear mucus | Weak bones | Inability to digest starch | Faster wound healing | Without working dynein, cilia can't beat, so mucus and trapped microbes stay in the airways.
 M3#biology-u02-16-q3: Colchicine stops microtubules from forming. Why does it block cell division? | The spindle that separates chromosomes is made of microtubules | It destroys actin in the cleavage furrow | It prevents DNA replication | It removes the nuclear envelope | Without microtubules there is no spindle, so chromosomes can't be separated and the cell is stuck in mitosis.

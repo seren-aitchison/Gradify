@@ -77230,5 +77230,67 @@
     "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
+ },
+ "bio-motor-proteins": {
+  "title": "Kinesin and dynein on a microtubule",
+  "caption": "A microtubule's minus end is anchored at the centrosome and its plus end grows towards the cell's edge. Kinesin carries cargo towards the plus end (outwards); dynein carries it towards the minus end (inwards).",
+  "alt": "A microtubule drawn as a row of tubulin beads, its minus end at a centrosome on the left and its plus end on the right towards the cell edge. Kinesin stands on top carrying a vesicle, with an arrow pointing right to the plus end. Dynein hangs below carrying a vesicle, with an arrow pointing left to the minus end.",
+  "description": [
+   "The microtubule runs from its minus end, anchored at the centrosome, to its plus end near the cell's edge.",
+   "Kinesin walks towards the plus end, carrying its vesicle outwards.",
+   "Dynein walks towards the minus end, carrying its vesicle inwards, back towards the centrosome.",
+   "Both use ATP for each step."
+  ],
+  "course": "biology",
+  "lesson": "Cytoskeleton",
+  "also": [],
+  "renderer": "motors",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u02.js: Cytoskeleton"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "two motors that go opposite ways",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson says kinesin walks towards the plus end",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson says dynein walks towards the minus end",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson puts the minus end at the centrosome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lesson puts the plus end towards the cell's edge",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
  }
 }

@@ -57,6 +57,7 @@ export const PLAN = [
   ["u02-14", "lab", "organelle-id", "find the Golgi apparatus"],
   ["u02-15", "breakdown", "bio-lysosome-peroxisome", "a lysosome (acid hydrolases, proton pumps, pH 4.5–5, phagocytosis and autophagy) beside a peroxisome (fatty acids to hydrogen peroxide, catalase to water and oxygen)"],
   ["u02-16", "filaments", "bio-cytoskeleton-filaments", "the three filaments to one scale: actin microfilaments (7 nm), intermediate filaments (10 nm), tubulin microtubules (25 nm)"],
+  ["u02-16", "motors", "bio-motor-proteins", "kinesin carrying a vesicle to the plus end and dynein to the minus end of a microtubule anchored at the centrosome"],
   ["u02-16", "axoneme", "bio-cilium-axoneme", "a cilium cut across: nine microtubule pairs with dynein arms round a central pair (9 + 2)"],
   ["u02-17", "lab", "membrane-explorer", "explore the parts of a membrane and what they do"],
   ["u02-18", "bilayer", "bio-fluid-mosaic", "the fluid mosaic membrane in cross-section, to scale, with each part named"],
