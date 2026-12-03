@@ -706,3 +706,31 @@ main.seo .lesson-page .lesson-notes .ll-callbox :is(.lx-b, .lx-b p) { font-size:
 main.seo .lesson-page .lp-files { margin: -12px 0 24px; }
 
 main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: 72ch; }
+/* one column width: the goals, the end folds, the files and the question panels share the text column (lesson-layout.css) */
+main.seo .lesson-page :is(.lp-goals, .lp-folds, .lp-files, .lesson-qa, section:has(> .qbank), .unit-nav, .related) { max-width: var(--ll-measure, 46rem); }
+main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: var(--ll-measure, 46rem); }
+/* exam practice on the free lesson pages (scripts/seo/lessons.mjs) */
+main.seo .lesson-page .exambank > li::before { content: none !important; }
+main.seo .lesson-page .ex-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin: 0 0 8px; }
+main.seo .lesson-page .ex-marks { display: inline-flex; align-items: center; min-height: 26px; padding: 0 10px; border-radius: 980px; font-size: 13px; font-weight: 750; color: var(--bg); background: var(--fg); }
+main.seo .lesson-page .ex-cmd { font-size: 14px; color: rgba(var(--ink-rgb), .78); }
+main.seo .lesson-page .ex-cmd b { display: inline; color: var(--fg); font-size: 14px; }
+main.seo .lesson-page .exambank details > :not(summary) { margin: 6px 0 0; }
+main.seo .lesson-page .exambank details[open] { padding: 12px 14px 10px; margin-top: 10px; border-radius: 12px; background: var(--lp-panel, #f2f2f4); }
+main.seo .lesson-page .exambank details[open] > summary { margin-bottom: 4px; }
+main.seo .lesson-page .ex-k { font-size: 13px !important; font-weight: 650; color: rgba(var(--ink-rgb), .74); margin-top: 12px !important; }
+main.seo .lesson-page .ex-points li { font-weight: 600; }
+main.seo .lesson-page .ex-prov { font-size: 12.5px !important; color: rgba(var(--ink-rgb), .7); }
+main.seo .lesson-page .exambank details > p:not(.ex-k):not(.ex-prov) { padding: 0; background: none; }
+main.seo .lesson-page .exambank details > p { background: none !important; padding: 0 !important; border-radius: 0 !important; }
+/* one exam question card on both pages: the answer box before the scheme, no arrows on the open scheme, a link to mark it */
+main.seo .lesson-page .exambank details > summary::after { content: none !important; }
+main.seo .lesson-page .ex-text { display: block; width: 100%; margin: 12px 0 0; padding: 12px 14px; border-radius: 8px; border: 1px solid rgba(var(--ink-rgb), .22); background: var(--bg); color: var(--fg); font: 15.5px/1.5 var(--sans, inherit); resize: vertical; }
+main.seo .lesson-page .ex-text:focus-visible { outline: 2px solid var(--fg); outline-offset: 1px; }
+main.seo .lesson-page .ex-link { font-style: normal; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 980px; color: var(--bg); background: var(--fg); margin-left: 6px; }
+main.seo .lesson-page .ex-try { display: inline-flex; margin-top: 12px; font-size: 14.5px; font-weight: 650; color: var(--accent); }
+/* full width again (lesson-layout.css "the look, restored") */
+main.seo .lesson-page :is(.lp-goals, .lp-folds, .lp-files, .lesson-qa, section:has(> .qbank), .lesson-exam, .unit-nav, .related) { max-width: none; }
+main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: none; }
+main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini { padding-right: 84px !important; }
+@media (max-width: 640px) { main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini { padding-right: 62px !important; } }

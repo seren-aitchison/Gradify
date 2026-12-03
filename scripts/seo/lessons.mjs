@@ -10,6 +10,7 @@ import { esc, related, fitDesc } from "./shell.mjs";
 import { notation } from "./coursepages.mjs";
 import { qualPhrase, firstFit, contents, titleCase, caseName } from "./serp.mjs";
 import { parseNotes, lessonHtml, lessonFrame, lessonText, inline } from "../../kit/course/notes.js";
+import { COMMANDS } from "../../kit/assess/types.js";
 import { courses as courseData, termIndex, termKey } from "./programmatic.mjs";
 
 const root = new URL("../../", import.meta.url);
@@ -105,7 +106,7 @@ export async function lessonPages() {
       list.forEach(({ meta, L }, i) => {
         const prev = list[i - 1]?.meta, next = list[i + 1]?.meta, f = lessonFrame(L), path = `lessons/${slug}/${meta.id}/index.html`;
         const words = lessonText(L).split(/\s+/).length + L.cards.reduce((n, [q, a]) => n + plain(q).split(/\s+/).length + plain(a).split(/\s+/).length, 0);
-        const mcq = L.mcq.slice(0, 4), qa = questionsFor(L, new Set(mcq.map((m) => plain(m.q).toLowerCase()))), cards = qa;
+        const exam = L.tasks.filter((q) => q.type === "exam"), mcq = L.mcq.slice(0, 4), qa = questionsFor(L, new Set(mcq.map((m) => plain(m.q).toLowerCase()))), cards = qa;
         const lead = plain(L.lead);
         const counts = { diagrams: L.blocks.filter((b) => b.t === "dg" && diagrams[b.id] && diagrams[b.id].status !== "failed").length, examples: L.blocks.filter((b) => b.t === "ex").length,
           cases: L.authorities.filter((a) => a.kind === "case").map((a) => caseName(a.name)), terms: L.terms.length, cards: cards.length, questions: mcq.length };
@@ -126,6 +127,7 @@ export async function lessonPages() {
     ${frame(f.end)}
     ${qa.length ? `<section class="lesson-qa"><h2 id="questions">Questions this page answers</h2><p>Use them as flashcards: cover the answer, say it out loud, then check.</p>${(() => { const ids = new Set(); return qa.map(([q, a]) => { let id = `q-${anchorId(q)}`; while (ids.has(id)) id += "-2"; ids.add(id); return `<h3 id="${id}">${inline(q)}</h3><p>${inline(a)}</p>`; }).join(""); })()}</section>` : ""}
     ${mcq.length ? `<section><h2>Check your understanding</h2><ol class="qbank">${mcq.map((m) => `<li><b>${inline(m.q)}</b><ul class="opts">${[m.right, ...m.wrong].sort((a, b) => a.localeCompare(b)).map((o) => `<li>${inline(o)}</li>`).join("")}</ul><details><summary>Show the answer</summary><p><b>${inline(m.right)}.</b> ${inline(m.why || "")}</p></details></li>`).join("")}</ol></section>` : ""}
+    ${exam.length ? `<section class="lesson-exam"><h2 id="exam-practice">Exam practice</h2><p>Write your answer as you would in the exam, then open the mark scheme and count the points you made.</p><ol class="qbank exambank">${exam.map((q) => `<li><p class="ex-meta"><span class="ex-marks">${q.marks} mark${q.marks === 1 ? "" : "s"}</span>${q.command ? `<span class="ex-cmd"><b>${esc(q.command)}</b> ${esc(COMMANDS[q.command.toLowerCase()])}</span>` : ""}</p><b>${inline(q.q)}</b><label class="sr-only" for="ex-${meta.id}-${q.id || q.marks}">Your answer</label><textarea class="ex-text" id="ex-${meta.id}-${q.id || q.marks}" rows="4" placeholder="Write your answer first, then open the mark scheme."></textarea><details><summary>Show the mark scheme</summary><p class="ex-k">One mark for each point, up to ${q.marks}${q.links?.length ? "; full marks need the linking point" : ""}:</p><ul class="ex-points">${q.points.map((p, i) => `<li>${inline(p)}${q.links?.includes(i) ? ` <em class="ex-link">linking mark</em>` : ""}</li>`).join("")}</ul><p class="ex-k">Model answer</p><p>${inline(q.model)}</p>${q.lost.length ? `<p class="ex-k">How marks are lost</p><ul>${q.lost.map((x) => `<li>${inline(x)}</li>`).join("")}</ul>` : ""}<p class="ex-prov">Written by Gradify${q.checked ? ` · checked by ${esc(q.checked)}` : " · not yet checked by a teacher"}</p></details><a class="ex-try" href="${c.page}#/lesson/${meta.id}/co-exam">Try it with marking <span aria-hidden="true">→</span></a></li>`).join("")}</ol></section>` : ""}
     ${frame(f.refs)}
     <nav class="unit-nav" aria-label="Previous and next lessons">${prev ? `<a href="/lessons/${slug}/${prev.id}/">← ${esc(prev.title)}</a>` : `<a href="/topics/${slug}/${uid}/">← ${esc(unit.title)} overview</a>`}${next ? `<a href="/lessons/${slug}/${next.id}/">Next: ${esc(next.title)} →</a>` : `<a href="${c.page}">Back to the ${esc(api.name)} course →</a>`}</nav>
     ${(() => { const linked = [...new Map(L.terms.map(([t]) => [termKey(t), TERMS.get(termKey(t))]).filter(([, e]) => e?.indexed)).values()].slice(0, 12); return linked.length ? `<section class="related" aria-label="Key terms in this lesson"><h2>Key terms in this lesson</h2><ul class="cards">${linked.map((e) => `<li><a href="/terms/${e.slug}/">${esc(titleCase(e.name))}</a></li>`).join("")}</ul></section>` : ""; })()}

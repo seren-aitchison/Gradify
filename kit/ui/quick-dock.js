@@ -95,9 +95,19 @@ function every() {
   paintTimer();
 }
 
+// the floating buttons (this dock, the AI orb, a course's phone dock) never sit on text: on a phone they slide away
+// while the reader scrolls down and come back on the way up (html.gx-scrolldown; kit/styles/ui.css "floating buttons")
+let watching = false;
+function watchScroll() {
+  if (watching || typeof addEventListener !== "function") return; watching = true;
+  let last = scrollY, raf = 0;
+  addEventListener("scroll", () => { if (raf) return; raf = requestAnimationFrame(() => { raf = 0;
+    const y = scrollY, d = y - last; if (Math.abs(d) < 8) return;
+    document.documentElement.classList.toggle("gx-scrolldown", d > 0 && y > 120); last = y; }); }, { passive: true });
+}
 export function mountQuickDock({ app: appPath = "/app.html", where = document.body, store: st = null } = {}) {
   if (dock) return dock;
-  ensureStyles();
+  ensureStyles(); watchScroll();
   app = appPath; store = st;
   dock = document.createElement("div"); dock.className = "qd";
   dock.innerHTML = `<button type="button" class="qd-b" aria-haspopup="dialog" aria-expanded="false" aria-controls="qd-panel" title="Quick tools: create, timer, note, capture, search">${uiIcon("bolt")}<span class="sr-only">Quick tools</span><span class="qd-t" hidden></span></button>
