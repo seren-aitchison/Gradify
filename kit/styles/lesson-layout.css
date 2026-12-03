@@ -177,3 +177,26 @@ a.ll-fget, a.ll-fget:visited, button.ll-fget { color: #fff !important; backgroun
   .ll-real > figure.lesson-dg .ll-figbody { padding: 4px !important; }
   .ll-band { margin-inline: -8px; }
 }
+
+/* ---------- the look, restored (owner, 3 Dec 2026): full width; coloured tile cards; the diagram and its callouts side by
+   side in equal-height boxes; callouts without a diagram as a row of boxes. The order of the lesson is unchanged. ---------- */
+:root { --ll-measure: none; }
+/* term cards: tiles with a solid colour initial, side by side */
+.ll-cards { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)) !important; gap: 12px !important; padding: 0 !important; background: none !important; }
+.ll-cards > li { display: grid !important; grid-template-columns: none !important; align-content: start; gap: 6px !important; padding: 16px !important; border-radius: var(--ll-r) !important; background: var(--ll-panel) !important; border-top: 0 !important; }
+.ll-cards > li > b { font-size: 16px !important; }
+.ll-cards > li > span:not(.ll-ic) { font-size: 14.5px !important; color: rgba(var(--ink-rgb), .82) !important; }
+/* callouts in a row of equal-height boxes */
+.ll-calls.ll-row2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ll-calls.ll-row3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ll-calls { align-items: stretch; }
+.ll-calls > .ll-callbox, .ll-band > .ll-callbox { display: flex; }
+.ll-band > .ll-callbox > *, .ll-calls > .ll-callbox > * { flex: 1; }
+@media (max-width: 860px) {
+  .ll-calls.ll-row2, .ll-calls.ll-row3 { grid-template-columns: minmax(0, 1fr); }
+  .ll-cards { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
+}
+@media (max-width: 400px) { .ll-cards { grid-template-columns: minmax(0, 1fr) !important; } }
+/* a lesson's own diagram card is flat in a band: no backdrop blur (it smudged the line of text above its top edge) */
+.ll-band figure.vx { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; background: #fff !important; box-shadow: 0 1px 2px rgba(22, 22, 48, .08) !important; }
+.ll-band figure.vx::before { content: none !important; }

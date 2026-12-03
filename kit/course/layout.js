@@ -290,7 +290,7 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
     // (the figure shows them; cards would say it again)
     const termList = !real && lists.find((l) => l.matches("ul") && l.children.length >= 3 && l.children.length <= 8 && termItems(l));
     if (termList) {
-      const g = document.createElement("div"); g.innerHTML = `<ul class="ll-cards" data-n="${termList.children.length}">${termItems(termList).map((x) => `<li><b>${esc(x.term)}</b><span>${esc(x.rest)}</span></li>`).join("")}</ul>`;
+      const g = document.createElement("div"); g.innerHTML = `<ul class="ll-cards" data-n="${termList.children.length}">${termItems(termList).map((x) => `<li><span class="ll-ic" aria-hidden="true">${esc(x.term.charAt(0).toUpperCase())}</span><b>${esc(x.term)}</b><span>${esc(x.rest)}</span></li>`).join("")}</ul>`;
       const cards = g.firstElementChild; termList.replaceWith(cards); text[text.indexOf(termList)] = cards;
     }
     // worked examples: the working folded under the question
@@ -340,6 +340,20 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
     const box = keys[0].closest(".ll-callbox"), list = box.parentElement;
     box.classList.add("ll-bigidea"); sections[0].before(box);
     if (!list.children.length) list.remove();
+  }
+  // the look: a section's callouts sit beside its diagram in one band of equal-height boxes (figure between two
+  // callouts, or first then last in turn); a section without a diagram keeps its callouts as a row of boxes
+  let turn = 0;
+  for (const h of sections.map((s) => hostOf(s)).filter(Boolean)) {
+    const band = h.querySelector(":scope > .ll-band.ll-hasfig"), list = h.querySelector(":scope > .ll-calls");
+    if (list) list.classList.add(`ll-row${Math.min(3, list.children.length)}`);
+    if (!band || !list) continue;
+    const fig = band.querySelector(".ll-figbox"), calls = [...list.children].slice(0, 2);
+    if (!fig || !calls.length) continue;
+    const row = calls.length === 2 ? [calls[0], fig, calls[1]] : turn++ % 2 ? [calls[0], fig] : [fig, calls[0]];
+    band.className = `ll-band ll-n${row.length} ll-hasfig${row[0] === fig ? " ll-figfirst" : ""}`;
+    band.append(...row);
+    if (!list.children.length) list.remove(); else list.className = `ll-calls ll-row${Math.min(3, list.children.length)}`;
   }
   return n - (start - 1);
 }

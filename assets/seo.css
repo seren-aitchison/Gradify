@@ -729,3 +729,6 @@ main.seo .lesson-page .ex-text { display: block; width: 100%; margin: 12px 0 0; 
 main.seo .lesson-page .ex-text:focus-visible { outline: 2px solid var(--fg); outline-offset: 1px; }
 main.seo .lesson-page .ex-link { font-style: normal; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 980px; color: var(--bg); background: var(--fg); margin-left: 6px; }
 main.seo .lesson-page .ex-try { display: inline-flex; margin-top: 12px; font-size: 14.5px; font-weight: 650; color: var(--accent); }
+/* full width again (lesson-layout.css "the look, restored") */
+main.seo .lesson-page :is(.lp-goals, .lp-folds, .lp-files, .lesson-qa, section:has(> .qbank), .lesson-exam, .unit-nav, .related) { max-width: none; }
+main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: none; }

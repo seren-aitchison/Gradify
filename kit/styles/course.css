@@ -3746,3 +3746,13 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 :root .co.co-reading .cx-lbar { background: color-mix(in srgb, var(--bg) 96%, transparent) !important; }
 /* on a phone the toolbar is solid: nothing scrolling under it shows through */
 @media (max-width: 1099px) { :root .co.co-reading .cx-lbar { background: var(--bg) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; } }
+/* full width again (lesson-layout.css "the look, restored"): the lesson's parts use the whole column */
+:root .co.co-reading .co-read :is(#co-top, .co-viewbar, .co-recap, .co-check, .cx-kit, .cx-endfolds, #co-files, .co-finish, .co-trylab, .co-exam) { max-width: none !important; }
+:root .co.co-reading .co-read .co-prose .ll-sec > :is(p, ul, ol) { max-width: none !important; }
+:root .co.co-reading .co-read .co-prose .ll-callbox > :is(.lx-call, .mv-key, .co-pit, .mv-clin) { justify-content: flex-start !important; }
+/* Revise cards: one link style on all four (text and arrow); a card with nothing to do yet is greyed, not different */
+.cx-rcard .cx-rgo { display: inline-flex; align-items: center; gap: 4px; font-weight: 650; }
+.cx-rcard .cx-rgo .co-ic { width: 14px; height: 14px; }
+.cx-rcard.off .cx-rgo { opacity: .55; }
+/* phones: nothing shows above the lesson toolbar either (it sits 10px below the top) */
+@media (max-width: 1099px) { :root .co.co-reading .cx-lbar { box-shadow: 0 -12px 0 0 var(--bg) !important; } }
