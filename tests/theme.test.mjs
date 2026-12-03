@@ -41,6 +41,6 @@ test("both themes define the colour tokens", () => {
   const block = (sel) => base.slice(base.indexOf(sel), base.indexOf("}", base.indexOf(sel)));
   for (const t of ["--bg", "--fg", "--mute", "--faint", "--ink-rgb", "--surface-rgb", "--sink-rgb", "--invert-bg", "--invert-fg", "--panel"]) {
     assert.ok(block(":root {").includes(`${t}:`), `dark ${t}`);
-    assert.ok(block(':root[data-theme="light"] {').includes(`${t}:`), `light ${t}`);
+    assert.ok(block(':root:not([data-theme="dark"]) {').includes(`${t}:`), `light ${t}`);
   }
 });

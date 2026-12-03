@@ -1,21 +1,19 @@
-// A lesson, laid out: the reading as layers of lesson-wide text with bands of boxes between them (Brilliant, Coursera
-// and Save My Exams in spirit, apple.com in finish). Used by the course's lessons (kit/course/course.js) and the free
-// revision-note pages (/lessons/…, assets/seo.js); styles in kit/styles/lesson-layout.css, which this loads itself.
+// A lesson, laid out: layers of lesson-wide text with figures between them (Brilliant, Coursera and Save My Exams in
+// spirit, apple.com in finish). Used by the course's lessons (kit/course/course.js) and the free revision-note pages
+// (/lessons/…, assets/seo.js); styles in kit/styles/lesson-layout.css, which this loads itself.
 //
-// Each section reads: its opening text, full width; then a band of boxes the full width of the page, all the same
-// height (a diagram, with the section's key idea and common mistake beside it); then the rest of its text.
+// Every section has one fixed shape: its opening text, full width; its figure, full width; the rest of its text; then
+// its callouts (common mistake, worked example), each full width. The lesson's one key idea opens the lesson.
 //
-// The diagram is the lesson's own drawn diagram when the section has one (kit/diagrams, placed by D: lines).
-// Otherwise it is drawn here from the section's own words, never anything the text doesn't say:
-//   hub       a list of "**Term**: meaning": the heading at the centre, a branch to each term (the list becomes cards)
-//   layers    a paragraph naming three or more key terms in bold: an exploded stack, one plate per term
+// The figure is the lesson's own drawn diagram when the section has one (kit/diagrams, placed by D: lines). Otherwise
+// one is drawn only for what has a true shape in the section's own words, never a template filled with its text:
 //   venn      a section headed "X and Y" that says what both share: two overlapping circles
 //   timeline  two or more dates: each year on a line, with what happened
 //   scale     a measured quantity ("0.5–5 µm", "20 minutes"): the range marked on a logarithmic ruler
 //   share     a proportion or percentage ("half", "40%"): a ring filled to that share
-//   flow      an ordered list, or a paragraph of four or more sentences: numbered boxes joined by arrows
-// Each is an SVG with a wide and a narrow drawing, so labels stay readable on a phone. Text is moved, never copied or
-// removed, so highlights, Listen, Find and section links still see it.
+// A list of "**Term**: meaning" becomes cards, unless the section's own diagram already labels them. Each drawing has
+// a wide and a narrow version, so labels stay readable on a phone. Text is moved, never copied or removed, so
+// highlights, Listen, Find and section links still see it.
 import { esc } from "../core/text.js";
 
 const clean = (s) => String(s ?? "").replace(/\s+/g, " ").trim();
@@ -50,67 +48,6 @@ const T = (x, y, s, { w = 20, max = 3, size = 14, weight = 500, anchor = "middle
 };
 const svg = (w, h, body, label, cls) => `<svg class="ll-svg ${cls}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(label)}" font-family="inherit">${body}</svg>`;
 const pair = (wide, narrow) => wide + narrow;   // CSS shows one: .ll-w above 640px, .ll-n below
-const arrowDef = (id) => `<defs><marker id="${id}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 9 5 1 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>`;
-let uid = 0;
-
-// hub: the heading at the centre, a branch to each term
-function hubSvg(center, terms) {
-  const ts = terms.slice(0, 6), n = ts.length, lbl = `Concept map: ${center}, with ${ts.join(", ")}`;
-  const W = 720, H = 320, cx = W / 2, cy = H / 2;
-  let wide = `<circle cx="${cx}" cy="${cy}" r="70" class="ll-core"/>${T(cx, cy, center, { w: 12, size: 17, weight: 700, cls: "ll-on" })}`;
-  ts.forEach((t, i) => {
-    const a = -Math.PI / 2 + (i * 2 * Math.PI) / n, nx = cx + Math.cos(a) * 255, ny = cy + Math.sin(a) * 112, c = PAL[i % PAL.length];
-    const ex = cx + Math.cos(a) * 72, ey = cy + Math.sin(a) * 72;
-    wide += `<line x1="${ex.toFixed(1)}" y1="${ey.toFixed(1)}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="${c}" stroke-width="2" stroke-opacity=".55"/>`;
-    wide += `<rect x="${(nx - 88).toFixed(1)}" y="${(ny - 28).toFixed(1)}" width="176" height="56" rx="12" class="ll-bg"/><rect x="${(nx - 88).toFixed(1)}" y="${(ny - 28).toFixed(1)}" width="176" height="56" rx="12" fill="${c}" fill-opacity=".12" stroke="${c}" stroke-width="1.5"/><circle cx="${(nx - 70).toFixed(1)}" cy="${ny.toFixed(1)}" r="5" fill="${c}"/>`;
-    wide += T(nx + 8, ny, t, { w: 16, max: 2, size: 15.5, weight: 650 });
-  });
-  const NH = 120 + n * 62;
-  let nar = `<circle cx="70" cy="62" r="50" class="ll-core"/>${T(70, 62, center, { w: 10, size: 13, weight: 700, cls: "ll-on" })}<line x1="70" y1="112" x2="70" y2="${100 + n * 62}" stroke="currentColor" stroke-opacity=".2" stroke-width="2"/>`;
-  ts.forEach((t, i) => { const y = 140 + i * 62, c = PAL[i % PAL.length]; nar += `<line x1="70" y1="${y}" x2="112" y2="${y}" stroke="${c}" stroke-width="2"/><rect x="112" y="${y - 24}" width="236" height="48" rx="11" fill="${c}" fill-opacity=".12" stroke="${c}" stroke-width="1.5"/>${T(230, y, t, { w: 24, max: 2, size: 15, weight: 650 })}`; });
-  return pair(svg(W, H, wide, lbl, "ll-w"), svg(360, NH, nar, lbl, "ll-n"));
-}
-
-// layers: an exploded stack of plates, one per key term, labels to the right
-function layersSvg(terms) {
-  const ts = terms.slice(0, 4), lbl = `Layers: ${ts.map((t) => t.term).join(", ")}`;
-  const draw = (W, px, pw, tw, cls) => {
-    const gap = 80, H = 40 + ts.length * gap; let b = "";
-    ts.forEach((t, i) => {
-      const y = 44 + i * gap, c = PAL[[0, 1, 2, 4][i]], h = pw * 0.29;
-      b += `<polygon points="${px},${(y - h + 9).toFixed(1)} ${px + pw},${y + 9} ${px},${(y + h + 9).toFixed(1)} ${px - pw},${y + 9}" fill="${c}" fill-opacity=".3"/>`;
-      b += `<polygon points="${px},${(y - h).toFixed(1)} ${px + pw},${y} ${px},${(y + h).toFixed(1)} ${px - pw},${y}" fill="${c}" fill-opacity=".9" stroke="#fff" stroke-opacity=".6" stroke-width="1.5"/>`;
-      if (i) b += `<line x1="${px}" y1="${(y - gap + h + 12).toFixed(1)}" x2="${px}" y2="${(y - h - 4).toFixed(1)}" stroke="currentColor" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="3 4"/>`;
-      const lx = px + pw + 22;
-      b += `<line x1="${px + pw}" y1="${y}" x2="${lx + 6}" y2="${y}" stroke="currentColor" stroke-opacity=".35" stroke-width="1.2"/><circle cx="${px + pw}" cy="${y}" r="3" fill="currentColor"/>`;
-      b += `<text x="${lx + 12}" y="${y - (t.note ? 9 : 0)}" font-size="17" font-weight="700" dominant-baseline="middle">${esc(t.term)}</text>`;
-      if (t.note) b += T(lx + 12, y + 14, t.note, { w: tw, max: 2, size: 14, anchor: "start", cls: "ll-soft" });
-    });
-    return svg(W, H, b, lbl, cls);
-  };
-  return pair(draw(720, 150, 110, 52, "ll-w"), draw(360, 70, 54, 28, "ll-n"));
-}
-
-// flow: numbered boxes joined by arrows (across on a wide screen, down on a phone)
-function flowSvg(steps) {
-  const xs = steps.slice(0, 5), n = xs.length, id = `llar${++uid}`, lbl = `Flow: ${xs.join(" → ")}`;
-  const bw = Math.min(190, (720 - (n - 1) * 34) / n), W = n * bw + (n - 1) * 34, H = 176;
-  let wide = arrowDef(id);
-  xs.forEach((s, i) => {
-    const x = i * (bw + 34), c = PAL[i % PAL.length];
-    wide += `<rect x="${x.toFixed(1)}" y="30" width="${bw.toFixed(1)}" height="140" rx="12" fill="${c}" fill-opacity=".1" stroke="${c}" stroke-width="1.5"/><circle cx="${(x + 24).toFixed(1)}" cy="30" r="15" fill="${c}"/><text x="${(x + 24).toFixed(1)}" y="31" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="middle" fill="#fff">${i + 1}</text>`;
-    wide += T(x + bw / 2, 100, s, { w: Math.floor(bw / 8.8), max: 5, size: 14.5 });
-    if (i < n - 1) wide += `<line x1="${(x + bw + 5).toFixed(1)}" y1="100" x2="${(x + bw + 28).toFixed(1)}" y2="100" stroke="currentColor" stroke-opacity=".5" stroke-width="1.8" marker-end="url(#${id})"/>`;
-  });
-  const NH = n * 104; let nar = arrowDef(`${id}n`);
-  xs.forEach((s, i) => {
-    const y = i * 104, c = PAL[i % PAL.length];
-    nar += `<rect x="4" y="${y + 4}" width="352" height="74" rx="12" fill="${c}" fill-opacity=".1" stroke="${c}" stroke-width="1.5"/><circle cx="34" cy="${y + 41}" r="14" fill="${c}"/><text x="34" y="${y + 42}" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="middle" fill="#fff">${i + 1}</text>`;
-    nar += T(60, y + 41, s, { w: 34, max: 3, size: 14.5, anchor: "start" });
-    if (i < n - 1) nar += `<line x1="180" y1="${y + 80}" x2="180" y2="${y + 100}" stroke="currentColor" stroke-opacity=".5" stroke-width="1.8" marker-end="url(#${id}n)"/>`;
-  });
-  return pair(svg(W, H, wide, lbl, "ll-w"), svg(360, NH, nar, lbl, "ll-n"));
-}
 
 // scale: a measured range on a logarithmic ruler (powers of ten of its own unit)
 function scaleSvg(lo, hi, unit, sentence) {
@@ -170,29 +107,23 @@ function termItems(list) {
   const out = items.map((li) => {
     const b = li.firstElementChild, lead = li.firstChild;
     if (!b || !b.matches("b, strong") || (lead && lead !== b && clean(lead.textContent))) return null;
-    const term = clean(b.textContent), rest = clean(li.textContent.slice(b.textContent.length)).replace(/^[:—–-]\s*/, "");
-    return term.length <= 60 && rest ? { term, rest } : null;
+    let term = clean(b.textContent), rest = clean(li.textContent.slice(b.textContent.length)).replace(/^[:—–-]\s*/, "");
+    // "**Microfilaments** (about 7 nm): two twisted…": the bracket belongs with the name, "Microfilaments · about 7 nm"
+    const br = rest.match(/^\(([^)]{1,40})\)\s*[:—–-]?\s*/);
+    if (br) { term = `${term} · ${br[1]}`; rest = rest.slice(br[0].length).replace(/^\w/, (c) => c.toUpperCase()); }
+    return term.length <= 80 && rest ? { term, rest } : null;
   });
   return out.every(Boolean) ? out : null;
-}
-function boldTerms(p) {
-  const bs = [...p.querySelectorAll("b, strong")].filter((b) => clean(b.textContent).length > 1 && clean(b.textContent).length < 40);
-  const uniq = []; for (const b of bs) if (!uniq.some((u) => clean(u.textContent).toLowerCase() === clean(b.textContent).toLowerCase())) uniq.push(b);
-  return uniq.map((b) => {
-    let after = ""; for (let n = b.nextSibling; n && after.length < 160; n = n.nextSibling) { if (n.nodeType === 1 && n.matches("b, strong")) break; after += n.textContent; }
-    const br = after.match(/^\s*\(([^)]{3,120})\)/);
-    const clause = br ? br[1] : clean(after).replace(/^[,:;—–-]\s*/, "").split(/[,;.]\s|\sand the\s/)[0];
-    return { term: clean(b.textContent), note: cut(clause, 60) };
-  });
 }
 const num = (s) => Number(String(s).replace(/,/g, ""));
 /** The diagram a section's own words support, or null. Exported for tests. */
 export function drawFor(title, { paras = [], lists = [] } = {}) {
   const text = paras.map((p) => p.textContent).join(" "), ss = sentences(text);
-  const termList = lists.find((l) => l.matches("ul") && l.children.length >= 3 && l.children.length <= 6 && termItems(l));
-  if (termList) return { kind: "hub", html: hubSvg(title, termItems(termList).map((x) => x.term)) };
-  const boldP = paras.find((p) => boldTerms(p).length >= 3);
-  if (boldP) return { kind: "layers", html: layersSvg(boldTerms(boldP)) };
+  // (a list of terms becomes cards, not also a concept map: a map of the same terms round the heading told the reader
+  // nothing the cards don't; a section gets a figure only from what the list doesn't already show)
+  // (no "layers" or "flow" figures: stacking a paragraph's bold terms, or boxing its sentences, made a picture that
+  // looked like a diagram but taught nothing true. A figure is drawn only for what has a true shape: two things and
+  // what they share, dates in order, a measured range, a proportion.)
   const vs = title.match(/^(.{2,30}?) (?:and|vs\.?|versus) (.{2,30})$/i), bothS = ss.find((s) => /^Both\b/i.test(s));
   if (vs && bothS) {
     const shared = gist(bothS.replace(/^Both\s+(?:\w+\s+)?(?:are|have|use|share)\s+/i, "").replace(/,?\s+but\b.*$/i, ""), 60);
@@ -205,19 +136,204 @@ export function drawFor(title, { paras = [], lists = [] } = {}) {
   if (q) { const [s, m] = q, lo = num(m[1]), hi = m[2] ? num(m[2]) : lo; if (lo > 0 && hi >= lo) return { kind: "scale", html: scaleSvg(lo, hi, UNIT[m[3]] || m[3], cut(s, 140)) }; }
   const sh = ss.map((s) => [s, s.match(PCT) || s.match(FRACTION)]).find(([, m]) => m);
   if (sh) { const [s, m] = sh, pct = m[0].includes("%"), p = pct ? num(m[1]) / 100 : SHARE[m[1].toLowerCase()]; if (p > 0 && p <= 1) return { kind: "share", html: shareSvg(p, pct ? `${num(m[1])}%` : p === 0.5 ? "½" : `${Math.round(p * 100)}%`, cut(s, 150)) }; }
-  if (years.length === 1) return { kind: "timeline", html: timelineSvg(years) };
-  const ol = lists.find((l) => l.matches("ol") && l.children.length >= 3);
-  if (ol) return { kind: "flow", html: flowSvg([...ol.children].map((li) => gist(li.textContent, 90))) };
-  if (ss.length >= 4) return { kind: "flow", html: flowSvg(ss.map((s) => gist(s, 80))) };
   return null;
 }
-const KIND_NAME = { hub: "Concept map", layers: "Layers", venn: "Compared", timeline: "Timeline", scale: "To scale", share: "Proportion", flow: "How it fits together" };
+const KIND_NAME = { venn: "Compared", timeline: "Timeline", scale: "To scale", share: "Proportion" };
 
+
+// ---------- more bullet points: a long paragraph as a lead sentence and a list ----------
+// The paragraph's own words and markup (bold, links, glossary terms) are moved into the list, never rewritten.
+function textPos(root, offset) {
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n, seen = 0, last = null;
+  while ((n = w.nextNode())) { const len = n.data.length; if (seen + len >= offset) return [n, offset - seen]; seen += len; last = n; }
+  return last ? [last, last.data.length] : [root, root.childNodes.length];
+}
+function bulletise(p) {
+  const t = p.textContent, re = /(?<=[a-z0-9)%\]][.!?])\s+(?=[A-Z(])/g, cuts = [0];
+  for (const m of t.matchAll(re)) cuts.push(m.index + m[0].length);
+  if (cuts.length < 3 || t.length < 260 || p.querySelector("math, .katex, code, br")) return null;
+  cuts.push(t.length);
+  const parts = [];
+  for (let i = cuts.length - 2; i >= 0; i--) {
+    const r = document.createRange(), [a, ao] = textPos(p, cuts[i]), [b, bo] = textPos(p, cuts[i + 1]);
+    r.setStart(a, ao); r.setEnd(b, bo); parts.unshift(r.extractContents());
+  }
+  const lead = document.createElement("p"); lead.className = "ll-lead"; lead.append(parts[0]);
+  const ul = document.createElement("ul"); ul.className = "ll-points";
+  for (const f of parts.slice(1)) { const li = document.createElement("li"); li.append(f); if (clean(li.textContent)) ul.append(li); }
+  p.replaceWith(lead, ul);
+  return [lead, ul];
+}
+// a worked example's working, folded under its question ("Show the working"), where the page doesn't already
+// reveal it a step at a time
+function foldWorking(ex) {
+  if (ex.dataset.stepsWired || ex.querySelector("details")) return;
+  const ol = ex.querySelector(".lx-b > ol"); if (!ol) return;
+  const d = document.createElement("details"); d.className = "ll-working";
+  d.innerHTML = `<summary>Show the working <small>${ol.children.length} step${ol.children.length === 1 ? "" : "s"}</small></summary>`;
+  ol.before(d); d.append(ol);
+}
+// the long tail of a section (what comes after its band) folds into "More on …", so the page reads as its key text
+// and its boxes, with the rest a tap away (a jump or a search into it opens it)
+function foldTail(sec, title, text, from) {
+  const tail = text.slice(from).filter((x) => x.isConnected);
+  if (!tail.length || words(tail) < 40 || words(text) < 80) return;
+  const d = document.createElement("details"); d.className = "ll-more";
+  d.innerHTML = `<summary><span class="ll-ft"><b>More on ${esc(title.charAt(0).toLowerCase() + title.slice(1))}</b><small>${Math.max(1, Math.round(words(tail) / 200))} min read · ${tail.length} part${tail.length === 1 ? "" : "s"}</small></span><i class="ll-chev" aria-hidden="true"></i></summary>`;
+  tail[0].before(d); d.append(...tail);
+}
+const words = (els) => els.reduce((a, e) => a + (e.textContent.match(/\S+/g) || []).length, 0);
+
+// ---------- files: the lesson to keep ----------
+/** A "Files" panel: the notes as Markdown, the flashcards as CSV (Anki and Quizlet import it), every diagram as an
+ *  SVG, and print or save as PDF. `notes` is the element holding the lesson's text; `cards` are [question, answer]. */
+export function filesPanel({ title = "Lesson", notes = null, cards = [], figures = [] } = {}) {
+  ensureStyles();
+  const slug = clean(title).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "lesson";
+  const md = () => {
+    const out = [`# ${clean(title)}`, ""];
+    for (const el of notes?.querySelectorAll("h2, h3, p, li, dt, dd") || []) {
+      if (el.closest("figure, .ll-band svg, nav, button, summary, .gx-stepbar, [hidden]")) continue;
+      const tx = clean(el.textContent); if (!tx) continue;
+      if (/^H[23]$/.test(el.tagName)) out.push("", `## ${tx}`, ""); else if (el.tagName === "LI") out.push(`- ${tx}`); else if (el.tagName === "DT") out.push(`**${tx}**`); else out.push(tx, "");
+    }
+    return out.join("\n").replace(/\n{3,}/g, "\n\n");
+  };
+  const csv = () => cards.map(([q, a]) => [q, a].map((x) => `"${clean(x).replace(/"/g, '""')}"`).join(",")).join("\n");
+  const items = [
+    notes ? { k: "notes", icon: "MD", label: "Revision notes", sub: "Every section, as a Markdown file", file: `${slug}-notes.md`, type: "text/markdown", make: md } : null,
+    cards.length ? { k: "cards", icon: "CSV", label: "Flashcards", sub: `${cards.length} card${cards.length === 1 ? "" : "s"} · imports into Anki and Quizlet`, file: `${slug}-flashcards.csv`, type: "text/csv", make: csv } : null,
+    ...figures.map((f, i) => ({ k: `fig${i}`, icon: "SVG", label: f.title, sub: "Diagram · scalable picture", file: `${slug}-${i + 1}.svg`, href: f.href, type: "image/svg+xml", make: f.make })),
+    { k: "print", icon: "PDF", label: "Print or save as PDF", sub: "The lesson, laid out for paper", print: true },
+  ].filter(Boolean);
+  const d = document.createElement("details"); d.className = "ll-files";
+  d.innerHTML = `<summary><span class="ll-ft"><b>Files</b><small>${items.length} to download: notes, flashcards, diagrams</small></span><i class="ll-chev" aria-hidden="true"></i></summary>
+    <ul class="ll-filelist">${items.map((x) => `<li><span class="ll-ftype" aria-hidden="true">${x.icon}</span><span class="ll-fname"><b>${esc(x.label)}</b><small>${esc(x.sub)}</small></span>${x.href ? `<a class="ll-fget" href="${esc(x.href)}" download="${esc(x.file)}">Download<span class="sr-only"> ${esc(x.label)}</span></a>` : `<button type="button" class="ll-fget" data-file="${x.k}">${x.print ? "Print" : "Download"}<span class="sr-only"> ${esc(x.label)}</span></button>`}</li>`).join("")}</ul>`;
+  d.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-file]"); if (!b) return;
+    const x = items.find((i) => i.k === b.dataset.file); if (!x) return;
+    if (x.print) { print(); return; }
+    const url = URL.createObjectURL(new Blob([x.make()], { type: `${x.type};charset=utf-8` }));
+    const a = document.createElement("a"); a.href = url; a.download = x.file; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 4000);
+  });
+  return d;
+}
+/** The diagrams on a laid-out page, for filesPanel: a lesson's own drawn diagrams by link, the drawn ones as SVG. */
+export function figuresOf(root) {
+  return [...root.querySelectorAll(".ll-figbox")].map((box) => {
+    const img = box.querySelector("figure.lesson-dg :is(img, svg)"), vx = box.querySelector("figure.vx"), cap = clean((box.querySelector("figcaption > b") || box.querySelector("figcaption"))?.textContent || "Diagram");
+    if (img) { const src = box.querySelector("figure.lesson-dg")?.dataset.src || img.getAttribute("src"); if (src) return { title: cut(cap.replace(/\.$/, ""), 60), href: src }; }
+    if (vx?.dataset.dg) return { title: cut(cap.replace(/\.$/, ""), 60), href: `/kit/diagrams/svg/${vx.dataset.dg}.wide.svg` };
+    const svgEl = box.querySelector(".ll-svg.ll-w"); if (!svgEl) return null;
+    const fc = box.querySelector("figcaption"), fn = clean(fc?.querySelector(".ll-fn")?.textContent || ""), kind = fn.replace(/^Figure \d+ · /, "");
+    const name = clean(fc?.textContent || "Diagram").slice(fn.length).trim() || "Diagram";
+    return { title: cut(`${name}${kind ? ` (${kind.toLowerCase()})` : ""}`, 60), make: () => {
+      const c = svgEl.cloneNode(true); c.setAttribute("xmlns", "http://www.w3.org/2000/svg"); c.setAttribute("font-family", "Inter, Helvetica, Arial, sans-serif");
+      const ink = getComputedStyle(svgEl).color, cc = getComputedStyle(box).getPropertyValue("--ll-c").trim() || "#4641ff";
+      c.insertAdjacentHTML("afterbegin", `<style>text{fill:${ink}}.ll-soft{fill-opacity:.78}.ll-on{fill:#fff}.ll-core,.ll-range{fill:${cc}}.ll-cink{fill:${cc}}.ll-arc{stroke:${cc}}.ll-bg{fill:#f2f2f4}</style>`);
+      return new XMLSerializer().serializeToString(c);
+    } };
+  }).filter(Boolean);
+}
+
+// a lesson's own drawn diagram, shown as <img> on the free pages, is put inline (both its wide and narrow drawings) so
+// its labels use the site's typeface and colours, like the course; the picture stays if it can't be fetched
+async function inlineDiagram(fig) {
+  const img = fig.querySelector("img"), src = img?.getAttribute("src") || "";
+  if (!/^\/kit\/diagrams\/svg\/[\w-]+\.wide\.svg$/.test(src)) return;
+  try {
+    const [w, n] = await Promise.all([src, src.replace(".wide.svg", ".narrow.svg")].map((u) => fetch(u).then((r) => (r.ok ? r.text() : Promise.reject()))));
+    const box = document.createElement("div"); box.className = "ll-figbody"; box.innerHTML = w + n;
+    const [sw, sn] = box.querySelectorAll(":scope > svg"); if (!sw || !sn || box.querySelector("script, foreignObject")) return;
+    sw.classList.add("ll-svg", "ll-w", "ll-dg"); sn.classList.add("ll-svg", "ll-n", "ll-dg");
+    for (const x of [sw, sn]) { x.removeAttribute("width"); x.removeAttribute("height"); }
+    fig.dataset.src = src; fig.querySelector("picture, img").replaceWith(box);
+  } catch { /* keep the picture */ }
+}
+// values and formulas never break across a line: "9 + 2", "pH 4.5–5", "about 7 nm", "0.5–5 µm" keep their spaces
+// unbreakable. Only text nodes change (a space for a no-break space, same length), so nothing else in the page moves.
+const KEEP = [
+  /(\d)\s([+−×÷=<>≈–-])\s(?=\d)/g,                                              // 9 + 2, 3 × 10
+  /(\d)\s(?=(?:nm|µm|μm|mm|cm|km|m|g|kg|mg|mol|K|J|kJ|°C|s|min|h|%)\b)/g,           // 7 nm, 20 min
+  /\b(pH|about|around|roughly)\s(?=\d)/g,                                         // pH 4.5, about 7
+];
+function keepTogether(root) {
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.parentElement?.closest("svg, script, style, code, textarea") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT) });
+  for (let n; (n = w.nextNode());) {
+    let t = n.data; if (!/\d/.test(t)) continue;
+    for (const re of KEEP) t = t.replace(re, (m, a, b) => (b !== undefined && /[+−×÷=<>≈–-]/.test(b) ? `${a}\u00a0${b}\u00a0` : `${a}\u00a0`));
+    if (t !== n.data) n.data = t;
+  }
+}
+// ---------- mini diagrams: small drawings in the corner of a term card or a callout ----------
+// The same drawing language as the lesson's diagrams (2px outlines, a pale fill of the same colour, rounded ends), on
+// a clear background, coloured by the box they sit in (--mc). Each is chosen from what the box is about; a term with no
+// fitting picture gets none rather than a decoration. Classes: s = outline, f = outline with a pale fill, d = solid.
+const MINI = [
+  [/phagocyt|engulf/i, '<path class="f" d="M40 12a20 20 0 1 0 10 36l-8-6a11 11 0 1 1-2-24z"/><rect class="d" x="34" y="27" width="14" height="8" rx="4"/>'],
+  [/autophag/i, '<circle class="f" cx="32" cy="32" r="22"/><circle class="s" cx="32" cy="32" r="17"/><ellipse class="s" cx="32" cy="32" rx="10" ry="6"/><path class="s" d="M24 32c3-4 5 4 8 0s5 4 8 0"/>'],
+  [/autolys|lysis\b/i, '<path class="f" d="M32 10a22 22 0 1 1-21 15" stroke-dasharray="6 5"/><path class="d" d="M8 14l6 2-3 5zM50 50l6 1-2 5zM10 46l5-2 1 6z"/>'],
+  [/lysosom|hydrolytic|acid hydrolase/i, '<circle class="f" cx="32" cy="32" r="22"/><path class="d" d="M24 24l4-7 4 7zM36 30l4-7 4 7zM22 38l4-7 4 7zM34 44l4-7 4 7z"/>'],
+  [/peroxisom|catalase|hydrogen peroxide/i, '<circle class="f" cx="32" cy="32" r="22"/><circle class="d" cx="24" cy="28" r="3"/><circle class="d" cx="40" cy="28" r="3"/><path class="s" d="M32 34v10m-4-4 4 4 4-4"/>'],
+  [/mitochondri/i, '<ellipse class="f" cx="32" cy="32" rx="25" ry="15"/><path class="s" d="M14 32c3-8 5 8 8 0s5 8 8 0 5 8 8 0 5 8 8 0 5 8 6 0"/>'],
+  [/ribosom/i, '<ellipse class="f" cx="32" cy="24" rx="16" ry="10"/><ellipse class="f" cx="32" cy="42" rx="12" ry="8"/>'],
+  [/nucleoid|nucleus|nuclear/i, '<circle class="f" cx="32" cy="32" r="22"/><circle class="f" cx="36" cy="28" r="7"/>'],
+  [/microfilament|\bactin\b|myosin/i, '<path class="s" d="M6 32c6-10 12 10 18 0s12 10 18 0 12 10 18 0"/><path class="s" d="M6 32c6 10 12-10 18 0s12-10 18 0 12-10 18 0"/>'],
+  [/microtubul|tubulin|spindle/i, '<rect class="f" x="6" y="22" width="40" height="20" rx="6"/><circle class="s" cx="50" cy="32" r="10"/>'],
+  [/intermediate filament|keratin|\blamins?\b/i, '<path class="s" d="M6 26c8 0 8 12 16 12s8-12 16-12 8 12 16 12"/><path class="s" d="M6 38c8 0 8-12 16-12s8 12 16 12 8-12 16-12"/>'],
+  [/kinesin|dynein|motor protein/i, '<path class="s" d="M6 44h52"/><circle class="f" cx="34" cy="20" r="9"/><path class="s" d="M30 29l-3 15m10-15 3 15"/><path class="s" d="M46 12h10m-4-4 4 4-4 4"/>'],
+  [/\bcili(a|um|ary)\b|flagell|9 \+ 2/i, '<circle class="f" cx="32" cy="32" r="24"/>' + [...Array(9)].map((_, i) => { const a = (i / 9) * 2 * Math.PI; return `<circle class="s" cx="${(32 + 16 * Math.cos(a)).toFixed(1)}" cy="${(32 + 16 * Math.sin(a)).toFixed(1)}" r="3"/>`; }).join("") + '<circle class="d" cx="29" cy="32" r="2.6"/><circle class="d" cx="35" cy="32" r="2.6"/>'],
+  [/membrane|phospholipid|bilayer/i, [12, 24, 36, 48].map((x) => `<circle class="f" cx="${x}" cy="16" r="5"/><path class="s" d="M${x - 2} 21v8m4-8v8"/><circle class="f" cx="${x}" cy="48" r="5"/><path class="s" d="M${x - 2} 35v8m4-8v8"/>`).join("")],
+  [/\bdna\b|\bgenes?\b|genetic|chromosom|helix/i, '<path class="s" d="M20 6c0 13 24 13 24 26S20 45 20 58M44 6c0 13-24 13-24 26s24 13 24 26"/><path class="s" d="M24 14h16M24 50h16M28 32h8"/>'],
+  [/enzyme|active site|substrate/i, '<path class="f" d="M10 18h30l-8 14 8 14H10z"/><path class="d" d="M38 32l10-12h8v24h-8z"/>'],
+  [/bacteri|prokaryot/i, '<rect class="f" x="8" y="20" width="40" height="24" rx="12"/><path class="s" d="M48 32c4-4 6 4 10 0"/><path class="s" d="M20 32c3-4 6 4 9 0"/>'],
+  [/vesicle|vacuole|organelle/i, '<circle class="f" cx="32" cy="32" r="20"/><circle class="s" cx="32" cy="32" r="12"/>'],
+  [/eukaryot|\bcell\b|cells/i, '<rect class="f" x="8" y="12" width="48" height="40" rx="14"/><circle class="f" cx="30" cy="32" r="9"/><ellipse class="s" cx="46" cy="24" rx="5" ry="3"/>'],
+  [/\batoms?\b|atomic|electron|\bprotons?\b|neutron|isotope/i, '<circle class="d" cx="32" cy="32" r="5"/><ellipse class="s" cx="32" cy="32" rx="26" ry="10"/><ellipse class="s" cx="32" cy="32" rx="26" ry="10" transform="rotate(60 32 32)"/><ellipse class="s" cx="32" cy="32" rx="26" ry="10" transform="rotate(-60 32 32)"/>'],
+  [/inorganic|metal|\bsalt|ionic|lattice/i, [16, 32, 48].map((x) => [16, 32, 48].map((y) => `<circle class="${(x + y) % 32 ? "f" : "d"}" cx="${x}" cy="${y}" r="5"/>`).join("")).join("")],
+  [/organic|\bcarbon\b|hydrocarbon/i, '<path class="f" d="M32 8l20 12v24L32 56 12 44V20z"/>'],
+  [/molecule|compound|covalent|\bbond/i, '<circle class="f" cx="18" cy="38" r="11"/><circle class="f" cx="46" cy="26" r="9"/><path class="s" d="M28 34l9-4"/>'],
+  [/reaction|reactant|\bproducts?\b|chemical change/i, '<circle class="f" cx="12" cy="32" r="7"/><path class="s" d="M24 32h16m-5-5 5 5-5 5"/><circle class="f" cx="50" cy="26" r="6"/><circle class="f" cx="52" cy="40" r="5"/>'],
+  [/mixture|element|pure substance|\bparticles?\b|\bmatter\b/i, '<rect class="s" x="6" y="6" width="52" height="52" rx="8"/><circle class="d" cx="18" cy="20" r="4"/><circle class="f" cx="40" cy="18" r="5"/><circle class="d" cx="28" cy="40" r="4"/><circle class="f" cx="46" cy="42" r="5"/>'],
+  [/\b(solid|liquid|gas|states? of matter)\b/i, [14, 26, 38, 50].map((x) => [22, 34, 46].map((y) => `<circle class="f" cx="${x}" cy="${y}" r="5"/>`).join("")).join("")],
+  [/physical chemistry|energy|\brates?\b|equilibri/i, '<path class="s" d="M6 50h52M6 50V8"/><path class="s" d="M8 42c10 0 12-26 22-26s12 18 26 18"/>'],
+  [/analytical|sample|titrat|spectro/i, '<path class="f" d="M24 8h16M28 8v18L14 52h36L36 26V8"/>'],
+  [/\bwaves?\b|\blight\b|frequency/i, '<path class="s" d="M4 32c6-16 10-16 14 0s8 16 14 0 8-16 14 0 8 16 14 0"/>'],
+  [/court|\blaws?\b|legal|statute|\bcontracts?\b|rights|justice|judge/i, '<path class="s" d="M32 8v46M18 54h28M12 16h40"/><path class="f" d="M6 34l6-18 6 18a6 6 0 0 1-12 0zM46 34l6-18 6 18a6 6 0 0 1-12 0z"/>'],
+  [/\border\b|security|\bcrimes?\b|criminal|\bdeter(s|red|rent|rence)?\b/i, '<path class="f" d="M32 6l20 8v16c0 12-8 20-20 26-12-6-20-14-20-26V14z"/>'],
+  [/dispute|resolution|tribunal|\bmediat|arbitrat/i, '<rect class="f" x="4" y="10" width="30" height="20" rx="6"/><rect class="f" x="30" y="32" width="30" height="20" rx="6"/>'],
+  [/regulat|rule|policy|safety/i, '<rect class="f" x="12" y="6" width="40" height="52" rx="6"/><path class="s" d="M20 20l4 4 8-8M20 36l4 4 8-8M38 22h8M38 38h8"/>'],
+  [/change|reform|social/i, '<path class="s" d="M8 48l14-14 10 8 22-24"/><path class="s" d="M44 18h10v10"/>'],
+];
+const GENERIC = {
+  pit: '<rect class="f" x="4" y="14" width="24" height="36" rx="6"/><path class="s" d="M10 26l12 12m0-12L10 38"/><rect class="f" x="36" y="14" width="24" height="36" rx="6"/><path class="s" d="M42 32l5 5 9-11"/>',
+  key: '<path class="f" d="M32 6a16 16 0 0 1 9 29v7H23v-7A16 16 0 0 1 32 6z"/><path class="s" d="M24 48h16M27 54h10"/>',
+  ex: '<circle class="f" cx="12" cy="14" r="7"/><circle class="f" cx="12" cy="32" r="7"/><circle class="f" cx="12" cy="50" r="7"/><path class="s" d="M24 14h32M24 32h26M24 50h30"/>',
+};
+const miniSvg = (body, label = "") => `<svg class="ll-mini" viewBox="0 0 64 64" aria-hidden="true" focusable="false"${label ? ` data-mini="${esc(label)}"` : ""}>${body}</svg>`;
+/** The mini drawing for a piece of text, or "" (the first entry whose words it mentions; the term first, then the rest). */
+export function miniFor(...texts) {
+  for (const t of texts) for (const [re, body] of MINI) if (re.test(t)) return miniSvg(body, re.source.split("|")[0].replace(/\\b|\W/g, ""));
+  return "";
+}
+// a callout's corner drawing: its topic's picture (a mistake's with a small ✕ marker), else one for its kind
+function calloutMini(box) {
+  const kind = box.matches(".lx-pit, .co-pit, .mv-clin") ? "pit" : box.matches(".lx-ex, .co-ex") ? "ex" : box.matches(".lx-key, .mv-key") ? "key" : "";
+  if (!kind || box.querySelector(":scope > .ll-mini")) return;
+  const text = box.querySelector(".lx-b")?.textContent || box.textContent;
+  let svg = kind === "ex" ? "" : miniFor(text);
+  if (svg && kind === "pit") svg = svg.replace("</svg>", '<circle class="x" cx="52" cy="12" r="10"/><path class="xs" d="M48 8l8 8m0-8-8 8"/></svg>');
+  box.insertAdjacentHTML("afterbegin", svg || miniSvg(GENERIC[kind], kind));
+  box.classList.add("ll-hasmini");
+}
 /** Lay out a lesson's sections. `sections` are the section elements; `hostOf(section)` is where its text lives (the
  *  section itself, or its fold body). Returns how many diagrams it drew. */
+let printing = false;
 export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
   ensureStyles();
-  let n = start - 1, turn = 0;
+  // printing (or saving as PDF) shows everything: every fold opens first
+  if (!printing && typeof addEventListener === "function") { printing = true; addEventListener("beforeprint", () => document.querySelectorAll("details.ll-more, details.ll-working, details.lp-fold, details.cx-fold").forEach((d) => { d.open = true; })); }
+  let n = start - 1;
   for (const sec of sections) {
     const host = hostOf(sec); if (!host || host.dataset.laid) continue; host.dataset.laid = "1"; host.classList.add("ll-sec");
     const title = clean(sec.querySelector("h2, h3")?.textContent || "");
@@ -229,33 +345,78 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
     let figure = real || null;
     if (!figure) {
       const d = drawFor(title, { paras, lists });
-      if (d) { n++; figure = document.createElement("figure"); figure.className = `ll-fig ll-${d.kind}`; figure.innerHTML = `<div class="ll-figbody">${d.html}</div><figcaption><span class="ll-fn">Figure ${n} · ${esc(KIND_NAME[d.kind])}</span> ${esc(title)}</figcaption>`; }
+      if (d) { n++; figure = document.createElement("figure"); figure.className = `ll-fig ll-${d.kind}`; figure.innerHTML = `<div class="ll-figbody">${d.html}</div><figcaption><span class="ll-fn">${esc(KIND_NAME[d.kind])}</span> ${esc(title)}</figcaption>`; }
     }
-    // a list of terms also becomes cards, in place (the concept map shows how they hang together; the cards say what each is)
-    const termList = lists.find((l) => l.matches("ul") && l.children.length >= 3 && l.children.length <= 8 && termItems(l));
+    // a list of terms becomes cards, in place: but not where the section's own diagram already labels the same things
+    // (the figure shows them; cards would say it again)
+    const termList = !real && lists.find((l) => l.matches("ul") && l.children.length >= 3 && l.children.length <= 8 && termItems(l));
     if (termList) {
-      const g = document.createElement("div"); g.innerHTML = `<ul class="ll-cards" data-n="${termList.children.length}">${termItems(termList).map((x) => `<li><span class="ll-ic" aria-hidden="true">${esc(x.term.charAt(0).toUpperCase())}</span><b>${esc(x.term)}</b><span>${esc(x.rest)}</span></li>`).join("")}</ul>`;
+      const g = document.createElement("div"); g.innerHTML = `<ul class="ll-cards" data-n="${termList.children.length}">${termItems(termList).map((x) => `<li${miniFor(x.term) ? ' class="ll-hasmini"' : ""}>${miniFor(x.term)}<span class="ll-ic" aria-hidden="true">${esc(x.term.charAt(0).toUpperCase())}</span><b>${esc(x.term)}</b><span>${esc(x.rest)}</span></li>`).join("")}</ul>`;
       const cards = g.firstElementChild; termList.replaceWith(cards); text[text.indexOf(termList)] = cards;
     }
-    if (!figure && !calls.length) continue;
-    // the band: the figure and the callouts as boxes, the full width and all the same height, between the text
-    const boxes = [];
-    if (figure) { const b = document.createElement("div"); b.className = `ll-box ll-figbox${real ? " ll-real" : ""}`; b.append(figure); boxes.push(b); }
-    for (const c of calls) { const b = document.createElement("div"); b.className = "ll-box ll-callbox"; b.append(c); boxes.push(b); }
-    // at most three boxes to a band: with more callouts, the figure has a band of its own and they go in the next
-    const rows = boxes.length > 3 && figure ? [[boxes[0]], boxes.slice(1, 4), boxes.slice(4)] : [boxes.slice(0, 3), boxes.slice(3, 6)];
-    const bands = rows.filter((r) => r.length).map((row) => {
-      // the arrangement varies: figure first, figure last, figure between two callouts
-      const fig = row.find((x) => x.classList.contains("ll-figbox"));
-      if (row.length === 2 && fig && turn++ % 2) row.reverse();
-      if (row.length === 3 && fig) { const rest = row.filter((x) => x !== fig); row.splice(0, 3, rest[0], fig, rest[1]); }
-      const band = document.createElement("div");
-      band.className = `ll-band ll-n${row.length}${fig ? " ll-hasfig" : ""}${fig && row[0] === fig ? " ll-figfirst" : ""}`;
-      band.append(...row); return band;
-    });
-    // after the section's opening text (about half of it), so the boxes sit between layers of text
-    const k = text.length <= 1 ? text.length : Math.ceil(text.length / 2), anchor = text[k - 1];
-    if (anchor) anchor.after(...bands); else host.prepend(...bands);
+    // worked examples: the working folded under the question
+    calls.filter((c) => c.matches(".lx-ex, .co-ex")).forEach(foldWorking);
+    // more bullet points: long paragraphs become a lead sentence and a list (after the figure has read them)
+    for (const p of text.filter((x) => x.matches("p"))) { const r = bulletise(p); if (r) text.splice(text.indexOf(p), 1, ...r); }
+    // one fixed shape for every section: its opening text; the figure, full width; the rest of its text; then its
+    // callouts (common mistake, worked example), each full width under the section they belong to
+    // (a lesson's own drawn diagram stays where the notes put it, after the text it illustrates; a drawn figure goes
+    // about halfway through the section's text)
+    let k = !figure ? 1 : text.length <= 1 ? text.length : Math.ceil(text.length / 2);
+    if (figure) {
+      const band = document.createElement("div"); band.className = "ll-band ll-n1 ll-hasfig ll-figfirst";
+      const box = document.createElement("div"); box.className = `ll-box ll-figbox${real ? " ll-real" : ""}`;
+      if (real) { real.replaceWith(band); k = text.filter((t) => band.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_PRECEDING).length || 1; }
+      else { const anchor = text[k - 1]; if (anchor) anchor.after(band); else host.prepend(band); }
+      box.append(figure); band.append(box);
+      if (real?.matches("figure.lesson-dg")) inlineDiagram(real);
+    }
+    if (calls.length) {
+      const list = document.createElement("div"); list.className = "ll-calls";
+      for (const c of calls) { const b = document.createElement("div"); b.className = "ll-box ll-callbox"; b.append(c); list.append(b); }
+      (text.at(-1) || host.lastElementChild)?.after(list);
+    }
+    foldTail(sec, title, text, k);
+  }
+  // a common mistake written at the end of the notes (most are) goes under the section it is about: the one whose
+  // words it shares most, so it is read with the idea it corrects
+  const hosts = sections.map((s) => hostOf(s)).filter(Boolean), last = hosts.at(-1);
+  if (hosts.length > 1 && last) {
+    const STOP = new Set("that this with from have they their them than then what when where which while thinking because about there these those into only also such very much more most some many will would could should does being been were".split(" "));
+    const bag = (t) => new Set((String(t).toLowerCase().match(/[a-z]{4,}/g) || []).map((w) => w.replace(/(ies)$/, "y").replace(/(es|s)$/, "")).filter((w) => !STOP.has(w)));
+    const textOf = (h) => [...h.children].filter((x) => !x.matches(".ll-calls, .ll-band, details.ll-more")).map((x) => x.textContent).join(" ") + " " + [...h.querySelectorAll(":scope > details.ll-more")].map((d) => d.textContent).join(" ");
+    const bags = hosts.map((h) => bag(`${h.closest("section")?.querySelector("h2, h3")?.textContent || ""} ${textOf(h)}`));
+    for (const box of [...last.querySelectorAll(":scope > .ll-calls > .ll-callbox")].filter((b) => b.querySelector(".lx-pit, .co-pit"))) {
+      const words = bag(box.textContent), score = bags.map((b) => [...words].filter((w) => b.has(w)).length);
+      const best = score.indexOf(Math.max(...score)); if (best < 0 || best === hosts.length - 1 || score[best] <= score.at(-1)) continue;
+      const to = hosts[best]; let list = to.querySelector(":scope > .ll-calls");
+      if (!list) { list = document.createElement("div"); list.className = "ll-calls"; const more = to.querySelector(":scope > details.ll-more"); (more || [...to.children].filter((x) => x.matches(TEXT) || x.matches(".ll-band, .ll-cards, .ll-lead, .ll-points")).at(-1) || to.lastElementChild)?.after(list); }
+      const from = box.parentElement; list.append(box); if (!from.children.length) from.remove();
+    }
+  }
+  for (const h of sections.map((s) => hostOf(s)).filter(Boolean)) keepTogether(h);
+  // corner drawings on every callout
+  for (const h of sections.map((s) => hostOf(s)).filter(Boolean)) h.querySelectorAll(".ll-callbox > *").forEach(calloutMini);
+  // the lesson's key idea is its big picture: it opens the lesson rather than sitting under one section
+  const keys = sections.flatMap((s) => [...(hostOf(s)?.querySelectorAll(".ll-callbox > :is(.lx-key, .mv-key)") || [])]);
+  if (keys.length === 1 && sections[0]?.isConnected) {
+    const box = keys[0].closest(".ll-callbox"), list = box.parentElement;
+    box.classList.add("ll-bigidea"); sections[0].before(box);
+    if (!list.children.length) list.remove();
+  }
+  // the look: a section's callouts sit beside its diagram in one band of equal-height boxes (figure between two
+  // callouts, or first then last in turn); a section without a diagram keeps its callouts as a row of boxes
+  let turn = 0;
+  for (const h of sections.map((s) => hostOf(s)).filter(Boolean)) {
+    const band = h.querySelector(":scope > .ll-band.ll-hasfig"), list = h.querySelector(":scope > .ll-calls");
+    if (list) list.classList.add(`ll-row${Math.min(3, list.children.length)}`);
+    if (!band || !list) continue;
+    const fig = band.querySelector(".ll-figbox"), calls = [...list.children].slice(0, 2);
+    if (!fig || !calls.length) continue;
+    const row = calls.length === 2 ? [calls[0], fig, calls[1]] : turn++ % 2 ? [calls[0], fig] : [fig, calls[0]];
+    band.className = `ll-band ll-n${row.length} ll-hasfig${row[0] === fig ? " ll-figfirst" : ""}`;
+    band.append(...row);
+    if (!list.children.length) list.remove(); else list.className = `ll-calls ll-row${Math.min(3, list.children.length)}`;
   }
   return n - (start - 1);
 }

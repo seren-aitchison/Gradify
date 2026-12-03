@@ -13,12 +13,13 @@
 // Text format: TAG[difficulty][#id][@objectives]: body
 //   M2#law-u03-q0012@1: question | right | wrong :: why it's wrong | wrong | wrong | explanation
 // Tags: M (single best answer / multiple choice), TF (true or false), MS (choose all that apply),
-// SEQ (ordering), MATCH (matching), SA (short answer), NUM (numerical answer). See types.js for each body.
+// SEQ (ordering), MATCH (matching), SA (short answer), NUM (numerical answer), EXAM (exam-style written question with
+// marks and a mark scheme). See types.js for each body.
 import { TYPES } from "./types.js";
 
 // notes tag → question type. Subject adapters add their own with registerQuestionType (questions.js), and the two
 // patterns below are rebuilt to recognise the new tag.
-export const TAGS = { M: "choice", TF: "tf", MS: "multi", SEQ: "order", MATCH: "match", SA: "short", NUM: "num" };
+export const TAGS = { M: "choice", TF: "tf", MS: "multi", SEQ: "order", MATCH: "match", SA: "short", NUM: "num", EXAM: "exam" };
 export let TAG_RE, TAG_LINE;
 export function rebuildTags() {
   const alt = Object.keys(TAGS).sort((a, b) => b.length - a.length).join("|");

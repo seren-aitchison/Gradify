@@ -122,7 +122,12 @@ export function lessonSteps(L, opts) {
   const F = lessonFlow(L, opts), steps = [{ kind: "orient" }];
   if (F.diagnose.length) steps.push({ kind: "diagnose", questions: F.diagnose });
   F.blocks.forEach((B, i) => steps.push({ kind: "block", block: B, n: i + 1, of: F.blocks.length }));
-  if (F.practise.length) steps.push({ kind: "practise", questions: F.practise });
+  // exam-style questions (EXAM: in the notes) get a step of their own, as they get their own part of the lesson page:
+  // answered as in the exam and marked against the mark scheme
+  const isExam = (q) => L.items?.[q.n]?.Q?.type === "exam";
+  const practise = F.practise.filter((q) => !isExam(q)), exam = F.practise.filter(isExam);
+  if (practise.length) steps.push({ kind: "practise", questions: practise });
+  if (exam.length) steps.push({ kind: "exam", questions: exam });
   steps.push({ kind: "consolidate" });
   if (F.prove.length) steps.push({ kind: "prove", questions: F.prove });
   steps.push({ kind: "next" });

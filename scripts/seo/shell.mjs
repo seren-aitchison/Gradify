@@ -160,7 +160,7 @@ export function page({ path, title: rawTitle, description: rawDesc, crumbs = [],
 </head>
 <body>
   <div class="wrap hub-top">
-    ${hubHeader("", "main")}
+    ${hubHeader({ "subjects/index.html": "subjects", "exam-boards/index.html": "boards", "explore.html": "explore" }[path] || "", "main")}
   </div>
   <main id="main" class="seo">
     ${breadcrumbs}

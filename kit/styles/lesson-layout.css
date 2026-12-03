@@ -39,7 +39,7 @@
 
 /* --- the drawings --- */
 .ll-svg { width: 100%; height: auto; display: block; overflow: visible; color: var(--fg); }
-.ll-svg text { fill: currentColor; }
+.ll-svg:not(.ll-dg) text { fill: currentColor; }
 .ll-svg .ll-soft { fill-opacity: .78; }
 .ll-svg .ll-on { fill: #fff; }
 .ll-svg .ll-core { fill: var(--ll-c); }
@@ -83,3 +83,148 @@
   .ll-cards > li > b { font-size: 15px; }
   .ll-cards > li > span:not(.ll-ic) { font-size: 13.5px; }
 }
+
+/* --- more bullet points: a lead sentence, then the rest as a list --- */
+.ll-sec .ll-lead { font-weight: 500; }
+.ll-sec ul.ll-points { margin: 4px 0 14px !important; padding-left: 22px !important; display: grid; gap: 6px; }
+.ll-sec ul.ll-points > li { padding-left: 4px; }
+.ll-sec ul.ll-points > li::marker { color: var(--ll-c-ink); font-size: 1.1em; }
+
+/* --- folds: "More on …", a worked example's working, the files --- */
+.ll-more, .ll-files { margin: 14px 0 8px; border: 1px solid rgba(var(--ink-rgb), .22); border-radius: var(--ll-r); background: var(--bg); }
+.ll-files { margin: 0; }
+:is(.ll-more, .ll-files) > summary { display: flex; align-items: center; gap: 12px; padding: 12px 16px; cursor: pointer; list-style: none; border-radius: var(--ll-r); }
+:is(.ll-more, .ll-files) > summary::-webkit-details-marker { display: none; }
+:is(.ll-more, .ll-files) > summary:hover { background: rgba(var(--ink-rgb), .04); }
+:is(.ll-more, .ll-files, .ll-working) > summary:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.ll-ft { display: flex; flex-direction: column; gap: 1px; flex: 1; min-width: 0; }
+.ll-ft b { font-size: 15.5px; font-weight: 650; color: var(--fg); }
+.ll-ft small { font-size: 13px; color: rgba(var(--ink-rgb), .74); }
+.ll-chev { flex: none; width: 24px; height: 24px; border-radius: 50%; background: rgba(var(--ink-rgb), .08); position: relative; }
+.ll-chev::before { content: ""; position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; border: solid var(--fg); border-width: 0 1.8px 1.8px 0; transform: translate(-50%, -70%) rotate(45deg); transition: transform .25s; }
+details[open] > summary .ll-chev::before { transform: translate(-50%, -30%) rotate(-135deg); }
+.ll-more[open] { padding-bottom: 6px; }
+.ll-more > :not(summary) { margin-inline: 16px !important; }
+.ll-more[open] > summary { border-bottom: 1px solid rgba(var(--ink-rgb), .14); border-radius: var(--ll-r) var(--ll-r) 0 0; margin-bottom: 12px; }
+.ll-working { margin-top: 10px; }
+.ll-working > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 980px; cursor: pointer; list-style: none;
+  font-size: 14px; font-weight: 650; color: var(--fg); background: var(--bg); border: 1px solid rgba(var(--ink-rgb), .28); }
+.ll-working > summary::-webkit-details-marker { display: none; }
+.ll-working > summary small { font-weight: 500; color: rgba(var(--ink-rgb), .7); }
+.ll-working[open] > summary { margin-bottom: 8px; }
+@media (prefers-reduced-motion: reduce) { .ll-chev::before { transition: none; } }
+
+/* --- files --- */
+.ll-filelist { list-style: none; margin: 0; padding: 0 8px 8px; display: grid; gap: 0; }
+.ll-filelist li { display: flex; align-items: center; gap: 12px; padding: 10px 8px; border-top: 1px solid rgba(var(--ink-rgb), .12); }
+.ll-ftype { flex: none; width: 40px; height: 40px; border-radius: 9px; display: grid; place-items: center; font-size: 11px; font-weight: 800; letter-spacing: .02em; color: #fff; background: #5e5ce6; }
+.ll-filelist li:nth-child(4n+2) .ll-ftype { background: #248a3d; }
+.ll-filelist li:nth-child(4n+3) .ll-ftype { background: #c93400; }
+.ll-filelist li:nth-child(4n) .ll-ftype { background: #1d1d1f; }
+:root[data-theme="dark"] .ll-filelist li:nth-child(4n) .ll-ftype { background: #48484a; }
+.ll-fname { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.ll-fname b { font-size: 15px; font-weight: 650; color: var(--fg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ll-fname small { font-size: 13px; color: rgba(var(--ink-rgb), .74); }
+.ll-fget { flex: none; display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border-radius: 980px; border: 0; cursor: pointer; text-decoration: none;
+  font: 650 14px var(--sans, inherit); color: #fff; background: #1d1d1f; }
+:root[data-theme="dark"] .ll-fget { color: #000; background: #f5f5f7; }
+.ll-fget:hover { opacity: .86; }
+.ll-fget:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+@media print { .ll-more { border: 0; } .ll-more > summary, .ll-files, .ll-working > summary { display: none; } .ll-more > *, .ll-working > * { display: block !important; } }
+
+/* a lesson's own drawn diagram, put inline on the free pages: on a white card in both themes, like the course's */
+.ll-real > figure.lesson-dg .ll-figbody { background: #fff; border-radius: var(--ll-r-sm); padding: 12px; color: #151826; --vx-card: #fff; }
+.ll-real > figure.lesson-dg .ll-svg.ll-dg { max-height: 420px; }
+/* the download buttons keep their colours inside any page's link styles */
+a.ll-fget, a.ll-fget:visited, button.ll-fget { color: #fff !important; background: #1d1d1f !important; text-decoration: none !important; opacity: 1; }
+:root[data-theme="dark"] :is(a.ll-fget, a.ll-fget:visited, button.ll-fget) { color: #000 !important; background: #f5f5f7 !important; }
+
+/* ---------- one fixed section shape (owner, 3 Dec 2026): figures full width, callouts full width under the section,
+   the key idea at the top, cards without letter tiles ---------- */
+.ll-band.ll-n1 { grid-template-columns: minmax(0, 1fr) !important; }
+.ll-calls { display: grid; gap: 10px; margin: 14px 0 6px; }
+.ll-calls > .ll-callbox > * { padding: 16px 20px !important; }
+.ll-bigidea { display: block; margin: 18px 0 6px; }
+.ll-bigidea > * { margin: 0 !important; padding: 18px 22px !important; border-radius: var(--ll-r, 12px) !important; }
+.ll-bigidea .lx-h b::after { content: " · the big picture"; font-weight: 500; opacity: .8; }
+.ll-cards > li { gap: 4px; }
+.ll-cards > li > b { font-size: 16px; }
+/* reading measure: text runs about 70 characters a line; figures, cards and the "More on" fold stay full width */
+.ll-sec > :is(p, ul, ol, .ll-lead, .ll-points), .ll-sec > details.ll-more > :is(p, ul, ol, .ll-lead, .ll-points) { max-width: 72ch !important; }
+.ll-calls > .ll-callbox, .ll-bigidea { max-width: 80ch; }
+/* callouts end at their last line: no paragraph margin left at the bottom */
+:is(.ll-callbox, .ll-bigidea) :is(.lx-b, .lx-b > p, .lx-b > ol, .lx-b > ul):last-child { margin-bottom: 0 !important; }
+:is(.ll-callbox, .ll-bigidea) > * { justify-content: flex-start !important; }
+
+/* ---------- one column width (owner, 3 Dec 2026): text, boxes, cards and folds share the text column; only diagrams
+   (and the lesson's header band) go wider, so the right edge doesn't jump in and out ---------- */
+:root { --ll-measure: 46rem; }
+.ll-sec > :is(p, ul, ol, .ll-lead, .ll-points, .ll-cards, .ll-calls, details.ll-more),
+.ll-sec > details.ll-more > :is(p, ul, ol, .ll-lead, .ll-points),
+.ll-calls > .ll-callbox, .ll-bigidea, .ll-files { max-width: var(--ll-measure) !important; }
+.ll-sec > details.ll-more > :not(summary) { max-width: calc(var(--ll-measure) - 32px) !important; }
+/* term cards: a compact list in the text column, term then meaning, not boxes that wrap to four lines */
+.ll-cards { display: block !important; padding: 2px 0 !important; border-radius: var(--ll-r); background: var(--ll-panel); }
+.ll-cards > li { display: grid !important; grid-template-columns: minmax(9rem, 13rem) minmax(0, 1fr); gap: 4px 18px !important; align-items: baseline;
+  padding: 11px 18px !important; border-radius: 0 !important; background: none !important; }
+.ll-cards > li + li { border-top: 1px solid rgba(var(--ink-rgb), .12); }
+.ll-cards > li > b { font-size: 15.5px !important; }
+.ll-cards > li > span:not(.ll-ic) { font-size: 15px !important; color: var(--fg) !important; }
+@media (max-width: 640px) { .ll-cards { display: block !important; } .ll-cards > li { grid-template-columns: minmax(0, 1fr) !important; padding: 10px 14px !important; gap: 2px !important; } }
+/* phones: a lesson's own diagram gets the width, not two layers of padding, so its labels stay readable */
+@media (max-width: 640px) {
+  .ll-real > figure.lesson-dg { padding: 8px !important; }
+  .ll-real > figure.lesson-dg .ll-figbody { padding: 4px !important; }
+  .ll-band { margin-inline: -8px; }
+}
+
+/* ---------- the look, restored (owner, 3 Dec 2026): full width; coloured tile cards; the diagram and its callouts side by
+   side in equal-height boxes; callouts without a diagram as a row of boxes. The order of the lesson is unchanged. ---------- */
+:root { --ll-measure: none; }
+/* term cards: tiles with a solid colour initial, side by side */
+.ll-cards { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)) !important; gap: 12px !important; padding: 0 !important; background: none !important; }
+.ll-cards > li { display: grid !important; grid-template-columns: none !important; align-content: start; gap: 6px !important; padding: 16px !important; border-radius: var(--ll-r) !important; background: var(--ll-panel) !important; border-top: 0 !important; }
+.ll-cards > li > b { font-size: 16px !important; }
+.ll-cards > li > span:not(.ll-ic) { font-size: 14.5px !important; color: rgba(var(--ink-rgb), .82) !important; }
+/* callouts in a row of equal-height boxes */
+.ll-calls.ll-row2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ll-calls.ll-row3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ll-calls { align-items: stretch; }
+.ll-calls > .ll-callbox, .ll-band > .ll-callbox { display: flex; }
+.ll-band > .ll-callbox > *, .ll-calls > .ll-callbox > * { flex: 1; }
+@media (max-width: 860px) {
+  .ll-calls.ll-row2, .ll-calls.ll-row3 { grid-template-columns: minmax(0, 1fr); }
+  .ll-cards { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
+}
+@media (max-width: 400px) { .ll-cards { grid-template-columns: minmax(0, 1fr) !important; } }
+/* a lesson's own diagram card is flat in a band: no backdrop blur (it smudged the line of text above its top edge) */
+.ll-band figure.vx { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; background: #fff !important; box-shadow: 0 1px 2px rgba(22, 22, 48, .08) !important; }
+.ll-band figure.vx::before { content: none !important; }
+
+/* ---------- mini diagrams in the corners of cards and callouts (kit/course/layout.js miniFor): the diagrams' own
+   drawing style, no background, coloured by their box ---------- */
+.ll-mini { position: absolute; top: 12px; right: 12px; width: 52px; height: 52px; overflow: visible; pointer-events: none;
+  fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.ll-mini .s { fill: none; stroke: var(--mc); }
+.ll-mini .f { fill: var(--mc); fill-opacity: .14; stroke: var(--mc); }
+.ll-mini .d { fill: var(--mc); stroke: none; }
+.ll-mini .x { fill: var(--mc); stroke: var(--bg, #fff); stroke-width: 2.5; }
+.ll-mini .xs { fill: none; stroke: #fff; stroke-width: 2.6; }
+.ll-cards > li.ll-hasmini { position: relative; }
+.ll-cards > li.ll-hasmini > b { padding-right: 48px; }
+.ll-cards > li { --mc: var(--ll-1); }
+.ll-cards > li:nth-child(8n+2) { --mc: var(--ll-4); }
+.ll-cards > li:nth-child(8n+3) { --mc: var(--ll-2); }
+.ll-cards > li:nth-child(8n+4) { --mc: var(--ll-3); }
+.ll-cards > li:nth-child(8n+5) { --mc: var(--ll-5); }
+.ll-cards > li:nth-child(8n+6) { --mc: var(--ll-6); }
+.ll-cards > li:nth-child(8n+7) { --mc: var(--ll-7); }
+.ll-cards > li:nth-child(8n) { --mc: var(--ll-8); }
+.ll-hasmini:is(.lx-call, .mv-key, .co-pit, .mv-clin, .co-ex) { position: relative; padding-right: 80px !important; --mc: var(--k, #4641ff); }
+.ll-hasmini:is(.lx-call, .mv-key, .co-pit, .mv-clin, .co-ex) > .ll-mini { top: 14px; right: 16px; width: 56px; height: 56px; }
+@media (max-width: 640px) {
+  .ll-mini { width: 40px; height: 40px; top: 10px; right: 10px; }
+  .ll-hasmini:is(.lx-call, .mv-key, .co-pit, .mv-clin, .co-ex) { padding-right: 60px !important; }
+  .ll-hasmini:is(.lx-call, .mv-key, .co-pit, .mv-clin, .co-ex) > .ll-mini { width: 42px; height: 42px; }
+}
+@media print { .ll-mini { display: none; } }

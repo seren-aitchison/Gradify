@@ -627,3 +627,9 @@ body.ds .pro h2 .grad { background: none; -webkit-text-fill-color: currentColor;
 .find-paths { margin: 4px 0 18px; }
 /* phones: the main button inside the first screen, above a first-visit cookie banner */
 @media (max-width: 600px) { body.ds .ds-hero-sec { padding-top: 24px; } body.ds .ds-hero-sec h1.ds-hero { font-size: 36px; } body.ds .ds-hero-sec .ds-lead { font-size: 16px; } }
+/* the study picker's room is kept before its script loads, so the hero doesn't jump when it appears (CLS); each band
+   is just under the picker's real height at those widths, so it never leaves a gap */
+.home-study { min-height: 320px; }
+@media (max-width: 979px) { .home-study { min-height: 375px; } }
+@media (max-width: 739px) { .home-study { min-height: 430px; } }
+@media (max-width: 499px) { .home-study { min-height: 775px; } }

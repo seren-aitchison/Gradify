@@ -114,7 +114,7 @@ for (const { c, dir, counts } of SUBJECTS) {
         assert.ok(all.length >= 5, `${at}: at least five questions`);
         assert.deepEqual([...new Set(all.map((q) => q.d))].sort(), [1, 2, 3], `${at}: questions at all three levels`);
         for (const q of all) { assert.ok(q.objectives.length, `${at}: "${q.q.slice(0, 40)}" is linked to an objective`); for (const o of q.objectives) assert.ok(o >= 1 && o <= L.objectives.length, `${at}: objective ${o}`); }
-        for (const q of L.tasks) if (q.type !== "short") assert.ok(q.why?.length > 20, `${at}: "${q.q}" explains its answer`);
+        for (const q of L.tasks) if (q.type !== "short" && q.type !== "exam") assert.ok(q.why?.length > 20, `${at}: "${q.q}" explains its answer`);   // short and exam questions explain with their model answer and mark scheme
         assert.ok(L.tasks.some((q) => q.type === "short"), `${at}: an extended or short written answer`);
       }
     }

@@ -292,3 +292,16 @@ body.map-embedded .aurora { display: none; }
   .sm-iconbar { max-height: 92px; overflow: hidden; padding: 4px 0 0; -webkit-mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
   .sm-iconbar .sm-cluster { flex-wrap: nowrap; justify-content: flex-start; gap: 16px; transform: scale(.82); transform-origin: left top; width: max-content; }
 }
+
+/* the site header matches the Gradify header (kit/styles/base.css, "The top bar"): the logo tile the same size as the
+   Gradify mark, and the current page marked the same way, in the page's colour with the small gradient under it,
+   instead of a grey pill */
+.sub-brand { gap: 10px; font-size: 18px; }
+.sub-brand .icon { width: 32px; height: 32px; border-radius: 9px; }
+.sub-brand .icon .ico { width: 17px; height: 17px; }
+.sub-links a { position: relative; border-radius: 10px; font-weight: 500; transition: color .15s, background .15s; }
+.sub-links a[aria-current="page"] { color: var(--fg); background: transparent; }
+.sub-links a::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 2px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #4641ff, #f055dd, #ff5600, #ffc002); opacity: 0; transform: scaleX(.4); transition: opacity .2s, transform .2s; }
+.sub-links a[aria-current="page"]::after { opacity: 1; transform: scaleX(1); }
+.sub-links .sub-more summary { border-radius: 10px; }
+.sub-right { gap: 10px; }

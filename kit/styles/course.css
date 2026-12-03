@@ -318,7 +318,7 @@ a.co-feat:hover { border-color: var(--line-strong); background: rgba(var(--ink-r
 .co-tier b { font-weight: 700; }
 .co-tier-ai b { color: #b45309; }
 .co-tier-expert b { color: #047857; }
-@media (prefers-color-scheme: dark) { .co-tier-ai b { color: #fbbf24; } .co-tier-expert b { color: #34d399; } }
+:root[data-theme="dark"] .co-tier-ai b { color: #fbbf24; } :root[data-theme="dark"] .co-tier-expert b { color: #34d399; }
 .co-frame { display: grid; gap: 14px; margin: 0 0 22px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; background: rgba(var(--ink-rgb), .03); }
 .co-frame :is(h2, h3) { margin: 0 0 6px; font-size: 14px; letter-spacing: .02em; color: var(--fg); }
 .co-frame ul { margin: 0; padding-left: 18px; color: var(--mute); }
@@ -1614,16 +1614,16 @@ html.cx-focus .co.co-reading .co-body, html.cx-focus .co.co-reading .co-body.has
   background: radial-gradient(44% 70% at 50% 46%, var(--lg-core), color-mix(in srgb, var(--lg-core) 60%, transparent) 55%, transparent 100%);
 }
 .co { --lg-core: rgba(var(--sink-rgb), .72); --mute: #c9c9d1; }
-:root[data-theme="light"] .co { --mute: #4a4a5e; }
-:root[data-theme="light"] .co { --lg-core: #fff; }
+:root:not([data-theme="dark"]) .co { --mute: #4a4a5e; }
+:root:not([data-theme="dark"]) .co { --lg-core: #fff; }
 
 /* text and edges a touch brighter: white reads as white, not grey (and near-black in light) */
 .co.co-reading { --lg-rim: rgba(var(--ink-rgb), .2); --mute: rgba(var(--ink-rgb), .76); }
-:root[data-theme="light"] .co.co-reading { --lg-rim: rgba(var(--spec-rgb), .95); --mute: #474760; }
+:root:not([data-theme="dark"]) .co.co-reading { --lg-rim: rgba(var(--spec-rgb), .95); --mute: #474760; }
 .co-reading .co-notes :is(.mv-cols p, .mv-cols ul, .co-frame p, .co-frame li) { color: rgba(var(--ink-rgb), .92); }
 .co-reading .co-notes .mv-lead { color: rgba(var(--ink-rgb), .95); }
-:root[data-theme="light"] .co-reading .co-notes :is(.mv-cols p, .mv-cols ul, .co-frame p, .co-frame li) { color: #1e1e30; }
-:root[data-theme="light"] .co-reading .co-notes .mv-lead { color: color-mix(in srgb, var(--la) 28%, #1a1a2e); }
+:root:not([data-theme="dark"]) .co-reading .co-notes :is(.mv-cols p, .mv-cols ul, .co-frame p, .co-frame li) { color: #1e1e30; }
+:root:not([data-theme="dark"]) .co-reading .co-notes .mv-lead { color: color-mix(in srgb, var(--la) 28%, #1a1a2e); }
 .co-reading .co-notes :is(h1, h2, h3, h4) { color: var(--fg); }
 .co-reading .co-notes :is(.co-recap, .co-check, .co-deeper, .co-refsec, .co-trylab) { border-top-color: rgba(var(--ink-rgb), .16); }
 
@@ -1635,7 +1635,7 @@ html.cx-focus .co.co-reading .co-body, html.cx-focus .co.co-reading .co-body.has
   border-color: transparent;
   box-shadow: inset 0 1px 0 rgba(var(--spec-rgb), .3), 0 0 0 1px rgba(var(--spec-rgb), .05), 0 0 90px 10px color-mix(in srgb, var(--la) 22%, transparent), 0 0 220px 40px rgba(var(--spec-rgb), .05);
 }
-:root[data-theme="light"] .co-reading .co-read .co-notes {
+:root:not([data-theme="dark"]) .co-reading .co-read .co-notes {
   background: var(--grain), linear-gradient(170deg, #fff, rgba(var(--spec-rgb), .86) 40%, rgba(var(--spec-rgb), .9));
   background-size: 160px 160px, auto; background-blend-mode: soft-light, normal;
   box-shadow: inset 0 1px 0 #fff, 0 0 0 6px rgba(var(--spec-rgb), .55), 0 0 70px 30px rgba(var(--spec-rgb), .95), 0 0 180px 90px rgba(var(--spec-rgb), .7), 0 40px 80px -30px color-mix(in srgb, var(--la) 40%, transparent);
@@ -1698,7 +1698,7 @@ html.cx-focus .co.co-reading .co-body, html.cx-focus .co.co-reading .co-body.has
   background-size: 160px 160px, auto, auto; background-blend-mode: overlay, normal, normal;
   -webkit-backdrop-filter: blur(30px) saturate(170%); backdrop-filter: blur(30px) saturate(170%);
 }
-:root[data-theme="light"] .co-reading :is(.cx-tree, .cx-widget:not(.cx-w-next)) { background: var(--grain), linear-gradient(155deg, rgba(var(--spec-rgb), .75), rgba(var(--spec-rgb), .45) 50%, rgba(var(--spec-rgb), .55)); background-size: 160px 160px, auto; background-blend-mode: soft-light, normal; }
+:root:not([data-theme="dark"]) .co-reading :is(.cx-tree, .cx-widget:not(.cx-w-next)) { background: var(--grain), linear-gradient(155deg, rgba(var(--spec-rgb), .75), rgba(var(--spec-rgb), .45) 50%, rgba(var(--spec-rgb), .55)); background-size: 160px 160px, auto; background-blend-mode: soft-light, normal; }
 
 /* ----- blur glass: the deepest blur, tinted by the course ----- */
 .co.co-reading .cx-lbar {
@@ -1707,8 +1707,8 @@ html.cx-focus .co.co-reading .co-body, html.cx-focus .co.co-reading .co-body.has
 }
 
 /* light mode first: the rims are white light, the shadows tinted by the course rather than grey */
-:root[data-theme="light"] .co.co-reading { --lg-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 24px 50px -26px color-mix(in srgb, var(--la) 45%, rgba(22, 22, 48, .4)); --lg-spec: #fff; }
-:root[data-theme="light"] .co-reading :is(.cx-kc, .co-pncard, .cx-w-next, .co-lhead .mv-chips > *) { border-color: rgba(var(--spec-rgb), .95); box-shadow:
+:root:not([data-theme="dark"]) .co.co-reading { --lg-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 24px 50px -26px color-mix(in srgb, var(--la) 45%, rgba(22, 22, 48, .4)); --lg-spec: #fff; }
+:root:not([data-theme="dark"]) .co-reading :is(.cx-kc, .co-pncard, .cx-w-next, .co-lhead .mv-chips > *) { border-color: rgba(var(--spec-rgb), .95); box-shadow:
     inset 0 1.5px 0 #fff, inset 0 -1px 0 rgba(var(--spec-rgb), .8), inset 0 12px 16px -12px #fff,
     inset 0 -16px 22px -16px var(--clr-glow), 0 0 0 1px rgba(22, 22, 48, .06),
     0 1px 2px rgba(22, 22, 48, .08), 0 18px 34px -16px var(--clr-glow); }
@@ -1739,7 +1739,7 @@ html.cx-focus .co.co-reading .co-body, html.cx-focus .co.co-reading .co-body.has
     0 0 0 1px rgba(0, 0, 0, .25), 0 0 26px -6px color-mix(in srgb, var(--la, #8f8cff) 50%, transparent), 0 24px 28px -16px rgba(0, 0, 0, .65); }
 /* the light through the glass, pooled on the wall below */
 .cx-plank::after { content: ""; position: absolute; left: 6%; right: 6%; top: 100%; height: 22px; background: radial-gradient(60% 100% at 50% 0, color-mix(in srgb, var(--la, #8f8cff) 26%, transparent), transparent 75%); pointer-events: none; }
-:root[data-theme="light"] .cx-plank {
+:root:not([data-theme="dark"]) .cx-plank {
   background: linear-gradient(180deg, #fff 0 9px, transparent 9px), linear-gradient(180deg, transparent 9px, color-mix(in srgb, var(--la, #8f8cff) 20%, rgba(255, 255, 255, .7)) 9px, rgba(255, 255, 255, .55));
   border-color: #fff;
   box-shadow: inset 0 1.5px 0 #fff, inset 0 9px 0 -8px rgba(22, 22, 48, .1), inset 0 -6px 10px -6px rgba(255, 255, 255, .9),
@@ -1754,7 +1754,7 @@ html.cx-focus .co.co-reading .co-body, html.cx-focus .co.co-reading .co-body.has
   background: linear-gradient(180deg, rgba(var(--spec-rgb), .08), rgba(var(--spec-rgb), .02)), rgba(var(--surface-rgb), .62);
   -webkit-backdrop-filter: blur(18px) saturate(160%); backdrop-filter: blur(18px) saturate(160%);
   box-shadow: inset 0 1.5px 0 rgba(var(--spec-rgb), .3), 0 0 26px -10px color-mix(in srgb, var(--a) 60%, transparent); }
-:root[data-theme="light"] .cx-fpanel { background: linear-gradient(180deg, rgba(var(--spec-rgb), .95), rgba(var(--spec-rgb), .8)); box-shadow: inset 0 1.5px 0 #fff, 0 14px 32px -22px rgba(22, 22, 48, .35); }
+:root:not([data-theme="dark"]) .cx-fpanel { background: linear-gradient(180deg, rgba(var(--spec-rgb), .95), rgba(var(--spec-rgb), .8)); box-shadow: inset 0 1.5px 0 #fff, 0 14px 32px -22px rgba(22, 22, 48, .35); }
 .cx-fpanel + .cx-fpanel { margin-top: 12px; }
 .cx-fpanel[hidden] { display: none; }
 .cx-fpanel > header { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 0 2px 10px 4px; }
@@ -1778,7 +1778,7 @@ html.cx-focus .co.co-reading .co-body, html.cx-focus .co.co-reading .co-body.has
   border: 1px solid rgba(var(--spec-rgb), .3);
   box-shadow: inset 0 1.5px 0 rgba(var(--spec-rgb), .6), inset 0 -12px 22px -16px rgba(var(--spec-rgb), .35), 0 10px 24px -14px rgba(0, 0, 0, .55);
   transition: transform .35s cubic-bezier(.2, .9, .3, 1.1), box-shadow .35s; }
-:root[data-theme="light"] .cx-ffront { background: var(--grain), linear-gradient(180deg, rgba(var(--spec-rgb), .8), rgba(var(--spec-rgb), .58)); background-size: 160px 160px, auto; background-blend-mode: soft-light, normal; border-color: #fff; box-shadow: inset 0 1.5px 0 #fff, 0 12px 26px -16px rgba(22, 22, 48, .35); }
+:root:not([data-theme="dark"]) .cx-ffront { background: var(--grain), linear-gradient(180deg, rgba(var(--spec-rgb), .8), rgba(var(--spec-rgb), .58)); background-size: 160px 160px, auto; background-blend-mode: soft-light, normal; border-color: #fff; box-shadow: inset 0 1.5px 0 #fff, 0 12px 26px -16px rgba(22, 22, 48, .35); }
 .cx-fhead { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
 .cx-fhead b { font-size: 15.5px; line-height: 1.25; letter-spacing: -.01em; color: var(--fg); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .cx-fhead .cx-n { flex: none; font: 600 12px var(--mono); color: var(--mute); }
@@ -1798,7 +1798,7 @@ html.cx-focus .co.co-reading .co-body, html.cx-focus .co.co-reading .co-body.has
 
 /* the syllabus and other course pages: the same glass, lighter, over the same light */
 .co:not(.co-reading) :is(.cx-ucard, .cx-panel, .co-card, .cx-sylhead) { border-color: rgba(var(--ink-rgb), .14); background: var(--grain), linear-gradient(160deg, rgba(var(--spec-rgb), .07), rgba(var(--spec-rgb), .01)), rgba(var(--surface-rgb), .5); background-size: 160px 160px, auto, auto; background-blend-mode: overlay, normal, normal; box-shadow: inset 0 1px 0 rgba(var(--spec-rgb), .18); }
-:root[data-theme="light"] .co:not(.co-reading) :is(.cx-ucard, .cx-panel, .co-card, .cx-sylhead) { border-color: #fff; background: var(--grain), linear-gradient(160deg, rgba(var(--spec-rgb), .92), rgba(var(--spec-rgb), .72)); background-size: 160px 160px, auto; background-blend-mode: soft-light, normal; box-shadow: inset 0 1px 0 #fff, 0 18px 40px -28px color-mix(in srgb, var(--la) 40%, rgba(22, 22, 48, .4)); }
+:root:not([data-theme="dark"]) .co:not(.co-reading) :is(.cx-ucard, .cx-panel, .co-card, .cx-sylhead) { border-color: #fff; background: var(--grain), linear-gradient(160deg, rgba(var(--spec-rgb), .92), rgba(var(--spec-rgb), .72)); background-size: 160px 160px, auto; background-blend-mode: soft-light, normal; box-shadow: inset 0 1px 0 #fff, 0 18px 40px -28px color-mix(in srgb, var(--la) 40%, rgba(22, 22, 48, .4)); }
 .cx-ucard { border-radius: 12px; }
 .cx-ucard > summary { padding: 18px 20px; }
 .cx-ucard .cx-chev .co-ic, .cx-ucard .cx-chev { transition: transform .25s; }
@@ -1941,7 +1941,7 @@ html.cx-focus .cx-rings { display: none !important; }
    in a line, the topic's tools in a grid that wraps instead of cutting words off, and the notes in one reading
    column. Widgets share one padding; the outline's rows are bigger, wrap instead of truncating, and show focus. */
 .co-reading .co-lhead .mv-chips { gap: 4px 0; margin-top: 18px; }
-.co-reading .co-lhead .mv-chips > *, :root[data-theme="light"] .co-reading .co-lhead .mv-chips > * {
+.co-reading .co-lhead .mv-chips > *, :root:not([data-theme="dark"]) .co-reading .co-lhead .mv-chips > * {
   padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
   font: 500 13.5px var(--sans); color: var(--mute); }
 .co-reading .co-lhead .mv-chips > *::after { display: none !important; }
@@ -2015,7 +2015,7 @@ html.cx-focus .cx-rings { display: none !important; }
 .gai-fab:is(:hover, :focus-visible) .gai-fabt { max-width: 160px; opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .gai-fab, .gai-fabt { transition: none; } }
 .gai-fab:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
-:root[data-theme="light"] .gai-fab { background: linear-gradient(180deg, #fff, rgba(255, 255, 255, .82)); border-color: #fff; box-shadow: inset 0 1.5px 0 #fff, 0 0 0 1px rgba(22, 22, 48, .07), 0 0 28px -8px color-mix(in srgb, var(--a) 55%, transparent), 0 14px 28px -14px rgba(22, 22, 48, .4); }
+:root:not([data-theme="dark"]) .gai-fab { background: linear-gradient(180deg, #fff, rgba(255, 255, 255, .82)); border-color: #fff; box-shadow: inset 0 1.5px 0 #fff, 0 0 0 1px rgba(22, 22, 48, .07), 0 0 28px -8px color-mix(in srgb, var(--a) 55%, transparent), 0 14px 28px -14px rgba(22, 22, 48, .4); }
 body.gai-open .gai-fab { opacity: 0; pointer-events: none; transform: scale(.9); }
 body.has-gai .gx-totop { bottom: calc(84px + env(safe-area-inset-bottom)); }
 
@@ -2026,7 +2026,7 @@ body.has-gai .gx-totop { bottom: calc(84px + env(safe-area-inset-bottom)); }
   box-shadow: inset 0 1.5px 0 rgba(var(--spec-rgb), .4), 0 0 0 1px rgba(0, 0, 0, .25), 0 0 46px -12px color-mix(in srgb, var(--a) 55%, transparent), 0 30px 60px -24px rgba(0, 0, 0, .7);
   transform-origin: 100% 100%; animation: gai-in .28s cubic-bezier(.2, .9, .3, 1.1); }
 .gai[hidden] { display: none; }
-:root[data-theme="light"] .gai { background: radial-gradient(120% 50% at 0 0, color-mix(in srgb, var(--a) 12%, transparent), transparent 70%), radial-gradient(100% 45% at 100% 100%, color-mix(in srgb, var(--b) 9%, transparent), transparent 70%), rgba(255, 255, 255, .9);
+:root:not([data-theme="dark"]) .gai { background: radial-gradient(120% 50% at 0 0, color-mix(in srgb, var(--a) 12%, transparent), transparent 70%), radial-gradient(100% 45% at 100% 100%, color-mix(in srgb, var(--b) 9%, transparent), transparent 70%), rgba(255, 255, 255, .9);
   box-shadow: inset 0 1.5px 0 #fff, 0 0 0 1px rgba(22, 22, 48, .06), 0 0 40px -12px color-mix(in srgb, var(--a) 45%, transparent), 0 28px 56px -26px rgba(22, 22, 48, .45); }
 .gai-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 10px; padding: 14px 12px 10px 16px; border-bottom: 1px solid rgba(var(--ink-rgb), .08); }
 .gai-head h2 { margin: 0; font-size: 16.5px; letter-spacing: -.01em; }
@@ -2038,7 +2038,7 @@ body.has-gai .gx-totop { bottom: calc(84px + env(safe-area-inset-bottom)); }
 .gai-msg p { margin: 0 0 .55em; } .gai-msg > :last-child { margin-bottom: 0; }
 .gai-msg.ai { align-self: flex-start; background: rgba(var(--ink-rgb), .07); border: 1px solid rgba(var(--ink-rgb), .08); }
 .gai-msg.me { align-self: flex-end; border-radius: 12px 12px 6px 12px; background: linear-gradient(135deg, var(--a), color-mix(in srgb, var(--a) 50%, var(--b))); color: white; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3); }
-:root[data-theme="light"] .gai-msg.ai { background: rgba(255, 255, 255, .9); border-color: rgba(22, 22, 48, .08); box-shadow: 0 6px 14px -10px rgba(22, 22, 48, .3); }
+:root:not([data-theme="dark"]) .gai-msg.ai { background: rgba(255, 255, 255, .9); border-color: rgba(22, 22, 48, .08); box-shadow: 0 6px 14px -10px rgba(22, 22, 48, .3); }
 .gai-msg a { color: inherit; text-decoration-color: color-mix(in srgb, var(--a) 70%, transparent); text-underline-offset: 3px; }
 .gai-msg .co-director ol { padding-left: 1.1em; margin: .4em 0; } .gai-msg .co-director li { margin-bottom: .5em; } .gai-msg .co-director li p { margin: .15em 0 0; color: var(--mute); font-size: 13px; }
 .gai-msg .aq-note, .gai-aside { font-size: 12px; color: var(--mute); }
@@ -2055,14 +2055,14 @@ body.has-gai .gx-totop { bottom: calc(84px + env(safe-area-inset-bottom)); }
 .gai-sugs button:focus-visible { outline: 3px solid var(--fg); outline-offset: 2px; }
 .gai-sugs .co-ic { width: 20px; height: 20px; color: var(--a); margin-bottom: 4px; }
 .gai-sugs b { font-size: 13.5px; line-height: 1.25; } .gai-sugs small { font-size: 12px; line-height: 1.3; color: var(--mute); }
-:root[data-theme="light"] .gai-sugs button { background: rgba(255, 255, 255, .92); border-color: rgba(22, 22, 48, .08); box-shadow: inset 0 1px 0 #fff, 0 6px 14px -10px rgba(22, 22, 48, .3); }
+:root:not([data-theme="dark"]) .gai-sugs button { background: rgba(255, 255, 255, .92); border-color: rgba(22, 22, 48, .08); box-shadow: inset 0 1px 0 #fff, 0 6px 14px -10px rgba(22, 22, 48, .3); }
 .gai-dots { display: inline-flex; gap: 5px; padding: 4px 2px; } .gai-dots i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; animation: gai-dot 1.2s infinite; } .gai-dots i:nth-child(2) { animation-delay: .15s; } .gai-dots i:nth-child(3) { animation-delay: .3s; }
 .gai-mode { display: flex; align-items: center; gap: 10px; margin: 0 14px 8px; padding: 4px 4px 4px 14px; border-radius: 999px; font: 600 12.5px var(--sans); background: color-mix(in srgb, var(--a) 18%, transparent); border: 1px solid color-mix(in srgb, var(--a) 40%, transparent); }
 .gai-mode[hidden] { display: none; }
 .gai-mode button { margin-left: auto; min-height: 32px; padding: 0 14px; border-radius: 999px; border: 0; background: rgba(var(--ink-rgb), .12); color: var(--fg); font: inherit; cursor: pointer; }
 .gai-form { display: flex; align-items: flex-end; gap: 8px; margin: 0 12px 6px; padding: 5px 5px 5px 16px; border-radius: 12px; background: rgba(var(--ink-rgb), .07); border: 1px solid rgba(var(--ink-rgb), .12); }
 .gai-form:focus-within { border-color: color-mix(in srgb, var(--a) 70%, transparent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--a) 25%, transparent); }
-:root[data-theme="light"] .gai-form { background: #fff; border-color: rgba(22, 22, 48, .12); }
+:root:not([data-theme="dark"]) .gai-form { background: #fff; border-color: rgba(22, 22, 48, .12); }
 .gai-form textarea { flex: 1; min-width: 0; max-height: 112px; padding: 10px 0; border: 0; background: none; color: var(--fg); font: 16px/1.4 var(--sans); resize: none; outline: none; }
 .gai-form textarea::placeholder { color: var(--mute); }
 .gai-send { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 0; background: linear-gradient(135deg, var(--a), var(--b)); color: white; cursor: pointer; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .4), 0 6px 14px -6px color-mix(in srgb, var(--a) 70%, transparent); }
@@ -2288,7 +2288,7 @@ body:has(> .co-modal) .cx-rings { display: none !important; }
    theme the teal is deepened so the darkest tiles keep 3:1 against the page, and text colours stay at AA contrast.
    Filled = assessed; an empty outline = no evidence yet; dashed = not taught on Gradify. */
 .co { --sm-teal: #40d4b1; --sm-ink: #5fe0c0; --sm-warn: #f5a35c; }
-:root[data-theme="light"] .co { --sm-teal: #0d9488; --sm-ink: #0f766e; --sm-warn: #b45309; }
+:root:not([data-theme="dark"]) .co { --sm-teal: #0d9488; --sm-ink: #0f766e; --sm-warn: #b45309; }
 .sm-head h2 { margin-bottom: 6px; }
 .sm-qual { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 14px 0 0; font-size: 14px; color: var(--mute); }
 .sm-qual b { color: var(--fg); }
@@ -2931,11 +2931,11 @@ body:has(.co-modal) .cx-dock { visibility: hidden; }
 /* ---------- course pages: minimal, high contrast, the Gradify edge on the main surfaces ---------- */
 /* contrast: secondary text, kickers and tabs firmer; the current tab a solid pill in the mode's contrast */
 .co { --mute: #dcdce4; }
-:root[data-theme="light"] .co { --mute: #2f2f40; }
+:root:not([data-theme="dark"]) .co { --mute: #2f2f40; }
 .co .co-kicker { color: var(--fg); font-weight: 650; letter-spacing: .06em; }
 .co .co-tabs > a { color: var(--fg); font-weight: 550; }
 .co .co-tabs > a[aria-current] { color: var(--bg, #000); background: var(--fg); box-shadow: none; }
-:root[data-theme="light"] .co .co-tabs > a[aria-current] { color: #fff; background: #0d0d18; }
+:root:not([data-theme="dark"]) .co .co-tabs > a[aria-current] { color: #fff; background: #0d0d18; }
 .co .co-hero p, .co .cx-hero p { color: var(--fg); }
 /* the Gradify edge (base.css's action card ring) on the hero, the tab bar and the specification's measures */
 .co :is(.co-hero, .cx-hero, .co-tabs, .sm-measure, .sm-note, .co-school, .co-pcard) { position: relative; isolation: isolate; border-color: transparent !important; }
@@ -3010,7 +3010,11 @@ body:has(.co-modal) .cx-dock { visibility: hidden; }
 .ls-q { margin: 0 0 18px; }
 .ls-foot { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; display: grid; justify-items: center; gap: 6px; padding: 14px max(16px, env(safe-area-inset-right, 0px)) calc(14px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: linear-gradient(transparent, var(--bg, #fff) 30%); }
 .ls-go { width: min(720px, 100%); justify-content: center; font-size: 17px; min-height: 54px; }
-.ls-go.off { opacity: .45; cursor: not-allowed; }
+/* locked Continue: solid, so the lesson text never shows through the button */
+:root .ls-go.btn-light.lg.off, .ls-go.off { opacity: 1; cursor: not-allowed; --glow: 0, 0, 0; background: color-mix(in srgb, var(--fg) 38%, var(--bg, #fff)); border-color: transparent; color: var(--bg, #fff); box-shadow: none; }
+/* the quick-tools button (kit/ui/quick-dock.js) sits above Continue; on a phone it would cover the text, so it steps aside (C still opens it) */
+:root:has(.co.co-stepmode) .qd { bottom: calc(120px + env(safe-area-inset-bottom, 0px)); }
+@media (max-width: 760px) { :root:has(.co.co-stepmode) .qd { display: none; } }
 .ls-why { margin: 0; font-size: 13px; color: var(--mute); }
 .co-learnstep { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; margin: 4px 0 18px; width: fit-content; max-width: 100%; }
 .co-learnstep small { font-weight: 500; opacity: .8; }
@@ -3704,3 +3708,66 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 /* the band: callouts hold their words, not air */
 :root .co.co-reading .co-read .co-prose .ll-callbox > :is(.lx-call, .mv-key, .co-pit, .mv-clin) { padding: 18px 20px !important; justify-content: flex-start !important; }
 :root .co.co-reading .co-read .co-prose .ll-callbox .lx-b, :root .co.co-reading .co-read .co-prose .ll-callbox .lx-b :is(p, li) { font-size: 15.5px !important; line-height: 1.55 !important; }
+/* the lesson's files, under the end list (kit/course/layout.js filesPanel) */
+:root .co.co-reading .co-read #co-files { margin: 10px 0 0; border-color: var(--ap-line); }
+/* one column width (kit/styles/lesson-layout.css): the goals, view bar, recap, questions, practice, end folds, files
+   and finish share the text column; only diagrams and the header band go wider */
+:root .co.co-reading .co-read :is(#co-top, .co-viewbar, .co-recap, .co-check, .cx-kit, .cx-endfolds, #co-files, .co-finish, .co-trylab) { max-width: var(--ll-measure, 46rem) !important; }
+:root .co.co-reading .co-read .co-prose .ll-sec > :is(p, ul, ol) { max-width: var(--ll-measure, 46rem) !important; }
+
+/* ---------- exam practice (EXAM: in the notes; kit/assess/types.js "exam") ---------- */
+.aq-exam-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin: 0 0 12px; }
+.aq-marks { display: inline-flex; align-items: center; min-height: 26px; padding: 0 10px; border-radius: 980px; font-size: 13px; font-weight: 750; color: var(--bg); background: var(--fg); }
+.aq-cmd { font-size: 14px; color: rgba(var(--ink-rgb), .78); }
+.aq-cmd b { color: var(--fg); font-weight: 700; margin-right: 2px; }
+.aq-scheme { margin-top: 12px; padding: 16px 18px; border-radius: 12px; background: rgba(var(--ink-rgb), .04); border: 1px solid rgba(var(--ink-rgb), .14); display: grid; gap: 10px; }
+.aq-scheme > b { font-size: 15px; }
+.aq-scheme fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 6px; }
+.aq-scheme fieldset label { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: 8px; background: var(--bg); border: 1px solid rgba(var(--ink-rgb), .12); font-size: 15px; line-height: 1.45; cursor: pointer; }
+.aq-scheme fieldset label:has(input:checked) { border-color: var(--fg); }
+.aq-scheme input[type="checkbox"] { width: 18px; height: 18px; margin-top: 2px; flex: none; accent-color: #1d1d1f; }
+.aq-score { margin: 0; font-size: 16px; font-weight: 750; }
+.aq-more > summary { cursor: pointer; font-weight: 650; font-size: 14.5px; padding: 4px 0; }
+.aq-more p, .aq-more li { font-size: 15px; line-height: 1.55; }
+.aq-prov { margin: 0; font-size: 12.5px; color: rgba(var(--ink-rgb), .7); }
+:root .co.co-reading .co-read .co-exam { margin-top: 24px !important; }
+:root .co.co-reading .co-read .co-exam .co-qn[data-n]::before { content: none !important; }
+:root .co.co-reading .co-read .co-examintro { margin: 0 0 12px; font-size: 15px; color: rgba(var(--ink-rgb), .78); }
+/* focus moves to the mark scheme's heading when it opens (for screen readers); no ring on a heading nobody tabbed to */
+.aq-scheme > b:focus:not(:focus-visible), .aq-scheme > b[tabindex="-1"]:focus { outline: none; }
+/* one exam question card on both pages: marks and command word above the question */
+.aq.aq-type-exam { display: flex; flex-direction: column; }
+.aq.aq-type-exam > .aq-exam-meta { order: -1; }
+.aq-paper { display: inline-flex; align-items: center; gap: 8px; margin: 8px 0 0; font-size: 14px; color: rgba(var(--ink-rgb), .78); }
+.aq-paper input { width: 16px; height: 16px; accent-color: #1d1d1f; }
+.aq-type-exam .aq-submit:disabled { opacity: .5; cursor: not-allowed; }
+.aq-yours { padding: 10px 12px; border-radius: 8px; background: var(--bg); border: 1px dashed rgba(var(--ink-rgb), .28); }
+.aq-yours > span { display: block; font-size: 12.5px; font-weight: 650; color: rgba(var(--ink-rgb), .7); margin-bottom: 2px; }
+.aq-yours > p { margin: 0; font-size: 15px; line-height: 1.5; white-space: pre-wrap; }
+.aq-pre { display: block; margin-top: 4px; font-size: 13px; color: rgba(var(--ink-rgb), .74); }
+.aq-scheme .aq-link em { font-style: normal; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 980px; color: var(--bg); background: var(--fg); margin-left: 6px; white-space: nowrap; }
+/* the lesson toolbar is near-solid, so the text scrolling under it doesn't show through */
+:root .co.co-reading .cx-lbar { background: color-mix(in srgb, var(--bg) 96%, transparent) !important; }
+/* on a phone the toolbar is solid: nothing scrolling under it shows through */
+@media (max-width: 1099px) { :root .co.co-reading .cx-lbar { background: var(--bg) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; } }
+/* full width again (lesson-layout.css "the look, restored"): the lesson's parts use the whole column */
+:root .co.co-reading .co-read :is(#co-top, .co-viewbar, .co-recap, .co-check, .cx-kit, .cx-endfolds, #co-files, .co-finish, .co-trylab, .co-exam) { max-width: none !important; }
+:root .co.co-reading .co-read .co-prose .ll-sec > :is(p, ul, ol) { max-width: none !important; }
+:root .co.co-reading .co-read .co-prose .ll-callbox > :is(.lx-call, .mv-key, .co-pit, .mv-clin) { justify-content: flex-start !important; }
+/* Revise cards: one link style on all four (text and arrow); a card with nothing to do yet is greyed, not different */
+.cx-rcard .cx-rgo { display: inline-flex; align-items: center; gap: 4px; font-weight: 650; }
+.cx-rcard .cx-rgo .co-ic { width: 14px; height: 14px; }
+.cx-rcard.off .cx-rgo { opacity: .55; }
+/* phones: nothing shows above the lesson toolbar either (it sits 10px below the top) */
+@media (max-width: 1099px) { :root .co.co-reading .cx-lbar { box-shadow: 0 -12px 0 0 var(--bg) !important; } }
+/* room for a callout's corner drawing (kit/styles/lesson-layout.css "mini diagrams") */
+:root .co.co-reading .co-read .co-prose :is(.ll-callbox, .ll-bigidea) > .ll-hasmini, :root .co.co-reading .co-read .ll-bigidea > .ll-hasmini { padding-right: 84px !important; }
+@media (max-width: 640px) { :root .co.co-reading .co-read :is(.ll-callbox, .ll-bigidea) > .ll-hasmini { padding-right: 62px !important; } }
+/* the student's own specification (course.js mineChip, paintFit) */
+.co-mine { text-decoration: none; color: inherit; }
+.co-mine.off { border-style: dashed; }
+.co-specfit { display: flex; gap: 8px; align-items: flex-start; margin: 12px 0 0; padding: 10px 14px; border-radius: 12px; background: rgba(106, 168, 79, .12); font-size: 14.5px; line-height: 1.5; max-width: 70ch; }
+.co-specfit.off { background: rgba(230, 145, 56, .14); }
+.co-specfit .co-ic { width: 18px; height: 18px; flex: none; margin-top: 2px; }
+.co-specfit[hidden] { display: none; }
+.co-herogo + .co-mine, .cx-herol > .co-mine { margin: 10px 0 4px; display: inline-flex; width: fit-content; }
