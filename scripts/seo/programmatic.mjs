@@ -327,9 +327,12 @@ function crossLinks(all) {
 }
 /** "What Is Zoonosis? Simple Definition and Examples": the words people add to a term when they search for it
  *  (what is, definition, meaning, examples, simple), shortened to fit 60 characters */
-export function termTitle(name) {
-  const N = titleCase(name);
-  return firstFit([`What Is ${N}? Simple Definition and Examples`, `${N}: Simple Definition and Examples`, `${N}: Definition and Examples`, `${N}: Definition and Meaning`, `${N} Definition`, N]);
+// "meaning" is the word searchers add most often (Search Console, Nov 2026: "nudge meaning", "radian meaning"), and a
+// countable term reads "What Is a Census?", not "What Is Census?": its definition starting with "A"/"An" says so
+export function termTitle(name, def = "") {
+  const N = titleCase(name), m = String(def).trim().match(/^(an?)\s/i);
+  const A = m && !/^(the|a|an)\s/i.test(N) ? `${/^[aeiou]/i.test(N) && !/^(uni|eu|one)/i.test(N) ? "an" : "a"} ` : "";
+  return firstFit([`What Is ${A}${N}? Meaning, Definition and Examples`, `What Is ${A}${N}? Simple Definition and Examples`, `${N}: Meaning, Definition and Examples`, `${N}: Definition and Examples`, `${N}: Definition and Meaning`, `${N} Definition`, N]);
 }
 export function termDesc(name, def, courseNames = []) {
   const N = titleCase(name), n = courseNames.length, d = String(def).trim().replace(/\.+$/, "");
@@ -367,7 +370,7 @@ function termPage(e, terms) {
     path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: `What is ${lower}?`, updated: "2026-11-23",
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
-    title: X.title || termTitle(name),
+    title: X.title || termTitle(name, first.d),
     description: X.desc || termDesc(name, first.d, courseNames),
     crumbs: [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],

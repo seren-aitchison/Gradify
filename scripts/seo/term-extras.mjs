@@ -8,8 +8,8 @@
 // Facts only from well-established sources; name the source where a claim depends on one. Keep the text HTML-safe.
 export const TERM_EXTRAS = {
   "prevention-paradox": {
-    title: "Prevention Paradox: Definition, Examples and Rose (1981)",
-    desc: "The prevention paradox explained: why measures that help a population offer little to each person, with Geoffrey Rose's examples and exam tips.",
+    title: "Prevention Paradox: Meaning and Examples, Explained Simply",
+    desc: "A measure that brings large benefits to a population offers little to each person who takes part (Rose, 1981). Examples, why it matters and exam tips.",
     lead: "Named by the epidemiologist Geoffrey Rose (BMJ, 1981), who developed it in his 1985 paper Sick individuals and sick populations.",
     example: "Most heart attacks happen in people with only moderately raised blood pressure or cholesterol, simply because there are far more of them than people at very high risk. Lowering everyone's salt intake a little prevents more heart attacks across the population than treating only the high-risk few, yet any one person's chance of benefiting is tiny. Seatbelt laws work the same way: most drivers will never crash, but across millions of journeys the law saves many lives.",
     mistake: "Saying population measures don't help individuals. They help a few people a great deal; spread across everyone, each person's expected benefit is small, not zero. That gap between total benefit and personal benefit is the paradox.",
@@ -21,8 +21,8 @@ export const TERM_EXTRAS = {
     ],
   },
   nudge: {
-    title: "Nudge Theory Explained: Definition and Real Examples",
-    desc: "What a nudge is, with real examples (defaults, opt-out pensions, fruit at eye level), the biases nudges use, and how to evaluate nudge theory in exams.",
+    title: "Nudge Meaning: What Is a Nudge? Theory and Real Examples",
+    desc: "A nudge is a small change to how choices are presented that steers behaviour without banning options, like opt-out pensions. Examples and evaluation.",
     lead: "Popularised by Richard Thaler and Cass Sunstein in their 2008 book Nudge; the UK set up its Behavioural Insights Team, the first government nudge unit, in 2010.",
     example: "Making workplace pension saving the default, as UK auto-enrolment has done since 2012: people can still opt out, but far more end up saving. Opt-out organ donation and putting fruit at eye level in a canteen are nudges too. Each changes how the choice is presented, not which choices exist.",
     mistake: "Calling bans, taxes or fines nudges. A nudge leaves every option open and barely changes the incentives; a sugar tax changes the price, so it isn't a nudge.",
@@ -34,8 +34,8 @@ export const TERM_EXTRAS = {
     ],
   },
   validity: {
-    title: "Validity in Psychology: Types, Definition and Examples",
-    desc: "Validity explained: internal, external, ecological, face and concurrent validity, with examples, how it differs from reliability and how to improve it.",
+    title: "What Is Validity? Meaning, Types and Examples",
+    desc: "Validity is whether a study or test measures what it claims to measure. Internal, external, ecological, face and concurrent validity, with clear examples.",
     example: "A stress questionnaire has face validity if its questions look like they measure stress, and concurrent validity if its scores agree with an established stress scale. A lab experiment on memory for word lists may have high internal validity but low ecological validity, because remembering lists isn't much like remembering in everyday life.",
     mistake: "Mixing up validity and reliability. Reliability is consistency (getting the same result again); validity is accuracy (measuring the right thing). A test can be reliable without being valid.",
     exam: "Name the type of validity, explain why this study has it or lacks it using the study's own details, then suggest an improvement: a field experiment for ecological validity, or comparing against an established measure for concurrent validity.",
@@ -46,8 +46,8 @@ export const TERM_EXTRAS = {
     ],
   },
   delegation: {
-    title: "Delegation: Definition, Examples and the 5 Rights",
-    desc: "Delegation explained: passing on authority but not responsibility, with business and nursing examples, the five rights of delegation and exam tips.",
+    title: "Delegation Meaning: Definition, Examples and the 5 Rights",
+    desc: "Delegation means giving someone the authority to do a task while you stay accountable for it. Business and nursing examples, and the five rights.",
     example: "A ward nurse asks a healthcare assistant to take a patient's observations. The assistant is accountable for doing it properly; the nurse stays accountable for the decision to delegate and for checking it was done. In a business, a manager might let a team leader approve overtime: the authority is passed down, but the manager is still answerable for the results.",
     mistake: "Thinking delegation passes on responsibility. Authority and tasks are passed down; the person who delegates keeps overall responsibility (in nursing, accountability for the decision to delegate).",
     exam: "In business, weigh the benefits (motivates staff, frees managers' time, develops skills) against the drawbacks (less control, needs trained and trusted staff, risk of mistakes). In nursing, refer to the NMC Code, which requires nurses to be accountable for their decisions to delegate.",
@@ -58,8 +58,8 @@ export const TERM_EXTRAS = {
     ],
   },
   capacity: {
-    title: "Mental Capacity Act: The 4-Part Capacity Test Explained",
-    desc: "Mental capacity explained: the four-part test, the five principles of the Mental Capacity Act 2005 with examples, plus what capacity means in maths.",
+    title: "Capacity Meaning: Mental Capacity Test and Capacity in Maths",
+    desc: "Capacity is the ability to make a particular decision (Mental Capacity Act 2005) or, in maths, how much a container holds. The 4-part test explained.",
     lead: "In health and social care in England and Wales, capacity is defined by the Mental Capacity Act 2005. In maths, capacity is how much a container holds.",
     example: "A patient with dementia refuses a hip operation. Staff can't assume they lack capacity: they test it for this decision, at this time, giving information in a way the patient can follow. If the patient understands the risks, remembers them long enough, weighs them up and says no, the refusal stands, even if staff think it unwise.",
     mistake: "Treating capacity as all-or-nothing. It's specific to the decision and the time; someone may be able to choose what to eat but not to manage their money. An unwise decision doesn't, on its own, mean someone lacks capacity.",
@@ -71,8 +71,8 @@ export const TERM_EXTRAS = {
     ],
   },
   saturation: {
-    title: "Saturation: Definition in Chemistry, Biology and Art",
-    desc: "Saturation explained: saturated solutions and hydrocarbons in chemistry, oxygen saturation in biology, and colour saturation in art, with examples.",
+    title: "What Is Saturation? Meaning in Chemistry, Biology and Art",
+    desc: "Saturation means holding the most possible: a solution that can dissolve no more, or carbon chains with only single bonds. Plus oxygen and colour.",
     example: "Stir sugar into tea until no more dissolves and crystals sit at the bottom: the tea is a saturated solution at that temperature. In the body, haemoglobin in healthy lungs is about 95 to 100% saturated with oxygen. In art, a pure red is fully saturated; mixing in grey lowers its saturation.",
     mistake: "Mixing up the chemistry meanings. A saturated solution holds as much solute as it can; a saturated fat or hydrocarbon has no carbon to carbon double bonds. They're unrelated ideas that share a word.",
     exam: "Say which meaning you're using. In chemistry, link saturated hydrocarbons (alkanes) to the bromine water test (no colour change). In biology, use the oxygen dissociation curve: saturation rises with partial pressure of oxygen, and the curve shifts right at higher carbon dioxide (the Bohr effect).",
@@ -83,8 +83,8 @@ export const TERM_EXTRAS = {
     ],
   },
   tolerance: {
-    title: "Tolerance: Definition in Biology, Drugs and Engineering",
-    desc: "Tolerance explained: immune tolerance, drug tolerance, ecological range of tolerance and engineering tolerances, with examples and common mistakes.",
+    title: "What Is Tolerance? Meaning in Biology, Drugs and Engineering",
+    desc: "Tolerance is the ability to withstand something: a weaker response to a drug after repeated use, immune tolerance of self, or the allowed error in a part.",
     example: "Drug tolerance: someone taking an opioid for weeks needs a higher dose for the same pain relief. Engineering tolerance: a shaft specified as 20 ± 0.1 mm passes inspection anywhere from 19.9 to 20.1 mm. Ecology: a fish survives only within a range of water temperatures, its range of tolerance.",
     mistake: "Confusing tolerance with dependence. Tolerance is needing more of a drug for the same effect; dependence is the body or mind relying on it, with withdrawal symptoms when it stops.",
     exam: "Say which meaning applies. In biology, link immune tolerance to how T cells learn not to attack self in the thymus, and to autoimmune disease when it fails. In engineering, explain why tighter tolerances cost more to make.",
@@ -95,8 +95,8 @@ export const TERM_EXTRAS = {
     ],
   },
   heuristic: {
-    title: "Heuristics Explained: Definition and Examples",
-    desc: "Heuristics explained: mental shortcuts like availability and anchoring, heuristics in A* search, and why good-enough answers often win, with examples.",
+    title: "Heuristic Meaning: What Is a Heuristic? Simple Examples",
+    desc: "A heuristic is a mental shortcut or rule of thumb that gives a good-enough answer fast. Availability and anchoring examples, and heuristics in AI search.",
     lead: "In psychology the idea is linked to Amos Tversky and Daniel Kahneman, whose 1974 paper described the availability, representativeness and anchoring heuristics.",
     example: "After news of a plane crash, people overrate the risk of flying: the availability heuristic judges likelihood by how easily examples come to mind. In route-finding software, straight-line distance to the destination is a heuristic that steers the search towards the goal without checking every road.",
     mistake: "Treating heuristics as always bad. They're usually fast and good enough; the biases appear when a shortcut is used where it doesn't fit.",
@@ -120,8 +120,8 @@ export const TERM_EXTRAS = {
     ],
   },
   radian: {
-    title: "Radians Explained: Definition and Degrees to Radians",
-    desc: "Radians explained: what one radian is, how to convert degrees to radians (multiply by π/180), arc length and sector formulas, with worked examples.",
+    title: "What Is a Radian? Radians Explained, Degrees to Radians",
+    desc: "One radian is the angle at a circle's centre when the arc equals the radius, so 180° = π radians. How to convert, with arc length and sector examples.",
     example: "Half a turn is π radians (180°) and a right angle is π/2. To convert 60° to radians, multiply by π/180: 60 × π/180 = π/3, about 1.047 rad. On a circle of radius 5 cm, an angle of 0.8 rad cuts an arc of 5 × 0.8 = 4 cm.",
     mistake: "Leaving the calculator in degree mode for a radians question, or the other way round. Also: arc length s = rθ and sector area ½r²θ only work with θ in radians.",
     exam: "Show the conversion step, keep answers in terms of π where asked (π/3, not 1.047), and state the mode you used. In calculus, the results d/dx sin x = cos x and d/dx cos x = −sin x hold only in radians.",
@@ -169,8 +169,8 @@ export const TERM_EXTRAS = {
     ],
   },
   "informed-consent": {
-    title: "Informed Consent: Definition, Examples and Valid Consent",
-    desc: "Informed consent explained for research and healthcare: what makes consent valid, the right to withdraw, Gillick competence and deception studies.",
+    title: "Informed Consent: Meaning, Examples and What Makes It Valid",
+    desc: "Informed consent is permission given freely by someone with capacity who understands the risks, benefits and alternatives. Valid consent, with examples.",
     example: "Before a psychology experiment, participants read what they'll do, any risks, that their data stays confidential and that they can withdraw at any time, then sign to agree. Before surgery, a patient is told the benefits, risks and alternatives, and agrees freely.",
     mistake: "Thinking a signature is the consent. Consent is valid only if it's voluntary, informed and given by someone with capacity; a form just records it, and consent can be withdrawn at any time.",
     exam: "Explain why it matters (respect for autonomy), then the problems: telling participants the aim can cause demand characteristics, so studies may use deception with a full debrief, or presumptive or prior general consent. In healthcare, link to capacity and, for under-16s, Gillick competence.",
@@ -266,8 +266,8 @@ export const TERM_EXTRAS = {
     ],
   },
   "relative-risk": {
-    title: "Relative Risk: Definition, Formula and Worked Example",
-    desc: "Relative risk explained: how to calculate it, how to read RR above and below 1, and why relative and absolute risk can tell very different stories.",
+    title: "Relative Risk: Meaning, Formula and Worked Example",
+    desc: "Relative risk is the risk in an exposed group divided by the risk in an unexposed group; RR = 1 means no difference. The formula and a worked example.",
     example: "If 2 in 100 smokers and 1 in 100 non-smokers develop a disease, the relative risk is 2% ÷ 1% = 2: smokers are twice as likely to get it. The absolute risk difference is only 1 percentage point, so about 100 people would need to avoid the exposure to prevent one case.",
     mistake: "Reporting a relative risk without the absolute risk. Doubling a tiny risk still leaves a small risk, and headlines that say a risk has doubled can mislead.",
     exam: "Calculate RR = risk in the exposed group ÷ risk in the unexposed group. RR above 1 means higher risk, below 1 means lower (a protective effect), 1 means no difference. Always pair it with the absolute risk and, for treatments, the number needed to treat.",
@@ -501,8 +501,8 @@ export const TERM_EXTRAS = {
     ],
   },
   autonomy: {
-    title: "Autonomy in Ethics: Definition and Examples",
-    desc: "Autonomy explained: respecting people's right to decide for themselves, the four principles of ethics, informed consent and capacity, with examples.",
+    title: "Autonomy Meaning: Definition and Examples in Ethics",
+    desc: "Autonomy means self-rule: a person's right to make decisions about their own life. Respecting autonomy in ethics and healthcare, with consent and capacity.",
     lead: "One of Beauchamp and Childress's four principles of biomedical ethics, alongside beneficence, non-maleficence and justice.",
     example: "A patient with capacity refuses a blood transfusion for religious reasons. Respecting autonomy means accepting the refusal, after making sure they understand the consequences, even though staff believe the transfusion would help.",
     mistake: "Thinking autonomy always wins. It's weighed against the other principles and depends on capacity; and respecting it doesn't mean leaving people alone, but giving them the information and support to decide.",
@@ -639,7 +639,7 @@ export const TERM_EXTRAS = {
   },
   discourse: {
     title: "What Is Discourse? Meaning, Foucault and Examples",
-    desc: "Discourse explained: language in use, and Foucault's idea of discourse as a system that shapes what can be known, with examples and discourse analysis.",
+    desc: "Discourse is language in use beyond a single sentence or, after Foucault, a system of ideas shaping what can be said and known. Examples and analysis.",
     lead: "The term has two main uses: in linguistics, language in use beyond the single sentence; in sociology and psychology, following Michel Foucault, a system of statements and practices that shapes what counts as true about a topic.",
     example: "Newspaper stories about \"benefit scroungers\" build a discourse in which people claiming benefits are seen as lazy, which then shapes policy and how claimants see themselves. Medical discourse turned behaviour once seen as sin or eccentricity into illness with a diagnosis and a treatment.",
     mistake: "Treating discourse as just another word for conversation or talk. In the Foucauldian sense it's the wider pattern of language and practice that makes some ways of thinking seem normal and others unthinkable.",
@@ -848,8 +848,8 @@ export const TERM_EXTRAS = {
     ],
   },
   news2: {
-    title: "NEWS2: Meaning, Parameters and Scoring Explained",
-    desc: "NEWS2 explained: the National Early Warning Score 2, its six physiological parameters, how the score triggers a response, and a worked nursing example.",
+    title: "NEWS2 Full Form: National Early Warning Score Explained",
+    desc: "NEWS stands for National Early Warning Score; NEWS2 is the 2017 version used across the NHS. Its six parameters, scoring and when a score triggers action.",
     lead: "Developed by the Royal College of Physicians (2017) and used across the NHS to spot patients who are deteriorating.",
     example: "A patient has a respiratory rate of 24 (2 points), oxygen saturation 94% on air (1), systolic BP 105 (1), pulse 112 (2), is alert (0) and has a temperature of 38.4°C (1). Their NEWS2 is 7, which calls for an emergency response.",
     mistake: "Treating a low total as reassuring when one parameter scores 3. A single red score of 3 needs an urgent review even if the total is low, and NEWS2 never replaces clinical judgement.",
@@ -1618,8 +1618,8 @@ export const TERM_EXTRAS = {
     ],
   },
   "active-transport": {
-    title: "Active Transport: Meaning, Examples and vs Diffusion",
-    desc: "Active transport explained: moving substances against a concentration gradient using ATP and carrier proteins, examples in roots and the gut.",
+    title: "What Is Active Transport? Meaning, Examples, vs Diffusion",
+    desc: "Active transport moves substances against a concentration gradient using energy from respiration (ATP), as root hair cells do when taking up mineral ions.",
     example: "Root hair cells absorb mineral ions such as nitrate from soil, where their concentration is lower than inside the cell. Carrier proteins in the membrane use energy from ATP to pump the ions in against the gradient.",
     mistake: "Saying active transport uses energy to make molecules move faster. It uses energy to move them against their concentration gradient, which diffusion can't do.",
     exam: "Define it (against the gradient, needs ATP, uses carrier proteins), give examples (mineral ions into root hairs, glucose absorption in the small intestine, the sodium-potassium pump), compare it with diffusion and osmosis, and explain why such cells have many mitochondria.",
@@ -2772,7 +2772,7 @@ export const TERM_EXTRAS = {
   },
   "rf-value": {
     title: "Rf Value: Meaning, Formula and Worked Example",
-    desc: "Rf values explained: the formula, a worked chromatography example, how to measure distances correctly, and how Rf values identify substances.",
+    desc: "Rf value = distance moved by the substance ÷ distance moved by the solvent front, always between 0 and 1. A worked chromatography example and mistakes.",
     example: "In a paper chromatography experiment, the solvent front moves 8.0 cm and a dye spot moves 3.2 cm from the start line. Rf = 3.2 ÷ 8.0 = 0.40. Comparing this with known values in the same solvent helps identify the dye.",
     mistake: "Measuring from the bottom of the paper, or to the edge of a spot. Measure from the pencil start line to the centre of the spot, and from the start line to the solvent front.",
     exam: "Use Rf = distance moved by spot ÷ distance moved by solvent front, explain that Rf is always between 0 and 1 and has no units, describe method details (pencil line above solvent, lid on, mark the solvent front) and use Rf values to identify substances in the same solvent and conditions.",
@@ -2783,8 +2783,8 @@ export const TERM_EXTRAS = {
     ],
   },
   "sampling-distribution": {
-    title: "Sampling Distribution: Meaning and Central Limit Theorem",
-    desc: "Sampling distributions explained: how a statistic varies across samples, the central limit theorem, standard error, and a worked example.",
+    title: "Sampling Distribution: Meaning, Examples and the CLT",
+    desc: "A sampling distribution is how a statistic, such as the mean, varies across many samples of the same size. Standard error, the CLT and a worked example.",
     example: "Take many random samples of 50 students and calculate each sample's mean height. Plotting all those means gives the sampling distribution of the mean: centred on the true population mean, roughly normal, with spread equal to the standard error.",
     mistake: "Confusing the sampling distribution with the distribution of the sample. The sample's data are individual values; the sampling distribution is of a statistic, such as the mean, across many possible samples.",
     exam: "Define it, state the central limit theorem (for large samples, the sampling distribution of the mean is approximately normal whatever the population's shape), give its spread (SE = σ ÷ √n), and link to confidence intervals and hypothesis tests.",
@@ -3053,8 +3053,8 @@ export const TERM_EXTRAS = {
     ],
   },
   hyperkalaemia: {
-    title: "Hyperkalaemia: Meaning, Causes, ECG Changes, Treatment",
-    desc: "Hyperkalaemia explained: high blood potassium, common causes, ECG changes, why it's dangerous for the heart, and emergency treatment.",
+    title: "Hyperkalaemia (Hyperkalemia): Causes, ECG and Treatment",
+    desc: "Hyperkalaemia (US: hyperkalemia) is raised blood potassium, above 5.5 mmol/L. Common causes, ECG changes such as peaked T waves, and emergency treatment.",
     example: "A man with chronic kidney disease taking ramipril and spironolactone has a potassium of 6.8 mmol/L. His ECG shows tall, peaked T waves. He's given IV calcium gluconate to protect his heart, then insulin with glucose to shift potassium into cells.",
     mistake: "Forgetting that calcium doesn't lower potassium. IV calcium stabilises the heart muscle; insulin and glucose (and salbutamol) move potassium into cells, and other treatments remove it from the body.",
     exam: "Define it (above 5.5 mmol/L; severe at 6.5 or above), list causes (kidney disease, ACE inhibitors, ARBs, potassium-sparing diuretics, tissue breakdown), describe ECG changes (peaked T waves, flattened P waves, broad QRS) and the management steps: calcium, insulin and glucose, then removal and treating the cause.",
