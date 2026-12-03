@@ -9,7 +9,7 @@
 
 /* ---------- Tokens ---------- */
 :root {
-  /* theme tokens: dark is Gradify's own look; light is in [data-theme="light"] below. Hard-coded colours in the
+  /* theme tokens: dark is Gradify's own look; light, the default, is in :root:not([data-theme="dark"]) below, so a page is light even before kit/core/theme-boot.js runs or if it doesn't. Hard-coded colours in the
      stylesheets are turned into these by scripts/theme-tokens.mjs (tests/theme.test.mjs keeps it that way). */
   --bg: #000;
   --fg: #fff;
@@ -38,7 +38,7 @@
   color-scheme: dark;
 }
 /* light mode: a soft lavender-white page, white glass, near-black ink; the spectrum and rainbow edges stay */
-:root[data-theme="light"] {
+:root:not([data-theme="dark"]) {
   --bg: #ffffff;
   --fg: #0d0d18;
   --mute: #545466;     /* 7.0:1 on the page */
@@ -53,7 +53,7 @@
   --bar-bg: rgba(255, 255, 255, .88);
   color-scheme: light;
 }
-:root[data-theme="light"] body { background: var(--bg); }
+:root:not([data-theme="dark"]) body { background: var(--bg); }
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 160px; }
@@ -103,7 +103,7 @@ a { color: inherit; }
   --gg-spec: 0 0 0 0 transparent;
   --gg-shadow: 0 8px 24px -14px rgba(0, 0, 0, .5);
 }
-:root[data-theme="light"] {
+:root:not([data-theme="dark"]) {
   --gg-fill: rgba(255, 255, 255, .8);
   --gg-tint: linear-gradient(transparent, transparent);
   --gg-tint-strong: linear-gradient(transparent, transparent);
@@ -187,6 +187,29 @@ a { color: inherit; }
   border-color: rgba(var(--ink-rgb), .8);
 }
 .btn-sm { padding: 8px 16px; font-size: 14px; }
+/* The secondary button ("Stay here", "Recall the flashcards", "Go"): a clean surface with a hairline border and a
+   soft shadow, no glass. The glass rim, top shine and glow belong to the one primary action on a screen; on a
+   secondary button beside it they read as grey and muddy, and two glossy pills compete for attention. */
+.btn.btn-ghost, .btn.btn-ghost.lg {
+  color: var(--fg);
+  background: rgb(var(--surface-rgb));
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 1px 2px rgba(var(--sink-rgb), .06), 0 2px 8px -4px rgba(var(--sink-rgb), .12);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+  transition: transform .15s, background-color .15s, border-color .15s, box-shadow .15s;
+}
+.btn.btn-ghost::before, .btn.btn-ghost::after { content: none; }
+.btn.btn-ghost:hover { background: color-mix(in srgb, rgb(var(--surface-rgb)) 94%, rgb(var(--ink-rgb))); border-color: rgba(var(--ink-rgb), .34); box-shadow: 0 1px 2px rgba(var(--sink-rgb), .08), 0 6px 14px -8px rgba(var(--sink-rgb), .22); }
+.btn.btn-ghost:active { background: color-mix(in srgb, rgb(var(--surface-rgb)) 88%, rgb(var(--ink-rgb))); box-shadow: none; }
+.btn.btn-ghost:focus-visible { outline: 3px solid var(--a, #4641ff); outline-offset: 2px; }
+.btn.btn-ghost[disabled], .btn.btn-ghost[aria-disabled="true"] { opacity: .5; cursor: not-allowed; transform: none; }
+/* a button's label is often an icon and words in one <span>: centre them on one line, so the icon doesn't sit above
+   the text and make that button taller than the one beside it */
+.btn > span { display: inline-flex; align-items: center; gap: 8px; }
+.btn .co-ic, .btn > span > svg { width: 18px; height: 18px; flex: none; }
+/* dark: a surface a step lighter than the page, so the button still reads as a button */
+:root[data-theme="dark"] .btn.btn-ghost { background: rgba(var(--ink-rgb), .07); }
+:root[data-theme="dark"] .btn.btn-ghost:hover { background: rgba(var(--ink-rgb), .12); }
 .badge {
   display: inline-flex; align-items: center; gap: 6px;
   font: 500 12px var(--sans); white-space: nowrap;
@@ -324,23 +347,23 @@ header.bar.glass, header.sub-nav.glass {
    and every sub-site; light mode a touch deeper so the 1px edge still shows on white. kit/ui/liquid-gl.js draws the same
    pastel edge on the GPU */
 :root { --bar-rainbow: linear-gradient(90deg, #ffb3bd, #ffcfa3 14%, #ffe8a3 28%, #b8ebc4 43%, #a8e8e6 57%, #b0cdf5 71%, #bdbaff 80%, #d7bcff 90%, #f7bdec); }
-:root[data-theme="light"] { --bar-rainbow: linear-gradient(90deg, #ff9aa8, #ffbc85 14%, #ffd97a 28%, #94ddaa 43%, #85d9d6 57%, #93b8ef 71%, #a5a1ff 80%, #c5a3ff 90%, #f2a3e2); }
+:root:not([data-theme="dark"]) { --bar-rainbow: linear-gradient(90deg, #ff9aa8, #ffbc85 14%, #ffd97a 28%, #94ddaa 43%, #85d9d6 57%, #93b8ef 71%, #a5a1ff 80%, #c5a3ff 90%, #f2a3e2); }
 
 
 /* light and dark switch, added to every top bar by kit/core/theme-boot.js */
-.theme-btn .t-moon, :root[data-theme="light"] .theme-btn .t-sun { display: none; }
-:root[data-theme="light"] .theme-btn .t-moon { display: block; }
+.theme-btn .t-moon, :root:not([data-theme="dark"]) .theme-btn .t-sun { display: none; }
+:root:not([data-theme="dark"]) .theme-btn .t-moon { display: block; }
 .sub-nav .theme-btn { width: 34px; height: 34px; }
 /* light mode: the aurora glow is a soft wash of the brand colours, not white light; shadows are lighter */
-:root[data-theme="light"] .aurora { opacity: .55; }
-:root[data-theme="light"] .aurora span { mix-blend-mode: multiply; }
-:root[data-theme="light"] .panel:not(.glass) { box-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 10px 30px -12px rgba(22, 22, 48, .14); }
+:root:not([data-theme="dark"]) .aurora { opacity: .55; }
+:root:not([data-theme="dark"]) .aurora span { mix-blend-mode: multiply; }
+:root:not([data-theme="dark"]) .panel:not(.glass) { box-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 10px 30px -12px rgba(22, 22, 48, .14); }
 
 /* Dark islands: things that stay dark in light mode (3D stages, the night-time Earth map, lab canvases, the app pictured
    on the homepage), and cards painted in a brand colour, where text is white whatever the theme. Inside them every
    token is the dark theme's, so their contents need no light-mode rules of their own. The list of dark ones matches
    ISLANDS in scripts/theme-tokens.mjs. */
-:root[data-theme="light"] :is(.earth-map, .tree-wrap, .isle3d, .forest, .fs-key, .mv-stage, .mv-studio, .sm-3d-art, .tablet, .shot-frame,
+:root:not([data-theme="dark"]) :is(.earth-map, .tree-wrap, .isle3d, .forest, .fs-key, .mv-stage, .mv-studio, .sm-3d-art, .tablet, .shot-frame,
   .vc-stage, .vc-timeline, .vc-props, .holo, .spotlight, .bi-stage, .mv-labels, .mv-tip, .mv-controls, .mv-info,
   .cx-fcard, .cx-bcover, .cx-rings, .cx-wok, .i-profile, .sub-course, .notify-ask, [class*="tone-"], .co-lvbadge, .r-n, .dk-teal, .ng-tile, .cp-hero, .wd-funnel .s1, .wd-funnel .s2, .wd-funnel .s3, .wd-funnel .s4) {
   --fg: #fff; --mute: rgba(255, 255, 255, .78); --faint: rgba(255, 255, 255, .62);
@@ -351,25 +374,25 @@ header.bar.glass, header.sub-nav.glass {
 /* Light labs: a lab whose root is marked .lab-light (the Organic Chemistry Lab, kit/labs/chemistry/sketch.js) is drawn in
    the light theme too, instead of as a dark island: its card goes white and it gets the light tokens back. Its own
    colours use light-dark(), so they follow. 3D stages inside it (.lab-3d) stay dark islands. */
-:root[data-theme="light"] .co-lab:has(.lab-light) {
+:root:not([data-theme="dark"]) .co-lab:has(.lab-light) {
   --fg: #0d0d18; --mute: #545466; --faint: #66667a;
   --ink-rgb: 22, 22, 48; --surface-rgb: 255, 255, 255; --sink-rgb: 214, 214, 232; --invert-bg: #0d0d18; --invert-fg: #fff;
   --line: rgba(22, 22, 48, .1); --line-strong: rgba(22, 22, 48, .22); --edge: rgba(22, 22, 48, .08);
   color-scheme: light; color: var(--fg); background: #fff;
 }
 /* the bright button: ink with white text in light mode (white with black text in dark) */
-:root[data-theme="light"] .btn-primary.lg { --glow: 70, 65, 255; color: #fff; background: linear-gradient(180deg, #2c2c3e 0%, #15151f 55%, #0d0d18 100%); border-color: rgba(22, 22, 48, .9); }
-:root[data-theme="light"] .btn-primary.lg::before { background: linear-gradient(180deg, rgba(255, 255, 255, .35), rgba(255, 255, 255, 0)); }
-:root[data-theme="light"] .btn-light.lg { --glow: 70, 65, 255; color: #fff; background: linear-gradient(180deg, #2c2c3e, #0d0d18); border-color: rgba(22, 22, 48, .9); }
+:root:not([data-theme="dark"]) .btn-primary.lg { --glow: 70, 65, 255; color: #fff; background: linear-gradient(180deg, #2c2c3e 0%, #15151f 55%, #0d0d18 100%); border-color: rgba(22, 22, 48, .9); }
+:root:not([data-theme="dark"]) .btn-primary.lg::before { background: linear-gradient(180deg, rgba(255, 255, 255, .35), rgba(255, 255, 255, 0)); }
+:root:not([data-theme="dark"]) .btn-light.lg { --glow: 70, 65, 255; color: #fff; background: linear-gradient(180deg, #2c2c3e, #0d0d18); border-color: rgba(22, 22, 48, .9); }
 /* headline text faded with a gradient, and lesson pages drawn in neon for the dark: darker partners in light mode */
-:root[data-theme="light"] .sub-hero h1 .fade { background-image: linear-gradient(90deg, var(--fg) 0%, var(--fg) 45%, #9a9aae 100%); }
-:root[data-theme="light"] .mv-page { --c: #0a7f99; }
-:root[data-theme="light"] .mv-chips button { color: #075a6c; }
-:root[data-theme="light"] .mv-key { color: var(--fg) !important; }
-:root[data-theme="light"] .co-ex b { color: #0b7a62; }
-:root[data-theme="light"] .i-tag.amber { color: #8a5a00; background: rgba(255, 192, 2, .2); }
-:root[data-theme="light"] .i-tag.green { color: #0b6e57; background: rgba(31, 174, 140, .16); }
-:root[data-theme="light"] .i-tag.blue { color: #2c27b8; } :root[data-theme="light"] .i-tag.hot { color: #b3261e; } :root[data-theme="light"] .i-tag.violet { color: #6a28c9; }
+:root:not([data-theme="dark"]) .sub-hero h1 .fade { background-image: linear-gradient(90deg, var(--fg) 0%, var(--fg) 45%, #9a9aae 100%); }
+:root:not([data-theme="dark"]) .mv-page { --c: #0a7f99; }
+:root:not([data-theme="dark"]) .mv-chips button { color: #075a6c; }
+:root:not([data-theme="dark"]) .mv-key { color: var(--fg) !important; }
+:root:not([data-theme="dark"]) .co-ex b { color: #0b7a62; }
+:root:not([data-theme="dark"]) .i-tag.amber { color: #8a5a00; background: rgba(255, 192, 2, .2); }
+:root:not([data-theme="dark"]) .i-tag.green { color: #0b6e57; background: rgba(31, 174, 140, .16); }
+:root:not([data-theme="dark"]) .i-tag.blue { color: #2c27b8; } :root:not([data-theme="dark"]) .i-tag.hot { color: #b3261e; } :root:not([data-theme="dark"]) .i-tag.violet { color: #6a28c9; }
 
 /* ---------- Reading and accessibility settings (kit/core/theme-boot.js sets the attributes; kit/core/access-panel.js) ----------
    Each setting is independent. Nothing here applies unless the learner chose it. */
@@ -471,13 +494,13 @@ header.bar.glass, header.sub-nav.glass {
 }
 :is(.icon-btn, .theme-btn, .a11y-btn, .cx-ib:not(.off), .cx-ob, .cx-flowbtn, .co-x, .cx-fclose, .gai-ib, .gx-totop):hover { transform: translateY(-1px); box-shadow: inset 0 1px 0 rgba(var(--spec-rgb), .7), inset 0 -8px 14px -11px rgba(var(--spec-rgb), .4), 0 10px 18px -10px rgba(0, 0, 0, .5) !important; }
 .cx-ib:not(.off) { border-radius: 999px; }
-:root[data-theme="light"] :is(.icon-btn, .theme-btn, .a11y-btn, .cx-ib:not(.off), .cx-ob, .cx-flowbtn, .co-x, .cx-fclose, .gai-ib, .gx-totop) { border-color: rgba(var(--spec-rgb), .95) !important; box-shadow: inset 0 1px 0 rgb(var(--spec-rgb)), 0 0 0 1px rgba(22, 22, 48, .06), 0 6px 14px -10px rgba(22, 22, 48, .3) !important; }
+:root:not([data-theme="dark"]) :is(.icon-btn, .theme-btn, .a11y-btn, .cx-ib:not(.off), .cx-ob, .cx-flowbtn, .co-x, .cx-fclose, .gai-ib, .gx-totop) { border-color: rgba(var(--spec-rgb), .95) !important; box-shadow: inset 0 1px 0 rgb(var(--spec-rgb)), 0 0 0 1px rgba(22, 22, 48, .06), 0 6px 14px -10px rgba(22, 22, 48, .3) !important; }
 @media (prefers-reduced-transparency: reduce) { :is(.icon-btn, .theme-btn, .a11y-btn, .cx-ib:not(.off), .cx-ob, .cx-flowbtn, .co-x, .cx-fclose, .gai-ib, .gx-totop) { background: rgb(var(--surface-rgb)) !important; } }
 :root[data-a-contrast="high"] :is(.icon-btn, .theme-btn, .a11y-btn, .cx-ib:not(.off), .cx-ob, .cx-flowbtn, .co-x, .cx-fclose, .gai-ib, .gx-totop) { background: var(--bg) !important; border-color: var(--fg) !important; box-shadow: none !important; }
 
 /* a site's name: its accent colour, lightened for the dark bar (kit/core/site.js accentOf) and darkened for the light
    one (accentOnLight), so it reads at 5.5:1 or more on both */
-:root[data-theme="light"] .site-accent[style*="--acc-l"] { color: var(--acc-l) !important; }
+:root:not([data-theme="dark"]) .site-accent[style*="--acc-l"] { color: var(--acc-l) !important; }
 
 /* a course page before its scripts arrive (kit/course/course.js fills #course): the space the course will take, and a
    quiet placeholder of its hero card, so the footer doesn't sit under the header and then jump away, and the page
@@ -514,7 +537,7 @@ header.bar.glass, header.sub-nav.glass {
    A white (dark: near-black) tile with a Gradify-gradient hairline, a gradient squircle icon, an uppercase kicker in
    the accent colour, a bold title, a muted reason and pill buttons. docs/DESIGN-SYSTEM.md, "Action card". */
 :root { --g-brand: linear-gradient(135deg, #4641ff 0%, #9b3cf0 42%, #e0409f 72%, #ff6a2b 100%); --g-accent: #8a87ff; --g-btn: #5b55ff; --g-tile: #16161f; --g-ink: #fff; --g-sub: #b4b4c8; --g-edge: rgba(255, 255, 255, .08); --g-shadow: none; }
-:root[data-theme="light"] { --g-accent: #4641ff; --g-btn: #4641ff; --g-tile: #fff; --g-ink: #0d0d1f; --g-sub: #4a4a63; --g-edge: rgba(22, 22, 48, .07); --g-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 4px 14px rgba(22, 22, 48, .05); }
+:root:not([data-theme="dark"]) { --g-accent: #4641ff; --g-btn: #4641ff; --g-tile: #fff; --g-ink: #0d0d1f; --g-sub: #4a4a63; --g-edge: rgba(22, 22, 48, .07); --g-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 4px 14px rgba(22, 22, 48, .05); }
 .g-action { position: relative; display: flex; gap: 14px; align-items: flex-start; padding: 18px; border-radius: 12px; background: var(--g-tile); color: var(--g-ink); border: 1px solid var(--g-edge); box-shadow: var(--g-shadow); }
 .g-action::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; background: var(--g-brand); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
 .g-sq { width: 40px; height: 40px; flex: none; border-radius: 12px; display: grid; place-items: center; color: #fff; background: var(--g-brand); }
@@ -556,19 +579,19 @@ header.bar.glass, header.sub-nav.glass {
    from the content and from a few line-ribbon motifs down the page (kit/ui/motifs.js), never from a tinted page.
    ===================================================================================================================== */
 :root { --bg: #000; --page-bg: #000; }
-:root[data-theme="light"] { --bg: #fff; --page-bg: #fff; }
+:root:not([data-theme="dark"]) { --bg: #fff; --page-bg: #fff; }
 /* the colour is the root's alone, so layers behind the content (z-index: -1, the motifs) sit above it; the body stays clear */
 html:root { background: var(--page-bg); }
 html:root body, html:root body.sub-page { background: transparent; }
 .aurora { display: none; }
 :root .co::before, :root .co::after { content: none; }
 /* tiles on a white page need their own edge: a firmer hairline and a soft shadow */
-:root[data-theme="light"] { --g-edge: rgba(22, 22, 48, .1); --g-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 8px 24px -10px rgba(22, 22, 48, .14); }
+:root:not([data-theme="dark"]) { --g-edge: rgba(22, 22, 48, .1); --g-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 8px 24px -10px rgba(22, 22, 48, .14); }
 
 /* the Gradify bar: plain frosted glass in the mode it's in (white frost on white, black frost on black) with a hairline.
    No rainbow edge: kit/ui/liquid-gl.js draws the bar the same way on the GPU */
 :root { --bar-frost: rgba(14, 14, 16, .72); --bar-edge: rgba(255, 255, 255, .12); }
-:root[data-theme="light"] { --bar-frost: rgba(255, 255, 255, .74); --bar-edge: rgba(22, 22, 48, .1); }
+:root:not([data-theme="dark"]) { --bar-frost: rgba(255, 255, 255, .74); --bar-edge: rgba(22, 22, 48, .1); }
 :root header.bar.glass, :root header.sub-nav.glass {
   border: 1px solid var(--bar-edge) !important;
   background: var(--bar-frost) !important;
@@ -580,7 +603,7 @@ html:root body, html:root body.sub-page { background: transparent; }
 /* the action card ("Start here", "Next step"): a gleaming edge in pink, yellow, orange and the mode's contrast (black
    on white, white on black), with a glint that runs round it. Still when motion is reduced. */
 :root { --g-contrast: #fff; --g-glint: rgba(255, 255, 255, .95); }
-:root[data-theme="light"] { --g-contrast: #0d0d18; --g-glint: rgba(255, 255, 255, .95); }
+:root:not([data-theme="dark"]) { --g-contrast: #0d0d18; --g-glint: rgba(255, 255, 255, .95); }
 :root .g-action::before {
   padding: 3px;
   background:
@@ -597,13 +620,13 @@ html:root body, html:root body.sub-page { background: transparent; }
 :root[data-motion="reduce"] .g-action::before { animation: none; background-position: -60% 0, 30% 0; }
 /* light mode is crisp, not pastel: big cards that were filled with a wash of brand colour are white tiles now, and keep
    their colour as an edge (the welcome card) or a faint corner (the course hero) */
-:root[data-theme="light"] .cp-welcome { background: linear-gradient(#fff, #fff) padding-box, linear-gradient(90deg, #4641ff, #f055dd 40%, #ff5600 75%, #ffc002) border-box; }
-:root[data-theme="light"] .co .cx-hero { background: radial-gradient(60% 120% at 0 0, color-mix(in srgb, var(--a) 8%, transparent), transparent 60%), #fff; box-shadow: var(--g-shadow); }
+:root:not([data-theme="dark"]) .cp-welcome { background: linear-gradient(#fff, #fff) padding-box, linear-gradient(90deg, #4641ff, #f055dd 40%, #ff5600 75%, #ffc002) border-box; }
+:root:not([data-theme="dark"]) .co .cx-hero { background: radial-gradient(60% 120% at 0 0, color-mix(in srgb, var(--a) 8%, transparent), transparent 60%), #fff; box-shadow: var(--g-shadow); }
 
 /* ---------- Spot illustrations (kit/ui/art.js): line drawings in the lesson-diagram style. The ink follows the theme;
    --art-bg is the surface they sit on (shapes that overlap are filled with it) ---------- */
 .g-art { --art-ink: #1b1b26; --art-bg: var(--g-tile, #fff); display: block; overflow: visible; color: var(--art-ink); }
-:root:not([data-theme="light"]) .g-art { --art-ink: #ececf2; }
+:root[data-theme="dark"] .g-art { --art-ink: #ececf2; }
 /* in the action card: beside the words, which wrap round it on a phone */
 .g-action .g-action-art { float: right; width: clamp(72px, 16vw, 124px); height: auto; margin: -4px -2px 6px 14px; }
 .g-action-buttons { clear: both; }
@@ -666,11 +689,11 @@ html:root body, html:root body.sub-page { background: transparent; }
 @media print { :root :is(#groups .card, .sub-page .sm-topic, .sub-page .sm-steps li, .g-tiles a, .g-gleam)::before { content: none; } }
 /* the gleam on a drawing's lines: one short dash of light travels each ink line in turn, then rests */
 .g-art { --art-glint: rgba(255, 255, 255, .95); }
-:root:not([data-theme="light"]) .g-art { --art-glint: #ffd77a; }
+:root[data-theme="dark"] .g-art { --art-glint: #ffd77a; }
 .sub-course .sc-art { --art-glint: #ffe39a; }
 .g-glint { stroke-dasharray: 10 90; stroke-dashoffset: 110; opacity: 0; animation: g-glint 6.5s cubic-bezier(.45, 0, .25, 1) infinite; animation-delay: var(--gd, 0s); }
 @keyframes g-glint { 0% { stroke-dashoffset: 110; opacity: 0; } 4% { opacity: 1; } 34% { stroke-dashoffset: 0; opacity: 1; } 38%, 100% { stroke-dashoffset: 0; opacity: 0; } }
-:root:not([data-theme="light"]) .g-glint { filter: drop-shadow(0 0 2px rgba(255, 215, 120, .8)); }
+:root[data-theme="dark"] .g-glint { filter: drop-shadow(0 0 2px rgba(255, 215, 120, .8)); }
 @media (prefers-reduced-motion: reduce) { .g-glint { display: none; } }
 :root[data-motion="reduce"] .g-glint { display: none; }
 
@@ -685,7 +708,7 @@ html:root body, html:root body.sub-page { background: transparent; }
     linear-gradient(100deg, color-mix(in srgb, var(--a, #4641ff) 13%, #fff) 0%, color-mix(in srgb, var(--b, #f055dd) 7%, #fff) 30%, #fff 56%, #fff 100%);
   box-shadow: 0 1px 2px rgba(22, 22, 48, .06), 0 18px 44px -28px color-mix(in srgb, var(--a, #4641ff) 55%, transparent);
 }
-:root:not([data-theme="light"]) .co :is(.co-hero, .cx-hero) {
+:root[data-theme="dark"] .co :is(.co-hero, .cx-hero) {
   background:
     linear-gradient(118deg, transparent 18%, rgba(255, 255, 255, .06) 27%, transparent 38%),
     linear-gradient(100deg, color-mix(in srgb, var(--a, #4641ff) 22%, #0b0b10) 0%, color-mix(in srgb, var(--b, #f055dd) 10%, #070709) 30%, #000 56%, #000 100%);
@@ -756,7 +779,7 @@ html:root body, html:root body.sub-page { background: transparent; }
 
 /* the drawings' duotone: the site's or course's colour, a warm neutral and a quiet brass (kit/ui/art.js) */
 .g-art { --art-a: color-mix(in oklab, var(--accent, #4b56a6) 85%, #1b1b26); --art-n: #8d8a86; --art-c: #b8935a; }
-:root:not([data-theme="light"]) .g-art { --art-a: color-mix(in oklab, var(--accent, #6d74d6) 80%, #fff); --art-n: #a9a59f; --art-c: #cfa96a; }
+:root[data-theme="dark"] .g-art { --art-a: color-mix(in oklab, var(--accent, #6d74d6) 80%, #fff); --art-n: #a9a59f; --art-c: #cfa96a; }
 .sub-course .sc-art { --art-a: #fff; --art-n: rgba(255, 255, 255, .7); --art-c: #ffe2a8; }
 #groups ~ * .g-art, .g-action .g-art { --art-a: color-mix(in oklab, var(--g-accent, #4641ff) 85%, #1b1b26); }
 
@@ -829,6 +852,46 @@ body.ds { font-family: var(--ds-font-text); }
 
 /* the drawings, in colour: the five Gradify tints at full strength (kit/ui/art.js), the site's colour leading */
 .g-art { --art-p: #ec3f8c; --art-o: #ff7a1a; --art-c: #f5b400; --art-t: #12b5a5; }
-:root:not([data-theme="light"]) .g-art { --art-p: #ff6aa8; --art-o: #ff9a4d; --art-c: #ffcc33; --art-t: #3fd6c6; }
+:root[data-theme="dark"] .g-art { --art-p: #ff6aa8; --art-o: #ff9a4d; --art-c: #ffcc33; --art-t: #3fd6c6; }
 .g-art { --art-a: color-mix(in oklab, var(--accent, #4641ff) 92%, #1b1b26); }
-:root:not([data-theme="light"]) .g-art { --art-a: color-mix(in oklab, var(--accent, #6d74d6) 85%, #fff); }
+:root[data-theme="dark"] .g-art { --art-a: color-mix(in oklab, var(--accent, #6d74d6) 85%, #fff); }
+
+/* ---------- The top bar, on every page (hub header and every site's header) ----------
+   One calm bar: a frosted surface in the page's own colour with a hairline edge and a soft shadow, and no coloured
+   ring. The brand colour is in one place only, the small gradient under the current section. The controls on it
+   (search, reading settings, theme, menu) are one quiet shape: a round, borderless button that tints on hover. The
+   primary action keeps its fill but loses the glow, so the bar doesn't compete with the page below it. */
+:root { --bar-frost: rgba(16, 16, 20, .82); --bar-edge: rgba(255, 255, 255, .1); --bar-shadow: 0 1px 0 rgba(255, 255, 255, .03), 0 10px 28px -18px rgba(0, 0, 0, .7); }
+:root:not([data-theme="dark"]) { --bar-frost: rgba(255, 255, 255, .86); --bar-edge: rgba(22, 22, 48, .1); --bar-shadow: 0 1px 2px rgba(22, 22, 48, .04), 0 10px 28px -18px rgba(22, 22, 48, .28); }
+:root header.bar.glass, :root header.sub-nav.glass {
+  border: 1px solid var(--bar-edge) !important; background: var(--bar-frost) !important; box-shadow: var(--bar-shadow) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(1.5); backdrop-filter: blur(20px) saturate(1.5);
+}
+:root :is(header.bar.glass, header.sub-nav.glass)::before, :root :is(header.bar.glass, header.sub-nav.glass)::after { content: none !important; animation: none !important; }
+@media (prefers-reduced-transparency: reduce) { :root header.bar.glass, :root header.sub-nav.glass { background: var(--bg) !important; } }
+/* the same height on every site, so moving between Gradify and a subject site doesn't jolt the page */
+:root header.bar.glass, :root header.sub-nav.glass { height: 58px; }
+@media (max-width: 960px) { :root header.bar.glass, :root header.sub-nav.glass { height: 56px; } }
+/* the controls: round, borderless, quiet */
+:root :is(header.bar, header.sub-nav) :is(.icon-btn, .theme-btn, .a11y-btn, .access-btn:not(.access-named), .menu-btn) {
+  width: 38px !important; height: 38px !important; border-radius: 50% !important; border: 0 !important;
+  background: transparent !important; box-shadow: none !important; color: var(--fg); transform: none !important;
+}
+:root :is(header.bar, header.sub-nav) .access-btn.access-named { height: 38px !important; border: 0 !important; background: transparent !important; box-shadow: none !important; }
+:root :is(header.bar, header.sub-nav) :is(.icon-btn, .theme-btn, .a11y-btn, .access-btn, .menu-btn):hover { background: rgba(var(--ink-rgb), .07) !important; }
+:root :is(header.bar, header.sub-nav) :is(.icon-btn, .theme-btn, .a11y-btn, .access-btn, .menu-btn)[aria-expanded="true"] { background: rgba(var(--ink-rgb), .1) !important; }
+:root :is(header.bar, header.sub-nav) :is(.icon-btn, .theme-btn, .a11y-btn, .access-btn, .menu-btn) svg { width: 18px; height: 18px; }
+@media (pointer: coarse) { :root :is(header.bar, header.sub-nav) :is(.icon-btn, .theme-btn, .a11y-btn, .access-btn:not(.access-named), .menu-btn) { width: 44px !important; height: 44px !important; } }
+/* search: a soft field on wide screens, and on a phone the same round icon button as the others */
+:is(header.bar, header.sub-nav) .gx-searchbtn { height: 38px; border: 1px solid transparent; background: rgba(var(--ink-rgb), .05); border-radius: 999px; padding: 0 10px 0 14px; box-shadow: none; }
+:is(header.bar, header.sub-nav) .gx-searchbtn:hover { background: rgba(var(--ink-rgb), .08); border-color: transparent; }
+@media (max-width: 640px) { :is(header.bar, header.sub-nav) .gx-searchbtn { width: 44px; height: 44px; min-width: 44px; padding: 0; justify-content: center; background: transparent; border-radius: 50%; } }
+/* sign in: readable, not faint */
+:is(header.bar, header.sub-nav) :is(.hub-signin, .signin, .right .link) { color: var(--fg) !important; font-weight: 500; font-size: 14.5px; padding: 8px 6px; border-radius: 8px; }
+:is(header.bar, header.sub-nav) :is(.hub-signin, .signin, .right .link):hover { background: rgba(var(--ink-rgb), .06); }
+/* the one primary action: filled, compact, no glow */
+:is(header.bar, header.sub-nav) .btn.lg { padding: 9px 18px; font-size: 14.5px; }
+:is(header.bar, header.sub-nav) .btn.lg::after { content: none; }
+:is(header.bar, header.sub-nav) .btn.lg { box-shadow: 0 1px 2px rgba(0, 0, 0, .12) !important; }
+/* the logo: one size everywhere */
+.bar .brand svg { width: 30px; height: 30px; }

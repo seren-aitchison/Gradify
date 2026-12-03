@@ -256,3 +256,6 @@ import("/gradify.config.js").then(async ({ CLARITY_ID }) => {
   window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" });
   const s = document.createElement("script"); s.async = true; s.src = `https://www.clarity.ms/tag/${encodeURIComponent(CLARITY_ID)}`; document.head.append(s);
 }).catch(() => {});
+
+// "What are you studying?" on the Subjects and Exam boards pages (kit/ui/study-picker.js)
+{ const el = document.querySelector("[data-study-picker]"); if (el) import("/kit/ui/study-picker.js").then((m) => m.mountStudyPicker(el)).catch(() => {}); }

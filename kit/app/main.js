@@ -365,7 +365,7 @@ const picks = {}; // choices made during setup, saved together at the end
 const prefsFields = (pr) => `<fieldset class="setup-prefs"><legend>Display</legend>
   <label class="check"><input type="checkbox" name="motion" ${pr.motion === "reduce" ? "checked" : ""}> <span>Reduce motion (no animations)</span></label>
   <label class="check"><input type="checkbox" name="text" ${pr.text === "large" ? "checked" : ""}> <span>Larger text</span></label>
-  <label class="theme-pick"><span>Appearance <em>on this device, on every Gradify site</em></span><select name="theme">${[["dark", "Dark"], ["light", "Light"], ["system", "Match my device"]].map(([v, l]) => `<option value="${v}" ${(globalThis.gradifyTheme?.get() || "dark") === v ? "selected" : ""}>${l}</option>`).join("")}</select></label></fieldset>`;
+  <label class="theme-pick"><span>Appearance <em>on this device, on every Gradify site</em></span><select name="theme">${[["light", "Light"], ["dark", "Dark"], ["system", "Match my device"]].map(([v, l]) => `<option value="${v}" ${(globalThis.gradifyTheme?.get() || "light") === v ? "selected" : ""}>${l}</option>`).join("")}</select></label></fieldset>`;
 // appearance is a choice for this device (kit/core/theme-boot.js), so it's applied here rather than saved to the account
 const prefsFrom = (f) => { if (f.get("theme")) globalThis.gradifyTheme?.set(f.get("theme")); return { motion: f.get("motion") ? "reduce" : "auto", text: f.get("text") ? "large" : "normal" }; };
 // the subjects most learners pick, shown first in set-up; the rest are one tap (or a search) away
@@ -2352,6 +2352,7 @@ async function start() {
   markLocks();
   sendOrKeep(async () => store).catch(() => {});   // reports and feedback that waited on this device
   syncMirror(profile);   // the account's settings, for every site in this browser
+  import("../core/studying.js").then((m) => m.syncStudying(store)).catch(() => {});   // "Your courses", on every device
   // calendar links saved before November 2026 are removed from the account and this browser (a feed link works like
   // a password); events already imported from them stay in the plan, and the calendar panel says so once
   {

@@ -324,7 +324,7 @@ html[data-motion="reduce"] :is(.gx-toast, .gx-layer, .gx-dialog, .gx-panel, .gx-
 
 /* ---------- the mastery map (kit/ui/mastery-map-view.js) ---------- */
 :root { --lv-none: rgba(var(--ink-rgb), .22); --lv-learning: #60a5fa; --lv-practising: #fbbf24; --lv-proficient: #a78bfa; --lv-mastered: #34d399; --lv-revise: #fb7185; }
-:root[data-theme="light"] { --lv-learning: #2563eb; --lv-practising: #b45309; --lv-proficient: #6d28d9; --lv-mastered: #047857; --lv-revise: #be123c; }
+:root:not([data-theme="dark"]) { --lv-learning: #2563eb; --lv-practising: #b45309; --lv-proficient: #6d28d9; --lv-mastered: #047857; --lv-revise: #be123c; }
 .gx-mm { display: grid; gap: 14px; }
 .gx-mm-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 10px 20px; }
 .gx-mm-head h3 { margin: 0; font-size: 20px; letter-spacing: -.015em; }
@@ -393,6 +393,27 @@ html[data-motion="reduce"] :is(.gx-toast, .gx-layer, .gx-dialog, .gx-panel, .gx-
 .gx-pw-lessons a { display: grid; gap: 2px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); text-decoration: none; color: inherit; background: rgba(var(--ink-rgb), .03); }
 .gx-pw-lessons a:hover { background: rgba(var(--ink-rgb), .06); }
 .gx-pw-lessons small { color: var(--mute); }
+/* a specification as the student's home (kit/ui/pathways.js wireSpec): mine, progress, topics → sections → lessons */
+.gx-pw-mine { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 14px 0 6px; }
+.gx-pw-mine small { color: var(--mute); font-size: 13.5px; flex: 1 1 220px; }
+.gx-pw-minetag { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: rgba(106, 168, 79, .16); font-weight: 700; }
+.gx-pw-progress { display: grid; gap: 10px; padding: 16px; border-radius: 16px; border: 1.5px solid var(--line-strong, var(--line)); margin: 0 0 14px; }
+.gx-pw-progress .btn { justify-self: start; max-width: 100%; white-space: normal; text-align: left; }
+.gx-pw-bar { display: block; height: 8px; border-radius: 99px; background: rgba(var(--ink-rgb), .1); overflow: hidden; }
+.gx-pw-bar i { display: block; height: 100%; background: var(--a, #4641ff); border-radius: inherit; }
+.gx-pw-topic { border: 1px solid var(--line); border-radius: 14px; margin: 0 0 8px; background: rgba(var(--ink-rgb), .02); }
+.gx-pw-topic > summary { cursor: pointer; padding: 12px 14px; font-weight: 700; display: flex; gap: 8px; align-items: baseline; min-height: 44px; }
+.gx-pw-topic > summary small { margin-left: auto; color: var(--mute); font-weight: 500; }
+.gx-pw-secs { list-style: none; margin: 0; padding: 0 14px 10px; display: grid; gap: 10px; }
+.gx-pw-secs li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 8px; padding-top: 10px; border-top: 1px solid var(--line); }
+.gx-pw-secs small { color: var(--mute); }
+.gx-pw-ref { font: 600 12.5px var(--mono, ui-monospace, monospace); color: var(--mute); overflow-wrap: anywhere; }
+.gx-pw-ls { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.gx-pw-ls a { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 12px; border-radius: 10px; border: 1px solid var(--line); text-decoration: none; color: inherit; font-size: 14px; }
+.gx-pw-ls a:hover { border-color: var(--a); }
+.gx-pw-ls a.done { background: rgba(106, 168, 79, .14); border-color: transparent; }
+.gx-pw-ls a.partly { border-style: dashed; }
+.gx-pw-sum { margin: 4px 0 0; color: var(--mute); font-size: 14.5px; line-height: 1.5; max-width: 64ch; }
 .gx-pw-results { margin-top: 12px; }
 .gx-pw-hits { margin-bottom: 10px; }
 /* breadcrumbs collapse on a phone: Gradify, then the last two steps */
@@ -834,7 +855,7 @@ mark.gx-find.on { background: #facc15; color: #111; box-shadow: 0 0 0 2px #facc1
 .gx-fmsg[hidden] { display: none; }
 .gx-fmsg.warn { color: var(--fg); padding: 8px 10px; border-radius: 10px; background: color-mix(in srgb, var(--gx-warn) 16%, transparent); }
 :root[data-theme="dark"] .gx-fmsg:not(.warn) { color: #f87171; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .gx-fmsg:not(.warn) { color: #f87171; } }
+:root[data-theme="dark"] .gx-fmsg:not(.warn) { color: #f87171; }
 [aria-invalid="true"] { border-color: #dc2626 !important; box-shadow: 0 0 0 3px color-mix(in srgb, #dc2626 18%, transparent) !important; }
 .gx-combo { position: relative; }
 .gx-combo input { width: 100%; }
