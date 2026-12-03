@@ -7,6 +7,7 @@ import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
 import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
+import { claimIfReferred, myCode, myStats, linkFor, REWARDS_ON } from "../data/referrals.js";
 import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
 import { actionCard } from "../core/action-card.js";
@@ -225,7 +226,7 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const routes = { library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
+const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -437,11 +438,12 @@ function wireSavePanel(root) {
 // once signed in: an easy way to bring a study group along (tagged, so invites show up in first_touch)
 function sharePanel() {
   return `<article class="panel glass share-panel"><div><h3>Revising with friends?</h3><p class="sub">Send them Gradify. They can turn their own notes into checked flashcards in about a minute, free.</p></div>
-    <button type="button" class="btn btn-light lg btn-sm" id="share-gradify"><span>Share Gradify</span></button></article>`;
+    <button type="button" class="btn btn-light lg btn-sm" id="share-gradify"><span>Share Gradify</span></button>${store?.mode === "cloud" ? `<a class="sub" href="#/invite">Your invite link and friends who joined</a>` : ""}</article>`;
 }
-function wireSharePanel(root) {
+function wireSharePanel(root) {   // the caller's own view
   root.querySelector("#share-gradify")?.addEventListener("click", async () => {
-    const url = "https://getgradify.com/?utm_source=invite&utm_medium=share";
+    const url = store?.mode === "cloud" ? await myCode(store).then(linkFor).catch(() => "https://getgradify.com/?utm_source=invite&utm_medium=share") : "https://getgradify.com/?utm_source=invite&utm_medium=share";
+    globalThis.gradifyConsent?.event("referral_link_share", { where: "panel" });
     const text = "I'm using Gradify to turn my notes into flashcards. It's free:";
     try { if (navigator.share) { await navigator.share({ title: "Gradify", text, url }); return; } } catch { return; /* cancelled */ }
     try { await navigator.clipboard.writeText(`${text} ${url}`); toast("Link copied. Paste it in your group chat."); } catch { toast(url); }
@@ -475,6 +477,28 @@ async function renderShared() {
   globalThis.gradifyConsent?.event("pack_saved", { cards: pack.cards.length });
   toast(`Saved ${pack.cards.length} cards to your Gradify.`);
   if (view === routeStage) location.replace(`#/deck/${doc.id}`);   // only while it's still the screen showing: the pack is saved either way
+}
+
+// #/invite: the learner's own invite link and how many friends joined and subscribed (counts only). Rewards are off
+// until the owner switches them on (kit/data/referrals.js REWARDS_ON), so nothing here promises one.
+async function renderInvite() {
+  const view = routeStage;   // this screen's own view: stands in for the page only while it's the latest (see route)
+  const $ = (sel, el = view) => el.querySelector(sel);   // its own elements only: an opening that a newer one replaced never wires the newer one's
+  if (store?.mode !== "cloud") { view.innerHTML = `<div class="panel glass"><h3>Invite friends</h3><p class="sub">Sign in to get your own invite link.</p><a class="btn btn-primary lg" href="#/account"><span>Sign in</span></a></div>`; return; }
+  const [code, st] = await Promise.all([myCode(store), myStats(store).catch(() => ({ joined: 0, paying: 0, rewarded: 0 }))]);
+  const url = linkFor(code);
+  view.innerHTML = `<section class="invite"><h1>Invite friends to Gradify</h1>
+    <p class="sub">Revising is easier together. Send your link: your friends get the same free Gradify, and you can see how many joined.</p>
+    <div class="panel glass invite-link"><input readonly value="${esc(url)}" aria-label="Your invite link"><div class="row-actions"><button type="button" class="btn btn-primary lg" id="inv-share"><span>Share my link</span></button><button type="button" class="btn btn-light lg" id="inv-copy"><span>Copy</span></button></div></div>
+    <div class="deck-stats"><div><b>${st.joined}</b><span>friends joined</span></div><div><b>${st.paying}</b><span>on Gradify Pro</span></div>${REWARDS_ON ? `<div><b>${st.rewarded}</b><span>rewards earned</span></div>` : ""}</div>
+    <p class="sub">${REWARDS_ON ? "" : "We only count friends who join through your link. You'll see their number, never who they are."}</p></section>`;
+  const text = "I revise with Gradify: free notes-to-flashcards, revision plans and calculators. Join me:";
+  $("#inv-copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText(url); toast("Copied. Paste it in your group chat."); globalThis.gradifyConsent?.event("referral_link_copy"); } catch { toast(esc(url)); } });
+  $("#inv-share").addEventListener("click", async () => {
+    globalThis.gradifyConsent?.event("referral_link_share", { where: "invite" });
+    try { if (navigator.share) { await navigator.share({ title: "Gradify", text, url }); return; } } catch { return; }
+    try { await navigator.clipboard.writeText(`${text} ${url}`); toast("Copied. Paste it in your group chat."); } catch { toast(esc(url)); }
+  });
 }
 
 // #/library (your submissions) and #/review (moderators): kit/app/library-views.js
@@ -2394,6 +2418,7 @@ async function start() {
   // goals made on this device move into the account; retried on every signed-in visit until they're all there
   if (user) { try { const r = await cloud.moveGoals(local); if (r.moved) toast(`Moved ${r.moved} goal${r.moved === 1 ? "" : "s"} from this device into your account.`); } catch (e) { console.warn("Goals stay on this device for now", e?.message); } }
   if (user) recordFirstTouch(cloud.db, user);
+  if (user) claimIfReferred(cloud, user).catch(() => {});   // a friend's invite link (kit/data/referrals.js)
   // the learner's record (pins, tabs, history, links, collections…) syncs with the account (kit/data/learner-state.js)
   if (user) attachAccount(cloud).catch(() => {});
   // another account (or none) on this device: the last one's pathways and notifications go

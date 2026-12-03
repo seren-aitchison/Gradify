@@ -151,14 +151,14 @@
   }
 
   // ---------- the banner and the preferences dialog ----------
-  var CSS = ".gc-banner{position:fixed;z-index:2147483000;left:16px;right:16px;bottom:16px;max-width:560px;margin:0 auto;padding:16px 18px;border-radius:16px;background:var(--panel-strong,#111);color:var(--fg,#fff);border:1px solid var(--line-strong,rgba(255,255,255,.2));box-shadow:0 12px 40px rgba(0,0,0,.35);font:14px/1.45 var(--sans,system-ui,sans-serif);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}" +
+  var CSS = ".gc-banner{position:fixed;z-index:2147483000;left:16px;right:16px;bottom:16px;max-width:560px;margin:0 auto;padding:16px 18px;border-radius:12px;background:var(--panel-strong,#111);color:var(--fg,#fff);border:1px solid var(--line-strong,rgba(255,255,255,.2));box-shadow:0 12px 40px rgba(0,0,0,.35);font:14px/1.45 var(--sans,system-ui,sans-serif);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}" +
     ".gc-banner p{margin:0 0 12px}.gc-banner a{color:inherit;text-decoration:underline}.gc-row{display:flex;flex-wrap:wrap;gap:8px}.gc-row .btn{flex:1 1 140px;justify-content:center}" +
-    ".gc-dialog{max-width:480px;width:calc(100% - 32px);padding:20px;border-radius:18px;background:var(--panel-strong,#111);color:var(--fg,#fff);border:1px solid var(--line-strong,rgba(255,255,255,.2));font:14px/1.45 var(--sans,system-ui,sans-serif)}" +
+    ".gc-dialog{max-width:480px;width:calc(100% - 32px);padding:20px;border-radius:12px;background:var(--panel-strong,#111);color:var(--fg,#fff);border:1px solid var(--line-strong,rgba(255,255,255,.2));font:14px/1.45 var(--sans,system-ui,sans-serif)}" +
     ".gc-dialog::backdrop{background:rgba(0,0,0,.5)}.gc-dialog h2{margin:0 0 8px;font-size:18px}.gc-dialog p{margin:0 0 12px;color:var(--mute,inherit)}" +
     ".gc-opt{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line,rgba(255,255,255,.12))}.gc-opt input{margin-top:3px;width:18px;height:18px;flex:none}.gc-opt b{display:block}.gc-opt small{display:block;color:var(--mute,inherit)}" +
     ".gc-link{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}@media print{.gc-banner{display:none}}" +
     // on a phone, keep the page's own first screen (and its main button) mostly visible: tighter box, smaller type
-    "@media (max-width:480px){.gc-banner{left:8px;right:8px;bottom:8px;padding:10px 12px;font-size:13px;border-radius:14px}.gc-banner p{margin:0 0 8px}.gc-row{gap:6px}.gc-row .btn{flex:1 1 100px;min-height:40px;padding-block:6px}}";
+    "@media (max-width:480px){.gc-banner{left:8px;right:8px;bottom:8px;padding:10px 12px;font-size:13px;border-radius:12px}.gc-banner p{margin:0 0 8px}.gc-row{gap:6px}.gc-row .btn{flex:1 1 100px;min-height:40px;padding-block:6px}}";
   function style() { if (document.getElementById("gc-style")) return; var s = document.createElement("style"); s.id = "gc-style"; s.textContent = CSS; document.head.appendChild(s); }
   var POLICY = "/privacy.html#analytics";
   var banner = null;

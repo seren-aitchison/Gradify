@@ -1,6 +1,6 @@
 /* SportGradify Body Intelligence (sportgradify/body.html). Load after base, components, subsite. */
 .bi { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 16px; margin-top: 8px; }
-.bi-stage { position: relative; height: min(82vh, 860px); min-height: 520px; border-radius: 16px; overflow: hidden; background: #0b0b0d; background: light-dark(#ffffff, #0b0b0d); border: 1px solid var(--line); }
+.bi-stage { position: relative; height: min(82vh, 860px); min-height: 520px; border-radius: 12px; overflow: hidden; background: #0b0b0d; background: light-dark(#ffffff, #0b0b0d); border: 1px solid var(--line); }
 .bi-canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; }
 .bi-canvas:active { cursor: grabbing; }
 .bi-loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--mute); font: 500 14px var(--sans); text-align: center; padding: 24px; }
@@ -12,13 +12,13 @@
 .bi-views { position: absolute; top: 60px; left: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
 .bi-views button { padding: 5px 11px; font-size: 12px; }
 .bi-modes button:hover, .bi-views button:hover, .bi-ctl button:hover { color: var(--fg); border-color: rgba(var(--ink-rgb), .5); }
-.bi-legend { position: absolute; left: 12px; bottom: 40px; width: min(360px, calc(100% - 24px)); padding: 10px 12px; border-radius: 14px; background: rgba(var(--sink-rgb), .6); border: 1px solid var(--line); backdrop-filter: blur(10px); }
+.bi-legend { position: absolute; left: 12px; bottom: 40px; width: min(360px, calc(100% - 24px)); padding: 10px 12px; border-radius: 12px; background: rgba(var(--sink-rgb), .6); border: 1px solid var(--line); backdrop-filter: blur(10px); }
 .bi-legend-label { margin: 0 0 6px; font: 500 11.5px/1.35 var(--sans); color: #e6e6e6; }
 .bi-ramp { height: 8px; border-radius: 999px; }
 .bi-ticks { display: flex; justify-content: space-between; margin-top: 5px; font: 500 10.5px var(--sans); color: var(--mute); gap: 4px; }
 .bi-ticks .nd { margin-left: 8px; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
 .bi-ticks .nd i { width: 9px; height: 9px; border-radius: 50%; background: #5f5a60; display: inline-block; }
-.bi-layers { position: absolute; right: 12px; bottom: 40px; display: block; padding: 10px 12px; border-radius: 14px; background: rgba(var(--sink-rgb), .6); border: 1px solid var(--line); font: 500 12.5px var(--sans); color: #e6e6e6; backdrop-filter: blur(10px); }
+.bi-layers { position: absolute; right: 12px; bottom: 40px; display: block; padding: 10px 12px; border-radius: 12px; background: rgba(var(--sink-rgb), .6); border: 1px solid var(--line); font: 500 12.5px var(--sans); color: #e6e6e6; backdrop-filter: blur(10px); }
 .bi-layers label { display: flex; align-items: center; gap: 7px; cursor: pointer; margin-top: 6px; }
 .bi-layers summary { cursor: pointer; font-weight: 600; color: var(--fg); list-style: none; }
 .bi-layers summary::-webkit-details-marker { display: none; }
@@ -29,7 +29,7 @@
 .bi-credit { position: absolute; left: 12px; right: 12px; bottom: 8px; margin: 0; font: 400 10.5px var(--sans); color: var(--faint); }
 .bi-credit a { color: inherit; }
 
-.bi-side { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 14px; overflow: auto; max-height: min(82vh, 860px); backdrop-filter: blur(14px); }
+.bi-side { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px; overflow: auto; max-height: min(82vh, 860px); backdrop-filter: blur(14px); }
 .bi-tabs { display: flex; gap: 2px; margin-bottom: 12px; overflow-x: auto; scrollbar-width: none; }
 .bi-tabs button { flex: 1 0 auto; white-space: nowrap; font: 600 12px var(--sans); padding: 8px 9px; border-radius: 10px; border: 1px solid transparent; background: none; color: var(--mute); cursor: pointer; }
 .bi-tabs button[aria-selected="true"] { color: var(--fg); background: rgba(var(--ink-rgb), .08); border-color: var(--line); }
@@ -43,7 +43,7 @@
 .bi-back { width: 32px; height: 32px; flex: none; border-radius: 10px; border: 1px solid var(--line-strong); background: none; color: var(--fg); cursor: pointer; }
 .bi-about { margin-top: 10px !important; }
 .bi-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 12px; }
-.bi-stats > div { padding: 10px 12px; border-radius: 14px; background: var(--inset); border: 1px solid var(--line); }
+.bi-stats > div { padding: 10px 12px; border-radius: 12px; background: var(--inset); border: 1px solid var(--line); }
 .bi-stats b { display: block; font: 600 20px var(--sans); text-transform: capitalize; }
 .bi-stats span { font: 500 12px/1.3 var(--sans); color: var(--mute); }
 .bi-stats small { display: block; color: var(--faint); font-size: 10.5px; }
@@ -69,7 +69,7 @@
 .bi-form input, .bi-form select, .bi-search { width: 100%; box-sizing: border-box; padding: 9px 10px; border-radius: 10px; border: 1px solid var(--line-strong); background: var(--inset); color: var(--fg); font: 500 14px var(--sans); }
 .bi-two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .bi-rows { display: grid; gap: 8px; }
-.bi-row { display: grid; grid-template-columns: repeat(4, 1fr) 28px; gap: 6px; padding: 10px; border-radius: 14px; background: var(--inset); border: 1px solid var(--line); align-items: end; }
+.bi-row { display: grid; grid-template-columns: repeat(4, 1fr) 28px; gap: 6px; padding: 10px; border-radius: 12px; background: var(--inset); border: 1px solid var(--line); align-items: end; }
 .bi-row > select { grid-column: 1 / -1; }
 .bi-row .bi-side-sel { grid-column: 1 / 3; }
 .bi-row .bi-x { grid-column: 5; grid-row: 2; }
@@ -83,7 +83,7 @@
 .bi-sore .seg span { display: grid; place-items: center; width: 30px; height: 28px; border-radius: 8px; border: 1px solid var(--line-strong); color: var(--mute); cursor: pointer; font: 600 12.5px var(--sans); }
 .bi-sore .seg input:checked + span { background: var(--invert-bg); color: var(--invert-fg); border-color: var(--invert-bg); }
 .bi-sore .seg input:focus-visible + span { outline: 2px solid var(--fg); outline-offset: 2px; }
-.bi-preview { padding: 10px 12px; margin: 10px 0; border-radius: 14px; background: var(--inset); border: 1px solid var(--line); }
+.bi-preview { padding: 10px 12px; margin: 10px 0; border-radius: 12px; background: var(--inset); border: 1px solid var(--line); }
 .bi-preview h4 { margin-top: 0; }
 .bi-search { margin-bottom: 10px; }
 
@@ -92,10 +92,10 @@
 .bi-time input[type="range"] { flex: 1 1 220px; accent-color: #fff; }
 .bi-status { font: 500 13px var(--sans); color: var(--mute); }
 .bi-status a { color: var(--fg); }
-.bi-history { margin-top: 16px; padding: 18px; border-radius: 14px; }
+.bi-history { margin-top: 16px; padding: 18px; border-radius: 12px; }
 .bi-history h3 { margin: 0 0 10px; font: 600 18px var(--sans); }
 .bi-hist { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
-.bi-hist article { padding: 12px 14px; border-radius: 14px; background: var(--inset); border: 1px solid var(--line); }
+.bi-hist article { padding: 12px 14px; border-radius: 12px; background: var(--inset); border: 1px solid var(--line); }
 .bi-hist header { display: flex; align-items: center; gap: 10px; font: 500 13px var(--sans); color: var(--mute); }
 .bi-hist header b { color: var(--fg); font-weight: 600; }
 .bi-hist header span { margin-left: auto; }
@@ -133,7 +133,7 @@
 .bi-contrib li { display: grid; grid-template-columns: minmax(0, 1.2fr) 1fr 36px; gap: 10px; align-items: center; font: 400 13px var(--sans); }
 .bi-contrib b { text-align: right; font-weight: 600; }
 .bi-recs { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.bi-rec { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 14px; background: var(--inset); border: 1px solid var(--line); border-left: 3px solid #7fb8ff; }
+.bi-rec { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 12px; background: var(--inset); border: 1px solid var(--line); border-left: 3px solid #7fb8ff; }
 .bi-rec.k-recovery { border-left-color: #f2c94c; } .bi-rec.k-strength { border-left-color: #f2852a; } .bi-rec.k-balance { border-left-color: #bf5af2; } .bi-rec.k-fitness { border-left-color: #4fd1a5; }
 .bi-rec b { font: 600 13.5px/1.35 var(--sans); }
 .bi-rec p { margin: 4px 0 0 !important; font-size: 12.5px !important; color: var(--mute) !important; }
