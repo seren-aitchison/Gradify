@@ -857,7 +857,7 @@ export function mountCourse(root, cfg) {
     { keys: "ArrowLeft", label: "Previous lesson", group: "In a lesson", when: () => inLesson() && Boolean(curPN.prev), run: () => go(`lesson/${curPN.prev.id}`) },
     { keys: "ArrowRight", label: "Next lesson", group: "In a lesson", when: () => inLesson() && Boolean(curPN.next), run: () => go(`lesson/${curPN.next.id}`) },
     { keys: "n", label: "The recommended next step", group: "In a lesson", when: inLesson, run: () => main.querySelector(".gx-switch .gx-res.primary")?.click() },
-    { keys: "b", label: "Bookmark the lesson", group: "In a lesson", when: inLesson, run: () => toggleMark(curLesson.id) },
+    { keys: "b", label: "Bookmark the lesson", group: "In a lesson", when: () => inLesson() || inStep(), run: () => toggleMark(curLesson.id) },   // step by step too: B bookmarks wherever the lesson is open
     { keys: "f", label: "Focus mode", group: "In a lesson", when: inLesson, run: () => setFocus(!focusOn()) },
     { keys: "shift+f", label: "Find in this lesson", group: "In a lesson", when: inLesson, run: () => finder.open(getSelection?.().toString().trim().slice(0, 60) || "") },
     { keys: "s", label: "Split screen: notes beside questions", group: "In a lesson", when: () => inLesson() && splitFits(), run: () => setSplit(!splitOn()) },
