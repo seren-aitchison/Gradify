@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE, EXPLORATION } from "./evidence.js";
 export default {
   site: "BusinessGradify", slug: "business", name: "Business and Management", app: "../app.html", page: "/businessgradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a university business school lecturer",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   // the three levels every question is written at: recall, application, then analysis and evaluation
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#9b7fd4", spectrum: "linear-gradient(90deg, #9b7fd4, #818cf8 50%, #22d3ee)" },

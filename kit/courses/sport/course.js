@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "SportGradify", slug: "sport", name: "Sport and Exercise Science", app: "../app.html", page: "/sportgradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a BASES-accredited sport and exercise scientist and university lecturer",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   // the three levels every question is written at: recall, application, then evaluation and reasoning
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#4a6cf0", spectrum: "linear-gradient(90deg, #4a6cf0, #3b82f6 35%, #0ea5e9 70%, #22d3ee)" },

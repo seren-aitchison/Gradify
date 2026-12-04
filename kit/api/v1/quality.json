@@ -1,20 +1,20 @@
 {
  "api": 1,
  "about": "Gradify's quality audit: structural scores for every written lesson (scripts/quality-audit.mjs). Not proof that students learn; see docs/QUALITY-CONSTITUTION.md.",
- "at": "2026-11-18",
+ "at": "2026-12-04",
  "lessons": 9979,
  "reviewed": 0,
- "overall": 78,
+ "overall": 82,
  "dims": {
   "accuracy": 51,
-  "completeness": 84,
-  "clarity": 95,
-  "progression": 46,
+  "completeness": 97,
+  "clarity": 97,
+  "progression": 58,
   "application": 91,
   "assessment": 87,
-  "accessibility": 95,
+  "accessibility": 98,
   "engagement": 78,
-  "retention": 75
+  "retention": 81
  },
  "coverage": {
   "verified": 0,
@@ -584,17 +584,17 @@
    "slug": "physics",
    "name": "Physics",
    "lessons": 1308,
-   "overall": 48,
+   "overall": 79,
    "dims": {
     "accuracy": 10,
-    "completeness": 0,
-    "clarity": 82,
-    "progression": 3,
+    "completeness": 100,
+    "clarity": 98,
+    "progression": 100,
     "application": 82,
     "assessment": 60,
-    "accessibility": 80,
+    "accessibility": 100,
     "engagement": 84,
-    "retention": 28
+    "retention": 78
    },
    "serves": [
     {

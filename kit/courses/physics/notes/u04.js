@@ -2,6 +2,11 @@
 export default `
 ## Position, displacement, distance and time
 S: Position locates an object relative to an origin; displacement is the change in position (a vector); distance is the total path length travelled (a scalar). Kinematics describes motion in these terms before asking what causes it.
+LV: Year 1 · Foundation
+O: Distinguish position, displacement and distance
+O: Use a sign convention to turn 1D vectors into signed numbers
+O: Interpret the gradient of a position–time graph as velocity
+PRE: Scalar and vector quantities
 H: Definitions
 E: Δr = r_{2} − r_{1} :: displacement: depends only on start and end points
 - Distance ≥ |displacement|; equal only for straight-line motion without reversing.
@@ -14,6 +19,11 @@ X: A runner completes one lap of a 400 m track in 80 s.
 > Distance = 400 m; displacement = 0 (same start and end)
 > Average speed = 5 m s^{-1}; average velocity = 0
 !: Displacement can be zero or negative even when an object has moved a long way.
+T: Displacement | The change in position, a vector that depends only on start and end points.
+T: Distance | The total path length travelled, a scalar.
+SUM: Displacement is the change in position; distance is the total path length.
+SUM: Distance is at least the size of the displacement, equal only for straight-line motion without reversing.
+SUM: Displacement can be zero or negative even when an object has moved a long way.
 Q: What is the difference between distance and displacement? | Distance is total path length (scalar); displacement is the straight-line change in position with direction (vector).
 Q: What does the gradient of a position–time graph give? | Velocity.
 M1#physics-u04-01-q1: A car drives 3 km east then 4 km north. What is the size of its displacement? | 5 km | 7 km | 1 km | 12 km | √(3^{2} + 4^{2}) = 5 km, at 53° north of east; the distance travelled is 7 km.
@@ -31,6 +41,11 @@ Q: Can displacement be zero after an object has moved a long way? | Yes, if it e
 
 ## Speed and velocity
 S: Speed is the rate of change of distance; velocity is the rate of change of displacement, with direction. Instantaneous velocity is the derivative of position, and it is always tangent to the path.
+LV: Year 1 · Foundation
+O: Distinguish speed from velocity and average from instantaneous velocity
+O: Calculate the average speed over legs of equal distance using the harmonic mean
+O: Explain why uniform circular motion has changing velocity
+PRE: Position, displacement, distance and time
 H: Definitions
 E: v̄ = Δr/Δt :: average velocity
 E: v = dr/dt :: instantaneous velocity
@@ -43,6 +58,11 @@ X: A cyclist rides 10 km at 20 km h^{-1} and returns at 30 km h^{-1}. Average sp
 > Times: 0.5 h and 0.333 h; total 0.833 h for 20 km
 > Average speed = 24 km h^{-1}, not 25
 !: Speedometers show speed, not velocity: a car going round a bend at a steady 50 km h^{-1} is accelerating.
+T: Velocity | The rate of change of displacement, with direction; v = dr/dt.
+T: Harmonic mean | 2v_{1}v_{2}/(v_{1} + v_{2}), the average speed for equal distances at speeds v_{1} and v_{2}.
+SUM: Instantaneous velocity is the derivative of position and is always tangent to the path.
+SUM: Average speed is total distance over total time, not the magnitude of average velocity.
+SUM: Speedometers show speed, not velocity.
 Q: How is instantaneous velocity defined? | v = dr/dt, the derivative of position with respect to time.
 Q: Can an object have constant speed but changing velocity? | Yes: in circular motion the direction changes.
 M1#physics-u04-02-q1: Which is a vector? | Velocity | Speed | Distance | Time | Velocity has direction.
@@ -60,6 +80,11 @@ Q: Is a car rounding a bend at a steady 50 km h^{-1} accelerating? | Yes. Its di
 
 ## Acceleration
 S: Acceleration is the rate of change of velocity. It can change an object's speed, its direction, or both, and by Newton's second law it is always caused by a net force.
+LV: Year 1 · Foundation
+O: Define acceleration as the rate of change of velocity
+O: Calculate acceleration from a change in velocity
+O: Distinguish tangential and normal components of acceleration
+PRE: Speed and velocity
 H: Definitions
 E: a = dv/dt = d^{2}r/dt^{2}
 - Velocity–time graph: gradient = acceleration; area = displacement.
@@ -72,6 +97,11 @@ X: A car slows from 30 m s^{-1} to rest in 5.0 s. Find its acceleration.
 > Magnitude 6.0 m s^{-2}, opposite to the motion (about 0.6g)
 D: phys-u04-braking-vt
 !: Zero velocity doesn't mean zero acceleration: a ball at the top of its flight has v = 0 but a = g downward.
+T: Acceleration | The rate of change of velocity, a = dv/dt.
+T: Deceleration | Acceleration opposite to velocity, not necessarily negative acceleration.
+SUM: Acceleration can change an object's speed, its direction, or both.
+SUM: The gradient of a velocity–time graph is acceleration and the area is displacement.
+SUM: Zero velocity doesn't mean zero acceleration.
 Q: What does the area under a velocity–time graph represent? | Displacement.
 Q: What are the tangential and normal components of acceleration? | Tangential dv/dt changes speed; normal v^{2}/r changes direction.
 M1#physics-u04-03-q1: At the top of a vertical throw, the ball's acceleration is: | 9.8 m s^{-2} downward | Zero | 9.8 m s^{-2} upward | Undefined | Gravity still acts.
@@ -89,6 +119,11 @@ Q: How is acceleration written as a derivative of position? | a = d^{2}r/dt^{2}.
 
 ## Motion in one dimension
 S: Straight-line motion is described by signed position, velocity and acceleration along one axis. With calculus you can get any of x(t), v(t), a(t) from another, and graphs make the relationships visible.
+LV: Year 1 · Application
+O: Use calculus to get x(t), v(t) and a(t) from one another
+O: Calculate displacement and distance from a velocity function that reverses
+O: Use the gradient and area of x–t, v–t and a–t graphs to find v, a, Δx and Δv
+PRE: Acceleration
 H: Calculus links
 E: v = dx/dt, a = dv/dt; x = x_{0} + ∫v dt, v = v_{0} + ∫a dt
 E: a = v dv/dx :: useful when acceleration depends on position
@@ -101,6 +136,11 @@ X: v(t) = 6 − 2t m s^{-1} from t = 0 to 5 s. Find the displacement and distanc
 > Reverses at t = 3 s (x = 9 m), then back to 5 m: distance = 9 + 4 = 13 m
 D: phys-u04-displacement-distance
 !: Area under the time axis on a v–t graph is negative displacement; add magnitudes only when you want distance.
+T: Signed area | Area under a v–t graph counting regions below the time axis as negative, giving displacement.
+T: Reverses | An object reverses where its v–t graph crosses zero.
+SUM: Straight-line motion is described by signed position, velocity and acceleration along one axis.
+SUM: Displacement is the signed area; distance is the total unsigned area.
+SUM: a = v dv/dx is useful when acceleration depends on position.
 Q: When is a = v dv/dx useful? | When acceleration is given as a function of position rather than time.
 Q: How do you find when an object reverses direction? | Find when v = 0 (and changes sign).
 M1#physics-u04-04-q1: The area under an acceleration–time graph gives: | Change in velocity | Displacement | Speed | Jerk | ∫a dt = Δv.
@@ -118,6 +158,11 @@ Q: What common mistake happens when finding distance from a v-t graph? | Adding 
 
 ## Motion in two and three dimensions
 S: In two and three dimensions position, velocity and acceleration are vectors. The key insight is that perpendicular components evolve independently, so a 2D problem is two 1D problems linked by time.
+LV: Year 1 · Application
+O: Explain why perpendicular components evolve independently
+O: Calculate velocity and acceleration vectors from a position vector r(t)
+O: Describe projectile, uniform circular and helical motion as vector kinematics
+PRE: Motion in one dimension
 H: Vector kinematics
 E: r(t) = x(t)i + y(t)j + z(t)k; v = dr/dt; a = dv/dt
 - Each component obeys its own 1D equations; they share the same t.
@@ -132,6 +177,11 @@ X: r(t) = (3t, 4t − 5t^{2}) m. Find v and a at t = 1 s.
 !: You can't add speeds in different directions as numbers; add velocity vectors component by component.
 P: **Investigate with the lab.** Watch the velocity arrows during a drag-free flight: the horizontal part stays constant while the vertical part changes steadily. Then compare a throw on Earth with the same throw on the Moon.
 IX: projectile
+T: Trajectory | The path of an object; velocity is always tangent to it.
+T: Components | Perpendicular parts of a vector that each obey their own 1D equations and share the same t.
+SUM: In two and three dimensions position, velocity and acceleration are vectors.
+SUM: A 2D problem is two 1D problems linked by time.
+SUM: Add velocity vectors component by component, not speeds as numbers.
 Q: Why can perpendicular components of motion be treated separately? | They obey independent equations of motion linked only by time.
 Q: Which way does acceleration point on a curved path at constant speed? | Towards the centre of curvature, perpendicular to the velocity.
 M1#physics-u04-05-q1: r(t) = (2t^{2}, 3t). What is the acceleration? | (4, 0) | (4t, 3) | (2, 3) | (0, 0) | Differentiate twice.
@@ -150,6 +200,11 @@ Q: What happens to the horizontal and vertical velocity of a drag-free projectil
 
 ## Kinematic equations
 S: For constant acceleration, five quantities (s, u, v, a, t) are linked by the suvat equations. Each equation leaves out one quantity, so pick the one missing the variable you neither know nor need.
+LV: Year 1 · Application
+O: Choose the suvat equation that leaves out the unneeded quantity
+O: Calculate stopping distances and times for constant acceleration
+O: Derive the suvat equations by integrating constant acceleration
+PRE: Motion in one dimension
 H: The equations
 E: v = u + at :: no s
 E: s = ut + ½at^{2} :: no v
@@ -169,6 +224,11 @@ P: From a = constant, integrate: v = u + at; integrate again: s = ut + ½at^{2}.
 !: Don't use suvat for non-constant acceleration (drag, springs): use calculus or energy instead.
 P: **Investigate with the lab.** With air resistance off, launch horizontally from a height and time the flight. Check the time against h = ½gt² for the vertical motion alone.
 IX: projectile
+T: suvat | The five equations linking s, u, v, a and t for constant acceleration.
+T: Constant acceleration | The condition under which the suvat equations are valid.
+SUM: Each suvat equation leaves out one of the five quantities.
+SUM: Give every vector quantity a sign after choosing a positive direction.
+SUM: Don't use suvat for non-constant acceleration such as drag or springs.
 Q: Which suvat equation has no time? | v^{2} = u^{2} + 2as.
 Q: When are the suvat equations valid? | Only for constant acceleration.
 M1#physics-u04-06-q1: A stone dropped from rest falls for 3.0 s (g = 9.8). How far? | 44 m | 29 m | 88 m | 15 m | s = ½ × 9.8 × 9.
@@ -187,6 +247,12 @@ Q: What should be used instead of suvat for drag or springs? | Calculus or energ
 
 ## Projectile motion
 S: A projectile moves under gravity alone: constant velocity horizontally and constant acceleration g vertically. The path is a parabola, and range, height and time of flight all follow from separating the components.
+LV: Year 1 · Application
+O: Calculate the range, maximum height and time of flight of a projectile
+O: Explain why the horizontal velocity stays constant without drag
+O: Describe how air resistance changes range, height and the optimum angle
+PRE: Kinematic equations
+PRE: Motion in two and three dimensions
 H: Results (launch speed u at angle θ, level ground, no drag)
 E: x = u cos θ t; y = u sin θ t − ½gt^{2}
 E: T = 2u sin θ/g :: time of flight
@@ -204,6 +270,11 @@ D: phys-u04-projectile-path
 !: The horizontal velocity doesn't change during flight (no drag); only the vertical component is affected by g.
 P: **Investigate with the lab.** Turn air resistance off and launch at several angles at the same speed. Find the angle that gives the greatest range, then check that 30° and 60° land in the same place.
 IX: projectile
+T: Projectile | An object moving under gravity alone: constant horizontal velocity and constant vertical acceleration g.
+T: Range | R = u^{2}sin 2θ/g on level ground without drag, maximum at 45°.
+SUM: A projectile's path is a parabola.
+SUM: Complementary angles such as 30° and 60° give the same range.
+SUM: Drag lowers the optimum angle below 45°.
 Q: What angle gives maximum range on level ground (no drag)? | 45°.
 Q: What is the velocity at the top of the trajectory? | Horizontal, equal to u cos θ.
 M1#physics-u04-07-q1: A ball rolls off a 1.25 m high table at 2.0 m s^{-1} (g = 10). How far from the table does it land? | 1.0 m | 0.5 m | 2.0 m | 2.5 m | Fall time 0.5 s; 2.0 × 0.5 = 1.0 m.
@@ -223,6 +294,11 @@ Q: Does gravity change a projectile's horizontal velocity? | No. Without drag, o
 
 ## Relative motion
 S: Velocities are measured relative to a frame. The velocity of A relative to C equals A relative to B plus B relative to C, the Galilean addition rule, valid when speeds are much less than c.
+LV: Year 1 · Application
+O: Apply the Galilean addition rule for relative velocities
+O: Calculate the time to cross a river and the drift downstream when aiming straight across
+O: State when Galilean addition fails
+PRE: Motion in two and three dimensions
 H: The rule
 E: v_{AC} = v_{AB} + v_{BC}; v_{AB} = −v_{BA}
 - Relative velocity of A seen from B: v_{A} − v_{B}.
@@ -236,6 +312,11 @@ X: A swimmer (1.5 m s^{-1} in still water) crosses a 60 m river flowing at 0.9 m
 > Drift = 0.9 × 40 = 36 m downstream
 D: phys-u04-swimmer-river
 !: Galilean addition fails near c: no object can be seen moving faster than light. Use relativistic velocity addition there.
+T: Relative velocity | The velocity of A seen from B, v_{A} − v_{B}.
+T: Galilean addition | v_{AC} = v_{AB} + v_{BC}, valid when speeds are much less than c.
+SUM: Velocities are measured relative to a frame.
+SUM: Accelerations are the same in all frames moving at constant velocity relative to each other.
+SUM: Near c, relativistic velocity addition replaces Galilean addition.
 Q: State the Galilean velocity addition rule. | v_{AC} = v_{AB} + v_{BC}.
 Q: To cross a river in the shortest time, which way should you aim? | Straight across (perpendicular to the bank).
 M1#physics-u04-08-q1: Two cars approach each other at 20 and 30 m s^{-1}. Their relative speed is: | 50 m s^{-1} | 10 m s^{-1} | 25 m s^{-1} | 600 m s^{-1} | Opposite directions add.
@@ -253,6 +334,11 @@ Q: Why does Galilean addition fail near c? | No object can be seen moving faster
 
 ## Reference frames
 S: A reference frame is a viewpoint with its own clocks and rulers from which motion is measured. Choosing a convenient frame (the centre of mass, a moving train, a rotating Earth) can make a problem far simpler, as long as you account correctly for the frame's own motion.
+LV: Year 1 · Foundation
+O: Distinguish inertial, non-inertial, centre-of-mass and lab frames
+O: Use the centre-of-mass frame to analyse an elastic collision
+O: Explain Galilean relativity
+PRE: Relative motion
 H: Kinds of frame
 - **Inertial**: not accelerating; Newton's first law holds.
 - **Non-inertial**: accelerating or rotating; fictitious forces appear.
@@ -266,6 +352,11 @@ X: In the centre-of-mass frame, analyse a 2 kg ball at 3 m s^{-1} hitting a stat
 > In the CM frame the balls approach at +1 and −2 m s^{-1}; in an elastic collision they simply reverse
 > Back in the lab: v_{1} = 2 − 1 = 1 m s^{-1}, v_{2} = 2 + 2 = 4 m s^{-1}
 !: Energies are frame-dependent (kinetic energy differs between frames), but energy conservation holds in each inertial frame.
+T: Inertial | A frame that is not accelerating, where Newton's first law holds.
+T: Centre-of-mass frame | The frame in which total momentum is zero; natural for collisions.
+SUM: Choosing a convenient frame can make a problem far simpler.
+SUM: The laws of mechanics are the same in all inertial frames.
+SUM: Kinetic energy is frame-dependent, but energy conservation holds in each inertial frame.
 Q: What is the Galilean principle of relativity? | The laws of mechanics are the same in every inertial frame.
 Q: Why is the centre-of-mass frame useful for collisions? | Total momentum is zero there, so the analysis is symmetric and simple.
 M1#physics-u04-09-q1: Which quantity is the same in all inertial frames (Galilean)? | Acceleration | Velocity | Kinetic energy | Momentum | Constant relative velocity doesn't change acceleration.
@@ -283,6 +374,11 @@ Q: Is kinetic energy the same in all frames? | No, it is frame-dependent, but en
 
 ## Newton's laws of motion
 S: Newton's three laws connect force and motion. They define what force does (changes momentum), give a quantitative rule (F = dp/dt), and insist forces come in equal and opposite pairs between objects.
+LV: Year 1 · Foundation
+O: State Newton's three laws of motion
+O: Apply ΣF = ma to find the acceleration of a body
+O: Identify third-law pairs and explain why they never cancel on one body
+PRE: Reference frames
 H: The laws
 - **First**: an object stays at rest or moves with constant velocity unless a net external force acts. (Defines inertial frames.)
 - **Second**: F_{net} = dp/dt = ma for constant mass.
@@ -297,6 +393,11 @@ X: A 2.0 kg block is pulled by a 10 N horizontal force on a surface with 4.0 N o
 > a = 6/2 = 3.0 m s^{-2}
 D: phys-u04-second-law-block
 !: Third-law pairs act on different bodies, so they never cancel each other in one body's free-body diagram. Weight and the normal force on a book are not a third-law pair.
+T: Net external force | The vector sum of forces from outside an object, which changes its momentum.
+T: Third-law pair | Equal and opposite forces of the same type that two bodies exert on each other.
+SUM: Force changes momentum: F_{net} = dp/dt = ma for constant mass.
+SUM: Isolate one body, draw all forces on it and write ΣF = ma per axis.
+SUM: Weight and the normal force on a book are not a third-law pair.
 Q: State Newton's second law in terms of momentum. | The net force equals the rate of change of momentum, F = dp/dt.
 Q: What is the third-law partner of the Earth's gravitational pull on you? | Your gravitational pull on the Earth.
 M1#physics-u04-10-q1: A 1000 kg car accelerates at 2 m s^{-2}. The net force is: | 2000 N | 500 N | 1000 N | 4000 N | F = ma.
@@ -314,6 +415,11 @@ Q: Are weight and the normal force on a book a third-law pair? | No. Both act on
 
 ## Inertial and non-inertial frames
 S: Newton's laws hold as written only in inertial frames. In an accelerating or rotating frame, objects seem to accelerate with no force acting, so you must add fictitious (inertial) forces to use F = ma.
+LV: Year 1 · Application
+O: Explain why fictitious forces are needed in accelerating or rotating frames
+O: Calculate the apparent weight in an accelerating lift
+O: Describe Coriolis and centrifugal effects on the Earth
+PRE: Newton's laws of motion
 H: Fictitious forces
 E: F_{fict} = −mA :: in a frame accelerating at A
 E: centrifugal: mω^{2}r outward; Coriolis: −2mω × v′ :: in a frame rotating at ω
@@ -328,6 +434,11 @@ X: A 60 kg person stands on scales in a lift accelerating upward at 2.0 m s^{-2}
 > In the lift's frame: an extra downward fictitious force of 120 N
 D: phys-u04-lift-scales
 !: In an inertial frame, "centrifugal force" doesn't exist: an object in circular motion is pulled inward and has no outward force acting on it.
+T: Fictitious forces | Inertial forces added in accelerating or rotating frames; they have no third-law partner.
+T: Coriolis | The fictitious force −2mω × v′ in a rotating frame, which deflects winds and shells.
+SUM: Newton's laws hold as written only in inertial frames.
+SUM: Fictitious forces are proportional to mass, which hints at the equivalence principle.
+SUM: In an inertial frame, centrifugal force doesn't exist.
 Q: What is a fictitious force? | An apparent force needed to apply Newton's laws in a non-inertial frame; it has no physical source or reaction partner.
 Q: What do scales read in a freely falling lift? | Zero (apparent weightlessness).
 M1#physics-u04-11-q1: In a lift accelerating downward at g/2, your apparent weight is: | mg/2 | mg | 3mg/2 | 0 | R = m(g − a).
@@ -345,6 +456,11 @@ Q: What is the Coriolis force in a rotating frame? | −2mω × v′, acting on 
 
 ## Free-body diagrams
 S: A free-body diagram shows one object, isolated, with every external force acting on it drawn as an arrow from its point of action. It's the essential first step in any force problem.
+LV: Year 1 · Foundation
+O: Draw a free-body diagram showing every external force on an isolated body
+O: Identify the physical source of each force
+O: Explain why centripetal force and ma are not drawn as extra forces
+PRE: Newton's laws of motion
 H: How to draw one
 - Isolate the body; draw it as a box or dot (or to shape if torques matter).
 - Add every force from contact (normal, friction, tension, drag, push) and from fields (weight, electric, magnetic).
@@ -360,6 +476,11 @@ X: A box is pushed up a rough slope by a horizontal force P. List the forces.
 > Resolve along and perpendicular to the slope: N = mg cos θ + P sin θ
 D: phys-fbd-slope
 !: "Centripetal force" isn't an extra force to draw; it's the net inward force supplied by real forces (tension, gravity, friction).
+T: Free-body diagram | A diagram of one isolated object with every external force on it drawn as an arrow.
+T: Equilibrium | When the forces on a body balance, so the arrows form a closed polygon.
+SUM: A free-body diagram is the essential first step in any force problem.
+SUM: Each force must have a physical source, from contact or from fields.
+SUM: Don't include forces the body exerts on others.
 Q: What forces go on a free-body diagram? | All external forces acting on the chosen body, and nothing else.
 Q: Why is "ma" never drawn as a force? | It's the result of the net force, not a separate force.
 M1#physics-u04-12-q1: A ball hangs from a string at rest. Its free-body diagram has: | Weight and tension | Weight, tension and the ball's pull on the string | Tension only | Weight only | Only forces on the ball.
@@ -377,6 +498,11 @@ Q: Should centripetal force be drawn as a separate force? | No. It is the net in
 
 ## Normal force and tension
 S: The normal force is the perpendicular push a surface exerts to stop objects passing through it; tension is the pull transmitted along a rope or string. Both are "constraint" forces: they take whatever value the motion requires.
+LV: Year 1 · Application
+O: Describe the normal force and tension as constraint forces
+O: Calculate the acceleration and tension in an Atwood machine
+O: Explain when contact is lost or a string goes slack
+PRE: Free-body diagrams
 H: Normal force
 - Perpendicular to the contact surface; can only push.
 - Not always mg: on a slope N = mg cos θ; in an accelerating lift N = m(g + a); pulling up on a box reduces it.
@@ -390,6 +516,12 @@ X: Two masses, 3.0 kg and 2.0 kg, hang over a frictionless pulley (Atwood machin
 > T = 2m_{1}m_{2}g/(m_{1} + m_{2}) = 2 × 6 × 9.8/5 = 23.5 N
 D: phys-u04-atwood-light-mass
 !: Ropes can't push; if a calculation gives negative tension, the string has gone slack and the model changes.
+T: Normal force | The perpendicular push a surface exerts to stop objects passing through it; it can only push.
+T: Tension | The pull transmitted along a rope or string.
+T: Atwood machine | Two masses hanging over a frictionless pulley.
+SUM: Constraint forces take whatever value the motion requires.
+SUM: The normal force is not always mg; on a slope N = mg cos θ.
+SUM: Ropes can't push: negative tension means the string has gone slack.
 Q: What is the normal force on a block on a slope of angle θ? | mg cos θ (if no other forces have perpendicular components).
 Q: When does a car lose contact going over a hump of radius r? | When v^{2}/r ≥ g, so N would have to be negative.
 M1#physics-u04-13-q1: A 5 kg mass hangs from a rope in a lift accelerating up at 2 m s^{-2} (g = 10). Tension? | 60 N | 50 N | 40 N | 10 N | T = m(g + a).
@@ -407,6 +539,11 @@ Q: What does a negative tension in a calculation mean? | The string has gone sla
 
 ## Friction and drag
 S: Friction opposes relative sliding between surfaces; drag opposes motion through a fluid. Friction is roughly independent of speed and contact area, while drag grows with speed.
+LV: Year 1 · Application
+O: Distinguish static and kinetic friction
+O: Calculate the force needed to start and keep a box moving
+O: Compare linear and quadratic drag and use the Reynolds number to decide which applies
+PRE: Normal force and tension
 H: Friction
 E: f_{s} ≤ μ_{s}N :: static friction: as large as needed, up to a maximum
 E: f_{k} = μ_{k}N :: kinetic friction, usually μ_{k} < μ_{s}
@@ -424,6 +561,12 @@ D: phys-u04-friction-graph
 !: Static friction isn't always μ_{s}N; that's only its maximum. On a stationary box pushed with 30 N, static friction is exactly 30 N.
 P: **Investigate with the lab.** Switch air resistance on and off for the same launch and compare the paths. Then find the best angle with drag, which is below 45°.
 IX: projectile
+T: Static friction | Friction as large as needed to stop sliding, up to a maximum of μ_{s}N.
+T: Kinetic friction | Friction during sliding, f_{k} = μ_{k}N, usually with μ_{k} < μ_{s}.
+T: Drag | A force opposing motion through a fluid that grows with speed.
+SUM: Friction opposes relative sliding and is roughly independent of speed and contact area.
+SUM: Drag is ≈ bv at low speed and ½ρC_{d}Av^{2} for most everyday objects.
+SUM: Static friction isn't always μ_{s}N; that's only its maximum.
 Q: Why does ABS braking stop cars faster? | Wheels keep rolling, using static friction (higher than kinetic) instead of skidding.
 Q: How does high-speed drag depend on speed? | It's proportional to v^{2}.
 M1#physics-u04-14-q1: A 10 kg block is pushed with 20 N; μ_{s} = 0.5 (g = 10). The friction force is: | 20 N | 50 N | 0 | 30 N | Static friction matches the push until it exceeds 50 N.
@@ -442,6 +585,11 @@ Q: A stationary box is pushed with 30 N and doesn't move. What is the static fri
 
 ## Inclined planes
 S: On a slope, resolve forces parallel and perpendicular to the surface. Gravity's component down the slope, mg sin θ, drives motion; its perpendicular component, mg cos θ, sets the normal force and therefore friction.
+LV: Year 1 · Application
+O: Calculate the components of gravity, mg sin θ and mg cos θ, parallel and perpendicular to a slope
+O: Calculate acceleration and speed of a block sliding with friction
+O: Determine μ_{s} = tan θ_{c} from the angle at which the block just slips
+PRE: Friction and drag
 H: Key results
 E: a = g sin θ :: frictionless slope
 E: a = g(sin θ − μ_{k} cos θ) :: sliding down with friction
@@ -454,6 +602,11 @@ D: phys-u04-slope-forces
 H: Measuring μ
 P: Tilt the slope until the block just slips: μ_{s} = tan θ_{c}. Then find the angle at which it slides at constant speed once started: μ_{k} = tan θ.
 !: The normal force on a slope isn't mg; it's mg cos θ (plus any other perpendicular forces).
+T: Slope | An inclined surface on which gravity has components mg sin θ along it and mg cos θ perpendicular.
+T: Slip | A block starts to slip when tan θ = μ_{s}.
+SUM: Gravity's component mg sin θ drives motion down a slope.
+SUM: The perpendicular component mg cos θ sets the normal force and therefore friction.
+SUM: On a frictionless slope a = g sin θ.
 Q: What component of weight acts down a slope? | mg sin θ.
 Q: How can you measure μ_{s} with a tilting ramp? | Increase the angle until the block just slips; μ_{s} = tan θ.
 M1#physics-u04-15-q1: A block is at rest on a 20° slope. What is the friction force for m = 5 kg (g = 10)? | 17 N | 47 N | 50 N | 0 | mg sin 20° = 50 × 0.342.
@@ -471,6 +624,11 @@ Q: What common mistake is made with the normal force on a slope? | Taking it as 
 
 ## Circular motion
 S: An object moving in a circle constantly changes direction, so it accelerates towards the centre even at constant speed. Angular quantities describe the motion neatly, and a net inward force is needed to sustain it.
+LV: Year 1 · Application
+O: Use angular velocity, period and frequency to describe circular motion
+O: Calculate the minimum speed at the top of a vertical circle
+O: Apply energy conservation to relate speeds at the top and bottom of a loop
+PRE: Acceleration
 H: Quantities
 E: ω = dθ/dt = 2π/T = 2πf :: angular velocity
 E: v = ωr :: linear speed
@@ -486,6 +644,11 @@ X: A 0.2 kg ball whirls on a 0.5 m string in a vertical circle. What is the mini
 > v_{bottom}^{2} = 4.9 + 19.6 = 24.5; T = mg + mv^{2}/r = 1.96 + 9.8 = 11.8 N
 D: phys-u04-vertical-circle-bottom
 !: Circular motion at constant speed is still accelerated motion; there must be a net force.
+T: Angular velocity | ω = dθ/dt = 2π/T = 2πf.
+T: Centripetal acceleration | a = v^{2}/r = ω^{2}r, directed towards the centre.
+SUM: An object moving in a circle accelerates towards the centre even at constant speed.
+SUM: The minimum speed at the top of a loop to stay in contact is √(gr).
+SUM: Circular motion at constant speed still needs a net force.
 Q: What is the minimum speed at the top of a vertical circle of radius r? | √(gr).
 Q: How are v and ω related? | v = ωr.
 M1#physics-u04-16-q1: A wheel turns at 600 rpm. Its angular velocity is: | 63 rad s^{-1} | 10 rad s^{-1} | 600 rad s^{-1} | 3770 rad s^{-1} | 10 rev/s × 2π.
@@ -503,6 +666,11 @@ Q: Does circular motion at constant speed need a net force? | Yes, because it is
 
 ## Centripetal acceleration and force
 S: Centripetal means "centre-seeking": the acceleration v^{2}/r towards the centre of a circular path, and the net force mv^{2}/r that causes it. That force is always provided by real forces: tension, gravity, friction, normal force, magnetism.
+LV: Year 1 · Application
+O: Derive a = v^{2}/r from the turning velocity vector
+O: Identify the real forces that provide the centripetal force in examples
+O: Calculate the speed for a banked curve with no friction
+PRE: Circular motion
 H: Derivation
 P: In time Δt the velocity vector turns through Δθ = vΔt/r, so |Δv| = vΔθ = v^{2}Δt/r, pointing towards the centre. Dividing by Δt gives a = v^{2}/r.
 E: F_{c} = mv^{2}/r = mω^{2}r
@@ -516,6 +684,11 @@ X: At what speed does a 15° banked curve of radius 100 m need no friction?
 > v = √(rg tan θ) = √(100 × 9.8 × 0.268) = 16 m s^{-1} (58 km h^{-1})
 D: phys-u04-banked-curve
 !: Don't add mv^{2}/r as an extra force on the free-body diagram; set the sum of real inward forces equal to mv^{2}/r.
+T: Centripetal | Centre-seeking: the acceleration v^{2}/r and net force mv^{2}/r towards the centre of a circular path.
+T: Banked track | A tilted curve where, with no friction, tan θ = v^{2}/(rg).
+SUM: The centripetal force is always provided by real forces such as tension, gravity or friction.
+SUM: On a flat bend friction supplies it; for a satellite, gravity; for a conical pendulum, the horizontal component of tension.
+SUM: Don't add mv^{2}/r as an extra force on the free-body diagram.
 Q: What provides the centripetal force for a satellite? | Gravity.
 Q: What is the design speed of a frictionless banked curve? | v = √(rg tan θ).
 M1#physics-u04-17-q1: A 1000 kg car takes a 50 m radius bend at 10 m s^{-1}. The friction needed is: | 2000 N | 200 N | 500 N | 20 000 N | mv^{2}/r = 1000 × 100/50.
@@ -533,6 +706,11 @@ Q: How should mv^{2}/r be used in a force problem? | Set the sum of the real inw
 
 ## Work and energy
 S: Work is energy transferred by a force acting through a displacement. The work–energy theorem says the net work on an object equals its change in kinetic energy, which often solves problems without needing the time.
+LV: Year 1 · Foundation
+O: Calculate work done by a constant force and by a varying force
+O: Apply the work–energy theorem to find a change in kinetic energy
+O: Explain why centripetal force does no work
+PRE: Newton's laws of motion
 H: Definitions
 E: W = F·s = Fs cos θ :: constant force
 E: W = ∫F·dr :: varying force: area under F–x graph
@@ -544,6 +722,11 @@ P: Energy is conserved and comes in many stores (kinetic, gravitational, elastic
 X: A 1500 kg car accelerates from 10 to 20 m s^{-1}. How much net work is done?
 > ΔKE = ½ × 1500 × (400 − 100) = 225 kJ
 !: Holding a heavy bag still does no mechanical work on it (no displacement), even though your muscles use chemical energy.
+T: Work | Energy transferred by a force acting through a displacement, W = Fs cos θ.
+T: Work–energy theorem | The net work on an object equals its change in kinetic energy.
+SUM: Work is energy transferred by a force acting through a displacement.
+SUM: Work is positive along the motion, negative against it and zero when perpendicular.
+SUM: Work and heating are the two ways energy moves between systems.
 Q: Why does a centripetal force do no work? | It is perpendicular to the velocity at every instant.
 Q: State the work–energy theorem. | The net work done on an object equals its change in kinetic energy.
 M1#physics-u04-18-q1: A 50 N force pulls a sledge 10 m at 60° to the ground. Work done: | 250 J | 500 J | 433 J | 0 | 50 × 10 × cos 60°.
@@ -561,6 +744,11 @@ Q: Why is the work-energy theorem useful? | It often solves problems without nee
 
 ## Kinetic and potential energy
 S: Kinetic energy is energy of motion; potential energy is energy stored by position or configuration in a field or a deformed body. Converting between them, with total energy conserved, is behind falling, swinging, bouncing and orbiting.
+LV: Year 1 · Application
+O: Calculate kinetic, gravitational and elastic potential energy
+O: Use energy conservation to find the speed of a falling object
+O: Interpret a potential energy curve, its equilibria and turning points
+PRE: Work and energy
 H: Formulas
 E: KE = ½mv^{2} = p^{2}/(2m)
 E: ΔU = mgΔh :: near Earth's surface
@@ -574,6 +762,12 @@ X: A 0.5 kg ball is dropped from 20 m. Find its speed just before landing (no dr
 > mgh = ½mv^{2} ⇒ v = √(2gh) = √392 = 19.8 m s^{-1}
 D: phys-u04-energy-exchange
 !: Only changes in potential energy matter; the zero point is a free choice, but use the same one throughout a problem.
+T: Kinetic energy | Energy of motion, ½mv^{2} = p^{2}/(2m).
+T: Potential energy | Energy stored by position or configuration in a field or a deformed body.
+T: Turning points | Positions where U = E, bounding the region a particle can reach.
+SUM: Converting between kinetic and potential energy, with total energy conserved, is behind falling, swinging and orbiting.
+SUM: Force is F = −dU/dx; minima of U are stable and maxima unstable.
+SUM: Only changes in potential energy matter, so use the same zero throughout.
 Q: How is force related to the potential energy curve? | F = −dU/dx: force points downhill on the U(x) curve.
 Q: What is the elastic energy stored in a spring stretched by x? | ½kx^{2}.
 M1#physics-u04-19-q1: Doubling a car's speed multiplies its kinetic energy by: | 4 | 2 | √2 | 8 | ∝ v^{2}.
@@ -591,6 +785,11 @@ Q: What is potential energy? | Energy stored by position or configuration in a f
 
 ## Conservative and non-conservative forces
 S: A conservative force does work that depends only on start and end points, so a potential energy can be defined for it. Non-conservative forces like friction depend on the path and turn mechanical energy into thermal energy.
+LV: Year 1 · Application
+O: Distinguish conservative and non-conservative forces using the closed-loop test
+O: Calculate the final speed of a block on a slope with friction using energy
+O: Explain where mechanical energy goes when friction acts
+PRE: Kinetic and potential energy
 H: Tests for conservative forces
 - Work around any closed loop is zero: ∮F·dr = 0.
 - Equivalent: F = −∇U, or ∇ × F = 0.
@@ -603,6 +802,11 @@ X: A 2.0 kg block slides 5.0 m down a 30° slope with friction 4.0 N, starting f
 D: phys-u04-slope-energy
 P: Even friction is conservative at the atomic level; mechanical energy isn't lost, it spreads into many microscopic degrees of freedom (heat) where we can't easily recover it.
 !: Magnetic forces do no work (F ⊥ v) but aren't described by a potential energy in the usual sense; "zero work" and "conservative" are different properties.
+T: Conservative force | A force whose work depends only on start and end points, so a potential energy can be defined.
+T: Non-conservative | Forces like friction and drag whose work depends on the path.
+SUM: Work by a conservative force around any closed loop is zero.
+SUM: Mechanical energy changes only by the work of non-conservative forces.
+SUM: Zero work and conservative are different properties.
 Q: How can you tell if a force is conservative? | The work round any closed path is zero (equivalently its curl is zero).
 Q: Why can't friction have a potential energy? | The work it does depends on the path taken, not just the end points.
 M1#physics-u04-20-q1: Which force is non-conservative? | Air resistance | Gravity | Spring force | Electrostatic force | Drag depends on path and speed.
@@ -620,6 +824,11 @@ Q: Are zero work and conservative the same property? | No. Magnetic forces do no
 
 ## Power and efficiency
 S: Power is the rate of transferring energy or doing work. Efficiency is the fraction of input energy that ends up in the useful form; the rest is "wasted", usually as heat.
+LV: Year 1 · Application
+O: Calculate power as the rate of doing work and as P = F·v
+O: Calculate the efficiency of a device
+O: Explain why efficiency can't exceed 100%
+PRE: Work and energy
 H: Formulas
 E: P = dW/dt = E/t
 E: P = F·v :: power delivered by a force on a moving object
@@ -632,6 +841,11 @@ X: A 1200 kg car climbs a 5% slope at a steady 20 m s^{-1} against 400 N of drag
 H: Limits
 P: No device is 100% efficient for converting heat to work; the Carnot limit 1 − T_{c}/T_{h} applies to heat engines. Electrical and mechanical conversions can approach 100% but never reach it.
 !: Efficiency can't exceed 100%. Heat pumps quoting "300%" use a coefficient of performance, moving heat rather than creating it.
+T: Power | The rate of transferring energy or doing work, P = dW/dt.
+T: Efficiency | The fraction of input energy that ends up in the useful form.
+SUM: Power is the rate of transferring energy; 1 W = 1 J s^{-1}.
+SUM: The Carnot limit 1 − T_{c}/T_{h} applies to heat engines.
+SUM: Heat pumps quoting 300% use a coefficient of performance, moving heat rather than creating it.
 Q: How is the power delivered by a force on a moving object found? | P = F·v.
 Q: What happens to the "wasted" energy in machines? | Mostly it's transferred to thermal energy in the surroundings.
 M1#physics-u04-21-q1: A 60 kg person climbs 3.0 m of stairs in 4.0 s. Power? | 441 W | 45 W | 180 W | 1764 W | mgh/t = 60 × 9.8 × 3/4.
@@ -649,6 +863,11 @@ Q: Can any machine be 100% efficient? | No. Electrical and mechanical conversion
 
 ## Momentum and impulse
 S: Momentum p = mv measures the quantity of motion. A force changes momentum, and the total change is the impulse: force times time. Spreading a collision over a longer time reduces the force: that's how airbags, crumple zones and bent knees work.
+LV: Year 1 · Application
+O: Apply the impulse–momentum theorem to find an average force
+O: Explain how spreading a collision over a longer time reduces the force
+O: Calculate the momentum change when a ball bounces back
+PRE: Newton's laws of motion
 H: Definitions
 E: p = mv
 E: J = ∫F dt = Δp :: impulse–momentum theorem
@@ -662,6 +881,11 @@ D: phys-u04-impulse-time
 !: Bouncing back produces a larger momentum change (and force) than stopping: Δp = m(v_{f} − v_{i}) with signs.
 P: **Investigate with the lab.** Run a sticky collision and read the momentum of each glider before and after. Work out the impulse on each glider: it is the change in its momentum.
 IX: collisions
+T: Momentum | p = mv, the quantity of motion; a vector.
+T: Impulse | J = ∫F dt = Δp, the area under a force–time graph.
+SUM: A force changes momentum, and the total change is the impulse.
+SUM: Airbags, crumple zones and bent knees spread a collision over a longer time.
+SUM: Bouncing back produces a larger momentum change than stopping.
 Q: What is impulse? | The product of force and time (∫F dt), equal to the change in momentum.
 Q: How do crumple zones reduce injury? | They increase the collision time, reducing the average force for the same momentum change.
 M1#physics-u04-22-q1: A 0.1 kg ball hits a wall at 10 m s^{-1} and rebounds at 10 m s^{-1}. Momentum change? | 2 kg m s^{-1} | 0 | 1 kg m s^{-1} | 20 kg m s^{-1} | 0.1 × (10 − (−10)).
@@ -680,6 +904,11 @@ Q: Is momentum a scalar or a vector? | A vector, so direction changes count.
 
 ## Conservation of momentum
 S: If no net external force acts on a system, its total momentum is constant. This follows from Newton's third law (internal forces cancel in pairs) and, more deeply, from the uniformity of space.
+LV: Year 1 · Application
+O: State the conservation of momentum for an isolated system
+O: Calculate the recoil of a rifle when a bullet is fired from rest
+O: Explain why momentum is conserved using Newton's third law and Noether's theorem
+PRE: Momentum and impulse
 H: The law
 E: Σp_{initial} = Σp_{final} :: isolated system
 - Holds in collisions, explosions, recoil, rocket propulsion and particle decays.
@@ -693,6 +922,11 @@ P: Internal forces come in third-law pairs, so their impulses cancel in the tota
 !: Momentum is conserved only for the whole isolated system; the momentum of one part (the bullet alone) certainly changes.
 P: **Investigate with the lab.** Try every challenge, and in each one compare the total momentum before and after. It never changes, whatever the restitution.
 IX: collisions
+T: Isolated system | A system with no net external force, whose total momentum is constant.
+T: Recoil | The backward motion of a rifle or similar as the projectile moves forward.
+SUM: If no net external force acts, total momentum is constant.
+SUM: Internal forces come in third-law pairs, so their impulses cancel.
+SUM: Momentum is conserved only for the whole isolated system.
 Q: When is the total momentum of a system conserved? | When the net external force on it is zero.
 Q: Why does a gun recoil? | Total momentum stays zero, so the gun gains backward momentum equal to the bullet's forward momentum.
 M1#physics-u04-23-q1: A 2 kg cart at 3 m s^{-1} couples to a stationary 4 kg cart. Final speed? | 1 m s^{-1} | 1.5 m s^{-1} | 3 m s^{-1} | 2 m s^{-1} | 6 = 6v.
@@ -711,6 +945,11 @@ Q: What is the total momentum of a system that starts at rest and then explodes?
 
 ## Collisions and explosions
 S: In collisions and explosions, large internal forces act for a short time, so momentum is conserved. Kinetic energy may be conserved (elastic), partly lost (inelastic) or created from stored energy (explosions).
+LV: Year 1 · Application
+O: Distinguish elastic, inelastic, perfectly inelastic collisions and explosions
+O: Calculate fragment speeds in an explosion from rest
+O: Explain why the lighter fragment gets more of the kinetic energy
+PRE: Conservation of momentum
 H: Types
 - **Elastic**: KE conserved (atomic collisions, ideal billiard balls).
 - **Inelastic**: KE not conserved, some converted to heat, sound, deformation.
@@ -726,6 +965,12 @@ D: phys-u04-explosion-momenta
 !: Momentum is conserved in every type of collision; only kinetic energy behaves differently between types.
 P: **Investigate with the lab.** Start both gliders at rest and set off the explosion. Check that total momentum stays zero while kinetic energy appears from nowhere in the lab's bookkeeping.
 IX: collisions
+T: Elastic | A collision in which kinetic energy is conserved.
+T: Perfectly inelastic | A collision where bodies stick together, losing the maximum KE consistent with momentum.
+T: Explosion | Stored energy becomes KE while total momentum stays the same.
+SUM: Momentum is conserved in collisions and explosions because large internal forces act briefly.
+SUM: Kinetic energy may be conserved, partly lost or created from stored energy.
+SUM: In alpha decay the alpha particle carries about 98% of the released energy.
 Q: In an explosion from rest, which fragment gets more kinetic energy? | The lighter one.
 Q: What is a perfectly inelastic collision? | One in which the bodies stick together, losing the maximum kinetic energy.
 M1#physics-u04-24-q1: In which type of collision is KE conserved? | Elastic | Inelastic | Perfectly inelastic | Explosion | By definition.
@@ -744,6 +989,11 @@ Q: Why is momentum conserved in collisions and explosions? | Large internal forc
 
 ## Elastic and inelastic collisions
 S: The coefficient of restitution e measures how bouncy a collision is: e = 1 for elastic, 0 for perfectly inelastic. Combined with momentum conservation it gives final velocities in 1D collisions.
+LV: Year 1 · Application
+O: Determine e for a tennis ball dropped from 2.0 m that rebounds to 1.3 m
+O: Use the 1D elastic collision formulas to find final velocities
+O: Describe the limiting cases of equal, heavy and light masses
+PRE: Collisions and explosions
 H: Coefficient of restitution
 E: e = (v_{2} − v_{1})/(u_{1} − u_{2}) :: separation speed / approach speed
 E: h_{bounce} = e^{2}h_{drop} :: dropped ball on a fixed surface
@@ -760,6 +1010,11 @@ X: A tennis ball dropped from 2.0 m rebounds to 1.3 m. Find e.
 !: The kinetic energy that can be lost in a collision is only the part relative to the centre of mass, ½μ(u_{1} − u_{2})^{2} with μ = m_{1}m_{2}/(m_{1} + m_{2}); the centre-of-mass motion must carry on.
 P: **Investigate with the lab.** Set restitution to 1, then to 0, with the same starting velocities. Compare the kinetic energy after each collision with the energy before.
 IX: collisions
+T: Coefficient of restitution | e = separation speed / approach speed; 1 for elastic, 0 for perfectly inelastic.
+T: Glancing collisions | Off-centre collisions; equal masses in an elastic one move off at 90°.
+SUM: Combined with momentum conservation, e gives final velocities in 1D collisions.
+SUM: Equal masses with the target at rest swap velocities.
+SUM: Only the KE relative to the centre of mass can be lost in a collision.
 Q: What is the coefficient of restitution? | The ratio of relative speed of separation to relative speed of approach.
 Q: What happens when equal masses collide elastically, one at rest? | They exchange velocities.
 M1#physics-u04-25-q1: A ball with e = 0.5 is dropped from 4 m. It rebounds to: | 1 m | 2 m | 0.5 m | 3 m | h = e^{2} × 4.
@@ -778,6 +1033,11 @@ Q: What is the most kinetic energy a collision can lose? | Only the part relativ
 
 ## Centre of mass
 S: The centre of mass is the mass-weighted average position of a system. It moves as if all the mass were concentrated there and all external forces acted on it, whatever happens internally.
+LV: Year 1 · Application
+O: Calculate the centre of mass of a system of point masses
+O: Explain why the centre of mass moves as if all external forces acted there
+O: Relate the stability of an object to its centre of mass and base
+PRE: Conservation of momentum
 H: Definition
 E: R = Σm_{i}r_{i}/M or R = (1/M)∫r dm
 E: MA_{cm} = ΣF_{ext}
@@ -791,6 +1051,11 @@ X: Find the CM of a 2 kg mass at x = 0 and a 3 kg mass at x = 5 m.
 !: The centre of mass of a fragmenting projectile keeps following the original parabola, until a fragment hits the ground.
 P: **Investigate with the lab.** Watch the centre-of-mass marker during an explosion and a sticky collision. However the gliders move, the centre of mass carries on at constant velocity.
 IX: collisions
+T: Centre of mass | The mass-weighted average position of a system.
+T: Centre of gravity | The point where weight acts; equal to the CM in a uniform gravitational field.
+SUM: The centre of mass moves as if all the mass were concentrated there.
+SUM: The CM can lie outside the material, as in a ring.
+SUM: An object is stable if a vertical line through its CM falls inside the base.
 Q: How does the centre of mass of a system move? | As if all the mass were there and all external forces acted there.
 Q: When is an object resting on a base stable? | When the vertical line through its centre of mass passes within its base.
 M1#physics-u04-26-q1: A uniform 4 m plank has a 20 kg child at one end; the plank is 10 kg. CM from that end? | 0.67 m | 2 m | 1 m | 1.33 m | (20 × 0 + 10 × 2)/30.
@@ -809,6 +1074,11 @@ Q: How does the centre of mass move during an explosion or sticky collision with
 
 ## Systems of particles
 S: Treating many particles as a system, internal forces cancel in pairs, so the system's total momentum responds only to external forces. Energy and angular momentum can be split into motion of the centre of mass plus motion relative to it.
+LV: Year 1 · Application
+O: Explain why internal forces cannot change total momentum
+O: Show that kinetic energy is KE of the CM plus KE relative to the CM
+O: Use the reduced mass to turn a two-body problem into one body
+PRE: Centre of mass
 H: Key results
 E: P = Σp_{i} = MV_{cm}; dP/dt = F_{ext}
 E: KE = ½MV_{cm}^{2} + Σ½m_{i}v_{i}′^{2} :: KE of CM + KE relative to CM
@@ -821,6 +1091,11 @@ X: Two skaters (60 kg and 40 kg) push apart from rest; the lighter moves at 3 m 
 H: Two-body problems
 P: Earth and Moon orbit their common CM (about 4700 km from Earth's centre, inside the Earth). Exoplanets are found from the wobble of their star around the system's CM.
 !: Kinetic energy isn't just ½MV_{cm}^{2}; the internal part (rotation, vibration, relative motion) can be most of it.
+T: Reduced mass | μ = m_{1}m_{2}/(m_{1} + m_{2}), turning a two-body problem into one body.
+T: Internal forces | Forces between parts of a system, which cancel in pairs.
+SUM: A system's total momentum responds only to external forces.
+SUM: Kinetic energy is KE of the CM plus KE relative to the CM.
+SUM: Exoplanets are found from the wobble of their star around the system's CM.
 Q: What is the reduced mass of two bodies? | μ = m_{1}m_{2}/(m_{1} + m_{2}).
 Q: Can internal forces change a system's total momentum? | No, only external forces can.
 M1#physics-u04-27-q1: A system's internal forces can change its: | Kinetic energy | Total momentum | Centre-of-mass velocity | Total mass | Explosions create KE without changing P.
@@ -838,6 +1113,11 @@ Q: Why isn't a system's KE just ½MV_{cm}^{2}? | The internal part, such as rota
 
 ## Variable-mass systems
 S: When a system gains or loses mass, as rockets, conveyor belts and raindrops do, F = ma isn't enough. Apply momentum conservation to everything including the mass being added or ejected.
+LV: Year 1 · Application
+O: Apply momentum conservation to systems that gain or lose mass
+O: Use the Tsiolkovsky rocket equation to find Δv
+O: Explain why rockets are mostly fuel and use stages
+PRE: Systems of particles
 H: The rocket equation
 E: M dv/dt = u dm/dt (thrust = u × mass flow rate) :: u = exhaust speed relative to the rocket
 E: Δv = u ln(m_{0}/m_{f}) :: Tsiolkovsky rocket equation
@@ -850,6 +1130,11 @@ X: A rocket with u = 3000 m s^{-1} burns from 100 t to 25 t. Find Δv (no gravit
 > Δv = 3000 ln 4 = 4160 m s^{-1}
 D: phys-u04-rocket-equation
 !: F = d(mv)/dt = m dv/dt + v dm/dt only applies when the added or lost mass is at rest in your frame; in general, use momentum conservation directly.
+T: Thrust | u × mass flow rate, where u is the exhaust speed relative to the rocket.
+T: Tsiolkovsky rocket equation | Δv = u ln(m_{0}/m_{f}).
+SUM: When a system gains or loses mass, F = ma isn't enough.
+SUM: To double Δv you must square the mass ratio.
+SUM: Thrust in space doesn't need anything to push against.
 Q: State the Tsiolkovsky rocket equation. | Δv = u ln(m_{0}/m_{f}).
 Q: What is rocket thrust? | Exhaust speed (relative to the rocket) times mass flow rate.
 M1#physics-u04-28-q1: Rocket exhaust speed 2500 m s^{-1}, mass flow 400 kg s^{-1}. Thrust? | 1.0 MN | 10 kN | 6.25 kN | 100 kN | 2500 × 400.
@@ -867,6 +1152,11 @@ Q: Give two examples of variable-mass systems besides rockets. | A raindrop gath
 
 ## Motion under resistive forces
 S: Real objects move against drag and friction, which depend on speed. Newton's second law then becomes a differential equation, and motion approaches a steady state rather than accelerating forever.
+LV: Year 1 · Application
+O: Solve Newton's second law with linear drag to find v(t), v_{t} and τ
+O: Describe falling and coasting with quadratic drag
+O: Use the Reynolds number to check whether linear drag applies
+PRE: Friction and drag
 H: Linear drag (F = −bv)
 E: m dv/dt = mg − bv ⇒ v = v_{t}(1 − e^{−t/τ}), v_{t} = mg/b, τ = m/b
 - Horizontal motion with linear drag: v = v_{0}e^{−t/τ}, coasting distance v_{0}τ.
@@ -881,6 +1171,11 @@ X: A 10 μm water droplet falls in air (η = 1.8 × 10^{-5} Pa s). Find its term
 !: Assuming linear drag outside its regime can be wildly wrong; check the Reynolds number.
 P: **Investigate with the lab.** Launch with drag on and watch the horizontal velocity fall during the flight. Compare the shape of the path: it is no longer a symmetric parabola.
 IX: projectile
+T: Linear drag | F = −bv, valid at low Reynolds number; Stokes: b = 6πηr.
+T: Quadratic drag | F = −cv^{2}, giving v_{t} = √(mg/c) when falling.
+SUM: With speed-dependent forces, Newton's second law becomes a differential equation.
+SUM: Motion approaches a steady state rather than accelerating forever.
+SUM: Assuming linear drag outside its regime can be wildly wrong.
 Q: What is the time constant for linear drag? | τ = m/b.
 Q: Does a body coasting under quadratic drag ever stop? | Not in finite time in the ideal model; its speed falls as 1/t.
 M1#physics-u04-29-q1: With linear drag, after one time constant a falling object reaches: | 63% of terminal velocity | 37% | 100% | 50% | 1 − 1/e.
@@ -899,6 +1194,11 @@ Q: How should you check whether linear drag is valid? | Check that the Reynolds 
 
 ## Terminal velocity
 S: A falling object accelerates until drag equals its weight; then the net force is zero and it falls at constant terminal velocity. Size, shape, mass and the fluid's density and viscosity set its value.
+LV: Year 1 · Application
+O: Explain why a falling object reaches a constant terminal velocity
+O: Calculate terminal velocity at high Re and with Stokes' law
+O: Describe how Millikan used terminal speeds to find charge
+PRE: Motion under resistive forces
 H: Balance of forces
 E: mg = ½ρC_{d}Av_{t}^{2} ⇒ v_{t} = √(2mg/(ρC_{d}A)) :: high Re
 E: v_{t} = 2r^{2}(ρ_{s} − ρ_{f})g/(9η) :: Stokes (small sphere, low Re, with buoyancy)
@@ -912,6 +1212,11 @@ D: phys-u04-terminal-velocity
 !: At terminal velocity the object still moves; it's the acceleration that's zero.
 P: **Investigate with the lab.** Launch straight down from a height with drag on and watch the vertical speed level off. Compare the terminal speed on Earth and on Jupiter.
 IX: projectile
+T: Terminal velocity | The constant speed reached when drag equals weight, so the net force is zero.
+T: Viscometers | Devices such as falling-ball viscometers that use Stokes' law to measure η.
+SUM: At terminal velocity the net force is zero.
+SUM: Size, shape, mass and the fluid's density and viscosity set its value.
+SUM: At terminal velocity the object still moves; it's the acceleration that's zero.
 Q: What is the condition for terminal velocity? | Drag (plus buoyancy) balances weight, so the net force is zero.
 Q: How did Millikan use terminal velocity? | Stokes' law gave each drop's radius and hence mass from its terminal speed.
 M1#physics-u04-30-q1: At terminal velocity, a skydiver's acceleration is: | Zero | g | g/2 | Increasing | Forces balance.
@@ -930,6 +1235,11 @@ Q: Does an object at terminal velocity stop moving? | No. It still moves; only i
 
 ## Equilibrium and statics
 S: A body is in static equilibrium when it neither translates nor rotates: the net force and net torque on it are both zero. Statics underpins the design of bridges, buildings, cranes and the human skeleton.
+LV: Year 1 · Application
+O: State the conditions for translational and rotational equilibrium
+O: Calculate support forces by taking moments
+O: Distinguish stable, unstable and neutral equilibrium
+PRE: Free-body diagrams
 H: Conditions
 E: ΣF = 0 :: translational equilibrium (each component)
 E: Στ = 0 about any point :: rotational equilibrium
@@ -942,6 +1252,11 @@ X: A 4.0 m uniform beam (200 N) rests on supports at its ends. A 600 N person st
 > Moments about left: R_{R} × 4 = 600 × 1 + 200 × 2 ⇒ R_{R} = 250 N
 > R_{L} = 800 − 250 = 550 N
 !: Zero net force isn't enough: a couple (two equal, opposite, offset forces) has zero net force but makes things rotate.
+T: Static equilibrium | When a body neither translates nor rotates: net force and net torque are both zero.
+T: Couple | Two equal, opposite, offset forces with zero net force that make things rotate.
+SUM: Static equilibrium needs zero net force and zero net torque.
+SUM: Take moments about the point where unknown forces act to eliminate them.
+SUM: Three non-parallel forces in equilibrium must meet at a point.
 Q: What are the two conditions for static equilibrium? | Zero net force and zero net torque.
 Q: Why take moments about an unknown force's point of action? | Its moment is zero there, eliminating it from the equation.
 M1#physics-u04-31-q1: A uniform 2 m seesaw pivoted at its centre has a 30 kg child 0.8 m from the pivot. Where must a 40 kg child sit? | 0.6 m on the other side | 0.8 m | 1.07 m | 0.4 m | 30 × 0.8 = 40 × d.
@@ -959,6 +1274,11 @@ Q: Give two applications of statics. | Bridges, buildings, cranes and the human 
 
 ## Mechanical advantage
 S: Mechanical advantage (MA) is the ratio of the output force a machine delivers to the input force you apply. Machines trade force for distance; they can't create energy.
+LV: Year 1 · Application
+O: Define mechanical advantage, velocity ratio and efficiency
+O: Calculate MA and efficiency for a pulley system
+O: Explain why machines trade force for distance and cannot create energy
+PRE: Power and efficiency
 H: Definitions
 E: MA = F_{out}/F_{in} :: actual (force) mechanical advantage
 E: VR = d_{in}/d_{out} :: velocity ratio (ideal MA)
@@ -975,6 +1295,11 @@ X: A 4-rope pulley system lifts 800 N with an effort of 250 N. Find MA and effic
 > η = 3.2/4 = 80%
 D: phys-u04-pulley-efficiency
 !: A large mechanical advantage means you move the effort through a large distance; the work is never less than the useful work out.
+T: Mechanical advantage | MA = F_{out}/F_{in}, the ratio of output force to input force.
+T: Velocity ratio | VR = d_{in}/d_{out}, the ideal MA.
+SUM: Machines trade force for distance; they can't create energy.
+SUM: Efficiency is η = MA/VR; an ideal machine has MA = VR.
+SUM: A large mechanical advantage means moving the effort through a large distance.
 Q: What is velocity ratio? | Distance moved by the effort divided by distance moved by the load.
 Q: How are MA, VR and efficiency related? | η = MA/VR.
 M1#physics-u04-32-q1: A lever has effort arm 1.5 m and load arm 0.3 m. Ideal MA? | 5 | 0.2 | 1.8 | 4.5 | 1.5/0.3.
@@ -992,6 +1317,11 @@ Q: What is the cost of a large mechanical advantage? | The effort must move thro
 
 ## Simple machines
 S: The six classical simple machines (lever, wheel and axle, pulley, inclined plane, wedge, screw) all trade force against distance. Every complex machine is built from them.
+LV: Year 1 · Foundation
+O: Describe the six classical simple machines
+O: Calculate VR = 2πR/pitch for a car jack's screw turned by a handle
+O: Explain why screws and wedges are self-locking
+PRE: Mechanical advantage
 H: The six
 - **Lever**: rigid bar on a pivot. First class (pivot between: seesaw, crowbar), second (load between: wheelbarrow), third (effort between: tweezers, your forearm).
 - **Wheel and axle**: VR = R/r (steering wheel, screwdriver).
@@ -1005,6 +1335,12 @@ X: A car jack's screw has a 2 mm pitch, turned by a 0.25 m handle. Find VR.
 H: Friction as a feature
 P: Screws and wedges usually have efficiency below 50%, which makes them self-locking: the load can't drive them backwards. That's why a car jack stays up when you let go.
 !: Third-class levers (like your forearm, where the biceps attaches near the elbow) have MA < 1; they trade force for speed and range of movement.
+T: Lever | A rigid bar on a pivot; first, second or third class by where pivot, load and effort lie.
+T: Pitch | The distance a screw advances per turn; VR = 2πR/pitch.
+T: Self-locking | When efficiency is below 50% so the load can't drive the machine backwards.
+SUM: Lever, wheel and axle, pulley, inclined plane, wedge and screw all trade force against distance.
+SUM: Every complex machine is built from the six simple machines.
+SUM: Third-class levers have MA < 1 and trade force for speed and range of movement.
 Q: Name the six simple machines. | Lever, wheel and axle, pulley, inclined plane, wedge, screw.
 Q: Why is a screw jack self-locking? | Its efficiency is below 50%, so friction prevents the load driving it backwards.
 M1#physics-u04-33-q1: A ramp is 6 m long and rises 1.5 m. Ideal MA? | 4 | 1.5 | 6 | 0.25 | Length/height.

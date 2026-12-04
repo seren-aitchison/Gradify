@@ -2,6 +2,11 @@
 export default `
 ## Periodic motion
 S: Periodic motion repeats itself after a fixed time, the period. Pendulums, hearts, planets, AC currents, vibrating atoms and light waves are all periodic, and almost any stable system disturbed slightly will oscillate.
+LV: Year 1 · Foundation
+O: Define period, frequency and angular frequency
+O: Explain why oscillation needs a restoring force and inertia
+O: Explain why small oscillations about any stable equilibrium are simple harmonic
+PRE: Kinetic and potential energy
 H: Describing it
 E: f = 1/T; ω = 2πf :: frequency (Hz) and angular frequency (rad s^{-1})
 - Period T: time for one complete cycle. Frequency f: cycles per second.
@@ -12,6 +17,12 @@ P: Near a stable equilibrium, any smooth potential energy curve looks like a par
 X: A heart beats 72 times a minute. Find f, T and ω.
 > f = 72/60 = 1.2 Hz; T = 0.83 s; ω = 2π × 1.2 = 7.5 rad s^{-1}
 !: Frequency f and angular frequency ω differ by 2π; mixing them is one of the commonest errors.
+T: Period | The time T for one complete cycle.
+T: Restoring force | A force that pulls back towards equilibrium.
+T: Angular frequency | ω = 2πf, in rad s^{-1}.
+SUM: Periodic motion repeats itself after a fixed time, the period.
+SUM: Near a stable equilibrium any smooth potential looks like a parabola, so small oscillations are simple harmonic.
+SUM: Frequency f and angular frequency ω differ by 2π.
 Q: What two ingredients does an oscillator need? | A restoring force and inertia.
 Q: Why are small oscillations about equilibrium usually simple harmonic? | Near a minimum the potential energy is approximately quadratic.
 M1#physics-u06-01-q1: A pendulum makes 20 swings in 30 s. Its period is: | 1.5 s | 0.67 s | 30 s | 600 s | T = 30/20.
@@ -29,6 +40,11 @@ Q: What is one of the commonest errors with oscillation frequencies? | Mixing up
 
 ## Simple harmonic motion
 S: Simple harmonic motion (SHM) is oscillation in which the acceleration is proportional to the displacement and directed towards equilibrium. Its displacement varies sinusoidally, and its period doesn't depend on amplitude.
+LV: Year 1 · Foundation
+O: State the defining condition for SHM, a = −ω^{2}x
+O: Calculate maximum speed and acceleration from amplitude and frequency
+O: Describe the phase relations between displacement, velocity and acceleration
+PRE: Periodic motion
 H: Defining equation
 E: a = −ω^{2}x :: the condition for SHM
 E: x = A cos(ωt + φ)
@@ -45,6 +61,11 @@ D: phys-u06-shm-a-against-x
 !: SHM requires a ∝ −x exactly. A bouncing ball has periodic motion but isn't SHM (its acceleration is constant while airborne).
 P: **Investigate with the lab.** Set damping to zero, pull the mass and release it. Watch the displacement trace and check that the acceleration always points back towards equilibrium.
 IX: oscillator
+T: Simple harmonic motion | Oscillation in which acceleration is proportional to displacement and directed towards equilibrium.
+T: Isochronism | The period of SHM does not depend on amplitude.
+SUM: In SHM displacement varies sinusoidally, x = A cos(ωt + φ).
+SUM: Maximum speed Aω occurs at equilibrium; maximum acceleration Aω^{2} at the extremes.
+SUM: A bouncing ball is periodic but isn't SHM.
 Q: State the defining condition for SHM. | Acceleration is proportional to displacement and opposite in direction: a = −ω^{2}x.
 Q: Where is the speed greatest in SHM? | At the equilibrium position.
 M1#physics-u06-02-q1: In SHM, acceleration is greatest: | At maximum displacement | At equilibrium | Halfway | It is constant | |a| = ω^{2}|x|.
@@ -63,6 +84,11 @@ Q: Why is a bouncing ball not in SHM? | Its acceleration is constant while airbo
 
 ## Amplitude, frequency, period and phase
 S: An oscillation x = A cos(ωt + φ) is fully specified by its amplitude A, angular frequency ω and phase constant φ. Phase tells you where in its cycle an oscillator is, and phase differences describe how two oscillations line up.
+LV: Year 1 · Foundation
+O: Identify the amplitude, angular frequency and phase constant of an oscillation
+O: Calculate amplitude and phase from initial conditions
+O: Calculate the phase difference between two oscillations
+PRE: Simple harmonic motion
 H: The parameters
 - **Amplitude** A: maximum displacement from equilibrium (set by initial conditions).
 - **Angular frequency** ω: set by the system's physics.
@@ -78,6 +104,12 @@ D: phys-u06-phase-difference
 !: Phase is often quoted in degrees or fractions of a cycle; check which, and remember 2π rad = 360° = 1 cycle.
 P: **Investigate with the lab.** Change the amplitude and check that the period stays the same. Then read the period and work out the frequency from f = 1/T.
 IX: oscillator
+T: Amplitude | The maximum displacement from equilibrium, set by initial conditions.
+T: Phase | ωt + φ, the angle in the cycle; φ is the phase at t = 0.
+T: Antiphase | A phase difference of π.
+SUM: An oscillation is fully specified by its amplitude, angular frequency and phase constant.
+SUM: Initial conditions fix A and φ; the system's physics sets ω.
+SUM: Phase difference is Δφ = 2πΔt/T, and 2π rad = 360° = 1 cycle.
 Q: What determines the amplitude and phase of an oscillator? | Its initial conditions (initial displacement and velocity).
 Q: What does a phase difference of π mean? | The oscillations are in antiphase: one is at a maximum when the other is at a minimum.
 M1#physics-u06-03-q1: x = 0.2 cos(5t + π/3). The amplitude and ω are: | 0.2 m, 5 rad s^{-1} | 5 m, 0.2 rad s^{-1} | 0.2 m, π/3 | 0.4 m, 5 | Read from the standard form.
@@ -96,6 +128,11 @@ Q: How many degrees is 2π radians of phase? | 360°, one full cycle.
 
 ## Mass-spring systems
 S: A mass on a spring is the model simple harmonic oscillator. Hooke's law gives a restoring force proportional to extension, so the motion is SHM with a period set by the mass and the spring constant.
+LV: Year 1 · Application
+O: Calculate the period of a mass on a spring
+O: Calculate the effective spring constant for springs in series and in parallel
+O: Describe static and dynamic methods of measuring k
+PRE: Simple harmonic motion
 H: Results
 E: F = −kx ⇒ ω = √(k/m); T = 2π√(m/k)
 - Vertical springs: gravity just shifts the equilibrium (by mg/k); the period is the same.
@@ -111,6 +148,11 @@ D: phys-u06-spring-period
 !: Cutting a spring in half doubles its spring constant; each half stretches half as much under the same force.
 P: **Investigate with the lab.** Double the mass and see the period grow by √2, not 2. Then double the spring constant instead and compare.
 IX: oscillator
+T: Spring constant | k in Hooke's law F = −kx.
+T: Hooke's law | A restoring force proportional to extension, F = −kx.
+SUM: A mass on a spring does SHM with T = 2π√(m/k).
+SUM: For a vertical spring, gravity just shifts the equilibrium; the period is the same.
+SUM: Quadrupling the mass doubles the period.
 Q: What is the period of a mass–spring oscillator? | T = 2π√(m/k).
 Q: Does gravity change the period of a vertical spring oscillator? | No, it only shifts the equilibrium position.
 M1#physics-u06-04-q1: Two identical springs (k each) in series have combined constant: | k/2 | 2k | k | k/4 | 1/k_{tot} = 2/k.
@@ -129,6 +171,12 @@ Q: What happens to a spring's constant if it is cut in half? | It doubles.
 
 ## Simple and physical pendulums
 S: A simple pendulum is a point mass on a light string; a physical (compound) pendulum is any rigid body swinging about a pivot. For small angles both do SHM, with periods set by length, gravity and (for the physical pendulum) the mass distribution.
+LV: Year 1 · Application
+O: Calculate the period of a simple pendulum and its amplitude correction
+O: Calculate the period of a physical pendulum from I and d
+O: Explain the centre of percussion
+PRE: Mass-spring systems
+PRE: Parallel-axis theorem
 H: Simple pendulum
 E: T = 2π√(l/g) :: small angles
 E: T ≈ 2π√(l/g)(1 + θ_{0}^{2}/16 + …) :: amplitude correction
@@ -144,6 +192,12 @@ X: A 1.0 m uniform rod swings from one end. Find T.
 !: The small-angle formula underestimates the period at large amplitude: 0.5% too short at 16°, 1.7% at 30°.
 P: **Investigate with the lab.** Release from 10° or less and check that the exact period agrees with 2π√(L/g) to within 0.2%. Then make the pendulum four times longer and see the period double.
 IX: pendulum
+T: Simple pendulum | A point mass on a light string.
+T: Physical pendulum | A rigid body swinging about a pivot, with T = 2π√(I/(Mgd)).
+T: Centre of percussion | The point at l_{eq} from the pivot where a hit gives the pivot no jolt.
+SUM: For small angles both pendulums do SHM.
+SUM: A simple pendulum's period is independent of mass.
+SUM: The small-angle formula underestimates the period at large amplitude.
 Q: What is the period of a physical pendulum? | T = 2π√(I/(Mgd)).
 Q: What is the centre of percussion? | The point where an impact produces no reaction at the pivot (the sweet spot).
 M1#physics-u06-05-q1: A pendulum's period on the Moon (g = 1.6) compared with Earth (9.8): | About 2.5 times longer | The same | 6 times longer | Shorter | T ∝ 1/√g: √6.1 ≈ 2.5.
@@ -162,6 +216,11 @@ Q: How wrong is the small-angle formula at 30°? | About 1.7% too short.
 
 ## Energy in oscillatory systems
 S: An undamped oscillator continually exchanges kinetic and potential energy while the total stays constant. Total energy is proportional to the square of the amplitude, which is why amplitude is a measure of an oscillator's energy.
+LV: Year 1 · Application
+O: Calculate the total energy of an oscillator and the speed at a given displacement
+O: Explain why energy is proportional to amplitude squared
+O: Use the energy method to find ω from effective mass and stiffness
+PRE: Simple harmonic motion
 H: Energy in SHM
 E: E = ½kA^{2} = ½mω^{2}A^{2}
 E: KE = ½k(A^{2} − x^{2}); PE = ½kx^{2}
@@ -176,6 +235,11 @@ D: phys-u06-shm-energy
 !: Doubling the amplitude quadruples the energy, not doubles it.
 P: **Investigate with the lab.** Watch the kinetic and potential energy bars swap during each cycle with no damping, then switch damping on and watch the total fall.
 IX: oscillator
+T: Total energy | E = ½kA^{2} = ½mω^{2}A^{2} for SHM.
+T: Equipartition | Time-averaged KE equals time-averaged PE, each E/2.
+SUM: An undamped oscillator exchanges kinetic and potential energy while the total stays constant.
+SUM: KE and PE each oscillate at twice the oscillation frequency.
+SUM: Doubling the amplitude quadruples the energy.
 Q: How does an oscillator's energy depend on its amplitude? | E ∝ A^{2}.
 Q: At what frequency do KE and PE oscillate in SHM? | Twice the oscillation frequency.
 M1#physics-u06-06-q1: At x = A/2 in SHM, what fraction of the energy is kinetic? | 3/4 | 1/2 | 1/4 | 1/√2 | PE = ¼ of max; KE = ¾.
@@ -194,6 +258,11 @@ Q: Why is amplitude a measure of an oscillator's energy? | Energy is proportiona
 
 ## Damped oscillations
 S: Real oscillators lose energy to friction, air resistance or electrical resistance, so their amplitude decays. With damping proportional to velocity the amplitude falls exponentially and the frequency drops slightly.
+LV: Year 1 · Application
+O: Describe the exponential decay of amplitude with velocity-proportional damping
+O: Calculate γ from amplitude decay and the time for energy to fall
+O: Distinguish viscous damping from dry (Coulomb) friction
+PRE: Energy in oscillatory systems
 H: The damped oscillator
 E: mẍ + bẋ + kx = 0 ⇒ ẍ + γẋ + ω_{0}^{2}x = 0, γ = b/m
 E: x = A_{0}e^{−γt/2} cos(ω_{d}t + φ), ω_{d} = √(ω_{0}^{2} − γ^{2}/4)
@@ -210,6 +279,11 @@ D: phys-u06-damped-amplitude
 !: Damping changes the frequency only slightly for light damping; the big effect is on the amplitude.
 P: **Investigate with the lab.** Add a little damping and watch the amplitude decay. Check that each peak is the same fraction of the one before.
 IX: oscillator
+T: Damping | Loss of energy to friction, air resistance or electrical resistance, so amplitude decays.
+T: Logarithmic decrement | δ = ln(A_{n}/A_{n+1}) = γT_{d}/2.
+SUM: With damping proportional to velocity the amplitude falls exponentially.
+SUM: Energy decays twice as fast as amplitude.
+SUM: Light damping changes the frequency only slightly.
 Q: How does amplitude decay for viscous damping? | Exponentially, as e^{−γt/2}.
 Q: What is the logarithmic decrement? | The natural log of the ratio of successive amplitudes.
 M1#physics-u06-07-q1: Light damping makes the oscillation frequency: | Slightly lower | Slightly higher | Unchanged exactly | Zero | ω_{d} < ω_{0}.
@@ -228,6 +302,11 @@ Q: What is the main effect of light damping? | It reduces the amplitude; the fre
 
 ## Underdamping, critical damping and overdamping
 S: How strongly an oscillator is damped decides whether it oscillates as it settles. Underdamped systems ring, critically damped systems return fastest without overshooting, and overdamped systems creep back slowly.
+LV: Year 1 · Application
+O: Distinguish underdamped, critically damped and overdamped regimes using the damping ratio
+O: Calculate the damping constant for critical damping
+O: Evaluate which regime suits car suspension, meters and instruments
+PRE: Damped oscillations
 H: The three regimes (ζ = γ/(2ω_{0}), the damping ratio)
 - **Underdamped** (ζ < 1): oscillates with decaying amplitude.
 - **Critically damped** (ζ = 1): x = (A + Bt)e^{−ω_{0}t}; fastest return without overshoot.
@@ -242,6 +321,11 @@ D: phys-u06-damping-regimes
 !: Critical damping isn't "the most damping"; overdamped systems are slower to return.
 P: **Investigate with the lab.** Increase the damping until the mass returns fastest with no overshoot: that is critical damping. Go beyond it and see the return slow down.
 IX: oscillator
+T: Damping ratio | ζ = γ/(2ω_{0}), which decides the damping regime.
+T: Critically damped | ζ = 1: fastest return without overshoot.
+SUM: Underdamped systems ring, critically damped return fastest without overshoot, overdamped creep back slowly.
+SUM: Critical damping needs b_{c} = 2√(km).
+SUM: Critical damping isn't the most damping; overdamped systems are slower to return.
 Q: What is critical damping? | The damping that returns a system to equilibrium fastest without oscillating.
 Q: What is the critical damping coefficient for a mass–spring system? | b_{c} = 2√(km).
 M1#physics-u06-08-q1: A system with damping ratio 3 is: | Overdamped | Underdamped | Critically damped | Undamped | ζ > 1.
@@ -260,6 +344,11 @@ Q: Is critical damping the most damping possible? | No. Overdamped systems have 
 
 ## Driven oscillations
 S: A periodic driving force makes an oscillator vibrate at the driving frequency, not its natural one. After transients die away, the steady-state amplitude and phase depend on how the driving frequency compares with the natural frequency.
+LV: Year 1 · Application
+O: Explain why a driven oscillator vibrates at the driving frequency
+O: Describe the amplitude and phase lag below, at and above the natural frequency
+O: Explain why pushes on a swing must be timed with its motion
+PRE: Damped oscillations
 H: The driven damped oscillator
 E: mẍ + bẋ + kx = F_{0} cos ωt
 E: A(ω) = (F_{0}/m)/√[(ω_{0}^{2} − ω^{2})^{2} + γ^{2}ω^{2}]
@@ -273,6 +362,11 @@ X: Why does a child on a swing need pushes timed with the swing?
 !: The general solution includes a transient at the natural frequency; at start-up the motion can look messy before the steady state appears.
 P: **Investigate with the lab.** Switch on the driving force and set a frequency well below, then well above, the natural frequency. Compare the steady amplitude and the phase of the motion.
 IX: oscillator
+T: Steady state | The motion left after transients die away, at the driving frequency.
+T: Transient | The part of the general solution at the natural frequency that dies away.
+SUM: A periodic driving force makes an oscillator vibrate at the driving frequency, not its natural one.
+SUM: At ω_{0} the displacement lags by 90° and velocity is in phase with force, so power absorbed is maximum.
+SUM: Well below ω_{0} motion is stiffness-controlled; well above, mass-controlled.
 Q: At what frequency does a driven oscillator vibrate in steady state? | The driving frequency.
 Q: What is the phase lag at resonance? | 90° (displacement lags force; velocity is in phase with it).
 M1#physics-u06-09-q1: Driving far above resonance, the displacement is: | Small and in antiphase with the force | Large and in phase | Zero | At the natural frequency | Mass-controlled, 180° lag.
@@ -291,6 +385,11 @@ Q: Does a driven oscillator in steady state vibrate at its natural frequency? | 
 
 ## Resonance
 S: Resonance is the large response of a system driven at (or near) its natural frequency. It's harnessed in musical instruments, radios, MRI and lasers, and guarded against in bridges, buildings and engines.
+LV: Year 1 · Evaluation
+O: Explain how resonance builds up energy over many cycles
+O: Relate the height and sharpness of the peak to damping
+O: Evaluate examples of useful and harmful resonance
+PRE: Driven oscillations
 H: Key features
 E: ω_{res} = √(ω_{0}^{2} − γ^{2}/2) :: amplitude peak (≈ ω_{0} for light damping)
 - Peak height ∝ 1/γ: less damping, taller and sharper peak.
@@ -311,6 +410,11 @@ D: phys-u06-resonance-curves
 !: Resonance needs matching frequency and low enough damping; a loud sound at the wrong frequency does little.
 P: **Investigate with the lab.** Tune the driving frequency to within 2% of resonance and watch the amplitude grow. Then add damping and see the peak fall and widen.
 IX: oscillator
+T: Resonance | The large response of a system driven at or near its natural frequency.
+T: Aeroelastic flutter | A self-excited oscillation, as when wind drove the Tacoma Narrows Bridge.
+SUM: Peak height ∝ 1/γ: less damping gives a taller, sharper peak.
+SUM: Resonance is harnessed in instruments, radios and MRI and guarded against in bridges and engines.
+SUM: Resonance needs matching frequency and low enough damping.
 Q: What is resonance? | A large-amplitude response when a system is driven at or near its natural frequency.
 Q: How does damping affect a resonance peak? | More damping makes the peak lower and broader, and shifts it slightly to lower frequency.
 M1#physics-u06-10-q1: Soldiers break step crossing bridges to avoid: | Driving a resonance | Friction | Noise | Overloading | Synchronised steps could drive a natural mode.
@@ -329,6 +433,11 @@ Q: What two conditions does resonance need for a big response? | A matching freq
 
 ## Quality factor
 S: The quality factor Q measures how lightly damped an oscillator is: how many cycles it rings for, and how sharp its resonance peak is. High-Q systems store energy well and select frequencies precisely.
+LV: Year 1 · Application
+O: Define Q in terms of ω_{0}/γ, bandwidth and energy lost per cycle
+O: Estimate Q for a tuning fork from its energy decay time
+O: Compare typical Q values from car suspension to atomic clocks
+PRE: Resonance
 H: Definitions
 E: Q = ω_{0}/γ = ω_{0}/Δω :: Δω = full width of the power resonance at half maximum
 E: Q = 2π × (energy stored)/(energy lost per cycle)
@@ -343,6 +452,11 @@ X: A tuning fork at 440 Hz rings for about 10 s before its sound energy falls to
 !: High Q means narrow bandwidth: a high-Q filter selects a frequency well but responds slowly to changes.
 P: **Investigate with the lab.** Make a sharp resonance with a quality factor above 10, then increase the damping and watch Q fall as the peak widens.
 IX: oscillator
+T: Quality factor | Q = ω_{0}/γ, measuring how lightly damped an oscillator is.
+T: Bandwidth | Δω, the full width of the power resonance at half maximum.
+SUM: High-Q systems store energy well and select frequencies precisely.
+SUM: Amplitude decays by 1/e in about Q/π cycles.
+SUM: High Q means narrow bandwidth and a slow response to changes.
 Q: Give two definitions of Q. | ω_{0}/Δω (resonance sharpness) and 2π × energy stored / energy lost per cycle.
 Q: Why do atomic clocks need high-Q resonances? | A narrow resonance defines the frequency very precisely.
 M1#physics-u06-11-q1: An oscillator with f_{0} = 1000 Hz has a half-power bandwidth of 10 Hz. Q = ? | 100 | 10 | 1000 | 0.01 | Q = f_{0}/Δf.
@@ -361,6 +475,11 @@ Q: What is Δω in Q = ω_{0}/Δω? | The full width of the power resonance at h
 
 ## Coupled oscillators
 S: When oscillators are linked, energy flows between them. Two pendulums joined by a spring take turns swinging; the motion is a mix of special patterns, the normal modes, each oscillating at its own frequency.
+LV: Year 1 · Application
+O: Describe the in-phase and antiphase modes of two coupled pendulums
+O: Calculate how often energy transfers completely between weakly coupled pendulums
+O: Identify coupled oscillators in molecules, crystals and circuits
+PRE: Simple and physical pendulums
 H: Two coupled pendulums
 E: ω_{1} = √(g/l) :: in-phase mode: spring not stretched
 E: ω_{2} = √(g/l + 2k/m) :: antiphase mode: spring stretched
@@ -375,6 +494,11 @@ X: Two identical pendulums (l = 1.0 m) are coupled so that ω_{2} = 1.05ω_{1}. 
 > ω_{1} = 3.13 rad s^{-1}; Δω = 0.157 rad s^{-1}
 > Complete transfer from one to the other takes π/Δω = 20 s
 !: Each normal mode, on its own, oscillates at a single frequency with a fixed shape; energy transfer happens only when modes are mixed.
+T: Coupled | Linked oscillators between which energy flows.
+T: Normal modes | Special patterns of motion, each oscillating at its own frequency.
+SUM: Two pendulums joined by a spring take turns swinging.
+SUM: Starting one pendulum gives a superposition of both modes, with energy sloshing at the beat frequency.
+SUM: Weak coupling means close frequencies and slow energy exchange.
 Q: Why does energy pass back and forth between two weakly coupled pendulums? | The motion is a superposition of two normal modes with slightly different frequencies, which beat.
 Q: In the in-phase mode of two pendulums coupled by a spring, why is the frequency √(g/l)? | The spring isn't stretched, so it has no effect.
 M1#physics-u06-12-q1: Stronger coupling makes energy transfer: | Faster | Slower | Stop | Unchanged | The mode frequencies separate more, so beats are faster.
@@ -392,6 +516,12 @@ Q: Does a single normal mode transfer energy between parts? | No. Energy transfe
 
 ## Normal modes
 S: A normal mode is a pattern of motion in which every part of a system oscillates at the same frequency with fixed relative amplitudes. Any small motion of a linear system is a superposition of its normal modes.
+LV: Year 1 · Application
+O: Determine mode frequencies and shapes by solving det(K − ω^{2}M) = 0
+O: Calculate the number of vibrational modes of a molecule
+O: Describe normal modes of strings, drumheads and buildings
+PRE: Coupled oscillators
+PRE: Linear algebra eigenvalues and eigenvectors
 H: Finding normal modes
 E: Mẍ = −Kx; try x = a cos ωt ⇒ (K − ω^{2}M)a = 0 ⇒ det(K − ω^{2}M) = 0
 - Each eigenvalue gives a mode frequency; each eigenvector gives the mode shape.
@@ -405,6 +535,11 @@ X: How many vibrational modes does H_{2}O have?
 > N = 3, non-linear: 3 × 3 − 6 = 3
 > Symmetric stretch, asymmetric stretch and bend: the absorptions that make water a greenhouse gas
 !: Real systems have many modes; a structure's lowest mode isn't the only one that can be excited.
+T: Normal mode | A pattern in which every part oscillates at the same frequency with fixed relative amplitudes.
+T: Mode shape | The eigenvector giving the relative amplitudes of a mode.
+SUM: Any small motion of a linear system is a superposition of its normal modes.
+SUM: Each eigenvalue gives a mode frequency and each eigenvector a mode shape.
+SUM: A non-linear molecule of N atoms has 3N − 6 vibrational modes.
 Q: What is a normal mode? | A motion in which all parts oscillate at one frequency with fixed relative amplitude and phase.
 Q: How many vibrational modes does a linear molecule of N atoms have? | 3N − 5.
 M1#physics-u06-13-q1: The modes of a string fixed at both ends have frequencies: | f_{n} = nf_{1} | f_{n} = n^{2}f_{1} | All the same | f_{n} = f_{1}/n | Harmonic series.
@@ -422,6 +557,11 @@ Q: What patterns show the 2D modes of a drumhead? | Chladni patterns with nodal 
 
 ## Beat frequencies
 S: When two oscillations of slightly different frequency add, the result swells and fades at the difference frequency: beats. Musicians tune with them and engineers use the same idea to measure frequencies precisely.
+LV: Year 1 · Application
+O: Show that two close frequencies add to give a slowly varying envelope
+O: Calculate an unknown frequency from beats
+O: Describe uses of beats in tuning, radio and Doppler measurement
+PRE: Coupled oscillators
 H: The maths
 E: cos ω_{1}t + cos ω_{2}t = 2 cos(½Δω t) cos(ω̄t)
 E: f_{beat} = |f_{1} − f_{2}|
@@ -438,6 +578,11 @@ X: A tuning fork of 440 Hz and a string give 3 beats per second. The beats slow 
 !: Beats are only heard clearly when the two frequencies are close (within ~15 Hz); larger differences sound like roughness or two separate notes.
 P: **Investigate with the lab.** Tune two nearly equal notes and watch the loudness rise and fall. Make the frequencies closer and see the beats slow down.
 IX: waves
+T: Beats | The swelling and fading of two added oscillations at the difference frequency.
+T: Envelope | The slowly varying amplitude of the combined oscillation.
+SUM: The beat frequency is |f_{1} − f_{2}|.
+SUM: Musicians tune by adjusting until beats vanish.
+SUM: Beats are only heard clearly when the two frequencies are close.
 Q: What is the beat frequency of two tones? | The difference of their frequencies.
 Q: How do musicians use beats to tune? | They adjust until the beats between two notes disappear.
 M1#physics-u06-14-q1: Tones of 256 Hz and 260 Hz produce beats at: | 4 Hz | 258 Hz | 2 Hz | 516 Hz | Difference.
@@ -456,6 +601,11 @@ Q: What do larger frequency differences than beats sound like? | Roughness or tw
 
 ## Anharmonic oscillations
 S: An anharmonic oscillator has a restoring force that isn't exactly proportional to displacement. Then the period depends on amplitude, harmonics appear in the motion, and important physics like thermal expansion follows.
+LV: Year 1 · Application
+O: Describe the signs of anharmonicity in an oscillator
+O: Explain how an asymmetric potential causes thermal expansion
+O: Use T ≈ T_{0}(1 + θ_{0}^{2}/16) to explain why a pendulum clock runs slow as its swing grows
+PRE: Energy in oscillatory systems
 H: Signs of anharmonicity
 - Period changes with amplitude (a pendulum at large swings).
 - Motion contains harmonics 2ω, 3ω… (not a pure sinusoid).
@@ -471,6 +621,11 @@ X: Why does a pendulum clock run slow if its swing grows from 2° to 6°?
 !: Harmonic approximations are only valid for small amplitudes; check how large the next term in the potential is.
 P: **Investigate with the lab.** Release from 90° or more and compare the exact period with the small-angle formula. Find how much longer it is.
 IX: pendulum
+T: Anharmonic | Having a restoring force that isn't exactly proportional to displacement.
+T: Morse potential | A molecular bond potential, steep on compression and gentle on stretching.
+SUM: In an anharmonic oscillator the period depends on amplitude and harmonics appear.
+SUM: A perfectly harmonic crystal wouldn't expand on heating.
+SUM: Harmonic approximations are only valid for small amplitudes.
 Q: Why do solids expand when heated? | The interatomic potential is asymmetric (anharmonic), so the average separation increases with vibration amplitude.
 Q: How does a large-amplitude pendulum's period compare with the small-angle value? | It's longer.
 M1#physics-u06-15-q1: An anharmonic oscillator's motion contains: | Harmonics of the fundamental | Only the fundamental | No periodic motion | Only lower frequencies | Non-linear forces generate harmonics.
@@ -489,6 +644,11 @@ Q: What harmonics appear in anharmonic motion? | 2ω, 3ω and so on.
 
 ## Nonlinear oscillators
 S: Nonlinear oscillators obey equations where superposition fails. They show behaviour linear systems can't: amplitude-dependent frequencies, jumps and hysteresis, self-sustained limit cycles, synchronisation and chaos.
+LV: Year 1 · Evaluation
+O: Describe the Duffing and van der Pol oscillators
+O: Explain limit cycles and synchronisation
+O: Explain why superposition fails for nonlinear systems
+PRE: Anharmonic oscillations
 H: Key models
 E: ẍ + γẋ + ω_{0}^{2}x + βx^{3} = F cos ωt :: Duffing oscillator: stiffening or softening spring
 E: ẍ − μ(1 − x^{2})ẋ + x = 0 :: van der Pol: self-sustained limit cycle
@@ -503,6 +663,11 @@ X: Why do bowed violin strings sustain a steady note?
 !: You can't predict a nonlinear system's response to a combined input by adding responses to each part.
 P: **Investigate with the lab.** Compare small and large release angles: at large angles the period depends on amplitude, a sign of a nonlinear oscillator.
 IX: pendulum
+T: Limit cycle | A self-sustained oscillation that any start settles on, as in the van der Pol oscillator.
+T: Hysteresis | Sudden jumps between two stable amplitudes when sweeping frequency.
+SUM: Nonlinear oscillators show jumps, hysteresis, limit cycles, synchronisation and chaos.
+SUM: Nonlinear oscillators can lock to each other or to a drive.
+SUM: You can't predict a nonlinear response to a combined input by adding responses.
 Q: What is a limit cycle? | An isolated closed trajectory in phase space that nearby motions approach: a self-sustained oscillation.
 Q: What does the Duffing oscillator's bent resonance curve cause? | Multiple stable amplitudes, jumps and hysteresis when the frequency is swept.
 M1#physics-u06-16-q1: Which is a self-sustained oscillator? | Van der Pol oscillator | Mass on a spring | Simple pendulum | Damped LC circuit | It settles on a limit cycle without a periodic drive.
@@ -521,6 +686,11 @@ Q: Can driven nonlinear oscillators become chaotic? | Yes, such as driven pendul
 
 ## Parametric resonance
 S: Parametric resonance grows oscillations by periodically varying a parameter of the system (length, stiffness) rather than pushing it. The strongest effect comes from varying the parameter at twice the natural frequency.
+LV: Year 1 · Application
+O: Explain how varying a parameter can pump an oscillation
+O: Use the Mathieu equation to identify the main instability at twice the natural frequency
+O: Calculate the pumping rate for a swing
+PRE: Resonance
 H: The Mathieu equation
 E: ẍ + ω_{0}^{2}[1 + h cos(Ωt)]x = 0 :: unstable growth near Ω = 2ω_{0}/n
 - Main instability when Ω ≈ 2ω_{0}: energy pumped in twice per cycle.
@@ -534,6 +704,11 @@ H: Examples
 X: A swing has a natural period of 3.0 s. At what rate should you stand and squat for parametric pumping?
 > Twice per cycle: period 1.5 s, frequency 0.67 Hz
 !: Parametric resonance can't start from exactly zero amplitude; it needs a small initial disturbance to amplify, unlike ordinary forced resonance.
+T: Parametric resonance | Growth of oscillations by periodically varying a parameter such as length or stiffness.
+T: Mathieu equation | ẍ + ω_{0}^{2}[1 + h cos(Ωt)]x = 0.
+SUM: The strongest effect comes from varying the parameter at twice the natural frequency.
+SUM: Damping sets a threshold that h must exceed.
+SUM: Parametric resonance needs a small initial disturbance to amplify.
 Q: At what frequency is parametric resonance strongest? | At twice the natural frequency.
 Q: How does a child pump a swing without a push? | By shifting their centre of mass up and down twice per cycle, changing the effective length.
 M1#physics-u06-17-q1: Parametric resonance varies: | A parameter like length or stiffness | The driving force directly | Only the mass | Only the damping | It's a modulation of the system itself.
@@ -551,6 +726,11 @@ Q: How many times per cycle is energy pumped in at the main parametric instabili
 
 ## Mechanical vibration analysis
 S: Vibration analysis measures and models how machines and structures vibrate, to prevent fatigue, noise and failure and to diagnose faults early. It combines modal analysis, spectra and isolation design.
+LV: Year 1 · Application
+O: Describe the tools of vibration analysis, including FFT spectra and modal testing
+O: Calculate the transmissibility of an isolated machine
+O: Explain why isolation only works above √2 ω_{0}
+PRE: Normal modes
 H: Tools
 - **Accelerometers** (piezoelectric or MEMS) and laser vibrometers measure motion.
 - **Spectrum (FFT) analysis**: peaks at running speed (imbalance), 2× (misalignment), bearing frequencies, gear mesh frequencies.
@@ -565,6 +745,12 @@ X: A 1500 rpm machine is mounted on springs with ω_{0} corresponding to 5 Hz. F
 > T = 1/(25 − 1) ≈ 4%: 96% isolation
 D: phys-u06-transmissibility
 !: Soft mounts amplify vibration when passing through resonance during start-up; add damping or pass through quickly.
+T: Transmissibility | The fraction of vibration passed through a mount; below 1 only when ω > √2 ω_{0}.
+T: Tuned mass dampers | Devices that absorb a specific frequency, such as Taipei 101's pendulum.
+T: Modal testing | Tapping with an instrumented hammer to find natural frequencies, damping and mode shapes.
+SUM: Vibration analysis aims to prevent fatigue, noise and failure and to diagnose faults early.
+SUM: Mount machines on soft springs so ω_{0} is well below the operating frequency.
+SUM: Soft mounts amplify vibration when passing through resonance during start-up.
 Q: Above what frequency ratio does a spring mount isolate vibration? | ω/ω_{0} > √2.
 Q: What does a peak at twice running speed in a vibration spectrum often indicate? | Shaft misalignment.
 M1#physics-u06-18-q1: A tuned mass damper works by: | Absorbing energy at a target frequency with its own resonance | Stiffening the building | Adding friction everywhere | Changing gravity | Its resonance opposes the structure's motion.
@@ -582,6 +768,11 @@ Q: What problem do soft mounts cause during start-up? | They amplify vibration w
 
 ## Frequency response
 S: A system's frequency response describes how it amplifies (or attenuates) and phase-shifts sinusoidal inputs at each frequency. For linear systems it completely characterises their behaviour, since any input is a sum of sinusoids.
+LV: Year 1 · Application
+O: Describe a system's frequency response through its transfer function
+O: Calculate the cut-off frequency and gain of a low-pass RC filter
+O: Interpret Bode plots and −3 dB bandwidth
+PRE: Driven oscillations
 H: Transfer function
 E: H(ω) = output/input (complex); |H| gain, arg H phase
 E: H(ω) = 1/(k − mω^{2} + ibω) :: displacement response of a driven oscillator
@@ -598,6 +789,12 @@ D: phys-u06-rc-low-pass
 !: Frequency response describes steady state only; transients (start-up ringing) need the full time-domain solution.
 P: **Investigate with the lab.** Sweep the driving frequency and watch the resonance curve build up. Compare the curves for light and heavy damping.
 IX: oscillator
+T: Transfer function | H(ω) = output/input, a complex ratio whose size is the gain and whose argument is the phase.
+T: Bode plots | Log gain in dB and phase against log frequency.
+T: Cut-off | The frequency f_{c} = 1/(2πRC) of a low-pass RC filter.
+SUM: For linear systems the frequency response completely characterises behaviour.
+SUM: A low-pass RC filter rolls off at −20 dB per decade.
+SUM: Frequency response describes steady state only.
 Q: What does a Bode plot show? | Gain (in dB) and phase against log frequency.
 Q: What is the cut-off frequency of an RC filter? | f_{c} = 1/(2πRC).
 M1#physics-u06-19-q1: A gain of −20 dB in amplitude means: | One tenth | One hundredth | Half | Doubled | 20 log_{10}(0.1) = −20.
@@ -616,6 +813,12 @@ Q: What does frequency response not describe? | Transients, such as start-up rin
 
 ## Fourier analysis of oscillations
 S: Fourier analysis breaks any oscillation into a sum of pure sinusoids. Musical timbre, vibration diagnosis, signal processing and spectroscopy all rest on seeing a motion as a spectrum of frequencies.
+LV: Year 1 · Application
+O: Describe the spectra of periodic, decaying and noisy signals
+O: Explain timbre in terms of harmonic amplitudes
+O: Calculate the frequency resolution and range of a sampled record
+PRE: Fourier transforms
+PRE: Damped oscillations
 H: Spectra
 - A periodic signal has a line spectrum: the fundamental and its harmonics.
 - A decaying oscillation has a peak of width ~γ (a Lorentzian): the shorter the ring, the broader the line.
@@ -631,6 +834,12 @@ X: You record a vibration for 2.0 s at 10 kHz sampling. What are the frequency r
 > Δf = 1/2.0 = 0.5 Hz
 > f_{max} = 5 kHz
 !: A short record can't resolve close frequencies, however fast you sample; resolution depends on duration.
+T: Line spectrum | The spectrum of a periodic signal: the fundamental and its harmonics.
+T: Timbre | The quality of a note set by its harmonic amplitudes and attack.
+T: Spectral leakage | Spreading of spectral peaks in an FFT, reduced with a window function.
+SUM: Fourier analysis breaks any oscillation into a sum of pure sinusoids.
+SUM: The shorter the ring, the broader the line.
+SUM: Resolution depends on record duration, not sampling rate.
 Q: Why do a flute and a violin sound different playing the same note? | Different harmonic content (and attack and decay).
 Q: What limits the frequency resolution of an FFT? | The length of the recording: Δf = 1/T.
 M1#physics-u06-20-q1: A square wave contains: | Odd harmonics | Even harmonics only | Only the fundamental | No harmonics | Fourier series of a symmetric square wave.

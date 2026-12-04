@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE, EXPLORATION } from "./evidence.js";
 export default {
   site: "EduGradify", slug: "teaching", name: "Teaching", app: "../app.html", page: "/edugradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a qualified teacher and initial teacher education tutor",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#ffc002", spectrum: "linear-gradient(90deg, #ffc002, #22d3ee)" },
   notice: "<b>Study material, not a teaching qualification.</b> EduGradify is for trainee and early-career teachers. It does not award or count towards Qualified Teacher Status (QTS), and it doesn't replace your training provider, mentor or induction programme. The lessons were drafted with AI assistance and haven't yet been reviewed by teacher educators, so they may contain errors; check important points against the DfE's current guidance. Always follow your own school's policies, especially on safeguarding: if you are worried about a child, speak to your designated safeguarding lead straight away, and if a child is in immediate danger call 999.",

@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "UnderGradify", slug: "university", name: "University Study Skills", app: "../app.html", page: "/undergradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a university academic skills or learning development lecturer",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#5b8fe0", spectrum: "linear-gradient(90deg, #5b8fe0, #22d3ee)" },
   notice: "<b>General study skills, not your university's rules.</b> UnderGradify teaches study skills that apply across UK universities and subjects. Universities set their own regulations on assessment, extensions, referencing styles, academic misconduct and the use of generative AI, and these differ between institutions, departments and even modules: always follow your own university's regulations, your module handbook and your tutors' instructions where they differ from anything here. The lessons were drafted with AI assistance and haven't yet been reviewed by an academic skills specialist, so they may contain errors. Nothing here is medical, financial or legal advice; for wellbeing, disability or money matters speak to your university's support services or your GP, and in an emergency call 999 or Samaritans on 116 123 (UK).",
