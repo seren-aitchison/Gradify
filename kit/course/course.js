@@ -88,8 +88,10 @@ import { specsFor } from "../specs/index.js";
 import { specMastery } from "../learning/spec-mastery.js";
 import { specPageHtml, topicPageHtml, pointPageHtml, specSummaryHtml } from "./spec-view.js";
 import { subjectById } from "../curriculum/subjects.js";
+import { current as studyingNow, syncStudying } from "../core/studying.js";
+import { specFit } from "../core/spec-fit.js";
 import { STRATEGIES, explain as explainWay, available as waysFor, rank as rankWays, stats as wayStats, record as wayRecord, shown as wayShown, answered as wayAnswered } from "../learning/explain.js";
-import { lessonSteps, LEARN_PILOTS, finalCheck, untried } from "./blocks.js";
+import { lessonSteps, finalCheck, untried } from "./blocks.js";
 import { mountReading, popMenu } from "./reading-ui.js";
 import { flowSignal, mountPathwayBar, pathwayDialog, activeFlow } from "../ui/workflow.js";
 import { suggest, STEPS, hrefOf } from "../learning/workflow.js";
@@ -108,6 +110,14 @@ const rng = (s) => () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
 export const levelOf = gameLevelOf;
 // the icons are the shared set (kit/ui/icons.js), so an icon means the same thing on every Gradify page
 const ICON = ICONS;
+// AI marking of exam-practice answers (wireExam): off until the exam events show exam practice is used, since each
+// marking is a paid model call (at most 20 a learner a day, the tutor's "mark" limit)
+const EXAM_AI = false;
+// the course's note (cfg.notice) opens in full on a phone, where it shows two lines (an inline handler would break the CSP)
+globalThis.document?.addEventListener("click", (e) => {
+  const b = e.target.closest?.(".co-notice-more"); if (!b) return;
+  const open = b.parentElement.classList.toggle("open"); b.setAttribute("aria-expanded", String(open)); b.textContent = open ? "Show less" : "Read the full note";
+});
 const ic = (n, cls = "") => `<svg class="co-ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
 
 const BADGES = [
@@ -274,6 +284,9 @@ export function mountCourse(root, cfg) {
   trackView(cfg.site);
   let prof = null;
   const GOAL_FOR = (m) => (m <= 10 ? 20 : m <= 20 ? 30 : m <= 45 ? 50 : 100);
+  // "Your courses" follows a signed-in learner between devices (kit/core/studying.js); the chip redraws if it changed
+  store().then((st) => syncStudying(st)).catch(() => {});
+  addEventListener("gradify:studying-synced", () => { if (["home", "overview", "lesson"].includes(root.dataset.view)) route(); });
   store().then((st) => st.getProfile()).then((p) => { prof = { ...p, learner: learnerOf(p) }; if (!S.goalChosen && p?.daily_minutes) S.goal = GOAL_FOR(p.daily_minutes); paintSide(); }).catch(() => {});
 
   // notes, loaded a unit at a time
@@ -532,7 +545,7 @@ export function mountCourse(root, cfg) {
       <div class="co-hud" aria-label="Your progress"></div>
       ${heroArt(`${cfg.name} ${cfg.site}`, { cls: "co-headart" })}
     </div>
-    ${cfg.notice ? `<p class="co-notice" role="note">${cfg.notice}</p>` : ""}
+    ${cfg.notice ? `<div class="co-notice" role="note"><p>${cfg.notice}</p><button type="button" class="co-notice-more" aria-expanded="false">Read the full note</button></div>` : ""}
     <nav class="co-tabs" aria-label="${esc(cfg.name)}">${PRIMARY.map(([id, t]) => `<a href="#/${id}" data-v="${id}">${t}${id === "revise" ? '<i class="co-due" hidden></i>' : ""}</a>`).join("")}
       <button type="button" class="cx-morebtn" aria-haspopup="true" aria-expanded="false" aria-label="More"><span class="cx-moret">More</span> ${ic("more")}</button>
       <label class="co-search">${ic("search")}<input type="search" placeholder="Search ${lessons.length.toLocaleString()} lessons" aria-label="Search lessons"><kbd class="cx-kbd" title="Open the search from anywhere">${isMac ? "⌘K" : "/"}</kbd></label></nav>
@@ -584,7 +597,7 @@ export function mountCourse(root, cfg) {
   });
   // the learner's other courses, one click away from this one's header (kit/ui/switcher.js)
   mountCourseSwitcher(root.querySelector(".cx-headrow"), { current: location.pathname, where: "afterbegin" });
-  let ctxBar = null, placeTitle = "", sectionFold = null, reading = null, viewMenu = null, createMenu = null, createFrom = () => {};
+  let ctxBar = null, placeTitle = "", sectionFold = null, reading = null, viewMenu = null, createMenu = null, practiseMenu = null, createFrom = () => {};
   // the section being read now (the rail marks it), so Listen starts there
   const curReadSec = () => { const a = root.querySelector(".co-toc a.on"); const el = a && document.getElementById(a.dataset.jump); return el?.matches("section[id^='co-s']") ? el : undefined; };
   addSave(root.querySelector(".co-head .cx-save"));
@@ -837,7 +850,10 @@ export function mountCourse(root, cfg) {
   // keyboard shortcuts (kit/ui/keys.js): one registry, so ? lists them all and every Gradify page writes them the same
   let curPN = { prev: null, next: null };
   const inLesson = () => Boolean(curLesson && root.dataset.view === "lesson");
+  const inStep = () => Boolean(curLesson && root.dataset.view === "step");
   shortcuts([
+    { keys: "ArrowLeft", label: "Previous step", group: "Step by step", when: () => inStep() && Boolean(main.querySelector(".ls-back")), run: () => main.querySelector(".ls-back").click() },
+    { keys: "ArrowRight", label: "Next step (once its check is answered)", group: "Step by step", when: () => inStep() && Boolean(main.querySelector(".ls-go")), run: () => main.querySelector(".ls-go").click() },
     { keys: "ArrowLeft", label: "Previous lesson", group: "In a lesson", when: () => inLesson() && Boolean(curPN.prev), run: () => go(`lesson/${curPN.prev.id}`) },
     { keys: "ArrowRight", label: "Next lesson", group: "In a lesson", when: () => inLesson() && Boolean(curPN.next), run: () => go(`lesson/${curPN.next.id}`) },
     { keys: "n", label: "The recommended next step", group: "In a lesson", when: inLesson, run: () => main.querySelector(".gx-switch .gx-res.primary")?.click() },
@@ -1268,7 +1284,7 @@ export function mountCourse(root, cfg) {
           <span class="cx-bmeta" aria-hidden="true"><span class="cx-bbar"><i></i></span><small><b>${fin ? "Finished" : `${pct}%`}</b> · ${ago(r.t)}</small></span></a></li>`; }).join("")}</ul></section>` : "";
     main.innerHTML = `${weekHtml}<section class="cx-hero g-gleam" style="--a:${t0.from};--b:${t0.to}">
         <div class="cx-herol">${heroArt(`${cfg.name} ${cfg.site}`, { cls: "co-heroart" })}
-          <span class="co-kicker">${started ? `${hello} · pick up where you left off` : `Welcome to ${esc(cfg.name)}`}</span>
+          <span class="co-kicker">${started ? `${hello} · pick up where you left off` : `Welcome to ${esc(cfg.name)}`}</span>${mineChip()}
           ${nl ? `<p class="cx-path"><a href="#/learn/${nl.unit.id}">${U} ${nl.unit.n} · ${esc(nl.unit.title)}</a>${g?.title ? `<span>›</span><span>${nl.unit.n}.${gi + 1} ${esc(g.title)}</span>` : ""}</p>
           <h2>${esc(nl.title)}</h2>
           <p class="cx-herometa">Lesson ${nl.i + 1} of ${nl.unit.lessons.length} · ${STATUS[statusOf(nl.id)].label}${depth > 0.05 && !S.done[nl.id] ? ` · ${pc(depth)} read` : ""}</p>
@@ -1427,6 +1443,7 @@ export function mountCourse(root, cfg) {
       ...heads,
       ...(main.querySelector("#co-recap") ? [["co-recap", "Recap"]] : []),
       ...(nQ ? [["co-check", `Check yourself (${nQ})`]] : []),
+      ...(main.querySelector("#co-exam") ? [["co-exam", "Exam practice"]] : []),
       ...(main.querySelector(".co-trylab") ? [["co-trylab", "Try it yourself"]] : []),
       ...(N ? [["co-deeper", "Go deeper"]] : []),
       ...(main.querySelector("#co-refs") ? [["co-refs", "Sources"]] : []),
@@ -1761,6 +1778,33 @@ export function mountCourse(root, cfg) {
   // The same notes as the lesson page, as orient → diagnose → concept blocks → practise → consolidate → prove → next.
   // One thing to do per screen and one primary action (Continue). Answers are recorded exactly as on the lesson page
   // (wirePractice), progress is saved on every step, and the lesson page stays available as Notes mode.
+  // The student's own specification (kit/core/studying.js): a chip on the course and its lessons, and on each lesson
+  // whether it was matched to a part of that specification (kit/core/spec-fit.js): on it, or perhaps beyond it.
+  function mineChip(small = false) {
+    const m = studyingNow(cfg.slug);
+    if (m) return `<a class="co-chip co-mine" href="/explore.html#/spec/${encodeURIComponent(m.spec)}" title="Your specification: see its topics, or change it">${ic("target")} ${small ? "" : "Your course: "}${esc(m.name)} · Change</a>`;
+    return subjectById(cfg.slug) ? `<a class="co-chip co-mine off" href="/explore.html#/subject/${esc(cfg.slug)}">${ic("target")} Choose your exam board</a>` : "";
+  }
+  async function paintFit(id) {
+    const m = studyingNow(cfg.slug); if (!m?.cat) return;
+    const f = await specFit(m, id), el = main.querySelector(".co-specfit");
+    if (!f.known || !el || curLesson?.id !== id) return;
+    const on = f.sections.length, more = on > 3 ? ` and ${on - 3} more` : "";
+    el.hidden = false; el.classList.toggle("off", !on);
+    el.innerHTML = on
+      ? `${ic("check")}<span><b>On your specification.</b> ${esc(m.name)}: ${f.sections.slice(0, 3).map((x) => `${esc(x.ref)} ${esc(x.title)}`).join("; ")}${more}.</span>`
+      : `${ic("target")}<span><b>Maybe beyond your specification.</b> This lesson wasn't matched to any part of ${esc(m.name)}. It can still help, but check <a href="/explore.html#/spec/${encodeURIComponent(m.spec)}">what's on it</a> before you spend revision time here.</span>`;
+  }
+
+  // Step-by-step is how a lesson with two or more sections opens, unless the learner chose to read lessons as notes
+  // (the notes icon in step mode, or "Read as notes"); "Learn it step by step" on the lesson page switches back.
+  // The choice is per device and covers every course.
+  const LVK = "gradify:lessonView";
+  const lessonViewPref = () => { try { return localStorage.getItem(LVK) || "step"; } catch { return "step"; } };
+  const stepped = (N) => lessonSteps(N).flow.blocks.length >= 2;
+  const resumeStep = (id) => (S.done[id] ? 0 : S.step?.[id] || 0);
+  document.addEventListener("click", (e) => { const a = e.target.closest?.("[data-lview]"); if (a) try { localStorage.setItem(LVK, a.dataset.lview); } catch {} });
+
   async function viewStep(id, at = 0) {
     const l = byId[id]; if (!l) return go("learn");
     if (!(await gate("lesson", id, { course: cfg.slug, store }))) { main.innerHTML = lockedHtml("lesson"); return; }
@@ -1776,7 +1820,7 @@ export function mountCourse(root, cfg) {
     let body = "", needsAnswer = 0, primary = n < steps.length - 1 ? "Continue" : "";
     if (s.kind === "orient") {
       body = `<span class="ls-kicker">${esc(cfg.name)} · ${U} ${u.n}${l.module ? ` · ${esc(l.module)}` : ""}</span><h1 class="ls-title" tabindex="-1">${esc(l.title)}</h1>${N.lead ? `<p class="ls-lead">${inline(N.lead)}</p>` : ""}
-        <p class="ls-meta"><span>${ic("clock")} About ${mins} min</span><span>${ic("grid")} ${F.blocks.length} concept${F.blocks.length === 1 ? "" : "s"}</span>${N.level ? `<span>${esc(N.level)}</span>` : ""}</p>
+        <p class="co-specfit" hidden></p><p class="ls-meta"><span>${ic("clock")} About ${mins} min</span><span>${ic("grid")} ${F.blocks.length} concept${F.blocks.length === 1 ? "" : "s"}</span>${N.level ? `<span>${esc(N.level)}</span>` : ""}</p>
         ${N.objectives.length ? `<section class="ls-card"><h2>By the end you can</h2><ul class="ls-objs">${objList(N.objectives.map((_, k) => k + 1))}</ul></section>` : ""}
         ${buildsOnHtml(id)}`;
       primary = F.diagnose.length ? "Start with a quick check" : "Start";
@@ -1795,6 +1839,8 @@ export function mountCourse(root, cfg) {
       needsAnswer = B.checks.length;
     } else if (s.kind === "practise") {
       body = `<span class="ls-kicker">Practise</span><h1 class="ls-title" tabindex="-1">Put it together</h1><p class="ls-lead">These get harder as you go. A hint and another explanation are there if you're stuck.</p>${qBlock(s.questions)}`;
+    } else if (s.kind === "exam") {
+      body = `<span class="ls-kicker">Exam practice</span><h1 class="ls-title" tabindex="-1">Answer as in the exam</h1><p class="ls-lead">Write your answer, then open the mark scheme and tick the points you made. ${s.questions.length} question${s.questions.length > 1 ? "s" : ""}.</p>${qBlock(s.questions)}`;
     } else if (s.kind === "consolidate") {
       const C = F.consolidate;
       body = `<span class="ls-kicker">Consolidate</span><h1 class="ls-title" tabindex="-1">What to remember</h1>
@@ -1811,13 +1857,13 @@ export function mountCourse(root, cfg) {
         ${N.objectives.length ? `<section class="ls-card"><h2>What you've shown</h2><ul class="ls-objs">${N.objectives.map((o, k) => { const ok = shown.has(k + 1), at = ok ? -1 : steps.findIndex((x) => x.kind === "block" && x.block.objectives.includes(k + 1));
           return `<li class="${ok ? "ok" : ""}"><span class="ls-ob">${ok ? "✓" : k + 1}</span>${inline(o)}<small>${ok ? "Shown in your answers" : at >= 0 ? `Not shown yet · <a href="${href(at)}">Revisit this concept</a>` : "Not shown yet"}</small></li>`; }).join("")}</ul></section>` : ""}
         ${(() => { const b = buildsOnHtml(id); return b && b.includes("review first") ? `<section class="ls-card"><h2>Worth revisiting first</h2><p>This lesson builds on these. Your answers there suggest a quick review would help.</p>${b}</section>` : ""; })()}
-        <div class="ls-tools">${S.done[id] ? "" : `<button type="button" class="btn btn-light lg" data-done>Complete lesson · +${XP.lesson} XP</button>`}${nextL ? `<a class="btn btn-ghost lg" href="${href(0).replace(id, nextL.id)}">Next lesson: ${esc(nextL.title)}</a>` : ""}<a class="ls-tool" href="#/lesson/${id}">${ic("notes")} Read as notes</a></div>`;
+        <div class="ls-tools">${S.done[id] ? "" : `<button type="button" class="btn btn-light lg" data-done>Complete lesson · +${XP.lesson} XP</button>`}${nextL ? `<a class="btn btn-ghost lg" href="${href(0).replace(id, nextL.id)}">Next lesson: ${esc(nextL.title)}</a>` : ""}<a class="ls-tool" href="#/lesson/${id}?notes" data-lview="notes">${ic("notes")} Read as notes</a></div>`;
       primary = "";
     }
     main.innerHTML = `<article class="ls" style="--a:${t.from};--b:${t.to}">
-      <header class="ls-bar"><a class="ls-back" href="${n ? href(n - 1) : `#/lesson/${id}`}" aria-label="${n ? "Previous step" : "Back to the lesson"}">${ic("left")}</a>
+      <header class="ls-bar"><a class="ls-back" href="${n ? href(n - 1) : `#/learn/${u.id}`}" aria-label="${n ? "Previous step" : `Back to ${esc(u.title)}`}">${ic("left")}</a>
         <ol class="ls-prog" aria-label="Step ${n + 1} of ${steps.length}">${steps.map((x, k) => `<li class="${k < n ? "done" : k === n ? "here" : ""}"><a href="${href(k)}" tabindex="${k <= (S.step[id] || 0) ? 0 : -1}" aria-label="Step ${k + 1}${k === n ? " (current)" : ""}"></a></li>`).join("")}</ol>
-        <a class="ls-close" href="#/lesson/${id}" aria-label="Leave step-by-step and read as notes">${ic("notes")}</a></header>
+        <a class="ls-close" href="#/lesson/${id}?notes" data-lview="notes" aria-label="Leave step-by-step and read as notes" title="Read as notes">${ic("notes")}</a></header>
       <div class="ls-body">${body}</div>
       ${primary ? `<footer class="ls-foot"><a class="btn btn-light lg ls-go${needsAnswer ? " off" : ""}" href="${href(n + 1)}" ${needsAnswer ? 'aria-disabled="true"' : ""}>${esc(primary)}</a>${needsAnswer ? `<p class="ls-why">Answer ${needsAnswer === 1 ? "the question" : "each question"} to continue</p>` : ""}</footer>` : ""}
     </article>`;
@@ -1859,6 +1905,7 @@ export function mountCourse(root, cfg) {
     });
     scrollTo(0, 0);
     main.querySelector(".ls-title")?.focus({ preventScroll: true });
+    if (s.kind === "orient") paintFit(id);
   }
 
   async function viewLesson(id) {
@@ -1872,6 +1919,9 @@ export function mountCourse(root, cfg) {
     lt.start(id);
     if (S.done[id] || S.time?.[id]?.v) ledger({ event: "lesson_revisited", concept: `${cfg.slug}:${id}`, source: "course", detail: { visits: (S.time?.[id]?.v || 0) + 1, done: Boolean(S.done[id]) } });
     const u = l.unit, t = trackOf(u), N = await notesFor(l); clearTimeout(skT);
+    // a plain lesson link opens step by step; a link to a section, a search hit or "Read as notes" opens the notes
+    { const [, , sec] = location.hash.replace(/^#\/?/, "").split("?")[0].split("/"), q = location.hash.split("?")[1] || "";
+      if (N && !sec && !/(^|&)(notes|create|q)(=|&|$)/.test(q) && lessonViewPref() === "step" && stepped(N)) { location.replace(`#/step/${id}/${resumeStep(id)}`); return; } }
     const prev = u.lessons[l.i - 1], next = u.lessons[l.i + 1] || units[u.n]?.lessons[0];
     const F = N ? lessonFrame(N) : null, nQ = N?.items?.length || 0;
     // complete, in every mode, once the final check has been tried (kit/course/blocks.js finalCheck; owner, 25 Nov 2026)
@@ -1910,12 +1960,10 @@ export function mountCourse(root, cfg) {
           <span class="cx-secname" aria-hidden="true" hidden></span>
           <div class="cx-lact cx-strip" role="toolbar" aria-label="This lesson">
             <span class="cx-save" hidden></span>
+            <button type="button" class="cx-sa" data-strip-practise aria-label="Practise this lesson: questions, exam practice and flashcards">${ic("target")}<span>Practise</span>${ic("down", "cx-sa-chev")}</button>
             ${N ? `<button type="button" class="cx-sa" data-strip-notes aria-label="Your notes" title="Your notes, highlights and bookmarked sections (M)">${ic("notes")}<span>Notes</span><i class="cx-sa-n" hidden></i></button>` : ""}
-            ${N?.cards.length ? `<button type="button" class="cx-sa" data-cards aria-label="Flashcards" title="This lesson's flashcards">${ic("cards")}<span>Flashcards</span></button>` : ""}
-            ${nQ ? `<a class="cx-sa" href="#co-check" data-jump="co-check" aria-label="Questions" title="Check yourself: ${nQ} question${nQ > 1 ? "s" : ""}">${ic("target")}<span>Questions</span></a>` : ""}
             <button type="button" class="cx-sa" data-mark aria-pressed="${marked(id)}" aria-label="Bookmark this lesson" title="Bookmark this lesson (B)">${ic(marked(id) ? "bookmarked" : "bookmark")}<span>${marked(id) ? "Bookmarked" : "Bookmark"}</span></button>
             <button type="button" class="cx-sa" data-strip-create aria-label="Create from this lesson" title="Flashcards, a mind map, a quiz, notes, a plan or a pathway, already set up for this lesson">${ic("plus")}<span>Create</span></button>
-            <button type="button" class="cx-sa" data-strip-related aria-label="Related" title="What it builds on and connects to">${ic("link")}<span>Related</span></button>
             <button type="button" class="cx-ib" data-strip-view title="Reading: summary, key points, listen, focus, text settings" aria-label="Reading options">${ic("text")}</button>
             <span class="cx-pn">${prev ? `<a class="cx-ib" href="#/lesson/${prev.id}" title="Previous: ${esc(prev.title)} (←)" aria-label="Previous lesson">${ic("left")}</a>` : `<span class="cx-ib off">${ic("left")}</span>`}<small>${l.i + 1} / ${u.lessons.length}</small>${next ? `<a class="cx-ib" href="#/lesson/${next.id}" title="Next: ${esc(next.title)} (→)" aria-label="Next lesson">${ic("right")}</a>` : `<span class="cx-ib off">${ic("right")}</span>`}</span>
           </div>
@@ -1925,9 +1973,9 @@ export function mountCourse(root, cfg) {
       <div class="mv-page co-notes" style="--c:${t.from}">
         <header class="co-lhead"><span class="co-licon co-lart">${(() => { const k = subjectOf(`${l.title} ${l.module || ""} ${u.title}`); return heroArt(k !== "course" ? k : `${cfg.name} ${cfg.site}`); })()}</span>
           <span class="kicker">${esc(t.name)} · ${U} ${u.n}${l.module ? ` · ${esc(l.module)}` : ""}</span><h1>${esc(l.title)}</h1>${N?.lead ? `<p class="mv-lead">${inline(N.lead)}</p>` : ""}
-          <div class="mv-chips"><span class="co-chip cx-stchip s-${statusOf(id)}">${dot(statusOf(id))} ${STATUS[statusOf(id)].label}</span>${S.done[id] ? "" : `<span class="co-chip">${ic("bolt")} +${XP.lesson} XP</span>`}${mins ? `<span class="co-chip">${ic("clock")} About ${mins} min</span>` : ""}${N?.level ? `<span class="co-chip">${esc(N.level)}</span>` : ""}</div></header>
+          <div class="mv-chips"><span class="co-chip cx-stchip s-${statusOf(id)}">${dot(statusOf(id))} ${STATUS[statusOf(id)].label}</span>${S.done[id] ? "" : `<span class="co-chip">${ic("bolt")} +${XP.lesson} XP</span>`}${mins ? `<span class="co-chip">${ic("clock")} About ${mins} min</span>` : ""}${N?.level ? `<span class="co-chip">${esc(N.level)}</span>` : ""}${mineChip(true)}</div><p class="co-specfit" hidden></p></header>
         ${N && cfg.reviewLine ? `<p class="co-reviewed">${reviewLine(u)}</p>` : ""}
-        ${N && (LEARN_PILOTS[cfg.slug] || []).includes(id) ? `<a class="btn btn-light lg co-learnstep" href="#/step/${id}/0">${ic("play")} Learn it step by step <small>New · one idea at a time, with a check after each</small></a>` : ""}
+        ${N && stepped(N) ? `<a class="btn btn-light lg co-learnstep" href="#/step/${id}/${resumeStep(id)}" data-lview="step">${ic("play")} Learn it step by step <small>One idea at a time, with a check after each</small></a>` : ""}
         ${buildsOnHtml(id)}
         ${N ? F.top.replace(/<(\/?)h3>/g, "<$1h2>") : ""}
         ${N && N.blocks.filter((b) => b.t === "h").length > 1 ? `<div class="co-viewbar">${densityHtml("lesson-view")}<button type="button" class="gx-link" data-secall aria-pressed="false">Collapse all sections</button></div><p class="co-compactnote" hidden>Key points only: the first paragraph, lists, key ideas and equations of each section. Worked examples, mistakes and diagrams are in the full lesson.</p>` : ""}
@@ -1960,6 +2008,7 @@ export function mountCourse(root, cfg) {
       <nav class="co-pn cx-pn3" aria-label="Other lessons">${card(prev, "prev")}${upCard}${nextCard}</nav>
       <aside class="cx-rings" aria-label="Your progress in this lesson">${[["read", "Read", "book"], ...(nQ ? [["check", "Checks", "target"]] : []), ["steps", "Steps", "check"]].map(([k, t, icn]) => `<div class="cx-rr" data-ring="${k}"><span class="cx-rri">${icn ? ic(icn) : ""}<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.5" class="bg"/><circle cx="18" cy="18" r="15.5" class="fg" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg></span><b>0%</b><small>${t}</small></div>`).join("")}</aside>
     </article>`;
+    paintFit(id);
     // the rail beside the lesson: its sections, how far through you are, and its questions
     lessonRail = () => railHtml(l, N, nQ, mins, { u, g, nextL, quizNext });
     addSave(main.querySelector(".cx-lact .cx-save"));
@@ -1997,6 +2046,16 @@ export function mountCourse(root, cfg) {
         const at = secs[Math.min(1, secs.length - 1)];
         at.insertAdjacentHTML("afterend", `<section class="co-check co-quick" id="co-quick" aria-label="Quick check"><h3 class="co-part">${ic("bolt")} Quick check</h3></section>`);
         at.nextElementSibling.append(q1);
+      }
+    }
+    // exam practice: the lesson's exam-style questions (EXAM: in the notes, kit/assess/types.js) in their own part
+    // after the checks, answered as in the exam and marked against the mark scheme
+    {
+      const ex = [...main.querySelectorAll("#co-check .co-qn")].filter((q) => q.querySelector(".aq-type-exam"));
+      if (ex.length) {
+        main.querySelector("#co-check").insertAdjacentHTML("afterend", `<section class="co-check co-exam" id="co-exam" aria-label="Exam practice"><header><h3 class="co-part">${ic("notes")} Exam practice</h3></header><p class="co-examintro">Answer as you would in the exam, then open the mark scheme and tick the points you made. ${ex.length} question${ex.length > 1 ? "s" : ""}, ${ex.reduce((a, q) => a + Number(q.querySelector(".aq-marks")?.textContent.match(/\d+/)?.[0] || 0), 0)} marks.</p></section>`);
+        main.querySelector("#co-exam").append(...ex);
+        wireExam(main.querySelector("#co-exam"), l);
       }
     }
     wirePractice(main, "lesson", id);
@@ -2041,7 +2100,22 @@ export function mountCourse(root, cfg) {
       "-",
       { icon: "route", label: "A pathway", sub: "Learn, check, fix the gaps, re-test: step by step", run: () => pathwayDialog(here, { store }) },
     ]);
-    main.querySelector("[data-strip-related]")?.addEventListener("click", () => relatedTopics());
+    // Practise: every way to test yourself on this lesson, in one menu (the strip used to have a button for each).
+    // A section is reached through the lesson's own in-page jump (it opens folded sections and finds the quick check)
+    const goTo = (to) => { const a = document.createElement("a"); a.dataset.jump = to; a.hidden = true; main.append(a); a.click(); a.remove(); };
+    practiseMenu?.stop(); practiseMenu = popMenu(main.querySelector("[data-strip-practise]"), "", () => {
+      // the exam-style questions sit in their own part (#co-exam), so they aren't counted in Check yourself
+      const nE = main.querySelectorAll("#co-exam .co-qn").length, nC = Math.max(0, nQ - nE);
+      return [
+        "In this lesson",
+        nC ? { icon: "target", label: "Check yourself", sub: `${nC} question${nC > 1 ? "s" : ""}, marked as you go`, run: () => goTo("co-check") } : null,
+        nE ? { icon: "edit", label: "Exam practice", sub: `${nE} question${nE > 1 ? "s" : ""}: write an answer, then mark it against the mark scheme`, run: () => { track("exam_practice_open", cfg.site); goTo("co-exam"); } } : null,
+        N?.cards.length ? { icon: "cards", label: "Flashcards", sub: `${N.cards.length} card${N.cards.length > 1 ? "s" : ""} from this lesson`, run: () => main.querySelector("[data-cards]")?.click() } : null,
+        "Beyond this lesson",
+        { icon: "clock", label: "Target test", sub: `5 minutes on ${g?.title || l.title}`, run: () => { location.hash = `#/target/${encodeTest({ minutes: 5, scope: "lessons", lessons: (g?.lessons || [l]).map((x) => x.id) })}`; } },
+        { icon: "trophy", label: `${U} ${u.n} quiz`, sub: S.quiz[u.id] ? `Best ${pc(S.quiz[u.id].best)}` : u.title, run: () => { location.hash = `#/quiz/${u.id}`; } },
+      ];
+    });
     main.querySelector("[data-pathway]")?.addEventListener("click", () => pathwayDialog(flowCtx(l), { store }));
     viewMenu?.stop(); viewMenu = popMenu(main.querySelector("[data-strip-view]"), "", () => {
       const compact = Boolean(main.querySelector(".co-lesson.gx-compact"));
@@ -2055,6 +2129,7 @@ export function mountCourse(root, cfg) {
         "Look something up",
         N ? { icon: "notes", label: "Summary", sub: "The key ideas on one page", key: "r", run: () => revisionNotes() } : null,
         { icon: "inbox", label: "Definitions and formulas", sub: "With the specification it covers", key: "p", run: () => lessonPanel() },
+        { icon: "link", label: "Related topics", sub: "What it builds on and connects to", run: () => relatedTopics() },
         { icon: "search", label: "Search the course", key: "/", run: () => palette.open() },
         "-",
         { icon: "text", label: "Text and reading settings", sub: "Size, font, spacing, line focus", run: () => import("../core/access-panel.js").then((m) => m.openAccessPanel(main.querySelector("[data-strip-view]"))) },
@@ -2077,7 +2152,13 @@ export function mountCourse(root, cfg) {
       sectionFold?.stop(); sectionFold = wireSections(prose, { scope: cfg.slug, key: `shut:${id}`, allBtn: main.querySelector("[data-secall]") });
       // the reading as varied, figure-led sections (kit/course/layout.js): loaded when needed, laid out inside each
       // section's fold body, and only while this lesson is still the one on screen
-      if (prose) import("./layout.js").then((m) => { if (curLesson === l && prose.isConnected) m.layoutLesson([...prose.querySelectorAll("section[id^='co-s']")], { hostOf: (s) => s.querySelector(":scope > .gx-secb") || s }); }).catch(() => {});
+      if (prose) import("./layout.js").then((m) => {
+        if (curLesson !== l || !prose.isConnected) return;
+        m.layoutLesson([...prose.querySelectorAll("section[id^='co-s']")], { hostOf: (s) => s.querySelector(":scope > .gx-secb") || s });
+        // files: the notes, the flashcards and the diagrams to keep, under the end of the lesson
+        const end = main.querySelector(".cx-endfolds");
+        if (end && N) end.after(Object.assign(m.filesPanel({ title: l.title, notes: prose, cards: N.cards || [], figures: m.figuresOf(prose) }), { id: "co-files" }));
+      }).catch(() => {});
       wireDensity(main.querySelector(".co-viewbar"), { target: main.querySelector(".co-lesson"), scope: cfg.slug, key: "compact", onChange: (v) => { const n = main.querySelector(".co-compactnote"); if (n) n.hidden = v !== "compact"; } });
     }
     // (after the sections fold, so each heading's own tools sit beside its fold button rather than inside it)
@@ -2195,6 +2276,41 @@ export function mountCourse(root, cfg) {
   // One request to the course-tutor function (kit/data/functions.js turns every failure into a clear message)
   // teaching experiments (kit/intel/experiments.js): the first use of each tutor mode on a lesson, per page view
   const tutorLogged = new Set();
+  // Exam practice: counted (anonymously, kit/core/analytics.js EXAM_EVENTS) when a mark scheme is shown and a mark
+  // recorded, to see whether it's used. With EXAM_AI on, a written answer can also be marked by Gradify AI (the
+  // tutor's "mark" mode, supabase/functions/_shared/tutor.js): the marking points are its rubric, so each point it
+  // rates "met" is ticked, the rest are left for the learner to check, and the mark is still theirs to record.
+  function wireExam(sec, l) {
+    sec.addEventListener("click", (e) => {
+      if (e.target.closest(".aq-submit")) track("exam_scheme", cfg.site);
+      else if (e.target.closest(".aq-self")) track("exam_marked", cfg.site);
+    });
+    if (!EXAM_AI) return;
+    sec.querySelectorAll(".aq-type-exam").forEach((box) => {
+      const it = pageQs.get(box.dataset.key), Q = it?.Q;
+      if (!Q || Q.points.length > 12) return;
+      box.querySelector(".aq-score")?.insertAdjacentHTML("afterend", `<div class="aq-ai"><button type="button" class="btn btn-light lg btn-sm" data-exam-ai><span>${ic("ai")} Mark it with Gradify AI</span></button><div class="aq-ai-out" aria-live="polite"></div></div>`);
+      const btn = box.querySelector("[data-exam-ai]"), out = box.querySelector(".aq-ai-out"), text = box.querySelector(".aq-text");
+      btn.addEventListener("click", async () => {
+        const answer = text.value.trim();
+        // the tutor needs a written answer of a few sentences (an answer on paper is self-marked)
+        if (answer.length < 40) { out.innerHTML = `<p class="co-empty">Write a fuller answer here first (a few sentences), or tick the points yourself.</p>`; return; }
+        btn.disabled = true; out.innerHTML = `<p class="co-empty">Gradify AI is marking your answer…</p>`; track("exam_ai", cfg.site);
+        try {
+          const brief = `A ${Q.marks}-mark exam-style question: one mark for each marking point made, up to ${Q.marks}${Q.links.length ? "; full marks need the linking point" : ""}. Each rubric criterion is one marking point.`;
+          const { feedback } = await askTutor({ mode: "mark", task: { title: l.title, brief, prompt: Q.q, rubric: Q.points, model: Q.model }, answer });
+          // a criterion's rating ticks its point: by position, as the tutor is asked to keep the rubric's order
+          Q.points.forEach((p, i) => {
+            const c = feedback.criteria?.[i], x = box.querySelector(`[data-pt="${i}"]`);
+            if (c && x) { x.checked = c.rating === "met"; x.dispatchEvent(new Event("change")); }
+          });
+          box.dataset.ai = "1";
+          out.innerHTML = feedbackHtml(feedback);
+        } catch (err) { out.innerHTML = err.signin ? signinLine("Marking with AI", "tick the points yourself") : `<p class="co-empty">${esc(err.message)}</p>`; }
+        btn.disabled = false;
+      });
+    });
+  }
   async function askTutor(body) {
     const lid = body.lesson?.id, k = `${body.mode}:${lid}`;
     if (lid && body.mode && !tutorLogged.has(k)) { tutorLogged.add(k); ledger(tutorEvent({ site: cfg.site, subject: cfg.slug, lesson: lid, mode: body.mode })); }
@@ -2407,7 +2523,7 @@ export function mountCourse(root, cfg) {
     const notes = Object.assign({}, ...(await Promise.all(units.filter((u) => need.has(u.id)).map(unitNotes))));
     const items = due.map((q) => ({ q, it: notes[q.lesson]?.items?.find((i) => i.key === q.id) })).filter((x) => x.it);
     main.innerHTML = `<div class="co-intro"><span class="co-kicker">Revisit</span><h2>${items.length} ${items.length === 1 ? "question" : "questions"} to bring back</h2><p>Answer without looking at the notes first. Recalling something just as it starts to fade is what makes it last. These answers count as retention evidence in My progress.</p></div>
-      <div class="co-plist">${items.map(({ q, it }) => `<div class="co-prob"><div class="co-pmeta"><a href="#/lesson/${it.l.id}">${U} ${it.l.unit.n} · ${esc(it.l.title)}</a><span>${q.reason === "wrong" ? "Wrong last time" : `Last right ${Math.round((Date.now() - q.lastAt) / DAY)}d ago`}</span></div>${qHtml(it)}</div>`).join("")}</div>`;
+      <div class="co-plist">${items.map(({ q, it }) => `<div class="co-prob"><div class="co-pmeta"><a href="#/lesson/${it.l.id}">${U} ${it.l.unit.n} · ${esc(it.l.title)}</a><span>${returnLabel(q, it)}</span></div>${qHtml(it)}</div>`).join("")}</div>`;
     wirePractice(main.querySelector(".co-plist"), "review", "retrieval");
   }
   // Target my weaknesses (kit/learning/targets.js): questions from the lessons where the learner's own answers show
@@ -2537,17 +2653,28 @@ export function mountCourse(root, cfg) {
           <span class="cx-pglass" aria-hidden="true"><i></i><i></i><i></i><i></i>${due ? `<em>${due} due</em>` : `<em class="ok">${ic("check")} Caught up</em>`}</span>
           <span class="cx-plabel"><b>${esc(u.title)}</b><small>${cs.length} card${cs.length === 1 ? "" : "s"}</small></span></a>`; }).join("")}</div></section>`;
   }
+  // how a returning question is labelled: a part-marked written answer says what it got, not "wrong"
+  const returnLabel = (q, it) => {
+    if (q.reason !== "wrong") return `Last right ${Math.round((Date.now() - q.lastAt) / DAY)}d ago`;
+    const Q = it?.Q, marks = Q?.type === "exam" ? Q.marks : 0;
+    if (marks && q.lastScore > 0) {
+      const got = Math.round(q.lastScore * marks), last = [...(S.attempts || [])].reverse().find((a) => a.question?.id === q.id);
+      const missedLink = Q.links?.length && !(last?.response?.points || []).some((i) => Q.links.includes(i));
+      return got === marks - 1 && missedLink ? `Nearly: ${got} of ${marks} marks, missed the linking point` : `${got} of ${marks} marks last time`;
+    }
+    return marks ? `0 of ${marks} marks last time` : "Not right last time";
+  };
   async function viewRevise() {
     await reviewPool(); paintHud();
     const due = dueCards().length, total = cardPool.length, rq = revisionQueue(S.attempts || [], { limit: 200 }).length, w = weakTargets(), studied = Object.keys(S.done).length;
     const ready = units.filter((u) => unitDone(u) === u.lessons.length && !S.quiz[u.id]?.pass), written = units.filter(isWritten);
     const T = S.ttPrefs || { minutes: 10, focus: "mixed", scope: w.length ? "weak" : studied ? "studied" : "units", units: [] };
-    const card = (icon, kick, h, d, href, cta, n, off) => `<${off ? "div" : `a href="${href}"`} class="cx-rcard ${off ? "off" : ""}${icon === "cards" && n ? " cx-deck" : ""}" style="--n:${Math.min(3, Math.max(0, (n || 0) - 1))}"><span class="cx-rci">${ic(icon)}${n ? `<i>${n}</i>` : ""}</span><span class="co-kicker">${kick}</span><b>${h}</b><p>${d}</p><span class="cx-rgo">${cta} ${off ? "" : ic("right")}</span></${off ? "div" : "a"}>`;
+    const card = (icon, kick, h, d, href, cta, n, off) => `<${off ? "div" : `a href="${href}"`} class="cx-rcard ${off ? "off" : ""}${icon === "cards" && n ? " cx-deck" : ""}" style="--n:${Math.min(3, Math.max(0, (n || 0) - 1))}"><span class="cx-rci">${ic(icon)}${n ? `<i>${n}</i>` : ""}</span><span class="co-kicker">${kick}</span><b>${h}</b><p>${d}</p><span class="cx-rgo">${cta} ${ic("right")}</span></${off ? "div" : "a"}>`;
     main.innerHTML = `<div class="co-intro"><span class="co-kicker">Revise</span><h2>Revise what matters most</h2><p>Learn → recall → apply → review → improve. Everything here comes from your own answers: what's due, what you got wrong, and what's slipping.</p></div>
       ${pocketsHtml()}
       <div class="cx-rgrid">
         ${card("cards", "Spaced review", due ? `${due} flashcard${due === 1 ? "" : "s"} due` : total ? "All caught up" : "No cards yet", total ? `${Object.keys(S.cards).length} of ${total} cards seen. Each comes back just before you'd forget it.` : "Complete lessons and their flashcards join your review queue.", "#/review", due ? "Review now" : "Open", due, !due && !total)}
-        ${card("clock", "Retrieval", rq ? `${rq} question${rq === 1 ? "" : "s"} to bring back` : "Nothing due", "Wrong answers return in hours; right ones at 1, 3, 7, 21 and 60 days.", "#/review/questions", "Revisit", rq, !rq)}
+        ${card("clock", "Retrieval", rq ? `${rq} question${rq === 1 ? "" : "s"} to bring back` : "Nothing due", "Wrong answers, and written answers short of full marks, return in hours; right ones at 1, 3, 7, 21 and 60 days.", "#/review/questions", "Revisit", rq, !rq)}
         ${card("target", "Weak spots", w.length ? `${w.length} weak lesson${w.length === 1 ? "" : "s"}` : "None measured", w.length ? esc(w.slice(0, 2).map((x) => byId[x.lesson]?.title).filter(Boolean).join(", ")) : "Only your own answers can mark something as weak. Nothing does yet.", "#/review/weak", "Practise", w.length, !w.length)}
         ${card("trophy", `${U} quizzes`, ready.length ? `${ready.length} quiz${ready.length === 1 ? "" : "zes"} ready` : "Quizzes", ready.length ? esc(ready.slice(0, 2).map((u) => `${U} ${u.n}: ${u.title}`).join(" · ")) : `Ten questions at the end of each ${u1}. Pass with 75% for +${XP.quiz} XP.`, ready.length ? `#/quiz/${ready[0].id}` : "#/learn", ready.length ? "Take it" : "See the syllabus", ready.length)}
       </div>
@@ -3152,7 +3279,7 @@ export function mountCourse(root, cfg) {
     const count = (f) => units.filter(f).reduce((a, u) => a + u.lessons.length, 0);
     main.innerHTML = `<section class="co-hero g-gleam" style="--a:${t0.from};--b:${cfg.tracks.at(-1).to}">${heroArt(`${cfg.name} ${cfg.site}`, { cls: "co-heroart" })}
         <div class="co-herotext"><h2>${esc(O.headline || cfg.name)}</h2><p>${esc(O.intro)}</p>
-          <div class="co-row co-herogo">${(() => { const rl = started ? resumeLesson() || nl : nl; return rl ? `<a class="btn btn-light lg co-start1" href="${started ? resumeHref(rl) : `#/lesson/${rl.id}`}"><span>${ic("play")} ${started ? `Continue: ${esc(rl.title)}` : `Start the first lesson`}</span></a>` : ""; })()}<a class="co-link co-pathlink" href="#/paths">or choose a path</a>${subjectById(cfg.slug) ? `<a class="co-link co-pathlink" href="/explore.html#/subject/${esc(cfg.slug)}">exam boards and qualifications</a>` : ""}</div>
+          <div class="co-row co-herogo">${(() => { const rl = started ? resumeLesson() || nl : nl; return rl ? `<a class="btn btn-light lg co-start1" href="${started ? resumeHref(rl) : `#/lesson/${rl.id}`}"><span>${ic("play")} ${started ? `Continue: ${esc(rl.title)}` : `Start the first lesson`}</span></a>` : ""; })()}<a class="co-link co-pathlink" href="#/paths">or choose a path</a></div>${mineChip()}
           <p class="co-herosmall">${units.length} ${u1}s · ${lessons.length.toLocaleString()} lessons${ixs.length ? ` · ${ixs.length} interactives` : ""}${nl && !started ? ` · first lesson: ${esc(nl.title)}` : ""}</p></div>
       </section>
       ${feat.length ? `<section class="co-osec"><div class="co-intro"><h2>Try it</h2></div><div class="co-herolab">${ixCard(feat[0], true)}</div></section>` : ""}
@@ -3236,7 +3363,7 @@ export function mountCourse(root, cfg) {
     paintCrumbs(view, arg);
     const fpref = (() => { try { return localStorage.getItem(FK) === "1"; } catch { return false; } })();
     if (view === "lesson") { if (fpref !== focusOn()) setFocus(fpref); } else if (focusOn()) { document.documentElement.classList.remove("cx-focus"); document.querySelector(".cx-focusx")?.remove(); }
-    ctxBar?.stop(); ctxBar = null; sectionFold?.stop(); sectionFold = null; reading?.stop(); reading = null; viewMenu?.stop(); viewMenu = null; createMenu?.stop(); createMenu = null;
+    ctxBar?.stop(); ctxBar = null; sectionFold?.stop(); sectionFold = null; reading?.stop(); reading = null; viewMenu?.stop(); viewMenu = null; createMenu?.stop(); createMenu = null; practiseMenu?.stop(); practiseMenu = null;
     paintDock(view);
     // the trail of places (kit/ui/places.js): coming back to the previous place puts you where you were on it
     const arrived = arriveHere({ href: location.hash || "#/", kind: view, title: "" });

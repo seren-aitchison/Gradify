@@ -43,11 +43,11 @@ export const SUGGESTIONS = [
 const A = () => window.gradifyAccess;
 let panel = null, opener = null, offTheme = null;
 
-// Appearance: follow the device (the default for everyone, kit/core/theme-boot.js), or a light or dark choice for
-// this device. The sun/moon button picks light or dark; this is where "follow my device" can be chosen again.
-const THEMES = [["system", "Match my device"], ["light", "Light"], ["dark", "Dark"]];
+// Appearance: light (the default for everyone, kit/core/theme-boot.js), dark, or follow the device, for this device.
+// The sun/moon button picks light or dark; this is where "follow my device" can be chosen.
+const THEMES = [["light", "Light"], ["dark", "Dark"], ["system", "Match my device"]];
 function appearanceHtml() {
-  const cur = window.gradifyTheme?.get?.() || "system";
+  const cur = window.gradifyTheme?.get?.() || "light";
   return `<fieldset class="a-set"><legend>Appearance</legend><p class="a-why" id="a-why-theme">Light or dark. Matching your device switches with it, by day and night if your device does.</p>
     <div class="a-opts" role="radiogroup" aria-describedby="a-why-theme">${THEMES.map(([v, t]) => `<label class="a-opt"><input type="radio" name="a-theme" value="${v}" ${cur === v ? "checked" : ""}><span>${esc(t)}</span></label>`).join("")}</div></fieldset>`;
 }
@@ -77,7 +77,7 @@ export function openAccessPanel(from = null) {
   document.body.append(panel);
   const dlg = panel.querySelector(".a-panel");
   // another tab, the sun/moon button or the device can change the theme while the panel is open: keep the choice shown
-  const onTheme = (e) => { const c = e.detail?.choice || window.gradifyTheme?.get?.() || "system"; panel?.querySelectorAll('input[name="a-theme"]').forEach((i) => { i.checked = i.value === c; }); };
+  const onTheme = (e) => { const c = e.detail?.choice || window.gradifyTheme?.get?.() || "light"; panel?.querySelectorAll('input[name="a-theme"]').forEach((i) => { i.checked = i.value === c; }); };
   document.addEventListener("gradify:theme", onTheme);
   offTheme = () => { document.removeEventListener("gradify:theme", onTheme); offTheme = null; };
   const close = () => { panel?.remove(); panel = null; document.removeEventListener("keydown", onKey, true); offTheme?.(); opener?.focus?.(); };
@@ -100,8 +100,8 @@ export function openAccessPanel(from = null) {
   });
   panel.querySelector(".a-reset").addEventListener("click", () => {
     for (const s of SETTINGS) A().set(s.k, null);
-    window.gradifyTheme?.set("system");
-    panel.querySelectorAll(".a-opt input").forEach((i) => { i.checked = i.name === "a-theme" ? i.value === "system" : i.value === "default"; });
+    window.gradifyTheme?.set("light");
+    panel.querySelectorAll(".a-opt input").forEach((i) => { i.checked = i.name === "a-theme" ? i.value === "light" : i.value === "default"; });
   });
   panel.querySelector(".a-suggest").addEventListener("click", (e) => {
     const b = e.target.closest("[data-suggest]"); if (!b) return;

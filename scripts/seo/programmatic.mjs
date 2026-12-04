@@ -9,6 +9,7 @@ import { actionCard } from "../../kit/core/action-card.js";
 import { readFile } from "node:fs/promises";
 import { esc, related, toc, faq, fitDesc } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
+import { TERM_SERP } from "./term-serp.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
 import { parseNotes, inline } from "../../kit/course/notes.js";
@@ -232,6 +233,7 @@ function subjectsIndex(all) {
     description: fitDesc(`Every subject on Gradify: ${all.length} free courses and ${lessons.toLocaleString("en-GB")} lessons, with revision notes, practice questions, exam traps and study plans.`),
     crumbs: [["Subjects", "subjects/"]],
     body: `<h1>All subjects</h1><p class="answer">${all.length} free courses with ${lessons.toLocaleString("en-GB")} lessons. Each subject has revision notes by topic, flashcards, practice questions with answers, its common exam mistakes and week-by-week study plans. Each also says honestly how closely it matches a qualification.</p>
+    <div data-study-picker><p><a href="/explore.html#/pathways">Find your exact specification by level, subject and exam board</a> · <a href="/exam-boards/">Browse by exam board</a></p></div>
     ${groups.map(([h, list]) => `<h2>${esc(h)}</h2><ul class="cards">${list.map(row).join("")}</ul>`).join("\n    ")}
     <p class="small">What the labels mean: <a href="/exam-boards/">exam boards and qualifications</a>. Verified means checked outcome by outcome against the official specification; no course is verified yet.</p>`,
   };
@@ -326,9 +328,12 @@ function crossLinks(all) {
 }
 /** "What Is Zoonosis? Simple Definition and Examples": the words people add to a term when they search for it
  *  (what is, definition, meaning, examples, simple), shortened to fit 60 characters */
-export function termTitle(name) {
-  const N = titleCase(name);
-  return firstFit([`What Is ${N}? Simple Definition and Examples`, `${N}: Simple Definition and Examples`, `${N}: Definition and Examples`, `${N}: Definition and Meaning`, `${N} Definition`, N]);
+// "meaning" is the word searchers add most often (Search Console, Nov 2026: "nudge meaning", "radian meaning"), and a
+// countable term reads "What Is a Census?", not "What Is Census?": its definition starting with "A"/"An" says so
+export function termTitle(name, def = "") {
+  const N = titleCase(name), m = String(def).trim().match(/^(an?)\s/i);
+  const A = m && !/^(the|a|an)\s/i.test(N) ? `${/^[aeiou]/i.test(N) && !/^(uni|eu|one)/i.test(N) ? "an" : "a"} ` : "";
+  return firstFit([`What Is ${A}${N}? Meaning, Definition and Examples`, `What Is ${A}${N}? Simple Definition and Examples`, `${N}: Meaning, Definition and Examples`, `${N}: Definition and Examples`, `${N}: Definition and Meaning`, `${N} Definition`, N]);
 }
 export function termDesc(name, def, courseNames = []) {
   const N = titleCase(name), n = courseNames.length, d = String(def).trim().replace(/\.+$/, "");
@@ -356,7 +361,8 @@ function termCta(lower, x) {
 }
 function termPage(e, terms) {
   const byCourse = new Map(); for (const x of e.uses) { if (!byCourse.has(x.c)) byCourse.set(x.c, []); byCourse.get(x.c).push(x); }
-  const first = e.uses[0], name = e.name, lower = /^[A-Z][a-z]+(?: [a-z]+)*$/.test(name) ? name.toLowerCase() : name;
+  // the definition that leads the page (and the snippet): the subject scripts/seo/term-serp.mjs names, else the first
+  const S = TERM_SERP[e.slug] || {}, first = (S.first && e.uses.find((x) => x.c.name === S.first)) || e.uses[0], name = e.name, lower = /^[A-Z][a-z]+(?: [a-z]+)*$/.test(name) ? name.toLowerCase() : name;
   const card = (x) => x.l.cards.find(([q]) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(plain(q)));
   const near = [...new Set(e.uses.flatMap((x) => x.u.lessons.flatMap((l) => l.terms.map(([t]) => termKey(t)))))].filter((k) => k !== e.key && terms.get(k)?.indexed).slice(0, 10);
   const courseNames = [...byCourse.keys()].map((c) => c.name);
@@ -366,8 +372,8 @@ function termPage(e, terms) {
     path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: `What is ${lower}?`, updated: "2026-11-23",
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
-    title: X.title || termTitle(name),
-    description: X.desc || termDesc(name, first.d, courseNames),
+    title: S.title || X.title || termTitle(name, first.d),
+    description: S.desc || X.desc || termDesc(name, first.d, courseNames),
     crumbs: [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
     body: `<h1>What is ${esc(lower)}?</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>

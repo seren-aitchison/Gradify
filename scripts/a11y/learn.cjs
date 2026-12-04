@@ -51,7 +51,7 @@ const server = http.createServer((req, res) => {
         await page.goto(`${BASE}/${PAGES[p.slug]}#/step/${p.id}/${n}`); await page.waitForSelector(".ls-title"); await settle(page);
         await check(page, `${scheme} ${vw} ${p.slug} ${p.id} step ${n} (${p.steps[n].kind})`);
       }
-      await page.goto(`${BASE}/${PAGES[p.slug]}#/lesson/${p.id}`); await page.waitForSelector(".co-complete"); await settle(page);
+      await page.goto(`${BASE}/${PAGES[p.slug]}#/lesson/${p.id}?notes`); await page.waitForSelector(".co-complete"); await settle(page);
       await check(page, `${scheme} ${vw} ${p.slug} ${p.id} notes`);
     }
     // onboarding: each screen, choosing the first card to move on

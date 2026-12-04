@@ -55,8 +55,9 @@ function foldLessonPage(page) {
     });
     top.replaceWith(g);
   }
-  // questions this page answers: each one a row you open to check yourself
+  // questions this page answers: each one a row you open to check yourself (and, as pairs, the flashcards file)
   const qa = page.querySelector(".lesson-qa");
+  const cards = qa ? [...qa.querySelectorAll(":scope > h3")].map((h) => { let a = ""; for (let x = h.nextElementSibling; x && x.tagName !== "H3"; x = x.nextElementSibling) a += ` ${x.textContent}`; return [h.textContent, a]; }) : [];
   if (qa) {
     const hs = [...qa.querySelectorAll(":scope > h3")];
     if (hs.length) {
@@ -77,7 +78,13 @@ function foldLessonPage(page) {
   }
   // the notes as varied, figure-led sections (kit/course/layout.js), loaded when needed
   const notes = page.querySelector(".lesson-notes");
-  if (notes) import("/kit/course/layout.js").then((m) => m.layoutLesson([...notes.querySelectorAll(":scope > section")])).catch(() => {});
+  if (notes) import("/kit/course/layout.js").then((m) => {
+    m.layoutLesson([...notes.querySelectorAll(":scope > section")]);
+    // files: the notes, the flashcards and the diagrams to keep, after the summary and sources
+    const at = page.querySelector(".lp-folds:not(.lp-goals):not(.lesson-qa .lp-folds)") || notes;
+    const f = m.filesPanel({ title: page.querySelector("h1")?.textContent, notes, cards, figures: m.figuresOf(notes) });
+    f.classList.add("lp-files"); at.after(f);
+  }).catch(() => {});
   const openHash = () => { const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!el) return; for (let d = el.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true; el.scrollIntoView(); };
   openHash(); addEventListener("hashchange", openHash);
 }
@@ -249,3 +256,6 @@ import("/gradify.config.js").then(async ({ CLARITY_ID }) => {
   window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" });
   const s = document.createElement("script"); s.async = true; s.src = `https://www.clarity.ms/tag/${encodeURIComponent(CLARITY_ID)}`; document.head.append(s);
 }).catch(() => {});
+
+// "What are you studying?" on the Subjects and Exam boards pages (kit/ui/study-picker.js)
+{ const el = document.querySelector("[data-study-picker]"); if (el) import("/kit/ui/study-picker.js").then((m) => m.mountStudyPicker(el)).catch(() => {}); }

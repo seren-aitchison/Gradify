@@ -6,7 +6,7 @@ html.mm-open { overflow: hidden; }
   position: fixed; inset: 0; z-index: 1000; background: var(--mm-bg); color: var(--mm-fg);
   -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
 }
-html[data-theme="light"] .mm-viewer { --mm-bg: #f6f6fa; --mm-fg: #14141f; --mm-mute: #5c5c70; --mm-node: #fff; --mm-hit: #c41f8f; }
+html:not([data-theme="dark"]) .mm-viewer { --mm-bg: #f6f6fa; --mm-fg: #14141f; --mm-mute: #5c5c70; --mm-node: #fff; --mm-hit: #c41f8f; }
 /* something for the glass to bend: a soft wash of colour behind the map */
 .mm-viewer::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
   background: radial-gradient(40% 40% at 15% 20%, rgba(70, 65, 255, .28), transparent 70%), radial-gradient(35% 40% at 85% 25%, rgba(240, 85, 221, .22), transparent 70%), radial-gradient(40% 40% at 70% 90%, rgba(255, 138, 0, .18), transparent 70%); }

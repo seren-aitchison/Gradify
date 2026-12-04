@@ -365,11 +365,14 @@ export function labPractice(attempts = [], { min = 2, exploration = null } = {})
 // (flashcards have their own scheduler, and a lab challenge can't be asked again as a question, so neither is here)
 export function revisionQueue(attempts = [], { now = Date.now(), limit = 20 } = {}) {
   const byQ = new Map();
-  for (const a of [...attempts].filter((x) => x?.question && x.question.type !== "card" && x.question.type !== "lab" && x.marking?.status !== "provisional").sort((x, y) => String(x.at).localeCompare(String(y.at)))) {
+  // a self-marked written answer (exam or short answer) is provisional: it never counts towards mastery, but it does
+  // decide when the question comes back, and it only counts as right with full marks
+  const selfMarked = (x) => x.marking?.status === "provisional" && (x.question.type === "exam" || x.question.type === "short");
+  for (const a of [...attempts].filter((x) => x?.question && x.question.type !== "card" && x.question.type !== "lab" && (x.marking?.status !== "provisional" || selfMarked(x))).sort((x, y) => String(x.at).localeCompare(String(y.at)))) {
     const q = byQ.get(a.question.id) || { id: a.question.id, lesson: a.lesson, unit: a.unit, streak: 0, lastAt: 0, lastScore: 0, n: 0 };
     const at = Date.parse(a.at);
     if ((a.attempt || 1) === 1) {
-      const right = a.score >= 0.7;
+      const right = selfMarked(a) ? a.score >= 1 : a.score >= 0.7;
       // a success only climbs the ladder when it came after a real gap
       q.streak = right ? (at - q.lastAt >= DELAY * 0.9 || q.n === 0 ? q.streak + 1 : Math.max(q.streak, 1)) : 0;
       q.lastScore = a.score; q.lastAt = at; q.n++;

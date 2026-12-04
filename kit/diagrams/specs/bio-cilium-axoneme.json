@@ -1,0 +1,21 @@
+{
+ "id": "bio-cilium-axoneme",
+ "renderer": "axoneme",
+ "course": "biology",
+ "unit": "u02",
+ "lesson": "Cytoskeleton",
+ "title": "A cilium cut across: the 9 + 2 pattern",
+ "caption": "Nine pairs of microtubules ring a central pair. Dynein arms on each pair slide neighbouring pairs past each other, which bends the cilium or flagellum.",
+ "alt": "A cross section of a cilium: a membrane-bound circle containing a ring of nine pairs of microtubules, each with a small dynein arm, around two central microtubules.",
+ "description": [
+  "The plasma membrane surrounds the core.",
+  "Nine pairs of microtubules form a ring.",
+  "Each pair carries a dynein arm that reaches towards the next pair.",
+  "Two single microtubules sit in the middle: the 9 + 2 pattern.",
+  "Dynein uses ATP to slide neighbouring pairs past each other, bending the structure."
+ ],
+ "outer": 9,
+ "central": 2,
+ "pattern": "9 + 2",
+ "labels": { "membrane": "plasma membrane", "pair": "microtubule pair (one of nine)", "central": "central pair", "dynein": "dynein arm" }
+}
