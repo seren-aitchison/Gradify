@@ -33,7 +33,7 @@ export const PLUS_EVENTS = ["plus_prompt", "plus_click", "pricing_view", "checko
 // whether exam practice is used, before paying for AI marking (supabase/migrations/20261203150000_page_events_exam.sql):
 // exam practice opened from the lesson's Practise menu, a mark scheme shown (an answer written or done on paper), a
 // mark recorded, AI marking asked for. Counted the same anonymous way, once that migration has run; set EXAM_LIVE then.
-export const EXAM_LIVE = false;
+export const EXAM_LIVE = true;   // applied to the live database on 4 Dec 2026 (supabase/migrations/20261203150000_page_events_exam.sql)
 export const EXAM_EVENTS = ["exam_practice_open", "exam_scheme", "exam_marked", "exam_ai"];
 
 export function analyticsAllowed(env = globalThis, configured = Boolean(SUPABASE_URL && SUPABASE_ANON_KEY)) {
