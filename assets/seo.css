@@ -742,3 +742,10 @@ main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini 
 :root main.seo .lesson-page .lp-hero .lesson-kicker { color: color-mix(in oklab, var(--lp-c) 45%, var(--fg)) !important; }
 :root main.seo .lesson-page .lp-hero > p:has(> .btn) small { color: var(--mute); }
 :root main.seo .lesson-page .lp-hero .btn.btn-primary, :root[data-theme] main.seo .lesson-page .lp-hero a.btn.btn-primary { background: var(--invert-bg) !important; color: var(--invert-fg) !important; border-color: var(--invert-bg) !important; }
+
+/* one front door per subject: the subject hub's "Everything for …" list, and the pointer to it on the other hubs */
+.front-door { margin: 22px 0 8px; padding: 0 18px 6px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.front-door h2 { margin-top: 14px !important; }
+.front-door .cards > li { background: var(--bg); }
+.subject-first { margin: 12px 0 18px; padding: 10px 14px; border-left: 3px solid var(--accent, var(--fg)); background: var(--panel); border-radius: 0 var(--radius) var(--radius) 0; font-size: 15px; }
+.subject-first a { font-weight: 600; }

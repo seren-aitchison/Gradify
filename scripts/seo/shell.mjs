@@ -213,3 +213,7 @@ export const takeaway = (text) => `<p class="takeaway"><b>Key takeaway:</b> <spa
 export const selfTest = (q, a) => `<details class="self-test"><summary><b>Test yourself:</b> ${q} <span class="reveal">Reveal</span></summary><p>${a}</p></details>`;
 /** an id from a heading */
 export const slugId = (s) => String(s).toLowerCase().replace(/<[^>]+>/g, "").replace(/&[a-z]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 48);
+
+// the line at the top of a hub of one kind of resource (questions, traps, plans, revision hubs, the library, exam
+// boards): each subject's own page (/topics/<subject>/, listed on /subjects/) is the way in, and these are its sections
+export const SUBJECT_FIRST = `<p class="subject-first">Each subject has one page with its course, specifications, questions, revision hubs and study plans: <a href="/subjects/">choose your subject</a>.</p>`;

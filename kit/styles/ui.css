@@ -236,6 +236,8 @@ html[data-motion="reduce"] :is(.gx-toast, .gx-layer, .gx-dialog, .gx-panel, .gx-
 .gx-ex-crumbs [aria-current] { color: var(--fg); }
 .gx-ex-head h1, .gx-ex-course h1 { margin: 0; font-size: clamp(34px, 5vw, 56px); letter-spacing: -.035em; line-height: 1.02; }
 .gx-ex-head > p { max-width: 62ch; margin: 12px 0 20px; font-size: 17px; line-height: 1.55; color: var(--mute); }
+.gx-ex-head > p.gx-ex-door { margin-top: -10px; font-size: 15px; }
+.gx-ex-door a { font-weight: 600; color: var(--fg); }
 .gx-ex-search { display: flex; align-items: center; gap: 12px; max-width: 720px; margin: 0 0 8px; padding: 14px 18px; border-radius: 12px; border: 1px solid var(--line-strong); background: rgba(var(--surface-rgb), .7); color: var(--mute); }
 .gx-ex-search:focus-within { border-color: rgba(140, 39, 202, .7); box-shadow: 0 0 0 4px rgba(70, 65, 255, .16); }
 .gx-ex-search input { flex: 1; min-width: 0; border: 0; background: none; color: var(--fg); font: 17px var(--sans); outline: none; }

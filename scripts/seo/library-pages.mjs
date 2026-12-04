@@ -2,7 +2,7 @@
 // pages (scripts/build-seo.mjs); at deploy, scripts/build-library.mjs rebuilds the index with every approved pack and
 // writes one page per pack (/library/<slug>/). Only packs a moderator approved exist here; each page re-checks on
 // load that it's still published, and says so and stops being indexable if it was taken down since the last build.
-import { esc } from "./shell.mjs";
+import { esc, SUBJECT_FIRST } from "./shell.mjs";
 import { readFileSync, existsSync } from "node:fs";
 
 const catalogue = JSON.parse(readFileSync(new URL("../../kit/api/v1/catalogue.json", import.meta.url), "utf8")).courses;
@@ -20,6 +20,7 @@ export function libraryIndex(resources = [], { built = null } = {}) {
     description: "Free flashcard sets made by students and checked by Gradify before they're published. Study any set in your browser, then save it to your own Gradify.",
     crumbs: [["Library", "library/"]],
     body: `<h1>The Gradify library</h1><p class="answer">Flashcard sets made by students, each checked by a person at Gradify before it's published. Study any set here, free and without an account, then save it to your own Gradify to keep revising it.</p>
+    ${SUBJECT_FIRST}
     ${resources.length ? [...bySubject].sort((a, b) => b[1].length - a[1].length).map(([s, list]) => `<h2>${esc(subjectName(s))}</h2><ul class="cards">${list.map((r) => `<li><a href="/library/${esc(r.slug)}/">${esc(r.title)}</a><span>${esc(LEVEL[r.level] || "")} · ${r.cards.length} cards</span></li>`).join("")}</ul>`).join("\n")
       : `<p>The first sets are being reviewed now. In the meantime, <a href="/revision/">revise a topic</a> or <a href="/app.html#/new" data-cta="library-own">make flashcards from your own notes</a>.</p>`}
     <h2>Share your own</h2><p>Made a good set in Gradify? Open it in the app and choose “Submit to the library”. It's checked before anyone else can see it, and you can withdraw it whenever you like. Read the <a href="/library/rules/">library rules</a> first.</p>`,

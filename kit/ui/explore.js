@@ -103,7 +103,7 @@ export function mountExplore(root) {
     const groups = GROUPS.map((g) => ({ g, items: g.items.filter((s) => sites.has(s.n)) })).filter((x) => x.items.length);
     const total = idx.courses.reduce((a, c) => a + c.units.reduce((b, u) => b + u[3].length, 0), 0);
     root.innerHTML = `${crumbs([["Gradify", "/"], ["Explore", "#/"]])}
-      <header class="gx-ex-head"><h1>Explore</h1><p>${idx.courses.length} courses and ${total.toLocaleString()} lessons across the Gradify sites. Open anything: nothing is locked behind anything else.</p>${searchBox()}</header>
+      <header class="gx-ex-head"><h1>Browse everything</h1><p>${idx.courses.length} courses and ${total.toLocaleString()} lessons across the Gradify sites, in one place. Open anything: nothing is locked behind anything else.</p><p class="gx-ex-door">Know your subject? <a href="/subjects/">Start from its page</a>: its course, specifications, questions and revision hubs together.</p>${searchBox()}</header>
       <div class="gx-ex-browse">
       <div data-study-picker></div>
       ${mine.length || explored.length ? `<section class="gx-ex-sec"><h2>Pick up where you were</h2><div class="gx-ex-row">${mine.slice(0, 4).map((r) => `<a class="gx-ex-mini" href="${esc(r.href)}">${uiIcon("play")}<span><b>${esc(r.title)}</b><small>${esc(r.course)} · ${pc(r.course_pct)} complete</small></span></a>`).join("")}${explored.filter((e) => !mine.some((m) => m.href.startsWith(e.href))).slice(0, 4).map((r) => `<a class="gx-ex-mini" href="${esc(r.href)}">${uiIcon("clock")}<span><b>${esc(r.title)}</b><small>${esc(r.sub || "Explored")}</small></span></a>`).join("")}</div></section>` : ""}
