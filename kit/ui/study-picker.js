@@ -55,7 +55,7 @@ const CSS = `
 .sp-tag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:99px;background:rgba(106,168,79,.16);color:#3d7a2a;font:600 11px var(--sans,inherit);vertical-align:1px}
 .sp-board{margin:14px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute,#666)}
 .sp-find{width:100%;min-height:44px;margin:0 0 10px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line,#ddd);background:transparent;color:var(--fg,#111);font:inherit}
-.sp-more{display:flex;flex-wrap:wrap;gap:6px 16px;margin:14px 0 0;font-size:14px}
+.sp-more{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:14px 0 0;font-size:14px}.sp-more a{display:inline-flex;align-items:center;min-height:24px;padding:2px 0}
 .sp-more a{color:var(--fg,#111)}
 .sp-wait{color:var(--mute,#666);font-size:14px;padding:8px 0}
 :root[data-theme="dark"] .sp-tag{color:#9fd88a}`;

@@ -159,32 +159,31 @@
 
     <section class="hero hero-v2 ds-hero-sec" id="top">
       <div class="hero-copy">
-        <span class="ds-eyebrow accent">Free · no card · works on your phone</span>
-        <h1 class="ds-hero">Turn your notes into flashcards. <span class="ds-spectrum">Checked against what you wrote.</span></h1>
-        <p class="ds-lead">Upload a PDF of your lecture notes or paste them in, shorthand and all. Gradify makes a study pack in about a minute, then schedules your revision around your exam date.</p>
-        <div class="ds-actions">
-          <a class="ds-btn" href="app.html#/new">Turn my notes into flashcards</a>
-          <a class="ds-more" href="#how">See how it works</a>
-        </div>
-        <!-- What are you studying? Level → subject → exam board specification (kit/ui/study-picker.js), in the hero so a
-             student finds their own course on the first screen -->
+        <span class="ds-eyebrow accent">Free · GCSE to degree · works on your phone</span>
+        <h1 class="ds-hero">Learn your exact course. <span class="ds-spectrum">Step by step, for your exam board.</span></h1>
+        <p class="ds-lead">Pick your level, subject and exam board: Gradify shows what's on your specification, teaches it one step at a time, and checks you with exam-style questions.</p>
+        <!-- What are you studying? Level → subject → exam board specification (kit/ui/study-picker.js): the hero's main
+             action, so a student finds their own course on the first screen -->
         <div class="home-study" id="studying" aria-label="Find your course"><div data-study-picker><p><a href="/explore.html#/pathways">Find your course by subject, exam board or country</a></p></div></div>
+        <div class="ds-actions ds-actions-2">
+          <a class="ds-more" href="app.html#/new">Got your own notes? Turn them into flashcards, checked against what you wrote</a>
+        </div>
         <p class="hero-who">For students from GCSE to postgraduate, teachers and self-learners. No sign-up to start: <a href="/tools/">free grade calculators and planners</a> · <a href="/topics/">topic quizzes in 30+ subjects</a> · <a href="/tools/study-timer/">a study timer</a></p>
         <div class="resume-home" data-resume></div>
         <ul class="hero-proof" aria-label="What's included">
-          <li><span aria-hidden="true">✓</span> Every card shows where it came from in your notes</li>
-          <li><span aria-hidden="true">✓</span> Spaced repetition, so you revise just before you forget</li>
-          <li><span aria-hidden="true">✓</span> Try it without an account</li>
+          <li><span aria-hidden="true">✓</span> Lessons with checks and exam practice</li>
+          <li><span aria-hidden="true">✓</span> Spaced review of what you got wrong</li>
+          <li><span aria-hidden="true">✓</span> No account needed to start</li>
         </ul>
       </div>
       <figure class="ds-shot ds-zoom">
-        <picture><source type="image/webp" srcset="assets/screens/notes-deck.webp"><img src="assets/screens/notes-deck.jpg" width="1376" height="860" alt="A Gradify study pack made from notes on the cardiac cycle: 19 flashcards, 100% checked against the notes, ready to revise." fetchpriority="high"></picture>
-        <figcaption>A real study pack, made from the sample notes in the app.</figcaption>
+        <picture><source type="image/webp" srcset="assets/screens/lesson-step.webp"><img src="assets/screens/lesson-step.jpg" width="1376" height="860" alt="A Gradify Biology lesson, step by step: concept 1 of 3, the structures of an animal cell, with a labelled cell diagram." fetchpriority="high"></picture>
+        <figcaption>A real lesson, step by step: Biology, the animal cell.</figcaption>
       </figure>
     </section>
     <!-- Continue learning: the last lessons opened in any Gradify course on this device (kit/core/continue.js) -->
     <section class="continue-strip" id="continue" hidden></section>
-    <script type="module">import("/kit/ui/study-picker.js").then((m) => m.mountStudyPicker(document.querySelector("#studying [data-study-picker]"), { sub: "Pick your level, subject and exam board: Gradify shows exactly what's on your course." })).catch(() => {});</script>
+    <script type="module">import("/kit/ui/study-picker.js").then((m) => m.mountStudyPicker(document.querySelector("#studying [data-study-picker]"), { sub: "Three taps: your level, your subject, your exam board." })).catch(() => {});</script>
 
     <!-- How Gradify works -->
     <section class="how" id="how" aria-labelledby="how-title">
