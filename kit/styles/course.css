@@ -307,6 +307,13 @@ a.co-feat:hover { border-color: var(--line-strong); background: rgba(var(--ink-r
 .co-notice { margin: 14px 0 0; padding: 12px 16px; border: 1px solid var(--line); border-left: 3px solid var(--accent, var(--fg)); border-radius: 12px; background: rgba(var(--ink-rgb), .04); color: var(--mute); font-size: 14px; line-height: 1.5; }
 .co-notice b { color: var(--fg, var(--fg)); }
 .co-notice a { color: inherit; }
+.co-notice > p { margin: 0; }
+.co-notice-more { display: none; }
+/* on a phone the note shows its first two lines (its bold opening says what it is) and opens in full on a tap */
+@media (max-width: 600px) {
+  .co-notice:not(.open) > p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+  .co-notice-more { display: inline-flex; align-items: center; min-height: 32px; margin-top: 2px; padding: 0; border: 0; background: none; color: var(--fg); font: 600 13px/1 var(--sans); text-decoration: underline; cursor: pointer; }
+}
 
 /* a unit that hasn't passed its quality stages (cfg.qa) */
 .co-draft { margin: 0 0 18px; padding: 10px 14px; border-radius: 12px; border: 1px dashed var(--line-strong, var(--line)); color: var(--mute); font-size: 13.5px; line-height: 1.5; }

@@ -729,6 +729,11 @@ html:root body, html:root body.sub-page { background: transparent; }
   :root .co .cx-herol > .co-heroart { top: -6px; right: 50%; transform: translateX(50%); width: 170px; }
   :root .co .co-hero, :root .co .cx-hero { background: linear-gradient(180deg, color-mix(in srgb, var(--a, #4641ff) 12%, var(--page-bg)) 0%, var(--page-bg) 40%); }
 }
+/* on a phone the drawing goes, so Start (or Continue) is on the first screen: the course's own lesson is the picture */
+@media (max-width: 600px) {
+  :root .co .co-hero, :root .co .cx-herol { padding-top: 20px; }
+  :root .co .co-hero > .co-heroart, :root .co .cx-herol > .co-heroart { display: none; }
+}
 
 /* the gleam's colour on the free-tools tiles is each tile's own (--k), on a site's steps the site's */
 :root .g-tiles > li > a { --gleam: var(--k); }
