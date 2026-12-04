@@ -2,6 +2,11 @@
 export default `
 ## Reading and evaluating scientific papers
 S: Reading research papers efficiently and critically is a core professional skill. Knowing how papers are structured, where to look first and which questions to ask lets you extract key results and judge whether the evidence supports the claims.
+LV: Year 3 · Evaluation
+O: Describe the structure of a research paper
+O: Apply a reading strategy in passes: title, abstract, figures and conclusions first, then results, then methods
+O: Evaluate whether a paper's claims are supported, considering significance, systematics and reproducibility
+PRE: Peer review and research critique
 H: Structure of a paper
 - **Title and abstract**: main claim and result.
 - **Introduction**: context, gap, contribution.
@@ -23,6 +28,11 @@ X: Which parts would you read first to decide relevance?
 > Title, abstract, key figures and conclusions
 K: Read papers in passes, extract claims and evidence, and evaluate critically for significance, systematics and reproducibility.
 !: A published paper isn't automatically correct; independent confirmation matters.
+T: Three passes | A reading strategy: skim for relevance, read results in more detail, then study methods in depth.
+T: Reproducible | Describes work that others can check and repeat, for example because data and code are available.
+SUM: Read papers in passes and extract claims and evidence.
+SUM: Evaluate papers critically for significance, systematics and reproducibility.
+SUM: A published paper isn't automatically correct; independent confirmation matters.
 Q: What is the three-pass approach to reading papers? | Skim for relevance, read for understanding of results, then study methods in depth.
 Q: What should you check in a paper's figures? | Axes, units, error bars, sample sizes and whether they support the claims.
 M1#physics-u54-01-q1: The abstract contains: | A summary of the problem, method and main result | Full derivations | Raw data | References only | Brief overview.
@@ -30,6 +40,11 @@ M2#physics-u54-01-q2: A key sign of reproducibility is: | Available data and cod
 
 ## Literature searches and systematic reviews
 S: A literature search finds what is already known before starting research, avoiding duplication and building on others' work. Systematic reviews go further, using explicit methods to find, assess and synthesise all relevant studies on a question.
+LV: Year 3 · Application
+O: Use databases, Boolean operators and citation chaining to search the literature
+O: Outline the steps of a systematic review
+O: Calculate a weighted mean and its uncertainty from two measurements
+PRE: Reading and evaluating scientific papers
 H: Searching effectively
 - Databases: arXiv, INSPIRE-HEP (particle physics), NASA ADS (astrophysics), Web of Science, Scopus, Google Scholar.
 - Keywords, synonyms and Boolean operators (AND, OR, NOT), quotes for phrases.
@@ -52,6 +67,12 @@ X: How would you search for recent work on perovskite solar cell stability?
 > Search Web of Science or Google Scholar for "perovskite" AND "solar cell" AND (stability OR degradation), filter recent years, read recent reviews, chain citations
 K: Search systematically with databases, keywords and citation chaining; systematic reviews and meta-analyses combine evidence transparently.
 !: Searching only one database or recent papers can miss key work; document your search so others can repeat it.
+T: Citation chaining | Following references backward and citing papers forward from a key article.
+T: Systematic reviews | Reviews that use explicit methods to find, assess and synthesise all relevant studies on a question.
+T: Meta-analysis | Combining results of studies statistically, for example with a weighted mean.
+SUM: Search systematically with databases, keywords and citation chaining.
+SUM: Systematic reviews and meta-analyses combine evidence transparently.
+SUM: Document your search so others can repeat it, because searching only one database can miss key work.
 Q: What is citation chaining? | Following references backward and citing papers forward from a key article.
 Q: What does the PDG do? | Reviews and combines measurements of particle properties into recommended values.
 M1#physics-u54-02-q1: INSPIRE-HEP is a database for: | High-energy physics | Biology | Chemistry | Economics | Particle physics literature.
@@ -59,6 +80,11 @@ M2#physics-u54-02-q2: A weighted mean gives more weight to: | Measurements with 
 
 ## Formulating research questions
 S: A good research question is specific, answerable, significant and feasible. Formulating it well focuses a project, guides methods and makes results meaningful, and it's often the hardest and most creative part of research.
+LV: Year 3 · Foundation
+O: Identify the qualities of a good research question: specific, answerable, significant, feasible and original
+O: Show how to narrow a broad topic into a specific research question
+O: Distinguish descriptive, explanatory, predictive and methodological questions
+PRE: Literature searches and systematic reviews
 H: Qualities of a good question
 - **Specific**: clearly defined scope and variables.
 - **Answerable**: testable with available methods and data.
@@ -79,6 +105,11 @@ X: Why is feasibility important?
 > An excellent question that can't be answered with available tools or time leads to unfinished projects
 K: Good research questions are specific, answerable, significant, feasible and original; refine them through literature and discussion.
 !: Questions that are too broad lead to unfocused projects; too narrow ones may lack significance.
+T: Hypothesis | A testable proposed explanation that makes predictions.
+T: Feasible | Describes a question that can be answered within time, budget and skills.
+SUM: Good research questions are specific, answerable, significant, feasible and original.
+SUM: Refine questions through literature and discussion with supervisors and peers.
+SUM: Questions that are too broad lead to unfocused projects, while too narrow ones may lack significance.
 Q: What makes a research question answerable? | It can be tested with available methods, data and resources.
 Q: What is a hypothesis? | A testable proposed explanation that makes predictions.
 M1#physics-u54-03-q1: "Why do cuprates superconduct?" is a: | Explanatory question | Descriptive question | Methodological question | Trivial question | Seeks mechanism.
@@ -86,6 +117,12 @@ M2#physics-u54-03-q2: Checking literature before starting ensures: | Originality
 
 ## Developing theoretical models
 S: Theoretical models explain observations and make predictions using physical principles and mathematics. Developing one involves choosing assumptions, building equations, solving them and testing against data, often iterating many times.
+LV: Year 3 · Application
+O: Outline the steps of developing a theoretical model, from observations to testing against data
+O: Distinguish first-principles, phenomenological, effective, toy and computational models
+O: Model a laser's threshold with a toy rate equation
+PRE: Formulating research questions
+PRE: Model dependence and idealisation
 H: Steps
 - Identify the phenomenon and key observations to explain.
 - Choose relevant physics and degrees of freedom; decide what to neglect.
@@ -109,6 +146,12 @@ X: When should you use a phenomenological model?
 > When fundamental theory is too complex but data show regular behaviour, e.g. empirical scaling laws for tokamak confinement
 K: Models connect assumptions to predictions; develop them iteratively, test against data and state their validity.
 !: Too many free parameters can fit anything; a good model predicts beyond the data it was tuned on.
+T: Toy model | A deliberately simplified model capturing essential physics, such as the Ising model.
+T: Phenomenological | Describes models that capture behaviour with fitted parameters.
+T: Free parameters | Adjustable fitted quantities in a model; too many can fit anything, so a good model predicts beyond its tuning data.
+SUM: Models connect assumptions to predictions.
+SUM: Develop models iteratively, test them against data and state their validity.
+SUM: Too many free parameters can fit anything; a good model predicts beyond the data it was tuned on.
 Q: What is a toy model? | A deliberately simplified model capturing essential physics.
 Q: Why should models make falsifiable predictions? | So they can be tested and potentially refuted by experiment.
 M1#physics-u54-04-q1: Ab initio models are: | Derived from fundamental theory without fitting | Purely empirical | Toy models | Always wrong | First principles.
@@ -116,6 +159,11 @@ M2#physics-u54-04-q2: Overfitting means: | Too many parameters fit noise | Too f
 
 ## Designing experiments
 S: Experimental design determines whether a study can answer its question convincingly. Good designs control variables, minimise and quantify uncertainties, avoid bias and make efficient use of time and resources.
+LV: Year 3 · Application
+O: Identify the key elements of experimental design, including controls, replication and blinding
+O: Calculate the number of measurements needed to detect a change at a given significance
+O: Explain why null measurements and pilot experiments are included
+PRE: Formulating research questions
 H: Key elements
 - Clear question and hypothesis; defined measurables.
 - **Variables**: independent (controlled), dependent (measured), confounding (controlled or randomised).
@@ -137,6 +185,12 @@ X: Why include a null measurement?
 > To measure background and systematic offsets with no signal present
 K: Design experiments to control variables, quantify and minimise uncertainties, avoid bias and fit available resources.
 !: An experiment without sufficient statistical power can't detect the effect it seeks, wasting effort.
+T: Confounding | Describes an uncontrolled factor that affects the outcome and could mimic or hide the effect studied.
+T: Blinding | Hiding information during analysis to avoid bias.
+T: Factorial designs | Designs that vary multiple factors efficiently.
+SUM: Design experiments to control variables, quantify and minimise uncertainties and avoid bias.
+SUM: Plan experiments to fit available resources, using pilot experiments to test feasibility.
+SUM: An experiment without sufficient statistical power can't detect the effect it seeks.
 Q: What is a confounding variable? | An uncontrolled factor that affects the outcome and could mimic or hide the effect studied.
 Q: Why run pilot experiments? | To test feasibility and refine methods before the full experiment.
 M1#physics-u54-05-q1: Factorial designs: | Vary multiple factors efficiently | Change one factor only | Remove controls | Avoid statistics | Design of experiments.
@@ -144,6 +198,11 @@ M2#physics-u54-05-q2: Blinding prevents: | Analysis bias | Random error | Calibr
 
 ## Writing research proposals
 S: A research proposal persuades others that a project is worth doing, feasible and well planned. Whether for a PhD, telescope time or funding, a strong proposal states a clear question, explains its significance and lays out credible methods and timelines.
+LV: Year 3 · Application
+O: Outline the typical sections of a research proposal
+O: Calculate the observing time needed for a 5σ detection from signal and background rates
+O: Explain what makes a proposal's timeline and feasibility credible
+PRE: Designing experiments
 H: Typical sections
 - **Title and summary**: clear, non-specialist-friendly.
 - **Background and motivation**: state of the art, gap, why it matters.
@@ -169,6 +228,11 @@ X: What makes a timeline credible?
 > Realistic milestones, dependencies, contingency time and links to risks
 K: A strong proposal has a clear significant question, credible methods with preliminary evidence, a realistic plan and identified risks.
 !: Vague proposals ("we will study X") fail; reviewers need specific goals and evidence of feasibility.
+T: Gantt chart | A timeline chart showing tasks, durations and dependencies.
+T: Preliminary results | Early data or simulations included to demonstrate feasibility and reduce reviewers' perceived risk.
+SUM: A strong proposal has a clear significant question and credible methods with preliminary evidence.
+SUM: A realistic plan with identified risks and mitigation makes a proposal credible.
+SUM: Vague proposals fail; reviewers need specific goals and evidence of feasibility.
 Q: What is a Gantt chart? | A timeline chart showing tasks, durations and dependencies.
 Q: Why include preliminary results? | To demonstrate feasibility and reduce reviewers' perceived risk.
 M1#physics-u54-06-q1: Telescope proposals must justify: | The time requested | Only the title | Funding of staff | Hiring | Exposure calculations.
@@ -176,6 +240,12 @@ M2#physics-u54-06-q2: Risk mitigation describes: | How to handle things that mig
 
 ## Grant applications and project planning
 S: Research is funded through competitive grants from government agencies, charities and industry. Successful applications align with funder priorities, present excellent science and realistic plans, and show the team can deliver.
+LV: Year 3 · Application
+O: Describe the funding landscape and the elements of a grant application
+O: Calculate the direct cost of a project from staff, equipment and travel
+O: Plan a project using work packages, deliverables and milestones
+PRE: Writing research proposals
+PRE: Scientific institutions and funding
 H: Funding landscape
 - UK: UKRI councils (STFC, EPSRC), Royal Society, Leverhulme; EU: ERC, Horizon Europe; US: NSF, DOE, NASA.
 - Schemes for early-career researchers (fellowships), project grants, large facility funding.
@@ -194,6 +264,12 @@ X: Why do funders ask for pathways to impact?
 > To show how research could benefit society, the economy or policy beyond academia
 K: Grants need excellent science, alignment with funders, realistic budgets and plans, and evidence the team can deliver.
 !: Underestimating costs or timelines damages delivery and credibility; plan realistically with contingency.
+T: Work packages | Defined parts of a project with their own tasks, deliverables and milestones.
+T: Full economic costing | Including direct costs plus institutional overheads in grant budgets.
+T: Pathways to impact | A part of an application showing how research could benefit society, the economy or policy beyond academia.
+SUM: Grants need excellent science, alignment with funders, realistic budgets and plans.
+SUM: Applications must show evidence the team can deliver.
+SUM: Underestimating costs or timelines damages delivery and credibility, so plan realistically with contingency.
 Q: What is a work package? | A defined part of a project with its own tasks, deliverables and milestones.
 Q: What is full economic costing? | Including direct costs plus institutional overheads in grant budgets.
 M1#physics-u54-07-q1: Typical grant success rates are about: | 10–30% | 90% | 1% | 100% | Competitive.
@@ -201,6 +277,11 @@ M2#physics-u54-07-q2: The ERC is a funder in: | Europe | the USA | Japan | Austr
 
 ## Laboratory management
 S: Running a laboratory involves more than doing experiments: managing equipment, budgets, safety, people, data and schedules. Good management keeps research productive, safe and collaborative.
+LV: Year 3 · Foundation
+O: Describe the responsibilities of lab management: safety, equipment, budget, people and data
+O: Calculate equipment uptime from operating and scheduled time
+O: Explain why SOPs and documentation preserve knowledge
+PRE: Grant applications and project planning
 H: Responsibilities
 - **Safety**: risk assessments, training records, emergency procedures, compliance (radiation, lasers, chemicals, cryogens).
 - **Equipment**: maintenance schedules, calibration, booking systems, inventories.
@@ -222,6 +303,12 @@ X: Why recover helium?
 > Helium is scarce and expensive; recovery systems recycle boil-off, saving money and resources
 K: Lab management balances safety, equipment, budget, people and data, supported by documentation and a positive culture.
 !: Undocumented procedures mean knowledge is lost when people leave; write SOPs.
+T: SOP | A standard operating procedure: written instructions for performing a task consistently and safely.
+T: Uptime | Operating time divided by scheduled time, an equipment availability metric.
+T: Electronic lab notebooks | Searchable, timestamped records supporting traceability, reproducibility and IP.
+SUM: Lab management balances safety, equipment, budget, people and data.
+SUM: Documentation and a positive, inclusive culture keep research productive and safe.
+SUM: Undocumented procedures mean knowledge is lost when people leave, so write SOPs.
 Q: What is an SOP? | A standard operating procedure: written instructions for performing a task consistently and safely.
 Q: Why use electronic lab notebooks? | For searchable, timestamped, shareable records supporting reproducibility and IP.
 M1#physics-u54-08-q1: Lab safety records include: | Training and risk assessments | Only publications | Holidays | Budgets only | Compliance documentation.
@@ -229,6 +316,11 @@ M2#physics-u54-08-q2: Helium recovery systems: | Recycle boil-off gas | Produce 
 
 ## Research ethics and integrity
 S: Research integrity means honesty, rigour, transparency and accountability in how research is done and reported. Ethical research protects participants, the environment and society, and maintains the trust on which science depends.
+LV: Year 3 · Evaluation
+O: State the principles of research integrity and the forms of research misconduct
+O: Calculate the chance of at least one false positive when testing many hypotheses
+O: Evaluate whether dropping outliers without justification is falsification or selective reporting
+PRE: Physics, technology and society
 H: Principles of integrity
 - **Honesty** in proposing, performing and reporting research.
 - **Rigour**: appropriate methods, careful analysis.
@@ -250,6 +342,12 @@ X: A student drops "outliers" that don't fit the hypothesis without justificatio
 > Falsification/selective reporting: outlier exclusion must follow pre-defined, justified criteria and be reported
 K: Integrity means honest, rigorous, transparent research; misconduct and questionable practices damage science and trust.
 !: Small "tidying" of data can become falsification; document every decision.
+T: Fabrication | Making up data, as in the Schön scandal.
+T: Falsification | Manipulating data or images.
+T: P-hacking | Repeatedly analysing data in different ways until a significant result appears.
+SUM: Integrity means honest, rigorous, transparent and accountable research.
+SUM: Misconduct and questionable practices damage science and trust.
+SUM: Small tidying of data can become falsification, so document every decision.
 Q: What are the three main forms of research misconduct? | Fabrication, falsification and plagiarism.
 Q: What is p-hacking? | Repeatedly analysing data in different ways until a significant result appears.
 M1#physics-u54-09-q1: The Schön scandal involved: | Fabricated data | Plagiarism only | Honest error | Funding fraud only | Bell Labs, 2002.
@@ -257,6 +355,11 @@ M2#physics-u54-09-q2: Pre-registration helps prevent: | Selective analysis and r
 
 ## Data management and documentation
 S: Research data management keeps data organised, safe, documented and shareable throughout and after a project. Good practice prevents loss, enables reproducibility and meets funder requirements for open data.
+LV: Year 3 · Foundation
+O: Describe the stages of the research data lifecycle
+O: Explain the FAIR principles
+O: Apply good practice such as the 3-2-1 backup rule, keeping raw data unchanged and descriptive file names
+PRE: Laboratory management
 H: Data lifecycle
 - **Plan**: data management plan (DMP) at proposal stage.
 - **Collect**: consistent formats, naming conventions, metadata.
@@ -277,6 +380,12 @@ X: Why keep raw data unchanged?
 > So processing can be repeated, corrected or audited, and errors traced
 K: Plan, document, back up and share data following FAIR principles so research is reproducible and reusable.
 !: Data without metadata or documentation quickly become unusable, even to their creator.
+T: FAIR | Findable, accessible, interoperable and reusable: principles for research data.
+T: Data management plan | A document describing how data will be collected, stored, documented, shared and preserved.
+T: Metadata | Descriptive information about data, such as FITS headers, that makes it findable and usable.
+SUM: Plan, document, back up and share data following FAIR principles.
+SUM: Good data management makes research reproducible and reusable.
+SUM: Data without metadata or documentation quickly become unusable, even to their creator.
 Q: What does FAIR stand for? | Findable, accessible, interoperable, reusable.
 Q: What is a data management plan? | A document describing how data will be collected, stored, documented, shared and preserved.
 M1#physics-u54-10-q1: The 3-2-1 backup rule means: | 3 copies, 2 media, 1 offsite | 3 hard drives only | 2 copies | 1 cloud copy | Resilient storage.
@@ -284,6 +393,11 @@ M2#physics-u54-10-q2: FITS is a standard format in: | Astronomy | Biology | Fina
 
 ## Version control and reproducible workflows
 S: Version control systems like git track every change to code and documents, enabling collaboration, rollback and reproducibility. Combined with environments and automated workflows, they make computational research transparent and repeatable.
+LV: Year 3 · Application
+O: Describe git basics: a repository, commit, branch, merge and remote
+O: Identify what must be recorded to reproduce a published figure
+O: Explain how environments, automated pipelines and continuous integration support reproducibility
+PRE: Data management and documentation
 H: Git basics
 - **Repository**: project history.
 - **Commit**: snapshot with a message describing the change.
@@ -305,6 +419,12 @@ X: Write a good commit message for fixing a unit error.
 > "Fix: convert energy from eV to J in spectrum fit (was off by 1.6e-19)"
 K: Version control plus captured environments and automated pipelines make computational research collaborative and reproducible.
 !: "It works on my machine" isn't reproducibility; record environments and automate.
+T: Commit | A recorded snapshot of changes with a descriptive message.
+T: Containers | Tools like Docker or Apptainer providing a portable, consistent software environment.
+T: Continuous integration | Running tests automatically on each change.
+SUM: Version control plus captured environments and automated pipelines make computational research collaborative and reproducible.
+SUM: Record the code version, data version, environment and parameters behind each result.
+SUM: It works on my machine isn't reproducibility; record environments and automate.
 Q: What is a git commit? | A recorded snapshot of changes with a descriptive message.
 Q: What does a container provide? | A portable, consistent software environment.
 M1#physics-u54-11-q1: Pull requests enable: | Code review before merging | Faster computers | Data storage | Funding | Collaborative workflow.
@@ -312,6 +432,11 @@ M2#physics-u54-11-q2: Fixing random seeds ensures: | Reproducible stochastic res
 
 ## Collaboration across disciplines
 S: Modern physics research is collaborative, from small teams to collaborations of thousands. Working effectively with others, including people from different disciplines and cultures, requires communication, clear roles and shared norms.
+LV: Year 3 · Foundation
+O: Describe types of research collaboration, from small groups to large consortia
+O: Explain how shared goals, clear roles, communication and agreed credit make collaboration work
+O: Describe how large collaborations govern authorship and internal review
+PRE: Cross-disciplinary research design
 H: Types of collaboration
 - Small research groups (supervisor, postdocs, students).
 - Multi-institution projects and international consortia (ATLAS ~3000 authors).
@@ -333,6 +458,11 @@ X: Why do large collaborations use alphabetical author lists?
 > Contributions are collective and hard to rank; alphabetical order treats members equally
 K: Successful collaboration needs shared goals, clear roles, good communication and fair credit.
 !: Unclear authorship and responsibilities are common sources of conflict; agree them early.
+T: CRediT | A standard taxonomy of contributor roles describing who did what in a research output.
+T: Internal review | Review by committees within a collaboration that ensures quality before publication.
+SUM: Successful collaboration needs shared goals, clear roles, good communication and fair credit.
+SUM: Large collaborations use governance structures, internal review and alphabetical author lists.
+SUM: Unclear authorship and responsibilities are common sources of conflict, so agree them early.
 Q: What is the CRediT taxonomy? | A standard list of contributor roles describing who did what in a research output.
 Q: How do large collaborations ensure quality? | Through internal review committees before publication.
 M1#physics-u54-12-q1: ATLAS papers typically have authors listed: | Alphabetically | By seniority | By contribution size | Randomly | Collaboration policy.
@@ -340,6 +470,11 @@ M2#physics-u54-12-q2: A shared glossary helps: | Avoid misunderstandings | Incre
 
 ## Research presentations and posters
 S: Presenting research at group meetings, conferences and seminars builds your reputation, invites feedback and spreads ideas. Effective presentations tell a clear story tailored to the audience, with simple visuals and confident delivery.
+LV: Year 3 · Application
+O: Plan a conference talk structured from motivation to conclusions
+O: Describe design principles for a readable research poster
+O: Explain how to handle questions and feedback honestly
+PRE: Scientific presentations
 H: Talks
 - Know the audience: specialists, broad physicists or the public.
 - Structure: motivation, question, approach, key results, conclusions, outlook.
@@ -360,6 +495,11 @@ X: How should you respond to a question you can't answer?
 > "That's a great point; I haven't checked that yet, but I'll look into it and follow up"
 K: Tailor talks to the audience, tell one clear story, design visuals for readability and handle questions honestly.
 !: Cramming too much into a talk loses the audience; focus on the key message.
+T: Backup slides | Slides for answering likely detailed questions without cluttering the main talk.
+T: Take-home message | The main point the audience should remember from a talk.
+SUM: Tailor talks to the audience and tell one clear story.
+SUM: Design visuals for readability and handle questions honestly.
+SUM: Cramming too much into a talk loses the audience; focus on the key message.
 Q: What should a poster's title achieve? | Be readable from a distance and convey the main point.
 Q: What are backup slides for? | Answering likely detailed questions without cluttering the main talk.
 M1#physics-u54-13-q1: A 20-minute talk typically has about: | 15–20 slides | 60 slides | 2 slides | 100 slides | ~1 per minute.
@@ -367,6 +507,11 @@ M2#physics-u54-13-q2: Colour-blind-safe palettes improve: | Accessibility | Spee
 
 ## Scientific writing and publishing
 S: Scientific writing communicates research precisely and clearly so others can understand, evaluate and build on it. Publishing in journals, after peer review, makes work part of the scientific record and is central to research careers.
+LV: Year 3 · Application
+O: Describe how to write a paper around a key message, designing figures first
+O: Outline the publishing process from preprint to publication
+O: Apply clear, concise sentences with defined symbols and consistent notation and units
+PRE: Laboratory report writing
 H: Writing a paper
 - Decide the key message and target journal/audience first.
 - Typical structure: abstract, introduction, methods, results, discussion, conclusions.
@@ -388,6 +533,11 @@ X: What's the role of arXiv in physics publishing?
 > Rapid open dissemination of preprints before (or alongside) peer review, establishing priority
 K: Write clearly around a key message, design figures first, publish via peer review and share preprints, data and code openly.
 !: Hype and overclaiming damage credibility; state results and uncertainties precisely.
+T: Preprint | A paper shared on an online archive such as arXiv before formal peer review.
+T: Open access | Publication that makes articles freely available to readers, with gold and green options; funders increasingly require it.
+SUM: Write clearly around a key message and design figures first.
+SUM: Publish via peer review and share preprints, data and code openly.
+SUM: Hype and overclaiming damage credibility; state results and uncertainties precisely.
 Q: What is a preprint server? | An online archive (like arXiv) for sharing papers before formal peer review.
 Q: Why respond point-by-point to referees? | To show how each concern was addressed, making re-review efficient.
 M1#physics-u54-14-q1: The standard typesetting system in physics is: | LaTeX | Word only | PowerPoint | HTML | With BibTeX.
@@ -395,6 +545,11 @@ M2#physics-u54-14-q2: Gold open access means: | The published article is freely 
 
 ## Peer review
 S: Peer review is how experts evaluate research for publication, funding and facility time. Reviewing well, constructively and fairly, is a professional responsibility, and understanding the process helps you respond to reviews of your own work.
+LV: Year 3 · Evaluation
+O: Describe how to review a manuscript and structure a report
+O: Distinguish major from minor review comments
+O: Explain the ethics of reviewing, including confidentiality and conflicts of interest
+PRE: Scientific writing and publishing
 H: Reviewing a manuscript
 - Read the paper fully; summarise its claims and contribution.
 - Assess novelty, correctness, significance and clarity.
@@ -416,6 +571,11 @@ X: You find the paper competes directly with your unpublished work. What should 
 > Declare the conflict to the editor and likely decline the review
 K: Good reviews are thorough, constructive, confidential and fair; responding to reviews professionally improves your work.
 !: Using confidential information from a manuscript under review is a serious ethical breach.
+T: Conflicts of interest | Relationships, such as with competitors or collaborators, that could bias evaluation and must be declared.
+T: Double-blind review | Review hiding both authors' and reviewers' identities to reduce bias.
+SUM: Good reviews are thorough, constructive, confidential and fair.
+SUM: Responding to reviews politely and professionally improves your work.
+SUM: Using confidential information from a manuscript under review is a serious ethical breach.
 Q: What distinguishes major from minor review comments? | Major comments affect validity or conclusions; minor ones concern clarity and presentation.
 Q: Why declare conflicts of interest as a reviewer? | To avoid biased evaluation and maintain fairness.
 M1#physics-u54-15-q1: Double-blind review hides: | Both authors' and reviewers' identities | Only reviewers | Only data | The journal | Reduces bias.
@@ -423,6 +583,11 @@ M2#physics-u54-15-q2: A reviewer should keep manuscripts: | Confidential | Publi
 
 ## Intellectual property and technology transfer
 S: Physics research can produce inventions with commercial value. Intellectual property (IP) protects them, and technology transfer moves ideas from labs into products, through patents, licensing and spin-out companies.
+LV: Year 3 · Foundation
+O: Distinguish types of intellectual property such as patents, copyright and trade secrets
+O: Describe routes of technology transfer: licensing, spin-out companies and open licences
+O: Explain why disclosure before filing can destroy patentability
+PRE: Physics, technology and society
 H: Types of IP
 - **Patents**: protect inventions that are new, inventive and industrially applicable; ~20 years; require public disclosure.
 - **Copyright**: software, text, figures (automatic).
@@ -444,6 +609,12 @@ X: Why did CERN make the Web royalty-free?
 > To encourage universal adoption; openness created far more value than licensing could
 K: IP protects inventions; technology transfer turns research into products via patents, licences and spin-outs, or openness.
 !: Publishing or presenting an invention before filing can make it unpatentable.
+T: Patents | Protection for inventions that are new, inventive and industrially applicable, for ~20 years, requiring public disclosure.
+T: Spin-out companies | Companies founded by researchers to commercialise research from a university or lab.
+T: Licensing | Granting companies use of an invention in exchange for royalties.
+SUM: IP protects inventions.
+SUM: Technology transfer turns research into products via patents, licences and spin-outs, or openness.
+SUM: Publishing or presenting an invention before filing can make it unpatentable.
 Q: What are the criteria for a patent? | Novelty, inventive step and industrial applicability.
 Q: What is a spin-out company? | A company founded to commercialise research from a university or lab.
 M1#physics-u54-16-q1: Patents last about: | 20 years | 5 years | 100 years | Forever | From filing.
@@ -451,6 +622,11 @@ M2#physics-u54-16-q2: Software is automatically protected by: | Copyright | Pate
 
 ## Project management
 S: Project management keeps research on track: defining goals, planning tasks, managing time, resources and risks, and communicating progress. From a PhD thesis to a multi-billion facility, good management turns ideas into results.
+LV: Year 3 · Application
+O: Describe core project management concepts such as scope, work breakdown and risk registers
+O: Determine the critical path and minimum duration of a set of dependent tasks
+O: Compare waterfall and agile methods for research projects
+PRE: Grant applications and project planning
 H: Core concepts
 - **Scope**: what's included (and what's not).
 - **Work breakdown structure**: divide the project into manageable tasks.
@@ -474,6 +650,12 @@ X: A risk has likelihood 0.3 and impact 8 (out of 10). Score?
 > 2.4; compare with other risks to prioritise mitigation
 K: Plan scope, tasks, schedule, resources and risks; monitor progress and adapt, with contingency for research uncertainty.
 !: Delays on the critical path delay the whole project; focus effort there.
+T: Critical path | The longest sequence of dependent tasks, which determines the minimum project duration.
+T: Risk register | A record of risks with their likelihood, impact and mitigation.
+T: Agile | An iterative approach with short cycles, frequent review and adaptive planning.
+SUM: Plan scope, tasks, schedule, resources and risks, then monitor progress and adapt.
+SUM: Build in contingency for research uncertainty.
+SUM: Delays on the critical path delay the whole project.
 Q: What is the critical path? | The longest sequence of dependent tasks, which determines the minimum project duration.
 Q: What is agile project management? | An iterative approach with short cycles, frequent review and adaptive planning.
 M1#physics-u54-17-q1: A risk register records: | Risks, likelihood, impact and mitigation | Publications | Staff salaries | Lab safety only | Risk planning.
@@ -481,6 +663,11 @@ M2#physics-u54-17-q2: Building in contingency means: | Allowing extra time or bu
 
 ## Research impact and public engagement
 S: Research impact is the difference research makes beyond academia: to the economy, society, health, policy, culture and the environment. Public engagement shares research with wider audiences and listens to their perspectives, often leading to impact.
+LV: Year 3 · Foundation
+O: Describe types of research impact: economic, societal, policy, cultural and educational
+O: Plan for impact by identifying beneficiaries and stakeholders
+O: Explain why impact from fundamental physics can be unpredictable
+PRE: Public engagement with physics
 H: Types of impact
 - **Economic**: technologies, spin-outs, skilled workforce (MRI, lasers, the Web).
 - **Societal**: health, environment, security.
@@ -502,6 +689,11 @@ X: Why can impact from fundamental physics be unpredictable?
 > Applications often emerge decades later in unforeseen areas (e.g. quantum mechanics → transistors, GR → GPS)
 K: Impact extends research benefits beyond academia; plan stakeholder engagement while recognising long, unpredictable timelines.
 !: Impact isn't just publicity; it's demonstrable change or benefit, evidenced over time.
+T: Research impact | A demonstrable contribution research makes beyond academia, to the economy, society, policy, health, culture or environment.
+T: REF | The UK assessment of the quality and impact of university research, including impact case studies.
+SUM: Impact extends research benefits beyond academia.
+SUM: Plan stakeholder engagement while recognising long, unpredictable timelines.
+SUM: Impact isn't just publicity; it's demonstrable change or benefit, evidenced over time.
 Q: What is research impact? | A demonstrable contribution research makes to the economy, society, policy, health, culture or environment.
 Q: What does the REF assess? | The quality and impact of UK university research, including impact case studies.
 M1#physics-u54-18-q1: GPS relying on relativity is an example of: | Long-term unpredictable impact from fundamental research | Public engagement | Peer review | Data management | Decades later.
@@ -509,6 +701,11 @@ M2#physics-u54-18-q2: Good engagement emphasises: | Two-way dialogue | Audience 
 
 ## Communicating with industry and policymakers
 S: Physicists increasingly advise industry and government. Communicating effectively with these audiences means understanding their goals, constraints and timescales, and presenting evidence clearly with options, trade-offs and uncertainties.
+LV: Year 3 · Application
+O: Explain what industry values and how technology readiness levels describe maturity
+O: Describe how to write a short policy brief presenting options and trade-offs
+O: Apply the TRL scale to answer whether a lab-scale sensor is ready for products
+PRE: Research impact and public engagement
 H: Industry
 - Focus on value: cost, performance, reliability, time to market.
 - Speak in terms of problems solved and technology readiness levels (TRL 1–9).
@@ -528,6 +725,11 @@ X: A company asks if your lab-scale sensor is ready for products. How do you ans
 > Explain it's around TRL 3–4 (lab validation), outline steps and timescales to prototype and field testing
 K: Tailor communication to industry and policy audiences: lead with key messages, quantify value and trade-offs, and be honest about uncertainty and readiness.
 !: Overstating readiness or certainty damages trust; be clear about what is known and how far a technology is from use.
+T: Technology readiness levels | A scale from 1 to 9 describing how mature a technology is, from basic principles to proven operation.
+T: Policy brief | A short, clear briefing of one or two pages that leads with the key message.
+SUM: Tailor communication to industry and policy audiences, leading with key messages.
+SUM: Quantify value and trade-offs, and be honest about uncertainty and readiness.
+SUM: Overstating readiness or certainty damages trust.
 Q: What is a technology readiness level? | A scale from 1 to 9 describing how mature a technology is, from basic principles to proven operation.
 Q: What should a policy brief lead with? | The key message and recommendations, then supporting evidence.
 M1#physics-u54-19-q1: TRL 9 means: | Proven in operational environment | Basic principles observed | Lab prototype | Idea only | Fully mature.
@@ -535,6 +737,11 @@ M2#physics-u54-19-q2: POST notes are produced for: | The UK Parliament | Journal
 
 ## Careers in academia, industry and scientific computing
 S: A physics education opens many careers: academic research, industry R&D, engineering, data science, finance, medicine, teaching, policy and entrepreneurship. Physicists are valued for problem-solving, quantitative and computational skills, wherever they work.
+LV: Year 3 · Foundation
+O: Describe the academic career path from PhD to professorship
+O: Identify careers for physicists in industry, data science, finance, medical physics and policy
+O: Identify transferable skills and ways to build a career, such as internships and networks
+PRE: Collaboration across disciplines
 H: Academic careers
 - PhD (3–5 years) → postdoctoral positions (often 2–3 rounds) → fellowships or lectureships → professorship.
 - Competitive: far fewer permanent posts than PhDs.
@@ -556,6 +763,12 @@ X: How can an undergraduate explore careers?
 > Internships, research placements, career fairs, informational interviews, joining societies (IOP), and projects with industry
 K: Physics leads to diverse careers in academia, industry, computing, medicine, finance and policy; transferable skills and networks matter.
 !: Academia is only one path; most physics graduates build successful careers outside it.
+T: Research software engineer | A professional who develops and maintains software for research, combining coding and scientific expertise.
+T: CPhys | Chartered Physicist, a professional accreditation from the Institute of Physics.
+T: Transferable skills | Skills such as programming, data analysis, communication, teamwork and project management valued across sectors.
+SUM: Physics leads to diverse careers in academia, industry, computing, medicine, finance and policy.
+SUM: Transferable skills and networks matter, and careers are rarely linear.
+SUM: Academia is only one path; most physics graduates build successful careers outside it.
 Q: What is a research software engineer? | A professional who develops and maintains software for research, combining coding and scientific expertise.
 Q: What is CPhys? | Chartered Physicist, a professional accreditation from the Institute of Physics.
 M1#physics-u54-20-q1: A common route into medical physics is: | Clinical scientist training | Patent law | Finance | Journalism | Accredited training scheme.

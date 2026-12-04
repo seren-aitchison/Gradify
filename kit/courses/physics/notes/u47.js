@@ -2,6 +2,11 @@
 export default `
 ## Mechanical vibration analysis
 S: Vibration analysis studies how machines and structures oscillate when disturbed or driven. Engineers use it to predict resonances, diagnose faults in rotating machinery and keep vibration within safe and comfortable limits.
+LV: Year 3 · Application
+O: Calculate natural frequency and damping ratio of a single-degree-of-freedom system
+O: Explain dynamic amplification near resonance
+O: Interpret vibration spectra to diagnose faults such as imbalance and misalignment
+PRE: Damped oscillations
 H: The single-degree-of-freedom model
 - Mass m, spring k, damper c: mẍ + cẋ + kx = F(t).
 - Natural frequency ω_{n} = √(k/m); damping ratio ζ = c/(2√(km)).
@@ -22,6 +27,12 @@ X: Successive peaks are 10 mm and 8 mm. Damping ratio?
 > δ = ln(1.25) = 0.223 ⇒ ζ ≈ 0.223/2π ≈ 0.036
 K: Natural frequency and damping ratio describe vibration; driving near resonance amplifies response by ~1/(2ζ).
 !: Light damping makes resonance peaks sharp and dangerous; small changes in speed can produce large vibrations.
+T: Damping ratio | The ratio of actual damping to critical damping, ζ = c/(2√(km)).
+T: Logarithmic decrement | δ = ln(x_{n}/x_{n+1}) ≈ 2πζ, used to measure damping from free decay.
+T: Condition monitoring | Recording vibration spectra on machinery to detect faults and schedule maintenance before failure.
+SUM: Natural frequency and damping ratio describe how a system vibrates.
+SUM: Driving near resonance amplifies the response by about 1/(2ζ).
+SUM: Light damping makes resonance peaks sharp and dangerous.
 Q: What is the damping ratio? | The ratio of actual damping to critical damping, ζ = c/(2√(km)).
 Q: What does vibration at 1× running speed usually indicate? | Imbalance of a rotor.
 M1#physics-u47-01-q1: At resonance with ζ = 0.05, amplification is about: | 10 | 1 | 100 | 0.05 | 1/(2ζ).
@@ -29,6 +40,11 @@ M2#physics-u47-01-q2: Critically damped systems: | Return fastest without oscill
 
 ## Structural dynamics
 S: Structural dynamics analyses how buildings, bridges, aircraft and towers respond to time-varying loads such as wind, traffic, earthquakes and machinery. It predicts natural frequencies, mode shapes and dynamic stresses to keep structures safe and comfortable.
+LV: Year 3 · Application
+O: Describe how natural frequencies and mode shapes follow from the eigenvalue problem
+O: Calculate vortex shedding frequency and the effect of length on beam frequency
+O: Explain how tuned mass dampers and base isolation mitigate dynamic loads
+PRE: Mechanical vibration analysis
 H: Multi-degree-of-freedom systems
 - Matrix equation: Mẍ + Cẋ + Kx = F(t).
 - Natural frequencies and modes from det(K − ω^{2}M) = 0.
@@ -50,6 +66,12 @@ X: A simply supported steel beam: doubling its length changes f_{1} by?
 > f ∝ 1/L^{2}: one quarter
 K: Structures have many modes; dynamic loads near those frequencies must be avoided or damped.
 !: A structure strong enough statically can still fail dynamically through resonance or flutter.
+T: Vortex shedding | Periodic shedding of vortices from a body in wind at f = St·v/D.
+T: Tuned mass damper | An auxiliary mass–spring–damper tuned to a structure's mode to absorb vibration energy.
+T: Flutter | A self-excited aeroelastic oscillation driven by wind, which destroyed the Tacoma Narrows Bridge.
+SUM: Structures have many modes, and dynamic loads near their frequencies must be avoided or damped.
+SUM: Wind, footfall, earthquakes and machinery all impose time-varying loads.
+SUM: A structure strong enough statically can still fail dynamically through resonance or flutter.
 Q: What caused the Tacoma Narrows Bridge collapse? | Aeroelastic flutter, a self-excited torsional oscillation driven by wind.
 Q: What is a tuned mass damper? | An auxiliary mass–spring–damper tuned to a structure's mode to absorb vibration energy.
 M1#physics-u47-02-q1: Vortex shedding frequency increases with: | Wind speed | Diameter | Damping | Height only | f = St·v/D.
@@ -57,6 +79,11 @@ M2#physics-u47-02-q2: Beam natural frequency scales with length as: | 1/L^{2} | 
 
 ## Resonance and damping
 S: Resonance occurs when a system is driven at its natural frequency, building large amplitudes from small inputs. Damping removes energy, limiting resonance. Both are exploited in instruments, filters and clocks, and both must be managed in machines and structures.
+LV: Year 3 · Application
+O: Calculate the quality factor and damping ratio from half-power bandwidth
+O: Compare viscous, Coulomb, hysteretic and radiation damping
+O: Discuss the uses and dangers of resonance
+PRE: Mechanical vibration analysis
 H: Resonance
 - Driving at ω ≈ ω_{n} feeds energy in phase with motion.
 - Quality factor Q = ω_{n}/Δω ≈ 1/(2ζ) measures the sharpness of the resonance; equivalently, Q = 2π × energy stored/energy lost per cycle.
@@ -78,6 +105,12 @@ X: Time for amplitude to decay by e in free vibration (τ = Q/(πf))?
 > τ = 200/(π × 1000) ≈ 64 ms
 K: Resonance amplifies response by ~Q; damping lowers Q and broadens the peak.
 !: Adding damping reduces peak response but also reduces the efficiency of resonant devices like sensors and clocks.
+T: Quality factor | Q = ω_{n}/Δω ≈ 1/(2ζ), a measure of resonance sharpness.
+T: Coulomb | Friction damping with a force of constant magnitude.
+T: Constrained layer damping | A viscoelastic layer on panels that dissipates vibration energy.
+SUM: Resonance amplifies response by about Q.
+SUM: Damping lowers Q and broadens the resonance peak.
+SUM: Adding damping reduces peak response but also reduces the efficiency of resonant devices.
 Q: What is the quality factor Q? | A measure of resonance sharpness: centre frequency divided by bandwidth.
 Q: Name a material damping technique for panels. | Constrained-layer damping with a viscoelastic layer.
 M1#physics-u47-03-q1: High-Q systems have: | Narrow resonance peaks and slow decay | Broad peaks | Fast decay | No resonance | Little energy loss per cycle.
@@ -85,6 +118,11 @@ M2#physics-u47-03-q2: Coulomb damping force is: | Constant in magnitude | Propor
 
 ## Modal analysis
 S: Modal analysis identifies the natural frequencies, mode shapes and damping of a structure. It is used to validate computer models, troubleshoot vibration problems and design products, from car bodies and guitars to aircraft wings and wind turbine blades.
+LV: Year 3 · Application
+O: Describe experimental modal analysis using impact hammers and frequency response functions
+O: Calculate damping from half-power points and the MAC between mode vectors
+O: Distinguish experimental and operational modal analysis
+PRE: Structural dynamics
 H: Experimental modal analysis
 - Excite with an impact hammer or shaker; measure response with accelerometers or laser vibrometers.
 - Frequency response function H(ω) = X(ω)/F(ω).
@@ -105,6 +143,12 @@ X: Two mode vectors (1, 2, 1) and (1, 1.9, 1.1). MAC?
 > MAC = 34.81/(6 × 5.82) ≈ 0.997
 K: Modal analysis extracts frequencies, damping and shapes from FRFs, and validates models through MAC correlation.
 !: Accelerometer mass and poor boundary conditions can shift measured frequencies; light sensors and realistic supports matter.
+T: Frequency response function | The ratio of response to input force as a function of frequency.
+T: MAC | Modal Assurance Criterion; values near 1 indicate matching mode shapes.
+T: Operational modal analysis | Identifying modes from ambient vibration without measuring the input.
+SUM: Modal analysis extracts natural frequencies, damping and mode shapes from FRFs.
+SUM: MAC correlation validates finite element models against tests.
+SUM: Accelerometer mass and poor boundary conditions can shift measured frequencies.
 Q: What is a frequency response function? | The ratio of response to input force as a function of frequency.
 Q: What is operational modal analysis? | Identifying modes from ambient vibration without measuring the input.
 M1#physics-u47-04-q1: MAC = 1 means: | Identical mode shapes | Orthogonal modes | No data | Different frequencies | Perfect correlation.
@@ -112,6 +156,11 @@ M2#physics-u47-04-q2: Impact hammers excite: | A broad frequency range | One fre
 
 ## Noise control
 S: Noise control reduces unwanted sound at its source, along its path or at the receiver. It protects hearing, improves comfort and meets regulations in workplaces, cities, vehicles and buildings, using absorption, insulation, enclosures and active cancellation.
+LV: Year 3 · Application
+O: Calculate sound pressure levels and combine levels from several sources
+O: Calculate point-source distance attenuation
+O: Explain noise control at source, path and receiver, including active noise control
+PRE: Decibel scale
 H: Measuring noise
 - Sound pressure level L_{p} = 20 log_{10}(p/p_{0}), p_{0} = 20 μPa.
 - A-weighting (dBA) mimics human hearing sensitivity.
@@ -133,6 +182,12 @@ X: A point source gives 90 dB at 2 m. Level at 16 m?
 > 3 doublings ⇒ −18 dB ⇒ 72 dB
 K: Use dB arithmetic correctly and tackle noise at source first, then path, then receiver.
 !: Decibels don't add arithmetically; two 80 dB sources give 83 dB, not 160 dB.
+T: A-weighting | Adjusting levels to match human hearing sensitivity, reducing low and very high frequencies.
+T: Active noise control | Generating anti-phase sound to cancel unwanted noise, mainly at low frequencies.
+T: Sound pressure level | L_{p} = 20 log_{10}(p/20 μPa).
+SUM: Decibels don't add arithmetically, so two equal sources add only 3 dB.
+SUM: Noise is best tackled at source first, then path, then receiver.
+SUM: Prolonged exposure above about 85 dBA risks hearing loss.
 Q: What does A-weighting do? | Adjusts levels to match human hearing sensitivity, reducing low and very high frequencies.
 Q: How does active noise control work? | It generates anti-phase sound to cancel unwanted noise, mainly at low frequencies.
 M1#physics-u47-05-q1: Ten equal sources compared with one increase the level by: | 10 dB | 3 dB | 20 dB | 100 dB | 10 log 10.
@@ -140,6 +195,11 @@ M2#physics-u47-05-q2: A line source (busy road) attenuates per doubling of dista
 
 ## Acoustic materials
 S: Acoustic materials control sound by absorbing, reflecting, transmitting or diffusing it. Porous absorbers, resonators, heavy barriers and engineered metamaterials shape the acoustics of concert halls, offices, vehicles and machinery.
+LV: Year 3 · Application
+O: Compare porous, panel and Helmholtz resonator absorbers
+O: Calculate reverberation time with the Sabine equation and transmission loss with the mass law
+O: Explain why insulation needs mass and airtightness rather than absorbent foam
+PRE: Noise control
 H: Absorption
 - Absorption coefficient α: fraction of incident energy not reflected (0 to 1).
 - **Porous absorbers** (mineral wool, foam): friction in pores; effective at mid–high frequencies; thickness ≳ λ/4 for good low-frequency absorption.
@@ -162,6 +222,12 @@ X: A 10 kg m^{-2} wall at 500 Hz. Mass-law TL?
 > 20 log(5000) − 47 ≈ 74 − 47 = 27 dB
 K: Absorbers reduce reflections and reverberation; heavy, decoupled, airtight constructions block transmission.
 !: Absorbent foam does little to stop sound passing through walls; insulation needs mass and airtightness.
+T: Absorption coefficient | The fraction of incident sound energy not reflected, from 0 to 1.
+T: Mass law | Transmission loss rises about 6 dB per doubling of surface mass or frequency.
+T: Helmholtz resonators | Perforated panels and slots giving tuned absorption.
+SUM: Absorbers reduce reflections and reverberation.
+SUM: Heavy, decoupled, airtight constructions block sound transmission.
+SUM: Absorbent foam does little to stop sound passing through walls.
 Q: What does the Sabine equation predict? | Reverberation time from room volume and total absorption.
 Q: What is the mass law? | Transmission loss rises ~6 dB per doubling of surface mass or frequency.
 M1#physics-u47-06-q1: Porous absorbers work best at: | Mid to high frequencies | Very low frequencies | DC | Infrasound only | Thickness vs wavelength.
@@ -169,6 +235,11 @@ M2#physics-u47-06-q2: A small gap in a wall: | Greatly reduces sound insulation 
 
 ## Sound propagation in structures
 S: Sound also travels through solids as structure-borne vibration, carried by longitudinal, shear and bending waves. Footsteps, machinery and plumbing transmit noise through floors and frames, radiating sound far from the source.
+LV: Year 3 · Application
+O: Calculate longitudinal wave speed in a bar
+O: Explain why dispersive bending waves dominate sound radiation
+O: Describe how resilient mounts and floating floors break structure-borne paths
+PRE: Acoustic materials
 H: Waves in solids
 - **Longitudinal**: c_{L} = √(E/ρ) in thin bars (steel ~5100 m s^{-1}).
 - **Shear**: c_{S} = √(G/ρ).
@@ -188,6 +259,12 @@ X: How does bending-wave speed scale with frequency?
 > c_{B} ∝ √ω, so higher frequencies travel faster (dispersive)
 K: Structure-borne sound travels as bending and other waves; isolation and damping break the path before it radiates.
 !: Above the critical frequency, panels radiate sound very efficiently; thin, stiff panels have high critical frequencies.
+T: Bending waves | Dispersive flexural waves whose out-of-plane motion radiates sound.
+T: Critical frequency | The coincidence frequency where bending wave speed equals the speed of sound in air.
+T: Statistical energy analysis | A high-frequency method modelling energy flow between coupled subsystems.
+SUM: Structure-borne sound travels as longitudinal, shear and bending waves.
+SUM: Isolation and damping break the path before vibration radiates as sound.
+SUM: Above the critical frequency, panels radiate sound very efficiently.
 Q: Why are bending waves important for noise? | They produce out-of-plane surface motion that radiates sound.
 Q: What is statistical energy analysis? | A high-frequency method modelling average vibrational energy flow between coupled subsystems.
 M1#physics-u47-07-q1: Bending waves are: | Dispersive | Non-dispersive | Only in fluids | Faster than light | Speed depends on frequency.
@@ -195,6 +272,11 @@ M2#physics-u47-07-q2: Floating floors reduce: | Impact and structure-borne sound
 
 ## Aeroacoustics
 S: Aeroacoustics studies sound generated by moving air: jet noise, fan and propeller noise, turbulence around wings and wind noise on cars. Lighthill's theory shows that turbulent flow acts like a distribution of acoustic quadrupoles, whose power rises steeply with speed.
+LV: Year 3 · Application
+O: Distinguish monopole, dipole and quadrupole flow noise sources
+O: Apply Lighthill's eighth-power law to jet noise
+O: Calculate blade passing frequency
+PRE: Noise control
 H: Sources
 - **Monopole**: fluctuating mass (pulsating flow, sirens); power ∝ U^{4}.
 - **Dipole**: fluctuating forces on surfaces (fans, propellers, edges); power ∝ U^{6}.
@@ -215,6 +297,12 @@ X: A fan with 12 blades at 3000 rpm. Blade passing frequency?
 > f = 3000 × 12/60 = 600 Hz
 K: Flow noise rises steeply with speed (U^{6}–U^{8}); reducing velocities and smoothing flows is the main lever.
 !: Small speed reductions give large noise reductions; doubling speed can raise jet noise by 24 dB.
+T: Lighthill's eighth-power law | Jet noise power scales with the eighth power of jet velocity.
+T: Blade passing frequency | f = NB/60 for a fan with B blades at N rpm.
+T: Quadrupole | The source type of free turbulence such as jet mixing.
+SUM: Flow noise rises steeply with speed, as U^{6} to U^{8}.
+SUM: Reducing velocities, as high-bypass turbofans do, is the main lever.
+SUM: Doubling speed can raise jet noise by 24 dB.
 Q: What is Lighthill's eighth-power law? | Jet noise power scales with the eighth power of jet velocity.
 Q: Why are high-bypass turbofans quieter? | They move more air at lower exhaust velocity, greatly reducing jet noise.
 M1#physics-u47-08-q1: Fan blade-passing tones occur at: | NB/60 Hz | N/60 Hz | B Hz | 1 kHz always | Blades passing per second.
@@ -222,6 +310,11 @@ M2#physics-u47-08-q2: Owl-inspired serrated edges reduce: | Trailing-edge noise 
 
 ## Underwater acoustics
 S: Sound travels far in water where light and radio cannot, making acoustics the main way to sense and communicate underwater. Sonar, ocean science, marine animals and submarines all depend on how sound propagates in the sea.
+LV: Year 3 · Application
+O: Explain how the sound speed profile creates the SOFAR channel
+O: Calculate sonar range and transmission loss
+O: Compare active and passive sonar
+PRE: Sonar
 H: Sound in seawater
 - Speed ~1500 m s^{-1}, rising with temperature, salinity and pressure (~1.6 m s^{-1} per 100 m depth).
 - Sound speed profile creates channels: the SOFAR channel (~1 km depth) traps sound for thousands of km.
@@ -242,6 +335,12 @@ X: Transmission loss at 10 km with spherical spreading and α = 1 dB km^{-1}?
 > 20 log(10 000) + 10 = 80 + 10 = 90 dB
 K: Water carries sound far, especially at low frequencies; sonar uses echoes and listening, guided by sound-speed profiles.
 !: Underwater decibels use a 1 μPa reference, not 20 μPa; comparing directly with in-air levels is misleading.
+T: SOFAR channel | A depth layer of minimum sound speed that traps and guides sound over long distances.
+T: Passive sonar | Listening for radiated noise without transmitting.
+T: Transmission loss | Loss of sound level with range from spreading and absorption.
+SUM: Water carries sound far, especially at low frequencies.
+SUM: Sonar uses echoes and listening, guided by sound-speed profiles.
+SUM: Underwater decibels use a 1 μPa reference, so comparing directly with in-air levels is misleading.
 Q: What is the SOFAR channel? | A depth layer of minimum sound speed that traps and guides sound over long distances.
 Q: Why use low frequencies for long-range sonar? | Absorption increases strongly with frequency.
 M1#physics-u47-09-q1: Sound speed in seawater is about: | 1500 m s^{-1} | 343 m s^{-1} | 5000 m s^{-1} | 3 × 10^{8} m s^{-1} | ~4.4× faster than air.
@@ -249,6 +348,11 @@ M2#physics-u47-09-q2: Passive sonar: | Listens without transmitting | Sends ping
 
 ## Vibration isolation
 S: Vibration isolation prevents vibrations passing between a source and its surroundings, protecting sensitive instruments or keeping machinery vibrations out of buildings. Springs and dampers that make the mounted system's natural frequency well below the disturbing frequency are the basic tool.
+LV: Year 3 · Application
+O: Calculate transmissibility for a mounted machine
+O: Calculate natural frequency from static deflection
+O: Explain the damping trade-off in isolator design
+PRE: Resonance and damping
 H: Transmissibility
 - T = √(1 + (2ζr)^{2})/√((1 − r^{2})^{2} + (2ζr)^{2}), r = f/f_{n}.
 - Isolation only begins above r = √2; T < 1 there.
@@ -270,6 +374,12 @@ X: Spring mounts deflect 10 mm under load. Natural frequency?
 > f_{n} ≈ 15.76/√10 ≈ 5 Hz
 K: Isolate by making the mount's natural frequency much lower than the disturbance; isolation starts above √2 times f_{n}.
 !: Mounts tuned near the disturbing frequency amplify vibration; poorly chosen isolators make things worse.
+T: Transmissibility | The ratio of transmitted to input vibration, below 1 only above r = √2.
+T: Static deflection | The compression of mounts under load, which gives f_{n} ≈ 15.76/√δ_{st} Hz.
+T: Active isolation | Sensors and actuators that cancel vibration, used in lithography tools and LIGO.
+SUM: Isolate by making the mount's natural frequency much lower than the disturbance.
+SUM: Isolation starts above √2 times the natural frequency.
+SUM: Mounts tuned near the disturbing frequency amplify vibration.
 Q: Above what frequency ratio does isolation begin? | r = √2.
 Q: How does static deflection relate to natural frequency? | f_{n} ≈ 15.76/√δ_{st} Hz, with δ in mm.
 M1#physics-u47-10-q1: Softer mounts give: | Lower natural frequency and better isolation | Higher frequency | No change | Worse isolation always | f_{n} ∝ √k.
@@ -277,6 +387,11 @@ M2#physics-u47-10-q2: Active isolation is used in: | Lithography tools and LIGO 
 
 ## Seismic engineering physics
 S: Seismic engineering applies wave physics and structural dynamics to design buildings and infrastructure that survive earthquakes. It combines knowledge of ground motion, soil behaviour and structural response to protect lives.
+LV: Year 3 · Application
+O: Describe P-waves, S-waves and surface waves and their effects
+O: Calculate moment magnitude and the distance to an earthquake from P-wave and S-wave arrival times
+O: Explain how ductility, base isolation and dampers protect structures
+PRE: Earthquake waves
 H: Earthquake ground motion
 - P-waves (fastest, compressional), S-waves (shear, more damaging), surface waves (Love, Rayleigh; large amplitude).
 - Magnitude: moment magnitude M_{w} = (2/3)log_{10}M_{0} − 6.07 (M_{0} in N m); each unit ≈ 32× energy.
@@ -297,6 +412,12 @@ X: S-wave arrives 10 s after P-wave (v_{P} = 6, v_{S} = 3.5 km s^{-1}). Distance
 > d(1/3.5 − 1/6) = 10 ⇒ d × 0.119 = 10 ⇒ d ≈ 84 km
 K: Seismic design avoids resonance, adds ductility, and uses isolation and damping to survive strong shaking.
 !: Soft soils can amplify shaking dramatically; site conditions matter as much as magnitude.
+T: Base isolation | Lead–rubber bearings or friction pendulums that lengthen a building's period to reduce accelerations.
+T: Response spectrum | Peak response against natural period for a given damping.
+T: Liquefaction | Loss of strength in saturated loose sands during shaking.
+SUM: Seismic design avoids resonance, adds ductility, and uses isolation and damping.
+SUM: Soft soils can amplify shaking dramatically.
+SUM: Site conditions matter as much as magnitude.
 Q: What does base isolation do? | Lengthens a building's natural period to reduce earthquake accelerations transmitted to it.
 Q: Why do S-waves cause more damage than P-waves? | They have larger amplitudes and shear motion that structures resist poorly.
 M1#physics-u47-11-q1: Each unit of moment magnitude corresponds to about how much more energy? | 32× | 10× | 2× | 1000× | 10^{1.5}.
@@ -304,6 +425,11 @@ M2#physics-u47-11-q2: Liquefaction occurs in: | Saturated loose sands | Solid gr
 
 ## Shock waves
 S: Shock waves are abrupt, nearly discontinuous jumps in pressure, density and temperature that travel faster than sound. They arise from supersonic aircraft, explosions, lightning and supernovae, and they are used in medicine and materials science.
+LV: Year 3 · Application
+O: Explain how large-amplitude waves steepen into shocks
+O: Calculate the Mach cone angle and normal shock pressure ratio
+O: Apply the Rankine–Hugoniot relations to the density limit across a shock
+PRE: Sound wave propagation
 H: Formation
 - Large-amplitude waves steepen because high-pressure regions travel faster.
 - Supersonic objects (Mach M = v/c > 1) produce a Mach cone with half-angle sin μ = 1/M.
@@ -325,6 +451,12 @@ X: Pressure ratio across a normal shock at M = 2 in air (γ = 1.4)?
 > 1 + (2.8/2.4)(4 − 1) = 1 + 3.5 = 4.5
 K: Shocks are thin, irreversible jumps governed by conservation laws; their strength rises with Mach number.
 !: Density can't increase without limit across a shock; for air the maximum ratio is 6.
+T: Rankine–Hugoniot relations | Conservation of mass, momentum and energy across a shock.
+T: Mach cone | The cone produced by a supersonic object with half-angle sin μ = 1/M.
+T: Lithotripsy | Breaking kidney stones with focused shock waves.
+SUM: Shocks are thin, irreversible jumps in pressure, density and temperature.
+SUM: They are governed by conservation laws, and their strength rises with Mach number.
+SUM: Density can't increase without limit across a shock; for air the maximum ratio is 6.
 Q: What are the Rankine–Hugoniot relations? | Conservation of mass, momentum and energy across a shock.
 Q: What is lithotripsy? | Breaking kidney stones with focused shock waves.
 M1#physics-u47-12-q1: The Mach cone angle shrinks as speed: | Increases | Decreases | Stays constant | Is subsonic | sin μ = 1/M.
@@ -332,6 +464,11 @@ M2#physics-u47-12-q2: Flow behind a normal shock is: | Subsonic | Supersonic | S
 
 ## Impact mechanics
 S: Impact mechanics studies collisions where large forces act over short times: car crashes, sports, bird strikes, ballistic protection and dropped phones. It combines momentum, energy, contact stresses and stress waves.
+LV: Year 3 · Application
+O: Calculate average impact forces from impulse and collision time
+O: Use the coefficient of restitution to find energy lost in collisions
+O: Calculate stress from an impact wave in a bar
+PRE: Shock waves
 H: Collisions
 - Impulse J = ∫F dt = Δp; average force F = Δp/Δt.
 - Coefficient of restitution e = relative separation speed/approach speed (0 perfectly inelastic, 1 elastic).
@@ -352,6 +489,12 @@ X: A steel bar (ρ = 7850, c = 5100 m s^{-1}) is struck at 10 m s^{-1}. Stress?
 > σ = 7850 × 5100 × 10 ≈ 400 MPa
 K: Lengthening impact time reduces force; stress waves and material rate effects govern damage.
 !: Peak forces can far exceed averages; short impacts with stiff materials create very high stresses.
+T: Coefficient of restitution | Ratio of relative separation speed to approach speed in a collision.
+T: Impulse | J = ∫F dt = Δp.
+T: Crumple zones | Vehicle structures that extend collision time, reducing average force.
+SUM: Lengthening impact time reduces force.
+SUM: Stress waves and material rate effects govern impact damage.
+SUM: Peak forces can far exceed averages.
 Q: What is the coefficient of restitution? | Ratio of relative separation speed to approach speed in a collision.
 Q: How do crumple zones protect passengers? | They extend the collision time, reducing average force.
 M1#physics-u47-13-q1: A perfectly inelastic collision has e equal to: | 0 | 1 | 0.5 | −1 | Objects stick.
@@ -359,6 +502,11 @@ M2#physics-u47-13-q2: Impact stress in a bar is proportional to: | Impact veloci
 
 ## Tribology and friction
 S: Tribology is the science of friction, wear and lubrication of surfaces in contact. It matters enormously: friction and wear consume about a fifth of the world's energy, and every engine, bearing, joint and brake depends on tribology.
+LV: Year 3 · Application
+O: Explain why friction is independent of apparent contact area
+O: Interpret the Stribeck curve for lubrication regimes
+O: Calculate friction forces and wear volume using Archard's law
+PRE: Impact mechanics
 H: Friction
 - Amontons–Coulomb laws: F = μN, independent of apparent area; kinetic μ_{k} < static μ_{s}.
 - Origin: real contact area is tiny (asperities); friction ∝ real area × shear strength, and real area ∝ load.
@@ -381,6 +529,12 @@ X: Archard: k = 10^{-4}, N = 100 N, s = 1 km, H = 2 GPa. Wear volume?
 > V = 10^{-4} × 100 × 1000/(2 × 10^{9}) = 5 × 10^{-9} m^{3} = 5 mm^{3}
 K: Friction comes from real asperity contacts; lubrication regimes and wear mechanisms determine performance and lifetime.
 !: Friction doesn't depend on apparent contact area because real contact area scales with load, not size.
+T: Stribeck curve | How friction varies across boundary, mixed and hydrodynamic lubrication regimes.
+T: Stick–slip | Alternating sticking and sliding causing jerky motion and noise.
+T: Archard | The wear law V = kNs/H.
+SUM: Friction comes from real asperity contacts whose area scales with load.
+SUM: Lubrication regimes and wear mechanisms determine performance and lifetime.
+SUM: Friction and wear consume about a fifth of the world's energy.
 Q: What does the Stribeck curve show? | How friction varies across boundary, mixed and hydrodynamic lubrication regimes.
 Q: What is stick–slip? | Alternating sticking and sliding causing jerky motion and noise.
 M1#physics-u47-14-q1: Archard's law says wear volume is proportional to: | Load × sliding distance / hardness | Hardness | Speed only | Temperature | V = kNs/H.
@@ -388,6 +542,11 @@ M2#physics-u47-14-q2: Hydrodynamic lubrication means: | A fluid film fully separ
 
 ## Fluid-structure interaction
 S: Fluid–structure interaction describes how flowing fluids and flexible structures affect each other: wind making bridges sway, blood flow deforming arteries, flags flapping and pipes vibrating. Coupled effects can cause dangerous instabilities like flutter.
+LV: Year 3 · Evaluation
+O: Distinguish one-way and two-way fluid–structure coupling
+O: Calculate water hammer pressure and reduced velocity
+O: Evaluate the risk of vortex-induced vibration lock-in and its mitigation
+PRE: Structural dynamics
 H: Coupling types
 - **One-way**: fluid loads deform a structure, but deformation barely changes the flow.
 - **Two-way**: deformation changes the flow, which changes loads (flutter, heart valves).
@@ -409,6 +568,12 @@ X: A riser (D = 0.5 m, f_{n} = 0.4 Hz) in a 1 m s^{-1} current. Reduced velocity
 > U_{r} = 1/(0.4 × 0.5) = 5: yes, lock-in likely
 K: Fluids and structures can feed back on each other; resonance with flow phenomena and flutter must be designed out.
 !: Ignoring added mass overestimates natural frequencies of submerged structures.
+T: Added mass | The extra effective inertia from fluid that must accelerate with a body.
+T: Water hammer | Pressure surges in pipes when flow velocity changes suddenly, Δp = ρcΔv.
+T: Galloping | Aerodynamic instability of non-circular sections such as ice-coated power lines.
+SUM: Fluids and structures can feed back on each other.
+SUM: Resonance with flow phenomena and flutter must be designed out.
+SUM: Ignoring added mass overestimates natural frequencies of submerged structures.
 Q: What is added mass? | The extra effective inertia from fluid that must accelerate with a body.
 Q: What causes water hammer? | Sudden changes in flow velocity create pressure waves in pipes.
 M1#physics-u47-15-q1: Helical strakes on chimneys reduce: | Vortex-induced vibration | Weight | Heat loss | Corrosion | Disrupt coherent shedding.
@@ -416,6 +581,11 @@ M2#physics-u47-15-q2: Flutter is a: | Self-excited aeroelastic instability | For
 
 ## Engineering measurement systems
 S: Engineering measurement systems monitor strain, displacement, force, pressure, temperature, flow and vibration in tests and operating equipment. Choosing transducers, conditioning signals and estimating uncertainty ensure the data can be trusted for design and safety decisions.
+LV: Year 3 · Application
+O: Identify sensors for strain, force, displacement, pressure, flow and temperature
+O: Calculate flow speed with a Pitot tube
+O: Explain loading effects and how traceable calibration controls uncertainty
+PRE: Instrumentation and sensor design
 H: Common measurands and sensors
 - **Strain**: foil gauges, fibre Bragg gratings, digital image correlation (DIC).
 - **Force and torque**: load cells (strain-gauge, piezoelectric).
@@ -438,6 +608,12 @@ X: A 20 g accelerometer on a 100 g panel: concern?
 > The sensor adds 20% mass, lowering the panel's natural frequency (~√(100/120) ≈ 0.91×); use a lighter sensor or laser vibrometer
 K: Match sensors to measurand, range and bandwidth; avoid loading effects and quantify uncertainty with traceable calibration.
 !: Heavy sensors change lightweight structures' behaviour; the act of measuring can alter the result.
+T: Loading effect | Distortion of the measured quantity caused by the sensor itself.
+T: Digital image correlation | A camera-based method tracking surface patterns for full-field displacement and strain.
+T: LVDTs | Linear variable differential transformers used to measure displacement.
+SUM: Sensors must match the measurand, range and bandwidth.
+SUM: Loading effects must be avoided and uncertainty quantified with traceable calibration.
+SUM: Heavy sensors change lightweight structures' behaviour.
 Q: What is digital image correlation? | A camera-based method tracking surface patterns to give full-field displacement and strain.
 Q: What is a loading effect? | Distortion of the measured quantity caused by the sensor itself.
 M1#physics-u47-16-q1: LVDTs measure: | Displacement | Temperature | Pressure | Light | Linear variable differential transformer.
@@ -445,6 +621,11 @@ M2#physics-u47-16-q2: Coriolis flowmeters measure: | Mass flow directly | Temper
 
 ## Failure analysis
 S: Failure analysis investigates why components and structures break, using physics, materials science and detective work. Identifying root causes, such as fatigue, overload, corrosion or design flaws, prevents repeat failures and improves safety.
+LV: Year 3 · Evaluation
+O: Identify failure modes from fracture surface features
+O: Calculate peak stress from a stress concentration factor and crack growth with the Paris law
+O: Evaluate root causes using famous failure cases
+PRE: Mechanical properties
 H: Failure modes
 - **Ductile overload**: necking, cup-and-cone fracture, dimpled surfaces.
 - **Brittle fracture**: flat, cleavage facets, chevron marks pointing to origin.
@@ -469,6 +650,12 @@ X: Paris law: C = 10^{-11}, m = 3, ΔK = 10 MPa m^{1/2} (units m/cycle). Crack g
 > da/dN = 10^{-11} × 1000 = 10^{-8} m per cycle
 K: Read fracture surfaces, test materials and analyse stresses to find root causes; fatigue at stress concentrations is the commonest culprit.
 !: The obvious broken part may be a victim, not the cause; trace the failure sequence before concluding.
+T: Beach marks | Macroscopic bands on fatigue fracture surfaces marking crack-front positions.
+T: Stress concentration factor | K_{t} = σ_{max}/σ_{nominal}.
+T: Paris law | da/dN = C(ΔK)^{m}, describing fatigue crack growth rate.
+SUM: Fracture surfaces, materials tests and stress analysis reveal root causes.
+SUM: Fatigue at stress concentrations is the commonest culprit.
+SUM: The obvious broken part may be a victim, not the cause.
 Q: What are beach marks? | Macroscopic bands on fatigue fracture surfaces marking crack-front positions.
 Q: What caused the Comet airliner failures? | Fatigue cracking at stress concentrations near window corners.
 M1#physics-u47-17-q1: Chevron marks on brittle fractures point: | Back towards the origin | Away from the origin | Randomly | Downward only | Indicate crack start.
@@ -476,6 +663,11 @@ M2#physics-u47-17-q2: The Paris law describes: | Fatigue crack growth rate | Cre
 
 ## Reliability and physical modelling
 S: Reliability engineering predicts and improves how long systems work before failing. Combining physical models of degradation with statistics lets engineers set maintenance intervals, warranties and safety margins for everything from chips to aircraft.
+LV: Year 3 · Evaluation
+O: Calculate reliability and MTTF for constant failure rate and for series and parallel systems
+O: Interpret the bathtub curve and Weibull shape parameter
+O: Calculate Arrhenius acceleration factors and evaluate accelerated life tests
+PRE: Failure analysis
 H: Reliability statistics
 - Reliability R(t) = probability of survival to time t; failure rate λ(t).
 - Constant failure rate: R = e^{−λt}, MTTF = 1/λ.
@@ -499,6 +691,12 @@ X: E_{a} = 0.7 eV; test at 125 °C, use at 55 °C. Acceleration factor?
 > (0.7/8.617 × 10^{-5})(1/328 − 1/398) = 8123 × 5.36 × 10^{-4} ≈ 4.36 ⇒ AF ≈ e^{4.36} ≈ 78
 K: Reliability combines statistics (Weibull, bathtub) with physics of failure (Arrhenius, fatigue); redundancy and testing improve it.
 !: Accelerated tests can introduce failure mechanisms that don't occur in normal use; validate the acceleration model.
+T: Bathtub curve | Failure rate over life: infant mortality, useful life with constant rate, then wear-out.
+T: Weibull | A distribution R(t) = exp(−(t/η)^{β}) whose shape parameter β indicates early, random or wear-out failures.
+T: Miner's rule | Cumulative fatigue damage: failure when Σ(n_{i}/N_{i}) reaches 1.
+SUM: Reliability combines statistics with physics of failure.
+SUM: Redundancy and testing improve reliability.
+SUM: Accelerated tests can introduce failure mechanisms that don't occur in normal use.
 Q: What does a Weibull shape parameter β > 1 indicate? | Wear-out failures with increasing failure rate.
 Q: What is Miner's rule? | Cumulative fatigue damage: failure when Σ(n_{i}/N_{i}) reaches 1.
 M1#physics-u47-18-q1: Series systems are: | Less reliable than any component | More reliable | Equally reliable | Unaffected | R = ΠR_{i}.
