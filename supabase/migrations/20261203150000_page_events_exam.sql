@@ -1,3 +1,4 @@
+-- Applied to production on 4 Dec 2026.
 -- Exam practice usage (kit/core/analytics.js EXAM_EVENTS), as anonymous counts: exam practice opened from a lesson's
 -- Practise menu, a mark scheme shown (an answer written or done on paper), a mark recorded, and AI marking asked for.
 -- It shows whether exam practice is used before AI marking (which costs per answer) is switched on.
