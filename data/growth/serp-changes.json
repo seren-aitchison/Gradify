@@ -243,5 +243,33 @@
   "field": "title",
   "reason": "the automatic key-term title adds 'Meaning' (the word searchers add most) and reads 'What Is a Census?' rather than 'What Is Census?' when the definition shows the term is countable",
   "evidence": "Search Console, last 3 months to 2026-11-30: 'meaning' is the most common modifier on Gradify's definition queries (e.g. nudge meaning 58, turning point meaning 37, autonomy meaning 15, delegation meaning 16 impressions); pattern before: 'What Is X? Simple Definition and Examples'"
+ },
+ {
+  "date": "2026-12-04",
+  "pages": [
+   "terms/just-culture/index.html",
+   "terms/interpretation/index.html",
+   "terms/annotation/index.html",
+   "terms/validation/index.html",
+   "terms/planetary-boundaries/index.html",
+   "terms/anachronism/index.html",
+   "terms/modelling/index.html",
+   "terms/steady-state/index.html",
+   "terms/methodology/index.html",
+   "terms/mechanism/index.html",
+   "terms/prescribed-person/index.html",
+   "terms/proportion/index.html",
+   "terms/asymptote/index.html",
+   "terms/pivot/index.html",
+   "terms/census/index.html",
+   "terms/interval/index.html",
+   "terms/improper-fraction/index.html",
+   "terms/scope-of-practice/index.html",
+   "terms/turning-point/index.html"
+  ],
+  "field": "title and description; the subject whose definition leads",
+  "reason": "second batch of page-1 and page-2 definition searches with no clicks: titles in the searchers' words, descriptions opening with the definition, and the page led by the meaning people search for (maths for asymptote and proportion, medicine for steady state) instead of the first subject alphabetically (scripts/seo/term-serp.mjs)",
+  "evidence": "Search Console, last 3 months to 2026-11-30: just culture 110 impressions at position 8, interpretation 101 at 12, annotation 71 at 9-12, validation 66 at 15, modelling 48 at 9, turning point meaning 37 at 6, steady state 41 at 11, what is mechanism 25 at 10, prescribed person 26 at 5-10, proportion 24 at 8, asymptote 21 at 9-21; 0 clicks across all of them. Before: the automatic or hand-written titles in docs/seo/inventory.csv of 2026-12-03",
+  "override": "owner asked on 2026-12-04 for more search-result improvements"
  }
 ]
