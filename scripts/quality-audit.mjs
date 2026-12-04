@@ -75,7 +75,7 @@ export function scoreLesson(L, { first = false, reviewed = false, earlier = new 
   if (higher < 2) fixes.push("Add questions that ask learners to apply it, not just recall it (M2/M3, SA:, NUM:)");
 
   // assessment
-  const types = new Set(qs.map((q) => q.type)), explained = qs.filter((q) => (q.why || "").length > 10).length;
+  const types = new Set(qs.map((q) => q.type)), explained = qs.filter((q) => (q.why || "").length > 10 || (q.type === "exam" && (q.model || "").length > 10)).length;   // an exam question is explained by its model answer and mark scheme
   const mcq = L.mcq.filter((m) => m.wrong?.length), giveaway = mcq.filter((m) => m.right.length > 1.6 * Math.max(...m.wrong.map((w) => w.length))).length;
   S.assessment = clamp(35 * Math.min(1, qs.length / 3) + 20 * Math.min(1, (types.size - 1) / 1) + 30 * (qs.length ? explained / qs.length : 0) + 15 * (mcq.length ? 1 - giveaway / mcq.length : 1));
   if (qs.length < 3) fixes.push("Add check questions: at least three");
