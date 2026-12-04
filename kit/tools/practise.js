@@ -126,7 +126,7 @@ async function quiz(view, ctx) {
   const has = () => !A.enforced || A.has("exams");
   const mode0 = location.hash.split("/")[3] || "practice";
   view.innerHTML = `<div class="tl">${head("Practise", "Quizzes and question bank", "Multiple-choice questions from any lesson, unit, your flashcards or your notes, with feedback on every answer.")}
-    <div class="seg-chips qz-modes">${[["practice", "Practice"], ["timed", "Timed quiz"], ["adaptive", "Adaptive"], ["bank", "Question bank"]].map(([k, t]) => `<a class="chip" href="#/tools/quiz/${k}" aria-pressed="${k === mode0}">${t}${k === "timed" || k === "bank" ? ' <small class="qz-plan">Pro</small>' : k === "adaptive" ? ' <small class="qz-plan">Pro</small>' : ""}</a>`).join("")}</div>
+    <div class="seg-chips qz-modes">${[["practice", "Practice"], ["timed", "Timed quiz"], ["adaptive", "Adaptive"], ["bank", "Question bank"]].map(([k, t]) => `<a class="chip" href="#/tools/quiz/${k}"${k === mode0 ? ' aria-current="page"' : ""}>${t}${k === "timed" || k === "bank" ? ' <small class="qz-plan">Pro</small>' : k === "adaptive" ? ' <small class="qz-plan">Pro</small>' : ""}</a>`).join("")}</div>
     <p class="sub qz-line"></p><div class="tl-pickbox"></div><div class="tl-out"></div></div>`;
   // opened from a lesson's Create: the lesson is already chosen in the picker; say where it came from
   const from = createContext("quiz");

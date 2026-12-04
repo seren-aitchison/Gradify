@@ -52,7 +52,7 @@ export async function renderCommunity(ctx, arg) {
   const db = store?.mode === "cloud" ? store.db : null;
   view.innerHTML = `<section class="community-route cm">
     <div class="deck-head"><div><span class="kicker lo-kicker">${icon("people")}Community</span><h1>Learn with other people</h1><p class="sub">Subject chats, study groups, friends' and school leaderboards, tutors and student mentors, and work experience matched to what you study.</p></div></div>
-    <nav class="seg-chips cm-tabs" aria-label="Community">${TABS.map(([t, label, ic]) => `<a class="chip" href="#/community/${t}" aria-pressed="${t === tab}">${icon(ic)}${label}</a>`).join("")}</nav>
+    <nav class="seg-chips cm-tabs" aria-label="Community">${TABS.map(([t, label, ic]) => `<a class="chip" href="#/community/${t}"${t === tab ? ' aria-current="page"' : ""}>${icon(ic)}${label}</a>`).join("")}</nav>
     <div class="cm-body"></div></section>`;
   const body = view.querySelector(".cm-body");
   if (tab === "internships") return internships(body, ctx);

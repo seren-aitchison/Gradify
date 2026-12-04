@@ -907,7 +907,7 @@ code { font: 12px var(--mono); color: var(--mute); }
   transition: color .15s, background .15s;
 }
 .chip:hover { color: var(--fg); }
-.chip[aria-pressed="true"] {
+.chip[aria-pressed="true"], a.chip[aria-current="page"] {
   color: var(--fg);
   background: linear-gradient(180deg, rgba(var(--ink-rgb), .18), rgba(var(--ink-rgb), .05));
   border-color: rgba(var(--ink-rgb), .14);
