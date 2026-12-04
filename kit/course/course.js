@@ -39,7 +39,6 @@ import { haptic } from "../core/haptics.js";
 import { gradeTyped, VERDICT_TEXT } from "../learning/typed.js";
 import { mountRevalidation } from "./revalidation.js";
 import { tutorEvent } from "../intel/experiments.js";
-import { scoreFeedback } from "../assess/tutor.js";
 import { feedbackHtml, paras } from "../assess/tutor-view.js";
 import { mountTutorPanel, directorHtml, newConversation } from "./tutor-panel.js";
 import { mountAssistant } from "./assistant.js";
@@ -289,7 +288,10 @@ export function mountCourse(root, cfg) {
 
   // notes, loaded a unit at a time
   const cache = {};
-  const unitNotes = (u) => (cache[u.id] ||= Promise.resolve(!cfg.written || cfg.written.includes(u.id) ? cfg.notes(u.id) : null).catch(() => null).then((txt) => {
+  // question versions (registry.js), recorded with each attempt: loaded with the first notes, not with the page
+  let qv = null;
+  const versions = () => (qv ||= Promise.resolve(typeof cfg.questionVersions === "function" ? cfg.questionVersions() : cfg.questionVersions || {}).catch(() => ({})));
+  const unitNotes = (u) => (cache[u.id] ||= Promise.all([Promise.resolve(!cfg.written || cfg.written.includes(u.id) ? cfg.notes(u.id) : null).catch(() => null), versions()]).then(([txt, QV]) => {
     const parsed = parseNotes(txt), byTitle = Object.fromEntries(parsed.map((p) => [norm(p.title), p]));
     const out = Object.fromEntries(u.lessons.map((l) => [l.id, byTitle[norm(l.title)] || null]));
     // every question gets a key: its permanent id where it has one, else the older position-based key
@@ -299,7 +301,7 @@ export function mountCourse(root, cfg) {
     for (const l of u.lessons) {
       const L = out[l.id]; if (!L) continue;
       L.items = [...L.mcq.map((m, i) => ({ Q: m.Q || normalize(m), key: m.id || `${l.id}#${i}`, legacy: `${l.id}#${i}` })), ...L.tasks.map((q, i) => ({ Q: q, key: q.id || `${l.id}#t${i}`, legacy: `${l.id}#t${i}` }))];
-      for (const it of L.items) { it.l = byId[l.id]; it.v = cfg.questionVersions?.[it.key]?.v ?? null; }
+      for (const it of L.items) { it.l = byId[l.id]; it.v = QV?.[it.key]?.v ?? null; }
       if (carrySolved(L.items, S.solved)) moved = true;
     }
     if (moved) save();
@@ -2357,7 +2359,7 @@ export function mountCourse(root, cfg) {
       try {
         const { feedback } = await askTutor({ mode: "mark", task: { title: t.title, brief: t.brief, prompt: t.prompt, rubric: t.rubric, model: t.model }, answer: ta.value });
         out.innerHTML = feedbackHtml(feedback) + modelBlock(t);
-        recordTask(t, scoreFeedback(feedback), "ai-assisted", { text: ta.value, ratings: feedback.criteria.map((c) => c.rating) });
+        recordTask(t, (await import("../assess/tutor.js")).scoreFeedback(feedback), "ai-assisted", { text: ta.value, ratings: feedback.criteria.map((c) => c.rating) });
       } catch (err) { out.innerHTML = err.signin ? signinLine("AI feedback") : `<p class="co-empty">${esc(err.message)}</p>`; }
       btn.disabled = false;
     });
@@ -2386,7 +2388,7 @@ export function mountCourse(root, cfg) {
       try {
         const { feedback } = await askTutor({ mode: "debrief", case: kase, rubric: t.rubric, turns });
         out.innerHTML = feedbackHtml(feedback) + modelBlock(t);
-        recordTask(t, scoreFeedback(feedback), "ai-assisted", { turns: turns.length });
+        recordTask(t, (await import("../assess/tutor.js")).scoreFeedback(feedback), "ai-assisted", { turns: turns.length });
       } catch (err) { out.innerHTML = err.signin ? signinLine("Interview feedback") : `<p class="co-empty">${esc(err.message)}</p>`; }
       btn.disabled = false;
     });

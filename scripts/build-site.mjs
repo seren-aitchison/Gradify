@@ -13,7 +13,7 @@ import { createHash } from "node:crypto";
 import { tmpdir } from "node:os";
 import { join, dirname, resolve, relative, sep, posix } from "node:path";
 import { fileURLToPath } from "node:url";
-import { transform } from "esbuild";
+import { transform, build as esbuild } from "esbuild";
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -113,11 +113,87 @@ export async function build(out, { root = REPO, files = tracked(root) } = {}) {
     if (f.endsWith(".html")) await writeFile(join(out, f), withCsp(await readFile(join(out, f), "utf8"), f));
     if (f !== "sw.js") digests.push([f, createHash("sha256").update(await readFile(join(out, f))).digest("hex")]);
   }
+  for (const [f, hash] of await bundlePages(out, { root, publish })) digests.push([f, hash]);
   await stampServiceWorker(out, deployVersion(digests));
   return publish;
 }
 
-// Published CSS and JS are minified (whitespace, comments, local names; no bundling, no top-level renames, so scripts that
+// ---------- bundled pages ----------
+// A course page imports about 130 small modules, which on a phone means 130 requests before the course appears. For
+// the published site those pages' module scripts are bundled (esbuild, with code splitting) into kit/bundle/: one
+// entry per page plus chunks the pages share, so a learner moving between subjects reuses what they already have.
+// Everything a page loads later (a unit's notes, a lab, a vendor library) stays a separate chunk or file, loaded when
+// needed. The source files are still published unchanged, so every other page, and the tests, use them as before.
+// Each module's import.meta.url is rewritten to its original address, so the data, styles and vendor files it finds
+// relative to itself are found exactly as they are in the repository.
+export const BUNDLE_DIR = "kit/bundle";
+const MODULE_SCRIPT = /<script type="module"(?: src="([^"]+)")?>([\s\S]*?)<\/script>\s*/g;
+export async function bundlePages(out, { root = REPO, publish }) {
+  const entries = {}, sources = {};
+  for (const f of publish.filter((x) => x.endsWith(".html"))) {
+    const html = await readFile(join(root, f), "utf8"), dir = posix.dirname(f);
+    if (!/<script type="module">[^<]*kit\/course\/course\.js/.test(html)) continue;   // a course page
+    const parts = [...html.matchAll(MODULE_SCRIPT)].map(([, src, body]) => (src ? `import ${JSON.stringify(`/${target(f, src)}`)};` : body.replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.{1,2}\/[^"']+)\2/g, (m, pre, q, ref) => `${pre}${q}/${target(f, ref)}${q}`)));
+    if (!parts.length) continue;
+    const name = dir.replace(/\/course$/, "").replace(/\//g, "-") || "course";
+    // each script stays its own module, run in the page's order
+    parts.forEach((code, i) => { sources[`${name}/${i}.js`] = code; });
+    sources[`${name}.js`] = parts.map((_, i) => `import "./${name}/${i}.js";`).join("\n");
+    entries[name] = { page: f, entry: `page:${name}.js` };
+  }
+  if (!Object.keys(entries).length) return [];
+  const kitRoot = join(root, "kit") + sep;
+  const result = await esbuild({
+    entryPoints: Object.fromEntries(Object.entries(entries).map(([n, e]) => [n, e.entry])),
+    bundle: true, splitting: true, format: "esm", minify: true, legalComments: "none", target: "es2020",
+    outdir: join(out, BUNDLE_DIR), entryNames: "[name]-[hash]", chunkNames: "c-[hash]", metafile: true, write: true,
+    absWorkingDir: root, logLevel: "silent", external: ["node:*"],   // a node: import only runs under Node (tests, scripts)
+    plugins: [{
+      name: "gradify-pages",
+      setup(b) {
+        b.onResolve({ filter: /^page:/ }, (a) => ({ path: a.path.slice(5), namespace: "page" }));
+        b.onResolve({ filter: /^\.\// , namespace: "page" }, (a) => ({ path: posix.join(posix.dirname(a.importer), a.path), namespace: "page" }));
+        b.onResolve({ filter: /^\//, namespace: "page" }, (a) => ({ path: join(root, a.path.slice(1)) }));
+        b.onLoad({ filter: /.*/, namespace: "page" }, (a) => ({ contents: sources[a.path], loader: "js", resolveDir: root }));
+        // a module finds its files relative to where it lives in the repository, not where its chunk is published
+        b.onLoad({ filter: /\.js$/ }, async (a) => {
+          if (!a.path.startsWith(kitRoot) && a.path !== join(root, "gradify.config.js")) return undefined;
+          const src = await readFile(a.path, "utf8");
+          if (!src.includes("import.meta.url")) return undefined;
+          const rel = relative(join(out, BUNDLE_DIR), join(out, relative(root, a.path))).split(sep).join("/");
+          return { contents: src.replace(/\bimport\.meta\.url\b/g, `new URL(${JSON.stringify(rel)}, import.meta.url).href`), loader: "js" };
+        });
+      },
+    }],
+  });
+  const outputs = result.metafile.outputs, made = [];
+  for (const [file, o] of Object.entries(outputs)) {
+    const rel = relative(out, resolve(root, file)).split(sep).join("/");
+    made.push([rel, createHash("sha256").update(await readFile(join(out, rel))).digest("hex")]);
+    // a page's own entry (a unit's notes or a lab loaded later is an entry too, of its own chunk)
+    const name = o.entryPoint?.startsWith("page:") && o.entryPoint.replace(/^page:/, "").replace(/\.js$/, "");
+    if (!entries[name]) continue;
+    const { page } = entries[name];
+    // the page loads its bundle, and asks for the chunks it needs at once in parallel rather than one after another
+    const url = (p) => posix.relative(posix.dirname(page), p);
+    const pre = o.imports.filter((i) => i.kind === "import-statement").map((i) => relative(out, resolve(root, i.path)).split(sep).join("/"));
+    let html = await readFile(join(out, page), "utf8");
+    html = html.replace(/<meta http-equiv="Content-Security-Policy" content="[^"]*">/, "");
+    // the preload list of every source module (scripts/preload-modules.mjs) is for the unbundled page
+    html = html.replace(/\s*<!-- module-preload:[\s\S]*?<!-- \/module-preload -->/, "");
+    let first = true;
+    html = html.replace(MODULE_SCRIPT, () => {
+      if (!first) return "";
+      first = false;
+      return `${pre.map((p) => `<link rel="modulepreload" href="${url(p)}">`).join("")}<script type="module" src="${url(rel)}"></script>\n`;
+    });
+    await writeFile(join(out, page), withCsp(html, page));
+  }
+  return made;
+}
+
+// Published CSS and JS are minified (whitespace, comments, local names; no bundling here (course pages are bundled
+// separately, by bundlePages below), no top-level renames, so scripts that
 // share globals and ES modules behave the same). Smaller files mean fewer bytes over the wire and in the service worker's
 // cache. sw.js stays as written (its cache name is stamped by text), and a file esbuild can't parse is published unchanged.
 async function minifyFile(path, name) {
@@ -256,7 +332,7 @@ export async function verify(out, { root = REPO, files = tracked(root) } = {}) {
   for (const f of built) {
     const top = f.split("/")[0];
     if (EXCLUDE.top[top] !== undefined || insideExcluded(f)) problems.push(`excluded file published: ${f} (${EXCLUDE.top[top] ?? "developer material"})`);
-    else if (!expected.has(f)) problems.push(`not in the allowlist: ${f}`);
+    else if (!expected.has(f) && !f.startsWith(`${BUNDLE_DIR}/`)) problems.push(`not in the allowlist: ${f}`);
   }
   // 2. every allowlisted file is there
   for (const f of expected) if (!have.has(f)) problems.push(`missing: ${f}`);

@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "JuniorGradify", slug: "primary", name: "Primary", app: "../app.html", page: "/juniorgradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a qualified primary school teacher",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#7fe05a", spectrum: "linear-gradient(90deg, #7fe05a, #22d3ee)" },
   notice: "<b>For children learning with a grown-up.</b> JuniorGradify Primary is for children aged 5 to 11, working alongside a parent, carer or teacher. It follows the national curriculum in England but is not a school, doesn't replace your child's teacher and isn't official SATs material. The lessons were drafted with AI assistance and haven't yet been checked by a qualified primary school teacher, so they may contain mistakes: check anything important with your child's school. No personal data is collected: the only thing kept is progress, saved on this device.",

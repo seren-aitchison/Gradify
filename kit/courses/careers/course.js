@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "InternshipGradify", slug: "careers", name: "Careers and Employability", app: "../app.html", page: "/internshipgradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a qualified careers adviser (CDI registered) or university careers consultant",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#0aa4c9", spectrum: "linear-gradient(90deg, #0aa4c9, #22d3ee)" },
   notice: "<b>General careers guidance, not personal advice.</b> InternshipGradify teaches careers and employability for UK students and graduates. The lessons were drafted with AI assistance and haven't yet been reviewed by a qualified careers professional, so they may contain errors, and pay figures, dates and employer practices change; check them against Prospects, the National Careers Service, gov.uk and ACAS. Nothing here is legal, financial or immigration advice. For guidance on your own situation, book a session with your university or college careers service or the National Careers Service (0800 100 900, England).",
