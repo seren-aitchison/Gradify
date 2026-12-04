@@ -228,7 +228,9 @@ export const TYPES = {
         box.querySelector(".aq-score").textContent = `${n} out of ${Q.marks} mark${Q.marks === 1 ? "" : "s"}${capped ? ": full marks need the linking point" : ""}`; };
       // nothing to mark until there's an answer, written here or on paper
       const ready = () => { show.disabled = !(text.value.trim() || paper.checked); };
-      text.addEventListener("input", ready); paper.addEventListener("change", ready);
+      // an answer changed after the scheme is open: "Your answer" beside the points follows it
+      const yours = () => { const said = text.value.trim(), y = box.querySelector(".aq-yours"); if (box.querySelector(".aq-scheme").hidden) return; y.hidden = !said; y.querySelector("p").textContent = said; };
+      text.addEventListener("input", () => { ready(); yours(); }); paper.addEventListener("change", ready);
       show.addEventListener("click", () => {
         box.querySelector(".aq-scheme").hidden = false; show.hidden = true;
         // mark against evidence: the answer beside the points, and a point pre-ticked only where the answer uses its key words
@@ -243,10 +245,11 @@ export const TYPES = {
         const b = box.querySelector(".aq-scheme > b"); b.setAttribute("tabindex", "-1"); b.focus();
       });
       box.querySelectorAll("[data-pt]").forEach((x) => x.addEventListener("change", paint));
-      box.querySelector(".aq-self").addEventListener("click", () => emit({ text: text.value, onPaper: paper.checked, points: ticked() }));
+      // marked with Gradify AI (kit/course/course.js wireExam): the learner still records the mark, as AI-assisted
+      box.querySelector(".aq-self").addEventListener("click", () => emit({ text: text.value, onPaper: paper.checked, points: ticked(), ...(box.dataset.ai ? { ai: true } : {}) }));
     },
     restore(box, Q, v) { if (v?.text) { box.querySelector(".aq-text").value = v.text; box.querySelector(".aq-submit").disabled = false; } },
-    mark(Q, v) { const pts = Array.isArray(v) ? v : v?.points || [], got = examScore(Q, pts); return { score: got / Q.marks, correct: got >= Q.marks, detail: `${got} out of ${Q.marks} marks, self-marked against the mark scheme`, self: true, status: "provisional", method: "self" }; },
+    mark(Q, v) { const pts = Array.isArray(v) ? v : v?.points || [], got = examScore(Q, pts), ai = Boolean(v?.ai); return { score: got / Q.marks, correct: got >= Q.marks, detail: `${got} out of ${Q.marks} marks, ${ai ? "marked with Gradify AI and checked by you" : "self-marked"} against the mark scheme`, self: true, status: "provisional", method: ai ? "ai-assisted" : "self" }; },
     feedback() { return `<p class="aq-note">Self-marked, so provisional: it shows you what to revise, and an examiner may mark differently. Anything short of full marks comes back in Revise.</p>`; },
     paint() {},
     answer: (Q) => Q.model,
@@ -261,7 +264,7 @@ export function examScore(Q, ticked = []) {
   return (Q.links || []).length && !ticked.some((i) => Q.links.includes(i)) ? Math.min(got, Q.marks - 1) : got;
 }
 // whether an answer uses a marking point's key words (most of its longer words, matched on their stems)
-const STEM = (w) => w.toLowerCase().replace(/[.–-]+$/, "").replace(/(ing|ed|es|s|ly)$/, "");   // "neutral." is "neutral"; "4.5" stays
+const STEM = (w) => w.toLowerCase().replace(/[.–-]+$/, "").replace(/(ing|ed|es|s|ly)$/, "").replace(/e$/, "");   // "neutral." is "neutral"; "4.5" stays
 const KEYSTOP = new Set("about which their there these those with from into they them than then that this have does being much less more very also only each".split(" "));
 export function usesKeyWords(answer, point) {
   const words = new Set(String(answer).toLowerCase().match(/[a-z0-9.–-]{3,}/g)?.map(STEM) || []);

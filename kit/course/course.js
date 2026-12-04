@@ -110,6 +110,9 @@ const rng = (s) => () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
 export const levelOf = gameLevelOf;
 // the icons are the shared set (kit/ui/icons.js), so an icon means the same thing on every Gradify page
 const ICON = ICONS;
+// AI marking of exam-practice answers (wireExam): off until the exam events show exam practice is used, since each
+// marking is a paid model call (at most 20 a learner a day, the tutor's "mark" limit)
+const EXAM_AI = false;
 const ic = (n, cls = "") => `<svg class="co-ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
 
 const BADGES = [
@@ -587,7 +590,7 @@ export function mountCourse(root, cfg) {
   });
   // the learner's other courses, one click away from this one's header (kit/ui/switcher.js)
   mountCourseSwitcher(root.querySelector(".cx-headrow"), { current: location.pathname, where: "afterbegin" });
-  let ctxBar = null, placeTitle = "", sectionFold = null, reading = null, viewMenu = null, createMenu = null, createFrom = () => {};
+  let ctxBar = null, placeTitle = "", sectionFold = null, reading = null, viewMenu = null, createMenu = null, practiseMenu = null, createFrom = () => {};
   // the section being read now (the rail marks it), so Listen starts there
   const curReadSec = () => { const a = root.querySelector(".co-toc a.on"); const el = a && document.getElementById(a.dataset.jump); return el?.matches("section[id^='co-s']") ? el : undefined; };
   addSave(root.querySelector(".co-head .cx-save"));
@@ -1935,12 +1938,10 @@ export function mountCourse(root, cfg) {
           <span class="cx-secname" aria-hidden="true" hidden></span>
           <div class="cx-lact cx-strip" role="toolbar" aria-label="This lesson">
             <span class="cx-save" hidden></span>
+            <button type="button" class="cx-sa" data-strip-practise aria-label="Practise this lesson: questions, exam practice and flashcards">${ic("target")}<span>Practise</span>${ic("down", "cx-sa-chev")}</button>
             ${N ? `<button type="button" class="cx-sa" data-strip-notes aria-label="Your notes" title="Your notes, highlights and bookmarked sections (M)">${ic("notes")}<span>Notes</span><i class="cx-sa-n" hidden></i></button>` : ""}
-            ${N?.cards.length ? `<button type="button" class="cx-sa" data-cards aria-label="Flashcards" title="This lesson's flashcards">${ic("cards")}<span>Flashcards</span></button>` : ""}
-            ${nQ ? `<a class="cx-sa" href="#co-check" data-jump="co-check" aria-label="Questions" title="Check yourself: ${nQ} question${nQ > 1 ? "s" : ""}">${ic("target")}<span>Questions</span></a>` : ""}
             <button type="button" class="cx-sa" data-mark aria-pressed="${marked(id)}" aria-label="Bookmark this lesson" title="Bookmark this lesson (B)">${ic(marked(id) ? "bookmarked" : "bookmark")}<span>${marked(id) ? "Bookmarked" : "Bookmark"}</span></button>
             <button type="button" class="cx-sa" data-strip-create aria-label="Create from this lesson" title="Flashcards, a mind map, a quiz, notes, a plan or a pathway, already set up for this lesson">${ic("plus")}<span>Create</span></button>
-            <button type="button" class="cx-sa" data-strip-related aria-label="Related" title="What it builds on and connects to">${ic("link")}<span>Related</span></button>
             <button type="button" class="cx-ib" data-strip-view title="Reading: summary, key points, listen, focus, text settings" aria-label="Reading options">${ic("text")}</button>
             <span class="cx-pn">${prev ? `<a class="cx-ib" href="#/lesson/${prev.id}" title="Previous: ${esc(prev.title)} (←)" aria-label="Previous lesson">${ic("left")}</a>` : `<span class="cx-ib off">${ic("left")}</span>`}<small>${l.i + 1} / ${u.lessons.length}</small>${next ? `<a class="cx-ib" href="#/lesson/${next.id}" title="Next: ${esc(next.title)} (→)" aria-label="Next lesson">${ic("right")}</a>` : `<span class="cx-ib off">${ic("right")}</span>`}</span>
           </div>
@@ -2032,6 +2033,7 @@ export function mountCourse(root, cfg) {
       if (ex.length) {
         main.querySelector("#co-check").insertAdjacentHTML("afterend", `<section class="co-check co-exam" id="co-exam" aria-label="Exam practice"><header><h3 class="co-part">${ic("notes")} Exam practice</h3></header><p class="co-examintro">Answer as you would in the exam, then open the mark scheme and tick the points you made. ${ex.length} question${ex.length > 1 ? "s" : ""}, ${ex.reduce((a, q) => a + Number(q.querySelector(".aq-marks")?.textContent.match(/\d+/)?.[0] || 0), 0)} marks.</p></section>`);
         main.querySelector("#co-exam").append(...ex);
+        wireExam(main.querySelector("#co-exam"), l);
       }
     }
     wirePractice(main, "lesson", id);
@@ -2076,7 +2078,22 @@ export function mountCourse(root, cfg) {
       "-",
       { icon: "route", label: "A pathway", sub: "Learn, check, fix the gaps, re-test: step by step", run: () => pathwayDialog(here, { store }) },
     ]);
-    main.querySelector("[data-strip-related]")?.addEventListener("click", () => relatedTopics());
+    // Practise: every way to test yourself on this lesson, in one menu (the strip used to have a button for each).
+    // A section is reached through the lesson's own in-page jump (it opens folded sections and finds the quick check)
+    const goTo = (to) => { const a = document.createElement("a"); a.dataset.jump = to; a.hidden = true; main.append(a); a.click(); a.remove(); };
+    practiseMenu?.stop(); practiseMenu = popMenu(main.querySelector("[data-strip-practise]"), "", () => {
+      // the exam-style questions sit in their own part (#co-exam), so they aren't counted in Check yourself
+      const nE = main.querySelectorAll("#co-exam .co-qn").length, nC = Math.max(0, nQ - nE);
+      return [
+        "In this lesson",
+        nC ? { icon: "target", label: "Check yourself", sub: `${nC} question${nC > 1 ? "s" : ""}, marked as you go`, run: () => goTo("co-check") } : null,
+        nE ? { icon: "edit", label: "Exam practice", sub: `${nE} question${nE > 1 ? "s" : ""}: write an answer, then mark it against the mark scheme`, run: () => { track("exam_practice_open", cfg.site); goTo("co-exam"); } } : null,
+        N?.cards.length ? { icon: "cards", label: "Flashcards", sub: `${N.cards.length} card${N.cards.length > 1 ? "s" : ""} from this lesson`, run: () => main.querySelector("[data-cards]")?.click() } : null,
+        "Beyond this lesson",
+        { icon: "clock", label: "Target test", sub: `5 minutes on ${g?.title || l.title}`, run: () => { location.hash = `#/target/${encodeTest({ minutes: 5, scope: "lessons", lessons: (g?.lessons || [l]).map((x) => x.id) })}`; } },
+        { icon: "trophy", label: `${U} ${u.n} quiz`, sub: S.quiz[u.id] ? `Best ${pc(S.quiz[u.id].best)}` : u.title, run: () => { location.hash = `#/quiz/${u.id}`; } },
+      ];
+    });
     main.querySelector("[data-pathway]")?.addEventListener("click", () => pathwayDialog(flowCtx(l), { store }));
     viewMenu?.stop(); viewMenu = popMenu(main.querySelector("[data-strip-view]"), "", () => {
       const compact = Boolean(main.querySelector(".co-lesson.gx-compact"));
@@ -2090,6 +2107,7 @@ export function mountCourse(root, cfg) {
         "Look something up",
         N ? { icon: "notes", label: "Summary", sub: "The key ideas on one page", key: "r", run: () => revisionNotes() } : null,
         { icon: "inbox", label: "Definitions and formulas", sub: "With the specification it covers", key: "p", run: () => lessonPanel() },
+        { icon: "link", label: "Related topics", sub: "What it builds on and connects to", run: () => relatedTopics() },
         { icon: "search", label: "Search the course", key: "/", run: () => palette.open() },
         "-",
         { icon: "text", label: "Text and reading settings", sub: "Size, font, spacing, line focus", run: () => import("../core/access-panel.js").then((m) => m.openAccessPanel(main.querySelector("[data-strip-view]"))) },
@@ -2236,6 +2254,41 @@ export function mountCourse(root, cfg) {
   // One request to the course-tutor function (kit/data/functions.js turns every failure into a clear message)
   // teaching experiments (kit/intel/experiments.js): the first use of each tutor mode on a lesson, per page view
   const tutorLogged = new Set();
+  // Exam practice: counted (anonymously, kit/core/analytics.js EXAM_EVENTS) when a mark scheme is shown and a mark
+  // recorded, to see whether it's used. With EXAM_AI on, a written answer can also be marked by Gradify AI (the
+  // tutor's "mark" mode, supabase/functions/_shared/tutor.js): the marking points are its rubric, so each point it
+  // rates "met" is ticked, the rest are left for the learner to check, and the mark is still theirs to record.
+  function wireExam(sec, l) {
+    sec.addEventListener("click", (e) => {
+      if (e.target.closest(".aq-submit")) track("exam_scheme", cfg.site);
+      else if (e.target.closest(".aq-self")) track("exam_marked", cfg.site);
+    });
+    if (!EXAM_AI) return;
+    sec.querySelectorAll(".aq-type-exam").forEach((box) => {
+      const it = pageQs.get(box.dataset.key), Q = it?.Q;
+      if (!Q || Q.points.length > 12) return;
+      box.querySelector(".aq-score")?.insertAdjacentHTML("afterend", `<div class="aq-ai"><button type="button" class="btn btn-light lg btn-sm" data-exam-ai><span>${ic("ai")} Mark it with Gradify AI</span></button><div class="aq-ai-out" aria-live="polite"></div></div>`);
+      const btn = box.querySelector("[data-exam-ai]"), out = box.querySelector(".aq-ai-out"), text = box.querySelector(".aq-text");
+      btn.addEventListener("click", async () => {
+        const answer = text.value.trim();
+        // the tutor needs a written answer of a few sentences (an answer on paper is self-marked)
+        if (answer.length < 40) { out.innerHTML = `<p class="co-empty">Write a fuller answer here first (a few sentences), or tick the points yourself.</p>`; return; }
+        btn.disabled = true; out.innerHTML = `<p class="co-empty">Gradify AI is marking your answer…</p>`; track("exam_ai", cfg.site);
+        try {
+          const brief = `A ${Q.marks}-mark exam-style question: one mark for each marking point made, up to ${Q.marks}${Q.links.length ? "; full marks need the linking point" : ""}. Each rubric criterion is one marking point.`;
+          const { feedback } = await askTutor({ mode: "mark", task: { title: l.title, brief, prompt: Q.q, rubric: Q.points, model: Q.model }, answer });
+          // a criterion's rating ticks its point: by position, as the tutor is asked to keep the rubric's order
+          Q.points.forEach((p, i) => {
+            const c = feedback.criteria?.[i], x = box.querySelector(`[data-pt="${i}"]`);
+            if (c && x) { x.checked = c.rating === "met"; x.dispatchEvent(new Event("change")); }
+          });
+          box.dataset.ai = "1";
+          out.innerHTML = feedbackHtml(feedback);
+        } catch (err) { out.innerHTML = err.signin ? signinLine("Marking with AI", "tick the points yourself") : `<p class="co-empty">${esc(err.message)}</p>`; }
+        btn.disabled = false;
+      });
+    });
+  }
   async function askTutor(body) {
     const lid = body.lesson?.id, k = `${body.mode}:${lid}`;
     if (lid && body.mode && !tutorLogged.has(k)) { tutorLogged.add(k); ledger(tutorEvent({ site: cfg.site, subject: cfg.slug, lesson: lid, mode: body.mode })); }
@@ -3288,7 +3341,7 @@ export function mountCourse(root, cfg) {
     paintCrumbs(view, arg);
     const fpref = (() => { try { return localStorage.getItem(FK) === "1"; } catch { return false; } })();
     if (view === "lesson") { if (fpref !== focusOn()) setFocus(fpref); } else if (focusOn()) { document.documentElement.classList.remove("cx-focus"); document.querySelector(".cx-focusx")?.remove(); }
-    ctxBar?.stop(); ctxBar = null; sectionFold?.stop(); sectionFold = null; reading?.stop(); reading = null; viewMenu?.stop(); viewMenu = null; createMenu?.stop(); createMenu = null;
+    ctxBar?.stop(); ctxBar = null; sectionFold?.stop(); sectionFold = null; reading?.stop(); reading = null; viewMenu?.stop(); viewMenu = null; createMenu?.stop(); createMenu = null; practiseMenu?.stop(); practiseMenu = null;
     paintDock(view);
     // the trail of places (kit/ui/places.js): coming back to the previous place puts you where you were on it
     const arrived = arriveHere({ href: location.hash || "#/", kind: view, title: "" });

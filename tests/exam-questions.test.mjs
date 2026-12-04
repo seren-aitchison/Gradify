@@ -53,3 +53,19 @@ test("a self-marked exam answer short of full marks comes back for review; it ne
   assert.equal(analyse([attempt("e-half", "exam", 0.5, 1)]).total, 0, "self-marks don't count towards mastery");
   assert.equal(analyse([{ ...attempt("e-half", "exam", 0.5, 1), marking: { method: "auto", status: "final" } }]).total, 1, "(the same attempt, marked final, would count)");
 });
+
+test("exam practice is counted before AI marking is paid for, and an AI-marked answer stays provisional", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const { EXAM_EVENTS } = await import("../kit/core/analytics.js");
+  const mig = await readFile(new URL("../supabase/migrations/20261203150000_page_events_exam.sql", import.meta.url), "utf8");
+  for (const e of EXAM_EVENTS) assert.ok(mig.includes(`'${e}'`), `${e} is allowed by the database`);
+  // the widened check keeps every event the database already accepted
+  const plus = await readFile(new URL("../supabase/migrations/20261124190000_plus_funnel.sql", import.meta.url), "utf8");
+  for (const e of plus.match(/check \(event in \(([^)]*)\)/)[1].match(/'[a-z_]+'/g)) assert.ok(mig.includes(e), `${e} is still allowed`);
+  const { TYPES } = await import("../kit/assess/types.js");
+  const Q = TYPES.exam.parse("Explain why lysosomes don't digest the cell. | 2 | model | acid pH inside ; → so leaked enzymes do little | ");
+  const self = TYPES.exam.mark(Q, { points: [0, 1] }), ai = TYPES.exam.mark(Q, { points: [0, 1], ai: true });
+  assert.equal(self.method, "self");
+  assert.equal(ai.method, "ai-assisted");
+  assert.equal(ai.status, "provisional", "AI marking never makes a mark final");
+});
