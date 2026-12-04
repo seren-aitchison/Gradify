@@ -30,6 +30,11 @@ export const VITALS_EVENTS = ["lcp", "inp", "cls"].flatMap((m) => ["good", "ni",
 // same anonymous way, once that migration has run on the live database; set PLUS_LIVE to true then.
 export const PLUS_LIVE = false;
 export const PLUS_EVENTS = ["plus_prompt", "plus_click", "pricing_view", "checkout_start", "checkout_success", "checkout_cancel"];
+// whether exam practice is used, before paying for AI marking (supabase/migrations/20261203150000_page_events_exam.sql):
+// exam practice opened from the lesson's Practise menu, a mark scheme shown (an answer written or done on paper), a
+// mark recorded, AI marking asked for. Counted the same anonymous way, once that migration has run; set EXAM_LIVE then.
+export const EXAM_LIVE = false;
+export const EXAM_EVENTS = ["exam_practice_open", "exam_scheme", "exam_marked", "exam_ai"];
 
 export function analyticsAllowed(env = globalThis, configured = Boolean(SUPABASE_URL && SUPABASE_ANON_KEY)) {
   const nav = env.navigator || {}, loc = env.location || {};
@@ -61,7 +66,7 @@ export function googleEvent(name, params, env = globalThis) { try { env.gradifyC
 export function track(event, site, params) {
   const { path = null, ...gaParams } = params || {};
   if (GOOGLE_EVENTS.includes(event)) googleEvent(event === "tutor" ? "tutor_open" : event, gaParams);
-  if (!(EVENTS.includes(event) || (RHYTHM_LIVE && RHYTHM_EVENTS.includes(event)) || (ACTIONS_LIVE && ACTION_EVENTS.includes(event)) || (VITALS_LIVE && VITALS_EVENTS.includes(event)) || (PLUS_LIVE && PLUS_EVENTS.includes(event))) || !analyticsAllowed()) return;
+  if (!(EVENTS.includes(event) || (RHYTHM_LIVE && RHYTHM_EVENTS.includes(event)) || (ACTIONS_LIVE && ACTION_EVENTS.includes(event)) || (VITALS_LIVE && VITALS_EVENTS.includes(event)) || (PLUS_LIVE && PLUS_EVENTS.includes(event)) || (EXAM_LIVE && EXAM_EVENTS.includes(event))) || !analyticsAllowed()) return;
   const headers = { apikey: SUPABASE_ANON_KEY, "Content-Type": "application/json", Prefer: "return=minimal" };
   if (SUPABASE_ANON_KEY.startsWith("eyJ")) headers.Authorization = `Bearer ${SUPABASE_ANON_KEY}`;
   fetch(`${SUPABASE_URL}/rest/v1/page_events`, { method: "POST", keepalive: true, headers, body: JSON.stringify(eventRow(event, site, globalThis, path)) }).catch(() => {});
