@@ -112,6 +112,11 @@ const ICON = ICONS;
 // AI marking of exam-practice answers (wireExam): off until the exam events show exam practice is used, since each
 // marking is a paid model call (at most 20 a learner a day, the tutor's "mark" limit)
 const EXAM_AI = false;
+// the course's note (cfg.notice) opens in full on a phone, where it shows two lines (an inline handler would break the CSP)
+globalThis.document?.addEventListener("click", (e) => {
+  const b = e.target.closest?.(".co-notice-more"); if (!b) return;
+  const open = b.parentElement.classList.toggle("open"); b.setAttribute("aria-expanded", String(open)); b.textContent = open ? "Show less" : "Read the full note";
+});
 const ic = (n, cls = "") => `<svg class="co-ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
 
 const BADGES = [
@@ -540,7 +545,7 @@ export function mountCourse(root, cfg) {
       <div class="co-hud" aria-label="Your progress"></div>
       ${heroArt(`${cfg.name} ${cfg.site}`, { cls: "co-headart" })}
     </div>
-    ${cfg.notice ? `<p class="co-notice" role="note">${cfg.notice}</p>` : ""}
+    ${cfg.notice ? `<div class="co-notice" role="note"><p>${cfg.notice}</p><button type="button" class="co-notice-more" aria-expanded="false">Read the full note</button></div>` : ""}
     <nav class="co-tabs" aria-label="${esc(cfg.name)}">${PRIMARY.map(([id, t]) => `<a href="#/${id}" data-v="${id}">${t}${id === "revise" ? '<i class="co-due" hidden></i>' : ""}</a>`).join("")}
       <button type="button" class="cx-morebtn" aria-haspopup="true" aria-expanded="false" aria-label="More"><span class="cx-moret">More</span> ${ic("more")}</button>
       <label class="co-search">${ic("search")}<input type="search" placeholder="Search ${lessons.length.toLocaleString()} lessons" aria-label="Search lessons"><kbd class="cx-kbd" title="Open the search from anywhere">${isMac ? "⌘K" : "/"}</kbd></label></nav>

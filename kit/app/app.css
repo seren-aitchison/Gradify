@@ -785,7 +785,7 @@ a.cp-mini:hover { border-color: var(--line-strong); transform: translateY(-2px);
 /* Earth, Gradify AI and Community */
 .seg-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .seg-chips .chip { padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); color: var(--mute); text-decoration: none; font-size: 14px; }
-.seg-chips .chip[aria-pressed="true"] { background: var(--invert-bg); color: var(--invert-fg); border-color: var(--invert-bg); }
+.seg-chips .chip[aria-pressed="true"], .seg-chips a.chip[aria-current="page"] { background: var(--invert-bg); color: var(--invert-fg); border-color: var(--invert-bg); }
 .earth-frame { padding: 0; overflow: hidden; }
 .earth-frame iframe { display: block; width: 100%; height: min(78vh, 820px); border: 0; background: var(--bg); }
 .ai-tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
@@ -1387,7 +1387,7 @@ section[data-tab] { gap: 16px; }
 
 /* ---------- The session planner (kit/app/session-views.js) ---------- */
 .ss-plan .seg-chips { margin-top: 10px; }
-.ss-plan .chip[aria-pressed="true"] { background: var(--invert-bg); color: var(--invert-fg); }
+.ss-plan .chip[aria-pressed="true"], .ss-plan a.chip[aria-current="page"] { background: var(--invert-bg); color: var(--invert-fg); }
 .ss-next { border-style: dashed; }
 .ss-preview { display: grid; gap: 12px; margin-top: 12px; }
 .ss-preview:empty { display: none; }
