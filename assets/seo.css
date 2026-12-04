@@ -734,3 +734,11 @@ main.seo .lesson-page :is(.lp-goals, .lp-folds, .lp-files, .lesson-qa, section:h
 main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: none; }
 main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini { padding-right: 84px !important; }
 @media (max-width: 640px) { main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini { padding-right: 62px !important; } }
+
+/* One calm style (the site audit, Dec 2026): the free lesson page's header matches the course's, a light wash of the
+   lesson's colour instead of a dark band, and its button is the site's solid button */
+:root main.seo .lesson-page .lp-hero { background: color-mix(in srgb, var(--lp-c) 11%, var(--bg)); color: var(--fg); border: 1px solid color-mix(in srgb, var(--lp-c) 30%, var(--line-strong)); }
+:root main.seo .lesson-page .lp-hero :is(h1, .answer) { color: var(--fg) !important; }
+:root main.seo .lesson-page .lp-hero .lesson-kicker { color: color-mix(in oklab, var(--lp-c) 45%, var(--fg)) !important; }
+:root main.seo .lesson-page .lp-hero > p:has(> .btn) small { color: var(--mute); }
+:root main.seo .lesson-page .lp-hero .btn.btn-primary, :root[data-theme] main.seo .lesson-page .lp-hero a.btn.btn-primary { background: var(--invert-bg) !important; color: var(--invert-fg) !important; border-color: var(--invert-bg) !important; }

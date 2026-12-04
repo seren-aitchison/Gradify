@@ -895,3 +895,21 @@ body.ds { font-family: var(--ds-font-text); }
 :is(header.bar, header.sub-nav) .btn.lg { box-shadow: 0 1px 2px rgba(0, 0, 0, .12) !important; }
 /* the logo: one size everywhere */
 .bar .brand svg { width: 30px; height: 30px; }
+
+/* ---------- One calm style (the site audit, Dec 2026) ----------
+   Buttons are flat: no glass, no shine, no coloured glow. The main action is solid ink on a light page (white on a dark
+   one); every other button is an outline. The colours are taken at :root, so a button that sets light-scheme tokens
+   for itself (.btn-light) still follows the page's theme. (:not(#calm) lifts these past the older glass rules.) */
+:root { --calm-solid: var(--invert-bg); --calm-on-solid: var(--invert-fg); --calm-outline: var(--line-strong); --calm-text: var(--fg); --calm-hover: rgba(var(--ink-rgb), .06); }
+:root:not(#calm) .btn { background: transparent; color: var(--calm-text); border: 1px solid var(--calm-outline); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+:root:not(#calm) .btn::before, :root:not(#calm) .btn::after { content: none; }
+:root:not(#calm) .btn:hover { background: var(--calm-hover); transform: none; }
+:root:not(#calm) :is(.btn.btn-primary, .btn.btn-light) { background: var(--calm-solid); color: var(--calm-on-solid); border-color: var(--calm-solid); }
+:root:not(#calm) :is(.btn.btn-primary, .btn.btn-light):hover { background: var(--calm-solid); opacity: .88; }
+:root:not(#calm) :is(.btn.btn-primary, .btn.btn-light) .co-ic { color: inherit; }
+/* One breadcrumb style everywhere (free pages .crumbs, courses .cx-crumbs, Explore .gx-ex-crumbs, the app .lo-crumbs):
+   small sentence-case text, muted links that underline on hover, a › between, and the current page in full colour */
+:root:not(#calm) :is(.crumbs, .cx-crumbs, .gx-ex-crumbs, .lo-crumbs) { font: 500 13px/1.4 var(--sans) !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--mute); }
+:root:not(#calm) :is(.crumbs, .cx-crumbs, .gx-ex-crumbs, .lo-crumbs) a { color: var(--mute) !important; font-weight: 500 !important; text-decoration: none; }
+:root:not(#calm) :is(.crumbs, .cx-crumbs, .gx-ex-crumbs, .lo-crumbs) a:hover { color: var(--fg); text-decoration: underline; text-underline-offset: 3px; }
+:root:not(#calm) :is(.crumbs, .cx-crumbs, .gx-ex-crumbs, .lo-crumbs) :is([aria-current], li:last-child) { color: var(--fg) !important; font-weight: 600 !important; }
