@@ -3784,3 +3784,18 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 .co-specfit .co-ic { width: 18px; height: 18px; flex: none; margin-top: 2px; }
 .co-specfit[hidden] { display: none; }
 .co-herogo + .co-mine, .cx-herol > .co-mine { margin: 10px 0 4px; display: inline-flex; width: fit-content; }
+
+/* ---------- One calm style (the site audit, Dec 2026) ----------
+   No rainbow edges: the course's hero, tab bar, specification measures, schools and path cards get a plain line. */
+:root:not(#calm) .co :is(.co-hero, .cx-hero, .co-tabs, .sm-measure, .sm-note, .co-school, .co-pcard, #g-edge)::before { content: none; }
+.co :is(.co-hero, .cx-hero, .co-tabs, .sm-measure, .sm-note, .co-school, .co-pcard) { border: 1px solid var(--line-strong) !important; }
+/* A lesson's header is the same in notes and step by step: a light wash of the lesson's colour, not a dark band */
+:root:not(#calm) .co.co-reading .co-read .co-lhead {
+  background: color-mix(in srgb, var(--ap-c) 11%, var(--bg)) !important; background-image: none !important; color: var(--fg);
+  border: 1px solid color-mix(in srgb, var(--ap-c) 30%, var(--line-strong)) !important;
+}
+:root:not(#calm) .co.co-reading .co-read .co-lhead :is(h1, .mv-chips > *, .mv-chips .co-ic) { color: var(--fg) !important; opacity: 1; }
+:root:not(#calm) .co.co-reading .co-read .co-lhead .mv-lead { color: var(--fg) !important; opacity: .86; }
+:root:not(#calm) .co.co-reading .co-read .co-lhead .kicker { color: color-mix(in oklab, var(--ap-c) 45%, var(--fg)) !important; }
+:root:not(#calm) .co.co-reading .co-read .co-lhead .co-chip .dot, :root:not(#calm) .co.co-reading .co-read .co-lhead .cx-stchip i { background: var(--fg) !important; }
+:root:not(#calm) .co.co-reading .co-read .co-lhead .co-lart { filter: none; }
