@@ -3114,10 +3114,12 @@ details.cx-mod[open] > summary.cx-mt::before { transform: rotate(90deg); }
 /* when room is short, the previous/next arrows go first (they're at the end of the lesson, in the rail and on ← →),
    then the labels of the less-used actions, then every label; the tooltips and accessible names stay */
 @container lbar (max-width: 1060px) { .cx-lrow .cx-pn { display: none; } .cx-lrow .cx-ob span { display: none; } .cx-lrow .cx-ob { padding: 8px 10px; } .cx-lrow .cx-secname:not([hidden]) { min-width: 110px; } }
-@container lbar (max-width: 860px) { .cx-sa[data-strip-create] span, .cx-sa[data-strip-related] span, .cx-sa[data-mark] span { display: none; } .cx-sa[data-strip-create], .cx-sa[data-strip-related], .cx-sa[data-mark] { padding: 0 8px; } }
+@container lbar (max-width: 860px) { .cx-sa[data-strip-create] span, .cx-sa[data-mark] span { display: none; } .cx-sa[data-strip-create], .cx-sa[data-mark] { padding: 0 8px; } }
 @container lbar (max-width: 700px) { .cx-sa > span { display: none; } .cx-sa { padding: 0 8px; } .cx-sa-n { position: absolute; top: 1px; right: 0; } }
-/* on a phone, Create stays (it is how anything is made from the lesson); the questions are a scroll away and in Create */
-@container lbar (max-width: 520px) { .cx-sa[data-jump="co-check"], .cx-sa[data-strip-related] { display: none; } }
+/* Practise opens a menu: a small chevron says so, and it keeps its label longest (it is the lesson's main action) */
+.cx-sa .co-ic.cx-sa-chev { width: 13px; height: 13px; margin-left: -2px; opacity: .7; }
+@container lbar (max-width: 700px) { .cx-sa[data-strip-practise] > span { display: inline; } }
+@container lbar (max-width: 420px) { .cx-sa[data-strip-practise] > span { display: none; } }
 @media (pointer: coarse) { .cx-sa { height: 44px; min-width: 44px; justify-content: center; } }
 
 /* highlights: soft colour behind the words, never a box; the note in the margin beside the passage */
