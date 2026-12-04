@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE, EXPLORATION } from "./evidence.js";
 export default {
   site: "MedGradify", slug: "medicine", name: "Medicine", app: "../app.html", page: "/medgradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a GMC-registered doctor who teaches medical students",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#4641ff", spectrum: "linear-gradient(90deg, #4641ff, #22d3ee)" },
   notice: "<b>Education for medical students, not medical advice or clinical guidance.</b> MedGradify teaches medicine for study and exam revision. The lessons were drafted with AI assistance and haven't yet been reviewed by a doctor, so they may contain errors: check important points against your medical school's teaching, current NICE guidance and the BNF. Nothing here can diagnose, treat or advise on a real person, and it gives no doses for real patients. If you or someone else is unwell, contact a doctor, call NHS 111, or in an emergency call 999.",

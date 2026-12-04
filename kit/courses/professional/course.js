@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "ProGradify", slug: "professional", name: "Professional Skills", app: "../app.html", page: "/progradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a chartered CIPD or CMI professional development practitioner",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#e69138", spectrum: "linear-gradient(90deg, #e69138, #22d3ee)" },
   notice: "<b>General guidance, not legal or HR advice.</b> ProGradify teaches professional skills for study and self-development. The lessons were drafted with AI assistance and haven't yet been reviewed by subject experts, so they may contain errors; check important points against official sources. It is not a CMI, CIPD, APM or PRINCE2 qualification and is not endorsed by those bodies. Lessons on employment rights and equality describe the law of Great Britain in general terms only: for a problem at work, read your employer's policies and contact ACAS (0300 123 1100), Citizens Advice, a trade union or a qualified employment adviser or solicitor. If work is affecting your health, speak to your GP.",
