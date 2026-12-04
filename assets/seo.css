@@ -662,7 +662,7 @@ main.seo .lesson-page .lp-hero .lesson-kicker { color: #c9c8ff !important; margi
 main.seo .lesson-page .lp-hero .answer { opacity: .9; }
 main.seo .lesson-page .lp-hero > p:has(> .btn) { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
 main.seo .lesson-page .lp-hero > p:has(> .btn) small { color: rgba(255, 255, 255, .72); }
-main.seo .lesson-page .lp-hero .btn.btn-primary { background: #fff !important; color: #111114 !important; }
+main.seo .lesson-page .lp-hero .btn.btn-primary, :root[data-theme] main.seo .lesson-page .lp-hero a.btn.btn-primary { background: #fff !important; color: #111114 !important; }
 main.seo .lesson-page .lp-goals { margin-top: 16px !important; }
 /* the questions on grey panels, white cards on them */
 main.seo .lesson-page :is(.lesson-qa, section:has(> .qbank)) { margin-top: 48px; padding: clamp(22px, 4vw, 36px); border-radius: var(--lp-r); background: var(--lp-panel); }

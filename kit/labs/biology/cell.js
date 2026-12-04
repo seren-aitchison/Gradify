@@ -47,7 +47,7 @@ const svgCell = (type) => {
   const freeRibo = hot("ribo", ribos(plant ? [[60, 140], [72, 150], [180, 220], [196, 214], [230, 300], [240, 290]] : [[230, 200], [236, 214], [380, 280], [394, 270], [250, 330], [262, 338], [120, 160], [130, 170]]));
   const centro = plant ? "" : hot("centro", `<g transform="translate(400 250)"><rect x="-14" y="-5" width="28" height="10" rx="3" fill="#fab005"/><rect x="-5" y="-14" width="10" height="28" rx="3" fill="#ffd43b" transform="translate(22 4)"/></g>`);
   const cyto = hot("cyto", `<g fill="none" stroke="#868e96" stroke-width="1.4" stroke-dasharray="3 3" opacity=".8">${plant ? `<path d="M50 380 L240 70"/><path d="M40 200 L240 380"/>` : `<path d="M60 250 L280 120"/><path d="M340 380 L600 230"/><path d="M380 40 L600 180"/>`}</g>`);
-  return `<svg class="lab-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${plant ? "Plant" : "Animal"} cell">${body}${cyto}${nucleus}${rer}${ser}${golgi}${vesicles}${mitos}${chloros}${lyso}${perox}${freeRibo}${centro}</svg>`;
+  return `<svg class="lab-svg" viewBox="0 0 ${W} ${H}" role="group" aria-label="${plant ? "Plant" : "Animal"} cell">${body}${cyto}${nucleus}${rer}${ser}${golgi}${vesicles}${mitos}${chloros}${lyso}${perox}${freeRibo}${centro}</svg>`;
 };
 
 export function mount(el, ctx = {}) {
