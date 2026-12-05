@@ -24,6 +24,10 @@ T: Thermal resistance | R = L/(κA); resistances of composite wall layers add in
 SUM: Free electrons carry most heat in metals, while phonons carry it in non-metallic solids.
 SUM: Steady conduction obeys P = κAΔT/L.
 SUM: Materials that feel cold aren't colder; they conduct heat away from your hand faster.
+EV: established | Conduction transfers heat through a material without bulk motion, by collisions between neighbouring particles and, in metals, by free electrons
+SRC: OpenStax, College Physics 2e, section 14.5 "Conduction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-5-conduction
+SRC: OpenStax, University Physics Volume 2, section 1.6 "Mechanisms of Heat Transfer" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: Why are metals good thermal conductors? | Free electrons carry heat efficiently, as well as lattice vibrations.
 Q: What is the Wiedemann–Franz law? | The ratio of thermal to electrical conductivity in metals is proportional to temperature: κ/σ = LT.
 M1#physics-u14-01-q1: Which conducts heat best? | Diamond | Wood | Air | Glass | Exceptionally high phonon conductivity.
@@ -55,6 +59,9 @@ T: Natural convection | Buoyancy-driven convection, as when a radiator warms a r
 SUM: Warm fluid rises because it's less dense, carrying energy with it.
 SUM: Convective heat flow is P = hAΔT, with h depending strongly on the fluid and flow.
 SUM: Convection can't happen in solids or in a vacuum; it needs a fluid that can flow.
+EV: established | Convection transfers heat by bulk movement of a fluid
+SRC: OpenStax, College Physics 2e, section 14.6 "Convection" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-6-convection
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: What drives natural convection? | Buoyancy: warmer, less dense fluid rises and cooler fluid sinks.
 Q: Why is boiling such an effective way to remove heat? | Latent heat absorption and vigorous fluid motion give very high heat transfer coefficients.
 M1#physics-u14-02-q1: A sea breeze blows during the day because: | Land heats faster, air above it rises and cooler sea air flows in | The sea is warmer | The Moon's gravity | Air is pushed by waves | Differential heating.
@@ -88,6 +95,9 @@ T: Emissivity | How well a surface emits; shiny metals emit and absorb poorly, m
 SUM: Radiation needs no medium, which is how the Sun warms the Earth.
 SUM: Net exchange is P_{net} = εσA(T^{4} − T_{surr}^{4}).
 SUM: A hot object radiates just as much in a hot room as in a cold room; it's the net exchange that changes.
+EV: established | Every object above absolute zero emits electromagnetic radiation because of the thermal motion of its charges
+SRC: OpenStax, College Physics 2e, section 14.7 "Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-7-radiation
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: Why does a vacuum flask have silvered walls? | Low emissivity reduces heat transfer by radiation.
 Q: Why does frost form on clear nights? | Surfaces radiate to the cold, clear sky and cool below air temperature.
 M1#physics-u14-03-q1: Thermal radiation can travel through: | A vacuum | Only solids | Only liquids | Only air | EM waves.
@@ -121,6 +131,9 @@ T: Critical insulation radius | r_{crit} = κ/h: below it, adding thin insulatio
 SUM: Heat flux is proportional to the temperature gradient and flows down it.
 SUM: In steady state a plane wall has a linear temperature profile, while in a cylinder T varies as ln r.
 SUM: Fourier's law assumes local equilibrium and fails at nanoscales or very short times.
+EV: established | Fourier's law states that heat flux is proportional to the temperature gradient and flows down it
+SRC: OpenStax, University Physics Volume 2, section 1.6 "Mechanisms of Heat Transfer" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: State Fourier's law. | Heat flux is proportional to and opposite the temperature gradient: q = −κ∇T.
 Q: What equation results from Fourier's law plus energy conservation? | The heat (diffusion) equation.
 M1#physics-u14-04-q1: The temperature profile through a uniform plane wall in steady state is: | Linear | Exponential | Logarithmic | Parabolic | Constant flux.
@@ -155,6 +168,9 @@ T: Biot number | Bi = hL/κ; the lumped model needs Bi < 0.1 so the temperature 
 SUM: An object's temperature approaches the surroundings exponentially.
 SUM: The law is good for forced convection and small temperature differences.
 SUM: Newton's law is an empirical approximation, not a fundamental law.
+EV: established | An object's rate of heat loss is proportional to the temperature difference between it and its surroundings
+SRC: OpenStax, University Physics Volume 2, section 1.6 "Mechanisms of Heat Transfer" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: State Newton's law of cooling. | The rate of cooling is proportional to the temperature difference with the surroundings.
 Q: What does the Biot number test? | Whether an object can be treated as having uniform internal temperature (Bi < 0.1).
 M1#physics-u14-05-q1: Under Newton's law, temperature difference decays: | Exponentially | Linearly | As 1/t | Not at all | First-order ODE.
@@ -185,6 +201,9 @@ T: Luminosity | A star's total radiated power, L = 4πR^{2}σT^{4}.
 SUM: Radiated power is proportional to surface area and the fourth power of absolute temperature.
 SUM: Measuring luminosity and temperature lets us find a star's radius.
 SUM: Earth's equilibrium temperature is about 255 K, 33 K below its actual average, because of the greenhouse effect.
+EV: established | The total power radiated by a blackbody is proportional to its surface area and the fourth power of its absolute temperature
+SRC: OpenStax, College Physics 2e, section 14.7 "Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-7-radiation
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: State the Stefan–Boltzmann law. | A blackbody radiates P = σAT^{4}.
 Q: How can a star's radius be found? | From its luminosity and temperature: L = 4πR^{2}σT^{4}.
 M1#physics-u14-06-q1: The Sun's surface (5800 K) emits per m^{2}: | 64 MW | 64 kW | 640 W | 6.4 GW | σT^{4} ≈ 6.4 × 10^{7}.
@@ -217,6 +236,9 @@ T: Colour temperature | The temperature used to describe a light source, from ~2
 SUM: Hotter objects glow bluer, which is how we read stars' temperatures from their colours.
 SUM: The Sun peaks near 500 nm while the human body peaks in the thermal infrared near 9.3 μm.
 SUM: The peak in wavelength and the peak in frequency don't correspond to the same photon energy.
+EV: established | The wavelength at which a blackbody's emission peaks is inversely proportional to its temperature
+SRC: OpenStax, University Physics Volume 3, section 6.1 "Blackbody Radiation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: State Wien's displacement law. | λ_{max}T ≈ 2.9 × 10^{-3} m K.
 Q: Why do thermal cameras work at 8–14 μm? | Objects near room and body temperature emit most strongly there.
 M1#physics-u14-07-q1: A hotter star appears: | Bluer | Redder | Dimmer always | Green | Shorter peak wavelength.
@@ -248,6 +270,9 @@ T: Laser flash method | Heating one face of a thin disc with a short pulse and t
 SUM: Thermal diffusivity combines conductivity with heat capacity per volume.
 SUM: Cooking time scales with thickness squared.
 SUM: Water conducts poorly and stores a lot of heat, so its diffusivity is low.
+EV: established | Thermal diffusivity measures how quickly temperature changes spread through a material
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: Define thermal diffusivity. | α = κ/(ρc), conductivity divided by volumetric heat capacity.
 Q: How does diffusion time scale with thickness? | As thickness squared.
 M1#physics-u14-08-q1: Doubling a slab's thickness changes the time for heat to diffuse through by: | ×4 | ×2 | ×8 | ×1/2 | t ∝ L^{2}.
@@ -282,6 +307,9 @@ T: Counterflow | Fluids flowing in opposite directions; the most efficient arran
 SUM: In counterflow the cold outlet can exceed the hot outlet temperature.
 SUM: Heat exchanger power is P = UAΔT_{lm}, where U includes both films, the wall and fouling.
 SUM: Using the arithmetic mean temperature difference instead of the log mean overestimates heat transfer.
+EV: established | Heat exchangers move heat from one fluid to another without mixing them
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
+SRC: OpenStax, College Physics 2e, section 14.4 "Heat Transfer Methods" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-4-heat-transfer-methods
 Q: Why is counterflow more effective than parallel flow? | It maintains a larger temperature difference along the whole length.
 Q: What is the log mean temperature difference? | (ΔT_{1} − ΔT_{2})/ln(ΔT_{1}/ΔT_{2}), the effective driving difference in an exchanger.
 M1#physics-u14-09-q1: A car radiator is mainly a: | Crossflow exchanger | Counterflow exchanger | Mixing tank | Heat engine | Air crosses the tubes.
@@ -315,6 +343,9 @@ T: Thermal bridge | A path of high conductance, such as steel studs or window fr
 SUM: Resistances of series layers add, while conductances of parallel paths add.
 SUM: Good insulators trap still air or gas.
 SUM: Insulation slows heat flow in both directions; it doesn't add heat.
+EV: established | Thermal resistance lets you add up layers and paths to find the total heat loss of a wall
+SRC: OpenStax, College Physics 2e, section 14.5 "Conduction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-5-conduction
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: How do thermal resistances combine in series? | They add.
 Q: Why do fluffy materials insulate well? | They trap still air, which has low conductivity and can't convect.
 M1#physics-u14-10-q1: Lower U-value means: | Better insulation | Worse insulation | Higher conductivity | More heat loss | Heat loss per area per K.
@@ -349,6 +380,9 @@ T: Selective surface | A surface whose emissivity varies strongly with wavelengt
 SUM: A small hole in a cavity is an almost perfect blackbody.
 SUM: The greybody is a convenient approximation for many dull surfaces over a limited range.
 SUM: White paint reflects sunlight but is a good emitter of thermal radiation.
+EV: established | A greybody has the same emissivity at all wavelengths
+SRC: OpenStax, University Physics Volume 3, section 6.1 "Blackbody Radiation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: What is a greybody? | A surface with emissivity less than 1 but the same at all wavelengths.
 Q: How does low-e glass save energy? | It transmits visible light but reflects thermal infrared back into the room.
 M1#physics-u14-11-q1: A cavity with a small hole approximates: | A blackbody | A mirror | A greybody with ε = 0.5 | A transparent body | Radiation entering is trapped.
@@ -381,6 +415,9 @@ T: Kirchhoff's law | ε(λ, T) = α(λ, T): emissivity equals absorptivity at ea
 SUM: Good absorbers are good emitters at the same wavelength.
 SUM: Shiny metals have very low emissivity, so infrared thermometers read them far too cold.
 SUM: Colour in the visible doesn't predict thermal infrared emissivity.
+EV: established | Kirchhoff's law says emissivity and absorptivity are equal at each wavelength in thermal equilibrium
+SRC: OpenStax, College Physics 2e, section 14.7 "Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-7-radiation
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: State Kirchhoff's law of thermal radiation. | At each wavelength, emissivity equals absorptivity.
 Q: Why do shiny metals read cold on infrared thermometers? | Their low emissivity means they emit little and mostly reflect the surroundings.
 M1#physics-u14-12-q1: A good absorber of a wavelength is also: | A good emitter at that wavelength | A poor emitter | A good reflector | Transparent | Kirchhoff.
@@ -415,6 +452,10 @@ T: Climate sensitivity | λ in ΔT = λΔF, about 0.8 K per W m^{-2} with feedba
 SUM: Greenhouse gases keep Earth's surface about 33 K warmer than it would otherwise be.
 SUM: Energy escapes to space from higher, colder layers, so the surface and lower atmosphere warm to balance incoming energy.
 SUM: A cooling stratosphere while the surface warms is the fingerprint of greenhouse warming rather than a brighter Sun.
+EV: established | Greenhouse gases are transparent to most incoming sunlight but absorb and re-emit outgoing infrared
+SRC: OpenStax, College Physics 2e, section 14.7 "Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-7-radiation
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
+SRC: IPCC, Climate Change 2021: The Physical Science Basis, Working Group I contribution to the Sixth Assessment Report, Cambridge University Press | guidance | 2021 | https://www.ipcc.ch/report/ar6/wg1/
 Q: Why are greenhouse gases transparent to sunlight but not to Earth's radiation? | Their absorption bands lie in the infrared, where Earth emits, not in the visible, where sunlight peaks.
 Q: What fingerprint shows warming is greenhouse-driven? | The stratosphere cooling while the surface warms.
 M1#physics-u14-13-q1: Without the greenhouse effect, Earth's average surface temperature would be about: | −18 °C | 15 °C | 0 °C | −100 °C | 255 K.
@@ -446,6 +487,9 @@ T: Figure of merit | ZT = S^{2}σT/κ; high S, high σ and low κ are wanted but
 SUM: Thermoelectric effects convert directly between heat and electricity in conducting materials.
 SUM: Charge carriers diffusing from hot to cold build up charge until the electric field balances the diffusion.
 SUM: Thermoelectric devices are reliable and silent but inefficient.
+EV: established | A temperature difference drives a voltage (Seebeck), a current carries heat (Peltier)
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the Seebeck effect? | A voltage generated by a temperature difference across a conductor or junction.
 Q: What is the thermoelectric figure of merit? | ZT = S^{2}σT/κ.
 M1#physics-u14-14-q1: Which material property should be low for a good thermoelectric? | Thermal conductivity | Seebeck coefficient | Electrical conductivity | Temperature | It shorts the temperature difference.
@@ -476,6 +520,9 @@ T: RTG | Radioisotope thermoelectric generator, powered by Pu-238 decay heat.
 SUM: Seebeck devices turn heat into electricity, while Peltier devices pump heat with a current.
 SUM: Reversing the current switches a Peltier module between heating and cooling.
 SUM: A Peltier module without a good heat sink on its hot side overheats.
+EV: established | Seebeck devices turn heat into electricity; Peltier devices pump heat with a current
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: Why are RTGs used on deep-space probes? | They provide steady power for decades without sunlight, with no moving parts.
 Q: How do you switch a Peltier module from cooling to heating? | Reverse the current direction.
 M1#physics-u14-15-q1: Thermocouples measure temperature using: | The Seebeck effect | The Peltier effect | Resistance change | Thermal expansion | Voltage from ΔT.
@@ -507,6 +554,9 @@ T: Thermal interface materials | Pastes, greases, pads, liquid metal or solder t
 SUM: Real contact area is often less than 1% of the apparent area.
 SUM: Contact resistance can dominate heat transfer in electronics, engines and cryogenic systems.
 SUM: More thermal paste isn't better; a thin film that fills gaps is ideal.
+EV: established | When two solid surfaces touch, they really meet only at tiny high points, so heat flow across the interface is impeded
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
+SRC: OpenStax, College Physics 2e, section 14.5 "Conduction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-5-conduction
 Q: Why does thermal contact resistance exist? | Surfaces touch only at small high points, leaving gaps that conduct heat poorly.
 Q: What is Kapitza resistance? | Interfacial thermal resistance from phonon scattering at a boundary, even with perfect contact.
 M1#physics-u14-16-q1: Thermal paste improves heat transfer by: | Filling microscopic air gaps | Being a better conductor than copper | Adding insulation | Cooling by evaporation | Air is a poor conductor.
@@ -544,6 +594,9 @@ T: Boil-off | Evaporation of a cryogenic liquid, which builds up pressure in a c
 SUM: Liquid nitrogen boils at 77 K and liquid helium-4 at 4.2 K.
 SUM: Cryocoolers reach about 3 K without liquids; adiabatic demagnetisation reaches below 1 mK.
 SUM: Never seal a cryogenic liquid in a closed container: boil-off generates enormous pressure.
+EV: established | Cryogenics is the production and use of very low temperatures
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: OpenStax, University Physics Volume 2, section 4.3 "Refrigerators and Heat Pumps" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps
 Q: Name three ways of reaching cryogenic temperatures. | Joule–Thomson expansion, expansion engines/cryocoolers, dilution refrigeration, adiabatic demagnetisation.
 Q: Why is liquid nitrogen hazardous in enclosed spaces? | Boiling releases large volumes of gas that displace oxygen.
 M1#physics-u14-17-q1: Liquid helium boils at: | 4.2 K | 77 K | 20 K | 0.3 K | At 1 atm.
@@ -572,6 +625,9 @@ T: Lambda point | 2.17 K, below which ^{4}He is a superfluid that flows without 
 SUM: Cooling towards absolute zero reveals quantum behaviour on a macroscopic scale.
 SUM: Lower temperatures mean less thermal noise and longer coherence.
 SUM: Superfluidity and superconductivity are macroscopic quantum states, not just very low resistance.
+EV: established | Cooling matter towards absolute zero reveals quantum behaviour on a macroscopic scale
+SRC: OpenStax, University Physics Volume 3, section 9.8 "Superconductivity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-8-superconductivity
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the lambda point? | The temperature (2.17 K) at which helium-4 becomes superfluid.
 Q: What is the Meissner effect? | The expulsion of magnetic field from a superconductor.
 M1#physics-u14-18-q1: Superconductivity was discovered in: | 1911 | 1957 | 1986 | 1938 | Kamerlingh Onnes, mercury.
@@ -608,6 +664,10 @@ T: Umklapp | Phonon–phonon scattering dominant at high T, giving κ ∝ 1/T.
 SUM: Heat carriers are phonons and electrons in solids, molecules in gases, and both conduction and convection in liquids.
 SUM: Gas conductivity is independent of pressure over a wide range.
 SUM: Diamond is an electrical insulator but an exceptional heat conductor.
+EV: established | Heat moves through matter by phonons and electrons in solids, molecules in gases
+SRC: OpenStax, University Physics Volume 2, section 1.6 "Mechanisms of Heat Transfer" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: What carries heat in electrical insulators? | Phonons (lattice vibrations).
 Q: Why does phonon thermal conductivity fall at high temperature? | More phonon–phonon (Umklapp) scattering shortens mean free paths.
 M1#physics-u14-19-q1: In the kinetic formula κ = ⅓Cvl, l is: | The mean free path | The length of the sample | The latent heat | The wavelength | Distance between collisions.
@@ -643,6 +703,9 @@ T: Thermal runaway | The overheating risk in lithium-ion cells outside their wor
 SUM: Performance, reliability and safety all depend on thermal management.
 SUM: Spacecraft have no convection and rely on radiators, multilayer insulation, heaters and louvres.
 SUM: Thermal design must consider the worst case, not just typical conditions.
+EV: established | Thermal management keeps devices within safe temperatures
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
+SRC: OpenStax, University Physics Volume 2, section 1.6 "Mechanisms of Heat Transfer" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer
 Q: How does a heat pipe move heat so effectively? | Liquid evaporates at the hot end, vapour carries latent heat to the cold end, condenses, and wicks back.
 Q: Why does temperature matter for electronics reliability? | Degradation processes are thermally activated; failure rates rise steeply with temperature.
 M1#physics-u14-20-q1: Total thermal resistance of layers in series: | Adds | Multiplies | Is the smallest | Averages | Like series resistors.

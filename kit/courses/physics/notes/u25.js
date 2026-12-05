@@ -29,6 +29,10 @@ T: Michelson–Morley | The 1887 experiment that found no ether wind, to about 1
 SUM: Maxwell's equations gave light a fixed speed with no mention of a frame, and they aren't invariant under Galilean transformations.
 SUM: Experiments failed to find any ether, and FitzGerald and Lorentz proposed length contraction to explain the null result.
 SUM: Einstein (1905) took the principle of relativity and constancy of c as postulates, so the ether is unnecessary.
+EV: established | Maxwell's equations gave light a fixed speed with no mention of a frame, and they aren't invariant under Galilean transformations.
+SRC: OpenStax, University Physics Volume 3, section 5.1 "Invariance of Physical Laws" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-1-invariance-of-physical-laws
+SRC: Pais A., Subtle is the Lord: The Science and the Life of Albert Einstein, Oxford University Press | secondary | 1982
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: Why were Maxwell's equations a problem for Newtonian mechanics? | They aren't invariant under Galilean transformations and imply a fixed speed of light.
 Q: What did the Michelson–Morley experiment show? | No detectable motion through an ether.
 M1#physics-u25-01-q1: Who first proposed length contraction to explain Michelson–Morley? | FitzGerald and Lorentz | Einstein | Newton | Maxwell | 1889–92.
@@ -61,6 +65,9 @@ T: Velocity addition | In Galilean relativity velocities simply add: u′ = u �
 SUM: Galilean transformations assume time is absolute, so lengths and time intervals are the same for all observers.
 SUM: They fail near the speed of light: light would have different speeds in different frames and Maxwell's equations change form.
 SUM: Lorentz transformations reduce to Galilean ones when v ≪ c, so Newtonian mechanics is the low-speed limit of relativity.
+EV: established | Galilean transformations assume time is absolute, so lengths and time intervals are the same for all observers.
+SRC: OpenStax, University Physics Volume 3, section 5.5 "The Lorentz Transformation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-5-the-lorentz-transformation
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What does the Galilean transformation assume about time? | That it's absolute: t′ = t.
 Q: When do Galilean transformations fail? | At speeds comparable to light; they can't keep c the same in all frames.
 M1#physics-u25-02-q1: In Galilean relativity, which is invariant? | Acceleration | Velocity | Position | Momentum | Constant relative velocity.
@@ -91,6 +98,9 @@ T: Observer | In relativity, a whole frame filled with synchronised clocks and r
 SUM: An inertial frame is one in which a free object moves in a straight line at constant speed, and no inertial frame is special.
 SUM: No experiment inside a closed laboratory can detect its uniform motion.
 SUM: Clocks are synchronised by sending light out and back and setting the distant clock to the midpoint time.
+EV: established | An inertial frame is one in which a free object moves in a straight line at constant speed, and no inertial frame is special.
+SRC: OpenStax, University Physics Volume 3, section 5.1 "Invariance of Physical Laws" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-1-invariance-of-physical-laws
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What is an inertial frame? | One in which free objects move in straight lines at constant speed.
 Q: How are clocks synchronised in a frame? | By exchanging light signals and accounting for travel time (Einstein synchronisation).
 M1#physics-u25-03-q1: A frame accelerating at 2 m s^{-2} is: | Non-inertial | Inertial | Inertial if slow | Undefined | Fictitious forces appear.
@@ -124,6 +134,10 @@ T: Invariance of c | Light travels at c in every inertial frame, independent of 
 SUM: Special relativity rests on two postulates: the laws of physics are the same in every inertial frame, and the speed of light in vacuum is the same for every inertial observer.
 SUM: Relative simultaneity, time dilation, length contraction and mass-energy equivalence follow logically from the postulates.
 SUM: Relativity doesn't say everything is relative: c, the spacetime interval, proper time and physical laws are absolute.
+EV: established | Special relativity rests on two postulates: the laws of physics are the same in every inertial frame, and the speed of light in vacuum is the same for every inertial observer.
+SRC: OpenStax, University Physics Volume 3, section 5.1 "Invariance of Physical Laws" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-1-invariance-of-physical-laws
+SRC: OpenStax, College Physics 2e, section 28.1 "Einstein’s Postulates" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/28-1-einsteins-postulates
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: State the two postulates of special relativity. | The laws of physics are the same in all inertial frames, and the speed of light is the same for all inertial observers.
 Q: What does the second postulate imply about simultaneity? | Events simultaneous in one frame need not be in another.
 M1#physics-u25-04-q1: The speed of light from a moving source is: | c in all inertial frames | c + v | c − v | Depends on frequency | Postulate.
@@ -159,6 +173,9 @@ T: Metre | Since 1983, the distance light travels in 1/299 792 458 s.
 SUM: The speed of light in vacuum is the same for every inertial observer, confirmed by Michelson–Morley, pion decays, binary stars and gamma-ray bursts.
 SUM: c is a limiting speed for all signals and causal influences, and particles with mass can approach but never reach c.
 SUM: Since 1983 the metre has been defined using c, so c can't change by definition.
+EV: established | The speed of light in vacuum is the same for every inertial observer, confirmed by Michelson–Morley, pion decays, binary stars and gamma-ray bursts.
+SRC: OpenStax, University Physics Volume 3, section 5.1 "Invariance of Physical Laws" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-1-invariance-of-physical-laws
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What evidence shows light's speed is independent of the source's motion? | Pion decay photons, binary star observations and modern cavity experiments.
 Q: How is the metre defined? | The distance light travels in vacuum in 1/299 792 458 of a second.
 M1#physics-u25-05-q1: The speed of light in vacuum is: | Exactly 299 792 458 m s^{-1} | Approximately 3 × 10^{8} only | Different for each frame | Infinite | Defined.
@@ -195,6 +212,9 @@ T: Invariant interval | s^{2} = (cΔt)^{2} − Δx^{2} − Δy^{2} − Δz^{2}, 
 SUM: The Lorentz transformations convert space and time coordinates between inertial frames, keeping the speed of light the same in both.
 SUM: They preserve the invariant interval and act as hyperbolic rotations in spacetime, mixing space and time.
 SUM: The vx/c^{2} term in t′ is the source of the relativity of simultaneity.
+EV: established | The Lorentz transformations convert space and time coordinates between inertial frames, keeping the speed of light the same in both.
+SRC: OpenStax, University Physics Volume 3, section 5.5 "The Lorentz Transformation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-5-the-lorentz-transformation
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What is the Lorentz factor? | γ = 1/√(1 − v^{2}/c^{2}).
 Q: What quantity do Lorentz transformations preserve? | The spacetime interval.
 M1#physics-u25-06-q1: γ at v = 0.8c is: | 1.67 | 1.25 | 0.6 | 5 | 1/√0.36.
@@ -227,6 +247,10 @@ T: Spacelike | Separated so that no causal connection is possible; only such eve
 SUM: There's no universal now: events simultaneous in one inertial frame generally happen at different times in another.
 SUM: In Einstein's train, the passenger concludes the front strike happened first, and both observers are right in their own frames.
 SUM: Only spacelike-separated events can change order, so causally connected events keep their order in all frames.
+EV: established | There's no universal now: events simultaneous in one inertial frame generally happen at different times in another.
+SRC: OpenStax, University Physics Volume 3, section 5.2 "Relativity of Simultaneity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-2-relativity-of-simultaneity
+SRC: OpenStax, College Physics 2e, section 28.2 "Simultaneity And Time Dilation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/28-2-simultaneity-and-time-dilation
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: Why isn't simultaneity absolute? | The Lorentz transformation mixes space and time: Δt′ depends on Δx.
 Q: Can the time order of causally connected events change? | No; only events with spacelike separation can appear in different orders.
 M1#physics-u25-07-q1: Two events simultaneous in S and separated in x will, in a frame moving along x, be: | Not simultaneous | Simultaneous | Reversed in causality | At the same place | Δt′ ∝ Δx.
@@ -263,6 +287,10 @@ T: Proper time | The time interval Δτ measured in the clock's rest frame.
 SUM: A moving clock ticks more slowly than one at rest beside you by the factor γ, and the effect is symmetric between observers.
 SUM: The light clock derivation shows light travelling a longer diagonal path at the same speed c, so each tick takes longer.
 SUM: Cosmic-ray muons, storage-ring muons, Hafele–Keating and GPS satellites all confirm time dilation.
+EV: established | A moving clock ticks more slowly than one at rest beside you by the factor γ, and the effect is symmetric between observers.
+SRC: OpenStax, University Physics Volume 3, section 5.3 "Time Dilation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation
+SRC: OpenStax, College Physics 2e, section 28.2 "Simultaneity And Time Dilation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/28-2-simultaneity-and-time-dilation
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What is proper time? | Time measured by a clock moving with the object, in its rest frame.
 Q: Give evidence for time dilation. | Cosmic-ray muons reaching the ground; muon lifetimes in storage rings; atomic clocks on aircraft; GPS.
 M1#physics-u25-08-q1: A clock moving at 0.6c runs slow by factor: | 1.25 | 0.8 | 1.67 | 0.6 | γ.
@@ -299,6 +327,10 @@ T: Proper length | L_{0}, the length of an object measured at rest.
 SUM: A moving object is shorter along its direction of motion by the factor γ, and dimensions perpendicular to the motion are unchanged.
 SUM: Measuring a moving length means marking both ends at the same time in your frame, and simultaneity differs between frames.
 SUM: Length contraction isn't a physical squashing due to forces; it's how spacetime coordinates relate between frames.
+EV: established | A moving object is shorter along its direction of motion by the factor γ, and dimensions perpendicular to the motion are unchanged.
+SRC: OpenStax, University Physics Volume 3, section 5.4 "Length Contraction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-4-length-contraction
+SRC: OpenStax, College Physics 2e, section 28.3 "Length Contraction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/28-3-length-contraction
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: In which direction does length contraction occur? | Only along the direction of relative motion.
 Q: How is the muon paradox explained in the muon's frame? | The atmosphere's thickness is length-contracted.
 M1#physics-u25-09-q1: A rod of proper length 2 m moving at 0.6c has length: | 1.6 m | 2.5 m | 2 m | 1.2 m | L_{0}/γ = 2/1.25.
@@ -334,6 +366,10 @@ T: Drag coefficient | Fresnel's factor (1 − 1/n^{2}) for light in moving water
 SUM: Combining speeds below c always gives a speed below c, and adding anything to the speed of light still gives c.
 SUM: At low speeds the denominator is about 1, giving Galilean addition.
 SUM: Closing speeds in the lab can exceed c, but the speed of one particle relative to another can't.
+EV: established | Combining speeds below c always gives a speed below c, and adding anything to the speed of light still gives c.
+SRC: OpenStax, University Physics Volume 3, section 5.6 "Relativistic Velocity Transformation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-6-relativistic-velocity-transformation
+SRC: OpenStax, College Physics 2e, section 28.4 "Relativistic Addition of Velocities" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/28-4-relativistic-addition-of-velocities
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: State the relativistic velocity addition formula. | u = (u′ + v)/(1 + u′v/c^{2}).
 Q: What do you get adding v to the speed of light? | c.
 M1#physics-u25-10-q1: 0.6c + 0.6c (relativistically) = | 0.88c | 1.2c | 0.6c | 0.36c | 1.2/1.36.
@@ -371,6 +407,9 @@ T: Event | A point on a spacetime diagram, with a position and a time.
 SUM: Spacetime diagrams plot ct against x, showing events as points and objects' histories as worldlines, with light on 45° lines.
 SUM: A moving frame's ct′ and x′ axes tilt towards the light line by the same angle, so its lines of simultaneity differ.
 SUM: Spacetime diagrams use Minkowski geometry, so the length of a tilted worldline segment isn't its Euclidean length on paper.
+EV: established | Spacetime diagrams plot ct against x, showing events as points and objects' histories as worldlines, with light on 45° lines.
+SRC: OpenStax, University Physics Volume 3, section 5.5 "The Lorentz Transformation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-5-the-lorentz-transformation
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What angle do light rays make on a spacetime diagram? | 45° (with ct and x in the same units).
 Q: How do a moving frame's axes appear? | The ct′ and x′ axes tilt towards the light line, closing like scissors.
 M1#physics-u25-11-q1: A vertical worldline represents an object: | At rest | Moving at c | Accelerating | Moving left | Δx = 0.
@@ -403,6 +442,9 @@ T: Spacelike | s^{2} < 0: no causal connection, and there's a frame where the ev
 SUM: Minkowski spacetime is the four-dimensional geometry of special relativity, and its interval is the same for all observers.
 SUM: Intervals are timelike, lightlike or spacelike, deciding whether events can be causally connected.
 SUM: The minus sign in the metric means spacetime distances can be zero between distinct events; it's not Euclidean geometry.
+EV: established | Minkowski spacetime is the four-dimensional geometry of special relativity, and its interval is the same for all observers.
+SRC: OpenStax, University Physics Volume 3, section 5.5 "The Lorentz Transformation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-5-the-lorentz-transformation
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What is the spacetime interval? | s^{2} = c^{2}Δt^{2} − Δx^{2} − Δy^{2} − Δz^{2}, invariant for all inertial observers.
 Q: What does a spacelike interval mean? | The events can't be causally connected; some frame sees them as simultaneous.
 M1#physics-u25-12-q1: Two events connected by a light signal have interval: | Zero | Positive | Negative | Infinite | Lightlike.
@@ -433,6 +475,9 @@ T: Worldline | The path of an object through spacetime, along which proper time 
 SUM: Proper time is the time measured by a clock carried along a worldline, and every observer computes the same value.
 SUM: Between two timelike-separated events, the inertial (straight) worldline has the longest proper time.
 SUM: Light has zero proper time.
+EV: established | Proper time is the time measured by a clock carried along a worldline, and every observer computes the same value.
+SRC: OpenStax, University Physics Volume 3, section 5.3 "Time Dilation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What is proper time? | The time measured by a clock moving along a given worldline.
 Q: Which worldline between two events has the most proper time? | The straight (inertial) one.
 M1#physics-u25-13-q1: A particle at γ = 2 for 1 s of lab time ages: | 0.5 s | 2 s | 1 s | 0.25 s | dτ = dt/γ.
@@ -468,6 +513,9 @@ T: Four-velocity | U^{μ} = γ(c, v), with U·U = c^{2}.
 SUM: Four-vectors combine a time-like component and three space components and transform by Lorentz transformations.
 SUM: Dot products of four-vectors are invariants, the same value in every frame, such as P·P = m^{2}c^{2}.
 SUM: Conservation laws become a single statement: total four-momentum is conserved.
+EV: established | Four-vectors combine a time-like component and three space components and transform by Lorentz transformations.
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is four-momentum? | P^{μ} = (E/c, p), with invariant P·P = m^{2}c^{2}.
 Q: Why are four-vector dot products useful? | They're the same in all frames, so they can be evaluated in the easiest one.
 M1#physics-u25-14-q1: The magnitude of four-velocity is always: | c | v | γc | 0 | Normalised.
@@ -499,6 +547,10 @@ T: Rest mass | The invariant mass m; modern physics treats m as invariant rather
 SUM: Momentum in relativity is p = γmv, which grows without limit as an object approaches c.
 SUM: mv isn't conserved in all frames, so demanding conservation in all frames forces p = γmv.
 SUM: Particle tracks in magnetic fields confirm it, so accelerator magnet strength must rise with γ.
+EV: established | Momentum in relativity is p = γmv, which grows without limit as an object approaches c.
+SRC: OpenStax, University Physics Volume 3, section 5.8 "Relativistic Momentum" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-8-relativistic-momentum
+SRC: OpenStax, College Physics 2e, section 28.5 "Relativistic Momentum" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/28-5-relativistic-momentum
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What is relativistic momentum? | p = γmv.
 Q: Why can't a massive object reach c? | Its momentum and energy would become infinite.
 M1#physics-u25-15-q1: At v = 0.6c, p/mv (Newtonian) = | 1.25 | 1 | 0.8 | 1.6 | γ.
@@ -532,6 +584,10 @@ T: Pair production | The creation of an electron and positron from a photon, γ 
 SUM: Any system's rest mass corresponds to an energy E = mc^{2}, and c^{2} is so large that tiny masses hold enormous energy.
 SUM: Adding energy to a system increases its mass, and releasing energy decreases it.
 SUM: E = mc^{2} isn't only about nuclear reactions; chemical reactions also change mass, by amounts too small to weigh.
+EV: established | Any system's rest mass corresponds to an energy E = mc^{2}, and c^{2} is so large that tiny masses hold enormous energy.
+SRC: OpenStax, University Physics Volume 3, section 5.9 "Relativistic Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy
+SRC: OpenStax, College Physics 2e, section 28.6 "Relativistic Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/28-6-relativistic-energy
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What does E = mc^{2} mean? | A system's rest mass is equivalent to energy; adding energy increases mass.
 Q: How much energy is the rest mass of an electron? | 0.511 MeV.
 M1#physics-u25-16-q1: The Sun's mass loss rate to radiation is about: | 4 × 10^{9} kg s^{-1} | 4 kg s^{-1} | 4 × 10^{20} kg s^{-1} | 0 | L/c^{2}.
@@ -565,6 +621,10 @@ T: Total energy | E = γmc^{2}, a moving object's rest energy multiplied by γ.
 SUM: A moving object's total energy is its rest energy multiplied by γ, and kinetic energy is the difference between total and rest energy.
 SUM: At high energies speed barely changes while energy and momentum keep growing.
 SUM: Bertozzi's experiment showed directly that v^{2} ∝ KE fails at high speed.
+EV: established | A moving object's total energy is its rest energy multiplied by γ, and kinetic energy is the difference between total and rest energy.
+SRC: OpenStax, University Physics Volume 3, section 5.9 "Relativistic Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy
+SRC: OpenStax, College Physics 2e, section 28.6 "Relativistic Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/28-6-relativistic-energy
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What is relativistic kinetic energy? | KE = (γ − 1)mc^{2}.
 Q: Why does speed barely increase for very high-energy particles? | γ grows enormously as v approaches c; energy rises while v stays just below c.
 M1#physics-u25-17-q1: An electron accelerated through 511 kV has γ = | 2 | 1.5 | 511 | 0.5 | KE = mc^{2}.
@@ -598,6 +658,9 @@ T: Natural units | Units with c = 1, so energy, momentum and mass all carry unit
 SUM: The energy–momentum relation links a particle's total energy, momentum and mass, valid at any speed.
 SUM: Massless particles have E = pc and always travel at c.
 SUM: The invariant mass of a group of particles is the same in all frames, and new particles appear as peaks in invariant mass distributions.
+EV: established | The energy–momentum relation links a particle's total energy, momentum and mass, valid at any speed.
+SRC: OpenStax, University Physics Volume 3, section 5.9 "Relativistic Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: State the energy–momentum relation. | E^{2} = (pc)^{2} + (mc^{2})^{2}.
 Q: How do physicists discover short-lived particles in colliders? | As peaks in the invariant mass distribution of their decay products.
 M1#physics-u25-18-q1: A photon of energy 3 eV has momentum: | 3 eV/c | 0 | 3 eV | 1.5 eV/c | E = pc.
@@ -631,6 +694,9 @@ T: Centre-of-mass energy | The invariant mass √s, the energy available to crea
 SUM: In high-energy collisions energy and momentum are conserved as four-vectors, but rest mass isn't.
 SUM: The invariant √s tells you the energy available, and threshold energies tell you what can be produced.
 SUM: In fixed-target collisions most energy goes into moving the centre of mass, not into creating particles.
+EV: established | In high-energy collisions energy and momentum are conserved as four-vectors, but rest mass isn't.
+SRC: OpenStax, University Physics Volume 3, section 5.9 "Relativistic Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What is √s? | The total energy in the centre-of-mass frame, available for producing particles.
 Q: Why are colliders more efficient than fixed targets? | All the beam energy is available in the centre-of-mass frame.
 M1#physics-u25-19-q1: Kinetic energy threshold to make an antiproton on a fixed proton target: | 5.6 GeV | 1.9 GeV | 938 MeV | 100 GeV | Bevatron.
@@ -663,6 +729,9 @@ T: Redshift | z, defined by 1 + z = λ_{obs}/λ_{emit}.
 SUM: The relativistic Doppler effect includes time dilation and depends only on the relative velocity.
 SUM: A source moving perpendicular to the line of sight is redshifted by time dilation alone, confirmed by Ives and Stilwell.
 SUM: Cosmological redshifts arise from the expansion of space and aren't strictly Doppler shifts.
+EV: established | The relativistic Doppler effect includes time dilation and depends only on the relative velocity.
+SRC: OpenStax, University Physics Volume 3, section 5.7 "Doppler Effect for Light" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What is the transverse Doppler effect? | A redshift from time dilation of a source moving perpendicular to the line of sight.
 Q: How is redshift z defined? | 1 + z = λ_{observed}/λ_{emitted}.
 M1#physics-u25-20-q1: A source receding at 0.6c has frequency reduced by factor: | 0.5 | 0.6 | 0.8 | 0.4 | √(0.4/1.6).
@@ -694,6 +763,9 @@ T: Invariants | E^{2} − c^{2}B^{2} and E·B, the same in all frames.
 SUM: Electricity and magnetism are two aspects of one electromagnetic field that transforms between frames.
 SUM: For a charge moving alongside a wire, length contraction makes the wire charged in its frame, so the magnetic force appears as an electric force.
 SUM: Maxwell's equations were already relativistic; it was Newtonian mechanics that needed to change.
+EV: established | Electricity and magnetism are two aspects of one electromagnetic field that transforms between frames.
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: Which quantities are invariant for electromagnetic fields? | E^{2} − c^{2}B^{2} and E·B.
 Q: How can magnetism be seen as a relativistic effect? | Length contraction changes charge densities in a moving frame, so a magnetic force in one frame is an electric force in another.
 M1#physics-u25-21-q1: A pure electric field in one frame appears, in a moving frame, as: | Electric plus magnetic fields | Only magnetic | Zero | Gravitational | Field transformation.
@@ -726,6 +798,9 @@ T: Elsewhere | The spacelike region with no causal connection possible; time ord
 SUM: The light cone of an event divides spacetime into its causal future, causal past and the elsewhere region.
 SUM: If a signal could travel faster than light, some frames would see it arrive before it was sent, causing paradoxes.
 SUM: Apparent faster-than-light effects such as quasar jets and laser spots never carry information.
+EV: established | The light cone of an event divides spacetime into its causal future, causal past and the elsewhere region.
+SRC: OpenStax, University Physics Volume 3, section 5.5 "The Lorentz Transformation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-5-the-lorentz-transformation
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What is the elsewhere region of an event? | Spacelike-separated events that can't be causally connected to it.
 Q: Why does faster-than-light signalling threaten causality? | It would allow effects before causes in some frames, and messages into the past.
 M1#physics-u25-22-q1: Events inside an event's future light cone: | Can be influenced by it | Can't be influenced | Are simultaneous | Are in its past | Timelike future.
@@ -762,6 +837,9 @@ T: Turnaround | The point where the traveller changes frames and her plane of si
 SUM: The travelling twin returns younger because only she changes inertial frames, so the situation isn't symmetric.
 SUM: The Earth twin's worldline is straight, and straight worldlines have the longest proper time.
 SUM: Doppler analysis gives the same answer without frame-switching, and muons and Hafele–Keating show the effect is real.
+EV: established | The travelling twin returns younger because only she changes inertial frames, so the situation isn't symmetric.
+SRC: OpenStax, University Physics Volume 3, section 5.3 "Time Dilation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: Why isn't the twin paradox symmetric? | Only the travelling twin changes inertial frames; her worldline is bent.
 Q: Which worldline between two events has the longest proper time? | The straight, inertial one.
 M1#physics-u25-23-q1: A twin travels at 0.6c for 8 years (Earth time) round trip. She ages: | 6.4 years | 8 years | 10 years | 4.8 years | 8/1.25.
@@ -798,6 +876,9 @@ T: Synchrotron radiation | Radiation from charges in circular motion, emitted in
 SUM: Relativistic dynamics describes how forces change momentum and energy at any speed.
 SUM: Force and acceleration needn't be parallel, and constant force doesn't give constant acceleration at relativistic speeds.
 SUM: Synchrotron radiation limits electron accelerators but powers light sources.
+EV: established | Relativistic dynamics describes how forces change momentum and energy at any speed.
+SRC: OpenStax, University Physics Volume 3, section 5.8 "Relativistic Momentum" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-8-relativistic-momentum
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: State the relativistic form of Newton's second law. | F = dp/dt with p = γmv.
 Q: Why is synchrotron radiation emitted in a narrow cone? | Relativistic beaming concentrates radiation into an angle ~1/γ around the velocity.
 M1#physics-u25-24-q1: Under constant proper acceleration, speed: | Approaches c asymptotically | Exceeds c | Stays constant | Falls | Hyperbolic motion.

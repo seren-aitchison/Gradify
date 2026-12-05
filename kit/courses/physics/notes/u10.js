@@ -29,6 +29,9 @@ T: Wavelength | The distance between successive points in phase, λ.
 SUM: A wave is a travelling disturbance that carries energy and momentum without carrying the medium along.
 SUM: Particles of the medium oscillate about fixed points; only energy and the pattern travel.
 SUM: Mechanical waves need a medium; electromagnetic waves cross a vacuum at c.
+EV: established | A wave is a travelling disturbance that carries energy and momentum without carrying the medium along.
+SRC: OpenStax, University Physics Volume 1, section 16.1 "Traveling Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What does a wave transfer? | Energy and momentum (and information), not the medium itself.
 Q: What sets the speed of a mechanical wave? | The properties of the medium (elastic restoring force and inertia).
 M1#physics-u10-01-q1: Which wave can travel through a vacuum? | Light | Sound | Seismic P-wave | Water wave | EM waves need no medium.
@@ -60,6 +63,10 @@ T: Compressions | Regions of a longitudinal wave where the medium is pushed toge
 SUM: In a transverse wave the oscillation is perpendicular to the direction of travel; in a longitudinal wave it's along it.
 SUM: Only transverse waves can be polarised.
 SUM: Fluids support only longitudinal bulk waves, while solids support both.
+EV: established | In a transverse wave the oscillation is perpendicular to the direction of travel; in a longitudinal wave it's along it.
+SRC: OpenStax, University Physics Volume 1, section 16.1 "Traveling Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves
+SRC: OpenStax, College Physics 2e, section 16.9 "Waves" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-9-waves
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is a longitudinal wave? | A wave in which the oscillations are parallel to the direction of energy transfer.
 Q: Why can't sound waves be polarised? | They're longitudinal: there's only one direction of oscillation.
 M1#physics-u10-02-q1: Which waves are transverse? | Light waves | Sound in air | P-waves | Ultrasound in water | EM oscillations are perpendicular to travel.
@@ -92,6 +99,9 @@ T: Angular frequency | ω = 2πf.
 SUM: For any periodic wave, the speed equals frequency times wavelength.
 SUM: Frequency is set by the source and speed by the medium, so wavelength adjusts in a new medium.
 SUM: The colour we see depends on frequency, which doesn't change at a boundary.
+EV: established | For any periodic wave, the speed equals frequency times wavelength.
+SRC: OpenStax, College Physics 2e, section 17.2 "Speed of Sound, Frequency, and Wavelength" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What happens to frequency when a wave enters a new medium? | It stays the same.
 Q: What is the wavenumber? | k = 2π/λ, radians per metre.
 M1#physics-u10-03-q1: A wave with f = 50 Hz and λ = 4 m has speed: | 200 m s^{-1} | 12.5 m s^{-1} | 54 m s^{-1} | 0.08 m s^{-1} | v = fλ.
@@ -125,6 +135,9 @@ T: D'Alembert's general solution | y = f(x − vt) + g(x + vt), shapes travellin
 SUM: The wave equation says each bit of medium accelerates in proportion to the curvature of the wave there.
 SUM: Any function of (x − vt) solves it, so shapes travel unchanged at speed v.
 SUM: Newton's law on a string segment gives v = √(T/μ).
+EV: established | The wave equation says each bit of medium accelerates in proportion to the curvature of the wave there.
+SRC: OpenStax, University Physics Volume 1, section 16.2 "Mathematics of Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-2-mathematics-of-waves
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is the speed of a wave on a string? | v = √(T/μ).
 Q: What does d'Alembert's solution show? | Any shape travelling unchanged in either direction at speed v solves the wave equation.
 M1#physics-u10-04-q1: y = 0.02 sin(4x − 200t) travels at: | 50 m s^{-1} | 200 m s^{-1} | 800 m s^{-1} | 4 m s^{-1} | v = ω/k.
@@ -157,6 +170,9 @@ T: SOFAR channel | An ocean layer where sound speed is lowest, carrying low-freq
 SUM: As waves travel they spread out, lose energy to the medium, and may change speed and shape.
 SUM: Spherical waves from a point source fall as 1/r^2; plane waves don't spread geometrically.
 SUM: Inverse-square spreading assumes a point source and no reflections.
+EV: established | As waves travel they spread out, lose energy to the medium, and may change speed and shape.
+SRC: OpenStax, University Physics Volume 1, section 16.3 "Wave Speed on a Stretched String" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-3-wave-speed-on-a-stretched-string
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: How does intensity fall with distance from a point source? | As 1/r^{2}.
 Q: What is the SOFAR channel? | A layer in the ocean where sound speed is lowest, trapping and guiding low-frequency sound over huge distances.
 M1#physics-u10-05-q1: Moving three times farther from a point source reduces intensity by: | 9 | 3 | 27 | √3 | Inverse square.
@@ -189,6 +205,9 @@ T: Normal dispersion | Dispersion with group velocity less than phase velocity, 
 SUM: Phase velocity is how fast crests move; group velocity is how fast the envelope, energy and information move.
 SUM: They differ whenever the wave speed depends on frequency.
 SUM: Phase velocity can exceed c, but signal speed is bounded by c.
+EV: established | Phase velocity is how fast crests move; group velocity is how fast the envelope, energy and information move.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is group velocity? | dω/dk: the speed of the envelope of a wave packet, which carries energy.
 Q: Why can phase velocity exceed c? | Crests carry no information; only the group (signal) velocity is limited.
 M1#physics-u10-06-q1: For deep-water waves, group velocity is: | Half the phase velocity | Equal to it | Twice it | Zero | ω ∝ √k.
@@ -223,6 +242,10 @@ T: Fourier synthesis | Building any waveform as a sum of sinusoids.
 SUM: When waves overlap in a linear medium, the total displacement is the sum of the individual displacements.
 SUM: Waves pass through each other unchanged.
 SUM: Superposition adds displacements, not intensities, for coherent waves.
+EV: established | When waves overlap in a linear medium, the total displacement is the sum of the individual displacements.
+SRC: OpenStax, University Physics Volume 1, section 16.5 "Interference of Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves
+SRC: OpenStax, College Physics 2e, section 16.10 "Superposition and Interference" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-10-superposition-and-interference
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: State the principle of superposition. | When waves overlap, the resultant displacement is the sum of the individual displacements.
 Q: When does superposition fail? | In nonlinear media, typically at large amplitudes.
 M1#physics-u10-07-q1: Two waves of amplitude 4 cm meet in antiphase. The resultant amplitude is: | 0 | 8 cm | 4 cm | 16 cm | They cancel.
@@ -263,6 +286,10 @@ T: Interferometers | Instruments such as Michelson's and LIGO that use interfere
 SUM: Interference is the pattern of reinforcement and cancellation when coherent waves overlap.
 SUM: Young's double slit showed light is a wave, with fringe spacing λD/d.
 SUM: Two separate light bulbs don't produce visible interference because they aren't coherent.
+EV: established | Interference is the pattern of reinforcement and cancellation when coherent waves overlap.
+SRC: OpenStax, University Physics Volume 1, section 16.5 "Interference of Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves
+SRC: OpenStax, University Physics Volume 3, section 3.1 "Young's Double-Slit Interference" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/3-1-youngs-double-slit-interference
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is coherence? | A constant phase relationship between waves.
 Q: What is the fringe spacing in Young's experiment? | λD/d.
 M1#physics-u10-08-q1: Increasing the slit separation in Young's experiment makes fringes: | Closer together | Further apart | Brighter | Disappear | x ∝ 1/d.
@@ -296,6 +323,10 @@ T: Destructive interference | Cancellation where waves arrive in antiphase, path
 SUM: Waves interfere constructively in phase and destructively in antiphase.
 SUM: Reflection off a denser medium adds a phase shift of π.
 SUM: Destructive interference at one place always comes with constructive interference elsewhere.
+EV: established | Waves interfere constructively in phase and destructively in antiphase.
+SRC: OpenStax, University Physics Volume 1, section 16.5 "Interference of Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves
+SRC: OpenStax, College Physics 2e, section 16.10 "Superposition and Interference" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-10-superposition-and-interference
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What path difference gives destructive interference for in-phase sources? | An odd number of half wavelengths.
 Q: What phase change occurs on reflection from a denser medium? | π (half a wavelength).
 M1#physics-u10-09-q1: Two speakers in phase are 3.0 m and 3.5 m from you; λ = 1.0 m. You hear: | A quiet spot (destructive) | A loud spot | No sound change | Beats | Δ = 0.5λ.
@@ -332,6 +363,9 @@ T: Antinodes | Points midway between nodes that oscillate with maximum amplitude
 SUM: A standing wave forms when two identical waves travel in opposite directions.
 SUM: Nodes never move, antinodes oscillate with maximum amplitude, and energy stays trapped between them.
 SUM: The distance between adjacent nodes is λ/2, not λ.
+EV: established | A standing wave forms when two identical waves travel in opposite directions.
+SRC: OpenStax, University Physics Volume 1, section 16.6 "Standing Waves and Resonance" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: How far apart are adjacent nodes? | Half a wavelength.
 Q: How does a standing wave differ from a travelling wave? | Its amplitude varies with position, points between nodes oscillate in phase, and it transfers no net energy.
 M1#physics-u10-10-q1: The fundamental of a 0.6 m string with v = 240 m s^{-1} is: | 200 Hz | 400 Hz | 100 Hz | 144 Hz | f = v/2L.
@@ -364,6 +398,9 @@ T: Matched impedance | Equal impedances, Z1 = Z2, giving no reflection.
 SUM: When a wave meets a boundary, part is reflected and part transmitted.
 SUM: The fractions and phases depend on how different the media's impedances are.
 SUM: A fixed end gives an inverted reflection; a free end gives an upright one.
+EV: established | When a wave meets a boundary, part is reflected and part transmitted.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: When is a reflected pulse on a string inverted? | When it reflects from a fixed end or a denser (higher impedance) medium.
 Q: Why is gel used in ultrasound scanning? | It removes air between probe and skin, reducing a large impedance mismatch that would reflect almost all the sound.
 M1#physics-u10-11-q1: A wave passes from a light string to a heavy string. The reflected pulse is: | Inverted | Upright | Absent | Doubled | Higher impedance.
@@ -398,6 +435,9 @@ T: Total internal reflection | Complete reflection beyond the critical angle, us
 SUM: Refraction is the change in direction of a wave entering a medium where its speed is different.
 SUM: Snell's law gives the new direction, and entering a slower medium bends the wave towards the normal.
 SUM: Angles in Snell's law are measured from the normal, not the surface.
+EV: established | Refraction is the change in direction of a wave entering a medium where its speed is different.
+SRC: OpenStax, University Physics Volume 3, section 1.3 "Refraction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: State Snell's law. | n_{1} sin θ_{1} = n_{2} sin θ_{2}.
 Q: When does total internal reflection occur? | When light goes from a higher to a lower index medium at an angle greater than the critical angle.
 M1#physics-u10-12-q1: The critical angle for glass (n = 1.5) to air is about: | 42° | 48° | 30° | 90° | sin^{-1}(1/1.5).
@@ -433,6 +473,10 @@ T: Diffraction grating | Many slits giving very sharp bright maxima at d sin θ 
 SUM: Diffraction is the spreading of waves through gaps or around obstacles.
 SUM: It is strongest when the gap is comparable to the wavelength.
 SUM: Diffraction limits the resolution of every optical instrument.
+EV: established | Diffraction is the spreading of waves through gaps or around obstacles.
+SRC: OpenStax, University Physics Volume 3, section 4.1 "Single-Slit Diffraction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction
+SRC: OpenStax, College Physics 2e, section 27.2 "Huygens's Principle: Diffraction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/27-2-huygenss-principle-diffraction
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: When is diffraction most noticeable? | When the gap or obstacle size is comparable to the wavelength.
 Q: State the Rayleigh criterion. | Two point sources are just resolved when θ ≈ 1.22λ/D.
 M1#physics-u10-13-q1: A grating with 500 lines per mm and 600 nm light gives a first order at: | 17.5° | 30° | 0.3° | 60° | d = 2 μm; sin θ = 0.3.
@@ -466,6 +510,9 @@ T: Achromatic doublets | Lenses combining glasses of different dispersion to can
 SUM: Dispersion is the dependence of wave speed on frequency.
 SUM: It splits white light into colours and spreads pulses in optical fibres.
 SUM: Dispersion isn't the same as diffraction or scattering.
+EV: established | Dispersion is the dependence of wave speed on frequency.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What causes a prism to split white light? | Dispersion: the refractive index varies with wavelength.
 Q: Why does dispersion limit data rates in fibres? | Different frequency components travel at different speeds, spreading pulses.
 M1#physics-u10-14-q1: In glass, which colour travels slowest? | Violet | Red | Green | All equal | Highest n.
@@ -503,6 +550,10 @@ T: Brewster's angle | The angle with tan θB = n2/n1 at which reflected light is
 SUM: Polarisation describes the direction of oscillation of a transverse wave.
 SUM: A polariser halves the intensity of unpolarised light, and Malus's law gives the rest.
 SUM: Only transverse waves can be polarised, which was key evidence that light is transverse.
+EV: established | Polarisation describes the direction of oscillation of a transverse wave.
+SRC: OpenStax, University Physics Volume 3, section 1.7 "Polarization" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization
+SRC: OpenStax, College Physics 2e, section 27.8 "Polarization" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/27-8-polarization
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: State Malus's law. | I = I_{0} cos^{2}θ.
 Q: What is Brewster's angle? | The angle of incidence at which reflected light is completely polarised: tan θ_{B} = n_{2}/n_{1}.
 M1#physics-u10-15-q1: Two crossed polarisers transmit: | No light | Half | A quarter | All | cos^{2}90° = 0.
@@ -536,6 +587,9 @@ T: Spreading | Growth of a packet's width over time because its components trave
 SUM: A wave packet is a localised wave made by superposing many waves with a range of wavelengths.
 SUM: Its width and its spread in wavenumber are inversely related, the root of the uncertainty principle.
 SUM: The packet moves at the group velocity and spreads in a dispersive medium.
+EV: established | A wave packet is a localised wave made by superposing many waves with a range of wavelengths.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: Why must a short pulse contain many frequencies? | Because Δt Δω ≳ 1: localising in time requires spreading in frequency.
 Q: At what speed does a wave packet travel? | The group velocity.
 M1#physics-u10-16-q1: Making a wave packet narrower in space makes its range of wavenumbers: | Larger | Smaller | Zero | Unchanged | Δx Δk ≳ 1.
@@ -568,6 +622,9 @@ T: Envelope | The slowly varying amplitude of the combined wave, oscillating at 
 SUM: Beats are the slow swelling and fading of loudness when two waves of slightly different frequencies combine.
 SUM: The beat frequency equals the difference of the two frequencies.
 SUM: Beats vanish when instruments are in tune.
+EV: established | Beats are the slow swelling and fading of loudness when two waves of slightly different frequencies combine.
+SRC: OpenStax, University Physics Volume 1, section 17.6 "Beats" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-6-beats
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is the beat frequency? | The difference between the two frequencies.
 Q: Why do beats disappear when two strings are in tune? | Their frequency difference is zero.
 M1#physics-u10-17-q1: Two sources at 500 Hz and 506 Hz produce: | 6 beats per second | 3 beats per second | 1006 beats | 503 beats | Difference.
@@ -605,6 +662,9 @@ T: End correction | The small extra length 0.6r per open end added to a pipe's e
 SUM: Boundary conditions specify what a wave must do at the edges of its medium.
 SUM: They determine reflection, the allowed standing-wave patterns and therefore the resonant frequencies.
 SUM: A pipe closed at one end has odd harmonics only.
+EV: established | Boundary conditions specify what a wave must do at the edges of its medium.
+SRC: OpenStax, University Physics Volume 1, section 16.6 "Standing Waves and Resonance" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What boundary condition does an open pipe end impose on displacement? | An antinode (approximately, with an end correction).
 Q: Why does a pipe closed at one end have only odd harmonics? | A node at one end and an antinode at the other fit only odd quarter-wavelengths.
 M1#physics-u10-18-q1: A string fixed at both ends supports wavelengths: | 2L/n | 4L/n odd n | L/n | 4L | Nodes at both ends.
@@ -639,6 +699,9 @@ T: Overtones | Higher modes that are not integer multiples of the fundamental.
 SUM: A bounded system can only sustain standing waves whose shapes fit its boundary conditions.
 SUM: Circular drums have non-harmonic modes, so they have less definite pitch.
 SUM: Energy levels are the resonant modes of the electron's wave.
+EV: established | A bounded system can only sustain standing waves whose shapes fit its boundary conditions.
+SRC: OpenStax, University Physics Volume 1, section 16.6 "Standing Waves and Resonance" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: Why do drums have less definite pitch than strings? | Their mode frequencies aren't integer multiples of a fundamental.
 Q: What is the spacing between longitudinal modes in a laser cavity? | c/(2L).
 M1#physics-u10-19-q1: The second harmonic of a 100 Hz fundamental string is: | 200 Hz | 150 Hz | 50 Hz | 400 Hz | 2f_{1}.
@@ -671,6 +734,9 @@ T: Avoided crossings | Coupled modes' dispersion curves repelling instead of cro
 SUM: When two wave systems are linked, energy can pass between them.
 SUM: Power transfers fully over the coupling length, then back.
 SUM: Coupling only transfers energy efficiently when the waves are phase-matched.
+EV: established | When two wave systems are linked, energy can pass between them.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume I, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/I_toc.html
 Q: What is an avoided crossing? | When coupled modes' frequencies approach, they repel and exchange character instead of crossing.
 Q: What condition maximises energy transfer between coupled waves? | Phase matching (equal propagation constants).
 M1#physics-u10-20-q1: A 3 dB fibre coupler: | Splits power equally | Doubles power | Blocks light | Reverses light | 3 dB = half.
@@ -702,6 +768,9 @@ T: Modulational instability | Uniform wave trains breaking into groups, possibly
 SUM: In nonlinear media a wave's speed depends on its amplitude, so waves steepen, break and interact.
 SUM: With dissipation, steepening forms a shock.
 SUM: Linear theory works only for small amplitudes; extreme events need nonlinear models.
+EV: established | In nonlinear media a wave's speed depends on its amplitude, so waves steepen, break and interact.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: Why do large-amplitude waves steepen? | Higher-amplitude parts travel faster and catch up with lower parts.
 Q: What does the KdV equation balance? | Nonlinear steepening against dispersion.
 M1#physics-u10-21-q1: Second-harmonic generation requires: | A nonlinear medium | A vacuum | Low intensity | Linear superposition | χ^{(2)} nonlinearity.
@@ -735,6 +804,9 @@ T: KdV soliton | The Korteweg–de Vries solitary wave; taller ones are narrower
 SUM: A soliton keeps its shape because nonlinear steepening exactly balances dispersive spreading.
 SUM: Taller solitons are narrower and faster.
 SUM: True solitons pass through each other and emerge with only a phase shift.
+EV: established | A soliton keeps its shape because nonlinear steepening exactly balances dispersive spreading.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What balance creates a soliton? | Nonlinear steepening balanced by dispersion.
 Q: What happens when two solitons collide? | They pass through each other and emerge with their shapes and speeds unchanged, apart from a phase shift.
 M1#physics-u10-22-q1: For KdV solitons, taller solitons travel: | Faster | Slower | At the same speed | Backward | Speed ∝ amplitude.
@@ -768,6 +840,10 @@ T: Solar constant | About 1360 W m^-2, the sunlight intensity above the atmosphe
 SUM: Waves carry energy at a rate set by their amplitude, frequency and medium.
 SUM: Intensity grows with the square of amplitude, so halving amplitude quarters intensity.
 SUM: Waves carry momentum too, and light exerts radiation pressure.
+EV: established | Waves carry energy at a rate set by their amplitude, frequency and medium.
+SRC: OpenStax, University Physics Volume 1, section 16.4 "Energy and Power of a Wave" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-4-energy-and-power-of-a-wave
+SRC: OpenStax, College Physics 2e, section 16.11 "Energy in Waves: Intensity" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-11-energy-in-waves-intensity
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: How does wave intensity depend on amplitude? | I ∝ A^{2}.
 Q: What radiation pressure does light exert on a perfect absorber? | I/c.
 M1#physics-u10-23-q1: Tripling a wave's amplitude increases its intensity by: | 9 | 3 | 27 | √3 | Square.
@@ -801,6 +877,10 @@ T: Poisson–Arago spot | A bright spot at the centre of a circular obstacle's s
 SUM: Every point on a wavefront acts as a source of secondary wavelets whose envelope is the new wavefront.
 SUM: It predicts reflection, refraction and, with Fresnel's addition of interference, diffraction.
 SUM: Huygens' principle is a geometric tool justified by the wave equation.
+EV: established | Every point on a wavefront acts as a source of secondary wavelets whose envelope is the new wavefront.
+SRC: OpenStax, University Physics Volume 3, section 1.6 "Huygens’s Principle" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-6-huygenss-principle
+SRC: OpenStax, College Physics 2e, section 27.2 "Huygens's Principle: Diffraction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/27-2-huygenss-principle-diffraction
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: State Huygens' principle. | Every point on a wavefront acts as a source of secondary wavelets; their envelope forms the new wavefront.
 Q: What is the Poisson–Arago spot? | A bright spot at the centre of the shadow of a circular obstacle, predicted by wave theory.
 M1#physics-u10-24-q1: Huygens–Fresnel theory explains: | Diffraction | Photoelectric effect | Radioactivity | Nuclear fission | Interference of wavelets.
@@ -838,6 +918,9 @@ T: Spectrogram | A display showing when frequencies occur in a changing signal.
 SUM: Any wave can be written as a sum of sinusoidal waves of different frequencies, amplitudes and phases.
 SUM: In a linear system each component evolves independently.
 SUM: A Fourier spectrum hides when frequencies occur; use a spectrogram for changing signals.
+EV: established | Any wave can be written as a sum of sinusoidal waves of different frequencies, amplitudes and phases.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: Why does plucking a string at its middle remove even harmonics? | Even harmonics have a node at the midpoint, so they can't be excited there.
 Q: How does Fourier decomposition help with dispersion? | Each frequency component travels at its own speed; recombining them shows how the wave changes shape.
 M1#physics-u10-25-q1: A sawtooth wave contains: | All harmonics | Only odd harmonics | Only the fundamental | No harmonics | Amplitudes 1/n for all n.

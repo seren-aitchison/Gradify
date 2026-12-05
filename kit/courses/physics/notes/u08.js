@@ -25,6 +25,10 @@ T: Gauge pressure | Absolute pressure minus atmospheric pressure.
 SUM: Density is mass per unit volume; pressure is force per unit area acting perpendicular to a surface.
 SUM: In fluids, pressure acts equally in all directions at a point.
 SUM: Pressure isn't a vector; the force on a surface is p times area, directed along the surface normal.
+EV: established | Density is mass per unit volume; pressure is force per unit area acting perpendicular to a surface.
+SRC: OpenStax, University Physics Volume 1, section 14.1 "Fluids, Density, and Pressure" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure
+SRC: OpenStax, College Physics 2e, section 11.3 "Pressure" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/11-3-pressure
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is gauge pressure? | Pressure measured relative to atmospheric pressure.
 Q: Why does pressure act in all directions in a fluid at rest? | A fluid can't sustain shear stress at rest, so the force on any small surface is normal and the same whatever its orientation.
 M1#physics-u08-01-q1: 1 bar is approximately: | 10^{5} Pa | 10^{3} Pa | 1 Pa | 10^{6} Pa | By definition.
@@ -55,6 +59,9 @@ T: Scale height | H = kBT/(mg), the height over which an isothermal atmosphere's
 SUM: In a fluid at rest pressure increases with depth because each layer supports the weight of the fluid above it.
 SUM: Every 10 m of water adds about 1 atm, whatever the shape of the container.
 SUM: Stars are held up by hydrostatic equilibrium between gravity and the outward pressure gradient.
+EV: established | In a fluid at rest pressure increases with depth because each layer supports the weight of the fluid above it.
+SRC: OpenStax, College Physics 2e, section 11.4 "Variation of Pressure with Depth in a Fluid" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/11-4-variation-of-pressure-with-depth-in-a-fluid
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: Why does pressure in a liquid not depend on the container's shape? | Pressure at a depth is set by ρgh plus surface pressure; walls supply whatever extra force balance is needed.
 Q: What is the scale height of Earth's atmosphere? | About 8 km.
 M1#physics-u08-02-q1: Pressure 20 m below a lake surface (ρ = 1000, g = 10, p_{0} = 10^{5} Pa) is: | 3 × 10^{5} Pa | 2 × 10^{5} Pa | 10^{5} Pa | 2 × 10^{4} Pa | 10^{5} + 2 × 10^{5}.
@@ -83,6 +90,9 @@ T: Hydraulic | Using a liquid to transmit pressure, multiplying force while divi
 SUM: A pressure change applied to an enclosed incompressible fluid is transmitted undiminished to every part of it.
 SUM: Hydraulic machines multiply force and divide distance, so work in equals work out ideally.
 SUM: Liquids are nearly incompressible, while air in brake lines compresses and makes brakes spongy.
+EV: established | A pressure change applied to an enclosed incompressible fluid is transmitted undiminished to every part of it.
+SRC: OpenStax, University Physics Volume 1, section 14.3 "Pascal's Principle and Hydraulics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics
+SRC: OpenStax, College Physics 2e, section 11.5 "Pascal’s Principle" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle
 Q: State Pascal's principle. | A pressure change in an enclosed fluid is transmitted equally to all parts of the fluid.
 Q: Why does air in brake lines reduce braking? | Air compresses, so pedal movement compresses gas instead of transmitting pressure.
 M1#physics-u08-03-q1: A hydraulic lift has pistons of 0.01 m^{2} and 0.5 m^{2}. To lift 10 000 N you need: | 200 N | 500 N | 10 000 N | 50 N | Ratio 50.
@@ -115,6 +125,9 @@ T: Hydrometers | Instruments that measure liquid density by how deep they float.
 SUM: A body immersed in a fluid feels an upward buoyant force equal to the weight of fluid it displaces.
 SUM: It floats or sinks depending on whether its average density is less or more than the fluid's.
 SUM: Buoyant force depends on the displaced volume, not on the object's weight or depth.
+EV: established | A body immersed in a fluid feels an upward buoyant force equal to the weight of fluid it displaces.
+SRC: OpenStax, University Physics Volume 1, section 14.4 "Archimedes’ Principle and Buoyancy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy
+SRC: OpenStax, College Physics 2e, section 11.7 "Archimedes’ Principle" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle
 Q: State Archimedes' principle. | The buoyant force equals the weight of fluid displaced.
 Q: What fraction of a floating object is submerged? | The ratio of its density to the fluid's density.
 M1#physics-u08-04-q1: A block of density 600 kg m^{-3} floats in water. Fraction submerged: | 0.6 | 0.4 | 1 | 0.06 | ρ_{obj}/ρ_{water}.
@@ -148,6 +161,9 @@ T: Metacentre | The point that must lie above a floating body's centre of gravit
 SUM: Fluids at rest can't resist shear, so every fluid statics problem reduces to pressure balance.
 SUM: The force on a submerged surface is ρg times the centroid depth times the area, acting below the centroid.
 SUM: A floating body is stable if its metacentre lies above its centre of gravity.
+EV: established | Fluids at rest can't resist shear, so every fluid statics problem reduces to pressure balance.
+SRC: OpenStax, University Physics Volume 1, section 14.1 "Fluids, Density, and Pressure" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What does a U-tube manometer measure? | A pressure difference, Δp = ρgΔh.
 Q: When is a floating ship stable? | When its metacentre is above its centre of gravity.
 M1#physics-u08-05-q1: A water barometer would need a column about: | 10 m | 76 cm | 1 m | 100 m | 13.6 × 0.76 m.
@@ -181,6 +197,9 @@ T: Steady flow | Flow in which the velocity at each point doesn't change with ti
 SUM: Flows are described by velocity fields and governed by conservation of mass, momentum and energy.
 SUM: Steady flow doesn't mean no acceleration; fluid particles can accelerate as they move to places of different velocity.
 SUM: Dimensionless numbers such as Reynolds, Mach and Froude decide which effects dominate.
+EV: established | Flows are described by velocity fields and governed by conservation of mass, momentum and energy.
+SRC: OpenStax, University Physics Volume 1, section 14.5 "Fluid Dynamics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is a streamline? | A line everywhere tangent to the flow velocity.
 Q: What is the material derivative? | The rate of change following a fluid particle: ∂/∂t + v·∇.
 M1#physics-u08-06-q1: In steady flow, streamlines: | Are the paths of fluid particles | Cross each other | Change with time | Are always straight | Steady ⇒ pathlines = streamlines.
@@ -210,6 +229,10 @@ T: Volume flow rate | Q = Av, the same everywhere in a pipe for an incompressibl
 SUM: The continuity equation expresses conservation of mass in a flow.
 SUM: For an incompressible fluid the volume flow rate is the same everywhere, so fluid speeds up where the pipe narrows.
 SUM: Halving the diameter quadruples the speed, because speed scales with the inverse of area.
+EV: established | The continuity equation expresses conservation of mass in a flow.
+SRC: OpenStax, University Physics Volume 1, section 14.5 "Fluid Dynamics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics
+SRC: OpenStax, College Physics 2e, section 12.1 "Flow Rate and Its Relation to Velocity" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/12-1-flow-rate-and-its-relation-to-velocity
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is the continuity equation for incompressible pipe flow? | A_{1}v_{1} = A_{2}v_{2}.
 Q: Why does blood slow down in capillaries? | Their total cross-sectional area is far larger than the aorta's.
 M1#physics-u08-07-q1: A pipe's diameter triples. The flow speed: | Falls to 1/9 | Falls to 1/3 | Triples | Is unchanged | v ∝ 1/d^{2}.
@@ -240,6 +263,9 @@ T: Mass flow rate | ṁ = ρAv, the mass passing per second; conserved even in c
 SUM: Mass can't be created or destroyed in a flow; it can only move.
 SUM: For a fixed control volume, the rate of accumulation equals what flows in minus what flows out.
 SUM: For compressible flows, volume flow rate isn't conserved; mass flow rate is.
+EV: established | Mass can't be created or destroyed in a flow; it can only move.
+SRC: OpenStax, University Physics Volume 1, section 14.5 "Fluid Dynamics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is mass flow rate? | ṁ = ρAv, the mass passing a cross-section per second.
 Q: Why is the integral form of mass conservation useful? | It works for any control volume, including unsteady flows with accumulation.
 M1#physics-u08-08-q1: Air enters a duct at 2 kg s^{-1} and leaves at 1.5 kg s^{-1}. The mass inside: | Increases at 0.5 kg s^{-1} | Decreases | Stays constant | Can't be determined | Accumulation = in − out.
@@ -270,6 +296,10 @@ T: Venturi meter | A device that measures the pressure difference across a const
 SUM: Along a streamline in steady, incompressible, frictionless flow, p + ½ρv^2 + ρgh is constant.
 SUM: Where fluid speeds up, its pressure falls.
 SUM: The equal transit time explanation of lift is wrong; lift comes from the wing turning the flow downward.
+EV: established | Along a streamline in steady, incompressible, frictionless flow, p + ½ρv^2 + ρgh is constant.
+SRC: OpenStax, University Physics Volume 1, section 14.6 "Bernoulli’s Equation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation
+SRC: OpenStax, College Physics 2e, section 12.2 "Bernoulli’s Equation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/12-2-bernoullis-equation
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: State Bernoulli's equation. | p + ½ρv^{2} + ρgh is constant along a streamline (steady, incompressible, inviscid flow).
 Q: How does a Pitot tube measure airspeed? | From the difference between stagnation and static pressure, ½ρv^{2}.
 M1#physics-u08-09-q1: Water leaves a hole 5 m below the surface at (g = 9.8): | 9.9 m s^{-1} | 5 m s^{-1} | 49 m s^{-1} | 98 m s^{-1} | √(2 × 9.8 × 5).
@@ -302,6 +332,10 @@ T: Shear-thinning | Flowing more easily when stirred, as ketchup, paint and bloo
 SUM: Viscosity is a fluid's internal friction, its resistance to layers sliding past each other.
 SUM: Liquids get less viscous when heated; gases get more viscous.
 SUM: Viscosity isn't density: olive oil is more viscous than water but less dense.
+EV: established | Viscosity is a fluid's internal friction, its resistance to layers sliding past each other.
+SRC: OpenStax, University Physics Volume 1, section 14.7 "Viscosity and Turbulence" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence
+SRC: OpenStax, College Physics 2e, section 12.4 "Viscosity and Laminar Flow; Poiseuille’s Law" | secondary | 2022
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: Define dynamic viscosity. | The ratio of shear stress to velocity gradient in a Newtonian fluid.
 Q: How does gas viscosity change with temperature? | It increases (faster molecules transfer more momentum between layers).
 M1#physics-u08-10-q1: Ketchup flowing more easily when shaken is: | Shear-thinning | Shear-thickening | Newtonian | Inviscid | Viscosity falls with shear rate.
@@ -334,6 +368,10 @@ T: Eddies | Swirls in turbulent flow; energy cascades from large eddies to small
 SUM: In laminar flow fluid moves in smooth parallel layers; in turbulent flow it churns in irregular eddies.
 SUM: Which occurs depends on the balance between inertia and viscosity, measured by the Reynolds number.
 SUM: Turbulence is a deterministic but chaotic regime, not random noise added to laminar flow.
+EV: established | In laminar flow fluid moves in smooth parallel layers; in turbulent flow it churns in irregular eddies.
+SRC: OpenStax, College Physics 2e, section 12.5 "The Onset of Turbulence" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/12-5-the-onset-of-turbulence
+SRC: OpenStax, University Physics Volume 1, section 14.7 "Viscosity and Turbulence" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What distinguishes laminar from turbulent flow? | Laminar flow moves in smooth layers; turbulent flow has chaotic eddies and strong mixing.
 Q: What is the energy cascade in turbulence? | Energy passes from large eddies to ever smaller ones until viscosity dissipates it as heat.
 M1#physics-u08-11-q1: Flow in a pipe at Re = 500 is most likely: | Laminar | Turbulent | Supersonic | Inviscid | Below ~2000.
@@ -364,6 +402,9 @@ T: Scallop theorem | Purcell's result that at low Re, reciprocal motions produce
 SUM: The Reynolds number is the ratio of inertial to viscous forces in a flow.
 SUM: It predicts whether flow is laminar or turbulent, and flows with the same Re and shape behave the same way.
 SUM: Re depends on the chosen length scale, so quote which L you used.
+EV: established | The Reynolds number is the ratio of inertial to viscous forces in a flow.
+SRC: OpenStax, College Physics 2e, section 12.5 "The Onset of Turbulence" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/12-5-the-onset-of-turbulence
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What does the Reynolds number compare? | Inertial forces to viscous forces.
 Q: Why can't bacteria coast? | At Re ~ 10^{-5}, viscous forces dominate completely and stop them almost instantly.
 M1#physics-u08-12-q1: Increasing pipe diameter at the same speed makes Re: | Larger | Smaller | Unchanged | Zero | Re ∝ L.
@@ -394,6 +435,9 @@ T: Hydraulic resistance | R_flow = 8ηL/(πR^4), with Δp = QR_flow, like Ohm's 
 SUM: Poiseuille flow is steady laminar flow through a pipe with a parabolic velocity profile.
 SUM: The flow rate depends on the fourth power of the radius, which is why narrowed arteries matter so much.
 SUM: Poiseuille's law only holds for laminar, fully developed flow of a Newtonian fluid.
+EV: established | Poiseuille flow is steady laminar flow through a pipe with a parabolic velocity profile.
+SRC: OpenStax, College Physics 2e, section 12.4 "Viscosity and Laminar Flow; Poiseuille’s Law" | secondary | 2022
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: How does flow rate depend on pipe radius in laminar flow? | Q ∝ R^{4}.
 Q: What is the velocity profile in Poiseuille flow? | Parabolic, maximum at the centre, zero at the wall.
 M1#physics-u08-13-q1: Halving a pipe's radius (same Δp) changes Q by: | ×1/16 | ×1/2 | ×1/4 | ×1/8 | R^{4}.
@@ -429,6 +473,9 @@ T: Stall | Loss of lift when the angle of attack is so large that the flow separ
 SUM: A body moving through a fluid feels drag opposing the relative motion and lift perpendicular to it.
 SUM: Both come from pressure differences around the body and from viscous shear on its surface.
 SUM: A wing turns air downward and, by Newton's third law, the air pushes the wing up.
+EV: established | A body moving through a fluid feels drag opposing the relative motion and lift perpendicular to it.
+SRC: OpenStax, College Physics 2e, section 12.6 "Motion of an Object in a Viscous Fluid" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/12-6-motion-of-an-object-in-a-viscous-fluid
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What are the main types of drag? | Form (pressure) drag, skin friction, induced drag and wave drag.
 Q: What causes a wing to stall? | At high angle of attack the boundary layer separates, so lift falls and drag rises.
 M1#physics-u08-14-q1: Doubling airspeed multiplies lift (same C_{L}) by: | 4 | 2 | √2 | 8 | ∝ v^{2}.
@@ -458,6 +505,9 @@ T: Separation | The flow lifting off a surface where slow fluid near the wall re
 SUM: At a solid surface a real fluid sticks, so a thin boundary layer forms in which velocity rises from zero.
 SUM: Prandtl's insight that viscosity matters only in this layer made aerodynamics calculable.
 SUM: Separation creates wakes and form drag; turbulent layers resist separation better.
+EV: established | At a solid surface a real fluid sticks, so a thin boundary layer forms in which velocity rises from zero.
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
+SRC: Bergman T.L., Lavine A.S., Incropera F.P. and DeWitt D.P., Fundamentals of Heat and Mass Transfer, 7th edition, Wiley | secondary | 2011
 Q: What is the no-slip condition? | A viscous fluid in contact with a solid surface moves with the surface (zero relative velocity).
 Q: What causes boundary-layer separation? | An adverse pressure gradient slows near-wall fluid until it reverses.
 M1#physics-u08-15-q1: Outside the boundary layer, the flow can often be treated as: | Inviscid | Highly viscous | Stationary | Supersonic | Prandtl's division.
@@ -490,6 +540,9 @@ T: Marangoni effect | Flow from low to high surface tension, as in tears of wine
 SUM: Molecules at a liquid's surface are pulled inward, so the surface behaves like a stretched membrane.
 SUM: The excess pressure inside a droplet is 2γ/R, and 4γ/R for a soap bubble with two surfaces.
 SUM: Small bubbles have higher internal pressure than large ones.
+EV: established | Molecules at a liquid's surface are pulled inward, so the surface behaves like a stretched membrane.
+SRC: OpenStax, College Physics 2e, section 11.8 "Cohesion and Adhesion in Liquids: Surface Tension and Capillary Action" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: Why are small droplets spherical? | Surface tension minimises surface area, and a sphere has the least area for its volume.
 Q: What is the excess pressure inside a soap bubble? | 4γ/R.
 M1#physics-u08-16-q1: Adding soap to water: | Lowers its surface tension | Raises it | Has no effect | Makes it zero | Surfactants accumulate at the surface.
@@ -521,6 +574,9 @@ T: Hydrophobic | Describing surfaces such as lotus leaves where θ > 150°, so w
 SUM: Capillary action is the rise or fall of a liquid in a narrow tube from adhesion, cohesion and surface tension.
 SUM: Jurin's law gives h = 2γ cos θ/(ρgr), so narrower tubes give higher rise.
 SUM: Capillarity alone raises water only centimetres in xylem; tall trees rely on transpiration.
+EV: established | Capillary action is the rise or fall of a liquid in a narrow tube from adhesion, cohesion and surface tension.
+SRC: OpenStax, College Physics 2e, section 11.8 "Cohesion and Adhesion in Liquids: Surface Tension and Capillary Action" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: State Jurin's law. | h = 2γ cos θ/(ρgr).
 Q: Why does mercury fall in a glass capillary? | Its contact angle exceeds 90° (it doesn't wet glass).
 M1#physics-u08-17-q1: Halving a capillary tube's radius makes the rise: | Twice as high | Half as high | Four times higher | Unchanged | h ∝ 1/r.
@@ -555,6 +611,9 @@ T: Water hammer | A pressure wave Δp = ρcΔv created by shutting a valve sudde
 SUM: Liquids barely change volume under pressure; gases compress easily.
 SUM: Gas flows slower than about 0.3 of the speed of sound can be treated as incompressible.
 SUM: Incompressible doesn't mean absolutely rigid: sound still travels through it at a finite speed.
+EV: established | Liquids barely change volume under pressure; gases compress easily.
+SRC: OpenStax, University Physics Volume 1, section 14.1 "Fluids, Density, and Pressure" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: When can a gas flow be treated as incompressible? | When the Mach number is below about 0.3.
 Q: What is water hammer? | A pressure surge when flow in a pipe is stopped suddenly, Δp = ρcΔv.
 M1#physics-u08-18-q1: An aircraft at Mach 0.85 is in which regime? | Transonic | Incompressible | Hypersonic | Supersonic | Local supersonic regions form on the wing.
@@ -588,6 +647,9 @@ T: Stokes flow | The linear, reversible flow at low Re found by dropping the ine
 SUM: The Navier–Stokes equations are Newton's second law for a viscous fluid.
 SUM: The nonlinear (v·∇)v term is the source of turbulence and of the equations' difficulty.
 SUM: Navier–Stokes assumes a continuum and breaks down in very rarefied gases.
+EV: established | The Navier–Stokes equations are Newton's second law for a viscous fluid.
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume II, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/II_toc.html
 Q: What does the (v·∇)v term represent? | Convective (inertial) acceleration, the nonlinear term responsible for turbulence.
 Q: What is the Navier–Stokes Millennium problem? | To prove or disprove that smooth solutions of the 3D equations always exist for smooth initial conditions.
 M1#physics-u08-19-q1: The Navier–Stokes equations express conservation of: | Momentum | Charge | Entropy | Energy only | Newton's second law for fluids.
@@ -617,6 +679,9 @@ T: D'Alembert's paradox | Steady potential flow around any body gives zero drag,
 SUM: The Euler equations describe an inviscid fluid: Navier–Stokes without viscosity.
 SUM: Integrating along a streamline in steady flow gives Bernoulli's equation.
 SUM: Inviscid models predict lift reasonably but fail completely for drag, because of the boundary layer.
+EV: established | The Euler equations describe an inviscid fluid: Navier–Stokes without viscosity.
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume II, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/II_toc.html
 Q: What is d'Alembert's paradox? | Inviscid, irrotational flow predicts zero drag on any body, contradicting observation.
 Q: What equation does the velocity potential satisfy in incompressible potential flow? | Laplace's equation, ∇^{2}φ = 0.
 M1#physics-u08-20-q1: The Euler equations neglect: | Viscosity | Pressure | Inertia | Gravity | They're the inviscid limit.
@@ -649,6 +714,9 @@ T: Free vortex | A vortex with v = Γ/(2πr), irrotational everywhere except its
 SUM: Vorticity measures local spinning of a fluid; circulation measures the total rotation around a loop.
 SUM: In an inviscid, barotropic fluid, circulation round a loop moving with the fluid stays constant.
 SUM: A fluid moving in circles needn't have vorticity, and shear flow has vorticity.
+EV: established | Vorticity measures local spinning of a fluid; circulation measures the total rotation around a loop.
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume II, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/II_toc.html
 Q: What is vorticity? | The curl of the velocity field, measuring local rotation of fluid elements.
 Q: What does Kelvin's circulation theorem state? | In an ideal barotropic fluid, circulation around a material loop is conserved.
 M1#physics-u08-21-q1: Lift on a wing is related to: | Circulation around it (Kutta–Joukowski) | Its vorticity being zero | Its weight | Viscosity alone | L′ = ρvΓ.
@@ -678,6 +746,9 @@ T: Linear stability analysis | Adding a small perturbation, linearising the equa
 SUM: A steady flow is unstable if small disturbances grow instead of dying out.
 SUM: Instabilities create waves, vortices, convection cells and eventually turbulence.
 SUM: Linear theory predicts the onset of an instability, not the final state.
+EV: established | A steady flow is unstable if small disturbances grow instead of dying out.
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What causes Kelvin–Helmholtz instability? | Velocity shear across an interface between fluid layers.
 Q: What is Rayleigh–Taylor instability? | The instability of a dense fluid above a lighter one in a gravitational field (or accelerating frame).
 M1#physics-u08-22-q1: Convection cells in a pan of heated oil come from: | Rayleigh–Bénard instability | Kelvin–Helmholtz | Plateau–Rayleigh | Taylor–Couette | Heating from below.
@@ -709,6 +780,9 @@ T: Rankine–Hugoniot relations | Relations linking the states either side of a 
 SUM: When a disturbance moves faster than sound, pressure waves pile up into a shock.
 SUM: Flow behind a normal shock is subsonic and entropy increases across a shock.
 SUM: A sonic boom is dragged continuously along the ground for as long as the plane flies supersonically.
+EV: established | When a disturbance moves faster than sound, pressure waves pile up into a shock.
+SRC: OpenStax, University Physics Volume 1, section 17.8 "Shock Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-8-shock-waves
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is the Mach angle? | The half-angle of the shock cone: sin μ = 1/Ma.
 Q: What happens to entropy across a shock? | It increases: shocks are irreversible.
 M1#physics-u08-23-q1: Behind a normal shock, flow is: | Subsonic | Supersonic | Stationary | At Mach 1 exactly | A normal shock decelerates flow to subsonic.
@@ -741,6 +815,9 @@ T: Closure problem | Averaging Navier–Stokes produces Reynolds stresses, new u
 SUM: Turbulence spans a huge range of scales, so simulating every eddy is usually impossible.
 SUM: Turbulence models represent the effect of unresolved eddies, trading accuracy for computational cost.
 SUM: Every model is an approximation that closes the system; none is universal.
+EV: established | Turbulence spans a huge range of scales, so simulating every eddy is usually impossible.
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is Kolmogorov's −5/3 law? | In the inertial range, turbulent kinetic energy per wavenumber scales as k^{−5/3}.
 Q: What is the turbulence closure problem? | Averaging Navier–Stokes creates unknown Reynolds stresses that must be modelled.
 M1#physics-u08-24-q1: Which approach resolves all scales of turbulence? | DNS | RANS | LES | k–ε model | Direct numerical simulation.
@@ -774,6 +851,9 @@ T: Numerical diffusion | Smearing of sharp features by the numerical scheme.
 SUM: Computational fluid dynamics solves the equations of fluid flow numerically.
 SUM: Its results are only as good as the mesh, models and validation behind them.
 SUM: Without verification and validation, a converged simulation can be precisely wrong.
+EV: established | Computational fluid dynamics solves the equations of fluid flow numerically.
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What is the CFL condition? | For explicit schemes, information mustn't travel more than one cell per time step: vΔt/Δx ≤ 1.
 Q: What is a mesh-independence study? | Refining the mesh until results stop changing significantly.
 M1#physics-u08-25-q1: The most common CFD discretisation in industry is: | Finite volume | Analytical solution | Monte Carlo | Lattice gauge | It conserves fluxes cell by cell.

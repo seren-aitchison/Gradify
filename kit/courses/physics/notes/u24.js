@@ -26,6 +26,10 @@ T: Leptons | The electron, muon, tau and their neutrinos.
 SUM: In the Standard Model, matter is built from 12 fermions and forces are carried by bosons.
 SUM: Everything around us uses only up and down quarks and electrons.
 SUM: Fundamental is provisional: protons were once thought fundamental.
+EV: established | Matter is built from 12 fermions (six quarks and six leptons)
+SRC: OpenStax, University Physics Volume 3, section 11.1 "Introduction to Particle Physics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics
+SRC: OpenStax, University Physics Volume 3, section 11.5 "The Standard Model" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What are the fundamental fermions of the Standard Model? | Six quarks and six leptons.
 Q: How do we know electrons are point-like? | Scattering experiments show no structure down to ~10^{-19} m.
 M1#physics-u24-01-q1: Which is not fundamental? | Proton | Electron | Up quark | Photon | uud bound state.
@@ -57,6 +61,10 @@ T: Neutrinos | Leptons with tiny masses that interact only weakly.
 SUM: Quarks feel the strong force and are confined; leptons don't feel it and can exist freely.
 SUM: Both come in three generations of increasing mass.
 SUM: Most of the proton's mass comes from gluon field energy and quark kinetic energy, not quark masses.
+EV: established | Quarks are always confined inside hadrons; leptons can exist freely
+SRC: OpenStax, University Physics Volume 3, section 11.3 "Quarks" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-3-quarks
+SRC: OpenStax, College Physics 2e, section 33.5 "Quarks: Is That All There Is?" | secondary | 2022
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What charges do quarks carry? | +⅔e for up-type, −⅓e for down-type.
 Q: Why does the top quark not form hadrons? | It decays faster than the time needed to hadronise.
 M1#physics-u24-02-q1: The muon is: | A heavier cousin of the electron | A quark | A boson | Stable | Second-generation lepton.
@@ -89,6 +97,9 @@ T: Spin–statistics theorem | A theorem of relativistic quantum field theory fo
 SUM: Fermions have half-integer spin and obey exclusion; bosons have integer spin and can share states.
 SUM: Matter particles are fermions and force carriers are bosons.
 SUM: Being a boson isn't the same as being a force carrier.
+EV: established | Fermions have half-integer spin and obey Pauli exclusion; bosons have integer spin
+SRC: OpenStax, University Physics Volume 3, section 11.1 "Introduction to Particle Physics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What spin do the Standard Model's force carriers have? | Spin 1 (the Higgs is spin 0).
 Q: Why is gravity always attractive in particle terms? | It's mediated by a spin-2 field, and even-spin exchanges between like sources attract.
 M1#physics-u24-03-q1: The Higgs boson has spin: | 0 | ½ | 1 | 2 | Scalar.
@@ -123,6 +134,10 @@ T: Electroweak | The unified electromagnetic and weak interaction, confirmed by 
 SUM: All known physics arises from gravity, electromagnetism, the weak force and the strong force.
 SUM: The weak force seems weak at low energy because its carriers are heavy.
 SUM: Extrapolated couplings nearly meet around 10^{15}–10^{16} GeV.
+EV: established | All known physics arises from four interactions: gravity, electromagnetism, the weak force and the strong force
+SRC: OpenStax, College Physics 2e, section 33.2 "The Four Basic Forces" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-2-the-four-basic-forces
+SRC: OpenStax, University Physics Volume 3, section 11.5 "The Standard Model" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: Which interaction has the longest range and weakest strength? | Gravity.
 Q: Why is the weak force short-ranged? | Its carriers, the W and Z bosons, are very massive.
 M1#physics-u24-04-q1: Which forces were unified in electroweak theory? | Electromagnetic and weak | Strong and weak | Gravity and electromagnetism | Strong and gravity | Glashow–Weinberg–Salam.
@@ -155,6 +170,9 @@ T: Anomalous magnetic moment | The deviation of g from 2, predicted by QED to be
 SUM: The electromagnetic interaction acts between charged particles by photon exchange.
 SUM: The massless photon gives infinite range and a 1/r^{2} force.
 SUM: QED's prediction of the electron's magnetic moment is the most precisely tested prediction in science.
+EV: established | The electromagnetic interaction acts between charged particles through the exchange of photons
+SRC: OpenStax, College Physics 2e, section 33.2 "The Four Basic Forces" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-2-the-four-basic-forces
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What particle mediates electromagnetism? | The photon.
 Q: Why is π^{0} → γγ an electromagnetic decay? | It produces photons and conserves the quantum numbers that the weak force would violate; it's fast (~10^{-17} s).
 M1#physics-u24-05-q1: Which particle doesn't feel electromagnetism? | Neutrino | Electron | Up quark | W boson | Neutral.
@@ -187,6 +205,10 @@ T: CKM matrix | The matrix describing quark weak eigenstates as mixtures of mass
 SUM: The weak interaction changes one type of quark or lepton into another, causing beta decay.
 SUM: It is the only force that violates parity, and only left-handed neutrinos participate.
 SUM: Quark mixing allows decays between generations, suppressed by small mixing angles.
+EV: established | The weak interaction is carried by the massive W and Z bosons
+SRC: OpenStax, College Physics 2e, section 33.2 "The Four Basic Forces" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-2-the-four-basic-forces
+SRC: OpenStax, University Physics Volume 3, section 11.5 "The Standard Model" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What did Wu's experiment show? | The weak interaction violates parity symmetry.
 Q: What's the difference between charged and neutral currents? | Charged currents (W) change particle charge and flavour; neutral currents (Z) don't.
 M1#physics-u24-06-q1: The W boson mass is about: | 80 GeV | 0.5 MeV | 1 TeV | 125 GeV | M_{W} ≈ 80.4 GeV.
@@ -218,6 +240,10 @@ T: Quark–gluon plasma | A state at about 2 × 10^{12} K where hadrons melt, be
 SUM: The strong interaction binds quarks into hadrons through gluons carrying colour charge.
 SUM: Gluons interact with each other, giving confinement at long distances and asymptotic freedom at short ones.
 SUM: The nuclear force between nucleons is a residual effect of the strong force.
+EV: established | The strong interaction is carried by gluons, which themselves carry colour charge
+SRC: OpenStax, College Physics 2e, section 33.2 "The Four Basic Forces" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-2-the-four-basic-forces
+SRC: OpenStax, University Physics Volume 3, section 11.3 "Quarks" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-3-quarks
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What is confinement? | Quarks and gluons can't be isolated; they're always bound in colour-neutral hadrons.
 Q: What is asymptotic freedom? | The strong coupling becomes weak at high energies (short distances).
 M1#physics-u24-07-q1: Gluons differ from photons because they: | Carry colour charge and interact with each other | Are massive | Have spin 2 | Are fermions | Non-abelian.
@@ -250,6 +276,10 @@ T: Graviton | The hypothetical massless spin-2 carrier of gravity.
 SUM: Gravity is negligible in particle reactions but dominates on large scales because it is always attractive.
 SUM: It couples to energy–momentum, so everything gravitates, including light.
 SUM: There is no accepted quantum theory of gravity, and it isn't part of the Standard Model.
+EV: established | Gravity is the weakest fundamental interaction but dominates on large scales
+SRC: OpenStax, College Physics 2e, section 33.2 "The Four Basic Forces" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-2-the-four-basic-forces
+SRC: OpenStax, College Physics 2e, section 34.2 "General Relativity and Quantum Gravity" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-2-general-relativity-and-quantum-gravity
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What is the Planck energy? | About 10^{19} GeV, where quantum gravity effects should become important.
 Q: Why does gravity dominate astronomy despite being weakest? | It's always attractive and can't be screened, while matter is electrically neutral overall.
 M1#physics-u24-08-q1: The hypothetical graviton has spin: | 2 | 1 | 0 | ½ | Tensor field.
@@ -281,6 +311,10 @@ T: Hierarchy problem | The puzzle of why the Higgs is so light.
 SUM: The Standard Model is the quantum field theory of all known particles and three of the four forces.
 SUM: It predicted the W, Z, top quark and Higgs, and has passed every collider test.
 SUM: It leaves out gravity, dark matter, dark energy and the matter–antimatter asymmetry.
+EV: established | The Standard Model has passed every collider test
+SRC: OpenStax, University Physics Volume 3, section 11.5 "The Standard Model" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: What is the Standard Model's gauge group? | SU(3) × SU(2) × U(1).
 Q: Name three things the Standard Model doesn't explain. | Gravity, dark matter, matter–antimatter asymmetry (also dark energy, neutrino masses, the hierarchy problem).
 M1#physics-u24-09-q1: Which particle was the last Standard Model particle discovered? | Higgs boson | Top quark | Tau neutrino | W boson | 2012.
@@ -313,6 +347,9 @@ T: Flavour puzzle | The unexplained pattern of Yukawa couplings that sets the pa
 SUM: Quarks and leptons come in three generations; only the first makes ordinary matter.
 SUM: LEP's Z decay width allows exactly three light neutrino types.
 SUM: Three generations are the minimum needed for CP violation in the quark sector.
+EV: established | Quarks and leptons come in three generations
+SRC: OpenStax, University Physics Volume 3, section 11.5 "The Standard Model" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: How was the number of light neutrino types measured? | From the Z boson's decay width at LEP.
 Q: Why are three generations needed for CP violation in the Standard Model? | A complex phase in the CKM mixing matrix requires at least three generations.
 M1#physics-u24-10-q1: The second-generation charged lepton is the: | Muon | Tau | Electron | Charm | μ.
@@ -346,6 +383,10 @@ T: R ratio | σ(e^{+}e^{−} → hadrons)/σ(e^{+}e^{−} → μ^{+}μ^{−}), t
 SUM: Quarks come in six flavours and three colours.
 SUM: Flavour is changed only by the weak force, and every observed particle is colour-neutral.
 SUM: The Δ^{++} needs colour to avoid violating Pauli exclusion.
+EV: established | Quarks come in six flavours and three colours
+SRC: OpenStax, University Physics Volume 3, section 11.3 "Quarks" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-3-quarks
+SRC: OpenStax, College Physics 2e, section 33.5 "Quarks: Is That All There Is?" | secondary | 2022
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What evidence supports quark colour? | The Δ^{++} spin–statistics puzzle and the R ratio in e^{+}e^{−} annihilation.
 Q: Which interactions can change quark flavour? | Only the weak interaction.
 M1#physics-u24-11-q1: How many quark flavours are there? | 6 | 3 | 8 | 12 | u, d, s, c, b, t.
@@ -378,6 +419,10 @@ T: Mesons | Hadrons of a quark and an antiquark, such as pions and kaons, all un
 SUM: Hadrons are composite particles of quarks held by gluons.
 SUM: The proton is the lightest baryon, so baryon number conservation keeps it stable.
 SUM: Tetraquarks and pentaquarks have been confirmed at LHCb.
+EV: established | Baryons contain three quarks; mesons contain a quark and an antiquark
+SRC: OpenStax, University Physics Volume 3, section 11.3 "Quarks" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-3-quarks
+SRC: OpenStax, College Physics 2e, section 33.4 "Particles, Patterns, and Conservation Laws" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-4-particles-patterns-and-conservation-laws
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What's the difference between baryons and mesons? | Baryons are three quarks; mesons are a quark and an antiquark.
 Q: Why is the proton stable? | It's the lightest baryon, and baryon number is conserved.
 M1#physics-u24-12-q1: π^{+} is made of: | ud̄ | uud | ūd | uu | Charge +1.
@@ -411,6 +456,10 @@ T: Baryon asymmetry | The universe's lack of primordial antimatter.
 SUM: Every particle has an antiparticle with the same mass and opposite charges.
 SUM: Dirac predicted antimatter and Anderson found the positron in cosmic rays.
 SUM: Antimatter has positive mass and falls downward in gravity.
+EV: established | Every particle has an antiparticle with the same mass and opposite charges
+SRC: OpenStax, University Physics Volume 3, section 11.1 "Introduction to Particle Physics" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics
+SRC: OpenStax, College Physics 2e, section 33.3 "Accelerators Create Matter from Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-3-accelerators-create-matter-from-energy
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: Who discovered the positron? | Carl Anderson (1932), in cosmic rays.
 Q: What do PET scanners detect? | Pairs of 511 keV photons from positron–electron annihilation.
 M1#physics-u24-13-q1: An antiproton has charge: | −e | +e | 0 | −2e | Opposite of proton.
@@ -445,6 +494,10 @@ T: Branching ratio | Partial width/total width for one decay mode.
 SUM: Decay rates are set by the interaction involved and the energy available.
 SUM: Time dilation extends lab-frame lifetimes, so cosmic-ray muons reach the ground.
 SUM: Tabulated lifetimes are in the particle's rest frame.
+EV: established | Unstable particles decay into lighter ones at rates set by the interaction involved
+SRC: OpenStax, University Physics Volume 3, section 11.2 "Particle Conservation Laws" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-2-particle-conservation-laws
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: How is decay width related to lifetime? | Γ = ħ/τ.
 Q: Why do cosmic-ray muons reach the ground? | Relativistic time dilation extends their lifetime in Earth's frame.
 M1#physics-u24-14-q1: A particle with width 100 MeV decays via: | The strong interaction | Weak | EM | Gravity | τ ~ 10^{-23} s.
@@ -478,6 +531,10 @@ T: Strangeness | A flavour quantum number conserved in strong and EM interaction
 SUM: Energy, momentum, charge, baryon and lepton number are always conserved.
 SUM: Strangeness and parity are conserved by strong and EM but violated by weak interactions.
 SUM: Conservation laws say what's possible, not how likely.
+EV: established | Particle reactions conserve energy, momentum, charge, baryon and lepton number
+SRC: OpenStax, University Physics Volume 3, section 11.2 "Particle Conservation Laws" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-2-particle-conservation-laws
+SRC: OpenStax, College Physics 2e, section 33.4 "Particles, Patterns, and Conservation Laws" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-4-particles-patterns-and-conservation-laws
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: Which quantities are conserved in all known interactions? | Energy, momentum, angular momentum, charge, baryon number, lepton number, CPT.
 Q: Which interaction violates strangeness? | The weak interaction.
 M1#physics-u24-15-q1: Which decay is forbidden? | p → e^{+} + γ | n → p + e^{−} + ν̄_{e} | π^{0} → γγ | μ^{−} → e^{−} + ν̄_{e} + ν_{μ} | Violates B and L.
@@ -513,6 +570,10 @@ T: Virtual particles | Internal lines, off-shell terms in a calculation, not lit
 SUM: Feynman diagrams stand for precise terms in quantum field theory calculations.
 SUM: Loops are higher-order corrections such as the Lamb shift and g − 2.
 SUM: Higher orders are small in QED but not in low-energy QCD.
+EV: established | Feynman diagrams stand for precise mathematical terms in quantum field theory calculations
+SRC: OpenStax, College Physics 2e, section 33.2 "The Four Basic Forces" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-2-the-four-basic-forces
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What does each vertex in a QED Feynman diagram contribute? | A factor of the coupling, e (√α), in the amplitude.
 Q: What do loop diagrams represent? | Higher-order quantum corrections.
 M1#physics-u24-16-q1: An arrow pointing backwards in time on a fermion line means: | An antiparticle | A virtual particle | A photon | An error | Feynman–Stückelberg.
@@ -545,6 +606,9 @@ T: Vacuum polarisation | Screening of charge by virtual electron–positron pair
 SUM: QED is the quantum field theory of electrons, positrons and photons.
 SUM: It is the most precisely tested theory in physics.
 SUM: The coupling α grows slowly with energy because of vacuum polarisation.
+EV: established | QED is the most precisely tested theory in physics
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What is renormalisation? | A procedure that absorbs infinities by expressing predictions in terms of measured physical quantities.
 Q: What is the Schwinger term? | α/2π, the first QED correction to the electron's magnetic moment.
 M1#physics-u24-17-q1: QED's gauge symmetry group is: | U(1) | SU(2) | SU(3) | SO(3) | Abelian.
@@ -580,6 +644,10 @@ T: Flux tube | The gluon field between separating quarks, whose energy rises lin
 SUM: QCD is the theory of quarks and gluons, with asymptotic freedom and confinement.
 SUM: Most of the visible mass of the universe is QCD binding energy.
 SUM: A rigorous proof of confinement remains an open problem.
+EV: established | Quantum chromodynamics is the theory of the strong interaction between quarks and gluons
+SRC: OpenStax, University Physics Volume 3, section 11.3 "Quarks" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-3-quarks
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: Where does most of the proton's mass come from? | Gluon field energy and quark kinetic energy, not the quarks' rest masses.
 Q: What is lattice QCD? | Numerical calculation of QCD on a discrete spacetime lattice.
 M1#physics-u24-18-q1: QCD's coupling is large at: | Low energies | High energies | All energies | Never | Confinement scale.
@@ -614,6 +682,10 @@ T: Neutral currents | Weak processes via Z exchange, discovered by Gargamelle in
 SUM: Electroweak theory unifies electromagnetism and the weak force, broken at low energies by the Higgs field.
 SUM: It predicted the W and Z bosons, found at CERN in 1983.
 SUM: Symmetry breaking separates the two forces at everyday energies.
+EV: established | Electroweak theory unifies electromagnetism and the weak force
+SRC: OpenStax, College Physics 2e, section 33.6 "GUTs: The Unification of Forces" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-6-guts-the-unification-of-forces
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What did electroweak theory predict that was found in 1983? | The W and Z bosons.
 Q: What is the weak mixing angle? | The parameter describing how the neutral gauge fields mix into the photon and Z.
 M1#physics-u24-19-q1: The Z boson mass is about: | 91 GeV | 80 GeV | 125 GeV | 173 GeV | 91.19 GeV.
@@ -645,6 +717,10 @@ T: Yukawa couplings | Couplings y_{f} giving fermion masses m_{f} = y_{f}v/√2.
 SUM: A field filling space with a nonzero value makes particles interacting with it massive.
 SUM: Three components become the longitudinal polarisations of W^{±} and Z; the fourth is the Higgs boson.
 SUM: The mechanism doesn't explain the masses' values, which are set by unexplained couplings.
+EV: established | The Higgs mechanism explains how the W and Z bosons acquire mass without breaking the gauge symmetry
+SRC: OpenStax, University Physics Volume 3, section 11.5 "The Standard Model" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What does the Higgs field's vacuum value do? | Breaks electroweak symmetry, giving masses to W, Z and fermions.
 Q: Does the Higgs give protons most of their mass? | No; most comes from QCD binding energy.
 M1#physics-u24-20-q1: The Higgs field's vacuum expectation value is about: | 246 GeV | 125 GeV | 1 TeV | 91 GeV | v.
@@ -676,6 +752,10 @@ T: Gluon fusion | The dominant Higgs production process, via a top-quark loop.
 SUM: The Higgs boson, discovered by ATLAS and CMS in 2012 at about 125 GeV, completed the Standard Model.
 SUM: Its couplings are proportional to particle masses.
 SUM: Its self-coupling, which determines vacuum stability, hasn't yet been measured.
+EV: established | The Higgs boson was discovered in 2012 by ATLAS and CMS at the LHC
+SRC: OpenStax, University Physics Volume 3, section 11.5 "The Standard Model" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: When and where was the Higgs boson discovered? | 2012, by ATLAS and CMS at CERN's LHC.
 Q: What determines how strongly the Higgs couples to a particle? | The particle's mass.
 M1#physics-u24-21-q1: The Higgs boson mass is about: | 125 GeV | 91 GeV | 1 TeV | 0.5 MeV | 125.2 GeV.
@@ -711,6 +791,9 @@ T: Solar neutrino problem | Only about a third of expected ν_{e} were detected,
 SUM: Neutrinos change flavour as they travel, proving they have mass.
 SUM: Oscillations depend on mass differences, not absolute masses.
 SUM: DUNE and Hyper-Kamiokande aim to measure CP violation in neutrinos.
+EV: established | Neutrino oscillations prove neutrinos have mass
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: Why do neutrino oscillations prove neutrinos have mass? | Oscillation requires different mass states evolving with different phases.
 Q: How was the solar neutrino problem solved? | SNO measured all flavours, showing electron neutrinos had changed flavour.
 M1#physics-u24-22-q1: Oscillation probability depends on: | Δm^{2}L/E and mixing angles | Absolute neutrino mass | Electric charge | Temperature | Phase difference.
@@ -745,6 +828,9 @@ T: CPT | A symmetry that is preserved, so particles and antiparticles have equal
 SUM: The weak interaction slightly violates CP, making matter and antimatter behave differently.
 SUM: A complex phase in the CKM matrix, needing three generations, gives Standard Model CP violation.
 SUM: It is far too small to explain the matter–antimatter asymmetry.
+EV: established | The weak interaction violates CP symmetry slightly
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: Who discovered CP violation? | Cronin and Fitch, in neutral kaon decays (1964).
 Q: What are the Sakharov conditions? | Baryon number violation, C and CP violation, and departure from equilibrium.
 M1#physics-u24-23-q1: In the Standard Model, quark CP violation comes from: | A complex phase in the CKM matrix | The Higgs mass | Gluons | Gravity | KM mechanism.
@@ -774,6 +860,9 @@ T: Topological defects | Structures such as cosmic strings or monopoles that pha
 SUM: Symmetry breaking occurs when a system's lowest-energy state lacks a symmetry its laws possess.
 SUM: With gauge symmetries, Goldstone bosons are eaten by gauge fields, which become massive.
 SUM: Spontaneous breaking hides the symmetry in the ground state but it still constrains physics.
+EV: established | Symmetry breaking occurs when a system's lowest-energy state lacks a symmetry that its laws possess
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What is Goldstone's theorem? | Spontaneous breaking of a continuous global symmetry produces massless bosons.
 Q: Give an example of spontaneous symmetry breaking in everyday physics. | A ferromagnet choosing a magnetisation direction (also crystals).
 M1#physics-u24-24-q1: In the Higgs mechanism, Goldstone bosons: | Become longitudinal modes of W and Z | Remain massless particles | Are photons | Disappear entirely | Eaten.
@@ -809,6 +898,10 @@ T: Synchrotron radiation | Radiation from bent beams, P_{rad} ∝ γ^{4}/r^{2}, 
 SUM: Accelerators use electric fields to speed up charged particles and magnetic fields to steer them.
 SUM: Higher energy needs bigger rings or stronger magnets.
 SUM: Over 30 000 accelerators serve medicine, industry and science.
+EV: established | Particle accelerators use electric fields to speed up charged particles and magnetic fields to steer and focus them
+SRC: OpenStax, University Physics Volume 3, section 11.4 "Particle Accelerators and Detectors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-4-particle-accelerators-and-detectors
+SRC: OpenStax, College Physics 2e, section 33.3 "Accelerators Create Matter from Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-3-accelerators-create-matter-from-energy
+SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edition, Springer | secondary | 1994
 Q: Why do circular electron colliders lose energy so fast? | Synchrotron radiation scales as γ^{4}, and electrons have huge γ for their energy.
 Q: How does a synchrotron keep particles on a fixed orbit as they speed up? | The magnetic field and RF frequency rise in step with the particles' momentum.
 M1#physics-u24-25-q1: The LHC accelerates protons to about: | 6.8 TeV | 7 GeV | 1 MeV | 100 TeV | Run 3 energy.
@@ -844,6 +937,10 @@ T: Triggers | Systems that keep about 1000 of the LHC's billion collisions per s
 SUM: Colliders smash beams head-on so all their energy is available to create new particles.
 SUM: The number of events equals cross-section times integrated luminosity.
 SUM: Discoveries need 5σ significance after backgrounds and the look-elsewhere effect.
+EV: established | Colliders smash particle beams head-on so all their energy is available to create new particles
+SRC: OpenStax, University Physics Volume 3, section 11.4 "Particle Accelerators and Detectors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-4-particle-accelerators-and-detectors
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: Why do colliders beat fixed-target machines for new particle searches? | Colliding beams make all the energy available in the centre-of-mass frame.
 Q: How is the number of events related to luminosity? | N = σ × integrated luminosity.
 M1#physics-u24-26-q1: An inverse femtobarn measures: | Integrated luminosity | Energy | Cross-section | Mass | Data collected.
@@ -876,6 +973,9 @@ T: Missing transverse momentum | The imbalance from which escaping neutrinos are
 SUM: Collider detectors are layered, each layer specialised for different particles.
 SUM: Momentum comes from the curvature of tracks in a magnetic field.
 SUM: Neutral particles leave no tracks and are found by energy deposits or missing momentum.
+EV: established | Particle detectors measure the tracks, energies and identities of the particles produced
+SRC: OpenStax, University Physics Volume 3, section 11.4 "Particle Accelerators and Detectors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-4-particle-accelerators-and-detectors
+SRC: Leo W.R., Techniques for Nuclear and Particle Physics Experiments, 2nd edition, Springer | secondary | 1994
 Q: How is a charged particle's momentum measured? | From the curvature of its track in a magnetic field.
 Q: How are neutrinos detected at collider experiments? | Indirectly, as missing transverse momentum.
 M1#physics-u24-27-q1: Which particles reach the outermost muon chambers? | Muons (and neutrinos, undetected) | Electrons | Photons | Pions | Minimal interaction.
@@ -908,6 +1008,9 @@ T: Deep inelastic scattering | High-energy scattering that revealed point-like q
 SUM: Scattering experiments fire particles at targets and measure how they deflect or create new particles.
 SUM: Resolution is set by λ = h/p, so higher momentum sees smaller structure.
 SUM: Quarks carry only about half the proton's momentum; gluons carry the rest.
+EV: established | Scattering experiments fire particles at targets and measure how they deflect
+SRC: OpenStax, College Physics 2e, section 30.2 "Discovery of the Parts of the Atom: Electrons and Nuclei" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/30-2-discovery-of-the-parts-of-the-atom-electrons-and-nuclei
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What did deep inelastic scattering reveal? | Point-like constituents (quarks) inside protons.
 Q: Why do higher-energy probes see smaller structures? | Their de Broglie wavelength is shorter.
 M1#physics-u24-28-q1: Bjorken scaling indicated: | Point-like partons inside the proton | Nuclear size | Neutrino mass | Parity violation | DIS.
@@ -942,6 +1045,10 @@ T: Axions | Proposed particles solving strong CP and possibly forming dark matte
 SUM: Neutrino masses, dark matter, baryon asymmetry and dark energy point beyond the Standard Model.
 SUM: The LHC hasn't found new particles so far, pushing many models to higher masses.
 SUM: Beyond the Standard Model means incomplete, not wrong.
+EV: established | The Standard Model leaves out dark matter, neutrino masses, the matter–antimatter asymmetry and gravity
+SRC: OpenStax, College Physics 2e, section 34.7 "Some Questions We Know to Ask" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-7-some-questions-we-know-to-ask
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: Name three pieces of evidence for physics beyond the Standard Model. | Neutrino masses, dark matter and the matter–antimatter asymmetry (also dark energy).
 Q: What is the strong CP problem? | QCD allows CP violation, but none is observed; why the parameter θ is so tiny is unexplained.
 M1#physics-u24-29-q1: Axions were proposed to solve: | The strong CP problem | The hierarchy problem | Neutrino mass | Confinement | Peccei–Quinn.
@@ -972,6 +1079,10 @@ T: R-parity | A symmetry that, if it holds, makes the lightest superpartner stab
 SUM: Supersymmetry gives every boson a fermion partner and vice versa.
 SUM: It would solve the hierarchy problem, unify couplings and offer a dark matter candidate.
 SUM: No superpartners have been found, and natural SUSY is increasingly constrained.
+EV: hypothetical | Supersymmetry proposes that every boson has a fermion partner; no superpartners have yet been found
+SRC: OpenStax, College Physics 2e, section 34.3 "Superstrings" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-3-superstrings
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: What does supersymmetry pair together? | Every fermion with a boson and every boson with a fermion.
 Q: Why is the lightest superpartner a dark matter candidate? | If R-parity holds it's stable, neutral and weakly interacting.
 M1#physics-u24-30-q1: The superpartner of the photon is the: | Photino | Selectron | Squark | Gluino | Fermion partner.
@@ -1003,6 +1114,9 @@ T: Seesaw mechanism | A way to give neutrino masses in SO(10) theories.
 SUM: GUTs propose the strong, weak and electromagnetic forces merge at about 10^{16} GeV.
 SUM: Super-Kamiokande's proton lifetime limit rules out minimal SU(5).
 SUM: Couplings meet within errors in minimal supersymmetric models.
+EV: hypothetical | GUTs propose that the strong, weak and electromagnetic forces merge at extremely high energies and predict protons decay
+SRC: OpenStax, College Physics 2e, section 33.6 "GUTs: The Unification of Forces" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-6-guts-the-unification-of-forces
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What is a key prediction of grand unified theories? | Proton decay.
 Q: How do GUTs explain charge quantisation? | Quarks and leptons share multiplets of a unified group, fixing their relative charges.
 M1#physics-u24-31-q1: The current lower limit on the proton lifetime is about: | 10^{34} years | 10^{10} years | 10^{20} years | 10^{50} years | Super-K.
@@ -1034,6 +1148,10 @@ T: Neutrino fog | The level where solar and atmospheric neutrinos produce signal
 SUM: Dark matter makes up about 85% of the universe's matter but emits no light.
 SUM: Its gravitational effects are certain, but its identity is not.
 SUM: Big Bang nucleosynthesis and the CMB show most of it can't be made of atoms.
+EV: established | Dark matter's gravitational effects are certain; its identity is not
+SRC: OpenStax, College Physics 2e, section 34.4 "Dark Matter and Closure" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-4-dark-matter-and-closure
+SRC: OpenStax, Astronomy 2e, section 29.5 "What Is the Universe Really Made Of?" | secondary | 2022
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: What is the WIMP miracle? | Particles with weak-scale masses and interactions naturally produce the observed dark matter density as thermal relics.
 Q: How do axion searches work? | Axions convert into microwave photons in strong magnetic fields inside resonant cavities.
 M1#physics-u24-32-q1: Dark matter makes up about what fraction of all matter? | 85% | 5% | 50% | 100% | ~5:1 with baryons.
@@ -1072,6 +1190,10 @@ T: Neutrinoless double beta decay | Two neutrons → two protons and two electro
 SUM: Deep questions remain about dark matter, matter–antimatter, neutrino masses and quantum gravity.
 SUM: Answers may come from colliders, neutrino experiments, dark matter searches, precision measurements and cosmology.
 SUM: Not finding new particles at the LHC is itself valuable information.
+EV: contested | Deep questions remain: what dark matter is, why matter beat antimatter, and how gravity fits with quantum theory
+SRC: OpenStax, College Physics 2e, section 34.7 "Some Questions We Know to Ask" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-7-some-questions-we-know-to-ask
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: Particle Data Group, Review of Particle Physics, Progress of Theoretical and Experimental Physics 2022:083C01 | primary | 2022 | https://pdg.lbl.gov/
 Q: Name three open questions in particle physics. | Dark matter's identity, the matter–antimatter asymmetry, neutrino masses (also quantum gravity, the hierarchy problem).
 Q: What would neutrinoless double beta decay reveal? | That neutrinos are Majorana particles and lepton number isn't conserved.
 M1#physics-u24-33-q1: Which experiment measures the absolute neutrino mass from tritium decay? | KATRIN | LHC | Super-K | LIGO | Endpoint spectrum.

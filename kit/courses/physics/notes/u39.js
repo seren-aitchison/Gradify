@@ -39,6 +39,9 @@ T: Vectorised | Array operations that call compiled code instead of Python loops
 SUM: Correct, tested and clearly written code matters more than clever tricks.
 SUM: Profile before optimising to find where time actually goes.
 SUM: Never test floating-point equality with ==; use a tolerance.
+EV: established | Correct, tested and clearly written code matters more than clever tricks.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is machine epsilon in double precision? | About 2.2 × 10^{-16}.
 Q: What is catastrophic cancellation? | Loss of significant digits when subtracting nearly equal numbers.
 M1#physics-u39-01-q1: Double precision gives about: | 16 significant digits | 7 digits | 32 digits | 3 digits | 53-bit mantissa.
@@ -79,6 +82,9 @@ T: Curse of dimensionality | Grid-based rules need N^{d} points in d dimensions.
 SUM: Halving h reduces the trapezium error 4× and Simpson's error 16×.
 SUM: Monte Carlo integration's error falls as 1/√N regardless of dimension, so it wins for high dimensions.
 SUM: High-order rules can perform worse on non-smooth or noisy integrands, so check convergence by refining h.
+EV: established | Halving h reduces the trapezium error 4× and Simpson's error 16×.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: How does trapezium error scale with step size? | As h^{2}.
 Q: Why use Monte Carlo for high-dimensional integrals? | Its error ∝ 1/√N doesn't depend on dimension.
 M1#physics-u39-02-q1: Halving h in Simpson's rule reduces error by about: | 16× | 4× | 2× | 8× | O(h^{4}).
@@ -115,6 +121,9 @@ T: Automatic differentiation | Applying the chain rule to code to give exact der
 SUM: Central differences are second-order accurate.
 SUM: For central differences in double precision, the total error is smallest at h ~ ε^{1/3} ≈ 6 × 10^{-6}.
 SUM: Below the optimum step size, round-off error explodes.
+EV: established | Central differences are second-order accurate.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is the error order of the central difference? | O(h^{2}).
 Q: What is automatic differentiation? | Exact evaluation of derivatives by applying the chain rule to each operation in code.
 M1#physics-u39-03-q1: The forward difference has error of order: | h | h^{2} | h^{3} | 1/h | It uses one-sided Taylor expansion.
@@ -155,6 +164,9 @@ T: Brent's method | A robust, fast hybrid of bisection, secant and inverse quadr
 SUM: Bracketing methods are safe and Newton is fast; robust solvers use both.
 SUM: Newton can diverge, cycle or jump to the wrong root if f' ≈ 0 or the start is poor.
 SUM: In many dimensions, Newton's method solves J Δx = −F at each step using the Jacobian.
+EV: established | Bracketing methods are safe and Newton is fast; robust solvers use both.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is the convergence order of Newton's method? | Quadratic, near a simple root.
 Q: What does Brent's method combine? | Bisection, secant and inverse quadratic interpolation.
 M1#physics-u39-04-q1: Bisection's convergence is: | Linear | Quadratic | Cubic | Superexponential | Error halves each step.
@@ -193,6 +205,9 @@ T: Symplectic integrators | Methods such as leapfrog that preserve phase-space s
 SUM: Choose RK45 for smooth problems, implicit methods for stiff ones and symplectic integrators for long Hamiltonian runs.
 SUM: Boundary-value problems use shooting or relaxation methods.
 SUM: A stable-looking result does not mean an accurate one, so check convergence by changing the step size.
+EV: established | Choose RK45 for smooth problems, implicit methods for stiff ones and symplectic integrators for long Hamiltonian runs.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is a stiff ODE? | One with widely separated timescales that forces explicit methods to take tiny steps.
 Q: Why use symplectic integrators for orbits? | They preserve phase-space structure so energy errors stay bounded.
 M1#physics-u39-05-q1: RK4's global error scales as: | h^{4} | h | h^{2} | h^{5} | Fourth-order method.
@@ -232,6 +247,9 @@ T: Method of lines | Discretising space to get many ODEs, then using an ODE solv
 SUM: The PDE type dictates boundary conditions, stability limits and suitable methods.
 SUM: Multigrid solves elliptic problems in O(N) operations.
 SUM: Unphysical boundary reflections and too-coarse grids are the most common sources of PDE simulation error.
+EV: established | The PDE type dictates boundary conditions, stability limits and suitable methods.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What kind of PDE is the heat equation? | Parabolic.
 Q: What is the method of lines? | Discretising space only to obtain a system of ODEs, which are then integrated in time.
 M1#physics-u39-06-q1: Laplace's equation is: | Elliptic | Parabolic | Hyperbolic | Not a PDE | Steady-state, no time.
@@ -269,6 +287,9 @@ T: Von Neumann stability analysis | Substituting Fourier modes into a scheme to 
 SUM: Finite differences are easy to implement, but their stability limits must be respected or solutions blow up.
 SUM: On a grid, Laplace's equation says each point equals the average of its neighbours.
 SUM: Halving Δx in explicit diffusion requires quartering Δt, which implicit schemes avoid.
+EV: established | Finite differences are easy to implement, but their stability limits must be respected or solutions blow up.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is the CFL condition? | The numerical domain of dependence must include the physical one: cΔt/Δx ≤ 1 for simple schemes.
 Q: Why is Crank–Nicolson popular? | It is second-order accurate in time and unconditionally stable.
 M1#physics-u39-07-q1: Explicit FTCS for diffusion is stable if r is at most: | 1/2 | 1 | 2 | 1/4 | Von Neumann analysis.
@@ -308,6 +329,9 @@ T: Adaptive mesh refinement | Concentrating elements where errors are large.
 SUM: FEM turns PDEs into sparse linear systems using local basis functions on flexible meshes.
 SUM: It handles irregular geometries and varying materials naturally.
 SUM: Results depend on mesh quality, so always run a mesh-convergence study.
+EV: established | FEM turns PDEs into sparse linear systems using local basis functions on flexible meshes.
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What is the weak form? | An integral version of the PDE obtained by multiplying by test functions and integrating by parts.
 Q: What is adaptive mesh refinement? | Refining the mesh where estimated errors are largest.
 M1#physics-u39-08-q1: FEM's main advantage over finite differences is: | Complex geometry handling | Always faster | No matrices | No boundary conditions | Unstructured meshes.
@@ -342,6 +366,9 @@ T: Limiters | Tools that prevent spurious oscillations near shocks by reducing a
 SUM: Finite volumes conserve quantities exactly by balancing fluxes.
 SUM: They are the workhorse of computational fluid dynamics and handle shocks robustly.
 SUM: High-order reconstruction without limiters creates oscillations at shocks.
+EV: established | Finite volumes conserve quantities exactly by balancing fluxes.
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: Why are finite volumes conservative? | The flux leaving a cell through a face is exactly the flux entering its neighbour.
 Q: What is a Riemann problem? | Evolution from an initial jump between two constant states, solved at cell faces.
 M1#physics-u39-09-q1: Slope limiters are used to: | Prevent oscillations near shocks | Increase time step | Remove conservation | Add noise | TVD schemes.
@@ -384,6 +411,9 @@ T: Detailed balance | The condition that ensures MCMC reaches the right equilibr
 SUM: Monte Carlo errors shrink as 1/√N regardless of dimension.
 SUM: MCMC samples complex distributions such as Boltzmann's.
 SUM: MCMC samples are correlated, so the effective sample size can be much smaller than the number of steps.
+EV: established | Monte Carlo errors shrink as 1/√N regardless of dimension.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What does detailed balance guarantee in MCMC? | The chain converges to the desired equilibrium distribution.
 Q: What is importance sampling? | Sampling more often where the integrand matters most, with compensating weights.
 M1#physics-u39-10-q1: To halve Monte Carlo error you need: | 4× more samples | 2× more | 8× more | No change | Error ∝ 1/√N.
@@ -422,6 +452,9 @@ T: Thermostats | Methods such as Nosé–Hoover or Langevin that control tempera
 SUM: MD integrates Newton's laws for atoms; force fields set accuracy and time steps set cost.
 SUM: Diffusion coefficients come from the mean squared displacement.
 SUM: One short trajectory rarely captures rare events.
+EV: established | MD integrates Newton's laws for atoms; force fields set accuracy and time steps set cost.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
 Q: Why use periodic boundary conditions? | To simulate a bulk material without surfaces, using a small replicated box.
 Q: Why is the time step ~1–2 fs? | It must resolve the fastest motions, such as bond vibrations involving hydrogen.
 M1#physics-u39-11-q1: Lennard-Jones repulsion scales as: | 1/r^{12} | 1/r^{6} | 1/r | r^{2} | Steep short-range repulsion.
@@ -458,6 +491,9 @@ T: Particle-mesh | Depositing mass on a grid and solving Poisson's equation with
 SUM: Direct summation costs O(N^{2}), so N-body codes use trees, meshes and multipoles.
 SUM: Cosmological simulations reproduce filaments, voids and galaxy statistics, testing ΛCDM.
 SUM: Softening and resolution limits mean small-scale structure must be interpreted carefully.
+EV: established | Direct summation costs O(N^{2}), so N-body codes use trees, meshes and multipoles.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What does the Barnes–Hut algorithm do? | It approximates distant groups of particles by their centre of mass, giving O(N log N) cost.
 Q: Why use softening in N-body codes? | To avoid singular forces and tiny time steps in close encounters.
 M1#physics-u39-12-q1: Particle-mesh methods solve gravity using: | FFTs on a grid | Direct summation only | Monte Carlo | Root finding | Poisson equation in Fourier space.
@@ -494,6 +530,9 @@ T: LES | Large eddy simulation, resolving large eddies and modelling small ones.
 SUM: CFD discretises Navier–Stokes, and the turbulence model is often the biggest source of uncertainty.
 SUM: Meshes are made finer near walls and wakes.
 SUM: A converged, colourful CFD plot is not necessarily correct; validate with experiments and mesh studies.
+EV: established | CFD discretises Navier–Stokes, and the turbulence model is often the biggest source of uncertainty.
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What does DNS mean? | Direct numerical simulation, resolving all turbulent scales without modelling.
 Q: Name a common RANS turbulence model. | k–ε or k–ω SST.
 M1#physics-u39-13-q1: LES resolves: | Large eddies and models small ones | Only the mean flow | All scales | No eddies | Filtering separates scales.
@@ -532,6 +571,9 @@ T: Preconditioners | Tools such as incomplete LU or multigrid that speed iterati
 SUM: Use factorisations for dense systems and Krylov methods with preconditioners for large sparse ones.
 SUM: A large condition number means small input errors cause large output errors.
 SUM: Explicitly inverting a matrix is slower and less accurate than solving with a factorisation.
+EV: established | Use factorisations for dense systems and Krylov methods with preconditioners for large sparse ones.
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: When can conjugate gradient be used? | For symmetric positive-definite systems.
 Q: What does the condition number tell you? | How much input errors can be amplified in the solution.
 M1#physics-u39-14-q1: Cholesky factorisation requires the matrix to be: | Symmetric positive-definite | Diagonal | Singular | Rectangular | A = LL^{T}.
@@ -568,6 +610,9 @@ T: Krylov subspace | A small subspace whose eigenvalues approximate the extreme 
 SUM: Power-type methods find extreme eigenvalues and QR handles dense matrices fully.
 SUM: Krylov methods such as Lanczos tackle huge sparse problems.
 SUM: Power iteration converges slowly when the top two eigenvalues are close in magnitude.
+EV: established | Power-type methods find extreme eigenvalues and QR handles dense matrices fully.
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What does the QR algorithm converge to? | An upper-triangular (Schur) form whose diagonal holds the eigenvalues.
 Q: What is the Lanczos method used for? | Finding extreme eigenvalues of large sparse symmetric matrices.
 M1#physics-u39-15-q1: Power iteration converges at a rate set by: | |λ_{2}/λ_{1}| | |λ_{1}| | trace | determinant | Ratio of the top two.
@@ -606,6 +651,9 @@ T: Spectral accuracy | Errors falling exponentially with the number of modes for
 SUM: The FFT computes the DFT in N log N operations rather than N^{2}.
 SUM: Sample above twice the highest frequency to avoid aliasing.
 SUM: Zero padding makes spectra look smoother but cannot separate peaks closer than 1/T.
+EV: established | The FFT computes the DFT in N log N operations rather than N^{2}.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is aliasing? | Frequencies above the Nyquist limit appearing falsely as lower frequencies.
 Q: Why are spectral methods so accurate for smooth problems? | Errors decrease exponentially with the number of basis functions.
 M1#physics-u39-16-q1: The FFT reduces DFT cost to: | O(N log N) | O(N^{2}) | O(N^{3}) | O(1) | Cooley–Tukey divide and conquer.
@@ -647,6 +695,9 @@ T: Regularisation | Methods such as ridge or LASSO that prevent overfitting in i
 SUM: Pick local optimisers for smooth single-minimum problems and global methods for rugged landscapes.
 SUM: Adjoint methods give gradients with respect to thousands of parameters at the cost of one extra solve.
 SUM: A local optimiser finds a local minimum, so try multiple starts if the landscape may have many.
+EV: established | Pick local optimisers for smooth single-minimum problems and global methods for rugged landscapes.
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What is simulated annealing? | A global optimiser using random moves accepted by a Metropolis rule while temperature slowly decreases.
 Q: What does reduced χ^{2} ≈ 1 indicate? | The model fits the data within the stated uncertainties.
 M1#physics-u39-17-q1: Levenberg–Marquardt is designed for: | Nonlinear least-squares fitting | Integer programming | Sorting | FFTs | Blends gradient descent and Gauss–Newton.
@@ -684,6 +735,9 @@ T: Inverse transform | Generating a distribution via x = F^{−1}(u) for uniform
 SUM: Use modern, tested generators with recorded seeds.
 SUM: Simulation generators are not cryptographically secure.
 SUM: Different seeds don't guarantee independent streams in parallel codes.
+EV: established | Use modern, tested generators with recorded seeds.
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What is inverse transform sampling? | Applying the inverse cumulative distribution function to uniform random numbers.
 Q: What is the Mersenne Twister's period? | 2^{19937} − 1.
 M1#physics-u39-18-q1: Box–Muller produces: | Normally distributed numbers | Uniform numbers | Primes | Exponential numbers only | From two uniforms.
@@ -725,6 +779,9 @@ T: Backward stability | The computed answer is the exact answer to a slightly pe
 SUM: Consistency plus stability gives convergence for well-posed linear problems.
 SUM: Always measure the observed order and estimate the error.
 SUM: Agreement between two runs at similar resolution does not prove accuracy.
+EV: established | Consistency plus stability gives convergence for well-posed linear problems.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What does the Lax equivalence theorem state? | For well-posed linear problems, a consistent scheme converges if and only if it is stable.
 Q: What is Richardson extrapolation? | Combining results at different step sizes to cancel the leading error term.
 M1#physics-u39-19-q1: If error falls 8× when h halves, the order is: | 3 | 2 | 8 | 4 | 2^{3} = 8.
@@ -762,6 +819,9 @@ T: Domain decomposition | Splitting grids into subdomains owned by processes, ex
 SUM: Serial fractions and communication limit parallel speed-up.
 SUM: Communication cost scales with surface and computation with volume, so bigger subdomains are more efficient.
 SUM: Floating-point addition isn't associative, so parallel sums can differ slightly between runs.
+EV: established | Serial fractions and communication limit parallel speed-up.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What does Amdahl's law say? | The serial fraction of a program limits its maximum parallel speed-up.
 Q: What is weak scaling? | Increasing problem size in proportion to processors, keeping work per processor fixed.
 M1#physics-u39-20-q1: MPI is used for: | Distributed-memory parallelism | Single-thread speed | Graphics | Random numbers | Message passing between nodes.
@@ -798,6 +858,9 @@ T: Memory wall | Memory bandwidth limiting performance more than arithmetic.
 SUM: Real HPC performance depends on data movement, so design algorithms for locality and parallelism.
 SUM: Exascale machines draw about 20–30 MW.
 SUM: Many codes reach only a few percent of peak FLOPS.
+EV: established | Real HPC performance depends on data movement, so design algorithms for locality and parallelism.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is exascale? | Computing at 10^{18} floating-point operations per second.
 Q: What does the roofline model show? | Whether a kernel is limited by compute or by memory bandwidth.
 M1#physics-u39-21-q1: Slurm is a: | Batch job scheduler | Compiler | File system | Programming language | Manages HPC jobs.
@@ -834,6 +897,9 @@ T: Branch divergence | Threads in a warp taking different paths, which slows exe
 SUM: GPUs excel at massively parallel, data-heavy work.
 SUM: Keep data on the GPU to avoid transfer bottlenecks.
 SUM: A naive GPU port can be slower if moving data costs more than the computation.
+EV: established | GPUs excel at massively parallel, data-heavy work.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is a warp? | A group of 32 GPU threads executing the same instruction in lockstep.
 Q: What is branch divergence? | When threads in a warp take different branches, forcing serial execution of each path.
 M1#physics-u39-22-q1: GPU memory access should be: | Coalesced | Random | Serialised | Avoided entirely | Neighbouring threads read neighbouring data.
@@ -872,6 +938,9 @@ T: Isosurfaces | Surfaces of constant value used to show 3D data.
 SUM: Choose plots and colour maps that represent data faithfully, and label everything.
 SUM: Visual checks catch bugs that summary numbers hide.
 SUM: Rainbow colour maps exaggerate some features and hide others.
+EV: established | Choose plots and colour maps that represent data faithfully, and label everything.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: Why avoid the "jet" rainbow colour map? | It isn't perceptually uniform, creating false features and hiding real ones.
 Q: When is a diverging colour map appropriate? | When the data have a meaningful midpoint, such as zero.
 M1#physics-u39-23-q1: ParaView is mainly used for: | Large 3D scientific visualisation | Word processing | Compiling code | Random numbers | Open-source visual analysis.
@@ -909,6 +978,10 @@ T: Bootstrap | Resampling to estimate uncertainties without strong assumptions.
 SUM: Fit with appropriate statistics, check residuals and reduced χ^{2}, and report uncertainties honestly.
 SUM: Maximum likelihood generalises least squares for non-Gaussian noise.
 SUM: A high R^{2} does not mean the model is right; always look at the residuals.
+EV: established | Fit with appropriate statistics, check residuals and reduced χ^{2}, and report uncertainties honestly.
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
 Q: What does a reduced χ^{2} much greater than 1 suggest? | The model is inadequate or the uncertainties are underestimated.
 Q: What is the bootstrap? | Estimating uncertainty by repeatedly resampling the data with replacement and refitting.
 M1#physics-u39-24-q1: For Poisson count data, the best fitting approach is: | Maximum likelihood with Poisson statistics | Unweighted least squares always | Ignoring errors | Fitting by eye | Low counts are non-Gaussian.
@@ -946,6 +1019,9 @@ T: FAIR principles | Data and code should be findable, accessible, interoperable
 SUM: Reproducibility needs version-controlled code, captured environments, recorded parameters and archived data.
 SUM: Bitwise reproducibility may fail across hardware, so conclusions should be robust to tiny differences.
 SUM: Notebooks run out of order can hide state, so restart and run all before sharing.
+EV: established | Reproducibility needs version-controlled code, captured environments, recorded parameters and archived data.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What do FAIR principles stand for? | Findable, accessible, interoperable and reusable.
 Q: What does a container like Docker provide? | A packaged software environment that runs the same on different machines.
 M1#physics-u39-25-q1: Replicability means: | An independent implementation gets consistent results | Running the same script twice | Copying files | Using the same laptop | Strongest test of a result.
@@ -982,6 +1058,9 @@ T: Method of manufactured solutions | Choosing an exact solution, deriving its s
 SUM: Verification is solving the equations right; validation is solving the right equations.
 SUM: Validation is specific to a domain of applicability, and extrapolation is risky.
 SUM: Agreement with one experiment after tuning parameters is calibration, not validation.
+EV: established | Verification is solving the equations right; validation is solving the right equations.
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is the method of manufactured solutions? | Choosing an exact solution, deriving matching source terms, and checking the code reproduces it at the expected convergence rate.
 Q: What is the difference between verification and validation? | Verification checks the maths is solved correctly; validation checks the model matches reality.
 M1#physics-u39-26-q1: Validation requires: | Comparison with independent experimental data | Only code review | Faster computers | More parameters | Reality is the judge.
@@ -1019,6 +1098,9 @@ T: Overfitting | A model fitting its training data too closely and generalising 
 SUM: ML is a powerful tool for patterns and fast surrogates, but needs careful validation and uncertainty estimates.
 SUM: Neural networks are layers of weighted sums plus nonlinear activations.
 SUM: ML models interpolate well but often extrapolate badly.
+EV: established | ML is a powerful tool for patterns and fast surrogates, but needs careful validation and uncertainty estimates.
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What is overfitting? | Fitting noise in training data so the model generalises poorly to new data.
 Q: Why did Hopfield and Hinton win the 2024 Nobel Prize in Physics? | For foundational discoveries enabling machine learning with artificial neural networks.
 M1#physics-u39-27-q1: Reinforcement learning has been used to: | Control tokamak plasma shapes | Measure charge | Build telescopes | Replace experiments entirely | DeepMind and TCV.
@@ -1054,6 +1136,9 @@ T: Neural operators | Networks such as DeepONet that learn maps from inputs to e
 SUM: PINNs embed equations in the loss and excel at inverse problems with sparse data.
 SUM: Classical solvers often win for forward problems.
 SUM: A low training loss doesn't guarantee an accurate solution, so verify against reference solutions.
+EV: established | PINNs embed equations in the loss and excel at inverse problems with sparse data.
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: How do PINNs compute derivatives? | Using automatic differentiation of the network with respect to its inputs.
 Q: What is a Fourier neural operator? | A network that learns mappings between function spaces using Fourier-space layers.
 M1#physics-u39-28-q1: PINNs are especially useful for: | Inverse problems with sparse data | Replacing all CFD | Random number generation | Sorting data | Inferring hidden parameters.
@@ -1092,6 +1177,9 @@ T: Data assimilation | Updating the model state with observations, for example w
 SUM: Surrogates make expensive models fast.
 SUM: Digital twins keep models synchronised with reality through data assimilation.
 SUM: A surrogate is only valid within the space it was trained on.
+EV: established | Surrogates make expensive models fast.
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What is data assimilation? | Combining model forecasts with observations to estimate the current state of a system.
 Q: What is proper orthogonal decomposition? | Extracting dominant spatial modes from simulation snapshots to build reduced-order models.
 M1#physics-u39-29-q1: A digital twin differs from a simulation by: | Being continuously updated with real data | Being larger | Using no physics | Running offline only | Live feedback loop.

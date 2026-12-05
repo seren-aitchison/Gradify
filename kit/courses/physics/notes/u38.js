@@ -31,6 +31,9 @@ T: Linearisation | Expanding f(x) ≈ f(x^{*}) + f'(x^{*})(x − x^{*}) near an 
 SUM: Nonlinear terms such as x^{2}, sin x or xy break superposition, so the whole differs from the sum of its parts.
 SUM: Linearisation near an equilibrium tells us whether it is stable, but fails far from equilibrium.
 SUM: A good small-amplitude linear model can give badly wrong predictions at large amplitude.
+EV: established | Nonlinear terms such as x^{2}, sin x or xy break superposition, so the whole differs from the sum of its parts.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the superposition principle? | For linear systems, any sum of solutions is also a solution.
 Q: Why is the full pendulum nonlinear? | Its restoring torque depends on sin θ, not θ.
 M1#physics-u38-01-q1: Which equation is nonlinear? | ẋ = x − x^{3} | ẋ = 3x | ẍ + x = 0 | ẋ = −2x + 5 | The cubic term breaks linearity.
@@ -69,6 +72,9 @@ T: Stiff equations | Equations with very different timescales that need implicit
 SUM: Few nonlinear differential equations can be solved exactly, so physicists combine special solutions, geometry and numerics.
 SUM: If f is smooth, solutions are unique for given initial conditions, so trajectories never cross in phase space.
 SUM: Nonlinear equations can blow up in finite time, unlike linear ones with constant coefficients.
+EV: established | Few nonlinear differential equations can be solved exactly, so physicists combine special solutions, geometry and numerics.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What does the Van der Pol oscillator model? | Self-sustained oscillations with nonlinear damping, such as in valve circuits and heartbeats.
 Q: Why can't trajectories cross in phase space for a smooth autonomous system? | Uniqueness: each point has only one future.
 M1#physics-u38-02-q1: Logistic growth approaches: | The carrying capacity K | Infinity | Zero always | Oscillates forever | x → K.
@@ -109,6 +115,9 @@ T: Lyapunov function | An energy-like quantity that always decreases, proving st
 SUM: Eigenvalues of the Jacobian classify equilibria: real parts decide stability, imaginary parts decide spiralling.
 SUM: Linearisation is faithful for hyperbolic fixed points with no eigenvalues of zero real part.
 SUM: A linear centre may become a spiral when nonlinear terms are included.
+EV: established | Eigenvalues of the Jacobian classify equilibria: real parts decide stability, imaginary parts decide spiralling.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What makes a fixed point a saddle? | Real eigenvalues of opposite sign (determinant negative).
 Q: What is a Lyapunov function? | A function that decreases along trajectories, proving stability of an equilibrium.
 M1#physics-u38-03-q1: For ẋ = −x + x^{2}, the fixed point x = 1 is: | Unstable | Stable | A centre | A saddle in 1D | f'(1) = −1 + 2 = 1 > 0.
@@ -145,6 +154,9 @@ T: Limit cycle | An isolated closed orbit whose amplitude is set by the system, 
 SUM: Phase portraits show equilibria, cycles and which initial states go where without solving the equations.
 SUM: In conservative systems, trajectories are level curves of energy and phase-space area is conserved.
 SUM: By the Poincaré–Bendixson theorem, chaos in continuous flows needs at least three dimensions.
+EV: established | Phase portraits show equilibria, cycles and which initial states go where without solving the equations.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What does Liouville's theorem say? | Phase-space volume is conserved in Hamiltonian systems.
 Q: What is a limit cycle? | An isolated closed trajectory that nearby orbits approach or leave.
 M1#physics-u38-04-q1: Nullclines are where: | One component of the flow is zero | Energy is zero | Trajectories cross | Chaos begins | Fixed points lie where they intersect.
@@ -184,6 +196,9 @@ T: Hysteresis | After passing a tipping point, reversing the parameter may not r
 SUM: Bifurcations are where systems change character, and their type predicts smooth change or sudden jumps.
 SUM: Critical slowing down near a saddle-node can warn of an approaching tipping point.
 SUM: Subcritical bifurcations cause abrupt, hysteretic transitions that small-signal models fail to warn about.
+EV: established | Bifurcations are where systems change character, and their type predicts smooth change or sudden jumps.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: Which bifurcation creates a limit cycle from a fixed point? | A Hopf bifurcation.
 Q: What is critical slowing down? | Near a bifurcation, recovery from perturbations becomes very slow.
 M1#physics-u38-05-q1: In a saddle-node bifurcation, two fixed points: | Collide and annihilate | Swap stability | Split into three | Become a limit cycle | ẋ = r + x^{2}.
@@ -218,6 +233,9 @@ T: Periodic windows | Ranges of the parameter beyond r_{∞} where chaos is inte
 SUM: Period-doubling cascades converge geometrically with the universal ratio δ ≈ 4.669.
 SUM: In the logistic map, period 2 begins at r = 3 and chaos at r_{∞} ≈ 3.5699.
 SUM: Universality applies to maps with a quadratic maximum; different shapes give different constants.
+EV: established | Period-doubling cascades converge geometrically with the universal ratio δ ≈ 4.669.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is Feigenbaum's δ? | About 4.669, the ratio of successive bifurcation intervals in period-doubling cascades.
 Q: Where does chaos begin in the logistic map? | At r ≈ 3.5699.
 M1#physics-u38-06-q1: Period-doubling occurs when a cycle's multiplier passes: | −1 | +1 | 0 | i | Flip bifurcation.
@@ -258,6 +276,10 @@ T: Stretching and folding | Separating nearby states while keeping motion bounde
 SUM: Chaos is deterministic yet unpredictable long-term, because errors grow exponentially.
 SUM: Improving measurement precision a thousandfold only adds about 7/λ to the prediction time.
 SUM: Chaotic motion is not random; it lives on structured attractors with clear statistics.
+EV: established | Chaos is deterministic yet unpredictable long-term, because errors grow exponentially.
+SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-5-complexity-and-chaos
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What two geometric operations produce chaos? | Stretching and folding of phase space.
 Q: Who first found chaos in the three-body problem? | Henri Poincaré.
 M1#physics-u38-07-q1: Chaotic systems are: | Deterministic but unpredictable long-term | Random | Always periodic | Linear | No noise needed.
@@ -300,6 +322,10 @@ T: Shadowing | A numerical trajectory, though wrong in detail, stays close to so
 SUM: In chaotic systems, tiny initial differences grow exponentially, so forecasts need ensembles and probabilities.
 SUM: True chaos combines sensitivity with boundedness and aperiodicity, unlike an unstable fixed point.
 SUM: Sensitivity limits detailed prediction, not statistical prediction.
+EV: established | In chaotic systems, tiny initial differences grow exponentially, so forecasts need ensembles and probabilities.
+SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-5-complexity-and-chaos
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What did Lorenz's rounding experiment show? | Tiny differences in initial data led to completely different forecasts.
 Q: What is ensemble forecasting? | Running many forecasts from slightly perturbed starting states to estimate uncertainty.
 M1#physics-u38-08-q1: Error growth in chaotic systems is: | Exponential until it saturates | Linear forever | Zero | Quadratic only | e^{λt}, bounded by attractor size.
@@ -340,6 +366,9 @@ T: Kaplan–Yorke dimension | An estimate of fractal dimension from the Lyapunov
 SUM: A positive largest exponent λ_{1} signals chaos.
 SUM: Dissipative systems have exponents summing to less than zero, while Hamiltonian exponents come in ± pairs summing to zero.
 SUM: Finite-time estimates fluctuate, so reliable exponents need long runs and careful renormalisation.
+EV: established | A positive largest exponent λ_{1} signals chaos.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What does a zero Lyapunov exponent indicate in a flow? | The direction along the trajectory, which neither stretches nor shrinks on average.
 Q: What is the Lyapunov time? | 1/λ_{1}, the timescale on which predictions lose accuracy.
 M1#physics-u38-09-q1: In a dissipative system the sum of Lyapunov exponents is: | Negative | Positive | Zero | Infinite | Volumes contract.
@@ -381,6 +410,9 @@ T: Embedding dimension | The number of delayed coordinates used to reconstruct a
 SUM: Strange attractors are fractal sets where dissipative chaotic motion lives, with structure but no repetition.
 SUM: The Lorenz attractor has dimension about 2.06 and the Hénon map about 1.26.
 SUM: Takens' embedding lets scientists study chaos in experiments without knowing the equations.
+EV: established | Strange attractors are fractal sets where dissipative chaotic motion lives, with structure but no repetition.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-5-complexity-and-chaos
 Q: What does Takens' theorem allow? | Reconstructing an attractor from time-delayed measurements of a single variable.
 Q: What shape is the Lorenz attractor? | A two-lobed "butterfly".
 M1#physics-u38-10-q1: A torus attractor gives: | Quasiperiodic motion | Chaos | A fixed point | Divergence | Two incommensurate frequencies.
@@ -420,6 +452,9 @@ T: Cobweb diagrams | Plots of y = f(x) and y = x, bouncing between the curve and
 SUM: One quadratic map shows extinction, equilibrium, cycles, period doubling and chaos as r rises.
 SUM: Fixed points of maps are stable when |f'(x^{*})| < 1, not when f' < 0 as for flows.
 SUM: If a period-3 orbit exists, orbits of every period exist.
+EV: established | One quadratic map shows extinction, equilibrium, cycles, period doubling and chaos as r rises.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: At what r does the logistic map's fixed point lose stability? | r = 3, where f'(x^{*}) = −1.
 Q: What does "period three implies chaos" mean? | A period-3 orbit forces orbits of all periods and chaotic behaviour.
 M1#physics-u38-11-q1: For r = 0.8, the population: | Dies out | Reaches 1 − 1/r | Oscillates | Is chaotic | r < 1.
@@ -456,6 +491,9 @@ T: Lorenz map | A 1D tent-like map of successive z maxima that captures the patt
 SUM: Three coupled nonlinear equations produce a strange attractor and sensitive dependence.
 SUM: At ρ = 28, trajectories orbit one lobe, then switch unpredictably.
 SUM: The Lorenz model is a severe truncation of real convection, important conceptually rather than as a weather model.
+EV: established | Three coupled nonlinear equations produce a strange attractor and sensitive dependence.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-5-complexity-and-chaos
 Q: What physical system inspired the Lorenz equations? | Rayleigh–Bénard convection in the atmosphere.
 Q: What are the classic Lorenz parameters? | σ = 10, β = 8/3, ρ = 28.
 M1#physics-u38-12-q1: For ρ < 1, the Lorenz system: | Settles to the origin | Is chaotic | Has a limit cycle | Diverges | Conduction is stable.
@@ -494,6 +532,9 @@ T: Box-counting dimension | Found by counting boxes N(ε) of size ε needed to c
 SUM: Fractal dimension measures how detail fills space as you zoom in.
 SUM: The measured length of a coastline grows as the ruler shrinks.
 SUM: Real-world fractals are self-similar only over a finite range of scales.
+EV: established | Fractal dimension measures how detail fills space as you zoom in.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-5-complexity-and-chaos
 Q: What is the dimension of the Cantor set? | ln 2/ln 3 ≈ 0.631.
 Q: How is the Mandelbrot set defined? | The set of c for which iterating z → z^{2} + c from z = 0 stays bounded.
 M1#physics-u38-13-q1: A shape of 4 copies at half scale has dimension: | 2 | 4 | 1 | 0.5 | ln 4/ln 2.
@@ -534,6 +575,9 @@ T: Self-organised criticality | A system organising itself to a critical state w
 SUM: Order can emerge spontaneously when energy flows through systems with nonlinear feedback.
 SUM: In the sandpile model, avalanches of all sizes follow a power law.
 SUM: Self-organisation does not violate the second law; the system exports entropy to its surroundings.
+EV: established | Order can emerge spontaneously when energy flows through systems with nonlinear feedback.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
 Q: What is a dissipative structure? | An ordered pattern maintained by continuous energy flow and entropy export, such as convection cells.
 Q: What is self-organised criticality? | Systems evolving by themselves to a critical state with power-law event sizes.
 M1#physics-u38-14-q1: Convection onset is set by the: | Rayleigh number | Reynolds number | Mach number | Prandtl number alone | Ra ≈ 1708 for rigid boundaries.
@@ -571,6 +615,9 @@ T: Order parameter | r e^{iψ} = (1/N) Σ e^{iθ_{j}}, with r = 0 incoherent and
 SUM: Coupled oscillators synchronise when coupling beats their frequency spread.
 SUM: Above a critical coupling K_{c}, a synchronised cluster forms, like a phase transition.
 SUM: Synchronisation can be harmful, as in the Millennium Bridge and epileptic seizures.
+EV: established | Coupled oscillators synchronise when coupling beats their frequency spread.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What does the Kuramoto order parameter measure? | How coherent the phases are: 0 for random, 1 for full synchrony.
 Q: What caused the Millennium Bridge wobble? | Pedestrians unconsciously synchronised their steps with the bridge's sideways sway.
 M1#physics-u38-15-q1: Two oscillators lock if: | |Δω| ≤ K | Δω > K | K = 0 | Frequencies are equal only | Adler equation.
@@ -606,6 +653,9 @@ T: Internal resonances | Resonances such as 1:2 that transfer energy between mod
 SUM: Coupling plus nonlinearity lets oscillators share, trap or synchronise energy in ways linear modes cannot.
 SUM: In the FPUT experiment, energy returned to the initial mode, leading to soliton theory.
 SUM: Nonlinear systems don't necessarily share energy evenly among modes.
+EV: established | Coupling plus nonlinearity lets oscillators share, trap or synchronise energy in ways linear modes cannot.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What did the FPUT experiment reveal? | Energy in a nonlinear chain returned to its initial mode instead of spreading out evenly.
 Q: What is a chimera state? | A state where identical coupled oscillators split into synchronised and incoherent groups.
 M1#physics-u38-16-q1: A Duffing oscillator's frequency: | Depends on amplitude | Is constant | Is always zero | Depends only on damping | Hardening or softening springs.
@@ -644,6 +694,9 @@ T: Faraday waves | Patterns on vibrated liquid surfaces.
 SUM: Patterns arise when instabilities pick a length scale and nonlinearity chooses a shape.
 SUM: Near onset, many systems share the same amplitude equation, explaining why similar patterns appear everywhere.
 SUM: The observed pattern can depend on history and boundaries.
+EV: established | Patterns arise when instabilities pick a length scale and nonlinearity chooses a shape.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
 Q: What instability makes snowflake arms? | The Mullins–Sekerka instability of a growing solidification front.
 Q: What equation describes amplitudes of patterns near onset universally? | The (complex) Ginzburg–Landau equation.
 M1#physics-u38-17-q1: Faraday waves are produced by: | Vertically vibrating a liquid | Heating from below | Chemical reactions | Magnetic fields | Parametric excitation.
@@ -685,6 +738,9 @@ T: Excitable media | Systems such as FitzHugh–Nagumo models of nerve impulses,
 SUM: Diffusion, usually smoothing, can create patterns when coupled to reactions.
 SUM: Fisher–KPP fronts invade at speed v = 2√(Dr).
 SUM: Turing patterns need different diffusion rates; with equal rates, diffusion only smooths the system.
+EV: established | Diffusion, usually smoothing, can create patterns when coupled to reactions.
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What did Turing propose in 1952? | That reaction and diffusion of morphogens can spontaneously form patterns.
 Q: What is the Fisher–KPP front speed? | v = 2√(Dr).
 M1#physics-u38-18-q1: Turing patterns require: | Short-range activation, long-range inhibition | Equal diffusion coefficients | No reactions | Constant concentrations | The inhibitor diffuses faster.
@@ -723,6 +779,9 @@ T: Inverse scattering transform | A method that solves integrable equations exac
 SUM: Solitons balance nonlinear steepening against dispersive spreading, giving stable, particle-like waves.
 SUM: Taller solitons travel faster and are narrower.
 SUM: Shock waves form when nonlinearity steepens waves without enough dispersion.
+EV: established | Solitons balance nonlinear steepening against dispersive spreading, giving stable, particle-like waves.
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: Who first described a solitary wave? | John Scott Russell, on the Union Canal in 1834.
 Q: How does soliton speed relate to height in KdV? | Taller solitons travel faster.
 M1#physics-u38-19-q1: Shock waves differ from solitons because: | Dissipation or insufficient dispersion lets them steepen | They are linear | They have no speed | They pass through each other unchanged | Burgers vs KdV.
@@ -763,6 +822,10 @@ T: Fractal basin boundaries | Boundaries between outcomes, such as in the magnet
 SUM: Real mechanical and electronic systems become chaotic when nonlinearity, driving and enough dimensions combine.
 SUM: Spacecraft use chaotic three-body dynamics to plan low-fuel trajectories.
 SUM: Chaotic vibration can resemble random noise, and misdiagnosing it can lead to wrong fixes.
+EV: established | Real mechanical and electronic systems become chaotic when nonlinearity, driving and enough dimensions combine.
+SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-5-complexity-and-chaos
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What makes Chua's circuit chaotic? | A piecewise-linear nonlinear resistor with three energy-storage elements (two capacitors and an inductor).
 Q: Why is Hyperion's rotation chaotic? | Its irregular shape and eccentric orbit couple rotation to orbital motion chaotically.
 M1#physics-u38-20-q1: Fractal basin boundaries occur in the: | Magnetic pendulum | Simple harmonic oscillator | RC circuit | Free fall | The final magnet depends sensitively on the start.
@@ -804,6 +867,9 @@ T: Agent-based models | Simulations of individuals following rules.
 SUM: Complex systems show emergent behaviour from interactions of many parts.
 SUM: Understanding them needs networks, feedback and statistical physics.
 SUM: Emergent behaviour follows from the parts and their interactions, even if it cannot be easily predicted from them.
+EV: established | Complex systems show emergent behaviour from interactions of many parts.
+SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-5-complexity-and-chaos
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What is a small-world network? | One with short average path lengths and high clustering.
 Q: What did Anderson mean by "More is different"? | New laws and concepts emerge at each level of complexity.
 M1#physics-u38-21-q1: Scale-free networks are vulnerable to: | Targeted attacks on hubs | Random failures | Adding nodes | Small-world shortcuts | Hubs hold the network together.
