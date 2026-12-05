@@ -3019,12 +3019,12 @@ body:has(.co-modal) .cx-dock { visibility: hidden; }
 .ls[data-step="diagnose"] { --k: #1d4ed8; }
 .ls[data-step="block"] { --k: #047857; }
 .ls[data-step="practise"] { --k: #6d28d9; }
-.ls[data-step="exam"] { --k: #b45309; }
+.ls[data-step="exam"] { --k: #92400e; }
 .ls[data-step="consolidate"] { --k: #0e7490; }
 .ls[data-step="prove"] { --k: #be185d; }
 .ls[data-step] .ls-kicker { display: inline-block; padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--k, var(--mute)) 12%, transparent); color: var(--k, var(--mute)); }
 .ls[data-step="orient"] .ls-kicker, .ls[data-step="next"] .ls-kicker { padding: 0; background: none; }
-:root[data-theme="dark"] .ls[data-step] .ls-kicker, :root[data-theme="dark"] .ls-check h2 { color: color-mix(in srgb, var(--k, var(--mute)) 55%, #fff); }
+:root[data-theme="dark"] .ls[data-step] .ls-kicker, :root[data-theme="dark"] .ls-check h2 { color: color-mix(in srgb, var(--k, var(--mute)) 35%, #fff); }
 .ls-q { margin: 0 0 18px; }
 .ls-foot { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; display: grid; justify-items: center; gap: 6px; padding: 14px max(16px, env(safe-area-inset-right, 0px)) calc(14px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: linear-gradient(transparent, var(--bg, #fff) 30%); }
 .ls-go { width: min(720px, 100%); justify-content: center; font-size: 17px; min-height: 54px; }
