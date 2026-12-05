@@ -106,4 +106,107 @@ SUM: An order of magnitude is a factor of ten, and sizes in standard form can be
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.1 "Eukaryotes and prokaryotes" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells": structure, and cell sizes (prokaryotic 0.1–5.0 µm; eukaryotic 10–100 µm; Figure 4.6) | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells
 SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells": red blood cell about 8 µm across | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
+
+## Animal and plant cells
+TIER: AI-checked
+S: Animal and plant cells are both eukaryotic, so they share a basic set of parts: a nucleus, a cell membrane, cytoplasm, ribosomes and mitochondria. Plant cells add three more: a cellulose cell wall, chloroplasts and a permanent vacuole. Each part has a structure that suits its job, and a quick estimate from a picture tells you how big the parts are compared with each other.
+LV: GCSE · Foundation and Higher
+O: Name the parts of an animal cell and a plant cell, and say which ones only plant cells have
+O: Explain how the structure of each part of a cell is related to what it does
+O: Use estimation to work out, from a picture, how big the parts of a cell are compared with each other
+REQ: aqa-gcse-biology:4.1.1.2.a @2
+REQ: aqa-gcse-biology:4.1.1.2.b @1
+REQ: aqa-gcse-biology:4.1.1.2.c @1
+REQ: aqa-gcse-biology:4.1.1.2.d @1
+REQ: aqa-gcse-biology:4.1.1.2.e @3
+PRE: Eukaryotes and prokaryotes
+H: The parts of an animal cell @1
+HOOK: A cheek cell and a leaf cell are both eukaryotic, so they both keep their DNA in a nucleus. Before you read on, guess: which of them has more different kinds of part, and what might the extra parts be for?
+P: In the last lesson you met the three parts every plant and animal cell has: a cell membrane, cytoplasm and a nucleus. Look closer, with a better microscope, and an animal cell has two more kinds of part, which are found in nearly every animal cell. Each part has its own job:
+- **Nucleus**: holds the cell's genetic material (DNA). The DNA carries the instructions that control what the cell does, including which proteins it makes.
+- **Cytoplasm**: a jelly-like liquid that fills the cell. Most of the cell's chemical reactions happen here, each one speeded up by an enzyme.
+- **Cell membrane**: the thin layer around the cell. It controls which substances get into and out of the cell.
+- **Mitochondria**: where **aerobic respiration** happens. Respiration transfers the energy the cell needs to stay alive and do its work.
+- **Ribosomes**: tiny structures where the cell **makes proteins** (protein synthesis).
+D: bio-gcse-animal-cell
+P: Mitochondria and ribosomes sit in the cytoplasm. Ribosomes are so small that a light microscope can't show them: you need an electron microscope to see them.
+!: "The cytoplasm is just empty space, or water, that holds the other parts." It is busy: most of the cell's chemical reactions take place in the cytoplasm, controlled by enzymes.
+M1@1: Which part of an animal cell is where proteins are made? | Ribosomes | Mitochondria | The nucleus | The cytoplasm | Proteins are put together on the ribosomes. The nucleus holds the DNA with the instructions for the proteins, and the mitochondria carry out respiration; most reactions are in the cytoplasm, but protein building is the ribosomes' job.
+K: An animal cell has a **nucleus** (DNA), **cytoplasm** (most reactions), a **cell membrane** (controls what enters and leaves), **mitochondria** (aerobic respiration) and **ribosomes** (make proteins).
+H: What plant cells have as well @1
+P: A plant cell has all five of those parts too, including mitochondria: plant cells respire all the time, day and night. Many plant cells also have two parts that animal cells don't:
+- **Chloroplasts**: where **photosynthesis** happens. They contain a green pigment, **chlorophyll**, which absorbs the light energy that photosynthesis uses.
+- **A permanent vacuole**: a large space in the middle of the cell, filled with **cell sap**, a solution of sugars and salts in water. When it is full, it presses outwards and keeps the cell firm.
+P: Every plant cell is surrounded by a **cell wall**, outside its cell membrane. The wall is made of **cellulose**, a strong material built from glucose, and it strengthens the cell and supports the plant. The cells of algae, such as seaweeds, have cellulose walls as well.
+D: bio-gcse-plant-cell
+!: "Plant cells have a cell wall instead of a cell membrane." They have both. The membrane is just inside the wall and still controls what goes in and out; the wall strengthens the cell and lets most substances straight through.
+!: "Every plant cell has chloroplasts." Only cells that get light have them. Root cells are underground, so they have none; they make no food by photosynthesis.
+!: "Plants photosynthesise, so they don't need mitochondria or respiration." Plant cells have mitochondria and respire all the time, just as animal cells do.
+ALT: analogy | Think of a plant cell as a house built inside a garden wall. The cell membrane is the house's front door, deciding who comes in and out; the cellulose wall is the strong outer wall that holds its shape; the chloroplasts are solar panels; and the permanent vacuole is a water tank that keeps everything pressed firm.
+MORE: The leaves of a plant that has not been watered droop because the vacuoles in its cells have lost water. With less sap pushing outwards, the cells go soft and the leaves wilt; once the plant is watered, the vacuoles refill and the leaves stand up again.
+MS1@1: Which of these parts are found in plant cells but not in animal cells? | Cell wall ; Chloroplasts ; Permanent vacuole | Mitochondria ; Ribosomes ; Cell membrane | Plant cells have a cellulose cell wall, and often chloroplasts and a permanent vacuole, which animal cells lack. Mitochondria, ribosomes and a cell membrane are found in both kinds of cell.
+M2@1: A student looks at cells from an onion bulb, which grows underground. They have a nucleus, a cell wall and a large vacuole, but no chloroplasts. What is the best conclusion? | They are plant cells that get no light, so lack chloroplasts | They are animal cells, because they have no chloroplasts at all | They are bacterial cells, because they have a cell wall around them | They are plant cells that have lost their mitochondria | The cell wall and the large vacuole show they are plant cells, and a nucleus shows they are not bacteria. Onion bulb cells grow underground with no light, so they have no chloroplasts, just like root cells.
+K: Plant cells have every part an animal cell has, plus a **cellulose cell wall** (strength), and often **chloroplasts** (photosynthesis) and a **permanent vacuole** of cell sap.
+H: Structure suits function @2
+P: The parts of a cell are built in ways that suit their jobs, and the number of each part suits the work a cell does. Linking a structure to its function is a skill examiners test often:
+- The **nucleus** keeps the DNA in one place, away from the reactions in the cytoplasm, and the DNA it holds controls the whole cell.
+- The **cell membrane** is a thin, flexible layer that lets some substances through but not others, so it can control what enters and leaves.
+- **Mitochondria** are where aerobic respiration happens, so cells that use a lot of energy have many of them. Muscle cells, which need energy to contract, are packed with mitochondria.
+- **Chloroplasts** contain chlorophyll to absorb light. Cells near the top surface of a leaf, which get the most light, are packed with chloroplasts.
+- **Ribosomes** make proteins, so cells that make a lot of protein have many of them; some cells in the pancreas, which make and release enzymes, are full of ribosomes.
+P: Bacterial cells have a part linked to its function too. Their **plasmids** are small rings of DNA that carry a few extra genes, which can help the bacterium survive; some carry genes for resistance to antibiotics.
+X: A cell has far more mitochondria than most cells do. Explain what this tells you about the cell.
+> Mitochondria are where aerobic respiration happens.
+> Respiration transfers the energy a cell needs.
+> So a cell with many mitochondria must need a lot of energy: it might be a muscle cell, which uses energy to contract.
+M3@2: A cell from the top surface of a leaf has many more chloroplasts than a cell from deeper in the leaf. Why? | It gets the most light, so it can photosynthesise more | It needs the most energy, so it has to respire much more | It has the thickest wall, so it needs more support | It makes the most protein for the rest of the leaf | Chloroplasts are where photosynthesis happens, and photosynthesis needs light. The top surface gets the most light, so packing chloroplasts there lets the leaf make the most food. Respiration happens in mitochondria and proteins are made on ribosomes.
+SA2@2: Muscle cells contain many more mitochondria than most other cells. Explain why. | Mitochondria are where aerobic respiration takes place, and respiration transfers the energy a cell needs. Muscle cells need a lot of energy to contract, so they need many mitochondria to release enough energy by respiration. | Respiration happens in mitochondria (aerobic) ; Respiration transfers (releases) energy for the cell ; Muscle cells need a lot of energy (to contract)
+K: Structure suits function: cells that need a lot of energy have many **mitochondria**, cells that get a lot of light have many **chloroplasts**, and cells that make a lot of protein have many **ribosomes**.
+IX: cell-parts-gcse
+H: Estimating relative sizes @3
+HOOK: In a photo of a cheek cell, the nucleus looks quite small. Is it a tenth of the cell's width, a fifth or a half? You can make a good estimate in seconds, without a ruler.
+P: To **estimate** is to make a quick, sensible guess based on what you can see. In cell biology you often estimate how big one part of a cell is compared with another, or with the whole cell, from a drawing, photo or micrograph (a photo taken through a microscope).
+P: A good way is to ask how many times one part would fit across another. If about five nuclei would fit side by side across a cell, the nucleus is about a fifth of the cell's width. If you know the real width of the cell, you can then estimate the real width of the nucleus.
+X: In a micrograph of an animal cell, the cell is 60 mm across and the nucleus is 12 mm across. The real cell is 40 µm across. Estimate the real width of the nucleus.
+> Find how many times the nucleus fits across the cell: 60 ÷ 12 = 5, so the nucleus is about a fifth of the cell's width.
+> The real cell is 40 µm across, so the nucleus is about 40 ÷ 5 = 8 µm across.
+> Check: the photo and the real cell are in the same proportions, so a fifth of the cell's width in the photo is a fifth in real life too.
+P: To estimate an **area**, such as how much of a cell the vacuole fills, lay a grid of squares over the picture. Count the squares the cell covers, counting a square only if more than half of it is covered, then count the squares the part covers in the same way. Compare the two counts.
+X: A grid is laid over a picture of a plant cell. The cell covers 40 squares and its permanent vacuole covers 26. Estimate the fraction of the cell's area the vacuole takes up.
+> Fraction of the area = squares the vacuole covers ÷ squares the cell covers = 26 ÷ 40.
+> 26 ÷ 40 = 0.65, which is about two thirds.
+> So the vacuole takes up about two thirds of the area of the cell in this picture.
+P: Use estimation when an exact answer isn't needed or isn't possible: the edges of parts in a picture are fuzzy, shapes are irregular, and one cell may not be typical. An estimate is also a quick check that a calculated answer is sensible.
+!: "A part that is a fifth of the cell's width also takes up a fifth of its area." Area depends on width times height. A round nucleus a fifth of the width of a round cell covers only about a twenty-fifth of its area (1/5 × 1/5 = 1/25).
+NUM2@3: In a drawing of a plant cell, the cell is 100 mm long and a chloroplast is 5 mm long. The real cell is 80 µm long. Estimate the real length of the chloroplast, in µm. | 4 | 0 | µm | The chloroplast fits 100 ÷ 5 = 20 times along the cell, so it is a twentieth of the cell's length. 80 µm ÷ 20 = 4 µm.
+M2@3: Why are relative sizes from a micrograph usually estimates rather than exact values? | Edges are fuzzy and one cell may not be typical of all such cells | Micrographs always show cells smaller than they really are | Sizes in cells can only be measured with an electron microscope | Estimates are needed only for the parts that are too small to see | The proportions in a micrograph match the real cell, but the edges of structures are blurred, shapes are irregular and cells vary, so careful estimates are as good as you can do. A micrograph can show a cell larger or smaller than life; that is its magnification.
+K: Estimate relative size by asking how many times one part fits across another; estimate area by counting grid squares. Estimates are enough when exact values aren't possible, and they check calculations.
+EXAM2#biology-u15-02-e1@1: Name three parts found in plant cells but not in animal cells, and describe the function of each. | 6 | A cellulose cell wall, which strengthens and supports the cell. Chloroplasts, which are where photosynthesis happens: their green chlorophyll absorbs light. A permanent vacuole, which holds cell sap and keeps the cell firm. | Cell wall ; Strengthens and supports the cell (cell wall) ; Chloroplasts ; Photosynthesis happens in chloroplasts (absorb light) ; Permanent vacuole ; Holds cell sap (keeps the cell firm) | Naming mitochondria or ribosomes, which animal cells have too ; Saying the cell wall controls what enters the cell, which is the membrane's job ; Naming the parts with no function, which scores only half the marks |  | One mark for each correct part and one for its matching function, so a list of names alone scores half. The commonest lost mark is giving the cell wall the membrane's job of controlling what goes in and out.
+EXAM2#biology-u15-02-e2@2: Explain why cells in the root of a plant have no chloroplasts. | 2 | Roots are underground, so their cells get no light. Chloroplasts are where photosynthesis happens, and photosynthesis needs light, so chloroplasts in a root cell would be no use. | Roots are underground (get no light) ; → Chloroplasts carry out photosynthesis, which needs light | Saying root cells don't need energy, which mixes up photosynthesis and respiration ; Stating only that roots have no light, without linking it to what chloroplasts do |  | An explain question needs a reason, linked to the science. The first mark is the fact that roots get no light; the second comes only if you link that to chloroplasts being for photosynthesis, which depends on light.
+EXAM3#biology-u15-02-e3@2: Explain why muscle cells contain many mitochondria. Link the structure to the function of muscle cells. | 3 | Muscle cells contract, and contraction needs a lot of energy. Mitochondria are where aerobic respiration happens, and respiration transfers energy. So having many mitochondria lets muscle cells release the energy they need. | Muscle cells need a lot of energy (to contract) ; Respiration happens in mitochondria (aerobic) ; → Respiration transfers (releases) the energy the cells need | Saying mitochondria make energy, rather than release it by respiration ; Saying mitochondria carry out photosynthesis ; Not naming respiration |  | The marks are for the structure (mitochondria, site of respiration), the function (muscle needs energy to contract) and the link between them. Energy is never made: say respiration transfers or releases it.
+EV: established | Animal and plant cells both contain a nucleus, cytoplasm, a cell membrane, mitochondria and ribosomes; plant cells also have a cellulose cell wall, and often chloroplasts and a large permanent vacuole.
+EV: established | Mitochondria are the site of aerobic respiration, ribosomes of protein synthesis and chloroplasts of photosynthesis; cells with a high demand for energy, such as muscle cells, have many mitochondria.
+T: Mitochondria | Parts of a cell where aerobic respiration takes place, transferring energy for the cell (one is a mitochondrion)
+T: Ribosomes | Tiny parts of a cell where proteins are made
+T: Chloroplast | A part of a plant cell where photosynthesis takes place; it contains green chlorophyll, which absorbs light
+T: Permanent vacuole | A large space in a plant cell filled with cell sap, which helps keep the cell firm
+T: Cell sap | The solution of sugars and salts in water that fills a plant cell's permanent vacuole
+T: Cellulose | The strong material plant and algal cell walls are made of, built from glucose
+T: Estimate | A quick, sensible judgement of a size or amount, made from what you can see
+Q: Name the five parts found in most animal cells. | A nucleus, a cell membrane, cytoplasm, ribosomes and mitochondria.
+Q: What does the cell membrane do? | It controls which substances go into and out of the cell.
+Q: Where in a cell does aerobic respiration happen? | In the mitochondria.
+Q: What is made on ribosomes? | Proteins.
+Q: Which three parts do plant cells have that animal cells don't? | A cellulose cell wall, chloroplasts and a permanent vacuole filled with cell sap. (Not every plant cell has chloroplasts.)
+Q: What is the cell wall made of, and what does it do? | Cellulose; it strengthens the cell and supports the plant.
+Q: Why do root cells have no chloroplasts? | They are underground and get no light, and chloroplasts are for photosynthesis, which needs light.
+Q: A nucleus is a fifth of a cell's width in a picture. The cell is 50 µm across. Estimate the nucleus's width. | About 10 µm (50 ÷ 5).
+SUM: Animal cells have a nucleus, cytoplasm, a cell membrane, mitochondria and ribosomes; plant cells have all of these too.
+SUM: Plant cells also have a cellulose cell wall for strength, and often chloroplasts for photosynthesis and a permanent vacuole filled with cell sap.
+SUM: Not every plant cell has chloroplasts: cells that get no light, such as root cells, have none.
+SUM: The number of each part suits the cell's job: many mitochondria in cells that use a lot of energy, many chloroplasts where there is most light.
+SUM: Estimate a part's relative size by how many times it fits across the cell, and its relative area by counting grid squares.
+SUM: Estimates are used when exact values aren't possible or needed, and to check that calculated answers are sensible.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.2 "Animal and plant cells" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 4.3 "Eukaryotic Cells": functions of the nucleus, plasma membrane, cytoplasm, ribosomes, mitochondria, chloroplasts, central vacuole and cellulose cell wall | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells
 `;

@@ -4,9 +4,10 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells",
  "ids": {
-  "u15-01": "Eukaryotes and prokaryotes"
+  "u15-01": "Eukaryotes and prokaryotes",
+  "u15-02": "Animal and plant cells"
  },
  "lessons": {
   "u15-01": {
@@ -18,6 +19,20 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.1.1.1.a",
     "aqa-gcse-biology:4.1.1.1.b",
     "aqa-gcse-biology:4.1.1.1.c"
+   ],
+   "publishedOn": "2026-12-05"
+  },
+  "u15-02": {
+   "topic": "biology/animal-and-plant-cells",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "39b985e577547881",
+   "reqs": [
+    "aqa-gcse-biology:4.1.1.2.a",
+    "aqa-gcse-biology:4.1.1.2.b",
+    "aqa-gcse-biology:4.1.1.2.c",
+    "aqa-gcse-biology:4.1.1.2.d",
+    "aqa-gcse-biology:4.1.1.2.e"
    ],
    "publishedOn": "2026-12-05"
   }

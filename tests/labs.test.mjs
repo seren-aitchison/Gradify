@@ -10,6 +10,7 @@ import { upgma, pdist, SEQS } from "../kit/labs/biology/phylo.js";
 import { simulate as heart } from "../kit/labs/biology/heart.js";
 import { COMPONENTS as MEMBRANE_PARTS, fluidity } from "../kit/labs/biology/membrane.js";
 import { simulate as flowSample, gateStats } from "../kit/labs/biology/gating.js";
+import { GCSE_PARTS } from "../kit/labs/biology/cell.js";
 import { THINGS as SIZES, standard, inUnit, ordersApart, seenWith, parseNumber, question, isRight } from "../kit/labs/biology/scale.js";
 import { capillary, alveolarPO2, sat } from "../kit/labs/biology/gas.js";
 import { gfr, glucose } from "../kit/labs/biology/kidney.js";
@@ -184,4 +185,11 @@ test("cell sizes lab: standard form, unit conversions, orders of magnitude, and 
   assert.ok(Number.isNaN(parseNumber("about 3")));
   for (let i = 0; i < 14; i++) { const q = question(i); assert.ok(isRight(q.answer, q.answer) && !isRight(q.answer * 10, q.answer) && !isRight(q.answer / 1000, q.answer), `question ${i}`); }
   assert.equal(question(1).to, "µm"); assert.ok(isRight(parseNumber("2500"), 2500));
+});
+
+test("GCSE cell parts: five shared by animal and plant cells, three only in plant cells", () => {
+  const where = (w) => Object.entries(GCSE_PARTS).filter(([, p]) => p.in === w).map(([id]) => id).sort();
+  assert.deepEqual(where("both"), ["cytoplasm", "membrane", "mito", "nucleus", "ribo"]);
+  assert.deepEqual(where("plant"), ["chloro", "vacuole", "wall"]);
+  for (const p of Object.values(GCSE_PARTS)) assert.ok(p.fn.length > 20 && p.detail.length > 20, p.name);
 });

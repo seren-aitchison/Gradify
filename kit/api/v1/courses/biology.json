@@ -2396,6 +2396,11 @@
      "id": "u15-01",
      "title": "Eukaryotes and prokaryotes",
      "module": "Cell biology"
+    },
+    {
+     "id": "u15-02",
+     "title": "Animal and plant cells",
+     "module": "Cell biology"
     }
    ]
   }
@@ -2412,6 +2417,18 @@
     "u15-01"
    ],
    "url": "https://getgradify.com/scigradify/biology/#/practice/cell-scale"
+  },
+  {
+   "id": "cell-parts-gcse",
+   "title": "Animal and plant cell parts",
+   "kind": "Explorer",
+   "sub": "Tap each part of an animal and a plant cell to see what it does, then switch to Test me and find the part you're asked for.",
+   "note": "Labelled diagram, not to scale: ribosomes are far smaller than drawn, and real cells hold many more mitochondria and ribosomes.",
+   "tasks": null,
+   "lessons": [
+    "u15-02"
+   ],
+   "url": "https://getgradify.com/scigradify/biology/#/practice/cell-parts-gcse"
   },
   {
    "id": "cell-explorer",
