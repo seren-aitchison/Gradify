@@ -411,6 +411,16 @@ function wireSavePanel() {
   });
   $("#save-google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
 }
+// the same save prompt on any other screen that has made something worth keeping (the Tools results: a video's notes,
+// a converted mind map), counted the same way. Only for someone signed out, where accounts are switched on. → shown?
+function mountSavePrompt(slot, where, title, line) {
+  if (!slot || store?.mode === "cloud" || !cloudConfigured()) return false;
+  document.querySelectorAll("#save-panel").forEach((x) => x.remove());   // one at a time: its ids are fixed
+  slot.innerHTML = savePanel(esc(title), esc(line));
+  wireSavePanel();
+  watchSavePrompt($("#save-panel"), where);   // counted once it's on screen (kit/core/save-prompt.js)
+  return true;
+}
 // once signed in: an easy way to bring a study group along (tagged, so invites show up in first_touch)
 function sharePanel() {
   return `<article class="panel glass share-panel"><div><h3>Revising with friends?</h3><p class="sub">Send them Gradify. They can turn their own notes into checked flashcards in about a minute, free.</p></div>
@@ -668,7 +678,7 @@ async function renderNew(arg) {
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them.</span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
       ${needsSetup(profile) ? "" : `<p class="sub new-ctx">${icon("book")}<span>For <b>${esc(subjectOf(profile.site || s.n))}</b>${profile.level ? ` · ${esc((ONB_LEVELS.find(([v]) => v === profile.level) || [, ""])[1])}` : ""}: the questions are pitched to it. <a href="#/account">Change</a></span></p>`}
-      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.txt,.md,application/pdf,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a PDF here or choose a file</span><span class="dz-touch">Choose a PDF or a text file</span></b><em>PDF, .txt or .md · one lecture or topic works best</em></span></label>
+      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a PDF here or choose a file</span><span class="dz-touch">Choose a PDF, PowerPoint or text file</span></b><em>PDF, PowerPoint (.pptx), .txt or .md · one lecture or topic works best</em></span></label>
       <label class="sr-only" for="text">Or paste your notes</label>
       <textarea id="text" name="text" rows="8" placeholder="…or paste your notes here"></textarea>
       <label class="title-field"><span>Title</span><input id="title" name="title" placeholder="e.g. Cardiac cycle, lecture 4" maxlength="120"></label>
@@ -693,7 +703,7 @@ async function renderNew(arg) {
       }
       pages = (text.match(/\f/g) || []).length || null;
       status.textContent = text.trim() ? `Read ${text.trim().split(/\s+/).length.toLocaleString("en-GB")} words from ${file.name}.` : "This PDF has no selectable text, so Gradify can't read it on this device. Paste your notes in instead.";
-    } catch { status.textContent = "Couldn't read that file. Try a PDF with selectable text, or a .txt file."; }
+    } catch (err) { status.textContent = /pptx|\.ppt\b/i.test(file.name) && err?.message ? err.message : "Couldn't read that file. Try a PDF with selectable text, a .pptx, or a .txt file."; }
   }
   $("#file").addEventListener("change", (e) => take(e.target.files[0]));
   const drop = $("#drop");
@@ -1111,7 +1121,7 @@ routes.library = renderNotes;
 routes.notes = async () => (await import("../notes/kb/view.js")).renderNotesKb(view, { store, toast, site: profile.site || SITE || "Gradify", profile });
 routes.jot = (arg) => renderJot(view, arg, { toast });
 // Tools (kit/tools): the lesson search, mind map creator, flashcard creator and notes converter, loaded when opened
-routes.tools = async () => (await import("../tools/tools.js")).renderTools(view, { store, toast, site: profile.site || "Gradify", pricing: PRICING });
+routes.tools = async () => (await import("../tools/tools.js")).renderTools(view, { store, toast, site: profile.site || "Gradify", pricing: PRICING, savePrompt: mountSavePrompt });
 
 // ---------- Revision session ----------
 // Answering a card: first say how sure you are (that's evidence too: confident wrong answers point

@@ -9,7 +9,7 @@ every two weeks, and they decide the 1 February 2027 gate.
 
 | Workstream | Searches | Pages |
 |---|---|---|
-| 1 Study-tool landing pages | 65 | PDF to flashcards, YouTube to flashcards, lecture notes to mind map, Quizlet alternatives and the revision timetable generator (existing); AI flashcard maker, notes to flashcards, PowerPoint to flashcards and study guide maker (planned) |
+| 1 Study-tool landing pages | 65 | PDF, notes and PowerPoint to flashcards, study guide maker, YouTube to flashcards, lecture notes to mind map, Quizlet alternatives and the revision timetable generator; AI flashcard maker on hold (below) |
 | 2 US finals tools | 36 | citation, GPA, final-grade and weighted-grade tools (existing); good-GPA and note-taking pages (planned) |
 | 3 UK university and professional | 49 | Harvard referencing, dissertation, literature review, SQE and NMC Code pages (planned); citation, degree classification and nursing pages (existing) |
 | 4 Search features | 13 | equation tools that get MathSolver markup (existing) |
@@ -21,6 +21,10 @@ Tiers follow the plan's targets:
 - `long`: top 5 in 3 to 6 months.
 - `mid`: top 10 in 6 to 12 months.
 - `head`: tracked, not promised.
+
+**On hold:** the 11 "AI flashcard maker" searches. Gradify AI hasn't launched, and the free flashcard maker runs on the
+device without AI. A page aimed at those searches would claim something Gradify doesn't do yet, so it waits for the
+launch. Until then the searches stay on the list as a baseline.
 
 ## Evidence
 
