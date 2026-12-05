@@ -4,11 +4,12 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
-  "u15-03": "Cell specialisation"
+  "u15-03": "Cell specialisation",
+  "u15-04": "Cell differentiation"
  },
  "lessons": {
   "u15-01": {
@@ -45,6 +46,18 @@ export const PUBLISHED = {
    "reqs": [
     "aqa-gcse-biology:4.1.1.3.a",
     "aqa-gcse-biology:4.1.1.3.b"
+   ],
+   "publishedOn": "2026-12-05"
+  },
+  "u15-04": {
+   "topic": "biology/cell-differentiation",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "ac6b24fcf0217bdf",
+   "reqs": [
+    "aqa-gcse-biology:4.1.1.4.a",
+    "aqa-gcse-biology:4.1.1.4.b",
+    "aqa-gcse-biology:4.1.1.4.c"
    ],
    "publishedOn": "2026-12-05"
   }

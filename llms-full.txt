@@ -1850,6 +1850,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Devolution: The transfer of powers from the UK Parliament to the governments of Scotland, Wales and Northern Ireland (https://getgradify.com/terms/devolution/)
 - Diabetic ketoacidosis: A dangerous build-up of ketones due to lack of insulin (https://getgradify.com/terms/diabetic-ketoacidosis/)
 - Diastolic pressure: The lowest arterial pressure, when the heart relaxes between beats (https://getgradify.com/terms/diastolic-pressure/)
+- Differentiation: The process by which an unspecialised cell becomes specialised (https://getgradify.com/terms/differentiation/)
 - Diffusion: The net movement of particles from a region of higher concentration to a region of lower concentration (https://getgradify.com/terms/diffusion/)
 - Digital exclusion: Being unable to use digital services because of lack of access, skills or confidence (https://getgradify.com/terms/digital-exclusion/)
 - Discourse: A system of statements and practices that constructs objects and subjects (https://getgradify.com/terms/discourse/)

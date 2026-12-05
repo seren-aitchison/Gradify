@@ -77959,5 +77959,87 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "bio-gcse-differentiation": {
+  "title": "One fertilised egg, many kinds of cell",
+  "caption": "A fertilised egg divides again and again. The early embryo's cells can still become any type of cell, but as the animal develops they differentiate: each line of cells gains the parts it needs for one job and becomes specialised. Most specialised animal cells can no longer become another type.",
+  "alt": "Arrows lead from a fertilised egg to an early embryo cell, which branches to three specialised cells: a nerve cell, a muscle cell and a red blood cell.",
+  "description": [
+   "A fertilised egg can give rise to every type of cell in the body.",
+   "Its divisions make the cells of the early embryo, which can still become any type of cell.",
+   "Embryo cells differentiate into specialised cells, such as nerve cells, muscle cells and red blood cells.",
+   "Once specialised, most animal cells can't become a different type."
+  ],
+  "course": "biology",
+  "lesson": "Cell differentiation",
+  "also": [],
+  "renderer": "lineage",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell differentiation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "a fertilised egg is totipotent",
+    "ok": true,
+    "detail": "drawn as totipotent"
+   },
+   {
+    "name": "a embryonic stem cell is pluripotent",
+    "ok": true,
+    "detail": "drawn as pluripotent"
+   },
+   {
+    "name": "a nerve cell is specialised",
+    "ok": true,
+    "detail": "drawn as specialised"
+   },
+   {
+    "name": "a muscle cell is specialised",
+    "ok": true,
+    "detail": "drawn as specialised"
+   },
+   {
+    "name": "a red blood cell is specialised",
+    "ok": true,
+    "detail": "drawn as specialised"
+   },
+   {
+    "name": "a fertilised egg gives rise to a embryonic stem cell: potency narrows or stays, never widens",
+    "ok": true,
+    "detail": "totipotent → pluripotent"
+   },
+   {
+    "name": "a embryonic stem cell gives rise to a nerve cell: potency narrows or stays, never widens",
+    "ok": true,
+    "detail": "pluripotent → specialised"
+   },
+   {
+    "name": "a embryonic stem cell gives rise to a muscle cell: potency narrows or stays, never widens",
+    "ok": true,
+    "detail": "pluripotent → specialised"
+   },
+   {
+    "name": "a embryonic stem cell gives rise to a red blood cell: potency narrows or stays, never widens",
+    "ok": true,
+    "detail": "pluripotent → specialised"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

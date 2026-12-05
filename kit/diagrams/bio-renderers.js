@@ -730,7 +730,7 @@ function routeChecks(spec) {
   return out;
 }
 const POTENCY = ["totipotent", "pluripotent", "multipotent", "unipotent", "specialised"];
-export const CELL_POTENCY = { zygote: "totipotent", "inner cell mass": "pluripotent", "embryonic stem cell": "pluripotent", "induced pluripotent stem cell": "pluripotent", "haematopoietic stem cell": "multipotent", "erythroid progenitor": "unipotent", "epidermal stem cell": "unipotent", "red blood cell": "specialised", keratinocyte: "specialised", "skin fibroblast": "specialised" };
+export const CELL_POTENCY = { zygote: "totipotent", "fertilised egg": "totipotent", "nerve cell": "specialised", "muscle cell": "specialised", "inner cell mass": "pluripotent", "embryonic stem cell": "pluripotent", "induced pluripotent stem cell": "pluripotent", "haematopoietic stem cell": "multipotent", "erythroid progenitor": "unipotent", "epidermal stem cell": "unipotent", "red blood cell": "specialised", keratinocyte: "specialised", "skin fibroblast": "specialised" };
 function lineageChecks(spec) {
   const N = Object.fromEntries(spec.nodes.map((n) => [n.id, n])), out = [];
   for (const n of spec.nodes) out.push(check(`a ${n.cell} is ${CELL_POTENCY[n.cell] || "?"}`, CELL_POTENCY[n.cell] === n.potency, `drawn as ${n.potency}`));
