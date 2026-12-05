@@ -233,6 +233,36 @@ export function groupSections(sections) {
   }
   return groups;
 }
+// ---------- a diagram on each topic's tile, taken from the topic's own lessons ----------
+const DIAGRAMS = "../diagrams/";
+/**
+ * One diagram per topic (pure; tests/topic-diagrams.test.mjs): the first diagram of the first lesson that fully
+ * teaches one of its sections, then of any lesson that teaches part of one, skipping diagrams an earlier topic already
+ * has, so no two tiles show the same picture. byLesson is { lessonId: [diagramId, …] }; has(id) says the lesson exists.
+ */
+export function topicDiagrams(groups, byLesson, has = () => true) {
+  const used = new Set();
+  return groups.map((gr) => {
+    const ls = gr.sections.flatMap((x) => x.lessons).filter((l) => has(l.id));
+    for (const l of [...ls.filter((l) => l.band !== "partly"), ...ls.filter((l) => l.band === "partly")]) {
+      const id = (byLesson[l.id] || []).find((x) => !used.has(x));
+      if (id) { used.add(id); return id; }
+    }
+    return null;
+  });
+}
+let artN = 0;
+function fillTileArt(box) {
+  box.querySelectorAll(".gx-pw-art[data-dg]").forEach((el) => {
+    fetch(new URL(`${DIAGRAMS}svg/${el.dataset.dg}.wide.svg`, import.meta.url)).then((r) => (r.ok ? r.text() : "")).then((svg) => {
+      if (!/^\s*<svg[\s>]/.test(svg)) { el.remove(); return; }
+      // ids made unique, as several diagrams share a page; the tile's own text names the topic, so the picture is decoration
+      const n = ++artN;
+      el.innerHTML = svg.replace(/id="([^"]+)"/g, `id="$1-t${n}"`).replace(/url\(#([^)]+)\)/g, `url(#$1-t${n})`).replace(/\srole="img"/, "").replace(/\saria-label="[^"]*"/, "");
+      el.classList.add("on");
+    }).catch(() => el.remove());
+  });
+}
 // one colour per topic, dark enough for white text and clear on both themes
 const TOPIC_COLOURS = ["#047857", "#1d4ed8", "#be185d", "#b45309", "#6d28d9", "#0e7490", "#4d7c0f", "#b91c1c", "#4338ca", "#c2410c"];
 function wireSpec(root, n, lessonTitle, topicNames = new Map()) {
@@ -246,7 +276,9 @@ function wireSpec(root, n, lessonTitle, topicNames = new Map()) {
   }
   const box = root.querySelector?.("[data-wb-sections]:not([data-filled])"); if (!box || typeof fetch === "undefined") return;
   box.dataset.filled = "1";
-  fetch(new URL(`../curriculum/catalogue/${box.dataset.wbSections}.json`, import.meta.url)).then((r) => (r.ok ? r.json() : null)).then((d) => {
+  const getJson = (path) => fetch(new URL(path, import.meta.url)).then((r) => (r.ok ? r.json() : null));
+  // the lessons' own diagrams (kit/diagrams/lessons.json): optional, so the topics still show if it doesn't load
+  Promise.all([getJson(`../curriculum/catalogue/${box.dataset.wbSections}.json`), getJson(`${DIAGRAMS}lessons.json`).catch(() => null)]).then(([d, art]) => {
     if (!d) { box.querySelector("p").textContent = "The topics didn't load. Try again in a moment."; return; }
     const course = d.course || box.dataset.course, done = course ? courseDone(course) : {};
     const L = (id) => lessonTitle.get(`${course}:${id}`);
@@ -258,6 +290,7 @@ function wireSpec(root, n, lessonTitle, topicNames = new Map()) {
     const stats = groups.map((gr, i) => { const ids = [...new Set(gr.sections.flatMap((x) => x.lessons.map((l) => l.id)))].filter((id) => L(id));
       return { colour: TOPIC_COLOURS[i % TOPIC_COLOURS.length], total: ids.length, done: ids.filter((id) => done[id]).length }; });
     const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
+    const pics = topicDiagrams(groups, art?.[course] || {}, (id) => Boolean(L(id)));
     const chip = (l) => { const t = L(l.id), d = done[l.id], part = l.band === "partly", isNext = l.id === nextId;
       return `<a href="${esc(t.href)}" class="${d ? "done" : ""}${part ? " partly" : ""}${isNext ? " next" : ""}"${part ? ' title="Teaches part of this section"' : ""}>${d ? `<span class="gx-pw-tick" aria-hidden="true">✓</span>` : isNext ? `<span class="gx-pw-nexttag">Next</span>` : ""}${esc(t.title)}${part ? `<span class="sr-only"> (teaches part of this section)</span>` : ""}${d ? `<span class="sr-only"> (done)</span>` : ""}</a>`; };
     const row = (x) => { const ls = x.lessons.filter((l) => L(l.id));
@@ -270,7 +303,7 @@ function wireSpec(root, n, lessonTitle, topicNames = new Map()) {
         <span class="gx-pw-stack" role="img" aria-label="Lessons by topic: ${esc(groups.map((gr, i) => `${gr.title} ${stats[i].done} of ${stats[i].total}`).join(", "))}">${groups.map((gr, i) => stats[i].total ? `<i style="--hue:${stats[i].colour};flex:${stats[i].total}"><b style="width:${pct(stats[i].done, stats[i].total)}%"></b></i>` : "").join("")}</span>
         <div class="gx-pw-progact">${next ? `<a class="btn btn-light lg" href="${esc(L(next).href)}">${doneN ? "Continue" : "Start"}: ${esc(L(next).title)} →</a>` : `<span class="gx-pw-alldone">Every matched lesson done ✓</span>`}${mastery ? `<a class="gx-pw-alt" href="${esc(mastery)}">Check yourself against every point</a>` : ""}</div>
       </div>` : ""}
-      <ul class="gx-pw-map" aria-label="Topics">${groups.map((gr, i) => `<li><button type="button" class="gx-pw-tile${i === openAt ? " on" : ""}" style="--hue:${stats[i].colour}" data-goto="${i}">${ring(pct(stats[i].done, stats[i].total))}<span class="gx-pw-tileref">${esc(gr.key)}</span><b>${esc(gr.title)}</b><small>${stats[i].total ? `${stats[i].done}/${stats[i].total} lessons` : "No lessons yet"}</small></button></li>`).join("")}</ul>
+      <ul class="gx-pw-map" aria-label="Topics">${groups.map((gr, i) => `<li><button type="button" class="gx-pw-tile${i === openAt ? " on" : ""}" style="--hue:${stats[i].colour}" data-goto="${i}">${pics[i] ? `<span class="gx-pw-art" data-dg="${esc(pics[i])}" aria-hidden="true"></span>` : ""}${ring(pct(stats[i].done, stats[i].total))}<span class="gx-pw-tileref">${esc(gr.key)}</span><b>${esc(gr.title)}</b><small>${stats[i].total ? `${stats[i].done}/${stats[i].total} lessons` : "No lessons yet"}</small></button></li>`).join("")}</ul>
       ${groups.map((gr, i) => `<details class="gx-pw-topic" id="gx-pw-t${i}" style="--hue:${stats[i].colour}"${i === openAt ? " open" : ""}><summary><span class="gx-pw-ref">${esc(gr.key)}</span><span class="gx-pw-ttl">${esc(gr.title)}</span><span class="gx-pw-tprog"><span class="gx-pw-bar"><i style="width:${pct(stats[i].done, stats[i].total)}%"></i></span><small>${stats[i].done}/${stats[i].total}</small></span></summary><ol class="gx-pw-secs">${gr.sections.map(row).join("")}</ol></details>`).join("")}
       <p class="gx-pw-honest">${/checked by AI/.test(d.note || "") ? "Section numbers are from the board's published specification. Gradify wrote each summary in its own words, and AI checked that each lesson teaches its section; a teacher hasn't reviewed them yet." : /written by Gradify/.test(d.note || "") ? "The board's document has no usable headings, so Gradify grouped its content into topics and summarised each in its own words. Lessons were matched automatically and haven't been checked by a teacher yet." : "Section numbers and headings are from the board's published specification. The lessons were matched to each section automatically from its wording and haven't been checked by a teacher yet."} Use the board's own document as the final word.</p>`;
     // the map opens its topic and takes you there; opening a topic lights up its tile
@@ -278,6 +311,7 @@ function wireSpec(root, n, lessonTitle, topicNames = new Map()) {
     const light = (i) => tiles.forEach((t, k) => t.classList.toggle("on", k === i));
     tiles.forEach((t) => t.addEventListener("click", () => { const det = topics[+t.dataset.goto]; if (!det) return; det.open = true; light(+t.dataset.goto); det.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); det.querySelector("summary")?.focus({ preventScroll: true }); }));
     topics.forEach((det, i) => det.addEventListener("toggle", () => { if (det.open) light(i); }));
+    fillTileArt(box);
   }).catch(() => { box.querySelector("p").textContent = "The topics didn't load. Try again in a moment."; });
 }
 

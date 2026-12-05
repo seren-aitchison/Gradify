@@ -425,6 +425,14 @@ html[data-motion="reduce"] :is(.gx-toast, .gx-layer, .gx-dialog, .gx-panel, .gx-
 .gx-pw-tile.on { border-color: var(--hue); box-shadow: 0 0 0 2px var(--hue) inset; }
 .gx-pw-tile:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
 .gx-pw-tile .gx-pw-ring { grid-row: 1 / 4; width: 40px; height: 40px; }
+/* the topic's diagram, a banner across the top of its tile; it keeps its space while it loads, so nothing jumps.
+   Always drawn light: at this size the dark-theme lines are too faint to read on black */
+.gx-pw-tile:has(.gx-pw-art) { grid-template-rows: auto auto auto auto; }
+.gx-pw-tile:has(.gx-pw-art) .gx-pw-ring { grid-row: 2 / 5; }
+.gx-pw-art { grid-column: 1 / -1; display: grid; place-items: center; height: 92px; margin: -2px -2px 10px; padding: 6px; border-radius: 10px; color-scheme: light; background: var(--vx-panel); border: 1px solid color-mix(in srgb, var(--hue) 22%, transparent); overflow: hidden; opacity: 0; transition: opacity .25s; }
+.gx-pw-art.on { opacity: 1; }
+.gx-pw-art svg { width: 100% !important; height: 100% !important; max-width: none !important; }
+@media (prefers-reduced-motion: reduce) { .gx-pw-art { transition: none; } }
 .gx-pw-tileref { justify-self: start; padding: 1px 7px; border-radius: 999px; background: var(--hue); color: #fff; font: 700 11px var(--mono, ui-monospace, monospace); }
 .gx-pw-tile b { font-size: 14.5px; line-height: 1.25; margin-top: 3px; }
 .gx-pw-tile small { color: var(--mute); font-size: 12.5px; }
@@ -463,6 +471,7 @@ html[data-motion="reduce"] :is(.gx-toast, .gx-layer, .gx-dialog, .gx-panel, .gx-
   .gx-pw-map { grid-template-columns: 1fr 1fr; gap: 8px; }
   .gx-pw-tile { grid-template-columns: 1fr; grid-template-rows: none; align-content: start; align-items: start; padding: 10px 12px; }
   .gx-pw-tile .gx-pw-ring { display: none; }
+  .gx-pw-art { height: 64px; margin: 0 0 8px; padding: 4px; }
   .gx-pw-secs li { grid-template-columns: 1fr; gap: 2px; }
   .gx-pw-tprog .gx-pw-bar { width: 56px; }
 }
