@@ -2,6 +2,7 @@
 // Each tool works in the browser with no account (assets/study-tools.js), and each page answers its question in the
 // first two sentences, so search snippets and AI assistants can quote it.
 import { faq, related, optIn, esc } from "./shell.mjs";
+import { FREE } from "../../kit/data/limits.js";
 import { TOOLS2, CATS } from "./tools2.mjs";
 import { toolExtraHtml, seriesNav, stagesBlock } from "./links.mjs";
 
@@ -223,7 +224,7 @@ export const LANDINGS = [
     h1: "Turn a PDF into flashcards, checked against your notes", cta: ["/app.html#/new", "Upload a PDF"],
     answer: "Choose a PDF of your lecture notes or slides below and Gradify turns it into flashcards in about a minute, free and with no sign-up. Every card links to the exact line in your notes it came from, and any card that doesn't fully match is marked <em>to check</em>.",
     updated: "2026-12-05",
-    tool: { label: "Choose a PDF or drop it here", accept: ".pdf,.txt,.md,application/pdf,text/plain", hint: "A PDF with selectable text, .txt or .md · one lecture or topic works best", button: "Make my flashcards" },
+    tool: { label: "Choose a PDF or drop it here", accept: ".pdf,.pptx,.txt,.md,application/pdf,text/plain", hint: "A PDF with selectable text, .txt or .md · one lecture or topic works best", button: "Make my flashcards" },
     // real output: the app's on-device extractor (kit/notes/engine.js) run on its sample notes (kit/notes/studio.js
     // SAMPLE), 5 Dec 2026: 19 cards from 13 lines, all matched to a line. Re-run if the extractor changes.
     example: {
@@ -238,7 +239,74 @@ export const LANDINGS = [
     },
     steps: [["Upload your PDF", "Drop in a PDF with selectable text (most lecture slides and typed notes), a .txt or .md file, or paste your notes."], ["Get flashcards and a mind map", "Gradify picks out definitions, processes, causes and key facts, and writes question-and-answer cards, plus a mind map of the topic."], ["Check every card", "Each card shows the line it came from. Edit, regenerate or delete any card marked to check."], ["Revise at the right time", "Rate each card as you go and spaced repetition brings it back just before you'd forget, paced to your exam date."]],
     why: "Generic AI tools can invent facts that aren't in your course. Gradify's cards come only from what you uploaded, and you can see the evidence for each one, so you revise what your lecturer actually taught.",
-    faq: [["Can I turn a PDF into flashcards for free, without signing up?", "Yes. Making and revising flashcards from a PDF is free and needs no account: the cards are kept on the device you made them on. If you want them on every device, Gradify asks you to create a free account, which needs no card."], ["Will the flashcards match my exam board?", "They come only from what you upload, so they follow your own notes, revision guide pages or specification. Gradify doesn't check them against an exam board's specification, so use your board's specification to check you've covered everything."], ["Is my PDF uploaded anywhere?", "Without an account, your PDF is read and turned into cards in your browser, on your device. When you're signed in to a Gradify account, your notes are sent to Gradify's servers to make the pack."], ["Does it work with scanned PDFs or handwriting?", "PDFs need selectable text. For handwriting or photos, use Handwriting to text in Gradify's tools first."], ["Can I export to Anki?", "Your cards and packs can be downloaded from your account. See the <a href=\"/compare/gradify-vs-anki/\">Gradify vs Anki</a> page for how the two fit together."]],
+    faq: [["Can I turn a PDF into flashcards for free, without signing up?", "Yes. Making and revising flashcards from a PDF is free and needs no account: the cards are kept on the device you made them on. If you want them on every device, Gradify asks you to create a free account, which needs no card."], ["How many flashcard sets can I make free?", `The free plan includes ${FREE.flashcards} flashcard sets, with spaced repetition. <a href="/pricing.html">Gradify Pro</a> is for more.`], ["Will the flashcards match my exam board?", "They come only from what you upload, so they follow your own notes, revision guide pages or specification. Gradify doesn't check them against an exam board's specification, so use your board's specification to check you've covered everything."], ["Is my PDF uploaded anywhere?", "Without an account, your PDF is read and turned into cards in your browser, on your device. When you're signed in to a Gradify account, your notes are sent to Gradify's servers to make the pack."], ["Does it work with scanned PDFs or handwriting?", "PDFs need selectable text. For handwriting or photos, use Handwriting to text in Gradify's tools first."], ["Can I export to Anki?", "Your cards and packs can be downloaded from your account. See the <a href=\"/compare/gradify-vs-anki/\">Gradify vs Anki</a> page for how the two fit together."]],
+  },
+  {
+    slug: "notes-to-flashcards", name: "Notes to flashcards", line: "Paste any notes, get flashcards checked against them.", updated: "2026-12-06",
+    title: "Notes to Flashcards: Free Converter, No Sign-Up",
+    description: "Paste your notes or upload a file and get flashcards free, with no sign-up. Every card is matched to the line of your notes it came from.",
+    h1: "Turn your notes into flashcards", cta: ["/app.html#/new", "Paste my notes"],
+    answer: "Paste your notes below, typed, copied from Notion, Google Docs or OneNote, or in your own shorthand, and Gradify turns them into flashcards in about a minute, free and with no sign-up. Every card shows the line of your notes it came from, so you can check it.",
+    tool: { pasteFirst: true, label: "Or choose a file", accept: ".pdf,.pptx,.txt,.md,application/pdf,text/plain", hint: "PDF, PowerPoint (.pptx), .txt or .md", button: "Make my flashcards", placeholder: "Paste your notes here: full sentences, “term: definition” lines, bullet points or shorthand" },
+    // real output: kit/notes/engine.js on the device, 6 Dec 2026, from these six lines: 5 cards, all matched to a line
+    example: {
+      head: "Six lines of typed notes",
+      notes: ["Photosynthesis - lecture 2", "photosynthesis = process by which plants make glucose from carbon dioxide and water using light energy", "chlorophyll is the green pigment that absorbs light", "the light-dependent reactions happen in the thylakoid membranes", "the Calvin cycle happens in the stroma", "limiting factor = the factor in shortest supply that limits the rate of a reaction"],
+      cards: [
+        ["What is photosynthesis?", "Process by which plants make glucose from carbon dioxide and water using light energy.", "photosynthesis = process by which plants make glucose from carbon dioxide and water using light energy"],
+        ["What is chlorophyll?", "Green pigment that absorbs light.", "chlorophyll is the green pigment that absorbs light"],
+        ["The _____ cycle happens in the stroma.", "Calvin", "the Calvin cycle happens in the stroma"],
+      ],
+      note: "Made on this device from the six lines shown: 5 cards (3 shown), every one matched to a line. Shorthand like “=” works; a heading alone doesn't become a card.",
+    },
+    steps: [["Paste your notes", "Copy them from wherever they live: a document, Notion, OneNote, an email to yourself. Or choose a PDF, PowerPoint or text file."], ["Get flashcards", "Gradify picks out definitions, processes, causes and key facts, and writes question-and-answer and fill-the-gap cards."], ["Check every card", "Each card shows the line it came from. Edit or delete any card marked to check."], ["Revise at the right time", "Rate each card as you go and spaced repetition brings it back just before you'd forget, paced to your exam date."]],
+    why: "Writing flashcards by hand takes longer than learning from them. Gradify does the writing, but only from your own words, so the cards follow what your teacher or lecturer actually covered, and you can see the evidence for each one. Notes in full sentences or “term: definition” lines give the best cards.",
+    faq: [["What notes work best?", "Notes in full sentences, or as “term: definition” or “term = definition” lines, one topic or lecture at a time. Very short fragments and headings on their own don't make cards."], ["Can I turn handwritten notes into flashcards?", "Yes, in two steps: use <a href=\"/features/handwriting-to-text/\">Handwriting to text</a> to turn a photo or tablet writing into text on your device, then paste that text here."], ["Can I use notes from Notion, Google Docs or OneNote?", "Yes: copy and paste them, or export them as PDF, .txt or .md and choose the file."], ["Is it free without signing up?", `Yes. Making and revising flashcards needs no account, and the cards are kept on the device you made them on. To keep them on every device, Gradify asks you to create a free account (no card). The free plan includes ${FREE.flashcards} flashcard sets.`], ["Are my notes uploaded anywhere?", "Without an account, your notes are turned into cards in your browser, on your device. When you're signed in to a Gradify account, they're sent to Gradify's servers to make the pack."]],
+  },
+  {
+    slug: "powerpoint-to-flashcards", name: "PowerPoint to flashcards", line: "Lecture slides and speaker notes into flashcards.", updated: "2026-12-06",
+    title: "PowerPoint to Flashcards: Free, No Sign-Up, From Your Slides",
+    description: "Turn a PowerPoint (.pptx) into flashcards free, with no sign-up: the text on every slide and the speaker notes, read on your device.",
+    h1: "Turn PowerPoint slides into flashcards", cta: ["/app.html#/new", "Choose a PowerPoint"],
+    answer: "Choose a PowerPoint file (.pptx) below and Gradify reads the text on every slide, and the speaker notes, in your browser, then turns it into flashcards in about a minute. It's free, there's no sign-up, and every card shows the line of the slide it came from.",
+    tool: { label: "Choose a PowerPoint or drop it here", accept: ".pptx,.pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,application/pdf", hint: "A .pptx file (from PowerPoint, Google Slides or Keynote) or a PDF of the slides", button: "Make my flashcards" },
+    // real output: kit/notes/pptx.js then kit/notes/engine.js on the device, 6 Dec 2026, from a three-slide sample deck
+    // (tests/fixtures/cell-cycle-sample.pptx): 11 cards, all matched, one of them from the speaker notes
+    example: {
+      head: "Three slides on the cell cycle",
+      notes: ["Slide 1 · The cell cycle is the series of stages a cell goes through to divide into two daughter cells", "Slide 1 · Mitosis is the division of the nucleus into two identical nuclei", "Slide 3 · Cytokinesis is the division of the cytoplasm to form two cells", "Speaker notes, slide 3 · Cytokinesis usually overlaps with telophase."],
+      cards: [
+        ["What is the cell cycle?", "Series of stages a cell goes through to divide into two daughter cells.", "The cell cycle is the series of stages a cell goes through to divide into two daughter cells"],
+        ["Explain the difference between mitosis and cytokinesis.", "Mitosis is the division of the nucleus into two identical nuclei, whereas cytokinesis is the division of the cytoplasm to form two cells.", "Mitosis is the division of the nucleus into two identical nuclei"],
+        ["Cytokinesis usually overlaps with _____.", "telophase", "Cytokinesis usually overlaps with telophase"],
+      ],
+      note: "Made on this device from a three-slide sample presentation: 11 cards (3 shown), every one matched to a line on a slide or in the speaker notes.",
+    },
+    steps: [["Choose your slides", "A .pptx from PowerPoint, or from Google Slides (File › Download › Microsoft PowerPoint) or Keynote (File › Export To › PowerPoint). A PDF of the slides works too."], ["Gradify reads every slide", "The text on each slide, in the order you present them, and the speaker notes underneath."], ["Get flashcards", "Definitions, stages, causes and key facts become question-and-answer and fill-the-gap cards, each showing the line it came from."], ["Revise at the right time", "Spaced repetition brings each card back just before you'd forget it, paced to your exam date."]],
+    why: "Lecture slides are where most of a course's key terms first appear, and they're easy to scroll past and hard to remember. Turning them into questions you answer from memory is <a href=\"/glossary/active-recall/\">active recall</a>. Slides written as single words or pictures give fewer cards: add a line of speaker notes, or paste your own notes alongside.",
+    faq: [["Does it read the speaker notes?", "Yes. The text under each slide in the notes pane is read with that slide, and often makes the best cards."], ["Can I use Google Slides or Keynote?", "Yes. In Google Slides choose File › Download › Microsoft PowerPoint (.pptx); in Keynote, File › Export To › PowerPoint. Then choose that file here."], ["What about old .ppt files?", "Older .ppt files can't be read on your device. Open the file in PowerPoint and save it as .pptx or PDF first."], ["Does it read text in pictures and diagrams?", "No. Only text typed on the slides and in the speaker notes is read. Text inside images isn't."], ["Is my presentation uploaded anywhere?", "Without an account, the file is read and turned into cards in your browser, on your device. When you're signed in to a Gradify account, the text is sent to Gradify's servers to make the pack."], ["Is it free?", `Yes, with no sign-up. The free plan includes ${FREE.flashcards} flashcard sets; a free account (no card) keeps them on every device.`]],
+  },
+  {
+    slug: "study-guide-maker", name: "Study guide maker", line: "Key terms by topic, a mind map and flashcards from your notes.", updated: "2026-12-06",
+    title: "Study Guide Maker: Free, No Sign-Up, From Your Own Notes",
+    description: "Paste notes or upload a PDF or PowerPoint and get a study guide: key terms grouped by topic, a memory hook, a mind map and flashcards. Free.",
+    h1: "Make a study guide from your notes", cta: ["/app.html#/tools/convert", "Open the study guide maker"],
+    answer: "Paste your notes or choose a file below and Gradify makes a study guide from them: key terms and definitions grouped by topic, with a memory hook, plus a mind map and flashcards from the same notes. Free, in your browser, with no sign-up.",
+    tool: { pasteFirst: true, label: "Or choose a file", accept: ".pdf,.pptx,.txt,.md,application/pdf,text/plain", hint: "PDF, PowerPoint (.pptx), .txt or .md", button: "Make my study guide", placeholder: "Paste the notes for one topic or lecture" },
+    // real output: kit/tools/convert.js (packOf, cheatsheetOf) on the device, 6 Dec 2026, from these lines
+    example: {
+      kind: "sheet",
+      head: "Five lines of notes",
+      notes: ["photosynthesis = process by which plants make glucose from carbon dioxide and water using light energy", "chlorophyll is the green pigment that absorbs light", "the light-dependent reactions happen in the thylakoid membranes", "the Calvin cycle happens in the stroma", "limiting factor = the factor in shortest supply that limits the rate of a reaction"],
+      tiles: [
+        { name: "Key terms", hook: "PCL", items: [["Photosynthesis", "process by which plants make glucose from carbon dioxide and water using light energy"], ["Chlorophyll", "green pigment that absorbs light"], ["Limiting factor", "the factor in shortest supply that limits the rate of a reaction"]] },
+        { name: "Other points", items: [[null, "The light-dependent reactions happen in the thylakoid membranes."], [null, "The Calvin cycle happens in the stroma."]] },
+      ],
+      note: "The study guide sheet Gradify made on this device from the five lines shown, with a mind map and flashcards from the same notes alongside it.",
+    },
+    steps: [["Paste or choose your notes", "One topic or lecture at a time works best: typed notes, a PDF or a PowerPoint."], ["Get the guide", "Key terms and definitions grouped by topic, a first-letter memory hook for each topic, and the other points to know, on one printable sheet."], ["See how it connects", "A mind map of the same notes, with the title in the middle and a branch per topic."], ["Test yourself", "Flashcards from the same notes, so you revise by recalling, not re-reading."]],
+    why: "A study guide is most useful when it's short, sorted by topic and in words you recognise. Gradify sorts your notes for you without adding anything, so nothing in the guide is made up, then gives you flashcards to test yourself on it. For a single condensed page, see <a href=\"/notes-to-cheat-sheet/\">Notes to cheat sheet</a>.",
+    faq: [["What's in the study guide?", "A sheet of key terms and definitions grouped by topic, a first-letter memory hook per topic, the other points from your notes, a mind map, and flashcards. Everything comes from your own notes."], ["Can I print it?", "Yes. The study guide sheet has a Print button, and the mind map downloads as an image."], ["Is it free without signing up?", `Yes. The notes converter works in your browser with no account. On the free plan it can be used ${FREE.tool} times; <a href="/pricing.html">Gradify Pro</a> is for more.`], ["Are my notes uploaded?", "No. The study guide maker runs in your browser, so your notes stay on your device."]],
   },
   {
     slug: "lecture-notes-to-mind-map", name: "Lecture notes to mind map", line: "Paste your notes, get a mind map you can edit.",
@@ -264,22 +332,26 @@ export const LANDINGS = [
 
 // the tool itself, on the page: the file or notes go straight into the app (assets/handoff-drop.js, kit/data/handoff.js).
 // The first result is never gated, and the wording says plainly when an account would be asked for.
+const exEsc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 function handoffForm(l) {
   const t = l.tool;
-  return `<form class="hd" data-handoff="${l.slug}" data-target="${l.cta[0]}">
-      <label class="hd-drop"><input type="file" accept="${t.accept}"><b>${t.label}</b><em>${t.hint}</em></label>
-      <label class="sr-only" for="hd-text">Or paste your notes</label><textarea id="hd-text" rows="2" placeholder="…or paste your notes here"></textarea>
+  const drop = `<label class="hd-drop${t.pasteFirst ? " hd-drop-small" : ""}"><input type="file" accept="${t.accept}"><b>${t.label}</b><em>${t.hint}</em></label>`;
+  const paste = `<label class="sr-only" for="hd-text">${t.pasteFirst ? "Your notes" : "Or paste your notes"}</label><textarea id="hd-text" rows="${t.pasteFirst ? 5 : 2}" placeholder="${t.placeholder || "…or paste your notes here"}"></textarea>`;
+  // the converter has no sample of its own: "Try it with sample notes" hands it this page's worked example
+  const sample = l.cta[0].includes("convert") && l.example ? ` data-sample-text="${exEsc(l.example.notes.join("\n"))}"` : "";
+  return `<form class="hd" data-handoff="${l.slug}" data-target="${l.cta[0]}"${sample}>
+      ${t.pasteFirst ? paste + drop : drop + paste}
       <div class="hd-row"><button class="btn btn-primary lg" type="submit"><span>${t.button}</span></button><button type="button" class="btn btn-ghost lg" data-sample><span>Try it with sample notes</span></button></div>
-      <p class="hd-fine">Free, with no sign-up to make and revise your cards: they're kept on this device. To keep them on every device, Gradify asks you to create a free account (no card). Nothing is charged unless you choose a paid plan.</p>
+      <p class="hd-fine">${l.cta[0].includes("convert") ? "Free, with no sign-up: it runs in your browser and your notes stay on your device." : "Free, with no sign-up to make and revise your cards: they're kept on this device. To keep them on every device, Gradify asks you to create a free account (no card). Nothing is charged unless you choose a paid plan."}</p>
       <p class="hd-status" data-status aria-live="polite"></p>
     </form>`;
 }
-const exEsc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 function workedExample(ex) {
-  return `<h2>A worked example</h2><div class="hd-ex">
-      <div><b>Three lines of lecture notes</b><ul class="hd-notes">${ex.notes.map((n) => `<li>${exEsc(n)}</li>`).join("")}</ul></div>
-      <div><b>The flashcards Gradify made</b><ol class="hd-cards">${ex.cards.map(([q, a, src]) => `<li><p class="hd-q">${exEsc(q)}</p><p class="hd-a">${exEsc(a)}</p><p class="hd-src">From your notes: “${exEsc(src)}”</p></li>`).join("")}</ol></div>
-    </div><p class="hd-note">${exEsc(ex.note)}</p>`;
+  const left = `<div><b>${exEsc(ex.head || "Three lines of lecture notes")}</b><ul class="hd-notes">${ex.notes.map((n) => `<li>${exEsc(n)}</li>`).join("")}</ul></div>`;
+  const right = ex.kind === "sheet"
+    ? `<div><b>The study guide Gradify made</b>${ex.tiles.map((t) => `<div class="hd-tile"><p class="hd-q">${exEsc(t.name)}${t.hook ? ` <span class="hd-hook">memory hook: ${exEsc(t.hook)}</span>` : ""}</p><ul>${t.items.map(([term, text]) => `<li>${term ? `<b>${exEsc(term)}</b>: ` : ""}${exEsc(text)}</li>`).join("")}</ul></div>`).join("")}</div>`
+    : `<div><b>The flashcards Gradify made</b><ol class="hd-cards">${ex.cards.map(([q, a, src]) => `<li><p class="hd-q">${exEsc(q)}</p><p class="hd-a">${exEsc(a)}</p><p class="hd-src">From your notes: “${exEsc(src)}”</p></li>`).join("")}</ol></div>`;
+  return `<h2>A worked example</h2><div class="hd-ex">${left}${right}</div><p class="hd-note">${exEsc(ex.note)}</p>`;
 }
 
 export function landingPages() {

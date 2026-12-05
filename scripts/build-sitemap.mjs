@@ -46,7 +46,7 @@ export function sectionOf(u) {
   const f = u.replace(`${ORIGIN}/`, "").split("/")[0];
   if (/^[a-z]+gradify$/.test(f)) return "sites";
   if (["topics", "terms", "tools", "questions", "exam-traps", "lessons"].includes(f)) return f === "exam-traps" ? "questions" : f;
-  if (["pdf-to-flashcards", "lecture-notes-to-mind-map", "notes-to-cheat-sheet", "youtube-to-flashcards", "notes-to-study-chant"].includes(f)) return "tools";
+  if (["pdf-to-flashcards", "lecture-notes-to-mind-map", "notes-to-cheat-sheet", "youtube-to-flashcards", "notes-to-study-chant", "notes-to-flashcards", "powerpoint-to-flashcards", "study-guide-maker"].includes(f)) return "tools";
   if (f === "study-plan") return "study-plans";
   if (f === "features") return "features";
   if (["guides", "vs", "checklists", "compare", "glossary", "templates", "research", "exam-boards", "exam-prep", "subjects", "revision", "library", "changelog"].includes(f)) return "guides";

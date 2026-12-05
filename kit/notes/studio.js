@@ -572,6 +572,11 @@ function loadPdfJs() {
   return pdfReady;
 }
 export async function readFile(file) {
+  if (/\.pptx$/i.test(file.name) || file.type === "application/vnd.openxmlformats-officedocument.presentationml.presentation") {
+    const { pptxText } = await import("./pptx.js");
+    return pptxText(await file.arrayBuffer());
+  }
+  if (/\.ppt$/i.test(file.name)) throw new Error("Older .ppt files can't be read on this device. In PowerPoint, save it as .pptx or PDF, then try again.");
   if (/\.pdf$/i.test(file.name) || file.type === "application/pdf") {
     const lib = await loadPdfJs();
     const doc = await lib.getDocument({ data: await file.arrayBuffer() }).promise;
