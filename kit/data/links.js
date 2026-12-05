@@ -102,10 +102,54 @@ export function createCollection(name) {
   LS.put("collection", id, { name: String(name).trim().slice(0, 80) || "Untitled collection" });
   return id;
 }
-export const renameCollection = (id, name) => LS.put("collection", id, { ...(LS.get("collection", id) || {}), name: String(name).trim().slice(0, 80) });
+export const renameCollection = (id, name) => { const c = LS.get("collection", id) || {}; return c.builtin ? c : LS.put("collection", id, { ...c, name: String(name).trim().slice(0, 80) }); };   // Bookmarks keeps its name
 export function deleteCollection(id) { LS.batch((b) => { b.del("collection", id); for (const e of LS.list("collitem")) if (e.value.cid === id) b.del("collitem", e.key); }); forget(`collection:${id}`); }
-export const addToCollection = (cid, r) => LS.put("collitem", `${cid}|${r.rid}`, { cid, r: summary(r) });
-export const removeFromCollection = (cid, rid) => LS.del("collitem", `${cid}|${rid}`);
+export const addToCollection = (cid, r, opts) => LS.put("collitem", `${cid}|${r.rid}`, { cid, r: summary(r) }, opts);
+export const removeFromCollection = (cid, rid, opts) => LS.del("collitem", `${cid}|${rid}`, opts);
+// Bookmarks: one built-in folder (docs/CONVENTIONS.md, 332). Bookmarking anything, a lesson in a course, a notes page,
+// a flashcard set, a question, puts it here, so every bookmark is in one place on every device; a course's own list
+// of bookmarks is this folder seen from that course.
+export const BOOKMARKS = "bookmarks";
+export const isBookmarked = (rid) => Boolean(rid && LS.get("collitem", `${BOOKMARKS}|${rid}`));
+/** the bookmark's last change: { on, t } (t: when), or null if it was never bookmarked or removed */
+export const bookmarkStamp = (rid) => { const s = rid ? LS.stampOf("collitem", `${BOOKMARKS}|${rid}`) : null; return s ? { on: !s.del, t: s.t } : null; };
+// `at`: when it was really bookmarked or removed, for one copied in from a course's own older list
+export function setBookmark(r, on, { at } = {}) {
+  if (!r?.rid) return false;
+  if (on) {
+    if (!LS.get("collection", BOOKMARKS)) LS.put("collection", BOOKMARKS, { name: "Bookmarks", icon: "bookmarked", builtin: true });
+    addToCollection(BOOKMARKS, r, { at });
+  } else removeFromCollection(BOOKMARKS, r.rid, { at });
+  return on;
+}
+
+/** a course's own mark (S.marks: + time bookmarked, − time removed, 0 never) against the folder's last change
+ *  (bookmarkStamp): whichever changed last wins. { folder: { on, at } } copies the course's change into the folder with
+ *  its own time (so a later change still on its way from the account wins when it arrives); { mark } brings the
+ *  folder's change into the course; null when they agree. */
+export function reconcileMark(m, f) {
+  m = m || 0;
+  // the course's change is newer: the folder takes it with its time, even when they already agree, so an older change
+  // still on its way from the account can't win over it (a removal the folder never had needs nothing)
+  if (m && (!f || Math.abs(m) > f.t)) return f || m > 0 ? { folder: { on: m > 0, at: Math.abs(m) } } : null;
+  if (f && (m > 0) !== f.on) return { mark: f.on ? f.t : -f.t };
+  return null;
+}
+/** reconcile one lesson: does what reconcileMark says, and returns the course's new mark if it changed */
+export function syncMark(r, m) {
+  const d = reconcileMark(m, bookmarkStamp(r.rid));
+  if (d?.folder) setBookmark(r, d.folder.on, { at: d.folder.at });
+  return d?.mark;
+}
+
+/** a course's whole list of marks (its S.marks, changed in place) reconciled with the folder, lesson by lesson
+ *  (resOf: a lesson to its resource); true if any of the course's marks changed. The folder keeps a bookmark's
+ *  removal for good (learner-state prune), so the course always has the real time of the folder's last change. */
+export function syncCourseMarks(marks, lessons, resOf) {
+  let changed = false;
+  for (const l of lessons) { const next = syncMark(resOf(l), marks[l.id]); if (next !== undefined) { marks[l.id] = next; changed = true; } }
+  return changed;
+}
 
 export const noteOf = (rid) => LS.get("note", rid)?.text || "";
 export function setNote(r, text) { const t = String(text || "").trim(); if (!t) LS.del("note", r.rid); else LS.put("note", r.rid, { text: t.slice(0, 4000), r: summary(r) }); }
