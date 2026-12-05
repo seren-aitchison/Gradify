@@ -101,16 +101,65 @@ export const MONTHS = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D
 export const MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const daysIn = (y, m) => new Date(y, m + 1, 0).getDate();
 
-/** one tracker's value per day: Map(dayKey → value) from events (auto) or the learner's logs (logged) */
-export function dayValues(tracker, events = [], logs = {}) {
+/** one tracker's value per day: Map(dayKey → value) from events (auto), or for the others the learner's logs and
+ *  what other sections sent (the feed, below). A day the learner logged by hand keeps their value; otherwise the
+ *  sections' values for it are added up. */
+export function dayValues(tracker, events = [], logs = {}, feed = {}) {
   const out = new Map();
   if (tracker.kind === "auto") {
     for (const e of events) {
       if (!e || !Number.isFinite(e.t)) continue;
       const v = tracker.of(e); if (v) { const d = dayKey(e.t); out.set(d, (out.get(d) || 0) + v); }
     }
-  } else for (const [d, v] of Object.entries(logs[tracker.id] || {})) if (Number(v) > 0) out.set(d, Number(v));
+    return out;
+  }
+  for (const [d, bySource] of Object.entries(feed[tracker.id] || {})) {
+    const v = Object.values(bySource || {}).reduce((a, x) => a + (Number(x) > 0 ? Number(x) : 0), 0);
+    if (v > 0) out.set(d, v);
+  }
+  for (const [d, v] of Object.entries(logs[tracker.id] || {})) { if (Number(v) > 0) out.set(d, Number(v)); else if (Number(v) === NOT_DONE) out.delete(d); }
   return out;
+}
+/** a logged value that means "not this day", so the learner can untick a day another section filled in */
+export const NOT_DONE = -1;
+
+// ---------- the feed: dots sent by other sections ----------
+// Any part of Gradify (or Gradify Fit, or the mobile app) can light up a day without the learner logging it again:
+//   { date: "YYYY-MM-DD" (or t: a time), trackerId: "workout", value: 1, source: "gradify-fit", mode: "set" | "add" }
+// Each source keeps its own value per tracker and day (feed[trackerId][date][source]), so two sources never overwrite
+// each other, and a value the learner logs by hand for that day always wins (dayValues). kit/game/dots-bridge.js
+// stores and announces them in the browser.
+export const SOURCES = ["gradify", "gradify-fit", "mobile"];
+export const SOURCE_NAMES = { gradify: "Gradify", "gradify-fit": "Gradify Fit", mobile: "the Gradify app" };
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+/** a checked entry, or null: dates must be real, ids short, values numbers from 0 to 10,000, sources known */
+export function normaliseEntry(raw) {
+  if (!raw || typeof raw !== "object") return null;
+  const date = typeof raw.date === "string" ? raw.date : Number.isFinite(raw.t) ? dayKey(raw.t) : null;
+  if (!date || !DATE.test(date) || Number.isNaN(Date.parse(`${date}T12:00:00`)) || dayKey(Date.parse(`${date}T12:00:00`)) !== date) return null;
+  const trackerId = String(raw.trackerId ?? "");
+  if (!/^[\w:.-]{1,40}$/.test(trackerId) || trackerId === "__proto__") return null;
+  const value = raw.value == null ? 1 : Number(raw.value);
+  if (!Number.isFinite(value) || value < 0 || value > 1e4) return null;
+  const source = String(raw.source ?? "");
+  if (!SOURCES.includes(source)) return null;
+  return { date, trackerId, value, source, mode: raw.mode === "add" ? "add" : "set" };
+}
+/** the feed with an entry applied (a new object): "set" replaces that source's value for the day, "add" adds to it;
+ *  a value of 0 set clears it */
+export function applyEntry(feed = {}, raw) {
+  const e = normaliseEntry(raw); if (!e) return feed;
+  const days = { ...(feed[e.trackerId] || {}) }, day = { ...(days[e.date] || {}) };
+  const v = e.mode === "add" ? (Number(day[e.source]) || 0) + e.value : e.value;
+  if (v > 0) day[e.source] = Math.round(v * 100) / 100; else delete day[e.source];
+  if (Object.keys(day).length) days[e.date] = day; else delete days[e.date];
+  return { ...feed, [e.trackerId]: days };
+}
+/** where a day's value came from: "manual", a source id, or null */
+export function sourceOf(trackerId, d, logs = {}, feed = {}) {
+  if (Number(logs[trackerId]?.[d]) > 0 || Number(logs[trackerId]?.[d]) === NOT_DONE) return "manual";
+  const by = feed[trackerId]?.[d] || {};
+  return Object.keys(by).find((k) => Number(by[k]) > 0) || null;
 }
 
 /** a value's level: 0 for nothing, else 1…levels.length */
@@ -217,6 +266,39 @@ export function weeksGrid(values, tracker, { weeks = 12, now = Date.now() } = {}
   }));
 }
 
+// ---------- the month: a calendar, Sunday first ----------
+export const WEEKDAYS = ["S", "M", "T", "W", "T", "F", "S"];
+const WEEKDAY_NAMES = ["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"];
+/** a month as weeks of seven (Sunday first, null outside the month): { year, month, name, weeks, dots, total } */
+export function monthGrid(values, tracker, { year, month, now = Date.now() } = {}) {
+  const today = dayKey(now), first = new Date(year, month, 1).getDay(), n = daysIn(year, month), cells = Array(first).fill(null);
+  for (let i = 1; i <= n; i++) {
+    const d = `${year}-${String(month + 1).padStart(2, "0")}-${String(i).padStart(2, "0")}`, v = values.get(d) || 0;
+    cells.push({ d, day: i, v, lvl: levelOf(tracker, v), future: d > today, today: d === today });
+  }
+  while (cells.length % 7) cells.push(null);
+  const on = cells.filter((c) => c && c.lvl && !c.future);
+  return { year, month, name: `${new Date(year, month, 1).toLocaleDateString("en-GB", { month: "long" })} ${year}`,
+    weeks: Array.from({ length: cells.length / 7 }, (_, w) => cells.slice(w * 7, w * 7 + 7)), dots: on.length, total: Math.round(on.reduce((a, c) => a + c.v, 0) * 10) / 10 };
+}
+/** which weekday a tracker happens on most and least, from a year grid: null under 8 days, { even } when no day stands out */
+export function weekdayPattern(grid) {
+  const hit = Array(7).fill(0), seen = Array(7).fill(0);
+  for (const c of grid.flat()) { if (c.future) continue; const wd = new Date(`${c.d}T12:00:00`).getDay(); seen[wd]++; if (c.lvl) hit[wd]++; }
+  if (hit.reduce((a, b) => a + b, 0) < 8) return null;
+  const rate = hit.map((h, i) => (seen[i] ? h / seen[i] : 0)), hi = rate.indexOf(Math.max(...rate)), lo = rate.indexOf(Math.min(...rate));
+  if (rate[hi] - rate[lo] < 0.15) return { even: true, rate };
+  return { even: false, rate, best: WEEKDAY_NAMES[hi], worst: WEEKDAY_NAMES[lo], bestRate: rate[hi], worstRate: rate[lo] };
+}
+
+// ---------- today's check-in ----------
+/** a day's check-in across trackers ([{ tracker, values }]): each one done or not, and the share done */
+export function checkIn(list = [], d) {
+  const items = list.map(({ tracker, values }) => { const v = values.get(d) || 0; return { tracker, v, lvl: levelOf(tracker, v), done: v > 0 }; });
+  const done = items.filter((x) => x.done).length;
+  return { d, items, done, total: items.length, pct: items.length ? done / items.length : 0 };
+}
+
 /** the years that have something in them, plus this one, newest first */
 export function yearsWith(valueMaps = [], now = Date.now()) {
   const ys = new Set([new Date(now).getFullYear()]);
@@ -227,7 +309,7 @@ export function yearsWith(valueMaps = [], now = Date.now()) {
 /** set or clear a logged value (returns a new logs object) */
 export function setLog(logs, trackerId, d, v) {
   const t = { ...(logs[trackerId] || {}) };
-  if (v == null || !(v > 0) || t[d] === v) delete t[d]; else t[d] = v;
+  if (v == null || (!(v > 0) && v !== NOT_DONE) || t[d] === v) delete t[d]; else t[d] = v;
   return { ...logs, [trackerId]: t };
 }
 
@@ -240,8 +322,8 @@ export function weekReceipt(events = [], logs = {}, { now = Date.now(), weekOffs
   const count = (id) => week.reduce((a, e) => a + (TRACKERS[id].of(e) ? 1 : 0), 0);
   const keys = Array.from({ length: 7 }, (_, i) => dayKey(new Date(d0.getFullYear(), d0.getMonth(), d0.getDate() + i, 12).getTime()));
   const hours = keys.reduce((a, k) => a + (Number(logs.hours?.[k]) || 0), 0);
-  const moods = keys.map((k) => Number(logs.mood?.[k]) || 0).filter(Boolean);
-  const cried = keys.filter((k) => logs.cry?.[k]).length, papers = keys.reduce((a, k) => a + (Number(logs.mock?.[k]) || 0), 0);
+  const moods = keys.map((k) => Number(logs.mood?.[k]) || 0).filter((v) => v > 0);
+  const cried = keys.filter((k) => Number(logs.cry?.[k]) > 0).length, papers = keys.reduce((a, k) => a + (Number(logs.mock?.[k]) || 0), 0);
   // a day counts as locked in when anything was learned in Gradify, or study hours or a past paper were logged for it
   const days = new Set([...week.filter((e) => e.xp > 0).map((e) => dayKey(e.t)), ...keys.filter((k) => Number(logs.hours?.[k]) > 0 || Number(logs.mock?.[k]) > 0)]);
   const xp = week.reduce((a, e) => a + (e.xp || 0), 0);
@@ -279,3 +361,28 @@ export function topicTiles(courses = []) {
     return { slug: c.slug, name: c.name || c.slug, tiles, done, started: tiles.filter((x) => x.s === 1).length, pct: tiles.length ? done / tiles.length : 0 };
   }).filter((c) => c.tiles.length);
 }
+
+// ---------- Subject mastery ----------
+/** each course's units as done/total, with its XP and its current run of days, plus "All subjects" first (one row per
+ *  course): [{ slug, name, pct, done, started, total, units: [{ title, done, started, total, pct }], xp, run }] */
+export function courseMastery(courses = [], events = [], { now = Date.now() } = {}) {
+  const list = topicTiles(courses), runOf = (pick) => {
+    const days = new Set(events.filter((e) => e && e.k !== "game" && Number.isFinite(e.t) && pick(e)).map((e) => dayKey(e.t)));
+    let t = days.has(dayKey(now)) ? now : now - DAY, n = 0; while (days.has(dayKey(t))) { n++; t -= DAY; } return n;
+  };
+  const xpOf = (pick) => events.reduce((a, e) => a + (e && e.k !== "game" && pick(e) ? e.xp || 0 : 0), 0);
+  const per = list.map((c) => {
+    const units = [];
+    for (const t of c.tiles) { const u = units.at(-1); if (u && u.title === (t.unit || "")) u.tiles.push(t); else units.push({ title: t.unit || "", tiles: [t] }); }
+    const pick = (e) => e.course === c.slug;
+    return { slug: c.slug, name: c.name, pct: c.pct, done: c.done, started: c.started, total: c.tiles.length, xp: xpOf(pick), run: runOf(pick),
+      units: units.map((u) => { const done = u.tiles.filter((x) => x.s === 2).length; return { title: u.title, done, started: u.tiles.filter((x) => x.s === 1).length, total: u.tiles.length, pct: done / u.tiles.length }; }) };
+  });
+  if (!per.length) return [];
+  const sum = (k) => per.reduce((a, c) => a + c[k], 0), total = sum("total");
+  const all = { slug: "all", name: "All subjects", pct: total ? sum("done") / total : 0, done: sum("done"), started: sum("started"), total, xp: xpOf((e) => !!e.course), run: runOf((e) => !!e.course),
+    units: per.map((c) => ({ title: c.name, done: c.done, started: c.started, total: c.total, pct: c.pct })) };
+  return per.length > 1 ? [all, ...per] : per;
+}
+/** the colours of a mastery card's rows, in turn */
+export const ROW_HUES = ["cobalt", "emerald", "amber", "plum", "teal", "coral", "rose", "indigo"];

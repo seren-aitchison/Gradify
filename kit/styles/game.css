@@ -257,14 +257,19 @@ button.hb-px { cursor: pointer; } button.hb-px:hover { filter: brightness(1.25);
 .dt-receipt hr { border: 0; border-top: 2px dashed #cfc9bf; margin: 14px 0; }
 .dt-receipt dl { margin: 0; display: grid; gap: 7px; } .dt-receipt dl div { display: flex; justify-content: space-between; gap: 10px; } .dt-receipt dd { margin: 0; font-weight: 700; }
 .dt-total { display: flex; justify-content: space-between; margin: 14px 0; font-size: 20px; font-weight: 800; }
-/* Topics */
-.dt-units { display: grid; gap: 14px; }
-.dt-key { list-style: none; display: flex; gap: 16px; margin: 0; padding: 0; font-size: 13px; color: var(--dt-mute); }
-.dt-key li { display: inline-flex; align-items: center; gap: 6px; } .dt-key i { width: 14px; height: 8px; border-radius: 4px; background: var(--dt-track); }
-.dt-key i.d, .dt-segs i.d { background: var(--dt-accent); } .dt-key i.s, .dt-segs i.s { background: var(--dt-accent2); }
-.dt-unit { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; font-size: 14px; }
-.dt-unit > span { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .dt-unit em { font-style: normal; color: var(--dt-mute); }
-.dt-segs { grid-column: 1 / -1; display: flex; gap: 3px; } .dt-segs i { flex: 1; height: 8px; border-radius: 4px; background: var(--dt-track); }
+/* Topics: subject mastery, a ring and a bar per topic */
+.dt-subjects { margin: 0 0 2px; }
+.dt-mastery { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.dt-ringbox { position: relative; display: grid; place-items: center; flex: none; }
+.dt-ringbox > b { position: absolute; font: 800 36px var(--sans); letter-spacing: -.03em; } .dt-ringbox i { font: 700 17px var(--sans); font-style: normal; color: var(--dt-mute); margin-left: 1px; }
+.dt-ring circle { fill: none; stroke: var(--dt-track); stroke-width: 12; stroke-linecap: round; transition: stroke-dasharray .6s cubic-bezier(.2, .8, .2, 1); }
+.dt-mtext { flex: 1; min-width: 220px; } .dt-board .dt-mtext h3 { color: var(--dt-ink); font: 700 22px var(--sans); letter-spacing: -.015em; }
+.dt-mtext p { margin: 4px 0 0; color: var(--dt-mute); font-size: 15px; } .dt-mtext .dt-stats { margin-top: 14px; padding-top: 14px; } .dt-mtext .dt-stats dd { font-size: 24px; }
+.dt-bars ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 14px; }
+.dt-bars li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; font-size: 14px; }
+.dt-bars li > span { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .dt-bars em { font-style: normal; color: var(--dt-mute); }
+.dt-pbar { grid-column: 1 / -1; position: relative; height: 8px; border-radius: 4px; background: var(--dt-track); overflow: hidden; display: flex; }
+.dt-pbar i { height: 100%; background: var(--c); } .dt-pbar i.s { background: color-mix(in srgb, var(--c) 35%, transparent); }
 .dt-empty { display: grid; justify-items: start; gap: 10px; } .dt-empty p { margin: 0; color: var(--dt-mute); }
 /* Grade */
 .dt-need > small { width: 100%; font-size: 13px; color: var(--dt-mute); } .dt-need > p { margin: 0 0 10px; color: var(--dt-mute); }
@@ -295,6 +300,43 @@ button.hb-px { cursor: pointer; } button.hb-px:hover { filter: brightness(1.25);
 .dt-shot { display: block; max-width: 100%; max-height: calc(100vh - 190px); border-radius: 18px; }
 .dt-shotacts { display: flex; align-items: center; gap: 8px; }
 
+/* Year: today's check-in */
+.dt-today { display: grid; gap: 12px; }
+.dt-thead { display: flex; justify-content: space-between; align-items: baseline; }
+.dt-board .dt-thead h3 { color: var(--dt-ink); font: 700 20px var(--sans); letter-spacing: -.015em; }
+.dt-thead span { color: var(--dt-mute); font-size: 14px; } .dt-thead b { color: var(--dt-ink); font-size: 17px; }
+.dt-tbar { height: 6px; border-radius: 3px; background: var(--dt-track); overflow: hidden; } .dt-tbar i { display: block; height: 100%; border-radius: 3px; background: var(--dt-accent); transition: width .4s cubic-bezier(.2, .8, .2, 1); }
+.dt-cdays { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.dt-cdays button { display: grid; justify-items: center; gap: 2px; padding: 7px 0 8px; border: 0; border-radius: 12px; background: none; color: var(--dt-ink); cursor: pointer; font: inherit; }
+.dt-cdays small { font-size: 11px; color: var(--dt-mute); } .dt-cdays b { font-size: 16px; }
+.dt-cdays i { width: 22px; height: 3px; margin-top: 3px; border-radius: 2px; background: linear-gradient(90deg, var(--dt-accent) var(--p), var(--dt-track) 0); }
+.dt-cdays button[aria-checked="true"] { background: color-mix(in srgb, var(--dt-ink) 8%, transparent); }
+.dt-checks { list-style: none; margin: 0; padding: 0; } .dt-checks li + li { border-top: 1px solid var(--dt-line); }
+.dt-checks li { display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 10px 0; }
+.dt-checks li > .ico { color: var(--acc); }
+.dt-checks span { min-width: 0; display: grid; } .dt-checks b { font: 500 16px var(--sans); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dt-checks small { font-size: 12px; color: var(--dt-mute); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dt-tick { position: relative; width: 28px; height: 28px; border: 0; border-radius: 50%; padding: 0; background: none; box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--dt-ink) 22%, transparent); cursor: pointer; }
+span.dt-tick { cursor: default; }
+.dt-tick.on { background: var(--acc); box-shadow: none; }
+.dt-tick.on::after { content: ""; position: absolute; left: 10px; top: 6px; width: 6px; height: 12px; border: solid rgb(255 255 255); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+button.dt-tick.on { animation: dt-pop .35s cubic-bezier(.3, 1.6, .5, 1); }
+.dt-val { border: 0; border-radius: 999px; padding: 6px 14px; font: 600 14px var(--sans); cursor: pointer; color: var(--acc); background: color-mix(in srgb, var(--acc) 14%, transparent); }
+.dt-val.on { color: var(--dt-ink); background: color-mix(in srgb, var(--acc) 22%, transparent); }
+/* Year: a tracker's month, Sunday first */
+.dt-vseg { justify-self: start; }
+.dt-month { display: grid; gap: 14px; }
+.dt-mhead { display: flex; align-items: center; gap: 8px; width: 100%; max-width: 440px; justify-self: center; } .dt-mhead b { font-size: 18px; min-width: 9.5em; text-align: center; } .dt-mhead span { margin-left: auto; color: var(--dt-mute); font-size: 14px; }
+.dt-mhead button { border: 0; width: 30px; height: 30px; border-radius: 50%; background: color-mix(in srgb, var(--dt-ink) 7%, transparent); color: var(--dt-ink); cursor: pointer; font-size: 17px; }
+.dt-mhead button:disabled { opacity: .3; cursor: default; }
+.dt-cal { display: grid; gap: 6px; width: 100%; max-width: 440px; justify-self: center; } .dt-cal > div { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.dt-wd span { text-align: center; font-size: 12px; font-weight: 600; color: var(--dt-mute); }
+.dt-cal > div:not(.dt-wd) > * { display: grid; place-items: center; aspect-ratio: 1; border: 0; border-radius: 30%; padding: 0; font: 600 14px var(--sans); color: var(--dt-mute); background: var(--dt-track); }
+.dt-cal button { cursor: pointer; } .dt-cal > div > .dt-cx { background: none; }
+.dt-cal > div > .on { background: var(--c); color: rgb(255 255 255); }
+.dt-board:not([data-dark="1"]) .dt-cal > div > .on { text-shadow: 0 1px 1px rgba(0, 0, 0, .15); }
+.dt-cal > div > .now { box-shadow: inset 0 0 0 2px var(--acc); color: var(--dt-ink); } .dt-cal > div > .now.on { box-shadow: 0 0 0 2px var(--dt-card), 0 0 0 4px var(--acc); color: rgb(255 255 255); } .dt-cal > div > .fut { opacity: .45; }
+.dt-pat { margin: 0; text-align: center; font-size: 14px; color: var(--dt-mute); } .dt-pat b { color: var(--dt-ink); font-weight: 600; }
 /* Year: all trackers as widgets, each in its own colour (--hue, and --acc for marks on the page's surface) */
 .dt-ohead { display: flex; align-items: baseline; justify-content: space-between; padding: 0 4px; }
 .dt-board .dt-ohead h3 { margin: 0; font: 700 20px var(--sans); letter-spacing: -.015em; text-transform: none; color: var(--dt-ink); }
