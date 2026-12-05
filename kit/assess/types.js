@@ -288,6 +288,8 @@ export const COMMANDS = {
   find: "work out the value or expression, showing your working", determine: "find the answer from the information given",
   estimate: "give an approximate value from sensible rounding or a reasoned guess", deduce: "draw a conclusion from the information given",
   sketch: "draw the shape and key features, not to scale", write: "give the answer with no working needed",
+  make: "rearrange the formula so the named letter is on its own", express: "rewrite it in the form asked for",
+  rationalise: "rewrite it with no surds in the denominator",
 };
 // the handler for a question's type ("sba" and "mcq" share the choice handler)
 export const handlerFor = (Q) => TYPES[Q.type === "sba" || Q.type === "mcq" ? "choice" : Q.type];
