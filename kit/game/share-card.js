@@ -2,7 +2,7 @@
 // Topics and Grade Needed. One look across all of them: a quiet canvas, one raised card, big numbers, hairline
 // dividers, line icons (kit/core/icons.js), and a small getgradify.com mark, so a screenshot answers "what app is
 // this?" on its own. Empty trackers are left off. The numbers come from kit/game/dots.js; this file only draws.
-import { MONTH_NAMES, barColour } from "./dots.js";
+import { MONTH_NAMES, colourOf, summaryLine } from "./dots.js";
 import { ICONS } from "../core/icons.js";
 
 const W = 1080, SANS = "Inter, -apple-system, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif", MONO = "'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace";
@@ -41,68 +41,69 @@ export function drawIcon(g, name, x, y, size, colour) {
 // the page and the one card on it
 function surface(g, theme, H) {
   g.fillStyle = theme.bg; g.fillRect(0, 0, W, H);
-  g.save(); g.shadowColor = theme.dark ? "rgba(0,0,0,.5)" : "rgba(0,0,0,.08)"; g.shadowBlur = 60; g.shadowOffsetY = 20;
-  fill(g, theme.card, 48, 48, W - 96, H - 176, 60); g.restore();
-  if (theme.dark) { g.strokeStyle = theme.line; g.lineWidth = 2; rr(g, 49, 49, W - 98, H - 178, 59); g.stroke(); }
+  g.save(); g.shadowColor = theme.dark ? "rgba(0,0,0,.45)" : "rgba(40,30,20,.07)"; g.shadowBlur = 90; g.shadowOffsetY = 28;
+  fill(g, theme.card, 72, 72, W - 144, H - 214, 64); g.restore();
+  g.strokeStyle = theme.line; g.lineWidth = 2; rr(g, 73, 73, W - 146, H - 216, 63); g.stroke();
 }
 // the getgradify.com mark: a small spectrum dot and the address, quiet, centred under the card
 function mark(g, theme, H) {
-  g.font = `600 30px ${SANS}`; const w = g.measureText("getgradify.com").width, x = (W - w - 34) / 2, y = H - 62;
+  g.font = `600 30px ${SANS}`; const w = g.measureText("getgradify.com").width, x = (W - w - 34) / 2, y = H - 58;
   const grad = g.createLinearGradient(x, 0, x + 22, 0); grad.addColorStop(0, "#4641ff"); grad.addColorStop(.5, "#f055dd"); grad.addColorStop(1, "#ffc002");
   g.fillStyle = grad; g.beginPath(); g.arc(x + 11, y - 10, 11, 0, Math.PI * 2); g.fill();
   text(g, "getgradify.com", x + 34, y, { size: 30, weight: 600, colour: theme.mute });
 }
-const kicker = (g, s, x, y, theme) => text(g, String(s).toUpperCase(), x, y, { size: 26, weight: 600, colour: theme.mute, font: MONO, track: 3 });
+const kicker = (g, s, x, y, theme) => text(g, String(s), x, y, { size: 30, weight: 600, colour: theme.mute });
 
-// the ribbon: a month per row, its days as capsules standing on a rail, taller the more was done
+// the ribbon: a month per row, a soft rail with a rounded square on every day something was done, toned by level
 function ribbon(g, { tracker, grid, months }, theme, { x, y, w, rowH }) {
-  const labelW = 86, countW = 70, railX = x + labelW, railW = w - labelW - countW, pitch = railW / 31, barW = Math.max(6, pitch * 0.56), n = tracker.levels.length;
+  const labelW = 84, countW = 64, railX = x + labelW, railW = w - labelW - countW, h = rowH - 18, pad = 6, pitch = (railW - 2 * pad) / 31, cell = Math.min(h - 12, pitch - 5);
   grid.forEach((month, m) => {
-    const ry = y + m * rowH, h = rowH - 16;
-    text(g, MONTH_NAMES[m], x, ry + h / 2 + 11, { size: 28, weight: 600, colour: theme.mute });
+    const ry = y + m * rowH;
+    text(g, MONTH_NAMES[m], x, ry + h / 2 + 10, { size: 27, weight: 600, colour: theme.mute });
     fill(g, theme.track, railX, ry, railW, h, h / 2);
-    for (const c of month) {
-      if (!c.lvl || c.future) continue;
-      const bh = Math.max(barW, (h - 10) * (0.34 + 0.66 * (c.lvl / n))), bx = railX + (c.day - 1) * pitch + (pitch - barW) / 2;
-      fill(g, barColour(tracker, m, c.lvl, theme), bx, ry + h - 5 - bh, barW, bh, barW / 2);
-    }
-    text(g, months[m].dots ? months[m].dots : "–", x + w, ry + h / 2 + 11, { size: 28, weight: 600, colour: months[m].dots ? theme.ink : theme.mute, align: "right" });
+    for (const c of month) if (c.lvl && !c.future) fill(g, colourOf(tracker, c.lvl, theme), railX + pad + (c.day - 1) * pitch + (pitch - cell) / 2, ry + (h - cell) / 2, cell, cell, cell * 0.3);
+    text(g, months[m].dots || "–", x + w, ry + h / 2 + 10, { size: 27, weight: 600, colour: months[m].dots ? theme.ink : theme.mute, align: "right" });
   });
+}
+// a number with its unit tucked against it on the same baseline ("1,233h", "12 days")
+function figure(g, v, u, x, y, { size, theme, max }) {
+  const vw = text(g, v, x, y, { size, weight: 800, colour: theme.ink, track: -1.5, max });
+  if (u) text(g, u, x + vw + (u.length <= 2 ? 3 : 10), y, { size: Math.round(size * (u.length <= 2 ? 0.58 : 0.42)), weight: 600, colour: theme.mute });
 }
 
 /** the Year card: tracker, hero number, three stats, the ribbon, and up to two other trackers that have something in them */
 export function drawYear({ main, others = [], theme, year, top = null }) {
-  const H = 1920, [c, g] = canvas(H), L = 120, R = W - 120;
+  const H = 1920, [c, g] = canvas(H), L = 144, R = W - 144;
   surface(g, theme, H);
   const { tracker, stats } = main;
-  drawIcon(g, tracker.icon, L, 128, 40, theme.ink);
-  kicker(g, `Gradify · ${year}`, L + 58, 160, theme);
-  text(g, tracker.name, L, 262, { size: 76, weight: 800, colour: theme.ink, max: R - L, track: -1.5 });
-  const big = text(g, fmt(stats.dots), L - 6, 470, { size: 210, weight: 800, colour: theme.ink, track: -8 });
-  text(g, `active day${stats.dots === 1 ? "" : "s"}`, L + big + 20, 412, { size: 40, weight: 600, colour: theme.ink });
-  text(g, `of ${stats.days} so far · ${Math.round(stats.share * 100)}%`, L + big + 20, 462, { size: 34, weight: 500, colour: theme.mute });
-  const tiles = [["Current run", `${stats.current}`, "days"], ["Best run", `${stats.best}`, "days"],
-    tracker.unit === "hour" ? ["Logged", fmt(stats.total), "h"] : top ? ["Top subject", top.name, ""] : ["Total", fmt(stats.total), tracker.unit ? `${tracker.unit}s` : ""]];
+  drawIcon(g, tracker.icon, L, 150, 38, theme.mute);
+  kicker(g, `Gradify · ${year}`, L + 56, 180, theme);
+  text(g, tracker.name, L, 276, { size: 72, weight: 800, colour: theme.ink, max: R - L, track: -1.5 });
+  const big = text(g, Number(stats.dots).toLocaleString("en-GB"), L - 6, 470, { size: 196, weight: 800, colour: theme.ink, track: -8 });
+  text(g, `active day${stats.dots === 1 ? "" : "s"}`, L + big + 22, 418, { size: 38, weight: 600, colour: theme.ink });
+  text(g, `of ${stats.days} so far · ${Math.round(stats.share * 100)}%`, L + big + 22, 464, { size: 32, weight: 500, colour: theme.mute });
+  const tiles = [["Current run", `${stats.current}`, stats.current === 1 ? "day" : "days"], ["Best run", `${stats.best}`, stats.best === 1 ? "day" : "days"],
+    tracker.unit === "hour" ? ["Logged", fmt(stats.total), "h"] : top ? ["Top subject", top.name, ""] : ["Total", fmt(stats.total), tracker.unit === "XP" ? "XP" : ""]];
   hair(g, theme, L, R, 530);
   const tw = (R - L) / 3;
   tiles.forEach(([k, v, u], i) => {
-    const tx = L + i * tw + (i ? 32 : 0);
-    if (i) { g.fillStyle = theme.line; g.fillRect(L + i * tw, 566, 2, 140); }
-    kicker(g, k, tx, 604, theme);
-    const short = String(v).length <= 6, vw = text(g, v, tx, 688, { size: short ? 72 : 44, weight: 800, colour: theme.ink, max: tw - 44, track: -1 });
-    if (u && short) text(g, u, tx + vw + 10, 688, { size: 30, weight: 500, colour: theme.mute });
+    const tx = L + i * tw + (i ? 30 : 0);
+    if (i) { g.fillStyle = theme.line; g.fillRect(L + i * tw, 566, 2, 132); }
+    text(g, k, tx, 606, { size: 28, weight: 500, colour: theme.mute });
+    figure(g, v, u, tx, 682, { size: String(v).length <= 6 ? 66 : 40, theme, max: tw - 60 });
   });
-  hair(g, theme, L, R, 742);
-  ribbon(g, main, theme, { x: L, y: 786, w: R - L, rowH: 62 });
-  let y = 786 + 12 * 62 + 24;
+  hair(g, theme, L, R, 734);
+  ribbon(g, main, theme, { x: L, y: 778, w: R - L, rowH: 62 });
+  // the other trackers with something in them, as plain stat rows
+  let y = 778 + 12 * 62 + 22;
   for (const o of others.filter((x) => x.stats.dots).slice(0, 2)) {
-    hair(g, theme, L, R, y); y += 62;
-    drawIcon(g, o.tracker.icon, L, y - 32, 34, theme.mute);
-    text(g, o.tracker.name, L + 54, y, { size: 34, weight: 600, colour: theme.ink, max: 400 });
-    const mx = R - 330, max = Math.max(1, ...o.months.map((m) => m.dots));
-    o.months.forEach((m, i) => { const h = 6 + 34 * (m.dots / max); fill(g, m.dots ? barColour({ ...o.tracker, scale: null }, i, 1, theme) : theme.track, mx + i * 18, y - h, 10, h, 5); });
-    text(g, fmt(o.stats.dots), R, y, { size: 34, weight: 700, colour: theme.ink, align: "right" });
-    y += 30;
+    hair(g, theme, L, R, y); y += 64;
+    drawIcon(g, o.tracker.icon, L, y - 30, 32, theme.mute);
+    text(g, o.tracker.name, L + 52, y, { size: 32, weight: 600, colour: theme.ink, max: 360 });
+    const [first, ...rest] = summaryLine(o.tracker, o.stats), tail = rest.length ? `  ·  ${rest.join("  ·  ")}` : "";
+    const tailW = tail ? text(g, tail, R, y, { size: 30, weight: 500, colour: theme.mute, align: "right" }) : 0;
+    text(g, first, R - tailW, y, { size: 30, weight: 700, colour: theme.ink, align: "right" });
+    y += 26;
   }
   mark(g, theme, H);
   return c;
@@ -148,13 +149,14 @@ export function drawReceipt({ receipt, theme }) {
 
 /** Grade Needed on the final */
 export function drawGrade({ result, input, theme, subject = "" }) {
-  const H = 1350, [c, g] = canvas(H), L = 120, R = W - 120;
+  const H = 1220, [c, g] = canvas(H), L = 144, R = W - 144;
   surface(g, theme, H);
+  g.save(); g.translate(0, 34);
   drawIcon(g, "trend", L, 128, 40, theme.ink);
   kicker(g, subject || "The final", L + 58, 160, theme);
   text(g, result.already ? "You've already got it" : result.possible ? "You need" : "Out of reach this time", L, 290, { size: 60, weight: 800, colour: theme.ink, track: -1 });
   const big = result.already ? "0%" : result.possible ? `${fmt(Math.max(0, result.needed))}%` : `${fmt(result.best)}%`;
-  text(g, big, L - 10, 560, { size: 250, weight: 800, colour: theme.spectrum ? "#f055dd" : theme.accent, track: -10 });
+  text(g, big, L - 10, 560, { size: 250, weight: 800, colour: theme.accent, track: -10 });
   text(g, result.already ? `on the final still finishes on ${input.target}%` : result.possible ? `on the final to finish on ${input.target}%` : "is the most you can finish on", L, 640, { size: 40, weight: 500, colour: theme.mute, max: R - L });
   hair(g, theme, L, R, 720);
   const tw = (R - L) / 3;
@@ -165,19 +167,21 @@ export function drawGrade({ result, input, theme, subject = "" }) {
     text(g, v, tx, 890, { size: 80, weight: 800, colour: theme.ink, track: -2 });
   });
   hair(g, theme, L, R, 950);
+  g.restore();
   mark(g, theme, H);
   return c;
 }
 
 /** Topics: each unit as a row of segments, one per lesson: done, started, not yet */
 export function drawTopics({ course, theme }) {
-  const units = [], L = 120, R = W - 120;
+  const units = [], L = 144, R = W - 144;
   for (const t of course.tiles) { const u = units.at(-1); if (u && u.title === t.unit) u.tiles.push(t); else units.push({ title: t.unit || "", tiles: [t] }); }
-  const shown = units.slice(0, 14), rowH = 104, H = Math.max(1350, 560 + shown.length * rowH + 220), [c, g] = canvas(H);
+  const shown = units.slice(0, 14), rowH = 104, H = Math.max(1350, 560 + shown.length * rowH + 300), [c, g] = canvas(H);
   surface(g, theme, H);
-  const done = theme.spectrum ? "#f055dd" : theme.accent, started = theme.spectrum ? "#4641ff" : theme.ramp[1];
+  g.save(); g.translate(0, 34);
+  const done = theme.accent, started = theme.ramp[1];
   drawIcon(g, "book", L, 128, 40, theme.ink);
-  kicker(g, "Gradify · topics", L + 58, 160, theme);
+  kicker(g, "Gradify · Topics", L + 58, 160, theme);
   text(g, course.name, L, 262, { size: 72, weight: 800, colour: theme.ink, max: R - L, track: -1.5 });
   const big = text(g, `${Math.round(course.pct * 100)}%`, L - 6, 440, { size: 160, weight: 800, colour: theme.ink, track: -6 });
   text(g, "done", L + big + 18, 392, { size: 40, weight: 600, colour: theme.ink });
@@ -192,6 +196,7 @@ export function drawTopics({ course, theme }) {
     y += rowH;
   }
   if (units.length > shown.length) text(g, `and ${units.length - shown.length} more`, L, y, { size: 28, weight: 500, colour: theme.mute });
+  g.restore();
   mark(g, theme, H);
   return c;
 }

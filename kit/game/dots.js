@@ -9,7 +9,7 @@
 //   logged   tapped in by the learner on the grid: study hours, rate my day, did I cry today… Stored as
 //            logs[trackerId]["YYYY-MM-DD"] = value (a number: hours, a 1–5 rating, or 1 for yes).
 // Every tracker turns a day's value into a level, 0 (nothing) to its number of levels, and the theme gives each level
-// its colour. A "mood" tracker uses the red-to-green scale instead of the theme's ramp.
+// its colour. 
 import { dayKey } from "./engine.js";
 
 const PRACTICE = ["check", "problem", "quiz", "practice", "mock", "write"];
@@ -35,7 +35,7 @@ export const TRACKERS = {
   mood: { id: "mood", name: "Rate my day", icon: "star", kind: "logged", scale: "mood",
     options: [[1, "Awful"], [2, "Bad"], [3, "Okay"], [4, "Good"], [5, "Great"]],
     levels: [{ min: 1, label: "Awful" }, { min: 2, label: "Bad" }, { min: 3, label: "Okay" }, { min: 4, label: "Good" }, { min: 5, label: "Great" }] },
-  sleep: { id: "sleep", name: "Sleep", icon: "moon", kind: "logged", unit: "hour",
+  sleep: { id: "sleep", name: "Sleep", icon: "moon", kind: "logged", unit: "hour", dayWord: "night",
     options: [[5, "<6h"], [6, "6h"], [7, "7h"], [8, "8h"], [9, "9h+"]],
     levels: [{ min: 1, label: "Under 6h" }, { min: 6, label: "6h" }, { min: 7, label: "7h" }, { min: 8, label: "8h+" }] },
   phonefree: { id: "phonefree", name: "Phone-free study", icon: "lock", kind: "logged", options: [[1, "Yes"]], levels: [{ min: 1, label: "Done" }] },
@@ -47,23 +47,20 @@ export const TRACKERS = {
 export const DEFAULT_STACK = ["learning", "hours", "mood", "flashcards"];
 export const DEFAULT_FOCUS = "hours";
 
-// Card styles. The default, "gradify", is dark and colours each month along the Gradify spectrum (SPECTRUM); the
-// others use one accent. `ramp` colours levels 1…4 where a level needs its own colour (topics, the key); `mood` is the
-// 1–5 scale; `track` is the empty rail the days sit on.
-export const SPECTRUM = ["#4641ff", "#6a35e6", "#8c27ca", "#c13fd6", "#f055dd", "#ea3a98", "#e52153", "#f23c2a", "#ff5600", "#ff8a01", "#ffc002", "#40d4b1"];
+// Card styles. Each has one tonal ramp, lowest level first, so a card reads as one colour family rather than a rainbow:
+// a day's level picks its tone (colourOf). `accent` is the ramp's strong tone (big numbers, topics done), `track` the
+// soft rail the days sit on, `line` the hairlines.
 export const THEMES = {
-  gradify: { name: "Gradify", dark: true, spectrum: true, bg: "#07070b", card: "#111118", ink: "#f5f5f7", mute: "#8e8e9a", line: "rgba(255,255,255,.09)", track: "#1c1c26", empty: "#1c1c26", future: "#15151d",
-    accent: "#f055dd", ramp: ["#4641ff", "#8c27ca", "#f055dd", "#ffc002"], mood: ["#e5484d", "#f2875e", "#f5c84c", "#8fd18a", "#3fb37a"] },
-  paper: { name: "Paper", bg: "#efede7", card: "#fffdf8", ink: "#1e1b18", mute: "#77716a", line: "rgba(30,27,24,.1)", track: "#ece8e0", empty: "#ece8e0", future: "#f4f1ea",
-    accent: "#1e1b18", ramp: ["#cfc9bf", "#a59e93", "#6f6a62", "#1e1b18"], mood: ["#c9473f", "#de8a5a", "#d9b44a", "#7fae6b", "#3d8a5a"] },
-  matcha: { name: "Matcha", bg: "#eef2ea", card: "#ffffff", ink: "#1d2a1a", mute: "#6b7c66", line: "rgba(29,42,26,.09)", track: "#e7ede2", empty: "#e7ede2", future: "#f1f5ee",
-    accent: "#3f8f3f", ramp: ["#cfe6c0", "#a2d388", "#6fb85a", "#3f8f3f"], mood: ["#d9534f", "#ec9467", "#e8c95a", "#9fcf88", "#4fa86a"] },
-  berry: { name: "Berry", bg: "#f6eef2", card: "#fffbfd", ink: "#2a1621", mute: "#8b6a7b", line: "rgba(42,22,33,.08)", track: "#f1e6ec", empty: "#f1e6ec", future: "#f8f1f4",
-    accent: "#c94a7a", ramp: ["#e8c9d8", "#e3a0bc", "#d8739c", "#c94a7a"], mood: ["#d9534f", "#ec9467", "#e8c95a", "#9fcf88", "#4fa86a"] },
+  gradify: { name: "Gradify", dark: true, bg: "#08080c", card: "#111117", ink: "#f5f5f7", mute: "#8d8d99", line: "rgba(255,255,255,.08)", track: "#17171f",
+    ramp: ["#2a2870", "#3a36a8", "#544ee6", "#7c77ff", "#b9b6ff"], accent: "#7c77ff" },
+  paper: { name: "Paper", bg: "#f3f1ec", card: "#fffefb", ink: "#1d1b18", mute: "#7a746c", line: "rgba(29,27,24,.08)", track: "#f3f0ea",
+    ramp: ["#dcdaf7", "#b7b3f1", "#8d87ea", "#5f58dc", "#3c34c4"], accent: "#5f58dc" },
+  matcha: { name: "Matcha", bg: "#eef2ea", card: "#ffffff", ink: "#1d2a1a", mute: "#6b7c66", line: "rgba(29,42,26,.08)", track: "#f0f4ec",
+    ramp: ["#d4ead0", "#a8d6a0", "#72ba6e", "#3f9a4e", "#21723a"], accent: "#3f9a4e" },
+  berry: { name: "Berry", bg: "#f6eef2", card: "#fffbfd", ink: "#2a1621", mute: "#8b6a7b", line: "rgba(42,22,33,.08)", track: "#f8eff3",
+    ramp: ["#f2d6e3", "#e8aac5", "#da7aa3", "#c44d80", "#9c2f60"], accent: "#c44d80" },
 };
 export const DEFAULT_THEME = "gradify";
-/** a day's colour on the ribbon: the mood scale for a mood tracker, else the month's spectrum colour, else the accent */
-export const barColour = (tracker, m, lvl, theme) => (!lvl ? null : tracker.scale === "mood" ? theme.mood[Math.min(theme.mood.length, lvl) - 1] : theme.spectrum ? SPECTRUM[m] : theme.accent);
 export const MONTHS = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"];
 export const MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const daysIn = (y, m) => new Date(y, m + 1, 0).getDate();
@@ -87,12 +84,12 @@ export function levelOf(tracker, v) {
   return Math.max(1, lvl);
 }
 
-/** the colour of a level in a theme (null for empty) */
+/** the colour of a level in a theme (null for nothing): the top levels of the theme's one ramp, a yes/no tracker its accent */
 export function colourOf(tracker, lvl, theme) {
   if (!lvl) return null;
-  if (tracker.scale === "mood") return theme.mood[Math.min(theme.mood.length, lvl) - 1];
   const n = tracker.levels.length, ramp = theme.ramp;
-  return ramp[Math.min(ramp.length - 1, ramp.length - n + lvl - 1)];
+  if (n === 1) return theme.accent;
+  return ramp[Math.max(0, Math.min(ramp.length - 1, ramp.length - n + lvl - 1))];
 }
 
 /** the legend, top level first, as Dot Story shows it: [{ label, colour }] */
@@ -125,6 +122,17 @@ export function topCourse(events = [], { from = -Infinity, to = Infinity, names 
   const by = new Map(); for (const e of events) if (e?.course && e.k !== "game" && e.t >= from && e.t < to) by.set(e.course, (by.get(e.course) || 0) + (e.xp || 0));
   const top = [...by.entries()].sort((a, b) => b[1] - a[1])[0];
   return top ? { slug: top[0], name: names[top[0]] || top[0], xp: top[1] } : null;
+}
+
+/** a tracker's year in a few words, for the rows under the main one: ["195 days", "3.4 avg"], ["115 nights", "7.4h avg"] */
+export function summaryLine(tracker, stats) {
+  const word = tracker.dayWord || "day", out = [`${stats.dots} ${word}${stats.dots === 1 ? "" : "s"}`];
+  if (!stats.dots) return out;
+  const avg = Math.round((stats.total / stats.dots) * 10) / 10;
+  if (tracker.unit === "hour") out.push(`${avg}h avg`);
+  else if (tracker.scale === "mood") out.push(`${avg.toFixed(1)} avg`);
+  else if (tracker.kind === "auto" && stats.total) out.push(`${Math.round(stats.total).toLocaleString("en-GB")} ${tracker.unit === "XP" ? "XP" : `${tracker.unit}s`}`);
+  return out;
 }
 
 /** the years that have something in them, plus this one, newest first */

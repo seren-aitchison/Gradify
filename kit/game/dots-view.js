@@ -11,7 +11,7 @@
 // Kept on this device ("gradify.dots"); own habits are read from the habits board's "gradify.habits".
 //
 //   mountDots(el, { events, courses, now })
-import { TRACKERS, THEMES, DEFAULT_THEME, MONTH_NAMES, DEFAULT_STACK, DEFAULT_FOCUS, dayValues, levelOf, yearGrid, yearStats, monthStats, yearsWith, barColour, setLog, weekReceipt, gradeNeeded, topicTiles, topCourse } from "./dots.js";
+import { TRACKERS, THEMES, DEFAULT_THEME, MONTH_NAMES, DEFAULT_STACK, DEFAULT_FOCUS, dayValues, levelOf, colourOf, summaryLine, yearGrid, yearStats, monthStats, yearsWith, setLog, weekReceipt, gradeNeeded, topicTiles, topCourse } from "./dots.js";
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 
@@ -49,34 +49,36 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
 
   // ---------- Year ----------
   function ribbonHtml({ tracker: t, grid, months }) {
-    const th = theme(), n = t.levels.length;
+    const th = theme();
     return grid.map((month, m) => `<div class="dt-rrow"><span class="dt-m">${MONTH_NAMES[m]}</span><span class="dt-rail">${Array.from({ length: 31 }, (_, i) => {
       const c = month[i]; if (!c) return `<i class="x"></i>`;
       const tip = esc(`${longDate(c.d)}: ${c.future ? "still to come" : c.v ? valueLabel(t, c.v) : "nothing"}`);
-      return c.lvl && !c.future ? `<i title="${tip}" style="--h:${Math.round(34 + 66 * (c.lvl / n))}%;--c:${barColour(t, m, c.lvl, th)}"></i>` : `<i class="${c.today ? "now" : ""}" title="${tip}"></i>`;
+      return c.lvl && !c.future ? `<i title="${tip}" style="--c:${colourOf(t, c.lvl, th)}"></i>` : `<i class="${c.today ? "now" : ""}" title="${tip}"></i>`;
     }).join("")}</span><span class="dt-n">${months[m].dots || "–"}</span></div>`).join("");
   }
+  // a number with its unit tucked against it: "1,228h", "12 days"
+  const figure = (v, u) => `${esc(v)}${u ? `<i class="${u.length <= 2 ? "tight" : ""}">${esc(u)}</i>` : ""}`;
   function yearHtml() {
     const f = full(byId(D.focus)), { tracker: t, stats: s } = f, top = topCourse(evs, { ...yearSpan(), names });
-    const third = t.unit === "hour" ? ["Logged", fmt(s.total), "h"] : t.id === "learning" && top ? ["Top subject", top.name, ""] : t.scale === "mood" ? ["Average", s.dots ? (s.total / s.dots).toFixed(1) : "–", "/ 5"] : ["Total", fmt(s.total), ""];
+    const plural = (n) => (n === 1 ? "day" : "days");
+    const stats = [["Current run", s.current, plural(s.current)], ["Best run", s.best, plural(s.best)],
+      t.unit === "hour" ? ["Logged", fmt(s.total), "h"] : t.id === "learning" && top ? ["Top subject", top.name, ""] : t.scale === "mood" ? ["Average", s.dots ? (s.total / s.dots).toFixed(1) : "–", "/ 5"] : ["Total", fmt(s.total), t.unit === "XP" ? "XP" : ""]];
     const others = trackers().filter((x) => x.id !== t.id).map(full).filter((o) => o.stats.dots);
     const years = yearsWith(trackers().map(values), now()), yi = years.indexOf(year);
-    return `<div class="dt-bar">
-        <label class="dt-select">${icon(t.icon || "check")}<span class="sr">Tracker</span><select data-focus>${trackers().map((x) => `<option value="${esc(x.id)}" ${x.id === t.id ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select></label>
+    const head = `<div class="dt-sumhead">
+        <label class="dt-title">${icon(t.icon || "check")}<span class="sr">Tracker</span><select data-focus>${trackers().map((x) => `<option value="${esc(x.id)}" ${x.id === t.id ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select></label>
         ${years.length > 1 ? `<span class="dt-step"><button type="button" data-year="${years[yi + 1] ?? ""}" ${years[yi + 1] ? "" : "disabled"} aria-label="Earlier year">‹</button><b>${year}</b><button type="button" data-year="${years[yi - 1] ?? ""}" ${yi > 0 ? "" : "disabled"} aria-label="Later year">›</button></span>` : ""}
-        ${t.kind === "logged" && s.dots ? `<button type="button" class="dt-btn soft" data-log>${icon("pencil")}Log</button>` : ""}</div>
-      <div class="dt-bento">
-        ${s.dots ? `<article class="dt-tile dt-hero"><b>${fmt(s.dots)}</b><span><em>active day${s.dots === 1 ? "" : "s"}</em> of ${s.days} so far · ${Math.round(s.share * 100)}%</span></article>
-        <article class="dt-tile"><small>Current run</small><b>${s.current}<i>days</i></b></article>
-        <article class="dt-tile"><small>Best run</small><b>${s.best}<i>days</i></b></article>
-        <article class="dt-tile"><small>${third[0]}</small><b class="${String(third[1]).length > 6 ? "sm" : ""}">${esc(third[1])}${third[2] ? `<i>${third[2]}</i>` : ""}</b></article>`
-        : `<article class="dt-tile dt-hero dt-start"><div><small>${esc(t.name)}</small><h3>Start your ${year}</h3><p>${t.kind === "logged" ? "Log today and it becomes the first bar on your year. A minute a day, and by the end of term you'll have something worth sharing." : t.kind === "habit" ? "Check this habit in on the habits board and it fills in here." : "Finish a lesson, review some cards or answer a few questions and today fills itself in."}</p></div>
-          ${t.kind === "logged" ? `<button type="button" class="dt-btn" data-log>${icon("pencil")}Log today</button>` : t.kind === "auto" ? `<a class="dt-btn" href="/explore.html">${icon("book")}Find a course</a>` : ""}</article>`}
-        <article class="dt-tile dt-ribbon" role="img" aria-label="${esc(`${t.name} in ${year}, month by month: ${f.months.map((m) => `${MONTH_NAMES[m.m]} ${m.dots}`).join(", ")}`)}">${ribbonHtml(f)}</article>
-        ${others.length ? `<article class="dt-tile dt-others"><small>Also this year</small><ul>${others.map((o) => { const max = Math.max(1, ...o.months.map((m) => m.dots)); return `<li><button type="button" data-go="${esc(o.tracker.id)}">${icon(o.tracker.icon || "check")}<span>${esc(o.tracker.name)}</span>
-            <span class="dt-spark" aria-hidden="true">${o.months.map((m, i) => `<i style="--h:${Math.round(12 + 88 * (m.dots / max))}%;${m.dots ? `--c:${barColour({ ...o.tracker, scale: null }, i, 1, theme())}` : ""}"></i>`).join("")}</span><b>${fmt(o.stats.dots)}</b></button></li>`; }).join("")}</ul></article>` : ""}
-      </div>
-      <p class="dt-note">${t.kind === "logged" ? `Add a day with Log. ` : t.kind === "habit" ? "One of your habits: check it in on the habits board. " : "Fills itself in from what you do in Gradify. "}Kept on this device.</p>`;
+        ${t.kind === "logged" && s.dots ? `<button type="button" class="dt-link" data-log>${icon("pencil")}Log</button>` : ""}</div>`;
+    const summary = s.dots ? `<article class="dt-card2 dt-summary">${head}
+        <div class="dt-hero"><b>${fmt(s.dots)}</b><span><em>active day${s.dots === 1 ? "" : "s"}</em>of ${s.days} so far · ${Math.round(s.share * 100)}%</span></div>
+        <dl class="dt-stats">${stats.map(([k, v, u]) => `<div><dt>${esc(k)}</dt><dd class="${String(v).length > 7 ? "sm" : ""}">${figure(v, u)}</dd></div>`).join("")}</dl></article>`
+      : `<article class="dt-card2 dt-summary">${head}<div class="dt-start"><div><h3>Start your ${year}</h3><p>${t.kind === "logged" ? "Log today and it becomes the first mark on your year. A minute a day, and by the end of term you'll have something worth sharing." : t.kind === "habit" ? "Check this habit in on the habits board and it fills in here." : "Finish a lesson, review some cards or answer a few questions and today fills itself in."}</p></div>
+          ${t.kind === "logged" ? `<button type="button" class="dt-btn" data-log>${icon("pencil")}Log today</button>` : t.kind === "auto" ? `<a class="dt-btn" href="/explore.html">${icon("book")}Find a course</a>` : ""}</div></article>`;
+    return `${summary}
+      <article class="dt-card2 dt-ribbon" role="img" aria-label="${esc(`${t.name} in ${year}, month by month: ${f.months.map((m) => `${MONTH_NAMES[m.m]} ${m.dots}`).join(", ")}`)}">${ribbonHtml(f)}</article>
+      ${others.length ? `<article class="dt-card2 dt-others"><h3>Also this year</h3><ul>${others.map((o) => { const [first, ...rest] = summaryLine(o.tracker, o.stats);
+        return `<li><button type="button" data-go="${esc(o.tracker.id)}">${icon(o.tracker.icon || "check")}<span>${esc(o.tracker.name)}</span><em><b>${esc(first)}</b>${rest.map((x) => ` · ${esc(x)}`).join("")}</em></button></li>`; }).join("")}</ul></article>` : ""}
+      <p class="dt-note">${t.kind === "logged" ? "Add a day with Log. " : t.kind === "habit" ? "One of your habits: check it in on the habits board. " : "Fills itself in from what you do in Gradify. "}Kept on this device.</p>`;
   }
 
   // ---------- Week, Topics, Grade ----------
@@ -92,12 +94,12 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
   function topicsHtml() {
     const list = topicTiles(courses);
-    if (!list.length) return `<article class="dt-tile dt-empty">${icon("book")}<p>Start a course and each unit shows up here, a segment per lesson, filling in as you go.</p><a class="dt-btn soft" href="/explore.html">Explore courses</a></article>`;
+    if (!list.length) return `<article class="dt-card2 dt-empty">${icon("book")}<p>Start a course and each unit shows up here, a segment per lesson, filling in as you go.</p><a class="dt-btn soft" href="/explore.html">Explore courses</a></article>`;
     course = Math.min(course, list.length - 1); const c = list[course], units = [];
     for (const t of c.tiles) { const u = units.at(-1); if (u && u.title === t.unit) u.tiles.push(t); else units.push({ title: t.unit || "", tiles: [t] }); }
     return `${list.length > 1 ? `<div class="dt-bar"><label class="dt-select">${icon("book")}<span class="sr">Course</span><select data-course>${list.map((x, i) => `<option value="${i}" ${i === course ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select></label></div>` : ""}
-      <div class="dt-bento"><article class="dt-tile dt-hero"><b>${Math.round(c.pct * 100)}%</b><span><em>${esc(c.name)}</em> · ${c.done} of ${c.tiles.length} lessons done${c.started ? `, ${c.started} started` : ""}</span></article>
-      <article class="dt-tile dt-units"><ul class="dt-key"><li><i class="d"></i>Done</li><li><i class="s"></i>Started</li><li><i></i>Not yet</li></ul>${units.map((u) => `<div class="dt-unit"><span>${esc(u.title)}</span><em>${u.tiles.filter((t) => t.s === 2).length}/${u.tiles.length}</em>
+      <div class="dt-stack2"><article class="dt-card2 dt-hero"><b>${Math.round(c.pct * 100)}%</b><span><em>${esc(c.name)}</em> · ${c.done} of ${c.tiles.length} lessons done${c.started ? `, ${c.started} started` : ""}</span></article>
+      <article class="dt-card2 dt-units"><ul class="dt-key"><li><i class="d"></i>Done</li><li><i class="s"></i>Started</li><li><i></i>Not yet</li></ul>${units.map((u) => `<div class="dt-unit"><span>${esc(u.title)}</span><em>${u.tiles.filter((t) => t.s === 2).length}/${u.tiles.length}</em>
         <div class="dt-segs" role="img" aria-label="${esc(`${u.title}: ${u.tiles.filter((t) => t.s === 2).length} of ${u.tiles.length} done`)}">${u.tiles.map((t) => `<i class="${t.s === 2 ? "d" : t.s === 1 ? "s" : ""}" title="${esc(`${t.title} · ${["not yet", "started", "done"][t.s]}`)}"></i>`).join("")}</div></div>`).join("")}</article></div>`;
   }
   function needHtml() {
@@ -106,15 +108,15 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
   function gradeHtml() {
     const G = D.grade, row = (name, label, unit, attrs) => `<label><span>${label}</span><span class="dt-in"><input name="${name}" type="number" ${attrs} value="${esc(G[name])}" inputmode="decimal"><em>${unit}</em></span></label>`;
-    return `<div class="dt-bento"><article class="dt-tile dt-hero dt-need" aria-live="polite">${needHtml()}</article>
-      <form class="dt-tile dt-grade" data-grade-form>
+    return `<div class="dt-stack2"><article class="dt-card2 dt-hero dt-need" aria-live="polite">${needHtml()}</article>
+      <form class="dt-card2 dt-grade" data-grade-form>
         <label><span>Subject</span><span class="dt-in"><input name="subject" maxlength="40" value="${esc(G.subject || "")}" placeholder="Optional"></span></label>
         ${row("current", "Your mark so far", "%", 'min="0" max="100" step="0.1"')}${row("weight", "The final is worth", "%", 'min="1" max="100" step="1"')}${row("target", "You want to finish on", "%", 'min="0" max="100" step="0.1"')}</form></div>`;
   }
 
   function paint() {
     const th = theme();
-    el.style.cssText = `--dt-bg:${th.bg};--dt-card:${th.card};--dt-ink:${th.ink};--dt-mute:${th.mute};--dt-line:${th.line};--dt-track:${th.track};--dt-accent:${th.spectrum ? "#f055dd" : th.accent};--dt-accent2:${th.spectrum ? "#4641ff" : th.ramp[1]}`;
+    el.style.cssText = `--dt-bg:${th.bg};--dt-card:${th.card};--dt-ink:${th.ink};--dt-mute:${th.mute};--dt-line:${th.line};--dt-track:${th.track};--dt-accent:${th.accent};--dt-accent2:${th.ramp[1]}`;
     el.dataset.dark = th.dark ? "1" : "";
     el.innerHTML = `<header class="dt-top"><div><span class="dt-kick">Your year</span><h2>${year} in Gradify</h2></div>
         <button type="button" class="dt-btn" data-share>${icon("share")}Share</button></header>
@@ -143,7 +145,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       const cur = D.logs[t.id]?.[day];
       box.innerHTML = `<header class="dt-sh">${icon(t.icon)}<b>${esc(t.name)}</b><button type="button" class="dt-x" data-close aria-label="Close">${icon("x")}</button></header>
         <div class="dt-days" role="radiogroup" aria-label="Day">${days.map((d, i) => `<button type="button" role="radio" aria-checked="${d === day}" data-day="${d}"><small>${i === 0 ? "Today" : i === 1 ? "Yest." : new Date(`${d}T12:00`).toLocaleDateString("en-GB", { weekday: "short" })}</small><b>${Number(d.slice(8))}</b>${D.logs[t.id]?.[d] ? "<i></i>" : ""}</button>`).join("")}</div>
-        <div class="dt-opts" role="group" aria-label="${esc(t.name)} on ${longDate(day)}">${t.options.map(([v, l]) => `<button type="button" data-val="${v}" aria-pressed="${cur === v}" style="--c:${barColour(t, new Date(`${day}T12:00`).getMonth(), levelOf(t, v), theme())}">${esc(l)}</button>`).join("")}</div>
+        <div class="dt-opts" role="group" aria-label="${esc(t.name)} on ${longDate(day)}">${t.options.map(([v, l]) => `<button type="button" data-val="${v}" aria-pressed="${cur === v}" style="--c:${colourOf(t, levelOf(t, v), theme())}">${esc(l)}</button>`).join("")}</div>
         ${cur ? `<button type="button" class="dt-btn soft" data-val="0">Clear ${longDate(day)}</button>` : ""}`;
       box.querySelectorAll("[data-day]").forEach((b) => b.addEventListener("click", () => { day = b.dataset.day; draw(box, close); box.querySelector(`[data-day="${day}"]`)?.focus(); }));
       box.querySelectorAll("[data-val]").forEach((b) => b.addEventListener("click", () => { D.logs = setLog(D.logs, t.id, day, Number(b.dataset.val)); save(); paint(); close(); }));

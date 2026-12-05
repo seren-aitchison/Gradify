@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { TRACKERS, THEMES, SPECTRUM, DEFAULT_THEME, barColour, monthStats, topCourse, dayValues, levelOf, colourOf, legend, yearGrid, yearStats, yearsWith, setLog, weekReceipt, gradeNeeded, topicTiles } from "../kit/game/dots.js";
+import { TRACKERS, THEMES, DEFAULT_THEME, summaryLine, monthStats, topCourse, dayValues, levelOf, colourOf, legend, yearGrid, yearStats, yearsWith, setLog, weekReceipt, gradeNeeded, topicTiles } from "../kit/game/dots.js";
 import { dayKey } from "../kit/game/engine.js";
 
 const NOW = new Date(2026, 11, 5, 15).getTime();   // Saturday 5 Dec 2026, 3pm local
@@ -24,12 +24,14 @@ test("logged trackers read the learner's logs, and setLog toggles", () => {
   assert.equal(logs.hours["2026-03-01"], undefined);
 });
 
-test("levels and colours: Dot Story's tiers, mood on its own red-to-green scale", () => {
+test("levels and colours: one tonal ramp per style, the top levels of it", () => {
   const h = TRACKERS.hours;
   assert.deepEqual([0, 1, 2, 4, 5, 7, 8].map((v) => levelOf(h, v)), [0, 1, 2, 2, 3, 3, 4]);
-  assert.equal(colourOf(h, 4, THEMES.berry), THEMES.berry.ramp[3]);
-  assert.equal(colourOf(TRACKERS.mood, 1, THEMES.berry), THEMES.berry.mood[0]);
-  assert.equal(colourOf(TRACKERS.cry, 1, THEMES.matcha), THEMES.matcha.ramp[3], "a yes/no tracker takes the top of the ramp");
+  assert.equal(colourOf(h, 4, THEMES.berry), THEMES.berry.ramp[4], "the top level is the ramp's strongest tone");
+  assert.equal(colourOf(h, 1, THEMES.berry), THEMES.berry.ramp[1], "four levels use the top four tones");
+  assert.equal(colourOf(TRACKERS.mood, 1, THEMES.berry), THEMES.berry.ramp[0], "five levels use all five");
+  assert.equal(colourOf(TRACKERS.cry, 1, THEMES.matcha), THEMES.matcha.accent, "a yes/no tracker takes the accent");
+  assert.equal(colourOf(h, 0, THEMES.gradify), null);
   assert.equal(legend(h, THEMES.berry)[0].label, "8+ hours", "legend shows the top level first");
   for (const t of Object.values(TRACKERS)) for (const th of Object.values(THEMES)) for (let l = 1; l <= t.levels.length; l++) assert.ok(colourOf(t, l, th), `${t.id} level ${l}`);
 });
@@ -86,7 +88,7 @@ test("topic tiles: done, started, not yet", () => {
   assert.equal(t.done, 1); assert.equal(t.started, 1); assert.equal(topicTiles(c).length, 1, "a course with no lessons is left out");
 });
 
-test("month counts, the year's top subject, and the ribbon's colours", () => {
+test("month counts, the year's top subject, and the rows under the main tracker", () => {
   const vals = new Map([["2026-01-02", 1], ["2026-01-09", 2], ["2026-03-01", 4], ["2026-12-20", 3]]);
   const m = monthStats(yearGrid(vals, TRACKERS.hours, { year: 2026, now: NOW }));
   assert.deepEqual(m.map((x) => x.dots), [2, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0], "a future day isn't counted");
@@ -94,10 +96,11 @@ test("month counts, the year's top subject, and the ribbon's colours", () => {
   const ev = [{ t: at(1, 1), course: "bio", xp: 30 }, { t: at(2, 1), course: "maths", xp: 20 }, { t: at(2, 2), course: "maths", xp: 20 }, { t: at(2, 3), course: "bio", k: "game", xp: 500 }];
   assert.deepEqual(topCourse(ev, { names: { maths: "GCSE Maths" } }), { slug: "maths", name: "GCSE Maths", xp: 40 });
   assert.equal(topCourse([], {}), null);
-  assert.equal(SPECTRUM.length, 12); assert.ok(THEMES[DEFAULT_THEME].spectrum);
-  assert.equal(barColour(TRACKERS.hours, 3, 2, THEMES.gradify), SPECTRUM[3], "the default style colours each month along the spectrum");
-  assert.equal(barColour(TRACKERS.hours, 3, 2, THEMES.paper), THEMES.paper.accent);
-  assert.equal(barColour(TRACKERS.mood, 3, 5, THEMES.gradify), THEMES.gradify.mood[4]);
-  assert.equal(barColour(TRACKERS.hours, 3, 0, THEMES.gradify), null);
+  assert.ok(THEMES[DEFAULT_THEME].dark);
+  for (const th of Object.values(THEMES)) assert.equal(th.ramp.length, 5, `${th.name} has a five-tone ramp`);
+  assert.deepEqual(summaryLine(TRACKERS.mood, { dots: 4, total: 14 }), ["4 days", "3.5 avg"]);
+  assert.deepEqual(summaryLine(TRACKERS.sleep, { dots: 2, total: 15 }), ["2 nights", "7.5h avg"]);
+  assert.deepEqual(summaryLine(TRACKERS.learning, { dots: 3, total: 1250 }), ["3 days", "1,250 XP"]);
+  assert.deepEqual(summaryLine(TRACKERS.cry, { dots: 1, total: 1 }), ["1 day"]);
   for (const t of Object.values(TRACKERS)) assert.ok(t.icon && !("emoji" in t), `${t.id} has a line icon, not an emoji`);
 });
