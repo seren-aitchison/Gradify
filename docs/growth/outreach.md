@@ -102,7 +102,7 @@ This replaces the daily schedule in `tiktok-kit-december.md`; reuse its scripts,
 | 22 Dec | Harvard reference in 10 seconds (dissertation season) | new: choose Harvard and Website, fill in author, year, title and URL, copy the reference | /tools/citation-helper/ `w03` |
 | 29 Dec | Mocks in January: a revision timetable in 20 seconds | new: enter subjects and exam dates, show the timetable | /tools/revision-timetable-generator/ `w04` |
 | 5 Jan | Every card shows its receipts | v02 | / `w05` |
-| 12 Jan | Speed, distance, time with the working (already ranks 5 in the US) | new, in the format of v03 | /tools/speed-distance-time-calculator/ `w06` |
+| 12 Jan | Speed, distance, time: work it out, then keep the method (it already ranks 5 in the US) | new: solve one, then "turn this working into flashcards"; the pack is made with no sign-up, and the save prompt offers a free account to keep it | /tools/speed-distance-time-calculator/ `w06` |
 | 19 Jan | Degree classification calculator (January exam results) | v04 | /tools/degree-classification-calculator/ `w07` |
 | 26 Jan | Calculator working into flashcards | v10 | /tools/percentage-yield-calculator/ `w08` |
 
