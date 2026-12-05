@@ -918,3 +918,8 @@ body.ds { font-family: var(--ds-font-text); }
 :root:not(#calm) :is(.crumbs, .cx-crumbs, .gx-ex-crumbs, .lo-crumbs) a { color: var(--mute) !important; font-weight: 500 !important; text-decoration: none; }
 :root:not(#calm) :is(.crumbs, .cx-crumbs, .gx-ex-crumbs, .lo-crumbs) a:hover { color: var(--fg); text-decoration: underline; text-underline-offset: 3px; }
 :root:not(#calm) :is(.crumbs, .cx-crumbs, .gx-ex-crumbs, .lo-crumbs) :is([aria-current], li:last-child) { color: var(--fg) !important; font-weight: 600 !important; }
+
+/* a quiet action card: the same layout as the action card, but a plain edge, for a card that sits beside the screen's
+   one main action (Explore's "Your specification") rather than being it */
+:root .g-action.quiet::before, :root .g-action.quiet::after { content: none; animation: none; }
+:root .g-action.quiet { border: 1px solid var(--line-strong, var(--line)); }
