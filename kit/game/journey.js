@@ -57,7 +57,8 @@ export async function journeySummary({ store = null, now = Date.now() } = {}) {
 }
 
 // store: the learner's store, when the page already has one (the LifeOS app); otherwise this device's, or the account's
-export async function mountJourney(root, { embedded = false, store = null } = {}) {
+// dotsEl: where Your year in Gradify goes when the page has its own place for it (the app's Progress, first tab)
+export async function mountJourney(root, { embedded = false, store = null, dotsEl = null } = {}) {
   let game = read(GAME_KEY) || {};
   store = await resolveStore(store);
   const [courses, extra] = await Promise.all([loadCourses(store), outsideActivity(store)]);
@@ -119,7 +120,7 @@ export async function mountJourney(root, { embedded = false, store = null } = {}
       </section>
       ${steps.length ? `<section class="gj-next" aria-label="What to do next">${steps.slice(0, 2).map((x) => `<a class="gj-card gj-step ${x.kind}" href="${x.lesson ? href(x.lesson.course, x.lesson.id) : x.unit ? `${COURSES[x.unit.course]}#/quiz/${x.unit.id}` : "#challenge"}"><span class="gj-label">${{ return: "Gently back", recover: "Recover", next: "Next", stretch: "Stretch", continue: "Continue" }[x.kind]}</span><b>${esc(x.title)}</b><span class="gj-sub">${esc(x.text)}</span></a>`).join("")}</section>` : ""}
       <section class="hb-board" id="habits" aria-label="Your habits"></section>
-      <section class="dt-board" id="dots" aria-label="Year in Dots"></section>
+      ${dotsEl ? "" : `<section class="dt-board" id="dots" aria-label="Your year in Gradify"></section>`}
       <div class="gj-cols">
         <div>
           ${questsHtml("Today's quests", Q.filter((q) => q.kind === "daily"))}
@@ -148,8 +149,8 @@ export async function mountJourney(root, { embedded = false, store = null } = {}
       return { learn: { label: "Start a lesson", href: `${base}#/home` }, recall: { label: "Review cards", href: `${base}#/review` },
         practise: { label: "Answer questions", href: studied ? `${base}#/target/m5_fmixed_sstudied` : `${base}#/home` }, goal: { label: "Keep going", href: `${base}#/home` } }[id];
     } });
-    // Year in Dots: the same events as a dot a day, plus what the learner logs, with share cards (kit/game/dots-view.js)
-    mountDots(root.querySelector("#dots"), { events: s.events, courses });
+    // Your year in Gradify: the same events a day at a time, plus what the learner logs, with share cards (kit/game/dots-view.js)
+    mountDots(dotsEl || root.querySelector("#dots"), { events: s.events, courses });
     root.querySelector("[data-goal]")?.addEventListener("change", (e) => { game = { ...game, goal: Number(e.target.value) }; write(GAME_KEY, game); paint(); });
     root.querySelectorAll("[data-claim]").forEach((b) => b.addEventListener("click", () => { const q = Q.find((x) => x.key === b.dataset.claim); if (q) pay(q, q.title); }));
     paintChallenge(s);

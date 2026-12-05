@@ -17,47 +17,53 @@ const lifeId = (e, ids) => e.k === "life" && ids.includes(e.id);
 
 // levels are given lowest first; `min` is the smallest value that reaches that level
 export const TRACKERS = {
-  learning: { id: "learning", name: "Learning", emoji: "✨", kind: "auto", unit: "XP",
+  learning: { id: "learning", name: "Learning", icon: "trend", kind: "auto", unit: "XP",
     of: (e) => (e.k !== "game" ? e.xp || 0 : 0),
     levels: [{ min: 1, label: "A little" }, { min: 20, label: "20+ XP" }, { min: 50, label: "50+ XP" }, { min: 100, label: "100+ XP" }] },
-  flashcards: { id: "flashcards", name: "Flashcards", emoji: "🃏", kind: "auto", unit: "review",
+  flashcards: { id: "flashcards", name: "Flashcards", icon: "layers", kind: "auto", unit: "review",
     of: (e) => (e.k === "review" || lifeId(e, ["review", "session"]) ? 1 : 0),
     levels: [{ min: 1, label: "1–4" }, { min: 5, label: "5–14" }, { min: 15, label: "15–29" }, { min: 30, label: "30+" }] },
-  questions: { id: "questions", name: "Questions answered", emoji: "✅", kind: "auto", unit: "answer",
+  questions: { id: "questions", name: "Questions answered", icon: "checklist", kind: "auto", unit: "answer",
     of: (e) => (PRACTICE.includes(e.k) || lifeId(e, ["quiz"]) ? 1 : 0),
     levels: [{ min: 1, label: "1–4" }, { min: 5, label: "5–9" }, { min: 10, label: "10–19" }, { min: 20, label: "20+" }] },
-  lessons: { id: "lessons", name: "Lessons", emoji: "📚", kind: "auto", unit: "lesson",
+  lessons: { id: "lessons", name: "Lessons", icon: "book", kind: "auto", unit: "lesson",
     of: (e) => (e.k === "lesson" || lifeId(e, ["lesson"]) ? 1 : 0),
     levels: [{ min: 1, label: "1" }, { min: 2, label: "2" }, { min: 3, label: "3–4" }, { min: 5, label: "5+" }] },
-  hours: { id: "hours", name: "Study hours", emoji: "📖", kind: "logged", unit: "hour",
+  hours: { id: "hours", name: "Study hours", icon: "clock", kind: "logged", unit: "hour",
     options: [[0.5, "½h"], [1, "1h"], [2, "2h"], [3, "3h"], [4, "4h"], [5, "5h"], [6, "6h"], [7, "7h"], [8, "8h+"]],
     levels: [{ min: 0.1, label: "Under 2h" }, { min: 2, label: "2–4h" }, { min: 5, label: "5–7h" }, { min: 8, label: "8+ hours" }] },
-  mood: { id: "mood", name: "Rate my day", emoji: "⭐", kind: "logged", scale: "mood",
+  mood: { id: "mood", name: "Rate my day", icon: "star", kind: "logged", scale: "mood",
     options: [[1, "Awful"], [2, "Bad"], [3, "Okay"], [4, "Good"], [5, "Great"]],
     levels: [{ min: 1, label: "Awful" }, { min: 2, label: "Bad" }, { min: 3, label: "Okay" }, { min: 4, label: "Good" }, { min: 5, label: "Great" }] },
-  sleep: { id: "sleep", name: "Sleep", emoji: "🌙", kind: "logged", unit: "hour",
+  sleep: { id: "sleep", name: "Sleep", icon: "moon", kind: "logged", unit: "hour",
     options: [[5, "<6h"], [6, "6h"], [7, "7h"], [8, "8h"], [9, "9h+"]],
     levels: [{ min: 1, label: "Under 6h" }, { min: 6, label: "6h" }, { min: 7, label: "7h" }, { min: 8, label: "8h+" }] },
-  phonefree: { id: "phonefree", name: "Phone-free study", emoji: "📵", kind: "logged", options: [[1, "Yes"]], levels: [{ min: 1, label: "Done" }] },
-  cry: { id: "cry", name: "Did I cry today?", emoji: "😭", kind: "logged", options: [[1, "Yes"]], levels: [{ min: 1, label: "Cried" }] },
-  mock: { id: "mock", name: "Past papers", emoji: "📝", kind: "logged", unit: "paper",
+  phonefree: { id: "phonefree", name: "Phone-free study", icon: "lock", kind: "logged", options: [[1, "Yes"]], levels: [{ min: 1, label: "Done" }] },
+  cry: { id: "cry", name: "Did I cry today?", icon: "drop", kind: "logged", options: [[1, "Yes"]], levels: [{ min: 1, label: "Cried" }] },
+  mock: { id: "mock", name: "Past papers", icon: "pencil", kind: "logged", unit: "paper",
     options: [[1, "1"], [2, "2"], [3, "3+"]], levels: [{ min: 1, label: "1 paper" }, { min: 2, label: "2 papers" }, { min: 3, label: "3+" }] },
 };
 // what a new learner sees first, and what can be added
 export const DEFAULT_STACK = ["learning", "hours", "mood", "flashcards"];
 export const DEFAULT_FOCUS = "hours";
 
-// Colour themes. `ramp` colours levels 1…4 (a tracker with fewer levels takes the top of it); `mood` is the 1–5 scale.
+// Card styles. The default, "gradify", is dark and colours each month along the Gradify spectrum (SPECTRUM); the
+// others use one accent. `ramp` colours levels 1…4 where a level needs its own colour (topics, the key); `mood` is the
+// 1–5 scale; `track` is the empty rail the days sit on.
+export const SPECTRUM = ["#4641ff", "#6a35e6", "#8c27ca", "#c13fd6", "#f055dd", "#ea3a98", "#e52153", "#f23c2a", "#ff5600", "#ff8a01", "#ffc002", "#40d4b1"];
 export const THEMES = {
-  berry: { name: "Berry", bg: "#fbf1f5", card: "#fffafc", ink: "#2a1621", mute: "#8b6a7b", empty: "#f0e3ea", future: "#f7eef2",
-    ramp: ["#cdb8ef", "#f3b3cb", "#e7799f", "#d6537f"], mood: ["#e9677a", "#f4a28c", "#f6dd8a", "#b8dfa6", "#6fbf6e"] },
-  matcha: { name: "Matcha", bg: "#f3f7ef", card: "#ffffff", ink: "#1d2a1a", mute: "#6b7c66", empty: "#e5ece0", future: "#eef3ea",
-    ramp: ["#d5ecc6", "#a9d98e", "#78c062", "#4c9a47"], mood: ["#e9677a", "#f4a28c", "#f6dd8a", "#b8dfa6", "#6fbf6e"] },
-  midnight: { name: "Midnight", bg: "#0a0a12", card: "#14141f", ink: "#f3f3f8", mute: "#9c9cb4", empty: "#22222f", future: "#181824",
-    ramp: ["#33407a", "#4b5bd1", "#7c83ff", "#c2c5ff"], mood: ["#d94a63", "#e5845f", "#e8c95a", "#7fca7a", "#3fae6b"] },
-  pastel: { name: "Pastel", bg: "#f6f6fb", card: "#ffffff", ink: "#1c1c2b", mute: "#6d6d84", empty: "#ebebf2", future: "#f2f2f8",
-    ramp: ["#bfe0ff", "#c9b8ff", "#ffbfdc", "#ffd77a"], mood: ["#ff8a9a", "#ffb38a", "#ffe08a", "#b9e6a6", "#7fd6a0"] },
+  gradify: { name: "Gradify", dark: true, spectrum: true, bg: "#07070b", card: "#111118", ink: "#f5f5f7", mute: "#8e8e9a", line: "rgba(255,255,255,.09)", track: "#1c1c26", empty: "#1c1c26", future: "#15151d",
+    accent: "#f055dd", ramp: ["#4641ff", "#8c27ca", "#f055dd", "#ffc002"], mood: ["#e5484d", "#f2875e", "#f5c84c", "#8fd18a", "#3fb37a"] },
+  paper: { name: "Paper", bg: "#efede7", card: "#fffdf8", ink: "#1e1b18", mute: "#77716a", line: "rgba(30,27,24,.1)", track: "#ece8e0", empty: "#ece8e0", future: "#f4f1ea",
+    accent: "#1e1b18", ramp: ["#cfc9bf", "#a59e93", "#6f6a62", "#1e1b18"], mood: ["#c9473f", "#de8a5a", "#d9b44a", "#7fae6b", "#3d8a5a"] },
+  matcha: { name: "Matcha", bg: "#eef2ea", card: "#ffffff", ink: "#1d2a1a", mute: "#6b7c66", line: "rgba(29,42,26,.09)", track: "#e7ede2", empty: "#e7ede2", future: "#f1f5ee",
+    accent: "#3f8f3f", ramp: ["#cfe6c0", "#a2d388", "#6fb85a", "#3f8f3f"], mood: ["#d9534f", "#ec9467", "#e8c95a", "#9fcf88", "#4fa86a"] },
+  berry: { name: "Berry", bg: "#f6eef2", card: "#fffbfd", ink: "#2a1621", mute: "#8b6a7b", line: "rgba(42,22,33,.08)", track: "#f1e6ec", empty: "#f1e6ec", future: "#f8f1f4",
+    accent: "#c94a7a", ramp: ["#e8c9d8", "#e3a0bc", "#d8739c", "#c94a7a"], mood: ["#d9534f", "#ec9467", "#e8c95a", "#9fcf88", "#4fa86a"] },
 };
+export const DEFAULT_THEME = "gradify";
+/** a day's colour on the ribbon: the mood scale for a mood tracker, else the month's spectrum colour, else the accent */
+export const barColour = (tracker, m, lvl, theme) => (!lvl ? null : tracker.scale === "mood" ? theme.mood[Math.min(theme.mood.length, lvl) - 1] : theme.spectrum ? SPECTRUM[m] : theme.accent);
 export const MONTHS = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"];
 export const MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const daysIn = (y, m) => new Date(y, m + 1, 0).getDate();
@@ -109,6 +115,16 @@ export function yearStats(grid) {
   for (let i = past.length - 1; i >= 0; i--) { if (past[i].lvl) current++; else if (!past[i].today) break; }
   const total = dots.reduce((a, c) => a + c.v, 0);
   return { dots: dots.length, days: past.length, total: Math.round(total * 10) / 10, best, current, share: past.length ? dots.length / past.length : 0 };
+}
+
+/** each month's dots and total, for the counts at the end of each row */
+export const monthStats = (grid) => grid.map((month, m) => { const on = month.filter((c) => c.lvl && !c.future); return { m, dots: on.length, total: Math.round(on.reduce((a, c) => a + c.v, 0) * 10) / 10 }; });
+
+/** the course with the most XP between two times (names: slug → name), or null */
+export function topCourse(events = [], { from = -Infinity, to = Infinity, names = {} } = {}) {
+  const by = new Map(); for (const e of events) if (e?.course && e.k !== "game" && e.t >= from && e.t < to) by.set(e.course, (by.get(e.course) || 0) + (e.xp || 0));
+  const top = [...by.entries()].sort((a, b) => b[1] - a[1])[0];
+  return top ? { slug: top[0], name: names[top[0]] || top[0], xp: top[1] } : null;
 }
 
 /** the years that have something in them, plus this one, newest first */

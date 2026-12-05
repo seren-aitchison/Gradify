@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { TRACKERS, THEMES, dayValues, levelOf, colourOf, legend, yearGrid, yearStats, yearsWith, setLog, weekReceipt, gradeNeeded, topicTiles } from "../kit/game/dots.js";
+import { TRACKERS, THEMES, SPECTRUM, DEFAULT_THEME, barColour, monthStats, topCourse, dayValues, levelOf, colourOf, legend, yearGrid, yearStats, yearsWith, setLog, weekReceipt, gradeNeeded, topicTiles } from "../kit/game/dots.js";
 import { dayKey } from "../kit/game/engine.js";
 
 const NOW = new Date(2026, 11, 5, 15).getTime();   // Saturday 5 Dec 2026, 3pm local
@@ -84,4 +84,20 @@ test("topic tiles: done, started, not yet", () => {
   const [t] = topicTiles(c);
   assert.deepEqual(t.tiles.map((x) => x.s), [2, 1, 0]);
   assert.equal(t.done, 1); assert.equal(t.started, 1); assert.equal(topicTiles(c).length, 1, "a course with no lessons is left out");
+});
+
+test("month counts, the year's top subject, and the ribbon's colours", () => {
+  const vals = new Map([["2026-01-02", 1], ["2026-01-09", 2], ["2026-03-01", 4], ["2026-12-20", 3]]);
+  const m = monthStats(yearGrid(vals, TRACKERS.hours, { year: 2026, now: NOW }));
+  assert.deepEqual(m.map((x) => x.dots), [2, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0], "a future day isn't counted");
+  assert.equal(m[0].total, 3);
+  const ev = [{ t: at(1, 1), course: "bio", xp: 30 }, { t: at(2, 1), course: "maths", xp: 20 }, { t: at(2, 2), course: "maths", xp: 20 }, { t: at(2, 3), course: "bio", k: "game", xp: 500 }];
+  assert.deepEqual(topCourse(ev, { names: { maths: "GCSE Maths" } }), { slug: "maths", name: "GCSE Maths", xp: 40 });
+  assert.equal(topCourse([], {}), null);
+  assert.equal(SPECTRUM.length, 12); assert.ok(THEMES[DEFAULT_THEME].spectrum);
+  assert.equal(barColour(TRACKERS.hours, 3, 2, THEMES.gradify), SPECTRUM[3], "the default style colours each month along the spectrum");
+  assert.equal(barColour(TRACKERS.hours, 3, 2, THEMES.paper), THEMES.paper.accent);
+  assert.equal(barColour(TRACKERS.mood, 3, 5, THEMES.gradify), THEMES.gradify.mood[4]);
+  assert.equal(barColour(TRACKERS.hours, 3, 0, THEMES.gradify), null);
+  for (const t of Object.values(TRACKERS)) assert.ok(t.icon && !("emoji" in t), `${t.id} has a line icon, not an emoji`);
 });

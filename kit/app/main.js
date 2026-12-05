@@ -1864,13 +1864,14 @@ async function renderProgress() {
         <div class="forecast">${forecast.map((n, k) => `<div><span>${n}</span><i style="height:${(n / fmax) * 100}%"></i><em>${k === 0 ? "Today" : fmtDate(Date.now() + k * DAY, { weekday: "short" })}</em></div>`).join("")}</div>
       </article>
     </div>
+    <section class="dt-board" id="lo-dots" data-pane="year" aria-label="Your year in Gradify"></section>
     <section class="gj lo-journey" id="lo-journey" aria-label="Level, quests and achievements"><p class="sub">Loading your level, quests and achievements…</p></section>
   </section>`;
   drawMyTree(s.acts).catch((e) => console.warn("Tree", e));
   document.getElementById("share-progress")?.addEventListener("click", () => progressCard(s, forecast).catch((e) => { console.warn("Share card", e); toast("Couldn't make the image."); }));
   // the Journey (kit/game/journey.js) lives here too, with its own styles, loaded once
   if (!document.querySelector("link[data-game-css]")) document.head.insertAdjacentHTML("beforeend", `<link rel="stylesheet" data-game-css href="${new URL("../styles/game.css", import.meta.url)}">`);
-  mountJourney(document.getElementById("lo-journey"), { embedded: true, store }).catch((e) => { console.warn("Journey", e); });
+  mountJourney(document.getElementById("lo-journey"), { embedded: true, store, dotsEl: document.getElementById("lo-dots") }).catch((e) => { console.warn("Journey", e); });
 }
 
 // "Share my progress": a 1080×1350 image of the learner's active days, Gradify Tree, top topics by mastery and reviews
