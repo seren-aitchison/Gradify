@@ -1,0 +1,36 @@
+{
+ "id": "bio-gcse-nerve-cell",
+ "renderer": "section",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cell specialisation",
+ "title": "A nerve cell",
+ "caption": "A nerve cell carries electrical impulses around the body. Its long axon carries impulses over long distances, and branches at each end connect it to many other cells. Not to scale: a real axon can be far longer.",
+ "alt": "A nerve cell: a round cell body with a nucleus, many short branches on the left, and a long thin axon running to the right that ends in several branched nerve endings.",
+ "description": [
+  "The cell body contains the nucleus.",
+  "Dendrites branch from the cell body and connect to other nerve cells.",
+  "The axon is a long fibre that carries impulses.",
+  "The axon ends in branched nerve endings that pass impulses on."
+ ],
+ "template": "nerve",
+ "labels": [
+  "dendrites",
+  "cell body",
+  "nucleus",
+  "axon",
+  "nerve endings"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "longAxon",
+   "text": "the axon is many times longer than the cell body is wide"
+  },
+  {
+   "type": "fact",
+   "id": "branchedBothEnds",
+   "text": "the cell branches at both ends"
+  }
+ ]
+}

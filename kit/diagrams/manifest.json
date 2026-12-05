@@ -77594,5 +77594,370 @@
     "detail": "720px wide, shown at 98% (labels 14.7px)"
    }
   ]
+ },
+ "bio-gcse-muscle-cell": {
+  "title": "A muscle cell",
+  "caption": "A muscle cell is long, and contains protein filaments that slide over each other to contract it, and many mitochondria to release the energy contraction needs. Not to scale.",
+  "alt": "A long, rounded muscle cell with lines of protein filaments running along its length, many small mitochondria between them and two nuclei near the edge.",
+  "description": [
+   "The cell is long and thin.",
+   "Protein filaments run along its length; they slide over each other to make the cell shorter.",
+   "Many mitochondria lie among the filaments.",
+   "The cell has nuclei near its edge."
+  ],
+  "course": "biology",
+  "lesson": "Cell specialisation",
+  "also": [],
+  "renderer": "section",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell specialisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"muscle\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "there are many mitochondria",
+    "ok": true,
+    "detail": "manyMito"
+   },
+   {
+    "name": "the protein filaments run along the length of the cell",
+    "ok": true,
+    "detail": "filamentsLengthwise"
+   },
+   {
+    "name": "the cell is long and thin",
+    "ok": true,
+    "detail": "long"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-nerve-cell": {
+  "title": "A nerve cell",
+  "caption": "A nerve cell carries electrical impulses around the body. Its long axon carries impulses over long distances, and branches at each end connect it to many other cells. Not to scale: a real axon can be far longer.",
+  "alt": "A nerve cell: a round cell body with a nucleus, many short branches on the left, and a long thin axon running to the right that ends in several branched nerve endings.",
+  "description": [
+   "The cell body contains the nucleus.",
+   "Dendrites branch from the cell body and connect to other nerve cells.",
+   "The axon is a long fibre that carries impulses.",
+   "The axon ends in branched nerve endings that pass impulses on."
+  ],
+  "course": "biology",
+  "lesson": "Cell specialisation",
+  "also": [],
+  "renderer": "section",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell specialisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"nerve\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "the axon is many times longer than the cell body is wide",
+    "ok": true,
+    "detail": "longAxon"
+   },
+   {
+    "name": "the cell branches at both ends",
+    "ok": true,
+    "detail": "branchedBothEnds"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-phloem": {
+  "title": "Phloem: tubes of living cells",
+  "caption": "Phloem cells are joined end to end into tubes that carry dissolved sugars. The end walls between them have pores (sieve plates), so cell sap can flow from one cell to the next. A companion cell beside each one supports it.",
+  "alt": "Two phloem cells stacked into a tube, with a perforated end wall between them, and a narrower companion cell beside each one containing a nucleus.",
+  "description": [
+   "Phloem cells are joined end to end to make a tube.",
+   "The end walls have pores (sieve plates) that let sap through.",
+   "Phloem cells have no nucleus; a companion cell beside each one supports it."
+  ],
+  "course": "biology",
+  "lesson": "Cell specialisation",
+  "also": [],
+  "renderer": "section",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell specialisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"phloem\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "the end walls have pores (sieve plates)",
+    "ok": true,
+    "detail": "sieveHasPlates"
+   },
+   {
+    "name": "the phloem cell has no nucleus",
+    "ok": true,
+    "detail": "sieveNoNucleus"
+   },
+   {
+    "name": "the companion cell has a nucleus",
+    "ok": true,
+    "detail": "companionNucleus"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-root-hair-cell": {
+  "title": "A root hair cell",
+  "caption": "A root hair cell has a long, thin root hair that grows out into the soil, giving a large surface area for absorbing water and mineral ions. It has no chloroplasts: it is underground, out of the light. Not to scale.",
+  "alt": "A plant cell with a cell wall, a cell membrane, a large vacuole and cytoplasm, and a long thin finger of the cell, the root hair, reaching out to the right with the nucleus near its base.",
+  "description": [
+   "The cell has a cellulose cell wall, a cell membrane and cytoplasm.",
+   "A large permanent vacuole holds cell sap.",
+   "The root hair is a long, thin extension of the cell.",
+   "There are no chloroplasts."
+  ],
+  "course": "biology",
+  "lesson": "Cell specialisation",
+  "also": [],
+  "renderer": "section",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell specialisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"roothair\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "the cell has no chloroplasts",
+    "ok": true,
+    "detail": "noChloroplasts"
+   },
+   {
+    "name": "the root hair is longer than the rest of the cell is wide",
+    "ok": true,
+    "detail": "longHair"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-sperm-cell": {
+  "title": "A sperm cell",
+  "caption": "A sperm cell is built to reach an egg and join with it: a tail to swim, a middle section packed with mitochondria to release energy for the tail, and an acrosome of enzymes capping the head. Not to scale.",
+  "alt": "A sperm cell drawn side on: an oval head with a cap over its front and a nucleus inside, a short middle section filled with mitochondria, and a long wavy tail.",
+  "description": [
+   "The head carries the nucleus, with half the usual amount of genetic material.",
+   "The acrosome is a cap of enzymes over the front of the head.",
+   "Mitochondria fill the middle section, between the head and the tail.",
+   "The long tail beats to move the cell."
+  ],
+  "course": "biology",
+  "lesson": "Cell specialisation",
+  "also": [],
+  "renderer": "section",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell specialisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sperm\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "the acrosome is at the front of the head",
+    "ok": true,
+    "detail": "acrosomeAtTip"
+   },
+   {
+    "name": "the mitochondria are in the middle section, between head and tail",
+    "ok": true,
+    "detail": "mitoBehindHead"
+   },
+   {
+    "name": "there are many mitochondria",
+    "ok": true,
+    "detail": "manyMito"
+   },
+   {
+    "name": "the tail is long compared with the head",
+    "ok": true,
+    "detail": "longTail"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-xylem": {
+  "title": "Xylem: tubes of dead cells",
+  "caption": "Xylem cells are dead and joined end to end, with no end walls between them, making long hollow tubes that carry water and mineral ions up the plant. Lignin strengthens their walls.",
+  "alt": "Two tall xylem tubes side by side, with bands of lignin along their walls and open joins where one cell meets the next.",
+  "description": [
+   "Xylem cells are dead: no nucleus or cytoplasm.",
+   "The end walls have gone, so the cells form a continuous tube.",
+   "Lignin strengthens the walls in rings or spirals."
+  ],
+  "course": "biology",
+  "lesson": "Cell specialisation",
+  "also": [],
+  "renderer": "section",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell specialisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"xylem\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "no end walls: the tube is continuous",
+    "ok": true,
+    "detail": "noEndWalls"
+   },
+   {
+    "name": "the cells are dead (no nucleus)",
+    "ok": true,
+    "detail": "deadCells"
+   },
+   {
+    "name": "the walls are strengthened with lignin",
+    "ok": true,
+    "detail": "lignified"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }
