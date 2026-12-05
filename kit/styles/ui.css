@@ -1090,3 +1090,35 @@ html.has-wf .cx-player { bottom: calc(84px + env(safe-area-inset-bottom)); }
 :root[data-theme="dark"] .gx-pw-ring circle + circle, :root[data-theme="dark"] .gx-pw-progtop .gx-pw-ring circle + circle { stroke: color-mix(in srgb, var(--hue) 70%, #fff); }
 :root[data-theme="dark"] .gx-pw-stack i { background: color-mix(in srgb, var(--hue) 40%, transparent); }
 :root[data-theme="dark"] .gx-pw-alldone { color: #34d399; }
+/* the topic's illustration (kit/ui/topic-art.js): drawn for the tile, so it fills its banner on a soft wash of the
+   topic's colour */
+.gx-pw-art.gx-pw-illo { height: 112px; padding: 6px 10px; background: color-mix(in srgb, var(--hue) 7%, #fff); }
+.gx-pw-illo svg { width: 100%; height: 100%; }
+/* a big start button at the top of every open topic */
+.gx-pw-topicgo { display: grid; gap: 6px; padding: 14px 14px 4px; }
+.gx-pw-bigstart { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 64px; padding: 10px 20px; border-radius: 16px; background: var(--hue); color: #fff; text-decoration: none; font-size: 18px; font-weight: 800; letter-spacing: -.01em; box-shadow: 0 6px 18px -8px var(--hue); transition: transform .15s, filter .15s; }
+.gx-pw-bigstart small { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; opacity: .85; }
+.gx-pw-bigstart b { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; background: color-mix(in srgb, var(--hue) 70%, #fff); font-size: 22px; }
+.gx-pw-bigstart:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.gx-pw-bigstart:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+.gx-pw-topicnext { color: var(--mute); font-size: 13.5px; }
+.gx-pw-topicnext b { color: var(--fg); }
+/* and a start button on every section */
+.gx-pw-sec1 { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 16px; align-items: start; }
+.gx-pw-sec1 > *, .gx-pw-sechead > b { grid-column: 1; }
+.gx-pw-sechead { display: contents; }
+.gx-pw-secgo { grid-column: 2; grid-row: 1 / span 4; align-self: start; margin-top: -8px; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--hue, var(--fg)); color: #fff; font-weight: 800; font-size: 15px; text-decoration: none; transition: filter .15s; }
+.gx-pw-secgo:hover { filter: brightness(1.1); }
+.gx-pw-secgo:focus-visible { outline: 3px solid var(--fg); outline-offset: 2px; }
+.gx-pw-secgo.review { background: none; color: var(--fg); box-shadow: inset 0 0 0 2px #047857; }
+/* summaries: one line until "More" */
+.gx-pw-sum { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; line-clamp: 1; overflow: hidden; }
+.gx-pw-sum.open { display: block; -webkit-line-clamp: unset; }
+.gx-pw-more { justify-self: start; margin: 2px 0 0; padding: 4px 0; min-height: 32px; border: 0; background: none; color: var(--fg); font: 600 13.5px var(--sans, inherit); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .gx-pw-bigstart, .gx-pw-secgo { transition: none; } .gx-pw-bigstart:hover { transform: none; } }
+@media (max-width: 560px) {
+  .gx-pw-bigstart { font-size: 16px; min-height: 58px; padding: 8px 14px; }
+  .gx-pw-sec1 { grid-template-columns: minmax(0, 1fr); }
+  .gx-pw-secgo { grid-column: 1; grid-row: auto; justify-self: start; margin: 8px 0 2px; min-height: 40px; padding: 0 16px; font-size: 14px; }
+  .gx-pw-art.gx-pw-illo { height: 76px; padding: 4px 6px; }
+}

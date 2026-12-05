@@ -1,5 +1,6 @@
-// Which checked diagrams each lesson shows: kit/diagrams/lessons.json, { course: { lessonId: [diagramId, …] } }.
-// Read by the specification page (kit/ui/pathways.js) to put a diagram on each topic's tile without loading every
+// Which pictures each lesson shows: kit/diagrams/lessons.json, { course: { lessonId: [diagramId, …] } }. Only
+// diagrams of things (a cell, a leaf section, apparatus, a field…), not graphs or flow charts: PICTURES below.
+// Read by the specification page (kit/ui/pathways.js) to put a picture on a topic's tile without loading every
 // lesson's notes. A lesson is a "## <title>" section of a unit's notes file (kit/courses/<course>/notes/uNN.js); its id
 // is the one kit/courses/<course>/ids.js gives that title in that unit, and its diagrams are its "D: <id>" lines. Only diagrams in the manifest that haven't
 // failed their checks, and whose SVGs exist, are listed.
@@ -10,10 +11,17 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 
+// renderers that draw the thing itself; graphs, flow charts, trees, crosses and tables are left out
+export const PICTURES = new Set([
+  "cellmap", "section", "tract", "membrane", "sarcomere", "tonicity", "bilayer", "envelope", "axoneme", "germlayers", "fertilisation",
+  "cleavage", "filaments", "biocycle", "ploidy", "inducedfit", "karyotype", "motors", "breakdown",
+  "particles", "apparatus", "atom", "lattice", "vsepr", "orbitals", "titration", "cell", "dotcross", "lobes",
+  "wave", "refraction", "rays", "field", "circuit", "nuclear", "free-body", "motion",
+]);
 const norm = (t) => t.trim().toLowerCase().replace(/\s+/g, " ");
 export async function buildIndex() {
   const manifest = JSON.parse(readFileSync(`${ROOT}kit/diagrams/manifest.json`, "utf8"));
-  const ok = (id) => manifest[id] && manifest[id].status !== "failed" && existsSync(`${ROOT}kit/diagrams/svg/${id}.wide.svg`);
+  const ok = (id) => manifest[id] && manifest[id].status !== "failed" && PICTURES.has(manifest[id].renderer) && existsSync(`${ROOT}kit/diagrams/svg/${id}.wide.svg`);
   const out = {};
   for (const course of readdirSync(`${ROOT}kit/courses`).sort()) {
     const dir = `${ROOT}kit/courses/${course}/notes`;
