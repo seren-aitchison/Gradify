@@ -264,10 +264,17 @@ button.hb-px { cursor: pointer; } button.hb-px:hover { filter: brightness(1.25);
 .dt-ringbox > b { position: absolute; font: 800 36px var(--sans); letter-spacing: -.03em; } .dt-ringbox i { font: 700 17px var(--sans); font-style: normal; color: var(--dt-mute); margin-left: 1px; }
 .dt-ring circle { fill: none; stroke: var(--dt-track); stroke-width: 12; stroke-linecap: round; transition: stroke-dasharray .6s cubic-bezier(.2, .8, .2, 1); }
 .dt-mtext { flex: 1; min-width: 220px; } .dt-board .dt-mtext h3 { color: var(--dt-ink); font: 700 22px var(--sans); letter-spacing: -.015em; }
-.dt-mtext p { margin: 4px 0 0; color: var(--dt-mute); font-size: 15px; } .dt-mtext .dt-stats { margin-top: 14px; padding-top: 14px; } .dt-mtext .dt-stats dd { font-size: 24px; }
+.dt-mtext p { margin: 4px 0 0; color: var(--dt-mute); font-size: 15px; }
+.dt-mtext .dt-stats.n1 { grid-template-columns: minmax(0, 1fr); } .dt-mtext .dt-stats.n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.dt-later { margin-top: 14px; border-top: 1px solid var(--dt-line); padding-top: 12px; }
+.dt-later summary { cursor: pointer; font: 600 14px var(--sans); color: var(--dt-mute); list-style: none; display: flex; align-items: center; gap: 8px; }
+.dt-later summary::-webkit-details-marker { display: none; }
+.dt-later summary::before { content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 0 1.75px 1.75px 0; transform: rotate(-45deg); transition: transform .2s; }
+.dt-later[open] summary::before { transform: rotate(45deg); }
+.dt-later ul { margin-top: 14px; } .dt-mtext .dt-stats { margin-top: 14px; padding-top: 14px; } .dt-mtext .dt-stats dd { font-size: 24px; }
 .dt-bars ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 14px; }
 .dt-bars li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; font-size: 14px; }
-.dt-bars li > span { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .dt-bars em { font-style: normal; color: var(--dt-mute); }
+.dt-bars li > span { font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; } .dt-bars em { font-style: normal; color: var(--dt-mute); }
 .dt-pbar { grid-column: 1 / -1; position: relative; height: 8px; border-radius: 4px; background: var(--dt-track); overflow: hidden; display: flex; }
 .dt-pbar i { height: 100%; background: var(--c); } .dt-pbar i.s { background: color-mix(in srgb, var(--c) 35%, transparent); }
 .dt-empty { display: grid; justify-items: start; gap: 10px; } .dt-empty p { margin: 0; color: var(--dt-mute); }
@@ -319,14 +326,14 @@ button.hb-px { cursor: pointer; } button.hb-px:hover { filter: brightness(1.25);
 .dt-tick { position: relative; width: 28px; height: 28px; border: 0; border-radius: 50%; padding: 0; background: none; box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--dt-ink) 22%, transparent); cursor: pointer; }
 span.dt-tick { cursor: default; }
 .dt-tick.on { background: var(--acc); box-shadow: none; }
+.dt-tick.more:not(.on)::before, .dt-tick.more:not(.on)::after { content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 2px; border-radius: 1px; background: color-mix(in srgb, var(--dt-ink) 45%, transparent); transform: translate(-50%, -50%); }
+.dt-tick.more:not(.on)::after { transform: translate(-50%, -50%) rotate(90deg); border: 0; }
 .dt-tick.on::after { content: ""; position: absolute; left: 10px; top: 6px; width: 6px; height: 12px; border: solid rgb(255 255 255); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
 button.dt-tick.on { animation: dt-pop .35s cubic-bezier(.3, 1.6, .5, 1); }
-.dt-val { border: 0; border-radius: 999px; padding: 6px 14px; font: 600 14px var(--sans); cursor: pointer; color: var(--acc); background: color-mix(in srgb, var(--acc) 14%, transparent); }
-.dt-val.on { color: var(--dt-ink); background: color-mix(in srgb, var(--acc) 22%, transparent); }
 /* Year: a tracker's month, Sunday first */
 .dt-vseg { justify-self: start; }
 .dt-month { display: grid; gap: 14px; }
-.dt-mhead { display: flex; align-items: center; gap: 8px; width: 100%; max-width: 440px; justify-self: center; } .dt-mhead b { font-size: 18px; min-width: 9.5em; text-align: center; } .dt-mhead span { margin-left: auto; color: var(--dt-mute); font-size: 14px; }
+.dt-mhead { display: flex; align-items: center; gap: 8px; width: 100%; max-width: 440px; justify-self: center; } .dt-mhead { justify-content: space-between; } .dt-mhead b { font-size: 18px; text-align: center; }
 .dt-mhead button { border: 0; width: 30px; height: 30px; border-radius: 50%; background: color-mix(in srgb, var(--dt-ink) 7%, transparent); color: var(--dt-ink); cursor: pointer; font-size: 17px; }
 .dt-mhead button:disabled { opacity: .3; cursor: default; }
 .dt-cal { display: grid; gap: 6px; width: 100%; max-width: 440px; justify-self: center; } .dt-cal > div { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
@@ -336,6 +343,9 @@ button.dt-tick.on { animation: dt-pop .35s cubic-bezier(.3, 1.6, .5, 1); }
 .dt-cal > div > .on { background: var(--c); color: rgb(255 255 255); }
 .dt-board:not([data-dark="1"]) .dt-cal > div > .on { text-shadow: 0 1px 1px rgba(0, 0, 0, .15); }
 .dt-cal > div > .now { box-shadow: inset 0 0 0 2px var(--acc); color: var(--dt-ink); } .dt-cal > div > .now.on { box-shadow: 0 0 0 2px var(--dt-card), 0 0 0 4px var(--acc); color: rgb(255 255 255); } .dt-cal > div > .fut { opacity: .45; }
+.dt-mstrip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; max-width: 440px; justify-self: center; margin: 0; padding: 12px 0; border-block: 1px solid var(--dt-line); }
+.dt-mstrip div { min-width: 0; padding: 0 12px; } .dt-mstrip div:first-child { padding-left: 0; } .dt-mstrip div + div { border-left: 1px solid var(--dt-line); }
+.dt-mstrip dt { font-size: 12px; color: var(--dt-mute); } .dt-mstrip dd { margin: 4px 0 0; font: 700 17px var(--sans); letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .dt-pat { margin: 0; text-align: center; font-size: 14px; color: var(--dt-mute); } .dt-pat b { color: var(--dt-ink); font-weight: 600; }
 /* Year: all trackers as widgets, each in its own colour (--hue, and --acc for marks on the page's surface) */
 .dt-ohead { display: flex; align-items: baseline; justify-content: space-between; padding: 0 4px; }
@@ -416,4 +426,6 @@ button.dt-tick.on { animation: dt-pop .35s cubic-bezier(.3, 1.6, .5, 1); }
   .dt-stats div { padding: 0 12px; } .dt-stats dd { font-size: 26px; }
   .dt-rrow { grid-template-columns: 28px minmax(0, 1fr) 22px; gap: 8px; } .dt-rail { padding: 0 3px; }
 }
+/* notices wait while a tracker sheet or the share studio is open, so nothing sits over a card */
+body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 @media (prefers-reduced-motion: reduce) { .dt-sheetbg { backdrop-filter: none; } }

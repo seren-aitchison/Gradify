@@ -83,15 +83,18 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const day = days.includes(checkDay) ? checkDay : days[6], c = checkIn(list, day), pct = Math.round(c.pct * 100);
     const pill = (d, i) => { const ci = checkIn(list, d), p = Math.round(ci.pct * 100);
       return `<button type="button" role="radio" aria-checked="${d === day}" data-cday="${d}" aria-label="${esc(`${i === 6 ? "Today" : longDate(d)}: ${ci.done} of ${ci.total}`)}"><small>${i === 6 ? "Today" : new Date(`${d}T12:00`).toLocaleDateString("en-GB", { weekday: "short" })}</small><b>${Number(d.slice(8))}</b><i style="--p:${p}%"></i></button>`; };
+    // every row ends in the same round tick: yes/no trackers tick in one tap, the others open the log sheet on that
+    // day, automatic ones and habits show their state; what was logged reads under the name
     const row = ({ tracker: t, v, done }) => {
-      const src = t.kind === "logged" ? sourceOf(t.id, day, D.logs, feed) : null, tag = t.kind === "auto" ? "Automatic" : t.kind === "habit" ? "Habits board" : src && src !== "manual" ? `From ${SOURCE_NAMES[src]}` : "";
-      const label = done ? (t.kind === "logged" ? valueLabel(t, v) : t.kind === "auto" ? `${fmt(v)} ${t.unit === "XP" ? "XP" : `${t.unit}${v === 1 ? "" : "s"}`}` : "Done") : "";
-      const yesno = t.kind === "logged" && t.options.length === 1;
-      const act = t.kind !== "logged" ? `<span class="dt-tick ${done ? "on" : ""}" aria-hidden="true"></span>`
-        : yesno ? `<button type="button" class="dt-tick ${done ? "on" : ""}" role="checkbox" aria-checked="${done}" data-toggle="${esc(t.id)}" aria-label="${esc(`${t.name} on ${longDate(day)}`)}"></button>`
-        : `<button type="button" class="dt-val ${done ? "on" : ""}" data-log="${esc(t.id)}" data-day="${day}">${done ? esc(label) : "Log"}</button>`;
-      const sub = [t.kind !== "logged" && done ? label : "", tag].filter(Boolean).join(" · ");
-      return `<li style="${tint(t)}">${icon(t.icon || "check")}<span><b>${esc(t.name)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</span>${act}</li>`;
+      const src = t.kind === "logged" ? sourceOf(t.id, day, D.logs, feed) : null, yesno = t.kind === "logged" && t.options.length === 1;
+      const value = !done || yesno ? "" : t.kind === "logged" ? valueLabel(t, v) : t.kind === "auto" ? `${fmt(v)} ${t.unit === "XP" ? "XP" : `${t.unit}${v === 1 ? "" : "s"}`}` : "";
+      const from = t.kind === "auto" ? "Automatic" : t.kind === "habit" ? "Habits board" : src && src !== "manual" ? `from ${SOURCE_NAMES[src]}` : "";
+      const sub = [value, from].filter(Boolean).join(" · ");
+      const what = `${t.name} on ${longDate(day)}`;
+      const ctl = t.kind !== "logged" ? `<span class="dt-tick ${done ? "on" : ""}" role="img" aria-label="${esc(`${what}: ${done ? "done" : "not yet"}`)}"></span>`
+        : yesno ? `<button type="button" class="dt-tick ${done ? "on" : ""}" role="checkbox" aria-checked="${done}" data-toggle="${esc(t.id)}" aria-label="${esc(what)}"></button>`
+        : `<button type="button" class="dt-tick ${done ? "on" : ""} more" data-log="${esc(t.id)}" data-day="${day}" aria-label="${esc(`${done ? "Change" : "Log"} ${what}`)}"></button>`;
+      return `<li style="${tint(t)}">${icon(t.icon || "check")}<span><b>${esc(t.name)}</b>${sub ? `<small>${esc(sub.charAt(0).toUpperCase() + sub.slice(1))}</small>` : ""}</span>${ctl}</li>`;
     };
     return `<article class="dt-card2 dt-today">
       <div class="dt-thead"><h3>${day === days[6] ? "Today" : longDate(day)}</h3><span><b>${c.done}</b> of ${c.total}</span></div>
@@ -108,6 +111,21 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       return c.lvl && !c.future ? `<i title="${tip}" style="--c:${colourOf(t, c.lvl, th)}"></i>` : `<i class="${c.today ? "now" : ""}" title="${tip}"></i>`;
     }).join("")}</span><span class="dt-n">${months[m].dots || "–"}</span></div>`).join("");
   }
+  // a month in three numbers: active days, its total (or average, or share of days), and its best (or latest) day
+  function monthSummary(t, g) {
+    const cells = g.weeks.flat().filter((c) => c && !c.future), on = cells.filter((c) => c.lvl), word = t.dayWord || "day";
+    const short = (d) => new Date(`${d}T12:00`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric" });
+    const avg = on.length ? Math.round((g.total / on.length) * 10) / 10 : 0, scale = t.levels.length > 1;
+    const amount = !on.length ? ["Total", "–"]
+      : t.id === "sleep" ? ["Average", `${avg}h`]
+      : t.scale === "mood" ? ["Average", `${avg.toFixed(1)} / 5`]
+      : t.unit === "hour" ? ["Total", `${fmt(g.total)}h`]
+      : scale && t.unit ? ["Total", `${fmt(g.total)} ${t.unit === "XP" ? "XP" : `${t.unit}${g.total === 1 ? "" : "s"}`}`]
+      : ["Share of days", `${Math.round((on.length / Math.max(1, cells.length)) * 100)}%`];
+    const best = scale ? on.slice().sort((a, b) => b.v - a.v)[0] : on.at(-1);
+    // the best day reads as its value under its date ("Best · Thu 3" over "8h+"), so it fits a phone
+    return [[`Active ${word}s`, String(on.length)], amount, best ? [`${scale ? "Best" : "Latest"} · ${short(best.d)}`, scale ? valueLabel(t, best.v) : "Done"] : [scale ? "Best day" : "Latest", "–"]];
+  }
   // the month as a calendar, Sunday first, in the tracker's colour; the learner's own days can be tapped to log them
   function monthHtml(t, th, f) {
     const cur = month || { y: new Date(now()).getFullYear(), m: new Date(now()).getMonth() }, g = monthGrid(values(t), t, { year: cur.y, month: cur.m, now: now() });
@@ -119,7 +137,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       return logged && !c.future ? `<button type="button" class="${cls}"${style} data-log="${esc(t.id)}" data-day="${c.d}" aria-label="${esc(tip)}">${c.day}</button>` : `<span class="${cls}"${style} title="${esc(tip)}">${c.day}</span>`;
     };
     return `<article class="dt-card2 dt-month">
-      <div class="dt-mhead"><button type="button" data-month="-1" aria-label="Earlier month">‹</button><b>${esc(g.name)}</b><button type="button" data-month="1" ${atNow ? "disabled" : ""} aria-label="Later month">›</button><span>${g.dots} ${t.dayWord || "day"}${g.dots === 1 ? "" : "s"}</span></div>
+      <div class="dt-mhead"><button type="button" data-month="-1" aria-label="Earlier month">‹</button><b>${esc(g.name)}</b><button type="button" data-month="1" ${atNow ? "disabled" : ""} aria-label="Later month">›</button></div>
+      <dl class="dt-mstrip">${monthSummary(t, g).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
       <div class="dt-cal"><div class="dt-wd" aria-hidden="true">${WEEKDAYS.map((d) => `<span>${d}</span>`).join("")}</div>${g.weeks.map((w) => `<div>${w.map(cell).join("")}</div>`).join("")}</div>
       ${pat && !pat.even ? `<p class="dt-pat">Most often on <b>${pat.best}</b> (${Math.round(pat.bestRate * 100)}%), least on <b>${pat.worst}</b> (${Math.round(pat.worstRate * 100)}%) this year.</p>` : pat ? `<p class="dt-pat">Spread evenly across the week this year.</p>` : ""}</article>`;
   }
@@ -168,13 +187,19 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     if (!list.length) return `<article class="dt-card2 dt-empty">${icon("book")}<p>Start a course and each unit shows up here as a bar, filling in as you finish lessons.</p><a class="dt-btn soft" href="/explore.html">Explore courses</a></article>`;
     course = Math.min(course, list.length - 1); const c = list[course];
     const hexOf = (i) => themeFor(pageSurface(), ROW_HUES[i % ROW_HUES.length]).accent;
+    const units = c.units.map((u, i) => ({ ...u, i })), going = units.filter((u) => u.done || u.started), later = units.filter((u) => !u.done && !u.started);
+    const stats = [["Lessons", c.done, ""], ...(c.run ? [["Run", c.run, c.run === 1 ? "day" : "days"]] : []), ...(c.xp ? [["XP", fmt(c.xp), ""]] : [])];
+    const bar = (u) => `<li style="--c:${hexOf(u.i)}"><span>${esc(u.title || "Lessons")}</span><em>${u.done}/${u.total}</em>
+        <div class="dt-pbar" role="img" aria-label="${esc(`${u.title}: ${u.done} of ${u.total} done${u.started ? `, ${u.started} started` : ""}`)}"><i style="width:${(u.pct * 100).toFixed(1)}%"></i><i class="s" style="width:${((u.started / u.total) * 100).toFixed(1)}%"></i></div></li>`;
+    const kind = c.slug === "all" ? "subject" : "topic";
     return `${list.length > 1 ? `<div class="dt-chips dt-subjects" role="radiogroup" aria-label="Subject">${list.map((x, i) => `<button type="button" role="radio" aria-checked="${i === course}" data-course="${i}">${esc(x.slug === "all" ? "All" : x.name)}</button>`).join("")}</div>` : ""}
       <div class="dt-stack2"><article class="dt-card2 dt-mastery">
         <div class="dt-ringbox">${ring(c.pct, themeFor(pageSurface(), "indigo").accent)}<b>${Math.round(c.pct * 100)}<i>%</i></b></div>
         <div class="dt-mtext"><h3>${esc(c.name)}</h3><p>${c.done} of ${c.total} lessons done${c.started ? `, ${c.started} started` : ""}</p>
-          <dl class="dt-stats"><div><dt>Run</dt><dd>${c.run}<i>${c.run === 1 ? "day" : "days"}</i></dd></div><div><dt>XP</dt><dd class="${String(fmt(c.xp)).length > 6 ? "sm" : ""}">${fmt(c.xp)}</dd></div><div><dt>Lessons</dt><dd>${c.done}</dd></div></dl></div></article>
-      <article class="dt-card2 dt-bars"><h3>${c.slug === "all" ? "By subject" : "By topic"}</h3><ul>${c.units.map((u, i) => `<li style="--c:${hexOf(i)}"><span>${esc(u.title || "Lessons")}</span><em>${u.done}/${u.total}</em>
-        <div class="dt-pbar" role="img" aria-label="${esc(`${u.title}: ${u.done} of ${u.total} done${u.started ? `, ${u.started} started` : ""}`)}"><i style="width:${(u.pct * 100).toFixed(1)}%"></i><i class="s" style="width:${((u.started / u.total) * 100).toFixed(1)}%"></i></div></li>`).join("")}</ul></article></div>`;
+          <dl class="dt-stats n${stats.length}">${stats.map(([k, v, u]) => `<div><dt>${k}</dt><dd>${v}${u ? `<i>${u}</i>` : ""}</dd></div>`).join("")}</dl></div></article>
+      <article class="dt-card2 dt-bars"><h3>${going.length ? `In progress · ${going.length} ${kind}${going.length === 1 ? "" : "s"}` : `${c.slug === "all" ? "Subjects" : "Topics"}`}</h3>
+        ${going.length ? `<ul>${going.map(bar).join("")}</ul>` : `<p class="dt-note">Finish a lesson and its ${kind} shows up here first.</p>`}
+        ${later.length ? `<details class="dt-later"><summary>${later.length} ${kind}${later.length === 1 ? "" : "s"} not started</summary><ul>${later.map(bar).join("")}</ul></details>` : ""}</article></div>`;
   }
   function needHtml() {
     const G = D.grade, r = gradeNeeded(G);
