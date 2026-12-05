@@ -77478,5 +77478,121 @@
     "detail": "720px wide, shown at 98% (labels 14.7px)"
    }
   ]
+ },
+ "bio-gcse-animal-cell": {
+  "title": "The parts of an animal cell",
+  "caption": "A typical animal cell, with the five parts you need to know. Ribosomes are far too small to see with a light microscope; they are drawn as dots. Not to scale.",
+  "alt": "A rounded animal cell with five labels: the cell membrane around the outside, the cytoplasm filling the cell, a round nucleus, a sausage-shaped mitochondrion with folds inside, and ribosomes drawn as small dots.",
+  "description": [
+   "The cell membrane is the thin outer boundary of the cell.",
+   "The cytoplasm fills the inside of the cell.",
+   "The nucleus is a large round compartment that holds the cell's genetic material.",
+   "A mitochondrion is a small sausage shape with folds inside it.",
+   "Ribosomes are tiny dots in the cytoplasm."
+  ],
+  "course": "biology",
+  "lesson": "Animal and plant cells",
+  "also": [],
+  "renderer": "cellmap",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Animal and plant cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the cell type animal is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled structure is found in a animal cell",
+    "ok": true,
+    "detail": "5 structures"
+   },
+   {
+    "name": "every labelled structure is drawn",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a animal cell has no cell wall, chloroplast, vacuole",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "720px wide, shown at 98% (labels 14.7px)"
+   }
+  ]
+ },
+ "bio-gcse-plant-cell": {
+  "title": "The parts of a plant cell",
+  "caption": "A typical plant cell: the five parts an animal cell has, plus a cellulose cell wall, chloroplasts and a permanent vacuole filled with cell sap. Not to scale.",
+  "alt": "A box-shaped plant cell with eight labels: a thick cell wall on the outside, the cell membrane just inside it, cytoplasm, a nucleus, a mitochondrion, ribosomes as small dots, green chloroplasts, and a large permanent vacuole in the middle.",
+  "description": [
+   "The cell wall is a thick layer outside the cell membrane.",
+   "The cell membrane lies just inside the wall.",
+   "A large permanent vacuole fills the middle of the cell.",
+   "The nucleus, mitochondrion, ribosomes and chloroplasts sit in the cytoplasm around the vacuole.",
+   "Chloroplasts are green oval shapes with stacks of membranes inside."
+  ],
+  "course": "biology",
+  "lesson": "Animal and plant cells",
+  "also": [],
+  "renderer": "cellmap",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Animal and plant cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the cell type plant is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled structure is found in a plant cell",
+    "ok": true,
+    "detail": "8 structures"
+   },
+   {
+    "name": "every labelled structure is drawn",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a plant cell has no plasmid, nucleoid, centrioles",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "720px wide, shown at 98% (labels 14.7px)"
+   }
+  ]
  }
 }

@@ -7,7 +7,7 @@ These checks are mechanical. They find text that won't display as written (swall
 | Course | Notes files | Lines | NUM questions | Hard failures | Arithmetic to check | NUM explanations to check | Source links |
 |---|---|---|---|---|---|---|---|
 | art | 12 | 8,471 | 18 | 0 | 0 | 0 | 0 |
-| biology | 15 | 16,230 | 62 | 0 | 0 | 3 | 0 |
+| biology | 15 | 16,333 | 63 | 0 | 0 | 3 | 0 |
 | business | 11 | 8,985 | 54 | 0 | 0 | 0 | 0 |
 | careers | 11 | 6,619 | 12 | 0 | 0 | 0 | 0 |
 | chemistry | 18 | 16,935 | 153 | 0 | 0 | 7 | 0 |

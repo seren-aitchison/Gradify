@@ -353,8 +353,8 @@ function pedigreeChecks(spec) {
 // ======================================================================== cellmap
 // spec: cell: "prokaryote" | "animal" | "plant" | "fungus", labels: [structure names drawn and labelled],
 //   claims: [{type: "lacks", structures: [..]}], names: { structure: "text shown" } (optional: the words a level uses,
-//   e.g. "DNA loop" for the nucleoid at GCSE; checks still use the structure names), bare: true (optional, prokaryote and
-//   animal cells: draw only the labelled structures, so a GCSE diagram shows nothing the lesson doesn't name)
+//   e.g. "DNA loop" for the nucleoid at GCSE; checks still use the structure names), bare: true (optional, prokaryote, animal
+//   and plant cells: draw only the labelled structures, so a GCSE diagram shows nothing the lesson doesn't name)
 export const STRUCTURES = {
   prokaryote: ["cell wall", "plasma membrane", "cytoplasm", "nucleoid", "plasmid", "70S ribosomes", "capsule", "flagellum", "pili"],
   animal: ["plasma membrane", "cytoplasm", "nucleus", "nucleolus", "nuclear envelope", "mitochondrion", "rough ER", "smooth ER", "Golgi apparatus", "lysosome", "80S ribosomes", "centrioles", "vesicle"],
@@ -399,14 +399,17 @@ function cellBody(kind, on = () => true, s = "") {
     if (on("centrioles")) s += `<rect x="256" y="156" width="6" height="14" fill="${C.ink}"/><rect x="262" y="166" width="14" height="6" fill="${C.ink}"/>`;
     if (on("80S ribosomes")) s += dots([[250, 72], [262, 70], [270, 80], [150, 90], [330, 210], [180, 210]]);
   } else if (kind === "plant") {
-    s += `<rect x="24" y="16" width="372" height="228" rx="6" fill="${C.a4}" fill-opacity=".12" stroke="${C.a4}" stroke-width="9"/>`;
+    if (on("cell wall")) s += `<rect x="24" y="16" width="372" height="228" rx="6" fill="${C.a4}" fill-opacity=".12" stroke="${C.a4}" stroke-width="9"/>`;
     s += `<rect x="34" y="26" width="352" height="208" rx="4" fill="${C.panel}" stroke="${C.ink}" stroke-width="1.6"/>`;
-    for (const x of [200, 220]) s += line(x, 12, x, 30, { stroke: C.ink, w: 1.6 });
-    s += `<rect x="130" y="58" width="190" height="140" rx="40" fill="${C.a1}" fill-opacity=".08" stroke="${C.a1}" stroke-width="2.4"/>`;
-    s += circ(96, 76, 22, { fill: C.a2, op: 0.12, stroke: C.a2, w: 2.4 }) + circ(96, 78, 7, { fill: C.a2, op: 0.5, stroke: C.a2 });
-    for (const [x, y] of [[356, 70], [356, 112], [60, 196]]) { s += ell(x, y, 20, 11, { fill: C.good, op: 0.25, stroke: C.good }); for (const k of [-8, 0, 8]) s += line(x + k, y - 5, x + k, y + 5, { stroke: C.good, w: 2.4 }); }
-    s += mito(340, 214) + golgi(366, 156);
-    s += [0, 1].map((k) => g(`M50 ${150 + k * 10} q12 -7 24 0 q12 7 24 0`, { stroke: C.a1, w: 1.6 })).join("") + dots([[56, 146], [72, 152], [86, 158], [300, 228], [312, 222], [250, 222]]);
+    if (on("plasmodesmata")) for (const x of [200, 220]) s += line(x, 12, x, 30, { stroke: C.ink, w: 1.6 });
+    if (on("vacuole") || on("tonoplast")) s += `<rect x="130" y="58" width="190" height="140" rx="40" fill="${C.a1}" fill-opacity=".08" stroke="${C.a1}" stroke-width="2.4"/>`;
+    if (on("nucleus")) s += circ(96, 76, 22, { fill: C.a2, op: 0.12, stroke: C.a2, w: 2.4 });
+    if (on("nucleolus")) s += circ(96, 78, 7, { fill: C.a2, op: 0.5, stroke: C.a2 });
+    if (on("chloroplast")) for (const [x, y] of [[356, 70], [356, 112], [60, 196]]) { s += ell(x, y, 20, 11, { fill: C.good, op: 0.25, stroke: C.good }); for (const k of [-8, 0, 8]) s += line(x + k, y - 5, x + k, y + 5, { stroke: C.good, w: 2.4 }); }
+    if (on("mitochondrion")) s += mito(340, 214);
+    if (on("Golgi apparatus")) s += golgi(366, 156);
+    if (on("rough ER")) s += [0, 1].map((k) => g(`M50 ${150 + k * 10} q12 -7 24 0 q12 7 24 0`, { stroke: C.a1, w: 1.6 })).join("") + dots([[56, 146], [72, 152], [86, 158]]);
+    if (on("80S ribosomes")) s += dots([[300, 228], [312, 222], [250, 222]]);
   } else if (kind === "fungus") {
     s += `<rect x="26" y="62" width="380" height="136" rx="30" fill="${C.a4}" fill-opacity=".12" stroke="${C.a4}" stroke-width="8"/>`;
     s += `<rect x="36" y="72" width="360" height="116" rx="22" fill="${C.panel}" stroke="${C.ink}" stroke-width="1.6"/>`;

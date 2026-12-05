@@ -1,6 +1,6 @@
 // Cell explorer (ctx.mode "explore") and organelle identification (ctx.mode "identify"): an animal and a
 // plant cell drawn as labelled SVG. Tap an organelle for its structure and function; in identify mode,
-// find the organelle you're asked for. Illustrative: not to scale, and real cells hold far more of each.
+// find the organelle you're asked for; ctx.mode "gcse" shows only the GCSE parts (below). Illustrative: not to scale, and real cells hold far more of each.
 import { shell, seg, panel, challenges, esc } from "../lab.js";
 
 export const ORGANELLES = {
@@ -51,6 +51,7 @@ const svgCell = (type) => {
 };
 
 export function mount(el, ctx = {}) {
+  if (ctx.mode === "gcse") return mountGcse(el, ctx);
   const identify = ctx.mode === "identify";
   const $ = shell(el, `<div class="lab-row lab-top"></div><div class="lab-cols"><div class="lab-stage"></div><div class="lab-ctrl"><div class="lab-q"></div><div class="lab-side"></div></div></div>`);
   let type = "animal", target = null, score = 0, asked = 0, sel = null;
@@ -95,4 +96,88 @@ export function mount(el, ctx = {}) {
   seg($(".lab-top"), [["animal", "Animal cell"], ["plant", "Plant cell"]], type, (v) => { type = v; st.seen.add(v); ch.check(st); draw(); if (identify) ask(); else info(`<p>Tap any structure in the ${v} cell.</p>`); });
   draw();
   if (identify) ask(); else info("<p>Tap any structure to see what it is and what it does. Switch between the animal and plant cell to compare them.</p>");
+}
+
+// GCSE level (ctx.mode "gcse"): only the parts a GCSE course names, in GCSE wording, with the cytoplasm as its own
+// target. Explore the parts, or switch to "Test me" to find the one you're asked for.
+export const GCSE_PARTS = {
+  membrane: { name: "Cell membrane", in: "both", fn: "Controls which substances pass into and out of the cell.", detail: "It is thin and flexible. In a plant cell it lies just inside the cell wall, pressed against it." },
+  cytoplasm: { name: "Cytoplasm", in: "both", fn: "A jelly-like liquid where most of the cell's chemical reactions take place, speeded up by enzymes.", detail: "The other parts of the cell sit in the cytoplasm." },
+  nucleus: { name: "Nucleus", in: "both", fn: "Holds the cell's genetic material (DNA), which controls what the cell does.", detail: "The DNA carries the instructions for making the cell's proteins." },
+  mito: { name: "Mitochondria", in: "both", fn: "Where aerobic respiration takes place, transferring the energy the cell needs.", detail: "Cells that use a lot of energy, such as muscle cells, have many more mitochondria." },
+  ribo: { name: "Ribosomes", in: "both", fn: "Where proteins are made (protein synthesis).", detail: "Ribosomes are tiny, far smaller than mitochondria. Cells that make a lot of protein, such as some cells in the pancreas, have many." },
+  wall: { name: "Cell wall", in: "plant", fn: "Made of cellulose; it strengthens the cell and supports it.", detail: "It is outside the cell membrane. Animal cells have no cell wall." },
+  chloro: { name: "Chloroplasts", in: "plant", fn: "Where photosynthesis takes place. They contain green chlorophyll, which absorbs light.", detail: "Only plant cells that get light have them: root cells have none." },
+  vacuole: { name: "Permanent vacuole", in: "plant", fn: "Filled with cell sap, a solution of sugars and salts in water; it helps keep the cell firm.", detail: "If the plant loses too much water, the vacuoles shrink and the plant wilts." },
+};
+
+const svgGcse = (type) => {
+  const plant = type === "plant", W = 640, H = 420;
+  const hot = (id, shape) => `<g class="hot" data-o="${id}" tabindex="0" role="button" aria-label="${esc(GCSE_PARTS[id].name)}">${shape}</g>`;
+  const mito = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="34" ry="15" fill="#e8743b" stroke="#ffb07a" stroke-width="2"/><path d="M-26 0 q6 -10 12 0 t12 0 t12 0 t12 0" fill="none" stroke="#ffd2b0" stroke-width="2"/></g>`;
+  const chloro = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="38" ry="18" fill="#2f9e44" stroke="#8ce99a" stroke-width="2"/>${[-22, -8, 6, 20].map((dx) => `<g transform="translate(${dx} 0)">${[-8, -3, 2, 7].map((dy) => `<rect x="-5" y="${dy - 2}" width="10" height="3" rx="1.5" fill="#b2f2bb"/>`).join("")}</g>`).join("")}</g>`;
+  const ribos = (pts) => pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3.2" fill="#ffe066"/><circle cx="${x}" cy="${y}" r="9" fill="transparent"/>`).join("");
+  // The membrane is drawn as a thick ring so it can be tapped apart from the cytoplasm inside it.
+  const outer = plant
+    ? `${hot("wall", `<rect x="20" y="20" width="600" height="380" rx="26" fill="#1f3d1f" stroke="#69db7c" stroke-width="12"/>`)}
+       ${hot("cytoplasm", `<rect x="38" y="38" width="564" height="344" rx="18" fill="#11201a"/>`)}
+       ${hot("membrane", `<rect x="36" y="36" width="568" height="348" rx="20" fill="none" stroke="#a9e34b" stroke-width="7"/>`)}
+       ${hot("vacuole", `<rect x="250" y="80" width="320" height="230" rx="60" fill="#1c3a5e" stroke="#74c0fc" stroke-width="3"/>`)}`
+    : `${hot("cytoplasm", `<ellipse cx="320" cy="210" rx="296" ry="186" fill="#1d1a2b"/>`)}
+       ${hot("membrane", `<ellipse cx="320" cy="210" rx="298" ry="188" fill="none" stroke="#da77f2" stroke-width="9"/>`)}`;
+  const nx = plant ? 140 : 300, ny = plant ? 150 : 200;
+  const nucleus = hot("nucleus", `<circle cx="${nx}" cy="${ny}" r="62" fill="#3b2f63" stroke="#b197fc" stroke-width="5"/><path d="M${nx - 40} ${ny - 10} q20 -25 40 0 t40 5 M${nx - 35} ${ny + 25} q25 -15 50 5" fill="none" stroke="#9775fa" stroke-width="2"/>`);
+  const mitos = hot("mito", plant ? `${mito(95, 300, 20)}${mito(230, 340, -30)}${mito(540, 350, 10)}` : `${mito(140, 120, 25)}${mito(170, 300, -20)}${mito(500, 300, 15)}${mito(450, 95, -10)}`);
+  const chloros = plant ? hot("chloro", `${chloro(90, 230, 70)}${chloro(230, 70, 0)}${chloro(380, 350, 10)}`) : "";
+  const freeRibo = hot("ribo", ribos(plant ? [[200, 150], [212, 162], [180, 250], [196, 244], [470, 345], [482, 337]] : [[420, 200], [432, 212], [380, 300], [394, 290], [250, 330], [262, 338], [120, 200], [132, 210]]));
+  return `<svg class="lab-svg" viewBox="0 0 ${W} ${H}" role="group" aria-label="${plant ? "Plant" : "Animal"} cell, GCSE parts">${outer}${nucleus}${mitos}${chloros}${freeRibo}</svg>`;
+};
+
+function mountGcse(el, ctx) {
+  const $ = shell(el, `<div class="lab-row lab-top"></div><div class="lab-row lab-mode"></div><div class="lab-cols"><div class="lab-stage"></div><div class="lab-ctrl"><div class="lab-q"></div><div class="lab-side"></div></div></div>`);
+  let type = "animal", test = false, target = null, last = null, timer = 0;
+  const st = { opened: new Set(), plantOpened: new Set(), score: 0, asked: 0 };
+  const info = panel($(".lab-side"));
+  const ch = challenges($(".lab-side"), ctx, [
+    { id: "five", text: "Open all five parts of the animal cell", test: (s) => ["membrane", "cytoplasm", "nucleus", "mito", "ribo"].every((p) => s.opened.has(p)) },
+    { id: "plant", text: "Open the three parts only plant cells have", test: (s) => ["wall", "chloro", "vacuole"].every((p) => s.plantOpened.has(p)) },
+    { id: "six", text: "In Test me, find 6 parts correctly", test: (s) => s.score >= 6 },
+  ]);
+  const pool = () => [...new Set([...$.root.querySelectorAll(".lab-svg [data-o]")].map((g) => g.dataset.o))];
+  function ask() {
+    const ids = pool().filter((id) => id !== last);
+    target = last = ids[Math.floor(Math.random() * ids.length)];
+    $(".lab-q").innerHTML = `<div class="lab-info"><b>Find:</b> ${esc(GCSE_PARTS[target].name)}<p class="lab-msg">Tap it in the ${type} cell.${st.asked ? ` Score ${st.score} / ${st.asked}.` : ""}</p></div>`;
+  }
+  function show(id) {
+    const o = GCSE_PARTS[id];
+    info(`<h4>${esc(o.name)}</h4><p>${esc(o.fn)}</p><p class="lab-msg">${esc(o.detail)}</p><p><small>Found in: ${o.in === "both" ? "animal and plant cells" : "plant cells (and algal cells), not animal cells"}</small></p>`);
+  }
+  function draw() {
+    $(".lab-stage").innerHTML = svgGcse(type);
+    $.all(".lab-svg [data-o]").forEach((g) => {
+      const pick = (e) => {
+        e?.stopPropagation?.();
+        const id = g.dataset.o;
+        $.all(".lab-svg .sel").forEach((x) => x.classList.remove("sel")); g.classList.add("sel");
+        if (test && target) {
+          st.asked++; const ok = id === target; if (ok) st.score++;
+          ch.check(st); show(id);
+          $(".lab-q").innerHTML = `<div class="lab-info"><b>${ok ? "Correct" : "Not quite"}.</b> ${ok ? "" : `That's the ${esc(GCSE_PARTS[id].name.toLowerCase())}. `}<p class="lab-msg ${ok ? "ok" : "no"}">Score ${st.score} / ${st.asked}</p></div>`;
+          target = null; clearTimeout(timer); timer = setTimeout(ask, 1300);
+        } else {
+          st.opened.add(id); if (GCSE_PARTS[id].in === "plant") st.plantOpened.add(id);
+          ch.check(st); show(id);
+        }
+      };
+      g.addEventListener("click", pick); g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(e); } });
+    });
+  }
+  const intro = () => info(`<p>Tap any part of the ${type} cell to see what it does.${type === "plant" ? " Plant cells have every part an animal cell has, plus three more." : " Then switch to the plant cell to compare."}</p>`);
+  seg($(".lab-top"), [["animal", "Animal cell"], ["plant", "Plant cell"]], type, (v) => { type = v; draw(); if (test) ask(); else intro(); });
+  seg($(".lab-mode"), [["explore", "Explore"], ["test", "Test me"]], "explore", (v) => {
+    test = v === "test"; clearTimeout(timer);
+    if (test) ask(); else { target = null; $(".lab-q").innerHTML = ""; intro(); }
+  });
+  draw(); intro();
 }
