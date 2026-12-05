@@ -2,7 +2,7 @@
 // the claims kit/curriculum/coverage.js can back), the changelog, the "Send to Gradify" bookmarklet and the page it
 // opens (send.html), CreateGradify design briefs, InvestorGradify's compound-interest tool, the RSS feed and
 // .well-known/security.txt.
-import { faq, related, esc, ORIGIN, longDate, SUBJECT_FIRST } from "./shell.mjs";
+import { faq, related, esc, ORIGIN, longDate, SUBJECT_FIRST, ORG } from "./shell.mjs";
 import { actionCard } from "../../kit/core/action-card.js";
 import { LANDINGS } from "./tools.mjs";
 import { QUALIFICATIONS, COURSES, STATUS, SYSTEMS } from "../../kit/curriculum/coverage.js";
@@ -225,8 +225,55 @@ function examPrep() {
     ${PREP.map(([h, line, items]) => `<h2>${esc(h)}</h2><p>${esc(line)}</p><ul class="cards">${items.map(([u, n, d]) => `<li><a href="/${u}">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul>`).join("\n    ")}`,
   };
 }
+
+// "what is a good GPA": the US finals search (workstream 2), answered with sourced numbers only, next to the calculator
+const GPA_SOURCES = [
+  ["https://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2022/20220311_NAGB_HSTSpressrelease_vF.pdf", "National Assessment Governing Board: 2019 NAEP High School Transcript Study results (March 2022)"],
+  ["https://nces.ed.gov/nationsreportcard/hsts/", "NCES: the High School Transcript Study"],
+  ["https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-668/subpart-C/section-668.34", "34 CFR 668.34: satisfactory academic progress for federal student aid"],
+];
+function goodGpa() {
+  const qs = [
+    ["What is a good GPA in high school?", "Above the national average of 3.11 (the 2019 graduates in the federal High School Transcript Study) is above typical. A 3.5 or higher is a strong unweighted GPA for most colleges; very selective colleges look for close to 4.0 with hard classes. Your school's own average matters too, so ask your counselor."],
+    ["What is a good GPA in college?", "A 3.0 (a B average) keeps most doors open: many graduate programs and employers that ask for a GPA list 3.0 as a minimum. A 3.5 or higher is strong. Below 2.0 usually means academic probation, and can put federal financial aid at risk."],
+    ["Is a 3.0 GPA good?", "It's a solid B average, close to the 3.11 national high school average in 2019. In college it meets the minimum many graduate programs set. For selective colleges or competitive programs, aim higher."],
+    ["Is a weighted GPA of 4.0 the same as an unweighted 4.0?", "No. A weighted GPA adds points for honors, AP or IB classes, so a 4.0 weighted could be a B+ average in hard classes. Colleges usually see both, and many recalculate GPA their own way."],
+  ];
+  const f = faq(qs);
+  return {
+    path: "what-is-a-good-gpa/index.html", title: "What Is a Good GPA? High School and College · Gradify", updated: "2026-12-06",
+    description: "What counts as a good GPA in high school and college: the national average (3.11), what 3.0 and 3.5 open up, the 2.0 line for financial aid, and weighted vs unweighted.",
+    crumbs: [["What is a good GPA?", "what-is-a-good-gpa/"]],
+    body: `<h1>What is a good GPA?</h1>
+    <p class="answer">It depends on what it's for. The average high school graduate in 2019 had a 3.11 GPA, so anything above that is above typical. In college, 3.0 (a B average) is the minimum many graduate programs ask for, 3.5 and up is strong, and you need about a 2.0 (a C average) by the end of your second year to keep federal financial aid.</p>
+    <p><a class="btn" href="/tools/gpa-calculator/">Work out your GPA</a></p>
+    <h2>GPA in high school</h2>
+    <div class="scroll"><table><thead><tr><th>Unweighted GPA</th><th>What it usually means</th></tr></thead><tbody>
+      <tr><td>3.7 to 4.0</td><td>Mostly A's. Competitive for selective colleges, especially with hard classes.</td></tr>
+      <tr><td>3.5 to 3.6</td><td>A mix of A's and B's. Strong for most four-year colleges.</td></tr>
+      <tr><td>3.0 to 3.4</td><td>Mostly B's, around the national average of 3.11 (2019).</td></tr>
+      <tr><td>2.0 to 2.9</td><td>C's and B's. Many colleges admit students here, and most community colleges are open admission.</td></tr>
+      <tr><td>Below 2.0</td><td>Below a C average: talk to your counselor about a plan.</td></tr>
+    </tbody></table></div>
+    <p>The 3.11 comes from the federal High School Transcript Study, which looked at the transcripts of about 47,000 graduates from 2019. Average GPAs have risen: 2.68 in 1990 and 3.00 in 2009. A "good" GPA is partly relative, so colleges read it next to your school's grading and the classes you took.</p>
+    <h2>GPA in college</h2>
+    <ul>
+      <li><b>2.0 (C average):</b> federal rules for student aid expect at least a C average, or the standing your college needs to graduate, by the end of your second academic year. Many colleges use 2.0 as the line for good standing; below it usually means probation.</li>
+      <li><b>3.0 (B average):</b> a common minimum for graduate programs, scholarships and employers that screen on GPA. Each sets its own rule, so check the ones you want.</li>
+      <li><b>3.5 and above:</b> strong. Many colleges set their dean's list and Latin honors cut-offs in this range, each with its own numbers.</li>
+    </ul>
+    <h2>Weighted or unweighted?</h2>
+    <p>A weighted GPA adds points for honors, AP, IB or dual-enrollment classes (often +0.5 and +1.0), so it can go above 4.0. Compare like with like: a 4.2 weighted and a 3.8 unweighted can be the same record. The <a href="/tools/gpa-calculator/">GPA calculator</a> shows both.</p>
+    <h2>Raising your GPA</h2>
+    <p>Every new credit is diluted by the ones before it, so GPA moves fastest early. To see what this semester can do, add your current GPA and credits to the <a href="/tools/gpa-calculator/">calculator</a>. For a single class, the <a href="/tools/final-grade-calculator/">final grade calculator</a> shows what you need on the final. The <a href="/guides/active-recall/">active recall guide</a> covers one of the best-supported ways to revise.</p>
+    ${f.html}
+    <h2>Sources</h2><ul class="small">${GPA_SOURCES.map(([u, t]) => `<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}</ul>
+    ${related("Grades and finals", [["tools/gpa-calculator/", "GPA calculator", "weighted, unweighted and cumulative"], ["tools/final-grade-calculator/", "Final grade calculator", "what you need on your final"], ["tools/weighted-grade-calculator/", "Weighted grade calculator", "where you stand in a class"]])}`,
+    schema: [{ "@type": "Article", headline: "What is a good GPA?", dateModified: "2026-12-06", author: ORG, publisher: ORG, description: "What counts as a good GPA in high school and college, with sources." }, f.schema],
+  };
+}
 export function hubPages() {
-  return [examBoards(), examPrep(), changelog(), bookmarklet(), briefs(), investorTools(),
+  return [goodGpa(), examBoards(), examPrep(), changelog(), bookmarklet(), briefs(), investorTools(),
     { raw: true, path: "send.html", html: SEND },
     { raw: true, path: ".well-known/security.txt", html: SECURITY }];
 }

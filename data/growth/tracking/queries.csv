@@ -85,12 +85,12 @@ q083,cumulative gpa calculator,US,2,mid,/tools/gpa-calculator/,existing
 q084,semester gpa calculator,US,2,mid,/tools/gpa-calculator/,existing
 q085,gpa converter to 4.0 scale,US,2,long,/tools/gpa-calculator/,existing
 q086,gpa scale,US,2,head,/tools/gpa-calculator/,existing
-q087,what is a good gpa,US,2,head,/what-is-a-good-gpa/,planned
-q088,what is a good gpa in college,US,2,long,/what-is-a-good-gpa/,planned
-q089,what is a good gpa in high school,US,2,long,/what-is-a-good-gpa/,planned
-q090,what is a good gpa for law school,US,2,long,/what-is-a-good-gpa/,planned
-q091,what is a good gpa for med school,US,2,long,/what-is-a-good-gpa/,planned
-q092,what is a good gpa unweighted,US,2,long,/what-is-a-good-gpa/,planned
+q087,what is a good gpa,US,2,head,/what-is-a-good-gpa/,existing
+q088,what is a good gpa in college,US,2,long,/what-is-a-good-gpa/,existing
+q089,what is a good gpa in high school,US,2,long,/what-is-a-good-gpa/,existing
+q090,what is a good gpa for law school,US,2,long,/what-is-a-good-gpa/,not started
+q091,what is a good gpa for med school,US,2,long,/what-is-a-good-gpa/,not started
+q092,what is a good gpa unweighted,US,2,long,/what-is-a-good-gpa/,existing
 q093,final grade calculator,US,2,head,/tools/final-grade-calculator/,existing
 q094,final exam grade calculator,US,2,long,/tools/final-grade-calculator/,existing
 q095,what do i need on my final,US,2,long,/tools/final-grade-calculator/,existing
