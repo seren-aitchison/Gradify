@@ -6,19 +6,19 @@
 //   save_prompt_signup  sent with sign_up when this browser was shown a save prompt in the last 30 days
 //
 // Both carry `where` (which prompt) and `landing` (the page the visitor first arrived on, from kit/core/attribution.js,
-// or this page when there's no first-touch record). They go through Google Analytics with consent like every other
+// or the page this visit entered on, or this page). They go through Google Analytics with consent like every other
 // event, so the two are counted on the same people. The first prompt is also kept in this browser
 // (gradify.saveprompt) and written once to the new account (user_metadata.save_prompt), so sign-ups after a prompt can
 // be counted in the database whatever the cookie choice.
-import { readFirstTouch } from "./attribution.js";
+import { readFirstTouch, readEntry } from "./attribution.js";
 
 const KEY = "gradify.saveprompt";
 const KEEP = 30 * 864e5;
 const ev = (name, p) => { try { globalThis.gradifyConsent?.event(name, p); } catch { /* analytics off */ } };
 
-/** the landing page that counts for this visitor: their first-touch page, else this one */
+/** the landing page that counts for this visitor: their first-touch page, else the page this visit entered on, else this one */
 export function landingPath(loc = globalThis.location) {
-  return String(readFirstTouch()?.landing || loc?.pathname || "/").slice(0, 80);
+  return String(readFirstTouch()?.landing || readEntry() || loc?.pathname || "/").slice(0, 80);
 }
 
 /** the first save prompt this browser saw, if it was in the last 30 days */
@@ -38,12 +38,20 @@ export function savePromptShown(where, now = Date.now()) {
   return true;
 }
 
-/** call when the prompt's element is rendered: it counts once half of it is visible (or at once without IntersectionObserver) */
+/**
+ * call when the prompt's element is rendered: it counts once half of it has stayed on screen for a second (or at once
+ * without IntersectionObserver). The second matters: a new screen can open at the previous screen's scroll position
+ * for a frame or two before it moves to the top, which would otherwise count a prompt nobody saw.
+ */
+export const DWELL_MS = 1000;
 export function watchSavePrompt(el, where) {
   if (!el) return;
   if (typeof IntersectionObserver !== "function") { savePromptShown(where); return; }
+  let timer = null;
   const io = new IntersectionObserver((entries) => {
-    if (entries.some((e) => e.isIntersecting)) { io.disconnect(); savePromptShown(where); }
+    const visible = entries.at(-1)?.isIntersecting;
+    if (visible && !timer) timer = setTimeout(() => { if (!el.isConnected) return; io.disconnect(); savePromptShown(where); }, DWELL_MS);
+    else if (!visible && timer) { clearTimeout(timer); timer = null; }
   }, { threshold: 0.5 });
   io.observe(el);
 }

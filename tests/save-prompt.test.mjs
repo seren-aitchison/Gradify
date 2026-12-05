@@ -4,6 +4,8 @@ import { readFileSync } from "node:fs";
 
 // a browser-like world: storage, a location and the consent-gated analytics hook, recording what's sent
 const mem = new Map();
+const ses = new Map();
+globalThis.sessionStorage = { getItem: (k) => (ses.has(k) ? ses.get(k) : null), setItem: (k, v) => ses.set(k, String(v)), removeItem: (k) => ses.delete(k) };
 globalThis.localStorage = { getItem: (k) => (mem.has(k) ? mem.get(k) : null), setItem: (k, v) => mem.set(k, String(v)), removeItem: (k) => mem.delete(k) };
 globalThis.location = { pathname: "/app.html", search: "", hostname: "getgradify.com" };
 const sent = [];
@@ -11,10 +13,13 @@ globalThis.gradifyConsent = { event: (name, p) => sent.push([name, p]) };
 
 const { savePromptShown, savePromptSignup, savePromptFor, recordSavePrompt, landingPath, readSavePrompt, _resetSent } = await import("../kit/core/save-prompt.js");
 
-beforeEach(() => { mem.clear(); sent.length = 0; _resetSent(); });
+beforeEach(() => { mem.clear(); ses.clear(); sent.length = 0; _resetSent(); });
 
-test("the landing page is the visitor's first-touch page, else this one", () => {
+test("the landing page is the visitor's first-touch page, else the page this visit entered on, else this one", () => {
   assert.equal(landingPath(), "/app.html");
+  ses.set("gradify.entry", "/pdf-to-flashcards/");
+  assert.equal(landingPath(), "/pdf-to-flashcards/");
+  ses.clear();
   mem.set("gradify.firsttouch", JSON.stringify({ referrer: "www.google.com", landing: "/pdf-to-flashcards/" }));
   assert.equal(landingPath(), "/pdf-to-flashcards/");
 });

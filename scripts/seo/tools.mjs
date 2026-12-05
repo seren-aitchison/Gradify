@@ -268,7 +268,7 @@ function handoffForm(l) {
   const t = l.tool;
   return `<form class="hd" data-handoff="${l.slug}" data-target="${l.cta[0]}">
       <label class="hd-drop"><input type="file" accept="${t.accept}"><b>${t.label}</b><em>${t.hint}</em></label>
-      <label class="sr-only" for="hd-text">Or paste your notes</label><textarea id="hd-text" rows="3" placeholder="…or paste your notes here"></textarea>
+      <label class="sr-only" for="hd-text">Or paste your notes</label><textarea id="hd-text" rows="2" placeholder="…or paste your notes here"></textarea>
       <div class="hd-row"><button class="btn btn-primary lg" type="submit"><span>${t.button}</span></button><button type="button" class="btn btn-ghost lg" data-sample><span>Try it with sample notes</span></button></div>
       <p class="hd-fine">Free, with no sign-up to make and revise your cards: they're kept on this device. To keep them on every device, Gradify asks you to create a free account (no card). Nothing is charged unless you choose a paid plan.</p>
       <p class="hd-status" data-status aria-live="polite"></p>
