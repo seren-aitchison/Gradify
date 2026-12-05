@@ -142,7 +142,7 @@ export function drawLife({ rows, theme, year, format = "story", priv = false }) 
     if (!priv) { const h = headline(r.tracker, r.stats); figure(g, h.value, h.unit, x + 28, y + 140, { size: 56, theme, max: tw - 140 }); gy = y + 168; }
     // the little year: twelve rows of days
     const inner = tw - 56, pitch = inner / 31, rowsH = th - (gy - y) - 28, rowP = Math.min(pitch * 1.25, rowsH / 12), cell = Math.min(pitch - 2.5, rowP - 2.5);
-    const ty = gy + (rowsH - rowP * 12) / 2;
+    const ty = y + th - 30 - rowP * 12;   // anchored to the bottom of the tile, so the six line up
     r.grid.forEach((month, m) => month.forEach((d) => {
       fill(g, d.lvl && !d.future ? colourOf(r.tracker, d.lvl, t) : (theme.dark ? mix(theme.card, t.hex, .14) : mix("#ffffff", t.hex, .1)), x + 28 + (d.day - 1) * pitch, ty + m * rowP, cell, cell, cell * .3);
     }));
