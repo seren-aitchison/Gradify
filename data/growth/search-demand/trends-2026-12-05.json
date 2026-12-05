@@ -1,0 +1,437 @@
+{
+ "collected": "2026-12-05",
+ "window": "last 12 months, weekly",
+ "scale": "relative to an anchor search per country (UK: 'gcse revision' = 100; US: 'gpa calculator' = 100); not volumes",
+ "uk": {
+  "gcse maths past papers": {
+   "rel": 63.2,
+   "peak": "10 – 16 May 2026"
+  },
+  "gcse physics equation sheet": {
+   "rel": 23.1,
+   "peak": "31 May – 6 Jun 2026"
+  },
+  "gcse english language paper 1": {
+   "rel": 24.1,
+   "peak": "17 – 23 May 2026"
+  },
+  "gcse maths formulas": {
+   "rel": 1.0,
+   "peak": "10 – 16 May 2026"
+  },
+  "gcse biology": {
+   "rel": 234.0,
+   "peak": "10 – 16 May 2026"
+  },
+  "gcse chemistry": {
+   "rel": 174.2,
+   "peak": "7 – 13 Jun 2026"
+  },
+  "an inspector calls quotes": {
+   "rel": 16.2,
+   "peak": "17 – 23 May 2026"
+  },
+  "macbeth quotes": {
+   "rel": 50.8,
+   "peak": "3 – 9 May 2026"
+  },
+  "a christmas carol quotes": {
+   "rel": 18.0,
+   "peak": "10 – 16 May 2026"
+  },
+  "power and conflict poems": {
+   "rel": 15.3,
+   "peak": "17 – 23 May 2026"
+  },
+  "year 6 sats papers": {
+   "rel": 13.2,
+   "peak": "10 – 16 May 2026"
+  },
+  "times tables games": {
+   "rel": 22.7,
+   "peak": "20 – 26 Sept 2026"
+  },
+  "year 4 maths worksheets": {
+   "rel": 2.4,
+   "peak": "4 – 10 Jan 2026"
+  },
+  "11 plus practice papers": {
+   "rel": 0.5,
+   "peak": "4 – 10 Jan 2026"
+  },
+  "a level maths formula booklet": {
+   "rel": 25.3,
+   "peak": "31 May – 6 Jun 2026"
+  },
+  "a level biology": {
+   "rel": 295.2,
+   "peak": "31 May – 6 Jun 2026"
+  },
+  "ucas points calculator": {
+   "rel": 17.2,
+   "peak": "9 – 15 Aug 2026"
+  },
+  "a level results day": {
+   "rel": 54.1,
+   "peak": "9 – 15 Aug 2026"
+  },
+  "harvard referencing generator": {
+   "rel": 11.6,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "how to write a dissertation": {
+   "rel": 3.8,
+   "peak": "28 Dec 2025 – 3 Jan 2026"
+  },
+  "how to revise": {
+   "rel": 46.5,
+   "peak": "10 – 16 May 2026"
+  },
+  "how to revise for gcse": {
+   "rel": 5.5,
+   "peak": "10 – 16 May 2026"
+  },
+  "flashcard maker": {
+   "rel": 1.9,
+   "peak": "17 – 23 May 2026"
+  },
+  "nmc code": {
+   "rel": 32.0,
+   "peak": "12 – 18 Jul 2026"
+  },
+  "sqe exam": {
+   "rel": 11.5,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "required practicals": {
+   "rel": 20.1,
+   "peak": "7 – 13 Jun 2026"
+  },
+  "gcse grade boundaries": {
+   "rel": 160.1,
+   "peak": "16 – 22 Aug 2026"
+  },
+  "revision timetable": {
+   "rel": 8.9,
+   "peak": "22 – 28 Mar 2026"
+  },
+  "gcse english literature past papers": {
+   "rel": 7.5,
+   "peak": "3 – 9 May 2026"
+  },
+  "gcse english language past papers": {
+   "rel": 13.0,
+   "peak": "17 – 23 May 2026"
+  },
+  "a level physics formula sheet": {
+   "rel": 11.9,
+   "peak": "26 Apr – 2 May 2026"
+  },
+  "a level biology past papers": {
+   "rel": 11.8,
+   "peak": "31 May – 6 Jun 2026"
+  },
+  "gcse chemistry past papers": {
+   "rel": 12.6,
+   "peak": "7 – 13 Jun 2026"
+  },
+  "gcse results day": {
+   "rel": 74.3,
+   "peak": "16 – 22 Aug 2026"
+  },
+  "gcse exam dates": {
+   "rel": 29.5,
+   "peak": "3 – 9 May 2026"
+  },
+  "knowledge organiser": {
+   "rel": 16.4,
+   "peak": "10 – 16 May 2026"
+  },
+  "macbeth summary": {
+   "rel": 6.6,
+   "peak": "3 – 9 May 2026"
+  },
+  "macbeth characters": {
+   "rel": 5.0,
+   "peak": "3 – 9 May 2026"
+  },
+  "jekyll and hyde quotes": {
+   "rel": 10.6,
+   "peak": "10 – 16 May 2026"
+  },
+  "romeo and juliet quotes": {
+   "rel": 11.0,
+   "peak": "10 – 16 May 2026"
+  },
+  "ozymandias": {
+   "rel": 40.0,
+   "peak": "17 – 23 May 2026"
+  },
+  "the charge of the light brigade": {
+   "rel": 20.3,
+   "peak": "17 – 23 May 2026"
+  },
+  "how to revise for english language": {
+   "rel": 0.6,
+   "peak": "11 – 17 Jan 2026"
+  },
+  "how to revise for maths gcse": {
+   "rel": 0.1,
+   "peak": "11 – 17 Jan 2026"
+  },
+  "ai flashcard maker": {
+   "rel": 0.1,
+   "peak": "26 Apr – 2 May 2026"
+  },
+  "flashcard maker free": {
+   "rel": 0.0,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "mind map maker": {
+   "rel": 1.6,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "revision timetable maker": {
+   "rel": 0.0,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "pdf to flashcards": {
+   "rel": 0.2,
+   "peak": "18 – 24 Jan 2026"
+  },
+  "quizlet alternative": {
+   "rel": 0.0,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "save my exams": {
+   "rel": 146.3,
+   "peak": "10 – 16 May 2026"
+  },
+  "seneca learning": {
+   "rel": 32.7,
+   "peak": "10 – 16 May 2026"
+  },
+  "physics and maths tutor": {
+   "rel": 164.6,
+   "peak": "10 – 16 May 2026"
+  },
+  "bbc bitesize": {
+   "rel": 476.3,
+   "peak": "10 – 16 May 2026"
+  },
+  "quizlet": {
+   "rel": 239.7,
+   "peak": "10 – 16 May 2026"
+  },
+  "anki": {
+   "rel": 131.4,
+   "peak": "27 Sept – 3 Oct 2026"
+  }
+ },
+ "us": {
+  "ap score calculator": {
+   "rel": 17.6,
+   "peak": "3 – 9 May 2026"
+  },
+  "weighted gpa calculator": {
+   "rel": 2.9,
+   "peak": "14 – 20 Dec 2025"
+  },
+  "gpa calculator college": {
+   "rel": 11.9,
+   "peak": "7 – 13 Dec 2025"
+  },
+  "citation generator": {
+   "rel": 121.7,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "apa citation generator": {
+   "rel": 49.5,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "ap world history unit 1": {
+   "rel": 1.0,
+   "peak": "3 – 9 May 2026"
+  },
+  "ap biology units": {
+   "rel": 0.2,
+   "peak": "19 – 25 Apr 2026"
+  },
+  "ap chemistry formula sheet": {
+   "rel": 0.0,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "ap calculus ab vs bc": {
+   "rel": 0.0,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "sat practice test": {
+   "rel": 19.1,
+   "peak": "16 – 22 Aug 2026"
+  },
+  "act practice test": {
+   "rel": 13.7,
+   "peak": "5 – 11 Apr 2026"
+  },
+  "how to study for the sat": {
+   "rel": 3.4,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "multiplication chart": {
+   "rel": 42.2,
+   "peak": "20 – 26 Sept 2026"
+  },
+  "4th grade math worksheets": {
+   "rel": 3.4,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "reading comprehension worksheets": {
+   "rel": 4.2,
+   "peak": "11 – 17 Jan 2026"
+  },
+  "algebra calculator": {
+   "rel": 12.3,
+   "peak": "7 – 13 Dec 2025"
+  },
+  "nclex practice questions": {
+   "rel": 4.1,
+   "peak": "8 – 14 Nov 2026"
+  },
+  "mcat practice test": {
+   "rel": 2.6,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "the great gatsby summary": {
+   "rel": 6.1,
+   "peak": "1 – 7 Feb 2026"
+  },
+  "to kill a mockingbird summary": {
+   "rel": 6.3,
+   "peak": "1 – 7 Feb 2026"
+  },
+  "flashcard maker": {
+   "rel": 3.1,
+   "peak": "7 – 13 Dec 2025"
+  },
+  "how to study": {
+   "rel": 776.0,
+   "peak": "7 – 13 Jun 2026"
+  },
+  "homework help": {
+   "rel": 21.9,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "final grade calculator": {
+   "rel": 52.6,
+   "peak": "14 – 20 Dec 2025"
+  },
+  "ap us history practice test": {
+   "rel": 0.0,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "ap psychology unit 1": {
+   "rel": 0.5,
+   "peak": "3 – 9 May 2026"
+  },
+  "ap human geography practice test": {
+   "rel": 0.3,
+   "peak": "12 – 18 Apr 2026"
+  },
+  "ap physics 1 formula sheet": {
+   "rel": 0.5,
+   "peak": "3 – 9 May 2026"
+  },
+  "ap statistics formula sheet": {
+   "rel": 0.1,
+   "peak": "3 – 9 May 2026"
+  },
+  "ap calculus bc": {
+   "rel": 7.3,
+   "peak": "10 – 16 May 2026"
+  },
+  "3rd grade math worksheets": {
+   "rel": 3.7,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "5th grade spelling words": {
+   "rel": 1.5,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "how to memorize the unit circle": {
+   "rel": 0.0,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "how to study for the mcat": {
+   "rel": 0.0,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "how to study for the teas test": {
+   "rel": 0.0,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "how to take notes": {
+   "rel": 23.5,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "what is a good gpa": {
+   "rel": 16.0,
+   "peak": "14 – 20 Dec 2025"
+  },
+  "ai flashcard maker": {
+   "rel": 0.0,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "study guide maker": {
+   "rel": 1.1,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "ai study guide maker": {
+   "rel": 0.1,
+   "peak": "7 – 13 Dec 2025"
+  },
+  "quizlet alternative": {
+   "rel": 0.3,
+   "peak": "7 – 13 Dec 2025"
+  },
+  "anki": {
+   "rel": 110.5,
+   "peak": "13 – 19 Sept 2026"
+  },
+  "knowt": {
+   "rel": 19.9,
+   "peak": "3 – 9 May 2026"
+  },
+  "quizlet": {
+   "rel": 833.1,
+   "peak": "7 – 13 Dec 2025"
+  },
+  "khan academy": {
+   "rel": 262.8,
+   "peak": "11 – 17 Jan 2026"
+  },
+  "organic chemistry functional groups": {
+   "rel": 0.0,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "pharmacology flashcards": {
+   "rel": 0.0,
+   "peak": "30 Nov – 6 Dec 2025"
+  },
+  "anatomy and physiology": {
+   "rel": 52.3,
+   "peak": "23 – 29 Aug 2026"
+  },
+  "unit circle": {
+   "rel": 91.3,
+   "peak": "10 – 16 May 2026"
+  },
+  "periodic table": {
+   "rel": 455.7,
+   "peak": "13 – 19 Sept 2026"
+  },
+  "z score table": {
+   "rel": 4.1,
+   "peak": "30 Nov – 6 Dec 2025"
+  }
+ }
+}

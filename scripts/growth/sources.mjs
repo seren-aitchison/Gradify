@@ -3,12 +3,16 @@
 //
 // Put exports in data/growth/inputs/ (kept out of git: they can contain the queries people typed):
 //   gsc-*.json        Search Console API rows from scripts/growth/gsc-fetch.mjs (query × page, measured)
-//   Queries.csv       Search Console › Performance › Export (top queries, measured)
+//   Queries.csv       Search Console › Performance › Export (top queries, measured); Queries-UK.csv and
+//                     Queries-US.csv for the same export with a Country filter
 //   Pages.csv         the same export's pages (measured)
 //   keyword-planner*.csv   Keyword Planner › Keyword ideas › Download (UTF-16 or UTF-8; Google's ranges, not measured)
 //   trends-*.csv      Google Trends › Interest over time › Download (relative interest, 0–100)
 //   db-*.csv          results of docs/sql/growth-dashboard.sql, downloaded from the Supabase SQL editor
 import { readFileSync, readdirSync, existsSync } from "node:fs";
+
+/** Search Console API country codes for the markets Gradify tracks */
+const COUNTRY = { gbr: "UK", usa: "US" };
 
 export const INPUTS = new URL("../../data/growth/inputs/", import.meta.url);
 
@@ -49,14 +53,15 @@ export function gscRows(dir = INPUTS) {
     const text = readText(readFileSync(new URL(f, dir)));
     if (/^gsc-.*\.json$/.test(f)) {
       const j = JSON.parse(text), dims = j.dimensions || ["query", "page"];
-      for (const r of j.rows || []) { const k = Object.fromEntries(dims.map((d, i) => [d, r.keys[i]])); out.push({ query: k.query || null, page: k.page || null, clicks: r.clicks, impressions: r.impressions, ctr: r.ctr, position: r.position, source: "search-console" }); }
-    } else if (/^Queries\.csv$/i.test(f) || /^Pages\.csv$/i.test(f)) {
-      const isQ = /^Queries/i.test(f);
+      for (const r of j.rows || []) { const k = Object.fromEntries(dims.map((d, i) => [d, r.keys[i]])); out.push({ query: k.query || null, page: k.page || null, country: COUNTRY[k.country] || null, clicks: r.clicks, impressions: r.impressions, ctr: r.ctr, position: r.position, source: "search-console" }); }
+    } else if (/^(Queries|Pages)(-(uk|us))?\.csv$/i.test(f)) {
+      // Queries-UK.csv / Queries-US.csv: the same export with a Country filter applied in Search Console
+      const isQ = /^Queries/i.test(f), country = (f.match(/-(uk|us)\./i)?.[1] || "").toUpperCase() || null;
       for (const r of parseTable(text)) {
         const key = pick(r, isQ ? "Top queries" : "Top pages", isQ ? "Query" : "Page");
         if (!key) continue;
         const ctr = pick(r, "CTR");
-        out.push({ query: isQ ? key : null, page: isQ ? null : key, clicks: num(pick(r, "Clicks")), impressions: num(pick(r, "Impressions")), ctr: ctr == null ? null : num(ctr) / (String(ctr).includes("%") ? 100 : 1), position: num(pick(r, "Position")), source: "search-console" });
+        out.push({ query: isQ ? key : null, page: isQ ? null : key, country, clicks: num(pick(r, "Clicks")), impressions: num(pick(r, "Impressions")), ctr: ctr == null ? null : num(ctr) / (String(ctr).includes("%") ? 100 : 1), position: num(pick(r, "Position")), source: "search-console" });
       }
     }
   }
