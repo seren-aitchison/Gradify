@@ -92,7 +92,7 @@ export const CLUSTERS = [
     checklist: ["Describe random sampling with quadrats", "Estimate a population from quadrat counts", "Choose between quadrats and a transect", "Estimate population size by mark-release-recapture and state its assumptions", "Calculate Simpson's diversity index and explain what it shows"],
   },
   {
-    slug: "physics-calculations", terms: ["velocity", "acceleration", "kinetic-energy", "power"], course: "physics", subject: "Physics",
+    slug: "physics-calculations", terms: ["velocity", "acceleration", "kinetic-energy", "power", "internal-energy", "angular-velocity"], course: "physics", subject: "Physics",
     title: "Physics Calculations: Speed, Ohm's Law and Power Practice", h1: "Physics calculations: motion and electricity",
     description: "Speed, acceleration, V = IR, charge, power, energy and resistance in circuits: free calculators, worked examples and practice questions.",
     answer: "Most motion and electricity questions use a handful of equations: speed = distance ÷ time, acceleration = change in velocity ÷ time, V = IR, Q = It, P = VI and E = Pt. The marks are usually lost on units, not the physics: convert km to m, minutes to seconds and mA to A before you substitute.",
@@ -117,7 +117,7 @@ export const CLUSTERS = [
     checklist: ["Recall and rearrange speed, acceleration, V = IR, Q = It, P = VI and E = Pt", "Convert units before substituting", "Work out total resistance in series and parallel", "Explain why parallel resistance is less than either branch", "Give answers with units and sensible significant figures"],
   },
   {
-    slug: "chemical-bonding", terms: ["covalent-bond", "electronegativity", "giant-covalent-structure", "hydrogen-bond", "polarisation"], course: "chemistry", subject: "Chemistry",
+    slug: "chemical-bonding", terms: ["covalent-bond", "electronegativity", "giant-covalent-structure", "hydrogen-bond", "polarisation", "unit-cell"], course: "chemistry", subject: "Chemistry",
     title: "Chemical Bonding: Ionic, Covalent and Metallic Explained", h1: "Chemical bonding: ionic, covalent and metallic",
     description: "Ionic, covalent and metallic bonding, giant and simple structures, and why their properties differ: key ideas, common mistakes and practice questions.",
     answer: "Atoms bond to reach more stable arrangements of electrons. In ionic bonding a metal transfers electrons to a non-metal, making oppositely charged ions held together by strong electrostatic forces in a giant lattice. In covalent bonding non-metal atoms share pairs of electrons. In metallic bonding positive metal ions sit in a sea of delocalised electrons. The type of bonding and structure explains melting points, conductivity and hardness.",
