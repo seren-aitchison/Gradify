@@ -2134,7 +2134,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Oligopoly: A market dominated by a few large firms (https://getgradify.com/terms/oligopoly/)
 - Oncogene: A mutated gene that promotes uncontrolled division (https://getgradify.com/terms/oncogene/)
 - Operationalisation: Defining a variable in terms of how it will be measured or manipulated (https://getgradify.com/terms/operationalisation/)
-- Order of magnitude: The power of ten nearest to a value, used for estimates (https://getgradify.com/terms/order-of-magnitude/)
+- Order of magnitude: A factor of ten: two orders of magnitude bigger means about 100 times bigger (https://getgradify.com/terms/order-of-magnitude/)
 - Order: The number of elements of a group; the order of an element g is the smallest k > 0 with gk = e (https://getgradify.com/terms/order/)
 - Ordinal data: Data that can be ranked but without equal intervals between ranks (https://getgradify.com/terms/ordinal-data/)
 - Orientalism: Western representations of the East that created stereotypes and supported colonial power (https://getgradify.com/terms/orientalism/)
