@@ -20,7 +20,7 @@ export async function renderConverter(view, ctx) {
     <div class="tl-split tl-conv"><div class="tl-edit panel glass">
       <input class="tl-title" placeholder="Title (optional)" aria-label="Title">
       <textarea class="tl-text" placeholder="Paste your notes: bullet points, headings, 'term: definition' lines, paragraphs or a mix." aria-label="Your notes"></textarea>
-      <div class="tl-tools"><label class="tl-mini">Upload a file<input type="file" accept=".txt,.md,.markdown,.pdf,text/plain,application/pdf" hidden data-file></label><button type="button" class="tl-mini" data-act="lessons">From lessons</button></div>
+      <div class="tl-tools"><label class="tl-mini">Upload a file<input type="file" accept=".txt,.md,.markdown,.pdf,.pptx,text/plain,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation" hidden data-file></label><button type="button" class="tl-mini" data-act="lessons">From lessons</button></div>
       <div class="tl-lessons" hidden></div>
       <fieldset class="tl-outs"><legend>Make</legend>${OUTPUTS.map(([k, v], i) => `<label class="tl-chip"><input type="checkbox" value="${k}" ${i < 2 ? "checked" : ""}><span>${v}</span></label>`).join("")}</fieldset>
       <button type="button" class="btn btn-primary lg" data-act="go"><span>Convert</span></button>
@@ -31,6 +31,16 @@ export async function renderConverter(view, ctx) {
     try { const { readFile } = await import("../notes/studio.js"); ta.value = await readFile(f); if (!view.querySelector(".tl-title").value) view.querySelector(".tl-title").value = f.name.replace(/\.[a-z0-9]+$/i, ""); }
     catch (err) { ctx.toast?.(esc(err.message || "That file couldn't be read.")); }
   });
+  // notes chosen on a landing page (/study-guide-maker/ …, kit/data/handoff.js): ready here, with the study guide's parts ticked
+  import("../data/handoff.js").then((m) => m.takeHandoff()).then(async (h) => {
+    if (!h) return;
+    const titleEl = view.querySelector(".tl-title");
+    if (h.file) { try { const { readFile } = await import("../notes/studio.js"); ta.value = await readFile(h.file); } catch (err) { ctx.toast?.(esc(err.message || "That file couldn't be read.")); } }
+    else if (h.text) ta.value = h.text;
+    if (h.title && !titleEl.value) titleEl.value = h.title;
+    if (h.from === "study-guide-maker") for (const box of view.querySelectorAll(".tl-outs input")) box.checked = ["sheet", "map", "cards"].includes(box.value);
+    if (ta.value.trim()) view.querySelector('[data-act="go"]')?.scrollIntoView({ block: "center" });
+  }).catch(() => {});
   const lessons = view.querySelector(".tl-lessons");
   view.querySelector(".tl-edit").addEventListener("click", async (e) => {
     const b = e.target.closest("[data-act]"); if (!b) return;
