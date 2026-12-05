@@ -10,6 +10,7 @@ import { upgma, pdist, SEQS } from "../kit/labs/biology/phylo.js";
 import { simulate as heart } from "../kit/labs/biology/heart.js";
 import { COMPONENTS as MEMBRANE_PARTS, fluidity } from "../kit/labs/biology/membrane.js";
 import { simulate as flowSample, gateStats } from "../kit/labs/biology/gating.js";
+import { THINGS as SIZES, standard, inUnit, ordersApart, seenWith, parseNumber, question, isRight } from "../kit/labs/biology/scale.js";
 import { capillary, alveolarPO2, sat } from "../kit/labs/biology/gas.js";
 import { gfr, glucose } from "../kit/labs/biology/kidney.js";
 import { amplify, ct } from "../kit/labs/biology/pcr.js";
@@ -169,4 +170,18 @@ test("flow gating lab: a seeded sample, and a gate's share, purity, recall and C
   const tight = gateStats(ev, { fsc: [280, 320], ssc: [180, 220] });
   assert.ok(tight.recall < 0.5 && tight.purity > 0.9, "a tight gate is pure but loses most lymphocytes");
   assert.equal(gateStats(ev, { fsc: [900, 950], ssc: [0, 10] }).gated, 0);
+});
+
+test("cell sizes lab: standard form, unit conversions, orders of magnitude, and what a learner types is read", () => {
+  assert.equal(standard(8e-6), "8 × 10<sup>−6</sup>"); assert.equal(standard(1e-4), "1 × 10<sup>−4</sup>"); assert.equal(standard(9.999e-6), "1 × 10<sup>−5</sup>");
+  assert.equal(inUnit(1e-4, "µm"), "100"); assert.equal(inUnit(1e-4, "mm"), "0.1"); assert.equal(inUnit(1e-7, "nm"), "100");
+  const by = (id) => SIZES.find((t) => t.id === id).m;
+  assert.equal(ordersApart(by("egg"), by("bacterium")), 2);    // the lesson's worked example: 100 µm ÷ 1 µm = 100
+  assert.equal(ordersApart(by("rbc"), by("virus")), 2);        // 80 times is closer to 100 than to 10
+  assert.equal(ordersApart(by("plant"), by("animal")), 0);
+  assert.match(seenWith(by("virus")), /electron/); assert.match(seenWith(by("rbc")), /light/); assert.match(seenWith(by("egg")), /naked eye/);
+  for (const [s, v] of [["0.025", 0.025], ["2.5e-2", 0.025], ["2.5 x 10^-2", 0.025], ["2.5×10−2", 0.025], ["10^-5", 1e-5], ["25,000", 25000], ["8 × 10^(-6)", 8e-6]]) assert.ok(Math.abs(parseNumber(s) - v) < 1e-12, s);
+  assert.ok(Number.isNaN(parseNumber("about 3")));
+  for (let i = 0; i < 14; i++) { const q = question(i); assert.ok(isRight(q.answer, q.answer) && !isRight(q.answer * 10, q.answer) && !isRight(q.answer / 1000, q.answer), `question ${i}`); }
+  assert.equal(question(1).to, "µm"); assert.ok(isRight(parseNumber("2500"), 2500));
 });

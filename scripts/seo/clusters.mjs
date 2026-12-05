@@ -3,7 +3,7 @@
 // the key ideas and formulae, a worked example, the common mistakes and practice questions with answers. The
 // questions turn into flashcards in one tap. Written for GCSE and A level in general: no exam board is claimed
 // (kit/curriculum/coverage.js), so each page says to check the student's own specification.
-import { esc } from "./shell.mjs";
+import { esc, SUBJECT_FIRST } from "./shell.mjs";
 import { actionCard } from "../../kit/core/action-card.js";
 import { readFileSync } from "node:fs";
 
@@ -237,7 +237,7 @@ function clusterPage(c) {
   const notesHref = `/app.html#/new?title=${encodeURIComponent(`${c.h1}: practice questions`)}&text=${encodeURIComponent(asNotes(c))}`;
   return {
     path: `revision/${c.slug}/index.html`, title: c.title, description: c.description, updated: U, ogType: "article",
-    crumbs: [["Revision topics", "revision/"], [c.h1, `revision/${c.slug}/`]],
+    crumbs: [["Subjects", "subjects/"], [c.subject, `topics/${c.course}/`], [c.h1.replace(/:.*$/, ""), `revision/${c.slug}/`]],
     schema: [{ "@type": "LearningResource", name: c.h1, description: c.description, url: `https://getgradify.com/revision/${c.slug}/`, learningResourceType: ["Practice problems", "Calculator", "Revision notes"], educationalLevel: ["GCSE", "A level"], about: c.subject, isAccessibleForFree: true, inLanguage: "en-GB", publisher: { "@id": "https://getgradify.com/#org" } }],
     body: `<h1>${esc(c.h1)}</h1><p class="answer">${esc(c.answer)}</p>
     <p class="sub">Written for GCSE and A level ${esc(c.subject.toLowerCase())}. Exam boards differ in what they include, so check your own specification.</p>
@@ -258,8 +258,9 @@ function clusterPage(c) {
 function clusterIndex() {
   return {
     path: "revision/index.html", title: "Revision Topics: Calculators, Questions and Lessons", description: "Free revision topics for GCSE and A level: each brings together calculators, key formulae, worked examples, common mistakes and practice questions with answers.", updated: U, ogType: "website",
-    crumbs: [["Revision topics", "revision/"]],
+    crumbs: [["Subjects", "subjects/"], ["Revision hubs", "revision/"]],
     body: `<h1>Revision topics</h1><p class="answer">Each topic brings everything together in one place: free calculators that show the working, the key ideas and formulae, a worked example, the mistakes that cost marks, practice questions with answers, and the lessons that teach it. Turn any question set into flashcards in one tap.</p>
+    ${SUBJECT_FIRST}
     <ul class="cards">${PUBLISHED().map((c) => `<li><a href="/revision/${c.slug}/">${esc(c.h1)}</a><span>${esc(c.subject)} · ${c.tools.length} calculators · ${c.questions.length} practice questions</span></li>`).join("")}</ul>
     <p>Looking for something else? Browse <a href="/subjects/">every subject</a>, the <a href="/tools/">free study tools</a> or <a href="/exam-prep/">exam preparation</a>.</p>`,
   };

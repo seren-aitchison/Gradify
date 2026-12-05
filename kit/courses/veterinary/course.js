@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "VetGradify", slug: "veterinary", name: "Veterinary Science", app: "../app.html", page: "/vetgradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a veterinary surgeon (MRCVS) educator",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#4fb884", spectrum: "linear-gradient(90deg, #4fb884, #22d3ee)" },
   notice: "<b>Education, not veterinary advice.</b> VetGradify teaches veterinary science for study. It isn't a veterinary qualification, doesn't replace your degree's teaching or extra-mural studies, and doesn't authorise anyone to treat animals. Only a veterinary surgeon can diagnose, prescribe and treat (Veterinary Surgeons Act 1966). Doses and figures in worked examples are illustrative, never for a real animal. If you are worried about an animal, contact your vet; out of hours, contact an emergency vet. The lessons were drafted with AI assistance and haven't yet been reviewed by a veterinary surgeon, so they may contain errors: check important points against your course materials, the BSAVA formulary and official RCVS, VMD and APHA guidance.",

@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "HealthGradify", slug: "health", name: "Health and Wellbeing", app: "../app.html", page: "/healthgradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a registered health professional or public health specialist who teaches health studies (for example a UKPHR-registered practitioner or a university lecturer in health and social care)",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#34d399", spectrum: "linear-gradient(90deg, #34d399, #22d3ee)" },
   notice: "<b>Education, not medical advice.</b> HealthGradify teaches health and wellbeing as an academic subject. The lessons were drafted with AI assistance and haven't yet been reviewed by health professionals, so they may contain errors; check important points against your course materials and official guidance (NHS, NICE, UKHSA). Nothing here can diagnose a condition, recommend a treatment or replace advice from someone who knows your health. For advice about your own health speak to your GP or a pharmacist, or call NHS 111; in an emergency call 999. If you are struggling with your mental health, Samaritans are on 116 123 (UK).",

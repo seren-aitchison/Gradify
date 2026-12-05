@@ -2,6 +2,11 @@
 export default `
 ## Atomic structure
 S: An atom is a tiny, dense, positively charged nucleus surrounded by a cloud of electrons. Almost all the mass is in the nucleus, but the electrons set the atom's size, chemistry and spectrum.
+LV: Year 2 · Foundation
+O: Describe the scale and composition of an atom and its nucleus
+O: Outline the historical models of the atom from Dalton to Schrödinger
+O: Explain why atoms are stable using the uncertainty principle
+PRE: Heisenberg uncertainty principle
 H: Scale
 - Atom ~10^{-10} m (0.1 nm); nucleus ~10^{-15}–10^{-14} m: a pea in a stadium.
 - Nucleus holds > 99.9% of the mass; electron mass is 1/1836 of a proton's.
@@ -18,6 +23,11 @@ X: Density of a nucleus (A = 56, r = 1.2A^{1/3} fm)?
 > r = 4.6 fm; V = 4.1 × 10^{-43} m^{3}; m = 56 × 1.67 × 10^{-27} kg
 > ρ ≈ 2.3 × 10^{17} kg m^{-3}: the same for all nuclei
 !: Atoms are mostly empty space in terms of mass, but the electron cloud fills that space; you can't push atoms through each other because of Pauli exclusion and electrostatics.
+T: Atomic number | Z, the number of protons, which fixes the element.
+T: Isotopes | Atoms of the same element that differ in their number of neutrons.
+SUM: An atom is a tiny, dense, positive nucleus surrounded by a cloud of electrons.
+SUM: The nucleus holds over 99.9% of the mass, but electrons set the atom's size, chemistry and spectrum.
+SUM: Confining an electron near the nucleus costs kinetic energy, balancing Coulomb attraction at about the Bohr radius.
 Q: What fixes an element's identity? | Its atomic number Z, the number of protons.
 Q: Why doesn't the electron spiral into the nucleus? | Quantum mechanics: a confined electron has minimum kinetic energy, giving a stable ground state.
 M1#physics-u21-01-q1: An atom is roughly how many times larger than its nucleus? | 10^{5} | 10 | 10^{10} | 100 | 10^{-10}/10^{-15}.
@@ -25,6 +35,11 @@ M2#physics-u21-01-q2: Isotopes of an element differ in their number of: | Neutro
 
 ## Rutherford scattering
 S: Geiger and Marsden fired alpha particles at gold foil; a few bounced back at large angles. Rutherford (1911) showed this required all the positive charge and nearly all the mass to be concentrated in a tiny nucleus.
+LV: Year 2 · Application
+O: Explain how large-angle alpha scattering showed the existence of a nucleus
+O: Calculate the distance of closest approach of an alpha particle
+O: Describe how Rutherford's formula varies with scattering angle θ
+PRE: Atomic structure
 H: Observations
 - Most alphas pass straight through: atoms are mostly empty.
 - Some deflected by large angles; about 1 in 8000 bounces back: a dense, charged centre.
@@ -40,6 +55,11 @@ P: Deep inelastic scattering of electrons off protons (SLAC, 1968) repeated Ruth
 X: Closest approach of a 7.7 MeV alpha to gold (Z = 79)?
 > r = 2 × 79 × 1.44 MeV fm/7.7 MeV = 30 fm
 !: Rutherford scattering is pure Coulomb repulsion; the alphas never touch the nucleus at the energies Geiger and Marsden used.
+T: Distance of closest approach | r_{min} = zZe^{2}/(4πε_{0}E_{k}) for a head-on collision, an upper limit on the nucleus's size.
+T: Deep inelastic scattering | Scattering electrons off protons at high energy, which found quarks inside protons.
+SUM: Most alphas pass straight through gold foil, but about 1 in 8000 bounces back from a dense, charged centre.
+SUM: Rutherford's formula varies as 1/sin^{4}(θ/2) and is pure Coulomb repulsion.
+SUM: Scattering remains physics' main way of seeing inside matter.
 Q: What did large-angle alpha scattering show? | Positive charge and mass are concentrated in a tiny nucleus.
 Q: How does Rutherford's cross-section depend on angle? | As 1/sin^{4}(θ/2).
 M1#physics-u21-02-q1: Most alphas passed straight through the foil because: | Atoms are mostly empty space | Gold is transparent | Alphas are neutral | Electrons repel them | Small nucleus.
@@ -47,6 +67,11 @@ M2#physics-u21-02-q2: Deep inelastic scattering revealed: | Quarks inside proton
 
 ## Bohr model
 S: Bohr's 1913 model put hydrogen's electron in circular orbits with quantised angular momentum. It correctly gave hydrogen's energy levels and spectral lines, a crucial step towards quantum mechanics, though its picture of orbits was wrong.
+LV: Year 2 · Evaluation
+O: State Bohr's postulates for hydrogen
+O: Calculate the radius and speed of an electron in a Bohr orbit
+O: Evaluate the successes and failures of the Bohr model
+PRE: Atomic structure
 H: Postulates
 - Electrons orbit in stationary states without radiating.
 - Angular momentum quantised: mvr = nħ.
@@ -65,6 +90,11 @@ X: Radius and speed of the electron in hydrogen's n = 2 orbit?
 > v = αc/2 = 1.1 × 10^{6} m s^{-1}
 D: phys-u21-bohr-radii
 !: Bohr orbits don't exist; electrons in atoms aren't on circular tracks. The model's energies are right; its picture isn't.
+T: Stationary states | Bohr's orbits in which electrons move without radiating.
+T: Hydrogen-like ions | Ions with one electron, such as He^{+} and Li^{2+}, whose energies scale with Z^{2}.
+SUM: Bohr quantised angular momentum, mvr = nħ, and gave hydrogen's energy levels E_{n} = −13.6 eV/n^{2}.
+SUM: It fails for multi-electron atoms, fine structure and line intensities.
+SUM: The model's energies are right but its picture of circular orbits is wrong.
 Q: What did Bohr assume about angular momentum? | It's quantised in units of ħ: mvr = nħ.
 Q: Why was the Bohr model abandoned? | It couldn't explain multi-electron atoms, fine structure or intensities, and its orbit picture conflicts with quantum mechanics.
 M1#physics-u21-03-q1: Energy of He^{+} in n = 1: | −54.4 eV | −13.6 eV | −27.2 eV | −3.4 eV | Z^{2} = 4.
@@ -72,6 +102,11 @@ M2#physics-u21-03-q2: The Bohr radius is about: | 0.053 nm | 1 nm | 0.53 nm | 5.
 
 ## Quantum mechanical atomic models
 S: In the quantum model, electrons occupy orbitals: wavefunctions giving probability clouds around the nucleus. Solving the Schrödinger equation (approximately for many electrons) explains spectra, chemistry and the periodic table.
+LV: Year 2 · Foundation
+O: Describe orbitals as wavefunctions labelled by quantum numbers
+O: Outline methods for multi-electron atoms such as Hartree–Fock
+O: Explain gold's colour as a relativistic effect
+PRE: Bohr model
 H: Features
 - Orbitals labelled by quantum numbers n, l, m_{l}; plus spin m_{s}.
 - No definite paths; |ψ|^{2} gives where an electron is likely to be found.
@@ -87,6 +122,11 @@ X: Why is the 2s orbital lower in energy than 2p in lithium but not in hydrogen?
 > Hydrogen: energy depends only on n (special symmetry of 1/r)
 > Lithium: 2s penetrates inside the 1s shell, feeling more nuclear charge: lower energy
 !: Orbitals are one-electron approximations; the true many-electron wavefunction isn't a simple product of orbitals.
+T: Orbitals | One-electron wavefunctions giving probability clouds around the nucleus.
+T: Central-field approximation | Treating each electron as moving in an average spherically symmetric potential.
+SUM: In the quantum model electrons occupy orbitals with no definite paths.
+SUM: Energy depends on n in hydrogen but on n and l in multi-electron atoms because of screening.
+SUM: Relativistic contraction of s orbitals in heavy atoms explains gold's colour and liquid mercury.
 Q: What is an atomic orbital? | A one-electron wavefunction describing an electron's probability distribution in an atom.
 Q: Why is gold yellow? | Relativistic effects shift its electron energy levels so it absorbs blue light.
 M1#physics-u21-04-q1: In hydrogen, the energy depends on: | n only | n and l | l only | m only | Accidental degeneracy.
@@ -94,6 +134,11 @@ M2#physics-u21-04-q2: Hartree–Fock treats each electron as moving in: | The av
 
 ## Atomic orbitals
 S: Atomic orbitals are the shapes of electron probability clouds, set by the quantum numbers l and m. Their shapes and orientations determine how atoms bond and the geometry of molecules.
+LV: Year 2 · Foundation
+O: Describe the shapes and numbers of s, p, d and f orbitals
+O: Calculate the numbers of radial and angular nodes of an orbital
+O: Explain how hybridisation gives molecular geometries
+PRE: Quantum mechanical atomic models
 H: Shapes
 - **s** (l = 0): spherical; one orbital per shell.
 - **p** (l = 1): two lobes along x, y or z; three orbitals.
@@ -111,6 +156,11 @@ X: How many radial and angular nodes does a 4d orbital have?
 > Angular: l = 2
 > Radial: n − l − 1 = 1
 !: Orbital diagrams show regions of high probability (usually 90% boundary surfaces), not hard edges.
+T: Radial nodes | Spherical nodes of an orbital, numbering n − l − 1.
+T: Hybridisation | Mixing s and p orbitals to give sp^{3}, sp^{2} or sp geometries.
+SUM: Atomic orbitals are the shapes of electron probability clouds, set by l and m.
+SUM: An orbital has n − 1 nodes in total, l of them angular.
+SUM: Orbital diagrams show regions of high probability, not hard edges.
 Q: How many p orbitals are there in a shell? | Three.
 Q: What determines an orbital's number of angular nodes? | Its l value.
 M1#physics-u21-05-q1: A 3s orbital has how many radial nodes? | 2 | 1 | 0 | 3 | n − l − 1.
@@ -118,6 +168,12 @@ M2#physics-u21-05-q2: Methane's tetrahedral shape comes from: | sp^{3} hybridisa
 
 ## Electron configurations
 S: An electron configuration lists how an atom's electrons fill its orbitals. Filling follows energy order, the Pauli principle and Hund's rule, and the outer electrons determine chemistry and the periodic table's structure.
+LV: Year 2 · Application
+O: Apply the Aufbau, Pauli and Hund's rules to write electron configurations
+O: Explain the structure of the periodic table from outer configurations
+O: Identify exceptions in which half-filled and filled d shells are especially stable
+PRE: Atomic orbitals
+PRE: Pauli exclusion principle
 H: Rules
 - **Aufbau**: fill lowest energy first (Madelung n + l rule: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d…).
 - **Pauli**: at most two electrons per orbital, opposite spins.
@@ -131,6 +187,11 @@ X: Configuration of phosphorus (Z = 15) and its unpaired electrons?
 > 1s^{2} 2s^{2} 2p^{6} 3s^{2} 3p^{3}
 > Hund: three unpaired 3p electrons
 !: 4s fills before 3d in neutral atoms, but in transition-metal ions 4s electrons are removed first.
+T: Aufbau | Filling the lowest energy orbitals first, following the Madelung n + l rule.
+T: Hund's rules | In a subshell, maximise total spin by filling orbitals singly with parallel spins first.
+SUM: Electrons fill orbitals in energy order following the Pauli principle and Hund's rule.
+SUM: Rows of the periodic table correspond to shells and columns to similar outer configurations.
+SUM: 4s fills before 3d in neutral atoms, but 4s electrons are removed first in transition-metal ions.
 Q: State Hund's first rule. | Electrons in a subshell occupy separate orbitals with parallel spins first, maximising total spin.
 Q: Why are noble gases inert? | Their outer shells are completely filled.
 M1#physics-u21-06-q1: The configuration of sodium (Z = 11) is: | [Ne] 3s^{1} | [Ne] 3p^{1} | [Ar] 4s^{1} | [He] 2s^{1} | One outer s electron.
@@ -138,6 +199,11 @@ M2#physics-u21-06-q2: Copper's configuration is [Ar] 3d^{10} 4s^{1} because: | A
 
 ## Atomic energy levels
 S: Each atom has a characteristic set of energy levels determined by its electron configuration and the interactions between electrons. Transitions between them produce the spectral lines that fingerprint every element.
+LV: Year 2 · Foundation
+O: Describe the hierarchy of gross structure, terms, fine and hyperfine structure
+O: Calculate the energy gap of a transition from its wavelength
+O: Describe Rydberg states
+PRE: Electron configurations
 H: Structure of levels
 - Gross structure: set by configuration (Coulomb attraction, screening): eV scale.
 - Terms: electron–electron repulsion splits configurations into terms ^{2S+1}L (e.g. carbon's 2p^{2} gives ^{3}P, ^{1}D, ^{1}S).
@@ -151,6 +217,11 @@ X: Sodium's 3p → 3s transition gives 589 nm light. Energy gap?
 > E = 1240/589 = 2.1 eV
 D: phys-u21-sodium-d
 !: Multi-electron atoms' levels depend on n and l, unlike hydrogen's, because of screening and electron interactions.
+T: Terms | Groups of levels ^{2S+1}L produced when electron–electron repulsion splits a configuration.
+T: Ionisation energy | The energy from the ground state to removing an electron, such as 13.6 eV for H.
+SUM: Each atom has a characteristic set of energy levels whose transitions fingerprint the element.
+SUM: Levels split from eV-scale gross structure to meV fine structure and μeV hyperfine structure.
+SUM: Multi-electron atoms' levels depend on n and l because of screening and electron interactions.
 Q: What causes term splitting within a configuration? | Electron–electron repulsion depending on how spins and orbital momenta combine.
 Q: What are Rydberg atoms? | Atoms with an electron in a very high n state, making them huge and highly sensitive to fields.
 M1#physics-u21-07-q1: Which has the lowest ionisation energy? | Caesium | Helium | Hydrogen | Neon | Outer electron far from nucleus.
@@ -158,6 +229,11 @@ M2#physics-u21-07-q2: Fine structure splitting is typically: | ~meV | ~eV | ~keV
 
 ## Hydrogen and hydrogen-like atoms
 S: Hydrogen and ions with a single electron (He^{+}, Li^{2+}…) can be solved exactly. Their levels scale simply with nuclear charge, and they are benchmarks for testing quantum electrodynamics.
+LV: Year 2 · Application
+O: Calculate transition wavelengths in hydrogen-like ions using E_{n} = −13.6 Z^{2}/n^{2} eV
+O: Explain isotope shifts using the reduced mass
+O: Describe exotic hydrogen-like systems such as positronium and muonic hydrogen
+PRE: Hydrogen atom
 H: Energy and size scaling
 E: E_{n} = −13.6 Z^{2}/n^{2} eV
 E: ⟨r⟩ ∝ n^{2}a_{0}/Z
@@ -175,6 +251,11 @@ X: Wavelength of the n = 2 → 1 transition in Li^{2+}?
 > λ = 1240/91.8 = 13.5 nm
 D: phys-u21-lithium-ion
 !: Hydrogen-like formulas only apply to one-electron systems; neutral helium needs the multi-electron treatment.
+T: Reduced mass | Correction R_{M} = R_{∞}/(1 + m_{e}/M) explaining small shifts between isotopes.
+T: Positronium | An e^{+}e^{−} system with energies half of hydrogen's because of its reduced mass.
+SUM: Hydrogen and one-electron ions can be solved exactly, with energies scaling as Z^{2}.
+SUM: Reduced-mass shifts in Balmer lines led to the discovery of deuterium.
+SUM: Muonic hydrogen measured the proton charge radius, sparking the proton radius puzzle.
 Q: How do hydrogen-like energies scale with Z? | As Z^{2}.
 Q: What did muonic hydrogen measure? | The proton's charge radius, with surprising initial results (the proton radius puzzle).
 M1#physics-u21-08-q1: Positronium's binding energy is: | 6.8 eV | 13.6 eV | 27.2 eV | 0 | Reduced mass m_{e}/2.
@@ -182,6 +263,11 @@ M2#physics-u21-08-q2: Deuterium was discovered through: | Isotope shifts in its 
 
 ## Multi-electron atoms
 S: In atoms with more than one electron, electron–electron repulsion makes the Schrödinger equation unsolvable exactly. Screening, exchange and correlation explain why energies depend on l, and why the periodic table has its shape.
+LV: Year 2 · Application
+O: Explain screening and effective nuclear charge
+O: Explain why helium's triplet excited states are lower than singlet states
+O: Use Moseley's law to estimate Kα X-ray energies
+PRE: Atomic energy levels
 H: Screening
 E: Z_{eff} = Z − σ :: effective nuclear charge
 - Inner electrons shield outer ones; s electrons penetrate more and are less shielded than p, d, f.
@@ -199,6 +285,11 @@ X: Moseley's law: Kα energy of copper (Z = 29)?
 > E ≈ 10.2 eV × (Z − 1)^{2} = 10.2 × 784 = 8.0 keV (measured 8.05 keV)
 D: phys-u21-moseley
 !: Electrons in multi-electron atoms aren't independent; correlation effects matter for accurate energies.
+T: Effective nuclear charge | Z_{eff} = Z − σ, the net positive charge an electron experiences after shielding by other electrons.
+T: Moseley | Found √f ∝ (Z − 1) for Kα lines, establishing atomic number as the ordering of elements.
+SUM: Electron–electron repulsion makes the Schrödinger equation unsolvable exactly for multi-electron atoms.
+SUM: s electrons penetrate more and are less shielded, so energies depend on l.
+SUM: Atomic radius decreases and ionisation energy increases across a period.
 Q: What is effective nuclear charge? | The net positive charge an electron experiences after shielding by other electrons.
 Q: What did Moseley's law establish? | Atomic number is the true ordering principle of elements.
 M1#physics-u21-09-q1: Across a period, atomic radius generally: | Decreases | Increases | Stays the same | Doubles | Rising Z_{eff}.
@@ -206,6 +297,11 @@ M2#physics-u21-09-q2: In helium, triplet states lie lower than singlets because:
 
 ## Electron spin
 S: The electron's intrinsic spin gives it a magnetic moment and two possible orientations in a field. Spin explains doublet spectral lines, atomic magnetism, chemical bonding rules and the structure of the periodic table.
+LV: Year 2 · Foundation
+O: Describe the electron's spin magnetic moment and g-factor
+O: Identify experimental evidence for electron spin
+O: Calculate an ESR frequency for a free electron in a field
+PRE: Spin
 H: Properties
 E: S = ½; S_{z} = ±ħ/2
 E: μ_{s} = −g_{s}μ_{B}S/ħ, g_{s} ≈ 2.0023
@@ -221,6 +317,11 @@ X: ESR frequency for a free electron in 0.35 T?
 > f = gμ_{B}B/h = 2.0023 × 9.27 × 10^{-24} × 0.35/6.63 × 10^{-34}
 > ≈ 9.8 GHz (X-band ESR)
 !: The electron's g-factor is almost exactly 2, not 1 as for orbital motion; Dirac's theory explains why.
+T: g-factor | g_{s} ≈ 2.0023 for the electron spin; its deviation from 2 is predicted by QED to 12 digits.
+T: Spintronics | Technology using electron spin as well as charge, such as giant magnetoresistance and MRAM.
+SUM: Electron spin gives a magnetic moment and two possible orientations in a field.
+SUM: Evidence includes Stern–Gerlach splitting, alkali doublets and the anomalous Zeeman effect.
+SUM: The electron's g-factor is almost exactly 2, explained by Dirac's theory.
 Q: What is the electron's spin g-factor? | About 2.0023.
 Q: What is giant magnetoresistance? | A large change in electrical resistance of magnetic multilayers depending on the relative alignment of their magnetisations.
 M1#physics-u21-10-q1: The sodium D doublet arises from: | Spin–orbit splitting of the 3p level | Two isotopes | Hyperfine structure | The Stark effect | Fine structure.
@@ -228,6 +329,11 @@ M2#physics-u21-10-q2: ESR flips electron spins using: | Microwaves | X-rays | Ra
 
 ## Fine structure
 S: Fine structure is the small splitting of atomic energy levels caused by relativistic effects and the coupling between an electron's spin and its orbital motion. It splits spectral lines into closely spaced multiplets.
+LV: Year 2 · Application
+O: Identify the contributions to fine structure in hydrogen
+O: Explain the meaning of the fine-structure constant α
+O: Describe the Lamb shift and its explanation by QED
+PRE: Electron spin
 H: Contributions (hydrogen)
 - Relativistic correction to kinetic energy.
 - Spin–orbit coupling.
@@ -243,6 +349,11 @@ P: Dirac's equation predicts fine structure exactly but says 2s_{1/2} and 2p_{1/
 X: Fine-structure splitting of hydrogen n = 2 (2p_{1/2} vs 2p_{3/2}) is ~10.9 GHz. Energy?
 > E = hf = 4.5 × 10^{-5} eV
 !: Fine structure isn't caused by the nucleus's spin; that's hyperfine structure, about 1000 times smaller.
+T: Fine-structure constant | α = e^{2}/(4πε_{0}ħc) ≈ 1/137.036, the dimensionless strength of electromagnetism.
+T: Lamb shift | A small QED splitting between 2s_{1/2} and 2p_{1/2} in hydrogen, not predicted by Dirac's equation.
+SUM: Fine structure is a small splitting from relativistic effects and spin–orbit coupling.
+SUM: It is about α^{2} times the gross energy and depends on n and j only.
+SUM: Fine structure isn't caused by the nucleus's spin; that's hyperfine structure.
 Q: What causes fine structure? | Relativistic corrections and spin–orbit coupling.
 Q: What is the Lamb shift? | A small QED splitting between 2s_{1/2} and 2p_{1/2} in hydrogen, not predicted by Dirac's equation.
 M1#physics-u21-11-q1: The fine-structure constant is about: | 1/137 | 1/1836 | 137 | 1/2 | α.
@@ -250,6 +361,11 @@ M2#physics-u21-11-q2: In hydrogen, fine-structure energies depend on: | n and j 
 
 ## Hyperfine structure
 S: Hyperfine structure is a tiny splitting of atomic levels from the interaction between the electron and the nucleus's magnetic moment (and electric quadrupole). It's behind the 21 cm hydrogen line and the caesium atomic clock.
+LV: Year 2 · Application
+O: Explain the origin of hyperfine structure in the nuclear magnetic moment
+O: Calculate the energy of the 21 cm hydrogen transition
+O: Describe uses of hyperfine transitions in clocks and astronomy
+PRE: Fine structure
 H: Origin
 E: ΔE ∝ A I·J; F = I + J
 - I: nuclear spin; F: total atomic angular momentum.
@@ -263,6 +379,11 @@ P: Hyperfine structure measures nuclear spins and moments. Hydrogen masers (stab
 X: Energy of the 21 cm hydrogen transition?
 > E = hf = 6.63 × 10^{-34} × 1.42 × 10^{9} = 9.4 × 10^{-25} J ≈ 5.9 μeV
 !: Hyperfine transitions are extremely narrow and stable, which is why they make good clocks, not because they're energetic.
+T: Hyperfine structure | A tiny splitting of atomic levels from the interaction between the electron and the nucleus's magnetic moment.
+T: 21 cm line | Hydrogen's F = 1 → 0 transition at 1420 MHz, which maps galactic rotation and spiral arms.
+SUM: Nuclear magnetic moments are about 1000 times smaller than electrons', so splittings are μeV at microwave frequencies.
+SUM: The caesium-133 hyperfine splitting defines the second.
+SUM: Hyperfine transitions make good clocks because they are narrow and stable, not energetic.
 Q: What causes hyperfine structure? | Interaction of the electron's magnetic field with the nucleus's magnetic moment.
 Q: Why is the 21 cm line important in astronomy? | It traces neutral hydrogen, mapping galaxies' structure and rotation.
 M1#physics-u21-12-q1: The second is defined by a hyperfine transition in: | Caesium-133 | Hydrogen | Rubidium | Strontium | 9 192 631 770 Hz.
@@ -270,6 +391,12 @@ M2#physics-u21-12-q2: Hyperfine splittings are typically in the: | Microwave ran
 
 ## Spin-orbit coupling
 S: Spin–orbit coupling is the interaction between an electron's spin magnetic moment and the magnetic field it feels from its orbital motion. It splits atomic levels, drives fine structure and is crucial in modern materials physics.
+LV: Year 2 · Application
+O: Explain spin–orbit coupling using the magnetic field in the electron's rest frame
+O: Describe how spin–orbit coupling scales with nuclear charge and splits atomic levels
+O: Compare spin–orbit splitting in sodium and caesium
+PRE: Addition of angular momentum
+PRE: Fine structure
 H: Physical picture
 P: In the electron's rest frame, the nucleus orbits it, creating a magnetic field proportional to L. The electron's spin moment has energy in that field. A relativistic correction (Thomas precession) halves the naive result.
 E: H_{SO} = (1/(2m^{2}c^{2}))(1/r)(dV/dr)L·S
@@ -283,6 +410,11 @@ X: Sodium 3p splitting is 2.1 meV (0.6 nm between D lines). How does caesium com
 > Caesium (Z = 55) 6p splitting ~69 meV: D1 894 nm, D2 852 nm (42 nm apart)
 > Heavier atoms have much stronger spin–orbit coupling
 !: Spin–orbit coupling is a relativistic magnetic effect, not an electrostatic one; it vanishes for s states (L = 0).
+T: Thomas precession | A relativistic correction that halves the naive spin–orbit result.
+T: Topological insulators | Materials with conducting surfaces protected by symmetry, underpinned by spin–orbit coupling.
+SUM: Spin–orbit coupling is the interaction of the spin moment with the magnetic field from orbital motion.
+SUM: It grows rapidly with nuclear charge, so heavy atoms switch from LS to jj coupling.
+SUM: It is a relativistic magnetic effect that vanishes for s states.
 Q: What is spin–orbit coupling? | The interaction between an electron's spin and the magnetic field from its orbital motion relative to the nucleus.
 Q: Why is spin–orbit coupling stronger in heavy atoms? | Stronger nuclear fields near the nucleus; it scales steeply with Z.
 M1#physics-u21-13-q1: Spin–orbit coupling is zero for: | s states (l = 0) | p states | d states | All states | No orbital angular momentum.
@@ -290,6 +422,11 @@ M2#physics-u21-13-q2: Topological insulators rely heavily on: | Spin–orbit cou
 
 ## Zeeman effect
 S: In a magnetic field, atomic energy levels split according to their magnetic quantum number, so spectral lines split into several components. The Zeeman effect measures magnetic fields from the lab to the Sun's surface.
+LV: Year 2 · Application
+O: Distinguish the normal and anomalous Zeeman effects
+O: Calculate the normal Zeeman splitting as a wavelength shift
+O: Describe applications such as measuring sunspot fields
+PRE: Spin-orbit coupling
 H: Normal Zeeman effect
 E: ΔE = m_{l}μ_{B}B
 - Spin-zero states; lines split into three (Δm = 0, ±1), spacing μ_{B}B.
@@ -307,6 +444,11 @@ X: Normal Zeeman splitting of a 500 nm line in 1 T, as a wavelength shift?
 > ΔE = μ_{B}B = 5.79 × 10^{-5} eV
 > Δλ = λ^{2}ΔE/(hc) = (500)^{2} × 5.79 × 10^{-5}/1240 nm ≈ 0.012 nm
 !: The anomalous Zeeman effect is actually the more common one; the "normal" effect needs total spin zero.
+T: Landé g-factor | g_{J}, the factor relating a level's magnetic moment to its total angular momentum J.
+T: Paschen–Back effect | In strong fields, L and S decouple.
+SUM: In a magnetic field, levels split according to their magnetic quantum number.
+SUM: The normal effect needs spin-zero states; the anomalous effect, with g_{J}, is more common.
+SUM: Zeeman splitting measures magnetic fields from the lab to sunspots.
 Q: What is the Landé g-factor? | The factor relating a level's magnetic moment to its total angular momentum J.
 Q: How did Hale measure sunspot magnetic fields? | From the Zeeman splitting of spectral lines.
 M1#physics-u21-14-q1: The normal Zeeman effect splits a line into: | 3 components | 2 | 5 | Many | Δm = 0, ±1.
@@ -314,6 +456,11 @@ M2#physics-u21-14-q2: Zeeman splitting is proportional to: | Magnetic field stre
 
 ## Stark effect
 S: The Stark effect is the shifting and splitting of atomic and molecular energy levels in an electric field. It's usually much smaller than the Zeeman effect but matters in plasmas, semiconductors and precision measurements.
+LV: Year 2 · Application
+O: Distinguish the linear and quadratic Stark effects
+O: Calculate a quadratic Stark shift from polarisability
+O: Describe where the Stark effect matters, including the AC Stark shift
+PRE: Zeeman effect
 H: Linear and quadratic Stark effects
 - **Linear**: degenerate states of opposite parity mix (hydrogen n = 2): ΔE ∝ E; hydrogen n = 2 splits into three.
 - **Quadratic**: non-degenerate states: ΔE = −½αE^{2} (α = polarisability).
@@ -328,6 +475,11 @@ P: Johannes Stark (1913) observed the splitting of hydrogen's Balmer lines; Schr
 X: Ground-state helium has polarisability α ≈ 2.3 × 10^{-41} C m^{2} V^{-1}. Shift in 10^{7} V m^{-1}?
 > ΔE = −½ × 2.3 × 10^{-41} × 10^{14} = −1.2 × 10^{-27} J ≈ −7 neV: tiny
 !: Hydrogen shows a linear Stark effect only because of its special degeneracy between states of different l.
+T: Polarisability | α in the quadratic Stark shift ΔE = −½αE^{2}.
+T: AC Stark shift | The shift of atomic levels caused by an oscillating laser electric field, also called the light shift.
+SUM: The Stark effect shifts and splits levels in an electric field.
+SUM: Hydrogen shows a linear effect because degenerate states of opposite parity mix; most atoms show the quadratic effect.
+SUM: Stark broadening measures plasma electron densities, and light shifts must be cancelled in atomic clocks.
 Q: Why does hydrogen show a linear Stark effect? | Its degenerate states of opposite parity mix in the field.
 Q: What is an AC Stark shift? | The shift of atomic levels caused by an oscillating (laser) electric field.
 M1#physics-u21-15-q1: Most atoms show a Stark shift that is: | Quadratic in field | Linear | Cubic | Independent of field | Non-degenerate states.
@@ -335,6 +487,11 @@ M2#physics-u21-15-q2: Stark broadening of plasma lines measures: | Electron dens
 
 ## Atomic spectra
 S: Every element emits and absorbs light at its own set of wavelengths. Atomic spectra fingerprint elements in flames, stars and galaxies, and their patterns revealed the quantum structure of atoms.
+LV: Year 2 · Foundation
+O: State Kirchhoff's laws for emission, absorption and continuous spectra
+O: Calculate a redshift from an observed spectral line
+O: Describe uses of atomic spectra in chemistry and astronomy
+PRE: Atomic energy levels
 H: Types
 - **Emission**: hot gas emits bright lines.
 - **Absorption**: cool gas in front of a continuous source removes lines (Fraunhofer lines in sunlight).
@@ -351,6 +508,11 @@ X: A line in a quasar's spectrum: Hα observed at 984 nm. Redshift?
 > z = (984 − 656)/656 = 0.5
 D: phys-u21-balmer-series
 !: Absorption and emission lines occur at the same wavelengths for the same transitions; whether you see bright or dark lines depends on the gas's temperature relative to the background.
+T: Absorption | Cool gas in front of a continuous source removes lines, such as the Fraunhofer lines in sunlight.
+T: Emission | Hot gas emitting bright lines at its element's wavelengths.
+SUM: Every element emits and absorbs light at its own set of wavelengths.
+SUM: Bright or dark lines depend on the gas's temperature relative to the background.
+SUM: Helium was discovered in the Sun's spectrum before it was found on Earth.
 Q: State Kirchhoff's laws of spectroscopy. | Hot dense objects give continuous spectra; hot thin gas gives emission lines; cool gas in front of a continuous source gives absorption lines.
 Q: Where was helium first discovered? | In the Sun's spectrum, during an 1868 eclipse.
 M1#physics-u21-16-q1: Fraunhofer lines in sunlight are: | Absorption lines | Emission lines | Continuous | Artefacts | Cooler outer gas.
@@ -358,6 +520,11 @@ M2#physics-u21-16-q2: The Balmer series ends on level: | n = 2 | n = 1 | n = 3 |
 
 ## Selection rules
 S: Selection rules state which transitions between atomic states can occur by emitting or absorbing a photon. They follow from conservation of angular momentum and parity, and they explain why some spectral lines are bright, some faint and some missing.
+LV: Year 2 · Application
+O: State the electric dipole selection rules
+O: Explain why forbidden lines are seen in nebulae
+O: Predict whether a given transition in hydrogen is allowed
+PRE: Atomic spectra
 H: Electric dipole (E1) rules
 E: Δl = ±1; Δm_{l} = 0, ±1; ΔS = 0; ΔJ = 0, ±1 (not 0 → 0)
 - Photon carries one unit of angular momentum and odd parity.
@@ -373,6 +540,11 @@ X: Can hydrogen go 3d → 1s by electric dipole emission?
 > Δl = −2: forbidden for E1
 > It goes 3d → 2p → 1s instead
 !: "Forbidden" means suppressed by orders of magnitude, not impossible.
+T: Selection rules | Rules stating which transitions can occur by emitting or absorbing a photon, from conservation of angular momentum and parity.
+T: Forbidden transitions | Transitions suppressed by orders of magnitude, with lifetimes from milliseconds to years.
+SUM: Electric dipole transitions need Δl = ±1 and a change of parity.
+SUM: Forbidden transitions are much slower, not impossible, and appear in low-density astrophysical gas.
+SUM: Ultra-narrow forbidden transitions make the best clocks.
 Q: What is the Δl selection rule for electric dipole transitions? | Δl = ±1.
 Q: Why are forbidden lines seen in nebulae but not in the lab? | Low densities let long-lived states decay radiatively before collisions de-excite them.
 M1#physics-u21-17-q1: Which transition is electric-dipole allowed? | 2p → 1s | 2s → 1s | 3d → 1s | 3s → 2s | Δl = ±1.
@@ -380,6 +552,11 @@ M2#physics-u21-17-q2: Forbidden transitions have: | Long lifetimes and narrow li
 
 ## Spontaneous and stimulated emission
 S: An excited atom can emit a photon spontaneously at a random time, or be stimulated to emit by an incoming photon, producing an identical copy. Einstein (1917) showed both must exist, laying the foundation for lasers.
+LV: Year 2 · Application
+O: Describe Einstein's coefficients for absorption and emission
+O: Explain why stimulated emission is needed to reproduce Planck's law
+O: Explain why X-ray lasers are hard to build
+PRE: Selection rules
 H: Einstein's coefficients
 - Absorption rate: B_{12}ρ(f)N_{1}.
 - Stimulated emission rate: B_{21}ρ(f)N_{2}.
@@ -396,6 +573,11 @@ X: Why are X-ray lasers hard to build?
 > A ∝ f^{3}: spontaneous emission at X-ray frequencies is ~10^{9} times faster than in the visible
 > Inversion decays almost instantly; free-electron lasers avoid this by not using atomic transitions
 !: Spontaneous emission is random in direction and phase; it's the background noise from which lasers build coherent light.
+T: Spontaneous emission | Emission at a random time and direction, triggered by vacuum fluctuations, at a rate A ∝ f^{3}.
+T: Purcell effect | Enhancement or suppression of spontaneous emission in cavities.
+SUM: An excited atom can emit spontaneously or be stimulated to emit an identical photon.
+SUM: Einstein showed both are needed for thermal equilibrium to give Planck's law.
+SUM: With population inversion, stimulated emission exceeds absorption and light is amplified.
 Q: Why is stimulated emission necessary to explain Planck's law? | Einstein showed equilibrium with radiation requires both spontaneous and stimulated emission.
 Q: How does spontaneous emission rate depend on frequency? | As f^{3}.
 M1#physics-u21-18-q1: A stimulated photon is: | Identical to the stimulating photon | Random in phase | Lower in energy | Opposite in direction | Coherent.
@@ -403,6 +585,11 @@ M2#physics-u21-18-q2: The Purcell effect shows spontaneous emission can be: | Ch
 
 ## Atomic transitions
 S: An atomic transition is a jump between energy levels, absorbing or emitting energy. Its frequency, strength, width and shape tell physicists about the atom and its environment.
+LV: Year 2 · Application
+O: Calculate the natural linewidth Δf = 1/(2πτ) of a transition
+O: Compare natural, Doppler and pressure broadening and their line shapes
+O: Describe Rabi oscillations and π pulses
+PRE: Spontaneous and stimulated emission
 H: Line properties
 E: hf = E_{upper} − E_{lower}
 - **Strength**: oscillator strength f or transition dipole moment.
@@ -419,6 +606,11 @@ X: Natural linewidth of a transition with τ = 16 ns (sodium D)?
 > Doppler width at 500 K ≈ 1.5 GHz, 150 times larger
 D: phys-u21-natural-linewidth
 !: Doppler broadening hides natural linewidths in gases; saturation spectroscopy and cold atoms remove it.
+T: Doppler broadening | Line broadening from thermal motion, dominating for gases at room temperature.
+T: Rabi frequency | Ω = dE/ħ, the rate at which a resonant field sloshes population between two levels.
+SUM: A transition's frequency, strength, width and shape tell physicists about the atom and its environment.
+SUM: Doppler broadening hides natural linewidths in gases unless removed by saturation spectroscopy or cold atoms.
+SUM: π and π/2 pulses are the basic operations of NMR, atomic clocks and qubits.
 Q: What is natural linewidth? | The minimum linewidth set by the excited state's lifetime, Δf = 1/(2πτ).
 Q: What is a Rabi oscillation? | Periodic exchange of population between two levels driven by a resonant field.
 M1#physics-u21-19-q1: Doppler broadening increases with: | Temperature | Atomic mass | Density only | Lifetime | ∝ √(T/m).
@@ -426,6 +618,11 @@ M2#physics-u21-19-q2: A π pulse on a two-level atom: | Fully transfers populati
 
 ## Lasers and atomic transitions
 S: Lasers depend on atomic (or molecular, or semiconductor) transitions arranged so that population inversion can be maintained. The choice of transition sets a laser's wavelength, efficiency and whether it runs continuously or in pulses.
+LV: Year 2 · Application
+O: Compare three-level and four-level laser schemes
+O: Describe pumping methods including the helium–neon energy transfer
+O: Explain what sets a laser's gain bandwidth
+PRE: Spontaneous and stimulated emission
 H: Level schemes
 - **Three-level** (ruby, 694 nm): pump to a high level, fast decay to a metastable upper laser level, emit to the ground state; needs > 50% of atoms excited.
 - **Four-level** (Nd:YAG at 1064 nm, HeNe at 633 nm): lower laser level empties quickly; inversion is easy.
@@ -439,6 +636,11 @@ X: Why is the HeNe laser four-level?
 > Neon's lower laser level (3p) empties quickly to 3s
 > Inversion between 5s and 3p is maintained even with modest pumping
 !: Ruby was the first laser (Maiman, 1960) despite being three-level, because its long-lived metastable level helped.
+T: Four-level | A laser scheme whose lower laser level empties quickly, making inversion easy.
+T: Gain bandwidth | The range of wavelengths a laser can amplify, set by the transition's linewidth.
+SUM: Lasers need transitions arranged so population inversion can be maintained.
+SUM: Four-level lasers are more efficient because the lower laser level isn't the ground state.
+SUM: Broad gain media such as Ti:sapphire can be tuned or mode-locked for femtosecond pulses.
 Q: Why are four-level lasers more efficient than three-level? | The lower laser level isn't the ground state, so it empties quickly and inversion is easy.
 Q: What sets a laser's gain bandwidth? | The linewidth of its gain transition.
 M1#physics-u21-20-q1: The first laser used: | Ruby | HeNe | CO_{2} | Semiconductor | Maiman 1960.
@@ -446,6 +648,12 @@ M2#physics-u21-20-q2: Quantum cascade lasers emit in the: | Mid-infrared | Ultra
 
 ## Atomic clocks
 S: Atomic clocks keep time by locking an oscillator to an atomic transition frequency. They're the most precise instruments ever made: the best now lose less than a second in the age of the universe.
+LV: Year 2 · Application
+O: Describe how an atomic clock locks an oscillator to a transition
+O: Explain why optical clocks are more precise than microwave clocks
+O: Calculate the time error of a clock over a long interval
+PRE: Hyperfine structure
+PRE: Atomic transitions
 H: How they work
 - An oscillator (microwave or laser) probes atoms; feedback keeps it on resonance.
 - Stability improves with higher frequency, narrower lines, more atoms and longer interrogation.
@@ -460,6 +668,11 @@ P: GPS positioning, internet and power grid synchronisation, VLBI astronomy, tes
 X: A clock with fractional uncertainty 10^{-18}. Error over the age of the universe (4.3 × 10^{17} s)?
 > 4.3 × 10^{17} × 10^{-18} ≈ 0.4 s
 !: Atomic clocks don't count radioactive decays; they're oscillators locked to atomic transition frequencies.
+T: Optical clocks | Clocks using strontium, ytterbium or aluminium transitions at optical frequencies, reaching 10^{-18}–10^{-19}.
+T: Fractional instability | σ ∝ Δf/(f√N), improving with higher frequency, narrower lines and more atoms.
+SUM: Atomic clocks keep time by locking an oscillator to an atomic transition frequency.
+SUM: The caesium hyperfine transition defines the SI second, while optical clocks reach 10^{-18}.
+SUM: Applications include GPS and tests of relativity detecting a 1 cm height change.
 Q: Which transition defines the SI second? | The caesium-133 ground-state hyperfine transition, 9 192 631 770 Hz.
 Q: Why are optical clocks more precise than microwave clocks? | Their transition frequencies are ~10^{5} times higher, with very narrow lines.
 M1#physics-u21-21-q1: Optical lattice clocks commonly use: | Strontium | Caesium | Hydrogen | Uranium | 698 nm transition.
@@ -467,6 +680,11 @@ M2#physics-u21-21-q2: Optical clocks can detect height differences of about: | 1
 
 ## Laser cooling
 S: Laser cooling slows atoms using the momentum of photons. Tuning lasers slightly below an atomic resonance makes atoms moving towards the light absorb more, so they're always pushed back: temperatures fall to microkelvin.
+LV: Year 2 · Application
+O: Explain how red-detuned light slows atoms in Doppler cooling
+O: State the Doppler cooling limit
+O: Calculate the recoil velocity of an atom absorbing a photon
+PRE: Atomic transitions
 H: Doppler cooling
 - Laser red-detuned (below resonance).
 - Atoms moving towards a beam see it Doppler-shifted up to resonance: absorb, get a kick opposing motion.
@@ -482,6 +700,11 @@ X: Recoil velocity of a sodium atom absorbing a 589 nm photon?
 > v = h/(mλ) = 6.63 × 10^{-34}/(3.8 × 10^{-26} × 5.89 × 10^{-7}) = 3 cm s^{-1}
 > Stopping a 500 m s^{-1} atom takes ~17 000 photons, absorbed in milliseconds
 !: Laser cooling works only for atoms with suitable closed transitions; molecules are much harder (though now achieved for some).
+T: Optical molasses | Six red-detuned beams that damp atomic motion in 3D.
+T: Doppler limit | T_{D} = ħΓ/(2k_{B}), set by heating from random spontaneous emission.
+SUM: Laser cooling slows atoms using the momentum of photons.
+SUM: Atoms moving towards red-detuned light absorb more, so they're always pushed back.
+SUM: Sisyphus, Raman and evaporative cooling go below the Doppler limit.
 Q: How does Doppler cooling slow atoms? | Red-detuned light is absorbed preferentially by atoms moving towards it, giving momentum kicks that oppose motion.
 Q: What is the Doppler cooling limit? | T = ħΓ/(2k_{B}), set by heating from random spontaneous emission.
 M1#physics-u21-22-q1: Laser cooling beams are tuned: | Slightly below resonance | Exactly on resonance | Far above | To any frequency | Red detuning.
@@ -489,6 +712,12 @@ M2#physics-u21-22-q2: Optical molasses refers to: | Damping of atomic motion by 
 
 ## Magneto-optical trapping
 S: A magneto-optical trap (MOT) combines laser cooling with a magnetic field gradient so the light both cools atoms and pushes them to the centre. It's the standard starting point for cold-atom experiments.
+LV: Year 2 · Application
+O: Explain how a magneto-optical trap combines laser cooling with a field gradient
+O: Explain why the MOT beams need circular polarisation
+O: Describe what follows the MOT in cold-atom experiments
+PRE: Laser cooling
+PRE: Zeeman effect
 H: How it works
 - Six circularly polarised beams in three axes, red-detuned.
 - An anti-Helmholtz coil pair makes a quadrupole field, zero at the centre.
@@ -505,6 +734,11 @@ X: Why does the field gradient need circular polarisation?
 > Zeeman-shifted sublevels absorb σ^{+} or σ^{−} light preferentially
 > Matching each beam's polarisation to the field direction makes the force always point towards the centre
 !: The magnetic field alone doesn't trap atoms in a MOT; it makes the radiation pressure position-dependent.
+T: Magneto-optical trap | Laser cooling plus a magnetic field gradient, so light both cools atoms and pushes them to the centre.
+T: Anti-Helmholtz | A coil pair making a quadrupole field that is zero at the centre.
+SUM: A MOT is the standard starting point for cold-atom experiments.
+SUM: Zeeman shifts make radiation pressure position-dependent, pushing atoms towards the centre.
+SUM: MOTs hold about 10^{6}–10^{10} atoms at around 100 μK.
 Q: What does the magnetic field do in a MOT? | It Zeeman-shifts transitions so radiation pressure pushes atoms towards the trap centre.
 Q: How many atoms does a typical MOT hold? | About a million to ten billion.
 M1#physics-u21-23-q1: A MOT's magnetic field is: | Zero at the centre, increasing linearly | Uniform | Oscillating | Absent | Quadrupole field.
@@ -512,6 +746,12 @@ M2#physics-u21-23-q2: Optical tweezer arrays are used for: | Arranging individua
 
 ## Bose–Einstein condensation in atomic gases
 S: When a dilute gas of bosonic atoms is cooled to nanokelvin temperatures, a large fraction collapses into the lowest quantum state, forming a Bose–Einstein condensate: a macroscopic matter wave. First made in 1995, BECs are laboratories for quantum physics.
+LV: Year 2 · Application
+O: Describe how a BEC is made using evaporative cooling
+O: Explain why evaporative cooling lowers the temperature
+O: Describe properties of BECs, including interference, quantised vortices and atom lasers
+PRE: Magneto-optical trapping
+PRE: Bosons and fermions
 H: Making a BEC
 - Laser cool in a MOT, then load a magnetic or optical trap.
 - **Evaporative cooling**: remove the hottest atoms; the rest rethermalise colder.
@@ -528,6 +768,11 @@ X: Why evaporative cooling works: remove atoms with energy > 4k_{B}T.
 > The removed atoms carry above-average energy
 > After collisions, the remaining atoms have a lower average energy: lower T
 !: A BEC isn't a solid or liquid; it's an extremely dilute gas whose atoms share one quantum state.
+T: Evaporative cooling | Removing the most energetic atoms so the remainder rethermalise at lower temperature.
+T: Feshbach resonances | Used to tune interactions in a BEC from repulsive to attractive.
+SUM: Cooling a dilute gas of bosonic atoms to nanokelvin puts a large fraction in the lowest state, forming a BEC.
+SUM: A BEC is a macroscopic matter wave: two condensates interfere.
+SUM: A BEC is an extremely dilute gas whose atoms share one quantum state, not a solid or liquid.
 Q: What is evaporative cooling? | Removing the most energetic atoms so the remainder rethermalise at lower temperature.
 Q: How was BEC first observed? | As a sharp peak in the atoms' velocity distribution after release from the trap.
 M1#physics-u21-24-q1: BECs are made from: | Bosonic atoms | Fermionic atoms only | Photons only | Electrons | Integer spin.
@@ -535,6 +780,11 @@ M2#physics-u21-24-q2: Two overlapping BECs produce: | Interference fringes | Not
 
 ## Precision spectroscopy
 S: Precision spectroscopy measures atomic and molecular transition frequencies to extraordinary accuracy, testing fundamental physics: QED, the constancy of nature's constants, and the symmetry between matter and antimatter.
+LV: Year 2 · Evaluation
+O: Describe Doppler-free techniques and frequency combs
+O: Explain why counter-propagating two-photon spectroscopy cancels Doppler broadening
+O: Evaluate how precision measurements test fundamental physics
+PRE: Atomic clocks
 H: Techniques
 - **Doppler-free methods**: saturated absorption, two-photon spectroscopy with counter-propagating beams.
 - **Cold atoms and trapped ions**: long interrogation times.
@@ -551,6 +801,11 @@ X: Why does two-photon spectroscopy with counter-propagating beams cancel Dopple
 > An atom moving at v sees one beam shifted by +kv and the other by −kv
 > Absorbing one photon from each, the shifts cancel: total energy 2ħω independent of v
 !: Precision isn't just more digits; it lets tiny effects (QED corrections, possible new forces) become visible.
+T: Frequency combs | Rulers of evenly spaced optical frequencies directly linked to microwave standards.
+T: Ramsey interferometry | Separated oscillatory fields that narrow resonances.
+SUM: Precision spectroscopy measures transition frequencies to extraordinary accuracy.
+SUM: Hydrogen–antihydrogen comparisons test the symmetry between matter and antimatter.
+SUM: Precision measurements are a complementary route to new physics alongside particle colliders.
 Q: How does a frequency comb help precision spectroscopy? | It provides a ruler of evenly spaced optical frequencies linked to a microwave standard.
 Q: What did comparing hydrogen and antihydrogen spectra test? | CPT symmetry between matter and antimatter.
 M1#physics-u21-25-q1: Doppler-free spectroscopy techniques include: | Saturated absorption | Simple absorption at room temperature | X-ray diffraction | Flame tests | Velocity-selective.

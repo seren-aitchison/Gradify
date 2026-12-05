@@ -2,6 +2,7 @@
 // Built by scripts/evidence-maps.mjs from the challenges each interactive declares; correct any mapping by hand here
 // (the script keeps existing entries). Checked by tests/interactives.test.mjs and scripts/check-interactives.cjs.
 export const EVIDENCE = {
+  "cell-scale": { "em": "u15-01", "two": "u15-01", "conv": "u15-01" },
   "cell-explorer": { "both": "u02-04", "ten": "u02-08", "endo": "u02-08" },
   "membrane-explorer": { "all": "u02-18", "fluid": "u02-18", "chol": "u02-18" },
   "flow-gating": { "good": "u14-16", "sloppy": "u14-16", "tight": "u14-16" },
@@ -44,6 +45,7 @@ export const EXPLORATION = {
   "antibody": ["mat"],
   "bacterial-growth": ["log", "res"],
   "cell-explorer": ["both", "ten"],
+  "cell-scale": ["em"],
   "membrane-explorer": ["all", "fluid", "chol"],
   "flow-gating": ["good", "sloppy", "tight"],
   "division": ["mit", "mei", "two"],

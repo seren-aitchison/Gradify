@@ -2,7 +2,7 @@
 // the claims kit/curriculum/coverage.js can back), the changelog, the "Send to Gradify" bookmarklet and the page it
 // opens (send.html), CreateGradify design briefs, InvestorGradify's compound-interest tool, the RSS feed and
 // .well-known/security.txt.
-import { faq, related, esc, ORIGIN, longDate } from "./shell.mjs";
+import { faq, related, esc, ORIGIN, longDate, SUBJECT_FIRST } from "./shell.mjs";
 import { actionCard } from "../../kit/core/action-card.js";
 import { LANDINGS } from "./tools.mjs";
 import { QUALIFICATIONS, COURSES, STATUS, SYSTEMS } from "../../kit/curriculum/coverage.js";
@@ -44,6 +44,7 @@ function examBoards() {
     crumbs: [["Exam boards", "exam-boards/"]],
     body: `<h1>Exam boards and qualifications</h1><p class="answer">Gradify's courses say honestly how closely they match each qualification: <b>verified</b> (checked outcome by outcome against the official specification), <b>mapped</b>, <b>aligned</b> (written with it in mind) or Gradify's own curriculum. None is yet verified against an exam board's specification, so always check your own board's spec, for example with the <a href="/tools/syllabus-checker/">syllabus coverage checker</a>.</p>
     <div data-study-picker><p><a href="/explore.html#/pathways">Find your exact specification by level, subject and exam board</a></p></div>
+    ${SUBJECT_FIRST}
     ${(() => {
       // every body in the specification index, by kind, each with what it publishes and a link to its live page
       const KIND = [["exam-board", "Exam boards"], ["government", "National curricula and subject content"], ["higher-education", "University subject benchmarks"], ["regulator", "Professional regulators"]];

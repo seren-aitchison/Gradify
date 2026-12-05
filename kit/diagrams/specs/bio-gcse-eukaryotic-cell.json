@@ -1,0 +1,35 @@
+{
+ "id": "bio-gcse-eukaryotic-cell",
+ "renderer": "cellmap",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Eukaryotes and prokaryotes",
+ "title": "An animal cell: a eukaryotic cell",
+ "caption": "An animal cell is eukaryotic: a cell membrane surrounds the cytoplasm, and the cell's DNA is kept inside a nucleus. Only the three parts every plant and animal cell shares are drawn; the other parts come in the next lesson.",
+ "alt": "A rounded animal cell with three labels: the cell membrane around the outside, the cytoplasm filling the cell, and the nucleus, a round compartment inside it that holds the DNA.",
+ "description": [
+  "The cell membrane is the thin outer boundary of the cell.",
+  "The cytoplasm fills the inside of the cell.",
+  "The nucleus is a round compartment in the cytoplasm; it holds the cell's genetic material."
+ ],
+ "cell": "animal",
+ "bare": true,
+ "labels": [
+  "plasma membrane",
+  "cytoplasm",
+  "nucleus"
+ ],
+ "names": {
+  "plasma membrane": "cell membrane"
+ },
+ "claims": [
+  {
+   "type": "lacks",
+   "structures": [
+    "cell wall",
+    "chloroplast",
+    "plasmid"
+   ]
+  }
+ ]
+}
