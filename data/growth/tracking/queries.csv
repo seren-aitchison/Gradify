@@ -1,25 +1,25 @@
 id,query,market,workstream,tier,target,page_status
-q001,ai flashcard maker,both,1,head,/ai-flashcard-maker/,planned
-q002,ai flashcard maker free,both,1,long,/ai-flashcard-maker/,planned
-q003,ai flashcard maker no sign up,both,1,long,/ai-flashcard-maker/,planned
-q004,ai flashcard maker free no sign up,both,1,long,/ai-flashcard-maker/,planned
-q005,ai flashcard generator,both,1,mid,/ai-flashcard-maker/,planned
-q006,ai flashcard generator free,both,1,long,/ai-flashcard-maker/,planned
-q007,ai flashcard maker printable,both,1,long,/ai-flashcard-maker/,planned
-q008,ai flashcard maker multiple choice,both,1,long,/ai-flashcard-maker/,planned
-q009,flashcards maker,both,1,head,/ai-flashcard-maker/,planned
-q010,flashcards maker free,both,1,long,/ai-flashcard-maker/,planned
-q011,flashcards generator,both,1,head,/ai-flashcard-maker/,planned
-q012,notes to flashcards,both,1,head,/notes-to-flashcards/,planned
-q013,notes to flashcards ai,both,1,long,/notes-to-flashcards/,planned
-q014,notes to flashcards ai free,both,1,long,/notes-to-flashcards/,planned
-q015,notes to flashcards free,both,1,long,/notes-to-flashcards/,planned
-q016,ai flashcard maker from notes,both,1,long,/notes-to-flashcards/,planned
-q017,how to turn notes into flashcards,both,1,long,/notes-to-flashcards/,planned
-q018,upload notes to make flashcards free,both,1,long,/notes-to-flashcards/,planned
-q019,convert handwritten notes to flashcards,both,1,long,/notes-to-flashcards/,planned
-q020,lecture notes to flashcards,both,1,long,/notes-to-flashcards/,planned
-q021,notes to flashcards converter,both,1,long,/notes-to-flashcards/,planned
+q001,ai flashcard maker,both,1,head,/ai-flashcard-maker/,on hold
+q002,ai flashcard maker free,both,1,long,/ai-flashcard-maker/,on hold
+q003,ai flashcard maker no sign up,both,1,long,/ai-flashcard-maker/,on hold
+q004,ai flashcard maker free no sign up,both,1,long,/ai-flashcard-maker/,on hold
+q005,ai flashcard generator,both,1,mid,/ai-flashcard-maker/,on hold
+q006,ai flashcard generator free,both,1,long,/ai-flashcard-maker/,on hold
+q007,ai flashcard maker printable,both,1,long,/ai-flashcard-maker/,on hold
+q008,ai flashcard maker multiple choice,both,1,long,/ai-flashcard-maker/,on hold
+q009,flashcards maker,both,1,head,/ai-flashcard-maker/,on hold
+q010,flashcards maker free,both,1,long,/ai-flashcard-maker/,on hold
+q011,flashcards generator,both,1,head,/ai-flashcard-maker/,on hold
+q012,notes to flashcards,both,1,head,/notes-to-flashcards/,existing
+q013,notes to flashcards ai,both,1,long,/notes-to-flashcards/,existing
+q014,notes to flashcards ai free,both,1,long,/notes-to-flashcards/,existing
+q015,notes to flashcards free,both,1,long,/notes-to-flashcards/,existing
+q016,ai flashcard maker from notes,both,1,long,/notes-to-flashcards/,existing
+q017,how to turn notes into flashcards,both,1,long,/notes-to-flashcards/,existing
+q018,upload notes to make flashcards free,both,1,long,/notes-to-flashcards/,existing
+q019,convert handwritten notes to flashcards,both,1,long,/notes-to-flashcards/,existing
+q020,lecture notes to flashcards,both,1,long,/notes-to-flashcards/,existing
+q021,notes to flashcards converter,both,1,long,/notes-to-flashcards/,existing
 q022,pdf to flashcards,both,1,head,/pdf-to-flashcards/,existing
 q023,pdf to flashcards free,both,1,long,/pdf-to-flashcards/,existing
 q024,pdf to flashcards free no sign up,both,1,long,/pdf-to-flashcards/,existing
@@ -28,20 +28,20 @@ q026,ai flashcard maker from pdf,both,1,long,/pdf-to-flashcards/,existing
 q027,how to make flashcards from pdf,both,1,long,/pdf-to-flashcards/,existing
 q028,upload pdf to make flashcards,both,1,long,/pdf-to-flashcards/,existing
 q029,pdf to flashcards printable,both,1,long,/pdf-to-flashcards/,existing
-q030,ai flashcard maker from powerpoint,both,1,long,/powerpoint-to-flashcards/,planned
-q031,powerpoint to flashcards,both,1,mid,/powerpoint-to-flashcards/,planned
-q032,study guide maker from powerpoint,both,1,long,/powerpoint-to-flashcards/,planned
+q030,ai flashcard maker from powerpoint,both,1,long,/powerpoint-to-flashcards/,existing
+q031,powerpoint to flashcards,both,1,mid,/powerpoint-to-flashcards/,existing
+q032,study guide maker from powerpoint,both,1,long,/powerpoint-to-flashcards/,existing
 q033,ai flashcard maker from youtube video,both,1,long,/youtube-to-flashcards/,existing
 q034,ai flashcards from youtube video,both,1,long,/youtube-to-flashcards/,existing
 q035,youtube to flashcards,both,1,mid,/youtube-to-flashcards/,existing
-q036,study guide maker,both,1,head,/study-guide-maker/,planned
-q037,study guide maker free,both,1,long,/study-guide-maker/,planned
-q038,study guide maker ai,both,1,long,/study-guide-maker/,planned
-q039,ai study guide maker no sign up,both,1,long,/study-guide-maker/,planned
-q040,study guide maker from pdf,both,1,long,/study-guide-maker/,planned
-q041,study guide maker from notes,both,1,long,/study-guide-maker/,planned
-q042,how to make study guides,both,1,long,/study-guide-maker/,planned
-q043,ai study guide maker free,both,1,long,/study-guide-maker/,planned
+q036,study guide maker,both,1,head,/study-guide-maker/,existing
+q037,study guide maker free,both,1,long,/study-guide-maker/,existing
+q038,study guide maker ai,both,1,long,/study-guide-maker/,existing
+q039,ai study guide maker no sign up,both,1,long,/study-guide-maker/,existing
+q040,study guide maker from pdf,both,1,long,/study-guide-maker/,existing
+q041,study guide maker from notes,both,1,long,/study-guide-maker/,existing
+q042,how to make study guides,both,1,long,/study-guide-maker/,existing
+q043,ai study guide maker free,both,1,long,/study-guide-maker/,existing
 q044,mind map maker,both,1,head,/lecture-notes-to-mind-map/,existing
 q045,mind map maker free,both,1,long,/lecture-notes-to-mind-map/,existing
 q046,mind map maker free no sign up,both,1,long,/lecture-notes-to-mind-map/,existing

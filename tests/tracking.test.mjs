@@ -12,8 +12,8 @@ test("the tracking list: about 200 unique searches, each tagged and aimed at a p
     assert.equal(q.query, q.query.toLowerCase().trim(), q.query);
     assert.ok(["UK", "US", "both"].includes(q.market), q.query);
     assert.ok(["head", "mid", "long", "brand"].includes(q.tier), q.query);
-    assert.ok(["existing", "planned", "not started"].includes(q.page_status), q.query);
-    if (q.page_status !== "not started") assert.match(q.target, /^\/([a-z0-9-]+\/)*$/, q.query);
+    assert.ok(["existing", "planned", "not started", "on hold"].includes(q.page_status), q.query);
+    if (!["not started"].includes(q.page_status)) assert.match(q.target, /^\/([a-z0-9-]+\/)*$/, q.query);
   }
   // most of the list is the four locked workstreams; later ones are watch-only baselines
   assert.ok(Q.filter((q) => LOCKED.includes(q.workstream)).length / Q.length > 0.8);
