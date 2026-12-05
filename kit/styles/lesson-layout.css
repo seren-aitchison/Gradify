@@ -6,7 +6,7 @@
   --ll-c: var(--ap-c, var(--lp-c, #4641ff));
   --ll-c-ink: color-mix(in oklab, var(--ll-c) 62%, var(--fg));
   --ll-panel: #f2f2f4;
-  --ll-r: 12px; --ll-r-sm: 8px; --ll-pad: clamp(16px, 2vw, 22px);
+  --ll-r: 12px; --ll-r-sm: 12px; --ll-pad: clamp(16px, 2vw, 22px);
   --ll-1: #5e5ce6; --ll-2: #ff9500; --ll-3: #248a3d; --ll-4: #ff2d55; --ll-5: #007aff; --ll-6: #af52de; --ll-7: #c93400; --ll-8: #0a8f8f;
 }
 :root[data-theme="dark"] .ll-sec { --ll-panel: #161618; --ll-3: #30b350; }
@@ -65,7 +65,7 @@
 .ll-cards > li::before { content: none !important; }
 .ll-cards > li > b { font-size: 16px; font-weight: 650; letter-spacing: -.01em; color: var(--fg); }
 .ll-cards > li > span:not(.ll-ic) { font-size: 14.5px; line-height: 1.5; color: rgba(var(--ink-rgb), .82); }
-.ll-ic { width: 36px; height: 36px; border-radius: 9px; display: grid; place-items: center; margin-bottom: 6px; font-size: 16px; font-weight: 750; color: #fff; background: var(--ll-1); }
+.ll-ic { width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 6px; font-size: 16px; font-weight: 750; color: #fff; background: var(--ll-1); }
 .ll-cards > li:nth-child(8n+2) .ll-ic { background: var(--ll-4); }
 .ll-cards > li:nth-child(8n+3) .ll-ic { background: var(--ll-2); }
 .ll-cards > li:nth-child(8n+4) .ll-ic { background: var(--ll-3); }
@@ -79,7 +79,7 @@
 @media (max-width: 640px) {
   .ll-cards { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
   .ll-cards > li { padding: 12px !important; gap: 4px; }
-  .ll-ic { width: 28px; height: 28px; border-radius: 8px; font-size: 14px; margin-bottom: 4px; }
+  .ll-ic { width: 28px; height: 28px; border-radius: 12px; font-size: 14px; margin-bottom: 4px; }
   .ll-cards > li > b { font-size: 15px; }
   .ll-cards > li > span:not(.ll-ic) { font-size: 13.5px; }
 }
@@ -117,7 +117,7 @@ details[open] > summary .ll-chev::before { transform: translate(-50%, -30%) rota
 /* --- files --- */
 .ll-filelist { list-style: none; margin: 0; padding: 0 8px 8px; display: grid; gap: 0; }
 .ll-filelist li { display: flex; align-items: center; gap: 12px; padding: 10px 8px; border-top: 1px solid rgba(var(--ink-rgb), .12); }
-.ll-ftype { flex: none; width: 40px; height: 40px; border-radius: 9px; display: grid; place-items: center; font-size: 11px; font-weight: 800; letter-spacing: .02em; color: #fff; background: #5e5ce6; }
+.ll-ftype { flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; font-size: 11px; font-weight: 800; letter-spacing: .02em; color: #fff; background: #5e5ce6; }
 .ll-filelist li:nth-child(4n+2) .ll-ftype { background: #248a3d; }
 .ll-filelist li:nth-child(4n+3) .ll-ftype { background: #c93400; }
 .ll-filelist li:nth-child(4n) .ll-ftype { background: #1d1d1f; }

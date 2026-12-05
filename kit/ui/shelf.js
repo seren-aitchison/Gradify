@@ -13,17 +13,17 @@ const CSS = `
   background: linear-gradient(135deg, color-mix(in srgb, var(--c) 92%, #fff 8%), color-mix(in srgb, var(--c) 62%, #000 38%));
   box-shadow: 0 1px 0 rgba(255,255,255,.35) inset, 0 -1px 0 rgba(0,0,0,.25) inset, 0 22px 40px -22px color-mix(in srgb, var(--c) 80%, #000); }
 /* the spine's thickness: a lit top face and a shaded bottom face, which show as it tilts */
-.gx-spine::before, .gx-spine::after { content: ""; position: absolute; left: 10px; right: 10px; height: 26px; border-radius: 10px; pointer-events: none; }
+.gx-spine::before, .gx-spine::after { content: ""; position: absolute; left: 10px; right: 10px; height: 26px; border-radius: 12px; pointer-events: none; }
 .gx-spine::before { bottom: 100%; transform-origin: 50% 100%; transform: rotateX(90deg); background: linear-gradient(color-mix(in srgb, var(--c) 40%, #fff), color-mix(in srgb, var(--c) 75%, #fff)); }
 .gx-spine::after { top: 100%; transform-origin: 50% 0; transform: rotateX(-90deg); background: color-mix(in srgb, var(--c) 45%, #000); }
 /* the label strip, like a tape's: ruled lines, the course name, progress and the next step */
-.gx-sp-face { position: absolute; inset: 12px 64px 12px 12px; display: grid; grid-template-rows: auto 1fr auto; gap: 4px; padding: 10px 14px; border-radius: 10px;
+.gx-sp-face { position: absolute; inset: 12px 64px 12px 12px; display: grid; grid-template-rows: auto 1fr auto; gap: 4px; padding: 10px 14px; border-radius: 12px;
   background: repeating-linear-gradient(180deg, transparent 0 21px, rgba(13,13,24,.05) 21px 22px), #fbfbfd; color: #0d0d18; overflow: hidden; }
 .gx-sp-face small { font: 600 10px var(--mono, monospace); letter-spacing: .12em; text-transform: uppercase; color: color-mix(in srgb, var(--c) 70%, #0d0d18); }
 .gx-sp-face b { font-size: 17px; letter-spacing: -.01em; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .gx-sp-foot { display: flex; align-items: center; gap: 10px; font-size: 12px; color: #3a3a4a; min-width: 0; }
 .gx-sp-foot span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.gx-sp-bar { flex: none; width: 64px; height: 5px; border-radius: 9px; background: rgba(13,13,24,.12); overflow: hidden; }
+.gx-sp-bar { flex: none; width: 64px; height: 5px; border-radius: 12px; background: rgba(13,13,24,.12); overflow: hidden; }
 .gx-sp-bar i { display: block; height: 100%; background: var(--c); border-radius: inherit; }
 .gx-sp-play { position: absolute; right: 14px; top: 50%; translate: 0 -50%; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%;
   background: rgba(255,255,255,.95); color: #0d0d18; box-shadow: 0 6px 16px -6px rgba(0,0,0,.6); }

@@ -39,7 +39,7 @@ export function pickerOptions(g, { level, subject = null }) {
 }
 
 const CSS = `
-.sp{border:1.5px solid var(--line-strong,var(--line,#ddd));border-radius:20px;padding:18px;background:rgba(var(--surface-rgb,255,255,255),.92);text-align:left;margin:0 0 20px}
+.sp{border:1.5px solid var(--line-strong,var(--line,#ddd));border-radius:12px;padding:18px;background:rgba(var(--surface-rgb,255,255,255),.92);text-align:left;margin:0 0 20px}
 .sp h2{margin:0 0 4px;font-size:clamp(20px,4.6vw,26px);letter-spacing:-.01em}
 .sp>p{margin:0 0 12px;color:var(--mute,#666);font-size:15px}
 .sp-mine{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
@@ -48,7 +48,7 @@ const CSS = `
 .sp-crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px;font-size:14px;color:var(--mute,#666)}
 .sp-crumbs button{border:0;background:none;padding:6px 2px;color:var(--fg,#111);text-decoration:underline;cursor:pointer;font:inherit}
 .sp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:8px}
-.sp-opt{display:grid;gap:2px;text-align:left;min-height:52px;padding:10px 14px;border-radius:14px;border:1.5px solid var(--line,#ddd);background:rgba(var(--ink-rgb,0,0,0),.025);color:var(--fg,#111);cursor:pointer;font:inherit;text-decoration:none}
+.sp-opt{display:grid;gap:2px;text-align:left;min-height:52px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line,#ddd);background:rgba(var(--ink-rgb,0,0,0),.025);color:var(--fg,#111);cursor:pointer;font:inherit;text-decoration:none}
 .sp-opt:hover,.sp-opt:focus-visible{border-color:var(--a,#4641ff);outline:none}
 .sp-opt:focus-visible{box-shadow:0 0 0 3px rgba(70,65,255,.35)}
 .sp-opt b{font-size:15px}.sp-opt small{color:var(--mute,#666);font-size:13px}
