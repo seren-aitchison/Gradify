@@ -417,3 +417,38 @@ export function courseMastery(courses = [], events = [], { now = Date.now() } = 
 }
 /** the colours of a mastery card's rows, in turn */
 export const ROW_HUES = ["cobalt", "emerald", "amber", "plum", "teal", "coral", "rose", "indigo"];
+
+// ---------- a sample year, to see what a full year looks like ----------
+// Made up, and always the same for the same day: a student who studies most weekdays, works hardest in exam season
+// (May and June), eases off in August, sleeps, drinks water, works out some days and has a period about every four
+// weeks. It is never stored: the year view draws it instead of the learner's own data while the preview is on, says
+// so on the page and on every card, and nothing here ever reaches their logs, the feed or a sync.
+function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+/** { logs, events } from 1 January to today: logs as the learner's would be, events as engine.js eventsOf gives them */
+export function sampleYear({ now = Date.now(), seed = 2026 } = {}) {
+  const year = new Date(now).getFullYear(), r = rng(seed + year), pick = (xs) => xs[Math.floor(r() * xs.length)];
+  const logs = { hours: {}, mood: {}, sleep: {}, water: {}, workout: {}, period: {}, phonefree: {} }, events = [];
+  const today = dayKey(now), firstPeriod = 6 + Math.floor(r() * 10);
+  for (let t = new Date(year, 0, 1, 12).getTime(); dayKey(t) <= today; t += DAY) {
+    const d = dayKey(t), dt = new Date(t), m = dt.getMonth(), weekend = dt.getDay() === 0 || dt.getDay() === 6;
+    const season = m === 4 || m === 5 ? 1.25 : m === 7 ? 0.45 : m === 11 ? 0.8 : 1;
+    const studied = r() < Math.min(.97, (weekend ? .5 : .78) * season);
+    if (studied) {
+      logs.hours[d] = Math.min(8, Math.max(.5, Math.round((pick([1, 2, 2, 3, 3, 4, 5, 6]) * season) * 2) / 2));
+      if (r() < .85) {
+        const at = (h) => new Date(dt.getFullYear(), m, dt.getDate(), h, Math.floor(r() * 60)).getTime();
+        for (let i = 0, n = 1 + Math.floor(r() * 3); i < n; i++) events.push({ t: at(16 + i), xp: 10, k: "lesson", id: null, course: null });
+        for (let i = 0, n = Math.floor(r() * 28); i < n; i++) events.push({ t: at(19), xp: 1, k: "review", id: null, course: null });
+        for (let i = 0, n = Math.floor(r() * 14); i < n; i++) events.push({ t: at(20), xp: 2, k: "check", id: null, course: null });
+      }
+      if (r() < .5) logs.phonefree[d] = 1;
+    }
+    if (r() < .74) logs.mood[d] = Math.max(1, Math.min(5, Math.round((studied ? 3.4 : 3) + (r() - .5) * 2.6)));
+    if (r() < .66) logs.sleep[d] = pick([6, 7, 7, 8, 8, 8, 9]) - (season > 1 && r() < .3 ? 1 : 0);
+    if (r() < .7) logs.water[d] = pick([4, 4, 6, 6, 8]);
+    if (r() < (weekend ? .5 : .38)) logs.workout[d] = 1;
+    const cycle = (Math.round((t - new Date(year, 0, firstPeriod, 12).getTime()) / DAY) % 28 + 28) % 28;
+    if (cycle < 5) logs.period[d] = [2, 3, 2, 1, 1][cycle];
+  }
+  return { logs, events };
+}
