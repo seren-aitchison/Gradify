@@ -22,7 +22,8 @@ const root = new URL("../../", import.meta.url);
 const src = (await import(new URL(`kit/courses/${course}/notes/${unit}.js`, root))).default;
 const lessons = parseNotes(src);
 const ids = (await import(new URL(`kit/courses/${course}/ids.js`, root)).catch(() => ({}))).IDS || {};
-const idOf = Object.fromEntries(Object.entries(ids).map(([id, t]) => [t, id]));
+// titles can repeat across units (Physics has two "Dimensional analysis" lessons), so look only in this unit
+const idOf = Object.fromEntries(Object.entries(ids).filter(([id]) => id.startsWith(`${unit}-`)).map(([id, t]) => [t, id]));
 const taken = new Set([...src.matchAll(/#([a-z0-9-]+)[@:]/g)].map((m) => m[1]));
 
 export function checkQuestion(Q, L, { id = "", lessonId = "" } = {}) {
