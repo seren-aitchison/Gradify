@@ -1840,7 +1840,9 @@ export function mountCourse(root, cfg) {
     const mins = Math.max(2, Math.round(lessonText(N).split(/\s+/).length / 200 + (N.items?.length || 0) * 0.75));
     const nextL = u.lessons[l.i + 1] && byId[u.lessons[l.i + 1].id];
     const href = (k) => `#/step/${id}/${k}`;
-    const qBlock = (qs, opts = {}) => qs.map((q, k) => `<div class="ls-q" data-qn="${q.n}">${qHtml(N.items[q.n], { confidence: true, ...opts })}</div>`).join("");
+    // "How sure are you?" only on the final check, where it counts: on the warm-up and the checks inside each concept
+    // it was one more thing to tick on every question
+    const qBlock = (qs, opts = {}) => qs.map((q, k) => `<div class="ls-q" data-qn="${q.n}">${qHtml(N.items[q.n], { confidence: false, ...opts })}</div>`).join("");
     const objList = (os) => os.map((o) => `<li><span class="ls-ob">${o}</span>${inline(N.objectives[o - 1] || "")}</li>`).join("");
     let body = "", needsAnswer = 0, primary = n < steps.length - 1 ? "Continue" : "";
     if (s.kind === "orient") {
@@ -1885,7 +1887,7 @@ export function mountCourse(root, cfg) {
         <div class="ls-tools">${S.done[id] ? "" : `<button type="button" class="btn btn-light lg" data-done>Complete lesson · +${XP.lesson} XP</button>`}${nextL ? `<a class="btn btn-ghost lg" href="${href(0).replace(id, nextL.id)}">Next lesson: ${esc(nextL.title)}</a>` : ""}<a class="ls-tool" href="#/lesson/${id}?notes" data-lview="notes">${ic("notes")} Read as notes</a></div>`;
       primary = "";
     }
-    main.innerHTML = `<article class="ls" style="--a:${t.from};--b:${t.to}">
+    main.innerHTML = `<article class="ls" data-step="${esc(s.kind || "next")}" style="--a:${t.from};--b:${t.to}">
       <header class="ls-bar"><a class="ls-back" href="${n ? href(n - 1) : `#/learn/${u.id}`}" aria-label="${n ? "Previous step" : `Back to ${esc(u.title)}`}">${ic("left")}</a>
         <ol class="ls-prog" aria-label="Step ${n + 1} of ${steps.length}">${steps.map((x, k) => `<li class="${k < n ? "done" : k === n ? "here" : ""}"><a href="${href(k)}" tabindex="${k <= (S.step[id] || 0) ? 0 : -1}" aria-label="Step ${k + 1}${k === n ? " (current)" : ""}"></a></li>`).join("")}</ol>
         <a class="ls-close" href="#/lesson/${id}?notes" data-lview="notes" aria-label="Leave step-by-step and read as notes" title="Read as notes">${ic("notes")}</a></header>

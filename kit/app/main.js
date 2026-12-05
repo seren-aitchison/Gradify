@@ -437,6 +437,16 @@ function wireSavePanel(root) {
   });
   $("#save-google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
 }
+// the same save prompt on any other screen that has made something worth keeping (the Tools results: a video's notes,
+// a converted mind map), counted the same way. Only for someone signed out, where accounts are switched on. → shown?
+function mountSavePrompt(slot, where, title, line) {
+  if (!slot || store?.mode === "cloud" || !cloudConfigured()) return false;
+  document.querySelectorAll("#save-panel").forEach((x) => x.remove());   // one at a time: its ids are fixed
+  slot.innerHTML = savePanel(esc(title), esc(line));
+  wireSavePanel(slot);   // the slot it was drawn in (step 15: a panel wires only its own elements)
+  watchSavePrompt(slot.querySelector("#save-panel"), where);   // counted once it's on screen (kit/core/save-prompt.js)
+  return true;
+}
 // once signed in: an easy way to bring a study group along (tagged, so invites show up in first_touch)
 function sharePanel() {
   return `<article class="panel glass share-panel"><div><h3>Revising with friends?</h3><p class="sub">Send them Gradify. They can turn their own notes into checked flashcards in about a minute, free.</p></div>
@@ -1159,7 +1169,7 @@ routes.library = renderNotes;
 routes.notes = async (arg, more, view) => (await import("../notes/kb/view.js")).renderNotesKb(view, { store, toast, site: profile.site || SITE || "Gradify", profile });
 routes.jot = (arg, more, view) => renderJot(view, arg, { toast });
 // Tools (kit/tools): the lesson search, mind map creator, flashcard creator and notes converter, loaded when opened
-routes.tools = async (arg, more, view) => (await import("../tools/tools.js")).renderTools(view, { store, toast, site: profile.site || "Gradify", pricing: PRICING });
+routes.tools = async (arg, more, view) => (await import("../tools/tools.js")).renderTools(view, { store, toast, site: profile.site || "Gradify", pricing: PRICING, savePrompt: mountSavePrompt });
 
 // ---------- Revision session ----------
 // Answering a card: first say how sure you are (that's evidence too: confident wrong answers point

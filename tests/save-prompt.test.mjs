@@ -73,3 +73,19 @@ test("wired in: the deck's save panel is watched, sign_up credits the prompt, th
   const store = readFileSync(new URL("../kit/data/store.js", import.meta.url), "utf8");
   assert.match(store, /if \(fresh\) savePromptSignup\(\)/);
 });
+
+test("wired in: the Tools results that landing pages lead to show the same save prompt, each counted under its own name", () => {
+  const main = readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8");
+  // one helper, signed out only, the same panel and the same counting as the deck
+  assert.match(main, /function mountSavePrompt\(slot, where, title, line\) \{\n\s+if \(!slot \|\| store\?\.mode === "cloud" \|\| !cloudConfigured\(\)\) return false;/);
+  assert.match(main, /watchSavePrompt\((\$|slot\.querySelector)\("#save-panel"\), where\)/);   // the panel in the slot it was drawn in
+  assert.match(main, /renderTools\(view, \{[^}]*savePrompt: mountSavePrompt/);
+  for (const [f, where] of [["youtube.js", "youtube"], ["converter.js", "convert"]]) {
+    const src = readFileSync(new URL(`../kit/tools/${f}`, import.meta.url), "utf8");
+    assert.match(src, new RegExp(`ctx\\.savePrompt\\?\\.\\(out\\.querySelector\\("\\.tl-save"\\), "${where}"`), f);
+    assert.match(src, /<div class="tl-save"><\/div>/, `${f} has a place for the prompt`);
+  }
+  // and the landing pages really lead there
+  assert.match(readFileSync(new URL("../youtube-to-flashcards/index.html", import.meta.url), "utf8"), /href="\/app\.html#\/tools\/youtube"/);
+  assert.match(readFileSync(new URL("../lecture-notes-to-mind-map/index.html", import.meta.url), "utf8"), /href="\/app\.html#\/tools\/convert"/);
+});
