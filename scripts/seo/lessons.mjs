@@ -114,7 +114,7 @@ export async function lessonPages() {
           path, noindex: words < MIN_WORDS, updated: L.sources.map((s) => s.date).filter((d) => /^\d{4}-\d{2}(-\d{2})?$/.test(d)).sort().at(-1) || null, updatedLabel: "Sources last checked",
           title: lessonTitle(meta.title, api, counts),
           description: lessonDesc(meta.title, lead, slug, api, counts),
-          crumbs: [["Topics", "topics/"], [api.name, `topics/${slug}/`], [unit.title, `topics/${slug}/${uid}/`], [meta.title, `lessons/${slug}/${meta.id}/`]],
+          crumbs: [["Subjects", "subjects/"], [api.name, `topics/${slug}/`], [unit.title, `topics/${slug}/${uid}/`], [meta.title, `lessons/${slug}/${meta.id}/`]],
           schema: [{ "@type": "LearningResource", name: meta.title, description: lead, learningResourceType: "Lesson", keywords: [...new Set([meta.title, ...L.terms.map(([t]) => plain(t)), ...counts.cases].filter(Boolean))].join(", ") || undefined, educationalLevel: L.level || undefined, inLanguage: "en-GB", isAccessibleForFree: true, teaches: L.objectives.map(plain), url: `https://getgradify.com/lessons/${slug}/${meta.id}/`, isPartOf: { "@type": "Course", name: api.name, url: `https://getgradify.com${c.page}` }, provider: { "@id": "https://getgradify.com/#org" } }],
           body: `<article class="lesson-page">
     <p class="lesson-kicker">${esc(api.name)} revision notes · ${esc(U)} ${unit.n}: ${esc(unit.title)}${meta.module ? ` · ${esc(meta.module)}` : ""}${L.level ? ` · ${esc(L.level)}` : ""}</p>

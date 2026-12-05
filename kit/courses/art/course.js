@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "ArtGradify", slug: "art", name: "Art and Design", app: "../app.html", page: "/artgradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a university fine art or art history lecturer",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#f055dd", spectrum: "linear-gradient(90deg, #f055dd, #22d3ee)" },
   notice: "<b>Study material, not a qualification or an assessment.</b> ArtGradify teaches art, design and art history for study. The lessons were drafted with AI assistance and haven't yet been reviewed by subject experts, so they may contain errors; check important points against your exam board's specification, your teacher and museum sources. Works of art are described in words rather than reproduced: look at them in person or on the holding museum's website. Nothing here is a mark or a prediction of a grade, and the copyright lessons explain general principles, not legal advice: for a real question about your rights, ask a qualified adviser.",

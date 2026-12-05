@@ -42,7 +42,7 @@
     .offer-banner > div { border-radius: 12px; background: #0b0b0e; padding: 20px 22px; display: grid; gap: 6px; }
     .offer-banner .k { font: 600 12px var(--sans); letter-spacing: 1.5px; text-transform: uppercase; color: #ffc002; }
     .offer-banner h2 { margin: 0; font-size: 22px; } .offer-banner p { margin: 0; color: var(--mute); line-height: 1.5; }
-    .offer-banner code { font: 700 15px var(--mono, monospace); letter-spacing: 2px; color: #fff; border: 1px dashed #f055dd; border-radius: 8px; padding: 2px 8px; }
+    .offer-banner code { font: 700 15px var(--mono, monospace); letter-spacing: 2px; color: #fff; border: 1px dashed #f055dd; border-radius: 12px; padding: 2px 8px; }
 
     .plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; max-width: 1180px; margin: 0 auto; align-items: start; }
     .plan.plus { border: 1px solid transparent; background: linear-gradient(var(--panel-strong), var(--panel-strong)) padding-box, var(--spectrum) border-box; box-shadow: 0 30px 80px -40px rgba(240, 85, 221, .55); }
@@ -89,7 +89,7 @@
     .faq details::before, .faq details::after { display: none !important; }
     .faq summary { cursor: pointer; font-weight: 600; line-height: 1.4; padding: 11px 0; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--g-ink); }
     .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: ""; flex: none; width: 26px; height: 26px; border-radius: 9px; background: color-mix(in srgb, var(--g-accent) 14%, transparent); transition: transform .32s cubic-bezier(.32, .72, 0, 1);
+    .faq summary::after { content: ""; flex: none; width: 26px; height: 26px; border-radius: 12px; background: color-mix(in srgb, var(--g-accent) 14%, transparent); transition: transform .32s cubic-bezier(.32, .72, 0, 1);
       background-image: linear-gradient(var(--g-accent), var(--g-accent)); background-size: 100% 100%;
       -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='9' fill='%23000' fill-opacity='.14'/%3E%3Cpath d='M8 11l5 5 5-5' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 26px no-repeat;
               mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='9' fill='%23000' fill-opacity='.14'/%3E%3Cpath d='M8 11l5 5 5-5' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 26px no-repeat; }

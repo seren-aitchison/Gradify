@@ -1,0 +1,22 @@
+{
+ "id": "bio-gcse-plant-cell",
+ "renderer": "cellmap",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Animal and plant cells",
+ "title": "The parts of a plant cell",
+ "caption": "A typical plant cell: the five parts an animal cell has, plus a cellulose cell wall, chloroplasts and a permanent vacuole filled with cell sap. Not to scale.",
+ "alt": "A box-shaped plant cell with eight labels: a thick cell wall on the outside, the cell membrane just inside it, cytoplasm, a nucleus, a mitochondrion, ribosomes as small dots, green chloroplasts, and a large permanent vacuole in the middle.",
+ "description": [
+  "The cell wall is a thick layer outside the cell membrane.",
+  "The cell membrane lies just inside the wall.",
+  "A large permanent vacuole fills the middle of the cell.",
+  "The nucleus, mitochondrion, ribosomes and chloroplasts sit in the cytoplasm around the vacuole.",
+  "Chloroplasts are green oval shapes with stacks of membranes inside."
+ ],
+ "cell": "plant",
+ "bare": true,
+ "labels": ["cell wall", "plasma membrane", "cytoplasm", "nucleus", "mitochondrion", "80S ribosomes", "chloroplast", "vacuole"],
+ "names": { "plasma membrane": "cell membrane", "80S ribosomes": "ribosomes", "vacuole": "permanent vacuole" },
+ "claims": [{ "type": "lacks", "structures": ["plasmid", "nucleoid", "centrioles"] }]
+}

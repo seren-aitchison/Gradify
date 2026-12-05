@@ -1,0 +1,40 @@
+{
+ "id": "bio-gcse-muscle-cell",
+ "renderer": "section",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cell specialisation",
+ "title": "A muscle cell",
+ "caption": "A muscle cell is long, and contains protein filaments that slide over each other to contract it, and many mitochondria to release the energy contraction needs. Not to scale.",
+ "alt": "A long, rounded muscle cell with lines of protein filaments running along its length, many small mitochondria between them and two nuclei near the edge.",
+ "description": [
+  "The cell is long and thin.",
+  "Protein filaments run along its length; they slide over each other to make the cell shorter.",
+  "Many mitochondria lie among the filaments.",
+  "The cell has nuclei near its edge."
+ ],
+ "template": "muscle",
+ "labels": [
+  "cell membrane",
+  "protein filaments",
+  "mitochondria",
+  "nucleus"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "manyMito",
+   "text": "there are many mitochondria"
+  },
+  {
+   "type": "fact",
+   "id": "filamentsLengthwise",
+   "text": "the protein filaments run along the length of the cell"
+  },
+  {
+   "type": "fact",
+   "id": "long",
+   "text": "the cell is long and thin"
+  }
+ ]
+}

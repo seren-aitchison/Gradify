@@ -353,7 +353,8 @@ function pedigreeChecks(spec) {
 // ======================================================================== cellmap
 // spec: cell: "prokaryote" | "animal" | "plant" | "fungus", labels: [structure names drawn and labelled],
 //   claims: [{type: "lacks", structures: [..]}], names: { structure: "text shown" } (optional: the words a level uses,
-//   e.g. "DNA loop" for the nucleoid at GCSE; checks still use the structure names)
+//   e.g. "DNA loop" for the nucleoid at GCSE; checks still use the structure names), bare: true (optional, prokaryote, animal
+//   and plant cells: draw only the labelled structures, so a GCSE diagram shows nothing the lesson doesn't name)
 export const STRUCTURES = {
   prokaryote: ["cell wall", "plasma membrane", "cytoplasm", "nucleoid", "plasmid", "70S ribosomes", "capsule", "flagellum", "pili"],
   animal: ["plasma membrane", "cytoplasm", "nucleus", "nucleolus", "nuclear envelope", "mitochondrion", "rough ER", "smooth ER", "Golgi apparatus", "lysosome", "80S ribosomes", "centrioles", "vesicle"],
@@ -368,7 +369,7 @@ const TEMPLATE = {
   plant: { "cell wall": [24, 56], "plasma membrane": [34, 112], cytoplasm: [90, 222], nucleus: [82, 64], nucleolus: [96, 78], mitochondrion: [340, 214], chloroplast: [356, 70], vacuole: [230, 130], tonoplast: [130, 128], "rough ER": [70, 160], "Golgi apparatus": [372, 150], "80S ribosomes": [300, 228], plasmodesmata: [210, 22] },
   fungus: { "cell wall": [35, 71], "plasma membrane": [36, 110], cytoplasm: [110, 150], nucleus: [106, 118], mitochondrion: [180, 158], vacuole: [300, 130], "rough ER": [230, 152], "Golgi apparatus": [240, 106], "80S ribosomes": [180, 104], septum: [380, 96] },
 };
-function cellBody(kind, s = "") {
+function cellBody(kind, on = () => true, s = "") {
   const g = (d, o = {}) => `<path d="${d}" fill="${o.fill || "none"}" fill-opacity="${o.op ?? 1}" stroke="${o.stroke || C.ink}" stroke-width="${o.w || 2}" stroke-linejoin="round"/>`;
   const circ = (x, y, r, o = {}) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${o.fill || "none"}" fill-opacity="${o.op ?? 1}" stroke="${o.stroke || C.ink}" stroke-width="${o.w || 1.6}"/>`;
   const ell = (x, y, rx, ry, o = {}) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${o.fill || "none"}" fill-opacity="${o.op ?? 1}" stroke="${o.stroke || C.ink}" stroke-width="${o.w || 1.6}"/>`;
@@ -377,31 +378,38 @@ function cellBody(kind, s = "") {
   const golgi = (x, y) => [0, 1, 2, 3].map((k) => g(`M${x - 26 + k * 2} ${y - 10 + k * 7} q26 -8 52 0`, { stroke: C.a5, w: 2.6 })).join("") + circ(x + 32, y - 4, 4, { stroke: C.a5 }) + circ(x + 34, y + 16, 4, { stroke: C.a5 });
   const rer = (x, y) => [0, 1, 2].map((k) => g(`M${x - 30} ${y - 12 + k * 10} q15 -7 30 0 q15 7 30 0`, { stroke: C.a1, w: 1.6 })).join("") + dots([[x - 24, y - 16], [x - 6, y - 14], [x + 14, y - 8], [x - 20, y - 4], [x + 4, y + 4], [x + 22, y + 10]]);
   if (kind === "prokaryote") {
-    s += `<rect x="96" y="58" width="260" height="140" rx="70" fill="${C.a4}" fill-opacity=".08" stroke="${C.a4}" stroke-width="10" stroke-opacity=".35"/>`;
+    if (on("capsule")) s += `<rect x="96" y="58" width="260" height="140" rx="70" fill="${C.a4}" fill-opacity=".08" stroke="${C.a4}" stroke-width="10" stroke-opacity=".35"/>`;
     s += `<rect x="108" y="70" width="236" height="116" rx="58" fill="none" stroke="${C.ink}" stroke-width="3"/>`;
     s += `<rect x="116" y="78" width="220" height="100" rx="50" fill="${C.panel}" stroke="${C.ink}" stroke-width="1.4"/>`;
-    s += g("M175 120 c10 -25 30 10 45 -8 c15 -18 30 16 18 25 c-12 9 -40 -10 -55 8 c-10 12 -18 -10 -8 -25", { stroke: C.a2, w: 2.2 });
-    s += circ(290, 150, 9, { stroke: C.a2, w: 2 }) + circ(268, 104, 6, { stroke: C.a2, w: 2 });
-    s += dots([[150, 150], [160, 160], [172, 152], [230, 160], [242, 150], [300, 118], [312, 128], [258, 98], [140, 112]]);
-    s += g("M356 128 c14 -10 22 10 34 0 c10 -8 16 8 26 2", { w: 2 });
-    for (const x of [170, 210, 250, 290]) s += line(x, 64, x + (x - 230) * 0.05, 46, { stroke: C.ink, w: 1.4 });
+    if (on("nucleoid")) s += g("M175 120 c10 -25 30 10 45 -8 c15 -18 30 16 18 25 c-12 9 -40 -10 -55 8 c-10 12 -18 -10 -8 -25", { stroke: C.a2, w: 2.2 });
+    if (on("plasmid")) s += circ(290, 150, 9, { stroke: C.a2, w: 2 }) + circ(268, 104, 6, { stroke: C.a2, w: 2 });
+    if (on("70S ribosomes")) s += dots([[150, 150], [160, 160], [172, 152], [230, 160], [242, 150], [300, 118], [312, 128], [258, 98], [140, 112]]);
+    if (on("flagellum")) s += g("M356 128 c14 -10 22 10 34 0 c10 -8 16 8 26 2", { w: 2 });
+    if (on("pili")) for (const x of [170, 210, 250, 290]) s += line(x, 64, x + (x - 230) * 0.05, 46, { stroke: C.ink, w: 1.4 });
   } else if (kind === "animal") {
     s += g("M70 130 C60 60 160 30 230 38 C320 46 380 80 372 140 C366 200 300 236 210 232 C120 228 78 196 70 130 Z", { fill: C.panel, w: 2.4 });
-    s += circ(200, 118, 32, { fill: C.a2, op: 0.12, stroke: C.a2, w: 2.6 }) + circ(205, 120, 10, { fill: C.a2, op: 0.5, stroke: C.a2 });
-    s += mito(312, 92) + rer(140, 160) + golgi(298, 150);
-    s += g("M110 196 q12 -10 24 0 q12 10 24 0", { stroke: C.a1, w: 1.6 });
-    s += circ(250, 208, 9, { fill: C.a3, op: 0.3, stroke: C.a3 }) + circ(340, 176, 6, { stroke: C.a5 });
-    s += `<rect x="256" y="156" width="6" height="14" fill="${C.ink}"/><rect x="262" y="166" width="14" height="6" fill="${C.ink}"/>`;
-    s += dots([[250, 72], [262, 70], [270, 80], [150, 90], [330, 210], [180, 210]]);
+    if (on("nucleus") || on("nuclear envelope")) s += circ(200, 118, 32, { fill: C.a2, op: 0.12, stroke: C.a2, w: 2.6 });
+    if (on("nucleolus")) s += circ(205, 120, 10, { fill: C.a2, op: 0.5, stroke: C.a2 });
+    if (on("mitochondrion")) s += mito(312, 92);
+    if (on("rough ER")) s += rer(140, 160);
+    if (on("Golgi apparatus")) s += golgi(298, 150);
+    if (on("smooth ER")) s += g("M110 196 q12 -10 24 0 q12 10 24 0", { stroke: C.a1, w: 1.6 });
+    if (on("lysosome")) s += circ(250, 208, 9, { fill: C.a3, op: 0.3, stroke: C.a3 });
+    if (on("vesicle")) s += circ(340, 176, 6, { stroke: C.a5 });
+    if (on("centrioles")) s += `<rect x="256" y="156" width="6" height="14" fill="${C.ink}"/><rect x="262" y="166" width="14" height="6" fill="${C.ink}"/>`;
+    if (on("80S ribosomes")) s += dots([[250, 72], [262, 70], [270, 80], [150, 90], [330, 210], [180, 210]]);
   } else if (kind === "plant") {
-    s += `<rect x="24" y="16" width="372" height="228" rx="6" fill="${C.a4}" fill-opacity=".12" stroke="${C.a4}" stroke-width="9"/>`;
+    if (on("cell wall")) s += `<rect x="24" y="16" width="372" height="228" rx="6" fill="${C.a4}" fill-opacity=".12" stroke="${C.a4}" stroke-width="9"/>`;
     s += `<rect x="34" y="26" width="352" height="208" rx="4" fill="${C.panel}" stroke="${C.ink}" stroke-width="1.6"/>`;
-    for (const x of [200, 220]) s += line(x, 12, x, 30, { stroke: C.ink, w: 1.6 });
-    s += `<rect x="130" y="58" width="190" height="140" rx="40" fill="${C.a1}" fill-opacity=".08" stroke="${C.a1}" stroke-width="2.4"/>`;
-    s += circ(96, 76, 22, { fill: C.a2, op: 0.12, stroke: C.a2, w: 2.4 }) + circ(96, 78, 7, { fill: C.a2, op: 0.5, stroke: C.a2 });
-    for (const [x, y] of [[356, 70], [356, 112], [60, 196]]) { s += ell(x, y, 20, 11, { fill: C.good, op: 0.25, stroke: C.good }); for (const k of [-8, 0, 8]) s += line(x + k, y - 5, x + k, y + 5, { stroke: C.good, w: 2.4 }); }
-    s += mito(340, 214) + golgi(366, 156);
-    s += [0, 1].map((k) => g(`M50 ${150 + k * 10} q12 -7 24 0 q12 7 24 0`, { stroke: C.a1, w: 1.6 })).join("") + dots([[56, 146], [72, 152], [86, 158], [300, 228], [312, 222], [250, 222]]);
+    if (on("plasmodesmata")) for (const x of [200, 220]) s += line(x, 12, x, 30, { stroke: C.ink, w: 1.6 });
+    if (on("vacuole") || on("tonoplast")) s += `<rect x="130" y="58" width="190" height="140" rx="40" fill="${C.a1}" fill-opacity=".08" stroke="${C.a1}" stroke-width="2.4"/>`;
+    if (on("nucleus")) s += circ(96, 76, 22, { fill: C.a2, op: 0.12, stroke: C.a2, w: 2.4 });
+    if (on("nucleolus")) s += circ(96, 78, 7, { fill: C.a2, op: 0.5, stroke: C.a2 });
+    if (on("chloroplast")) for (const [x, y] of [[356, 70], [356, 112], [60, 196]]) { s += ell(x, y, 20, 11, { fill: C.good, op: 0.25, stroke: C.good }); for (const k of [-8, 0, 8]) s += line(x + k, y - 5, x + k, y + 5, { stroke: C.good, w: 2.4 }); }
+    if (on("mitochondrion")) s += mito(340, 214);
+    if (on("Golgi apparatus")) s += golgi(366, 156);
+    if (on("rough ER")) s += [0, 1].map((k) => g(`M50 ${150 + k * 10} q12 -7 24 0 q12 7 24 0`, { stroke: C.a1, w: 1.6 })).join("") + dots([[56, 146], [72, 152], [86, 158]]);
+    if (on("80S ribosomes")) s += dots([[300, 228], [312, 222], [250, 222]]);
   } else if (kind === "fungus") {
     s += `<rect x="26" y="62" width="380" height="136" rx="30" fill="${C.a4}" fill-opacity=".12" stroke="${C.a4}" stroke-width="8"/>`;
     s += `<rect x="36" y="72" width="360" height="116" rx="22" fill="${C.panel}" stroke="${C.ink}" stroke-width="1.6"/>`;
@@ -415,12 +423,14 @@ function cellBody(kind, s = "") {
 }
 // the top and bottom of each drawing on its 420-wide canvas (pili, wall and plasmodesmata included)
 const SPAN = { prokaryote: [44, 202], animal: [30, 236], plant: [10, 248], fungus: [56, 204] };
+// with bare: true, only the labelled structures are drawn
+const drawn = (spec) => (spec.bare ? (n) => spec.labels.includes(n) : () => true);
 function cellmapDraw(spec, W, narrow) {
   const T = TEMPLATE[spec.cell], labs = spec.labels.filter((l) => T[l]);
   if (!narrow) {
     // the cell in the middle, labels in a column either side, spread so they never touch
     const [t0, t1] = SPAN[spec.cell] || [0, 262], sc = 1, cw = 420, ox = (W - cw) / 2, oy = 20 - t0, colL = ox - 14, colR = ox + cw + 14;
-    let s = `<g transform="translate(${f1(ox)} ${oy})">${cellBody(spec.cell)}</g>`;
+    let s = `<g transform="translate(${f1(ox)} ${oy})">${cellBody(spec.cell, drawn(spec))}</g>`;
     const items = labs.map((l) => ({ l, ax: ox + T[l][0] * sc, ay: oy + T[l][1] * sc })), side = (it) => (it.ax < ox + cw / 2 ? "L" : "R");
     let H = oy + t1 + 20;
     for (const sd of ["L", "R"]) {
@@ -439,7 +449,7 @@ function cellmapDraw(spec, W, narrow) {
   }
   // phone: the cell scaled to the width with numbered markers, and the key underneath
   const [t0, t1] = SPAN[spec.cell] || [0, 262], sc = (W - 20) / 420, oy = 14 - t0 * sc;
-  let s = `<g transform="translate(10 ${oy}) scale(${sc.toFixed(4)})">${cellBody(spec.cell)}</g>`;
+  let s = `<g transform="translate(10 ${oy}) scale(${sc.toFixed(4)})">${cellBody(spec.cell, drawn(spec))}</g>`;
   // each marker sits a little outward from the structure it marks, so it never hides a small organelle, with a short
   // leader line back to it; markers that would still touch (a nucleolus inside its nucleus) are pushed apart
   const cx0 = 10 + 210 * sc, cy0 = oy + 130 * sc;
@@ -1657,7 +1667,7 @@ function tractChecks(spec) {
 }
 
 // ======================================================================== section
-// Plant structures in section, from templates. Each template draws on a 420 × 300 canvas from numeric geometry, and its
+// Plant structures in section, and the GCSE specialised cells, from templates. Each template draws on a 420 × 300 canvas from numeric geometry, and its
 // facts (the lesson's statements about where things are) are computed from that same geometry.
 // spec: template, labels: [part names], claims: [{type: "fact", id} | {type: "order", value: [outer→inner or top→bottom]}]
 const rad2 = (d) => (d * Math.PI) / 180;
@@ -1763,6 +1773,79 @@ const SECTION = {
           s += part("plasmodesma", this.parts.plasmodesma, [y + 28, y + 70].map((yy) => `<rect x="204" y="${yy}" width="26" height="6" fill="${C.a1}" fill-opacity=".7"/>`).join("")); }
         s += part("sieve plate", this.parts["sieve plate"], `<rect x="118" y="148" width="90" height="8" rx="2" fill="${C.a3}" fill-opacity=".7"/>` + Array.from({ length: 6 }, (_, i) => `<circle cx="${130 + i * 14}" cy="152" r="2.2" fill="${C.panel}"/>`).join(""));
         m.push(["sieve tube element", 160, 70, "L"], ["sieve plate", 124, 152, "L"], ["companion cell", 270, 100], ["plasmodesma", 217, 61], ["nucleus", 254, 68], ["mitochondria", 254, 112]);
+        return { s, m };
+      },
+    };
+  })(),
+  // GCSE specialised cells (AQA 4.1.1.3): one cell each, drawn to show the features that suit its job. Not to scale.
+  sperm: (() => {
+    const G = { headX: 100, headRx: 48, acroX: 58, midStart: 148, midEnd: 210, tailEnd: 404, mito: 6 };
+    return {
+      parts: { head: "Carries the genetic material to the egg.", acrosome: "A cap over the front of the head, holding enzymes that digest a way into the egg.", nucleus: "Holds the genetic material: half the amount in a body cell.", mitochondria: "Packed into the middle section: they release the energy the tail needs to swim.", tail: "Beats to move the sperm towards the egg." },
+      order: ["acrosome", "nucleus", "mitochondria", "tail"],
+      facts: { acrosomeAtTip: () => G.acroX < G.headX, mitoBehindHead: () => G.midStart >= G.headX + G.headRx && G.midEnd < G.tailEnd, manyMito: () => G.mito >= 5, longTail: () => G.tailEnd - G.midEnd > 2 * G.headRx },
+      draw() {
+        let s = "", m = [];
+        s += part("tail", this.parts.tail, `<path d="M${G.midEnd} 150 C 250 115 270 185 310 150 S 370 115 ${G.tailEnd} 150" fill="none" stroke="${C.a4}" stroke-width="5" stroke-linecap="round"/>`); m.push(["tail", 283, 163]);
+        s += part("mitochondria", this.parts.mitochondria, `<rect x="${G.midStart - 4}" y="138" width="${G.midEnd - G.midStart + 8}" height="24" rx="11" fill="${C.a4}" fill-opacity=".15" stroke="${C.a4}" stroke-width="1.6"/>` + Array.from({ length: G.mito }, (_, i) => `<ellipse cx="${G.midStart + 6 + i * ((G.midEnd - G.midStart - 12) / (G.mito - 1))}" cy="150" rx="6" ry="8" fill="${C.a3}" fill-opacity=".8"/>`).join("")); m.push(["mitochondria", 184, 150]);
+        s += part("head", this.parts.head, `<ellipse cx="${G.headX}" cy="150" rx="${G.headRx}" ry="34" fill="${C.a1}" fill-opacity=".12" stroke="${C.a1}" stroke-width="2.4"/>`); m.push(["head", G.headX + 26, 124]);
+        s += part("acrosome", this.parts.acrosome, `<path d="M${G.acroX + 22} 122 A 48 34 0 0 0 ${G.acroX + 22} 178 Q ${G.acroX - 8} 150 ${G.acroX + 22} 122 Z" fill="${C.a2}" fill-opacity=".55" stroke="${C.a2}" stroke-width="1.6"/>`); m.push(["acrosome", G.acroX + 2, 150, "L"]);
+        s += part("nucleus", this.parts.nucleus, `<ellipse cx="${G.headX + 8}" cy="150" rx="26" ry="20" fill="${C.a5}" fill-opacity=".45" stroke="${C.a5}" stroke-width="1.6"/>`); m.push(["nucleus", G.headX - 6, 160, "L"]);
+        return { s, m };
+      },
+    };
+  })(),
+  nerve: (() => {
+    const G = { cx: 78, cy: 150, r: 30, axonEnd: 352, dendrites: 6, endings: 4 };
+    return {
+      parts: { "cell body": "Contains the nucleus and most of the cell's cytoplasm.", nucleus: "Holds the cell's genetic material.", dendrites: "Branches that connect to many other nerve cells and receive impulses from them.", axon: "A long fibre that carries electrical impulses over long distances, from one part of the body to another.", "nerve endings": "Branches at the end of the axon that pass impulses on to other cells." },
+      order: ["dendrites", "cell body", "axon", "nerve endings"],
+      facts: { longAxon: () => G.axonEnd - (G.cx + G.r) > 6 * G.r, branchedBothEnds: () => G.dendrites >= 4 && G.endings >= 3 },
+      draw() {
+        let s = "", m = [];
+        const dend = Array.from({ length: G.dendrites }, (_, i) => { const a = 120 + (i * 120) / (G.dendrites - 1), [x1, y1] = pol(G.cx, G.cy, G.r - 2, a), [x2, y2] = pol(G.cx, G.cy, G.r + 30, a), [x3, y3] = pol(G.cx, G.cy, G.r + 44, a - 14), [x4, y4] = pol(G.cx, G.cy, G.r + 44, a + 14);
+          return `<path d="M${f1(x1)} ${f1(y1)} L${f1(x2)} ${f1(y2)} L${f1(x3)} ${f1(y3)} M${f1(x2)} ${f1(y2)} L${f1(x4)} ${f1(y4)}" fill="none" stroke="${C.a1}" stroke-width="3" stroke-linecap="round"/>`; }).join("");
+        s += part("dendrites", this.parts.dendrites, dend); m.push(["dendrites", ...pol(G.cx, G.cy, G.r + 30, 120), "L"]);
+        s += part("axon", this.parts.axon, `<path d="M${G.cx + G.r - 2} ${G.cy} L${G.axonEnd} ${G.cy}" stroke="${C.a1}" stroke-width="6" stroke-linecap="round"/>`); m.push(["axon", 240, G.cy]);
+        s += part("nerve endings", this.parts["nerve endings"], Array.from({ length: G.endings }, (_, i) => { const dy = -36 + (i * 72) / (G.endings - 1); return `<path d="M${G.axonEnd} ${G.cy} Q${G.axonEnd + 24} ${G.cy + dy / 3} ${G.axonEnd + 46} ${G.cy + dy}" fill="none" stroke="${C.a1}" stroke-width="3" stroke-linecap="round"/><circle cx="${G.axonEnd + 48}" cy="${G.cy + dy}" r="4.5" fill="${C.a2}"/>`; }).join("")); m.push(["nerve endings", G.axonEnd + 48, G.cy - 36]);
+        s += part("cell body", this.parts["cell body"], `<circle cx="${G.cx}" cy="${G.cy}" r="${G.r}" fill="${C.a1}" fill-opacity=".15" stroke="${C.a1}" stroke-width="2.4"/>`); m.push(["cell body", G.cx - 22, G.cy + 20, "L"]);
+        s += part("nucleus", this.parts.nucleus, `<circle cx="${G.cx}" cy="${G.cy}" r="11" fill="${C.a5}" fill-opacity=".5" stroke="${C.a5}" stroke-width="1.6"/>`); m.push(["nucleus", G.cx - 6, G.cy, "L"]);
+        return { s, m };
+      },
+    };
+  })(),
+  muscle: (() => {
+    const G = { x0: 30, x1: 390, y0: 96, y1: 204, filaments: 5, mito: 8 };
+    return {
+      parts: { "cell membrane": "Surrounds the long muscle cell.", "protein filaments": "Run along the cell and slide over each other to make the cell shorter: this is contraction.", mitochondria: "Many of them, releasing the energy needed for contraction by respiration.", nucleus: "Holds the genetic material; a long muscle cell can have several." },
+      order: ["cell membrane", "protein filaments"],
+      facts: { manyMito: () => G.mito >= 6, filamentsLengthwise: () => G.filaments >= 3 && G.x1 - G.x0 > 2 * (G.y1 - G.y0), long: () => G.x1 - G.x0 > 3 * (G.y1 - G.y0) },
+      draw() {
+        let s = "", m = [];
+        const h = G.y1 - G.y0;
+        s += part("cell membrane", this.parts["cell membrane"], `<rect x="${G.x0}" y="${G.y0}" width="${G.x1 - G.x0}" height="${h}" rx="40" fill="${C.a2}" fill-opacity=".08" stroke="${C.a2}" stroke-width="2.6"/>`); m.push(["cell membrane", 330, G.y0]);
+        s += part("protein filaments", this.parts["protein filaments"], Array.from({ length: G.filaments }, (_, i) => { const y = G.y0 + 22 + (i * (h - 44)) / (G.filaments - 1); return `<path d="M${G.x0 + 34} ${y} H${G.x1 - 34}" stroke="${C.a2}" stroke-width="3" stroke-dasharray="26 6" stroke-opacity=".75"/>`; }).join("")); m.push(["protein filaments", 250, G.y0 + 22]);
+        s += part("mitochondria", this.parts.mitochondria, Array.from({ length: G.mito }, (_, i) => `<ellipse cx="${G.x0 + 56 + i * ((G.x1 - G.x0 - 112) / (G.mito - 1))}" cy="${G.y0 + (i % 2 ? 40 : h - 40)}" rx="11" ry="5" fill="${C.a3}" fill-opacity=".85"/>`).join("")); m.push(["mitochondria", G.x0 + 56 + 3 * ((G.x1 - G.x0 - 112) / (G.mito - 1)), G.y0 + 40]);
+        s += part("nucleus", this.parts.nucleus, [110, 300].map((x) => `<ellipse cx="${x}" cy="${G.y1 - 12}" rx="20" ry="7" fill="${C.a5}" fill-opacity=".55" stroke="${C.a5}" stroke-width="1.4"/>`).join("")); m.push(["nucleus", 110, G.y1 - 12]);
+        return { s, m };
+      },
+    };
+  })(),
+  roothair: (() => {
+    const G = { x0: 30, x1: 200, y0: 80, y1: 220, hairEnd: 404, hairY: 150, chloroplasts: 0 };
+    return {
+      parts: { "root hair": "A long, thin extension of the cell that grows out between soil particles: it gives a large surface area for absorbing water and mineral ions.", "cell wall": "Made of cellulose; strengthens the cell.", "cell membrane": "Controls which substances enter the cell, such as mineral ions.", nucleus: "Holds the cell's genetic material.", "permanent vacuole": "Holds cell sap; water enters it by osmosis.", cytoplasm: "Where most of the cell's reactions take place." },
+      order: ["cell wall", "cell membrane", "cytoplasm", "permanent vacuole"],
+      facts: { noChloroplasts: () => G.chloroplasts === 0, longHair: () => G.hairEnd - G.x1 > G.x1 - G.x0 },
+      draw() {
+        let s = "", m = [];
+        const outline = (inset) => `M${G.x0 + inset} ${G.y0 + inset} H${G.x1 - inset} V${G.hairY - 18 + inset} H${G.hairEnd - inset - 18} A${18 - inset} ${18 - inset} 0 0 1 ${G.hairEnd - inset - 18} ${G.hairY + 18 - inset} H${G.x1 - inset} V${G.y1 - inset} H${G.x0 + inset} Z`;
+        s += part("cell wall", this.parts["cell wall"], `<path d="${outline(0)}" fill="${C.a4}" fill-opacity=".12" stroke="${C.good}" stroke-width="7" stroke-linejoin="round"/>`); m.push(["cell wall", 115, G.y0]);
+        s += part("cytoplasm", this.parts.cytoplasm, `<path d="${outline(7)}" fill="${C.panel}" stroke="none"/>`); m.push(["cytoplasm", G.x1 - 14, G.y1 - 14]);
+        s += part("cell membrane", this.parts["cell membrane"], `<path d="${outline(6)}" fill="none" stroke="${C.a4}" stroke-width="2"/>`); m.push(["cell membrane", G.x0 + 6, 120, "L"]);
+        s += part("permanent vacuole", this.parts["permanent vacuole"], `<rect x="${G.x0 + 24}" y="${G.y0 + 26}" width="${G.x1 - G.x0 - 48}" height="${G.y1 - G.y0 - 52}" rx="30" fill="${C.a1}" fill-opacity=".16" stroke="${C.a1}" stroke-width="2"/>`); m.push(["permanent vacuole", G.x0 + 30, 180, "L"]);
+        s += part("nucleus", this.parts.nucleus, `<circle cx="${G.x1 + 40}" cy="${G.hairY}" r="10" fill="${C.a5}" fill-opacity=".55" stroke="${C.a5}" stroke-width="1.6"/>`); m.push(["nucleus", G.x1 + 40, G.hairY]);
+        s += part("root hair", this.parts["root hair"], `<rect x="${G.x1}" y="${G.hairY - 18}" width="${G.hairEnd - G.x1}" height="36" fill="transparent"/>`); m.push(["root hair", 370, G.hairY - 15]);
         return { s, m };
       },
     };

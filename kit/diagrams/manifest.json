@@ -77292,5 +77292,672 @@
     "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
+ },
+ "bio-gcse-bacterial-cell": {
+  "title": "A bacterial cell: a prokaryotic cell",
+  "caption": "A bacterium is prokaryotic. Like an animal cell it has a cell membrane and cytoplasm, but a cell wall surrounds the membrane and there is no nucleus: its DNA is a single loop in the cytoplasm, often with small rings called plasmids. Not to scale: drawn this size, the animal cell above would be about 10 to 100 times wider.",
+  "alt": "A rod-shaped bacterial cell with five labels: the cell wall on the outside, the cell membrane just inside it, the cytoplasm, a single loop of DNA lying in the cytoplasm, and a plasmid, a small ring of DNA. There is no nucleus.",
+  "description": [
+   "The cell wall is the outer layer, around the cell membrane.",
+   "The cell membrane surrounds the cytoplasm.",
+   "The DNA is a single loop lying free in the cytoplasm: there is no nucleus.",
+   "Plasmids are small separate rings of DNA."
+  ],
+  "course": "biology",
+  "lesson": "Eukaryotes and prokaryotes",
+  "also": [],
+  "renderer": "cellmap",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Eukaryotes and prokaryotes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the cell type prokaryote is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled structure is found in a prokaryotic cell",
+    "ok": true,
+    "detail": "5 structures"
+   },
+   {
+    "name": "every labelled structure is drawn",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a prokaryote cell has no nucleus, mitochondrion, chloroplast",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "720px wide, shown at 98% (labels 14.7px)"
+   }
+  ]
+ },
+ "bio-gcse-cell-sizes": {
+  "title": "How big are cells?",
+  "caption": "Sizes on a logarithmic scale, where each step is ten times the one before. A bacterium (about 1 µm) is one to two orders of magnitude smaller than plant and animal cells (about 10–100 µm). A human egg cell, about 0.1 mm, is near the smallest thing the naked eye can see; almost every other cell needs a microscope.",
+  "alt": "A logarithmic size scale from 10 nanometres to 1 millimetre. Marked from smallest to largest: a flu virus at about 0.1 µm, a bacterium at about 1 µm, a red blood cell at about 8 µm, a typical animal cell at about 20 µm, a typical plant cell at about 50 µm and a human egg cell at about 0.1 mm. Bands below show what is needed to see each size: an electron microscope below about 0.1 µm, a light microscope from 0.1 µm to 0.1 mm, and the naked eye from 0.1 mm.",
+  "description": [
+   "The scale is logarithmic: each labelled step is ten times bigger than the one before.",
+   "A flu virus is about 0.1 µm (1 × 10⁻⁷ m), and a bacterium about 1 µm (1 × 10⁻⁶ m).",
+   "A red blood cell is about 8 µm; typical animal and plant cells are about 10–100 µm.",
+   "A human egg cell is about 0.1 mm (1 × 10⁻⁴ m), two orders of magnitude bigger than a bacterium.",
+   "An electron microscope is needed below about 0.1 µm, a light microscope from 0.1 µm to 0.1 mm; the naked eye sees things from about 0.1 mm."
+  ],
+  "course": "biology",
+  "lesson": "Eukaryotes and prokaryotes",
+  "also": [],
+  "renderer": "scale",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Eukaryotes and prokaryotes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every marker lies on the scale",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "bacterium (1 µm) is in the light microscope region",
+    "ok": true,
+    "detail": "1 × 10^{-6} against 1 × 10^{-7}–1 × 10^{-4}"
+   },
+   {
+    "name": "red blood cell (8 µm) is in the light microscope region",
+    "ok": true,
+    "detail": "8 × 10^{-6} against 1 × 10^{-7}–1 × 10^{-4}"
+   },
+   {
+    "name": "animal cell (20 µm) is in the light microscope region",
+    "ok": true,
+    "detail": "2 × 10^{-5} against 1 × 10^{-7}–1 × 10^{-4}"
+   },
+   {
+    "name": "plant cell (50 µm) is in the light microscope region",
+    "ok": true,
+    "detail": "5 × 10^{-5} against 1 × 10^{-7}–1 × 10^{-4}"
+   },
+   {
+    "name": "a human egg cell is two orders of magnitude bigger than a bacterium",
+    "ok": true,
+    "detail": "2.00 orders"
+   },
+   {
+    "name": "a red blood cell is about 80 times (nearly two orders of magnitude) wider than a flu virus",
+    "ok": true,
+    "detail": "1.90 orders"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "900px wide, shown at 79% (labels 11.8px)"
+   }
+  ]
+ },
+ "bio-gcse-eukaryotic-cell": {
+  "title": "An animal cell: a eukaryotic cell",
+  "caption": "An animal cell is eukaryotic: a cell membrane surrounds the cytoplasm, and the cell's DNA is kept inside a nucleus. Only the three parts every plant and animal cell shares are drawn; the other parts come in the next lesson.",
+  "alt": "A rounded animal cell with three labels: the cell membrane around the outside, the cytoplasm filling the cell, and the nucleus, a round compartment inside it that holds the DNA.",
+  "description": [
+   "The cell membrane is the thin outer boundary of the cell.",
+   "The cytoplasm fills the inside of the cell.",
+   "The nucleus is a round compartment in the cytoplasm; it holds the cell's genetic material."
+  ],
+  "course": "biology",
+  "lesson": "Eukaryotes and prokaryotes",
+  "also": [],
+  "renderer": "cellmap",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Eukaryotes and prokaryotes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the cell type animal is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled structure is found in a animal cell",
+    "ok": true,
+    "detail": "3 structures"
+   },
+   {
+    "name": "every labelled structure is drawn",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a animal cell has no cell wall, chloroplast, plasmid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "720px wide, shown at 98% (labels 14.7px)"
+   }
+  ]
+ },
+ "bio-gcse-animal-cell": {
+  "title": "The parts of an animal cell",
+  "caption": "A typical animal cell, with the five parts you need to know. Ribosomes are far too small to see with a light microscope; they are drawn as dots. Not to scale.",
+  "alt": "A rounded animal cell with five labels: the cell membrane around the outside, the cytoplasm filling the cell, a round nucleus, a sausage-shaped mitochondrion with folds inside, and ribosomes drawn as small dots.",
+  "description": [
+   "The cell membrane is the thin outer boundary of the cell.",
+   "The cytoplasm fills the inside of the cell.",
+   "The nucleus is a large round compartment that holds the cell's genetic material.",
+   "A mitochondrion is a small sausage shape with folds inside it.",
+   "Ribosomes are tiny dots in the cytoplasm."
+  ],
+  "course": "biology",
+  "lesson": "Animal and plant cells",
+  "also": [],
+  "renderer": "cellmap",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Animal and plant cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the cell type animal is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled structure is found in a animal cell",
+    "ok": true,
+    "detail": "5 structures"
+   },
+   {
+    "name": "every labelled structure is drawn",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a animal cell has no cell wall, chloroplast, vacuole",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "720px wide, shown at 98% (labels 14.7px)"
+   }
+  ]
+ },
+ "bio-gcse-plant-cell": {
+  "title": "The parts of a plant cell",
+  "caption": "A typical plant cell: the five parts an animal cell has, plus a cellulose cell wall, chloroplasts and a permanent vacuole filled with cell sap. Not to scale.",
+  "alt": "A box-shaped plant cell with eight labels: a thick cell wall on the outside, the cell membrane just inside it, cytoplasm, a nucleus, a mitochondrion, ribosomes as small dots, green chloroplasts, and a large permanent vacuole in the middle.",
+  "description": [
+   "The cell wall is a thick layer outside the cell membrane.",
+   "The cell membrane lies just inside the wall.",
+   "A large permanent vacuole fills the middle of the cell.",
+   "The nucleus, mitochondrion, ribosomes and chloroplasts sit in the cytoplasm around the vacuole.",
+   "Chloroplasts are green oval shapes with stacks of membranes inside."
+  ],
+  "course": "biology",
+  "lesson": "Animal and plant cells",
+  "also": [],
+  "renderer": "cellmap",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Animal and plant cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the cell type plant is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled structure is found in a plant cell",
+    "ok": true,
+    "detail": "8 structures"
+   },
+   {
+    "name": "every labelled structure is drawn",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a plant cell has no plasmid, nucleoid, centrioles",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "720px wide, shown at 98% (labels 14.7px)"
+   }
+  ]
+ },
+ "bio-gcse-muscle-cell": {
+  "title": "A muscle cell",
+  "caption": "A muscle cell is long, and contains protein filaments that slide over each other to contract it, and many mitochondria to release the energy contraction needs. Not to scale.",
+  "alt": "A long, rounded muscle cell with lines of protein filaments running along its length, many small mitochondria between them and two nuclei near the edge.",
+  "description": [
+   "The cell is long and thin.",
+   "Protein filaments run along its length; they slide over each other to make the cell shorter.",
+   "Many mitochondria lie among the filaments.",
+   "The cell has nuclei near its edge."
+  ],
+  "course": "biology",
+  "lesson": "Cell specialisation",
+  "also": [],
+  "renderer": "section",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell specialisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"muscle\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "there are many mitochondria",
+    "ok": true,
+    "detail": "manyMito"
+   },
+   {
+    "name": "the protein filaments run along the length of the cell",
+    "ok": true,
+    "detail": "filamentsLengthwise"
+   },
+   {
+    "name": "the cell is long and thin",
+    "ok": true,
+    "detail": "long"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-nerve-cell": {
+  "title": "A nerve cell",
+  "caption": "A nerve cell carries electrical impulses around the body. Its long axon carries impulses over long distances, and branches at each end connect it to many other cells. Not to scale: a real axon can be far longer.",
+  "alt": "A nerve cell: a round cell body with a nucleus, many short branches on the left, and a long thin axon running to the right that ends in several branched nerve endings.",
+  "description": [
+   "The cell body contains the nucleus.",
+   "Dendrites branch from the cell body and connect to other nerve cells.",
+   "The axon is a long fibre that carries impulses.",
+   "The axon ends in branched nerve endings that pass impulses on."
+  ],
+  "course": "biology",
+  "lesson": "Cell specialisation",
+  "also": [],
+  "renderer": "section",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell specialisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"nerve\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "the axon is many times longer than the cell body is wide",
+    "ok": true,
+    "detail": "longAxon"
+   },
+   {
+    "name": "the cell branches at both ends",
+    "ok": true,
+    "detail": "branchedBothEnds"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-phloem": {
+  "title": "Phloem: tubes of living cells",
+  "caption": "Phloem cells are joined end to end into tubes that carry dissolved sugars. The end walls between them have pores (sieve plates), so cell sap can flow from one cell to the next. A companion cell beside each one supports it.",
+  "alt": "Two phloem cells stacked into a tube, with a perforated end wall between them, and a narrower companion cell beside each one containing a nucleus.",
+  "description": [
+   "Phloem cells are joined end to end to make a tube.",
+   "The end walls have pores (sieve plates) that let sap through.",
+   "Phloem cells have no nucleus; a companion cell beside each one supports it."
+  ],
+  "course": "biology",
+  "lesson": "Cell specialisation",
+  "also": [],
+  "renderer": "section",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell specialisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"phloem\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "the end walls have pores (sieve plates)",
+    "ok": true,
+    "detail": "sieveHasPlates"
+   },
+   {
+    "name": "the phloem cell has no nucleus",
+    "ok": true,
+    "detail": "sieveNoNucleus"
+   },
+   {
+    "name": "the companion cell has a nucleus",
+    "ok": true,
+    "detail": "companionNucleus"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-root-hair-cell": {
+  "title": "A root hair cell",
+  "caption": "A root hair cell has a long, thin root hair that grows out into the soil, giving a large surface area for absorbing water and mineral ions. It has no chloroplasts: it is underground, out of the light. Not to scale.",
+  "alt": "A plant cell with a cell wall, a cell membrane, a large vacuole and cytoplasm, and a long thin finger of the cell, the root hair, reaching out to the right with the nucleus near its base.",
+  "description": [
+   "The cell has a cellulose cell wall, a cell membrane and cytoplasm.",
+   "A large permanent vacuole holds cell sap.",
+   "The root hair is a long, thin extension of the cell.",
+   "There are no chloroplasts."
+  ],
+  "course": "biology",
+  "lesson": "Cell specialisation",
+  "also": [],
+  "renderer": "section",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell specialisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"roothair\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "the cell has no chloroplasts",
+    "ok": true,
+    "detail": "noChloroplasts"
+   },
+   {
+    "name": "the root hair is longer than the rest of the cell is wide",
+    "ok": true,
+    "detail": "longHair"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-sperm-cell": {
+  "title": "A sperm cell",
+  "caption": "A sperm cell is built to reach an egg and join with it: a tail to swim, a middle section packed with mitochondria to release energy for the tail, and an acrosome of enzymes capping the head. Not to scale.",
+  "alt": "A sperm cell drawn side on: an oval head with a cap over its front and a nucleus inside, a short middle section filled with mitochondria, and a long wavy tail.",
+  "description": [
+   "The head carries the nucleus, with half the usual amount of genetic material.",
+   "The acrosome is a cap of enzymes over the front of the head.",
+   "Mitochondria fill the middle section, between the head and the tail.",
+   "The long tail beats to move the cell."
+  ],
+  "course": "biology",
+  "lesson": "Cell specialisation",
+  "also": [],
+  "renderer": "section",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell specialisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sperm\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "the acrosome is at the front of the head",
+    "ok": true,
+    "detail": "acrosomeAtTip"
+   },
+   {
+    "name": "the mitochondria are in the middle section, between head and tail",
+    "ok": true,
+    "detail": "mitoBehindHead"
+   },
+   {
+    "name": "there are many mitochondria",
+    "ok": true,
+    "detail": "manyMito"
+   },
+   {
+    "name": "the tail is long compared with the head",
+    "ok": true,
+    "detail": "longTail"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-xylem": {
+  "title": "Xylem: tubes of dead cells",
+  "caption": "Xylem cells are dead and joined end to end, with no end walls between them, making long hollow tubes that carry water and mineral ions up the plant. Lignin strengthens their walls.",
+  "alt": "Two tall xylem tubes side by side, with bands of lignin along their walls and open joins where one cell meets the next.",
+  "description": [
+   "Xylem cells are dead: no nucleus or cytoplasm.",
+   "The end walls have gone, so the cells form a continuous tube.",
+   "Lignin strengthens the walls in rings or spirals."
+  ],
+  "course": "biology",
+  "lesson": "Cell specialisation",
+  "also": [],
+  "renderer": "section",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell specialisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"xylem\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "no end walls: the tube is continuous",
+    "ok": true,
+    "detail": "noEndWalls"
+   },
+   {
+    "name": "the cells are dead (no nucleus)",
+    "ok": true,
+    "detail": "deadCells"
+   },
+   {
+    "name": "the walls are strengthened with lignin",
+    "ok": true,
+    "detail": "lignified"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

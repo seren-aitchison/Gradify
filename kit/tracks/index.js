@@ -1,0 +1,106 @@
+// Qualification tracks: how a student meets a curriculum (docs/architecture/QUALIFICATION-TRACKS.md).
+//   subject → qualification → exam board → curriculum topics → concepts → lessons
+// A track orders and groups lessons for one qualification. It never holds a lesson of its own: lessons live in the
+// course (the knowledge library) and say which requirements they teach (REQ: lines). The specification decides what a
+// lesson must teach; it is never a place a student goes to.
+//
+//   QUALIFICATIONS[course]        what a subject's home offers: qualification groups, each with its boards
+//   tracksFor(course)             the tracks a course has
+//   trackById(id)                 one track
+//   trackLessons(track, meta)     { topicRef: [lesson ids in specification order] } from published lessons' requirements
+//   trackView(track, meta, spec)  the topics with their lessons and how many specification points have a lesson so far
+//   checkTrack(track, ctx)        [] or a list of problems (tests run this on every track)
+import aqaGcseBiology from "./aqa-gcse-biology-8461.js";
+
+export const TRACKS = [aqaGcseBiology];
+export const tracksFor = (course) => TRACKS.filter((t) => t.course === course);
+export const trackById = (id) => TRACKS.find((t) => t.id === id) || null;
+
+// A board without a track yet links to its specification in the catalogue (explore.html#/spec/<key>), never to a course
+// that doesn't exist. Keys are the catalogue's (kit/curriculum/catalogue.js SPEC_ROWS).
+export const QUALIFICATIONS = {
+  biology: [
+    { id: "gcse", name: "GCSE Biology", boards: [
+      { name: "AQA", code: "8461", track: "aqa-gcse-biology-8461" },
+      { name: "Pearson Edexcel", code: "1BI0", spec: "pearson-gcse-biology-1bi0" },
+      { name: "OCR Gateway", code: "J247", spec: "ocr-gcse-biology-a-gateway-science-j247" },
+      { name: "OCR Twenty First Century", code: "J257", spec: "ocr-gcse-biology-b-twenty-first-century-science-j257" },
+      { name: "WJEC", spec: "wjec-gcse-biology" },
+      { name: "CCEA", spec: "ccea-gcse-biology" },
+    ] },
+    { id: "combined", name: "GCSE Combined Science", boards: [
+      { name: "AQA Trilogy", code: "8464", spec: "aqa-gcse-combined-science-trilogy-8464" },
+      { name: "Pearson Edexcel", code: "1SC0", spec: "pearson-gcse-combined-science-1sc0" },
+      { name: "OCR Gateway", code: "J250", spec: "ocr-gcse-combined-science-a-gateway-science-j250" },
+    ] },
+    { id: "a-level", name: "A level Biology", boards: [
+      { name: "AQA", code: "7402", spec: "aqa-a-level-biology-7402" },
+      { name: "OCR A", code: "H420", spec: "ocr-a-level-biology-a-h020-h420-2" },
+      { name: "Pearson Edexcel A", code: "9BN0", spec: "pearson-a-level-biology-a-9bn0" },
+      { name: "WJEC", spec: "wjec-a-level-biology" },
+      { name: "Eduqas", spec: "eduqas-a-level-biology" },
+    ] },
+    { id: "international", name: "International Biology", boards: [
+      { name: "Cambridge IGCSE", code: "0610", spec: "cambridge-igcse-biology-0610" },
+      { name: "IB Biology (SL)", spec: "ib-ib-dp-biology-sl" },
+      { name: "IB Biology (HL)", spec: "ib-ib-dp-biology-hl" },
+    ] },
+  ],
+};
+
+// "4.1.1.1.a" before "4.1.1.2" before "4.1.10": numbers compare as numbers, letters as letters
+function refCompare(a, b) {
+  const x = a.split("."), y = b.split(".");
+  for (let i = 0; i < Math.max(x.length, y.length); i++) {
+    if (x[i] === y[i]) continue; if (x[i] == null) return -1; if (y[i] == null) return 1;
+    const p = Number(x[i]), q = Number(y[i]);
+    return Number.isNaN(p) || Number.isNaN(q) ? x[i].localeCompare(y[i]) : p - q;
+  }
+  return 0;
+}
+/** the requirement refs a lesson teaches in this track's framework, in specification order */
+const refsOf = (track, m) => (m?.reqs || []).filter((r) => r.startsWith(`${track.framework}:`)).map((r) => r.slice(track.framework.length + 1)).sort(refCompare);
+
+/** { topicRef: [lesson ids] }: each lesson in the topic of its first requirement, topics in order, lessons by requirement */
+export function trackLessons(track, meta = {}) {
+  const out = Object.fromEntries(track.topics.map((t) => [t.ref, []])), first = {};
+  for (const [id, m] of Object.entries(meta)) {
+    const [ref] = refsOf(track, m); if (!ref) continue;
+    const topic = track.topics.find((t) => ref === t.ref || ref.startsWith(`${t.ref}.`)); if (!topic) continue;
+    out[topic.ref].push(id); first[id] = ref;
+  }
+  for (const ids of Object.values(out)) ids.sort((a, b) => refCompare(first[a], first[b]) || a.localeCompare(b));
+  return out;
+}
+export const allTrackLessons = (track, meta) => Object.values(trackLessons(track, meta)).flat();
+
+/**
+ * The topics as a student sees them: each with its lessons and, when the specification's points are known
+ * (kit/specs/<id>.js), how many have a lesson in this track so far. "Has a lesson" is not coverage: nobody has verified
+ * it (kit/curriculum/mapping.js keeps that apart).
+ */
+export function trackView(track, meta = {}, spec = null) {
+  const byTopic = trackLessons(track, meta);
+  return track.topics.map((t, i) => {
+    const lessons = byTopic[t.ref], refs = lessons.flatMap((id) => refsOf(track, meta[id]));
+    const specTopic = spec?.topics?.find((x) => x.id === t.ref), points = specTopic ? specTopic.groups.flatMap((g) => g.points) : null;
+    const taught = points ? points.filter((p) => refs.some((r) => r === p.id || r.startsWith(`${p.id}.`))).length : null;
+    return { n: i + 1, ...t, lessons, points: points?.length ?? null, taught };
+  });
+}
+
+/** [] or the problems with a track: its topics against the specification index, its lessons against the course */
+export function checkTrack(track, { index = null, lessonIds = null, meta = {} } = {}) {
+  const p = [], need = (ok, msg) => { if (!ok) p.push(`${track.id}: ${msg}`); };
+  need(track.id && track.course && track.framework && track.title && track.topics?.length, "id, course, framework, title and topics");
+  need(new Set(track.topics.map((t) => t.ref)).size === track.topics.length, "topic refs are unique");
+  if (index) {
+    const tops = index.sections.filter((s) => /^\d+\.\d+$/.test(s.ref));
+    need(tops.length === track.topics.length, `${track.topics.length} topics, but the specification has ${tops.length}`);
+    for (const t of track.topics) need(tops.some((s) => s.ref === t.ref && s.title === t.title), `topic ${t.ref} "${t.title}" isn't the specification's`);
+    const refs = new Set(index.statements.map((s) => s.ref));
+    for (const [id, m] of Object.entries(meta)) for (const r of refsOf(track, m)) need(refs.has(r) || refs.has(r.replace(/\.[a-z]$/, "")), `${id} names ${r}, which isn't in the specification`);
+  }
+  if (lessonIds) for (const id of allTrackLessons(track, meta)) need(lessonIds.has(id), `lesson ${id} isn't in the course`);
+  return p;
+}

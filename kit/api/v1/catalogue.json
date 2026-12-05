@@ -22,9 +22,9 @@
    "status": "live",
    "accent": "#6aa84f",
    "page": "/scigradify/biology/",
-   "units": 14,
-   "lessons": 391,
-   "lessonsWritten": 391,
+   "units": 15,
+   "lessons": 394,
+   "lessonsWritten": 394,
    "syllabus": "/kit/api/v1/courses/biology.json"
   },
   {

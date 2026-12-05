@@ -192,17 +192,18 @@ export const TYPES = {
     // An exam-style written question: the marks, the command word and what it asks for, a box to write in, then the
     // mark scheme (one mark a point), a model answer and how marks are usually lost. Marked by the learner against
     // the scheme, so the result is provisional, as for short answers. Who wrote and checked it is always shown.
-    //   EXAM[d][#id][@objectives]: question | marks | model answer | point ; → linking point ; … | how marks are lost ; … | checked by
+    //   EXAM[d][#id][@objectives]: question | marks | model answer | point ; → linking point ; … | how marks are lost ; … | checked by | why
+    // "why" (optional) says what the marks reward and why, in a sentence or two, shown with the mark scheme.
     // A point written "→ …" is a linking point, as in a real mark scheme: full marks need it, and without it the score
     // stops one short of full ("acid pH" and "neutral cytosol" alone are 1 of 2; "so the leaked enzymes do little" links them).
     label: "Exam-style question", auto: false,
     parse(body) {
-      const [q, marksRaw, model, pts = "", lost = "", checked = ""] = body.split(" | ").map((x) => x.trim());
+      const [q, marksRaw, model, pts = "", lost = "", checked = "", why = ""] = body.split(" | ").map((x) => x.trim());
       const marks = Number(String(marksRaw || "").match(/\d+/)?.[0]), raw = splitList(pts);
       if (!q || !model || !(marks > 0) || !raw.length) return null;
       const links = raw.map((p, i) => (/^→\s*/.test(p) ? i : -1)).filter((i) => i >= 0), points = raw.map((p) => p.replace(/^→\s*/, ""));
       const word = q.split(/\s+/)[0].replace(/[^A-Za-z]/g, "");
-      return { type: "exam", q, marks, command: COMMANDS[word.toLowerCase()] ? word : "", model, points, links, lost: splitList(lost), checked, why: "" };
+      return { type: "exam", q, marks, command: COMMANDS[word.toLowerCase()] ? word : "", model, points, links, lost: splitList(lost), checked, why };
     },
     render(Q, ctx) {
       const k = esc(ctx.key), cmd = Q.command ? COMMANDS[Q.command.toLowerCase()] : "", links = Q.links || [];
@@ -216,6 +217,7 @@ export const TYPES = {
           <fieldset><legend class="aq-tick">Tick each point your answer makes (1 mark each, up to ${Q.marks}). <span class="aq-pre" hidden>Points are ticked where your answer uses their key words: check each one.</span></legend>${Q.points.map((p, i) => `<label${links.includes(i) ? ' class="aq-link"' : ""}><input type="checkbox" data-pt="${i}"><span>${inline(p)}${links.includes(i) ? ` <em>Linking mark: needed for full marks</em>` : ""}</span></label>`).join("")}</fieldset>
           <p class="aq-score" aria-live="polite">0 out of ${Q.marks} marks</p>
           <button type="button" class="btn btn-ghost lg btn-sm aq-self"><span>Record my mark</span></button>
+          ${Q.why ? `<p class="aq-scheme-why"><b>Why these marks</b> ${inline(Q.why)}</p>` : ""}
           <details class="aq-more"><summary>Model answer</summary><p>${inline(Q.model)}</p></details>
           ${Q.lost.length ? `<details class="aq-more"><summary>How marks are lost</summary><ul>${Q.lost.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></details>` : ""}
           <p class="aq-prov">Written by Gradify${Q.checked ? ` · checked by ${esc(Q.checked)}` : " · not yet checked by a teacher"}</p>
@@ -266,11 +268,16 @@ export function examScore(Q, ticked = []) {
 // whether an answer uses a marking point's key words (most of its longer words, matched on their stems)
 const STEM = (w) => w.toLowerCase().replace(/[.–-]+$/, "").replace(/(ing|ed|es|s|ly)$/, "").replace(/e$/, "");   // "neutral." is "neutral"; "4.5" stays
 const KEYSTOP = new Set("about which their there these those with from into they them than then that this have does being much less more very also only each".split(" "));
+// Two long words that share their first 7 letters are one word ("bacteria", "bacterial", "bacterium"; "prokaryote",
+// "prokaryotic"), so a student isn't marked down for the form of a word; 7 keeps "chloroplast" and "chlorophyll" apart.
+const SAME_ROOT = 7;
 export function usesKeyWords(answer, point) {
   const words = new Set(String(answer).toLowerCase().match(/[a-z0-9.–-]{3,}/g)?.map(STEM) || []);
   const keys = [...new Set((String(point).replace(/\([^)]*\)/g, " ").toLowerCase().match(/[a-z0-9.–-]{4,}/g) || []).filter((w) => !KEYSTOP.has(w)).map(STEM))];
   if (!keys.length) return false;
-  return keys.filter((k) => words.has(k)).length / keys.length >= 0.6;
+  const roots = new Set([...words].filter((w) => w.length >= SAME_ROOT).map((w) => w.slice(0, SAME_ROOT)));
+  const has = (k) => words.has(k) || (k.length >= SAME_ROOT && roots.has(k.slice(0, SAME_ROOT)));
+  return keys.filter(has).length / keys.length >= 0.6;
 }
 // exam command words and what each asks for (the common ground of the UK exam boards' command word lists)
 export const COMMANDS = {

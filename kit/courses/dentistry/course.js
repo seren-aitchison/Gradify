@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "DentalGradify", slug: "dentistry", name: "Dentistry", app: "../app.html", page: "/dentalgradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a registered dentist (GDC) and dental educator",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#40d4b1", spectrum: "linear-gradient(90deg, #40d4b1, #22d3ee)" },
   notice: "<b>Education, not dental advice.</b> DentalGradify teaches dentistry for study. The lessons were drafted with AI assistance and haven't yet been reviewed by a registered dentist, so they may contain errors; check important points against your course materials, the GDC and current guidance (SDCEP, NICE, Delivering Better Oral Health). Nothing here diagnoses a condition, recommends treatment or a dose for a real patient, or authorises anyone to practise. If you have a dental problem, see your dentist; for urgent dental problems call NHS 111; call 999 for swelling that affects breathing or swallowing.",

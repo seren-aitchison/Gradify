@@ -630,6 +630,8 @@ body.ds .pro h2 .grad { background: none; -webkit-text-fill-color: currentColor;
 /* the study picker's room is kept before its script loads, so the hero doesn't jump when it appears (CLS); each band
    is just under the picker's real height at those widths, so it never leaves a gap */
 .home-study { min-height: 320px; }
+body.ds .ds-hero-sec .home-study { margin-top: var(--ds-space-6, 28px); text-align: left; }
+body.ds .ds-hero-sec .ds-actions-2 { margin-top: 18px; }
 @media (max-width: 979px) { .home-study { min-height: 375px; } }
 @media (max-width: 739px) { .home-study { min-height: 430px; } }
 @media (max-width: 499px) { .home-study { min-height: 775px; } }

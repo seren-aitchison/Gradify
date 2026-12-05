@@ -74,6 +74,7 @@ test("publish: the command runs to the end (its modules load without a circular 
   // publish reads and extends the course's own files, so the sandbox starts with copies of them
   const out = sandbox(); mkdirSync(join(out, "kit/courses/biology"), { recursive: true });
   for (const f of ["syllabus.js", "ids.js", "qa.js", "course.js", "published.js"]) cpSync(join(repo, "kit/courses/biology", f), join(out, "kit/courses/biology", f));
+  cpSync(join(repo, "kit/courses/biology/notes"), join(out, "kit/courses/biology/notes"), { recursive: true });   // the units already published
   const r = run(out, ["scripts/gradify.mjs", "publish", "biology"]);
   assert.equal(r.status, 0, r.stderr || "publish hung or failed");
   repoUnchanged(); rmSync(out, { recursive: true, force: true });

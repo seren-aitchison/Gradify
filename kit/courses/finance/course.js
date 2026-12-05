@@ -4,7 +4,6 @@
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
-import { QUESTIONS, LESSONS } from "./registry.js";
 import { EVIDENCE } from "./evidence.js";
 export default {
   site: "FinanceGradify", slug: "finance", name: "Accounting and Finance", app: "../app.html", page: "/financegradify/course/", unitWord: "School", trackWord: "Stage",
@@ -12,7 +11,8 @@ export default {
   expert: "a chartered accountant (ACCA, ICAEW or CIMA) or a university accounting and finance lecturer",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
-  questionVersions: QUESTIONS, lessonVersions: LESSONS,
+  // loaded when a lesson's questions are, not with the course page
+  questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
   levels: ["Foundation", "Application", "Evaluation"],
   theme: { accent: "#10b981", spectrum: "linear-gradient(90deg, #10b981, #22d3ee)" },
   notice: "<b>Education, not financial, tax or investment advice.</b> FinanceGradify teaches accounting and finance for study and exams. The lessons were drafted with AI assistance and haven't yet been reviewed by a qualified accountant, so they may contain errors; check important points against your course materials, the current standards and HMRC guidance. Tax rates, allowances and standards change every year, and worked examples use simplified figures. Nothing here is a recommendation to buy, sell or hold any investment, or advice on your own tax or finances: for that, speak to a firm or adviser authorised by the Financial Conduct Authority, or a chartered accountant or chartered tax adviser.",

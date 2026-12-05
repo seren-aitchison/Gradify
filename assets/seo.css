@@ -662,7 +662,7 @@ main.seo .lesson-page .lp-hero .lesson-kicker { color: #c9c8ff !important; margi
 main.seo .lesson-page .lp-hero .answer { opacity: .9; }
 main.seo .lesson-page .lp-hero > p:has(> .btn) { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
 main.seo .lesson-page .lp-hero > p:has(> .btn) small { color: rgba(255, 255, 255, .72); }
-main.seo .lesson-page .lp-hero .btn.btn-primary { background: #fff !important; color: #111114 !important; }
+main.seo .lesson-page .lp-hero .btn.btn-primary, :root[data-theme] main.seo .lesson-page .lp-hero a.btn.btn-primary { background: #fff !important; color: #111114 !important; }
 main.seo .lesson-page .lp-goals { margin-top: 16px !important; }
 /* the questions on grey panels, white cards on them */
 main.seo .lesson-page :is(.lesson-qa, section:has(> .qbank)) { margin-top: 48px; padding: clamp(22px, 4vw, 36px); border-radius: var(--lp-r); background: var(--lp-panel); }
@@ -734,3 +734,18 @@ main.seo .lesson-page :is(.lp-goals, .lp-folds, .lp-files, .lesson-qa, section:h
 main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: none; }
 main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini { padding-right: 84px !important; }
 @media (max-width: 640px) { main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini { padding-right: 62px !important; } }
+
+/* One calm style (the site audit, Dec 2026): the free lesson page's header matches the course's, a light wash of the
+   lesson's colour instead of a dark band, and its button is the site's solid button */
+:root main.seo .lesson-page .lp-hero { background: color-mix(in srgb, var(--lp-c) 11%, var(--bg)); color: var(--fg); border: 1px solid color-mix(in srgb, var(--lp-c) 30%, var(--line-strong)); }
+:root main.seo .lesson-page .lp-hero :is(h1, .answer) { color: var(--fg) !important; }
+:root main.seo .lesson-page .lp-hero .lesson-kicker { color: color-mix(in oklab, var(--lp-c) 45%, var(--fg)) !important; }
+:root main.seo .lesson-page .lp-hero > p:has(> .btn) small { color: var(--mute); }
+:root main.seo .lesson-page .lp-hero .btn.btn-primary, :root[data-theme] main.seo .lesson-page .lp-hero a.btn.btn-primary { background: var(--invert-bg) !important; color: var(--invert-fg) !important; border-color: var(--invert-bg) !important; }
+
+/* one front door per subject: the subject hub's "Everything for …" list, and the pointer to it on the other hubs */
+.front-door { margin: 22px 0 8px; padding: 0 18px 6px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.front-door h2 { margin-top: 14px !important; }
+.front-door .cards > li { background: var(--bg); }
+.subject-first { margin: 12px 0 18px; padding: 10px 14px; border-left: 3px solid var(--accent, var(--fg)); background: var(--panel); border-radius: 0 var(--radius) var(--radius) 0; font-size: 15px; }
+.subject-first a { font-weight: 600; }

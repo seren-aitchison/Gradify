@@ -224,7 +224,7 @@ a { color: inherit; }
 .pill-white { background: var(--invert-bg); color: var(--invert-fg); box-shadow: 0 4px 14px -6px rgba(0, 0, 0, .5); }
 .pill-dark { background: rgba(var(--sink-rgb), .3); color: var(--mute); border: 1px solid var(--line); font-weight: 500; }
 /* "Skip to content", first on every page (scripts/sync-headers.mjs): out of sight until it has keyboard focus */
-.skip-link { position: absolute; left: 16px; top: -64px; z-index: 70; padding: 8px 14px; border-radius: 10px; background: var(--invert-bg); color: var(--invert-fg); font-weight: 600; text-decoration: none; }
+.skip-link { position: absolute; left: 16px; top: -64px; z-index: 70; padding: 8px 14px; border-radius: 12px; background: var(--invert-bg); color: var(--invert-fg); font-weight: 600; text-decoration: none; }
 .skip-link:focus { top: 12px; }
 /* the hub footer (scripts/sync-headers.mjs): the same on every hub page */
 .hub-foot { margin: 64px 0 28px; padding: 28px 28px 22px; border-radius: 12px; font-size: 14px; color: var(--mute); }
@@ -252,7 +252,7 @@ a { color: inherit; }
    white with a small Gradify-gradient underline, like TechGradify's top bar */
 .bar .sections { display: flex; align-items: center; gap: 2px; margin-left: 18px; }
 .bar .sections a {
-  position: relative; text-decoration: none; padding: 8px 14px; border-radius: 10px;
+  position: relative; text-decoration: none; padding: 8px 14px; border-radius: 12px;
   font-size: 15px; font-weight: 500; letter-spacing: -.005em; color: var(--mute);
   transition: color .15s, background .15s;
 }
@@ -264,7 +264,7 @@ a { color: inherit; }
   opacity: 0; transform: scaleX(.4); transition: opacity .2s, transform .2s;
 }
 .bar .sections a.active::after { opacity: 1; transform: scaleX(1); }
-.bar .sections a:focus-visible { outline-offset: 1px; border-radius: 10px; }
+.bar .sections a:focus-visible { outline-offset: 1px; border-radius: 12px; }
 .bar .right { margin-left: auto; display: flex; align-items: center; gap: 14px; }
 /* a fixed height, so buttons added by scripts after first paint (search, reading settings, theme, account) never push
    the page down and back up while it loads */
@@ -447,7 +447,7 @@ header.bar.glass, header.sub-nav.glass {
 :root[data-a-density="spacious"] :is(.panel, .cp-card, .wd) p { line-height: 1.7; }
 
 /* accessible tooltips (kit/ui/tips.js): shown on hover and on keyboard focus, stay while hovered, Escape hides */
-.gx-tip { position: fixed; z-index: 2147483200; max-width: min(320px, calc(100vw - 16px)); padding: 6px 10px; border-radius: 10px; font-size: 13px; line-height: 1.35; color: var(--bg); background: var(--fg); box-shadow: 0 6px 20px rgba(0, 0, 0, .25); pointer-events: auto; }
+.gx-tip { position: fixed; z-index: 2147483200; max-width: min(320px, calc(100vw - 16px)); padding: 6px 10px; border-radius: 12px; font-size: 13px; line-height: 1.35; color: var(--bg); background: var(--fg); box-shadow: 0 6px 20px rgba(0, 0, 0, .25); pointer-events: auto; }
 .gx-tip[hidden] { display: none; }
 
 /* the panel */
@@ -472,7 +472,7 @@ header.bar.glass, header.sub-nav.glass {
 .a-opts { display: flex; flex-wrap: wrap; gap: 6px; }
 .a-opt { position: relative; }
 .a-opt input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
-.a-opt span { display: inline-block; padding: 8px 12px; min-height: 24px; border-radius: 10px; border: 1px solid var(--line-strong); font-size: 14px; }
+.a-opt span { display: inline-block; padding: 8px 12px; min-height: 24px; border-radius: 12px; border: 1px solid var(--line-strong); font-size: 14px; }
 .a-opt input:checked + span { background: var(--invert-bg); color: var(--invert-fg); border-color: var(--invert-bg); font-weight: 700; }
 .a-opt input:focus-visible + span { outline: 3px solid #8b9bff; outline-offset: 2px; }
 .a-foot { display: flex; justify-content: space-between; gap: 10px; }
@@ -553,7 +553,7 @@ header.bar.glass, header.sub-nav.glass {
 .g-act:hover { filter: brightness(1.06); } .g-act:focus-visible { outline: 2px solid var(--g-accent); outline-offset: 2px; }
 /* compact: one sentence with its link, under a result (the free tools' "Next step") */
 .g-action.compact { padding: 14px 16px; gap: 12px; align-items: center; }
-.g-action.compact .g-sq { width: 32px; height: 32px; border-radius: 10px; } .g-action.compact .g-sq svg { width: 18px; height: 18px; }
+.g-action.compact .g-sq { width: 32px; height: 32px; border-radius: 12px; } .g-action.compact .g-sq svg { width: 18px; height: 18px; }
 .g-action.compact p { margin: 2px 0 0; color: var(--g-ink) !important; }
 .g-action.compact[hidden] { display: none; }
 @media (max-width: 480px) { .g-action { padding: 16px; gap: 12px; } .g-sq { width: 36px; height: 36px; } .g-action-text b, .g-action-text .g-title { font-size: 17px; } }
@@ -729,6 +729,11 @@ html:root body, html:root body.sub-page { background: transparent; }
   :root .co .cx-herol > .co-heroart { top: -6px; right: 50%; transform: translateX(50%); width: 170px; }
   :root .co .co-hero, :root .co .cx-hero { background: linear-gradient(180deg, color-mix(in srgb, var(--a, #4641ff) 12%, var(--page-bg)) 0%, var(--page-bg) 40%); }
 }
+/* on a phone the drawing goes, so Start (or Continue) is on the first screen: the course's own lesson is the picture */
+@media (max-width: 600px) {
+  :root .co .co-hero, :root .co .cx-herol { padding-top: 20px; }
+  :root .co .co-hero > .co-heroart, :root .co .cx-herol > .co-heroart { display: none; }
+}
 
 /* the gleam's colour on the free-tools tiles is each tile's own (--k), on a site's steps the site's */
 :root .g-tiles > li > a { --gleam: var(--k); }
@@ -887,7 +892,7 @@ body.ds { font-family: var(--ds-font-text); }
 :is(header.bar, header.sub-nav) .gx-searchbtn:hover { background: rgba(var(--ink-rgb), .08); border-color: transparent; }
 @media (max-width: 640px) { :is(header.bar, header.sub-nav) .gx-searchbtn { width: 44px; height: 44px; min-width: 44px; padding: 0; justify-content: center; background: transparent; border-radius: 50%; } }
 /* sign in: readable, not faint */
-:is(header.bar, header.sub-nav) :is(.hub-signin, .signin, .right .link) { color: var(--fg) !important; font-weight: 500; font-size: 14.5px; padding: 8px 6px; border-radius: 8px; }
+:is(header.bar, header.sub-nav) :is(.hub-signin, .signin, .right .link) { color: var(--fg) !important; font-weight: 500; font-size: 14.5px; padding: 8px 6px; border-radius: 12px; }
 :is(header.bar, header.sub-nav) :is(.hub-signin, .signin, .right .link):hover { background: rgba(var(--ink-rgb), .06); }
 /* the one primary action: filled, compact, no glow */
 :is(header.bar, header.sub-nav) .btn.lg { padding: 9px 18px; font-size: 14.5px; }
@@ -895,3 +900,21 @@ body.ds { font-family: var(--ds-font-text); }
 :is(header.bar, header.sub-nav) .btn.lg { box-shadow: 0 1px 2px rgba(0, 0, 0, .12) !important; }
 /* the logo: one size everywhere */
 .bar .brand svg { width: 30px; height: 30px; }
+
+/* ---------- One calm style (the site audit, Dec 2026) ----------
+   Buttons are flat: no glass, no shine, no coloured glow. The main action is solid ink on a light page (white on a dark
+   one); every other button is an outline. The colours are taken at :root, so a button that sets light-scheme tokens
+   for itself (.btn-light) still follows the page's theme. (:not(#calm) lifts these past the older glass rules.) */
+:root { --calm-solid: var(--invert-bg); --calm-on-solid: var(--invert-fg); --calm-outline: var(--line-strong); --calm-text: var(--fg); --calm-hover: rgba(var(--ink-rgb), .06); }
+:root:not(#calm) .btn { background: transparent; color: var(--calm-text); border: 1px solid var(--calm-outline); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+:root:not(#calm) .btn::before, :root:not(#calm) .btn::after { content: none; }
+:root:not(#calm) .btn:hover { background: var(--calm-hover); transform: none; }
+:root:not(#calm) :is(.btn.btn-primary, .btn.btn-light) { background: var(--calm-solid); color: var(--calm-on-solid); border-color: var(--calm-solid); }
+:root:not(#calm) :is(.btn.btn-primary, .btn.btn-light):hover { background: var(--calm-solid); opacity: .88; }
+:root:not(#calm) :is(.btn.btn-primary, .btn.btn-light) .co-ic { color: inherit; }
+/* One breadcrumb style everywhere (free pages .crumbs, courses .cx-crumbs, Explore .gx-ex-crumbs, the app .lo-crumbs):
+   small sentence-case text, muted links that underline on hover, a › between, and the current page in full colour */
+:root:not(#calm) :is(.crumbs, .cx-crumbs, .gx-ex-crumbs, .lo-crumbs) { font: 500 13px/1.4 var(--sans) !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--mute); }
+:root:not(#calm) :is(.crumbs, .cx-crumbs, .gx-ex-crumbs, .lo-crumbs) a { color: var(--mute) !important; font-weight: 500 !important; text-decoration: none; }
+:root:not(#calm) :is(.crumbs, .cx-crumbs, .gx-ex-crumbs, .lo-crumbs) a:hover { color: var(--fg); text-decoration: underline; text-underline-offset: 3px; }
+:root:not(#calm) :is(.crumbs, .cx-crumbs, .gx-ex-crumbs, .lo-crumbs) :is([aria-current], li:last-child) { color: var(--fg) !important; font-weight: 600 !important; }

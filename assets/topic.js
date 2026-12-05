@@ -45,7 +45,7 @@ export async function mount() {
     if (t === "md") { act("export"); copy(md(), msg, "Copied as Markdown: paste it into Notion, Obsidian or a doc."); }
     if (t === "slides") { act("export"); const s = slides(); copy(`${s}\n(from ${page})`, msg, `Copied ${s.split("\n").length} slide bullets. Read aloud, they take about ${speakMinutes(s)} minutes at 130 words a minute.`); }
     if (t === "prompt") copy(prompt(), msg, "Study prompt copied: paste it into Notes Studio's chat with your own notes, or any assistant.");
-    if (t === "embed") { act("share"); copy(`<iframe src="${page}?embed=1#cards" title="${esc(D.title)} flashcards" width="100%" height="620" style="border:0;border-radius:14px;max-width:760px" loading="lazy"></iframe>\n<p style="font:12px sans-serif">${esc(D.title)} flashcards by <a href="${page}">Gradify</a></p>`, msg, "Embed code copied: paste it into your blog, school site or Notion (/embed)."); }
+    if (t === "embed") { act("share"); copy(`<iframe src="${page}?embed=1#cards" title="${esc(D.title)} flashcards" width="100%" height="620" style="border:0;border-radius:12px;max-width:760px" loading="lazy"></iframe>\n<p style="font:12px sans-serif">${esc(D.title)} flashcards by <a href="${page}">Gradify</a></p>`, msg, "Embed code copied: paste it into your blog, school site or Notion (/embed)."); }
     if (t === "csv") {
       say("Building the full deck…");
       let rows = cardsText();

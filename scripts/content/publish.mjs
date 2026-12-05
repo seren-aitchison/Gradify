@@ -1,6 +1,8 @@
 // Publish-to-course: AI-checked and expert-reviewed drafts become lessons in their subject's course, through the
-// rolling PR (merging it is the owner's approval). Each subject gets one published unit, "Specification lessons",
-// with one module per topic, generated into two files:
+// rolling PR (merging it is the owner's approval). Each subject gets one published unit, named for the level its lessons
+// are written at ("GCSE Biology"), with one module per topic of the specification they teach ("Cell biology"): the
+// library's home for them. Students reach them through a qualification track (kit/tracks/,
+// docs/architecture/QUALIFICATION-TRACKS.md), never through a unit named after a specification. Two files:
 //   kit/courses/<subject>/published.js   the unit's syllabus block, permanent lesson ids, blurb, track and QA record
 //   kit/courses/<subject>/notes/uNN.js   the lessons, each with a TIER: label learners see
 // The course files import published.js once (installHooks adds the import the first time), so the subject's own
@@ -15,6 +17,26 @@ import { loadStore, saveStore, linkPublished } from "./mapstore.mjs";
 import { loadIndex } from "../curriculum/engine.mjs";
 import { checkTiers } from "./report.mjs";
 import { titleKey } from "../../kit/course/syllabus.js";
+import { SPECS as REGISTRY, QUAL_TYPES } from "../../kit/curriculum/uk.js";
+
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+/**
+ * Where a published lesson sits in the library, from its first requirement: the specification topic it teaches
+ * (aqa-gcse-biology:4.1.1.1.a → 4.1 "Cell biology") and the level it's written at ("GCSE"). Null when the requirement
+ * isn't a registered specification with an imported index (the content engine's topic title is used instead).
+ */
+export function placeOf(reqs = []) {
+  const id = String(reqs[0] || ""), fw = id.split(":")[0], ref = id.slice(fw.length + 1), reg = REGISTRY.find((x) => x.id === fw);
+  if (!reg || !ref) return null;
+  const top = ref.split(".").slice(0, 2).join("."), sec = loadIndex(fw)?.sections?.find((x) => x.ref === top);
+  return { level: QUAL_TYPES[reg.qual]?.name || null, ref: top, topic: sec?.title || null };
+}
+/** the published unit's title: its lessons' level and the subject ("GCSE Biology"), or "<Subject> lessons" if they're mixed */
+export function unitTitle(subject, meta) {
+  const levels = new Set(Object.values(meta).map((m) => placeOf(m.reqs)?.level || null));
+  const [only] = levels;
+  return levels.size === 1 && only ? `${only} ${cap(subject)}` : `${cap(subject)} lessons`;
+}
 
 export const LABEL = { "ai-verified": "AI-checked", "expert-approved": "Expert-reviewed" };
 const courseFile = (subject, f) => out(`kit/courses/${subject}/${f}`);
@@ -90,7 +112,7 @@ export async function publish(subject, { preview = false, topic = null } = {}) {
       // every TIER: line in the draft goes; the only label is the one the ledger's tier gives
       const lines = text.split("\n").filter((x) => !/^\s*TIER:/.test(x));
       texts.set(id, [lines[0], `TIER: ${label}`, ...lines.slice(1)].join("\n"));
-      meta[id] = { topic: topicId, module: e.title || topicId.split("/")[1], tier: label, hash: l.hash, reqs: l.reqs, publishedOn: today(), ...(l.approvedBy ? { approvedBy: l.approvedBy } : {}) };
+      meta[id] = { topic: topicId, module: placeOf(l.reqs)?.topic || e.title || topicId.split("/")[1], tier: label, hash: l.hash, reqs: l.reqs, publishedOn: today(), ...(l.approvedBy ? { approvedBy: l.approvedBy } : {}) };
       (was ? updated : added).push(`${id} ${l.title} · ${label}`);
       if (!preview) linked.push({ id, reqs: l.reqs || [], text, by: l.built?.models?.review || "content-engine" });
     }
@@ -99,16 +121,19 @@ export async function publish(subject, { preview = false, topic = null } = {}) {
   // module membership comes from each lesson's final record, so a lesson moved to another topic appears once
   const modules = new Map();
   for (const [id, m] of Object.entries(meta)) if (texts.has(id)) { if (!modules.has(m.module)) modules.set(m.module, []); modules.get(m.module).push(id); }
-  const order = [...modules].map(([m, idsIn]) => ({ m, idsIn }));
-  const syllabus = `${n}. Specification lessons\n${order.map(({ m, idsIn }) => `> ${m}\n${idsIn.map((id) => `* ${ids[id]}`).join("\n")}`).join("\n")}`;
+  // modules in the specification's order (4.1 before 4.2), then any without one
+  const rank = (idsIn) => placeOf(meta[idsIn[0]].reqs)?.ref.split(".").map(Number) || [Infinity];
+  const order = [...modules].map(([m, idsIn]) => ({ m, idsIn })).sort((a, b) => { const x = rank(a.idsIn), y = rank(b.idsIn); for (let i = 0; i < Math.max(x.length, y.length); i++) if ((x[i] ?? -1) !== (y[i] ?? -1)) return (x[i] ?? -1) - (y[i] ?? -1); return 0; });
+  const title = unitTitle(subject, Object.fromEntries([...texts.keys()].map((id) => [id, meta[id]])));
+  const syllabus = `${n}. ${title}\n${order.map(({ m, idsIn }) => `> ${m}\n${idsIn.map((id) => `* ${ids[id]}`).join("\n")}`).join("\n")}`;
   const next_P = {
-    n, id: uid, title: "Specification lessons", syllabus, ids, lessons: meta,
-    blurb: "Lessons written for exam-board specifications by Gradify's content engine and checked against cited sources. Each one says whether AI or a subject expert checked it.",
-    track: { name: "Specification lessons", units: [n], from: "#64748b", to: "#0ea5a4" },
+    n, id: uid, title, syllabus, ids, lessons: meta,
+    blurb: "Lessons written at exam level, each teaching the requirements of the qualifications that need it, and checked against cited sources. Each one says whether AI or a subject expert checked it.",
+    track: { name: title, units: [n], from: "#64748b", to: "#0ea5a4" },
     qa: { standard: 3, reviewed: null, sources: null, signoff: null },
   };
   const body = order.flatMap(({ idsIn }) => idsIn.map((id) => texts.get(id))).join("\n\n");
-  writeFileSync(notesFile, `// Specification lessons: generated by scripts/content/publish.mjs from the content engine's checked drafts
+  writeFileSync(notesFile, `// ${title}: generated by scripts/content/publish.mjs from the content engine's checked drafts
 // (content/drafts/, content/ledger/${subject}.json). Each lesson's TIER: line is the label learners see. Edit the draft and
 // run it back through the engine rather than editing here: the next publish replaces this file.
 export default \`

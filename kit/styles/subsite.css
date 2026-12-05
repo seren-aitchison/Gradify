@@ -16,7 +16,7 @@
 /* top bar */
 .sub-nav { display: flex; align-items: center; gap: 22px; padding: 10px 12px 10px 14px; margin-top: 12px; border-radius: 12px; margin-inline: calc(-1 * var(--bar-bleed)); }
 .sub-brand { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-weight: 700; font-size: 19px; letter-spacing: -.02em; text-decoration: none; color: var(--fg); }
-.sub-brand .icon { width: 38px; height: 38px; border-radius: 11px; }
+.sub-brand .icon { width: 38px; height: 38px; border-radius: 12px; }
 .sub-brand .icon .ico { width: 19px; height: 19px; }
 .sub-links { display: flex; gap: 4px; margin-left: 12px; }
 .sub-links a { padding: 8px 12px; border-radius: 999px; font-size: 15px; color: var(--mute); text-decoration: none; }
@@ -53,7 +53,7 @@
   position: absolute; top: calc(100% + 8px); right: 0; min-width: 200px; z-index: 40; display: flex; flex-direction: column; padding: 8px; border-radius: 12px;
   background: light-dark(#ffffff, #0e0e0e); border: 1px solid var(--line-strong); box-shadow: inset 0 1px 0 var(--edge), 0 24px 50px -20px rgba(0, 0, 0, .9);
 }
-.sub-more-list a { border-radius: 10px; }
+.sub-more-list a { border-radius: 12px; }
 
 /* hero */
 .sub-hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 44px; align-items: center; padding: 72px 0 64px; }
@@ -261,14 +261,14 @@ body.map-embedded .aurora { display: none; }
 .sub-page :is(.sm-steps li, .sm-topic, .sm-feature, .sm-profile, .sm-levels li, .sm-faq details).glass {
   background: var(--g-tile); border: 1px solid var(--g-edge); box-shadow: var(--g-shadow); -webkit-backdrop-filter: none; backdrop-filter: none; border-radius: 12px; }
 .sub-page .sm-levels li.glass { border-radius: 12px; }
-.sub-page .sm-steps em { border-radius: 11px; box-shadow: none; }
+.sub-page .sm-steps em { border-radius: 12px; box-shadow: none; }
 .sub-page .sm-topic { transition: transform .32s cubic-bezier(.32, .72, 0, 1), box-shadow .32s cubic-bezier(.32, .72, 0, 1); }
 .sub-page a.sm-topic:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgba(22, 22, 48, .06), 0 12px 28px rgba(22, 22, 48, .1); }
-.sub-page .sm-topic .go { width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; font-size: 0; top: 18px; right: 18px;
+.sub-page .sm-topic .go { width: 30px; height: 30px; border-radius: 12px; display: grid; place-items: center; font-size: 0; top: 18px; right: 18px;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 16px no-repeat, var(--accent); }
 .sub-page a.sm-topic:hover .go { transform: translateX(2px); }
 .sub-page .sm-faq summary { align-items: center; }
-.sub-page .sm-faq summary::after { content: ""; flex: none; width: 26px; height: 26px; border-radius: 9px; background: var(--accent); transition: transform .32s cubic-bezier(.32, .72, 0, 1);
+.sub-page .sm-faq summary::after { content: ""; flex: none; width: 26px; height: 26px; border-radius: 12px; background: var(--accent); transition: transform .32s cubic-bezier(.32, .72, 0, 1);
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='9' fill='%23000' fill-opacity='.16'/%3E%3Cpath d='M8 11l5 5 5-5' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 26px no-repeat;
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='9' fill='%23000' fill-opacity='.16'/%3E%3Cpath d='M8 11l5 5 5-5' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 26px no-repeat; }
 .sub-page .sm-faq details[open] summary::after { transform: rotate(180deg); }
@@ -297,11 +297,11 @@ body.map-embedded .aurora { display: none; }
    Gradify mark, and the current page marked the same way, in the page's colour with the small gradient under it,
    instead of a grey pill */
 .sub-brand { gap: 10px; font-size: 18px; }
-.sub-brand .icon { width: 32px; height: 32px; border-radius: 9px; }
+.sub-brand .icon { width: 32px; height: 32px; border-radius: 12px; }
 .sub-brand .icon .ico { width: 17px; height: 17px; }
-.sub-links a { position: relative; border-radius: 10px; font-weight: 500; transition: color .15s, background .15s; }
+.sub-links a { position: relative; border-radius: 12px; font-weight: 500; transition: color .15s, background .15s; }
 .sub-links a[aria-current="page"] { color: var(--fg); background: transparent; }
 .sub-links a::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 2px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #4641ff, #f055dd, #ff5600, #ffc002); opacity: 0; transform: scaleX(.4); transition: opacity .2s, transform .2s; }
 .sub-links a[aria-current="page"]::after { opacity: 1; transform: scaleX(1); }
-.sub-links .sub-more summary { border-radius: 10px; }
+.sub-links .sub-more summary { border-radius: 12px; }
 .sub-right { gap: 10px; }

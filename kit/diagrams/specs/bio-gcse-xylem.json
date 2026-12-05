@@ -1,0 +1,38 @@
+{
+ "id": "bio-gcse-xylem",
+ "renderer": "section",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cell specialisation",
+ "title": "Xylem: tubes of dead cells",
+ "caption": "Xylem cells are dead and joined end to end, with no end walls between them, making long hollow tubes that carry water and mineral ions up the plant. Lignin strengthens their walls.",
+ "alt": "Two tall xylem tubes side by side, with bands of lignin along their walls and open joins where one cell meets the next.",
+ "description": [
+  "Xylem cells are dead: no nucleus or cytoplasm.",
+  "The end walls have gone, so the cells form a continuous tube.",
+  "Lignin strengthens the walls in rings or spirals."
+ ],
+ "template": "xylem",
+ "labels": [
+  "vessel element",
+  "lignin",
+  "no end wall"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "noEndWalls",
+   "text": "no end walls: the tube is continuous"
+  },
+  {
+   "type": "fact",
+   "id": "deadCells",
+   "text": "the cells are dead (no nucleus)"
+  },
+  {
+   "type": "fact",
+   "id": "lignified",
+   "text": "the walls are strengthened with lignin"
+  }
+ ]
+}

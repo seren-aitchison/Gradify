@@ -505,7 +505,9 @@ export const TRACKS = [
 ];
 
 export const PATHS = [
-  { id: "gcse", name: "GCSE Biology", sub: "The core of secondary-school biology: cells, biomolecules, genetics, the human body and ecosystems.", units: [1, 2, 3, 4, 7, 11] },
+  // replaced in the course by the AQA GCSE Biology qualification track (kit/tracks/): hidden from the Paths list, still
+  // followed by anyone who chose it, and still published as a study plan page (/study-plan/biology-gcse/)
+  { id: "gcse", name: "GCSE Biology", sub: "The core of secondary-school biology: cells, biomolecules, genetics, the human body and ecosystems.", units: [1, 2, 3, 4, 7, 11], hidden: true },
   { id: "alevel", name: "A level Biology", sub: "Everything for A level and equivalent exams, from cells to ecosystems.", units: [1, 2, 3, 4, 5, 6, 7, 8, 10, 11] },
   { id: "year1", name: "University year 1", sub: "The first-year core of a biological sciences degree.", units: [2, 3, 4, 5, 9, 14] },
   { id: "medicine", name: "Pre-medicine and human biology", sub: "The biology behind medicine: cells, physiology, microbes and immunity.", units: [2, 3, 7, 9, 10, 5] },
