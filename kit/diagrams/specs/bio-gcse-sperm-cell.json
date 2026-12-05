@@ -1,0 +1,46 @@
+{
+ "id": "bio-gcse-sperm-cell",
+ "renderer": "section",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cell specialisation",
+ "title": "A sperm cell",
+ "caption": "A sperm cell is built to reach an egg and join with it: a tail to swim, a middle section packed with mitochondria to release energy for the tail, and an acrosome of enzymes capping the head. Not to scale.",
+ "alt": "A sperm cell drawn side on: an oval head with a cap over its front and a nucleus inside, a short middle section filled with mitochondria, and a long wavy tail.",
+ "description": [
+  "The head carries the nucleus, with half the usual amount of genetic material.",
+  "The acrosome is a cap of enzymes over the front of the head.",
+  "Mitochondria fill the middle section, between the head and the tail.",
+  "The long tail beats to move the cell."
+ ],
+ "template": "sperm",
+ "labels": [
+  "acrosome",
+  "head",
+  "nucleus",
+  "mitochondria",
+  "tail"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "acrosomeAtTip",
+   "text": "the acrosome is at the front of the head"
+  },
+  {
+   "type": "fact",
+   "id": "mitoBehindHead",
+   "text": "the mitochondria are in the middle section, between head and tail"
+  },
+  {
+   "type": "fact",
+   "id": "manyMito",
+   "text": "there are many mitochondria"
+  },
+  {
+   "type": "fact",
+   "id": "longTail",
+   "text": "the tail is long compared with the head"
+  }
+ ]
+}

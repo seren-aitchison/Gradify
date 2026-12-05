@@ -35,13 +35,13 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-467 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **107 strong** (a lesson that very likely teaches it), **260 moderate** (a related lesson, which may teach all or part of it) and **100 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+465 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **105 strong** (a lesson that very likely teaches it), **260 moderate** (a related lesson, which may teach all or part of it) and **100 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
 | Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|
-| 4.1 Cell biology | 63 | 8 | 19 | 30 | 6 |
+| 4.1 Cell biology | 63 | 10 | 17 | 30 | 6 |
 | 4.2 Organisation | 65 | 0 | 19 | 34 | 12 |
 | 4.3 Infection and response | 48 | 0 | 9 | 24 | 15 |
 | 4.4 Bioenergetics | 27 | 0 | 4 | 15 | 8 |
@@ -186,18 +186,17 @@ A lesson proposed for many statements is either central to the specification or 
 | u07-25 Kidney function | 7 | 3 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.i, 4.5.3.3.k, 4.5.3.3.l |
 | u08-32 Plant reproduction | 7 | 1 | 4.6.1.1.b, 4.6.1.1.c, 4.6.1.1.d, 4.6.1.3.a, 4.6.1.3.b, 4.6.1.3.c, 4.6.1.3.d |
 | u11-08 Energy flow | 7 | 2 | 4.4.2.1.b, 4.7.4.3.b, 4.7.4.3.c, 4.7.4.3.d, 4.7.4.3.f, 4.7.4.3.g, 4.7.5.2.a |
-| u02-30 Cellular organisation | 6 | 2 | 4.1.1.3.a, 4.2.1.a, 4.2.1.b, 4.2.1.c, 4.2.1.d, 4.3.1.9.f |
 | u05-04 Meiosis | 6 | 2 | 4.6.1.1.c, 4.6.1.2.a, 4.6.1.2.b, 4.6.1.2.c, 4.6.1.2.d, 4.6.3.3.c |
 | u07-24 Renal system | 6 | 2 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.k, 4.5.3.3.m |
 | u12-01 Foundations of biotechnology | 6 | 0 | 4.6.2.3.a, 4.6.2.3.b, 4.6.2.3.c, 4.6.2.3.e, 4.6.2.4.e, 4.6.2.4.i |
 | u01-05 Classification and taxonomy | 5 | 1 | 4.6.3.6.a, 4.6.4.b, 4.6.4.c, 4.6.4.d, 4.6.4.g |
+| u02-30 Cellular organisation | 5 | 1 | 4.2.1.a, 4.2.1.b, 4.2.1.c, 4.2.1.d, 4.3.1.9.f |
 | u05-01 Cell cycle | 5 | 0 | 4.1.2.2.a, 4.1.2.2.b, 4.1.2.2.c, 4.1.2.2.d, 4.1.2.2.f |
 | u05-03 Mitosis | 5 | 1 | 4.1.2.2.a, 4.1.2.2.d, 4.1.2.2.e, 4.1.2.2.f, 4.6.2.5.b |
 | u07-03 Nervous system | 5 | 1 | 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.1.e |
 | u07-30 Immune system | 5 | 2 | 4.3.1.6.a, 4.3.1.6.b, 4.3.1.6.c, 4.3.1.6.d, 4.3.2.1.b |
 | u07-33 Skin and thermoregulation | 5 | 0 | 4.5.2.4.a, 4.5.2.4.b, 4.5.2.4.c, 4.5.2.4.d, 4.5.3.3.c |
 | u02-23 Active transport | 4 | 2 | 4.1.3.3.a, 4.1.3.3.b, 4.1.3.3.c, 4.1.3.3.d |
-| u02-25 Cell specialisation | 4 | 1 | 4.1.1.3.b, 4.1.1.4.a, 4.1.1.4.b, 4.1.1.4.c |
 | u03-28 Nucleic acids | 4 | 0 | 4.6.1.5.a, 4.6.1.5.b, 4.6.1.5.d, 4.6.1.5.e |
 | u04-07 Genomes | 4 | 2 | 4.6.1.4.a, 4.6.1.4.d, 4.6.1.4.e, 4.6.1.5.m |
 | u04-22 Genotype and phenotype | 4 | 1 | 4.6.1.6.c, 4.6.2.1.a, 4.6.2.1.b, 4.6.2.1.c |
@@ -214,6 +213,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u01-16 Scientific notation | 3 | 0 | 4.1.1.6.h, 4.2.2.5.f, 4.2.2.6.f |
 | u02-03 Eukaryotic cells | 3 | 0 | 4.1.2.1.b, 4.1.2.2.c, 4.6.2.5.c |
 | u02-21 Osmosis | 3 | 1 | 4.1.3.2.a, 4.1.3.2.RP3, 4.5.3.3.f |
+| u02-25 Cell specialisation | 3 | 0 | 4.1.1.4.a, 4.1.1.4.b, 4.1.1.4.c |
 | u03-17 Protein primary structure | 3 | 0 | 4.6.1.4.c, 4.6.1.5.c, 4.6.1.5.h |
 | u03-29 DNA and RNA | 3 | 0 | 4.6.1.4.a, 4.6.1.4.b, 4.6.1.5.g |
 | u04-20 Mendelian genetics | 3 | 0 | 4.6.3.3.a, 4.6.3.3.b, 4.6.3.3.d |
@@ -275,7 +275,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 | u14-18 Data visualisation | 2 | 1 | 4.1.3.2.c, 4.7.2.1.g |
 
-221 of 393 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+221 of 394 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -290,8 +290,8 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.1.1.2.d | Animal and plant cells | content | 15 | Provisionally mapped — awaiting verification | strong | u15-02 |
 | 4.1.1.2.e | Animal and plant cells | skill | 16 | Provisionally mapped — awaiting verification | moderate | u15-02 |
 | 4.1.1.2.RP1 | Animal and plant cells | practical | 16 | Awaiting verification | moderate | u02-05 |
-| 4.1.1.3.a | Cell specialisation | skill | 16 | Awaiting verification | strong | u02-30 |
-| 4.1.1.3.b | Cell specialisation | content | 16 | Awaiting verification | strong | u02-25 |
+| 4.1.1.3.a | Cell specialisation | skill | 16 | Provisionally mapped — awaiting verification | strong | u15-03 |
+| 4.1.1.3.b | Cell specialisation | content | 16 | Provisionally mapped — awaiting verification | strong | u15-03 |
 | 4.1.1.4.a | Cell differentiation | skill | 16 | Awaiting verification | moderate | u02-27, u10-10, u02-25 |
 | 4.1.1.4.b | Cell differentiation | content | 16 | Awaiting verification | moderate | u02-25 |
 | 4.1.1.4.c | Cell differentiation | content | 16 | Awaiting verification | moderate | u02-25 |

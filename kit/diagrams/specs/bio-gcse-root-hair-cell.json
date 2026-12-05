@@ -1,0 +1,37 @@
+{
+ "id": "bio-gcse-root-hair-cell",
+ "renderer": "section",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cell specialisation",
+ "title": "A root hair cell",
+ "caption": "A root hair cell has a long, thin root hair that grows out into the soil, giving a large surface area for absorbing water and mineral ions. It has no chloroplasts: it is underground, out of the light. Not to scale.",
+ "alt": "A plant cell with a cell wall, a cell membrane, a large vacuole and cytoplasm, and a long thin finger of the cell, the root hair, reaching out to the right with the nucleus near its base.",
+ "description": [
+  "The cell has a cellulose cell wall, a cell membrane and cytoplasm.",
+  "A large permanent vacuole holds cell sap.",
+  "The root hair is a long, thin extension of the cell.",
+  "There are no chloroplasts."
+ ],
+ "template": "roothair",
+ "labels": [
+  "cell wall",
+  "cell membrane",
+  "permanent vacuole",
+  "cytoplasm",
+  "nucleus",
+  "root hair"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "noChloroplasts",
+   "text": "the cell has no chloroplasts"
+  },
+  {
+   "type": "fact",
+   "id": "longHair",
+   "text": "the root hair is longer than the rest of the cell is wide"
+  }
+ ]
+}

@@ -7,7 +7,7 @@ These checks are mechanical. They find text that won't display as written (swall
 | Course | Notes files | Lines | NUM questions | Hard failures | Arithmetic to check | NUM explanations to check | Source links |
 |---|---|---|---|---|---|---|---|
 | art | 12 | 8,471 | 18 | 0 | 0 | 0 | 0 |
-| biology | 15 | 16,333 | 63 | 0 | 0 | 3 | 0 |
+| biology | 15 | 16,426 | 64 | 0 | 0 | 4 | 0 |
 | business | 11 | 8,985 | 54 | 0 | 0 | 0 | 0 |
 | careers | 11 | 6,619 | 12 | 0 | 0 | 0 | 0 |
 | chemistry | 18 | 16,935 | 153 | 0 | 0 | 7 | 0 |
@@ -50,6 +50,7 @@ Allowed exceptions (correct in context):
 - 🔍 u02: answer 20000 doesn't appear in the explanation of "A mitochondrion is 2 µm long and appears 40 mm long in an electron mic"
 - 🔍 u04: answer 0.5 doesn't appear in the explanation of "In a cross Aa × Aa, what fraction of offspring are expected to be hete"
 - 🔍 u04: answer 0.67 doesn't appear in the explanation of "Two carriers of an autosomal recessive condition have an unaffected ch"
+- 🔍 u15: answer 10000 doesn't appear in the explanation of "A question gives an axon of a nerve cell as 0.9 m long, and the cell b"
 
 ## chemistry
 
