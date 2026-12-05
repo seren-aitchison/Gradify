@@ -146,7 +146,7 @@ export function mountExplore(root) {
     const chapters = tree.filter((u) => stage === "all" || String(u.stageIndex) === stage || u.id === focusUnit);
     // the course as chapters (accordions) or as its mastery map; arriving at a chapter always shows the chapters
     const view = focusUnit ? "chapters" : pref("explore", "view", "chapters");
-    root.innerHTML = `${crumbs([["Gradify", "/"], ["Explore", "#/"], ...(g ? [[g.title, "#/"]] : []), [c.site, site ? pathOf(site) : "#/"], [c.n, `#/course/${c.s}`]])}
+    root.innerHTML = `${crumbs([["Gradify", "/"], ["Explore", "#/"], [c.site, site ? pathOf(site) : "#/"], [c.n, `#/course/${c.s}`]])}
       <header class="gx-ex-course">
         <div class="gx-ex-ctitle">${tileHtml(site, 56)}<div><span class="gx-kicker">${esc(c.site)} · course</span><h1>${esc(c.n)}</h1>
         <p class="gx-ex-meta"><span>${c.units.length} ${esc(c.U.toLowerCase())}s</span><span>${tree.reduce((a, u) => a + u.topics.length, 0)} topics</span><span>${total} lessons</span><span>≈ ${hours(mins)} in all</span></p></div></div>

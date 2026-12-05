@@ -3770,7 +3770,7 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 /* Revise cards: one link style on all four (text and arrow); a card with nothing to do yet is greyed, not different */
 .cx-rcard .cx-rgo { display: inline-flex; align-items: center; gap: 4px; font-weight: 650; }
 .cx-rcard .cx-rgo .co-ic { width: 14px; height: 14px; }
-.cx-rcard.off .cx-rgo { opacity: .55; }
+.cx-rcard.off .cx-rgo { opacity: 1; color: var(--mute); }   /* greyed by colour, not opacity, so it keeps 4.5:1 contrast */
 /* phones: nothing shows above the lesson toolbar either (it sits 10px below the top) */
 @media (max-width: 1099px) { :root .co.co-reading .cx-lbar { box-shadow: 0 -12px 0 0 var(--bg) !important; } }
 /* room for a callout's corner drawing (kit/styles/lesson-layout.css "mini diagrams") */
