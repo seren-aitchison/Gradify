@@ -96,4 +96,6 @@ for (const f of readdirSync(SPECS).filter((f) => f.endsWith(".json")).sort()) {
   for (const c of checks.filter((c) => !c.ok)) console.log(`    ✗ ${c.name}: ${c.detail || ""}`);
 }
 writeFileSync(MANIFEST, `${JSON.stringify(manifest, null, 1)}\n`);
+// which lessons show which diagrams, for the topic tiles on specification pages (kit/ui/pathways.js)
+await (await import("./lesson-index.mjs")).writeIndex();
 process.exit(failed ? 1 : 0);

@@ -24,8 +24,8 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 | study plan | 209 | 205 |
 | private / app | 102 | 0 |
 | lesson | 85 | 84 |
-| tool | 70 | 70 |
 | practice questions | 70 | 70 |
+| tool | 70 | 70 |
 | guide | 43 | 43 |
 | feature | 41 | 38 |
 | course | 34 | 33 |
