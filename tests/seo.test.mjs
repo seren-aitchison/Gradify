@@ -10,7 +10,7 @@ import { existsSync } from "node:fs";
 import { SEO_FOLDERS, SEO_FILES, INDEXNOW_KEY } from "../scripts/seo/folders.mjs";
 import { PUBLISH } from "../scripts/build-site.mjs";
 import { sitemapUrls } from "../scripts/build-sitemap.mjs";
-import { creditMean, classify, degreeAverage, degreeTracker, degreeIntel, neededOnFinal, weighted, gpa, countdown, reviewDates, ics } from "../assets/study-tools.js";
+import { creditMean, classify, degreeAverage, degreeTracker, degreeIntel, neededOnFinal, neededByLetter, weighted, gpa, gpaReport, countdown, reviewDates, ics } from "../assets/study-tools.js";
 import { aiSource, touchFrom } from "../kit/core/attribution.js";
 
 const read = (f) => readFile(new URL(`../${f}`, import.meta.url), "utf8");
@@ -422,4 +422,18 @@ test("lesson pages answer questions the way students ask them, each a heading wi
   const law = files.get("lessons/law/u01-12/index.html");
   assert.match(law, /<h3 id="q-what-happened-in-pepper-v-hart">What happened in Pepper v Hart\?<\/h3>/);
   assert.match(files.get("lessons/biology/u02-04/index.html"), /<li id="lysosomes"><b>Lysosomes<\/b>/);
+});
+
+test("GPA: weighted (honors +0.5, AP +1, none on an F), A+ as 4.3, and cumulative with the transcript so far", () => {
+  const r = gpaReport([{ grade: "A", credits: 3, level: "ap" }, { grade: "B", credits: 3, level: "honors" }, { grade: "F", credits: 3, level: "ap" }]);
+  assert.equal(r.term.toFixed(2), "2.33"); assert.equal(r.weighted.toFixed(2), "2.83"); assert.equal(r.bonus, true); assert.equal(r.cumulative, null);
+  assert.equal(gpaReport([{ grade: "A+", credits: 3 }], { aplus: "4.3" }).term, 4.3);
+  const c = gpaReport([{ grade: "A", credits: 15, level: "regular" }], { prevGpa: "3.0", prevCredits: "45" });
+  assert.equal(c.cumulative, 3.25); assert.equal(c.totalCredits, 60); assert.equal(c.bonus, false);
+  assert.equal(gpaReport([{ grade: "", credits: 3 }]), null);
+});
+
+test("final grade: what the final needs for each letter grade", () => {
+  assert.deepEqual(neededByLetter(65, 40).map((r) => Math.round(r.need * 10) / 10), [127.5, 102.5, 77.5, 52.5]);
+  assert.equal(neededByLetter(93, 25)[0].need, 81);
 });

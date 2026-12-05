@@ -21,8 +21,11 @@ export function coverage(points, text, need = 0.6) {
 
 // ---------- references ----------
 const names = (s) => String(s).split(/;|\band\b|&/).map((x) => x.trim()).filter(Boolean).map((n) => { const [last, first = ""] = n.includes(",") ? n.split(",").map((x) => x.trim()) : [n.split(" ").pop(), n.split(" ").slice(0, -1).join(" ")]; return { last, first, init: first.split(/[\s.-]+/).filter(Boolean).map((p) => `${p[0].toUpperCase()}.`).join(" ") }; });
+// full names for MLA and Chicago: "Roediger, Henry L." (first author) and "Jeffrey D. Karpicke" (the rest)
+const given = (x) => x.first.replace(/\b([A-Z])\b(?!\.)/g, "$1.");
+const inv = (x) => (x.first ? `${x.last}, ${given(x)}` : x.last), fwd = (x) => `${given(x)} ${x.last}`.trim();
 const joinAll = (list, sep, last) => (list.length <= 1 ? list.join("") : `${list.slice(0, -1).join(sep)}${last}${list.at(-1)}`);
-/** a reference and its in-text form. style: harvard | apa | vancouver | ieee; type: journal | book | web */
+/** a reference and its in-text form. style: harvard | apa | mla | chicago | vancouver | ieee; type: journal | book | web */
 export function cite(style, type, f) {
   const a = names(f.authors || "Anon."), y = f.year || "n.d.", t = f.title || "Untitled", src = f.source || "", vol = f.volume || "", iss = f.issue || "", pp = f.pages || "", link = f.url || f.doi || "", acc = f.accessed || "";
   const doi = f.doi ? (f.doi.startsWith("http") ? f.doi : `https://doi.org/${f.doi}`) : f.url || "";
@@ -40,6 +43,24 @@ export function cite(style, type, f) {
     const au = joinAll(a.map((x) => `${x.init} ${x.last}`.trim()), ", ", a.length > 2 ? ", and " : " and ");
     const ref = type === "journal" ? `[1] ${au}, "${t}," *${src}*${vol ? `, vol. ${vol}` : ""}${iss ? `, no. ${iss}` : ""}${pp ? `, pp. ${pp}` : ""}, ${y}${f.doi ? `, doi: ${f.doi.replace(/^https?:\/\/doi.org\//, "")}` : ""}.` : type === "book" ? `[1] ${au}, *${t}*${f.edition ? `, ${f.edition} ed` : ""}. ${f.place ? `${f.place}: ` : ""}${f.publisher || src}, ${y}.` : `[1] ${au}, "${t}," ${src ? `${src}, ` : ""}${y}. [Online]. Available: ${link}${acc ? ` (accessed ${acc})` : ""}.`;
     return { ref, intext: "[1], numbered in order of first citation" };
+  }
+  if (style === "mla") {
+    // MLA 9th edition: full names, first author inverted; three or more authors become "et al."
+    const au = a.length >= 3 ? `${inv(a[0])}, et al` : a.length === 2 ? `${inv(a[0])}, and ${fwd(a[1])}` : inv(a[0]);
+    const end = (x) => x.replace(/\.*$/, "") + ".";
+    const ref = type === "journal" ? `${end(au)} "${end(t)}" *${src}*${vol ? `, vol. ${vol}` : ""}${iss ? `, no. ${iss}` : ""}, ${y}${pp ? `, pp. ${pp}` : ""}.${f.doi ? ` ${doi}.` : ""}` : type === "book" ? `${end(au)} *${t}*.${f.edition ? ` ${f.edition} ed.,` : ""} ${f.publisher || src}, ${y}.` : `${end(au)} "${end(t)}" ${src ? `*${src}*, ` : ""}${y}${link ? `, ${link}` : ""}.${acc ? ` Accessed ${acc}.` : ""}`;
+    return { ref, intext: `(${a.length >= 3 ? `${a[0].last} et al.` : a.map((x) => x.last).join(" and ")})`, note: "When you quote, add the page after the name with no comma, e.g. (Smith 42)." };
+  }
+  if (style === "chicago") {
+    // Chicago 18th edition, notes and bibliography: the bibliography entry, and the first footnote
+    const list = a.length > 6 ? [...a.slice(0, 3)] : a;
+    const au = joinAll([inv(list[0]), ...list.slice(1).map(fwd)], ", ", ", and ") + (a.length > 6 ? ", et al." : "");
+    const nau = a.length >= 3 ? `${fwd(a[0])} et al.` : a.map(fwd).join(" and ");
+    const end = (x) => x.replace(/\.*$/, "") + ".";
+    const vi = `${vol}${iss ? `, no. ${iss}` : ""} (${y})`;
+    const ref = type === "journal" ? `${end(au)} "${end(t)}" *${src}* ${vi}${pp ? `: ${pp}` : ""}.${f.doi ? ` ${doi}.` : ""}` : type === "book" ? `${end(au)} *${t}*.${f.edition ? ` ${f.edition} ed.` : ""} ${f.place ? `${f.place}: ` : ""}${f.publisher || src}, ${y}.` : `${end(au)} "${end(t)}" ${src ? `${src}. ` : ""}${y}.${acc ? ` Accessed ${acc}.` : ""}${link ? ` ${link}.` : ""}`;
+    const fn = type === "journal" ? `${nau}, "${t}," *${src}* ${vi}.` : type === "book" ? `${nau}, *${t}*${f.edition ? `, ${f.edition} ed.` : ""} (${f.place ? `${f.place}: ` : ""}${f.publisher || src}, ${y}).` : `${nau}, "${t}," ${src ? `${src}, ` : ""}${y}${link ? `, ${link}` : ""}.`;
+    return { ref, intext: fn, label: "First footnote", note: `Add the page you cite before the final full stop${type === "journal" ? `, after a colon: (${y}): 251` : type === "book" ? `, after a comma: ${y}), 251` : ""}. Later notes to the same source can be short: surname, short title, page.` };
   }
   // Harvard (the common UK "Cite Them Right" form)
   const au = joinAll(a.map((x) => `${x.last}, ${x.init}`), ", ", " and ");
@@ -162,7 +183,7 @@ const TOOLS = {
     root.querySelector("[name=type]").addEventListener("change", sync); sync();
     formTool(root, "cite", (f) => {
       const c = cite(f.style, f.type, f), md = (s) => esc(s).replace(/\*([^*]+)\*/g, "<i>$1</i>");
-      out(root).innerHTML = `<p><b>Reference list:</b><br><span class="ref">${md(c.ref)}</span></p><p><b>In the text:</b> ${esc(c.intext)}</p><p><button type="button" class="mini" data-copy-ref>Copy reference</button></p><p class="small">Styles vary between universities and journals: check your department's style guide for punctuation and italics before you submit.</p>`;
+      out(root).innerHTML = `<p><b>Reference list:</b><br><span class="ref">${md(c.ref)}</span></p><p><b>${c.label || "In the text"}:</b> ${md(c.intext)}</p>${c.note ? `<p class="small">${esc(c.note)}</p>` : ""}<p><button type="button" class="mini" data-copy-ref>Copy reference</button></p><p class="small">Styles vary between universities and journals: check your department's style guide for punctuation and italics before you submit.</p>`;
       out(root).querySelector("[data-copy-ref]").addEventListener("click", (e) => navigator.clipboard?.writeText(c.ref.replace(/\*/g, "")).then(() => { e.target.textContent = "Copied"; }));
       setNext(root, `<a href="/checklists/proofreading/">run the proofreading checklist</a> before you submit.`);
     });
