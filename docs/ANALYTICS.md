@@ -96,7 +96,7 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `referral_click` | `kit/core/attribution.js`, a page opened from someone's invite link (`?ref=`) | `page` |
 | `referral_link_share` / `referral_link_copy` | the invite link shared or copied (`#/invite`, the share panel) | `where` |
 | `referral_signup` | `kit/data/referrals.js`, a new account recorded its friend's invite (server-side, once) | |
-| `save_prompt_view` | `kit/core/save-prompt.js`, a save prompt ("Save these cards to your free account" on a study pack: `where` = `deck`) half on screen, once per page | `where`, `landing` (first-touch page) |
+| `save_prompt_view` | `kit/core/save-prompt.js`, a save prompt half on screen for a second, once per prompt per page. `where` = `deck` ("Save these cards to your free account" on a study pack), `youtube` (a video's notes in Tools, from /youtube-to-flashcards/) or `convert` (the notes converter's results, from /lecture-notes-to-mind-map/). Only shown to someone signed out | `where`, `landing` (first-touch page) |
 | `sign_up` / `login` | `kit/data/store.js`, once, on return from an email link or Google | `method` |
 | `save_prompt_signup` | `kit/data/store.js`, with `sign_up`, when this browser saw a save prompt in the last 30 days | `where`, `landing`, `days` (since the prompt) |
 | `begin_checkout` | `kit/data/billing.js` | `plan`, `billing_interval`, `currency` |

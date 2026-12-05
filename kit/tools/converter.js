@@ -63,8 +63,11 @@ export async function renderConverter(view, ctx) {
     if (!(await useTool("convert", hash(text), ctx))) return;
     const p = packOf(text, view.querySelector(".tl-title").value.trim() || "My notes");
     if (!p.topics.length) { out.innerHTML = `<article class="panel glass"><h3>Nothing to convert yet</h3><p class="sub">Gradify reads notes written as full sentences or as "term: what it means" lines. Try adding a few of those.</p></article>`; return; }
-    out.innerHTML = `<p class="sub tl-found">${esc(p.summary)}</p>${wants.map((w) => `<section class="tl-res" data-out="${w}"></section>`).join("")}`;
+    out.innerHTML = `<p class="sub tl-found">${esc(p.summary)}</p><div class="tl-save"></div>${wants.map((w) => `<section class="tl-res" data-out="${w}"></section>`).join("")}`;
     for (const w of wants) await ({ map: showMap, cards: showCards, chant: showChant, sheet: showSheet })[w](out.querySelector(`[data-out="${w}"]`), p, ctx);
+    // signed out: the save prompt, above what was made (kit/app/main.js mountSavePrompt; counted as "convert")
+    const made = wants.includes("map") ? "mind map" : wants.includes("cards") ? "flashcards" : "notes";
+    ctx.savePrompt?.(out.querySelector(".tl-save"), "convert", `Save this ${made} to your free account`, "Keep what you make on every device, and let Gradify plan your revision around your exam.");
     out.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 }
