@@ -7,19 +7,19 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 | | Pages |
 |---|---|
 | Published HTML pages | 2891 |
-| Indexable (not noindex, not blocked, not an app screen) | 1987 |
-| In the sitemap | 1987 |
-| Indexable with complete metadata (title, description, canonical, link preview, valid JSON-LD) | 1987 |
-| Indexable with structured data | 1960 |
-| Indexable and passing every error check | 1987 |
+| Indexable (not noindex, not blocked, not an app screen) | 1996 |
+| In the sitemap | 1996 |
+| Indexable with complete metadata (title, description, canonical, link preview, valid JSON-LD) | 1996 |
+| Indexable with structured data | 1969 |
+| Indexable and passing every error check | 1996 |
 | Errors | 0 |
-| Warnings | 2 |
+| Warnings | 1 |
 
 ## Pages by category
 
 | Category | Published | Indexable |
 |---|---|---|
-| key term | 1586 | 800 |
+| key term | 1586 | 809 |
 | topic | 527 | 527 |
 | study plan | 209 | 205 |
 | private / app | 102 | 0 |
@@ -47,4 +47,4 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 
 ## Warnings (worth fixing, don't fail CI)
 
-- 2 × its content is drawn by JavaScript: no hN in the HTML a crawler reads first
+- 1 × its content is drawn by JavaScript: no hN in the HTML a crawler reads first
