@@ -5,9 +5,9 @@
  "proposedOn": "2026-11-24",
  "links": {
   "4.1.1.1.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-02",
      "coverage": "partial",
@@ -50,12 +50,25 @@
       "cell"
      ]
     }
+   ],
+   "hash": "11f764faa86a2923",
+   "by": "content-engine",
+   "on": "2026-12-05",
+   "lessons": [
+    {
+     "id": "u15-01",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.1.1.1.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-02",
      "coverage": "partial",
@@ -73,12 +86,25 @@
       "cell"
      ]
     }
+   ],
+   "hash": "bc6d6b08bdd8401e",
+   "by": "content-engine",
+   "on": "2026-12-05",
+   "lessons": [
+    {
+     "id": "u15-01",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
    ]
   },
   "4.1.1.1.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-16",
      "coverage": "partial",
@@ -90,6 +116,19 @@
       "standard",
       "cell"
      ]
+    }
+   ],
+   "hash": "fa0259ea0b9f2b99",
+   "by": "content-engine",
+   "on": "2026-12-05",
+   "lessons": [
+    {
+     "id": "u15-01",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
     }
    ]
   },

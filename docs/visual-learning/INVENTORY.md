@@ -147,7 +147,7 @@ Only courses with a visual plan (biology, business, chemistry, gcse, maths, phys
 | u12 Biotechnology and Genetic Engineering | 25 | 25 | 25 | 8 | 5 | 4 | 16 | **0** |
 | u13 Bioinformatics and Computational Biology | 25 | 25 | 25 | 7 | 6 | 4 | 16 | **0** |
 | u14 Experimental Biology and Research Methods | 24 | 24 | 24 | 11 | 3 | 3 | 13 | **0** |
-| u15 Specification lessons | 1 | 1 | 0 | 1 | 1 | 1 | 0 | **1** |
+| u15 GCSE Biology | 1 | 1 | 0 | 1 | 1 | 1 | 0 | **1** |
 
 ### Business and Management (`business`) · plan: `kit/diagrams/plans/business.mjs`
 

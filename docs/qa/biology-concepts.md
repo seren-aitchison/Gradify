@@ -48,7 +48,7 @@ graph LR
   u12["12. Biotechnology and Genetic Engineering"]
   u13["13. Bioinformatics and Computational Biology"]
   u14["14. Experimental Biology and Research Methods"]
-  u15["15. Specification lessons"]
+  u15["15. GCSE Biology"]
   u01 --> u02
   u01 --> u03
   u01 --> u04
@@ -172,4 +172,4 @@ graph LR
 | Molecular and biochemical techniques (School 14) | DNA and genomes (School 4); Proteins (School 3) |
 | Statistics and visualisation (School 14) | Measurement and data (School 1) |
 | Research practice and integrity (School 14) | Designing experiments (School 14); Ethics in research (School 1) |
-| Cell structure (School 15) | Cells and cell types (School 2) |
+| Cell biology (School 15) | Cells and cell types (School 2) |

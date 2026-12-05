@@ -327,7 +327,8 @@ test("publish: AI-checked and expert-reviewed drafts become a labelled course un
   assert.ok(r.skipped.some((x) => /gates-passed/.test(x)) && r.skipped.some((x) => /expert-required/.test(x)) && r.skipped.some((x) => /already published a lesson with this title/.test(x)));
   const notes = readFileSync(join(dir, "notes/u15.js"), "utf8"), pub = readFileSync(join(dir, "published.js"), "utf8");
   assert.match(notes, /## Prokaryotes up close\nTIER: AI-checked\n/);
-  assert.match(pub, /"n": 15/); assert.match(pub, /15\. Specification lessons\\n> /);
+  assert.match(pub, /"n": 15/); assert.match(pub, /15\. GCSE Biology\\n> Cell biology\\n/);   // named for its level, a module per specification topic
+  assert.match(pub, /"title": "GCSE Biology"/);
   for (const f of ["syllabus.js", "ids.js", "qa.js", "course.js"]) assert.match(readFileSync(join(dir, f), "utf8"), /from "\.\/published\.js"/, `${f} imports the published unit`);
   assert.match(readFileSync(join(dir, "course.js"), "utf8"), /\.\.\.\(PUBLISHED\.id \? \[PUBLISHED\.id\] : \[\]\)\]/);
   // a second publish with nothing new changes nothing, and keeps the ids

@@ -38,7 +38,7 @@ A topic is one section of a specification (AQA 4.1.1.1 *Eukaryotes and prokaryot
    | **gates-passed** (a hand ingest with no review) | none | No |
    | **unchecked** (the text changed after it was checked: rule 14) | none | No; its earlier published version stays |
 
-   Each subject has one published unit, "Specification lessons", with one module per topic. It is generated into two files:
+   Each subject has one published unit, named for the level its lessons are written at ("GCSE Biology"), with one module per specification topic ("Cell biology"). Students reach it through a qualification track (`docs/architecture/QUALIFICATION-TRACKS.md`), not as a unit of its own. It is generated into two files:
    - `kit/courses/<subject>/published.js`: the unit's syllabus block, permanent ids, blurb, track and QA record;
    - `kit/courses/<subject>/notes/uNN.js`: the lessons, each with its `TIER:` line.
 

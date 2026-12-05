@@ -19,7 +19,8 @@ A Gradify course is a config object handed to the shared course engine (`mountCo
 | `unitWord` | string |  | What a unit is called ("School", "Unit"). Defaults to "Unit". |
 | `trackWord` | string |  | What a track is called ("Stage"). Defaults to "Track". |
 | `tracks` | array | yes | Groups of units shown on the Learn road: [{ name, from, to, units: [n…] }]. |
-| `paths` | array | yes | Suggested routes through the course: [{ name, sub, units: [n…] }]. |
+| `paths` | array | yes | Suggested routes through the course: [{ name, sub, units: [n…], hidden? }] (hidden: kept for anyone following it, left out of the Paths list). |
+| `qualifications` | object |  | Qualification tracks (kit/tracks/, docs/architecture/QUALIFICATION-TRACKS.md): { tracks, groups, meta }: the tracks the course offers, the qualifications and boards its Qualification page lists, and the published lessons' requirements that place lessons in a track's topics. |
 | `blurbs` | object |  | A one-line description per unit id. |
 | `overview` | object |  | { headline, intro, sources, learn: [[title, text]…] }: the course's overview page. |
 | `extras` | array |  | [[title, text, href]…]: links to the site's other tools. |

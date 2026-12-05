@@ -35,13 +35,13 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-475 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **111 strong** (a lesson that very likely teaches it), **264 moderate** (a related lesson, which may teach all or part of it) and **100 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+472 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **111 strong** (a lesson that very likely teaches it), **261 moderate** (a related lesson, which may teach all or part of it) and **100 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
 | Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|
-| 4.1 Cell biology | 63 | 0 | 23 | 34 | 6 |
+| 4.1 Cell biology | 63 | 3 | 23 | 31 | 6 |
 | 4.2 Organisation | 65 | 0 | 19 | 34 | 12 |
 | 4.3 Infection and response | 48 | 0 | 9 | 24 | 15 |
 | 4.4 Bioenergetics | 27 | 0 | 4 | 15 | 8 |
@@ -186,20 +186,18 @@ A lesson proposed for many statements is either central to the specification or 
 | u07-25 Kidney function | 7 | 3 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.i, 4.5.3.3.k, 4.5.3.3.l |
 | u08-32 Plant reproduction | 7 | 1 | 4.6.1.1.b, 4.6.1.1.c, 4.6.1.1.d, 4.6.1.3.a, 4.6.1.3.b, 4.6.1.3.c, 4.6.1.3.d |
 | u11-08 Energy flow | 7 | 2 | 4.4.2.1.b, 4.7.4.3.b, 4.7.4.3.c, 4.7.4.3.d, 4.7.4.3.f, 4.7.4.3.g, 4.7.5.2.a |
-| u02-03 Eukaryotic cells | 6 | 3 | 4.1.1.1.a, 4.1.1.2.a, 4.1.1.2.b, 4.1.2.1.b, 4.1.2.2.c, 4.6.2.5.c |
 | u02-30 Cellular organisation | 6 | 2 | 4.1.1.3.a, 4.2.1.a, 4.2.1.b, 4.2.1.c, 4.2.1.d, 4.3.1.9.f |
 | u05-04 Meiosis | 6 | 2 | 4.6.1.1.c, 4.6.1.2.a, 4.6.1.2.b, 4.6.1.2.c, 4.6.1.2.d, 4.6.3.3.c |
 | u07-24 Renal system | 6 | 2 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.k, 4.5.3.3.m |
 | u12-01 Foundations of biotechnology | 6 | 0 | 4.6.2.3.a, 4.6.2.3.b, 4.6.2.3.c, 4.6.2.3.e, 4.6.2.4.e, 4.6.2.4.i |
 | u01-05 Classification and taxonomy | 5 | 1 | 4.6.3.6.a, 4.6.4.b, 4.6.4.c, 4.6.4.d, 4.6.4.g |
-| u02-05 Plant cells | 5 | 3 | 4.1.1.1.a, 4.1.1.2.b, 4.1.1.2.c, 4.1.1.2.d, 4.1.1.2.RP1 |
+| u02-03 Eukaryotic cells | 5 | 2 | 4.1.1.2.a, 4.1.1.2.b, 4.1.2.1.b, 4.1.2.2.c, 4.6.2.5.c |
 | u05-01 Cell cycle | 5 | 0 | 4.1.2.2.a, 4.1.2.2.b, 4.1.2.2.c, 4.1.2.2.d, 4.1.2.2.f |
 | u05-03 Mitosis | 5 | 1 | 4.1.2.2.a, 4.1.2.2.d, 4.1.2.2.e, 4.1.2.2.f, 4.6.2.5.b |
 | u07-03 Nervous system | 5 | 1 | 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.1.e |
 | u07-30 Immune system | 5 | 2 | 4.3.1.6.a, 4.3.1.6.b, 4.3.1.6.c, 4.3.1.6.d, 4.3.2.1.b |
 | u07-33 Skin and thermoregulation | 5 | 0 | 4.5.2.4.a, 4.5.2.4.b, 4.5.2.4.c, 4.5.2.4.d, 4.5.3.3.c |
-| u01-16 Scientific notation | 4 | 0 | 4.1.1.1.c, 4.1.1.6.h, 4.2.2.5.f, 4.2.2.6.f |
-| u02-02 Prokaryotic cells | 4 | 0 | 4.1.1.1.a, 4.1.1.1.b, 4.1.1.2.e, 4.1.2.2.c |
+| u02-05 Plant cells | 4 | 2 | 4.1.1.2.b, 4.1.1.2.c, 4.1.1.2.d, 4.1.1.2.RP1 |
 | u02-23 Active transport | 4 | 2 | 4.1.3.3.a, 4.1.3.3.b, 4.1.3.3.c, 4.1.3.3.d |
 | u02-25 Cell specialisation | 4 | 1 | 4.1.1.3.b, 4.1.1.4.a, 4.1.1.4.b, 4.1.1.4.c |
 | u03-28 Nucleic acids | 4 | 0 | 4.6.1.5.a, 4.6.1.5.b, 4.6.1.5.d, 4.6.1.5.e |
@@ -215,6 +213,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-26 Climate change and ecosystems | 4 | 2 | 4.6.3.6.a, 4.6.3.6.b, 4.7.2.4.a, 4.7.2.4.b |
 | u11-30 Sustainable ecosystems | 4 | 0 | 4.7.5.1.a, 4.7.5.1.b, 4.7.5.1.d, 4.7.5.3.b |
 | u01-03 Levels of biological organisation | 3 | 1 | 4.2.1.a, 4.2.1.c, 4.7.1.1.a |
+| u01-16 Scientific notation | 3 | 0 | 4.1.1.6.h, 4.2.2.5.f, 4.2.2.6.f |
 | u02-21 Osmosis | 3 | 1 | 4.1.3.2.a, 4.1.3.2.RP3, 4.5.3.3.f |
 | u03-17 Protein primary structure | 3 | 0 | 4.6.1.4.c, 4.6.1.5.c, 4.6.1.5.h |
 | u03-29 DNA and RNA | 3 | 0 | 4.6.1.4.a, 4.6.1.4.b, 4.6.1.5.g |
@@ -241,6 +240,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u01-02 Characteristics of living organisms | 2 | 0 | 4.6.1.6.f, 4.7.1.1.d |
 | u01-06 The three domains of life | 2 | 0 | 4.6.4.a, 4.6.4.f |
 | u01-19 Sampling methods | 2 | 0 | 4.7.2.1.RP9, 4.7.5.1.b |
+| u02-02 Prokaryotic cells | 2 | 0 | 4.1.1.2.e, 4.1.2.2.c |
 | u02-04 Animal cells | 2 | 2 | 4.1.1.2.a, 4.1.1.2.b |
 | u02-09 Nucleus and nucleolus | 2 | 1 | 4.1.2.1.a, 4.1.2.1.b |
 | u02-10 Mitochondria | 2 | 1 | 4.4.2.1.c, 4.4.2.2.a |
@@ -279,15 +279,15 @@ A lesson proposed for many statements is either central to the specification or 
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 | u14-18 Data visualisation | 2 | 1 | 4.1.3.2.c, 4.7.2.1.g |
 
-221 of 392 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+220 of 392 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
 | Ref | Section | Kind | PDF page | Status | Matcher | Lessons |
 |---|---|---|---|---|---|---|
-| 4.1.1.1.a | Eukaryotes and prokaryotes | content | 15 | Awaiting verification | moderate | u02-02, u02-03, u02-05 |
-| 4.1.1.1.b | Eukaryotes and prokaryotes | content | 15 | Awaiting verification | moderate | u02-02 |
-| 4.1.1.1.c | Eukaryotes and prokaryotes | skill | 15 | Awaiting verification | moderate | u01-16 |
+| 4.1.1.1.a | Eukaryotes and prokaryotes | content | 15 | Provisionally mapped — awaiting verification | moderate | u15-01 |
+| 4.1.1.1.b | Eukaryotes and prokaryotes | content | 15 | Provisionally mapped — awaiting verification | moderate | u15-01 |
+| 4.1.1.1.c | Eukaryotes and prokaryotes | skill | 15 | Provisionally mapped — awaiting verification | moderate | u15-01 |
 | 4.1.1.2.a | Animal and plant cells | skill | 15 | Awaiting verification | strong | u02-04, u02-03 |
 | 4.1.1.2.b | Animal and plant cells | content | 15 | Awaiting verification | strong | u02-04, u02-03, u02-05 |
 | 4.1.1.2.c | Animal and plant cells | content | 15 | Awaiting verification | strong | u02-05, u08-01 |

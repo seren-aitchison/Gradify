@@ -3,15 +3,15 @@
 export const PUBLISHED = {
  "n": 15,
  "id": "u15",
- "title": "Specification lessons",
- "syllabus": "15. Specification lessons\n> Cell structure\n* Eukaryotes and prokaryotes",
+ "title": "GCSE Biology",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes"
  },
  "lessons": {
   "u15-01": {
    "topic": "biology/eukaryotes-and-prokaryotes",
-   "module": "Cell structure",
+   "module": "Cell biology",
    "tier": "AI-checked",
    "hash": "dfa0446bfdefa05d",
    "reqs": [
@@ -22,9 +22,9 @@ export const PUBLISHED = {
    "publishedOn": "2026-12-05"
   }
  },
- "blurb": "Lessons written for exam-board specifications by Gradify's content engine and checked against cited sources. Each one says whether AI or a subject expert checked it.",
+ "blurb": "Lessons written at exam level, each teaching the requirements of the qualifications that need it, and checked against cited sources. Each one says whether AI or a subject expert checked it.",
  "track": {
-  "name": "Specification lessons",
+  "name": "GCSE Biology",
   "units": [
    15
   ],

@@ -69,7 +69,7 @@
    "to": "#3b82f6"
   },
   {
-   "name": "Specification lessons",
+   "name": "GCSE Biology",
    "units": [
     15
    ],
@@ -279,7 +279,7 @@
   },
   {
    "id": "stage-7",
-   "title": "Specification lessons",
+   "title": "GCSE Biology",
    "sub": "Mixed questions from every written school in this stage.",
    "units": [
     15
@@ -2389,13 +2389,13 @@
   {
    "id": "u15",
    "n": 15,
-   "title": "Specification lessons",
+   "title": "GCSE Biology",
    "written": true,
    "lessons": [
     {
      "id": "u15-01",
      "title": "Eukaryotes and prokaryotes",
-     "module": "Cell structure"
+     "module": "Cell biology"
     }
    ]
   }
