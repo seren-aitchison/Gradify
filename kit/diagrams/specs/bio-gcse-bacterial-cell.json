@@ -1,0 +1,39 @@
+{
+ "id": "bio-gcse-bacterial-cell",
+ "renderer": "cellmap",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Eukaryotes and prokaryotes",
+ "title": "A bacterial cell: a prokaryotic cell",
+ "caption": "A bacterium is prokaryotic. Like an animal cell it has a cell membrane and cytoplasm, but a cell wall surrounds the membrane and there is no nucleus: its DNA is a single loop in the cytoplasm, often with small rings called plasmids. Not to scale: drawn this size, the animal cell above would be about 10 to 100 times wider.",
+ "alt": "A rod-shaped bacterial cell with five labels: the cell wall on the outside, the cell membrane just inside it, the cytoplasm, a single loop of DNA lying in the cytoplasm, and a plasmid, a small ring of DNA. There is no nucleus.",
+ "description": [
+  "The cell wall is the outer layer, around the cell membrane.",
+  "The cell membrane surrounds the cytoplasm.",
+  "The DNA is a single loop lying free in the cytoplasm: there is no nucleus.",
+  "Plasmids are small separate rings of DNA."
+ ],
+ "cell": "prokaryote",
+ "bare": true,
+ "labels": [
+  "cell wall",
+  "plasma membrane",
+  "cytoplasm",
+  "nucleoid",
+  "plasmid"
+ ],
+ "names": {
+  "plasma membrane": "cell membrane",
+  "nucleoid": "single loop of DNA"
+ },
+ "claims": [
+  {
+   "type": "lacks",
+   "structures": [
+    "nucleus",
+    "mitochondrion",
+    "chloroplast"
+   ]
+  }
+ ]
+}

@@ -114,5 +114,7 @@ export const CONCEPTS = {
     "u14/Molecular and biochemical techniques": [DNA, PROT],
     "u14/Statistics and visualisation": [MD],
     "u14/Research practice and integrity": [DE, ETH],
+    // School 15: specification lessons (GCSE)
+    "u15/Cell structure": [CELLS],
   },
 };

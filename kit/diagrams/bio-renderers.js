@@ -353,7 +353,8 @@ function pedigreeChecks(spec) {
 // ======================================================================== cellmap
 // spec: cell: "prokaryote" | "animal" | "plant" | "fungus", labels: [structure names drawn and labelled],
 //   claims: [{type: "lacks", structures: [..]}], names: { structure: "text shown" } (optional: the words a level uses,
-//   e.g. "DNA loop" for the nucleoid at GCSE; checks still use the structure names)
+//   e.g. "DNA loop" for the nucleoid at GCSE; checks still use the structure names), bare: true (optional, prokaryote and
+//   animal cells: draw only the labelled structures, so a GCSE diagram shows nothing the lesson doesn't name)
 export const STRUCTURES = {
   prokaryote: ["cell wall", "plasma membrane", "cytoplasm", "nucleoid", "plasmid", "70S ribosomes", "capsule", "flagellum", "pili"],
   animal: ["plasma membrane", "cytoplasm", "nucleus", "nucleolus", "nuclear envelope", "mitochondrion", "rough ER", "smooth ER", "Golgi apparatus", "lysosome", "80S ribosomes", "centrioles", "vesicle"],
@@ -368,7 +369,7 @@ const TEMPLATE = {
   plant: { "cell wall": [24, 56], "plasma membrane": [34, 112], cytoplasm: [90, 222], nucleus: [82, 64], nucleolus: [96, 78], mitochondrion: [340, 214], chloroplast: [356, 70], vacuole: [230, 130], tonoplast: [130, 128], "rough ER": [70, 160], "Golgi apparatus": [372, 150], "80S ribosomes": [300, 228], plasmodesmata: [210, 22] },
   fungus: { "cell wall": [35, 71], "plasma membrane": [36, 110], cytoplasm: [110, 150], nucleus: [106, 118], mitochondrion: [180, 158], vacuole: [300, 130], "rough ER": [230, 152], "Golgi apparatus": [240, 106], "80S ribosomes": [180, 104], septum: [380, 96] },
 };
-function cellBody(kind, s = "") {
+function cellBody(kind, on = () => true, s = "") {
   const g = (d, o = {}) => `<path d="${d}" fill="${o.fill || "none"}" fill-opacity="${o.op ?? 1}" stroke="${o.stroke || C.ink}" stroke-width="${o.w || 2}" stroke-linejoin="round"/>`;
   const circ = (x, y, r, o = {}) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${o.fill || "none"}" fill-opacity="${o.op ?? 1}" stroke="${o.stroke || C.ink}" stroke-width="${o.w || 1.6}"/>`;
   const ell = (x, y, rx, ry, o = {}) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${o.fill || "none"}" fill-opacity="${o.op ?? 1}" stroke="${o.stroke || C.ink}" stroke-width="${o.w || 1.6}"/>`;
@@ -377,22 +378,26 @@ function cellBody(kind, s = "") {
   const golgi = (x, y) => [0, 1, 2, 3].map((k) => g(`M${x - 26 + k * 2} ${y - 10 + k * 7} q26 -8 52 0`, { stroke: C.a5, w: 2.6 })).join("") + circ(x + 32, y - 4, 4, { stroke: C.a5 }) + circ(x + 34, y + 16, 4, { stroke: C.a5 });
   const rer = (x, y) => [0, 1, 2].map((k) => g(`M${x - 30} ${y - 12 + k * 10} q15 -7 30 0 q15 7 30 0`, { stroke: C.a1, w: 1.6 })).join("") + dots([[x - 24, y - 16], [x - 6, y - 14], [x + 14, y - 8], [x - 20, y - 4], [x + 4, y + 4], [x + 22, y + 10]]);
   if (kind === "prokaryote") {
-    s += `<rect x="96" y="58" width="260" height="140" rx="70" fill="${C.a4}" fill-opacity=".08" stroke="${C.a4}" stroke-width="10" stroke-opacity=".35"/>`;
+    if (on("capsule")) s += `<rect x="96" y="58" width="260" height="140" rx="70" fill="${C.a4}" fill-opacity=".08" stroke="${C.a4}" stroke-width="10" stroke-opacity=".35"/>`;
     s += `<rect x="108" y="70" width="236" height="116" rx="58" fill="none" stroke="${C.ink}" stroke-width="3"/>`;
     s += `<rect x="116" y="78" width="220" height="100" rx="50" fill="${C.panel}" stroke="${C.ink}" stroke-width="1.4"/>`;
-    s += g("M175 120 c10 -25 30 10 45 -8 c15 -18 30 16 18 25 c-12 9 -40 -10 -55 8 c-10 12 -18 -10 -8 -25", { stroke: C.a2, w: 2.2 });
-    s += circ(290, 150, 9, { stroke: C.a2, w: 2 }) + circ(268, 104, 6, { stroke: C.a2, w: 2 });
-    s += dots([[150, 150], [160, 160], [172, 152], [230, 160], [242, 150], [300, 118], [312, 128], [258, 98], [140, 112]]);
-    s += g("M356 128 c14 -10 22 10 34 0 c10 -8 16 8 26 2", { w: 2 });
-    for (const x of [170, 210, 250, 290]) s += line(x, 64, x + (x - 230) * 0.05, 46, { stroke: C.ink, w: 1.4 });
+    if (on("nucleoid")) s += g("M175 120 c10 -25 30 10 45 -8 c15 -18 30 16 18 25 c-12 9 -40 -10 -55 8 c-10 12 -18 -10 -8 -25", { stroke: C.a2, w: 2.2 });
+    if (on("plasmid")) s += circ(290, 150, 9, { stroke: C.a2, w: 2 }) + circ(268, 104, 6, { stroke: C.a2, w: 2 });
+    if (on("70S ribosomes")) s += dots([[150, 150], [160, 160], [172, 152], [230, 160], [242, 150], [300, 118], [312, 128], [258, 98], [140, 112]]);
+    if (on("flagellum")) s += g("M356 128 c14 -10 22 10 34 0 c10 -8 16 8 26 2", { w: 2 });
+    if (on("pili")) for (const x of [170, 210, 250, 290]) s += line(x, 64, x + (x - 230) * 0.05, 46, { stroke: C.ink, w: 1.4 });
   } else if (kind === "animal") {
     s += g("M70 130 C60 60 160 30 230 38 C320 46 380 80 372 140 C366 200 300 236 210 232 C120 228 78 196 70 130 Z", { fill: C.panel, w: 2.4 });
-    s += circ(200, 118, 32, { fill: C.a2, op: 0.12, stroke: C.a2, w: 2.6 }) + circ(205, 120, 10, { fill: C.a2, op: 0.5, stroke: C.a2 });
-    s += mito(312, 92) + rer(140, 160) + golgi(298, 150);
-    s += g("M110 196 q12 -10 24 0 q12 10 24 0", { stroke: C.a1, w: 1.6 });
-    s += circ(250, 208, 9, { fill: C.a3, op: 0.3, stroke: C.a3 }) + circ(340, 176, 6, { stroke: C.a5 });
-    s += `<rect x="256" y="156" width="6" height="14" fill="${C.ink}"/><rect x="262" y="166" width="14" height="6" fill="${C.ink}"/>`;
-    s += dots([[250, 72], [262, 70], [270, 80], [150, 90], [330, 210], [180, 210]]);
+    if (on("nucleus") || on("nuclear envelope")) s += circ(200, 118, 32, { fill: C.a2, op: 0.12, stroke: C.a2, w: 2.6 });
+    if (on("nucleolus")) s += circ(205, 120, 10, { fill: C.a2, op: 0.5, stroke: C.a2 });
+    if (on("mitochondrion")) s += mito(312, 92);
+    if (on("rough ER")) s += rer(140, 160);
+    if (on("Golgi apparatus")) s += golgi(298, 150);
+    if (on("smooth ER")) s += g("M110 196 q12 -10 24 0 q12 10 24 0", { stroke: C.a1, w: 1.6 });
+    if (on("lysosome")) s += circ(250, 208, 9, { fill: C.a3, op: 0.3, stroke: C.a3 });
+    if (on("vesicle")) s += circ(340, 176, 6, { stroke: C.a5 });
+    if (on("centrioles")) s += `<rect x="256" y="156" width="6" height="14" fill="${C.ink}"/><rect x="262" y="166" width="14" height="6" fill="${C.ink}"/>`;
+    if (on("80S ribosomes")) s += dots([[250, 72], [262, 70], [270, 80], [150, 90], [330, 210], [180, 210]]);
   } else if (kind === "plant") {
     s += `<rect x="24" y="16" width="372" height="228" rx="6" fill="${C.a4}" fill-opacity=".12" stroke="${C.a4}" stroke-width="9"/>`;
     s += `<rect x="34" y="26" width="352" height="208" rx="4" fill="${C.panel}" stroke="${C.ink}" stroke-width="1.6"/>`;
@@ -415,12 +420,14 @@ function cellBody(kind, s = "") {
 }
 // the top and bottom of each drawing on its 420-wide canvas (pili, wall and plasmodesmata included)
 const SPAN = { prokaryote: [44, 202], animal: [30, 236], plant: [10, 248], fungus: [56, 204] };
+// with bare: true, only the labelled structures are drawn
+const drawn = (spec) => (spec.bare ? (n) => spec.labels.includes(n) : () => true);
 function cellmapDraw(spec, W, narrow) {
   const T = TEMPLATE[spec.cell], labs = spec.labels.filter((l) => T[l]);
   if (!narrow) {
     // the cell in the middle, labels in a column either side, spread so they never touch
     const [t0, t1] = SPAN[spec.cell] || [0, 262], sc = 1, cw = 420, ox = (W - cw) / 2, oy = 20 - t0, colL = ox - 14, colR = ox + cw + 14;
-    let s = `<g transform="translate(${f1(ox)} ${oy})">${cellBody(spec.cell)}</g>`;
+    let s = `<g transform="translate(${f1(ox)} ${oy})">${cellBody(spec.cell, drawn(spec))}</g>`;
     const items = labs.map((l) => ({ l, ax: ox + T[l][0] * sc, ay: oy + T[l][1] * sc })), side = (it) => (it.ax < ox + cw / 2 ? "L" : "R");
     let H = oy + t1 + 20;
     for (const sd of ["L", "R"]) {
@@ -439,7 +446,7 @@ function cellmapDraw(spec, W, narrow) {
   }
   // phone: the cell scaled to the width with numbered markers, and the key underneath
   const [t0, t1] = SPAN[spec.cell] || [0, 262], sc = (W - 20) / 420, oy = 14 - t0 * sc;
-  let s = `<g transform="translate(10 ${oy}) scale(${sc.toFixed(4)})">${cellBody(spec.cell)}</g>`;
+  let s = `<g transform="translate(10 ${oy}) scale(${sc.toFixed(4)})">${cellBody(spec.cell, drawn(spec))}</g>`;
   // each marker sits a little outward from the structure it marks, so it never hides a small organelle, with a short
   // leader line back to it; markers that would still touch (a nucleolus inside its nucleus) are pushed apart
   const cx0 = 10 + 210 * sc, cy0 = oy + 130 * sc;

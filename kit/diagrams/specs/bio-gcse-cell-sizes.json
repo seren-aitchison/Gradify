@@ -1,0 +1,89 @@
+{
+ "id": "bio-gcse-cell-sizes",
+ "renderer": "scale",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Eukaryotes and prokaryotes",
+ "title": "How big are cells?",
+ "caption": "Sizes on a logarithmic scale, where each step is ten times the one before. A bacterium (about 1 µm) is one to two orders of magnitude smaller than plant and animal cells (about 10–100 µm). A human egg cell, about 0.1 mm, is near the smallest thing the naked eye can see; almost every other cell needs a microscope.",
+ "alt": "A logarithmic size scale from 10 nanometres to 1 millimetre. Marked from smallest to largest: a flu virus at about 0.1 µm, a bacterium at about 1 µm, a red blood cell at about 8 µm, a typical animal cell at about 20 µm, a typical plant cell at about 50 µm and a human egg cell at about 0.1 mm. Bands below show what is needed to see each size: an electron microscope below about 0.1 µm, a light microscope from 0.1 µm to 0.1 mm, and the naked eye from 0.1 mm.",
+ "description": [
+  "The scale is logarithmic: each labelled step is ten times bigger than the one before.",
+  "A flu virus is about 0.1 µm (1 × 10⁻⁷ m), and a bacterium about 1 µm (1 × 10⁻⁶ m).",
+  "A red blood cell is about 8 µm; typical animal and plant cells are about 10–100 µm.",
+  "A human egg cell is about 0.1 mm (1 × 10⁻⁴ m), two orders of magnitude bigger than a bacterium.",
+  "An electron microscope is needed below about 0.1 µm, a light microscope from 0.1 µm to 0.1 mm; the naked eye sees things from about 0.1 mm."
+ ],
+ "quantity": "size",
+ "units": "m",
+ "min": -8,
+ "max": -3,
+ "regions": [
+  {
+   "label": "electron microscope",
+   "from": 1e-8,
+   "to": 1e-7,
+   "colour": "a5"
+  },
+  {
+   "label": "light microscope",
+   "from": 1e-7,
+   "to": 0.0001,
+   "colour": "a4"
+  },
+  {
+   "label": "naked eye",
+   "from": 0.0001,
+   "to": 0.001,
+   "colour": "a3"
+  }
+ ],
+ "markers": [
+  {
+   "label": "flu virus (0.1 µm)",
+   "value": 1e-7
+  },
+  {
+   "label": "bacterium (1 µm)",
+   "value": 0.000001,
+   "region": "light microscope"
+  },
+  {
+   "label": "red blood cell (8 µm)",
+   "value": 0.000008,
+   "region": "light microscope"
+  },
+  {
+   "label": "animal cell (20 µm)",
+   "value": 0.00002,
+   "region": "light microscope"
+  },
+  {
+   "label": "plant cell (50 µm)",
+   "value": 0.00005,
+   "region": "light microscope"
+  },
+  {
+   "label": "human egg cell (0.1 mm)",
+   "value": 0.0001
+  }
+ ],
+ "claims": [
+  {
+   "type": "orders",
+   "a": "bacterium (1 µm)",
+   "b": "human egg cell (0.1 mm)",
+   "value": 2,
+   "tol": 0.1,
+   "name": "a human egg cell is two orders of magnitude bigger than a bacterium"
+  },
+  {
+   "type": "orders",
+   "a": "flu virus (0.1 µm)",
+   "b": "red blood cell (8 µm)",
+   "value": 1.9,
+   "tol": 0.1,
+   "name": "a red blood cell is about 80 times (nearly two orders of magnitude) wider than a flu virus"
+  }
+ ]
+}

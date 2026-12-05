@@ -266,11 +266,16 @@ export function examScore(Q, ticked = []) {
 // whether an answer uses a marking point's key words (most of its longer words, matched on their stems)
 const STEM = (w) => w.toLowerCase().replace(/[.–-]+$/, "").replace(/(ing|ed|es|s|ly)$/, "").replace(/e$/, "");   // "neutral." is "neutral"; "4.5" stays
 const KEYSTOP = new Set("about which their there these those with from into they them than then that this have does being much less more very also only each".split(" "));
+// Two long words that share their first 7 letters are one word ("bacteria", "bacterial", "bacterium"; "prokaryote",
+// "prokaryotic"), so a student isn't marked down for the form of a word; 7 keeps "chloroplast" and "chlorophyll" apart.
+const SAME_ROOT = 7;
 export function usesKeyWords(answer, point) {
   const words = new Set(String(answer).toLowerCase().match(/[a-z0-9.–-]{3,}/g)?.map(STEM) || []);
   const keys = [...new Set((String(point).replace(/\([^)]*\)/g, " ").toLowerCase().match(/[a-z0-9.–-]{4,}/g) || []).filter((w) => !KEYSTOP.has(w)).map(STEM))];
   if (!keys.length) return false;
-  return keys.filter((k) => words.has(k)).length / keys.length >= 0.6;
+  const roots = new Set([...words].filter((w) => w.length >= SAME_ROOT).map((w) => w.slice(0, SAME_ROOT)));
+  const has = (k) => words.has(k) || (k.length >= SAME_ROOT && roots.has(k.slice(0, SAME_ROOT)));
+  return keys.filter(has).length / keys.length >= 0.6;
 }
 // exam command words and what each asks for (the common ground of the UK exam boards' command word lists)
 export const COMMANDS = {

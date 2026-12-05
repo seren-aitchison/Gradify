@@ -67,6 +67,14 @@
    ],
    "from": "#14b8a6",
    "to": "#3b82f6"
+  },
+  {
+   "name": "Specification lessons",
+   "units": [
+    15
+   ],
+   "from": "#64748b",
+   "to": "#0ea5a4"
   }
  ],
  "paths": [
@@ -270,6 +278,19 @@
    "format": "science"
   },
   {
+   "id": "stage-7",
+   "title": "Specification lessons",
+   "sub": "Mixed questions from every written school in this stage.",
+   "units": [
+    15
+   ],
+   "path": null,
+   "count": 20,
+   "minutes": 30,
+   "pass": 0.7,
+   "format": "science"
+  },
+  {
    "id": "whole",
    "title": "Whole course",
    "sub": "Forty mixed questions from every written school.",
@@ -287,7 +308,8 @@
     11,
     12,
     13,
-    14
+    14,
+    15
    ],
    "path": null,
    "count": 40,
@@ -2361,6 +2383,19 @@
      "id": "u14-24",
      "title": "Laboratory safety",
      "module": "Research practice and integrity"
+    }
+   ]
+  },
+  {
+   "id": "u15",
+   "n": 15,
+   "title": "Specification lessons",
+   "written": true,
+   "lessons": [
+    {
+     "id": "u15-01",
+     "title": "Eukaryotes and prokaryotes",
+     "module": "Cell structure"
     }
    ]
   }
