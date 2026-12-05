@@ -1,17 +1,23 @@
 // Your year in Gradify, on the Journey page (journey.html) and the first tab of Progress in the app. Four views under
-// one segmented control, and one Share action that makes a phone-shaped card of whichever is open
-// (kit/game/share-card.js), with the card's style picked in the share sheet:
-//   Year    one tracker: the headline number, three stats, and the year as a ribbon (a month a row, a capsule a day,
-//           taller the more was done); the other trackers that have something in them listed under it
+// one segmented control, and one Share action:
+//   Year    every tracker the learner keeps, as a two-column grid of widgets, each in its own colour with its headline
+//           figure, its last twelve weeks and a + to log today; tap one to zoom into its year (the headline number,
+//           three stats, and the year as a ribbon, a month a row)
 //   Week    the Lock-In Receipt
 //   Topics  each unit of a course as a row of segments, one per lesson: done, started, not yet
 //   Grade   the mark needed on the final
-// Learning trackers fill themselves in; logged ones (study hours, rate my day, sleep…) are added with Log. The
-// learner's own habits from the habits board show up as trackers too. The numbers are in kit/game/dots.js.
-// Kept on this device ("gradify.dots"); own habits are read from the habits board's "gradify.habits".
+// Trackers: learning ones fill themselves in; logged ones (study hours, rate my day, sleep, period, water…) are
+// tapped in; the learner can make their own (yes/no or a 1–4 scale), give any tracker its own colour, and choose
+// which are on the grid. Their own habits from the habits board show up too.
+// Share opens a small studio (kit/game/share-card.js): swipe between layouts (Tracker, Life grid, Milestone,
+// Receipt, Topics, Grade), Story or Post, Obsidian / Paper / Tinted, and Hide numbers, on by default for private
+// trackers (period, mood, did I cry).
+// Everything is kept on this device ("gradify.dots"); own habits are read from the habits board's "gradify.habits".
+// The numbers are in kit/game/dots.js.
 //
 //   mountDots(el, { events, courses, now })
-import { TRACKERS, THEMES, DEFAULT_THEME, MONTH_NAMES, DEFAULT_STACK, DEFAULT_FOCUS, dayValues, levelOf, colourOf, summaryLine, yearGrid, yearStats, monthStats, yearsWith, setLog, weekReceipt, gradeNeeded, topicTiles, topCourse } from "./dots.js";
+import { TRACKERS, PALETTE, SURFACES, DEFAULT_SURFACE, DEFAULT_STACK, CUSTOM_ICONS, MONTH_NAMES, dayValues, levelOf, colourOf, summaryLine, headline, caption, milestone, customTracker, hueOf, themeFor,
+  yearGrid, yearStats, monthStats, weeksGrid, yearsWith, setLog, weekReceipt, gradeNeeded, topicTiles, topCourse } from "./dots.js";
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 
@@ -23,62 +29,83 @@ const fmt = (n) => Number(n).toLocaleString("en-GB", { maximumFractionDigits: 1 
 const longDate = (d) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
 const DAY = 864e5;
 const keyOf = (t) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 export function mountDots(el, { events = [], courses = [], now = () => Date.now() } = {}) {
   if (!el) return;
-  const saved = read(KEY);
-  let D = { theme: DEFAULT_THEME, tab: "year", focus: DEFAULT_FOCUS, logs: {}, grade: { current: 62, weight: 40, target: 70, subject: "" }, week: 0, ...saved };
-  if (!THEMES[D.theme]) D.theme = DEFAULT_THEME;
+  let D = { surface: DEFAULT_SURFACE, tab: "year", zoom: null, colours: {}, pinned: DEFAULT_STACK, custom: [], logs: {}, grade: { current: 62, weight: 40, target: 70, subject: "" }, week: 0, share: {}, ...read(KEY) };
+  if (!SURFACES[D.surface]) D.surface = DEFAULT_SURFACE;
   if (!TABS.some(([k]) => k === D.tab)) D.tab = "year";
   let year = new Date(now()).getFullYear(), course = 0, busy = false;
   const save = () => write(D);
   const evs = events.filter((e) => e.k !== "game");
   const names = Object.fromEntries(courses.map((c) => [c.slug, c.name || c.slug]));
 
-  // every tracker: the built-in ones, then the learner's own habits (read only here: they're checked in on the board)
+  // every tracker: built-in, the learner's own, then their habits from the habits board (checked in there)
   function trackers() {
-    const own = (read("gradify.habits").own || []).map((h) => ({ id: h.id, name: h.name, icon: "check", kind: "habit", levels: [{ min: 1, label: "Done" }], checks: h.checks || {} }));
-    return [...Object.values(TRACKERS), ...own];
+    const own = (read("gradify.habits").own || []).map((h) => ({ id: h.id, name: h.name, icon: "check", hue: "plum", kind: "habit", levels: [{ min: 1, label: "Done" }], checks: h.checks || {} }));
+    return [...Object.values(TRACKERS), ...(D.custom || []).map(customTracker), ...own];
   }
-  const byId = (id) => trackers().find((t) => t.id === id) || TRACKERS[DEFAULT_FOCUS];
+  const byId = (id) => trackers().find((t) => t.id === id) || null;
   const values = (t) => dayValues(t, evs, t.kind === "habit" ? { [t.id]: t.checks } : D.logs);
-  const theme = () => THEMES[D.theme];
+  const pageSurface = () => (D.surface === "obsidian" ? "obsidian" : "paper");
+  const themeOf = (t, surface = pageSurface()) => themeFor(surface, hueOf(t, D.colours));
   const full = (t) => { const grid = yearGrid(values(t), t, { year, now: now() }); return { tracker: t, grid, stats: yearStats(grid), months: monthStats(grid) }; };
   const yearSpan = () => ({ from: new Date(year, 0, 1).getTime(), to: new Date(year + 1, 0, 1).getTime() });
   const valueLabel = (t, v) => t.options?.find(([x]) => x === v)?.[1] || `${fmt(v)}${t.unit ? ` ${t.unit}${v === 1 ? "" : "s"}` : ""}`;
+  const pinned = () => D.pinned.map(byId).filter(Boolean);
+  const figure = (v, u) => `${esc(v)}${u ? `<i class="${u.length <= 2 ? "tight" : ""}">${esc(u)}</i>` : ""}`;
+  const tint = (t) => { const th = themeOf(t); return `--hue:${th.hex};--acc:${th.accent}`; };
 
-  // ---------- Year ----------
-  function ribbonHtml({ tracker: t, grid, months }) {
-    const th = theme();
+  // ---------- Year: the grid of widgets ----------
+  function widget(t) {
+    const f = full(t), th = themeOf(t), h = headline(t, f.stats), logged = t.kind === "logged";
+    const mx = weeksGrid(values(t), t, { now: now() }).map((col) => `<span>${col.map((c) => `<i class="${c.future ? "f" : ""}${c.today ? " t" : ""}" ${c.lvl && !c.future ? `style="--c:${colourOf(t, c.lvl, th)}"` : ""}></i>`).join("")}</span>`).join("");
+    const sub = f.stats.best > 1 ? `Best run ${f.stats.best} days` : logged ? (f.stats.dots ? "Keep it going" : "Log your first day") : t.kind === "habit" ? "From your habits" : "Fills in as you study";
+    return `<article class="dt-w" style="${tint(t)}">
+      <button type="button" class="dt-wmain" data-zoom="${esc(t.id)}" aria-label="${esc(`${t.name}: ${h.value} ${h.unit}. Open its year`)}">
+        <span class="dt-wh">${icon(t.icon || "check")}<b>${esc(t.name)}</b></span>
+        <span class="dt-wfig">${figure(h.value, h.unit)}</span><span class="dt-wsub">${esc(sub)}</span>
+        <span class="dt-mx" aria-hidden="true">${mx}</span></button>
+      ${logged ? `<button type="button" class="dt-plus" data-quick="${esc(t.id)}" aria-label="${esc(`Log ${t.name}`)}"></button>` : ""}</article>`;
+  }
+  function overviewHtml() {
+    return `<div class="dt-ohead"><h3>All trackers</h3><button type="button" class="dt-link" data-manage>Edit</button></div>
+      <div class="dt-widgets">${pinned().map(widget).join("")}<button type="button" class="dt-w dt-wadd" data-new>${icon("sparkles")}<b>New tracker</b><span>Yes/no or a 1–4 scale, in your colour</span></button></div>
+      <p class="dt-note">Tap a tracker to see its year. Kept on this device.</p>`;
+  }
+
+  // ---------- Year: one tracker, zoomed in ----------
+  function ribbonHtml({ tracker: t, grid, months }, th) {
     return grid.map((month, m) => `<div class="dt-rrow"><span class="dt-m">${MONTH_NAMES[m]}</span><span class="dt-rail">${Array.from({ length: 31 }, (_, i) => {
       const c = month[i]; if (!c) return `<i class="x"></i>`;
       const tip = esc(`${longDate(c.d)}: ${c.future ? "still to come" : c.v ? valueLabel(t, c.v) : "nothing"}`);
       return c.lvl && !c.future ? `<i title="${tip}" style="--c:${colourOf(t, c.lvl, th)}"></i>` : `<i class="${c.today ? "now" : ""}" title="${tip}"></i>`;
     }).join("")}</span><span class="dt-n">${months[m].dots || "–"}</span></div>`).join("");
   }
-  // a number with its unit tucked against it: "1,228h", "12 days"
-  const figure = (v, u) => `${esc(v)}${u ? `<i class="${u.length <= 2 ? "tight" : ""}">${esc(u)}</i>` : ""}`;
-  function yearHtml() {
-    const f = full(byId(D.focus)), { tracker: t, stats: s } = f, top = topCourse(evs, { ...yearSpan(), names });
-    const plural = (n) => (n === 1 ? "day" : "days");
+  function trackerHtml(t) {
+    const f = full(t), { stats: s } = f, th = themeOf(t), top = topCourse(evs, { ...yearSpan(), names });
+    const plural = (n) => (n === 1 ? "day" : "days"), h = headline(t, s);
     const stats = [["Current run", s.current, plural(s.current)], ["Best run", s.best, plural(s.best)],
-      t.unit === "hour" ? ["Logged", fmt(s.total), "h"] : t.id === "learning" && top ? ["Top subject", top.name, ""] : t.scale === "mood" ? ["Average", s.dots ? (s.total / s.dots).toFixed(1) : "–", "/ 5"] : ["Total", fmt(s.total), t.unit === "XP" ? "XP" : ""]];
-    const others = trackers().filter((x) => x.id !== t.id).map(full).filter((o) => o.stats.dots);
-    const years = yearsWith(trackers().map(values), now()), yi = years.indexOf(year);
+      t.id === "hours" ? ["Logged", fmt(s.total), "h"] : t.id === "learning" && top ? ["Top subject", top.name, ""] : t.id === "sleep" || t.scale === "mood" ? ["Average", h.value, t.id === "sleep" ? "h" : "/ 5"] : ["Total", fmt(s.total), t.unit === "XP" ? "XP" : ""]];
+    const others = pinned().filter((x) => x.id !== t.id).map(full).filter((o) => o.stats.dots);
+    const years = yearsWith(trackers().map(values), now()), yi = years.indexOf(year), logged = t.kind === "logged";
     const head = `<div class="dt-sumhead">
-        <label class="dt-title">${icon(t.icon || "check")}<span class="sr">Tracker</span><select data-focus>${trackers().map((x) => `<option value="${esc(x.id)}" ${x.id === t.id ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select></label>
+        <span class="dt-title">${icon(t.icon || "check")}<b>${esc(t.name)}</b></span>
         ${years.length > 1 ? `<span class="dt-step"><button type="button" data-year="${years[yi + 1] ?? ""}" ${years[yi + 1] ? "" : "disabled"} aria-label="Earlier year">‹</button><b>${year}</b><button type="button" data-year="${years[yi - 1] ?? ""}" ${yi > 0 ? "" : "disabled"} aria-label="Later year">›</button></span>` : ""}
-        ${t.kind === "logged" && s.dots ? `<button type="button" class="dt-link" data-log>${icon("pencil")}Log</button>` : ""}</div>`;
+        <button type="button" class="dt-dot" data-settings="${esc(t.id)}" aria-label="${esc(`${t.name}: colour and settings`)}"></button>
+        ${logged && s.dots ? `<button type="button" class="dt-link" data-log="${esc(t.id)}">${icon("pencil")}Log</button>` : ""}</div>`;
     const summary = s.dots ? `<article class="dt-card2 dt-summary">${head}
-        <div class="dt-hero"><b>${fmt(s.dots)}</b><span><em>active day${s.dots === 1 ? "" : "s"}</em>of ${s.days} so far · ${Math.round(s.share * 100)}%</span></div>
+        <div class="dt-hero"><b>${fmt(s.dots)}</b><span><em>active ${t.dayWord || "day"}${s.dots === 1 ? "" : "s"}</em>${esc(caption(t, s) || `of ${s.days} so far`)}</span></div>
         <dl class="dt-stats">${stats.map(([k, v, u]) => `<div><dt>${esc(k)}</dt><dd class="${String(v).length > 7 ? "sm" : ""}">${figure(v, u)}</dd></div>`).join("")}</dl></article>`
-      : `<article class="dt-card2 dt-summary">${head}<div class="dt-start"><div><h3>Start your ${year}</h3><p>${t.kind === "logged" ? "Log today and it becomes the first mark on your year. A minute a day, and by the end of term you'll have something worth sharing." : t.kind === "habit" ? "Check this habit in on the habits board and it fills in here." : "Finish a lesson, review some cards or answer a few questions and today fills itself in."}</p></div>
-          ${t.kind === "logged" ? `<button type="button" class="dt-btn" data-log>${icon("pencil")}Log today</button>` : t.kind === "auto" ? `<a class="dt-btn" href="/explore.html">${icon("book")}Find a course</a>` : ""}</div></article>`;
-    return `${summary}
-      <article class="dt-card2 dt-ribbon" role="img" aria-label="${esc(`${t.name} in ${year}, month by month: ${f.months.map((m) => `${MONTH_NAMES[m.m]} ${m.dots}`).join(", ")}`)}">${ribbonHtml(f)}</article>
+      : `<article class="dt-card2 dt-summary">${head}<div class="dt-start"><div><h3>Start your ${year}</h3><p>${logged ? "Log today and it becomes the first mark on your year. A minute a day, and by the end of term you'll have something worth sharing." : t.kind === "habit" ? "Check this habit in on the habits board and it fills in here." : "Finish a lesson, review some cards or answer a few questions and today fills itself in."}</p></div>
+          ${logged ? `<button type="button" class="dt-btn" data-log="${esc(t.id)}">${icon("pencil")}Log today</button>` : t.kind === "auto" ? `<a class="dt-btn" href="/explore.html">${icon("book")}Find a course</a>` : ""}</div></article>`;
+    return `<button type="button" class="dt-back" data-zoom="">‹ All trackers</button>
+      <div class="dt-zoom" style="${tint(t)};--dt-accent:${th.accent}">${summary}
+      <article class="dt-card2 dt-ribbon" role="img" aria-label="${esc(`${t.name} in ${year}, month by month: ${f.months.map((m) => `${MONTH_NAMES[m.m]} ${m.dots}`).join(", ")}`)}">${ribbonHtml(f, th)}</article>
       ${others.length ? `<article class="dt-card2 dt-others"><h3>Also this year</h3><ul>${others.map((o) => { const [first, ...rest] = summaryLine(o.tracker, o.stats);
-        return `<li><button type="button" data-go="${esc(o.tracker.id)}">${icon(o.tracker.icon || "check")}<span>${esc(o.tracker.name)}</span><em><b>${esc(first)}</b>${rest.map((x) => ` · ${esc(x)}`).join("")}</em></button></li>`; }).join("")}</ul></article>` : ""}
-      <p class="dt-note">${t.kind === "logged" ? "Add a day with Log. " : t.kind === "habit" ? "One of your habits: check it in on the habits board. " : "Fills itself in from what you do in Gradify. "}Kept on this device.</p>`;
+        return `<li><button type="button" data-zoom="${esc(o.tracker.id)}" style="${tint(o.tracker)}">${icon(o.tracker.icon || "check")}<span>${esc(o.tracker.name)}</span><em><b>${esc(first)}</b>${rest.map((x) => ` · ${esc(x)}`).join("")}</em></button></li>`; }).join("")}</ul></article>` : ""}
+      <p class="dt-note">${t.sensitive ? "Private: numbers are hidden by default when you share it. " : ""}Kept on this device.</p></div>`;
   }
 
   // ---------- Week, Topics, Grade ----------
@@ -98,7 +125,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     course = Math.min(course, list.length - 1); const c = list[course], units = [];
     for (const t of c.tiles) { const u = units.at(-1); if (u && u.title === t.unit) u.tiles.push(t); else units.push({ title: t.unit || "", tiles: [t] }); }
     return `${list.length > 1 ? `<div class="dt-bar"><label class="dt-select">${icon("book")}<span class="sr">Course</span><select data-course>${list.map((x, i) => `<option value="${i}" ${i === course ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select></label></div>` : ""}
-      <div class="dt-stack2"><article class="dt-card2 dt-hero"><b>${Math.round(c.pct * 100)}%</b><span><em>${esc(c.name)}</em> · ${c.done} of ${c.tiles.length} lessons done${c.started ? `, ${c.started} started` : ""}</span></article>
+      <div class="dt-stack2"><article class="dt-card2 dt-hero"><b>${Math.round(c.pct * 100)}%</b><span><em>${esc(c.name)}</em>${c.done} of ${c.tiles.length} lessons done${c.started ? `, ${c.started} started` : ""}</span></article>
       <article class="dt-card2 dt-units"><ul class="dt-key"><li><i class="d"></i>Done</li><li><i class="s"></i>Started</li><li><i></i>Not yet</li></ul>${units.map((u) => `<div class="dt-unit"><span>${esc(u.title)}</span><em>${u.tiles.filter((t) => t.s === 2).length}/${u.tiles.length}</em>
         <div class="dt-segs" role="img" aria-label="${esc(`${u.title}: ${u.tiles.filter((t) => t.s === 2).length} of ${u.tiles.length} done`)}">${u.tiles.map((t) => `<i class="${t.s === 2 ? "d" : t.s === 1 ? "s" : ""}" title="${esc(`${t.title} · ${["not yet", "started", "done"][t.s]}`)}"></i>`).join("")}</div></div>`).join("")}</article></div>`;
   }
@@ -115,91 +142,223 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
 
   function paint() {
-    const th = theme();
+    const th = themeFor(pageSurface(), "indigo"), zt = D.zoom && byId(D.zoom);
+    if (D.zoom && !zt) D.zoom = null;
     el.style.cssText = `--dt-bg:${th.bg};--dt-card:${th.card};--dt-ink:${th.ink};--dt-mute:${th.mute};--dt-line:${th.line};--dt-track:${th.track};--dt-accent:${th.accent};--dt-accent2:${th.ramp[1]}`;
     el.dataset.dark = th.dark ? "1" : "";
+    const view = { year: () => (zt ? trackerHtml(zt) : overviewHtml()), week: weekHtml, topics: topicsHtml, grade: gradeHtml }[D.tab]();
     el.innerHTML = `<header class="dt-top"><div><span class="dt-kick">Your year</span><h2>${year} in Gradify</h2></div>
         <button type="button" class="dt-btn" data-share>${icon("share")}Share</button></header>
       <div class="dt-seg" role="tablist" aria-label="Views">${TABS.map(([k, l]) => `<button type="button" role="tab" aria-selected="${k === D.tab}" data-tab="${k}">${l}</button>`).join("")}</div>
-      <div class="dt-view" role="tabpanel">${{ year: yearHtml, week: weekHtml, topics: topicsHtml, grade: gradeHtml }[D.tab]()}</div>`;
+      <div class="dt-view" role="tabpanel">${view}</div>`;
   }
 
   // ---------- sheets ----------
-  function sheet(html, wire, { cls = "" } = {}) {
+  function sheet(html, wire, { cls = "", label = "" } = {}) {
     const back = document.activeElement, d = document.createElement("div");
-    d.className = "dt-sheetbg"; d.innerHTML = `<div class="dt-sheet ${cls}" role="dialog" aria-modal="true" style="${el.style.cssText}" data-dark="${el.dataset.dark}">${html}</div>`;
-    const close = () => { d.remove(); removeEventListener("keydown", key); back?.focus?.({ preventScroll: true }); };
+    d.className = "dt-sheetbg"; d.innerHTML = `<div class="dt-sheet ${cls}" role="dialog" aria-modal="true" ${label ? `aria-label="${esc(label)}"` : ""} style="${el.style.cssText}" data-dark="${el.dataset.dark}">${html}</div>`;
+    const close = () => { d.remove(); removeEventListener("keydown", key); back?.isConnected ? back.focus({ preventScroll: true }) : el.querySelector("[data-tab][aria-selected=true]")?.focus(); };
     const key = (e) => { if (e.key === "Escape") close(); };
     d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close]")) close(); });
     addEventListener("keydown", key); document.body.append(d);
     wire?.(d.querySelector(".dt-sheet"), close);
-    (d.querySelector("[aria-checked=true]") || d.querySelector("[data-close]"))?.focus();
+    (d.querySelector("[autofocus]") || d.querySelector("[aria-checked=true]") || d.querySelector("[data-close]"))?.focus();
     return d;
   }
+  const swatches = (cur, attr) => `<div class="dt-swatches" role="radiogroup" aria-label="Colour">${Object.entries(PALETTE).map(([k, p]) => `<button type="button" role="radio" aria-checked="${k === cur}" ${attr}="${k}" aria-label="${p.name}" title="${p.name}" style="--c:${p.hex}"></button>`).join("")}</div>`;
+  const closeX = `<button type="button" class="dt-x" data-close aria-label="Close">${icon("x")}</button>`;
+
   // Log: pick a day from the last week, then a value
-  function openLog() {
-    const t = byId(D.focus); if (t.kind !== "logged") return;
+  function openLog(id) {
+    const t = byId(id); if (!t || t.kind !== "logged") return;
     let day = keyOf(now());
-    const days = Array.from({ length: 7 }, (_, i) => keyOf(now() - i * DAY));
-    const draw = (box, close) => {
-      const cur = D.logs[t.id]?.[day];
-      box.innerHTML = `<header class="dt-sh">${icon(t.icon)}<b>${esc(t.name)}</b><button type="button" class="dt-x" data-close aria-label="Close">${icon("x")}</button></header>
-        <div class="dt-days" role="radiogroup" aria-label="Day">${days.map((d, i) => `<button type="button" role="radio" aria-checked="${d === day}" data-day="${d}"><small>${i === 0 ? "Today" : i === 1 ? "Yest." : new Date(`${d}T12:00`).toLocaleDateString("en-GB", { weekday: "short" })}</small><b>${Number(d.slice(8))}</b>${D.logs[t.id]?.[d] ? "<i></i>" : ""}</button>`).join("")}</div>
-        <div class="dt-opts" role="group" aria-label="${esc(t.name)} on ${longDate(day)}">${t.options.map(([v, l]) => `<button type="button" data-val="${v}" aria-pressed="${cur === v}" style="--c:${colourOf(t, levelOf(t, v), theme())}">${esc(l)}</button>`).join("")}</div>
-        ${cur ? `<button type="button" class="dt-btn soft" data-val="0">Clear ${longDate(day)}</button>` : ""}`;
-      box.querySelectorAll("[data-day]").forEach((b) => b.addEventListener("click", () => { day = b.dataset.day; draw(box, close); box.querySelector(`[data-day="${day}"]`)?.focus(); }));
-      box.querySelectorAll("[data-val]").forEach((b) => b.addEventListener("click", () => { D.logs = setLog(D.logs, t.id, day, Number(b.dataset.val)); save(); paint(); close(); }));
-    };
-    sheet("", draw);
+    const days = Array.from({ length: 7 }, (_, i) => keyOf(now() - i * DAY)), th = themeOf(t);
+    sheet("", (box, close) => {
+      box.style.setProperty("--dt-accent", th.accent);
+      const draw = () => {
+        const cur = D.logs[t.id]?.[day];
+        box.innerHTML = `<header class="dt-sh" style="${tint(t)}">${icon(t.icon)}<b>${esc(t.name)}</b>${closeX}</header>
+          <div class="dt-days" role="radiogroup" aria-label="Day">${days.map((d, i) => `<button type="button" role="radio" aria-checked="${d === day}" data-day="${d}"><small>${i === 0 ? "Today" : i === 1 ? "Yest." : new Date(`${d}T12:00`).toLocaleDateString("en-GB", { weekday: "short" })}</small><b>${Number(d.slice(8))}</b>${D.logs[t.id]?.[d] ? "<i></i>" : ""}</button>`).join("")}</div>
+          <div class="dt-opts" role="group" aria-label="${esc(t.name)} on ${longDate(day)}">${t.options.map(([v, l]) => `<button type="button" data-val="${v}" aria-pressed="${cur === v}" style="--c:${colourOf(t, levelOf(t, v), th)}">${esc(l)}</button>`).join("")}</div>
+          ${cur ? `<button type="button" class="dt-btn soft" data-val="0">Clear ${longDate(day)}</button>` : ""}`;
+        box.querySelectorAll("[data-day]").forEach((b) => b.addEventListener("click", () => { day = b.dataset.day; draw(); box.querySelector(`[data-day="${day}"]`)?.focus(); }));
+        box.querySelectorAll("[data-val]").forEach((b) => b.addEventListener("click", () => { D.logs = setLog(D.logs, t.id, day, Number(b.dataset.val)); save(); paint(); close(); }));
+      };
+      draw();
+    }, { label: `Log ${t.name}` });
   }
-  // Share: the card itself, its style, and one Share button
-  async function card() {
-    const S = await import("./share-card.js"), th = theme();
+  // one tracker's colour, whether it's on the grid, and (for the learner's own) deleting it
+  function openSettings(id, after = null) {
+    const t = byId(id); if (!t) return;
+    sheet("", (box, close) => {
+      const draw = () => {
+        const on = D.pinned.includes(id), hue = hueOf(t, D.colours);
+        box.innerHTML = `<header class="dt-sh" style="${tint(t)}">${icon(t.icon || "check")}<b>${esc(t.name)}</b>${closeX}</header>
+          <div class="dt-field"><span>Colour</span>${swatches(hue, "data-hue")}</div>
+          <label class="dt-switch"><span>Show on the overview</span><input type="checkbox" role="switch" data-pin ${on ? "checked" : ""}></label>
+          ${t.sensitive ? `<p class="dt-note">Private: numbers are hidden by default when you share it.</p>` : ""}
+          ${t.custom ? `<button type="button" class="dt-btn soft danger" data-del>Delete tracker</button>` : ""}
+          <button type="button" class="dt-btn" data-close>Done</button>`;
+        box.querySelectorAll("[data-hue]").forEach((b) => b.addEventListener("click", () => { D.colours = { ...D.colours, [id]: b.dataset.hue }; save(); paint(); draw(); box.querySelector(`[data-hue="${b.dataset.hue}"]`)?.focus(); }));
+        box.querySelector("[data-pin]").addEventListener("change", (e) => { D.pinned = e.target.checked ? [...D.pinned.filter((x) => x !== id), id] : D.pinned.filter((x) => x !== id); save(); paint(); });
+        box.querySelector("[data-del]")?.addEventListener("click", (e) => {
+          if (!e.currentTarget.dataset.sure) { e.currentTarget.dataset.sure = "1"; e.currentTarget.textContent = "Tap again to delete it and its days"; return; }
+          D.custom = D.custom.filter((c) => c.id !== id); D.pinned = D.pinned.filter((x) => x !== id); const { [id]: _gone, ...rest } = D.logs; D.logs = rest;
+          if (D.zoom === id) D.zoom = null; save(); paint(); close();
+        });
+      };
+      draw();
+    }, { label: `${t.name} settings` });
+    after?.();
+  }
+  // all trackers: which are on the grid, and a way into each one's settings
+  function openManage() {
+    sheet("", (box, close) => {
+      const draw = () => {
+        box.innerHTML = `<header class="dt-sh"><b>Trackers</b>${closeX}</header>
+          <ul class="dt-mlist">${trackers().map((t) => `<li style="${tint(t)}"><button type="button" class="dt-mrow" data-open="${esc(t.id)}">${icon(t.icon || "check")}<span>${esc(t.name)}</span><small>${t.kind === "auto" ? "Automatic" : t.kind === "habit" ? "Habit" : t.custom ? "Yours" : "You log it"}</small></button>
+            <input type="checkbox" role="switch" data-pin="${esc(t.id)}" ${D.pinned.includes(t.id) ? "checked" : ""} aria-label="${esc(`Show ${t.name} on the overview`)}"></li>`).join("")}</ul>
+          <button type="button" class="dt-btn soft" data-new>${icon("sparkles")}New tracker</button>`;
+        box.querySelectorAll("[data-pin]").forEach((c) => c.addEventListener("change", () => { const id = c.dataset.pin; D.pinned = c.checked ? [...D.pinned.filter((x) => x !== id), id] : D.pinned.filter((x) => x !== id); save(); paint(); }));
+        box.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => { close(); openSettings(b.dataset.open); }));
+        box.querySelector("[data-new]").addEventListener("click", () => { close(); openNew(); });
+      };
+      draw();
+    }, { label: "Trackers" });
+  }
+  // a tracker of the learner's own
+  function openNew() {
+    let mode = "yesno", hue = Object.keys(PALETTE)[(D.custom.length + 5) % 8], ic = "check";
+    sheet("", (box, close) => {
+      const draw = (keepName = "") => {
+        box.innerHTML = `<header class="dt-sh"><b>New tracker</b>${closeX}</header>
+          <label class="dt-field"><span>Name</span><input name="name" maxlength="32" placeholder="e.g. Guitar practice" autocomplete="off" value="${esc(keepName)}" autofocus></label>
+          <div class="dt-field"><span>Each day is</span><div class="dt-seg sm" role="radiogroup" aria-label="Each day is"><button type="button" role="radio" aria-checked="${mode === "yesno"}" data-mode="yesno">Done or not</button><button type="button" role="radio" aria-checked="${mode === "scale"}" data-mode="scale">A 1–4 scale</button></div></div>
+          <div class="dt-field"><span>Colour</span>${swatches(hue, "data-hue")}</div>
+          <div class="dt-field"><span>Icon</span><div class="dt-icons" role="radiogroup" aria-label="Icon">${CUSTOM_ICONS.map((n) => `<button type="button" role="radio" aria-checked="${n === ic}" data-ic="${n}" aria-label="${n}" style="--c:${PALETTE[hue].hex}">${icon(n)}</button>`).join("")}</div></div>
+          <button type="button" class="dt-btn" data-add>Add tracker</button>`;
+        const name = box.querySelector("[name=name]");
+        const redraw = () => { const v = name.value; draw(v); };
+        box.querySelectorAll("[data-mode]").forEach((b) => b.addEventListener("click", () => { mode = b.dataset.mode; redraw(); box.querySelector(`[data-mode="${mode}"]`)?.focus(); }));
+        box.querySelectorAll("[data-hue]").forEach((b) => b.addEventListener("click", () => { hue = b.dataset.hue; redraw(); box.querySelector(`[data-hue="${hue}"]`)?.focus(); }));
+        box.querySelectorAll("[data-ic]").forEach((b) => b.addEventListener("click", () => { ic = b.dataset.ic; redraw(); box.querySelector(`[data-ic="${ic}"]`)?.focus(); }));
+        box.querySelector("[data-add]").addEventListener("click", () => {
+          const n = name.value.trim(); if (!n) { name.focus(); name.setAttribute("aria-invalid", "true"); return; }
+          const id = `c:${Date.now().toString(36)}`;
+          D.custom = [...(D.custom || []), { id, name: n, icon: ic, hue, mode }]; D.pinned = [...D.pinned, id]; save(); close(); paint();
+          el.querySelector(`[data-zoom="${CSS.escape(id)}"]`)?.focus();
+        });
+      };
+      draw();
+    }, { label: "New tracker" });
+  }
+
+  // ---------- the share studio ----------
+  function layouts() {
+    const lifeRows = pinned().map(full).filter((r) => r.stats.dots), ms = milestone(trackers().map(full));
+    return [["tracker", "Tracker"], ["life", "Life grid"], ...(ms ? [["milestone", "Milestone"]] : []), ["receipt", "Receipt"], ...(topicTiles(courses).length ? [["topics", "Topics"]] : []), ["grade", "Grade"]]
+      .map(([k, l]) => ({ k, l, ms, lifeRows }));
+  }
+  const shareTracker = () => (D.zoom && byId(D.zoom)) || pinned().map(full).sort((a, b) => b.stats.dots - a.stats.dots)[0]?.tracker || TRACKERS.hours;
+  async function cardFor(layout, { format, priv }) {
+    const S = await import("./share-card.js"), surf = D.surface;
     await document.fonts?.ready?.catch?.(() => {});
-    if (D.tab === "week") return [S.drawReceipt({ receipt: receipt(), theme: th }), "gradify-lock-in-receipt.png", "My lock-in receipt"];
-    if (D.tab === "topics") { const c = topicTiles(courses)[course]; return c ? [S.drawTopics({ course: c, theme: th }), "gradify-topics.png", c.name] : null; }
-    if (D.tab === "grade") { const r = gradeNeeded(D.grade); return r ? [S.drawGrade({ result: r, input: D.grade, theme: th, subject: D.grade.subject }), "gradify-grade-needed.png", "Grade needed"] : null; }
-    const t = byId(D.focus), main = full(t), others = trackers().filter((x) => x.id !== t.id).map(full);
-    return [S.drawYear({ main, others, theme: th, year, top: t.id === "learning" ? topCourse(evs, { ...yearSpan(), names }) : null }), `gradify-${t.id}-${year}.png`, `${t.name} · ${year}`];
+    if (layout === "tracker") {
+      const t = shareTracker(), th = themeOf(t, surf), others = pinned().filter((x) => x.id !== t.id).map((x) => ({ ...full(x), theme: themeOf(x, surf) }));
+      const f = full(t);
+      return [S.drawYear({ main: f, others, theme: th, year, format, priv, cap: caption(t, f.stats), top: t.id === "learning" ? topCourse(evs, { ...yearSpan(), names }) : null }), `gradify-${t.id}-${year}.png`, `${t.name} · ${year}`];
+    }
+    if (layout === "life") {
+      let rows = pinned().map(full).filter((r) => r.stats.dots); if (!rows.length) rows = pinned().map(full);
+      rows = rows.map((r) => ({ ...r, theme: themeOf(r.tracker, surf) }));
+      return [S.drawLife({ rows, theme: rows[0]?.theme || themeFor(surf, "indigo"), year, format, priv }), `my-${year}-in-gradify.png`, `My ${year} in Gradify`];
+    }
+    if (layout === "milestone") { const ms = milestone(trackers().map(full)); return ms ? [S.drawMilestone({ ms, theme: themeOf(ms.tracker, surf), year, format, priv }), "gradify-milestone.png", `${ms.n} ${ms.label}`] : null; }
+    const th = themeFor(surf, "indigo");
+    if (layout === "receipt") return [S.drawReceipt({ receipt: receipt(), theme: th, format }), "gradify-lock-in-receipt.png", "My lock-in receipt"];
+    if (layout === "topics") { const c = topicTiles(courses)[course]; return c ? [S.drawTopics({ course: c, theme: th, format }), "gradify-topics.png", c.name] : null; }
+    const r = gradeNeeded(D.grade); return r ? [S.drawGrade({ result: r, input: D.grade, theme: th, subject: D.grade.subject, format }), "gradify-grade-needed.png", "Grade needed"] : null;
+  }
+  // Hide numbers starts on when the card shows a private tracker (period, mood, did I cry)
+  function privateByDefault(layout) {
+    if (layout === "tracker") return !!shareTracker().sensitive;
+    if (layout === "life") return pinned().map(full).filter((r) => r.stats.dots).slice(0, 6).some((r) => r.tracker.sensitive);
+    return false;
   }
   async function openShare() {
     if (busy) return; busy = true;
     try {
       const S = await import("./share-card.js");
-      let made = await card();
-      if (!made) { el.querySelector("[data-grade-form] input")?.focus(); return; }
-      sheet("", (box, close) => {
-        box.classList.add("dt-shotbox");
-        const draw = () => {
-          const [c, , ttl] = made;
-          box.innerHTML = `<img class="dt-shot" src="${c.toDataURL("image/png")}" alt="${esc(ttl)}">
-            <div class="dt-seg sm" role="radiogroup" aria-label="Card style">${Object.entries(THEMES).map(([k, x]) => `<button type="button" role="radio" aria-checked="${k === D.theme}" data-style="${k}">${x.name}</button>`).join("")}</div>
-            <div class="dt-shotacts"><button type="button" class="dt-btn" data-go-share>${icon("share")}Share</button><button type="button" class="dt-btn soft" data-go-save>${icon("upload")}Save image</button><button type="button" class="dt-x" data-close aria-label="Close">${icon("x")}</button></div>`;
-          box.querySelectorAll("[data-style]").forEach((b) => b.addEventListener("click", async () => {
-            D.theme = b.dataset.style; save(); paint(); made = await card(); draw();
-            box.setAttribute("style", el.style.cssText); box.dataset.dark = el.dataset.dark; box.querySelector(`[data-style="${D.theme}"]`)?.focus();
-          }));
-          box.querySelector("[data-go-share]").addEventListener("click", () => S.shareCanvas(made[0], { file: made[1], title: made[2] }));
-          box.querySelector("[data-go-save]").addEventListener("click", () => S.saveCanvas(made[0], made[1]));
+      const L = layouts(), tabDefault = { year: D.zoom ? "tracker" : "life", week: "receipt", topics: "topics", grade: "grade" }[D.tab];
+      let layout = L.some((x) => x.k === tabDefault) ? tabDefault : "tracker", format = S.FORMATS[D.share?.format] ? D.share.format : "story", priv = null, made = null;
+      sheet("", (box) => {
+        box.classList.add("dt-studio");
+        const render = async (focusSel) => {
+          const p = priv ?? privateByDefault(layout);
+          made = await cardFor(layout, { format, priv: p });
+          if (!made) { layout = "tracker"; made = await cardFor(layout, { format, priv: priv ?? privateByDefault(layout) }); }
+          const [c, , ttl] = made, i = L.findIndex((x) => x.k === layout);
+          box.innerHTML = `<div class="dt-shotwrap" data-swipe><img class="dt-shot ${format}" src="${c.toDataURL("image/png")}" alt="${esc(ttl)}" draggable="false">
+              <span class="dt-pager" aria-hidden="true">${L.map((x, j) => `<i class="${j === i ? "on" : ""}"></i>`).join("")}</span></div>
+            <div class="dt-chips" role="radiogroup" aria-label="Layout">${L.map((x) => `<button type="button" role="radio" aria-checked="${x.k === layout}" data-layout="${x.k}">${x.l}</button>`).join("")}</div>
+            <div class="dt-controls">
+              <div class="dt-seg sm" role="radiogroup" aria-label="Format">${Object.entries(S.FORMATS).map(([k, f]) => `<button type="button" role="radio" aria-checked="${k === format}" data-format="${k}">${f.name} ${k === "story" ? "9:16" : "4:5"}</button>`).join("")}</div>
+              <div class="dt-seg sm" role="radiogroup" aria-label="Background">${Object.entries(SURFACES).map(([k, s]) => `<button type="button" role="radio" aria-checked="${k === D.surface}" data-surface="${k}">${s.name}</button>`).join("")}</div>
+              ${["receipt", "topics", "grade"].includes(layout) ? "" : `<label class="dt-switch"><span>Hide numbers</span><input type="checkbox" role="switch" data-priv ${p ? "checked" : ""}></label>`}</div>
+            <div class="dt-shotacts"><button type="button" class="dt-btn" data-go-share>${icon("share")}Share</button><button type="button" class="dt-btn soft" data-go-save>${icon("upload")}Save image</button><button type="button" class="dt-x" data-close aria-label="Close">${icon("x")}</button></div>
+            <p class="dt-status" role="status"></p>`;
+          box.setAttribute("style", el.style.cssText); box.dataset.dark = el.dataset.dark;
+          if (focusSel) box.querySelector(focusSel)?.focus();
+          wire();
         };
-        draw();
-      });
+        const go = (k, sel) => { layout = k; priv = null; render(sel || `[data-layout="${k}"]`); };
+        const wire = () => {
+          box.querySelectorAll("[data-layout]").forEach((b) => b.addEventListener("click", () => go(b.dataset.layout)));
+          box.querySelectorAll("[data-format]").forEach((b) => b.addEventListener("click", () => { format = b.dataset.format; D.share = { ...D.share, format }; save(); render(`[data-format="${format}"]`); }));
+          box.querySelectorAll("[data-surface]").forEach((b) => b.addEventListener("click", () => { D.surface = b.dataset.surface; save(); paint(); render(`[data-surface="${D.surface}"]`); }));
+          box.querySelector("[data-priv]")?.addEventListener("change", (e) => { priv = e.target.checked; render("[data-priv]"); });
+          // swipe the preview to move between layouts
+          const sw = box.querySelector("[data-swipe]"); let x0 = null;
+          sw.addEventListener("pointerdown", (e) => { x0 = e.clientX; });
+          sw.addEventListener("pointerup", (e) => { if (x0 == null) return; const dx = e.clientX - x0; x0 = null; if (Math.abs(dx) < 40) return; const i = L.findIndex((x) => x.k === layout), j = Math.max(0, Math.min(L.length - 1, i + (dx < 0 ? 1 : -1))); if (j !== i) go(L[j].k, "[data-swipe]"); });
+          sw.tabIndex = 0; sw.setAttribute("aria-label", "Card preview. Use the left and right arrow keys to change layout");
+          sw.addEventListener("keydown", (e) => { if (!["ArrowLeft", "ArrowRight"].includes(e.key)) return; e.preventDefault(); const i = L.findIndex((x) => x.k === layout), j = Math.max(0, Math.min(L.length - 1, i + (e.key === "ArrowRight" ? 1 : -1))); if (j !== i) go(L[j].k, "[data-swipe]"); });
+          const done = (how) => { const st = box.querySelector(".dt-status"); if (how === "cancelled" || !st) return; st.textContent = how === "shared" ? "Shared. Nice year." : "Saved. Nice year."; celebrate(box.querySelector(".dt-shotwrap")); };
+          box.querySelector("[data-go-share]").addEventListener("click", async () => done(await S.shareCanvas(made[0], { file: made[1], title: made[2] })));
+          box.querySelector("[data-go-save]").addEventListener("click", async () => done(await S.saveCanvas(made[0], made[1])));
+        };
+        render("[aria-checked=true][data-layout]");
+      }, { label: "Share a card" });
     } catch (e) { console.warn("Share card", e); } finally { busy = false; }
+  }
+  // a small burst of the palette from the card, once it's shared or saved (not with reduced motion)
+  function celebrate(at) {
+    if (!at || reduced()) return;
+    at.classList.remove("yay"); void at.offsetWidth; at.classList.add("yay");
+    const hues = Object.values(PALETTE).map((p) => p.hex);
+    for (let i = 0; i < 14; i++) {
+      const s = document.createElement("i"), a = (i / 14) * Math.PI * 2, r = 90 + (i % 3) * 30;
+      s.className = "dt-burst"; s.style.cssText = `--x:${Math.cos(a) * r}px;--y:${Math.sin(a) * r}px;background:${hues[i % hues.length]}`;
+      at.append(s); setTimeout(() => s.remove(), 900);
+    }
   }
 
   el.addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b || !el.contains(b)) return;
     const ds = b.dataset;
     if (ds.tab) { D.tab = ds.tab; save(); paint(); el.querySelector(`[data-tab="${ds.tab}"]`)?.focus(); }
-    else if (ds.go) { D.focus = ds.go; save(); paint(); el.querySelector("[data-focus]")?.focus(); }
+    else if (ds.zoom != null) { const from = D.zoom; D.zoom = ds.zoom || null; D.tab = "year"; save(); paint(); (D.zoom ? el.querySelector(".dt-back") : el.querySelector(`[data-zoom="${CSS.escape(from || "")}"]`) || el.querySelector("[data-zoom]"))?.focus(); el.querySelector(".dt-view")?.scrollIntoView?.({ block: "nearest" }); }
+    else if (ds.quick) openLog(ds.quick);
+    else if (ds.log) openLog(ds.log);
+    else if (ds.settings) openSettings(ds.settings);
+    else if ("manage" in ds) openManage();
+    else if ("new" in ds) openNew();
     else if (ds.year) { year = Number(ds.year); paint(); }
     else if (ds.week != null) { D.week = Number(ds.week); save(); paint(); el.querySelector(`[data-week="${ds.week}"]`)?.focus(); }
-    else if ("log" in ds) openLog();
     else if ("share" in ds) openShare();
   });
   el.addEventListener("change", (e) => {
-    if (e.target.matches("[data-focus]")) { D.focus = e.target.value; save(); paint(); el.querySelector("[data-focus]")?.focus(); }
-    else if (e.target.matches("[data-course]")) { course = Number(e.target.value); paint(); el.querySelector("[data-course]")?.focus(); }
+    if (e.target.matches("[data-course]")) { course = Number(e.target.value); paint(); el.querySelector("[data-course]")?.focus(); }
   });
   el.addEventListener("input", (e) => {
     const f = e.target.closest("[data-grade-form]"); if (!f) return;

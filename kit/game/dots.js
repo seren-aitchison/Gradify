@@ -10,7 +10,7 @@
 //            logs[trackerId]["YYYY-MM-DD"] = value (a number: hours, a 1–5 rating, or 1 for yes).
 // Every tracker turns a day's value into a level, 0 (nothing) to its number of levels, and the theme gives each level
 // its colour. 
-import { dayKey } from "./engine.js";
+import { dayKey, weekStart, DAY } from "./engine.js";
 
 const PRACTICE = ["check", "problem", "quiz", "practice", "mock", "write"];
 const lifeId = (e, ids) => e.k === "life" && ids.includes(e.id);
@@ -32,35 +32,71 @@ export const TRACKERS = {
   hours: { id: "hours", name: "Study hours", icon: "clock", kind: "logged", unit: "hour",
     options: [[0.5, "½h"], [1, "1h"], [2, "2h"], [3, "3h"], [4, "4h"], [5, "5h"], [6, "6h"], [7, "7h"], [8, "8h+"]],
     levels: [{ min: 0.1, label: "Under 2h" }, { min: 2, label: "2–4h" }, { min: 5, label: "5–7h" }, { min: 8, label: "8+ hours" }] },
-  mood: { id: "mood", name: "Rate my day", icon: "star", kind: "logged", scale: "mood",
+  mood: { id: "mood", name: "Rate my day", icon: "star", kind: "logged", scale: "mood", sensitive: true,
     options: [[1, "Awful"], [2, "Bad"], [3, "Okay"], [4, "Good"], [5, "Great"]],
     levels: [{ min: 1, label: "Awful" }, { min: 2, label: "Bad" }, { min: 3, label: "Okay" }, { min: 4, label: "Good" }, { min: 5, label: "Great" }] },
   sleep: { id: "sleep", name: "Sleep", icon: "moon", kind: "logged", unit: "hour", dayWord: "night",
     options: [[5, "<6h"], [6, "6h"], [7, "7h"], [8, "8h"], [9, "9h+"]],
     levels: [{ min: 1, label: "Under 6h" }, { min: 6, label: "6h" }, { min: 7, label: "7h" }, { min: 8, label: "8h+" }] },
   phonefree: { id: "phonefree", name: "Phone-free study", icon: "lock", kind: "logged", options: [[1, "Yes"]], levels: [{ min: 1, label: "Done" }] },
-  cry: { id: "cry", name: "Did I cry today?", icon: "drop", kind: "logged", options: [[1, "Yes"]], levels: [{ min: 1, label: "Cried" }] },
+  cry: { id: "cry", name: "Did I cry today?", icon: "cloud", kind: "logged", sensitive: true, options: [[1, "Yes"]], levels: [{ min: 1, label: "Cried" }] },
   mock: { id: "mock", name: "Past papers", icon: "pencil", kind: "logged", unit: "paper",
     options: [[1, "1"], [2, "2"], [3, "3+"]], levels: [{ min: 1, label: "1 paper" }, { min: 2, label: "2 papers" }, { min: 3, label: "3+" }] },
+  period: { id: "period", name: "Period", icon: "drop", kind: "logged", sensitive: true,
+    options: [[1, "Light"], [2, "Medium"], [3, "Heavy"]], levels: [{ min: 1, label: "Light" }, { min: 2, label: "Medium" }, { min: 3, label: "Heavy" }] },
+  workout: { id: "workout", name: "Workout", icon: "dumbbell", kind: "logged", options: [[1, "Done"]], levels: [{ min: 1, label: "Done" }] },
+  water: { id: "water", name: "Water", icon: "cup", kind: "logged", unit: "glass", options: [[2, "2"], [4, "4"], [6, "6"], [8, "8+"]],
+    levels: [{ min: 1, label: "1–3" }, { min: 4, label: "4–5" }, { min: 6, label: "6–7" }, { min: 8, label: "8+" }] },
 };
 // what a new learner sees first, and what can be added
-export const DEFAULT_STACK = ["learning", "hours", "mood", "flashcards"];
+export const DEFAULT_STACK = ["hours", "learning", "mood", "sleep"];   // on the overview until the learner changes it
 export const DEFAULT_FOCUS = "hours";
 
-// Card styles. Each has one tonal ramp, lowest level first, so a card reads as one colour family rather than a rainbow:
-// a day's level picks its tone (colourOf). `accent` is the ramp's strong tone (big numbers, topics done), `track` the
-// soft rail the days sit on, `line` the hairlines.
-export const THEMES = {
-  gradify: { name: "Gradify", dark: true, bg: "#08080c", card: "#111117", ink: "#f5f5f7", mute: "#8d8d99", line: "rgba(255,255,255,.08)", track: "#17171f",
-    ramp: ["#2a2870", "#3a36a8", "#544ee6", "#7c77ff", "#b9b6ff"], accent: "#7c77ff" },
-  paper: { name: "Paper", bg: "#f3f1ec", card: "#fffefb", ink: "#1d1b18", mute: "#7a746c", line: "rgba(29,27,24,.08)", track: "#f3f0ea",
-    ramp: ["#dcdaf7", "#b7b3f1", "#8d87ea", "#5f58dc", "#3c34c4"], accent: "#5f58dc" },
-  matcha: { name: "Matcha", bg: "#eef2ea", card: "#ffffff", ink: "#1d2a1a", mute: "#6b7c66", line: "rgba(29,42,26,.08)", track: "#f0f4ec",
-    ramp: ["#d4ead0", "#a8d6a0", "#72ba6e", "#3f9a4e", "#21723a"], accent: "#3f9a4e" },
-  berry: { name: "Berry", bg: "#f6eef2", card: "#fffbfd", ink: "#2a1621", mute: "#8b6a7b", line: "rgba(42,22,33,.08)", track: "#f8eff3",
-    ramp: ["#f2d6e3", "#e8aac5", "#da7aa3", "#c44d80", "#9c2f60"], accent: "#c44d80" },
+// ---------- colour ----------
+// Each tracker owns a colour from a calibrated palette of eight (they sit well side by side), and its five tones are
+// worked out from that colour against the surface it's drawn on: tints on a light surface, depths on a dark one.
+// The surfaces are the page and card backgrounds: Obsidian (dark), Paper (warm light) and Tinted (a wash of the colour).
+export const PALETTE = {
+  indigo: { name: "Indigo", hex: "#5b55f0" }, rose: { name: "Rose", hex: "#e5487a" }, emerald: { name: "Emerald", hex: "#1f9d68" }, amber: { name: "Amber", hex: "#e8960c" },
+  cobalt: { name: "Cobalt", hex: "#2f7cf6" }, plum: { name: "Plum", hex: "#9a4dcc" }, teal: { name: "Teal", hex: "#12a2a8" }, coral: { name: "Coral", hex: "#f0643f" },
 };
-export const DEFAULT_THEME = "gradify";
+export const DEFAULT_HUES = { learning: "cobalt", flashcards: "plum", questions: "amber", lessons: "emerald", hours: "indigo", mood: "amber", sleep: "teal",
+  phonefree: "emerald", cry: "cobalt", mock: "coral", period: "rose", workout: "emerald", water: "teal" };
+export const SURFACES = {
+  obsidian: { name: "Obsidian", dark: true, bg: "#08080c", card: "#111117", ink: "#f5f5f7", mute: "#8d8d99", line: "rgba(255,255,255,.08)", track: "#17171f" },
+  paper: { name: "Paper", bg: "#f3f1ec", card: "#fffefb", ink: "#1d1b18", mute: "#7a746c", line: "rgba(29,27,24,.08)", track: "#f3f0ea" },
+  tinted: { name: "Tinted", tint: true, bg: "#f3f1ec", card: "#fffefb", ink: "#1d1b18", mute: "#6f6a64", line: "rgba(29,27,24,.08)", track: "#f3f0ea" },
+};
+export const DEFAULT_SURFACE = "obsidian";
+
+const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+/** a colour t of the way from a to b (hex in, hex out) */
+export const mix = (a, b, t) => `#${rgb(a).map((x, i) => Math.round(x + (rgb(b)[i] - x) * t).toString(16).padStart(2, "0")).join("")}`;
+/** five tones of a colour, faintest first, for a dark or a light surface */
+export function rampFor(hex, dark = false) {
+  return dark ? [mix("#111117", hex, .3), mix("#111117", hex, .5), mix("#111117", hex, .72), hex, mix(hex, "#ffffff", .38)]
+    : [mix("#ffffff", hex, .22), mix("#ffffff", hex, .42), mix("#ffffff", hex, .66), hex, mix(hex, "#000000", .22)];
+}
+/** the colour key a tracker uses: the learner's choice, else its own, else its default */
+export const hueOf = (tracker, chosen = {}) => (PALETTE[chosen[tracker.id]] ? chosen[tracker.id] : PALETTE[tracker.hue] ? tracker.hue : DEFAULT_HUES[tracker.id] || "indigo");
+/** everything needed to draw in a colour on a surface: the surface's colours, the ramp and the accent */
+export function themeFor(surface = DEFAULT_SURFACE, hue = "indigo") {
+  const s = SURFACES[surface] || SURFACES[DEFAULT_SURFACE], hex = (PALETTE[hue] || PALETTE.indigo).hex;
+  const base = s.tint ? { ...s, bg: mix("#f6f4ef", hex, .16), bg2: mix("#f6f4ef", hex, .34), card: mix("#ffffff", hex, .05), track: mix("#ffffff", hex, .13), line: `${hex}22` } : s;
+  return { ...base, hue, hex, ramp: rampFor(hex, !!s.dark), accent: s.dark ? mix(hex, "#ffffff", .12) : hex };
+}
+// kept for the cards that aren't about one tracker (receipt, topics, grade)
+export const THEMES = Object.fromEntries(Object.keys(SURFACES).map((k) => [k, themeFor(k, "indigo")]));
+
+/** a tracker of the learner's own: yes/no, or a 1–4 scale */
+export function customTracker({ id, name, icon = "check", hue = "plum", mode = "yesno" }) {
+  const scale = mode === "scale";
+  return { id, name: String(name || "My tracker").slice(0, 32), icon, hue, kind: "logged", custom: true, mode,
+    options: scale ? [[1, "A little"], [2, "Some"], [3, "A lot"], [4, "Loads"]] : [[1, "Done"]],
+    levels: scale ? [{ min: 1, label: "A little" }, { min: 2, label: "Some" }, { min: 3, label: "A lot" }, { min: 4, label: "Loads" }] : [{ min: 1, label: "Done" }] };
+}
+export const CUSTOM_ICONS = ["check", "star", "flame", "book", "dumbbell", "heartbeat", "moon", "cup", "bulb", "music", "pencil", "leaf"];
+
 export const MONTHS = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"];
 export const MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const daysIn = (y, m) => new Date(y, m + 1, 0).getDate();
@@ -133,6 +169,52 @@ export function summaryLine(tracker, stats) {
   else if (tracker.scale === "mood") out.push(`${avg.toFixed(1)} avg`);
   else if (tracker.kind === "auto" && stats.total) out.push(`${Math.round(stats.total).toLocaleString("en-GB")} ${tracker.unit === "XP" ? "XP" : `${tracker.unit}s`}`);
   return out;
+}
+
+/** the big figure for a tracker's widget: { value, unit } ("1,228" "h", "3.4" "avg", "263" "days") */
+export function headline(tracker, stats) {
+  const avg = stats.dots ? Math.round((stats.total / stats.dots) * 10) / 10 : 0, word = tracker.dayWord || "day";
+  if (tracker.id === "hours") return { value: Math.round(stats.total).toLocaleString("en-GB"), unit: "h" };
+  if (tracker.id === "sleep") return { value: stats.dots ? String(avg) : "–", unit: "h avg" };
+  if (tracker.scale === "mood") return { value: stats.dots ? avg.toFixed(1) : "–", unit: "avg" };
+  return { value: stats.dots.toLocaleString("en-GB"), unit: `${word}${stats.dots === 1 ? "" : "s"}` };
+}
+
+/** one honest line for the top of a card, from the learner's own numbers: "12-day best run · 78% of days so far" */
+export function caption(tracker, stats) {
+  const out = [];
+  if (stats.best >= 2) out.push(`${stats.best}-day best run`);
+  if (tracker.id === "hours" && stats.dots) out.push(`${Math.round((stats.total / stats.dots) * 10) / 10}h a day`);
+  if (stats.days >= 7) out.push(`${Math.round(stats.share * 100)}% of days so far`);
+  return out.slice(0, 2).join(" · ");
+}
+
+// milestones worth a poster: the best run, days in the year, and hours logged
+const STEPS = { run: [7, 14, 21, 30, 50, 75, 100, 150, 200, 365], days: [25, 50, 100, 150, 200, 250, 300, 365], hours: [25, 50, 100, 250, 500, 750, 1000, 1500, 2000, 3000] };
+/** the biggest milestone across trackers (private ones left out), or null: { tracker, kind, n, label } */
+export function milestone(list) {
+  let best = null;
+  for (const { tracker: t, stats: s } of list) {
+    if (t.sensitive) continue;
+    const name = t.id === "hours" || t.id === "learning" ? "study" : t.name.toLowerCase();
+    const cand = [["run", s.best, `day ${name} run`], ["days", s.dots, `${t.dayWord || "day"}s of ${name}`], ...(t.id === "hours" ? [["hours", s.total, "hours of study"]] : [])];
+    for (const [kind, v, label] of cand) {
+      const steps = STEPS[kind], i = steps.filter((x) => v >= x).length - 1;
+      if (i < 0) continue;
+      const score = (i + 1) / steps.length + (kind === "run" ? .05 : 0);
+      if (!best || score > best.score) best = { tracker: t, kind, n: steps[i], label, score };
+    }
+  }
+  return best;
+}
+
+/** the last few weeks as columns of seven days (Monday first), for a widget's little matrix */
+export function weeksGrid(values, tracker, { weeks = 12, now = Date.now() } = {}) {
+  const start = weekStart(now) - (weeks - 1) * 7 * DAY, today = dayKey(now);
+  return Array.from({ length: weeks }, (_, w) => Array.from({ length: 7 }, (_, i) => {
+    const d = dayKey(start + (w * 7 + i) * DAY + 12 * 36e5), v = values.get(d) || 0;
+    return { d, v, lvl: levelOf(tracker, v), future: d > today, today: d === today };
+  }));
 }
 
 /** the years that have something in them, plus this one, newest first */
