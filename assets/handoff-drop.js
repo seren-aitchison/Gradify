@@ -24,5 +24,8 @@ for (const form of document.querySelectorAll("[data-handoff]")) {
     if (!t) { if (status) status.textContent = "Choose a file, or paste your notes first."; text?.focus(); return; }
     go({ text: t }, "paste");
   });
-  form.querySelector("[data-sample]")?.addEventListener("click", () => { location.href = "/app.html#/new/sample"; });
+  form.querySelector("[data-sample]")?.addEventListener("click", () => {
+    if (form.dataset.sampleText) go({ text: form.dataset.sampleText, title: "Sample notes" }, "sample");
+    else location.href = "/app.html#/new/sample";
+  });
 }

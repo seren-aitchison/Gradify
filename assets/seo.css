@@ -769,3 +769,8 @@ main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini 
 .hd-src { font-size: 13px; color: var(--mute); }
 @media (max-width: 700px) { .hd-ex { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 560px) { .hd { padding: 12px; margin-top: 12px; } .hd-drop { padding: 14px 10px; } .hd textarea { min-height: 0; } }
+.hd-drop-small { padding: 12px 10px; }
+.hd-tile + .hd-tile { margin-top: 10px; }
+.hd-tile ul { margin: 4px 0 0; padding-left: 18px; }
+.hd-hook { font-weight: 400; font-size: 13px; color: var(--mute); }
+@media (max-width: 560px) { .hd textarea[rows="5"] { height: 6.2em; } }
