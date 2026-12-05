@@ -304,5 +304,31 @@
   "field": "title and description; content depth",
   "reason": "key terms Google already shows (26 to 40 impressions) at positions 16 to 78 with only one-line definitions: full hand-written depth (example, common mistake, exam use, FAQs), titles in the searchers' words, and the most-searched meaning leading (power: physics; plaque: dental)",
   "evidence": "Search Console, last 3 months to 2026-11-30, page impressions and average position: worker 40 at 42, inversion 34 at 37, identity 34 at 63, materiality 33 at 62, paraphrase 32 at 60, heterogeneity 31 at 46, code of conduct 31 at 57, threshold 30 at 16, automaticity 30 at 29, sme 29 at 46, second messenger 29 at 60, power 28 at 36, baseline 26 at 38, motif 26 at 66, plaque 26 at 74"
+ },
+ {
+  "date": "2026-12-05",
+  "pages": [
+   "terms/electrolysis/index.html",
+   "terms/frequency/index.html",
+   "terms/weight/index.html",
+   "terms/longitudinal-wave/index.html",
+   "terms/centre-of-mass/index.html",
+   "terms/imagery/index.html",
+   "terms/tone/index.html",
+   "terms/negative-reinforcement/index.html",
+   "terms/oxidation-state/index.html",
+   "terms/antidiuretic-hormone/index.html",
+   "terms/golden-ratio/index.html",
+   "terms/percentage-change/index.html",
+   "terms/pressure-ulcer/index.html",
+   "terms/dehydration/index.html",
+   "terms/secondary-socialisation/index.html",
+   "terms/turgor-pressure/index.html",
+   "terms/bounded-rationality/index.html",
+   "terms/mode/index.html"
+  ],
+  "field": "new indexable pages (title, description and depth)",
+  "reason": "established GCSE, A level and university terms with steady search demand whose pages existed but weren't indexable (one-line definitions only): full hand-written depth, titles in the words students search, and the most-searched meaning leading (frequency and weight: GCSE physics; tone and imagery: literature; mode: statistics)",
+  "evidence": "pages were noindex in docs/seo/inventory.csv of 2026-12-05; no Search Console data yet, so these are measured from their first impressions"
  }
 ]

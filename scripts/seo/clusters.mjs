@@ -13,7 +13,7 @@ const U = "2026-12-02";
 
 export const CLUSTERS = [
   {
-    slug: "quantitative-chemistry", terms: ["concentration", "conservation-law"], course: "chemistry", subject: "Chemistry",
+    slug: "quantitative-chemistry", terms: ["concentration", "conservation-law", "electrolysis", "oxidation-state"], course: "chemistry", subject: "Chemistry",
     title: "Quantitative Chemistry Revision: Moles, Yield and Questions", h1: "Quantitative chemistry revision",
     description: "Moles, Mr, concentration, reacting masses, yield and atom economy: free calculators, a worked example, common mistakes and practice questions.",
     answer: "Quantitative chemistry is the maths of chemistry: working out how much of a substance you have (moles), how much reacts and forms (reacting masses), how concentrated a solution is, and how efficient a reaction is (percentage yield and atom economy). Almost every calculation goes through moles: moles = mass ÷ Mr.",
@@ -92,7 +92,7 @@ export const CLUSTERS = [
     checklist: ["Describe random sampling with quadrats", "Estimate a population from quadrat counts", "Choose between quadrats and a transect", "Estimate population size by mark-release-recapture and state its assumptions", "Calculate Simpson's diversity index and explain what it shows"],
   },
   {
-    slug: "physics-calculations", terms: ["velocity", "acceleration", "kinetic-energy", "power", "internal-energy", "angular-velocity"], course: "physics", subject: "Physics",
+    slug: "physics-calculations", terms: ["velocity", "acceleration", "kinetic-energy", "power", "internal-energy", "angular-velocity", "weight", "frequency", "centre-of-mass"], course: "physics", subject: "Physics",
     title: "Physics Calculations: Speed, Ohm's Law and Power Practice", h1: "Physics calculations: motion and electricity",
     description: "Speed, acceleration, V = IR, charge, power, energy and resistance in circuits: free calculators, worked examples and practice questions.",
     answer: "Most motion and electricity questions use a handful of equations: speed = distance ÷ time, acceleration = change in velocity ÷ time, V = IR, Q = It, P = VI and E = Pt. The marks are usually lost on units, not the physics: convert km to m, minutes to seconds and mA to A before you substitute.",
@@ -143,7 +143,7 @@ export const CLUSTERS = [
     checklist: ["Describe ionic, covalent and metallic bonding", "Work out ionic formulae from the charges on the ions", "Explain the properties of giant ionic, simple molecular, giant covalent and metallic substances", "Compare diamond and graphite", "Explain polar bonds and hydrogen bonding (A level)"],
   },
   {
-    slug: "cell-biology", terms: ["tissue", "diffusion", "osmosis", "active-transport", "magnification", "plasmid", "stem-cell", "nucleus"], course: "biology", subject: "Biology",
+    slug: "cell-biology", terms: ["tissue", "diffusion", "osmosis", "active-transport", "magnification", "plasmid", "stem-cell", "nucleus", "turgor-pressure"], course: "biology", subject: "Biology",
     title: "Cell Biology: Structure, Transport and Revision Questions", h1: "Cell biology: structure and transport",
     description: "Animal, plant and bacterial cells, organelles, microscopy and magnification, diffusion, osmosis and active transport: key ideas and practice questions.",
     answer: "All living things are made of cells. Animal and plant cells are eukaryotic, with their DNA inside a nucleus; bacteria are prokaryotic, with no nucleus and their DNA loose in the cytoplasm. Cells exchange substances by diffusion, osmosis and active transport, and microscopes with the magnification formula let you work out how big they really are.",
@@ -170,7 +170,7 @@ export const CLUSTERS = [
     checklist: ["Label animal, plant and bacterial cells and give each part's function", "Compare eukaryotic and prokaryotic cells", "Use magnification = image ÷ actual, converting units", "Define diffusion, osmosis and active transport and give an example of each", "Explain the osmosis practical and calculate percentage change in mass"],
   },
   {
-    slug: "algebra", terms: ["expression", "identity", "coefficient"], course: "maths", subject: "Maths",
+    slug: "algebra", terms: ["expression", "identity", "coefficient", "percentage-change"], course: "maths", subject: "Maths",
     title: "Algebra Revision: Equations, Expressions and Worked Examples", h1: "Algebra revision: expressions and equations",
     description: "Expanding, factorising, linear, simultaneous and quadratic equations, rearranging formulae and inequalities: worked examples and practice questions.",
     answer: "Algebra uses letters for numbers so you can describe patterns and solve problems. Most questions come down to a few skills: expanding and factorising expressions, solving equations (linear, simultaneous and quadratic) by doing the same to both sides, rearranging formulae, and solving inequalities. Check every answer by substituting it back in.",
@@ -198,7 +198,7 @@ export const CLUSTERS = [
     checklist: ["Expand single and double brackets", "Factorise, including quadratics and the difference of two squares", "Solve linear and quadratic equations", "Solve simultaneous equations by elimination and substitution", "Rearrange formulae", "Solve linear inequalities", "Find the nth term of a linear sequence"],
   },
   {
-    slug: "organic-chemistry", terms: ["cracking", "substitution", "elimination"], course: "chemistry", subject: "Chemistry",
+    slug: "organic-chemistry", terms: ["cracking", "substitution", "elimination", "dehydration"], course: "chemistry", subject: "Chemistry",
     title: "Organic Chemistry Revision: Functional Groups and Reactions", h1: "Organic chemistry: functional groups and reactions",
     description: "Alkanes, alkenes, alcohols, carboxylic acids and esters, naming, isomers and the key reactions and mechanisms, with common mistakes and practice questions.",
     answer: "Organic chemistry is the chemistry of carbon compounds. They're grouped into homologous series by their functional group, the group of atoms that decides how they react: alkanes (single C–C bonds, saturated), alkenes (a C=C double bond, unsaturated), alcohols (–OH), carboxylic acids (–COOH) and esters. Know the functional groups and their typical reactions, and most questions follow.",
