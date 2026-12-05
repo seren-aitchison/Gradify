@@ -1,13 +1,16 @@
 #!/usr/bin/env node
 // Check drafted exam questions before they go into a course's notes (kit/assess/types.js "exam").
-//   node scripts/exam/check-draft.mjs <course> <unit> <draft-file>
+//   node scripts/exam/check-draft.mjs <course> <unit> <draft-file>           check only, changes nothing
+//   node scripts/exam/check-draft.mjs <course> <unit> <draft-file> --write   check, then add the questions to the notes
+// With --write every lesson that has no exam questions yet must get at least two (PARTIAL=1 allows a part of a unit);
+// they go after the lesson's other questions.
 // The draft file is lesson titles ("## Title") each followed by its EXAM lines, exactly as they will sit in the notes.
 // Every question must: parse; start with an exam command word; have a marking point for every mark; have a linking
 // point (→) wherever "how marks are lost" mentions linking; really cost a mark for each "Leaving out …"; earn full
 // marks for its own model answer; use an id <course>-<unit>-NN-eN that is new; and be grounded: every marking point's
 // key words appear in the lesson's own notes, so nothing is marked against content the lesson doesn't teach.
 // Prints one line per problem and exits 1 if there are any.
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { parseNotes, lessonText } from "../../kit/course/notes.js";
 import { parseQuestion, TAG_LINE } from "../../kit/assess/model.js";
@@ -44,10 +47,12 @@ export function checkQuestion(Q, L, { id = "", lessonId = "" } = {}) {
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   let cur = null, n = 0, problems = 0;
+  const add = new Map();   // lesson title → its drafted EXAM lines
   for (const line of readFileSync(file, "utf8").split("\n")) {
     if (line.startsWith("## ")) { cur = lessons.find((l) => l.title === line.slice(3).trim()); if (!cur) { console.log(`✗ no lesson called "${line.slice(3).trim()}" in ${course}/${unit}`); problems++; } continue; }
     const m = line.match(TAG_LINE); if (!m || !cur) continue;
     n++;
+    add.set(cur.title, [...(add.get(cur.title) || []), line.trim()]);
     const tag = m[1], id = tag.match(/#([a-z0-9-]+)/)?.[1] || "", Q = parseQuestion(tag, m[2]);
     const lessonId = idOf[cur.title] ? `${course}-${idOf[cur.title]}` : "";
     const errs = checkQuestion(Q, cur, { id, lessonId });
@@ -56,6 +61,26 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
     taken.add(id);
     if (errs.length) { problems += errs.length; console.log(`✗ ${cur.title}: "${Q?.q || m[2].slice(0, 60)}"\n   - ${errs.join("\n   - ")}`); }
   }
+  if (process.argv.includes("--write")) {
+    for (const L of lessons) {
+      const has = L.tasks.some((q) => q.type === "exam"), got = (add.get(L.title) || []).length;
+      if (!has && got < 2 && !process.env.PARTIAL) { problems++; console.log(`✗ ${L.title}: ${got} exam question(s): give at least 2`); }
+    }
+  }
   console.log(problems ? `${problems} problem(s) in ${n} question(s)` : `✓ ${n} question(s), no problems`);
-  process.exit(problems ? 1 : 0);
+  if (problems) process.exit(1);
+  if (process.argv.includes("--write")) {
+    const path = new URL(`kit/courses/${course}/notes/${unit}.js`, root), lines = readFileSync(path, "utf8").split("\n");
+    const starts = lines.map((l, i) => (l.startsWith("## ") ? i : -1)).filter((i) => i >= 0);
+    // from the last lesson up, so earlier line numbers stay right: after the lesson's last non-blank line
+    for (let li = starts.length - 1; li >= 0; li--) {
+      const title = lines[starts[li]].slice(3).trim(), xs = add.get(title);
+      if (!xs) continue;
+      let end = li + 1 < starts.length ? starts[li + 1] : lines.length;
+      while (end > starts[li] + 1 && /^\s*$|^`/.test(lines[end - 1])) end--;
+      lines.splice(end, 0, ...xs);
+    }
+    writeFileSync(path, lines.join("\n"));
+    console.log(`wrote kit/courses/${course}/notes/${unit}.js`);
+  }
 }
