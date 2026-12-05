@@ -33,6 +33,9 @@ T: Density matrix | A description used when we lack full knowledge or a qubit is
 SUM: A qubit state α|0⟩ + β|1⟩ gives 0 with probability |α|^{2} and 1 with probability |β|^{2}.
 SUM: n qubits live in a 2^{n}-dimensional space, but measurement gives only n bits.
 SUM: A qubit's power comes from complex amplitudes that interfere across an exponentially large space.
+EV: established | A qubit state α|0⟩ + β|1⟩ gives 0 with probability |α|^{2} and 1 with probability |β|^{2}.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What normalisation condition must a qubit's amplitudes satisfy? | |α|^{2} + |β|^{2} = 1.
 Q: What is the dimension of the state space of n qubits? | 2^{n}.
 M1#physics-u37-01-q1: For |ψ⟩ = 0.6|0⟩ + 0.8|1⟩, P(1) is: | 0.64 | 0.8 | 0.36 | 0.6 | |0.8|^{2}.
@@ -72,6 +75,9 @@ T: Dephasing | Loss of phase information (T_{2}), which shrinks the equatorial c
 SUM: Every pure qubit state is a point on the Bloch sphere, and every single-qubit gate is a rotation of it.
 SUM: Orthogonal states are antipodal points on the sphere, at 180° rather than 90°.
 SUM: Mixed states lie inside the sphere, with energy relaxation pulling the vector towards |0⟩.
+EV: established | Every pure qubit state is a point on the Bloch sphere, and every single-qubit gate is a rotation of it.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: Which state sits at the south pole? | |1⟩.
 Q: Where do mixed states lie? | Inside the sphere; the maximally mixed state is at the centre.
 M1#physics-u37-02-q1: |+⟩ lies on the Bloch sphere at: | +x on the equator | North pole | South pole | +y on the equator | Equal superposition, zero relative phase.
@@ -113,6 +119,9 @@ T: Clifford gates | Gates such as H, S and CNOT; circuits of them alone can be s
 SUM: Quantum gates are reversible unitary operations that transform qubit states.
 SUM: The set {H, T, CNOT} can approximate any unitary to any accuracy.
 SUM: Measurement is not a unitary gate; it is irreversible.
+EV: established | Quantum gates are reversible unitary operations that transform qubit states.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What does CNOT do? | It flips the target qubit if and only if the control qubit is |1⟩.
 Q: Why must quantum gates be unitary? | To preserve total probability and allow reversible evolution.
 M1#physics-u37-03-q1: H|1⟩ equals: | |−⟩ | |+⟩ | |0⟩ | |1⟩ | (|0⟩ − |1⟩)/√2.
@@ -153,6 +162,9 @@ T: Oracle | A black-box gate U_{f} that adds f(x) to a target qubit (y ⊕ f(x))
 SUM: In a circuit, qubits are wires and gates act in time order from left to right.
 SUM: Depth and two-qubit gate counts decide whether today's hardware can run a circuit.
 SUM: A circuit applying A then B is the operator BA, written in reverse order.
+EV: established | In a circuit, qubits are wires and gates act in time order from left to right.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume III, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/III_toc.html
 Q: What is phase kickback? | When a controlled operation's target is an eigenstate, the eigenvalue's phase appears on the control qubit.
 Q: Why does circuit depth matter? | Qubits decohere over time; deep circuits accumulate more errors.
 M1#physics-u37-04-q1: n Hadamards on |0…0⟩ give: | An equal superposition of 2^{n} states | |1…1⟩ | An entangled GHZ state | No change | Each qubit becomes |+⟩.
@@ -191,6 +203,9 @@ T: Shots | Repeated runs used to estimate measurement statistics; the error fall
 SUM: Measurement gives random classical outcomes with probabilities set by the Born rule and changes the state.
 SUM: Non-orthogonal states cannot be perfectly distinguished, and the no-cloning theorem forbids copying unknown states.
 SUM: Measuring a superposition gives a single outcome each time, not the amplitudes.
+EV: established | Measurement gives random classical outcomes with probabilities set by the Born rule and changes the state.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: How do you measure a qubit in the X basis on hardware that measures Z? | Apply a Hadamard first, then measure in Z.
 Q: What does the no-cloning theorem forbid? | Making an identical copy of an unknown quantum state.
 M1#physics-u37-05-q1: After measuring |+⟩ in the Z basis and getting 1, the state is: | |1⟩ | |+⟩ | |−⟩ | |0⟩ | Collapse to the eigenstate.
@@ -229,6 +244,9 @@ T: Monogamous | If A is maximally entangled with B, it cannot be entangled with 
 SUM: A two-qubit state is entangled if it cannot be written as |a⟩ ⊗ |b⟩.
 SUM: Each half of a Bell state alone looks random, so entanglement gives correlations, not signals.
 SUM: Entanglement is fragile, decaying through decoherence, and long-distance distribution needs quantum repeaters.
+EV: established | A two-qubit state is entangled if it cannot be written as |a⟩ ⊗ |b⟩.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: Write the Bell state |Φ^{+}⟩. | (|00⟩ + |11⟩)/√2.
 Q: What does monogamy of entanglement mean? | Maximal entanglement between two systems excludes entanglement with a third.
 M1#physics-u37-06-q1: Which is entangled? | (|01⟩ − |10⟩)/√2 | |0⟩|+⟩ | |+⟩|+⟩ | |11⟩ | It cannot be factorised.
@@ -264,6 +282,10 @@ T: Loopholes | Gaps in a Bell test, such as detection (low efficiency lets a bia
 SUM: Bell violations rule out local hidden variables.
 SUM: Quantum mechanics predicts S = 2√2 with a singlet state, above the local bound of 2.
 SUM: In 2015, Delft, Vienna and NIST closed the main loopholes simultaneously.
+EV: established | Bell violations rule out local hidden variables.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
 Q: What is the classical CHSH bound? | 2.
 Q: What is Tsirelson's bound? | 2√2, the maximum quantum value of the CHSH expression.
 M1#physics-u37-07-q1: The detection loophole arises when: | Detector efficiency is too low | Settings are chosen too slowly | Clocks drift | Photons are too bright | A biased subsample could fake violation.
@@ -300,6 +322,9 @@ T: Gate teleportation | Applying operations via prepared entangled states, impor
 SUM: Teleportation uses a shared entangled pair, a Bell measurement, two classical bits and a correction.
 SUM: The original state is destroyed by Alice's measurement, consistent with no-cloning.
 SUM: Teleportation transfers quantum information, not matter or energy, and never faster than the classical message.
+EV: established | Teleportation uses a shared entangled pair, a Bell measurement, two classical bits and a correction.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What resources are needed to teleport one qubit? | One shared Bell pair and two classical bits.
 Q: Why doesn't teleportation violate no-cloning? | Alice's original state is destroyed by her measurement.
 M1#physics-u37-08-q1: Before receiving Alice's bits, Bob's qubit is: | Maximally mixed | Already |ψ⟩ | |0⟩ | Entangled with |ψ⟩ only | No information yet.
@@ -334,6 +359,9 @@ T: Harvest now, decrypt later | Intercepting data today so a future quantum comp
 SUM: Quantum cryptography uses the laws of physics rather than hard maths problems to secure communication.
 SUM: Measuring a quantum state disturbs it, so eavesdropping can be detected.
 SUM: Practical security depends on real devices, and side channels such as detector blinding have broken commercial systems.
+EV: established | Quantum cryptography uses the laws of physics rather than hard maths problems to secure communication.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is post-quantum cryptography? | Classical algorithms believed secure against quantum computers, such as lattice-based schemes.
 Q: Which quantum algorithm threatens RSA? | Shor's algorithm.
 M1#physics-u37-09-q1: Quantum cryptography relies on: | Measurement disturbance and no-cloning | Large prime numbers | Faster computers | Secret algorithms | Physics, not complexity.
@@ -373,6 +401,9 @@ T: Privacy amplification | A step after error correction that produces the final
 SUM: QKD lets two parties share a secret key, with any eavesdropping revealed by errors.
 SUM: An intercept–resend attack introduces a 25% error rate on the sifted key.
 SUM: QKD needs an authenticated classical channel, or a man-in-the-middle can impersonate either side.
+EV: established | QKD lets two parties share a secret key, with any eavesdropping revealed by errors.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What fraction of BB84 photons survive sifting? | About half, where Alice's and Bob's bases match.
 Q: What QBER does an intercept–resend attack cause? | 25%.
 M1#physics-u37-10-q1: Privacy amplification: | Shortens the key to remove Eve's partial information | Increases photon number | Adds noise | Changes bases | Hashing reduces leaked information.
@@ -411,6 +442,9 @@ T: Variational | Algorithms such as VQE and QAOA designed for near-term noisy ha
 SUM: Quantum algorithms interfere amplitudes so wrong answers cancel and right ones reinforce.
 SUM: Exponential speed-ups such as Shor's apply to special structure, while quadratic speed-ups like Grover's are broad.
 SUM: Quantum computers are not universally faster; for most everyday tasks they offer no advantage.
+EV: established | Quantum algorithms interfere amplitudes so wrong answers cancel and right ones reinforce.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is amplitude amplification? | Repeatedly boosting the amplitude of marked states, the technique behind Grover's algorithm.
 Q: Which family of quantum algorithms gives exponential speed-ups for factoring? | Algorithms based on the quantum Fourier transform and phase estimation.
 M1#physics-u37-11-q1: Grover's algorithm gives: | A quadratic speed-up | An exponential speed-up | No speed-up | A linear slow-down | O(√N) vs O(N).
@@ -448,6 +482,9 @@ T: Hadamard transform | Applying H to every qubit of the register, which creates
 SUM: Deutsch–Jozsa decides with a single query whether f is constant or balanced.
 SUM: Measuring all zeros means f is constant; anything else means balanced.
 SUM: Its advantage over randomised classical algorithms is small, so it is a teaching example.
+EV: established | Deutsch–Jozsa decides with a single query whether f is constant or balanced.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What outcome indicates a constant function? | All zeros on the input register.
 Q: Why is the target qubit prepared in |−⟩? | So the oracle produces a phase (−1)^{f(x)} by phase kickback.
 M1#physics-u37-12-q1: The deterministic classical worst case for n input bits is: | 2^{n−1} + 1 queries | 1 query | n queries | 2^{n} + 1 queries | Need over half the inputs.
@@ -488,6 +525,9 @@ T: BBBV theorem | The result that the √N speed-up is optimal for unstructured 
 SUM: Grover's algorithm searches N items with about √N queries instead of N.
 SUM: Each iteration rotates the state by 2θ towards the marked state, needing about (π/4)√N steps.
 SUM: Iterating past the optimum reduces the success probability.
+EV: established | Grover's algorithm searches N items with about √N queries instead of N.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What does the diffusion operator do? | It reflects every amplitude about the mean amplitude.
 Q: How does Grover affect AES key security? | It halves the effective key length; AES-256 gives ~128-bit quantum security.
 M1#physics-u37-13-q1: Grover's speed-up for search is: | Quadratic | Exponential | Cubic | None | √N vs N.
@@ -526,6 +566,9 @@ T: Continued fractions | Classical post-processing that recovers r from the meas
 SUM: Shor's algorithm factors integers in polynomial time by finding the period of modular exponentiation.
 SUM: If r is even and a^{r/2} ≢ −1, then gcd(a^{r/2} ± 1, N) gives factors.
 SUM: Factoring RSA-2048 is estimated to need about 1 million noisy physical qubits, far beyond current devices.
+EV: established | Shor's algorithm factors integers in polynomial time by finding the period of modular exponentiation.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What does Shor's algorithm find quantum-mechanically? | The period r of a^{x} mod N.
 Q: Which cryptosystems does Shor break? | RSA and elliptic-curve cryptography (discrete logarithms).
 M1#physics-u37-14-q1: For N = 21, a = 2, the period is: | 6 | 3 | 7 | 2 | 2^{6} = 64 ≡ 1 mod 21.
@@ -565,6 +608,9 @@ T: Surface code | A code with qubits on a 2D grid and nearest-neighbour interact
 SUM: Quantum error correction measures error syndromes, not data.
 SUM: Below threshold, the logical error rate falls exponentially with code distance d.
 SUM: Adding more qubits makes things worse if physical errors are above threshold.
+EV: established | Quantum error correction measures error syndromes, not data.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is a stabiliser measurement? | Measuring a multi-qubit parity that reveals errors without disturbing the encoded information.
 Q: What is the surface code threshold, roughly? | About 1% error per operation.
 M1#physics-u37-15-q1: A distance-5 code can correct: | 2 errors | 5 errors | 1 error | 4 errors | ⌊(5−1)/2⌋.
@@ -604,6 +650,9 @@ T: Dynamical decoupling | Pulses that refocus slow noise to extend coherence.
 SUM: Decoherence is entanglement with the environment, and T_{1} and T_{2} time-limit every computation.
 SUM: T_{2} can never exceed 2T_{1}.
 SUM: Error mitigation improves near-term results at the cost of extra shots, but ultimately error correction is needed.
+EV: established | Decoherence is entanglement with the environment, and T_{1} and T_{2} time-limit every computation.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What does a Hahn echo do? | A π pulse halfway refocuses slow dephasing, measuring T_{2} rather than T_{2}*.
 Q: What is randomised benchmarking? | Running random Clifford sequences of increasing length to extract average gate fidelity.
 M1#physics-u37-16-q1: If T_{1} = 80 μs, T_{2} can be at most: | 160 μs | 80 μs | 40 μs | Infinite | T_{2} ≤ 2T_{1}.
@@ -640,6 +689,9 @@ T: Magic state distillation | Making high-fidelity T states from many noisy ones
 SUM: Fault tolerance turns imperfect hardware into reliable computers at the cost of large qubit and time overheads.
 SUM: No code has a universal transversal set (Eastin–Knill theorem).
 SUM: Being below threshold is necessary but not sufficient; the overhead depends on how far below threshold you are.
+EV: established | Fault tolerance turns imperfect hardware into reliable computers at the cost of large qubit and time overheads.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is magic state distillation? | Producing high-fidelity non-Clifford resource states from many noisy copies.
 Q: What does the Eastin–Knill theorem state? | No quantum code can implement a universal gate set transversally.
 M1#physics-u37-17-q1: Lattice surgery is used in: | Surface code logical operations | Optical fibre splicing | Classical compilers | Photolithography | Merging and splitting code patches.
@@ -677,6 +729,9 @@ T: Random circuit sampling | A sampling problem believed hard classically, used 
 SUM: BQP captures efficient quantum computation and likely includes factoring but not NP-complete problems.
 SUM: Factoring is in BQP but not known to be NP-complete.
 SUM: Classical simulation methods such as tensor networks have challenged some quantum supremacy claims.
+EV: established | Factoring is in BQP but not known to be NP-complete.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is BQP? | Bounded-error quantum polynomial time: problems a quantum computer solves efficiently with high probability.
 Q: What kind of problem did Google's 2019 advantage experiment solve? | Random circuit sampling.
 M1#physics-u37-18-q1: The quantum analogue of NP is: | QMA | BQP | BPP | P | Quantum Merlin–Arthur.
@@ -712,6 +767,9 @@ T: Variational quantum eigensolver | Prepare a parametrised state, measure its e
 SUM: Quantum simulators model quantum physics directly, avoiding exponential classical cost.
 SUM: A system of n spins needs 2^{n} amplitudes, so classical methods fail for strongly correlated systems.
 SUM: VQE energies are upper bounds, so a poor ansatz gives a wrong answer that looks converged.
+EV: established | Quantum simulators model quantum physics directly, avoiding exponential classical cost.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: Who proposed quantum simulation in 1981–82? | Richard Feynman.
 Q: What does the Jordan–Wigner transform do? | Maps fermionic operators to qubit (spin) operators.
 M1#physics-u37-19-q1: Analog quantum simulation means: | Building a system whose Hamiltonian mimics the target | Using classical analog circuits | Gate-based Trotterisation | Measuring only once | Direct engineering of interactions.
@@ -749,6 +807,9 @@ T: Quantum repeaters | Devices using entanglement swapping plus memories to exte
 SUM: Photons are the natural carriers, but loss and no-cloning mean quantum signals cannot simply be amplified.
 SUM: In optical fibre at about 0.2 dB per km, only 10^{-10} of photons survive 500 km.
 SUM: Repeaters, memories and satellites extend the reach of quantum communication.
+EV: established | Photons are the natural carriers, but loss and no-cloning mean quantum signals cannot simply be amplified.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is superdense coding? | Sending two classical bits by transmitting one qubit of a shared entangled pair.
 Q: Why are satellites useful for quantum communication? | Most of the path is vacuum, so loss grows more slowly than in fibre.
 M1#physics-u37-20-q1: The PLOB bound limits: | Repeaterless quantum key rates | Classical bandwidth | Photon energy | Satellite speed | Rate ∝ transmission.
@@ -786,6 +847,9 @@ T: Blind computing | Running a computation on a remote server that hides data an
 SUM: Quantum networks distribute entanglement between nodes using swapping and purification.
 SUM: Each swap multiplies errors, so long chains need purification and good memories.
 SUM: Delft has demonstrated a three-node network with NV centres.
+EV: established | Quantum networks distribute entanglement between nodes using swapping and purification.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What does entanglement swapping achieve? | It entangles two distant qubits that never interacted, by a Bell measurement on their partners.
 Q: What is entanglement purification? | Using several imperfect entangled pairs to distil fewer higher-fidelity pairs.
 M1#physics-u37-21-q1: Quantum network nodes need: | Quantum memories | Classical amplifiers only | X-ray sources | Radio antennas | To store entanglement while links are built.
@@ -827,6 +891,9 @@ T: Figure of merit | T_{2}/t_{gate}, the number of operations per coherence time
 SUM: Every qubit platform balances coherence, speed, connectivity and scalability.
 SUM: No platform has yet won, and key metrics include two-qubit fidelity, connectivity and manufacturability.
 SUM: Raw qubit count is a poor measure of progress; fidelity and connectivity matter just as much.
+EV: established | Every qubit platform balances coherence, speed, connectivity and scalability.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Foot C.J., Atomic Physics, Oxford University Press | secondary | 2005
 Q: List two DiVincenzo criteria. | Any two of: scalable qubits, initialisation, long coherence, universal gates, qubit-specific measurement.
 Q: Which platform operates at room temperature naturally? | Photonic qubits (and NV centres for sensing).
 M1#physics-u37-22-q1: Spin qubits in silicon are attractive because they are: | Small and CMOS-compatible | Room-temperature | Made of photons | Topologically protected | Use semiconductor manufacturing.
@@ -864,6 +931,10 @@ T: Dispersive shift | The shift of a coupled resonator used to read out the qubi
 SUM: A transmon is an anharmonic LC oscillator made with a Josephson junction, controlled by microwaves at millikelvin temperatures.
 SUM: Without anharmonicity, a pulse would drive all levels equally and the system would not act as a qubit.
 SUM: Coherence is limited by two-level-system defects, quasiparticles, flux noise and radiation.
+EV: established | A transmon is an anharmonic LC oscillator made with a Josephson junction, controlled by microwaves at millikelvin temperatures.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: OpenStax, University Physics Volume 3, section 9.8 "Superconductivity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-8-superconductivity
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What component provides the nonlinearity in a superconducting qubit? | A Josephson junction.
 Q: How are superconducting qubits read out? | Dispersively, via a frequency shift in a coupled microwave resonator.
 M1#physics-u37-23-q1: Typical transmon frequencies are: | 4–8 GHz | 4–8 THz | 4–8 kHz | 4–8 MHz | Microwave range.
@@ -900,6 +971,9 @@ T: QCCD | A quantum charge-coupled device that shuttles ions between zones.
 SUM: Trapped ions offer identical qubits, record fidelities and full connectivity.
 SUM: Gates are slower, so an algorithm needing 10^{9} gates at 100 μs each would take over a day.
 SUM: Long chains get crowded, so architectures shuttle ions between zones or link modules with photons.
+EV: established | Trapped ions offer identical qubits, record fidelities and full connectivity.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Foot C.J., Atomic Physics, Oxford University Press | secondary | 2005
 Q: What mediates two-qubit gates in ion traps? | Shared collective motion (phonons) of the ion chain.
 Q: How are trapped-ion qubits read out? | State-dependent fluorescence: one state scatters laser light, the other stays dark.
 M1#physics-u37-24-q1: Paul traps confine ions using: | Oscillating RF electric fields | Static magnetic fields alone | Gravity | Optical tweezers only | A static field cannot trap a charge (Earnshaw).
@@ -935,6 +1009,9 @@ T: Blockade radius | R_{b} = (C_{6}/ħΩ)^{1/6}, about 5–10 μm.
 SUM: Neutral atoms combine scale and reconfigurability, using Rydberg blockade for entanglement.
 SUM: Atoms can be moved mid-circuit to connect any pair, giving flexible connectivity.
 SUM: Atoms can be lost from traps, so architectures must detect and replace them.
+EV: established | Neutral atoms combine scale and reconfigurability, using Rydberg blockade for entanglement.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Foot C.J., Atomic Physics, Oxford University Press | secondary | 2005
 Q: What is Rydberg blockade? | Strong interactions shift the doubly excited state, so only one atom within the blockade radius can be excited.
 Q: How are defect-free atom arrays made? | Image the randomly loaded tweezers and move atoms with steerable tweezers to fill gaps.
 M1#physics-u37-25-q1: Rydberg interactions scale with distance as: | 1/r^{6} | 1/r | 1/r^{2} | r^{6} | Van der Waals.
@@ -970,6 +1047,9 @@ T: Cluster states | Large entangled states built by fusion; computation proceeds
 SUM: Photons barely decohere and work at room temperature, but they do not interact directly.
 SUM: Losses must be very low, so every component and detector must be highly efficient.
 SUM: Probabilistic gates need multiplexing or resource-state architectures, as naive chaining gives vanishing success.
+EV: established | Photons barely decohere and work at room temperature, but they do not interact directly.
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: Why are photonic qubits attractive? | Little decoherence, room-temperature operation and natural compatibility with networks.
 Q: What is measurement-based quantum computing? | Computing by single-qubit measurements on a large pre-entangled cluster state.
 M1#physics-u37-26-q1: Two-photon gates in linear optics are: | Probabilistic | Deterministic | Impossible | Thermal | Measurement-induced nonlinearity.

@@ -33,6 +33,9 @@ T: Reproducible | Describes work that others can check and repeat, for example b
 SUM: Read papers in passes and extract claims and evidence.
 SUM: Evaluate papers critically for significance, systematics and reproducibility.
 SUM: A published paper isn't automatically correct; independent confirmation matters.
+EV: established | Read papers in passes, extract claims and evidence, and evaluate critically
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is the three-pass approach to reading papers? | Skim for relevance, read for understanding of results, then study methods in depth.
 Q: What should you check in a paper's figures? | Axes, units, error bars, sample sizes and whether they support the claims.
 M1#physics-u54-01-q1: The abstract contains: | A summary of the problem, method and main result | Full derivations | Raw data | References only | Brief overview.
@@ -73,6 +76,9 @@ T: Meta-analysis | Combining results of studies statistically, for example with 
 SUM: Search systematically with databases, keywords and citation chaining.
 SUM: Systematic reviews and meta-analyses combine evidence transparently.
 SUM: Document your search so others can repeat it, because searching only one database can miss key work.
+EV: established | Systematic reviews and meta-analyses combine evidence transparently
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What is citation chaining? | Following references backward and citing papers forward from a key article.
 Q: What does the PDG do? | Reviews and combines measurements of particle properties into recommended values.
 M1#physics-u54-02-q1: INSPIRE-HEP is a database for: | High-energy physics | Biology | Chemistry | Economics | Particle physics literature.
@@ -110,6 +116,9 @@ T: Feasible | Describes a question that can be answered within time, budget and 
 SUM: Good research questions are specific, answerable, significant, feasible and original.
 SUM: Refine questions through literature and discussion with supervisors and peers.
 SUM: Questions that are too broad lead to unfocused projects, while too narrow ones may lack significance.
+EV: established | Good research questions are specific, answerable, significant, feasible and original
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Pólya G., How to Solve It, 2nd edition, Princeton University Press | secondary | 1957
 Q: What makes a research question answerable? | It can be tested with available methods, data and resources.
 Q: What is a hypothesis? | A testable proposed explanation that makes predictions.
 M1#physics-u54-03-q1: "Why do cuprates superconduct?" is a: | Explanatory question | Descriptive question | Methodological question | Trivial question | Seeks mechanism.
@@ -152,6 +161,9 @@ T: Free parameters | Adjustable fitted quantities in a model; too many can fit a
 SUM: Models connect assumptions to predictions.
 SUM: Develop models iteratively, test them against data and state their validity.
 SUM: Too many free parameters can fit anything; a good model predicts beyond the data it was tuned on.
+EV: established | Models connect assumptions to predictions; develop them iteratively and test against data
+SRC: OpenStax, College Physics 2e, section 1.1 "Physics: An Introduction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-1-physics-an-introduction
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is a toy model? | A deliberately simplified model capturing essential physics.
 Q: Why should models make falsifiable predictions? | So they can be tested and potentially refuted by experiment.
 M1#physics-u54-04-q1: Ab initio models are: | Derived from fundamental theory without fitting | Purely empirical | Toy models | Always wrong | First principles.
@@ -191,6 +203,9 @@ T: Factorial designs | Designs that vary multiple factors efficiently.
 SUM: Design experiments to control variables, quantify and minimise uncertainties and avoid bias.
 SUM: Plan experiments to fit available resources, using pilot experiments to test feasibility.
 SUM: An experiment without sufficient statistical power can't detect the effect it seeks.
+EV: established | Design experiments to control variables, quantify and minimise uncertainties, avoid bias
+SRC: Taylor J.R., An Introduction to Error Analysis, 2nd edition, University Science Books | secondary | 1997
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What is a confounding variable? | An uncontrolled factor that affects the outcome and could mimic or hide the effect studied.
 Q: Why run pilot experiments? | To test feasibility and refine methods before the full experiment.
 M1#physics-u54-05-q1: Factorial designs: | Vary multiple factors efficiently | Change one factor only | Remove controls | Avoid statistics | Design of experiments.
@@ -233,6 +248,9 @@ T: Preliminary results | Early data or simulations included to demonstrate feasi
 SUM: A strong proposal has a clear significant question and credible methods with preliminary evidence.
 SUM: A realistic plan with identified risks and mitigation makes a proposal credible.
 SUM: Vague proposals fail; reviewers need specific goals and evidence of feasibility.
+EV: established | A strong proposal has a clear significant question, credible methods with preliminary evidence and a realistic plan
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is a Gantt chart? | A timeline chart showing tasks, durations and dependencies.
 Q: Why include preliminary results? | To demonstrate feasibility and reduce reviewers' perceived risk.
 M1#physics-u54-06-q1: Telescope proposals must justify: | The time requested | Only the title | Funding of staff | Hiring | Exposure calculations.
@@ -270,6 +288,9 @@ T: Pathways to impact | A part of an application showing how research could bene
 SUM: Grants need excellent science, alignment with funders, realistic budgets and plans.
 SUM: Applications must show evidence the team can deliver.
 SUM: Underestimating costs or timelines damages delivery and credibility, so plan realistically with contingency.
+EV: established | Grants need excellent science, alignment with funders, realistic budgets and plans
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What is a work package? | A defined part of a project with its own tasks, deliverables and milestones.
 Q: What is full economic costing? | Including direct costs plus institutional overheads in grant budgets.
 M1#physics-u54-07-q1: Typical grant success rates are about: | 10–30% | 90% | 1% | 100% | Competitive.
@@ -309,6 +330,9 @@ T: Electronic lab notebooks | Searchable, timestamped records supporting traceab
 SUM: Lab management balances safety, equipment, budget, people and data.
 SUM: Documentation and a positive, inclusive culture keep research productive and safe.
 SUM: Undocumented procedures mean knowledge is lost when people leave, so write SOPs.
+EV: established | Lab management balances safety, equipment, budget, people and data
+SRC: Knoll G.F., Radiation Detection and Measurement, 4th edition, Wiley | secondary | 2010
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What is an SOP? | A standard operating procedure: written instructions for performing a task consistently and safely.
 Q: Why use electronic lab notebooks? | For searchable, timestamped, shareable records supporting reproducibility and IP.
 M1#physics-u54-08-q1: Lab safety records include: | Training and risk assessments | Only publications | Holidays | Budgets only | Compliance documentation.
@@ -348,6 +372,9 @@ T: P-hacking | Repeatedly analysing data in different ways until a significant r
 SUM: Integrity means honest, rigorous, transparent and accountable research.
 SUM: Misconduct and questionable practices damage science and trust.
 SUM: Small tidying of data can become falsification, so document every decision.
+EV: established | Integrity means honest, rigorous, transparent research; misconduct and questionable practices damage science and trust
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What are the three main forms of research misconduct? | Fabrication, falsification and plagiarism.
 Q: What is p-hacking? | Repeatedly analysing data in different ways until a significant result appears.
 M1#physics-u54-09-q1: The Schön scandal involved: | Fabricated data | Plagiarism only | Honest error | Funding fraud only | Bell Labs, 2002.
@@ -386,6 +413,9 @@ T: Metadata | Descriptive information about data, such as FITS headers, that mak
 SUM: Plan, document, back up and share data following FAIR principles.
 SUM: Good data management makes research reproducible and reusable.
 SUM: Data without metadata or documentation quickly become unusable, even to their creator.
+EV: established | Plan, document, back up and share data following FAIR principles
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What does FAIR stand for? | Findable, accessible, interoperable, reusable.
 Q: What is a data management plan? | A document describing how data will be collected, stored, documented, shared and preserved.
 M1#physics-u54-10-q1: The 3-2-1 backup rule means: | 3 copies, 2 media, 1 offsite | 3 hard drives only | 2 copies | 1 cloud copy | Resilient storage.
@@ -425,6 +455,9 @@ T: Continuous integration | Running tests automatically on each change.
 SUM: Version control plus captured environments and automated pipelines make computational research collaborative and reproducible.
 SUM: Record the code version, data version, environment and parameters behind each result.
 SUM: It works on my machine isn't reproducibility; record environments and automate.
+EV: established | Version control plus captured environments and automated pipelines make computational research reproducible
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Press W.H., Teukolsky S.A., Vetterling W.T. and Flannery B.P., Numerical Recipes: The Art of Scientific Computing, 3rd edition, Cambridge University Press | secondary | 2007
 Q: What is a git commit? | A recorded snapshot of changes with a descriptive message.
 Q: What does a container provide? | A portable, consistent software environment.
 M1#physics-u54-11-q1: Pull requests enable: | Code review before merging | Faster computers | Data storage | Funding | Collaborative workflow.
@@ -463,6 +496,9 @@ T: Internal review | Review by committees within a collaboration that ensures qu
 SUM: Successful collaboration needs shared goals, clear roles, good communication and fair credit.
 SUM: Large collaborations use governance structures, internal review and alphabetical author lists.
 SUM: Unclear authorship and responsibilities are common sources of conflict, so agree them early.
+EV: established | Successful collaboration needs shared goals, clear roles, good communication and fair credit
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What is the CRediT taxonomy? | A standard list of contributor roles describing who did what in a research output.
 Q: How do large collaborations ensure quality? | Through internal review committees before publication.
 M1#physics-u54-12-q1: ATLAS papers typically have authors listed: | Alphabetically | By seniority | By contribution size | Randomly | Collaboration policy.
@@ -500,6 +536,9 @@ T: Take-home message | The main point the audience should remember from a talk.
 SUM: Tailor talks to the audience and tell one clear story.
 SUM: Design visuals for readability and handle questions honestly.
 SUM: Cramming too much into a talk loses the audience; focus on the key message.
+EV: established | Tailor talks to the audience, tell one clear story, design visuals for readability
+SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2003
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What should a poster's title achieve? | Be readable from a distance and convey the main point.
 Q: What are backup slides for? | Answering likely detailed questions without cluttering the main talk.
 M1#physics-u54-13-q1: A 20-minute talk typically has about: | 15–20 slides | 60 slides | 2 slides | 100 slides | ~1 per minute.
@@ -538,6 +577,9 @@ T: Open access | Publication that makes articles freely available to readers, wi
 SUM: Write clearly around a key message and design figures first.
 SUM: Publish via peer review and share preprints, data and code openly.
 SUM: Hype and overclaiming damage credibility; state results and uncertainties precisely.
+EV: established | Write clearly around a key message, design figures first, publish via peer review
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Bevington P.R. and Robinson D.K., Data Reduction and Error Analysis for the Physical Sciences, 3rd edition, McGraw-Hill | secondary | 2003
 Q: What is a preprint server? | An online archive (like arXiv) for sharing papers before formal peer review.
 Q: Why respond point-by-point to referees? | To show how each concern was addressed, making re-review efficient.
 M1#physics-u54-14-q1: The standard typesetting system in physics is: | LaTeX | Word only | PowerPoint | HTML | With BibTeX.
@@ -576,6 +618,9 @@ T: Double-blind review | Review hiding both authors' and reviewers' identities t
 SUM: Good reviews are thorough, constructive, confidential and fair.
 SUM: Responding to reviews politely and professionally improves your work.
 SUM: Using confidential information from a manuscript under review is a serious ethical breach.
+EV: established | Good reviews are thorough, constructive, confidential and fair
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What distinguishes major from minor review comments? | Major comments affect validity or conclusions; minor ones concern clarity and presentation.
 Q: Why declare conflicts of interest as a reviewer? | To avoid biased evaluation and maintain fairness.
 M1#physics-u54-15-q1: Double-blind review hides: | Both authors' and reviewers' identities | Only reviewers | Only data | The journal | Reduces bias.
@@ -615,6 +660,9 @@ T: Licensing | Granting companies use of an invention in exchange for royalties.
 SUM: IP protects inventions.
 SUM: Technology transfer turns research into products via patents, licences and spin-outs, or openness.
 SUM: Publishing or presenting an invention before filing can make it unpatentable.
+EV: established | Technology transfer turns research into products via patents, licences and spin-outs
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What are the criteria for a patent? | Novelty, inventive step and industrial applicability.
 Q: What is a spin-out company? | A company founded to commercialise research from a university or lab.
 M1#physics-u54-16-q1: Patents last about: | 20 years | 5 years | 100 years | Forever | From filing.
@@ -656,6 +704,9 @@ T: Agile | An iterative approach with short cycles, frequent review and adaptive
 SUM: Plan scope, tasks, schedule, resources and risks, then monitor progress and adapt.
 SUM: Build in contingency for research uncertainty.
 SUM: Delays on the critical path delay the whole project.
+EV: established | Plan scope, tasks, schedule, resources and risks; monitor progress and adapt
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What is the critical path? | The longest sequence of dependent tasks, which determines the minimum project duration.
 Q: What is agile project management? | An iterative approach with short cycles, frequent review and adaptive planning.
 M1#physics-u54-17-q1: A risk register records: | Risks, likelihood, impact and mitigation | Publications | Staff salaries | Lab safety only | Risk planning.
@@ -694,6 +745,9 @@ T: REF | The UK assessment of the quality and impact of university research, inc
 SUM: Impact extends research benefits beyond academia.
 SUM: Plan stakeholder engagement while recognising long, unpredictable timelines.
 SUM: Impact isn't just publicity; it's demonstrable change or benefit, evidenced over time.
+EV: established | Impact extends research benefits beyond academia
+SRC: Redish E.F., Teaching Physics with the Physics Suite, Wiley | secondary | 2003
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is research impact? | A demonstrable contribution research makes to the economy, society, policy, health, culture or environment.
 Q: What does the REF assess? | The quality and impact of UK university research, including impact case studies.
 M1#physics-u54-18-q1: GPS relying on relativity is an example of: | Long-term unpredictable impact from fundamental research | Public engagement | Peer review | Data management | Decades later.
@@ -730,6 +784,9 @@ T: Policy brief | A short, clear briefing of one or two pages that leads with th
 SUM: Tailor communication to industry and policy audiences, leading with key messages.
 SUM: Quantify value and trade-offs, and be honest about uncertainty and readiness.
 SUM: Overstating readiness or certainty damages trust.
+EV: established | Tailor communication to industry and policy audiences: lead with key messages, quantify value and trade-offs
+SRC: International Energy Agency, World Energy Outlook 2023 | guidance | 2023 | https://www.iea.org/reports/world-energy-outlook-2023
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: What is a technology readiness level? | A scale from 1 to 9 describing how mature a technology is, from basic principles to proven operation.
 Q: What should a policy brief lead with? | The key message and recommendations, then supporting evidence.
 M1#physics-u54-19-q1: TRL 9 means: | Proven in operational environment | Basic principles observed | Lab prototype | Idea only | Fully mature.
@@ -769,6 +826,9 @@ T: Transferable skills | Skills such as programming, data analysis, communicatio
 SUM: Physics leads to diverse careers in academia, industry, computing, medicine, finance and policy.
 SUM: Transferable skills and networks matter, and careers are rarely linear.
 SUM: Academia is only one path; most physics graduates build successful careers outside it.
+EV: established | Physics leads to diverse careers in academia, industry, computing, medicine, finance and policy
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is a research software engineer? | A professional who develops and maintains software for research, combining coding and scientific expertise.
 Q: What is CPhys? | Chartered Physicist, a professional accreditation from the Institute of Physics.
 M1#physics-u54-20-q1: A common route into medical physics is: | Clinical scientist training | Patent law | Finance | Journalism | Accredited training scheme.

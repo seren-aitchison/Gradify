@@ -29,6 +29,9 @@ T: Polycrystals | Solids made of many grains, as in most metals.
 SUM: In crystalline solids atoms sit in a regular repeating pattern over long distances, while amorphous solids have only short-range order.
 SUM: Crystals give sharp diffraction peaks and a sharp melting point; amorphous solids give diffuse rings and soften over a glass transition.
 SUM: Quasicrystals have long-range order without periodicity and changed the definition of a crystal.
+EV: established | In crystalline solids atoms sit in a regular repeating pattern over long distances, while amorphous solids have only short-range order.
+SRC: OpenStax, University Physics Volume 3, section 9.3 "Bonding in Crystalline Solids" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-3-bonding-in-crystalline-solids
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What distinguishes crystalline from amorphous solids? | Long-range periodic order in crystals; only short-range order in amorphous solids.
 Q: What is a quasicrystal? | A solid with long-range order but no periodic repetition, allowing symmetries like five-fold.
 M1#physics-u27-01-q1: Window glass is: | Amorphous | Crystalline | A quasicrystal | A liquid crystal | No long-range order.
@@ -65,6 +68,9 @@ T: Coordination number | The number of nearest neighbours: 12 for FCC and HCP, 8
 SUM: A crystal is a lattice of points with identical surroundings plus a basis of atoms attached to each point.
 SUM: FCC and HCP are close-packed at 74%, BCC packs 68%, and diamond has low coordination from directional covalent bonds.
 SUM: A lattice is a set of points, not atoms.
+EV: established | A crystal is a lattice of points with identical surroundings plus a basis of atoms attached to each point.
+SRC: OpenStax, University Physics Volume 3, section 9.3 "Bonding in Crystalline Solids" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-3-bonding-in-crystalline-solids
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is a basis in crystallography? | The group of atoms associated with each lattice point.
 Q: How many atoms per conventional cell in FCC? | Four.
 M1#physics-u27-02-q1: The packing fraction of FCC is: | 74% | 68% | 52% | 34% | Close-packed.
@@ -101,6 +107,9 @@ T: Space groups | The 230 groups describing all possible crystal symmetries in 3
 SUM: In three dimensions there are exactly 14 Bravais lattices, falling into seven crystal systems by the shape of the unit cell.
 SUM: Five-fold or seven-fold symmetry can't tile space periodically.
 SUM: Combining lattices with a basis gives 32 point groups and 230 space groups.
+EV: established | In three dimensions there are exactly 14 Bravais lattices, falling into seven crystal systems by the shape of the unit cell.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: How many Bravais lattices are there in 3D? | 14.
 Q: Which rotational symmetries are allowed for periodic lattices? | 1, 2, 3, 4 and 6-fold.
 M1#physics-u27-03-q1: The number of crystallographic space groups in 3D is: | 230 | 14 | 32 | 7 | Fedorov and Schoenflies.
@@ -136,6 +145,9 @@ T: Intercepts | Where a plane meets the axes in units of the lattice constants; 
 SUM: Miller indices are found by taking reciprocals of a plane's intercepts and clearing fractions to the smallest integers.
 SUM: In cubic crystals [hkl] is perpendicular to (hkl), and plane spacing is d_{hkl} = a/√(h^{2} + k^{2} + l^{2}).
 SUM: Miller indices describe orientation, not position: parallel planes share the same indices.
+EV: established | Miller indices are found by taking reciprocals of a plane's intercepts and clearing fractions to the smallest integers.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: How are Miller indices found? | Take the reciprocals of the plane's axial intercepts and clear fractions.
 Q: What is the spacing of (hkl) planes in a cubic crystal? | d = a/√(h^{2} + k^{2} + l^{2}).
 M1#physics-u27-04-q1: The (100) plane in a cubic crystal is: | Perpendicular to the x-axis | Parallel to the x-axis | Diagonal | At 45° to all axes | Intercept only at x.
@@ -168,6 +180,9 @@ T: Glide planes | Space symmetry operations that reflect and translate.
 SUM: Crystal symmetry describes the operations that map a crystal onto itself, and it determines which physical properties a crystal can have.
 SUM: Piezoelectricity requires no inversion centre, and cubic crystals are optically isotropic.
 SUM: Symmetry constrains which tensor components can be non-zero but not their values.
+EV: established | Crystal symmetry describes the operations that map a crystal onto itself, and it determines which physical properties a crystal can have.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: State Neumann's principle. | A crystal's physical properties must include all the symmetries of its point group.
 Q: Why can't crystals with an inversion centre be piezoelectric? | Inversion symmetry forbids a linear relation between strain and polarisation.
 M1#physics-u27-05-q1: A screw axis combines: | Rotation and translation | Two reflections | Inversion and rotation | Only translation | Space-group operation.
@@ -202,6 +217,9 @@ T: Brillouin zone | The first Brillouin zone is the Wigner–Seitz cell of the r
 SUM: The reciprocal lattice is the Fourier transform of the crystal lattice, and |G_{hkl}| = 2π/d_{hkl}.
 SUM: Diffraction occurs when the change in wavevector equals a reciprocal lattice vector.
 SUM: Electron and phonon states are labelled by wavevectors within the first Brillouin zone.
+EV: established | The reciprocal lattice is the Fourier transform of the crystal lattice, and |G_{hkl}| = 2π/d_{hkl}.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: What is the reciprocal lattice? | The set of wavevectors G for which e^{iG·R} = 1 for all lattice vectors R.
 Q: What is the first Brillouin zone? | The Wigner–Seitz cell of the reciprocal lattice.
 M1#physics-u27-06-q1: The reciprocal lattice of FCC is: | BCC | FCC | Simple cubic | Hexagonal | Duality.
@@ -239,6 +257,9 @@ T: Phase problem | Detectors measure the squared magnitude of F, not phases; sol
 SUM: X-rays have wavelengths similar to atomic spacings, so crystals diffract them into sharp beams.
 SUM: Systematic absences reveal lattice type, and the phase problem is solved by direct methods, heavy-atom substitution or anomalous scattering.
 SUM: Bragg's reflection is constructive interference from many planes, not mirror reflection.
+EV: established | X-rays have wavelengths similar to atomic spacings, so crystals diffract them into sharp beams.
+SRC: OpenStax, University Physics Volume 3, section 4.6 "X-Ray Diffraction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/4-6-x-ray-diffraction
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: State Bragg's law. | 2d sin θ = nλ.
 Q: What is the phase problem? | Diffraction measures intensities, losing the phases needed to reconstruct the structure directly.
 M1#physics-u27-07-q1: X-ray crystallography revealed the structure of: | DNA | Electrons | Neutrinos | Quarks | Photo 51.
@@ -273,6 +294,9 @@ T: Crystal momentum | ħk, conserved only modulo reciprocal lattice vectors (Umk
 SUM: Atoms in a crystal vibrate collectively in waves, and quantised these vibrations are phonons.
 SUM: The dispersion is linear at small k (sound waves) and flattens at the zone boundary; two atoms per cell give acoustic and optical branches.
 SUM: Phonons carry heat in insulators, set heat capacities and scatter electrons.
+EV: established | Atoms in a crystal vibrate collectively in waves, and quantised these vibrations are phonons.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: What is a phonon? | A quantum of collective lattice vibration.
 Q: What's the difference between acoustic and optical phonons? | Acoustic: neighbouring atoms move together, ω → 0 at small k. Optical: atoms in a cell move oppositely, finite ω at k = 0.
 M1#physics-u27-08-q1: At long wavelengths, acoustic phonons have: | ω ∝ k (sound) | Constant ω | ω = 0 | ω ∝ k^{2} | Linear dispersion.
@@ -309,6 +333,9 @@ T: Debye temperature | θ_{D} = ħω_{D}/k_{B}; 2230 K for diamond, 343 K for co
 SUM: The heat capacity of solids is constant at high temperatures but falls towards zero as temperature drops, which required quantum theory.
 SUM: The Einstein model gives the right trend but wrong form, while the Debye model gives the T^{3} law.
 SUM: In metals C = γT + βT^{3}, with the electronic term small because only electrons near the Fermi energy can be excited.
+EV: established | The heat capacity of solids is constant at high temperatures but falls towards zero as temperature drops, which required quantum theory.
+SRC: OpenStax, University Physics Volume 2, section 2.3 "Heat Capacity and Equipartition of Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/2-3-heat-capacity-and-equipartition-of-energy
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What does the Debye model predict at low temperatures? | Heat capacity ∝ T^{3}.
 Q: Why is the electronic heat capacity of metals small? | Only electrons near the Fermi energy (within ~k_{B}T) can be thermally excited.
 M1#physics-u27-09-q1: At high temperatures, molar heat capacity of a solid approaches: | 3R | R | (3/2)R | 0 | Dulong–Petit.
@@ -341,6 +368,9 @@ T: Wiedemann–Franz law | κ_{e}/σ = LT: good electrical conductors are good t
 SUM: Heat in solids is carried by phonons and, in metals, mostly by electrons.
 SUM: Umklapp scattering dominates at high T and boundary scattering at low T, giving a peak at intermediate T.
 SUM: Electrical insulators can be excellent thermal conductors, such as diamond and sapphire.
+EV: established | Heat in solids is carried by phonons and, in metals, mostly by electrons.
+SRC: OpenStax, College Physics 2e, section 14.5 "Conduction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-5-conduction
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is Umklapp scattering? | Phonon–phonon scattering that changes total crystal momentum by a reciprocal lattice vector, limiting heat flow.
 Q: State the Wiedemann–Franz law. | The ratio of electronic thermal conductivity to electrical conductivity is proportional to temperature.
 M1#physics-u27-10-q1: At high temperatures phonon thermal conductivity typically: | Falls as 1/T | Rises as T^{3} | Is constant | Vanishes | Umklapp.
@@ -374,6 +404,10 @@ T: Holes | Missing electrons near a band top that behave as positive carriers.
 SUM: In a crystal, electrons' allowed energies form bands separated by gaps because their waves interact with the periodic lattice.
 SUM: Electrons in a perfect crystal move without scattering; only defects and phonons cause resistance.
 SUM: Near band edges electrons behave as if free with an effective mass, which can even be negative.
+EV: established | In a crystal, electrons' allowed energies form bands separated by gaps because their waves interact with the periodic lattice.
+SRC: OpenStax, University Physics Volume 3, section 9.5 "Band Theory of Solids" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: State Bloch's theorem. | Electron wavefunctions in a periodic potential are plane waves times functions with the lattice periodicity.
 Q: What is effective mass? | The mass describing how an electron accelerates in a band, set by the band's curvature.
 M1#physics-u27-11-q1: Band gaps open at: | Brillouin zone boundaries | Zone centre only | Random energies | The Fermi energy always | Bragg reflection.
@@ -406,6 +440,9 @@ T: Mott insulators | Materials with half-filled bands that insulate because of e
 SUM: Metals have partly filled bands, insulators have filled bands and large gaps, and semiconductors have small gaps.
 SUM: Doping at parts per million raises conductivity by orders of magnitude.
 SUM: Semiconductor resistance falls with temperature while metal resistance rises.
+EV: established | Metals have partly filled bands, insulators have filled bands and large gaps, and semiconductors have small gaps.
+SRC: OpenStax, University Physics Volume 3, section 9.5 "Band Theory of Solids" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: Why are metals conductors in band theory? | Their highest occupied band is only partly filled.
 Q: What is n-type doping? | Adding donor impurities that contribute free electrons.
 M1#physics-u27-12-q1: Silicon's band gap at room temperature is: | 1.12 eV | 5.5 eV | 0.01 eV | 3.4 eV | Standard value.
@@ -440,6 +477,9 @@ T: de Haas–van Alphen effect | Quantum oscillations of magnetisation in strong
 SUM: Almost all of a metal's electronic properties come from electrons near the Fermi surface.
 SUM: The free-electron Fermi surface is a sphere, which crystal potentials distort.
 SUM: Fermi energy depends only on electron density for free electrons, not on temperature.
+EV: established | Almost all of a metal's electronic properties come from electrons near the Fermi surface.
+SRC: OpenStax, University Physics Volume 3, section 9.4 "Free Electron Model of Metals" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-4-free-electron-model-of-metals
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: What is the Fermi surface? | The constant-energy surface in k-space separating occupied from unoccupied states at T = 0.
 Q: How are Fermi surfaces measured? | Quantum oscillations in strong fields and angle-resolved photoemission (ARPES).
 M1#physics-u27-13-q1: Fermi temperatures of metals are typically: | 10^{4}–10^{5} K | 300 K | 1 K | 10^{9} K | Much higher than room T.
@@ -472,6 +512,9 @@ T: Van Hove singularities | Kinks or peaks in the density of states where bands 
 SUM: The density of states counts states per unit energy and controls heat capacity, conductivity and optical absorption.
 SUM: It goes as √E in 3D, is constant in 2D, and becomes discrete in quantum dots.
 SUM: Density of states counts available states, not occupied ones.
+EV: established | The density of states counts states per unit energy and controls heat capacity, conductivity and optical absorption.
+SRC: OpenStax, University Physics Volume 3, section 9.4 "Free Electron Model of Metals" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-4-free-electron-model-of-metals
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: How does the 3D free-electron density of states depend on energy? | g(E) ∝ √E.
 Q: What does scanning tunnelling spectroscopy measure? | The local density of electronic states (dI/dV).
 M1#physics-u27-14-q1: In 2D, the free-electron density of states is: | Constant | ∝ √E | ∝ 1/√E | Discrete | Step-like.
@@ -505,6 +548,9 @@ T: Ballistic | Transport when devices are shorter than the mean free path.
 SUM: Scattering by phonons, impurities and other electrons sets resistance; at small scales quantum effects take over.
 SUM: The Boltzmann equation gives conductivity, thermopower and Hall coefficients from band structure and scattering rates.
 SUM: Bloch waves pass through a perfect lattice freely; imperfections and vibrations cause scattering.
+EV: established | Scattering by phonons, impurities and other electrons sets resistance; at small scales quantum effects take over.
+SRC: OpenStax, University Physics Volume 2, section 9.2 "Model of Conduction in Metals" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/9-2-model-of-conduction-in-metals
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: What causes electrical resistance in metals? | Scattering of electrons by phonons, impurities and defects.
 Q: What is the conductance quantum? | G_{0} = 2e^{2}/h ≈ 77.5 μS.
 M1#physics-u27-15-q1: In the Drude model, conductivity is proportional to: | Scattering time τ | Mass | 1/n | Temperature always | σ = ne^{2}τ/m.
@@ -543,6 +589,9 @@ T: Kondo effect | A resistivity minimum and rise at low T from magnetic impuriti
 SUM: In metals resistivity rises with temperature as phonons scatter electrons, while in semiconductors it falls as more carriers are freed.
 SUM: The residual resistivity ratio measures purity.
 SUM: Strange metals, the Kondo effect and superconductors show unusual behaviour.
+EV: established | In metals resistivity rises with temperature as phonons scatter electrons, while in semiconductors it falls as more carriers are freed.
+SRC: OpenStax, University Physics Volume 2, section 9.3 "Resistivity and Resistance" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is Matthiessen's rule? | Resistivity is the sum of contributions from independent scattering mechanisms.
 Q: What is the Kondo effect? | A rise in resistivity at low temperature caused by magnetic impurities.
 M1#physics-u27-16-q1: In a metal at high T, resistivity is roughly: | ∝ T | ∝ T^{5} | Constant | Exponential | Phonon scattering.
@@ -575,6 +624,9 @@ T: Hall probes | Sensors that use the Hall effect to measure magnetic fields.
 SUM: Current in a perpendicular magnetic field produces a voltage that reveals the sign and density of charge carriers.
 SUM: Semiconductors with low n give large Hall voltages and make ideal sensors.
 SUM: The Hall effect can show positive carriers even in metals because holes behave as positive charges.
+EV: established | Current in a perpendicular magnetic field produces a voltage that reveals the sign and density of charge carriers.
+SRC: OpenStax, University Physics Volume 2, section 11.6 "The Hall Effect" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/11-6-the-hall-effect
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What does the sign of the Hall voltage reveal? | Whether the charge carriers are positive (holes) or negative (electrons).
 Q: Why are semiconductors used in Hall sensors? | Their low carrier density gives large Hall voltages.
 M1#physics-u27-17-q1: The Hall voltage is inversely proportional to: | Carrier density | Magnetic field | Current | Charge sign only | V_{H} = IB/(nqt).
@@ -611,6 +663,9 @@ T: Magnons | Spin waves: quantised spin precession waves.
 SUM: Electron spins in many materials order spontaneously below a critical temperature into ferromagnetic, antiferromagnetic or ferrimagnetic patterns.
 SUM: Antiferromagnets have zero net moment but are still ordered, seen as extra neutron diffraction peaks.
 SUM: Frustrated systems such as spin liquids show no order even at T = 0.
+EV: established | Electron spins in many materials order spontaneously below a critical temperature into ferromagnetic, antiferromagnetic or ferrimagnetic patterns.
+SRC: OpenStax, University Physics Volume 2, section 12.7 "Magnetism in Matter" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the exchange interaction? | An effective spin–spin interaction from Pauli exclusion and Coulomb repulsion that aligns or anti-aligns neighbouring spins.
 Q: What is a magnon? | A quantised spin wave.
 M1#physics-u27-18-q1: Antiferromagnetic order disappears above the: | Néel temperature | Curie temperature | Debye temperature | Fermi temperature | T_{N}.
@@ -644,6 +699,9 @@ T: Superparamagnetic limit | Smaller magnetic bits have smaller energy barriers,
 SUM: Ferromagnets and antiferromagnets power permanent magnets, transformer cores, hard drives and spintronic memories.
 SUM: Antiferromagnets have zero stray fields and dynamics at THz frequencies.
 SUM: Giant and tunnelling magnetoresistance read hard drives, and MRAM stores bits in magnetic tunnel junctions.
+EV: established | Ferromagnets and antiferromagnets power permanent magnets, transformer cores, hard drives and spintronic memories.
+SRC: OpenStax, College Physics 2e, section 22.2 "Ferromagnets and Electromagnets" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is magnetic anisotropy? | Dependence of a magnet's energy on magnetisation direction, giving easy axes.
 Q: Why are antiferromagnets attractive for spintronics? | No stray fields, robustness to external fields and ultrafast (THz) dynamics.
 M1#physics-u27-19-q1: Giant magnetoresistance was used first in: | Hard-disk read heads | Solar cells | LEDs | Batteries | 1997 onwards.
@@ -679,6 +737,9 @@ T: High-κ dielectrics | Materials such as hafnium oxide that replaced SiO_{2} i
 SUM: Dielectrics are insulators that polarise in electric fields, storing energy and slowing light.
 SUM: Orientational polarisation responds up to GHz, ionic in the infrared and electronic in the ultraviolet.
 SUM: Permittivity values depend on frequency, so a DC value gives wrong optical answers.
+EV: established | Dielectrics are insulators that polarise in electric fields, storing energy and slowing light.
+SRC: OpenStax, University Physics Volume 2, section 8.5 "Molecular Model of a Dielectric" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/8-5-molecular-model-of-a-dielectric
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the loss tangent? | The ratio of the imaginary to real permittivity, measuring dielectric energy loss.
 Q: Why did chipmakers switch to high-κ gate dielectrics? | To keep capacitance high with a thicker layer that reduces tunnelling leakage.
 M1#physics-u27-20-q1: Electronic polarisation responds up to: | Ultraviolet frequencies | Only DC | Microwaves only | Radio | Light electrons.
@@ -719,6 +780,9 @@ T: Poled | Having domains aligned by a field so piezoelectric effects don't canc
 SUM: Piezoelectric materials produce a voltage when squeezed and change shape when a voltage is applied.
 SUM: Piezoelectricity requires no centre of symmetry, so 20 of 32 point groups allow it.
 SUM: Quartz oscillators, ultrasound transducers, inkjet heads and acoustic wave filters use it.
+EV: established | Piezoelectric materials produce a voltage when squeezed and change shape when a voltage is applied.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What is the converse piezoelectric effect? | An applied electric field produces mechanical strain.
 Q: Why do quartz oscillators keep accurate time? | Quartz's piezoelectric resonance is very stable and high-Q.
 M1#physics-u27-21-q1: Quartz watches oscillate at: | 32 768 Hz | 50 Hz | 1 MHz | 1 Hz | 2^{15} Hz.
@@ -756,6 +820,9 @@ T: Soft mode | An optical phonon whose frequency falls towards zero as T_{C} is 
 SUM: Ferroelectrics have a spontaneous polarisation that can be reversed, with domains, hysteresis and a Curie temperature.
 SUM: All ferroelectrics are piezoelectric and pyroelectric, with very high permittivity near T_{C}.
 SUM: Ferroelectrics don't contain iron; the name comes from the analogy with ferromagnetism.
+EV: established | Ferroelectrics have a spontaneous polarisation that can be reversed, with domains, hysteresis and a Curie temperature.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: What is ferroelectricity? | Spontaneous electric polarisation reversible by an applied field.
 Q: Why are ferroelectrics used in memory? | Their two stable polarisation states store bits without power.
 M1#physics-u27-22-q1: Barium titanate's ferroelectricity arises from: | Off-centre displacement of Ti ions | Iron atoms | Free electrons | Magnetic spins | Perovskite distortion.
@@ -791,6 +858,10 @@ T: Type II | Superconductors in which flux enters as quantised vortices above B_
 SUM: Below a critical temperature, superconductors carry current with exactly zero resistance and expel magnetic fields.
 SUM: Type I superconductors expel field completely up to B_{c}, while type II let flux enter as vortices.
 SUM: A superconductor isn't just a perfect conductor; it actively expels fields.
+EV: established | Below a critical temperature, superconductors carry current with exactly zero resistance and expel magnetic fields.
+SRC: OpenStax, University Physics Volume 3, section 9.8 "Superconductivity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-8-superconductivity
+SRC: OpenStax, University Physics Volume 2, section 9.6 "Superconductors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/9-6-superconductors
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the Meissner effect? | The expulsion of magnetic flux from a superconductor below T_{c}.
 Q: How do type II superconductors carry large currents in high fields? | Flux enters as pinned vortices, while superconductivity persists.
 M1#physics-u27-23-q1: The flux quantum in superconductors is h/2e because: | Charge carriers are pairs of electrons | Electrons are halved | Flux is doubled | Holes carry charge | Cooper pairs.
@@ -823,6 +894,9 @@ T: Cuprates | Unconventional superconductors with d-wave pairing whose parent co
 SUM: Conventional superconductors are explained by BCS theory with electrons paired by lattice vibrations.
 SUM: Unconventional superconductors such as cuprates pair through other mechanisms, often magnetic, and reach higher critical temperatures.
 SUM: No accepted theory explains high-T_{c} superconductivity, and the ambient-pressure record is still ~133 K.
+EV: established | Conventional superconductors are explained by BCS theory with electrons paired by lattice vibrations.
+SRC: OpenStax, College Physics 2e, section 34.6 "High-temperature Superconductors" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-6-high-temperature-superconductors
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the isotope effect? | T_{c} ∝ M^{−1/2}, showing phonons are involved in conventional pairing.
 Q: What symmetry does pairing have in cuprates? | d-wave (the gap changes sign around the Fermi surface).
 M1#physics-u27-24-q1: The first cuprate superconductor was discovered in: | 1986 | 1911 | 1957 | 2008 | Bednorz and Müller.
@@ -854,6 +928,9 @@ T: Coherence length | ξ, the pair size, ~100–1000 nm in conventional supercon
 SUM: Cooper pairs form because any attraction, however weak, binds two electrons above a filled Fermi sea.
 SUM: All pairs share one many-body wavefunction, and breaking a pair costs the energy gap 2Δ.
 SUM: Cooper pairs aren't tightly bound molecules; they're huge overlapping correlations among millions of electrons.
+EV: established | Cooper pairs form because any attraction, however weak, binds two electrons above a filled Fermi sea.
+SRC: OpenStax, University Physics Volume 3, section 9.8 "Superconductivity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-8-superconductivity
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What binds electrons into Cooper pairs in conventional superconductors? | An effective attraction mediated by lattice vibrations (phonons).
 Q: How large are Cooper pairs in conventional superconductors? | Hundreds of nanometres to micrometres (the coherence length).
 M1#physics-u27-25-q1: BCS theory was developed by: | Bardeen, Cooper and Schrieffer | Bednorz and Müller | Josephson | Onnes | 1957.
@@ -887,6 +964,9 @@ T: Shapiro steps | Exact voltage steps from junction arrays under microwave irra
 SUM: Cooper pairs tunnel through a thin barrier between superconductors, creating a supercurrent with no voltage.
 SUM: The Josephson frequency is 483.6 MHz per μV, linking metrology to fundamental constants.
 SUM: Josephson junctions underpin the voltage standard, SQUID magnetometers and superconducting qubits.
+EV: established | Cooper pairs tunnel through a thin barrier between superconductors, creating a supercurrent with no voltage.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: What is the AC Josephson effect? | A voltage V across a junction makes the supercurrent oscillate at f = 2eV/h.
 Q: What do SQUIDs measure? | Extremely small magnetic fluxes and fields.
 M1#physics-u27-26-q1: The Josephson constant 2e/h is about: | 483.6 GHz per mV | 1 Hz per V | 50 Hz per V | 1 THz per μV | 483.6 MHz per μV.
@@ -920,6 +1000,9 @@ T: Modulation doping | Dopants in the barrier and electrons in the well, giving 
 SUM: Heterostructures stack different semiconductors in nanometre-thin layers, engineering band edges to confine electrons.
 SUM: Double-heterostructure lasers, HEMTs and blue InGaN LEDs all rely on them.
 SUM: Heterostructure interfaces must be atomically sharp and lattice-matched.
+EV: established | Heterostructures stack different semiconductors in nanometre-thin layers, engineering band edges to confine electrons.
+SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is a quantum well? | A thin layer of narrow-gap semiconductor between wider-gap layers, confining carriers in one dimension.
 Q: What is modulation doping? | Placing dopants in barriers so carriers in the well scatter little from ionised impurities.
 M1#physics-u27-27-q1: Blue LEDs, enabling white LED lighting, are made from: | InGaN heterostructures | Silicon | Germanium | Copper | Nobel 2014.
@@ -955,6 +1038,9 @@ T: Edge states | Chiral states along the edge that can't backscatter.
 SUM: In a 2D electron gas at low temperature and high field, the Hall resistance takes exactly quantised values h/(νe^{2}).
 SUM: The Hall conductance equals a Chern number, which can't change without closing the gap.
 SUM: The fractional quantum Hall effect produces quasiparticles with fractional charge.
+EV: established | In a 2D electron gas at low temperature and high field, the Hall resistance takes exactly quantised values h/(νe^{2}).
+SRC: OpenStax, University Physics Volume 2, section 11.6 "The Hall Effect" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/11-6-the-hall-effect
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the von Klitzing constant? | R_{K} = h/e^{2} ≈ 25 812.807 Ω.
 Q: Why is the quantum Hall resistance so precise? | It's a topological invariant (Chern number), insensitive to disorder.
 M1#physics-u27-28-q1: The fractional quantum Hall effect arises from: | Strong electron interactions | Disorder alone | Classical orbits | Phonons | Correlated states.
@@ -992,6 +1078,9 @@ T: Band inversion | Caused by strong spin–orbit coupling in topological insula
 SUM: Topological insulators are insulating inside but conduct along their surfaces through protected states.
 SUM: Backscattering by non-magnetic impurities is forbidden by time-reversal symmetry.
 SUM: Topological insulators are real insulators in their bulk; only the boundary conducts.
+EV: established | Topological insulators are insulating inside but conduct along their surfaces through protected states.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: What is a topological insulator? | A material insulating in its bulk with protected conducting surface or edge states due to band topology.
 Q: What is spin–momentum locking? | Surface electrons' spin direction is fixed by their momentum.
 M1#physics-u27-29-q1: Bi_{2}Se_{3} surface states form: | A Dirac cone | A flat band | A band gap | Nothing | Linear dispersion.
@@ -1026,6 +1115,9 @@ T: Quantum spin liquids | Materials magnetically disordered even at T = 0.
 SUM: In strongly correlated materials electron–electron interactions dominate over kinetic energy, so simple band theory fails.
 SUM: Mott insulators have half-filled bands that insulate because double occupancy costs energy U.
 SUM: Exact solutions are rare, so physicists use dynamical mean-field theory, quantum Monte Carlo, tensor networks and quantum simulators.
+EV: established | In strongly correlated materials electron–electron interactions dominate over kinetic energy, so simple band theory fails.
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is a Mott insulator? | A material that band theory predicts to be metallic but insulates because of strong electron repulsion.
 Q: What does the Hubbard model capture? | Competition between electron hopping (t) and on-site repulsion (U).
 M1#physics-u27-30-q1: Heavy fermion materials have electrons with: | Very large effective masses | Zero mass | Negative charge only | No spin | Strong correlations.
@@ -1061,6 +1153,9 @@ T: Luttinger liquids | 1D systems where electrons split into separate spin and c
 SUM: When electrons are confined to two, one or zero dimensions, new quantum effects emerge.
 SUM: Confinement energies grow as size shrinks, so smaller quantum dots emit bluer light.
 SUM: Low-dimensional means confined so that motion in some directions is quantised.
+EV: established | When electrons are confined to two, one or zero dimensions, new quantum effects emerge.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
 Q: What is a Luttinger liquid? | The 1D interacting electron state where spin and charge excitations travel separately.
 Q: What is the BKT transition? | A 2D phase transition driven by unbinding of vortex–antivortex pairs.
 M1#physics-u27-31-q1: Long-range magnetic order at finite T in 1D is: | Impossible (for short-range interactions) | Common | Stronger than 3D | Required | Fluctuations dominate.
@@ -1096,6 +1191,9 @@ T: Magic angle | A twist of ~1.1° between graphene layers creating flat bands.
 SUM: Graphene's electrons behave like massless relativistic particles, and it's exceptionally strong and conductive.
 SUM: Each graphene layer absorbs 2.3% of visible light.
 SUM: Graphene's lack of a band gap makes it unsuitable for conventional digital transistors.
+EV: established | Graphene's electrons behave like massless relativistic particles, and it's exceptionally strong and conductive.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: How was graphene first isolated? | By mechanical exfoliation of graphite with sticky tape (2004).
 Q: What is unusual about graphene's electrons? | Near the Dirac points they behave as massless relativistic particles with linear dispersion.
 M1#physics-u27-32-q1: A single graphene layer absorbs about: | 2.3% of visible light | 50% | 0.01% | 23% | πα.
@@ -1132,6 +1230,9 @@ T: Nanotoxicology | The study of risks from small particles entering cells and t
 SUM: At 1–100 nm, surface effects and quantum confinement change optical, electronic, magnetic and chemical properties.
 SUM: About half the atoms of a 3 nm gold particle are at the surface, so surface chemistry dominates.
 SUM: Nanoscale effects aren't just miniaturisation; properties qualitatively change.
+EV: established | At 1–100 nm, surface effects and quantum confinement change optical, electronic, magnetic and chemical properties.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: Why are nanoparticles good catalysts? | Their large surface-to-volume ratio exposes many active atoms.
 Q: Why do gold nanoparticles look red? | Localised surface plasmon resonance absorbs green light.
 M1#physics-u27-33-q1: Nanomaterials have structures roughly: | 1–100 nm | 1–100 μm | 1–100 mm | Below 0.01 nm | Definition.
@@ -1167,6 +1268,9 @@ T: Yield stress | The stress above which a jammed material such as mayonnaise fl
 SUM: Soft condensed matter covers materials easily deformed by thermal fluctuations or small forces.
 SUM: Its physics is dominated by entropy, weak interactions and self-assembly at mesoscopic scales.
 SUM: Hard spheres crystallise at high density purely through entropy.
+EV: established | Soft condensed matter covers materials easily deformed by thermal fluctuations or small forces.
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What makes soft matter "soft"? | Interaction energies comparable to k_{B}T, so thermal fluctuations and small forces deform it.
 Q: What is a depletion force? | An effective attraction between large particles caused by smaller particles' entropy.
 M1#physics-u27-34-q1: Which is a colloid? | Milk | Pure water | Copper | Diamond | Fat droplets dispersed.
@@ -1203,6 +1307,9 @@ T: Nematic | A liquid-crystal phase with orientational order.
 SUM: Polymers are long chain molecules, colloids are particles suspended in a fluid, and liquid crystals have orientational order.
 SUM: In a twisted nematic display, applying a few volts removes the twist and the pixel goes dark.
 SUM: Random-walk statistics make a polymer coil compact, so rubber stores elastic energy in entropy.
+EV: established | Polymers are long chain molecules, colloids are particles suspended in a fluid, and liquid crystals have orientational order.
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: How does an ideal polymer's size scale with chain length? | R ∝ N^{1/2}.
 Q: What distinguishes a nematic liquid crystal? | Molecules share a common orientation but have no positional order.
 M1#physics-u27-35-q1: Rubber's elasticity is mainly: | Entropic | Due to bond stretching | Magnetic | Electrostatic | Coiled chains.

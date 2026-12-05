@@ -25,6 +25,9 @@ T: Induction | Charging by bringing a nearby charge to rearrange charges, then e
 SUM: Charge comes in two kinds, positive and negative: like charges repel, unlike attract.
 SUM: Ordinary matter is neutral because electrons balance protons.
 SUM: Rubbing doesn't create charge; it transfers electrons from one material to the other.
+EV: established | Electric charge comes in two kinds, positive and negative: like charges repel, unlike attract
+SRC: OpenStax, University Physics Volume 2, section 5.1 "Electric Charge" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/5-1-electric-charge
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is the charge on an electron? | −1.602 × 10^{-19} C.
 Q: How does charging by induction work? | A nearby charged object pushes charges within a conductor; earthing removes one kind, leaving the conductor charged.
 M1#physics-u15-01-q1: A rod rubbed with silk becomes positive because: | Electrons moved from the rod to the silk | Protons moved to the rod | Charge was created | Neutrons moved | Only electrons transfer.
@@ -54,6 +57,9 @@ T: Continuity equation | ∂ρ/∂t + ∇·J = 0, the local form of charge conse
 SUM: In every reaction, decay and collision, total charge before equals total charge after.
 SUM: Millikan's oil-drop experiment showed charges are always multiples of 1.6 × 10^{-19} C.
 SUM: Quarks have fractional charge but are never seen free.
+EV: established | Electric charge is conserved: the total in an isolated system never changes
+SRC: OpenStax, College Physics 2e, section 18.1 "Static Electricity and Charge: Conservation of Charge" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/18-1-static-electricity-and-charge-conservation-of-charge
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What did Millikan's experiment show? | Charge comes in whole-number multiples of the elementary charge e.
 Q: Is charge conserved in pair production? | Yes: the electron and positron charges sum to zero.
 M1#physics-u15-02-q1: In β^{+} decay, a proton becomes a neutron plus: | A positron and neutrino | An electron | A photon only | Two neutrons | Charge +1 → 0 + 1.
@@ -87,6 +93,10 @@ T: Dielectric strength | The field at which breakdown occurs, about 3 MV m^{-1} 
 SUM: In conductors charges move freely; in insulators they're bound.
 SUM: In electrostatic equilibrium E = 0 inside a conductor and any excess charge sits on the surface.
 SUM: Dielectrics don't conduct but still respond to fields, which makes capacitors and microwave heating work.
+EV: established | In conductors, charges move freely; in insulators, they're bound
+SRC: OpenStax, University Physics Volume 2, section 5.2 "Conductors, Insulators, and Charging by Induction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/5-2-conductors-insulators-and-charging-by-induction
+SRC: OpenStax, University Physics Volume 2, section 8.5 "Molecular Model of a Dielectric" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/8-5-molecular-model-of-a-dielectric
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is relative permittivity? | The factor by which a material reduces the electric field (and increases capacitance) compared with vacuum.
 Q: What is dielectric strength? | The maximum field a material can withstand before breakdown.
 M1#physics-u15-03-q1: Water has high relative permittivity because: | Its polar molecules align with fields | It's a metal | It has free electrons | It's dense | Orientational polarisation.
@@ -120,6 +130,9 @@ T: Medium | In a medium the force is reduced by the relative permittivity: F = q
 SUM: The force between two point charges is proportional to the product of the charges and inversely proportional to the square of the distance.
 SUM: The electric force between two protons is ~10^{36} times their gravitational attraction.
 SUM: Coulomb's law is for point charges; extended shapes need integration.
+EV: established | The force between two point charges is proportional to the product of the charges and inversely proportional to the square of the distance
+SRC: OpenStax, University Physics Volume 2, section 5.3 "Coulomb's Law" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: State Coulomb's law. | F = q_{1}q_{2}/(4πε_{0}r^{2}).
 Q: How much stronger is electric than gravitational force between two protons? | About 10^{36} times.
 M1#physics-u15-04-q1: Two charges' separation is halved. The force: | Quadruples | Doubles | Halves | Stays the same | Inverse square.
@@ -159,6 +172,9 @@ T: Field direction | The direction of force on a positive charge; electrons acce
 SUM: An electric field describes how charges affect the space around them.
 SUM: A charged particle in a uniform field accelerates at a = qE/m and follows a parabolic path.
 SUM: Accelerating through potential V gives KE = qV.
+EV: established | An electric field is the force per unit charge that a test charge would feel at a point
+SRC: OpenStax, University Physics Volume 2, section 5.4 "Electric Field" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: Define electric field strength. | Force per unit positive charge, E = F/q.
 Q: What is the field between charged parallel plates? | Uniform, E = V/d = σ/ε_{0}.
 M1#physics-u15-05-q1: The field of a point charge falls with distance as: | 1/r^{2} | 1/r | 1/r^{3} | Constant | Coulomb.
@@ -197,6 +213,9 @@ T: Neutral point | A point between two like charges where the field is zero.
 SUM: Field lines start on positive charges and end on negative ones, never crossing.
 SUM: The number of lines from a charge is proportional to its magnitude.
 SUM: Field lines aren't paths of charges in general.
+EV: established | Field lines start on positive charges and end on negative ones, never crossing
+SRC: OpenStax, University Physics Volume 2, section 5.6 "Electric Field Lines" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/5-6-electric-field-lines
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: Why can't field lines cross? | The field has a unique direction at each point.
 Q: How do field lines meet a conductor's surface in equilibrium? | At right angles.
 M1#physics-u15-06-q1: Closely spaced field lines indicate: | A strong field | A weak field | Zero field | High potential | Line density ∝ |E|.
@@ -235,6 +254,9 @@ T: Electronvolt | 1 eV = 1.602 × 10^{-19} J, the energy gained by e through 1 V
 SUM: Potential is a scalar, so potentials from many charges simply add.
 SUM: The field is the downhill slope of potential, E = −∇V.
 SUM: Zero potential doesn't mean zero field.
+EV: established | Electric potential is the potential energy per unit charge at a point, measured relative to a reference
+SRC: OpenStax, University Physics Volume 2, section 7.2 "Electric Potential and Potential Difference" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: How is field related to potential? | E = −∇V: the field points down the potential gradient.
 Q: What is an electronvolt? | The energy an electron gains moving through 1 V: 1.6 × 10^{-19} J.
 M1#physics-u15-07-q1: The potential 0.3 m from a 3 nC charge is: | 90 V | 300 V | 30 V | 9 V | kQ/r = 8.99 × 10^{9} × 3 × 10^{-9}/0.3.
@@ -270,6 +292,9 @@ T: Classical electron radius | r_{e} = 2.8 fm, where Coulomb self-energy equals 
 SUM: For two point charges U = q_{1}q_{2}/(4πε_{0}r), zero at infinity.
 SUM: Positive U means like charges; negative U means unlike charges that are bound.
 SUM: Potential energy belongs to the system of charges, not to one charge alone.
+EV: established | Electric potential energy is the work needed to assemble charges from far apart
+SRC: OpenStax, University Physics Volume 2, section 7.1 "Electric Potential Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/7-1-electric-potential-energy
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is the potential energy of two point charges? | U = q_{1}q_{2}/(4πε_{0}r).
 Q: Why do fission fragments fly apart energetically? | Their mutual Coulomb repulsion converts electric potential energy into kinetic energy.
 M1#physics-u15-08-q1: An alpha particle (2e) accelerated through 1000 V gains: | 2000 eV | 1000 eV | 500 eV | 4000 eV | qV.
@@ -302,6 +327,9 @@ T: Voltmeter | A high-resistance meter connected in parallel to measure potentia
 SUM: Voltage drives current through circuits and tells you how much energy each coulomb delivers.
 SUM: Voltage is across two points while current flows through a component.
 SUM: Current through the body causes harm, so a high-voltage spark storing little charge can be harmless.
+EV: established | Voltage, or potential difference, is the energy transferred per unit charge between two points
+SRC: OpenStax, College Physics 2e, section 19.1 "Electric Potential Energy: Potential Difference" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: Define potential difference. | The work done (energy transferred) per unit charge moving between two points.
 Q: Why is a van de Graaff shock usually harmless despite high voltage? | It stores little charge, so it can't sustain a dangerous current.
 M1#physics-u15-09-q1: How much energy does 3 C gain crossing 12 V? | 36 J | 4 J | 0.25 J | 15 J | W = QV.
@@ -336,6 +364,9 @@ T: Dipole moment | p = qd in C m, pointing from − to +.
 SUM: A dipole's field falls off as 1/r^{3}, faster than a point charge's, because the charges nearly cancel.
 SUM: In a uniform field a dipole feels torque τ = p × E but no net force.
 SUM: Microwave ovens twist water dipoles back and forth, heating the food.
+EV: established | An electric dipole is a pair of equal and opposite charges separated by a small distance
+SRC: OpenStax, University Physics Volume 2, section 5.7 "Electric Dipoles" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/5-7-electric-dipoles
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is the electric dipole moment? | p = qd, pointing from the negative to the positive charge.
 Q: Why do dipole fields fall faster than point-charge fields? | The opposite charges' fields largely cancel at large distances (E ∝ 1/r^{3}).
 M1#physics-u15-10-q1: The energy of a dipole is lowest when p is: | Parallel to E | Antiparallel | Perpendicular | Zero | U = −pE cos θ.
@@ -365,6 +396,9 @@ T: Outward normal | The direction used for closed surfaces, so outgoing flux is 
 SUM: Flux counts field lines crossing a surface.
 SUM: Lines from charge inside a closed surface must all cross it, giving flux Q/ε_{0} whatever the surface.
 SUM: θ in Φ = EA cos θ is measured from the surface's normal, not from the surface.
+EV: established | Electric flux measures how much electric field passes through a surface
+SRC: OpenStax, University Physics Volume 2, section 6.1 "Electric Flux" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/6-1-electric-flux
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: Define electric flux. | Φ = ∫E·dA, the field component normal to a surface integrated over it.
 Q: What is the net flux through a closed surface with no charge inside? | Zero.
 M1#physics-u15-11-q1: A field parallel to a surface gives flux: | 0 | EA | Maximum | Negative | cos 90°.
@@ -400,6 +434,10 @@ T: Pillbox | A Gaussian surface across a sheet, giving E = σ/(2ε_{0}).
 SUM: With symmetry, Gauss's law finds fields in one line, and it's one of Maxwell's four equations.
 SUM: Inside a uniform spherical shell, E = 0.
 SUM: Gauss's law is always true but only gives the field easily when symmetry makes E constant over the surface.
+EV: established | The electric flux out of any closed surface equals the enclosed charge divided by ε_{0}
+SRC: OpenStax, University Physics Volume 2, section 6.2 "Explaining Gauss’s Law" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/6-2-explaining-gausss-law
+SRC: OpenStax, University Physics Volume 2, section 6.3 "Applying Gauss’s Law" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/6-3-applying-gausss-law
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: State Gauss's law. | The net electric flux through a closed surface equals the enclosed charge divided by ε_{0}.
 Q: What Gaussian surface suits a long charged wire? | A coaxial cylinder.
 M1#physics-u15-12-q1: The field just outside a conductor with surface charge density σ is: | σ/ε_{0} | σ/2ε_{0} | 0 | 2σ/ε_{0} | Only one side has field.
@@ -431,6 +469,9 @@ T: Multipole expansion | Far-field potential as net charge, dipole and quadrupol
 SUM: Fields of distributions come from integrating Coulomb's law, or from Gauss's law when there's enough symmetry.
 SUM: Far away, the net charge dominates; if it's zero, the dipole moment does.
 SUM: Integrate field vectors component by component and check symmetry before assuming cancellation.
+EV: established | Fields of charge distributions come from integrating Coulomb's law over the distribution
+SRC: OpenStax, University Physics Volume 2, section 5.5 "Calculating Electric Fields of Charge Distributions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/5-5-calculating-electric-fields-of-charge-distributions
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is the field on the axis of a charged ring at its centre? | Zero, by symmetry.
 Q: What is the multipole expansion? | Writing a distribution's distant potential as monopole, dipole, quadrupole… terms falling as successively higher powers of 1/r.
 M1#physics-u15-13-q1: Far from a neutral molecule with a dipole moment, the potential falls as: | 1/r^{2} | 1/r | 1/r^{3} | Constant | Dipole term.
@@ -463,6 +504,9 @@ T: Corona discharge | Ionisation of air by intense fields at sharp points.
 SUM: In equilibrium the field inside is zero, excess charge sits on the surface and the surface is an equipotential.
 SUM: Just outside a conductor E is perpendicular to the surface with magnitude σ/ε_{0}.
 SUM: A hollow conductor's empty cavity has zero field, which gives shielding.
+EV: established | In electrostatic equilibrium the field inside a conductor is zero, all excess charge sits on the surface, and the surface is an equipotential
+SRC: OpenStax, University Physics Volume 2, section 6.4 "Conductors in Electrostatic Equilibrium" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/6-4-conductors-in-electrostatic-equilibrium
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: Why is the field zero inside a conductor in equilibrium? | Otherwise free charges would move, contradicting equilibrium.
 Q: Why does charge concentrate at sharp points? | Equal potential requires higher surface charge density where curvature is greater.
 M1#physics-u15-14-q1: Excess charge on an isolated conductor resides: | On its outer surface | Uniformly through it | At its centre | Only at points | Gauss's law inside.
@@ -497,6 +541,9 @@ T: Supercapacitor | A capacitor using an electric double layer with huge effecti
 SUM: Capacitors store energy in electric fields and are used for timing, filtering, smoothing and bursts of power.
 SUM: Capacitance depends only on geometry and the dielectric, not on Q or V.
 SUM: A farad is huge; isolated objects have tiny capacitance.
+EV: established | Capacitors store energy in electric fields
+SRC: OpenStax, University Physics Volume 2, section 8.1 "Capacitors and Capacitance" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: Define capacitance. | Charge stored per unit potential difference, C = Q/V.
 Q: How do touchscreens detect a finger? | The finger changes the capacitance of electrodes under the screen.
 M1#physics-u15-15-q1: A 100 μF capacitor at 9 V holds: | 900 μC | 11 μC | 9 μC | 0.9 μC | Q = CV.
@@ -530,6 +577,9 @@ T: Coaxial cable | A cylindrical capacitor with C/L = 2πε_{0}ε_{r}/ln(b/a).
 SUM: Larger area, smaller gap or higher ε_{r} gives larger capacitance.
 SUM: A smaller gap increases C but lowers the breakdown voltage.
 SUM: Keep track of whether charge or voltage is held constant.
+EV: established | Simple geometries give simple formulas for capacitance
+SRC: OpenStax, University Physics Volume 2, section 8.1 "Capacitors and Capacitance" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is the capacitance of a parallel-plate capacitor? | C = ε_{0}ε_{r}A/d.
 Q: Why does reducing the plate gap have a limit? | The breakdown voltage falls in proportion to the gap.
 M1#physics-u15-16-q1: Doubling plate area and halving the separation multiplies C by: | 4 | 2 | 1 | 1/4 | A/d.
@@ -559,6 +609,9 @@ T: Series | Capacitors with the same Q on each; reciprocals of capacitance add.
 SUM: Capacitors combine opposite to resistors.
 SUM: In series the smallest capacitor takes the largest voltage.
 SUM: Series capacitors don't share voltage equally unless they're identical.
+EV: established | In parallel capacitances add; in series their reciprocals add
+SRC: OpenStax, University Physics Volume 2, section 8.2 "Capacitors in Series and in Parallel" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/8-2-capacitors-in-series-and-in-parallel
+SRC: OpenStax, College Physics 2e, section 19.6 "Capacitors in Series and Parallel" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/19-6-capacitors-in-series-and-parallel
 Q: How do capacitors combine in parallel? | Their capacitances add.
 Q: In series, what's the same for each capacitor? | The charge.
 M1#physics-u15-17-q1: Two 10 μF capacitors in series give: | 5 μF | 20 μF | 10 μF | 100 μF | Reciprocal sum.
@@ -589,6 +642,9 @@ T: Defibrillator | A device delivering ~150–360 J from a ~100 μF capacitor at
 SUM: Stored energy is U = ½QV = ½CV^{2}.
 SUM: The energy lives in the electric field, not in the charges.
 SUM: Large capacitors can stay charged long after power is removed, so discharge them safely.
+EV: established | Every electric field holds energy, with a density proportional to the field squared
+SRC: OpenStax, University Physics Volume 2, section 8.3 "Energy Stored in a Capacitor" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is the energy stored in a capacitor? | U = ½CV^{2}.
 Q: What is the energy density of an electric field? | u = ½ε_{0}E^{2} (in vacuum).
 M1#physics-u15-18-q1: Doubling the voltage on a capacitor multiplies its energy by: | 4 | 2 | 8 | √2 | ∝ V^{2}.
@@ -624,6 +680,9 @@ T: Piezoelectric | A material such as quartz that polarises under strain and vic
 SUM: A dielectric's bound charges shift to create tiny dipoles that reduce the field inside.
 SUM: Electronic polarisation works up to optical frequencies and gives refractive index n = √ε_{r}.
 SUM: Dielectric constants depend on frequency and temperature.
+EV: established | In an electric field, a dielectric's bound charges shift, creating tiny dipoles throughout the material
+SRC: OpenStax, University Physics Volume 2, section 8.5 "Molecular Model of a Dielectric" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/8-5-molecular-model-of-a-dielectric
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is the electric displacement D? | D = ε_{0}E + P; its divergence equals free charge density.
 Q: Why does water's permittivity fall at optical frequencies? | Molecules can't reorient fast enough; only electronic polarisation remains.
 M1#physics-u15-19-q1: A piezoelectric material: | Polarises when strained | Conducts perfectly | Is magnetic | Has ε_{r} = 1 | Mechanical ↔ electrical coupling.
@@ -656,6 +715,9 @@ T: Normal D | The component of D perpendicular to the boundary, which jumps by t
 SUM: Boundary conditions derived from Maxwell's equations determine how fields bend at interfaces.
 SUM: Field lines bend away from the normal entering a higher-ε material.
 SUM: It's D that's continuous across a dielectric boundary with no free charge, not E.
+EV: established | At the boundary between two materials, electric fields obey simple matching rules derived from Maxwell's equations
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: Which component of E is continuous across any boundary? | The tangential component.
 Q: Why are air bubbles in insulation dangerous? | The field in the air is higher (lower ε), and air's breakdown strength is low.
 M1#physics-u15-20-q1: At a perfect conductor's surface, the tangential electric field is: | Zero | σ/ε_{0} | Maximum | Equal to the normal field | Charges move to cancel it.
@@ -689,6 +751,9 @@ T: Mu-metal | A high-permeability material used to divert magnetic flux.
 SUM: Charges on the shell rearrange to cancel the outside field inside.
 SUM: A mesh works if its holes are much smaller than the wavelength.
 SUM: Low-frequency magnetic shielding is much harder than electric shielding.
+EV: established | A closed conducting shell blocks external static electric fields from its interior
+SRC: OpenStax, University Physics Volume 2, section 6.4 "Conductors in Electrostatic Equilibrium" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/6-4-conductors-in-electrostatic-equilibrium
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is a Faraday cage? | A conducting enclosure that blocks external electric fields from its interior.
 Q: Why does a microwave oven door's mesh block microwaves but not light? | Its holes are much smaller than microwave wavelengths but much larger than light wavelengths.
 M1#physics-u15-21-q1: A car protects you from lightning because: | Its metal body acts as a Faraday cage | The tyres insulate it | It's grounded through the engine | Glass blocks current | Current flows over the shell.
@@ -720,6 +785,9 @@ T: Uniqueness theorem | A potential satisfying Poisson's equation and the correc
 SUM: For a point charge q at height d above an earthed plane, the image is −q at depth d.
 SUM: Image forces on electrons near metal surfaces lower the work function.
 SUM: Image charges are fictional and only valid outside the conductor.
+EV: established | The method of images replaces the conductor with imaginary charges that reproduce the same boundary conditions
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: What image charge represents an earthed plane? | An equal and opposite charge at the mirror position.
 Q: Why does the method of images give the correct answer? | By the uniqueness theorem, a solution satisfying the boundary conditions is the only one.
 M1#physics-u15-22-q1: A charge q at distance d above an earthed plane is attracted with force: | q^{2}/(16πε_{0}d^{2}) | q^{2}/(4πε_{0}d^{2}) | 0 | q^{2}/(8πε_{0}d) | Distance to image 2d.
@@ -754,6 +822,9 @@ T: Green's function | The point-charge solution V = q/(4πε_{0}r).
 SUM: Poisson's equation with boundary conditions determines the potential everywhere.
 SUM: The same equation appears in gravity and steady heat flow with sources.
 SUM: In a p–n junction it gives the depletion-region potential and the built-in voltage.
+EV: established | Poisson's equation relates the electric potential to the charge density producing it
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: State Poisson's equation. | ∇^{2}V = −ρ/ε_{0}.
 Q: Where does Poisson's equation appear in semiconductor devices? | In finding the potential across depletion regions of p–n junctions.
 M1#physics-u15-23-q1: Poisson's equation reduces to Laplace's equation when: | ρ = 0 | V = 0 | E = 0 | ε = 0 | No charge in the region.
@@ -786,6 +857,9 @@ T: Relaxation | Repeatedly replacing each grid value by the average of its neigh
 SUM: In regions without charge the potential obeys ∇^{2}V = 0.
 SUM: Maxima and minima occur only on the boundaries.
 SUM: Laplace's equation also governs steady heat flow, ideal fluid flow and gravity in empty space.
+EV: established | In regions without charge, the electric potential obeys Laplace's equation
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: State Earnshaw's theorem. | A charge can't be held in stable equilibrium by electrostatic forces alone.
 Q: What is the mean-value property of harmonic functions? | The value at a point equals the average over any surrounding sphere.
 M1#physics-u15-24-q1: Solutions of Laplace's equation have maxima: | Only on boundaries | At the centre | Anywhere | At charges | No interior extrema.

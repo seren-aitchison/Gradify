@@ -35,6 +35,9 @@ T: Cyclic coordinates | Coordinates that L does not depend on; their generalised
 SUM: Write T − V in convenient coordinates and the Euler–Lagrange equations give the motion.
 SUM: If L has no explicit time dependence, the energy function h = Σ q̇_{i}p_{i} − L is conserved.
 SUM: L = T − V, not T + V; the total energy is a different quantity.
+EV: established | Write T − V in convenient coordinates and the Euler–Lagrange equations give the motion.
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is a cyclic coordinate? | A coordinate absent from the Lagrangian; its conjugate momentum is conserved.
 Q: Why don't constraint forces appear in Lagrangian mechanics? | Generalised coordinates satisfy the constraints automatically, and ideal constraint forces do no work.
 M1#physics-u40-01-q1: For L = ½mẋ^{2} − ½kx^{2}, the equation of motion is: | mẍ = −kx | mẍ = kx | mẋ = −kx | ẍ = 0 | Simple harmonic.
@@ -74,6 +77,9 @@ T: Liouville's theorem | Hamiltonian evolution is a flow that preserves phase-sp
 SUM: Hamilton's equations are first-order in (q, p).
 SUM: Constants of motion have {f, H} = 0, and quantisation replaces brackets with commutators.
 SUM: H equals the total energy only when coordinates are time-independent and the potential doesn't depend on velocity.
+EV: established | Hamilton's equations are first-order in (q, p).
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: How is the Hamiltonian obtained from the Lagrangian? | By a Legendre transform: H = Σpq̇ − L.
 Q: What does {f, H} = 0 mean? | f is a constant of motion (if it has no explicit time dependence).
 M1#physics-u40-02-q1: Hamilton's equations are: | First-order ODEs in q and p | Second-order in q only | Algebraic | PDEs always | 2n first-order equations.
@@ -110,6 +116,10 @@ T: Stationary | The true path makes δS = 0; it is often a minimum but sometimes
 SUM: Nature makes the action stationary, and from this one principle come the laws of motion across physics.
 SUM: Near the classical path, phases e^{iS/ħ} agree and add constructively.
 SUM: Least action is a misnomer; the action is stationary and may be a saddle point.
+EV: established | Nature makes the action stationary, and from this one principle come the laws of motion across physics.
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume II, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/II_toc.html
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What curve is the brachistochrone? | A cycloid.
 Q: How does quantum mechanics explain the principle of stationary action? | Paths near the stationary one interfere constructively, while others cancel.
 M1#physics-u40-03-q1: Fermat's principle states light takes the path of: | Stationary time | Shortest distance always | Maximum energy | Least momentum | It explains refraction.
@@ -148,6 +158,9 @@ T: Lagrange multipliers | Extra variables that enforce constraints and give cons
 SUM: N particles in 3D with k holonomic constraints have 3N − k degrees of freedom.
 SUM: Pick generalised coordinates matching the constraints and symmetry.
 SUM: Rolling without slipping on a plane is non-holonomic, so a coordinate cannot simply be eliminated.
+EV: established | N particles in 3D with k holonomic constraints have 3N − k degrees of freedom.
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is a holonomic constraint? | A constraint expressible as an equation among coordinates (and time).
 Q: How many generalised coordinates does a double pendulum need? | Two angles.
 M1#physics-u40-04-q1: N particles with k holonomic constraints have: | 3N − k degrees of freedom | 3N + k | N − k | 3k | Each constraint removes one.
@@ -185,6 +198,9 @@ T: Action–angle variables | Action J = (1/2π)∮p dq, conserved, and angle θ
 SUM: Canonical transformations reshape phase space without changing physics.
 SUM: Action–angle variables make integrable motion trivial; for the harmonic oscillator H = ωJ.
 SUM: Not every change of variables is canonical; check that Poisson brackets are preserved.
+EV: established | Canonical transformations reshape phase space without changing physics.
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is an adiabatic invariant? | A quantity, such as the action, that stays nearly constant when parameters change slowly.
 Q: What generates time evolution as a canonical transformation? | The Hamiltonian.
 M1#physics-u40-05-q1: The oscillator in action–angle form has H equal to: | ωJ | J^{2} | ω/J | Jθ | Linear in action.
@@ -220,6 +236,9 @@ T: Eikonal equation | The geometric-optics equation for wavefronts, analogous to
 SUM: Hamilton–Jacobi theory turns mechanics into a wave-like PDE whose solution is the action.
 SUM: Substituting ψ = A e^{iS/ħ} into the Schrödinger equation and letting ħ → 0 gives the Hamilton–Jacobi equation.
 SUM: The HJ equation is nonlinear and usually only solvable by separation in special coordinates.
+EV: established | Hamilton–Jacobi theory turns mechanics into a wave-like PDE whose solution is the action.
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is Hamilton's principal function? | The action S as a function of endpoints, solving the Hamilton–Jacobi equation.
 Q: How does the Schrödinger equation relate to the HJ equation? | With ψ = Ae^{iS/ħ} and ħ → 0, Schrödinger's equation reduces to the HJ equation.
 M1#physics-u40-06-q1: For time-independent H, S equals: | W(q) − Et | Et | W(q) + Et | H × t | Separation of time.
@@ -257,6 +276,9 @@ T: Shadow Hamiltonian | A nearby Hamiltonian conserved by symplectic integrators
 SUM: Hamiltonian dynamics preserves a symplectic structure, giving volume conservation and stable long-time numerics.
 SUM: Eigenvalues of symplectic matrices come in pairs λ, 1/λ.
 SUM: Volume preservation equals symplecticity only in 2D phase space.
+EV: established | Hamiltonian dynamics preserves a symplectic structure, giving volume conservation and stable long-time numerics.
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What does non-squeezing say? | A phase-space ball cannot be symplectically mapped into a cylinder of smaller radius in one conjugate plane.
 Q: Why do symplectic integrators avoid energy drift? | They exactly conserve a slightly modified Hamiltonian.
 M1#physics-u40-07-q1: Eigenvalues of a symplectic matrix come in pairs: | λ and 1/λ | λ and −λ | λ and λ^{2} | Only real | Reciprocal pairs.
@@ -294,6 +316,9 @@ T: Conserved current | A current j^{μ} with ∂_{μ}j^{μ} = 0, giving a charge
 SUM: Continuous symmetries give conservation laws: time translation gives energy and rotation gives angular momentum.
 SUM: In expanding cosmology there is no time-translation symmetry, so total energy is not globally conserved.
 SUM: Noether's theorem needs a continuous symmetry of the action.
+EV: established | Continuous symmetries give conservation laws: time translation gives energy and rotation gives angular momentum.
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: Which symmetry gives energy conservation? | Invariance under time translation.
 Q: Which symmetry gives charge conservation? | Global U(1) phase invariance of the fields.
 M1#physics-u40-08-q1: Space translation symmetry gives conservation of: | Linear momentum | Energy | Angular momentum | Charge | Homogeneity of space.
@@ -331,6 +356,10 @@ T: Spontaneous symmetry breaking | The laws are symmetric but the ground state i
 SUM: Continuous symmetries give conservation laws and discrete ones give selection rules.
 SUM: CP violation was observed in kaons in 1964 and is needed to explain matter–antimatter asymmetry.
 SUM: Spin and angular momentum are axial vectors and do not change sign under parity.
+EV: established | Continuous symmetries give conservation laws and discrete ones give selection rules.
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
+SRC: OpenStax, University Physics Volume 3, section 11.2 "Particle Conservation Laws" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-2-particle-conservation-laws
 Q: What did the Wu experiment show? | Parity is violated in weak interactions.
 Q: What does the CPT theorem state? | Any local, Lorentz-invariant quantum field theory is invariant under combined C, P and T.
 M1#physics-u40-09-q1: Spontaneous breaking of a continuous global symmetry gives: | Goldstone bosons | Photons | Gravitons | Monopoles always | Massless excitations.
@@ -371,6 +400,9 @@ T: Casimir operators | Operators, such as J^{2}, that commute with all generator
 SUM: Lie groups describe continuous symmetries, and their algebras of generators are what physicists compute with.
 SUM: SU(N) has N^{2} − 1 generators, so SU(3) has 8.
 SUM: SU(2) and SO(3) share an algebra but spin-½ needs SU(2), where a 360° rotation gives −1.
+EV: established | Lie groups describe continuous symmetries, and their algebras of generators are what physicists compute with.
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is a Casimir operator? | An operator commuting with all generators, used to label irreducible representations.
 Q: How many generators does SU(N) have? | N^{2} − 1.
 M1#physics-u40-10-q1: SU(2) is a double cover of: | SO(3) | U(1) | SU(3) | SO(2) | Two SU(2) elements per rotation.
@@ -409,6 +441,10 @@ T: Clebsch–Gordan coefficients | Coefficients giving the decomposition of a te
 SUM: Physical states organise into irreducible representations whose dimensions predict degeneracies and multiplets.
 SUM: Two spin-½ particles combine as ½ ⊗ ½ = 0 ⊕ 1, a singlet plus a triplet.
 SUM: Tensor products are reducible in general, so decompose them before interpreting states.
+EV: established | Physical states organise into irreducible representations whose dimensions predict degeneracies and multiplets.
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What does Wigner's classification say? | Elementary particles correspond to irreducible representations of the Poincaré group, labelled by mass and spin.
 Q: How did the Eightfold Way predict the Ω^{−}? | The baryon decuplet had one missing member, whose properties were predicted from SU(3).
 M1#physics-u40-11-q1: The dimension of the spin-3/2 irrep is: | 4 | 3 | 2 | 6 | 2j + 1.
@@ -447,6 +483,9 @@ T: Covariant derivative | ∇_{μ}V^{ν} = ∂_{μ}V^{ν} + Γ^{ν}_{μλ}V^{λ}
 SUM: Tensors make physics coordinate-independent; index notation and the metric handle the bookkeeping.
 SUM: Equations such as ∂_{μ}F^{μν} = μ_{0}J^{ν} are manifestly Lorentz-invariant.
 SUM: Ordinary partial derivatives of tensors are not tensors in curved coordinates.
+EV: established | Tensors make physics coordinate-independent; index notation and the metric handle the bookkeeping.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: What does the metric tensor do? | Defines distances and raises or lowers indices.
 Q: Why is the covariant derivative needed? | Ordinary derivatives of tensor components don't transform as tensors in curvilinear or curved spaces.
 M1#physics-u40-12-q1: Contracting a rank-3 tensor gives rank: | 1 | 2 | 3 | 0 | Contraction removes two indices.
@@ -484,6 +523,9 @@ T: Geodesics | Curves that parallel-transport their own tangent: the straightest
 SUM: Curvature measures how parallel transport fails to return vectors unchanged.
 SUM: The Gauss–Bonnet theorem ties geometry to topology via the Euler characteristic.
 SUM: A cylinder has zero Gaussian curvature: it is intrinsically flat.
+EV: established | Curvature measures how parallel transport fails to return vectors unchanged.
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: What does the Theorema Egregium state? | Gaussian curvature is intrinsic, determined by the surface's metric alone.
 Q: In gauge theory, what plays the role of curvature? | The field strength (e.g. F_{μν} in electromagnetism).
 M1#physics-u40-13-q1: A sphere's Euler characteristic is: | 2 | 0 | 1 | −2 | Gauss–Bonnet gives 4π/2π.
@@ -523,6 +565,9 @@ T: Geodesic deviation | Nearby geodesics accelerating apart or together accordin
 SUM: Manifolds are locally flat but globally curved, and the Riemann tensor measures curvature.
 SUM: In 4D the Riemann tensor has 20 independent components.
 SUM: Coordinates can make flat space look curved; only tensors like Riemann reveal true curvature.
+EV: established | Manifolds are locally flat but globally curved, and the Riemann tensor measures curvature.
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: What does the Riemann tensor measure? | The failure of parallel transport around small loops to return vectors unchanged.
 Q: What part of curvature carries gravitational waves in vacuum? | The Weyl tensor.
 M1#physics-u40-14-q1: In 2D, the Riemann tensor has how many independent components? | 1 | 6 | 20 | 0 | Just the Gaussian curvature.
@@ -560,6 +605,10 @@ T: Energy–momentum tensor | T^{μν}, from spacetime translation symmetry, wit
 SUM: Fields have Lagrangian densities, and the Euler–Lagrange equations give wave equations.
 SUM: Noether's theorem gives conserved energy and momentum for fields.
 SUM: Field theories have infinitely many degrees of freedom: one or more at each point in space.
+EV: established | Fields have Lagrangian densities, and the Euler–Lagrange equations give wave equations.
+SRC: Landau L.D. and Lifshitz E.M., The Classical Theory of Fields, 4th edition, Butterworth-Heinemann | secondary | 1975
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What equation does a free relativistic scalar field obey? | The Klein–Gordon equation (□ + m^{2})φ = 0.
 Q: What does ∂_{μ}T^{μν} = 0 express? | Local conservation of energy and momentum.
 M1#physics-u40-15-q1: The Maxwell Lagrangian is: | −¼F_{μν}F^{μν} | ½m^{2}A^{2} | ψ̄γψ | R√(−g) | Gauge-invariant kinetic term.
@@ -600,6 +649,9 @@ T: Vacuum fluctuations | Zero-point fluctuations of fields, seen in the Casimir 
 SUM: In QFT, particles are quanta of fields and creation and annihilation operators make particle number dynamic.
 SUM: Every electron is identical because all are excitations of the same electron field.
 SUM: The vacuum is not empty, though only energy differences are usually observable.
+EV: established | In QFT, particles are quanta of fields and creation and annihilation operators make particle number dynamic.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is the spin–statistics theorem? | Particles with integer spin are bosons and half-integer spin are fermions.
 Q: Why are all electrons identical in QFT? | They are excitations of the same electron field.
 M1#physics-u40-16-q1: Fermion fields are quantised with: | Anticommutators | Commutators | Poisson brackets | No rules | Pauli exclusion.
@@ -637,6 +689,10 @@ T: Stationary phase | The reason classical paths dominate: nearby paths interfer
 SUM: Sum over all paths with phase e^{iS/ħ}; classical physics emerges where the phase is stationary.
 SUM: Euclidean path integrals connect quantum field theory to statistical mechanics at temperature T.
 SUM: The path-integral measure is mathematically subtle and is defined by time slicing or other regularisations.
+EV: established | Sum over all paths with phase e^{iS/ħ}; classical physics emerges where the phase is stationary.
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What does Wick rotation do? | It converts real time to imaginary time, turning quantum amplitudes into statistical weights e^{−S_{E}/ħ}.
 Q: How does lattice QCD use path integrals? | It evaluates Euclidean path integrals numerically on a spacetime lattice.
 M1#physics-u40-17-q1: In the path integral, each path's weight is: | e^{iS/ħ} | e^{−E/k_{B}T} only | S^{2} | 1/S | Phase from the action.
@@ -676,6 +732,9 @@ T: Crossing symmetry | The same diagram describes related processes, such as e^{
 SUM: Feynman diagrams organise perturbation theory: lines are propagators, vertices are couplings, loops are quantum corrections.
 SUM: Each QED vertex contributes a factor of the coupling, so cross-sections scale as α^{n}.
 SUM: Virtual particles in internal lines are terms in an expansion and can be off-shell.
+EV: established | Feynman diagrams organise perturbation theory: lines are propagators, vertices are couplings, loops are quantum corrections.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What does each vertex contribute in QED? | A factor of the coupling e (with a γ matrix), so amplitudes scale with powers of e.
 Q: What is a tree-level diagram? | A lowest-order diagram with no closed loops.
 M1#physics-u40-18-q1: Adding a loop to a QED diagram multiplies amplitude roughly by: | α/π | α^{2} | 1/α | 137 | Small correction.
@@ -717,6 +776,9 @@ T: Asymptotic freedom | The decrease of α_{s} at high energy in QCD.
 SUM: Renormalisation absorbs divergences into measured parameters such as mass and charge.
 SUM: QED's α grows with energy, from 1/137 to about 1/128 at the Z mass, while QCD's α_{s} decreases.
 SUM: Low-energy physics is insensitive to unknown high-energy details, apart from a few parameters.
+EV: established | Renormalisation absorbs divergences into measured parameters such as mass and charge.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What is asymptotic freedom? | The strong coupling decreases at high energies (short distances), so quarks interact weakly there.
 Q: What does dimensional regularisation do? | Computes loop integrals in d = 4 − ε dimensions to make divergences appear as poles in ε.
 M1#physics-u40-19-q1: The QED coupling at higher energy is: | Larger | Smaller | Unchanged | Zero | Less screening.
@@ -754,6 +816,9 @@ T: Gauge redundancy | Gauge symmetry is a description choice; only gauge-invaria
 SUM: Local symmetry requires gauge fields, and gauge symmetry forbids a photon mass term.
 SUM: Non-abelian groups give self-interacting gauge bosons, such as QCD's 8 gluons.
 SUM: The Higgs mechanism breaks SU(2) × U(1) to U(1)_{EM}, leaving the photon massless.
+EV: established | Local symmetry requires gauge fields, and gauge symmetry forbids a photon mass term.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: Why must the photon be massless in unbroken QED? | A mass term A_{μ}A^{μ} would violate gauge invariance.
 Q: What distinguishes non-abelian gauge theories? | Gauge bosons carry charge and interact with each other.
 M1#physics-u40-20-q1: The gauge group of QCD is: | SU(3) | U(1) | SU(2) | SO(3) | Eight gluons.
@@ -791,6 +856,9 @@ T: SMEFT | The Standard Model plus higher-dimension operators to parametrise new
 SUM: Effective theories keep what matters at a given scale and encode the rest in a few constants.
 SUM: EFTs explain why non-renormalisable theories still predict well at low energies.
 SUM: An EFT breaks down as energies approach the scale of new physics.
+EV: established | Effective theories keep what matters at a given scale and encode the rest in a few constants.
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: Why does Fermi's theory work at low energy? | W exchange looks like a point interaction when momentum transfer is far below M_{W}.
 Q: What is SMEFT? | The Standard Model extended with higher-dimension operators to parametrise unknown heavy new physics.
 M1#physics-u40-21-q1: Higher-dimension operators are suppressed by: | Powers of 1/M | Powers of M | Nothing | The fine-structure constant only | Heavy scale.
@@ -829,6 +897,9 @@ T: Optical theorem | σ_{tot} = (4π/k) Im f(0).
 SUM: Scattering measures cross-sections, and theory computes amplitudes via Born, partial waves or the S-matrix.
 SUM: Resonances appear as peaks where a phase shift passes through 90°, with width Γ = ħ/τ.
 SUM: Cross-section is an effective area for a process, not the physical size of the target.
+EV: established | Scattering measures cross-sections, and theory computes amplitudes via Born, partial waves or the S-matrix.
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What does the optical theorem relate? | The total cross-section to the imaginary part of the forward scattering amplitude.
 Q: What does the Born approximation give? | A scattering amplitude proportional to the Fourier transform of the potential.
 M1#physics-u40-22-q1: Rutherford scattering scales with angle as: | 1/sin^{4}(θ/2) | sin^{2}θ | Constant | cos θ | Steep forward peak.
@@ -868,6 +939,9 @@ T: Propagator | In QFT, the Green's function of a field equation, such as 1/(p^{
 SUM: Solve once for a point source, then superpose.
 SUM: The Poisson Green's function is the Coulomb potential 1/(4π|r − r'|).
 SUM: Different boundary conditions give different Green's functions for the same operator.
+EV: established | Solve once for a point source, then superpose.
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: What is the Green's function of the 3D Laplacian? | −1/(4π|r − r'|) (or +1/(4π|r − r'|) for −∇^{2}).
 Q: What is the retarded Green's function? | The causal response that is zero before the source acts.
 M1#physics-u40-23-q1: The method of images helps construct Green's functions that: | Satisfy boundary conditions | Are always zero | Ignore sources | Are nonlinear | Mirror charges enforce boundaries.
@@ -907,6 +981,9 @@ T: Lattice field theory | Numerical computation of QCD from first principles on 
 SUM: Perturbation theory is powerful when couplings are small.
 SUM: Effects like tunnelling are invisible at any order of perturbation theory and need non-perturbative tools.
 SUM: Adding more perturbative orders doesn't always improve accuracy.
+EV: established | Perturbation theory is powerful when couplings are small.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Sakurai J.J. and Napolitano J., Modern Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2020
 Q: What is an asymptotic series? | A series whose terms first decrease then grow, giving best accuracy when truncated near the smallest term.
 Q: Name a non-perturbative method for QCD. | Lattice QCD (also large-N, effective theories, dualities).
 M1#physics-u40-24-q1: Effects like e^{−1/g} are: | Invisible to perturbation theory | Large perturbative corrections | First-order | Classical | Zero Taylor series.
@@ -946,6 +1023,9 @@ T: Fractionalisation | Excitations carrying fractions of the original quantum nu
 SUM: Solvable models give exact benchmarks and reveal phenomena approximations miss.
 SUM: The 2D Ising model has k_{B}T_{c} = 2J/ln(1 + √2) ≈ 2.269J.
 SUM: Exactly solvable models are often fine-tuned, and real systems may differ qualitatively.
+EV: established | Solvable models give exact benchmarks and reveal phenomena approximations miss.
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: Who solved the 2D Ising model exactly? | Lars Onsager, in 1944.
 Q: What is the Bethe ansatz? | A method of exactly solving certain 1D quantum many-body systems with a special wavefunction form.
 M1#physics-u40-25-q1: The Kitaev chain hosts: | Majorana edge modes | Photons | Gravitons | Free electrons only | Topological superconductor model.
@@ -982,6 +1062,9 @@ T: Lax pair | Operators with dL/dt = [M, L], used for integrable PDEs such as Kd
 SUM: Integrable systems have enough conserved quantities to make motion regular.
 SUM: Perturbations gradually introduce chaos, as described by KAM.
 SUM: Quantum integrable models don't thermalise normally; they relax to generalised Gibbs ensembles.
+EV: established | Integrable systems have enough conserved quantities to make motion regular.
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What does the KAM theorem state? | Under small perturbations, most invariant tori of an integrable system survive, deformed.
 Q: What is a Lax pair? | Operators L and M with L̇ = [M, L], whose spectrum of L gives conserved quantities.
 M1#physics-u40-26-q1: Integrable motion lies on: | Invariant tori | Strange attractors | Fixed points only | Random walks | n-dimensional tori.
@@ -1020,6 +1103,9 @@ T: Eigenfunction expansion | Writing f(x) = Σc_{n}y_{n}(x) in orthogonal eigenf
 SUM: Separate variables, apply boundary conditions to get eigenvalues, and expand in orthogonal functions.
 SUM: Uniqueness theorems guarantee that a solution satisfying all conditions is the solution.
 SUM: Separation works only when the equation and boundaries suit the chosen coordinates.
+EV: established | Separate variables, apply boundary conditions to get eigenvalues, and expand in orthogonal functions.
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What does Sturm–Liouville theory guarantee? | Real eigenvalues and a complete set of orthogonal eigenfunctions.
 Q: Which special functions solve Laplace's equation in cylindrical coordinates? | Bessel functions.
 M1#physics-u40-27-q1: Higher modes in the heat equation decay: | Faster | Slower | At the same rate | Never | Rate ∝ n^{2}.

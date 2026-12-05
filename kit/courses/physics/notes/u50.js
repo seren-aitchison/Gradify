@@ -31,6 +31,9 @@ T: Structural realism | Worrall's view that the mathematical structure of a theo
 SUM: Realists take theories as true descriptions, while instrumentalists see them as predictive tools.
 SUM: Structural realism finds a middle way: mathematical structure survives theory change.
 SUM: Predictive success doesn't automatically prove truth; successful theories can rest on false entities.
+EV: contested | Realists take theories as true descriptions; instrumentalists see them as predictive tools
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What is the no-miracles argument? | Science's predictive success would be miraculous unless theories were approximately true.
 Q: What is the pessimistic meta-induction? | Since many past successful theories proved false, current ones may also be false.
 M1#physics-u50-01-q1: Entity realism is associated with: | Ian Hacking | Kuhn | Popper | Newton | "If you can spray them..."
@@ -66,6 +69,9 @@ T: Asymmetry problem | A flagpole's height explains its shadow, but the shadow l
 SUM: Explaining and predicting are distinct goals; good physics often achieves both, but not always.
 SUM: A model that predicts well, such as a neural network, may provide little physical understanding.
 SUM: Prediction tests theories, while explanation gives understanding.
+EV: established | Explaining and predicting are distinct goals; good physics often achieves both, but not always
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: OpenStax, Astronomy 2e, section 1.2 "The Nature of Science" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/1-2-the-nature-of-science
 Q: What is the deductive-nomological model? | Explanation by logically deducing a phenomenon from general laws and initial conditions.
 Q: Give an example of prediction without explanation. | Balmer's formula for hydrogen lines before quantum theory.
 M1#physics-u50-02-q1: The flagpole problem shows: | Explanation has a direction (asymmetry) | Shadows don't exist | Laws are false | Prediction is impossible | Causal asymmetry.
@@ -101,6 +107,9 @@ T: Phenomenological laws | Empirical, often approximate relations such as Ohm's 
 SUM: Laws support counterfactuals and are universal, unlike accidental generalisations.
 SUM: Philosophers debate whether laws merely describe patterns or govern events.
 SUM: Many textbook laws are approximate empirical relations valid only in limited regimes.
+EV: established | Laws support counterfactuals and are universal
+SRC: OpenStax, Astronomy 2e, section 1.3 "The Laws of Nature" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/1-3-the-laws-of-nature
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is the best-system account of laws? | Laws are the axioms of the deductive system best balancing simplicity and strength in describing the world.
 Q: What distinguishes laws from accidental generalisations? | Laws support counterfactuals and hold necessarily or robustly.
 M1#physics-u50-03-q1: Hooke's law is an example of: | A phenomenological law with limited validity | A fundamental conservation law | A symmetry | An accident | Fails beyond elastic limit.
@@ -136,6 +145,10 @@ T: Norton's dome | A classical mechanics example where a particle can start movi
 SUM: Determinism means the present state fixes the future.
 SUM: Relativity limits causal influence to light cones, and quantum mechanics complicates both causality and determinism.
 SUM: Chaotic systems are deterministic but unpredictable, so determinism and predictability are different.
+EV: established | Relativity limits causal influence to light cones
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
 Q: What is Laplace's demon? | A hypothetical intellect that could predict the entire future from complete knowledge of the present state and laws.
 Q: What is Norton's dome? | A classical mechanics example where a particle can start moving spontaneously, showing non-uniqueness.
 M1#physics-u50-04-q1: Spacelike-separated events: | Cannot influence each other | Always have fixed order | Are simultaneous for all | Are causally linked | Outside light cones.
@@ -173,6 +186,10 @@ T: Deterministic chance | Well-defined probabilities in systems with determinist
 SUM: Probability can mean frequencies, propensities or degrees of belief, and physics uses all of them.
 SUM: Experimental physics uses both frequentist and Bayesian methods, and priors matter when data are weak.
 SUM: The quantum case raises deep questions about whether probability is irreducible chance.
+EV: established | Probability can mean frequencies, propensities or degrees of belief; physics uses all
+SRC: OpenStax, College Physics 2e, section 29.7 "Probability: The Heisenberg Uncertainty Principle" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/29-7-probability-the-heisenberg-uncertainty-principle
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
 Q: What is the Born rule? | The probability of a measurement outcome equals the squared magnitude of the corresponding amplitude.
 Q: What is Bertrand's paradox? | Different reasonable ways of choosing a "random chord" give different probabilities, showing the need to specify sampling.
 M1#physics-u50-05-q1: Bayesian probability represents: | Degrees of belief | Only long-run frequency | Certainty | Objective propensity only | Updated by evidence.
@@ -208,6 +225,10 @@ T: Decoherence | Explains why interference vanishes on macroscopic scales, but n
 SUM: Measurement depends on theory, instruments and standards.
 SUM: Agreement of independent methods builds trust, as Perrin's atom counting showed.
 SUM: Raw data never comes without interpretation, and quantum measurement is philosophically special.
+EV: established | Measurement depends on theory, instruments and standards; agreement of independent methods builds trust
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: OpenStax, University Physics Volume 1, section 1.2 "Units and Standards" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/1-2-units-and-standards
+SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standard | 2019 | https://www.bipm.org/en/publications/si-brochure
 Q: What is theory-ladenness of observation? | The idea that what we observe and how we describe it depends on theoretical background.
 Q: How did Perrin support atomism? | By measuring Avogadro's number consistently using several independent methods.
 M1#physics-u50-06-q1: Operationalism defines concepts by: | Measurement procedures | Mathematics only | Intuition | Laws | Bridgman.
@@ -245,6 +266,9 @@ T: Inference to the best explanation | Accepting the hypothesis that best explai
 SUM: Induction can't be justified deductively, and justifying it by past success is circular.
 SUM: Science manages induction through testing, probability and the best available explanations.
 SUM: Past success doesn't guarantee future success, especially when extrapolating beyond tested regimes.
+EV: established | Induction can't be justified deductively; science manages it through testing, probability and the best available explanations
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: OpenStax, Astronomy 2e, section 1.2 "The Nature of Science" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/1-2-the-nature-of-science
 Q: What is Hume's problem of induction? | There is no non-circular justification for inferring future regularities from past ones.
 Q: How does Popper respond to the problem of induction? | By arguing science proceeds through conjecture and falsification rather than induction.
 M1#physics-u50-07-q1: Goodman's "grue" problem concerns: | Which predicates are projectible | Colour vision | Quantum states | Measurement errors | New riddle of induction.
@@ -282,6 +306,9 @@ T: Universality | Critical exponents are independent of microscopic details.
 SUM: Reductionism explains wholes by parts, while emergence highlights new collective properties and laws.
 SUM: Anderson's More is different says each level of complexity requires new concepts and laws.
 SUM: Emergent doesn't mean mysterious; most physical emergence is weak and follows from the parts in principle.
+EV: established | Emergence highlights new collective properties and laws
+SRC: OpenStax, College Physics 2e, section 34.5 "Complexity and Chaos" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-5-complexity-and-chaos
+SRC: Pathria R.K. and Beale P.D., Statistical Mechanics, 3rd edition, Academic Press | secondary | 2011
 Q: What did Anderson mean by "More is different"? | Each level of complexity requires new concepts and laws not obvious from lower levels.
 Q: What is weak emergence? | Higher-level behaviour derivable from parts in principle but practically unpredictable without simulation.
 M1#physics-u50-08-q1: Phonons are an example of: | Quasiparticles arising collectively | Fundamental particles | Photons | Black holes | Lattice vibrations.
@@ -319,6 +346,9 @@ T: Problem of time | The puzzle arising because the Wheeler–DeWitt equation ha
 SUM: The debate over whether space and time are substance or relations runs from Newton and Leibniz to quantum gravity.
 SUM: Relativity of simultaneity supports the block universe view.
 SUM: Relativity of simultaneity doesn't mean everything is relative; spacetime intervals are invariant.
+EV: contested | The nature of space and time remains debated: substance or relations, block or flowing, fundamental or emergent
+SRC: OpenStax, University Physics Volume 3, section 5.2 "Relativity of Simultaneity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/5-2-relativity-of-simultaneity
+SRC: Taylor E.F. and Wheeler J.A., Spacetime Physics, 2nd edition, W.H. Freeman | secondary | 1992
 Q: What is Mach's principle? | The idea that local inertia is determined by the distribution of distant matter.
 Q: What is the block universe view? | Past, present and future are all equally real in four-dimensional spacetime.
 M1#physics-u50-09-q1: Leibniz held that space is: | Relational | Absolute | Illusory | Infinite and empty | Relations between objects.
@@ -355,6 +385,10 @@ T: Planck length | About 1.6 × 10^{-35} m, which may mark the scale where class
 SUM: In general relativity spacetime is dynamical, curved and coordinate-free, and gravitational waves carry energy.
 SUM: Quantum gravity and holography hint that spacetime may emerge from deeper structures.
 SUM: Coordinates in GR are labels, not physical things.
+EV: established | In GR spacetime is dynamical and coordinate-free
+SRC: OpenStax, Astronomy 2e, section 24.2 "Spacetime and Gravity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-2-spacetime-and-gravity
+SRC: OpenStax, College Physics 2e, section 34.2 "General Relativity and Quantum Gravity" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-2-general-relativity-and-quantum-gravity
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: What is the hole argument? | Einstein's argument that diffeomorphism freedom seemed to make GR indeterministic, resolved by denying spacetime points independent identity.
 Q: What does the Ryu–Takayanagi formula relate? | Entanglement entropy in a boundary theory to the area of surfaces in the bulk spacetime.
 M1#physics-u50-10-q1: The Planck length is about: | 10^{-35} m | 10^{-15} m | 10^{-10} m | 10^{-20} m | √(ħG/c^{3}).
@@ -392,6 +426,9 @@ T: Objective collapse | Interpretations such as GRW and Penrose's in which colla
 SUM: Interpretations agree on predictions but disagree about reality.
 SUM: Only collapse models make distinct testable predictions.
 SUM: Shut up and calculate works for predictions but leaves the measurement problem unresolved.
+EV: established | Interpretations agree on predictions but disagree about reality
+SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What does QBism hold? | Quantum states represent an agent's personal degrees of belief about outcomes.
 Q: Why are most interpretations experimentally equivalent? | They reproduce the same Born-rule predictions for standard quantum experiments.
 M1#physics-u50-11-q1: Many-worlds denies: | Wavefunction collapse | Superposition | Entanglement | Unitary evolution | All branches exist.
@@ -430,6 +467,9 @@ T: Heisenberg cut | The boundary between the quantum system and the classical me
 SUM: Copenhagen emphasises measurement, complementarity and probability.
 SUM: It works practically but leaves the quantum–classical boundary vague.
 SUM: There isn't a single Copenhagen interpretation; Bohr's and Heisenberg's views differed.
+EV: contested | Copenhagen emphasises measurement, complementarity and probability; it works practically but leaves the quantum–classical boundary vague
+SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What is complementarity? | Wave and particle aspects are mutually exclusive yet both needed for a complete description.
 Q: What is the projection postulate? | Upon measurement, the state jumps to the eigenstate corresponding to the observed outcome.
 M1#physics-u50-12-q1: Einstein's objection was mainly that QM is: | Incomplete | Too accurate | Classical | Unfalsifiable only | EPR argument.
@@ -467,6 +507,9 @@ T: Preferred basis problem | Why branching happens in one basis rather than anot
 SUM: Many-worlds keeps only unitary evolution, and all outcomes occur in branches.
 SUM: Deriving probabilities in many-worlds remains debated.
 SUM: Worlds are effectively independent components of one universal wavefunction, not separately created universes.
+EV: contested | Many-worlds keeps only unitary evolution; outcomes all occur in branches, but deriving probabilities remains debated
+SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: Who proposed the many-worlds interpretation? | Hugh Everett III, in 1957.
 Q: What is the probability problem in many-worlds? | Explaining why Born-rule weights act as probabilities when all outcomes occur.
 M1#physics-u50-13-q1: Many-worlds evolution is: | Always unitary | Sometimes collapsing | Random | Classical | No collapse postulate.
@@ -504,6 +547,9 @@ T: Quantum equilibrium | Particle positions distributed according to the squared
 SUM: Pilot-wave theory gives definite particle trajectories guided by the wavefunction.
 SUM: It restores determinism at the price of explicit nonlocality.
 SUM: Bohmian mechanics isn't a classical theory; its nonlocal quantum potential has no classical analogue.
+EV: contested | Pilot-wave theory gives definite particle trajectories guided by the wavefunction, restoring determinism with nonlocality
+SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What is the guidance equation? | The rule giving particle velocities from the wavefunction's phase gradient.
 Q: What is quantum equilibrium? | Particle positions distributed according to |ψ|^{2}, reproducing quantum predictions.
 M1#physics-u50-14-q1: Pilot-wave theory was revived by: | David Bohm | Hugh Everett | Niels Bohr | Erwin Schrödinger | 1952.
@@ -538,6 +584,9 @@ T: Diósi–Penrose | A gravity-related collapse model with collapse time τ ≈
 SUM: Collapse models make wavefunction collapse a real physical process.
 SUM: Collapse is negligible for atoms but rapid for macroscopic objects because rates add over many particles.
 SUM: Collapse theories predict deviations from standard quantum mechanics, so they are testable.
+EV: contested | Collapse models make wavefunction collapse a real physical process, negligible for atoms, rapid for macroscopic objects, and testable
+SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What does GRW stand for? | Ghirardi–Rimini–Weber spontaneous localisation theory.
 Q: How are collapse models tested? | By searching for deviations like spontaneous heating, X-ray emission or failed interference of large objects.
 M1#physics-u50-15-q1: In GRW, macroscopic objects collapse quickly because: | Collapse rates add over many particles | Gravity is stronger | They are classical | Observers watch them | Nλ amplification.
@@ -574,6 +623,9 @@ T: Problem of outcomes | Decoherence explains why we don't see macroscopic super
 SUM: The measurement problem is the conflict between linear evolution and definite outcomes.
 SUM: Decoherence explains appearances but not uniqueness.
 SUM: Hidden variables, collapse and many-worlds each deny one of the three claims.
+EV: established | The measurement problem is the conflict between linear evolution and definite outcomes
+SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What is Schrödinger's cat meant to illustrate? | The apparent absurdity of applying superposition to macroscopic objects.
 Q: What does decoherence explain and not explain? | It explains suppression of interference, not why a single outcome occurs.
 M1#physics-u50-16-q1: Many-worlds resolves the problem by denying: | That measurements have single outcomes | Linear evolution | Completeness | Probability | Every outcome occurs.
@@ -610,6 +662,9 @@ T: Superdeterminism | A view that denies measurement independence: measurement s
 SUM: Quantum mechanics violates local causality but respects no-signalling.
 SUM: Nonlocal correlations can't be used to send messages faster than light.
 SUM: Nonlocality is a resource for quantum cryptography and randomness certification.
+EV: established | Quantum mechanics violates local causality but respects no-signalling
+SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
 Q: What is the no-signalling theorem? | Local operations on one part of an entangled system cannot change the measurement statistics of the distant part.
 Q: What did EPR argue? | That quantum mechanics must be incomplete if locality and realism hold.
 M1#physics-u50-17-q1: Quantum mechanics violates: | Bell's local causality | Signal locality | Energy conservation | Relativity of simultaneity | Without signalling.
@@ -649,6 +704,10 @@ T: Loopholes | Gaps in Bell tests such as locality, detection efficiency and fre
 SUM: Bell's theorem shows local hidden variables can't explain quantum correlations.
 SUM: Loophole-free experiments in 2015 confirm violation of Bell inequalities.
 SUM: Bell's theorem doesn't prove quantum mechanics correct; it shows local realism conflicts with experiment.
+EV: established | Bell's theorem shows local hidden variables can't explain quantum correlations; experiments confirm violation of Bell inequalities
+SRC: Maudlin T., Philosophy of Physics: Quantum Theory, Princeton University Press | secondary | 2019
+SRC: Griffiths D.J. and Schroeter D.F., Introduction to Quantum Mechanics, 3rd edition, Cambridge University Press | secondary | 2018
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
 Q: What does the CHSH inequality limit? | Correlations in local hidden-variable theories to |S| ≤ 2.
 Q: What did the 2015 experiments achieve? | Bell tests closing the main loopholes simultaneously.
 M1#physics-u50-18-q1: Tsirelson's bound is: | 2√2 | 2 | 4 | 1 | Maximum quantum CHSH value.
@@ -686,6 +745,9 @@ T: Grand unified theories | Proposed theories unifying strong and electroweak fo
 SUM: Unification explains by reducing many phenomena to few principles and often predicts new effects.
 SUM: Complete unification remains unproven, and proton decay has not been observed.
 SUM: Nature might not reduce to one elegant theory.
+EV: established | Unification explains by reducing many phenomena to few principles and often predicts new effects
+SRC: OpenStax, College Physics 2e, section 33.6 "GUTs: The Unification of Forces" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/33-6-guts-the-unification-of-forces
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What did the electroweak theory unify? | The electromagnetic and weak forces.
 Q: What prediction distinguishes many GUTs? | Proton decay.
 M1#physics-u50-19-q1: Who argued nature may be "dappled"? | Nancy Cartwright | Einstein | Weinberg | Feynman | Plurality of laws.
@@ -725,6 +787,10 @@ T: Gauge symmetries | Local symmetries that are redundancies of description; onl
 SUM: Symmetries constrain laws, predict particles and give conservation laws.
 SUM: Symmetry breaking produces the structure we observe.
 SUM: Local gauge symmetry is a redundancy, not an observable transformation.
+EV: established | Symmetries constrain laws, predict particles and give conservation laws
+SRC: OpenStax, University Physics Volume 3, section 11.2 "Particle Conservation Laws" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-2-particle-conservation-laws
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Griffiths D.J., Introduction to Elementary Particles, 2nd edition, Wiley-VCH | secondary | 2008
 Q: What did Wigner call "unreasonable"? | The effectiveness of mathematics in describing the natural sciences.
 Q: How do symmetries predict particles? | Missing members of symmetry multiplets indicate particles yet to be found, like the Ω^{−}.
 M1#physics-u50-20-q1: CPT symmetry is: | Respected by all local Lorentz-invariant QFTs | Always violated | Only in gravity | A gauge symmetry | CPT theorem.
@@ -762,6 +828,9 @@ T: Model-dependent realism | Hawking and Mlodinow's proposal that we can only kn
 SUM: Idealisations simplify to reveal essentials.
 SUM: Reliable use of models requires knowing assumptions and validity limits.
 SUM: Forgetting a model's assumptions leads to applying it outside its domain, often with large errors.
+EV: established | Idealisations simplify to reveal essentials; reliable use requires knowing assumptions and validity limits
+SRC: OpenStax, College Physics 2e, section 1.1 "Physics: An Introduction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/1-1-physics-an-introduction
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
 Q: What is a Galilean idealisation? | A deliberate simplification later corrected by adding back neglected factors.
 Q: Why are nuclear models an example of multiple-models idealisation? | The liquid-drop and shell models make incompatible assumptions but each explains different phenomena.
 M1#physics-u50-21-q1: The thermodynamic limit means: | N → ∞ with density fixed | N = 1 | T → 0 | Zero volume | Needed for sharp transitions.
@@ -797,6 +866,9 @@ T: Theoretical virtues | Criteria like simplicity, unification and fruitfulness 
 SUM: Data can fit multiple theories, so evidence alone may not decide between rivals.
 SUM: Physicists use theoretical virtues and new evidence to choose, and some equivalences may be dualities.
 SUM: Underdetermination doesn't mean anything goes; rival theories still must fit all data.
+EV: established | Data can fit multiple theories; physicists use theoretical virtues and new evidence to choose
+SRC: Chalmers A.F., What Is This Thing Called Science?, 4th edition, Open University Press | secondary | 2013
+SRC: Kuhn T.S., The Structure of Scientific Revolutions, University of Chicago Press | secondary | 1962
 Q: What is the Duhem–Quine thesis? | Hypotheses are tested only together with auxiliary assumptions, so a failed test doesn't single out which is wrong.
 Q: What are theoretical virtues? | Criteria like simplicity, unification and fruitfulness used to choose among theories that fit the data.
 M1#physics-u50-22-q1: Quantum interpretations are an example of: | Possible permanent underdetermination | Transient only | Falsified theories | Measurement errors | Same predictions.
@@ -834,6 +906,10 @@ T: Undecidability | The property of questions, such as the 2D spectral gap probl
 SUM: Knowledge faces physical, logical and conceptual limits.
 SUM: Identifying limits sharpens understanding and guides future research.
 SUM: Limits on measurement or computation are not failures of science; they are discoveries about the world.
+EV: established | Knowledge faces physical, logical and conceptual limits
+SRC: OpenStax, College Physics 2e, section 34.7 "Some Questions We Know to Ask" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-7-some-questions-we-know-to-ask
+SRC: OpenStax, College Physics 2e, section 29.7 "Probability: The Heisenberg Uncertainty Principle" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/29-7-probability-the-heisenberg-uncertainty-principle
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What does Gödel's incompleteness theorem imply for physics? | Formal systems powerful enough for arithmetic have unprovable truths, suggesting possible limits to axiomatised physics.
 Q: Why can't we see beyond the cosmological horizon? | Light from there hasn't had time to reach us since the Big Bang (and with acceleration, some never will).
 M1#physics-u50-23-q1: The spectral gap problem was shown to be: | Undecidable | Easy | Solved for all systems | Irrelevant | Cubitt, Pérez-García, Wolf 2015.
