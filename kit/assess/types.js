@@ -280,6 +280,14 @@ export const COMMANDS = {
   suggest: "use what you know to give a sensible answer to something new", compare: "give similarities and differences, both sides at once",
   evaluate: "weigh up the evidence for and against, then judge", discuss: "set out different points of view, then conclude",
   calculate: "work out a value and show your working", predict: "say what will happen, with a reason", justify: "give evidence that supports your answer",
+  // the mathematics and science boards' own words (AQA, Edexcel, OCR); "Work out", "Show that" and "Write down" are
+  // read by their first word
+  work: "find the answer, showing your working", solve: "find the value or values that make it true, showing your working",
+  simplify: "write it in its simplest form", factorise: "write it as a product of factors, fully", expand: "multiply out the brackets",
+  show: "set out every step that leads to the given result", prove: "give a complete logical argument from what is known",
+  find: "work out the value or expression, showing your working", determine: "find the answer from the information given",
+  estimate: "give an approximate value from sensible rounding or a reasoned guess", deduce: "draw a conclusion from the information given",
+  sketch: "draw the shape and key features, not to scale", write: "give the answer with no working needed",
 };
 // the handler for a question's type ("sba" and "mcq" share the choice handler)
 export const handlerFor = (Q) => TYPES[Q.type === "sba" || Q.type === "mcq" ? "choice" : Q.type];
