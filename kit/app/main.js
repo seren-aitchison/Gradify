@@ -19,6 +19,8 @@ import { OFFER, captureOffer, offerToShow, storedOffer, dismissOffer, offerForAc
 import { learnerOf, saveLearner, syncMirror, needsSetup, applyPrefs, PRIOR } from "../data/profile.js";
 import { trackView } from "../core/analytics.js";
 import { captureFirstTouch, recordFirstTouch } from "../core/attribution.js";
+import { watchSavePrompt, recordSavePrompt } from "../core/save-prompt.js";
+import { takeHandoff } from "../data/handoff.js";
 captureFirstTouch();
 applyPrefs();
 import { currentSite, nameHtml, pathOf } from "../core/site.js";
@@ -704,6 +706,15 @@ async function renderNew(arg) {
   view.querySelector("[data-sample-top]")?.addEventListener("click", () => { $("#sample").click(); $("#upload").requestSubmit(); });
   // a quick note sent here to become flashcards (kit/notes/jot.js)
   { const d = takePackDraft(); if (d) { $("#text").value = d.text; $("#title").value = d.title; status.textContent = "Your note is ready. Press “Make my study pack”."; } }
+  // a file or notes chosen on a landing page (/pdf-to-flashcards/ …, kit/data/handoff.js): ready here, no second upload
+  takeHandoff().then(async (h) => {
+    if (!h) return;
+    if (h.file) await take(h.file);
+    else if (h.text) { $("#text").value = h.text; status.textContent = "Your notes are ready. Press “Make my study pack”."; }
+    if (h.title && !$("#title").value) $("#title").value = h.title;
+    if (h.file && $("#text").value.trim()) status.textContent += " Press “Make my study pack”.";
+    $("#go")?.scrollIntoView({ block: "center" });
+  }).catch(() => {});
   // working sent from a free calculator (/tools/…): #/new?title=…&text=… (assets/tools-plan.js, "turn this working into flashcards")
   { const q = new URLSearchParams(location.hash.split("?")[1] || ""), t = q.get("text"); if (t) { $("#text").value = t.slice(0, 4000); $("#title").value = (q.get("title") || "").slice(0, 120); status.textContent = "Your calculation is ready. Press “Make my study pack” to turn it into flashcards."; } }
   // pasted notes are kept as a draft (an accidental reload doesn't lose them), and the same notes made into a set before
@@ -826,6 +837,7 @@ async function renderDeck(id) {
     ${topics.map((t) => `<h3 class="topic-h">${esc(t)}</h3><div class="card-list">${cards.filter((c) => (c.topic || "Cards") === t).map(cardRow).join("")}</div>`).join("")}
   </section>`;
   wireSavePanel();
+  watchSavePrompt($("#save-panel"), "deck");   // counted once it's on screen (kit/core/save-prompt.js)
   wireSharePanel();
   wirePackShare(doc.title, cards);
   if (view.querySelector("#lib-panel")) loadCatalogue().then((catalogue) => wirePublishPanel({ view, store, cards, catalogue, toast, esc }));
@@ -2337,7 +2349,7 @@ async function start() {
   }
   // goals made on this device move into the account; retried on every signed-in visit until they're all there
   if (user) { try { const r = await cloud.moveGoals(local); if (r.moved) toast(`Moved ${r.moved} goal${r.moved === 1 ? "" : "s"} from this device into your account.`); } catch (e) { console.warn("Goals stay on this device for now", e?.message); } }
-  if (user) recordFirstTouch(cloud.db, user);
+  if (user) recordFirstTouch(cloud.db, user).then(() => recordSavePrompt(cloud.db, user));
   if (user) claimIfReferred(cloud, user).catch(() => {});   // a friend's invite link (kit/data/referrals.js)
   // the learner's record (pins, tabs, history, links, collections…) syncs with the account (kit/data/learner-state.js)
   if (user) attachAccount(cloud).catch(() => {});
