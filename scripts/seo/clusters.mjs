@@ -5,7 +5,7 @@
 // (kit/curriculum/coverage.js), so each page says to check the student's own specification.
 import { esc, SUBJECT_FIRST } from "./shell.mjs";
 import { actionCard } from "../../kit/core/action-card.js";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 
 const catalogue = JSON.parse(readFileSync(new URL("../../kit/api/v1/catalogue.json", import.meta.url), "utf8")).courses;
 const syllabus = (slug) => JSON.parse(readFileSync(new URL(`../../kit/api/v1/courses/${slug}.json`, import.meta.url), "utf8"));
@@ -13,7 +13,7 @@ const U = "2026-12-02";
 
 export const CLUSTERS = [
   {
-    slug: "quantitative-chemistry", course: "chemistry", subject: "Chemistry",
+    slug: "quantitative-chemistry", terms: ["concentration", "conservation-law"], course: "chemistry", subject: "Chemistry",
     title: "Quantitative Chemistry Revision: Moles, Yield and Questions", h1: "Quantitative chemistry revision",
     description: "Moles, Mr, concentration, reacting masses, yield and atom economy: free calculators, a worked example, common mistakes and practice questions.",
     answer: "Quantitative chemistry is the maths of chemistry: working out how much of a substance you have (moles), how much reacts and forms (reacting masses), how concentrated a solution is, and how efficient a reaction is (percentage yield and atom economy). Almost every calculation goes through moles: moles = mass ÷ Mr.",
@@ -41,7 +41,7 @@ export const CLUSTERS = [
     checklist: ["Calculate Mr from a formula, including brackets", "Convert between mass, moles and number of particles", "Balance an equation and use its mole ratio", "Find the limiting reactant", "Calculate concentration in mol/dm³ and g/dm³", "Calculate percentage yield and atom economy, and explain why yields fall short"],
   },
   {
-    slug: "genetic-crosses", course: "biology", subject: "Biology",
+    slug: "genetic-crosses", terms: [], course: "biology", subject: "Biology",
     title: "Genetic Crosses and Inheritance: Punnett Squares Explained", h1: "Genetic crosses and inheritance",
     description: "Alleles, Punnett squares, 3 : 1 and 9 : 3 : 3 : 1 ratios, codominance and sex linkage: free calculators, worked examples and practice questions.",
     answer: "A genetic cross predicts the offspring of two parents. Write each parent's gametes, combine them in a Punnett square, then count the genotypes and phenotypes. Two heterozygous parents (Aa × Aa) give a 3 : 1 ratio of dominant to recessive phenotypes; a dihybrid cross of two double heterozygotes (AaBb × AaBb) gives 9 : 3 : 3 : 1.",
@@ -68,7 +68,7 @@ export const CLUSTERS = [
     checklist: ["Define gene, allele, genotype and phenotype", "Draw a Punnett square for a monohybrid cross", "Give ratios as probabilities and percentages", "Explain codominance with blood groups", "Work out an X-linked cross", "Use a chi-squared test to compare observed and expected results"],
   },
   {
-    slug: "ecology-sampling", course: "ecology", subject: "Ecology",
+    slug: "ecology-sampling", terms: ["biodiversity", "population", "random-sampling", "stratified-sampling", "species-richness"], course: "ecology", subject: "Ecology",
     title: "Ecology Sampling and Biodiversity: Methods and Calculations", h1: "Ecology sampling and biodiversity calculations",
     description: "Quadrats, transects, mark-release-recapture and Simpson's diversity index: free calculators, a worked example and practice questions.",
     answer: "Ecologists can't count every organism, so they sample: quadrats placed at random coordinates to estimate how many plants live in an area, transects to see how a distribution changes along a gradient, and mark-release-recapture to estimate the size of a population of animals. Diversity indices such as Simpson's combine how many species there are with how evenly individuals are spread between them.",
@@ -92,7 +92,7 @@ export const CLUSTERS = [
     checklist: ["Describe random sampling with quadrats", "Estimate a population from quadrat counts", "Choose between quadrats and a transect", "Estimate population size by mark-release-recapture and state its assumptions", "Calculate Simpson's diversity index and explain what it shows"],
   },
   {
-    slug: "physics-calculations", course: "physics", subject: "Physics",
+    slug: "physics-calculations", terms: ["velocity", "acceleration", "kinetic-energy", "power"], course: "physics", subject: "Physics",
     title: "Physics Calculations: Speed, Ohm's Law and Power Practice", h1: "Physics calculations: motion and electricity",
     description: "Speed, acceleration, V = IR, charge, power, energy and resistance in circuits: free calculators, worked examples and practice questions.",
     answer: "Most motion and electricity questions use a handful of equations: speed = distance ÷ time, acceleration = change in velocity ÷ time, V = IR, Q = It, P = VI and E = Pt. The marks are usually lost on units, not the physics: convert km to m, minutes to seconds and mA to A before you substitute.",
@@ -117,7 +117,7 @@ export const CLUSTERS = [
     checklist: ["Recall and rearrange speed, acceleration, V = IR, Q = It, P = VI and E = Pt", "Convert units before substituting", "Work out total resistance in series and parallel", "Explain why parallel resistance is less than either branch", "Give answers with units and sensible significant figures"],
   },
   {
-    slug: "chemical-bonding", course: "chemistry", subject: "Chemistry",
+    slug: "chemical-bonding", terms: ["covalent-bond", "electronegativity", "giant-covalent-structure", "hydrogen-bond", "polarisation"], course: "chemistry", subject: "Chemistry",
     title: "Chemical Bonding: Ionic, Covalent and Metallic Explained", h1: "Chemical bonding: ionic, covalent and metallic",
     description: "Ionic, covalent and metallic bonding, giant and simple structures, and why their properties differ: key ideas, common mistakes and practice questions.",
     answer: "Atoms bond to reach more stable arrangements of electrons. In ionic bonding a metal transfers electrons to a non-metal, making oppositely charged ions held together by strong electrostatic forces in a giant lattice. In covalent bonding non-metal atoms share pairs of electrons. In metallic bonding positive metal ions sit in a sea of delocalised electrons. The type of bonding and structure explains melting points, conductivity and hardness.",
@@ -143,7 +143,7 @@ export const CLUSTERS = [
     checklist: ["Describe ionic, covalent and metallic bonding", "Work out ionic formulae from the charges on the ions", "Explain the properties of giant ionic, simple molecular, giant covalent and metallic substances", "Compare diamond and graphite", "Explain polar bonds and hydrogen bonding (A level)"],
   },
   {
-    slug: "cell-biology", course: "biology", subject: "Biology",
+    slug: "cell-biology", terms: ["tissue", "diffusion", "osmosis", "active-transport", "magnification", "plasmid", "stem-cell", "nucleus"], course: "biology", subject: "Biology",
     title: "Cell Biology: Structure, Transport and Revision Questions", h1: "Cell biology: structure and transport",
     description: "Animal, plant and bacterial cells, organelles, microscopy and magnification, diffusion, osmosis and active transport: key ideas and practice questions.",
     answer: "All living things are made of cells. Animal and plant cells are eukaryotic, with their DNA inside a nucleus; bacteria are prokaryotic, with no nucleus and their DNA loose in the cytoplasm. Cells exchange substances by diffusion, osmosis and active transport, and microscopes with the magnification formula let you work out how big they really are.",
@@ -170,7 +170,7 @@ export const CLUSTERS = [
     checklist: ["Label animal, plant and bacterial cells and give each part's function", "Compare eukaryotic and prokaryotic cells", "Use magnification = image ÷ actual, converting units", "Define diffusion, osmosis and active transport and give an example of each", "Explain the osmosis practical and calculate percentage change in mass"],
   },
   {
-    slug: "algebra", course: "maths", subject: "Maths",
+    slug: "algebra", terms: ["expression", "identity", "coefficient"], course: "maths", subject: "Maths",
     title: "Algebra Revision: Equations, Expressions and Worked Examples", h1: "Algebra revision: expressions and equations",
     description: "Expanding, factorising, linear, simultaneous and quadratic equations, rearranging formulae and inequalities: worked examples and practice questions.",
     answer: "Algebra uses letters for numbers so you can describe patterns and solve problems. Most questions come down to a few skills: expanding and factorising expressions, solving equations (linear, simultaneous and quadratic) by doing the same to both sides, rearranging formulae, and solving inequalities. Check every answer by substituting it back in.",
@@ -198,7 +198,7 @@ export const CLUSTERS = [
     checklist: ["Expand single and double brackets", "Factorise, including quadratics and the difference of two squares", "Solve linear and quadratic equations", "Solve simultaneous equations by elimination and substitution", "Rearrange formulae", "Solve linear inequalities", "Find the nth term of a linear sequence"],
   },
   {
-    slug: "organic-chemistry", course: "chemistry", subject: "Chemistry",
+    slug: "organic-chemistry", terms: ["cracking", "substitution", "elimination"], course: "chemistry", subject: "Chemistry",
     title: "Organic Chemistry Revision: Functional Groups and Reactions", h1: "Organic chemistry: functional groups and reactions",
     description: "Alkanes, alkenes, alcohols, carboxylic acids and esters, naming, isomers and the key reactions and mechanisms, with common mistakes and practice questions.",
     answer: "Organic chemistry is the chemistry of carbon compounds. They're grouped into homologous series by their functional group, the group of atoms that decides how they react: alkanes (single C–C bonds, saturated), alkenes (a C=C double bond, unsaturated), alcohols (–OH), carboxylic acids (–COOH) and esters. Know the functional groups and their typical reactions, and most questions follow.",
@@ -250,22 +250,31 @@ function clusterPage(c) {
     ${actionCard({ kicker: "Remember them", title: `Turn these ${c.questions.length} questions into flashcards`, why: "Gradify makes them into a study pack and brings each one back just before you'd forget it. Free, no account needed.", art: false, cls: "compact", actions: [{ label: "Make my flashcards", icon: "upload", href: notesHref, attrs: 'data-cta="cluster-cards"' }, { label: "Plan my revision", icon: "calendar", href: "/tools/revision-timetable-generator/", soft: true, attrs: 'data-cta="cluster-plan"' }] })}
     <h2>Learn it properly: free ${esc(course.name)} lessons</h2><ul class="cards">${lessons.map((l) => `<li><a href="${course.page}#/lesson/${l.id}" data-cta="cluster-lesson">${esc(l.title)}</a><span>${esc(l.unit.title)}</span></li>`).join("")}</ul>
     <p>Flashcards and a quiz for each unit: ${unitPages.map((u) => { const unit = syl.units.find((x) => x.id === u); return `<a href="/topics/${c.course}/${u}/">${esc(unit.title)}</a>`; }).join(", ")}.</p>
+    ${(() => { const t = (c.terms || []).filter(indexedTerm); return t.length ? `<h2>Key terms explained</h2><ul class="cards">${t.map((k) => `<li><a href="/terms/${k}/" data-cta="cluster-term">${esc(termName(k))}</a><span>meaning, examples and common mistakes</span></li>`).join("")}</ul>` : ""; })()}
     <h2>Revision checklist</h2><p>Can you…</p><ul class="cluster-check">${c.checklist.map((x) => `<li>${esc(x)}?</li>`).join("")}</ul>
-    <h2>More revision topics</h2><ul class="cards">${PUBLISHED().filter((x) => x !== c && x.subject === c.subject).concat(PUBLISHED().filter((x) => x !== c && x.subject !== c.subject)).slice(0, 6).map((x) => `<li><a href="/revision/${x.slug}/">${esc(x.h1)}</a></li>`).join("")}</ul>`,
+    <h2>More topic revision hubs</h2><ul class="cards">${PUBLISHED().filter((x) => x !== c && x.subject === c.subject).concat(PUBLISHED().filter((x) => x !== c && x.subject !== c.subject)).slice(0, 6).map((x) => `<li><a href="/revision/${x.slug}/">${esc(x.h1)}</a></li>`).join("")}</ul>`,
   };
 }
 
 function clusterIndex() {
   return {
-    path: "revision/index.html", title: "Revision Topics: Calculators, Questions and Lessons", description: "Free revision topics for GCSE and A level: each brings together calculators, key formulae, worked examples, common mistakes and practice questions with answers.", updated: U, ogType: "website",
+    path: "revision/index.html", title: "GCSE and A Level Topic Revision: Practice and Calculators", description: "Topic revision hubs for GCSE and A level: calculators, key formulae, worked examples, common mistakes and practice questions with answers, topic by topic.", updated: U, ogType: "website",
     crumbs: [["Subjects", "subjects/"], ["Revision hubs", "revision/"]],
-    body: `<h1>Revision topics</h1><p class="answer">Each topic brings everything together in one place: free calculators that show the working, the key ideas and formulae, a worked example, the mistakes that cost marks, practice questions with answers, and the lessons that teach it. Turn any question set into flashcards in one tap.</p>
+    body: `<h1>Topic revision hubs</h1><p class="answer">Each hub brings everything together in one place: free calculators that show the working, the key ideas and formulae, a worked example, the mistakes that cost marks, practice questions with answers, and the lessons that teach it. Turn any question set into flashcards in one tap.</p>
     ${SUBJECT_FIRST}
     <ul class="cards">${PUBLISHED().map((c) => `<li><a href="/revision/${c.slug}/">${esc(c.h1)}</a><span>${esc(c.subject)} · ${c.tools.length} calculators · ${c.questions.length} practice questions</span></li>`).join("")}</ul>
     <p>Looking for something else? Browse <a href="/subjects/">every subject</a>, the <a href="/tools/">free study tools</a> or <a href="/exam-prep/">exam preparation</a>.</p>`,
   };
 }
 
+// a key term page links in only when it's built and indexable (its depth lives in scripts/seo/term-extras.mjs)
+function indexedTerm(slug) {
+  const f = new URL(`../../terms/${slug}/index.html`, import.meta.url);
+  return existsSync(f) && !/<meta name="robots" content="noindex/.test(readFileSync(f, "utf8"));
+}
+const termName = (slug) => slug.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
+/** the revision hubs a key term belongs to (for the link back from the term's page) */
+export const clustersOfTerm = (slug) => PUBLISHED().filter((c) => (c.terms || []).includes(slug));
 export const clusterOfTool = (slug) => PUBLISHED().find((c) => c.tools.some(([t]) => t === slug)) || null;
 // registry fields each cluster carries (defaults): status "published" (only these are built and linked), level, reviewed
 for (const c of CLUSTERS) { c.status ||= "published"; c.level ||= "GCSE and A level"; c.reviewed ||= U; }

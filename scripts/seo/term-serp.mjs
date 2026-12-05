@@ -44,4 +44,8 @@ export const TERM_SERP = {
     desc: "Scope of practice is the range of tasks a professional can carry out with the right training and competence, in nursing, pharmacy and dentistry." },
   "turning-point": { title: "Turning Point Meaning: in History and on a Graph",
     desc: "A turning point is a moment after which change shifts decisively; on a graph, the point where a curve changes direction. History and maths examples." },
+  velocity: { title: "Velocity Meaning: Speed vs Velocity, Formula and Examples", first: "GCSE Core",
+    desc: "Velocity is speed in a given direction, the rate of change of displacement, in m/s. Speed vs velocity, the formula, and velocity-time graphs explained." },
+  acceleration: { title: "Acceleration Meaning: Formula, Units and Examples", first: "GCSE Core",
+    desc: "Acceleration is the rate of change of velocity: a = (v − u) ÷ t, in m/s². Worked examples, deceleration, and acceleration on velocity-time graphs." },
 };
