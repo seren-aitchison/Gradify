@@ -7,7 +7,8 @@ import { actionCard } from "../../kit/core/action-card.js";
 // The course pages themselves are an app (hash routes); these are static HTML that search engines and AI crawlers read
 // without JavaScript, each linking into the live lesson.
 import { readFile } from "node:fs/promises";
-import { esc, related, toc, faq, fitDesc } from "./shell.mjs";
+import { specsFor } from "../../kit/specs/index.js";
+import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
 import { TERM_SERP } from "./term-serp.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
@@ -111,7 +112,7 @@ function unitPage(c, u) {
   return {
     path: `topics/${c.slug}/${u.id}/index.html`, title, description, noindex: thin,
     // freshness from the content itself: the newest date a source in this unit was checked (no date if none has one)
-    ...(() => { const d = u.lessons.flatMap((l) => l.srcDates).filter((x) => x <= "2026-11-23").sort().at(-1); return d ? { updated: d, updatedLabel: "Sources last checked" } : {}; })(), crumbs: [["Topics", "topics/"], [c.name, `topics/${c.slug}/`], [u.title, `topics/${c.slug}/${u.id}/`]],
+    ...(() => { const d = u.lessons.flatMap((l) => l.srcDates).filter((x) => x <= "2026-11-23").sort().at(-1); return d ? { updated: d, updatedLabel: "Sources last checked" } : {}; })(), crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], [u.title, `topics/${c.slug}/${u.id}/`]],
     head: `<script type="application/json" id="topic-data">${jsonLd(data)}</script>`,
     schema: [{ "@type": "Course", name: `${c.name}: ${u.title}`, description, url: `https://getgradify.com${c.page}#/learn/${u.id}`, provider: { "@id": "https://getgradify.com/#org" }, isAccessibleForFree: true, inLanguage: "en-GB", hasCourseInstance: { "@type": "CourseInstance", courseMode: "online", courseWorkload: `PT${Math.max(1, Math.round(u.lessons.length * 0.25))}H` }, offers: { "@type": "Offer", price: "0", priceCurrency: "GBP", category: "Free" } },
       ...(terms.length ? [{ "@type": "DefinedTermSet", name: `${u.title} key terms`, hasDefinedTerm: terms.map(([t, d]) => ({ "@type": "DefinedTerm", name: plain(t), description: plain(d) })) }] : []),
@@ -166,17 +167,36 @@ function courseHubDesc(c, lessons) {
   const d = `Free ${c.name} revision notes${q ? ` for ${q}` : who ? ` for ${who}` : ""}: ${plural(c.units.length, c.unitWord.toLowerCase())} and ${plural(lessons, "lesson")}, each with flashcards, practice questions and a mind map.`;
   return d.length <= 155 ? d : `Free ${c.name} revision notes: ${plural(c.units.length, c.unitWord.toLowerCase())} and ${plural(lessons, "lesson")}, each with flashcards, practice questions and a mind map.`;
 }
+// A subject's front door (audit: "one front door per subject"): its hub links to everything Gradify has for it, so the
+// question, trap, revision, plan and library hubs are sections of one subject page rather than rival starting points.
+export function frontDoor(c) {
+  const clusters = CLUSTERS.filter((x) => x.course === c.slug);
+  const specs = specsFor(c.slug);
+  const items = [
+    [c.page, `The ${c.name} course`, `${plural(c.units.reduce((n, u) => n + u.lessons.length, 0), "lesson")} with flashcards and progress`],
+    ...specs.map((sp) => [`/explore.html#/spec/${encodeURIComponent(sp.id)}`, `${sp.title} specification`, "every point, matched to its lessons"]),
+    ["/exam-boards/", "Exam boards and qualifications", "how closely the course matches yours"],
+    ...(c.hasQ ? [[`/questions/${c.slug}/`, "Practice questions", "with answers, by topic"]] : []),
+    ...(c.hasTraps ? [[`/exam-traps/${c.slug}/`, "Exam traps", "the mistakes that cost marks"]] : []),
+    ...clusters.map((x) => [`/revision/${x.slug}/`, x.h1.replace(/:.*$/, ""), "revision hub: calculators and questions"]),
+    ...(c.paths.length ? [["#study-plans", "Study plans", plural(c.paths.length, "week-by-week plan")]] : []),
+    ["/library/", "Student library", "flashcard sets shared by students"],
+  ];
+  return `<nav class="front-door" aria-labelledby="everything-${c.slug}"><h2 id="everything-${c.slug}">Everything for ${esc(c.name)}</h2><ul class="cards">${items.map(([u, n, d]) => `<li><a href="${u}">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul></nav>`;
+}
+
 function coursePage(c) {
   const lessons = c.units.reduce((s, u) => s + u.lessons.length, 0);
   return {
     path: `topics/${c.slug}/index.html`, title: courseHubTitle(c), description: courseHubDesc(c, lessons),
-    crumbs: [["Topics", "topics/"], [c.name, `topics/${c.slug}/`]], ogType: "website",
+    crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`]], ogType: "website",
     schema: [{ "@type": "Course", name: c.name, description: `Free ${c.name} course on ${c.site}`, url: `https://getgradify.com${c.page}`, provider: { "@id": "https://getgradify.com/#org" }, isAccessibleForFree: true, hasCourseInstance: { "@type": "CourseInstance", courseMode: "online" }, offers: { "@type": "Offer", price: "0", priceCurrency: "GBP", category: "Free" } }],
     body: `<h1>${esc(c.name)} revision notes by topic</h1><p class="answer">${plural(lessons, "free lesson")} in ${plural(c.units.length, c.unitWord.toLowerCase())}, each with flashcards, practice questions and mind maps. Pick a topic to see its lessons, key terms and sample flashcards.</p>
     <p><a class="btn btn-primary lg" href="${c.page}"><span>Open the ${esc(c.name)} course</span></a></p>
+    ${frontDoor(c)}
     ${starterKit(familyOf(c.slug), c.name)}
     <h2>Topics</h2><ul class="cards">${c.units.map((u) => `<li><a href="/topics/${c.slug}/${u.id}/">${esc(u.title)}</a><span>${esc(c.unitWord)} ${u.n} · ${plural(u.lessons.length, "lesson")}</span></li>`).join("")}</ul>
-    ${c.paths.length ? `<h2>Study plans</h2><ul class="cards">${c.paths.map((p) => `<li><a href="/study-plan/${c.slug}-${p.id}/">${esc(p.name)}</a><span>${esc(p.sub || "")}</span></li>`).join("")}</ul>` : ""}
+    ${c.paths.length ? `<h2 id="study-plans">Study plans</h2><ul class="cards">${c.paths.map((p) => `<li><a href="/study-plan/${c.slug}-${p.id}/">${esc(p.name)}</a><span>${esc(p.sub || "")}</span></li>`).join("")}</ul>` : ""}
     ${subjectExtras(c)}
     ${stagesBlock()}`,
   };
@@ -276,7 +296,7 @@ function planPage(c, p) {
     ...(alone ? [`${alone} Study Plan: ${weeks}-Week Revision Timetable`, `${alone} Study Plan (${weeks} Weeks)`, `${alone} Study Plan`] : []), named.length <= 60 ? named : `${named.slice(0, 57).replace(/\s+\S*$/, "")}…`]);
   const description = `A free ${weeks}-week ${p.name} study plan: ${plural(total, "lesson")} across ${plural(units.length, "topic")} in order, with flashcards and practice questions, and revision tips for ${c.name}.`;
   return {
-    path: `study-plan/${c.slug}-${p.id}/index.html`, title, description, noindex: thin, updated: "2026-11-23", crumbs: [["Study plans", "study-plan/"], [p.name, `study-plan/${c.slug}-${p.id}/`]],
+    path: `study-plan/${c.slug}-${p.id}/index.html`, title, description, noindex: thin, updated: "2026-11-23", crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], [p.name, `study-plan/${c.slug}-${p.id}/`]],
     schema: [{ "@type": "Course", name: p.name, description: p.sub || description, url: `https://getgradify.com${c.page}#/paths`, provider: { "@id": "https://getgradify.com/#org" }, isAccessibleForFree: true, hasCourseInstance: { "@type": "CourseInstance", courseMode: "online", courseWorkload: `P${weeks}W` }, offers: { "@type": "Offer", price: "0", priceCurrency: "GBP", category: "Free" } }],
     body: `<h1>${esc(p.name)} study plan</h1>
     <p class="answer">${esc(p.sub || `A path through ${c.name}.`)} At four lessons a study day, five days a week, the ${plural(total, "lesson")} in this plan take about ${plural(weeks, "week")}, with flashcards and practice questions in every lesson.</p>
@@ -435,7 +455,7 @@ function questionsPage(c) {
   return {
     path: `questions/${c.slug}/index.html`, title: firstFit([`${c.name} Practice Questions with Answers: Free Quiz`, `${c.name} Practice Questions with Answers · Gradify`, `${c.name} Practice Questions with Answers`]), ogType: "website",
     description: ((q) => [`${items.length} free ${c.name} practice questions with answers and explanations${q ? ` for ${q}` : ""}, from recall to stretch, grouped by topic.`, `${items.length} free ${c.name} practice questions with answers and explanations, from recall to stretch, grouped by topic.`].find((d) => d.length <= 155))(qualPhrase(c.slug, c.name)),
-    crumbs: [["Practice questions", "questions/"], [c.name, `questions/${c.slug}/`]],
+    crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], ["Practice questions", `questions/${c.slug}/`]],
     schema: [{ "@type": "Quiz", name: `${c.name} practice questions`, about: c.name, hasPart: items.slice(0, 60).map((m) => ({ "@type": "Question", eduQuestionType: "Multiple choice", text: plain(m.q), acceptedAnswer: { "@type": "Answer", text: plain(m.right) } })) }],
     body: `<h1>${esc(c.name)} practice questions with answers</h1><p class="answer">${items.length} questions from Gradify's free ${esc(c.name)} course, with the answer and why behind each reveal. Answer before you open it: that's what makes it stick.</p>
     ${courseCta(c, "questions")}
@@ -448,7 +468,7 @@ function trapsPage(c) {
   return {
     path: `exam-traps/${c.slug}/index.html`, title: firstFit([`Common ${c.name} Exam Mistakes and How to Avoid Them`, `Common ${c.name} Exam Mistakes and Traps · Gradify`, `Common ${c.name} Exam Mistakes`]), ogType: "website",
     description: `The ${items.length} most common ${c.name} mistakes, topic by topic, from Gradify's course notes: what students get wrong and the right idea instead.`,
-    crumbs: [["Exam traps", "exam-traps/"], [c.name, `exam-traps/${c.slug}/`]],
+    crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], ["Exam traps", `exam-traps/${c.slug}/`]],
     body: `<h1>${esc(c.name)}: common exam mistakes</h1><p class="answer">These are the mistakes our ${esc(c.name)} lessons warn about most, grouped by topic. Read each trap, then cover it and explain the right idea from memory.</p>
     ${courseCta(c, "traps")}
     ${[...byUnit.entries()].map(([u, list]) => `<h2>${esc(u.title)}</h2><ul class="pits">${list.map((t) => `<li>${inline(t.x)} <small><a href="${c.page}#/lesson/${t.l.id}">From “${esc(t.l.title)}”</a></small></li>`).join("")}</ul>`).join("")}
@@ -480,14 +500,14 @@ export async function programmaticPages() {
   // drop plan links to plans that weren't made (a path with no lessons)
   const made = new Set(pages.map((p) => p.path.replace(/index\.html$/, "")));
   for (const pg of pages) pg.body = pg.body.replace(/<li><a href="\/(study-plan\/[^"]+)">[\s\S]*?<\/li>/g, (m, h) => (made.has(h) ? m : ""));
-  const hub = (folder, name, has, line) => ({ path: `${folder}/index.html`, ogType: "website", crumbs: [[name, `${folder}/`]], title: { questions: "Free Practice Questions With Answers, by Subject", "exam-traps": "Common Exam Mistakes by Subject and How to Avoid Them" }[folder] || `${name}: Free, by Subject · Gradify`,
+  const hub = (folder, name, has, line) => ({ path: `${folder}/index.html`, ogType: "website", crumbs: [["Subjects", "subjects/"], [name, `${folder}/`]], title: { questions: "Free Practice Questions With Answers, by Subject", "exam-traps": "Common Exam Mistakes by Subject and How to Avoid Them" }[folder] || `${name}: Free, by Subject · Gradify`,
     description: `Free ${name.toLowerCase()} for ${all.filter(has).length} subjects, from GCSE and A level to university, taken from Gradify's course notes.`,
-    body: `<h1>${name}</h1><p class="lead">${line}</p><ul class="cards">${all.filter(has).map((c) => `<li><a href="/${folder}/${c.slug}/">${esc(c.name)}</a><span>${esc(c.site)}</span></li>`).join("")}</ul>` });
+    body: `<h1>${name}</h1><p class="lead">${line}</p>${SUBJECT_FIRST}<ul class="cards">${all.filter(has).map((c) => `<li><a href="/${folder}/${c.slug}/">${esc(c.name)}</a><span>${esc(c.site)}</span></li>`).join("")}</ul>` });
   pages.push(hub("questions", "Practice questions", (c) => c.hasQ, "Practice questions with answers and explanations, from foundation recall to stretch. Answer first, then reveal."));
   pages.push(hub("exam-traps", "Exam traps", (c) => c.hasTraps, "The mistakes that cost marks, topic by topic, with the right idea instead."));
-  pages.push({ path: "topics/index.html", title: "Free Revision Topics in 30+ Subjects: Notes and Flashcards · Gradify", description: `Free revision topics from GCSE to university: ${plural(all.reduce((s, c) => s + c.units.length, 0), "topic")} across ${all.length} subjects, each with lessons, key terms and sample flashcards.`, crumbs: [["Topics", "topics/"]], ogType: "website",
-    body: `<h1>Revision topics</h1><p class="lead">Every topic in Gradify's free courses, with its lessons, key terms and sample flashcards.</p><ul class="cards">${all.map((c) => `<li><a href="/topics/${c.slug}/">${esc(c.name)}</a><span>${plural(c.units.length, c.unitWord.toLowerCase())} · ${esc(c.site)}</span></li>`).join("")}</ul>` });
-  pages.push({ path: "study-plan/index.html", title: "Free Study Plans: GCSE, A Level and University Revision Timetables · Gradify", description: "Free week-by-week study plans for GCSE, A level, university and professional courses, built from Gradify's lessons, with revision tips for each subject.", crumbs: [["Study plans", "study-plan/"]], ogType: "website",
-    body: `<h1>Study plans</h1><p class="lead">Week-by-week plans through Gradify's free courses. Choose your subject and level.</p><nav class="chips no-print" aria-label="Jump to a subject">${all.filter((c) => c.paths.some((p) => made.has(`study-plan/${c.slug}-${p.id}/`))).map((c) => `<a class="chip" href="#plans-${c.slug}">${esc(c.name)}</a>`).join("")}</nav>${all.filter((c) => c.paths.some((p) => made.has(`study-plan/${c.slug}-${p.id}/`))).map((c) => `<h2 id="plans-${c.slug}">${esc(c.name)}</h2><ul class="cards">${c.paths.filter((p) => made.has(`study-plan/${c.slug}-${p.id}/`)).map((p) => `<li><a href="/study-plan/${c.slug}-${p.id}/">${esc(p.name)}</a><span>${esc(p.sub || "")}</span></li>`).join("")}</ul>`).join("")}` });
+  pages.push({ path: "topics/index.html", title: "Free Revision Topics in 30+ Subjects: Notes and Flashcards · Gradify", description: `Free revision topics from GCSE to university: ${plural(all.reduce((s, c) => s + c.units.length, 0), "topic")} across ${all.length} subjects, each with lessons, key terms and sample flashcards.`, crumbs: [["Subjects", "subjects/"], ["Topics", "topics/"]], ogType: "website",
+    body: `<h1>Revision topics</h1><p class="lead">Every topic in Gradify's free courses, with its lessons, key terms and sample flashcards.</p>${SUBJECT_FIRST}<ul class="cards">${all.map((c) => `<li><a href="/topics/${c.slug}/">${esc(c.name)}</a><span>${plural(c.units.length, c.unitWord.toLowerCase())} · ${esc(c.site)}</span></li>`).join("")}</ul>` });
+  pages.push({ path: "study-plan/index.html", title: "Free Study Plans: GCSE, A Level and University Revision Timetables · Gradify", description: "Free week-by-week study plans for GCSE, A level, university and professional courses, built from Gradify's lessons, with revision tips for each subject.", crumbs: [["Subjects", "subjects/"], ["Study plans", "study-plan/"]], ogType: "website",
+    body: `<h1>Study plans</h1><p class="lead">Week-by-week plans through Gradify's free courses. Choose your subject and level.</p>${SUBJECT_FIRST}<nav class="chips no-print" aria-label="Jump to a subject">${all.filter((c) => c.paths.some((p) => made.has(`study-plan/${c.slug}-${p.id}/`))).map((c) => `<a class="chip" href="#plans-${c.slug}">${esc(c.name)}</a>`).join("")}</nav>${all.filter((c) => c.paths.some((p) => made.has(`study-plan/${c.slug}-${p.id}/`))).map((c) => `<h2 id="plans-${c.slug}">${esc(c.name)}</h2><ul class="cards">${c.paths.filter((p) => made.has(`study-plan/${c.slug}-${p.id}/`)).map((p) => `<li><a href="/study-plan/${c.slug}-${p.id}/">${esc(p.name)}</a><span>${esc(p.sub || "")}</span></li>`).join("")}</ul>`).join("")}` });
   return pages;
 }
