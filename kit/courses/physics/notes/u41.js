@@ -33,6 +33,9 @@ T: Helmholtz's theorem | A vector field decaying at infinity is fixed by its div
 SUM: Fields are classified by how they transform, which keeps equations consistent in any frame.
 SUM: Gradient, divergence and curl map between scalar and vector fields.
 SUM: The magnetic field is a pseudovector and does not flip under a mirror reflection like velocity does.
+EV: established | Fields are classified by how they transform, which keeps equations consistent in any frame.
+SRC: Landau L.D. and Lifshitz E.M., The Classical Theory of Fields, 4th edition, Butterworth-Heinemann | secondary | 1975
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: Give an example of a tensor field. | Stress in a material, the metric of spacetime, or the electromagnetic field tensor.
 Q: What does Helmholtz's theorem state? | A well-behaved vector field is determined by its divergence and curl.
 M1#physics-u41-01-q1: Which is a scalar field? | Air pressure | Wind velocity | Magnetic field | Stress | One number per point.
@@ -72,6 +75,9 @@ T: Constraint | An equation such as Gauss's law that initial data must satisfy, 
 SUM: Field equations connect fields to their sources.
 SUM: Linear field equations allow superposition, while nonlinear ones allow fields to act as their own sources.
 SUM: Gauss's law is a constraint, not an evolution equation.
+EV: established | Field equations connect fields to their sources.
+SRC: Landau L.D. and Lifshitz E.M., The Classical Theory of Fields, 4th edition, Butterworth-Heinemann | secondary | 1975
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: What makes Einstein's equations nonlinear? | Gravitational field energy itself gravitates; the metric appears in products in the curvature.
 Q: What does the d'Alembertian □ represent? | The relativistic wave operator (1/c^{2})∂_{t}^{2} − ∇^{2}.
 M1#physics-u41-02-q1: The Klein–Gordon dispersion relation corresponds to: | E^{2} = p^{2}c^{2} + m^{2}c^{4} | E = pc only | E = p^{2}/2m | E = mc^{2} only | Relativistic energy.
@@ -110,6 +116,10 @@ T: Mexican hat | The φ^{4} potential with m^{2} < 0, giving symmetry breaking a
 SUM: A Lagrangian density encodes a field theory; vary the action to get field equations.
 SUM: Lorentz invariance requires ℒ to be a scalar.
 SUM: ℒ is a density, and the Lagrangian is its integral over space.
+EV: established | A Lagrangian density encodes a field theory; vary the action to get field equations.
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Landau L.D. and Lifshitz E.M., The Classical Theory of Fields, 4th edition, Butterworth-Heinemann | secondary | 1975
 Q: What is the Lagrangian density of a vibrating string? | ½μ(∂y/∂t)^{2} − ½T(∂y/∂x)^{2}.
 Q: Why must ℒ be a Lorentz scalar? | So the action and hence the field equations are the same in all inertial frames.
 M1#physics-u41-03-q1: The φ^{4} theory with negative m^{2} shows: | Spontaneous symmetry breaking | No vacuum | Free particles only | Gauge fields | Double-well potential.
@@ -149,6 +159,9 @@ T: Functional derivative | δH/δφ(x), how H changes when φ is varied at one p
 SUM: Fields become canonical variables at every point, and ℋ gives energy density.
 SUM: Field Poisson brackets lead to quantisation via [φ̂(x), π̂(y)] = iħδ^{3}(x − y).
 SUM: In gauge theories not every field component has a conjugate momentum, so constraints must be handled carefully.
+EV: established | Fields become canonical variables at every point, and ℋ gives energy density.
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
 Q: What is the conjugate momentum density of a scalar field? | π = ∂ℒ/∂φ̇ = φ̇ for a standard kinetic term.
 Q: What does canonical quantisation impose on fields? | [φ(x), π(y)] = iħδ^{3}(x − y).
 M1#physics-u41-04-q1: The scalar-field Hamiltonian density includes: | ½π^{2} + ½(∇φ)^{2} + V | ½π^{2} − V | Only V | π^{2}φ^{2} | Kinetic, gradient and potential.
@@ -185,6 +198,9 @@ T: Topological defects | Domain walls, vortices and monopoles that form when sym
 SUM: Symmetries constrain theories, and how they are broken explains much of the structure of matter.
 SUM: Local (gauge) symmetries require gauge fields.
 SUM: A spontaneously broken symmetry is still a symmetry of the laws; only the ground state isn't symmetric.
+EV: established | Symmetries constrain theories, and how they are broken explains much of the structure of matter.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Zee A., Quantum Field Theory in a Nutshell, 2nd edition, Princeton University Press | secondary | 2010
 Q: What does Goldstone's theorem predict? | A massless boson for each spontaneously broken continuous global symmetry generator.
 Q: Give an example of explicit symmetry breaking. | Small quark masses breaking chiral symmetry, making pions light but not massless.
 M1#physics-u41-05-q1: A φ → −φ symmetry is: | Discrete Z_{2} | Continuous U(1) | Gauge | Conformal | Two-element group.
@@ -223,6 +239,9 @@ T: Anomalies | Quantum effects that break classical Noether conservation, as for
 SUM: Each continuous symmetry yields a locally conserved current, and integrating gives a conserved charge.
 SUM: Spacetime translations give the energy–momentum tensor.
 SUM: Conservation is local: charges flow continuously and cannot teleport.
+EV: established | Each continuous symmetry yields a locally conserved current, and integrating gives a conserved charge.
+SRC: Peskin M.E. and Schroeder D.V., An Introduction to Quantum Field Theory, Addison-Wesley | secondary | 1995
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: What is the Noether current for the Dirac field's U(1) symmetry? | ψ̄γ^{μ}ψ, the probability (or charge) current.
 Q: What equation expresses local conservation? | ∂ρ/∂t + ∇·j = 0, or ∂_{μ}j^{μ} = 0.
 M1#physics-u41-06-q1: Spacetime translation symmetry gives: | The energy–momentum tensor | Electric charge | Isospin | Parity | T^{μν}.
@@ -262,6 +281,9 @@ T: Flux | The flow j of a conserved quantity through a surface.
 SUM: Conservation laws are continuity equations: what flows out of a region must reduce what's inside.
 SUM: Baryon and lepton number are conserved in all observed processes but may be violated at very high energies.
 SUM: Local conservation is stronger than global conservation.
+EV: established | Conservation laws are continuity equations: what flows out of a region must reduce what's inside.
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
+SRC: Landau L.D. and Lifshitz E.M., The Classical Theory of Fields, 4th edition, Butterworth-Heinemann | secondary | 1975
 Q: What is the Poynting vector? | S = E × H, the energy flux of the electromagnetic field.
 Q: Is baryon number exactly conserved? | No known violation, but it's not protected by a gauge symmetry and may be violated at extreme energies.
 M1#physics-u41-07-q1: The continuity equation for mass in fluids is: | ∂ρ/∂t + ∇·(ρv) = 0 | ∇·v = ρ | ρ = const always | ∂v/∂t = 0 | Mass flows.
@@ -300,6 +322,10 @@ T: Duality symmetry | E → cB, cB → −E, holding in vacuum.
 SUM: E and B are components of one tensor F_{μν}.
 SUM: The homogeneous Maxwell equations are identities from F = dA.
 SUM: Whether a field is electric or magnetic depends on the observer's frame.
+EV: established | E and B are components of one tensor F_{μν}.
+SRC: OpenStax, University Physics Volume 2, section 16.1 "Maxwell’s Equations and Electromagnetic Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
+SRC: Landau L.D. and Lifshitz E.M., The Classical Theory of Fields, 4th edition, Butterworth-Heinemann | secondary | 1975
 Q: What are the two Lorentz invariants of the EM field? | B^{2} − E^{2}/c^{2} and E·B.
 Q: What does the Aharonov–Bohm effect show? | Electromagnetic potentials affect quantum phases even in regions with zero field.
 M1#physics-u41-08-q1: The homogeneous Maxwell equations follow from: | F = dA (Bianchi identity) | Charge conservation | Gauss's law | Lenz's law | No monopoles, Faraday's law.
@@ -340,6 +366,9 @@ T: Energy conditions | Restrictions on T, such as weak, strong and dominant, tha
 SUM: T^{μν} packages energy, momentum and stress; it is conserved and sources spacetime curvature.
 SUM: Dark energy violates the strong energy condition, causing accelerated expansion.
 SUM: In relativity pressure contributes to gravity.
+EV: established | T^{μν} packages energy, momentum and stress; it is conserved and sources spacetime curvature.
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
+SRC: Landau L.D. and Lifshitz E.M., The Classical Theory of Fields, 4th edition, Butterworth-Heinemann | secondary | 1975
 Q: What does T^{00} represent? | Energy density.
 Q: Why is the electromagnetic stress-energy tensor traceless? | Electromagnetism is scale (conformally) invariant; massless radiation has p = ρc^{2}/3.
 M1#physics-u41-09-q1: For dark energy (cosmological constant), w equals: | −1 | 0 | 1/3 | 1 | p = −ρc^{2}.
@@ -379,6 +408,10 @@ T: Evanescent waves | Waves with imaginary k below cutoff.
 SUM: Wave fields obey wave equations, and superposition gives interference.
 SUM: Deep-water waves have v_{g} = v_{p}/2.
 SUM: Energy and information travel at the group velocity, which can differ greatly from the phase velocity.
+EV: established | Wave fields obey wave equations, and superposition gives interference.
+SRC: OpenStax, University Physics Volume 1, section 16.2 "Mathematics of Waves" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-2-mathematics-of-waves
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: What is the group velocity of deep-water waves relative to phase velocity? | Half the phase velocity.
 Q: How many polarisations do gravitational waves have? | Two, + and ×.
 M1#physics-u41-10-q1: A non-dispersive wave has: | v_{g} = v_{p} | v_{g} = 0 | v_{g} = 2v_{p} | No phase velocity | ω ∝ k.
@@ -416,6 +449,9 @@ T: Coulomb gauge | ∇·A = 0, in which φ is the instantaneous Coulomb potentia
 SUM: Potentials are redundant, and gauge invariance keeps physics independent of that redundancy.
 SUM: Of A's four components, only two physical polarisations remain for free radiation.
 SUM: Different gauges give different-looking potentials but the same E, B and observable predictions.
+EV: established | Potentials are redundant, and gauge invariance keeps physics independent of that redundancy.
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: Why is gauge invariance linked to charge conservation? | The coupling J_{μ}A^{μ} is gauge-invariant only if ∂_{μ}J^{μ} = 0.
 Q: What is the Lorenz gauge condition? | ∂_{μ}A^{μ} = 0, i.e. ∇·A + (1/c^{2})∂φ/∂t = 0.
 M1#physics-u41-11-q1: The Coulomb gauge sets: | ∇·A = 0 | φ = 0 | A = 0 | ∂_{μ}A^{μ} = 0 | Transverse vector potential.
@@ -454,6 +490,9 @@ T: Liénard–Wiechert potentials | The potentials of a moving point charge, fro
 SUM: Green's functions turn field equations into integrals over sources.
 SUM: The retarded choice enforces causality: effects follow causes.
 SUM: Physical fields E and B always propagate causally, even though the Coulomb gauge φ seems instantaneous.
+EV: established | Green's functions turn field equations into integrals over sources.
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
+SRC: Arfken G.B., Weber H.J. and Harris F.E., Mathematical Methods for Physicists, 7th edition, Academic Press | secondary | 2013
 Q: What is the retarded time? | t_{r} = t − |r − r'|/c, the time a signal left the source to arrive now.
 Q: What does Yukawa's Green's function describe? | A screened or short-range interaction with range 1/μ.
 M1#physics-u41-12-q1: In 3D, wave Green's functions are sharp (no tail) because: | Huygens' principle holds in odd dimensions ≥ 3 | Waves are slow | Light has mass | Space is flat only | Clean wavefronts.
@@ -492,6 +531,9 @@ T: Perfectly matched layers | Absorbing boundaries in simulations that mimic inf
 SUM: Boundary conditions complete field problems; they quantise modes and fix reflection and transmission.
 SUM: A string fixed at both ends has λ_{n} = 2L/n.
 SUM: Applying the wrong boundary condition changes mode frequencies and solutions completely.
+EV: established | Boundary conditions complete field problems; they quantise modes and fix reflection and transmission.
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: What is a Neumann boundary condition? | The normal derivative of the field is specified at the boundary.
 Q: What happens to tangential E at a perfect conductor? | It is zero.
 M1#physics-u41-13-q1: Which EM component is always continuous across an interface? | Tangential E | Normal D always | Tangential H always | Normal E | No surface magnetic charge.
@@ -530,6 +572,10 @@ T: Radiation reaction | The Abraham–Lorentz force that drains energy from a ra
 SUM: Accelerating charges radiate, and dipole radiation scales as ω^{4}, giving blue skies.
 SUM: Gravitational waves start at quadrupole order.
 SUM: Uniform motion doesn't radiate; acceleration, including circular motion, does.
+EV: established | Accelerating charges radiate, and dipole radiation scales as ω^{4}, giving blue skies.
+SRC: OpenStax, College Physics 2e, section 24.2 "Production of Electromagnetic Waves" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/24-2-production-of-electromagnetic-waves
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
+SRC: Jackson J.D., Classical Electrodynamics, 3rd edition, Wiley | secondary | 1999
 Q: Why is there no gravitational dipole radiation? | Conservation of momentum keeps the mass dipole's second derivative zero.
 Q: What is the radiation resistance of a half-wave dipole? | About 73 Ω.
 M1#physics-u41-14-q1: Synchrotron radiation is beamed into a cone of angle about: | 1/γ | γ | 90° | 1 rad | Relativistic beaming.
@@ -570,6 +616,9 @@ T: Order parameter | A field such as ψ(x) in Ginzburg–Landau theory for super
 SUM: Continuum fields average over atoms, and constitutive laws supply material behaviour.
 SUM: Defects such as dislocations, vortices and domain walls carry much of the interesting physics.
 SUM: Continuum descriptions break down when system size approaches microscopic lengths such as the mean free path.
+EV: established | Continuum fields average over atoms, and constitutive laws supply material behaviour.
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is the Knudsen number? | The ratio of mean free path to system size; continuum models need Kn ≪ 1.
 Q: What field describes a nematic liquid crystal? | The director field n(x), giving the local average molecular orientation.
 M1#physics-u41-15-q1: S-waves cannot travel through liquids because: | Liquids have zero shear modulus | Liquids are too dense | They are too fast | Liquids are opaque | μ = 0.

@@ -28,6 +28,10 @@ T: Paraxial approximation | The small-angle approximation sin θ ≈ θ for rays
 SUM: Geometrical optics treats light as rays travelling in straight lines in uniform media, bending at interfaces.
 SUM: It works when everything is much larger than the wavelength and fails when apertures approach the wavelength.
 SUM: Rays are a model: diffraction, interference and polarisation need wave optics.
+EV: established | Geometrical optics treats light as rays travelling in straight lines, bending at interfaces
+SRC: OpenStax, University Physics Volume 3, section 1.1 "The Propagation of Light" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-1-the-propagation-of-light
+SRC: OpenStax, College Physics 2e, section 25.1 "The Ray Aspect of Light" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/25-1-the-ray-aspect-of-light
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: State Fermat's principle. | Light travels between two points along the path of stationary optical path length.
 Q: When does geometrical optics fail? | When apertures or features are comparable to the wavelength, so diffraction matters.
 M1#physics-u19-01-q1: A pool 2 m deep (n = 1.33) appears about: | 1.5 m deep | 2.7 m | 2 m | 1 m | Real/n.
@@ -63,6 +67,10 @@ T: Fresnel equations | Equations giving how much light reflects at a boundary, d
 SUM: At a boundary light partly reflects, with equal angles, and partly refracts according to Snell's law.
 SUM: Light slows and bends towards the normal entering a denser medium; its frequency is unchanged and its wavelength shortens by n.
 SUM: Reflectance rises sharply towards grazing incidence, so a still lake mirrors distant hills.
+EV: established | At a boundary, light partly reflects and partly refracts
+SRC: OpenStax, University Physics Volume 3, section 1.2 "The Law of Reflection" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection
+SRC: OpenStax, University Physics Volume 3, section 1.3 "Refraction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is the difference between specular and diffuse reflection? | Specular: smooth surface, ordered reflection forming images. Diffuse: rough surface scattering light in all directions.
 Q: What happens to wavelength when light enters glass? | It shortens by a factor of n; frequency is unchanged.
 M1#physics-u19-02-q1: Reflection angle when incidence is 30°: | 30° | 60° | 15° | 90° | Equal angles.
@@ -96,6 +104,10 @@ T: Wave matching | Deriving Snell's law by requiring the tangential component of
 SUM: Snell's law states n_{1} sin θ_{1} = n_{2} sin θ_{2}: the product of refractive index and sine of the angle is the same on both sides.
 SUM: It follows from the change in wave speed, via Huygens' wavelets or Fermat's principle of least travel time.
 SUM: Plotting sin i against sin r for a glass block gives a gradient equal to n.
+EV: established | The product of refractive index and the sine of the angle is the same on both sides of an interface
+SRC: OpenStax, University Physics Volume 3, section 1.3 "Refraction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction
+SRC: OpenStax, College Physics 2e, section 25.3 "The Law of Refraction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/25-3-the-law-of-refraction
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: State Snell's law. | n_{1} sin θ_{1} = n_{2} sin θ_{2}.
 Q: How does Fermat's principle explain Snell's law? | The refracted path minimises the travel time when speeds differ in the two media.
 M1#physics-u19-03-q1: Light goes from water (1.33) to glass (1.5) at 30°. Refraction angle: | 26° | 30° | 34° | 45° | sin θ_{2} = 1.33 × 0.5/1.5.
@@ -133,6 +145,10 @@ T: Evanescent wave | The field that penetrates about a wavelength into the outer
 SUM: Above the critical angle, light going from a dense to a less dense medium is totally reflected, with no refracted ray.
 SUM: TIR traps light in optical fibres and endoscopes and makes diamonds sparkle.
 SUM: A second dense medium within the evanescent field lets light tunnel across, called frustrated TIR.
+EV: established | Above the critical angle, light travelling in a dense medium is totally reflected
+SRC: OpenStax, University Physics Volume 3, section 1.4 "Total Internal Reflection" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection
+SRC: OpenStax, College Physics 2e, section 25.4 "Total Internal Reflection" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/25-4-total-internal-reflection
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is the critical angle? | The angle of incidence (in the denser medium) beyond which there's no refracted ray.
 Q: Why do diamonds sparkle? | Their small critical angle traps light by total internal reflection until it exits through the top facets, and dispersion splits colours.
 M1#physics-u19-04-q1: Total internal reflection requires light to travel: | From higher to lower n above θ_{c} | From lower to higher n | At normal incidence | In a vacuum | Condition.
@@ -167,6 +183,10 @@ T: Convex | A diverging mirror giving virtual, upright, smaller images with a wi
 SUM: Plane mirrors give upright, same-size, laterally inverted virtual images as far behind the mirror as the object is in front.
 SUM: Curved mirrors can magnify, focus light and form real images, with focal length f = R/2.
 SUM: Spherical mirrors suffer spherical aberration, while parabolic mirrors focus all parallel rays to one point.
+EV: established | Plane mirrors give upright, same-size virtual images; curved mirrors can form real images
+SRC: OpenStax, University Physics Volume 3, section 2.1 "Images Formed by Plane Mirrors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/2-1-images-formed-by-plane-mirrors
+SRC: OpenStax, University Physics Volume 3, section 2.2 "Spherical Mirrors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/2-2-spherical-mirrors
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: Where is the image in a plane mirror? | As far behind the mirror as the object is in front.
 Q: Why are convex mirrors used on cars? | They give a wide field of view with upright images.
 M1#physics-u19-05-q1: A concave mirror's focal length is: | Half its radius of curvature | Equal to its radius | Twice its radius | Zero | f = R/2.
@@ -205,6 +225,10 @@ T: Virtual | An image from which rays only appear to come, such as the upright m
 SUM: A thin lens refracts light at two curved surfaces to bring rays to a focus (converging) or spread them (diverging).
 SUM: The lensmaker's equation shows focal length depends on curvature and refractive index.
 SUM: An object inside F of a converging lens gives a virtual, upright, magnified image.
+EV: established | A thin lens refracts light to bring rays to a focus (converging) or spread them (diverging)
+SRC: OpenStax, University Physics Volume 3, section 2.4 "Thin Lenses" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses
+SRC: OpenStax, College Physics 2e, section 25.6 "Image Formation by Lenses" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is lens power? | P = 1/f, in dioptres (m^{-1}).
 Q: Why does vision blur underwater? | The cornea's refractive power drops because water's index is close to the eye's.
 M1#physics-u19-06-q1: A −4 D lens has focal length: | −25 cm | 4 m | −4 cm | 25 cm | f = 1/P.
@@ -243,6 +267,10 @@ T: Cartesian convention | A sign convention using signed distances, in which the
 SUM: The thin lens equation relates object distance, image distance and focal length.
 SUM: A converging lens gives real inverted images for u > f and a virtual, upright, larger image for u < f.
 SUM: In a combination, the image of the first lens is the object for the second.
+EV: established | The thin lens equation relates object distance, image distance and focal length
+SRC: OpenStax, University Physics Volume 3, section 2.4 "Thin Lenses" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses
+SRC: OpenStax, College Physics 2e, section 25.6 "Image Formation by Lenses" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: State the thin lens equation. | 1/f = 1/u + 1/v.
 Q: What image does a magnifying glass form? | Virtual, upright and magnified, with the object inside the focal length.
 M1#physics-u19-07-q1: An object at 2f from a converging lens gives an image at: | 2f, same size | f | Infinity | Between f and 2f | Symmetric.
@@ -277,6 +305,10 @@ T: f-number | N = f/D for a camera lens; a smaller N lets in more light, with ex
 SUM: The cornea does most of the eye's focusing while the adjustable lens provides accommodation.
 SUM: Short sight is corrected with a diverging lens and long sight with a converging lens.
 SUM: Magnification is not the same as resolution: magnifying a blurred image only shows a bigger blur.
+EV: established | Optical instruments combine lenses and mirrors to see things too small, too far or too faint for the eye
+SRC: OpenStax, University Physics Volume 3, section 2.5 "The Eye" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/2-5-the-eye
+SRC: OpenStax, University Physics Volume 3, section 2.6 "The Camera" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/2-6-the-camera
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: How does the eye focus on near objects? | Ciliary muscles let the lens become more curved (accommodation), increasing its power.
 Q: What corrects short sight? | A diverging lens.
 M1#physics-u19-08-q1: A camera at f/8 compared with f/4 lets in: | 1/4 the light | 1/2 | Twice | The same | ∝ 1/N^{2}.
@@ -311,6 +343,10 @@ T: Reflectors | Telescopes using mirrors, which have no chromatic aberration and
 SUM: Microscopes magnify small, near objects; telescopes magnify the angular size of distant ones and collect their faint light.
 SUM: Diffraction limits a microscope's resolution to about 0.61λ/NA and a telescope's to 1.22λ/D.
 SUM: Telescope aperture is more important than magnification, since light-gathering ∝ D^{2}.
+EV: established | Microscopes magnify small, near objects; telescopes magnify the angular size of distant ones
+SRC: OpenStax, University Physics Volume 3, section 2.8 "Microscopes and Telescopes" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/2-8-microscopes-and-telescopes
+SRC: OpenStax, College Physics 2e, section 26.4 "Microscopes" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/26-4-microscopes
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: Why are large telescopes reflectors? | Large mirrors can be supported from behind and have no chromatic aberration.
 Q: What limits an optical microscope's resolution? | Diffraction: about 0.61λ/NA.
 M1#physics-u19-09-q1: A telescope's light-gathering power depends on: | Aperture area | Magnification | Eyepiece | Length | ∝ D^{2}.
@@ -344,6 +380,9 @@ T: Spherical | An aberration in which edge rays focus closer than central ones; 
 SUM: Aberrations are departures from perfect imaging that blur, distort and colour images.
 SUM: An achromatic doublet of crown and flint glass brings two colours to a focus.
 SUM: Aberrations and diffraction trade off, so the sharpest aperture is usually a few stops below maximum.
+EV: established | Aberrations are departures from perfect imaging in real lenses and mirrors
+SRC: OpenStax, College Physics 2e, section 26.6 "Aberrations" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/26-6-aberrations
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What causes chromatic aberration? | Dispersion: refractive index varies with wavelength, so colours focus differently.
 Q: How was Hubble's spherical aberration fixed? | Corrective optics (COSTAR and new instruments) with equal and opposite aberration.
 M1#physics-u19-10-q1: Which optical element has no chromatic aberration? | Mirror | Single lens | Prism | Achromat | Reflection is wavelength-independent.
@@ -374,6 +413,10 @@ T: Minimum deviation | The smallest deviation by a prism, giving n = sin((A + δ
 SUM: A prism refracts violet most and red least because glass's refractive index depends on wavelength.
 SUM: Newton used prisms to show white light is a mixture of colours, founding spectroscopy.
 SUM: Rainbows form by refraction and internal reflection in raindrops; the secondary bow's colours are reversed.
+EV: established | A prism refracts different colours by different amounts because the refractive index depends on wavelength
+SRC: OpenStax, University Physics Volume 3, section 1.5 "Dispersion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-5-dispersion
+SRC: OpenStax, College Physics 2e, section 25.5 "Dispersion: The Rainbow and Prisms" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/25-5-dispersion-the-rainbow-and-prisms
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: How did Newton show white light is a mixture? | Separated it with a prism and recombined the colours into white with a second prism.
 Q: Why is the secondary rainbow's colour order reversed? | An extra internal reflection inverts the order.
 M1#physics-u19-11-q1: Which colour does a glass prism deviate most? | Violet | Red | Green | Yellow | Highest n.
@@ -407,6 +450,10 @@ T: Speckle | A granular interference pattern from coherent light scattered by a 
 SUM: Physical optics treats light as a wave to explain interference, diffraction, coherence and polarisation.
 SUM: Young's double slit and Fresnel's diffraction theory, confirmed by the Poisson spot, overturned Newton's corpuscular theory.
 SUM: Ray optics is the short-wavelength limit of wave optics.
+EV: established | Physical optics treats light as a wave to explain interference, diffraction, coherence and polarisation
+SRC: OpenStax, College Physics 2e, section 27.1 "The Wave Aspect of Light: Interference" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/27-1-the-wave-aspect-of-light-interference
+SRC: OpenStax, University Physics Volume 3, section 1.6 "Huygens’s Principle" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-6-huygenss-principle
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is optical path length? | The physical path length times refractive index, Σnl.
 Q: What is speckle? | A granular interference pattern from coherent light scattered by a rough surface.
 M1#physics-u19-12-q1: Fraunhofer diffraction patterns are: | Fourier transforms of the aperture | Images of the aperture | Random | Always circular | Far-field.
@@ -441,6 +488,10 @@ T: Coherent | Having a stable phase relationship; Young's experiment needs coher
 SUM: Two narrow slits produce bright and dark fringes by interference, proving light is a wave.
 SUM: Bright fringes satisfy d sin θ = nλ, and wider slit spacing gives closer fringes.
 SUM: Sent one particle at a time the pattern still builds up, and detecting which slit destroys it.
+EV: established | Two slits produce bright and dark fringes from the interference of waves
+SRC: OpenStax, University Physics Volume 3, section 3.1 "Young's Double-Slit Interference" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/3-1-youngs-double-slit-interference
+SRC: OpenStax, College Physics 2e, section 27.3 "Young’s Double Slit Experiment" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/27-3-youngs-double-slit-experiment
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What's the fringe spacing in Young's experiment? | x = λD/d.
 Q: What happens to the pattern if you detect which slit each electron passes through? | The interference fringes disappear.
 M1#physics-u19-13-q1: Using blue light instead of red makes fringes: | Closer together | Farther apart | Disappear | Brighter only | x ∝ λ.
@@ -476,6 +527,10 @@ T: Fringe visibility | V = (I_{max} − I_{min})/(I_{max} + I_{min}); 1 for full
 SUM: Interference needs coherence: a stable phase relationship between waves.
 SUM: Path differences must be shorter than the coherence length, so white light shows fringes only in thin films.
 SUM: Spatial coherence of starlight let Michelson measure the diameter of Betelgeuse.
+EV: established | Interference needs coherence: a stable phase relationship between waves
+SRC: OpenStax, University Physics Volume 3, section 3.2 "Mathematics of Interference" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/3-2-mathematics-of-interference
+SRC: OpenStax, University Physics Volume 3, section 3.4 "Interference in Thin Films" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/3-4-interference-in-thin-films
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is coherence length? | The path difference over which a wave stays correlated with itself, l_{c} ≈ λ^{2}/Δλ.
 Q: Why can thin films show colours in white light? | Their path differences are shorter than white light's tiny coherence length.
 M1#physics-u19-14-q1: A narrower spectral linewidth gives: | Longer coherence length | Shorter coherence length | No change | Lower intensity | l_{c} ∝ 1/Δλ.
@@ -512,6 +567,10 @@ T: Fraunhofer | Far-field diffraction, in which the pattern is the Fourier trans
 SUM: Diffraction is the spreading and bending of light around obstacles and through apertures.
 SUM: Smaller apertures give wider patterns, so diffraction limits the resolution of eyes, cameras, telescopes and microscopes.
 SUM: Diffraction is not a defect but a fundamental property of waves.
+EV: established | Diffraction is the spreading and bending of light around obstacles and through apertures
+SRC: OpenStax, University Physics Volume 3, chapter 4 "Diffraction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/4-introduction
+SRC: OpenStax, College Physics 2e, section 27.2 "Huygens's Principle: Diffraction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/27-2-huygenss-principle-diffraction
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is the Airy disc? | The central bright spot of the diffraction pattern from a circular aperture.
 Q: Why does chip lithography use ever-shorter wavelengths? | Diffraction limits feature size to roughly the wavelength.
 M1#physics-u19-15-q1: Halving an aperture's diameter makes the Airy disc: | Twice as wide | Half as wide | The same | Four times wider | ∝ λ/D.
@@ -547,6 +606,10 @@ T: Principal maxima | The bright fringes at d sin θ = nλ, with intensity ∝ N
 SUM: A single slit gives a broad central maximum, twice as wide as the others, with weaker side fringes.
 SUM: Adding slits keeps the single-slit envelope but sharpens the bright fringes inside it.
 SUM: The single-slit envelope multiplies the interference pattern rather than appearing beside it.
+EV: established | A single slit produces a broad central maximum; adding more slits sharpens the bright fringes
+SRC: OpenStax, University Physics Volume 3, section 4.1 "Single-Slit Diffraction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction
+SRC: OpenStax, University Physics Volume 3, section 3.3 "Multiple-Slit Interference" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/3-3-multiple-slit-interference
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: Why does adding slits sharpen the fringes? | More slits must all be in phase for a maximum; small angle changes destroy the agreement, narrowing peaks.
 Q: What causes missing orders? | A principal maximum coinciding with a single-slit diffraction minimum.
 M1#physics-u19-16-q1: The central maximum of a single slit is: | Twice as wide as the others | The same width | Half as wide | Absent | Between the ±1 minima.
@@ -585,6 +648,10 @@ T: Blazed | A reflection grating shaped to send most of the light into one order
 SUM: A diffraction grating has thousands of closely spaced slits giving very sharp maxima at angles depending on wavelength.
 SUM: Higher orders spread colours more, and the resolving power grows with order and illuminated lines.
 SUM: Gratings send red farther than violet, opposite to prisms, and give overlapping orders.
+EV: established | A diffraction grating produces sharp, bright maxima at angles depending on wavelength
+SRC: OpenStax, University Physics Volume 3, section 4.4 "Diffraction Gratings" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/4-4-diffraction-gratings
+SRC: OpenStax, College Physics 2e, section 27.4 "Multiple Slit Diffraction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/27-4-multiple-slit-diffraction
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: State the grating equation. | d sin θ = nλ.
 Q: What is a grating's resolving power? | R = λ/Δλ = nN, order times number of illuminated lines.
 M1#physics-u19-17-q1: A grating with 500 lines per mm can show orders up to (λ = 500 nm): | 3 | 4 | 2 | 10 | d/λ = 4, so n < 4.
@@ -617,6 +684,9 @@ T: Michelson–Morley | The 1887 experiment that found no detectable ether wind,
 SUM: A Michelson interferometer recombines beams from two arms, so tiny changes in arm length shift the fringes.
 SUM: Moving one mirror by λ/2 shifts one fringe, because light travels the arm twice.
 SUM: LIGO uses Michelson interferometers with 4 km arms to detect changes of 10^{-18} m.
+EV: established | Tiny changes in arm length shift the fringes
+SRC: OpenStax, University Physics Volume 3, section 3.5 "The Michelson Interferometer" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/3-5-the-michelson-interferometer
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: How much must a Michelson mirror move to shift one fringe? | λ/2.
 Q: What did the Michelson–Morley experiment find? | No evidence for motion through an ether.
 M1#physics-u19-18-q1: FTIR spectrometers are based on: | Michelson interferometers | Prisms | Gratings | Fabry–Pérot only | Interferogram → spectrum.
@@ -651,6 +721,9 @@ T: Finesse | The ratio of free spectral range to peak width, set by mirror refle
 SUM: A Fabry–Pérot is two parallel, highly reflective surfaces between which light bounces many times.
 SUM: Only wavelengths satisfying the resonance condition are transmitted, giving extremely sharp peaks.
 SUM: High finesse needs both high reflectivity and very flat, parallel surfaces.
+EV: established | Only wavelengths that fit a whole number of half-wavelengths between the surfaces are transmitted
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is the free spectral range? | The frequency spacing between successive transmission peaks, c/(2nd).
 Q: What does finesse measure? | The ratio of free spectral range to peak width; set by mirror reflectivity.
 M1#physics-u19-19-q1: Increasing mirror reflectivity in a Fabry–Pérot makes peaks: | Narrower | Wider | Disappear | Shift in frequency | Higher finesse.
@@ -687,6 +760,10 @@ T: Dichroism | Absorption of one field direction, as in Polaroid sheets, produci
 SUM: Natural light is unpolarised, but reflection, scattering, dichroic filters and birefringent crystals can polarise it.
 SUM: An ideal polariser halves unpolarised light, and Malus's law gives transmission through an analyser.
 SUM: A polariser removes the perpendicular component rather than rotating light into its axis.
+EV: established | Polarisation describes the orientation of light's electric field oscillation
+SRC: OpenStax, University Physics Volume 3, section 1.7 "Polarization" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization
+SRC: OpenStax, College Physics 2e, section 27.8 "Polarization" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/27-8-polarization
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: How does an LCD use polarisation? | Liquid crystals rotate light's polarisation between crossed polarisers; voltage controls how much passes.
 Q: Why does skylight show polarisation? | Rayleigh scattering polarises light, most strongly at 90° from the Sun.
 M1#physics-u19-20-q1: Polarised sunglasses block: | Horizontally polarised glare | All light | Vertical polarisation | UV only | Reflected glare is horizontal.
@@ -719,6 +796,10 @@ T: Brewster windows | Windows on gas laser tubes at Brewster's angle, with zero 
 SUM: At Brewster's angle the reflected light is perfectly polarised and the reflected and refracted rays are at right angles.
 SUM: Dipoles don't radiate along their axis, so p-polarised light has no reflection.
 SUM: Only p-polarised light has zero reflection; s-polarised light still reflects.
+EV: established | At Brewster's angle, reflected light is perfectly polarised
+SRC: OpenStax, University Physics Volume 3, section 1.7 "Polarization" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization
+SRC: OpenStax, College Physics 2e, section 27.8 "Polarization" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/27-8-polarization
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: State Brewster's law. | tan θ_{B} = n_{2}/n_{1}.
 Q: Why do gas lasers with Brewster windows emit polarised light? | The windows have no loss for p-polarisation, so it dominates lasing.
 M1#physics-u19-21-q1: At Brewster's angle the reflected and refracted rays are: | Perpendicular | Parallel | At 45° | Opposite | θ_{B} + θ_{t} = 90°.
@@ -753,6 +834,9 @@ T: Quarter-wave plate | A wave plate with retardation π/2 that converts linear 
 SUM: Birefringent crystals such as calcite have two refractive indices, so a ray splits in two.
 SUM: Wave plates use the different speeds of two polarisations: a half-wave plate rotates linear polarisation by 2θ.
 SUM: Stress and electric or magnetic fields can induce birefringence, the basis of photoelasticity and LCDs.
+EV: established | Birefringent crystals have two refractive indices depending on the polarisation of light
+SRC: OpenStax, University Physics Volume 3, section 1.7 "Polarization" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is birefringence? | Having different refractive indices for two polarisations of light.
 Q: What does a half-wave plate do to linear polarisation? | Rotates it by twice the angle between the polarisation and the plate's axis.
 M1#physics-u19-22-q1: Calcite produces: | Double images | No refraction | Total reflection | Fluorescence | Two rays.
@@ -786,6 +870,9 @@ T: Specific rotation | The constant [α] in θ = [α]lc relating rotation to pat
 SUM: Optically active materials rotate the plane of polarised light as it passes through.
 SUM: Polarimeters use the rotation to measure sugar concentration and check the chirality of drugs.
 SUM: Faraday rotation doubles on reflection back through a medium, while optical activity cancels.
+EV: established | Optically active materials rotate the plane of polarised light
+SRC: OpenStax, College Physics 2e, section 27.8 "Polarization" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/27-8-polarization
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What causes optical activity? | Chiral molecules with different refractive indices for left- and right-circular polarisation.
 Q: How is optical activity used in industry? | Polarimeters measure concentrations of sugars and check the chirality of drugs.
 M1#physics-u19-23-q1: Optical activity requires: | Chiral molecules or structures | Magnetic fields | Metals | Lasers | Handedness.
@@ -816,6 +903,9 @@ T: Population inversion | More atoms in the upper level than the lower, achieved
 SUM: A laser produces coherent, directional, nearly monochromatic light by stimulated emission in a gain medium inside an optical cavity.
 SUM: Population inversion needs three or more levels, since pumping a two-level system can at best equalise populations.
 SUM: Laser light's distinctive features are coherence, directionality and spectral purity, not necessarily power.
+EV: established | A laser produces coherent light by stimulated emission in a gain medium inside an optical cavity
+SRC: OpenStax, University Physics Volume 3, section 8.6 "Lasers" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is population inversion? | A state with more atoms in a higher energy level than a lower one, needed for net stimulated emission.
 Q: Why can't a two-level system lase? | Pumping can at best equalise the populations; inversion needs three or more levels.
 M1#physics-u19-24-q1: LASER stands for: | Light Amplification by Stimulated Emission of Radiation | Light Absorption by Spontaneous Emission | Linear Amplified Source | None | Acronym.
@@ -852,6 +942,9 @@ T: Cavity ring-down spectroscopy | Measuring how fast light leaks from a high-fi
 SUM: An optical cavity traps light between mirrors so it circulates many times.
 SUM: The cavity sets a laser's modes, beam shape and linewidth, which is much narrower than the gain bandwidth.
 SUM: High-quality cavities stabilise lasers for optical clocks and enable cavity QED.
+EV: established | An optical cavity traps light between mirrors and determines a laser's modes
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What sets the frequency spacing of longitudinal modes? | The cavity length: c/(2nL).
 Q: What is cavity ring-down spectroscopy? | Measuring how fast light leaks from a high-finesse cavity; absorbing gases shorten the ring-down time.
 M1#physics-u19-25-q1: Doubling cavity length makes mode spacing: | Half | Double | Unchanged | Quadruple | ∝ 1/L.
@@ -888,6 +981,10 @@ T: Wavelength-division multiplexing | Putting about 100 channels of different wa
 SUM: Optical fibres guide light along thin glass strands by total internal reflection.
 SUM: Rayleigh scattering and infrared absorption give a minimum loss of about 0.2 dB km^{-1} at 1550 nm.
 SUM: Bending a fibre too tightly lets light escape as TIR fails.
+EV: established | Optical fibres guide light by total internal reflection
+SRC: OpenStax, University Physics Volume 3, section 1.4 "Total Internal Reflection" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection
+SRC: OpenStax, College Physics 2e, section 25.4 "Total Internal Reflection" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/25-4-total-internal-reflection
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What limits the distance of multimode fibres? | Modal dispersion: different modes travel different path lengths.
 Q: Why is 1550 nm used for long-haul fibre? | It's the lowest-loss window, where erbium amplifiers work.
 M1#physics-u19-26-q1: Optical fibres guide light by: | Total internal reflection | Mirrors | Diffraction | Absorption | Core n > cladding n.
@@ -923,6 +1020,9 @@ T: Phase matching | Arranging that light generated along the crystal adds in pha
 SUM: At high intensities a material's response is no longer proportional to the field, so new frequencies appear.
 SUM: χ^{(2)} effects need non-centrosymmetric crystals, while χ^{(3)} effects occur in all materials.
 SUM: Spontaneous parametric down-conversion splits one photon into two entangled photons for quantum optics.
+EV: established | At high intensities, a material's response to light is no longer proportional to the field and new frequencies appear
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is second-harmonic generation? | Conversion of light at frequency ω into light at 2ω in a nonlinear crystal.
 Q: Why is phase matching needed? | So that light generated along the crystal adds in phase instead of cancelling.
 M1#physics-u19-27-q1: Green laser pointers usually use: | Frequency doubling of infrared light | Green diodes only | Fluorescence | Filters | 1064 → 532 nm.
@@ -953,6 +1053,9 @@ T: Chirped pulse amplification | Stretching a pulse in time, amplifying it, then
 SUM: Ultrafast optics creates and uses light pulses lasting femtoseconds to attoseconds.
 SUM: Short pulses can't be monochromatic: the shorter the pulse, the broader its spectrum.
 SUM: Applications include pump–probe spectroscopy, eye surgery and frequency combs for optical clocks.
+EV: established | Ultrafast optics creates and uses light pulses lasting femtoseconds to attoseconds
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is mode-locking? | Fixing the phases of many laser cavity modes so they add into a train of ultrashort pulses.
 Q: What is chirped pulse amplification? | Stretching a pulse in time, amplifying it, then compressing it, avoiding damage from high peak powers.
 M1#physics-u19-28-q1: Attosecond pulses are made by: | High-harmonic generation | Mode-locked diodes only | LEDs | Q-switching | Nobel 2023.
@@ -983,6 +1086,9 @@ T: Mach–Zehnder | An interferometer in which a phase shift in one arm switches
 SUM: Integrated photonics puts waveguides, modulators, detectors and lasers on chips.
 SUM: High silicon–oxide index contrast keeps light confined by TIR even in tight bends.
 SUM: Silicon doesn't emit light efficiently, so lasers made of III–V semiconductors are usually integrated.
+EV: established | Integrated photonics puts optical components such as waveguides, modulators and detectors on chips
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: Why is silicon photonics attractive? | It uses existing CMOS fabrication for large-scale, low-cost optical chips.
 Q: What is a Mach–Zehnder modulator? | An interferometer where a phase shift in one arm switches light between output states.
 M1#physics-u19-29-q1: Silicon photonics usually operates at: | 1.3–1.55 μm | 400 nm | 10 μm | 1 mm | Silicon transparent in near-IR.
@@ -1014,6 +1120,9 @@ T: Guide stars | Bright reference stars, natural or made by a laser exciting sod
 SUM: Adaptive optics corrects distortions from atmospheric turbulence in real time.
 SUM: Without correction, resolution is limited to about λ/r_{0} however large the telescope.
 SUM: It works best at infrared wavelengths and also images photoreceptor cells in the living eye.
+EV: established | Adaptive optics corrects atmospheric distortion using a deformable mirror controlled by a wavefront sensor
+SRC: OpenStax, Astronomy 2e, section 6.2 "Telescopes Today" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/6-2-telescopes-today
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What limits ground-based telescope resolution without adaptive optics? | Atmospheric turbulence (seeing).
 Q: What is a laser guide star? | An artificial reference star made by a laser exciting atoms high in the atmosphere.
 M1#physics-u19-30-q1: The device that corrects the wavefront is: | A deformable mirror | A prism | A grating | A filter | Hundreds of actuators.

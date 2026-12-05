@@ -27,6 +27,9 @@ T: Born–Oppenheimer approximation | Treating electron motion separately from t
 SUM: Molecules store energy in electronic states, vibrations and rotations on very different scales.
 SUM: This hierarchy explains absorption in the UV/visible, infrared and microwave regions respectively.
 SUM: Energy ratios scale as 1 : (m_{e}/M)^{1/2} : (m_{e}/M).
+EV: established | Molecules store energy in electronic states, vibrations and rotations
+SRC: OpenStax, University Physics Volume 3, section 9.2 "Molecular Spectra" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-2-molecular-spectra
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
 Q: Why are molecular rotational energies so much smaller than electronic ones? | They scale with the electron-to-nucleus mass ratio; nuclei are heavy and rotate slowly.
 Q: What is the Born–Oppenheimer approximation? | Treating electron motion separately from the much slower nuclear motion.
 M1#physics-u22-01-q1: Vibrational transitions occur mainly in the: | Infrared | Ultraviolet | Radio | X-ray | ~0.1 eV.
@@ -61,6 +64,9 @@ T: Centrifugal distortion | Stretching of real molecules at high J, slightly com
 SUM: Molecules with a permanent electric dipole absorb and emit microwaves as they change rotational state.
 SUM: Absorption lines are equally spaced by 2B, giving the moment of inertia and bond length precisely.
 SUM: Over 280 molecules have been identified in space, mostly by rotational lines.
+EV: established | Molecules with a permanent electric dipole moment absorb and emit microwaves as they change rotational state
+SRC: OpenStax, University Physics Volume 3, section 9.2 "Molecular Spectra" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-2-molecular-spectra
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
 Q: What is the rotational energy of a rigid rotor? | E_{J} = BJ(J + 1), with B = ħ^{2}/(2I).
 Q: Why can't N_{2} show a pure rotational absorption spectrum? | It has no permanent electric dipole moment.
 M1#physics-u22-02-q1: Rotational absorption lines are spaced by: | 2B | B | B/2 | Increasing amounts | f ∝ 2B(J + 1).
@@ -94,6 +100,9 @@ T: Overtones | Transitions with Δv = ±2…, weakly allowed by anharmonicity.
 SUM: Molecules vibrate like masses on springs with ω = √(k/μ), absorbing infrared light.
 SUM: Infrared activity requires the dipole moment to change during the vibration.
 SUM: In gases, vibrational transitions come with rotational changes, giving P and R branches.
+EV: established | Transitions between vibrational levels absorb infrared light
+SRC: OpenStax, University Physics Volume 3, section 9.2 "Molecular Spectra" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-2-molecular-spectra
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
 Q: What determines a vibration's frequency? | The bond's force constant and the reduced mass: ω = √(k/μ).
 Q: How many vibrational modes does CO_{2} have? | Four (3N − 5): symmetric stretch, asymmetric stretch and a doubly degenerate bend.
 M1#physics-u22-03-q1: Which CO_{2} vibration is IR-inactive? | Symmetric stretch | Bend | Asymmetric stretch | All are active | No dipole change.
@@ -124,6 +133,9 @@ T: Conjugation | Extended alternating bonds that delocalise electrons and shift 
 SUM: Electronic transitions move electrons between molecular orbitals, absorbing UV or visible light.
 SUM: Transitions are vertical on a potential energy diagram because nuclei don't move during them.
 SUM: The colour we see is complementary to what's absorbed.
+EV: established | Electronic transitions move a molecule's electrons between molecular orbitals, absorbing UV or visible light
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
+SRC: Bransden B.H. and Joachain C.J., Physics of Atoms and Molecules, 2nd edition, Prentice Hall | secondary | 2003
 Q: State the Franck–Condon principle. | Electronic transitions occur without change in nuclear positions; intensities depend on vibrational wavefunction overlap.
 Q: Why does longer conjugation shift absorption to the red? | The electrons' "box" is longer, so energy gaps are smaller.
 M1#physics-u22-04-q1: Leaves look green because chlorophyll: | Absorbs red and blue | Emits green | Absorbs green | Reflects all | Complementary colour.
@@ -157,6 +169,9 @@ T: Van der Waals | Induced dipole attractions ∝ 1/r^{6}, about 0.01–0.1 eV.
 SUM: Bonds form because sharing or transferring electrons lowers the total energy.
 SUM: In a covalent bond, delocalisation lowers kinetic energy and electrons attract both nuclei.
 SUM: Short-range repulsion comes from Pauli exclusion, with longer-range attraction.
+EV: established | Bonds form because sharing or transferring electrons lowers the total energy
+SRC: OpenStax, University Physics Volume 3, section 9.1 "Types of Molecular Bonds" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-1-types-of-molecular-bonds
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
 Q: Why does sharing electrons lower energy in a covalent bond? | Delocalisation lowers kinetic energy and electrons attract both nuclei.
 Q: How do van der Waals forces depend on distance? | Attractive potential ∝ 1/r^{6}.
 M1#physics-u22-05-q1: Hydrogen bonds have typical energies of: | 0.1–0.3 eV | 5 eV | 10 keV | 0.001 eV | Intermediate strength.
@@ -188,6 +203,9 @@ T: Mutual exclusion rule | In centrosymmetric molecules, no mode is both IR and 
 SUM: A molecule's symmetry determines which vibrations are IR or Raman active and which orbitals can mix.
 SUM: Molecules without improper rotation symmetry are chiral.
 SUM: Symmetry predicts which transitions are zero, not how strong the allowed ones are.
+EV: established | A molecule's symmetry determines which vibrations are infrared or Raman active
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
+SRC: Bransden B.H. and Joachain C.J., Physics of Atoms and Molecules, 2nd edition, Prentice Hall | secondary | 2003
 Q: What is the mutual exclusion rule? | In molecules with an inversion centre, vibrations can't be both IR and Raman active.
 Q: What makes a molecule chiral? | Lacking any improper rotation symmetry (no mirror plane or inversion centre).
 M1#physics-u22-06-q1: Water belongs to point group: | C_{2v} | D_{6h} | T_{d} | C_{∞v} | Two mirror planes and a C_{2} axis.
@@ -221,6 +239,9 @@ T: HOMO | The highest occupied molecular orbital, which with the LUMO controls r
 SUM: Molecular orbitals are one-electron wavefunctions built from combinations of atomic orbitals.
 SUM: In-phase combinations give bonding orbitals and out-of-phase combinations antibonding ones.
 SUM: O_{2} has two unpaired π* electrons, so it is paramagnetic.
+EV: established | Molecular orbitals are built from combinations of atomic orbitals
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
+SRC: Bransden B.H. and Joachain C.J., Physics of Atoms and Molecules, 2nd edition, Prentice Hall | secondary | 2003
 Q: What is bond order? | Half the difference between bonding and antibonding electrons.
 Q: Why is O_{2} paramagnetic? | It has two unpaired electrons in degenerate π* antibonding orbitals.
 M1#physics-u22-07-q1: He_{2} doesn't form a stable bond because its bond order is: | 0 | 1 | 2 | ½ | Equal bonding and antibonding.
@@ -254,6 +275,9 @@ T: SERS | Surface-enhanced Raman, using metal nanostructures to boost signals up
 SUM: Raman spectroscopy detects light scattered at frequencies shifted by vibrational energies.
 SUM: Raman activity requires the polarisability to change during the vibration.
 SUM: Raman shifts are independent of the laser wavelength.
+EV: established | The Raman shifts equal vibrational energies
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
+SRC: Bransden B.H. and Joachain C.J., Physics of Atoms and Molecules, 2nd edition, Prentice Hall | secondary | 2003
 Q: What is the difference between Stokes and anti-Stokes Raman lines? | Stokes photons lose energy to the molecule; anti-Stokes photons gain energy from it.
 Q: What makes a vibration Raman active? | A change in the molecule's polarisability during the vibration.
 M1#physics-u22-08-q1: Anti-Stokes lines are weaker at low temperature because: | Few molecules are vibrationally excited | The laser is weaker | They're forbidden | Water absorbs them | Boltzmann population.
@@ -289,6 +313,9 @@ T: FTIR | Fourier-transform infrared spectroscopy using a Michelson interferomet
 SUM: Infrared spectroscopy reveals molecular vibrations from the wavelengths a substance absorbs.
 SUM: Each functional group absorbs at characteristic frequencies, such as C=O at 1650–1750 cm^{-1}.
 SUM: FTIR measures all wavelengths in one scan and dominates modern IR spectroscopy.
+EV: established | Infrared spectroscopy reveals molecular vibrations
+SRC: OpenStax, University Physics Volume 3, section 9.2 "Molecular Spectra" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-2-molecular-spectra
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
 Q: Why is FTIR faster than scanning spectrometers? | It measures all wavelengths simultaneously using an interferometer.
 Q: What is the fingerprint region? | 500–1500 cm^{-1}, where complex vibrations give each molecule a unique pattern.
 M1#physics-u22-09-q1: A broad band near 3300 cm^{-1} indicates: | O–H (hydrogen-bonded) | C=O | C≡N | C–Cl | Hydroxyl.
@@ -324,6 +351,9 @@ T: Stokes shift | The red shift of emission relative to absorption due to vibrat
 SUM: Fluorescence is fast emission between states of the same spin, taking nanoseconds.
 SUM: Phosphorescence is slow, spin-forbidden emission from a triplet.
 SUM: Fluorescence is always at equal or longer wavelength than the absorbed light.
+EV: established | Fluorescence is fast emission between states of the same spin; phosphorescence involves a spin flip
+SRC: OpenStax, College Physics 2e, section 30.5 "Applications of Atomic Excitations and De-Excitations" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/30-5-applications-of-atomic-excitations-and-de-excitations
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
 Q: What distinguishes phosphorescence from fluorescence? | Phosphorescence involves a spin-forbidden triplet-to-singlet transition, so it's much slower.
 Q: What is the Stokes shift? | The red-shift of emission relative to absorption due to vibrational relaxation.
 M1#physics-u22-10-q1: Fluorescence lifetimes are typically: | Nanoseconds | Seconds | Hours | Femtoseconds | Spin-allowed.
@@ -356,6 +386,9 @@ T: Arrhenius factor | e^{−E_{a}/k_{B}T}, the fraction of collisions with enoug
 SUM: Molecular collisions set reaction rates and transport properties.
 SUM: Only collisions with enough energy and the right orientation react.
 SUM: Crossed molecular beams reveal how reactions happen step by step.
+EV: established | Collision physics sets reaction rates and transport properties
+SRC: OpenStax, University Physics Volume 2, section 2.4 "Distribution of Molecular Speeds" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/2-4-distribution-of-molecular-speeds
+SRC: Reif F., Fundamentals of Statistical and Thermal Physics, McGraw-Hill | secondary | 1965
 Q: What does the Arrhenius factor represent? | The fraction of collisions with enough energy to overcome the activation barrier.
 Q: What is the steric factor? | The fraction of collisions with suitable orientation to react.
 M1#physics-u22-11-q1: In an elastic collision: | Total kinetic energy is conserved | Molecules always react | Vibrations are excited | Mass changes | Definition.
@@ -388,6 +421,9 @@ T: Periodic boundary conditions | Used in simulations to mimic bulk matter.
 SUM: Molecular dynamics simulates atomic motion by solving Newton's equations with forces from interatomic potentials.
 SUM: The time step is set by the fastest vibrations.
 SUM: MD is only as good as its force field.
+EV: established | Molecular dynamics simulates the motion of atoms by solving Newton's equations with forces from interatomic potentials
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
 Q: What does molecular dynamics simulate? | The motion of atoms by integrating Newton's equations with interatomic forces.
 Q: What limits MD time steps? | The fastest molecular vibrations (~10 fs periods).
 M1#physics-u22-12-q1: Periodic boundary conditions are used to: | Mimic an infinite bulk system | Speed up computers | Remove forces | Fix temperature | Avoid surface effects.
@@ -421,6 +457,9 @@ T: Förster radius | R_{0}, the separation at which FRET efficiency is 50%.
 SUM: Energy moves between molecules through collisions, radiation and near-field coupling.
 SUM: FRET efficiency falls steeply beyond the Förster radius, making a sensitive molecular ruler.
 SUM: FRET is a direct near-field coupling, not emission and reabsorption of a photon.
+EV: established | Energy moves between molecules through collisions, radiation and near-field coupling
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
+SRC: Bransden B.H. and Joachain C.J., Physics of Atoms and Molecules, 2nd edition, Prentice Hall | secondary | 2003
 Q: How does FRET efficiency depend on distance? | As 1/(1 + (r/R_{0})^{6}), falling steeply beyond the Förster radius.
 Q: How does nitrogen help a CO_{2} laser? | Excited N_{2} vibrations transfer energy efficiently to the CO_{2} upper laser level.
 M1#physics-u22-13-q1: FRET is used as a: | Molecular ruler at nanometre scales | Thermometer | Magnetometer | Clock | Distance-sensitive.
@@ -452,6 +491,9 @@ T: Conical intersections | Points where two potential energy surfaces meet, allo
 SUM: Excited molecules often return to lower states without emitting light, turning energy into heat.
 SUM: The larger the energy gap, the slower non-radiative decay.
 SUM: Conical intersections protect DNA by converting absorbed UV to heat in under 1 ps.
+EV: established | Excited molecules often return to lower states without emitting light
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
+SRC: Bransden B.H. and Joachain C.J., Physics of Atoms and Molecules, 2nd edition, Prentice Hall | secondary | 2003
 Q: What is Kasha's rule? | Emission occurs from the lowest excited state of a given multiplicity.
 Q: Why is DNA relatively resistant to UV damage? | Conical intersections convert absorbed UV energy to heat within picoseconds.
 M1#physics-u22-14-q1: Heavy atoms increase: | Intersystem crossing | Fluorescence lifetime | Vibrational frequency | Absorption only | Spin–orbit coupling.
@@ -484,6 +526,9 @@ T: Velocity map imaging | Ion imaging that photographs fragments' speeds and ang
 SUM: Photodissociation breaks a molecule by absorbing a photon.
 SUM: It creates and destroys ozone, and CFC photolysis releases chlorine that destroys ozone.
 SUM: Absorbing enough energy isn't always sufficient; the molecule must reach a dissociative state.
+EV: established | Photodissociation is the breaking of a molecule by absorbing a photon
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
+SRC: Wallace J.M. and Hobbs P.V., Atmospheric Science: An Introductory Survey, 2nd edition, Academic Press | secondary | 2006
 Q: What is predissociation? | Dissociation after excitation to a bound state that couples to a repulsive one.
 Q: How does the ozone layer absorb UV? | Ozone molecules photodissociate on absorbing UVB and UVC.
 M1#physics-u22-15-q1: Photons that break O_{2} must be shorter than about: | 243 nm | 500 nm | 1 μm | 10 nm | 5.1 eV.
@@ -515,6 +560,9 @@ T: Effusive beams | Beams of molecules leaking through a small hole, with Maxwel
 SUM: A molecular beam is a stream of molecules travelling through a vacuum with few collisions.
 SUM: In a supersonic beam the lab speed is high but internal states are very cold.
 SUM: Rabi's molecular beam magnetic resonance led to NMR, atomic clocks and the maser.
+EV: established | A molecular beam is a stream of molecules travelling through a vacuum with few collisions
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
+SRC: Foot C.J., Atomic Physics, Oxford University Press | secondary | 2005
 Q: Why are supersonic beams useful for spectroscopy? | They cool molecules' internal states to a few kelvin, simplifying spectra.
 Q: What did Rabi's molecular beam experiments lead to? | Magnetic resonance methods, including NMR and atomic clocks.
 M1#physics-u22-16-q1: An effusive beam has a speed distribution that is: | Maxwellian (flux-weighted) | Narrow | Zero | Monoenergetic | Thermal leak.
@@ -546,6 +594,9 @@ T: Wave-packet | A localised superposition whose motion in molecules, such as Na
 SUM: Femtosecond pulses let scientists watch molecules vibrate, bonds break and electrons move in real time.
 SUM: Scanning the pump–probe delay builds up a movie with femtosecond resolution.
 SUM: Femtosecond resolution needs broad-bandwidth pulses, limiting energy resolution.
+EV: established | Femtosecond pulses let scientists watch molecules vibrate and bonds break in real time
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: How does pump–probe spectroscopy work? | A pump pulse triggers a process and a time-delayed probe measures it.
 Q: What is "diffract before destroy"? | Using femtosecond X-ray pulses to record diffraction before the sample is destroyed by the radiation.
 M1#physics-u22-17-q1: Femtochemistry was recognised by the Nobel Prize to: | Ahmed Zewail | Linus Pauling | Marie Curie | Richard Feynman | 1999.
@@ -578,6 +629,9 @@ T: Nuclear spin isomers | Forms such as ortho- and para-hydrogen with different 
 SUM: Molecules are quantum systems with electronic, vibrational, rotational and spin states.
 SUM: Nuclei show zero-point motion and tunnelling too, not only electrons.
 SUM: Polar molecules in tweezer arrays are qubit candidates.
+EV: established | Molecules are quantum systems with electronic, vibrational, rotational and spin states
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
+SRC: Bransden B.H. and Joachain C.J., Physics of Atoms and Molecules, 2nd edition, Prentice Hall | secondary | 2003
 Q: What is the kinetic isotope effect? | Reaction rate changes when an atom is replaced by an isotope, mainly due to zero-point energy and tunnelling differences.
 Q: Why are polar molecules interesting for quantum computing? | Long-range dipolar interactions and many controllable internal states.
 M1#physics-u22-18-q1: The ammonia maser used: | Tunnelling inversion of NH_{3} | Hydrogen fine structure | Electron spin | Nuclear fission | 24 GHz.
@@ -613,6 +667,9 @@ T: Vibronic coupling | Coupling that weakly allows nominally forbidden transitio
 SUM: Selection rules follow from symmetry and angular momentum conservation.
 SUM: Microwave and IR need a dipole, while Raman needs a change in polarisability.
 SUM: Raman and IR together reveal all vibrations of most molecules.
+EV: established | Molecular selection rules follow from symmetry and angular momentum
+SRC: OpenStax, University Physics Volume 3, section 9.2 "Molecular Spectra" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-2-molecular-spectra
+SRC: Haken H. and Wolf H.C., Molecular Physics and Elements of Quantum Chemistry, 2nd edition, Springer | secondary | 2004
 Q: Why aren't N_{2} and O_{2} greenhouse gases? | Their vibrations don't change the dipole moment, so they don't absorb infrared.
 Q: What is the Laporte rule? | In centrosymmetric systems, electric dipole transitions must change parity (g ↔ u).
 M1#physics-u22-19-q1: Rotational Raman transitions obey: | ΔJ = 0, ±2 | ΔJ = ±1 | ΔJ = ±3 | Any ΔJ | Two-photon process.

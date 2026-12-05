@@ -22,6 +22,10 @@ T: Angular acceleration | α = dω/dt, the rate of change of angular velocity.
 SUM: θ, ω and α play the roles of x, v and a for straight-line motion.
 SUM: 1 rev = 2π rad, and rpm × 2π/60 gives rad s^{-1}.
 SUM: Rotational formulas need radians, not degrees.
+EV: established | θ, ω and α play the roles of x, v and a for straight-line motion.
+SRC: OpenStax, University Physics Volume 1, section 10.1 "Rotational Variables" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables
+SRC: OpenStax, College Physics 2e, section 6.1 "Rotation Angle and Angular Velocity" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/6-1-rotation-angle-and-angular-velocity
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What are the rotational equivalents of v = u + at and s = ut + ½at^{2}? | ω = ω_{0} + αt and θ = ω_{0}t + ½αt^{2}.
 Q: Which way does the angular velocity vector point? | Along the axis, given by the right-hand rule (fingers curl with the rotation, thumb points along ω).
 M1#physics-u05-01-q1: 300 rpm in rad s^{-1} is about: | 31.4 | 5 | 300 | 1885 | 300 × 2π/60.
@@ -60,6 +64,9 @@ T: Rigid body | A body whose points all share θ, ω and α while v and a grow w
 SUM: Each point on a rotating rigid body moves in a circle with v = ωr.
 SUM: Meshing gears and belts share the same linear speed at the contact.
 SUM: For a rolling wheel the contact point is momentarily at rest.
+EV: established | Each point on a rotating rigid body moves in a circle with v = ωr.
+SRC: OpenStax, University Physics Volume 1, section 10.3 "Relating Angular and Translational Quantities" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/10-3-relating-angular-and-translational-quantities
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: How do the linear speeds of two meshing gears compare? | They're equal at the point of contact.
 Q: What is the tangential acceleration of a point at radius r? | a_{t} = αr.
 M1#physics-u05-02-q1: A disc spins at 10 rad s^{-1}. A point 0.3 m from the axis moves at: | 3 m s^{-1} | 30 m s^{-1} | 0.03 m s^{-1} | 33 m s^{-1} | v = ωr.
@@ -101,6 +108,10 @@ T: Couple | Two equal, opposite, parallel forces with zero net force and torque 
 SUM: Torque changes rotational motion, as force changes linear motion.
 SUM: Torque is greatest when the force is far from the axis and perpendicular to the arm.
 SUM: Torque depends on where the axis is, so say about which point you take moments.
+EV: established | Torque changes rotational motion, as force changes linear motion.
+SRC: OpenStax, University Physics Volume 1, section 10.6 "Torque" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/10-6-torque
+SRC: OpenStax, College Physics 2e, section 9.2 "The Second Condition for Equilibrium" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is the moment arm? | The perpendicular distance from the axis to the line of action of the force.
 Q: What is a couple? | Two equal and opposite parallel forces with different lines of action, giving pure torque.
 M1#physics-u05-03-q1: A 20 N force acts 0.5 m from a pivot along a line through the pivot. Torque? | 0 | 10 N m | 40 N m | 20 N m | The moment arm is zero.
@@ -141,6 +152,10 @@ T: Radius of gyration | k, defined by I = Mk^{2}.
 SUM: Moment of inertia depends on mass and the square of its distance from the axis.
 SUM: The same rod has I = ML^{2}/12 about its centre and ML^{2}/3 about an end.
 SUM: Flywheels put mass at the rim to maximise I.
+EV: established | Moment of inertia depends on mass and the square of its distance from the axis.
+SRC: OpenStax, University Physics Volume 1, section 10.4 "Moment of Inertia and Rotational Kinetic Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy
+SRC: OpenStax, University Physics Volume 1, section 10.5 "Calculating Moments of Inertia" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is the moment of inertia of a solid disc about its axis? | ½MR^{2}.
 Q: Why does a hoop have a larger I than a disc of the same mass and radius? | All its mass is at the maximum radius.
 M1#physics-u05-04-q1: Which has the largest I for equal M and R? | Hoop | Solid disc | Solid sphere | Spherical shell | MR^{2} > (2/3) > ½ > (2/5).
@@ -178,6 +193,10 @@ T: Flywheel | A spinning wheel that stores energy as rotation, limited by the ma
 SUM: A spinning body stores kinetic energy ½Iω^{2}.
 SUM: A rolling body has both translational and rotational energy.
 SUM: Rotational work is ∫τ dθ and power is τω.
+EV: established | A spinning body stores kinetic energy ½Iω^{2}.
+SRC: OpenStax, University Physics Volume 1, section 10.4 "Moment of Inertia and Rotational Kinetic Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy
+SRC: OpenStax, College Physics 2e, section 10.4 "Rotational Kinetic Energy: Work and Energy Revisited" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/10-4-rotational-kinetic-energy-work-and-energy-revisited
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is the power delivered by a torque? | P = τω.
 Q: What is the total KE of a rolling object? | ½Mv^{2} + ½Iω^{2}.
 M1#physics-u05-05-q1: Doubling a flywheel's ω multiplies its stored energy by: | 4 | 2 | 8 | √2 | ∝ ω^{2}.
@@ -217,6 +236,9 @@ T: Spin | Intrinsic quantum angular momentum, ½ħ for electrons.
 SUM: Torque changes angular momentum, just as force changes linear momentum.
 SUM: A particle moving in a straight line has angular momentum mvd_{⊥} about any point not on its line.
 SUM: In quantum mechanics angular momentum is quantised.
+EV: established | Torque changes angular momentum, just as force changes linear momentum.
+SRC: OpenStax, University Physics Volume 1, section 11.2 "Angular Momentum" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/11-2-angular-momentum
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: How is torque related to angular momentum? | τ = dL/dt.
 Q: What is the angular momentum of a particle about a point? | L = r × p, magnitude mvd_{⊥}.
 M1#physics-u05-06-q1: A 2 kg disc (r = 0.5 m) spins at 4 rad s^{-1}. L = ? | 1 kg m^{2} s^{-1} | 2 kg m^{2} s^{-1} | 4 kg m^{2} s^{-1} | 0.5 kg m^{2} s^{-1} | I = ½ × 2 × 0.25 = 0.25; L = 1.
@@ -253,6 +275,10 @@ T: Central forces | Forces towards a centre, such as gravity towards the Sun, wh
 SUM: With no net external torque, total angular momentum stays constant.
 SUM: Reducing I increases ω, as for skaters and pulsars.
 SUM: Constant planetary L gives Kepler's second law.
+EV: established | With no net external torque, total angular momentum stays constant.
+SRC: OpenStax, University Physics Volume 1, section 11.3 "Conservation of Angular Momentum" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum
+SRC: OpenStax, College Physics 2e, section 10.5 "Angular Momentum and Its Conservation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/10-5-angular-momentum-and-its-conservation
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Why do planets move faster near the Sun? | Gravity exerts no torque about the Sun, so L = mvr is constant; smaller r means larger v.
 Q: Where does the extra kinetic energy come from when a skater pulls in her arms? | The work she does pulling her arms inward.
 M1#physics-u05-07-q1: A skater halves her moment of inertia. Her angular velocity: | Doubles | Halves | Quadruples | Stays the same | L constant.
@@ -293,6 +319,10 @@ T: Effective mass | The extra I/R^{2} that a pulley's inertia adds.
 SUM: Rotational dynamics applies τ = Iα to find how torques change rotation.
 SUM: A massive pulley acts like an extra mass I/R^{2}.
 SUM: With a massive pulley, the tension isn't the same on both sides.
+EV: established | Rotational dynamics applies τ = Iα to find how torques change rotation.
+SRC: OpenStax, University Physics Volume 1, section 10.7 "Newton’s Second Law for Rotation" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/10-7-newtons-second-law-for-rotation
+SRC: OpenStax, College Physics 2e, section 10.3 "Dynamics of Rotational Motion: Rotational Inertia" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/10-3-dynamics-of-rotational-motion-rotational-inertia
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is Newton's second law for rotation about a fixed axis? | Στ = Iα.
 Q: How does a pulley's inertia enter an Atwood machine? | As an extra effective mass I/R^{2} in the denominator.
 M1#physics-u05-08-q1: A 6 N m torque acts on a body with I = 2 kg m^{2}. α = ? | 3 rad s^{-2} | 12 rad s^{-2} | 0.33 rad s^{-2} | 6 rad s^{-2} | α = τ/I.
@@ -333,6 +363,9 @@ T: Static friction | Friction at the contact point, which does no work when ther
 SUM: The top of a rolling wheel moves at 2v and the contact point at 0.
 SUM: Down a slope a = g sin θ/(1 + I/MR^{2}), so a solid sphere beats a cylinder beats a hoop.
 SUM: For pure rolling, friction is static and wastes no energy.
+EV: established | The top of a rolling wheel moves at 2v and the contact point at 0.
+SRC: OpenStax, University Physics Volume 1, section 11.1 "Rolling Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Which reaches the bottom of a slope first: a solid sphere or a hoop? | The solid sphere (smaller I/MR^{2}).
 Q: How fast does the top of a rolling wheel move? | 2v, twice the speed of the centre.
 M1#physics-u05-09-q1: For a hoop rolling down a slope, a = ? | ½g sin θ | g sin θ | (5/7)g sin θ | (2/3)g sin θ | I/MR^{2} = 1.
@@ -372,6 +405,10 @@ T: Centre of gravity | The point where a body's weight can be taken to act.
 SUM: Zero net torque plus zero net force lets you solve for unknown forces in beams, ladders and limbs.
 SUM: Sum clockwise and anticlockwise moments about a chosen pivot.
 SUM: Hang the body from two points; the plumb lines cross at the CG.
+EV: established | Zero net torque plus zero net force lets you solve for unknown forces in beams, ladders and limbs.
+SRC: OpenStax, University Physics Volume 1, section 12.1 "Conditions for Static Equilibrium" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium
+SRC: OpenStax, College Physics 2e, section 9.2 "The Second Condition for Equilibrium" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Why can you choose any point as the pivot in an equilibrium problem? | If net force and net torque are zero, the torque is zero about every point.
 Q: How can you find the centre of gravity of an irregular sheet? | Hang it from two points; the vertical lines through the suspension points cross at the CG.
 M1#physics-u05-10-q1: A 1 m metre rule balances at 50 cm. A 100 g mass at 10 cm needs what mass at 90 cm to balance? | 100 g | 50 g | 200 g | 10 g | Equal arms.
@@ -410,6 +447,9 @@ T: Physical pendulum | A rigid body swinging from a pivot, with T = 2π√(I/(Mg
 SUM: The theorem gives I about any axis from I about a parallel axis through the CM.
 SUM: I is always smallest about an axis through the centre of mass.
 SUM: To shift between two non-CM axes, go via the CM.
+EV: established | The theorem gives I about any axis from I about a parallel axis through the CM.
+SRC: OpenStax, University Physics Volume 1, section 10.5 "Calculating Moments of Inertia" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: State the parallel-axis theorem. | I = I_{cm} + Md^{2}.
 Q: About which of a family of parallel axes is I smallest? | The one through the centre of mass.
 M1#physics-u05-11-q1: A rod's I about its centre is ML^{2}/12. About its end: | ML^{2}/3 | ML^{2}/4 | ML^{2}/12 | ML^{2} | Add M(L/2)^{2}.
@@ -448,6 +488,9 @@ T: Perpendicular-axis theorem | For a lamina, I about the perpendicular axis equ
 SUM: For a flat object, I_{z} = I_{x} + I_{y}.
 SUM: A thin disc about a diameter has I = ¼MR^{2}.
 SUM: Don't apply it to spheres or thick cylinders, because z ≠ 0.
+EV: established | For a flat object, I_{z} = I_{x} + I_{y}.
+SRC: OpenStax, University Physics Volume 1, section 10.5 "Calculating Moments of Inertia" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: State the perpendicular-axis theorem. | For a lamina, I_{z} = I_{x} + I_{y} about perpendicular axes meeting at a point, with z perpendicular to the plane.
 Q: What is the moment of inertia of a thin disc about a diameter? | ¼MR^{2}.
 M1#physics-u05-12-q1: A square plate has I = A about each in-plane axis through its centre parallel to the sides. About the perpendicular axis: | 2A | A | A/2 | 4A | I_{z} = I_{x} + I_{y}.
@@ -488,6 +531,10 @@ T: Spin stabilisation | Keeping orientation by spinning, as for rifle bullets, f
 SUM: Torque adds angular momentum in its own direction, perpendicular to L.
 SUM: A fast-spinning wheel has large L, so a small torque changes its direction slowly.
 SUM: A gyroscope doesn't defy gravity; gravity's torque drives the precession.
+EV: established | Torque adds angular momentum in its own direction, perpendicular to L.
+SRC: OpenStax, University Physics Volume 1, section 11.4 "Precession of a Gyroscope" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/11-4-precession-of-a-gyroscope
+SRC: OpenStax, College Physics 2e, section 10.7 "Gyroscopic Effects: Vector Aspects of Angular Momentum" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/10-7-gyroscopic-effects-vector-aspects-of-angular-momentum
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Why does a torque on a spinning gyroscope cause precession rather than toppling? | The torque changes L in its own direction, which is perpendicular to L, so L rotates sideways.
 Q: Name two uses of gyroscopes. | Inertial navigation, gyrocompasses, spacecraft attitude control, phone motion sensing.
 M1#physics-u05-13-q1: Spinning a bullet makes it: | Stable in direction | Faster | Heavier | Less affected by gravity | Its angular momentum resists tumbling.
@@ -527,6 +574,10 @@ T: Larmor precession | Precession of magnetic moments in a field at ω = γB.
 SUM: Faster spin means slower precession.
 SUM: The Earth's axis precesses with a 26 000-year period.
 SUM: The simple Ω formula assumes spin angular momentum dominates.
+EV: established | Faster spin means slower precession.
+SRC: OpenStax, University Physics Volume 1, section 11.4 "Precession of a Gyroscope" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/11-4-precession-of-a-gyroscope
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What causes the precession of Earth's axis? | Torques from the Sun and Moon on the Earth's equatorial bulge.
 Q: What is Larmor precession? | The precession of a magnetic moment about a magnetic field at ω = γB, used in MRI.
 M1#physics-u05-14-q1: Doubling a gyroscope's spin rate changes its precession rate by: | ×1/2 | ×2 | ×4 | No change | Ω ∝ 1/ω.
@@ -566,6 +617,9 @@ T: Principal axes | Three mutually perpendicular axes about which L is parallel 
 SUM: A rigid body's motion is translation of its CM plus rotation about it.
 SUM: Unbalanced wheels wobble because L rotates with them and the bearings must supply torque.
 SUM: Treating L as Iω with a scalar I only works about a principal axis.
+EV: established | A rigid body's motion is translation of its CM plus rotation about it.
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: What are principal axes? | Axes about which angular momentum is parallel to angular velocity; the inertia tensor is diagonal in them.
 Q: What is dynamic balancing? | Making the rotation axis a principal axis so no wobbling torque is needed.
 M1#physics-u05-15-q1: A rigid body's general motion can be described as: | Translation of the CM plus rotation about the CM | Rotation only | Translation only | Vibration | Chasles' theorem.
@@ -605,6 +659,9 @@ T: Chandler wobble | The Earth's free precession, about 433 days.
 SUM: Euler's equations explain tumbling, wobble and the stability of spinning bodies.
 SUM: Torque-free, energy and |L| are conserved but ω can wander.
 SUM: With energy loss, only the maximum-I axis is stable.
+EV: established | Euler's equations explain tumbling, wobble and the stability of spinning bodies.
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
 Q: Which axes give stable rotation for a rigid body? | The axes of largest and smallest moment of inertia (in the rigid, no-dissipation case).
 Q: What is the Chandler wobble? | The free nutation of the Earth's rotation axis, with a period of about 433 days.
 M1#physics-u05-16-q1: A book spun about its intermediate axis: | Flips over unstably | Spins steadily | Stops | Speeds up | Intermediate-axis instability.
@@ -645,6 +702,9 @@ T: Euler force | −m ω̇ × r, present if the rotation rate changes.
 SUM: In a rotating frame Newton's laws need fictitious forces.
 SUM: Effective g is reduced and tilted by centrifugal effects.
 SUM: Both frames agree once the frame's motion is accounted for.
+EV: established | In a rotating frame Newton's laws need fictitious forces.
+SRC: OpenStax, College Physics 2e, section 6.4 "Fictitious Forces and Non-inertial Frames: The Coriolis Force" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/6-4-fictitious-forces-and-non-inertial-frames-the-coriolis-force
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: Which fictitious forces appear in a uniformly rotating frame? | Centrifugal and Coriolis.
 Q: Why is effective g smaller at the equator? | Centrifugal effects and the equatorial bulge (greater distance from the centre).
 M1#physics-u05-17-q1: The Coriolis force on a stationary object in a rotating frame is: | Zero | mω^{2}r | 2mωv | mg | It depends on velocity in the rotating frame.
@@ -685,6 +745,9 @@ T: Foucault's pendulum | A pendulum whose swing plane turns at ω sin λ.
 SUM: Centrifugal acts outward on everything; Coriolis acts sideways on moving things.
 SUM: Coriolis is zero at the equator and strongest at the poles.
 SUM: Sinks don't drain the other way across the equator because of Coriolis.
+EV: established | Centrifugal acts outward on everything; Coriolis acts sideways on moving things.
+SRC: OpenStax, College Physics 2e, section 6.4 "Fictitious Forces and Non-inertial Frames: The Coriolis Force" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/6-4-fictitious-forces-and-non-inertial-frames-the-coriolis-force
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: Which way does the Coriolis force deflect moving air in the northern hemisphere? | To the right of its motion.
 Q: Why doesn't Coriolis set the direction of a sink's swirl? | The Rossby number is huge: the effect is far too weak at that size and timescale.
 M1#physics-u05-18-q1: At the equator, the horizontal Coriolis effect on horizontal motion is: | Zero | Maximum | The same as at the poles | Reversed | ∝ sin(latitude).
@@ -726,6 +789,9 @@ T: Tippe top | A truncated sphere with a stem that flips onto its stem when spun
 SUM: A top stays upright while spinning fast enough.
 SUM: As friction slows it, the top passes a stability threshold, wobbles and falls.
 SUM: Energy-losing contact forces drive rising and the tippe-top flip.
+EV: established | A top stays upright while spinning fast enough.
+SRC: Goldstein H., Poole C. and Safko J., Classical Mechanics, 3rd edition, Addison-Wesley | secondary | 2002
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is a sleeping top? | A top spinning upright, fast enough to be stable against small tilts.
 Q: What makes a tippe top flip? | Sliding friction torque at the contact, which raises its centre of mass.
 M1#physics-u05-19-q1: As friction slows a top, its precession rate: | Increases | Decreases | Stays constant | Becomes zero | Ω ∝ 1/ω.
@@ -768,6 +834,9 @@ T: Backspin | Spin from hitting below centre, also called screw or draw.
 SUM: Friction or constraints couple translation and rotation.
 SUM: A solid ball launched sliding without spin rolls at (5/7)v_{0}, losing 2/7 of its KE.
 SUM: Check whether v = ωR; if not, kinetic friction acts until it is.
+EV: established | Friction or constraints couple translation and rotation.
+SRC: OpenStax, University Physics Volume 1, section 11.1 "Rolling Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Why is angular momentum about the contact point conserved for a skidding ball? | Friction acts at that point, so it has no torque about it (and gravity and normal force cancel).
 Q: At what height should a ball be struck to roll immediately? | 7R/5 above the table (2R/5 above the centre), for a solid sphere.
 M1#physics-u05-20-q1: A solid ball sliding with no spin ends up rolling at what fraction of its initial speed? | 5/7 | 2/7 | 1/2 | 1 | From conservation of angular momentum about the contact point.

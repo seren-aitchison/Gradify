@@ -32,6 +32,10 @@ T: Primary energy | Energy in its original form before conversion, as distinct f
 SUM: Energy is conserved but every conversion degrades some to low-grade heat.
 SUM: Efficiencies multiply along conversion chains, and heat engines are capped by the Carnot limit.
 SUM: Power is a rate and energy is an amount, so a 1 kW device running for 3 hours uses 3 kWh.
+EV: established | Energy can't be created or destroyed, only converted between forms, but every conversion wastes some as low-grade heat
+SRC: OpenStax, University Physics Volume 1, section 8.3 "Conservation of Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy
+SRC: OpenStax, University Physics Volume 2, section 4.2 "Heat Engines" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: What is capacity factor? | Actual energy produced divided by the maximum possible at rated power over the same time.
 Q: Why does electrification reduce primary energy use? | Fossil power plants and engines waste most fuel energy as heat; renewables and efficient motors avoid this loss.
 M1#physics-u46-01-q1: Carnot efficiency between 800 K and 300 K is: | 62.5% | 37.5% | 100% | 50% | 1 − 300/800.
@@ -70,6 +74,9 @@ T: Thermalisation | Loss of photon energy above the band gap as heat.
 SUM: Solar cells convert photons above the band gap into current using a p–n junction.
 SUM: The Shockley–Queisser limit caps single junctions at about 34%, while tandems go further.
 SUM: Solar panels lose efficiency when hot.
+EV: established | Solar cells convert sunlight directly into electricity using the photovoltaic effect in semiconductors
+SRC: OpenStax, University Physics Volume 3, section 9.7 "Semiconductor Devices" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices
+SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
 Q: What is the Shockley–Queisser limit? | The maximum efficiency (~33.7%) of a single-junction solar cell under unconcentrated sunlight.
 Q: What is fill factor? | The ratio of maximum power to V_{oc} × I_{sc}, indicating how "square" the I–V curve is.
 M1#physics-u46-02-q1: Thermalisation loss occurs when photons have: | Energy above the band gap | Energy below the gap | No energy | Exactly the gap energy | Excess becomes heat.
@@ -109,6 +116,9 @@ T: Concentration ratio | The factor by which sunlight is concentrated, up to abo
 SUM: Solar thermal systems turn sunlight into heat for water, buildings, industry or power.
 SUM: Concentration reaches power-plant temperatures and molten salt enables storage after sunset.
 SUM: Concentrating systems need direct sunlight, so diffuse conditions give little output.
+EV: established | Solar thermal systems capture sunlight as heat, for hot water, space heating, industrial processes or electricity generation
+SRC: OpenStax, College Physics 2e, section 14.7 "Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/14-7-radiation
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: Why use selective coatings? | High solar absorption with low thermal emission reduces heat loss.
 Q: What advantage does CSP have over PV? | Cheap thermal storage allows electricity after sunset.
 M1#physics-u46-03-q1: Power towers commonly store heat in: | Molten salt | Water ice | Lithium batteries | Compressed air | ~565 °C.
@@ -148,6 +158,9 @@ T: Wind shear | The increase of wind speed with height, v(h) = v_{ref}(h/h_{ref}
 SUM: Wind power scales with the cube of wind speed and with rotor area.
 SUM: The Betz limit caps extraction at 59%, so bigger rotors and taller towers win.
 SUM: Small errors in wind speed estimates give big errors in yield.
+EV: established | Power rises with the cube of wind speed and the square of blade length
+SRC: OpenStax, University Physics Volume 1, section 7.2 "Kinetic Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: What is the Betz limit? | The maximum 59.3% of wind kinetic energy flux a turbine can extract.
 Q: Why do turbines have a cut-out speed? | To prevent damage in very high winds.
 M1#physics-u46-04-q1: Doubling rotor diameter multiplies power by: | 4 | 2 | 8 | 16 | Area ∝ D^{2}.
@@ -184,6 +197,10 @@ T: Run-of-river | Hydro with little storage whose output follows river flow.
 SUM: Hydropower is proportional to flow × head and reaches efficiencies of about 85–95%.
 SUM: It is flexible, and pumped storage dominates grid storage.
 SUM: Hydro is renewable but not impact-free, with large ecological and social effects.
+EV: established | Hydroelectric power converts the gravitational potential energy of water into electricity using turbines
+SRC: OpenStax, College Physics 2e, section 7.3 "Gravitational Potential Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/7-3-gravitational-potential-energy
+SRC: OpenStax, College Physics 2e, section 23.5 "Electric Generators" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: Which turbine suits high head and low flow? | The Pelton wheel.
 Q: What is pumped-storage hydro? | Storing energy by pumping water uphill and later releasing it through turbines.
 M1#physics-u46-05-q1: Hydro plant efficiencies are typically: | 85–95% | 30–40% | 10–20% | 59% max | Very efficient.
@@ -221,6 +238,10 @@ T: Oscillating water column | A wave device where rising water pushes air throug
 SUM: Tides offer predictable power from dense, slow-moving water.
 SUM: Waves offer high power density but tough engineering in harsh environments.
 SUM: Tidal power is predictable but not constant, varying with the tidal cycle.
+EV: established | Tidal and wave energy harness the ocean's motion: tides driven by the Moon and Sun, and waves driven by wind
+SRC: OpenStax, Astronomy 2e, section 4.6 "Ocean Tides and the Moon" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/4-6-ocean-tides-and-the-moon
+SRC: OpenStax, University Physics Volume 1, section 16.4 "Energy and Power of a Wave" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/16-4-energy-and-power-of-a-wave
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: Why can tidal stream turbines be smaller than wind turbines for the same power? | Seawater is about 840 times denser than air.
 Q: What is an oscillating water column? | A wave device where rising water pushes air through a turbine.
 M1#physics-u46-06-q1: Tidal energy's main advantage is: | Predictability | Constant output | Low cost | No environmental effect | Astronomical forcing.
@@ -258,6 +279,9 @@ T: Enhanced geothermal systems | Fracturing hot dry rock to create artificial re
 SUM: Geothermal energy taps Earth's heat for steady power and heating.
 SUM: Efficiency is limited by modest resource temperatures.
 SUM: Reservoirs can deplete if extraction exceeds natural recharge, so reinjection is essential.
+EV: established | Geothermal energy uses heat from Earth's interior, originally from formation and ongoing radioactive decay, for electricity and direct heating
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: What fraction of Earth's heat flow comes from radioactive decay? | About half.
 Q: What is a binary-cycle geothermal plant? | One that uses moderate-temperature water to vaporise a low-boiling working fluid driving the turbine.
 M1#physics-u46-07-q1: The average geothermal gradient is about: | 25–30 K km^{-1} | 1 K km^{-1} | 300 K km^{-1} | 1000 K km^{-1} | Typical continental crust.
@@ -298,6 +322,9 @@ T: Delayed neutrons | Neutrons emitted later by fission products that slow react
 SUM: Fission releases about 200 MeV per event, millions of times more energy per kilogram than burning fuel.
 SUM: Moderated, controlled chain reactions give steady low-carbon power.
 SUM: Reactor control depends on delayed neutrons, because prompt criticality is dangerously fast.
+EV: established | Nuclear fission power splits heavy nuclei like uranium-235, releasing about 200 MeV per fission, millions of times more energy per kilogram than burning fuel
+SRC: OpenStax, University Physics Volume 3, section 10.5 "Fission" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-5-fission
+SRC: Krane K.S., Introductory Nuclear Physics, Wiley | secondary | 1988
 Q: Why is a moderator used in thermal reactors? | To slow neutrons to energies where U-235 fission is much more likely.
 Q: Why do delayed neutrons matter? | They slow reactor response enough to allow mechanical control.
 M1#physics-u46-08-q1: Typical PWR fuel enrichment is: | 3–5% U-235 | 90% U-235 | 0.7% | 50% | Low-enriched uranium.
@@ -337,6 +364,9 @@ T: Ignition | Fusion output exceeding the energy delivered to the target, first 
 SUM: Fusion needs high temperature, density and confinement time, set by the Lawson criterion.
 SUM: Ignition has been shown but net electricity has not yet been achieved.
 SUM: Scientific gain on target is not engineering gain, since the whole plant energy balance counts.
+EV: established | Fusion power aims to reproduce the Sun's energy source on Earth by fusing light nuclei, mainly deuterium and tritium, at temperatures above 100 million kelvin
+SRC: OpenStax, University Physics Volume 3, section 10.6 "Nuclear Fusion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/10-6-nuclear-fusion
+SRC: Chen F.F., Introduction to Plasma Physics and Controlled Fusion, 3rd edition, Springer | secondary | 2016
 Q: What is the Lawson criterion? | A minimum triple product of density, temperature and confinement time needed for net fusion energy.
 Q: Why is lithium needed for D–T fusion? | To breed tritium, which is scarce and radioactive.
 M1#physics-u46-09-q1: D–T fusion releases: | 17.6 MeV | 200 MeV | 1 MeV | 931 MeV | Per reaction.
@@ -374,6 +404,9 @@ T: Energy carrier | Something that stores and moves energy but must first be pro
 SUM: Hydrogen is an energy carrier, not a source, with significant conversion losses.
 SUM: Its best uses are where direct electrification is hard, such as steel and fertiliser.
 SUM: Hydrogen is only as clean as the energy used to make it.
+EV: established | Hydrogen is an energy carrier, not a source: it must be produced using energy, then stored, transported and converted back
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
+SRC: International Energy Agency, World Energy Outlook 2023 | guidance | 2023 | https://www.iea.org/reports/world-energy-outlook-2023
 Q: What is green hydrogen? | Hydrogen produced by electrolysis using renewable electricity.
 Q: Why is hydrogen hard to store? | Very low volumetric energy density, requiring high pressure, cryogenics or chemical carriers.
 M1#physics-u46-10-q1: Hydrogen's gravimetric energy density is about: | 120 MJ kg^{-1} | 46 MJ kg^{-1} | 1 MJ kg^{-1} | 10 kJ kg^{-1} | Highest of fuels.
@@ -412,6 +445,9 @@ T: PEMFC | Proton exchange membrane fuel cell operating at about 80 °C with pla
 SUM: Fuel cells convert chemical energy directly into electricity without combustion.
 SUM: Their efficiency is limited by ΔG/ΔH and electrochemical losses, not Carnot.
 SUM: Fuel cell efficiency falls at high current density.
+EV: established | Because they aren't heat engines, they can exceed Carnot-limited efficiencies, and their only exhaust with hydrogen fuel is water
+SRC: Schroeder D.V., An Introduction to Thermal Physics, Addison-Wesley | secondary | 2000
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: Why are fuel cells not Carnot-limited? | They convert chemical energy electrochemically, not via heat.
 Q: What are the three main voltage losses? | Activation, ohmic and mass-transport (concentration) losses.
 M1#physics-u46-11-q1: The reversible H_{2}/O_{2} cell voltage is: | 1.23 V | 0.5 V | 3.7 V | 12 V | ΔG/2F.
@@ -451,6 +487,9 @@ T: Thermal runaway | Self-heating chain of exothermic reactions in a cell, possi
 SUM: Batteries store energy by redox reactions.
 SUM: Voltage comes from electrode chemistry and capacity from how much charge the electrodes can host.
 SUM: Fast charging and extreme temperatures accelerate degradation, with lithium plating a common failure path.
+EV: established | Batteries store energy chemically and release it as electricity through redox reactions
+SRC: OpenStax, University Physics Volume 2, section 10.1 "Electromotive Force" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/10-1-electromotive-force
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: What is the SEI? | The solid electrolyte interphase, a passivating film on the anode formed by electrolyte decomposition.
 Q: Why is LFP popular for grid and some EVs? | It is safer, cheaper and longer-lived, though with lower energy density.
 M1#physics-u46-12-q1: A 1C rate discharges a battery in: | 1 hour | 1 minute | 10 hours | 1 day | Definition of C-rate.
@@ -489,6 +528,9 @@ T: Ragone | A plot of specific energy versus specific power for storage technolo
 SUM: Supercapacitors store energy electrostatically with stored energy ½CV^{2}.
 SUM: They trade energy density for high power and long cycle life.
 SUM: Usable energy is less than ½CV^{2} because voltage falls during discharge.
+EV: established | Supercapacitors store energy electrostatically at electrode–electrolyte interfaces, delivering power quickly and surviving hundreds of thousands of cycles
+SRC: OpenStax, University Physics Volume 2, section 8.3 "Energy Stored in a Capacitor" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: Why do supercapacitors have huge capacitance? | Enormous electrode surface area and nanometre charge separation.
 Q: What is a Ragone plot? | A chart of specific energy versus specific power for storage technologies.
 M1#physics-u46-13-q1: Supercapacitor cycle life is typically: | Over 100 000 cycles | 500 cycles | 10 cycles | 1 cycle | Electrostatic, no chemical change.
@@ -529,6 +571,9 @@ T: RTG | Radioisotope thermoelectric generator using Pu-238 decay heat.
 SUM: Thermoelectrics convert heat and electricity directly with no moving parts.
 SUM: The figure of merit ZT = S^{2}σT/κ sets efficiency.
 SUM: Good electrical conductors usually conduct heat well too, which limits ZT.
+EV: established | Thermoelectric devices convert heat directly into electricity (Seebeck effect) or use electricity to pump heat (Peltier effect), with no moving parts
+SRC: OpenStax, University Physics Volume 2, section 4.2 "Heat Engines" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines
+SRC: Ashcroft N.W. and Mermin N.D., Solid State Physics, Holt, Rinehart and Winston | secondary | 1976
 Q: What is the Seebeck effect? | Generation of voltage from a temperature difference across a material.
 Q: What powers Voyager? | Radioisotope thermoelectric generators using Pu-238 decay heat.
 M1#physics-u46-14-q1: A high ZT requires: | High S and σ, low κ | High κ | Low S | Metals only | Phonon glass, electron crystal.
@@ -565,6 +610,10 @@ T: Vapour-compression cycle | Evaporator, compressor, condenser and expansion va
 SUM: Heat pumps move rather than make heat, giving COPs of 3–4.
 SUM: Small temperature lifts maximise efficiency, so low-temperature radiators help.
 SUM: Heat pumps work in cold climates, but COP drops in very cold weather.
+EV: established | Heat pumps move heat from a cold place to a warm one using work, delivering three to four units of heat per unit of electricity
+SRC: OpenStax, University Physics Volume 2, section 4.3 "Refrigerators and Heat Pumps" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps
+SRC: OpenStax, College Physics 2e, section 15.5 "Applications of Thermodynamics: Heat Pumps and Refrigerators" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/15-5-applications-of-thermodynamics-heat-pumps-and-refrigerators
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: What is the COP of a heat pump? | Heat delivered divided by work input.
 Q: Why do underfloor heating systems suit heat pumps? | They run at low water temperatures, reducing the temperature lift and raising COP.
 M1#physics-u46-15-q1: Heating COP is greater than cooling COP by: | 1 | 0 | 2 | 10 | Q_{h} = Q_{c} + W.
@@ -603,6 +652,9 @@ T: Degree-days | A measure used to estimate seasonal heating needs.
 SUM: Energy efficiency gives the same service with less energy.
 SUM: Insulation, LEDs, heat pumps and variable-speed drives give big gains.
 SUM: Efficiency gains can be partly offset by rebound effects.
+EV: established | Energy efficiency means getting the same service, such as warmth, light, motion or computation, with less energy
+SRC: OpenStax, College Physics 2e, section 7.9 "World Energy Use" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/7-9-world-energy-use
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: What is a U-value? | Heat flow per unit area per kelvin through a building element.
 Q: What is the rebound effect? | Increased consumption that offsets part of efficiency savings.
 M1#physics-u46-16-q1: Fan power scales with speed as: | n^{3} | n | n^{2} | constant | Affinity laws.
@@ -645,6 +697,9 @@ T: Arbitrage | Buying electricity when cheap and selling it when expensive.
 SUM: Grid storage matches supply and demand across timescales from seconds to seasons.
 SUM: A mix of technologies is needed for a renewable grid.
 SUM: Power rating and energy capacity are different, so a 100 MW battery may hold only 1 hour of energy.
+EV: established | Grid storage stores electricity when supply exceeds demand and releases it later, balancing variable wind and solar
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
+SRC: International Energy Agency, World Energy Outlook 2023 | guidance | 2023 | https://www.iea.org/reports/world-energy-outlook-2023
 Q: What fraction of global grid storage is pumped hydro? | About 90% of energy capacity.
 Q: Why are flow batteries suited to long duration? | Energy is stored in tanks of electrolyte, scalable independently of power.
 M1#physics-u46-17-q1: Round-trip efficiency of lithium-ion is about: | 85–95% | 30% | 50% | 99.9% | High efficiency.
@@ -683,6 +738,10 @@ T: Corona discharge | Loss from ionisation of air around high-voltage lines.
 SUM: High voltage cuts current and hence I^{2}R losses.
 SUM: HVDC wins for long distances, undersea links and asynchronous grids.
 SUM: Losses scale with current squared, so raising voltage is key to efficient transmission.
+EV: established | High voltages reduce resistive losses, and long-distance HVDC links connect renewable resources across countries and seas
+SRC: OpenStax, University Physics Volume 2, section 15.6 "Transformers" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers
+SRC: OpenStax, College Physics 2e, section 20.4 "Electric Power and Energy" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: Why is electricity transmitted at high voltage? | To reduce current and hence I^{2}R losses for the same power.
 Q: When is HVDC preferred? | For long distances, undersea cables and connecting asynchronous grids.
 M1#physics-u46-18-q1: Doubling transmission voltage changes losses by: | 1/4 | 1/2 | 2 | 4 | Loss ∝ 1/V^{2}.
@@ -719,6 +778,9 @@ T: Integrated assessment models | Models linking energy, economy, land use and c
 SUM: Energy models optimise or simulate systems hourly to find reliable low-cost decarbonisation pathways.
 SUM: Their answers depend on assumptions such as discount rates, cost projections and weather years.
 SUM: LCOE alone ignores when and where energy is produced.
+EV: established | Energy systems models simulate how energy is supplied, converted, stored and used across a region over time
+SRC: International Energy Agency, World Energy Outlook 2023 | guidance | 2023 | https://www.iea.org/reports/world-energy-outlook-2023
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: What does LCOE represent? | The average discounted lifetime cost per unit of electricity generated.
 Q: What is a dunkelflaute? | A prolonged period of low wind and low sunshine, stressing renewable systems.
 M1#physics-u46-19-q1: PyPSA is an example of: | An open energy system optimisation model | A battery chemistry | A wind turbine | A grid code | Python for Power System Analysis.
@@ -758,6 +820,9 @@ T: Energy payback time | The time to generate the energy used to build a system.
 SUM: Life-cycle analysis counts cradle-to-grave energy use and emissions.
 SUM: Payback times and EROI show whether technologies deliver net benefits.
 SUM: Comparing LCAs with different boundaries or functional units can mislead.
+EV: established | Life-cycle analysis counts energy use and emissions over a product's whole life, from extracting raw materials to manufacturing, operation and disposal
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
+SRC: International Energy Agency, World Energy Outlook 2023 | guidance | 2023 | https://www.iea.org/reports/world-energy-outlook-2023
 Q: What is a functional unit in LCA? | The quantified service used as the basis for comparison, e.g. 1 kWh of electricity.
 Q: What is EROI? | Lifetime energy delivered divided by energy invested.
 M1#physics-u46-20-q1: Wind power's lifecycle carbon intensity is roughly: | 11 g CO_{2}e kWh^{-1} | 500 g | 820 g | 0 g exactly | Very low.
@@ -795,6 +860,9 @@ T: Carbon budget | The remaining CO_{2} that can be emitted while limiting warmi
 SUM: Energy policy balances security, affordability and sustainability.
 SUM: Renewables, efficiency and electrification can serve all three if supply chains and grids are secure.
 SUM: Shifting from fossil fuels to minerals changes, rather than removes, supply-chain risks.
+EV: established | Energy security means reliable, affordable access to energy; sustainability means meeting today's needs without harming future generations or the climate
+SRC: International Energy Agency, World Energy Outlook 2023 | guidance | 2023 | https://www.iea.org/reports/world-energy-outlook-2023
+SRC: MacKay D.J.C., Sustainable Energy: Without the Hot Air, UIT Cambridge | secondary | 2009 | https://www.withouthotair.com/
 Q: What is the energy trilemma? | Balancing energy security, affordability and environmental sustainability.
 Q: What does the Kaya identity decompose? | Emissions into population, wealth per person, energy intensity and carbon intensity.
 M1#physics-u46-21-q1: Roughly what fraction of greenhouse emissions comes from energy? | Three quarters | One tenth | All | One half exactly | Including transport, heat, industry.

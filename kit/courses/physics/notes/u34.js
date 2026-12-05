@@ -27,6 +27,9 @@ T: Thermal fluctuations | Random thermal energy; at the nanoscale k_{B}T ≈ 4 p
 SUM: Living things obey the same physical laws as everything else but operate far from equilibrium, using energy flows to maintain order.
 SUM: At the nanoscale, k_{B}T ≈ 4 pN nm is comparable to molecular forces and motor steps.
 SUM: Life decreases entropy locally by increasing it more in the environment.
+EV: established | Living things obey the same physical laws as everything else but operate far from equilibrium, using energy flows to build and maintain order
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
 Q: What is k_{B}T at body temperature? | About 4.3 × 10^{-21} J, or ~4 pN nm.
 Q: What is Kleiber's law? | Metabolic rate scales as body mass to the 3/4 power.
 M1#physics-u34-01-q1: ATP hydrolysis releases about: | 20 k_{B}T | 1 k_{B}T | 1000 k_{B}T | 0.1 k_{B}T | ~50 kJ mol^{-1}.
@@ -60,6 +63,9 @@ T: Inverted pendulum | The model of walking, which exchanges kinetic and potenti
 SUM: Biomechanics applies mechanics to bones, muscles, joints and locomotion.
 SUM: Muscles are weak in mechanical advantage but fast; joint forces can be several times body weight.
 SUM: Strength scales with cross-sectional area and weight with volume, so larger animals need disproportionately thick bones.
+EV: established | Biomechanics applies mechanics to living bodies: how bones carry loads, muscles produce force and joints move
+SRC: OpenStax, College Physics 2e, section 9.6 "Forces and Torques in Muscles and Joints" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: Why are most human limb levers third-class? | Muscles attach close to joints, giving speed and range at the cost of force.
 Q: How do tendons save energy in running? | They store elastic energy on landing and return it at push-off.
 M1#physics-u34-02-q1: Walking resembles: | An inverted pendulum | A spring | A rocket | A wheel | Energy exchange.
@@ -97,6 +103,9 @@ T: Strouhal number | About 0.2–0.4 for efficient swimmers and flyers.
 SUM: Biological fluid dynamics explains how organisms pump, breathe, swim and fly.
 SUM: Poiseuille flow scales as r^{4}, so narrowing an artery's radius by 25% cuts flow to about a third.
 SUM: Bacteria swim in a viscous low-Re world, while fish and birds use vortex shedding and lift.
+EV: established | Biological fluid dynamics explains how organisms pump, breathe, swim and fly
+SRC: OpenStax, College Physics 2e, section 12.4 "Viscosity and Laminar Flow; Poiseuille’s Law" | secondary | 2022
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: Why does arterial narrowing matter so much? | Flow depends on the fourth power of radius.
 Q: How do bacteria swim at low Reynolds number? | By rotating helical flagella, a non-reciprocal motion.
 M1#physics-u34-03-q1: Murray's law describes: | Optimal branching of blood vessels | Heart rate | Swimming speed | Diffusion | r^{3} conservation.
@@ -131,6 +140,9 @@ T: Bulk flow | Movement of material by circulation, lungs and gills, needed abov
 SUM: Diffusion is fast over micrometres but painfully slow over centimetres.
 SUM: Because diffusion time ∝ distance^{2}, organisms larger than ~1 mm need circulatory systems, lungs and gills.
 SUM: Net diffusive flux arises statistically from concentration differences.
+EV: established | Diffusion is fast over micrometres but painfully slow over centimetres
+SRC: OpenStax, College Physics 2e, section 12.7 "Molecular Transport Phenomena: Diffusion, Osmosis, and Related Processes" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: State Fick's first law. | Diffusive flux is proportional to the concentration gradient: J = −D dc/dx.
 Q: Why do large organisms need circulatory systems? | Diffusion is far too slow over large distances (time ∝ distance squared).
 M1#physics-u34-04-q1: Diffusion time scales with distance as: | Distance squared | Distance | Square root of distance | Distance cubed | ⟨x^{2}⟩ = 2Dt.
@@ -164,6 +176,10 @@ T: Turgor pressure | Pressure that gives plants rigidity.
 SUM: Cell membranes control what enters and leaves cells.
 SUM: Water moves by osmosis towards higher solute concentration, with osmotic pressure Π = cRT.
 SUM: The sodium–potassium pump maintains ion gradients that set the membrane potential and drive nerve signals.
+EV: established | Water moves by osmosis towards higher solute concentration, while ions are pumped against gradients using energy
+SRC: OpenStax, College Physics 2e, section 12.7 "Molecular Transport Phenomena: Diffusion, Osmosis, and Related Processes" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What is osmotic pressure? | The pressure needed to stop water flowing across a semipermeable membrane into a more concentrated solution.
 Q: What does the sodium–potassium pump do? | Uses ATP to pump 3 Na^{+} out and 2 K^{+} into cells.
 M1#physics-u34-05-q1: Red blood cells placed in pure water: | Swell and burst | Shrink | Stay the same | Freeze | Hypotonic.
@@ -200,6 +216,9 @@ T: Thermoregulation | Holding body temperature by balancing metabolic heat with 
 SUM: Living systems use free energy from food or light to drive the reactions that build and maintain them.
 SUM: Muscle efficiency is about 25% and the brain uses about 20% of the body's energy.
 SUM: Cells are open systems kept far from equilibrium; stopping energy flow leads to equilibrium: death.
+EV: established | Living systems obey the laws of thermodynamics, using free energy from food or light to drive the reactions that build and maintain them
+SRC: OpenStax, College Physics 2e, section 7.8 "Work, Energy, and Power in Humans" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/7-8-work-energy-and-power-in-humans
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: How do cells drive unfavourable reactions? | By coupling them to favourable ones, usually ATP hydrolysis.
 Q: What is chemiosmosis? | Using a proton gradient across a membrane to drive ATP synthesis.
 M1#physics-u34-06-q1: The human brain uses about what fraction of resting energy? | 20% | 2% | 50% | 80% | ~20 W.
@@ -231,6 +250,9 @@ T: Brownian ratchets | Motors that rectify thermal noise, using ATP to bias rand
 SUM: Molecular motors are proteins that turn chemical energy into mechanical work.
 SUM: Kinesin does about 12 k_{B}T of work per 8 nm step, about 50% efficient.
 SUM: Motors rectify thermal noise rather than fighting it, consuming energy so the second law holds.
+EV: established | Molecular motors are proteins that turn chemical energy into mechanical work
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
 Q: How does kinesin move? | Hand-over-hand along microtubules, 8 nm per ATP.
 Q: What powers ATP synthase? | A proton gradient driving rotation of its F_{0} unit.
 M1#physics-u34-07-q1: Myosin interacts with: | Actin | Microtubules | DNA | Lipids | Muscle contraction.
@@ -266,6 +288,9 @@ T: Allostery | Binding at one site changing another site's shape, as in haemoglo
 SUM: Proteins fold, flex and change shape to function, from femtosecond vibrations to millisecond changes.
 SUM: Folding is a biased search down a funnel-shaped energy landscape, not a random search.
 SUM: AlphaFold predicts structures from sequences with near-experimental accuracy.
+EV: established | Proteins fold, flex and change shape to function, and folding is a search of a vast energy landscape
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: What is Levinthal's paradox? | Random conformational search would take impossibly long, yet proteins fold quickly.
 Q: What did AlphaFold achieve? | Highly accurate protein structure prediction from amino acid sequences.
 M1#physics-u34-08-q1: Protein folding is driven mainly by: | The hydrophobic effect | Gravity | Magnetism | Covalent bonds forming | Burying non-polar groups.
@@ -299,6 +324,9 @@ T: Nucleosomes | Structures in which DNA wraps about 1.7 turns (147 bp) around h
 SUM: DNA is a long, stiff-but-flexible polymer whose bending, twisting and stretching govern packing, reading and copying.
 SUM: About 2 m of DNA is packed into a ~6 μm nucleus by wrapping around histones into chromatin.
 SUM: Magnetic and optical tweezers measure forces on individual DNA molecules in piconewtons.
+EV: established | DNA's mechanical properties, bending, twisting and stretching, govern how it's packed into cells, read and copied
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: What is DNA's persistence length? | About 50 nm (~150 base pairs).
 Q: How is 2 m of DNA packed into a cell nucleus? | Wrapped around histones into nucleosomes and folded into chromatin.
 M1#physics-u34-09-q1: DNA's rise per base pair is: | 0.34 nm | 3.4 nm | 2 nm | 50 nm | B-DNA.
@@ -335,6 +363,9 @@ T: Electroporation | Strong pulses that open pores, used to deliver DNA and drug
 SUM: Cell membranes are thin, fluid sheets of lipids with embedded proteins.
 SUM: They self-assemble through the hydrophobic effect and are easy to bend but hard to stretch.
 SUM: A resting potential of about −70 mV gives a field of about 10^{7} V m^{-1} across the membrane.
+EV: established | Cell membranes are thin, fluid sheets of lipids with embedded proteins
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: Why do lipids self-assemble into bilayers? | The hydrophobic effect drives tails away from water.
 Q: What is the fluid mosaic model? | Membranes as 2D fluids with lipids and proteins free to move laterally.
 M1#physics-u34-10-q1: Membrane capacitance is about: | 1 μF cm^{-2} | 1 F m^{-2} only in nerves | 1 pF cm^{-2} | 100 μF cm^{-2} | Thin dielectric.
@@ -367,6 +398,9 @@ T: Resting potential | About −70 mV, dominated by K^{+} permeability.
 SUM: Electrophysiology studies membrane potentials, ion currents, nerve impulses and heartbeats.
 SUM: The K^{+} Nernst potential is about −90 mV and the resting potential about −70 mV.
 SUM: The pump maintains gradients, while permeability, mainly to K^{+}, sets the resting potential.
+EV: established | Electrophysiology studies membrane potentials, ion currents, nerve impulses and heartbeats
+SRC: OpenStax, College Physics 2e, section 20.7 "Nerve Conduction–Electrocardiograms" | secondary | 2022
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What is the Nernst potential? | The membrane voltage at which an ion's diffusive and electrical driving forces balance.
 Q: What does patch clamping measure? | Currents through individual ion channels or small membrane patches.
 M1#physics-u34-11-q1: The resting membrane potential is mainly set by permeability to: | K^{+} | Na^{+} | Ca^{2+} | Cl^{−} | Leak channels.
@@ -398,6 +432,9 @@ T: Channelopathies | Diseases of ion channels such as cystic fibrosis and long-Q
 SUM: Ion channels are protein pores that let specific ions cross membranes rapidly.
 SUM: They open and close in response to voltage, chemicals or force; single channels flick randomly between states.
 SUM: Selectivity comes from the energetics of shedding water, not pore size alone.
+EV: established | Ion channels are protein pores that let specific ions cross membranes rapidly, opening and closing in response to voltage, chemicals or force
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: How do potassium channels select K^{+} over smaller Na^{+}? | The selectivity filter mimics K^{+}'s water shell, making it energetically favourable only for K^{+}.
 Q: What are mechanosensitive channels? | Channels opened by membrane tension, used in touch and hearing.
 M1#physics-u34-12-q1: Tetrodotoxin blocks: | Voltage-gated sodium channels | Potassium channels | Water channels | Chloride channels | Pufferfish toxin.
@@ -433,6 +470,10 @@ T: Saltatory conduction | Conduction jumping between nodes of Ranvier in myelina
 SUM: Action potentials are all-or-nothing spikes driven by voltage-gated Na^{+} and K^{+} channels.
 SUM: Hodgkin and Huxley's model of ion conductances predicts spike shape and speed.
 SUM: Action potentials don't weaken with distance; they're regenerated along the axon.
+EV: established | Action potentials are brief, all-or-nothing spikes of membrane voltage that travel along axons
+SRC: OpenStax, College Physics 2e, section 20.7 "Nerve Conduction–Electrocardiograms" | secondary | 2022
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What causes the rising phase of an action potential? | Opening of voltage-gated sodium channels letting Na^{+} flow in.
 Q: How does myelination speed conduction? | Signals jump between nodes of Ranvier (saltatory conduction).
 M1#physics-u34-13-q1: Hodgkin and Huxley studied: | Squid giant axons | Frog hearts | Human brains | Plants | Large axons.
@@ -468,6 +509,9 @@ T: Sparse coding | Coding with few spikes, favoured because spikes are energetic
 SUM: Neurons combine thousands of inputs and encode information in spike patterns.
 SUM: The brain's ~86 billion neurons run on about 20 W, favouring sparse coding.
 SUM: Artificial neural networks are inspired by, but differ greatly from, biological neurons.
+EV: established | Neurons combine thousands of inputs, transform them and encode information in spike patterns
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: What is synaptic plasticity? | Activity-dependent changes in synapse strength, underlying learning and memory.
 Q: What is rate coding? | Encoding information in neurons' firing frequency.
 M1#physics-u34-14-q1: The human brain has about: | 86 billion neurons | 1 million | 86 trillion | 1000 | ~10^{11}.
@@ -506,6 +550,9 @@ T: Hill's force–velocity relation | (F + a)(v + b) = constant: maximum force a
 SUM: Muscles contract when myosin motors pull actin filaments past each other, driven by ATP and triggered by calcium.
 SUM: Maximum power occurs at about ⅓ of maximum speed and force.
 SUM: Muscle stress is about 0.3 MPa regardless of species, so force ∝ cross-sectional area.
+EV: established | Muscles contract when myosin motors pull on actin filaments, sliding them past each other, driven by ATP and triggered by calcium
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
 Q: What triggers muscle contraction? | Calcium release exposing myosin binding sites on actin.
 Q: What is Hill's force–velocity relation? | Muscle force decreases hyperbolically as shortening speed increases.
 M1#physics-u34-15-q1: Muscle contraction is powered by: | ATP hydrolysis by myosin | Electricity directly | Heat | Gravity | Molecular motors.
@@ -541,6 +588,9 @@ T: Focal adhesions | Sites where cells grip their surroundings and sense force.
 SUM: Cells have shape, stiffness and the ability to move, divide and exert forces.
 SUM: Cells sense mechanical cues: stem cells on soft gels become neurons, on stiff gels bone-like cells.
 SUM: Cell mechanics is controlled actively by the cytoskeleton.
+EV: established | Cells' internal skeleton and adhesions let them sense and respond to mechanical cues
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: What is mechanotransduction? | The process by which cells sense and respond to mechanical forces.
 Q: What are the three cytoskeletal filament types? | Actin filaments, microtubules and intermediate filaments.
 M1#physics-u34-16-q1: Stem cells on stiff substrates tend to become: | Bone-like cells | Neurons | Fat cells always | Blood cells | Matrix stiffness.
@@ -577,6 +627,9 @@ T: Elastography | Imaging that maps tissue stiffness to detect tumours and liver
 SUM: Tissues combine cells and extracellular matrix into materials from soft brain to stiff bone.
 SUM: Soft tissues stiffen as collagen fibres straighten, giving J-shaped stress–strain curves.
 SUM: Biological tissues are mostly nonlinear, anisotropic and time-dependent.
+EV: established | Tissues combine cells and extracellular matrix into materials with mechanical properties from soft brain to stiff bone
+SRC: OpenStax, College Physics 2e, section 5.3 "Elasticity: Stress and Strain" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/5-3-elasticity-stress-and-strain
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What is Wolff's law? | Bone remodels to adapt its structure to the loads it carries.
 Q: What is elastography? | Imaging that maps tissue stiffness, often using ultrasound or MRI.
 M1#physics-u34-17-q1: Bone's Young's modulus is about: | 10–20 GPa | 1 kPa | 200 GPa | 1 MPa | Composite.
@@ -612,6 +665,9 @@ T: Acoustic impedance | The property whose changes produce ultrasound echoes.
 SUM: Medical imaging uses different interactions of radiation or waves with tissue to see inside the body.
 SUM: Clinicians weigh diagnostic benefit against radiation dose, availability and patient factors.
 SUM: Every modality shows a physical property, not anatomy directly.
+EV: established | Each imaging method relies on a different interaction of radiation or waves with tissue
+SRC: OpenStax, College Physics 2e, section 32.1 "Diagnostics and Medical Imaging" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-1-diagnostics-and-medical-imaging
+SRC: Bushberg J.T., Seibert J.A., Leidholdt E.M. and Boone J.M., The Essential Physics of Medical Imaging, 3rd edition, Lippincott Williams & Wilkins | secondary | 2012
 Q: What does CT measure? | X-ray attenuation in thin slices, reconstructed into 3D images.
 Q: Why is MRI good for soft tissue? | Its contrast depends on proton density and relaxation times, which differ between soft tissues.
 M1#physics-u34-18-q1: Which modality uses no ionising radiation? | MRI | CT | PET | X-ray | Magnetic and RF fields.
@@ -649,6 +705,9 @@ T: Double-strand breaks | DNA damage that is lethal if misrepaired; about 40 per
 SUM: Ionising radiation damages DNA directly or indirectly through free radicals.
 SUM: The linear–quadratic model and α/β ratios guide fractionation in radiotherapy.
 SUM: Deterministic effects have thresholds, while stochastic cancer risk is about 5% per Sv.
+EV: established | Radiation biology studies how ionising radiation damages cells and tissues
+SRC: OpenStax, College Physics 2e, section 32.2 "Biological Effects of Ionizing Radiation" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What is the linear–quadratic model? | Cell survival S = e^{−(αD + βD^{2})} after dose D.
 Q: Why is radiotherapy fractionated? | Normal tissues repair between fractions better than tumours, improving the therapeutic ratio.
 M1#physics-u34-19-q1: Most X-ray DNA damage is: | Indirect, via free radicals | Direct only | From heat | From magnetism | Water radiolysis.
@@ -685,6 +744,10 @@ T: Confocal | Microscopy with a pinhole that rejects out-of-focus light for opti
 SUM: Optical microscope resolution is limited by diffraction to about half the wavelength, about 200 nm.
 SUM: Contrast methods such as phase contrast reveal transparent cells in detail.
 SUM: Magnification beyond what the optics can resolve reveals no new detail.
+EV: established | The resolution of optical microscopes is limited by diffraction to about half the wavelength
+SRC: OpenStax, College Physics 2e, section 26.4 "Microscopes" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/26-4-microscopes
+SRC: OpenStax, College Physics 2e, section 27.6 "Limits of Resolution: The Rayleigh Criterion" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/27-6-limits-of-resolution-the-rayleigh-criterion
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What limits optical microscope resolution? | Diffraction: about 0.61λ/NA.
 Q: How does phase contrast microscopy work? | It converts phase shifts from transparent specimens into intensity differences.
 M1#physics-u34-20-q1: Confocal microscopy improves: | Optical sectioning by rejecting out-of-focus light | Lateral resolution beyond diffraction greatly | Colour | Speed | Pinhole.
@@ -718,6 +781,9 @@ T: GFP | Green fluorescent protein from jellyfish, used as a label.
 SUM: Fluorescence microscopy labels molecules with fluorescent tags and images them with high contrast.
 SUM: Super-resolution methods reach tens of nanometres or better by molecular switching or nonlinear effects.
 SUM: Photobleaching, phototoxicity and labelling limit what can be seen.
+EV: established | Fluorescence microscopy labels molecules with fluorescent tags and images them with high contrast
+SRC: OpenStax, College Physics 2e, section 30.5 "Applications of Atomic Excitations and De-Excitations" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/30-5-applications-of-atomic-excitations-and-de-excitations
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
 Q: What is GFP? | Green fluorescent protein from jellyfish, used to tag proteins genetically.
 Q: How do PALM and STORM beat the diffraction limit? | By activating sparse single molecules and localising each precisely.
 M1#physics-u34-21-q1: STED microscopy uses: | A depletion beam to narrow the fluorescent spot | X-rays | Electrons | Sound | Stimulated emission depletion.
@@ -752,6 +818,9 @@ T: Jarzynski equality | A relation recovering equilibrium free energies from non
 SUM: Single-molecule techniques watch and manipulate individual biomolecules rather than averages.
 SUM: They revealed kinesin's 8 nm steps and heterogeneity hidden in bulk averages.
 SUM: Variability between molecules is real information, not just noise.
+EV: established | Single-molecule techniques watch and manipulate individual biomolecules rather than averages over billions
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
 Q: What can optical tweezers measure? | Piconewton forces and nanometre displacements of single molecules.
 Q: How does nanopore sequencing work? | DNA passing through a pore changes the ionic current in base-specific ways.
 M1#physics-u34-22-q1: Optical tweezers were developed by: | Arthur Ashkin | Watson | Rutherford | Planck | Nobel 2018.
@@ -789,6 +858,9 @@ T: Turing patterns | Spots and stripes created by reaction–diffusion.
 SUM: Cells process information through networks of interacting genes, proteins and metabolites.
 SUM: With few molecules per cell, gene expression is noisy, and cells both exploit and suppress noise.
 SUM: Behaviour depends on rates, delays and noise, not just network diagrams.
+EV: established | Cells process information through networks of interacting genes, proteins and metabolites
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What does positive feedback enable in cells? | Bistable switches and irreversible decisions.
 Q: What are Turing patterns? | Spatial patterns formed by reaction–diffusion of interacting chemicals.
 M1#physics-u34-23-q1: The repressilator is a: | Synthetic oscillating gene circuit | Protein | Virus | Microscope | Three repressors in a loop.
@@ -825,6 +897,9 @@ T: Kinetic proofreading | An energy-consuming delay step that gives wrong substr
 SUM: Statistical physics explains how collective behaviour emerges from many interacting parts.
 SUM: Selection acts like an energy and genetic drift like temperature in population genetics.
 SUM: Living systems aren't at thermal equilibrium, so equilibrium statistical mechanics applies only partly.
+EV: established | Collective behaviour in biology emerges from many interacting parts
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
+SRC: Phillips R., Kondev J., Theriot J. and Garcia H., Physical Biology of the Cell, 2nd edition, Garland Science | secondary | 2012
 Q: What is active matter? | Systems made of self-propelled units that consume energy, showing collective motion.
 Q: What is kinetic proofreading? | An energy-consuming mechanism that improves molecular recognition accuracy beyond equilibrium limits.
 M1#physics-u34-24-q1: The Vicsek model describes: | Flocking of self-propelled particles | Protein folding | DNA replication | Muscle contraction | Collective motion.
@@ -859,6 +934,9 @@ T: Force field | The model of interactions whose accuracy limits simulations.
 SUM: Computational biophysics uses simulations and data analysis from atomic motions to whole-cell models.
 SUM: Machine learning such as AlphaFold now combines with physics-based methods.
 SUM: A simulation is only as reliable as its model, so it must be validated against experimental data.
+EV: established | Computational biophysics uses simulations and data analysis to study biological molecules and systems
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
+SRC: Nelson P., Biological Physics: Energy, Information, Life, W.H. Freeman | secondary | 2004
 Q: What is QM/MM? | Treating a reactive region quantum mechanically and the rest with classical force fields.
 Q: Why are coarse-grained models used? | They group atoms into larger beads, reaching longer times and sizes.
 M1#physics-u34-25-q1: AlphaFold predicts: | Protein structures | Weather | Galaxies | Stock prices | From sequence.

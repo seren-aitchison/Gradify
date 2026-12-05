@@ -23,6 +23,10 @@ T: Angular frequency | ω = 2πf, in rad s^{-1}.
 SUM: Periodic motion repeats itself after a fixed time, the period.
 SUM: Near a stable equilibrium any smooth potential looks like a parabola, so small oscillations are simple harmonic.
 SUM: Frequency f and angular frequency ω differ by 2π.
+EV: established | Periodic motion repeats itself after a fixed time, the period.
+SRC: OpenStax, College Physics 2e, section 16.2 "Period and Frequency in Oscillations" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-2-period-and-frequency-in-oscillations
+SRC: OpenStax, University Physics Volume 1, section 15.1 "Simple Harmonic Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What two ingredients does an oscillator need? | A restoring force and inertia.
 Q: Why are small oscillations about equilibrium usually simple harmonic? | Near a minimum the potential energy is approximately quadratic.
 M1#physics-u06-01-q1: A pendulum makes 20 swings in 30 s. Its period is: | 1.5 s | 0.67 s | 30 s | 600 s | T = 30/20.
@@ -66,6 +70,10 @@ T: Isochronism | The period of SHM does not depend on amplitude.
 SUM: In SHM displacement varies sinusoidally, x = A cos(ωt + φ).
 SUM: Maximum speed Aω occurs at equilibrium; maximum acceleration Aω^{2} at the extremes.
 SUM: A bouncing ball is periodic but isn't SHM.
+EV: established | In SHM displacement varies sinusoidally, x = A cos(ωt + φ).
+SRC: OpenStax, University Physics Volume 1, section 15.1 "Simple Harmonic Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion
+SRC: OpenStax, College Physics 2e, section 16.3 "Simple Harmonic Motion: A Special Periodic Motion" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-3-simple-harmonic-motion-a-special-periodic-motion
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: State the defining condition for SHM. | Acceleration is proportional to displacement and opposite in direction: a = −ω^{2}x.
 Q: Where is the speed greatest in SHM? | At the equilibrium position.
 M1#physics-u06-02-q1: In SHM, acceleration is greatest: | At maximum displacement | At equilibrium | Halfway | It is constant | |a| = ω^{2}|x|.
@@ -110,6 +118,10 @@ T: Antiphase | A phase difference of π.
 SUM: An oscillation is fully specified by its amplitude, angular frequency and phase constant.
 SUM: Initial conditions fix A and φ; the system's physics sets ω.
 SUM: Phase difference is Δφ = 2πΔt/T, and 2π rad = 360° = 1 cycle.
+EV: established | An oscillation is fully specified by its amplitude, angular frequency and phase constant.
+SRC: OpenStax, College Physics 2e, section 16.2 "Period and Frequency in Oscillations" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-2-period-and-frequency-in-oscillations
+SRC: OpenStax, University Physics Volume 1, section 15.1 "Simple Harmonic Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What determines the amplitude and phase of an oscillator? | Its initial conditions (initial displacement and velocity).
 Q: What does a phase difference of π mean? | The oscillations are in antiphase: one is at a maximum when the other is at a minimum.
 M1#physics-u06-03-q1: x = 0.2 cos(5t + π/3). The amplitude and ω are: | 0.2 m, 5 rad s^{-1} | 5 m, 0.2 rad s^{-1} | 0.2 m, π/3 | 0.4 m, 5 | Read from the standard form.
@@ -153,6 +165,10 @@ T: Hooke's law | A restoring force proportional to extension, F = −kx.
 SUM: A mass on a spring does SHM with T = 2π√(m/k).
 SUM: For a vertical spring, gravity just shifts the equilibrium; the period is the same.
 SUM: Quadrupling the mass doubles the period.
+EV: established | A mass on a spring does SHM with T = 2π√(m/k).
+SRC: OpenStax, University Physics Volume 1, section 15.1 "Simple Harmonic Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion
+SRC: OpenStax, College Physics 2e, section 16.1 "Hooke’s Law: Stress and Strain Revisited" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-1-hookes-law-stress-and-strain-revisited
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is the period of a mass–spring oscillator? | T = 2π√(m/k).
 Q: Does gravity change the period of a vertical spring oscillator? | No, it only shifts the equilibrium position.
 M1#physics-u06-04-q1: Two identical springs (k each) in series have combined constant: | k/2 | 2k | k | k/4 | 1/k_{tot} = 2/k.
@@ -198,6 +214,10 @@ T: Centre of percussion | The point at l_{eq} from the pivot where a hit gives t
 SUM: For small angles both pendulums do SHM.
 SUM: A simple pendulum's period is independent of mass.
 SUM: The small-angle formula underestimates the period at large amplitude.
+EV: established | For small angles both pendulums do SHM.
+SRC: OpenStax, University Physics Volume 1, section 15.4 "Pendulums" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums
+SRC: OpenStax, College Physics 2e, section 16.4 "The Simple Pendulum" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-4-the-simple-pendulum
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the period of a physical pendulum? | T = 2π√(I/(Mgd)).
 Q: What is the centre of percussion? | The point where an impact produces no reaction at the pivot (the sweet spot).
 M1#physics-u06-05-q1: A pendulum's period on the Moon (g = 1.6) compared with Earth (9.8): | About 2.5 times longer | The same | 6 times longer | Shorter | T ∝ 1/√g: √6.1 ≈ 2.5.
@@ -240,6 +260,10 @@ T: Equipartition | Time-averaged KE equals time-averaged PE, each E/2.
 SUM: An undamped oscillator exchanges kinetic and potential energy while the total stays constant.
 SUM: KE and PE each oscillate at twice the oscillation frequency.
 SUM: Doubling the amplitude quadruples the energy.
+EV: established | An undamped oscillator exchanges kinetic and potential energy while the total stays constant.
+SRC: OpenStax, University Physics Volume 1, section 15.2 "Energy in Simple Harmonic Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-2-energy-in-simple-harmonic-motion
+SRC: OpenStax, College Physics 2e, section 16.5 "Energy and the Simple Harmonic Oscillator" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-5-energy-and-the-simple-harmonic-oscillator
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: How does an oscillator's energy depend on its amplitude? | E ∝ A^{2}.
 Q: At what frequency do KE and PE oscillate in SHM? | Twice the oscillation frequency.
 M1#physics-u06-06-q1: At x = A/2 in SHM, what fraction of the energy is kinetic? | 3/4 | 1/2 | 1/4 | 1/√2 | PE = ¼ of max; KE = ¾.
@@ -284,6 +308,10 @@ T: Logarithmic decrement | δ = ln(A_{n}/A_{n+1}) = γT_{d}/2.
 SUM: With damping proportional to velocity the amplitude falls exponentially.
 SUM: Energy decays twice as fast as amplitude.
 SUM: Light damping changes the frequency only slightly.
+EV: established | With damping proportional to velocity the amplitude falls exponentially.
+SRC: OpenStax, University Physics Volume 1, section 15.5 "Damped Oscillations" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations
+SRC: OpenStax, College Physics 2e, section 16.7 "Damped Harmonic Motion" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-7-damped-harmonic-motion
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: How does amplitude decay for viscous damping? | Exponentially, as e^{−γt/2}.
 Q: What is the logarithmic decrement? | The natural log of the ratio of successive amplitudes.
 M1#physics-u06-07-q1: Light damping makes the oscillation frequency: | Slightly lower | Slightly higher | Unchanged exactly | Zero | ω_{d} < ω_{0}.
@@ -326,6 +354,10 @@ T: Critically damped | ζ = 1: fastest return without overshoot.
 SUM: Underdamped systems ring, critically damped return fastest without overshoot, overdamped creep back slowly.
 SUM: Critical damping needs b_{c} = 2√(km).
 SUM: Critical damping isn't the most damping; overdamped systems are slower to return.
+EV: established | Underdamped systems ring, critically damped return fastest without overshoot, overdamped creep back slowly.
+SRC: OpenStax, University Physics Volume 1, section 15.5 "Damped Oscillations" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is critical damping? | The damping that returns a system to equilibrium fastest without oscillating.
 Q: What is the critical damping coefficient for a mass–spring system? | b_{c} = 2√(km).
 M1#physics-u06-08-q1: A system with damping ratio 3 is: | Overdamped | Underdamped | Critically damped | Undamped | ζ > 1.
@@ -367,6 +399,10 @@ T: Transient | The part of the general solution at the natural frequency that di
 SUM: A periodic driving force makes an oscillator vibrate at the driving frequency, not its natural one.
 SUM: At ω_{0} the displacement lags by 90° and velocity is in phase with force, so power absorbed is maximum.
 SUM: Well below ω_{0} motion is stiffness-controlled; well above, mass-controlled.
+EV: established | A periodic driving force makes an oscillator vibrate at the driving frequency, not its natural one.
+SRC: OpenStax, University Physics Volume 1, section 15.6 "Forced Oscillations" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: At what frequency does a driven oscillator vibrate in steady state? | The driving frequency.
 Q: What is the phase lag at resonance? | 90° (displacement lags force; velocity is in phase with it).
 M1#physics-u06-09-q1: Driving far above resonance, the displacement is: | Small and in antiphase with the force | Large and in phase | Zero | At the natural frequency | Mass-controlled, 180° lag.
@@ -415,6 +451,10 @@ T: Aeroelastic flutter | A self-excited oscillation, as when wind drove the Taco
 SUM: Peak height ∝ 1/γ: less damping gives a taller, sharper peak.
 SUM: Resonance is harnessed in instruments, radios and MRI and guarded against in bridges and engines.
 SUM: Resonance needs matching frequency and low enough damping.
+EV: established | Peak height ∝ 1/γ: less damping gives a taller, sharper peak.
+SRC: OpenStax, University Physics Volume 1, section 15.6 "Forced Oscillations" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations
+SRC: OpenStax, College Physics 2e, section 16.8 "Forced Oscillations and Resonance" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-8-forced-oscillations-and-resonance
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is resonance? | A large-amplitude response when a system is driven at or near its natural frequency.
 Q: How does damping affect a resonance peak? | More damping makes the peak lower and broader, and shifts it slightly to lower frequency.
 M1#physics-u06-10-q1: Soldiers break step crossing bridges to avoid: | Driving a resonance | Friction | Noise | Overloading | Synchronised steps could drive a natural mode.
@@ -457,6 +497,9 @@ T: Bandwidth | Δω, the full width of the power resonance at half maximum.
 SUM: High-Q systems store energy well and select frequencies precisely.
 SUM: Amplitude decays by 1/e in about Q/π cycles.
 SUM: High Q means narrow bandwidth and a slow response to changes.
+EV: established | High-Q systems store energy well and select frequencies precisely.
+SRC: OpenStax, University Physics Volume 1, section 15.6 "Forced Oscillations" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: Give two definitions of Q. | ω_{0}/Δω (resonance sharpness) and 2π × energy stored / energy lost per cycle.
 Q: Why do atomic clocks need high-Q resonances? | A narrow resonance defines the frequency very precisely.
 M1#physics-u06-11-q1: An oscillator with f_{0} = 1000 Hz has a half-power bandwidth of 10 Hz. Q = ? | 100 | 10 | 1000 | 0.01 | Q = f_{0}/Δf.
@@ -499,6 +542,9 @@ T: Normal modes | Special patterns of motion, each oscillating at its own freque
 SUM: Two pendulums joined by a spring take turns swinging.
 SUM: Starting one pendulum gives a superposition of both modes, with energy sloshing at the beat frequency.
 SUM: Weak coupling means close frequencies and slow energy exchange.
+EV: established | Two pendulums joined by a spring take turns swinging.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: Why does energy pass back and forth between two weakly coupled pendulums? | The motion is a superposition of two normal modes with slightly different frequencies, which beat.
 Q: In the in-phase mode of two pendulums coupled by a spring, why is the frequency √(g/l)? | The spring isn't stretched, so it has no effect.
 M1#physics-u06-12-q1: Stronger coupling makes energy transfer: | Faster | Slower | Stop | Unchanged | The mode frequencies separate more, so beats are faster.
@@ -540,6 +586,9 @@ T: Mode shape | The eigenvector giving the relative amplitudes of a mode.
 SUM: Any small motion of a linear system is a superposition of its normal modes.
 SUM: Each eigenvalue gives a mode frequency and each eigenvector a mode shape.
 SUM: A non-linear molecule of N atoms has 3N − 6 vibrational modes.
+EV: established | Any small motion of a linear system is a superposition of its normal modes.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is a normal mode? | A motion in which all parts oscillate at one frequency with fixed relative amplitude and phase.
 Q: How many vibrational modes does a linear molecule of N atoms have? | 3N − 5.
 M1#physics-u06-13-q1: The modes of a string fixed at both ends have frequencies: | f_{n} = nf_{1} | f_{n} = n^{2}f_{1} | All the same | f_{n} = f_{1}/n | Harmonic series.
@@ -583,6 +632,9 @@ T: Envelope | The slowly varying amplitude of the combined oscillation.
 SUM: The beat frequency is |f_{1} − f_{2}|.
 SUM: Musicians tune by adjusting until beats vanish.
 SUM: Beats are only heard clearly when the two frequencies are close.
+EV: established | The beat frequency is |f_{1} − f_{2}|.
+SRC: OpenStax, University Physics Volume 1, section 17.6 "Beats" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/17-6-beats
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
 Q: What is the beat frequency of two tones? | The difference of their frequencies.
 Q: How do musicians use beats to tune? | They adjust until the beats between two notes disappear.
 M1#physics-u06-14-q1: Tones of 256 Hz and 260 Hz produce beats at: | 4 Hz | 258 Hz | 2 Hz | 516 Hz | Difference.
@@ -626,6 +678,9 @@ T: Morse potential | A molecular bond potential, steep on compression and gentle
 SUM: In an anharmonic oscillator the period depends on amplitude and harmonics appear.
 SUM: A perfectly harmonic crystal wouldn't expand on heating.
 SUM: Harmonic approximations are only valid for small amplitudes.
+EV: established | In an anharmonic oscillator the period depends on amplitude and harmonics appear.
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: Why do solids expand when heated? | The interatomic potential is asymmetric (anharmonic), so the average separation increases with vibration amplitude.
 Q: How does a large-amplitude pendulum's period compare with the small-angle value? | It's longer.
 M1#physics-u06-15-q1: An anharmonic oscillator's motion contains: | Harmonics of the fundamental | Only the fundamental | No periodic motion | Only lower frequencies | Non-linear forces generate harmonics.
@@ -668,6 +723,9 @@ T: Hysteresis | Sudden jumps between two stable amplitudes when sweeping frequen
 SUM: Nonlinear oscillators show jumps, hysteresis, limit cycles, synchronisation and chaos.
 SUM: Nonlinear oscillators can lock to each other or to a drive.
 SUM: You can't predict a nonlinear response to a combined input by adding responses.
+EV: established | Nonlinear oscillators show jumps, hysteresis, limit cycles, synchronisation and chaos.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is a limit cycle? | An isolated closed trajectory in phase space that nearby motions approach: a self-sustained oscillation.
 Q: What does the Duffing oscillator's bent resonance curve cause? | Multiple stable amplitudes, jumps and hysteresis when the frequency is swept.
 M1#physics-u06-16-q1: Which is a self-sustained oscillator? | Van der Pol oscillator | Mass on a spring | Simple pendulum | Damped LC circuit | It settles on a limit cycle without a periodic drive.
@@ -709,6 +767,9 @@ T: Mathieu equation | ẍ + ω_{0}^{2}[1 + h cos(Ωt)]x = 0.
 SUM: The strongest effect comes from varying the parameter at twice the natural frequency.
 SUM: Damping sets a threshold that h must exceed.
 SUM: Parametric resonance needs a small initial disturbance to amplify.
+EV: established | The strongest effect comes from varying the parameter at twice the natural frequency.
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: At what frequency is parametric resonance strongest? | At twice the natural frequency.
 Q: How does a child pump a swing without a push? | By shifting their centre of mass up and down twice per cycle, changing the effective length.
 M1#physics-u06-17-q1: Parametric resonance varies: | A parameter like length or stiffness | The driving force directly | Only the mass | Only the damping | It's a modulation of the system itself.
@@ -751,6 +812,9 @@ T: Modal testing | Tapping with an instrumented hammer to find natural frequenci
 SUM: Vibration analysis aims to prevent fatigue, noise and failure and to diagnose faults early.
 SUM: Mount machines on soft springs so ω_{0} is well below the operating frequency.
 SUM: Soft mounts amplify vibration when passing through resonance during start-up.
+EV: established | Vibration analysis aims to prevent fatigue, noise and failure and to diagnose faults early.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: Above what frequency ratio does a spring mount isolate vibration? | ω/ω_{0} > √2.
 Q: What does a peak at twice running speed in a vibration spectrum often indicate? | Shaft misalignment.
 M1#physics-u06-18-q1: A tuned mass damper works by: | Absorbing energy at a target frequency with its own resonance | Stiffening the building | Adding friction everywhere | Changing gravity | Its resonance opposes the structure's motion.
@@ -795,6 +859,9 @@ T: Cut-off | The frequency f_{c} = 1/(2πRC) of a low-pass RC filter.
 SUM: For linear systems the frequency response completely characterises behaviour.
 SUM: A low-pass RC filter rolls off at −20 dB per decade.
 SUM: Frequency response describes steady state only.
+EV: established | For linear systems the frequency response completely characterises behaviour.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Horowitz P. and Hill W., The Art of Electronics, 3rd edition, Cambridge University Press | secondary | 2015
 Q: What does a Bode plot show? | Gain (in dB) and phase against log frequency.
 Q: What is the cut-off frequency of an RC filter? | f_{c} = 1/(2πRC).
 M1#physics-u06-19-q1: A gain of −20 dB in amplitude means: | One tenth | One hundredth | Half | Doubled | 20 log_{10}(0.1) = −20.
@@ -840,6 +907,9 @@ T: Spectral leakage | Spreading of spectral peaks in an FFT, reduced with a wind
 SUM: Fourier analysis breaks any oscillation into a sum of pure sinusoids.
 SUM: The shorter the ring, the broader the line.
 SUM: Resolution depends on record duration, not sampling rate.
+EV: established | Fourier analysis breaks any oscillation into a sum of pure sinusoids.
+SRC: French A.P., Vibrations and Waves, W.W. Norton | secondary | 1971
+SRC: Boas M.L., Mathematical Methods in the Physical Sciences, 3rd edition, Wiley | secondary | 2006
 Q: Why do a flute and a violin sound different playing the same note? | Different harmonic content (and attack and decay).
 Q: What limits the frequency resolution of an FFT? | The length of the recording: Δf = 1/T.
 M1#physics-u06-20-q1: A square wave contains: | Odd harmonics | Even harmonics only | Only the fundamental | No harmonics | Fourier series of a symmetric square wave.
