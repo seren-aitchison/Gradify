@@ -31,17 +31,35 @@ suggested yet.
 
 ## Baseline
 
-`baseline-2026-12-05.csv` comes from the Search Console export for the 3 months to 30 Nov 2026, covering all countries.
+`baseline-2026-12-05.csv` comes from Search Console exports for the last 28 days to 5 Dec 2026, one filtered to the
+United Kingdom and one to the United States. The `scope` column says which market each figure is from.
 
-- Only 5 of the 189 searches had any impressions: "gradify" (position 5.6), "gradify app" (6.3), "getgradify" (1),
-  "news2" (35) and "degree classification calculator" (65.5).
-- Everything else starts from "not shown". That is recorded as no position, never as a number.
+- 8 of the 270 search-market pairs had any impressions:
+  - "gradify": UK 4.4, US 6.8
+  - "getgradify": US 1
+  - "speed distance time calculator": US 5
+  - "what do i need on my final": US 30.8
+  - "news2": UK 53
+  - "degree classification calculator": UK 65.5
+  - "quizlet alternatives": US 78.7
+- Ranking gate: 1 of the 144 long-tail searches for workstreams 1 to 4 is in the top 20.
+- Across the whole site in those 28 days:
 
-The export doesn't split by country, so the `scope` column says "all countries". For the per-market baseline, use one of these:
+  | Market | Impressions | Clicks | Average position |
+  |---|---|---|---|
+  | UK | 3,978 | 6 | 48.4 |
+  | US | 4,450 | 5 | 48.1 |
+  | All countries | 32,121 | 28 | 32.2 |
 
-- Search Console → Performance → add a Country filter (United Kingdom, then United States) → Export. Save the files
-  as `data/growth/inputs/Queries-UK.csv` and `Queries-US.csv`.
-- Or `GSC_ACCESS_TOKEN=… node scripts/growth/gsc-fetch.mjs --dimensions query,page,country`.
+- Positions 1 to 5 had 2.6% of UK impressions and 2.3% of US impressions, across each export's top 1,000 searches.
+- `baseline-2026-11-30-all-countries.csv` is the earlier baseline from the 3-month export, which isn't split by country.
+
+To refresh it, use one of these:
+
+- Search Console → Performance → Last 28 days → add a Country filter → Export, saved as
+  `data/growth/inputs/Queries-UK.csv` and `Queries-US.csv`. The export holds only the top 1,000 searches for each country.
+- Or `GSC_ACCESS_TOKEN=… node scripts/growth/gsc-fetch.mjs --dimensions query,page,country`, which has no
+  1,000-search limit.
 
 ## Keyword Planner
 
