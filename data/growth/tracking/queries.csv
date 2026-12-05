@@ -20,20 +20,20 @@ q018,upload notes to make flashcards free,both,1,long,/notes-to-flashcards/,plan
 q019,convert handwritten notes to flashcards,both,1,long,/notes-to-flashcards/,planned
 q020,lecture notes to flashcards,both,1,long,/notes-to-flashcards/,planned
 q021,notes to flashcards converter,both,1,long,/notes-to-flashcards/,planned
-q022,pdf to flashcards,both,1,head,/pdf-to-flashcards/,planned
-q023,pdf to flashcards free,both,1,long,/pdf-to-flashcards/,planned
-q024,pdf to flashcards free no sign up,both,1,long,/pdf-to-flashcards/,planned
-q025,pdf to flashcards ai,both,1,long,/pdf-to-flashcards/,planned
-q026,ai flashcard maker from pdf,both,1,long,/pdf-to-flashcards/,planned
-q027,how to make flashcards from pdf,both,1,long,/pdf-to-flashcards/,planned
-q028,upload pdf to make flashcards,both,1,long,/pdf-to-flashcards/,planned
-q029,pdf to flashcards printable,both,1,long,/pdf-to-flashcards/,planned
+q022,pdf to flashcards,both,1,head,/pdf-to-flashcards/,existing
+q023,pdf to flashcards free,both,1,long,/pdf-to-flashcards/,existing
+q024,pdf to flashcards free no sign up,both,1,long,/pdf-to-flashcards/,existing
+q025,pdf to flashcards ai,both,1,long,/pdf-to-flashcards/,existing
+q026,ai flashcard maker from pdf,both,1,long,/pdf-to-flashcards/,existing
+q027,how to make flashcards from pdf,both,1,long,/pdf-to-flashcards/,existing
+q028,upload pdf to make flashcards,both,1,long,/pdf-to-flashcards/,existing
+q029,pdf to flashcards printable,both,1,long,/pdf-to-flashcards/,existing
 q030,ai flashcard maker from powerpoint,both,1,long,/powerpoint-to-flashcards/,planned
 q031,powerpoint to flashcards,both,1,mid,/powerpoint-to-flashcards/,planned
 q032,study guide maker from powerpoint,both,1,long,/powerpoint-to-flashcards/,planned
-q033,ai flashcard maker from youtube video,both,1,long,/youtube-to-flashcards/,planned
-q034,ai flashcards from youtube video,both,1,long,/youtube-to-flashcards/,planned
-q035,youtube to flashcards,both,1,mid,/youtube-to-flashcards/,planned
+q033,ai flashcard maker from youtube video,both,1,long,/youtube-to-flashcards/,existing
+q034,ai flashcards from youtube video,both,1,long,/youtube-to-flashcards/,existing
+q035,youtube to flashcards,both,1,mid,/youtube-to-flashcards/,existing
 q036,study guide maker,both,1,head,/study-guide-maker/,planned
 q037,study guide maker free,both,1,long,/study-guide-maker/,planned
 q038,study guide maker ai,both,1,long,/study-guide-maker/,planned
@@ -42,11 +42,11 @@ q040,study guide maker from pdf,both,1,long,/study-guide-maker/,planned
 q041,study guide maker from notes,both,1,long,/study-guide-maker/,planned
 q042,how to make study guides,both,1,long,/study-guide-maker/,planned
 q043,ai study guide maker free,both,1,long,/study-guide-maker/,planned
-q044,mind map maker,both,1,head,/mind-map-maker/,planned
-q045,mind map maker free,both,1,long,/mind-map-maker/,planned
-q046,mind map maker free no sign up,both,1,long,/mind-map-maker/,planned
-q047,mind map maker ai,both,1,long,/mind-map-maker/,planned
-q048,mind map maker from pdf,both,1,long,/mind-map-maker/,planned
+q044,mind map maker,both,1,head,/lecture-notes-to-mind-map/,existing
+q045,mind map maker free,both,1,long,/lecture-notes-to-mind-map/,existing
+q046,mind map maker free no sign up,both,1,long,/lecture-notes-to-mind-map/,existing
+q047,mind map maker ai,both,1,long,/lecture-notes-to-mind-map/,existing
+q048,mind map maker from pdf,both,1,long,/lecture-notes-to-mind-map/,existing
 q049,revision timetable maker,UK,1,head,/tools/revision-timetable-generator/,existing
 q050,revision timetable maker free,UK,1,long,/tools/revision-timetable-generator/,existing
 q051,revision timetable maker gcse free,UK,1,long,/tools/revision-timetable-generator/,existing
@@ -56,14 +56,14 @@ q054,revision timetable maker online free,UK,1,long,/tools/revision-timetable-ge
 q055,ai revision timetable generator free,UK,1,long,/tools/revision-timetable-generator/,existing
 q056,study timetable maker free,both,1,long,/tools/revision-timetable-generator/,existing
 q057,study plan maker free,both,1,long,/tools/revision-timetable-generator/,existing
-q058,quizlet alternatives,both,1,head,/quizlet-alternative/,planned
-q059,quizlet alternatives free,both,1,long,/quizlet-alternative/,planned
-q060,quizlet alternative free,both,1,long,/quizlet-alternative/,planned
-q061,quizlet but free,both,1,long,/quizlet-alternative/,planned
-q062,flashcard app like quizlet but free,both,1,long,/quizlet-alternative/,planned
-q063,flashcard app better than quizlet,both,1,long,/quizlet-alternative/,planned
-q064,flashcard app spaced repetition,both,1,long,/quizlet-alternative/,planned
-q065,ai study tools free,both,1,long,/quizlet-alternative/,planned
+q058,quizlet alternatives,both,1,head,/compare/quizlet-alternatives/,existing
+q059,quizlet alternatives free,both,1,long,/compare/quizlet-alternatives/,existing
+q060,quizlet alternative free,both,1,long,/compare/quizlet-alternatives/,existing
+q061,quizlet but free,both,1,long,/compare/quizlet-alternatives/,existing
+q062,flashcard app like quizlet but free,both,1,long,/compare/quizlet-alternatives/,existing
+q063,flashcard app better than quizlet,both,1,long,/compare/quizlet-alternatives/,existing
+q064,flashcard app spaced repetition,both,1,long,/compare/quizlet-alternatives/,existing
+q065,ai study tools free,both,1,long,/compare/quizlet-alternatives/,existing
 q066,citation generator,US,2,head,/tools/citation-helper/,existing
 q067,citation generator apa,US,2,mid,/tools/citation-helper/,existing
 q068,citation generator mla,US,2,mid,/tools/citation-helper/,existing
