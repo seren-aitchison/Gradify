@@ -125,7 +125,10 @@ export const NOT_DONE = -1;
 
 // ---------- the feed: dots sent by other sections ----------
 // Any part of Gradify (or Gradify Fit, or the mobile app) can light up a day without the learner logging it again:
-//   { date: "YYYY-MM-DD" (or t: a time), trackerId: "workout", value: 1, source: "gradify-fit", mode: "set" | "add" }
+//   { date: "YYYY-MM-DD" (or t: a time), trackerId: "workout", value: 1, source: "gradify-fit", mode: "set" | "add",
+//     eventId: "fit:session:8c1f…" }
+// An eventId makes an entry count once: the same id sent again (a retry, a second tab, a sync replay) changes
+// nothing (ingest). Senders should derive it from the thing that happened (a session id), not make a new one each try.
 // Each source keeps its own value per tracker and day (feed[trackerId][date][source]), so two sources never overwrite
 // each other, and a value the learner logs by hand for that day always wins (dayValues). kit/game/dots-bridge.js
 // stores and announces them in the browser.
@@ -143,7 +146,9 @@ export function normaliseEntry(raw) {
   if (!Number.isFinite(value) || value < 0 || value > 1e4) return null;
   const source = String(raw.source ?? "");
   if (!SOURCES.includes(source)) return null;
-  return { date, trackerId, value, source, mode: raw.mode === "add" ? "add" : "set" };
+  const eventId = raw.eventId == null ? null : String(raw.eventId);
+  if (eventId != null && !/^[\w:.\-]{1,80}$/.test(eventId)) return null;
+  return { date, trackerId, value, source, mode: raw.mode === "add" ? "add" : "set", ...(eventId ? { eventId } : {}) };
 }
 /** the feed with an entry applied (a new object): "set" replaces that source's value for the day, "add" adds to it;
  *  a value of 0 set clears it */
@@ -155,6 +160,25 @@ export function applyEntry(feed = {}, raw) {
   if (Object.keys(day).length) days[e.date] = day; else delete days[e.date];
   return { ...feed, [e.trackerId]: days };
 }
+// the ids already counted, with the day each was for: kept for SEEN_DAYS days back from the newest, at most SEEN_MAX
+export const SEEN_DAYS = 120, SEEN_MAX = 5000;
+/** apply an entry once: { feed, seen, applied }. An entry whose eventId was already counted (or that isn't valid)
+ *  leaves both as they were; old ids are let go so the ledger can't grow without end */
+export function ingest({ feed = {}, seen = {} } = {}, raw) {
+  const e = normaliseEntry(raw);
+  if (!e || (e.eventId && Object.hasOwn(seen, e.eventId))) return { feed, seen, applied: false };
+  const next = applyEntry(feed, e);
+  if (!e.eventId) return { feed: next, seen, applied: true };
+  return { feed: next, seen: pruneSeen({ ...seen, [e.eventId]: e.date }), applied: true };
+}
+export function pruneSeen(seen = {}) {
+  const ids = Object.entries(seen); if (!ids.length) return seen;
+  const newest = ids.reduce((a, [, d]) => (d > a ? d : a), ""), cut = dayKey(Date.parse(`${newest}T12:00:00`) - SEEN_DAYS * DAY);
+  let kept = ids.filter(([, d]) => d >= cut);
+  if (kept.length > SEEN_MAX) kept = kept.sort((a, b) => (a[1] < b[1] ? 1 : -1)).slice(0, SEEN_MAX);
+  return kept.length === ids.length ? seen : Object.fromEntries(kept);
+}
+
 /** where a day's value came from: "manual", a source id, or null */
 export function sourceOf(trackerId, d, logs = {}, feed = {}) {
   if (Number(logs[trackerId]?.[d]) > 0 || Number(logs[trackerId]?.[d]) === NOT_DONE) return "manual";
@@ -310,6 +334,13 @@ export function yearsWith(valueMaps = [], now = Date.now()) {
 export function setLog(logs, trackerId, d, v) {
   const t = { ...(logs[trackerId] || {}) };
   if (v == null || (!(v > 0) && v !== NOT_DONE) || t[d] === v) delete t[d]; else t[d] = v;
+  return { ...logs, [trackerId]: t };
+}
+
+/** put a day back exactly as it was (a value, NOT_DONE, or nothing): for Undo (returns a new logs object) */
+export function restoreLog(logs, trackerId, d, v) {
+  const t = { ...(logs[trackerId] || {}) };
+  if (v == null) delete t[d]; else t[d] = v;
   return { ...logs, [trackerId]: t };
 }
 

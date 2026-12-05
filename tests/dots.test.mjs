@@ -221,3 +221,35 @@ test("the learner can untick a day another section filled in", async () => {
   assert.equal(weekReceipt([], logs, { now: NOW }).lines.some(([k]) => k === "Cries"), false);
   assert.equal(setLog(logs, "cry", "2026-12-05", 0).cry["2026-12-05"], undefined);
 });
+
+test("an entry with an eventId counts once, however often it's sent", async () => {
+  const { ingest, normaliseEntry, pruneSeen, SEEN_DAYS } = await import("../kit/game/dots.js");
+  const e = { date: "2026-12-05", trackerId: "hours", source: "gradify", value: 0.5, mode: "add", eventId: "focus:abc-123" };
+  let st = { feed: {}, seen: {} };
+  for (let i = 0; i < 4; i++) st = ingest(st, e);                                                // a retry, a second tab, a replay
+  assert.equal(st.feed.hours["2026-12-05"].gradify, 0.5);
+  assert.deepEqual(st.seen, { "focus:abc-123": "2026-12-05" });
+  const again = ingest(st, e);
+  assert.equal(again.applied, false); assert.equal(again.feed, st.feed); assert.equal(again.seen, st.seen);
+  st = ingest(st, { ...e, eventId: "focus:abc-124" });                                           // a different session adds
+  assert.equal(st.feed.hours["2026-12-05"].gradify, 1);
+  const plain = ingest(ingest(st, { ...e, eventId: undefined }), { ...e, eventId: undefined });  // no id: the sender's call
+  assert.equal(plain.feed.hours["2026-12-05"].gradify, 2);
+  assert.equal(normaliseEntry({ ...e, eventId: "has spaces" }), null);
+  assert.equal(normaliseEntry({ ...e, eventId: "x".repeat(81) }), null);
+  assert.equal(ingest(st, { ...e, source: "nope" }).applied, false);
+  // the ledger lets go of ids for days long gone
+  const old = { a: "2026-01-01", b: "2026-11-30", c: "2026-12-05" }, kept = pruneSeen(old);
+  assert.deepEqual(Object.keys(kept).sort(), ["b", "c"]); assert.ok(SEEN_DAYS >= 90);
+  assert.equal(pruneSeen({ c: "2026-12-05" }).c, "2026-12-05");
+});
+
+test("Undo puts a day back exactly as it was", async () => {
+  const { restoreLog, NOT_DONE } = await import("../kit/game/dots.js");
+  let logs = setLog({}, "hours", "2026-12-05", 3);
+  logs = setLog(logs, "hours", "2026-12-05", 5);
+  assert.equal(restoreLog(logs, "hours", "2026-12-05", 3).hours["2026-12-05"], 3);
+  assert.equal("2026-12-05" in restoreLog(logs, "hours", "2026-12-05", undefined).hours, false);
+  assert.equal(restoreLog(logs, "workout", "2026-12-05", NOT_DONE).workout["2026-12-05"], NOT_DONE);
+  assert.equal(logs.hours["2026-12-05"], 5, "the original is left alone");
+});

@@ -17,8 +17,9 @@
 //
 //   mountDots(el, { events, courses, now })
 import { TRACKERS, PALETTE, SURFACES, DEFAULT_SURFACE, DEFAULT_STACK, CUSTOM_ICONS, MONTH_NAMES, WEEKDAYS, SOURCE_NAMES, ROW_HUES, dayValues, levelOf, colourOf, summaryLine, headline, caption, milestone,
-  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse } from "./dots.js";
+  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog } from "./dots.js";
 import { readFeed, onDots } from "./dots-bridge.js";
+import { toast } from "../ui/feedback.js";
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 
@@ -225,6 +226,22 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <div class="dt-view" role="tabpanel">${view}</div>`;
   }
 
+  // ---------- logging, with Undo ----------
+  // Every quick log is saved at once and offered back with Undo (the shared notice, and ⌘Z / Ctrl+Z while it shows).
+  // Undo puts that one day back as it was, and only if it hasn't been changed again since.
+  const dayWord = (d) => (d === keyOf(now()) ? "today" : d === keyOf(now() - DAY) ? "yesterday" : longDate(d));
+  function logDay(t, day, v) {
+    const before = D.logs[t.id]?.[day];
+    D.logs = setLog(D.logs, t.id, day, v); save(); paint();
+    const after = D.logs[t.id]?.[day];
+    if (after === before) return;
+    const what = after == null ? `${t.name} cleared` : after === NOT_DONE ? `${t.name}: not done` : t.options.length === 1 ? `${t.name}: done` : `${t.name}: ${valueLabel(t, after)}`;
+    toast(`${what} ${dayWord(day)}`, { key: `dt-log:${t.id}:${day}`, undo: () => {
+      if (D.logs[t.id]?.[day] !== after) return false;
+      D.logs = restoreLog(D.logs, t.id, day, before); save(); paint();
+    } });
+  }
+
   // ---------- sheets ----------
   function sheet(html, wire, { cls = "", label = "" } = {}) {
     const back = document.activeElement, d = document.createElement("div");
@@ -256,7 +273,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
           ${!cur && sourceOf(t.id, day, D.logs, feed) ? `<p class="dt-note">${esc(SOURCE_NAMES[sourceOf(t.id, day, D.logs, feed)])} filled this day in. Anything you pick here takes its place.</p>` : ""}
           ${cur ? `<button type="button" class="dt-btn soft" data-val="0">Clear ${longDate(day)}</button>` : ""}`;
         box.querySelectorAll("[data-day]").forEach((b) => b.addEventListener("click", () => { day = b.dataset.day; draw(); box.querySelector(`[data-day="${day}"]`)?.focus(); }));
-        box.querySelectorAll("[data-val]").forEach((b) => b.addEventListener("click", () => { D.logs = setLog(D.logs, t.id, day, Number(b.dataset.val)); save(); paint(); close(); }));
+        box.querySelectorAll("[data-val]").forEach((b) => b.addEventListener("click", () => { close(); logDay(t, day, Number(b.dataset.val)); }));
       };
       draw();
     }, { label: `Log ${t.name}` });
@@ -427,7 +444,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else if (ds.toggle) {
       // ticking sets the day; unticking clears it, or marks it "not done" when another section filled it in
       const id = ds.toggle, day = checkDay || keyOf(now()), t = byId(id), on = (values(t).get(day) || 0) > 0, fed = Object.keys(feed[id]?.[day] || {}).length > 0;
-      D.logs = setLog(D.logs, id, day, on ? (fed ? NOT_DONE : 0) : (fed && D.logs[id]?.[day] === NOT_DONE ? 0 : 1)); save(); paint(); el.querySelector(`[data-toggle="${CSS.escape(ds.toggle)}"]`)?.focus(); }
+      logDay(t, day, on ? (fed ? NOT_DONE : 0) : (fed && D.logs[id]?.[day] === NOT_DONE ? 0 : 1)); el.querySelector(`[data-toggle="${CSS.escape(ds.toggle)}"]`)?.focus(); }
     else if (ds.cday) { checkDay = ds.cday; paint(); el.querySelector(`[data-cday="${ds.cday}"]`)?.focus(); }
     else if (ds.view) { D.view = ds.view; save(); paint(); el.querySelector(`[data-view="${ds.view}"]`)?.focus(); }
     else if (ds.month) { const c = month || { y: new Date(now()).getFullYear(), m: new Date(now()).getMonth() }, d = new Date(c.y, c.m + Number(ds.month), 1); month = { y: d.getFullYear(), m: d.getMonth() }; paint(); el.querySelector(`[data-month="${ds.month}"]`)?.focus(); }
