@@ -3,6 +3,10 @@
 //   simulating it), Exercise (checks your answers), Explorer (browse real data or structure), Tool (a working method).
 // lessons: where each one is embedded or linked; note: what it simplifies, shown under it.
 export const INTERACTIVES = [
+  { id: "cell-scale", file: "scale.js", kind: "Exercise", title: "Cell sizes and units",
+    sub: "Place a virus, a bacterium and four cells on a scale where each step is ten times bigger, compare any two in orders of magnitude, and practise converting between mm, µm, nm and m.",
+    note: "Typical sizes, rounded: real cells of one type vary. The light-microscope limit is taken as about 200 nm.",
+    schools: [15], lessons: ["u15-01"], load: () => import("../../labs/biology/scale.js") },
   { id: "cell-explorer", file: "cell.js", mode: "explore", kind: "Explorer", title: "Animal and plant cell explorer",
     sub: "Tap every organelle in an animal and a plant cell to see its structure and function, and compare the two.",
     note: "Labelled diagram, not to scale; real cells contain far more of each organelle.",

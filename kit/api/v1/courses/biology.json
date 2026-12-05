@@ -2402,6 +2402,18 @@
  ],
  "interactives": [
   {
+   "id": "cell-scale",
+   "title": "Cell sizes and units",
+   "kind": "Exercise",
+   "sub": "Place a virus, a bacterium and four cells on a scale where each step is ten times bigger, compare any two in orders of magnitude, and practise converting between mm, µm, nm and m.",
+   "note": "Typical sizes, rounded: real cells of one type vary. The light-microscope limit is taken as about 200 nm.",
+   "tasks": null,
+   "lessons": [
+    "u15-01"
+   ],
+   "url": "https://getgradify.com/scigradify/biology/#/practice/cell-scale"
+  },
+  {
    "id": "cell-explorer",
    "title": "Animal and plant cell explorer",
    "kind": "Explorer",
