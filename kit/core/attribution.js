@@ -5,6 +5,7 @@
 // Kept: utm_source, utm_medium, utm_campaign, utm_content, ref, the referrer's host, the landing path, and the day,
 // and, when that referrer is an AI assistant (ChatGPT, Perplexity, Gemini, Claude, Copilot), which one ("ai").
 const KEY = "gradify.firsttouch";
+export const ENTRY = "gradify.entry";
 const TAGS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "ref"];
 
 // AI assistants that send visitors, by the referring host (or utm_source, which ChatGPT adds to links it cites)
@@ -14,6 +15,11 @@ export function aiSource(host) {
   const h = String(host || "").toLowerCase().replace(/^www\./, "");
   if (h === "chatgpt.com" || h === "chatgpt") return "chatgpt";
   return AI_SOURCES.find(([re]) => re.test(h))?.[1] || null;
+}
+
+/** the page this tab entered the site on, this visit */
+export function readEntry() {
+  try { return sessionStorage.getItem(ENTRY); } catch { return null; }
 }
 
 export function readFirstTouch() {
@@ -54,6 +60,9 @@ function captureReferral(loc = globalThis.location) {
 // call on every page load: keeps the first record only (tagged links win over a bare referrer)
 export function captureFirstTouch() {
   captureReferral();
+  // the page this tab arrived on, for this visit only: credits a save prompt to the page that brought the visitor
+  // when there's no first-touch record (no referrer, no tags), e.g. /pdf-to-flashcards/ → the app (kit/core/save-prompt.js)
+  try { if (!sessionStorage.getItem(ENTRY)) sessionStorage.setItem(ENTRY, String(globalThis.location?.pathname || "/").slice(0, 200)); } catch { /* storage blocked */ }
   try {
     const t = touchFrom();
     if (!t) return;

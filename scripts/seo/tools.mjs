@@ -218,13 +218,27 @@ const EMBED = `<!doctype html>
 export const LANDINGS = [
   {
     slug: "pdf-to-flashcards", name: "PDF to flashcards", line: "Upload a lecture PDF, get checked flashcards.",
-    title: "PDF to Flashcards Free: Make Revision Cards From Your Notes",
-    description: "Turn a lecture PDF into flashcards free in about a minute. Every card is matched to the line in your notes it came from, so nothing is made up. No account needed.",
+    title: "PDF to Flashcards: Free, No Sign-Up, Checked Against Notes",
+    description: "Turn a PDF into flashcards free, with no sign-up: upload it and get cards in about a minute, each matched to the line in your notes it came from.",
     h1: "Turn a PDF into flashcards, checked against your notes", cta: ["/app.html#/new", "Upload a PDF"],
-    answer: "Upload a PDF of your lecture notes or slides and Gradify turns it into flashcards in about a minute, free and without an account. Every card links to the exact line in your notes it came from, and any card that doesn't fully match is marked <em>to check</em>.",
+    answer: "Choose a PDF of your lecture notes or slides below and Gradify turns it into flashcards in about a minute, free and with no sign-up. Every card links to the exact line in your notes it came from, and any card that doesn't fully match is marked <em>to check</em>.",
+    updated: "2026-12-05",
+    tool: { label: "Choose a PDF or drop it here", accept: ".pdf,.txt,.md,application/pdf,text/plain", hint: "A PDF with selectable text, .txt or .md · one lecture or topic works best", button: "Make my flashcards" },
+    // real output: the app's on-device extractor (kit/notes/engine.js) run on its sample notes (kit/notes/studio.js
+    // SAMPLE), 5 Dec 2026: 19 cards from 13 lines, all matched to a line. Re-run if the extractor changes.
+    example: {
+      notes: ["cardiac output (CO) equals stroke volume multiplied by heart rate (HR)", "S1 (first heart sound) is caused by closure of the mitral + tricuspid valves", "preload = how much the ventricles stretch before they contract"],
+      cards: [
+        ["What does cardiac output (CO) equal?", "Stroke volume multiplied by heart rate.", "cardiac output (CO) equals stroke volume multiplied by heart rate (HR)"],
+        ["Stroke volume (SV) doubles but heart rate (HR) halves. What happens to cardiac output?", "It stays the same. Cardiac output = stroke volume × heart rate, and doubling one factor while halving the other leaves the product unchanged.", "cardiac output (CO) equals stroke volume multiplied by heart rate (HR)"],
+        ["What causes the first heart sound (S1)?", "Caused by closure of the mitral and tricuspid valves.", "S1 (first heart sound) is caused by closure of the mitral and tricuspid valves"],
+        ["What is preload?", "How much the ventricles stretch before they contract.", "preload = how much the ventricles stretch before they contract"],
+      ],
+      note: "Made on this device from Gradify's sample lecture notes on the cardiac cycle: 19 cards from 13 lines, every one matched to a line in the notes.",
+    },
     steps: [["Upload your PDF", "Drop in a PDF with selectable text (most lecture slides and typed notes), a .txt or .md file, or paste your notes."], ["Get flashcards and a mind map", "Gradify picks out definitions, processes, causes and key facts, and writes question-and-answer cards, plus a mind map of the topic."], ["Check every card", "Each card shows the line it came from. Edit, regenerate or delete any card marked to check."], ["Revise at the right time", "Rate each card as you go and spaced repetition brings it back just before you'd forget, paced to your exam date."]],
     why: "Generic AI tools can invent facts that aren't in your course. Gradify's cards come only from what you uploaded, and you can see the evidence for each one, so you revise what your lecturer actually taught.",
-    faq: [["Can I make AQA Biology flashcards with it?", "Yes. Upload your AQA Biology notes, revision guide pages or the specification as a PDF, and the cards come only from what you uploaded, so they follow your board. The same works for OCR, Edexcel and WJEC subjects, and for university modules."], ["Can I turn a PDF into flashcards for free?", "Yes. Gradify makes flashcards from a PDF free, with no card and no account needed for your first pack."], ["Does it work with scanned PDFs or handwriting?", "PDFs need selectable text. For handwriting or photos, use Handwriting to text in Gradify's tools first."], ["Can I export to Anki?", "Your cards and packs can be downloaded from your account. See the <a href=\"/compare/gradify-vs-anki/\">Gradify vs Anki</a> page for how the two fit together."]],
+    faq: [["Can I turn a PDF into flashcards for free, without signing up?", "Yes. Making and revising flashcards from a PDF is free and needs no account: the cards are kept on the device you made them on. If you want them on every device, Gradify asks you to create a free account, which needs no card."], ["Will the flashcards match my exam board?", "They come only from what you upload, so they follow your own notes, revision guide pages or specification. Gradify doesn't check them against an exam board's specification, so use your board's specification to check you've covered everything."], ["Is my PDF uploaded anywhere?", "Without an account, your PDF is read and turned into cards in your browser, on your device. When you're signed in to a Gradify account, your notes are sent to Gradify's servers to make the pack."], ["Does it work with scanned PDFs or handwriting?", "PDFs need selectable text. For handwriting or photos, use Handwriting to text in Gradify's tools first."], ["Can I export to Anki?", "Your cards and packs can be downloaded from your account. See the <a href=\"/compare/gradify-vs-anki/\">Gradify vs Anki</a> page for how the two fit together."]],
   },
   {
     slug: "lecture-notes-to-mind-map", name: "Lecture notes to mind map", line: "Paste your notes, get a mind map you can edit.",
@@ -248,18 +262,39 @@ export const LANDINGS = [
   },
 ];
 
+// the tool itself, on the page: the file or notes go straight into the app (assets/handoff-drop.js, kit/data/handoff.js).
+// The first result is never gated, and the wording says plainly when an account would be asked for.
+function handoffForm(l) {
+  const t = l.tool;
+  return `<form class="hd" data-handoff="${l.slug}" data-target="${l.cta[0]}">
+      <label class="hd-drop"><input type="file" accept="${t.accept}"><b>${t.label}</b><em>${t.hint}</em></label>
+      <label class="sr-only" for="hd-text">Or paste your notes</label><textarea id="hd-text" rows="2" placeholder="…or paste your notes here"></textarea>
+      <div class="hd-row"><button class="btn btn-primary lg" type="submit"><span>${t.button}</span></button><button type="button" class="btn btn-ghost lg" data-sample><span>Try it with sample notes</span></button></div>
+      <p class="hd-fine">Free, with no sign-up to make and revise your cards: they're kept on this device. To keep them on every device, Gradify asks you to create a free account (no card). Nothing is charged unless you choose a paid plan.</p>
+      <p class="hd-status" data-status aria-live="polite"></p>
+    </form>`;
+}
+const exEsc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+function workedExample(ex) {
+  return `<h2>A worked example</h2><div class="hd-ex">
+      <div><b>Three lines of lecture notes</b><ul class="hd-notes">${ex.notes.map((n) => `<li>${exEsc(n)}</li>`).join("")}</ul></div>
+      <div><b>The flashcards Gradify made</b><ol class="hd-cards">${ex.cards.map(([q, a, src]) => `<li><p class="hd-q">${exEsc(q)}</p><p class="hd-a">${exEsc(a)}</p><p class="hd-src">From your notes: “${exEsc(src)}”</p></li>`).join("")}</ol></div>
+    </div><p class="hd-note">${exEsc(ex.note)}</p>`;
+}
+
 export function landingPages() {
   return LANDINGS.map((l) => {
     const f = faq(l.faq);
     return {
-      path: `${l.slug}/index.html`, title: l.title, description: l.description, crumbs: [["Free study tools", "tools/"], [l.name, `${l.slug}/`]], updated: "2026-11-23",
+      path: `${l.slug}/index.html`, title: l.title, description: l.description, crumbs: [["Free study tools", "tools/"], [l.name, `${l.slug}/`]], updated: l.updated || "2026-11-23",
       schema: [{ ...APP(`Gradify ${l.name}`), url: `https://getgradify.com/${l.slug}/` }, { "@type": "HowTo", name: l.h1, step: l.steps.map(([n, t], i) => ({ "@type": "HowToStep", position: i + 1, name: n, text: t })) }, f.schema],
       body: `<h1>${l.h1}</h1><p class="answer">${l.answer}</p>
-    <p><a class="btn btn-primary lg" href="${l.cta[0]}"><span>${l.cta[1]}</span> <span aria-hidden="true">→</span></a> <small>Free · no account needed to try it</small></p>
+    ${l.tool ? handoffForm(l) : `<p><a class="btn btn-primary lg" href="${l.cta[0]}"><span>${l.cta[1]}</span> <span aria-hidden="true">→</span></a> <small>Free · no account needed to try it</small></p>`}
+    ${l.example ? workedExample(l.example) : ""}
     <h2>How it works</h2><ol>${l.steps.map(([n, t]) => `<li><b>${n}.</b> ${t}</li>`).join("")}</ol>
     <h2>Before and after</h2><div class="before-after"><div><b>Before</b><ul><li>60 pages of lecture PDFs</li><li>AI summaries you can't check</li><li>Re-reading and highlighting</li></ul></div><div><b>After</b><ul><li>Flashcards, each linked to the line it came from</li><li>A mind map of the topic</li><li>A 60-second recall drill and reviews timed to your exam</li></ul></div></div>
     <h2>Why it's different</h2><p>${l.why}</p>
-    <h2>Built for your course</h2><p>Works for GCSE, A level (AQA, OCR, Edexcel), IB and university modules, from first-year biochemistry to postgraduate law. Gradify also has free courses in 30+ subjects if you want ready-made lessons: <a href="/explore.html">explore them</a>.</p>
+    <h2>Built for your course</h2><p>Works with notes from any course: GCSE, A level, IB and university modules, from first-year biochemistry to postgraduate law. The cards come only from what you bring, so they follow your course. Gradify also has free courses in 30+ subjects if you want ready-made lessons: <a href="/explore.html">explore them</a>.</p>
     ${f.html}${related("Also useful", LANDINGS.filter((x) => x.slug !== l.slug).map((x) => [`${x.slug}/`, x.name, x.line]).concat([["guides/active-recall/", "The complete guide to active recall", "How to revise from the cards you make"]]))}`,
       cta: false,
     };

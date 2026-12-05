@@ -5,6 +5,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { PLUS_ON_SALE } from "./billing.js";
 import { deviceId } from "./plan.js";
 import { canonicalSites, canonicalSite } from "../core/sites.js";
+import { savePromptSignup } from "../core/save-prompt.js";
 
 // a random UUID (the goals table needs one; older browsers without crypto.randomUUID get the same v4 format)
 const uid = () => (crypto.randomUUID ? crypto.randomUUID() : "10000000-1000-4000-8000-100000000000".replace(/[018]/g, (c) => (c ^ (crypto.getRandomValues(new Uint8Array(1))[0] & (15 >> (c / 4)))).toString(16)));
@@ -164,6 +165,7 @@ export class CloudStore {
       const method = s.user.app_metadata?.provider === "google" ? "google" : "email";
       const fresh = Date.now() - new Date(s.user.created_at || 0).getTime() < 10 * 60 * 1000;
       globalThis.gradifyConsent?.event(fresh ? "sign_up" : "login", { method });
+      if (fresh) savePromptSignup();   // a sign-up after a save prompt (kit/core/save-prompt.js)
     });
     return store;
   }
