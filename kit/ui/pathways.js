@@ -181,9 +181,9 @@ export function renderPathway(root, hash, { g, lessonTitle, crumbs }) {
     const status = n.mastery ? `${n.mastery.points} points mapped to Gradify's lessons · ${mapped?.note || ""}` : n.cat?.sections ? `${n.cat.sections} sections from the board's published specification · ${n.cat.linked} matched to Gradify lessons` : n.confirmed ? "Code and version checked against the board's document · not yet mapped to lessons" : n.cat ? "From the board's published specification · its sections aren't listed here yet" : "Listed from public information · not yet checked or mapped";
     const wb = n.cat?.sections ? n.cat : null, wbCourse = wb?.course || subjectById(n.subjectKey)?.courses?.[0] || null;
     body = `${head(n, `<p class="gx-pw-facts">${[bd && `<a href="${esc(hrefOf(bd, trail))}">${esc(bd.name)}</a>`, q && `<a href="${esc(hrefOf(q, trail))}">${esc(q.name)}</a>`, subj && `<a href="${esc(hrefOf(subj, trail))}">${esc(subj.name)}</a>`, ...juris.map((j) => `<a href="${esc(hrefOf(j, trail))}">${esc(j.name)}</a>`)].filter(Boolean).join(" · ")}</p><p class="gx-pw-status">${esc(status)}</p>`)}
-      ${course && n.mastery ? actionCard({ kicker: "Your specification", title: `Specification Mastery for ${n.name}`, why: "Every point of the specification, and how far your own answers show you can meet it.", actions: [{ label: "Open Specification Mastery", icon: "checklist", href: `${course.page}#/spec` }, { label: "Open the course", soft: true, href: course.page }], art: false, cls: "compact gx-pw-act" }) : ""}
+      ${course && n.mastery && !wb ? actionCard({ kicker: "Your specification", title: `Specification Mastery for ${n.name}`, why: "Every point of the specification, and how far your own answers show you can meet it.", actions: [{ label: "Open Specification Mastery", icon: "checklist", href: `${course.page}#/spec` }, { label: "Open the course", soft: true, href: course.page }], art: false, cls: "compact gx-pw-act" }) : ""}
       ${specMine(n, wbCourse)}
-      ${wb ? `<section class="gx-ex-sec gx-pw-sec" data-wb-sections="${esc(wb.id)}" data-course="${esc(wbCourse || "")}"><h2>Topics and lessons</h2><p class="gx-ex-sub">Loading the topics…</p></section>` : ""}
+      ${wb ? `<section class="gx-ex-sec gx-pw-sec" data-wb-sections="${esc(wb.id)}" data-course="${esc(wbCourse || "")}" data-mastery="${esc(course && n.mastery ? `${course.page}#/spec` : "")}"><h2>Topics and lessons</h2><p class="gx-ex-sub">Loading the topics…</p></section>` : ""}
       ${wb ? "" : sec("Topics", topics.length ? grid(topics.map((t) => nav(t, { kicker: `Topic ${t.ref}`, meta: `${t.points} points · ${t.lessons.length} lessons` }))) : none("Not mapped to Gradify's lessons yet", subj ? `Gradify's ${subj.name.toLowerCase()} lessons are ready to study; this specification's points haven't been mapped to them yet.` : "", course || subj ? [{ label: `Study ${subj?.name || "the subject"}`, href: subj ? hrefOf(subj, trail) : "#/pathways", primary: true }] : []))}
       ${sec("Switch to another board", grid(alts.map((s) => nav(s, { trail: from, kicker: node(`body:${s.bodyKey}`)?.name || "Specification", meta: jurisdictionsOf(g, s.id).map((j) => j.name).join(", "), tag: s.mastery ? "Mapped on Gradify" : "" }))), alts.length ? "Other specifications for the same subject and qualification. They ask for different things: your progress stays with the lessons you've done, and nothing moves when you switch." : "")}
       ${n.source ? `<p class="gx-pw-honest"><a href="${esc(n.source)}" target="_blank" rel="noopener">The board's specification ↗</a></p>` : ""}`;
@@ -220,7 +220,7 @@ export function specMine(n, course) {
   const on = typeof localStorage !== "undefined" && studying().some((x) => x.spec === n.key);
   return `<div class="gx-pw-mine" data-mine="${esc(n.key)}" data-course="${esc(course || "")}">${on
     ? `<span class="gx-pw-minetag">✓ One of your courses</span><button type="button" class="gx-link" data-mine-off>Remove</button>`
-    : `<button type="button" class="btn btn-light lg" data-mine-on>This is what I'm studying</button><small>Saved on this device. Gradify then puts it first, and shows which lessons are on it.</small>`}</div>`;
+    : `<button type="button" class="gx-pw-minebtn" data-mine-on aria-describedby="mine-why-${esc(n.key)}">＋ This is what I'm studying</button><small id="mine-why-${esc(n.key)}">Saved on this device, so Gradify puts it first.</small>`}</div>`;
 }
 /** sections grouped by their topic: "4.1.1.1" under "4.1", "B1.2" under "B1", "Topic 3" on its own (pure) */
 export function groupSections(sections) {
@@ -233,6 +233,8 @@ export function groupSections(sections) {
   }
   return groups;
 }
+// one colour per topic, dark enough for white text and clear on both themes
+const TOPIC_COLOURS = ["#047857", "#1d4ed8", "#be185d", "#b45309", "#6d28d9", "#0e7490", "#4d7c0f", "#b91c1c", "#4338ca", "#c2410c"];
 function wireSpec(root, n, lessonTitle, topicNames = new Map()) {
   const bar = root.querySelector?.("[data-mine]");
   if (bar) {
@@ -251,12 +253,31 @@ function wireSpec(root, n, lessonTitle, topicNames = new Map()) {
     const all = d.sections.flatMap((x) => x.lessons.map((l) => l.id)).filter((id, i, a) => a.indexOf(id) === i && L(id));
     const doneN = all.filter((id) => done[id]).length, next = all.find((id) => !done[id]);
     const groups = groupSections(d.sections).map((gr) => ({ ...gr, title: topicNames.get(gr.key) || gr.title })), firstOpen = groups.findIndex((gr) => gr.sections.some((x) => x.lessons.some((l) => L(l.id) && !done[l.id])));
+    // each topic gets its own colour, used for its tile in the map, its accordion and its lesson chips
+    const nextId = next;
+    const stats = groups.map((gr, i) => { const ids = [...new Set(gr.sections.flatMap((x) => x.lessons.map((l) => l.id)))].filter((id) => L(id));
+      return { colour: TOPIC_COLOURS[i % TOPIC_COLOURS.length], total: ids.length, done: ids.filter((id) => done[id]).length }; });
+    const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
+    const chip = (l) => { const t = L(l.id), d = done[l.id], part = l.band === "partly", isNext = l.id === nextId;
+      return `<a href="${esc(t.href)}" class="${d ? "done" : ""}${part ? " partly" : ""}${isNext ? " next" : ""}"${part ? ' title="Teaches part of this section"' : ""}>${d ? `<span class="gx-pw-tick" aria-hidden="true">✓</span>` : isNext ? `<span class="gx-pw-nexttag">Next</span>` : ""}${esc(t.title)}${part ? `<span class="sr-only"> (teaches part of this section)</span>` : ""}${d ? `<span class="sr-only"> (done)</span>` : ""}</a>`; };
     const row = (x) => { const ls = x.lessons.filter((l) => L(l.id));
-      return `<li><span class="gx-pw-ref">${esc(x.ref)}</span><div><b>${esc(x.title)}</b>${x.summary ? `<p class="gx-pw-sum">${esc(x.summary)}</p>` : ""}${ls.length ? `<span class="gx-pw-ls">${ls.map((l) => `<a href="${esc(L(l.id).href)}" class="${done[l.id] ? "done" : ""}${l.band === "partly" ? " partly" : ""}"${l.band === "partly" ? ' title="Teaches part of this section"' : ""}>${done[l.id] ? "✓ " : ""}${esc(L(l.id).title)}${l.band === "partly" ? " (part)" : ""}</a>`).join("")}</span>` : `<small>No Gradify lesson for this yet</small>`}</div></li>`; };
+      return `<li><span class="gx-pw-ref">${esc(x.ref)}</span><div><b>${esc(x.title)}</b>${x.summary ? `<p class="gx-pw-sum">${esc(x.summary)}</p>` : ""}${ls.length ? `<span class="gx-pw-ls">${ls.map(chip).join("")}</span>` : `<small class="gx-pw-none">No Gradify lesson for this yet</small>`}</div></li>`; };
+    const ring = (p) => `<svg class="gx-pw-ring" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" />${p ? `<circle cx="22" cy="22" r="18" pathLength="100" stroke-dasharray="${p} 100" />` : ""}</svg>`;
+    const openAt = firstOpen < 0 ? 0 : firstOpen, mastery = box.dataset.mastery;
     box.innerHTML = `<h2>Topics and lessons</h2>
-      ${all.length ? `<div class="gx-pw-progress"><div><b>${doneN} of ${all.length}</b> lessons done</div><span class="gx-pw-bar"><i style="width:${Math.round((doneN / all.length) * 100)}%"></i></span>${next ? `<a class="btn btn-light lg" href="${esc(L(next).href)}">${doneN ? "Continue" : "Start"}: ${esc(L(next).title)}</a>` : `<span>Every matched lesson done ✓</span>`}</div>` : ""}
-      ${groups.map((gr, i) => `<details class="gx-pw-topic"${i === (firstOpen < 0 ? 0 : firstOpen) ? " open" : ""}><summary><span class="gx-pw-ref">${esc(gr.key)}</span> ${esc(gr.title)} <small>${gr.sections.filter((x) => x.lessons.some((l) => L(l.id))).length}/${gr.sections.length}</small></summary><ol class="gx-pw-secs">${gr.sections.map(row).join("")}</ol></details>`).join("")}
+      ${all.length ? `<div class="gx-pw-progress">
+        <div class="gx-pw-progtop">${ring(pct(doneN, all.length))}<div><b>${doneN} of ${all.length} lessons done</b><small>${groups.length} topics · ${d.sections.length} sections${doneN ? ` · ${pct(doneN, all.length)}% through` : ""}</small></div></div>
+        <span class="gx-pw-stack" role="img" aria-label="Lessons by topic: ${esc(groups.map((gr, i) => `${gr.title} ${stats[i].done} of ${stats[i].total}`).join(", "))}">${groups.map((gr, i) => stats[i].total ? `<i style="--hue:${stats[i].colour};flex:${stats[i].total}"><b style="width:${pct(stats[i].done, stats[i].total)}%"></b></i>` : "").join("")}</span>
+        <div class="gx-pw-progact">${next ? `<a class="btn btn-light lg" href="${esc(L(next).href)}">${doneN ? "Continue" : "Start"}: ${esc(L(next).title)} →</a>` : `<span class="gx-pw-alldone">Every matched lesson done ✓</span>`}${mastery ? `<a class="gx-pw-alt" href="${esc(mastery)}">Check yourself against every point</a>` : ""}</div>
+      </div>` : ""}
+      <ul class="gx-pw-map" aria-label="Topics">${groups.map((gr, i) => `<li><button type="button" class="gx-pw-tile${i === openAt ? " on" : ""}" style="--hue:${stats[i].colour}" data-goto="${i}">${ring(pct(stats[i].done, stats[i].total))}<span class="gx-pw-tileref">${esc(gr.key)}</span><b>${esc(gr.title)}</b><small>${stats[i].total ? `${stats[i].done}/${stats[i].total} lessons` : "No lessons yet"}</small></button></li>`).join("")}</ul>
+      ${groups.map((gr, i) => `<details class="gx-pw-topic" id="gx-pw-t${i}" style="--hue:${stats[i].colour}"${i === openAt ? " open" : ""}><summary><span class="gx-pw-ref">${esc(gr.key)}</span><span class="gx-pw-ttl">${esc(gr.title)}</span><span class="gx-pw-tprog"><span class="gx-pw-bar"><i style="width:${pct(stats[i].done, stats[i].total)}%"></i></span><small>${stats[i].done}/${stats[i].total}</small></span></summary><ol class="gx-pw-secs">${gr.sections.map(row).join("")}</ol></details>`).join("")}
       <p class="gx-pw-honest">${/checked by AI/.test(d.note || "") ? "Section numbers are from the board's published specification. Gradify wrote each summary in its own words, and AI checked that each lesson teaches its section; a teacher hasn't reviewed them yet." : /written by Gradify/.test(d.note || "") ? "The board's document has no usable headings, so Gradify grouped its content into topics and summarised each in its own words. Lessons were matched automatically and haven't been checked by a teacher yet." : "Section numbers and headings are from the board's published specification. The lessons were matched to each section automatically from its wording and haven't been checked by a teacher yet."} Use the board's own document as the final word.</p>`;
+    // the map opens its topic and takes you there; opening a topic lights up its tile
+    const tiles = [...box.querySelectorAll(".gx-pw-tile")], topics = [...box.querySelectorAll(".gx-pw-topic")];
+    const light = (i) => tiles.forEach((t, k) => t.classList.toggle("on", k === i));
+    tiles.forEach((t) => t.addEventListener("click", () => { const det = topics[+t.dataset.goto]; if (!det) return; det.open = true; light(+t.dataset.goto); det.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); det.querySelector("summary")?.focus({ preventScroll: true }); }));
+    topics.forEach((det, i) => det.addEventListener("toggle", () => { if (det.open) light(i); }));
   }).catch(() => { box.querySelector("p").textContent = "The topics didn't load. Try again in a moment."; });
 }
 
