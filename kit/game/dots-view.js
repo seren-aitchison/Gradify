@@ -17,7 +17,7 @@
 //
 //   mountDots(el, { events, courses, now })
 import { TRACKERS, PALETTE, SURFACES, DEFAULT_SURFACE, DEFAULT_STACK, CUSTOM_ICONS, MONTH_NAMES, WEEKDAYS, SOURCE_NAMES, ROW_HUES, dayValues, levelOf, colourOf, summaryLine, headline, caption, milestone,
-  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog, sampleYear, weekPair, compareWeeks, reviewMonth, monthReview, checkInStreak, trackerLevel, LEVELS, weekQuests, trophies } from "./dots.js";
+  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog, sampleYear, weekPair, compareWeeks, reviewMonth, monthReview, checkInStreak, trackerLevel, LEVELS, weekQuests, trophies, useFreezes, dotXP, MAX_FREEZES } from "./dots.js";
 import { readFeed, onDots } from "./dots-bridge.js";
 import { toast } from "../ui/feedback.js";
 import { esc } from "../core/text.js";
@@ -38,7 +38,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   let D = { surface: DEFAULT_SURFACE, tab: "year", zoom: null, colours: {}, pinned: DEFAULT_STACK, custom: [], logs: {}, grade: { current: 62, weight: 40, target: 70, subject: "" }, week: 0, share: {}, ...read(KEY) };
   if (!SURFACES[D.surface]) D.surface = DEFAULT_SURFACE;
   if (!TABS.some(([k]) => k === D.tab)) D.tab = "year";
-  let year = new Date(now()).getFullYear(), course = 0, busy = false, feed = readFeed(), checkDay = null, month = null;
+  let year = new Date(now()).getFullYear(), course = 0, busy = false, feed = readFeed(), checkDay = null, month = null, pick = null, memo = {};
   const save = () => write(D);
   const realEvs = events.filter((e) => e.k !== "game");
   // the sample year (D.sample): drawn instead of the learner's own data while it's on, never written anywhere
@@ -96,8 +96,12 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
 
   // ---------- Year: the game's weekly quests and the trophy case ----------
   const listNow = () => pinned().map((t) => ({ tracker: t, values: values(t) }));
-  const questsNow = () => weekQuests(listNow(), evsNow(), { now: now() });
-  const trophiesNow = () => trophies(listNow(), evsNow(), { now: now(), levels: Object.fromEntries(pinned().map((t) => [t.id, levelOf2(t)?.level || 0])) });
+  const once = (k, f) => (k in memo ? memo[k] : (memo[k] = f()));   // cleared on every paint
+  const levelsNow = () => Object.fromEntries(pinned().map((t) => [t.id, levelOf2(t)?.level || 0]));
+  const questsNow = () => once("q", () => weekQuests(listNow(), evsNow(), { now: now() }));
+  const trophiesNow = () => once("t", () => trophies(listNow(), evsNow(), { now: now(), levels: levelsNow() }));
+  const xpNow = () => once("x", () => dotXP(listNow(), evsNow(), { now: now(), levels: levelsNow() }));
+  const shields = () => (D.sample ? { n: 0, used: [] } : { n: D.freeze?.n || 0, used: D.freeze?.used || [] });
   const stars = (n, of) => `<span class="dt-stars" role="img" aria-label="${n} of ${of} done">${Array.from({ length: of }, (_, i) => `<i class="${i < n ? "on" : ""}">${icon("star")}</i>`).join("")}</span>`;
   function questsHtml() {
     const q = questsNow(); if (!q.quests.length) return "";
@@ -105,6 +109,19 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     return `<article class="dt-card2 dt-quests${q.all ? " clear" : ""}">
       <div class="dt-qhead"><div><h3>Weekly quests</h3><small>${when}</small></div>${stars(q.done, q.quests.length)}</div>
       <ul class="dt-qlist">${q.quests.map((x) => `<li class="${x.done ? "done" : ""}">${icon(x.done ? "check" : x.icon)}<span><b>${esc(x.title)}</b><span class="dt-qbar"><i style="width:${Math.round(Math.min(1, x.have / x.goal) * 100)}%"></i></span></span><em>${fmt(Math.min(x.have, x.goal))}<small>/${x.goal}</small></em></li>`).join("")}</ul></article>`;
+  }
+  function playerHtml() {
+    if (year !== new Date(now()).getFullYear()) return "";
+    const x = xpNow();
+    return `<button type="button" class="dt-player" data-xp aria-label="${esc(`Level ${x.level}, ${fmt(x.into)} of ${fmt(x.into + x.need)} XP. How XP works`)}"><b>Lv ${x.level}</b><span class="dt-xpb"><i style="width:${Math.round(x.pct * 100)}%"></i></span><small>${fmt(x.into)} / ${fmt(x.into + x.need)} XP</small></button>`;
+  }
+  function openXP() {
+    const x = xpNow(), sh = shields();
+    const rows = [["check", "Check-ins", x.parts.checkins, 10], ["sparkles", "Perfect days", x.parts.perfect, 50], ["star", "Quests done", x.parts.quests, 100], ["trophy", "Trophies", x.parts.trophies, 250]];
+    sheet(`<header class="dt-sh">${icon("trophy")}<b>Level ${x.level}</b>${closeX}</header>
+      <div class="dt-xpsheet"><div class="dt-xpbig"><b>${fmt(x.xp)}</b><span>XP this year · ${fmt(x.need)} to Level ${x.level + 1}</span></div>
+      <ul>${rows.map(([ic, k, n, per]) => `<li>${icon(ic)}<span>${k}<small>${per} XP each</small></span><b>${fmt(n)}</b><em>+${fmt(n * per)}</em></li>`).join("")}</ul>
+      <p>${icon("shield")}<span><b>Streak shields: ${sh.n} of ${MAX_FREEZES}.</b> Clear all three weekly quests to earn one. If you miss a day, a shield covers it and your streak lives on.</span></p></div>`, (box, close) => {}, { label: "How XP works" });
   }
   function trophiesHtml() {
     const list = trophiesNow(), got = list.filter((x) => x.got).length;
@@ -123,7 +140,10 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     for (const x of t) if (x.got && !won.has(x.id)) { out.push(`Trophy: ${x.name}!`); fresh.add(x.id); }
     const seen = D.qdone?.key === q.key ? new Set(D.qdone.ids) : new Set(), newly = q.quests.filter((x) => x.done && !seen.has(x.id));
     for (const x of newly) out.push(`Quest done: ${x.title}`);
-    if (newly.length && q.all) out.push("Week cleared!");
+    if (newly.length && q.all) {
+      out.push("Week cleared!");
+      if ((D.freeze?.n || 0) < MAX_FREEZES) { D.freeze = { n: (D.freeze?.n || 0) + 1, used: D.freeze?.used || [] }; out.push("+1 streak shield"); }
+    }
     D.won = t.filter((x) => x.got).map((x) => x.id); D.qdone = { key: q.key, ids: q.quests.filter((x) => x.done).map((x) => x.id) }; save();
     return out;
   }
@@ -146,11 +166,12 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   function todayHtml() {
     const list = pinned().map((t) => ({ tracker: t, values: values(t) })), days = Array.from({ length: 7 }, (_, i) => keyOf(now() - (6 - i) * DAY));
     if (!list.length) return "";
-    const day = days.includes(checkDay) ? checkDay : days[6], c = checkIn(list, day), pct = Math.round(c.pct * 100), st = checkInStreak(list, { now: now() }), isToday = day === days[6];
+    const day = days.includes(checkDay) ? checkDay : days[6], c = checkIn(list, day), pct = Math.round(c.pct * 100), st = checkInStreak(list, { now: now(), frozen: shields().used }), isToday = day === days[6], sh = shields(), iced = new Set(sh.used);
     const streak = st.run ? `<span class="dt-streak${st.today ? " lit" : ""}" title="${esc(`Best: ${st.best} days`)}">${icon("flame")}<b>${st.run}</b><span>day${st.run === 1 ? "" : "s"}</span></span>` : "";
+    const shield = sh.n ? `<span class="dt-shield" title="${esc(`${sh.n} streak shield${sh.n === 1 ? "" : "s"}: a missed day won't break your streak`)}">${icon("shield")}<b>${sh.n}</b></span>` : "";
     const left = c.perfect ? "" : isToday && !st.today && st.run ? `Check in today to keep your ${st.run}-day streak going` : c.left.length ? `${c.left.length} to go: ${c.left.slice(0, 3).map((t) => t.name).join(", ")}${c.left.length > 3 ? ` and ${c.left.length - 3} more` : ""}` : "";
     const pill = (d, i) => { const ci = checkIn(list, d), p = Math.round(ci.pct * 100);
-      return `<button type="button" role="radio" aria-checked="${d === day}" data-cday="${d}" aria-label="${esc(`${i === 6 ? "Today" : longDate(d)}: ${ci.done} of ${ci.total}`)}"><small>${i === 6 ? "Today" : new Date(`${d}T12:00`).toLocaleDateString("en-GB", { weekday: "short" })}</small><b>${Number(d.slice(8))}</b><i style="--p:${p}%"></i></button>`; };
+      return `<button type="button" role="radio" aria-checked="${d === day}" data-cday="${d}" aria-label="${esc(`${i === 6 ? "Today" : longDate(d)}: ${ci.done} of ${ci.total}`)}"><small>${i === 6 ? "Today" : new Date(`${d}T12:00`).toLocaleDateString("en-GB", { weekday: "short" })}</small><b>${Number(d.slice(8))}</b><i class="${iced.has(d) ? "ice" : ""}" style="--p:${iced.has(d) ? 100 : p}%"></i></button>`; };
     // every row ends in the same round tick: yes/no trackers tick in one tap, the others open the log sheet on that
     // day, automatic ones and habits show their state; what was logged reads under the name
     const row = ({ tracker: t, v, done }) => {
@@ -161,11 +182,13 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       const what = `${t.name} on ${longDate(day)}`;
       const ctl = t.kind !== "logged" ? `<span class="dt-tick ${done ? "on" : ""}" role="img" aria-label="${esc(`${what}: ${done ? "done" : "not yet"}`)}"></span>`
         : yesno ? `<button type="button" class="dt-tick ${done ? "on" : ""}" role="checkbox" aria-checked="${done}" data-toggle="${esc(t.id)}" aria-label="${esc(what)}"></button>`
-        : `<button type="button" class="dt-tick ${done ? "on" : ""} more" data-log="${esc(t.id)}" data-day="${day}" aria-label="${esc(`${done ? "Change" : "Log"} ${what}`)}"></button>`;
-      return `<li style="${tint(t)}">${icon(t.icon || "check")}<span><b>${esc(t.name)}</b>${sub ? `<small>${esc(sub.charAt(0).toUpperCase() + sub.slice(1))}</small>` : ""}</span>${ctl}</li>`;
+        : `<button type="button" class="dt-tick ${done ? "on" : ""} more${pick === t.id ? " open" : ""}" data-pick="${esc(t.id)}" aria-expanded="${pick === t.id}" aria-label="${esc(`${done ? "Change" : "Log"} ${what}`)}"></button>`;
+      const cur = D.logs[t.id]?.[day], th = themeOf(t);
+      const chips = pick === t.id && t.kind === "logged" && !yesno ? `<li class="dt-qpick" style="${tint(t)}"><div role="group" aria-label="${esc(what)}">${t.options.map(([val, l]) => `<button type="button" data-qv="${val}" data-qid="${esc(t.id)}" aria-pressed="${cur === val}" style="--c:${colourOf(t, levelOf(t, val), th)}">${esc(l)}</button>`).join("")}${cur > 0 ? `<button type="button" class="clr" data-qv="0" data-qid="${esc(t.id)}">Clear</button>` : ""}</div></li>` : "";
+      return `<li style="${tint(t)}">${icon(t.icon || "check")}<span><b>${esc(t.name)}</b>${sub ? `<small>${esc(sub.charAt(0).toUpperCase() + sub.slice(1))}</small>` : ""}</span>${ctl}</li>${chips}`;
     };
     return `<article class="dt-card2 dt-today${c.perfect ? " perfect" : ""}">
-      <div class="dt-thead"><h3>${isToday ? "Today" : longDate(day)}</h3><div class="dt-thr">${streak}${c.perfect ? `<span class="dt-pday">${icon("sparkles")}Perfect day</span>` : `<span class="dt-count"><b>${c.done}</b> of ${c.total}</span>`}</div></div>
+      <div class="dt-thead"><h3>${isToday ? "Today" : longDate(day)}</h3><div class="dt-thr">${streak}${shield}${c.perfect ? `<span class="dt-pday">${icon("sparkles")}Perfect day</span>` : `<span class="dt-count"><b>${c.done}</b> of ${c.total}</span>`}</div></div>
       <div class="dt-tbar" role="progressbar" aria-label="Checked in" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></div>
       ${left ? `<p class="dt-left">${esc(left)}</p>` : ""}
       <div class="dt-cdays" role="radiogroup" aria-label="Day">${days.map(pill).join("")}</div>
@@ -299,13 +322,14 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
 
   function paint() {
+    memo = {};
     const th = themeFor(pageSurface(), "indigo"), zt = D.zoom && byId(D.zoom);
     if (D.zoom && !zt) D.zoom = null;
     el.style.cssText = `--dt-bg:${th.bg};--dt-card:${th.card};--dt-ink:${th.ink};--dt-mute:${th.mute};--dt-line:${th.line};--dt-track:${th.track};--dt-accent:${th.accent};--dt-accent2:${th.ramp[1]}`;
     el.dataset.dark = th.dark ? "1" : "";
     const view = { year: () => (zt ? trackerHtml(zt) : overviewHtml()), week: weekHtml, topics: topicsHtml, grade: gradeHtml }[D.tab]();
     el.innerHTML = `<header class="dt-top"><div><span class="dt-kick">Your year</span><h2>${year} in Gradify</h2></div>
-        <button type="button" class="dt-btn" data-share>${icon("share")}Share</button></header>
+        <button type="button" class="dt-btn" data-share>${icon("share")}Share</button></header>${playerHtml()}
       <div class="dt-seg" role="tablist" aria-label="Views">${TABS.map(([k, l]) => `<button type="button" role="tab" aria-selected="${k === D.tab}" data-tab="${k}">${l}</button>`).join("")}</div>
       ${D.sample ? `<div class="dt-sample" role="status"><span><b>Sample year</b>Made-up numbers to show what a year looks like. Nothing here is yours or saved.</span><button type="button" class="dt-btn soft" data-sample="off">Clear sample</button></div>` : ""}
       <div class="dt-view" role="tabpanel">${view}</div>`;
@@ -326,7 +350,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   function logDay(t, day, v) {
     if (D.sample) return sampleNotice();
     const before = D.logs[t.id]?.[day], list = () => pinned().map((x) => ({ tracker: x, values: values(x) }));
-    const lv0 = levelOf2(t)?.level || 0, perfect0 = checkIn(list(), day).perfect;
+    const lv0 = levelOf2(t)?.level || 0, perfect0 = checkIn(list(), day).perfect, xp0 = xpNow();
     D.logs = setLog(D.logs, t.id, day, v); save(); paint();
     const after = D.logs[t.id]?.[day];
     if (after === before) return;
@@ -335,11 +359,16 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const lv1 = levelOf2(t)?.level || 0, perfect1 = checkIn(list(), day).perfect, wins = [], at = [];
     if (lv1 > lv0 && lv0) { wins.push(`${t.name} reached Level ${lv1}!`); at.push(() => el.querySelector(`.dt-w [data-zoom="${CSS.escape(t.id)}"]`)?.parentElement || el.querySelector(".dt-level")); }
     if (perfect1 && !perfect0) { wins.push("Perfect day!"); at.push(() => el.querySelector(".dt-today")); }
+    const xp1 = xpNow();
+    if (xp1.level > xp0.level) { wins.push(`You reached Level ${xp1.level}!`); at.push(() => el.querySelector(".dt-player")); }
     const more = newWins();
     if (more.length) { wins.push(...more); paint(); at.push(() => el.querySelector(more.some((m) => m.startsWith("Trophy")) ? ".dt-trophies" : ".dt-quests")); }
     at.forEach((f) => celebrate(f()));
+    const gain = xpNow().xp - xp0.xp;   // newWins may have added a quest or trophy
+    if (gain > 0) floatXP(t.id, gain);
+    if (gain > 0 && !reduced()) navigator.vibrate?.(wins.length ? [12, 40, 18] : 10);
     // the biggest win leads; the rest are counted, and new trophies glow in the case
-    const rank = (w) => w.startsWith("Week cleared") ? 0 : w.startsWith("Trophy") ? 1 : w.includes("reached Level") ? 2 : w.startsWith("Perfect") ? 3 : 4;
+    const rank = (w) => w.startsWith("You reached") ? -1 : w.startsWith("Week cleared") ? 0 : w.startsWith("Trophy") ? 1 : w.includes("reached Level") ? 2 : w.startsWith("Perfect") ? 3 : 4;
     const top = [...wins].sort((a, b) => rank(a) - rank(b));
     toast(top.length ? `${what} ${dayWord(day)} · ${top[0]}${top.length > 1 ? ` (+${top.length - 1} more)` : ""}` : `${what} ${dayWord(day)}`, { key: `dt-log:${t.id}:${day}`, undo: () => {
       if (D.logs[t.id]?.[day] !== after) return false;
@@ -538,6 +567,12 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       }, { label: "Share a card" });
     } catch (e) { console.warn("Share card", e); } finally { busy = false; }
   }
+  function floatXP(id, gain) {
+    const at = el.querySelector(`.dt-checks [data-toggle="${CSS.escape(id)}"], .dt-checks [data-pick="${CSS.escape(id)}"]`) || el.querySelector(`.dt-w [data-zoom="${CSS.escape(id)}"]`) || el.querySelector(".dt-player");
+    if (!at) return;
+    const f = document.createElement("span"); f.className = "dt-float"; f.textContent = `+${fmt(gain)} XP`; f.setAttribute("aria-hidden", "true");
+    (at.closest("li") || at.parentElement).append(f); setTimeout(() => f.remove(), 1200);
+  }
   // a small burst of the palette from the card, once it's shared or saved (not with reduced motion)
   function celebrate(at) {
     if (!at || reduced()) return;
@@ -562,7 +597,12 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       // ticking sets the day; unticking clears it, or marks it "not done" when another section filled it in
       const id = ds.toggle, day = checkDay || keyOf(now()), t = byId(id), on = (values(t).get(day) || 0) > 0, fed = Object.keys(feedNow()[id]?.[day] || {}).length > 0;
       logDay(t, day, on ? (fed ? NOT_DONE : 0) : (fed && D.logs[id]?.[day] === NOT_DONE ? 0 : 1)); el.querySelector(`[data-toggle="${CSS.escape(ds.toggle)}"]`)?.focus(); }
-    else if (ds.cday) { checkDay = ds.cday; paint(); el.querySelector(`[data-cday="${ds.cday}"]`)?.focus(); }
+    else if (ds.pick) { pick = pick === ds.pick ? null : ds.pick; paint(); el.querySelector(pick ? `[data-qid="${CSS.escape(pick)}"]` : `[data-pick="${CSS.escape(ds.pick)}"]`)?.focus(); }
+    else if (ds.qv != null && ds.qid) {
+      const t = byId(ds.qid), day = checkDay || keyOf(now()), v = Number(ds.qv);
+      pick = null; logDay(t, day, v === D.logs[t.id]?.[day] ? 0 : v); el.querySelector(`[data-pick="${CSS.escape(t.id)}"]`)?.focus(); }
+    else if ("xp" in ds) openXP();
+    else if (ds.cday) { checkDay = ds.cday; pick = null; paint(); el.querySelector(`[data-cday="${ds.cday}"]`)?.focus(); }
     else if (ds.view) { D.view = ds.view; save(); paint(); el.querySelector(`[data-view="${ds.view}"]`)?.focus(); }
     else if (ds.month) { const c = month || { y: new Date(now()).getFullYear(), m: new Date(now()).getMonth() }, d = new Date(c.y, c.m + Number(ds.month), 1); month = { y: d.getFullYear(), m: d.getMonth() }; paint(); el.querySelector(`[data-month="${ds.month}"]`)?.focus(); }
     else if (ds.course != null) { course = Number(ds.course); paint(); el.querySelector(`[data-course="${ds.course}"]`)?.focus(); }
@@ -586,6 +626,10 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // dots sent by other sections (Gradify Fit, the app): repaint when they arrive, here or in another tab
   onDots((f) => { feed = f; if (el.isConnected) paint(); });
   if (!D.sample && !Array.isArray(D.won)) newWins();   // what was already won before trophies existed isn't news
+  if (!D.sample && D.freeze?.n) {
+    const r = useFreezes(listNow(), { now: now(), freeze: D.freeze });
+    if (r.saved.length) { D.freeze = r.freeze; save(); setTimeout(() => toast(`A streak shield covered ${r.saved.length === 1 ? "yesterday" : `${r.saved.length} missed days`}. Your ${r.run}-day streak lives on`, { key: "dt-shield" }), 400); }
+  }
   paint();
   return { paint };
 }

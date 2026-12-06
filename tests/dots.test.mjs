@@ -357,3 +357,29 @@ test("trophies: won from this year's days, with how close the rest are", async (
   assert.equal("hours100" in t, false, "no hours trophy without the hours tracker");
   assert.ok(trophies([], [], { now: NOW }).every((x) => !x.got));
 });
+
+test("streak shields: cover missed days only when there's a streak to save, and never count as a day", async () => {
+  const { useFreezes, checkInStreak } = await import("../kit/game/dots.js");
+  const m = new Map(["2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03"].map((d) => [d, 1])), list = [{ tracker: TRACKERS.workout, values: m }];
+  // missed the 4th; today (the 5th) still open
+  const r = useFreezes(list, { now: NOW, freeze: { n: 1, used: [] } });
+  assert.deepEqual(r.saved, ["2026-12-04"]); assert.equal(r.freeze.n, 0); assert.equal(r.run, 5);
+  assert.equal(checkInStreak(list, { now: NOW, frozen: r.freeze.used }).run, 5, "the covered day keeps the run but isn't in it");
+  assert.equal(checkInStreak(list, { now: NOW }).run, 0, "without it, the run is over");
+  assert.deepEqual(useFreezes(list, { now: NOW + 864e5, freeze: { n: 1, used: [] } }).saved, [], "two missed days, one shield: nothing to do");
+  assert.deepEqual(useFreezes(list, { now: NOW + 864e5, freeze: { n: 2, used: [] } }).saved, ["2026-12-04", "2026-12-05"]);
+  assert.deepEqual(useFreezes([{ tracker: TRACKERS.workout, values: new Map() }], { now: NOW, freeze: { n: 2, used: [] } }).saved, [], "no streak, no shield spent");
+  m.set("2026-12-04", 1);
+  assert.deepEqual(useFreezes(list, { now: NOW, freeze: { n: 1, used: [] } }).saved, [], "nothing missed");
+});
+
+test("Dot XP and the player's level", async () => {
+  const { dotXP, playerLevel } = await import("../kit/game/dots.js");
+  assert.deepEqual(playerLevel(0), { level: 1, into: 0, need: 100, pct: 0 });
+  assert.equal(playerLevel(100).level, 2); assert.equal(playerLevel(299).level, 2); assert.equal(playerLevel(300).level, 3); assert.equal(playerLevel(600).level, 4);
+  const list = [{ tracker: TRACKERS.workout, values: new Map([["2026-12-05", 1]]) }, { tracker: TRACKERS.period, values: new Map([["2026-12-05", 2]]) }];
+  const x = dotXP(list, [], { now: NOW });
+  assert.equal(x.parts.checkins, 1, "the period isn't a check-in"); assert.equal(x.parts.perfect, 1);
+  assert.equal(x.xp, 10 + 50 + x.parts.quests * 100 + x.parts.trophies * 250);
+  assert.equal(dotXP([], [], { now: NOW }).xp, 0);
+});

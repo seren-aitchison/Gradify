@@ -329,12 +329,13 @@ export function checkIn(list = [], d) {
 // ---------- the game: streaks and levels ----------
 /** the run of days checked in (anything counted logged), ending today, or yesterday while today is still open:
  *  { run, best, today } (today: whether today already counts) */
-export function checkInStreak(list = [], { now = Date.now(), days = 400 } = {}) {
-  const on = (d) => checkIn(list, d).done > 0, today = dayKey(now);
+export function checkInStreak(list = [], { now = Date.now(), days = 400, frozen = [] } = {}) {
+  // a day a shield covered keeps the run going but isn't counted in it
+  const ice = new Set(frozen), real = (d) => checkIn(list, d).done > 0, on = (d) => ice.has(d) || real(d), today = dayKey(now);
   let t = on(today) ? now : now - DAY, run = 0;
-  while (run < days && on(dayKey(t))) { run++; t -= DAY; }
+  for (let i = 0; i < days && on(dayKey(t)); i++, t -= DAY) if (real(dayKey(t))) run++;
   let best = run, cur = 0;
-  for (let i = days; i >= 0; i--) { if (on(dayKey(now - i * DAY))) best = Math.max(best, ++cur); else cur = 0; }
+  for (let i = days; i >= 0; i--) { const d = dayKey(now - i * DAY); if (on(d)) { if (real(d)) best = Math.max(best, ++cur); } else cur = 0; }
   return { run, best, today: on(today) };
 }
 // ---------- the game: weekly quests ----------
@@ -396,6 +397,39 @@ export function trophies(list = [], events = [], { now = Date.now(), levels = {}
     T("level10", "Master", "Any tracker to Level 10", "trophy", lv, 10),
     T("dots200", "Dot collector", "Check in on 200 days", "calendar", dotDays, 200),
   ];
+}
+
+// ---------- the game: streak freezes ----------
+/** a freeze covers a missed day so the streak lives on. One is earned for each week whose quests are all cleared (at
+ *  most two held). Missed days just before today are covered, oldest first, while freezes last, but only when there's
+ *  a streak to save. freeze: { n, used: [day keys] } → { freeze, saved: [days covered now], run (the streak saved) } */
+export const MAX_FREEZES = 2;
+export function useFreezes(list = [], { now = Date.now(), freeze = {} } = {}) {
+  const used = [...(freeze.used || [])], n = Math.max(0, Math.min(MAX_FREEZES, freeze.n || 0)), ice = new Set(used);
+  const on = (d) => ice.has(d) || checkIn(list, d).done > 0;
+  const missed = []; let t = now - DAY;
+  while (missed.length <= n && !on(dayKey(t))) { missed.push(dayKey(t)); t -= DAY; }
+  if (!missed.length || missed.length > n || !on(dayKey(t))) return { freeze: { n, used }, saved: [], run: 0 };
+  const saved = missed.reverse(), all = [...used, ...saved];
+  return { freeze: { n: n - saved.length, used: all.slice(-60) }, saved, run: checkInStreak(list, { now: now - DAY, frozen: all }).run };
+}
+
+// ---------- the game: Dot XP and the player's level ----------
+/** XP for the year from what's been done: 10 a counted check-in, 50 a perfect day, 100 a quest, 250 a trophy.
+ *  { xp, level, into, need, pct, parts: { checkins, perfect, quests, trophies } } */
+export function dotXP(list = [], events = [], { now = Date.now(), levels = {} } = {}) {
+  const open = list.filter((x) => !x.tracker.sensitive), year = new Date(now).getFullYear(), today = dayKey(now);
+  let checkins = 0, perfect = 0, quests = 0;
+  for (let t = new Date(year, 0, 1, 12).getTime(); dayKey(t) <= today; t += DAY) { const c = checkIn(open, dayKey(t)); checkins += c.done; if (c.perfect) perfect++; }
+  for (let o = 0; o > -54 && weekDays(now, o)[6] >= `${year}-01-01`; o--) quests += weekQuests(list, events, { now, offset: o }).done;
+  const won = trophies(list, events, { now, levels }).filter((x) => x.got).length;
+  const xp = checkins * 10 + perfect * 50 + quests * 100 + won * 250;
+  return { xp, ...playerLevel(xp), parts: { checkins, perfect, quests, trophies: won } };
+}
+/** level n takes 100·n more XP than the one before (100, 200, 300…): { level, into, need, pct } */
+export function playerLevel(xp = 0) {
+  let level = 1, base = 0; while (xp >= base + 100 * level) { base += 100 * level; level++; }
+  const size = 100 * level; return { level, into: xp - base, need: base + size - xp, pct: (xp - base) / size };
 }
 
 /** days logged to reach each level: level 1 is the start, level 13 a full year */
