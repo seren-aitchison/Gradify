@@ -1,0 +1,34 @@
+{
+ "id": "bio-gcse-monohybrid",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genetic inheritance",
+ "title": "A genetic cross in mice",
+ "caption": "Two heterozygous brown mice (Bb) each make gametes B and b. The Punnett square gives BB, Bb, Bb and bb: 3 brown to 1 white, so the probability of a white mouse is 1/4, or 25%.",
+ "alt": "Two brown mice labelled Bb at the top, each with gametes B and b below. A Punnett square with B and b along the top and side; the boxes show BB, Bb and Bb with brown mice, and bb with a white mouse. Beside it: 3 brown : 1 white; probability of white = 1/4 = 25%.",
+ "description": [
+  "Parents: Bb × Bb.",
+  "Gametes: B or b from each.",
+  "Offspring: BB, Bb, Bb, bb.",
+  "3 brown : 1 white; P(white) = 25%."
+ ],
+ "template": "monohybrid",
+ "labels": [
+  "parents",
+  "gametes",
+  "offspring"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeToOne",
+   "text": "a 3 : 1 ratio"
+  },
+  {
+   "type": "fact",
+   "id": "quarterWhite",
+   "text": "a quarter are white"
+  }
+ ]
+}

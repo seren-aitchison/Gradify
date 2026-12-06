@@ -78219,7 +78219,13 @@
   ],
   "course": "biology",
   "lesson": "Chromosomes",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "DNA and the genome"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -78232,6 +78238,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: DNA and the genome",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -78356,7 +78367,13 @@
   ],
   "course": "biology",
   "lesson": "Chromosomes",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Inherited disorders and sex determination"
+   }
+  ],
   "renderer": "karyotype",
   "status": "validated",
   "review": null,
@@ -78369,6 +78386,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Inherited disorders and sex determination",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -86422,6 +86444,1178 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-allele-types": {
+  "title": "Genotype and phenotype",
+  "caption": "Each column shows a pair of chromosomes with the fur-colour alleles marked. BB (homozygous dominant) and Bb (heterozygous) both give brown fur, because B is dominant. Only bb (homozygous recessive) gives white fur.",
+  "alt": "Three panels. Each shows a pair of chromosomes with a band for the allele: brown bands for B and white bands for b. Below each is the genotype, BB, Bb or bb, and a mouse: brown, brown and white.",
+  "description": [
+   "BB: homozygous dominant, brown.",
+   "Bb: heterozygous, brown.",
+   "bb: homozygous recessive, white."
+  ],
+  "course": "biology",
+  "lesson": "Genetic inheritance",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genetic inheritance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"alleleTypes\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "Bb is brown and bb is white",
+    "ok": true,
+    "detail": "dominantShows"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-both-ways": {
+  "title": "Organisms that reproduce in both ways",
+  "caption": "Many fungi release spores asexually but can also reproduce sexually. Daffodils make seeds, and also new bulbs as the bulb divides. Strawberry plants make seeds, and also send out runners that grow into identical new plants.",
+  "alt": "Three panels. A mushroom with brown spores drifting from under its cap. A daffodil whose bulb in the soil has a small new bulb growing beside it. A strawberry plant with a runner arching over the soil to a small new plant.",
+  "description": [
+   "Fungi: spores, and sexual reproduction.",
+   "Daffodils: bulbs, and seeds.",
+   "Strawberries: runners, and seeds."
+  ],
+  "course": "biology",
+  "lesson": "Sexual and asexual reproduction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Sexual and asexual reproduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"bothWays\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three examples of organisms that reproduce both ways",
+    "ok": true,
+    "detail": "threeExamples"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-cf-cross": {
+  "title": "Two carriers of cystic fibrosis",
+  "caption": "Two carriers (Ff) each make gametes F and f. The offspring are FF (unaffected), Ff and Ff (carriers) and ff (cystic fibrosis): a 1 in 4, or 25%, chance of cystic fibrosis.",
+  "alt": "A mother and father, both labelled Ff and lightly shaded as carriers. A Punnett square with F and f on each side; the boxes show figures labelled FF (unshaded), Ff and Ff (lightly shaded) and ff (fully shaded).",
+  "description": [
+   "Parents: Ff × Ff (carriers).",
+   "FF unaffected; Ff carriers (2 in 4); ff cystic fibrosis (1 in 4)."
+  ],
+  "course": "biology",
+  "lesson": "Inherited disorders and sex determination",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Inherited disorders and sex determination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"cfCross\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "1 in 4 has cystic fibrosis",
+    "ok": true,
+    "detail": "quarterAffected"
+   },
+   {
+    "name": "2 in 4 are carriers",
+    "ok": true,
+    "detail": "halfCarriers"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-double-helix": {
+  "title": "The structure of DNA",
+  "caption": "DNA is two strands twisted into a double helix. Each strand is a backbone of alternating sugar and phosphate, with a base attached to each sugar; the bases on the two strands link across the middle. A nucleotide is one sugar, one phosphate and one base.",
+  "alt": "Left: a twisted double helix with coloured rungs. Right: an enlarged, untwisted section like a ladder. Each side is a column of orange sugar pentagons and purple phosphate circles; coloured bases labelled A, T, G and C join the sugars across the middle. A dashed box surrounds one sugar with its base, marking a nucleotide.",
+  "description": [
+   "Two strands in a double helix.",
+   "Each strand: alternating sugar and phosphate.",
+   "A base on each sugar: A, C, G or T.",
+   "A nucleotide: sugar + phosphate + base."
+  ],
+  "course": "biology",
+  "lesson": "DNA and the genome",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: DNA and the genome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"doubleHelix\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "there are four bases",
+    "ok": true,
+    "detail": "fourBases"
+   },
+   {
+    "name": "the bases pair consistently",
+    "ok": true,
+    "detail": "pairsMatch"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-family-tree": {
+  "title": "Reading a family tree",
+  "caption": "Two unaffected parents have an affected daughter, so the allele must be recessive: both parents are carriers.",
+  "alt": "A family tree. Generation 1: an unshaded square (father) joined to an unshaded circle (mother). Generation 2: two unshaded squares (sons) and one shaded circle (an affected daughter). A key shows that squares are male, circles female and shading means the person has the disorder.",
+  "description": [
+   "Unaffected parents, affected child.",
+   "So the allele is recessive; both parents are carriers."
+  ],
+  "course": "biology",
+  "lesson": "Genetic inheritance",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genetic inheritance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"familyTree\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "unaffected parents with an affected child",
+    "ok": true,
+    "detail": "recessiveInferred"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-fertilisation": {
+  "title": "Fertilisation restores the chromosome number",
+  "caption": "A sperm and an egg, each with 23 chromosomes, fuse at fertilisation to make a cell with 46. It divides by mitosis into 2, 4 and then many cells, and the embryo develops as its cells differentiate.",
+  "alt": "A sperm labelled 23 and an egg labelled 23 with arrows to a fertilised egg labelled 46, then two cells, four cells, a ball of cells and a curled embryo.",
+  "description": [
+   "Sperm (23) + egg (23) → fertilised egg (46).",
+   "Mitosis: more cells, each with 46.",
+   "The embryo's cells differentiate."
+  ],
+  "course": "biology",
+  "lesson": "Meiosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Meiosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fertilisationG\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "23 + 23 = 46",
+    "ok": true,
+    "detail": "restoresFullNumber"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-gene-switch": {
+  "title": "Non-coding DNA switches genes on and off",
+  "caption": "Next to a gene is a stretch of non-coding DNA that acts as a switch. Normally it switches the gene on and the protein is made. A variant in the non-coding DNA can switch the gene off, so no protein is made, though the gene itself is unchanged.",
+  "alt": "Two strands, each a grey non-coding section followed by a purple gene. Top: a switch shown on, and an arrow to a chain of amino acids: protein made. Bottom: the non-coding section has a red mark, the switch is off, and the arrow leads to a red cross: no protein made.",
+  "description": [
+   "Switch on: protein made.",
+   "Variant in non-coding DNA: switch off, no protein, gene unchanged."
+  ],
+  "course": "biology",
+  "lesson": "Protein synthesis and mutations",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Protein synthesis and mutations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"geneSwitch\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the switch decides whether protein is made",
+    "ok": true,
+    "detail": "switchControlsGene"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-inherited-disorders": {
+  "title": "Two inherited disorders",
+  "caption": "Polydactyly, having an extra finger or toe, is caused by a dominant allele. Cystic fibrosis is caused by a recessive allele: it affects cell membranes and causes thick mucus to build up in the lungs.",
+  "alt": "Left: a hand with six fingers, the extra one outlined. Right: a pair of lungs on the windpipe, with blobs of green mucus inside.",
+  "description": [
+   "Polydactyly: an extra finger; dominant allele.",
+   "Cystic fibrosis: thick mucus in the lungs; recessive allele."
+  ],
+  "course": "biology",
+  "lesson": "Inherited disorders and sex determination",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Inherited disorders and sex determination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"inheritedDisorders\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "polydactyly is dominant",
+    "ok": true,
+    "detail": "polyDominant"
+   },
+   {
+    "name": "cystic fibrosis is recessive",
+    "ok": true,
+    "detail": "cfRecessive"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-meiosis": {
+  "title": "Meiosis makes four different gametes",
+  "caption": "A body cell with two pairs of chromosomes copies them, then divides twice. Each of the four gametes gets one chromosome from each pair, half the number, and each gamete is genetically different.",
+  "alt": "A round cell with two pairs of chromosomes, one of each pair blue and one pink. An arrow leads to the same cell with each chromosome copied into an X shape. It divides into two cells, then into four small gametes, each with one long and one short chromosome in a different colour combination.",
+  "description": [
+   "A body cell: two pairs of chromosomes.",
+   "Copies are made.",
+   "The cell divides twice.",
+   "Four gametes, each with half the number, all different."
+  ],
+  "course": "biology",
+  "lesson": "Meiosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Meiosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"meiosisSteps\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "meiosis gives four gametes",
+    "ok": true,
+    "detail": "fourGametes"
+   },
+   {
+    "name": "each gamete has half the number",
+    "ok": true,
+    "detail": "halfTheNumber"
+   },
+   {
+    "name": "the gametes are all different",
+    "ok": true,
+    "detail": "allDifferent"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-mitosis-meiosis": {
+  "title": "Mitosis and meiosis compared",
+  "caption": "Mitosis makes two genetically identical cells with the full number of chromosomes, for growth and repair. Meiosis makes four genetically different gametes with half the number.",
+  "alt": "Left: a cell with four chromosomes divides into two cells that each have the same four. Right: a cell with four chromosomes divides into four smaller cells, each with two chromosomes in different colour combinations.",
+  "description": [
+   "Mitosis: two identical cells, full number.",
+   "Meiosis: four different gametes, half the number."
+  ],
+  "course": "biology",
+  "lesson": "Meiosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Meiosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mitosisMeiosis\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "mitosis gives two identical cells",
+    "ok": true,
+    "detail": "mitosisTwoIdentical"
+   },
+   {
+    "name": "meiosis gives four different cells with half the number",
+    "ok": true,
+    "detail": "meiosisFourDifferent"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-monohybrid": {
+  "title": "A genetic cross in mice",
+  "caption": "Two heterozygous brown mice (Bb) each make gametes B and b. The Punnett square gives BB, Bb, Bb and bb: 3 brown to 1 white, so the probability of a white mouse is 1/4, or 25%.",
+  "alt": "Two brown mice labelled Bb at the top, each with gametes B and b below. A Punnett square with B and b along the top and side; the boxes show BB, Bb and Bb with brown mice, and bb with a white mouse. Beside it: 3 brown : 1 white; probability of white = 1/4 = 25%.",
+  "description": [
+   "Parents: Bb × Bb.",
+   "Gametes: B or b from each.",
+   "Offspring: BB, Bb, Bb, bb.",
+   "3 brown : 1 white; P(white) = 25%."
+  ],
+  "course": "biology",
+  "lesson": "Genetic inheritance",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genetic inheritance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"monohybrid\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a 3 : 1 ratio",
+    "ok": true,
+    "detail": "threeToOne"
+   },
+   {
+    "name": "a quarter are white",
+    "ok": true,
+    "detail": "quarterWhite"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-mutation-shape": {
+  "title": "A mutation can change a protein's shape",
+  "caption": "A change in one base changes one triplet, so one amino acid in the chain can change. The protein folds differently: an enzyme's active site may no longer fit its substrate.",
+  "alt": "Two rows. Top: the bases TAC GGA CTT give a chain of three amino acids and an enzyme whose notch-shaped active site holds a triangular substrate. Bottom: the bases TAC GTA CTT with the changed base outlined in red give a chain with one red amino acid, and an enzyme with a misshapen site that the substrate can't fit.",
+  "description": [
+   "Normal gene → normal protein: the substrate fits.",
+   "One base changes → one amino acid changes → the shape changes: no fit."
+  ],
+  "course": "biology",
+  "lesson": "Protein synthesis and mutations",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Protein synthesis and mutations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mutationShape\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "only one base differs",
+    "ok": true,
+    "detail": "oneBaseChanged"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-protein-synthesis": {
+  "title": "How a protein is made",
+  "caption": "A template copy of a gene is made in the nucleus and moves out to a ribosome. Carrier molecules bring specific amino acids, which are joined in the order the template sets. The finished chain folds into a unique shape.",
+  "alt": "A cell with a large purple nucleus containing a DNA ladder with one gene boxed. A short coloured template strand leaves the nucleus and runs under a ribosome in the cytoplasm. Carrier molecules holding coloured amino acid beads approach; a chain of beads grows out of the ribosome and folds into a protein at the top right.",
+  "description": [
+   "1 The gene is copied as a template.",
+   "2 At the ribosome, carrier molecules bring amino acids in order.",
+   "3 The chain folds into its shape."
+  ],
+  "course": "biology",
+  "lesson": "Protein synthesis and mutations",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Protein synthesis and mutations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"proteinSynthesis\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the template goes to the ribosome",
+    "ok": true,
+    "detail": "templateLeavesNucleus"
+   },
+   {
+    "name": "the chain folds last",
+    "ok": true,
+    "detail": "foldsLast"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-sex-cross": {
+  "title": "Inheriting sex",
+  "caption": "The mother (XX) makes eggs that all carry X; the father (XY) makes sperm carrying X or Y. The cross gives XX, XX, XY and XY: two girls to two boys, a 1 : 1 ratio, a 50% chance of a boy.",
+  "alt": "A woman labelled XX and a man labelled XY. A Punnett square with X and Y along the top and X and X down the side; the boxes show two girls labelled XX and two boys labelled XY.",
+  "description": [
+   "Mother XX: eggs carry X.",
+   "Father XY: sperm carry X or Y.",
+   "2 girls : 2 boys, 50% chance of a boy."
+  ],
+  "course": "biology",
+  "lesson": "Inherited disorders and sex determination",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Inherited disorders and sex determination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sexCross\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "half the boxes are boys",
+    "ok": true,
+    "detail": "halfBoys"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-sexual-asexual": {
+  "title": "Sexual and asexual reproduction",
+  "caption": "In sexual reproduction, gametes from two parents fuse at fertilisation, mixing their genetic information, so the offspring vary. In asexual reproduction one parent's cells divide by mitosis, so the offspring are clones.",
+  "alt": "Two panels. Left: a blue fish and a pink fish; a sperm and an egg from them fuse into a fertilised egg, which leads to three offspring fish of different colours and stripes. Right: one green cell divides into two identical cells, then four identical cells.",
+  "description": [
+   "Sexual: two parents' gametes fuse; the offspring vary.",
+   "Asexual: one parent divides by mitosis; the offspring are clones."
+  ],
+  "course": "biology",
+  "lesson": "Sexual and asexual reproduction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Sexual and asexual reproduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sexualAsexual\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "sexual reproduction has two parents",
+    "ok": true,
+    "detail": "sexualTwoParents"
+   },
+   {
+    "name": "asexual reproduction has one parent",
+    "ok": true,
+    "detail": "asexualOneParent"
+   },
+   {
+    "name": "the offspring of sexual reproduction differ",
+    "ok": true,
+    "detail": "offspringVary"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-triplet-code": {
+  "title": "Three bases code for one amino acid",
+  "caption": "Read in groups of three, the 12 bases code for 4 amino acids. The amino acids are joined in the order the bases set, and the chain folds into a protein.",
+  "alt": "A row of twelve coloured base letters grouped in threes: TAC, GGA, TTC, CAG. Each group has an arrow down to one coloured amino acid bead. The beads are joined in a chain, and to the right a chain of beads folds up into a protein.",
+  "description": [
+   "12 bases in groups of three.",
+   "Each group: one amino acid.",
+   "Joined in order, then folded into a protein."
+  ],
+  "course": "biology",
+  "lesson": "DNA and the genome",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: DNA and the genome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"tripletCode\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three bases for each amino acid",
+    "ok": true,
+    "detail": "threeBasesEach"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-variation-survival": {
+  "title": "Why variation helps a species survive",
+  "caption": "Illustrative example. When a new disease arrives, a varied population from sexual reproduction may include a few individuals that resist it, which survive and breed. A population of identical clones has no such individuals, so none survive.",
+  "alt": "Two rows of seven fish. Top row, varied colours: after an arrow labelled new disease, only the purple fish remain; the others are crossed out. Bottom row, seven identical blue fish: after the disease, all are crossed out.",
+  "description": [
+   "Varied offspring: some resist the disease and survive.",
+   "Identical clones: none survive."
+  ],
+  "course": "biology",
+  "lesson": "Sexual and asexual reproduction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Sexual and asexual reproduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"variationSurvival\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "some of the varied population survive",
+    "ok": true,
+    "detail": "someSurvive"
+   },
+   {
+    "name": "none of the clones survive",
+    "ok": true,
+    "detail": "noneSurvive"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }

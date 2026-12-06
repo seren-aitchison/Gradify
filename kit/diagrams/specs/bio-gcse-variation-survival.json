@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-variation-survival",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Sexual and asexual reproduction",
+ "title": "Why variation helps a species survive",
+ "caption": "Illustrative example. When a new disease arrives, a varied population from sexual reproduction may include a few individuals that resist it, which survive and breed. A population of identical clones has no such individuals, so none survive.",
+ "alt": "Two rows of seven fish. Top row, varied colours: after an arrow labelled new disease, only the purple fish remain; the others are crossed out. Bottom row, seven identical blue fish: after the disease, all are crossed out.",
+ "description": [
+  "Varied offspring: some resist the disease and survive.",
+  "Identical clones: none survive."
+ ],
+ "template": "variationSurvival",
+ "labels": [
+  "variation",
+  "clones"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "someSurvive",
+   "text": "some of the varied population survive"
+  },
+  {
+   "type": "fact",
+   "id": "noneSurvive",
+   "text": "none of the clones survive"
+  }
+ ]
+}

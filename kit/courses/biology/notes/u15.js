@@ -4091,4 +4091,473 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.3 "Decom
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Decay": lipase as a model of milk decay, cresol red and sodium carbonate, the fall in pH in natural decay being due to lactic acid, a suggested optimum of 35 to 45 °C, and trial times at 20, 35 and 45 °C | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": lipases break down lipids into fatty acids | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperatures outside the optimal range affect the active site, and enzymes can denature | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+
+## Sexual and asexual reproduction
+TIER: AI-checked
+S: Some living things need a partner to reproduce; others can copy themselves. This lesson compares sexual reproduction, where two gametes fuse, with asexual reproduction, where one parent makes identical copies, and weighs up the advantages of each, including organisms such as fungi and strawberries that can do both.
+LV: GCSE · Foundation and Higher
+O: Describe sexual reproduction as the fusion of male and female gametes, and asexual reproduction as one parent making clones
+O: Explain why sexual reproduction produces variation and asexual reproduction doesn't
+O: Evaluate the advantages and disadvantages of sexual and asexual reproduction, including for organisms that use both
+REQ: aqa-gcse-biology:4.6.1.1.b @1
+REQ: aqa-gcse-biology:4.6.1.1.d @1
+REQ: aqa-gcse-biology:4.6.1.1.a @2
+REQ: aqa-gcse-biology:4.6.1.1.c @2
+REQ: aqa-gcse-biology:4.6.1.3.a @3
+REQ: aqa-gcse-biology:4.6.1.3.b @3
+REQ: aqa-gcse-biology:4.6.1.3.c @3
+REQ: aqa-gcse-biology:4.6.1.3.d @3
+PRE: Mitosis and the cell cycle
+H: Two ways to reproduce @1
+HOOK: A single strawberry plant can fill a whole bed with new plants in one summer without ever flowering. Yet it flowers and makes seeds as well. Why would a plant bother with both?
+P: **Sexual reproduction** involves two parents. Each parent makes special sex cells called **gametes**. In animals the male gametes are **sperm** and the female gametes are **eggs**. In flowering plants the male gametes are in **pollen** and the female gametes are **egg cells** inside the flower.
+P: A male and a female gamete join, or **fuse**, in **fertilisation**. The fertilised egg then grows into a new individual.
+P: **Asexual reproduction** needs only **one parent**. No gametes are made and nothing fuses. The parent's cells divide by **mitosis** to make the new individuals, so they are genetically identical to the parent and to each other. Genetically identical offspring are called **clones**.
+D: bio-gcse-sexual-asexual
+!: "Asexual reproduction only happens in simple organisms like bacteria." Many plants, fungi and some animals, such as aphids, can reproduce asexually too.
+M1@1: How many parents are needed for asexual reproduction? | One | Two | Four | None at all | Asexual reproduction needs only one parent, and no gametes are involved.
+MATCH1@1: Match each term to its meaning. | Gamete = A sex cell such as a sperm or an egg ; Fertilisation = The fusion of a male and a female gamete ; Clone = A genetically identical copy ; Pollen = Carries the male gametes of a flowering plant | These are the key words for the two kinds of reproduction.
+K: **Sexual reproduction**: two parents; **gametes** (sperm and egg, or pollen and egg cell) fuse at **fertilisation**. **Asexual reproduction**: one parent, no gametes; cells divide by **mitosis** to make **clones**.
+H: Mixing genetic information @2
+P: Each gamete carries half of a parent's genetic information. When two gametes fuse, information from **two different parents is mixed**. So every offspring gets a new combination, and the offspring differ from each other and from their parents. This difference is called **variation**.
+P: Gametes are made by a special cell division called **meiosis**. Meiosis produces cells that are **not identical** to each other, which adds to the variety. Mitosis, by contrast, produces **identical** cells.
+P: In asexual reproduction there is **no mixing** of genetic information, and only **mitosis** happens. So the offspring are all clones, with no variation between them except any caused by the environment.
+!: "Brothers and sisters look alike because they are clones." Apart from identical twins, brothers and sisters each get a different mix of their parents' genetic information, so they vary.
+M2@2: Why do offspring of sexual reproduction show variation? | Two parents' genetic information mixes | Their cells divide only by mitosis | They have just one parent | Their gametes are all identical | Each offspring gets a new mix of information from two parents, and meiosis makes every gamete different.
+SEQ2@2: Put the steps of sexual reproduction in animals in order. | Each parent makes gametes by meiosis ; A sperm and an egg fuse at fertilisation ; The fertilised egg divides by mitosis ; The new individual grows and develops | Gametes are made, they fuse, and the fertilised egg then grows by mitosis.
+K: Sexual reproduction **mixes** genetic information from two parents, giving **variation**; gametes are made by **meiosis**, which makes non-identical cells. Asexual reproduction involves only **mitosis**, which makes identical cells, so there is no mixing.
+H: Advantages of each @3
+P: **Advantages of sexual reproduction:**
+- It produces **variation** among the offspring.
+- If the environment changes, for example a new disease or a hotter climate, some varied individuals may happen to survive it. They breed and pass on their alleles. This is **natural selection**, and variation gives the species a **survival advantage**.
+- Humans can use variation to speed up selection, choosing the best plants and animals to breed in **selective breeding**, which increases **food production**.
+D: bio-gcse-variation-survival
+P: **Advantages of asexual reproduction:**
+- Only **one parent** is needed.
+- It is more **time and energy efficient**, because the organism doesn't have to find a mate.
+- It is **quicker** than reproducing sexually.
+- **Many identical offspring** can be made quickly when conditions are good.
+P: Each method's advantage is the other's disadvantage. Sexual reproduction is slower, needs a mate and uses more energy. Asexual reproduction gives no variation, so a single new disease or change in conditions could wipe out every clone.
+P: Some organisms **use both methods**, depending on the circumstances:
+- The **malaria parasite** reproduces asexually inside a human, making huge numbers quickly, but reproduces sexually inside the mosquito.
+- Many **fungi** reproduce asexually by releasing **spores**, but they also reproduce sexually, which gives variation.
+- Many plants make **seeds** by sexual reproduction, but also reproduce asexually: strawberry plants send out **runners**, and daffodils form new bulbs as the **bulb** divides.
+D: bio-gcse-both-ways
+P: In the exam you may be given information about an organism you have never met. Use the same ideas: is speed and number most useful, or is variation most useful, in that organism's situation?
+!: "Asexual reproduction is always worse because there is no variation." When conditions are stable and good, making many well-suited copies quickly is a big advantage. That is why many organisms reproduce asexually when conditions suit them.
+M3@3: Which is an advantage of asexual reproduction? | It is faster and needs no mate | It gives variation in the offspring | It mixes genetic information | It helps survival when conditions change | Asexual reproduction is fast, needs only one parent and doesn't require finding a mate.
+SA3@3: Suggest why a strawberry plant reproduces using runners as well as by making seeds. | Runners are a fast way to make many identical new plants nearby, using only one parent, when conditions are good. Seeds come from sexual reproduction, so they give variation, which may help some offspring survive if conditions change. | Runners: quick, one parent, many offspring ; Seeds give variation ; Variation helps survival if conditions change
+K: Sexual: **variation**, so a better chance of **survival** when the environment changes, and **selective breeding** is possible. Asexual: **one parent**, **faster**, saves time and energy, **many offspring** when conditions are good. Some organisms, such as the malaria parasite, fungi and strawberries, use **both**.
+EXAM3#biology-u15-52-e1@2: Compare sexual and asexual reproduction. | 3 | Sexual reproduction needs two parents, but asexual reproduction needs only one. In sexual reproduction gametes fuse, so genetic information is mixed and the offspring vary; in asexual reproduction there are no gametes and only mitosis happens, so the offspring are clones. | Sexual needs two parents but asexual needs only one parent ; Gametes fuse in sexual, none in asexual ; → So sexual gives variation, asexual gives clones | Saying asexual reproduction uses meiosis ; Saying both kinds give variation ; Describing only one kind |  | One mark for each correct comparison; the comparison must cover both kinds.
+EXAM4#biology-u15-52-e2@3: Evaluate the advantages and disadvantages of asexual reproduction for a fungus growing on a large supply of food. | 4 | With plenty of food, asexual reproduction by spores lets the fungus quickly make huge numbers of offspring, and it needs only one parent and no mate, saving time and energy. However, all the offspring are clones with no variation, so if conditions change, for example the food runs out or a new disease appears, they could all die. Many fungi can also reproduce sexually, which gives variation. | Fast, many offspring while food lasts ; Only one parent; no mate needed, saving energy ; No variation, so all could die if conditions change ; → Conclusion linking the method to the conditions, e.g. sexual reproduction is useful when conditions change | Saying asexual reproduction gives variation ; Giving only advantages ; Not linking to the situation |  | Award marks for advantages and disadvantages, and one for a reasoned judgement.
+EV: established | Sexual reproduction combines genetic material from two parents through the fusion of gametes, producing genetically varied offspring; asexual reproduction produces offspring genetically identical to one parent.
+EV: established | Many organisms, including fungi and many plants, can reproduce both sexually and asexually; the malaria parasite reproduces asexually in humans and sexually in mosquitoes.
+T: Gamete | A sex cell: a sperm or egg in animals, or the male and female sex cells of a plant
+T: Fertilisation | The fusion of a male and a female gamete
+T: Clone | An organism that is genetically identical to another
+T: Variation | Differences between individuals of the same species
+T: Asexual reproduction | Reproduction with one parent and no gametes, giving clones
+Q: What fuses in sexual reproduction? | A male and a female gamete.
+Q: What are the gametes in flowering plants? | Pollen (male) and egg cells (female).
+Q: Why are the offspring of asexual reproduction clones? | There is no mixing of genetic information; only mitosis happens.
+Q: Give two advantages of sexual reproduction. | It gives variation, which can help survival when the environment changes; it allows selective breeding.
+Q: Give two advantages of asexual reproduction. | Only one parent is needed; it is faster and makes many offspring.
+Q: Name an organism that reproduces both sexually and asexually. | The malaria parasite, many fungi, strawberries or daffodils.
+SUM: Sexual reproduction: two parents' gametes fuse, mixing genetic information and giving variation.
+SUM: Asexual reproduction: one parent, no gametes, only mitosis, giving clones.
+SUM: Variation helps a species survive when the environment changes, and allows selective breeding.
+SUM: Asexual reproduction is faster and needs no mate, so it suits good, stable conditions.
+SUM: Some organisms, such as malaria parasites, fungi and strawberries, reproduce in both ways.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.1 "Sexual and asexual reproduction" and 4.6.1.3 "Advantages and disadvantages of sexual and asexual reproduction" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 11.2 "Sexual Reproduction": advantages of variation; life cycles that alternate asexual and sexual stages | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction
+SRC: OpenStax, Biology 2e, section 43.1 "Reproduction Methods": asexual and sexual reproduction compared | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-1-reproduction-methods
+
+## Meiosis
+TIER: AI-checked
+S: Your body cells have 46 chromosomes each, yet you grew from one cell made when a sperm met an egg. If each of those had 46 too, you would have 92. This lesson explains how meiosis gives gametes half the usual number of chromosomes, how fertilisation restores it, and how the embryo then grows by mitosis.
+LV: GCSE · Foundation and Higher
+O: Describe how cells in the reproductive organs divide by meiosis to form four genetically different gametes
+O: Explain how meiosis halves the chromosome number and fertilisation restores it
+O: Compare meiosis with mitosis
+REQ: aqa-gcse-biology:4.6.1.2.b @1
+REQ: aqa-gcse-biology:4.6.1.2.c @1
+REQ: aqa-gcse-biology:4.6.1.2.a @2
+REQ: aqa-gcse-biology:4.6.1.2.d @2
+PRE: Sexual and asexual reproduction
+PRE: Chromosomes
+H: How meiosis makes gametes @1
+HOOK: Two children of the same parents can have different eye colours, hair and heights. How can the same two people make children who are all different?
+P: Body cells hold their **chromosomes** in **pairs**: one chromosome of each pair came from the mother and one from the father. Humans have 23 pairs, 46 chromosomes in all.
+P: In the **reproductive organs**, the ovaries and testes in humans, and the anthers and ovaries of flowers, some cells divide by a special kind of cell division called **meiosis** to make **gametes**.
+P: In meiosis:
+- first, the cell makes **copies** of its genetic information, so each chromosome is copied;
+- then the cell **divides twice**, giving **four gametes**;
+- each gamete has a **single set** of chromosomes: one chromosome from each pair, so half the normal number;
+- every gamete is **genetically different** from the others, because the chromosomes are shared out in different combinations.
+D: bio-gcse-meiosis
+!: "Meiosis makes two cells, like mitosis." Meiosis involves two divisions, so one cell makes four gametes.
+M1@1: How many gametes does one cell make by meiosis? | Four | Two | One | Eight | The cell divides twice, giving four gametes.
+MS1@1: Which statements about meiosis are true? | It happens in the reproductive organs ; The cell divides twice ; The gametes are all genetically different | It makes two identical body cells ; It happens all over the body for growth ; Each gamete has the full number of chromosomes | Meiosis happens in reproductive organs; two divisions give four different gametes, each with half the chromosomes.
+K: In the **reproductive organs**, **meiosis** makes **gametes**: the genetic information is **copied**, then the cell **divides twice**, giving **four** gametes. Each has a **single set** of chromosomes and is **genetically different**.
+H: Halving and restoring the number @2
+P: A human body cell has 46 chromosomes. Because meiosis gives each gamete one chromosome from each pair, a human sperm has **23** chromosomes and a human egg has **23**.
+P: At **fertilisation** a sperm and an egg fuse. Their chromosomes come together: 23 + 23 = **46**, so the fertilised egg has the **normal number** again, in 23 pairs. Half its chromosomes came from each parent.
+P: If gametes weren't made by meiosis, the number of chromosomes would double in every generation. Halving it in the gametes keeps it the same from one generation to the next.
+P: The fertilised egg then divides by **mitosis**: one cell becomes two, then four, then many, all with 46 chromosomes. As the **embryo** develops, its cells **differentiate** into the specialised cells it needs, such as nerve and muscle cells.
+D: bio-gcse-fertilisation
+X: A dog's body cells have 78 chromosomes. How many chromosomes are in a dog's sperm, and how many in the fertilised egg?
+> Meiosis halves the number in gametes: 78 ÷ 2 = 39 in each sperm.
+> Fertilisation adds the sperm's and egg's chromosomes: 39 + 39 = 78 in the fertilised egg.
+!: "Fertilisation doubles the number of chromosomes, so the baby has more than its parents." The gametes each have half the number, so fertilisation just restores the normal number.
+NUM1@2: A pea plant's body cells have 14 chromosomes. How many chromosomes are in each of its gametes? | 7 | 0 | chromosomes | Meiosis halves the number: 14 ÷ 2 = 7.
+M2@2: Why must gametes have half the normal number of chromosomes? | So fertilisation restores the normal number | So the embryo can divide by mitosis | So the gametes are identical | So they can swim faster to the egg | Each gamete carries half, and fertilisation brings two halves together to make the full number again.
+K: **Meiosis halves** the chromosome number: human gametes have **23**. **Fertilisation restores** it: 23 + 23 = **46**. The new cell divides by **mitosis**, and as the **embryo** develops its cells **differentiate**.
+H: Mitosis and meiosis compared @3
+P: Mitosis and meiosis are both kinds of cell division, but they do different jobs:
+- **Mitosis** happens all over the body, for growth and repair, and in asexual reproduction. One division gives **two** cells, each with the **full number** of chromosomes, **genetically identical** to the parent cell.
+- **Meiosis** happens only in the reproductive organs, to make gametes. Two divisions give **four** cells, each with **half** the number, all **genetically different**.
+D: bio-gcse-mitosis-meiosis
+!: "Meiosis is just mitosis that happens twice." The second division doesn't copy the chromosomes again, so the number is halved, and the cells made are all different, unlike the identical cells of mitosis.
+M3@3: A cell divides once to make two cells with the full number of chromosomes. Which kind of division is this? | Mitosis | Meiosis | Fertilisation | Differentiation | One division giving two cells with the full number is mitosis.
+SA3@3: Compare the cells produced by mitosis with those produced by meiosis. | Mitosis makes two cells that are genetically identical and have the full number of chromosomes. Meiosis makes four cells that are genetically different and have half the number of chromosomes. | Mitosis: two cells, meiosis: four ; Mitosis: identical, meiosis: different ; Mitosis: full number, meiosis: half
+K: **Mitosis**: growth and repair; **two identical** cells with the **full** number. **Meiosis**: gametes; **four different** cells with **half** the number.
+EXAM3#biology-u15-53-e1@2: Explain how meiosis and fertilisation keep the number of chromosomes the same from one generation to the next. | 3 | Meiosis halves the number of chromosomes, so each gamete has one chromosome from each pair: 23 in humans. At fertilisation two gametes fuse, so their chromosomes add together to restore the full number, 46. Without the halving, the number would double every generation. | Meiosis halves the number in gametes ; Fertilisation joins two gametes ; → So the full number is restored (23 + 23 = 46) | Saying fertilisation halves the number ; Saying gametes have 46 chromosomes ; Not linking meiosis to fertilisation |  | Credit any correct numerical example.
+EXAM3#biology-u15-53-e2@1: Describe what happens when a cell in the testes divides to form sperm cells. | 3 | The cell divides by meiosis. First the genetic information is copied. Then the cell divides twice, forming four sperm cells, each with a single set of chromosomes, and each genetically different from the others. | The genetic information is copied first ; The cell divides twice, forming four sperm cells ; Each has a single set of chromosomes and is genetically different | Saying it divides by mitosis ; Saying two cells are made ; Saying the sperm are identical |  | Award one mark for each of any three correct points about meiosis.
+EV: established | Meiosis is a cell division that produces gametes with half the chromosome number of the parent cell; fertilisation restores the full number.
+EV: established | Meiosis involves one round of DNA replication followed by two divisions, producing four genetically different cells.
+T: Meiosis | Cell division in reproductive organs that makes four genetically different gametes with half the number of chromosomes
+T: Mitosis | Cell division that makes two genetically identical cells with the full number of chromosomes
+T: Embryo | The early stage of a new organism, growing from the fertilised egg by mitosis
+Q: Where does meiosis happen? | In the reproductive organs.
+Q: How many chromosomes are in a human gamete? | 23.
+Q: What does fertilisation do to the chromosome number? | Restores it to the full number, 46 in humans.
+Q: How does the fertilised egg grow into an embryo? | It divides by mitosis, and the cells then differentiate.
+Q: Name two differences between the cells made by mitosis and meiosis. | Mitosis: two, identical, full number. Meiosis: four, different, half the number.
+SUM: Meiosis in the reproductive organs copies the genetic information, then divides twice to make four different gametes.
+SUM: Each gamete has a single set of chromosomes: half the normal number.
+SUM: Fertilisation restores the full number; the fertilised egg then divides by mitosis and its cells differentiate.
+SUM: Mitosis makes two identical cells with the full number; meiosis makes four different cells with half.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.2 "Meiosis" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 11.1 "The Process of Meiosis": one round of replication and two divisions give four haploid cells; fertilisation restores the diploid number | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis
+
+## DNA and the genome
+TIER: AI-checked
+S: Every cell in your body carries a set of instructions about two metres long, folded into a nucleus far too small to see. This lesson describes DNA as a double helix of nucleotides, explains how three bases code for one amino acid, and asks why reading the whole human genome matters for medicine.
+LV: GCSE · Foundation and Higher (DNA structure: biology only)
+O: Describe DNA as a polymer of two strands in a double helix, found in chromosomes, and define a gene and the genome
+O: Describe DNA as made of nucleotides, each with a sugar, a phosphate and one of four bases
+O: Explain how the order of bases codes for the order of amino acids in a protein, and discuss the importance of the human genome
+REQ: aqa-gcse-biology:4.6.1.4.b @1
+REQ: aqa-gcse-biology:4.6.1.4.c @1
+REQ: aqa-gcse-biology:4.6.1.4.a @1,2
+REQ: aqa-gcse-biology:4.6.1.5.a @2
+REQ: aqa-gcse-biology:4.6.1.5.b @2
+REQ: aqa-gcse-biology:4.6.1.5.d @2
+REQ: aqa-gcse-biology:4.6.1.5.e @2
+REQ: aqa-gcse-biology:4.6.1.5.c @3
+REQ: aqa-gcse-biology:4.6.1.4.d @3
+REQ: aqa-gcse-biology:4.6.1.4.e @3
+PRE: Chromosomes
+H: DNA, genes and chromosomes @1
+HOOK: If you unwound all the DNA in one of your cells and laid it end to end, it would stretch about two metres. How does it fit, and how does it carry instructions?
+P: In the **nucleus** of a cell, the genetic material is a chemical called **DNA**, which is a **polymer**: a very long molecule made of many repeating units. It is made of **two strands** twisted round each other in a spiral called a **double helix**.
+P: The DNA is packed into structures called **chromosomes**. Each chromosome is one very long molecule of DNA, coiled up tightly.
+P: A **gene** is a short section of DNA on a chromosome. Every gene holds the code for one particular order of amino acids, which join together to make a **specific protein**: the gene **codes for** that protein. Proteins include enzymes, hormones and structural proteins such as collagen.
+D: bio-gcse-cell-to-gene
+!: "A gene is a whole chromosome." A chromosome carries hundreds or thousands of genes; each gene is just one small section of its DNA.
+M1@1: What is a gene? | A small section of DNA that codes for a protein | A whole chromosome found in the nucleus | The full set of DNA in an organism | A pair of matching chromosomes in a cell | A gene is a short section of DNA on a chromosome that codes for one protein.
+SEQ1@1: Put these in order from largest to smallest. | Nucleus ; Chromosome ; Gene ; Base | The nucleus holds chromosomes, each chromosome carries many genes, and each gene is a sequence of bases.
+K: **DNA** is a **polymer** of **two strands** in a **double helix**, packed into **chromosomes** in the **nucleus**. A **gene** is a short section of DNA that codes for a sequence of amino acids, making a **specific protein**.
+H: The structure of DNA @2
+P: DNA is a polymer made of repeating units called **nucleotides**. Each nucleotide has three parts:
+- a **sugar**, the same in every nucleotide;
+- a **phosphate** group, also the same in every nucleotide;
+- a **base**, attached to the sugar; there are four different bases.
+P: The four bases are **A**, **C**, **G** and **T**. Because there are four different bases, there are four different nucleotides.
+P: Along each strand the sugars and phosphates alternate, forming a long backbone of **sugar, phosphate, sugar, phosphate**. One base sticks out from each sugar. The bases on one strand link to the bases on the other strand, holding the two strands together like the rungs of a twisted ladder.
+D: bio-gcse-double-helix
+!: "DNA is made of amino acids." DNA is made of nucleotides. Amino acids are what proteins are made of; DNA carries the code for the order they join in.
+M2@2: What makes up one nucleotide? | A sugar, a phosphate and a base | A sugar, an amino acid and a base | Two strands of bases joined together | A phosphate and two different bases | Each nucleotide is a sugar, a phosphate group and one of four bases.
+MATCH2@2: Match each part of DNA to its description. | Base = One of A, C, G or T ; Sugar = Alternates with phosphate in the backbone, with a base attached ; Nucleotide = The repeating unit of the DNA polymer ; Double helix = Two strands twisted together | These are the parts of the DNA molecule.
+K: DNA is a polymer of repeating **nucleotides**. Each nucleotide is a **sugar**, a **phosphate** and one of four **bases**: **A, C, G and T**. The strands have a backbone of alternating sugar and phosphate, with a base attached to each sugar.
+H: The genetic code and the genome @3
+P: The order of the bases along DNA is a code. A group of **three bases** codes for one particular **amino acid**. The order of these groups decides the order in which amino acids are put together, and so which **protein** is made.
+D: bio-gcse-triplet-code
+X: A section of a gene is 18 bases long. How many amino acids does it code for?
+> Three bases code for one amino acid.
+> 18 ÷ 3 = 6, so the section codes for 6 amino acids.
+NUM2@3: A protein is 150 amino acids long. How many bases of its gene code for these amino acids? | 450 | 0 | bases | Each amino acid needs three bases: 150 × 3 = 450.
+P: The **genome** is the entire genetic material of an organism: all of its DNA. Scientists have now studied the **whole human genome**, reading the order of its bases.
+P: Understanding the human genome matters for **medicine**:
+- it helps scientists find the **genes linked to diseases**, such as cancers and inherited disorders;
+- it helps doctors **understand and treat inherited disorders**, and could lead to new treatments;
+- it can show how people's genes affect their response to medicines, so treatments could be chosen to suit each person;
+- it also lets scientists trace **human migration**: how our ancestors spread across the world.
+!: "Knowing the human genome means we can cure every inherited disease." Finding a gene linked to a disease is only a first step. Most characteristics and diseases involve many genes and the environment, and treatments take many years to develop.
+M3@3: What is the genome of an organism? | All of its genetic material | One gene that codes for a protein | The pair of sex chromosomes | The proteins its cells produce | The genome is the entire genetic material of an organism.
+SA3@3: Discuss why studying the human genome is important for medicine. | Knowing the order of bases in the human genome lets scientists find genes linked to diseases, such as inherited disorders and some cancers. This helps doctors understand and diagnose these diseases and may lead to new treatments, or to medicines matched to each person's genes. | Find genes linked to disease ; Helps understand and treat inherited disorders ; May lead to new or personalised treatments
+K: **Three bases** code for one **amino acid**; the base order sets the amino acid order, and so the **protein**. The **genome** is all of an organism's genetic material; studying the **human genome** helps find disease genes and develop treatments.
+EXAM4#biology-u15-54-e1@2: Describe the structure of DNA. | 4 | DNA is a polymer made of two strands twisted into a double helix. It is made of repeating units called nucleotides. Each nucleotide is a sugar and a phosphate with one of four bases, A, C, G or T, attached to the sugar. Each strand has a backbone of alternating sugar and phosphate. | Two strands in a double helix ; A polymer of nucleotides ; Each nucleotide: sugar, phosphate and one of four bases ; Alternating sugar and phosphate backbone | Saying DNA is made of amino acids ; Naming bases wrongly ; Saying DNA has one strand |  | One mark per point, up to four.
+EXAM2#biology-u15-54-e2@3: Explain how a gene controls the protein a cell makes. | 2 | A gene is a sequence of bases on DNA. Each group of three bases codes for one amino acid, so the order of the bases decides the order of the amino acids, which decides which protein is made. | Three bases code for one amino acid ; → So the base order decides the amino acid order, and so the protein | Saying each base codes for a protein ; Saying genes are made of protein ; Leaving out the order |  | One mark for the triplet code, one for the link to the order.
+EV: established | DNA is a double-stranded polymer of nucleotides, each consisting of a deoxyribose sugar, a phosphate group and one of four bases (A, C, G, T).
+EV: established | The sequence of DNA bases, read in groups of three, specifies the sequence of amino acids in a protein; the complete human genome sequence was published in the early 2000s.
+T: DNA | The polymer that carries genetic information: two strands forming a double helix
+T: Gene | A short section of DNA on a chromosome that codes for a particular protein
+T: Genome | The entire genetic material of an organism
+T: Nucleotide | The repeating unit of DNA: a sugar, a phosphate and one base
+T: Double helix | The shape of DNA: two strands twisted round each other
+Q: What shape is a DNA molecule? | A double helix.
+Q: What are the three parts of a nucleotide? | A sugar, a phosphate and a base.
+Q: Name the four bases in DNA. | A, C, G and T.
+Q: How many bases code for one amino acid? | Three.
+Q: Define the genome. | The entire genetic material of an organism.
+Q: Give one reason the human genome is important for medicine. | It helps find genes linked to diseases and develop treatments.
+SUM: DNA is a polymer of two strands in a double helix, packed into chromosomes in the nucleus.
+SUM: Each gene, a short stretch of DNA, codes for a specific protein.
+SUM: DNA is made of nucleotides: a sugar, a phosphate and one of four bases, A, C, G or T.
+SUM: Three bases code for one amino acid, so the order of bases sets the order of amino acids.
+SUM: The genome is all of an organism's genetic material; the human genome helps medicine find and treat disease.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.4 "DNA and the genome" and 4.6.1.5 "DNA structure" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 14.2 "DNA Structure and Sequencing": nucleotides of sugar, phosphate and base; the double helix and its sugar-phosphate backbone | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing
+SRC: OpenStax, Biology 2e, section 17.4 "Applying Genomics": using genome information to understand and treat disease | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-4-applying-genomics
+
+## Protein synthesis and mutations
+TIER: AI-checked
+S: A change to just one letter of DNA can leave a protein working perfectly, or stop it working at all. This Higher lesson follows how a gene's code is used to build a protein on a ribosome, and explains how changes in DNA, both in genes and in the stretches between them, can change a protein or how much of it is made.
+LV: GCSE · Higher (biology only)
+O: Describe how complementary base pairing holds the two strands of DNA together
+O: Describe simply how a protein is made on a ribosome and folds into its shape
+O: Explain how mutations and variants in coding and non-coding DNA can affect a protein and the phenotype
+REQ: aqa-gcse-biology:4.6.1.5.g @1
+REQ: aqa-gcse-biology:4.6.1.5.i @2
+REQ: aqa-gcse-biology:4.6.1.5.j @2
+REQ: aqa-gcse-biology:4.6.1.5.f @2,3
+REQ: aqa-gcse-biology:4.6.1.5.h @3
+REQ: aqa-gcse-biology:4.6.1.5.k @3
+REQ: aqa-gcse-biology:4.6.1.5.l @3
+REQ: aqa-gcse-biology:4.6.1.5.m @3
+PRE: DNA and the genome
+PRE: Enzymes
+H: Complementary strands @1
+HOOK: The two strands of DNA always match each other exactly. If you know the bases on one strand, you can write down the other. Why is that so useful to a cell?
+P: The two strands of DNA are **complementary**: each base on one strand links to a particular base opposite it on the other strand.
+- **C** always links to **G**.
+- **T** always links to **A**.
+P: So if one strand reads ATGC, the strand opposite reads TACG. This matching is what lets a cell make exact copies of its DNA, and use one strand as a pattern for making proteins.
+X: One strand of DNA reads CATTGA. Write the complementary strand.
+> C links to G, A to T, T to A, T to A, G to C and A to T.
+> The complementary strand reads GTAACT.
+!: "A pairs with C because they are next to each other in the alphabet." The pairs are fixed by the shapes of the bases: A always pairs with T, and C always pairs with G.
+M1@1: Which base links to G on the opposite DNA strand? | C | A | T | G | In complementary strands C always links to G, and T to A.
+K: The DNA strands are **complementary**: **C** always links to **G**, and **T** to **A**.
+H: Making a protein @2
+P: The DNA stays in the nucleus, but proteins are made on **ribosomes** in the cytoplasm. A simple description of **protein synthesis**:
+- A copy of the gene's base sequence is made in the **nucleus**. This copy is the **template**.
+- The template moves out of the nucleus to a **ribosome**.
+- **Carrier molecules** bring specific **amino acids** to the ribosome. Each carrier matches a particular group of three bases on the template, so the amino acids are added to the growing chain **in the correct order**.
+- When the chain is complete it **folds** up into a **unique shape**.
+D: bio-gcse-protein-synthesis
+P: The shape of a **protein** is what lets it do its job. Its shape lets an **enzyme** fit its substrate, a **hormone** fit its receptors, and structural proteins such as **collagen** form strong fibres in the body. The shape depends on the order of the amino acids, which depends on the order of bases in the gene.
+!: "Proteins are made in the nucleus, where the DNA is." The DNA stays in the nucleus, but a template copy leaves it, and the protein is built on ribosomes in the cytoplasm.
+M2@2: Where in a cell are proteins made? | On ribosomes | In the nucleus | On the cell membrane | In the vacuole | A template carries the code to ribosomes in the cytoplasm, where amino acids are joined.
+SEQ2@2: Put the steps of protein synthesis in order. | A template copy of the gene is made in the nucleus ; The template moves to a ribosome ; Carrier molecules bring amino acids in the right order ; The finished chain folds into its shape | The gene is copied, the copy goes to a ribosome, amino acids are joined in order, then the chain folds.
+K: A **template** copy of the gene goes from the **nucleus** to a **ribosome**. **Carrier molecules** bring **amino acids** in the order the template sets. The finished chain **folds** into a unique shape that lets it work as an **enzyme**, a **hormone** or a structural protein such as **collagen**.
+H: Mutations and genetic variants @3
+P: A **mutation** is a change in the DNA. Mutations **happen all the time**. Most have **no effect** on the protein, or change it so slightly that it still looks and works the same, for example when the changed base still codes for the same amino acid.
+P: A few mutations change one or more amino acids so that the protein folds into a **different shape**:
+- an **enzyme** may change shape so its **active site** no longer fits the **substrate**, so it stops working;
+- a **structural protein**, such as collagen, may lose its **strength**.
+D: bio-gcse-mutation-shape
+P: Changes like these are called **genetic variants**. A variant in **coding DNA**, the part of a gene that codes for a protein, can change how **active** the protein is.
+P: Not all DNA codes for proteins. **Non-coding DNA** includes stretches that act like switches, turning genes **on and off**. A variant in non-coding DNA doesn't change the protein itself, but it can change **how genes are expressed**: whether a gene is used, and how much of its protein is made.
+D: bio-gcse-gene-switch
+P: Either kind of variant can change the **phenotype**, the characteristics an organism shows.
+!: "All mutations are harmful." Most mutations have no effect, and a few are useful. Only a few change a protein in a way that causes harm.
+M3@3: A mutation changes one base in a gene for an enzyme. Why might the enzyme stop working? | Its active site changes shape | It is made in the nucleus | The enzyme gets bigger | Its substrate changes shape | A different amino acid can change how the protein folds, so the active site no longer fits the substrate.
+MS3@3: Which statements about mutations and variants are true? | Most mutations do not change the protein ; A variant in non-coding DNA can switch a gene off ; A mutation can change the shape of a protein | Every mutation makes a protein useless ; Non-coding DNA codes for enzymes ; Mutations only happen in old cells | Most mutations have no effect; some change a protein's shape; non-coding variants change gene expression.
+SA3@3: Explain how a change in one base of a gene could stop a structural protein such as collagen from working. | The change alters a group of three bases, so a different amino acid may be added to the chain. The protein then folds into a different shape. A structural protein with the wrong shape may lose its strength. | One base change alters a triplet ; A different amino acid in the chain ; The protein folds into a different shape ; So it may lose its strength
+K: **Mutations** happen continuously; most don't change the protein. A few change its **shape**: an **enzyme's active site** may not fit its **substrate**, or a structural protein may lose strength. Variants in **coding DNA** change protein activity; variants in **non-coding DNA** change **how genes are expressed**.
+EXAM4#biology-u15-55-e1@3: Explain how a change in the structure of DNA can result in an enzyme that does not work. | 4 | A mutation changes the sequence of bases in the gene. This can change a group of three bases, so a different amino acid is added to the protein chain. The chain then folds into a different shape. The active site has a different shape, so the substrate no longer fits and the enzyme cannot catalyse the reaction. | Base sequence changes ; Different amino acid added ; → Protein folds into a different shape ; → Active site no longer fits the substrate | Saying the substrate changes shape ; Saying all mutations stop proteins working ; Leaving out the folding step |  | One mark for each linked step.
+EXAM3#biology-u15-55-e2@2: Describe how a protein is made in a cell. | 3 | A template copy of the gene is made in the nucleus and moves to a ribosome. Carrier molecules bring specific amino acids, which are added to the growing chain in the order set by the template. The finished chain folds into its unique shape. | Template of the gene goes to a ribosome ; Carrier molecules bring amino acids in the right order ; The chain folds into a unique shape | Saying proteins are made in the nucleus ; Saying DNA leaves the nucleus ; Leaving out the order |  | Award one mark for each of any three correct steps of protein synthesis.
+EV: established | In DNA, adenine pairs with thymine and cytosine pairs with guanine; proteins are synthesised on ribosomes, with transfer molecules bringing amino acids in the order specified by a messenger copy of the gene.
+EV: established | Most mutations are neutral; some alter protein structure and function, and variants in non-coding regulatory DNA can change gene expression.
+T: Complementary | Matching: in DNA, C links to G and T links to A
+T: Ribosome | The part of a cell where proteins are made
+T: Mutation | A change in the DNA
+T: Non-coding DNA | DNA that doesn't code for a protein; some of it switches genes on and off
+T: Gene expression | Whether a gene is used to make its protein, and how much
+Q: Which bases link together in DNA? | C with G, and T with A.
+Q: Where are proteins made? | On ribosomes.
+Q: What do carrier molecules do? | Bring specific amino acids to the ribosome in the right order.
+Q: Why does a protein's shape matter? | It lets the protein do its job, for example as an enzyme.
+Q: How can a variant in non-coding DNA affect an organism? | It can switch genes on or off, changing how genes are expressed.
+SUM: The DNA strands are complementary: C with G, and T with A.
+SUM: A template of the gene goes to a ribosome, where carrier molecules bring amino acids in order.
+SUM: The finished chain folds into a unique shape, which lets it work as an enzyme, hormone or structural protein.
+SUM: Most mutations don't change the protein, but a few change its shape, so it may not work.
+SUM: Variants in non-coding DNA can change how genes are switched on and off.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.5 "DNA structure" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 15.5 "Ribosomes and Protein Synthesis": amino acids are brought to the ribosome and joined in the order set by the template | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
+SRC: OpenStax, Biology 2e, section 16.1 "Regulation of Gene Expression": genes are switched on and off by regulatory regions of DNA | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression
+
+## Genetic inheritance
+TIER: AI-checked
+S: Two brown mice can have a white baby. This lesson explains the words geneticists use, from alleles to phenotype, then shows how to use a Punnett square to predict the offspring of a cross, express the result as a ratio or probability, and read a family tree.
+LV: GCSE · Foundation and Higher
+O: Explain what is meant by allele, gene, chromosome, gamete, dominant and recessive, heterozygous and homozygous, phenotype and genotype
+O: Complete and interpret Punnett squares, and express outcomes as ratios, proportions and probabilities
+O: Extract and interpret information from family trees, and recall that most characteristics depend on many genes
+REQ: aqa-gcse-biology:4.6.1.6.a @1
+REQ: aqa-gcse-biology:4.6.1.6.b @1
+REQ: aqa-gcse-biology:4.6.1.6.c @1
+REQ: aqa-gcse-biology:4.6.1.6.d @1
+REQ: aqa-gcse-biology:4.6.1.6.e @1
+REQ: aqa-gcse-biology:4.6.1.6.h @2
+REQ: aqa-gcse-biology:4.6.1.6.i @2,3
+REQ: aqa-gcse-biology:4.6.1.6.j @2
+REQ: aqa-gcse-biology:4.6.1.6.f @3
+REQ: aqa-gcse-biology:4.6.1.6.g @3
+PRE: Meiosis
+PRE: DNA and the genome
+H: The language of inheritance @1
+HOOK: Two brown mice mate and one of their babies has white fur. Where did the white come from, if neither parent is white?
+P: A **gamete** is a sex cell. A **chromosome** is a long molecule of DNA carrying many genes. A **gene** is a short section of DNA that codes for a protein. Body cells have chromosomes in pairs, so they have two copies of each gene.
+P: A few characteristics depend on just one gene, a **single gene**. Examples are **fur colour in mice** and, in humans, **red-green colour blindness**. A gene can come in different forms called **alleles**. For mouse fur, one allele gives brown fur and another gives white fur.
+P: The alleles an organism has make up its **genotype**, written with letters, such as Bb. The alleles work at the level of molecules, through the proteins they code for, to produce the characteristic you see: the **phenotype**, such as brown fur.
+P: A **dominant** allele shows its effect whenever it is present, even as a single copy. It is shown by a capital letter, such as B for brown. A **recessive** allele only shows when there are **two copies** of it, with no dominant allele. It is shown by a small letter, such as b for white.
+P: If both alleles are the same, such as BB or bb, the organism is **homozygous** for that characteristic. If they are different, Bb, it is **heterozygous**.
+D: bio-gcse-allele-types
+!: "A dominant allele is more common than a recessive one." Dominant only means it is expressed when present. A dominant allele can be rare, as the allele for polydactyly is.
+M1@1: A mouse has the genotype Bb. B (brown) is dominant to b (white). What is its phenotype? | Brown fur | White fur | Patches of each colour | Pale brown fur | The dominant allele B is expressed even with only one copy, so the mouse is brown.
+MATCH1@1: Match each term to its meaning. | Allele = A different form of a gene ; Genotype = The alleles an organism has ; Phenotype = The characteristic that is shown ; Heterozygous = Having two different alleles ; Homozygous = Having two identical alleles | These are the words used to describe inheritance.
+K: **Alleles** are forms of a gene. **Genotype**: the alleles present; **phenotype**: the characteristic shown. **Dominant** alleles are expressed with one copy; **recessive** only with two. **Homozygous**: two the same; **heterozygous**: two different.
+H: Punnett squares @2
+P: A **genetic cross** predicts the offspring of two parents. A **Punnett square** sets it out:
+- write the genotypes of the two **parents**;
+- each parent's **gametes** carry one allele of each pair, so write each parent's possible gametes along one side of the square;
+- fill in each box by combining the allele above it with the allele beside it: each box is a possible **offspring** genotype;
+- then work out the phenotype for each box.
+P: Each box is **equally likely**, so with four boxes each has a probability of 1 in 4.
+D: bio-gcse-monohybrid
+X: Two brown mice, both Bb, are crossed. What proportion of the offspring are expected to be white?
+> Each parent makes gametes B and b.
+> The four boxes are BB, Bb, Bb and bb.
+> Only bb is white, so 1 out of 4 boxes is white.
+> The ratio is 3 brown : 1 white, and the probability of a white mouse is 1 ÷ 4 = 0.25, or 25%.
+P: You can express the outcome as a **ratio** (3 : 1), a **fraction** (1/4), a **proportion** (0.25) or a **percentage** (25%). It is only a **probability**: in a real litter of four, you might get two white mice or none, just as tossing a coin twice doesn't always give one head and one tail.
+!: "If a litter of four has one white mouse, the next litter must also have one." Each offspring is a separate chance. The 3 : 1 ratio is what you expect on average over many offspring.
+NUM1@2: A Bb mouse is crossed with a bb mouse. What percentage of the offspring are expected to be white? | 50 | 0 | % | Gametes B, b and b, b give Bb, Bb, bb, bb. Two of four are bb: 2 ÷ 4 × 100 = 50%.
+M2@2: Two heterozygous pea plants, Tt, are crossed. T (tall) is dominant. What is the expected ratio of tall to short plants? | 3 tall : 1 short | 1 tall : 1 short | 1 tall : 3 short | 2 tall : 2 short | The boxes are TT, Tt, Tt and tt: three tall to one short.
+K: In a **Punnett square**, each parent's **gametes** go along the sides and each box is a possible **offspring**, all **equally likely**. Express results as a **ratio**, fraction, proportion or percentage; they are **probabilities**, not certainties.
+H: Family trees and many genes @3
+P: A **family tree** shows how a characteristic passes through generations of a family. Squares are males, circles are females, and shaded symbols show people with the characteristic. A horizontal line joins two parents, and a vertical line leads down to their children.
+P: Family trees let you work out alleles. If two **unaffected** parents have an **affected** child, the allele for the characteristic must be **recessive**: each parent must carry one copy without showing it, and the child inherited one copy from each.
+D: bio-gcse-family-tree
+P: Single-gene characteristics are useful for learning genetics, but they are unusual. **Most characteristics** come from **multiple genes interacting**, not from one gene alone. Height, skin colour and eye colour are all controlled by many genes, as well as being affected by the environment. That is why simple Punnett square predictions only work for a few characteristics.
+!: "Eye colour is controlled by one gene, with brown dominant to blue." Eye colour is affected by several genes. A simple one-gene cross can't predict it reliably.
+M3@3: Two unaffected parents have a child with an inherited disorder. What does this show about the allele that causes it? | It is recessive | It is dominant | It is on the Y chromosome | It is caused by the environment | Each parent must carry the allele without showing it, so it is recessive.
+SA3@3: Explain why most human characteristics can't be predicted with a single Punnett square. | Most characteristics, such as height, are controlled by many genes interacting, not one gene. They are also affected by the environment. A Punnett square only follows one gene, so it can't predict these characteristics. | Most characteristics are controlled by many genes ; Environment also affects them ; A Punnett square follows only one gene
+K: In a **family tree**, two **unaffected** parents with an **affected** child show the allele is **recessive**. **Most characteristics** are controlled by **many genes** interacting, so single-gene crosses only predict a few.
+EXAM4#biology-u15-56-e1@2: Construct a Punnett square for a cross between a heterozygous brown mouse and a white mouse, and use it to predict the probability that an offspring is white. B is brown (dominant), b is white (recessive). | 4 | The heterozygous parent is Bb and the white parent is bb. The gametes are B and b from one parent and b and b from the other. The offspring genotypes are Bb, Bb, bb and bb. Two of the four are bb, so the probability of a white offspring is 2 in 4, which is 1/2 or 50%. | Parents Bb and bb ; Gametes B, b and b, b ; Offspring Bb, Bb, bb, bb ; → Probability of white 1/2 or 50% | Giving the white parent as Bb ; Writing gametes with two alleles ; Giving a ratio with no probability |  | Allow the probability as 0.5, 1/2 or 50%.
+EXAM2#biology-u15-56-e2@1: Define the terms genotype and phenotype. | 2 | The genotype is the combination of alleles an organism has, such as Bb. The phenotype is the characteristic that results, such as brown fur. | Genotype: the alleles present ; Phenotype: the characteristic shown | Swapping the two definitions ; Saying genotype means the genes on one chromosome ; Giving examples without definitions |  | One mark for each correct definition; examples alone earn nothing.
+EV: established | For a characteristic controlled by one gene with a dominant and a recessive allele, crossing two heterozygotes gives an expected 3 : 1 ratio of phenotypes in the offspring.
+EV: established | Most human traits, such as height and skin colour, are polygenic and influenced by the environment.
+T: Allele | A different form of the same gene
+T: Dominant | Describes an allele that shows its effect even when only one copy is there
+T: Recessive | Describes an allele that only shows its effect when two copies are there
+T: Homozygous | Having two identical alleles of a gene
+T: Heterozygous | Having two different alleles of a gene
+T: Genotype | The alleles an organism has
+T: Phenotype | The characteristic shown, resulting from the genotype
+Q: What is an allele? | A different form of a gene.
+Q: When is a recessive allele expressed? | Only when two copies are present.
+Q: What is the genotype of a heterozygous organism with alleles B and b? | Bb.
+Q: What ratio do you expect from a cross between two heterozygotes? | 3 dominant : 1 recessive.
+Q: What does a shaded circle show on a family tree? | A female with the characteristic.
+Q: Are most characteristics controlled by one gene? | No: most are controlled by many genes interacting.
+SUM: Alleles are different forms of a gene; the genotype is the alleles present, the phenotype the characteristic shown.
+SUM: A dominant allele is expressed with one copy; a recessive allele only with two.
+SUM: Homozygous means two identical alleles; heterozygous means two different alleles.
+SUM: A Punnett square predicts offspring as ratios and probabilities, not certainties.
+SUM: In a family tree, unaffected parents with an affected child show a recessive allele; most characteristics involve many genes.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.6 "Genetic inheritance" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 12.2 "Characteristics and Traits": alleles, dominant and recessive, genotype and phenotype, Punnett squares | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits
+SRC: OpenStax, Biology 2e, section 12.1 "Mendel's Experiments and the Laws of Probability": predicting offspring with probability | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
+
+## Inherited disorders and sex determination
+TIER: AI-checked
+S: Some disorders are passed down through families by alleles, and whether a baby is a boy or a girl is decided by one pair of chromosomes. This lesson covers polydactyly and cystic fibrosis, how to use crosses to predict them and to show sex inheritance, and the economic, social and ethical issues of screening embryos.
+LV: GCSE · Foundation and Higher
+O: Describe polydactyly and cystic fibrosis as inherited disorders caused by a dominant and a recessive allele
+O: Weigh up the economic, social and ethical issues of embryo screening to reach an informed judgement
+O: Describe how sex is determined by the X and Y chromosomes, and use a genetic cross to show how sex is inherited
+REQ: aqa-gcse-biology:4.6.1.7.a @1
+REQ: aqa-gcse-biology:4.6.1.7.b @2
+REQ: aqa-gcse-biology:4.6.1.8.a @3
+REQ: aqa-gcse-biology:4.6.1.8.b @3
+REQ: aqa-gcse-biology:4.6.1.8.c @3
+REQ: aqa-gcse-biology:4.6.1.8.d @3
+PRE: Genetic inheritance
+H: Two inherited disorders @1
+HOOK: Two healthy parents are told their baby has a 1 in 4 chance of having cystic fibrosis. Neither of them has it. How can that be?
+P: Some disorders are **inherited**: they are caused by inheriting certain alleles.
+P: **Polydactyly** means having **extra fingers or toes**. It is caused by a **dominant allele**, so a person needs only one copy to have it, and anyone with the allele shows it. It isn't usually harmful, and an extra finger can be removed by surgery.
+P: **Cystic fibrosis** affects **cell membranes**, and is a disorder of them. It causes thick, sticky **mucus** to build up in the lungs and digestive system, making breathing difficult and causing infections. It is caused by a **recessive allele**, so a person must inherit **two copies**, one from each parent, to have it.
+D: bio-gcse-inherited-disorders
+P: Someone with one copy of the cystic fibrosis allele doesn't have the disorder, but can pass the allele on. They are a **carrier**. If two carriers have a child, there is a 1 in 4 chance the child has cystic fibrosis.
+D: bio-gcse-cf-cross
+X: A carrier of cystic fibrosis (Ff) has children with someone who has two normal alleles (FF). What is the chance that a child has cystic fibrosis?
+> The gametes are F and f from the carrier, and F and F from the other parent.
+> The offspring are FF, FF, Ff and Ff.
+> None is ff, so the chance of cystic fibrosis is 0 out of 4: 0%. Half the children are expected to be carriers.
+!: "If one parent has polydactyly, all their children will have it." A parent with polydactyly is usually heterozygous, so each child has a 1 in 2 chance of inheriting the dominant allele.
+M1@1: What kind of allele causes cystic fibrosis? | A recessive allele | A dominant allele | An allele on the Y chromosome | Two dominant alleles together | Cystic fibrosis is caused by a recessive allele, so two copies are needed.
+NUM1@1: Two carriers of cystic fibrosis have a child. What is the percentage chance that the child is a carrier? | 50 | 0 | % | The offspring are FF, Ff, Ff and ff. Two of four are carriers: 2 ÷ 4 × 100 = 50%.
+K: **Polydactyly**, extra fingers or toes: a **dominant** allele. **Cystic fibrosis**, which affects **cell membranes**: a **recessive** allele; **carriers** have one copy and don't have the disorder.
+H: Screening embryos @2
+P: Couples at risk of passing on a disorder can have **embryo screening**. Eggs are fertilised in a laboratory, as in IVF. When the embryos are a few days old, one cell is removed from each and its DNA is tested for the faulty allele. Only embryos without the disorder are put into the mother's womb.
+P: Screening raises issues you need to weigh up. You will be given information to base your judgement on.
+- **Economic:** screening is expensive, but the lifelong cost of treating some disorders may be greater.
+- **Social:** it can prevent suffering in families. Some people worry it could lead to people choosing embryos for other characteristics, or that disabled people may feel less valued.
+- **Ethical:** unused embryos are destroyed, which some people think is wrong because an embryo could become a person. There is a small risk of damaging the embryo, and tests are not always accurate.
+P: Laws control what screening is allowed. In the UK, embryos can only be screened for serious medical conditions, not chosen for characteristics such as eye colour.
+!: "Embryo screening changes the faulty allele so the baby is healthy." Screening doesn't change any genes. It only tests the embryos and selects those without the faulty allele.
+M2@2: Which is an ethical objection to embryo screening? | Embryos with the faulty allele are destroyed | It costs more than ordinary IVF | It needs specialist laboratories | It takes several weeks to get results | Some people believe destroying embryos is wrong, because each could become a person.
+SA2@2: Evaluate whether embryo screening for cystic fibrosis should be offered to couples who are both carriers. | For: it means the child won't have cystic fibrosis, preventing suffering, and may save the long-term costs of treatment. Against: it is expensive, embryos with the disorder are destroyed, which some think is wrong, and it could lead to choosing embryos for other reasons. A reasoned conclusion, for example that it is acceptable for a serious disorder if strictly controlled by law. | Benefit: prevents the disorder and suffering ; Economic point: cost of screening versus treatment ; Ethical point: embryos destroyed ; Reasoned conclusion
+K: **Embryo screening** tests a cell from an IVF embryo and selects embryos without the faulty allele. Weigh the **economic** (cost), **social** (suffering prevented; fears of choosing characteristics) and **ethical** (embryos destroyed) issues.
+H: Boy or girl? @3
+P: Ordinary body cells in humans contain **23 pairs** of chromosomes.
+D: bio-gcse-chromosome-pairs
+P: Twenty-two pairs carry genes for characteristics only. The 23rd pair are the **sex chromosomes**, which carry the genes that decide sex:
+- **females** have two of the same, **XX**;
+- **males** have two different ones, **XY**.
+P: All of a woman's eggs carry an X chromosome. A man's sperm carry **either** an X **or** a Y, half of each. So it is the sperm that decides the baby's sex.
+D: bio-gcse-sex-cross
+P: The cross shows two XX boxes and two XY boxes: a ratio of **1 : 1**, so each baby has a **50%** chance of being a boy. In direct proportion, about half of all babies born are boys and half are girls.
+!: "The mother decides whether the baby is a boy or a girl." Every egg carries an X; whether the baby is XX or XY depends on whether the sperm carries an X or a Y.
+M3@3: Why does a baby have a 50% chance of being a boy? | Half of sperm carry a Y chromosome | Half of eggs carry a Y chromosome | Eggs carry two X chromosomes | Boys need two Y chromosomes | Eggs always carry X; half of sperm carry X and half carry Y.
+NUM2@3: A couple already have three girls. What is the percentage chance that their next baby is a boy? | 50 | 0 | % | Each baby is a separate chance: 2 ÷ 4 × 100 = 50% of the boxes in the cross are XY, whatever happened before.
+K: Body cells have **23 pairs** of chromosomes; one pair are the **sex chromosomes**: **XX** in females, **XY** in males. Eggs carry X; sperm carry X or Y, so the chance of a boy is **50%**, a **1 : 1** ratio.
+EXAM3#biology-u15-57-e1@3: Explain, using a genetic cross, why there is an equal chance of a baby being a boy or a girl. | 3 | The mother is XX, so all her eggs carry X. The father is XY, so half his sperm carry X and half carry Y. The cross gives XX, XX, XY and XY: two girls and two boys, a 1 : 1 ratio, so a 50% chance of each. | Mother XX gives X gametes; father XY gives X or Y ; Offspring XX, XX, XY, XY ; → 1 : 1 ratio, 50% chance | Giving the mother as XY ; Saying eggs carry Y ; Giving a ratio with no explanation |  | The cross may be shown as a Punnett square.
+EXAM3#biology-u15-57-e2@1: Explain how two parents who do not have cystic fibrosis can have a child who has it. | 3 | Cystic fibrosis is caused by a recessive allele. Both parents are carriers: each has one normal allele and one cystic fibrosis allele (Ff), so they don't have the disorder. If the child inherits the recessive allele from both parents (ff), it has cystic fibrosis; the chance of this is 1 in 4. | Cystic fibrosis allele is recessive ; Both parents are carriers, Ff ; → Child inherits two recessive alleles, ff (1 in 4 chance) | Saying cystic fibrosis is dominant ; Saying the child caught it ; Not saying both parents carry it |  | Credit a correct Punnett square.
+EV: established | Cystic fibrosis is an autosomal recessive disorder affecting cell membranes, causing thick mucus; two carrier parents have a 1 in 4 chance of an affected child with each pregnancy.
+EV: established | Polydactyly is commonly inherited as a dominant trait; in humans, females are XX and males XY, so the father's sperm determines sex.
+T: Inherited disorder | A disorder caused by inheriting certain alleles
+T: Carrier | A person with one copy of a recessive allele who doesn't have the disorder but can pass it on
+T: Embryo screening | Testing the DNA of embryos for faulty alleles before implantation
+T: Sex chromosomes | The pair of chromosomes that determine sex: XX in females and XY in males
+Q: What causes polydactyly? | A dominant allele.
+Q: What causes cystic fibrosis? | A recessive allele.
+Q: What is a carrier? | Someone with one copy of a recessive allele who doesn't have the disorder.
+Q: Give one ethical issue with embryo screening. | Embryos with the faulty allele are destroyed.
+Q: How many pairs of chromosomes are in a human body cell? | 23.
+Q: What are the sex chromosomes of a male? | XY.
+SUM: Polydactyly comes from a dominant allele; cystic fibrosis, which affects cell membranes, from a recessive allele.
+SUM: Two carriers of cystic fibrosis have a 1 in 4 chance of an affected child.
+SUM: Embryo screening raises economic, social and ethical issues to weigh up.
+SUM: Body cells have 23 pairs of chromosomes; females are XX and males XY.
+SUM: Sperm carry X or Y, so each baby has a 50% chance of being a boy.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.7 "Inherited disorders" and 4.6.1.8 "Sex determination" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: NHS, "Cystic fibrosis: causes": a faulty gene inherited from both parents; carriers; chances when two carriers have a baby | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cystic-fibrosis/causes/
+SRC: OpenStax, Biology 2e, section 13.2 "Chromosomal Basis of Inherited Disorders": sex chromosomes, XX and XY | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
 `;

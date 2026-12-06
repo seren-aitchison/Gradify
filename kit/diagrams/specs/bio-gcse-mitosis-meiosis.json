@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-mitosis-meiosis",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Meiosis",
+ "title": "Mitosis and meiosis compared",
+ "caption": "Mitosis makes two genetically identical cells with the full number of chromosomes, for growth and repair. Meiosis makes four genetically different gametes with half the number.",
+ "alt": "Left: a cell with four chromosomes divides into two cells that each have the same four. Right: a cell with four chromosomes divides into four smaller cells, each with two chromosomes in different colour combinations.",
+ "description": [
+  "Mitosis: two identical cells, full number.",
+  "Meiosis: four different gametes, half the number."
+ ],
+ "template": "mitosisMeiosis",
+ "labels": [
+  "mitosis",
+  "meiosis"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "mitosisTwoIdentical",
+   "text": "mitosis gives two identical cells"
+  },
+  {
+   "type": "fact",
+   "id": "meiosisFourDifferent",
+   "text": "meiosis gives four different cells with half the number"
+  }
+ ]
+}

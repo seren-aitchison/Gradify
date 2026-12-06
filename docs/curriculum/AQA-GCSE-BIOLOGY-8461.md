@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-268 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **56 strong** (a lesson that very likely teaches it), **155 moderate** (a related lesson, which may teach all or part of it) and **57 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+222 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **41 strong** (a lesson that very likely teaches it), **129 moderate** (a related lesson, which may teach all or part of it) and **52 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -46,10 +46,10 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 4.3 Infection and response | 48 | 48 | 0 | 0 | 0 |
 | 4.4 Bioenergetics | 27 | 27 | 0 | 0 | 0 |
 | 4.5 Homeostasis and response | 81 | 2 | 17 | 42 | 20 |
-| 4.6 Inheritance, variation and evolution | 110 | 0 | 25 | 70 | 15 |
+| 4.6 Inheritance, variation and evolution | 110 | 46 | 10 | 44 | 10 |
 | 4.7 Ecology | 81 | 2 | 14 | 43 | 22 |
 
-### Likely gaps (57)
+### Likely gaps (52)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
@@ -75,11 +75,6 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.5.3.7.b | Negative feedback | content; HT | 48 | u07-09 Endocrine system |
 | 4.5.3.7.c | Negative feedback | content; HT | 48 | u07-09 Endocrine system |
 | 4.5.4.2.c | Use of plant hormones | content; HT, bio only | 49 | u08-20 Auxins |
-| 4.6.1.5.f | DNA structure | skill; HT, bio only | 53 | u04-07 Genomes |
-| 4.6.1.5.j | DNA structure | content; HT, bio only | 53 | u13-15 Structural bioinformatics |
-| 4.6.1.5.k | DNA structure | content; HT, bio only | 53 | u03-17 Protein primary structure |
-| 4.6.1.5.l | DNA structure | content; HT, bio only | 53 | u13-15 Structural bioinformatics |
-| 4.6.1.6.b | Genetic inheritance | content | 54 | u04-06 Genes and alleles |
 | 4.6.2.1.d | Variation | content | 56 | u04-22 Genotype and phenotype |
 | 4.6.2.3.d | Selective breeding | content | 57 | u01-04 The characteristics of life |
 | 4.6.2.4.a | Genetic engineering | skill | 58 | u12-01 Foundations of biotechnology |
@@ -113,57 +108,42 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (57)
+### Lessons proposed for several statements (42)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
 | u06-01 Origins of evolutionary thought | 14 | 4 | 4.6.2.2.a, 4.6.2.2.b, 4.6.2.2.c, 4.6.3.1.a, 4.6.3.1.b, 4.6.3.1.c, 4.6.3.1.d, 4.6.3.2.a, 4.6.3.2.b, 4.6.3.2.c, 4.6.3.2.d, 4.6.3.2.e, 4.6.3.3.f, 4.6.3.4.b |
-| u07-31 Reproductive system | 13 | 4 | 4.5.3.4.a, 4.5.3.4.b, 4.5.3.4.c, 4.5.3.4.d, 4.5.3.4.e, 4.5.3.4.f, 4.5.3.4.g, 4.5.3.5.a, 4.5.3.5.b, 4.5.3.6.a, 4.5.3.6.b, 4.5.3.6.c, 4.6.1.2.b |
+| u07-31 Reproductive system | 12 | 3 | 4.5.3.4.a, 4.5.3.4.b, 4.5.3.4.c, 4.5.3.4.d, 4.5.3.4.e, 4.5.3.4.f, 4.5.3.4.g, 4.5.3.5.a, 4.5.3.5.b, 4.5.3.6.a, 4.5.3.6.b, 4.5.3.6.c |
 | u07-07 Central nervous system | 10 | 2 | 4.5.1.d, 4.5.1.e, 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.2.a, 4.5.2.2.b, 4.5.2.2.c, 4.5.3.7.a |
 | u01-17 Graphs and data presentation | 9 | 5 | 4.5.2.1.e, 4.5.3.3.j, 4.6.3.5.e, 4.7.1.1.g, 4.7.1.2.a, 4.7.1.2.c, 4.7.1.3.a, 4.7.1.3.c, 4.7.2.1.g |
 | u08-34 Plant biotechnology | 9 | 0 | 4.6.2.4.b, 4.6.2.4.d, 4.6.2.4.f, 4.6.2.4.g, 4.6.2.4.h, 4.6.2.4.i, 4.7.5.4.a, 4.7.5.4.b, 4.7.5.4.d |
 | u11-06 Food chains | 9 | 0 | 4.7.2.1.a, 4.7.2.1.b, 4.7.2.1.e, 4.7.2.1.f, 4.7.4.1.b, 4.7.4.1.c, 4.7.4.1.d, 4.7.4.1.e, 4.7.4.1.f |
 | u07-09 Endocrine system | 8 | 0 | 4.5.1.c, 4.5.1.d, 4.5.3.1.a, 4.5.3.1.b, 4.5.3.1.c, 4.5.3.1.d, 4.5.3.2.c, 4.5.3.3.l |
 | u11-09 Trophic levels | 8 | 5 | 4.7.2.1.a, 4.7.4.1.a, 4.7.4.2.a, 4.7.4.2.b, 4.7.4.3.a, 4.7.4.3.c, 4.7.4.3.f, 4.7.4.3.g |
-| u04-23 Monohybrid crosses | 7 | 3 | 4.6.1.6.a, 4.6.1.6.c, 4.6.1.6.g, 4.6.1.6.h, 4.6.1.6.i, 4.6.1.6.j, 4.6.1.8.d |
 | u06-23 Evolution of resistance | 7 | 2 | 4.6.3.4.a, 4.6.3.4.b, 4.6.3.4.c, 4.6.3.7.a, 4.6.3.7.b, 4.6.3.7.c, 4.6.3.7.e |
 | u07-23 Liver and pancreas | 7 | 0 | 4.5.3.2.a, 4.5.3.2.b, 4.5.3.2.d, 4.5.3.2.e, 4.5.3.2.f, 4.5.3.2.g, 4.5.3.2.h |
 | u07-25 Kidney function | 7 | 3 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.i, 4.5.3.3.k, 4.5.3.3.l |
-| u08-32 Plant reproduction | 7 | 1 | 4.6.1.1.b, 4.6.1.1.c, 4.6.1.1.d, 4.6.1.3.a, 4.6.1.3.b, 4.6.1.3.c, 4.6.1.3.d |
-| u05-04 Meiosis | 6 | 2 | 4.6.1.1.c, 4.6.1.2.a, 4.6.1.2.b, 4.6.1.2.c, 4.6.1.2.d, 4.6.3.3.c |
 | u07-24 Renal system | 6 | 2 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.k, 4.5.3.3.m |
 | u11-08 Energy flow | 6 | 2 | 4.7.4.3.b, 4.7.4.3.c, 4.7.4.3.d, 4.7.4.3.f, 4.7.4.3.g, 4.7.5.2.a |
 | u12-01 Foundations of biotechnology | 6 | 0 | 4.6.2.3.a, 4.6.2.3.b, 4.6.2.3.c, 4.6.2.3.e, 4.6.2.4.e, 4.6.2.4.i |
 | u01-05 Classification and taxonomy | 5 | 1 | 4.6.3.6.a, 4.6.4.b, 4.6.4.c, 4.6.4.d, 4.6.4.g |
 | u07-03 Nervous system | 5 | 1 | 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.1.e |
 | u07-33 Skin and thermoregulation | 5 | 0 | 4.5.2.4.a, 4.5.2.4.b, 4.5.2.4.c, 4.5.2.4.d, 4.5.3.3.c |
-| u03-28 Nucleic acids | 4 | 0 | 4.6.1.5.a, 4.6.1.5.b, 4.6.1.5.d, 4.6.1.5.e |
-| u04-07 Genomes | 4 | 2 | 4.6.1.4.a, 4.6.1.4.d, 4.6.1.4.e, 4.6.1.5.m |
-| u04-22 Genotype and phenotype | 4 | 1 | 4.6.1.6.c, 4.6.2.1.a, 4.6.2.1.b, 4.6.2.1.c |
-| u04-27 Sex-linked inheritance | 4 | 2 | 4.6.1.8.a, 4.6.1.8.b, 4.6.1.8.c, 4.6.1.8.d |
 | u11-12 Carbon cycle | 4 | 2 | 4.7.2.2.a, 4.7.2.2.c, 4.7.3.3.c, 4.7.3.5.b |
 | u11-26 Climate change and ecosystems | 4 | 2 | 4.6.3.6.a, 4.6.3.6.b, 4.7.2.4.a, 4.7.2.4.b |
 | u11-30 Sustainable ecosystems | 4 | 0 | 4.7.5.1.a, 4.7.5.1.b, 4.7.5.1.d, 4.7.5.3.b |
-| u03-17 Protein primary structure | 3 | 0 | 4.6.1.4.c, 4.6.1.5.c, 4.6.1.5.h |
-| u03-29 DNA and RNA | 3 | 0 | 4.6.1.4.a, 4.6.1.4.b, 4.6.1.5.g |
 | u04-20 Mendelian genetics | 3 | 0 | 4.6.3.3.a, 4.6.3.3.b, 4.6.3.3.d |
-| u04-21 Dominant and recessive inheritance | 3 | 1 | 4.6.1.6.a, 4.6.1.6.d, 4.6.1.7.a |
+| u04-22 Genotype and phenotype | 3 | 0 | 4.6.2.1.a, 4.6.2.1.b, 4.6.2.1.c |
 | u06-04 Adaptation | 3 | 0 | 4.6.2.2.c, 4.7.1.4.a, 4.7.1.4.b |
 | u08-29 Fertilisation | 3 | 0 | 4.5.4.2.a, 4.5.4.2.b, 4.5.4.2.e |
 | u11-01 Introduction to ecology | 3 | 2 | 4.7.1.1.a, 4.7.1.1.c, 4.7.2.2.a |
 | u11-07 Food webs | 3 | 0 | 4.7.4.1.a, 4.7.5.1.a, 4.7.5.1.b |
 | u11-21 Biodiversity | 3 | 1 | 4.7.3.1.a, 4.7.3.1.b, 4.7.3.6.a |
-| u01-02 Characteristics of living organisms | 2 | 0 | 4.6.1.6.f, 4.7.1.1.d |
 | u01-06 The three domains of life | 2 | 0 | 4.6.4.a, 4.6.4.f |
-| u02-12 Ribosomes | 2 | 1 | 4.6.1.5.c, 4.6.1.5.i |
 | u02-26 Stem cells | 2 | 0 | 4.6.2.5.c, 4.6.2.5.d |
 | u03-27 Factors affecting enzyme activity | 2 | 0 | 4.5.1.c, 4.7.2.3.a |
-| u04-01 Introduction to genetics | 2 | 0 | 4.6.1.5.h, 4.6.1.5.m |
-| u04-02 DNA structure | 2 | 0 | 4.6.1.4.a, 4.6.1.4.b |
-| u04-06 Genes and alleles | 2 | 1 | 4.6.1.6.a, 4.6.1.6.e |
-| u05-05 Comparison of mitosis and meiosis | 2 | 2 | 4.6.1.1.a, 4.6.1.2.b |
 | u06-03 Natural selection | 2 | 0 | 4.6.2.2.c, 4.6.3.4.b |
 | u06-12 Speciation | 2 | 0 | 4.6.2.2.d, 4.6.3.2.e |
 | u06-19 Fossil evidence | 2 | 0 | 4.6.3.5.a, 4.6.3.5.d |
@@ -177,7 +157,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 
-293 of 442 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+312 of 448 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -467,52 +447,52 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.5.4.2.c | Use of plant hormones | content; HT, bio only | 49 | Awaiting verification | likely gap | none (nearest u08-20) |
 | 4.5.4.2.d | Use of plant hormones | content; HT, bio only | 49 | Awaiting verification | strong | u08-24 |
 | 4.5.4.2.e | Use of plant hormones | content; HT, bio only | 49 | Awaiting verification | moderate | u08-23, u08-21, u08-29 |
-| 4.6.1.1.a | Sexual and asexual reproduction | skill | 50 | Awaiting verification | strong | u05-05 |
-| 4.6.1.1.b | Sexual and asexual reproduction | content | 50 | Awaiting verification | moderate | u08-32 |
-| 4.6.1.1.c | Sexual and asexual reproduction | content | 50 | Awaiting verification | moderate | u08-32, u05-04 |
-| 4.6.1.1.d | Sexual and asexual reproduction | content | 50 | Awaiting verification | moderate | u08-32 |
-| 4.6.1.2.a | Meiosis | skill | 51 | Awaiting verification | strong | u05-04 |
-| 4.6.1.2.b | Meiosis | content | 51 | Awaiting verification | strong | u05-04, u07-31, u05-05 |
-| 4.6.1.2.c | Meiosis | content | 51 | Awaiting verification | moderate | u05-04 |
-| 4.6.1.2.d | Meiosis | content | 51 | Awaiting verification | moderate | u05-04 |
-| 4.6.1.3.a | Advantages and disadvantages of sexual and asexual reproduction | content; bio only | 51 | Awaiting verification | moderate | u08-32 |
-| 4.6.1.3.b | Advantages and disadvantages of sexual and asexual reproduction | content; bio only | 51 | Awaiting verification | moderate | u08-32 |
-| 4.6.1.3.c | Advantages and disadvantages of sexual and asexual reproduction | content; bio only | 51 | Awaiting verification | moderate | u08-32 |
-| 4.6.1.3.d | Advantages and disadvantages of sexual and asexual reproduction | content; bio only | 51 | Awaiting verification | strong | u08-32 |
-| 4.6.1.4.a | DNA and the genome | skill | 52 | Awaiting verification | strong | u04-07, u03-29, u04-02 |
-| 4.6.1.4.b | DNA and the genome | content | 52 | Awaiting verification | moderate | u03-29, u04-02 |
-| 4.6.1.4.c | DNA and the genome | content | 52 | Awaiting verification | moderate | u03-17 |
-| 4.6.1.4.d | DNA and the genome | content | 52 | Awaiting verification | moderate | u04-07, u12-12 |
-| 4.6.1.4.e | DNA and the genome | skill | 52 | Awaiting verification | moderate | u04-07 |
-| 4.6.1.5.a | DNA structure | skill; bio only | 52 | Awaiting verification | moderate | u03-28 |
-| 4.6.1.5.b | DNA structure | content; bio only | 52 | Awaiting verification | moderate | u12-09, u04-19, u03-28 |
-| 4.6.1.5.c | DNA structure | content; bio only | 52 | Awaiting verification | strong | u02-12, u03-17 |
-| 4.6.1.5.d | DNA structure | content; bio only | 52 | Awaiting verification | moderate | u03-28 |
-| 4.6.1.5.e | DNA structure | content; bio only | 52 | Awaiting verification | moderate | u03-28 |
-| 4.6.1.5.f | DNA structure | skill; HT, bio only | 53 | Awaiting verification | likely gap | none (nearest u04-07) |
-| 4.6.1.5.g | DNA structure | content; HT, bio only | 53 | Awaiting verification | moderate | u03-29 |
-| 4.6.1.5.h | DNA structure | skill; HT, bio only | 53 | Awaiting verification | moderate | u04-01, u03-20, u03-17 |
-| 4.6.1.5.i | DNA structure | content; HT, bio only | 53 | Awaiting verification | moderate | u02-12 |
-| 4.6.1.5.j | DNA structure | content; HT, bio only | 53 | Awaiting verification | likely gap | none (nearest u13-15) |
-| 4.6.1.5.k | DNA structure | content; HT, bio only | 53 | Awaiting verification | likely gap | none (nearest u03-17) |
-| 4.6.1.5.l | DNA structure | content; HT, bio only | 53 | Awaiting verification | likely gap | none (nearest u13-15) |
-| 4.6.1.5.m | DNA structure | content; HT, bio only | 53 | Awaiting verification | strong | u04-07, u04-01 |
-| 4.6.1.6.a | Genetic inheritance | skill | 54 | Awaiting verification | moderate | u04-21, u04-06, u04-23 |
-| 4.6.1.6.b | Genetic inheritance | content | 54 | Awaiting verification | likely gap | none (nearest u04-06) |
-| 4.6.1.6.c | Genetic inheritance | content | 54 | Awaiting verification | strong | u04-22, u04-23 |
-| 4.6.1.6.d | Genetic inheritance | content | 54 | Awaiting verification | strong | u04-21 |
-| 4.6.1.6.e | Genetic inheritance | content | 54 | Awaiting verification | strong | u04-06 |
-| 4.6.1.6.f | Genetic inheritance | content | 54 | Awaiting verification | moderate | u01-02 |
-| 4.6.1.6.g | Genetic inheritance | skill | 54 | Awaiting verification | moderate | u04-23 |
-| 4.6.1.6.h | Genetic inheritance | skill | 54 | Awaiting verification | moderate | u04-23 |
-| 4.6.1.6.i | Genetic inheritance | skill | 54 | Awaiting verification | strong | u04-23 |
-| 4.6.1.6.j | Genetic inheritance | skill; HT | 54 | Awaiting verification | strong | u04-23 |
-| 4.6.1.7.a | Inherited disorders | content | 55 | Awaiting verification | moderate | u04-21 |
-| 4.6.1.7.b | Inherited disorders | skill | 55 | Awaiting verification | moderate | u01-20 |
-| 4.6.1.8.a | Sex determination | content | 55 | Awaiting verification | moderate | u04-27 |
-| 4.6.1.8.b | Sex determination | content | 55 | Awaiting verification | strong | u04-27 |
-| 4.6.1.8.c | Sex determination | skill | 55 | Awaiting verification | strong | u04-27 |
-| 4.6.1.8.d | Sex determination | skill | 55 | Awaiting verification | strong | u04-23, u04-27, u04-24 |
+| 4.6.1.1.a | Sexual and asexual reproduction | skill | 50 | Provisionally mapped — awaiting verification | strong | u15-52 |
+| 4.6.1.1.b | Sexual and asexual reproduction | content | 50 | Provisionally mapped — awaiting verification | moderate | u15-52 |
+| 4.6.1.1.c | Sexual and asexual reproduction | content | 50 | Provisionally mapped — awaiting verification | moderate | u15-52 |
+| 4.6.1.1.d | Sexual and asexual reproduction | content | 50 | Provisionally mapped — awaiting verification | moderate | u15-52 |
+| 4.6.1.2.a | Meiosis | skill | 51 | Provisionally mapped — awaiting verification | strong | u15-53 |
+| 4.6.1.2.b | Meiosis | content | 51 | Provisionally mapped — awaiting verification | strong | u15-53 |
+| 4.6.1.2.c | Meiosis | content | 51 | Provisionally mapped — awaiting verification | moderate | u15-53 |
+| 4.6.1.2.d | Meiosis | content | 51 | Provisionally mapped — awaiting verification | moderate | u15-53 |
+| 4.6.1.3.a | Advantages and disadvantages of sexual and asexual reproduction | content; bio only | 51 | Provisionally mapped — awaiting verification | moderate | u15-52 |
+| 4.6.1.3.b | Advantages and disadvantages of sexual and asexual reproduction | content; bio only | 51 | Provisionally mapped — awaiting verification | moderate | u15-52 |
+| 4.6.1.3.c | Advantages and disadvantages of sexual and asexual reproduction | content; bio only | 51 | Provisionally mapped — awaiting verification | moderate | u15-52 |
+| 4.6.1.3.d | Advantages and disadvantages of sexual and asexual reproduction | content; bio only | 51 | Provisionally mapped — awaiting verification | strong | u15-52 |
+| 4.6.1.4.a | DNA and the genome | skill | 52 | Provisionally mapped — awaiting verification | strong | u15-54 |
+| 4.6.1.4.b | DNA and the genome | content | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
+| 4.6.1.4.c | DNA and the genome | content | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
+| 4.6.1.4.d | DNA and the genome | content | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
+| 4.6.1.4.e | DNA and the genome | skill | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
+| 4.6.1.5.a | DNA structure | skill; bio only | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
+| 4.6.1.5.b | DNA structure | content; bio only | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
+| 4.6.1.5.c | DNA structure | content; bio only | 52 | Provisionally mapped — awaiting verification | strong | u15-54 |
+| 4.6.1.5.d | DNA structure | content; bio only | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
+| 4.6.1.5.e | DNA structure | content; bio only | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
+| 4.6.1.5.f | DNA structure | skill; HT, bio only | 53 | Provisionally mapped — awaiting verification | none | u15-55 |
+| 4.6.1.5.g | DNA structure | content; HT, bio only | 53 | Provisionally mapped — awaiting verification | moderate | u15-55 |
+| 4.6.1.5.h | DNA structure | skill; HT, bio only | 53 | Provisionally mapped — awaiting verification | moderate | u15-55 |
+| 4.6.1.5.i | DNA structure | content; HT, bio only | 53 | Provisionally mapped — awaiting verification | moderate | u15-55 |
+| 4.6.1.5.j | DNA structure | content; HT, bio only | 53 | Provisionally mapped — awaiting verification | none | u15-55 |
+| 4.6.1.5.k | DNA structure | content; HT, bio only | 53 | Provisionally mapped — awaiting verification | none | u15-55 |
+| 4.6.1.5.l | DNA structure | content; HT, bio only | 53 | Provisionally mapped — awaiting verification | none | u15-55 |
+| 4.6.1.5.m | DNA structure | content; HT, bio only | 53 | Provisionally mapped — awaiting verification | strong | u15-55 |
+| 4.6.1.6.a | Genetic inheritance | skill | 54 | Provisionally mapped — awaiting verification | moderate | u15-56 |
+| 4.6.1.6.b | Genetic inheritance | content | 54 | Provisionally mapped — awaiting verification | none | u15-56 |
+| 4.6.1.6.c | Genetic inheritance | content | 54 | Provisionally mapped — awaiting verification | strong | u15-56 |
+| 4.6.1.6.d | Genetic inheritance | content | 54 | Provisionally mapped — awaiting verification | strong | u15-56 |
+| 4.6.1.6.e | Genetic inheritance | content | 54 | Provisionally mapped — awaiting verification | strong | u15-56 |
+| 4.6.1.6.f | Genetic inheritance | content | 54 | Provisionally mapped — awaiting verification | moderate | u15-56 |
+| 4.6.1.6.g | Genetic inheritance | skill | 54 | Provisionally mapped — awaiting verification | moderate | u15-56 |
+| 4.6.1.6.h | Genetic inheritance | skill | 54 | Provisionally mapped — awaiting verification | moderate | u15-56 |
+| 4.6.1.6.i | Genetic inheritance | skill | 54 | Provisionally mapped — awaiting verification | strong | u15-56 |
+| 4.6.1.6.j | Genetic inheritance | skill; HT | 54 | Provisionally mapped — awaiting verification | strong | u15-56 |
+| 4.6.1.7.a | Inherited disorders | content | 55 | Provisionally mapped — awaiting verification | moderate | u15-57 |
+| 4.6.1.7.b | Inherited disorders | skill | 55 | Provisionally mapped — awaiting verification | moderate | u15-57 |
+| 4.6.1.8.a | Sex determination | content | 55 | Provisionally mapped — awaiting verification | moderate | u15-57 |
+| 4.6.1.8.b | Sex determination | content | 55 | Provisionally mapped — awaiting verification | strong | u15-57 |
+| 4.6.1.8.c | Sex determination | skill | 55 | Provisionally mapped — awaiting verification | strong | u15-57 |
+| 4.6.1.8.d | Sex determination | skill | 55 | Provisionally mapped — awaiting verification | strong | u15-57 |
 | 4.6.2.1.a | Variation | skill | 56 | Awaiting verification | moderate | u04-22 |
 | 4.6.2.1.b | Variation | content | 56 | Awaiting verification | moderate | u04-22 |
 | 4.6.2.1.c | Variation | skill | 56 | Awaiting verification | moderate | u04-22, u04-34, u06-05 |

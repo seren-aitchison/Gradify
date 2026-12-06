@@ -2646,6 +2646,36 @@
      "id": "u15-51",
      "title": "Temperature and the decay of milk",
      "module": "Ecology"
+    },
+    {
+     "id": "u15-52",
+     "title": "Sexual and asexual reproduction",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-53",
+     "title": "Meiosis",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-54",
+     "title": "DNA and the genome",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-55",
+     "title": "Protein synthesis and mutations",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-56",
+     "title": "Genetic inheritance",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-57",
+     "title": "Inherited disorders and sex determination",
+     "module": "Inheritance, variation and evolution"
     }
    ]
   }

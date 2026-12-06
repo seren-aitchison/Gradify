@@ -6,7 +6,7 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 
 | | Pages |
 |---|---|
-| Published HTML pages | 2927 |
+| Published HTML pages | 2933 |
 | Indexable (not noindex, not blocked, not an app screen) | 2047 |
 | In the sitemap | 2047 |
 | Indexable with complete metadata (title, description, canonical, link preview, valid JSON-LD) | 2047 |
@@ -19,7 +19,7 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 
 | Category | Published | Indexable |
 |---|---|---|
-| key term | 1611 | 849 |
+| key term | 1617 | 849 |
 | topic | 527 | 527 |
 | study plan | 209 | 205 |
 | private / app | 102 | 0 |

@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n> Ecology\n* Sampling with quadrats and transects\n* Temperature and the decay of milk",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n> Ecology\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n> Inheritance, variation and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -56,7 +56,13 @@ export const PUBLISHED = {
   "u15-48": "Measuring reaction time",
   "u15-49": "Seedlings, light and gravity",
   "u15-50": "Sampling with quadrats and transects",
-  "u15-51": "Temperature and the decay of milk"
+  "u15-51": "Temperature and the decay of milk",
+  "u15-52": "Sexual and asexual reproduction",
+  "u15-53": "Meiosis",
+  "u15-54": "DNA and the genome",
+  "u15-55": "Protein synthesis and mutations",
+  "u15-56": "Genetic inheritance",
+  "u15-57": "Inherited disorders and sex determination"
  },
  "lessons": {
   "u15-01": {
@@ -724,6 +730,106 @@ export const PUBLISHED = {
    "hash": "ad289a2d4346f27d",
    "reqs": [
     "aqa-gcse-biology:4.7.2.3.RP10"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-52": {
+   "topic": "biology/sexual-and-asexual-reproduction",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "1a296cfade0d4919",
+   "reqs": [
+    "aqa-gcse-biology:4.6.1.1.b",
+    "aqa-gcse-biology:4.6.1.1.d",
+    "aqa-gcse-biology:4.6.1.1.a",
+    "aqa-gcse-biology:4.6.1.1.c",
+    "aqa-gcse-biology:4.6.1.3.a",
+    "aqa-gcse-biology:4.6.1.3.b",
+    "aqa-gcse-biology:4.6.1.3.c",
+    "aqa-gcse-biology:4.6.1.3.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-53": {
+   "topic": "biology/meiosis",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "b65e151aeba18b62",
+   "reqs": [
+    "aqa-gcse-biology:4.6.1.2.b",
+    "aqa-gcse-biology:4.6.1.2.c",
+    "aqa-gcse-biology:4.6.1.2.a",
+    "aqa-gcse-biology:4.6.1.2.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-54": {
+   "topic": "biology/dna-and-the-genome",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "90ab475a7dd0945c",
+   "reqs": [
+    "aqa-gcse-biology:4.6.1.4.b",
+    "aqa-gcse-biology:4.6.1.4.c",
+    "aqa-gcse-biology:4.6.1.4.a",
+    "aqa-gcse-biology:4.6.1.5.a",
+    "aqa-gcse-biology:4.6.1.5.b",
+    "aqa-gcse-biology:4.6.1.5.d",
+    "aqa-gcse-biology:4.6.1.5.e",
+    "aqa-gcse-biology:4.6.1.5.c",
+    "aqa-gcse-biology:4.6.1.4.d",
+    "aqa-gcse-biology:4.6.1.4.e"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-55": {
+   "topic": "biology/protein-synthesis-and-mutations",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "b53d675a7bd28fd2",
+   "reqs": [
+    "aqa-gcse-biology:4.6.1.5.g",
+    "aqa-gcse-biology:4.6.1.5.i",
+    "aqa-gcse-biology:4.6.1.5.j",
+    "aqa-gcse-biology:4.6.1.5.f",
+    "aqa-gcse-biology:4.6.1.5.h",
+    "aqa-gcse-biology:4.6.1.5.k",
+    "aqa-gcse-biology:4.6.1.5.l",
+    "aqa-gcse-biology:4.6.1.5.m"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-56": {
+   "topic": "biology/genetic-inheritance",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "53f4adc9d14117e6",
+   "reqs": [
+    "aqa-gcse-biology:4.6.1.6.a",
+    "aqa-gcse-biology:4.6.1.6.b",
+    "aqa-gcse-biology:4.6.1.6.c",
+    "aqa-gcse-biology:4.6.1.6.d",
+    "aqa-gcse-biology:4.6.1.6.e",
+    "aqa-gcse-biology:4.6.1.6.h",
+    "aqa-gcse-biology:4.6.1.6.i",
+    "aqa-gcse-biology:4.6.1.6.j",
+    "aqa-gcse-biology:4.6.1.6.f",
+    "aqa-gcse-biology:4.6.1.6.g"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-57": {
+   "topic": "biology/inherited-disorders-and-sex-determination",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "c6acaf8253ae40dc",
+   "reqs": [
+    "aqa-gcse-biology:4.6.1.7.a",
+    "aqa-gcse-biology:4.6.1.7.b",
+    "aqa-gcse-biology:4.6.1.8.a",
+    "aqa-gcse-biology:4.6.1.8.b",
+    "aqa-gcse-biology:4.6.1.8.c",
+    "aqa-gcse-biology:4.6.1.8.d"
    ],
    "publishedOn": "2026-12-06"
   }

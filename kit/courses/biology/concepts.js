@@ -121,5 +121,6 @@ export const CONCEPTS = {
     "u15/Bioenergetics": ["u15/Organisation"],
     "u15/Homeostasis and response": ["u15/Organisation"],
     "u15/Ecology": ["u15/Bioenergetics"],
+    "u15/Inheritance, variation and evolution": ["u15/Cell biology"],
   },
 };

@@ -2130,6 +2130,482 @@ T.osmosisVariables = (() => {
   };
 })();
 
+// ================================================================== 4.6.1 reproduction, meiosis, DNA and inheritance
+const fishG = (x, y, col, stripe = null, s = 1) => P(`M${x + 16 * s} ${y} L${x + 28 * s} ${y - 9 * s} L${x + 28 * s} ${y + 9 * s} Z`, { fill: col, op: 0.55, stroke: C.ink, w: 1.2 }) + E(x, y, 18 * s, 10 * s, { fill: col, op: 0.45, stroke: C.ink, w: 1.3 }) + (stripe ? P(`M${x - 2 * s} ${y - 9.5 * s} L${x - 2 * s} ${y + 9.5 * s} M${x + 6 * s} ${y - 8.5 * s} L${x + 6 * s} ${y + 8.5 * s}`, { stroke: stripe, w: 3 * s, so: 0.8 }) : "") + E(x - 10 * s, y - 3 * s, 1.8 * s, 1.8 * s, { fill: C.ink, stroke: "none", w: 0 });
+const spermG = (x, y, s = 1) => E(x, y, 7 * s, 4.5 * s, { fill: WHITE, stroke: C.ink, w: 1.3 }) + P(`M${x + 7 * s} ${y} q5 -4 10 0 t10 0 t10 0`, { stroke: C.ink, w: 1.2 });
+const eggG = (x, y, r = 14) => E(x, y, r, r, { fill: FLESH, op: 0.15, stroke: FLESH, w: 1.6 }) + E(x, y, r * 0.3, r * 0.3, { fill: C.a5, op: 0.6, stroke: "none", w: 0 });
+const mouseG = (x, y, col, s = 1) => P(`M${x + 16 * s} ${y + 2 * s} q14 4 20 -6`, { stroke: C.ink, w: 1.2 }) + E(x, y, 17 * s, 10 * s, { fill: col, op: 0.85, stroke: C.ink, w: 1.3 }) + E(x - 16 * s, y - 4 * s, 8 * s, 7 * s, { fill: col, op: 0.85, stroke: C.ink, w: 1.3 }) + E(x - 13 * s, y - 11 * s, 4 * s, 4 * s, { fill: "#f9a8d4", op: 0.9, stroke: C.ink, w: 1 }) + E(x - 19 * s, y - 5 * s, 1.5 * s, 1.5 * s, { fill: C.ink, stroke: "none", w: 0 });
+const BROWNF = "#a16207", WHITEF = "#f8fafc";
+const personG = (x, y, { female = false, fill = C.panel, op = 1, s = 1 } = {}) => E(x, y - 22 * s, 8 * s, 8 * s, { fill, op, stroke: C.ink, w: 1.4 }) + P(female ? `M${x - 6 * s} ${y - 13 * s} L${x + 6 * s} ${y - 13 * s} L${x + 13 * s} ${y + 12 * s} L${x - 13 * s} ${y + 12 * s} Z` : `M${x - 9 * s} ${y - 13 * s} L${x + 9 * s} ${y - 13 * s} L${x + 9 * s} ${y + 12 * s} L${x - 9 * s} ${y + 12 * s} Z`, { fill, op, stroke: C.ink, w: 1.4 });
+const chromoG = (x, y, h, col, { copied = false, band = null, w = 7 } = {}) => {
+  const one = (dx, a) => `<g transform="rotate(${a} ${x} ${y})">${R(x - w / 2 + dx, y - h / 2, w, h, { fill: col, op: 0.75, stroke: C.ink, w: 1 }, w / 2)}${band ? R(x - w / 2 + dx, y + h * 0.12, w, h * 0.16, { fill: band, op: 0.9, stroke: "none", w: 0 }) : ""}</g>`;
+  return copied ? one(0, -16) + one(0, 16) : one(0, 0);
+};
+const cellG = (x, y, r, fill = FLESH) => E(x, y, r, r, { fill, op: 0.1, stroke: fill, w: 1.8 });
+const punnettG = (x, y, c, top, left, cell) => {
+  let o = "";
+  for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) if (i || j) o += R(x + i * c, y + j * c, c, c, { fill: i && j ? WHITE : C.panel, stroke: C.ink, w: 1.3 });
+  top.forEach((a, i) => (o += text(x + (i + 1.5) * c, y + c / 2, a, { size: 14, weight: 700 })));
+  left.forEach((a, j) => (o += text(x + c / 2, y + (j + 1.5) * c, a, { size: 14, weight: 700 })));
+  for (let i = 0; i < 2; i++) for (let j = 0; j < 2; j++) o += cell(x + (i + 1.5) * c, y + (j + 1.5) * c, left[j], top[i]);
+  return o;
+};
+const sortAlleles = (a, b) => [a, b].sort((p, q) => (p.toUpperCase() === p ? -1 : 1) - (q.toUpperCase() === q ? -1 : 1) || p.localeCompare(q)).join("");
+
+// ------------------------------------------------------------------ sexual and asexual reproduction
+T.sexualAsexual = (() => {
+  const G = { sexParents: 2, asexParents: 1, sexKids: [[C.a5, null], [BLUE, FLESH], [FLESH, BLUE]], asexKids: 4 };
+  return {
+    w: 600, h: 300,
+    parts: { gametes: "Sex cells: a sperm and an egg.", fertilisation: "The gametes fuse, mixing genetic information from two parents.", variation: "The offspring differ from each other and from their parents.", mitosis: "The only kind of cell division in asexual reproduction.", clones: "Genetically identical offspring." },
+    facts: { sexualTwoParents: () => G.sexParents === 2, asexualOneParent: () => G.asexParents === 1, offspringVary: () => new Set(G.sexKids.map((k) => k.join())).size === G.sexKids.length },
+    draw() {
+      let s = R(10, 10, 284, 280, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(306, 10, 284, 280, { fill: C.panel, stroke: C.soft, w: 1 }, 8); const m = [], t = [];
+      t.push([152, 30, "sexual reproduction: two parents", { size: 12, weight: 700 }], [448, 30, "asexual reproduction: one parent", { size: 12, weight: 700 }]);
+      s += fishG(80, 70, BLUE) + fishG(216, 70, FLESH);
+      s += part("gametes", this.parts.gametes, spermG(96, 136) + eggG(200, 136));
+      s += AR(86, 84, 96, 124, C.soft, 1.4) + AR(212, 84, 202, 118, C.soft, 1.4) + AR(122, 140, 140, 168, C.soft, 1.4) + AR(186, 148, 164, 170, C.soft, 1.4);
+      s += part("fertilisation", this.parts.fertilisation, eggG(152, 184, 14) + E(146, 180, 2.4, 2.4, { fill: BLUE, stroke: "none", w: 0 }) + E(158, 188, 2.4, 2.4, { fill: FLESH, stroke: "none", w: 0 }));
+      s += AR(152, 202, 152, 226, C.soft, 1.4);
+      s += part("variation", this.parts.variation, G.sexKids.map(([c, st], i) => fishG(80 + i * 72, 256, c, st, 0.85)).join(""));
+      m.push(["gametes", 89, 136, "L"], ["fertilisation", 140, 184, "L"], ["variation", 60, 256, "L"]);
+      // asexual: one cell divides by mitosis into identical cells
+      const blob = (x, y, r) => E(x, y, r, r * 0.8, { fill: GREEN, op: 0.25, stroke: GREEN, w: 1.6 }) + E(x - r * 0.15, y, r * 0.3, r * 0.3, { fill: C.a5, op: 0.6, stroke: "none", w: 0 });
+      s += blob(448, 76, 26) + AR(430, 104, 404, 136, C.soft, 1.4) + AR(466, 104, 492, 136, C.soft, 1.4);
+      s += part("mitosis", this.parts.mitosis, blob(398, 162, 20) + blob(498, 162, 20));
+      s += [[398, 186, 362, 228], [398, 186, 418, 228], [498, 186, 478, 228], [498, 186, 534, 228]].map(([a, b, c, d]) => AR(a, b, c, d, C.soft, 1.2)).join("");
+      s += part("clones", this.parts.clones, [358, 420, 476, 538].map((x) => blob(x, 252, 18)).join(""));
+      m.push(["mitosis", 516, 162, "R"], ["clones", 554, 252, "R"]);
+      t.push([448, 120, "mitosis", { size: 10.5, fill: C.soft }], [448, 274, "genetically identical", { size: 10.5, fill: C.soft }], [152, 274, "offspring vary", { size: 10.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ organisms that reproduce both ways
+T.bothWays = (() => {
+  const G = { examples: ["fungi", "daffodils", "strawberries"] };
+  return {
+    w: 600, h: 270,
+    parts: { spores: "Made asexually; each can grow into a new fungus.", bulb: "Splits to form new, identical bulbs.", runners: "Stems along the ground that grow new, identical plants." },
+    facts: { threeExamples: () => G.examples.length === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      [10, 206, 402].forEach((x) => (s += R(x, 10, 188, 250, { fill: C.panel, stroke: C.soft, w: 1 }, 8)));
+      // mushroom and spores
+      s += R(96, 120, 16, 70, { fill: WHITEF, stroke: C.ink, w: 1.4 }, 4) + P("M50 124 Q104 50 158 124 Z", { fill: "#b45309", op: 0.55, stroke: C.ink, w: 1.6 }) + P("M50 124 L158 124", { stroke: C.ink, w: 1.4 }) + R(40, 190, 128, 8, { fill: SOIL, op: 0.35, stroke: "none", w: 0 });
+      const r = rng(21); let sp = ""; for (let i = 0; i < 16; i++) sp += E(56 + r() * 110, 132 + r() * 44, 1.8, 1.8, { fill: "#78350f", op: 0.8, stroke: "none", w: 0 });
+      s += part("spores", this.parts.spores, sp);
+      m.push(["spores", 140, 160, "T"]);
+      t.push([104, 222, "fungi: spores", { size: 11, weight: 700 }], [104, 238, "also sexual", { size: 10, fill: C.soft }]);
+      // daffodil with bulbs
+      s += R(216, 150, 168, 70, { fill: SOIL, op: 0.2, stroke: "none", w: 0 }) + P("M296 150 L296 66", { stroke: GREEN, w: 3 }) + P("M290 150 Q276 110 284 80 M302 150 Q318 112 310 86", { stroke: GREEN, w: 2.4 });
+      for (let i = 0; i < 6; i++) { const a = (i * Math.PI) / 3; s += E(296 + 13 * Math.cos(a), 56 + 13 * Math.sin(a), 8, 8, { fill: YELLOW, op: 0.55, stroke: C.ink, w: 1 }); }
+      s += E(296, 56, 7, 7, { fill: "#f97316", op: 0.8, stroke: C.ink, w: 1.2 });
+      s += part("bulb", this.parts.bulb, P("M276 186 Q272 158 296 150 Q320 158 316 186 Q296 196 276 186 Z", { fill: "#d6a86a", op: 0.8, stroke: C.ink, w: 1.4 }) + P("M318 190 Q318 172 332 168 Q346 174 344 190 Q332 196 318 190 Z", { fill: "#d6a86a", op: 0.8, stroke: C.ink, w: 1.4 }) + P("M284 192 L280 206 M296 194 L296 210 M308 192 L312 206", { stroke: "#78350f", w: 1 }));
+      m.push(["bulb", 250, 176, "T"]);
+      t.push([300, 222, "daffodils: bulbs", { size: 11, weight: 700 }], [300, 238, "also seeds", { size: 10, fill: C.soft }]);
+      // strawberry with a runner
+      s += R(412, 150, 168, 70, { fill: SOIL, op: 0.2, stroke: "none", w: 0 });
+      const plant = (x, k) => [[-14, -16], [0, -24], [14, -16]].map(([dx, dy]) => E(x + dx * k, 150 + dy * k, 9 * k, 7 * k, { fill: GREEN, op: 0.5, stroke: C.ink, w: 1.1 })).join("") + P(`M${x} 150 L${x - 6 * k} ${150 + 18 * k} M${x} 150 L${x + 6 * k} ${150 + 18 * k}`, { stroke: "#78350f", w: 1.2 });
+      s += plant(450, 1.3) + E(440, 168, 5, 6, { fill: RED, op: 0.8, stroke: C.ink, w: 1 }) + plant(548, 0.8);
+      s += part("runners", this.parts.runners, P("M462 148 Q500 120 546 148", { stroke: GREEN, w: 2.2 }));
+      m.push(["runners", 504, 112, "T"]);
+      t.push([496, 222, "strawberries: runners", { size: 11, weight: 700 }], [496, 238, "also seeds", { size: 10, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ why variation helps when the environment changes
+T.variationSurvival = (() => {
+  const varied = [C.a5, BLUE, FLESH, C.a5, YELLOW, BLUE, C.a5], resistant = C.a5;
+  const G = { varied, clones: Array(7).fill(BLUE) };
+  return {
+    w: 600, h: 260,
+    parts: { variation: "The offspring of sexual reproduction differ, so some may survive a change.", clones: "Identical offspring of asexual reproduction: if one can't survive, none can." },
+    facts: { someSurvive: () => G.varied.some((c) => c === resistant) && G.varied.some((c) => c !== resistant), noneSurvive: () => G.clones.every((c) => c !== resistant) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(10, 10, 580, 112, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(10, 134, 580, 112, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      const row = (cols, y, after) => cols.map((c, i) => { const x = after ? 360 + i * 32 : 40 + i * 32, ok = !after || c === resistant; return `<g opacity="${ok ? 1 : 0.25}">${fishG(x, y, c, null, 0.62)}</g>` + (ok ? "" : P(`M${x - 10} ${y - 9} L${x + 10} ${y + 9} M${x + 10} ${y - 9} L${x - 10} ${y + 9}`, { stroke: RED, w: 1.8 })); }).join("");
+      s += part("variation", this.parts.variation, row(G.varied, 72, false)) + row(G.varied, 72, true);
+      s += part("clones", this.parts.clones, row(G.clones, 196, false)) + row(G.clones, 196, true);
+      s += AR(270, 72, 336, 72, C.a2, 2) + AR(270, 196, 336, 196, C.a2, 2);
+      t.push([140, 30, "sexual: varied offspring", { size: 11.5, weight: 700 }], [140, 154, "asexual: identical clones", { size: 11.5, weight: 700 }]);
+      t.push([303, 56, "new disease", { size: 10, fill: C.a2 }], [303, 180, "new disease", { size: 10, fill: C.a2 }]);
+      t.push([470, 30, "some survive and breed", { size: 11.5, weight: 700, fill: GREEN }], [470, 154, "none survive", { size: 11.5, weight: 700, fill: RED }], [470, 104, "the purple ones resist it", { size: 10, fill: C.soft }]);
+      m.push(["variation", 40, 72, "L"], ["clones", 40, 196, "L"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ meiosis: one cell to four different gametes
+T.meiosisSteps = (() => {
+  const G = { parent: 4, gametes: [["L", BLUE, FLESH, "S", FLESH, null], ["L", BLUE, null, "S", FLESH, BLUE], ["L", FLESH, BLUE, "S", BLUE, null], ["L", FLESH, null, "S", BLUE, FLESH]] };
+  return {
+    w: 600, h: 290,
+    parts: { chromosomes: "Two pairs here: one of each pair came from each parent.", gametes: "Four cells, each with one chromosome from each pair: half the number, and all different." },
+    facts: { fourGametes: () => G.gametes.length === 4, halfTheNumber: () => G.gametes.every((g) => g.filter((x) => x === "L" || x === "S").length * 2 === G.parent), allDifferent: () => new Set(G.gametes.map((g) => g.join())).size === 4 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += cellG(70, 145, 44) + part("chromosomes", this.parts.chromosomes, chromoG(54, 135, 40, BLUE) + chromoG(70, 135, 40, FLESH) + chromoG(84, 160, 24, BLUE) + chromoG(98, 160, 24, FLESH));
+      s += AR(120, 145, 150, 145, C.soft, 1.6);
+      s += cellG(200, 145, 44) + chromoG(182, 133, 40, BLUE, { copied: true }) + chromoG(210, 133, 40, FLESH, { copied: true }) + chromoG(186, 168, 24, BLUE, { copied: true }) + chromoG(214, 168, 24, FLESH, { copied: true });
+      s += AR(246, 128, 290, 88, C.soft, 1.6) + AR(246, 162, 290, 202, C.soft, 1.6);
+      s += cellG(330, 70, 36) + chromoG(318, 66, 40, BLUE, { copied: true, band: FLESH }) + chromoG(344, 72, 24, FLESH, { copied: true, band: BLUE });
+      s += cellG(330, 220, 36) + chromoG(318, 216, 40, FLESH, { copied: true, band: BLUE }) + chromoG(344, 222, 24, BLUE, { copied: true, band: FLESH });
+      s += AR(370, 60, 430, 38, C.soft, 1.4) + AR(370, 80, 430, 104, C.soft, 1.4) + AR(370, 210, 430, 186, C.soft, 1.4) + AR(370, 230, 430, 252, C.soft, 1.4);
+      let gm = ""; G.gametes.forEach(([, c1, b1, , c2, b2], i) => { const y = [34, 108, 182, 256][i]; gm += cellG(470, y, 26) + chromoG(462, y, 32, c1, { band: b1 }) + chromoG(480, y + 4, 20, c2, { band: b2 }); });
+      s += part("gametes", this.parts.gametes, gm);
+      m.push(["chromosomes", 54, 120, "L"], ["gametes", 496, 108, "R"]);
+      t.push([70, 205, "body cell: 2 pairs", { size: 10.5, fill: C.soft }], [200, 205, "copies made", { size: 10.5, fill: C.soft }], [300, 145, "divides twice", { size: 10.5, fill: C.soft }], [548, 182, "4 gametes,", { size: 10.5, fill: C.soft }], [548, 198, "each different", { size: 10.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ fertilisation restores the number; mitosis builds the embryo
+T.fertilisationG = (() => {
+  const G = { sperm: 23, egg: 23 };
+  return {
+    w: 600, h: 230,
+    parts: { sperm: "A male gamete: 23 chromosomes.", egg: "A female gamete: 23 chromosomes.", fertilisation: "The gametes fuse: 46 chromosomes, the full number.", embryo: "Grows by mitosis; its cells then differentiate." },
+    facts: { restoresFullNumber: () => G.sperm + G.egg === 46 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("sperm", this.parts.sperm, spermG(30, 66, 1.4)) + part("egg", this.parts.egg, eggG(60, 160, 28));
+      s += AR(84, 74, 146, 108, C.soft, 1.6) + AR(92, 154, 146, 132, C.soft, 1.6);
+      s += part("fertilisation", this.parts.fertilisation, eggG(180, 118, 30));
+      s += AR(216, 118, 250, 118, C.soft, 1.6);
+      s += cellG(276, 118, 14) + cellG(300, 118, 14) + AR(322, 118, 346, 118, C.soft, 1.4);
+      for (const [dx, dy] of [[-10, -10], [10, -10], [-10, 10], [10, 10]]) s += cellG(372 + dx, 118 + dy, 10);
+      s += AR(396, 118, 420, 118, C.soft, 1.4);
+      let ball = ""; for (let i = 0; i < 12; i++) { const a = (i * Math.PI) / 6; ball += cellG(450 + 14 * Math.cos(a), 118 + 14 * Math.sin(a), 7); }
+      s += ball + AR(480, 118, 504, 118, C.soft, 1.4);
+      s += part("embryo", this.parts.embryo, P("M540 84 Q578 88 576 124 Q574 160 540 156 Q520 152 524 132 Q512 128 516 112 Q518 92 540 84 Z", { fill: FLESH, op: 0.2, stroke: FLESH, w: 1.8 }) + E(548, 106, 14, 12, { fill: FLESH, op: 0.25, stroke: FLESH, w: 1.4 }));
+      m.push(["sperm", 36, 94, "T"], ["egg", 60, 206, "T"], ["fertilisation", 180, 166, "T"], ["embryo", 548, 180, "T"]);
+      t.push([58, 40, "23", { size: 13, weight: 700, fill: C.a1 }], [104, 162, "23", { size: 13, weight: 700, fill: C.a2 }], [180, 74, "46", { size: 13, weight: 700, fill: C.a5 }], [380, 160, "mitosis: more cells", { size: 10.5, fill: C.soft }], [380, 176, "(every cell has 46)", { size: 10, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ mitosis versus meiosis
+T.mitosisMeiosis = (() => {
+  const G = { mitosis: { cells: 2, identical: true, chromosomes: 4 }, meiosis: { cells: 4, identical: false, chromosomes: 2 } };
+  return {
+    w: 560, h: 250,
+    parts: { mitosis: "Two genetically identical cells, each with the full number of chromosomes.", meiosis: "Four genetically different gametes, each with half the number." },
+    facts: { mitosisTwoIdentical: () => G.mitosis.cells === 2 && G.mitosis.identical, meiosisFourDifferent: () => G.meiosis.cells === 4 && !G.meiosis.identical && G.meiosis.chromosomes * 2 === G.mitosis.chromosomes },
+    draw() {
+      let s = R(10, 10, 264, 230, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(286, 10, 264, 230, { fill: C.panel, stroke: C.soft, w: 1 }, 8); const m = [], t = [];
+      const four = (x, y, r) => cellG(x, y, r) + chromoG(x - 14, y - 4, 26, BLUE) + chromoG(x - 4, y - 4, 26, FLESH) + chromoG(x + 6, y + 6, 16, BLUE) + chromoG(x + 15, y + 6, 16, FLESH);
+      s += four(142, 64, 30) + AR(126, 98, 86, 140, C.soft, 1.4) + AR(158, 98, 198, 140, C.soft, 1.4);
+      s += part("mitosis", this.parts.mitosis, four(76, 176, 30) + four(208, 176, 30));
+      s += four(418, 64, 30) + [[352, 140], [396, 140], [440, 140], [484, 140]].map(([x, y]) => AR(418, 98, x, y, C.soft, 1.2)).join("");
+      const two = (x, y, c1, c2) => cellG(x, y, 18) + chromoG(x - 5, y, 22, c1) + chromoG(x + 6, y + 2, 14, c2);
+      s += part("meiosis", this.parts.meiosis, two(340, 170, BLUE, FLESH) + two(390, 170, FLESH, BLUE) + two(440, 170, BLUE, BLUE) + two(490, 170, FLESH, FLESH));
+      m.push(["mitosis", 142, 28, "T"], ["meiosis", 418, 28, "T"]);
+      t.push([142, 224, "2 identical body cells", { size: 11, weight: 700 }], [418, 224, "4 different gametes, half the number", { size: 11, weight: 700 }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the DNA double helix and its nucleotides
+T.doubleHelix = (() => {
+  const seq = "ATGCCGTAGCAT", pair = { A: "T", T: "A", C: "G", G: "C" }, COL = { A: C.a1, T: YELLOW, C: GREEN, G: FLESH };
+  const G = { seq, bases: new Set([...seq].concat([...seq].map((b) => pair[b]))) };
+  return {
+    w: 560, h: 320,
+    parts: { "double helix": "Two strands twisted round each other.", nucleotide: "One unit of the polymer: a sugar, a phosphate and one base.", sugar: "Joined alternately with phosphate to form each strand's backbone.", phosphate: "Joined alternately with sugar to form the backbone.", base: "One of four: A, C, G or T." },
+    facts: { fourBases: () => G.bases.size === 4, pairsMatch: () => [...G.seq].every((b) => pair[pair[b]] === b) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      // helix
+      let rungs = "", b1 = "", b2 = "";
+      for (let i = 0; i <= 60; i++) { const y = 20 + i * 4.6, a = (i / 60) * Math.PI * 4; b1 += `${i ? "L" : "M"}${f1(110 + 46 * Math.sin(a))} ${f1(y)}`; b2 += `${i ? "L" : "M"}${f1(110 - 46 * Math.sin(a))} ${f1(y)}`; }
+      for (let i = 0; i < 24; i++) { const y = 26 + i * 11.6, a = ((y - 20) / 276) * Math.PI * 4, x1 = 110 + 46 * Math.sin(a), x2 = 110 - 46 * Math.sin(a), b = seq[i % 12]; rungs += P(`M${f1(x1)} ${f1(y)} L${f1((x1 + x2) / 2)} ${f1(y)}`, { stroke: COL[b], w: 3.4 }) + P(`M${f1((x1 + x2) / 2)} ${f1(y)} L${f1(x2)} ${f1(y)}`, { stroke: COL[pair[b]], w: 3.4 }); }
+      s += part("double helix", this.parts["double helix"], rungs + P(b1, { stroke: C.ink, w: 3 }) + P(b2, { stroke: C.soft, w: 3 }));
+      s += P("M162 110 L256 64 M162 190 L256 268", { stroke: C.soft, w: 1, dash: "3 3" }) + R(256, 40, 290, 250, { fill: WHITE, stroke: C.soft, w: 1 }, 8);
+      // ladder close-up
+      let sug = "", pho = "", bas = "";
+      for (let i = 0; i < 4; i++) {
+        const y = 70 + i * 54, b = seq[i];
+        sug += P(`M292 ${y - 9} L301 ${y - 3} L298 ${y + 8} L286 ${y + 8} L283 ${y - 3} Z`, { fill: C.a3, op: 0.5, stroke: C.ink, w: 1.1 }) + P(`M510 ${y - 9} L519 ${y - 3} L516 ${y + 8} L504 ${y + 8} L501 ${y - 3} Z`, { fill: C.a3, op: 0.5, stroke: C.ink, w: 1.1 });
+        if (i < 3) pho += E(292, y + 27, 7, 7, { fill: C.a5, op: 0.45, stroke: C.ink, w: 1.1 }) + E(510, y + 27, 7, 7, { fill: C.a5, op: 0.45, stroke: C.ink, w: 1.1 }) + P(`M292 ${y + 8} L292 ${y + 20} M292 ${y + 34} L292 ${y + 45} M510 ${y + 8} L510 ${y + 20} M510 ${y + 34} L510 ${y + 45}`, { stroke: C.ink, w: 1.2 });
+        bas += R(302, y - 8, 96, 16, { fill: COL[b], op: 0.45, stroke: C.ink, w: 1.1 }, 3) + R(404, y - 8, 96, 16, { fill: COL[pair[b]], op: 0.45, stroke: C.ink, w: 1.1 }, 3) + text(350, y, b, { size: 12, weight: 700 }) + text(452, y, pair[b], { size: 12, weight: 700 });
+      }
+      s += part("sugar", this.parts.sugar, sug) + part("phosphate", this.parts.phosphate, pho) + part("base", this.parts.base, bas);
+      s += part("nucleotide", this.parts.nucleotide, R(276, 115, 128, 68, { fill: "none", stroke: C.a2, w: 1.6 }, 8)).replace('fill="none" fill-opacity="1" stroke', 'fill="none" stroke-dasharray="5 3" fill-opacity="1" stroke');
+      m.push(["double helix", 64, 150, "L"], ["nucleotide", 404, 120, "R"], ["sugar", 519, 178, "R"], ["phosphate", 517, 205, "R"], ["base", 500, 232, "R"]);
+      t.push([400, 278, "A pairs with T; C pairs with G", { size: 10.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ three bases code for one amino acid
+T.tripletCode = (() => {
+  const seq = "TACGGATTCCAG", COL = { A: C.a1, T: YELLOW, C: GREEN, G: FLESH }, AA = [C.a5, C.a3, C.a1, GREEN];
+  const G = { bases: seq.length, aminoAcids: AA.length };
+  return {
+    w: 600, h: 230,
+    parts: { bases: "The order of the bases is the code.", "amino acid": "Each group of three bases codes for one amino acid.", protein: "The amino acids join in order, then the chain folds into the protein's shape." },
+    facts: { threeBasesEach: () => G.bases === 3 * G.aminoAcids },
+    draw() {
+      let s = ""; const m = [], t = [];
+      let b = ""; [...seq].forEach((c, i) => { const x = 40 + i * 30 + Math.floor(i / 3) * 12; b += R(x, 30, 26, 26, { fill: COL[c], op: 0.45, stroke: C.ink, w: 1.1 }, 3) + text(x + 13, 43, c, { size: 13, weight: 700 }); });
+      s += R(36, 58, 448, 6, { fill: C.soft, op: 0.6, stroke: "none", w: 0 }) + part("bases", this.parts.bases, b);
+      let aa = "";
+      for (let k = 0; k < 4; k++) { const x0 = 40 + k * 102, cx = x0 + 44; s += P(`M${x0 + 2} 72 L${x0 + 2} 78 L${x0 + 86} 78 L${x0 + 86} 72`, { stroke: C.ink, w: 1.2 }) + AR(cx, 82, cx, 112, C.soft, 1.4); aa += E(cx, 128, 13, 13, { fill: AA[k], op: 0.55, stroke: C.ink, w: 1.3 }); }
+      s += part("amino acid", this.parts["amino acid"], aa);
+      s += AR(240, 150, 240, 176, C.soft, 1.4) + P("M84 194 L396 194", { stroke: C.ink, w: 1.4 }) + AA.map((c, k) => E(84 + k * 104, 194, 11, 11, { fill: c, op: 0.55, stroke: C.ink, w: 1.2 })).join("");
+      s += AR(450, 128, 500, 128, C.soft, 1.4);
+      s += part("protein", this.parts.protein, P("M520 90 Q580 80 572 130 Q566 170 532 160 Q500 152 512 126 Q524 104 548 120", { stroke: C.ink, w: 1.4 }) + [[520, 90], [560, 86], [572, 128], [550, 160], [514, 146], [522, 112], [548, 120]].map(([x, y], i) => E(x, y, 8, 8, { fill: AA[i % 4], op: 0.55, stroke: C.ink, w: 1.1 })).join(""));
+      m.push(["bases", 40, 43, "L"], ["amino acid", 84, 128, "L"], ["protein", 572, 128, "R"]);
+      t.push([240, 214, "the amino acids join in the order the bases set", { size: 10.5, fill: C.soft }], [536, 190, "folds up", { size: 10.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ protein synthesis on a ribosome (Higher)
+T.proteinSynthesis = (() => {
+  const G = { steps: ["DNA", "template", "ribosome", "chain", "folded"] };
+  return {
+    w: 600, h: 300,
+    parts: { nucleus: "Holds the DNA, which stays inside.", template: "A copy of the gene's base sequence, which leaves the nucleus.", ribosome: "Where the protein is made, following the template.", "carrier molecules": "Each brings one specific amino acid to the ribosome.", "amino acids": "Joined in the order the template sets.", protein: "The finished chain folds into a unique shape." },
+    facts: { templateLeavesNucleus: () => G.steps.indexOf("template") < G.steps.indexOf("ribosome"), foldsLast: () => G.steps.at(-1) === "folded" },
+    draw() {
+      let s = ""; const m = [], t = [], COL = [C.a1, YELLOW, GREEN, FLESH];
+      s += R(10, 10, 580, 280, { fill: FLESH, op: 0.04, stroke: FLESH, w: 1.4 }, 30);
+      s += part("nucleus", this.parts.nucleus, E(120, 150, 92, 100, { fill: C.a5, op: 0.1, stroke: C.a5, w: 2 }));
+      let dna = ""; for (let i = 0; i < 9; i++) { const y = 70 + i * 18; dna += P(`M80 ${y} L100 ${y}`, { stroke: COL[i % 4], w: 3 }); }
+      s += P("M78 64 L78 230 M102 64 L102 230", { stroke: C.ink, w: 2.2 }) + dna + R(74, 118, 32, 58, { fill: "none", stroke: C.a2, w: 1.6 }, 4);
+      let tp = ""; for (let i = 0; i < 4; i++) tp += P(`M${134 + i * 0} ${124 + i * 14} L${148} ${124 + i * 14}`, { stroke: COL[(i + 2) % 4], w: 3 });
+      s += part("template", this.parts.template, P("M150 118 L150 176", { stroke: C.a2, w: 2.4 }) + tp);
+      s += P("M206 136 L218 136 M206 164 L218 164", { stroke: WHITE, w: 5 }) + AR(160, 150, 280, 196, C.a2, 1.8);
+      // ribosome on the template strand
+      let st = ""; for (let i = 0; i < 9; i++) st += P(`M${300 + i * 22} 236 L${300 + i * 22} 226`, { stroke: COL[i % 4], w: 3 });
+      s += P("M290 236 L500 236", { stroke: C.a2, w: 2.4 }) + st;
+      s += part("ribosome", this.parts.ribosome, E(380, 216, 46, 22, { fill: C.a3, op: 0.35, stroke: C.ink, w: 1.4 }) + E(380, 246, 40, 14, { fill: C.a3, op: 0.35, stroke: C.ink, w: 1.4 }));
+      const carrier = (x, y, c) => P(`M${x} ${y} L${x} ${y + 26} M${x - 8} ${y + 26} L${x + 8} ${y + 26}`, { stroke: C.ink, w: 1.6 }) + E(x, y - 8, 8, 8, { fill: c, op: 0.6, stroke: C.ink, w: 1.1 });
+      s += part("carrier molecules", this.parts["carrier molecules"], carrier(474, 150, GREEN) + carrier(520, 120, FLESH)) + AR(470, 184, 418, 206, C.soft, 1.3);
+      s += part("amino acids", this.parts["amino acids"], [[364, 160], [346, 140], [358, 118], [336, 100]].map(([x, y], i) => E(x, y, 8, 8, { fill: COL[i], op: 0.6, stroke: C.ink, w: 1.1 })).join("") + P("M372 176 L364 160 L346 140 L358 118 L336 100", { stroke: C.ink, w: 1.2 }));
+      s += AR(340, 86, 404, 50, C.soft, 1.4);
+      s += part("protein", this.parts.protein, P("M440 44 Q492 26 504 60 Q512 92 474 88 Q446 84 458 64", { stroke: C.ink, w: 1.4 }) + [[440, 44], [474, 30], [504, 60], [490, 88], [458, 82], [462, 60]].map(([x, y], i) => E(x, y, 7, 7, { fill: COL[i % 4], op: 0.6, stroke: C.ink, w: 1 })).join(""));
+      m.push(["nucleus", 60, 214, "L"], ["template", 150, 112, "T"], ["ribosome", 426, 214, "R"], ["carrier molecules", 528, 136, "R"], ["amino acids", 296, 124, "T"], ["protein", 512, 60, "R"]);
+      t.push([110, 266, "1 the gene is copied", { size: 10.5, fill: C.soft }], [400, 276, "2 amino acids join in order", { size: 10.5, fill: C.soft }], [474, 108, "3 the chain folds", { size: 10.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a mutation can change a protein's shape (Higher)
+T.mutationShape = (() => {
+  const normal = "TACGGACTT", mutant = "TACGTACTT";
+  const G = { changed: [...normal].filter((b, i) => b !== mutant[i]).length };
+  return {
+    w: 600, h: 270,
+    parts: { mutation: "A change in one base changes one triplet, so one amino acid can change.", "active site": "Its shape depends on the order of the amino acids.", substrate: "Fits the normal active site, but not the changed one." },
+    facts: { oneBaseChanged: () => G.changed === 1 },
+    draw() {
+      let s = ""; const m = [], t = [], COL = { A: C.a1, T: YELLOW, C: GREEN, G: FLESH };
+      s += R(10, 10, 580, 120, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(10, 140, 580, 120, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      const row = (seq, y, bad) => { let o = ""; [...seq].forEach((c, i) => { const x = 28 + i * 22 + Math.floor(i / 3) * 8; o += R(x, y - 11, 20, 22, { fill: COL[c], op: 0.45, stroke: bad === i ? RED : C.ink, w: bad === i ? 2.4 : 1 }, 3) + text(x + 10, y, c, { size: 11, weight: 700 }); }); return o; };
+      s += row(normal, 50, -1);
+      s += part("mutation", this.parts.mutation, row(mutant, 180, 4));
+      const chain = (y, mid) => P(`M268 ${y} L340 ${y}`, { stroke: C.ink, w: 1.2 }) + [C.a5, mid, C.a1].map((c, i) => E(268 + i * 36, y, 10, 10, { fill: c, op: 0.6, stroke: c === RED ? RED : C.ink, w: c === RED ? 2 : 1.1 })).join("");
+      s += AR(232, 50, 252, 50, C.soft, 1.4) + chain(50, C.a3) + AR(232, 180, 252, 180, C.soft, 1.4) + chain(180, RED);
+      s += AR(358, 50, 390, 50, C.soft, 1.4) + AR(358, 180, 390, 180, C.soft, 1.4);
+      // enzyme shapes
+      s += part("active site", this.parts["active site"], P("M404 50 L436 50 L452 76 L468 50 L540 50 L540 112 L404 112 Z", { fill: C.a3, op: 0.35, stroke: C.ink, w: 1.4 }));
+      s += part("substrate", this.parts.substrate, P("M438 50 L466 50 L452 73 Z", { fill: C.a2, op: 0.7, stroke: C.ink, w: 1.2 }) + P("M436 150 L468 150 L452 173 Z", { fill: C.a2, op: 0.7, stroke: C.ink, w: 1.2 }));
+      s += P("M404 182 L428 182 L440 196 L462 188 L476 182 L540 182 L540 242 L404 242 Z", { fill: C.a3, op: 0.35, stroke: C.ink, w: 1.4 });
+      m.push(["mutation", 116, 204, "T"], ["active site", 468, 52, "R"], ["substrate", 460, 158, "R"]);
+      t.push([110, 84, "normal gene", { size: 10.5, fill: C.soft }], [306, 84, "normal protein", { size: 10.5, fill: C.soft }], [472, 124, "substrate fits", { size: 11, weight: 700, fill: GREEN }]);
+      t.push([306, 214, "one amino acid changes", { size: 10.5, fill: RED }], [472, 254, "shape changed: no fit", { size: 11, weight: 700, fill: RED }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ non-coding DNA switches genes on and off (Higher)
+T.geneSwitch = (() => {
+  const G = { normal: { switchOn: true, made: true }, variant: { switchOn: false, made: false } };
+  return {
+    w: 560, h: 230,
+    parts: { "non-coding DNA": "Doesn't code for a protein, but can switch the gene next to it on or off.", gene: "Codes for the protein." },
+    facts: { switchControlsGene: () => G.normal.made === G.normal.switchOn && G.variant.made === G.variant.switchOn && G.normal.made !== G.variant.made },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const strand = (y, variant) => R(20, y - 10, 120, 20, { fill: C.soft, op: 0.35, stroke: C.ink, w: 1.2 }, 4) + R(140, y - 10, 200, 20, { fill: C.a1, op: 0.4, stroke: C.ink, w: 1.2 }, 4) + (variant ? R(70, y - 10, 10, 20, { fill: RED, op: 0.85, stroke: "none", w: 0 }) : "");
+      s += part("non-coding DNA", this.parts["non-coding DNA"], strand(60, false).split("</rect>")[0] + "</rect>") + part("gene", this.parts.gene, strand(60, false).split("</rect>").slice(1).join("</rect>"));
+      s += strand(170, true);
+      const sw = (x, y, on) => R(x - 18, y - 10, 36, 20, { fill: on ? GREEN : C.panel, op: on ? 0.5 : 1, stroke: C.ink, w: 1.3 }, 10) + E(on ? x + 8 : x - 8, y, 7, 7, { fill: WHITE, stroke: C.ink, w: 1.2 });
+      s += sw(80, 30, true) + sw(80, 140, false);
+      s += AR(350, 60, 394, 60, C.soft, 1.6) + P("M410 60 L520 60", { stroke: C.ink, w: 1.2 }) + [C.a5, C.a3, C.a1, GREEN, FLESH].map((c, i) => E(410 + i * 27, 60, 9, 9, { fill: c, op: 0.6, stroke: C.ink, w: 1 })).join("");
+      s += AR(350, 170, 394, 170, C.soft, 1.6) + P("M440 156 L468 184 M468 156 L440 184", { stroke: RED, w: 3 });
+      m.push(["non-coding DNA", 80, 86, "T"], ["gene", 240, 86, "T"]);
+      t.push([110, 30, "switch on", { size: 10.5, fill: C.soft, anchor: "start" }], [110, 140, "variant: switch off", { size: 10.5, fill: RED, anchor: "start" }]);
+      t.push([466, 90, "protein made", { size: 11, weight: 700, fill: GREEN }], [454, 206, "no protein made", { size: 11, weight: 700, fill: RED }], [240, 206, "the gene itself is unchanged", { size: 10, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a single-gene cross in mice
+T.monohybrid = (() => {
+  const mum = ["B", "b"], dad = ["B", "b"], kids = [];
+  for (const a of mum) for (const b of dad) kids.push(sortAlleles(a, b));
+  const G = { kids, brown: kids.filter((k) => k.includes("B")).length };
+  return {
+    w: 600, h: 330,
+    parts: { parents: "Both heterozygous, Bb: brown fur.", gametes: "Each gamete carries one allele: B or b.", offspring: "Every box is one possible combination, equally likely." },
+    facts: { threeToOne: () => G.brown === 3 && G.kids.length === 4, quarterWhite: () => G.kids.filter((k) => k === "bb").length / G.kids.length === 0.25 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("parents", this.parts.parents, mouseG(110, 50, BROWNF, 1.2) + mouseG(470, 50, BROWNF, 1.2));
+      t.push([110, 82, "Bb", { size: 13, weight: 700 }], [470, 82, "Bb", { size: 13, weight: 700 }], [290, 44, "×", { size: 18, weight: 700 }]);
+      const gam = (x, y, a) => E(x, y, 14, 14, { fill: WHITE, stroke: C.ink, w: 1.4 }) + text(x, y, a, { size: 13, weight: 700 });
+      s += part("gametes", this.parts.gametes, gam(90, 120, "B") + gam(130, 120, "b") + gam(450, 120, "B") + gam(490, 120, "b"));
+      s += P("M110 92 L92 104 M110 92 L128 104 M470 92 L452 104 M470 92 L488 104", { stroke: C.soft, w: 1.2 });
+      s += part("offspring", this.parts.offspring, punnettG(204, 104, 64, dad, mum, (x, y, a, b) => { const k = sortAlleles(a, b); return mouseG(x + 4, y + 8, k.includes("B") ? BROWNF : WHITEF, 0.75) + text(x, y - 18, k, { size: 12, weight: 700 }); }));
+      m.push(["parents", 110, 30, "L"], ["gametes", 76, 120, "L"], ["offspring", 300, 92, "T"]);
+      t.push([500, 186, "3 brown : 1 white", { size: 12, weight: 700 }], [500, 206, "probability of white", { size: 10.5 }], [500, 222, "= 1/4 = 25%", { size: 10.5, weight: 700 }], [300, 318, "B: brown (dominant)   b: white (recessive)", { size: 10.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ genotype and phenotype: BB, Bb and bb
+T.alleleTypes = (() => {
+  const G = { types: ["BB", "Bb", "bb"] };
+  const pheno = (g) => (g.includes("B") ? "brown" : "white");
+  return {
+    w: 560, h: 260,
+    parts: { alleles: "Different forms of the same gene, at the same place on a chromosome pair.", genotype: "The alleles an organism has.", phenotype: "The characteristic that results: here, fur colour." },
+    facts: { dominantShows: () => pheno("Bb") === "brown" && pheno("bb") === "white" },
+    draw() {
+      let s = ""; const m = [], t = [];
+      let al = "", ph = "";
+      G.types.forEach((g, i) => {
+        const x = 150 + i * 150;
+        s += R(x - 66, 10, 132, 240, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+        s += R(x - 22, 30, 14, 100, { fill: C.a1, op: 0.3, stroke: C.ink, w: 1.2 }, 7) + R(x + 8, 30, 14, 100, { fill: FLESH, op: 0.3, stroke: C.ink, w: 1.2 }, 7);
+        al += [g[0], g[1]].map((a, k) => R(x - 22 + k * 30, 70, 14, 14, { fill: a === "B" ? BROWNF : WHITEF, op: 0.95, stroke: C.ink, w: 1.2 }) + text(x - 15 + k * 30, 98, a, { size: 13, weight: 700 })).join("");
+        ph += mouseG(x + 6, 190, g.includes("B") ? BROWNF : WHITEF, 1);
+        t.push([x, 150, g, { size: 14, weight: 700 }], [x, 226, ["homozygous", "heterozygous", "homozygous"][i], { size: 10.5 }], [x, 240, ["dominant", "brown: B is dominant", "recessive"][i], { size: 10, fill: C.soft }]);
+      });
+      s += part("alleles", this.parts.alleles, al) + part("phenotype", this.parts.phenotype, ph) + part("genotype", this.parts.genotype, "");
+      m.push(["alleles", 128, 77, "L"], ["genotype", 136, 150, "L"], ["phenotype", 130, 190, "L"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ reading a family tree
+T.familyTree = (() => {
+  // generation 1: two unaffected parents; generation 2: one affected child
+  const G = { parents: [false, false], children: [false, true, false] };
+  return {
+    w: 520, h: 270,
+    parts: { "unaffected": "Doesn't have the disorder.", "affected": "Has the disorder: shaded." },
+    facts: { recessiveInferred: () => G.parents.every((p) => !p) && G.children.some((c) => c) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const male = (x, y, aff) => R(x - 16, y - 16, 32, 32, { fill: aff ? C.a5 : WHITE, op: aff ? 0.8 : 1, stroke: C.ink, w: 1.8 });
+      const female = (x, y, aff) => E(x, y, 16, 16, { fill: aff ? C.a5 : WHITE, op: aff ? 0.8 : 1, stroke: C.ink, w: 1.8 });
+      s += P("M136 60 L224 60 M180 60 L180 110 M100 110 L300 110 M100 110 L100 134 M200 110 L200 134 M300 110 L300 134", { stroke: C.ink, w: 1.6 });
+      s += part("unaffected", this.parts.unaffected, male(120, 60, false) + female(240, 60, false) + male(100, 150, false) + male(300, 150, false));
+      s += part("affected", this.parts.affected, female(200, 150, true));
+      t.push([60, 60, "1", { size: 12, weight: 700, fill: C.soft }], [60, 150, "2", { size: 12, weight: 700, fill: C.soft }], [36, 104, "generation", { size: 10, fill: C.soft }]);
+      // key
+      s += R(360, 26, 150, 136, { fill: C.panel, stroke: C.soft, w: 1 }, 6) + `<g transform="translate(384 54) scale(0.7) translate(-384 -54)">${male(384, 54, false)}</g>` + `<g transform="translate(384 94) scale(0.7) translate(-384 -94)">${female(384, 94, false)}</g>` + R(373, 123, 22, 22, { fill: C.a5, op: 0.8, stroke: C.ink, w: 1.4 });
+      t.push([410, 54, "male", { size: 10.5, anchor: "start" }], [410, 94, "female", { size: 10.5, anchor: "start" }], [410, 134, "has the disorder", { size: 10.5, anchor: "start" }]);
+      m.push(["unaffected", 300, 184, "T"], ["affected", 200, 184, "T"]);
+      t.push([210, 206, "two unaffected parents had an affected child,", { size: 11 }], [210, 224, "so the allele must be recessive:", { size: 11 }], [210, 242, "both parents are carriers (Aa); the child is aa", { size: 11, weight: 700 }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ polydactyly and cystic fibrosis
+T.inheritedDisorders = (() => {
+  const G = { polydactyly: "dominant", cf: "recessive", fingers: 6 };
+  return {
+    w: 560, h: 270,
+    parts: { polydactyly: "Extra fingers or toes: caused by a dominant allele.", "cystic fibrosis": "A disorder of cell membranes: caused by a recessive allele.", mucus: "Thick, sticky mucus builds up in the lungs and digestive system." },
+    facts: { polyDominant: () => G.polydactyly === "dominant" && G.fingers === 6, cfRecessive: () => G.cf === "recessive" },
+    draw() {
+      let s = R(10, 10, 264, 250, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(286, 10, 264, 250, { fill: C.panel, stroke: C.soft, w: 1 }, 8); const m = [], t = [];
+      // hand with six fingers
+      let hand = P("M96 200 L92 130 Q92 110 112 108 L196 108 Q208 110 206 132 L200 200 Z", { fill: "#fcd9b6", op: 1, stroke: C.ink, w: 1.6 });
+      [[102, 108, 40], [120, 108, 58], [138, 108, 64], [156, 108, 58], [174, 108, 44], [192, 108, 32]].forEach(([x, y, h]) => (hand += R(x - 8, y - h, 16, h + 6, { fill: "#fcd9b6", op: 1, stroke: C.ink, w: 1.5 }, 8)));
+      hand += `<g transform="rotate(-38 90 150)">${R(56, 142, 46, 16, { fill: "#fcd9b6", op: 1, stroke: C.ink, w: 1.5 }, 8)}</g>`;
+      s += part("polydactyly", this.parts.polydactyly, hand+ R(184, 74, 16, 38, { fill: "none", stroke: C.a2, w: 2.2 }, 8));
+      t.push([142, 28, "polydactyly", { size: 12, weight: 700 }], [142, 226, "an extra finger", { size: 10.5 }], [142, 242, "dominant allele", { size: 10.5, weight: 700, fill: C.a2 }]);
+      // lungs with mucus
+      s += tube("M418 40 L418 92", "#cbd5e1", 10) + tube("M418 92 Q398 104 378 122", "#cbd5e1", 8) + tube("M418 92 Q438 104 458 122", "#cbd5e1", 8);
+      s += part("cystic fibrosis", this.parts["cystic fibrosis"], P("M370 104 Q330 120 330 180 Q332 210 368 206 Q398 200 402 160 Q404 120 386 108 Z", { fill: FLESH, op: 0.25, stroke: FLESH, w: 1.8 }) + P("M466 104 Q506 120 506 180 Q504 210 468 206 Q438 200 434 160 Q432 120 450 108 Z", { fill: FLESH, op: 0.25, stroke: FLESH, w: 1.8 }));
+      const r = rng(4); let mu = ""; for (let i = 0; i < 14; i++) { const side = i % 2 ? 1 : -1; mu += E(418 + side * (40 + r() * 36), 136 + r() * 60, 6 + r() * 4, 4 + r() * 3, { fill: "#a3e635", op: 0.8, stroke: "#4d7c0f", w: 1 }); }
+      s += part("mucus", this.parts.mucus, mu);
+      t.push([418, 28, "cystic fibrosis", { size: 12, weight: 700 }], [418, 226, "thick mucus in the lungs", { size: 10.5 }], [418, 242, "recessive allele", { size: 10.5, weight: 700, fill: C.a5 }]);
+      m.push(["polydactyly", 94, 170, "L"], ["cystic fibrosis", 500, 150, "R"], ["mucus", 470, 170, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ two carriers of cystic fibrosis
+T.cfCross = (() => {
+  const mum = ["F", "f"], dad = ["F", "f"], kids = [];
+  for (const a of mum) for (const b of dad) kids.push(sortAlleles(a, b));
+  const G = { kids };
+  return {
+    w: 560, h: 320,
+    parts: { carrier: "Has one recessive allele (Ff): doesn't have the disorder, but can pass the allele on.", "cystic fibrosis": "Two recessive alleles (ff)." },
+    facts: { quarterAffected: () => G.kids.filter((k) => k === "ff").length === 1 && G.kids.length === 4, halfCarriers: () => G.kids.filter((k) => k === "Ff").length === 2 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("carrier", this.parts.carrier, personG(90, 60, { female: true, fill: C.a5, op: 0.25 }) + personG(470, 60, { fill: C.a5, op: 0.25 }));
+      t.push([90, 92, "Ff", { size: 13, weight: 700 }], [470, 92, "Ff", { size: 13, weight: 700 }], [280, 50, "two carrier parents", { size: 11, fill: C.soft }]);
+      let aff = "";
+      s += punnettG(184, 100, 64, dad, mum, (x, y, a, b) => { const k = sortAlleles(a, b), sick = k === "ff"; const p = personG(x, y + 12, { fill: sick ? C.a5 : k === "Ff" ? C.a5 : WHITE, op: sick ? 0.85 : k === "Ff" ? 0.25 : 1, s: 0.7 }) + text(x, y - 18, k, { size: 12, weight: 700 }); if (sick) { aff = p; return ""; } return p; });
+      s += part("cystic fibrosis", this.parts["cystic fibrosis"], aff);
+      m.push(["carrier", 70, 50, "L"], ["cystic fibrosis", 360, 268, "R"]);
+      t.push([470, 150, "FF: unaffected", { size: 11 }], [470, 170, "Ff: carrier (2 in 4)", { size: 11 }], [470, 190, "ff: cystic fibrosis", { size: 11, weight: 700 }], [470, 214, "1 in 4: a 25% chance", { size: 11, weight: 700, fill: C.a5 }], [280, 308, "F: normal allele (dominant)   f: cystic fibrosis allele (recessive)", { size: 10.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ inheriting sex: XX and XY
+T.sexCross = (() => {
+  const mum = ["X", "X"], dad = ["X", "Y"], kids = [];
+  for (const a of mum) for (const b of dad) kids.push(a + b);
+  const G = { kids };
+  return {
+    w: 560, h: 320,
+    parts: { "XX": "Female: two X chromosomes.", "XY": "Male: an X and a Y chromosome." },
+    facts: { halfBoys: () => G.kids.filter((k) => k.includes("Y")).length === 2 && G.kids.length === 4 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      let girls = "", boys = "";
+      const mumP = personG(90, 60, { female: true, fill: FLESH, op: 0.2 }), dadP = personG(470, 60, { fill: BLUE, op: 0.2 });
+      t.push([90, 92, "XX", { size: 13, weight: 700 }], [470, 92, "XY", { size: 13, weight: 700 }], [280, 50, "mother × father", { size: 11, fill: C.soft }]);
+      s += punnettG(184, 100, 64, dad, mum, (x, y, a, b) => { const k = a + b, boy = b === "Y", p = personG(x, y + 12, { female: !boy, fill: boy ? BLUE : FLESH, op: 0.2, s: 0.7 }) + text(x, y - 18, k, { size: 12, weight: 700 }); if (boy) boys += p; else girls += p; return ""; });
+      s += part("XX", this.parts.XX, mumP + girls) + part("XY", this.parts.XY, dadP + boys);
+      m.push(["XX", 80, 50, "L"], ["XY", 480, 50, "R"]);
+      t.push([470, 160, "2 girls : 2 boys", { size: 12, weight: 700 }], [470, 180, "a 1 : 1 ratio", { size: 11 }], [470, 200, "50% chance of a boy", { size: 11, weight: 700, fill: C.a1 }], [280, 308, "the egg always carries X; the sperm carries X or Y", { size: 10.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
 export const ANATOMY = T;
 function anatomyDraw(spec, W, narrow) {
   const tpl = T[spec.template];

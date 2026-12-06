@@ -26,5 +26,12 @@
    "id": "nested",
    "text": "a gene is part of the DNA, which makes up a chromosome"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "DNA and the genome"
+  }
  ]
 }
