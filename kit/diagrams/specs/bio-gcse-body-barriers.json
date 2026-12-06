@@ -1,0 +1,78 @@
+{
+ "id": "bio-gcse-body-barriers",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Human defence systems",
+ "title": "The body's first lines of defence",
+ "caption": "Before the immune system acts, non-specific defences stop many pathogens getting in: the skin, the nose, the trachea and bronchi, and the stomach.",
+ "alt": "A box labelled non-specific defences linked to four boxes: skin (a continuous barrier); nose (mucus traps pathogens); trachea and bronchi (mucus traps pathogens, cilia move it away); stomach (acid stops pathogens growing).",
+ "description": [
+  "These defences work against any pathogen, so they are called non-specific.",
+  "Skin: a continuous physical barrier that pathogens can't easily cross.",
+  "Nose: mucus traps pathogens, and cilia push it out.",
+  "Trachea and bronchi: mucus traps pathogens, and cilia move the mucus up to the throat.",
+  "Stomach: its acid stops most swallowed pathogens from growing."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "non-specific defences",
+   "sub": "keep pathogens out",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "skin",
+   "sub": "a continuous barrier",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "nose",
+   "sub": "mucus traps pathogens",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "trachea and bronchi",
+   "sub": "mucus traps; cilia sweep it up",
+   "tone": "a4",
+   "col": 2,
+   "row": 1
+  },
+  {
+   "id": "d",
+   "label": "stomach",
+   "sub": "acid stops pathogens growing",
+   "tone": "a3",
+   "col": 3,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  },
+  {
+   "from": "m",
+   "to": "d"
+  }
+ ]
+}

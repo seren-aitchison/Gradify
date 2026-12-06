@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-307 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **63 strong** (a lesson that very likely teaches it), **175 moderate** (a related lesson, which may teach all or part of it) and **69 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+287 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **61 strong** (a lesson that very likely teaches it), **163 moderate** (a related lesson, which may teach all or part of it) and **63 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -43,24 +43,18 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 |---|---|---|---|---|---|
 | 4.1 Cell biology | 63 | 63 | 0 | 0 | 0 |
 | 4.2 Organisation | 65 | 65 | 0 | 0 | 0 |
-| 4.3 Infection and response | 48 | 14 | 7 | 17 | 10 |
+| 4.3 Infection and response | 48 | 34 | 5 | 5 | 4 |
 | 4.4 Bioenergetics | 27 | 26 | 0 | 1 | 0 |
 | 4.5 Homeostasis and response | 81 | 0 | 17 | 42 | 22 |
 | 4.6 Inheritance, variation and evolution | 110 | 0 | 25 | 70 | 15 |
 | 4.7 Ecology | 81 | 0 | 14 | 45 | 22 |
 
-### Likely gaps (69)
+### Likely gaps (63)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 4.3.1.7.b | Vaccination | content | 32 | u10-20 Vaccination |
-| 4.3.1.8.f | Antibiotics and painkillers | content | 33 | u09-17 Pathogenic microorganisms |
-| 4.3.1.9.b | Discovery and development of drugs | content | 33 | u09-01 Introduction to microbiology |
-| 4.3.1.9.c | Discovery and development of drugs | content | 33 | u13-23 Computational drug discovery |
-| 4.3.1.9.d | Discovery and development of drugs | content | 33 | u13-23 Computational drug discovery |
-| 4.3.1.9.g | Discovery and development of drugs | content | 33 | u13-23 Computational drug discovery |
 | 4.3.2.2.b | Uses of monoclonal antibodies | content; HT, bio only | 34 | u12-21 Biopharmaceuticals |
 | 4.3.3.1.a | Detection and identification of plant diseases | content; HT, bio only | 35 | u08-04 Stems |
 | 4.3.3.1.b | Detection and identification of plant diseases | content; HT, bio only | 35 | u09-17 Pathogenic microorganisms |
@@ -125,7 +119,7 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (68)
+### Lessons proposed for several statements (64)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
@@ -146,12 +140,10 @@ A lesson proposed for many statements is either central to the specification or 
 | u08-32 Plant reproduction | 7 | 1 | 4.6.1.1.b, 4.6.1.1.c, 4.6.1.1.d, 4.6.1.3.a, 4.6.1.3.b, 4.6.1.3.c, 4.6.1.3.d |
 | u05-04 Meiosis | 6 | 2 | 4.6.1.1.c, 4.6.1.2.a, 4.6.1.2.b, 4.6.1.2.c, 4.6.1.2.d, 4.6.3.3.c |
 | u07-24 Renal system | 6 | 2 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.k, 4.5.3.3.m |
-| u09-17 Pathogenic microorganisms | 6 | 1 | 4.3.1.8.a, 4.3.1.8.b, 4.3.1.8.c, 4.3.1.8.d, 4.3.1.8.e, 4.3.3.1.c |
 | u11-08 Energy flow | 6 | 2 | 4.7.4.3.b, 4.7.4.3.c, 4.7.4.3.d, 4.7.4.3.f, 4.7.4.3.g, 4.7.5.2.a |
 | u12-01 Foundations of biotechnology | 6 | 0 | 4.6.2.3.a, 4.6.2.3.b, 4.6.2.3.c, 4.6.2.3.e, 4.6.2.4.e, 4.6.2.4.i |
 | u01-05 Classification and taxonomy | 5 | 1 | 4.6.3.6.a, 4.6.4.b, 4.6.4.c, 4.6.4.d, 4.6.4.g |
 | u07-03 Nervous system | 5 | 1 | 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.1.e |
-| u07-30 Immune system | 5 | 2 | 4.3.1.6.a, 4.3.1.6.b, 4.3.1.6.c, 4.3.1.6.d, 4.3.2.1.b |
 | u07-33 Skin and thermoregulation | 5 | 0 | 4.5.2.4.a, 4.5.2.4.b, 4.5.2.4.c, 4.5.2.4.d, 4.5.3.3.c |
 | u03-27 Factors affecting enzyme activity | 4 | 0 | 4.4.1.2.RP6, 4.5.1.c, 4.7.2.3.a, 4.7.2.3.RP10 |
 | u03-28 Nucleic acids | 4 | 0 | 4.6.1.5.a, 4.6.1.5.b, 4.6.1.5.d, 4.6.1.5.e |
@@ -191,8 +183,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u08-19 Plant hormones | 2 | 2 | 4.5.4.2.a, 4.5.4.2.b |
 | u08-21 Gibberellins | 2 | 1 | 4.5.4.1.b, 4.5.4.2.e |
 | u08-24 Ethylene | 2 | 2 | 4.5.4.1.c, 4.5.4.2.d |
-| u09-21 Antibiotics | 2 | 0 | 4.3.1.8.d, 4.3.1.9.e |
-| u10-20 Vaccination | 2 | 0 | 4.3.1.7.a, 4.3.1.7.c |
 | u11-02 Organisms and populations | 2 | 0 | 4.7.2.1.c, 4.7.2.1.RP9 |
 | u11-11 Nutrient cycles | 2 | 0 | 4.7.2.2.a, 4.7.2.2.b |
 | u11-14 Water cycle | 2 | 0 | 4.7.2.2.c, 4.7.2.2.d |
@@ -200,7 +190,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 
-278 of 430 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+286 of 434 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -348,26 +338,26 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.3.1.4.a | Fungal diseases | content | 31 | Provisionally mapped — awaiting verification | none | u15-39 |
 | 4.3.1.5.a | Protist diseases | content | 32 | Provisionally mapped — awaiting verification | strong | u15-39 |
 | 4.3.1.5.b | Protist diseases | content | 32 | Provisionally mapped — awaiting verification | moderate | u15-39 |
-| 4.3.1.6.a | Human defence systems | skill | 32 | Awaiting verification | moderate | u07-30 |
-| 4.3.1.6.b | Human defence systems | skill | 32 | Awaiting verification | strong | u07-30, u10-01, u07-11 |
-| 4.3.1.6.c | Human defence systems | content | 32 | Awaiting verification | strong | u07-30 |
-| 4.3.1.6.d | Human defence systems | content | 32 | Awaiting verification | moderate | u07-30, u10-06 |
-| 4.3.1.7.a | Vaccination | skill | 32 | Awaiting verification | moderate | u10-20 |
-| 4.3.1.7.b | Vaccination | content | 32 | Awaiting verification | likely gap | none (nearest u10-20) |
-| 4.3.1.7.c | Vaccination | content | 32 | Awaiting verification | moderate | u10-20 |
-| 4.3.1.8.a | Antibiotics and painkillers | skill | 33 | Awaiting verification | moderate | u09-17 |
-| 4.3.1.8.b | Antibiotics and painkillers | content | 33 | Awaiting verification | moderate | u09-17 |
-| 4.3.1.8.c | Antibiotics and painkillers | content | 33 | Awaiting verification | moderate | u09-17 |
-| 4.3.1.8.d | Antibiotics and painkillers | content | 33 | Awaiting verification | moderate | u09-17, u09-21 |
-| 4.3.1.8.e | Antibiotics and painkillers | content | 33 | Awaiting verification | moderate | u09-17 |
-| 4.3.1.8.f | Antibiotics and painkillers | content | 33 | Awaiting verification | likely gap | none (nearest u09-17) |
-| 4.3.1.9.a | Discovery and development of drugs | skill | 33 | Awaiting verification | moderate | u13-23 |
-| 4.3.1.9.b | Discovery and development of drugs | content | 33 | Awaiting verification | likely gap | none (nearest u09-01) |
-| 4.3.1.9.c | Discovery and development of drugs | content | 33 | Awaiting verification | likely gap | none (nearest u13-23) |
-| 4.3.1.9.d | Discovery and development of drugs | content | 33 | Awaiting verification | likely gap | none (nearest u13-23) |
-| 4.3.1.9.e | Discovery and development of drugs | content | 33 | Awaiting verification | moderate | u09-21 |
-| 4.3.1.9.f | Discovery and development of drugs | content | 33 | Awaiting verification | moderate | u05-22, u02-30 |
-| 4.3.1.9.g | Discovery and development of drugs | content | 33 | Awaiting verification | likely gap | none (nearest u13-23) |
+| 4.3.1.6.a | Human defence systems | skill | 32 | Provisionally mapped — awaiting verification | moderate | u15-40 |
+| 4.3.1.6.b | Human defence systems | skill | 32 | Provisionally mapped — awaiting verification | strong | u15-40 |
+| 4.3.1.6.c | Human defence systems | content | 32 | Provisionally mapped — awaiting verification | strong | u15-40 |
+| 4.3.1.6.d | Human defence systems | content | 32 | Provisionally mapped — awaiting verification | moderate | u15-40 |
+| 4.3.1.7.a | Vaccination | skill | 32 | Provisionally mapped — awaiting verification | moderate | u15-41 |
+| 4.3.1.7.b | Vaccination | content | 32 | Provisionally mapped — awaiting verification | none | u15-41 |
+| 4.3.1.7.c | Vaccination | content | 32 | Provisionally mapped — awaiting verification | moderate | u15-41 |
+| 4.3.1.8.a | Antibiotics and painkillers | skill | 33 | Provisionally mapped — awaiting verification | moderate | u15-42 |
+| 4.3.1.8.b | Antibiotics and painkillers | content | 33 | Provisionally mapped — awaiting verification | moderate | u15-42 |
+| 4.3.1.8.c | Antibiotics and painkillers | content | 33 | Provisionally mapped — awaiting verification | moderate | u15-42 |
+| 4.3.1.8.d | Antibiotics and painkillers | content | 33 | Provisionally mapped — awaiting verification | moderate | u15-42 |
+| 4.3.1.8.e | Antibiotics and painkillers | content | 33 | Provisionally mapped — awaiting verification | moderate | u15-42 |
+| 4.3.1.8.f | Antibiotics and painkillers | content | 33 | Provisionally mapped — awaiting verification | none | u15-42 |
+| 4.3.1.9.a | Discovery and development of drugs | skill | 33 | Provisionally mapped — awaiting verification | moderate | u15-43 |
+| 4.3.1.9.b | Discovery and development of drugs | content | 33 | Provisionally mapped — awaiting verification | none | u15-43 |
+| 4.3.1.9.c | Discovery and development of drugs | content | 33 | Provisionally mapped — awaiting verification | none | u15-43 |
+| 4.3.1.9.d | Discovery and development of drugs | content | 33 | Provisionally mapped — awaiting verification | none | u15-43 |
+| 4.3.1.9.e | Discovery and development of drugs | content | 33 | Provisionally mapped — awaiting verification | moderate | u15-43 |
+| 4.3.1.9.f | Discovery and development of drugs | content | 33 | Provisionally mapped — awaiting verification | moderate | u15-43 |
+| 4.3.1.9.g | Discovery and development of drugs | content | 33 | Provisionally mapped — awaiting verification | none | u15-43 |
 | 4.3.2.1.a | Producing monoclonal antibodies | skill; HT, bio only | 34 | Awaiting verification | strong | u12-21, u12-16 |
 | 4.3.2.1.b | Producing monoclonal antibodies | content; HT, bio only | 34 | Awaiting verification | moderate | u12-16, u10-12, u07-30 |
 | 4.3.2.1.c | Producing monoclonal antibodies | content; HT, bio only | 34 | Awaiting verification | moderate | u12-16 |

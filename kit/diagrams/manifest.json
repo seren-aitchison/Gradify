@@ -84773,5 +84773,475 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "bio-gcse-antibody-response": {
+  "title": "Antibodies after a vaccine and a later infection",
+  "caption": "After a vaccine, antibody levels rise slowly and stay fairly low. When the real pathogen enters later, antibodies are made much faster and in far greater amounts, so the pathogen is destroyed before it can make you ill. The numbers are illustrative.",
+  "alt": "A graph of antibody level against time in days. After a vaccination at day 30, a small slow rise. After the real pathogen enters at day 70, a fast, much larger rise.",
+  "description": [
+   "Vaccine given at day 30: the antibody level rises slowly over about two weeks and stays low.",
+   "The real pathogen enters at day 70: the antibody level rises within days to a much higher level.",
+   "The second response is faster and bigger, so the pathogen is destroyed before you become ill.",
+   "The values are illustrative, to show the shape."
+  ],
+  "course": "biology",
+  "lesson": "Vaccination",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Vaccination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "after the vaccine the antibody level stays low",
+    "ok": true,
+    "detail": "15/(1+exp(-(x-37)/2))+100/(1+exp(-(x-73)/1.2)) at 45 = 14.73; expected 10–20"
+   },
+   {
+    "name": "after the real pathogen the level rises much higher",
+    "ok": true,
+    "detail": "15/(1+exp(-(x-37)/2))+100/(1+exp(-(x-73)/1.2)) at 80 = 114.71; expected 100–125"
+   },
+   {
+    "name": "the second response rises steeply within days",
+    "ok": true,
+    "detail": "gradient 20.8333"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-body-barriers": {
+  "title": "The body's first lines of defence",
+  "caption": "Before the immune system acts, non-specific defences stop many pathogens getting in: the skin, the nose, the trachea and bronchi, and the stomach.",
+  "alt": "A box labelled non-specific defences linked to four boxes: skin (a continuous barrier); nose (mucus traps pathogens); trachea and bronchi (mucus traps pathogens, cilia move it away); stomach (acid stops pathogens growing).",
+  "description": [
+   "These defences work against any pathogen, so they are called non-specific.",
+   "Skin: a continuous physical barrier that pathogens can't easily cross.",
+   "Nose: mucus traps pathogens, and cilia push it out.",
+   "Trachea and bronchi: mucus traps pathogens, and cilia move the mucus up to the throat.",
+   "Stomach: its acid stops most swallowed pathogens from growing."
+  ],
+  "course": "biology",
+  "lesson": "Human defence systems",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Human defence systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-double-blind": {
+  "title": "A double blind trial",
+  "caption": "Patients are split into two groups at random: one gets the drug and the other a placebo. In a double blind trial, neither the patients nor the doctors know who is getting which, so their expectations can't affect the results.",
+  "alt": "A box labelled patients split at random linked to two boxes: drug group (given the new drug); placebo group (given a dummy with no drug). Neither patients nor doctors know who is in which group.",
+  "description": [
+   "One group is given the new drug.",
+   "The other group is given a placebo, which looks the same but contains no drug."
+  ],
+  "course": "biology",
+  "lesson": "Discovering and testing new drugs",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Discovering and testing new drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-drug-sources": {
+  "title": "Drugs that came from living things",
+  "caption": "Many drugs were first extracted from plants and microorganisms: digitalis from foxgloves, aspirin from willow, and penicillin from Penicillium mould, discovered by Alexander Fleming.",
+  "alt": "A box labelled drugs from nature linked to three boxes: digitalis, a heart drug, from foxgloves; aspirin, a painkiller, from willow; penicillin, an antibiotic, from Penicillium mould.",
+  "description": [
+   "Digitalis, a heart drug, originally came from foxgloves.",
+   "Aspirin, a painkiller, originally came from willow.",
+   "Penicillin, an antibiotic, was discovered by Alexander Fleming from Penicillium mould."
+  ],
+  "course": "biology",
+  "lesson": "Discovering and testing new drugs",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Discovering and testing new drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-drug-testing": {
+  "title": "Testing a new drug",
+  "caption": "A new drug is first tested in the laboratory on cells, tissues and live animals. If it passes, clinical trials begin on healthy volunteers at very low doses, then on patients to find the best dose. Only then can it be approved.",
+  "alt": "Six boxes in order: drug discovered or made; preclinical tests on cells and tissues; preclinical tests on live animals; clinical trial with healthy volunteers at very low doses; clinical trials with patients to find the optimum dose; approved for use.",
+  "description": [
+   "A possible new drug is made by chemists, or extracted from a plant or microorganism.",
+   "Preclinical testing: the drug is tested on cells and tissues in a laboratory.",
+   "Preclinical testing continues on live animals.",
+   "Clinical trials begin: healthy volunteers are given very low doses to check it is safe.",
+   "If it is safe, further trials on patients find the optimum dose and whether it works.",
+   "If it is safe and effective, the drug can be approved for use."
+  ],
+  "course": "biology",
+  "lesson": "Discovering and testing new drugs",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Discovering and testing new drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-herd-immunity": {
+  "title": "Why vaccinating most people protects everyone",
+  "caption": "When a large proportion of a population is immune, a pathogen meets few people it can infect, so it can't spread far. This protects people who can't be vaccinated too.",
+  "alt": "A box labelled most people vaccinated linked to three boxes: few people can catch the pathogen; it can't spread far; people who aren't vaccinated are protected too.",
+  "description": [
+   "The pathogen meets few people it can infect.",
+   "Each case passes the pathogen on to few others, so it can't spread far.",
+   "People who aren't vaccinated are less likely to meet the pathogen, so they are protected too."
+  ],
+  "course": "biology",
+  "lesson": "Vaccination",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Vaccination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-medicines": {
+  "title": "What different medicines do",
+  "caption": "Antibiotics kill bacteria inside the body, but have no effect on viruses. Painkillers and other medicines ease symptoms but don't kill pathogens. Drugs that kill viruses are hard to make without harming the body's cells.",
+  "alt": "A box labelled medicines linked to three boxes: antibiotics (kill bacteria in the body; no effect on viruses); painkillers (treat symptoms; don't kill pathogens); antiviral drugs (hard to develop without harming cells).",
+  "description": [
+   "Antibiotics, such as penicillin, kill bacteria inside the body. They can't kill viruses.",
+   "Painkillers and other medicines treat symptoms but don't kill pathogens.",
+   "Drugs that kill viruses are hard to develop, because viruses live inside the body's own cells."
+  ],
+  "course": "biology",
+  "lesson": "Antibiotics and painkillers",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antibiotics and painkillers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-phagocytosis": {
+  "title": "Phagocytosis",
+  "caption": "A phagocyte, a type of white blood cell, moves towards a pathogen, surrounds and engulfs it, and digests it with enzymes.",
+  "alt": "Four boxes in a line: a phagocyte finds a pathogen; it surrounds and engulfs it; enzymes digest it; the pathogen is destroyed.",
+  "description": [
+   "A phagocyte, a type of white blood cell, moves towards a pathogen.",
+   "It surrounds the pathogen and takes it into the cell.",
+   "Enzymes inside the phagocyte digest the pathogen.",
+   "The pathogen is destroyed."
+  ],
+  "course": "biology",
+  "lesson": "Human defence systems",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Human defence systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-resistance": {
+  "title": "How antibiotic resistance spreads",
+  "caption": "Bacteria vary. An antibiotic kills most of them, but any that happen to be resistant survive and reproduce. Their offspring are resistant too, so a resistant strain builds up and can spread.",
+  "alt": "Four boxes in a line: bacteria vary and a few are resistant; the antibiotic kills the rest; resistant bacteria survive and reproduce; a resistant strain spreads.",
+  "description": [
+   "In a population of bacteria, a few happen to be resistant to an antibiotic.",
+   "The antibiotic kills the bacteria that aren't resistant.",
+   "The resistant bacteria survive and reproduce, passing on resistance.",
+   "A resistant strain builds up and spreads, and the antibiotic no longer works against it."
+  ],
+  "course": "biology",
+  "lesson": "Antibiotics and painkillers",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antibiotics and painkillers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-vaccination-steps": {
+  "title": "How a vaccine protects you",
+  "caption": "A vaccine contains a small amount of a dead or inactive pathogen. White blood cells respond by making antibodies, and the body is left able to respond quickly. If the real pathogen gets in later, the right antibodies are made fast enough to stop you becoming ill.",
+  "alt": "Five boxes in a line: vaccine with dead or inactive pathogen; white blood cells make antibodies; the body can now respond quickly; the real pathogen enters; antibodies are made fast and you don't become ill.",
+  "description": [
+   "A small amount of a dead or inactive form of the pathogen is put into the body.",
+   "White blood cells respond to its antigens by making antibodies.",
+   "The body is now able to respond quickly to that pathogen.",
+   "Later, the real pathogen enters the body.",
+   "White blood cells quickly make the right antibodies, destroying the pathogen before you become ill."
+  ],
+  "course": "biology",
+  "lesson": "Vaccination",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Vaccination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-white-cell-defences": {
+  "title": "Three ways white blood cells fight pathogens",
+  "caption": "White blood cells destroy pathogens by phagocytosis, make antibodies that target a particular pathogen, and make antitoxins that neutralise the toxins bacteria release.",
+  "alt": "A box labelled white blood cells linked to three boxes: phagocytosis (engulf and digest pathogens); antibodies (made by lymphocytes, specific to one pathogen); antitoxins (neutralise toxins).",
+  "description": [
+   "Phagocytosis: some white blood cells engulf and digest pathogens.",
+   "Antibody production: lymphocytes make antibodies that fit the antigens on one particular pathogen.",
+   "Antitoxin production: antitoxins neutralise the toxins that bacteria release."
+  ],
+  "course": "biology",
+  "lesson": "Human defence systems",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Human defence systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

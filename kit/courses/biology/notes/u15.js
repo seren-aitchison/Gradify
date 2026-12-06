@@ -3136,4 +3136,295 @@ SUM: Malaria brings bouts of fever that keep returning, and it can kill.
 SUM: Malaria is controlled by stopping mosquitoes breeding and using mosquito nets to avoid bites.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.3.1.4 "Fungal diseases" and 4.3.1.5 "Protist diseases" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Microbiology, section 25.4 "Parasitic Infections of the Circulatory and Lymphatic Systems": malaria is transmitted by Anopheles mosquitoes, causes cycles of fever and chills and can be fatal; insecticide-treated bed nets limit its spread | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/25-4-parasitic-infections-of-the-circulatory-and-lymphatic-systems
+
+## Human defence systems
+TIER: AI-checked
+S: Your body meets millions of microorganisms every day, yet you are rarely ill. This lesson covers the two lines of defence that keep most pathogens out or destroy them: the barriers that stop pathogens getting in, and the immune system, whose white blood cells attack pathogens that do get inside.
+LV: GCSE · Foundation and Higher
+O: Describe how the skin, nose, trachea and bronchi, and stomach stop pathogens entering the body
+O: Explain how the immune system protects the body from disease
+O: Describe how white blood cells destroy pathogens by phagocytosis and by producing antibodies and antitoxins
+REQ: aqa-gcse-biology:4.3.1.6.a @1
+REQ: aqa-gcse-biology:4.3.1.6.b @2,3
+REQ: aqa-gcse-biology:4.3.1.6.c @2
+REQ: aqa-gcse-biology:4.3.1.6.d @3
+PRE: Blood
+PRE: Communicable diseases
+H: Barriers to pathogens @1
+HOOK: Every breath you take carries dust, and some of that dust carries bacteria and viruses. So why don't you catch a disease every time you breathe in?
+P: The body's first line of defence is a set of **non-specific** barriers: they work against any pathogen, not just one kind. They stop pathogens getting into the body in the first place.
+D: bio-gcse-body-barriers
+- **Skin**: a tough, continuous **barrier** covering the body. Pathogens can't easily cross it unless it is cut or broken.
+- **Nose**: sticky **mucus** inside the nose traps pathogens in the air you breathe in.
+- **Trachea and bronchi**: these airways are lined with cells that make **mucus**, which traps pathogens, and cells with **cilia**, tiny hairs that beat to sweep the mucus up and away from the lungs. It is then swallowed or coughed out.
+- **Stomach**: the stomach makes **hydrochloric acid**. The acid stops most swallowed pathogens from growing.
+!: "Cilia kill pathogens." Cilia don't kill anything. They move the mucus, with its trapped pathogens, up and out of the airways.
+!: "These barriers only work against one particular pathogen." They are non-specific: they stop pathogens of every kind.
+M1@1: How do the trachea and bronchi stop pathogens reaching the lungs? | Mucus traps pathogens and cilia sweep it away | Acid in the airways stops pathogens growing | The airways make antibodies that coat the pathogens | A thick layer of dead skin cells blocks the pathogens | Cells lining the airways make mucus that traps pathogens, and cilia beat to move the mucus up and away from the lungs.
+MS2@1: Which of these are non-specific defences of the body? | Skin ; Mucus in the nose ; Acid in the stomach | Antibiotics ; Painkillers ; Vaccines | Skin, mucus and stomach acid are the body's own barriers. Antibiotics, painkillers and vaccines are medicines.
+K: Non-specific barriers: **skin** (a barrier), **nose** (mucus traps pathogens), **trachea and bronchi** (mucus traps, **cilia** sweep it away), **stomach** (**acid** stops pathogens growing).
+H: The immune system @2
+P: Some pathogens still get past the barriers, for example through a cut. Once a pathogen is inside the body, the **immune system** works to **destroy** it.
+P: The immune system is made up of **white blood cells**, which you met in the Blood lesson. They travel in the blood and can leave it to reach infected tissues.
+D: bio-gcse-white-blood-cells
+P: When white blood cells destroy pathogens quickly, you may not feel ill at all. If the pathogen reproduces faster than the white blood cells can destroy it, its numbers build up enough to make you feel ill, until the immune system catches up.
+!: "The immune system stops pathogens getting into the body." That is the job of the barriers. The immune system destroys pathogens that have already got in.
+M2@2: What is the role of the immune system? | To destroy pathogens that have entered the body | To stop pathogens getting through the skin | To make acid that kills swallowed pathogens | To sweep pathogens out of the airways | The barriers keep pathogens out. Once a pathogen is inside the body, the immune system's white blood cells try to destroy it.
+K: If a pathogen gets into the body, the **immune system**, made of **white blood cells**, tries to **destroy** it.
+H: How white blood cells fight pathogens @3
+P: White blood cells fight pathogens in three ways:
+D: bio-gcse-white-cell-defences
+- **Phagocytosis**: some white blood cells, called **phagocytes**, engulf pathogens. The pathogen is surrounded, taken inside the cell, then **digested** by enzymes.
+- **Producing antibodies**: some white blood cells make **antibodies**, proteins that stick to a particular pathogen. Each antibody is **specific**: it only fits one kind of pathogen. Antibodies help to destroy the pathogen, for example by clumping pathogens together so phagocytes can engulf them.
+- **Producing antitoxins**: some white blood cells make **antitoxins**, which stick to the **toxins** released by bacteria and **neutralise** them, so they can't damage tissues.
+D: bio-gcse-phagocytosis
+!: "Antibodies are cells." Antibodies are proteins made by white blood cells. They are not cells themselves.
+!: "One antibody works against every pathogen." Antibodies are specific: each type fits only one kind of pathogen, so the body has to make new antibodies for each new pathogen it meets.
+ALT: analogy | An antibody is like a key cut for one lock. It fits one kind of pathogen exactly and won't fit any other.
+M3@3: What is an antitoxin? | A substance that neutralises toxins made by bacteria | A white blood cell that engulfs pathogens | A medicine that kills bacteria in the body | A chemical in the stomach that kills pathogens | White blood cells make antitoxins, which stick to bacterial toxins and neutralise them so they can't damage tissues.
+SA1@3: Describe how a phagocyte destroys a pathogen. | The phagocyte engulfs the pathogen, taking it inside the cell, and then digests it using enzymes. | Engulfs the pathogen ; Digests it (using enzymes)
+K: White blood cells: **phagocytosis** (engulf and **digest** pathogens), **antibodies** (**specific** proteins that help destroy pathogens), **antitoxins** (neutralise **toxins**).
+EXAM4#biology-u15-40-e1@1: Describe how the body stops pathogens entering through the nose, trachea and bronchi. | 3 | Mucus in the nose traps pathogens. The trachea and bronchi are also lined with mucus, which traps pathogens. Cilia beat to sweep the mucus up and away from the lungs. | Mucus in the nose traps pathogens ; Mucus in the trachea and bronchi traps pathogens ; Cilia sweep the mucus away from the lungs | Saying cilia kill pathogens ; Saying the airways make acid |  | Describe means give the facts. One mark for the nose, and two for how the airways trap pathogens and remove them.
+EXAM3#biology-u15-40-e2@3: Describe three ways white blood cells defend the body against pathogens. | 3 | Some white blood cells engulf and digest pathogens: this is phagocytosis. Some make antibodies, which help to destroy pathogens. Some make antitoxins, which neutralise the toxins made by bacteria. | Phagocytosis: engulf and digest pathogens ; Make antibodies that help destroy pathogens ; Make antitoxins that neutralise toxins | Saying white blood cells make antibiotics ; Saying antibodies are cells |  | Describe means give the facts. One mark for each way.
+EXAM2#biology-u15-40-e3@2: Explain why a person who has been infected by a pathogen may not feel ill. | 2 | The white blood cells of the immune system destroy the pathogen quickly. This happens before the pathogen's numbers build up enough to make the person feel ill. | White blood cells destroy the pathogen quickly ; → Before its numbers build up enough to make the person feel ill | Saying the skin destroys the pathogen inside the body ; Not mentioning white blood cells |  | Explain means give the reason. One mark for what the immune system does, one for linking speed to not feeling ill.
+EV: established | The skin is a continuous physical barrier; mucus traps pathogens in the nose and airways and cilia move it out; stomach acid inhibits the growth of swallowed pathogens; phagocytes engulf and digest pathogens.
+EV: established | White blood cells produce antibodies, which are specific to one kind of pathogen, and antitoxins, which neutralise bacterial toxins.
+T: Non-specific defence | A defence that works against all pathogens, such as the skin
+T: Cilia | Tiny hairs on cells lining the airways that beat to move mucus
+T: Immune system | The body's system of white blood cells that destroys pathogens
+T: Phagocytosis | Engulfing and digesting a pathogen
+T: Antibody | A protein made by white blood cells that is specific to one kind of pathogen
+T: Antitoxin | A substance made by white blood cells that neutralises a toxin
+Q: How does the skin protect the body? | It is a barrier that pathogens can't easily cross.
+Q: What traps pathogens in the nose? | Mucus.
+Q: What do cilia do? | Sweep mucus, with trapped pathogens, away from the lungs.
+Q: How does the stomach defend the body? | Its acid stops most swallowed pathogens growing.
+Q: What does the immune system do? | Tries to destroy pathogens that enter the body.
+Q: What is phagocytosis? | White blood cells engulfing and digesting pathogens.
+Q: What are antibodies? | Proteins made by white blood cells, specific to one kind of pathogen.
+Q: What do antitoxins do? | Neutralise toxins made by bacteria.
+SUM: The skin, nose, trachea and bronchi, and stomach are non-specific barriers that stop pathogens getting in.
+SUM: Mucus traps pathogens and cilia sweep it away; stomach acid stops swallowed pathogens growing.
+SUM: If a pathogen gets inside, the immune system tries to destroy it.
+SUM: White blood cells engulf and digest pathogens (phagocytosis), and make antibodies and antitoxins.
+SUM: Antibodies are specific to one kind of pathogen; antitoxins neutralise bacterial toxins.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.6 "Human defence systems" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 42.1 "Innate Immune Response": the skin is a continuous barrier; mucus and cilia remove pathogens from the airways; low stomach pH inhibits pathogen growth; phagocytes engulf and digest pathogens | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response
+SRC: OpenStax, Microbiology, section 18.1 "Overview of Specific Adaptive Immunity": antibodies are specific to one antigen, and can neutralise toxins | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/18-1-overview-of-specific-adaptive-immunity
+
+## Vaccination
+TIER: AI-checked
+S: A vaccine trains your immune system before you ever meet the real disease. This lesson explains what a vaccine contains, why a vaccinated person's white blood cells respond so much faster when the real pathogen arrives, and why vaccinating most of a population protects even the people who aren't vaccinated.
+LV: GCSE · Foundation and Higher
+O: Describe what a vaccine contains and how it makes white blood cells produce antibodies
+O: Explain how vaccination prevents a person becoming ill when the pathogen enters the body again
+O: Explain how vaccinating a large part of a population reduces the spread of a pathogen
+REQ: aqa-gcse-biology:4.3.1.7.b @1,2
+REQ: aqa-gcse-biology:4.3.1.7.a @2,3
+REQ: aqa-gcse-biology:4.3.1.7.c @1
+PRE: Human defence systems
+H: What a vaccine does @1
+HOOK: The first time you catch a new disease you may be ill for a week. Vaccinated people can meet the same pathogen and never feel ill at all. What has the vaccine changed?
+P: As the Human defence systems lesson showed, white blood cells make **antibodies** that are **specific**: each kind fits only one pathogen. The first time the body meets a new pathogen, it takes time to make the right antibodies, and meanwhile the pathogen reproduces and makes you ill.
+P: A **vaccine** gives the body a head start. It contains a small amount of a pathogen that is **dead** or **inactive**, so it can't cause the disease.
+D: bio-gcse-vaccination-steps
+- The vaccine is injected, or sometimes swallowed or sprayed into the nose.
+- White blood cells detect the dead or inactive pathogen and are **stimulated** to make **antibodies** against it.
+- Afterwards, the body keeps white blood cells that can quickly make the same antibodies again. The person is now **immune**.
+P: You don't need to know the details of vaccination schedules, or the side effects associated with particular vaccines.
+!: "A vaccine contains antibodies." A vaccine contains a dead or inactive pathogen. The person's own white blood cells make the antibodies.
+!: "A vaccine gives you the disease in a mild form." The pathogen in a vaccine is dead or inactive, so it can't reproduce and cause the disease.
+M1@1: What does a vaccine contain? | A dead or inactive form of a pathogen | Antibodies made by another person | An antibiotic that kills the pathogen | Live pathogens that cause a mild illness | A vaccine contains a small amount of a dead or inactive pathogen. It stimulates the white blood cells to make antibodies but can't cause the disease.
+K: A **vaccine** contains a **dead** or **inactive** pathogen; it stimulates **white blood cells** to make **antibodies** against it.
+H: Why vaccinated people don't become ill @2
+P: If the real, live pathogen later enters a vaccinated person's body, their white blood cells **respond quickly**. They make the right antibodies much faster, and in much greater numbers, than the first time.
+D: bio-gcse-antibody-response
+P: The antibodies help to destroy the pathogen before it can reproduce enough to cause illness. So the vaccinated person doesn't become ill: the infection is **prevented**.
+!: "The vaccine kills the pathogen when it arrives." The vaccine was used up long ago. It is the person's white blood cells, ready to make the right antibodies quickly, that destroy the pathogen.
+M2@2: Why does a vaccinated person not become ill when the live pathogen enters their body? | Their white blood cells quickly make the right antibodies | The vaccine kills the pathogen as soon as it enters | The vaccine stops the pathogen getting through the skin | Their stomach acid destroys all of the pathogen | After vaccination, white blood cells can quickly make the right antibodies, which destroy the pathogen before it causes illness.
+SA1@2: Describe how the antibody response to the real pathogen differs in a vaccinated person. | In a vaccinated person, the right antibodies are made faster, and more antibodies are made, so the pathogen is destroyed before it causes illness. | Antibodies made faster ; More antibodies made ; Pathogen destroyed before it causes illness
+K: When the pathogen enters again, white blood cells **quickly** make **more** of the right **antibodies**, destroying it **before it causes illness**.
+H: Protecting a population @3
+P: Vaccination also reduces the **spread** of a pathogen through a population.
+D: bio-gcse-herd-immunity
+- A vaccinated person doesn't become ill, and doesn't pass the pathogen on.
+- When most people in a population, a **large proportion** of it, are vaccinated, the pathogen meets few people it can infect, so it can't spread far.
+- This protects the people who **can't be vaccinated**, such as babies too young for a vaccine or people who are very ill. This is called **herd immunity**.
+!: "If I'm healthy, my vaccination only protects me." By not catching and passing on the pathogen, you also help protect people who can't be vaccinated.
+M3@3: Why does vaccinating most of a population protect people who aren't vaccinated? | The pathogen has few people to spread through | Vaccinated people pass antibodies on to others | The vaccine spreads from person to person | Unvaccinated people's skin becomes a better barrier | Vaccinated people don't catch or pass on the pathogen, so it has few people to infect and can't spread to the unvaccinated.
+SA2@3: Explain why it is important to vaccinate a large proportion of a population. | Vaccinated people don't catch or pass on the pathogen, so it can't spread far. This protects people who can't be vaccinated, such as young babies (herd immunity). | Vaccinated people don't pass the pathogen on ; Protects people who can't be vaccinated (herd immunity)
+K: Vaccinating a **large proportion** of a population stops a pathogen spreading, protecting those who **can't be vaccinated** (**herd immunity**).
+EXAM4#biology-u15-41-e1@2: Explain how vaccination prevents a person becoming ill with a disease. | 4 | The vaccine contains a dead or inactive form of the pathogen. This stimulates white blood cells to make antibodies against it. If the live pathogen gets into the body later, white blood cells respond quickly, making the right antibodies. The pathogen is destroyed before it can cause illness. | Vaccine contains a dead or inactive pathogen ; White blood cells make antibodies ; → If the pathogen enters again, white blood cells respond quickly ; → Pathogen destroyed before it causes illness | Saying the vaccine contains antibodies ; Saying the vaccine kills the pathogen |  | Explain means give the reasons, in order. One mark for what the vaccine contains, one for the first response, and two for the fast second response and its effect.
+EXAM2#biology-u15-41-e2@3: Suggest why only a few pupils became ill when a disease broke out in a school where most pupils were vaccinated against it. | 2 | The vaccinated pupils were immune, so they didn't become ill or pass the pathogen on. The pathogen had few people it could spread to, so only a few unvaccinated pupils caught it. | Vaccinated pupils are immune (don't catch it or pass it on) ; → Pathogen has few people to spread to | Saying the vaccinated pupils had the pathogen killed by the vaccine ; Not linking vaccination to spread |  | Suggest means apply what you know. One mark for the vaccinated pupils, one for the effect on spread.
+EXAM2#biology-u15-41-e3@1: Explain why the pathogen in a vaccine does not make the person ill. | 2 | The pathogen in the vaccine is dead or inactive. So it can't reproduce in the body and cause the disease. | The pathogen is dead or inactive ; → So it can't reproduce and cause disease | Saying the vaccine contains antibodies ; Saying the person is already immune |  | Explain means give the reason. One mark for the state of the pathogen, one for what that means.
+EV: established | Vaccines contain weakened or inactivated pathogens that stimulate an antibody response; on later exposure the response is faster and stronger, so infection is prevented; vaccinating most of a population gives herd immunity.
+T: Vaccine | A preparation containing a dead or inactive pathogen, used to make a person immune
+T: Vaccination | Giving a vaccine to make a person immune to a pathogen
+T: Immune | Able to destroy a pathogen before it causes illness
+T: Inactive | Unable to reproduce or cause disease
+T: Herd immunity | Protection for unvaccinated people when most of a population is vaccinated
+Q: What does a vaccine contain? | A dead or inactive form of a pathogen.
+Q: What do white blood cells do in response to a vaccine? | Make antibodies against the pathogen.
+Q: Why can't the pathogen in a vaccine cause disease? | It is dead or inactive.
+Q: What happens when the live pathogen enters a vaccinated person? | White blood cells quickly make the right antibodies and destroy it.
+Q: Does a vaccine contain antibodies? | No: the person's own white blood cells make the antibodies.
+Q: How does vaccination reduce the spread of a pathogen? | Vaccinated people don't catch or pass it on.
+Q: What is herd immunity? | Protection for unvaccinated people when most of the population is vaccinated.
+Q: Who does herd immunity protect? | People who can't be vaccinated, such as young babies.
+SUM: A vaccine contains a dead or inactive pathogen, which can't cause disease.
+SUM: It stimulates white blood cells to make antibodies against that pathogen.
+SUM: If the live pathogen enters later, white blood cells quickly make the right antibodies, so the person doesn't become ill.
+SUM: Vaccinated people don't pass the pathogen on.
+SUM: Vaccinating a large proportion of a population protects those who can't be vaccinated (herd immunity).
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.7 "Vaccination" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Microbiology, section 18.5 "Vaccines": vaccines contain weakened or inactivated pathogens; vaccinating most of a population gives herd immunity | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/18-5-vaccines
+SRC: OpenStax, Microbiology, section 18.1 "Overview of Specific Adaptive Immunity": the secondary response is faster and stronger than the primary response | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/18-1-overview-of-specific-adaptive-immunity
+
+## Antibiotics and painkillers
+TIER: AI-checked
+S: When you are ill, a doctor might prescribe an antibiotic, or tell you to take a painkiller and rest. These medicines do very different jobs. This lesson explains what antibiotics do and why they don't work on colds, what painkillers can and can't do, why drugs against viruses are so hard to make, and why bacteria that resist antibiotics worry doctors.
+LV: GCSE · Foundation and Higher
+O: Explain how antibiotics treat bacterial diseases, and why the right antibiotic must be used for each bacterium
+O: Explain why antibiotics can't treat viral diseases, and why drugs against viruses are hard to develop
+O: Describe what painkillers and other medicines do, and why antibiotic resistance is a concern
+REQ: aqa-gcse-biology:4.3.1.8.a @1,2,3
+REQ: aqa-gcse-biology:4.3.1.8.b @1
+REQ: aqa-gcse-biology:4.3.1.8.c @3
+REQ: aqa-gcse-biology:4.3.1.8.d @2
+REQ: aqa-gcse-biology:4.3.1.8.e @3
+REQ: aqa-gcse-biology:4.3.1.8.f @2
+PRE: Human defence systems
+PRE: Bacterial diseases
+H: Antibiotics @1
+HOOK: Before the 1940s, a scratch from a rose thorn could lead to an infection that killed you. Today the same infection is usually cured in a week. What changed?
+P: **Antibiotics** are medicines that **kill bacteria** inside the body, curing **bacterial diseases**. **Penicillin** was the first antibiotic to be widely used.
+D: bio-gcse-medicines
+P: Antibiotics can kill bacteria without harming us because bacterial cells are different from human cells. For example, many antibiotics stop bacteria building their **cell walls**, and human cells don't have cell walls.
+P: Each antibiotic only works against certain bacteria. So doctors must use a **specific antibiotic** for the **specific bacterium** causing the disease, or the treatment may not work.
+D: bio-gcse-bacterial-cell
+P: Since antibiotics came into use, the number of **deaths** from bacterial diseases has fallen hugely.
+!: "Antibiotics boost your immune system." Antibiotics kill the bacteria themselves. Your white blood cells are a separate defence.
+M1@1: Why must a doctor choose the right antibiotic for a bacterial disease? | Each antibiotic only kills certain bacteria | Antibiotics only work in certain parts of the body | Some antibiotics only treat viral diseases | Each antibiotic only works on one person | Each antibiotic is effective against particular bacteria, so the antibiotic must match the bacterium causing the disease.
+K: **Antibiotics**, such as **penicillin**, **kill bacteria** inside the body. The right antibiotic must be matched to the **specific bacterium**. They have greatly cut **deaths** from bacterial disease.
+H: Why antibiotics don't work on viruses @2
+P: Antibiotics **can't kill viruses**. Viruses aren't cells: they have no cell wall and no machinery of their own for an antibiotic to attack. That's why a doctor won't give you antibiotics for a cold or flu.
+P: Making drugs that **kill viruses** is hard. A virus reproduces **inside your cells**, using the cell's own machinery. So a drug that stops the virus can easily **damage the body's own cells and tissues** too.
+!: "Antibiotics will help me get over a cold faster." Colds are caused by viruses, which antibiotics can't kill. Taking antibiotics you don't need also helps resistant bacteria to spread.
+M2@2: Why is it hard to develop drugs that kill viruses? | Viruses reproduce inside the body's own cells | Viruses are too large for drugs to reach | Viruses have thick cell walls that drugs can't cross | Viruses only live outside the body, in the air | Viruses use the machinery inside our cells to reproduce, so a drug that stops them can easily damage our own cells and tissues.
+SA1@2: Explain why antibiotics are not given for a cold. | Colds are caused by viruses. Antibiotics only kill bacteria, so they can't kill the virus. | Colds are caused by viruses ; Antibiotics can't kill viruses (only bacteria)
+K: Antibiotics **can't kill viruses**. Drugs that kill viruses are hard to make, because viruses live inside our cells, so the drug may **damage our tissues**.
+H: Painkillers and resistance @3
+P: **Painkillers**, such as aspirin and paracetamol, and many other medicines, such as cough mixtures, treat the **symptoms** of a disease. They make you feel better, but they **don't kill the pathogen**. Your immune system still has to destroy it.
+D: bio-gcse-resistance
+P: Bacteria vary, and a few may happen to be **resistant** to an antibiotic. When the antibiotic is used, the others die but the resistant bacteria survive and reproduce. Over time, a **resistant strain** spreads, and that antibiotic no longer cures the disease. Using antibiotics when they aren't needed makes this happen faster.
+P: The appearance of resistant strains is a serious worry, because some infections are becoming very hard to treat.
+!: "Painkillers cure the disease." Painkillers only ease the symptoms. They don't kill the pathogen.
+!: "People become resistant to antibiotics." It is the bacteria that become resistant, not the person taking the antibiotic.
+M3@3: What does a painkiller do? | It treats the symptoms but doesn't kill the pathogen | It kills the bacteria that cause the disease | It kills viruses without harming body cells | It makes the person immune to the disease | Painkillers relieve symptoms such as pain. They don't kill pathogens, so the immune system still has to destroy them.
+SA2@3: Explain why antibiotic-resistant bacteria are a concern. | Antibiotics no longer kill resistant bacteria, so the diseases they cause are hard to treat. | Antibiotics no longer kill resistant bacteria ; Diseases become hard to treat
+K: **Painkillers** treat **symptoms** but **don't kill pathogens**. **Resistant strains** of bacteria survive antibiotics and spread, making diseases hard to treat.
+EXAM2#biology-u15-42-e1@2: Explain why a doctor would not give antibiotics to a patient with flu. | 2 | Flu is caused by a virus. Antibiotics can't kill viruses, so they would not cure the flu. | Flu is caused by a virus ; → Antibiotics can't kill viruses | Saying flu is caused by bacteria ; Saying antibiotics make flu worse |  | Explain means give the reason. One mark for the type of pathogen, one for linking it to what antibiotics can do.
+EXAM2#biology-u15-42-e2@3: Compare how antibiotics and painkillers help a person with a bacterial disease. | 2 | Antibiotics kill the bacteria causing the disease, so they cure it. Painkillers only treat the symptoms: they don't kill the bacteria. | Antibiotics kill the bacteria ; Painkillers treat symptoms but don't kill the bacteria | Saying painkillers kill pathogens ; Describing only one of the medicines |  | Compare means say how they differ. One mark for each medicine.
+EXAM2#biology-u15-42-e3@2: Explain why it is difficult to develop drugs to kill viruses. | 2 | Viruses reproduce inside the body's own cells. So a drug that kills the virus is likely to damage the body's cells and tissues too. | Viruses reproduce inside the body's cells ; → So the drug may damage the body's tissues | Saying viruses have cell walls ; Saying viruses are too big |  | Explain means give the reason. One mark for where viruses live, one for the effect on the body.
+EV: established | Antibiotics kill bacteria, often by targeting structures human cells lack, such as the peptidoglycan cell wall; each acts on particular bacteria; they don't kill viruses, and antiviral drugs are hard to make because viruses use the host cell's machinery.
+EV: established | Antibiotic resistance arises because resistant bacteria survive and reproduce when antibiotics are used; overuse speeds this up; painkillers relieve symptoms without killing pathogens.
+T: Antibiotic | A medicine that kills bacteria inside the body
+T: Penicillin | The first widely used antibiotic
+T: Painkiller | A medicine that relieves pain but doesn't kill pathogens
+T: Symptom | A sign of disease that the person notices, such as pain or fever
+T: Resistant strain | A type of bacterium that an antibiotic no longer kills
+Q: What do antibiotics do? | Kill bacteria inside the body.
+Q: Name an antibiotic. | Penicillin.
+Q: Why must the right antibiotic be chosen? | Each antibiotic only kills certain bacteria.
+Q: Can antibiotics kill viruses? | No.
+Q: Why are drugs against viruses hard to make? | Viruses reproduce inside our cells, so the drugs may damage our tissues.
+Q: What do painkillers do? | Treat symptoms; they don't kill pathogens.
+Q: What is a resistant strain? | Bacteria that an antibiotic no longer kills.
+Q: What effect have antibiotics had on deaths from bacterial disease? | They have greatly reduced them.
+SUM: Antibiotics such as penicillin kill bacteria inside the body, curing bacterial diseases.
+SUM: Each antibiotic kills certain bacteria, so it must be matched to the bacterium causing the disease.
+SUM: Antibiotics can't kill viruses, and drugs against viruses are hard to make without damaging our tissues.
+SUM: Painkillers and many other medicines treat symptoms but don't kill pathogens.
+SUM: Antibiotics have greatly cut deaths, but resistant strains of bacteria are a serious concern.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.8 "Antibiotics and painkillers" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Microbiology, section 14.3 "Mechanisms of Antibacterial Drugs": antibiotics show selective toxicity, for example by blocking the peptidoglycan cell wall that human cells don't make | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs
+SRC: OpenStax, Microbiology, section 14.4 "Mechanisms of Other Antimicrobial Drugs": antiviral drugs are hard to develop because viruses use the host cell's machinery | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs
+SRC: OpenStax, Microbiology, section 14.5 "Drug Resistance": resistant bacteria survive and reproduce under antibiotic selective pressure, and overuse accelerates resistance | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-5-drug-resistance
+
+## Discovering and testing new drugs
+TIER: AI-checked
+S: It can take more than ten years to turn a promising chemical into a medicine you can buy. This lesson looks at where drugs come from, from foxgloves, willow trees and mould to the chemistry lab, and at the careful series of tests every new drug must pass to show it is safe and that it works.
+LV: GCSE · Foundation and Higher
+O: Describe how some drugs were first found in plants and microorganisms, and how most new drugs are made today
+O: Describe preclinical testing, and explain why new drugs are tested for toxicity, efficacy and dose
+O: Describe how clinical trials are carried out, including double blind trials with a placebo
+REQ: aqa-gcse-biology:4.3.1.9.a @2,3
+REQ: aqa-gcse-biology:4.3.1.9.b @1
+REQ: aqa-gcse-biology:4.3.1.9.c @1
+REQ: aqa-gcse-biology:4.3.1.9.d @2
+REQ: aqa-gcse-biology:4.3.1.9.e @2
+REQ: aqa-gcse-biology:4.3.1.9.f @2
+REQ: aqa-gcse-biology:4.3.1.9.g @3
+PRE: Antibiotics and painkillers
+H: Where drugs come from @1
+HOOK: One of the oldest heart medicines comes from a garden flower, and one of the most famous antibiotics was found growing on a dish someone had left out. How did living things give us so many of our drugs?
+P: In the past, most drugs were **extracted** from **plants** and **microorganisms**. Three you need to know:
+D: bio-gcse-drug-sources
+- **Digitalis**, a heart drug, originally came from **foxgloves**.
+- **Aspirin**, a painkiller, originally came from **willow**.
+- **Penicillin**, the antibiotic: **Alexander Fleming** discovered it in **Penicillium** mould.
+P: Today, most new drugs are **synthesised**, made by **chemists** working for drug companies (the **pharmaceutical industry**). Even so, a chemist's first idea for a drug may still be a chemical that was extracted from a plant.
+!: "Drugs from plants are natural, so they must be safe." Digitalis and aspirin both come from plants, but the wrong dose of either can be harmful. Every drug has to be tested.
+M1@1: Which drug originally came from foxgloves? | Digitalis | Aspirin | Penicillin | Paracetamol | Digitalis, a heart drug, came from foxgloves. Aspirin came from willow, and penicillin from Penicillium mould.
+MS2@1: Which of these statements about drugs are true? | Aspirin originally came from willow ; Penicillin was discovered by Fleming from a mould ; Most new drugs are made by chemists | Digitalis came from willow ; Penicillin came from foxgloves ; All drugs are still extracted from plants | Aspirin came from willow, penicillin from Penicillium mould (discovered by Fleming), and most new drugs are now synthesised by chemists.
+K: Drugs were first **extracted** from plants and microorganisms: **digitalis** (**foxgloves**), **aspirin** (**willow**), **penicillin** (**Penicillium**, found by **Fleming**). Most new drugs are now **synthesised** by **chemists**.
+H: Testing new drugs @2
+P: Before a new drug can be used, it has to be **tested** and **trialled** to show it is **safe** and that it **works**. Three things are tested:
+- **Toxicity**: is it harmful to the body?
+- **Efficacy**: does it work, for example does it cure the disease or ease the symptoms?
+- **Dose**: how much should be given?
+D: bio-gcse-drug-testing
+P: The first stage is **preclinical testing**, in a **laboratory**. The drug is tested on **cells** and **tissues**, then on **live animals**, to check for harmful effects before it is ever given to a person.
+!: "If a drug works on cells in the lab, it's ready for people." A whole body is far more complex than a dish of cells. That's why preclinical testing moves on to live animals, then clinical trials.
+M2@2: What does testing a new drug for efficacy mean? | Checking that the drug works | Checking that the drug isn't harmful | Finding the best dose to give | Finding how cheaply it can be made | Efficacy means how well the drug works. Toxicity is how harmful it is, and dose is how much to give.
+SA1@2: Describe what happens in preclinical testing. | The drug is tested in a laboratory on cells and tissues, and then on live animals. | Tested in a laboratory on cells and tissues ; Tested on live animals
+K: New drugs are tested for **toxicity**, **efficacy** and **dose**. **Preclinical testing**: in a **laboratory**, on **cells**, **tissues** and **live animals**.
+H: Clinical trials @3
+P: If the drug passes preclinical testing, **clinical trials** begin, on people. These involve **healthy volunteers** and then **patients** who have the disease.
+- At first, healthy volunteers are given **very low doses**, to check the drug is **safe** in humans.
+- If it is safe, more trials, on patients, find the **optimum dose**: the dose that works best with the fewest side effects.
+P: Some patients are given a **placebo** instead: a dummy pill or injection that looks the same but contains no drug. Comparing the two groups shows whether the drug itself has any effect.
+D: bio-gcse-double-blind
+P: In a **double blind trial**, patients are put into the drug group or the placebo group at random, and **neither the patients nor the doctors** know who is in which group. This stops anyone's expectations affecting the results.
+!: "A placebo is a weaker dose of the drug." A placebo contains no drug at all. It lets scientists see how much patients improve without the drug.
+!: "Double blind means the patients don't know what they are taking." That would be single blind. In a double blind trial, the doctors don't know either.
+M3@3: In a double blind trial, who knows which patients are getting the drug? | Neither the patients nor the doctors | Only the patients | Only the doctors | Both the patients and the doctors | In a double blind trial, neither the patients nor the doctors know who gets the drug and who gets the placebo, so expectations can't affect the results.
+SA2@3: Explain why clinical trials start with very low doses given to healthy volunteers. | Very low doses are given first to check the drug is safe in humans, so if it is harmful, little harm is done. | Very low doses first ; To check the drug is safe in humans
+K: **Clinical trials**: **healthy volunteers** get **very low doses** to check safety; then **patients**, to find the **optimum dose**. In **double blind** trials, some get a **placebo**, and neither patients nor doctors know who.
+EXAM4#biology-u15-43-e1@2: Describe the stages a new drug goes through before it can be used to treat patients. | 4 | First it is tested in a laboratory on cells and tissues, then on live animals: this is preclinical testing. Then, in clinical trials, healthy volunteers are given very low doses to check it is safe. Then it is tested on patients to find the optimum dose. | Tested on cells and tissues in a laboratory ; Tested on live animals ; Healthy volunteers given very low doses ; Patients tested to find the optimum dose | Putting the stages in the wrong order ; Saying animals are tested after people |  | Describe means give the stages in order. One mark for each stage.
+EXAM2#biology-u15-43-e2@3: Explain why some patients in a clinical trial are given a placebo. | 2 | A placebo contains no drug. Comparing patients given the placebo with patients given the drug shows whether the drug itself has an effect. | A placebo contains no drug ; → Comparing the two groups shows whether the drug has an effect | Saying a placebo is a weak dose of the drug ; Not saying what the comparison shows |  | Explain means give the reason. One mark for what a placebo is, one for why the comparison matters.
+EXAM2#biology-u15-43-e3@3: Explain why a trial is done double blind. | 2 | In a double blind trial, neither the patients nor the doctors know who is getting the drug. This stops their expectations affecting the results. | Neither the patients nor the doctors know who gets the drug ; → So expectations can't affect the results | Saying only the patients don't know ; Saying it makes the drug safer |  | Explain means give the reason. One mark for what double blind means, one for why it matters.
+EV: established | Digitalis comes from foxgloves, aspirin from willow, and penicillin was discovered by Alexander Fleming from Penicillium mould; most modern drugs are synthesised, though often starting from plant chemicals.
+EV: established | New drugs are tested preclinically on cells, tissues and animals, then in clinical trials on healthy volunteers at low doses and on patients to find the optimum dose; double blind trials with a placebo stop expectations biasing results.
+T: Toxicity | How harmful a drug is to the body
+T: Efficacy | How well a drug works
+T: Preclinical testing | Testing a drug in a laboratory on cells, tissues and live animals
+T: Clinical trial | Testing a drug on people: healthy volunteers, then patients
+T: Placebo | A dummy treatment that looks like the drug but contains no drug
+T: Double blind trial | A trial in which neither the patients nor the doctors know who is given the drug
+Q: Where did digitalis come from? | Foxgloves.
+Q: Where did aspirin come from? | Willow.
+Q: Who discovered penicillin, and from what? | Alexander Fleming, from Penicillium mould.
+Q: Who makes most new drugs today? | Chemists in the pharmaceutical industry.
+Q: What three things are new drugs tested for? | Toxicity, efficacy and dose.
+Q: What is used in preclinical testing? | Cells, tissues and live animals.
+Q: Who is given the drug first in a clinical trial? | Healthy volunteers, at very low doses.
+Q: What is a placebo? | A dummy treatment containing no drug.
+SUM: Drugs were first extracted from living things: digitalis from foxgloves, aspirin from willow, penicillin from Penicillium.
+SUM: Most new drugs are synthesised by chemists, though the starting chemical may come from a plant.
+SUM: New drugs are tested for toxicity, efficacy and dose.
+SUM: Preclinical testing uses cells, tissues and live animals; clinical trials then use healthy volunteers and patients.
+SUM: Low doses come first; later trials find the optimum dose, and double blind trials use a placebo.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.9 "Discovery and development of drugs" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Microbiology, section 14.1 "History of Chemotherapy and Antimicrobial Discovery": Alexander Fleming discovered penicillin from Penicillium mould | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-1-history-of-chemotherapy-and-antimicrobial-discovery
 `;
