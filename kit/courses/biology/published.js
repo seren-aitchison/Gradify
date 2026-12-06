@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n> Ecology\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n> Inheritance, variation and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n> Ecology\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n> Inheritance, variation and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -62,7 +62,12 @@ export const PUBLISHED = {
   "u15-54": "DNA and the genome",
   "u15-55": "Protein synthesis and mutations",
   "u15-56": "Genetic inheritance",
-  "u15-57": "Inherited disorders and sex determination"
+  "u15-57": "Inherited disorders and sex determination",
+  "u15-58": "Variation",
+  "u15-59": "Evolution by natural selection",
+  "u15-60": "Selective breeding",
+  "u15-61": "Genetic engineering",
+  "u15-62": "Cloning"
  },
  "lessons": {
   "u15-01": {
@@ -830,6 +835,78 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.6.1.8.b",
     "aqa-gcse-biology:4.6.1.8.c",
     "aqa-gcse-biology:4.6.1.8.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-58": {
+   "topic": "biology/variation",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "e29511e1147424d3",
+   "reqs": [
+    "aqa-gcse-biology:4.6.2.1.b",
+    "aqa-gcse-biology:4.6.2.1.a",
+    "aqa-gcse-biology:4.6.2.1.c",
+    "aqa-gcse-biology:4.6.2.1.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-59": {
+   "topic": "biology/evolution-by-natural-selection",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "0f986f74f5919ec1",
+   "reqs": [
+    "aqa-gcse-biology:4.6.2.2.a",
+    "aqa-gcse-biology:4.6.2.2.b",
+    "aqa-gcse-biology:4.6.2.2.c",
+    "aqa-gcse-biology:4.6.2.2.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-60": {
+   "topic": "biology/selective-breeding",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "123972904ea6a9a4",
+   "reqs": [
+    "aqa-gcse-biology:4.6.2.3.b",
+    "aqa-gcse-biology:4.6.2.3.c",
+    "aqa-gcse-biology:4.6.2.3.d",
+    "aqa-gcse-biology:4.6.2.3.a",
+    "aqa-gcse-biology:4.6.2.3.e"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-61": {
+   "topic": "biology/genetic-engineering",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "dd648267b6e8e684",
+   "reqs": [
+    "aqa-gcse-biology:4.6.2.4.a",
+    "aqa-gcse-biology:4.6.2.4.e",
+    "aqa-gcse-biology:4.6.2.4.b",
+    "aqa-gcse-biology:4.6.2.4.c",
+    "aqa-gcse-biology:4.6.2.4.d",
+    "aqa-gcse-biology:4.6.2.4.f",
+    "aqa-gcse-biology:4.6.2.4.g",
+    "aqa-gcse-biology:4.6.2.4.h",
+    "aqa-gcse-biology:4.6.2.4.i",
+    "aqa-gcse-biology:4.6.2.4.j"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-62": {
+   "topic": "biology/cloning",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "1b6935c368241876",
+   "reqs": [
+    "aqa-gcse-biology:4.6.2.5.a",
+    "aqa-gcse-biology:4.6.2.5.b",
+    "aqa-gcse-biology:4.6.2.5.c",
+    "aqa-gcse-biology:4.6.2.5.d"
    ],
    "publishedOn": "2026-12-06"
   }

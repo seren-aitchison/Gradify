@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-life-timeline",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Evolution by natural selection",
+ "title": "From simple cells to humans",
+ "caption": "Life began as simple cells over 3500 million years ago. Complex cells, animals, land plants and dinosaurs followed; humans appeared only about 0.3 million years ago. The timeline is not to scale.",
+ "alt": "A timeline arrow with six points labelled 3500, 1500, 600, 400, 230 and 0.3 million years ago, each with a small picture: simple cells, a complex cell, a jellyfish-like animal, a land plant, a dinosaur and a person.",
+ "description": [
+  "3500 million years ago: simple cells.",
+  "Then complex cells, animals, land plants, dinosaurs.",
+  "0.3 million years ago: humans."
+ ],
+ "template": "lifeTimeline",
+ "labels": [
+  "simple life forms",
+  "humans"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "simpleFirst",
+   "text": "simple cells came first, over three billion years ago"
+  }
+ ]
+}

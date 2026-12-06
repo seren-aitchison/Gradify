@@ -1783,6 +1783,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Client money: Money a firm holds on behalf of its clients, kept separate from the firm's own money (https://getgradify.com/terms/client-money/)
 - Clinical audit: Comparing practice with standards and acting to improve it (https://getgradify.com/terms/clinical-audit/)
 - Clinical governance: A framework for accountability and continuous improvement of care quality (https://getgradify.com/terms/clinical-governance/)
+- Clone: An organism genetically identical to its parent (https://getgradify.com/terms/clone/)
 - Close reading: Detailed analysis of a short passage to show how its language and form create meaning (https://getgradify.com/terms/close-reading/)
 - Code of conduct: A set of standards of behaviour expected of members of a profession (https://getgradify.com/terms/code-of-conduct/)
 - Coefficient of determination: R2, the proportion of variation in y explained by the model; r2 in simple regression (https://getgradify.com/terms/coefficient-of-determination/)

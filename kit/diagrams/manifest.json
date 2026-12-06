@@ -78501,7 +78501,13 @@
   ],
   "course": "biology",
   "lesson": "Stem cells",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Cloning"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -78514,6 +78520,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Cloning",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -87559,7 +87570,13 @@
   ],
   "course": "biology",
   "lesson": "Sexual and asexual reproduction",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Variation"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -87572,6 +87589,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Variation",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -87606,6 +87628,948 @@
     "name": "none of the clones survive",
     "ok": true,
     "detail": "noneSurvive"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-adult-cloning": {
+  "title": "Adult cell cloning",
+  "caption": "1: a skin cell is taken from sheep A. 2: an egg cell from sheep B has its nucleus removed. 3: A's nucleus goes into the empty egg. 4: an electric shock starts it dividing. 5: the embryo goes into the womb of host mother C. 6: the lamb is a clone of sheep A.",
+  "alt": "Six numbered panels. A black-faced sheep and a skin cell with a nucleus; a pale-faced sheep and an egg cell with its nucleus being drawn out by a needle; a nucleus moving into an empty egg; the egg between two lightning bolts; a ball of cells and a host sheep with its womb shaded; a black-faced sheep beside a black-faced lamb.",
+  "description": [
+   "Skin cell from A.",
+   "Egg from B, nucleus removed.",
+   "A's nucleus in.",
+   "Electric shock.",
+   "Embryo into C's womb.",
+   "Lamb: a clone of A."
+  ],
+  "course": "biology",
+  "lesson": "Cloning",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cloning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"adultCloning\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the clone matches the nucleus donor",
+    "ok": true,
+    "detail": "cloneOfDonor"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-breeding-examples": {
+  "title": "What people breed for",
+  "caption": "Examples of characteristics chosen in selective breeding: disease resistance in crops, more meat or milk, a gentle nature in dogs, and large or unusual flowers.",
+  "alt": "Four panels: wheat stalks, two healthy and one spotted with disease; a cow beside a jug of milk; a calm dog with a heart above it; a large pink flower.",
+  "description": [
+   "Disease-resistant crops.",
+   "More meat or milk.",
+   "Gentle dogs.",
+   "Large flowers."
+  ],
+  "course": "biology",
+  "lesson": "Selective breeding",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Selective breeding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"breedingExamples\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four examples",
+    "ok": true,
+    "detail": "fourKinds"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-cuttings": {
+  "title": "Taking cuttings",
+  "caption": "A short piece of stem is cut from the parent plant, dipped in rooting powder, and planted in damp compost under a cover. It grows roots, giving new plants identical to the parent.",
+  "alt": "A potted parent plant with a cut mark on one shoot; the cutting; a pot of yellow rooting powder; the cutting in a pot of compost under a dashed cover; two identical new plants with roots.",
+  "description": [
+   "Cut from the parent.",
+   "Dip in rooting powder.",
+   "Plant in compost; cover.",
+   "Identical new plants."
+  ],
+  "course": "biology",
+  "lesson": "Cloning",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cloning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"cuttings\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the new plants are identical",
+    "ok": true,
+    "detail": "clones"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-embryo-transplant": {
+  "title": "Embryo transplants",
+  "caption": "An embryo from two prize parents is split, before its cells specialise, into four. Each identical embryo goes into a different host mother, giving four identical calves.",
+  "alt": "Two prize cattle; an arrow to an embryo of four cells; arrows to four separate cells; each goes to one of four brown host cows; each host cow leads to a black-and-white calf, all alike.",
+  "description": [
+   "Embryo from prize parents.",
+   "Split before the cells specialise.",
+   "Four host mothers.",
+   "Four identical calves."
+  ],
+  "course": "biology",
+  "lesson": "Cloning",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cloning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"embryoTransplant\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "one embryo per host mother",
+    "ok": true,
+    "detail": "oneEachMother"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-ge-scales": {
+  "title": "Weighing up genetic engineering",
+  "caption": "Benefits include higher yields, medicines such as insulin, and possible treatments for inherited disorders. Concerns include effects on wild flowers and insects, health effects not fully known, and ethical objections.",
+  "alt": "A balance. The left pan, labelled benefits, holds a tomato, a medicine bottle and a plant. The right pan, labelled risks and objections, holds an insect, a flower and a question mark.",
+  "description": [
+   "Benefits: yields, insulin, treating disorders.",
+   "Risks: wildlife, health unknowns, ethics."
+  ],
+  "course": "biology",
+  "lesson": "Genetic engineering",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genetic engineering"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"geScales\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "both benefits and risks",
+    "ok": true,
+    "detail": "bothSides"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-ge-steps": {
+  "title": "Making human insulin in bacteria (Higher)",
+  "caption": "1: enzymes cut the insulin gene from a human chromosome. 2: the same enzymes cut a bacterial plasmid open. 3: the gene is joined into the plasmid, which becomes the vector. 4: the vector goes into a bacterium. 5: the bacteria multiply, each making insulin. 6: the insulin is purified to treat diabetes.",
+  "alt": "Six numbered panels. A human cell beside a strip of DNA with a red gene section and cut marks; a bacterium with a ring of DNA cut open; a ring with a red section joined in; the ring entering a bacterium; a tank of many bacteria each with a ring; a bottle of insulin and a syringe.",
+  "description": [
+   "Cut out the gene.",
+   "Cut open the plasmid.",
+   "Join the gene in: the vector.",
+   "Into a bacterium.",
+   "Bacteria multiply.",
+   "Purify the insulin."
+  ],
+  "course": "biology",
+  "lesson": "Genetic engineering",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genetic engineering"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"geSteps\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the gene goes into the vector before the bacteria",
+    "ok": true,
+    "detail": "vectorBeforeBacteria"
+   },
+   {
+    "name": "insulin is the product",
+    "ok": true,
+    "detail": "insulinLast"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-gm-crops": {
+  "title": "What GM crops can do",
+  "caption": "GM crops can resist insect attack, so caterpillars that eat them die; resist herbicides, so weeds can be sprayed without killing the crop; and give bigger fruit. They generally give higher yields.",
+  "alt": "Three panels. Left: a tall GM plant beside a dead, crossed-out caterpillar, and a smaller plant with a live caterpillar. Middle: two crop plants standing among withered weeds under falling spray. Right: a small normal tomato and a large GM tomato.",
+  "description": [
+   "Resist insects.",
+   "Resist weedkiller.",
+   "Bigger fruit."
+  ],
+  "course": "biology",
+  "lesson": "Genetic engineering",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genetic engineering"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"gmCrops\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "GM crops give higher yields",
+    "ok": true,
+    "detail": "higherYield"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-life-timeline": {
+  "title": "From simple cells to humans",
+  "caption": "Life began as simple cells over 3500 million years ago. Complex cells, animals, land plants and dinosaurs followed; humans appeared only about 0.3 million years ago. The timeline is not to scale.",
+  "alt": "A timeline arrow with six points labelled 3500, 1500, 600, 400, 230 and 0.3 million years ago, each with a small picture: simple cells, a complex cell, a jellyfish-like animal, a land plant, a dinosaur and a person.",
+  "description": [
+   "3500 million years ago: simple cells.",
+   "Then complex cells, animals, land plants, dinosaurs.",
+   "0.3 million years ago: humans."
+  ],
+  "course": "biology",
+  "lesson": "Evolution by natural selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Evolution by natural selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"lifeTimeline\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "simple cells came first, over three billion years ago",
+    "ok": true,
+    "detail": "simpleFirst"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-natural-selection": {
+  "title": "Natural selection in peppered moths",
+  "caption": "1: moths on dark bark vary, some pale, some dark. 2: birds eat the pale moths they can see. 3: the dark moths survive and breed. 4: they pass on their alleles, so the next generation has more dark moths.",
+  "alt": "Four panels, each showing moths on a patch of dark bark. Panel 1: four pale and two dark moths. Panel 2: the same, with a bird swooping at a pale moth. Panel 3: only the two dark moths are left. Panel 4: five dark moths and one pale one.",
+  "description": [
+   "Variation.",
+   "A predator selects.",
+   "The best suited survive and breed.",
+   "Their alleles spread."
+  ],
+  "course": "biology",
+  "lesson": "Evolution by natural selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Evolution by natural selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"naturalSelection\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the next generation has more dark moths",
+    "ok": true,
+    "detail": "darkIncreases"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-selective-steps": {
+  "title": "Selective breeding over generations",
+  "caption": "In each generation the cows that give the most milk are chosen to breed. Over the generations milk yield rises, until all the offspring give lots of milk.",
+  "alt": "Three rows of six cows labelled gen 1, gen 2 and gen 3, each with a bar for milk yield. In gen 1 and gen 2 the two cows with the tallest bars are boxed in green; the bars get taller and more even each generation.",
+  "description": [
+   "Gen 1: choose the best parents.",
+   "Gen 2: choose the best offspring.",
+   "Gen 3: all give lots of milk."
+  ],
+  "course": "biology",
+  "lesson": "Selective breeding",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Selective breeding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"selectiveSteps\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "average yield rises every generation",
+    "ok": true,
+    "detail": "rises"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-speciation": {
+  "title": "One species becomes two",
+  "caption": "A varied population of mice is split by a new river. On one side, pale fur suits the snow; on the other, dark fur suits the rocks. After many generations the two groups can no longer interbreed to produce fertile offspring: they are two species.",
+  "alt": "Three panels. Left: four mice of mixed grey shades. Middle: a blue river divides them into two groups. Right: three white mice on one side of the river and three dark mice on the other.",
+  "description": [
+   "One varied population.",
+   "Split by a river.",
+   "Many generations later: two species."
+  ],
+  "course": "biology",
+  "lesson": "Evolution by natural selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Evolution by natural selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"speciation\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two groups form",
+    "ok": true,
+    "detail": "twoGroups"
+   },
+   {
+    "name": "the groups end up different",
+    "ok": true,
+    "detail": "differ"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-variant-effects": {
+  "title": "What mutations do to the phenotype",
+  "caption": "Illustration: of 100 variants, most have no effect on the phenotype, some influence it and very few decide it. A rare new phenotype that suits a change in the environment can spread quickly.",
+  "alt": "A 10 by 10 grid of squares: 90 grey, 9 yellow and 1 red. Beside it, a row of two pale moths and one dark moth, an arrow labelled environment changes, and a row of three dark moths.",
+  "description": [
+   "Grey: no effect.",
+   "Yellow: some influence.",
+   "Red: decides the characteristic."
+  ],
+  "course": "biology",
+  "lesson": "Variation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Variation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"variantEffects\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "most variants have no effect",
+    "ok": true,
+    "detail": "mostNone"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-variation-causes": {
+  "title": "Genes, environment, or both",
+  "caption": "Eye colour depends on the genes inherited. Two clones with identical genes grow to different heights in sun and shade: environmental variation. Height in tall and dwarf varieties depends on genes and on how good the soil is: both.",
+  "alt": "Three panels. Left: two cartoon faces, one with blue eyes and one with brown. Middle: two potted plants from the same parent, a tall one in sunshine and a short one in shade. Right: two tall plants and two dwarf plants; in each pair the one in good soil is taller.",
+  "description": [
+   "Genetic: eye colour.",
+   "Environmental: clones in sun and shade.",
+   "Both: height of tall and dwarf varieties in good and poor soil."
+  ],
+  "course": "biology",
+  "lesson": "Variation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Variation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"variationCauses\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "both genes and soil affect height",
+    "ok": true,
+    "detail": "genesAndEnvironment"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-wild-to-crop": {
+  "title": "From wild grass to maize",
+  "caption": "A wild grass with a tiny ear of a few hard grains was bred, over thousands of years of selective breeding, into modern maize with large cobs of hundreds of soft grains.",
+  "alt": "Left: a thin grass stalk topped with a short ear of eight brown grains. An arrow labelled thousands of years of selective breeding leads to a large yellow maize cob packed with grains, wrapped in green leaves.",
+  "description": [
+   "Wild grass: a few hard grains.",
+   "Modern maize: hundreds of grains."
+  ],
+  "course": "biology",
+  "lesson": "Selective breeding",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Selective breeding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"wildToCrop\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the crop has many more grains",
+    "ok": true,
+    "detail": "muchBigger"
    },
    {
     "name": "the picture makes at least one checked claim",

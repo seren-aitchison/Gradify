@@ -1,0 +1,33 @@
+{
+ "id": "bio-gcse-speciation",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Evolution by natural selection",
+ "title": "One species becomes two",
+ "caption": "A varied population of mice is split by a new river. On one side, pale fur suits the snow; on the other, dark fur suits the rocks. After many generations the two groups can no longer interbreed to produce fertile offspring: they are two species.",
+ "alt": "Three panels. Left: four mice of mixed grey shades. Middle: a blue river divides them into two groups. Right: three white mice on one side of the river and three dark mice on the other.",
+ "description": [
+  "One varied population.",
+  "Split by a river.",
+  "Many generations later: two species."
+ ],
+ "template": "speciation",
+ "labels": [
+  "population",
+  "isolated",
+  "new species"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "twoGroups",
+   "text": "two groups form"
+  },
+  {
+   "type": "fact",
+   "id": "differ",
+   "text": "the groups end up different"
+  }
+ ]
+}

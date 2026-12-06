@@ -4560,4 +4560,395 @@ SUM: Sperm carry X or Y, so each baby has a 50% chance of being a boy.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.7 "Inherited disorders" and 4.6.1.8 "Sex determination" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: NHS, "Cystic fibrosis: causes": a faulty gene inherited from both parents; carriers; chances when two carriers have a baby | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cystic-fibrosis/causes/
 SRC: OpenStax, Biology 2e, section 13.2 "Chromosomal Basis of Inherited Disorders": sex chromosomes, XX and XY | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
+
+## Variation
+TIER: AI-checked
+S: No two people, dogs or daisies are exactly alike. This lesson looks at where those differences come from: the genes an organism inherits, the conditions it grows up in, or both together. It also explains why variation in a population is so large, and how new variants appear through mutation.
+LV: GCSE · Foundation and Higher
+O: Describe variation and explain that it can have genetic causes, environmental causes or both
+O: Describe simply how the genome and the environment together shape the phenotype
+O: Explain that all variants arise from mutations, and how often a mutation changes the phenotype
+REQ: aqa-gcse-biology:4.6.2.1.b @1
+REQ: aqa-gcse-biology:4.6.2.1.a @2
+REQ: aqa-gcse-biology:4.6.2.1.c @3
+REQ: aqa-gcse-biology:4.6.2.1.d @3
+PRE: Genetic inheritance
+PRE: Protein synthesis and mutations
+H: Why individuals differ @1
+HOOK: Identical twins share exactly the same genes. Yet by the time they are adults, one may be taller, heavier or have a scar the other doesn't. If the genes are the same, where do the differences come from?
+P: The differences between individuals of the same species are called **variation**. In any **population** there is variation in almost every characteristic: height, eye colour, leaf size, milk yield, resistance to disease.
+P: Variation has three possible causes:
+- **Genetic causes**: differences in the **genes** (alleles) an individual inherited from its parents. Eye colour, blood group and inherited disorders such as cystic fibrosis are examples.
+- **Environmental causes**: differences in the **conditions** the individual grew up in, such as diet, light, climate, disease or accidents. A scar, a language you speak or a dyed hair colour are examples.
+- **A combination of both**: most characteristics, such as height and body mass, depend on genes **and** the environment together.
+D: bio-gcse-variation-causes
+P: Plants show this clearly. Cuttings from one parent plant are **clones** with identical genes, but if one grows in good light and the other in shade, the shaded one will be smaller. That difference must be environmental.
+!: "Characteristics are caused either by genes or by the environment." Most are affected by both. A plant can inherit genes for being tall but will still grow short in poor soil.
+M1@1: Two clones of a plant grow to very different heights. What is the most likely cause? | The conditions they grew in | Different alleles inherited | A mutation in every cell | Different numbers of chromosomes | Clones have identical genes, so the difference must come from the environment, such as light or soil.
+MATCH1@1: Match each characteristic to the main cause of its variation. | Blood group = Genetic ; A scar on the knee = Environmental ; Adult height = Both genes and environment ; Language spoken = Environmental | Blood group depends only on inherited alleles; height depends on genes and diet.
+K: **Variation**: differences between individuals of the same species. Causes: **genetic** (inherited genes), **environmental** (the conditions they develop in) or, most often, **a combination of both**.
+H: Genome plus environment @2
+P: An organism's **genome** is all of its genetic material. Its **phenotype** is the set of characteristics it actually shows.
+P: The genome sets the **range** of what is possible; the environment decides where in that range the organism ends up. A wheat plant's genes might allow it to grow 120 cm tall, but if it is short of water or nitrogen it may only reach 80 cm. A dwarf wheat variety can never reach 120 cm, however well it is fed.
+P: So a simple way to put it: **phenotype = genotype + environment**, with the two interacting.
+X: A gardener grows a tall variety and a dwarf variety of pea, each in rich soil and in poor soil.
+> Tall variety, rich soil: about 120 cm. Tall variety, poor soil: about 80 cm.
+> Dwarf variety, rich soil: about 50 cm. Dwarf variety, poor soil: about 34 cm.
+> Within each variety the genes are the same, so the difference between soils is environmental.
+> The dwarf plants never reach the height of the tall ones, even in rich soil, so genes also matter.
+> Height here depends on both genes and environment.
+M2@2: What sets the upper limit to how tall a plant can grow? | Its genes | The amount of light | The soil it grows in | The amount of water | The genome sets the possible range; the environment decides where in that range the plant ends up.
+SA3@2: Describe how a person's genes and environment can both affect their adult body mass. | Genes inherited from their parents affect things such as body build and how the body uses food, setting a likely range. Environmental factors such as diet and exercise then affect where in that range the person's body mass ends up. | Genes give a likely range or build ; Diet and exercise are environmental ; Body mass depends on both
+K: The **genome** sets the possible range; the **environment** affects where the **phenotype** falls within it. Most characteristics come from the two interacting.
+H: Where new variants come from @3
+P: There is usually a **large amount of genetic variation** within a population. Most of a species' genes come in several versions, called **variants** (alleles).
+P: Every variant first appeared as a **mutation**: a change in the base sequence of DNA. Mutations happen **all the time**, for example when DNA is copied before a cell divides.
+P: When a mutation happens, its effect on the phenotype depends on where it is and what it changes:
+- **Most** have **no effect** at all on the phenotype.
+- **Some** have a small effect: they **influence** the phenotype.
+- **Very few** decide a characteristic on their own: they **determine** the phenotype.
+D: bio-gcse-variant-effects
+P: Very occasionally a mutation produces a **new phenotype**. Usually this is no help. But if the environment changes and the new phenotype happens to suit the new conditions, individuals with it survive and breed better. The new variant can then spread through the species **relatively quickly**.
+D: bio-gcse-variation-survival
+!: "All mutations are harmful." Most mutations have no effect at all, a few are harmful, and a very few turn out to be useful.
+M3@3: What is the effect on the phenotype of most mutations? | Nothing at all | A brand-new characteristic | The death of the organism | A harmful genetic disorder | Most mutations don't change the phenotype; only very few determine a characteristic.
+MS3@3: Which statements about mutations are true? | Mutations happen continuously ; All variants first arose as mutations | Most mutations cause disease ; Most mutations change the phenotype | Mutations occur all the time and are the source of every variant. Most have no effect on the phenotype, and only a few are harmful.
+K: All variants come from **mutations**, which happen **continuously**. Most have **no effect**, some **influence** the phenotype, very few **determine** it. A rare new phenotype that suits a **changed environment** can spread quickly.
+EXAM2#biology-u15-58-e1@1: Explain why one identical twin may be 3 cm taller than the other, even though identical twins have the same genes. | 2 | Identical twins have identical genes, so the difference cannot be genetic. It must be caused by the environment, such as differences in their diet or illness while growing. | Same genes so the difference is not genetic ; → So it is caused by the environment, e.g. diet | Saying it is caused by genes ; Saying it is caused by a mutation without explanation |  | Accept any sensible environmental factor such as diet, exercise or illness.
+EXAM3#biology-u15-58-e2@3: Explain how a mutation could cause a rapid change in a species. | 3 | Mutations occur all the time and occasionally one produces a new phenotype. If the environment changes and the new phenotype is suited to the new conditions, individuals with it are more likely to survive and reproduce. They pass on the new variant, so it spreads quickly through the species. | A mutation produces a new phenotype ; It suits a change in the environment, so these individuals survive and reproduce ; → So the new variant is passed on and spreads quickly | Saying all mutations are useful ; Saying the organism decides to mutate ; Not linking to an environmental change |  | The final mark needs the link between survival and passing on the variant.
+EV: established | Phenotypic variation results from genetic variation, environmental influences and interactions between the two.
+EV: established | New alleles arise by mutation; most mutations are neutral, some are harmful and a small number are beneficial.
+T: Variation | The differences between individuals of the same species
+T: Genome | All of the genetic material of an organism
+T: Phenotype | The characteristics an organism actually shows
+T: Variant | One of the different versions of a gene in a population
+T: Mutation | A change in the base sequence of DNA
+Q: Name the three possible causes of variation. | Genetic, environmental, or a combination of both.
+Q: Give an example of a characteristic with a purely genetic cause. | Eye colour, blood group, or an inherited disorder such as cystic fibrosis.
+Q: Why must differences between clones be environmental? | Clones have identical genes.
+Q: Where do all variants come from? | Mutations.
+Q: What effect do most mutations have on the phenotype? | None at all: the phenotype is unchanged.
+Q: When can a new phenotype spread quickly? | When it suits a change in the environment.
+SUM: Variation can be genetic, environmental or, most often, both.
+SUM: The genome sets a range; the environment decides where the phenotype falls in it.
+SUM: Populations usually have lots of genetic variation, and every variant began as a mutation.
+SUM: Most mutations have no effect, some influence the phenotype and very few determine it.
+SUM: A rare new phenotype that suits an environmental change can spread quickly.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.1 "Variation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 19.1 "Population Evolution": sources of genetic variation, mutation, and the effects of environment on phenotype | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/19-1-population-evolution
+SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair": mutations and their consequences | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/14-6-dna-repair
+
+## Evolution by natural selection
+TIER: AI-checked
+S: All living things today descend from simple cells that lived over three billion years ago. This lesson explains how that happened: variation, a struggle to survive, and the passing on of the alleles that helped. It ends with how one species can split into two.
+LV: GCSE · Foundation and Higher
+O: Describe evolution as inherited characteristics of a population changing over time, driven by natural selection
+O: Explain, step by step, how natural selection leads to evolution
+O: Explain how two populations of one species can become two separate species
+REQ: aqa-gcse-biology:4.6.2.2.a @1
+REQ: aqa-gcse-biology:4.6.2.2.b @1
+REQ: aqa-gcse-biology:4.6.2.2.c @2
+REQ: aqa-gcse-biology:4.6.2.2.d @3
+PRE: Variation
+H: Life's long history @1
+HOOK: In the 1800s, the peppered moths around Manchester were almost all pale. Within fifty years of factory soot blackening the trees, almost all of them were dark. Nobody bred them. What changed them?
+P: **Evolution** is a change, over time, in the **inherited characteristics** of a **population**. It happens through a process called **natural selection**, and over long periods it can produce **new species**.
+P: The **theory of evolution by natural selection** says that **every species alive today**, including humans, evolved from **simple life forms**. These first living things were simple single cells, and they appeared **more than three billion years ago**.
+D: bio-gcse-life-timeline
+P: The theory was put forward by **Charles Darwin** in 1859. It is now supported by a huge amount of evidence, from fossils to DNA.
+!: "Evolution means an individual animal changes during its life." Individuals don't evolve. Evolution is a change in a **population** over many generations.
+M1@1: When did the first simple life forms appear on Earth? | More than three billion years ago | About ten thousand years ago | About one million years ago | About sixty-six million years ago | The theory says all species evolved from simple single cells that first appeared over three billion years ago.
+K: **Evolution**: the **inherited characteristics** of a **population** change over many generations, by **natural selection**. All species evolved from **simple life forms** that appeared **over three billion years ago**.
+H: How natural selection works @2
+P: Natural selection works in a series of linked steps:
+- **Variation**: individuals in a population differ, because of their different alleles. Some variants arose by mutation.
+- **Competition**: more young are born than can survive. They compete for food, water, mates and space, and face predators and disease.
+- **Survival of the best suited**: individuals with the phenotypes **best suited** to the environment are more likely to survive.
+- **Reproduction**: those survivors breed and **pass on their alleles** to their offspring.
+- **Change over generations**: the useful alleles become more common in the population. Over many generations the population changes: it evolves.
+D: bio-gcse-natural-selection
+X: Peppered moths in a polluted wood.
+> Variation: most moths were pale, but a few dark ones existed because of a mutation.
+> Soot made the tree bark dark, so pale moths stood out to birds and dark moths were camouflaged.
+> Birds ate more pale moths; more dark moths survived.
+> The surviving dark moths bred and passed on the allele for dark wings.
+> Over many generations most of the moths became dark.
+!: "The moths turned dark so that they would be camouflaged." Organisms can't change their genes on purpose. The dark variant already existed; the environment just selected it.
+SEQ2@2: Put the steps of natural selection in order. | Individuals in a population show variation ; Those best suited to the environment survive ; The survivors reproduce ; Their alleles are passed on to the offspring ; Over many generations the population changes | Variation comes first; the environment selects; the alleles of the survivors become more common.
+M2@2: Why did dark peppered moths become more common in polluted areas? | Birds saw and ate fewer of them | They chose to change their wing colour | Soot on the trees gave them a mutation | Pale moths were unable to breed at all | The dark variant already existed; being camouflaged on dark bark, more dark moths survived to breed.
+SA3@2: Bacteria in a hospital vary in their resistance to an antibiotic. Explain how the population could become resistant over time. | Some bacteria have a variant that makes them resistant. When the antibiotic is used, the non-resistant bacteria die but the resistant ones survive. The survivors reproduce and pass on the resistance allele, so over many generations most of the population is resistant. | Some bacteria vary and are resistant ; The antibiotic kills the others; resistant ones survive ; They reproduce and pass on the allele ; The population becomes mostly resistant over time
+K: Natural selection: **variation** → **competition** → the **best suited survive** → they **reproduce** → they **pass on their alleles** → over many generations the population **evolves**.
+H: From one species to two @3
+P: A **species** is a group of organisms that can **interbreed to produce fertile offspring**.
+P: Sometimes one population gets split into two **isolated** groups that can no longer meet, for example by a new river, a mountain range or the sea. Each group lives in different conditions, so natural selection favours different phenotypes in each.
+P: Over many generations the two groups become more and more different. Eventually their phenotypes differ **so much** that, even if they met again, they **could not breed together** and have **fertile** young. They have become **two new species**.
+D: bio-gcse-speciation
+!: "A horse and a donkey must be one species because they can produce a mule." Mules are infertile, so horses and donkeys are separate species.
+M3@3: When have two populations become separate species? | They can't produce fertile offspring together | They look slightly different from each other | They live on different sides of a wide river | They eat different foods from each other | The test of a species is the ability to interbreed and produce fertile offspring.
+K: Two populations have become **two new species** once their phenotypes differ so much that they **can't breed together** and have **fertile offspring**.
+EXAM4#biology-u15-59-e1@2: Some rabbits in a cold, snowy area have thicker fur than others. Explain how natural selection could lead to most rabbits in the area having thick fur. | 4 | Rabbits show variation in fur thickness because of different alleles. Rabbits with thicker fur are better suited to the cold, so they are more likely to survive the winter. They reproduce and pass on the alleles for thick fur to their offspring. Over many generations the allele for thick fur becomes more common, so most rabbits have thick fur. | Variation in fur thickness due to different alleles ; Thick-furred rabbits more likely to survive the cold ; They reproduce and pass on their alleles ; → Over many generations most of the population has thick fur | Saying rabbits grow thicker fur because they need it ; Saying the cold causes the mutation ; Missing the idea of many generations |  | Marks are for the steps of natural selection applied to the rabbits.
+EXAM2#biology-u15-59-e2@3: Explain what it tells you about two populations of birds on different islands if they can no longer produce fertile offspring together. | 2 | They have become two separate species. Over time, natural selection made their phenotypes so different that they can no longer produce fertile offspring together. | They are now two different species ; → Because their phenotypes have become so different that they cannot produce fertile offspring | Saying they are the same species ; Saying they cannot breed because they are on different islands |  | The second mark needs the link between different phenotypes and not producing fertile offspring.
+EV: established | Natural selection acts on heritable variation; individuals with advantageous traits leave more offspring, so the frequency of those alleles increases in the population.
+EV: established | Earliest evidence of life comes from microfossils and chemical traces over 3.5 billion years old.
+EV: established | The rise of dark (melanic) peppered moths in industrial Britain and their decline after clean-air laws is a well-studied case of natural selection.
+T: Evolution | How a population's inherited characteristics change across many generations
+T: Natural selection | The process by which individuals best suited to their environment survive and pass on their alleles
+T: Species | A group of organisms that can interbreed to produce fertile offspring
+T: Competition | The struggle between organisms for limited resources such as food, mates and space
+Q: What is evolution? | A population's inherited characteristics changing over time, by natural selection.
+Q: From what did all species evolve? | Simple life forms that appeared over three billion years ago.
+Q: Which individuals are most likely to survive and reproduce? | Those with phenotypes best suited to their environment.
+Q: What do survivors pass on to their offspring? | Their alleles.
+Q: Why did dark moths increase in polluted areas? | They were camouflaged on dark bark, so birds ate fewer of them.
+Q: How do you know two populations are different species? | They can't breed together to give fertile young.
+SUM: Evolution is a change in a population's inherited characteristics over time, through natural selection.
+SUM: All species evolved from simple life forms that first appeared over three billion years ago.
+SUM: Variation, competition, survival of the best suited and passing on alleles drive natural selection.
+SUM: Populations change over many generations, not individuals during their lifetimes.
+SUM: Two populations become two species when they can no longer produce fertile offspring together.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.2 "Evolution" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": natural selection, variation and the origin of species | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
+SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species": reproductive isolation and allopatric speciation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
+
+## Selective breeding
+TIER: AI-checked
+S: Modern maize, Friesian cows and Labradors were all shaped by people choosing which animals and plants to breed. This lesson explains how selective breeding works, what people breed for, how it has changed our food, and why too much of it can harm a breed.
+LV: GCSE · Foundation and Higher
+O: Describe selective breeding as people choosing which plants and animals breed, to bring out chosen characteristics
+O: Describe the steps of selective breeding and give examples of characteristics chosen
+O: Explain the impact of selective breeding, including the problem of inbreeding
+REQ: aqa-gcse-biology:4.6.2.3.b @1
+REQ: aqa-gcse-biology:4.6.2.3.c @2
+REQ: aqa-gcse-biology:4.6.2.3.d @2
+REQ: aqa-gcse-biology:4.6.2.3.a @3
+REQ: aqa-gcse-biology:4.6.2.3.e @3
+PRE: Evolution by natural selection
+H: People doing the selecting @1
+HOOK: The wild grass that maize came from has ears the size of your little finger, with a handful of rock-hard seeds. Today a single maize cob holds about 500 soft, sweet grains. Nobody used a laboratory. How was it done?
+P: **Selective breeding**, also called **artificial selection**, is when **humans** decide which plants and animals breed, so that the offspring have particular **genetic characteristics**.
+P: It works like natural selection, except that **people** do the choosing instead of the environment. Humans have been doing it for **thousands of years**: since the first farmers bred **food crops** from **wild plants** and tamed wild animals to make **domesticated** ones such as cattle, sheep and dogs.
+D: bio-gcse-wild-to-crop
+M1@1: What is another name for selective breeding? | Artificial selection | Natural selection | Genetic engineering | Adult cell cloning | People, not the environment, choose which individuals breed, so it is called artificial selection.
+K: **Selective breeding** (**artificial selection**): **humans** choose which plants and animals breed, for particular characteristics. It has been done for **thousands of years**.
+H: How it is done @2
+P: The steps of selective breeding:
+- Start with a **mixed population** that shows variation.
+- Choose **parents** that show the **desired characteristic** most strongly, for example the cows that give the most milk.
+- **Breed** them together.
+- From the **offspring**, choose those that show the characteristic best, and breed them together.
+- **Repeat** for **many generations**, until **every** offspring has the characteristic.
+D: bio-gcse-selective-steps
+P: The characteristic may be chosen because it is **useful** or because people like its **appearance**. Examples:
+- **Disease resistance** in food crops such as wheat.
+- Cattle that give **more meat or milk**.
+- Pet dogs with a **gentle nature**.
+- Flowers that are **large or unusual**.
+D: bio-gcse-breeding-examples
+SEQ2@2: Put the steps of selective breeding in order. | Choose parents with the desired characteristic ; Breed them together ; Choose the offspring that show it best ; Breed these together ; Repeat over many generations | Each generation, the best are chosen to breed, until all offspring show the characteristic.
+M2@2: A farmer wants a herd of cattle that all give lots of milk. Which cows should she breed from? | The ones that give the most milk | Any healthy cows at random | The ones that give the least milk | The ones that are the youngest | Choosing parents with the desired characteristic makes the next generation more likely to show it.
+K: **Steps**: choose **parents** with the characteristic → breed → choose the best **offspring** → breed → **repeat** for many generations. Chosen for **usefulness** (disease resistance, more meat or milk) or **appearance** (large flowers, gentle dogs).
+H: Benefits and problems @3
+P: **Impact on food plants and animals:**
+- Crops give **higher yields** and better-tasting food, and resist disease, so more food can be grown on the same land.
+- Animals give more meat, milk, eggs or wool, so farming is more productive.
+- Selective breeding changes populations **much faster** than natural selection would.
+P: **Problems**: breeding the **closest relatives** with the best features again and again is called **inbreeding**. It reduces variation, so:
+- Harmful **recessive alleles** become more common, and more individuals inherit two copies. Some breeds are **prone to particular diseases** or **inherited defects**. Many pedigree dogs suffer from joint or breathing problems.
+- With little variation, a whole crop or breed could be wiped out by a **new disease** or a change in conditions, because none of them may resist it.
+!: "Selective breeding creates brand-new genes." It can only work with alleles already in the population. It changes how common they are.
+M3@3: Why are some pedigree dog breeds prone to inherited defects? | Inbreeding makes harmful recessive alleles common | Selective breeding causes many new mutations | The dogs are fed the wrong kind of diet | Their genes are changed in a laboratory first | Breeding close relatives reduces variation and makes it more likely that offspring inherit two harmful recessive alleles.
+SA3@3: Suggest one benefit and two problems of growing a field of wheat produced by many generations of selective breeding. | Benefit: it may give a high yield or resist a known disease. Problems: there is little variation, so a new disease could kill the whole crop; and inbreeding may have made harmful recessive alleles common. | A benefit such as higher yield or disease resistance ; Little variation, so a new disease could destroy it all ; Inbreeding may cause inherited defects
+K: **Benefits**: higher **yields**, better food, faster change than nature. **Problems**: **inbreeding** reduces variation, so breeds become **prone to disease** and **inherited defects**, and a new disease could wipe them out.
+EXAM4#biology-u15-60-e1@2: Describe how a plant breeder could produce a variety of tomato plant that is resistant to a disease. | 4 | Start with a mixed population of tomato plants and expose them to the disease. Choose the plants that resist the disease best and breed them together. From their offspring, again choose the most resistant plants and breed those. Repeat this over many generations until all the offspring are resistant. | Choose the most resistant plants as parents ; Breed them together ; Select the most resistant offspring and breed them ; Repeat over many generations until all offspring are resistant | Describing genetic engineering ; Saying the plants become resistant because they are exposed ; Missing the idea of many generations |  | One mark for each correct step in a logical sequence.
+EXAM3#biology-u15-60-e2@3: Explain why breeds of animal produced by selective breeding can suffer from inherited defects. | 3 | Selective breeding often involves breeding closely related animals, which is inbreeding. This reduces variation in the breed. So harmful recessive alleles become more common, and more offspring inherit two copies and show the defect. | Selective breeding often involves breeding close relatives (inbreeding) ; Variation in the breed is reduced ; → So harmful recessive alleles are more likely to be inherited in pairs | Saying selective breeding causes mutations ; Saying the defects are caused by the environment ; Not mentioning recessive alleles |  | The final mark needs the link from reduced variation to inheriting two harmful alleles.
+EV: established | Domestication of crops such as maize from teosinte, and of animals such as dogs and cattle, began about 10,000 years ago or earlier through human selection.
+EV: established | Inbreeding increases homozygosity, raising the frequency of disorders caused by recessive alleles in pedigree breeds.
+T: Selective breeding | People choosing which plants or animals breed, to bring out wanted characteristics
+T: Artificial selection | Another name for selective breeding
+T: Inbreeding | Breeding closely related individuals together
+T: Domesticated | Bred by people over generations from wild ancestors, for farming or as pets
+Q: What is selective breeding? | Humans choosing which plants and animals breed, for particular genetic characteristics.
+Q: How long have people been doing it? | Thousands of years.
+Q: Which individuals are chosen as parents? | Those that show the desired characteristic most strongly.
+Q: When does the process stop? | When all the offspring show the characteristic.
+Q: Give two characteristics people breed for. | Any two of: disease resistance, more meat or milk, gentle nature, large or unusual flowers.
+Q: What problem can inbreeding cause? | Breeds prone to disease or inherited defects.
+SUM: Selective breeding means humans choose which plants and animals breed.
+SUM: Choose the best parents, breed, choose the best offspring, and repeat for many generations.
+SUM: Characteristics are chosen for usefulness or appearance.
+SUM: It has greatly increased food production since farming began thousands of years ago.
+SUM: Inbreeding reduces variation, so breeds become prone to disease and inherited defects.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.3 "Selective breeding" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": artificial selection compared with natural selection | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
+SRC: Smithsonian National Museum of Natural History, "Teosinte to maize": domestication of maize by selection | secondary | 2026-12-06 | https://naturalhistory.si.edu/education/teaching-resources/life-science/teosinte-maize
+
+## Genetic engineering
+TIER: AI-checked
+S: Diabetics once injected insulin taken from pigs' pancreases. Today almost all of it is made by bacteria carrying a human gene. This lesson explains what genetic engineering is, how a gene is moved, what it is used for in farming and medicine, and why some people are worried about it.
+LV: GCSE · Foundation and Higher
+O: Describe genetic engineering as changing an organism's genome by adding a gene from another organism
+O: Give examples of genetic engineering in crops and bacteria, and explain its benefits, risks and objections
+O: Describe the main steps in genetic engineering (Higher)
+REQ: aqa-gcse-biology:4.6.2.4.a @1
+REQ: aqa-gcse-biology:4.6.2.4.e @1
+REQ: aqa-gcse-biology:4.6.2.4.b @2
+REQ: aqa-gcse-biology:4.6.2.4.c @2
+REQ: aqa-gcse-biology:4.6.2.4.d @2
+REQ: aqa-gcse-biology:4.6.2.4.f @2
+REQ: aqa-gcse-biology:4.6.2.4.g @2
+REQ: aqa-gcse-biology:4.6.2.4.h @2
+REQ: aqa-gcse-biology:4.6.2.4.i @3
+REQ: aqa-gcse-biology:4.6.2.4.j @3
+PRE: Selective breeding
+PRE: DNA and the genome
+H: Moving a gene between species @1
+HOOK: There are tobacco plants that glow in the dark, and goats whose milk contains spider-silk protein. Neither could ever have been made by selective breeding. How did the genes get there?
+P: **Genetic engineering** changes an organism's **genome** by adding a **gene taken from a different organism**, so that it gains a characteristic people want.
+P: Genes can be **cut out** of the chromosomes of humans and other organisms and **transferred** into the cells of a different organism, even one of a different species. Because the genetic code is the same in all living things, the new cell reads the gene and makes the protein.
+P: Unlike selective breeding, genetic engineering can add a characteristic the species never had, and it is much faster.
+!: "Genetic engineering is the same as selective breeding." Selective breeding works only with alleles already in the species, over many generations. Genetic engineering moves a gene from one organism into another, in one step.
+M1@1: What does genetic engineering do? | Adds a gene from another organism | Breeds the best parents together | Copies an organism exactly | Removes all mutations from a genome | A gene is cut from one organism and put into the genome of another.
+K: **Genetic engineering**: changing an organism's **genome** by putting in a **gene from another organism**, so it gains a characteristic people want. Genes are **cut out** and **transferred**.
+H: Uses, benefits and risks @2
+P: **In medicine:**
+- **Bacteria** have been engineered to make **human insulin** to treat **diabetes**. They grow fast in huge tanks, so large amounts can be made cheaply.
+- Medical research is exploring using genetic modification to treat some **inherited disorders**, such as cystic fibrosis, by giving cells a working copy of a gene. This is called **gene therapy**.
+P: **In agriculture:** crops whose genes have been modified are called **genetically modified (GM) crops**. Examples:
+- Crops that **resist insect attack** by making a substance that kills insects that eat them.
+- Crops that **resist herbicides** (weedkillers), so a field can be sprayed to kill weeds without killing the crop.
+- Crops that **resist diseases** or that give **bigger, better fruits**.
+P: GM crops **generally give higher yields**.
+D: bio-gcse-gm-crops
+P: **Concerns and objections:**
+- GM crops might affect **wild flowers and insects**. For example, pollen might carry herbicide resistance to wild plants, or insects that are not pests might be harmed.
+- Some people think the long-term effects on **human health** of eating GM food haven't yet been studied enough.
+- Some people object on **ethical** or religious grounds, feeling it is wrong to move genes between species.
+D: bio-gcse-ge-scales
+!: "GM food has been proved to be harmful." There is no good evidence that approved GM foods harm health, but some people feel long-term effects have not been studied enough.
+M2@2: Why are some GM crops made resistant to herbicides? | So weeds can be sprayed but the crop survives | So insects can no longer eat their leaves | So they can make their own human insulin | So they need no water at all to grow | Spraying weedkiller removes competition from weeds while the resistant crop survives.
+MS2@2: Which are concerns people have about GM crops? | Effects on wild flowers and insects ; Unknown long-term effects of eating them | Higher yields of food ; Making insulin for diabetes | The concerns are about wildlife and about health; higher yields and making insulin are benefits of genetic engineering.
+SA3@2: Evaluate the use of GM insect-resistant crops. | Benefit: the crop kills insects that eat it, so less is lost and yields are higher, and farmers need less insecticide spray. Risks: insects that are not pests might be harmed, genes might spread to wild plants, and some feel health effects are not fully known. A judgement weighing these, e.g. useful where insect damage is severe if wildlife is monitored. | Higher yield / less crop lost ; Less insecticide needed ; Possible harm to other insects or wild plants ; A reasoned judgement
+K: **Uses**: bacteria make **human insulin**; **GM crops** resist **insects**, **herbicides** or **disease**, or give **bigger fruits** and **higher yields**; research into treating **inherited disorders**. **Concerns**: **wild flowers and insects**, **human health** not fully explored, **ethical objections**.
+H: The main steps (Higher) @3
+P: The main steps of genetic engineering, using human insulin as the example:
+- **Enzymes** are used to **isolate** (cut out) the required gene, here the human insulin gene, from a chromosome.
+- The gene is inserted into a **vector**: something that will carry it into the target cell. The vector is usually a **bacterial plasmid** (a small ring of DNA) or a **virus**. The same enzymes cut the plasmid open, and the gene is joined in.
+- The vector then carries the gene **into the cells** that need it, here bacteria.
+- The bacteria multiply. Each one has the gene and makes **insulin**, which is collected and purified.
+D: bio-gcse-ge-steps
+P: When genes are transferred into **plants or animals**, it is done at an **early stage** of their **development**, for example into a fertilised egg or an embryo. Then every cell that grows from it contains the gene, and the organism develops with the desired characteristic.
+!: "The plasmid is the gene." The plasmid is only the carrier (vector). The useful gene is joined into it.
+SEQ3@3: Put the steps of making human insulin in bacteria in order. | Cut out the insulin gene with enzymes ; Cut open a plasmid with the same enzymes ; Insert the gene into the plasmid ; Put the plasmid into a bacterium ; The bacteria multiply and make insulin | The gene is isolated, put into a vector, and the vector carries it into the bacteria.
+M3@3: Why are genes put into plant or animal cells at an early stage of development? | So every cell that grows contains the gene | So the cells stop dividing at that point | So no vector is needed to carry the gene | So the gene can easily be removed later | All the cells of the organism come from that early cell, so they all carry the gene.
+K: **Steps (Higher)**: **enzymes** isolate the gene → it goes into a **vector** (**plasmid** or **virus**) → the vector inserts it into the **required cells** → for plants and animals, done at an **early stage** of development.
+EXAM4#biology-u15-61-e1@3: Describe how bacteria can be genetically engineered to produce human insulin. | 4 | Enzymes are used to cut the insulin gene out of a human chromosome. The same enzymes cut open a bacterial plasmid, and the insulin gene is inserted into it, so the plasmid becomes the vector. The plasmid is put into a bacterium. The bacteria multiply, and each makes human insulin, which is collected. | Enzymes isolate the insulin gene ; The gene is inserted into a plasmid (vector) ; The vector is put into bacteria ; The bacteria multiply and make insulin | Saying the bacteria are bred selectively ; Saying the whole chromosome is inserted ; Not naming a vector |  | One mark per correct step; accept a virus as the vector.
+EXAM4#biology-u15-61-e2@2: Some farmers grow GM maize that is resistant to herbicides. Evaluate the use of this GM maize. | 4 | Benefits: the field can be sprayed with herbicide to kill weeds without harming the maize, so the maize has less competition and gives a higher yield. Risks: the resistance gene might spread to wild plants, producing herbicide-resistant weeds, and wild flowers and the insects that depend on them could be reduced. Some people think health effects are not fully known. Overall it raises yields, but its effects on wildlife should be monitored. | Weeds killed without killing the crop ; Less competition, so a higher yield ; Gene could spread to wild plants, or wild flowers and insects reduced ; → A reasoned judgement weighing benefits against risks | Giving only benefits ; Saying GM maize kills insects ; No conclusion |  | Up to three marks for benefits and risks; one for a judgement linked to them.
+EV: established | Recombinant human insulin, produced by genetically modified bacteria, was approved for medical use in 1982 and has largely replaced animal insulin.
+EV: established | Insect-resistant (Bt) and herbicide-tolerant GM crops are widely grown; scientific reviews have found no evidence that approved GM foods are less safe to eat than conventional foods, while effects on wildlife remain studied and debated.
+T: Genetic engineering | Changing an organism's genome by putting in a gene from another organism
+T: GM crop | A crop plant whose genes have been changed by genetic engineering
+T: Vector | Something used to carry a gene into a cell, such as a plasmid or virus
+T: Plasmid | A small ring of DNA found in bacteria
+T: Herbicide | A chemical that kills weeds
+Q: What is genetic engineering? | Changing an organism's genome by adding a gene from another organism.
+Q: What useful substance is made by engineered bacteria? | Human insulin, to treat diabetes.
+Q: Give two ways crops have been genetically modified. | Any two of: resist insect attack, resist herbicides, resist disease, bigger better fruits.
+Q: Give two concerns about GM crops. | Effects on wild flowers and insects; health effects of eating them not fully explored.
+Q: Higher: what is used to cut out a gene? | Enzymes, which cut DNA at particular places.
+Q: Higher: name two types of vector. | A bacterial plasmid and a virus.
+SUM: Genetic engineering adds a gene from another organism to change a genome.
+SUM: Bacteria make human insulin; GM crops resist insects, herbicides or disease and give higher yields.
+SUM: Concerns include effects on wild flowers and insects and on human health.
+SUM: Research is exploring genetic modification to treat inherited disorders.
+SUM: Higher: enzymes isolate the gene, a vector carries it into cells, early in development.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.4 "Genetic engineering" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": gene cloning with plasmids, restriction enzymes and transgenic organisms | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+SRC: National Academies of Sciences, Engineering, and Medicine, "Genetically Engineered Crops: Experiences and Prospects" (2016) | secondary | 2016-05-17 | https://nap.nationalacademies.org/catalog/23395/genetically-engineered-crops-experiences-and-prospects
+
+## Cloning
+TIER: AI-checked
+S: In 1996 a sheep called Dolly was born with no father: she was a clone of an adult ewe. This lesson covers four ways of making clones, from a gardener's cuttings to adult cell cloning, and weighs up the benefits and risks of cloning plants and animals.
+LV: GCSE · Foundation and Higher
+O: Describe how plants are cloned by tissue culture and by cuttings
+O: Describe how animals are cloned by embryo transplants and by adult cell cloning
+O: Evaluate the benefits and risks of cloning
+REQ: aqa-gcse-biology:4.6.2.5.a @1
+REQ: aqa-gcse-biology:4.6.2.5.b @1
+REQ: aqa-gcse-biology:4.6.2.5.c @2
+REQ: aqa-gcse-biology:4.6.2.5.d @2
+PRE: Sexual and asexual reproduction
+PRE: Genetic engineering
+H: Cloning plants @1
+HOOK: Some orchids are so rare that only a few plants are left in the wild. Seeds from them are slow and unreliable. Yet a nursery can grow thousands of identical orchids from a single plant. How?
+P: A **clone** is genetically identical to its parent. Cloning is a kind of asexual reproduction: no gametes, only **mitosis**.
+P: **Tissue culture**: small groups of cells, often from a growing tip, are taken from part of a plant. They are grown on a sterile **growth medium** containing nutrients and **plant hormones**. The cells divide and develop into many **identical new plants**.
+- It is important for **preserving rare plant species**, because many plants can be grown from very little material.
+- It is used **commercially in nurseries** to produce large numbers of identical plants quickly, all year round.
+D: bio-gcse-plant-cloning
+P: **Cuttings**: an older, simpler method that gardeners use. A short piece of stem with a few leaves is cut from a **parent plant**, dipped in **rooting powder** (which contains hormones), and planted in damp **compost**. It grows roots and becomes a new plant. Many identical new plants can be made from one parent.
+D: bio-gcse-cuttings
+!: "Cuttings need pollination to grow." A cutting just grows roots by mitosis. No flowers, pollen or seeds are involved.
+M1@1: Why is tissue culture useful for conserving rare plants? | Many plants come from a few cells | It creates new varieties | It increases genetic variation | It needs pollination by insects | Tissue culture can make large numbers of identical plants from very little material.
+MATCH1@1: Match each plant cloning method to its description. | Tissue culture = Small groups of cells grown on a sterile medium ; Cuttings = A short piece of stem planted in compost ; Rooting powder = Contains hormones that help roots form ; Growth medium = Nutrients and hormones the cells grow on | Both methods give plants genetically identical to the parent.
+K: **Tissue culture**: small groups of cells grown on a **growth medium** into identical plants; used to **preserve rare species** and **in nurseries**. **Cuttings**: a piece of stem grows into a new plant; old, simple, used by **gardeners**.
+H: Cloning animals @2
+P: **Embryo transplants**: used to make many copies of prize farm animals.
+- Sperm from a prize bull fertilises an egg from a prize cow, and an embryo begins to develop.
+- While it is still a small ball of cells, **before the cells become specialised**, the embryo is **split apart** into several smaller embryos.
+- Each identical embryo is **transplanted** into a different **host mother**, which carries it to birth.
+- The calves are clones of **each other**, but not of their parents, because the embryo came from sexual reproduction.
+D: bio-gcse-embryo-transplant
+P: **Adult cell cloning**: makes a clone of an adult animal, as with Dolly the sheep.
+- An **unfertilised egg cell** is taken from a female, and its **nucleus** is removed.
+- A **skin cell** (or another **adult body cell**) is taken from the animal to be cloned, and its nucleus is put into the empty egg cell.
+- An **electric shock** makes the egg cell start to **divide**, forming an **embryo**.
+- The embryo's cells carry **the skin cell's genetic information**.
+- Once the embryo is a ball of cells, it is put into the **womb** of an adult female, a host mother, where it continues to develop.
+D: bio-gcse-adult-cloning
+X: Who is the lamb a clone of? A skin cell comes from sheep A, an egg cell from sheep B, and sheep C is the host mother.
+> The egg cell's own nucleus, from B, is removed.
+> The nucleus from A's skin cell goes into the egg, so almost all the genetic information is A's.
+> C only provides the womb; none of her genes are passed on.
+> So the lamb is a clone of sheep A.
+!: "A cloned lamb is a clone of the mother that gave birth to it." The host mother only carries it. The clone is of the animal that gave the nucleus.
+SEQ2@2: Put the steps of adult cell cloning in order. | Remove the nucleus from an unfertilised egg cell ; Insert the nucleus from an adult skin cell ; Give an electric shock to start division ; The embryo develops into a ball of cells ; Put the embryo into a host mother's womb | The nucleus swap comes first; the shock starts division; the embryo then goes into a womb.
+M2@2: In an embryo transplant, when is the embryo split apart? | Before its cells become specialised | After the calf is born | Before fertilisation takes place | After it has grown a heart | Unspecialised cells can still develop into a whole animal, so the split must happen early.
+M2@2: In adult cell cloning, what makes the egg cell start to divide? | An electric shock | A sperm cell | A plant hormone | Rooting powder | The shock stimulates the egg cell, now holding the adult nucleus, to divide and form an embryo.
+K: **Embryo transplants**: split an embryo **before its cells specialise**; put each piece into a **host mother**. **Adult cell cloning**: remove the **egg cell's nucleus** → insert an **adult skin cell nucleus** → **electric shock** → **embryo** → into a **womb**. The clone matches the **nucleus donor**.
+H: Is cloning a good idea? @3
+P: **Benefits:**
+- Plants and animals with useful characteristics, such as high milk yield or disease resistance, can be copied **quickly and in large numbers**.
+- **Rare or endangered** plants and animals can be saved.
+- Cloning research may help medicine, for example making cells for **therapeutic cloning**.
+P: **Risks and problems:**
+- Clones have **no variation**, so a single new disease could wipe out a whole crop or herd.
+- Adult cell cloning has a **low success rate**, and cloned animals may have health problems and shorter lives. Dolly developed arthritis and lung disease and died at six.
+- Some people have **ethical objections**, especially to the idea of cloning humans.
+!: "Cloning creates new characteristics." It only copies an existing genome. New characteristics need mutation, sexual reproduction or genetic engineering.
+M3@3: What is the main risk of planting a whole field with a single clone? | One disease could kill every plant | The plants will all grow to different heights | The plants will be unable to grow roots | The plants will produce no seeds at all | With no genetic variation, if one plant is not resistant to a disease, none of them are.
+SA3@3: Suggest why a farmer might use embryo transplants rather than natural breeding for a prize dairy herd. | Many calves can be produced from one pair of prize parents in a short time, because the embryos are split and carried by host mothers. All the calves have the same useful genes, so the herd is uniform. | Many offspring from the best parents quickly ; Host mothers carry them, not the prize cow ; All calves share the useful genes
+K: **Benefits**: copy useful organisms **quickly**, save **rare species**, medical research. **Risks**: **no variation** (disease could wipe them out), **low success rate** and health problems in animals, **ethical** concerns.
+EXAM4#biology-u15-62-e1@2: Describe how adult cell cloning is used to produce a clone of a sheep. | 4 | An unfertilised egg cell has its nucleus taken out. The nucleus of a skin cell from the sheep to be cloned is put into the empty egg. An electric shock makes the egg cell divide to form an embryo. The embryo is put into the womb of a host mother, where it develops into a lamb that is a clone of the sheep that gave the skin cell. | Remove the nucleus from an unfertilised egg cell ; Insert the nucleus from an adult body (skin) cell ; An electric shock makes it divide into an embryo ; The embryo is implanted into the womb of a host mother | Saying the egg is fertilised by sperm ; Saying the clone is of the egg donor ; Describing embryo transplants instead |  | One mark per correct step; steps should be in a logical order.
+EXAM3#biology-u15-62-e2@1: Explain why a nursery might use tissue culture rather than growing plants from seed. | 3 | Seeds come from sexual reproduction, so the plants would vary. Tissue culture gives plants that are genetically identical to a parent with the desired features, so the nursery can sell plants that are all the same. It also produces many plants quickly from a small amount of material, all year round. | Plants from seed vary, because of sexual reproduction ; → So tissue culture gives identical plants with the desired features ; Many plants quickly from little material | Saying tissue culture gives variation ; Saying seeds are clones ; Giving no reason |  | Credit any correct advantage of identical plants, such as uniform size or flowering time.
+EV: established | Plant tissue culture and micropropagation are widely used in horticulture and for conserving endangered plant species.
+EV: established | Dolly the sheep (1996) was the first mammal cloned from an adult somatic cell by nuclear transfer; she died in 2003 aged six.
+T: Clone | An organism that is genetically identical to its parent or to another organism
+T: Tissue culture | Growing new plants from small groups of cells on a growth medium
+T: Cuttings | Pieces of a plant that grow into new plants
+T: Embryo transplant | Splitting an embryo and putting the identical pieces into host mothers
+T: Adult cell cloning | Putting a body cell's nucleus into an empty egg cell to grow a clone of the adult
+Q: Give two uses of tissue culture. | Preserving rare plant species; producing plants commercially in nurseries.
+Q: What does rooting powder contain? | Plant hormones that help roots grow.
+Q: When must an embryo be split in an embryo transplant? | Before its cells become specialised.
+Q: What is removed from the egg cell in adult cell cloning? | Its nucleus.
+Q: What makes the egg cell start to divide? | An electric shock.
+Q: Who is a cloned animal genetically identical to? | The animal that gave the body cell nucleus.
+SUM: Tissue culture grows identical plants from small groups of cells; it preserves rare species and supplies nurseries.
+SUM: Cuttings are an old, simple way for gardeners to make identical plants.
+SUM: Embryo transplants split an early embryo before its cells specialise and use host mothers.
+SUM: Adult cell cloning: empty egg + adult nucleus + electric shock → embryo → womb.
+SUM: Clones lack variation, so disease is a risk; animal cloning has low success and raises ethical issues.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.5 "Cloning" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": reproductive cloning by somatic cell nuclear transfer | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+SRC: The Roslin Institute, University of Edinburgh, "Dolly the sheep" | secondary | 2026-12-06 | https://www.ed.ac.uk/roslin/about/dolly
 `;

@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-natural-selection",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Evolution by natural selection",
+ "title": "Natural selection in peppered moths",
+ "caption": "1: moths on dark bark vary, some pale, some dark. 2: birds eat the pale moths they can see. 3: the dark moths survive and breed. 4: they pass on their alleles, so the next generation has more dark moths.",
+ "alt": "Four panels, each showing moths on a patch of dark bark. Panel 1: four pale and two dark moths. Panel 2: the same, with a bird swooping at a pale moth. Panel 3: only the two dark moths are left. Panel 4: five dark moths and one pale one.",
+ "description": [
+  "Variation.",
+  "A predator selects.",
+  "The best suited survive and breed.",
+  "Their alleles spread."
+ ],
+ "template": "naturalSelection",
+ "labels": [
+  "variation",
+  "predator",
+  "survive",
+  "offspring"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "darkIncreases",
+   "text": "the next generation has more dark moths"
+  }
+ ]
+}

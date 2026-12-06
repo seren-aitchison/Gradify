@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-222 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **41 strong** (a lesson that very likely teaches it), **129 moderate** (a related lesson, which may teach all or part of it) and **52 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+195 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **39 strong** (a lesson that very likely teaches it), **109 moderate** (a related lesson, which may teach all or part of it) and **47 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -46,10 +46,10 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 4.3 Infection and response | 48 | 48 | 0 | 0 | 0 |
 | 4.4 Bioenergetics | 27 | 27 | 0 | 0 | 0 |
 | 4.5 Homeostasis and response | 81 | 2 | 17 | 42 | 20 |
-| 4.6 Inheritance, variation and evolution | 110 | 46 | 10 | 44 | 10 |
+| 4.6 Inheritance, variation and evolution | 110 | 73 | 8 | 24 | 5 |
 | 4.7 Ecology | 81 | 2 | 14 | 43 | 22 |
 
-### Likely gaps (52)
+### Likely gaps (47)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
@@ -75,11 +75,6 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.5.3.7.b | Negative feedback | content; HT | 48 | u07-09 Endocrine system |
 | 4.5.3.7.c | Negative feedback | content; HT | 48 | u07-09 Endocrine system |
 | 4.5.4.2.c | Use of plant hormones | content; HT, bio only | 49 | u08-20 Auxins |
-| 4.6.2.1.d | Variation | content | 56 | u04-22 Genotype and phenotype |
-| 4.6.2.3.d | Selective breeding | content | 57 | u01-04 The characteristics of life |
-| 4.6.2.4.a | Genetic engineering | skill | 58 | u12-01 Foundations of biotechnology |
-| 4.6.2.4.j | Genetic engineering | content; HT | 58 | u09-06 Bacterial genetics |
-| 4.6.2.5.a | Cloning | content; bio only | 59 | u14-07 Cell culture |
 | 4.6.3.3.e | The understanding of genetics | content; bio only | 61 | u04-02 DNA structure |
 | 4.6.3.5.b | Fossils | content | 62 | u06-19 Fossil evidence |
 | 4.6.3.5.c | Fossils | content | 62 | u06-01 Origins of evolutionary thought |
@@ -108,17 +103,16 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (42)
+### Lessons proposed for several statements (36)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
-| u06-01 Origins of evolutionary thought | 14 | 4 | 4.6.2.2.a, 4.6.2.2.b, 4.6.2.2.c, 4.6.3.1.a, 4.6.3.1.b, 4.6.3.1.c, 4.6.3.1.d, 4.6.3.2.a, 4.6.3.2.b, 4.6.3.2.c, 4.6.3.2.d, 4.6.3.2.e, 4.6.3.3.f, 4.6.3.4.b |
 | u07-31 Reproductive system | 12 | 3 | 4.5.3.4.a, 4.5.3.4.b, 4.5.3.4.c, 4.5.3.4.d, 4.5.3.4.e, 4.5.3.4.f, 4.5.3.4.g, 4.5.3.5.a, 4.5.3.5.b, 4.5.3.6.a, 4.5.3.6.b, 4.5.3.6.c |
+| u06-01 Origins of evolutionary thought | 11 | 2 | 4.6.3.1.a, 4.6.3.1.b, 4.6.3.1.c, 4.6.3.1.d, 4.6.3.2.a, 4.6.3.2.b, 4.6.3.2.c, 4.6.3.2.d, 4.6.3.2.e, 4.6.3.3.f, 4.6.3.4.b |
 | u07-07 Central nervous system | 10 | 2 | 4.5.1.d, 4.5.1.e, 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.2.a, 4.5.2.2.b, 4.5.2.2.c, 4.5.3.7.a |
 | u01-17 Graphs and data presentation | 9 | 5 | 4.5.2.1.e, 4.5.3.3.j, 4.6.3.5.e, 4.7.1.1.g, 4.7.1.2.a, 4.7.1.2.c, 4.7.1.3.a, 4.7.1.3.c, 4.7.2.1.g |
-| u08-34 Plant biotechnology | 9 | 0 | 4.6.2.4.b, 4.6.2.4.d, 4.6.2.4.f, 4.6.2.4.g, 4.6.2.4.h, 4.6.2.4.i, 4.7.5.4.a, 4.7.5.4.b, 4.7.5.4.d |
 | u11-06 Food chains | 9 | 0 | 4.7.2.1.a, 4.7.2.1.b, 4.7.2.1.e, 4.7.2.1.f, 4.7.4.1.b, 4.7.4.1.c, 4.7.4.1.d, 4.7.4.1.e, 4.7.4.1.f |
 | u07-09 Endocrine system | 8 | 0 | 4.5.1.c, 4.5.1.d, 4.5.3.1.a, 4.5.3.1.b, 4.5.3.1.c, 4.5.3.1.d, 4.5.3.2.c, 4.5.3.3.l |
 | u11-09 Trophic levels | 8 | 5 | 4.7.2.1.a, 4.7.4.1.a, 4.7.4.2.a, 4.7.4.2.b, 4.7.4.3.a, 4.7.4.3.c, 4.7.4.3.f, 4.7.4.3.g |
@@ -127,7 +121,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u07-25 Kidney function | 7 | 3 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.i, 4.5.3.3.k, 4.5.3.3.l |
 | u07-24 Renal system | 6 | 2 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.k, 4.5.3.3.m |
 | u11-08 Energy flow | 6 | 2 | 4.7.4.3.b, 4.7.4.3.c, 4.7.4.3.d, 4.7.4.3.f, 4.7.4.3.g, 4.7.5.2.a |
-| u12-01 Foundations of biotechnology | 6 | 0 | 4.6.2.3.a, 4.6.2.3.b, 4.6.2.3.c, 4.6.2.3.e, 4.6.2.4.e, 4.6.2.4.i |
 | u01-05 Classification and taxonomy | 5 | 1 | 4.6.3.6.a, 4.6.4.b, 4.6.4.c, 4.6.4.d, 4.6.4.g |
 | u07-03 Nervous system | 5 | 1 | 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.1.e |
 | u07-33 Skin and thermoregulation | 5 | 0 | 4.5.2.4.a, 4.5.2.4.b, 4.5.2.4.c, 4.5.2.4.d, 4.5.3.3.c |
@@ -135,17 +128,14 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-26 Climate change and ecosystems | 4 | 2 | 4.6.3.6.a, 4.6.3.6.b, 4.7.2.4.a, 4.7.2.4.b |
 | u11-30 Sustainable ecosystems | 4 | 0 | 4.7.5.1.a, 4.7.5.1.b, 4.7.5.1.d, 4.7.5.3.b |
 | u04-20 Mendelian genetics | 3 | 0 | 4.6.3.3.a, 4.6.3.3.b, 4.6.3.3.d |
-| u04-22 Genotype and phenotype | 3 | 0 | 4.6.2.1.a, 4.6.2.1.b, 4.6.2.1.c |
-| u06-04 Adaptation | 3 | 0 | 4.6.2.2.c, 4.7.1.4.a, 4.7.1.4.b |
 | u08-29 Fertilisation | 3 | 0 | 4.5.4.2.a, 4.5.4.2.b, 4.5.4.2.e |
+| u08-34 Plant biotechnology | 3 | 0 | 4.7.5.4.a, 4.7.5.4.b, 4.7.5.4.d |
 | u11-01 Introduction to ecology | 3 | 2 | 4.7.1.1.a, 4.7.1.1.c, 4.7.2.2.a |
 | u11-07 Food webs | 3 | 0 | 4.7.4.1.a, 4.7.5.1.a, 4.7.5.1.b |
 | u11-21 Biodiversity | 3 | 1 | 4.7.3.1.a, 4.7.3.1.b, 4.7.3.6.a |
 | u01-06 The three domains of life | 2 | 0 | 4.6.4.a, 4.6.4.f |
-| u02-26 Stem cells | 2 | 0 | 4.6.2.5.c, 4.6.2.5.d |
 | u03-27 Factors affecting enzyme activity | 2 | 0 | 4.5.1.c, 4.7.2.3.a |
-| u06-03 Natural selection | 2 | 0 | 4.6.2.2.c, 4.6.3.4.b |
-| u06-12 Speciation | 2 | 0 | 4.6.2.2.d, 4.6.3.2.e |
+| u06-04 Adaptation | 2 | 0 | 4.7.1.4.a, 4.7.1.4.b |
 | u06-19 Fossil evidence | 2 | 0 | 4.6.3.5.a, 4.6.3.5.d |
 | u07-02 Homeostasis | 2 | 1 | 4.5.3.7.d, 4.7.3.6.a |
 | u08-19 Plant hormones | 2 | 2 | 4.5.4.2.a, 4.5.4.2.b |
@@ -155,9 +145,8 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-14 Water cycle | 2 | 0 | 4.7.2.2.c, 4.7.2.2.d |
 | u11-17 Predation | 2 | 0 | 4.7.2.1.f, 4.7.2.1.g |
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
-| u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 
-312 of 448 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+322 of 453 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -493,33 +482,33 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.6.1.8.b | Sex determination | content | 55 | Provisionally mapped — awaiting verification | strong | u15-57 |
 | 4.6.1.8.c | Sex determination | skill | 55 | Provisionally mapped — awaiting verification | strong | u15-57 |
 | 4.6.1.8.d | Sex determination | skill | 55 | Provisionally mapped — awaiting verification | strong | u15-57 |
-| 4.6.2.1.a | Variation | skill | 56 | Awaiting verification | moderate | u04-22 |
-| 4.6.2.1.b | Variation | content | 56 | Awaiting verification | moderate | u04-22 |
-| 4.6.2.1.c | Variation | skill | 56 | Awaiting verification | moderate | u04-22, u04-34, u06-05 |
-| 4.6.2.1.d | Variation | content | 56 | Awaiting verification | likely gap | none (nearest u04-22) |
-| 4.6.2.2.a | Evolution | skill | 56 | Awaiting verification | strong | u06-01 |
-| 4.6.2.2.b | Evolution | content | 56 | Awaiting verification | strong | u06-01 |
-| 4.6.2.2.c | Evolution | skill | 56 | Awaiting verification | moderate | u06-01, u06-04, u06-03 |
-| 4.6.2.2.d | Evolution | content | 56 | Awaiting verification | moderate | u06-12 |
-| 4.6.2.3.a | Selective breeding | skill | 57 | Awaiting verification | moderate | u12-01 |
-| 4.6.2.3.b | Selective breeding | content | 57 | Awaiting verification | moderate | u12-01 |
-| 4.6.2.3.c | Selective breeding | content | 57 | Awaiting verification | moderate | u12-01 |
-| 4.6.2.3.d | Selective breeding | content | 57 | Awaiting verification | likely gap | none (nearest u01-04) |
-| 4.6.2.3.e | Selective breeding | content | 57 | Awaiting verification | moderate | u12-01 |
-| 4.6.2.4.a | Genetic engineering | skill | 58 | Awaiting verification | likely gap | none (nearest u12-01) |
-| 4.6.2.4.b | Genetic engineering | content | 58 | Awaiting verification | moderate | u08-34 |
-| 4.6.2.4.c | Genetic engineering | content | 58 | Awaiting verification | moderate | u02-07 |
-| 4.6.2.4.d | Genetic engineering | skill | 58 | Awaiting verification | moderate | u08-34, u09-30 |
-| 4.6.2.4.e | Genetic engineering | content | 58 | Awaiting verification | moderate | u12-01, u12-04 |
-| 4.6.2.4.f | Genetic engineering | content | 58 | Awaiting verification | moderate | u08-34 |
-| 4.6.2.4.g | Genetic engineering | content | 58 | Awaiting verification | moderate | u08-34 |
-| 4.6.2.4.h | Genetic engineering | content | 58 | Awaiting verification | moderate | u08-34 |
-| 4.6.2.4.i | Genetic engineering | skill; HT | 58 | Awaiting verification | moderate | u12-01, u08-34, u12-04 |
-| 4.6.2.4.j | Genetic engineering | content; HT | 58 | Awaiting verification | likely gap | none (nearest u09-06) |
-| 4.6.2.5.a | Cloning | content; bio only | 59 | Awaiting verification | likely gap | none (nearest u14-07) |
-| 4.6.2.5.b | Cloning | content; bio only | 59 | Awaiting verification | moderate | u05-03 |
-| 4.6.2.5.c | Cloning | content; bio only | 59 | Awaiting verification | moderate | u02-26, u02-03 |
-| 4.6.2.5.d | Cloning | content; bio only | 59 | Awaiting verification | moderate | u02-26 |
+| 4.6.2.1.a | Variation | skill | 56 | Provisionally mapped — awaiting verification | moderate | u15-58 |
+| 4.6.2.1.b | Variation | content | 56 | Provisionally mapped — awaiting verification | moderate | u15-58 |
+| 4.6.2.1.c | Variation | skill | 56 | Provisionally mapped — awaiting verification | moderate | u15-58 |
+| 4.6.2.1.d | Variation | content | 56 | Provisionally mapped — awaiting verification | none | u15-58 |
+| 4.6.2.2.a | Evolution | skill | 56 | Provisionally mapped — awaiting verification | strong | u15-59 |
+| 4.6.2.2.b | Evolution | content | 56 | Provisionally mapped — awaiting verification | strong | u15-59 |
+| 4.6.2.2.c | Evolution | skill | 56 | Provisionally mapped — awaiting verification | moderate | u15-59 |
+| 4.6.2.2.d | Evolution | content | 56 | Provisionally mapped — awaiting verification | moderate | u15-59 |
+| 4.6.2.3.a | Selective breeding | skill | 57 | Provisionally mapped — awaiting verification | moderate | u15-60 |
+| 4.6.2.3.b | Selective breeding | content | 57 | Provisionally mapped — awaiting verification | moderate | u15-60 |
+| 4.6.2.3.c | Selective breeding | content | 57 | Provisionally mapped — awaiting verification | moderate | u15-60 |
+| 4.6.2.3.d | Selective breeding | content | 57 | Provisionally mapped — awaiting verification | none | u15-60 |
+| 4.6.2.3.e | Selective breeding | content | 57 | Provisionally mapped — awaiting verification | moderate | u15-60 |
+| 4.6.2.4.a | Genetic engineering | skill | 58 | Provisionally mapped — awaiting verification | none | u15-61 |
+| 4.6.2.4.b | Genetic engineering | content | 58 | Provisionally mapped — awaiting verification | moderate | u15-61 |
+| 4.6.2.4.c | Genetic engineering | content | 58 | Provisionally mapped — awaiting verification | moderate | u15-61 |
+| 4.6.2.4.d | Genetic engineering | skill | 58 | Provisionally mapped — awaiting verification | moderate | u15-61 |
+| 4.6.2.4.e | Genetic engineering | content | 58 | Provisionally mapped — awaiting verification | moderate | u15-61 |
+| 4.6.2.4.f | Genetic engineering | content | 58 | Provisionally mapped — awaiting verification | moderate | u15-61 |
+| 4.6.2.4.g | Genetic engineering | content | 58 | Provisionally mapped — awaiting verification | moderate | u15-61 |
+| 4.6.2.4.h | Genetic engineering | content | 58 | Provisionally mapped — awaiting verification | moderate | u15-61 |
+| 4.6.2.4.i | Genetic engineering | skill; HT | 58 | Provisionally mapped — awaiting verification | moderate | u15-61 |
+| 4.6.2.4.j | Genetic engineering | content; HT | 58 | Provisionally mapped — awaiting verification | none | u15-61 |
+| 4.6.2.5.a | Cloning | content; bio only | 59 | Provisionally mapped — awaiting verification | none | u15-62 |
+| 4.6.2.5.b | Cloning | content; bio only | 59 | Provisionally mapped — awaiting verification | moderate | u15-62 |
+| 4.6.2.5.c | Cloning | content; bio only | 59 | Provisionally mapped — awaiting verification | moderate | u15-62 |
+| 4.6.2.5.d | Cloning | content; bio only | 59 | Provisionally mapped — awaiting verification | moderate | u15-62 |
 | 4.6.3.1.a | Theory of evolution | content; bio only | 60 | Awaiting verification | moderate | u06-01 |
 | 4.6.3.1.b | Theory of evolution | content; bio only | 60 | Awaiting verification | moderate | u06-01 |
 | 4.6.3.1.c | Theory of evolution | content; bio only | 60 | Awaiting verification | moderate | u06-01 |
