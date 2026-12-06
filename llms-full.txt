@@ -1885,6 +1885,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Ecological validity: The extent to which findings apply to real-life settings (https://getgradify.com/terms/ecological-validity/)
 - Ecosystem: A community of organisms together with their physical environment (https://getgradify.com/terms/ecosystem/)
 - Effect size: The magnitude of a difference or relationship (https://getgradify.com/terms/effect-size/)
+- Efficacy: How well a drug works (https://getgradify.com/terms/efficacy/)
 - Efficiency: The ratio of useful output power to input power (https://getgradify.com/terms/efficiency/)
 - eGFR: Estimated glomerular filtration rate calculated from serum creatinine, age and sex, valid only when function is stable (https://getgradify.com/terms/egfr/)
 - EHC plan: An education, health and care plan for a child or young person with special educational needs (England) (https://getgradify.com/terms/ehc-plan/)

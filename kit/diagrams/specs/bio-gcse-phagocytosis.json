@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-phagocytosis",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Human defence systems",
+ "title": "Phagocytosis",
+ "caption": "A phagocyte, a type of white blood cell, moves towards a pathogen, surrounds and engulfs it, and digests it with enzymes.",
+ "alt": "Four boxes in a line: a phagocyte finds a pathogen; it surrounds and engulfs it; enzymes digest it; the pathogen is destroyed.",
+ "description": [
+  "A phagocyte, a type of white blood cell, moves towards a pathogen.",
+  "It surrounds the pathogen and takes it into the cell.",
+  "Enzymes inside the phagocyte digest the pathogen.",
+  "The pathogen is destroyed."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "phagocyte finds pathogen",
+   "sub": "a white blood cell",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "engulfs it",
+   "sub": "surrounds it with its membrane",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "digests it",
+   "sub": "with enzymes",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "pathogen destroyed",
+   "sub": "",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  }
+ ]
+}

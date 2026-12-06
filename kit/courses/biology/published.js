@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -44,7 +44,11 @@ export const PUBLISHED = {
   "u15-36": "Communicable diseases",
   "u15-37": "Viral diseases",
   "u15-38": "Bacterial diseases",
-  "u15-39": "Fungal and protist diseases"
+  "u15-39": "Fungal and protist diseases",
+  "u15-40": "Human defence systems",
+  "u15-41": "Vaccination",
+  "u15-42": "Antibiotics and painkillers",
+  "u15-43": "Discovering and testing new drugs"
  },
  "lessons": {
   "u15-01": {
@@ -565,6 +569,62 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.3.1.4.a",
     "aqa-gcse-biology:4.3.1.5.a",
     "aqa-gcse-biology:4.3.1.5.b"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-40": {
+   "topic": "biology/human-defence-systems",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "1bcf8eca015f7e68",
+   "reqs": [
+    "aqa-gcse-biology:4.3.1.6.a",
+    "aqa-gcse-biology:4.3.1.6.b",
+    "aqa-gcse-biology:4.3.1.6.c",
+    "aqa-gcse-biology:4.3.1.6.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-41": {
+   "topic": "biology/vaccination",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "2074f4e75f1e422f",
+   "reqs": [
+    "aqa-gcse-biology:4.3.1.7.b",
+    "aqa-gcse-biology:4.3.1.7.a",
+    "aqa-gcse-biology:4.3.1.7.c"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-42": {
+   "topic": "biology/antibiotics-and-painkillers",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "674a9107348863bd",
+   "reqs": [
+    "aqa-gcse-biology:4.3.1.8.a",
+    "aqa-gcse-biology:4.3.1.8.b",
+    "aqa-gcse-biology:4.3.1.8.c",
+    "aqa-gcse-biology:4.3.1.8.d",
+    "aqa-gcse-biology:4.3.1.8.e",
+    "aqa-gcse-biology:4.3.1.8.f"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-43": {
+   "topic": "biology/discovering-and-testing-new-drugs",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "71b5198ba6f2e976",
+   "reqs": [
+    "aqa-gcse-biology:4.3.1.9.a",
+    "aqa-gcse-biology:4.3.1.9.b",
+    "aqa-gcse-biology:4.3.1.9.c",
+    "aqa-gcse-biology:4.3.1.9.d",
+    "aqa-gcse-biology:4.3.1.9.e",
+    "aqa-gcse-biology:4.3.1.9.f",
+    "aqa-gcse-biology:4.3.1.9.g"
    ],
    "publishedOn": "2026-12-06"
   }
