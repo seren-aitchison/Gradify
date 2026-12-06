@@ -107,7 +107,7 @@ export function citeBlock(name, href, date) {
     </details>`;
 }
 
-export function page({ path, title: rawTitle, description: rawDesc, crumbs = [], body, schema = [], updated = null, updatedLabel = "Last updated", ogType = "article", noindex = false, head = "", share = true, cta = true, cite = null }) {
+export function page({ path, title: rawTitle, description: rawDesc, crumbs = [], body, schema = [], updated = null, updatedLabel = "Last updated", ogType = "article", noindex = false, head = "", share = true, cta = true, cite = null, lang = "en-GB" }) {
   const title = fitTitle(rawTitle), description = fitDesc(rawDesc);
   const canonical = url(path);
   const trail = [["Home", ""], ...crumbs];
@@ -120,7 +120,7 @@ export function page({ path, title: rawTitle, description: rawDesc, crumbs = [],
   const IMAGED = new Set(["Article", "LearningResource", "Course", "HowTo", "WebPage", "CollectionPage", "DefinedTerm", "Quiz", "SoftwareApplication", "WebApplication"]);
   const graph = [crumbLd, speak, ...schema.map((s) => ({ "@context": "https://schema.org", ...s, ...(IMAGED.has(s["@type"]) && !s.image ? { image: ogFor(path) } : {}) }))].filter(Boolean);
   return `<!doctype html>
-<html lang="en-GB">
+<html lang="${lang}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -128,7 +128,7 @@ export function page({ path, title: rawTitle, description: rawDesc, crumbs = [],
   <meta name="description" content="${esc(description)}">
   ${noindex ? '<meta name="robots" content="noindex, follow">' : '<meta name="robots" content="max-image-preview:large">'}
   <link rel="canonical" href="${canonical}">
-  <link rel="alternate" hreflang="en-GB" href="${canonical}">
+  <link rel="alternate" hreflang="${lang}" href="${canonical}">
   <link rel="alternate" hreflang="x-default" href="${canonical}">
   <link rel="alternate" type="application/rss+xml" title="Gradify: new study guides and tools" href="${ORIGIN}/feed.xml">
   <meta property="og:title" content="${esc(title)}">
@@ -136,7 +136,7 @@ export function page({ path, title: rawTitle, description: rawDesc, crumbs = [],
   <meta property="og:type" content="${ogType}">
   <meta property="og:url" content="${canonical}">
   <meta property="og:site_name" content="Gradify">
-  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale" content="${lang.replace("-", "_")}">
   <meta property="og:image" content="${ogFor(path)}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -164,7 +164,7 @@ export function page({ path, title: rawTitle, description: rawDesc, crumbs = [],
   </div>
   <main id="main" class="seo">
     ${breadcrumbs}
-    ${updated ? `<p class="updated">${esc(updatedLabel)} <time datetime="${updated}">${longDate(updated)}</time></p>` : ""}
+    ${updated ? `<p class="updated">${esc(updatedLabel)} <time datetime="${updated}">${lang === "en-US" ? new Date(`${updated}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }) : longDate(updated)}</time></p>` : ""}
     ${body}
     ${keyTermLinks(path, body)}
     ${cite ? citeBlock(cite, canonical, updated || "2026-11-23") : ""}
@@ -187,6 +187,17 @@ export const CTA = actionCard({
 });
 
 /** an FAQ block as HTML, and its FAQPage structured data */
+/**
+ * Google's Education Q&A markup for a flashcard set that's visible on the page: a Quiz of Flashcard questions
+ * (developers.google.com/search/docs/appearance/structured-data/education-qa). Only cards shown in the HTML go in.
+ * cards: [[front, back]] as plain text
+ */
+export function flashcardQuiz(name, about, cards, educationalLevel) {
+  const list = cards.filter(([f, b]) => String(f).trim() && String(b).trim());
+  if (!list.length) return null;
+  return { "@type": "Quiz", name, about: { "@type": "Thing", name: about }, ...(educationalLevel ? { educationalLevel } : {}),
+    hasPart: list.map(([f, b]) => ({ "@type": "Question", eduQuestionType: "Flashcard", text: String(f), acceptedAnswer: { "@type": "Answer", text: String(b) } })) };
+}
 export function faq(items, heading = "Questions") {
   return {
     html: `<section class="faq-block" aria-labelledby="faq-h"><h2 id="faq-h">${esc(heading)}</h2>${items.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${a}</p></details>`).join("")}</section>`,

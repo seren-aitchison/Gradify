@@ -245,7 +245,7 @@ function goodGpa() {
   ];
   const f = faq(qs);
   return {
-    path: "what-is-a-good-gpa/index.html", title: "What Is a Good GPA? High School and College · Gradify", updated: "2026-12-06",
+    path: "what-is-a-good-gpa/index.html", lang: "en-US", title: "What Is a Good GPA? High School and College · Gradify", updated: "2026-12-06",
     description: "What counts as a good GPA in high school, college, and for medical or law school: the national average (3.11), what 3.0 and 3.5 open up, the 2.0 line for financial aid, with sources.",
     crumbs: [["What is a good GPA?", "what-is-a-good-gpa/"]],
     body: `<h1>What is a good GPA?</h1>
@@ -275,7 +275,7 @@ function goodGpa() {
     <h2>Weighted or unweighted?</h2>
     <p>A weighted GPA adds points for honors, AP, IB or dual-enrollment classes (often +0.5 and +1.0), so it can go above 4.0. Compare like with like: a 4.2 weighted and a 3.8 unweighted can be the same record. The <a href="/tools/gpa-calculator/">GPA calculator</a> shows both.</p>
     <h2>Raising your GPA</h2>
-    <p>Every new credit is diluted by the ones before it, so GPA moves fastest early. To see what this semester can do, add your current GPA and credits to the <a href="/tools/gpa-calculator/">calculator</a>. For a single class, the <a href="/tools/final-grade-calculator/">final grade calculator</a> shows what you need on the final. The <a href="/guides/active-recall/">active recall guide</a> covers one of the best-supported ways to revise.</p>
+    <p>Every new credit is diluted by the ones before it, so GPA moves fastest early. To see what this semester can do, add your current GPA and credits to the <a href="/tools/gpa-calculator/">calculator</a>. For a single class, the <a href="/tools/final-grade-calculator/">final grade calculator</a> shows what you need on the final. The <a href="/guides/active-recall/">active recall guide</a> covers one of the best-supported ways to study.</p>
     ${f.html}
     <h2>Sources</h2><ul class="small">${GPA_SOURCES.map(([u, t]) => `<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}</ul>
     ${related("Grades and finals", [["tools/gpa-calculator/", "GPA calculator", "weighted, unweighted and cumulative"], ["tools/final-grade-calculator/", "Final grade calculator", "what you need on your final"], ["tools/weighted-grade-calculator/", "Weighted grade calculator", "where you stand in a class"]])}`,
@@ -292,28 +292,28 @@ const NOTE_SOURCES = [
 ];
 function takeNotes() {
   const qs = [
-    ["What is the best way to take notes in college?", "Write the structure, the examples and anything the lecturer stresses, in your own words, rather than everything that's said. Leave room to add to them, and within a day turn the main points into questions you answer from memory. The method (Cornell, outline, map) matters less than reviewing them that way."],
-    ["Is it better to take notes by hand or on a laptop?", "A 2014 study found students who wrote by hand did better on conceptual questions, but a 2019 replication found little or no difference. What helps is summarising in your own words rather than copying verbatim, whichever you use, and not having other tabs open."],
-    ["How do I take notes from a textbook?", "Skim the headings first, then read one section at a time. Close the book and write what you remember, then check and fill the gaps in another colour. Those gaps are what to revise."],
-    ["What is the Cornell method?", "Divide the page into a narrow left column, a wide right column and a strip at the bottom. Take notes on the right, write questions or cue words on the left after class, and summarise the page at the bottom. To revise, cover the right column and answer the questions."],
+    ["What is the best way to take notes in college?", "Write the structure, the examples and anything the professor stresses, in your own words, rather than everything that's said. Leave room to add to them, and within a day turn the main points into questions you answer from memory. The method (Cornell, outline, map) matters less than reviewing them that way."],
+    ["Is it better to take notes by hand or on a laptop?", "A 2014 study found students who wrote by hand did better on conceptual questions, but a 2019 replication found little or no difference. What helps is summarizing in your own words rather than copying verbatim, whichever you use, and not having other tabs open."],
+    ["How do I take notes from a textbook?", "Skim the headings first, then read one section at a time. Close the book and write what you remember, then check and fill the gaps in another color. Those gaps are what to review."],
+    ["What is the Cornell method?", "Divide the page into a narrow left column, a wide right column and a strip at the bottom. Take notes on the right, write questions or cue words on the left after class, and summarize the page at the bottom. To review, cover the right column and answer the questions."],
   ];
   const f = faq(qs);
   return {
-    path: "how-to-take-notes/index.html", title: "How to Take Notes in College: Methods That Work · Gradify", updated: "2026-12-06",
+    path: "how-to-take-notes/index.html", lang: "en-US", title: "How to Take Notes in College: Methods That Work · Gradify", updated: "2026-12-06",
     description: "How to take notes in lectures and from textbooks: what to write down, the Cornell, outline and mapping methods, laptop or handwriting, and the review that makes notes stick.",
     crumbs: [["How to take notes", "how-to-take-notes/"]],
     body: `<h1>How to take notes</h1>
-    <p class="answer">Don't try to write everything down. Note the structure, the examples and whatever the lecturer stresses, in your own words, and leave space to fill in later. Then, within a day, turn the main points into questions and answer them from memory: notes help most when you test yourself on them, not when you reread them.</p>
+    <p class="answer">Don't try to write everything down. Note the structure, the examples and whatever the professor stresses, in your own words, and leave space to fill in later. Then, within a day, turn the main points into questions and answer them from memory: notes help most when you test yourself on them, not when you reread them.</p>
     <h2>In a lecture or class</h2>
     <ul>
       <li><b>Before:</b> skim the slides or reading so the main headings are familiar. You'll write less and follow more.</li>
-      <li><b>During:</b> write headings, key terms, examples and anything the lecturer repeats, writes on the board or says will be on the exam. Use abbreviations, and mark what you missed with a "?" to check later.</li>
-      <li><b>After, within a day:</b> fill the gaps from the slides or a classmate, then write a question for each main point. Answering those questions later is the revision.</li>
+      <li><b>During:</b> write headings, key terms, examples and anything the professor repeats, writes on the board or says will be on the exam. Use abbreviations, and mark what you missed with a "?" to check later.</li>
+      <li><b>After, within a day:</b> fill the gaps from the slides or a classmate, then write a question for each main point. Answering those questions later is your review.</li>
     </ul>
     <h2>Which method to use</h2>
     <div class="scroll"><table><thead><tr><th>Method</th><th>How it works</th><th>Best for</th></tr></thead><tbody>
       <tr><td><a href="/glossary/cornell-notes/">Cornell</a></td><td>Notes on the right, questions or cue words on the left after class, a summary at the bottom</td><td>Lectures you'll be tested on: the questions column is built-in self-testing</td></tr>
-      <tr><td>Outline</td><td>Headings and indented points</td><td>Well-organised lectures and textbook chapters</td></tr>
+      <tr><td>Outline</td><td>Headings and indented points</td><td>Well-organized lectures and textbook chapters</td></tr>
       <tr><td>Mapping</td><td>The main idea in the middle, branches for subtopics</td><td>Topics where the links matter, like causes and effects</td></tr>
       <tr><td>Charting</td><td>A table with one row per item and one column per feature</td><td>Comparing things: theories, cases, drugs, organisms</td></tr>
     </tbody></table></div>
@@ -322,13 +322,13 @@ function takeNotes() {
       <li>Skim the headings, summary and questions at the end first.</li>
       <li>Read one section, then close the book.</li>
       <li>Write what you remember, in your own words.</li>
-      <li>Open the book, check, and add what you missed in a different colour. Those additions are what to revise.</li>
+      <li>Open the book, check, and add what you missed in a different color. Those additions are what to review.</li>
     </ol>
     <p>Copying sentences out of the book feels productive but isn't: writing from memory is what shows you what you know.</p>
     <h2>Laptop or handwriting?</h2>
-    <p>A well-known 2014 study found that students who took notes by hand did better on conceptual questions than those who typed, apparently because typists copied lectures word for word. A replication in 2019 found little or no difference between the two. The practical rule from both: summarise in your own words rather than transcribe, whatever you write with, and close other tabs.</p>
+    <p>A well-known 2014 study found that students who took notes by hand did better on conceptual questions than those who typed, apparently because typists copied lectures word for word. A replication in 2019 found little or no difference between the two. The practical rule from both: summarize in your own words rather than transcribe, whatever you write with, and close other tabs.</p>
     <h2>Make your notes do the work</h2>
-    <p>Reading notes again feels like revision but does little for memory. Testing yourself on them does more: in a classic study, students who practised recalling a text remembered more of it a week later than students who reread it. Turn each main point into a question, answer it without looking, and come back to the ones you miss over the following days.</p>
+    <p>Rereading notes feels like studying but does little for memory. Testing yourself on them does more: in a classic study, students who practiced recalling a text remembered more of it a week later than students who reread it. Turn each main point into a question, answer it without looking, and come back to the ones you miss over the following days.</p>
     <p><a class="btn" href="/notes-to-flashcards/">Turn your notes into flashcards</a> <span class="small">Free, in your browser, no sign-up.</span></p>
     ${f.html}
     <h2>Sources</h2><ul class="small">${NOTE_SOURCES.map(([u, t]) => `<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}</ul>

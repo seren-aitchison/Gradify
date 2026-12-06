@@ -90,7 +90,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 
 ## Free tools
 - [Uni grade calculator (UK degree)](https://getgradify.com/tools/degree-classification-calculator/): Your average, classification and what you need for a First or 2:1.
-- [Final exam grade calculator](https://getgradify.com/tools/final-grade-calculator/): The mark you need on the final to hit your target.
+- [Final exam grade calculator](https://getgradify.com/tools/final-grade-calculator/): The score you need on the final to hit your target.
 - [Weighted grade calculator](https://getgradify.com/tools/weighted-grade-calculator/): Your module average from assessments of different weights.
 - [GPA calculator (4.0 scale)](https://getgradify.com/tools/gpa-calculator/): Semester, cumulative, weighted and unweighted GPA from letter grades and credits.
 - [Exam countdown and revision hours](https://getgradify.com/tools/exam-countdown/): Days to go, real study hours left, and a story card to share.
