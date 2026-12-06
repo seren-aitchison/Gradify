@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-287 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **61 strong** (a lesson that very likely teaches it), **163 moderate** (a related lesson, which may teach all or part of it) and **63 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+273 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **56 strong** (a lesson that very likely teaches it), **158 moderate** (a related lesson, which may teach all or part of it) and **59 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -43,22 +43,18 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 |---|---|---|---|---|---|
 | 4.1 Cell biology | 63 | 63 | 0 | 0 | 0 |
 | 4.2 Organisation | 65 | 65 | 0 | 0 | 0 |
-| 4.3 Infection and response | 48 | 34 | 5 | 5 | 4 |
+| 4.3 Infection and response | 48 | 48 | 0 | 0 | 0 |
 | 4.4 Bioenergetics | 27 | 26 | 0 | 1 | 0 |
 | 4.5 Homeostasis and response | 81 | 0 | 17 | 42 | 22 |
 | 4.6 Inheritance, variation and evolution | 110 | 0 | 25 | 70 | 15 |
 | 4.7 Ecology | 81 | 0 | 14 | 45 | 22 |
 
-### Likely gaps (63)
+### Likely gaps (59)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 4.3.2.2.b | Uses of monoclonal antibodies | content; HT, bio only | 34 | u12-21 Biopharmaceuticals |
-| 4.3.3.1.a | Detection and identification of plant diseases | content; HT, bio only | 35 | u08-04 Stems |
-| 4.3.3.1.b | Detection and identification of plant diseases | content; HT, bio only | 35 | u09-17 Pathogenic microorganisms |
-| 4.3.3.2.d | Plant defence responses | content; bio only | 36 | u11-17 Predation |
 | 4.5.1.a | Homeostasis | skill | 40 | u07-02 Homeostasis |
 | 4.5.1.b | Homeostasis | content | 40 | u07-02 Homeostasis |
 | 4.5.2.1.f | Structure and function | skill | 41 | u02-11 Chloroplasts |
@@ -119,7 +115,7 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (64)
+### Lessons proposed for several statements (60)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
@@ -159,12 +155,9 @@ A lesson proposed for many statements is either central to the specification or 
 | u04-21 Dominant and recessive inheritance | 3 | 1 | 4.6.1.6.a, 4.6.1.6.d, 4.6.1.7.a |
 | u06-04 Adaptation | 3 | 0 | 4.6.2.2.c, 4.7.1.4.a, 4.7.1.4.b |
 | u08-29 Fertilisation | 3 | 0 | 4.5.4.2.a, 4.5.4.2.b, 4.5.4.2.e |
-| u08-33 Plant responses to stress | 3 | 2 | 4.3.3.2.a, 4.3.3.2.b, 4.3.3.2.c |
 | u11-01 Introduction to ecology | 3 | 2 | 4.7.1.1.a, 4.7.1.1.c, 4.7.2.2.a |
 | u11-07 Food webs | 3 | 0 | 4.7.4.1.a, 4.7.5.1.a, 4.7.5.1.b |
 | u11-21 Biodiversity | 3 | 1 | 4.7.3.1.a, 4.7.3.1.b, 4.7.3.6.a |
-| u12-16 Recombinant proteins | 3 | 0 | 4.3.2.1.a, 4.3.2.1.b, 4.3.2.1.c |
-| u12-21 Biopharmaceuticals | 3 | 2 | 4.3.2.1.a, 4.3.2.2.a, 4.3.2.2.c |
 | u01-02 Characteristics of living organisms | 2 | 0 | 4.6.1.6.f, 4.7.1.1.d |
 | u01-06 The three domains of life | 2 | 0 | 4.6.4.a, 4.6.4.f |
 | u01-19 Sampling methods | 2 | 0 | 4.7.2.1.RP9, 4.7.5.1.b |
@@ -178,7 +171,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u06-12 Speciation | 2 | 0 | 4.6.2.2.d, 4.6.3.2.e |
 | u06-19 Fossil evidence | 2 | 0 | 4.6.3.5.a, 4.6.3.5.d |
 | u07-02 Homeostasis | 2 | 1 | 4.5.3.7.d, 4.7.3.6.a |
-| u08-11 Mineral nutrition | 2 | 0 | 4.3.3.1.d, 4.7.2.2.e |
 | u08-12 Photosynthesis | 2 | 0 | 4.4.1.2.RP6, 4.7.4.3.b |
 | u08-19 Plant hormones | 2 | 2 | 4.5.4.2.a, 4.5.4.2.b |
 | u08-21 Gibberellins | 2 | 1 | 4.5.4.1.b, 4.5.4.2.e |
@@ -190,7 +182,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 
-286 of 434 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+292 of 437 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -358,20 +350,20 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.3.1.9.e | Discovery and development of drugs | content | 33 | Provisionally mapped — awaiting verification | moderate | u15-43 |
 | 4.3.1.9.f | Discovery and development of drugs | content | 33 | Provisionally mapped — awaiting verification | moderate | u15-43 |
 | 4.3.1.9.g | Discovery and development of drugs | content | 33 | Provisionally mapped — awaiting verification | none | u15-43 |
-| 4.3.2.1.a | Producing monoclonal antibodies | skill; HT, bio only | 34 | Awaiting verification | strong | u12-21, u12-16 |
-| 4.3.2.1.b | Producing monoclonal antibodies | content; HT, bio only | 34 | Awaiting verification | moderate | u12-16, u10-12, u07-30 |
-| 4.3.2.1.c | Producing monoclonal antibodies | content; HT, bio only | 34 | Awaiting verification | moderate | u12-16 |
-| 4.3.2.2.a | Uses of monoclonal antibodies | skill; HT, bio only | 34 | Awaiting verification | strong | u12-21 |
-| 4.3.2.2.b | Uses of monoclonal antibodies | content; HT, bio only | 34 | Awaiting verification | likely gap | none (nearest u12-21) |
-| 4.3.2.2.c | Uses of monoclonal antibodies | content; HT, bio only | 34 | Awaiting verification | moderate | u12-21 |
-| 4.3.3.1.a | Detection and identification of plant diseases | content; HT, bio only | 35 | Awaiting verification | likely gap | none (nearest u08-04) |
-| 4.3.3.1.b | Detection and identification of plant diseases | content; HT, bio only | 35 | Awaiting verification | likely gap | none (nearest u09-17) |
-| 4.3.3.1.c | Detection and identification of plant diseases | content; bio only | 35 | Awaiting verification | strong | u09-17 |
-| 4.3.3.1.d | Detection and identification of plant diseases | content; bio only | 35 | Awaiting verification | moderate | u08-11 |
-| 4.3.3.2.a | Plant defence responses | skill; bio only | 36 | Awaiting verification | strong | u08-33 |
-| 4.3.3.2.b | Plant defence responses | content; bio only | 36 | Awaiting verification | moderate | u08-33 |
-| 4.3.3.2.c | Plant defence responses | content; bio only | 36 | Awaiting verification | strong | u08-33 |
-| 4.3.3.2.d | Plant defence responses | content; bio only | 36 | Awaiting verification | likely gap | none (nearest u11-17) |
+| 4.3.2.1.a | Producing monoclonal antibodies | skill; HT, bio only | 34 | Provisionally mapped — awaiting verification | strong | u15-44 |
+| 4.3.2.1.b | Producing monoclonal antibodies | content; HT, bio only | 34 | Provisionally mapped — awaiting verification | moderate | u15-44 |
+| 4.3.2.1.c | Producing monoclonal antibodies | content; HT, bio only | 34 | Provisionally mapped — awaiting verification | moderate | u15-44 |
+| 4.3.2.2.a | Uses of monoclonal antibodies | skill; HT, bio only | 34 | Provisionally mapped — awaiting verification | strong | u15-44 |
+| 4.3.2.2.b | Uses of monoclonal antibodies | content; HT, bio only | 34 | Provisionally mapped — awaiting verification | none | u15-44 |
+| 4.3.2.2.c | Uses of monoclonal antibodies | content; HT, bio only | 34 | Provisionally mapped — awaiting verification | moderate | u15-44 |
+| 4.3.3.1.a | Detection and identification of plant diseases | content; HT, bio only | 35 | Provisionally mapped — awaiting verification | none | u15-45 |
+| 4.3.3.1.b | Detection and identification of plant diseases | content; HT, bio only | 35 | Provisionally mapped — awaiting verification | none | u15-45 |
+| 4.3.3.1.c | Detection and identification of plant diseases | content; bio only | 35 | Provisionally mapped — awaiting verification | strong | u15-45 |
+| 4.3.3.1.d | Detection and identification of plant diseases | content; bio only | 35 | Provisionally mapped — awaiting verification | moderate | u15-45 |
+| 4.3.3.2.a | Plant defence responses | skill; bio only | 36 | Provisionally mapped — awaiting verification | strong | u15-46 |
+| 4.3.3.2.b | Plant defence responses | content; bio only | 36 | Provisionally mapped — awaiting verification | moderate | u15-46 |
+| 4.3.3.2.c | Plant defence responses | content; bio only | 36 | Provisionally mapped — awaiting verification | strong | u15-46 |
+| 4.3.3.2.d | Plant defence responses | content; bio only | 36 | Provisionally mapped — awaiting verification | none | u15-46 |
 | 4.4.1.1.a | Photosynthetic reaction | content | 36 | Provisionally mapped — awaiting verification | moderate | u15-31 |
 | 4.4.1.1.b | Photosynthetic reaction | skill | 36 | Provisionally mapped — awaiting verification | strong | u15-31 |
 | 4.4.1.2.a | Rate of photosynthesis | skill | 37 | Provisionally mapped — awaiting verification | moderate | u15-32 |

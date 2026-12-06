@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -48,7 +48,10 @@ export const PUBLISHED = {
   "u15-40": "Human defence systems",
   "u15-41": "Vaccination",
   "u15-42": "Antibiotics and painkillers",
-  "u15-43": "Discovering and testing new drugs"
+  "u15-43": "Discovering and testing new drugs",
+  "u15-44": "Monoclonal antibodies",
+  "u15-45": "Detecting and identifying plant diseases",
+  "u15-46": "Plant defences"
  },
  "lessons": {
   "u15-01": {
@@ -625,6 +628,47 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.3.1.9.e",
     "aqa-gcse-biology:4.3.1.9.f",
     "aqa-gcse-biology:4.3.1.9.g"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-44": {
+   "topic": "biology/monoclonal-antibodies",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "b639714ed0d3b79f",
+   "reqs": [
+    "aqa-gcse-biology:4.3.2.1.b",
+    "aqa-gcse-biology:4.3.2.1.a",
+    "aqa-gcse-biology:4.3.2.1.c",
+    "aqa-gcse-biology:4.3.2.2.a",
+    "aqa-gcse-biology:4.3.2.2.b",
+    "aqa-gcse-biology:4.3.2.2.c"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-45": {
+   "topic": "biology/detecting-and-identifying-plant-diseases",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "baa8876d24509064",
+   "reqs": [
+    "aqa-gcse-biology:4.3.3.1.a",
+    "aqa-gcse-biology:4.3.3.1.b",
+    "aqa-gcse-biology:4.3.3.1.c",
+    "aqa-gcse-biology:4.3.3.1.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-46": {
+   "topic": "biology/plant-defences",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "df40b854d8154981",
+   "reqs": [
+    "aqa-gcse-biology:4.3.3.2.a",
+    "aqa-gcse-biology:4.3.3.2.b",
+    "aqa-gcse-biology:4.3.3.2.c",
+    "aqa-gcse-biology:4.3.3.2.d"
    ],
    "publishedOn": "2026-12-06"
   }

@@ -3427,4 +3427,226 @@ SUM: Preclinical testing uses cells, tissues and live animals; clinical trials t
 SUM: Low doses come first; later trials find the optimum dose, and double blind trials use a placebo.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.9 "Discovery and development of drugs" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Microbiology, section 14.1 "History of Chemotherapy and Antimicrobial Discovery": Alexander Fleming discovered penicillin from Penicillium mould | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-1-history-of-chemotherapy-and-antimicrobial-discovery
+
+## Monoclonal antibodies
+TIER: AI-checked
+S: Antibodies are so precise that each one sticks to just one kind of molecule. Scientists have learned to make huge amounts of a single antibody and use it as a tool: in pregnancy tests, in the lab, in research and to treat cancer. This lesson explains what monoclonal antibodies are, how they are made using hybridoma cells, what they are used for, and why they haven't lived up to every early hope.
+LV: GCSE · Higher (biology only)
+O: Explain what monoclonal antibodies are and why each one targets a single molecule
+O: Describe how monoclonal antibodies are produced using hybridoma cells
+O: Describe how monoclonal antibodies are used, and evaluate their advantages and drawbacks
+REQ: aqa-gcse-biology:4.3.2.1.b @1
+REQ: aqa-gcse-biology:4.3.2.1.a @2
+REQ: aqa-gcse-biology:4.3.2.1.c @2
+REQ: aqa-gcse-biology:4.3.2.2.a @3
+REQ: aqa-gcse-biology:4.3.2.2.b @3
+REQ: aqa-gcse-biology:4.3.2.2.c @3
+PRE: Human defence systems
+H: What monoclonal antibodies are @1
+HOOK: A cheap plastic pregnancy test gives a clear answer in minutes from a few drops of urine. What inside it makes it so reliable?
+P: As the Human defence systems lesson explained, antibodies are proteins made by white blood cells called **lymphocytes**, and each kind is **specific**. An antibody binds to a molecule called an **antigen**, usually a protein, on the surface of a pathogen or cell. It fits just one **binding site** on one antigen, like a key in a lock.
+P: **Monoclonal antibodies** are many copies of one identical antibody, all made by cells that came from a **single clone**: cells all copied from one original cell. ("Mono" means one; a clone is a group of identical cells.)
+P: Because every copy binds to the same site on the same antigen, monoclonal antibodies can be used to find, or attach to, one **specific chemical** or one type of **cell** in the body, and nothing else.
+!: "Monoclonal antibodies are a kind of cell." They are proteins: antibodies. The clone of cells makes them.
+M1@1: Why does a monoclonal antibody target only one type of molecule? | All copies bind to one binding site on one antigen | They are made by many different lymphocytes | They contain a drug that seeks out the molecule | They are larger than the antibodies made in the body | Monoclonal antibodies are identical copies from one clone of cells, so every copy binds to the same site on one antigen.
+K: **Monoclonal antibodies**: identical antibodies made by a **single clone** of cells; each binds to **one binding site** on **one antigen**, so they target one **specific** chemical or cell.
+H: Making monoclonal antibodies @2
+P: Lymphocytes make antibodies, but they don't divide in the lab. Some **tumour cells** divide again and again, but don't make antibodies. Fusing the two gives a cell that does both.
+D: bio-gcse-mab-production
+- A **mouse** is injected with the chosen antigen. This **stimulates** its **lymphocytes** to make the antibody wanted.
+- The lymphocytes are taken out and **fused** with a kind of **tumour cell**. The fused cell is called a **hybridoma cell**.
+- A hybridoma cell can **divide** like a tumour cell and **make the antibody** like a lymphocyte.
+- A **single** hybridoma cell is **cloned**: it divides to give many identical cells, which all make the same antibody.
+- The antibody is **collected** in large amounts and **purified**.
+!: "The antibodies come from the mouse's blood." The mouse only supplies the lymphocytes. The antibodies are made by hybridoma cells grown in the lab.
+!: "The tumour cells make the antibody." The tumour cell provides the ability to keep dividing. The ability to make the antibody comes from the lymphocyte.
+M2@2: Why are lymphocytes fused with tumour cells to make hybridoma cells? | The tumour cell lets the hybridoma keep dividing | The tumour cell makes the antibody | The tumour cell makes the antibody more specific | The tumour cell stops the mouse becoming ill | Lymphocytes make the antibody but don't divide in the lab; the tumour cell gives the hybridoma the ability to keep dividing.
+SA1@2: Describe how a hybridoma cell is made. | A mouse is injected with an antigen so its lymphocytes make the antibody. The lymphocytes are fused with tumour cells to make hybridoma cells. | Mouse lymphocytes stimulated to make the antibody ; Lymphocytes fused with tumour cells
+K: **Mouse lymphocytes** are stimulated to make the antibody, then **fused** with **tumour cells** to make **hybridoma cells**, which **divide** and **make the antibody**. One hybridoma is **cloned**; the antibody is **collected** and **purified**.
+H: Uses and drawbacks @3
+P: Because they bind to one molecule only, monoclonal antibodies have many uses:
+D: bio-gcse-mab-uses
+- **Diagnosis**: for example, in **pregnancy tests**.
+- **In laboratories**: to find out how much of a **hormone** or other chemical is in a **blood** sample, or to check whether a **pathogen** is present.
+- **In research**: antibodies attached to a **fluorescent dye** bind to one particular molecule, so it glows and can be found or identified in a cell or tissue.
+- **Treating disease**: for **cancer**, the antibody can be joined to a **toxic drug**, a **radioactive substance**, or a chemical that stops cells **growing and dividing**.
+D: bio-gcse-mab-cancer
+P: In cancer treatment, the antibody binds only to the **cancer cells**. So it delivers the substance straight to them, and other body cells aren't harmed, unlike treatments that affect the whole body.
+P: However, monoclonal antibodies have caused **more side effects** than people expected. So far they are **not as widely used** as was hoped when they were first developed. Overall, they are a useful treatment for some cancers, but not a complete answer.
+!: "Monoclonal antibodies destroy the cancer cells on their own." In this kind of treatment, the antibody carries the substance that harms the cancer cells; its job is to deliver it to the right cells.
+M3@3: Why can a drug attached to a monoclonal antibody treat cancer without harming other cells? | The antibody binds only to the cancer cells | The drug only works inside tumour cells | The antibody makes the cancer cells divide faster | The drug is too weak to harm other cells | The antibody binds only to the cancer cells, so the drug it carries is delivered to them and not to other body cells.
+SA2@3: Give one advantage and one disadvantage of using monoclonal antibodies to treat cancer. | Advantage: the drug is delivered only to the cancer cells, so other cells aren't harmed. Disadvantage: they cause more side effects than expected. | Delivered only to cancer cells (other cells unharmed) ; More side effects than expected
+K: Uses: **pregnancy tests**, measuring **hormones** and detecting **pathogens**, finding molecules with a **fluorescent dye**, and carrying drugs to **cancer cells**. Drawback: **more side effects** than expected.
+EXAM4#biology-u15-44-e1@2: Describe how monoclonal antibodies are produced. | 4 | A mouse is injected with an antigen, which stimulates its lymphocytes to make the antibody. The lymphocytes are fused with tumour cells to make hybridoma cells, which divide and make the antibody. A single hybridoma cell is cloned, so all the cells make the same antibody. The antibody is collected and purified. | Mouse lymphocytes stimulated to make the antibody ; Lymphocytes fused with tumour cells to make hybridoma cells ; A single hybridoma cell is cloned ; Antibody collected and purified | Saying the antibody comes from the mouse's blood ; Saying the tumour cell makes the antibody |  | Describe means give the stages in order. One mark for each stage.
+EXAM2#biology-u15-44-e2@1: Explain why monoclonal antibodies can be used to target one specific type of cell. | 2 | All the antibodies are identical, made by one clone of cells. Each binds to one binding site on one antigen, found only on that type of cell. | All the antibodies are identical (one clone) ; → Each binds to one binding site on one antigen | Saying the antibodies are cells ; Not saying what the antibody binds to |  | Explain means give the reason. One mark for identical antibodies, one for linking that to binding one antigen.
+EXAM3#biology-u15-44-e3@3: Evaluate the use of monoclonal antibodies to treat cancer. | 3 | For: the antibody binds only to the cancer cells, so the drug is delivered to them and other cells aren't harmed. Against: they cause more side effects than expected, and are not yet as widely used as hoped. Overall, they are a useful treatment, but not a complete answer. | Binds only to cancer cells, so other cells aren't harmed ; More side effects than expected ; Overall: a useful treatment, but not a complete answer | Giving only advantages ; Saying the antibody destroys the cancer on its own |  | Evaluate means weigh up both sides and reach a judgement. One mark for an advantage, one for a drawback, and one for a conclusion.
+EV: established | Monoclonal antibodies are produced by fusing B lymphocytes from an immunised mouse with myeloma (tumour) cells to make hybridoma cells, which grow continuously while producing antibodies specific to a single epitope; they are used in diagnosis and to treat cancer.
+EV: established | Fluorescently labelled antibodies show the location of a specific protein.
+T: Antigen | A molecule, usually a protein, that an antibody binds to
+T: Monoclonal antibodies | Identical antibodies made by a single clone of cells
+T: Lymphocyte | A white blood cell that makes antibodies
+T: Hybridoma cell | A cell made by fusing a lymphocyte with a tumour cell; it divides and makes an antibody
+T: Clone | A group of genetically identical cells from one original cell
+Q: What are monoclonal antibodies? | Identical antibodies made by a single clone of cells.
+Q: What does a monoclonal antibody bind to? | One binding site on one antigen.
+Q: Which cells are fused to make a hybridoma? | A mouse lymphocyte and a tumour cell.
+Q: What two things can a hybridoma cell do? | Divide and make the antibody.
+Q: Why is a single hybridoma cell cloned? | So all the cells make the same antibody.
+Q: Give one use of monoclonal antibodies in diagnosis. | Pregnancy tests.
+Q: How are monoclonal antibodies used in research? | Attached to a fluorescent dye to find specific molecules.
+Q: What is a drawback of monoclonal antibodies? | More side effects than expected.
+SUM: Monoclonal antibodies are identical antibodies from one clone of cells; each binds one site on one antigen.
+SUM: Mouse lymphocytes are stimulated to make the antibody, then fused with tumour cells to form hybridoma cells.
+SUM: A single hybridoma is cloned; the antibody is collected and purified.
+SUM: Uses: pregnancy tests, measuring hormones, detecting pathogens, research with fluorescent dyes, and treating cancer.
+SUM: They have caused more side effects than expected, so are not yet as widely used as hoped.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.2 "Monoclonal antibodies" (biology only, Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Microbiology, section 20.1 "Polyclonal and Monoclonal Antibody Production": B cells from an immunised mouse are fused with myeloma cells to make hybridomas that grow continuously while producing an antibody to a single epitope; monoclonal antibodies are used to treat cancer | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/20-1-polyclonal-and-monoclonal-antibody-production
+SRC: OpenStax, Microbiology, section 20.2 "Detecting Antigen-Antibody Complexes": fluorescent labelling of antibodies identifies the location of a specific protein | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/20-2-detecting-antigen-antibody-complexes
+
+## Detecting and identifying plant diseases
+TIER: AI-checked
+S: Plants get ill too, and a farmer or gardener who spots the problem early can save a crop. This lesson covers the signs that a plant is diseased, the ways of finding out exactly what is wrong, the kinds of pathogen and pest that attack plants, and two problems that aren't caused by pathogens at all: shortages of mineral ions.
+LV: GCSE · Higher (biology only)
+O: Describe the signs that show a plant may be diseased
+O: Describe how a plant disease can be identified, and name the types of pathogen and pest that attack plants
+O: Explain how nitrate and magnesium deficiencies damage plants
+REQ: aqa-gcse-biology:4.3.3.1.a @1
+REQ: aqa-gcse-biology:4.3.3.1.b @2
+REQ: aqa-gcse-biology:4.3.3.1.c @2
+REQ: aqa-gcse-biology:4.3.3.1.d @3
+PRE: Viral diseases
+PRE: Fungal and protist diseases
+PRE: Monoclonal antibodies
+H: Signs of disease @1
+HOOK: A row of tomato plants is smaller than last year's, and some leaves are pale and blotchy. Is it a disease, a pest, or something missing from the soil? How would you find out?
+P: A plant can't tell you it feels ill, so you look for **signs**. A plant may be diseased if it shows:
+D: bio-gcse-plant-signs
+- **Stunted growth**: it is smaller than it should be.
+- **Spots on leaves**, like those caused by rose black spot.
+- Areas of **decay**, or **rot**.
+- **Growths**: unusual lumps on the plant.
+D: bio-gcse-plant-signs-2
+- **Malformed** stems or leaves: they grow the wrong shape.
+- **Discolouration**: leaves change colour, like the mosaic pattern caused by tobacco mosaic virus.
+- **Pests**, such as insects, on the plant.
+!: "If a plant has yellow leaves, it must have a disease." Yellow leaves can also be caused by a shortage of mineral ions in the soil. Signs show something is wrong; you then need to identify the cause.
+M1@1: Which of these is a sign that a plant may be diseased? | Malformed leaves | Flowers opening in the morning | Leaves bending towards the light | Roots growing downwards | Malformed (wrongly shaped) stems or leaves are a sign of disease. The others are normal plant responses.
+MS2@1: Which of these are signs of plant disease? | Stunted growth ; Areas of rot ; Spots on leaves | Leaves facing the sun ; New shoots in spring ; Seeds forming after flowering | Stunted growth, rot and spots on leaves are signs of disease. The others are normal parts of a plant's growth and life cycle.
+K: Signs of disease: **stunted growth**, **spots** on leaves, **rot**, **growths**, **malformed** stems or leaves, **discolouration**, and **pests**.
+H: Identifying the cause @2
+P: Plants can be infected by **viruses**, **bacteria** and **fungi**, as you saw with tobacco mosaic virus and rose black spot. They can also be attacked by **insects**.
+P: Once you have seen the signs, you can identify the cause in three ways:
+D: bio-gcse-plant-identify
+- Compare the symptoms with a **gardening manual** or **website**.
+- Send infected plants to a **laboratory**, where scientists can identify the pathogen.
+- Use a **testing kit** containing **monoclonal antibodies**. As the Monoclonal antibodies lesson explained, each one binds to one specific antigen, so it shows whether a particular pathogen is there.
+!: "Only microorganisms harm plants." Insects attack plants too, and some carry pathogens from plant to plant.
+M2@2: Why can a testing kit with monoclonal antibodies identify a plant pathogen? | The antibodies bind only to one specific pathogen | The antibodies kill every pathogen in the plant | The antibodies make the plant's leaves change colour | The antibodies work on any pathogen they meet | Each monoclonal antibody binds to one specific antigen, so the kit shows whether that particular pathogen is present.
+SA1@2: Give two ways a gardener could identify the disease affecting a plant. | Compare its symptoms with a gardening manual or website, or send samples of the plant to a laboratory, where the pathogen can be identified. A testing kit with monoclonal antibodies could also be used. | Gardening manual or website ; Laboratory, or a testing kit with monoclonal antibodies
+K: Plants are infected by **viruses**, **bacteria**, **fungi** and attacked by **insects**. Identify the cause with a **gardening manual or website**, a **laboratory**, or **testing kits** with **monoclonal antibodies**.
+H: Ion deficiencies @3
+P: Not every plant problem is caused by a pathogen. Plants take in **mineral ions** from the soil through their roots, and a shortage of an ion is called a **deficiency**.
+D: bio-gcse-ion-deficiency
+- **Nitrate deficiency**: plants use **nitrate ions** to make **proteins**, which they need for growth. Without enough nitrate, the plant can't make enough protein, so it shows **stunted growth**.
+- **Magnesium deficiency**: plants need **magnesium ions** for **photosynthesis**. Without enough, the leaves turn yellow. This yellowing is called **chlorosis**.
+P: Because these signs look like disease, a gardener may need to rule out deficiencies, for example by testing the soil or adding fertiliser, before blaming a pathogen.
+!: "Ion deficiencies are caught from other plants." They are caused by a shortage of ions in the soil, not by a pathogen, so they can't spread from plant to plant.
+M3@3: A plant has stunted growth but no spots, rot or pests. Which ion is it most likely to be short of? | Nitrate | Magnesium | Sodium | Chloride | Plants use nitrate ions to make proteins for growth, so a shortage of nitrate causes stunted growth.
+SA2@3: Explain why a plant short of nitrate ions shows stunted growth. | Plants use nitrate ions to make proteins. Without enough nitrate, the plant can't make enough protein for growth, so its growth is stunted. | Nitrate is used to make proteins ; Not enough protein for growth
+K: **Nitrate deficiency**: not enough **protein**, so **stunted growth**. **Magnesium deficiency**: leaves turn yellow, called **chlorosis**.
+EXAM3#biology-u15-45-e1@1: Describe three signs that a plant may be diseased. | 3 | Spots on the leaves. Stunted growth, where the plant is smaller than it should be. Areas of decay or rot. | Spots on leaves ; Stunted growth ; Areas of decay or rot (or growths, malformed stems or leaves, discolouration, pests) | Giving normal responses such as bending towards light ; Repeating the same sign |  | Describe means give the facts. One mark for each sign.
+EXAM2#biology-u15-45-e2@3: Explain why a plant growing in soil short of nitrate ions has stunted growth. | 2 | Plants use nitrate ions to make proteins. With too little nitrate, the plant can't make enough protein for growth, so its growth is stunted. | Nitrate is needed to make proteins ; → Not enough protein, so growth is stunted | Saying nitrate is needed for chlorophyll ; Saying it is caused by a pathogen |  | Explain means give the reason. One mark for what nitrate is used for, one for linking that to growth.
+EXAM2#biology-u15-45-e3@2: Suggest why a testing kit using monoclonal antibodies is useful for identifying plant disease. | 2 | Each monoclonal antibody binds to one specific antigen, found only on one pathogen. So the kit shows exactly which pathogen is present. | Monoclonal antibodies bind to one specific antigen ; → So the kit shows which pathogen is present | Saying the antibodies kill the pathogen ; Not linking binding to identification |  | Suggest means apply what you know. One mark for how the antibodies bind, one for what that tells you.
+EV: established | Plant diseases are detected by signs such as stunted growth, leaf spots, rot, growths, malformation, discolouration and pests, and identified using reference guides, laboratory tests or monoclonal-antibody test kits.
+EV: established | Nitrogen is part of proteins; a shortage of a nutrient can cause stunted growth or chlorosis (yellowing of the leaves), and magnesium deficiency causes chlorosis.
+T: Stunted growth | Growth that is much less than normal
+T: Discolouration | A change from the normal colour, such as yellowing leaves
+T: Deficiency | A shortage of something a living thing needs, such as a mineral ion
+T: Nitrate ion | A mineral ion plants use to make proteins
+T: Chlorosis | Yellowing of leaves, for example caused by magnesium deficiency
+Q: Give three signs of plant disease. | For example: stunted growth, spots on leaves, rot.
+Q: What types of pathogen infect plants? | Viruses, bacteria and fungi.
+Q: What else attacks plants? | Insects.
+Q: Give three ways to identify a plant disease. | Gardening manual or website; laboratory; testing kit with monoclonal antibodies.
+Q: What do plants use nitrate ions for? | Making proteins.
+Q: What does nitrate deficiency cause? | Stunted growth.
+Q: What does magnesium deficiency cause? | Chlorosis: yellow leaves.
+Q: Can ion deficiencies spread between plants? | No: they are caused by a shortage of ions in the soil.
+SUM: Signs of disease include stunted growth, leaf spots, rot, growths, malformed stems or leaves, discolouration and pests.
+SUM: Plants are infected by viruses, bacteria and fungi, and attacked by insects.
+SUM: Diseases are identified using a gardening manual or website, a laboratory, or monoclonal-antibody testing kits.
+SUM: Nitrate deficiency causes stunted growth, because nitrate is needed to make proteins.
+SUM: Magnesium deficiency causes chlorosis: yellow leaves.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.3.3.1 "Detection and identification of plant diseases" (biology only, Higher Tier) and 4.4.1.3 (plants use nitrate ions to make proteins) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 31.1 "Nutritional Requirements of Plants": nitrogen is part of proteins; nutrient shortages can cause stunted growth or chlorosis; inadequate magnesium leads to chlorosis | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants
+
+## Plant defences
+TIER: AI-checked
+S: A plant can't run from a hungry animal or a spreading fungus, yet most plants survive. This lesson covers the three ways plants defend themselves: physical barriers that keep microorganisms out, chemicals that kill bacteria or poison herbivores, and mechanical adaptations such as thorns that put animals off.
+LV: GCSE · Foundation and Higher (biology only)
+O: Describe the physical barriers that stop microorganisms getting into plants
+O: Describe the chemical defences plants use against bacteria and herbivores
+O: Describe mechanical adaptations that protect plants from animals
+REQ: aqa-gcse-biology:4.3.3.2.a @1,2,3
+REQ: aqa-gcse-biology:4.3.3.2.b @1
+REQ: aqa-gcse-biology:4.3.3.2.c @2
+REQ: aqa-gcse-biology:4.3.3.2.d @3
+PRE: Fungal and protist diseases
+H: Physical barriers @1
+HOOK: Brush past a rose bush and the thorns catch your skin. A plant can't move away from danger, so what else has it got to protect itself?
+P: Plants defend themselves in three ways: **physical** barriers, **chemical** defences and **mechanical** adaptations.
+D: bio-gcse-plant-defences
+P: **Physical** defences stop **microorganisms**, such as bacteria and fungi, getting into the plant:
+D: bio-gcse-physical-defences
+- **Cellulose cell walls**: every plant cell is surrounded by a strong wall of cellulose, which is hard for microorganisms to get through.
+- A tough, **waxy cuticle**: a waterproof layer covering the leaves, which microorganisms can't easily cross.
+- **Bark**: on trees, layers of **dead cells** surround the stem. These fall off, taking any microorganisms on them with them.
+!: "The cuticle is there only to stop water loss." It reduces water loss, but it is also a barrier that stops microorganisms reaching the leaf cells.
+M1@1: How does bark help to protect a tree from microorganisms? | Its dead cells fall off, taking microorganisms with them | It makes antibacterial chemicals that kill bacteria | It produces poisons that stop animals eating it | It droops when an animal touches it | Bark is made of layers of dead cells. When they fall off, any microorganisms on them are carried away too.
+MS2@1: Which of these are physical defences of plants? | Cellulose cell walls ; Waxy cuticle ; Bark | Poisons ; Thorns ; Mimicry | Cell walls, the cuticle and bark are physical barriers to microorganisms. Poisons are chemical defences; thorns and mimicry are mechanical adaptations.
+K: **Physical** defences keep **microorganisms** out: **cellulose cell walls**, a tough **waxy cuticle** on leaves, and **bark**, dead cells that **fall off**.
+H: Chemical defences @2
+P: Some plants make chemicals that defend them:
+- **Antibacterial chemicals**: these kill bacteria, or stop them growing, so they can't infect the plant.
+- **Poisons**: many plants make chemicals that are toxic to **herbivores**, the animals that eat plants. So animals avoid eating the plant.
+!: "Plants make antibiotics, just like doctors use." Some plant chemicals are antibacterial, but plants use them for their own defence. They aren't medicines.
+M2@2: Why do some plants make poisons? | To put off herbivores that would eat them | To kill fungi growing on their leaves | To attract insects that pollinate them | To help their roots take in water | Poisons are toxic to herbivores, so animals avoid eating the plant.
+SA1@2: Give two chemical defences of plants. | Antibacterial chemicals, which kill bacteria, and poisons, which put off herbivores. | Antibacterial chemicals ; Poisons (to put off herbivores)
+K: **Chemical** defences: **antibacterial chemicals** kill bacteria; **poisons** put off **herbivores**.
+H: Mechanical adaptations @3
+P: **Mechanical adaptations** protect a plant from animals:
+D: bio-gcse-mechanical-defences
+- **Thorns** and **hairs**: these make the plant painful or difficult to eat, so animals stay away.
+- **Leaves that droop or curl** when touched: this can put off an animal that is about to eat them.
+- **Mimicry**: some plants look like something else, which tricks animals into leaving them alone.
+!: "Thorns are there to stop microorganisms." Thorns put off animals. Microorganisms are kept out by physical barriers such as the cuticle.
+M3@3: How do thorns protect a plant? | They put off animals that would eat it | They stop microorganisms reaching the leaves | They make chemicals that kill bacteria | They let the plant absorb more light | Thorns are a mechanical adaptation: they make the plant painful to eat, so animals stay away.
+SA2@3: Name two mechanical adaptations that protect plants from animals. | Thorns and hairs, and leaves that droop or curl when touched. Mimicry is another. | Thorns or hairs ; Leaves that droop or curl when touched (or mimicry)
+K: **Mechanical** adaptations put off animals: **thorns** and **hairs**, leaves that **droop or curl** when touched, and **mimicry**.
+EXAM3#biology-u15-46-e1@1: Describe three physical defences that stop microorganisms entering a plant. | 3 | Cellulose cell walls around every cell. A tough, waxy cuticle covering the leaves. Bark: layers of dead cells around the stem, which fall off and take microorganisms with them. | Cellulose cell walls ; Waxy cuticle on leaves ; Bark, dead cells that fall off | Giving thorns as a defence against microorganisms ; Giving chemical defences |  | Describe means give the facts. One mark for each physical defence.
+EXAM2#biology-u15-46-e2@2: Explain how making poisons helps a plant to survive. | 2 | The poisons are toxic to herbivores. So animals avoid eating the plant, and it keeps its leaves for photosynthesis. | Poisons are toxic to herbivores ; → So animals avoid eating the plant | Saying the poisons kill microorganisms ; Not saying what the poison does to animals |  | Explain means give the reason. One mark for the effect on herbivores, one for linking that to the plant.
+EXAM2#biology-u15-46-e3@3: Compare how a rose's thorns and its waxy cuticle protect it. | 2 | Thorns are a mechanical adaptation that puts off animals. The waxy cuticle is a physical barrier that stops microorganisms getting in. | Thorns put off animals ; The waxy cuticle keeps microorganisms out | Saying both protect against the same thing ; Describing only one feature |  | Compare means say how they differ. One mark for each feature and what it protects against.
+EV: established | Bark and the waxy cuticle protect plants; thorns and spines deter animals; many plant metabolites are toxic to herbivores.
+EV: established | The AQA specification lists cellulose cell walls, a waxy cuticle and bark; antibacterial chemicals and poisons; and thorns, hairs, drooping or curling leaves and mimicry as plant defences.
+T: Cuticle | A tough, waxy layer covering a leaf
+T: Bark | Layers of dead cells around a tree's stem, which fall off
+T: Herbivore | An animal that eats plants
+T: Antibacterial | Killing bacteria or stopping them growing
+T: Mimicry | Looking like something else, to trick animals
+Q: Name three physical defences of plants. | Cellulose cell walls, a waxy cuticle, and bark.
+Q: How does bark protect a tree? | Its dead cells fall off, taking microorganisms with them.
+Q: What do antibacterial chemicals do? | Kill bacteria or stop them growing.
+Q: Why do some plants make poisons? | To put off herbivores.
+Q: What are thorns and hairs for? | To put off animals.
+Q: What is mimicry? | Looking like something else, to trick animals.
+Q: What do physical defences protect against? | Microorganisms.
+Q: What do mechanical adaptations protect against? | Animals.
+SUM: Plants have physical, chemical and mechanical defences.
+SUM: Physical barriers keep microorganisms out: cellulose cell walls, a waxy cuticle, and bark that falls off.
+SUM: Chemical defences: antibacterial chemicals kill bacteria; poisons put off herbivores.
+SUM: Mechanical adaptations put off animals: thorns, hairs, drooping or curling leaves, and mimicry.
+SUM: Each defence matches what it protects against: microorganisms or animals.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.3.2 "Plant defence responses" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", "Defense Responses against Herbivores and Pathogens": bark and the waxy cuticle protect plants; thorns deter animals; many metabolites are toxic | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
 `;
