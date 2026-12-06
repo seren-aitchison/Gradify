@@ -72,6 +72,38 @@ export function cite(style, type, f) {
   return { ref, intext: `(${a.length > 3 ? `${a[0].last} et al.` : joinAll(a.map((x) => x.last), ", ", " and ")}, ${y})` };
 }
 
+// ---------- Harvard reference list checker (Cite Them Right conventions) ----------
+// order by author (the text before the year), then by year
+const authorOf = (r) => r.split(/\(|\b\d{4}\b/)[0].toLowerCase().replace(/^[^a-z0-9]+/, "").replace(/[\s.,]+$/, "");
+const yearOf = (r) => r.match(/\b(\d{4})/)?.[1] || "";
+const before = (a, b) => authorOf(a) < authorOf(b) || (authorOf(a) === authorOf(b) && yearOf(a) < yearOf(b));
+/**
+ * checks a pasted Harvard reference list, one reference per line. Returns { refs, issues: [{ line, ref, problem }] }.
+ * Finds: no year in brackets, out of alphabetical order, a link without "Available at:", a web link without an access
+ * date (DOIs don't need one), exact duplicates, and the same author and year twice without a, b.
+ */
+export function checkRefList(text) {
+  const refs = String(text).split(/\n+/).map((x) => x.replace(/^\s*(?:\d+[.)]|[•*-])\s*/, "").trim()).filter((x) => x.length > 3);
+  const issues = [], add = (i, problem) => issues.push({ line: i + 1, ref: refs[i], problem });
+  const seen = new Map(), byAuthorYear = new Map();
+  refs.forEach((r, i) => {
+    const year = r.match(/\((\d{4}[a-z]?|n\.d\.[a-z]?)\)/);
+    if (!year) add(i, "No year in brackets after the author, such as (2020) or (n.d.).");
+    if (/https?:\/\/|www\./i.test(r) && !/available at:?/i.test(r)) add(i, "Has a link but no 'Available at:' before it.");
+    if (/available at:?\s*https?:\/\/(?!(dx\.)?doi\.org)/i.test(r) && !/accessed:?/i.test(r)) add(i, "A web link needs the date you accessed it: (Accessed: 6 December 2026).");
+    const key = r.toLowerCase().replace(/\s+/g, " ");
+    if (seen.has(key)) add(i, `Same as reference ${seen.get(key) + 1}: list each source once.`); else seen.set(key, i);
+    if (year) {
+      const ay = `${r.slice(0, r.indexOf("(")).trim().toLowerCase()}|${year[1].replace(/[a-z]$/, "")}`;
+      const prev = byAuthorYear.get(ay);
+      if (prev !== undefined && !/[a-z]$/.test(year[1]) && seen.get(key) === i) add(i, `Same author and year as reference ${prev + 1}: add a and b after the years, such as (2020a) and (2020b).`);
+      if (prev === undefined) byAuthorYear.set(ay, i);
+    }
+    if (i > 0 && before(r, refs[i - 1])) add(i, `Out of alphabetical order: it should come before "${refs[i - 1].slice(0, 40)}…".`);
+  });
+  return { refs, issues };
+}
+
 // ---------- essay outline ----------
 export function essayOutline(prompt, words = 2000, thesis = "", points = 3) {
   const n = Math.min(6, Math.max(2, points)), intro = Math.round(words * 0.1 / 10) * 10, concl = intro, counter = Math.round(words * 0.15 / 10) * 10;
@@ -180,6 +212,14 @@ const TOOLS = {
       if (!f.scheme?.trim()) { out(root).textContent = "Paste the mark-scheme points, one per line."; return; }
       const r = coverage(f.scheme, f.answer || "", 0.5); out(root).innerHTML = covHtml(r, "mark-scheme points are mentioned in your answer.");
       setNext(root, `<a href="/guides/command-words/">check what the command word wants</a> and <a href="/guides/long-answer-questions/">plan 6- and 8-mark answers</a>.`);
+    });
+  },
+  refcheck(root) {
+    formTool(root, "refcheck", (f) => {
+      if (!String(f.list || "").trim()) { out(root).textContent = "Paste your reference list, one reference per line."; return; }
+      const r = checkRefList(f.list);
+      out(root).innerHTML = r.issues.length ? `<p><b>${r.issues.length} thing${r.issues.length === 1 ? "" : "s"} to check</b> in ${r.refs.length} references:</p><ol>${r.issues.map((x) => `<li><b>Reference ${x.line}:</b> ${esc(x.problem)}<br><small>${esc(x.ref.slice(0, 90))}${x.ref.length > 90 ? "…" : ""}</small></li>`).join("")}</ol>` : `<p><b>No problems found</b> in ${r.refs.length} references.</p>`;
+      out(root).insertAdjacentHTML("beforeend", `<p class="small">This checks order, years, links and duplicates. It can't check that the details are right or match your in-text citations, and some universities' Harvard differs.</p>`);
     });
   },
   cite(root) {
