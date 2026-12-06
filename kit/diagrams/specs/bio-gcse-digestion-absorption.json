@@ -1,0 +1,46 @@
+{
+ "id": "bio-gcse-digestion-absorption",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Organisation and the digestive system",
+ "title": "From food to the blood",
+ "caption": "Large insoluble food molecules such as starch, proteins and fats are broken down by digestive enzymes into small soluble molecules, which are absorbed into the blood in the small intestine.",
+ "alt": "Three boxes in a row joined by arrows: large insoluble molecules such as starch, protein and fat; digestive enzymes break them down; small soluble molecules absorbed into the blood.",
+ "description": [
+  "Large molecules: starch, protein, fat: insoluble.",
+  "Digestive enzymes: break them down.",
+  "Small molecules: soluble: absorbed into the blood."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "large molecules",
+   "sub": "starch, protein, fat: insoluble",
+   "tone": "a2"
+  },
+  {
+   "id": "n1",
+   "label": "digestive enzymes",
+   "sub": "break them down",
+   "tone": "a5"
+  },
+  {
+   "id": "n2",
+   "label": "small molecules",
+   "sub": "soluble: absorbed into the blood",
+   "tone": "a1"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  }
+ ]
+}

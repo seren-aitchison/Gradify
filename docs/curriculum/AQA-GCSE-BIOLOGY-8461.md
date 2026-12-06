@@ -35,31 +35,27 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-414 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **88 strong** (a lesson that very likely teaches it), **231 moderate** (a related lesson, which may teach all or part of it) and **95 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+394 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **81 strong** (a lesson that very likely teaches it), **222 moderate** (a related lesson, which may teach all or part of it) and **91 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
 | Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|
 | 4.1 Cell biology | 63 | 61 | 0 | 1 | 1 |
-| 4.2 Organisation | 65 | 0 | 19 | 34 | 12 |
+| 4.2 Organisation | 65 | 20 | 12 | 25 | 8 |
 | 4.3 Infection and response | 48 | 0 | 9 | 24 | 15 |
 | 4.4 Bioenergetics | 27 | 0 | 4 | 15 | 8 |
 | 4.5 Homeostasis and response | 81 | 0 | 17 | 42 | 22 |
 | 4.6 Inheritance, variation and evolution | 110 | 0 | 25 | 70 | 15 |
 | 4.7 Ecology | 81 | 0 | 14 | 45 | 22 |
 
-### Likely gaps (95)
+### Likely gaps (91)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
 | 4.1.1.6.RP2 | Culturing microorganisms | practical; bio only | 18 | u09-04 Bacterial growth |
-| 4.2.2.1.j | The human digestive system | content | 24 | u07-21 Digestive system |
-| 4.2.2.1.n | The human digestive system | content | 24 | u07-21 Digestive system |
-| 4.2.2.1.RP4 | The human digestive system | practical | 24 | u07-22 Digestion and absorption |
-| 4.2.2.1.RP5 | The human digestive system | practical | 24 | u03-27 Factors affecting enzyme activity |
 | 4.2.2.4.b | Coronary heart disease: a non-communicable disease | content | 26 | u07-11 Cardiovascular system |
 | 4.2.2.4.d | Coronary heart disease: a non-communicable disease | content | 26 | u10-25 Transplant immunology |
 | 4.2.2.5.b | Health issues | content | 26 | u10-04 Physical barriers |
@@ -151,7 +147,7 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (95)
+### Lessons proposed for several statements (87)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
@@ -172,18 +168,16 @@ A lesson proposed for many statements is either central to the specification or 
 | u06-23 Evolution of resistance | 7 | 2 | 4.6.3.4.a, 4.6.3.4.b, 4.6.3.4.c, 4.6.3.7.a, 4.6.3.7.b, 4.6.3.7.c, 4.6.3.7.e |
 | u07-11 Cardiovascular system | 7 | 0 | 4.2.2.4.a, 4.2.2.6.b, 4.2.2.6.c, 4.2.2.6.d, 4.2.2.6.f, 4.2.2.6.h, 4.3.1.6.b |
 | u07-12 Heart anatomy | 7 | 0 | 4.2.2.2.a, 4.2.2.2.b, 4.2.2.2.c, 4.2.2.2.e, 4.2.2.2.f, 4.2.2.4.c, 4.4.2.2.b |
-| u07-21 Digestive system | 7 | 1 | 4.2.2.1.a, 4.2.2.1.d, 4.2.2.1.h, 4.2.2.1.i, 4.2.2.1.k, 4.2.2.1.l, 4.2.2.1.m |
 | u07-23 Liver and pancreas | 7 | 0 | 4.5.3.2.a, 4.5.3.2.b, 4.5.3.2.d, 4.5.3.2.e, 4.5.3.2.f, 4.5.3.2.g, 4.5.3.2.h |
 | u07-25 Kidney function | 7 | 3 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.i, 4.5.3.3.k, 4.5.3.3.l |
 | u08-06 Plant vascular tissue | 7 | 2 | 4.2.3.1.a, 4.2.3.1.b, 4.2.3.2.a, 4.2.3.2.e, 4.2.3.2.g, 4.2.3.2.h, 4.2.3.2.j |
 | u08-32 Plant reproduction | 7 | 1 | 4.6.1.1.b, 4.6.1.1.c, 4.6.1.1.d, 4.6.1.3.a, 4.6.1.3.b, 4.6.1.3.c, 4.6.1.3.d |
 | u11-08 Energy flow | 7 | 2 | 4.4.2.1.b, 4.7.4.3.b, 4.7.4.3.c, 4.7.4.3.d, 4.7.4.3.f, 4.7.4.3.g, 4.7.5.2.a |
-| u03-27 Factors affecting enzyme activity | 6 | 1 | 4.2.2.1.c, 4.4.1.2.a, 4.4.1.2.RP6, 4.5.1.c, 4.7.2.3.a, 4.7.2.3.RP10 |
 | u05-04 Meiosis | 6 | 2 | 4.6.1.1.c, 4.6.1.2.a, 4.6.1.2.b, 4.6.1.2.c, 4.6.1.2.d, 4.6.3.3.c |
 | u07-24 Renal system | 6 | 2 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.k, 4.5.3.3.m |
 | u12-01 Foundations of biotechnology | 6 | 0 | 4.6.2.3.a, 4.6.2.3.b, 4.6.2.3.c, 4.6.2.3.e, 4.6.2.4.e, 4.6.2.4.i |
 | u01-05 Classification and taxonomy | 5 | 1 | 4.6.3.6.a, 4.6.4.b, 4.6.4.c, 4.6.4.d, 4.6.4.g |
-| u02-30 Cellular organisation | 5 | 1 | 4.2.1.a, 4.2.1.b, 4.2.1.c, 4.2.1.d, 4.3.1.9.f |
+| u03-27 Factors affecting enzyme activity | 5 | 0 | 4.4.1.2.a, 4.4.1.2.RP6, 4.5.1.c, 4.7.2.3.a, 4.7.2.3.RP10 |
 | u07-03 Nervous system | 5 | 1 | 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.1.e |
 | u07-30 Immune system | 5 | 2 | 4.3.1.6.a, 4.3.1.6.b, 4.3.1.6.c, 4.3.1.6.d, 4.3.2.1.b |
 | u07-33 Skin and thermoregulation | 5 | 0 | 4.5.2.4.a, 4.5.2.4.b, 4.5.2.4.c, 4.5.2.4.d, 4.5.3.3.c |
@@ -195,15 +189,12 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-12 Carbon cycle | 4 | 2 | 4.7.2.2.a, 4.7.2.2.c, 4.7.3.3.c, 4.7.3.5.b |
 | u11-26 Climate change and ecosystems | 4 | 2 | 4.6.3.6.a, 4.6.3.6.b, 4.7.2.4.a, 4.7.2.4.b |
 | u11-30 Sustainable ecosystems | 4 | 0 | 4.7.5.1.a, 4.7.5.1.b, 4.7.5.1.d, 4.7.5.3.b |
-| u01-03 Levels of biological organisation | 3 | 1 | 4.2.1.a, 4.2.1.c, 4.7.1.1.a |
 | u03-17 Protein primary structure | 3 | 0 | 4.6.1.4.c, 4.6.1.5.c, 4.6.1.5.h |
 | u03-29 DNA and RNA | 3 | 0 | 4.6.1.4.a, 4.6.1.4.b, 4.6.1.5.g |
 | u04-20 Mendelian genetics | 3 | 0 | 4.6.3.3.a, 4.6.3.3.b, 4.6.3.3.d |
 | u04-21 Dominant and recessive inheritance | 3 | 1 | 4.6.1.6.a, 4.6.1.6.d, 4.6.1.7.a |
 | u06-04 Adaptation | 3 | 0 | 4.6.2.2.c, 4.7.1.4.a, 4.7.1.4.b |
-| u07-01 Organisation of the human body | 3 | 1 | 4.2.1.b, 4.2.1.c, 4.2.1.d |
 | u07-15 Blood composition | 3 | 2 | 4.2.2.3.a, 4.2.2.3.b, 4.2.2.3.c |
-| u07-22 Digestion and absorption | 3 | 2 | 4.2.2.1.b, 4.2.2.1.i, 4.2.2.1.m |
 | u08-05 Leaves | 3 | 2 | 4.2.3.1.c, 4.2.3.2.f, 4.2.3.2.i |
 | u08-09 Water transport | 3 | 1 | 4.2.3.2.e, 4.2.3.2.g, 4.2.3.2.h |
 | u08-10 Transpiration | 3 | 1 | 4.2.3.2.b, 4.2.3.2.c, 4.2.3.2.f |
@@ -224,16 +215,13 @@ A lesson proposed for many statements is either central to the specification or 
 | u02-10 Mitochondria | 2 | 1 | 4.4.2.1.c, 4.4.2.2.a |
 | u02-12 Ribosomes | 2 | 1 | 4.6.1.5.c, 4.6.1.5.i |
 | u02-26 Stem cells | 2 | 0 | 4.6.2.5.c, 4.6.2.5.d |
-| u03-01 Chemistry of life | 2 | 0 | 4.2.2.1.e, 4.4.2.1.e |
 | u03-08 Polysaccharides | 2 | 0 | 4.4.1.3.a, 4.4.2.3.d |
-| u03-11 Triglycerides | 2 | 1 | 4.2.2.1.l, 4.4.2.3.a |
 | u04-01 Introduction to genetics | 2 | 0 | 4.6.1.5.h, 4.6.1.5.m |
 | u04-02 DNA structure | 2 | 0 | 4.6.1.4.a, 4.6.1.4.b |
 | u04-06 Genes and alleles | 2 | 1 | 4.6.1.6.a, 4.6.1.6.e |
 | u05-05 Comparison of mitosis and meiosis | 2 | 2 | 4.6.1.1.a, 4.6.1.2.b |
 | u05-12 Cancer biology | 2 | 1 | 4.2.2.7.a, 4.2.2.7.d |
 | u05-13 Tumour development | 2 | 1 | 4.2.2.7.b, 4.2.2.7.c |
-| u05-22 Tissue formation | 2 | 1 | 4.2.1.b, 4.3.1.9.f |
 | u06-03 Natural selection | 2 | 0 | 4.6.2.2.c, 4.6.3.4.b |
 | u06-12 Speciation | 2 | 0 | 4.6.2.2.d, 4.6.3.2.e |
 | u06-19 Fossil evidence | 2 | 0 | 4.6.3.5.a, 4.6.3.5.d |
@@ -253,7 +241,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 
-239 of 403 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+249 of 407 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -322,26 +310,26 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.1.3.3.b | Active transport | content | 22 | Provisionally mapped — awaiting verification | strong | u15-12 |
 | 4.1.3.3.c | Active transport | content | 22 | Provisionally mapped — awaiting verification | moderate | u15-12 |
 | 4.1.3.3.d | Active transport | skill | 22 | Provisionally mapped — awaiting verification | strong | u15-12 |
-| 4.2.1.a | Principles of organisation | content | 23 | Awaiting verification | moderate | u02-30, u01-03, u02-01 |
-| 4.2.1.b | Principles of organisation | content | 23 | Awaiting verification | moderate | u02-30, u07-01, u05-22 |
-| 4.2.1.c | Principles of organisation | content | 23 | Awaiting verification | moderate | u02-30, u07-01, u01-03 |
-| 4.2.1.d | Principles of organisation | content | 23 | Awaiting verification | strong | u02-30, u07-01 |
-| 4.2.2.1.a | The human digestive system | content | 23 | Awaiting verification | strong | u07-21 |
-| 4.2.2.1.b | The human digestive system | skill | 23 | Awaiting verification | moderate | u07-22 |
-| 4.2.2.1.c | The human digestive system | skill | 23 | Awaiting verification | strong | u03-27 |
-| 4.2.2.1.d | The human digestive system | skill | 23 | Awaiting verification | moderate | u07-21 |
-| 4.2.2.1.e | The human digestive system | content | 23 | Awaiting verification | moderate | u12-03, u03-01, u03-23 |
-| 4.2.2.1.f | The human digestive system | skill | 24 | Awaiting verification | strong | u03-24 |
-| 4.2.2.1.g | The human digestive system | skill | 24 | Awaiting verification | moderate | u04-11 |
-| 4.2.2.1.h | The human digestive system | skill | 24 | Awaiting verification | moderate | u07-21 |
-| 4.2.2.1.i | The human digestive system | content | 24 | Awaiting verification | strong | u07-22, u07-21 |
-| 4.2.2.1.j | The human digestive system | content | 24 | Awaiting verification | likely gap | none (nearest u07-21) |
-| 4.2.2.1.k | The human digestive system | content | 24 | Awaiting verification | moderate | u07-21, u03-16, u03-15 |
-| 4.2.2.1.l | The human digestive system | content | 24 | Awaiting verification | strong | u03-11, u07-21 |
-| 4.2.2.1.m | The human digestive system | content | 24 | Awaiting verification | strong | u07-22, u07-21 |
-| 4.2.2.1.n | The human digestive system | content | 24 | Awaiting verification | likely gap | none (nearest u07-21) |
-| 4.2.2.1.RP4 | The human digestive system | practical | 24 | Awaiting verification | likely gap | none (nearest u07-22) |
-| 4.2.2.1.RP5 | The human digestive system | practical | 24 | Awaiting verification | likely gap | none (nearest u03-27) |
+| 4.2.1.a | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-13 |
+| 4.2.1.b | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-13 |
+| 4.2.1.c | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-13 |
+| 4.2.1.d | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | strong | u15-13 |
+| 4.2.2.1.a | The human digestive system | content | 23 | Provisionally mapped — awaiting verification | strong | u15-13 |
+| 4.2.2.1.b | The human digestive system | skill | 23 | Provisionally mapped — awaiting verification | moderate | u15-14 |
+| 4.2.2.1.c | The human digestive system | skill | 23 | Provisionally mapped — awaiting verification | strong | u15-14 |
+| 4.2.2.1.d | The human digestive system | skill | 23 | Provisionally mapped — awaiting verification | moderate | u15-14 |
+| 4.2.2.1.e | The human digestive system | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-14 |
+| 4.2.2.1.f | The human digestive system | skill | 24 | Provisionally mapped — awaiting verification | strong | u15-14 |
+| 4.2.2.1.g | The human digestive system | skill | 24 | Provisionally mapped — awaiting verification | moderate | u15-15 |
+| 4.2.2.1.h | The human digestive system | skill | 24 | Provisionally mapped — awaiting verification | moderate | u15-15 |
+| 4.2.2.1.i | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | strong | u15-13 |
+| 4.2.2.1.j | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | none | u15-15 |
+| 4.2.2.1.k | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | moderate | u15-15 |
+| 4.2.2.1.l | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | strong | u15-15 |
+| 4.2.2.1.m | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | strong | u15-15 |
+| 4.2.2.1.n | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | none | u15-15 |
+| 4.2.2.1.RP4 | The human digestive system | practical | 24 | Provisionally mapped — awaiting verification | none | u15-16 |
+| 4.2.2.1.RP5 | The human digestive system | practical | 24 | Provisionally mapped — awaiting verification | none | u15-14 |
 | 4.2.2.2.a | The heart and blood vessels | skill | 25 | Awaiting verification | moderate | u07-12, u07-14 |
 | 4.2.2.2.b | The heart and blood vessels | content | 25 | Awaiting verification | moderate | u07-12 |
 | 4.2.2.2.c | The heart and blood vessels | content | 25 | Awaiting verification | moderate | u07-12 |

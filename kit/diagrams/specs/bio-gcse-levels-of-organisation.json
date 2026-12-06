@@ -1,0 +1,68 @@
+{
+ "id": "bio-gcse-levels-of-organisation",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Organisation and the digestive system",
+ "title": "Levels of organisation",
+ "caption": "Similar cells form a tissue, several tissues form an organ, organs work together as an organ system, and organ systems make up the whole organism.",
+ "alt": "Five boxes in a row joined by arrows: cell; tissue, similar cells; organ, several tissues; organ system, several organs; organism, organ systems together.",
+ "description": [
+  "Cell: basic building block.",
+  "Tissue: similar cells, one function.",
+  "Organ: several tissues, one job.",
+  "Organ system: organs working together.",
+  "Organism: the whole living thing."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "cell",
+   "sub": "basic building block",
+   "tone": "a2"
+  },
+  {
+   "id": "n1",
+   "label": "tissue",
+   "sub": "similar cells, one function",
+   "tone": "a5"
+  },
+  {
+   "id": "n2",
+   "label": "organ",
+   "sub": "several tissues, one job",
+   "tone": "a1"
+  },
+  {
+   "id": "n3",
+   "label": "organ system",
+   "sub": "organs working together",
+   "tone": "a4"
+  },
+  {
+   "id": "n4",
+   "label": "organism",
+   "sub": "the whole living thing",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  },
+  {
+   "from": "n2",
+   "to": "n3"
+  },
+  {
+   "from": "n3",
+   "to": "n4"
+  }
+ ]
+}

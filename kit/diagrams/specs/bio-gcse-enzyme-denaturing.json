@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-enzyme-denaturing",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Enzymes",
+ "title": "How an enzyme is denatured",
+ "caption": "If the temperature rises above the optimum, or the pH moves too far from it, the enzyme changes shape. The active site no longer fits the substrate, so the reaction can't be catalysed: the enzyme is denatured.",
+ "alt": "Four boxes in a row joined by arrows: too hot, or the wrong pH; enzyme changes shape; active site no longer fits the substrate; enzyme denatured, rate falls.",
+ "description": [
+  "Too hot or wrong pH: away from the optimum.",
+  "Shape changes: the enzyme protein unfolds.",
+  "Active site altered: substrate no longer fits.",
+  "Denatured: reaction rate falls."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "too hot or wrong pH",
+   "sub": "away from the optimum",
+   "tone": "a2"
+  },
+  {
+   "id": "n1",
+   "label": "shape changes",
+   "sub": "the enzyme protein unfolds",
+   "tone": "a5"
+  },
+  {
+   "id": "n2",
+   "label": "active site altered",
+   "sub": "substrate no longer fits",
+   "tone": "a1"
+  },
+  {
+   "id": "n3",
+   "label": "denatured",
+   "sub": "reaction rate falls",
+   "tone": "a4"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  },
+  {
+   "from": "n2",
+   "to": "n3"
+  }
+ ]
+}

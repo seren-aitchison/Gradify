@@ -1,0 +1,68 @@
+{
+ "id": "bio-gcse-benedicts-test",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Food tests",
+ "title": "Benedict's test for sugars",
+ "caption": "Add blue Benedict's solution and heat in a water bath at 65 °C or above. With no sugar it stays blue; with more and more sugar it turns green, yellow, orange and then brick red.",
+ "alt": "Five boxes in a row joined by arrows: add Benedict's solution; heat in a water bath at 65 degrees or above; blue means no sugar; green or yellow means some sugar; orange or brick red means more sugar.",
+ "description": [
+  "Add Benedict's: blue solution.",
+  "Heat: water bath, 65 °C or above.",
+  "Blue: no sugar.",
+  "Green / yellow: some sugar.",
+  "Orange / brick red: more sugar."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "add Benedict's",
+   "sub": "blue solution",
+   "tone": "a2"
+  },
+  {
+   "id": "n1",
+   "label": "heat",
+   "sub": "water bath, 65 °C or above",
+   "tone": "a5"
+  },
+  {
+   "id": "n2",
+   "label": "blue",
+   "sub": "no sugar",
+   "tone": "a1"
+  },
+  {
+   "id": "n3",
+   "label": "green / yellow",
+   "sub": "some sugar",
+   "tone": "a4"
+  },
+  {
+   "id": "n4",
+   "label": "orange / brick red",
+   "sub": "more sugar",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  },
+  {
+   "from": "n2",
+   "to": "n3"
+  },
+  {
+   "from": "n3",
+   "to": "n4"
+  }
+ ]
+}

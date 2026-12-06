@@ -1,0 +1,65 @@
+{
+ "id": "bio-gcse-enzyme-sites",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Digestive enzymes and bile",
+ "title": "Where digestive enzymes are made",
+ "caption": "Amylase is made in the salivary glands and the pancreas; proteases in the stomach, the pancreas and the small intestine; lipases mainly in the pancreas. Digestion is finished in the small intestine.",
+ "alt": "A box, enzymes are made in, with arrows to three boxes. Amylase: salivary glands and pancreas. Protease: stomach, pancreas and small intestine. Lipase: mainly the pancreas.",
+ "description": [
+  "Amylase: salivary glands, pancreas.",
+  "Protease: stomach, pancreas, small intestine.",
+  "Lipase: mainly the pancreas."
+ ],
+ "layout": "grid",
+ "rowHeight": 110,
+ "nodes": [
+  {
+   "id": "top",
+   "label": "where they are made",
+   "sub": "released into the gut",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "n0",
+   "label": "amylase",
+   "sub": "salivary glands, pancreas",
+   "tone": "a2",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "n1",
+   "label": "protease",
+   "sub": "stomach, pancreas, small intestine",
+   "tone": "a5",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "n2",
+   "label": "lipase",
+   "sub": "mainly the pancreas",
+   "tone": "a1",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "top",
+   "to": "n0"
+  },
+  {
+   "from": "top",
+   "to": "n1"
+  },
+  {
+   "from": "top",
+   "to": "n2"
+  }
+ ]
+}

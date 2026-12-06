@@ -1,0 +1,68 @@
+{
+ "id": "bio-gcse-digestive-system",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Organisation and the digestive system",
+ "title": "The path of food",
+ "caption": "Food passes from the mouth down the oesophagus to the stomach, then the small intestine, where the pancreas and liver add enzymes and bile and the products are absorbed, and finally the large intestine, where water is absorbed.",
+ "alt": "Five boxes in a row joined by arrows: mouth, teeth and saliva; oesophagus, muscular tube; stomach, churning, acid and protease; small intestine, digestion finished, products absorbed; large intestine, water absorbed.",
+ "description": [
+  "Mouth: teeth; saliva with amylase.",
+  "Oesophagus: muscular tube.",
+  "Stomach: churns; acid and protease.",
+  "Small intestine: pancreas enzymes, bile; absorption.",
+  "Large intestine: water absorbed."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "mouth",
+   "sub": "teeth; saliva with amylase",
+   "tone": "a2"
+  },
+  {
+   "id": "n1",
+   "label": "oesophagus",
+   "sub": "muscular tube",
+   "tone": "a5"
+  },
+  {
+   "id": "n2",
+   "label": "stomach",
+   "sub": "churns; acid and protease",
+   "tone": "a1"
+  },
+  {
+   "id": "n3",
+   "label": "small intestine",
+   "sub": "pancreas enzymes, bile; absorption",
+   "tone": "a4"
+  },
+  {
+   "id": "n4",
+   "label": "large intestine",
+   "sub": "water absorbed",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  },
+  {
+   "from": "n2",
+   "to": "n3"
+  },
+  {
+   "from": "n3",
+   "to": "n4"
+  }
+ ]
+}

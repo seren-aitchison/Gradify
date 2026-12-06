@@ -1,0 +1,78 @@
+{
+ "id": "bio-gcse-food-tests",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Food tests",
+ "title": "Required practical: the four food tests",
+ "caption": "Benedict's solution, heated, turns green, yellow, orange or brick red with sugars; iodine turns blue-black with starch; Biuret turns purple with protein; ethanol then water gives a cloudy white layer with lipids.",
+ "alt": "A box, food sample, with arrows to four boxes. Sugars: Benedict's, heated, brick red. Starch: iodine, blue-black. Protein: Biuret, purple. Lipids: ethanol and water, cloudy white layer.",
+ "description": [
+  "Sugars: Benedict's, heated: green to brick red.",
+  "Starch: iodine: blue-black.",
+  "Protein: Biuret: purple.",
+  "Lipids: ethanol, water: cloudy layer."
+ ],
+ "layout": "grid",
+ "rowHeight": 110,
+ "nodes": [
+  {
+   "id": "top",
+   "label": "food sample",
+   "sub": "test a separate portion for each",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "n0",
+   "label": "sugars",
+   "sub": "Benedict's, heated: green to brick red",
+   "tone": "a2",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "n1",
+   "label": "starch",
+   "sub": "iodine: blue-black",
+   "tone": "a5",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "n2",
+   "label": "protein",
+   "sub": "Biuret: purple",
+   "tone": "a1",
+   "col": 2,
+   "row": 1
+  },
+  {
+   "id": "n3",
+   "label": "lipids",
+   "sub": "ethanol, water: cloudy layer",
+   "tone": "a3",
+   "col": 3,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "top",
+   "to": "n0"
+  },
+  {
+   "from": "top",
+   "to": "n1"
+  },
+  {
+   "from": "top",
+   "to": "n2"
+  },
+  {
+   "from": "top",
+   "to": "n3"
+  }
+ ]
+}

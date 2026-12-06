@@ -78909,5 +78909,510 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "bio-gcse-amylase-practical": {
+  "title": "Required practical: amylase and pH",
+  "caption": "Starch, a buffer and amylase are warmed in a water bath, mixed, and a timer started. A drop is tested with iodine every 30 seconds; when it no longer turns blue-black the starch has gone. Repeat at other pH values.",
+  "alt": "Five boxes in a row joined by arrows: iodine in a spotting tile; warm starch, buffer and amylase in a water bath; mix and start the timer; test a drop every 30 seconds; record when iodine stays orange-brown.",
+  "description": [
+   "Spotting tile: a drop of iodine in each dip.",
+   "Water bath: starch, buffer and amylase.",
+   "Mix: start the timer.",
+   "Sample: a drop every 30 seconds.",
+   "End point: iodine stays orange-brown."
+  ],
+  "course": "biology",
+  "lesson": "Enzymes",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Enzymes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-benedicts-test": {
+  "title": "Benedict's test for sugars",
+  "caption": "Add blue Benedict's solution and heat in a water bath at 65 °C or above. With no sugar it stays blue; with more and more sugar it turns green, yellow, orange and then brick red.",
+  "alt": "Five boxes in a row joined by arrows: add Benedict's solution; heat in a water bath at 65 degrees or above; blue means no sugar; green or yellow means some sugar; orange or brick red means more sugar.",
+  "description": [
+   "Add Benedict's: blue solution.",
+   "Heat: water bath, 65 °C or above.",
+   "Blue: no sugar.",
+   "Green / yellow: some sugar.",
+   "Orange / brick red: more sugar."
+  ],
+  "course": "biology",
+  "lesson": "Food tests",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Food tests"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-bile": {
+  "title": "How bile helps lipase",
+  "caption": "Bile is made in the liver and stored in the gall bladder. In the small intestine it neutralises stomach acid, because it is alkaline, and emulsifies fat into small droplets with a larger surface area, so lipase digests the fat faster.",
+  "alt": "Four boxes in a row joined by arrows: liver makes bile; gall bladder stores it; in the small intestine bile neutralises acid and emulsifies fat; lipase works faster on the larger surface area.",
+  "description": [
+   "Liver: makes bile.",
+   "Gall bladder: stores bile.",
+   "Small intestine: neutralises acid; emulsifies fat.",
+   "Faster lipase: alkaline, larger surface area."
+  ],
+  "course": "biology",
+  "lesson": "Digestive enzymes and bile",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Digestive enzymes and bile"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-digestion-absorption": {
+  "title": "From food to the blood",
+  "caption": "Large insoluble food molecules such as starch, proteins and fats are broken down by digestive enzymes into small soluble molecules, which are absorbed into the blood in the small intestine.",
+  "alt": "Three boxes in a row joined by arrows: large insoluble molecules such as starch, protein and fat; digestive enzymes break them down; small soluble molecules absorbed into the blood.",
+  "description": [
+   "Large molecules: starch, protein, fat: insoluble.",
+   "Digestive enzymes: break them down.",
+   "Small molecules: soluble: absorbed into the blood."
+  ],
+  "course": "biology",
+  "lesson": "Organisation and the digestive system",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Organisation and the digestive system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-digestive-enzymes": {
+  "title": "Three groups of digestive enzymes",
+  "caption": "Carbohydrases such as amylase break carbohydrates into simple sugars; proteases break proteins into amino acids; lipases break lipids into glycerol and fatty acids.",
+  "alt": "A box, digestive enzymes, with arrows to three boxes. Carbohydrase such as amylase: starch to sugars. Protease: protein to amino acids. Lipase: lipids to glycerol and fatty acids.",
+  "description": [
+   "Carbohydrase: amylase: starch → sugars.",
+   "Protease: protein → amino acids.",
+   "Lipase: lipid → glycerol + fatty acids."
+  ],
+  "course": "biology",
+  "lesson": "Digestive enzymes and bile",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Digestive enzymes and bile"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-digestive-system": {
+  "title": "The path of food",
+  "caption": "Food passes from the mouth down the oesophagus to the stomach, then the small intestine, where the pancreas and liver add enzymes and bile and the products are absorbed, and finally the large intestine, where water is absorbed.",
+  "alt": "Five boxes in a row joined by arrows: mouth, teeth and saliva; oesophagus, muscular tube; stomach, churning, acid and protease; small intestine, digestion finished, products absorbed; large intestine, water absorbed.",
+  "description": [
+   "Mouth: teeth; saliva with amylase.",
+   "Oesophagus: muscular tube.",
+   "Stomach: churns; acid and protease.",
+   "Small intestine: pancreas enzymes, bile; absorption.",
+   "Large intestine: water absorbed."
+  ],
+  "course": "biology",
+  "lesson": "Organisation and the digestive system",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Organisation and the digestive system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-enzyme-denaturing": {
+  "title": "How an enzyme is denatured",
+  "caption": "If the temperature rises above the optimum, or the pH moves too far from it, the enzyme changes shape. The active site no longer fits the substrate, so the reaction can't be catalysed: the enzyme is denatured.",
+  "alt": "Four boxes in a row joined by arrows: too hot, or the wrong pH; enzyme changes shape; active site no longer fits the substrate; enzyme denatured, rate falls.",
+  "description": [
+   "Too hot or wrong pH: away from the optimum.",
+   "Shape changes: the enzyme protein unfolds.",
+   "Active site altered: substrate no longer fits.",
+   "Denatured: reaction rate falls."
+  ],
+  "course": "biology",
+  "lesson": "Enzymes",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Enzymes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-enzyme-sites": {
+  "title": "Where digestive enzymes are made",
+  "caption": "Amylase is made in the salivary glands and the pancreas; proteases in the stomach, the pancreas and the small intestine; lipases mainly in the pancreas. Digestion is finished in the small intestine.",
+  "alt": "A box, enzymes are made in, with arrows to three boxes. Amylase: salivary glands and pancreas. Protease: stomach, pancreas and small intestine. Lipase: mainly the pancreas.",
+  "description": [
+   "Amylase: salivary glands, pancreas.",
+   "Protease: stomach, pancreas, small intestine.",
+   "Lipase: mainly the pancreas."
+  ],
+  "course": "biology",
+  "lesson": "Digestive enzymes and bile",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Digestive enzymes and bile"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-food-sample": {
+  "title": "Preparing a food sample",
+  "caption": "Grind the food with distilled water using a pestle and mortar, stir and filter it to get a clear solution, then put a sample into a separate test tube for each test.",
+  "alt": "Four boxes in a row joined by arrows: grind with distilled water; stir; filter; divide into separate test tubes, one per test.",
+  "description": [
+   "Grind: pestle and mortar, distilled water.",
+   "Stir: mix well.",
+   "Filter: a clear solution.",
+   "Divide: one tube for each test."
+  ],
+  "course": "biology",
+  "lesson": "Food tests",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Food tests"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-food-tests": {
+  "title": "Required practical: the four food tests",
+  "caption": "Benedict's solution, heated, turns green, yellow, orange or brick red with sugars; iodine turns blue-black with starch; Biuret turns purple with protein; ethanol then water gives a cloudy white layer with lipids.",
+  "alt": "A box, food sample, with arrows to four boxes. Sugars: Benedict's, heated, brick red. Starch: iodine, blue-black. Protein: Biuret, purple. Lipids: ethanol and water, cloudy white layer.",
+  "description": [
+   "Sugars: Benedict's, heated: green to brick red.",
+   "Starch: iodine: blue-black.",
+   "Protein: Biuret: purple.",
+   "Lipids: ethanol, water: cloudy layer."
+  ],
+  "course": "biology",
+  "lesson": "Food tests",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Food tests"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-levels-of-organisation": {
+  "title": "Levels of organisation",
+  "caption": "Similar cells form a tissue, several tissues form an organ, organs work together as an organ system, and organ systems make up the whole organism.",
+  "alt": "Five boxes in a row joined by arrows: cell; tissue, similar cells; organ, several tissues; organ system, several organs; organism, organ systems together.",
+  "description": [
+   "Cell: basic building block.",
+   "Tissue: similar cells, one function.",
+   "Organ: several tissues, one job.",
+   "Organ system: organs working together.",
+   "Organism: the whole living thing."
+  ],
+  "course": "biology",
+  "lesson": "Organisation and the digestive system",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Organisation and the digestive system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-lock-and-key": {
+  "title": "The lock and key model",
+  "caption": "The substrate fits the specific shape of the enzyme's active site, like a key in a lock. The enzyme catalyses the reaction, the products are released, and the enzyme is free to work again, unchanged.",
+  "alt": "Four boxes in a row joined by arrows: substrate with a matching shape; fits the active site; reaction catalysed; products released, enzyme unchanged.",
+  "description": [
+   "Substrate: complementary shape (the key).",
+   "Active site: specific shape (the lock).",
+   "Reaction: catalysed by the enzyme.",
+   "Products released: enzyme unchanged, used again."
+  ],
+  "course": "biology",
+  "lesson": "Enzymes",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Enzymes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

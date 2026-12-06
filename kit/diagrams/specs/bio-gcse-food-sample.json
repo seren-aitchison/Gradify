@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-food-sample",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Food tests",
+ "title": "Preparing a food sample",
+ "caption": "Grind the food with distilled water using a pestle and mortar, stir and filter it to get a clear solution, then put a sample into a separate test tube for each test.",
+ "alt": "Four boxes in a row joined by arrows: grind with distilled water; stir; filter; divide into separate test tubes, one per test.",
+ "description": [
+  "Grind: pestle and mortar, distilled water.",
+  "Stir: mix well.",
+  "Filter: a clear solution.",
+  "Divide: one tube for each test."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "grind",
+   "sub": "pestle and mortar, distilled water",
+   "tone": "a2"
+  },
+  {
+   "id": "n1",
+   "label": "stir",
+   "sub": "mix well",
+   "tone": "a5"
+  },
+  {
+   "id": "n2",
+   "label": "filter",
+   "sub": "a clear solution",
+   "tone": "a1"
+  },
+  {
+   "id": "n3",
+   "label": "divide",
+   "sub": "one tube for each test",
+   "tone": "a4"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  },
+  {
+   "from": "n2",
+   "to": "n3"
+  }
+ ]
+}

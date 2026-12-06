@@ -1073,4 +1073,297 @@ SUM: Active transport goes against the gradient and needs energy, so it stops if
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.3 "Active transport" (mineral ion uptake by root hairs and sugar absorption from the gut), and section 4.4.1.3 (plants use nitrate ions from the soil to make proteins) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 5.3 "Active Transport": moving a substance against its concentration gradient needs the cell's energy, usually ATP, and uses carrier proteins or pumps | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-3-active-transport
 SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": diffusion and osmosis move substances down their concentration gradients without the cell's energy | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+
+## Organisation and the digestive system
+TIER: AI-checked
+S: A human is built from trillions of cells, but they aren't just piled together: they are organised, level by level, into tissues, organs and organ systems that each do a job. The digestive system is a good example. This lesson covers the levels of organisation, and how the organs of the digestive system work together to break food down and get it into the blood.
+LV: GCSE · Foundation and Higher
+O: Describe how cells are organised into tissues, organs, organ systems and organisms
+O: Describe how the organs of the digestive system work together to digest food and absorb it into the blood
+REQ: aqa-gcse-biology:4.2.1.a @1
+REQ: aqa-gcse-biology:4.2.1.b @1
+REQ: aqa-gcse-biology:4.2.1.c @1
+REQ: aqa-gcse-biology:4.2.1.d @1
+REQ: aqa-gcse-biology:4.2.2.1.a @2
+REQ: aqa-gcse-biology:4.2.2.1.i @2
+PRE: Cell specialisation
+H: Levels of organisation @1
+HOOK: Your stomach, your heart and a leaf are all very different, but each is made of the same kind of building block. What is it, and how do you get from that to a whole organ?
+P: **Cells** are the basic building blocks of every living thing. In a multicellular organism they are organised into larger and larger units, each built from the one before:
+- A **tissue** is a group of cells, **similar in structure and function**, working together. Examples: muscle tissue, which contracts; glandular tissue, which makes and releases substances such as enzymes.
+- An **organ** is made of **several different tissues** working together to do a particular job. Examples: the stomach, the heart, a leaf. You can think of an organ as an **aggregation** (a gathering together) of tissues, each one performing its own specific part of the job.
+- An **organ system** is a group of organs that work together. Examples: the digestive system, the circulatory system.
+- Organ systems work together to make up the whole **organism**.
+D: bio-gcse-levels-of-organisation
+!: "A tissue is a group of different kinds of cell." The cells in a tissue are similar, with a similar structure and job. It is an organ that is made of different tissues.
+!: "An organ and an organ system are the same thing." An organ, such as the stomach, is one structure made of tissues. An organ system, such as the digestive system, is several organs working together.
+M1@1: Which of these is an organ? | The stomach | A muscle cell | Muscle tissue | The digestive system | The stomach is an organ: it is made of several tissues working together to do a job. A muscle cell is a cell, muscle tissue is a tissue, and the digestive system is an organ system.
+SEQ1@1: Put these levels of organisation in order, from the smallest to the largest. | Cell ; Tissue ; Organ ; Organ system ; Organism | Similar cells form a tissue; several tissues form an organ; organs work together as an organ system; organ systems together make up the organism.
+K: **Cells** → **tissues** (similar cells) → **organs** (several tissues) → **organ systems** (several organs) → **organism**.
+H: The digestive system @2
+P: The **digestive system** is an organ system: several organs work together to **digest** food, breaking it down, and **absorb** the products into the blood.
+P: Most of the food we eat is made of large molecules, such as starch, proteins and fats, which are **insoluble** and far too big to pass into the blood. **Digestive enzymes** break them down into **small, soluble** molecules that can pass into the blood.
+D: bio-gcse-digestion-absorption
+P: The main organs, in the order food passes through them:
+- **Mouth:** teeth break food into smaller pieces, and **salivary glands** release saliva, which contains an enzyme that starts digesting starch.
+- **Oesophagus:** a muscular tube that pushes food down to the stomach.
+- **Stomach:** muscular walls churn the food; it releases acid and an enzyme that starts digesting protein.
+- **Small intestine:** enzymes from the **pancreas** and from the small intestine itself finish digestion, and **bile** from the **liver** helps digest fats. The small soluble molecules are absorbed into the blood through the villi.
+- **Large intestine:** water is absorbed from the remaining material, and the waste is stored until it leaves the body.
+D: bio-gcse-digestive-system
+!: "Food is digested in the stomach, then simply leaves the body." Digestion is finished, and nearly all the products absorbed, in the small intestine. The large intestine mainly absorbs water.
+M2@2: Why must large food molecules be digested before they can be used by the body? | They are too big and insoluble to be absorbed into the blood | They contain no energy until they are digested | They would be destroyed by acid in the blood | Digestion makes them larger, so the body can store them | Large molecules such as starch, protein and fat are insoluble and too big to pass into the blood. Enzymes break them into small soluble molecules that can pass into the blood.
+M3@2: In which organ are most of the products of digestion absorbed into the blood? | Small intestine | Stomach | Large intestine | Oesophagus | Digestion is completed in the small intestine, and its villi absorb the small soluble molecules into the blood. The large intestine mainly absorbs water.
+SA2@2: Explain why the digestive system is described as an organ system. | The digestive system is made of several organs, such as the stomach, small intestine, pancreas and liver. These organs work together to do one job: to digest food and absorb the products into the blood. | Made of several organs (e.g. stomach, small intestine, pancreas, liver) ; The organs work together ; To digest food and absorb it into the blood
+K: The **digestive system** is an organ system: its organs work together to break large insoluble food molecules into **small soluble molecules**, which are **absorbed** into the blood in the **small intestine**.
+EXAM3#biology-u15-13-e1@1: Describe the difference between a tissue, an organ and an organ system, using an example of each. | 3 | A tissue is a group of cells, similar in structure and function,, such as muscle tissue. An organ is made of several tissues working together to do a particular job, such as the stomach. An organ system is a group of organs working together, such as the digestive system. | Tissue: group of similar cells, e.g. muscle tissue ; Organ: several tissues working together, e.g. stomach ; Organ system: several organs working together, e.g. the digestive system | Calling a tissue a group of different cells ; Giving the stomach as an organ system ; Giving definitions with no examples |  | One mark for each level, defined with a correct example. The commonest slip is to swap organ and organ system.
+EXAM2#biology-u15-13-e2@2: Explain why starch must be digested before it can be absorbed into the blood. | 2 | Starch molecules are large and insoluble, so they can't pass through the wall of the small intestine into the blood. Enzymes break starch down into small soluble sugar molecules, which can be absorbed. | Starch is a large / insoluble molecule (can't be absorbed) ; → Enzymes break it into small soluble sugars that can be absorbed | Saying starch is digested so it can give energy, with no mention of size or solubility ; Saying starch is absorbed in the large intestine ; Saying starch is broken down into amino acids |  | Two linked marks: the problem (large, insoluble) and the solution (small, soluble products that can be absorbed).
+EV: established | Similar cells form tissues; tissues form organs with distinct functions; organs work together as organ systems, which make up the organism.
+EV: established | Food passes from the mouth through the oesophagus to the stomach and small intestine, where enzymes from the pancreas and small intestine and bile from the liver complete digestion; the large intestine absorbs water and compacts the waste.
+T: Tissue | A group of cells, similar in structure and function,
+T: Organ | A structure made of several tissues working together to do a particular job
+T: Organ system | A group of organs working together, such as the digestive system
+T: Digestion | Breaking large insoluble food molecules down into small soluble ones
+T: Absorption | Small soluble molecules passing from the gut into the blood
+Q: What is a tissue? | A group of cells, similar in structure and function,.
+Q: What is an organ? | Several tissues working together to do a particular job.
+Q: What is an organ system? | A group of organs working together, such as the digestive system.
+Q: What do digestive enzymes do? | Break large insoluble food molecules into small soluble molecules that can pass into the blood.
+Q: Where are most products of digestion absorbed? | The small intestine.
+Q: What does the large intestine mainly absorb? | Water.
+SUM: Cells form tissues, tissues form organs, organs form organ systems, and organ systems make up the organism.
+SUM: The digestive system is an organ system: its organs cooperate to digest food and absorb the products.
+SUM: Enzymes break large insoluble molecules into small soluble ones, absorbed into the blood in the small intestine.
+SUM: Food passes through the mouth, oesophagus, stomach, small intestine and large intestine; the pancreas and liver add enzymes and bile.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.2.1 "Principles of organisation" and 4.2.2.1 "The human digestive system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 1.2 "Themes and Concepts of Biology": cells form tissues, tissues form organs, organs work together as organ systems | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology
+SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": mouth, oesophagus, stomach, small intestine (enzymes from the liver, small intestine and pancreas; villi) and large intestine (water absorbed) | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
+
+## Enzymes
+TIER: AI-checked
+S: Your body carries out thousands of chemical reactions every second, at body temperature, and almost every one is speeded up by an enzyme. This lesson explains how enzymes work using the lock and key model, why each one is so specific, how temperature and pH affect them, and how to measure the effect of pH on the enzyme amylase in a required practical.
+LV: GCSE · Foundation and Higher
+O: Describe what enzymes are, and use the lock and key model to explain how they work and why each is specific
+O: Explain how temperature and pH affect the activity of an enzyme
+O: Describe how to investigate the effect of pH on amylase, and calculate rates of reaction
+REQ: aqa-gcse-biology:4.2.2.1.b @1
+REQ: aqa-gcse-biology:4.2.2.1.e @1
+REQ: aqa-gcse-biology:4.2.2.1.f @1
+REQ: aqa-gcse-biology:4.2.2.1.c @1,2
+REQ: aqa-gcse-biology:4.2.2.1.RP5 @3
+REQ: aqa-gcse-biology:4.2.2.1.d @3
+PRE: Organisation and the digestive system
+H: How enzymes work @1
+HOOK: A key opens one lock, but not the lock next door. Before reading on, suggest why the enzyme that digests starch can't digest protein.
+P: **Enzymes** are **biological catalysts**: they speed up chemical reactions in living things without being used up. Enzymes are **proteins**, large molecules folded into a particular shape.
+P: Each enzyme has a region called its **active site**, with a very specific shape. The molecule the enzyme acts on, its **substrate**, fits into the active site. The enzyme then catalyses the reaction, the **products** are released, and the active site is free to work again.
+P: The **lock and key model** is a simplified way to picture this. The substrate is the key and the active site is the lock: only a substrate with the right shape fits. This explains why each enzyme catalyses only **one specific reaction**: an enzyme that breaks down starch has an active site that starch fits, which protein doesn't.
+D: bio-gcse-lock-and-key
+P: Enzymes are vital to **metabolism**, the sum of all the reactions in a cell or the body. They catalyse reactions that build large molecules from small ones, such as joining glucose molecules to make starch, as well as reactions that break large molecules down, such as digestion.
+!: "The enzyme is used up in the reaction." An enzyme is a catalyst: it comes out of the reaction unchanged and can catalyse the same reaction again and again.
+!: "Enzymes are alive and are killed by heat." Enzymes are protein molecules, not living things. High temperatures denature them: they change shape.
+M1@1: Why does an enzyme act on only one substrate? | Only that substrate fits the shape of its active site | The enzyme is used up after one reaction | Enzymes can only work on very small molecules | Each enzyme is made from that substrate | The active site has a specific shape, and only a substrate with a complementary shape fits it, like a key in a lock.
+MS1@1: Which statements about enzymes are true? | They are proteins ; They are biological catalysts ; Each has an active site with a specific shape | They are used up in the reactions they catalyse ; They are living organisms ; Each one can catalyse many different reactions | Enzymes are proteins that act as biological catalysts. Each has an active site that fits one substrate, and it is not used up, so it can be used again.
+K: **Enzymes** are protein **biological catalysts**. The **substrate** fits the **active site** like a key in a lock, so each enzyme catalyses one specific reaction.
+H: Temperature and pH @2
+P: Each enzyme works fastest at a particular temperature and pH, called its **optimum**.
+- **Temperature:** as the temperature rises towards the optimum, the enzyme and substrate molecules move faster and collide more often, so the reaction speeds up. Above the optimum, the enzyme's shape starts to change: the active site no longer fits the substrate, and the rate falls quickly.
+- **pH:** each enzyme has an optimum pH. If the pH is too far above or below it, the shape of the active site changes and the substrate no longer fits, so the rate falls.
+P: An enzyme whose active site has changed shape so much that the substrate can no longer fit is **denatured**. A denatured enzyme can't catalyse its reaction.
+D: bio-gcse-enzyme-denaturing
+!: "At high temperatures the enzyme works faster and faster." The rate rises only up to the optimum. Above it the enzyme starts to denature and the rate falls steeply.
+!: "Denatured enzymes have been killed." An enzyme isn't alive. Denaturing means its shape, and so its active site, has changed.
+M2@2: What happens to an enzyme when it is denatured? | Its active site changes shape, so the substrate no longer fits | It is used up in the reaction and turns into the products | It speeds up because its molecules have more kinetic energy | It splits into two smaller enzymes, which both still work | High temperature or the wrong pH changes the shape of the enzyme, including its active site, so the substrate can't fit and the reaction stops.
+SA3@2: Explain why the rate of an enzyme-controlled reaction falls when the temperature rises above the optimum. | Above the optimum temperature, the enzyme starts to change shape, including the shape of its active site. The substrate no longer fits the active site, so fewer substrate molecules can react. The enzyme becomes denatured, and the rate falls. | The enzyme / active site changes shape ; The substrate no longer fits the active site ; The enzyme is denatured, so the rate falls
+K: Each enzyme has an **optimum** temperature and pH. Too hot, or the wrong pH, changes the **shape of the active site**, so the substrate no longer fits: the enzyme is **denatured**.
+H: Required practical: amylase and pH @3
+P: **Amylase** breaks starch down into sugars. **Iodine solution** turns **blue-black** with starch, and stays **orange-brown** when no starch is left. So you can follow the reaction by testing the mixture for starch at regular intervals: a method called **continuous sampling**.
+D: bio-gcse-amylase-practical
+- Put a drop of iodine solution into each dip of a spotting tile.
+- Put starch solution, a **buffer** solution of one pH, and amylase solution in separate tubes in a **water bath** (for example at 35 °C), so they all reach the same temperature.
+- Mix the buffer and starch, then add the amylase and **start the timer**.
+- Every **30 seconds**, take a drop of the mixture and add it to a fresh drop of iodine on the tile.
+- When the iodine **no longer turns blue-black**, all the starch has been broken down. Record the time.
+- Repeat at other pH values, using fresh solutions each time.
+P: The **independent variable** is the pH, controlled by the buffer solutions. The **dependent variable** is the time taken for the starch to be completely broken down. Control variables include the temperature (the water bath), and the volumes and concentrations of the starch and amylase.
+P: The quicker the starch disappears, the faster the reaction. A rate is something that happens divided by the time it takes, so:
+E: rate = 1 ÷ time taken
+X: In a student's results, the starch was completely broken down in 50 seconds at pH 6 and in 200 seconds at pH 8. Calculate the rate at each pH.
+> pH 6: rate = 1 ÷ 50 = 0.02 per second.
+> pH 8: rate = 1 ÷ 200 = 0.005 per second.
+> 0.02 ÷ 0.005 = 4, so the reaction was four times faster at pH 6.
+!: "A longer time means a faster reaction." A longer time to break down the starch means a slower reaction: the rate is 1 ÷ time.
+NUM2@3: Starch was completely digested in 80 seconds. Calculate the rate of reaction, in per second. | 0.0125 | 0.0001 | per second | Rate = 1 ÷ time = 1 ÷ 80 = 0.0125 per second.
+M2@3: Why is a water bath used in the amylase practical? | To keep the temperature constant, as temperature also affects enzyme activity | To keep the pH of every tube the same, as the buffers can't do this | To stop the iodine solution on the spotting tile changing colour | To make the starch break down even when no amylase is added | Temperature affects the rate of an enzyme-controlled reaction, so it must be kept the same for a fair test of pH. The buffers control the pH.
+K: Amylase practical: **buffers** set the pH, a **water bath** keeps the temperature constant, and iodine on a spotting tile is tested **every 30 seconds** until it stays orange-brown. **Rate = 1 ÷ time**.
+EXAM3#biology-u15-14-e1@3: Describe a method to find out how pH affects how quickly amylase breaks down starch. | 4 | Put a drop of iodine solution in each dip of a spotting tile. Use a buffer to set the pH. Warm starch solution, the buffer and amylase solution in a water bath at a constant temperature. Mix them and start a timer. Every 30 seconds, add a drop of the mixture to the iodine and record the time when the iodine no longer turns blue-black. Repeat at different pH values with other buffers. | Use a buffer to set the pH, and repeat at different pH values ; Keep the temperature constant with a water bath ; Mix starch and amylase and start a timer ; Test drops with iodine every 30 seconds until it no longer turns blue-black, and record the time | Testing for starch with Benedict's solution ; Leaving out how the temperature is controlled ; Not saying how you know when the starch has gone |  | Each mark is for a step that makes the investigation work: setting the pH, controlling temperature, timing, and the iodine end point.
+EXAM3#biology-u15-14-e2@1: Explain, using the lock and key model, why amylase can break down starch but not protein. | 3 | Amylase has an active site with a specific shape. Starch has a shape that fits into the active site, like a key in a lock, so amylase can catalyse its breakdown. Protein has a different shape, so it doesn't fit the active site and can't be broken down by amylase. | The active site has a specific shape ; Starch fits the active site (like a key in a lock) ; Protein has a different shape, so it doesn't fit | Saying the protein is too big for the enzyme ; Saying amylase is used up by starch ; Describing the model without applying it to starch and protein |  | Apply the model: say what the lock and key stand for, and why one substrate fits and the other doesn't.
+EXAM2#biology-u15-14-e3@3: Calculate the rate of reaction if the starch was completely broken down in 120 seconds. Give your answer in standard form. | 2 | Rate = 1 ÷ 120 = 0.00833 per second. In standard form this is 8.3 × 10^-3 per second. | Rate = 1 ÷ 120 = 0.00833 ; 8.3 × 10^-3 per second (standard form) | Calculating 120 ÷ 1 = 120 ; Writing 0.83 × 10^-2, which isn't standard form ; Leaving out the unit |  | One mark for using rate = 1 ÷ time, one for writing it in standard form with one digit before the decimal point.
+EV: established | Enzymes are catalysts; the substrate binds at an active site whose specific shape and chemistry make each enzyme specific; temperatures or pH outside an enzyme's optimal range change the active site, and high temperatures denature enzymes.
+EV: established | The lock and key model is a simplified picture of enzyme action; the induced fit model describes it more accurately.
+EV: established | Iodine gives a blue-black colour with starch and stays brown when all the starch has been broken down, so testing samples at intervals shows when amylase has digested the starch.
+T: Enzyme | A protein that acts as a biological catalyst
+T: Catalyst | A substance that speeds up a reaction without being used up
+T: Active site | The part of an enzyme where the substrate fits
+T: Substrate | The molecule an enzyme acts on
+T: Denatured | Describes an enzyme whose active site has changed shape, so the substrate no longer fits
+T: Optimum | The temperature or pH at which an enzyme works fastest
+T: Metabolism | The sum of all the reactions in a cell or the body
+Q: What is an enzyme? | A protein that acts as a biological catalyst.
+Q: What is the active site? | The part of the enzyme the substrate fits into.
+Q: How does the lock and key model explain why enzymes are specific? | Only a substrate with the right shape fits the active site, like a key in a lock.
+Q: What does denatured mean? | The active site has changed shape, so the substrate no longer fits.
+Q: What two factors change the shape of an enzyme's active site? | High temperature and a pH too far from the optimum.
+Q: How is the end point found in the amylase practical? | Drops are tested with iodine; when it no longer turns blue-black, the starch has gone.
+Q: How do you calculate rate from the time taken? | Rate = 1 ÷ time.
+SUM: Enzymes are protein biological catalysts, involved in all of metabolism.
+SUM: The substrate fits the active site like a key in a lock, so each enzyme is specific.
+SUM: Each enzyme has an optimum temperature and pH; above the optimum temperature, or at the wrong pH, it denatures.
+SUM: Amylase practical: buffers set the pH, a water bath controls temperature, and iodine shows when the starch has gone.
+SUM: Rate of reaction = 1 ÷ time taken.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The human digestive system", including required practical 5 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": catalysts; substrates bind at the active site, whose specific environment makes enzymes specific; the lock-and-key model; temperature and pH outside the optimal range; denaturing | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Enzymes": buffers, water bath at 35 °C, iodine on a spotting tile, blue-black with starch and brown when it has gone | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+
+## Digestive enzymes and bile
+TIER: AI-checked
+S: Three groups of enzymes do almost all of digestion: one for carbohydrates, one for proteins and one for fats. This lesson covers what each breaks down and into what, where in the body each is made, how the body uses the products, and how bile from the liver helps fats to be digested.
+LV: GCSE · Foundation and Higher
+O: Recall what carbohydrases (amylase), proteases and lipases break down, the products, and where each is made, using word equations
+O: Describe how the body uses the products of digestion
+O: Explain how bile helps the digestion of fats
+REQ: aqa-gcse-biology:4.2.2.1.g @1
+REQ: aqa-gcse-biology:4.2.2.1.h @1
+REQ: aqa-gcse-biology:4.2.2.1.j @1
+REQ: aqa-gcse-biology:4.2.2.1.k @1
+REQ: aqa-gcse-biology:4.2.2.1.l @1
+REQ: aqa-gcse-biology:4.2.2.1.m @2
+REQ: aqa-gcse-biology:4.2.2.1.n @3
+PRE: Enzymes
+H: Three groups of digestive enzymes @1
+HOOK: A cheese sandwich contains starch, protein and fat. How many different enzymes do you think it takes to digest it, and why can't one enzyme do the whole job?
+P: Each food molecule needs its own kind of enzyme, because each enzyme's active site fits only one kind of substrate.
+- **Carbohydrases** break down **carbohydrates** into **simple sugars**. **Amylase** is the carbohydrase that breaks down **starch**.
+- **Proteases** break down **proteins** into **amino acids**.
+- **Lipases** break down **lipids** (fats and oils) into **glycerol** and **fatty acids**.
+P: You can sum each reaction up as a word equation. Word equations use the names of the substances; you won't need chemical symbol equations for these reactions.
+E: starch → sugars (catalysed by amylase)
+E: protein → amino acids (catalysed by protease)
+E: lipid → glycerol + fatty acids (catalysed by lipase)
+D: bio-gcse-digestive-enzymes
+!: "Lipase breaks fats down into fatty acids only." It produces glycerol as well as fatty acids.
+!: "Proteases break proteins into sugars." Proteins are made of amino acids, so that is what proteases break them into.
+M1@1: What are the products when lipase breaks down a lipid? | Glycerol and fatty acids | Amino acids | Simple sugars | Glucose and glycerol | Lipases break lipids (fats and oils) into glycerol and fatty acids. Amino acids come from proteins, and sugars from carbohydrates.
+MATCH1@1: Match each enzyme to the product it makes. | Amylase = Sugars ; Protease = Amino acids ; Lipase = Glycerol and fatty acids | Amylase, a carbohydrase, breaks starch into sugars; proteases break proteins into amino acids; lipases break lipids into glycerol and fatty acids.
+K: **Amylase** (a carbohydrase): starch → sugars. **Protease**: protein → amino acids. **Lipase**: lipid → glycerol + fatty acids.
+H: Where the enzymes are made @1
+P: Each digestive enzyme has a **site of production**, the gland or organ that makes it, and a place where its action happens, in the gut where the food is:
+- **Amylase** is made in the **salivary glands**, so starch digestion starts in the mouth, and in the **pancreas**, which releases more into the small intestine.
+- **Proteases** are made in the **stomach**, the **pancreas** and the **small intestine**. The stomach's protease starts protein digestion; those from the pancreas and small intestine finish it.
+- **Lipases** are made mainly in the **pancreas**, and released into the small intestine, where most fat is digested.
+P: So the pancreas makes all three kinds of enzyme, and the **small intestine** is where digestion is finished.
+D: bio-gcse-enzyme-sites
+!: "Digestive enzymes are made in the small intestine only." They are made in several places: the salivary glands, the stomach, the pancreas and the small intestine.
+M2@1: Which organ makes amylase, protease and lipase? | The pancreas | The stomach | The liver | The salivary glands | The pancreas makes all three and releases them into the small intestine. The stomach makes a protease, the salivary glands make amylase, and the liver makes bile, which is not an enzyme.
+K: **Amylase**: salivary glands and pancreas. **Protease**: stomach, pancreas, small intestine. **Lipase**: mainly the pancreas. Digestion is finished in the **small intestine**.
+H: Using the products, and bile @2
+P: Once absorbed into the blood, the small molecules from digestion are carried to cells, which use them to **build new carbohydrates, lipids and proteins**, the molecules the body needs to grow and repair itself. Some of the **glucose** is respired, to release energy.
+P: **Bile** is produced by the **liver** and kept in the **gall bladder**, which releases it into the small intestine. It is not an enzyme, but it helps fat digestion in two ways:
+- It is **alkaline**, so it **neutralises** the hydrochloric acid that comes from the stomach with the food. This gives the alkaline conditions that the enzymes in the small intestine need.
+- It **emulsifies** fat: it breaks large drops of fat into many **small droplets**. This gives a much **larger surface area** for lipase to act on.
+P: Together, the alkaline conditions and the larger surface area make **lipase** break down fat **faster**.
+D: bio-gcse-bile
+!: "Bile is an enzyme that digests fat." Bile contains no enzymes. It breaks fat into small droplets and neutralises acid; lipase does the digesting.
+!: "Bile breaks fat into glycerol and fatty acids." Emulsifying only breaks fat into smaller droplets of fat. Lipase breaks the fat molecules into glycerol and fatty acids.
+M3@3: How does bile help fats to be digested? | It emulsifies fat into small droplets, giving a larger surface area for lipase | It breaks fat molecules down into glycerol and fatty acids itself | It makes the small intestine acidic, the best pH for lipase to work | It carries the fat molecules across the gut wall into the blood | Bile breaks large fat drops into small droplets, so lipase has a much larger surface area to work on. It is alkaline, neutralising stomach acid, and contains no enzymes.
+SA2@3: Explain how bile increases the rate at which fat is digested. | Bile emulsifies fat, breaking large drops into small droplets, which gives a larger surface area for lipase to act on. Bile is also alkaline, so it neutralises the acid from the stomach, giving the alkaline conditions that lipase works best in. Both make lipase break the fat down faster. | Bile emulsifies fat into small droplets ; This increases the surface area for lipase ; Bile is alkaline and neutralises stomach acid, giving alkaline conditions for lipase
+M2@2: What happens to some of the glucose absorbed from the gut? | It is used in respiration to release energy | It is broken down into amino acids | It is turned into bile in the liver | It is digested again by amylase | Some glucose is used in respiration to release energy; the rest of the products of digestion become the building blocks of the body's own carbohydrates, lipids and proteins.
+K: Products of digestion build the body's own **carbohydrates, lipids and proteins**; some **glucose** is respired to release energy. **Bile** (made in the liver, kept in the gall bladder) is **alkaline**, neutralising stomach acid, and **emulsifies** fat, increasing the surface area for lipase.
+EXAM3#biology-u15-15-e1@3: Explain how bile helps the digestion of fat in the small intestine. | 4 | Bile comes from the liver and is kept in the gall bladder. Being alkaline, it neutralises the hydrochloric acid from the stomach, giving the alkaline conditions lipase needs. It emulsifies fat, breaking large drops into small droplets, which increases the surface area for lipase to act on. So lipase breaks fat down faster. | Bile is alkaline and neutralises the (hydrochloric) acid from the stomach ; Bile emulsifies fat into small droplets ; → Increasing the surface area for lipase ; → So lipase digests fat faster (alkaline conditions and larger surface area) | Saying bile is an enzyme ; Saying bile digests fat into glycerol and fatty acids ; Saying bile makes the intestine acidic |  | Two features of bile, each linked to its effect on lipase. Bile does not digest fat itself: that is lipase's job.
+EXAM2#biology-u15-15-e2@1: Describe what proteases do, and name two places where they are made. | 3 | Proteases break down proteins into amino acids. They are made in the stomach and the pancreas, and also in the small intestine. | Proteases break down proteins ; into amino acids ; Made in two of: stomach, pancreas, small intestine | Saying proteases break down protein into sugars ; Naming the liver as a source of proteases ; Naming the salivary glands as a source of proteases |  | Three separate points: what is broken down, what it becomes, and where the enzymes are made. The liver makes bile, not enzymes.
+EV: established | Amylase from the salivary glands and the pancreas breaks starch down; proteases from the stomach (pepsin), the pancreas and the small intestine break proteins into amino acids; pancreatic lipase digests most lipids in the small intestine.
+EV: established | Bile is produced by the liver and kept in the gall bladder; it emulsifies fat, breaking large globules into small ones.
+T: Carbohydrase | An enzyme that breaks down carbohydrates into simple sugars
+T: Amylase | A carbohydrase that breaks down starch into sugars
+T: Protease | An enzyme that breaks down proteins into amino acids
+T: Lipase | An enzyme that breaks down lipids into glycerol and fatty acids
+T: Bile | An alkaline liquid made by the liver and kept in the gall bladder that emulsifies fat
+T: Emulsify | To break large drops of fat into many small droplets
+Q: What does amylase break down, and into what? | Starch into sugars.
+Q: What do proteases produce? | Amino acids.
+Q: What does lipase break lipids into? | Glycerol and fatty acids.
+Q: Where is amylase made? | Salivary glands and pancreas.
+Q: Where are proteases made? | Stomach, pancreas and small intestine.
+Q: Where is bile made and stored? | Made in the liver, kept in the gall bladder.
+Q: Give two ways bile helps fat digestion. | It neutralises stomach acid (it is alkaline), and emulsifies fat to increase the surface area for lipase.
+Q: What does the body do with the products of digestion? | They become the body's own carbohydrates, lipids and proteins; some glucose is respired to release energy.
+SUM: Carbohydrases such as amylase break carbohydrates into sugars; proteases break proteins into amino acids; lipases break lipids into glycerol and fatty acids.
+SUM: Amylase is made in the salivary glands and pancreas; proteases in the stomach, pancreas and small intestine; lipase mainly in the pancreas.
+SUM: Absorbed products become the body's own carbohydrates, lipids and proteins; some glucose is respired to release energy.
+SUM: Bile, from the liver and kept in the gall bladder, neutralises stomach acid and emulsifies fat, so lipase works faster.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The human digestive system" (the three groups of enzymes and their products; the uses of the products; bile) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": salivary and pancreatic amylase; pepsin in the stomach and proteases from the pancreas and peptidases reduce proteins to amino acids; pancreatic lipase; bile from the liver, kept in the gallbladder, emulsifies lipids | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
+
+## Food tests
+TIER: AI-checked
+S: Which foods contain starch, sugar, protein or fat? You can find out with a few simple chemical tests, each with its own reagent and colour change. In this required practical you prepare a food sample and test it for each nutrient, recognise positive and negative results, and work safely with the reagents.
+LV: GCSE · Foundation and Higher
+O: Describe how to test foods for sugars, starch, protein and lipids, and recognise a positive result for each
+O: Describe how to prepare a food sample, and use the results of the tests to draw conclusions safely
+REQ: aqa-gcse-biology:4.2.2.1.RP4 @1,2
+PRE: Digestive enzymes and bile
+H: The four food tests @1
+HOOK: A sample of milk is tested and turns purple with one reagent. Which nutrient does that show, and which other tests would you do on milk?
+P: Each test uses a reagent that reacts with one kind of nutrient and gives a colour change:
+- **Sugars: Benedict's test.** Add Benedict's solution, which is blue, and heat the tube in a water bath at about 65 °C or above for a few minutes. If a sugar such as glucose is present, the colour changes to **green, yellow, orange or brick red**; the more sugar, the further along that range it goes. If there is none, it stays blue.
+- **Starch: iodine test.** Add a few drops of iodine solution, which is orange-brown. If starch is present it turns **blue-black**.
+- **Protein: Biuret test.** Add Biuret solution (or Biuret A then Biuret B), which is blue. If protein is present it turns **purple** (lilac).
+- **Lipids: ethanol (emulsion) test.** Shake the sample with ethanol, then add water. If lipids are present, a **cloudy white layer** forms.
+D: bio-gcse-food-tests
+P: Not every sugar gives a positive Benedict's test. Glucose, maltose and lactose do; **sucrose**, ordinary table sugar, does not.
+!: "Use iodine to test for sugar." Iodine tests for starch. Sugars are tested with Benedict's solution, which must be heated.
+!: "Benedict's works without heating." Benedict's solution must be heated in a water bath, or the colour won't change even if sugar is there.
+M1@1: A food sample turns blue-black with iodine solution. What does this show? | Starch is present | Protein is present | Sugar is present | Lipid is present | Iodine solution turns from orange-brown to blue-black when starch is present. Protein is shown by Biuret, sugar by Benedict's and lipid by ethanol.
+MATCH2@1: Match each test to its positive result. | Benedict's (heated) = Green, yellow, orange or brick red ; Iodine = Blue-black ; Biuret = Purple ; Ethanol = Cloudy white layer | Benedict's shows sugars, iodine starch, Biuret protein, and the ethanol test lipids.
+M2@1: Which test needs the tube to be heated in a water bath? | Benedict's, for sugars | Iodine, for starch | Biuret, for protein | Ethanol, for lipids | Benedict's solution only changes colour with sugar when it is heated, at about 65 °C or above. The other three tests work at room temperature.
+K: **Benedict's** (heated): sugars → green/yellow/orange/**brick red**. **Iodine**: starch → **blue-black**. **Biuret**: protein → **purple**. **Ethanol**: lipids → **cloudy white layer**.
+H: Doing the practical safely @2
+P: Solid food must first be made into a solution the reagents can mix with:
+D: bio-gcse-food-sample
+- Grind the food with a little **distilled water** using a pestle and mortar.
+- Stir well, then **filter** the mixture to get a clear solution.
+- Put a sample of the solution into a separate test tube for each test.
+P: Safety:
+- **Biuret solution** contains copper sulfate, which is poisonous, and sodium hydroxide, which is corrosive: wear eye protection and wash off any spills.
+- **Ethanol** is highly flammable: keep it away from flames, including the Bunsen burner used to heat the water bath.
+- Take care with the hot water bath.
+P: To draw a conclusion, compare each tube with the colour of the reagent itself: only a colour change counts as a positive result. A food can contain several nutrients, so it can test positive in more than one test.
+D: bio-gcse-benedicts-test
+!: "Testing a solid lump of food is fine." The reagents need to mix with the food, so grind it with water and filter it first.
+M3@2: Why must ethanol be kept away from the Bunsen burner? | It is highly flammable | It is poisonous | It reacts with the water bath | It stops Benedict's solution working | Ethanol catches fire easily, so it must be kept away from any flame, including the one used to heat the water bath for the Benedict's test.
+SA2@2: Describe how to test a sample of bread for starch and for sugar. | Grind the bread with distilled water and filter it. For starch, add a few drops of iodine solution to one sample: it turns blue-black if starch is present. For sugar, add Benedict's solution to another sample and heat it in a water bath: a green, yellow, orange or brick red colour shows sugar. | Grind with water (and filter) to make a solution ; Add iodine solution: blue-black shows starch ; Add Benedict's solution and heat in a water bath: green/yellow/orange/brick red shows sugar
+K: Grind food with **water** and **filter** it, then test separate samples. **Biuret** is poisonous and corrosive; **ethanol** is flammable; take care with the hot water bath.
+EXAM3#biology-u15-16-e1@1: Describe how you would test a food sample for protein, starch and sugar. | 6 | Grind the food with distilled water and filter it. For protein, add Biuret solution: it turns purple if protein is present. For starch, add iodine solution: it turns blue-black if starch is present. For sugar, add Benedict's solution and heat in a water bath at 65 °C or above: it turns green, yellow, orange or brick red if sugar is present. | Grind the food with water (and filter) ; Protein: add Biuret solution ; It turns purple ; Starch: add iodine solution, which turns blue-black ; Sugar: add Benedict's solution and heat in a water bath ; It turns green, yellow, orange or brick red | Using iodine to test for sugar ; Not heating Benedict's solution ; Describing iodine's positive result as purple |  | For full marks, describe all three tests: the reagent and the positive result for each, plus heating for Benedict's. Mixing up the tests is the commonest error.
+EXAM2#biology-u15-16-e2@2: Suggest why a food sample containing only sucrose does not give a positive Benedict's test. | 2 | Benedict's solution only gives a colour change with some sugars, such as glucose. Sucrose is a sugar that does not react with Benedict's solution, so the colour stays blue even though sugar is present. | Benedict's only reacts with some sugars (e.g. glucose) ; → Sucrose doesn't react, so the colour stays blue | Saying sucrose isn't a sugar ; Saying the sample wasn't heated enough, with no mention of sucrose ; Saying Benedict's tests for starch |  | Suggest questions reward reasoning from what you know: link the result to the kind of sugar.
+EV: established | Benedict's solution heated at 65 °C or above turns green, yellow, orange or brick red with reducing sugars such as glucose, maltose and lactose, but not with sucrose; iodine turns blue-black with starch; Biuret turns purple or lilac with protein; shaking a lipid with ethanol and water gives a cloudy layer.
+EV: established | Biuret solution contains copper sulfate, which is poisonous, and sodium hydroxide, which is corrosive; ethanol is highly flammable.
+T: Reagent | A substance added to test for another substance
+T: Benedict's solution | A blue reagent that, when heated, changes colour if certain sugars are present
+T: Iodine solution | An orange-brown reagent that turns blue-black with starch
+T: Biuret solution | A blue reagent that turns purple with protein
+T: Emulsion test | Shaking a sample with ethanol and water; a cloudy white layer shows lipids
+Q: What is the test for sugars, and the positive result? | Benedict's solution, heated in a water bath: green, yellow, orange or brick red.
+Q: What is the test for starch, and the positive result? | Iodine solution: orange-brown to blue-black.
+Q: What is the test for protein, and the positive result? | Biuret solution: blue to purple.
+Q: What is the test for lipids, and the positive result? | Shake with ethanol, add water: a cloudy white layer.
+Q: Which test needs heating? | Benedict's test.
+Q: How is solid food prepared for testing? | Grind it with distilled water and filter it.
+Q: Name a sugar that doesn't give a positive Benedict's test. | Sucrose.
+SUM: Sugars: Benedict's solution, heated, turns green, yellow, orange or brick red; sucrose doesn't react.
+SUM: Starch: iodine turns blue-black. Protein: Biuret turns purple. Lipids: ethanol then water gives a cloudy white layer.
+SUM: Grind food with water and filter it before testing.
+SUM: Biuret is poisonous and corrosive; ethanol is highly flammable.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1, required practical 4 (food tests) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Food tests": methods for Benedict's, iodine, ethanol and Biuret tests; sample preparation with pestle, mortar and filter; sucrose is not a reducing sugar; Biuret and ethanol hazards | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: AQA, GCSE Combined Science: Trilogy 8464/B/1H mark scheme, June 2021: Biuret turns purple or lilac; iodine turns blue-black; Benedict's heated at 65 °C or above in a water bath turns brick red, orange, brown, green or yellow | standard | 2021-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-8464B1H-MS-NOV21.PDF
 `;

@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-lock-and-key",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Enzymes",
+ "title": "The lock and key model",
+ "caption": "The substrate fits the specific shape of the enzyme's active site, like a key in a lock. The enzyme catalyses the reaction, the products are released, and the enzyme is free to work again, unchanged.",
+ "alt": "Four boxes in a row joined by arrows: substrate with a matching shape; fits the active site; reaction catalysed; products released, enzyme unchanged.",
+ "description": [
+  "Substrate: complementary shape (the key).",
+  "Active site: specific shape (the lock).",
+  "Reaction: catalysed by the enzyme.",
+  "Products released: enzyme unchanged, used again."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "substrate",
+   "sub": "complementary shape (the key)",
+   "tone": "a2"
+  },
+  {
+   "id": "n1",
+   "label": "active site",
+   "sub": "specific shape (the lock)",
+   "tone": "a5"
+  },
+  {
+   "id": "n2",
+   "label": "reaction",
+   "sub": "catalysed by the enzyme",
+   "tone": "a1"
+  },
+  {
+   "id": "n3",
+   "label": "products released",
+   "sub": "enzyme unchanged, used again",
+   "tone": "a4"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  },
+  {
+   "from": "n2",
+   "to": "n3"
+  }
+ ]
+}
