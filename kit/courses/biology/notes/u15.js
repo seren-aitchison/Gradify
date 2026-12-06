@@ -2827,4 +2827,313 @@ SUM: Excess protein is broken down to urea in the liver, and excreted by the kid
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.2.3 "Metabolism" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 6.1 "Energy and Metabolism": metabolism is all the chemical reactions in a cell or organism; building molecules needs energy, breaking them down releases it | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism
 SRC: OpenStax, Biology 2e, section 7.6 "Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways": glycogen, triglycerides of glycerol and fatty acids, and proteins are broken down to feed respiration; amino acids are deaminated and the nitrogen excreted as urea | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways
+
+## Communicable diseases
+TIER: AI-checked
+S: Colds, food poisoning and athlete's foot are all caused by living things too small to see, which pass from one person to the next. This lesson introduces the four kinds of microorganism that cause infectious disease, how bacteria and viruses make you ill, how pathogens spread between animals and plants, and the ways we can stop them spreading.
+LV: GCSE · Foundation and Higher
+O: Name the four types of pathogen, and explain how bacteria and viruses make us ill
+O: Explain how pathogens are spread in animals and plants
+O: Explain how the spread of disease can be reduced or prevented
+REQ: aqa-gcse-biology:4.3.1.1.c @1,2
+REQ: aqa-gcse-biology:4.3.1.1.d @1
+REQ: aqa-gcse-biology:4.3.1.1.e @1
+REQ: aqa-gcse-biology:4.3.1.1.f @1
+REQ: aqa-gcse-biology:4.3.1.1.a @2
+REQ: aqa-gcse-biology:4.3.1.1.b @3
+PRE: Eukaryotes and prokaryotes
+H: Pathogens @1
+HOOK: One person with a cold sneezes on a crowded bus. A week later, half the passengers are ill. What travelled from one person to the others, and how?
+P: A **pathogen** is a microorganism that causes **infectious disease**. Infectious diseases are also called **communicable diseases**, because they can be passed from one organism to another. Pathogens can infect both **animals** and **plants**.
+D: bio-gcse-pathogen-types
+P: There are four types of pathogen:
+- **Viruses**: tiny particles, far smaller than bacteria, that can only reproduce inside living cells.
+- **Bacteria**: single-celled prokaryotes, as in the Eukaryotes and prokaryotes lesson.
+- **Protists**: single-celled eukaryotes, such as the one that causes malaria.
+- **Fungi**: some are single-celled; others grow as threads and spread by spores.
+P: Once inside the body, **bacteria** and **viruses** can **reproduce rapidly**, so their numbers build up quickly. They make you ill in different ways:
+- **Bacteria** can release poisons called **toxins**, which damage tissues and make you feel ill.
+- **Viruses** get inside your cells and reproduce there. The new viruses burst out, damaging or killing the cell, and go on to infect more cells.
+D: bio-gcse-virus-cycle
+D: bio-gcse-bacterial-cell
+!: "All microorganisms cause disease." Only some are pathogens. Many bacteria and fungi are harmless or useful, such as the bacteria in yoghurt and the fungi that break down dead leaves.
+!: "Bacteria and viruses are the same thing." Bacteria are living cells that can reproduce on their own. Viruses are much smaller and can only reproduce inside a host cell.
+ALT: analogy | A virus is like a hacker who takes over a factory. It can't make anything itself, so it breaks in, makes the factory produce copies of itself, and the factory is wrecked in the process.
+M1@1: How do viruses make us ill? | They reproduce inside cells, damaging the cells | They release toxins from outside the cells | They digest our cells using enzymes from outside | They block blood vessels so cells can't get oxygen | Viruses live and reproduce inside cells; when the new viruses are released, the cells are damaged. Releasing toxins is how bacteria make us ill.
+MS2@1: Which of these are types of pathogen? | Viruses ; Bacteria ; Protists ; Fungi | Antibodies ; Platelets | The four types of pathogen are viruses, bacteria, protists and fungi. Antibodies and platelets are part of the body's own defences and blood.
+K: **Pathogens** cause infectious disease: **viruses**, **bacteria**, **protists** and **fungi**. **Bacteria** release **toxins**; **viruses** reproduce **inside cells**, damaging them.
+H: How pathogens spread @2
+P: For a disease to spread, the pathogen has to get from one host to another. There are three main routes:
+D: bio-gcse-disease-spread
+- **Direct contact**: touching an infected person, animal or surface, or sexual contact. In plants, a pathogen can pass where infected and healthy plants touch, or enter through damaged leaves.
+- **Water**: drinking or eating something contaminated with dirty water. In plants, rain can splash fungal spores from leaf to leaf.
+- **Air**: tiny droplets from coughs and sneezes carry pathogens, which other people breathe in. Fungal spores can be blown by the wind.
+P: Some pathogens are carried from one host to the next by another organism, called a **vector**. For example, mosquitoes carry the protist that causes malaria.
+!: "Diseases are only spread by people coughing on each other." Air is only one route. Pathogens also spread by direct contact, in water and food, and by vectors such as mosquitoes.
+M2@2: How is a disease spread by droplets from coughs and sneezes transmitted? | Through the air | By direct contact with water | By a vector such as a mosquito | Only by sexual contact | Coughs and sneezes release droplets containing pathogens into the air, which other people breathe in.
+SA1@2: Give two ways a fungal disease could spread from one plant to another. | Fungal spores can be carried by the wind, and splashed from leaf to leaf by rain (water). Spores can also pass where infected and healthy plants touch. | Spores carried by the wind (air) ; Spores splashed by rain or water
+K: Pathogens spread by **direct contact**, in **water** and through the **air**; some are carried by **vectors**.
+H: Reducing the spread @3
+P: Knowing how a pathogen spreads tells you how to stop it. The main methods are:
+D: bio-gcse-reducing-spread
+- **Hygiene**: washing hands, cleaning surfaces, preparing food carefully and drinking clean water. Handwashing removes microorganisms that would otherwise be passed on.
+- **Isolating infected individuals**: keeping infected people, animals or plants away from others, so the pathogen can't reach new hosts.
+- **Destroying or controlling vectors**: for example, stopping mosquitoes breeding, or using nets so people aren't bitten.
+- **Vaccination**: vaccinating people or animals makes them immune, so they don't become ill and don't pass the pathogen on.
+P: Each method breaks a link in the chain from one host to the next. Which one works best depends on how the pathogen travels.
+!: "Antibiotics stop the spread of all diseases." Antibiotics only kill bacteria, and only once someone is infected. Hygiene, isolation, vector control and vaccination stop pathogens reaching new hosts in the first place.
+M3@3: Why does using mosquito nets reduce the spread of malaria? | People aren't bitten by the vector that carries the pathogen | The nets kill the protist in the air around people | The nets make people immune to the malaria protist | The nets stop the protist spreading by direct contact | Mosquitoes are the vector for malaria. Nets stop them biting people, so the protist can't be passed on.
+SA2@3: Explain how isolating an infected person reduces the spread of a disease. | Isolating the infected person keeps them away from other people, so the pathogen can't be passed to new hosts by contact or through the air. Fewer people are infected. | Keeps the infected person away from others ; So the pathogen can't reach new hosts
+K: Reduce spread by **hygiene**, **isolating** the infected, **controlling vectors** and **vaccination**: each stops the pathogen reaching new hosts.
+EXAM2#biology-u15-36-e1@1: Explain how bacteria and viruses make a person feel ill. | 2 | Bacteria release toxins, poisons that damage tissues, which is why we feel ill. Viruses reproduce inside cells, and when the new viruses are released the cells are damaged. | Bacteria release toxins that damage tissues ; Viruses reproduce inside cells, damaging them | Saying both release toxins ; Saying viruses are killed by antibiotics |  | Explain means give the reason. One mark for each type of pathogen: toxins for bacteria, cell damage for viruses.
+EXAM3#biology-u15-36-e2@2: Describe three ways that pathogens can be spread, giving an example of each. | 3 | By direct contact, for example sexual contact or touching an infected person. In water, for example drinking dirty water, or rain splashing fungal spores between leaves. Through the air, for example droplets from coughs and sneezes. | Direct contact, with an example (e.g. touching or sexual contact) ; Water, with an example (e.g. dirty water or rain splash) ; Air, with an example (e.g. droplets from coughs and sneezes) | Naming a route without an example ; Repeating the same route twice |  | Describe means say how each happens. One mark for each route, with an example.
+EXAM2#biology-u15-36-e3@3: Suggest two ways to reduce the spread of a disease that is spread in droplets from coughs and sneezes. | 2 | Isolate infected people, so they can't pass on the pathogen by coughing near others. Vaccinate people, so they become immune and don't catch or spread it. Good hygiene, such as washing hands and covering the mouth when coughing, also helps. | Isolate infected people (keep them away from others) ; Vaccinate people, or good hygiene such as washing hands | Suggesting antibiotics for every disease ; Suggesting mosquito nets for an airborne disease |  | Suggest means apply what you know. Pick methods that fit how this pathogen spreads: through the air from person to person.
+EV: established | Pathogens are microorganisms (viruses, bacteria, protists and fungi) that cause infectious disease in animals and plants; bacteria can release toxins, and viruses reproduce inside host cells, which are often destroyed when the new viruses are released.
+EV: established | Pathogens are spread by direct contact, by water and through the air, and some by vectors; hygiene, isolating infected individuals, controlling vectors and vaccination reduce their spread.
+T: Pathogen | A microorganism that causes infectious disease
+T: Communicable disease | A disease caused by a pathogen, which can pass from one organism to another
+T: Toxin | A poison released by bacteria that damages tissues
+T: Virus | A tiny pathogen that can only reproduce inside living cells
+T: Vector | An organism that carries a pathogen from one host to another, such as a mosquito
+T: Isolation | Keeping an infected individual away from others to stop a disease spreading
+Q: Name the four types of pathogen. | Viruses, bacteria, protists and fungi.
+Q: How do bacteria make us feel ill? | They release toxins that damage tissues.
+Q: How do viruses damage cells? | They reproduce inside cells, and the cells are damaged when the new viruses are released.
+Q: Give the three main ways pathogens spread. | Direct contact, water and air.
+Q: What is a vector? | An organism that carries a pathogen from one host to another.
+Q: Give four ways to reduce the spread of disease. | Hygiene, isolating the infected, controlling vectors and vaccination.
+Q: Why does vaccination reduce the spread of disease? | Vaccinated people are immune, so they don't catch the pathogen or pass it on.
+Q: Can pathogens infect plants? | Yes: pathogens infect both animals and plants.
+SUM: Pathogens are microorganisms that cause infectious disease: viruses, bacteria, protists and fungi.
+SUM: Bacteria and viruses reproduce rapidly in the body; bacteria release toxins, and viruses damage the cells they reproduce in.
+SUM: Pathogens spread by direct contact, in water and through the air; some are carried by vectors.
+SUM: Hygiene, isolating infected individuals, controlling vectors and vaccination all reduce the spread of disease.
+SUM: The best method depends on how the pathogen travels from one host to the next.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.1 "Communicable (infectious) diseases" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Microbiology, sections 6.1 "Viruses" and 6.2 "The Viral Life Cycle": viruses must infect a host cell to reproduce, and new viruses are released when the host cell bursts; viruses spread by direct contact, indirect contact and vectors | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle
+SRC: OpenStax, Microbiology, section 13.3 "Using Chemicals to Control Microorganisms": handwashing with soap carries microorganisms away and is critical for public health | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms
+
+## Viral diseases
+TIER: AI-checked
+S: Viruses cause some of the most serious diseases in humans and plants. This lesson looks at three that you need to know: measles, spread through the air; HIV, which attacks the immune system itself; and tobacco mosaic virus, which damages crops. For each, you'll learn the symptoms, how it spreads and how its spread is controlled.
+LV: GCSE · Foundation and Higher
+O: Describe the symptoms of measles, how it spreads and why children are vaccinated against it
+O: Describe how HIV is spread, how it affects the immune system, and how it is controlled
+O: Describe the symptoms of tobacco mosaic virus and explain how it affects plant growth
+REQ: aqa-gcse-biology:4.3.1.2.a @1
+REQ: aqa-gcse-biology:4.3.1.2.b @2
+REQ: aqa-gcse-biology:4.3.1.2.c @3
+PRE: Communicable diseases
+H: Measles @1
+HOOK: Measles was once a disease almost every child caught. Today most children in the UK never get it. What changed?
+P: As the Communicable diseases lesson explained, viruses reproduce inside cells and damage them. **Measles** is caused by a virus.
+D: bio-gcse-virus-cycle
+- **Symptoms**: a **fever** and a **red skin rash**.
+- **Spread**: the virus is carried in tiny **droplets** from coughs and sneezes. Other people **breathe in** the droplets and are infected.
+- **Seriousness**: measles is a serious illness. If complications develop, it can kill.
+P: Because measles can be so serious, most **young children are vaccinated** against it. Vaccinated children are immune: they don't become ill, and they don't pass the virus on.
+P: There is no drug that kills the measles virus. Antibiotics don't work against viruses, so preventing infection by vaccination is the main way to control it.
+!: "Measles is just a rash, so it's not serious." Measles can lead to complications that can be fatal. That is why young children are vaccinated.
+!: "Antibiotics will cure measles." Measles is caused by a virus, and antibiotics only kill bacteria.
+M1@1: How is the measles virus spread? | By breathing in droplets from coughs and sneezes | By eating food that contains the virus | By bites from infected mosquitoes | By touching the leaves of infected plants | Measles spreads through the air: people breathe in droplets from an infected person's coughs and sneezes.
+K: **Measles**: a virus; **fever** and a **red rash**; spread in **droplets** from coughs and sneezes; can be **fatal**, so young children are **vaccinated**.
+H: HIV and AIDS @2
+P: **HIV** is a virus that attacks the body's **immune cells**, the white blood cells that fight infection.
+D: bio-gcse-hiv-aids
+- **At first**, HIV causes a **flu-like illness**.
+- **Over time**, unless it is controlled with **antiretroviral drugs**, the virus attacks more and more immune cells.
+- **Late-stage HIV**, also called **AIDS**, happens when the immune system is so badly damaged that it can't fight off other infections or cancers. People with AIDS often become ill from infections a healthy immune system would easily deal with.
+P: HIV is spread by **sexual contact**, or by the **exchange of body fluids** such as blood, for example when drug users share needles. It is not spread by casual contact such as shaking hands.
+P: **Antiretroviral drugs** don't cure HIV, but they control the virus, so it can't damage the immune system. People taking them can live long, healthy lives. Using **condoms** and **not sharing needles** stop the virus spreading.
+!: "HIV and AIDS are the same thing." HIV is the virus. AIDS is the late stage of HIV infection, when the immune system is badly damaged. With antiretroviral drugs, many people with HIV never develop AIDS.
+!: "People die of AIDS itself." With AIDS the immune system can't fight off other infections or cancers. It is these that make people seriously ill.
+M2@2: What happens in AIDS, the late stage of HIV infection? | The immune system can no longer fight other infections | The virus causes a red skin rash all over the body | The virus starts to spread through droplets in the air | Antiretroviral drugs cure the infection completely | In AIDS the immune system is so damaged that it can't deal with other infections or cancers.
+MS3@2: How is HIV spread? | Sexual contact ; Sharing needles ; Exchange of blood | Shaking hands ; Droplets from sneezes ; Mosquito bites | HIV is spread by sexual contact and by exchanging body fluids such as blood, for example through shared needles. It isn't spread by casual contact.
+K: **HIV**: flu-like illness at first; attacks **immune cells** unless controlled by **antiretroviral drugs**; **AIDS** when the immune system can't fight other infections. Spread by **sexual contact** and **body fluids** such as blood.
+H: Tobacco mosaic virus @3
+P: **Tobacco mosaic virus** (**TMV**) is a common plant pathogen. It infects many species of plant, including **tomatoes**.
+D: bio-gcse-tmv-effect
+P: TMV gives the leaves a distinctive **mosaic pattern**, with patches that lose colour: patches of the leaf lose their normal green colour. The discoloured parts can't **photosynthesise** properly, so the plant makes less glucose and its **growth** is reduced. For a farmer, that means a smaller crop.
+P: Plant viruses like TMV are mostly spread by **contact** between plants, and can enter through damaged leaves. Removing infected plants, and keeping tools and hands clean, help stop the spread.
+!: "TMV kills the leaves straight away." TMV discolours patches of the leaves. The plant keeps growing, but more slowly, because the discoloured parts photosynthesise less.
+SA1@3: Explain why a tomato plant infected with tobacco mosaic virus grows less than a healthy plant. | TMV causes a mosaic pattern of pale patches on the leaves. The discoloured parts can't photosynthesise properly, so the plant makes less glucose for growth. | Mosaic pattern of pale patches on the leaves ; Less photosynthesis, so less glucose for growth
+M3@3: Which symptom is caused by tobacco mosaic virus? | A mosaic pattern of discoloured patches on the leaves | Purple or black spots on the leaves, which then fall | A thick yellow or green discharge | Recurring episodes of fever | TMV causes a mosaic pattern of discolouration on leaves. Purple or black spots are rose black spot, a fungal disease.
+K: **TMV**: a plant virus (e.g. tomatoes); **mosaic** discolouration of leaves; less **photosynthesis**, so slower **growth**.
+EXAM2#biology-u15-37-e1@1: Explain why most young children are vaccinated against measles. | 2 | Measles can be fatal, because it can lead to complications. Vaccination makes children immune, so they don't become ill and don't spread the virus. | Measles can be fatal (complications) ; → Vaccination makes children immune (so they don't catch it or spread it) | Saying antibiotics are used instead ; Not saying why measles is dangerous |  | Explain means give the reason. One mark for how serious measles is, one for what vaccination does.
+EXAM3#biology-u15-37-e2@2: Describe how HIV affects the body if it is not treated. | 3 | At first, HIV causes a flu-like illness. The virus then attacks the body's immune cells. Eventually the immune system is so badly damaged that it can't fight off other infections or cancers: this is AIDS. | Flu-like illness at first ; Virus attacks the immune cells ; AIDS: the immune system can't fight other infections or cancers | Saying HIV and AIDS are the same ; Saying HIV causes a rash |  | Describe means give the stages in order. Three marks for three stages: the early illness, the attack on immune cells, and AIDS.
+EXAM2#biology-u15-37-e3@3: Explain how tobacco mosaic virus reduces the growth of a plant. | 2 | TMV causes a mosaic pattern of pale patches on the leaves. The discoloured areas can't photosynthesise properly, so the plant makes less glucose and grows less. | Mosaic discolouration of the leaves ; → Less photosynthesis, so less glucose for growth | Saying TMV kills the plant immediately ; Not linking the discolouration to photosynthesis |  | Explain means give the reason. One mark for the symptom, one for linking it to less photosynthesis and growth.
+EV: established | Measles is a viral disease with fever and a red rash, spread by droplets, and can be fatal; HIV infects immune cells (CD4 T cells) and, untreated, leads to AIDS; antiretroviral drugs control it; tobacco mosaic virus discolours leaves and reduces growth.
+T: Measles | A viral disease causing fever and a red skin rash, spread by droplets
+T: HIV | A virus that attacks the body's immune cells
+T: AIDS | Late-stage HIV infection, when the immune system can no longer fight other infections
+T: Antiretroviral drugs | Drugs that control HIV so it can't damage the immune system
+T: Tobacco mosaic virus | A plant virus that causes mosaic discolouration of leaves
+T: Discolouration | A change from the normal colour, such as pale patches on a leaf
+Q: What are the symptoms of measles? | Fever and a red skin rash.
+Q: How is measles spread? | In droplets from coughs and sneezes.
+Q: Why are young children vaccinated against measles? | Measles is serious and can be fatal.
+Q: What does HIV attack? | The body's immune cells.
+Q: What is AIDS? | Late-stage HIV, when the immune system can't fight other infections or cancers.
+Q: How is HIV controlled? | With antiretroviral drugs.
+Q: How is HIV spread? | Sexual contact, or passing on body fluids like blood.
+Q: How does TMV affect a plant? | It discolours leaves in a mosaic pattern, reducing photosynthesis and growth.
+SUM: Measles is a virus causing fever and a red rash; it spreads in droplets and can be fatal, so young children are vaccinated.
+SUM: HIV first causes a flu-like illness, then attacks immune cells unless controlled by antiretroviral drugs.
+SUM: AIDS is late-stage HIV: the immune system can no longer fight other infections or cancers.
+SUM: HIV spreads by sexual contact and exchange of body fluids, for example blood, for example shared needles.
+SUM: TMV causes a mosaic pattern on leaves, reducing photosynthesis and so the plant's growth.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.2 "Viral diseases" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Microbiology, section 25.3 "Viral Infections of the Circulatory and Lymphatic Systems": HIV infects CD4 T cells; casual contact is not enough for transmission; antiviral treatment greatly extends life expectancy | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems
+SRC: OpenStax, Microbiology, section 6.2 "The Viral Life Cycle": most plant viruses are transmitted by contact between plants and can enter through wounds | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle
+
+## Bacterial diseases
+TIER: AI-checked
+S: Some bacteria make us ill by multiplying inside the body and releasing toxins. This lesson covers two bacterial diseases you need to know: Salmonella food poisoning, caught from food, and gonorrhoea, a sexually transmitted disease. For each, you'll learn its symptoms, how it spreads, and how its spread is controlled, including why gonorrhoea has become harder to treat.
+LV: GCSE · Foundation and Higher
+O: Describe how Salmonella food poisoning is spread, its symptoms, and how its spread is controlled
+O: Describe the symptoms of gonorrhoea, how it is spread, and how its spread is controlled
+O: Explain why gonorrhoea has become harder to treat with antibiotics
+REQ: aqa-gcse-biology:4.3.1.3.a @1
+REQ: aqa-gcse-biology:4.3.1.3.b @2,3
+PRE: Communicable diseases
+H: Salmonella food poisoning @1
+HOOK: After a barbecue, several guests are ill with stomach cramps and vomiting. The chicken looked cooked on the outside. What might have gone wrong?
+P: **Salmonella** is a type of bacterium that causes **food poisoning**. As the Communicable diseases lesson explained, bacteria reproduce rapidly in the body and can release **toxins**.
+D: bio-gcse-salmonella
+- **Spread**: people swallow the bacteria in **food**: food that already contains them, or food prepared in **unhygienic** conditions, for example on a chopping board used for raw chicken. Raw eggs and raw poultry increase the risk of infection.
+- **Symptoms**: **fever**, **stomach cramps**, **vomiting** and **diarrhoea**. These are caused both by the bacteria and by the **toxins** they release.
+P: Its spread is controlled in several ways:
+D: bio-gcse-salmonella-control
+- In the UK, chickens and other **poultry are vaccinated**, so the birds, and their meat and eggs, are less likely to carry it.
+- **Cooking food thoroughly** kills the bacteria, because heat kills microorganisms.
+- **Preparing food hygienically**: washing hands, keeping raw meat apart from food that is ready to eat, and cleaning surfaces and utensils.
+!: "Food poisoning is caused by the food going off." It is caused by pathogens in the food, such as Salmonella bacteria. Food can look and smell fine and still contain them.
+!: "Vaccinating chickens is to stop the chickens getting ill." It also protects people: vaccinated poultry are less likely to pass Salmonella on in their meat and eggs.
+M1@1: What causes the symptoms of Salmonella food poisoning? | The bacteria and the toxins they release | A virus that reproduces inside the gut cells | A protist carried into the body by insects | A fungus that grows on undercooked food | Salmonella is a bacterium. The bacteria, and the toxins they release, cause fever, cramps, vomiting and diarrhoea.
+MS2@1: Which of these help control the spread of Salmonella? | Vaccinating poultry ; Cooking food thoroughly ; Keeping raw meat apart from cooked food | Using mosquito nets ; Using condoms ; Spraying crops with fungicides | Vaccinating poultry, cooking thoroughly and hygienic food preparation all stop the bacteria reaching people. The others control different diseases.
+K: **Salmonella**: bacteria swallowed in **food**; **fever**, **cramps**, **vomiting**, **diarrhoea**, caused by the bacteria and their **toxins**. Controlled by **vaccinating poultry**, **thorough cooking** and **hygiene**.
+H: Gonorrhoea @2
+P: **Gonorrhoea** is a **sexually transmitted disease** (STD), caused by a **bacterium**.
+D: bio-gcse-gonorrhoea
+- **Symptoms**: a thick **discharge**, yellow or green, from the penis or vagina, and **pain when urinating**.
+- **Spread**: by **sexual contact** with an infected person.
+P: Its spread is controlled in two ways:
+- **Treating** infected people with **antibiotics**, so they no longer carry the bacteria and can't pass them on.
+- Using a **condom**, a **barrier method** of contraception, which stops the bacteria passing from one person to another during sex.
+!: "Any contraception will stop gonorrhoea spreading." Only barrier methods, such as condoms, stop the bacteria passing between partners. Contraceptive pills prevent pregnancy but not STDs.
+M2@2: How does using a condom reduce the spread of gonorrhoea? | It stops the bacteria passing between partners | It kills the bacteria with an antibiotic | It makes the person immune to gonorrhoea | It treats the symptoms of the disease | A condom is a barrier: it stops the bacteria passing from one person to another during sexual contact.
+SA1@2: Give the two main symptoms of gonorrhoea. | A thick discharge, yellow or green, from the penis or vagina, and pain when urinating. | Thick yellow or green discharge ; Pain when urinating
+K: **Gonorrhoea**: a bacterial **STD**; thick **yellow or green discharge** and **pain when urinating**; spread by **sexual contact**; controlled by **antibiotics** and **condoms**.
+H: Antibiotic resistance in gonorrhoea @3
+P: Gonorrhoea used to be **easily treated** with the antibiotic **penicillin**. But many **resistant strains** of the bacterium have now appeared: penicillin no longer kills them.
+P: Resistance arises because bacteria vary. When an antibiotic is used, the few bacteria that happen to resist it survive and reproduce, so over time the resistant strain becomes common. You'll meet this idea again when you study antibiotics and evolution.
+P: Because of resistance, doctors now have to use other antibiotics to treat gonorrhoea, and preventing infection, for example by using condoms, matters even more.
+!: "The bacteria become resistant because they get used to penicillin." Individual bacteria don't adapt. Bacteria that already happened to resist penicillin survived and reproduced, so their resistant offspring took over.
+M3@3: Why is penicillin no longer a reliable treatment for gonorrhoea? | Many strains of the bacterium are now resistant to it | Gonorrhoea is now known to be caused by a virus | Penicillin only works on diseases caught from food | The bacteria now hide inside cells where drugs can't reach | Many resistant strains have appeared: penicillin no longer kills them, so other antibiotics have to be used.
+SA2@3: Explain why preventing gonorrhoea is now especially important. | Many strains of the bacterium are resistant to penicillin, so the disease is harder to treat. Preventing infection, for example by using condoms, avoids the need for treatment. | Resistant strains make it harder to treat ; Preventing infection (e.g. condoms) avoids the need for treatment
+K: Gonorrhoea was easily treated with **penicillin**, until many **resistant strains** appeared. Resistant bacteria survive and reproduce, so prevention with **condoms** matters more.
+EXAM3#biology-u15-38-e1@1: Describe how Salmonella food poisoning is spread and how its spread is controlled in the UK. | 3 | People swallow Salmonella bacteria in food, or in food prepared in unhygienic conditions. UK poultry farms vaccinate their birds against Salmonella. Cooking food thoroughly and preparing it hygienically also stop the spread. | Bacteria swallowed in food (or food prepared unhygienically) ; Poultry are vaccinated against Salmonella ; Cooking food thoroughly or hygienic food preparation | Saying Salmonella is a virus ; Saying it spreads through the air |  | Describe means give the facts. One mark for how it spreads and two for ways it is controlled.
+EXAM2#biology-u15-38-e2@2: Give two ways the spread of gonorrhoea can be controlled. | 2 | Treating infected people with antibiotics, and using a barrier method, such as a condom. | Treating infected people with antibiotics ; Using a barrier method such as a condom | Saying "vaccination" ; Saying any contraceptive, such as the pill |  | Give means a short answer. One mark for each way.
+EXAM2#biology-u15-38-e3@3: Explain why gonorrhoea is now harder to treat than it was when penicillin was first used. | 2 | Many strains of the gonorrhoea bacterium have become resistant to penicillin, so penicillin no longer kills them. Doctors have to use other antibiotics instead. | Many strains are resistant to penicillin ; → So penicillin no longer kills the bacteria (other antibiotics needed) | Saying the bacteria "got used to" penicillin ; Saying gonorrhoea is a virus |  | Explain means give the reason. One mark for resistance, one for its effect on treatment.
+EV: established | Salmonella bacteria cause food poisoning with fever, abdominal cramps, vomiting and diarrhoea; raw eggs and raw poultry raise the risk; poultry are vaccinated in the UK; heat kills bacteria.
+EV: established | Gonorrhoea is a bacterial STD causing discharge and pain on urinating; it was easily treated with penicillin until resistant strains appeared; condoms reduce its spread.
+T: Salmonella | A bacterium that causes food poisoning
+T: Food poisoning | Illness caused by eating food that contains pathogens or their toxins
+T: Gonorrhoea | A sexually transmitted disease caused by a bacterium
+T: Sexually transmitted disease | A disease spread by sexual contact (an STD)
+T: Resistant strain | A type of bacterium that an antibiotic no longer kills
+T: Barrier method | A form of contraception, such as a condom, that stops body fluids passing between partners
+Q: What type of pathogen causes Salmonella food poisoning? | A bacterium.
+Q: What are the symptoms of Salmonella food poisoning? | Fever, stomach cramps, vomiting and diarrhoea.
+Q: How is Salmonella controlled in UK poultry? | The poultry are vaccinated.
+Q: Why does thorough cooking prevent food poisoning? | Heat kills the bacteria.
+Q: What are the symptoms of gonorrhoea? | A thick yellow or green discharge and pain when urinating.
+Q: How is gonorrhoea spread? | By sexual contact.
+Q: Why is gonorrhoea harder to treat than it used to be? | Many strains are resistant to penicillin.
+Q: Which contraception stops gonorrhoea spreading? | A barrier method, such as a condom.
+SUM: Salmonella bacteria are swallowed in food; they and their toxins cause fever, cramps, vomiting and diarrhoea.
+SUM: UK poultry are vaccinated to control Salmonella; thorough cooking and hygiene also stop it spreading.
+SUM: Gonorrhoea is a bacterial STD causing a yellow or green discharge and pain on urinating; it spreads by sexual contact.
+SUM: Gonorrhoea is controlled by antibiotic treatment and by condoms.
+SUM: Many strains are now resistant to penicillin, so gonorrhoea is harder to treat.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.3 "Bacterial diseases" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Microbiology, section 24.3 "Bacterial Infections of the Gastrointestinal Tract": Salmonella infection causes fever, nausea, abdominal cramps, vomiting and diarrhoea; raw eggs and raw poultry increase the risk | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/24-3-bacterial-infections-of-the-gastrointestinal-tract
+SRC: OpenStax, Microbiology, section 13.2 "Using Physical Methods to Control Microorganisms": heat kills microbes by damaging membranes and denaturing proteins | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms
+
+## Fungal and protist diseases
+TIER: AI-checked
+S: Two more types of pathogen complete the set: fungi and protists. This lesson covers rose black spot, a fungal disease that gardeners know well, and malaria, a disease caused by a protist and carried by mosquitoes, which kills many people every year. For each, you'll learn the symptoms, how it spreads and how it is controlled.
+LV: GCSE · Foundation and Higher
+O: Describe the symptoms of rose black spot, how it spreads and how it is treated
+O: Describe how malaria is caused and spread, and how the mosquito carries it
+O: Explain how the spread of malaria is controlled
+REQ: aqa-gcse-biology:4.3.1.4.a @1
+REQ: aqa-gcse-biology:4.3.1.5.a @2
+REQ: aqa-gcse-biology:4.3.1.5.b @2,3
+PRE: Communicable diseases
+H: Rose black spot @1
+HOOK: A gardener's roses are covered in dark spots, and the leaves are turning yellow and dropping off in the middle of summer. What is attacking them, and how could it spread to the rest of the garden?
+P: **Rose black spot** is a disease of roses caused by a **fungus**.
+D: bio-gcse-black-spot
+- **Symptoms**: **purple or black spots** appear on the leaves. The leaves often **turn yellow** and **fall off early**.
+- **Effect on the plant**: with fewer healthy leaves, the plant can't **photosynthesise** as much, so it makes less glucose and its **growth** is reduced.
+- **Spread**: the fungus spreads in the environment by **water**, such as rain splashing from leaf to leaf, or by the **wind**.
+P: Rose black spot can be treated by:
+D: bio-gcse-black-spot-control
+- Spraying the plant with **fungicides**: chemicals that kill fungi.
+- **Removing and destroying** the infected leaves, including any that have fallen, so the fungus can't spread from them to new leaves.
+!: "Rose black spot only damages how the roses look." The spots and falling leaves reduce photosynthesis, so the whole plant grows less.
+!: "Just leave the fallen leaves on the ground to rot." Infected leaves can still spread the fungus. They need to be collected and destroyed.
+M1@1: How does rose black spot reduce the growth of a rose plant? | Fewer healthy leaves means less photosynthesis | The fungus takes all the water from the roots | The spots make the stem too weak to stand up | The fungus produces toxins that kill the flowers | The spots, and leaves turning yellow and falling early, leave fewer healthy leaves, so the plant photosynthesises less and grows less.
+MS2@1: Which of these are ways to treat rose black spot? | Spraying with fungicides ; Removing and destroying infected leaves | Spraying with antibiotics ; Using mosquito nets ; Vaccinating the plants | Fungicides kill the fungus, and destroying infected leaves stops it spreading. Antibiotics kill bacteria, not fungi.
+K: **Rose black spot**: a **fungus**; **purple or black spots**, leaves turn **yellow** and **drop early**; less **photosynthesis**. Spread by **water** or **wind**. Treat with **fungicides** and by **destroying infected leaves**.
+H: Malaria @2
+P: **Malaria** is caused by a **protist**, a single-celled eukaryotic organism. It is carried from person to person by **mosquitoes**, which are its **vector**.
+D: bio-gcse-malaria-cycle
+P: Part of the protist's **life cycle** happens inside the mosquito:
+- A mosquito bites a person who has malaria, and takes in the protist with the blood it sucks.
+- The protist develops inside the mosquito.
+- When the mosquito bites another person, the protist passes into that person's blood, and they become infected.
+P: Malaria causes **recurrent episodes of fever**: bouts of fever and chills that come back again and again. It can be **fatal**.
+!: "Malaria is caused by the mosquito." The mosquito is the vector: it carries the pathogen. Malaria is caused by the protist, which the mosquito passes on when it bites.
+!: "Malaria spreads directly from person to person, like a cold." Malaria is passed on by mosquito bites, not by coughs, sneezes or touching.
+M2@2: What is the role of the mosquito in malaria? | It is the vector that carries the protist between people | It is the pathogen that causes malaria | It is the host in which the disease causes fever | It destroys the protist before it can reach people | The mosquito is the vector: it carries the malarial protist from an infected person to the next person it bites.
+SA1@2: Describe the symptoms of malaria. | A person with malaria has bouts of fever that keep coming back (recurrent fever), and the disease can be fatal. | Recurrent episodes of fever ; Can be fatal
+K: **Malaria**: caused by a **protist**; its life cycle includes the **mosquito**, the **vector**. Causes **recurring fever** and can be **fatal**.
+H: Controlling malaria @3
+P: Because malaria is spread by mosquitoes, the main way to control it is to target the **vector**:
+D: bio-gcse-malaria-control
+- **Stop mosquitoes breeding**, so there are fewer of them to carry the protist.
+- Use **mosquito nets** over beds, so people aren't bitten while they sleep. Nets treated with insecticide also kill mosquitoes that land on them.
+P: Both methods break the life cycle: if mosquitoes can't bite infected people and then bite others, the protist can't spread.
+!: "Antibiotics prevent malaria." Antibiotics act on bacteria. Malaria is caused by a protist, and its spread is controlled by stopping mosquitoes breeding and biting.
+M3@3: Why does stopping mosquitoes from breeding reduce the spread of malaria? | There are fewer vectors to carry the protist between people | It kills the protist inside people who are already ill | It makes people immune to the malarial protist | It stops the protist spreading through the air | Fewer mosquitoes means fewer vectors, so the protist is passed from person to person less often.
+SA2@3: Explain how sleeping under a mosquito net reduces the spread of malaria. | The net stops mosquitoes biting people while they sleep. Mosquitoes can't pick up the protist from infected people, so the protist can't be passed on and the life cycle is broken. | Stops mosquitoes biting people ; The protist can't be passed on (life cycle broken)
+K: Control malaria by **stopping mosquitoes breeding** and using **mosquito nets**: both stop the vector passing on the protist.
+EXAM3#biology-u15-39-e1@1: Describe the symptoms of rose black spot and two ways it can be treated. | 3 | Purple or black spots develop on the leaves, which often turn yellow and fall off early. It can be treated by spraying with fungicides, and by removing and destroying the infected leaves. | Purple or black spots on leaves (which turn yellow and fall early) ; Spraying with fungicides ; Removing and destroying infected leaves | Saying it is caused by a virus ; Suggesting antibiotics as a treatment |  | Describe means give the facts. One mark for the symptoms, and one for each treatment.
+EXAM2#biology-u15-39-e2@2: Explain why mosquitoes are called vectors of malaria. | 2 | Malaria is caused by a protist, not by the mosquito itself. The mosquito carries the protist from an infected person to the next person it bites. | Malaria is caused by a protist (not the mosquito) ; → The mosquito carries the protist from one person to another | Saying the mosquito causes malaria ; Saying malaria is caused by a bacterium |  | Explain means give the reason. One mark for the pathogen, one for what the mosquito does with it.
+EXAM2#biology-u15-39-e3@3: Suggest two ways a village could reduce the number of people who catch malaria. | 2 | Stop mosquitoes breeding near the village, so there are fewer mosquitoes to carry the protist. Give people mosquito nets to sleep under, so they aren't bitten. | Stop mosquitoes breeding (fewer vectors) ; Use mosquito nets (so people aren't bitten) | Suggesting antibiotics ; Suggesting isolation as if malaria spread through the air |  | Suggest means apply what you know. Target the vector: fewer mosquitoes, and fewer bites.
+EV: established | Rose black spot is a fungal disease causing purple or black spots and early leaf fall, reducing photosynthesis; it spreads by water and wind and is treated with fungicides and by destroying infected leaves.
+EV: established | Malaria is caused by a protist (Plasmodium) transmitted by the bite of Anopheles mosquitoes; it causes cycles of fever and chills and can be fatal; insecticides and insecticide-treated bed nets limit its spread.
+T: Rose black spot | A fungal disease of roses causing purple or black spots on the leaves
+T: Fungicide | A chemical that kills fungi
+T: Malaria | A disease caused by a protist and spread by mosquitoes
+T: Protist | A single-celled eukaryotic organism; some cause disease
+T: Vector | An organism that carries a pathogen from one host to another
+T: Recurrent | Happening again and again
+Q: What type of pathogen causes rose black spot? | A fungus.
+Q: What are the symptoms of rose black spot? | Purple or black spots on leaves, which turn yellow and fall early.
+Q: How is rose black spot spread? | By water or wind.
+Q: How is rose black spot treated? | Fungicides, and removing and destroying infected leaves.
+Q: What type of pathogen causes malaria? | A protist.
+Q: What is the vector for malaria? | The mosquito.
+Q: What is the main symptom of malaria? | Recurrent episodes of fever.
+Q: Give two ways to control the spread of malaria. | Stop mosquitoes breeding; use mosquito nets.
+SUM: Rose black spot is a fungal disease: purple or black spots, and leaves that turn yellow and fall early.
+SUM: Black spot reduces photosynthesis and growth; it spreads by water or wind, and is treated with fungicides and by destroying infected leaves.
+SUM: Malaria is caused by a protist whose life cycle includes the mosquito, the vector.
+SUM: Malaria brings bouts of fever that keep returning, and it can kill.
+SUM: Malaria is controlled by stopping mosquitoes breeding and using mosquito nets to avoid bites.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.3.1.4 "Fungal diseases" and 4.3.1.5 "Protist diseases" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Microbiology, section 25.4 "Parasitic Infections of the Circulatory and Lymphatic Systems": malaria is transmitted by Anopheles mosquitoes, causes cycles of fever and chills and can be fatal; insecticide-treated bed nets limit its spread | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/25-4-parasitic-infections-of-the-circulatory-and-lymphatic-systems
 `;

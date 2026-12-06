@@ -84233,5 +84233,545 @@
     "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
+ },
+ "bio-gcse-black-spot-control": {
+  "title": "Treating rose black spot",
+  "caption": "Rose black spot is treated with fungicides, and by removing and destroying the infected leaves so their spores can't spread.",
+  "alt": "A box labelled treating rose black spot linked to two boxes: fungicides; remove and destroy infected leaves.",
+  "description": [
+   "Spray with fungicides, chemicals that kill fungi.",
+   "Remove and destroy infected leaves, so their spores can't spread to other leaves or plants."
+  ],
+  "course": "biology",
+  "lesson": "Fungal and protist diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Fungal and protist diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-black-spot": {
+  "title": "Rose black spot",
+  "caption": "Spores of the rose black spot fungus are spread by water or wind. Purple or black spots form on the leaves, which often turn yellow and fall early, so the plant photosynthesises less and grows less.",
+  "alt": "Four boxes in a line: spores spread by water or wind; purple or black spots on leaves; leaves turn yellow and fall early; less photosynthesis and slower growth.",
+  "description": [
+   "Spores of the fungus are carried by water or wind.",
+   "Purple or black spots develop on the leaves.",
+   "The leaves often turn yellow and drop off early.",
+   "With fewer healthy leaves, the plant photosynthesises less and grows less."
+  ],
+  "course": "biology",
+  "lesson": "Fungal and protist diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Fungal and protist diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-disease-spread": {
+  "title": "How pathogens spread",
+  "caption": "Pathogens pass from one organism to another by direct contact, in water, or through the air. Some are carried by a vector, such as a mosquito.",
+  "alt": "A box labelled how pathogens spread linked to three boxes: direct contact (touching, sexual contact, plant to plant); water (dirty water, rain splash); air (droplets from coughs and sneezes, spores on the wind).",
+  "description": [
+   "Direct contact: touching an infected person or surface, sexual contact, or infected plants touching healthy ones.",
+   "Water: drinking or washing in contaminated water, or spores splashed by rain.",
+   "Air: droplets from coughs and sneezes, or fungal spores carried by the wind."
+  ],
+  "course": "biology",
+  "lesson": "Communicable diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Communicable diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-gonorrhoea": {
+  "title": "Gonorrhoea: spread, symptoms and control",
+  "caption": "Gonorrhoea is a sexually transmitted disease caused by a bacterium. It causes a thick yellow or green discharge and pain when urinating. It is treated with antibiotics, though many strains are now resistant to penicillin, and condoms reduce its spread.",
+  "alt": "A box labelled gonorrhoea, a bacterium, linked to three boxes: spread (sexual contact); symptoms (thick yellow or green discharge, pain when urinating); control (antibiotics, condoms).",
+  "description": [
+   "It is spread by sexual contact: it is a sexually transmitted disease.",
+   "Symptoms: a thick yellow or green discharge from the vagina or penis, and pain when urinating.",
+   "Control: treatment with antibiotics (many strains now resist penicillin), and condoms to stop it spreading."
+  ],
+  "course": "biology",
+  "lesson": "Bacterial diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Bacterial diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-hiv-aids": {
+  "title": "From HIV infection to AIDS",
+  "caption": "HIV first causes a flu-like illness. Without antiretroviral drugs, the virus attacks the body's immune cells. In late-stage HIV, or AIDS, the immune system is so damaged that other infections and cancers can't be fought off.",
+  "alt": "Four boxes in a line: HIV infection; a flu-like illness; HIV attacks immune cells unless antiretroviral drugs control it; AIDS, when the immune system can no longer fight other infections.",
+  "description": [
+   "A person is infected with HIV through sexual contact or body fluids such as blood.",
+   "At first, HIV causes a flu-like illness.",
+   "Unless antiretroviral drugs control it, the virus attacks the body's immune cells.",
+   "In AIDS, the immune system is so damaged that it can't deal with other infections or cancers."
+  ],
+  "course": "biology",
+  "lesson": "Viral diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Viral diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-malaria-control": {
+  "title": "Controlling malaria",
+  "caption": "Malaria is controlled by stopping the vector, the mosquito, from breeding, and by using mosquito nets so people aren't bitten.",
+  "alt": "A box labelled controlling malaria linked to two boxes: stop mosquitoes breeding; mosquito nets to avoid bites.",
+  "description": [
+   "Stop mosquitoes, the vectors, from breeding.",
+   "Sleep under mosquito nets so you aren't bitten."
+  ],
+  "course": "biology",
+  "lesson": "Fungal and protist diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Fungal and protist diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-malaria-cycle": {
+  "title": "How malaria spreads",
+  "caption": "Malaria is caused by a protist. A mosquito that bites an infected person takes in the protist, which develops inside the mosquito. When the mosquito bites someone else, the protist passes into their blood and they become ill.",
+  "alt": "Four boxes in a cycle: a mosquito bites an infected person; the protist develops inside the mosquito; the mosquito bites another person; the protist infects them and causes fever; then back to the start.",
+  "description": [
+   "A mosquito bites a person who has malaria and takes in the protist with their blood.",
+   "The protist develops inside the mosquito.",
+   "The mosquito bites another person, passing the protist into their blood.",
+   "The person develops malaria, with recurring fevers, and can be bitten again."
+  ],
+  "course": "biology",
+  "lesson": "Fungal and protist diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Fungal and protist diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-pathogen-types": {
+  "title": "Four kinds of pathogen",
+  "caption": "Pathogens are microorganisms that cause infectious disease. They can be viruses, bacteria, protists or fungi, and can infect animals or plants.",
+  "alt": "A box labelled pathogens linked to four boxes: viruses (measles, HIV, tobacco mosaic virus); bacteria (Salmonella, gonorrhoea); protists (malaria); fungi (rose black spot).",
+  "description": [
+   "Pathogens are microorganisms that cause infectious, or communicable, disease.",
+   "Viruses: for example measles, HIV and tobacco mosaic virus.",
+   "Bacteria: for example Salmonella and gonorrhoea.",
+   "Protists: for example the pathogen that causes malaria.",
+   "Fungi: for example rose black spot."
+  ],
+  "course": "biology",
+  "lesson": "Communicable diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Communicable diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-reducing-spread": {
+  "title": "Ways to reduce the spread of disease",
+  "caption": "The spread of disease can be reduced by good hygiene, by isolating infected individuals, by destroying or controlling vectors, and by vaccination.",
+  "alt": "A box labelled reducing spread linked to four boxes: hygiene (hand washing, clean food and water); isolation (keeping infected people or plants apart); controlling vectors (stopping mosquitoes breeding); vaccination (making people immune).",
+  "description": [
+   "Hygiene: washing hands, and keeping food and water clean.",
+   "Isolation: keeping infected people, animals or plants away from others.",
+   "Controlling vectors: destroying the organisms that carry a pathogen, or stopping them breeding.",
+   "Vaccination: so people are immune and can't pass the pathogen on."
+  ],
+  "course": "biology",
+  "lesson": "Communicable diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Communicable diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-salmonella-control": {
+  "title": "Controlling Salmonella",
+  "caption": "In the UK, poultry are vaccinated against Salmonella. Cooking food thoroughly and preparing it hygienically also stop the bacteria spreading.",
+  "alt": "A box labelled controlling Salmonella linked to three boxes: vaccinate poultry; cook food thoroughly; prepare food hygienically.",
+  "description": [
+   "Poultry in the UK are vaccinated against Salmonella.",
+   "Cooking food thoroughly kills the bacteria.",
+   "Preparing food hygienically, with clean hands and surfaces, stops the bacteria spreading to food."
+  ],
+  "course": "biology",
+  "lesson": "Bacterial diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Bacterial diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-salmonella": {
+  "title": "How Salmonella makes you ill",
+  "caption": "Salmonella bacteria are swallowed in food that is contaminated or prepared unhygienically. They multiply in the body and release toxins, causing fever, stomach cramps, vomiting and diarrhoea.",
+  "alt": "Four boxes in a line: contaminated food is eaten; the bacteria multiply in the body; they release toxins; fever, cramps, vomiting and diarrhoea.",
+  "description": [
+   "Salmonella bacteria are eaten in contaminated food, or food prepared in unhygienic conditions.",
+   "The bacteria reproduce rapidly inside the body.",
+   "The bacteria release toxins.",
+   "The bacteria and their toxins cause fever, stomach cramps, vomiting and diarrhoea."
+  ],
+  "course": "biology",
+  "lesson": "Bacterial diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Bacterial diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-tmv-effect": {
+  "title": "How TMV slows a plant's growth",
+  "caption": "Tobacco mosaic virus discolours parts of the leaves in a mosaic pattern. Those parts can't photosynthesise properly, so the plant makes less glucose and grows less.",
+  "alt": "Four boxes in a line: TMV infects the plant; a mosaic pattern of discoloured patches on the leaves; less photosynthesis; slower growth.",
+  "description": [
+   "Tobacco mosaic virus infects a plant, such as a tomato plant.",
+   "Patches of the leaves become discoloured in a mosaic pattern.",
+   "The discoloured patches can't photosynthesise properly.",
+   "The plant makes less glucose, so it grows less."
+  ],
+  "course": "biology",
+  "lesson": "Viral diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Viral diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-virus-cycle": {
+  "title": "How a virus damages cells",
+  "caption": "A virus gets into a host cell and uses it to make many copies of itself. The new viruses are released, often damaging or killing the cell, and go on to infect more cells.",
+  "alt": "Four boxes in a line: a virus enters a host cell; it makes the cell copy the virus; new viruses are released, damaging the cell; they infect more cells.",
+  "description": [
+   "A virus enters a host cell. Viruses can only reproduce inside cells.",
+   "The virus makes the cell produce many copies of the virus.",
+   "The new viruses are released, damaging or killing the cell.",
+   "The new viruses infect more cells, so their numbers rise quickly."
+  ],
+  "course": "biology",
+  "lesson": "Viral diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Viral diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

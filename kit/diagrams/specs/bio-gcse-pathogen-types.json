@@ -1,0 +1,78 @@
+{
+ "id": "bio-gcse-pathogen-types",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Communicable diseases",
+ "title": "Four kinds of pathogen",
+ "caption": "Pathogens are microorganisms that cause infectious disease. They can be viruses, bacteria, protists or fungi, and can infect animals or plants.",
+ "alt": "A box labelled pathogens linked to four boxes: viruses (measles, HIV, tobacco mosaic virus); bacteria (Salmonella, gonorrhoea); protists (malaria); fungi (rose black spot).",
+ "description": [
+  "Pathogens are microorganisms that cause infectious, or communicable, disease.",
+  "Viruses: for example measles, HIV and tobacco mosaic virus.",
+  "Bacteria: for example Salmonella and gonorrhoea.",
+  "Protists: for example the pathogen that causes malaria.",
+  "Fungi: for example rose black spot."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "pathogens",
+   "sub": "cause infectious disease",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "viruses",
+   "sub": "measles, HIV, TMV",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "bacteria",
+   "sub": "Salmonella, gonorrhoea",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "protists",
+   "sub": "malaria",
+   "tone": "a4",
+   "col": 2,
+   "row": 1
+  },
+  {
+   "id": "d",
+   "label": "fungi",
+   "sub": "rose black spot",
+   "tone": "a3",
+   "col": 3,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  },
+  {
+   "from": "m",
+   "to": "d"
+  }
+ ]
+}

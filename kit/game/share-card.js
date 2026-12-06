@@ -300,6 +300,22 @@ function fit(src, theme, format, { mark: withMark = false } = {}) {
 }
 
 /** share the canvas as a PNG (the phone's share sheet where there is one), otherwise save it */
+/** mark a card made from the sample year, on the image itself: a pill at the top of the card and a faint word across
+ *  it, so a cropped or forwarded copy still can't pass for someone's real year */
+export function stampSample(c) {
+  const g = c.getContext("2d"), H = c.height, dark = (() => { const [r, gg, b] = g.getImageData(W / 2, 100, 1, 1).data; return r + gg + b < 384; })();
+  g.save();
+  g.translate(W / 2, H / 2); g.rotate(-Math.PI / 7); g.globalAlpha = dark ? .07 : .06;
+  for (let y = -H; y <= H; y += 520) text(g, "SAMPLE", 0, y, { size: 210, weight: 800, colour: dark ? "#ffffff" : "#000000", align: "center", track: 18 });
+  g.restore();
+  g.save();
+  const label = "Sample data", w = text(g, label, -9999, 0, { size: 28, weight: 700 }) + 48, x = W - 144 - w, y = 128;
+  fill(g, "#e8960c", x, y, w, 52, 26);
+  text(g, label, x + w / 2, y + 36, { size: 28, weight: 700, colour: "#1d1405", align: "center" });
+  g.restore();
+  return c;
+}
+
 export async function shareCanvas(c, { file = "gradify.png", title = "Gradify" } = {}) {
   const blob = await new Promise((r) => c.toBlob(r, "image/png"));
   if (!blob) throw new Error("no image");

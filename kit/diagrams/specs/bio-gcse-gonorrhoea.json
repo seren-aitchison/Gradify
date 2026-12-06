@@ -1,0 +1,64 @@
+{
+ "id": "bio-gcse-gonorrhoea",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Bacterial diseases",
+ "title": "Gonorrhoea: spread, symptoms and control",
+ "caption": "Gonorrhoea is a sexually transmitted disease caused by a bacterium. It causes a thick yellow or green discharge and pain when urinating. It is treated with antibiotics, though many strains are now resistant to penicillin, and condoms reduce its spread.",
+ "alt": "A box labelled gonorrhoea, a bacterium, linked to three boxes: spread (sexual contact); symptoms (thick yellow or green discharge, pain when urinating); control (antibiotics, condoms).",
+ "description": [
+  "It is spread by sexual contact: it is a sexually transmitted disease.",
+  "Symptoms: a thick yellow or green discharge from the vagina or penis, and pain when urinating.",
+  "Control: treatment with antibiotics (many strains now resist penicillin), and condoms to stop it spreading."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "gonorrhoea",
+   "sub": "caused by a bacterium",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "spread",
+   "sub": "sexual contact",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "symptoms",
+   "sub": "yellow or green discharge; pain urinating",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "control",
+   "sub": "antibiotics; condoms",
+   "tone": "a4",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  }
+ ]
+}
