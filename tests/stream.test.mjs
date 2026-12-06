@@ -21,11 +21,12 @@ test("stream: private trackers are never shareable; clubs come from the habit", 
 test("stream: the 7-day strip and the post a check-in makes", async () => {
   const { stripFor, stripDays, stripCount, postFor } = await import("../kit/game/stream.js");
   const { TRACKERS } = await import("../kit/game/dots.js");
-  const v = new Map([["2026-12-05", 2], ["2026-12-04", 1], ["2026-11-29", 1], ["2026-11-28", 1]]);
+  const v = new Map([["2026-12-05", 2], ["2026-12-04", 1], ["2026-11-29", 1], ["2026-11-22", 1], ["2026-11-21", 1]]);
   const s = stripFor(v, "2026-12-05");
-  assert.equal(s, 0b1000011, "today, yesterday and six days before; eight days before is off the strip");
-  assert.deepEqual(stripDays(s, "2026-12-05").map((x) => x.on), [true, false, false, false, false, true, true]);
-  assert.equal(stripDays(s, "2026-12-05")[6].d, "2026-12-05"); assert.equal(stripCount(s), 3);
+  assert.equal(s, 0b10000001000011, "today, yesterday, six and thirteen days before; fourteen days before is off the strip");
+  assert.equal(stripDays(s, "2026-12-05").length, 14); assert.equal(stripDays(s, "2026-12-05")[13].d, "2026-12-05");
+  assert.deepEqual(stripDays(s, "2026-12-05").map((x) => x.on).slice(-7), [true, false, false, false, false, true, true]);
+  assert.equal(stripCount(s), 4); assert.equal(stripCount(0b1000011, 7), 3, "an older 7-day strip still counts");
   assert.equal(stripFor(new Map(), "2026-12-05"), 1, "a post always marks its own day");
   const p = postFor(TRACKERS.hours, "2026-12-05", { values: v, label: "2h", caption: "  Mock tomorrow  ", lesson: false });
   assert.deepEqual({ ...p, strip: undefined }, { tracker: "hours", habit: "Study hours", icon: "clock", hue: "indigo", club: "study", day: "2026-12-05", label: "2h", caption: "Mock tomorrow", strip: undefined, proof: "tap" });
@@ -39,9 +40,10 @@ test("stream: a card and a profile are escaped and say only what they're given",
   const h = cardHtml(p, { now: NOW });
   assert.ok(!h.includes("<script>") && h.includes("&lt;script&gt;") && h.includes("&lt;b&gt;Ann"), "escaped");
   assert.ok(h.includes("Verified") && h.includes('data-kudos="7"') && h.includes('aria-pressed="false"') && h.includes("<b>2</b>"));
-  assert.ok(h.includes("2 of the last 7 days")); assert.ok(h.includes("Today"));
+  assert.ok(h.includes("2 of the last 14 days")); assert.ok(h.includes("Today"));
+  assert.ok(h.includes('data-track="hours"') && h.includes('data-th="Study hours"'), "someone else's post: Track this");
   const mine = cardHtml({ ...p, mine: true, kudos: 0 }, { now: NOW });
-  assert.ok(mine.includes("You") && mine.includes("data-del") && !mine.includes("data-report") && !mine.includes("data-kudos"), "your own: delete, not kudos or report");
+  assert.ok(mine.includes("You") && mine.includes("data-del") && !mine.includes("data-report") && !mine.includes("data-kudos") && !mine.includes("data-track"), "your own: delete, not kudos, report or track");
   assert.equal(dayWord("2026-12-04", NOW), "Yesterday");
 
   const pr = { user_id: "u1", name: "Ann", me: false, friends: true, following: true, clubs: ["reading"], story: { "2026-12-01": 4, "2026-12-02": 2 },
@@ -51,4 +53,18 @@ test("stream: a card and a profile are escaped and say only what they're given",
   assert.equal((ph.match(/class="l4"/g) || []).length, 1); assert.equal((ph.match(/class="l2"/g) || []).length, 1);
   assert.ok(profileHtml({ ...pr, story: null }, { now: NOW }).includes("Their story isn't shared with you."));
   assert.ok(profileHtml(null).includes("isn't available"));
+});
+
+test("stream: Track this adopts a habit onto your own board, never a private one", async () => {
+  const { adoptHabit } = await import("../kit/game/stream.js");
+  const D = { pinned: ["hours"], custom: [{ id: "c:old", name: "Read 20 pages", icon: "book", hue: "emerald", mode: "yesno" }] };
+  const w = adoptHabit(D, { tracker: "workout" });
+  assert.equal(w.added, true); assert.deepEqual(w.D.pinned, ["hours", "workout"]); assert.equal(D.pinned.length, 1, "the original isn't changed");
+  assert.equal(adoptHabit(D, { tracker: "hours" }).added, false, "already there");
+  assert.equal(adoptHabit(D, { tracker: "period" }).id, null, "a private tracker is never adopted");
+  const same = adoptHabit(D, { tracker: "c:theirs", habit: "read 20 PAGES" });
+  assert.equal(same.id, "c:old"); assert.deepEqual(same.D.pinned, ["hours", "c:old"], "your own by that name, pinned");
+  const fresh = adoptHabit(D, { tracker: "c:x", habit: "Guitar practice", icon: "music", hue: "rose" }, { now: 1e12 });
+  assert.equal(fresh.added, true); assert.deepEqual(fresh.D.custom.at(-1), { id: `c:${(1e12).toString(36)}`, name: "Guitar practice", icon: "music", hue: "rose", mode: "yesno" });
+  assert.equal(adoptHabit(D, { tracker: "c:y", habit: "Odd", icon: "<svg>", hue: "neon" }).D.custom.at(-1).icon, "check", "unknown icons and colours fall back");
 });

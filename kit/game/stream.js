@@ -5,7 +5,7 @@
 // the page never offers what the server would refuse.
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
-import { PALETTE, DEFAULT_HUES, MONTHS } from "./dots.js";
+import { PALETTE, DEFAULT_HUES, MONTHS, TRACKERS, CUSTOM_ICONS } from "./dots.js";
 import { dayKey, DAY } from "./engine.js";
 
 /** the stream's styles, loaded the first time a card is drawn (the dots board lives on many pages) */
@@ -32,18 +32,39 @@ export function clubFor(t) {
   return CLUB_WORDS.find(([re]) => re.test(t.name || ""))?.[1] || null;
 }
 
-/** the last 7 days of a habit as bits: bit 0 is the day itself, bit i the day i days before */
-export function stripFor(values, d) {
+/** how many days a post's strip shows */
+export const STRIP_DAYS = 14;
+/** the last 14 days of a habit as bits: bit 0 is the day itself, bit i the day i days before */
+export function stripFor(values, d, n = STRIP_DAYS) {
   const t = new Date(`${d}T12:00`).getTime(); let bits = 0;
-  for (let i = 0; i < 7; i++) if ((values.get(dayKey(t - i * DAY)) || 0) > 0) bits |= 1 << i;
+  for (let i = 0; i < n; i++) if ((values.get(dayKey(t - i * DAY)) || 0) > 0) bits |= 1 << i;
   return bits || 1;
 }
-/** the strip as 7 days, oldest first: [{ d, on }] */
-export function stripDays(strip, d) {
+/** the strip as days, oldest first: [{ d, on }] */
+export function stripDays(strip, d, n = STRIP_DAYS) {
   const t = new Date(`${d}T12:00`).getTime();
-  return Array.from({ length: 7 }, (_, k) => { const i = 6 - k; return { d: dayKey(t - i * DAY), on: (strip & (1 << i)) !== 0 }; });
+  return Array.from({ length: n }, (_, k) => { const i = n - 1 - k; return { d: dayKey(t - i * DAY), on: (strip & (1 << i)) !== 0 }; });
 }
-export const stripCount = (strip) => { let n = 0; for (let i = 0; i < 7; i++) if (strip & (1 << i)) n++; return n; };
+export const stripCount = (strip, n = STRIP_DAYS) => { let c = 0; for (let i = 0; i < n; i++) if (strip & (1 << i)) c++; return c; };
+
+/** "Track this": someone's habit onto your own dots board (gradify.dots). A built-in tracker is pinned; anything
+ *  else becomes a habit of your own with the same name, icon and colour (or the one you already have by that name).
+ *  Private trackers are never adopted from anyone. Returns { D, id, name, added } */
+export function adoptHabit(D = {}, p = {}, { now = Date.now() } = {}) {
+  const pinned = [...(D.pinned || [])], custom = [...(D.custom || [])], built = TRACKERS[p.tracker];
+  if (built) {
+    if (built.sensitive) return { D, id: null, name: built.name, added: false };
+    if (pinned.includes(built.id)) return { D, id: built.id, name: built.name, added: false };
+    return { D: { ...D, pinned: [...pinned, built.id] }, id: built.id, name: built.name, added: true };
+  }
+  const name = String(p.habit || "").trim().slice(0, 32);
+  if (!name) return { D, id: null, name: "", added: false };
+  const mine = custom.find((c) => c.name.trim().toLowerCase() === name.toLowerCase());
+  if (mine) return pinned.includes(mine.id) ? { D, id: mine.id, name: mine.name, added: false } : { D: { ...D, pinned: [...pinned, mine.id] }, id: mine.id, name: mine.name, added: true };
+  const id = `c:${Math.floor(now).toString(36)}`;
+  const row = { id, name, icon: CUSTOM_ICONS.includes(p.icon) ? p.icon : "check", hue: PALETTE[p.hue] ? p.hue : "plum", mode: "yesno" };
+  return { D: { ...D, custom: [...custom, row], pinned: [...pinned, id] }, id, name, added: true };
+}
 
 /** the row a check-in posts. tracker, the day, its value and every day's values; label is what the day says ("2h") */
 export function postFor(t, d, { values = new Map(), label = "", caption = "", hue, lesson = false } = {}) {
@@ -64,7 +85,6 @@ const initial = (name) => esc((String(name || "?").trim()[0] || "?").toUpperCase
 export function personHue(id = "") { let h = 0; for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) >>> 0; const k = Object.keys(PALETTE); return k[h % k.length]; }
 export const avatar = (id, name, cls = "") => `<span class="st-av ${cls}" style="--a:${hex(personHue(id))}" aria-hidden="true">${initial(name)}</span>`;
 
-const WD = ["S", "M", "T", "W", "T", "F", "S"];
 /** a post on the stream. p: a dot_feed row; opts: { now, blocked } */
 export function cardHtml(p, { now = Date.now() } = {}) {
   const days = stripDays(Number(p.strip) || 1, p.day), run = stripCount(Number(p.strip) || 1), c = hex(p.hue);
@@ -72,10 +92,12 @@ export function cardHtml(p, { now = Date.now() } = {}) {
     <header>${avatar(p.user_id, p.name)}<div><button type="button" class="st-who" data-profile="${esc(p.user_id)}">${esc(p.mine ? "You" : p.name)}</button>
       <small>${esc(dayWord(p.day, now))}${p.verified ? ` · <span class="st-ver" title="Backed up by Gradify activity that day">${icon("check")}Verified</span>` : ""}</small></div></header>
     <div class="st-body"><span class="st-hab">${icon(p.icon || "check")}</span><div><b>${esc(p.habit)}</b>${p.label ? `<span class="st-val">${esc(p.label)}</span>` : ""}</div>
-      <div class="st-strip" role="img" aria-label="${esc(`${run} of the last 7 days`)}">${days.map((x) => `<i class="${x.on ? "on" : ""}${x.d === p.day ? " now" : ""}"><span>${WD[new Date(`${x.d}T12:00`).getDay()]}</span></i>`).join("")}</div></div>
+      <span class="st-run"><b>${run}</b>/${days.length} days</span>
+      <div class="st-strip" role="img" aria-label="${esc(`${run} of the last ${days.length} days`)}">${days.map((x) => `<i class="${x.on ? "on" : ""}${x.d === p.day ? " now" : ""}" title="${esc(new Date(`${x.d}T12:00`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }))}"></i>`).join("")}</div></div>
     ${p.caption ? `<p class="st-cap">${esc(p.caption)}</p>` : ""}
     <footer>${p.mine ? `<span class="st-kn">${Number(p.kudos) ? `${icon("flame")}${Number(p.kudos)} kudos` : "No kudos yet"}</span><button type="button" class="st-more" data-del="${esc(p.id)}">Delete</button>`
       : `<button type="button" class="st-kudos" data-kudos="${esc(p.id)}" aria-pressed="${!!p.kudoed}">${icon("flame")}<span>${p.kudoed ? "Kudos given" : "Give kudos"}</span>${Number(p.kudos) ? `<b>${Number(p.kudos)}</b>` : ""}</button>
+        <button type="button" class="st-track" data-track="${esc(p.tracker)}" data-th="${esc(p.habit)}" data-ti="${esc(p.icon || "check")}" data-tc="${esc(p.hue || "")}" title="${esc(`Add ${p.habit} to your own dots`)}">${icon("sparkles")}<span>Track this</span></button>
         <button type="button" class="st-more" data-report="${esc(p.id)}">Report</button><button type="button" class="st-more" data-block="${esc(p.user_id)}">Block</button>`}</footer></article>`;
 }
 

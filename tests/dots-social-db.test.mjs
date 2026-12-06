@@ -43,6 +43,9 @@ test("dots social: sharing, the stream, kudos, reports, profiles and club boards
   const row = (await d.sql(`select * from public.dot_posts where id = ${h.id}`))[0];
   assert.equal(row.name, "Ann"); assert.equal(row.audience, "community"); assert.equal(row.verified, false, "no Gradify activity that day: not verified, whatever the browser says");
   assert.equal((await d.sql(`select strip from public.dot_posts where id = ${w.id}`))[0].strip, 7, "the post's own day is always on the strip");
+  assert.equal((await last(A, post("c:abc", { strip: 16383 }))) != null, true, "a 14-day strip fits");
+  await assert.rejects(as(A, post("c:abc", { day: "current_date - 1", strip: 16384 })), "but not 15 days");
+  await as(A, "delete from public.dot_posts where tracker = 'c:abc'");
   await assert.rejects(as(A, post("workout")), "one post a habit a day");
   await assert.rejects(as(A, post("c:abc", { day: "current_date - 5" })), /last two days/);
   await assert.rejects(as(A, post("c:abc", { caption: "dm me at ann@example.com" })), /email/);
