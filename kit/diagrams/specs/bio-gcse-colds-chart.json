@@ -1,0 +1,62 @@
+{
+ "id": "bio-gcse-colds-chart",
+ "renderer": "barchart",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Health and disease",
+ "title": "Colds in a year: 50 students (example data)",
+ "caption": "Made-up example data, the same as the frequency table in the lesson: 8 students had no colds, 15 had one, 14 had two, 9 had three and 4 had four. The most common number (the mode) is 1, and the mean is 86 ÷ 50 = 1.72 colds per student.",
+ "alt": "A bar chart of the number of students against the number of colds in a year. Bars: 0 colds, 8 students; 1 cold, 15; 2 colds, 14; 3 colds, 9; 4 colds, 4.",
+ "description": [
+  "0 colds: 8 students.",
+  "1 cold: 15 students.",
+  "2 colds: 14 students.",
+  "3 colds: 9 students.",
+  "4 colds: 4 students.",
+  "50 students in total; mean 1.72 colds."
+ ],
+ "categories": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "values": [
+  8,
+  15,
+  14,
+  9,
+  4
+ ],
+ "range": {
+  "y": [
+   0,
+   16
+  ]
+ },
+ "ticks": [
+  4,
+  8,
+  12,
+  16
+ ],
+ "axisLabels": [
+  "number of colds in a year",
+  "number of students"
+ ],
+ "checks": [
+  {
+   "type": "total",
+   "value": 50
+  },
+  {
+   "type": "mode",
+   "value": "1"
+  },
+  {
+   "type": "mean",
+   "value": 1.72
+  }
+ ]
+}

@@ -1144,6 +1144,252 @@ T.threeWays = (() => {
 })();
 
 // ======================================================================== the renderer
+
+// ================================================================== 4.2.2.4–4.2.2.7: heart disease, health, risk, cancer
+const YELLOW = "#eab308", PURPLE = C.a5, BROWN = "#9a3412";
+// a person from the front, centred on cx: head circle and an outline of the body and limbs, 290 tall from top
+const bodyOutline = (cx, top = 6) => E(cx, top + 24, 21, 23, { fill: FLESH, op: 0.08, stroke: C.ink, w: 1.6 }) +
+  P(`M${cx - 12} ${top + 46} L${cx - 13} ${top + 56} Q${cx - 58} ${top + 60} ${cx - 64} ${top + 82} L${cx - 78} ${top + 176} L${cx - 64} ${top + 178} L${cx - 50} ${top + 100} L${cx - 48} ${top + 186} L${cx - 42} ${top + 286} L${cx - 12} ${top + 286} L${cx - 4} ${top + 196} L${cx + 4} ${top + 196} L${cx + 12} ${top + 286} L${cx + 42} ${top + 286} L${cx + 48} ${top + 186} L${cx + 50} ${top + 100} L${cx + 64} ${top + 178} L${cx + 78} ${top + 176} L${cx + 64} ${top + 82} Q${cx + 58} ${top + 60} ${cx + 13} ${top + 56} L${cx + 12} ${top + 46}`, { fill: FLESH, op: 0.08, stroke: C.ink, w: 1.6 });
+// organ positions in that outline (cx 210, top 6)
+const ORG = { brain: [210, 26, 15, 11], lungs: [[190, 102, 15, 30], [230, 102, 15, 30]], heart: [214, 122, 10, 10], liver: [198, 154, 26, 12], pancreas: [226, 168, 16, 5] };
+const organs = (which = ["brain", "lungs", "heart", "liver", "pancreas"]) => {
+  const o = {};
+  o.brain = E(...ORG.brain, { fill: FLESH, op: 0.35, stroke: FLESH, w: 1.6 }) + P("M200 24 Q205 18 210 24 Q215 30 220 24", { stroke: FLESH, w: 1 });
+  o.lungs = ORG.lungs.map((l) => E(...l, { fill: FLESH, op: 0.3, stroke: FLESH, w: 1.6 })).join("") + P("M210 62 L210 80 M210 80 L196 90 M210 80 L224 90", { stroke: C.soft, w: 2.4 });
+  o.heart = E(...ORG.heart, { fill: RED, op: 0.7, stroke: RED, w: 1.4 });
+  o.liver = E(...ORG.liver, { fill: BROWN, op: 0.45, stroke: BROWN, w: 1.6 });
+  o.pancreas = E(...ORG.pancreas, { fill: YELLOW, op: 0.55, stroke: YELLOW, w: 1.4 });
+  return Object.fromEntries(which.map((k) => [k, o[k]]));
+};
+
+// ------------------------------------------------------------------ the coronary arteries on the heart, one blocked
+T.coronary = (() => {
+  const G = { start: [212, 86], block: [216, 150], starved: [224, 214], branches: 3 };
+  return {
+    parts: { aorta: "The main artery: the coronary arteries branch off it at its base.", "coronary arteries": "Carry oxygenated blood to the heart muscle itself.", "fatty material": "Builds up inside a coronary artery and narrows it, so less blood flows.", "heart muscle": "Needs a constant supply of oxygen for respiration, so that it can keep contracting.", "lack of oxygen": "Muscle beyond the blockage gets too little blood, so too little oxygen." },
+    facts: { fromAorta: () => G.start[1] < G.block[1], starvedBeyondBlock: () => G.starved[1] > G.block[1] },
+    draw() {
+      let s = ""; const m = [];
+      s += part("aorta", this.parts.aorta, tube("M214 92 L214 44 Q214 18 246 18 Q278 18 284 46 L286 74", RED, 22));
+      s += part("heart muscle", this.parts["heart muscle"], P("M156 84 Q92 104 98 176 Q108 238 222 290 Q322 230 324 158 Q324 94 264 80 Q214 70 156 84 Z", { fill: FLESH, op: 0.3, stroke: FLESH, w: 2.4 }));
+      s += part("lack of oxygen", this.parts["lack of oxygen"], E(224, 222, 34, 40, { fill: C.soft, op: 0.28, stroke: C.soft, w: 1.2, dash: "4 3" }));
+      const art = (d) => P(d, { stroke: C.ink, w: 7 }) + P(d, { stroke: RED, w: 4.5 });
+      s += part("coronary arteries", this.parts["coronary arteries"], art("M206 90 Q160 102 140 150 Q128 192 150 232") + art("M232 90 Q280 112 286 160 Q286 204 252 250") + art("M216 92 Q214 150 222 258") + art("M140 150 Q118 160 112 178") + art("M286 160 Q302 176 304 194"));
+      s += part("fatty material", this.parts["fatty material"], E(...G.block, 6, 10, { fill: YELLOW, op: 0.95, stroke: BROWN, w: 1.2 }));
+      m.push(["aorta", 250, 18, "R"], ["coronary arteries", 136, 160, "L"], ["fatty material", 220, 150, "R"], ["heart muscle", 300, 120, "R"], ["lack of oxygen", 204, 236, "L"]);
+      return { s, m, t: [[210, 296, "the heart from the front", { size: 11, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a coronary artery in cross-section: healthy and narrowed
+T.arterySection = (() => {
+  const G = { outer: 80, wall: 18, lumenHealthy: 62, lumenNarrow: 26 };
+  return {
+    w: 420, h: 250,
+    parts: { "artery wall": "Thick muscle and elastic fibres.", lumen: "The space the blood flows through.", "fatty material": "Built up inside the wall, leaving a much narrower lumen, so less blood gets through." },
+    facts: { narrower: () => G.lumenNarrow < G.lumenHealthy / 2, sameWall: () => G.outer - G.wall === G.lumenHealthy },
+    draw() {
+      let s = ""; const m = [], c = [[110, 112], [310, 112]];
+      s += part("artery wall", this.parts["artery wall"], c.map(([x, y]) => E(x, y, G.outer, G.outer, { fill: FLESH, op: 0.4, stroke: FLESH, w: 2 })).join(""));
+      s += part("fatty material", this.parts["fatty material"], E(c[1][0], c[1][1], G.lumenHealthy, G.lumenHealthy, { fill: YELLOW, op: 0.75, stroke: BROWN, w: 1.2 }));
+      s += part("lumen", this.parts.lumen, E(c[0][0], c[0][1], G.lumenHealthy, G.lumenHealthy, { fill: RED, op: 0.55, stroke: RED, w: 1.4 }) + E(c[1][0] + 18, c[1][1] - 16, G.lumenNarrow, G.lumenNarrow, { fill: RED, op: 0.55, stroke: RED, w: 1.4 }));
+      m.push(["artery wall", 40, 80, "L"], ["lumen", 80, 140, "L"], ["fatty material", 300, 160, "R"]);
+      return { s, m, t: [[110, 214, "healthy coronary artery", { size: 12, weight: 700 }], [310, 214, "coronary heart disease", { size: 12, weight: 700 }], [310, 232, "a much narrower lumen", { size: 11, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ fitting a stent, in three steps
+T.stent = (() => {
+  const G = { gapBefore: 6, gapAfter: 16 };
+  const zig = (x0, x1, y0, y1, n = 10) => { let d = `M${x0} ${y0}`; for (let i = 1; i <= n; i++) d += ` L${f1(x0 + ((x1 - x0) * i) / n)} ${i % 2 ? y1 : y0}`; return d; };
+  return {
+    parts: { "fatty material": "Narrows the artery.", balloon: "Inflated inside the artery to open the stent.", stent: "A mesh tube left in place to hold the artery open.", "artery wall": "The muscular wall of the coronary artery." },
+    facts: { opensArtery: () => G.gapAfter > G.gapBefore * 2 },
+    draw() {
+      let s = ""; const m = [], ys = [60, 152, 244];
+      let wall = "", fat = "";
+      for (const c of ys) {
+        wall += R(30, c - 34, 360, 12, { fill: FLESH, op: 0.45, stroke: FLESH, w: 1.2 }, 3) + R(30, c + 22, 360, 12, { fill: FLESH, op: 0.45, stroke: FLESH, w: 1.2 }, 3) + R(30, c - 22, 360, 44, { fill: RED, op: 0.12, stroke: "none", w: 0 });
+      }
+      const [a, b, c3] = ys, g = G.gapBefore, h = G.gapAfter;
+      for (const c of [a, b]) fat += P(`M140 ${c - 22} Q210 ${c - 22 + (22 - g) * 2} 280 ${c - 22} Z M140 ${c + 22} Q210 ${c + 22 - (22 - g) * 2} 280 ${c + 22} Z`, { fill: YELLOW, op: 0.85, stroke: BROWN, w: 1 });
+      fat += R(140, c3 - 22, 140, 22 - h, { fill: YELLOW, op: 0.85, stroke: BROWN, w: 1 }) + R(140, c3 + h, 140, 22 - h, { fill: YELLOW, op: 0.85, stroke: BROWN, w: 1 });
+      s += part("artery wall", this.parts["artery wall"], wall) + part("fatty material", this.parts["fatty material"], fat);
+      s += P(`M30 ${b} L150 ${b}`, { stroke: C.soft, w: 2 });
+      s += part("balloon", this.parts.balloon, E(210, b, 64, 3.5, { fill: C.a1, op: 0.5, stroke: C.a1, w: 1.2 }));
+      s += part("stent", this.parts.stent, P(zig(146, 274, b - 5, b + 5, 16), { stroke: C.ink, w: 1.4 }) + P(zig(140, 280, c3 - h, c3 - h + 7, 14) + zig(140, 280, c3 + h, c3 + h - 7, 14), { stroke: C.ink, w: 1.6 }));
+      s += AR(60, a, 120, a, RED, 2) + AR(300, a, 330, a, RED, 1.4) + AR(60, c3, 360, c3, RED, 2.6);
+      m.push(["fatty material", 230, a - 12, "R"], ["artery wall", 60, a + 28, "L"], ["balloon", 250, b, "R"], ["stent", 180, c3 - h + 3, "L"]);
+      const t = [[210, a - 44, "1  an artery narrowed by fatty material", { size: 11, fill: C.soft }], [210, b - 44, "2  a stent on a balloon is pushed in and the balloon inflated", { size: 11, fill: C.soft }], [210, c3 - 44, "3  the stent stays and holds the artery open", { size: 11, fill: C.soft }]];
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ heart valves: healthy, stiff and leaky
+T.valveFaults = (() => {
+  const G = { healthyOpen: 26, stiffOpen: 7, leakGap: 8 };
+  return {
+    w: 420, h: 280,
+    parts: { "healthy valve": "Opens fully to let blood through, and closes tightly.", "stiff valve": "Doesn't open fully, so less blood gets through and the heart works harder.", "leaky valve": "Doesn't close properly, so some blood flows backwards." },
+    facts: { stiffNarrower: () => G.stiffOpen < G.healthyOpen / 2, leakLetsBack: () => G.leakGap > 0 },
+    draw() {
+      let s = ""; const m = [];
+      const tube2 = (x) => R(x - 40, 30, 80, 210, { fill: RED, op: 0.14, stroke: C.ink, w: 2 }, 6);
+      const flaps = (x, gap) => P(`M${x - 40} 170 Q${x - 30} 140 ${x - gap} 112 M${x + 40} 170 Q${x + 30} 140 ${x + gap} 112`, { stroke: C.ink, w: 3.4 });
+      s += tube2(70) + tube2(210) + tube2(350);
+      s += part("healthy valve", this.parts["healthy valve"], flaps(70, G.healthyOpen)) + AR(70, 226, 70, 50, RED, 3.4);
+      s += part("stiff valve", this.parts["stiff valve"], flaps(210, G.stiffOpen)) + AR(210, 226, 210, 70, RED, 1.4);
+      s += part("leaky valve", this.parts["leaky valve"], P(`M310 170 Q320 140 ${350 - G.leakGap / 2} 112 M390 170 Q380 140 ${350 + G.leakGap / 2} 112`, { stroke: C.ink, w: 3.4, fill: RED, op: 0.15 })) + AR(350, 50, 350, 200, RED, 1.6);
+      m.push(["healthy valve", 70, 252, "T"], ["stiff valve", 210, 252, "T"], ["leaky valve", 350, 252, "T"]);
+      const t = [[70, 270, "opens fully", { size: 11, fill: C.soft }], [210, 270, "doesn't open fully", { size: 11, fill: C.soft }], [350, 270, "blood leaks backwards", { size: 11, fill: C.soft }], [210, 16, "↑ the way blood should flow", { size: 11, fill: C.soft }]];
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ how different kinds of disease interact
+T.diseaseLinks = (() => {
+  const G = { links: [["immune system defect", "infectious diseases"], ["virus living in cells", "cancers"], ["immune reaction to a pathogen", "allergies"], ["severe physical ill health", "depression"]] };
+  const germ = (x, y, a = 0) => `<g transform="rotate(${a} ${f1(x)} ${f1(y)})">${R(x - 9, y - 4, 18, 8, { fill: GREEN, op: 0.5, stroke: GREEN, w: 1.2 }, 4)}</g>`;
+  const virus = (x, y, r = 6) => { let o = E(x, y, r, r, { fill: C.a3, op: 0.6, stroke: C.a3, w: 1.2 }); for (let i = 0; i < 6; i++) { const a = (i * Math.PI) / 3; o += P(`M${f1(x + r * Math.cos(a))} ${f1(y + r * Math.sin(a))} L${f1(x + (r + 4) * Math.cos(a))} ${f1(y + (r + 4) * Math.sin(a))}`, { stroke: C.a3, w: 1.2 }); } return o; };
+  return {
+    w: 600, h: 330,
+    parts: { "infectious diseases": "A defect in the immune system makes infections more likely.", cancers: "Some viruses living in cells can trigger cancer.", allergies: "An immune reaction first caused by a pathogen can trigger allergies such as skin rashes and asthma.", depression: "Severe physical ill health can lead to depression and other mental illness." },
+    facts: { fourInteractions: () => G.links.length === 4 },
+    draw() {
+      let s = ""; const m = [], t = [], r = rng(7);
+      const box = [[10, 10], [305, 10], [10, 170], [305, 170]];
+      box.forEach(([x, y], i) => { s += R(x, y, 285, 150, { fill: C.panel, stroke: C.soft, w: 1 }, 8); t.push([x + 142, y + 18, G.links[i][0], { size: 11, fill: C.soft }]); s += AR(x + 118, y + 78, x + 162, y + 78, C.soft, 1.8); });
+      // 1: a weakened white blood cell and bacteria
+      let a = E(70, 88, 26, 26, { fill: C.a5, op: 0.12, stroke: C.a5, w: 1.4, dash: "4 3" }) + E(70, 88, 10, 10, { fill: C.a5, op: 0.2, stroke: C.a5, w: 1 });
+      let b1 = ""; for (let i = 0; i < 9; i++) b1 += germ(190 + r() * 80, 50 + r() * 70, r() * 180);
+      s += a + part("infectious diseases", this.parts["infectious diseases"], b1);
+      // 2: a cell with viruses inside, then a tumour
+      s += E(370, 88, 34, 30, { fill: FLESH, op: 0.18, stroke: FLESH, w: 1.6 }) + E(370, 88, 10, 10, { fill: C.a5, op: 0.3, stroke: C.a5, w: 1 }) + virus(352, 76) + virus(388, 98) + virus(386, 72);
+      let tum = ""; for (let i = 0; i < 14; i++) { const ang = r() * 6.28, d = r() * 26; tum += E(520 + d * Math.cos(ang), 90 + d * Math.sin(ang) * 0.8, 9, 9, { fill: C.a3, op: 0.35, stroke: C.a3, w: 1.2 }); }
+      s += part("cancers", this.parts.cancers, tum);
+      // 3: a pathogen, then skin with a rash
+      s += virus(60, 250, 9) + germ(92, 236, 30);
+      let skin = R(172, 250, 106, 22, { fill: FLESH, op: 0.25, stroke: FLESH, w: 1.4 }, 3); for (let i = 0; i < 6; i++) skin += E(184 + i * 17, 250, 6, 4, { fill: RED, op: 0.6, stroke: RED, w: 1 });
+      s += part("allergies", this.parts.allergies, skin);
+      // 4: someone ill in bed, then a low mood
+      s += R(330, 250, 110, 16, { fill: C.a1, op: 0.25, stroke: C.ink, w: 1.4 }, 3) + E(346, 242, 10, 10, { fill: FLESH, op: 0.2, stroke: C.ink, w: 1.4 }) + R(360, 240, 76, 12, { fill: WHITE, stroke: C.ink, w: 1.2 }, 4);
+      s += part("depression", this.parts.depression, E(524, 252, 18, 18, { fill: FLESH, op: 0.15, stroke: C.ink, w: 1.4 }) + P("M516 262 Q524 255 532 262", { stroke: C.ink, w: 1.4 }) + E(518, 247, 1.6, 1.6, { fill: C.ink }) + E(530, 247, 1.6, 1.6, { fill: C.ink }) + P("M500 222 Q500 210 514 210 Q518 198 532 202 Q546 198 548 212 Q556 214 552 222 Z", { fill: C.soft, op: 0.35, stroke: C.soft, w: 1.2 }));
+      m.push(["infectious diseases", 152, 146, "T"], ["cancers", 447, 146, "T"], ["allergies", 152, 306, "T"], ["depression", 447, 306, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a random sample from a population
+T.sample = (() => {
+  const G = { size: 100, sample: 10 };
+  return {
+    w: 420, h: 256,
+    parts: { population: "Everyone the study is about: too many to test them all.", sample: "A smaller group chosen at random, so it is likely to represent the population." },
+    facts: { smaller: () => G.sample < G.size, spread: () => new Set(G.picked.map((i) => Math.floor(i / 10))).size >= 6 },
+    draw() {
+      let s = "", pop = "", smp = ""; const m = [], r = rng(31);
+      const picked = new Set(); while (picked.size < G.sample) picked.add(Math.floor(r() * G.size)); G.picked = [...picked];
+      for (let i = 0; i < G.size; i++) {
+        const x = 90 + (i % 10) * 26, y = 20 + Math.floor(i / 10) * 21, on = picked.has(i);
+        const fig = E(x, y - 1, 3.2, 3.2, { fill: on ? C.a2 : C.soft, op: on ? 0.9 : 0.45, stroke: "none", w: 0 }) + R(x - 4, y + 3.5, 8, 7, { fill: on ? C.a2 : C.soft, op: on ? 0.9 : 0.45, stroke: "none", w: 0 }, 3);
+        if (on) smp += fig + E(x, y + 3, 9, 10, { stroke: C.a2, w: 1.4 }); else pop += fig;
+      }
+      s += part("population", this.parts.population, pop) + part("sample", this.parts.sample, smp);
+      const first = G.picked[0], sx = 90 + (first % 10) * 26, sy = 20 + Math.floor(first / 10) * 21;
+      m.push(["population", 90 + 9 * 26, 20 + 9 * 21, "R"], ["sample", sx, sy + 3, "R"]);
+      return { s, m, t: [[207, 232, `population: ${G.size} people`, { size: 11.5, fill: C.soft }], [207, 246, `random sample: ${G.sample}`, { size: 11.5, fill: C.a2, weight: 700 }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ where lifestyle risk factors act in the body
+T.bodyRisks = (() => {
+  const G = { risk: { lungs: ["smoking"], liver: ["alcohol"], brain: ["alcohol"], heart: ["diet", "smoking", "lack of exercise"], pancreas: ["obesity"] } };
+  return {
+    parts: { brain: "Alcohol affects brain function.", lungs: "Smoking causes lung disease and lung cancer.", heart: "Diet, smoking and too little exercise raise the risk of cardiovascular disease.", liver: "Alcohol damages the liver.", pancreas: "Obesity is a risk factor for Type 2 diabetes, in which the body stops responding properly to insulin from the pancreas." },
+    facts: { alcoholLiverBrain: () => G.risk.liver.includes("alcohol") && G.risk.brain.includes("alcohol"), smokingLungs: () => G.risk.lungs.includes("smoking"), liverBelowLungs: () => ORG.liver[1] > ORG.lungs[0][1] },
+    draw() {
+      const o = organs(); let s = bodyOutline(210);
+      for (const k of Object.keys(o)) s += part(k, this.parts[k], o[k]);
+      const m = [["brain", 200, 26, "L"], ["lungs", 186, 96, "L"], ["liver", 186, 156, "L"], ["heart", 218, 120, "R"], ["pancreas", 234, 168, "R"]];
+      return { s, m };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a cell whose genes change divides out of control
+T.tumourGrowth = (() => {
+  const G = { normal: 12 };
+  return {
+    w: 540, h: 230,
+    parts: { "normal cells": "Divide only when new cells are needed, for growth and repair.", "changed cell": "A change in its genes means it no longer stops dividing.", tumour: "A mass of abnormal cells from uncontrolled growth and division." },
+    facts: { moreCells: () => G.tumourCount > G.normal },
+    draw() {
+      let s = "", nm = "", tm = ""; const m = [], r = rng(5);
+      for (let i = 0; i < G.normal; i++) { const x = 24 + (i % 4) * 34, y = 70 + Math.floor(i / 4) * 34; nm += R(x, y, 32, 32, { fill: FLESH, op: 0.18, stroke: FLESH, w: 1.4 }, 6) + E(x + 16, y + 16, 6, 6, { fill: C.a5, op: 0.45, stroke: C.a5, w: 1 }); }
+      s += part("normal cells", this.parts["normal cells"], nm) + AR(168, 120, 206, 120, C.soft, 1.8);
+      s += part("changed cell", this.parts["changed cell"], R(226, 98, 48, 46, { fill: FLESH, op: 0.22, stroke: C.a3, w: 2 }, 8) + E(250, 121, 10, 10, { fill: C.a3, op: 0.5, stroke: C.a3, w: 1.2 }) + P("M244 116 L256 126 M256 116 L244 126", { stroke: RED, w: 2 }));
+      s += AR(288, 120, 326, 120, C.soft, 1.8);
+      let base = ""; for (let i = 0; i < 6; i++) base += R(340 + i * 32, 168, 30, 30, { fill: FLESH, op: 0.18, stroke: FLESH, w: 1.4 }, 6);
+      const pts = []; let tries = 0; while (pts.length < 26 && tries++ < 4000) { const x = 360 + r() * 150, y = 60 + r() * 104, dx = (x - 436) / 76, dy = (y - 166) / 104; if (dx * dx + dy * dy > 1) continue; if (pts.some(([a, b]) => Math.hypot(a - x, b - y) < 17)) continue; pts.push([x, y]); }
+      G.tumourCount = pts.length;
+      for (const [x, y] of pts) tm += E(x, y, 9, 9, { fill: C.a3, op: 0.32, stroke: C.a3, w: 1.2 }) + E(x, y, 3, 3, { fill: C.a3, op: 0.8, stroke: "none", w: 0 });
+      s += base + part("tumour", this.parts.tumour, tm);
+      m.push(["normal cells", 92, 54, "T"], ["changed cell", 250, 168, "T"], ["tumour", 436, 46, "T"]);
+      return { s, m, t: [[92, 186, "divide only when needed", { size: 11, fill: C.soft }], [436, 214, "uncontrolled growth and division", { size: 11, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ benign and malignant tumours
+T.benignMalignant = (() => {
+  const G = { capsule: [135, 118, 56, 44], vessel: { y0: 196, y1: 222 } };
+  return {
+    w: 540, h: 270,
+    parts: { "benign tumour": "Abnormal cells that stay in one area and don't invade other parts of the body.", membrane: "Usually surrounds a benign tumour, keeping it in one place.", "malignant tumour": "Cancer: its cells invade neighbouring tissues.", "blood vessel": "Malignant cells can get into the blood and be carried to other parts of the body, where they form secondary tumours." },
+    facts: { benignContained: () => G.benign.every(([x, y]) => ((x - G.capsule[0]) / (G.capsule[2] - 9)) ** 2 + ((y - G.capsule[1]) / (G.capsule[3] - 9)) ** 2 <= 1), reachesBlood: () => G.malignant.some(([, y]) => y > G.vessel.y0 && y < G.vessel.y1) },
+    draw() {
+      let s = "", tissue = ""; const m = [], r = rng(17);
+      for (const x0 of [14, 284]) { tissue += R(x0, 30, 242, 200, { fill: FLESH, op: 0.06, stroke: C.soft, w: 1 }, 6); for (let i = 0; i < 8; i++) for (let j = 0; j < 6; j++) tissue += E(x0 + 16 + i * 30 + (j % 2) * 10, 46 + j * 30, 11, 10, { fill: FLESH, op: 0.14, stroke: FLESH, so: 0.4, w: 0.8 }); }
+      s += tissue;
+      const pack = (cx, cy, rx, ry, n, keep = () => true) => { const pts = []; let k = 0; while (pts.length < n && k++ < 5000) { const x = cx + (r() * 2 - 1) * rx, y = cy + (r() * 2 - 1) * ry; if (((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 > 1 || !keep(x, y)) continue; if (pts.some(([a, b]) => Math.hypot(a - x, b - y) < 15)) continue; pts.push([x, y]); } return pts; };
+      const [cx, cy, crx, cry] = G.capsule;
+      G.benign = pack(cx, cy, crx - 9, cry - 9, 16);
+      s += part("benign tumour", this.parts["benign tumour"], G.benign.map(([x, y]) => E(x, y, 8, 8, { fill: C.a3, op: 0.4, stroke: C.a3, w: 1.1 })).join(""));
+      s += part("membrane", this.parts.membrane, E(cx, cy, crx, cry, { stroke: C.ink, w: 2.6 }));
+      // malignant: a ragged mass with cells invading outwards and into a vessel
+      s += part("blood vessel", this.parts["blood vessel"], R(284, G.vessel.y0, 242, G.vessel.y1 - G.vessel.y0, { fill: RED, op: 0.35, stroke: RED, w: 1.6 }, 4)) + AR(470, 209, 520, 209, RED, 1.8);
+      G.malignant = [...pack(390, 106, 50, 40, 14), [452, 84], [448, 140], [338, 150], [330, 70], [412, 162], [418, 182], [424, 209], [446, 209]];
+      s += part("malignant tumour", this.parts["malignant tumour"], G.malignant.map(([x, y]) => E(x, y, 8, 8, { fill: C.a3, op: 0.55, stroke: C.a3, w: 1.1 })).join(""));
+      m.push(["benign tumour", 130, 118, "L"], ["membrane", 135, 74, "L"], ["malignant tumour", 400, 92, "R"], ["blood vessel", 500, 214, "R"]);
+      return { s, m, t: [[135, 16, "benign: stays in one area", { size: 11.5, weight: 700 }], [405, 16, "malignant: invades and spreads", { size: 11.5, weight: 700 }], [405, 252, "cells carried away in the blood", { size: 11, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ malignant cells spread in the blood to form secondary tumours
+T.secondaryTumours = (() => {
+  const G = { primary: [230, 96], secondaries: [[200, 154], [202, 22], [232, 244]] };
+  return {
+    parts: { "primary tumour": "Where the cancer started: here, in a lung.", blood: "Carries cancer cells that break away to other parts of the body.", "secondary tumours": "New tumours formed where the carried cells settle: here in the liver, brain and bone." },
+    facts: { spreadsAway: () => G.secondaries.every(([x, y]) => Math.hypot(x - G.primary[0], y - G.primary[1]) > 40) },
+    draw() {
+      const o = organs(["brain", "lungs", "liver"]); let s = bodyOutline(210) + o.brain + o.lungs + o.liver; const m = [];
+      const blob = (x, y, r) => P(`M${x - r} ${y} Q${x - r} ${y - r} ${x} ${y - r} Q${x + r * 1.2} ${y - r * 0.8} ${x + r} ${y + 1} Q${x + r * 0.6} ${y + r} ${x - 1} ${y + r} Q${x - r * 1.2} ${y + r * 0.7} ${x - r} ${y} Z`, { fill: C.a3, op: 0.75, stroke: C.a3, w: 1.2 });
+      s += part("primary tumour", this.parts["primary tumour"], blob(...G.primary, 9));
+      s += part("blood", this.parts.blood, P("M236 104 Q262 120 250 150 Q244 170 214 158 M246 120 Q256 70 230 44 Q220 32 210 28 M250 150 Q262 200 240 240", { stroke: RED, w: 2.4, dash: "6 4" }));
+      s += AR(222, 158, 210, 156, RED, 1.8) + AR(216, 34, 210, 28, RED, 1.8) + AR(242, 232, 236, 242, RED, 1.8);
+      s += part("secondary tumours", this.parts["secondary tumours"], G.secondaries.map(([x, y]) => blob(x, y, 6)).join(""));
+      m.push(["primary tumour", 236, 96, "R"], ["blood", 256, 190, "R"], ["secondary tumours", 198, 154, "L"]);
+      return { s, m };
+    },
+  };
+})();
 export const ANATOMY = T;
 function anatomyDraw(spec, W, narrow) {
   const tpl = T[spec.template];

@@ -81281,5 +81281,896 @@
     "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
+ },
+ "bio-gcse-benign-malignant": {
+  "title": "Benign and malignant tumours",
+  "caption": "A benign tumour stays in one area, held inside a membrane, and doesn't invade other parts of the body. A malignant tumour is a cancer: its cells invade the neighbouring tissue, and some get into a blood vessel and are carried away to other parts of the body.",
+  "alt": "Two panels of tissue. On the left, a neat cluster of abnormal cells sits inside a dark oval membrane. On the right, a ragged cluster of abnormal cells reaches out into the tissue around it, and a trail of cells leads down into a red blood vessel, with an arrow showing them carried away.",
+  "description": [
+   "Benign: a tumour inside a membrane, in one area.",
+   "Malignant: cells invade nearby tissue.",
+   "Malignant cells enter a blood vessel and are carried away."
+  ],
+  "course": "biology",
+  "lesson": "Cancer",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"benignMalignant\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every benign tumour cell is inside the membrane",
+    "ok": true,
+    "detail": "benignContained"
+   },
+   {
+    "name": "malignant cells reach the blood vessel",
+    "ok": true,
+    "detail": "reachesBlood"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-bmi-diabetes": {
+  "title": "BMI and Type 2 diabetes (example data)",
+  "caption": "Made-up example data: the percentage of people with Type 2 diabetes rises with body mass index (BMI), from 3% in the group under 25 to 22% in the group of 35 and over, about 7 times as many. Obesity is a risk factor for Type 2 diabetes.",
+  "alt": "A bar chart of the percentage of people with Type 2 diabetes in four BMI groups. Under 25: 3%. 25 to 29.9: 7%. 30 to 34.9: 14%. 35 and over: 22%. The bars rise from left to right.",
+  "description": [
+   "BMI under 25: 3%.",
+   "25 to 29.9: 7%.",
+   "30 to 34.9: 14%.",
+   "35 and over: 22%."
+  ],
+  "course": "biology",
+  "lesson": "Risk factors and non-communicable diseases",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Risk factors and non-communicable diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the heaviest group has the highest rate",
+    "ok": true,
+    "detail": "computed 35+"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "bio-gcse-colds-chart": {
+  "title": "Colds in a year: 50 students (example data)",
+  "caption": "Made-up example data, the same as the frequency table in the lesson: 8 students had no colds, 15 had one, 14 had two, 9 had three and 4 had four. The most common number (the mode) is 1, and the mean is 86 ÷ 50 = 1.72 colds per student.",
+  "alt": "A bar chart of the number of students against the number of colds in a year. Bars: 0 colds, 8 students; 1 cold, 15; 2 colds, 14; 3 colds, 9; 4 colds, 4.",
+  "description": [
+   "0 colds: 8 students.",
+   "1 cold: 15 students.",
+   "2 colds: 14 students.",
+   "3 colds: 9 students.",
+   "4 colds: 4 students.",
+   "50 students in total; mean 1.72 colds."
+  ],
+  "course": "biology",
+  "lesson": "Health and disease",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Health and disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "total = 50",
+    "ok": true,
+    "detail": "computed 50"
+   },
+   {
+    "name": "mode = 1",
+    "ok": true,
+    "detail": "computed 1"
+   },
+   {
+    "name": "mean = 1.72",
+    "ok": true,
+    "detail": "computed 1.72"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "bio-gcse-coronary-arteries": {
+  "title": "The coronary arteries, with one narrowed",
+  "caption": "The coronary arteries branch off the base of the aorta and spread over the heart, supplying its muscle with oxygenated blood. Where fatty material narrows one of them, the heart muscle beyond the narrowing gets too little blood, and so a lack of oxygen.",
+  "alt": "A heart seen from the front with the arched aorta on top. Three red coronary arteries run down over its surface from the base of the aorta. One has a small yellow plug of fatty material part way down; below it a shaded patch of heart muscle is marked as short of oxygen.",
+  "description": [
+   "The coronary arteries start at the base of the aorta.",
+   "They run over the outside of the heart to supply the heart muscle.",
+   "Fatty material narrows one artery.",
+   "The muscle beyond the narrowing gets a lack of oxygen."
+  ],
+  "course": "biology",
+  "lesson": "Coronary heart disease",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Coronary heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"coronary\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the coronary arteries branch off the aorta",
+    "ok": true,
+    "detail": "fromAorta"
+   },
+   {
+    "name": "the muscle short of oxygen is beyond the narrowing",
+    "ok": true,
+    "detail": "starvedBeyondBlock"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-disease-links": {
+  "title": "How different kinds of disease interact",
+  "caption": "Having one disease can make another more likely: a defect in the immune system makes infectious diseases more likely; a virus living in cells can trigger cancers; an immune reaction to a pathogen can trigger allergies such as skin rashes; and severe physical ill health can lead to depression.",
+  "alt": "Four panels. 1: a faint, dashed white blood cell and an arrow to many bacteria: infectious diseases. 2: a cell with viruses inside and an arrow to a clump of abnormal cells: cancers. 3: a pathogen and an arrow to skin covered in red bumps: allergies. 4: a person lying in bed and an arrow to a sad face under a grey cloud: depression.",
+  "description": [
+   "Immune system defect: infectious diseases are more likely.",
+   "Virus living in cells: can trigger cancers.",
+   "Immune reaction to a pathogen: can trigger allergies.",
+   "Severe physical ill health: can lead to depression."
+  ],
+  "course": "biology",
+  "lesson": "Health and disease",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Health and disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"diseaseLinks\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four ways diseases interact",
+    "ok": true,
+    "detail": "fourInteractions"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-faulty-valves": {
+  "title": "Healthy, stiff and leaky heart valves",
+  "caption": "A healthy valve opens fully to let blood through and closes tightly. A stiff valve doesn't open fully, so less blood gets through. A leaky valve doesn't close properly, so some blood flows backwards. Either way the heart has to work harder.",
+  "alt": "Three tubes side by side, each with a pair of valve flaps. In the first the flaps are open wide and a thick red arrow passes upwards. In the second the flaps stay close together and only a thin arrow passes. In the third the flaps nearly meet but leave a gap, and a red arrow points downwards, backwards.",
+  "description": [
+   "Healthy valve: opens fully.",
+   "Stiff valve: doesn't open fully, so less blood passes.",
+   "Leaky valve: blood leaks backwards."
+  ],
+  "course": "biology",
+  "lesson": "Coronary heart disease",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Coronary heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"valveFaults\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a stiff valve opens less than half as wide",
+    "ok": true,
+    "detail": "stiffNarrower"
+   },
+   {
+    "name": "a leaky valve leaves a gap when closed",
+    "ok": true,
+    "detail": "leakLetsBack"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-narrowed-artery": {
+  "title": "A healthy and a narrowed coronary artery",
+  "caption": "Cut across, a healthy coronary artery has a wide lumen for blood to flow through. In coronary heart disease fatty material has built up inside the artery wall, leaving a lumen less than half as wide, so much less blood can flow.",
+  "alt": "Two circles side by side, each a cross-section of an artery with a pink wall. In the left one the red lumen fills the inside. In the right one a thick yellow layer of fatty material fills most of the inside, leaving a small red lumen off to one side.",
+  "description": [
+   "Healthy: the lumen is wide.",
+   "Coronary heart disease: fatty material fills much of the inside.",
+   "The narrow lumen lets much less blood through."
+  ],
+  "course": "biology",
+  "lesson": "Coronary heart disease",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Coronary heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"arterySection\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lumen is less than half as wide in coronary heart disease",
+    "ok": true,
+    "detail": "narrower"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-risk-organs": {
+  "title": "Where lifestyle risk factors act",
+  "caption": "Lifestyle risk factors harm particular organs: smoking causes lung disease and lung cancer; diet, smoking and too little exercise affect the heart and blood vessels; alcohol damages the liver and affects the brain; and obesity is a risk factor for Type 2 diabetes, in which cells stop responding to insulin from the pancreas.",
+  "alt": "An outline of a person from the front, with the brain in the head, two lungs in the chest, the heart between them, the liver below the lungs and the pancreas beside it. Each organ is labelled with the risk factor that affects it.",
+  "description": [
+   "Brain: alcohol.",
+   "Lungs: smoking.",
+   "Heart: diet, smoking, lack of exercise.",
+   "Liver: alcohol.",
+   "Pancreas: obesity (Type 2 diabetes)."
+  ],
+  "course": "biology",
+  "lesson": "Risk factors and non-communicable diseases",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Risk factors and non-communicable diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"bodyRisks\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "alcohol affects the liver and brain",
+    "ok": true,
+    "detail": "alcoholLiverBrain"
+   },
+   {
+    "name": "smoking harms the lungs",
+    "ok": true,
+    "detail": "smokingLungs"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-sampling": {
+  "title": "A random sample from a population",
+  "caption": "Scientists can't test everyone, so they study a sample. Picking 10 people at random from a population of 100 gives everyone the same chance of being chosen, so the sample is spread across the whole population and is likely to represent it.",
+  "alt": "A grid of 100 small grey figures, 10 rows of 10. Ten figures scattered across different rows are coloured and circled: the random sample.",
+  "description": [
+   "Population: 100 people.",
+   "A random sample of 10, spread across the whole population."
+  ],
+  "course": "biology",
+  "lesson": "Health and disease",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Health and disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sample\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the sample is smaller than the population",
+    "ok": true,
+    "detail": "smaller"
+   },
+   {
+    "name": "the random sample comes from many different rows",
+    "ok": true,
+    "detail": "spread"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-secondary-tumours": {
+  "title": "How a cancer spreads to form secondary tumours",
+  "caption": "Cells break away from a malignant primary tumour, here in a lung, and are carried in the blood to other parts of the body, where they settle and grow into secondary tumours: here in the liver, the brain and a leg bone.",
+  "alt": "An outline of a person with a dark tumour in the right lung. Dashed red lines with arrows lead from it to the liver, the brain and the thigh, where smaller dark tumours have formed.",
+  "description": [
+   "Primary tumour: in a lung.",
+   "Cells carried in the blood.",
+   "Secondary tumours: liver, brain, bone."
+  ],
+  "course": "biology",
+  "lesson": "Cancer",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"secondaryTumours\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the secondary tumours are in other parts of the body",
+    "ok": true,
+    "detail": "spreadsAway"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-smoking-scatter": {
+  "title": "Smoking and lung cancer (example data)",
+  "caption": "Made-up example data for eight groups of people. The more cigarettes a group smokes each day, the more cases of lung cancer per 1000 people: the points slope upwards, a strong positive correlation (r = 0.998). The correlation alone doesn't prove causation; the known causal mechanism (carcinogens in smoke damaging DNA) does.",
+  "alt": "A scatter diagram of lung cancer cases per 1000 people against cigarettes smoked per day, from 0 to 40. Eight points rise steadily from 0.1 at 0 cigarettes to 3.0 at 40, close to a straight line of best fit.",
+  "description": [
+   "0 a day: 0.1 cases per 1000.",
+   "20 a day: 1.6.",
+   "40 a day: 3.0.",
+   "The points rise together: a positive correlation."
+  ],
+  "course": "biology",
+  "lesson": "Risk factors and non-communicable diseases",
+  "also": [],
+  "renderer": "scatter",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Risk factors and non-communicable diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the line is the least-squares line y = 0.082 + 0.074x",
+    "ok": true,
+    "detail": "from the data y = 0.0822 + 0.0741x"
+   },
+   {
+    "name": "r = 0.998",
+    "ok": true,
+    "detail": "r = 0.9977"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 640×380"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 380×340"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "bio-gcse-stent": {
+  "title": "Fitting a stent",
+  "caption": "A narrowed coronary artery is opened with a stent: a mesh tube on a deflated balloon is threaded to the narrowing, the balloon is inflated to open the stent and squash the fatty material against the wall, and the balloon is removed, leaving the stent to hold the artery open.",
+  "alt": "Three lengths of artery, one above the other. In the first, yellow fatty material bulges in from both walls, leaving a narrow gap. In the second, a wire carries a folded zigzag stent around a thin balloon into the gap. In the third, the zigzag stent lines the artery, the fatty material is pressed flat against the walls and a long red arrow passes through.",
+  "description": [
+   "1: fatty material narrows the artery.",
+   "2: a stent on a balloon is threaded in and the balloon inflated.",
+   "3: the stent stays, holding the artery open so blood flows freely."
+  ],
+  "course": "biology",
+  "lesson": "Coronary heart disease",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Coronary heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"stent\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the stent leaves the artery more than twice as wide open",
+    "ok": true,
+    "detail": "opensArtery"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-tumour-growth": {
+  "title": "From a changed cell to a tumour",
+  "caption": "Normal cells divide only when new cells are needed. A change in a cell's genes can stop it controlling its division: it and its daughter cells keep dividing, piling up into a tumour, a mass of abnormal cells.",
+  "alt": "Three drawings with arrows between them. A neat block of twelve square cells; one cell with a red cross on its nucleus; and a dome-shaped pile of many round abnormal cells rising out of a row of normal cells.",
+  "description": [
+   "Normal cells divide only when needed.",
+   "A cell's genes change.",
+   "Uncontrolled growth and division forms a tumour."
+  ],
+  "course": "biology",
+  "lesson": "Cancer",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"tumourGrowth\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the tumour has more cells than the normal block",
+    "ok": true,
+    "detail": "moreCells"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
  }
 }

@@ -35,34 +35,27 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-385 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **77 strong** (a lesson that very likely teaches it), **217 moderate** (a related lesson, which may teach all or part of it) and **91 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+363 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **74 strong** (a lesson that very likely teaches it), **205 moderate** (a related lesson, which may teach all or part of it) and **84 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
 | Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|
 | 4.1 Cell biology | 63 | 61 | 0 | 1 | 1 |
-| 4.2 Organisation | 65 | 29 | 8 | 20 | 8 |
+| 4.2 Organisation | 65 | 51 | 5 | 8 | 1 |
 | 4.3 Infection and response | 48 | 0 | 9 | 24 | 15 |
 | 4.4 Bioenergetics | 27 | 0 | 4 | 15 | 8 |
 | 4.5 Homeostasis and response | 81 | 0 | 17 | 42 | 22 |
 | 4.6 Inheritance, variation and evolution | 110 | 0 | 25 | 70 | 15 |
 | 4.7 Ecology | 81 | 0 | 14 | 45 | 22 |
 
-### Likely gaps (91)
+### Likely gaps (84)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
 | 4.1.1.6.RP2 | Culturing microorganisms | practical; bio only | 18 | u09-04 Bacterial growth |
-| 4.2.2.4.b | Coronary heart disease: a non-communicable disease | content | 26 | u07-11 Cardiovascular system |
-| 4.2.2.4.d | Coronary heart disease: a non-communicable disease | content | 26 | u10-25 Transplant immunology |
-| 4.2.2.5.b | Health issues | content | 26 | u10-04 Physical barriers |
-| 4.2.2.5.c | Health issues | content | 26 | u09-17 Pathogenic microorganisms |
-| 4.2.2.5.d | Health issues | content | 26 | u09-17 Pathogenic microorganisms |
-| 4.2.2.6.a | The effect of lifestyle on some non-communicable diseases | skill | 27 | u09-15 Microbiomes |
-| 4.2.2.6.e | The effect of lifestyle on some non-communicable diseases | content | 27 | u10-23 Autoimmunity |
 | 4.2.3.2.k | Plant organ system | content | 29 | u08-08 Phloem |
 | 4.3.1.2.a | Viral diseases | content | 31 | u09-08 Viral structure |
 | 4.3.1.2.c | Viral diseases | content | 31 | u09-17 Pathogenic microorganisms |
@@ -147,16 +140,16 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (84)
+### Lessons proposed for several statements (79)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
-| u01-17 Graphs and data presentation | 14 | 5 | 4.2.2.5.e, 4.2.2.6.f, 4.2.2.6.g, 4.2.2.6.h, 4.2.3.2.d, 4.5.2.1.e, 4.5.3.3.j, 4.6.3.5.e, 4.7.1.1.g, 4.7.1.2.a, 4.7.1.2.c, 4.7.1.3.a, 4.7.1.3.c, 4.7.2.1.g |
 | u06-01 Origins of evolutionary thought | 14 | 4 | 4.6.2.2.a, 4.6.2.2.b, 4.6.2.2.c, 4.6.3.1.a, 4.6.3.1.b, 4.6.3.1.c, 4.6.3.1.d, 4.6.3.2.a, 4.6.3.2.b, 4.6.3.2.c, 4.6.3.2.d, 4.6.3.2.e, 4.6.3.3.f, 4.6.3.4.b |
 | u07-31 Reproductive system | 13 | 4 | 4.5.3.4.a, 4.5.3.4.b, 4.5.3.4.c, 4.5.3.4.d, 4.5.3.4.e, 4.5.3.4.f, 4.5.3.4.g, 4.5.3.5.a, 4.5.3.5.b, 4.5.3.6.a, 4.5.3.6.b, 4.5.3.6.c, 4.6.1.2.b |
 | u09-17 Pathogenic microorganisms | 12 | 2 | 4.3.1.1.a, 4.3.1.1.b, 4.3.1.1.c, 4.3.1.1.d, 4.3.1.1.e, 4.3.1.1.f, 4.3.1.8.a, 4.3.1.8.b, 4.3.1.8.c, 4.3.1.8.d, 4.3.1.8.e, 4.3.3.1.c |
+| u01-17 Graphs and data presentation | 10 | 5 | 4.2.3.2.d, 4.5.2.1.e, 4.5.3.3.j, 4.6.3.5.e, 4.7.1.1.g, 4.7.1.2.a, 4.7.1.2.c, 4.7.1.3.a, 4.7.1.3.c, 4.7.2.1.g |
 | u07-07 Central nervous system | 10 | 2 | 4.5.1.d, 4.5.1.e, 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.2.a, 4.5.2.2.b, 4.5.2.2.c, 4.5.3.7.a |
 | u08-12 Photosynthesis | 9 | 2 | 4.4.1.1.a, 4.4.1.1.b, 4.4.1.2.a, 4.4.1.2.c, 4.4.1.2.d, 4.4.1.2.e, 4.4.1.2.f, 4.4.1.2.RP6, 4.7.4.3.b |
 | u08-34 Plant biotechnology | 9 | 0 | 4.6.2.4.b, 4.6.2.4.d, 4.6.2.4.f, 4.6.2.4.g, 4.6.2.4.h, 4.6.2.4.i, 4.7.5.4.a, 4.7.5.4.b, 4.7.5.4.d |
@@ -166,7 +159,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u02-11 Chloroplasts | 7 | 3 | 4.4.1.1.a, 4.4.1.1.b, 4.4.1.2.a, 4.4.2.1.b, 4.4.2.1.c, 4.4.2.1.f, 4.7.4.3.b |
 | u04-23 Monohybrid crosses | 7 | 3 | 4.6.1.6.a, 4.6.1.6.c, 4.6.1.6.g, 4.6.1.6.h, 4.6.1.6.i, 4.6.1.6.j, 4.6.1.8.d |
 | u06-23 Evolution of resistance | 7 | 2 | 4.6.3.4.a, 4.6.3.4.b, 4.6.3.4.c, 4.6.3.7.a, 4.6.3.7.b, 4.6.3.7.c, 4.6.3.7.e |
-| u07-11 Cardiovascular system | 7 | 0 | 4.2.2.4.a, 4.2.2.6.b, 4.2.2.6.c, 4.2.2.6.d, 4.2.2.6.f, 4.2.2.6.h, 4.3.1.6.b |
 | u07-23 Liver and pancreas | 7 | 0 | 4.5.3.2.a, 4.5.3.2.b, 4.5.3.2.d, 4.5.3.2.e, 4.5.3.2.f, 4.5.3.2.g, 4.5.3.2.h |
 | u07-25 Kidney function | 7 | 3 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.i, 4.5.3.3.k, 4.5.3.3.l |
 | u08-06 Plant vascular tissue | 7 | 2 | 4.2.3.1.a, 4.2.3.1.b, 4.2.3.2.a, 4.2.3.2.e, 4.2.3.2.g, 4.2.3.2.h, 4.2.3.2.j |
@@ -207,7 +199,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u12-21 Biopharmaceuticals | 3 | 2 | 4.3.2.1.a, 4.3.2.2.a, 4.3.2.2.c |
 | u01-02 Characteristics of living organisms | 2 | 0 | 4.6.1.6.f, 4.7.1.1.d |
 | u01-06 The three domains of life | 2 | 0 | 4.6.4.a, 4.6.4.f |
-| u01-16 Scientific notation | 2 | 0 | 4.2.2.5.f, 4.2.2.6.f |
 | u01-19 Sampling methods | 2 | 0 | 4.7.2.1.RP9, 4.7.5.1.b |
 | u02-10 Mitochondria | 2 | 1 | 4.4.2.1.c, 4.4.2.2.a |
 | u02-12 Ribosomes | 2 | 1 | 4.6.1.5.c, 4.6.1.5.i |
@@ -217,13 +208,10 @@ A lesson proposed for many statements is either central to the specification or 
 | u04-02 DNA structure | 2 | 0 | 4.6.1.4.a, 4.6.1.4.b |
 | u04-06 Genes and alleles | 2 | 1 | 4.6.1.6.a, 4.6.1.6.e |
 | u05-05 Comparison of mitosis and meiosis | 2 | 2 | 4.6.1.1.a, 4.6.1.2.b |
-| u05-12 Cancer biology | 2 | 1 | 4.2.2.7.a, 4.2.2.7.d |
-| u05-13 Tumour development | 2 | 1 | 4.2.2.7.b, 4.2.2.7.c |
 | u06-03 Natural selection | 2 | 0 | 4.6.2.2.c, 4.6.3.4.b |
 | u06-12 Speciation | 2 | 0 | 4.6.2.2.d, 4.6.3.2.e |
 | u06-19 Fossil evidence | 2 | 0 | 4.6.3.5.a, 4.6.3.5.d |
 | u07-02 Homeostasis | 2 | 1 | 4.5.3.7.d, 4.7.3.6.a |
-| u07-12 Heart anatomy | 2 | 0 | 4.2.2.4.c, 4.4.2.2.b |
 | u08-03 Roots and root systems | 2 | 2 | 4.2.3.2.a, 4.2.3.2.g |
 | u08-08 Phloem | 2 | 0 | 4.2.3.2.f, 4.2.3.2.j |
 | u08-19 Plant hormones | 2 | 2 | 4.5.4.2.a, 4.5.4.2.b |
@@ -238,7 +226,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 
-251 of 410 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+255 of 414 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -336,28 +324,28 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.2.2.3.a | Blood | content | 25 | Provisionally mapped — awaiting verification | strong | u15-19 |
 | 4.2.2.3.b | Blood | skill | 25 | Provisionally mapped — awaiting verification | strong | u15-19 |
 | 4.2.2.3.c | Blood | skill | 25 | Provisionally mapped — awaiting verification | moderate | u15-19 |
-| 4.2.2.4.a | Coronary heart disease: a non-communicable disease | skill | 26 | Awaiting verification | moderate | u07-11 |
-| 4.2.2.4.b | Coronary heart disease: a non-communicable disease | content | 26 | Awaiting verification | likely gap | none (nearest u07-11) |
-| 4.2.2.4.c | Coronary heart disease: a non-communicable disease | content | 26 | Awaiting verification | moderate | u07-12 |
-| 4.2.2.4.d | Coronary heart disease: a non-communicable disease | content | 26 | Awaiting verification | likely gap | none (nearest u10-25) |
-| 4.2.2.5.a | Health issues | skill | 26 | Awaiting verification | strong | u09-16 |
-| 4.2.2.5.b | Health issues | content | 26 | Awaiting verification | likely gap | none (nearest u10-04) |
-| 4.2.2.5.c | Health issues | content | 26 | Awaiting verification | likely gap | none (nearest u09-17) |
-| 4.2.2.5.d | Health issues | content | 26 | Awaiting verification | likely gap | none (nearest u09-17) |
-| 4.2.2.5.e | Health issues | skill | 26 | Awaiting verification | moderate | u01-17 |
-| 4.2.2.5.f | Health issues | skill | 26 | Awaiting verification | moderate | u01-16 |
-| 4.2.2.6.a | The effect of lifestyle on some non-communicable diseases | skill | 27 | Awaiting verification | likely gap | none (nearest u09-15) |
-| 4.2.2.6.b | The effect of lifestyle on some non-communicable diseases | content | 27 | Awaiting verification | moderate | u07-11 |
-| 4.2.2.6.c | The effect of lifestyle on some non-communicable diseases | content | 27 | Awaiting verification | moderate | u07-11 |
-| 4.2.2.6.d | The effect of lifestyle on some non-communicable diseases | content | 27 | Awaiting verification | moderate | u07-11 |
-| 4.2.2.6.e | The effect of lifestyle on some non-communicable diseases | content | 27 | Awaiting verification | likely gap | none (nearest u10-23) |
-| 4.2.2.6.f | The effect of lifestyle on some non-communicable diseases | skill | 27 | Awaiting verification | moderate | u01-17, u07-11, u01-16 |
-| 4.2.2.6.g | The effect of lifestyle on some non-communicable diseases | skill | 27 | Awaiting verification | moderate | u01-17 |
-| 4.2.2.6.h | The effect of lifestyle on some non-communicable diseases | skill | 27 | Awaiting verification | moderate | u07-11, u01-17 |
-| 4.2.2.7.a | Cancer | skill | 28 | Awaiting verification | strong | u05-12 |
-| 4.2.2.7.b | Cancer | content | 28 | Awaiting verification | moderate | u05-13 |
-| 4.2.2.7.c | Cancer | content | 28 | Awaiting verification | strong | u05-13 |
-| 4.2.2.7.d | Cancer | content | 28 | Awaiting verification | moderate | u05-12 |
+| 4.2.2.4.a | Coronary heart disease: a non-communicable disease | skill | 26 | Provisionally mapped — awaiting verification | moderate | u15-20 |
+| 4.2.2.4.b | Coronary heart disease: a non-communicable disease | content | 26 | Provisionally mapped — awaiting verification | none | u15-20 |
+| 4.2.2.4.c | Coronary heart disease: a non-communicable disease | content | 26 | Provisionally mapped — awaiting verification | moderate | u15-20 |
+| 4.2.2.4.d | Coronary heart disease: a non-communicable disease | content | 26 | Provisionally mapped — awaiting verification | none | u15-20 |
+| 4.2.2.5.a | Health issues | skill | 26 | Provisionally mapped — awaiting verification | strong | u15-21 |
+| 4.2.2.5.b | Health issues | content | 26 | Provisionally mapped — awaiting verification | none | u15-21 |
+| 4.2.2.5.c | Health issues | content | 26 | Provisionally mapped — awaiting verification | none | u15-21 |
+| 4.2.2.5.d | Health issues | content | 26 | Provisionally mapped — awaiting verification | none | u15-21 |
+| 4.2.2.5.e | Health issues | skill | 26 | Provisionally mapped — awaiting verification | moderate | u15-21 |
+| 4.2.2.5.f | Health issues | skill | 26 | Provisionally mapped — awaiting verification | moderate | u15-21 |
+| 4.2.2.6.a | The effect of lifestyle on some non-communicable diseases | skill | 27 | Provisionally mapped — awaiting verification | none | u15-22 |
+| 4.2.2.6.b | The effect of lifestyle on some non-communicable diseases | content | 27 | Provisionally mapped — awaiting verification | moderate | u15-22 |
+| 4.2.2.6.c | The effect of lifestyle on some non-communicable diseases | content | 27 | Provisionally mapped — awaiting verification | moderate | u15-22 |
+| 4.2.2.6.d | The effect of lifestyle on some non-communicable diseases | content | 27 | Provisionally mapped — awaiting verification | moderate | u15-22 |
+| 4.2.2.6.e | The effect of lifestyle on some non-communicable diseases | content | 27 | Provisionally mapped — awaiting verification | none | u15-22 |
+| 4.2.2.6.f | The effect of lifestyle on some non-communicable diseases | skill | 27 | Provisionally mapped — awaiting verification | moderate | u15-22 |
+| 4.2.2.6.g | The effect of lifestyle on some non-communicable diseases | skill | 27 | Provisionally mapped — awaiting verification | moderate | u15-22 |
+| 4.2.2.6.h | The effect of lifestyle on some non-communicable diseases | skill | 27 | Provisionally mapped — awaiting verification | moderate | u15-22 |
+| 4.2.2.7.a | Cancer | skill | 28 | Provisionally mapped — awaiting verification | strong | u15-23 |
+| 4.2.2.7.b | Cancer | content | 28 | Provisionally mapped — awaiting verification | moderate | u15-23 |
+| 4.2.2.7.c | Cancer | content | 28 | Provisionally mapped — awaiting verification | strong | u15-23 |
+| 4.2.2.7.d | Cancer | content | 28 | Provisionally mapped — awaiting verification | moderate | u15-23 |
 | 4.2.3.1.a | Plant tissues | skill | 28 | Awaiting verification | moderate | u08-01, u08-02, u08-06 |
 | 4.2.3.1.b | Plant tissues | content | 28 | Awaiting verification | moderate | u08-06 |
 | 4.2.3.1.c | Plant tissues | content | 28 | Awaiting verification | strong | u08-05 |

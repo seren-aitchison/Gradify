@@ -2486,6 +2486,26 @@
      "id": "u15-19",
      "title": "Blood",
      "module": "Organisation"
+    },
+    {
+     "id": "u15-20",
+     "title": "Coronary heart disease",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-21",
+     "title": "Health and disease",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-22",
+     "title": "Risk factors and non-communicable diseases",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-23",
+     "title": "Cancer",
+     "module": "Organisation"
     }
    ]
   }

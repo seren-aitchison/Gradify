@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -24,7 +24,11 @@ export const PUBLISHED = {
   "u15-16": "Food tests",
   "u15-17": "The heart and lungs",
   "u15-18": "Blood vessels",
-  "u15-19": "Blood"
+  "u15-19": "Blood",
+  "u15-20": "Coronary heart disease",
+  "u15-21": "Health and disease",
+  "u15-22": "Risk factors and non-communicable diseases",
+  "u15-23": "Cancer"
  },
  "lessons": {
   "u15-01": {
@@ -285,6 +289,64 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.2.2.3.a",
     "aqa-gcse-biology:4.2.2.3.b",
     "aqa-gcse-biology:4.2.2.3.c"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-20": {
+   "topic": "biology/coronary-heart-disease",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "af5924c0f3bed886",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.4.b",
+    "aqa-gcse-biology:4.2.2.4.c",
+    "aqa-gcse-biology:4.2.2.4.d",
+    "aqa-gcse-biology:4.2.2.4.a"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-21": {
+   "topic": "biology/health-and-disease",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "d465df6d27d79630",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.5.b",
+    "aqa-gcse-biology:4.2.2.5.c",
+    "aqa-gcse-biology:4.2.2.5.d",
+    "aqa-gcse-biology:4.2.2.5.a",
+    "aqa-gcse-biology:4.2.2.5.e",
+    "aqa-gcse-biology:4.2.2.5.f"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-22": {
+   "topic": "biology/risk-factors-and-non-communicable-diseases",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "0b87638afb423b18",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.6.b",
+    "aqa-gcse-biology:4.2.2.6.c",
+    "aqa-gcse-biology:4.2.2.6.d",
+    "aqa-gcse-biology:4.2.2.6.e",
+    "aqa-gcse-biology:4.2.2.6.a",
+    "aqa-gcse-biology:4.2.2.6.f",
+    "aqa-gcse-biology:4.2.2.6.g",
+    "aqa-gcse-biology:4.2.2.6.h"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-23": {
+   "topic": "biology/cancer",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "9175eabd56c572e5",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.7.a",
+    "aqa-gcse-biology:4.2.2.7.b",
+    "aqa-gcse-biology:4.2.2.7.c",
+    "aqa-gcse-biology:4.2.2.7.d"
    ],
    "publishedOn": "2026-12-06"
   }

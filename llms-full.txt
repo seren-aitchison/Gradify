@@ -2023,7 +2023,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Improper fraction: A fraction whose numerator is greater than or equal to its denominator, such as 7/4 = 1¾ (https://getgradify.com/terms/improper-fraction/)
 - Impulse: The integral of force over time, equal to the change in momentum (https://getgradify.com/terms/impulse/)
 - In-group: A group a person identifies with (https://getgradify.com/terms/in-group/)
-- Incidence: The number of new cases arising in a population at risk over a period (https://getgradify.com/terms/incidence/)
+- Incidence: The number of new cases of a disease in a population over a period of time (https://getgradify.com/terms/incidence/)
 - Incorporation: Registering a company so that it becomes a separate legal person (https://getgradify.com/terms/incorporation/)
 - Independent prescriber: A practitioner responsible for assessment and prescribing decisions (https://getgradify.com/terms/independent-prescriber/)
 - Independent variable: The variable deliberately changed by the experimenter (https://getgradify.com/terms/independent-variable/)

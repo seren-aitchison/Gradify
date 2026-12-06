@@ -1576,4 +1576,327 @@ SUM: Red blood cells are biconcave with no nucleus and full of haemoglobin.
 SUM: White blood cells have a nucleus; some engulf pathogens, others make antibodies.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.3 "Blood" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 40.2 "Components of the Blood": plasma and its dissolved contents; red and white cells and platelets; platelets clot; red cells biconcave with no nucleus, packed with haemoglobin; white cells in the immune response, phagocytic macrophages and lymphocytes | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-2-components-of-the-blood
+
+## Coronary heart disease
+TIER: AI-checked
+S: The heart pumps blood to every other organ, but its own muscle needs a blood supply too. This lesson explains how coronary heart disease starves the heart muscle of oxygen, what can go wrong with heart valves, and how doctors treat these problems with drugs, mechanical devices and transplants, weighing up the advantages and disadvantages of each.
+LV: GCSE · Foundation and Higher
+O: Describe coronary heart disease and how stents and statins are used to treat it
+O: Describe the consequences of faulty heart valves and how they can be replaced
+O: Describe the treatments for heart failure, and evaluate treatments for cardiovascular diseases
+REQ: aqa-gcse-biology:4.2.2.4.b @1
+REQ: aqa-gcse-biology:4.2.2.4.c @2
+REQ: aqa-gcse-biology:4.2.2.4.d @3
+REQ: aqa-gcse-biology:4.2.2.4.a @1,2,3
+PRE: The heart and lungs
+H: Coronary heart disease @1
+HOOK: The heart pumps about 70 times a minute for your whole life. What would happen to that muscle if its own blood supply were partly blocked?
+P: **Cardiovascular diseases** are diseases of the heart and blood vessels. They are non-communicable: you can't catch them from someone else.
+P: The **heart muscle** is working all the time, so it needs a constant supply of oxygen and glucose for respiration. These are brought by the **coronary arteries**, which branch off the base of the **aorta** and spread over the surface of the heart.
+P: In **coronary heart disease** (CHD), **fatty material** slowly collects in the walls of the coronary arteries. This makes them narrower, so less blood can flow through them, and the heart muscle beyond the narrowing gets a **lack of oxygen**. This can cause chest pain, and if an artery is blocked completely, a heart attack.
+D: bio-gcse-coronary-arteries
+P: Inside a healthy coronary artery the **lumen**, the space the blood flows through, is wide. In CHD the fatty material, built up under the lining of the **artery wall**, leaves a much narrower lumen.
+D: bio-gcse-narrowed-artery
+!: "Coronary arteries carry blood through the inside of the heart's chambers." They carry blood over the outside of the heart, to supply the heart muscle itself; the blood inside the chambers doesn't supply the muscle.
+M1@1: What builds up inside the coronary arteries in coronary heart disease? | Fatty material | Red blood cells | Glucose | Heart muscle | Layers of fatty material build up in the artery walls, narrowing the arteries and reducing blood flow to the heart muscle.
+K: In **coronary heart disease**, **fatty material** builds up in the **coronary arteries**, narrowing them. Less blood reaches the **heart muscle**, so it gets too little **oxygen**.
+H: Stents and statins @1
+P: A **stent** is a small mesh tube that keeps a narrowed coronary artery open. It is put in on a deflated **balloon**, threaded through a blood vessel (often from the wrist or groin) to the narrowed artery. The balloon is inflated, which opens the stent and squashes the fatty material against the artery wall; then the balloon is removed, and the stent is left behind to hold the artery open, so blood flows freely again.
+D: bio-gcse-stent
+P: **Statins** are drugs that lower the level of **cholesterol** in the blood. Cholesterol is a fatty substance, and a high blood cholesterol level speeds up the build-up of fatty material in the arteries. By lowering it, statins **slow down** the rate at which fatty material is deposited.
+P: Doctors weigh up the **advantages** and **disadvantages** of each treatment:
+- **Stents:** work straight away and widen the artery, and the patient usually recovers quickly, with no major surgery. But there is a small risk of complications during the procedure, such as bleeding or a heart attack, and the artery can narrow again, or a blood clot can form at the stent.
+- **Statins:** taken as tablets, they reduce the risk of a heart attack or stroke, and may slightly raise levels of "good" cholesterol. But they have to be taken **every day for life**, they take time to work, and some people get side effects such as muscle aches. They slow the disease; they don't remove fatty material that is already there.
+!: "Statins clear the blocked arteries." Statins lower blood cholesterol, which slows down further build-up. They don't remove the fatty material already in the arteries.
+M2@1: How does a statin help someone at risk of coronary heart disease? | It lowers blood cholesterol, slowing fatty build-up | It widens the coronary artery straight away | It removes the fatty material already present | It makes the heart muscle need less oxygen | Statins reduce blood cholesterol, which slows the rate at which fatty material is deposited in the arteries.
+M3@1: Which is a disadvantage of statins compared with a stent? | They must be taken every day for life | They need major open heart surgery | They can only be used in an emergency | They make the artery narrower | Statins are tablets taken long term, and they take time to work; a stent works straight away after one procedure.
+K: A **stent** is a mesh tube that holds a narrowed artery open. **Statins** lower blood **cholesterol**, slowing the build-up of fatty material.
+H: Faulty heart valves @2
+P: The heart's valves make sure blood flows only one way through the heart. In some people a valve becomes faulty:
+- A **stiff valve** doesn't open fully, so less blood gets through and the heart has to pump harder.
+- A **leaky valve** doesn't close properly, so some blood flows backwards.
+P: Either way, blood is not pumped round the body efficiently. The person may feel tired and out of breath, especially when exercising, because their tissues get less oxygen, and in time the extra strain can weaken the heart. A **healthy valve** opens fully and closes tightly.
+D: bio-gcse-faulty-valves
+P: A badly faulty valve can be replaced with:
+- a **mechanical valve**, made from metal and carbon, which lasts a long time, but the patient needs to take drugs to stop blood clotting for the rest of their life;
+- a **biological valve**, taken from an animal (such as a pig or cow) or a human donor, which doesn't need lifelong anti-clotting drugs, but wears out and may need replacing after some years.
+P: Valve replacement is a major operation, often open heart surgery, with a long recovery time and risks such as infection.
+!: "A faulty valve makes blood flow the wrong way round the body." A leaky valve lets some blood leak back the way it came; most blood still flows the right way, but the heart has to work harder to pump enough.
+SA1@2: Explain why a person with a leaky heart valve might get tired easily. | Some blood leaks backwards through the valve, so less blood is pumped round the body with each beat. The tissues get less oxygen for respiration, so the person tires easily. | Blood leaks backwards ; Less blood is pumped round the body ; Tissues get less oxygen for respiration
+M2@2: Which is an advantage of a mechanical heart valve over a biological valve? | It lasts much longer | It needs no drugs afterwards | It needs no operation | It can never let blood clot | Mechanical valves last a long time, but patients need anti-clotting drugs for life. Biological valves avoid those drugs but wear out sooner.
+K: A **stiff valve** doesn't open fully; a **leaky valve** lets blood flow backwards. Faulty valves can be replaced with **mechanical** or **biological** valves.
+H: Heart failure: transplants and artificial hearts @3
+P: In **heart failure** the heart can no longer pump enough blood round the body. If other treatments haven't helped, the patient may be given a **heart transplant**: a healthy heart from a donor who has died. Where the lungs are also damaged, a **heart and lungs** can be transplanted together.
+P: An **artificial heart** is a mechanical pump. It is used only occasionally:
+- to keep a patient alive while they **wait for a donor heart**;
+- to let the patient's own heart **rest**, as an aid to recovery.
+P: Comparing the treatments for cardiovascular diseases:
+- **Drugs** (like statins): no surgery needed, but they must be taken long term and can have side effects.
+- **Mechanical devices** (stents, mechanical valves, artificial hearts): can work straight away, but fitting them carries surgical risks, and some need lifelong drugs to stop blood clots.
+- **Transplants:** can give a long-term cure, but there aren't enough donors, it's major surgery, and the patient must take drugs to stop their immune system rejecting the new organ for the rest of their life.
+!: "An artificial heart is a permanent replacement for a heart." Artificial hearts are used occasionally and usually only for a while: to keep a patient alive until a donor heart is found, or to rest their own heart.
+M3@3: Why must a patient who has had a heart transplant take drugs for the rest of their life? | To stop their immune system rejecting the heart | To stop the new heart beating too quickly | To dissolve fatty material in the new arteries | To help the donor heart grow larger | The immune system recognises the donor heart as foreign and could attack it, so drugs are taken to suppress this rejection.
+MS2@3: Which are uses of an artificial heart? | Keeping a patient alive while they wait for a transplant ; Letting the patient's own heart rest, to help it recover | Lowering the patient's blood cholesterol ; Widening narrowed coronary arteries ; Replacing a faulty valve inside the heart | An artificial heart is a pump used occasionally to keep someone alive until a donor heart is available, or to rest their own heart so it can recover.
+K: For **heart failure**, doctors can transplant a **donor heart**, or a heart together with lungs. **Artificial hearts** keep patients alive while they wait for a transplant, or let the heart rest.
+EXAM3#biology-u15-20-e1@1: Explain how coronary heart disease can damage the heart muscle. | 3 | Fatty material builds up in the coronary arteries. This narrows them and reduces blood flow to the heart muscle. So the heart muscle gets too little oxygen for respiration, and can be damaged. | Fatty material builds up in the coronary arteries ; → This narrows them and reduces blood flow ; → So the heart muscle gets too little oxygen | Saying the blood inside the heart chambers is blocked ; Saying the heart muscle gets too much oxygen ; Not saying which arteries are narrowed |  | Follow the chain: fatty build-up, narrower coronary arteries, less blood flow, less oxygen for the muscle.
+EXAM4#biology-u15-20-e2@3: Evaluate the use of stents and statins to treat coronary heart disease. | 4 | A stent widens the artery straight away and recovery is quick, but fitting it carries a small risk of complications and the artery may narrow again. Statins lower blood cholesterol and slow the build-up of fatty material, with no surgery, but they must be taken every day for life and can cause side effects. A stent is better for an artery that is already badly narrowed, while statins help to prevent further build-up, so the two are often used together. | Stent: works straight away, quick recovery ; Stent: risk of complications, or the artery may narrow again ; Statins: slow fatty build-up with no surgery, but must be taken long term and have side effects ; A judgement: e.g. a stent for a badly narrowed artery, statins to prevent further build-up | Saying statins remove fatty material ; Giving only advantages ; Not reaching a judgement |  | Give an advantage and a disadvantage of each, then a reasoned conclusion.
+EV: established | In coronary heart disease the coronary arteries are narrowed by fatty deposits (atheroma), reducing the heart's blood supply; a stent is a short wire mesh tube left in a coronary artery after a balloon has stretched it open.
+EV: established | Statins lower blood cholesterol by reducing the amount the body makes, and are usually taken long term.
+EV: established | Faulty heart valves can be replaced with mechanical valves or valves made from human or animal tissue; severe heart failure may be treated with a heart transplant or a pumping device.
+T: Coronary arteries | Arteries that supply the heart muscle with oxygenated blood
+T: Coronary heart disease | A disease in which fatty material narrows the coronary arteries, reducing blood flow to the heart muscle
+T: Stent | A mesh tube placed in an artery to hold it open
+T: Statin | A drug that lowers blood cholesterol and slows the build-up of fatty material
+T: Heart failure | When the heart can no longer pump enough blood round the body
+Q: What do the coronary arteries do? | They supply the heart muscle with oxygenated blood.
+Q: What happens in coronary heart disease? | Fatty material narrows the coronary arteries, so the heart muscle gets less blood and oxygen.
+Q: What does a stent do? | Holds a narrowed artery open so blood can flow.
+Q: How do statins help? | They lower blood cholesterol, slowing the build-up of fatty material.
+Q: What are two faults a heart valve can have? | It can be stiff and not open fully, or leak and let blood flow backwards.
+Q: When is an artificial heart used? | To keep a patient alive while they wait for a transplant, or to let their heart rest.
+SUM: In coronary heart disease, fatty material narrows the coronary arteries and the heart muscle gets too little oxygen.
+SUM: Stents hold arteries open; statins lower cholesterol and slow the build-up.
+SUM: Faulty valves can be replaced by mechanical or biological valves.
+SUM: Heart failure can be treated by a transplant; artificial hearts are used while waiting, or to rest the heart.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.4 "Coronary heart disease: a non-communicable disease" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: NHS, "Coronary heart disease": a build-up of fatty deposits (atheroma) in the coronary arteries blocks or interrupts the heart's blood supply; risk raised by smoking, alcohol, high cholesterol, high blood pressure and diabetes | guidance | 2026-12-06 | https://www.nhs.uk/conditions/coronary-heart-disease/
+SRC: NHS, "Coronary angioplasty and stent insertion": a balloon stretches open a narrowed coronary artery and a short wire mesh tube, the stent, is left in place permanently | guidance | 2026-12-06 | https://www.nhs.uk/conditions/coronary-angioplasty/
+SRC: NHS, "Statins": medicines that lower cholesterol by reducing the amount the body makes, usually taken long term, to reduce the risk of heart attack and stroke | guidance | 2026-12-06 | https://www.nhs.uk/conditions/statins/
+SRC: NHS, "What is a heart valve replacement?": a damaged valve is replaced with a mechanical valve of carbon and metal or one made from human or animal tissue; narrow and leaky valves | guidance | 2026-12-06 | https://www.nhs.uk/tests-and-treatments/heart-valve-replacement/what-it-is/
+SRC: NHS, "Heart failure": the heart cannot pump blood properly; severe cases may be offered a pumping device or a heart transplant | guidance | 2026-12-06 | https://www.nhs.uk/conditions/heart-failure/
+
+## Health and disease
+TIER: AI-checked
+S: Being healthy is more than not being ill. This lesson defines health, shows how communicable and non-communicable diseases, diet, stress and life situations affect it, explains how different diseases can interact, and shows how scientists use samples, frequency tables and charts to study how common a disease is.
+LV: GCSE · Foundation and Higher
+O: Describe what health is, and the factors that affect physical and mental health
+O: Describe how different types of disease can interact
+O: Use samples, frequency tables, bar charts and scatter diagrams to interpret disease incidence data
+REQ: aqa-gcse-biology:4.2.2.5.b @1
+REQ: aqa-gcse-biology:4.2.2.5.c @1
+REQ: aqa-gcse-biology:4.2.2.5.d @2
+REQ: aqa-gcse-biology:4.2.2.5.a @1,2
+REQ: aqa-gcse-biology:4.2.2.5.e @3
+REQ: aqa-gcse-biology:4.2.2.5.f @3
+PRE: Coronary heart disease
+H: What is health? @1
+HOOK: Two people have no infections and no illness that a doctor could find. One is calm and happy; the other is anxious and can't sleep. Are they equally healthy?
+P: **Health** is a state of **physical** and **mental well-being**: being well in body and in mind, not just free from disease.
+P: **Disease** is a major cause of **ill health**. There are two types:
+- **Communicable diseases** are caused by **pathogens** (such as bacteria and viruses) and can spread from person to person, or from animals to people. Examples: measles, flu, tuberculosis.
+- **Non-communicable diseases** can't be passed on. Examples: coronary heart disease, most cancers, Type 2 diabetes.
+P: Other factors can strongly affect both physical and mental health:
+- **Diet:** too little food, or the wrong balance, can cause deficiency diseases or obesity.
+- **Stress:** long-term stress can affect sleep, raise blood pressure and harm mental health.
+- **Life situations:** where you live, your income, and access to clean water, healthcare and education all affect how likely you are to become ill and how well you recover.
+!: "If you don't have a disease, you are healthy." Health means physical and mental well-being. Stress, a poor diet or a difficult life situation can make someone unwell without any disease.
+M1@1: Which best describes health? | A state of physical and mental well-being | Simply not having any infectious disease | Being free from any pathogens in the body | Being able to run and play sports well | Health is physical and mental well-being, not just the absence of disease.
+MATCH1@1: Match each disease to its type. | Measles = Communicable ; Coronary heart disease = Non-communicable ; Flu = Communicable ; Type 2 diabetes = Non-communicable | Measles and flu are caused by viruses that spread between people. Coronary heart disease and Type 2 diabetes can't be caught.
+K: **Health** is **physical and mental well-being**. **Communicable** and **non-communicable diseases**, **diet**, **stress** and **life situations** all affect it.
+H: How diseases interact @2
+P: Different types of disease can **interact**: having one can make another more likely.
+- **Defects in the immune system** make a person more likely to suffer from **infectious diseases**. For example, people with HIV whose immune system has been damaged catch infections such as tuberculosis more easily.
+- **Viruses** living inside cells can trigger **cancers**. For example, the human papillomavirus (HPV) can cause cervical cancer.
+- When the immune system reacts to a **pathogen**, that **immune reaction** can later set off **allergies**, such as skin rashes and asthma.
+- Serious **physical ill health** can bring on **depression** and other mental illnesses, for example after a serious injury or a long illness.
+D: bio-gcse-disease-links
+!: "Communicable and non-communicable diseases have nothing to do with each other." They can interact: for example a virus (a communicable disease) can trigger cancer (non-communicable).
+M2@2: Why is a person with a defect in their immune system more likely to suffer from infectious diseases? | Their body is less able to destroy pathogens | Their blood cells carry less oxygen | They make too many white blood cells | Their pathogens cannot reproduce at all | With a damaged immune system, the body can't fight off pathogens as well, so infections are more likely.
+SA2@2: Give two examples of how different types of disease can interact. | A virus living in cells can trigger cancer, such as HPV causing cervical cancer. Serious physical illness can bring on depression. | A virus can trigger cancer ; Serious physical illness can bring on depression ; A defect in the immune system makes infections more likely ; An immune reaction to a pathogen can trigger allergies
+K: Diseases **interact**: immune defects make **infections** more likely, some **viruses** trigger **cancers**, immune reactions can trigger **allergies**, and severe physical illness can lead to **depression**.
+H: Studying disease: samples and data @3
+P: **Epidemiology** is the study of how often diseases happen and why. The **incidence** of a disease is the number of new cases in a population over a period of time, often given per 1000 or per 100000 people so that groups of different sizes can be compared.
+P: Scientists can't study everyone, so they study a **sample**: a smaller group from the **population**. The principles of **sampling** are the same for all scientific data, including **epidemiological** data. A good sample is:
+- **large enough**, so that chance differences between people even out;
+- chosen at **random**, so every person has an equal chance of being picked and the sample is likely to represent the whole population;
+- **representative**, for example including people of different ages and both sexes, if those things might matter.
+D: bio-gcse-sampling
+P: Data from a sample can be recorded in a **frequency table**, which shows how many times each value occurs, and shown as a **bar chart**. For data in ranges, such as age groups or heights, a **histogram** is used, with no gaps between the bars. To translate between forms, read each bar's height to get the numbers, or draw a bar for each number in the table.
+P: Example (made-up data): 50 students were asked how many colds they had last year. The frequency table has 0 colds: 8 students; 1 cold: 15; 2 colds: 14; 3 colds: 9; 4 colds: 4. The bar chart shows the same numbers.
+D: bio-gcse-colds-chart
+X: Calculate the mean number of colds per student.
+> Multiply each number of colds by its frequency: 0 × 8 = 0, 1 × 15 = 15, 2 × 14 = 28, 3 × 9 = 27, 4 × 4 = 16.
+> Add them up: 0 + 15 + 28 + 27 + 16 = 86 colds in total.
+> Divide by the number of students: 86 ÷ 50 = 1.72 colds per student.
+P: A **scatter diagram** plots two variables for each person or group, to see whether there is a **correlation**: whether one tends to rise (or fall) as the other rises. You'll use scatter diagrams for risk factors in the next lesson.
+!: "A sample of a few volunteers is fine." A small sample, or one where people choose themselves, may not represent the population: it should be large and chosen at random.
+NUM2@3: In a town of 20000 people, 150 new cases of a disease were recorded in a year. What is the incidence per 1000 people? | 7.5 | 0.01 | cases per 1000 | Incidence per 1000 = 150 ÷ 20000 × 1000 = 7.5 cases per 1000 people per year.
+M3@3: A study of a disease uses a sample of 20 people who volunteered at one gym. Why might the results be unreliable? | The sample is small and not random | The sample has too many different people | Scientists should never use samples | Gym members cannot catch any diseases | A small sample of volunteers from one place is unlikely to represent the whole population; a large random sample is better.
+NUM3@3: Using the cold data (0: 8, 1: 15, 2: 14, 3: 9, 4: 4), what percentage of the 50 students had 3 or more colds? | 26 | 0.1 | % | Students with 3 or more colds = 9 + 4 = 13. Percentage = 13 ÷ 50 × 100 = 26%.
+K: **Incidence** is the number of new cases in a population over time. Scientists study a large **random sample**, record it in a **frequency table**, and show it in a **bar chart**, **histogram** or **scatter diagram**.
+EXAM2#biology-u15-21-e1@1: Describe what is meant by health, and give two factors other than disease that can affect it. | 3 | Health is a state of physical and mental well-being. Other factors include diet, stress and life situations. | Health is physical and mental well-being ; Diet ; Stress ; Life situations (e.g. income, housing, access to healthcare) | Saying health just means having no disease ; Giving two diseases as the factors ; Describing only physical health |  | One mark for the definition, then one for each factor.
+EXAM3#biology-u15-21-e2@3: Explain how scientists should choose a sample to study how common a disease is in a country. | 3 | The sample should be large, so chance differences even out. It should be chosen at random, so everyone has the same chance of being picked. Then the sample is likely to represent the whole population, so the results can be applied to it. | A large sample ; Chosen at random ; → So it represents the whole population | Saying they should test only people who are ill ; Saying a small sample is enough ; Not explaining why randomness matters |  | Each feature of the sample should be linked to why it makes the results more trustworthy.
+EV: established | Health is defined as a state of physical, mental and social well-being, not merely the absence of disease (WHO); diet, stress and life situations affect health as well as disease.
+EV: established | Disease interactions: immune defects such as HIV raise the risk of infections; some viruses, such as HPV, can cause cancer; immune reactions can trigger allergies; serious physical illness raises the risk of depression.
+T: Health | A state of physical and mental well-being
+T: Communicable disease | A disease caused by a pathogen that can spread from person to person
+T: Non-communicable disease | A disease that can't be passed from one person to another
+T: Incidence | The number of new cases of a disease in a population over a period of time
+T: Sample | A smaller group studied to find out about a whole population
+T: Correlation | A link between two variables: as one changes, the other tends to change too
+Q: What is health? | A state of physical and mental well-being.
+Q: What causes communicable diseases? | Pathogens, such as bacteria and viruses.
+Q: How can a virus interact with a non-communicable disease? | Some viruses living in cells can trigger cancer.
+Q: What is the incidence of a disease? | The number of new cases in a population over a period of time.
+Q: What makes a good sample? | It is large and chosen at random, so it represents the population.
+Q: What chart is used for data in ranges? | A histogram.
+SUM: Health is physical and mental well-being; disease, diet, stress and life situations affect it.
+SUM: Diseases interact: immune defects, viruses, immune reactions and physical illness can lead to other diseases.
+SUM: Epidemiologists study large random samples and record incidence in frequency tables and charts.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.5 "Health issues" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: NHS, "Cancer": a condition in which cells in the body grow in an uncontrolled way | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cancer/
+
+## Risk factors and non-communicable diseases
+TIER: AI-checked
+S: Why do some people get heart disease or lung cancer and others don't? Scientists look for risk factors: things linked to a higher rate of a disease. This lesson explains how diet, smoking, alcohol and exercise affect the risk of non-communicable diseases, what those diseases cost, and how to read the data that links them.
+LV: GCSE · Foundation and Higher
+O: Describe what a risk factor is, and the difference between a correlation and a causal mechanism
+O: Explain how diet, exercise, smoking and alcohol affect the risk of non-communicable diseases, and their human and financial costs
+O: Interpret charts, tables and scatter diagrams about risk factors
+REQ: aqa-gcse-biology:4.2.2.6.b @1
+REQ: aqa-gcse-biology:4.2.2.6.c @1
+REQ: aqa-gcse-biology:4.2.2.6.d @1,2
+REQ: aqa-gcse-biology:4.2.2.6.e @1
+REQ: aqa-gcse-biology:4.2.2.6.a @2
+REQ: aqa-gcse-biology:4.2.2.6.f @3
+REQ: aqa-gcse-biology:4.2.2.6.g @3
+REQ: aqa-gcse-biology:4.2.2.6.h @3
+PRE: Health and disease
+H: Risk factors @1
+HOOK: Not every smoker gets lung cancer, and some people who have never smoked do. So how do scientists know that smoking causes it?
+P: A **risk factor** is something linked to a **higher rate** of a disease: people who have it are more likely to get the disease, though not certain to. Risk factors can be:
+- parts of a person's **lifestyle**, such as diet, smoking, drinking alcohol and how much exercise they take;
+- **substances** found in the **body**, or in the **environment** around the person, such as high blood cholesterol, or air pollution and ionising radiation.
+P: Finding a **correlation** (a link) between a risk factor and a disease doesn't prove one causes the other. For some risk factors scientists have also found a **causal mechanism**: they know *how* the factor causes the disease. For example, chemicals in tobacco smoke damage the DNA in lung cells. For others, a causal mechanism hasn't yet been proven.
+P: Most of these diseases have several causes, and it is the **interaction** of those factors that matters. Heart disease, for example, is more likely with a poor diet, smoking, too little exercise and a family history all together.
+!: "A risk factor means you will get the disease." It only raises the chance. Many people with a risk factor never get the disease, and some without it do.
+M1@1: What is a risk factor? | Something linked to an higher rate of a disease | Something that is certain to cause a disease | A pathogen that spreads a communicable disease | A treatment that reduces the rate of a disease | A risk factor is linked to a higher rate of a disease, but doesn't mean a person will definitely get it.
+K: A **risk factor** is linked to a **higher rate** of a disease. It may be part of a person's **lifestyle** or a **substance** in their body or surroundings. Some have a proven **causal mechanism**.
+H: Lifestyle and disease @2
+P: Proven effects of lifestyle risk factors include:
+- **Diet, smoking and exercise and cardiovascular disease:** a diet high in saturated fat raises blood cholesterol; smoking damages the artery walls and raises blood pressure; both speed up fatty build-up in the arteries. Regular exercise lowers blood pressure and cholesterol, reducing the risk.
+- **Obesity and Type 2 diabetes:** being very overweight is a major risk factor for **Type 2 diabetes**, in which the body's cells stop responding properly to insulin, the hormone made by the **pancreas**.
+- **Alcohol and the liver and brain:** alcohol is broken down in the **liver**, and drinking too much over a long time damages it (for example cirrhosis). Alcohol also affects **brain** function, slowing reactions, and heavy drinking over a long time can damage the brain.
+- **Smoking and lung disease:** tar in tobacco smoke contains **carcinogens**, which cause **lung cancer**; smoking also causes lung diseases such as bronchitis and emphysema.
+- **Smoking and alcohol and unborn babies:** smoking in pregnancy reduces the oxygen the fetus gets, raising the risk of low birth weight and premature birth; alcohol in pregnancy can damage the baby's brain and body (fetal alcohol spectrum disorder).
+- **Carcinogens**, including **ionising radiation** (such as X-rays, and ultraviolet light from the Sun on the skin), are risk factors in cancer.
+D: bio-gcse-risk-organs
+P: These diseases have big **human costs**: illness, pain, shorter lives, and grief for families. They also have **financial costs**:
+- to an **individual**: losing income if they can't work, or paying for care;
+- to a **local community**: carers' time, and pressure on local health services;
+- to a **nation**: the cost of treatment in the NHS, and lost working days;
+- **globally**: non-communicable diseases cause most deaths worldwide, and are rising in poorer countries.
+P: Lifestyle factors also change the **incidence** of these diseases at **local**, **national** and **global** levels. For example, areas where more people smoke, or where people have less money for a healthy diet, tend to have higher rates of heart disease and lung cancer; as smoking falls in a country, the rate of lung cancer there falls years later.
+!: "Only heavy drinkers and smokers get these diseases." The risk rises with how much someone smokes or drinks, but other factors, such as genes and the environment, also play a part.
+M2@2: Which organ is mainly damaged by drinking too much alcohol over a long time? | The liver | The lungs | The pancreas | The heart valves | Alcohol is broken down in the liver, and long-term heavy drinking damages it.
+MATCH2@2: Match each risk factor to a disease it is linked to. | Smoking = Lung cancer ; Obesity = Type 2 diabetes ; Alcohol = Liver damage ; Ionising radiation = Cancer | Smoking causes lung cancer, obesity raises the risk of Type 2 diabetes, alcohol damages the liver, and ionising radiation is a carcinogen.
+SA2@2: Explain why smoking during pregnancy can harm an unborn baby. | Smoking reduces the oxygen carried in the mother's blood, so the fetus gets less oxygen. This can cause low birth weight or premature birth. | Less oxygen reaches the fetus ; Low birth weight ; Premature birth
+K: **Diet, smoking and lack of exercise** raise the risk of **cardiovascular disease**; **obesity** of **Type 2 diabetes**; **alcohol** harms the **liver** and **brain**; **smoking** causes **lung cancer**; **carcinogens** such as **ionising radiation** cause cancer. These diseases have **human** and **financial costs**.
+H: Interpreting data on risk factors @3
+P: The same principles of **sampling** are applied to scientific data on risk factors. Studies of risk factors use large, **random samples**, so that the results represent the population and aren't distorted by chance. Researchers try to compare groups that differ only in the risk factor, for example smokers and non-smokers of the same ages.
+P: A **scatter diagram** plots one variable against another. If the points slope upwards, there is a **positive correlation**: as one increases, the other tends to increase. If they slope downwards, the correlation is negative. Points scattered with no pattern show no correlation.
+P: Example (made-up data): eight groups of people who smoke different numbers of cigarettes a day, from 0 to 40. The more a group smokes, the more cases of lung cancer there are per 1000 people: the points slope upwards, a positive correlation.
+D: bio-gcse-smoking-scatter
+P: Example (made-up data): the percentage of people with Type 2 diabetes in four groups with different body mass index (BMI): under 25, 3%; 25 to 29.9, 7%; 30 to 34.9, 14%; 35 and over, 22%. A higher BMI means a person is heavier for their height.
+D: bio-gcse-bmi-diabetes
+P: You may need to translate between graphical and numerical forms: extract the values from a graph or chart into a table, or plot the numbers from a table as a graph.
+X: How many times more common is Type 2 diabetes in the group with a BMI of 35 and over than in the group under 25?
+> Divide the two percentages: 22 ÷ 3 = 7.33.
+> So it is about 7 times more common in the heaviest group.
+!: "A correlation proves that one thing causes the other." A correlation only shows a link. Scientists need other evidence, such as a causal mechanism, to show causation.
+NUM2@3: In a sample of 400 smokers, 36 developed a lung disease. In a sample of 400 non-smokers, 6 did. How many times more common was the disease in smokers? | 6 | 0 | times | Rate in smokers = 36 ÷ 400 = 0.09. Rate in non-smokers = 6 ÷ 400 = 0.015. Ratio = 0.09 ÷ 0.015 = 6 times more common.
+M3@3: A scatter diagram shows that people who eat more fast food tend to have higher blood pressure. What can you conclude? | There is a positive correlation between the two | Fast food is proved to cause high blood pressure | High blood pressure makes people eat fast food | There is no link between the two variables | The points show a positive correlation. On its own, this doesn't prove that one causes the other.
+K: Risk factor studies use large **random samples**. A **scatter diagram** shows whether two variables are **correlated**, but a correlation alone doesn't prove **causation**.
+EXAM4#biology-u15-22-e1@2: Explain how diet, smoking and exercise affect the risk of cardiovascular disease. | 4 | A diet high in saturated fat raises blood cholesterol, which speeds up the build-up of fatty material in the arteries. Smoking damages the artery walls and raises blood pressure, which also speeds up the build-up. Regular exercise lowers blood pressure and cholesterol, so it reduces the risk. So a poor diet and smoking increase the risk of cardiovascular disease, and exercise lowers it. | A high-fat diet raises blood cholesterol ; Smoking damages arteries and raises blood pressure ; → Both speed up fatty build-up in the arteries ; Exercise lowers blood pressure and cholesterol, reducing the risk | Saying smoking causes cardiovascular disease only through lung cancer ; Saying exercise raises cholesterol ; Listing the factors without saying how they work |  | Each factor needs an effect on the body, linked to the build-up of fatty material.
+EXAM3#biology-u15-22-e2@3: Evaluate whether a study showing that people who smoke more cigarettes a day have a higher rate of lung cancer proves that smoking causes lung cancer. | 3 | The data show a positive correlation between the number of cigarettes and the rate of lung cancer. A correlation alone doesn't prove causation. But a causal mechanism is known: carcinogens in tobacco smoke damage the DNA in lung cells. So, with this mechanism, the evidence does show that smoking causes lung cancer. | The data show a positive correlation ; A correlation alone doesn't prove causation ; A causal mechanism is known (carcinogens in smoke damage DNA), so it does cause lung cancer | Saying a correlation always proves causation ; Saying smokers will definitely get lung cancer ; Not reaching a conclusion |  | Separate the correlation from the mechanism, then reach a conclusion.
+EV: established | Risk factors for cardiovascular disease include smoking, high blood pressure, high cholesterol, diabetes and inactivity; obesity is a major risk factor for Type 2 diabetes.
+EV: established | Long-term heavy drinking damages the liver; alcohol in pregnancy can cause fetal alcohol spectrum disorder; smoking in pregnancy raises the risk of premature birth and low birth weight.
+EV: established | Tobacco smoke contains carcinogens and causes lung cancer; ionising radiation and UV light are carcinogens.
+T: Risk factor | Something linked to an higher rate of a disease
+T: Causal mechanism | The way in which a factor actually causes a disease
+T: Carcinogen | Something that can cause cancer, such as chemicals in tobacco smoke or ionising radiation
+T: Positive correlation | As one variable increases, the other tends to increase too
+Q: What is a risk factor? | Something linked to an higher rate of a disease.
+Q: What two kinds of risk factor are there? | Parts of a person's lifestyle, and substances in their body or surroundings.
+Q: Which disease is obesity a risk factor for? | Type 2 diabetes.
+Q: Which organs does alcohol damage? | The liver and the brain.
+Q: Does a correlation prove causation? | No: it shows a link, but a causal mechanism is needed to show causation.
+Q: Name a carcinogen. | Ionising radiation, or chemicals in tobacco smoke.
+SUM: A risk factor is linked to an higher rate of a disease; some have a proven causal mechanism.
+SUM: Diet, smoking, exercise, obesity, alcohol and carcinogens affect the risk of non-communicable diseases.
+SUM: These diseases have human and financial costs, from individuals to the whole world.
+SUM: Scatter diagrams show correlations, but a correlation alone doesn't prove causation.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.6 "Risk factors" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: NHS, "Coronary heart disease": fatty deposits in the coronary arteries; risk raised by smoking, alcohol, high cholesterol, high blood pressure and diabetes | guidance | 2026-12-06 | https://www.nhs.uk/conditions/coronary-heart-disease/
+SRC: NHS, "Alcohol-related liver disease (ARLD)": the liver is damaged by drinking too much alcohol over a long time | guidance | 2026-12-06 | https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/
+SRC: NHS, "Foetal alcohol spectrum disorder": alcohol drunk in pregnancy can damage the baby's brain and body | guidance | 2026-12-06 | https://www.nhs.uk/conditions/foetal-alcohol-spectrum-disorder/
+SRC: NHS, "Stop smoking in pregnancy": smoking in pregnancy reduces the oxygen the baby gets and raises the risk of premature birth and low birth weight | guidance | 2026-12-06 | https://www.nhs.uk/pregnancy/keeping-well/stop-smoking/
+SRC: NHS, "Type 2 diabetes": being overweight or obese raises the risk | guidance | 2026-12-06 | https://www.nhs.uk/conditions/type-2-diabetes/
+
+## Cancer
+TIER: AI-checked
+S: Your cells divide only when new cells are needed, for growth and repair. In cancer, that control is lost. This lesson explains how changes in cells cause uncontrolled growth and division, the difference between benign and malignant tumours, how cancers spread, and the lifestyle and genetic risk factors for cancer.
+LV: GCSE · Foundation and Higher
+O: Explain how changes in a cell's genes can make it divide out of control, causing cancer
+O: Describe the difference between benign and malignant tumours, and how cancers spread
+O: Describe the lifestyle and genetic risk factors for cancer
+REQ: aqa-gcse-biology:4.2.2.7.a @1
+REQ: aqa-gcse-biology:4.2.2.7.b @2
+REQ: aqa-gcse-biology:4.2.2.7.c @2
+REQ: aqa-gcse-biology:4.2.2.7.d @3
+PRE: Risk factors and non-communicable diseases
+H: Uncontrolled cell division @1
+HOOK: A cut on your skin heals and then your skin cells stop dividing. What would happen if they didn't stop?
+P: **Normal cells** divide by mitosis only when new cells are needed, for growth or to repair damage, and then they stop.
+P: In **cancer**, **changes in cells** (changes to their genes, in their DNA) cause **uncontrolled growth and division**. A **changed cell** keeps dividing when it shouldn't, and its daughter cells do the same. The result is a mass of abnormal cells called a **tumour**.
+D: bio-gcse-tumour-growth
+!: "All tumours are cancers." A tumour is any mass of abnormal cells from uncontrolled division. Only malignant tumours are cancers; benign tumours are not.
+M1@1: What is cancer the result of? | Changes in cells causing uncontrolled division | Cells that stop dividing completely and die | An infection by bacteria that grow in the blood | Cells that divide only when needed for repair | Changes in cells cause the uncontrolled growth and division of cancer.
+K: In **cancer**, **changes in cells** cause **uncontrolled growth and division**, forming a **tumour**.
+H: Benign and malignant tumours @2
+P: There are two kinds of tumour:
+- A **benign tumour** is a growth of abnormal cells that stays **in one area**, usually inside a **membrane**. It doesn't invade other parts of the body. Benign tumours can still be harmful if they press on an organ, such as the brain, but they are **not cancer**.
+- A **malignant tumour** is a **cancer**. Its cells **invade** the tissues around it, and can break away, get into a **blood vessel**, and spread to other parts of the body in the blood (or lymph).
+D: bio-gcse-benign-malignant
+P: Cells carried away in the blood can settle in other organs and grow into new tumours there, called **secondary tumours**. The tumour where the cancer started is the **primary tumour**. For example, a lung cancer can spread to the liver, the brain or the bones.
+D: bio-gcse-secondary-tumours
+!: "Benign tumours spread round the body." Benign tumours stay in one place, usually inside a membrane. It is malignant tumours whose cells spread in the blood and form secondary tumours.
+M2@2: Which describes a malignant tumour? | Its cells invade nearby tissues and spread | It is held inside a membrane in one place | It is a growth that is never harmful | It is a mass of normal, healthy cells | Malignant tumours are cancers: their cells invade nearby tissues and spread in the blood to form secondary tumours.
+SEQ2@2: Put these steps in the order a cancer spreads. | A cell's genes change ; The cell divides out of control and forms a tumour ; Cells invade nearby tissues ; Cells are carried in the blood ; Secondary tumours form in other organs | Changes in a cell cause uncontrolled division, forming a malignant tumour whose cells invade tissues, travel in the blood and form secondary tumours.
+SA2@2: Explain how a malignant tumour can lead to secondary tumours. | Cells from the malignant tumour invade nearby tissues and get into the blood. The blood carries them to other parts of the body, where they settle and divide to form secondary tumours. | Cells invade nearby tissues ; They are carried in the blood ; They settle elsewhere and form secondary tumours
+K: A **benign tumour** stays in **one area**, usually inside a **membrane**, and is not cancer. A **malignant tumour** is a **cancer**: its cells **invade** neighbouring tissues and spread in the **blood** to form **secondary tumours**.
+H: Risk factors for cancer @3
+P: Scientists have identified **lifestyle risk factors** for different types of cancer:
+- **Smoking:** the main cause of lung cancer, and linked to cancers of the mouth, throat and bladder.
+- **Obesity:** linked to bowel, liver and kidney cancer, among others.
+- **Alcohol:** linked to cancers of the mouth, throat, liver and breast.
+- **UV light** from the Sun or sunbeds: causes skin cancer.
+- **Viral infection:** for example, infection with HPV can cause cervical cancer.
+P: Some cancers also have **genetic risk factors**: people can inherit faulty versions of certain genes from their parents. For example, inheriting faulty BRCA genes greatly raises the risk of breast and ovarian cancer.
+P: Cancer is usually caused by a combination of factors, so having a risk factor raises the chance of cancer but doesn't make it certain.
+!: "Cancer is always inherited." Some people inherit genes that raise their risk, but most cancers are linked to changes that happen during a person's life, many to lifestyle factors.
+M3@3: Which is a genetic risk factor for cancer? | Inheriting faulty BRCA genes | Spending long periods on a sunbed | Smoking twenty cigarettes a day | Drinking a lot of alcohol each week | Inherited faulty BRCA genes raise the risk of breast and ovarian cancer. Sunbeds, smoking and alcohol are lifestyle risk factors.
+MS3@3: Which are lifestyle risk factors for cancer? | Smoking ; Obesity ; UV light from sunbeds | Inheriting faulty BRCA genes ; Being the child of a parent with cancer ; Having a benign tumour | Smoking, obesity and UV exposure are lifestyle risk factors. Inherited genes are genetic risk factors, and a benign tumour is not cancer.
+K: Cancer has **lifestyle risk factors** (smoking, obesity, alcohol, UV light, some viral infections) and, for some cancers, **genetic risk factors** (inherited faulty genes).
+EXAM3#biology-u15-23-e1@2: Compare benign and malignant tumours. | 3 | Both are masses of abnormal cells formed by uncontrolled cell division. A benign tumour stays in one area, usually inside a membrane, and doesn't invade other tissues. A malignant tumour is a cancer: its cells invade neighbouring tissues and spread in the blood to form secondary tumours. | Both form from uncontrolled cell division ; Benign: stays in one area, inside a membrane, doesn't spread ; Malignant: invades tissues and spreads in the blood to form secondary tumours | Saying benign tumours are cancers ; Saying benign tumours spread in the blood ; Describing only one type of tumour |  | A comparison needs a similarity or difference of both types, side by side.
+EXAM2#biology-u15-23-e2@3: Give two lifestyle risk factors and one genetic risk factor for cancer. | 3 | Lifestyle risk factors include smoking and UV light from sunbeds. A genetic risk factor is inheriting faulty BRCA genes. | Smoking ; UV light (or obesity, alcohol, viral infection) ; Inherited faulty genes, e.g. BRCA | Giving a treatment instead of a risk factor ; Calling smoking a genetic risk factor ; Saying all cancer is inherited |  | Two marks for lifestyle factors, one for a genetic factor.
+EV: established | Cancer is a condition in which cells grow in an uncontrolled way; it results from changes (mutations) to genes that control the cell cycle.
+EV: established | Malignant tumours invade nearby tissue and can spread through the blood and lymph to form secondary tumours; benign tumours do not spread.
+EV: established | Smoking, obesity, alcohol, UV radiation and some infections such as HPV are cancer risk factors; inherited BRCA1 and BRCA2 variants raise the risk of breast and ovarian cancer.
+T: Cancer | A disease in which changes in cells cause uncontrolled growth and division
+T: Tumour | A mass of abnormal cells formed by uncontrolled cell division
+T: Benign tumour | A tumour that stays in one area, usually inside a membrane, and is not cancer
+T: Malignant tumour | A cancerous tumour whose cells invade tissues and spread to form secondary tumours
+T: Secondary tumour | A new tumour formed where cancer cells carried in the blood settle
+Q: What is cancer? | Uncontrolled growth and division of cells, caused by changes in the cells.
+Q: What is a tumour? | A mass of abnormal cells formed by uncontrolled division.
+Q: What is a benign tumour? | A tumour that stays in one area, usually in a membrane, and doesn't spread.
+Q: How do malignant tumours spread? | Their cells invade nearby tissues and travel in the blood to form secondary tumours.
+Q: Give a genetic risk factor for cancer. | Inheriting faulty genes, such as BRCA genes.
+SUM: In cancer, changes in cells cause uncontrolled growth and division.
+SUM: Benign tumours stay in one area; malignant tumours invade tissues and spread in the blood to form secondary tumours.
+SUM: Cancer has lifestyle and genetic risk factors.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.7 "Cancer" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: NHS, "Cancer": a condition in which cells in the body grow in an uncontrolled way | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cancer/
+SRC: OpenStax, Concepts of Biology, section 6.3 "Cancer and the Cell Cycle": cancer results from mutations in genes that regulate the cell cycle, leading to uncontrolled cell division | secondary | 2026-12-06 | https://openstax.org/books/concepts-biology/pages/6-3-cancer-and-the-cell-cycle
 `;
