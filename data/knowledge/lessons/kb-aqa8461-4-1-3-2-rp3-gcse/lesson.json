@@ -213,44 +213,51 @@
      "detail": "y(0.374917) = 0"
     }
    ]
+  },
+  {
+   "id": "bio-gcse-osmosis-graph",
+   "kind": "diagram",
+   "origin": "library",
+   "status": "validated",
+   "title": "Potato mass in sugar solutions"
   }
  ],
  "library": [
   {
+   "id": "bio-gcse-osmosis-graph",
+   "usable": true,
+   "reason": "fits",
+   "score": 62.93
+  },
+  {
+   "id": "bio-gcse-osmosis-practical",
+   "usable": true,
+   "reason": "fits",
+   "score": 44.34
+  },
+  {
+   "id": "bio-gcse-osmosis",
+   "usable": true,
+   "reason": "fits",
+   "score": 34.9
+  },
+  {
+   "id": "bio-gcse-transport-compared",
+   "usable": false,
+   "reason": "on another topic (Active transport)",
+   "score": 26.92
+  },
+  {
    "id": "bio-osmosis-cells",
    "usable": false,
    "reason": "uses water potential, solute potential, beyond GCSE",
-   "score": 25.2
+   "score": 21.43
   },
   {
    "id": "bio-ph-scale",
    "usable": false,
    "reason": "on another topic (pH and biological buffers)",
-   "score": 17.44
-  },
-  {
-   "id": "bio-water-pathway",
-   "usable": false,
-   "reason": "uses water potential, beyond GCSE",
-   "score": 16.05
-  },
-  {
-   "id": "bio-which-graph",
-   "usable": false,
-   "reason": "on another topic (Graphs and data presentation)",
-   "score": 14.97
-  },
-  {
-   "id": "bio-pairwise-alignment",
-   "usable": false,
-   "reason": "on another topic (Sequence alignment)",
-   "score": 12.73
-  },
-  {
-   "id": "bio-radiometric-decay",
-   "usable": false,
-   "reason": "on another topic (Fossil evidence)",
-   "score": 12
+   "score": 15.79
   }
  ],
  "questions": [
@@ -398,7 +405,7 @@
   "safety": 4,
   "results": 3,
   "analysis": 23,
-  "visual": 1,
+  "visual": 2,
   "evaluation": 5,
   "misconceptions": 2,
   "terms": 4,
@@ -418,26 +425,26 @@
  "history": [
   {
    "status": "generated",
-   "on": "2026-11-24",
+   "on": "2026-12-06",
    "by": "scripts/knowledge/assemble.mjs"
   },
   {
    "status": "automated-qa",
-   "on": "2026-11-24",
+   "on": "2026-12-06",
    "by": "scripts/knowledge/qa.mjs",
-   "note": "80 checks: 0 failed, 4 for the reviewer"
+   "note": "86 checks: 0 failed, 4 for the reviewer"
   },
   {
    "status": "expert-review",
-   "on": "2026-11-24",
+   "on": "2026-12-06",
    "by": "scripts/knowledge/qa.mjs",
    "note": "awaiting a subject reviewer"
   }
  ],
  "qa": {
   "result": "pass",
-  "on": "2026-11-24",
-  "checks": 80,
+  "on": "2026-12-06",
+  "checks": 86,
   "fails": 0,
   "reviews": 4,
   "dimensions": {
@@ -503,6 +510,11 @@
      },
      {
       "name": "diagram kb-aqa8461-4-1-3-2-rp3-gcse-osmosis-rp-tissue-data: every subject check passes",
+      "ok": true,
+      "severity": "fail"
+     },
+     {
+      "name": "library diagram bio-gcse-osmosis-graph passed its own checks (status validated)",
       "ok": true,
       "severity": "fail"
      }
@@ -691,7 +703,7 @@
       "name": "a diagram (the gcse-practical template's visual rule is \"required\")",
       "ok": true,
       "severity": "fail",
-      "detail": "1 diagram(s)"
+      "detail": "2 diagram(s)"
      },
      {
       "name": "kb-aqa8461-4-1-3-2-rp3-gcse-osmosis-rp-tissue-data: title, caption, alt text and a step-by-step description",
@@ -712,6 +724,18 @@
       "name": "kb-aqa8461-4-1-3-2-rp3-gcse-osmosis-rp-tissue-data: shows what the lesson's mechanism describes (knowledge bio.osmosis.rp-tissue-data)",
       "ok": true,
       "severity": "fail"
+     },
+     {
+      "name": "library diagram bio-gcse-osmosis-graph fits the level",
+      "ok": true,
+      "severity": "fail",
+      "detail": "fits"
+     },
+     {
+      "name": "library diagram bio-gcse-osmosis fits the level",
+      "ok": true,
+      "severity": "fail",
+      "detail": "fits"
      },
      {
       "name": "kb-aqa8461-4-1-3-2-rp3-gcse-osmosis-rp-tissue-data (wide): every label inside the picture",
@@ -764,6 +788,26 @@
       "name": "question kinds: TF, NUM, M, MS, SEQ",
       "ok": true,
       "severity": "review"
+     },
+     {
+      "name": "kb-aqa8461-4-1-3-2-rp3-gcse-q4: options are distinct",
+      "ok": true,
+      "severity": "fail"
+     },
+     {
+      "name": "kb-aqa8461-4-1-3-2-rp3-gcse-q5: options are distinct",
+      "ok": true,
+      "severity": "fail"
+     },
+     {
+      "name": "kb-aqa8461-4-1-3-2-rp3-gcse-q8: options are distinct",
+      "ok": true,
+      "severity": "fail"
+     },
+     {
+      "name": "kb-aqa8461-4-1-3-2-rp3-gcse-q9: options are distinct",
+      "ok": true,
+      "severity": "fail"
      }
     ]
    },
@@ -873,16 +917,10 @@
       "severity": "review"
      },
      {
-      "name": "the lesson copies no 12 or more words in a row from a source it may not reuse",
-      "ok": true,
-      "severity": "fail",
-      "detail": "9 words from openstax-biology-2e-5-2#fs-id2051346: \"moves from a high concentration to a low concentration\""
-     },
-     {
-      "name": "the lesson shares fewer than 8 words in a row with such a source",
+      "name": "the lesson's text checked against its verify-only sources",
       "ok": false,
       "severity": "review",
-      "detail": "9 words with openstax-biology-2e-5-2#fs-id2051346: \"moves from a high concentration to a low concentration\" (a standard phrase, or rewrite?)"
+      "detail": "their text isn't retrieved here (pipeline.mjs ingest)"
      },
      {
       "name": "the lesson shares fewer than 8 words in a row with the specification's own wording",
@@ -906,7 +944,8 @@
      }
     ]
    }
-  }
+  },
+  "notesHash": "7a402fa0"
  },
  "review": {
   "status": "awaiting",
@@ -915,7 +954,7 @@
    "every knowledge item has been reviewed by a subject specialist: 6 of 6 items are drafts: bio.osmosis.percent-change, bio.osmosis.worked-percent, bio.osmosis.practical-tissue, bio.osmosis.rp-tissue-data, bio.osmosis.mistake-whose-concentration, bio.osmosis.mistake-mass-change",
    "each item's sources contain most of its distinctive vocabulary (support ≥ 0.3): bio.osmosis.practical-tissue (0.18: check against gradify-biology-u02-21#L724, openstax-biology-2e-5-2#fs-id1385884, gradify-biology-u02-21#L693); bio.osmosis.mistake-mass-change (0.19: check against gradify-biology-u02-21#L722)",
    "no sentence is over 30 words: \"This practical measures how the mass of plant tissue changes…\"; \"To investigate how the concentration of a sugar solution aff…\"; \"Control variables (kept the same): The volume of solution in…\"; \"Use the cork borer to cut cylinders from the same potato, an…\"; \"Record your results in a table with a row for each concentra…\"",
-   "the lesson shares fewer than 8 words in a row with such a source: 9 words with openstax-biology-2e-5-2#fs-id2051346: \"moves from a high concentration to a low concentration\" (a standard phrase, or rewrite?)"
+   "the lesson's text checked against its verify-only sources: their text isn't retrieved here (pipeline.mjs ingest)"
   ],
   "approvedBy": null,
   "approvedOn": null

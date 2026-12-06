@@ -2406,6 +2406,86 @@
      "id": "u15-03",
      "title": "Cell specialisation",
      "module": "Cell biology"
+    },
+    {
+     "id": "u15-04",
+     "title": "Cell differentiation",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-05",
+     "title": "Microscopy",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-06",
+     "title": "Culturing microorganisms",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-07",
+     "title": "Chromosomes",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-08",
+     "title": "Mitosis and the cell cycle",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-09",
+     "title": "Stem cells",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-10",
+     "title": "Diffusion and exchange surfaces",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-11",
+     "title": "Osmosis",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-12",
+     "title": "Active transport",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-13",
+     "title": "Organisation and the digestive system",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-14",
+     "title": "Enzymes",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-15",
+     "title": "Digestive enzymes and bile",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-16",
+     "title": "Food tests",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-17",
+     "title": "The heart and lungs",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-18",
+     "title": "Blood vessels",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-19",
+     "title": "Blood",
+     "module": "Organisation"
     }
    ]
   }
@@ -2419,7 +2499,8 @@
    "note": "Typical sizes, rounded: real cells of one type vary. The light-microscope limit is taken as about 200 nm.",
    "tasks": null,
    "lessons": [
-    "u15-01"
+    "u15-01",
+    "u15-05"
    ],
    "url": "https://getgradify.com/scigradify/biology/#/practice/cell-scale"
   },

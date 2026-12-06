@@ -1,0 +1,41 @@
+{
+ "id": "bio-gcse-aseptic-technique",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Culturing microorganisms",
+ "title": "Aseptic technique",
+ "caption": "The inoculating loop is sterilised in a Bunsen burner flame and cooled before use. The lid of the agar plate is lifted only a little, then taped at a few points, not sealed all round, and the plate is stored upside down at 25 °C. Each colony grows from a single bacterium.",
+ "alt": "Left: a Bunsen burner with a blue flame and an inoculating loop being heated. Middle: a round agar plate seen from above, with colonies of bacteria and four short pieces of tape round the edge of its lid. Right: the plate drawn side-on, upside down, labelled stored upside down at 25 °C.",
+ "description": [
+  "Sterilise the inoculating loop in the flame; let it cool.",
+  "Lift the lid only a little.",
+  "Tape the lid at a few points, not all round.",
+  "Store upside down at 25 °C."
+ ],
+ "template": "agarPlate",
+ "labels": [
+  "Bunsen burner",
+  "inoculating loop",
+  "lid",
+  "colonies",
+  "agar plate"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "tapedNotSealed",
+   "text": "the lid is taped at a few points, not all round"
+  },
+  {
+   "type": "fact",
+   "id": "storedUpsideDown",
+   "text": "the plate is stored upside down"
+  },
+  {
+   "type": "fact",
+   "id": "schoolTemp",
+   "text": "school cultures are incubated at 25 °C"
+  }
+ ]
+}

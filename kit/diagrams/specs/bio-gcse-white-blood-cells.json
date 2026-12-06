@@ -1,0 +1,36 @@
+{
+ "id": "bio-gcse-white-blood-cells",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Blood",
+ "title": "A blood smear under the microscope",
+ "caption": "Most of the cells are red blood cells: small, round, with no nucleus and a pale centre. White blood cells are larger and fewer, with a nucleus that stains dark and is often lobed. Platelets are tiny fragments between the cells. All of them float in plasma.",
+ "alt": "A circular microscope field of pale yellow plasma, full of small red cells with pale centres. Two larger white blood cells have purple nuclei, one with four lobes and one round. A few tiny orange platelets lie between the cells.",
+ "description": [
+  "Red blood cells: many, small, no nucleus.",
+  "White blood cells: larger, fewer, with a nucleus.",
+  "Platelets: tiny fragments.",
+  "Plasma: the liquid."
+ ],
+ "template": "smear",
+ "labels": [
+  "white blood cell",
+  "nucleus",
+  "platelet",
+  "red blood cell",
+  "plasma"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "redMost",
+   "text": "red blood cells far outnumber white blood cells"
+  },
+  {
+   "type": "fact",
+   "id": "whiteHasNucleus",
+   "text": "white blood cells have a nucleus"
+  }
+ ]
+}

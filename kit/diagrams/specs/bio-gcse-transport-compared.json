@@ -1,0 +1,33 @@
+{
+ "id": "bio-gcse-transport-compared",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Active transport",
+ "title": "Three ways across a membrane",
+ "caption": "In diffusion, particles move down their concentration gradient. In osmosis, water moves from a dilute to a concentrated solution across a partially permeable membrane. Neither needs energy from the cell. In active transport, substances move against their gradient, using energy from respiration.",
+ "alt": "Three panels, each split by a dashed membrane with an arrow from left to right. Diffusion: many red particles on the left, few on the right. Osmosis: many small blue water molecules on the left, large sugar molecules on the right. Active transport: few particles on the left, many on the right, and a lightning symbol for energy.",
+ "description": [
+  "Diffusion: down the gradient, no energy.",
+  "Osmosis: water only, no energy.",
+  "Active transport: against the gradient, uses energy."
+ ],
+ "template": "threeWays",
+ "labels": [
+  "diffusion",
+  "osmosis",
+  "active transport"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "onlyActiveUsesEnergy",
+   "text": "only active transport uses energy"
+  },
+  {
+   "type": "fact",
+   "id": "activeAgainst",
+   "text": "active transport goes against the gradient"
+  }
+ ]
+}

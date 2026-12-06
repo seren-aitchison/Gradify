@@ -330,5 +330,32 @@
   "field": "new indexable pages (title, description and depth)",
   "reason": "established GCSE, A level and university terms with steady search demand whose pages existed but weren't indexable (one-line definitions only): full hand-written depth, titles in the words students search, and the most-searched meaning leading (frequency and weight: GCSE physics; tone and imagery: literature; mode: statistics)",
   "evidence": "pages were noindex in docs/seo/inventory.csv of 2026-12-05; no Search Console data yet, so these are measured from their first impressions"
+ },
+ {
+  "date": "2026-12-06",
+  "pages": [
+   "tools/citation-helper/index.html"
+  ],
+  "field": "title and description",
+  "reason": "workstream 2 (US finals): the tool now formats MLA 9 and Chicago 18, so the title names the styles US students search (APA, MLA, Chicago) and the description lists all six",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv (Search Console, 28 days to 2026-12-05): no impressions in the US for citation generator, apa/mla/chicago citation generator (q066 to q072); autocomplete-check-2026-12-05.json confirms those searches"
+ },
+ {
+  "date": "2026-12-06",
+  "pages": [
+   "tools/gpa-calculator/index.html"
+  ],
+  "field": "title and description",
+  "reason": "workstream 2: the calculator now gives weighted, unweighted and cumulative GPA, so the title and description name them",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv: no US impressions for gpa calculator, weighted, unweighted, cumulative or semester gpa calculator (q078 to q084), all confirmed in autocomplete-check-2026-12-05.json"
+ },
+ {
+  "date": "2026-12-06",
+  "pages": [
+   "tools/final-grade-calculator/index.html"
+  ],
+  "field": "title and description",
+  "reason": "workstream 2: lead the title with the question searched (\"what do I need on my final\") and say the page answers for each letter grade, which the tool now shows",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv: \"what do i need on my final\" US, 5 impressions, 0 clicks, average position 30.8; \"final grade calculator\" US, no impressions"
  }
 ]

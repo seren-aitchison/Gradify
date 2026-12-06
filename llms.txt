@@ -92,7 +92,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Uni grade calculator (UK degree)](https://getgradify.com/tools/degree-classification-calculator/): Your average, classification and what you need for a First or 2:1.
 - [Final exam grade calculator](https://getgradify.com/tools/final-grade-calculator/): The mark you need on the final to hit your target.
 - [Weighted grade calculator](https://getgradify.com/tools/weighted-grade-calculator/): Your module average from assessments of different weights.
-- [GPA calculator (4.0 scale)](https://getgradify.com/tools/gpa-calculator/): Your grade point average from letter grades and credits.
+- [GPA calculator (4.0 scale)](https://getgradify.com/tools/gpa-calculator/): Semester, cumulative, weighted and unweighted GPA from letter grades and credits.
 - [Exam countdown and revision hours](https://getgradify.com/tools/exam-countdown/): Days to go, real study hours left, and a story card to share.
 - [Spaced repetition schedule generator](https://getgradify.com/tools/spaced-repetition-schedule/): Review dates for any topic, as a calendar file.
 - [Cram planner (revision panic mode)](https://getgradify.com/tools/cram-planner/): 48 hours left? A triage plan for the hours you have.
@@ -137,7 +137,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Mistake log (error log)](https://getgradify.com/tools/mistake-log/): Log what you got wrong and why; see your pattern.
 - [Syllabus coverage checker](https://getgradify.com/tools/syllabus-checker/): Paste the spec and your notes: see what's missing.
 - [Mark scheme checker](https://getgradify.com/tools/mark-scheme-checker/): Which mark-scheme points your answer mentions.
-- [Citation and reference formatter](https://getgradify.com/tools/citation-helper/): Harvard, APA 7, Vancouver and IEEE, with the in-text form.
+- [Citation and reference formatter](https://getgradify.com/tools/citation-helper/): Harvard, APA 7, MLA 9, Chicago, Vancouver and IEEE, with the in-text form.
 - [Essay outline helper](https://getgradify.com/tools/essay-outline-helper/): Turn an essay question into a paragraph plan with word counts.
 - [Seminar prep helper](https://getgradify.com/tools/seminar-prep-helper/): Three talking points and two questions from a reading.
 - [Presentation pacing planner](https://getgradify.com/tools/presentation-prep-helper/): Slides by the minute at 130 words a minute, plus likely questions.

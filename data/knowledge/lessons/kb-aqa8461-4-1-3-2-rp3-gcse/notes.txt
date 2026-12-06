@@ -11,6 +11,7 @@ PRE: Partially permeable membranes
 H: Aim
 P: To investigate how the concentration of a sugar solution affects the change in mass of potato tissue, and to estimate the concentration at which the tissue neither gains nor loses water.
 P: **Prediction:** Potato cylinders will gain mass in dilute solutions and lose mass in concentrated ones; somewhere in between there will be no change.
+D: bio-gcse-osmosis-graph
 H: Equipment
 - A potato
 - A cork borer and a ruler (or a chip cutter)

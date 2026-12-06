@@ -6,7 +6,7 @@ export const INTERACTIVES = [
   { id: "cell-scale", file: "scale.js", kind: "Exercise", title: "Cell sizes and units",
     sub: "Place a virus, a bacterium and four cells on a scale where each step is ten times bigger, compare any two in orders of magnitude, and practise converting between mm, µm, nm and m.",
     note: "Typical sizes, rounded: real cells of one type vary. The light-microscope limit is taken as about 200 nm.",
-    schools: [15], lessons: ["u15-01"], load: () => import("../../labs/biology/scale.js") },
+    schools: [15], lessons: ["u15-01","u15-05"], load: () => import("../../labs/biology/scale.js") },
   { id: "cell-parts-gcse", file: "cell.js", mode: "gcse", kind: "Explorer", title: "Animal and plant cell parts",
     sub: "Tap each part of an animal and a plant cell to see what it does, then switch to Test me and find the part you're asked for.",
     note: "Labelled diagram, not to scale: ribosomes are far smaller than drawn, and real cells hold many more mitochondria and ribosomes.",

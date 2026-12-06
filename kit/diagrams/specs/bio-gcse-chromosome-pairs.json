@@ -1,0 +1,24 @@
+{
+ "id": "bio-gcse-chromosome-pairs",
+ "renderer": "karyotype",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Chromosomes",
+ "title": "The 46 chromosomes of a human body cell",
+ "caption": "Sorted by size, the 46 chromosomes in a human body cell make 23 pairs: 22 matching pairs and one pair of sex chromosomes.",
+ "alt": "A karyotype: 23 numbered pairs of chromosomes arranged by size, the last pair the sex chromosomes, XY, with the total 46.",
+ "description": [
+  "22 matching pairs.",
+  "One pair of sex chromosomes.",
+  "23 pairs: 46 chromosomes."
+ ],
+ "cases": [
+  {
+   "name": "typical male",
+   "sex": "XY",
+   "extra": {},
+   "total": 46,
+   "notation": "46,XY"
+  }
+ ]
+}

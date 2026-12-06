@@ -1,0 +1,35 @@
+{
+ "id": "bio-gcse-red-blood-cell",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Blood",
+ "title": "A red blood cell",
+ "caption": "Seen from above, a red blood cell is a disc full of haemoglobin with no nucleus, paler in the middle. Cut through, it is biconcave: thick at the edge and thin in the centre, giving a large surface area and a short distance for oxygen to diffuse.",
+ "alt": "Left: a red disc speckled with haemoglobin and a paler centre where a nucleus would be. Right: the same cell cut through, shaped like a dumbbell, thick at the edges and thin in the middle, with arrows pointing at the thin centre.",
+ "description": [
+  "Packed with haemoglobin.",
+  "No nucleus: more room for haemoglobin.",
+  "Biconcave disc: a large surface area.",
+  "Thin centre: a short diffusion distance."
+ ],
+ "template": "redCell",
+ "labels": [
+  "haemoglobin",
+  "no nucleus",
+  "biconcave disc",
+  "thin centre"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "noNucleus",
+   "text": "the red blood cell has no nucleus"
+  },
+  {
+   "type": "fact",
+   "id": "biconcave",
+   "text": "it is thinner in the centre than at the edge"
+  }
+ ]
+}

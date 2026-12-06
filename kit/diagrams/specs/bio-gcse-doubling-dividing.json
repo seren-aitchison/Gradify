@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-doubling-dividing",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Mitosis and the cell cycle",
+ "title": "Two genetically identical cells",
+ "caption": "Each chromosome is copied; one copy of each is pulled to each end of the cell; the nucleus divides into two new nuclei; and the cytoplasm and membrane divide. Both new cells have the same chromosomes as the original cell.",
+ "alt": "Four cells in a row with arrows between them: a cell with two copied chromosomes; a cell with one copy of each pulled to each end; a pinched cell with two new nuclei; and two separate, identical cells, each with one blue and one red chromosome.",
+ "description": [
+  "Copied chromosomes.",
+  "Pulled to each end.",
+  "Two new nuclei.",
+  "Two identical cells."
+ ],
+ "template": "mitosisSteps",
+ "labels": [
+  "copied chromosomes",
+  "pulled to each end",
+  "two new nuclei",
+  "two identical cells"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "sameNumber",
+   "text": "each new cell has as many chromosomes as the original"
+  }
+ ]
+}

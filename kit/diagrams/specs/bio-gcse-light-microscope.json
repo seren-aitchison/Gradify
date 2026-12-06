@@ -1,0 +1,33 @@
+{
+ "id": "bio-gcse-light-microscope",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Microscopy",
+ "title": "A light microscope",
+ "caption": "Light from the lamp passes up through the specimen on the slide. The objective lens magnifies it, and the eyepiece lens magnifies it again: a ×10 eyepiece with a ×40 objective gives ×400. The focusing knob brings the image into focus.",
+ "alt": "A light microscope: a lamp in the base shining up through a slide held on the stage, an objective lens just above the slide, a tube up to the eyepiece lens at the top, and a focusing knob on the arm. The eyepiece is marked ×10, the objective ×40, total ×400.",
+ "description": [
+  "Lamp: light shines up through the specimen.",
+  "Slide on the stage.",
+  "Objective lens ×40.",
+  "Eyepiece lens ×10: total ×400.",
+  "Focusing knob."
+ ],
+ "template": "lightMicroscope",
+ "labels": [
+  "eyepiece lens",
+  "objective lens",
+  "slide",
+  "stage",
+  "lamp",
+  "focusing knob"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "totalMagnification",
+   "text": "×10 eyepiece × ×40 objective = ×400"
+  }
+ ]
+}
