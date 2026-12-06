@@ -92342,5 +92342,170 @@
     "detail": "640px wide, shown at 110% (labels 16.6px)"
    }
   ]
+ },
+ "bio-gcse-auxin-uses": {
+  "title": "Uses of auxins",
+  "caption": "Auxins are used as weed killers, in rooting powders to make cuttings grow roots, and to promote growth in tissue culture.",
+  "alt": "A box labelled auxins linked to three boxes: weed killers; rooting powders, cuttings grow roots; tissue culture, promotes growth.",
+  "description": [
+   "Weed killers: many synthetic auxins are used as herbicides.",
+   "Rooting powders: a cutting dipped in auxin grows roots.",
+   "Tissue culture: auxins promote the growth of new plants from small pieces of tissue."
+  ],
+  "course": "biology",
+  "lesson": "Using plant hormones",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Using plant hormones"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-ethene-ripening": {
+  "title": "Controlling ripening with ethene",
+  "caption": "Fruit can be picked unripe, and its ripening controlled during storage and transport, then ripened with ethene when it is needed.",
+  "alt": "Four boxes in a line: picked unripe; stored and transported; ethene added; ripe for sale.",
+  "description": [
+   "Fruit is picked before it is ripe.",
+   "Its ripening is controlled while it is stored and transported.",
+   "Ethene gas is added when the fruit is needed.",
+   "The fruit ripens, ready to sell."
+  ],
+  "course": "biology",
+  "lesson": "Using plant hormones",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Using plant hormones"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-gibberellin-uses": {
+  "title": "Uses of gibberellins",
+  "caption": "Growers use gibberellins to end seed dormancy, to promote flowering, and to make fruit bigger.",
+  "alt": "A box labelled gibberellins linked to three boxes: end seed dormancy; promote flowering; bigger fruit.",
+  "description": [
+   "End seed dormancy: seeds germinate when they otherwise wouldn't.",
+   "Promote flowering.",
+   "Increase fruit size: grapes are routinely treated to make bigger fruit."
+  ],
+  "course": "biology",
+  "lesson": "Using plant hormones",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Using plant hormones"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-plant-hormone-roles": {
+  "title": "Three plant hormones",
+  "caption": "Auxin controls the direction of growth in shoots and roots. Gibberellins start seed germination. Ethene controls cell division and the ripening of fruit.",
+  "alt": "A box labelled plant hormones linked to three boxes: auxin, unequal growth, tropisms; gibberellins, start germination; ethene, cell division and fruit ripening.",
+  "description": [
+   "Auxin: spread unequally, it makes one side grow faster than the other, so shoots and roots bend.",
+   "Gibberellins (Higher): important in starting seed germination.",
+   "Ethene (Higher): controls cell division and the ripening of fruit."
+  ],
+  "course": "biology",
+  "lesson": "Plant hormones",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Plant hormones"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

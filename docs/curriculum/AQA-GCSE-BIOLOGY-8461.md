@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-87 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **19 strong** (a lesson that very likely teaches it), **45 moderate** (a related lesson, which may teach all or part of it) and **23 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+79 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **14 strong** (a lesson that very likely teaches it), **43 moderate** (a related lesson, which may teach all or part of it) and **22 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -45,17 +45,16 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 4.2 Organisation | 65 | 65 | 0 | 0 | 0 |
 | 4.3 Infection and response | 48 | 48 | 0 | 0 | 0 |
 | 4.4 Bioenergetics | 27 | 27 | 0 | 0 | 0 |
-| 4.5 Homeostasis and response | 81 | 73 | 5 | 2 | 1 |
+| 4.5 Homeostasis and response | 81 | 81 | 0 | 0 | 0 |
 | 4.6 Inheritance, variation and evolution | 110 | 110 | 0 | 0 | 0 |
 | 4.7 Ecology | 81 | 2 | 14 | 43 | 22 |
 
-### Likely gaps (23)
+### Likely gaps (22)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 4.5.4.2.c | Use of plant hormones | content; HT, bio only | 49 | u08-20 Auxins |
 | 4.7.1.1.b | Communities | skill | 65 | u11-01 Introduction to ecology |
 | 4.7.1.1.e | Communities | content | 65 | u08-11 Mineral nutrition |
 | 4.7.1.1.f | Communities | content | 65 | u08-30 Seed formation |
@@ -79,7 +78,7 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (20)
+### Lessons proposed for several statements (16)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
@@ -91,22 +90,18 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-08 Energy flow | 6 | 2 | 4.7.4.3.b, 4.7.4.3.c, 4.7.4.3.d, 4.7.4.3.f, 4.7.4.3.g, 4.7.5.2.a |
 | u11-12 Carbon cycle | 4 | 2 | 4.7.2.2.a, 4.7.2.2.c, 4.7.3.3.c, 4.7.3.5.b |
 | u11-30 Sustainable ecosystems | 4 | 0 | 4.7.5.1.a, 4.7.5.1.b, 4.7.5.1.d, 4.7.5.3.b |
-| u08-29 Fertilisation | 3 | 0 | 4.5.4.2.a, 4.5.4.2.b, 4.5.4.2.e |
 | u08-34 Plant biotechnology | 3 | 0 | 4.7.5.4.a, 4.7.5.4.b, 4.7.5.4.d |
 | u11-01 Introduction to ecology | 3 | 2 | 4.7.1.1.a, 4.7.1.1.c, 4.7.2.2.a |
 | u11-07 Food webs | 3 | 0 | 4.7.4.1.a, 4.7.5.1.a, 4.7.5.1.b |
 | u11-21 Biodiversity | 3 | 1 | 4.7.3.1.a, 4.7.3.1.b, 4.7.3.6.a |
 | u06-04 Adaptation | 2 | 0 | 4.7.1.4.a, 4.7.1.4.b |
-| u08-19 Plant hormones | 2 | 2 | 4.5.4.2.a, 4.5.4.2.b |
-| u08-21 Gibberellins | 2 | 1 | 4.5.4.1.b, 4.5.4.2.e |
-| u08-24 Ethylene | 2 | 2 | 4.5.4.1.c, 4.5.4.2.d |
 | u11-11 Nutrient cycles | 2 | 0 | 4.7.2.2.a, 4.7.2.2.b |
 | u11-14 Water cycle | 2 | 0 | 4.7.2.2.c, 4.7.2.2.d |
 | u11-17 Predation | 2 | 0 | 4.7.2.1.f, 4.7.2.1.g |
 | u11-26 Climate change and ecosystems | 2 | 1 | 4.7.2.4.a, 4.7.2.4.b |
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 
-351 of 477 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+357 of 479 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -387,15 +382,15 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.5.3.7.b | Negative feedback | content; HT | 48 | Provisionally mapped — awaiting verification | none | u15-86 |
 | 4.5.3.7.c | Negative feedback | content; HT | 48 | Provisionally mapped — awaiting verification | none | u15-86 |
 | 4.5.3.7.d | Negative feedback | content; HT | 48 | Provisionally mapped — awaiting verification | strong | u15-86 |
-| 4.5.4.1.a | Control and coordination | content; bio only | 49 | Awaiting verification | moderate | u08-25 |
-| 4.5.4.1.b | Control and coordination | content; HT, bio only | 49 | Awaiting verification | strong | u08-21 |
-| 4.5.4.1.c | Control and coordination | content; HT, bio only | 49 | Awaiting verification | strong | u08-24 |
+| 4.5.4.1.a | Control and coordination | content; bio only | 49 | Provisionally mapped — awaiting verification | moderate | u15-87 |
+| 4.5.4.1.b | Control and coordination | content; HT, bio only | 49 | Provisionally mapped — awaiting verification | strong | u15-87 |
+| 4.5.4.1.c | Control and coordination | content; HT, bio only | 49 | Provisionally mapped — awaiting verification | strong | u15-87 |
 | 4.5.4.1.RP8 | Control and coordination | practical; bio only | 49 | Provisionally mapped — awaiting verification | none | u15-49 |
-| 4.5.4.2.a | Use of plant hormones | skill; HT, bio only | 49 | Awaiting verification | strong | u08-19, u08-29 |
-| 4.5.4.2.b | Use of plant hormones | content; HT, bio only | 49 | Awaiting verification | strong | u08-19, u08-29 |
-| 4.5.4.2.c | Use of plant hormones | content; HT, bio only | 49 | Awaiting verification | likely gap | none (nearest u08-20) |
-| 4.5.4.2.d | Use of plant hormones | content; HT, bio only | 49 | Awaiting verification | strong | u08-24 |
-| 4.5.4.2.e | Use of plant hormones | content; HT, bio only | 49 | Awaiting verification | moderate | u08-23, u08-21, u08-29 |
+| 4.5.4.2.a | Use of plant hormones | skill; HT, bio only | 49 | Provisionally mapped — awaiting verification | strong | u15-88 |
+| 4.5.4.2.b | Use of plant hormones | content; HT, bio only | 49 | Provisionally mapped — awaiting verification | strong | u15-88 |
+| 4.5.4.2.c | Use of plant hormones | content; HT, bio only | 49 | Provisionally mapped — awaiting verification | none | u15-88 |
+| 4.5.4.2.d | Use of plant hormones | content; HT, bio only | 49 | Provisionally mapped — awaiting verification | strong | u15-88 |
+| 4.5.4.2.e | Use of plant hormones | content; HT, bio only | 49 | Provisionally mapped — awaiting verification | moderate | u15-88 |
 | 4.6.1.1.a | Sexual and asexual reproduction | skill | 50 | Provisionally mapped — awaiting verification | strong | u15-52 |
 | 4.6.1.1.b | Sexual and asexual reproduction | content | 50 | Provisionally mapped — awaiting verification | moderate | u15-52 |
 | 4.6.1.1.c | Sexual and asexual reproduction | content | 50 | Provisionally mapped — awaiting verification | moderate | u15-52 |

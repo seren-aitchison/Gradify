@@ -5050,6 +5050,137 @@ SUM: Thyroxine is kept steady by negative feedback.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.7 "Negative feedback" (Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 37.5 "Endocrine Glands": the adrenal medulla releases epinephrine in response to stress, increasing heart rate and blood glucose; the thyroid makes thyroxine, which increases ATP production; TSH from the pituitary stimulates the thyroid; negative feedback regulates hormone release | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
 
+## Plant hormones
+TIER: AI-checked
+S: Plants have no nervous system, but they still respond to their surroundings: shoots grow towards light, roots grow down, seeds germinate and fruit ripens. All of this is controlled by plant hormones. This lesson covers auxin and the tropisms it causes, and (Higher tier) the roles of gibberellins and ethene.
+LV: GCSE · Foundation and Higher (biology only)
+O: Explain how an unequal spread of auxin makes shoots and roots respond to light and gravity
+O: Describe the roles of gibberellins and ethene in plants (Higher)
+REQ: aqa-gcse-biology:4.5.4.1.a @1
+REQ: aqa-gcse-biology:4.5.4.1.b @2
+REQ: aqa-gcse-biology:4.5.4.1.c @2
+PRE: Seedlings, light and gravity
+H: Auxin and tropisms @1
+HOOK: A houseplant on a windowsill slowly leans towards the glass. Nothing pulls it there. How does it "know" where the light is?
+P: Plants make **hormones** that coordinate and control how they grow. A growth response to a stimulus from one direction is called a **tropism**:
+- **Phototropism** is a growth response to **light**: shoots grow towards it.
+- **Gravitropism** (also called **geotropism**) is a growth response to **gravity**: roots grow downwards, shoots upwards.
+P: The key hormone is **auxin**. When auxin is spread **unequally**, the two sides of a shoot or root grow at **different rates**, so it bends.
+D: bio-gcse-phototropism
+- With **light from one side**, there is more **auxin on the shaded side** of a shoot.
+- In shoots, auxin makes **cells elongate more**, so the shaded side grows faster and the **shoot bends to the light**.
+D: bio-gcse-gravitropism
+- When a **root** is **on its side**, **auxin** collects **on the lower side**.
+- In roots, a high concentration of auxin slows elongation, so the **lower side grows less** and the **root bends down**.
+!: "Auxin makes every part of a plant grow faster." Auxin speeds up cell elongation in shoots, but in roots a high concentration slows it down.
+M1@1: What makes a shoot bend towards light? | More auxin on the shaded side | More auxin on the lit side | Auxin destroyed in the shoot tip | Less water on the shaded side | Auxin builds up on the shaded side; in shoots it makes cells elongate, so the shaded side grows faster.
+SA1@1: Explain why a root placed on its side grows downwards. | Auxin collects on the lower side. In roots, auxin slows elongation, so the lower side grows less and the root bends down. | Auxin collects on the lower side ; Slows elongation in roots, so lower side grows less
+K: **Unequal auxin** → unequal growth. **Shoots**: more auxin on the **shaded side**, which grows faster: bends to light (**phototropism**). **Roots**: more auxin on the **lower side**, which grows less: bends down (**gravitropism**).
+H: Gibberellins and ethene (Higher) @2
+HOOK: Shops sometimes suggest putting hard avocados in a closed paper bag to ripen them. Why would that work?
+P: Auxin isn't the only plant hormone. Two others have important roles:
+D: bio-gcse-plant-hormone-roles
+- **Gibberellins** are important in starting **seed germination**: they can break a seed's dormancy, so it begins to grow.
+- **Ethene** is a gas. It controls **cell division** and the **ripening** of fruit. An unripe avocado in a sealed bag ripens faster, because the ethene it gives off builds up around it.
+P: So, in summary: **auxin** controls the direction of growth, **gibberellins** start germination, and **ethene** controls cell division and ripening.
+!: "Ethene is a liquid sprayed on fruit." Ethene is a gas, made by the fruit itself as well as applied by growers.
+M2@2: Which plant hormone is important in starting seed germination? | Gibberellins | Auxin only | Ethene gas | Adrenaline | Gibberellins are important in starting seed germination.
+M3@2: Which plant hormone controls the ripening of fruit? | Ethene | Auxin | Gibberellins | Oestrogen | Ethene controls the ripening of fruit, and cell division.
+SA2@2: Give two roles of ethene in plants. | It controls cell division and the ripening of fruit. | Cell division ; Ripening of fruit
+K: **Gibberellins**: start **seed germination**. **Ethene**: controls **cell division** and **ripening** of fruit.
+EXAM3#biology-u15-87-e1@1: Explain why a shoot lit from one side grows towards the light. | 3 | Auxin collects on the shaded side of the shoot. In shoots, auxin makes cells elongate. So the shaded side grows faster than the lit side, and the shoot bends towards the light. | Auxin collects on the shaded side ; Auxin makes cells elongate in shoots ; → Shaded side grows faster, so it bends towards light | Saying auxin collects on the lit side ; Saying light pulls the shoot |  | Explain means give the reasons in order. One mark for where auxin goes, one for its effect, one for the result.
+EXAM2#biology-u15-87-e2@2: Describe the roles of gibberellins and ethene in plants. | 2 | Gibberellins are important in starting seed germination. Ethene controls cell division and the ripening of fruit. | Gibberellins: start seed germination ; Ethene: cell division and fruit ripening | Swapping the two hormones ; Saying auxin ripens fruit |  | Describe means say what each does. One mark for each hormone.
+EV: established | Auxins are the main hormones responsible for cell elongation in phototropism and gravitropism: auxin accumulates on the shaded side of a shoot, which elongates faster; in roots a high concentration of auxin inhibits cell elongation.
+EV: established | Gibberellins break dormancy and stimulate seed germination; the best-known effect of ethylene (ethene) is to promote fruit ripening, and unripe avocados ripen faster in a sealed paper bag. The specification also states that ethene controls cell division.
+T: Tropism | A plant's growth response to a stimulus from one direction
+T: Phototropism | A growth response to light
+T: Gravitropism | A growth response to gravity, also called geotropism
+T: Auxin | A plant hormone that controls cell elongation
+T: Gibberellins | Plant hormones important in starting seed germination
+T: Ethene | A gaseous plant hormone that controls cell division and fruit ripening
+Q: What is phototropism? | A growth response to light.
+Q: What is gravitropism also called? | Geotropism.
+Q: Where does auxin collect in a shoot lit from one side? | On the shaded side.
+Q: What does auxin do to cells in shoots? | Makes them elongate.
+Q: Where does auxin collect in a root on its side? | On the lower side.
+Q: Which hormone starts seed germination? | Gibberellins.
+Q: Name two things ethene controls. | Cell division and fruit ripening.
+SUM: Plant hormones coordinate and control growth, including tropisms.
+SUM: Unequal auxin makes the two sides grow at different rates, so shoots and roots bend.
+SUM: Shoots bend towards light; roots bend downwards.
+SUM: Gibberellins start seed germination (Higher).
+SUM: Ethene controls cell division and fruit ripening (Higher).
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.4.1 "Control and coordination" (biology only; gibberellins and ethene Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", Growth Responses: auxins and cell elongation in phototropism and gravitropism; gibberellins and germination; ethylene and fruit ripening | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
+
+## Using plant hormones
+TIER: AI-checked
+S: Farmers, gardeners and food companies use plant hormones to control how plants grow and when fruit ripens. This Higher-tier lesson covers how auxins, ethene and gibberellins are used, and the effect each one has.
+LV: GCSE · Higher (biology only)
+O: Describe how auxins are used as weed killers, in rooting powders and in tissue culture (Higher)
+O: Describe how ethene is used to control fruit ripening (Higher)
+O: Describe how gibberellins are used to make seeds germinate, to promote flowering and to enlarge fruit (Higher)
+REQ: aqa-gcse-biology:4.5.4.2.a @1
+REQ: aqa-gcse-biology:4.5.4.2.b @1
+REQ: aqa-gcse-biology:4.5.4.2.c @1
+REQ: aqa-gcse-biology:4.5.4.2.d @2
+REQ: aqa-gcse-biology:4.5.4.2.e @3
+PRE: Plant hormones
+H: Uses of auxins (Higher) @1
+HOOK: A gardener snips a stem off a plant, dips the cut end in a powder and pushes it into compost. A few weeks later it has roots of its own. What was in the powder?
+P: Plant growth hormones are widely used in **agriculture** (farming) and **horticulture** (growing fruit, vegetables and flowers). **Auxins** have three main uses:
+D: bio-gcse-auxin-uses
+- **Weed killers**: many synthetic auxins are used as herbicides, to kill weeds.
+- **Rooting powders**: a cutting dipped in auxin grows roots, so new plants can be grown from cuttings.
+- **Tissue culture**: auxins promote growth when new plants are grown from small pieces of plant tissue.
+!: "Rooting powder is a fertiliser." Rooting powder contains a hormone, auxin, which makes the cutting grow roots. It doesn't supply mineral ions.
+M1@1: Why is a cutting dipped in rooting powder? | Auxin in it makes roots grow | Ethene in it ripens the cutting | It kills weeds near the cutting | It ends the cutting's dormancy | Rooting powder contains auxin, which makes the cutting grow roots.
+SA1@1: Give three uses of auxins. | As weed killers, in rooting powders and to promote growth in tissue culture. | Weed killers ; Rooting powders ; Tissue culture
+K: **Auxins** are used as **weed killers**, in **rooting powders** for cuttings, and to promote growth in **tissue culture**.
+H: Uses of ethene (Higher) @2
+P: Fruit is often grown far from where it is sold. The **food industry** uses **ethene** to control ripening, so fruit arrives in shops ripe but not spoiled.
+D: bio-gcse-ethene-ripening
+- The fruit is **picked unripe**.
+- While it is **stored and transported**, ripening is controlled.
+- **Ethene** is **added** when the fruit is needed, and it ripens, **ripe for sale**.
+!: "Ethene stops fruit ripening." Ethene speeds up ripening. Growers control ripening by controlling when the fruit meets ethene.
+M2@2: Why is ethene added to unripe fruit before it goes on sale? | It makes the fruit ripen | It stops the fruit ripening | It makes the fruit bigger | It makes seeds germinate | Ethene controls ripening: adding it makes the fruit ripen, ready to sell.
+SA2@2: Explain why fruit is often picked unripe and later treated with ethene. | Unripe fruit can be stored and transported with ripening controlled; ethene then makes it ripen when it is needed. | Stored and transported unripe ; Ethene ripens it when needed
+K: **Ethene** controls ripening: fruit is **picked unripe**, **stored and transported**, then ripened with ethene when needed.
+H: Uses of gibberellins (Higher) @3
+P: Growers use **gibberellins** in three ways:
+D: bio-gcse-gibberellin-uses
+- To **end seed dormancy**: seeds that would otherwise stay dormant are made to germinate.
+- To **promote flowering**.
+- To make **bigger fruit**: for example, grapes are routinely treated with gibberellins to make them larger.
+!: "Gibberellins make fruit ripen." Ethene controls ripening. Gibberellins can increase the size of fruit.
+M3@3: Grapes are treated with gibberellins. What is the effect? | The fruit grows larger | The fruit ripens sooner | The vines grow roots | Weeds nearby are killed | Gibberellins can increase fruit size; grapes are routinely treated to make bigger fruit.
+SA3@3: Give three uses of gibberellins. | To end seed dormancy, to promote flowering and to give bigger fruit. | End seed dormancy ; Promote flowering ; Bigger fruit
+K: **Gibberellins**: **end seed dormancy**, **promote flowering**, **bigger fruit**.
+EXAM3#biology-u15-88-e1@1: Describe three ways in which auxins are used. | 3 | Auxins are used as weed killers. They are used in rooting powders, so cuttings grow roots. They promote growth in tissue culture. | Weed killers ; Rooting powders for cuttings ; Promote growth in tissue culture | Saying auxins ripen fruit ; Saying auxins end dormancy |  | Describe means give each use. One mark for each use.
+EXAM2#biology-u15-88-e2@2: Explain how ethene is used by the food industry. | 2 | Fruit is picked unripe and its ripening is controlled while it is stored and transported. Ethene is then added to make it ripen when it is needed. | Ripening controlled during storage and transport ; → Ethene added to ripen it when needed | Saying ethene stops ripening ; Confusing ethene with gibberellins |  | Explain means say what is done and why. One mark each.
+EXAM3#biology-u15-88-e3@3: Describe how gibberellins are used to control plant growth. | 3 | Gibberellins are used to end seed dormancy, so seeds germinate. They are used to promote flowering. They give bigger fruit, for example in grapes. | End seed dormancy ; Promote flowering ; Bigger fruit | Saying gibberellins ripen fruit ; Saying they are weed killers |  | Describe means give the uses. One mark for each use.
+EV: established | Many synthetic auxins are used as herbicides, and auxin is used as a rooting hormone to promote roots on cuttings; growers control the timing of fruit ripening with ethylene (ethene); gibberellins break seed dormancy, and grapes are routinely treated with them to produce larger fruit.
+EV: established | The specification states that auxins promote growth in tissue culture and that gibberellins can be used to promote flowering.
+T: Agriculture | Farming
+T: Horticulture | Growing fruit, vegetables and flowers
+T: Weed killer | A chemical that kills weeds, also called a herbicide
+T: Rooting powder | A powder containing auxin that makes cuttings grow roots
+T: Tissue culture | Growing new plants from small pieces of plant tissue
+T: Dormancy | A resting state in which a seed doesn't germinate
+Q: Name three uses of auxins. | Weed killers, rooting powders and tissue culture.
+Q: What does rooting powder make a cutting do? | Grow roots.
+Q: Which hormone is used to control fruit ripening? | Ethene.
+Q: When is ethene added to stored fruit? | When the fruit is needed for sale.
+Q: Name three uses of gibberellins. | Ending seed dormancy, promoting flowering and increasing fruit size.
+Q: Which fruit is routinely treated with gibberellins? | Grapes.
+SUM: Plant hormones are used in agriculture and horticulture (Higher).
+SUM: Auxins are used as weed killers, in rooting powders and in tissue culture.
+SUM: Ethene controls fruit ripening during storage and transport.
+SUM: Gibberellins end seed dormancy, promote flowering and increase fruit size.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.4.2 "Use of plant hormones" (biology only, Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", Growth Responses: synthetic auxins as herbicides; auxin as a rooting hormone for cuttings; gibberellins break dormancy and enlarge grapes; growers control ripening with ethylene | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
+
 ## Sampling with quadrats and transects
 TIER: AI-checked
 S: This is the ninth required practical in GCSE Biology: estimating the population of a common plant, then finding out how a factor such as light affects where it grows. You can't count every daisy in a field, so ecologists count them in small sample areas and scale up. This lesson covers random sampling with quadrats, estimating a population, sampling along a transect, using mean, median and mode, and evaluating fieldwork.
