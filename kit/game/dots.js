@@ -415,6 +415,26 @@ export function useFreezes(list = [], { now = Date.now(), freeze = {} } = {}) {
   return { freeze: { n: n - saved.length, used: all.slice(-60) }, saved, run: checkInStreak(list, { now: now - DAY, frozen: all }).run };
 }
 
+// ---------- the story: a year of days across every tracker ----------
+/** every day of a year as one dot for everything tracked: how much of the day was checked in (0–4: none, some, half,
+ *  most, all), whether it was perfect, and whether a shield covered it. Private trackers don't count, as on Today.
+ *  { months: [[{ d, day, done, total, lvl, perfect, shield, future, today }]], stats: { days, perfect, best, shields } } */
+export function yearInDots(list = [], { year, now = Date.now(), frozen = [] } = {}) {
+  const open = list.filter((x) => !x.tracker.sensitive), ice = new Set(frozen), today = dayKey(now);
+  year ??= new Date(now).getFullYear();
+  let days = 0, perfect = 0, best = 0, run = 0, shields = 0;
+  const months = Array.from({ length: 12 }, (_, m) => Array.from({ length: new Date(year, m + 1, 0).getDate() }, (_, i) => {
+    const d = dayKey(new Date(year, m, i + 1, 12).getTime()), future = d > today;
+    if (future) return { d, day: i + 1, done: 0, total: 0, lvl: 0, perfect: false, shield: false, future, today: false };
+    const c = checkIn(open, d), pct = c.pct, shield = ice.has(d) && c.done === 0;
+    const lvl = !c.done ? 0 : c.perfect ? 4 : pct >= 2 / 3 ? 3 : pct >= 1 / 3 ? 2 : 1;
+    if (c.done) { days++; run++; best = Math.max(best, run); } else if (!shield) run = 0;
+    if (c.perfect) perfect++; if (shield) shields++;
+    return { d, day: i + 1, done: c.done, total: c.total, lvl, perfect: c.perfect, shield, future, today: d === today };
+  }));
+  return { months, stats: { days, perfect, best, shields } };
+}
+
 // ---------- the game: comebacks ----------
 /** the days this year someone checked in after two or more days away (days a shield covered aren't "away"): coming
  *  back is worth celebrating, not just the run. [day keys], oldest first */
