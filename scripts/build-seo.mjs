@@ -30,6 +30,7 @@ import { ws3Pages } from "./seo/ws3.mjs";
 import { clusterPages } from "./seo/clusters.mjs";
 import { libraryIndex, libraryRules } from "./seo/library-pages.mjs";
 import { registry, applySeo } from "./seo/registry.mjs";
+import { applyAudience } from "./seo/audience.mjs";
 import { featurePages, FEATURE_PAGES } from "./seo/features.mjs";
 import { FEATURES, featureSlug } from "../kit/data/features.js";
 import { SITES, slugOf } from "../kit/core/site.js";
@@ -268,7 +269,7 @@ export async function outputs() {
   // the search identity of every site home (after the course pages, which own their own titles) (scripts/seo/registry.mjs)
   for (const [p, entry] of registry()) {
     const html = files.get(p) ?? await readFile(new URL(p, root), "utf8").catch(() => null); if (html === null) continue;
-    const next = applySeo(html, entry); if (next !== html || files.has(p)) files.set(p, next);
+    const next = applyAudience(applySeo(html, entry), p.split("/")[0]); if (next !== html || files.has(p)) files.set(p, next);
   }
   return files;
 }
