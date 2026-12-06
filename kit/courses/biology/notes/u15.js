@@ -4350,6 +4350,356 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.4 "Contr
 SRC: OpenStax, Biology 2e, section 33.3 "Homeostasis": temperature control centres in the hypothalamus; vasodilation and sweating when too warm; vasoconstriction and shivering when too cold | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/33-3-homeostasis
 SRC: OpenStax, Anatomy and Physiology 2e, section 24.6 "Energy and Heat Balance": sweat evaporating on the skin cools its surface; core temperature is around 36.5–37.5 °C | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance
 
+## The endocrine system
+TIER: AI-checked
+S: Not all of the body's messages travel along nerves. Hormones are chemical messengers carried in the blood, and they control growth, blood glucose, reproduction and much more. This lesson explains how the endocrine system works, how it differs from the nervous system, where the main glands are, and why the pituitary is called the master gland.
+LV: GCSE · Foundation and Higher
+O: Describe how glands secrete hormones into the blood, which carries them to target organs
+O: Compare hormonal and nervous control, and explain the role of the pituitary gland
+O: Identify the positions of the main endocrine glands on a diagram of the body
+REQ: aqa-gcse-biology:4.5.3.1.a @1,2
+REQ: aqa-gcse-biology:4.5.3.1.b @1,2
+REQ: aqa-gcse-biology:4.5.3.1.c @2
+REQ: aqa-gcse-biology:4.5.3.1.d @3
+PRE: The nervous system and reflexes
+H: Hormones and glands @1
+HOOK: A fright makes your heart race for minutes afterwards, long after the danger has gone. Why does that feeling last so much longer than a reflex?
+P: The **endocrine system** is made up of **glands**. Each gland **secretes** (releases) chemicals called **hormones**, which pass **directly** into the **blood**.
+D: bio-gcse-hormone-route
+P: The blood carries a hormone all round the body, but it only affects particular organs, its **target organs**. When it reaches a target organ, the hormone causes a response there.
+!: "Hormones travel along nerves." Hormones are carried in the blood. Nerves carry electrical impulses.
+M1@1: How does a hormone reach its target organ? | It is carried in the blood | It travels along neurones | It diffuses through the skin | It is pumped through the lymph glands | Glands secrete hormones straight into the blood, which carries them to their target organs.
+K: **Glands** secrete **hormones** directly into the **blood**, which carries them to **target organs**, where they cause an effect.
+H: Hormones compared with nerves @2
+P: Both the nervous system and the endocrine system coordinate the body, but they work differently:
+D: bio-gcse-nerves-hormones
+- **Nervous** responses use electrical impulses: they are very **fast**, but don't last long.
+- **Hormonal** responses are **slower**, because the hormone has to travel in the blood, but their effects **last longer**.
+P: The **pituitary gland**, at the base of the brain, is often called the **master gland**. It responds to conditions in the body by releasing several different hormones into the blood. Many of these act on **other glands**, making them release their own hormones.
+D: bio-gcse-master-gland
+!: "The pituitary gland controls everything directly." Many pituitary hormones work through other glands: they stimulate those glands to release their own hormones, which then have the effect.
+M2@2: How do hormonal responses compare with nervous responses? | Slower, but they last longer | Faster, and they last longer | Faster, but they are brief | Slower, and they are brief | Hormones travel in the blood, so their effects are slower to start than nervous responses but last longer.
+SA1@2: Explain why the pituitary gland is called the master gland. | It releases several hormones, many of which act on other glands, stimulating them to release their own hormones. | Releases several hormones ; They act on other glands to release their hormones
+K: Hormonal responses are **slower** than nervous ones but **last longer**. The **pituitary gland** is the **master gland**: its hormones act on **other glands**.
+H: Where the glands are @3
+P: You need to be able to find these glands on a diagram of the body:
+D: bio-gcse-endocrine-glands
+- **Pituitary gland**: at the base of the brain.
+- **Thyroid**: in the neck.
+- **Pancreas**: in the abdomen, below the stomach.
+- **Adrenal gland**: one on top of each kidney.
+- **Ovary**: females have two, low in the abdomen.
+- **Testes**: males have two, outside the abdomen.
+P: Later lessons cover what their hormones do: insulin and glucagon from the pancreas, adrenaline and thyroxine, and the reproductive hormones.
+!: "The adrenal glands are part of the kidneys." They sit on top of the kidneys, but they are separate glands that make hormones.
+M3@3: Where is the thyroid gland? | In the neck | On top of the kidneys | At the base of the brain | Below the stomach | The thyroid is in the neck. The adrenal glands sit on the kidneys, the pituitary at the base of the brain, and the pancreas below the stomach.
+MS4@3: Which glands are found in both males and females? | Pituitary gland ; Thyroid ; Pancreas ; Adrenal gland | Ovary ; Testes | Everyone has a pituitary gland, thyroid, pancreas and adrenal glands. Ovaries are found in females and testes in males.
+K: **Pituitary** (base of brain), **thyroid** (neck), **pancreas** (below stomach), **adrenal glands** (on the kidneys), **ovaries** (female), **testes** (male).
+EXAM3#biology-u15-77-e1@1: Describe how a hormone produces an effect in the body. | 3 | A gland secretes the hormone directly into the blood. The blood carries the hormone round the body. When it reaches its target organ, it produces an effect. | Gland secretes the hormone into the blood ; Carried in the blood ; Produces an effect on a target organ | Saying hormones travel along nerves ; Saying every organ responds |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-77-e2@2: Compare the effects of hormones with the effects of the nervous system. | 2 | Hormonal effects are slower to start than nervous effects. But hormonal effects last longer. | Hormonal effects are slower ; Hormonal effects last longer | Saying hormones are faster ; Only describing one system |  | Compare means say how they differ. One mark for speed, one for how long the effect lasts.
+EXAM2#biology-u15-77-e3@3: Name the glands found in the neck and on top of each kidney. | 2 | The thyroid gland is in the neck. An adrenal gland is on top of each kidney. | Thyroid (in the neck) ; Adrenal gland (on top of each kidney) | Swapping the two ; Naming the pituitary for the neck |  | Name means state the answer. One mark for each gland.
+EV: established | Hormones are released into body fluids, usually blood, which carry them to target cells; the pituitary, the 'master gland', at the base of the brain, releases hormones that regulate other endocrine glands.
+EV: established | The thyroid is in the neck, the adrenal glands on top of each kidney, and the pancreas between the stomach and small intestine.
+T: Endocrine system | The glands that secrete hormones into the blood
+T: Hormone | A chemical messenger, made by a gland, that travels in the blood
+T: Gland | An organ that secretes substances such as hormones
+T: Target organ | An organ that a particular hormone affects
+T: Pituitary gland | The master gland at the base of the brain; its hormones act on other glands
+Q: What is a hormone? | A chemical messenger carried in the blood.
+Q: Where do glands secrete hormones? | Directly into the blood.
+Q: What is a target organ? | An organ that a hormone affects.
+Q: How do hormonal effects compare with nervous ones? | Slower, but they last longer.
+Q: Why is the pituitary called the master gland? | Its hormones act on other glands.
+Q: Where is the pituitary gland? | At the base of the brain.
+Q: Where are the adrenal glands? | On top of the kidneys.
+Q: Which gland is in the neck? | The thyroid.
+SUM: Glands secrete hormones directly into the blood, which carries them to target organs.
+SUM: Hormonal effects are slower than nervous ones, but last longer.
+SUM: The pituitary is the master gland: many of its hormones act on other glands.
+SUM: The pituitary is at the base of the brain, the thyroid in the neck, the adrenal glands on the kidneys.
+SUM: The pancreas is below the stomach; ovaries are in females and testes in males.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.1 "Human endocrine system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, sections 37.1 "Types of Hormones" and 37.5 "Endocrine Glands": hormones are carried in the blood to target cells; the pituitary, the 'master gland', regulates other glands; positions of the thyroid, adrenal glands and pancreas | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
+
+## Controlling blood glucose
+TIER: AI-checked
+S: After a big meal, glucose floods into your blood; hours later, after exercise, it could run low. Yet your blood glucose stays within a narrow range. This lesson explains how the pancreas does this with the hormone insulin and, for Higher tier, how glucagon works with insulin in a negative feedback cycle.
+LV: GCSE · Foundation and Higher
+O: Describe how the pancreas monitors blood glucose and releases insulin when it is too high
+O: Explain how insulin lowers blood glucose, and how glucose is stored as glycogen
+O: Explain how glucagon and insulin work together by negative feedback (Higher)
+REQ: aqa-gcse-biology:4.5.3.2.a @1
+REQ: aqa-gcse-biology:4.5.3.2.b @1,2
+REQ: aqa-gcse-biology:4.5.3.2.c @2
+REQ: aqa-gcse-biology:4.5.3.2.h @3
+REQ: aqa-gcse-biology:4.5.3.2.i @3
+PRE: The endocrine system
+PRE: Homeostasis
+H: The pancreas and insulin @1
+HOOK: A sugary drink sends glucose into your blood within minutes, yet two hours later your blood glucose is back to where it started. Where did all that glucose go?
+P: Cells need a steady supply of **glucose** for **respiration**, so the **blood glucose concentration** is kept within a narrow range. It is **monitored** and **controlled** by the **pancreas**, which acts as both the receptor and the coordination centre.
+P: After a meal, glucose is absorbed from the gut and the blood glucose concentration **rises**. The pancreas detects this and releases the hormone **insulin** into the blood.
+D: bio-gcse-glucose-feedback
+!: "Insulin is a kind of sugar." Insulin is a hormone: a chemical messenger that makes cells take in glucose.
+M1@1: Which organ monitors the blood glucose concentration? | The pancreas | The liver | The kidneys | The pituitary gland | The pancreas monitors blood glucose and releases insulin when the concentration is too high.
+K: The **pancreas** monitors **blood glucose**. When it rises, the pancreas releases **insulin**.
+H: How insulin works @2
+P: Insulin travels in the blood to its target cells. It makes **glucose move out of the blood** and **into cells**, so the blood glucose concentration falls.
+P: In **liver** and **muscle** cells, extra glucose is turned into **glycogen**, an insoluble storage substance. Storing it as glycogen keeps it out of the blood until it is needed.
+D: bio-gcse-glucose-meal
+P: The graph shows a typical pattern: after a meal, blood glucose rises, insulin is released, and the level falls back to normal within about two hours.
+!: "Insulin breaks down glucose." Insulin makes glucose leave the blood and enter cells, which use it in respiration or store it as glycogen.
+M2@2: What does insulin cause to happen? | Glucose moves from the blood into cells | Glycogen is broken down into glucose | Glucose is released from the liver | The pancreas stops making hormones | Insulin makes glucose move from the blood into cells; liver and muscle cells store extra glucose as glycogen.
+SA1@2: Explain how insulin lowers the blood glucose concentration. | Insulin makes glucose move from the blood into cells. In liver and muscle cells, extra glucose is converted to glycogen for storage. | Glucose moves from the blood into cells ; Converted to glycogen (in liver and muscle cells)
+K: **Insulin** makes glucose move **from the blood into cells**. Liver and muscle cells store extra glucose as **glycogen**.
+H: Glucagon and negative feedback (Higher) @3
+P: When blood glucose falls **too low**, for example after exercise or a long time without food, the pancreas releases a different hormone, **glucagon**.
+D: bio-gcse-insulin-glucagon
+P: Glucagon makes **glycogen** be converted back into **glucose**, which is **released into the blood**, so the concentration rises again.
+P: Insulin and glucagon work together in a **negative feedback** cycle. A rise in blood glucose triggers insulin, which brings it down; a fall triggers glucagon, which brings it up. As the level returns to normal, less of each hormone is released. Each change is reversed, so blood glucose is kept close to its normal level.
+!: "Glucagon and glycogen are the same thing." Glucagon is a hormone from the pancreas. Glycogen is the storage substance it causes to be broken down.
+M3@3: What does glucagon do? | Causes glycogen to be converted into glucose | Causes glucose to move into cells | Causes glucose to be stored as glycogen | Causes the pancreas to make insulin | Glucagon is released when blood glucose is too low; it makes the liver break glycogen down into glucose, which enters the blood.
+SA2@3: Explain how insulin and glucagon keep the blood glucose concentration steady. | If glucose rises, insulin is released and glucose moves into cells. If glucose falls, glucagon is released and glycogen is converted into glucose. This negative feedback reverses each change. | Rise: insulin, glucose into cells ; Fall: glucagon, glycogen converted to glucose ; Negative feedback reverses each change
+K: **Glucagon** (Higher): when glucose is **too low**, glycogen is converted to **glucose** and released. **Insulin** and **glucagon** work by **negative feedback**.
+EXAM3#biology-u15-78-e1@2: Describe how the blood glucose concentration returns to normal after a meal. | 3 | The pancreas detects the rise in blood glucose and releases insulin. Insulin makes glucose move from the blood into cells. Liver and muscle cells convert excess glucose to glycogen for storage. | Pancreas releases insulin ; Glucose moves from the blood into cells ; Converted to glycogen in liver and muscle cells | Saying glucagon is released after a meal ; Saying insulin breaks down glucose |  | Describe means give the steps. One mark for each step.
+EXAM3#biology-u15-78-e2@3: Explain how the body responds to a low blood glucose concentration. | 3 | The pancreas detects the low concentration and releases glucagon. Glucagon causes glycogen to be converted into glucose. This glucose is released into the blood, so the concentration rises. | Pancreas releases glucagon ; Glycogen converted into glucose ; → Glucose released into the blood, so the level rises | Saying insulin is released ; Mixing up glucagon and glycogen |  | Explain means give each step and why. One mark for the hormone, one for its effect, one for the result.
+EXAM2#biology-u15-78-e3@3: Explain why insulin and glucagon are said to work by negative feedback. | 2 | A change in blood glucose triggers the hormone that reverses it: a rise triggers insulin, which lowers it; a fall triggers glucagon, which raises it. | A rise triggers insulin (which lowers it) or a fall triggers glucagon (which raises it) ; → Each change is reversed | Saying both hormones raise blood glucose ; Not saying the change is reversed |  | Explain means give the reason. One mark for the hormones' effects, one for linking them to reversing the change.
+EV: established | Insulin from the pancreatic beta cells lowers blood glucose by increasing glucose uptake by cells and glycogen synthesis in liver and muscle; glucagon stimulates the breakdown of glycogen to glucose; insulin release is controlled by negative feedback.
+T: Insulin | A hormone from the pancreas that lowers blood glucose
+T: Glucagon | A hormone from the pancreas that raises blood glucose
+T: Glycogen | A storage carbohydrate made from glucose in liver and muscle cells
+T: Blood glucose concentration | How much glucose is dissolved in the blood
+Q: Which organ controls blood glucose? | The pancreas.
+Q: When is insulin released? | When blood glucose is too high.
+Q: What does insulin do? | Makes glucose move from the blood into cells.
+Q: Where is glycogen stored? | In liver and muscle cells.
+Q: When is glucagon released? | When blood glucose is too low.
+Q: What does glucagon do? | Causes glycogen to be converted into glucose.
+Q: What is the difference between glucagon and glycogen? | Glucagon is a hormone; glycogen is a storage carbohydrate.
+Q: How do insulin and glucagon work together? | By negative feedback, each reversing a change.
+SUM: The pancreas monitors and controls blood glucose.
+SUM: When glucose is too high, insulin makes it move from the blood into cells.
+SUM: Liver and muscle cells store extra glucose as glycogen.
+SUM: When glucose is too low, glucagon causes glycogen to be converted to glucose (Higher).
+SUM: Insulin and glucagon work by negative feedback to keep blood glucose steady.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.2 "Control of blood glucose concentration" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes": insulin lowers blood glucose by increasing glucose uptake; glucagon stimulates glycogen breakdown to glucose; negative feedback | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes
+
+## Diabetes
+TIER: AI-checked
+S: Millions of people in the UK live with diabetes, a condition in which blood glucose isn't controlled properly. This lesson compares the two main types, Type 1 and Type 2, explains why each happens and how it is treated, and shows how to read graphs of blood glucose in people with and without diabetes.
+LV: GCSE · Foundation and Higher
+O: Describe why Type 1 diabetes happens and its usual treatment
+O: Describe the cause of Type 2 diabetes, its risk factor and its treatment, and compare the two types
+O: Interpret graphs of blood glucose in people with and without diabetes
+REQ: aqa-gcse-biology:4.5.3.2.d @1
+REQ: aqa-gcse-biology:4.5.3.2.e @2
+REQ: aqa-gcse-biology:4.5.3.2.f @1,2
+REQ: aqa-gcse-biology:4.5.3.2.g @3
+PRE: Controlling blood glucose
+H: Type 1 diabetes @1
+HOOK: Some people with diabetes inject insulin every day; others manage theirs mainly by changing what they eat. Why do the two groups need such different treatments?
+P: As the Controlling blood glucose lesson showed, insulin from the pancreas brings a high blood glucose concentration back down. In **diabetes**, this control fails.
+D: bio-gcse-diabetes-types
+P: In **Type 1 diabetes**, the **pancreas** doesn't make **enough insulin**. Without insulin, glucose can't move into cells properly, so the **blood glucose** concentration rises and stays **high**: it isn't controlled.
+P: Type 1 diabetes is normally treated with **insulin injections**, which replace the missing insulin. People also check their blood glucose regularly and match their insulin to what they eat and how active they are.
+!: "Type 1 diabetes is caused by eating too much sugar." In Type 1, the pancreas doesn't make enough insulin. Diet doesn't cause it.
+M1@1: What is the cause of Type 1 diabetes? | The pancreas makes too little insulin | Body cells stop responding to insulin | The liver stops making glycogen | The kidneys release too much glucose | In Type 1 diabetes, the pancreas doesn't produce enough insulin, so blood glucose isn't controlled.
+K: **Type 1**: the **pancreas** makes too little **insulin**; blood glucose stays **high**. Treated with **insulin injections**.
+H: Type 2 diabetes @2
+P: In **Type 2 diabetes**, the pancreas still makes insulin, but the body's **cells no longer respond** to it properly. So glucose isn't taken into cells as it should be, and blood glucose stays high.
+D: bio-gcse-diabetes-treatment
+- **Treatment**: commonly a **diet** that controls how much **carbohydrate** is eaten, and a regular **exercise** routine. Some people also need medicines.
+- **Risk factor**: **obesity** increases the risk of developing Type 2 diabetes. Losing weight and being more active can improve it.
+P: **Comparing** the two: in Type 1 there is too little insulin; in Type 2 there is insulin, but cells don't respond to it. Type 1 needs insulin injections; Type 2 is usually controlled with diet and exercise.
+!: "People with Type 2 diabetes don't make insulin." They usually do. The problem is that their cells no longer respond to it properly.
+M2@2: Which of these increases the risk of Type 2 diabetes? | Obesity | Insulin injections | A low-sugar diet | Regular exercise | Obesity raises the chance of developing Type 2. A carbohydrate-controlled diet and exercise are treatments.
+SA1@2: Compare what goes wrong in Type 1 and in Type 2 diabetes. | In Type 1 the pancreas makes too little insulin. In Type 2 insulin is made, but body cells no longer respond to it. | Type 1: too little insulin made ; Type 2: cells no longer respond to insulin
+K: **Type 2**: **cells** no longer **respond** to insulin. Treated with a **carbohydrate**-controlled **diet** and **exercise**. **Obesity** is a **risk factor**.
+H: Reading the graphs @3
+P: Graphs of blood glucose against time after a meal show the difference diabetes makes:
+D: bio-gcse-glucose-diabetes
+- **Without diabetes**: glucose rises a little, insulin is released, and it falls back to normal within about two hours.
+- **With untreated diabetes**: glucose starts higher, rises much further and stays high for longer, because too little insulin is acting.
+P: When reading such a graph, compare the starting level, the highest point (peak), and how long it takes to return to normal. Give values with units, for example mmol/dm³.
+!: "If the blood glucose of a person with diabetes falls a little, it is under control." Compare it with a person without diabetes: it still peaks far higher and stays high far longer.
+M3@3: On a graph, how does blood glucose after a meal differ in a person with untreated diabetes? | It peaks higher and stays high for longer | It peaks lower and falls back sooner | It stays exactly at the starting level | It falls below normal straight away | Without enough insulin, glucose rises much higher and takes much longer to come down.
+NUM1@3: A person's blood glucose rises from 5.0 to 8.2 mmol/dm³ after a meal. Calculate the increase in mmol/dm³. | 3.2 | 0.01 | mmol/dm³ | Increase = 8.2 − 5.0 = 3.2 mmol/dm³.
+K: On a graph, untreated diabetes means a **higher** start, a **higher peak** and a **slower return** to normal.
+EXAM4#biology-u15-79-e1@2: Compare Type 1 and Type 2 diabetes, including how each is treated. | 4 | In Type 1 diabetes the pancreas makes too little insulin; in Type 2 the cells of the body stop responding to insulin. Type 1 is treated with insulin injections. Type 2 is treated with a carbohydrate-controlled diet and exercise. | Type 1: too little insulin made ; Type 2: cells no longer respond to insulin ; Type 1 treated with insulin injections ; Type 2 treated with diet and exercise | Saying Type 2 makes no insulin ; Mixing up the treatments |  | Compare means give similarities or differences. One mark for each cause and each treatment.
+EXAM2#biology-u15-79-e2@2: Suggest why being obese makes Type 2 diabetes more likely, and how the risk could be reduced. | 2 | Obesity increases the risk of body cells no longer responding to insulin. Losing weight, with a controlled diet and exercise, reduces the risk. | Obesity increases the risk (cells stop responding to insulin) ; Losing weight through diet and exercise reduces the risk | Saying obesity stops the pancreas making insulin ; Suggesting insulin injections to prevent it |  | Suggest means apply what you know. One mark for the link, one for a way to reduce the risk.
+EXAM2#biology-u15-79-e3@3: Describe how blood glucose after a meal differs in a person with untreated diabetes compared with a person without diabetes. | 2 | In the person with diabetes, blood glucose rises to a much higher peak. It also stays high for longer instead of returning to normal within about two hours. | Rises to a much higher peak ; Stays high for longer (doesn't return to normal) | Only describing one person ; Not comparing the peaks |  | Describe means say what the graph shows. One mark for the peak, one for how long it stays high.
+EV: established | In type 1 diabetes the pancreatic beta cells do not produce insulin and insulin is given by injection or infusion; in type 2 diabetes cells become resistant to insulin, most people with it are overweight or obese, and weight loss and physical activity help.
+T: Diabetes | A condition in which blood glucose isn't controlled properly
+T: Type 1 diabetes | The pancreas makes too little insulin
+T: Type 2 diabetes | Body cells no longer respond properly to insulin
+T: Risk factor | Something that increases the chance of developing a disease
+Q: What is the cause of Type 1 diabetes? | The pancreas makes too little insulin.
+Q: How is Type 1 diabetes treated? | With insulin injections.
+Q: What is the cause of Type 2 diabetes? | Body cells no longer respond to insulin.
+Q: How is Type 2 diabetes treated? | A carbohydrate-controlled diet and exercise.
+Q: What increases the risk of Type 2 diabetes? | Obesity.
+Q: In which type is insulin still made? | Type 2.
+Q: How does diabetes show on a blood glucose graph? | A higher peak that stays high for longer.
+Q: What units is blood glucose often measured in? | mmol/dm³.
+SUM: In Type 1 diabetes the pancreas makes too little insulin; it is treated with insulin injections.
+SUM: In Type 2 diabetes cells no longer respond to insulin; it is treated with diet and exercise.
+SUM: Being obese increases the risk of Type 2 diabetes.
+SUM: Without control, blood glucose stays high.
+SUM: On a graph, untreated diabetes gives a higher peak that takes longer to fall.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.2 "Control of blood glucose concentration" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Anatomy and Physiology 2e, section 17.9 "The Endocrine Pancreas": type 1 diabetes, beta cells do not produce insulin, treated with insulin; type 2, cells resistant to insulin, linked to obesity, helped by weight loss and exercise | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas
+
+## Water balance and the kidneys
+TIER: AI-checked
+S: You lose water every time you breathe out, sweat or go to the toilet, yet the water content of your body stays steady. This lesson explains why the concentration of body fluids matters to cells, the ways water leaves the body, and how the kidneys make urine by filtering the blood and taking back what the body needs.
+LV: GCSE · Foundation and Higher (biology only)
+O: Explain how osmotic changes in body fluids affect cells
+O: Describe the routes by which the body loses water, ions and urea, and which losses are controlled
+O: Describe how the kidneys make urine by filtration and selective reabsorption, and interpret data on it
+REQ: aqa-gcse-biology:4.5.3.3.a @1
+REQ: aqa-gcse-biology:4.5.3.3.f @1
+REQ: aqa-gcse-biology:4.5.3.3.b @2
+REQ: aqa-gcse-biology:4.5.3.3.c @2
+REQ: aqa-gcse-biology:4.5.3.3.d @2
+REQ: aqa-gcse-biology:4.5.3.3.e @2
+REQ: aqa-gcse-biology:4.5.3.3.h @3
+REQ: aqa-gcse-biology:4.5.3.3.i @3
+REQ: aqa-gcse-biology:4.5.3.3.j @3
+PRE: Homeostasis
+H: Why water balance matters @1
+HOOK: On a hot day you sweat a lot and your urine becomes dark and small in volume. On a cold day, after lots of drinks, it is pale and plentiful. What is your body adjusting, and why?
+P: The body's cells are bathed in fluid. Water moves into or out of cells by **osmosis**, depending on how concentrated that fluid is:
+- If the body fluid becomes too **dilute**, cells **gain** water and **swell**.
+- If it becomes too **concentrated**, cells **lose** water and **shrivel**.
+P: Either way, if cells gain or lose too much water, they **don't work efficiently**. So the body keeps the concentration of its fluids steady: one of the jobs of homeostasis.
+!: "Drinking extra water can only be good for you." If body fluids become too dilute, cells take in too much water by osmosis and can't work properly.
+M1@1: What happens to body cells if the surrounding fluid becomes too concentrated? | They lose water by osmosis and shrivel | They gain water by osmosis and swell | They gain glucose by diffusion | Nothing, because cells control their own water | Water moves by osmosis out of the cells into the more concentrated fluid, so the cells shrivel and don't work efficiently.
+K: Too **dilute**: cells **gain** water and swell. Too **concentrated**: cells **lose** water and shrivel. Either way they **don't work efficiently**.
+H: How water leaves the body @2
+P: Water, ions and urea leave the body in three ways:
+D: bio-gcse-water-loss
+- **Lungs**: water leaves as water vapour when you **breathe out**.
+- **Skin**: **sweat** contains **water**, **ions** and **urea**.
+- **Kidneys**: **excess** water, ions and urea are removed in **urine**.
+P: The body has **no control** over how much water, ions or urea are lost from the lungs and skin. The **kidneys** are where the losses are **controlled**: they adjust the urine to keep the body's water balance.
+!: "We sweat to get rid of extra water." Sweating cools the body; the water, ions and urea lost in sweat aren't adjusted to keep the water balance. That is the kidneys' job.
+M2@2: Which organ controls how much water is lost from the body? | Kidneys | Lungs | Sweat glands | Liver | Water losses from the lungs and skin aren't controlled. The kidneys adjust how much water is lost in urine.
+MS3@2: What is lost from the body in sweat? | Water ; Ions ; Urea | Glucose ; Red blood cells ; Glycogen | Sweat contains water, ions and urea. Glucose and blood cells stay in the body.
+K: Water lost from the **lungs** (breathing out), **skin** (sweat: water, ions, urea) and **kidneys** (urine). Only the **kidneys** control the losses.
+H: How the kidneys make urine @3
+P: The kidneys make urine in two stages:
+D: bio-gcse-kidney-steps
+- **Filtration**: blood is filtered under pressure. Small molecules, including **water**, **glucose**, **ions** and **urea**, pass out of the blood. Blood cells and large proteins stay behind.
+- **Selective reabsorption**: useful substances are taken **back** into the blood. **All the glucose** is reabsorbed, along with **some ions** and **some water**: as much as the body needs.
+P: What is left, the **urea** with excess water and ions, forms **urine**, which is stored in the bladder.
+D: bio-gcse-reabsorbed
+P: Data about filtration often come as tables or bar charts showing how much glucose, ions and urea there are before and after filtration, or in the urine. Glucose is filtered but none is normally found in urine, because it is all reabsorbed; urea is concentrated in urine.
+!: "The kidneys only filter out the waste." Filtration removes useful substances too, such as glucose. They are then taken back by selective reabsorption.
+M3@3: Why is there normally no glucose in urine? | All the filtered glucose is reabsorbed | Glucose is too large to be filtered | Glucose is broken down in the bladder | Glucose leaves the body in sweat instead | Glucose is filtered out of the blood, but all of it is then reabsorbed, so none is normally left in urine.
+SA1@3: Describe how the kidneys produce urine. | The blood is filtered, so small molecules such as water, glucose, ions and urea pass out of it. Useful substances, all the glucose and some ions and water, are reabsorbed. The rest forms urine. | Blood is filtered ; Selective reabsorption of glucose, some ions and some water ; The rest forms urine
+K: **Filtration**, then **selective reabsorption** of **all the glucose**, **some ions** and **some water**. Urine: **urea**, excess water and ions.
+EXAM2#biology-u15-80-e1@1: Explain why it is important to keep the water content of body fluids steady. | 2 | If the fluids become too dilute or too concentrated, cells gain or lose water by osmosis. Cells that gain or lose too much water do not work efficiently. | Cells gain or lose water by osmosis ; → Cells then don't work efficiently | Saying cells only ever gain water ; Not mentioning osmosis |  | Explain means give the reason. One mark for osmosis, one for the effect on cells.
+EXAM3#biology-u15-80-e2@2: Describe the ways water is lost from the body, and state which of them is controlled. | 3 | Water is lost from the lungs when we breathe out, and in sweat from the skin. Excess water is also removed by the kidneys in urine. Only the loss through the kidneys is controlled. | Lungs, when breathing out ; Skin, in sweat ; Kidneys, in urine (the only controlled loss) | Saying sweat is controlled to keep water balance ; Leaving out the kidneys |  | Describe and state means give the facts. One mark for each route, with the kidneys named as controlled.
+EXAM2#biology-u15-80-e3@3: Explain why glucose is found in the filtrate but not in the urine of a healthy person. | 2 | Glucose is a small molecule, so it is filtered out of the blood. It is then all reabsorbed back into the blood, so none is left in the urine. | Glucose is filtered out of the blood ; → All of it is reabsorbed, so none is left in the urine | Saying glucose isn't filtered ; Saying glucose is broken down |  | Explain means give the reason. One mark for filtration, one for reabsorption.
+EV: established | Water is lost in exhaled air, and water and electrolytes in sweat; the kidneys filter blood in the glomerulus and reabsorb most nutrients, and urea is excreted in urine.
+EV: established | A cell in water tends to swell as it gains water; in a concentrated solution it tends to shrivel.
+T: Osmosis | The movement of water across a partially permeable membrane from a dilute to a more concentrated solution
+T: Filtration | Removing small molecules from the blood under pressure in the kidney
+T: Selective reabsorption | Taking useful substances back into the blood after filtration
+T: Urine | Urea, with excess water and ions, removed by the kidneys
+T: Urea | A waste product, made from excess amino acids, removed in urine
+Q: What happens to cells in a fluid that is too dilute? | They gain water by osmosis and swell.
+Q: How is water lost from the lungs? | In the air breathed out.
+Q: What does sweat contain? | Water, ions and urea.
+Q: Which losses of water can the body control? | Losses through the kidneys.
+Q: What are the two stages of making urine? | Filtration and selective reabsorption.
+Q: What is reabsorbed? | All the glucose, some ions and some water.
+Q: Why is there no glucose in normal urine? | It is all reabsorbed.
+Q: What does urine contain? | Urea, excess water and ions.
+SUM: If cells gain or lose too much water by osmosis, they don't work efficiently.
+SUM: Water leaves via the lungs (breathing out), skin (sweat) and kidneys (urine).
+SUM: Losses from the lungs and skin aren't controlled; the kidneys control the water balance.
+SUM: The kidneys filter the blood, then selectively reabsorb all the glucose, some ions and some water.
+SUM: Urine contains urea with excess water and ions.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.3 "Maintaining water and nitrogen balance in the body" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, sections 41.1 and 41.2: cells swell in water and shrivel in concentrated solutions; water is lost from the lungs and in sweat; the kidneys filter the blood and reabsorb most nutrients | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs
+
+## ADH, urea and kidney failure
+TIER: AI-checked
+S: Your kidneys do more than filter the blood: a hormone tells them how much water to keep, and they remove urea, the waste your liver makes from spare protein. This lesson covers how urea is made and how ADH controls the body's water level (both Higher tier), and how people whose kidneys fail are treated with dialysis or a transplant.
+LV: GCSE · Foundation and Higher (biology only)
+O: Explain how excess amino acids are converted to urea in the liver (Higher)
+O: Describe how ADH changes the permeability of the kidney tubules to control water balance by negative feedback (Higher)
+O: Describe the basic principles of kidney dialysis, and the treatment of kidney failure by transplant
+REQ: aqa-gcse-biology:4.5.3.3.g @1
+REQ: aqa-gcse-biology:4.5.3.3.k @2
+REQ: aqa-gcse-biology:4.5.3.3.l @2
+REQ: aqa-gcse-biology:4.5.3.3.m @3
+PRE: Water balance and the kidneys
+PRE: The endocrine system
+H: Making urea (Higher) @1
+HOOK: A high-protein meal gives you more amino acids than your body can use, and the body can't store the extra. What happens to them?
+P: When proteins are digested, they are broken down into **amino acids**. The body uses some to make new proteins, but any **excess** amino acids can't be stored, so they must be got rid of **safely**.
+D: bio-gcse-deamination
+- In the **liver**, the excess amino acids are **deaminated**: the part containing nitrogen is removed, forming **ammonia**.
+- **Ammonia** is **toxic**, so the liver **immediately** converts it to **urea**, which is much less harmful.
+- The **urea** is carried in the blood to the **kidneys**, which remove it in urine, stored in the **bladder**.
+D: bio-gcse-urea
+!: "Urea is made in the kidneys." Urea is made in the liver. The kidneys remove it from the blood.
+M1@1: Why is ammonia converted to urea straight away? | Ammonia is toxic | Urea is a useful protein | Ammonia can't dissolve in blood | Urea gives the body energy | Ammonia is toxic, so the liver immediately converts it to urea, which can be excreted safely.
+SA1@1: Describe how urea is made in the body. | In the liver, excess amino acids are deaminated, forming ammonia. Ammonia is toxic, so it is converted to urea. | Excess amino acids deaminated in the liver ; Forms ammonia ; Ammonia converted to urea
+K: **Excess amino acids** are **deaminated** in the **liver**, forming toxic **ammonia**, which is converted to **urea** and removed by the **kidneys**.
+H: ADH and water balance (Higher) @2
+P: The amount of water in the body is controlled by a hormone called **ADH**. Its target is the **kidney tubules**, the tubes where reabsorption happens.
+D: bio-gcse-adh-feedback
+- If the blood becomes **too concentrated**, for example after sweating a lot, the **pituitary gland** releases more **ADH**.
+- ADH makes the kidney tubules **more permeable** to water, so **more water** is **reabsorbed** into the blood.
+- The urine becomes smaller in volume and more concentrated, and the blood becomes less concentrated.
+P: This is **negative feedback**: once the blood concentration is back to normal, less ADH is released. If the blood is too dilute, little ADH is released, so less water is reabsorbed and more dilute urine is made.
+!: "ADH makes you produce more urine." ADH makes the tubules reabsorb more water, so less urine is produced, and it is more concentrated.
+M2@2: What effect does ADH have on the kidney tubules? | It makes them more permeable to water | It makes them filter more glucose | It stops them reabsorbing any water | It makes them produce more urea | ADH makes the tubules more permeable to water, so more water is reabsorbed into the blood.
+SA2@2: Explain how ADH helps when the blood is too concentrated. | The pituitary gland releases more ADH. ADH makes the kidney tubules more permeable, so more water is reabsorbed into the blood. | Pituitary releases more ADH ; Tubules more permeable, so more water reabsorbed
+K: **Blood too concentrated** → the **pituitary** releases **ADH** → tubules **more permeable** → **more water reabsorbed**. Controlled by **negative feedback**.
+H: Kidney failure @3
+P: If the kidneys stop working, urea and excess water build up in the blood. There are two treatments:
+D: bio-gcse-kidney-failure
+- **Kidney dialysis**: a machine takes over some of the kidneys' work, in regular sessions.
+- A **kidney transplant**: a healthy kidney from a donor replaces the failed ones. Many patients have dialysis while waiting for a transplant.
+P: The basic principle of dialysis is **diffusion**. The patient's blood flows through the machine, separated from **dialysis fluid** by a thin **membrane**. **Urea** and other wastes **diffuse** across the membrane, out of the blood where they are concentrated and into the fluid, which starts with none. Blood cells are too big to cross, so they stay in the blood.
+D: bio-gcse-dialysis
+!: "Dialysis cures kidney failure." Dialysis removes wastes for a while, so it has to be repeated regularly. It doesn't repair the kidneys.
+M3@3: How does urea get from the blood into the dialysis fluid? | By diffusion across a membrane | By active transport into the blood | By osmosis into the blood cells | It is filtered out by the liver | Urea is concentrated in the blood and absent from the fresh fluid, so it diffuses across the membrane into the fluid.
+SA3@3: Give two ways kidney failure can be treated. | Kidney dialysis, in regular sessions, or a kidney transplant from a donor. | Kidney dialysis ; Kidney transplant
+K: Kidney failure: **dialysis** or a **transplant**. In dialysis, **urea** **diffuses** from the **blood** across a **membrane** into **dialysis fluid**.
+EXAM3#biology-u15-81-e1@1: Explain why excess amino acids are converted to urea. | 3 | Excess amino acids can't be stored. In the liver they are deaminated, forming ammonia. Ammonia is toxic, so it is converted to urea, which can be excreted safely. | Excess amino acids can't be stored ; Deaminated in the liver, forming ammonia ; → Ammonia is toxic, so it is converted to urea | Saying urea is made in the kidneys ; Saying amino acids are stored as urea |  | Explain means give the reasons. One mark for why they must go, one for deamination, one for why urea is made.
+EXAM4#biology-u15-81-e2@2: Describe how the body responds when the blood becomes too concentrated. | 4 | The pituitary gland releases more ADH into the blood. ADH makes the kidney tubules more permeable to water. More water is reabsorbed into the blood. The blood becomes less concentrated, and less ADH is then released. | Pituitary gland releases more ADH ; Kidney tubules become more permeable ; More water reabsorbed into the blood ; Less ADH released as the blood returns to normal (negative feedback) | Saying ADH makes more urine ; Saying the kidney releases ADH |  | Describe means give the steps in order. One mark for each step.
+EXAM2#biology-u15-81-e3@3: Explain how dialysis removes urea from the blood. | 2 | Urea is concentrated in the blood but there is none in the fresh dialysis fluid. So urea diffuses across the membrane from the blood into the fluid. | Urea is concentrated in the blood, absent from the fluid ; → So it diffuses across the membrane into the fluid | Saying urea is pumped out by active transport ; Not mentioning diffusion |  | Explain means give the reason. One mark for the concentration difference, one for diffusion across the membrane.
+EV: established | Ammonia from nitrogenous wastes is toxic and is converted to urea in the liver, which is excreted in urine; ADH, released from the posterior pituitary when body fluids are too concentrated, makes the collecting ducts more permeable to water, and is controlled by negative feedback.
+EV: established | Dialysis removes wastes and excess water from the blood by diffusion; patients may have dialysis until they can have a kidney transplant.
+T: Deamination | Removing the nitrogen-containing part of an amino acid, forming ammonia
+T: Ammonia | A toxic substance made by deamination
+T: ADH | A hormone from the pituitary gland that makes the kidney tubules reabsorb more water
+T: Permeable | Letting substances pass through
+T: Dialysis | Treatment in which a machine removes urea and other wastes from the blood by diffusion
+T: Transplant | Replacing a failed organ with a healthy one from a donor
+Q: Where is urea made? | In the liver.
+Q: What is deamination? | Removing the nitrogen part of excess amino acids, forming ammonia.
+Q: Why is ammonia converted to urea? | Ammonia is toxic.
+Q: Which gland releases ADH? | The pituitary gland.
+Q: When is more ADH released? | When the blood is too concentrated.
+Q: What does ADH do? | Makes the kidney tubules more permeable, so more water is reabsorbed.
+Q: How does urea leave the blood in dialysis? | By diffusion across a membrane.
+Q: Give two treatments for kidney failure. | Dialysis and a kidney transplant.
+SUM: Excess amino acids are deaminated in the liver, forming toxic ammonia, which becomes urea (Higher).
+SUM: The kidneys remove urea from the blood in urine.
+SUM: When the blood is too concentrated, the pituitary releases ADH; the tubules reabsorb more water (Higher).
+SUM: ADH is controlled by negative feedback.
+SUM: Kidney failure is treated by dialysis, in which urea diffuses out of the blood, or by a transplant.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.3 "Maintaining water and nitrogen balance in the body" (biology only; urea and ADH Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, sections 41.4 "Nitrogenous Wastes" and 41.5 "Hormonal Control of Osmoregulatory Functions": ammonia is toxic and is converted to urea in the liver; ADH from the pituitary increases the water permeability of the collecting ducts, with negative feedback | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-5-hormonal-control-of-osmoregulatory-functions
+SRC: OpenStax, Biology 2e, section 41.1 "Osmoregulation and Osmotic Balance": dialysis removes wastes and excess water from the blood by diffusion; patients may dialyse until they are eligible for a kidney transplant | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance
+
 ## Sampling with quadrats and transects
 TIER: AI-checked
 S: This is the ninth required practical in GCSE Biology: estimating the population of a common plant, then finding out how a factor such as light affects where it grows. You can't count every daisy in a field, so ecologists count them in small sample areas and scale up. This lesson covers random sampling with quadrats, estimating a population, sampling along a transect, using mean, median and mode, and evaluating fieldwork.

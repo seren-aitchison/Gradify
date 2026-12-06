@@ -1,0 +1,46 @@
+{
+ "id": "bio-gcse-kidney-steps",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Water balance and the kidneys",
+ "title": "How the kidneys make urine",
+ "caption": "Blood is filtered: small molecules pass out of it. Useful substances, such as all the glucose, some ions and some water, are then reabsorbed. What is left, including urea, becomes urine.",
+ "alt": "Three boxes in a line: filtration (small molecules filtered out of the blood); selective reabsorption (glucose, some ions, some water taken back); urine (urea, excess water and ions).",
+ "description": [
+  "The blood is filtered: water, glucose, ions and urea pass out of it.",
+  "Useful substances are taken back into the blood: all the glucose, and the ions and water the body needs.",
+  "What is left, urea with excess water and ions, forms urine."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "filtration",
+   "sub": "small molecules leave the blood",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "selective reabsorption",
+   "sub": "glucose, some ions, some water",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "urine",
+   "sub": "urea, excess water and ions",
+   "tone": "a4"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  }
+ ]
+}

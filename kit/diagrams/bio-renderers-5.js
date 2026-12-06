@@ -285,3 +285,69 @@ T.skinTemperature = (() => {
     },
   };
 })();
+
+// ------------------------------------------------------------------ endocrine glands, on a female and a male outline
+T.endocrineGlands = (() => {
+  // y positions down the body (head at the top); the facts compare them
+  const G = { head: 50, neck: 92, pituitary: 60, thyroid: 94, pancreas: 150, adrenal: 168, kidney: 186, ovary: 232, testes: 272 };
+  const body = (ox) => P(`M${ox + 70} ${G.neck - 12} L${ox + 70} 100 L${ox + 30} 108 L${ox + 22} 196 L${ox + 34} 196 L${ox + 40} 128 L${ox + 44} 250 L${ox + 54} 318 L${ox + 74} 318 L${ox + 80} 262 L${ox + 86} 318 L${ox + 106} 318 L${ox + 116} 250 L${ox + 120} 128 L${ox + 126} 196 L${ox + 138} 196 L${ox + 130} 108 L${ox + 90} 100 L${ox + 90} ${G.neck - 12}`, { fill: FLESH, op: 0.06, stroke: C.soft, w: 1.4 }) + E(ox + 80, G.head, 28, 32, { fill: FLESH, op: 0.06, stroke: C.soft, w: 1.4 });
+  return {
+    w: 420, h: 330,
+    parts: {
+      "pituitary gland": "At the base of the brain: the 'master gland', whose hormones act on other glands.",
+      thyroid: "In the neck: makes thyroxine.",
+      "adrenal gland": "On top of each kidney: makes adrenaline.",
+      pancreas: "Below the stomach: makes insulin and glucagon, which control blood glucose.",
+      ovary: "In females: makes oestrogen and releases eggs.",
+      testes: "In males: make testosterone and sperm.",
+    },
+    facts: {
+      pituitaryInHead: () => G.pituitary < G.neck - 12,
+      thyroidInNeck: () => Math.abs(G.thyroid - G.neck) < 8,
+      adrenalOnKidney: () => G.adrenal < G.kidney && G.kidney - G.adrenal < 24,
+    },
+    draw() {
+      let s = ""; const m = [];
+      for (const ox of [40, 240]) {
+        s += body(ox);
+        s += E(ox + 62, G.kidney, 8, 13, { fill: C.line, op: 0.18, stroke: C.line, w: 1 }) + E(ox + 98, G.kidney, 8, 13, { fill: C.line, op: 0.18, stroke: C.line, w: 1 });
+        s += part("pituitary gland", this.parts["pituitary gland"], `<circle cx="${ox + 80}" cy="${G.pituitary}" r="5" fill="${C.a3}" stroke="${C.ink}" stroke-width="1"/>`);
+        s += part("thyroid", this.parts.thyroid, P(`M${ox + 72} ${G.thyroid - 4} q8 10 16 0 l0 8 q-8 -4 -16 0 Z`, { fill: C.a4, op: 0.7, stroke: C.ink, w: 1 }));
+        s += part("adrenal gland", this.parts["adrenal gland"], [62, 98].map((x) => P(`M${ox + x - 7} ${G.adrenal + 4} L${ox + x} ${G.adrenal - 5} L${ox + x + 7} ${G.adrenal + 4} Z`, { fill: C.a1, op: 0.7, stroke: C.ink, w: 1 })).join(""));
+        s += part("pancreas", this.parts.pancreas, P(`M${ox + 62} ${G.pancreas + 4} Q${ox + 84} ${G.pancreas - 6} ${ox + 104} ${G.pancreas - 2} Q${ox + 108} ${G.pancreas + 4} ${ox + 102} ${G.pancreas + 6} Q${ox + 84} ${G.pancreas + 4} ${ox + 64} ${G.pancreas + 10} Z`, { fill: YELLOW, op: 0.75, stroke: C.ink, w: 1 }));
+      }
+      s += part("ovary", this.parts.ovary, [62, 98].map((x) => E(40 + x, G.ovary, 6, 5, { fill: FLESH, op: 0.7, stroke: C.ink, w: 1 })).join(""));
+      s += part("testes", this.parts.testes, [74, 86].map((x) => E(240 + x, G.testes, 6, 7, { fill: FLESH, op: 0.7, stroke: C.ink, w: 1 })).join(""));
+      m.push(["pituitary gland", 120, G.pituitary, "L"], ["thyroid", 120, G.thyroid, "L"], ["pancreas", 104, G.pancreas + 2, "L"], ["adrenal gland", 102, G.adrenal, "L"], ["ovary", 102, G.ovary, "L"], ["testes", 332, G.testes, "R"]);
+      const t = [[120, 326, "female", { size: 11, fill: C.soft }], [320, 326, "male", { size: 11, fill: C.soft }]];
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ kidney dialysis: blood and dialysis fluid either side of a membrane
+T.dialysis = (() => {
+  const G = { blood: { urea: 3 }, fluid: { urea: 0 } };
+  return {
+    w: 560, h: 230,
+    parts: {
+      blood: "The patient's blood, passing through the machine; it carries urea and other wastes.",
+      membrane: "A thin membrane between the blood and the fluid: wastes such as urea diffuse across it.",
+      "dialysis fluid": "Starts with no urea, so urea diffuses into it from the blood.",
+      urea: "Diffuses from the blood, where it is concentrated, into the dialysis fluid.",
+    },
+    facts: { ureaOut: () => G.blood.urea > G.fluid.urea },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("blood", this.parts.blood, R(40, 40, 480, 60, { fill: RED, op: 0.16, stroke: RED, w: 1.6 }, 6));
+      s += part("dialysis fluid", this.parts["dialysis fluid"], R(40, 116, 480, 60, { fill: BLUE, op: 0.12, stroke: BLUE, w: 1.6 }, 6));
+      s += part("membrane", this.parts.membrane, L(40, 108, 520, 108, C.ink, 2.4, "6 4"));
+      for (let i = 0; i < 9; i++) s += `<circle cx="${70 + i * 52}" cy="${60 + (i % 2) * 18}" r="6" fill="${RED}" fill-opacity=".7"/>`;
+      let u = ""; for (const x of [150, 270, 390]) u += `<circle cx="${x}" cy="86" r="3.4" fill="${C.a4}"/><circle cx="${x + 14}" cy="90" r="3.4" fill="${C.a4}"/>` + AR(x + 7, 94, x + 7, 136, C.a4, 1.8) + `<circle cx="${x + 7}" cy="150" r="3.4" fill="${C.a4}"/>`;
+      s += part("urea", this.parts.urea, u);
+      m.push(["blood", 60, 50, "L"], ["membrane", 520, 108, "R"], ["dialysis fluid", 60, 160, "L"], ["urea", 404, 90, "R"]);
+      t.push([280, 206, "urea diffuses from the blood into the fluid; blood cells stay in the blood", { size: 10.5 }]);
+      return { s, m, t };
+    },
+  };
+})();

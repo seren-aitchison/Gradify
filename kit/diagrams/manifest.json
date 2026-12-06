@@ -90920,5 +90920,800 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "bio-gcse-adh-feedback": {
+  "title": "ADH and water balance",
+  "caption": "When the blood is too concentrated, the pituitary releases ADH. ADH makes the kidney tubules reabsorb more water, so the blood becomes less concentrated, and less ADH is released: negative feedback.",
+  "alt": "A cycle of four boxes: blood too concentrated; pituitary releases ADH; tubules reabsorb more water; blood less concentrated, so less ADH released.",
+  "description": [
+   "The blood becomes too concentrated, for example after sweating a lot.",
+   "The pituitary gland releases more ADH into the blood.",
+   "ADH makes the kidney tubules more permeable, so more water returns to the blood.",
+   "The blood concentration returns to normal, so less ADH is released."
+  ],
+  "course": "biology",
+  "lesson": "ADH, urea and kidney failure",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: ADH, urea and kidney failure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-deamination": {
+  "title": "From excess protein to urea",
+  "caption": "Excess amino acids can't be stored. In the liver they are deaminated, forming ammonia. Ammonia is toxic, so it is immediately converted to urea, which the kidneys excrete.",
+  "alt": "Four boxes in a line: excess amino acids; deamination in the liver; ammonia (toxic); urea, excreted by the kidneys.",
+  "description": [
+   "Digesting protein can give more amino acids than the body needs.",
+   "In the liver, the excess amino acids are deaminated.",
+   "Deamination forms ammonia, which is toxic.",
+   "The ammonia is immediately converted to urea, which the kidneys excrete safely."
+  ],
+  "course": "biology",
+  "lesson": "ADH, urea and kidney failure",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: ADH, urea and kidney failure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-diabetes-treatment": {
+  "title": "Treating diabetes",
+  "caption": "Type 1 diabetes is normally treated with insulin injections. Type 2 is commonly treated with a carbohydrate-controlled diet and an exercise regime.",
+  "alt": "A box labelled treatment linked to two boxes: Type 1, insulin injections; Type 2, carbohydrate-controlled diet and exercise.",
+  "description": [
+   "Type 1: insulin injections replace the missing insulin.",
+   "Type 2: a carbohydrate-controlled diet and regular exercise."
+  ],
+  "course": "biology",
+  "lesson": "Diabetes",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-diabetes-types": {
+  "title": "Type 1 and Type 2 diabetes",
+  "caption": "In Type 1 diabetes the pancreas doesn't make enough insulin. In Type 2 diabetes the body's cells no longer respond properly to insulin.",
+  "alt": "A box labelled diabetes linked to two boxes: Type 1 (pancreas makes too little insulin; treated with insulin injections); Type 2 (cells don't respond to insulin; treated with diet and exercise; obesity is a risk factor).",
+  "description": [
+   "Type 1: the pancreas makes too little insulin. Treated with insulin injections.",
+   "Type 2: body cells no longer respond to insulin. Treated with a carbohydrate-controlled diet and exercise; obesity is a risk factor."
+  ],
+  "course": "biology",
+  "lesson": "Diabetes",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-dialysis": {
+  "title": "Kidney dialysis",
+  "caption": "In dialysis, the patient's blood passes through a machine, separated from dialysis fluid by a thin membrane. Urea and other wastes diffuse out of the blood into the fluid, while blood cells stay in the blood.",
+  "alt": "A channel of blood above a channel of dialysis fluid, separated by a dashed membrane. Blood cells stay in the blood; urea particles cross the membrane into the fluid.",
+  "description": [
+   "Blood and dialysis fluid are separated by a membrane.",
+   "Urea diffuses from the blood into the fluid.",
+   "Blood cells stay in the blood."
+  ],
+  "course": "biology",
+  "lesson": "ADH, urea and kidney failure",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: ADH, urea and kidney failure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"dialysis\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "urea diffuses from the blood into the fluid",
+    "ok": true,
+    "detail": "ureaOut"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-endocrine-glands": {
+  "title": "Where the endocrine glands are",
+  "caption": "The pituitary gland sits at the base of the brain, the thyroid in the neck, the pancreas below the stomach and an adrenal gland on top of each kidney. Females have two ovaries; males have two testes.",
+  "alt": "Female and male body outlines. In both: the pituitary gland in the head, the thyroid in the neck, the pancreas across the upper abdomen, an adrenal gland on top of each kidney. The ovaries are low in the female's abdomen; the testes below the male's.",
+  "description": [
+   "Pituitary gland: base of the brain.",
+   "Thyroid: neck.",
+   "Pancreas: below the stomach.",
+   "Adrenal glands: on top of the kidneys.",
+   "Ovaries (female) and testes (male)."
+  ],
+  "course": "biology",
+  "lesson": "The endocrine system",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The endocrine system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"endocrineGlands\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the pituitary gland is in the head",
+    "ok": true,
+    "detail": "pituitaryInHead"
+   },
+   {
+    "name": "the thyroid is in the neck",
+    "ok": true,
+    "detail": "thyroidInNeck"
+   },
+   {
+    "name": "each adrenal gland sits on top of a kidney",
+    "ok": true,
+    "detail": "adrenalOnKidney"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-glucose-diabetes": {
+  "title": "Blood glucose with and without diabetes",
+  "caption": "After the same meal, blood glucose in a person with untreated Type 1 diabetes starts higher, rises much further and stays high for longer, because too little insulin is made. The numbers are illustrative.",
+  "alt": "A graph of blood glucose against time after a meal, with two curves. Without diabetes: from about 5 up to about 8 and back to 5 within two hours. With untreated diabetes: from about 8 up to about 17 at 80 minutes, still well above 8 at three hours.",
+  "description": [
+   "Without diabetes: a small rise, back to normal in about two hours.",
+   "With untreated diabetes: starts higher, rises much further and stays high.",
+   "The values are illustrative."
+  ],
+  "course": "biology",
+  "lesson": "Diabetes",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "with diabetes the peak is much higher",
+    "ok": true,
+    "detail": "8+9*exp(-((x-80)/70)^2) at 80 = 17; expected 16–18"
+   },
+   {
+    "name": "with diabetes it stays high",
+    "ok": true,
+    "detail": "8+9*exp(-((x-80)/70)^2) at 180 = 9.17; expected 8.5–12"
+   },
+   {
+    "name": "without diabetes it returns to normal",
+    "ok": true,
+    "detail": "5+3*exp(-((x-45)/30)^2) at 180 = 5; expected 4.5–5.5"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-glucose-feedback": {
+  "title": "Controlling blood glucose",
+  "caption": "When blood glucose rises, the pancreas releases insulin and glucose moves into cells. When it falls too low, the pancreas releases glucagon and glucose is released from the liver. Either way it returns to normal.",
+  "alt": "A cycle of four boxes: blood glucose rises; pancreas releases insulin; glucose moves into cells and is stored as glycogen; blood glucose falls back to normal.",
+  "description": [
+   "After a meal, blood glucose concentration rises.",
+   "The pancreas detects the rise and releases insulin.",
+   "Glucose moves from the blood into cells; liver and muscle cells store it as glycogen.",
+   "Blood glucose falls back to normal."
+  ],
+  "course": "biology",
+  "lesson": "Controlling blood glucose",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Controlling blood glucose"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-glucose-meal": {
+  "title": "Blood glucose after a meal",
+  "caption": "In a person without diabetes, blood glucose rises after a meal, insulin is released, and the level falls back to normal within about two hours. The numbers are illustrative.",
+  "alt": "A graph of blood glucose concentration against time after a meal. It starts at about 5, rises to a peak of about 8 at 45 minutes, and falls back to about 5 by 120 minutes.",
+  "description": [
+   "Before the meal: about 5 mmol/dm³.",
+   "After the meal it rises to a peak at about 45 minutes.",
+   "Insulin brings it back down to about 5 within two hours.",
+   "The values are illustrative."
+  ],
+  "course": "biology",
+  "lesson": "Controlling blood glucose",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Controlling blood glucose"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "glucose peaks after the meal",
+    "ok": true,
+    "detail": "5+3*exp(-((x-45)/30)^2) at 45 = 8; expected 7.5–8.5"
+   },
+   {
+    "name": "it falls back to normal",
+    "ok": true,
+    "detail": "5+3*exp(-((x-45)/30)^2) at 150 = 5; expected 4.5–5.5"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-hormone-route": {
+  "title": "How a hormone works",
+  "caption": "A gland secretes a hormone straight into the blood. The blood carries it all round the body, but it only affects its target organ.",
+  "alt": "Four boxes in a line: gland secretes a hormone; into the bloodstream; reaches the target organ; produces an effect.",
+  "description": [
+   "An endocrine gland secretes a hormone.",
+   "The hormone passes directly into the blood, which carries it round the body.",
+   "It reaches its target organ.",
+   "The target organ responds."
+  ],
+  "course": "biology",
+  "lesson": "The endocrine system",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The endocrine system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-insulin-glucagon": {
+  "title": "Insulin and glucagon",
+  "caption": "Two hormones from the pancreas act in opposite directions. Insulin lowers blood glucose; glucagon raises it.",
+  "alt": "A box labelled pancreas linked to two boxes: glucose too high, insulin (glucose into cells, glycogen stored); glucose too low, glucagon (glycogen to glucose, released into blood).",
+  "description": [
+   "Too high: insulin makes glucose move into cells; liver and muscle cells convert it to glycogen.",
+   "Too low (Higher): glucagon makes the liver convert glycogen to glucose and release it into the blood."
+  ],
+  "course": "biology",
+  "lesson": "Controlling blood glucose",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Controlling blood glucose"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-kidney-failure": {
+  "title": "Treating kidney failure",
+  "caption": "People whose kidneys fail can be treated with kidney dialysis, in regular sessions, or with a kidney transplant.",
+  "alt": "A box labelled kidney failure linked to two boxes: dialysis (a machine removes wastes from the blood, in regular sessions); transplant (a donated kidney).",
+  "description": [
+   "Dialysis: a machine removes urea and excess water from the blood, in regular sessions.",
+   "Transplant: a healthy kidney from a donor replaces the failed ones."
+  ],
+  "course": "biology",
+  "lesson": "ADH, urea and kidney failure",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: ADH, urea and kidney failure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-kidney-steps": {
+  "title": "How the kidneys make urine",
+  "caption": "Blood is filtered: small molecules pass out of it. Useful substances, such as all the glucose, some ions and some water, are then reabsorbed. What is left, including urea, becomes urine.",
+  "alt": "Three boxes in a line: filtration (small molecules filtered out of the blood); selective reabsorption (glucose, some ions, some water taken back); urine (urea, excess water and ions).",
+  "description": [
+   "The blood is filtered: water, glucose, ions and urea pass out of it.",
+   "Useful substances are taken back into the blood: all the glucose, and the ions and water the body needs.",
+   "What is left, urea with excess water and ions, forms urine."
+  ],
+  "course": "biology",
+  "lesson": "Water balance and the kidneys",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Water balance and the kidneys"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-master-gland": {
+  "title": "The pituitary: the master gland",
+  "caption": "The pituitary gland releases hormones in response to conditions in the body. Several of them act on other glands, making those glands release their own hormones.",
+  "alt": "A box labelled pituitary gland linked to three boxes: thyroid; adrenal glands; ovaries or testes.",
+  "description": [
+   "One pituitary hormone stimulates the thyroid.",
+   "Another acts on the adrenal glands.",
+   "Others act on the ovaries or testes."
+  ],
+  "course": "biology",
+  "lesson": "The endocrine system",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The endocrine system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-nerves-hormones": {
+  "title": "Nerves and hormones compared",
+  "caption": "Nervous responses are fast and short-lived; hormonal responses are slower but last longer.",
+  "alt": "A box labelled two control systems linked to two boxes: nervous (electrical impulses, very fast, short-lived); hormonal (chemicals in the blood, slower, longer-lasting).",
+  "description": [
+   "Nervous: electrical impulses along neurones; very fast, but the effect is brief.",
+   "Endocrine: hormones carried in the blood; slower, but the effect lasts longer."
+  ],
+  "course": "biology",
+  "lesson": "The endocrine system",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The endocrine system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-reabsorbed": {
+  "title": "How much of each substance is reabsorbed",
+  "caption": "After filtration, almost all of the glucose, water and ions are reabsorbed, but much less of the urea. The numbers are illustrative.",
+  "alt": "A bar chart of the percentage of each filtered substance that is reabsorbed: glucose 100, water 99, ions 98, urea 45.",
+  "description": [
+   "Glucose: all of it is reabsorbed.",
+   "Water and ions: almost all is reabsorbed.",
+   "Urea: less than half is reabsorbed; the rest leaves in urine.",
+   "The values are illustrative."
+  ],
+  "course": "biology",
+  "lesson": "Water balance and the kidneys",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Water balance and the kidneys"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "glucose is the most reabsorbed",
+    "ok": true,
+    "detail": "computed glucose"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "bio-gcse-water-loss": {
+  "title": "How the body loses water",
+  "caption": "Water leaves the body in three ways. Losses from the lungs and skin aren't controlled; the kidneys adjust how much water, ions and urea are lost in urine.",
+  "alt": "A box labelled water lost linked to three boxes: lungs (water vapour in exhaled air; not controlled); skin (sweat: water, ions and urea; not controlled); kidneys (urine: excess water, ions and urea; controlled).",
+  "description": [
+   "Lungs: water vapour leaves in the air you breathe out. Not controlled.",
+   "Skin: sweat contains water, ions and urea. Not controlled for water balance.",
+   "Kidneys: excess water, ions and urea leave in urine. This is controlled."
+  ],
+  "course": "biology",
+  "lesson": "Water balance and the kidneys",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Water balance and the kidneys"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }
