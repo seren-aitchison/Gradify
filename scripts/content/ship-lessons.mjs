@@ -103,6 +103,9 @@ export async function publish(draftText) {
 
 // every derived file, in dependency order (each step reads what the steps before it wrote)
 export const REBUILD = [
+  // first: the course copies the report, search, preview-image and SEO steps read (run later, they counted the old lessons)
+  "node scripts/sync-kit.mjs",
+  "node scripts/ix-manifest.mjs",
   `node scripts/diagrams/build.mjs ${subject === "biology" ? "bio-gcse-" : ""}`,   // all specs need rdkit (chemistry); a subset merges into the manifest
   `node scripts/curriculum/engine.mjs refresh aqa-gcse-${subject}`,
   `node scripts/curriculum/engine.mjs report ${subject}`,
@@ -113,8 +116,7 @@ export const REBUILD = [
   "node scripts/build-sitemap.mjs",
   "git add -A -N",   // new pages (terms/<new>/) must be tracked, or seo-audit (git ls-files) leaves them out of the inventory
   "node scripts/seo-audit.mjs",
-  "node scripts/sync-kit.mjs",
-  "node scripts/ix-manifest.mjs",
+  "node scripts/sync-kit.mjs",   // again, for anything the steps above wrote
   "node scripts/build-api.mjs",
 ];
 export function rebuild() {

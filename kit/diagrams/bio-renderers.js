@@ -534,7 +534,7 @@ function membraneDraw(spec, W, narrow) {
         else parts.push(rect(x0, top - 8, x1 - x0, band + 16, { fill: t, op: 0.35, stroke: t, rx: 14 }));
       }
       const what = (g.protein && spec.proteins?.[g.protein]) || m.note || KIND[m.kind];
-      const kt = what + (ms.some((x) => x.atp) ? ", uses ATP" : "");
+      const kt = what + (ms.some((x) => x.atp) ? `, ${spec.energy || "uses ATP"}` : "");   // energy: GCSE wording, e.g. "uses energy from respiration"
       const kb = textBlock((cxs[0] + cxs.at(-1)) / 2, 0, kt, Math.max(9, Math.floor((slot * g.idx.length) / 6.9)), { size: 11.5, fill: C.soft });
       kindLines = Math.max(kindLines, kb.lines);
       g.kb = kb;
@@ -625,6 +625,9 @@ function membraneChecks(spec) {
 //   the direction and the kind of cell: an animal cell "bursts" or "crenates"; a plant cell becomes "turgid", or
 //   "flaccid" while its wall still presses on it, and "plasmolysed" once the solution is below its solute potential.
 const OUTCOME = { bursts: "bursts (haemolysis)", unchanged: "no net movement", crenated: "shrinks (crenated)", turgid: "turgid", flaccid: "flaccid", plasmolysed: "plasmolysed" };
+// gcse: true draws the same cells without water potentials: each panel shows its label (e.g. "pure water") and the
+// row only the cell's name, with outcomes in GCSE words. The ψ values still decide, and check, every outcome.
+const OUTCOME_GCSE = { bursts: "swells and bursts", unchanged: "no net movement", crenated: "shrinks", turgid: "swells: turgid (firm)", flaccid: "flaccid (soft)", plasmolysed: "shrinks: membrane pulls away from the wall" };
 export function osmoticOutcome(cell, psiS, psiP, solution) {
   const psi = psiS + (psiP || 0);
   if (solution === psi) return "unchanged";
@@ -659,7 +662,8 @@ function tonicityDraw(spec, W, narrow) {
   y += 8 + Math.max(...spec.columns.map((c) => wrap(c, Math.floor(pw / 6.8)).length)) * 15.4 + 6;
   for (const r of spec.rows) {
     const psi = r.psiS + (r.psiP || 0);
-    if (narrow) { s += text(10, y + 10, r.cell === "plant" ? `${r.label}: ψ = ${minus(r.psiS)} + ${r.psiP} = ${minus(psi)} kPa` : `${r.label}: ψ = ${minus(psi)} kPa`, { size: 12.5, weight: 700, anchor: "start" }); y += 24; }
+    if (spec.gcse) { if (narrow) { s += text(10, y + 10, r.label, { size: 12.5, weight: 700, anchor: "start" }); y += 24; } else s += text(10, y + ph / 2, r.label, { size: 13.5, weight: 700, anchor: "start" }); }
+    else if (narrow) { s += text(10, y + 10, r.cell === "plant" ? `${r.label}: ψ = ${minus(r.psiS)} + ${r.psiP} = ${minus(psi)} kPa` : `${r.label}: ψ = ${minus(psi)} kPa`, { size: 12.5, weight: 700, anchor: "start" }); y += 24; }
     else {
       // the cell's water potential, built from its solute and pressure potentials for a plant cell
       const ls = r.cell === "plant" ? [`ψs = ${minus(r.psiS)} kPa`, `ψp = +${r.psiP} kPa`, `ψ = ${minus(psi)} kPa`] : [`ψ = ${minus(psi)} kPa`];
@@ -669,7 +673,7 @@ function tonicityDraw(spec, W, narrow) {
     r.panels.forEach((p, j) => {
       const px = head + 5 + j * (pw + 8), cx = px + pw / 2, cy = y + 74, dir = Math.sign(p.solution - psi);
       s += rect(px, y, pw, ph, { fill: C.a1, op: 0.04 + Math.min(0.2, (-p.solution / 1400) * 0.16), stroke: C.line, sw: 1.2, rx: 10 });
-      s += text(cx, y + 15, `${narrow ? "" : "solution "}ψ = ${minus(p.solution)} kPa`, { size: 11, fill: C.soft });
+      s += text(cx, y + 15, spec.gcse ? p.label || "" : `${narrow ? "" : "solution "}ψ = ${minus(p.solution)} kPa`, { size: 11, fill: C.soft });
       const k = narrow ? 0.8 : 1;
       s += `<g transform="translate(${f1(cx)} ${f1(cy)}) scale(${k}) translate(${f1(-cx)} ${f1(-cy)})">${cellShape(r.cell, p.outcome, cx, cy)}</g>`;
       // water arrows across the cell's surface, or none when there is no net movement
@@ -678,7 +682,7 @@ function tonicityDraw(spec, W, narrow) {
         const ox = Math.cos(a), far = R + (narrow ? 15 : 18), near0 = R + 2;
         s += arrow(cx + ox * (dir > 0 ? far : near0), cy, cx + ox * (dir > 0 ? near0 : far), cy, { stroke: C.a1, w: 2, head: 7 });
       }
-      const ob = textBlock(cx, 0, OUTCOME[p.outcome] || p.outcome, Math.floor(pw / 6.6), { size: 11.5, weight: 700, fill: C.ink });
+      const ob = textBlock(cx, 0, (spec.gcse ? OUTCOME_GCSE : OUTCOME)[p.outcome] || p.outcome, Math.floor(pw / 6.6), { size: 11.5, weight: 700, fill: C.ink });
       s += `<g transform="translate(0 ${f1(y + ph - 24 - ((ob.lines - 1) * 14.7) / 2 + (ob.lines > 1 ? 7 : 0))})">${ob.svg}</g>`;
     });
     y += ph + 12;
