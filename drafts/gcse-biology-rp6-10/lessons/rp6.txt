@@ -1,0 +1,91 @@
+## Light intensity and photosynthesis
+TIER: AI-checked
+S: This is the sixth required practical in GCSE Biology: finding out how light intensity affects the rate of photosynthesis in pondweed. Pondweed gives off bubbles of oxygen as it photosynthesises, so you can measure the rate directly. This lesson covers the method and why each step is done, how to calculate rates and use the inverse square law, and how to explain and evaluate the results using limiting factors.
+LV: GCSE · Foundation and Higher
+O: Describe how to measure the way light intensity changes the rate of photosynthesis in pondweed, explaining the reason for each step
+O: Calculate rates of photosynthesis, and use the inverse square law to compare light intensities (Higher)
+O: Explain the shape of a graph of rate against light intensity using limiting factors, and evaluate the investigation
+REQ: aqa-gcse-biology:4.4.1.2.RP6 @1,2,3
+H: Measuring photosynthesis @1
+HOOK: On a sunny day, a pond plant can be covered in tiny bubbles. What is in the bubbles, and why might there be fewer on a cloudy day?
+P: **Photosynthesis** is the process in which plants use **light energy** to make glucose from carbon dioxide and water. Oxygen is given off as a by-product:
+E: carbon dioxide + water → glucose + oxygen
+P: In this practical you investigate an **aquatic organism**, one that lives in water. An underwater plant such as pondweed releases the oxygen as **bubbles** of gas. The faster it photosynthesises, the more oxygen it gives off. So measuring the volume of gas made in a fixed time gives you the **rate of photosynthesis**.
+D: bio-gcse-pondweed-method
+P: The method, with the reason for each step:
+- Use a **freshly cut** piece of pondweed, with its cut end upwards, so that bubbles come out freely from the cut.
+- Put it in a beaker of water under an upturned **funnel**, with a **measuring cylinder** full of water over the funnel. Gas rising from the pondweed collects at the top of the cylinder, pushing the water down.
+- Put a lamp a measured distance away, for example 100 cm, using a **metre rule**. Changing the distance changes the **light intensity** the pondweed receives.
+- **Leave the pondweed for a few minutes** at each new distance before measuring, so it has time to adjust to the new light intensity.
+- **Measure the volume of gas**, or count the bubbles, over a fixed time such as 3 minutes.
+- Move the lamp closer, for example to 80, 60, 40 and 20 cm, and repeat.
+P: The **independent variable** is light intensity, changed by moving the lamp. The **dependent variable** is the volume of oxygen made in the fixed time. **Control variables** include the temperature, the amount of carbon dioxide in the water, the piece of pondweed, and the time for each reading.
+D: bio-gcse-photo-variables
+P: A lamp also gives off heat, which could warm the water and speed up photosynthesis. Keeping the pondweed in a large volume of water, or putting a beaker of water between the lamp and the pondweed, stops the temperature rising much. Check it with a **thermometer**. Light from windows or other lamps would also change the light intensity, so the room is often darkened.
+!: "Counting bubbles is just as good as measuring the volume." Bubbles can be different sizes, so the same number of bubbles doesn't always mean the same amount of oxygen. Measuring the volume of gas is more accurate.
+!: "The lamp's heat doesn't matter, because it is light we're testing." If the water warms up, the rate could rise because of the temperature, not the light. Temperature must be kept the same.
+M1@1: Why is the volume of gas a better measure than the number of bubbles? | Bubbles can be different sizes, so a count can mislead | Counting the bubbles always takes much longer to do | Bubbles contain carbon dioxide, not oxygen | The volume is not affected by the light intensity | Bubbles vary in size, so the same number of bubbles doesn't always hold the same volume of oxygen. Measuring the volume avoids this.
+MS2@1: Which of these should be kept the same in the pondweed investigation? | The temperature of the water ; The piece of pondweed ; The time for each reading | The distance of the lamp from the pondweed ; The volume of gas collected ; The light intensity | Temperature, the pondweed and the timing are control variables. The lamp's distance sets the light intensity (the independent variable), and the volume of gas is the dependent variable.
+K: Pondweed gives off **oxygen** bubbles; collect the gas in a **measuring cylinder** over a **funnel**. Change the **lamp distance** to change **light intensity**; keep **temperature** the same; measure for a **fixed time**.
+H: Rates and the inverse square law @2
+P: The rate of photosynthesis is the volume of oxygen made per minute:
+E: rate = volume of oxygen ÷ time
+X: The pondweed produced 3.6 cm³ of gas in 3 minutes with the lamp at 40 cm. Calculate the rate of photosynthesis.
+> rate = volume ÷ time = 3.6 ÷ 3 = 1.2 cm^{3} per minute.
+P: Moving the lamp closer increases the light intensity, but not in a straight line. **Light intensity is inversely proportional to the square of the distance** from the lamp. This is the **inverse square law**:
+E: light intensity ∝ 1 ÷ distance^{2}
+D: bio-gcse-inverse-square
+P: So if you **double** the distance, the light intensity falls to a **quarter**, because 2² = 4. If you halve the distance, it becomes four times greater. To compare two distances, divide the larger distance by the smaller one, then square the answer.
+X: (Higher) A lamp is moved from 20 cm to 10 cm from the pondweed. How many times greater is the light intensity?
+> The distance is halved: 20 ÷ 10 = 2 times closer.
+> Light intensity increases by 2^{2} = 4 times.
+> So the light intensity at 10 cm is 4 times the light intensity at 20 cm.
+P: You can plot your results with **light intensity** on the x-axis, worked out as 1 ÷ distance², or simply with **distance**. Remember that a shorter distance means a higher light intensity.
+!: "Moving the lamp twice as close doubles the light intensity." Light intensity depends on 1 ÷ distance², so halving the distance makes it four times greater, not twice.
+NUM1@2: Pondweed produced 4.5 cm³ of gas in 5 minutes. Calculate the rate in cm³ per minute. | 0.9 | 0.01 | cm³/min | Rate = 4.5 ÷ 5 = 0.9 cm³ per minute.
+NUM2@2: (Higher) A lamp is moved from 30 cm to 10 cm from the pondweed. How many times greater is the light intensity? | 9 | 0 | times | The lamp is 30 ÷ 10 = 3 times closer, so the light intensity is 3 × 3 = 9 times greater.
+M2@2: (Higher) A lamp is moved from 10 cm to 20 cm away from the pondweed. What happens to the light intensity? | It falls to a quarter of what it was | It falls to half of what it was | It stays the same as before | It doubles to twice what it was | Doubling the distance makes the light intensity 1 ÷ 2² = 1/4 of what it was: the inverse square law.
+K: Rate = **volume of oxygen ÷ time**. Light intensity **∝ 1 ÷ distance²**: double the distance and the intensity falls to a **quarter**.
+H: Limiting factors and evaluation @3
+P: A **limiting factor** is the factor that is in shortest supply, and so stops the rate of photosynthesis going any faster. The rate of photosynthesis can be limited by **light intensity**, **temperature**, **carbon dioxide concentration** or the **amount of chlorophyll**.
+D: bio-gcse-light-rate-graph
+P: A typical graph of rate against light intensity has two parts:
+- At **low light intensity**, the rate rises as the light increases. Light is the limiting factor: more light means faster photosynthesis.
+- At **high light intensity**, the curve **levels off**. More light makes no difference, because something else, such as the carbon dioxide concentration or the temperature, is now the limiting factor.
+P: When you evaluate the investigation, think about:
+- **Temperature**: if the water warmed as the lamp came closer, the readings at short distances may be too high.
+- **Bubble size**: counting bubbles is less accurate than measuring volume.
+- **Carbon dioxide**: the pondweed slowly uses up the carbon dioxide in the water, so it can become limiting in a long experiment.
+- **Other light** reaching the pondweed from windows or other lamps.
+- **Repeats**: taking each reading several times and finding a mean makes the results more repeatable.
+!: "When the graph levels off, the pondweed has stopped photosynthesising." It is still photosynthesising at its fastest rate for those conditions. The rate stays the same because light is no longer the limiting factor.
+SA1@3: In an experiment, the rate of photosynthesis stopped increasing above a certain light intensity. Suggest two factors that could have been limiting it. | Light was no longer the limiting factor. The rate could have been limited by the carbon dioxide concentration or by the temperature. | Carbon dioxide concentration ; Temperature
+M3@3: Why does the graph of rate against light intensity level off at high light intensity? | Another factor, such as carbon dioxide, is now limiting | The pondweed has stopped photosynthesising in bright light | The lamp is too hot and has denatured all the chlorophyll | Light intensity is still the limiting factor at that point | Above a certain light intensity, light is no longer limiting: another factor, such as carbon dioxide concentration or temperature, stops the rate rising further.
+K: A **limiting factor** stops the rate rising. At low light, **light** limits the rate; where the graph **levels off**, **carbon dioxide** or **temperature** limits it.
+EXAM2#biology-u15-31-e1@1: Explain why counting bubbles is a less accurate way to measure the rate of photosynthesis than collecting the gas in a measuring cylinder. | 2 | Bubbles can be different sizes, so the same number of bubbles may contain different amounts of oxygen. Collecting the gas measures the total volume of oxygen given off. | Bubbles can be different sizes ; → So a bubble count does not show the volume of oxygen (collecting gas measures the volume) | Saying bubbles are hard to count without a reason ; Not linking bubble size to the amount of oxygen |  | Explain means give the reason. One mark for bubble size, one for linking it to the amount of oxygen.
+EXAM2#biology-u15-31-e2@2: Calculate how many times greater the light intensity is when a lamp is moved from 40 cm to 20 cm from the pondweed. | 2 | The distance is halved: 40 ÷ 20 = 2. Light intensity ∝ 1 ÷ distance², so the light intensity increases by 2² = 4 times. | The distance is halved (40 ÷ 20 = 2) ; Light intensity increases by 2² = 4 times | Saying the intensity doubles ; Squaring the distances but not comparing them |  | Two marks: one for the ratio of the distances, one for squaring it, using the inverse square law.
+EXAM2#biology-u15-31-e3@3: Explain why the rate of photosynthesis stops increasing when the light intensity is high. | 2 | Light is no longer the limiting factor. Another factor, such as the carbon dioxide concentration or the temperature, is now limiting the rate of photosynthesis. | Light is no longer the limiting factor ; → Another factor (carbon dioxide concentration or temperature) is limiting | Saying the plant stops photosynthesising ; Naming another factor without saying it is limiting |  | Explain means give the reason. One mark for light no longer limiting, one for naming another limiting factor.
+EV: established | Photosynthesis uses light energy to make glucose from carbon dioxide and water, releasing oxygen; any one of light, temperature, carbon dioxide or chlorophyll can limit its rate.
+EV: established | The light intensity from a lamp is inversely proportional to the square of the distance from it.
+T: Photosynthesis | The process in which plants use light energy to make glucose from carbon dioxide and water, giving off oxygen
+T: Light intensity | How much light reaches a surface; here changed by moving the lamp
+T: Limiting factor | The factor in shortest supply, which stops a rate increasing
+T: Inverse square law | Light intensity is proportional to 1 ÷ distance², so doubling the distance gives a quarter of the light
+T: Rate of photosynthesis | How fast photosynthesis happens; here the volume of oxygen made per minute
+T: Control variable | A variable kept the same so that a test is fair
+Q: Which gas does pondweed give off when it photosynthesises? | Oxygen.
+Q: How do you change the light intensity in this practical? | Move the lamp closer to or further from the pondweed.
+Q: Why must the temperature be kept the same? | Temperature also affects the rate of photosynthesis.
+Q: Why is measuring the volume of gas better than counting bubbles? | Bubbles can be different sizes.
+Q: How do you calculate the rate of photosynthesis? | Volume of oxygen ÷ time.
+Q: (Higher) What happens to light intensity if you double the distance? | It falls to a quarter.
+Q: What is a limiting factor? | The factor in shortest supply, which stops the rate increasing.
+Q: Why does the graph level off at high light intensity? | Another factor, such as carbon dioxide or temperature, is limiting.
+SUM: Pondweed gives off oxygen as it photosynthesises; the volume made in a fixed time measures the rate.
+SUM: Move the lamp to change the light intensity, and keep the temperature, carbon dioxide and timing the same.
+SUM: Rate = volume of oxygen ÷ time.
+SUM: (Higher) Light intensity ∝ 1 ÷ distance²: doubling the distance gives a quarter of the light.
+SUM: At low light intensity, light limits the rate; where the graph levels off, another factor such as carbon dioxide or temperature is limiting.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.4.1.1 and 4.4.1.2: photosynthesis, limiting factors, the inverse square law, and required practical activity 6 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Photosynthesis": pondweed under a funnel and measuring cylinder, a lamp at measured distances from 100 cm to 20 cm, gas measured over 3 minutes, and the temperature kept steady | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": photosynthesis releases oxygen | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis

@@ -1,0 +1,87 @@
+## Temperature and the decay of milk
+TIER: AI-checked
+S: This is the tenth required practical in GCSE Biology (biology only): finding out how temperature affects the rate of decay of milk, by following the fall in pH. Real milk takes days to go sour, so the practical speeds things up with an enzyme, lipase, and uses an indicator that changes colour as the milk turns acidic. This lesson explains what is happening, how to carry out the practical and calculate rates, and how to explain and evaluate the results.
+LV: GCSE · Foundation and Higher (biology only)
+O: Explain why the pH of milk falls as it decays, and why lipase and an indicator are used in the practical
+O: Describe the method, and calculate mean times and rates of reaction from the results
+O: Explain the effect of temperature on the rate, and evaluate the investigation
+REQ: aqa-gcse-biology:4.7.2.3.RP10 @1,2,3
+PRE: Enzymes
+PRE: Digestive enzymes and bile
+H: Why milk turns acidic @1
+HOOK: Milk left out on a warm day goes sour much faster than milk in the fridge. What is happening in the milk, and how could you measure how fast it happens?
+P: **Decay** is the breakdown of dead material by **decomposers**, mainly bacteria and fungi. The rate of decay depends on **temperature**, **water** and the **availability of oxygen**. Decomposers use enzymes to break down the material, so, like other enzyme reactions, decay is faster when it is warmer, up to a point.
+P: When milk decays naturally, bacteria in it turn the sugar in the milk into **lactic acid**, so the **pH falls** and the milk tastes sour. This takes too long to watch in a lesson, so the practical uses a **model**. You investigate **fresh** milk, not milk that is already sour, and add the enzyme **lipase** to it, measuring the fall in pH as the milk changes.
+D: bio-gcse-milk-chemistry
+P: Milk contains fat. As the Digestive enzymes and bile lesson explained, lipase breaks fat down into **fatty acids** and glycerol. The fatty acids make the mixture more acidic, so the pH falls, as it does in real decay.
+P: To see the pH change, the practical uses an **indicator** called **cresol red**:
+- **Sodium carbonate** solution is added first to make the mixture **alkaline**, and cresol red is **purple** in alkaline conditions.
+- As the fatty acids are made, the pH falls. When it drops below about pH 7.2, cresol red turns **yellow**.
+- So the **time taken for the mixture to turn yellow** shows how fast the reaction happened: the shorter the time, the faster the rate.
+!: "Lipase is a decomposer." Lipase is an enzyme, not an organism. It is used to model decay because it lowers the pH of milk quickly, as bacteria do slowly.
+!: "Milk goes sour because the fat turns into acid." In natural decay, bacteria turn the sugar in milk into lactic acid. In the practical, lipase turns the fat into fatty acids. Both lower the pH.
+M1@1: Why is sodium carbonate solution added to the milk at the start? | To make the mixture alkaline, so the indicator starts purple | To speed up the reaction catalysed by the lipase | To break down the fat in the milk into fatty acids | To kill any bacteria already present in the milk | The sodium carbonate makes the mixture alkaline, so cresol red starts purple. As fatty acids are made and the pH falls, it turns yellow.
+MS2@1: Which statements about the milk practical are correct? | Lipase breaks fat down into fatty acids and glycerol ; The fatty acids lower the pH ; Cresol red turns from purple to yellow as the pH falls | Lipase is a decomposer that feeds on the milk ; Cresol red turns purple as the pH falls ; The pH rises as the milk decays | Lipase is an enzyme that breaks fat into fatty acids and glycerol; the fatty acids lower the pH, so cresol red changes from purple to yellow.
+K: **Lipase** breaks **fat** into **fatty acids** and glycerol, so the **pH falls**. **Sodium carbonate** makes it alkaline at the start; **cresol red** goes from **purple** to **yellow**.
+H: The method and results @2
+D: bio-gcse-milk-method
+P: The method, with the reasons:
+- Put milk, a few drops of **cresol red** and **sodium carbonate** solution in one boiling tube: it turns purple. Put **lipase** solution in a second tube.
+- Stand both tubes in a **water bath** at the chosen temperature until their contents reach it. Check with a **thermometer** in the milk tube. Warming them first means the reaction starts at the right temperature.
+- Add a measured volume of lipase to the milk and **start the timer at once**.
+- **Stir** and record the time taken for the mixture to turn **yellow**.
+- Repeat at several other temperatures, for example **at least five** between 20 °C and 60 °C.
+P: The **independent variable** is the temperature. The **dependent variable** is the time taken to turn yellow, used to work out the rate. **Control variables** include the volumes of milk, lipase, sodium carbonate and indicator, and the type of milk.
+D: bio-gcse-milk-variables
+P: Repeat each temperature, or combine your results with other groups', and calculate a **mean** time. Then work out a rate for each temperature:
+E: rate = 1000 ÷ time
+X: In AQA's trial at 20 °C, three repeats took 365, 360 and 345 seconds to turn yellow. Calculate the mean time and the rate.
+> Mean time: total = 365 + 360 + 345 = 1070, and 1070 ÷ 3 = 356.7 seconds.
+> Rate = 1000 ÷ 356.7 = 2.8.
+D: bio-gcse-decay-graph
+P: Plot the **rate** against **temperature**. In AQA's trial, the rate was much higher at 35 °C and 45 °C than at 20 °C.
+!: "A longer time to turn yellow means more decay happened." Every tube changes colour at the same pH, so the same amount of change has happened. A longer time means the reaction was slower.
+NUM1@2: At 45 °C, three repeats took 16, 19 and 22 seconds to turn yellow. Calculate the mean time in seconds. | 19 | 0.05 | s | Total = 16 + 19 + 22 = 57 s; mean = 57 ÷ 3 = 19 s.
+M2@2: Why are the milk and lipase tubes put in the water bath before they are mixed? | So the reaction starts at the chosen temperature | So the lipase can break down the indicator first | So that the sodium carbonate can evaporate | So the milk turns yellow before the lipase is added | Warming both tubes first means that, as soon as they are mixed, the reaction runs at the temperature being tested.
+K: Warm milk and lipase separately in a **water bath**, mix and **time until yellow**. Use **mean times**; rate = **1000 ÷ time**; plot **rate against temperature**.
+H: Explaining and evaluating @3
+P: As the temperature rises, the lipase and fat molecules move faster and **collide more often**, so the reaction speeds up. This is why the rate was much higher at 35 °C than at 20 °C.
+P: But lipase is an enzyme, so at high temperatures its **active site** changes shape and it is **denatured**. Above its **optimum temperature** the rate falls. AQA suggests an optimum somewhere between about 35 °C and 45 °C for this practical, so testing temperatures above this should show the rate falling again.
+P: The same ideas explain real decay: decomposers grow and their enzymes work faster when it is warm, which is why food decays quickly at room temperature and slowly in a fridge.
+P: When you evaluate the investigation, think about:
+- **The end point**: the colour change from purple to yellow can be gradual, so deciding exactly when it is yellow is a judgement. Comparing with a tube of the yellow colour, or using a pH meter, makes it more objective.
+- **Temperature**: the mixture may cool or warm a little during the test, especially at temperatures far from room temperature.
+- **Fast reactions**: at higher temperatures the change takes only seconds, so small timing errors are a large fraction of the result.
+- **The model**: lipase acting on fat is a model of decay. Real decay of milk is caused by bacteria making lactic acid, so the results only show how temperature might affect real decay.
+!: "The hotter it is, the faster milk will decay." Only up to a point: at high temperatures enzymes are denatured, and decomposers can be killed, so the rate falls.
+SA1@3: Suggest one way to make the end point of the milk practical less of a judgement. | Compare each tube with a reference tube that is already the yellow colour, or use a pH meter to measure when the pH falls to a set value. | Compare with a reference tube of the yellow colour (or use a pH meter)
+M3@3: Why does the rate fall at temperatures well above the optimum? | The lipase is denatured, so its active site changes shape | The fat in the milk has been used up by the bacteria | The indicator stops working at high temperatures | The molecules move too slowly to collide often | Above the optimum, the enzyme's active site changes shape (it is denatured), so fat no longer fits and the rate falls.
+K: Warmer → more **collisions** → faster, up to the **optimum**; above it, lipase is **denatured**. The **colour end point** is a judgement, and lipase is only a **model** of decay.
+EXAM2#biology-u15-35-e1@1: Explain why the pH of the mixture falls after lipase is added to milk. | 2 | Lipase breaks down the fat in the milk into fatty acids and glycerol. The fatty acids are acidic, so the pH falls. | Lipase breaks down fat into fatty acids (and glycerol) ; → The fatty acids lower the pH | Saying the lipase is an acid ; Saying bacteria make lactic acid in this practical |  | Explain means give the reason. One mark for what lipase makes, one for linking the fatty acids to the fall in pH.
+EXAM3#biology-u15-35-e2@2: Calculate the mean time and the rate of reaction at 35 °C, if three repeats took 21 s, 22 s and 26 s to turn yellow. Use rate = 1000 ÷ time. | 3 | Total = 21 + 22 + 26 = 69 s, and the mean time = 69 ÷ 3 = 23 s. Rate of reaction = 1000 ÷ 23 = 43.5. | Total = 69 s ; Mean time = 69 ÷ 3 = 23 s ; Rate of reaction = 1000 ÷ 23 = 43.5 | Dividing by the wrong number of repeats ; Calculating time ÷ 1000 instead of 1000 ÷ time |  | Three steps, a mark each: add the repeats, divide by three, then use the mean to find the rate.
+EXAM2#biology-u15-35-e3@3: Explain why the indicator turns yellow sooner at 35 °C than at 20 °C. | 2 | At the higher temperature the lipase and fat molecules move faster and collide more often, so the fat is broken down into fatty acids faster. The pH falls faster, so the indicator turns yellow sooner. | Molecules move faster and collide more often at 35 °C ; → So the fat is broken down faster and the pH falls sooner | Saying the enzyme is denatured at 20 °C ; Saying the lipase is "more active" without explaining |  | Explain means give the reasons. One mark for faster-moving molecules colliding more, one for linking this to a faster fall in pH.
+EV: established | Decay is the breakdown of dead material by decomposers; its rate depends on temperature, water and oxygen; lipase breaks fats into fatty acids and glycerol, and enzymes are denatured above their optimum temperature.
+EV: established | In AQA's model of milk decay, lipase lowers the pH by producing fatty acids, shown by cresol red turning from purple to yellow below about pH 7.2; in natural decay the fall in pH is due to lactic acid made by bacteria.
+T: Decay | The breakdown of dead material by decomposers
+T: Decomposer | An organism, such as a bacterium or fungus, that breaks down dead material
+T: Lipase | An enzyme that breaks down fats into fatty acids and glycerol
+T: Indicator | A substance that changes colour with pH
+T: Lactic acid | The acid made when bacteria break down the sugar in milk, making it sour
+T: Denatured | Describes an enzyme whose active site has changed shape, so it no longer works
+Q: What does lipase break fat down into? | Fatty acids and glycerol.
+Q: Why does the pH fall in the milk practical? | The fatty acids made by lipase are acidic.
+Q: What colour is cresol red in alkaline and in acidic conditions? | Purple in alkaline; yellow below about pH 7.2.
+Q: Why is sodium carbonate added? | To make the mixture alkaline at the start.
+Q: What makes milk sour in natural decay? | Bacteria turn the sugar in milk into lactic acid.
+Q: How do you calculate the rate from the time? | Rate = 1000 ÷ time.
+Q: Why does the rate fall at very high temperatures? | The lipase is denatured.
+Q: Why is the end point a source of error? | The colour change can be gradual, so judging it is subjective.
+SUM: Natural decay of milk: bacteria make lactic acid and the pH falls; the practical models this with lipase.
+SUM: Lipase breaks fat into fatty acids and glycerol; the fatty acids lower the pH, turning cresol red from purple to yellow.
+SUM: Warm the milk and lipase separately, mix, and time how long the mixture takes to turn yellow; rate = 1000 ÷ time.
+SUM: Higher temperatures speed up the reaction, up to the optimum; above it, lipase is denatured and the rate falls.
+SUM: The colour end point is a judgement and lipase is only a model, so the results must be interpreted with care.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.3 "Decomposition" (biology only), section 4.2.2.1 (lipase) and required practical activity 10 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Decay": lipase as a model of milk decay, cresol red and sodium carbonate, the fall in pH in natural decay being due to lactic acid, a suggested optimum of 35 to 45 °C, and trial times at 20, 35 and 45 °C | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": lipases break down lipids into fatty acids | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperatures outside the optimal range affect the active site, and enzymes can denature | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes

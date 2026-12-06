@@ -1,0 +1,136 @@
+{
+ "id": "bio-gcse-reaction-practice-graph",
+ "renderer": "graph",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Measuring reaction time",
+ "title": "Reaction times with practice",
+ "caption": "One student's ten ruler drop tests in AQA's trial. The reaction times vary from drop to drop, but the line of best fit shows they tended to get shorter with practice.",
+ "alt": "A graph of reaction time in seconds against attempt number from 1 to 10. Points: 0.31, 0.30, 0.28, 0.24, 0.23, 0.26, 0.26, 0.21, 0.26, 0.20. A straight line of best fit slopes downwards.",
+ "description": [
+  "Attempts 1 to 5: 0.31, 0.30, 0.28, 0.24 and 0.23 seconds.",
+  "Attempts 6 to 10: 0.26, 0.26, 0.21, 0.26 and 0.20 seconds.",
+  "The times vary, but the line of best fit slopes down: with practice, the reaction time tended to fall."
+ ],
+ "range": {
+  "x": [
+   0,
+   10.8
+  ],
+  "y": [
+   0.15,
+   0.35
+  ]
+ },
+ "ticks": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  [
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.35
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "attempt",
+  "reaction time / s"
+ ],
+ "curves": [
+  {
+   "expr": "0.3060+(-0.0093)*x",
+   "colour": "a1",
+   "domain": [
+    1,
+    10
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 1,
+   "y": 0.31,
+   "colour": "a2"
+  },
+  {
+   "x": 2,
+   "y": 0.3,
+   "colour": "a2"
+  },
+  {
+   "x": 3,
+   "y": 0.28,
+   "colour": "a2"
+  },
+  {
+   "x": 4,
+   "y": 0.24,
+   "colour": "a2"
+  },
+  {
+   "x": 5,
+   "y": 0.23,
+   "colour": "a2"
+  },
+  {
+   "x": 6,
+   "y": 0.26,
+   "colour": "a2"
+  },
+  {
+   "x": 7,
+   "y": 0.26,
+   "colour": "a2"
+  },
+  {
+   "x": 8,
+   "y": 0.21,
+   "colour": "a2"
+  },
+  {
+   "x": 9,
+   "y": 0.26,
+   "colour": "a2"
+  },
+  {
+   "x": 10,
+   "y": 0.2,
+   "colour": "a2"
+  }
+ ],
+ "checks": [
+  {
+   "type": "slope",
+   "expr": "0.3060+(-0.0093)*x",
+   "x": 5,
+   "value": -0.0093,
+   "name": "the line of best fit slopes downwards: times fell with practice"
+  },
+  {
+   "type": "value",
+   "expr": "0.3060+(-0.0093)*x",
+   "x": 1,
+   "between": [
+    0.27,
+    0.31
+   ],
+   "name": "the fit starts near the first attempts (0.31, 0.30)"
+  }
+ ]
+}

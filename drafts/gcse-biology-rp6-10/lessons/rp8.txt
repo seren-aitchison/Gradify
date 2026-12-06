@@ -1,0 +1,85 @@
+## Seedlings, light and gravity
+TIER: AI-checked
+S: This is the eighth required practical in GCSE Biology (biology only): finding out how light or gravity affects the way young seedlings grow. Shoots bend towards light and roots grow downwards, and both responses are controlled by a plant hormone called auxin. This lesson explains how auxin causes these responses, how to set up the practical and record your results as measurements and drawings, and how to evaluate what you find.
+LV: GCSE · Foundation and Higher (biology only)
+O: Explain how auxin causes shoots to grow towards light and roots to grow downwards
+O: Describe how to investigate how light or gravity changes the growth of seedlings, recording results as lengths and labelled drawings
+O: Process and evaluate the results, including calculating mean lengths and identifying variables that are hard to control
+REQ: aqa-gcse-biology:4.5.4.1.RP8 @1,2,3
+PRE: Observing cells with a light microscope
+H: How seedlings respond @1
+HOOK: A plant on a windowsill slowly leans towards the glass. Turn it round, and a few days later it leans the other way. What is it responding to, and how does it bend without any muscles?
+P: Plants can't move about, but they can change the direction they grow in. Growing in response to a stimulus from one direction is called a **tropism**:
+- **Phototropism** is a growth response to **light**. Shoots grow **towards** light, which helps the leaves absorb more light for photosynthesis.
+- **Gravitropism**, also called **geotropism**, is a growth response to **gravity**. Roots grow **downwards**, into the soil where they find water, and shoots grow upwards.
+P: These responses are controlled by a plant hormone called **auxin**. Auxin is made in the tips of shoots and roots, and affects how much cells grow longer, or **elongate**. When auxin is spread **unequally**, one side of a shoot or root grows faster than the other, and it bends.
+D: bio-gcse-phototropism
+P: In a **shoot** lit from one side, auxin builds up on the **shaded side**. In shoots, auxin makes cells elongate, so the shaded side grows faster than the lit side, and the shoot bends **towards the light**.
+D: bio-gcse-gravitropism
+P: In a **root** lying on its side, auxin collects on the **lower side**. In roots, a high concentration of auxin **slows** cell elongation. So the upper side grows faster than the lower side, and the root bends **downwards**.
+!: "Auxin makes the side nearest the light grow faster, pulling the shoot towards it." It is the other way round: auxin builds up on the shaded side, which grows faster and pushes the shoot towards the light.
+!: "Auxin has the same effect in roots and shoots." In shoots it makes cells elongate; in roots a high concentration slows elongation. That is why roots bend down while shoots bend up.
+ALT: analogy | Picture a shoot as a pair of railway tracks bending round a curve: the outer track must be longer than the inner one. The shaded side of the shoot is the outer track, growing longer, so the shoot curves towards the light.
+M1@1: Why does a shoot lit from one side bend towards the light? | Auxin collects on the shaded side, which grows faster | Auxin collects on the lit side, which grows faster | Auxin is destroyed on the shaded side, which stops growing | Light pulls the tip of the shoot towards it | Auxin builds up on the shaded side; in shoots it makes cells elongate, so the shaded side grows faster and the shoot bends towards the light.
+MS2@1: Which statements about auxin are correct? | It is a plant hormone ; In shoots, it makes cells elongate ; In roots, a high concentration slows cell elongation | It is made only in the leaves ; It makes roots grow towards light ; It is spread evenly in a shoot lit from one side | Auxin is a plant hormone made in shoot and root tips. In shoots it makes cells elongate; in roots a high concentration slows elongation. Light from one side makes it spread unevenly.
+K: **Phototropism**: shoots grow towards **light**. **Gravitropism**: roots grow **down**. **Auxin** collects unevenly: on the **shaded** side of a shoot (which grows faster) and the **lower** side of a root (which grows slower).
+H: Setting up the practical @2
+P: You can investigate either light or gravity. For **light**, a typical method is:
+D: bio-gcse-seedling-method
+- Line three dishes with cotton wool soaked in the **same volume of water**, and put the **same number of seeds**, such as ten white mustard seeds, in each.
+- Leave them somewhere warm to **germinate**, adding the same volume of water to each dish every day.
+- When they have germinated, **measure the height** of each seedling in millimetres with a ruler.
+- Put one dish in **full light**, one where the light comes **from one side only**, and one in **darkness**.
+- Measure the seedlings **every day** for several days, and look at the direction they grow in.
+P: For **gravity**, put germinated seeds on damp cotton wool in a dish standing on its edge, with the young roots pointing in different directions. Keep the dish in the **dark**, so that light can't affect the result. Over a few days, look at which way the roots grow.
+P: The **independent variable** is the light the seedlings receive, or their direction relative to gravity. The **dependent variables** are the **length** of the shoots or roots and the **direction** they grow in. **Control variables** include the type of seed, the number in each dish, the volume of water and the temperature.
+D: bio-gcse-seedling-variables
+P: The specification asks you to record your results in two ways:
+- **Length measurements**, in millimetres, in a results table. A curved shoot can be measured by laying a piece of thread along it, then measuring the thread against a ruler.
+- Careful, **labelled biological drawings** of the seedlings, to show the direction of growth. Use the rules from the microscope practical: pencil, clear lines, no shading, drawn in proportion, with ruled label lines, a title and a scale.
+!: "The seeds in the dark won't grow at all." The seeds start growing using food stored in the seed. You can still measure and draw seedlings grown in the dark and compare them with the others.
+M2@2: In the gravity investigation, why are the seedlings kept in the dark? | So that light can't affect the direction they grow | So that the seeds germinate faster in the dark | So that the roots can't see which way is down | So that the auxin is destroyed in the shoots | Light from one side would also affect growth. Keeping them in the dark means only gravity affects the direction of growth.
+SA2@2: Describe two ways the results of the seedling investigation should be recorded. | Measure the length of each seedling in millimetres and record it in a results table. Make careful, labelled biological drawings of the seedlings to show the direction they grow in. | Measure the length of each seedling in mm ; Labelled biological drawings (showing direction of growth)
+K: Same **number of seeds**, same **water**, same **temperature**. Light: full, **one side**, **dark**. Gravity: seeds in different directions, **in the dark**. Record **lengths** in mm and **labelled drawings**.
+H: Results and evaluation @3
+P: Calculate the **mean length** of the seedlings in each dish each day. Plot mean length against day, with one line for each condition, so you can compare how they grew.
+X: On day 4, the seedlings in one dish measured 18, 22, 20, 19 and 21 mm. Calculate their mean height.
+> Add the heights to find the total: 18 + 22 + 20 + 19 + 21 = 100 mm.
+> Divide the total by the number of seedlings: 100 ÷ 5 = 20 mm.
+P: In your conclusion, describe what happened and explain it using **auxin**. For example, seedlings lit from one side bend towards the light, because auxin collected on their shaded side. Seedlings in the dark grow straight up, because there is no light from one side to make them bend.
+P: Things that make this investigation hard to control:
+- **Temperature**: a sunny windowsill may be warmer than a dark cupboard, and temperature also affects growth. A difference in growth might then be caused by temperature, not light.
+- **Variation**: seeds of the same type don't all grow at the same rate, and some may not germinate. Using many seeds and calculating a mean helps.
+- **Water**: a dish in warm light may dry out faster than one in the dark.
+- **Measuring curved shoots** with a ruler is not very precise.
+P: To improve it, use more seeds in each dish, check that each dish is at the same temperature with a thermometer, and keep the cotton wool equally damp.
+!: "If the seedlings in the light were shorter, light must slow growth." Before concluding that, check the other variables. If the lit dish was warmer or drier, that could explain the difference instead.
+NUM1@3: Six seedlings measured 12, 15, 9, 14, 13 and 15 mm. Calculate their mean length in mm. | 13 | 0.05 | mm | Total = 12 + 15 + 9 + 14 + 13 + 15 = 78 mm; mean = 78 ÷ 6 = 13 mm.
+M3@3: A student put one dish of seedlings on a sunny windowsill and one in a cupboard. Why might this not be a fair comparison? | The temperature in the two places may be different | The seedlings on the windowsill had less water | The seedlings in the cupboard had more auxin | The two dishes contained different types of seed | Light was meant to be the only difference, but a sunny windowsill may be warmer than a cupboard, and temperature also affects growth.
+K: Find the **mean length** for each dish; plot it against **day**. Explain results with **auxin**. Watch for **temperature** and **drying out**; use **many seeds**.
+EXAM3#biology-u15-33-e1@1: Explain how auxin causes a shoot lit from one side to grow towards the light. | 3 | Auxin collects on the shaded side of the shoot. In shoots, auxin makes cells elongate, so cells on the shaded side grow longer than those on the lit side. The shaded side grows faster, so the shoot bends towards the light. | Auxin collects on the shaded side ; → Cells on the shaded side elongate more ; → So the shoot bends towards the light | Saying auxin collects on the lit side ; Not linking faster growth on the shaded side to bending |  | Explain means give the reasons in order: where the auxin goes, what it does to the cells there, and how that makes the shoot bend.
+EXAM2#biology-u15-33-e2@3: Calculate the mean height of four seedlings that measured 12 mm, 15 mm, 9 mm and 14 mm. | 2 | Add the heights to find the total: 12 + 15 + 9 + 14 = 50 mm. Divide the total by the number of seedlings: mean = 50 ÷ 4 = 12.5 mm. | Add the heights to find the total (50 mm) ; Divide the total by the number of seedlings (12.5 mm) | Dividing by the wrong number ; Leaving out the units |  | Two marks: add the heights, then divide by the number of seedlings.
+EXAM2#biology-u15-33-e3@3: Suggest why seedlings grown on a sunny windowsill and seedlings grown in a dark cupboard may not be a fair comparison of the effect of light. | 2 | The temperature on the windowsill may be different from the temperature in the cupboard. Temperature also affects growth, so differences in growth may be caused by temperature, not light. | The temperature may be different in the two places ; → Temperature also affects growth (so light is not the only variable) | Just saying "it isn't fair" ; Not linking the temperature to growth |  | Suggest means apply what you know. Light should be the only difference; spot another variable that could change, and say how it affects growth.
+EV: established | Shoots grow towards light and roots grow downwards in response to gravity; auxin accumulates on the shaded side of a shoot, where it increases cell elongation, and in roots a high concentration of auxin inhibits cell elongation.
+T: Auxin | A plant hormone that controls how much cells elongate in shoots and roots
+T: Phototropism | A growth response to light; shoots grow towards light
+T: Gravitropism | A growth response to gravity, also called geotropism; roots grow downwards
+T: Tropism | A growth response of a plant to a stimulus coming from one direction
+T: Elongation | Cells growing longer, which makes a shoot or root grow
+T: Germinate | When a seed starts to grow into a seedling
+Q: What is phototropism? | A growth response to light; shoots grow towards it.
+Q: What is gravitropism? | A growth response to gravity; roots grow down.
+Q: Where does auxin collect in a shoot lit from one side? | On the shaded side.
+Q: What does auxin do to cells in a shoot? | It makes them elongate.
+Q: What does a high concentration of auxin do in a root? | It slows cell elongation.
+Q: Why keep seedlings in the dark for a gravity investigation? | So that light can't affect their growth.
+Q: How can you measure a curved shoot? | Lay a thread along it, then measure the thread with a ruler.
+Q: Name a variable that is hard to control in this practical. | Temperature (or how quickly the cotton wool dries out).
+SUM: Shoots grow towards light (phototropism); roots grow downwards (gravitropism or geotropism).
+SUM: Auxin collects on the shaded side of a shoot and makes those cells elongate, so the shoot bends towards the light.
+SUM: In a root, auxin collects on the lower side and slows elongation there, so the root bends downwards.
+SUM: Keep the seed type, number, water and temperature the same; record lengths in mm and labelled drawings.
+SUM: Calculate mean lengths; temperature differences and seed variation can make results hard to interpret.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.4.1 "Control and coordination" (biology only): auxin, phototropism and gravitropism, and required practical activity 8 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Plant responses": mustard seeds germinated on damp cotton wool in three dishes, placed in full light, partial light and darkness, and measured daily | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses": auxin accumulates on the shaded side of a shoot and causes faster elongation there; in roots, a high concentration of auxin inhibits cell elongation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses

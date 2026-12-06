@@ -1,0 +1,84 @@
+## Measuring reaction time
+TIER: AI-checked
+S: This is the seventh required practical in GCSE Biology: planning and doing your own investigation of something that changes human reaction time. You measure reaction time with a simple ruler drop test, change one factor, such as practice or a distraction, and see whether the reaction time changes. This lesson covers the nervous pathway behind a reaction, how to plan a fair test, how to process the results, and how to evaluate an investigation where the subjects are people.
+LV: GCSE · Foundation and Higher
+O: Describe the pathway from stimulus to response when catching a ruler, and plan an investigation into a factor that affects reaction time
+O: Convert ruler distances into reaction times, calculate means and interpret results
+O: Evaluate a reaction time investigation and suggest improvements
+REQ: aqa-gcse-biology:4.5.2.1.RP7 @1,2,3
+H: Planning the investigation @1
+HOOK: A goalkeeper has a fraction of a second to react to a penalty. Can reaction time be improved with practice, and how could you test it with just a ruler?
+P: Your **reaction time** is the time between a **stimulus**, a change you detect, and your **response** to it. When you catch a falling ruler, information passes along a pathway in your nervous system:
+D: bio-gcse-reaction-pathway
+- **Receptors** in your eyes detect the ruler starting to fall.
+- Electrical **impulses** travel along **sensory neurones** to your **central nervous system**, or CNS, made up of the brain and spinal cord. It acts as the **coordinator**.
+- The brain sends impulses along **motor neurones** to the **effectors**: the muscles in your hand, which contract to catch the ruler.
+P: Catching a ruler is not a **reflex**. Reflexes are automatic and very fast, and happen without you thinking. Catching the ruler involves the conscious part of your brain deciding to act, which takes longer.
+P: The **ruler drop test** measures reaction time. The catcher sits with their arm resting on a table and their hand over the edge. A partner holds a metre rule upright with its **zero mark** level with the top of the catcher's thumb, then lets go without warning. The catcher grabs it as fast as possible. The **distance** the ruler fell is read off and converted into a time using a **conversion table**: the further it fell, the longer the reaction time.
+D: bio-gcse-ruler-drop-method
+P: To plan your investigation, choose **one factor** to change, such as practice, a distraction like music, or using the other hand. Make a **prediction**, for example "reaction time will get shorter with practice". Then keep everything else the same so the test is fair:
+- Use the **same hand**, usually the one you write with, and the **same starting position** each time.
+- The dropper should vary **when** they let go and **not give a warning**, so the catcher can't predict it.
+- Let the catcher **rest** briefly between drops.
+- Do **several drops** in each condition, so you can find a mean.
+D: bio-gcse-reaction-variables
+P: Any factor you test on people must be **safe**, and everyone taking part must **agree** to it.
+!: "Catching the ruler is a reflex, because it is so fast." Reflexes are automatic and don't need you to think. Catching a ruler needs your brain to decide to act, so it is a reaction, and slower than a reflex.
+!: "A bigger number on the ruler means a faster reaction." The number shows how far the ruler fell before you caught it. A bigger distance means you took longer, so the reaction time was longer.
+M1@1: Why shouldn't the dropper warn the catcher before letting go of the ruler? | The catcher could predict the drop instead of reacting to it | The ruler would fall faster if the catcher knew about it | The catcher would use the wrong hand to catch the ruler | It would make the ruler land on a different number | A warning lets the catcher predict when to grab, so the result would not measure their real reaction to seeing the ruler fall.
+MS2@1: Which are part of the pathway when you catch a falling ruler? | Receptors in the eyes ; Sensory neurones ; Muscles in the hand | Receptors in the skin of the hand ; Glands releasing hormones ; Neurones carrying impulses only within the spinal cord | Receptors in the eyes detect the falling ruler, impulses pass along sensory neurones to the brain, and motor neurones carry impulses to the hand muscles, which are the effectors.
+K: Stimulus → **receptor** (eyes) → **coordinator** (brain) → **effector** (hand muscles) → response. Change **one factor**; drop **without warning**; same **hand** and **start position**; **several drops** for a mean.
+H: Processing the results @2
+P: Convert each distance into a reaction time with the conversion table. For example, in AQA's table a drop of 20 cm gives 0.21 s, and a drop of 48 cm gives 0.31 s.
+P: Then calculate the **mean** reaction time for each condition: add the times to find the total, then divide the total by the number of drops. Compare the means. A result that is very different from the rest may be an **anomaly**: perhaps the catcher guessed or wasn't paying attention.
+X: In AQA's trial, one student did ten drops in a row. Their reaction times were 0.31, 0.30, 0.28, 0.24 and 0.23 s for the first five drops, and 0.26, 0.26, 0.21, 0.26 and 0.20 s for the last five. Compare the mean reaction times.
+> First five: (0.31 + 0.30 + 0.28 + 0.24 + 0.23) ÷ 5 = 0.272 s.
+> Last five: (0.26 + 0.26 + 0.21 + 0.26 + 0.20) ÷ 5 = 0.238 s.
+> The mean reaction time was about 0.03 s shorter in the last five drops (0.272 − 0.238 = 0.034), which suggests it fell with practice.
+D: bio-gcse-reaction-practice-graph
+P: A graph of reaction time against drop number shows the pattern. The individual times go up and down, but a **line of best fit** shows the overall trend. Reaction times vary from drop to drop, so one result on its own tells you very little: you need several to see a trend.
+!: "The fastest single drop shows your real reaction time." Reaction times vary a lot from drop to drop. A mean of several drops is a better estimate than any single result.
+NUM1@2: A student's reaction times were 0.25, 0.23, 0.27, 0.24 and 0.26 s. Calculate the mean reaction time in seconds. | 0.25 | 0.001 | s | Total = 0.25 + 0.23 + 0.27 + 0.24 + 0.26 = 1.25 s; mean = 1.25 ÷ 5 = 0.25 s.
+M2@2: In a ruler drop test, the ruler fell 15 cm before one student caught it and 30 cm before another caught it. What does this show? | The first student had the shorter reaction time | The second student had the shorter reaction time | Both students had the same reaction time | The second student caught the ruler more carefully | The shorter the distance the ruler falls, the shorter the reaction time, so the student who caught it after 15 cm reacted faster.
+K: Convert **distance → time** with the conversion table; a longer fall means a **longer** reaction time. Use the **mean** of several drops and look for **anomalies**.
+H: Evaluating the investigation @3
+P: Investigations on people are hard to control, because many things affect reaction time at once: how tired, alert or distracted someone is, for example. When you evaluate, consider:
+- **Anticipation**: if the catcher could guess when the ruler would drop, some results would be too fast.
+- **Reading the ruler**: judging exactly where the top of the thumb is can be a little out.
+- **Variation between people**: different people have different reaction times, so results from one person may not apply to others.
+- **Sample size**: a few drops by one or two people give only a rough idea.
+P: To improve the investigation:
+- Do **more drops** in each condition and calculate a **mean**.
+- Test **more people**, so you can see whether the pattern holds for others.
+- Make the drop **unpredictable**, for example by waiting a different, random time before each one.
+- Use a **computer reaction test**, which times the response electronically and avoids reading a ruler.
+!: "If my reaction time got shorter with practice, everyone's will." Results from one or two people can't show that something is true for everyone. Testing more people makes a conclusion more reliable.
+SA1@3: Suggest two ways to make a reaction time investigation using the ruler drop test give more reliable results. | Do more drops for each person in each condition, and calculate a mean. Test more people, so the conclusion doesn't depend on one person's results. | More drops for each person, and calculate a mean ; Test more people
+M3@3: Why might a ruler drop test give a reaction time that is too short? | The catcher could guess when the ruler would drop | The ruler was held with its zero mark at the thumb | The catcher was sitting with their arm on the table | The same hand was used for every drop | If the catcher anticipates the drop, they start to move before they see the ruler fall, so the reaction time recorded is too short.
+K: People vary, so use **more drops**, **more people** and **means**. Make the drop **unpredictable**. An electronic test avoids reading the ruler.
+EXAM2#biology-u15-32-e1@1: Explain why catching a falling ruler is not a reflex action. | 2 | Catching the ruler involves the conscious part of the brain deciding to act. Reflexes are automatic: they happen without you thinking, so they are faster. | Catching the ruler involves the conscious brain (deciding to act) ; → Reflexes are automatic and happen without thinking | Saying it is a reflex because it is fast ; Not linking the difference to conscious thought |  | Explain means give the reason. One mark for the conscious brain being involved, one for linking this to reflexes being automatic.
+EXAM2#biology-u15-32-e2@2: Calculate the mean reaction time for these drops: 0.28 s, 0.24 s, 0.26 s and 0.22 s. | 2 | Add the times to find the total: 0.28 + 0.24 + 0.26 + 0.22 = 1.00 s. Divide the total by the number of drops: mean = 1.00 ÷ 4 = 0.25 s. | Add the times to find the total (1.00 s) ; Divide the total by the number of drops (0.25 s) | Dividing by the wrong number ; Giving the answer without units |  | Two marks: add the times, then divide by the number of drops.
+EXAM3#biology-u15-32-e3@1: Describe how a student could use the ruler drop test to investigate whether practice affects reaction time. | 4 | The catcher sits with their arm on a table and their hand over the edge. A partner holds a ruler with its zero mark level with the top of the catcher's thumb and drops it without warning. Read the distance the ruler fell and convert it to a reaction time with a conversion table. Repeat many drops in a row, using the same hand, and compare the mean reaction time of the first few drops with that of the last few. | Ruler held with zero at the top of the thumb, dropped without warning ; Read the distance and convert it to a reaction time (conversion table) ; Same hand and same starting position each time ; Compare the mean of the first drops with the mean of the last drops | Not saying how the distance becomes a time ; Not keeping the hand or starting position the same ; Not using a mean |  | Describe means give the steps in order. Examiners look for the drop test itself, converting distance to time, keeping it fair, and comparing means before and after practice.
+EV: established | The nervous system carries information from receptors along sensory neurones to the central nervous system, which coordinates a response by effectors such as muscles; reflex actions are automatic and rapid and do not involve conscious thought.
+EV: established | In AQA's trial of the ruler drop test, one student's reaction times fell from about 0.3 s in the first drops to about 0.2 s by the tenth, with variation between drops.
+T: Reaction time | The time between a stimulus and the response to it
+T: Stimulus | A change in the surroundings that is detected by a receptor
+T: Receptor | A cell or group of cells that detects a stimulus, such as light-sensitive cells in the eye
+T: Effector | A muscle or gland that brings about a response
+T: Reflex action | An automatic, rapid response that happens without conscious thought
+T: Coordinator | The part of the nervous system, the brain or spinal cord, that processes information and sends impulses to effectors
+Q: What is the coordinator when you catch a ruler? | The brain (part of the central nervous system).
+Q: What are the effectors when you catch a ruler? | The muscles in your hand.
+Q: Why is catching a ruler not a reflex? | It involves your conscious brain deciding to act.
+Q: A ruler falls further before it is caught. What does this mean? | The reaction time was longer.
+Q: Why must the dropper not warn the catcher? | So the catcher can't predict the drop.
+Q: Why take the mean of several drops? | Reaction times vary from drop to drop.
+Q: Why test more people? | So the conclusion doesn't rest on one person's results.
+Q: Give one factor you could investigate. | Practice, a distraction, or using the other hand.
+SUM: Catching a ruler: receptors in the eyes → sensory neurones → brain → motor neurones → hand muscles.
+SUM: It is a reaction, not a reflex: reflexes are automatic and happen without conscious thought.
+SUM: Change one factor; drop the ruler without warning; use the same hand and starting position each time.
+SUM: Convert the distance fallen to a reaction time with a conversion table, and compare mean times.
+SUM: People vary, so improve the investigation with more drops, more people and an unpredictable drop.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.1 "Structure and function": the nervous system pathway, reflex actions and required practical activity 7 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Reaction time": the ruler drop test, a conversion table from distance to reaction time, and one student's trial times over ten drops | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF

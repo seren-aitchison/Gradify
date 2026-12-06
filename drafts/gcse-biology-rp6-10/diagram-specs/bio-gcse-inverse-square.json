@@ -1,0 +1,105 @@
+{
+ "id": "bio-gcse-inverse-square",
+ "renderer": "graph",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Light intensity and photosynthesis",
+ "title": "Light intensity and distance from the lamp",
+ "caption": "Light intensity is inversely proportional to the square of the distance from the lamp. Doubling the distance from 10 cm to 20 cm cuts the light intensity to a quarter; doubling it again to 40 cm cuts it to a sixteenth.",
+ "alt": "A graph of relative light intensity against distance from the lamp, from 10 to 50 centimetres. The curve falls steeply: 100 at 10 cm, 25 at 20 cm and 6.25 at 40 cm.",
+ "description": [
+  "At 10 cm the relative light intensity is 100.",
+  "At 20 cm, twice as far, it is 100 ÷ 2² = 25, a quarter.",
+  "At 40 cm, four times as far, it is 100 ÷ 4² = 6.25, a sixteenth.",
+  "Light intensity ∝ 1 ÷ distance²."
+ ],
+ "range": {
+  "x": [
+   0,
+   52
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   10,
+   20,
+   30,
+   40,
+   50
+  ],
+  [
+   0,
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "distance from lamp / cm",
+  "relative light intensity"
+ ],
+ "curves": [
+  {
+   "expr": "10000/(x*x)",
+   "colour": "a1",
+   "domain": [
+    10,
+    50
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 10,
+   "y": 100,
+   "label": "100",
+   "colour": "a2"
+  },
+  {
+   "x": 20,
+   "y": 25,
+   "label": "25",
+   "colour": "a2"
+  },
+  {
+   "x": 40,
+   "y": 6.25,
+   "label": "6.25",
+   "colour": "a2",
+   "dy": -14
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "10000/(x*x)",
+   "x": 10,
+   "y": 100,
+   "name": "100 at 10 cm"
+  },
+  {
+   "type": "point",
+   "expr": "10000/(x*x)",
+   "x": 20,
+   "y": 25,
+   "name": "a quarter at twice the distance"
+  },
+  {
+   "type": "point",
+   "expr": "10000/(x*x)",
+   "x": 40,
+   "y": 6.25,
+   "name": "a sixteenth at four times the distance"
+  }
+ ]
+}

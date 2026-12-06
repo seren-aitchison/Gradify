@@ -1,0 +1,90 @@
+## Sampling with quadrats and transects
+TIER: AI-checked
+S: This is the ninth required practical in GCSE Biology: estimating the population of a common plant, then finding out how a factor such as light affects where it grows. You can't count every daisy in a field, so ecologists count them in small sample areas and scale up. This lesson covers random sampling with quadrats, estimating a population, sampling along a transect, using mean, median and mode, and evaluating fieldwork.
+LV: GCSE · Foundation and Higher
+O: Describe how to use random sampling with quadrats to estimate the population of a plant species, and calculate the estimate
+O: Describe how to use a transect to investigate how a factor affects the distribution of a species
+O: Calculate the mean, median and mode of sample data, and evaluate a field investigation
+REQ: aqa-gcse-biology:4.7.2.1.RP9 @1,2,3
+H: Estimating a population @1
+HOOK: A school field is covered in daisies. Counting them all would take days. How could you get a good estimate in under an hour?
+P: A **quadrat** is a square frame, often 0.5 m × 0.5 m, that marks out a small area of ground. You count the plants of one species inside it. By counting in several quadrats, you can estimate the **population**, the number of that species in the whole area.
+P: The quadrats must be placed **at random**. If you chose where to put them, you might pick spots with more plants, or fewer, without meaning to: the sample would be **biased**. Random placement gives every part of the area the same chance of being sampled.
+D: bio-gcse-random-quadrats
+- Lay two **tape measures** at right angles along two sides of the area.
+- Use **random numbers**, from a random number generator or numbers drawn from a bag, as **coordinates** along the two tapes.
+- Place the quadrat at those coordinates and **count** the plants of your species inside it.
+- Repeat for **many quadrats**, for example 10 or more. The more quadrats, the more representative the sample.
+P: To estimate the population, scale up from the area you sampled to the whole area:
+E: estimated population = (total area ÷ area sampled) × number counted
+D: bio-gcse-population-estimate
+X: A field is 20 m × 30 m. A student counted 45 daisies in 10 quadrats, each 0.5 m × 0.5 m. Estimate the number of daisies in the field.
+> Total area = 20 × 30 = 600 m^{2}.
+> Area of one quadrat = 0.5 × 0.5 = 0.25 m^{2}, so the area sampled = 10 × 0.25 = 2.5 m^{2}.
+> Total area ÷ area sampled = 600 ÷ 2.5 = 240.
+> Estimated population = 240 × 45 = 10800 daisies.
+!: "Put the quadrats where there are plenty of plants, so you get good results." That would bias the sample and overestimate the population. Quadrats must be placed at random.
+ALT: analogy | Estimating a population with quadrats is like tasting soup. You don't drink the whole pot: you stir it and taste a few random spoonfuls. If the spoonfuls are random, they tell you about the whole pot.
+M1@1: Why are quadrats placed at random positions? | So the sample is not biased by where you choose to look | So that every quadrat contains some of the plants | So the quadrats are spaced exactly evenly apart | So fewer quadrats are needed to finish the survey | Random positions stop you choosing spots with more, or fewer, plants than average, so the sample represents the whole area.
+NUM1@1: In a 400 m² field, 20 daisies were counted in quadrats covering a total of 2 m². Estimate the population of daisies. | 4000 | 0 | daisies | 400 ÷ 2 = 200, and the estimated population = 200 × 20 = 4000.
+K: Place **quadrats at random**, using **random coordinates**, to avoid **bias**. Estimated population = (**total area ÷ area sampled**) × **number counted**.
+H: Sampling along a transect @2
+P: Random sampling tells you **how many** plants there are. To find out how the **distribution** of a species changes across an area, for example from shade into open ground, you use a **transect**.
+P: A transect is a line across the area, marked with a long tape measure. You place quadrats along it at **regular intervals**, for example every 2 m, rather than at random, because you want to see how things change from one end to the other.
+D: bio-gcse-transect-method
+- Lay the tape in a straight line from one habitat to another, for example from the base of a tree out into open grass.
+- Place a quadrat against the tape at the start, and count the plants of your species inside it.
+- Measure the **factor** you are investigating at the same spot, for example light intensity with a **light meter**.
+- Move the quadrat along by the same distance each time, and repeat to the end of the tape.
+P: For plants that are hard to count one by one, such as grass, estimate the **percentage cover** instead: the percentage of the quadrat's area the plant covers.
+P: Plot the number of plants, or percentage cover, against the factor you measured, such as light intensity. If the number of plants rises as light intensity rises, there is a **positive correlation**. But other factors, such as soil moisture, may also change along the transect, so a correlation doesn't prove that light is the cause.
+!: "A transect uses random sampling, like the population survey." A transect places quadrats at regular intervals along a line, so you can see how the species changes across the area.
+MS2@2: Which of these are part of using a transect? | A tape measure laid in a straight line ; Quadrats placed at regular intervals ; Measuring a factor such as light at each quadrat | Quadrats placed at random coordinates ; Counting every plant in the whole area ; Measuring light intensity only at the start | A transect is a line with quadrats at regular intervals; the factor is measured at every quadrat to see how it relates to the number of plants.
+M2@2: Along a transect, daisies became more common as light intensity increased. Why can't you be sure light caused this? | Other factors may also change along the transect | Light intensity can't be measured accurately | Daisies don't need light to grow | A transect can only show the population size | Soil moisture, temperature or trampling might also change from the tree to the open grass, so the correlation alone doesn't prove light is the cause.
+K: A **transect** is a line with quadrats at **regular intervals**. Count the plants and measure the **factor** at each one. A **correlation** doesn't prove the factor is the cause.
+H: Averages and evaluation @3
+P: Counts from several quadrats can be summarised with an average:
+- The **mean** is the total divided by the number of values.
+- The **median** is the middle value when the values are put in order.
+- The **mode** is the value that appears most often.
+X: A student counted plants in ten quadrats: 3, 5, 0, 4, 5, 2, 6, 5, 1 and 4. Find the mean, median and mode.
+> Mean: total = 3 + 5 + 0 + 4 + 5 + 2 + 6 + 5 + 1 + 4 = 35, and 35 ÷ 10 = 3.5 plants per quadrat.
+> Median: in order, the values are 0, 1, 2, 3, 4, 4, 5, 5, 5, 6. The middle two are 4 and 4, so the median is 4.
+> Mode: 5 appears three times, more than any other value, so the mode is 5.
+NUM2@3: Plants were counted in five quadrats: 2, 7, 4, 4 and 8. Calculate the mean number per quadrat. | 5 | 0 | plants | Total = 2 + 7 + 4 + 4 + 8 = 25; mean = 25 ÷ 5 = 5 plants per quadrat.
+P: When you evaluate fieldwork, think about:
+- **Sample size**: a few quadrats may not represent the whole area. More quadrats give a better estimate.
+- **Plants on the edge** of a quadrat: decide a rule, such as counting only plants more than half inside, and use it every time.
+- **Identification**: mistaking a similar plant for your species would change the counts.
+- **Uneven areas**: if the plants grow in patches, random quadrats may miss or hit the patches by chance, so more quadrats are needed.
+- **Changing conditions**: light intensity changes with clouds and time of day, so readings along a transect should be taken as close together in time as possible.
+!: "The mean, median and mode are always the same number." They are often different. In the example, the mean was 3.5, the median 4 and the mode 5.
+SA1@3: Suggest two ways to make an estimate of a plant population more accurate. | Use more quadrats, placed at random, so the sample is more representative of the whole area. Use a clear rule for plants on the edge of a quadrat, such as counting only plants more than half inside, and apply it every time. | Use more quadrats (placed at random) ; A clear rule for plants on the edge of a quadrat
+M3@3: Counts in six quadrats were 1, 3, 3, 4, 6 and 7. What is the median? | 3.5 | 3.0 | 4.0 | 5.0 | In order, the middle two values are 3 and 4, so the median is (3 + 4) ÷ 2 = 3.5.
+K: **Mean** = total ÷ number; **median** = middle value; **mode** = most common. Improve with **more quadrats**, a rule for **edge plants**, and careful **identification**.
+EXAM2#biology-u15-34-e1@1: Explain why quadrats should be placed at random when estimating a population. | 2 | Placing quadrats at random avoids bias, because you can't choose spots with more or fewer plants than average. So the sample is representative of the whole area. | It avoids bias (not choosing where to sample) ; → So the sample represents the whole area | Saying "to make it fair" without explaining ; Not linking random placement to a representative sample |  | Explain means give the reason. One mark for avoiding bias, one for linking it to a sample that represents the whole area.
+EXAM3#biology-u15-34-e2@1: Calculate the estimated population of buttercups in a field 40 m × 25 m, if 30 buttercups were counted in 10 quadrats each measuring 0.5 m × 0.5 m. | 3 | Total area = 40 × 25 = 1000 m². Area sampled = 10 × 0.25 = 2.5 m². 1000 ÷ 2.5 = 400, so the estimated population = 400 × 30 = 12000 buttercups. | Total area = 1000 m² ; Area sampled = 2.5 m² ; Estimated population = (1000 ÷ 2.5) × 30 = 12000 | Using the area of one quadrat instead of all ten ; Multiplying by the area sampled instead of dividing |  | Three steps, a mark each: the total area, the area sampled by all the quadrats, then scale up the count.
+EXAM3#biology-u15-34-e3@2: Describe how a student could use a transect to investigate how light intensity affects the number of daisies from the base of a tree into open grass. | 4 | Lay a tape measure in a straight line from the base of the tree into the open grass. Place a quadrat against the tape at the start and count the daisies in it. Measure the light intensity at the quadrat with a light meter. Move the quadrat along the tape at regular intervals, for example every 2 m, counting daisies and measuring light intensity each time, then plot the number of daisies against light intensity. | Tape measure laid from the tree into the open grass ; Quadrats placed at regular intervals along the tape ; Count the daisies in each quadrat ; Measure light intensity at each quadrat with a light meter | Placing the quadrats at random ; Not measuring light at each quadrat ; Not saying how the quadrats are spaced |  | Describe means give the steps in order. Examiners look for the line, regular intervals, counting, and measuring light at every quadrat.
+EV: established | Ecologists estimate population size by counting individuals in quadrats placed at random locations and scaling up to the whole habitat, and use transects with quadrats at intervals to study how distribution changes across an area.
+T: Quadrat | A square frame used to mark out a sample area for counting organisms
+T: Transect | A line across an area, along which quadrats are placed at regular intervals
+T: Random sampling | Choosing sample positions by chance, so the sample is not biased
+T: Population | The number of individuals of one species in an area
+T: Distribution | Where a species is found in an area
+T: Median | The middle value when a set of values is put in order
+Q: Why are quadrats placed at random? | To avoid bias, so the sample represents the whole area.
+Q: How do you choose random positions for quadrats? | Use random numbers as coordinates along two tapes at right angles.
+Q: Give the equation for estimating a population. | (Total area ÷ area sampled) × number counted.
+Q: What is a transect used for? | Seeing how a species' distribution changes across an area.
+Q: How are quadrats placed along a transect? | At regular intervals.
+Q: What is the mode? | The value that appears most often.
+Q: What can you use for plants that are hard to count? | Percentage cover.
+Q: Why doesn't a correlation along a transect prove cause? | Other factors may change along the transect too.
+SUM: Place quadrats at random, using random coordinates, so the sample isn't biased.
+SUM: Estimated population = (total area ÷ area sampled) × number counted.
+SUM: A transect has quadrats at regular intervals along a line; count the plants and measure a factor such as light at each.
+SUM: Mean = total ÷ number of values; median = middle value; mode = most common value.
+SUM: More quadrats, a rule for edge plants and careful identification improve the results; a correlation doesn't prove cause.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.1 "Levels of organisation": transects and quadrats, mean, median and mode, and required practical activity 9 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Field investigations": random quadrats placed with numbered coordinates along two tapes at right angles, scaling up to estimate a population, and a transect from a tree into open ground with a light meter | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 45.1 "Population Demography": multiple quadrat samples at random locations are used to estimate population size and density | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/45-1-population-demography
