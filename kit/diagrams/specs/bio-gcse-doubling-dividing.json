@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-doubling-dividing",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Mitosis and the cell cycle",
+ "title": "Doubled, then divided",
+ "caption": "A human body cell starts with 46 chromosomes. Each is copied, so there are two copies of every chromosome. In mitosis one copy of each goes to each end, so after the cell divides, each new cell has 46 chromosomes, identical to the first cell.",
+ "alt": "Four boxes in a row joined by arrows: one cell with 46 chromosomes; after copying, 46 chromosomes each in two copies; mitosis, one copy of each to each end; two identical cells, 46 chromosomes each.",
+ "description": [
+  "One cell: 46 chromosomes.",
+  "The DNA is copied: 46 chromosomes, each now two copies.",
+  "Mitosis: one copy of each chromosome goes to each end of the cell.",
+  "The cell divides: two identical cells, each with 46 chromosomes."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "one cell",
+   "sub": "46 chromosomes",
+   "tone": "a2"
+  },
+  {
+   "id": "n1",
+   "label": "DNA copied",
+   "sub": "each chromosome now in two copies",
+   "tone": "a5"
+  },
+  {
+   "id": "n2",
+   "label": "mitosis",
+   "sub": "one copy of each to each end",
+   "tone": "a1"
+  },
+  {
+   "id": "n3",
+   "label": "two identical cells",
+   "sub": "46 chromosomes each",
+   "tone": "a4"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  },
+  {
+   "from": "n2",
+   "to": "n3"
+  }
+ ]
+}

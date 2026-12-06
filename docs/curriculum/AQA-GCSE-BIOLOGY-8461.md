@@ -35,13 +35,13 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-451 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **103 strong** (a lesson that very likely teaches it), **250 moderate** (a related lesson, which may teach all or part of it) and **98 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+432 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **97 strong** (a lesson that very likely teaches it), **239 moderate** (a related lesson, which may teach all or part of it) and **96 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
 | Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|
-| 4.1 Cell biology | 63 | 24 | 15 | 20 | 4 |
+| 4.1 Cell biology | 63 | 43 | 9 | 9 | 2 |
 | 4.2 Organisation | 65 | 0 | 19 | 34 | 12 |
 | 4.3 Infection and response | 48 | 0 | 9 | 24 | 15 |
 | 4.4 Bioenergetics | 27 | 0 | 4 | 15 | 8 |
@@ -49,15 +49,13 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 4.6 Inheritance, variation and evolution | 110 | 0 | 25 | 70 | 15 |
 | 4.7 Ecology | 81 | 0 | 14 | 45 | 22 |
 
-### Likely gaps (98)
+### Likely gaps (96)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
 | 4.1.1.6.RP2 | Culturing microorganisms | practical; bio only | 18 | u09-04 Bacterial growth |
-| 4.1.2.2.h | Mitosis and the cell cycle | skill | 19 | u05-03 Mitosis |
-| 4.1.2.3.i | Stem cells | content | 20 | u08-02 Plant tissues |
 | 4.1.3.2.b | Osmosis | skill | 22 | u02-21 Osmosis |
 | 4.2.2.1.j | The human digestive system | content | 24 | u07-21 Digestive system |
 | 4.2.2.1.n | The human digestive system | content | 24 | u07-21 Digestive system |
@@ -154,7 +152,7 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (108)
+### Lessons proposed for several statements (101)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
@@ -165,7 +163,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u07-31 Reproductive system | 13 | 4 | 4.5.3.4.a, 4.5.3.4.b, 4.5.3.4.c, 4.5.3.4.d, 4.5.3.4.e, 4.5.3.4.f, 4.5.3.4.g, 4.5.3.5.a, 4.5.3.5.b, 4.5.3.6.a, 4.5.3.6.b, 4.5.3.6.c, 4.6.1.2.b |
 | u09-17 Pathogenic microorganisms | 12 | 2 | 4.3.1.1.a, 4.3.1.1.b, 4.3.1.1.c, 4.3.1.1.d, 4.3.1.1.e, 4.3.1.1.f, 4.3.1.8.a, 4.3.1.8.b, 4.3.1.8.c, 4.3.1.8.d, 4.3.1.8.e, 4.3.3.1.c |
 | u02-20 Diffusion | 11 | 4 | 4.1.3.1.a, 4.1.3.1.b, 4.1.3.1.c, 4.1.3.1.d, 4.1.3.1.e, 4.1.3.1.f, 4.1.3.1.g, 4.1.3.1.h, 4.1.3.1.j, 4.1.3.3.c, 4.4.2.1.e |
-| u02-26 Stem cells | 10 | 2 | 4.1.2.3.a, 4.1.2.3.b, 4.1.2.3.c, 4.1.2.3.d, 4.1.2.3.e, 4.1.2.3.f, 4.1.2.3.g, 4.1.2.3.h, 4.6.2.5.c, 4.6.2.5.d |
 | u07-07 Central nervous system | 10 | 2 | 4.5.1.d, 4.5.1.e, 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.2.a, 4.5.2.2.b, 4.5.2.2.c, 4.5.3.7.a |
 | u08-12 Photosynthesis | 9 | 2 | 4.4.1.1.a, 4.4.1.1.b, 4.4.1.2.a, 4.4.1.2.c, 4.4.1.2.d, 4.4.1.2.e, 4.4.1.2.f, 4.4.1.2.RP6, 4.7.4.3.b |
 | u08-34 Plant biotechnology | 9 | 0 | 4.6.2.4.b, 4.6.2.4.d, 4.6.2.4.f, 4.6.2.4.g, 4.6.2.4.h, 4.6.2.4.i, 4.7.5.4.a, 4.7.5.4.b, 4.7.5.4.d |
@@ -189,8 +186,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u12-01 Foundations of biotechnology | 6 | 0 | 4.6.2.3.a, 4.6.2.3.b, 4.6.2.3.c, 4.6.2.3.e, 4.6.2.4.e, 4.6.2.4.i |
 | u01-05 Classification and taxonomy | 5 | 1 | 4.6.3.6.a, 4.6.4.b, 4.6.4.c, 4.6.4.d, 4.6.4.g |
 | u02-30 Cellular organisation | 5 | 1 | 4.2.1.a, 4.2.1.b, 4.2.1.c, 4.2.1.d, 4.3.1.9.f |
-| u05-01 Cell cycle | 5 | 0 | 4.1.2.2.a, 4.1.2.2.b, 4.1.2.2.c, 4.1.2.2.d, 4.1.2.2.f |
-| u05-03 Mitosis | 5 | 1 | 4.1.2.2.a, 4.1.2.2.d, 4.1.2.2.e, 4.1.2.2.f, 4.6.2.5.b |
 | u07-03 Nervous system | 5 | 1 | 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.1.e |
 | u07-30 Immune system | 5 | 2 | 4.3.1.6.a, 4.3.1.6.b, 4.3.1.6.c, 4.3.1.6.d, 4.3.2.1.b |
 | u07-33 Skin and thermoregulation | 5 | 0 | 4.5.2.4.a, 4.5.2.4.b, 4.5.2.4.c, 4.5.2.4.d, 4.5.3.3.c |
@@ -199,7 +194,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u04-07 Genomes | 4 | 2 | 4.6.1.4.a, 4.6.1.4.d, 4.6.1.4.e, 4.6.1.5.m |
 | u04-22 Genotype and phenotype | 4 | 1 | 4.6.1.6.c, 4.6.2.1.a, 4.6.2.1.b, 4.6.2.1.c |
 | u04-27 Sex-linked inheritance | 4 | 2 | 4.6.1.8.a, 4.6.1.8.b, 4.6.1.8.c, 4.6.1.8.d |
-| u05-05 Comparison of mitosis and meiosis | 4 | 3 | 4.1.2.2.b, 4.1.2.2.g, 4.6.1.1.a, 4.6.1.2.b |
 | u07-14 Blood vessels | 4 | 2 | 4.2.2.2.a, 4.2.2.2.d, 4.2.2.2.e, 4.2.2.2.f |
 | u08-09 Water transport | 4 | 1 | 4.1.3.3.b, 4.2.3.2.e, 4.2.3.2.g, 4.2.3.2.h |
 | u08-11 Mineral nutrition | 4 | 2 | 4.1.3.3.b, 4.3.3.1.d, 4.4.1.3.b, 4.7.2.2.e |
@@ -207,18 +201,15 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-26 Climate change and ecosystems | 4 | 2 | 4.6.3.6.a, 4.6.3.6.b, 4.7.2.4.a, 4.7.2.4.b |
 | u11-30 Sustainable ecosystems | 4 | 0 | 4.7.5.1.a, 4.7.5.1.b, 4.7.5.1.d, 4.7.5.3.b |
 | u01-03 Levels of biological organisation | 3 | 1 | 4.2.1.a, 4.2.1.c, 4.7.1.1.a |
-| u02-03 Eukaryotic cells | 3 | 0 | 4.1.2.1.b, 4.1.2.2.c, 4.6.2.5.c |
 | u02-21 Osmosis | 3 | 1 | 4.1.3.2.a, 4.1.3.2.RP3, 4.5.3.3.f |
 | u03-17 Protein primary structure | 3 | 0 | 4.6.1.4.c, 4.6.1.5.c, 4.6.1.5.h |
 | u03-29 DNA and RNA | 3 | 0 | 4.6.1.4.a, 4.6.1.4.b, 4.6.1.5.g |
 | u04-20 Mendelian genetics | 3 | 0 | 4.6.3.3.a, 4.6.3.3.b, 4.6.3.3.d |
 | u04-21 Dominant and recessive inheritance | 3 | 1 | 4.6.1.6.a, 4.6.1.6.d, 4.6.1.7.a |
-| u05-02 Interphase | 3 | 2 | 4.1.2.2.a, 4.1.2.2.f, 4.1.2.2.g |
 | u06-04 Adaptation | 3 | 0 | 4.6.2.2.c, 4.7.1.4.a, 4.7.1.4.b |
 | u07-01 Organisation of the human body | 3 | 1 | 4.2.1.b, 4.2.1.c, 4.2.1.d |
 | u07-15 Blood composition | 3 | 2 | 4.2.2.3.a, 4.2.2.3.b, 4.2.2.3.c |
 | u07-22 Digestion and absorption | 3 | 2 | 4.2.2.1.b, 4.2.2.1.i, 4.2.2.1.m |
-| u08-02 Plant tissues | 3 | 1 | 4.1.2.3.b, 4.1.2.3.e, 4.2.3.1.a |
 | u08-05 Leaves | 3 | 2 | 4.2.3.1.c, 4.2.3.2.f, 4.2.3.2.i |
 | u08-10 Transpiration | 3 | 1 | 4.2.3.2.b, 4.2.3.2.c, 4.2.3.2.f |
 | u08-18 Cellular respiration in plants | 3 | 0 | 4.4.1.3.b, 4.4.2.1.a, 4.7.4.3.e |
@@ -234,17 +225,17 @@ A lesson proposed for many statements is either central to the specification or 
 | u01-06 The three domains of life | 2 | 0 | 4.6.4.a, 4.6.4.f |
 | u01-16 Scientific notation | 2 | 0 | 4.2.2.5.f, 4.2.2.6.f |
 | u01-19 Sampling methods | 2 | 0 | 4.7.2.1.RP9, 4.7.5.1.b |
-| u02-09 Nucleus and nucleolus | 2 | 1 | 4.1.2.1.a, 4.1.2.1.b |
 | u02-10 Mitochondria | 2 | 1 | 4.4.2.1.c, 4.4.2.2.a |
 | u02-12 Ribosomes | 2 | 1 | 4.6.1.5.c, 4.6.1.5.i |
 | u02-19 Membrane transport | 2 | 1 | 4.1.3.1.a, 4.1.3.3.d |
+| u02-26 Stem cells | 2 | 0 | 4.6.2.5.c, 4.6.2.5.d |
 | u03-01 Chemistry of life | 2 | 0 | 4.2.2.1.e, 4.4.2.1.e |
 | u03-08 Polysaccharides | 2 | 0 | 4.4.1.3.a, 4.4.2.3.d |
 | u03-11 Triglycerides | 2 | 1 | 4.2.2.1.l, 4.4.2.3.a |
 | u04-01 Introduction to genetics | 2 | 0 | 4.6.1.5.h, 4.6.1.5.m |
 | u04-02 DNA structure | 2 | 0 | 4.6.1.4.a, 4.6.1.4.b |
-| u04-05 Chromosomes | 2 | 0 | 4.1.2.1.a, 4.1.2.1.b |
 | u04-06 Genes and alleles | 2 | 1 | 4.6.1.6.a, 4.6.1.6.e |
+| u05-05 Comparison of mitosis and meiosis | 2 | 2 | 4.6.1.1.a, 4.6.1.2.b |
 | u05-12 Cancer biology | 2 | 1 | 4.2.2.7.a, 4.2.2.7.d |
 | u05-13 Tumour development | 2 | 1 | 4.2.2.7.b, 4.2.2.7.c |
 | u05-22 Tissue formation | 2 | 1 | 4.2.1.b, 4.3.1.9.f |
@@ -269,7 +260,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 | u14-18 Data visualisation | 2 | 1 | 4.1.3.2.c, 4.7.2.1.g |
 
-227 of 397 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+235 of 400 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -301,25 +292,25 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.1.1.6.g | Culturing microorganisms | skill; bio only | 18 | Provisionally mapped — awaiting verification | moderate | u15-06 |
 | 4.1.1.6.h | Culturing microorganisms | skill; HT, bio only | 18 | Provisionally mapped — awaiting verification | moderate | u15-06 |
 | 4.1.1.6.RP2 | Culturing microorganisms | practical; bio only | 18 | Awaiting verification | likely gap | none (nearest u09-04) |
-| 4.1.2.1.a | Chromosomes | content | 19 | Awaiting verification | strong | u02-09, u04-05 |
-| 4.1.2.1.b | Chromosomes | content | 19 | Awaiting verification | moderate | u04-05, u02-03, u02-09 |
-| 4.1.2.2.a | Mitosis and the cell cycle | content | 19 | Awaiting verification | moderate | u05-03, u05-02, u05-01 |
-| 4.1.2.2.b | Mitosis and the cell cycle | content | 19 | Awaiting verification | moderate | u05-05, u05-01 |
-| 4.1.2.2.c | Mitosis and the cell cycle | content | 19 | Awaiting verification | moderate | u05-01, u02-03, u02-02 |
-| 4.1.2.2.d | Mitosis and the cell cycle | content | 19 | Awaiting verification | strong | u05-03, u05-01 |
-| 4.1.2.2.e | Mitosis and the cell cycle | content | 19 | Awaiting verification | moderate | u05-03 |
-| 4.1.2.2.f | Mitosis and the cell cycle | content | 19 | Awaiting verification | moderate | u05-01, u05-02, u05-03 |
-| 4.1.2.2.g | Mitosis and the cell cycle | content | 19 | Awaiting verification | strong | u05-05, u05-02 |
-| 4.1.2.2.h | Mitosis and the cell cycle | skill | 19 | Awaiting verification | likely gap | none (nearest u05-03) |
-| 4.1.2.3.a | Stem cells | content | 20 | Awaiting verification | moderate | u02-26 |
-| 4.1.2.3.b | Stem cells | skill | 20 | Awaiting verification | moderate | u02-26, u08-02 |
-| 4.1.2.3.c | Stem cells | content | 20 | Awaiting verification | strong | u02-26, u05-14 |
-| 4.1.2.3.d | Stem cells | content | 20 | Awaiting verification | strong | u02-26, u10-05 |
-| 4.1.2.3.e | Stem cells | content | 20 | Awaiting verification | strong | u08-02, u02-26 |
-| 4.1.2.3.f | Stem cells | content | 20 | Awaiting verification | moderate | u02-26, u12-20 |
-| 4.1.2.3.g | Stem cells | content | 20 | Awaiting verification | moderate | u02-26 |
-| 4.1.2.3.h | Stem cells | content | 20 | Awaiting verification | moderate | u02-26 |
-| 4.1.2.3.i | Stem cells | content | 20 | Awaiting verification | likely gap | none (nearest u08-02) |
+| 4.1.2.1.a | Chromosomes | content | 19 | Provisionally mapped — awaiting verification | strong | u15-07 |
+| 4.1.2.1.b | Chromosomes | content | 19 | Provisionally mapped — awaiting verification | moderate | u15-07 |
+| 4.1.2.2.a | Mitosis and the cell cycle | content | 19 | Provisionally mapped — awaiting verification | moderate | u15-08 |
+| 4.1.2.2.b | Mitosis and the cell cycle | content | 19 | Provisionally mapped — awaiting verification | moderate | u15-08 |
+| 4.1.2.2.c | Mitosis and the cell cycle | content | 19 | Provisionally mapped — awaiting verification | moderate | u15-08 |
+| 4.1.2.2.d | Mitosis and the cell cycle | content | 19 | Provisionally mapped — awaiting verification | strong | u15-08 |
+| 4.1.2.2.e | Mitosis and the cell cycle | content | 19 | Provisionally mapped — awaiting verification | moderate | u15-08 |
+| 4.1.2.2.f | Mitosis and the cell cycle | content | 19 | Provisionally mapped — awaiting verification | moderate | u15-08 |
+| 4.1.2.2.g | Mitosis and the cell cycle | content | 19 | Provisionally mapped — awaiting verification | strong | u15-08 |
+| 4.1.2.2.h | Mitosis and the cell cycle | skill | 19 | Provisionally mapped — awaiting verification | none | u15-08 |
+| 4.1.2.3.a | Stem cells | content | 20 | Provisionally mapped — awaiting verification | moderate | u15-09 |
+| 4.1.2.3.b | Stem cells | skill | 20 | Provisionally mapped — awaiting verification | moderate | u15-09 |
+| 4.1.2.3.c | Stem cells | content | 20 | Provisionally mapped — awaiting verification | strong | u15-09 |
+| 4.1.2.3.d | Stem cells | content | 20 | Provisionally mapped — awaiting verification | strong | u15-09 |
+| 4.1.2.3.e | Stem cells | content | 20 | Provisionally mapped — awaiting verification | strong | u15-09 |
+| 4.1.2.3.f | Stem cells | content | 20 | Provisionally mapped — awaiting verification | moderate | u15-09 |
+| 4.1.2.3.g | Stem cells | content | 20 | Provisionally mapped — awaiting verification | moderate | u15-09 |
+| 4.1.2.3.h | Stem cells | content | 20 | Provisionally mapped — awaiting verification | moderate | u15-09 |
+| 4.1.2.3.i | Stem cells | content | 20 | Provisionally mapped — awaiting verification | none | u15-09 |
 | 4.1.3.1.a | Diffusion | content | 21 | Awaiting verification | moderate | u02-20, u02-22, u02-19 |
 | 4.1.3.1.b | Diffusion | content | 21 | Awaiting verification | strong | u02-20 |
 | 4.1.3.1.c | Diffusion | content | 21 | Awaiting verification | moderate | u02-20, u07-19 |

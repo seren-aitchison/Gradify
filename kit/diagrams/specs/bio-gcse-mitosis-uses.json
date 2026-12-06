@@ -1,0 +1,66 @@
+{
+ "id": "bio-gcse-mitosis-uses",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Mitosis and the cell cycle",
+ "title": "What mitosis is for",
+ "caption": "Mitosis makes new cells that are identical to the parent cell. A multicellular organism uses it to grow and develop, to repair and replace damaged or worn-out cells, and in asexual reproduction.",
+ "alt": "One box, mitosis: identical new cells, with arrows to three boxes: growth and development; repair and replacement; asexual reproduction.",
+ "description": [
+  "Mitosis makes new cells identical to the parent cell.",
+  "Growth and development: a fertilised egg becomes an embryo, then an adult.",
+  "Repair and replacement: cells replace damaged or worn-out ones.",
+  "Asexual reproduction: offspring from one parent, identical to it."
+ ],
+ "layout": "grid",
+ "rowHeight": 115,
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "mitosis",
+   "sub": "identical new cells",
+   "tone": "a2",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "n1",
+   "label": "growth and development",
+   "sub": "fertilised egg to embryo to adult",
+   "tone": "a5",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "n2",
+   "label": "repair and replacement",
+   "sub": "new cells for damaged or worn-out ones",
+   "tone": "a1",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "n3",
+   "label": "asexual reproduction",
+   "sub": "offspring identical to one parent",
+   "tone": "a4",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n0",
+   "to": "n2"
+  },
+  {
+   "from": "n0",
+   "to": "n3"
+  }
+ ]
+}

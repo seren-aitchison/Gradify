@@ -574,4 +574,238 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.6 "Cultu
 SRC: OpenStax, Microbiology, section 9.1 "How Microbes Grow": binary fission; E. coli can double in as little as 20 minutes in optimal laboratory conditions; number of cells after n generations | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow
 SRC: OpenStax, Microbiology, section 9.4 "Temperature and Microbial Growth": human pathogens are mesophiles, growing best near body temperature | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/9-4-temperature-and-microbial-growth
 SRC: OpenStax, Microbiology, sections 13.1 "Controlling Microbial Growth" (sterilisation; incineration of inoculating loops) and 13.4 "Testing the Effectiveness of Antiseptics and Disinfectants" (clear zones of inhibition around discs; larger zones usually mean more effective) | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-4-testing-the-effectiveness-of-antiseptics-and-disinfectants
+
+## Chromosomes
+TIER: AI-checked
+S: Almost every cell in your body carries a full copy of the instructions for building you. Those instructions are written in DNA, packed into chromosomes inside the nucleus, and divided into thousands of genes. This lesson shows how DNA, genes and chromosomes fit together, and why the chromosomes in your body cells come in matching pairs.
+LV: GCSE · Foundation and Higher
+O: Describe how DNA, genes and chromosomes are related, and where they are found in a cell
+O: Explain what it means that chromosomes come in pairs in body cells, and compare body cells with sex cells
+REQ: aqa-gcse-biology:4.1.2.1.a @1
+REQ: aqa-gcse-biology:4.1.2.1.b @2
+PRE: Animal and plant cells
+H: DNA, genes and chromosomes @1
+HOOK: The DNA in just one of your cells, stretched out end to end, would be far longer than the cell itself, yet it all fits inside a nucleus far too small to see without a microscope. How do you think it fits?
+P: The **nucleus** of a cell holds its genetic material. That material is **DNA**, a very long molecule that carries the instructions for making the cell and keeping it working.
+P: The DNA isn't one loose tangle. It is divided into separate lengths, and each length is wound up tightly to make a **chromosome**. So a chromosome is one long DNA molecule, coiled and packed so that it fits inside the nucleus.
+P: Along each chromosome are many **genes**. A gene is a small section of the DNA in a chromosome, and each gene holds the instructions for one particular job, such as making one protein. A single chromosome holds a large number of genes.
+D: bio-gcse-cell-to-gene
+ALT: analogy | Think of the nucleus as a library. Each chromosome is one book in it, the DNA is the text of the book, and a gene is one recipe written in that text. The library holds many books, and each book holds many recipes.
+!: "Genes, chromosomes and DNA are three different substances." They are all the same DNA, seen at different scales: a chromosome is a long DNA molecule, and a gene is one section of that molecule.
+!: "A chromosome is smaller than a gene." It is the other way round. A gene is a short part of a chromosome, and one chromosome carries a large number of genes.
+M1@1: Where are chromosomes found in a plant or animal cell? | In the nucleus | In the cytoplasm, outside the nucleus | In the cell membrane | In the ribosomes | In plant and animal cells, the chromosomes are kept inside the nucleus. (Bacteria are different: they have no nucleus, and their DNA lies in the cytoplasm.)
+SEQ1@1: Put these in order of size, from the largest to the smallest. | Cell ; Nucleus ; Chromosome ; Gene | A cell contains a nucleus; the nucleus contains chromosomes; each chromosome is a long DNA molecule carrying many genes, and a gene is a short section of it.
+K: The nucleus holds **chromosomes**. Each chromosome is one long molecule of **DNA**, with a large number of **genes** along it, each a short section of that DNA.
+H: Chromosomes come in pairs @2
+P: In body cells, such as skin, muscle or liver cells, the chromosomes normally come in **pairs**. The two chromosomes of a pair are the same length and carry the same genes in the same places. One chromosome of each pair came from your mother and the other from your father.
+D: bio-gcse-chromosome-pair
+P: A human body cell has **46 chromosomes**, which is **23 pairs**. Other species have different numbers, but in their body cells too the chromosomes are normally in pairs.
+P: **Sex cells** (gametes), the egg and sperm cells, are different: they contain only **one chromosome from each pair**, so a human egg or sperm cell has 23 chromosomes. When an egg and a sperm join at fertilisation, the new cell has pairs again: 23 + 23 = 46.
+D: bio-gcse-chromosome-pairs
+!: "A human body cell has 23 chromosomes." It has 23 pairs, which is 46 chromosomes. It is the sex cells that have 23.
+!: "The two chromosomes in a pair are identical copies." They carry the same genes in the same places, but one came from each parent, so the versions of the genes on them can differ.
+MORE: You will meet sex cells again later in the course, when you learn how they are made by a different kind of cell division, called meiosis, which halves the number of chromosomes.
+M2@2: How many chromosomes are there in a human skin cell? | 46, in 23 pairs | 23, in 23 pairs | 23, with no pairs | 92, in 46 pairs | A skin cell is a body cell, so its chromosomes are in pairs: 23 pairs, which is 46 chromosomes. Only the sex cells have 23, one from each pair.
+NUM2@2: A dog's body cells have 39 pairs of chromosomes. How many chromosomes are there in a dog's sperm cell? | 39 | 0 | chromosomes | A sperm cell carries one chromosome from each pair. A body cell has 39 × 2 = 78 chromosomes, so a sperm cell has 78 ÷ 2 = 39.
+M3@2: A body cell of a pea plant has 14 chromosomes. Which statement is correct? | It has 7 pairs, and a pea sex cell has 7 chromosomes | It has 14 pairs, and a pea sex cell has 14 chromosomes | It has 7 pairs, and a pea sex cell has 14 chromosomes | It has 14 pairs, and a pea sex cell has 7 chromosomes | Body cells have chromosomes in pairs, so 14 chromosomes make 7 pairs. A sex cell has one chromosome from each pair, so it has 7.
+SA3@2: Explain why a fertilised human egg cell has 46 chromosomes. | An egg cell and a sperm cell each contain 23 chromosomes, one from each pair. At fertilisation they join, so the new cell has 23 + 23 = 46 chromosomes, which is 23 pairs, the normal number for a human body cell. | Egg and sperm each have 23 chromosomes (one from each pair) ; They join at fertilisation, so 23 + 23 = 46 ; This gives 23 pairs, the normal number for a body cell
+K: In body cells, chromosomes are normally in **pairs**, one of each pair from each parent: **46** chromosomes in **23 pairs** in humans. Sex cells have one chromosome from each pair, **23** in humans.
+EXAM2#biology-u15-07-e1@1: Describe the relationship between DNA, genes and chromosomes. | 3 | A chromosome is made of one long molecule of DNA, coiled up. A gene is a short section of that DNA. There are many genes on each chromosome. | A chromosome is (a long molecule of) DNA ; A gene is a section of DNA (on a chromosome) ; Each chromosome carries many genes | Saying a chromosome is part of a gene ; Describing genes and DNA as different substances ; Saying chromosomes are found in the cytoplasm of a plant or animal cell |  | Three separate points earn three marks. Say what each structure is made of, and which one is part of which; "they are all in the nucleus" alone earns nothing.
+EXAM2#biology-u15-07-e2@2: State how many pairs of chromosomes there are in a cat's body cell, which contains 38 chromosomes, and how many chromosomes there are in a cat's egg cell. Explain your answer. | 3 | 38 ÷ 2 = 19 pairs. An egg cell has one chromosome from each pair, so it has 19 chromosomes. | 19 pairs ; 19 chromosomes in an egg cell ; Because a sex cell has one chromosome from each pair (half the number in a body cell) | Saying an egg cell has 38 chromosomes ; Saying an egg cell has 19 pairs ; Giving 76 by doubling instead of halving |  | Two numbers and a reason. The usual slip is to say the egg cell has 19 pairs: sex cells have single chromosomes, not pairs.
+EV: established | Human body cells have 46 chromosomes in matched (homologous) pairs, one set from each parent; human gametes have 23.
+EV: established | In eukaryotes the genome is made of several linear DNA molecules (chromosomes); genes are segments of DNA at particular places on a chromosome.
+T: Chromosome | A long molecule of DNA, tightly coiled, found in the nucleus; each carries many genes
+T: DNA | The molecule that carries the genetic instructions of a cell
+T: Gene | A short section of DNA on a chromosome, holding the instructions for one job, such as making one protein
+T: Body cell | Any cell of the body except a sex cell; its chromosomes are in pairs
+T: Sex cell (gamete) | An egg or sperm cell, which has one chromosome from each pair
+Q: What is a chromosome made of? | One long molecule of DNA, tightly coiled.
+Q: What is a gene? | A short section of DNA on a chromosome.
+Q: Where are chromosomes found in an animal cell? | In the nucleus.
+Q: How are the chromosomes arranged in body cells? | In pairs, one chromosome of each pair from each parent.
+Q: How many chromosomes are in a human body cell? | 46, which is 23 pairs.
+Q: How many chromosomes are in a human egg or sperm cell? | 23: one from each pair.
+SUM: The nucleus contains chromosomes, each one long DNA molecule.
+SUM: A gene is a short section of DNA; there are many genes on each chromosome.
+SUM: In body cells, chromosomes are normally in pairs, one of each pair from each parent: 23 pairs (46 chromosomes) in humans.
+SUM: Sex cells have one chromosome from each pair: 23 in humans.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.2.1 "Chromosomes", and section 4.6.1.4 (a gene is a small section of DNA that codes for a specific protein) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 10.1 "Cell Division": human body cells have 46 chromosomes and gametes 23; homologous pairs, one set from each parent; genes are segments of DNA on a chromosome | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/10-1-cell-division
+
+## Mitosis and the cell cycle
+TIER: AI-checked
+S: You started life as a single cell. Today you are made of an enormous number of them, and almost all were made by one cell dividing into two. This lesson follows the cell cycle, the series of stages a cell goes through to divide, explains why the two new cells are identical, and shows how to spot where mitosis is happening.
+LV: GCSE · Foundation and Higher
+O: Describe the three stages of the cell cycle, including mitosis
+O: Explain how the cell cycle makes two genetically identical cells
+O: Recognise situations where mitosis is taking place, and explain why it matters for growth and development
+REQ: aqa-gcse-biology:4.1.2.2.a @1
+REQ: aqa-gcse-biology:4.1.2.2.c @1
+REQ: aqa-gcse-biology:4.1.2.2.d @1
+REQ: aqa-gcse-biology:4.1.2.2.e @1
+REQ: aqa-gcse-biology:4.1.2.2.f @1
+REQ: aqa-gcse-biology:4.1.2.2.b @2
+REQ: aqa-gcse-biology:4.1.2.2.g @3
+REQ: aqa-gcse-biology:4.1.2.2.h @3
+PRE: Chromosomes
+H: The three stages of the cell cycle @1
+HOOK: A cell that is going to divide into two has a problem: each new cell needs a complete set of chromosomes. What must the cell do before it splits, so that neither new cell ends up short?
+P: Body cells divide in a repeating series of stages called the **cell cycle**. For GCSE, it has three stages:
+- **Stage 1: growth and copying the DNA.** The cell grows bigger and makes more **ribosomes**, more **mitochondria** and more of its other sub-cellular structures, so there will be enough for two cells. Then its DNA **replicates**: every chromosome is copied, so each one now has two identical copies, joined together.
+- **Stage 2: mitosis.** The copies of each chromosome are separated, and one complete set moves to each end of the cell. Then the **nucleus splits in two**, so there are two nuclei, each with a full set of chromosomes.
+- **Stage 3: the cell divides.** Finally the **cytoplasm** and the **cell membrane** divide, making **two identical cells**.
+D: bio-gcse-cell-cycle
+P: Each new cell can then grow and go through the cycle again. Most of a cell's time is spent in stage 1: if you look at a growing tissue under a microscope, most of the cells are not dividing at that moment. Mitosis itself has several phases, but at GCSE you only need these three overall stages.
+!: "Mitosis is the whole cell cycle." Mitosis is only stage 2, when the chromosomes are separated and the nucleus divides. The growing and copying come before it, and the splitting of the cytoplasm comes after it.
+!: "The DNA is copied during mitosis." It is copied in stage 1, before mitosis starts. Mitosis separates copies that are already there.
+P: Because most cells are in stage 1 at any moment, the share of cells you see in mitosis tells you how long mitosis lasts. If 1 cell in 20 is in mitosis, mitosis takes about 1/20 of the whole cycle:
+E: time for a stage = (cells in that stage ÷ total cells counted) × time for the whole cycle
+X: In a root tip, 400 cells are counted and 20 of them are in mitosis. The whole cell cycle takes 24 hours. Estimate how long mitosis lasts.
+> Fraction of cells in mitosis = 20 ÷ 400 = 0.05.
+> Time for mitosis = 0.05 × 24 hours = 1.2 hours.
+> 1.2 hours × 60 = 72 minutes. Mitosis lasts about 72 minutes.
+M1@1: In which stage of the cell cycle is the DNA copied? | Stage 1, while the cell grows, before mitosis | Stage 2, during mitosis | Stage 3, while the cytoplasm divides | After the cell has divided into two | The DNA replicates in stage 1, along with the growth of the cell and its sub-cellular structures. Mitosis (stage 2) separates the copies that are already there.
+SEQ2@1: Put these events of the cell cycle in order. | The cell grows and makes more ribosomes and mitochondria ; The DNA replicates, making two copies of each chromosome ; One set of chromosomes moves to each end of the cell ; The nucleus divides ; The cytoplasm and cell membrane divide | Growth and DNA copying come first (stage 1); then mitosis separates the chromosomes and divides the nucleus (stage 2); last, the cytoplasm and membrane divide to give two cells (stage 3).
+NUM3@1: In a sample of growing tissue, 36 of 600 cells are in mitosis. The cell cycle lasts 20 hours. Estimate how long mitosis lasts, in minutes. | 72 | 0 | minutes | Fraction in mitosis = 36 ÷ 600 = 0.06. Time = 0.06 × 20 = 1.2 hours, and 1.2 × 60 = 72 minutes.
+K: The cell cycle: **1** the cell grows, makes more ribosomes and mitochondria, and copies its DNA; **2** mitosis: one set of chromosomes goes to each end and the nucleus divides; **3** the cytoplasm and membrane divide into two cells.
+H: Two identical cells @2
+P: The cell cycle works by **doubling, then halving**. In stage 1 the amount of genetic material doubles: each chromosome is copied exactly. In stage 2 the two copies of every chromosome are pulled apart, one copy going to each end of the cell. So each new nucleus gets one copy of every chromosome.
+P: That means the two new cells have exactly the same chromosomes as each other, and as the cell they came from: they are **genetically identical**. A human body cell with 46 chromosomes makes two cells with 46 chromosomes each.
+D: bio-gcse-doubling-dividing
+ALT: analogy | Imagine photocopying every page of a 46-page booklet, then dealing the pages into two piles so each pile gets one copy of every page. You end up with two complete, identical booklets: that is what the cell cycle does with chromosomes.
+!: "Each new cell gets half the chromosomes." Each gets a full set, because the chromosomes were copied before they were shared out. A human body cell with 46 chromosomes makes two cells with 46 each.
+M2@2: A cell with 46 chromosomes divides by mitosis. How many chromosomes does each new cell have? | 46 | 23 | 92 | 46 in one cell and 0 in the other | The DNA is copied before the cell divides, so each of the two new cells receives a full set: 46 chromosomes, the same as the original cell.
+SA2@2: Explain why the two cells produced by the cell cycle are genetically identical. | Before the cell divides, its DNA replicates, so each chromosome has two identical copies. During mitosis the two copies of each chromosome are separated, one going to each end of the cell, so each new nucleus gets one copy of every chromosome. The two cells therefore contain exactly the same genetic information. | The DNA replicates (each chromosome is copied) before division ; The copies are separated, one copy of each chromosome to each end / each new nucleus ; So each new cell gets the same, full set of chromosomes (same genetic information)
+K: The genetic material is **doubled** (stage 1), then **divided** equally (stage 2), so the two new cells are **genetically identical** to each other and to the parent cell.
+H: Where mitosis happens @3
+P: Mitosis is how a multicellular organism makes new body cells. It is essential for:
+D: bio-gcse-mitosis-uses
+- **Growth and development**: a fertilised egg divides by mitosis again and again to form an embryo, then a baby, and a young animal or plant keeps adding cells as it grows.
+- **Repair and replacement**: when you cut your skin, cells around the wound divide by mitosis to replace the damaged ones, and worn-out cells, such as those on the surface of your skin, are replaced in the same way.
+- **Asexual reproduction**: some organisms make offspring from one parent, with no sex cells. Only mitosis is involved, so the offspring are identical to the parent.
+P: In plants, mitosis happens mostly in regions at the **tips of the shoots and roots**, where the plant grows. That is why a root tip is the usual place to look for cells in mitosis under a microscope.
+P: To decide whether mitosis is occurring in a given context, ask: are **new body cells** being made, each **identical** to the cell it came from? If so, it is mitosis. Making sex cells (egg and sperm) is the exception: they need half the number of chromosomes, so they are made by a different kind of division, meiosis.
+!: "Mitosis makes sperm and egg cells." Sex cells are made by meiosis, which halves the number of chromosomes. Mitosis makes cells with the full number, identical to the parent cell.
+MS2@3: In which of these situations is mitosis taking place? | A cut on your knee healing ; A seedling's root growing longer ; A fertilised egg developing into an embryo | Sperm cells being made in the testes ; Egg cells being made in the ovaries ; A bacterium splitting in two by binary fission | Healing, root growth and an embryo developing all need new body cells identical to the parent cell, made by mitosis. Sex cells are made by meiosis, and bacteria divide by binary fission: they have no nucleus, so they don't do mitosis.
+M3@3: Why is mitosis important to a multicellular organism? | It makes new identical cells for growth and repair | It makes sex cells for reproduction | It makes cells with half the number of chromosomes | It makes cells that are all different from each other | Growth and repair need new cells with the same genetic information as the rest of the body, which is exactly what mitosis produces. Sex cells, with half the chromosomes, are made by meiosis.
+K: Mitosis makes new body cells for **growth and development**, **repair** and **asexual reproduction**. In plants it happens mainly at the **tips of roots and shoots**. Sex cells are not made by mitosis.
+EXAM3#biology-u15-08-e1@1: Describe what happens to a cell during the cell cycle. | 4 | First the cell grows and makes more ribosomes and mitochondria. The DNA replicates, making two copies of each chromosome. In mitosis, a complete set of chromosomes moves to each end of the cell, then the nucleus splits in two. Finally, the cytoplasm and cell membrane divide, forming two identical cells. | The cell grows and makes more sub-cellular structures (ribosomes / mitochondria) ; The DNA replicates / chromosomes are copied ; (Mitosis:) a set of chromosomes goes to each end, then the nucleus splits ; The cytoplasm and cell membrane divide, forming two identical cells | Saying the DNA is copied during mitosis ; Saying the new cells have half the number of chromosomes ; Naming the phases of mitosis instead of describing what happens |  | Four marks, one for each event, in order. Phase names such as prophase earn nothing at GCSE; describe what happens to the cell, the DNA, the nucleus and the cytoplasm.
+EXAM2#biology-u15-08-e2@2: Explain why, when a human skin cell divides by mitosis, each of the two new cells has 46 chromosomes. | 3 | Before the cell divides, its DNA is copied, so it has two copies of each of its 46 chromosomes. In mitosis the two copies of each chromosome are separated, one to each end of the cell, so each new nucleus gets one copy of each. Each new cell has a full set of 46 chromosomes, identical to the parent cell. | DNA / each chromosome is copied before division ; The copies are separated, one to each new nucleus / each end of the cell ; So each new cell has a full set: 46, identical to the parent cell | Saying each new cell has 23 chromosomes ; Saying the chromosomes are shared out with no copying first ; Saying the cell gains chromosomes from food |  | Explain questions want the chain of reasons: copied, then separated, then a full set in each. A statement that the cells are identical with no reason earns at most one mark.
+EXAM3#biology-u15-08-e3@3: Calculate how long mitosis lasts, in minutes, in an onion root tip where a student found 15 of 250 cells in mitosis and the cell cycle takes 18 hours. Suggest why the student counted cells from the root tip. | 4 | Fraction of cells in mitosis = 15 ÷ 250 = 0.06. Time for mitosis = 0.06 × 18 hours = 1.08 hours. 1.08 × 60 = 64.8 minutes, about 65 minutes. The root tip is where the root grows, so many of its cells are dividing by mitosis. | Fraction in mitosis = 15 ÷ 250 = 0.06 ; 0.06 × 18 = 1.08 hours ; 1.08 × 60 = 64.8 minutes (about 65 minutes) ; The root tip is a growing region, where cells divide by mitosis | Dividing 250 by 15 instead of 15 by 250 ; Leaving the answer in hours when minutes were asked for ; Saying the root tip was chosen because it has the most chloroplasts |  | Three marks for the calculation, shown step by step, and one for the reason. Converting to minutes is a separate step that is easy to forget: read the unit the question asks for.
+EV: established | The cell cycle consists of interphase, in which the cell grows and its DNA is replicated, and the mitotic phase, in which the replicated chromosomes are separated and the nucleus divides, usually followed by cytokinesis, giving two genetically identical daughter cells.
+EV: established | In a growing tissue most cells are in interphase at any moment, so the fraction of cells seen in mitosis estimates the fraction of the cycle that mitosis takes.
+EV: established | Mitosis provides cells for growth, development and the replacement of damaged or worn-out cells, and is the only division in asexual reproduction; gametes are made by meiosis.
+T: Cell cycle | The series of stages a cell goes through to grow and divide into two identical cells
+T: Mitosis | The stage of the cell cycle in which a set of chromosomes moves to each end of the cell, then the nucleus splits in two
+T: DNA replication | Copying the DNA, so that each chromosome has two identical copies
+T: Genetically identical | Having exactly the same genetic information
+T: Sub-cellular structures | The parts inside a cell, such as ribosomes and mitochondria
+Q: What are the three stages of the cell cycle? | 1: the cell grows and copies its DNA; 2: mitosis, when the chromosomes separate and the nucleus divides; 3: the cytoplasm and cell membrane divide.
+Q: What does a cell make more of before it divides? | More ribosomes and mitochondria (sub-cellular structures), and a copy of its DNA.
+Q: What happens in mitosis? | A full set of chromosomes moves to each end of the cell, then the nucleus splits into two.
+Q: Why are the cells made by the cell cycle identical? | The DNA is copied first, then one copy of each chromosome goes to each new cell.
+Q: What is mitosis used for? | Growth and development, repair and replacement of cells, and asexual reproduction.
+Q: Where does mitosis mainly happen in a plant? | At the tips of the roots and shoots.
+Q: How do you estimate how long mitosis lasts from cell counts? | (Cells in mitosis ÷ total cells counted) × time for the whole cycle.
+SUM: The cell cycle has three stages: growth and DNA replication; mitosis; division of the cytoplasm and membrane.
+SUM: Before dividing, a cell grows, makes more ribosomes and mitochondria, and copies each chromosome.
+SUM: In mitosis a full set of chromosomes moves to each end of the cell, then the nucleus splits in two.
+SUM: The genetic material doubles, then is shared out equally, so the two new cells are genetically identical.
+SUM: Mitosis provides cells for growth, development, repair and asexual reproduction; sex cells are made by meiosis.
+SUM: Time for a stage = (cells in that stage ÷ cells counted) × time for the whole cycle.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.2.2 "Mitosis and the cell cycle", and sections 4.6.1.1 and 4.6.1.2 (only mitosis is involved in asexual reproduction; gametes are formed by meiosis) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 10.2 "The Cell Cycle": interphase (growth and DNA replication), the mitotic phase and cytokinesis give two genetically identical daughter cells; most cells seen are in interphase | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle
+SRC: OpenStax, Biology 2e, section 30.1 "The Plant Body": meristems at the tips of roots and shoots are regions of continuous cell division and growth | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-1-the-plant-body
+SRC: National Institutes of Health, "Stem Cell Basics": adult stem cells generate replacements for cells lost through wear and tear, injury or disease | secondary | 2026-12-06 | https://stemcells.nih.gov/info/basics/stc-basics
+
+## Stem cells
+TIER: AI-checked
+S: Most of your cells are specialised: a nerve cell can't turn into a muscle cell. Stem cells are different, because they haven't specialised yet, and they can make new cells of other kinds. This lesson covers where stem cells are found in embryos, adults and plants, how they might treat diseases, the risks and objections, and how plant stem cells are used to clone plants.
+LV: GCSE · Foundation and Higher
+O: Describe what a stem cell is, and what stem cells do in embryos, in adult animals and in plant meristems
+O: Describe how stem cells could be used in medicine, including therapeutic cloning, and evaluate the benefits, risks and objections
+O: Explain how meristems are used to clone plants, and why this is useful
+REQ: aqa-gcse-biology:4.1.2.3.a @1
+REQ: aqa-gcse-biology:4.1.2.3.b @1
+REQ: aqa-gcse-biology:4.1.2.3.c @1,2
+REQ: aqa-gcse-biology:4.1.2.3.d @1,2
+REQ: aqa-gcse-biology:4.1.2.3.e @1,3
+REQ: aqa-gcse-biology:4.1.2.3.f @2
+REQ: aqa-gcse-biology:4.1.2.3.g @2
+REQ: aqa-gcse-biology:4.1.2.3.h @2
+REQ: aqa-gcse-biology:4.1.2.3.i @3
+PRE: Cell differentiation
+H: What stem cells are and where they are found @1
+HOOK: A gardener can snip a small piece off a plant and grow a whole new plant from it. You can't grow a new arm from a cut-off finger. What do plants keep that adult humans mostly don't?
+P: A **stem cell** is an **undifferentiated** cell: it hasn't specialised for one job yet. It can divide to make more cells like itself, and some of the new cells can **differentiate** into other, specialised kinds of cell.
+P: Stem cells are found in three places you need to know, and each has a different range of cells it can make:
+- **In embryos.** Stem cells from a very early human embryo can differentiate into **most kinds of human cell**: nerve, muscle, blood cells and many more. Their job is to make all the different cells the growing body needs.
+- **In adult animals.** Adult stem cells, such as those in **bone marrow**, can only form a narrower range of cells. Bone marrow stem cells form many types of cell, including the **blood cells**. Their job is to **replace** cells that are worn out, damaged or lost.
+- **In plant meristems.** A **meristem** is a region of dividing cells at the tips of a plant's roots and shoots. Meristem cells can become **any kind of plant cell**, and they keep this ability **for as long as the plant lives**.
+D: bio-gcse-stem-cells
+!: "Adult stem cells can turn into any kind of cell." Adult stem cells form a narrower range of cells. Bone marrow stem cells, for example, form many types of cell, including blood cells, but they can't make every kind of body cell, as embryonic stem cells can.
+!: "Plants only have stem cells when they are young." Meristems keep dividing and differentiating throughout the plant's life. That is why a plant can keep growing new shoots, roots and leaves.
+M1@1: What is a stem cell? | An unspecialised cell that can divide and form other kinds of cell | A specialised cell found only in the stems of flowering plants | A cell that has lost its nucleus, so it can no longer divide | Any cell taken from the tip of a plant's root or shoot | A stem cell hasn't specialised yet. It can make more cells like itself, and some of its daughter cells can differentiate into specialised cells. The name has nothing to do with plant stems.
+MATCH1@1: Match each source of stem cells to what its stem cells can form. | Early human embryo = Most kinds of human cell ; Adult bone marrow = Many types of cell, including blood cells ; Plant meristem = Any kind of plant cell, for the whole life of the plant | Embryonic stem cells can form the widest range of human cells; adult bone marrow stem cells form a narrower range, including blood cells; meristem cells can form any kind of plant cell for as long as the plant lives.
+K: A **stem cell** is undifferentiated and can give rise to more cells, some of which differentiate. **Embryonic** stem cells form most kinds of human cell; **adult bone marrow** stem cells form many types, including blood cells; **meristem** cells form any plant cell, all life long.
+H: Stem cells in medicine @2
+P: Because stem cells can become other kinds of cell, doctors hope to use them to replace cells that are damaged or missing. Stem cells are already used in some treatments, and others are still being researched:
+- **Bone marrow transplants** are used today to treat some cancers and blood conditions, such as **leukaemia**: healthy stem cells from a donor's bone marrow replace the patient's unhealthy blood cells.
+- **Diabetes:** stem cells might one day be made into the cells that produce insulin, for people whose own cells no longer do.
+- **Paralysis:** stem cells might one day be made into new nerve cells, to repair damage that causes paralysis.
+P: One problem is **rejection**: if the stem cells come from another person, the patient's immune system may attack them. **Therapeutic cloning** could avoid this. An embryo is made whose genes **match the patient's**. Stem cells are then taken from that embryo, and because they are genetically identical to the patient's own cells, the patient's body won't reject them.
+D: bio-gcse-therapeutic-cloning
+P: Stem cell treatments also have risks and raise objections:
+- **Risks:** stem cells grown in a laboratory could be contaminated with a **virus**, which would then be passed to the patient.
+- **Ethical and religious objections:** some people believe it is wrong to make or use human embryos, which could have developed into a person, for treating others.
+- **It is early days:** many treatments are still being researched, so we don't yet know whether they will work or what long-term problems they might cause.
+!: "Therapeutic cloning makes a copy of the patient." It makes an early embryo with the patient's genes, only so that stem cells can be taken from it. The aim is cells that won't be rejected, not a new person.
+!: "Stem cells can already cure diabetes and paralysis." These treatments are still being researched. Bone marrow transplants, for conditions such as leukaemia, are the established use.
+M2@2: Why are stem cells made by therapeutic cloning not rejected by the patient? | They have the same genes as the patient's own cells | They come from a different person with a strong immune system | They are adult stem cells, which never cause rejection | They have no genes, so the immune system ignores them | In therapeutic cloning the embryo has the same genes as the patient, so its stem cells are genetically identical to the patient's cells and the immune system doesn't treat them as foreign.
+MS2@2: Which of these are risks of, or objections to, using stem cells in medicine? | The cells could pass on a viral infection ; Some people have ethical or religious objections to using embryos ; Some treatments are still unproven | Stem cells can only be taken from dead people ; Stem cells always turn into cancer cells ; Stem cells can't divide once they are removed | Infection from contaminated cells, ethical or religious objections, and uncertainty about treatments still being researched are all real concerns. The other statements are false: stem cells come from living donors and embryos, and they divide readily.
+SA3@2: Give one advantage and one disadvantage of using stem cells from embryos, rather than adult stem cells, to treat a patient. | Advantage: embryonic stem cells can differentiate into most kinds of human cell, so they could treat many more conditions than adult stem cells, which form a narrower range of cells. Disadvantage: some people have ethical or religious objections to using human embryos, because an embryo could have developed into a person. | Advantage: embryonic stem cells can form most types of human cell / more types than adult stem cells ; Disadvantage: ethical or religious objections to using embryos
+K: Stem cells may treat conditions such as **diabetes** and **paralysis**; bone marrow transplants already treat **leukaemia**. **Therapeutic cloning** makes stem cells with the patient's genes, so they aren't rejected. Risks and objections: **viral infection**, **ethical or religious objections**, and unproven treatments.
+H: Cloning plants from meristems @3
+P: Because meristem cells can become any type of plant cell, a small piece of meristem tissue can grow into a whole new plant. Every plant grown this way from one parent is a **clone**: it has exactly the same genes as the parent.
+D: bio-gcse-plant-cloning
+P: Cloning from meristems produces new plants **quickly and economically**: hundreds or thousands of identical plants from one parent, in a short time and at low cost. Two uses:
+- **Saving rare species:** a rare plant can be cloned to make many more, protecting the species from **extinction**.
+- **Crop plants:** a plant with a useful feature, such as **resistance to a disease**, can be cloned to give farmers large numbers of identical plants that all have that feature.
+P: There is a catch. Because the clones are genetically identical, they all share the same weaknesses. A new disease that one plant can't resist could kill the whole crop.
+!: "Cloned plants are only similar to the parent." They are genetically identical to it. Any differences come from their surroundings, such as light, water and soil.
+M3@3: A farmer clones a crop plant that resists a fungal disease. What is a disadvantage of growing only these clones? | A new disease that one plant can't resist could kill them all | The clones will lose their resistance to the fungus | The clones will grow into different varieties | Cloning makes plants grow too slowly for farming | The clones all have the same genes, so they share the same weaknesses as well as the same strengths. A disease they can't resist could wipe out the whole crop.
+M4@3: Why can a new plant be grown from a small piece of meristem tissue? | Meristem cells can become any kind of plant cell | Meristem cells are already specialised as roots | Meristem tissue contains seeds | Meristem cells have twice as many chromosomes | Meristem cells are undifferentiated and keep the ability to become any type of plant cell, so they can produce all the tissues of a whole new plant.
+K: Meristems are used to **clone** plants **quickly and economically**: to save **rare species** from extinction, and to grow many identical **crop plants** with useful features such as disease resistance.
+EXAM3#biology-u15-09-e1@1: Describe the role of stem cells in an embryo, in an adult animal, and in a plant's meristems. | 3 | In embryos, stem cells differentiate into most types of cell, forming all the specialised cells the body needs. In adult animals, stem cells such as those in bone marrow replace cells that are worn out or damaged, for example making new blood cells. In plants, meristem cells keep dividing and can become any kind of plant cell for as long as the plant lives, so the plant keeps growing. | Embryos: differentiate into (most) different types of cell / make all the cells of the body ; Adults: replace (damaged or worn-out) cells, e.g. bone marrow makes blood cells ; Meristems: become any kind of plant cell, all through the plant's life / for growth | Saying adult stem cells can form any kind of cell ; Saying meristems are only found in seeds ; Describing what a stem cell is without saying what it does in each place |  | One mark for each place. "Describe the function" means what they do there; a definition of a stem cell repeated three times earns at most one mark.
+EXAM3#biology-u15-09-e2@2: Evaluate the use of stem cells from human embryos to treat people with paralysis. | 6 | Embryonic stem cells could help, because they can differentiate into most types of human cell, including nerve cells, so they could replace the damaged nerve cells that cause paralysis; adult stem cells form a narrower range of cells. Using therapeutic cloning, the stem cells would have the patient's genes, so they would not be rejected. However, the treatment is still being researched, so it may not work and could have unknown side effects. Cells grown in the laboratory could transfer a viral infection. Some people have ethical or religious objections to using human embryos. Overall, it could transform patients' lives, but only if the treatment is shown to be safe and effective, and many people would still object on ethical grounds. | Embryonic stem cells can differentiate into (most) types of cell, including nerve cells ; They could replace damaged nerve cells / treat paralysis ; Therapeutic cloning: cells with the patient's genes are not rejected ; Risk of transferring a viral infection ; Ethical or religious objections to using embryos ; Treatment still being researched, so it may not work | Giving only arguments for, or only against ; Saying embryonic stem cells can already cure paralysis ; Saying stem cells are rejected because they have no genes |  | Evaluate questions need points on both sides and a conclusion that weighs them. A list of advantages alone is capped at half marks, however long it is.
+EXAM2#biology-u15-09-e3@3: Explain why plant growers clone plants from meristem tissue. | 3 | Meristem cells can become any kind of plant cell, so a whole plant can grow from a small piece. This produces large numbers of identical plants quickly and cheaply. It can protect rare species from extinction, and give farmers many crop plants with a useful feature, such as disease resistance. | Meristem cells can differentiate into any plant cell / grow into a whole plant ; Produces many identical plants quickly and economically ; Use: rare species saved from extinction, or crops with useful features such as disease resistance | Saying cloned plants are genetically different from the parent ; Saying meristems are taken from seeds ; Giving uses with no reason why meristems can be used |  | Three marks: why meristems can do it, what cloning gives, and a use. Name a specific benefit; "it is better" earns nothing.
+EV: established | Embryonic stem cells are pluripotent and can give rise to nearly all the differentiated cell types of the body; adult stem cells, such as blood-forming stem cells in bone marrow, form the specialised cells of their own tissue and replace cells lost through wear, injury or disease.
+EV: established | Plant meristems are regions of continuous cell division; their cells are undifferentiated or incompletely differentiated and contribute to growth throughout the plant's life.
+EV: established | Stem cell (bone marrow) transplants are used to treat some cancers and blood conditions, such as leukaemia, by replacing unhealthy blood cells with healthy stem cells.
+EV: hypothetical | Stem cell treatments for conditions such as diabetes and paralysis are still being researched, and are not yet established treatments.
+EV: contested | Whether it is acceptable to create or use human embryos to obtain stem cells is an ethical and religious question on which people disagree.
+T: Stem cell | An undifferentiated cell that can make more cells like itself, some of which can differentiate into specialised cells
+T: Undifferentiated | Not yet specialised for a particular job
+T: Meristem | A region of dividing, undifferentiated cells at the tips of a plant's roots and shoots
+T: Therapeutic cloning | Making an embryo with the same genes as a patient, so its stem cells can treat the patient without being rejected
+T: Clone | An organism, or cell, genetically identical to the one it came from
+T: Rejection | When the immune system attacks cells or tissue from another person
+Q: What is a stem cell? | An undifferentiated cell that can divide to make more cells, some of which differentiate into specialised cells.
+Q: What can embryonic stem cells become? | Most kinds of human cell.
+Q: What can stem cells from adult bone marrow form? | Many types of cell, including blood cells.
+Q: What is special about plant meristem cells? | They can become any kind of plant cell, for as long as the plant lives.
+Q: Which conditions might stem cells help treat in future? | Conditions such as diabetes and paralysis.
+Q: What is therapeutic cloning? | Making an embryo with the same genes as the patient, so its stem cells aren't rejected by the patient's body.
+Q: Give two risks of, or objections to, stem cell treatment. | Transfer of a viral infection; ethical or religious objections to using embryos.
+Q: Give two uses of cloning plants from meristems. | Saving rare species from extinction; producing many crop plants with useful features, such as disease resistance.
+SUM: Stem cells are undifferentiated; they divide to make more cells, some of which differentiate.
+SUM: Embryonic stem cells can form most kinds of human cell; adult bone marrow stem cells form many types, including blood cells.
+SUM: Meristem cells in plants can form any kind of plant cell, for as long as the plant lives.
+SUM: Stem cells may help treat diabetes and paralysis; therapeutic cloning gives cells with the patient's genes, which aren't rejected.
+SUM: Risks and objections include viral infection and ethical or religious objections to using embryos.
+SUM: Meristems are used to clone plants quickly and economically, saving rare species and producing crops with useful features.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.2.3 "Stem cells" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: National Institutes of Health, "Stem Cell Basics": embryonic (pluripotent) and adult stem cells; adult stem cells yield the specialised cells of their tissue and replace cells lost through wear, injury or disease; blood-forming stem cells | secondary | 2026-12-06 | https://stemcells.nih.gov/info/basics/stc-basics
+SRC: NHS, "Why a stem cell or bone marrow transplant is done": used to treat some cancers and blood conditions, such as leukaemia, by replacing unhealthy blood cells with healthy stem cells | guidance | 2026-12-06 | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/why-its-done/
+SRC: OpenStax, Biology 2e, section 30.1 "The Plant Body": meristems are regions of continuous cell division and growth, whose cells are undifferentiated or incompletely differentiated | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-1-the-plant-body
 `;

@@ -1,0 +1,68 @@
+{
+ "id": "bio-gcse-chromosome-pairs",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Chromosomes",
+ "title": "Where the pairs come from",
+ "caption": "An egg cell and a sperm cell each carry 23 chromosomes, one from each pair. At fertilisation they join, so the fertilised egg has 23 pairs, 46 chromosomes. It then divides by mitosis, so every body cell has the same 23 pairs.",
+ "alt": "Two boxes at the top, an egg cell with 23 chromosomes and a sperm cell with 23 chromosomes, both with arrows to a fertilised egg with 46 chromosomes in 23 pairs. An arrow leads down to body cells, each with 46 chromosomes in 23 pairs.",
+ "description": [
+  "An egg cell has 23 chromosomes, one from each pair.",
+  "A sperm cell has 23 chromosomes, one from each pair.",
+  "At fertilisation they join: the fertilised egg has 46 chromosomes, in 23 pairs.",
+  "It divides by mitosis, so every body cell has 46 chromosomes in 23 pairs."
+ ],
+ "layout": "grid",
+ "rowHeight": 105,
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "egg cell",
+   "sub": "23 chromosomes, one of each pair",
+   "tone": "a2",
+   "col": 0,
+   "row": 0
+  },
+  {
+   "id": "n1",
+   "label": "sperm cell",
+   "sub": "23 chromosomes, one of each pair",
+   "tone": "a5",
+   "col": 2,
+   "row": 0
+  },
+  {
+   "id": "n2",
+   "label": "fertilised egg",
+   "sub": "46 chromosomes: 23 pairs",
+   "tone": "a1",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "n3",
+   "label": "body cells",
+   "sub": "46 chromosomes: 23 pairs",
+   "tone": "a4",
+   "col": 1,
+   "row": 2
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n2",
+   "label": "fertilisation"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  },
+  {
+   "from": "n2",
+   "to": "n3",
+   "label": "mitosis"
+  }
+ ]
+}

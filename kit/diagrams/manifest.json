@@ -78126,5 +78126,427 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "bio-gcse-cell-cycle": {
+  "title": "The three stages of the cell cycle",
+  "caption": "In stage 1 the cell grows, makes more ribosomes and mitochondria, and copies its DNA, so each chromosome has two copies. In stage 2, mitosis, one set of chromosomes is pulled to each end of the cell and the nucleus divides. In stage 3 the cytoplasm and cell membrane divide, making two identical cells, each of which can go round the cycle again.",
+  "alt": "A loop of three boxes joined by arrows. Stage 1: the cell grows, makes more sub-cellular structures and copies its DNA. Stage 2: mitosis, one set of chromosomes pulled to each end, the nucleus divides. Stage 3: the cytoplasm and cell membrane divide into two identical cells. An arrow leads back to stage 1.",
+  "description": [
+   "Stage 1: the cell grows and increases the number of sub-cellular structures such as ribosomes and mitochondria; the DNA replicates to form two copies of each chromosome.",
+   "Stage 2, mitosis: one set of chromosomes is pulled to each end of the cell, and the nucleus divides.",
+   "Stage 3: the cytoplasm and cell membrane divide, forming two identical cells.",
+   "Each new cell can then begin the cycle again."
+  ],
+  "course": "biology",
+  "lesson": "Mitosis and the cell cycle",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Mitosis and the cell cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-cell-to-gene": {
+  "title": "From a cell to a gene",
+  "caption": "Zooming in on a body cell: its nucleus holds chromosomes, each chromosome is one long DNA molecule, and a gene is a short section of that DNA. Each chromosome carries a large number of genes.",
+  "alt": "Five boxes in a row joined by arrows, each a closer view of the one before: a body cell; its nucleus, holding chromosomes in pairs; a chromosome; a long DNA molecule; a gene, a short section of the DNA.",
+  "description": [
+   "A body cell has a nucleus.",
+   "The nucleus contains chromosomes, normally in pairs.",
+   "Each chromosome is made of one long molecule of DNA.",
+   "The DNA in a chromosome is coiled up tightly.",
+   "A gene is a short section of DNA; each chromosome carries a large number of genes."
+  ],
+  "course": "biology",
+  "lesson": "Chromosomes",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Chromosomes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-chromosome-pair": {
+  "title": "A pair of chromosomes",
+  "caption": "In a body cell each chromosome has a partner. The two came from different parents, but they are the same length and carry the same genes in the same places, so together they make a pair.",
+  "alt": "Two boxes, a chromosome from the mother and a chromosome from the father, each with an arrow to a box reading: a pair, same length, same genes in the same places.",
+  "description": [
+   "One chromosome of each pair comes from the mother.",
+   "The other comes from the father.",
+   "The two are the same length and carry the same genes in the same places."
+  ],
+  "course": "biology",
+  "lesson": "Chromosomes",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Chromosomes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-chromosome-pairs": {
+  "title": "Where the pairs come from",
+  "caption": "An egg cell and a sperm cell each carry 23 chromosomes, one from each pair. At fertilisation they join, so the fertilised egg has 23 pairs, 46 chromosomes. It then divides by mitosis, so every body cell has the same 23 pairs.",
+  "alt": "Two boxes at the top, an egg cell with 23 chromosomes and a sperm cell with 23 chromosomes, both with arrows to a fertilised egg with 46 chromosomes in 23 pairs. An arrow leads down to body cells, each with 46 chromosomes in 23 pairs.",
+  "description": [
+   "An egg cell has 23 chromosomes, one from each pair.",
+   "A sperm cell has 23 chromosomes, one from each pair.",
+   "At fertilisation they join: the fertilised egg has 46 chromosomes, in 23 pairs.",
+   "It divides by mitosis, so every body cell has 46 chromosomes in 23 pairs."
+  ],
+  "course": "biology",
+  "lesson": "Chromosomes",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Chromosomes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-doubling-dividing": {
+  "title": "Doubled, then divided",
+  "caption": "A human body cell starts with 46 chromosomes. Each is copied, so there are two copies of every chromosome. In mitosis one copy of each goes to each end, so after the cell divides, each new cell has 46 chromosomes, identical to the first cell.",
+  "alt": "Four boxes in a row joined by arrows: one cell with 46 chromosomes; after copying, 46 chromosomes each in two copies; mitosis, one copy of each to each end; two identical cells, 46 chromosomes each.",
+  "description": [
+   "One cell: 46 chromosomes.",
+   "The DNA is copied: 46 chromosomes, each now two copies.",
+   "Mitosis: one copy of each chromosome goes to each end of the cell.",
+   "The cell divides: two identical cells, each with 46 chromosomes."
+  ],
+  "course": "biology",
+  "lesson": "Mitosis and the cell cycle",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Mitosis and the cell cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-mitosis-uses": {
+  "title": "What mitosis is for",
+  "caption": "Mitosis makes new cells that are identical to the parent cell. A multicellular organism uses it to grow and develop, to repair and replace damaged or worn-out cells, and in asexual reproduction.",
+  "alt": "One box, mitosis: identical new cells, with arrows to three boxes: growth and development; repair and replacement; asexual reproduction.",
+  "description": [
+   "Mitosis makes new cells identical to the parent cell.",
+   "Growth and development: a fertilised egg becomes an embryo, then an adult.",
+   "Repair and replacement: cells replace damaged or worn-out ones.",
+   "Asexual reproduction: offspring from one parent, identical to it."
+  ],
+  "course": "biology",
+  "lesson": "Mitosis and the cell cycle",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Mitosis and the cell cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-plant-cloning": {
+  "title": "Cloning plants from meristems",
+  "caption": "Small pieces of meristem tissue are taken from a plant with a useful feature. Because meristem cells can become any type of plant cell, each piece grows into a whole new plant, identical to the parent: many clones, quickly and cheaply.",
+  "alt": "Four boxes in a row joined by arrows: a parent plant with a useful feature; small pieces of meristem tissue taken from it; each piece grows into a whole plant; many clones, identical to the parent.",
+  "description": [
+   "Start with a plant with a useful feature, such as disease resistance, or a rare plant.",
+   "Take small pieces of meristem tissue, from the tips of the shoots.",
+   "Each piece grows into a whole new plant.",
+   "The result: many plants, all genetically identical to the parent."
+  ],
+  "course": "biology",
+  "lesson": "Stem cells",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Stem cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-stem-cells": {
+  "title": "Where specialised cells come from",
+  "caption": "A stem cell from an early human embryo can become most kinds of human cell, such as nerve and muscle cells. A stem cell in adult bone marrow can form many types of cell, including the blood cells, but far fewer kinds than an embryonic stem cell.",
+  "alt": "Two family trees. An embryonic stem cell has arrows to a nerve cell and a muscle cell, with a note that it can become most kinds of human cell. An adult bone marrow stem cell has arrows to a red blood cell and a white blood cell, with a note that it forms many cell types, including blood cells.",
+  "description": [
+   "An embryonic stem cell can differentiate into most types of human cell, for example a nerve cell or a muscle cell.",
+   "An adult bone marrow stem cell can form many types of cell, including blood cells such as red and white blood cells.",
+   "The arrows show differentiation: once a cell has specialised, it doesn't go back."
+  ],
+  "course": "biology",
+  "lesson": "Stem cells",
+  "also": [],
+  "renderer": "lineage",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Stem cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "a embryonic stem cell is pluripotent",
+    "ok": true,
+    "detail": "drawn as pluripotent"
+   },
+   {
+    "name": "a haematopoietic stem cell is multipotent",
+    "ok": true,
+    "detail": "drawn as multipotent"
+   },
+   {
+    "name": "a nerve cell is specialised",
+    "ok": true,
+    "detail": "drawn as specialised"
+   },
+   {
+    "name": "a muscle cell is specialised",
+    "ok": true,
+    "detail": "drawn as specialised"
+   },
+   {
+    "name": "a red blood cell is specialised",
+    "ok": true,
+    "detail": "drawn as specialised"
+   },
+   {
+    "name": "a white blood cell is specialised",
+    "ok": true,
+    "detail": "drawn as specialised"
+   },
+   {
+    "name": "a embryonic stem cell gives rise to a nerve cell: potency narrows or stays, never widens",
+    "ok": true,
+    "detail": "pluripotent → specialised"
+   },
+   {
+    "name": "a embryonic stem cell gives rise to a muscle cell: potency narrows or stays, never widens",
+    "ok": true,
+    "detail": "pluripotent → specialised"
+   },
+   {
+    "name": "a haematopoietic stem cell gives rise to a red blood cell: potency narrows or stays, never widens",
+    "ok": true,
+    "detail": "multipotent → specialised"
+   },
+   {
+    "name": "a haematopoietic stem cell gives rise to a white blood cell: potency narrows or stays, never widens",
+    "ok": true,
+    "detail": "multipotent → specialised"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-therapeutic-cloning": {
+  "title": "Therapeutic cloning",
+  "caption": "An embryo is made with the same genes as the patient. Stem cells taken from it are made to differentiate into the cells the patient needs. Because they carry the patient's own genes, the patient's body does not reject them.",
+  "alt": "Four boxes in a row joined by arrows: an embryo made with the patient's genes; stem cells taken from the embryo; the stem cells differentiate into the cells needed; the cells are given to the patient and are not rejected.",
+  "description": [
+   "An embryo is made with the same genes as the patient.",
+   "Stem cells are taken from the embryo.",
+   "They are made to differentiate into the type of cell the patient needs.",
+   "The cells are given to the patient, whose body does not reject them, because the genes match."
+  ],
+  "course": "biology",
+  "lesson": "Stem cells",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Stem cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

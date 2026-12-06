@@ -1947,6 +1947,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Functional unit: The defined function used as the basis for comparing products in an LCA (https://getgradify.com/terms/functional-unit/)
 - Functionalism: Design based mainly on purpose and use rather than decoration (https://getgradify.com/terms/functionalism/)
 - Gearing: The proportion of long-term finance provided by borrowing (https://getgradify.com/terms/gearing/)
+- Gene: A sequence of DNA coding for a functional product (https://getgradify.com/terms/gene/)
 - General adaptation syndrome: Selye's three-stage model of the body's response to prolonged stress (https://getgradify.com/terms/general-adaptation-syndrome/)
 - Generalisability: The extent to which findings apply beyond the specific study (https://getgradify.com/terms/generalisability/)
 - Generalised anxiety disorder: Persistent, excessive worry about many areas of life (https://getgradify.com/terms/generalised-anxiety-disorder/)

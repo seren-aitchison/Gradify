@@ -4,14 +4,17 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
   "u15-03": "Cell specialisation",
   "u15-04": "Cell differentiation",
   "u15-05": "Microscopy",
-  "u15-06": "Culturing microorganisms"
+  "u15-06": "Culturing microorganisms",
+  "u15-07": "Chromosomes",
+  "u15-08": "Mitosis and the cell cycle",
+  "u15-09": "Stem cells"
  },
  "lessons": {
   "u15-01": {
@@ -89,6 +92,52 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.1.1.6.f",
     "aqa-gcse-biology:4.1.1.6.g",
     "aqa-gcse-biology:4.1.1.6.h"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-07": {
+   "topic": "biology/chromosomes",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "5617fa02b8a6df51",
+   "reqs": [
+    "aqa-gcse-biology:4.1.2.1.a",
+    "aqa-gcse-biology:4.1.2.1.b"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-08": {
+   "topic": "biology/mitosis-and-the-cell-cycle",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "e0ebf677419be62f",
+   "reqs": [
+    "aqa-gcse-biology:4.1.2.2.a",
+    "aqa-gcse-biology:4.1.2.2.c",
+    "aqa-gcse-biology:4.1.2.2.d",
+    "aqa-gcse-biology:4.1.2.2.e",
+    "aqa-gcse-biology:4.1.2.2.f",
+    "aqa-gcse-biology:4.1.2.2.b",
+    "aqa-gcse-biology:4.1.2.2.g",
+    "aqa-gcse-biology:4.1.2.2.h"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-09": {
+   "topic": "biology/stem-cells",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "7292cd918fd9ddcd",
+   "reqs": [
+    "aqa-gcse-biology:4.1.2.3.a",
+    "aqa-gcse-biology:4.1.2.3.b",
+    "aqa-gcse-biology:4.1.2.3.c",
+    "aqa-gcse-biology:4.1.2.3.d",
+    "aqa-gcse-biology:4.1.2.3.e",
+    "aqa-gcse-biology:4.1.2.3.f",
+    "aqa-gcse-biology:4.1.2.3.g",
+    "aqa-gcse-biology:4.1.2.3.h",
+    "aqa-gcse-biology:4.1.2.3.i"
    ],
    "publishedOn": "2026-12-06"
   }

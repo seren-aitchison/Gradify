@@ -1,0 +1,53 @@
+{
+ "id": "bio-gcse-chromosome-pair",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Chromosomes",
+ "title": "A pair of chromosomes",
+ "caption": "In a body cell each chromosome has a partner. The two came from different parents, but they are the same length and carry the same genes in the same places, so together they make a pair.",
+ "alt": "Two boxes, a chromosome from the mother and a chromosome from the father, each with an arrow to a box reading: a pair, same length, same genes in the same places.",
+ "description": [
+  "One chromosome of each pair comes from the mother.",
+  "The other comes from the father.",
+  "The two are the same length and carry the same genes in the same places."
+ ],
+ "layout": "grid",
+ "rowHeight": 110,
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "chromosome from the mother",
+   "sub": "in the egg cell",
+   "tone": "a2",
+   "col": 0,
+   "row": 0
+  },
+  {
+   "id": "n1",
+   "label": "chromosome from the father",
+   "sub": "in the sperm cell",
+   "tone": "a5",
+   "col": 2,
+   "row": 0
+  },
+  {
+   "id": "n2",
+   "label": "a pair",
+   "sub": "same length; same genes in the same places",
+   "tone": "a1",
+   "col": 1,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n2"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  }
+ ]
+}

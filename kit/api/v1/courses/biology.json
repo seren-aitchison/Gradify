@@ -2421,6 +2421,21 @@
      "id": "u15-06",
      "title": "Culturing microorganisms",
      "module": "Cell biology"
+    },
+    {
+     "id": "u15-07",
+     "title": "Chromosomes",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-08",
+     "title": "Mitosis and the cell cycle",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-09",
+     "title": "Stem cells",
+     "module": "Cell biology"
     }
    ]
   }

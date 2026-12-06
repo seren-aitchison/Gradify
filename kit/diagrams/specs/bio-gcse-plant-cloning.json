@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-plant-cloning",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Stem cells",
+ "title": "Cloning plants from meristems",
+ "caption": "Small pieces of meristem tissue are taken from a plant with a useful feature. Because meristem cells can become any type of plant cell, each piece grows into a whole new plant, identical to the parent: many clones, quickly and cheaply.",
+ "alt": "Four boxes in a row joined by arrows: a parent plant with a useful feature; small pieces of meristem tissue taken from it; each piece grows into a whole plant; many clones, identical to the parent.",
+ "description": [
+  "Start with a plant with a useful feature, such as disease resistance, or a rare plant.",
+  "Take small pieces of meristem tissue, from the tips of the shoots.",
+  "Each piece grows into a whole new plant.",
+  "The result: many plants, all genetically identical to the parent."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "parent plant",
+   "sub": "with a useful feature",
+   "tone": "a2"
+  },
+  {
+   "id": "n1",
+   "label": "meristem tissue",
+   "sub": "small pieces from shoot tips",
+   "tone": "a5"
+  },
+  {
+   "id": "n2",
+   "label": "new plants",
+   "sub": "each piece grows into a whole plant",
+   "tone": "a1"
+  },
+  {
+   "id": "n3",
+   "label": "many clones",
+   "sub": "identical to the parent",
+   "tone": "a4"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  },
+  {
+   "from": "n2",
+   "to": "n3"
+  }
+ ]
+}
