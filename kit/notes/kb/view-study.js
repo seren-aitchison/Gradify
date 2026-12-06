@@ -5,6 +5,7 @@ import * as M from "./model.js";
 import * as S from "./store.js";
 import { examPlan, examQueue, newExam, masteredCount } from "./exam.js";
 import { isDue, recallNow, memoryOf, fmtInterval } from "../../learning/srs.js";
+import { confirmDestructive } from "../../ui/overlay.js";
 
 const { esc } = M;
 const $ = (s, el = document) => el.querySelector(s);
@@ -218,6 +219,6 @@ async function examPage(main, api, id) {
   });
   $("#ex-add", main).onclick = async () => { const to = await api.pick("Add which document or folder?", { docs: true }); if (to) put({ scope: [...new Set([...e.scope, to])], startCount: null }); };
   main.addEventListener("click", (ev) => { const s = ev.target.closest("[data-unscope]")?.dataset.unscope; if (s) put({ scope: e.scope.filter((x) => x !== s), startCount: null }); });
-  $("#ex-del", main).onclick = () => { if (!confirm(`Delete the plan for ${e.name}? Your notes and cards stay.`)) return; kb.exams[id] = { ...e, deleted: true, u: Date.now() }; api.save(); location.hash = "#/notes/exams"; };
+  $("#ex-del", main).onclick = async () => { if (!(await confirmDestructive({ title: `Delete the plan for ${e.name}?`, body: "Your notes and cards stay.", confirm: "Delete the plan" }))) return; kb.exams[id] = { ...e, deleted: true, u: Date.now() }; api.save(); location.hash = "#/notes/exams"; };
   $("#ex-go", main).onclick = () => api.practise(`exam:${id}`, "due");
 }

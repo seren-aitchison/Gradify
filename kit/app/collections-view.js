@@ -13,7 +13,7 @@
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
 import { uiIcon } from "../ui/icons.js";
-import { openModal } from "../ui/overlay.js";
+import { openModal, askText } from "../ui/overlay.js";
 import { pref, setPref } from "../ui/prefs.js";
 import { collections, itemsOf, renameCollection, removeFromCollection, addToCollection, noteOf } from "../data/links.js";
 import { KINDS, resource } from "../core/resource.js";
@@ -52,7 +52,7 @@ const barHtml = (p, label) => (p.can ? `<span class="cx-prog" role="img" aria-la
 function editFolder(c, { onDone } = {}) {
   const all = collections(), may = all.filter((x) => x.id !== c.id && !x.smart && canNest(all, c.id, x.id));
   const body = `<form class="cx-edit">
-    <label><span>Name</span><input name="name" maxlength="80" value="${esc(c.name)}" required></label>
+    <label><span>Name</span><input name="name" maxlength="80" value="${esc(c.name)}" required${c.builtin ? ` readonly aria-describedby="cx-builtin"><small class="sub" id="cx-builtin">Bookmarks keeps its name: it's where every tool's Bookmark goes.</small` : ""}></label>
     <label><span>Description</span><textarea name="desc" rows="2" maxlength="280" placeholder="What goes in it, e.g. Everything for the chemistry mock on 9 December">${esc(c.desc || "")}</textarea></label>
     ${c.smart ? `<label><span>Filled automatically by</span><input name="smart" maxlength="300" value="${esc(c.smart.q)}" placeholder="tag:difficult done:no"><small class="sub">A search: <code>type:flashcards</code> <code>tag:priority</code> <code>in:course:chemistry</code> <code>done:no</code> <code>after:7d</code> and any words.</small></label>` : ""}
     <fieldset class="cx-sw"><legend>Colour</legend>${COLOURS.map(([n, hex]) => `<label title="${esc(n || "None")}"><input type="radio" name="colour" value="${esc(n)}" ${(c.colour || "") === n ? "checked" : ""}><span style="${n ? `background:${hex}` : ""}" class="${n ? "" : "none"}"></span><span class="sr-only">${esc(n || "No colour")}</span></label>`).join("")}</fieldset>
@@ -60,13 +60,13 @@ function editFolder(c, { onDone } = {}) {
     <label><span>Inside</span><select name="parent"><option value="">Collections (the top)</option>${may.map((x) => `<option value="${esc(x.id)}" ${c.parent === x.id ? "selected" : ""}>${esc(folderLabel(all, x.id))}</option>`).join("")}</select></label>
   </form>`;
   const m = openModal({ title: c.id ? `Edit “${c.name}”` : "New folder", body, actions: [{ label: "Cancel" }, { label: "Save", primary: true, run: () => {
-    const f = new FormData(m.box.querySelector("form")), name = String(f.get("name") || "").trim(); if (!name) return false;
+    const f = new FormData(m.box.querySelector("form")), name = c.builtin ? c.name : String(f.get("name") || "").trim(); if (!name) return false;   // built in: never renamed
     const patch = { name, desc: String(f.get("desc") || "").trim() || null, colour: f.get("colour") || null, icon: f.get("icon") || null, parent: f.get("parent") || null };
     if (c.smart) patch.smart = { q: String(f.get("smart") || "").trim() || c.smart.q };
     updateFolder(c.id, patch); onDone?.();
   } }] });
   combobox(m.box.querySelector("[name=parent]"), { placeholder: "Type a folder" });
-  setTimeout(() => m.box.querySelector("input[name=name]")?.select(), 40);
+  setTimeout(() => m.box.querySelector(c.builtin ? "textarea[name=desc]" : "input[name=name]")?.[c.builtin ? "focus" : "select"](), 40);
 }
 /** a new folder (plain or smart), optionally inside another */
 function newFolder({ parent = null, smart = false, then } = {}) {
@@ -224,7 +224,10 @@ async function later(view, root, all, ctx) {
 }
 const resOf = (d) => resource(d.id.includes(":") && !/^(jot|tooldeck|toolnote|qset|deck|module|spec|qual|board|screen|action):/.test(d.id) ? d.id : `page:${d.href}`, { title: d.title, sub: d.sub, href: d.href, subject: d.subject }) || { rid: d.id, kind: "page", title: d.title, href: d.href };
 
-function del(cs, after, ctx) {
+function del(all, after, ctx) {
+  // Bookmarks is built in and stays; its things are removed one by one
+  const cs = all.filter((c) => !c.builtin);
+  if (!cs.length) { ctx?.toast?.("Bookmarks stays: remove its things one by one instead."); return; }
   const n = cs.length + cs.reduce((a, c) => a + descendants(collections(), c.id).length, 0);
   trashFolders(cs.map((c) => c.id));
   const entry = trash()[0];
@@ -339,7 +342,7 @@ async function renderOne(view, c, ctx) {
   const redraw = () => { if (routeKey() === `#/collections/${c.id}`) { const now = collections().find((x) => x.id === c.id); if (now) renderOne(view, now, ctx); else location.hash = "#/collections"; } };
   const rename = () => renameInPlace(view.querySelector(".cx-head h1"), c.name, (t) => { renameCollection(c.id, t); c.name = t; }, { label: "Folder name" });
   const remove = () => del([c], () => { if (routeKey() === `#/collections/${c.id}`) location.hash = c.parent ? `#/collections/${c.parent}` : "#/collections"; else redraw(); }, ctx);
-  setPageOps({ rename, duplicate: () => { location.hash = `#/collections/${duplicate(c)}`; }, export: () => exportMd(c, items), delete: remove });
+  setPageOps(c.builtin ? { export: () => exportMd(c, items) } : { rename, duplicate: () => { location.hash = `#/collections/${duplicate(c)}`; }, export: () => exportMd(c, items), delete: remove });   // Bookmarks is built in: not renamed or deleted
   root.addEventListener("click", (e) => {
     const r = e.target.closest("[data-remove]");
     if (r) { const it = items.find((x) => x.rid === r.dataset.remove); removeFromCollection(c.id, r.dataset.remove); undoable(`Took <b>${esc(it?.title || "it")}</b> out of <b>${esc(c.name)}</b>.`, () => { if (it) addToCollection(c.id, it); redraw(); }, { label: it?.title }); redraw(); return; }
@@ -443,8 +446,8 @@ function renderTags(view, ctx) {
     <div class="deck-head"><div><h1>Tags</h1><p class="sub">Your own labels for what something is like: difficult, priority, homework. Add them from any ••• menu, or to several things at once from a folder. A tag isn't a folder: it doesn't say where something is kept.</p></div></div>
     ${tags.length ? `<ul class="cx-taglist">${tags.map((t) => `<li><a class="gx-tagc" href="#/collections/tag/${encodeURIComponent(t.tag)}">#${esc(t.tag)}</a><small>${plural(t.n, "thing")}</small><button type="button" class="gx-link" data-ren="${esc(t.tag)}">Rename</button><button type="button" class="gx-link" data-del="${esc(t.tag)}">Delete</button></li>`).join("")}</ul>`
       : `<div class="panel glass hist-empty"><h3>No tags yet</h3><p class="sub">Choose ••• on a lesson, a set or a note, then “Tags”.</p></div>`}</section>`;
-  view.querySelector(".cols").addEventListener("click", (e) => {
-    const r = e.target.closest("[data-ren]"); if (r) { const to = prompt(`Rename #${r.dataset.ren} to`, r.dataset.ren); if (to && normTag(to)) { const n = renameTag(r.dataset.ren, to); ctx.toast?.(`Renamed on ${plural(n, "thing")}.`); renderTags(view, ctx); } return; }
+  view.querySelector(".cols").addEventListener("click", async (e) => {
+    const r = e.target.closest("[data-ren]"); if (r) { const to = await askText({ title: `Rename #${r.dataset.ren}`, label: "New name", value: r.dataset.ren, confirm: "Rename" }); if (to && normTag(to)) { const n = renameTag(r.dataset.ren, to); ctx.toast?.(`Renamed on ${plural(n, "thing")}.`); renderTags(view, ctx); } return; }
     const d = e.target.closest("[data-del]"); if (d) { const undo = deleteTag(d.dataset.del); undoable(`Deleted the tag <b>#${esc(d.dataset.del)}</b>. The things it was on are unchanged.`, () => { undo(); renderTags(view, ctx); }, { label: `#${d.dataset.del}` }); renderTags(view, ctx); }
   });
 }
