@@ -337,6 +337,67 @@ export function checkInStreak(list = [], { now = Date.now(), days = 400 } = {}) 
   for (let i = days; i >= 0; i--) { if (on(dayKey(now - i * DAY))) best = Math.max(best, ++cur); else cur = 0; }
   return { run, best, today: on(today) };
 }
+// ---------- the game: weekly quests ----------
+const hash = (str) => { let h = 2166136261; for (const ch of str) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return h >>> 0; };
+/** the Monday a week starts, as a day key, and its seven days */
+export function weekDays(now = Date.now(), offset = 0) {
+  const d0 = new Date(now); d0.setHours(12, 0, 0, 0); d0.setDate(d0.getDate() - ((d0.getDay() + 6) % 7) + 7 * offset);
+  return Array.from({ length: 7 }, (_, i) => dayKey(new Date(d0.getFullYear(), d0.getMonth(), d0.getDate() + i, 12).getTime()));
+}
+/** three quests for a week, the same all week: always a check-in quest, then two picked from what the learner tracks
+ *  (never a private tracker). { key, days, quests: [{ id, title, icon, goal, have, done }], done, all, left (days) } */
+export function weekQuests(list = [], events = [], { now = Date.now(), offset = 0 } = {}) {
+  const days = weekDays(now, offset), key = days[0], today = dayKey(now), upTo = days.filter((d) => d <= today);
+  const open = list.filter((x) => !x.tracker.sensitive), day = (d) => checkIn(open, d);
+  const pool = [];
+  const perfect = upTo.filter((d) => day(d).perfect).length;
+  if (open.length > 1) pool.push({ id: "perfect", title: "Have 2 perfect days", icon: "sparkles", goal: 2, have: perfect });
+  for (const { tracker: t, values } of open) {
+    if (t.id === "hours") pool.push({ id: "hours", title: "Log 8 study hours", icon: t.icon, goal: 8, have: upTo.reduce((a, d) => a + (values.get(d) || 0), 0) });
+    else if (t.id === "learning") pool.push({ id: "lessons", title: "Finish 4 lessons", icon: "book", goal: 4, have: events.filter((e) => e && e.k === "lesson" && upTo.includes(dayKey(e.t))).length });
+    else pool.push({ id: `t:${t.id}`, title: `${t.name} on 4 ${t.dayWord || "day"}s`, icon: t.icon || "check", goal: 4, have: upTo.filter((d) => (values.get(d) || 0) > 0).length });
+  }
+  // the two that join the check-in quest: shuffled by the week, so every week asks for something a little different
+  const picked = pool.map((q) => ({ q, r: hash(`${key}:${q.id}`) })).sort((a, b) => a.r - b.r).slice(0, 2).map((x) => x.q);
+  const quests = [{ id: "checkin", title: "Check in on 5 days", icon: "flame", goal: 5, have: upTo.filter((d) => day(d).done > 0).length }, ...picked]
+    .filter((q) => open.length || q.id !== "checkin")
+    .map((q) => ({ ...q, have: Math.round(q.have * 10) / 10, done: q.have >= q.goal }));
+  const done = quests.filter((q) => q.done).length;
+  return { key, days, quests, done, all: quests.length > 0 && done === quests.length, left: days.filter((d) => d > today).length };
+}
+
+// ---------- the game: trophies ----------
+/** what's been earned, from this year: [{ id, name, desc, icon, got, have, goal }], in the order they're usually won.
+ *  levels: { trackerId: level } from trackerLevel. Private trackers never count toward any of them. */
+export function trophies(list = [], events = [], { now = Date.now(), levels = {} } = {}) {
+  const open = list.filter((x) => !x.tracker.sensitive), year = new Date(now).getFullYear(), today = dayKey(now);
+  const days = []; for (let t = new Date(year, 0, 1, 12).getTime(); dayKey(t) <= today; t += DAY) days.push(dayKey(t));
+  const per = days.map((d) => checkIn(open, d));
+  const runOf = (ok) => { let best = 0, cur = 0; for (const c of per) { cur = ok(c) ? cur + 1 : 0; best = Math.max(best, cur); } return best; };
+  const streak = runOf((c) => c.done > 0), perfects = per.filter((c) => c.perfect).length, perfectRun = runOf((c) => c.perfect);
+  const most = Math.max(0, ...per.map((c) => c.done)), dotDays = per.filter((c) => c.done > 0).length;
+  const lv = Math.max(0, ...Object.values(levels));
+  const hours = open.find((x) => x.tracker.id === "hours"), hrs = hours ? days.reduce((a, d) => a + (hours.values.get(d) || 0), 0) : 0;
+  const lessons = events.filter((e) => e && e.k === "lesson" && new Date(e.t).getFullYear() === year && e.t <= now).length;
+  let weeks = 0;
+  for (let o = 0; o > -54 && weekDays(now, o)[6] >= `${year}-01-01`; o--) if (weekQuests(list, events, { now, offset: o }).all) weeks++;
+  const T = (id, name, desc, icon, have, goal) => ({ id, name, desc, icon, have: Math.min(have, goal), goal, got: have >= goal });
+  return [
+    T("first", "First dot", "Check in for the first time", "sparkles", dotDays, 1),
+    T("streak7", "On a roll", "A 7-day check-in streak", "flame", streak, 7),
+    T("perfect", "Perfect day", "Tick off everything in a day", "check", perfects, 1),
+    T("allround", "All-rounder", "Five trackers in one day", "star", most, 5),
+    T("level5", "Levelled up", "Any tracker to Level 5", "trophy", lv, 5),
+    T("quest", "Quest master", "Clear all three quests in a week", "award", weeks, 1),
+    T("streak30", "Unstoppable", "A 30-day check-in streak", "flame", streak, 30),
+    T("perfect7", "Perfect week", "Seven perfect days in a row", "sparkles", perfectRun, 7),
+    ...(hours ? [T("hours100", "Century", "100 study hours this year", "clock", hrs, 100)] : []),
+    T("lessons50", "Bookworm", "50 lessons this year", "book", lessons, 50),
+    T("level10", "Master", "Any tracker to Level 10", "trophy", lv, 10),
+    T("dots200", "Dot collector", "Check in on 200 days", "calendar", dotDays, 200),
+  ];
+}
+
 /** days logged to reach each level: level 1 is the start, level 13 a full year */
 export const LEVELS = [0, 3, 7, 14, 30, 50, 75, 100, 150, 200, 250, 300, 365];
 /** a tracker's level from its days this year: { level, days, from, to (null at the top), need, pct } */
