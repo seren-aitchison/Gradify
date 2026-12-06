@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { TRACKERS, THEMES, PALETTE, SURFACES, mix, rampFor, themeFor, hueOf, customTracker, headline, caption, milestone, weeksGrid, summaryLine, monthStats, topCourse, dayValues, levelOf, colourOf, legend, yearGrid, yearStats, yearsWith, setLog, weekReceipt, gradeNeeded, topicTiles } from "../kit/game/dots.js";
+import { TRACKERS, THEMES, PALETTE, SURFACES, mix, rampFor, themeFor, hueOf, customTracker, headline, caption, milestone, weeksGrid, summaryLine, monthStats, topCourse, dayValues, levelOf, colourOf, legend, yearGrid, yearStats, yearsWith, setLog, weekReceipt, gradeNeeded, topicTiles, courseMastery } from "../kit/game/dots.js";
 import { dayKey } from "../kit/game/engine.js";
 
 const NOW = new Date(2026, 11, 5, 15).getTime();   // Saturday 5 Dec 2026, 3pm local
@@ -260,7 +260,12 @@ test("the sample year: the same every time, nothing after today, and believable"
   assert.deepEqual(a, b, "the same day gives the same sample");
   const days = Object.values(a.logs).flatMap((x) => Object.keys(x));
   assert.ok(days.every((d) => d >= "2026-01-01" && d <= "2026-12-05"));
-  assert.ok(a.events.every((e) => e.t <= NOW && e.k !== "game" && e.course === null));
+  const slugs = new Set(a.courses.map((c) => c.slug));
+  assert.ok(a.events.every((e) => e.t <= NOW && e.k !== "game" && (e.course === null || slugs.has(e.course))));
+  assert.ok([...slugs].every((x) => x.startsWith("sample-")), "sample courses can't be mistaken for real ones");
+  const [all, ...each] = courseMastery(a.courses, a.events, { now: NOW });
+  assert.equal(all.name, "All subjects"); assert.equal(each.length, 3);
+  assert.ok(each.every((c, i) => c.pct > 0 && c.pct < 1 && (i === 0 || each[i - 1].pct > c.pct)), "each further along than the next, none finished");
   const hours = yearStats(yearGrid(dayValues(TRACKERS.hours, [], a.logs), TRACKERS.hours, { year: 2026, now: NOW }));
   assert.ok(hours.share > .5 && hours.share < .95, `studies on most days, not all (${hours.share})`);
   const may = Object.keys(a.logs.hours).filter((d) => d.slice(5, 7) === "05").length, aug = Object.keys(a.logs.hours).filter((d) => d.slice(5, 7) === "08").length;
@@ -269,4 +274,86 @@ test("the sample year: the same every time, nothing after today, and believable"
   assert.ok(starts.length >= 11 && starts.length <= 13, "about every four weeks");
   assert.ok(Object.values(a.logs).every((x) => Object.values(x).every((v) => v > 0)));
   assert.ok(dayValues(TRACKERS.lessons, a.events).size > 150);
+});
+
+test("this week against the week before: a week still going is compared with the same days", async () => {
+  const { weekPair, compareWeeks } = await import("../kit/game/dots.js");
+  const at = (d, h = 10) => new Date(2026, 11, d, h).getTime(), ago = (d) => new Date(2026, 10, d, 10).getTime();
+  const ev = (t) => ({ type: "lesson", t, xp: 10, course: "bio" });
+  // this week (Sun 29 Nov – Sat 5 Dec... weeks start on the receipt's own day); last week had a lesson on its 7th day too
+  const events = [ev(at(1)), ev(at(2)), ev(ago(24)), ev(ago(28))];
+  const logs = { hours: { "2026-12-01": 2, "2026-11-24": 3 } };
+  const p = weekPair(events, logs, { now: NOW });
+  assert.equal(p.sofar, true);
+  assert.ok(p.through >= 1 && p.through <= 7);
+  assert.equal(p.prev.n.days <= p.through, true, "the week before is cut at the same point");
+  const rows = compareWeeks(p.cur, p.prev), hours = rows.find((r) => r.key === "hours");
+  assert.equal(hours.text, "1h less");
+  assert.equal(weekPair(events, logs, { now: NOW, weekOffset: 1 }).sofar, false, "a finished week is compared whole");
+  assert.deepEqual(compareWeeks({ n: { days: 0, hours: 0, xp: 0, lessons: 0, reviews: 0, questions: 0, papers: 0 } }, { n: { days: 0, hours: 0, xp: 0, lessons: 0, reviews: 0, questions: 0, papers: 0 } }), [], "nothing either week, nothing to say");
+});
+
+test("month in review: the finished month for the first week, then this one so far", async () => {
+  const { reviewMonth, monthReview, sampleYear } = await import("../kit/game/dots.js");
+  assert.deepEqual(reviewMonth(NOW), { year: 2026, month: 10, done: true, key: "2026-11" });
+  assert.deepEqual(reviewMonth(new Date(2026, 11, 9).getTime()), { year: 2026, month: 11, done: false, key: "2026-12" });
+  assert.equal(reviewMonth(new Date(2027, 0, 3).getTime()).key, "2026-12", "January looks back at December");
+  const s = sampleYear({ now: NOW }), list = Object.values(TRACKERS).filter((t) => t.kind !== "habit").map((t) => ({ tracker: t, values: dayValues(t, s.events, s.logs) }));
+  const r = monthReview(list, s.events, { ...reviewMonth(NOW), now: NOW });
+  assert.equal(r.name, "November"); assert.equal(r.of, 30);
+  assert.ok(r.studied > 0 && r.studied <= 30 && r.studiedDays.length === r.studied);
+  assert.ok(r.bestRun >= 1 && r.bestRun <= r.studied);
+  assert.ok(r.rows.every((x, i, a) => i === 0 || a[i - 1].dots >= x.dots), "busiest trackers first");
+  assert.ok(!r.standout || !r.standout.tracker.sensitive, "a private tracker is never the headline");
+  assert.equal(monthReview([], [], { year: 2026, month: 10, now: NOW }).studied, 0);
+});
+
+test("the game: a perfect day leaves private trackers out, the streak survives an open today, levels climb", async () => {
+  const { checkIn, checkInStreak, trackerLevel, LEVELS } = await import("../kit/game/dots.js");
+  const day = "2026-12-05", list = [
+    { tracker: TRACKERS.water, values: new Map([[day, 6]]) },
+    { tracker: TRACKERS.period, values: new Map() },
+    { tracker: TRACKERS.mood, values: new Map() }];
+  const c = checkIn(list, day);
+  assert.equal(c.total, 1, "period and mood are listed but don't count"); assert.equal(c.items.length, 3);
+  assert.equal(c.perfect, true); assert.deepEqual(c.left, []);
+  assert.equal(checkIn([{ tracker: TRACKERS.period, values: new Map() }], day).perfect, false, "nothing counted, nothing to be perfect about");
+  // logged the 1st to the 4th; on the 5th, not yet: the run still stands at 4 until the day's out
+  const m = new Map(["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-11-20", "2026-11-21"].map((d) => [d, 1]));
+  const s = checkInStreak([{ tracker: TRACKERS.workout, values: m }], { now: NOW });
+  assert.deepEqual(s, { run: 4, best: 4, today: false });
+  m.set(day, 1); assert.deepEqual(checkInStreak([{ tracker: TRACKERS.workout, values: m }], { now: NOW }), { run: 5, best: 5, today: true });
+  m.delete(day); m.delete("2026-12-04");
+  assert.equal(checkInStreak([{ tracker: TRACKERS.workout, values: m }], { now: NOW }).run, 0, "a missed yesterday ends it");
+  assert.deepEqual(trackerLevel(0), { level: 1, days: 0, from: 0, to: 3, need: 3, pct: 0 });
+  assert.equal(trackerLevel(3).level, 2); assert.equal(trackerLevel(29).level, 4); assert.equal(trackerLevel(29).need, 1);
+  assert.equal(trackerLevel(365).level, LEVELS.length); assert.equal(trackerLevel(400).to, null); assert.equal(trackerLevel(400).pct, 1);
+});
+
+test("weekly quests: the same three all week, a check-in quest first, never a private tracker", async () => {
+  const { weekQuests, weekDays } = await import("../kit/game/dots.js");
+  assert.deepEqual(weekDays(NOW), ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"], "Monday to Sunday");
+  const water = new Map(["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"].map((d) => [d, 6]));
+  const list = [{ tracker: TRACKERS.water, values: water }, { tracker: TRACKERS.workout, values: new Map() }, { tracker: TRACKERS.period, values: new Map([["2026-12-01", 2]]) }, { tracker: TRACKERS.hours, values: new Map([["2026-12-01", 3]]) }];
+  const a = weekQuests(list, [], { now: NOW }), b = weekQuests(list, [], { now: NOW - 3 * 864e5 });
+  assert.equal(a.quests.length, 3); assert.equal(a.quests[0].id, "checkin");
+  assert.deepEqual(a.quests.map((q) => q.id), b.quests.map((q) => q.id), "the same quests all week");
+  assert.ok(a.quests.every((q) => !q.id.includes("period")));
+  assert.equal(a.quests[0].have, 5); assert.equal(a.quests[0].done, true);
+  assert.equal(a.left, 1, "Sunday still to come");
+  const other = weekQuests(list, [], { now: NOW + 7 * 864e5 * 3 });
+  assert.notEqual(other.key, a.key);
+});
+
+test("trophies: won from this year's days, with how close the rest are", async () => {
+  const { trophies } = await import("../kit/game/dots.js");
+  const days = Array.from({ length: 8 }, (_, i) => new Date(2026, 10, 20 + i, 12).toLocaleDateString("en-CA"));
+  const list = [{ tracker: TRACKERS.workout, values: new Map(days.map((d) => [d, 1])) }, { tracker: TRACKERS.period, values: new Map(days.map((d) => [d, 2])) }];
+  const t = Object.fromEntries(trophies(list, [], { now: NOW, levels: { workout: 3 } }).map((x) => [x.id, x]));
+  assert.equal(t.first.got, true); assert.equal(t.streak7.got, true); assert.equal(t.streak30.have, 8);
+  assert.equal(t.perfect7.got, true, "every counted tracker done eight days running");
+  assert.equal(t.level5.got, false); assert.equal(t.level5.have, 3);
+  assert.equal(t.allround.have, 1, "the period is never counted");
+  assert.equal("hours100" in t, false, "no hours trophy without the hours tracker");
+  assert.ok(trophies([], [], { now: NOW }).every((x) => !x.got));
 });
