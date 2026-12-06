@@ -20,7 +20,7 @@ export async function renderConverter(view, ctx) {
     <div class="tl-split tl-conv"><div class="tl-edit panel glass">
       <input class="tl-title" placeholder="Title (optional)" aria-label="Title">
       <textarea class="tl-text" placeholder="Paste your notes: bullet points, headings, 'term: definition' lines, paragraphs or a mix." aria-label="Your notes"></textarea>
-      <div class="tl-tools"><label class="tl-mini">Upload a file<input type="file" accept=".txt,.md,.markdown,.pdf,text/plain,application/pdf" hidden data-file></label><button type="button" class="tl-mini" data-act="lessons">From lessons</button></div>
+      <div class="tl-tools"><label class="tl-mini">Upload a file<input type="file" accept=".txt,.md,.markdown,.pdf,.pptx,text/plain,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation" hidden data-file></label><button type="button" class="tl-mini" data-act="lessons">From lessons</button></div>
       <div class="tl-lessons" hidden></div>
       <fieldset class="tl-outs"><legend>Make</legend>${OUTPUTS.map(([k, v], i) => `<label class="tl-chip"><input type="checkbox" value="${k}" ${i < 2 ? "checked" : ""}><span>${v}</span></label>`).join("")}</fieldset>
       <button type="button" class="btn btn-primary lg" data-act="go"><span>Convert</span></button>
@@ -31,6 +31,16 @@ export async function renderConverter(view, ctx) {
     try { const { readFile } = await import("../notes/studio.js"); ta.value = await readFile(f); if (!view.querySelector(".tl-title").value) view.querySelector(".tl-title").value = f.name.replace(/\.[a-z0-9]+$/i, ""); }
     catch (err) { ctx.toast?.(esc(err.message || "That file couldn't be read.")); }
   });
+  // notes chosen on a landing page (/study-guide-maker/ …, kit/data/handoff.js): ready here, with the study guide's parts ticked
+  import("../data/handoff.js").then((m) => m.takeHandoff()).then(async (h) => {
+    if (!h) return;
+    const titleEl = view.querySelector(".tl-title");
+    if (h.file) { try { const { readFile } = await import("../notes/studio.js"); ta.value = await readFile(h.file); } catch (err) { ctx.toast?.(esc(err.message || "That file couldn't be read.")); } }
+    else if (h.text) ta.value = h.text;
+    if (h.title && !titleEl.value) titleEl.value = h.title;
+    if (h.from === "study-guide-maker") for (const box of view.querySelectorAll(".tl-outs input")) box.checked = ["sheet", "map", "cards"].includes(box.value);
+    if (ta.value.trim()) view.querySelector('[data-act="go"]')?.scrollIntoView({ block: "center" });
+  }).catch(() => {});
   const lessons = view.querySelector(".tl-lessons");
   view.querySelector(".tl-edit").addEventListener("click", async (e) => {
     const b = e.target.closest("[data-act]"); if (!b) return;
@@ -53,8 +63,11 @@ export async function renderConverter(view, ctx) {
     if (!(await useTool("convert", hash(text), ctx))) return;
     const p = packOf(text, view.querySelector(".tl-title").value.trim() || "My notes");
     if (!p.topics.length) { out.innerHTML = `<article class="panel glass"><h3>Nothing to convert yet</h3><p class="sub">Gradify reads notes written as full sentences or as "term: what it means" lines. Try adding a few of those.</p></article>`; return; }
-    out.innerHTML = `<p class="sub tl-found">${esc(p.summary)}</p>${wants.map((w) => `<section class="tl-res" data-out="${w}"></section>`).join("")}`;
+    out.innerHTML = `<p class="sub tl-found">${esc(p.summary)}</p><div class="tl-save"></div>${wants.map((w) => `<section class="tl-res" data-out="${w}"></section>`).join("")}`;
     for (const w of wants) await ({ map: showMap, cards: showCards, chant: showChant, sheet: showSheet })[w](out.querySelector(`[data-out="${w}"]`), p, ctx);
+    // signed out: the save prompt, above what was made (kit/app/main.js mountSavePrompt; counted as "convert")
+    const made = wants.includes("map") ? "mind map" : wants.includes("cards") ? "flashcards" : "notes";
+    ctx.savePrompt?.(out.querySelector(".tl-save"), "convert", `Save this ${made} to your free account`, "Keep what you make on every device, and let Gradify plan your revision around your exam.");
     out.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 }

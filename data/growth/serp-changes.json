@@ -271,5 +271,91 @@
   "reason": "second batch of page-1 and page-2 definition searches with no clicks: titles in the searchers' words, descriptions opening with the definition, and the page led by the meaning people search for (maths for asymptote and proportion, medicine for steady state) instead of the first subject alphabetically (scripts/seo/term-serp.mjs)",
   "evidence": "Search Console, last 3 months to 2026-11-30: just culture 110 impressions at position 8, interpretation 101 at 12, annotation 71 at 9-12, validation 66 at 15, modelling 48 at 9, turning point meaning 37 at 6, steady state 41 at 11, what is mechanism 25 at 10, prescribed person 26 at 5-10, proportion 24 at 8, asymptote 21 at 9-21; 0 clicks across all of them. Before: the automatic or hand-written titles in docs/seo/inventory.csv of 2026-12-03",
   "override": "owner asked on 2026-12-04 for more search-result improvements"
+ },
+ {
+  "date": "2026-12-05",
+  "pages": [
+   "revision/index.html"
+  ],
+  "field": "title and description",
+  "reason": "/revision/ and /topics/ both targeted 'revision topics' (keyword cannibalisation); /topics/ keeps it, /revision/ becomes 'GCSE and A Level Topic Revision: Practice and Calculators', matching what the hubs contain",
+  "evidence": "built titles before: /topics/ 'Free Revision Topics in 30+ Subjects: Notes and Flashcards' and /revision/ 'Revision Topics: Calculators, Questions and Lessons'; two pages for one intent split relevance between them",
+  "override": "owner asked on 2026-12-05 to improve SEO and SERP as much as possible"
+ },
+ {
+  "date": "2026-12-05",
+  "pages": [
+   "terms/worker/index.html",
+   "terms/inversion/index.html",
+   "terms/identity/index.html",
+   "terms/materiality/index.html",
+   "terms/paraphrase/index.html",
+   "terms/heterogeneity/index.html",
+   "terms/code-of-conduct/index.html",
+   "terms/threshold/index.html",
+   "terms/automaticity/index.html",
+   "terms/sme/index.html",
+   "terms/second-messenger/index.html",
+   "terms/power/index.html",
+   "terms/baseline/index.html",
+   "terms/motif/index.html",
+   "terms/plaque/index.html"
+  ],
+  "field": "title and description; content depth",
+  "reason": "key terms Google already shows (26 to 40 impressions) at positions 16 to 78 with only one-line definitions: full hand-written depth (example, common mistake, exam use, FAQs), titles in the searchers' words, and the most-searched meaning leading (power: physics; plaque: dental)",
+  "evidence": "Search Console, last 3 months to 2026-11-30, page impressions and average position: worker 40 at 42, inversion 34 at 37, identity 34 at 63, materiality 33 at 62, paraphrase 32 at 60, heterogeneity 31 at 46, code of conduct 31 at 57, threshold 30 at 16, automaticity 30 at 29, sme 29 at 46, second messenger 29 at 60, power 28 at 36, baseline 26 at 38, motif 26 at 66, plaque 26 at 74"
+ },
+ {
+  "date": "2026-12-05",
+  "pages": [
+   "terms/electrolysis/index.html",
+   "terms/frequency/index.html",
+   "terms/weight/index.html",
+   "terms/longitudinal-wave/index.html",
+   "terms/centre-of-mass/index.html",
+   "terms/imagery/index.html",
+   "terms/tone/index.html",
+   "terms/negative-reinforcement/index.html",
+   "terms/oxidation-state/index.html",
+   "terms/antidiuretic-hormone/index.html",
+   "terms/golden-ratio/index.html",
+   "terms/percentage-change/index.html",
+   "terms/pressure-ulcer/index.html",
+   "terms/dehydration/index.html",
+   "terms/secondary-socialisation/index.html",
+   "terms/turgor-pressure/index.html",
+   "terms/bounded-rationality/index.html",
+   "terms/mode/index.html"
+  ],
+  "field": "new indexable pages (title, description and depth)",
+  "reason": "established GCSE, A level and university terms with steady search demand whose pages existed but weren't indexable (one-line definitions only): full hand-written depth, titles in the words students search, and the most-searched meaning leading (frequency and weight: GCSE physics; tone and imagery: literature; mode: statistics)",
+  "evidence": "pages were noindex in docs/seo/inventory.csv of 2026-12-05; no Search Console data yet, so these are measured from their first impressions"
+ },
+ {
+  "date": "2026-12-06",
+  "pages": [
+   "tools/citation-helper/index.html"
+  ],
+  "field": "title and description",
+  "reason": "workstream 2 (US finals): the tool now formats MLA 9 and Chicago 18, so the title names the styles US students search (APA, MLA, Chicago) and the description lists all six",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv (Search Console, 28 days to 2026-12-05): no impressions in the US for citation generator, apa/mla/chicago citation generator (q066 to q072); autocomplete-check-2026-12-05.json confirms those searches"
+ },
+ {
+  "date": "2026-12-06",
+  "pages": [
+   "tools/gpa-calculator/index.html"
+  ],
+  "field": "title and description",
+  "reason": "workstream 2: the calculator now gives weighted, unweighted and cumulative GPA, so the title and description name them",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv: no US impressions for gpa calculator, weighted, unweighted, cumulative or semester gpa calculator (q078 to q084), all confirmed in autocomplete-check-2026-12-05.json"
+ },
+ {
+  "date": "2026-12-06",
+  "pages": [
+   "tools/final-grade-calculator/index.html"
+  ],
+  "field": "title and description",
+  "reason": "workstream 2: lead the title with the question searched (\"what do I need on my final\") and say the page answers for each letter grade, which the tool now shows",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv: \"what do i need on my final\" US, 5 impressions, 0 clicks, average position 30.8; \"final grade calculator\" US, no impressions"
  }
 ]

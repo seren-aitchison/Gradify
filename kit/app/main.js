@@ -19,6 +19,8 @@ import { OFFER, captureOffer, offerToShow, storedOffer, dismissOffer, offerForAc
 import { learnerOf, saveLearner, syncMirror, needsSetup, applyPrefs, PRIOR } from "../data/profile.js";
 import { trackView } from "../core/analytics.js";
 import { captureFirstTouch, recordFirstTouch } from "../core/attribution.js";
+import { watchSavePrompt, recordSavePrompt } from "../core/save-prompt.js";
+import { takeHandoff } from "../data/handoff.js";
 captureFirstTouch();
 applyPrefs();
 import { currentSite, nameHtml, pathOf } from "../core/site.js";
@@ -409,6 +411,16 @@ function wireSavePanel() {
   });
   $("#save-google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
 }
+// the same save prompt on any other screen that has made something worth keeping (the Tools results: a video's notes,
+// a converted mind map), counted the same way. Only for someone signed out, where accounts are switched on. → shown?
+function mountSavePrompt(slot, where, title, line) {
+  if (!slot || store?.mode === "cloud" || !cloudConfigured()) return false;
+  document.querySelectorAll("#save-panel").forEach((x) => x.remove());   // one at a time: its ids are fixed
+  slot.innerHTML = savePanel(esc(title), esc(line));
+  wireSavePanel();
+  watchSavePrompt($("#save-panel"), where);   // counted once it's on screen (kit/core/save-prompt.js)
+  return true;
+}
 // once signed in: an easy way to bring a study group along (tagged, so invites show up in first_touch)
 function sharePanel() {
   return `<article class="panel glass share-panel"><div><h3>Revising with friends?</h3><p class="sub">Send them Gradify. They can turn their own notes into checked flashcards in about a minute, free.</p></div>
@@ -666,7 +678,7 @@ async function renderNew(arg) {
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them.</span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
       ${needsSetup(profile) ? "" : `<p class="sub new-ctx">${icon("book")}<span>For <b>${esc(subjectOf(profile.site || s.n))}</b>${profile.level ? ` · ${esc((ONB_LEVELS.find(([v]) => v === profile.level) || [, ""])[1])}` : ""}: the questions are pitched to it. <a href="#/account">Change</a></span></p>`}
-      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.txt,.md,application/pdf,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a PDF here or choose a file</span><span class="dz-touch">Choose a PDF or a text file</span></b><em>PDF, .txt or .md · one lecture or topic works best</em></span></label>
+      <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain"><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a PDF here or choose a file</span><span class="dz-touch">Choose a PDF, PowerPoint or text file</span></b><em>PDF, PowerPoint (.pptx), .txt or .md · one lecture or topic works best</em></span></label>
       <label class="sr-only" for="text">Or paste your notes</label>
       <textarea id="text" name="text" rows="8" placeholder="…or paste your notes here"></textarea>
       <label class="title-field"><span>Title</span><input id="title" name="title" placeholder="e.g. Cardiac cycle, lecture 4" maxlength="120"></label>
@@ -691,7 +703,7 @@ async function renderNew(arg) {
       }
       pages = (text.match(/\f/g) || []).length || null;
       status.textContent = text.trim() ? `Read ${text.trim().split(/\s+/).length.toLocaleString("en-GB")} words from ${file.name}.` : "This PDF has no selectable text, so Gradify can't read it on this device. Paste your notes in instead.";
-    } catch { status.textContent = "Couldn't read that file. Try a PDF with selectable text, or a .txt file."; }
+    } catch (err) { status.textContent = /pptx|\.ppt\b/i.test(file.name) && err?.message ? err.message : "Couldn't read that file. Try a PDF with selectable text, a .pptx, or a .txt file."; }
   }
   $("#file").addEventListener("change", (e) => take(e.target.files[0]));
   const drop = $("#drop");
@@ -704,6 +716,15 @@ async function renderNew(arg) {
   view.querySelector("[data-sample-top]")?.addEventListener("click", () => { $("#sample").click(); $("#upload").requestSubmit(); });
   // a quick note sent here to become flashcards (kit/notes/jot.js)
   { const d = takePackDraft(); if (d) { $("#text").value = d.text; $("#title").value = d.title; status.textContent = "Your note is ready. Press “Make my study pack”."; } }
+  // a file or notes chosen on a landing page (/pdf-to-flashcards/ …, kit/data/handoff.js): ready here, no second upload
+  takeHandoff().then(async (h) => {
+    if (!h) return;
+    if (h.file) await take(h.file);
+    else if (h.text) { $("#text").value = h.text; status.textContent = "Your notes are ready. Press “Make my study pack”."; }
+    if (h.title && !$("#title").value) $("#title").value = h.title;
+    if (h.file && $("#text").value.trim()) status.textContent += " Press “Make my study pack”.";
+    $("#go")?.scrollIntoView({ block: "center" });
+  }).catch(() => {});
   // working sent from a free calculator (/tools/…): #/new?title=…&text=… (assets/tools-plan.js, "turn this working into flashcards")
   { const q = new URLSearchParams(location.hash.split("?")[1] || ""), t = q.get("text"); if (t) { $("#text").value = t.slice(0, 4000); $("#title").value = (q.get("title") || "").slice(0, 120); status.textContent = "Your calculation is ready. Press “Make my study pack” to turn it into flashcards."; } }
   // pasted notes are kept as a draft (an accidental reload doesn't lose them), and the same notes made into a set before
@@ -826,6 +847,7 @@ async function renderDeck(id) {
     ${topics.map((t) => `<h3 class="topic-h">${esc(t)}</h3><div class="card-list">${cards.filter((c) => (c.topic || "Cards") === t).map(cardRow).join("")}</div>`).join("")}
   </section>`;
   wireSavePanel();
+  watchSavePrompt($("#save-panel"), "deck");   // counted once it's on screen (kit/core/save-prompt.js)
   wireSharePanel();
   wirePackShare(doc.title, cards);
   if (view.querySelector("#lib-panel")) loadCatalogue().then((catalogue) => wirePublishPanel({ view, store, cards, catalogue, toast, esc }));
@@ -1099,7 +1121,7 @@ routes.library = renderNotes;
 routes.notes = async () => (await import("../notes/kb/view.js")).renderNotesKb(view, { store, toast, site: profile.site || SITE || "Gradify", profile });
 routes.jot = (arg) => renderJot(view, arg, { toast });
 // Tools (kit/tools): the lesson search, mind map creator, flashcard creator and notes converter, loaded when opened
-routes.tools = async () => (await import("../tools/tools.js")).renderTools(view, { store, toast, site: profile.site || "Gradify", pricing: PRICING });
+routes.tools = async () => (await import("../tools/tools.js")).renderTools(view, { store, toast, site: profile.site || "Gradify", pricing: PRICING, savePrompt: mountSavePrompt });
 
 // ---------- Revision session ----------
 // Answering a card: first say how sure you are (that's evidence too: confident wrong answers point
@@ -1852,13 +1874,14 @@ async function renderProgress() {
         <div class="forecast">${forecast.map((n, k) => `<div><span>${n}</span><i style="height:${(n / fmax) * 100}%"></i><em>${k === 0 ? "Today" : fmtDate(Date.now() + k * DAY, { weekday: "short" })}</em></div>`).join("")}</div>
       </article>
     </div>
+    <section class="dt-board" id="lo-dots" data-pane="year" aria-label="Your year in Gradify"></section>
     <section class="gj lo-journey" id="lo-journey" aria-label="Level, quests and achievements"><p class="sub">Loading your level, quests and achievements…</p></section>
   </section>`;
   drawMyTree(s.acts).catch((e) => console.warn("Tree", e));
   document.getElementById("share-progress")?.addEventListener("click", () => progressCard(s, forecast).catch((e) => { console.warn("Share card", e); toast("Couldn't make the image."); }));
   // the Journey (kit/game/journey.js) lives here too, with its own styles, loaded once
   if (!document.querySelector("link[data-game-css]")) document.head.insertAdjacentHTML("beforeend", `<link rel="stylesheet" data-game-css href="${new URL("../styles/game.css", import.meta.url)}">`);
-  mountJourney(document.getElementById("lo-journey"), { embedded: true, store }).catch((e) => { console.warn("Journey", e); });
+  mountJourney(document.getElementById("lo-journey"), { embedded: true, store, dotsEl: document.getElementById("lo-dots") }).catch((e) => { console.warn("Journey", e); });
 }
 
 // "Share my progress": a 1080×1350 image of the learner's active days, Gradify Tree, top topics by mastery and reviews
@@ -2337,7 +2360,7 @@ async function start() {
   }
   // goals made on this device move into the account; retried on every signed-in visit until they're all there
   if (user) { try { const r = await cloud.moveGoals(local); if (r.moved) toast(`Moved ${r.moved} goal${r.moved === 1 ? "" : "s"} from this device into your account.`); } catch (e) { console.warn("Goals stay on this device for now", e?.message); } }
-  if (user) recordFirstTouch(cloud.db, user);
+  if (user) recordFirstTouch(cloud.db, user).then(() => recordSavePrompt(cloud.db, user));
   if (user) claimIfReferred(cloud, user).catch(() => {});   // a friend's invite link (kit/data/referrals.js)
   // the learner's record (pins, tabs, history, links, collections…) syncs with the account (kit/data/learner-state.js)
   if (user) attachAccount(cloud).catch(() => {});

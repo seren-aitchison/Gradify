@@ -749,3 +749,28 @@ main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini 
 .front-door .cards > li { background: var(--bg); }
 .subject-first { margin: 12px 0 18px; padding: 10px 14px; border-left: 3px solid var(--accent, var(--fg)); background: var(--panel); border-radius: 0 var(--radius) var(--radius) 0; font-size: 15px; }
 .subject-first a { font-weight: 600; }
+
+/* the tool on a "notes → flashcards" landing page (scripts/seo/tools.mjs handoffForm) and its worked example */
+.hd { display: grid; gap: 10px; margin: 18px 0 8px; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.hd-drop { position: relative; display: grid; gap: 4px; place-items: center; text-align: center; padding: 22px 14px; border: 2px dashed var(--line-strong, var(--line)); border-radius: var(--radius); cursor: pointer; }
+.hd-drop.over, .hd-drop:focus-within { border-color: #f055dd; }
+.hd-drop input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
+.hd-drop em { font-style: normal; font-size: 13px; color: var(--mute); }
+.hd textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius); background: transparent; color: inherit; resize: vertical; }
+.hd-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.hd-fine, .hd-status, .hd-note { margin: 0; font-size: 13.5px; color: var(--mute); }
+.hd-ex { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 12px; }
+.hd-ex > div { border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; background: var(--panel); min-width: 0; }
+.hd-ex > div:last-child { border-color: #f055dd; }
+.hd-notes { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; padding-left: 18px; }
+.hd-cards { padding-left: 20px; display: grid; gap: 10px; }
+.hd-cards p { margin: 0; }
+.hd-q { font-weight: 600; }
+.hd-src { font-size: 13px; color: var(--mute); }
+@media (max-width: 700px) { .hd-ex { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .hd { padding: 12px; margin-top: 12px; } .hd-drop { padding: 14px 10px; } .hd textarea { min-height: 0; } }
+.hd-drop-small { padding: 12px 10px; }
+.hd-tile + .hd-tile { margin-top: 10px; }
+.hd-tile ul { margin: 4px 0 0; padding-left: 18px; }
+.hd-hook { font-weight: 400; font-size: 13px; color: var(--mute); }
+@media (max-width: 560px) { .hd textarea[rows="5"] { height: 6.2em; } }

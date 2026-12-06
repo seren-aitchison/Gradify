@@ -57,7 +57,7 @@ If you'd rather use a Google Ads conversion tag directly (an `AW-…` ID and con
 - Admin › Data filters: activate the **Internal traffic** filter (`traffic_type = internal`). Testers mark their own browsers with `localStorage.setItem("gradify.internal", "1")` in the console on getgradify.com.
 - Admin › Product links: link Google Ads (personalised advertising off), as in "Google Ads set-up" above. The banner already asks for advertising consent separately.
 - Key events: mark `sign_up`, `first_learning_action`, `begin_checkout` and `purchase`.
-- Admin › Custom definitions: add event-scoped dimensions for `gradify_site`, `method`, `plan`, `billing_interval`, `mode`, `passed`, `page_type`, `kind`, `experiment`, `variant` and `exp`, and metrics for `cards` and `minutes`, to see them in reports.
+- Admin › Custom definitions: add event-scoped dimensions for `gradify_site`, `method`, `plan`, `billing_interval`, `mode`, `passed`, `page_type`, `kind`, `experiment`, `variant`, `exp`, `where` and `landing`, and metrics for `cards` and `minutes`, to see them in reports.
 
 ## Events
 
@@ -96,7 +96,9 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `referral_click` | `kit/core/attribution.js`, a page opened from someone's invite link (`?ref=`) | `page` |
 | `referral_link_share` / `referral_link_copy` | the invite link shared or copied (`#/invite`, the share panel) | `where` |
 | `referral_signup` | `kit/data/referrals.js`, a new account recorded its friend's invite (server-side, once) | |
+| `save_prompt_view` | `kit/core/save-prompt.js`, a save prompt half on screen for a second, once per prompt per page. `where` = `deck` ("Save these cards to your free account" on a study pack), `youtube` (a video's notes in Tools, from /youtube-to-flashcards/) or `convert` (the notes converter's results, from /lecture-notes-to-mind-map/). Only shown to someone signed out | `where`, `landing` (first-touch page) |
 | `sign_up` / `login` | `kit/data/store.js`, once, on return from an email link or Google | `method` |
+| `save_prompt_signup` | `kit/data/store.js`, with `sign_up`, when this browser saw a save prompt in the last 30 days | `where`, `landing`, `days` (since the prompt) |
 | `begin_checkout` | `kit/data/billing.js` | `plan`, `billing_interval`, `currency` |
 | `purchase` | `pricing.html`, once per tab after Stripe returns | `plan`, `value` (monthly price, GBP), `currency` |
 
@@ -119,6 +121,34 @@ group by 1 order by paying desc, signups desc;
 
 That's first-touch only. Assisted conversions (a hub visited later, before a purchase) show in Google Analytics: the
 `revision_*` events and `purchase` from the same user, in a path exploration. Small numbers are direction, not proof.
+
+## The 1 February gate: do save prompts turn into accounts?
+
+The search plan's conversion signal (`scripts/growth/tracking.mjs`, `conversionGate`): of the people shown a save prompt,
+at least 10% make an account. It is judged on all the locked landing pages together once they have 100 prompts between
+them, and on any single page with 100 or more.
+
+**Google Analytics** (consenting visitors; both events are counted on the same people). Explore → Free form:
+
+- rows: `landing`
+- values: event count
+- filter: event name is `save_prompt_view` or `save_prompt_signup`, with event name as columns
+
+Export it as a CSV, then pass each landing page's numbers to `conversionGate([{ page, prompts, signups }])`.
+
+**Database** (every new account, whatever the cookie choice). A new account keeps the first prompt it saw
+(`user_metadata.save_prompt`), so sign-ups after a prompt can be counted. This is sign-ups only: prompts shown are
+counted only in Google Analytics.
+
+```sql
+-- Supabase SQL editor: accounts made after a save prompt, by landing page
+select u.raw_user_meta_data->'save_prompt'->>'landing' as landing,
+       u.raw_user_meta_data->'save_prompt'->>'where' as prompt,
+       count(*) as signups
+from auth.users u
+where u.raw_user_meta_data ? 'save_prompt' and u.created_at >= '2026-12-08'
+group by 1, 2 order by signups desc;
+```
 
 ## Does each welcome question help?
 

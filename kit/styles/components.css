@@ -1585,7 +1585,7 @@ dialog.plus-prompt::backdrop { background: rgba(var(--sink-rgb), .6); -webkit-ba
 @media (prefers-reduced-motion: reduce) { #view-today .panel, .th-ring .fg { transition: none; } }
 
 /* ---------- Visual Learning Engine: checked teaching diagrams (kit/diagrams/visual.js, docs/VISUAL-LEARNING-ENGINE.md) ---------- */
-.vx { --vx-ink: light-dark(#151826, #eef1fb); --vx-soft: light-dark(#5b6275, #a9b1c7); --vx-line: light-dark(#8a92a8, #6f7894);
+.vx, .gx-pw-art { --vx-ink: light-dark(#151826, #eef1fb); --vx-soft: light-dark(#5b6275, #a9b1c7); --vx-line: light-dark(#8a92a8, #6f7894);
   --vx-grid: light-dark(#e7e9f2, #252c42); --vx-panel: light-dark(#f4f5fb, #161b2e);
   --vx-a1: light-dark(#4f46e5, #8b8cff); --vx-a2: light-dark(#db2777, #f472b6); --vx-a3: light-dark(#ea580c, #fb923c);
   --vx-a4: light-dark(#0d9488, #2dd4bf); --vx-a5: light-dark(#7c3aed, #a78bfa); --vx-e: light-dark(#db2777, #f472b6);

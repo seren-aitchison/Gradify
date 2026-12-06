@@ -6,32 +6,32 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 
 | | Pages |
 |---|---|
-| Published HTML pages | 2892 |
-| Indexable (not noindex, not blocked, not an app screen) | 1988 |
-| In the sitemap | 1988 |
-| Indexable with complete metadata (title, description, canonical, link preview, valid JSON-LD) | 1988 |
-| Indexable with structured data | 1961 |
-| Indexable and passing every error check | 1988 |
+| Published HTML pages | 2895 |
+| Indexable (not noindex, not blocked, not an app screen) | 2031 |
+| In the sitemap | 2031 |
+| Indexable with complete metadata (title, description, canonical, link preview, valid JSON-LD) | 2031 |
+| Indexable with structured data | 2004 |
+| Indexable and passing every error check | 2031 |
 | Errors | 0 |
-| Warnings | 2 |
+| Warnings | 1 |
 
 ## Pages by category
 
 | Category | Published | Indexable |
 |---|---|---|
-| key term | 1587 | 801 |
+| key term | 1586 | 840 |
 | topic | 527 | 527 |
 | study plan | 209 | 205 |
 | private / app | 102 | 0 |
 | lesson | 85 | 84 |
 | practice questions | 70 | 70 |
-| tool | 67 | 67 |
+| tool | 70 | 70 |
 | guide | 43 | 43 |
 | feature | 41 | 38 |
 | course | 34 | 33 |
 | site home | 33 | 30 |
 | 3d explorer | 21 | 21 |
-| resource | 16 | 16 |
+| resource | 17 | 17 |
 | glossary | 16 | 16 |
 | hub page | 13 | 10 |
 | checklist | 10 | 10 |
@@ -47,4 +47,4 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 
 ## Warnings (worth fixing, don't fail CI)
 
-- 2 × its content is drawn by JavaScript: no hN in the HTML a crawler reads first
+- 1 × its content is drawn by JavaScript: no hN in the HTML a crawler reads first
