@@ -383,3 +383,14 @@ test("Dot XP and the player's level", async () => {
   assert.equal(x.xp, 10 + 50 + x.parts.quests * 100 + x.parts.trophies * 250);
   assert.equal(dotXP([], [], { now: NOW }).xp, 0);
 });
+
+test("comebacks: checking in again after two or more days away, shields aside", async () => {
+  const { comebacks, trophies, dotXP } = await import("../kit/game/dots.js");
+  const m = new Map(["2026-11-01", "2026-11-02", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-20"].map((d) => [d, 1])), list = [{ tracker: TRACKERS.workout, values: m }];
+  assert.deepEqual(comebacks(list, { now: NOW }), ["2026-11-05", "2026-11-20"]);
+  assert.deepEqual(comebacks(list, { now: NOW, frozen: ["2026-11-03", "2026-11-04"] }), ["2026-11-20"], "a shielded gap isn't time away");
+  assert.deepEqual(comebacks([{ tracker: TRACKERS.workout, values: new Map([["2026-11-01", 1]]) }], { now: NOW }), [], "the very first day isn't a comeback");
+  assert.deepEqual(comebacks([{ tracker: TRACKERS.period, values: m }], { now: NOW }), [], "private trackers don't count");
+  assert.equal(trophies(list, [], { now: NOW }).find((x) => x.id === "comeback").got, true);
+  assert.equal(dotXP(list, [], { now: NOW }).parts.comebacks, 2);
+});

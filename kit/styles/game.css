@@ -599,3 +599,38 @@ body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 .dt-xpsheet p { display: grid; grid-template-columns: 20px 1fr; gap: 10px; margin: 0; padding: 12px; border-radius: 14px; font-size: 14px; color: var(--dt-mute); background: rgb(80 160 255 / 10%); }
 .dt-xpsheet p .ico { color: #5aa8ff; } .dt-xpsheet p b { color: var(--dt-ink); }
 @media (prefers-reduced-motion: reduce) { .dt-float { animation: none; opacity: 0; } .dt-player.yay { animation: none; } }
+
+/* the kinds of day, wherever a day shows: perfect (gold ring), shield (dashed), a note (a pip) */
+.dt-cal > div > button { cursor: pointer; position: relative; }
+.dt-cal > div > .pf { box-shadow: 0 0 0 2px #ffc24d, 0 0 10px rgb(255 190 70 / 45%); }
+.dt-cal > div > .sh { box-shadow: inset 0 0 0 1.5px #5aa8ff; background: repeating-linear-gradient(135deg, rgb(90 168 255 / 16%) 0 4px, transparent 4px 8px); color: #5aa8ff; }
+.dt-cal > div > .nt::after { content: ""; position: absolute; top: 4px; right: 4px; width: 5px; height: 5px; border-radius: 50%; background: var(--dt-ink); opacity: .8; }
+.dt-rail i[data-dayview] { cursor: pointer; }
+.dt-rail i.pf[style]::after { box-shadow: 0 0 0 1.5px #ffc24d, 0 0 6px rgb(255 190 70 / 60%); }
+.dt-rail i.sh::after { content: ""; position: absolute; left: 50%; top: 50%; width: clamp(5px, 72%, 12px); aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 30%; box-shadow: inset 0 0 0 1.5px #5aa8ff; }
+.dt-rail i.nt::before { content: ""; position: absolute; left: 50%; top: -1px; width: 3px; height: 3px; margin-left: -1.5px; border-radius: 50%; background: var(--dt-ink); }
+.dt-legend2 { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0; font-size: 12px; color: var(--dt-mute); }
+.dt-legend2 span { display: inline-flex; align-items: center; gap: 6px; } .dt-legend2 i { width: 10px; height: 10px; border-radius: 3px; background: var(--dt-track); }
+.dt-legend2 .pf i { box-shadow: 0 0 0 1.5px #ffc24d; } .dt-legend2 .sh i { box-shadow: inset 0 0 0 1.5px #5aa8ff; background: none; }
+.dt-legend2 .nt i { position: relative; } .dt-legend2 .nt i::after { content: ""; position: absolute; top: 1px; right: 1px; width: 3px; height: 3px; border-radius: 50%; background: var(--dt-ink); }
+/* Today's title opens the day */
+.dt-dayopen { display: inline-flex; align-items: center; gap: 6px; border: 0; padding: 0; background: none; font: inherit; color: inherit; cursor: pointer; }
+.dt-dayopen .ico { width: 16px; height: 16px; color: var(--dt-mute); }
+.dt-dayopen:hover .ico { color: var(--dt-accent); }
+/* the Day sheet */
+.dt-day { display: grid; gap: 16px; }
+.dt-dsum { display: grid; gap: 10px; font-size: 15px; color: var(--dt-mute); } .dt-dsum b { color: var(--dt-ink); font-size: 18px; } .dt-dsum em { font-style: normal; font-weight: 700; color: var(--dt-accent); }
+.dt-dbadges { display: flex; flex-wrap: wrap; gap: 6px; }
+.dt-back { display: inline-flex; align-items: center; gap: 5px; padding: 4px 11px 4px 8px; border-radius: 999px; font: 700 13px var(--sans); color: #1f8a5b; background: rgb(60 190 130 / 15%); box-shadow: inset 0 0 0 1px rgb(60 190 130 / 35%); }
+.dt-sheet[data-dark="1"] .dt-back { color: #6fe0a8; } .dt-back .ico { width: 15px; height: 15px; }
+.dt-drows li.scale { grid-template-columns: 20px minmax(0, 1fr); row-gap: 8px; }
+.dt-drows li.scale .dt-dchips { grid-column: 2; }
+.dt-dchips { display: flex; flex-wrap: wrap; gap: 6px; }
+.dt-dchips button { border: 0; border-radius: 999px; padding: 6px 12px; font: 600 13px var(--sans); cursor: pointer; color: var(--dt-ink);
+  background: color-mix(in srgb, var(--c) 20%, transparent); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--c) 50%, transparent); }
+.dt-dchips button[aria-pressed="true"] { background: var(--c); color: rgb(255 255 255); box-shadow: none; }
+.dt-day button:disabled { opacity: .5; cursor: default; }
+.dt-note2 { display: grid; gap: 6px; font: 600 14px var(--sans); color: var(--dt-ink); } .dt-note2 small { font-weight: 400; color: var(--dt-mute); margin-left: 4px; }
+.dt-note2 textarea { resize: vertical; min-height: 56px; border: 0; border-radius: 12px; padding: 10px 12px; font: 400 15px/1.4 var(--sans); color: var(--dt-ink); background: color-mix(in srgb, var(--dt-ink) 6%, transparent); box-shadow: inset 0 0 0 1px var(--dt-line); }
+.dt-note2 textarea:focus { outline: 2px solid var(--dt-accent); outline-offset: 1px; }
+.dt-daysheet { max-height: min(86vh, 760px); overflow: auto; }
