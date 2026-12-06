@@ -6,6 +6,8 @@ import { esc } from "../core/text.js";
 import { confirmDestructive, openDrawer } from "../ui/overlay.js";
 import { cardHtml, profileHtml, CLUBS, avatar, streamCss, adoptHabit, liveHtml } from "../game/stream.js";
 import { TRACKERS } from "../game/dots.js";
+// a card-shaped placeholder while the stream loads (no spinner, no layout jump)
+const skel = (n = 3) => `<div class="st-skels" aria-busy="true" aria-label="Loading">${Array.from({ length: n }, () => `<div class="st-card st-skel"><i class="a"></i><i class="l w60"></i><i class="l w40"></i><i class="b"></i></div>`).join("")}</div>`;
 
 const BLOCKED = "gradify.community.blocked";
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
@@ -28,7 +30,7 @@ export async function renderStream(C) {
     <div class="st-livebox"></div>
     <div class="st-starter"></div>
     <div class="st-club"></div>
-    <div class="st-list" aria-live="polite"><p class="sub">Loading…</p></div>
+    <div class="st-list" aria-live="polite">${skel()}</div>
     <button type="button" class="btn btn-ghost lg btn-sm st-moreb" hidden><span>Show older</span></button>
     <p class="sub st-rules">${icon("lock")}Only habits you share show here, and only to who you chose. Rate my day, Did I cry today? and Period never leave your device.</p></div>`;
   const list = C.body.querySelector(".st-list"), moreB = C.body.querySelector(".st-moreb"), club = C.body.querySelector(".st-club"), starter = C.body.querySelector(".st-starter");
@@ -77,10 +79,10 @@ export async function renderStream(C) {
       ${top.length ? `<ol class="st-board">${top.map((r, i) => `<li class="${r.me ? "me" : ""}"><span class="st-rank">${i + 1}</span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>`).join("")}</ol>`
         : `<p class="sub">${verified ? "No verified days this week yet. A post is verified when Gradify activity, like a lesson or a review, backs it up." : joined ? "No one has posted to this club this week. Post a check-in and you're top." : "Join to show on this week's board. It counts days, not hours, so everyone can be on top."}</p>`}</article>`;
   }
-  const go = (s) => { scope = s; write(SCOPE, s); rows = []; list.innerHTML = `<p class="sub">Loading…</p>`; draw(); load(); clubHead(); };
+  const go = (s) => { scope = s; write(SCOPE, s); rows = []; list.innerHTML = skel(); draw(); load(); clubHead(); };
 
   async function openProfile(uid) {
-    const d = openDrawer({ title: "Profile", body: `<p class="sub">Loading…</p>`, label: "Profile" });
+    const d = openDrawer({ title: "Profile", body: skel(1), label: "Profile" });
     const box = d.box?.querySelector(".gx-body") || d.box;
     const paint = async () => {
       const { data: pr, error } = await C.db.rpc("dot_profile", { p_user: uid });
