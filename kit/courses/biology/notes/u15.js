@@ -2389,4 +2389,91 @@ SUM: A potometer measures the rate of water uptake: distance the bubble moves ÷
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.3.2 "Plant organ system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": transpiration is the loss of water vapour through the stomata, and the tension it creates pulls water up the xylem; at night the stomata shut and transpiration stops; humidity affects the rate | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
 SRC: OpenStax, Biology 2e, section 30.4 "Leaves": stomata and guard cells control gas exchange and water loss | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-4-leaves
+
+## Investigating amylase and pH
+TIER: AI-checked
+S: This is the fifth required practical in GCSE Biology: finding out how pH affects the rate at which the enzyme amylase breaks down starch. The Enzymes lesson explains why pH matters and sets out the basic method. This lesson goes further into the practical itself: why each step is done, how to turn your timings into rates and a graph, and how to judge how good your results are.
+LV: GCSE · Foundation and Higher
+O: Explain the reason for each step of the amylase method, and identify its variables
+O: Calculate rates of reaction from timings, and plot and interpret a graph of rate against pH
+O: Evaluate the investigation, including the limits of the sampling method, and suggest improvements
+REQ: aqa-gcse-biology:4.2.2.1.RP5 @1,2,3
+PRE: Enzymes
+H: Why each step matters @1
+HOOK: Amylase is the enzyme in your saliva that starts digesting bread. How could you watch starch disappearing, when starch and sugar solutions both look like water?
+P: **Amylase** breaks down **starch** into sugars. You can't see this happening, but **iodine solution** shows whether starch is still there: it turns **blue-black** with starch and stays **orange-brown** without it. So you test small samples of the reacting mixture with iodine until no starch is left. Testing samples at regular times like this is called **continuous sampling**.
+D: bio-gcse-amylase-practical
+P: Each step of the method has a reason:
+- **Use a buffer solution** for each pH. A buffer keeps the pH of the mixture at a fixed value, so you know exactly which pH you are testing.
+- **Warm the starch, the buffer and the amylase in a water bath** before mixing them, for example at 35 °C. Temperature also affects enzymes, so it must be the same for every pH. Warming them first means the reaction starts at the right temperature.
+- **Start the timer as soon as the amylase is added**, because that is when the reaction begins.
+- **Put a fresh drop of iodine** in each dip of the spotting tile, and **rinse the glass rod** after each sample, so that no starch is carried from one test to the next.
+- **Put a drop of starch on iodine at the start** as a comparison: it shows the blue-black colour you are looking for.
+- **Use the same volumes and concentrations** of starch and amylase every time.
+D: bio-gcse-amylase-method
+P: The **independent variable** is the pH. The **dependent variable** is how long the amylase takes to break down all the starch, which you use to work out the rate. The temperature, the volumes and concentrations of the solutions, and the time between samples are **control variables**.
+D: bio-gcse-amylase-variables
+!: "The buffer speeds up the reaction." A buffer only keeps the pH steady. It is how you set the pH you want to test.
+!: "The water bath just keeps the enzyme warm so that it works." It keeps the temperature the same for every test. If the temperature changed, you couldn't tell whether a change in rate was caused by the pH or by the temperature.
+ALT: analogy | Continuous sampling is like checking a cake in the oven. You can't see inside, so every few minutes you test it with a skewer. When the skewer comes out clean, it's done, and you know roughly when it finished.
+M1@1: Why is a buffer solution added to the starch and amylase? | It keeps the pH of the mixture fixed at one value | It speeds up the breakdown of the starch to sugars | It stops the iodine from reacting with the starch | It keeps the mixture at the same temperature | A buffer keeps the pH steady at a known value, so you can test the effect of that pH. It doesn't speed up the reaction or control the temperature.
+MS2@1: Which of these are control variables in the amylase practical? | The temperature of the water bath ; The volume of amylase solution ; The time between samples | The pH of the buffer solution ; How long the amylase takes to break down the starch ; The colour of the iodine | Temperature, volume of amylase and sampling interval are kept the same. pH is the independent variable, and how long it takes is the dependent variable.
+K: A **buffer** fixes the pH; a **water bath** keeps the temperature the same; start the timer when the **amylase** is added; test a drop every **10 s** on fresh iodine; stop when the iodine stays **orange-brown**.
+H: Rates and graphs @2
+P: The reaction is finished when all the starch has gone. So the **shorter the time**, the **faster the rate**. You can turn each time into a rate:
+E: rate = 1000 ÷ time
+P: Using 1 ÷ time would also work, but it gives tiny numbers; multiplying by 1000 makes them easier to plot. The units are then "1000 ÷ seconds", so always say how the rate was calculated.
+X: In AQA's trial at 35 °C, the starch was broken down in 29 seconds at pH 5 and in 160 seconds at pH 7. Calculate the rate at each pH.
+> pH 5: rate = 1000 ÷ 29 = 34.5.
+> pH 7: rate = 1000 ÷ 160 = 6.25, or about 6.3.
+> The rate at pH 5 was more than five times the rate at pH 7 (34.5 ÷ 6.25 = 5.5).
+P: Plot the **rate** on the y-axis against the **pH** on the x-axis. The highest point on the graph shows the pH at which the amylase worked fastest, out of those you tested. This is closest to the enzyme's **optimum pH**.
+D: bio-gcse-amylase-ph-graph
+P: If the starch is still not broken down after a long time, record the time as "more than" that time, for example "more than 300 s". The rate is then less than 1000 ÷ 300 = 3.3.
+!: "A longer time means a faster reaction, because more happened." A longer time means the enzyme took longer to break down the same amount of starch, so the rate was slower.
+NUM1@2: At pH 6, a student's amylase broke down all the starch in 50 seconds. Calculate the rate as 1000 ÷ time. | 20 | 0 | 1000/s | Rate = 1000 ÷ 50 = 20.
+M2@2: In AQA's trial, pH 5 gave the fastest rate of the pH values tested (5, 6, 7 and 8). What can you conclude? | The amylase worked fastest at pH 5 of the values tested | The optimum pH of the amylase is exactly pH 5 | The amylase is denatured at all pH values above 5 | Amylase cannot work at all in an acidic solution | pH 5 gave the fastest rate of the values tested. It was also the lowest pH tested, so the true optimum could be at pH 5 or below it; you can't say it is exactly pH 5.
+K: Rate = **1000 ÷ time**: the shorter the time, the faster the rate. Plot **rate against pH**; the highest point is the pH, of those tested, closest to the **optimum**.
+H: Evaluating the investigation @3
+P: The sampling method has limits that affect your results:
+- You only test every 10 seconds, so you only know that the starch ran out **between** two samples. The real time could be up to 10 seconds earlier than the one you record. This matters most when the reaction is fast.
+- Deciding when the iodine has **stopped changing colour** is a judgement. Different people may choose different samples as the end point, especially when the colour changes gradually.
+- If the water bath **cools down** during the experiment, later tests run at a lower temperature, so they are not a fair comparison.
+- Amylase slowly **loses its activity** once it is made up as a solution, so results taken on different days may not be comparable. A fresh solution should be used for each set of tests.
+P: To improve the investigation:
+- **Sample more often**, for example every 5 seconds, to pin down the end time more precisely.
+- **Repeat** each pH several times and calculate a **mean** time.
+- **Test more pH values** around the fastest one. In AQA's trial, pH 5 was both the fastest and the lowest pH tested, so testing pH values below 5, and between 5 and 6, would show where the optimum really is.
+- Compare each sample with a **colour chart**, or the starch-and-iodine drop, to make the end point less of a guess.
+!: "pH 5 gave the fastest rate, so that is the optimum." It is only the fastest of the pH values tested. If it is also the lowest one tested, the optimum could be lower still. Test more values either side to find it.
+SA1@3: Suggest why the time recorded for the amylase to break down all the starch may be longer than the real time. | Samples are only taken every 10 seconds, so the starch may have run out at any point between the last blue-black sample and the first orange-brown one. The recorded time is the first sample with no starch, which could be up to 10 seconds after it really ran out. | Samples taken only every 10 seconds ; Starch may have run out between samples (up to 10 s earlier)
+M3@3: How could the student find the optimum pH of the amylase more precisely? | Test more pH values close to the pH with the fastest rate | Use a hotter water bath so the reaction finishes sooner | Use a stronger buffer so the colour changes more clearly | Test fewer pH values but repeat each of them more often | More pH values close to the fastest one show more precisely where the peak of the graph is. A hotter water bath would change a control variable.
+K: The end time is only known to within the **sampling interval**, and the **colour change** is a judgement. Improve with **more frequent sampling**, **repeats** and **more pH values near the fastest one**.
+EXAM2#biology-u15-30-e1@1: Explain why the starch, buffer and amylase are all put in a water bath before they are mixed. | 2 | Temperature affects the rate of enzyme reactions, so it must be kept the same for every pH. Warming the solutions first means the reaction starts at the right temperature, so any difference in rate is caused by the pH. | Temperature affects enzyme activity, so it must be the same for every test ; → So any difference in rate is caused by the pH (a fair test) | Saying the water bath makes the enzyme work ; Not linking the same temperature to the pH being the only cause |  | Explain means give the reason. One mark for temperature being a control variable, one for linking it to a fair test of pH.
+EXAM2#biology-u15-30-e2@2: Calculate the rate of reaction when amylase broke down all the starch in 46 seconds. Use rate = 1000 ÷ time and give your answer to 3 significant figures. | 2 | Rate of reaction = 1000 ÷ 46 = 21.739..., which is 21.7 to 3 significant figures. | Rate = 1000 ÷ 46 ; Rate of reaction = 21.7 | Multiplying instead of dividing ; Not giving 3 significant figures |  | Two marks: one for the working, one for the answer rounded correctly.
+EXAM2#biology-u15-30-e3@3: Suggest two ways to improve the investigation so that the optimum pH of the amylase can be found more precisely. | 2 | Test more pH values close to the pH that gave the fastest rate, including values on both sides of it. Take samples more often, for example every 5 seconds, so the end time is measured more precisely. | Test more pH values close to the fastest one (on both sides) ; Sample more often, e.g. every 5 seconds | Suggesting a different temperature ; Saying "repeat it" without saying how this helps |  | Suggest means apply what you know. The optimum is the peak of the graph, so more pH values around it and more precise times help most.
+EV: established | Amylase breaks down starch into sugars; iodine solution turns blue-black with starch and stays orange-brown without it; buffers hold a solution at a fixed pH.
+EV: established | In AQA's trial at 35 °C with fungal amylase, the starch was broken down in 29 s at pH 5, 46 s at pH 6 and 160 s at pH 7, and not within 300 s at pH 8.
+T: Amylase | An enzyme that breaks down starch into sugars
+T: Buffer solution | A solution that keeps the pH at a fixed value
+T: Continuous sampling | Testing samples of a reaction at regular time intervals
+T: Optimum pH | The pH at which an enzyme works fastest
+T: Rate of reaction | How fast a reaction happens; here worked out as 1000 ÷ time
+T: Sampling interval | The time between one sample and the next
+Q: What colour is iodine with starch, and without it? | Blue-black with starch; orange-brown without it.
+Q: Why is a buffer used? | To keep the pH fixed at a known value.
+Q: Why is a water bath used? | To keep the temperature the same for every pH tested.
+Q: Why rinse the glass rod between samples? | So no starch is carried over into the next test.
+Q: How do you turn a time into a rate? | Rate = 1000 ÷ time.
+Q: Why might the recorded time be longer than the real time? | The starch could have run out between samples.
+Q: How could you measure the end time more precisely? | Take samples more often, for example every 5 seconds.
+Q: The fastest rate was at the lowest pH tested. What should you do? | Test lower pH values too, to find the real optimum.
+SUM: Iodine turns blue-black with starch and stays orange-brown when the amylase has broken it all down.
+SUM: A buffer fixes the pH and a water bath keeps the temperature the same; start the timer when the amylase is added.
+SUM: Rate = 1000 ÷ time; plot rate against pH, and the highest point is closest to the optimum pH.
+SUM: The end time is only known to within the sampling interval, and judging the colour change is subjective.
+SUM: Improve with more frequent samples, repeats and more pH values around the fastest one.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1, required practical activity 5 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Enzymes": continuous sampling with iodine every 10 seconds at 35 °C, and trial results of 29 s at pH 5, 46 s at pH 6, 160 s at pH 7 and over 300 s at pH 8 | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperature and pH outside an optimal range affect the active site, and extreme pH can denature enzymes | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 `;

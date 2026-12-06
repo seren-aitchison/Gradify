@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -34,7 +34,8 @@ export const PUBLISHED = {
   "u15-26": "Osmosis in potato tissue",
   "u15-27": "Plant tissues and the leaf",
   "u15-28": "Transport in plants",
-  "u15-29": "Transpiration"
+  "u15-29": "Transpiration",
+  "u15-30": "Investigating amylase and pH"
  },
  "lessons": {
   "u15-01": {
@@ -424,6 +425,16 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.2.3.2.b",
     "aqa-gcse-biology:4.2.3.2.c",
     "aqa-gcse-biology:4.2.3.2.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-30": {
+   "topic": "biology/investigating-amylase-and-ph",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "f71e3d08c542bbb4",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.1.RP5"
    ],
    "publishedOn": "2026-12-06"
   }

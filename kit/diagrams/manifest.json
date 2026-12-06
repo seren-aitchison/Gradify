@@ -82868,5 +82868,143 @@
     "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
+ },
+ "bio-gcse-amylase-method": {
+  "title": "Timing amylase at one pH",
+  "caption": "Warm the starch, buffer and amylase to the same temperature in a water bath. Mix the buffer and starch, add the amylase and start the timer. Every 10 seconds, test a drop of the mixture with iodine on a spotting tile, until the iodine no longer turns blue-black.",
+  "alt": "Six boxes in order: iodine drops on a spotting tile; warm starch, buffer and amylase in a water bath; mix buffer and starch, add amylase and start the timer; every 10 seconds add a drop to iodine; stop when the iodine stays orange-brown; repeat at other pH values.",
+  "description": [
+   "Put a drop of iodine solution in each dip of a spotting tile.",
+   "Warm the starch, the pH buffer and the amylase in a water bath until all are at the same temperature.",
+   "Mix the buffer with the starch, then add the amylase and start the timer at once.",
+   "Every 10 seconds, put a drop of the mixture onto a fresh drop of iodine, rinsing the glass rod each time.",
+   "When a drop no longer turns the iodine blue-black, all the starch has been broken down: record the time.",
+   "Repeat with a buffer of a different pH, using fresh solutions."
+  ],
+  "course": "biology",
+  "lesson": "Investigating amylase and pH",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Investigating amylase and pH"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-amylase-ph-graph": {
+  "title": "Rate of amylase activity at different pH",
+  "caption": "AQA's trial at 35 °C: the starch was broken down in 29 s at pH 5, 46 s at pH 6 and 160 s at pH 7, and not within 300 s at pH 8. As rates (1000 ÷ time) these are 34.5, 21.7 and 6.3, and under 3.3 at pH 8.",
+  "alt": "A graph of rate, 1000 divided by time in seconds, against pH from 5 to 8. Points: 34.5 at pH 5, 21.7 at pH 6, 6.3 at pH 7, and below 3.3 at pH 8. A curve of best fit falls as the pH rises.",
+  "description": [
+   "pH 5: 29 s, so the rate is 1000 ÷ 29 = 34.5.",
+   "pH 6: 46 s, rate 21.7.",
+   "pH 7: 160 s, rate 6.3.",
+   "pH 8: not finished in 300 s, so the rate was below 3.3.",
+   "Of the pH values tested, the amylase worked fastest at pH 5."
+  ],
+  "course": "biology",
+  "lesson": "Investigating amylase and pH",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Investigating amylase and pH"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the fit is close to the measured rate at pH 5 (34.5)",
+    "ok": true,
+    "detail": "36/(1+exp(2.2*(x-6.25))) at 5 = 33.84; expected 31–37"
+   },
+   {
+    "name": "the fit is close to the measured rate at pH 6 (21.7)",
+    "ok": true,
+    "detail": "36/(1+exp(2.2*(x-6.25))) at 6 = 22.83; expected 19–25"
+   },
+   {
+    "name": "at pH 8 the fit is below 3.3, as the starch was not broken down in 300 s",
+    "ok": true,
+    "detail": "36/(1+exp(2.2*(x-6.25))) at 8 = 0.75; expected 0–3.3"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-amylase-variables": {
+  "title": "Variables in the amylase investigation",
+  "caption": "The independent variable is the pH; the dependent variable is the time taken for the starch to be broken down, used to work out the rate. Temperature, the volumes and concentrations of starch and amylase, and the sampling interval are kept the same.",
+  "alt": "Three boxes: independent variable (pH of the buffer); dependent variable (time until no starch is left, then rate); control variables (temperature, volumes and concentrations of starch and amylase, sampling interval).",
+  "description": [
+   "Independent variable, the one you change: the pH of the buffer.",
+   "Dependent variable, the one you measure: time until no starch is left, then the rate.",
+   "Control variables, kept the same: temperature, volume and concentration of starch and amylase, sampling interval."
+  ],
+  "course": "biology",
+  "lesson": "Investigating amylase and pH",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Investigating amylase and pH"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

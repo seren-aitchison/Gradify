@@ -218,7 +218,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 
-266 of 420 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+266 of 421 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -306,7 +306,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.2.2.1.m | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | strong | u15-15 |
 | 4.2.2.1.n | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | none | u15-15 |
 | 4.2.2.1.RP4 | The human digestive system | practical | 24 | Provisionally mapped — awaiting verification | none | u15-16 |
-| 4.2.2.1.RP5 | The human digestive system | practical | 24 | Provisionally mapped — awaiting verification | none | u15-14 |
+| 4.2.2.1.RP5 | The human digestive system | practical | 24 | Provisionally mapped — awaiting verification | none | u15-30 |
 | 4.2.2.2.a | The heart and blood vessels | skill | 25 | Provisionally mapped — awaiting verification | moderate | u15-17 |
 | 4.2.2.2.b | The heart and blood vessels | content | 25 | Provisionally mapped — awaiting verification | moderate | u15-17 |
 | 4.2.2.2.c | The heart and blood vessels | content | 25 | Provisionally mapped — awaiting verification | moderate | u15-17 |

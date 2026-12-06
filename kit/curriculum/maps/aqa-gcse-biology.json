@@ -3419,9 +3419,11 @@
    "on": "2026-12-06",
    "lessons": [
     {
-     "id": "u15-14",
+     "id": "u15-30",
      "coverage": "full",
      "objectives": [
+      1,
+      2,
       3
      ],
      "published": true
