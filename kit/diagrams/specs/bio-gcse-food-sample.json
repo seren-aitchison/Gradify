@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-food-sample",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Food tests",
+ "title": "Preparing a food sample",
+ "caption": "Grind the food with a little distilled water using a pestle and mortar, filter it through filter paper in a funnel, then put some of the clear solution into a separate test tube for each test.",
+ "alt": "Three steps from left to right: a pestle in a mortar with food and water; a funnel with filter paper above a small beaker of clear solution; and a rack of four test tubes, each holding some of the solution.",
+ "description": [
+  "Grind the food with distilled water in a pestle and mortar.",
+  "Filter it to get a clear solution.",
+  "Put a sample in a separate test tube for each test."
+ ],
+ "template": "foodSample",
+ "labels": [
+  "pestle and mortar",
+  "distilled water",
+  "filter",
+  "test tube"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeSteps",
+   "text": "grind, filter, then divide"
+  }
+ ]
+}

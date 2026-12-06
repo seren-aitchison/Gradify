@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-meristems",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cell differentiation",
+ "title": "Where plants keep making new cells",
+ "caption": "Plants have meristems at the tips of their shoots and roots. Meristem cells keep dividing and can differentiate into any type of plant cell for the whole of the plant's life, so plants keep growing.",
+ "alt": "A young plant growing out of the soil, with a pink spot at the top of the shoot and at the end of each root: the meristems.",
+ "description": [
+  "Meristem at the shoot tip.",
+  "Meristems at the root tips.",
+  "Their cells divide and differentiate throughout the plant's life."
+ ],
+ "template": "meristems",
+ "labels": [
+  "shoot tip",
+  "root tip",
+  "meristem"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "atTips",
+   "text": "meristems are at the shoot tip and the root tips"
+  }
+ ]
+}

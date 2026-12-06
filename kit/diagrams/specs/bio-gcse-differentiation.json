@@ -1,0 +1,46 @@
+{
+ "id": "bio-gcse-differentiation",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cell differentiation",
+ "title": "From a fertilised egg to specialised cells",
+ "caption": "A fertilised egg divides to make an embryo of unspecialised cells. As the embryo develops, its cells differentiate into specialised cells, such as nerve cells, muscle cells and red blood cells, each with a structure suited to its job.",
+ "alt": "On the left a large round fertilised egg; an arrow leads to a small ball of embryo cells; from there arrows lead to three specialised cells: a nerve cell with branching ends and a long fibre, a spindle-shaped muscle cell full of mitochondria, and a red blood cell.",
+ "description": [
+  "A fertilised egg: one unspecialised cell.",
+  "It divides into an embryo of unspecialised cells.",
+  "The cells differentiate into specialised cells: nerve, muscle, red blood cells."
+ ],
+ "template": "differentiate",
+ "labels": [
+  "fertilised egg",
+  "embryo",
+  "nerve cell",
+  "muscle cell",
+  "red blood cell"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fromUnspecialised",
+   "text": "the egg and embryo cells are unspecialised"
+  },
+  {
+   "type": "fact",
+   "id": "toSpecialised",
+   "text": "every cell they become is specialised"
+  }
+ ],
+ "params": {
+  "from": "fertilised egg",
+  "via": "embryo",
+  "to": [
+   "nerve cell",
+   "muscle cell",
+   "red blood cell"
+  ],
+  "fromNote": "divides",
+  "toNote": "differentiates"
+ }
+}

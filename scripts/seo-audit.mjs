@@ -65,7 +65,7 @@ function resolves(from, href, published) {
 }
 
 export async function audit() {
-  const files = execFileSync("git", ["ls-files", "-co", "--exclude-standard"], { cwd: new URL(".", root), encoding: "utf8" }).split("\n").filter(Boolean).filter((f) => existsSync(new URL(f, root)));
+  const files = execFileSync("git", ["ls-files", "-co", "--exclude-standard"], { cwd: new URL(".", root), encoding: "utf8" }).split("\n").filter(Boolean).filter((f) => existsSync(new URL(f, root))).sort(); // sorted: ls-files puts untracked (new) pages after tracked ones, so the order would change at commit
   const { publish } = classify(files), published = new Set(publish);
   const html = publish.filter((f) => f.endsWith(".html"));
   const inMap = new Set(await sitemapUrls()), disallowed = robotsDisallowed();

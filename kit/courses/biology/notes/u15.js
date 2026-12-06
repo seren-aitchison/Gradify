@@ -302,4 +302,1278 @@ SRC: OpenStax, Biology 2e, section 35.1 "Neurons and Glial Cells": long axon, br
 SRC: OpenStax, Biology 2e, section 38.4 "Muscle Contraction and Locomotion": filaments slide past each other and the cell shortens | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/38-4-muscle-contraction-and-locomotion
 SRC: OpenStax, Biology 2e, section 43.6 "Fertilization and Early Embryonic Development": acrosome enzymes digest the layer protecting the egg; egg and sperm each carry one set of chromosomes | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development
 SRC: OpenStax, Anatomy and Physiology 2e, section 27.1 "Anatomy and Physiology of the Testicular Reproductive System": mitochondria fill the mid-piece and power the flagellum; the acrosome caps the head | secondary | 2026-12-05 | https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system
+
+## Cell differentiation
+TIER: AI-checked
+S: You began as a single fertilised egg. Its cells divided again and again, and then, one by one, they changed: some became nerve cells, some muscle cells, some blood cells. This change is called differentiation. Most animal cells differentiate early in life and stay as they are, while many plant cells can still differentiate as long as the plant lives. Differentiation is what lets a living thing made of many cells share out its jobs.
+LV: GCSE · Foundation and Higher
+O: Describe what cell differentiation is, and how a cell gains new parts as it becomes specialised
+O: Compare when animal and plant cells differentiate, and say what cell division is mainly for in an adult animal
+O: Explain why cell differentiation is important for an organism made of many cells
+REQ: aqa-gcse-biology:4.1.1.4.b @1,2
+REQ: aqa-gcse-biology:4.1.1.4.c @1,2
+REQ: aqa-gcse-biology:4.1.1.4.a @3
+PRE: Cell specialisation
+H: From one cell to many kinds @1
+HOOK: Every cell in your body came from one fertilised egg, and almost all of them contain the same DNA. So how did one cell end up becoming a nerve cell a metre long while another became a red blood cell with no nucleus at all?
+P: An animal starts life as a single cell, the **fertilised egg**. It divides to make two cells, then four, then eight, and so on. At first the cells of the early embryo are all alike, and each one could still become any type of cell.
+P: As the embryo develops, its cells **differentiate**: each one changes to become a particular type of cell, with a structure suited to one job. A cell that has differentiated is a **specialised cell**, like the sperm, nerve and muscle cells you met in the last lesson.
+D: bio-gcse-differentiation
+P: As a cell differentiates, it gains the **sub-cellular structures** (the parts inside a cell) that its job needs, or more of them, and it may change shape or lose parts it doesn't need:
+- A muscle cell gains many more **mitochondria** and lots of **protein filaments**.
+- A root hair cell grows a long **root hair** out into the soil.
+- A xylem cell builds **lignin** into its walls, then dies and loses its contents, leaving a hollow tube.
+- A red blood cell fills with **haemoglobin** and loses its **nucleus**, which makes room for more haemoglobin.
+!: "Each type of cell has different DNA." Almost every cell in your body has the same DNA. Different types of cell use different parts of it: they switch on the genes they need for their job and switch off the rest.
+MORE: Why does a cell switch on some genes and not others? It depends on signals from the cells around it and on where it is in the embryo. Scientists can now reverse this in the lab and turn a specialised cell back into one that can become many types, which you will meet in the lesson on stem cells.
+M1@1: What happens to a cell when it differentiates? | It becomes one type of cell, with parts suited to its job | It divides to make two cells that are exactly the same | It loses its DNA, so it can only do one job | It joins with another cell to make a fertilised egg | Differentiation is a cell changing into one particular type, gaining the parts its job needs. Dividing into two identical cells is cell division, not differentiation. Differentiated cells keep their DNA; they use different genes.
+K: **Differentiation**: a cell changes to become a specialised type, gaining the sub-cellular structures its job needs.
+D: bio-gcse-specialising
+H: Animals and plants differ @2
+P: In **animals**, most types of cell differentiate at an early stage of development, in the embryo. Once a cell has specialised, it usually stays that type for good: a nerve cell can't turn into a muscle cell.
+P: In an adult animal, cell division carries on, but mainly to **repair** damage and **replace** cells that wear out. Your skin is a good example: cells in its lowest layer keep dividing, pushing new cells up to replace the ones you shed from the surface. Red blood cells last only up to about 120 days, so your bone marrow is making new ones all the time.
+P: **Plants** are different. Many types of plant cell keep the ability to differentiate throughout the plant's life. At the tips of its roots and shoots, a plant has regions of dividing cells called **meristems**, which keep making new cells that can differentiate into any type the plant needs: root hair cells, xylem, phloem or leaf cells. That is why plants keep growing all their lives.
+P: You can see this when a gardener takes a **cutting**: a piece of stem, put in water or soil, grows new roots. Cells that were part of a stem differentiate into root cells, something an animal's cells can't do.
+!: "Cells in an adult animal stop dividing." They keep dividing, but mostly to repair and replace: healing a cut, replacing skin and blood cells. What adult animals mostly can't do is make new types of cell from specialised ones.
+!: "A plant stops growing once it is fully grown, like an animal." Many plants keep growing for their whole lives, because their meristems keep making new cells that differentiate.
+NUM2@2: Bone marrow makes red blood cells at a rate of about 2 million cells every second. About how many million red blood cells is that every minute? | 120 | 0 | million | There are 60 seconds in a minute, so 2 million × 60 = 120 million red blood cells each minute. That huge rate is needed because each red blood cell lasts only up to about 120 days.
+MS1@2: Which of these statements are true? | Most types of animal cell differentiate early in development ; In adult animals, cell division is mainly for repair and replacement ; Many types of plant cell can differentiate throughout the plant's life | Most types of plant cell differentiate only in the seed ; Specialised animal cells can easily become other types of cell ; Adult animals have no dividing cells at all | Animal cells mostly differentiate early, and adult cell division is mostly repair and replacement. Plants keep cells that can differentiate all their lives, in their meristems. Specialised animal cells rarely change type, but adults do have dividing cells, in the skin and bone marrow.
+M2@2: A gardener cuts a piece of stem from a plant and puts it in water. A week later it has grown roots. What does this show? | Plant cells can still differentiate after the plant is grown | Roots grow only from cells that were already root cells | Plant cells can't divide once they have specialised | Water makes stem cells change into animal cells | New root cells formed from cells that were part of a stem, so cells in the adult plant could still differentiate into a new type. The other options contradict what happened: roots grew where there were none.
+K: Most animal cells differentiate **early**; adult animals divide cells mainly for **repair and replacement**. Many plant cells can differentiate **all their lives**, in meristems at root and shoot tips.
+P: In a plant, the meristem at each shoot tip and each root tip keeps making new cells that can become any type of plant cell, so the plant keeps growing all its life.
+D: bio-gcse-meristems
+H: Why differentiation matters @3
+HOOK: A bacterium is one cell that does everything it needs to stay alive. Why can't a human be made of millions of identical cells, all doing everything?
+P: A single-celled organism, such as a bacterium, has to carry out every life process in one cell. That works for something tiny, but a large organism has many jobs that need very different kinds of cell. A cell built to carry impulses a long way can't also be built to contract, or to carry oxygen.
+P: Differentiation solves this. Because cells differentiate, a multicellular organism can have many **specialised cells**, each very good at one job. Groups of similar specialised cells make up **tissues**; several tissues working together make an **organ**; and organs work together in **organ systems**, which keep the whole organism alive. You will build up this chain in the next topic.
+P: For plants, keeping the ability to differentiate matters too. A plant can't move away from danger, so if an animal eats its leaves or a storm breaks a stem, its meristems can grow new parts. Gardeners use the same ability to grow many new plants quickly from cuttings.
+X: Explain why cell differentiation is important for a human.
+> A human is multicellular and must do many different jobs: carry oxygen, carry impulses, move, fight disease.
+> Differentiation lets cells become specialised, so each type of cell is adapted to do one job well, such as a nerve cell carrying impulses.
+> Specialised cells form tissues and organs, so the body can carry out all its life processes at once.
+M3@3: Why is cell differentiation important for a multicellular organism? | Its cells can become specialised to carry out different jobs | Its cells can all be the same, so they can do every job | It lets every cell divide much faster than before | It stops the organism's cells from ever dividing again | Differentiation produces specialised cells that each do one job well, which a large organism needs. It doesn't make cells identical, speed up division or stop division altogether.
+SA2@3: Explain why being able to differentiate throughout its life is useful to a plant. | A plant can't move away from animals that eat it or from damage. Its meristems keep making new cells, and these can differentiate into any type of cell, so the plant can keep growing and replace damaged or eaten parts, such as leaves or stems. | Plants can't move away (from damage or being eaten) ; Meristems keep making new cells (throughout life) ; New cells differentiate to replace damaged or lost parts
+K: Differentiation lets a multicellular organism have **specialised cells** that share out its jobs; they build up into tissues, organs and organ systems.
+EXAM2#biology-u15-04-e1@3: Explain the importance of cell differentiation in a multicellular organism. | 3 | A multicellular organism has many different jobs to carry out. Differentiation lets its cells become specialised, so each type of cell has the parts it needs to do one job well. These specialised cells form tissues and organs, so the organism can carry out all its life processes. | Organism has many different jobs (to do) ; → Cells become specialised to do one job (well) ; → Specialised cells form tissues and organs | Saying differentiation is cells dividing ; Saying differentiation gives cells different DNA ; Saying "cells become specialised" without saying why that helps the organism |  | The command word is explain, so give reasons: why does a big organism need specialised cells? The middle mark needs the idea that each type of cell is suited to one job, and the last links this to tissues and organs.
+EXAM3#biology-u15-04-e2@2: Compare cell differentiation in animals with cell differentiation in plants. | 4 | In both animals and plants, cells differentiate to become specialised cells as the organism develops. In animals, most cells differentiate early in development, and in an adult animal cell division is mainly for repair and replacement. In plants, many cells can differentiate throughout the plant's life, in the meristems. | Both: cells differentiate to become specialised ; Animal cells mostly differentiate early (in the embryo) ; Adult animals divide cells mainly for repair and replacement ; Many plant cells can differentiate throughout life (in meristems) | Describing only animals or only plants ; Saying plant cells never become specialised ; Saying adult animal cells never divide |  | Compare needs both sides, with at least one similarity. The best answers set the two side by side: "in animals … whereas in plants …". The point most often missed is the similarity: in both, differentiation makes specialised cells.
+EXAM3#biology-u15-04-e3@2: Explain why a piece of stem cut from a plant can grow into a whole new plant, but a piece cut from an adult animal cannot. | 3 | Many plant cells keep the ability to differentiate throughout the plant's life, so cells in the stem can differentiate into the new types the plant needs, such as root cells. Most animal cells differentiate early and then can't become a different type of cell, so the piece can't make the new types of cell it would need. | Many plant cells can differentiate throughout life ; → Stem cells (of the cutting) can form new types, such as roots ; Most animal cells can't become other types once specialised | Saying animal cells can't divide at all ; Saying the stem already contains root cells ; Explaining only the plant |  | The question asks about both organisms, so a full answer explains the plant and the animal. Link the plant's ability to the new roots, and contrast it with specialised animal cells, which mostly can't become other types.
+EV: established | Most types of animal cell differentiate early in development, while plants keep meristems whose cells divide and differentiate throughout life; in adult animals, cell division mainly repairs and replaces tissues.
+EV: established | Differentiated cells contain the same DNA but express different genes, which gives each type of cell its structure and function.
+T: Differentiation | The process by which a cell changes to become a specialised type of cell
+T: Specialised cell | A cell whose structure suits one particular job
+T: Sub-cellular structure | A part inside a cell, such as a nucleus, a mitochondrion or a chloroplast
+T: Meristem | A region at the tip of a plant's root or shoot where cells keep dividing, making new cells that can differentiate
+T: Multicellular | Made of many cells
+T: Cutting | A piece cut from a plant, such as a stem, that can grow into a new plant
+Q: What is cell differentiation? | The process by which a cell changes to become a specialised type of cell, gaining the parts it needs for its job.
+Q: When do most animal cells differentiate? | Early in development, in the embryo.
+Q: What is cell division mainly for in an adult animal? | Repairing damage and replacing cells that wear out, such as skin and red blood cells.
+Q: How is differentiation in plants different from in animals? | Many plant cells keep the ability to differentiate throughout the plant's life; most animal cells lose it after an early stage.
+Q: Where do new plant cells that can differentiate come from? | The meristems, at the tips of the roots and shoots.
+Q: Give one change as a muscle cell differentiates. | It gains many more mitochondria (or lots of protein filaments).
+Q: Do different types of cell in your body have different DNA? | No: almost all have the same DNA, but each type uses different genes.
+Q: Why is differentiation important for a multicellular organism? | It produces specialised cells that each do one job well, and these form tissues and organs, so the organism can carry out all its jobs.
+SUM: As an organism develops, its cells differentiate: they change to become specialised types of cell.
+SUM: A differentiating cell gains the sub-cellular structures its job needs, such as extra mitochondria in a muscle cell.
+SUM: Most types of animal cell differentiate early in development and then stay the same type.
+SUM: In adult animals, cell division is mainly for repairing damage and replacing worn-out cells.
+SUM: Many types of plant cell keep the ability to differentiate all their lives, in meristems at root and shoot tips.
+SUM: Differentiation matters because it gives a multicellular organism specialised cells to share out its jobs.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.4 "Cell differentiation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Anatomy and Physiology 2e, section 3.6 "Cellular Differentiation": unspecialised cells becoming specialised; the same DNA in every cell, read differently; development from a fertilised egg | secondary | 2026-12-05 | https://openstax.org/books/anatomy-and-physiology-2e/pages/3-6-cellular-differentiation
+SRC: OpenStax, Biology 2e, sections 30.1 "The Plant Body" and 30.2 "Stems": meristems at root and shoot tips make cells that differentiate; stems and roots grow throughout life | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/30-1-the-plant-body
+SRC: OpenStax, Biology 2e, section 32.3 "Asexual Reproduction": plants propagated from stem cuttings | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction
+SRC: OpenStax, Anatomy and Physiology 2e, sections 18.3 "Erythrocytes" (red blood cells live up to 120 days; more than 2 million made per second) and 5.1 "Layers of the Skin" (basal cells divide; surface cells shed and replaced) | secondary | 2026-12-05 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes
+
+## Microscopy
+TIER: AI-checked
+S: Almost everything you know about cells was discovered through microscopes. Light microscopes revealed cells in the 1600s; electron microscopes, much later, revealed the small structures inside them. This lesson compares the two kinds of microscope, explains why electron microscopes show so much more, and shows you how to calculate magnification, real size and image size.
+LV: GCSE · Foundation and Higher
+O: Describe how microscopes have developed over time, and explain how electron microscopes have increased our understanding of the parts inside cells
+O: Compare light and electron microscopes in terms of magnification and resolving power
+O: Calculate magnification, real size or image size, giving answers in standard form where needed
+REQ: aqa-gcse-biology:4.1.1.5.a @1
+REQ: aqa-gcse-biology:4.1.1.5.b @1,2
+REQ: aqa-gcse-biology:4.1.1.5.c @3
+PRE: Eukaryotes and prokaryotes
+H: How microscopes developed @1
+HOOK: In 1665, a scientist looked at a thin slice of cork through a lens and saw rows of tiny empty boxes. He called them "cells". What do you think he could not see, that a modern microscope shows?
+P: Cells are far too small to see with the naked eye, so the history of cell biology is the history of the **microscope**. Each improvement let scientists see more:
+- **1665:** Robert Hooke looked at cork through a lens and named the box-like units he saw **cells**.
+- **1670s:** Antony van Leeuwenhoek, a skilled lens-maker, saw bacteria and other single-celled organisms for the first time.
+- **Later:** better lenses, better-built microscopes and **stains** (dyes that colour parts of a cell) let scientists see some parts inside cells, such as the nucleus.
+- **Much later:** the **electron microscope** was invented. It uses a beam of electrons instead of light, and shows cells in far finer detail.
+P: In a school light microscope, light from a **lamp** shines up through a thin specimen on a **slide**, which sits on the **stage**. The **objective lens** magnifies the specimen and the **eyepiece lens** magnifies it again; turning the **focusing knob** makes the image sharp.
+D: bio-gcse-light-microscope
+P: Light microscopes showed that living things are made of cells, but they could not show most of what is inside a cell. **Electron microscopes** changed that. They let biologists see many more **sub-cellular structures** and the detail inside them: ribosomes, which are far too small for a light microscope; the folded inner membrane of a mitochondrion; and the membranes inside a chloroplast. Seeing these structures helped biologists work out what each one does.
+M1@1: How did electron microscopes increase our understanding of cells? | They revealed many small parts of cells in fine detail | They let us watch living cells moving and dividing | They showed for the first time that cells exist | They let us see the colours of the parts of cells | Electron microscopes revealed small structures such as ribosomes, and the detail inside mitochondria and chloroplasts. Cells were first seen with light microscopes in the 1600s, and an electron microscope cannot show living cells or true colours.
+K: Microscopes improved over time; **electron microscopes** revealed many more **sub-cellular structures**, and helped biologists work out what they do.
+H: Light and electron microscopes @2
+P: Two things decide how much a microscope can show:
+- **Magnification**: how many times bigger the image is than the real object.
+- **Resolving power** (resolution): how close together two points can be and still be seen as two separate points. The higher the resolving power, the sharper and more detailed the image.
+P: Magnifying alone is not enough. If you blow up a blurry photo it gets bigger but no clearer. A microscope can only show detail its resolving power can separate, so resolving power sets how much detail you can see.
+- **Light microscope:** a school one usually magnifies up to about ×400 (about ×1000 with a special oil lens). It can't separate points closer than about 200 nm. It can show living cells, in colour, and it is cheap and easy to use.
+- **Electron microscope:** a much higher magnification, ×100000 or more, and a much higher resolving power: it can separate points far less than 1 nm apart. But the specimen must be in a vacuum and is killed when it is prepared, so living cells can't be viewed, and the microscope is large and expensive.
+P: An electron microscope wins on both counts: it magnifies far more **and** resolves far finer detail, so it shows the inside of a cell far more clearly.
+!: "An electron microscope is better just because it magnifies more." Its key advantage is its much higher resolving power. Without that, extra magnification would only make a blurry image bigger.
+!: "You can watch living cells with an electron microscope." The specimen is in a vacuum and is killed when it is prepared. To watch living cells, scientists use a light microscope.
+IX: cell-scale
+M2@2: What does the resolving power of a microscope tell you? | How close two points can be and still be seen as separate | How many times larger the image is than the object | How bright the light or beam passing through it is | How large an object can be and still fit on a slide | Resolving power is the ability to distinguish two points that are close together. How many times bigger the image is, is magnification.
+MS1@2: Which of these are advantages of an electron microscope over a light microscope? | Much higher magnification ; Much higher resolving power ; Shows sub-cellular structures in finer detail | Can be used to view living cells ; Is cheaper and smaller ; Shows the natural colours of cells | Electron microscopes magnify far more and resolve far finer detail, so they show small structures clearly. Light microscopes are the ones that show living cells, in colour, and are cheaper and smaller.
+K: Compared with a light microscope, an electron microscope magnifies far more and has a far higher **resolving power**, so it shows far more detail; a light microscope can show living cells.
+P: Under a light microscope a cell shows its nucleus, cytoplasm and cell membrane. An electron microscope also shows the inner structure of mitochondria, and tiny ribosomes.
+D: bio-gcse-light-electron
+H: Calculating magnification @3
+P: Magnification is the size of the image divided by the real size of the object:
+E: magnification = image size ÷ real size
+D: bio-gcse-magnification
+P: You can rearrange it to find the real size or the image size. A formula triangle can help: cover the quantity you want.
+E: real size = image size ÷ magnification
+E: image size = magnification × real size
+P: Two rules matter. First, **the two sizes must be in the same unit** before you divide: convert using 1 mm = 1000 µm and 1 µm = 1000 nm. Second, **magnification has no unit**: it is just a number of times, written like ×500.
+X: In a drawing, a cell is 30 mm across. The real cell is 60 µm across. Calculate the magnification.
+> Put both sizes in the same unit: 30 mm = 30 × 1000 = 30000 µm.
+> magnification = image size ÷ real size = 30000 µm ÷ 60 µm = 500.
+> The magnification is ×500 (no unit).
+X: In an electron micrograph at ×20000, a mitochondrion is 30 mm long. Calculate its real length in metres, in standard form.
+> real size = image size ÷ magnification = 30 mm ÷ 20000 = 0.0015 mm.
+> Convert to metres: 0.0015 mm ÷ 1000 = 0.0000015 m.
+> In standard form: 1.5 × 10^{-6} m (which is 1.5 µm).
+X: A cell is 25 µm across. A student views it at ×400. How big will its image be, in millimetres?
+> image size = magnification × real size = 400 × 25 µm = 10000 µm.
+> Convert to millimetres: 10000 µm ÷ 1000 = 10 mm.
+!: "Magnification is measured in millimetres." Magnification has no unit, because it is one length divided by another. It is written as a number of times, such as ×400.
+!: "Divide the image in mm by the real size in µm straight away." The units must match first. 30 mm ÷ 60 µm is not 0.5; convert 30 mm to 30000 µm, giving 500.
+NUM2@3: A cheek cell is 50 µm across. In a photo, its image is 20 mm across. What is the magnification? | 400 | 0 | times | Convert the image to µm: 20 mm × 1000 = 20000 µm. Then magnification = 20000 µm ÷ 50 µm = 400, so ×400.
+NUM3@3: In an electron micrograph at ×50000, a ribosome's image is 1.25 mm across. What is the real width of the ribosome, in nm? | 25 | 0 | nm | Real size = 1.25 mm ÷ 50000 = 0.000025 mm. Convert: 0.000025 mm × 1000 = 0.025 µm, and 0.025 µm × 1000 = 25 nm.
+M3@3: A chloroplast's real length is 0.005 mm. Which is this length in metres, in standard form? | 5 × 10^{-6} m | 5 × 10^{-3} m | 5 × 10^{-5} m | 5 × 10^{-4} m | 0.005 mm ÷ 1000 = 0.000005 m. Count the places the decimal point moves to reach 5: six, so it is 5 × 10^{-6} m (5 µm).
+SA2@2: Explain why an electron microscope shows ribosomes but a light microscope does not. | Ribosomes are very small, smaller than the smallest detail a light microscope can resolve (about 200 nm), so with light they cannot be seen as separate structures, however much the image is magnified. An electron microscope has a far higher resolving power, so it can separate structures that small and show them clearly. | Ribosomes are very small (smaller than about 200 nm) ; Light microscope resolving power is too low to separate them ; Electron microscope has much higher resolving power
+K: magnification = image size ÷ real size. Put both sizes in the **same unit** first; magnification has **no unit**; give tiny real sizes in **standard form**.
+EXAM2#biology-u15-05-e1@3: Calculate the magnification of a student's drawing of a cell. The drawing is 40 mm wide and the real cell is 0.08 mm wide. | 2 | magnification = image size ÷ real size = 40 mm ÷ 0.08 mm = 500. The magnification is ×500, with no unit. | Uses magnification = image size ÷ real size (40 ÷ 0.08) ; Magnification is ×500 (no unit) | Dividing the real size by the image size (0.002) ; Giving a unit such as mm with the answer |  | A calculate question gives one mark for using the right method and one for the answer. Both sizes are already in mm, so no conversion is needed here; check the units match before you divide.
+EXAM3#biology-u15-05-e2@2: Compare a light microscope with an electron microscope. | 4 | Both magnify images of cells. Compared with a light microscope, an electron microscope gives a far greater magnification and a far higher resolving power, so it shows sub-cellular structures such as ribosomes in finer detail. A light microscope can be used to view living cells, whereas an electron microscope cannot, because the specimen is in a vacuum and is killed. | Both magnify images (of cells) ; Electron microscope gives greater magnification ; Electron microscope has higher resolving power (shows finer detail) ; Light microscope can view living cells, electron cannot | Saying only that the electron microscope is "better" ; Mixing up magnification and resolving power ; Describing only one microscope |  | Compare needs similarities and differences, side by side. The two differences examiners look for first are magnification and resolving power; the living-cells point and a similarity earn the rest.
+EXAM3#biology-u15-05-e3@1: Explain how the development of the electron microscope increased biologists' understanding of cells. | 3 | Compared with a light microscope, the electron microscope magnifies far more and has a far higher resolving power. This meant cells could be seen in far more detail. So biologists could see sub-cellular structures, such as ribosomes, that were too small to see before, and work out what they do. | Magnifies more and has higher resolving power ; → So cells can be seen in far more detail ; → So more sub-cellular structures were seen (and understood) | Saying only that it magnifies more ; Saying that it showed cells for the first time ; Not linking the detail to understanding |  | Explain questions reward a chain of linked reasons. Start with the difference in the microscope, link it to finer detail, then link that to seeing and understanding sub-cellular structures. A list of facts with no links scores less.
+EV: established | Light microscopes used in schools magnify up to about ×400 (about ×1000 with oil immersion) and resolve to about 200 nm; electron microscopes magnify about ×100000 or more and resolve far finer detail, but cannot view living specimens.
+EV: established | Hooke named cells in 1665 and van Leeuwenhoek observed bacteria in the 1670s; later improvements in lenses and staining revealed structures inside cells.
+T: Magnification | How many times bigger an image is than the real object; image size ÷ real size, with no unit
+T: Resolving power | How close together two points can be and still be seen as separate; the higher it is, the finer the detail
+T: Light microscope | A microscope that uses light and glass lenses; it can show living cells, in colour
+T: Electron microscope | A microscope that uses a beam of electrons; much higher magnification and resolving power, but no living cells
+T: Micrograph | A photograph taken through a microscope
+T: Stain | A dye used to colour parts of a cell so they show up under a microscope
+Q: What is the formula for magnification? | magnification = image size ÷ real size
+Q: What is resolving power? | How close two points can be and still be seen as separate; it decides how much detail a microscope shows.
+Q: Give two advantages of an electron microscope over a light microscope. | Much higher magnification and much higher resolving power, so finer detail of sub-cellular structures.
+Q: Give one advantage of a light microscope over an electron microscope. | It can show living cells (also: it is cheaper, smaller and shows colour).
+Q: Does magnification have a unit? | No: it is a number of times, written like ×400.
+Q: What must you do before dividing image size by real size? | Put both sizes in the same unit (1 mm = 1000 µm).
+Q: An image is 10 mm long at ×400. What is the real size in µm? | 10 mm = 10000 µm; 10000 ÷ 400 = 25 µm.
+Q: Who named cells, and when? | Robert Hooke, in 1665, from looking at cork.
+SUM: Cells were first seen with light microscopes in the 1600s; better lenses and stains later showed some parts inside them.
+SUM: Electron microscopes magnify far more than light microscopes and resolve far finer detail, so they show far more of a cell.
+SUM: Electron microscopes revealed many more sub-cellular structures, such as ribosomes, and helped biologists work out what they do.
+SUM: Light microscopes can show living cells; electron microscopes can't, because specimens are killed and kept in a vacuum.
+SUM: magnification = image size ÷ real size, with both sizes in the same unit and no unit on the answer.
+SUM: Rearrange the formula to find real size or image size, and give very small sizes in standard form.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.5 "Microscopy" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells": Hooke (1665) and van Leeuwenhoek (1670s); lenses and staining; light microscopes about ×400 (×1000 with oil), resolution about 200 nm; electron microscopes about ×100000, resolution 50 pm; specimens killed, vacuum, no living cells; bulkier and more expensive | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
+
+## Culturing microorganisms
+TIER: AI-checked
+S: Bacteria multiply astonishingly fast: in good conditions, one cell can become millions overnight. To study them, for example to test how well an antibiotic or a disinfectant works, scientists grow pure cultures, with no other microorganisms mixed in. This lesson covers how bacteria multiply, how to grow them safely without contamination and why each step matters, and the calculations that go with them.
+LV: GCSE · Foundation and Higher (biology only)
+O: Describe how bacteria multiply, and calculate how many bacteria there will be after a given time
+O: Describe how to grow bacteria, and how aseptic technique keeps a culture free of contamination, explaining why each step is done
+O: Calculate the area of a colony or of a clear zone around it, and use it to compare antibiotics or disinfectants
+REQ: aqa-gcse-biology:4.1.1.6.a @1
+REQ: aqa-gcse-biology:4.1.1.6.g @1
+REQ: aqa-gcse-biology:4.1.1.6.h @1
+REQ: aqa-gcse-biology:4.1.1.6.b @2
+REQ: aqa-gcse-biology:4.1.1.6.c @2,3
+REQ: aqa-gcse-biology:4.1.1.6.d @2
+REQ: aqa-gcse-biology:4.1.1.6.e @2
+REQ: aqa-gcse-biology:4.1.1.6.f @3
+PRE: Eukaryotes and prokaryotes
+H: How bacteria multiply @1
+HOOK: A single bacterium lands on some food left out in a warm kitchen. If it splits in two every 20 minutes, how many bacteria will there be after 8 hours: about a hundred, a thousand, or more than a million?
+P: Bacteria reproduce by **binary fission**: a simple kind of cell division in which one bacterial cell copies its DNA and then splits into two identical cells. Each of those can split again, so the number of bacteria **doubles** each time they divide.
+P: How fast they divide depends on their conditions. With plenty of **nutrients** and a **suitable temperature**, some bacteria can divide as often as about once every **20 minutes**. In poor conditions, with little food or the wrong temperature, they divide much more slowly.
+P: To find how many bacteria there will be after a certain time, first work out how many times they divide, then double the starting number that many times:
+E: number of divisions = time ÷ mean division time
+E: bacteria at the end = bacteria at the start × 2^{number of divisions}
+X: A single bacterium divides once every 20 minutes. How many bacteria will there be after 2 hours?
+> Number of divisions: 2 hours = 120 minutes, and 120 ÷ 20 = 6.
+> Bacteria at the end = 1 × 2^{6} = 64.
+> There will be 64 bacteria.
+X: A single bacterium divides every 20 minutes. How many bacteria will there be after 8 hours? Give your answer in standard form.
+> Number of divisions: 8 hours = 480 minutes, and 480 ÷ 20 = 24.
+> Bacteria at the end = 1 × 2^{24} = 16777216.
+> In standard form, to 2 significant figures: 1.7 × 10^{7} bacteria. That is the answer to the hook: far more than a million.
+!: "The number of bacteria goes up by the same amount each time." It doubles each time, so it rises faster and faster: 1, 2, 4, 8, 16, 32 … After 24 divisions, one cell has become over 16 million.
+!: "The number of divisions is the time in hours." Put the time and the division time in the same unit first: 2 hours is 120 minutes, which at 20 minutes each is 6 divisions, not 2.
+NUM2@1: A population of 500 bacteria divides every 25 minutes. How many bacteria will there be after 100 minutes? | 8000 | 0 | bacteria | Number of divisions = 100 ÷ 25 = 4. Bacteria at the end = 500 × 2^{4} = 8000.
+M1@1: How do bacteria reproduce? | By binary fission: one cell splits into two identical cells | By joining with another bacterium to make a new cell | By making spores that each grow into a single new cell | By growing until the cell is large, then dying and releasing DNA | Bacteria multiply by binary fission, a simple cell division in which one cell splits into two identical cells. They don't need a partner, so each division doubles the number.
+K: Bacteria multiply by **binary fission**, doubling in number each division, as often as every 20 minutes with enough nutrients and warmth. End number = start number × 2^{number of divisions}.
+D: bio-gcse-binary-fission
+H: Growing bacteria safely @2
+P: Bacteria can be grown in two ways:
+- In a **nutrient broth**: a liquid that contains everything the bacteria need to grow. The broth goes cloudy as they multiply.
+- On an **agar gel plate**: a Petri dish holding a layer of agar jelly that contains nutrients. Bacteria spread on its surface multiply into **colonies**: spots you can see, each made of millions of bacteria.
+P: For an investigation, such as testing how well a disinfectant or an antibiotic kills bacteria, the culture must be **uncontaminated**: it must contain only the bacteria being studied. Other microorganisms would grow too and spoil the results, and some might be harmful. Preventing contamination is called **aseptic technique**:
+D: bio-gcse-aseptic-technique
+- **Sterilise the Petri dishes and culture media before use**, for example by heating them in an autoclave. This kills any microorganisms already on them, so only the bacteria you add will grow.
+- **Sterilise the inoculating loop** (the wire loop used to transfer the bacteria) by passing it through a Bunsen burner flame until it glows red hot. This kills microorganisms on it. Let it cool before use, so it doesn't kill the bacteria you are transferring.
+- **Lift the lid of the dish only a little** while spreading the bacteria, and work near a flame, so that microorganisms from the air can't fall in.
+- **Secure the lid with a few strips of adhesive tape**, not all the way round. The tape stops the lid coming off, so nothing gets in or out. Leaving gaps lets oxygen in, which stops harmful bacteria that grow without oxygen from growing.
+- **Store the dish upside down**, so that drops of condensation don't fall from the lid onto the agar and spread the bacteria around.
+- **Incubate at 25 °C** in a school laboratory. Bacteria that cause disease in humans grow best at about 37 °C, our body temperature, so a lower temperature makes it much less likely that harmful ones will grow.
+!: "Cultures should be kept at 37 °C because bacteria grow fastest at body temperature." That is exactly why schools don't use it: 37 °C suits the bacteria that cause human disease. 25 °C lets harmless bacteria grow while making dangerous ones much less likely.
+!: "The lid should be taped all the way round to seal it." A sealed dish would have no oxygen inside, which favours bacteria that grow without oxygen, some of which are harmful. A few strips of tape hold the lid on but let air in.
+MS1@2: Which steps help prevent a culture becoming contaminated? | Sterilise the Petri dish and agar before use ; Pass the inoculating loop through a flame until red hot ; Lift the lid of the Petri dish only a little | Incubate the dish at 37 °C ; Seal the lid with tape all the way round ; Open the lid fully so the bacteria can be spread evenly | Sterilising the dish, the agar and the loop kills microbes already present, and lifting the lid only a little keeps out microbes in the air. Incubating at 37 °C risks growing human pathogens; sealing the lid fully keeps oxygen out; opening the lid fully lets microbes in.
+M2@2: Why are Petri dishes stored upside down while the bacteria grow? | So condensation doesn't drip onto the agar | So the agar doesn't slide off the dish | So more light reaches the bacteria | So the bacteria can't get enough oxygen | Water condenses on the lid; if the dish were the right way up, drops could fall onto the agar and spread the bacteria. Storing it upside down keeps the agar surface dry.
+M3@2: Why are cultures in school laboratories incubated at 25 °C rather than 37 °C? | Harmful bacteria are less likely to grow at 25 °C | Bacteria can't grow at temperatures above 30 °C | The agar would melt at 37 °C in the incubator | All bacteria grow best at 25 °C in the lab | Bacteria that cause disease in humans grow best near body temperature, 37 °C. At 25 °C they are much less likely to grow, so the cultures are safer. Agar stays solid at 37 °C, and many bacteria grow well at that temperature.
+SA2@2: Explain why the inoculating loop is passed through a flame before it is used, and why it is then allowed to cool. | Passing the loop through a flame until it is red hot kills any microorganisms on it, so no unwanted microorganisms are transferred to the agar and the culture is not contaminated. It is then allowed to cool, because a hot loop would kill the bacteria being transferred. | Flame kills microorganisms on the loop ; So the culture is not contaminated (only the wanted bacteria) ; Cooling so the hot loop doesn't kill the bacteria being transferred
+K: Grow bacteria in **nutrient broth** or on **agar plates**. **Aseptic technique**: sterilise dishes, media and the loop; lift the lid only a little; tape the lid at a few points; store upside down; incubate at **25 °C**.
+H: Measuring clear zones @3
+P: To compare antibiotics or disinfectants, a plate is spread evenly with bacteria, and small paper discs soaked in each substance are placed on it. After incubation, the bacteria cover the plate except for a **clear zone** around any disc whose substance stopped them growing. The bigger the clear zone, the more effective the substance usually is.
+D: bio-gcse-clear-zones
+P: Clear zones and colonies are roughly circular, so their area is found with the formula for a circle's area, in which r is the **radius**: half the diameter.
+E: area = πr^{2}
+X: The clear zone around an antibiotic disc is 12 mm across. Calculate its area.
+> The radius is half the diameter: r = 12 ÷ 2 = 6 mm.
+> area = πr^{2} = π × 6^{2} = π × 36.
+> area = 113.1 mm^{2}, or about 113 mm^{2}.
+X: Two disinfectants are tested. Disinfectant A gives a clear zone with a radius of 5 mm, and disinfectant B one with a radius of 8 mm. Compare their areas.
+> Area of A = π × 5^{2} = π × 25 = 78.5 mm^{2}.
+> Area of B = π × 8^{2} = π × 64 = 201.1 mm^{2}.
+> B's clear zone is about 2.6 times larger (201.1 ÷ 78.5), so disinfectant B was more effective against these bacteria.
+!: "Put the diameter straight into πr²." The formula uses the radius, which is half the diameter. Using the diameter makes the area four times too big.
+NUM2@3: The clear zone around an antiseptic disc has a diameter of 18 mm. Calculate its area in mm², to the nearest whole number. | 254 | 1 | mm² | Radius = 18 ÷ 2 = 9 mm. Area = π × 9². Taking π as 3.1416: area = 3.1416 × 81 = 254.47 mm², which rounds to 254 mm².
+M4@3: Why must the bacteria used to test antibiotics come from an uncontaminated culture? | Other microbes would also grow and spoil the results | Contaminated cultures grow too slowly to be measured | Antibiotics only work on bacteria from pure cultures | The clear zones would always be the same size | If other microorganisms were present, they could grow in the clear zone or be killed by the antibiotic as well, so you couldn't tell how the antibiotic affects the bacteria being tested. Some contaminants could also be harmful.
+K: Clear zone area = **πr²**, using the **radius** (half the diameter). A bigger clear zone usually means a more effective antibiotic or disinfectant.
+EXAM3#biology-u15-06-e1@2: Describe how to prepare an uncontaminated culture of bacteria on an agar plate, using aseptic technique. | 4 | Sterilise the Petri dish and agar before use. Pass the inoculating loop through a flame until red hot, let it cool, then use it to transfer the bacteria. Lift the lid of the dish only a little while spreading the bacteria. Secure the lid with a few strips of tape, and store the dish upside down at 25 °C. | Sterilise the Petri dish and agar (before use) ; Pass the inoculating loop through a flame (red hot), then let it cool ; Lift the lid only a little (to spread the bacteria) ; Tape the lid at a few points and store upside down at 25 °C | Saying the lid should be sealed all the way round ; Saying the plate should be incubated at 37 °C ; Listing steps in an order that wouldn't work, such as flaming the loop after using it |  | A describe question wants the steps in a sensible order. One mark each for sterilising, flaming the loop, keeping the lid nearly closed and taping and storing the dish properly. The two classic errors are 37 °C and sealing the lid all round.
+EXAM3#biology-u15-06-e2@2: Explain why cultures of bacteria in school laboratories are incubated at 25 °C. | 2 | Bacteria that cause disease in humans (pathogens) grow best at around 37 °C, body temperature. At 25 °C they are much less likely to grow, so the culture is safer to handle. | Human pathogens grow best at about 37 °C (body temperature) ; → So at 25 °C harmful bacteria are less likely to grow | Saying bacteria can't grow at 37 °C ; Saying 25 °C is the temperature at which bacteria grow fastest ; Saying only "for safety" with no reason |  | Two marks for a linked explanation: the fact that pathogens grow best near body temperature, then the link to why a lower temperature is safer. "It is safer" alone earns nothing; say why.
+EXAM2#biology-u15-06-e3@1: Calculate how many bacteria there will be after 3 hours in a culture that starts with 1000 bacteria, if the mean division time is 30 minutes. Give your answer in standard form. | 3 | Number of divisions = 180 minutes ÷ 30 minutes = 6 divisions. Number of bacteria = 1000 × 2^6 = 1000 × 64 = 64000. In standard form, this is 6.4 × 10^4 bacteria. | Number of divisions = 180 ÷ 30 = 6 divisions ; Number of bacteria = 1000 × 2^6 = 64000 ; Standard form: 6.4 × 10^4 bacteria | Using 3 divisions, from 3 hours, without converting to minutes ; Multiplying by 6 instead of doubling 6 times ; Writing 64 × 10^3, which isn't standard form |  | Calculate questions reward each stage of the working. Convert the hours to minutes before dividing, double six times (2^6), and give standard form as one digit before the decimal point.
+EV: established | Bacteria reproduce by binary fission; in optimal laboratory conditions some, such as E. coli, can double in about 20 minutes, so numbers grow as the starting number × 2^n after n divisions.
+EV: established | Aseptic technique (sterilising media and equipment, flaming loops, minimising exposure to air) keeps cultures uncontaminated; clear zones around discs show inhibition, and larger zones usually mean a more effective agent.
+EV: established | In school microbiology, plates are stored upside down so condensation does not drip onto the agar, and lids are held with a few strips of tape rather than sealed, so the dish does not become anaerobic.
+T: Binary fission | The simple cell division by which bacteria reproduce: one cell splits into two identical cells
+T: Mean division time | The average time between one division of a bacterium and the next
+T: Nutrient broth | A liquid containing the nutrients bacteria need, used to grow them
+T: Agar | A jelly containing nutrients, set in a Petri dish, on which bacteria grow as colonies
+T: Colony | A visible spot on agar made of millions of bacteria that have multiplied there
+T: Aseptic technique | Ways of working that stop unwanted microorganisms contaminating a culture
+T: Inoculating loop | A wire loop used to transfer microorganisms onto agar or into broth
+T: Clear zone | An area around a disc of antibiotic or disinfectant where bacteria have not grown
+Q: How do bacteria reproduce? | By binary fission: one cell splits into two identical cells.
+Q: How often can bacteria divide in good conditions? | As often as about once every 20 minutes, with enough nutrients and a suitable temperature.
+Q: How do you calculate the number of bacteria after a given time? | Divide the time by the mean division time to get the number of divisions; then multiply the starting number by 2 to the power of that number.
+Q: Why are Petri dishes and agar sterilised before use? | To kill any microorganisms already on them, so only the bacteria you add will grow.
+Q: Why is the inoculating loop flamed? | To kill microorganisms on it, so it doesn't contaminate the culture. (It is then cooled so it doesn't kill the bacteria being transferred.)
+Q: Why is the lid taped at a few points, but not sealed? | To stop it coming off and microbes getting in, while letting oxygen in so harmful bacteria that grow without oxygen don't grow.
+Q: Why are cultures incubated at 25 °C in school? | Human pathogens grow best at about 37 °C, so at 25 °C harmful bacteria are much less likely to grow.
+Q: A clear zone has a diameter of 10 mm. What is its area? | r = 5 mm; area = π × 5² = 78.5 mm².
+SUM: Bacteria multiply by binary fission, doubling in number each time, as often as every 20 minutes in good conditions.
+SUM: Number of bacteria = starting number × 2^{number of divisions}, where the number of divisions is the time divided by the mean division time.
+SUM: Bacteria are grown in nutrient broth or as colonies on agar plates; investigations need uncontaminated cultures.
+SUM: Aseptic technique: sterilise dishes, media and loops; lift the lid only a little; tape the lid at a few points; store upside down.
+SUM: School cultures are incubated at 25 °C, because human pathogens grow best near 37 °C.
+SUM: The area of a colony or clear zone is πr², using the radius; a bigger clear zone usually means a more effective substance.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.6 "Culturing microorganisms (biology only)" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Microbiology, section 9.1 "How Microbes Grow": binary fission; E. coli can double in as little as 20 minutes in optimal laboratory conditions; number of cells after n generations | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow
+SRC: OpenStax, Microbiology, section 9.4 "Temperature and Microbial Growth": human pathogens are mesophiles, growing best near body temperature | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/9-4-temperature-and-microbial-growth
+SRC: OpenStax, Microbiology, sections 13.1 "Controlling Microbial Growth" (sterilisation; incineration of inoculating loops) and 13.4 "Testing the Effectiveness of Antiseptics and Disinfectants" (clear zones of inhibition around discs; larger zones usually mean more effective) | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-4-testing-the-effectiveness-of-antiseptics-and-disinfectants
+
+## Chromosomes
+TIER: AI-checked
+S: Almost every cell in your body carries a full copy of the instructions for building you. Those instructions are written in DNA, packed into chromosomes inside the nucleus, and divided into thousands of genes. This lesson shows how DNA, genes and chromosomes fit together, and why the chromosomes in your body cells come in matching pairs.
+LV: GCSE · Foundation and Higher
+O: Describe how DNA, genes and chromosomes are related, and where they are found in a cell
+O: Explain what it means that chromosomes come in pairs in body cells, and compare body cells with sex cells
+REQ: aqa-gcse-biology:4.1.2.1.a @1
+REQ: aqa-gcse-biology:4.1.2.1.b @2
+PRE: Animal and plant cells
+H: DNA, genes and chromosomes @1
+HOOK: The DNA in just one of your cells, stretched out end to end, would be far longer than the cell itself, yet it all fits inside a nucleus far too small to see without a microscope. How do you think it fits?
+P: The **nucleus** of a cell holds its genetic material. That material is **DNA**, a very long molecule that carries the instructions for making the cell and keeping it working.
+P: The DNA isn't one loose tangle. It is divided into separate lengths, and each length is wound up tightly to make a **chromosome**. So a chromosome is one long DNA molecule, coiled and packed so that it fits inside the nucleus.
+P: Along each chromosome are many **genes**. A gene is a small section of the DNA in a chromosome, and each gene holds the instructions for one particular job, such as making one protein. A single chromosome holds a large number of genes.
+D: bio-gcse-cell-to-gene
+ALT: analogy | Think of the nucleus as a library. Each chromosome is one book in it, the DNA is the text of the book, and a gene is one recipe written in that text. The library holds many books, and each book holds many recipes.
+!: "Genes, chromosomes and DNA are three different substances." They are all the same DNA, seen at different scales: a chromosome is a long DNA molecule, and a gene is one section of that molecule.
+!: "A chromosome is smaller than a gene." It is the other way round. A gene is a short part of a chromosome, and one chromosome carries a large number of genes.
+M1@1: Where are chromosomes found in a plant or animal cell? | In the nucleus | In the cytoplasm, outside the nucleus | In the cell membrane | In the ribosomes | In plant and animal cells, the chromosomes are kept inside the nucleus. (Bacteria are different: they have no nucleus, and their DNA lies in the cytoplasm.)
+SEQ1@1: Put these in order of size, from the largest to the smallest. | Cell ; Nucleus ; Chromosome ; Gene | A cell contains a nucleus; the nucleus contains chromosomes; each chromosome is a long DNA molecule carrying many genes, and a gene is a short section of it.
+K: The nucleus holds **chromosomes**. Each chromosome is one long molecule of **DNA**, with a large number of **genes** along it, each a short section of that DNA.
+H: Chromosomes come in pairs @2
+P: In body cells, such as skin, muscle or liver cells, the chromosomes normally come in **pairs**. The two chromosomes of a pair are the same length and carry the same genes in the same places. One chromosome of each pair came from your mother and the other from your father.
+P: So in each pair there is a chromosome from the mother and a chromosome from the father, with the same genes in the same places.
+D: bio-gcse-chromosome-pair
+P: A human body cell has **46 chromosomes**, which is **23 pairs**. Other species have different numbers, but in their body cells too the chromosomes are normally in pairs.
+P: **Sex cells** (gametes), the egg and sperm cells, are different: they contain only **one chromosome from each pair**, so a human egg or sperm cell has 23 chromosomes. When an egg and a sperm join at fertilisation, the new cell has pairs again: 23 + 23 = 46.
+D: bio-gcse-chromosome-pairs
+!: "A human body cell has 23 chromosomes." It has 23 pairs, which is 46 chromosomes. It is the sex cells that have 23.
+!: "The two chromosomes in a pair are identical copies." They carry the same genes in the same places, but one came from each parent, so the versions of the genes on them can differ.
+MORE: You will meet sex cells again later in the course, when you learn how they are made by a different kind of cell division, called meiosis, which halves the number of chromosomes.
+M2@2: How many chromosomes are there in a human skin cell? | 46, in 23 pairs | 23, in 23 pairs | 23, with no pairs | 92, in 46 pairs | A skin cell is a body cell, so its chromosomes are in pairs: 23 pairs, which is 46 chromosomes. Only the sex cells have 23, one from each pair.
+NUM2@2: A dog's body cells have 39 pairs of chromosomes. How many chromosomes are there in a dog's sperm cell? | 39 | 0 | chromosomes | A sperm cell carries one chromosome from each pair. A body cell has 39 × 2 = 78 chromosomes, so a sperm cell has 78 ÷ 2 = 39.
+M3@2: A body cell of a pea plant has 14 chromosomes. Which statement is correct? | It has 7 pairs, and a pea sex cell has 7 chromosomes | It has 14 pairs, and a pea sex cell has 14 chromosomes | It has 7 pairs, and a pea sex cell has 14 chromosomes | It has 14 pairs, and a pea sex cell has 7 chromosomes | Body cells have chromosomes in pairs, so 14 chromosomes make 7 pairs. A sex cell has one chromosome from each pair, so it has 7.
+SA3@2: Explain why a fertilised human egg cell has 46 chromosomes. | An egg cell and a sperm cell each contain 23 chromosomes, one from each pair. At fertilisation they join, so the new cell has 23 + 23 = 46 chromosomes, which is 23 pairs, the normal number for a human body cell. | Egg and sperm each have 23 chromosomes (one from each pair) ; They join at fertilisation, so 23 + 23 = 46 ; This gives 23 pairs, the normal number for a body cell
+K: In body cells, chromosomes are normally in **pairs**, one of each pair from each parent: **46** chromosomes in **23 pairs** in humans. Sex cells have one chromosome from each pair, **23** in humans.
+EXAM2#biology-u15-07-e1@1: Describe the relationship between DNA, genes and chromosomes. | 3 | A chromosome is made of one long molecule of DNA, coiled up. A gene is a short section of that DNA. There are many genes on each chromosome. | A chromosome is (a long molecule of) DNA ; A gene is a section of DNA (on a chromosome) ; Each chromosome carries many genes | Saying a chromosome is part of a gene ; Describing genes and DNA as different substances ; Saying chromosomes are found in the cytoplasm of a plant or animal cell |  | Three separate points earn three marks. Say what each structure is made of, and which one is part of which; "they are all in the nucleus" alone earns nothing.
+EXAM2#biology-u15-07-e2@2: State how many pairs of chromosomes there are in a cat's body cell, which contains 38 chromosomes, and how many chromosomes there are in a cat's egg cell. Explain your answer. | 3 | 38 ÷ 2 = 19 pairs. An egg cell has one chromosome from each pair, so it has 19 chromosomes. | 19 pairs ; 19 chromosomes in an egg cell ; Because a sex cell has one chromosome from each pair (half the number in a body cell) | Saying an egg cell has 38 chromosomes ; Saying an egg cell has 19 pairs ; Giving 76 by doubling instead of halving |  | Two numbers and a reason. The usual slip is to say the egg cell has 19 pairs: sex cells have single chromosomes, not pairs.
+EV: established | Human body cells have 46 chromosomes in matched (homologous) pairs, one set from each parent; human gametes have 23.
+EV: established | In eukaryotes the genome is made of several linear DNA molecules (chromosomes); genes are segments of DNA at particular places on a chromosome.
+T: Chromosome | A long molecule of DNA, tightly coiled, found in the nucleus; each carries many genes
+T: DNA | The molecule that carries the genetic instructions of a cell
+T: Gene | A short section of DNA on a chromosome, holding the instructions for one job, such as making one protein
+T: Body cell | Any cell of the body except a sex cell; its chromosomes are in pairs
+T: Sex cell (gamete) | An egg or sperm cell, which has one chromosome from each pair
+Q: What is a chromosome made of? | One long molecule of DNA, tightly coiled.
+Q: What is a gene? | A short section of DNA on a chromosome.
+Q: Where are chromosomes found in an animal cell? | In the nucleus.
+Q: How are the chromosomes arranged in body cells? | In pairs, one chromosome of each pair from each parent.
+Q: How many chromosomes are in a human body cell? | 46, which is 23 pairs.
+Q: How many chromosomes are in a human egg or sperm cell? | 23: one from each pair.
+SUM: The nucleus contains chromosomes, each one long DNA molecule.
+SUM: A gene is a short section of DNA; there are many genes on each chromosome.
+SUM: In body cells, chromosomes are normally in pairs, one of each pair from each parent: 23 pairs (46 chromosomes) in humans.
+SUM: Sex cells have one chromosome from each pair: 23 in humans.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.2.1 "Chromosomes", and section 4.6.1.4 (a gene is a small section of DNA that codes for a specific protein) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 10.1 "Cell Division": human body cells have 46 chromosomes and gametes 23; homologous pairs, one set from each parent; genes are segments of DNA on a chromosome | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/10-1-cell-division
+
+## Mitosis and the cell cycle
+TIER: AI-checked
+S: You started life as a single cell. Today you are made of an enormous number of them, and almost all were made by one cell dividing into two. This lesson follows the cell cycle, the series of stages a cell goes through to divide, explains why the two new cells are identical, and shows how to spot where mitosis is happening.
+LV: GCSE · Foundation and Higher
+O: Describe the three stages of the cell cycle, including mitosis
+O: Explain how the cell cycle makes two genetically identical cells
+O: Recognise situations where mitosis is taking place, and explain why it matters for growth and development
+REQ: aqa-gcse-biology:4.1.2.2.a @1
+REQ: aqa-gcse-biology:4.1.2.2.c @1
+REQ: aqa-gcse-biology:4.1.2.2.d @1
+REQ: aqa-gcse-biology:4.1.2.2.e @1
+REQ: aqa-gcse-biology:4.1.2.2.f @1
+REQ: aqa-gcse-biology:4.1.2.2.b @2
+REQ: aqa-gcse-biology:4.1.2.2.g @3
+REQ: aqa-gcse-biology:4.1.2.2.h @3
+PRE: Chromosomes
+H: The three stages of the cell cycle @1
+HOOK: A cell that is going to divide into two has a problem: each new cell needs a complete set of chromosomes. What must the cell do before it splits, so that neither new cell ends up short?
+P: Body cells divide in a repeating series of stages called the **cell cycle**. For GCSE, it has three stages:
+- **Stage 1: growth and copying the DNA.** The cell grows bigger and makes more **ribosomes**, more **mitochondria** and more of its other sub-cellular structures, so there will be enough for two cells. Then its DNA **replicates**: every chromosome is copied, so each one now has two identical copies, joined together.
+- **Stage 2: mitosis.** The copies of each chromosome are separated, and one complete set moves to each end of the cell. Then the **nucleus splits in two**, so there are two nuclei, each with a full set of chromosomes.
+- **Stage 3: the cell divides.** Finally the **cytoplasm** and the **cell membrane** divide, making **two identical cells**.
+D: bio-gcse-cell-cycle
+P: Each new cell can then grow and go through the cycle again. Most of a cell's time is spent in stage 1: if you look at a growing tissue under a microscope, most of the cells are not dividing at that moment. Mitosis itself has several phases, but at GCSE you only need these three overall stages.
+!: "Mitosis is the whole cell cycle." Mitosis is only stage 2, when the chromosomes are separated and the nucleus divides. The growing and copying come before it, and the splitting of the cytoplasm comes after it.
+!: "The DNA is copied during mitosis." It is copied in stage 1, before mitosis starts. Mitosis separates copies that are already there.
+P: Because most cells are in stage 1 at any moment, the share of cells you see in mitosis tells you how long mitosis lasts. If 1 cell in 20 is in mitosis, mitosis takes about 1/20 of the whole cycle:
+E: time for a stage = (cells in that stage ÷ total cells counted) × time for the whole cycle
+X: In a root tip, 400 cells are counted and 20 of them are in mitosis. The whole cell cycle takes 24 hours. Estimate how long mitosis lasts.
+> Fraction of cells in mitosis = 20 ÷ 400 = 0.05.
+> Time for mitosis = 0.05 × 24 hours = 1.2 hours.
+> 1.2 hours × 60 = 72 minutes. Mitosis lasts about 72 minutes.
+M1@1: In which stage of the cell cycle is the DNA copied? | Stage 1, while the cell grows, before mitosis | Stage 2, during mitosis | Stage 3, while the cytoplasm divides | After the cell has divided into two | The DNA replicates in stage 1, along with the growth of the cell and its sub-cellular structures. Mitosis (stage 2) separates the copies that are already there.
+SEQ2@1: Put these events of the cell cycle in order. | The cell grows and makes more ribosomes and mitochondria ; The DNA replicates, making two copies of each chromosome ; One set of chromosomes moves to each end of the cell ; The nucleus divides ; The cytoplasm and cell membrane divide | Growth and DNA copying come first (stage 1); then mitosis separates the chromosomes and divides the nucleus (stage 2); last, the cytoplasm and membrane divide to give two cells (stage 3).
+NUM3@1: In a sample of growing tissue, 36 of 600 cells are in mitosis. The cell cycle lasts 20 hours. Estimate how long mitosis lasts, in minutes. | 72 | 0 | minutes | Fraction in mitosis = 36 ÷ 600 = 0.06. Time = 0.06 × 20 = 1.2 hours, and 1.2 × 60 = 72 minutes.
+K: The cell cycle: **1** the cell grows, makes more ribosomes and mitochondria, and copies its DNA; **2** mitosis: one set of chromosomes goes to each end and the nucleus divides; **3** the cytoplasm and membrane divide into two cells.
+H: Two identical cells @2
+P: The cell cycle works by **doubling, then halving**. In stage 1 the amount of genetic material doubles: each chromosome is copied exactly. In stage 2 the two copies of every chromosome are pulled apart, one copy going to each end of the cell. So each new nucleus gets one copy of every chromosome.
+P: That means the two new cells have exactly the same chromosomes as each other, and as the cell they came from: they are **genetically identical**. A human body cell with 46 chromosomes makes two cells with 46 chromosomes each.
+P: Step by step: the copied chromosomes are pulled to each end of the cell, two new nuclei form, and then the cell splits into two identical cells.
+D: bio-gcse-doubling-dividing
+ALT: analogy | Imagine photocopying every page of a 46-page booklet, then dealing the pages into two piles so each pile gets one copy of every page. You end up with two complete, identical booklets: that is what the cell cycle does with chromosomes.
+!: "Each new cell gets half the chromosomes." Each gets a full set, because the chromosomes were copied before they were shared out. A human body cell with 46 chromosomes makes two cells with 46 each.
+M2@2: A cell with 46 chromosomes divides by mitosis. How many chromosomes does each new cell have? | 46 | 23 | 92 | 46 in one cell and 0 in the other | The DNA is copied before the cell divides, so each of the two new cells receives a full set: 46 chromosomes, the same as the original cell.
+SA2@2: Explain why the two cells produced by the cell cycle are genetically identical. | Before the cell divides, its DNA replicates, so each chromosome has two identical copies. During mitosis the two copies of each chromosome are separated, one going to each end of the cell, so each new nucleus gets one copy of every chromosome. The two cells therefore contain exactly the same genetic information. | The DNA replicates (each chromosome is copied) before division ; The copies are separated, one copy of each chromosome to each end / each new nucleus ; So each new cell gets the same, full set of chromosomes (same genetic information)
+K: The genetic material is **doubled** (stage 1), then **divided** equally (stage 2), so the two new cells are **genetically identical** to each other and to the parent cell.
+H: Where mitosis happens @3
+P: Mitosis is how a multicellular organism makes new body cells. It is essential for:
+P: Under the microscope you can tell a cell in mitosis by its visible chromosomes; a cell not dividing shows just a round nucleus.
+D: bio-gcse-root-tip-cells
+- **Growth and development**: a fertilised egg divides by mitosis again and again to form an embryo, then a baby, and a young animal or plant keeps adding cells as it grows.
+- **Repair and replacement**: when you cut your skin, cells around the wound divide by mitosis to replace the damaged ones, and worn-out cells, such as those on the surface of your skin, are replaced in the same way.
+- **Asexual reproduction**: some organisms make offspring from one parent, with no sex cells. Only mitosis is involved, so the offspring are identical to the parent.
+P: In plants, mitosis happens mostly in regions at the **tips of the shoots and roots**, where the plant grows. That is why a root tip is the usual place to look for cells in mitosis under a microscope.
+P: To decide whether mitosis is occurring in a given context, ask: are **new body cells** being made, each **identical** to the cell it came from? If so, it is mitosis. Making sex cells (egg and sperm) is the exception: they need half the number of chromosomes, so they are made by a different kind of division, meiosis.
+!: "Mitosis makes sperm and egg cells." Sex cells are made by meiosis, which halves the number of chromosomes. Mitosis makes cells with the full number, identical to the parent cell.
+MS2@3: In which of these situations is mitosis taking place? | A cut on your knee healing ; A seedling's root growing longer ; A fertilised egg developing into an embryo | Sperm cells being made in the testes ; Egg cells being made in the ovaries ; A bacterium splitting in two by binary fission | Healing, root growth and an embryo developing all need new body cells identical to the parent cell, made by mitosis. Sex cells are made by meiosis, and bacteria divide by binary fission: they have no nucleus, so they don't do mitosis.
+M3@3: Why is mitosis important to a multicellular organism? | It makes new identical cells for growth and repair | It makes sex cells for reproduction | It makes cells with half the number of chromosomes | It makes cells that are all different from each other | Growth and repair need new cells with the same genetic information as the rest of the body, which is exactly what mitosis produces. Sex cells, with half the chromosomes, are made by meiosis.
+K: Mitosis makes new body cells for **growth and development**, **repair** and **asexual reproduction**. In plants it happens mainly at the **tips of roots and shoots**. Sex cells are not made by mitosis.
+EXAM3#biology-u15-08-e1@1: Describe what happens to a cell during the cell cycle. | 4 | First the cell grows and makes more ribosomes and mitochondria. The DNA replicates, making two copies of each chromosome. In mitosis, a complete set of chromosomes moves to each end of the cell, then the nucleus splits in two. Finally, the cytoplasm and cell membrane divide, forming two identical cells. | The cell grows and makes more sub-cellular structures (ribosomes / mitochondria) ; The DNA replicates / chromosomes are copied ; (Mitosis:) a set of chromosomes goes to each end, then the nucleus splits ; The cytoplasm and cell membrane divide, forming two identical cells | Saying the DNA is copied during mitosis ; Saying the new cells have half the number of chromosomes ; Naming the phases of mitosis instead of describing what happens |  | Four marks, one for each event, in order. Phase names such as prophase earn nothing at GCSE; describe what happens to the cell, the DNA, the nucleus and the cytoplasm.
+EXAM2#biology-u15-08-e2@2: Explain why, when a human skin cell divides by mitosis, each of the two new cells has 46 chromosomes. | 3 | Before the cell divides, its DNA is copied, so it has two copies of each of its 46 chromosomes. In mitosis the two copies of each chromosome are separated, one to each end of the cell, so each new nucleus gets one copy of each. Each new cell has a full set of 46 chromosomes, identical to the parent cell. | DNA / each chromosome is copied before division ; The copies are separated, one to each new nucleus / each end of the cell ; So each new cell has a full set: 46, identical to the parent cell | Saying each new cell has 23 chromosomes ; Saying the chromosomes are shared out with no copying first ; Saying the cell gains chromosomes from food |  | Explain questions want the chain of reasons: copied, then separated, then a full set in each. A statement that the cells are identical with no reason earns at most one mark.
+EXAM3#biology-u15-08-e3@3: Calculate how long mitosis lasts, in minutes, in an onion root tip where a student found 15 of 250 cells in mitosis and the cell cycle takes 18 hours. Suggest why the student counted cells from the root tip. | 4 | Fraction of cells in mitosis = 15 ÷ 250 = 0.06. Time for mitosis = 0.06 × 18 hours = 1.08 hours. 1.08 × 60 = 64.8 minutes, about 65 minutes. The root tip is where the root grows, so many of its cells are dividing by mitosis. | Fraction in mitosis = 15 ÷ 250 = 0.06 ; 0.06 × 18 = 1.08 hours ; 1.08 × 60 = 64.8 minutes (about 65 minutes) ; The root tip is a growing region, where cells divide by mitosis | Dividing 250 by 15 instead of 15 by 250 ; Leaving the answer in hours when minutes were asked for ; Saying the root tip was chosen because it has the most chloroplasts |  | Three marks for the calculation, shown step by step, and one for the reason. Converting to minutes is a separate step that is easy to forget: read the unit the question asks for.
+EV: established | The cell cycle consists of interphase, in which the cell grows and its DNA is replicated, and the mitotic phase, in which the replicated chromosomes are separated and the nucleus divides, usually followed by cytokinesis, giving two genetically identical daughter cells.
+EV: established | In a growing tissue most cells are in interphase at any moment, so the fraction of cells seen in mitosis estimates the fraction of the cycle that mitosis takes.
+EV: established | Mitosis provides cells for growth, development and the replacement of damaged or worn-out cells, and is the only division in asexual reproduction; gametes are made by meiosis.
+T: Cell cycle | The series of stages a cell goes through to grow and divide into two identical cells
+T: Mitosis | The stage of the cell cycle in which a set of chromosomes moves to each end of the cell, then the nucleus splits in two
+T: DNA replication | Copying the DNA, so that each chromosome has two identical copies
+T: Genetically identical | Having exactly the same genetic information
+T: Sub-cellular structures | The parts inside a cell, such as ribosomes and mitochondria
+Q: What are the three stages of the cell cycle? | 1: the cell grows and copies its DNA; 2: mitosis, when the chromosomes separate and the nucleus divides; 3: the cytoplasm and cell membrane divide.
+Q: What does a cell make more of before it divides? | More ribosomes and mitochondria (sub-cellular structures), and a copy of its DNA.
+Q: What happens in mitosis? | A full set of chromosomes moves to each end of the cell, then the nucleus splits into two.
+Q: Why are the cells made by the cell cycle identical? | The DNA is copied first, then one copy of each chromosome goes to each new cell.
+Q: What is mitosis used for? | Growth and development, repair and replacement of cells, and asexual reproduction.
+Q: Where does mitosis mainly happen in a plant? | At the tips of the roots and shoots.
+Q: How do you estimate how long mitosis lasts from cell counts? | (Cells in mitosis ÷ total cells counted) × time for the whole cycle.
+SUM: The cell cycle has three stages: growth and DNA replication; mitosis; division of the cytoplasm and membrane.
+SUM: Before dividing, a cell grows, makes more ribosomes and mitochondria, and copies each chromosome.
+SUM: In mitosis a full set of chromosomes moves to each end of the cell, then the nucleus splits in two.
+SUM: The genetic material doubles, then is shared out equally, so the two new cells are genetically identical.
+SUM: Mitosis provides cells for growth, development, repair and asexual reproduction; sex cells are made by meiosis.
+SUM: Time for a stage = (cells in that stage ÷ cells counted) × time for the whole cycle.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.2.2 "Mitosis and the cell cycle", and sections 4.6.1.1 and 4.6.1.2 (only mitosis is involved in asexual reproduction; gametes are formed by meiosis) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 10.2 "The Cell Cycle": interphase (growth and DNA replication), the mitotic phase and cytokinesis give two genetically identical daughter cells; most cells seen are in interphase | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle
+SRC: OpenStax, Biology 2e, section 30.1 "The Plant Body": meristems at the tips of roots and shoots are regions of continuous cell division and growth | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-1-the-plant-body
+SRC: National Institutes of Health, "Stem Cell Basics": adult stem cells generate replacements for cells lost through wear and tear, injury or disease | secondary | 2026-12-06 | https://stemcells.nih.gov/info/basics/stc-basics
+
+## Stem cells
+TIER: AI-checked
+S: Most of your cells are specialised: a nerve cell can't turn into a muscle cell. Stem cells are different, because they haven't specialised yet, and they can make new cells of other kinds. This lesson covers where stem cells are found in embryos, adults and plants, how they might treat diseases, the risks and objections, and how plant stem cells are used to clone plants.
+LV: GCSE · Foundation and Higher
+O: Describe what a stem cell is, and what stem cells do in embryos, in adult animals and in plant meristems
+O: Describe how stem cells could be used in medicine, including therapeutic cloning, and evaluate the benefits, risks and objections
+O: Explain how meristems are used to clone plants, and why this is useful
+REQ: aqa-gcse-biology:4.1.2.3.a @1
+REQ: aqa-gcse-biology:4.1.2.3.b @1
+REQ: aqa-gcse-biology:4.1.2.3.c @1,2
+REQ: aqa-gcse-biology:4.1.2.3.d @1,2
+REQ: aqa-gcse-biology:4.1.2.3.e @1,3
+REQ: aqa-gcse-biology:4.1.2.3.f @2
+REQ: aqa-gcse-biology:4.1.2.3.g @2
+REQ: aqa-gcse-biology:4.1.2.3.h @2
+REQ: aqa-gcse-biology:4.1.2.3.i @3
+PRE: Cell differentiation
+H: What stem cells are and where they are found @1
+HOOK: A gardener can snip a small piece off a plant and grow a whole new plant from it. You can't grow a new arm from a cut-off finger. What do plants keep that adult humans mostly don't?
+P: A **stem cell** is an **undifferentiated** cell: it hasn't specialised for one job yet. It can divide to make more cells like itself, and some of the new cells can **differentiate** into other, specialised kinds of cell.
+P: Stem cells are found in three places you need to know, and each has a different range of cells it can make:
+- **In embryos.** Stem cells from a very early human embryo can differentiate into **most kinds of human cell**: nerve, muscle, blood cells and many more. Their job is to make all the different cells the growing body needs.
+- **In adult animals.** Adult stem cells, such as those in **bone marrow**, can only form a narrower range of cells. Bone marrow stem cells form many types of cell, including the **blood cells**: the red blood cells and white blood cells. Their job is to **replace** cells that are worn out, damaged or lost.
+- **In plant meristems.** A **meristem** is a region of dividing cells at the tips of a plant's roots and shoots. Meristem cells can become **any kind of plant cell**, and they keep this ability **for as long as the plant lives**.
+D: bio-gcse-stem-cells
+!: "Adult stem cells can turn into any kind of cell." Adult stem cells form a narrower range of cells. Bone marrow stem cells, for example, form many types of cell, including blood cells, but they can't make every kind of body cell, as embryonic stem cells can.
+!: "Plants only have stem cells when they are young." Meristems keep dividing and differentiating throughout the plant's life. That is why a plant can keep growing new shoots, roots and leaves.
+M1@1: What is a stem cell? | An unspecialised cell that can divide and form other kinds of cell | A specialised cell found only in the stems of flowering plants | A cell that has lost its nucleus, so it can no longer divide | Any cell taken from the tip of a plant's root or shoot | A stem cell hasn't specialised yet. It can make more cells like itself, and some of its daughter cells can differentiate into specialised cells. The name has nothing to do with plant stems.
+MATCH1@1: Match each source of stem cells to what its stem cells can form. | Early human embryo = Most kinds of human cell ; Adult bone marrow = Many types of cell, including blood cells ; Plant meristem = Any kind of plant cell, for the whole life of the plant | Embryonic stem cells can form the widest range of human cells; adult bone marrow stem cells form a narrower range, including blood cells; meristem cells can form any kind of plant cell for as long as the plant lives.
+K: A **stem cell** is undifferentiated and can give rise to more cells, some of which differentiate. **Embryonic** stem cells form most kinds of human cell; **adult bone marrow** stem cells form many types, including blood cells; **meristem** cells form any plant cell, all life long.
+H: Stem cells in medicine @2
+P: Because stem cells can become other kinds of cell, doctors hope to use them to replace cells that are damaged or missing. Stem cells are already used in some treatments, and others are still being researched:
+- **Bone marrow transplants** are used today to treat some cancers and blood conditions, such as **leukaemia**: healthy stem cells from a donor's bone marrow replace the patient's unhealthy blood cells.
+- **Diabetes:** stem cells might one day be made into the cells that produce insulin, for people whose own cells no longer do.
+- **Paralysis:** stem cells might one day be made into new nerve cells, to repair damage that causes paralysis.
+P: One problem is **rejection**: if the stem cells come from another person, the patient's immune system may attack them. **Therapeutic cloning** could avoid this. An embryo is made whose genes **match the patient's**. Stem cells are then taken from that embryo, and because they are genetically identical to the patient's own cells, the patient's body won't reject them.
+P: In outline: the nucleus of one of the patient's body cells is put into an egg cell whose own nucleus has been removed, and the egg grows into an embryo with the patient's genes.
+D: bio-gcse-therapeutic-cloning
+P: Stem cell treatments also have risks and raise objections:
+- **Risks:** stem cells grown in a laboratory could be contaminated with a **virus**, which would then be passed to the patient.
+- **Ethical and religious objections:** some people believe it is wrong to make or use human embryos, which could have developed into a person, for treating others.
+- **It is early days:** many treatments are still being researched, so we don't yet know whether they will work or what long-term problems they might cause.
+!: "Therapeutic cloning makes a copy of the patient." It makes an early embryo with the patient's genes, only so that stem cells can be taken from it. The aim is cells that won't be rejected, not a new person.
+!: "Stem cells can already cure diabetes and paralysis." These treatments are still being researched. Bone marrow transplants, for conditions such as leukaemia, are the established use.
+M2@2: Why are stem cells made by therapeutic cloning not rejected by the patient? | They have the same genes as the patient's own cells | They come from a different person with a strong immune system | They are adult stem cells, which never cause rejection | They have no genes, so the immune system ignores them | In therapeutic cloning the embryo has the same genes as the patient, so its stem cells are genetically identical to the patient's cells and the immune system doesn't treat them as foreign.
+MS2@2: Which of these are risks of, or objections to, using stem cells in medicine? | The cells could pass on a viral infection ; Some people have ethical or religious objections to using embryos ; Some treatments are still unproven | Stem cells can only be taken from dead people ; Stem cells always turn into cancer cells ; Stem cells can't divide once they are removed | Infection from contaminated cells, ethical or religious objections, and uncertainty about treatments still being researched are all real concerns. The other statements are false: stem cells come from living donors and embryos, and they divide readily.
+SA3@2: Give one advantage and one disadvantage of using stem cells from embryos, rather than adult stem cells, to treat a patient. | Advantage: embryonic stem cells can differentiate into most kinds of human cell, so they could treat many more conditions than adult stem cells, which form a narrower range of cells. Disadvantage: some people have ethical or religious objections to using human embryos, because an embryo could have developed into a person. | Advantage: embryonic stem cells can form most types of human cell / more types than adult stem cells ; Disadvantage: ethical or religious objections to using embryos
+K: Stem cells may treat conditions such as **diabetes** and **paralysis**; bone marrow transplants already treat **leukaemia**. **Therapeutic cloning** makes stem cells with the patient's genes, so they aren't rejected. Risks and objections: **viral infection**, **ethical or religious objections**, and unproven treatments.
+H: Cloning plants from meristems @3
+P: Because meristem cells can become any type of plant cell, a small piece of meristem tissue can grow into a whole new plant. Every plant grown this way from one parent is a **clone**: it has exactly the same genes as the parent.
+P: A tiny piece of meristem is cut from the parent plant and grown on a sterile growth medium of nutrients and hormones, where it grows into many new plants.
+D: bio-gcse-plant-cloning
+P: Cloning from meristems produces new plants **quickly and economically**: hundreds or thousands of identical plants from one parent, in a short time and at low cost. Two uses:
+- **Saving rare species:** a rare plant can be cloned to make many more, protecting the species from **extinction**.
+- **Crop plants:** a plant with a useful feature, such as **resistance to a disease**, can be cloned to give farmers large numbers of identical plants that all have that feature.
+P: There is a catch. Because the clones are genetically identical, they all share the same weaknesses. A new disease that one plant can't resist could kill the whole crop.
+!: "Cloned plants are only similar to the parent." They are genetically identical to it. Any differences come from their surroundings, such as light, water and soil.
+M3@3: A farmer clones a crop plant that resists a fungal disease. What is a disadvantage of growing only these clones? | A new disease that one plant can't resist could kill them all | The clones will lose their resistance to the fungus | The clones will grow into different varieties | Cloning makes plants grow too slowly for farming | The clones all have the same genes, so they share the same weaknesses as well as the same strengths. A disease they can't resist could wipe out the whole crop.
+M4@3: Why can a new plant be grown from a small piece of meristem tissue? | Meristem cells can become any kind of plant cell | Meristem cells are already specialised as roots | Meristem tissue contains seeds | Meristem cells have twice as many chromosomes | Meristem cells are undifferentiated and keep the ability to become any type of plant cell, so they can produce all the tissues of a whole new plant.
+K: Meristems are used to **clone** plants **quickly and economically**: to save **rare species** from extinction, and to grow many identical **crop plants** with useful features such as disease resistance.
+EXAM3#biology-u15-09-e1@1: Describe the role of stem cells in an embryo, in an adult animal, and in a plant's meristems. | 3 | In embryos, stem cells differentiate into most types of cell, forming all the specialised cells the body needs. In adult animals, stem cells such as those in bone marrow replace cells that are worn out or damaged, for example making new blood cells. In plants, meristem cells keep dividing and can become any kind of plant cell for as long as the plant lives, so the plant keeps growing. | Embryos: differentiate into (most) different types of cell / make all the cells of the body ; Adults: replace (damaged or worn-out) cells, e.g. bone marrow makes blood cells ; Meristems: become any kind of plant cell, all through the plant's life / for growth | Saying adult stem cells can form any kind of cell ; Saying meristems are only found in seeds ; Describing what a stem cell is without saying what it does in each place |  | One mark for each place. "Describe the function" means what they do there; a definition of a stem cell repeated three times earns at most one mark.
+EXAM3#biology-u15-09-e2@2: Evaluate the use of stem cells from human embryos to treat people with paralysis. | 6 | Embryonic stem cells could help, because they can differentiate into most types of human cell, including nerve cells, so they could replace the damaged nerve cells that cause paralysis; adult stem cells form a narrower range of cells. Using therapeutic cloning, the stem cells would have the patient's genes, so they would not be rejected. However, the treatment is still being researched, so it may not work and could have unknown side effects. Cells grown in the laboratory could transfer a viral infection. Some people have ethical or religious objections to using human embryos. Overall, it could transform patients' lives, but only if the treatment is shown to be safe and effective, and many people would still object on ethical grounds. | Embryonic stem cells can differentiate into (most) types of cell, including nerve cells ; They could replace damaged nerve cells / treat paralysis ; Therapeutic cloning: cells with the patient's genes are not rejected ; Risk of transferring a viral infection ; Ethical or religious objections to using embryos ; Treatment still being researched, so it may not work | Giving only arguments for, or only against ; Saying embryonic stem cells can already cure paralysis ; Saying stem cells are rejected because they have no genes |  | Evaluate questions need points on both sides and a conclusion that weighs them. A list of advantages alone is capped at half marks, however long it is.
+EXAM2#biology-u15-09-e3@3: Explain why plant growers clone plants from meristem tissue. | 3 | Meristem cells can become any kind of plant cell, so a whole plant can grow from a small piece. This produces large numbers of identical plants quickly and cheaply. It can protect rare species from extinction, and give farmers many crop plants with a useful feature, such as disease resistance. | Meristem cells can differentiate into any plant cell / grow into a whole plant ; Produces many identical plants quickly and economically ; Use: rare species saved from extinction, or crops with useful features such as disease resistance | Saying cloned plants are genetically different from the parent ; Saying meristems are taken from seeds ; Giving uses with no reason why meristems can be used |  | Three marks: why meristems can do it, what cloning gives, and a use. Name a specific benefit; "it is better" earns nothing.
+EV: established | Embryonic stem cells are pluripotent and can give rise to nearly all the differentiated cell types of the body; adult stem cells, such as blood-forming stem cells in bone marrow, form the specialised cells of their own tissue and replace cells lost through wear, injury or disease.
+EV: established | Plant meristems are regions of continuous cell division; their cells are undifferentiated or incompletely differentiated and contribute to growth throughout the plant's life.
+EV: established | Stem cell (bone marrow) transplants are used to treat some cancers and blood conditions, such as leukaemia, by replacing unhealthy blood cells with healthy stem cells.
+EV: hypothetical | Stem cell treatments for conditions such as diabetes and paralysis are still being researched, and are not yet established treatments.
+EV: contested | Whether it is acceptable to create or use human embryos to obtain stem cells is an ethical and religious question on which people disagree.
+T: Stem cell | An undifferentiated cell that can make more cells like itself, some of which can differentiate into specialised cells
+T: Undifferentiated | Not yet specialised for a particular job
+T: Meristem | A region of dividing, undifferentiated cells at the tips of a plant's roots and shoots
+T: Therapeutic cloning | Making an embryo with the same genes as a patient, so its stem cells can treat the patient without being rejected
+T: Clone | An organism, or cell, genetically identical to the one it came from
+T: Rejection | When the immune system attacks cells or tissue from another person
+Q: What is a stem cell? | An undifferentiated cell that can divide to make more cells, some of which differentiate into specialised cells.
+Q: What can embryonic stem cells become? | Most kinds of human cell.
+Q: What can stem cells from adult bone marrow form? | Many types of cell, including blood cells.
+Q: What is special about plant meristem cells? | They can become any kind of plant cell, for as long as the plant lives.
+Q: Which conditions might stem cells help treat in future? | Conditions such as diabetes and paralysis.
+Q: What is therapeutic cloning? | Making an embryo with the same genes as the patient, so its stem cells aren't rejected by the patient's body.
+Q: Give two risks of, or objections to, stem cell treatment. | Transfer of a viral infection; ethical or religious objections to using embryos.
+Q: Give two uses of cloning plants from meristems. | Saving rare species from extinction; producing many crop plants with useful features, such as disease resistance.
+SUM: Stem cells are undifferentiated; they divide to make more cells, some of which differentiate.
+SUM: Embryonic stem cells can form most kinds of human cell; adult bone marrow stem cells form many types, including blood cells.
+SUM: Meristem cells in plants can form any kind of plant cell, for as long as the plant lives.
+SUM: Stem cells may help treat diabetes and paralysis; therapeutic cloning gives cells with the patient's genes, which aren't rejected.
+SUM: Risks and objections include viral infection and ethical or religious objections to using embryos.
+SUM: Meristems are used to clone plants quickly and economically, saving rare species and producing crops with useful features.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.2.3 "Stem cells" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: National Institutes of Health, "Stem Cell Basics": embryonic (pluripotent) and adult stem cells; adult stem cells yield the specialised cells of their tissue and replace cells lost through wear, injury or disease; blood-forming stem cells | secondary | 2026-12-06 | https://stemcells.nih.gov/info/basics/stc-basics
+SRC: NHS, "Why a stem cell or bone marrow transplant is done": used to treat some cancers and blood conditions, such as leukaemia, by replacing unhealthy blood cells with healthy stem cells | guidance | 2026-12-06 | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/why-its-done/
+SRC: OpenStax, Biology 2e, section 30.1 "The Plant Body": meristems are regions of continuous cell division and growth, whose cells are undifferentiated or incompletely differentiated | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-1-the-plant-body
+
+## Diffusion and exchange surfaces
+TIER: AI-checked
+S: Every cell needs a steady supply of oxygen and food, and must get rid of waste. Much of that traffic across the cell membrane happens by diffusion, with no energy needed from the cell. This lesson explains diffusion and what speeds it up, why big organisms can't rely on their outer surface alone, and how lungs, gills, intestines, roots and leaves are built for exchange.
+LV: GCSE · Foundation and Higher
+O: Describe diffusion, and give examples of substances that move into and out of cells by diffusion
+O: Explain how the concentration gradient, temperature and surface area affect the rate of diffusion
+O: Work out surface area to volume ratios and compare them, and use them to explain why multicellular organisms need exchange surfaces and transport systems
+O: Explain how the small intestine, lungs, gills, roots and leaves are adapted for exchanging materials
+REQ: aqa-gcse-biology:4.1.3.1.a @1
+REQ: aqa-gcse-biology:4.1.3.1.b @1
+REQ: aqa-gcse-biology:4.1.3.1.c @1
+REQ: aqa-gcse-biology:4.1.3.1.d @2
+REQ: aqa-gcse-biology:4.1.3.1.e @2
+REQ: aqa-gcse-biology:4.1.3.1.f @3
+REQ: aqa-gcse-biology:4.1.3.1.g @3
+REQ: aqa-gcse-biology:4.1.3.1.h @3
+REQ: aqa-gcse-biology:4.1.3.1.i @4
+REQ: aqa-gcse-biology:4.1.3.1.j @4
+PRE: Animal and plant cells
+H: What diffusion is @1
+HOOK: Someone sprays perfume in one corner of a room. A minute later, people on the other side can smell it, although nobody has moved and the air seems still. How did the perfume get there?
+P: The particles of a gas, or of a substance dissolved in a liquid, are always moving about at random. Where there are lots of particles, more of them move away than move in, so overall they spread out. **Diffusion** is this spreading out of particles, giving a **net movement** from a region where they are at a **higher concentration** to a region where they are at a **lower concentration**.
+P: The difference in concentration between two regions is called the **concentration gradient**. Particles diffuse **down** a concentration gradient, from high to low, until they are evenly spread. Diffusion needs no energy from the cell: it happens because the particles are moving anyway.
+D: bio-gcse-diffusion
+P: Small molecules can diffuse across a cell's membrane, into or out of the cell. Examples you need to know:
+- **Oxygen** diffuses into cells, and **carbon dioxide** diffuses out, in gas exchange, for example in the lungs.
+- **Urea**, a waste product made in the liver, diffuses out of cells into the **blood plasma**, which carries it to the kidneys to be excreted.
+!: "Particles stop moving once they are evenly spread." They keep moving at random. When the concentration is the same everywhere, as many particles move one way as the other, so there is no net movement.
+!: "Diffusion moves particles from low to high concentration." It is always from higher to lower concentration: down the gradient.
+M1@1: Which describes diffusion? | The net movement of particles from a higher to a lower concentration | The net movement of particles from a lower to a higher concentration | Movement of particles across a membrane using energy from respiration | Movement of water only, through a partially permeable membrane | Diffusion is the spreading out of particles, giving a net movement down the concentration gradient, from higher to lower concentration. It needs no energy from the cell.
+MS1@1: Which substances move into or out of body cells by diffusion? | Oxygen ; Carbon dioxide ; Urea | Red blood cells ; Starch ; Whole proteins | Oxygen, carbon dioxide and urea are small molecules that diffuse across cell membranes. Red blood cells are whole cells, and starch and whole proteins are far too big to diffuse through a membrane.
+K: **Diffusion** is the spreading out of particles, giving a net movement from a **higher** to a **lower concentration**, down a **concentration gradient**. Oxygen, carbon dioxide and urea move into and out of cells this way.
+H: What speeds diffusion up @2
+P: Three factors affect the **rate** of diffusion, how much crosses in a given time:
+- **The concentration gradient.** The bigger the difference in concentration, the faster the net movement.
+- **The temperature.** At a higher temperature the particles have more energy and move faster, so they diffuse faster.
+- **The surface area of the membrane.** A bigger surface gives more room for particles to cross at the same time, so more cross each second.
+P: Distance matters too: the thinner the membrane or the shorter the path, the faster substances diffuse across it.
+!: "A higher temperature makes the particles bigger." It gives them more energy, so they move faster. That is why diffusion speeds up.
+M2@2: Which change would make oxygen diffuse into a cell more slowly? | Lowering the temperature | Increasing the concentration of oxygen outside the cell | Increasing the surface area of the membrane | Making the membrane thinner | At a lower temperature the particles move more slowly, so diffusion slows. A bigger concentration difference, a bigger surface area and a thinner membrane all speed it up.
+SA2@2: Explain why increasing the temperature increases the rate of diffusion. | At a higher temperature the particles have more kinetic energy, so they move faster. This means more particles move from the area of higher concentration to the area of lower concentration in a given time, so diffusion is faster. | Particles have more (kinetic) energy at a higher temperature ; So they move faster ; So more particles diffuse in a given time / net movement is faster
+K: Diffusion is faster with a **bigger concentration gradient**, a **higher temperature**, a **larger surface area** and a **shorter distance**.
+H: Surface area to volume ratio @3
+P: A cell takes in what it needs through its **surface**, but its needs depend on its **volume**. Compare the two with the **surface area to volume ratio** (SA:V): the surface area divided by the volume.
+E: SA:V ratio = surface area ÷ volume
+P: For a cube with sides of length L, each of its 6 faces has an area of L × L, so its surface area is 6L² and its volume is L³.
+X: Calculate the surface area to volume ratio of a cube with sides of 1 cm, and of a cube with sides of 3 cm.
+> 1 cm cube: surface area = 6 × 1 × 1 = 6 cm²; volume = 1 × 1 × 1 = 1 cm³.
+> Ratio = 6 ÷ 1 = 6, written 6:1.
+> 3 cm cube: surface area = 6 × 3 × 3 = 54 cm²; volume = 3 × 3 × 3 = 27 cm³.
+> Ratio = 54 ÷ 27 = 2, written 2:1. The bigger cube has the smaller ratio.
+D: bio-gcse-surface-volume
+P: As an object gets bigger, its volume grows faster than its surface area, so its SA:V ratio falls. A **single-celled organism** is tiny, so its SA:V ratio is **large**: its surface is big enough, and its inside close enough to the surface, for diffusion to supply all it needs.
+P: A large **multicellular organism**, such as a human, has a **small** SA:V ratio. Its outer surface is far too small for its volume, and most of its cells are far from that surface, so diffusion alone would be much too slow. It needs:
+- **exchange surfaces**: specialised surfaces with a huge area, such as the lungs and the small intestine, to take in and get rid of enough substances;
+- a **transport system**, such as the blood in its blood vessels, to carry substances between the exchange surfaces and every cell.
+!: "Big organisms have a bigger SA:V ratio, because they have more surface." They have more surface in total, but much more volume, so the ratio is smaller.
+NUM2@3: Calculate the surface area to volume ratio of a cube with sides of 2 cm. Give the ratio as a number, x, in x:1. | 3 | 0 | (x:1) | Surface area = 6 × 2 × 2 = 24 cm². Volume = 2 × 2 × 2 = 8 cm³. Ratio = 24 ÷ 8 = 3, so 3:1.
+M3@3: Why does a large multicellular organism need a transport system? | Its SA:V ratio is small, so diffusion alone can't supply cells deep inside | Its SA:V ratio is large, so substances would leak out too fast | Its cells are too large to carry out diffusion at all | Diffusion only happens in single-celled organisms | A large organism has a small surface for its volume, and many of its cells are a long way from the surface. Diffusion over such distances is far too slow, so a transport system carries substances to every cell.
+K: SA:V ratio = surface area ÷ volume. Small organisms have a **large** ratio, so diffusion is enough; large ones have a **small** ratio, so they need **exchange surfaces** and a **transport system**.
+H: Exchange surfaces @4
+P: In multicellular organisms, organs and surfaces are specialised for exchanging materials, so that enough molecules can get into and out of the cells. An exchange surface works better when it has:
+- a **large surface area**;
+- a **thin** membrane or wall, so the **diffusion path is short**;
+- in animals, a good **blood supply**, which carries substances away as soon as they cross, keeping the concentration gradient steep;
+- in animals that exchange gases, **ventilation** (breathing), which brings in fresh air or water and keeps the gradient steep.
+D: bio-gcse-exchange-surfaces
+P: How the main exchange surfaces are adapted:
+- **Lungs:** millions of tiny air sacs, the **alveoli**, give a huge surface area. Their walls are only **one cell thick**, and each is wrapped in capillaries, also one cell thick, so oxygen diffuses into the blood and carbon dioxide out over a very short distance. Breathing keeps fresh air coming in.
+- **Small intestine:** its lining is folded into millions of finger-like **villi**, each covered in tiny **microvilli**, giving a huge surface area for absorbing digested food. Each villus has a thin lining and a good network of capillaries.
+- **Fish gills:** thin **gill filaments**, each with many thin plates (**lamellae**), give a large surface area with a rich blood supply. Water flows over them all the time, bringing fresh oxygen.
+- **Roots:** **root hair cells** stick out into the soil, greatly increasing the surface area for absorbing water and mineral ions.
+- **Leaves:** a leaf is **flat and thin**, giving a large surface and a short distance for gases. **Stomata** (pores) on the underside let carbon dioxide in and oxygen and water vapour out, and **air spaces** inside the leaf let gases reach the cells.
+!: "A blood supply helps because blood pushes oxygen across the alveoli." It helps by carrying the oxygen away as soon as it arrives, which keeps the concentration in the blood low and the gradient steep.
+M4@4: How do villi help the small intestine absorb digested food? | They give a much larger surface area for absorption | They make the wall of the intestine thicker | They push food along the intestine faster | They produce the enzymes that digest food | Villi, and the microvilli on them, fold the lining into a huge surface area, so more digested food can be absorbed at once. Each villus also has a thin lining and a good blood supply.
+SEQ2@4: Put these in order of the path an oxygen molecule takes from the air to a red blood cell in the lungs. | Air in the alveolus ; The thin wall of the alveolus ; The thin wall of a capillary ; The blood plasma ; A red blood cell | Oxygen diffuses from the air in the alveolus across the one-cell-thick alveolar wall and capillary wall into the blood, where red blood cells pick it up.
+K: Exchange surfaces have a **large surface area** and a **thin** wall; in animals, a **good blood supply** and **ventilation** keep the gradient steep. Examples: **alveoli**, **villi**, **gill filaments**, **root hairs**, **leaves** with stomata.
+EXAM3#biology-u15-10-e1@4: Explain how the alveoli in the lungs are adapted for gas exchange. | 4 | There are millions of alveoli, which give a very large surface area. Their walls are one cell thick, so the diffusion path is short. Each alveolus is surrounded by many capillaries, giving a good blood supply that carries oxygen away and keeps the concentration gradient steep. Breathing ventilates the alveoli, bringing in fresh air with a high oxygen concentration. | Many alveoli give a large surface area ; Thin walls (one cell thick) give a short diffusion path ; Good blood supply (many capillaries) → keeps the concentration gradient steep ; Ventilation (breathing) brings in fresh air / keeps the gradient steep | Giving features with no explanation of how they help ; Saying alveoli have thick walls to protect them ; Saying oxygen is pumped into the blood |  | Explain questions want each feature linked to its effect on diffusion. "Large surface area" alone is a description; add what it does: more oxygen can diffuse at once.
+EXAM2#biology-u15-10-e2@3: Calculate the surface area to volume ratio of a cube-shaped cell with sides of 4 µm. Show your working. | 3 | Surface area = 6 × 4 × 4 = 96 µm². Volume = 4 × 4 × 4 = 64 µm³. Ratio = 96 ÷ 64 = 1.5, so 1.5:1. | Surface area = 6 × 4 × 4 = 96 µm² ; Volume = 4 × 4 × 4 = 64 µm³ ; Ratio = 96 ÷ 64 = 1.5 (1.5:1) | Using 4 × 4 = 16 for the surface area, forgetting the six faces ; Dividing volume by surface area ; Giving the ratio as 96:64 without simplifying |  | One mark for each step. Remember a cube has six faces, and divide the surface area by the volume, not the other way round.
+EXAM2#biology-u15-10-e3@2: Explain why oxygen diffuses into a cell faster when the oxygen concentration outside the cell is higher. | 2 | A higher concentration outside makes the concentration gradient steeper, so there is a bigger difference between the outside and the inside of the cell. More oxygen particles then move into the cell than move out in a given time, so the net rate of diffusion is faster. | The concentration gradient is steeper / bigger difference in concentration ; → So more particles move in than out in a given time / faster net movement | Saying the oxygen particles move faster ; Saying diffusion needs more energy ; Describing the change without linking it to the gradient |  | Two linked marks: name the steeper gradient, then link it to a faster net movement. A higher concentration doesn't make the particles themselves faster.
+EV: established | Diffusion is the net movement of a substance from higher to lower concentration, needing no energy from the cell; its rate rises with temperature, surface area and concentration difference, and falls with distance and membrane thickness.
+EV: established | As a cell or organism grows, its volume rises faster than its surface area, so its SA:V ratio falls and diffusion alone can't supply its needs; large animals rely on exchange surfaces and a circulatory system.
+EV: established | Alveoli have walls one cell thick in contact with capillaries; villi and microvilli increase the intestine's surface area; folded gill filaments with lamellae give a large surface; root hairs increase the root's surface area; stomata let gases into and out of leaves.
+T: Diffusion | The spreading out of particles, giving a net movement from a higher to a lower concentration
+T: Concentration gradient | The difference in concentration between two regions
+T: Surface area to volume ratio | The surface area of an object divided by its volume
+T: Exchange surface | A surface specialised for substances to pass into or out of an organism, such as the alveoli or villi
+T: Alveoli | Tiny air sacs in the lungs, where gas exchange takes place
+T: Villi | Finger-like folds of the small intestine's lining that increase its surface area for absorption
+T: Stomata | Pores, mostly on the underside of a leaf, that let gases in and out
+Q: What is diffusion? | The spreading out of particles, giving a net movement from a higher to a lower concentration.
+Q: Give three substances that move into or out of cells by diffusion. | Oxygen, carbon dioxide and urea.
+Q: Name three factors that affect the rate of diffusion. | The concentration gradient, the temperature and the surface area of the membrane.
+Q: How do you calculate a surface area to volume ratio? | Surface area ÷ volume.
+Q: Why do large organisms need exchange surfaces and a transport system? | Their SA:V ratio is small, so diffusion across the outer surface is too slow to supply all their cells.
+Q: Name four features of an efficient exchange surface. | A large surface area, a thin wall (short diffusion path), a good blood supply and ventilation.
+Q: How are alveoli adapted for gas exchange? | Many alveoli give a large surface area; walls one cell thick; many capillaries; ventilated by breathing.
+Q: How are leaves adapted for gas exchange? | Flat and thin; stomata let gases in and out; air spaces inside.
+SUM: Diffusion is the net movement of particles from a higher to a lower concentration, needing no energy from the cell.
+SUM: Oxygen, carbon dioxide and urea move into or out of cells by diffusion.
+SUM: Diffusion is faster with a bigger concentration gradient, a higher temperature and a larger surface area.
+SUM: SA:V ratio = surface area ÷ volume; it falls as size increases.
+SUM: Large organisms have a small SA:V ratio, so they need exchange surfaces and a transport system.
+SUM: Exchange surfaces have a large area and thin walls, and in animals a good blood supply and ventilation.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.1 "Diffusion" (including urea diffusing from cells into the blood plasma) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": diffusion from higher to lower concentration; factors affecting the rate (temperature, surface area, membrane thickness, distance); oxygen and carbon dioxide cross membranes by simple diffusion | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells": as a cell grows its volume rises faster than its surface area, so its surface area to volume ratio falls | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells
+SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": folded gill filaments and lamellae; alveoli one cell thick in contact with capillaries; ventilation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
+SRC: OpenStax, Biology 2e, sections 34.1 "Digestive Systems" (villi and microvilli increase the surface area for absorption), 30.3 "Roots" (root hairs increase the surface area for absorbing water and minerals) and 30.4 "Leaves" (stomata allow gas exchange) | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
+
+## Osmosis
+TIER: AI-checked
+S: Leave a potato chip in salty water and it goes soft and floppy; leave one in pure water and it goes firm. Both changes come from water moving into or out of cells by osmosis. This lesson explains osmosis, takes you through the required practical on potato tissue, and covers the percentage-change calculations and graph that go with it.
+LV: GCSE · Foundation and Higher
+O: Describe osmosis, and predict which way water will move between two solutions
+O: Describe how to investigate the effect of different concentrations of salt or sugar solution on the mass of plant tissue
+O: Calculate percentage change in mass and rate of water uptake, and plot and interpret a graph of the results
+REQ: aqa-gcse-biology:4.1.3.2.a @1
+REQ: aqa-gcse-biology:4.1.3.2.RP3 @2
+REQ: aqa-gcse-biology:4.1.3.2.b @3
+REQ: aqa-gcse-biology:4.1.3.2.c @3
+PRE: Diffusion and exchange surfaces
+H: What osmosis is @1
+HOOK: A slug crawls across a garden path scattered with salt. Before reading on, predict: will water move into the slug's skin cells, or out of them?
+P: **Osmosis** is the diffusion of **water** across a **partially permeable membrane**. Water passes from a **dilute solution**, which has more water and less dissolved substance, to a **more concentrated solution**, which has less water.
+P: A **partially permeable membrane** lets small molecules such as water through, but not larger ones such as sugar. The cell membrane is partially permeable, so cells gain or lose water by osmosis depending on the solution around them.
+P: Picture it as particles: a water molecule is small enough to cross the membrane, but a sugar molecule is too big, so only water moves across.
+D: bio-gcse-osmosis
+P: To predict the direction, compare the solutions on each side:
+- If the solution outside a cell is **more dilute** than the cytoplasm, water moves **into** the cell.
+- If it is **more concentrated**, water moves **out** of the cell.
+- If the two are equally concentrated, there is **no net movement**: water moves in and out at the same rate.
+P: Animal cells, such as red blood cells, can swell and burst if too much water enters, because they have no cell wall. Plant cells don't burst: the cell wall pushes back, and the cell becomes firm, or **turgid**. In a concentrated solution a plant cell loses water, and the membrane can pull away from the wall: this is called **plasmolysis**.
+!: "In osmosis, the dissolved substance (the solute) moves." Osmosis is the movement of water only. The membrane stops the larger dissolved molecules crossing.
+!: "Water moves towards the dilute solution." It moves from the dilute solution, where there is more water, into the concentrated one.
+M1@1: Which describes osmosis? | Diffusion of water from a dilute solution into a concentrated one, across a partially permeable membrane | Diffusion of sugar from a concentrated to a dilute solution through any membrane | Movement of water from a concentrated to a dilute solution using energy | Movement of any molecule against a concentration gradient | Osmosis is a special case of diffusion: water moves from the dilute solution, where there is more water, to the concentrated solution, across a membrane that lets water through but not larger molecules.
+M2@1: A red blood cell is placed in pure water. What happens? | Water enters by osmosis, and the cell swells and may burst | Water leaves by osmosis, and the cell shrinks | Salt enters by osmosis, and the cell swells | Nothing happens, because animal cells have a cell wall | Pure water is more dilute than the cytoplasm, so water moves into the cell. Animal cells have no cell wall to stop them swelling, so the cell can burst.
+K: In **osmosis**, water diffuses out of a **dilute** solution into a **more concentrated** one through a **partially permeable membrane**.
+H: Required practical: osmosis in potato @2
+P: In this required practical you investigate how the concentration of a sugar or salt solution affects the mass of pieces of plant tissue, usually potato.
+D: bio-gcse-osmosis-practical
+- Use a **cork borer** to cut potato cylinders of the **same diameter**, trim off any skin, and cut them all to the **same length**.
+- Measure the **mass** of each cylinder on a balance (and, if you like, its length).
+- Put the same volume, for example 10 cm³, of each solution into a separate labelled boiling tube: a range of concentrations, such as 0.25, 0.5, 0.75 and 1.0 mol/dm³, plus **distilled water**.
+- Put one cylinder into each tube and leave them all for the **same time**.
+- Take the cylinders out, **blot them dry** gently with paper towel, and measure the mass again.
+- Calculate the **percentage change in mass** of each cylinder.
+P: The **independent variable** is the concentration of the solution; the **dependent variable** is the change in mass. Control variables include the size and type of the potato pieces, the volume of solution, the time and the temperature. Blotting removes solution clinging to the outside, which would otherwise add to the mass and make the results inaccurate.
+!: "Compare the final masses of the cylinders." The cylinders don't start at exactly the same mass, so compare the **percentage change** in mass, which allows for different starting masses.
+M3@2: Why are the potato cylinders blotted dry before being weighed at the end? | To remove solution on the surface, which would add to the mass | To stop any more osmosis happening while they are weighed | To make the cylinders lose water so the change is bigger | To remove the skin from the potato | Liquid clinging to the outside isn't part of the potato. Blotting removes it, so the mass measured is the mass of the tissue itself.
+SA2@2: Explain why each potato cylinder must be the same length and diameter at the start. | The size of the cylinder is a control variable. Cylinders of the same length and diameter have the same surface area, so water can move in or out at the same rate in each. Then any difference in the change in mass is caused only by the concentration of the solution, making it a fair test. | Size is a control variable / makes it a fair test ; Same surface area (for water to move across) ; So any difference is due only to the concentration of the solution
+K: Required practical: equal-sized potato cylinders, weighed, left in a range of sugar or salt solutions and distilled water for the **same time**, **blotted dry** and reweighed; compare the **percentage change in mass**.
+H: Calculations and graphs @3
+P: Work out the change in mass as a percentage of the starting mass:
+E: percentage change in mass = (final mass − initial mass) ÷ initial mass × 100
+P: A positive answer means the tissue **gained** water; a negative answer means it **lost** water.
+X: In a trial by AQA, a potato cylinder of mass 5.98 g was left in distilled water and its final mass was 6.48 g. Another, of mass 5.92 g, was left in 0.25 mol/dm³ sugar solution and its final mass was 4.45 g. Calculate the percentage change in mass of each.
+> Distilled water: change = 6.48 − 5.98 = +0.50 g; 0.50 ÷ 5.98 × 100 = +8.4%.
+> 0.25 mol/dm³: change = 4.45 − 5.92 = −1.47 g; −1.47 ÷ 5.92 × 100 = −24.8%.
+> The cylinder in water gained mass, because water entered its cells by osmosis; the one in sugar solution lost mass, because water left.
+P: A **rate of water uptake** is the mass gained per unit of time:
+E: rate of water uptake = change in mass ÷ time
+X: The potato cylinder in distilled water gained 0.50 g in 30 minutes. Calculate its mean rate of water uptake in g per hour.
+> 30 minutes = 0.5 hours.
+> rate = 0.50 g ÷ 0.5 hours = 1.0 g per hour.
+P: To show the results, plot **percentage change in mass** on the y-axis against **concentration** on the x-axis, and draw a smooth curve of best fit. Where the curve crosses zero, the tissue neither gained nor lost mass: the solution there has about the **same concentration as the inside of the potato cells**.
+D: bio-gcse-osmosis-graph
+!: "Divide by the final mass." Percentage change is always calculated from the starting (initial) mass.
+NUM2@3: A potato cylinder had a mass of 6.08 g. After soaking in 1.0 mol/dm³ sugar solution its mass was 4.05 g. Calculate its percentage change in mass, to one decimal place. | -33.4 | 0.1 | % | Change = 4.05 − 6.08 = −2.03 g. Percentage change = −2.03 ÷ 6.08 × 100 = −33.4%.
+NUM3@3: A cylinder gained 0.36 g of mass in 45 minutes. Calculate its mean rate of water uptake in g per hour. | 0.48 | 0.01 | g per hour | 45 minutes = 0.75 hours. Rate = 0.36 ÷ 0.75 = 0.48 g per hour.
+M4@3: On a graph of percentage change in mass against concentration, the curve crosses zero at 0.3 mol/dm³. What does this show? | At 0.3 mol/dm³ there is no net water movement: it matches the concentration inside the cells | At 0.3 mol/dm³ the potato cells all burst | Above 0.3 mol/dm³ the potato gains mass | At 0.3 mol/dm³ osmosis is at its fastest | Zero change in mass means water entered and left at the same rate, so the solution was about as concentrated as the cytoplasm. Above it the tissue loses mass; below it the tissue gains mass.
+K: % change in mass = (final − initial) ÷ initial × 100. Rate of water uptake = change in mass ÷ time. Where the graph crosses zero, the solution matches the concentration inside the cells.
+EXAM3#biology-u15-11-e1@2: Describe a method to investigate the effect of sugar concentration on the mass of potato tissue. | 4 | Cut potato cylinders of the same length and diameter with a cork borer, and measure the mass of each. Put each cylinder into a boiling tube containing the same volume of a different concentration of sugar solution, and one in distilled water. Leave them all for the same time, at the same temperature. Remove them, blot them dry with paper towel, and measure the mass again; calculate the percentage change in mass. | Cut cylinders of the same size (length and diameter) and measure their mass ; Put each into a different concentration of sugar solution (and distilled water), same volume ; Leave for the same time (at the same temperature) ; Blot dry, reweigh, and calculate the percentage change in mass | Leaving the cylinders for different times ; Not blotting before weighing ; Comparing final masses instead of percentage changes |  | Describe a method in a sensible order, with the details that make it a fair test: same size, same volume, same time. Each step that controls a variable earns credit.
+EXAM2#biology-u15-11-e2@1: Explain why a potato cylinder gains mass in distilled water. | 2 | Distilled water is more dilute than the solution inside the potato cells. Water moves into the cells by osmosis, through the partially permeable cell membranes, so the cylinder gains mass. | Distilled water is more dilute than the inside of the cells / the cytoplasm is more concentrated ; → Water moves into the cells by osmosis (through the partially permeable membrane) | Saying sugar or salt moves out of the potato ; Saying water moves in by active transport ; Saying water moves into the more dilute solution |  | Two linked marks: compare the concentrations, then say water moves in by osmosis. The word osmosis is expected.
+EXAM3#biology-u15-11-e3@3: Calculate the percentage change in mass of a potato cylinder whose mass fell from 6.10 g to 4.00 g, and explain this change. | 3 | Change in mass = 4.00 − 6.10 = −2.10 g. Percentage change = −2.10 ÷ 6.10 × 100 = −34.4%. The solution was more concentrated than the inside of the cells, so water moved out of the cells by osmosis and the mass fell. | Change in mass = −2.10 g ; Percentage change = −2.10 ÷ 6.10 × 100 = −34.4% ; The solution was more concentrated, so water left the cells by osmosis | Dividing by the final mass, 4.00 g ; Giving the answer as a positive number ; Saying sugar entered the potato |  | Two marks for the calculation and one for the explanation. A fall in mass gives a negative percentage change: keep the minus sign.
+EV: established | Osmosis is the movement of water through a selectively permeable membrane down its concentration gradient, which is opposite to the gradient of dissolved substances; red blood cells can burst in a dilute solution, plant cell walls prevent bursting, and plant cells in a concentrated solution plasmolyse.
+EV: established | In AQA's trial of the required practical, potato cylinders gained about 8% of their mass in distilled water and lost about 25 to 36% in sugar solutions from 0.25 to 1.0 mol/dm³.
+T: Osmosis | Diffusion of water, out of a dilute solution and into a more concentrated one, across a partially permeable membrane
+T: Partially permeable membrane | A membrane that lets some molecules, such as water, through but not others
+T: Dilute solution | A solution with a low concentration of dissolved substance, so a high proportion of water
+T: Turgid | Describes a plant cell swollen with water, its cell wall pushing back
+T: Plasmolysis | When a plant cell loses so much water that its membrane pulls away from the cell wall
+T: Percentage change in mass | The change in mass divided by the starting mass, multiplied by 100
+Q: What is osmosis? | Water diffusing out of a dilute solution and into a more concentrated one, across a partially permeable membrane.
+Q: What does a partially permeable membrane do? | Lets small molecules such as water through, but not larger ones such as sugar.
+Q: What happens to an animal cell in pure water? | Water enters by osmosis; it swells and may burst.
+Q: Why doesn't a plant cell burst in pure water? | Its cell wall pushes back; the cell becomes turgid.
+Q: How do you calculate percentage change in mass? | (Final mass − initial mass) ÷ initial mass × 100.
+Q: Why are potato cylinders blotted before weighing? | To remove solution on the surface, which would add to the mass.
+Q: What does it mean where the graph of % change in mass crosses zero? | No net water movement: the solution has about the same concentration as the inside of the cells.
+SUM: In osmosis, water diffuses out of a dilute solution and into a more concentrated one, across a partially permeable membrane.
+SUM: Animal cells can burst in dilute solutions; plant cells become turgid, and in concentrated solutions they lose water and plasmolyse.
+SUM: Required practical: equal potato cylinders in a range of solutions for the same time, blotted and reweighed.
+SUM: Percentage change in mass = (final − initial) ÷ initial × 100; rate of water uptake = change in mass ÷ time.
+SUM: On the graph, the concentration where the change is zero is about the concentration inside the cells.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.2 "Osmosis" and required practical 3 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Osmosis": method (cork borer, same diameter and length, 10 cm³ of each solution, same time, blot dry, reweigh, percentage change) and the technician's trial data | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": osmosis through a semipermeable membrane; red blood cells lyse in hypotonic solutions; plant cell walls prevent lysis; plasmolysis | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+
+## Active transport
+TIER: AI-checked
+S: Diffusion and osmosis only ever move substances down a concentration gradient. Yet a root hair takes in mineral ions from soil water that holds far less of them than the root does, and your gut absorbs sugar into blood that already holds more. This lesson explains active transport, which moves substances the other way at the cost of energy, and compares all three ways substances cross a membrane.
+LV: GCSE · Foundation and Higher
+O: Describe active transport and explain why it needs energy from respiration
+O: Explain how plants use active transport to absorb mineral ions, and how the gut uses it to absorb sugar
+O: Describe how substances cross membranes by diffusion, osmosis and active transport, and explain the differences between them
+REQ: aqa-gcse-biology:4.1.3.3.a @1
+REQ: aqa-gcse-biology:4.1.3.3.b @2
+REQ: aqa-gcse-biology:4.1.3.3.c @2
+REQ: aqa-gcse-biology:4.1.3.3.d @3
+PRE: Osmosis
+H: Moving against the gradient @1
+HOOK: Water naturally runs downhill, but a pump can push it uphill, as long as it is supplied with energy. Which way do you think a cell would need a "pump" for: from high concentration to low, or from low to high?
+P: **Active transport** moves a substance **from where it is less concentrated to where it is more concentrated**: **against** its concentration gradient, the opposite way to diffusion.
+P: Because the substance is moving the "wrong" way, the cell must supply **energy**. That energy comes from **respiration**. Active transport is carried out by **carrier proteins** in the cell membrane, which pick up particles on one side and release them on the other.
+D: bio-gcse-active-transport
+P: So active transport depends on respiration. In plant and animal cells, aerobic respiration happens in the **mitochondria**, and a cell that can't respire can't carry out active transport.
+!: "Active transport moves substances down the gradient, but faster." It moves them up the gradient, from low to high concentration, which diffusion can never do.
+!: "Active transport uses energy from sunlight." The energy comes from respiration, in every living cell, plant or animal.
+M1@1: What is active transport? | Movement of a substance from a dilute to a more concentrated solution, using energy | Movement of a substance from a concentrated to a dilute solution, using no energy | Movement of water across a partially permeable membrane | Movement of particles by random collisions only | Active transport moves substances against their concentration gradient, from more dilute to more concentrated, and so needs energy from respiration.
+M2@1: Where does the energy for active transport come from? | Respiration | Photosynthesis | Diffusion | The concentration gradient | Active transport needs energy because it works against the concentration gradient. All living cells get this energy from respiration.
+K: **Active transport** moves substances from a **lower** to a **higher concentration**, **against** the concentration gradient, using **energy from respiration**.
+H: Active transport in plants and animals @2
+P: **In plant roots.** The soil water around a root holds only a very low concentration of **mineral ions**, often lower than inside the root hair cells. Diffusion would move ions **out** of the root, so the root hair cells take ions in by active transport. Plants need these ions for healthy growth: for example, nitrate ions are needed to make proteins.
+D: bio-gcse-root-hair-cell
+P: The energy for this comes from respiration in the root hair cells. If a root can't respire, for example in waterlogged soil with little oxygen, it takes up mineral ions much more slowly.
+P: **In the gut.** After a meal, sugar molecules such as glucose are absorbed from the small intestine into the blood. When the concentration of sugar in the gut falls below that in the blood, active transport keeps absorbing it, so very little is wasted. The sugar is then carried to cells, which use it in **respiration**.
+!: "Root hair cells absorb water by active transport." Water enters root hair cells by osmosis. It is the mineral ions that need active transport.
+MS2@2: Which of these are examples of active transport? | Mineral ions moving into root hair cells from dilute soil water ; Sugar moving from the gut into blood with a higher sugar concentration | Water moving into root hair cells from the soil ; Oxygen moving from the alveoli into the blood ; Carbon dioxide moving into a leaf through the stomata | Both mineral ion uptake by roots and sugar absorption into blood that already holds more sugar move substances against a gradient, so they need active transport. Water moves by osmosis, and oxygen and carbon dioxide by diffusion.
+SA3@2: Explain why root hair cells use energy to absorb mineral ions from the soil. | The concentration of mineral ions in the soil water is lower than inside the root hair cells, so the ions must be moved in against their concentration gradient. This is active transport, which needs energy, released by respiration in the cells' mitochondria. | The ion concentration in the soil is lower than in the cells ; So the ions move against the concentration gradient, by active transport ; Active transport needs energy, released by respiration (in mitochondria)
+K: Root hair cells absorb **mineral ions** from dilute soil water by active transport, powered by **respiration**. The gut absorbs **sugar** into blood with a higher concentration by active transport.
+H: Comparing the three processes @3
+P: Substances cross cell membranes in three ways. The key differences are what moves, which way, and whether energy is needed:
+- **Diffusion:** any small particle, such as oxygen or carbon dioxide, moves **down** its concentration gradient (high to low). **No energy** is needed from the cell. Example: oxygen entering the blood in the lungs.
+- **Osmosis:** **water only** moves, from a **dilute** to a **more concentrated** solution, through a **partially permeable membrane**. It is a kind of diffusion, so **no energy** is needed. Example: water entering root hair cells.
+- **Active transport:** substances such as mineral ions or sugar move **against** their concentration gradient (low to high). **Energy from respiration** is needed. Example: mineral ions entering root hair cells.
+D: bio-gcse-transport-compared
+!: "Osmosis is the movement of any molecule through a membrane." It is only water. Other substances cross by diffusion or active transport.
+M3@3: Which process both moves a substance against its concentration gradient and needs energy? | Active transport | Diffusion | Osmosis | Both diffusion and osmosis | Only active transport moves substances from low to high concentration. Diffusion and osmosis both go down a gradient and need no energy from the cell.
+MATCH2@3: Match each process to its description. | Diffusion = Any small particle, down its gradient, no energy needed ; Osmosis = Water only, through a partially permeable membrane ; Active transport = Against the gradient, using energy from respiration | Diffusion and osmosis both go down a gradient without energy from the cell, but osmosis is the movement of water only. Active transport works against a gradient, so it needs energy.
+K: **Diffusion**: down the gradient, no energy. **Osmosis**: water only, dilute to concentrated, through a partially permeable membrane, no energy. **Active transport**: against the gradient, **energy from respiration**.
+EXAM3#biology-u15-12-e1@3: Compare diffusion and active transport. | 4 | In diffusion, substances move down their concentration gradient, from a higher to a lower concentration, while in active transport they move against it, from a lower to a higher concentration. Diffusion needs no energy from the cell, but active transport needs energy from respiration. Both move substances across cell membranes, for example oxygen by diffusion and mineral ions by active transport. | Diffusion: down the concentration gradient (high to low) ; Active transport: against the concentration gradient (low to high) ; Diffusion needs no energy, but active transport needs energy from respiration ; Both move substances across cell membranes, with a correct example of each | Describing only one process ; Saying diffusion needs energy ; Saying active transport moves water |  | Compare means say how they are alike and how they differ, about both processes. Use words such as "whereas" or "but" to link each pair of points.
+EXAM2#biology-u15-12-e2@2: Explain why plants need active transport to absorb mineral ions from the soil. | 2 | The concentration of mineral ions in the soil water is lower than inside the root hair cells, so diffusion would move them out of the root. Active transport uses energy from respiration to move the ions into the root, against the concentration gradient. | The concentration of ions in the soil is lower than in the root hair cells ; → So ions must be moved against the concentration gradient, using energy (from respiration) | Saying the ions move in by osmosis ; Saying the soil has a higher ion concentration ; Saying the energy comes from sunlight |  | Two linked marks: the direction of the gradient, and why that needs active transport. Osmosis moves water only.
+EXAM2#biology-u15-12-e3@2: Suggest why the rate at which a root absorbs mineral ions falls when the soil is waterlogged and has no oxygen. | 2 | Without oxygen, the root cells can't carry out aerobic respiration, so they release much less energy. Active transport needs energy, so less of it can happen, and the root absorbs mineral ions more slowly. | Less (aerobic) respiration without oxygen, so less energy released ; → Active transport needs energy, so less ion uptake | Saying the ions are washed away ; Saying waterlogging stops osmosis ; Saying the roots need oxygen to make the ions |  | Suggest means use what you know in a new situation. Link oxygen to respiration, then respiration to the energy active transport needs.
+EV: established | Active transport moves substances against their concentration gradient and requires the cell's energy, usually as ATP, using carrier proteins or pumps in the membrane.
+EV: established | Plant roots absorb mineral ions from very dilute soil solutions by active transport, and the small intestine absorbs sugar into blood of higher sugar concentration by active transport.
+T: Active transport | Movement of a substance from a lower to a higher concentration, against the concentration gradient, using energy from respiration
+T: Carrier protein | A protein in the cell membrane that carries particles across it
+T: Mineral ions | Dissolved minerals, such as nitrate, that plants absorb from the soil for healthy growth
+T: Mitochondria | Sub-cellular structures where aerobic respiration releases energy
+Q: What is active transport? | Movement of a substance from a dilute to a more concentrated solution, against the gradient, using energy.
+Q: Where does the energy for active transport come from? | Respiration.
+Q: Why do root hair cells need active transport? | Soil water holds a lower concentration of mineral ions than the cells, so ions must be moved in against the gradient.
+Q: How does the gut use active transport? | To absorb sugar into the blood when the blood already has a higher sugar concentration.
+Q: Why can't a cell carry out active transport if it can't respire? | Active transport needs energy, and respiration (in the mitochondria) releases it.
+Q: Which of diffusion, osmosis and active transport need energy from the cell? | Only active transport.
+Q: Which process moves water only? | Osmosis.
+SUM: Active transport moves substances against their concentration gradient, using energy from respiration.
+SUM: Root hair cells absorb mineral ions from dilute soil water by active transport; plants need the ions for healthy growth.
+SUM: The gut absorbs sugar into blood with a higher sugar concentration by active transport; cells use the sugar for respiration.
+SUM: Diffusion and osmosis go down a gradient with no energy needed; osmosis moves water only.
+SUM: Active transport goes against the gradient and needs energy, so it stops if a cell can't respire.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.3 "Active transport" (mineral ion uptake by root hairs and sugar absorption from the gut), and section 4.4.1.3 (plants use nitrate ions from the soil to make proteins) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 5.3 "Active Transport": moving a substance against its concentration gradient needs the cell's energy, usually ATP, and uses carrier proteins or pumps | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-3-active-transport
+SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": diffusion and osmosis move substances down their concentration gradients without the cell's energy | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+
+## Organisation and the digestive system
+TIER: AI-checked
+S: A human is built from trillions of cells, but they aren't just piled together: they are organised, level by level, into tissues, organs and organ systems that each do a job. The digestive system is a good example. This lesson covers the levels of organisation, and how the organs of the digestive system work together to break food down and get it into the blood.
+LV: GCSE · Foundation and Higher
+O: Describe how cells are organised into tissues, organs, organ systems and organisms
+O: Describe how the organs of the digestive system work together to digest food and absorb it into the blood
+REQ: aqa-gcse-biology:4.2.1.a @1
+REQ: aqa-gcse-biology:4.2.1.b @1
+REQ: aqa-gcse-biology:4.2.1.c @1
+REQ: aqa-gcse-biology:4.2.1.d @1
+REQ: aqa-gcse-biology:4.2.2.1.a @2
+REQ: aqa-gcse-biology:4.2.2.1.i @2
+PRE: Cell specialisation
+H: Levels of organisation @1
+HOOK: Your stomach, your heart and a leaf are all very different, but each is made of the same kind of building block. What is it, and how do you get from that to a whole organ?
+P: **Cells** are the basic building blocks of every living thing. In a multicellular organism they are organised into larger and larger units, each built from the one before:
+- A **tissue** is a group of cells, **similar in structure and function**, working together. Examples: muscle tissue, which contracts; glandular tissue, which makes and releases substances such as enzymes.
+- An **organ** is made of **several different tissues** working together to do a particular job. Examples: the stomach, the heart, a leaf. You can think of an organ as an **aggregation** (a gathering together) of tissues, each one performing its own specific part of the job.
+- An **organ system** is a group of organs that work together. Examples: the digestive system, the circulatory system.
+- Organ systems work together to make up the whole **organism**.
+D: bio-gcse-levels-of-organisation
+!: "A tissue is a group of different kinds of cell." The cells in a tissue are similar, with a similar structure and job. It is an organ that is made of different tissues.
+!: "An organ and an organ system are the same thing." An organ, such as the stomach, is one structure made of tissues. An organ system, such as the digestive system, is several organs working together.
+M1@1: Which of these is an organ? | The stomach | A muscle cell | Muscle tissue | The digestive system | The stomach is an organ: it is made of several tissues working together to do a job. A muscle cell is a cell, muscle tissue is a tissue, and the digestive system is an organ system.
+SEQ1@1: Put these levels of organisation in order, from the smallest to the largest. | Cell ; Tissue ; Organ ; Organ system ; Organism | Similar cells form a tissue; several tissues form an organ; organs work together as an organ system; organ systems together make up the organism.
+K: **Cells** → **tissues** (similar cells) → **organs** (several tissues) → **organ systems** (several organs) → **organism**.
+H: The digestive system @2
+P: The **digestive system** is an organ system: several organs work together to **digest** food, breaking it down, and **absorb** the products into the blood.
+P: Most of the food we eat is made of large molecules, such as starch, proteins and fats, which are **insoluble** and far too big to pass into the blood. **Digestive enzymes** break them down into **small, soluble** molecules that can pass into the blood.
+D: bio-gcse-digestion-absorption
+P: The main organs, in the order food passes through them:
+- **Mouth:** teeth break food into smaller pieces, and **salivary glands** release saliva, which contains an enzyme that starts digesting starch.
+- **Oesophagus:** a muscular tube that pushes food down to the stomach.
+- **Stomach:** muscular walls churn the food; it releases acid and an enzyme that starts digesting protein.
+- **Small intestine:** enzymes from the **pancreas** and from the small intestine itself finish digestion, and **bile** from the **liver** helps digest fats. The small soluble molecules are absorbed into the blood through the villi.
+- **Large intestine:** water is absorbed from the remaining material, and the waste is stored until it leaves the body.
+D: bio-gcse-digestive-system
+!: "Food is digested in the stomach, then simply leaves the body." Digestion is finished, and nearly all the products absorbed, in the small intestine. The large intestine mainly absorbs water.
+M2@2: Why must large food molecules be digested before they can be used by the body? | They are too big and insoluble to be absorbed into the blood | They contain no energy until they are digested | They would be destroyed by acid in the blood | Digestion makes them larger, so the body can store them | Large molecules such as starch, protein and fat are insoluble and too big to pass into the blood. Enzymes break them into small soluble molecules that can pass into the blood.
+M3@2: In which organ are most of the products of digestion absorbed into the blood? | Small intestine | Stomach | Large intestine | Oesophagus | Digestion is completed in the small intestine, and its villi absorb the small soluble molecules into the blood. The large intestine mainly absorbs water.
+SA2@2: Explain why the digestive system is described as an organ system. | The digestive system is made of several organs, such as the stomach, small intestine, pancreas and liver. These organs work together to do one job: to digest food and absorb the products into the blood. | Made of several organs (e.g. stomach, small intestine, pancreas, liver) ; The organs work together ; To digest food and absorb it into the blood
+K: The **digestive system** is an organ system: its organs work together to break large insoluble food molecules into **small soluble molecules**, which are **absorbed** into the blood in the **small intestine**.
+EXAM3#biology-u15-13-e1@1: Describe the difference between a tissue, an organ and an organ system, using an example of each. | 3 | A tissue is a group of cells, similar in structure and function,, such as muscle tissue. An organ is made of several tissues working together to do a particular job, such as the stomach. An organ system is a group of organs working together, such as the digestive system. | Tissue: group of similar cells, e.g. muscle tissue ; Organ: several tissues working together, e.g. stomach ; Organ system: several organs working together, e.g. the digestive system | Calling a tissue a group of different cells ; Giving the stomach as an organ system ; Giving definitions with no examples |  | One mark for each level, defined with a correct example. The commonest slip is to swap organ and organ system.
+EXAM2#biology-u15-13-e2@2: Explain why starch must be digested before it can be absorbed into the blood. | 2 | Starch molecules are large and insoluble, so they can't pass through the wall of the small intestine into the blood. Enzymes break starch down into small soluble sugar molecules, which can be absorbed. | Starch is a large / insoluble molecule (can't be absorbed) ; → Enzymes break it into small soluble sugars that can be absorbed | Saying starch is digested so it can give energy, with no mention of size or solubility ; Saying starch is absorbed in the large intestine ; Saying starch is broken down into amino acids |  | Two linked marks: the problem (large, insoluble) and the solution (small, soluble products that can be absorbed).
+EV: established | Similar cells form tissues; tissues form organs with distinct functions; organs work together as organ systems, which make up the organism.
+EV: established | Food passes from the mouth through the oesophagus to the stomach and small intestine, where enzymes from the pancreas and small intestine and bile from the liver complete digestion; the large intestine absorbs water and compacts the waste.
+T: Tissue | A group of cells, similar in structure and function,
+T: Organ | A structure made of several tissues working together to do a particular job
+T: Organ system | A group of organs working together, such as the digestive system
+T: Digestion | Breaking large insoluble food molecules down into small soluble ones
+T: Absorption | Small soluble molecules passing from the gut into the blood
+Q: What is a tissue? | A group of cells, similar in structure and function,.
+Q: What is an organ? | Several tissues working together to do a particular job.
+Q: What is an organ system? | A group of organs working together, such as the digestive system.
+Q: What do digestive enzymes do? | Break large insoluble food molecules into small soluble molecules that can pass into the blood.
+Q: Where are most products of digestion absorbed? | The small intestine.
+Q: What does the large intestine mainly absorb? | Water.
+SUM: Cells form tissues, tissues form organs, organs form organ systems, and organ systems make up the organism.
+SUM: The digestive system is an organ system: its organs cooperate to digest food and absorb the products.
+SUM: Enzymes break large insoluble molecules into small soluble ones, absorbed into the blood in the small intestine.
+SUM: Food passes through the mouth, oesophagus, stomach, small intestine and large intestine; the pancreas and liver add enzymes and bile.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.2.1 "Principles of organisation" and 4.2.2.1 "The human digestive system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 1.2 "Themes and Concepts of Biology": cells form tissues, tissues form organs, organs work together as organ systems | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology
+SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": mouth, oesophagus, stomach, small intestine (enzymes from the liver, small intestine and pancreas; villi) and large intestine (water absorbed) | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
+
+## Enzymes
+TIER: AI-checked
+S: Your body carries out thousands of chemical reactions every second, at body temperature, and almost every one is speeded up by an enzyme. This lesson explains how enzymes work using the lock and key model, why each one is so specific, how temperature and pH affect them, and how to measure the effect of pH on the enzyme amylase in a required practical.
+LV: GCSE · Foundation and Higher
+O: Describe what enzymes are, and use the lock and key model to explain how they work and why each is specific
+O: Explain how temperature and pH affect the activity of an enzyme
+O: Describe how to investigate the effect of pH on amylase, and calculate rates of reaction
+REQ: aqa-gcse-biology:4.2.2.1.b @1
+REQ: aqa-gcse-biology:4.2.2.1.e @1
+REQ: aqa-gcse-biology:4.2.2.1.f @1
+REQ: aqa-gcse-biology:4.2.2.1.c @1,2
+REQ: aqa-gcse-biology:4.2.2.1.RP5 @3
+REQ: aqa-gcse-biology:4.2.2.1.d @3
+PRE: Organisation and the digestive system
+H: How enzymes work @1
+HOOK: A key opens one lock, but not the lock next door. Before reading on, suggest why the enzyme that digests starch can't digest protein.
+P: **Enzymes** are **biological catalysts**: they speed up chemical reactions in living things without being used up. Enzymes are **proteins**, large molecules folded into a particular shape.
+P: Each enzyme has a region called its **active site**, with a very specific shape. The molecule the enzyme acts on, its **substrate**, fits into the active site. The enzyme then catalyses the reaction, the **products** are released, and the active site is free to work again.
+P: The **lock and key model** is a simplified way to picture this. The substrate is the key and the active site is the lock: only a substrate with the right shape fits. This explains why each enzyme catalyses only **one specific reaction**: an enzyme that breaks down starch has an active site that starch fits, which protein doesn't.
+D: bio-gcse-lock-and-key
+P: Enzymes are vital to **metabolism**, the sum of all the reactions in a cell or the body. They catalyse reactions that build large molecules from small ones, such as joining glucose molecules to make starch, as well as reactions that break large molecules down, such as digestion.
+!: "The enzyme is used up in the reaction." An enzyme is a catalyst: it comes out of the reaction unchanged and can catalyse the same reaction again and again.
+!: "Enzymes are alive and are killed by heat." Enzymes are protein molecules, not living things. High temperatures denature them: they change shape.
+M1@1: Why does an enzyme act on only one substrate? | Only that substrate fits the shape of its active site | The enzyme is used up after one reaction | Enzymes can only work on very small molecules | Each enzyme is made from that substrate | The active site has a specific shape, and only a substrate with a complementary shape fits it, like a key in a lock.
+MS1@1: Which statements about enzymes are true? | They are proteins ; They are biological catalysts ; Each has an active site with a specific shape | They are used up in the reactions they catalyse ; They are living organisms ; Each one can catalyse many different reactions | Enzymes are proteins that act as biological catalysts. Each has an active site that fits one substrate, and it is not used up, so it can be used again.
+K: **Enzymes** are protein **biological catalysts**. The **substrate** fits the **active site** like a key in a lock, so each enzyme catalyses one specific reaction.
+H: Temperature and pH @2
+P: Each enzyme works fastest at a particular temperature and pH, called its **optimum**.
+- **Temperature:** as the temperature rises towards the optimum, the enzyme and substrate molecules move faster and collide more often, so the reaction speeds up. Above the optimum, the enzyme's shape starts to change: the active site no longer fits the substrate, and the rate falls quickly.
+- **pH:** each enzyme has an optimum pH. If the pH is too far above or below it, the shape of the active site changes and the substrate no longer fits, so the rate falls.
+P: An enzyme whose active site has changed shape so much that the substrate can no longer fit is **denatured**. A denatured enzyme can't catalyse its reaction.
+D: bio-gcse-enzyme-denaturing
+!: "At high temperatures the enzyme works faster and faster." The rate rises only up to the optimum. Above it the enzyme starts to denature and the rate falls steeply.
+!: "Denatured enzymes have been killed." An enzyme isn't alive. Denaturing means its shape, and so its active site, has changed.
+M2@2: What happens to an enzyme when it is denatured? | Its active site changes shape, so the substrate no longer fits | It is used up in the reaction and turns into the products | It speeds up because its molecules have more kinetic energy | It splits into two smaller enzymes, which both still work | High temperature or the wrong pH changes the shape of the enzyme, including its active site, so the substrate can't fit and the reaction stops.
+SA3@2: Explain why the rate of an enzyme-controlled reaction falls when the temperature rises above the optimum. | Above the optimum temperature, the enzyme starts to change shape, including the shape of its active site. The substrate no longer fits the active site, so fewer substrate molecules can react. The enzyme becomes denatured, and the rate falls. | The enzyme / active site changes shape ; The substrate no longer fits the active site ; The enzyme is denatured, so the rate falls
+K: Each enzyme has an **optimum** temperature and pH. Too hot, or the wrong pH, changes the **shape of the active site**, so the substrate no longer fits: the enzyme is **denatured**.
+H: Required practical: amylase and pH @3
+P: **Amylase** breaks starch down into sugars. **Iodine solution** turns **blue-black** with starch, and stays **orange-brown** when no starch is left. So you can follow the reaction by testing the mixture for starch at regular intervals: a method called **continuous sampling**.
+D: bio-gcse-amylase-practical
+- Put a drop of iodine solution into each dip of a spotting tile.
+- Put starch solution, a **buffer** solution of one pH, and amylase solution in separate tubes in a **water bath** (for example at 35 °C), so they all reach the same temperature.
+- Mix the buffer and starch, then add the amylase and **start the timer**.
+- Every **30 seconds**, take a drop of the mixture and add it to a fresh drop of iodine on the tile.
+- When the iodine **no longer turns blue-black**, all the starch has been broken down. Record the time.
+- Repeat at other pH values, using fresh solutions each time.
+P: The **independent variable** is the pH, controlled by the buffer solutions. The **dependent variable** is the time taken for the starch to be completely broken down. Control variables include the temperature (the water bath), and the volumes and concentrations of the starch and amylase.
+P: The quicker the starch disappears, the faster the reaction. A rate is something that happens divided by the time it takes, so:
+E: rate = 1 ÷ time taken
+X: In a student's results, the starch was completely broken down in 50 seconds at pH 6 and in 200 seconds at pH 8. Calculate the rate at each pH.
+> pH 6: rate = 1 ÷ 50 = 0.02 per second.
+> pH 8: rate = 1 ÷ 200 = 0.005 per second.
+> 0.02 ÷ 0.005 = 4, so the reaction was four times faster at pH 6.
+!: "A longer time means a faster reaction." A longer time to break down the starch means a slower reaction: the rate is 1 ÷ time.
+NUM2@3: Starch was completely digested in 80 seconds. Calculate the rate of reaction, in per second. | 0.0125 | 0.0001 | per second | Rate = 1 ÷ time = 1 ÷ 80 = 0.0125 per second.
+M2@3: Why is a water bath used in the amylase practical? | To keep the temperature constant, as temperature also affects enzyme activity | To keep the pH of every tube the same, as the buffers can't do this | To stop the iodine solution on the spotting tile changing colour | To make the starch break down even when no amylase is added | Temperature affects the rate of an enzyme-controlled reaction, so it must be kept the same for a fair test of pH. The buffers control the pH.
+K: Amylase practical: **buffers** set the pH, a **water bath** keeps the temperature constant, and iodine on a spotting tile is tested **every 30 seconds** until it stays orange-brown. **Rate = 1 ÷ time**.
+EXAM3#biology-u15-14-e1@3: Describe a method to find out how pH affects how quickly amylase breaks down starch. | 4 | Put a drop of iodine solution in each dip of a spotting tile. Use a buffer to set the pH. Warm starch solution, the buffer and amylase solution in a water bath at a constant temperature. Mix them and start a timer. Every 30 seconds, add a drop of the mixture to the iodine and record the time when the iodine no longer turns blue-black. Repeat at different pH values with other buffers. | Use a buffer to set the pH, and repeat at different pH values ; Keep the temperature constant with a water bath ; Mix starch and amylase and start a timer ; Test drops with iodine every 30 seconds until it no longer turns blue-black, and record the time | Testing for starch with Benedict's solution ; Leaving out how the temperature is controlled ; Not saying how you know when the starch has gone |  | Each mark is for a step that makes the investigation work: setting the pH, controlling temperature, timing, and the iodine end point.
+EXAM3#biology-u15-14-e2@1: Explain, using the lock and key model, why amylase can break down starch but not protein. | 3 | Amylase has an active site with a specific shape. Starch has a shape that fits into the active site, like a key in a lock, so amylase can catalyse its breakdown. Protein has a different shape, so it doesn't fit the active site and can't be broken down by amylase. | The active site has a specific shape ; Starch fits the active site (like a key in a lock) ; Protein has a different shape, so it doesn't fit | Saying the protein is too big for the enzyme ; Saying amylase is used up by starch ; Describing the model without applying it to starch and protein |  | Apply the model: say what the lock and key stand for, and why one substrate fits and the other doesn't.
+EXAM2#biology-u15-14-e3@3: Calculate the rate of reaction if the starch was completely broken down in 120 seconds. Give your answer in standard form. | 2 | Rate = 1 ÷ 120 = 0.00833 per second. In standard form this is 8.3 × 10^-3 per second. | Rate = 1 ÷ 120 = 0.00833 ; 8.3 × 10^-3 per second (standard form) | Calculating 120 ÷ 1 = 120 ; Writing 0.83 × 10^-2, which isn't standard form ; Leaving out the unit |  | One mark for using rate = 1 ÷ time, one for writing it in standard form with one digit before the decimal point.
+EV: established | Enzymes are catalysts; the substrate binds at an active site whose specific shape and chemistry make each enzyme specific; temperatures or pH outside an enzyme's optimal range change the active site, and high temperatures denature enzymes.
+EV: established | The lock and key model is a simplified picture of enzyme action; the induced fit model describes it more accurately.
+EV: established | Iodine gives a blue-black colour with starch and stays brown when all the starch has been broken down, so testing samples at intervals shows when amylase has digested the starch.
+T: Enzyme | A protein that acts as a biological catalyst
+T: Catalyst | A substance that speeds up a reaction without being used up
+T: Active site | The part of an enzyme where the substrate fits
+T: Substrate | The molecule an enzyme acts on
+T: Denatured | Describes an enzyme whose active site has changed shape, so the substrate no longer fits
+T: Optimum | The temperature or pH at which an enzyme works fastest
+T: Metabolism | The sum of all the reactions in a cell or the body
+Q: What is an enzyme? | A protein that acts as a biological catalyst.
+Q: What is the active site? | The part of the enzyme the substrate fits into.
+Q: How does the lock and key model explain why enzymes are specific? | Only a substrate with the right shape fits the active site, like a key in a lock.
+Q: What does denatured mean? | The active site has changed shape, so the substrate no longer fits.
+Q: What two factors change the shape of an enzyme's active site? | High temperature and a pH too far from the optimum.
+Q: How is the end point found in the amylase practical? | Drops are tested with iodine; when it no longer turns blue-black, the starch has gone.
+Q: How do you calculate rate from the time taken? | Rate = 1 ÷ time.
+SUM: Enzymes are protein biological catalysts, involved in all of metabolism.
+SUM: The substrate fits the active site like a key in a lock, so each enzyme is specific.
+SUM: Each enzyme has an optimum temperature and pH; above the optimum temperature, or at the wrong pH, it denatures.
+SUM: Amylase practical: buffers set the pH, a water bath controls temperature, and iodine shows when the starch has gone.
+SUM: Rate of reaction = 1 ÷ time taken.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The human digestive system", including required practical 5 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": catalysts; substrates bind at the active site, whose specific environment makes enzymes specific; the lock-and-key model; temperature and pH outside the optimal range; denaturing | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Enzymes": buffers, water bath at 35 °C, iodine on a spotting tile, blue-black with starch and brown when it has gone | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+
+## Digestive enzymes and bile
+TIER: AI-checked
+S: Three groups of enzymes do almost all of digestion: one for carbohydrates, one for proteins and one for fats. This lesson covers what each breaks down and into what, where in the body each is made, how the body uses the products, and how bile from the liver helps fats to be digested.
+LV: GCSE · Foundation and Higher
+O: Recall what carbohydrases (amylase), proteases and lipases break down, the products, and where each is made, using word equations
+O: Describe how the body uses the products of digestion
+O: Explain how bile helps the digestion of fats
+REQ: aqa-gcse-biology:4.2.2.1.g @1
+REQ: aqa-gcse-biology:4.2.2.1.h @1
+REQ: aqa-gcse-biology:4.2.2.1.j @1
+REQ: aqa-gcse-biology:4.2.2.1.k @1
+REQ: aqa-gcse-biology:4.2.2.1.l @1
+REQ: aqa-gcse-biology:4.2.2.1.m @2
+REQ: aqa-gcse-biology:4.2.2.1.n @3
+PRE: Enzymes
+H: Three groups of digestive enzymes @1
+HOOK: A cheese sandwich contains starch, protein and fat. How many different enzymes do you think it takes to digest it, and why can't one enzyme do the whole job?
+P: Each food molecule needs its own kind of enzyme, because each enzyme's active site fits only one kind of substrate.
+- **Carbohydrases** break down **carbohydrates** into **simple sugars**. **Amylase** is the carbohydrase that breaks down **starch**.
+- **Proteases** break down **proteins** into **amino acids**.
+- **Lipases** break down **lipids** (fats and oils) into **glycerol** and **fatty acids**.
+P: You can sum each reaction up as a word equation. Word equations use the names of the substances; you won't need chemical symbol equations for these reactions.
+E: starch → sugars (catalysed by amylase)
+E: protein → amino acids (catalysed by protease)
+E: lipid → glycerol + fatty acids (catalysed by lipase)
+D: bio-gcse-digestive-enzymes
+!: "Lipase breaks fats down into fatty acids only." It produces glycerol as well as fatty acids.
+!: "Proteases break proteins into sugars." Proteins are made of amino acids, so that is what proteases break them into.
+M1@1: What are the products when lipase breaks down a lipid? | Glycerol and fatty acids | Amino acids | Simple sugars | Glucose and glycerol | Lipases break lipids (fats and oils) into glycerol and fatty acids. Amino acids come from proteins, and sugars from carbohydrates.
+MATCH1@1: Match each enzyme to the product it makes. | Amylase = Sugars ; Protease = Amino acids ; Lipase = Glycerol and fatty acids | Amylase, a carbohydrase, breaks starch into sugars; proteases break proteins into amino acids; lipases break lipids into glycerol and fatty acids.
+K: **Amylase** (a carbohydrase): starch → sugars. **Protease**: protein → amino acids. **Lipase**: lipid → glycerol + fatty acids.
+H: Where the enzymes are made @1
+P: Each digestive enzyme has a **site of production**, the gland or organ that makes it, and a place where its action happens, in the gut where the food is:
+- **Amylase** is made in the **salivary glands**, so starch digestion starts in the mouth, and in the **pancreas**, which releases more into the small intestine.
+- **Proteases** are made in the **stomach**, the **pancreas** and the **small intestine**. The stomach's protease starts protein digestion; those from the pancreas and small intestine finish it.
+- **Lipases** are made mainly in the **pancreas**, and released into the small intestine, where most fat is digested.
+P: So the pancreas makes all three kinds of enzyme, and the **small intestine** is where digestion is finished.
+D: bio-gcse-enzyme-sites
+!: "Digestive enzymes are made in the small intestine only." They are made in several places: the salivary glands, the stomach, the pancreas and the small intestine.
+M2@1: Which organ makes amylase, protease and lipase? | The pancreas | The stomach | The liver | The salivary glands | The pancreas makes all three and releases them into the small intestine. The stomach makes a protease, the salivary glands make amylase, and the liver makes bile, which is not an enzyme.
+K: **Amylase**: salivary glands and pancreas. **Protease**: stomach, pancreas, small intestine. **Lipase**: mainly the pancreas. Digestion is finished in the **small intestine**.
+H: Using the products, and bile @2
+P: Once absorbed into the blood, the small molecules from digestion are carried to cells, which use them to **build new carbohydrates, lipids and proteins**, the molecules the body needs to grow and repair itself. Some of the **glucose** is respired, to release energy.
+P: **Bile** is produced by the **liver** and kept in the **gall bladder**, which releases it into the small intestine. It is not an enzyme, but it helps fat digestion in two ways:
+- It is **alkaline**, so it **neutralises** the hydrochloric acid that comes from the stomach with the food. This gives the alkaline conditions that the enzymes in the small intestine need.
+- It **emulsifies** fat: it breaks large drops of fat into many **small droplets**. This gives a much **larger surface area** for lipase to act on.
+P: Together, the alkaline conditions and the larger surface area make **lipase** break down fat **faster**.
+D: bio-gcse-bile
+!: "Bile is an enzyme that digests fat." Bile contains no enzymes. It breaks fat into small droplets and neutralises acid; lipase does the digesting.
+!: "Bile breaks fat into glycerol and fatty acids." Emulsifying only breaks fat into smaller droplets of fat. Lipase breaks the fat molecules into glycerol and fatty acids.
+M3@3: How does bile help fats to be digested? | It emulsifies fat into small droplets, giving a larger surface area for lipase | It breaks fat molecules down into glycerol and fatty acids itself | It makes the small intestine acidic, the best pH for lipase to work | It carries the fat molecules across the gut wall into the blood | Bile breaks large fat drops into small droplets, so lipase has a much larger surface area to work on. It is alkaline, neutralising stomach acid, and contains no enzymes.
+SA2@3: Explain how bile increases the rate at which fat is digested. | Bile emulsifies fat, breaking large drops into small droplets, which gives a larger surface area for lipase to act on. Bile is also alkaline, so it neutralises the acid from the stomach, giving the alkaline conditions that lipase works best in. Both make lipase break the fat down faster. | Bile emulsifies fat into small droplets ; This increases the surface area for lipase ; Bile is alkaline and neutralises stomach acid, giving alkaline conditions for lipase
+M2@2: What happens to some of the glucose absorbed from the gut? | It is used in respiration to release energy | It is broken down into amino acids | It is turned into bile in the liver | It is digested again by amylase | Some glucose is used in respiration to release energy; the rest of the products of digestion become the building blocks of the body's own carbohydrates, lipids and proteins.
+K: Products of digestion build the body's own **carbohydrates, lipids and proteins**; some **glucose** is respired to release energy. **Bile** (made in the liver, kept in the gall bladder) is **alkaline**, neutralising stomach acid, and **emulsifies** fat, increasing the surface area for lipase.
+EXAM3#biology-u15-15-e1@3: Explain how bile helps the digestion of fat in the small intestine. | 4 | Bile comes from the liver and is kept in the gall bladder. Being alkaline, it neutralises the hydrochloric acid from the stomach, giving the alkaline conditions lipase needs. It emulsifies fat, breaking large drops into small droplets, which increases the surface area for lipase to act on. So lipase breaks fat down faster. | Bile is alkaline and neutralises the (hydrochloric) acid from the stomach ; Bile emulsifies fat into small droplets ; → Increasing the surface area for lipase ; → So lipase digests fat faster (alkaline conditions and larger surface area) | Saying bile is an enzyme ; Saying bile digests fat into glycerol and fatty acids ; Saying bile makes the intestine acidic |  | Two features of bile, each linked to its effect on lipase. Bile does not digest fat itself: that is lipase's job.
+EXAM2#biology-u15-15-e2@1: Describe what proteases do, and name two places where they are made. | 3 | Proteases break down proteins into amino acids. They are made in the stomach and the pancreas, and also in the small intestine. | Proteases break down proteins ; into amino acids ; Made in two of: stomach, pancreas, small intestine | Saying proteases break down protein into sugars ; Naming the liver as a source of proteases ; Naming the salivary glands as a source of proteases |  | Three separate points: what is broken down, what it becomes, and where the enzymes are made. The liver makes bile, not enzymes.
+EV: established | Amylase from the salivary glands and the pancreas breaks starch down; proteases from the stomach (pepsin), the pancreas and the small intestine break proteins into amino acids; pancreatic lipase digests most lipids in the small intestine.
+EV: established | Bile is produced by the liver and kept in the gall bladder; it emulsifies fat, breaking large globules into small ones.
+T: Carbohydrase | An enzyme that breaks down carbohydrates into simple sugars
+T: Amylase | A carbohydrase that breaks down starch into sugars
+T: Protease | An enzyme that breaks down proteins into amino acids
+T: Lipase | An enzyme that breaks down lipids into glycerol and fatty acids
+T: Bile | An alkaline liquid made by the liver and kept in the gall bladder that emulsifies fat
+T: Emulsify | To break large drops of fat into many small droplets
+Q: What does amylase break down, and into what? | Starch into sugars.
+Q: What do proteases produce? | Amino acids.
+Q: What does lipase break lipids into? | Glycerol and fatty acids.
+Q: Where is amylase made? | Salivary glands and pancreas.
+Q: Where are proteases made? | Stomach, pancreas and small intestine.
+Q: Where is bile made and stored? | Made in the liver, kept in the gall bladder.
+Q: Give two ways bile helps fat digestion. | It neutralises stomach acid (it is alkaline), and emulsifies fat to increase the surface area for lipase.
+Q: What does the body do with the products of digestion? | They become the body's own carbohydrates, lipids and proteins; some glucose is respired to release energy.
+SUM: Carbohydrases such as amylase break carbohydrates into sugars; proteases break proteins into amino acids; lipases break lipids into glycerol and fatty acids.
+SUM: Amylase is made in the salivary glands and pancreas; proteases in the stomach, pancreas and small intestine; lipase mainly in the pancreas.
+SUM: Absorbed products become the body's own carbohydrates, lipids and proteins; some glucose is respired to release energy.
+SUM: Bile, from the liver and kept in the gall bladder, neutralises stomach acid and emulsifies fat, so lipase works faster.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The human digestive system" (the three groups of enzymes and their products; the uses of the products; bile) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": salivary and pancreatic amylase; pepsin in the stomach and proteases from the pancreas and peptidases reduce proteins to amino acids; pancreatic lipase; bile from the liver, kept in the gallbladder, emulsifies lipids | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
+
+## Food tests
+TIER: AI-checked
+S: Which foods contain starch, sugar, protein or fat? You can find out with a few simple chemical tests, each with its own reagent and colour change. In this required practical you prepare a food sample and test it for each nutrient, recognise positive and negative results, and work safely with the reagents.
+LV: GCSE · Foundation and Higher
+O: Describe how to test foods for sugars, starch, protein and lipids, and recognise a positive result for each
+O: Describe how to prepare a food sample, and use the results of the tests to draw conclusions safely
+REQ: aqa-gcse-biology:4.2.2.1.RP4 @1,2
+PRE: Digestive enzymes and bile
+H: The four food tests @1
+HOOK: A sample of milk is tested and turns purple with one reagent. Which nutrient does that show, and which other tests would you do on milk?
+P: Each test uses a reagent that reacts with one kind of nutrient and gives a colour change:
+- **Sugars: Benedict's test.** Add Benedict's solution, which is blue, and heat the tube in a water bath at about 65 °C or above for a few minutes. If a sugar such as glucose is present, the colour changes to **green, yellow, orange or brick red**; the more sugar, the further along that range it goes. If there is none, it stays blue.
+- **Starch: iodine test.** Add a few drops of iodine solution, which is orange-brown. If starch is present it turns **blue-black**.
+- **Protein: Biuret test.** Add Biuret solution (or Biuret A then Biuret B), which is blue. If protein is present it turns **purple** (lilac).
+- **Lipids: ethanol (emulsion) test.** Shake the sample with ethanol, then add water. If lipids are present, a **cloudy white layer** forms.
+D: bio-gcse-food-tests
+P: Not every sugar gives a positive Benedict's test. Glucose, maltose and lactose do; **sucrose**, ordinary table sugar, does not.
+!: "Use iodine to test for sugar." Iodine tests for starch. Sugars are tested with Benedict's solution, which must be heated.
+!: "Benedict's works without heating." Benedict's solution must be heated in a water bath, or the colour won't change even if sugar is there.
+M1@1: A food sample turns blue-black with iodine solution. What does this show? | Starch is present | Protein is present | Sugar is present | Lipid is present | Iodine solution turns from orange-brown to blue-black when starch is present. Protein is shown by Biuret, sugar by Benedict's and lipid by ethanol.
+MATCH2@1: Match each test to its positive result. | Benedict's (heated) = Green, yellow, orange or brick red ; Iodine = Blue-black ; Biuret = Purple ; Ethanol = Cloudy white layer | Benedict's shows sugars, iodine starch, Biuret protein, and the ethanol test lipids.
+M2@1: Which test needs the tube to be heated in a water bath? | Benedict's, for sugars | Iodine, for starch | Biuret, for protein | Ethanol, for lipids | Benedict's solution only changes colour with sugar when it is heated, at about 65 °C or above. The other three tests work at room temperature.
+K: **Benedict's** (heated): sugars → green/yellow/orange/**brick red**. **Iodine**: starch → **blue-black**. **Biuret**: protein → **purple**. **Ethanol**: lipids → **cloudy white layer**.
+H: Doing the practical safely @2
+P: Solid food must first be made into a solution the reagents can mix with:
+D: bio-gcse-food-sample
+- Grind the food with a little **distilled water** using a pestle and mortar.
+- Stir well, then **filter** the mixture to get a clear solution.
+- Put a sample of the solution into a separate test tube for each test.
+P: Safety:
+- **Biuret solution** contains copper sulfate, which is poisonous, and sodium hydroxide, which is corrosive: wear eye protection and wash off any spills.
+- **Ethanol** is highly flammable: keep it away from flames, including the Bunsen burner used to heat the water bath.
+- Take care with the hot water bath.
+P: To draw a conclusion, compare each tube with the colour of the reagent itself: only a colour change counts as a positive result. A food can contain several nutrients, so it can test positive in more than one test.
+D: bio-gcse-benedicts-test
+!: "Testing a solid lump of food is fine." The reagents need to mix with the food, so grind it with water and filter it first.
+M3@2: Why must ethanol be kept away from the Bunsen burner? | It is highly flammable | It is poisonous | It reacts with the water bath | It stops Benedict's solution working | Ethanol catches fire easily, so it must be kept away from any flame, including the one used to heat the water bath for the Benedict's test.
+SA2@2: Describe how to test a sample of bread for starch and for sugar. | Grind the bread with distilled water and filter it. For starch, add a few drops of iodine solution to one sample: it turns blue-black if starch is present. For sugar, add Benedict's solution to another sample and heat it in a water bath: a green, yellow, orange or brick red colour shows sugar. | Grind with water (and filter) to make a solution ; Add iodine solution: blue-black shows starch ; Add Benedict's solution and heat in a water bath: green/yellow/orange/brick red shows sugar
+K: Grind food with **water** and **filter** it, then test separate samples. **Biuret** is poisonous and corrosive; **ethanol** is flammable; take care with the hot water bath.
+EXAM3#biology-u15-16-e1@1: Describe how you would test a food sample for protein, starch and sugar. | 6 | Grind the food with distilled water and filter it. For protein, add Biuret solution: it turns purple if protein is present. For starch, add iodine solution: it turns blue-black if starch is present. For sugar, add Benedict's solution and heat in a water bath at 65 °C or above: it turns green, yellow, orange or brick red if sugar is present. | Grind the food with water (and filter) ; Protein: add Biuret solution ; It turns purple ; Starch: add iodine solution, which turns blue-black ; Sugar: add Benedict's solution and heat in a water bath ; It turns green, yellow, orange or brick red | Using iodine to test for sugar ; Not heating Benedict's solution ; Describing iodine's positive result as purple |  | For full marks, describe all three tests: the reagent and the positive result for each, plus heating for Benedict's. Mixing up the tests is the commonest error.
+EXAM2#biology-u15-16-e2@2: Suggest why a food sample containing only sucrose does not give a positive Benedict's test. | 2 | Benedict's solution only gives a colour change with some sugars, such as glucose. Sucrose is a sugar that does not react with Benedict's solution, so the colour stays blue even though sugar is present. | Benedict's only reacts with some sugars (e.g. glucose) ; → Sucrose doesn't react, so the colour stays blue | Saying sucrose isn't a sugar ; Saying the sample wasn't heated enough, with no mention of sucrose ; Saying Benedict's tests for starch |  | Suggest questions reward reasoning from what you know: link the result to the kind of sugar.
+EV: established | Benedict's solution heated at 65 °C or above turns green, yellow, orange or brick red with reducing sugars such as glucose, maltose and lactose, but not with sucrose; iodine turns blue-black with starch; Biuret turns purple or lilac with protein; shaking a lipid with ethanol and water gives a cloudy layer.
+EV: established | Biuret solution contains copper sulfate, which is poisonous, and sodium hydroxide, which is corrosive; ethanol is highly flammable.
+T: Reagent | A substance added to test for another substance
+T: Benedict's solution | A blue reagent that, when heated, changes colour if certain sugars are present
+T: Iodine solution | An orange-brown reagent that turns blue-black with starch
+T: Biuret solution | A blue reagent that turns purple with protein
+T: Emulsion test | Shaking a sample with ethanol and water; a cloudy white layer shows lipids
+Q: What is the test for sugars, and the positive result? | Benedict's solution, heated in a water bath: green, yellow, orange or brick red.
+Q: What is the test for starch, and the positive result? | Iodine solution: orange-brown to blue-black.
+Q: What is the test for protein, and the positive result? | Biuret solution: blue to purple.
+Q: What is the test for lipids, and the positive result? | Shake with ethanol, add water: a cloudy white layer.
+Q: Which test needs heating? | Benedict's test.
+Q: How is solid food prepared for testing? | Grind it with distilled water and filter it.
+Q: Name a sugar that doesn't give a positive Benedict's test. | Sucrose.
+SUM: Sugars: Benedict's solution, heated, turns green, yellow, orange or brick red; sucrose doesn't react.
+SUM: Starch: iodine turns blue-black. Protein: Biuret turns purple. Lipids: ethanol then water gives a cloudy white layer.
+SUM: Grind food with water and filter it before testing.
+SUM: Biuret is poisonous and corrosive; ethanol is highly flammable.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1, required practical 4 (food tests) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Food tests": methods for Benedict's, iodine, ethanol and Biuret tests; sample preparation with pestle, mortar and filter; sucrose is not a reducing sugar; Biuret and ethanol hazards | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: AQA, GCSE Combined Science: Trilogy 8464/B/1H mark scheme, June 2021: Biuret turns purple or lilac; iodine turns blue-black; Benedict's heated at 65 °C or above in a water bath turns brick red, orange, brown, green or yellow | standard | 2021-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-8464B1H-MS-NOV21.PDF
+
+## The heart and lungs
+TIER: AI-checked
+S: Every minute your heart pumps your whole blood supply around your body, and twice through itself. This lesson follows blood through the heart and its two circuits, one to the lungs and one to the rest of the body, explains how the heartbeat is kept in time by a natural pacemaker, and shows how the lungs are adapted to get oxygen into the blood.
+LV: GCSE · Foundation and Higher
+O: Describe the structure of the heart and explain how its double circulatory system works
+O: Describe how the resting heart rate is controlled, and what artificial pacemakers do
+O: Describe the structure of the lungs and explain how they are adapted for gas exchange
+REQ: aqa-gcse-biology:4.2.2.2.b @1
+REQ: aqa-gcse-biology:4.2.2.2.c @2
+REQ: aqa-gcse-biology:4.2.2.2.a @1,3
+PRE: Organisation and the digestive system
+H: The heart and the double circulation @1
+HOOK: Fish have a heart that pumps blood through the gills and then straight on round the body. Humans have a heart that sends blood to the lungs, then back to the heart, before pumping it round the body. Why might going back to the heart be an advantage?
+P: The **heart** is an organ, made mostly of muscle, that pumps blood around the body. It has **four chambers**: two upper **atria** (one is an atrium), which receive blood, and two lower **ventricles**, which pump it out. **Valves** between the chambers, and where blood leaves the heart, stop blood flowing backwards.
+P: Humans have a **double circulatory system**: blood passes through the heart **twice** on each complete trip round the body.
+- The **right ventricle** sends blood to the **lungs**, and there the blood picks up oxygen and gets rid of carbon dioxide.
+- The **left ventricle** pumps the oxygenated blood out to the **rest of the body**.
+P: So the right side of the heart always holds **deoxygenated blood**, low in oxygen, coming back from the **body cells**; the left side holds **oxygenated blood** coming back from the lungs.
+D: bio-gcse-double-circulation
+P: The path through the heart: blood from the body enters the **right atrium** through the **vena cava**, passes to the right ventricle, and is pumped through the **pulmonary artery** to the lungs. It comes back in the **pulmonary vein** to the **left atrium**, passes to the left ventricle, and is pumped out through the **aorta**.
+D: bio-gcse-heart-path
+P: The wall of the left ventricle is **thicker** and more muscular than the right, because it has to pump blood all the way round the body, not just to the lungs next door.
+!: "The left side of the heart is on your left in a diagram." Heart diagrams are drawn as if you were facing the person, so the left side of the heart appears on the right of the diagram.
+!: "Blood goes to the lungs, then straight on to the body." In a double circulation the blood returns to the heart after the lungs, and is pumped again before it goes round the body.
+M1@1: Which chamber pumps blood to the lungs? | The right ventricle | The left ventricle | The right atrium | The left atrium | The right ventricle pumps blood through the pulmonary artery to the lungs. The left ventricle pumps blood round the body; the atria receive blood.
+SEQ1@1: Put these in the order blood passes through them, starting from the body. | Vena cava ; Right atrium ; Right ventricle ; Pulmonary artery ; Lungs ; Pulmonary vein ; Left atrium ; Left ventricle ; Aorta | Blood returns from the body to the right side of the heart, goes to the lungs, comes back to the left side, and is pumped out through the aorta.
+M2@1: Why is the wall of the left ventricle thicker than the wall of the right ventricle? | It pumps blood all round the body, not just to the lungs | It holds a much larger volume of blood than the right | It carries blood that has no oxygen in it at all | It is the chamber where the heartbeat begins | The left ventricle has to pump blood further, all round the body, so it needs more muscle; the right only pumps blood to the nearby lungs.
+K: The heart has two **atria** and two **ventricles**, with **valves** to stop backflow. In the **double circulation**, the **right ventricle** sends blood to the **lungs** and the **left ventricle** pumps it to the rest of the body.
+H: The heartbeat @2
+P: The heart keeps beating without any signal from the brain. Its natural **resting heart rate** is set by a small group of cells in the wall of the **right atrium**, acting as a natural **pacemaker**. They send out electrical signals that spread through the heart muscle and make it contract.
+P: If these cells don't work properly, the heartbeat can become too slow or irregular. An **artificial pacemaker** is a small **electrical device**, fitted under the skin with a wire to the heart, that sends regular signals to correct the heart rate.
+D: bio-gcse-pacemaker
+!: "The brain makes every heartbeat." The beat starts in the heart's own pacemaker cells in the right atrium; the brain can only speed it up or slow it down.
+M3@2: Where are the cells that control the natural resting heart rate? | In the right atrium | In the left ventricle | In the aorta | In the brain | A group of cells in the wall of the right atrium acts as the natural pacemaker, sending electrical signals that make the heart contract.
+SA2@2: Explain what an artificial pacemaker is used for. | An artificial pacemaker is an electrical device fitted to the heart. It is used when the natural pacemaker cells in the right atrium don't work properly, to correct an irregular or too-slow heart rate by sending regular electrical signals. | An electrical device ; Corrects an irregular heart rate ; Used when the natural pacemaker cells don't work properly
+K: A group of **pacemaker cells** in the **right atrium** sets the resting heart rate. An **artificial pacemaker** is an electrical device that corrects an irregular heart rate.
+H: The lungs @3
+P: Air is breathed in through the **trachea**, which divides into two **bronchi**, one to each lung. These branch into smaller and smaller tubes, the **bronchioles**, which end in millions of tiny air sacs, the **alveoli**. Each alveolus is surrounded by a network of **capillaries**.
+D: bio-gcse-airways
+P: Oxygen **diffuses** from the air in the alveoli into the blood, and carbon dioxide diffuses from the blood into the alveoli, to be breathed out. The lungs are adapted to make this fast:
+- **A very large surface area:** there are millions of alveoli in each lung.
+- **Thin walls:** the walls of the alveoli and of the capillaries are each just one cell thick, so the diffusion distance is short.
+- **A good blood supply:** the capillary network carries oxygen away and brings carbon dioxide, keeping the **concentration gradients** steep.
+- **Ventilation:** breathing keeps replacing the air in the alveoli, which also keeps the gradients steep.
+!: "Air passes into the blood through the trachea." The trachea, bronchi and bronchioles just carry air. Gas exchange happens only across the walls of the alveoli.
+M4@3: Why is it useful that the walls of the alveoli are only one cell thick? | Gases have a short distance to diffuse | It lets the lungs hold more air | It stops the alveoli from bursting | It makes the blood flow more slowly past them | A thin wall means a short diffusion distance, so oxygen and carbon dioxide diffuse across quickly.
+SA3@3: Explain two ways the alveoli are adapted for efficient gas exchange. | There are millions of alveoli, giving a very large surface area for diffusion. Their walls are one cell thick, so gases only have a short distance to diffuse. They are surrounded by many capillaries, which keep the concentration gradient steep. | Millions of alveoli give a large surface area ; Thin walls give a short diffusion distance ; Many capillaries keep a steep concentration gradient
+K: Air flows down the **trachea**, **bronchi** and **bronchioles** to the **alveoli**. A **large surface area**, **thin walls**, a rich **blood supply** and **ventilation** make gas exchange fast.
+EXAM3#biology-u15-17-e1@1: Describe how blood flows through the heart and lungs in the double circulatory system. | 4 | Blood from the body enters the right atrium and passes to the right ventricle. The right ventricle pumps it to the lungs, where it picks up oxygen. The blood returns to the left atrium, then the left ventricle pumps it round the rest of the body. So the blood passes through the heart twice. | Blood from the body enters the right side of the heart ; The right ventricle pumps it to the lungs, where it picks up oxygen ; It returns to the left side, and the left ventricle pumps it round the body ; → So the blood passes through the heart twice | Saying the left ventricle pumps blood to the lungs ; Saying blood goes from the lungs straight to the body ; Mixing up atria and ventricles |  | Follow the blood in order, naming which ventricle pumps where, and link the route to the idea of passing through the heart twice.
+EXAM2#biology-u15-17-e2@3: Explain how the alveoli are adapted for gas exchange. | 3 | There are millions of alveoli, giving a large surface area. The walls of the alveoli and capillaries are thin, giving a short diffusion distance. A good blood supply keeps the concentration gradient steep, so oxygen diffuses into the blood quickly. | Large surface area (millions of alveoli) ; Thin walls, so a short diffusion distance ; Good blood supply keeps a steep concentration gradient | Saying the alveoli have thick walls to stop them bursting ; Describing the trachea instead of the alveoli ; Naming features without saying how they help diffusion |  | Each mark is for a feature linked to why it speeds up diffusion.
+EV: established | Mammals have a double circulation: the right side of the heart pumps blood to the lungs (pulmonary circuit) and the left side pumps it to the rest of the body (systemic circuit); the left ventricle wall is thicker because it pumps blood further.
+EV: established | The heartbeat starts at the sinoatrial node, the heart's natural pacemaker in the wall of the right atrium, which sends electrical signals through the heart muscle.
+EV: established | Gas exchange happens in the alveoli, whose huge number gives a large surface area and whose walls are one cell thick, with a dense capillary network.
+T: Atrium | An upper chamber of the heart, which receives blood (plural atria)
+T: Ventricle | A lower chamber of the heart, which pumps blood out
+T: Double circulatory system | A system in which blood passes through the heart twice on each circuit of the body
+T: Pacemaker | Cells in the right atrium that set the resting heart rate; or an electrical device that corrects it
+T: Alveoli | Tiny air sacs in the lungs where gas exchange happens
+T: Bronchioles | Small branching tubes that carry air to the alveoli
+Q: How many chambers does the heart have? | Four: two atria and two ventricles.
+Q: Where does the right ventricle pump blood? | To the lungs.
+Q: Where does the left ventricle pump blood? | Round the rest of the body.
+Q: Why is it called a double circulation? | Blood passes through the heart twice on each trip round the body.
+Q: What controls the natural resting heart rate? | A group of pacemaker cells in the right atrium.
+Q: What is an artificial pacemaker? | An electrical device that corrects an irregular heart rate.
+Q: Where does gas exchange happen in the lungs? | In the alveoli.
+Q: Give three adaptations of the alveoli. | Large surface area, thin walls, good blood supply.
+SUM: The heart has two atria and two ventricles, with valves to stop backflow.
+SUM: In the double circulation, the right ventricle sends blood to the lungs and the left ventricle pumps it round the body.
+SUM: Pacemaker cells in the right atrium set the resting heart rate; artificial pacemakers correct irregular rhythms.
+SUM: Air reaches the alveoli through the trachea, bronchi and bronchioles.
+SUM: Alveoli have a large surface area, thin walls and a good blood supply for fast diffusion.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.2 "The heart and blood vessels" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": the path through the right atrium and ventricle to the pulmonary circuit and back to the left atrium and ventricle and the aorta; thinner right ventricle wall; one-way valves; the internal pacemaker at the sinoatrial node near the wall of the right atrium | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
+SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": trachea, bronchi, bronchioles and alveoli; alveolar walls typically one cell thick; large surface area for diffusion | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
+SRC: OpenStax, Biology 2e, section 40.1 "Overview of the Circulatory System": pulmonary and systemic circulation, and double circulation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system
+
+## Blood vessels
+TIER: AI-checked
+S: Your blood travels through tens of thousands of kilometres of tubes, but there are only three kinds: arteries, veins and capillaries. Each has a structure that suits its job. This lesson compares them, and shows how to calculate a rate of blood flow.
+LV: GCSE · Foundation and Higher
+O: Name the three types of blood vessel and explain how the structure of each is related to its function
+O: Calculate the rate of blood flow
+REQ: aqa-gcse-biology:4.2.2.2.d @1
+REQ: aqa-gcse-biology:4.2.2.2.e @1
+REQ: aqa-gcse-biology:4.2.2.2.f @2
+PRE: The heart and lungs
+H: Arteries, veins and capillaries @1
+HOOK: If you cut an artery, blood spurts out in pulses. If you cut a vein, it flows out steadily. What does that tell you about the blood inside each?
+P: Blood leaves the heart in **arteries**, which branch into tiny **capillaries** in every tissue. Capillaries join up again into **veins**, which carry the blood back to the heart.
+D: bio-gcse-vessel-circuit
+- **Arteries** carry blood **away from the heart**, at **high pressure**. They have **thick walls** with layers of **muscle and elastic fibres**, which let them withstand the pressure and stretch and recoil with each heartbeat. The channel the blood flows through, the **lumen**, is narrow.
+- **Veins** carry blood **back to the heart**, at **low pressure**. Their walls are **thinner**, with a **wide lumen** that lets blood flow easily. They have **valves**: when blood flows towards the heart the valve opens, and if blood starts to flow backwards it fills the valve's flaps, so the valve closes.
+- **Capillaries** are tiny vessels that run between the cells of every tissue. Their walls are just **one cell thick**, so substances such as oxygen and glucose diffuse quickly into the cells, and waste such as carbon dioxide diffuses out. There are so many of them that every cell is close to one.
+D: bio-gcse-blood-vessels
+D: bio-gcse-vein-valves
+!: "Arteries carry oxygenated blood and veins carry deoxygenated blood." Usually, but the rule is about direction: arteries carry blood away from the heart. The pulmonary artery carries deoxygenated blood to the lungs, and the pulmonary vein brings oxygenated blood back.
+!: "Veins have thick walls to keep the blood moving." Veins have thin walls; the blood is at low pressure. Valves keep it moving in the right direction.
+M1@1: Which vessels have valves to stop blood flowing backwards? | Veins | Arteries | Capillaries | All three types of vessel | Blood in veins is at low pressure, so veins have valves to stop it flowing backwards. Arteries rely on the high pressure from the heart.
+MATCH1@1: Match each blood vessel to a feature of its structure. | Artery = Thick muscular, elastic wall ; Vein = Thin wall and valves ; Capillary = Wall one cell thick | Arteries withstand high pressure; veins carry low-pressure blood back to the heart; capillaries let substances diffuse in and out of cells.
+SA3@1: Explain how the structure of a capillary is related to its function. | Capillaries exchange substances between the blood and the cells. Their walls are only one cell thick, so the diffusion distance is short and substances such as oxygen and glucose diffuse quickly. They are narrow and very numerous, so every cell is close to one. | The function is exchange of substances with cells ; The wall is one cell thick, giving a short diffusion distance ; There are many capillaries, so every cell is close to one
+M2@1: Why do arteries have thick, elastic walls? | To withstand the high pressure of blood pumped from the heart | To let substances diffuse quickly into the cells | To carry blood back to the heart at low pressure | To stop the blood clotting inside them | Blood leaves the heart at high pressure; thick, muscular, elastic walls withstand it and stretch and recoil with each beat.
+K: **Arteries**: away from the heart, high pressure, **thick muscular elastic walls**. **Veins**: back to the heart, low pressure, **thin walls, wide lumen, valves**. **Capillaries**: walls **one cell thick** for exchange.
+H: Rate of blood flow @2
+P: A **rate** tells you how much of something happens in a given time. It is a **compound measure**: it combines two measurements, here a volume and a time. For calculations of the rate of blood flow, divide the volume of blood by the time it took to flow:
+E: rate of blood flow = volume of blood ÷ time
+X: 1300 ml of blood flowed through an artery in 2 minutes. Calculate the rate of blood flow.
+> rate = volume ÷ time
+> rate = 1300 ÷ 2 = 650
+> The rate of blood flow is 650 ml/min.
+!: "Rate = time ÷ volume." Divide the volume by the time, and always give the unit, such as ml/min.
+NUM2@2: 3000 ml of blood flowed through a vessel in 4 minutes. Calculate the rate of blood flow in ml/min. | 750 | 1 | ml/min | Rate = volume ÷ time = 3000 ÷ 4 = 750 ml/min.
+NUM3@2: Blood flowed through a vein at 120 ml/min. Calculate the volume that flowed in 15 minutes, in ml. | 1800 | 1 | ml | Volume = rate × time = 120 × 15 = 1800 ml.
+K: **Rate of blood flow = volume of blood ÷ time**, with a unit such as ml/min.
+EXAM3#biology-u15-18-e1@1: Compare the structure of arteries and veins, and explain the differences. | 4 | Arteries have thick, muscular, elastic walls because they carry blood at high pressure away from the heart. Veins have thinner walls and a wider lumen because the blood in them is at low pressure. Veins have valves to stop the low-pressure blood flowing backwards, but arteries don't need them. | Arteries have thicker (muscular, elastic) walls ; → Because blood in arteries is at high pressure ; Veins have valves ; → To stop low-pressure blood flowing backwards | Saying veins have thicker walls ; Saying arteries have valves ; Describing the vessels without explaining any difference |  | Compare means a difference in each statement; explain means a reason for each.
+EXAM2#biology-u15-18-e2@2: Calculate the rate of blood flow when 2.4 litres of blood flows through the heart in 30 seconds. Give your answer in litres per minute. | 2 | 30 seconds is 0.5 minutes. Rate = 2.4 ÷ 0.5 = 4.8 litres per minute. | 30 seconds = 0.5 minutes ; Rate = 2.4 ÷ 0.5 = 4.8 litres per minute | Dividing 2.4 by 30 and giving 0.08 as litres per minute ; Multiplying the volume by the time ; Leaving out the unit |  | Convert the time to minutes first, then divide the volume by the time.
+EV: established | Arteries carry blood away from the heart and have thicker smooth muscle and connective tissue than veins, to cope with the higher pressure; veins carry blood back to the heart and have valves to prevent backflow; capillary walls are a single layer of cells, where substances are exchanged with the tissues.
+T: Artery | A blood vessel that carries blood away from the heart
+T: Vein | A blood vessel that carries blood back to the heart
+T: Capillary | A tiny blood vessel with walls one cell thick, where substances are exchanged with cells
+T: Lumen | The space inside a blood vessel that the blood flows through
+T: Valve | A flap that lets blood flow in one direction only
+Q: Which vessels carry blood away from the heart? | Arteries.
+Q: Which vessels have valves? | Veins.
+Q: Why are capillary walls one cell thick? | To give a short diffusion distance for exchange with cells.
+Q: Why do arteries have thick, elastic walls? | To withstand high-pressure blood from the heart.
+Q: How do you calculate the rate of blood flow? | Volume of blood ÷ time.
+SUM: Arteries carry blood away from the heart at high pressure, and have thick, muscular, elastic walls.
+SUM: Veins carry blood back to the heart at low pressure, with thin walls, a wide lumen and valves.
+SUM: Capillaries have walls one cell thick, where substances are exchanged with cells.
+SUM: Rate of blood flow = volume ÷ time.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.2 "The heart and blood vessels" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": arteries have thicker smooth muscle and connective tissue than veins for higher pressure; elastic fibres; veins have valves to prevent backflow; capillaries are a single layer of cells where exchange takes place | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
+
+## Blood
+TIER: AI-checked
+S: Blood looks like a simple red liquid, but under a microscope it is a tissue full of cells, each doing a different job. This lesson covers the four parts of blood (plasma, red cells, white cells and platelets), what each does, and how to recognise the cells and say how each suits its job.
+LV: GCSE · Foundation and Higher
+O: Name the components of blood and describe the function of each
+O: Recognise red and white blood cells and platelets, and explain how each is suited to its job
+REQ: aqa-gcse-biology:4.2.2.3.a @1
+REQ: aqa-gcse-biology:4.2.2.3.b @1
+REQ: aqa-gcse-biology:4.2.2.3.c @2
+PRE: Blood vessels
+H: What blood is made of @1
+HOOK: If you leave a tube of blood to stand, or spin it, it separates: a straw-coloured liquid on top and a dark red layer at the bottom. What do you think each layer is?
+P: **Blood** is a **tissue**. It is made of a liquid, the **plasma**, with three kinds of component floating in it: **platelets**, **red blood cells** and **white blood cells**.
+- **Plasma** is a pale yellow liquid, mostly water. It carries dissolved substances around the body: products of digestion such as glucose and amino acids, carbon dioxide from the cells to the lungs, urea from the liver to the kidneys, and hormones. It also carries the blood cells.
+- **Red blood cells** carry **oxygen** from the lungs to the cells of the body.
+- **White blood cells** are part of the **immune system**: they defend the body against pathogens.
+- **Platelets** are small fragments of cells. They help the blood to **clot** at a wound, which stops bleeding and stops microorganisms getting in.
+D: bio-gcse-blood-components
+!: "Blood is just a liquid, not a tissue." Blood is a tissue: a group of cells, suspended in plasma, working together.
+!: "Platelets are a kind of white blood cell." Platelets are small fragments of cells, with no nucleus, and their job is clotting.
+M1@1: What is the function of platelets? | To help the blood clot | To carry oxygen | To destroy pathogens | To carry dissolved glucose | Platelets are cell fragments that help blood clot at a wound. Red cells carry oxygen, white cells fight pathogens, and plasma carries dissolved substances.
+MATCH1@1: Match each part of blood to its function. | Plasma = Carries dissolved substances ; Red blood cells = Carry oxygen ; White blood cells = Defend against pathogens ; Platelets = Help blood clot | Each component of blood has a different job.
+M2@1: Which substance is carried dissolved in the plasma, rather than by a blood cell? | Carbon dioxide | Oxygen, carried by haemoglobin | Platelets | Antibodies made inside red blood cells | Plasma carries dissolved substances such as carbon dioxide, glucose and urea. Oxygen is carried by haemoglobin in red blood cells.
+K: Blood is a **tissue**: **plasma** carries dissolved substances; **red blood cells** carry oxygen; **white blood cells** defend against pathogens; **platelets** help blood clot.
+H: Adapted blood cells @2
+P: **Red blood cells** are adapted to carry oxygen:
+- They are a **biconcave disc** shape, pushed in on both sides, which gives a **large surface area** for oxygen to diffuse in and out, and a **thin centre**, so oxygen has only a short distance to travel.
+- They have **no nucleus**, leaving more room for haemoglobin.
+- They are packed with **haemoglobin**, a red pigment that combines with oxygen in the lungs and releases it in the tissues.
+- They are small and flexible, so they can squeeze through narrow capillaries.
+D: bio-gcse-red-blood-cell
+P: **White blood cells** are larger, fewer and, unlike red cells, have a **nucleus**. Some kinds, called **phagocytes**, can change shape to surround and **engulf** pathogens and digest them. Others, called **lymphocytes**, make **antibodies**. You'll learn more about these in the topic on infection and response.
+D: bio-gcse-white-blood-cells
+P: In a photograph or diagram of a blood smear, **red cells** are the many small, round cells with no nucleus and a paler centre; **white cells** are larger, fewer, and have a clearly stained nucleus, often lobed; **platelets** are tiny fragments between the cells.
+!: "Red blood cells have a nucleus like other cells." Mature human red blood cells have no nucleus, which leaves more room for haemoglobin.
+M3@2: Why does a red blood cell have no nucleus? | To leave more room for haemoglobin | So it can engulf pathogens | So that it can divide quickly | To make it heavier, so it sinks | Without a nucleus there is more room for haemoglobin, so each red blood cell can carry more oxygen.
+M4@2: In a photo of blood, a large cell with a lobed nucleus is seen. What is it? | A white blood cell | A red blood cell | A platelet | A plasma cell fragment with no nucleus | White blood cells are larger than red cells and have a nucleus, often lobed. Red cells have no nucleus, and platelets are tiny fragments.
+SA3@2: Explain two ways a red blood cell is adapted to carry oxygen. | It is a biconcave disc, which gives it a large surface area for oxygen to diffuse in and out. It has no nucleus, so there is more room for haemoglobin, which combines with oxygen. | Biconcave shape gives a large surface area ; No nucleus leaves more room for haemoglobin ; Haemoglobin combines with oxygen
+K: **Red blood cells**: biconcave (large surface area), **no nucleus**, full of **haemoglobin**. **White blood cells**: have a **nucleus**; some engulf pathogens, others make antibodies. **Platelets**: tiny cell fragments.
+EXAM3#biology-u15-19-e1@2: Explain how a red blood cell is adapted to its function. | 3 | A red blood cell carries oxygen. It has a biconcave shape, giving a large surface area for oxygen to diffuse in and out. It has no nucleus, so there is more room for haemoglobin, which combines with oxygen. | Biconcave shape ; → Gives a large surface area for diffusion of oxygen ; No nucleus, so more room for haemoglobin (which carries oxygen) | Saying the red cell has a large nucleus ; Saying red cells fight infection ; Naming features without saying how they help |  | Each feature should be linked to how it helps carry oxygen.
+EXAM2#biology-u15-19-e2@1: Name the four components of blood, and give the function of plasma. | 3 | Blood is made of plasma, platelets, red blood cells and white blood cells. Plasma carries dissolved substances, such as glucose, carbon dioxide and urea, around the body. | Names plasma and red blood cells ; Names white blood cells and platelets ; Plasma carries dissolved substances, e.g. glucose, carbon dioxide, urea | Naming haemoglobin as a component of blood ; Saying plasma carries oxygen ; Calling platelets white blood cells |  | Two marks for all four components, one for the function of plasma with an example.
+EV: established | Blood consists of plasma, which carries water, proteins, salts, lipids and glucose, with red and white blood cells and platelets; platelets are responsible for clotting.
+EV: established | Mammalian red blood cells are small biconcave cells with no nucleus at maturity; the lack of organelles leaves more room for haemoglobin, which carries oxygen. White blood cells are involved in the immune response; phagocytes engulf pathogens and lymphocytes are responsible for adaptive immunity.
+T: Plasma | The liquid part of blood, which carries dissolved substances and the blood cells
+T: Red blood cell | A biconcave cell with no nucleus, full of haemoglobin, that carries oxygen
+T: White blood cell | A cell with a nucleus that defends the body against pathogens
+T: Platelet | A small cell fragment that helps blood to clot
+T: Haemoglobin | The red pigment in red blood cells that combines with oxygen
+Q: What are the four components of blood? | Plasma, platelets, red blood cells and white blood cells.
+Q: What does plasma carry? | Dissolved substances, such as glucose, carbon dioxide, urea and hormones, and the blood cells.
+Q: What do red blood cells carry? | Oxygen.
+Q: What do platelets do? | Help the blood to clot.
+Q: How is a red blood cell adapted? | Biconcave, no nucleus, packed with haemoglobin.
+Q: How can you recognise a white blood cell in a photo? | It is larger than a red cell and has a nucleus.
+SUM: Blood is a tissue of plasma, platelets, red blood cells and white blood cells.
+SUM: Plasma carries dissolved substances; red cells carry oxygen; white cells fight pathogens; platelets help clotting.
+SUM: Red blood cells are biconcave with no nucleus and full of haemoglobin.
+SUM: White blood cells have a nucleus; some engulf pathogens, others make antibodies.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.3 "Blood" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 40.2 "Components of the Blood": plasma and its dissolved contents; red and white cells and platelets; platelets clot; red cells biconcave with no nucleus, packed with haemoglobin; white cells in the immune response, phagocytic macrophages and lymphocytes | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-2-components-of-the-blood
 `;

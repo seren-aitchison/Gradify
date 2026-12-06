@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-light-electron",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Microscopy",
+ "title": "One cell, two microscopes",
+ "caption": "Under a light microscope a cell shows its nucleus, cytoplasm and cell membrane, but little more. An electron microscope magnifies and resolves far more, showing the structure of mitochondria and tiny ribosomes.",
+ "alt": "Two drawings of the same cell. Left, light microscope: a blurry outline with a nucleus and a few faint dots. Right, electron microscope: a sharp outline, a nucleus with its detail, three mitochondria showing their inner folds and many tiny dots, the ribosomes.",
+ "description": [
+  "Light microscope: nucleus, cytoplasm and membrane, little detail.",
+  "Electron microscope: mitochondria in detail and ribosomes too."
+ ],
+ "template": "lightVsElectron",
+ "labels": [
+  "nucleus",
+  "cell membrane",
+  "mitochondria",
+  "ribosomes"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "electronShowsMore",
+   "text": "the electron microscope shows everything the light one does, and more"
+  }
+ ]
+}

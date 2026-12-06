@@ -1,0 +1,43 @@
+{
+ "id": "bio-gcse-blood-vessels",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Blood vessels",
+ "title": "Artery, vein and capillary",
+ "caption": "Cut across, an artery has a thick wall of muscle and elastic fibres round a narrow lumen; a vein has a thin wall and a wide lumen; a capillary, drawn much enlarged, has a wall just one cell thick.",
+ "alt": "Three cross-sections. An artery: a round vessel with a thick pink wall and a small red lumen. A vein: a flattened vessel with a thin wall and a wide blue lumen. A capillary, enlarged: a tiny ring of a few cells round a red lumen.",
+ "description": [
+  "Artery: thick muscular, elastic wall; narrow lumen.",
+  "Vein: thin wall; wide lumen.",
+  "Capillary: wall one cell thick."
+ ],
+ "template": "vessels",
+ "labels": [
+  "artery",
+  "muscle and elastic fibres",
+  "lumen",
+  "vein",
+  "thin wall",
+  "wide lumen",
+  "capillary",
+  "wall one cell thick"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "arteryThicker",
+   "text": "the artery's wall is thicker than the vein's"
+  },
+  {
+   "type": "fact",
+   "id": "veinWiderLumen",
+   "text": "the vein's lumen is wider than the artery's"
+  },
+  {
+   "type": "fact",
+   "id": "capillaryThinnest",
+   "text": "the capillary's wall is the thinnest"
+  }
+ ]
+}

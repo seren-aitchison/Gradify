@@ -1,0 +1,34 @@
+{
+ "id": "bio-gcse-amylase-practical",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Enzymes",
+ "title": "Required practical: amylase and pH",
+ "caption": "Tubes of starch, amylase and a buffer warm in a water bath. After mixing, a drop is added to iodine on the spotting tile every 30 seconds. While starch remains the iodine turns blue-black; here it first stays orange-brown at 210 seconds, the end point.",
+ "alt": "A water bath with a thermometer holding three tubes: starch, amylase and buffer. Below them a timer. To the right a spotting tile with twelve dips labelled 30 s to 360 s: the first six are blue-black and from 210 s onwards they are orange-brown.",
+ "description": [
+  "Starch, amylase and a buffer of one pH are warmed in a water bath.",
+  "They are mixed and the timer started.",
+  "Every 30 seconds a drop goes onto iodine in the spotting tile.",
+  "Blue-black means starch is still there.",
+  "The first orange-brown drop, here at 210 s, marks the end point."
+ ],
+ "template": "amylase",
+ "labels": [
+  "starch",
+  "amylase",
+  "buffer",
+  "water bath",
+  "timer",
+  "spotting tile",
+  "iodine"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "endPointTime",
+   "text": "the end point is the 7th sample: 7 × 30 s = 210 s"
+  }
+ ]
+}

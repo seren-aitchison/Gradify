@@ -1,0 +1,47 @@
+{
+ "id": "bio-gcse-stem-cells",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Stem cells",
+ "title": "Stem cells become specialised cells",
+ "caption": "Stem cells from an embryo are undifferentiated: they divide, and their daughter cells can differentiate into most kinds of human cell, such as nerve cells, muscle cells and blood cells.",
+ "alt": "On the left a ball of embryo cells; an arrow leads to a round undifferentiated stem cell; from it arrows lead to a nerve cell, a muscle cell, a red blood cell and a white blood cell.",
+ "description": [
+  "Embryo: a source of stem cells.",
+  "Stem cell: undifferentiated.",
+  "It can differentiate into nerve, muscle and blood cells."
+ ],
+ "template": "differentiate",
+ "labels": [
+  "embryo",
+  "stem cell",
+  "nerve cell",
+  "muscle cell",
+  "red blood cell",
+  "white blood cell"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fromUnspecialised",
+   "text": "embryo cells and stem cells are unspecialised"
+  },
+  {
+   "type": "fact",
+   "id": "toSpecialised",
+   "text": "they become specialised cells"
+  }
+ ],
+ "params": {
+  "from": "embryo",
+  "via": "stem cell",
+  "to": [
+   "nerve cell",
+   "muscle cell",
+   "red blood cell",
+   "white blood cell"
+  ],
+  "toNote": "differentiate"
+ }
+}

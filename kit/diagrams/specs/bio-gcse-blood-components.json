@@ -1,0 +1,33 @@
+{
+ "id": "bio-gcse-blood-components",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Blood",
+ "title": "What blood is made of",
+ "caption": "When blood is spun, its parts separate. About 55% is plasma, a pale yellow liquid; a thin pale layer holds the white blood cells and platelets; and the rest, about 45%, is red blood cells, the heaviest part.",
+ "alt": "A test tube of separated blood: a pale yellow top layer, plasma, about 55%; a thin whitish band, white blood cells and platelets; and a dark red bottom layer, red blood cells, about 45%.",
+ "description": [
+  "Plasma: about 55%, pale yellow.",
+  "White blood cells and platelets: a thin pale layer.",
+  "Red blood cells: about 45%, at the bottom."
+ ],
+ "template": "bloodTube",
+ "labels": [
+  "plasma",
+  "white blood cells and platelets",
+  "red blood cells"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "plasmaMost",
+   "text": "plasma is the largest part"
+  },
+  {
+   "type": "fact",
+   "id": "layersAddUp",
+   "text": "the layers add up to 100%"
+  }
+ ]
+}
