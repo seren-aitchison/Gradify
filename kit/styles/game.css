@@ -307,6 +307,15 @@ button.hb-px { cursor: pointer; } button.hb-px:hover { filter: brightness(1.25);
 .dt-shot { display: block; max-width: 100%; max-height: calc(100vh - 190px); border-radius: 18px; }
 .dt-shotacts { display: flex; align-items: center; gap: 8px; }
 
+/* the sample year: an unmissable note while it's on, and the invitation when there's no year yet */
+.dt-sample { display: flex; align-items: center; gap: 14px; margin: -6px 0 14px; padding: 12px 14px 12px 16px; border-radius: 16px;
+  background: color-mix(in srgb, #e8960c 16%, var(--dt-card)); box-shadow: inset 0 0 0 1px color-mix(in srgb, #e8960c 40%, transparent); }
+.dt-sample span { flex: 1; min-width: 0; font-size: 13px; line-height: 1.4; color: var(--dt-mute); }
+.dt-sample b { display: block; font-size: 15px; color: var(--dt-ink); }
+.dt-sample .dt-btn { flex: none; padding: 8px 14px; font-size: 14px; }
+.dt-intro { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.dt-board .dt-intro h3 { color: var(--dt-ink); font: 700 19px var(--sans); letter-spacing: -.01em; margin-bottom: 4px; }
+.dt-intro p { margin: 0; max-width: 52ch; color: var(--dt-mute); font-size: 14px; line-height: 1.5; }
 /* Year: today's check-in */
 .dt-today { display: grid; gap: 12px; }
 .dt-thead { display: flex; justify-content: space-between; align-items: baseline; }
