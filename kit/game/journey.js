@@ -120,7 +120,7 @@ export async function mountJourney(root, { embedded = false, store = null, dotsE
       </section>
       ${steps.length ? `<section class="gj-next" aria-label="What to do next">${steps.slice(0, 2).map((x) => `<a class="gj-card gj-step ${x.kind}" href="${x.lesson ? href(x.lesson.course, x.lesson.id) : x.unit ? `${COURSES[x.unit.course]}#/quiz/${x.unit.id}` : "#challenge"}"><span class="gj-label">${{ return: "Gently back", recover: "Recover", next: "Next", stretch: "Stretch", continue: "Continue" }[x.kind]}</span><b>${esc(x.title)}</b><span class="gj-sub">${esc(x.text)}</span></a>`).join("")}</section>` : ""}
       <section class="hb-board" id="habits" aria-label="Your habits"></section>
-      ${dotsEl ? "" : `<section class="dt-board" id="dots" aria-label="Your year in Gradify"></section>`}
+      ${dotsEl ? "" : `<section class="dt-board" id="dots" aria-label="Your year in Gradify"><div class="dt-skel" aria-hidden="true"><i class="t"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div></section>`}
       <div class="gj-cols">
         <div>
           ${questsHtml("Today's quests", Q.filter((q) => q.kind === "daily"))}

@@ -1874,7 +1874,7 @@ async function renderProgress() {
         <div class="forecast">${forecast.map((n, k) => `<div><span>${n}</span><i style="height:${(n / fmax) * 100}%"></i><em>${k === 0 ? "Today" : fmtDate(Date.now() + k * DAY, { weekday: "short" })}</em></div>`).join("")}</div>
       </article>
     </div>
-    <section class="dt-board" id="lo-dots" data-pane="year" aria-label="Your year in Gradify"></section>
+    <section class="dt-board" id="lo-dots" data-pane="year" aria-label="Your year in Gradify"><div class="dt-skel" aria-hidden="true"><i class="t"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div></section>
     <section class="gj lo-journey" id="lo-journey" aria-label="Level, quests and achievements"><p class="sub">Loading your level, quests and achievements…</p></section>
   </section>`;
   drawMyTree(s.acts).catch((e) => console.warn("Tree", e));

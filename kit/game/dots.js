@@ -63,9 +63,9 @@ export const PALETTE = {
 export const DEFAULT_HUES = { learning: "cobalt", flashcards: "plum", questions: "amber", lessons: "emerald", hours: "indigo", mood: "amber", sleep: "teal",
   phonefree: "emerald", cry: "cobalt", mock: "coral", period: "rose", workout: "emerald", water: "teal" };
 export const SURFACES = {
-  obsidian: { name: "Obsidian", dark: true, bg: "#08080c", card: "#111117", ink: "#f5f5f7", mute: "#8d8d99", line: "rgba(255,255,255,.08)", track: "#17171f" },
-  paper: { name: "Paper", bg: "#f3f1ec", card: "#fffefb", ink: "#1d1b18", mute: "#7a746c", line: "rgba(29,27,24,.08)", track: "#f3f0ea" },
-  tinted: { name: "Tinted", tint: true, bg: "#f3f1ec", card: "#fffefb", ink: "#1d1b18", mute: "#6f6a64", line: "rgba(29,27,24,.08)", track: "#f3f0ea" },
+  obsidian: { name: "Obsidian", dark: true, bg: "#08080c", card: "#111117", ink: "#f5f5f7", mute: "#9898a5", line: "rgba(255,255,255,.1)", track: "#1a1a23" },
+  paper: { name: "Paper", bg: "#f3f1ec", card: "#fffefb", ink: "#1d1b18", mute: "#6f6962", line: "rgba(29,27,24,.1)", track: "#efebe3" },
+  tinted: { name: "Tinted", tint: true, bg: "#f3f1ec", card: "#fffefb", ink: "#1d1b18", mute: "#66615b", line: "rgba(29,27,24,.1)", track: "#efebe3" },
 };
 export const DEFAULT_SURFACE = "obsidian";
 
