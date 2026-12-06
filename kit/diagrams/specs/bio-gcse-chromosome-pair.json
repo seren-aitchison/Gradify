@@ -1,53 +1,33 @@
 {
  "id": "bio-gcse-chromosome-pair",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Chromosomes",
  "title": "A pair of chromosomes",
- "caption": "In a body cell each chromosome has a partner. The two came from different parents, but they are the same length and carry the same genes in the same places, so together they make a pair.",
- "alt": "Two boxes, a chromosome from the mother and a chromosome from the father, each with an arrow to a box reading: a pair, same length, same genes in the same places.",
+ "caption": "Chromosomes in body cells come in pairs. One of each pair comes from the mother and one from the father, and the same genes sit at the same places on both.",
+ "alt": "Two chromosomes side by side, one pink, from the mother, and one blue, from the father, each pinched at the middle. Three orange bands, genes, sit at the same heights on both, joined by dashed lines.",
  "description": [
-  "One chromosome of each pair comes from the mother.",
-  "The other comes from the father.",
-  "The two are the same length and carry the same genes in the same places."
+  "One chromosome from the mother.",
+  "One from the father.",
+  "The same genes at the same places on both."
  ],
- "layout": "grid",
- "rowHeight": 110,
- "nodes": [
-  {
-   "id": "n0",
-   "label": "chromosome from the mother",
-   "sub": "in the egg cell",
-   "tone": "a2",
-   "col": 0,
-   "row": 0
-  },
-  {
-   "id": "n1",
-   "label": "chromosome from the father",
-   "sub": "in the sperm cell",
-   "tone": "a5",
-   "col": 2,
-   "row": 0
-  },
-  {
-   "id": "n2",
-   "label": "a pair",
-   "sub": "same length; same genes in the same places",
-   "tone": "a1",
-   "col": 1,
-   "row": 1
-  }
+ "template": "chromosomePair",
+ "labels": [
+  "chromosome from the mother",
+  "chromosome from the father",
+  "gene"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "n0",
-   "to": "n2"
+   "type": "fact",
+   "id": "onePerParent",
+   "text": "one chromosome of the pair comes from each parent"
   },
   {
-   "from": "n1",
-   "to": "n2"
+   "type": "fact",
+   "id": "sameGenePlaces",
+   "text": "the genes sit at matching places"
   }
  ]
 }

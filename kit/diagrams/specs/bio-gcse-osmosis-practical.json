@@ -1,68 +1,34 @@
 {
  "id": "bio-gcse-osmosis-practical",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Osmosis",
  "title": "Required practical: osmosis in potato",
- "caption": "Cut equal potato cylinders with a cork borer and weigh them. Put one in each of a range of sugar or salt solutions and in distilled water, all for the same time. Blot them dry, reweigh them and calculate the percentage change in mass.",
- "alt": "Five boxes in a row joined by arrows: cut equal cylinders with a cork borer; weigh each one; leave in a range of solutions for the same time; blot dry; reweigh and calculate the percentage change in mass.",
+ "caption": "Equal potato cylinders are left for the same time in distilled water and in a range of sugar solutions, then blotted and reweighed on a balance. In AQA's trial the cylinder in distilled water gained 8.4% of its mass; every one in a sugar solution lost mass.",
+ "alt": "Five test tubes, the first of distilled water and the rest of sugar solution getting more concentrated (0, 0.25, 0.5, 0.75 and 1 mol/dm³), each with a potato cylinder. Under them the percentage change in mass: +8.4, −24.8, −34.4, −36 and −33.4. On the right a balance reading 2.45 g.",
  "description": [
-  "Cut potato cylinders of the same diameter and length with a cork borer.",
-  "Measure the mass of each cylinder.",
-  "Put each in a different concentration of solution, or distilled water, for the same time.",
-  "Remove each cylinder and blot it dry.",
-  "Reweigh and calculate the percentage change in mass."
+  "Equal cylinders in distilled water and sugar solutions.",
+  "Leave for the same time; blot dry; reweigh on a balance.",
+  "Gain in distilled water; loss in every sugar solution."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "n0",
-   "label": "cut cylinders",
-   "sub": "same diameter and length",
-   "tone": "a2"
-  },
-  {
-   "id": "n1",
-   "label": "weigh",
-   "sub": "initial mass",
-   "tone": "a5"
-  },
-  {
-   "id": "n2",
-   "label": "soak",
-   "sub": "range of solutions, same time",
-   "tone": "a1"
-  },
-  {
-   "id": "n3",
-   "label": "blot dry",
-   "sub": "removes surface liquid",
-   "tone": "a4"
-  },
-  {
-   "id": "n4",
-   "label": "reweigh",
-   "sub": "% change in mass",
-   "tone": "a3"
-  }
+ "template": "potatoPractical",
+ "labels": [
+  "potato cylinder",
+  "sugar solution",
+  "distilled water",
+  "balance"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "n0",
-   "to": "n1"
+   "type": "fact",
+   "id": "gainsInWater",
+   "text": "the cylinder in distilled water gains mass"
   },
   {
-   "from": "n1",
-   "to": "n2"
-  },
-  {
-   "from": "n2",
-   "to": "n3"
-  },
-  {
-   "from": "n3",
-   "to": "n4"
+   "type": "fact",
+   "id": "losesInStrong",
+   "text": "cylinders in every sugar solution lose mass"
   }
  ]
 }

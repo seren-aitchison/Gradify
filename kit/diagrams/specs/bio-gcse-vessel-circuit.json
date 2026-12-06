@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-vessel-circuit",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Blood vessels",
+ "title": "A capillary bed",
+ "caption": "An artery brings blood from the heart into a network of capillaries that weave between the body cells. Oxygen and glucose diffuse out to the cells and carbon dioxide diffuses in; the capillaries join into a vein, which carries the blood back towards the heart.",
+ "alt": "A red vessel on the left, the artery, divides into four capillaries that run between rows of body cells and join again into a blue vessel on the right, the vein. Small arrows show oxygen leaving a capillary and carbon dioxide entering it.",
+ "description": [
+  "Artery from the heart.",
+  "Capillaries run between the cells; substances are exchanged.",
+  "Vein back to the heart."
+ ],
+ "template": "capillaryBed",
+ "labels": [
+  "artery",
+  "capillaries",
+  "vein",
+  "cells"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "arteryToVein",
+   "text": "blood flows from the artery side to the vein side"
+  }
+ ]
+}

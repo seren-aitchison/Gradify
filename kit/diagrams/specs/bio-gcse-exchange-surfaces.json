@@ -1,78 +1,33 @@
 {
  "id": "bio-gcse-exchange-surfaces",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Diffusion and exchange surfaces",
- "title": "What makes an exchange surface efficient",
- "caption": "Four features make an exchange surface efficient: a large surface area, a thin wall for a short diffusion path, and, in animals, a good blood supply and ventilation, which both keep the concentration gradient steep.",
- "alt": "A central box, efficient exchange surface, with arrows to four boxes: large surface area, for example alveoli and villi; thin wall, a short diffusion path; good blood supply, in animals, keeps the gradient steep; ventilation, for gas exchange in animals, brings fresh air or water.",
+ "title": "Villi: an exchange surface",
+ "caption": "The small intestine is lined with villi. Their folds give a very large surface area, their walls are thin, and each has a network of capillaries whose blood carries absorbed molecules away, keeping the concentration gradient steep.",
+ "alt": "Five finger-shaped villi side by side, each containing a red capillary network, with small green food molecules in the gut above them and an arrow showing one moving into a villus.",
  "description": [
-  "A large surface area, for example millions of alveoli or villi.",
-  "A thin wall, so the diffusion path is short.",
-  "In animals, a good blood supply, which carries substances away and keeps the gradient steep.",
-  "In animals exchanging gases, ventilation, which brings in fresh air or water."
+  "Many villi: a very large surface area.",
+  "Thin walls: a short diffusion distance.",
+  "Capillaries: a good blood supply keeps the gradient steep."
  ],
- "layout": "grid",
- "rowHeight": 110,
- "nodes": [
-  {
-   "id": "n0",
-   "label": "efficient exchange surface",
-   "sub": "",
-   "tone": "a2",
-   "col": 1.5,
-   "row": 0
-  },
-  {
-   "id": "n1",
-   "label": "large surface area",
-   "sub": "alveoli, villi, root hairs",
-   "tone": "a5",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "n2",
-   "label": "thin wall",
-   "sub": "short diffusion path",
-   "tone": "a1",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "n3",
-   "label": "good blood supply",
-   "sub": "animals: keeps the gradient steep",
-   "tone": "a4",
-   "col": 2,
-   "row": 1
-  },
-  {
-   "id": "n4",
-   "label": "ventilation",
-   "sub": "animals: fresh air or water",
-   "tone": "a3",
-   "col": 3,
-   "row": 1
-  }
+ "template": "villi",
+ "labels": [
+  "villi",
+  "capillaries",
+  "thin wall"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "n0",
-   "to": "n1"
+   "type": "fact",
+   "id": "manyFolds",
+   "text": "many villi increase the surface area"
   },
   {
-   "from": "n0",
-   "to": "n2"
-  },
-  {
-   "from": "n0",
-   "to": "n3"
-  },
-  {
-   "from": "n0",
-   "to": "n4"
+   "type": "fact",
+   "id": "thinWall",
+   "text": "the wall is one cell thick"
   }
  ]
 }

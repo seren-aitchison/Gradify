@@ -1,68 +1,34 @@
 {
  "id": "bio-gcse-amylase-practical",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Enzymes",
  "title": "Required practical: amylase and pH",
- "caption": "Starch, a buffer and amylase are warmed in a water bath, mixed, and a timer started. A drop is tested with iodine every 30 seconds; when it no longer turns blue-black the starch has gone. Repeat at other pH values.",
- "alt": "Five boxes in a row joined by arrows: iodine in a spotting tile; warm starch, buffer and amylase in a water bath; mix and start the timer; test a drop every 30 seconds; record when iodine stays orange-brown.",
+ "caption": "Tubes of starch, amylase and a buffer warm in a water bath. After mixing, a drop is added to iodine on the spotting tile every 30 seconds. While starch remains the iodine turns blue-black; here it first stays orange-brown at 210 seconds, the end point.",
+ "alt": "A water bath with a thermometer holding three tubes: starch, amylase and buffer. Below them a timer. To the right a spotting tile with twelve dips labelled 30 s to 360 s: the first six are blue-black and from 210 s onwards they are orange-brown.",
  "description": [
-  "Spotting tile: a drop of iodine in each dip.",
-  "Water bath: starch, buffer and amylase.",
-  "Mix: start the timer.",
-  "Sample: a drop every 30 seconds.",
-  "End point: iodine stays orange-brown."
+  "Starch, amylase and a buffer of one pH are warmed in a water bath.",
+  "They are mixed and the timer started.",
+  "Every 30 seconds a drop goes onto iodine in the spotting tile.",
+  "Blue-black means starch is still there.",
+  "The first orange-brown drop, here at 210 s, marks the end point."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "n0",
-   "label": "spotting tile",
-   "sub": "a drop of iodine in each dip",
-   "tone": "a2"
-  },
-  {
-   "id": "n1",
-   "label": "water bath",
-   "sub": "starch, buffer and amylase",
-   "tone": "a5"
-  },
-  {
-   "id": "n2",
-   "label": "mix",
-   "sub": "start the timer",
-   "tone": "a1"
-  },
-  {
-   "id": "n3",
-   "label": "sample",
-   "sub": "a drop every 30 seconds",
-   "tone": "a4"
-  },
-  {
-   "id": "n4",
-   "label": "end point",
-   "sub": "iodine stays orange-brown",
-   "tone": "a3"
-  }
+ "template": "amylase",
+ "labels": [
+  "starch",
+  "amylase",
+  "buffer",
+  "water bath",
+  "timer",
+  "spotting tile",
+  "iodine"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "n0",
-   "to": "n1"
-  },
-  {
-   "from": "n1",
-   "to": "n2"
-  },
-  {
-   "from": "n2",
-   "to": "n3"
-  },
-  {
-   "from": "n3",
-   "to": "n4"
+   "type": "fact",
+   "id": "endPointTime",
+   "text": "the end point is the 7th sample: 7 × 30 s = 210 s"
   }
  ]
 }

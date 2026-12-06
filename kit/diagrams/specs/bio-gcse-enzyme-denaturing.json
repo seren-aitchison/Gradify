@@ -1,57 +1,33 @@
 {
  "id": "bio-gcse-enzyme-denaturing",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Enzymes",
- "title": "How an enzyme is denatured",
- "caption": "If the temperature rises above the optimum, or the pH moves too far from it, the enzyme changes shape. The active site no longer fits the substrate, so the reaction can't be catalysed: the enzyme is denatured.",
- "alt": "Four boxes in a row joined by arrows: too hot, or the wrong pH; enzyme changes shape; active site no longer fits the substrate; enzyme denatured, rate falls.",
+ "title": "A denatured enzyme",
+ "caption": "At its optimum the enzyme's active site fits its substrate. A high temperature, or a pH far from the optimum, changes the shape of the enzyme, including its active site, so the substrate no longer fits: the enzyme is denatured and can no longer catalyse the reaction.",
+ "alt": "Left: an enzyme with a notch, its active site, holding a substrate that fits exactly. An orange arrow labelled heat or pH points right to the same enzyme with a warped, dashed outline; its active site has changed shape, and the substrate above it is crossed out because it no longer fits.",
  "description": [
-  "Too hot or wrong pH: away from the optimum.",
-  "Shape changes: the enzyme protein unfolds.",
-  "Active site altered: substrate no longer fits.",
-  "Denatured: reaction rate falls."
+  "At the optimum: the substrate fits the active site.",
+  "Too hot, or the wrong pH: the enzyme changes shape.",
+  "The active site no longer fits the substrate: the enzyme is denatured."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "n0",
-   "label": "too hot or wrong pH",
-   "sub": "away from the optimum",
-   "tone": "a2"
-  },
-  {
-   "id": "n1",
-   "label": "shape changes",
-   "sub": "the enzyme protein unfolds",
-   "tone": "a5"
-  },
-  {
-   "id": "n2",
-   "label": "active site altered",
-   "sub": "substrate no longer fits",
-   "tone": "a1"
-  },
-  {
-   "id": "n3",
-   "label": "denatured",
-   "sub": "reaction rate falls",
-   "tone": "a4"
-  }
+ "template": "denature",
+ "labels": [
+  "substrate",
+  "active site",
+  "denatured"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "n0",
-   "to": "n1"
+   "type": "fact",
+   "id": "fitsAtOptimum",
+   "text": "the substrate fits the active site at the optimum"
   },
   {
-   "from": "n1",
-   "to": "n2"
-  },
-  {
-   "from": "n2",
-   "to": "n3"
+   "type": "fact",
+   "id": "noFitWhenDenatured",
+   "text": "the substrate does not fit the denatured active site"
   }
  ]
 }

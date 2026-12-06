@@ -77972,19 +77972,18 @@
   ]
  },
  "bio-gcse-differentiation": {
-  "title": "One fertilised egg, many kinds of cell",
-  "caption": "A fertilised egg divides again and again. The early embryo's cells can still become any type of cell, but as the animal develops they differentiate: each line of cells gains the parts it needs for one job and becomes specialised. Most specialised animal cells can no longer become another type.",
-  "alt": "Arrows lead from a fertilised egg to an early embryo cell, which branches to three specialised cells: a nerve cell, a muscle cell and a red blood cell.",
+  "title": "From a fertilised egg to specialised cells",
+  "caption": "A fertilised egg divides to make an embryo of unspecialised cells. As the embryo develops, its cells differentiate into specialised cells, such as nerve cells, muscle cells and red blood cells, each with a structure suited to its job.",
+  "alt": "On the left a large round fertilised egg; an arrow leads to a small ball of embryo cells; from there arrows lead to three specialised cells: a nerve cell with branching ends and a long fibre, a spindle-shaped muscle cell full of mitochondria, and a red blood cell.",
   "description": [
-   "A fertilised egg can give rise to every type of cell in the body.",
-   "Its divisions make the cells of the early embryo, which can still become any type of cell.",
-   "Embryo cells differentiate into specialised cells, such as nerve cells, muscle cells and red blood cells.",
-   "Once specialised, most animal cells can't become a different type."
+   "A fertilised egg: one unspecialised cell.",
+   "It divides into an embryo of unspecialised cells.",
+   "The cells differentiate into specialised cells: nerve, muscle, red blood cells."
   ],
   "course": "biology",
   "lesson": "Cell differentiation",
   "also": [],
-  "renderer": "lineage",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78002,114 +78001,61 @@
     "ok": true
    },
    {
-    "name": "a fertilised egg is totipotent",
+    "name": "the template \"differentiate\" is known",
     "ok": true,
-    "detail": "drawn as totipotent"
+    "detail": ""
    },
    {
-    "name": "a embryonic stem cell is pluripotent",
+    "name": "every labelled part is drawn, and has a name and a function",
     "ok": true,
-    "detail": "drawn as pluripotent"
+    "detail": "5 parts"
    },
    {
-    "name": "a nerve cell is specialised",
+    "name": "at least two parts are labelled",
     "ok": true,
-    "detail": "drawn as specialised"
+    "detail": ""
    },
    {
-    "name": "a muscle cell is specialised",
+    "name": "every label is named in the lesson",
     "ok": true,
-    "detail": "drawn as specialised"
+    "detail": ""
    },
    {
-    "name": "a red blood cell is specialised",
+    "name": "the egg and embryo cells are unspecialised",
     "ok": true,
-    "detail": "drawn as specialised"
+    "detail": "fromUnspecialised"
    },
    {
-    "name": "a fertilised egg gives rise to a embryonic stem cell: potency narrows or stays, never widens",
+    "name": "every cell they become is specialised",
     "ok": true,
-    "detail": "totipotent → pluripotent"
+    "detail": "toSpecialised"
    },
    {
-    "name": "a embryonic stem cell gives rise to a nerve cell: potency narrows or stays, never widens",
-    "ok": true,
-    "detail": "pluripotent → specialised"
-   },
-   {
-    "name": "a embryonic stem cell gives rise to a muscle cell: potency narrows or stays, never widens",
-    "ok": true,
-    "detail": "pluripotent → specialised"
-   },
-   {
-    "name": "a embryonic stem cell gives rise to a red blood cell: potency narrows or stays, never widens",
-    "ok": true,
-    "detail": "pluripotent → specialised"
-   },
-   {
-    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
-   }
-  ]
- },
- "bio-gcse-microscopy-timeline": {
-  "title": "How microscopes let us see more of the cell",
-  "caption": "Each step in the history of microscopes showed more of the cell. Early light microscopes revealed cells and bacteria; better lenses and stains showed some parts inside cells; electron microscopes, with far higher magnification and resolving power, revealed the many small structures inside cells.",
-  "alt": "Four boxes in a row, joined by arrows: Hooke names cells in 1665; van Leeuwenhoek sees bacteria in the 1670s; better lenses and stains show parts inside cells; electron microscopes reveal sub-cellular structures in fine detail.",
-  "description": [
-   "1665: Robert Hooke looks at cork through a lens and names the box-like structures cells.",
-   "1670s: Antony van Leeuwenhoek, a skilled lens-maker, sees bacteria and other single-celled organisms.",
-   "Later, better lenses and staining let scientists see some parts inside cells, such as the nucleus.",
-   "Electron microscopes use a beam of electrons, giving much higher magnification and resolving power, and reveal structures such as ribosomes."
-  ],
-  "course": "biology",
-  "lesson": "Microscopy",
-  "also": [],
-  "renderer": "flow",
-  "status": "validated",
-  "review": null,
-  "checks": [
-   {
-    "name": "the lesson exists",
-    "ok": true,
-    "detail": "kit/courses/biology/notes/u15.js: Microscopy"
-   },
-   {
-    "name": "the lesson places this diagram (D: line)",
-    "ok": true
-   },
-   {
-    "name": "has alt text, a caption and a step-by-step description",
-    "ok": true
-   },
-   {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-aseptic-technique": {
-  "title": "Preparing an uncontaminated culture",
-  "caption": "Each step of aseptic technique stops unwanted microorganisms getting into the culture, or the culture getting out. The dishes and agar are sterilised first; the loop is flamed; the lid is opened as little as possible; then the dish is taped, labelled and incubated upside down at 25 °C.",
-  "alt": "Five boxes in a row joined by arrows: sterilise the dish and agar; flame the loop until red hot, then let it cool; lift the lid a little and spread the bacteria; tape the lid at a few points and label it; incubate upside down at 25 °C.",
+  "title": "Aseptic technique",
+  "caption": "The inoculating loop is sterilised in a Bunsen burner flame and cooled before use. The lid of the agar plate is lifted only a little, then taped at a few points, not sealed all round, and the plate is stored upside down at 25 °C. Each colony grows from a single bacterium.",
+  "alt": "Left: a Bunsen burner with a blue flame and an inoculating loop being heated. Middle: a round agar plate seen from above, with colonies of bacteria and four short pieces of tape round the edge of its lid. Right: the plate drawn side-on, upside down, labelled stored upside down at 25 °C.",
   "description": [
-   "Sterilise the Petri dish and agar before use, to kill any microorganisms already on them.",
-   "Heat the inoculating loop in a flame until it glows red hot, then let it cool, so it doesn't kill the bacteria you transfer.",
-   "Lift the lid only a little, near a flame, while you spread the bacteria, so microbes from the air can't get in.",
-   "Secure the lid with a few pieces of tape, not all the way round, and label the base.",
-   "Incubate the dish upside down at 25 °C."
+   "Sterilise the inoculating loop in the flame; let it cool.",
+   "Lift the lid only a little.",
+   "Tape the lid at a few points, not all round.",
+   "Store upside down at 25 °C."
   ],
   "course": "biology",
   "lesson": "Culturing microorganisms",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78127,31 +78073,65 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"agarPlate\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lid is taped at a few points, not all round",
+    "ok": true,
+    "detail": "tapedNotSealed"
+   },
+   {
+    "name": "the plate is stored upside down",
+    "ok": true,
+    "detail": "storedUpsideDown"
+   },
+   {
+    "name": "school cultures are incubated at 25 °C",
+    "ok": true,
+    "detail": "schoolTemp"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-cell-cycle": {
-  "title": "The three stages of the cell cycle",
-  "caption": "In stage 1 the cell grows, makes more ribosomes and mitochondria, and copies its DNA, so each chromosome has two copies. In stage 2, mitosis, one set of chromosomes is pulled to each end of the cell and the nucleus divides. In stage 3 the cytoplasm and cell membrane divide, making two identical cells, each of which can go round the cycle again.",
-  "alt": "A loop of three boxes joined by arrows. Stage 1: the cell grows, makes more sub-cellular structures and copies its DNA. Stage 2: mitosis, one set of chromosomes pulled to each end, the nucleus divides. Stage 3: the cytoplasm and cell membrane divide into two identical cells. An arrow leads back to stage 1.",
+  "title": "The cell cycle",
+  "caption": "Stage 1: the cell grows, makes more ribosomes and mitochondria, and copies each chromosome. Stage 2, mitosis: one set of chromosomes is pulled to each end of the cell and the nucleus divides. Stage 3: the cytoplasm and cell membrane divide, making two identical cells.",
+  "alt": "A dashed ring with arrows going clockwise and three drawings on it. Top: a large cell with copied, X-shaped chromosomes and extra mitochondria. Lower right: an oval cell with chromosomes at each end. Lower left: two small cells, each with the same chromosomes.",
   "description": [
-   "Stage 1: the cell grows and increases the number of sub-cellular structures such as ribosomes and mitochondria; the DNA replicates to form two copies of each chromosome.",
-   "Stage 2, mitosis: one set of chromosomes is pulled to each end of the cell, and the nucleus divides.",
-   "Stage 3: the cytoplasm and cell membrane divide, forming two identical cells.",
-   "Each new cell can then begin the cycle again."
+   "Stage 1: growth and DNA replication.",
+   "Stage 2: mitosis.",
+   "Stage 3: the cytoplasm and membrane divide."
   ],
   "course": "biology",
   "lesson": "Mitosis and the cell cycle",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78169,32 +78149,56 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"cellCycle\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three stages, with mitosis second",
+    "ok": true,
+    "detail": "threeStages"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-cell-to-gene": {
-  "title": "From a cell to a gene",
-  "caption": "Zooming in on a body cell: its nucleus holds chromosomes, each chromosome is one long DNA molecule, and a gene is a short section of that DNA. Each chromosome carries a large number of genes.",
-  "alt": "Five boxes in a row joined by arrows, each a closer view of the one before: a body cell; its nucleus, holding chromosomes in pairs; a chromosome; a long DNA molecule; a gene, a short section of the DNA.",
+  "title": "Cell, nucleus, chromosome, DNA, gene",
+  "caption": "The nucleus of a cell holds the chromosomes. Each chromosome is one long DNA molecule, coiled up; the DNA is a double helix, and a gene is a short section of it.",
+  "alt": "Five drawings zooming in from left to right: a cell with its nucleus; the nucleus with chromosomes inside; one chromosome; a stretch of DNA drawn as a twisted double helix; and a highlighted box round a short section of the DNA, a gene.",
   "description": [
-   "A body cell has a nucleus.",
-   "The nucleus contains chromosomes, normally in pairs.",
-   "Each chromosome is made of one long molecule of DNA.",
-   "The DNA in a chromosome is coiled up tightly.",
-   "A gene is a short section of DNA; each chromosome carries a large number of genes."
+   "Cell → nucleus.",
+   "Nucleus → chromosomes.",
+   "Chromosome → one long DNA molecule.",
+   "Gene → a short section of the DNA."
   ],
   "course": "biology",
   "lesson": "Chromosomes",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78212,30 +78216,55 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"cellToGene\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a gene is part of the DNA, which makes up a chromosome",
+    "ok": true,
+    "detail": "nested"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-chromosome-pair": {
   "title": "A pair of chromosomes",
-  "caption": "In a body cell each chromosome has a partner. The two came from different parents, but they are the same length and carry the same genes in the same places, so together they make a pair.",
-  "alt": "Two boxes, a chromosome from the mother and a chromosome from the father, each with an arrow to a box reading: a pair, same length, same genes in the same places.",
+  "caption": "Chromosomes in body cells come in pairs. One of each pair comes from the mother and one from the father, and the same genes sit at the same places on both.",
+  "alt": "Two chromosomes side by side, one pink, from the mother, and one blue, from the father, each pinched at the middle. Three orange bands, genes, sit at the same heights on both, joined by dashed lines.",
   "description": [
-   "One chromosome of each pair comes from the mother.",
-   "The other comes from the father.",
-   "The two are the same length and carry the same genes in the same places."
+   "One chromosome from the mother.",
+   "One from the father.",
+   "The same genes at the same places on both."
   ],
   "course": "biology",
   "lesson": "Chromosomes",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78253,31 +78282,60 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"chromosomePair\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "one chromosome of the pair comes from each parent",
+    "ok": true,
+    "detail": "onePerParent"
+   },
+   {
+    "name": "the genes sit at matching places",
+    "ok": true,
+    "detail": "sameGenePlaces"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-chromosome-pairs": {
-  "title": "Where the pairs come from",
-  "caption": "An egg cell and a sperm cell each carry 23 chromosomes, one from each pair. At fertilisation they join, so the fertilised egg has 23 pairs, 46 chromosomes. It then divides by mitosis, so every body cell has the same 23 pairs.",
-  "alt": "Two boxes at the top, an egg cell with 23 chromosomes and a sperm cell with 23 chromosomes, both with arrows to a fertilised egg with 46 chromosomes in 23 pairs. An arrow leads down to body cells, each with 46 chromosomes in 23 pairs.",
+  "title": "The 46 chromosomes of a human body cell",
+  "caption": "Sorted by size, the 46 chromosomes in a human body cell make 23 pairs: 22 matching pairs and one pair of sex chromosomes.",
+  "alt": "A karyotype: 23 numbered pairs of chromosomes arranged by size, the last pair the sex chromosomes, XY, with the total 46.",
   "description": [
-   "An egg cell has 23 chromosomes, one from each pair.",
-   "A sperm cell has 23 chromosomes, one from each pair.",
-   "At fertilisation they join: the fertilised egg has 46 chromosomes, in 23 pairs.",
-   "It divides by mitosis, so every body cell has 46 chromosomes in 23 pairs."
+   "22 matching pairs.",
+   "One pair of sex chromosomes.",
+   "23 pairs: 46 chromosomes."
   ],
   "course": "biology",
   "lesson": "Chromosomes",
   "also": [],
-  "renderer": "flow",
+  "renderer": "karyotype",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78295,7 +78353,22 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "typical male: 46 chromosomes in total",
+    "ok": true,
+    "detail": "counted 46"
+   },
+   {
+    "name": "typical male: the notation is 46,XY",
+    "ok": true,
+    "detail": "stated 46,XY"
+   },
+   {
+    "name": "typical male: matches the chromosome change that name means",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "typical male: aneuploid exactly when the count is not 46",
     "ok": true,
     "detail": ""
    },
@@ -78307,19 +78380,19 @@
   ]
  },
  "bio-gcse-doubling-dividing": {
-  "title": "Doubled, then divided",
-  "caption": "A human body cell starts with 46 chromosomes. Each is copied, so there are two copies of every chromosome. In mitosis one copy of each goes to each end, so after the cell divides, each new cell has 46 chromosomes, identical to the first cell.",
-  "alt": "Four boxes in a row joined by arrows: one cell with 46 chromosomes; after copying, 46 chromosomes each in two copies; mitosis, one copy of each to each end; two identical cells, 46 chromosomes each.",
+  "title": "Two genetically identical cells",
+  "caption": "Each chromosome is copied; one copy of each is pulled to each end of the cell; the nucleus divides into two new nuclei; and the cytoplasm and membrane divide. Both new cells have the same chromosomes as the original cell.",
+  "alt": "Four cells in a row with arrows between them: a cell with two copied chromosomes; a cell with one copy of each pulled to each end; a pinched cell with two new nuclei; and two separate, identical cells, each with one blue and one red chromosome.",
   "description": [
-   "One cell: 46 chromosomes.",
-   "The DNA is copied: 46 chromosomes, each now two copies.",
-   "Mitosis: one copy of each chromosome goes to each end of the cell.",
-   "The cell divides: two identical cells, each with 46 chromosomes."
+   "Copied chromosomes.",
+   "Pulled to each end.",
+   "Two new nuclei.",
+   "Two identical cells."
   ],
   "course": "biology",
   "lesson": "Mitosis and the cell cycle",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78337,73 +78410,55 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"mitosisSteps\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "each new cell has as many chromosomes as the original",
+    "ok": true,
+    "detail": "sameNumber"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
-   }
-  ]
- },
- "bio-gcse-mitosis-uses": {
-  "title": "What mitosis is for",
-  "caption": "Mitosis makes new cells that are identical to the parent cell. A multicellular organism uses it to grow and develop, to repair and replace damaged or worn-out cells, and in asexual reproduction.",
-  "alt": "One box, mitosis: identical new cells, with arrows to three boxes: growth and development; repair and replacement; asexual reproduction.",
-  "description": [
-   "Mitosis makes new cells identical to the parent cell.",
-   "Growth and development: a fertilised egg becomes an embryo, then an adult.",
-   "Repair and replacement: cells replace damaged or worn-out ones.",
-   "Asexual reproduction: offspring from one parent, identical to it."
-  ],
-  "course": "biology",
-  "lesson": "Mitosis and the cell cycle",
-  "also": [],
-  "renderer": "flow",
-  "status": "validated",
-  "review": null,
-  "checks": [
-   {
-    "name": "the lesson exists",
-    "ok": true,
-    "detail": "kit/courses/biology/notes/u15.js: Mitosis and the cell cycle"
-   },
-   {
-    "name": "the lesson places this diagram (D: line)",
-    "ok": true
-   },
-   {
-    "name": "has alt text, a caption and a step-by-step description",
-    "ok": true
-   },
-   {
-    "name": "every step is linked: no box without an arrow",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-plant-cloning": {
-  "title": "Cloning plants from meristems",
-  "caption": "Small pieces of meristem tissue are taken from a plant with a useful feature. Because meristem cells can become any type of plant cell, each piece grows into a whole new plant, identical to the parent: many clones, quickly and cheaply.",
-  "alt": "Four boxes in a row joined by arrows: a parent plant with a useful feature; small pieces of meristem tissue taken from it; each piece grows into a whole plant; many clones, identical to the parent.",
+  "title": "Cloning plants from meristem tissue",
+  "caption": "A tiny piece of meristem from a growing tip of the parent plant is grown on a sterile growth medium. Its cells divide and differentiate into new plants: clones, genetically identical to the parent.",
+  "alt": "Left: a parent plant in a pot with a pink spot at its shoot tip, the meristem. An arrow carries a tiny piece to a dish of growth medium. Another arrow leads to four small identical plants in pots, the clones.",
   "description": [
-   "Start with a plant with a useful feature, such as disease resistance, or a rare plant.",
-   "Take small pieces of meristem tissue, from the tips of the shoots.",
-   "Each piece grows into a whole new plant.",
-   "The result: many plants, all genetically identical to the parent."
+   "Take meristem tissue from the parent plant.",
+   "Grow it on a sterile growth medium.",
+   "Many clones grow, identical to the parent."
   ],
   "course": "biology",
   "lesson": "Stem cells",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78421,30 +78476,55 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"plantCloning\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "many genetically identical clones from one parent",
+    "ok": true,
+    "detail": "identical"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-stem-cells": {
-  "title": "Where specialised cells come from",
-  "caption": "A stem cell from an early human embryo can become most kinds of human cell, such as nerve and muscle cells. A stem cell in adult bone marrow can form many types of cell, including the blood cells, but far fewer kinds than an embryonic stem cell.",
-  "alt": "Two family trees. An embryonic stem cell has arrows to a nerve cell and a muscle cell, with a note that it can become most kinds of human cell. An adult bone marrow stem cell has arrows to a red blood cell and a white blood cell, with a note that it forms many cell types, including blood cells.",
+  "title": "Stem cells become specialised cells",
+  "caption": "Stem cells from an embryo are undifferentiated: they divide, and their daughter cells can differentiate into most kinds of human cell, such as nerve cells, muscle cells and blood cells.",
+  "alt": "On the left a ball of embryo cells; an arrow leads to a round undifferentiated stem cell; from it arrows lead to a nerve cell, a muscle cell, a red blood cell and a white blood cell.",
   "description": [
-   "An embryonic stem cell can differentiate into most types of human cell, for example a nerve cell or a muscle cell.",
-   "An adult bone marrow stem cell can form many types of cell, including blood cells such as red and white blood cells.",
-   "The arrows show differentiation: once a cell has specialised, it doesn't go back."
+   "Embryo: a source of stem cells.",
+   "Stem cell: undifferentiated.",
+   "It can differentiate into nerve, muscle and blood cells."
   ],
   "course": "biology",
   "lesson": "Stem cells",
   "also": [],
-  "renderer": "lineage",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78462,76 +78542,61 @@
     "ok": true
    },
    {
-    "name": "a embryonic stem cell is pluripotent",
+    "name": "the template \"differentiate\" is known",
     "ok": true,
-    "detail": "drawn as pluripotent"
+    "detail": ""
    },
    {
-    "name": "a haematopoietic stem cell is multipotent",
+    "name": "every labelled part is drawn, and has a name and a function",
     "ok": true,
-    "detail": "drawn as multipotent"
+    "detail": "6 parts"
    },
    {
-    "name": "a nerve cell is specialised",
+    "name": "at least two parts are labelled",
     "ok": true,
-    "detail": "drawn as specialised"
+    "detail": ""
    },
    {
-    "name": "a muscle cell is specialised",
+    "name": "every label is named in the lesson",
     "ok": true,
-    "detail": "drawn as specialised"
+    "detail": ""
    },
    {
-    "name": "a red blood cell is specialised",
+    "name": "embryo cells and stem cells are unspecialised",
     "ok": true,
-    "detail": "drawn as specialised"
+    "detail": "fromUnspecialised"
    },
    {
-    "name": "a white blood cell is specialised",
+    "name": "they become specialised cells",
     "ok": true,
-    "detail": "drawn as specialised"
+    "detail": "toSpecialised"
    },
    {
-    "name": "a embryonic stem cell gives rise to a nerve cell: potency narrows or stays, never widens",
+    "name": "the picture makes at least one checked claim",
     "ok": true,
-    "detail": "pluripotent → specialised"
-   },
-   {
-    "name": "a embryonic stem cell gives rise to a muscle cell: potency narrows or stays, never widens",
-    "ok": true,
-    "detail": "pluripotent → specialised"
-   },
-   {
-    "name": "a haematopoietic stem cell gives rise to a red blood cell: potency narrows or stays, never widens",
-    "ok": true,
-    "detail": "multipotent → specialised"
-   },
-   {
-    "name": "a haematopoietic stem cell gives rise to a white blood cell: potency narrows or stays, never widens",
-    "ok": true,
-    "detail": "multipotent → specialised"
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-therapeutic-cloning": {
   "title": "Therapeutic cloning",
-  "caption": "An embryo is made with the same genes as the patient. Stem cells taken from it are made to differentiate into the cells the patient needs. Because they carry the patient's own genes, the patient's body does not reject them.",
-  "alt": "Four boxes in a row joined by arrows: an embryo made with the patient's genes; stem cells taken from the embryo; the stem cells differentiate into the cells needed; the cells are given to the patient and are not rejected.",
+  "caption": "The nucleus of one of the patient's body cells is put into an egg cell whose own nucleus has been removed. The egg grows into an embryo whose cells have the patient's genes; stem cells from it can become the cells the patient needs, which won't be rejected.",
+  "alt": "Left: the patient's body cell with an orange nucleus; a dashed arrow carries the nucleus into a large egg cell, whose own nucleus is crossed out. Arrows lead on to a small embryo and then to two stem cells and a nerve cell, labelled same genes as the patient, not rejected.",
   "description": [
-   "An embryo is made with the same genes as the patient.",
-   "Stem cells are taken from the embryo.",
-   "They are made to differentiate into the type of cell the patient needs.",
-   "The cells are given to the patient, whose body does not reject them, because the genes match."
+   "Take a body cell from the patient.",
+   "Put its nucleus into an egg cell with its own nucleus removed.",
+   "The egg grows into an embryo.",
+   "Its stem cells become the cells needed, with the patient's genes."
   ],
   "course": "biology",
   "lesson": "Stem cells",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78549,30 +78614,56 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"therapeuticCloning\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the new cells carry the patient's genes, so they are not rejected",
+    "ok": true,
+    "detail": "patientGenes"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-active-transport": {
-  "title": "Active transport against the gradient",
-  "caption": "Active transport moves a substance from where it is less concentrated to where it is more concentrated, against its concentration gradient. Carrier proteins in the membrane do it, using energy released by respiration.",
-  "alt": "Three boxes joined by arrows: a low concentration outside the cell; a carrier protein in the membrane, using energy from respiration; a higher concentration inside the cell.",
+  "title": "Active transport in a root hair cell",
+  "caption": "Mineral ions are more concentrated inside the root hair cell than in the soil water, so to take more in the cell must move them against the concentration gradient. A carrier protein in the cell membrane carries them across, using energy from respiration.",
+  "alt": "A cell membrane across the middle. Above it, the soil water, with three mineral ions; below it, the root hair cell, with twelve. A purple carrier protein in the membrane carries an ion downwards, into the cell, with a lightning symbol for energy from respiration beside it.",
   "description": [
-   "Outside the cell the substance is at a low concentration.",
-   "A carrier protein in the membrane moves it across, using energy from respiration.",
-   "Inside the cell it is at a higher concentration: it has moved against its gradient."
+   "Soil water: low concentration of mineral ions.",
+   "Inside the cell: high concentration.",
+   "A carrier protein moves ions in, against the gradient.",
+   "It needs energy from respiration."
   ],
   "course": "biology",
   "lesson": "Active transport",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78590,31 +78681,55 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"activeTransport\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the ions move from low to high concentration",
+    "ok": true,
+    "detail": "againstGradient"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-diffusion": {
-  "title": "Diffusion down a concentration gradient",
-  "caption": "Particles move at random. Where they are crowded, more move away than move in, so overall they spread from the higher to the lower concentration, until they are evenly spread and there is no net movement.",
-  "alt": "Three boxes joined by arrows: a region of high concentration; net movement down the concentration gradient; a region of low concentration. A fourth box: evenly spread, no net movement.",
+  "title": "Diffusion across a membrane",
+  "caption": "Oxygen molecules move about at random. Where they are more concentrated, more of them cross the cell membrane one way than the other, so there is a net movement from the higher to the lower concentration.",
+  "alt": "A box divided by a dashed purple cell membrane. The left side, higher concentration, has many red oxygen molecules; the right side, lower concentration, has a few. An arrow under the membrane, net movement, points from left to right.",
   "description": [
-   "A region where the particles are at a high concentration.",
-   "Net movement down the concentration gradient: no energy needed from the cell.",
-   "A region of low concentration.",
-   "In the end the particles are evenly spread, and there is no net movement."
+   "Higher concentration on the left.",
+   "Lower concentration on the right.",
+   "Net movement from higher to lower concentration."
   ],
   "course": "biology",
   "lesson": "Diffusion and exchange surfaces",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78632,31 +78747,55 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"particles\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the net movement is from the higher to the lower concentration",
+    "ok": true,
+    "detail": "netHighToLow"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-exchange-surfaces": {
-  "title": "What makes an exchange surface efficient",
-  "caption": "Four features make an exchange surface efficient: a large surface area, a thin wall for a short diffusion path, and, in animals, a good blood supply and ventilation, which both keep the concentration gradient steep.",
-  "alt": "A central box, efficient exchange surface, with arrows to four boxes: large surface area, for example alveoli and villi; thin wall, a short diffusion path; good blood supply, in animals, keeps the gradient steep; ventilation, for gas exchange in animals, brings fresh air or water.",
+  "title": "Villi: an exchange surface",
+  "caption": "The small intestine is lined with villi. Their folds give a very large surface area, their walls are thin, and each has a network of capillaries whose blood carries absorbed molecules away, keeping the concentration gradient steep.",
+  "alt": "Five finger-shaped villi side by side, each containing a red capillary network, with small green food molecules in the gut above them and an arrow showing one moving into a villus.",
   "description": [
-   "A large surface area, for example millions of alveoli or villi.",
-   "A thin wall, so the diffusion path is short.",
-   "In animals, a good blood supply, which carries substances away and keeps the gradient steep.",
-   "In animals exchanging gases, ventilation, which brings in fresh air or water."
+   "Many villi: a very large surface area.",
+   "Thin walls: a short diffusion distance.",
+   "Capillaries: a good blood supply keeps the gradient steep."
   ],
   "course": "biology",
   "lesson": "Diffusion and exchange surfaces",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78674,14 +78813,44 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"villi\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "many villi increase the surface area",
+    "ok": true,
+    "detail": "manyFolds"
+   },
+   {
+    "name": "the wall is one cell thick",
+    "ok": true,
+    "detail": "thinWall"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -78746,19 +78915,17 @@
  },
  "bio-gcse-osmosis-practical": {
   "title": "Required practical: osmosis in potato",
-  "caption": "Cut equal potato cylinders with a cork borer and weigh them. Put one in each of a range of sugar or salt solutions and in distilled water, all for the same time. Blot them dry, reweigh them and calculate the percentage change in mass.",
-  "alt": "Five boxes in a row joined by arrows: cut equal cylinders with a cork borer; weigh each one; leave in a range of solutions for the same time; blot dry; reweigh and calculate the percentage change in mass.",
+  "caption": "Equal potato cylinders are left for the same time in distilled water and in a range of sugar solutions, then blotted and reweighed on a balance. In AQA's trial the cylinder in distilled water gained 8.4% of its mass; every one in a sugar solution lost mass.",
+  "alt": "Five test tubes, the first of distilled water and the rest of sugar solution getting more concentrated (0, 0.25, 0.5, 0.75 and 1 mol/dm³), each with a potato cylinder. Under them the percentage change in mass: +8.4, −24.8, −34.4, −36 and −33.4. On the right a balance reading 2.45 g.",
   "description": [
-   "Cut potato cylinders of the same diameter and length with a cork borer.",
-   "Measure the mass of each cylinder.",
-   "Put each in a different concentration of solution, or distilled water, for the same time.",
-   "Remove each cylinder and blot it dry.",
-   "Reweigh and calculate the percentage change in mass."
+   "Equal cylinders in distilled water and sugar solutions.",
+   "Leave for the same time; blot dry; reweigh on a balance.",
+   "Gain in distilled water; loss in every sugar solution."
   ],
   "course": "biology",
   "lesson": "Osmosis",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78776,30 +78943,60 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"potatoPractical\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the cylinder in distilled water gains mass",
+    "ok": true,
+    "detail": "gainsInWater"
+   },
+   {
+    "name": "cylinders in every sugar solution lose mass",
+    "ok": true,
+    "detail": "losesInStrong"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-osmosis": {
-  "title": "Osmosis across a partially permeable membrane",
-  "caption": "Water moves by osmosis from the dilute solution, which has more water, through the partially permeable membrane into the more concentrated solution. The larger sugar molecules can't cross the membrane.",
-  "alt": "Three boxes joined by arrows: a dilute solution with more water; a partially permeable membrane that lets water through but not sugar; a concentrated solution with less water.",
+  "title": "Osmosis",
+  "caption": "Water molecules are small enough to cross the partially permeable membrane but sugar molecules are not. The dilute solution has more water molecules, so more water moves into the concentrated solution than out of it: the net movement of water is from the dilute to the concentrated solution.",
+  "alt": "A box divided by a dashed purple partially permeable membrane. Left, a dilute solution: many small blue water molecules and two large orange sugar molecules. Right, a concentrated solution: fewer water molecules and many sugar molecules. An arrow, net movement, points left to right.",
   "description": [
-   "A dilute solution: a high proportion of water.",
-   "A partially permeable membrane: water passes through, the larger sugar molecules don't.",
-   "A concentrated solution: a lower proportion of water. Water moves into it by osmosis."
+   "Dilute solution: more water molecules.",
+   "Concentrated solution: more sugar molecules, which can't cross.",
+   "Net movement of water: dilute → concentrated."
   ],
   "course": "biology",
   "lesson": "Osmosis",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78817,30 +79014,55 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"particles\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "water moves from the dilute to the concentrated solution",
+    "ok": true,
+    "detail": "netHighToLow"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-surface-volume": {
-  "title": "Bigger cubes, smaller ratio",
-  "caption": "A cube with sides of 1 cm has a surface area of 6 cm² and a volume of 1 cm³, a ratio of 6:1. At 2 cm the ratio is 24:8, or 3:1; at 3 cm it is 54:27, or 2:1. Volume grows faster than surface area, so the ratio falls as size increases.",
-  "alt": "Three boxes joined by arrows, each a bigger cube: 1 cm sides, surface area 6 square centimetres, volume 1 cubic centimetre, ratio 6 to 1; 2 cm sides, 24 and 8, ratio 3 to 1; 3 cm sides, 54 and 27, ratio 2 to 1.",
+  "title": "Surface area to volume ratio",
+  "caption": "As a cube gets bigger its volume grows faster than its surface area, so its SA:V ratio falls: 6 : 1 for a 1 cm cube, 3 : 1 for 2 cm and 2 : 1 for 3 cm.",
+  "alt": "Three cubes drawn in 3D, with sides 1 cm, 2 cm and 3 cm. Under each: surface area 6, 24 and 54 cm²; volume 1, 8 and 27 cm³; SA:V ratio 6 : 1, 3 : 1 and 2 : 1.",
   "description": [
-   "1 cm cube: surface area 6 × 1 × 1 = 6 cm², volume 1 cm³, ratio 6:1.",
-   "2 cm cube: surface area 6 × 2 × 2 = 24 cm², volume 8 cm³, ratio 3:1.",
-   "3 cm cube: surface area 6 × 3 × 3 = 54 cm², volume 27 cm³, ratio 2:1."
+   "1 cm cube: 6 cm² ÷ 1 cm³ = 6 : 1.",
+   "2 cm cube: 24 ÷ 8 = 3 : 1.",
+   "3 cm cube: 54 ÷ 27 = 2 : 1."
   ],
   "course": "biology",
   "lesson": "Diffusion and exchange surfaces",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78858,30 +79080,60 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"cubes\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the SA:V ratio falls as the cube gets bigger",
+    "ok": true,
+    "detail": "ratioFalls"
+   },
+   {
+    "name": "the ratios are 6, 3 and 2",
+    "ok": true,
+    "detail": "values"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-transport-compared": {
   "title": "Three ways across a membrane",
-  "caption": "Diffusion moves any small particle down its concentration gradient, and osmosis moves water only, from a dilute to a more concentrated solution; neither needs energy from the cell. Active transport moves substances against their gradient, using energy from respiration.",
-  "alt": "A box, crossing a cell membrane, with arrows to three boxes. Diffusion: particles down the gradient, no energy. Osmosis: water only, through a partially permeable membrane, no energy. Active transport: against the gradient, energy from respiration.",
+  "caption": "In diffusion, particles move down their concentration gradient. In osmosis, water moves from a dilute to a concentrated solution across a partially permeable membrane. Neither needs energy from the cell. In active transport, substances move against their gradient, using energy from respiration.",
+  "alt": "Three panels, each split by a dashed membrane with an arrow from left to right. Diffusion: many red particles on the left, few on the right. Osmosis: many small blue water molecules on the left, large sugar molecules on the right. Active transport: few particles on the left, many on the right, and a lightning symbol for energy.",
   "description": [
-   "Diffusion: small particles such as oxygen, down the gradient, no energy from the cell.",
-   "Osmosis: water only, dilute to concentrated, through a partially permeable membrane, no energy from the cell.",
-   "Active transport: substances such as mineral ions, against the gradient, energy from respiration."
+   "Diffusion: down the gradient, no energy.",
+   "Osmosis: water only, no energy.",
+   "Active transport: against the gradient, uses energy."
   ],
   "course": "biology",
   "lesson": "Active transport",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78899,32 +79151,62 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"threeWays\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "only active transport uses energy",
+    "ok": true,
+    "detail": "onlyActiveUsesEnergy"
+   },
+   {
+    "name": "active transport goes against the gradient",
+    "ok": true,
+    "detail": "activeAgainst"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-amylase-practical": {
   "title": "Required practical: amylase and pH",
-  "caption": "Starch, a buffer and amylase are warmed in a water bath, mixed, and a timer started. A drop is tested with iodine every 30 seconds; when it no longer turns blue-black the starch has gone. Repeat at other pH values.",
-  "alt": "Five boxes in a row joined by arrows: iodine in a spotting tile; warm starch, buffer and amylase in a water bath; mix and start the timer; test a drop every 30 seconds; record when iodine stays orange-brown.",
+  "caption": "Tubes of starch, amylase and a buffer warm in a water bath. After mixing, a drop is added to iodine on the spotting tile every 30 seconds. While starch remains the iodine turns blue-black; here it first stays orange-brown at 210 seconds, the end point.",
+  "alt": "A water bath with a thermometer holding three tubes: starch, amylase and buffer. Below them a timer. To the right a spotting tile with twelve dips labelled 30 s to 360 s: the first six are blue-black and from 210 s onwards they are orange-brown.",
   "description": [
-   "Spotting tile: a drop of iodine in each dip.",
-   "Water bath: starch, buffer and amylase.",
-   "Mix: start the timer.",
-   "Sample: a drop every 30 seconds.",
-   "End point: iodine stays orange-brown."
+   "Starch, amylase and a buffer of one pH are warmed in a water bath.",
+   "They are mixed and the timer started.",
+   "Every 30 seconds a drop goes onto iodine in the spotting tile.",
+   "Blue-black means starch is still there.",
+   "The first orange-brown drop, here at 210 s, marks the end point."
   ],
   "course": "biology",
   "lesson": "Enzymes",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78942,32 +79224,56 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"amylase\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the end point is the 7th sample: 7 × 30 s = 210 s",
+    "ok": true,
+    "detail": "endPointTime"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-benedicts-test": {
-  "title": "Benedict's test for sugars",
-  "caption": "Add blue Benedict's solution and heat in a water bath at 65 °C or above. With no sugar it stays blue; with more and more sugar it turns green, yellow, orange and then brick red.",
-  "alt": "Five boxes in a row joined by arrows: add Benedict's solution; heat in a water bath at 65 degrees or above; blue means no sugar; green or yellow means some sugar; orange or brick red means more sugar.",
+  "title": "Benedict's test: how much sugar?",
+  "caption": "Benedict's solution is heated in a water bath at about 65 °C or above. With no sugar it stays blue; as the amount of sugar increases it turns green, yellow, orange and then brick red.",
+  "alt": "A water bath with a thermometer marked 65 °C or above, holding five test tubes coloured blue, green, yellow, orange and brick red, from left to right. An arrow under them reads more sugar; the blue tube is marked no sugar.",
   "description": [
-   "Add Benedict's: blue solution.",
-   "Heat: water bath, 65 °C or above.",
+   "Benedict's solution is heated in a water bath.",
    "Blue: no sugar.",
-   "Green / yellow: some sugar.",
-   "Orange / brick red: more sugar."
+   "Green, then yellow: some sugar.",
+   "Orange, then brick red: more sugar."
   ],
   "course": "biology",
   "lesson": "Food tests",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -78985,31 +79291,56 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"benedicts\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the colours run blue, green, yellow, orange, brick red as sugar increases",
+    "ok": true,
+    "detail": "colourOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-bile": {
-  "title": "How bile helps lipase",
-  "caption": "Bile is made in the liver and stored in the gall bladder. In the small intestine it neutralises stomach acid, because it is alkaline, and emulsifies fat into small droplets with a larger surface area, so lipase digests the fat faster.",
-  "alt": "Four boxes in a row joined by arrows: liver makes bile; gall bladder stores it; in the small intestine bile neutralises acid and emulsifies fat; lipase works faster on the larger surface area.",
+  "title": "Bile and fat",
+  "caption": "Bile is made in the liver, kept in the gall bladder and released into the small intestine. It is alkaline, so it neutralises stomach acid, and it emulsifies fat: one large drop becomes many small droplets with the same volume but a much larger surface area for lipase to act on.",
+  "alt": "Left: the liver, with the green gall bladder beneath it, and a green duct carrying bile into a loop of small intestine. Right: one large yellow drop of fat, then an arrow labelled bile emulsifies to 27 small droplets of the same total volume, with two lipase enzymes beside them.",
   "description": [
-   "Liver: makes bile.",
-   "Gall bladder: stores bile.",
-   "Small intestine: neutralises acid; emulsifies fat.",
-   "Faster lipase: alkaline, larger surface area."
+   "The liver makes bile; the gall bladder stores it.",
+   "Bile flows into the small intestine and neutralises acid.",
+   "It emulsifies one large drop of fat into many small droplets.",
+   "Same volume of fat, much more surface for lipase."
   ],
   "course": "biology",
   "lesson": "Digestive enzymes and bile",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -79027,30 +79358,61 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"bile\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the droplets hold the same volume of fat as the large drop",
+    "ok": true,
+    "detail": "sameVolume"
+   },
+   {
+    "name": "the droplets have a larger total surface area",
+    "ok": true,
+    "detail": "moreSurface"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-digestion-absorption": {
-  "title": "From food to the blood",
-  "caption": "Large insoluble food molecules such as starch, proteins and fats are broken down by digestive enzymes into small soluble molecules, which are absorbed into the blood in the small intestine.",
-  "alt": "Three boxes in a row joined by arrows: large insoluble molecules such as starch, protein and fat; digestive enzymes break them down; small soluble molecules absorbed into the blood.",
+  "title": "Digesting starch and absorbing the sugars",
+  "caption": "Inside the small intestine an enzyme breaks a large, insoluble starch molecule into small, soluble sugar molecules. These pass through the thin wall of the villi into the blood in the capillaries, which carries them away.",
+  "alt": "On the left, inside the small intestine: a chain of six hexagons labelled starch, an enzyme shaped like a open mouth, and six separate hexagons labelled sugar. Arrows carry the sugars into a finger-shaped villus on the right, which contains red blood capillaries.",
   "description": [
-   "Large molecules: starch, protein, fat: insoluble.",
-   "Digestive enzymes: break them down.",
-   "Small molecules: soluble: absorbed into the blood."
+   "A starch molecule is a long chain of sugar units: too big and insoluble to absorb.",
+   "An enzyme breaks the bonds between the units.",
+   "The single sugar molecules are small and soluble.",
+   "They pass through the wall of the villi into the blood."
   ],
   "course": "biology",
   "lesson": "Organisation and the digestive system",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -79068,30 +79430,55 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"absorption\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "each unit of the starch becomes one sugar molecule",
+    "ok": true,
+    "detail": "unitsConserved"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-digestive-enzymes": {
-  "title": "Three groups of digestive enzymes",
-  "caption": "Carbohydrases such as amylase break carbohydrates into simple sugars; proteases break proteins into amino acids; lipases break lipids into glycerol and fatty acids.",
-  "alt": "A box, digestive enzymes, with arrows to three boxes. Carbohydrase such as amylase: starch to sugars. Protease: protein to amino acids. Lipase: lipids to glycerol and fatty acids.",
+  "title": "Three enzymes, three kinds of food molecule",
+  "caption": "Amylase breaks starch, a chain of sugar units, into sugars. Protease breaks a protein, a chain of amino acids, into amino acids. Lipase breaks a lipid into glycerol and three fatty acids.",
+  "alt": "Three rows. Top: a chain of five hexagons, starch, is cut by an enzyme, amylase, into five separate hexagons, sugars. Middle: a chain of five coloured beads, protein, is cut by protease into five separate amino acids. Bottom: a lipid, a glycerol bar with three zigzag fatty acids, is split by lipase into glycerol and three fatty acids.",
   "description": [
-   "Carbohydrase: amylase: starch → sugars.",
+   "Amylase: starch → sugars.",
    "Protease: protein → amino acids.",
-   "Lipase: lipid → glycerol + fatty acids."
+   "Lipase: lipid → glycerol + 3 fatty acids."
   ],
   "course": "biology",
   "lesson": "Digestive enzymes and bile",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -79109,32 +79496,68 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"breakdown\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every sugar unit in starch becomes one sugar",
+    "ok": true,
+    "detail": "starchToSugars"
+   },
+   {
+    "name": "every amino acid in the protein is released",
+    "ok": true,
+    "detail": "proteinToAminoAcids"
+   },
+   {
+    "name": "a lipid gives one glycerol and three fatty acids",
+    "ok": true,
+    "detail": "lipidToThree"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-digestive-system": {
-  "title": "The path of food",
-  "caption": "Food passes from the mouth down the oesophagus to the stomach, then the small intestine, where the pancreas and liver add enzymes and bile and the products are absorbed, and finally the large intestine, where water is absorbed.",
-  "alt": "Five boxes in a row joined by arrows: mouth, teeth and saliva; oesophagus, muscular tube; stomach, churning, acid and protease; small intestine, digestion finished, products absorbed; large intestine, water absorbed.",
+  "title": "The human digestive system",
+  "caption": "Food passes from the mouth down the oesophagus to the stomach, then through the small intestine, where digestion is finished and the products are absorbed, and the large intestine, where water is absorbed. The liver and pancreas add bile and enzymes to the small intestine.",
+  "alt": "An outline of a human head and body containing the digestive system: the mouth and salivary glands, the oesophagus, the stomach, the liver with the gall bladder beneath it, the pancreas, the coiled small intestine, the large intestine framing it, and the anus.",
   "description": [
-   "Mouth: teeth; saliva with amylase.",
-   "Oesophagus: muscular tube.",
-   "Stomach: churns; acid and protease.",
-   "Small intestine: pancreas enzymes, bile; absorption.",
-   "Large intestine: water absorbed."
+   "Mouth and salivary glands: food is chewed and starch digestion begins.",
+   "Oesophagus: carries food to the stomach.",
+   "Stomach: churns food with acid and a protease.",
+   "Liver and pancreas: add bile and enzymes to the small intestine.",
+   "Small intestine: digestion is finished; products are absorbed.",
+   "Large intestine: water is absorbed."
   ],
   "course": "biology",
   "lesson": "Organisation and the digestive system",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -79152,31 +79575,55 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"gut\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "8 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "food passes through the stomach, then the small intestine, then the large intestine",
+    "ok": true,
+    "detail": "pathOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-enzyme-denaturing": {
-  "title": "How an enzyme is denatured",
-  "caption": "If the temperature rises above the optimum, or the pH moves too far from it, the enzyme changes shape. The active site no longer fits the substrate, so the reaction can't be catalysed: the enzyme is denatured.",
-  "alt": "Four boxes in a row joined by arrows: too hot, or the wrong pH; enzyme changes shape; active site no longer fits the substrate; enzyme denatured, rate falls.",
+  "title": "A denatured enzyme",
+  "caption": "At its optimum the enzyme's active site fits its substrate. A high temperature, or a pH far from the optimum, changes the shape of the enzyme, including its active site, so the substrate no longer fits: the enzyme is denatured and can no longer catalyse the reaction.",
+  "alt": "Left: an enzyme with a notch, its active site, holding a substrate that fits exactly. An orange arrow labelled heat or pH points right to the same enzyme with a warped, dashed outline; its active site has changed shape, and the substrate above it is crossed out because it no longer fits.",
   "description": [
-   "Too hot or wrong pH: away from the optimum.",
-   "Shape changes: the enzyme protein unfolds.",
-   "Active site altered: substrate no longer fits.",
-   "Denatured: reaction rate falls."
+   "At the optimum: the substrate fits the active site.",
+   "Too hot, or the wrong pH: the enzyme changes shape.",
+   "The active site no longer fits the substrate: the enzyme is denatured."
   ],
   "course": "biology",
   "lesson": "Enzymes",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -79194,30 +79641,61 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"denature\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the substrate fits the active site at the optimum",
+    "ok": true,
+    "detail": "fitsAtOptimum"
+   },
+   {
+    "name": "the substrate does not fit the denatured active site",
+    "ok": true,
+    "detail": "noFitWhenDenatured"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-enzyme-sites": {
-  "title": "Where digestive enzymes are made",
-  "caption": "Amylase is made in the salivary glands and the pancreas; proteases in the stomach, the pancreas and the small intestine; lipases mainly in the pancreas. Digestion is finished in the small intestine.",
-  "alt": "A box, enzymes are made in, with arrows to three boxes. Amylase: salivary glands and pancreas. Protease: stomach, pancreas and small intestine. Lipase: mainly the pancreas.",
+  "title": "Where the digestive enzymes are made",
+  "caption": "Amylase is made in the salivary glands and the pancreas; proteases in the stomach, the pancreas and the small intestine; lipase in the pancreas. All of them finish their work in the small intestine.",
+  "alt": "The outline of the digestive system with four organs picked out in strong colour and the rest faded: the salivary glands, labelled amylase; the stomach, labelled protease; the pancreas, labelled amylase, protease and lipase; and the small intestine, labelled protease.",
   "description": [
-   "Amylase: salivary glands, pancreas.",
-   "Protease: stomach, pancreas, small intestine.",
-   "Lipase: mainly the pancreas."
+   "Salivary glands: amylase.",
+   "Stomach: protease.",
+   "Pancreas: amylase, protease and lipase.",
+   "Small intestine: protease."
   ],
   "course": "biology",
   "lesson": "Digestive enzymes and bile",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -79235,31 +79713,55 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"gut\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "food passes through the stomach before the small intestine",
+    "ok": true,
+    "detail": "pathOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-food-sample": {
   "title": "Preparing a food sample",
-  "caption": "Grind the food with distilled water using a pestle and mortar, stir and filter it to get a clear solution, then put a sample into a separate test tube for each test.",
-  "alt": "Four boxes in a row joined by arrows: grind with distilled water; stir; filter; divide into separate test tubes, one per test.",
+  "caption": "Grind the food with a little distilled water using a pestle and mortar, filter it through filter paper in a funnel, then put some of the clear solution into a separate test tube for each test.",
+  "alt": "Three steps from left to right: a pestle in a mortar with food and water; a funnel with filter paper above a small beaker of clear solution; and a rack of four test tubes, each holding some of the solution.",
   "description": [
-   "Grind: pestle and mortar, distilled water.",
-   "Stir: mix well.",
-   "Filter: a clear solution.",
-   "Divide: one tube for each test."
+   "Grind the food with distilled water in a pestle and mortar.",
+   "Filter it to get a clear solution.",
+   "Put a sample in a separate test tube for each test."
   ],
   "course": "biology",
   "lesson": "Food tests",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -79277,31 +79779,56 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"foodSample\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "grind, filter, then divide",
+    "ok": true,
+    "detail": "threeSteps"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-food-tests": {
-  "title": "Required practical: the four food tests",
-  "caption": "Benedict's solution, heated, turns green, yellow, orange or brick red with sugars; iodine turns blue-black with starch; Biuret turns purple with protein; ethanol then water gives a cloudy white layer with lipids.",
-  "alt": "A box, food sample, with arrows to four boxes. Sugars: Benedict's, heated, brick red. Starch: iodine, blue-black. Protein: Biuret, purple. Lipids: ethanol and water, cloudy white layer.",
+  "title": "The four food tests",
+  "caption": "Each test shows the reagent before and after a positive result. Benedict's solution, heated, turns from blue to brick red with sugars; iodine turns from orange-brown to blue-black with starch; Biuret turns from blue to purple with protein; and a lipid shaken with ethanol, then water, gives a cloudy white layer.",
+  "alt": "Four pairs of test tubes. Benedict's: blue, then brick red, with heat beneath it; for sugars. Iodine: orange-brown, then blue-black; for starch. Biuret: blue, then purple; for protein. Ethanol: clear, then with a cloudy white layer; for lipids.",
   "description": [
-   "Sugars: Benedict's, heated: green to brick red.",
-   "Starch: iodine: blue-black.",
-   "Protein: Biuret: purple.",
-   "Lipids: ethanol, water: cloudy layer."
+   "Benedict's (heated): blue → brick red for sugars.",
+   "Iodine: orange-brown → blue-black for starch.",
+   "Biuret: blue → purple for protein.",
+   "Ethanol, then water: a cloudy white layer for lipids."
   ],
   "course": "biology",
   "lesson": "Food tests",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -79319,32 +79846,62 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"foodTests\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four tests, and only Benedict's is heated",
+    "ok": true,
+    "detail": "fourTests"
+   },
+   {
+    "name": "each coloured reagent changes colour in a positive result",
+    "ok": true,
+    "detail": "coloursChange"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-levels-of-organisation": {
-  "title": "Levels of organisation",
-  "caption": "Similar cells form a tissue, several tissues form an organ, organs work together as an organ system, and organ systems make up the whole organism.",
-  "alt": "Five boxes in a row joined by arrows: cell; tissue, similar cells; organ, several tissues; organ system, several organs; organism, organ systems together.",
+  "title": "From a muscle cell to a whole human",
+  "caption": "A muscle cell is one cell; many similar muscle cells form muscle tissue; the stomach is an organ made of several tissues; the stomach works with other organs in the digestive system, an organ system; and organ systems together make up the human, the organism.",
+  "alt": "Five drawings in a row with arrows between them: a single spindle-shaped muscle cell, a block of muscle tissue made of many such cells, a stomach, the digestive system with its liver and coiled gut, and a stick figure of a human. Under them: cell, tissue, organ, organ system, organism.",
   "description": [
-   "Cell: basic building block.",
-   "Tissue: similar cells, one function.",
-   "Organ: several tissues, one job.",
-   "Organ system: organs working together.",
-   "Organism: the whole living thing."
+   "Cell: a single muscle cell.",
+   "Tissue: many similar muscle cells working together.",
+   "Organ: the stomach, made of several tissues.",
+   "Organ system: the digestive system, several organs working together.",
+   "Organism: the whole human."
   ],
   "course": "biology",
   "lesson": "Organisation and the digestive system",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -79362,31 +79919,56 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"levels\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "five levels, from cell to organism",
+    "ok": true,
+    "detail": "fiveLevels"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-lock-and-key": {
   "title": "The lock and key model",
-  "caption": "The substrate fits the specific shape of the enzyme's active site, like a key in a lock. The enzyme catalyses the reaction, the products are released, and the enzyme is free to work again, unchanged.",
-  "alt": "Four boxes in a row joined by arrows: substrate with a matching shape; fits the active site; reaction catalysed; products released, enzyme unchanged.",
+  "caption": "The substrate's shape fits the enzyme's active site, like a key in a lock. The enzyme catalyses the reaction, the products are released, and the enzyme is left unchanged, ready to work again. A molecule of a different shape doesn't fit, which is why each enzyme is specific.",
+  "alt": "Three enzymes drawn as purple blocks with a notch, the active site. In the first, an orange substrate of matching shape is about to fit the notch; in the second it sits in the notch; in the third two orange products move away from the empty enzyme. To the right, a grey molecule of a different shape is crossed out.",
   "description": [
-   "Substrate: complementary shape (the key).",
-   "Active site: specific shape (the lock).",
-   "Reaction: catalysed by the enzyme.",
-   "Products released: enzyme unchanged, used again."
+   "The substrate's shape matches the active site.",
+   "The substrate fits into the active site and the reaction is catalysed.",
+   "The products are released; the enzyme is unchanged.",
+   "A molecule of a different shape doesn't fit."
   ],
   "course": "biology",
   "lesson": "Enzymes",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -79404,14 +79986,1299 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"lockKey\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the substrate has the same shape as the active site",
+    "ok": true,
+    "detail": "substrateFits"
+   },
+   {
+    "name": "a differently shaped molecule does not fit",
+    "ok": true,
+    "detail": "otherDoesNotFit"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-airways": {
+  "title": "The lungs and an alveolus",
+  "caption": "Air passes down the trachea, into a bronchus for each lung, and through branching bronchioles to millions of tiny alveoli. Each alveolus has a wall one cell thick and is wrapped in capillaries: oxygen diffuses into the blood and carbon dioxide diffuses out.",
+  "alt": "Two lungs with the trachea, ringed with cartilage, dividing into two bronchi, which branch into bronchioles ending in small air sacs. A dashed circle enlarges one alveolus: a thin pink wall around air, with a red capillary curving round it, an arrow for oxygen going into the blood and one for carbon dioxide coming out.",
+  "description": [
+   "Trachea → bronchi → bronchioles → alveoli.",
+   "The alveolus wall is one cell thick.",
+   "A capillary wraps round each alveolus.",
+   "Oxygen diffuses into the blood; carbon dioxide diffuses out."
+  ],
+  "course": "biology",
+  "lesson": "The heart and lungs",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The heart and lungs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"lungs\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the alveolus and capillary walls are each one cell thick",
+    "ok": true,
+    "detail": "thinWalls"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-blood-components": {
+  "title": "What blood is made of",
+  "caption": "When blood is spun, its parts separate. About 55% is plasma, a pale yellow liquid; a thin pale layer holds the white blood cells and platelets; and the rest, about 45%, is red blood cells, the heaviest part.",
+  "alt": "A test tube of separated blood: a pale yellow top layer, plasma, about 55%; a thin whitish band, white blood cells and platelets; and a dark red bottom layer, red blood cells, about 45%.",
+  "description": [
+   "Plasma: about 55%, pale yellow.",
+   "White blood cells and platelets: a thin pale layer.",
+   "Red blood cells: about 45%, at the bottom."
+  ],
+  "course": "biology",
+  "lesson": "Blood",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Blood"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"bloodTube\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "plasma is the largest part",
+    "ok": true,
+    "detail": "plasmaMost"
+   },
+   {
+    "name": "the layers add up to 100%",
+    "ok": true,
+    "detail": "layersAddUp"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-blood-vessels": {
+  "title": "Artery, vein and capillary",
+  "caption": "Cut across, an artery has a thick wall of muscle and elastic fibres round a narrow lumen; a vein has a thin wall and a wide lumen; a capillary, drawn much enlarged, has a wall just one cell thick.",
+  "alt": "Three cross-sections. An artery: a round vessel with a thick pink wall and a small red lumen. A vein: a flattened vessel with a thin wall and a wide blue lumen. A capillary, enlarged: a tiny ring of a few cells round a red lumen.",
+  "description": [
+   "Artery: thick muscular, elastic wall; narrow lumen.",
+   "Vein: thin wall; wide lumen.",
+   "Capillary: wall one cell thick."
+  ],
+  "course": "biology",
+  "lesson": "Blood vessels",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Blood vessels"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"vessels\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "8 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the artery's wall is thicker than the vein's",
+    "ok": true,
+    "detail": "arteryThicker"
+   },
+   {
+    "name": "the vein's lumen is wider than the artery's",
+    "ok": true,
+    "detail": "veinWiderLumen"
+   },
+   {
+    "name": "the capillary's wall is the thinnest",
+    "ok": true,
+    "detail": "capillaryThinnest"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-heart-path": {
+  "title": "Inside the heart",
+  "caption": "Blood from the body enters the right atrium through the vena cava and the right ventricle pumps it into the pulmonary artery, to the lungs. It returns in the pulmonary vein to the left atrium, and the left ventricle, whose wall is the thickest, pumps it out through the aorta. Valves stop it flowing backwards.",
+  "alt": "A section through the heart, drawn from the front so its right side is on the left. Blue: the vena cava entering the right atrium, the right ventricle below it and the pulmonary artery leaving upwards. Red: the pulmonary vein entering the left atrium, the left ventricle below with a much thicker muscle wall, and the aorta arching away. Valves sit between each atrium and ventricle; arrows show the flow.",
+  "description": [
+   "Vena cava → right atrium → right ventricle → pulmonary artery → lungs.",
+   "Pulmonary vein → left atrium → left ventricle → aorta → body.",
+   "Valves between the atria and ventricles stop backflow.",
+   "The left ventricle's wall is thicker than the right's."
+  ],
+  "course": "biology",
+  "lesson": "The heart and lungs",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The heart and lungs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"heart\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "9 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the left ventricle's wall is thicker than the right's",
+    "ok": true,
+    "detail": "leftWallThicker"
+   },
+   {
+    "name": "the pulmonary artery leaves the right ventricle",
+    "ok": true,
+    "detail": "rightToLungs"
+   },
+   {
+    "name": "the aorta leaves the left ventricle",
+    "ok": true,
+    "detail": "leftToBody"
+   },
+   {
+    "name": "the vena cava brings blood into the right atrium",
+    "ok": true,
+    "detail": "bodyIntoRight"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-pacemaker": {
+  "title": "Pacemakers",
+  "caption": "A group of pacemaker cells in the right atrium sends out electrical signals that spread across the heart and make it contract, setting the resting heart rate. If the rhythm is irregular, an artificial pacemaker, an electrical device connected by a wire, sends regular signals instead.",
+  "alt": "A heart outline with an orange dot in the right atrium, the pacemaker cells, and dashed orange ripples spreading from it: the electrical signal. To the right a small box, the artificial pacemaker, with a wire running to the heart, and a trace of regular beats.",
+  "description": [
+   "Pacemaker cells in the right atrium set the rhythm.",
+   "Their electrical signal spreads through the heart muscle.",
+   "An artificial pacemaker can send the signals instead, through a wire."
+  ],
+  "course": "biology",
+  "lesson": "The heart and lungs",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The heart and lungs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pacemaker\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the natural pacemaker is in the right atrium",
+    "ok": true,
+    "detail": "inRightAtrium"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-red-blood-cell": {
+  "title": "A red blood cell",
+  "caption": "Seen from above, a red blood cell is a disc full of haemoglobin with no nucleus, paler in the middle. Cut through, it is biconcave: thick at the edge and thin in the centre, giving a large surface area and a short distance for oxygen to diffuse.",
+  "alt": "Left: a red disc speckled with haemoglobin and a paler centre where a nucleus would be. Right: the same cell cut through, shaped like a dumbbell, thick at the edges and thin in the middle, with arrows pointing at the thin centre.",
+  "description": [
+   "Packed with haemoglobin.",
+   "No nucleus: more room for haemoglobin.",
+   "Biconcave disc: a large surface area.",
+   "Thin centre: a short diffusion distance."
+  ],
+  "course": "biology",
+  "lesson": "Blood",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Blood"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"redCell\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the red blood cell has no nucleus",
+    "ok": true,
+    "detail": "noNucleus"
+   },
+   {
+    "name": "it is thinner in the centre than at the edge",
+    "ok": true,
+    "detail": "biconcave"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-vessel-circuit": {
+  "title": "A capillary bed",
+  "caption": "An artery brings blood from the heart into a network of capillaries that weave between the body cells. Oxygen and glucose diffuse out to the cells and carbon dioxide diffuses in; the capillaries join into a vein, which carries the blood back towards the heart.",
+  "alt": "A red vessel on the left, the artery, divides into four capillaries that run between rows of body cells and join again into a blue vessel on the right, the vein. Small arrows show oxygen leaving a capillary and carbon dioxide entering it.",
+  "description": [
+   "Artery from the heart.",
+   "Capillaries run between the cells; substances are exchanged.",
+   "Vein back to the heart."
+  ],
+  "course": "biology",
+  "lesson": "Blood vessels",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Blood vessels"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"capillaryBed\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "blood flows from the artery side to the vein side",
+    "ok": true,
+    "detail": "arteryToVein"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-white-blood-cells": {
+  "title": "A blood smear under the microscope",
+  "caption": "Most of the cells are red blood cells: small, round, with no nucleus and a pale centre. White blood cells are larger and fewer, with a nucleus that stains dark and is often lobed. Platelets are tiny fragments between the cells. All of them float in plasma.",
+  "alt": "A circular microscope field of pale yellow plasma, full of small red cells with pale centres. Two larger white blood cells have purple nuclei, one with four lobes and one round. A few tiny orange platelets lie between the cells.",
+  "description": [
+   "Red blood cells: many, small, no nucleus.",
+   "White blood cells: larger, fewer, with a nucleus.",
+   "Platelets: tiny fragments.",
+   "Plasma: the liquid."
+  ],
+  "course": "biology",
+  "lesson": "Blood",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Blood"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"smear\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "red blood cells far outnumber white blood cells",
+    "ok": true,
+    "detail": "redMost"
+   },
+   {
+    "name": "white blood cells have a nucleus",
+    "ok": true,
+    "detail": "whiteHasNucleus"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-double-circulation": {
+  "title": "The double circulation",
+  "caption": "The right side of the heart pumps deoxygenated blood to the lungs, which return it, oxygenated, to the left side. The left side pumps it round the body cells, which return it, deoxygenated, to the right side. The blood passes through the heart twice on each complete trip.",
+  "alt": "At the top a pair of lungs, in the middle the heart drawn as two halves, blue on the left and red on the right, and at the bottom a row of body cells. Blue vessels carry blood from the right side of the heart to the lungs and from the body back to the heart; red vessels carry blood from the lungs to the left side and from there to the body.",
+  "description": [
+   "Right side of the heart → lungs: blood picks up oxygen.",
+   "Lungs → left side of the heart.",
+   "Left side of the heart → body cells: oxygen is used.",
+   "Body cells → right side of the heart."
+  ],
+  "course": "biology",
+  "lesson": "The heart and lungs",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The heart and lungs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"circulation\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the right side pumps blood to the lungs",
+    "ok": true,
+    "detail": "rightToLungs"
+   },
+   {
+    "name": "the left side pumps blood to the body",
+    "ok": true,
+    "detail": "leftToBody"
+   },
+   {
+    "name": "two circuits: blood passes through the heart twice",
+    "ok": true,
+    "detail": "twice"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-vein-valves": {
+  "title": "Valves in a vein",
+  "caption": "Blood flowing towards the heart pushes the flaps of a valve open. If blood starts to flow backwards it fills the flaps and pushes them shut, so blood in the veins moves one way only.",
+  "alt": "Two lengths of vein side by side. In the left one an arrow points up, towards the heart, and the valve's two flaps are pushed open. In the right one an arrow points down, backwards, and the flaps meet in the middle, closed, with a red cross.",
+  "description": [
+   "Flow towards the heart: the valve opens.",
+   "Backflow: the flaps fill and close the vein."
+  ],
+  "course": "biology",
+  "lesson": "Blood vessels",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Blood vessels"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"veinValves\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the valves let blood flow towards the heart only",
+    "ok": true,
+    "detail": "oneWay"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-binary-fission": {
+  "title": "Bacteria doubling by binary fission",
+  "caption": "Each bacterium divides by binary fission into two. If they divide every 20 minutes, one bacterium becomes 2 after 20 minutes, 4 after 40 minutes and 8 after an hour: 1 × 2³.",
+  "alt": "Four columns of bacteria with arrows between them: 1 at 0 minutes, 2 at 20 minutes, 4 at 40 minutes and 8 at 60 minutes.",
+  "description": [
+   "0 min: 1 bacterium.",
+   "20 min: 2.",
+   "40 min: 4.",
+   "60 min: 8 = 1 × 2³."
+  ],
+  "course": "biology",
+  "lesson": "Culturing microorganisms",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Culturing microorganisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fission\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three divisions give 2³ = 8 bacteria",
+    "ok": true,
+    "detail": "doubles"
+   },
+   {
+    "name": "3 divisions × 20 minutes = 60 minutes",
+    "ok": true,
+    "detail": "timeOk"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-clear-zones": {
+  "title": "Measuring clear zones",
+  "caption": "Paper discs soaked in different antibiotics leave clear zones where bacteria can't grow. Measure each zone's radius and work out its area with πr²: disc C's zone, radius 22 mm, has an area of 1521 mm², the largest, so C is the most effective.",
+  "alt": "A round agar plate covered in bacteria, with three paper discs, A, B and C, each in a clear circle: A's is small, B's larger and C's largest. An arrow shows C's radius. Beside it: A, r = 6 mm, area 113 mm²; B, r = 14 mm, area 616 mm²; C, r = 22 mm, area 1521 mm².",
+  "description": [
+   "A: r = 6 mm, area = π × 6² = 113 mm².",
+   "B: r = 14 mm, area = 616 mm².",
+   "C: r = 22 mm, area = 1521 mm².",
+   "The biggest clear zone: the most effective antibiotic."
+  ],
+  "course": "biology",
+  "lesson": "Culturing microorganisms",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Culturing microorganisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"clearZones\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "C has the largest clear zone",
+    "ok": true,
+    "detail": "biggestIsC"
+   },
+   {
+    "name": "π × 22² = 1521 mm² (to the nearest mm²)",
+    "ok": true,
+    "detail": "areaC"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-light-electron": {
+  "title": "One cell, two microscopes",
+  "caption": "Under a light microscope a cell shows its nucleus, cytoplasm and cell membrane, but little more. An electron microscope magnifies and resolves far more, showing the structure of mitochondria and tiny ribosomes.",
+  "alt": "Two drawings of the same cell. Left, light microscope: a blurry outline with a nucleus and a few faint dots. Right, electron microscope: a sharp outline, a nucleus with its detail, three mitochondria showing their inner folds and many tiny dots, the ribosomes.",
+  "description": [
+   "Light microscope: nucleus, cytoplasm and membrane, little detail.",
+   "Electron microscope: mitochondria in detail and ribosomes too."
+  ],
+  "course": "biology",
+  "lesson": "Microscopy",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Microscopy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"lightVsElectron\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the electron microscope shows everything the light one does, and more",
+    "ok": true,
+    "detail": "electronShowsMore"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-light-microscope": {
+  "title": "A light microscope",
+  "caption": "Light from the lamp passes up through the specimen on the slide. The objective lens magnifies it, and the eyepiece lens magnifies it again: a ×10 eyepiece with a ×40 objective gives ×400. The focusing knob brings the image into focus.",
+  "alt": "A light microscope: a lamp in the base shining up through a slide held on the stage, an objective lens just above the slide, a tube up to the eyepiece lens at the top, and a focusing knob on the arm. The eyepiece is marked ×10, the objective ×40, total ×400.",
+  "description": [
+   "Lamp: light shines up through the specimen.",
+   "Slide on the stage.",
+   "Objective lens ×40.",
+   "Eyepiece lens ×10: total ×400.",
+   "Focusing knob."
+  ],
+  "course": "biology",
+  "lesson": "Microscopy",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Microscopy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"lightMicroscope\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "×10 eyepiece × ×40 objective = ×400",
+    "ok": true,
+    "detail": "totalMagnification"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-magnification": {
+  "title": "Magnification = image size ÷ real size",
+  "caption": "A cell 0.1 mm across appears 30 mm across in the image. The magnification is the image size divided by the real size: 30 ÷ 0.1 = ×300. Both sizes must be in the same unit.",
+  "alt": "On the left a tiny cell labelled real size, 0.1 mm. An arrow labelled microscope leads to a large drawing of the same cell, labelled image size, 30 mm, with a ruler line under it. Beside it: magnification = 30 ÷ 0.1 = ×300.",
+  "description": [
+   "Real size: 0.1 mm.",
+   "Image size: 30 mm.",
+   "Magnification = 30 ÷ 0.1 = ×300."
+  ],
+  "course": "biology",
+  "lesson": "Microscopy",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Microscopy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"magnification\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "30 mm ÷ 0.1 mm = ×300",
+    "ok": true,
+    "detail": "magnification"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-meristems": {
+  "title": "Where plants keep making new cells",
+  "caption": "Plants have meristems at the tips of their shoots and roots. Meristem cells keep dividing and can differentiate into any type of plant cell for the whole of the plant's life, so plants keep growing.",
+  "alt": "A young plant growing out of the soil, with a pink spot at the top of the shoot and at the end of each root: the meristems.",
+  "description": [
+   "Meristem at the shoot tip.",
+   "Meristems at the root tips.",
+   "Their cells divide and differentiate throughout the plant's life."
+  ],
+  "course": "biology",
+  "lesson": "Cell differentiation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell differentiation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"meristems\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "meristems are at the shoot tip and the root tips",
+    "ok": true,
+    "detail": "atTips"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-root-tip-cells": {
+  "title": "Counting dividing cells in a root tip",
+  "caption": "In this view of a root tip, 5 of the 40 cells show chromosomes being pulled apart: they are in mitosis. If the whole cycle takes 16 hours, mitosis takes 5 ÷ 40 × 16 = 2 hours.",
+  "alt": "A grid of 40 cells, 8 across and 5 down. Most show a round nucleus; five instead show dark threads of chromosomes. Below: 5 of 40 cells in mitosis; 5 ÷ 40 × 16 h = 2 h.",
+  "description": [
+   "Count the cells in mitosis: 5.",
+   "Count all the cells: 40.",
+   "Time in mitosis = 5 ÷ 40 × 16 hours = 2 hours."
+  ],
+  "course": "biology",
+  "lesson": "Mitosis and the cell cycle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Mitosis and the cell cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"rootTipCells\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "5 ÷ 40 × 16 h = 2 h",
+    "ok": true,
+    "detail": "stageTime"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-specialising": {
+  "title": "A cell gains what its job needs",
+  "caption": "As a cell differentiates it gains the sub-cellular structures its job needs. A muscle cell becomes long and thin, able to contract, and gains many more mitochondria to release the energy for contraction.",
+  "alt": "Left: a round unspecialised cell with a nucleus and two mitochondria. An arrow labelled differentiates points to a long, spindle-shaped muscle cell containing nine mitochondria.",
+  "description": [
+   "An unspecialised cell: a few mitochondria.",
+   "It differentiates into a muscle cell.",
+   "The muscle cell has many more mitochondria."
+  ],
+  "course": "biology",
+  "lesson": "Cell differentiation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cell differentiation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"specialising\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the muscle cell has more mitochondria than the unspecialised cell",
+    "ok": true,
+    "detail": "moreMitochondria"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }

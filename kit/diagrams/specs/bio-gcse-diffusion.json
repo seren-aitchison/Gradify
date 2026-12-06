@@ -1,57 +1,31 @@
 {
  "id": "bio-gcse-diffusion",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Diffusion and exchange surfaces",
- "title": "Diffusion down a concentration gradient",
- "caption": "Particles move at random. Where they are crowded, more move away than move in, so overall they spread from the higher to the lower concentration, until they are evenly spread and there is no net movement.",
- "alt": "Three boxes joined by arrows: a region of high concentration; net movement down the concentration gradient; a region of low concentration. A fourth box: evenly spread, no net movement.",
+ "title": "Diffusion across a membrane",
+ "caption": "Oxygen molecules move about at random. Where they are more concentrated, more of them cross the cell membrane one way than the other, so there is a net movement from the higher to the lower concentration.",
+ "alt": "A box divided by a dashed purple cell membrane. The left side, higher concentration, has many red oxygen molecules; the right side, lower concentration, has a few. An arrow under the membrane, net movement, points from left to right.",
  "description": [
-  "A region where the particles are at a high concentration.",
-  "Net movement down the concentration gradient: no energy needed from the cell.",
-  "A region of low concentration.",
-  "In the end the particles are evenly spread, and there is no net movement."
+  "Higher concentration on the left.",
+  "Lower concentration on the right.",
+  "Net movement from higher to lower concentration."
  ],
- "layout": "line",
- "nodes": [
+ "template": "particles",
+ "labels": [
+  "oxygen molecule",
+  "cell membrane",
+  "net movement"
+ ],
+ "claims": [
   {
-   "id": "n0",
-   "label": "high concentration",
-   "sub": "many particles",
-   "tone": "a2"
-  },
-  {
-   "id": "n1",
-   "label": "net movement",
-   "sub": "down the gradient; no energy needed",
-   "tone": "a5"
-  },
-  {
-   "id": "n2",
-   "label": "low concentration",
-   "sub": "few particles",
-   "tone": "a1"
-  },
-  {
-   "id": "n3",
-   "label": "evenly spread",
-   "sub": "no net movement",
-   "tone": "a4"
+   "type": "fact",
+   "id": "netHighToLow",
+   "text": "the net movement is from the higher to the lower concentration"
   }
  ],
- "edges": [
-  {
-   "from": "n0",
-   "to": "n1"
-  },
-  {
-   "from": "n1",
-   "to": "n2"
-  },
-  {
-   "from": "n2",
-   "to": "n3"
-  }
- ]
+ "params": {
+  "mode": "diffusion"
+ }
 }

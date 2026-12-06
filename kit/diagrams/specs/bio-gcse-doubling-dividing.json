@@ -1,57 +1,30 @@
 {
  "id": "bio-gcse-doubling-dividing",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Mitosis and the cell cycle",
- "title": "Doubled, then divided",
- "caption": "A human body cell starts with 46 chromosomes. Each is copied, so there are two copies of every chromosome. In mitosis one copy of each goes to each end, so after the cell divides, each new cell has 46 chromosomes, identical to the first cell.",
- "alt": "Four boxes in a row joined by arrows: one cell with 46 chromosomes; after copying, 46 chromosomes each in two copies; mitosis, one copy of each to each end; two identical cells, 46 chromosomes each.",
+ "title": "Two genetically identical cells",
+ "caption": "Each chromosome is copied; one copy of each is pulled to each end of the cell; the nucleus divides into two new nuclei; and the cytoplasm and membrane divide. Both new cells have the same chromosomes as the original cell.",
+ "alt": "Four cells in a row with arrows between them: a cell with two copied chromosomes; a cell with one copy of each pulled to each end; a pinched cell with two new nuclei; and two separate, identical cells, each with one blue and one red chromosome.",
  "description": [
-  "One cell: 46 chromosomes.",
-  "The DNA is copied: 46 chromosomes, each now two copies.",
-  "Mitosis: one copy of each chromosome goes to each end of the cell.",
-  "The cell divides: two identical cells, each with 46 chromosomes."
+  "Copied chromosomes.",
+  "Pulled to each end.",
+  "Two new nuclei.",
+  "Two identical cells."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "n0",
-   "label": "one cell",
-   "sub": "46 chromosomes",
-   "tone": "a2"
-  },
-  {
-   "id": "n1",
-   "label": "DNA copied",
-   "sub": "each chromosome now in two copies",
-   "tone": "a5"
-  },
-  {
-   "id": "n2",
-   "label": "mitosis",
-   "sub": "one copy of each to each end",
-   "tone": "a1"
-  },
-  {
-   "id": "n3",
-   "label": "two identical cells",
-   "sub": "46 chromosomes each",
-   "tone": "a4"
-  }
+ "template": "mitosisSteps",
+ "labels": [
+  "copied chromosomes",
+  "pulled to each end",
+  "two new nuclei",
+  "two identical cells"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "n0",
-   "to": "n1"
-  },
-  {
-   "from": "n1",
-   "to": "n2"
-  },
-  {
-   "from": "n2",
-   "to": "n3"
+   "type": "fact",
+   "id": "sameNumber",
+   "text": "each new cell has as many chromosomes as the original"
   }
  ]
 }

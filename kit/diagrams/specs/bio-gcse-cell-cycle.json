@@ -1,53 +1,28 @@
 {
  "id": "bio-gcse-cell-cycle",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Mitosis and the cell cycle",
- "title": "The three stages of the cell cycle",
- "caption": "In stage 1 the cell grows, makes more ribosomes and mitochondria, and copies its DNA, so each chromosome has two copies. In stage 2, mitosis, one set of chromosomes is pulled to each end of the cell and the nucleus divides. In stage 3 the cytoplasm and cell membrane divide, making two identical cells, each of which can go round the cycle again.",
- "alt": "A loop of three boxes joined by arrows. Stage 1: the cell grows, makes more sub-cellular structures and copies its DNA. Stage 2: mitosis, one set of chromosomes pulled to each end, the nucleus divides. Stage 3: the cytoplasm and cell membrane divide into two identical cells. An arrow leads back to stage 1.",
+ "title": "The cell cycle",
+ "caption": "Stage 1: the cell grows, makes more ribosomes and mitochondria, and copies each chromosome. Stage 2, mitosis: one set of chromosomes is pulled to each end of the cell and the nucleus divides. Stage 3: the cytoplasm and cell membrane divide, making two identical cells.",
+ "alt": "A dashed ring with arrows going clockwise and three drawings on it. Top: a large cell with copied, X-shaped chromosomes and extra mitochondria. Lower right: an oval cell with chromosomes at each end. Lower left: two small cells, each with the same chromosomes.",
  "description": [
-  "Stage 1: the cell grows and increases the number of sub-cellular structures such as ribosomes and mitochondria; the DNA replicates to form two copies of each chromosome.",
-  "Stage 2, mitosis: one set of chromosomes is pulled to each end of the cell, and the nucleus divides.",
-  "Stage 3: the cytoplasm and cell membrane divide, forming two identical cells.",
-  "Each new cell can then begin the cycle again."
+  "Stage 1: growth and DNA replication.",
+  "Stage 2: mitosis.",
+  "Stage 3: the cytoplasm and membrane divide."
  ],
- "layout": "cycle",
- "radius": 110,
- "nodes": [
-  {
-   "id": "s1",
-   "label": "Stage 1: growth and DNA copying",
-   "sub": "more ribosomes and mitochondria; two copies of each chromosome",
-   "tone": "a2"
-  },
-  {
-   "id": "s2",
-   "label": "Stage 2: mitosis",
-   "sub": "a set of chromosomes to each end; the nucleus divides",
-   "tone": "a5"
-  },
-  {
-   "id": "s3",
-   "label": "Stage 3: the cell divides",
-   "sub": "cytoplasm and membrane split: two identical cells",
-   "tone": "a4"
-  }
+ "template": "cellCycle",
+ "labels": [
+  "growth and DNA replication",
+  "mitosis",
+  "cytoplasm and membrane divide"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "s1",
-   "to": "s2"
-  },
-  {
-   "from": "s2",
-   "to": "s3"
-  },
-  {
-   "from": "s3",
-   "to": "s1",
-   "label": "each new cell"
+   "type": "fact",
+   "id": "threeStages",
+   "text": "three stages, with mitosis second"
   }
  ]
 }

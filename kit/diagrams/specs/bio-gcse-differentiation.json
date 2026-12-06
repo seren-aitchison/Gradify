@@ -1,89 +1,46 @@
 {
  "id": "bio-gcse-differentiation",
- "renderer": "lineage",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Cell differentiation",
- "title": "One fertilised egg, many kinds of cell",
- "caption": "A fertilised egg divides again and again. The early embryo's cells can still become any type of cell, but as the animal develops they differentiate: each line of cells gains the parts it needs for one job and becomes specialised. Most specialised animal cells can no longer become another type.",
- "alt": "Arrows lead from a fertilised egg to an early embryo cell, which branches to three specialised cells: a nerve cell, a muscle cell and a red blood cell.",
+ "title": "From a fertilised egg to specialised cells",
+ "caption": "A fertilised egg divides to make an embryo of unspecialised cells. As the embryo develops, its cells differentiate into specialised cells, such as nerve cells, muscle cells and red blood cells, each with a structure suited to its job.",
+ "alt": "On the left a large round fertilised egg; an arrow leads to a small ball of embryo cells; from there arrows lead to three specialised cells: a nerve cell with branching ends and a long fibre, a spindle-shaped muscle cell full of mitochondria, and a red blood cell.",
  "description": [
-  "A fertilised egg can give rise to every type of cell in the body.",
-  "Its divisions make the cells of the early embryo, which can still become any type of cell.",
-  "Embryo cells differentiate into specialised cells, such as nerve cells, muscle cells and red blood cells.",
-  "Once specialised, most animal cells can't become a different type."
+  "A fertilised egg: one unspecialised cell.",
+  "It divides into an embryo of unspecialised cells.",
+  "The cells differentiate into specialised cells: nerve, muscle, red blood cells."
  ],
- "layout": "grid",
- "nodes": [
+ "template": "differentiate",
+ "labels": [
+  "fertilised egg",
+  "embryo",
+  "nerve cell",
+  "muscle cell",
+  "red blood cell"
+ ],
+ "claims": [
   {
-   "id": "e",
-   "label": "fertilised egg",
-   "sub": "can become every type of cell",
-   "cell": "fertilised egg",
-   "potency": "totipotent",
-   "tone": "a2",
-   "col": 0,
-   "row": 1
+   "type": "fact",
+   "id": "fromUnspecialised",
+   "text": "the egg and embryo cells are unspecialised"
   },
   {
-   "id": "m",
-   "label": "early embryo cell",
-   "sub": "can still become any body cell",
-   "cell": "embryonic stem cell",
-   "potency": "pluripotent",
-   "tone": "a5",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "n",
-   "label": "nerve cell",
-   "sub": "specialised: carries impulses",
-   "cell": "nerve cell",
-   "potency": "specialised",
-   "tone": "a1",
-   "col": 2,
-   "row": 0
-  },
-  {
-   "id": "u",
-   "label": "muscle cell",
-   "sub": "specialised: contracts",
-   "cell": "muscle cell",
-   "potency": "specialised",
-   "tone": "a4",
-   "col": 2,
-   "row": 1
-  },
-  {
-   "id": "r",
-   "label": "red blood cell",
-   "sub": "specialised: carries oxygen",
-   "cell": "red blood cell",
-   "potency": "specialised",
-   "tone": "a3",
-   "col": 2,
-   "row": 2
+   "type": "fact",
+   "id": "toSpecialised",
+   "text": "every cell they become is specialised"
   }
  ],
- "edges": [
-  {
-   "from": "e",
-   "to": "m",
-   "label": "divides"
-  },
-  {
-   "from": "m",
-   "to": "n",
-   "label": "differentiates"
-  },
-  {
-   "from": "m",
-   "to": "u"
-  },
-  {
-   "from": "m",
-   "to": "r"
-  }
- ]
+ "params": {
+  "from": "fertilised egg",
+  "via": "embryo",
+  "to": [
+   "nerve cell",
+   "muscle cell",
+   "red blood cell"
+  ],
+  "fromNote": "divides",
+  "toNote": "differentiates"
+ }
 }

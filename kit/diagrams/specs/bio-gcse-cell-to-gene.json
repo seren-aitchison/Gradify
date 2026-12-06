@@ -1,68 +1,30 @@
 {
  "id": "bio-gcse-cell-to-gene",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Chromosomes",
- "title": "From a cell to a gene",
- "caption": "Zooming in on a body cell: its nucleus holds chromosomes, each chromosome is one long DNA molecule, and a gene is a short section of that DNA. Each chromosome carries a large number of genes.",
- "alt": "Five boxes in a row joined by arrows, each a closer view of the one before: a body cell; its nucleus, holding chromosomes in pairs; a chromosome; a long DNA molecule; a gene, a short section of the DNA.",
+ "title": "Cell, nucleus, chromosome, DNA, gene",
+ "caption": "The nucleus of a cell holds the chromosomes. Each chromosome is one long DNA molecule, coiled up; the DNA is a double helix, and a gene is a short section of it.",
+ "alt": "Five drawings zooming in from left to right: a cell with its nucleus; the nucleus with chromosomes inside; one chromosome; a stretch of DNA drawn as a twisted double helix; and a highlighted box round a short section of the DNA, a gene.",
  "description": [
-  "A body cell has a nucleus.",
-  "The nucleus contains chromosomes, normally in pairs.",
-  "Each chromosome is made of one long molecule of DNA.",
-  "The DNA in a chromosome is coiled up tightly.",
-  "A gene is a short section of DNA; each chromosome carries a large number of genes."
+  "Cell → nucleus.",
+  "Nucleus → chromosomes.",
+  "Chromosome → one long DNA molecule.",
+  "Gene → a short section of the DNA."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "a",
-   "label": "body cell",
-   "sub": "has a nucleus",
-   "tone": "a2"
-  },
-  {
-   "id": "b",
-   "label": "nucleus",
-   "sub": "chromosomes, in pairs",
-   "tone": "a5"
-  },
-  {
-   "id": "c",
-   "label": "chromosome",
-   "sub": "one long DNA molecule",
-   "tone": "a1"
-  },
-  {
-   "id": "d",
-   "label": "DNA",
-   "sub": "tightly coiled",
-   "tone": "a4"
-  },
-  {
-   "id": "e",
-   "label": "gene",
-   "sub": "a short section of DNA",
-   "tone": "a3"
-  }
+ "template": "cellToGene",
+ "labels": [
+  "nucleus",
+  "chromosome",
+  "DNA",
+  "gene"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "a",
-   "to": "b"
-  },
-  {
-   "from": "b",
-   "to": "c"
-  },
-  {
-   "from": "c",
-   "to": "d"
-  },
-  {
-   "from": "d",
-   "to": "e"
+   "type": "fact",
+   "id": "nested",
+   "text": "a gene is part of the DNA, which makes up a chromosome"
   }
  ]
 }

@@ -1,68 +1,32 @@
 {
  "id": "bio-gcse-levels-of-organisation",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Organisation and the digestive system",
- "title": "Levels of organisation",
- "caption": "Similar cells form a tissue, several tissues form an organ, organs work together as an organ system, and organ systems make up the whole organism.",
- "alt": "Five boxes in a row joined by arrows: cell; tissue, similar cells; organ, several tissues; organ system, several organs; organism, organ systems together.",
+ "title": "From a muscle cell to a whole human",
+ "caption": "A muscle cell is one cell; many similar muscle cells form muscle tissue; the stomach is an organ made of several tissues; the stomach works with other organs in the digestive system, an organ system; and organ systems together make up the human, the organism.",
+ "alt": "Five drawings in a row with arrows between them: a single spindle-shaped muscle cell, a block of muscle tissue made of many such cells, a stomach, the digestive system with its liver and coiled gut, and a stick figure of a human. Under them: cell, tissue, organ, organ system, organism.",
  "description": [
-  "Cell: basic building block.",
-  "Tissue: similar cells, one function.",
-  "Organ: several tissues, one job.",
-  "Organ system: organs working together.",
-  "Organism: the whole living thing."
+  "Cell: a single muscle cell.",
+  "Tissue: many similar muscle cells working together.",
+  "Organ: the stomach, made of several tissues.",
+  "Organ system: the digestive system, several organs working together.",
+  "Organism: the whole human."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "n0",
-   "label": "cell",
-   "sub": "basic building block",
-   "tone": "a2"
-  },
-  {
-   "id": "n1",
-   "label": "tissue",
-   "sub": "similar cells, one function",
-   "tone": "a5"
-  },
-  {
-   "id": "n2",
-   "label": "organ",
-   "sub": "several tissues, one job",
-   "tone": "a1"
-  },
-  {
-   "id": "n3",
-   "label": "organ system",
-   "sub": "organs working together",
-   "tone": "a4"
-  },
-  {
-   "id": "n4",
-   "label": "organism",
-   "sub": "the whole living thing",
-   "tone": "a3"
-  }
+ "template": "levels",
+ "labels": [
+  "muscle cell",
+  "muscle tissue",
+  "stomach",
+  "digestive system",
+  "human"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "n0",
-   "to": "n1"
-  },
-  {
-   "from": "n1",
-   "to": "n2"
-  },
-  {
-   "from": "n2",
-   "to": "n3"
-  },
-  {
-   "from": "n3",
-   "to": "n4"
+   "type": "fact",
+   "id": "fiveLevels",
+   "text": "five levels, from cell to organism"
   }
  ]
 }

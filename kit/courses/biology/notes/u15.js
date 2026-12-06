@@ -328,6 +328,7 @@ P: As a cell differentiates, it gains the **sub-cellular structures** (the parts
 MORE: Why does a cell switch on some genes and not others? It depends on signals from the cells around it and on where it is in the embryo. Scientists can now reverse this in the lab and turn a specialised cell back into one that can become many types, which you will meet in the lesson on stem cells.
 M1@1: What happens to a cell when it differentiates? | It becomes one type of cell, with parts suited to its job | It divides to make two cells that are exactly the same | It loses its DNA, so it can only do one job | It joins with another cell to make a fertilised egg | Differentiation is a cell changing into one particular type, gaining the parts its job needs. Dividing into two identical cells is cell division, not differentiation. Differentiated cells keep their DNA; they use different genes.
 K: **Differentiation**: a cell changes to become a specialised type, gaining the sub-cellular structures its job needs.
+D: bio-gcse-specialising
 H: Animals and plants differ @2
 P: In **animals**, most types of cell differentiate at an early stage of development, in the embryo. Once a cell has specialised, it usually stays that type for good: a nerve cell can't turn into a muscle cell.
 P: In an adult animal, cell division carries on, but mainly to **repair** damage and **replace** cells that wear out. Your skin is a good example: cells in its lowest layer keep dividing, pushing new cells up to replace the ones you shed from the surface. Red blood cells last only up to about 120 days, so your bone marrow is making new ones all the time.
@@ -339,6 +340,8 @@ NUM2@2: Bone marrow makes red blood cells at a rate of about 2 million cells eve
 MS1@2: Which of these statements are true? | Most types of animal cell differentiate early in development ; In adult animals, cell division is mainly for repair and replacement ; Many types of plant cell can differentiate throughout the plant's life | Most types of plant cell differentiate only in the seed ; Specialised animal cells can easily become other types of cell ; Adult animals have no dividing cells at all | Animal cells mostly differentiate early, and adult cell division is mostly repair and replacement. Plants keep cells that can differentiate all their lives, in their meristems. Specialised animal cells rarely change type, but adults do have dividing cells, in the skin and bone marrow.
 M2@2: A gardener cuts a piece of stem from a plant and puts it in water. A week later it has grown roots. What does this show? | Plant cells can still differentiate after the plant is grown | Roots grow only from cells that were already root cells | Plant cells can't divide once they have specialised | Water makes stem cells change into animal cells | New root cells formed from cells that were part of a stem, so cells in the adult plant could still differentiate into a new type. The other options contradict what happened: roots grew where there were none.
 K: Most animal cells differentiate **early**; adult animals divide cells mainly for **repair and replacement**. Many plant cells can differentiate **all their lives**, in meristems at root and shoot tips.
+P: In a plant, the meristem at each shoot tip and each root tip keeps making new cells that can become any type of plant cell, so the plant keeps growing all its life.
+D: bio-gcse-meristems
 H: Why differentiation matters @3
 HOOK: A bacterium is one cell that does everything it needs to stay alive. Why can't a human be made of millions of identical cells, all doing everything?
 P: A single-celled organism, such as a bacterium, has to carry out every life process in one cell. That works for something tiny, but a large organism has many jobs that need very different kinds of cell. A cell built to carry impulses a long way can't also be built to contract, or to carry oxygen.
@@ -400,7 +403,8 @@ P: Cells are far too small to see with the naked eye, so the history of cell bio
 - **1670s:** Antony van Leeuwenhoek, a skilled lens-maker, saw bacteria and other single-celled organisms for the first time.
 - **Later:** better lenses, better-built microscopes and **stains** (dyes that colour parts of a cell) let scientists see some parts inside cells, such as the nucleus.
 - **Much later:** the **electron microscope** was invented. It uses a beam of electrons instead of light, and shows cells in far finer detail.
-D: bio-gcse-microscopy-timeline
+P: In a school light microscope, light from a **lamp** shines up through a thin specimen on a **slide**, which sits on the **stage**. The **objective lens** magnifies the specimen and the **eyepiece lens** magnifies it again; turning the **focusing knob** makes the image sharp.
+D: bio-gcse-light-microscope
 P: Light microscopes showed that living things are made of cells, but they could not show most of what is inside a cell. **Electron microscopes** changed that. They let biologists see many more **sub-cellular structures** and the detail inside them: ribosomes, which are far too small for a light microscope; the folded inner membrane of a mitochondrion; and the membranes inside a chloroplast. Seeing these structures helped biologists work out what each one does.
 M1@1: How did electron microscopes increase our understanding of cells? | They revealed many small parts of cells in fine detail | They let us watch living cells moving and dividing | They showed for the first time that cells exist | They let us see the colours of the parts of cells | Electron microscopes revealed small structures such as ribosomes, and the detail inside mitochondria and chloroplasts. Cells were first seen with light microscopes in the 1600s, and an electron microscope cannot show living cells or true colours.
 K: Microscopes improved over time; **electron microscopes** revealed many more **sub-cellular structures**, and helped biologists work out what they do.
@@ -410,7 +414,7 @@ P: Two things decide how much a microscope can show:
 - **Resolving power** (resolution): how close together two points can be and still be seen as two separate points. The higher the resolving power, the sharper and more detailed the image.
 P: Magnifying alone is not enough. If you blow up a blurry photo it gets bigger but no clearer. A microscope can only show detail its resolving power can separate, so resolving power sets how much detail you can see.
 - **Light microscope:** a school one usually magnifies up to about ×400 (about ×1000 with a special oil lens). It can't separate points closer than about 200 nm. It can show living cells, in colour, and it is cheap and easy to use.
-- **Electron microscope:** a much higher magnification, ×100 000 or more, and a much higher resolving power: it can separate points far less than 1 nm apart. But the specimen must be in a vacuum and is killed when it is prepared, so living cells can't be viewed, and the microscope is large and expensive.
+- **Electron microscope:** a much higher magnification, ×100000 or more, and a much higher resolving power: it can separate points far less than 1 nm apart. But the specimen must be in a vacuum and is killed when it is prepared, so living cells can't be viewed, and the microscope is large and expensive.
 P: An electron microscope wins on both counts: it magnifies far more **and** resolves far finer detail, so it shows the inside of a cell far more clearly.
 !: "An electron microscope is better just because it magnifies more." Its key advantage is its much higher resolving power. Without that, extra magnification would only make a blurry image bigger.
 !: "You can watch living cells with an electron microscope." The specimen is in a vacuum and is killed when it is prepared. To watch living cells, scientists use a light microscope.
@@ -418,35 +422,38 @@ IX: cell-scale
 M2@2: What does the resolving power of a microscope tell you? | How close two points can be and still be seen as separate | How many times larger the image is than the object | How bright the light or beam passing through it is | How large an object can be and still fit on a slide | Resolving power is the ability to distinguish two points that are close together. How many times bigger the image is, is magnification.
 MS1@2: Which of these are advantages of an electron microscope over a light microscope? | Much higher magnification ; Much higher resolving power ; Shows sub-cellular structures in finer detail | Can be used to view living cells ; Is cheaper and smaller ; Shows the natural colours of cells | Electron microscopes magnify far more and resolve far finer detail, so they show small structures clearly. Light microscopes are the ones that show living cells, in colour, and are cheaper and smaller.
 K: Compared with a light microscope, an electron microscope magnifies far more and has a far higher **resolving power**, so it shows far more detail; a light microscope can show living cells.
+P: Under a light microscope a cell shows its nucleus, cytoplasm and cell membrane. An electron microscope also shows the inner structure of mitochondria, and tiny ribosomes.
+D: bio-gcse-light-electron
 H: Calculating magnification @3
 P: Magnification is the size of the image divided by the real size of the object:
 E: magnification = image size ÷ real size
+D: bio-gcse-magnification
 P: You can rearrange it to find the real size or the image size. A formula triangle can help: cover the quantity you want.
 E: real size = image size ÷ magnification
 E: image size = magnification × real size
 P: Two rules matter. First, **the two sizes must be in the same unit** before you divide: convert using 1 mm = 1000 µm and 1 µm = 1000 nm. Second, **magnification has no unit**: it is just a number of times, written like ×500.
 X: In a drawing, a cell is 30 mm across. The real cell is 60 µm across. Calculate the magnification.
-> Put both sizes in the same unit: 30 mm = 30 × 1000 = 30 000 µm.
-> magnification = image size ÷ real size = 30 000 µm ÷ 60 µm = 500.
+> Put both sizes in the same unit: 30 mm = 30 × 1000 = 30000 µm.
+> magnification = image size ÷ real size = 30000 µm ÷ 60 µm = 500.
 > The magnification is ×500 (no unit).
-X: In an electron micrograph at ×20 000, a mitochondrion is 30 mm long. Calculate its real length in metres, in standard form.
-> real size = image size ÷ magnification = 30 mm ÷ 20 000 = 0.0015 mm.
+X: In an electron micrograph at ×20000, a mitochondrion is 30 mm long. Calculate its real length in metres, in standard form.
+> real size = image size ÷ magnification = 30 mm ÷ 20000 = 0.0015 mm.
 > Convert to metres: 0.0015 mm ÷ 1000 = 0.0000015 m.
 > In standard form: 1.5 × 10^{-6} m (which is 1.5 µm).
 X: A cell is 25 µm across. A student views it at ×400. How big will its image be, in millimetres?
-> image size = magnification × real size = 400 × 25 µm = 10 000 µm.
-> Convert to millimetres: 10 000 µm ÷ 1000 = 10 mm.
+> image size = magnification × real size = 400 × 25 µm = 10000 µm.
+> Convert to millimetres: 10000 µm ÷ 1000 = 10 mm.
 !: "Magnification is measured in millimetres." Magnification has no unit, because it is one length divided by another. It is written as a number of times, such as ×400.
-!: "Divide the image in mm by the real size in µm straight away." The units must match first. 30 mm ÷ 60 µm is not 0.5; convert 30 mm to 30 000 µm, giving 500.
-NUM2@3: A cheek cell is 50 µm across. In a photo, its image is 20 mm across. What is the magnification? | 400 | 0 | times | Convert the image to µm: 20 mm × 1000 = 20 000 µm. Then magnification = 20 000 µm ÷ 50 µm = 400, so ×400.
-NUM3@3: In an electron micrograph at ×50 000, a ribosome's image is 1.25 mm across. What is the real width of the ribosome, in nm? | 25 | 0 | nm | Real size = 1.25 mm ÷ 50 000 = 0.000025 mm. Convert: 0.000025 mm × 1000 = 0.025 µm, and 0.025 µm × 1000 = 25 nm.
+!: "Divide the image in mm by the real size in µm straight away." The units must match first. 30 mm ÷ 60 µm is not 0.5; convert 30 mm to 30000 µm, giving 500.
+NUM2@3: A cheek cell is 50 µm across. In a photo, its image is 20 mm across. What is the magnification? | 400 | 0 | times | Convert the image to µm: 20 mm × 1000 = 20000 µm. Then magnification = 20000 µm ÷ 50 µm = 400, so ×400.
+NUM3@3: In an electron micrograph at ×50000, a ribosome's image is 1.25 mm across. What is the real width of the ribosome, in nm? | 25 | 0 | nm | Real size = 1.25 mm ÷ 50000 = 0.000025 mm. Convert: 0.000025 mm × 1000 = 0.025 µm, and 0.025 µm × 1000 = 25 nm.
 M3@3: A chloroplast's real length is 0.005 mm. Which is this length in metres, in standard form? | 5 × 10^{-6} m | 5 × 10^{-3} m | 5 × 10^{-5} m | 5 × 10^{-4} m | 0.005 mm ÷ 1000 = 0.000005 m. Count the places the decimal point moves to reach 5: six, so it is 5 × 10^{-6} m (5 µm).
 SA2@2: Explain why an electron microscope shows ribosomes but a light microscope does not. | Ribosomes are very small, smaller than the smallest detail a light microscope can resolve (about 200 nm), so with light they cannot be seen as separate structures, however much the image is magnified. An electron microscope has a far higher resolving power, so it can separate structures that small and show them clearly. | Ribosomes are very small (smaller than about 200 nm) ; Light microscope resolving power is too low to separate them ; Electron microscope has much higher resolving power
 K: magnification = image size ÷ real size. Put both sizes in the **same unit** first; magnification has **no unit**; give tiny real sizes in **standard form**.
 EXAM2#biology-u15-05-e1@3: Calculate the magnification of a student's drawing of a cell. The drawing is 40 mm wide and the real cell is 0.08 mm wide. | 2 | magnification = image size ÷ real size = 40 mm ÷ 0.08 mm = 500. The magnification is ×500, with no unit. | Uses magnification = image size ÷ real size (40 ÷ 0.08) ; Magnification is ×500 (no unit) | Dividing the real size by the image size (0.002) ; Giving a unit such as mm with the answer |  | A calculate question gives one mark for using the right method and one for the answer. Both sizes are already in mm, so no conversion is needed here; check the units match before you divide.
 EXAM3#biology-u15-05-e2@2: Compare a light microscope with an electron microscope. | 4 | Both magnify images of cells. Compared with a light microscope, an electron microscope gives a far greater magnification and a far higher resolving power, so it shows sub-cellular structures such as ribosomes in finer detail. A light microscope can be used to view living cells, whereas an electron microscope cannot, because the specimen is in a vacuum and is killed. | Both magnify images (of cells) ; Electron microscope gives greater magnification ; Electron microscope has higher resolving power (shows finer detail) ; Light microscope can view living cells, electron cannot | Saying only that the electron microscope is "better" ; Mixing up magnification and resolving power ; Describing only one microscope |  | Compare needs similarities and differences, side by side. The two differences examiners look for first are magnification and resolving power; the living-cells point and a similarity earn the rest.
 EXAM3#biology-u15-05-e3@1: Explain how the development of the electron microscope increased biologists' understanding of cells. | 3 | Compared with a light microscope, the electron microscope magnifies far more and has a far higher resolving power. This meant cells could be seen in far more detail. So biologists could see sub-cellular structures, such as ribosomes, that were too small to see before, and work out what they do. | Magnifies more and has higher resolving power ; → So cells can be seen in far more detail ; → So more sub-cellular structures were seen (and understood) | Saying only that it magnifies more ; Saying that it showed cells for the first time ; Not linking the detail to understanding |  | Explain questions reward a chain of linked reasons. Start with the difference in the microscope, link it to finer detail, then link that to seeing and understanding sub-cellular structures. A list of facts with no links scores less.
-EV: established | Light microscopes used in schools magnify up to about ×400 (about ×1000 with oil immersion) and resolve to about 200 nm; electron microscopes magnify about ×100 000 or more and resolve far finer detail, but cannot view living specimens.
+EV: established | Light microscopes used in schools magnify up to about ×400 (about ×1000 with oil immersion) and resolve to about 200 nm; electron microscopes magnify about ×100000 or more and resolve far finer detail, but cannot view living specimens.
 EV: established | Hooke named cells in 1665 and van Leeuwenhoek observed bacteria in the 1670s; later improvements in lenses and staining revealed structures inside cells.
 T: Magnification | How many times bigger an image is than the real object; image size ÷ real size, with no unit
 T: Resolving power | How close together two points can be and still be seen as separate; the higher it is, the finer the detail
@@ -460,7 +467,7 @@ Q: Give two advantages of an electron microscope over a light microscope. | Much
 Q: Give one advantage of a light microscope over an electron microscope. | It can show living cells (also: it is cheaper, smaller and shows colour).
 Q: Does magnification have a unit? | No: it is a number of times, written like ×400.
 Q: What must you do before dividing image size by real size? | Put both sizes in the same unit (1 mm = 1000 µm).
-Q: An image is 10 mm long at ×400. What is the real size in µm? | 10 mm = 10 000 µm; 10 000 ÷ 400 = 25 µm.
+Q: An image is 10 mm long at ×400. What is the real size in µm? | 10 mm = 10000 µm; 10000 ÷ 400 = 25 µm.
 Q: Who named cells, and when? | Robert Hooke, in 1665, from looking at cork.
 SUM: Cells were first seen with light microscopes in the 1600s; better lenses and stains later showed some parts inside them.
 SUM: Electron microscopes magnify far more than light microscopes and resolve far finer detail, so they show far more of a cell.
@@ -469,7 +476,7 @@ SUM: Light microscopes can show living cells; electron microscopes can't, becaus
 SUM: magnification = image size ÷ real size, with both sizes in the same unit and no unit on the answer.
 SUM: Rearrange the formula to find real size or image size, and give very small sizes in standard form.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.5 "Microscopy" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells": Hooke (1665) and van Leeuwenhoek (1670s); lenses and staining; light microscopes about ×400 (×1000 with oil), resolution about 200 nm; electron microscopes about ×100 000, resolution 50 pm; specimens killed, vacuum, no living cells; bulkier and more expensive | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
+SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells": Hooke (1665) and van Leeuwenhoek (1670s); lenses and staining; light microscopes about ×400 (×1000 with oil), resolution about 200 nm; electron microscopes about ×100000, resolution 50 pm; specimens killed, vacuum, no living cells; bulkier and more expensive | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
 
 ## Culturing microorganisms
 TIER: AI-checked
@@ -496,17 +503,18 @@ E: number of divisions = time ÷ mean division time
 E: bacteria at the end = bacteria at the start × 2^{number of divisions}
 X: A single bacterium divides once every 20 minutes. How many bacteria will there be after 2 hours?
 > Number of divisions: 2 hours = 120 minutes, and 120 ÷ 20 = 6.
-> Bacteria at the end = 1 × 2^{6} = 1 × 64.
+> Bacteria at the end = 1 × 2^{6} = 64.
 > There will be 64 bacteria.
 X: A single bacterium divides every 20 minutes. How many bacteria will there be after 8 hours? Give your answer in standard form.
 > Number of divisions: 8 hours = 480 minutes, and 480 ÷ 20 = 24.
-> Bacteria at the end = 1 × 2^{24} = 16 777 216.
+> Bacteria at the end = 1 × 2^{24} = 16777216.
 > In standard form, to 2 significant figures: 1.7 × 10^{7} bacteria. That is the answer to the hook: far more than a million.
 !: "The number of bacteria goes up by the same amount each time." It doubles each time, so it rises faster and faster: 1, 2, 4, 8, 16, 32 … After 24 divisions, one cell has become over 16 million.
 !: "The number of divisions is the time in hours." Put the time and the division time in the same unit first: 2 hours is 120 minutes, which at 20 minutes each is 6 divisions, not 2.
-NUM2@1: A population of 500 bacteria divides every 25 minutes. How many bacteria will there be after 100 minutes? | 8000 | 0 | bacteria | Number of divisions = 100 ÷ 25 = 4. Bacteria at the end = 500 × 2^{4} = 500 × 16 = 8000.
+NUM2@1: A population of 500 bacteria divides every 25 minutes. How many bacteria will there be after 100 minutes? | 8000 | 0 | bacteria | Number of divisions = 100 ÷ 25 = 4. Bacteria at the end = 500 × 2^{4} = 8000.
 M1@1: How do bacteria reproduce? | By binary fission: one cell splits into two identical cells | By joining with another bacterium to make a new cell | By making spores that each grow into a single new cell | By growing until the cell is large, then dying and releasing DNA | Bacteria multiply by binary fission, a simple cell division in which one cell splits into two identical cells. They don't need a partner, so each division doubles the number.
 K: Bacteria multiply by **binary fission**, doubling in number each division, as often as every 20 minutes with enough nutrients and warmth. End number = start number × 2^{number of divisions}.
+D: bio-gcse-binary-fission
 H: Growing bacteria safely @2
 P: Bacteria can be grown in two ways:
 - In a **nutrient broth**: a liquid that contains everything the bacteria need to grow. The broth goes cloudy as they multiply.
@@ -514,7 +522,7 @@ P: Bacteria can be grown in two ways:
 P: For an investigation, such as testing how well a disinfectant or an antibiotic kills bacteria, the culture must be **uncontaminated**: it must contain only the bacteria being studied. Other microorganisms would grow too and spoil the results, and some might be harmful. Preventing contamination is called **aseptic technique**:
 D: bio-gcse-aseptic-technique
 - **Sterilise the Petri dishes and culture media before use**, for example by heating them in an autoclave. This kills any microorganisms already on them, so only the bacteria you add will grow.
-- **Sterilise the inoculating loop** (the wire loop used to transfer the bacteria) by passing it through a flame until it glows red hot. This kills microorganisms on it. Let it cool before use, so it doesn't kill the bacteria you are transferring.
+- **Sterilise the inoculating loop** (the wire loop used to transfer the bacteria) by passing it through a Bunsen burner flame until it glows red hot. This kills microorganisms on it. Let it cool before use, so it doesn't kill the bacteria you are transferring.
 - **Lift the lid of the dish only a little** while spreading the bacteria, and work near a flame, so that microorganisms from the air can't fall in.
 - **Secure the lid with a few strips of adhesive tape**, not all the way round. The tape stops the lid coming off, so nothing gets in or out. Leaving gaps lets oxygen in, which stops harmful bacteria that grow without oxygen from growing.
 - **Store the dish upside down**, so that drops of condensation don't fall from the lid onto the agar and spread the bacteria around.
@@ -528,6 +536,7 @@ SA2@2: Explain why the inoculating loop is passed through a flame before it is u
 K: Grow bacteria in **nutrient broth** or on **agar plates**. **Aseptic technique**: sterilise dishes, media and the loop; lift the lid only a little; tape the lid at a few points; store upside down; incubate at **25 °C**.
 H: Measuring clear zones @3
 P: To compare antibiotics or disinfectants, a plate is spread evenly with bacteria, and small paper discs soaked in each substance are placed on it. After incubation, the bacteria cover the plate except for a **clear zone** around any disc whose substance stopped them growing. The bigger the clear zone, the more effective the substance usually is.
+D: bio-gcse-clear-zones
 P: Clear zones and colonies are roughly circular, so their area is found with the formula for a circle's area, in which r is the **radius**: half the diameter.
 E: area = πr^{2}
 X: The clear zone around an antibiotic disc is 12 mm across. Calculate its area.
@@ -539,12 +548,12 @@ X: Two disinfectants are tested. Disinfectant A gives a clear zone with a radius
 > Area of B = π × 8^{2} = π × 64 = 201.1 mm^{2}.
 > B's clear zone is about 2.6 times larger (201.1 ÷ 78.5), so disinfectant B was more effective against these bacteria.
 !: "Put the diameter straight into πr²." The formula uses the radius, which is half the diameter. Using the diameter makes the area four times too big.
-NUM2@3: The clear zone around an antiseptic disc has a diameter of 18 mm. Calculate its area in mm², to the nearest whole number. | 254 | 1 | mm² | Radius = 18 ÷ 2 = 9 mm. Area = π × 9² = π × 81 = 254.5 mm², which rounds to 254 or 255 (π × 81 = 254.47).
+NUM2@3: The clear zone around an antiseptic disc has a diameter of 18 mm. Calculate its area in mm², to the nearest whole number. | 254 | 1 | mm² | Radius = 18 ÷ 2 = 9 mm. Area = π × 9². Taking π as 3.1416: area = 3.1416 × 81 = 254.47 mm², which rounds to 254 mm².
 M4@3: Why must the bacteria used to test antibiotics come from an uncontaminated culture? | Other microbes would also grow and spoil the results | Contaminated cultures grow too slowly to be measured | Antibiotics only work on bacteria from pure cultures | The clear zones would always be the same size | If other microorganisms were present, they could grow in the clear zone or be killed by the antibiotic as well, so you couldn't tell how the antibiotic affects the bacteria being tested. Some contaminants could also be harmful.
 K: Clear zone area = **πr²**, using the **radius** (half the diameter). A bigger clear zone usually means a more effective antibiotic or disinfectant.
 EXAM3#biology-u15-06-e1@2: Describe how to prepare an uncontaminated culture of bacteria on an agar plate, using aseptic technique. | 4 | Sterilise the Petri dish and agar before use. Pass the inoculating loop through a flame until red hot, let it cool, then use it to transfer the bacteria. Lift the lid of the dish only a little while spreading the bacteria. Secure the lid with a few strips of tape, and store the dish upside down at 25 °C. | Sterilise the Petri dish and agar (before use) ; Pass the inoculating loop through a flame (red hot), then let it cool ; Lift the lid only a little (to spread the bacteria) ; Tape the lid at a few points and store upside down at 25 °C | Saying the lid should be sealed all the way round ; Saying the plate should be incubated at 37 °C ; Listing steps in an order that wouldn't work, such as flaming the loop after using it |  | A describe question wants the steps in a sensible order. One mark each for sterilising, flaming the loop, keeping the lid nearly closed and taping and storing the dish properly. The two classic errors are 37 °C and sealing the lid all round.
 EXAM3#biology-u15-06-e2@2: Explain why cultures of bacteria in school laboratories are incubated at 25 °C. | 2 | Bacteria that cause disease in humans (pathogens) grow best at around 37 °C, body temperature. At 25 °C they are much less likely to grow, so the culture is safer to handle. | Human pathogens grow best at about 37 °C (body temperature) ; → So at 25 °C harmful bacteria are less likely to grow | Saying bacteria can't grow at 37 °C ; Saying 25 °C is the temperature at which bacteria grow fastest ; Saying only "for safety" with no reason |  | Two marks for a linked explanation: the fact that pathogens grow best near body temperature, then the link to why a lower temperature is safer. "It is safer" alone earns nothing; say why.
-EXAM2#biology-u15-06-e3@1: Calculate how many bacteria there will be after 3 hours in a culture that starts with 1000 bacteria, if the mean division time is 30 minutes. Give your answer in standard form. | 3 | Number of divisions = 180 minutes ÷ 30 minutes = 6 divisions. Number of bacteria = 1000 × 2^6 = 1000 × 64 = 64 000. In standard form, this is 6.4 × 10^4 bacteria. | Number of divisions = 180 ÷ 30 = 6 divisions ; Number of bacteria = 1000 × 2^6 = 64 000 ; Standard form: 6.4 × 10^4 bacteria | Using 3 divisions, from 3 hours, without converting to minutes ; Multiplying by 6 instead of doubling 6 times ; Writing 64 × 10^3, which isn't standard form |  | Calculate questions reward each stage of the working. Convert the hours to minutes before dividing, double six times (2^6), and give standard form as one digit before the decimal point.
+EXAM2#biology-u15-06-e3@1: Calculate how many bacteria there will be after 3 hours in a culture that starts with 1000 bacteria, if the mean division time is 30 minutes. Give your answer in standard form. | 3 | Number of divisions = 180 minutes ÷ 30 minutes = 6 divisions. Number of bacteria = 1000 × 2^6 = 1000 × 64 = 64000. In standard form, this is 6.4 × 10^4 bacteria. | Number of divisions = 180 ÷ 30 = 6 divisions ; Number of bacteria = 1000 × 2^6 = 64000 ; Standard form: 6.4 × 10^4 bacteria | Using 3 divisions, from 3 hours, without converting to minutes ; Multiplying by 6 instead of doubling 6 times ; Writing 64 × 10^3, which isn't standard form |  | Calculate questions reward each stage of the working. Convert the hours to minutes before dividing, double six times (2^6), and give standard form as one digit before the decimal point.
 EV: established | Bacteria reproduce by binary fission; in optimal laboratory conditions some, such as E. coli, can double in about 20 minutes, so numbers grow as the starting number × 2^n after n divisions.
 EV: established | Aseptic technique (sterilising media and equipment, flaming loops, minimising exposure to air) keeps cultures uncontaminated; clear zones around discs show inhibition, and larger zones usually mean a more effective agent.
 EV: established | In school microbiology, plates are stored upside down so condensation does not drip onto the agar, and lids are held with a few strips of tape rather than sealed, so the dish does not become anaerobic.
@@ -598,6 +607,7 @@ SEQ1@1: Put these in order of size, from the largest to the smallest. | Cell ; N
 K: The nucleus holds **chromosomes**. Each chromosome is one long molecule of **DNA**, with a large number of **genes** along it, each a short section of that DNA.
 H: Chromosomes come in pairs @2
 P: In body cells, such as skin, muscle or liver cells, the chromosomes normally come in **pairs**. The two chromosomes of a pair are the same length and carry the same genes in the same places. One chromosome of each pair came from your mother and the other from your father.
+P: So in each pair there is a chromosome from the mother and a chromosome from the father, with the same genes in the same places.
 D: bio-gcse-chromosome-pair
 P: A human body cell has **46 chromosomes**, which is **23 pairs**. Other species have different numbers, but in their body cells too the chromosomes are normally in pairs.
 P: **Sex cells** (gametes), the egg and sperm cells, are different: they contain only **one chromosome from each pair**, so a human egg or sperm cell has 23 chromosomes. When an egg and a sperm join at fertilisation, the new cell has pairs again: 23 + 23 = 46.
@@ -671,6 +681,7 @@ K: The cell cycle: **1** the cell grows, makes more ribosomes and mitochondria, 
 H: Two identical cells @2
 P: The cell cycle works by **doubling, then halving**. In stage 1 the amount of genetic material doubles: each chromosome is copied exactly. In stage 2 the two copies of every chromosome are pulled apart, one copy going to each end of the cell. So each new nucleus gets one copy of every chromosome.
 P: That means the two new cells have exactly the same chromosomes as each other, and as the cell they came from: they are **genetically identical**. A human body cell with 46 chromosomes makes two cells with 46 chromosomes each.
+P: Step by step: the copied chromosomes are pulled to each end of the cell, two new nuclei form, and then the cell splits into two identical cells.
 D: bio-gcse-doubling-dividing
 ALT: analogy | Imagine photocopying every page of a 46-page booklet, then dealing the pages into two piles so each pile gets one copy of every page. You end up with two complete, identical booklets: that is what the cell cycle does with chromosomes.
 !: "Each new cell gets half the chromosomes." Each gets a full set, because the chromosomes were copied before they were shared out. A human body cell with 46 chromosomes makes two cells with 46 each.
@@ -679,7 +690,8 @@ SA2@2: Explain why the two cells produced by the cell cycle are genetically iden
 K: The genetic material is **doubled** (stage 1), then **divided** equally (stage 2), so the two new cells are **genetically identical** to each other and to the parent cell.
 H: Where mitosis happens @3
 P: Mitosis is how a multicellular organism makes new body cells. It is essential for:
-D: bio-gcse-mitosis-uses
+P: Under the microscope you can tell a cell in mitosis by its visible chromosomes; a cell not dividing shows just a round nucleus.
+D: bio-gcse-root-tip-cells
 - **Growth and development**: a fertilised egg divides by mitosis again and again to form an embryo, then a baby, and a young animal or plant keeps adding cells as it grows.
 - **Repair and replacement**: when you cut your skin, cells around the wound divide by mitosis to replace the damaged ones, and worn-out cells, such as those on the surface of your skin, are replaced in the same way.
 - **Asexual reproduction**: some organisms make offspring from one parent, with no sex cells. Only mitosis is involved, so the offspring are identical to the parent.
@@ -740,7 +752,7 @@ HOOK: A gardener can snip a small piece off a plant and grow a whole new plant f
 P: A **stem cell** is an **undifferentiated** cell: it hasn't specialised for one job yet. It can divide to make more cells like itself, and some of the new cells can **differentiate** into other, specialised kinds of cell.
 P: Stem cells are found in three places you need to know, and each has a different range of cells it can make:
 - **In embryos.** Stem cells from a very early human embryo can differentiate into **most kinds of human cell**: nerve, muscle, blood cells and many more. Their job is to make all the different cells the growing body needs.
-- **In adult animals.** Adult stem cells, such as those in **bone marrow**, can only form a narrower range of cells. Bone marrow stem cells form many types of cell, including the **blood cells**. Their job is to **replace** cells that are worn out, damaged or lost.
+- **In adult animals.** Adult stem cells, such as those in **bone marrow**, can only form a narrower range of cells. Bone marrow stem cells form many types of cell, including the **blood cells**: the red blood cells and white blood cells. Their job is to **replace** cells that are worn out, damaged or lost.
 - **In plant meristems.** A **meristem** is a region of dividing cells at the tips of a plant's roots and shoots. Meristem cells can become **any kind of plant cell**, and they keep this ability **for as long as the plant lives**.
 D: bio-gcse-stem-cells
 !: "Adult stem cells can turn into any kind of cell." Adult stem cells form a narrower range of cells. Bone marrow stem cells, for example, form many types of cell, including blood cells, but they can't make every kind of body cell, as embryonic stem cells can.
@@ -754,6 +766,7 @@ P: Because stem cells can become other kinds of cell, doctors hope to use them t
 - **Diabetes:** stem cells might one day be made into the cells that produce insulin, for people whose own cells no longer do.
 - **Paralysis:** stem cells might one day be made into new nerve cells, to repair damage that causes paralysis.
 P: One problem is **rejection**: if the stem cells come from another person, the patient's immune system may attack them. **Therapeutic cloning** could avoid this. An embryo is made whose genes **match the patient's**. Stem cells are then taken from that embryo, and because they are genetically identical to the patient's own cells, the patient's body won't reject them.
+P: In outline: the nucleus of one of the patient's body cells is put into an egg cell whose own nucleus has been removed, and the egg grows into an embryo with the patient's genes.
 D: bio-gcse-therapeutic-cloning
 P: Stem cell treatments also have risks and raise objections:
 - **Risks:** stem cells grown in a laboratory could be contaminated with a **virus**, which would then be passed to the patient.
@@ -767,6 +780,7 @@ SA3@2: Give one advantage and one disadvantage of using stem cells from embryos,
 K: Stem cells may treat conditions such as **diabetes** and **paralysis**; bone marrow transplants already treat **leukaemia**. **Therapeutic cloning** makes stem cells with the patient's genes, so they aren't rejected. Risks and objections: **viral infection**, **ethical or religious objections**, and unproven treatments.
 H: Cloning plants from meristems @3
 P: Because meristem cells can become any type of plant cell, a small piece of meristem tissue can grow into a whole new plant. Every plant grown this way from one parent is a **clone**: it has exactly the same genes as the parent.
+P: A tiny piece of meristem is cut from the parent plant and grown on a sterile growth medium of nutrients and hormones, where it grows into many new plants.
 D: bio-gcse-plant-cloning
 P: Cloning from meristems produces new plants **quickly and economically**: hundreds or thousands of identical plants from one parent, in a short time and at low cost. Two uses:
 - **Saving rare species:** a rare plant can be cloned to make many more, protecting the species from **extinction**.
@@ -935,6 +949,7 @@ H: What osmosis is @1
 HOOK: A slug crawls across a garden path scattered with salt. Before reading on, predict: will water move into the slug's skin cells, or out of them?
 P: **Osmosis** is the diffusion of **water** across a **partially permeable membrane**. Water passes from a **dilute solution**, which has more water and less dissolved substance, to a **more concentrated solution**, which has less water.
 P: A **partially permeable membrane** lets small molecules such as water through, but not larger ones such as sugar. The cell membrane is partially permeable, so cells gain or lose water by osmosis depending on the solution around them.
+P: Picture it as particles: a water molecule is small enough to cross the membrane, but a sugar molecule is too big, so only water moves across.
 D: bio-gcse-osmosis
 P: To predict the direction, compare the solutions on each side:
 - If the solution outside a cell is **more dilute** than the cytoplasm, water moves **into** the cell.
@@ -1366,4 +1381,199 @@ SUM: Biuret is poisonous and corrosive; ethanol is highly flammable.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1, required practical 4 (food tests) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Food tests": methods for Benedict's, iodine, ethanol and Biuret tests; sample preparation with pestle, mortar and filter; sucrose is not a reducing sugar; Biuret and ethanol hazards | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: AQA, GCSE Combined Science: Trilogy 8464/B/1H mark scheme, June 2021: Biuret turns purple or lilac; iodine turns blue-black; Benedict's heated at 65 °C or above in a water bath turns brick red, orange, brown, green or yellow | standard | 2021-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-8464B1H-MS-NOV21.PDF
+
+## The heart and lungs
+TIER: AI-checked
+S: Every minute your heart pumps your whole blood supply around your body, and twice through itself. This lesson follows blood through the heart and its two circuits, one to the lungs and one to the rest of the body, explains how the heartbeat is kept in time by a natural pacemaker, and shows how the lungs are adapted to get oxygen into the blood.
+LV: GCSE · Foundation and Higher
+O: Describe the structure of the heart and explain how its double circulatory system works
+O: Describe how the resting heart rate is controlled, and what artificial pacemakers do
+O: Describe the structure of the lungs and explain how they are adapted for gas exchange
+REQ: aqa-gcse-biology:4.2.2.2.b @1
+REQ: aqa-gcse-biology:4.2.2.2.c @2
+REQ: aqa-gcse-biology:4.2.2.2.a @1,3
+PRE: Organisation and the digestive system
+H: The heart and the double circulation @1
+HOOK: Fish have a heart that pumps blood through the gills and then straight on round the body. Humans have a heart that sends blood to the lungs, then back to the heart, before pumping it round the body. Why might going back to the heart be an advantage?
+P: The **heart** is an organ, made mostly of muscle, that pumps blood around the body. It has **four chambers**: two upper **atria** (one is an atrium), which receive blood, and two lower **ventricles**, which pump it out. **Valves** between the chambers, and where blood leaves the heart, stop blood flowing backwards.
+P: Humans have a **double circulatory system**: blood passes through the heart **twice** on each complete trip round the body.
+- The **right ventricle** sends blood to the **lungs**, and there the blood picks up oxygen and gets rid of carbon dioxide.
+- The **left ventricle** pumps the oxygenated blood out to the **rest of the body**.
+P: So the right side of the heart always holds **deoxygenated blood**, low in oxygen, coming back from the **body cells**; the left side holds **oxygenated blood** coming back from the lungs.
+D: bio-gcse-double-circulation
+P: The path through the heart: blood from the body enters the **right atrium** through the **vena cava**, passes to the right ventricle, and is pumped through the **pulmonary artery** to the lungs. It comes back in the **pulmonary vein** to the **left atrium**, passes to the left ventricle, and is pumped out through the **aorta**.
+D: bio-gcse-heart-path
+P: The wall of the left ventricle is **thicker** and more muscular than the right, because it has to pump blood all the way round the body, not just to the lungs next door.
+!: "The left side of the heart is on your left in a diagram." Heart diagrams are drawn as if you were facing the person, so the left side of the heart appears on the right of the diagram.
+!: "Blood goes to the lungs, then straight on to the body." In a double circulation the blood returns to the heart after the lungs, and is pumped again before it goes round the body.
+M1@1: Which chamber pumps blood to the lungs? | The right ventricle | The left ventricle | The right atrium | The left atrium | The right ventricle pumps blood through the pulmonary artery to the lungs. The left ventricle pumps blood round the body; the atria receive blood.
+SEQ1@1: Put these in the order blood passes through them, starting from the body. | Vena cava ; Right atrium ; Right ventricle ; Pulmonary artery ; Lungs ; Pulmonary vein ; Left atrium ; Left ventricle ; Aorta | Blood returns from the body to the right side of the heart, goes to the lungs, comes back to the left side, and is pumped out through the aorta.
+M2@1: Why is the wall of the left ventricle thicker than the wall of the right ventricle? | It pumps blood all round the body, not just to the lungs | It holds a much larger volume of blood than the right | It carries blood that has no oxygen in it at all | It is the chamber where the heartbeat begins | The left ventricle has to pump blood further, all round the body, so it needs more muscle; the right only pumps blood to the nearby lungs.
+K: The heart has two **atria** and two **ventricles**, with **valves** to stop backflow. In the **double circulation**, the **right ventricle** sends blood to the **lungs** and the **left ventricle** pumps it to the rest of the body.
+H: The heartbeat @2
+P: The heart keeps beating without any signal from the brain. Its natural **resting heart rate** is set by a small group of cells in the wall of the **right atrium**, acting as a natural **pacemaker**. They send out electrical signals that spread through the heart muscle and make it contract.
+P: If these cells don't work properly, the heartbeat can become too slow or irregular. An **artificial pacemaker** is a small **electrical device**, fitted under the skin with a wire to the heart, that sends regular signals to correct the heart rate.
+D: bio-gcse-pacemaker
+!: "The brain makes every heartbeat." The beat starts in the heart's own pacemaker cells in the right atrium; the brain can only speed it up or slow it down.
+M3@2: Where are the cells that control the natural resting heart rate? | In the right atrium | In the left ventricle | In the aorta | In the brain | A group of cells in the wall of the right atrium acts as the natural pacemaker, sending electrical signals that make the heart contract.
+SA2@2: Explain what an artificial pacemaker is used for. | An artificial pacemaker is an electrical device fitted to the heart. It is used when the natural pacemaker cells in the right atrium don't work properly, to correct an irregular or too-slow heart rate by sending regular electrical signals. | An electrical device ; Corrects an irregular heart rate ; Used when the natural pacemaker cells don't work properly
+K: A group of **pacemaker cells** in the **right atrium** sets the resting heart rate. An **artificial pacemaker** is an electrical device that corrects an irregular heart rate.
+H: The lungs @3
+P: Air is breathed in through the **trachea**, which divides into two **bronchi**, one to each lung. These branch into smaller and smaller tubes, the **bronchioles**, which end in millions of tiny air sacs, the **alveoli**. Each alveolus is surrounded by a network of **capillaries**.
+D: bio-gcse-airways
+P: Oxygen **diffuses** from the air in the alveoli into the blood, and carbon dioxide diffuses from the blood into the alveoli, to be breathed out. The lungs are adapted to make this fast:
+- **A very large surface area:** there are millions of alveoli in each lung.
+- **Thin walls:** the walls of the alveoli and of the capillaries are each just one cell thick, so the diffusion distance is short.
+- **A good blood supply:** the capillary network carries oxygen away and brings carbon dioxide, keeping the **concentration gradients** steep.
+- **Ventilation:** breathing keeps replacing the air in the alveoli, which also keeps the gradients steep.
+!: "Air passes into the blood through the trachea." The trachea, bronchi and bronchioles just carry air. Gas exchange happens only across the walls of the alveoli.
+M4@3: Why is it useful that the walls of the alveoli are only one cell thick? | Gases have a short distance to diffuse | It lets the lungs hold more air | It stops the alveoli from bursting | It makes the blood flow more slowly past them | A thin wall means a short diffusion distance, so oxygen and carbon dioxide diffuse across quickly.
+SA3@3: Explain two ways the alveoli are adapted for efficient gas exchange. | There are millions of alveoli, giving a very large surface area for diffusion. Their walls are one cell thick, so gases only have a short distance to diffuse. They are surrounded by many capillaries, which keep the concentration gradient steep. | Millions of alveoli give a large surface area ; Thin walls give a short diffusion distance ; Many capillaries keep a steep concentration gradient
+K: Air flows down the **trachea**, **bronchi** and **bronchioles** to the **alveoli**. A **large surface area**, **thin walls**, a rich **blood supply** and **ventilation** make gas exchange fast.
+EXAM3#biology-u15-17-e1@1: Describe how blood flows through the heart and lungs in the double circulatory system. | 4 | Blood from the body enters the right atrium and passes to the right ventricle. The right ventricle pumps it to the lungs, where it picks up oxygen. The blood returns to the left atrium, then the left ventricle pumps it round the rest of the body. So the blood passes through the heart twice. | Blood from the body enters the right side of the heart ; The right ventricle pumps it to the lungs, where it picks up oxygen ; It returns to the left side, and the left ventricle pumps it round the body ; → So the blood passes through the heart twice | Saying the left ventricle pumps blood to the lungs ; Saying blood goes from the lungs straight to the body ; Mixing up atria and ventricles |  | Follow the blood in order, naming which ventricle pumps where, and link the route to the idea of passing through the heart twice.
+EXAM2#biology-u15-17-e2@3: Explain how the alveoli are adapted for gas exchange. | 3 | There are millions of alveoli, giving a large surface area. The walls of the alveoli and capillaries are thin, giving a short diffusion distance. A good blood supply keeps the concentration gradient steep, so oxygen diffuses into the blood quickly. | Large surface area (millions of alveoli) ; Thin walls, so a short diffusion distance ; Good blood supply keeps a steep concentration gradient | Saying the alveoli have thick walls to stop them bursting ; Describing the trachea instead of the alveoli ; Naming features without saying how they help diffusion |  | Each mark is for a feature linked to why it speeds up diffusion.
+EV: established | Mammals have a double circulation: the right side of the heart pumps blood to the lungs (pulmonary circuit) and the left side pumps it to the rest of the body (systemic circuit); the left ventricle wall is thicker because it pumps blood further.
+EV: established | The heartbeat starts at the sinoatrial node, the heart's natural pacemaker in the wall of the right atrium, which sends electrical signals through the heart muscle.
+EV: established | Gas exchange happens in the alveoli, whose huge number gives a large surface area and whose walls are one cell thick, with a dense capillary network.
+T: Atrium | An upper chamber of the heart, which receives blood (plural atria)
+T: Ventricle | A lower chamber of the heart, which pumps blood out
+T: Double circulatory system | A system in which blood passes through the heart twice on each circuit of the body
+T: Pacemaker | Cells in the right atrium that set the resting heart rate; or an electrical device that corrects it
+T: Alveoli | Tiny air sacs in the lungs where gas exchange happens
+T: Bronchioles | Small branching tubes that carry air to the alveoli
+Q: How many chambers does the heart have? | Four: two atria and two ventricles.
+Q: Where does the right ventricle pump blood? | To the lungs.
+Q: Where does the left ventricle pump blood? | Round the rest of the body.
+Q: Why is it called a double circulation? | Blood passes through the heart twice on each trip round the body.
+Q: What controls the natural resting heart rate? | A group of pacemaker cells in the right atrium.
+Q: What is an artificial pacemaker? | An electrical device that corrects an irregular heart rate.
+Q: Where does gas exchange happen in the lungs? | In the alveoli.
+Q: Give three adaptations of the alveoli. | Large surface area, thin walls, good blood supply.
+SUM: The heart has two atria and two ventricles, with valves to stop backflow.
+SUM: In the double circulation, the right ventricle sends blood to the lungs and the left ventricle pumps it round the body.
+SUM: Pacemaker cells in the right atrium set the resting heart rate; artificial pacemakers correct irregular rhythms.
+SUM: Air reaches the alveoli through the trachea, bronchi and bronchioles.
+SUM: Alveoli have a large surface area, thin walls and a good blood supply for fast diffusion.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.2 "The heart and blood vessels" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": the path through the right atrium and ventricle to the pulmonary circuit and back to the left atrium and ventricle and the aorta; thinner right ventricle wall; one-way valves; the internal pacemaker at the sinoatrial node near the wall of the right atrium | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
+SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": trachea, bronchi, bronchioles and alveoli; alveolar walls typically one cell thick; large surface area for diffusion | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
+SRC: OpenStax, Biology 2e, section 40.1 "Overview of the Circulatory System": pulmonary and systemic circulation, and double circulation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system
+
+## Blood vessels
+TIER: AI-checked
+S: Your blood travels through tens of thousands of kilometres of tubes, but there are only three kinds: arteries, veins and capillaries. Each has a structure that suits its job. This lesson compares them, and shows how to calculate a rate of blood flow.
+LV: GCSE · Foundation and Higher
+O: Name the three types of blood vessel and explain how the structure of each is related to its function
+O: Calculate the rate of blood flow
+REQ: aqa-gcse-biology:4.2.2.2.d @1
+REQ: aqa-gcse-biology:4.2.2.2.e @1
+REQ: aqa-gcse-biology:4.2.2.2.f @2
+PRE: The heart and lungs
+H: Arteries, veins and capillaries @1
+HOOK: If you cut an artery, blood spurts out in pulses. If you cut a vein, it flows out steadily. What does that tell you about the blood inside each?
+P: Blood leaves the heart in **arteries**, which branch into tiny **capillaries** in every tissue. Capillaries join up again into **veins**, which carry the blood back to the heart.
+D: bio-gcse-vessel-circuit
+- **Arteries** carry blood **away from the heart**, at **high pressure**. They have **thick walls** with layers of **muscle and elastic fibres**, which let them withstand the pressure and stretch and recoil with each heartbeat. The channel the blood flows through, the **lumen**, is narrow.
+- **Veins** carry blood **back to the heart**, at **low pressure**. Their walls are **thinner**, with a **wide lumen** that lets blood flow easily. They have **valves**: when blood flows towards the heart the valve opens, and if blood starts to flow backwards it fills the valve's flaps, so the valve closes.
+- **Capillaries** are tiny vessels that run between the cells of every tissue. Their walls are just **one cell thick**, so substances such as oxygen and glucose diffuse quickly into the cells, and waste such as carbon dioxide diffuses out. There are so many of them that every cell is close to one.
+D: bio-gcse-blood-vessels
+D: bio-gcse-vein-valves
+!: "Arteries carry oxygenated blood and veins carry deoxygenated blood." Usually, but the rule is about direction: arteries carry blood away from the heart. The pulmonary artery carries deoxygenated blood to the lungs, and the pulmonary vein brings oxygenated blood back.
+!: "Veins have thick walls to keep the blood moving." Veins have thin walls; the blood is at low pressure. Valves keep it moving in the right direction.
+M1@1: Which vessels have valves to stop blood flowing backwards? | Veins | Arteries | Capillaries | All three types of vessel | Blood in veins is at low pressure, so veins have valves to stop it flowing backwards. Arteries rely on the high pressure from the heart.
+MATCH1@1: Match each blood vessel to a feature of its structure. | Artery = Thick muscular, elastic wall ; Vein = Thin wall and valves ; Capillary = Wall one cell thick | Arteries withstand high pressure; veins carry low-pressure blood back to the heart; capillaries let substances diffuse in and out of cells.
+SA3@1: Explain how the structure of a capillary is related to its function. | Capillaries exchange substances between the blood and the cells. Their walls are only one cell thick, so the diffusion distance is short and substances such as oxygen and glucose diffuse quickly. They are narrow and very numerous, so every cell is close to one. | The function is exchange of substances with cells ; The wall is one cell thick, giving a short diffusion distance ; There are many capillaries, so every cell is close to one
+M2@1: Why do arteries have thick, elastic walls? | To withstand the high pressure of blood pumped from the heart | To let substances diffuse quickly into the cells | To carry blood back to the heart at low pressure | To stop the blood clotting inside them | Blood leaves the heart at high pressure; thick, muscular, elastic walls withstand it and stretch and recoil with each beat.
+K: **Arteries**: away from the heart, high pressure, **thick muscular elastic walls**. **Veins**: back to the heart, low pressure, **thin walls, wide lumen, valves**. **Capillaries**: walls **one cell thick** for exchange.
+H: Rate of blood flow @2
+P: A **rate** tells you how much of something happens in a given time. It is a **compound measure**: it combines two measurements, here a volume and a time. For calculations of the rate of blood flow, divide the volume of blood by the time it took to flow:
+E: rate of blood flow = volume of blood ÷ time
+X: 1300 ml of blood flowed through an artery in 2 minutes. Calculate the rate of blood flow.
+> rate = volume ÷ time
+> rate = 1300 ÷ 2 = 650
+> The rate of blood flow is 650 ml/min.
+!: "Rate = time ÷ volume." Divide the volume by the time, and always give the unit, such as ml/min.
+NUM2@2: 3000 ml of blood flowed through a vessel in 4 minutes. Calculate the rate of blood flow in ml/min. | 750 | 1 | ml/min | Rate = volume ÷ time = 3000 ÷ 4 = 750 ml/min.
+NUM3@2: Blood flowed through a vein at 120 ml/min. Calculate the volume that flowed in 15 minutes, in ml. | 1800 | 1 | ml | Volume = rate × time = 120 × 15 = 1800 ml.
+K: **Rate of blood flow = volume of blood ÷ time**, with a unit such as ml/min.
+EXAM3#biology-u15-18-e1@1: Compare the structure of arteries and veins, and explain the differences. | 4 | Arteries have thick, muscular, elastic walls because they carry blood at high pressure away from the heart. Veins have thinner walls and a wider lumen because the blood in them is at low pressure. Veins have valves to stop the low-pressure blood flowing backwards, but arteries don't need them. | Arteries have thicker (muscular, elastic) walls ; → Because blood in arteries is at high pressure ; Veins have valves ; → To stop low-pressure blood flowing backwards | Saying veins have thicker walls ; Saying arteries have valves ; Describing the vessels without explaining any difference |  | Compare means a difference in each statement; explain means a reason for each.
+EXAM2#biology-u15-18-e2@2: Calculate the rate of blood flow when 2.4 litres of blood flows through the heart in 30 seconds. Give your answer in litres per minute. | 2 | 30 seconds is 0.5 minutes. Rate = 2.4 ÷ 0.5 = 4.8 litres per minute. | 30 seconds = 0.5 minutes ; Rate = 2.4 ÷ 0.5 = 4.8 litres per minute | Dividing 2.4 by 30 and giving 0.08 as litres per minute ; Multiplying the volume by the time ; Leaving out the unit |  | Convert the time to minutes first, then divide the volume by the time.
+EV: established | Arteries carry blood away from the heart and have thicker smooth muscle and connective tissue than veins, to cope with the higher pressure; veins carry blood back to the heart and have valves to prevent backflow; capillary walls are a single layer of cells, where substances are exchanged with the tissues.
+T: Artery | A blood vessel that carries blood away from the heart
+T: Vein | A blood vessel that carries blood back to the heart
+T: Capillary | A tiny blood vessel with walls one cell thick, where substances are exchanged with cells
+T: Lumen | The space inside a blood vessel that the blood flows through
+T: Valve | A flap that lets blood flow in one direction only
+Q: Which vessels carry blood away from the heart? | Arteries.
+Q: Which vessels have valves? | Veins.
+Q: Why are capillary walls one cell thick? | To give a short diffusion distance for exchange with cells.
+Q: Why do arteries have thick, elastic walls? | To withstand high-pressure blood from the heart.
+Q: How do you calculate the rate of blood flow? | Volume of blood ÷ time.
+SUM: Arteries carry blood away from the heart at high pressure, and have thick, muscular, elastic walls.
+SUM: Veins carry blood back to the heart at low pressure, with thin walls, a wide lumen and valves.
+SUM: Capillaries have walls one cell thick, where substances are exchanged with cells.
+SUM: Rate of blood flow = volume ÷ time.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.2 "The heart and blood vessels" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": arteries have thicker smooth muscle and connective tissue than veins for higher pressure; elastic fibres; veins have valves to prevent backflow; capillaries are a single layer of cells where exchange takes place | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
+
+## Blood
+TIER: AI-checked
+S: Blood looks like a simple red liquid, but under a microscope it is a tissue full of cells, each doing a different job. This lesson covers the four parts of blood (plasma, red cells, white cells and platelets), what each does, and how to recognise the cells and say how each suits its job.
+LV: GCSE · Foundation and Higher
+O: Name the components of blood and describe the function of each
+O: Recognise red and white blood cells and platelets, and explain how each is suited to its job
+REQ: aqa-gcse-biology:4.2.2.3.a @1
+REQ: aqa-gcse-biology:4.2.2.3.b @1
+REQ: aqa-gcse-biology:4.2.2.3.c @2
+PRE: Blood vessels
+H: What blood is made of @1
+HOOK: If you leave a tube of blood to stand, or spin it, it separates: a straw-coloured liquid on top and a dark red layer at the bottom. What do you think each layer is?
+P: **Blood** is a **tissue**. It is made of a liquid, the **plasma**, with three kinds of component floating in it: **platelets**, **red blood cells** and **white blood cells**.
+- **Plasma** is a pale yellow liquid, mostly water. It carries dissolved substances around the body: products of digestion such as glucose and amino acids, carbon dioxide from the cells to the lungs, urea from the liver to the kidneys, and hormones. It also carries the blood cells.
+- **Red blood cells** carry **oxygen** from the lungs to the cells of the body.
+- **White blood cells** are part of the **immune system**: they defend the body against pathogens.
+- **Platelets** are small fragments of cells. They help the blood to **clot** at a wound, which stops bleeding and stops microorganisms getting in.
+D: bio-gcse-blood-components
+!: "Blood is just a liquid, not a tissue." Blood is a tissue: a group of cells, suspended in plasma, working together.
+!: "Platelets are a kind of white blood cell." Platelets are small fragments of cells, with no nucleus, and their job is clotting.
+M1@1: What is the function of platelets? | To help the blood clot | To carry oxygen | To destroy pathogens | To carry dissolved glucose | Platelets are cell fragments that help blood clot at a wound. Red cells carry oxygen, white cells fight pathogens, and plasma carries dissolved substances.
+MATCH1@1: Match each part of blood to its function. | Plasma = Carries dissolved substances ; Red blood cells = Carry oxygen ; White blood cells = Defend against pathogens ; Platelets = Help blood clot | Each component of blood has a different job.
+M2@1: Which substance is carried dissolved in the plasma, rather than by a blood cell? | Carbon dioxide | Oxygen, carried by haemoglobin | Platelets | Antibodies made inside red blood cells | Plasma carries dissolved substances such as carbon dioxide, glucose and urea. Oxygen is carried by haemoglobin in red blood cells.
+K: Blood is a **tissue**: **plasma** carries dissolved substances; **red blood cells** carry oxygen; **white blood cells** defend against pathogens; **platelets** help blood clot.
+H: Adapted blood cells @2
+P: **Red blood cells** are adapted to carry oxygen:
+- They are a **biconcave disc** shape, pushed in on both sides, which gives a **large surface area** for oxygen to diffuse in and out, and a **thin centre**, so oxygen has only a short distance to travel.
+- They have **no nucleus**, leaving more room for haemoglobin.
+- They are packed with **haemoglobin**, a red pigment that combines with oxygen in the lungs and releases it in the tissues.
+- They are small and flexible, so they can squeeze through narrow capillaries.
+D: bio-gcse-red-blood-cell
+P: **White blood cells** are larger, fewer and, unlike red cells, have a **nucleus**. Some kinds, called **phagocytes**, can change shape to surround and **engulf** pathogens and digest them. Others, called **lymphocytes**, make **antibodies**. You'll learn more about these in the topic on infection and response.
+D: bio-gcse-white-blood-cells
+P: In a photograph or diagram of a blood smear, **red cells** are the many small, round cells with no nucleus and a paler centre; **white cells** are larger, fewer, and have a clearly stained nucleus, often lobed; **platelets** are tiny fragments between the cells.
+!: "Red blood cells have a nucleus like other cells." Mature human red blood cells have no nucleus, which leaves more room for haemoglobin.
+M3@2: Why does a red blood cell have no nucleus? | To leave more room for haemoglobin | So it can engulf pathogens | So that it can divide quickly | To make it heavier, so it sinks | Without a nucleus there is more room for haemoglobin, so each red blood cell can carry more oxygen.
+M4@2: In a photo of blood, a large cell with a lobed nucleus is seen. What is it? | A white blood cell | A red blood cell | A platelet | A plasma cell fragment with no nucleus | White blood cells are larger than red cells and have a nucleus, often lobed. Red cells have no nucleus, and platelets are tiny fragments.
+SA3@2: Explain two ways a red blood cell is adapted to carry oxygen. | It is a biconcave disc, which gives it a large surface area for oxygen to diffuse in and out. It has no nucleus, so there is more room for haemoglobin, which combines with oxygen. | Biconcave shape gives a large surface area ; No nucleus leaves more room for haemoglobin ; Haemoglobin combines with oxygen
+K: **Red blood cells**: biconcave (large surface area), **no nucleus**, full of **haemoglobin**. **White blood cells**: have a **nucleus**; some engulf pathogens, others make antibodies. **Platelets**: tiny cell fragments.
+EXAM3#biology-u15-19-e1@2: Explain how a red blood cell is adapted to its function. | 3 | A red blood cell carries oxygen. It has a biconcave shape, giving a large surface area for oxygen to diffuse in and out. It has no nucleus, so there is more room for haemoglobin, which combines with oxygen. | Biconcave shape ; → Gives a large surface area for diffusion of oxygen ; No nucleus, so more room for haemoglobin (which carries oxygen) | Saying the red cell has a large nucleus ; Saying red cells fight infection ; Naming features without saying how they help |  | Each feature should be linked to how it helps carry oxygen.
+EXAM2#biology-u15-19-e2@1: Name the four components of blood, and give the function of plasma. | 3 | Blood is made of plasma, platelets, red blood cells and white blood cells. Plasma carries dissolved substances, such as glucose, carbon dioxide and urea, around the body. | Names plasma and red blood cells ; Names white blood cells and platelets ; Plasma carries dissolved substances, e.g. glucose, carbon dioxide, urea | Naming haemoglobin as a component of blood ; Saying plasma carries oxygen ; Calling platelets white blood cells |  | Two marks for all four components, one for the function of plasma with an example.
+EV: established | Blood consists of plasma, which carries water, proteins, salts, lipids and glucose, with red and white blood cells and platelets; platelets are responsible for clotting.
+EV: established | Mammalian red blood cells are small biconcave cells with no nucleus at maturity; the lack of organelles leaves more room for haemoglobin, which carries oxygen. White blood cells are involved in the immune response; phagocytes engulf pathogens and lymphocytes are responsible for adaptive immunity.
+T: Plasma | The liquid part of blood, which carries dissolved substances and the blood cells
+T: Red blood cell | A biconcave cell with no nucleus, full of haemoglobin, that carries oxygen
+T: White blood cell | A cell with a nucleus that defends the body against pathogens
+T: Platelet | A small cell fragment that helps blood to clot
+T: Haemoglobin | The red pigment in red blood cells that combines with oxygen
+Q: What are the four components of blood? | Plasma, platelets, red blood cells and white blood cells.
+Q: What does plasma carry? | Dissolved substances, such as glucose, carbon dioxide, urea and hormones, and the blood cells.
+Q: What do red blood cells carry? | Oxygen.
+Q: What do platelets do? | Help the blood to clot.
+Q: How is a red blood cell adapted? | Biconcave, no nucleus, packed with haemoglobin.
+Q: How can you recognise a white blood cell in a photo? | It is larger than a red cell and has a nucleus.
+SUM: Blood is a tissue of plasma, platelets, red blood cells and white blood cells.
+SUM: Plasma carries dissolved substances; red cells carry oxygen; white cells fight pathogens; platelets help clotting.
+SUM: Red blood cells are biconcave with no nucleus and full of haemoglobin.
+SUM: White blood cells have a nucleus; some engulf pathogens, others make antibodies.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.3 "Blood" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 40.2 "Components of the Blood": plasma and its dissolved contents; red and white cells and platelets; platelets clot; red cells biconcave with no nucleus, packed with haemoglobin; white cells in the immune response, phagocytic macrophages and lymphocytes | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-2-components-of-the-blood
 `;

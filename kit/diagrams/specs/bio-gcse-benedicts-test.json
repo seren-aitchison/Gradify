@@ -1,68 +1,28 @@
 {
  "id": "bio-gcse-benedicts-test",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Food tests",
- "title": "Benedict's test for sugars",
- "caption": "Add blue Benedict's solution and heat in a water bath at 65 °C or above. With no sugar it stays blue; with more and more sugar it turns green, yellow, orange and then brick red.",
- "alt": "Five boxes in a row joined by arrows: add Benedict's solution; heat in a water bath at 65 degrees or above; blue means no sugar; green or yellow means some sugar; orange or brick red means more sugar.",
+ "title": "Benedict's test: how much sugar?",
+ "caption": "Benedict's solution is heated in a water bath at about 65 °C or above. With no sugar it stays blue; as the amount of sugar increases it turns green, yellow, orange and then brick red.",
+ "alt": "A water bath with a thermometer marked 65 °C or above, holding five test tubes coloured blue, green, yellow, orange and brick red, from left to right. An arrow under them reads more sugar; the blue tube is marked no sugar.",
  "description": [
-  "Add Benedict's: blue solution.",
-  "Heat: water bath, 65 °C or above.",
+  "Benedict's solution is heated in a water bath.",
   "Blue: no sugar.",
-  "Green / yellow: some sugar.",
-  "Orange / brick red: more sugar."
+  "Green, then yellow: some sugar.",
+  "Orange, then brick red: more sugar."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "n0",
-   "label": "add Benedict's",
-   "sub": "blue solution",
-   "tone": "a2"
-  },
-  {
-   "id": "n1",
-   "label": "heat",
-   "sub": "water bath, 65 °C or above",
-   "tone": "a5"
-  },
-  {
-   "id": "n2",
-   "label": "blue",
-   "sub": "no sugar",
-   "tone": "a1"
-  },
-  {
-   "id": "n3",
-   "label": "green / yellow",
-   "sub": "some sugar",
-   "tone": "a4"
-  },
-  {
-   "id": "n4",
-   "label": "orange / brick red",
-   "sub": "more sugar",
-   "tone": "a3"
-  }
+ "template": "benedicts",
+ "labels": [
+  "Benedict's solution",
+  "water bath"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "n0",
-   "to": "n1"
-  },
-  {
-   "from": "n1",
-   "to": "n2"
-  },
-  {
-   "from": "n2",
-   "to": "n3"
-  },
-  {
-   "from": "n3",
-   "to": "n4"
+   "type": "fact",
+   "id": "colourOrder",
+   "text": "the colours run blue, green, yellow, orange, brick red as sugar increases"
   }
  ]
 }

@@ -1,57 +1,30 @@
 {
  "id": "bio-gcse-therapeutic-cloning",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Stem cells",
  "title": "Therapeutic cloning",
- "caption": "An embryo is made with the same genes as the patient. Stem cells taken from it are made to differentiate into the cells the patient needs. Because they carry the patient's own genes, the patient's body does not reject them.",
- "alt": "Four boxes in a row joined by arrows: an embryo made with the patient's genes; stem cells taken from the embryo; the stem cells differentiate into the cells needed; the cells are given to the patient and are not rejected.",
+ "caption": "The nucleus of one of the patient's body cells is put into an egg cell whose own nucleus has been removed. The egg grows into an embryo whose cells have the patient's genes; stem cells from it can become the cells the patient needs, which won't be rejected.",
+ "alt": "Left: the patient's body cell with an orange nucleus; a dashed arrow carries the nucleus into a large egg cell, whose own nucleus is crossed out. Arrows lead on to a small embryo and then to two stem cells and a nerve cell, labelled same genes as the patient, not rejected.",
  "description": [
-  "An embryo is made with the same genes as the patient.",
-  "Stem cells are taken from the embryo.",
-  "They are made to differentiate into the type of cell the patient needs.",
-  "The cells are given to the patient, whose body does not reject them, because the genes match."
+  "Take a body cell from the patient.",
+  "Put its nucleus into an egg cell with its own nucleus removed.",
+  "The egg grows into an embryo.",
+  "Its stem cells become the cells needed, with the patient's genes."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "n0",
-   "label": "embryo",
-   "sub": "same genes as the patient",
-   "tone": "a2"
-  },
-  {
-   "id": "n1",
-   "label": "stem cells",
-   "sub": "taken from the embryo",
-   "tone": "a5"
-  },
-  {
-   "id": "n2",
-   "label": "specialised cells",
-   "sub": "the type the patient needs",
-   "tone": "a1"
-  },
-  {
-   "id": "n3",
-   "label": "treatment",
-   "sub": "not rejected: the genes match",
-   "tone": "a4"
-  }
+ "template": "therapeuticCloning",
+ "labels": [
+  "body cell",
+  "egg cell",
+  "embryo",
+  "stem cells"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "n0",
-   "to": "n1"
-  },
-  {
-   "from": "n1",
-   "to": "n2"
-  },
-  {
-   "from": "n2",
-   "to": "n3"
+   "type": "fact",
+   "id": "patientGenes",
+   "text": "the new cells carry the patient's genes, so they are not rejected"
   }
  ]
 }

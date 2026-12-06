@@ -1,68 +1,24 @@
 {
  "id": "bio-gcse-chromosome-pairs",
- "renderer": "flow",
+ "renderer": "karyotype",
  "course": "biology",
  "unit": "u15",
  "lesson": "Chromosomes",
- "title": "Where the pairs come from",
- "caption": "An egg cell and a sperm cell each carry 23 chromosomes, one from each pair. At fertilisation they join, so the fertilised egg has 23 pairs, 46 chromosomes. It then divides by mitosis, so every body cell has the same 23 pairs.",
- "alt": "Two boxes at the top, an egg cell with 23 chromosomes and a sperm cell with 23 chromosomes, both with arrows to a fertilised egg with 46 chromosomes in 23 pairs. An arrow leads down to body cells, each with 46 chromosomes in 23 pairs.",
+ "title": "The 46 chromosomes of a human body cell",
+ "caption": "Sorted by size, the 46 chromosomes in a human body cell make 23 pairs: 22 matching pairs and one pair of sex chromosomes.",
+ "alt": "A karyotype: 23 numbered pairs of chromosomes arranged by size, the last pair the sex chromosomes, XY, with the total 46.",
  "description": [
-  "An egg cell has 23 chromosomes, one from each pair.",
-  "A sperm cell has 23 chromosomes, one from each pair.",
-  "At fertilisation they join: the fertilised egg has 46 chromosomes, in 23 pairs.",
-  "It divides by mitosis, so every body cell has 46 chromosomes in 23 pairs."
+  "22 matching pairs.",
+  "One pair of sex chromosomes.",
+  "23 pairs: 46 chromosomes."
  ],
- "layout": "grid",
- "rowHeight": 105,
- "nodes": [
+ "cases": [
   {
-   "id": "n0",
-   "label": "egg cell",
-   "sub": "23 chromosomes, one of each pair",
-   "tone": "a2",
-   "col": 0,
-   "row": 0
-  },
-  {
-   "id": "n1",
-   "label": "sperm cell",
-   "sub": "23 chromosomes, one of each pair",
-   "tone": "a5",
-   "col": 2,
-   "row": 0
-  },
-  {
-   "id": "n2",
-   "label": "fertilised egg",
-   "sub": "46 chromosomes: 23 pairs",
-   "tone": "a1",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "n3",
-   "label": "body cells",
-   "sub": "46 chromosomes: 23 pairs",
-   "tone": "a4",
-   "col": 1,
-   "row": 2
-  }
- ],
- "edges": [
-  {
-   "from": "n0",
-   "to": "n2",
-   "label": "fertilisation"
-  },
-  {
-   "from": "n1",
-   "to": "n2"
-  },
-  {
-   "from": "n2",
-   "to": "n3",
-   "label": "mitosis"
+   "name": "typical male",
+   "sex": "XY",
+   "extra": {},
+   "total": 46,
+   "notation": "46,XY"
   }
  ]
 }

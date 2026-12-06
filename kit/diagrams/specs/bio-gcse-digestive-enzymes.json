@@ -1,65 +1,41 @@
 {
  "id": "bio-gcse-digestive-enzymes",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Digestive enzymes and bile",
- "title": "Three groups of digestive enzymes",
- "caption": "Carbohydrases such as amylase break carbohydrates into simple sugars; proteases break proteins into amino acids; lipases break lipids into glycerol and fatty acids.",
- "alt": "A box, digestive enzymes, with arrows to three boxes. Carbohydrase such as amylase: starch to sugars. Protease: protein to amino acids. Lipase: lipids to glycerol and fatty acids.",
+ "title": "Three enzymes, three kinds of food molecule",
+ "caption": "Amylase breaks starch, a chain of sugar units, into sugars. Protease breaks a protein, a chain of amino acids, into amino acids. Lipase breaks a lipid into glycerol and three fatty acids.",
+ "alt": "Three rows. Top: a chain of five hexagons, starch, is cut by an enzyme, amylase, into five separate hexagons, sugars. Middle: a chain of five coloured beads, protein, is cut by protease into five separate amino acids. Bottom: a lipid, a glycerol bar with three zigzag fatty acids, is split by lipase into glycerol and three fatty acids.",
  "description": [
-  "Carbohydrase: amylase: starch → sugars.",
+  "Amylase: starch → sugars.",
   "Protease: protein → amino acids.",
-  "Lipase: lipid → glycerol + fatty acids."
+  "Lipase: lipid → glycerol + 3 fatty acids."
  ],
- "layout": "grid",
- "rowHeight": 110,
- "nodes": [
-  {
-   "id": "top",
-   "label": "digestive enzymes",
-   "sub": "three groups",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "n0",
-   "label": "carbohydrase",
-   "sub": "amylase: starch → sugars",
-   "tone": "a2",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "n1",
-   "label": "protease",
-   "sub": "protein → amino acids",
-   "tone": "a5",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "n2",
-   "label": "lipase",
-   "sub": "lipid → glycerol + fatty acids",
-   "tone": "a1",
-   "col": 2,
-   "row": 1
-  }
+ "template": "breakdown",
+ "labels": [
+  "starch",
+  "protein",
+  "lipid",
+  "amylase",
+  "protease",
+  "lipase"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "top",
-   "to": "n0"
+   "type": "fact",
+   "id": "starchToSugars",
+   "text": "every sugar unit in starch becomes one sugar"
   },
   {
-   "from": "top",
-   "to": "n1"
+   "type": "fact",
+   "id": "proteinToAminoAcids",
+   "text": "every amino acid in the protein is released"
   },
   {
-   "from": "top",
-   "to": "n2"
+   "type": "fact",
+   "id": "lipidToThree",
+   "text": "a lipid gives one glycerol and three fatty acids"
   }
  ]
 }

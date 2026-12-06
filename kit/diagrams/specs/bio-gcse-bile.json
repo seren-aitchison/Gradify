@@ -1,57 +1,36 @@
 {
  "id": "bio-gcse-bile",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Digestive enzymes and bile",
- "title": "How bile helps lipase",
- "caption": "Bile is made in the liver and stored in the gall bladder. In the small intestine it neutralises stomach acid, because it is alkaline, and emulsifies fat into small droplets with a larger surface area, so lipase digests the fat faster.",
- "alt": "Four boxes in a row joined by arrows: liver makes bile; gall bladder stores it; in the small intestine bile neutralises acid and emulsifies fat; lipase works faster on the larger surface area.",
+ "title": "Bile and fat",
+ "caption": "Bile is made in the liver, kept in the gall bladder and released into the small intestine. It is alkaline, so it neutralises stomach acid, and it emulsifies fat: one large drop becomes many small droplets with the same volume but a much larger surface area for lipase to act on.",
+ "alt": "Left: the liver, with the green gall bladder beneath it, and a green duct carrying bile into a loop of small intestine. Right: one large yellow drop of fat, then an arrow labelled bile emulsifies to 27 small droplets of the same total volume, with two lipase enzymes beside them.",
  "description": [
-  "Liver: makes bile.",
-  "Gall bladder: stores bile.",
-  "Small intestine: neutralises acid; emulsifies fat.",
-  "Faster lipase: alkaline, larger surface area."
+  "The liver makes bile; the gall bladder stores it.",
+  "Bile flows into the small intestine and neutralises acid.",
+  "It emulsifies one large drop of fat into many small droplets.",
+  "Same volume of fat, much more surface for lipase."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "n0",
-   "label": "liver",
-   "sub": "makes bile",
-   "tone": "a2"
-  },
-  {
-   "id": "n1",
-   "label": "gall bladder",
-   "sub": "stores bile",
-   "tone": "a5"
-  },
-  {
-   "id": "n2",
-   "label": "small intestine",
-   "sub": "neutralises acid; emulsifies fat",
-   "tone": "a1"
-  },
-  {
-   "id": "n3",
-   "label": "faster lipase",
-   "sub": "alkaline, larger surface area",
-   "tone": "a4"
-  }
+ "template": "bile",
+ "labels": [
+  "liver",
+  "gall bladder",
+  "small intestine",
+  "small droplets",
+  "lipase"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "n0",
-   "to": "n1"
+   "type": "fact",
+   "id": "sameVolume",
+   "text": "the droplets hold the same volume of fat as the large drop"
   },
   {
-   "from": "n1",
-   "to": "n2"
-  },
-  {
-   "from": "n2",
-   "to": "n3"
+   "type": "fact",
+   "id": "moreSurface",
+   "text": "the droplets have a larger total surface area"
   }
  ]
 }

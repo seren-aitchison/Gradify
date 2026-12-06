@@ -3401,9 +3401,9 @@
    ]
   },
   "4.2.2.2.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-12",
      "coverage": "partial",
@@ -3429,12 +3429,26 @@
       "structure"
      ]
     }
+   ],
+   "hash": "4fe381c8e61c0da9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-17",
+     "coverage": "full",
+     "objectives": [
+      1,
+      3
+     ],
+     "published": true
+    }
    ]
   },
   "4.2.2.2.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-12",
      "coverage": "partial",
@@ -3451,12 +3465,25 @@
       "blood"
      ]
     }
+   ],
+   "hash": "22305c464efe423a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-17",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.2.2.2.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-12",
      "coverage": "partial",
@@ -3470,12 +3497,25 @@
       "blood"
      ]
     }
+   ],
+   "hash": "55944f215efa6114",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-17",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
    ]
   },
   "4.2.2.2.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-14",
      "coverage": "partial",
@@ -3490,12 +3530,25 @@
       "blood"
      ]
     }
+   ],
+   "hash": "3d5c337afa153913",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-18",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.2.2.2.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-14",
      "coverage": "partial",
@@ -3534,12 +3587,25 @@
       "structure"
      ]
     }
+   ],
+   "hash": "f3b64cfb351113f9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-18",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.2.2.2.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-12",
      "coverage": "partial",
@@ -3563,12 +3629,25 @@
       "blood"
      ]
     }
+   ],
+   "hash": "58f944cc48fb31b4",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-18",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
    ]
   },
   "4.2.2.3.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-15",
      "coverage": "partial",
@@ -3586,12 +3665,25 @@
       "cell"
      ]
     }
+   ],
+   "hash": "b5b557d8ddb35aba",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-19",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.2.2.3.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-15",
      "coverage": "partial",
@@ -3604,12 +3696,25 @@
       "function"
      ]
     }
+   ],
+   "hash": "7f05d55923834794",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-19",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.2.2.3.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-15",
      "coverage": "partial",
@@ -3621,6 +3726,19 @@
       "function",
       "cell"
      ]
+    }
+   ],
+   "hash": "30b788dfc2758744",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-19",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
     }
    ]
   },

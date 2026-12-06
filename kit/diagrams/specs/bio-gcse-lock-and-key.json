@@ -1,57 +1,35 @@
 {
  "id": "bio-gcse-lock-and-key",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Enzymes",
  "title": "The lock and key model",
- "caption": "The substrate fits the specific shape of the enzyme's active site, like a key in a lock. The enzyme catalyses the reaction, the products are released, and the enzyme is free to work again, unchanged.",
- "alt": "Four boxes in a row joined by arrows: substrate with a matching shape; fits the active site; reaction catalysed; products released, enzyme unchanged.",
+ "caption": "The substrate's shape fits the enzyme's active site, like a key in a lock. The enzyme catalyses the reaction, the products are released, and the enzyme is left unchanged, ready to work again. A molecule of a different shape doesn't fit, which is why each enzyme is specific.",
+ "alt": "Three enzymes drawn as purple blocks with a notch, the active site. In the first, an orange substrate of matching shape is about to fit the notch; in the second it sits in the notch; in the third two orange products move away from the empty enzyme. To the right, a grey molecule of a different shape is crossed out.",
  "description": [
-  "Substrate: complementary shape (the key).",
-  "Active site: specific shape (the lock).",
-  "Reaction: catalysed by the enzyme.",
-  "Products released: enzyme unchanged, used again."
+  "The substrate's shape matches the active site.",
+  "The substrate fits into the active site and the reaction is catalysed.",
+  "The products are released; the enzyme is unchanged.",
+  "A molecule of a different shape doesn't fit."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "n0",
-   "label": "substrate",
-   "sub": "complementary shape (the key)",
-   "tone": "a2"
-  },
-  {
-   "id": "n1",
-   "label": "active site",
-   "sub": "specific shape (the lock)",
-   "tone": "a5"
-  },
-  {
-   "id": "n2",
-   "label": "reaction",
-   "sub": "catalysed by the enzyme",
-   "tone": "a1"
-  },
-  {
-   "id": "n3",
-   "label": "products released",
-   "sub": "enzyme unchanged, used again",
-   "tone": "a4"
-  }
+ "template": "lockKey",
+ "labels": [
+  "substrate",
+  "active site",
+  "enzyme",
+  "products"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "n0",
-   "to": "n1"
+   "type": "fact",
+   "id": "substrateFits",
+   "text": "the substrate has the same shape as the active site"
   },
   {
-   "from": "n1",
-   "to": "n2"
-  },
-  {
-   "from": "n2",
-   "to": "n3"
+   "type": "fact",
+   "id": "otherDoesNotFit",
+   "text": "a differently shaped molecule does not fit"
   }
  ]
 }

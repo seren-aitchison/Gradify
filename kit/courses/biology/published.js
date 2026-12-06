@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -21,7 +21,10 @@ export const PUBLISHED = {
   "u15-13": "Organisation and the digestive system",
   "u15-14": "Enzymes",
   "u15-15": "Digestive enzymes and bile",
-  "u15-16": "Food tests"
+  "u15-16": "Food tests",
+  "u15-17": "The heart and lungs",
+  "u15-18": "Blood vessels",
+  "u15-19": "Blood"
  },
  "lessons": {
   "u15-01": {
@@ -65,11 +68,11 @@ export const PUBLISHED = {
    "topic": "biology/cell-differentiation",
    "module": "Cell biology",
    "tier": "AI-checked",
-   "hash": "ac6b24fcf0217bdf",
+   "hash": "ffd399a68eba82ea",
    "reqs": [
-    "aqa-gcse-biology:4.1.1.4.a",
     "aqa-gcse-biology:4.1.1.4.b",
-    "aqa-gcse-biology:4.1.1.4.c"
+    "aqa-gcse-biology:4.1.1.4.c",
+    "aqa-gcse-biology:4.1.1.4.a"
    ],
    "publishedOn": "2026-12-05"
   },
@@ -77,7 +80,7 @@ export const PUBLISHED = {
    "topic": "biology/microscopy",
    "module": "Cell biology",
    "tier": "AI-checked",
-   "hash": "9c35cc931a0ced1a",
+   "hash": "7738cf9f8738000c",
    "reqs": [
     "aqa-gcse-biology:4.1.1.5.a",
     "aqa-gcse-biology:4.1.1.5.b",
@@ -89,16 +92,16 @@ export const PUBLISHED = {
    "topic": "biology/culturing-microorganisms",
    "module": "Cell biology",
    "tier": "AI-checked",
-   "hash": "c4f7eb9f617d9539",
+   "hash": "a1fdeae8ac3588cb",
    "reqs": [
     "aqa-gcse-biology:4.1.1.6.a",
+    "aqa-gcse-biology:4.1.1.6.g",
+    "aqa-gcse-biology:4.1.1.6.h",
     "aqa-gcse-biology:4.1.1.6.b",
     "aqa-gcse-biology:4.1.1.6.c",
     "aqa-gcse-biology:4.1.1.6.d",
     "aqa-gcse-biology:4.1.1.6.e",
-    "aqa-gcse-biology:4.1.1.6.f",
-    "aqa-gcse-biology:4.1.1.6.g",
-    "aqa-gcse-biology:4.1.1.6.h"
+    "aqa-gcse-biology:4.1.1.6.f"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -106,7 +109,7 @@ export const PUBLISHED = {
    "topic": "biology/chromosomes",
    "module": "Cell biology",
    "tier": "AI-checked",
-   "hash": "5617fa02b8a6df51",
+   "hash": "36483fb1b7fd829a",
    "reqs": [
     "aqa-gcse-biology:4.1.2.1.a",
     "aqa-gcse-biology:4.1.2.1.b"
@@ -117,7 +120,7 @@ export const PUBLISHED = {
    "topic": "biology/mitosis-and-the-cell-cycle",
    "module": "Cell biology",
    "tier": "AI-checked",
-   "hash": "e0ebf677419be62f",
+   "hash": "0e24e53566c75a8b",
    "reqs": [
     "aqa-gcse-biology:4.1.2.2.a",
     "aqa-gcse-biology:4.1.2.2.c",
@@ -134,7 +137,7 @@ export const PUBLISHED = {
    "topic": "biology/stem-cells",
    "module": "Cell biology",
    "tier": "AI-checked",
-   "hash": "7292cd918fd9ddcd",
+   "hash": "68200d0d7f8af540",
    "reqs": [
     "aqa-gcse-biology:4.1.2.3.a",
     "aqa-gcse-biology:4.1.2.3.b",
@@ -171,7 +174,7 @@ export const PUBLISHED = {
    "topic": "biology/osmosis",
    "module": "Cell biology",
    "tier": "AI-checked",
-   "hash": "28b8646f07decdd6",
+   "hash": "30af3c1e193710fd",
    "reqs": [
     "aqa-gcse-biology:4.1.3.2.a",
     "aqa-gcse-biology:4.1.3.2.RP3",
@@ -246,6 +249,42 @@ export const PUBLISHED = {
    "hash": "09c4e8c6ac2964a5",
    "reqs": [
     "aqa-gcse-biology:4.2.2.1.RP4"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-17": {
+   "topic": "biology/the-heart-and-lungs",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "79f0f4d7af65b00f",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.2.b",
+    "aqa-gcse-biology:4.2.2.2.c",
+    "aqa-gcse-biology:4.2.2.2.a"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-18": {
+   "topic": "biology/blood-vessels",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "40016d27bba16645",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.2.d",
+    "aqa-gcse-biology:4.2.2.2.e",
+    "aqa-gcse-biology:4.2.2.2.f"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-19": {
+   "topic": "biology/blood",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "2872ae1c525c0b75",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.3.a",
+    "aqa-gcse-biology:4.2.2.3.b",
+    "aqa-gcse-biology:4.2.2.3.c"
    ],
    "publishedOn": "2026-12-06"
   }

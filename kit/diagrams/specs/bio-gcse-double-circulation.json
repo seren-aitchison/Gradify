@@ -1,0 +1,42 @@
+{
+ "id": "bio-gcse-double-circulation",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The heart and lungs",
+ "title": "The double circulation",
+ "caption": "The right side of the heart pumps deoxygenated blood to the lungs, which return it, oxygenated, to the left side. The left side pumps it round the body cells, which return it, deoxygenated, to the right side. The blood passes through the heart twice on each complete trip.",
+ "alt": "At the top a pair of lungs, in the middle the heart drawn as two halves, blue on the left and red on the right, and at the bottom a row of body cells. Blue vessels carry blood from the right side of the heart to the lungs and from the body back to the heart; red vessels carry blood from the lungs to the left side and from there to the body.",
+ "description": [
+  "Right side of the heart → lungs: blood picks up oxygen.",
+  "Lungs → left side of the heart.",
+  "Left side of the heart → body cells: oxygen is used.",
+  "Body cells → right side of the heart."
+ ],
+ "template": "circulation",
+ "labels": [
+  "lungs",
+  "right side of the heart",
+  "left side of the heart",
+  "body cells",
+  "oxygenated blood",
+  "deoxygenated blood"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "rightToLungs",
+   "text": "the right side pumps blood to the lungs"
+  },
+  {
+   "type": "fact",
+   "id": "leftToBody",
+   "text": "the left side pumps blood to the body"
+  },
+  {
+   "type": "fact",
+   "id": "twice",
+   "text": "two circuits: blood passes through the heart twice"
+  }
+ ]
+}

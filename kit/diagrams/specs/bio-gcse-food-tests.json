@@ -1,78 +1,35 @@
 {
  "id": "bio-gcse-food-tests",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Food tests",
- "title": "Required practical: the four food tests",
- "caption": "Benedict's solution, heated, turns green, yellow, orange or brick red with sugars; iodine turns blue-black with starch; Biuret turns purple with protein; ethanol then water gives a cloudy white layer with lipids.",
- "alt": "A box, food sample, with arrows to four boxes. Sugars: Benedict's, heated, brick red. Starch: iodine, blue-black. Protein: Biuret, purple. Lipids: ethanol and water, cloudy white layer.",
+ "title": "The four food tests",
+ "caption": "Each test shows the reagent before and after a positive result. Benedict's solution, heated, turns from blue to brick red with sugars; iodine turns from orange-brown to blue-black with starch; Biuret turns from blue to purple with protein; and a lipid shaken with ethanol, then water, gives a cloudy white layer.",
+ "alt": "Four pairs of test tubes. Benedict's: blue, then brick red, with heat beneath it; for sugars. Iodine: orange-brown, then blue-black; for starch. Biuret: blue, then purple; for protein. Ethanol: clear, then with a cloudy white layer; for lipids.",
  "description": [
-  "Sugars: Benedict's, heated: green to brick red.",
-  "Starch: iodine: blue-black.",
-  "Protein: Biuret: purple.",
-  "Lipids: ethanol, water: cloudy layer."
+  "Benedict's (heated): blue → brick red for sugars.",
+  "Iodine: orange-brown → blue-black for starch.",
+  "Biuret: blue → purple for protein.",
+  "Ethanol, then water: a cloudy white layer for lipids."
  ],
- "layout": "grid",
- "rowHeight": 110,
- "nodes": [
-  {
-   "id": "top",
-   "label": "food sample",
-   "sub": "test a separate portion for each",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "n0",
-   "label": "sugars",
-   "sub": "Benedict's, heated: green to brick red",
-   "tone": "a2",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "n1",
-   "label": "starch",
-   "sub": "iodine: blue-black",
-   "tone": "a5",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "n2",
-   "label": "protein",
-   "sub": "Biuret: purple",
-   "tone": "a1",
-   "col": 2,
-   "row": 1
-  },
-  {
-   "id": "n3",
-   "label": "lipids",
-   "sub": "ethanol, water: cloudy layer",
-   "tone": "a3",
-   "col": 3,
-   "row": 1
-  }
+ "template": "foodTests",
+ "labels": [
+  "Benedict's",
+  "iodine",
+  "Biuret",
+  "ethanol"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "top",
-   "to": "n0"
+   "type": "fact",
+   "id": "fourTests",
+   "text": "four tests, and only Benedict's is heated"
   },
   {
-   "from": "top",
-   "to": "n1"
-  },
-  {
-   "from": "top",
-   "to": "n2"
-  },
-  {
-   "from": "top",
-   "to": "n3"
+   "type": "fact",
+   "id": "coloursChange",
+   "text": "each coloured reagent changes colour in a positive result"
   }
  ]
 }

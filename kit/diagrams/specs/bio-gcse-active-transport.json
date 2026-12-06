@@ -1,46 +1,30 @@
 {
  "id": "bio-gcse-active-transport",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Active transport",
- "title": "Active transport against the gradient",
- "caption": "Active transport moves a substance from where it is less concentrated to where it is more concentrated, against its concentration gradient. Carrier proteins in the membrane do it, using energy released by respiration.",
- "alt": "Three boxes joined by arrows: a low concentration outside the cell; a carrier protein in the membrane, using energy from respiration; a higher concentration inside the cell.",
+ "title": "Active transport in a root hair cell",
+ "caption": "Mineral ions are more concentrated inside the root hair cell than in the soil water, so to take more in the cell must move them against the concentration gradient. A carrier protein in the cell membrane carries them across, using energy from respiration.",
+ "alt": "A cell membrane across the middle. Above it, the soil water, with three mineral ions; below it, the root hair cell, with twelve. A purple carrier protein in the membrane carries an ion downwards, into the cell, with a lightning symbol for energy from respiration beside it.",
  "description": [
-  "Outside the cell the substance is at a low concentration.",
-  "A carrier protein in the membrane moves it across, using energy from respiration.",
-  "Inside the cell it is at a higher concentration: it has moved against its gradient."
+  "Soil water: low concentration of mineral ions.",
+  "Inside the cell: high concentration.",
+  "A carrier protein moves ions in, against the gradient.",
+  "It needs energy from respiration."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "n0",
-   "label": "low concentration",
-   "sub": "e.g. mineral ions in soil water",
-   "tone": "a2"
-  },
-  {
-   "id": "n1",
-   "label": "carrier protein",
-   "sub": "moves it against the gradient, using energy from respiration",
-   "tone": "a5"
-  },
-  {
-   "id": "n2",
-   "label": "higher concentration",
-   "sub": "inside the cell",
-   "tone": "a1"
-  }
+ "template": "activeTransport",
+ "labels": [
+  "mineral ions",
+  "cell membrane",
+  "carrier protein",
+  "energy from respiration"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "n0",
-   "to": "n1"
-  },
-  {
-   "from": "n1",
-   "to": "n2"
+   "type": "fact",
+   "id": "againstGradient",
+   "text": "the ions move from low to high concentration"
   }
  ]
 }

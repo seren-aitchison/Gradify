@@ -2218,6 +2218,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Planetary boundaries: A framework of nine Earth-system processes with limits beyond which the risk of large, damaging change increases (https://getgradify.com/terms/planetary-boundaries/)
 - Plaque: A sticky layer of bacteria that forms on teeth (https://getgradify.com/terms/plaque/)
 - Plasma frequency: ωp, below which waves can't propagate in a plasma since ω2 = ωp2 + c2k2. (https://getgradify.com/terms/plasma-frequency/)
+- Plasma: The liquid part of blood (https://getgradify.com/terms/plasma/)
 - Plasmid: A small, usually circular DNA molecule separate from the main chromosome (https://getgradify.com/terms/plasmid/)
 - Pluralistic ignorance: Wrongly believing most others accept a norm one privately rejects (https://getgradify.com/terms/pluralistic-ignorance/)
 - Polarisation: Distortion of an ion's electron cloud (https://getgradify.com/terms/polarisation/)

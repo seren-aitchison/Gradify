@@ -1,68 +1,41 @@
 {
  "id": "bio-gcse-aseptic-technique",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Culturing microorganisms",
- "title": "Preparing an uncontaminated culture",
- "caption": "Each step of aseptic technique stops unwanted microorganisms getting into the culture, or the culture getting out. The dishes and agar are sterilised first; the loop is flamed; the lid is opened as little as possible; then the dish is taped, labelled and incubated upside down at 25 °C.",
- "alt": "Five boxes in a row joined by arrows: sterilise the dish and agar; flame the loop until red hot, then let it cool; lift the lid a little and spread the bacteria; tape the lid at a few points and label it; incubate upside down at 25 °C.",
+ "title": "Aseptic technique",
+ "caption": "The inoculating loop is sterilised in a Bunsen burner flame and cooled before use. The lid of the agar plate is lifted only a little, then taped at a few points, not sealed all round, and the plate is stored upside down at 25 °C. Each colony grows from a single bacterium.",
+ "alt": "Left: a Bunsen burner with a blue flame and an inoculating loop being heated. Middle: a round agar plate seen from above, with colonies of bacteria and four short pieces of tape round the edge of its lid. Right: the plate drawn side-on, upside down, labelled stored upside down at 25 °C.",
  "description": [
-  "Sterilise the Petri dish and agar before use, to kill any microorganisms already on them.",
-  "Heat the inoculating loop in a flame until it glows red hot, then let it cool, so it doesn't kill the bacteria you transfer.",
-  "Lift the lid only a little, near a flame, while you spread the bacteria, so microbes from the air can't get in.",
-  "Secure the lid with a few pieces of tape, not all the way round, and label the base.",
-  "Incubate the dish upside down at 25 °C."
+  "Sterilise the inoculating loop in the flame; let it cool.",
+  "Lift the lid only a little.",
+  "Tape the lid at a few points, not all round.",
+  "Store upside down at 25 °C."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "a",
-   "label": "sterilise dish and agar",
-   "sub": "kills microbes already there",
-   "tone": "a2"
-  },
-  {
-   "id": "b",
-   "label": "flame the loop",
-   "sub": "red hot, then cool",
-   "tone": "a5"
-  },
-  {
-   "id": "c",
-   "label": "lift lid a little",
-   "sub": "spread the bacteria",
-   "tone": "a1"
-  },
-  {
-   "id": "d",
-   "label": "tape and label",
-   "sub": "a few strips, not sealed",
-   "tone": "a4"
-  },
-  {
-   "id": "e",
-   "label": "incubate at 25\u00a0°C",
-   "sub": "upside down",
-   "tone": "a3"
-  }
+ "template": "agarPlate",
+ "labels": [
+  "Bunsen burner",
+  "inoculating loop",
+  "lid",
+  "colonies",
+  "agar plate"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "a",
-   "to": "b"
+   "type": "fact",
+   "id": "tapedNotSealed",
+   "text": "the lid is taped at a few points, not all round"
   },
   {
-   "from": "b",
-   "to": "c"
+   "type": "fact",
+   "id": "storedUpsideDown",
+   "text": "the plate is stored upside down"
   },
   {
-   "from": "c",
-   "to": "d"
-  },
-  {
-   "from": "d",
-   "to": "e"
+   "type": "fact",
+   "id": "schoolTemp",
+   "text": "school cultures are incubated at 25 °C"
   }
  ]
 }

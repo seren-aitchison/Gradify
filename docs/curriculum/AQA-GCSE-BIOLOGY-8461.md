@@ -35,14 +35,14 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-394 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **81 strong** (a lesson that very likely teaches it), **222 moderate** (a related lesson, which may teach all or part of it) and **91 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+385 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **77 strong** (a lesson that very likely teaches it), **217 moderate** (a related lesson, which may teach all or part of it) and **91 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
 | Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|
 | 4.1 Cell biology | 63 | 61 | 0 | 1 | 1 |
-| 4.2 Organisation | 65 | 20 | 12 | 25 | 8 |
+| 4.2 Organisation | 65 | 29 | 8 | 20 | 8 |
 | 4.3 Infection and response | 48 | 0 | 9 | 24 | 15 |
 | 4.4 Bioenergetics | 27 | 0 | 4 | 15 | 8 |
 | 4.5 Homeostasis and response | 81 | 0 | 17 | 42 | 22 |
@@ -147,7 +147,7 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (87)
+### Lessons proposed for several statements (84)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
@@ -167,7 +167,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u04-23 Monohybrid crosses | 7 | 3 | 4.6.1.6.a, 4.6.1.6.c, 4.6.1.6.g, 4.6.1.6.h, 4.6.1.6.i, 4.6.1.6.j, 4.6.1.8.d |
 | u06-23 Evolution of resistance | 7 | 2 | 4.6.3.4.a, 4.6.3.4.b, 4.6.3.4.c, 4.6.3.7.a, 4.6.3.7.b, 4.6.3.7.c, 4.6.3.7.e |
 | u07-11 Cardiovascular system | 7 | 0 | 4.2.2.4.a, 4.2.2.6.b, 4.2.2.6.c, 4.2.2.6.d, 4.2.2.6.f, 4.2.2.6.h, 4.3.1.6.b |
-| u07-12 Heart anatomy | 7 | 0 | 4.2.2.2.a, 4.2.2.2.b, 4.2.2.2.c, 4.2.2.2.e, 4.2.2.2.f, 4.2.2.4.c, 4.4.2.2.b |
 | u07-23 Liver and pancreas | 7 | 0 | 4.5.3.2.a, 4.5.3.2.b, 4.5.3.2.d, 4.5.3.2.e, 4.5.3.2.f, 4.5.3.2.g, 4.5.3.2.h |
 | u07-25 Kidney function | 7 | 3 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.i, 4.5.3.3.k, 4.5.3.3.l |
 | u08-06 Plant vascular tissue | 7 | 2 | 4.2.3.1.a, 4.2.3.1.b, 4.2.3.2.a, 4.2.3.2.e, 4.2.3.2.g, 4.2.3.2.h, 4.2.3.2.j |
@@ -185,7 +184,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u04-07 Genomes | 4 | 2 | 4.6.1.4.a, 4.6.1.4.d, 4.6.1.4.e, 4.6.1.5.m |
 | u04-22 Genotype and phenotype | 4 | 1 | 4.6.1.6.c, 4.6.2.1.a, 4.6.2.1.b, 4.6.2.1.c |
 | u04-27 Sex-linked inheritance | 4 | 2 | 4.6.1.8.a, 4.6.1.8.b, 4.6.1.8.c, 4.6.1.8.d |
-| u07-14 Blood vessels | 4 | 2 | 4.2.2.2.a, 4.2.2.2.d, 4.2.2.2.e, 4.2.2.2.f |
 | u11-12 Carbon cycle | 4 | 2 | 4.7.2.2.a, 4.7.2.2.c, 4.7.3.3.c, 4.7.3.5.b |
 | u11-26 Climate change and ecosystems | 4 | 2 | 4.6.3.6.a, 4.6.3.6.b, 4.7.2.4.a, 4.7.2.4.b |
 | u11-30 Sustainable ecosystems | 4 | 0 | 4.7.5.1.a, 4.7.5.1.b, 4.7.5.1.d, 4.7.5.3.b |
@@ -194,7 +192,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u04-20 Mendelian genetics | 3 | 0 | 4.6.3.3.a, 4.6.3.3.b, 4.6.3.3.d |
 | u04-21 Dominant and recessive inheritance | 3 | 1 | 4.6.1.6.a, 4.6.1.6.d, 4.6.1.7.a |
 | u06-04 Adaptation | 3 | 0 | 4.6.2.2.c, 4.7.1.4.a, 4.7.1.4.b |
-| u07-15 Blood composition | 3 | 2 | 4.2.2.3.a, 4.2.2.3.b, 4.2.2.3.c |
 | u08-05 Leaves | 3 | 2 | 4.2.3.1.c, 4.2.3.2.f, 4.2.3.2.i |
 | u08-09 Water transport | 3 | 1 | 4.2.3.2.e, 4.2.3.2.g, 4.2.3.2.h |
 | u08-10 Transpiration | 3 | 1 | 4.2.3.2.b, 4.2.3.2.c, 4.2.3.2.f |
@@ -226,8 +223,8 @@ A lesson proposed for many statements is either central to the specification or 
 | u06-12 Speciation | 2 | 0 | 4.6.2.2.d, 4.6.3.2.e |
 | u06-19 Fossil evidence | 2 | 0 | 4.6.3.5.a, 4.6.3.5.d |
 | u07-02 Homeostasis | 2 | 1 | 4.5.3.7.d, 4.7.3.6.a |
+| u07-12 Heart anatomy | 2 | 0 | 4.2.2.4.c, 4.4.2.2.b |
 | u08-03 Roots and root systems | 2 | 2 | 4.2.3.2.a, 4.2.3.2.g |
-| u08-07 Xylem | 2 | 1 | 4.2.2.2.e, 4.2.3.2.h |
 | u08-08 Phloem | 2 | 0 | 4.2.3.2.f, 4.2.3.2.j |
 | u08-19 Plant hormones | 2 | 2 | 4.5.4.2.a, 4.5.4.2.b |
 | u08-21 Gibberellins | 2 | 1 | 4.5.4.1.b, 4.5.4.2.e |
@@ -241,7 +238,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 
-249 of 407 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+251 of 410 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -330,15 +327,15 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.2.2.1.n | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | none | u15-15 |
 | 4.2.2.1.RP4 | The human digestive system | practical | 24 | Provisionally mapped — awaiting verification | none | u15-16 |
 | 4.2.2.1.RP5 | The human digestive system | practical | 24 | Provisionally mapped — awaiting verification | none | u15-14 |
-| 4.2.2.2.a | The heart and blood vessels | skill | 25 | Awaiting verification | moderate | u07-12, u07-14 |
-| 4.2.2.2.b | The heart and blood vessels | content | 25 | Awaiting verification | moderate | u07-12 |
-| 4.2.2.2.c | The heart and blood vessels | content | 25 | Awaiting verification | moderate | u07-12 |
-| 4.2.2.2.d | The heart and blood vessels | content | 25 | Awaiting verification | strong | u07-14 |
-| 4.2.2.2.e | The heart and blood vessels | skill | 25 | Awaiting verification | strong | u07-14, u07-12, u08-07 |
-| 4.2.2.2.f | The heart and blood vessels | skill | 25 | Awaiting verification | moderate | u07-12, u07-14 |
-| 4.2.2.3.a | Blood | content | 25 | Awaiting verification | strong | u07-15 |
-| 4.2.2.3.b | Blood | skill | 25 | Awaiting verification | strong | u07-15 |
-| 4.2.2.3.c | Blood | skill | 25 | Awaiting verification | moderate | u07-15 |
+| 4.2.2.2.a | The heart and blood vessels | skill | 25 | Provisionally mapped — awaiting verification | moderate | u15-17 |
+| 4.2.2.2.b | The heart and blood vessels | content | 25 | Provisionally mapped — awaiting verification | moderate | u15-17 |
+| 4.2.2.2.c | The heart and blood vessels | content | 25 | Provisionally mapped — awaiting verification | moderate | u15-17 |
+| 4.2.2.2.d | The heart and blood vessels | content | 25 | Provisionally mapped — awaiting verification | strong | u15-18 |
+| 4.2.2.2.e | The heart and blood vessels | skill | 25 | Provisionally mapped — awaiting verification | strong | u15-18 |
+| 4.2.2.2.f | The heart and blood vessels | skill | 25 | Provisionally mapped — awaiting verification | moderate | u15-18 |
+| 4.2.2.3.a | Blood | content | 25 | Provisionally mapped — awaiting verification | strong | u15-19 |
+| 4.2.2.3.b | Blood | skill | 25 | Provisionally mapped — awaiting verification | strong | u15-19 |
+| 4.2.2.3.c | Blood | skill | 25 | Provisionally mapped — awaiting verification | moderate | u15-19 |
 | 4.2.2.4.a | Coronary heart disease: a non-communicable disease | skill | 26 | Awaiting verification | moderate | u07-11 |
 | 4.2.2.4.b | Coronary heart disease: a non-communicable disease | content | 26 | Awaiting verification | likely gap | none (nearest u07-11) |
 | 4.2.2.4.c | Coronary heart disease: a non-communicable disease | content | 26 | Awaiting verification | moderate | u07-12 |

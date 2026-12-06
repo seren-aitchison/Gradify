@@ -1,93 +1,47 @@
 {
  "id": "bio-gcse-stem-cells",
- "renderer": "lineage",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Stem cells",
- "title": "Where specialised cells come from",
- "caption": "A stem cell from an early human embryo can become most kinds of human cell, such as nerve and muscle cells. A stem cell in adult bone marrow can form many types of cell, including the blood cells, but far fewer kinds than an embryonic stem cell.",
- "alt": "Two family trees. An embryonic stem cell has arrows to a nerve cell and a muscle cell, with a note that it can become most kinds of human cell. An adult bone marrow stem cell has arrows to a red blood cell and a white blood cell, with a note that it forms many cell types, including blood cells.",
+ "title": "Stem cells become specialised cells",
+ "caption": "Stem cells from an embryo are undifferentiated: they divide, and their daughter cells can differentiate into most kinds of human cell, such as nerve cells, muscle cells and blood cells.",
+ "alt": "On the left a ball of embryo cells; an arrow leads to a round undifferentiated stem cell; from it arrows lead to a nerve cell, a muscle cell, a red blood cell and a white blood cell.",
  "description": [
-  "An embryonic stem cell can differentiate into most types of human cell, for example a nerve cell or a muscle cell.",
-  "An adult bone marrow stem cell can form many types of cell, including blood cells such as red and white blood cells.",
-  "The arrows show differentiation: once a cell has specialised, it doesn't go back."
+  "Embryo: a source of stem cells.",
+  "Stem cell: undifferentiated.",
+  "It can differentiate into nerve, muscle and blood cells."
  ],
- "layout": "grid",
- "rowHeight": 120,
- "nodes": [
+ "template": "differentiate",
+ "labels": [
+  "embryo",
+  "stem cell",
+  "nerve cell",
+  "muscle cell",
+  "red blood cell",
+  "white blood cell"
+ ],
+ "claims": [
   {
-   "id": "es",
-   "label": "embryonic stem cell",
-   "sub": "can become most kinds of human cell",
-   "cell": "embryonic stem cell",
-   "potency": "pluripotent",
-   "tone": "a2",
-   "col": 0.5,
-   "row": 0
+   "type": "fact",
+   "id": "fromUnspecialised",
+   "text": "embryo cells and stem cells are unspecialised"
   },
   {
-   "id": "bm",
-   "label": "adult bone marrow stem cell",
-   "sub": "forms many types, including blood cells",
-   "cell": "haematopoietic stem cell",
-   "potency": "multipotent",
-   "tone": "a5",
-   "col": 2.5,
-   "row": 0
-  },
-  {
-   "id": "n",
-   "label": "nerve cell",
-   "cell": "nerve cell",
-   "potency": "specialised",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "m",
-   "label": "muscle cell",
-   "cell": "muscle cell",
-   "potency": "specialised",
-   "tone": "a1",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "r",
-   "label": "red blood cell",
-   "cell": "red blood cell",
-   "potency": "specialised",
-   "tone": "a3",
-   "col": 2,
-   "row": 1
-  },
-  {
-   "id": "w",
-   "label": "white blood cell",
-   "cell": "white blood cell",
-   "potency": "specialised",
-   "tone": "a3",
-   "col": 3,
-   "row": 1
+   "type": "fact",
+   "id": "toSpecialised",
+   "text": "they become specialised cells"
   }
  ],
- "edges": [
-  {
-   "from": "es",
-   "to": "n"
-  },
-  {
-   "from": "es",
-   "to": "m"
-  },
-  {
-   "from": "bm",
-   "to": "r"
-  },
-  {
-   "from": "bm",
-   "to": "w"
-  }
- ]
+ "params": {
+  "from": "embryo",
+  "via": "stem cell",
+  "to": [
+   "nerve cell",
+   "muscle cell",
+   "red blood cell",
+   "white blood cell"
+  ],
+  "toNote": "differentiate"
+ }
 }

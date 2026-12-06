@@ -1,65 +1,45 @@
 {
  "id": "bio-gcse-enzyme-sites",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Digestive enzymes and bile",
- "title": "Where digestive enzymes are made",
- "caption": "Amylase is made in the salivary glands and the pancreas; proteases in the stomach, the pancreas and the small intestine; lipases mainly in the pancreas. Digestion is finished in the small intestine.",
- "alt": "A box, enzymes are made in, with arrows to three boxes. Amylase: salivary glands and pancreas. Protease: stomach, pancreas and small intestine. Lipase: mainly the pancreas.",
+ "title": "Where the digestive enzymes are made",
+ "caption": "Amylase is made in the salivary glands and the pancreas; proteases in the stomach, the pancreas and the small intestine; lipase in the pancreas. All of them finish their work in the small intestine.",
+ "alt": "The outline of the digestive system with four organs picked out in strong colour and the rest faded: the salivary glands, labelled amylase; the stomach, labelled protease; the pancreas, labelled amylase, protease and lipase; and the small intestine, labelled protease.",
  "description": [
-  "Amylase: salivary glands, pancreas.",
-  "Protease: stomach, pancreas, small intestine.",
-  "Lipase: mainly the pancreas."
+  "Salivary glands: amylase.",
+  "Stomach: protease.",
+  "Pancreas: amylase, protease and lipase.",
+  "Small intestine: protease."
  ],
- "layout": "grid",
- "rowHeight": 110,
- "nodes": [
+ "template": "gut",
+ "labels": [
+  "salivary glands",
+  "stomach",
+  "pancreas",
+  "small intestine"
+ ],
+ "claims": [
   {
-   "id": "top",
-   "label": "where they are made",
-   "sub": "released into the gut",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "n0",
-   "label": "amylase",
-   "sub": "salivary glands, pancreas",
-   "tone": "a2",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "n1",
-   "label": "protease",
-   "sub": "stomach, pancreas, small intestine",
-   "tone": "a5",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "n2",
-   "label": "lipase",
-   "sub": "mainly the pancreas",
-   "tone": "a1",
-   "col": 2,
-   "row": 1
+   "type": "fact",
+   "id": "pathOrder",
+   "text": "food passes through the stomach before the small intestine"
   }
  ],
- "edges": [
-  {
-   "from": "top",
-   "to": "n0"
-  },
-  {
-   "from": "top",
-   "to": "n1"
-  },
-  {
-   "from": "top",
-   "to": "n2"
-  }
- ]
+ "params": {
+  "highlight": [
+   "salivary glands",
+   "stomach",
+   "pancreas",
+   "small intestine"
+  ]
+ },
+ "notes": {
+  "salivary glands": "amylase",
+  "stomach": "protease",
+  "pancreas": "amylase, protease, lipase",
+  "small intestine": "protease"
+ },
+ "labelSide": "R"
 }
