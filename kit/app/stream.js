@@ -17,19 +17,21 @@ export async function renderStream(C) {
   let scope = read(SCOPE, "following"), rows = [], more = false;
   const blocked = new Set(read(BLOCKED, []));
   C.body.innerHTML = `<div class="st">
-    <div class="st-top"><nav class="st-scope" aria-label="Whose dots">
-      <button type="button" data-scope="following">${icon("people")}Following</button><button type="button" data-scope="community">${icon("globe")}Community</button>
-      ${CLUBS.map(([k, n, ic]) => `<button type="button" data-scope="club:${k}">${icon(ic)}${esc(n)}</button>`).join("")}</nav>
-      <a class="st-post" href="/journey.html#dots">${icon("sparkles")}<span>Post from your dots</span></a></div>
+    <div class="st-top"><nav class="seg-chips st-scope" aria-label="Whose dots">
+      <button type="button" class="chip" data-scope="following">${icon("people")}Following</button><button type="button" class="chip" data-scope="community">${icon("globe")}Community</button>
+      ${CLUBS.map(([k, n, ic]) => `<button type="button" class="chip" data-scope="club:${k}">${icon(ic)}${esc(n)}</button>`).join("")}</nav>
+      <a class="btn btn-light lg btn-sm" href="/journey.html#dots">${icon("sparkles")}<span>Post a dot</span></a></div>
     <div class="st-club"></div>
     <div class="st-list" aria-live="polite"><p class="sub">Loading…</p></div>
     <button type="button" class="btn btn-ghost lg btn-sm st-moreb" hidden><span>Show older</span></button>
     <p class="sub st-rules">${icon("lock")}Only habits you share show here, and only to who you chose. Rate my day, Did I cry today? and Period never leave your device.</p></div>`;
   const list = C.body.querySelector(".st-list"), moreB = C.body.querySelector(".st-moreb"), club = C.body.querySelector(".st-club");
 
+  // the first dot: how the stream fills, in three steps, while it's quiet
+  const firstDot = `<ol><li>Open a habit on your <a href="/journey.html#dots">dots board</a>: study, reading, a workout.</li><li>Set <b>Who sees it</b> to Friends or Community.</li><li>Check in, then tap <b>Post</b>.</li></ol>`;
   const empty = () => scope === "following"
-    ? `<div class="st-empty">${icon("people")}<b>Nothing from friends yet</b><p class="sub">Follow friends by their friend code on <a href="#/community/friends">Friends</a>, or look at <button type="button" class="linkish" data-scope="community">the whole community</button>.</p></div>`
-    : `<div class="st-empty">${icon("sparkles")}<b>Quiet here so far</b><p class="sub">Be the first: share a habit on your <a href="/journey.html#dots">dots board</a> and post today's check-in.</p></div>`;
+    ? `<div class="st-empty">${icon("people")}<b>Nothing from friends yet</b><p>Follow friends with their friend code on <a href="#/community/friends">Friends</a>, or see <button type="button" class="linkish" data-scope="community">the whole community</button>. Or share your first dot:</p>${firstDot}<a class="btn btn-light lg btn-sm" href="/journey.html#dots"><span>Share your first dot</span></a></div>`
+    : `<div class="st-empty">${icon("sparkles")}<b>Be the first dot here</b><p>Every habit starts as just you. Share one and it shows up here:</p>${firstDot}<a class="btn btn-light lg btn-sm" href="/journey.html#dots"><span>Share your first dot</span></a></div>`;
   const draw = () => {
     const shown = rows.filter((p) => !blocked.has(p.user_id));
     list.innerHTML = shown.length ? shown.map((p) => cardHtml(p)).join("") : empty();

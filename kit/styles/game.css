@@ -719,3 +719,7 @@ body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 .dt-postf .dt-btn { justify-content: center; background: var(--dt-accent); color: var(--dt-card); } .dt-postf .dt-btn svg { width: 16px; height: 16px; }
 .dt-perr { margin: 0; color: #e5487a; font-size: 13px; } .dt-perr:empty { display: none; }
 .dt-pnote { display: flex; gap: 6px; align-items: center; color: var(--dt-mute); font-size: 12px; } .dt-pnote svg { width: 13px; height: 13px; flex: none; }
+/* the post sheet's preview: a stream card in the board's own surface colours */
+.dt-postf .st-card { --g-tile: var(--dt-card); --g-ink: var(--dt-ink); --g-sub: var(--dt-mute); --g-edge: var(--dt-line); --g-shadow: none; --line-strong: var(--dt-line);
+  --inset: color-mix(in srgb, var(--dt-ink) 5%, transparent); --off: color-mix(in srgb, var(--dt-ink) 14%, transparent); }
+.dt-sheet:not([data-dark="1"]) .dt-postf { color-scheme: light; }
