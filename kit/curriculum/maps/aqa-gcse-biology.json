@@ -662,9 +662,9 @@
    ]
   },
   "4.1.1.6.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-04",
      "coverage": "partial",
@@ -678,12 +678,25 @@
       "bacteria"
      ]
     }
+   ],
+   "hash": "97e6b25470d80a0e",
+   "by": "content-engine",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-06",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.1.1.6.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-25",
      "coverage": "partial",
@@ -698,13 +711,25 @@
       "bacteria"
      ]
     }
+   ],
+   "hash": "464dddc1051254f5",
+   "by": "content-engine",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-06",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
    ]
   },
   "4.1.1.6.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u09-21",
@@ -728,16 +753,25 @@
      ]
     }
    ],
-   "notInGradify": [
-    "uncontaminated",
-    "cultur",
-    "investigating"
+   "hash": "d6a29564434ce6a5",
+   "by": "content-engine",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-06",
+     "coverage": "full",
+     "objectives": [
+      2,
+      3
+     ],
+     "published": true
+    }
    ]
   },
   "4.1.1.6.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-25",
      "coverage": "partial",
@@ -750,13 +784,25 @@
       "culture"
      ]
     }
+   ],
+   "hash": "e6cd633a750c56cf",
+   "by": "content-engine",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-06",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
    ]
   },
   "4.1.1.6.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u09-25",
@@ -781,21 +827,24 @@
      ]
     }
    ],
-   "notInGradify": [
-    "petri",
-    "dish",
-    "sterilised",
-    "inoculating",
-    "passing",
-    "flame",
-    "lid",
-    "secured"
+   "hash": "69fbbecc58f02031",
+   "by": "content-engine",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-06",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
    ]
   },
   "4.1.1.6.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-25",
      "coverage": "partial",
@@ -806,12 +855,25 @@
       "colony"
      ]
     }
+   ],
+   "hash": "07a17c266f47568e",
+   "by": "content-engine",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-06",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
+    }
    ]
   },
   "4.1.1.6.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-25",
      "coverage": "partial",
@@ -833,12 +895,25 @@
       "bacteria"
      ]
     }
+   ],
+   "hash": "0e5b2d37295dbebd",
+   "by": "content-engine",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-06",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.1.1.6.h": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-16",
      "coverage": "partial",
@@ -849,6 +924,19 @@
       "answer",
       "standard"
      ]
+    }
+   ],
+   "hash": "3ea5cd4686b3230b",
+   "by": "content-engine",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-06",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
     }
    ]
   },

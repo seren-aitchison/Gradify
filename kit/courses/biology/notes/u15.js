@@ -470,4 +470,108 @@ SUM: magnification = image size ÷ real size, with both sizes in the same unit a
 SUM: Rearrange the formula to find real size or image size, and give very small sizes in standard form.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.5 "Microscopy" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells": Hooke (1665) and van Leeuwenhoek (1670s); lenses and staining; light microscopes about ×400 (×1000 with oil), resolution about 200 nm; electron microscopes about ×100 000, resolution 50 pm; specimens killed, vacuum, no living cells; bulkier and more expensive | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
+
+## Culturing microorganisms
+TIER: AI-checked
+S: Bacteria multiply astonishingly fast: in good conditions, one cell can become millions overnight. To study them, for example to test how well an antibiotic or a disinfectant works, scientists grow pure cultures, with no other microorganisms mixed in. This lesson covers how bacteria multiply, how to grow them safely without contamination and why each step matters, and the calculations that go with them.
+LV: GCSE · Foundation and Higher (biology only)
+O: Describe how bacteria multiply, and calculate how many bacteria there will be after a given time
+O: Describe how to grow bacteria, and how aseptic technique keeps a culture free of contamination, explaining why each step is done
+O: Calculate the area of a colony or of a clear zone around it, and use it to compare antibiotics or disinfectants
+REQ: aqa-gcse-biology:4.1.1.6.a @1
+REQ: aqa-gcse-biology:4.1.1.6.g @1
+REQ: aqa-gcse-biology:4.1.1.6.h @1
+REQ: aqa-gcse-biology:4.1.1.6.b @2
+REQ: aqa-gcse-biology:4.1.1.6.c @2,3
+REQ: aqa-gcse-biology:4.1.1.6.d @2
+REQ: aqa-gcse-biology:4.1.1.6.e @2
+REQ: aqa-gcse-biology:4.1.1.6.f @3
+PRE: Eukaryotes and prokaryotes
+H: How bacteria multiply @1
+HOOK: A single bacterium lands on some food left out in a warm kitchen. If it splits in two every 20 minutes, how many bacteria will there be after 8 hours: about a hundred, a thousand, or more than a million?
+P: Bacteria reproduce by **binary fission**: a simple kind of cell division in which one bacterial cell copies its DNA and then splits into two identical cells. Each of those can split again, so the number of bacteria **doubles** each time they divide.
+P: How fast they divide depends on their conditions. With plenty of **nutrients** and a **suitable temperature**, some bacteria can divide as often as about once every **20 minutes**. In poor conditions, with little food or the wrong temperature, they divide much more slowly.
+P: To find how many bacteria there will be after a certain time, first work out how many times they divide, then double the starting number that many times:
+E: number of divisions = time ÷ mean division time
+E: bacteria at the end = bacteria at the start × 2^{number of divisions}
+X: A single bacterium divides once every 20 minutes. How many bacteria will there be after 2 hours?
+> Number of divisions: 2 hours = 120 minutes, and 120 ÷ 20 = 6.
+> Bacteria at the end = 1 × 2^{6} = 1 × 64.
+> There will be 64 bacteria.
+X: A single bacterium divides every 20 minutes. How many bacteria will there be after 8 hours? Give your answer in standard form.
+> Number of divisions: 8 hours = 480 minutes, and 480 ÷ 20 = 24.
+> Bacteria at the end = 1 × 2^{24} = 16 777 216.
+> In standard form, to 2 significant figures: 1.7 × 10^{7} bacteria. That is the answer to the hook: far more than a million.
+!: "The number of bacteria goes up by the same amount each time." It doubles each time, so it rises faster and faster: 1, 2, 4, 8, 16, 32 … After 24 divisions, one cell has become over 16 million.
+!: "The number of divisions is the time in hours." Put the time and the division time in the same unit first: 2 hours is 120 minutes, which at 20 minutes each is 6 divisions, not 2.
+NUM2@1: A population of 500 bacteria divides every 25 minutes. How many bacteria will there be after 100 minutes? | 8000 | 0 | bacteria | Number of divisions = 100 ÷ 25 = 4. Bacteria at the end = 500 × 2^{4} = 500 × 16 = 8000.
+M1@1: How do bacteria reproduce? | By binary fission: one cell splits into two identical cells | By joining with another bacterium to make a new cell | By making spores that each grow into a single new cell | By growing until the cell is large, then dying and releasing DNA | Bacteria multiply by binary fission, a simple cell division in which one cell splits into two identical cells. They don't need a partner, so each division doubles the number.
+K: Bacteria multiply by **binary fission**, doubling in number each division, as often as every 20 minutes with enough nutrients and warmth. End number = start number × 2^{number of divisions}.
+H: Growing bacteria safely @2
+P: Bacteria can be grown in two ways:
+- In a **nutrient broth**: a liquid that contains everything the bacteria need to grow. The broth goes cloudy as they multiply.
+- On an **agar gel plate**: a Petri dish holding a layer of agar jelly that contains nutrients. Bacteria spread on its surface multiply into **colonies**: spots you can see, each made of millions of bacteria.
+P: For an investigation, such as testing how well a disinfectant or an antibiotic kills bacteria, the culture must be **uncontaminated**: it must contain only the bacteria being studied. Other microorganisms would grow too and spoil the results, and some might be harmful. Preventing contamination is called **aseptic technique**:
+D: bio-gcse-aseptic-technique
+- **Sterilise the Petri dishes and culture media before use**, for example by heating them in an autoclave. This kills any microorganisms already on them, so only the bacteria you add will grow.
+- **Sterilise the inoculating loop** (the wire loop used to transfer the bacteria) by passing it through a flame until it glows red hot. This kills microorganisms on it. Let it cool before use, so it doesn't kill the bacteria you are transferring.
+- **Lift the lid of the dish only a little** while spreading the bacteria, and work near a flame, so that microorganisms from the air can't fall in.
+- **Secure the lid with a few strips of adhesive tape**, not all the way round. The tape stops the lid coming off, so nothing gets in or out. Leaving gaps lets oxygen in, which stops harmful bacteria that grow without oxygen from growing.
+- **Store the dish upside down**, so that drops of condensation don't fall from the lid onto the agar and spread the bacteria around.
+- **Incubate at 25 °C** in a school laboratory. Bacteria that cause disease in humans grow best at about 37 °C, our body temperature, so a lower temperature makes it much less likely that harmful ones will grow.
+!: "Cultures should be kept at 37 °C because bacteria grow fastest at body temperature." That is exactly why schools don't use it: 37 °C suits the bacteria that cause human disease. 25 °C lets harmless bacteria grow while making dangerous ones much less likely.
+!: "The lid should be taped all the way round to seal it." A sealed dish would have no oxygen inside, which favours bacteria that grow without oxygen, some of which are harmful. A few strips of tape hold the lid on but let air in.
+MS1@2: Which steps help prevent a culture becoming contaminated? | Sterilise the Petri dish and agar before use ; Pass the inoculating loop through a flame until red hot ; Lift the lid of the Petri dish only a little | Incubate the dish at 37 °C ; Seal the lid with tape all the way round ; Open the lid fully so the bacteria can be spread evenly | Sterilising the dish, the agar and the loop kills microbes already present, and lifting the lid only a little keeps out microbes in the air. Incubating at 37 °C risks growing human pathogens; sealing the lid fully keeps oxygen out; opening the lid fully lets microbes in.
+M2@2: Why are Petri dishes stored upside down while the bacteria grow? | So condensation doesn't drip onto the agar | So the agar doesn't slide off the dish | So more light reaches the bacteria | So the bacteria can't get enough oxygen | Water condenses on the lid; if the dish were the right way up, drops could fall onto the agar and spread the bacteria. Storing it upside down keeps the agar surface dry.
+M3@2: Why are cultures in school laboratories incubated at 25 °C rather than 37 °C? | Harmful bacteria are less likely to grow at 25 °C | Bacteria can't grow at temperatures above 30 °C | The agar would melt at 37 °C in the incubator | All bacteria grow best at 25 °C in the lab | Bacteria that cause disease in humans grow best near body temperature, 37 °C. At 25 °C they are much less likely to grow, so the cultures are safer. Agar stays solid at 37 °C, and many bacteria grow well at that temperature.
+SA2@2: Explain why the inoculating loop is passed through a flame before it is used, and why it is then allowed to cool. | Passing the loop through a flame until it is red hot kills any microorganisms on it, so no unwanted microorganisms are transferred to the agar and the culture is not contaminated. It is then allowed to cool, because a hot loop would kill the bacteria being transferred. | Flame kills microorganisms on the loop ; So the culture is not contaminated (only the wanted bacteria) ; Cooling so the hot loop doesn't kill the bacteria being transferred
+K: Grow bacteria in **nutrient broth** or on **agar plates**. **Aseptic technique**: sterilise dishes, media and the loop; lift the lid only a little; tape the lid at a few points; store upside down; incubate at **25 °C**.
+H: Measuring clear zones @3
+P: To compare antibiotics or disinfectants, a plate is spread evenly with bacteria, and small paper discs soaked in each substance are placed on it. After incubation, the bacteria cover the plate except for a **clear zone** around any disc whose substance stopped them growing. The bigger the clear zone, the more effective the substance usually is.
+P: Clear zones and colonies are roughly circular, so their area is found with the formula for a circle's area, in which r is the **radius**: half the diameter.
+E: area = πr^{2}
+X: The clear zone around an antibiotic disc is 12 mm across. Calculate its area.
+> The radius is half the diameter: r = 12 ÷ 2 = 6 mm.
+> area = πr^{2} = π × 6^{2} = π × 36.
+> area = 113.1 mm^{2}, or about 113 mm^{2}.
+X: Two disinfectants are tested. Disinfectant A gives a clear zone with a radius of 5 mm, and disinfectant B one with a radius of 8 mm. Compare their areas.
+> Area of A = π × 5^{2} = π × 25 = 78.5 mm^{2}.
+> Area of B = π × 8^{2} = π × 64 = 201.1 mm^{2}.
+> B's clear zone is about 2.6 times larger (201.1 ÷ 78.5), so disinfectant B was more effective against these bacteria.
+!: "Put the diameter straight into πr²." The formula uses the radius, which is half the diameter. Using the diameter makes the area four times too big.
+NUM2@3: The clear zone around an antiseptic disc has a diameter of 18 mm. Calculate its area in mm², to the nearest whole number. | 254 | 1 | mm² | Radius = 18 ÷ 2 = 9 mm. Area = π × 9² = π × 81 = 254.5 mm², which rounds to 254 or 255 (π × 81 = 254.47).
+M4@3: Why must the bacteria used to test antibiotics come from an uncontaminated culture? | Other microbes would also grow and spoil the results | Contaminated cultures grow too slowly to be measured | Antibiotics only work on bacteria from pure cultures | The clear zones would always be the same size | If other microorganisms were present, they could grow in the clear zone or be killed by the antibiotic as well, so you couldn't tell how the antibiotic affects the bacteria being tested. Some contaminants could also be harmful.
+K: Clear zone area = **πr²**, using the **radius** (half the diameter). A bigger clear zone usually means a more effective antibiotic or disinfectant.
+EXAM3#biology-u15-06-e1@2: Describe how to prepare an uncontaminated culture of bacteria on an agar plate, using aseptic technique. | 4 | Sterilise the Petri dish and agar before use. Pass the inoculating loop through a flame until red hot, let it cool, then use it to transfer the bacteria. Lift the lid of the dish only a little while spreading the bacteria. Secure the lid with a few strips of tape, and store the dish upside down at 25 °C. | Sterilise the Petri dish and agar (before use) ; Pass the inoculating loop through a flame (red hot), then let it cool ; Lift the lid only a little (to spread the bacteria) ; Tape the lid at a few points and store upside down at 25 °C | Saying the lid should be sealed all the way round ; Saying the plate should be incubated at 37 °C ; Listing steps in an order that wouldn't work, such as flaming the loop after using it |  | A describe question wants the steps in a sensible order. One mark each for sterilising, flaming the loop, keeping the lid nearly closed and taping and storing the dish properly. The two classic errors are 37 °C and sealing the lid all round.
+EXAM3#biology-u15-06-e2@2: Explain why cultures of bacteria in school laboratories are incubated at 25 °C. | 2 | Bacteria that cause disease in humans (pathogens) grow best at around 37 °C, body temperature. At 25 °C they are much less likely to grow, so the culture is safer to handle. | Human pathogens grow best at about 37 °C (body temperature) ; → So at 25 °C harmful bacteria are less likely to grow | Saying bacteria can't grow at 37 °C ; Saying 25 °C is the temperature at which bacteria grow fastest ; Saying only "for safety" with no reason |  | Two marks for a linked explanation: the fact that pathogens grow best near body temperature, then the link to why a lower temperature is safer. "It is safer" alone earns nothing; say why.
+EXAM2#biology-u15-06-e3@1: Calculate how many bacteria there will be after 3 hours in a culture that starts with 1000 bacteria, if the mean division time is 30 minutes. Give your answer in standard form. | 3 | Number of divisions = 180 minutes ÷ 30 minutes = 6 divisions. Number of bacteria = 1000 × 2^6 = 1000 × 64 = 64 000. In standard form, this is 6.4 × 10^4 bacteria. | Number of divisions = 180 ÷ 30 = 6 divisions ; Number of bacteria = 1000 × 2^6 = 64 000 ; Standard form: 6.4 × 10^4 bacteria | Using 3 divisions, from 3 hours, without converting to minutes ; Multiplying by 6 instead of doubling 6 times ; Writing 64 × 10^3, which isn't standard form |  | Calculate questions reward each stage of the working. Convert the hours to minutes before dividing, double six times (2^6), and give standard form as one digit before the decimal point.
+EV: established | Bacteria reproduce by binary fission; in optimal laboratory conditions some, such as E. coli, can double in about 20 minutes, so numbers grow as the starting number × 2^n after n divisions.
+EV: established | Aseptic technique (sterilising media and equipment, flaming loops, minimising exposure to air) keeps cultures uncontaminated; clear zones around discs show inhibition, and larger zones usually mean a more effective agent.
+EV: established | In school microbiology, plates are stored upside down so condensation does not drip onto the agar, and lids are held with a few strips of tape rather than sealed, so the dish does not become anaerobic.
+T: Binary fission | The simple cell division by which bacteria reproduce: one cell splits into two identical cells
+T: Mean division time | The average time between one division of a bacterium and the next
+T: Nutrient broth | A liquid containing the nutrients bacteria need, used to grow them
+T: Agar | A jelly containing nutrients, set in a Petri dish, on which bacteria grow as colonies
+T: Colony | A visible spot on agar made of millions of bacteria that have multiplied there
+T: Aseptic technique | Ways of working that stop unwanted microorganisms contaminating a culture
+T: Inoculating loop | A wire loop used to transfer microorganisms onto agar or into broth
+T: Clear zone | An area around a disc of antibiotic or disinfectant where bacteria have not grown
+Q: How do bacteria reproduce? | By binary fission: one cell splits into two identical cells.
+Q: How often can bacteria divide in good conditions? | As often as about once every 20 minutes, with enough nutrients and a suitable temperature.
+Q: How do you calculate the number of bacteria after a given time? | Divide the time by the mean division time to get the number of divisions; then multiply the starting number by 2 to the power of that number.
+Q: Why are Petri dishes and agar sterilised before use? | To kill any microorganisms already on them, so only the bacteria you add will grow.
+Q: Why is the inoculating loop flamed? | To kill microorganisms on it, so it doesn't contaminate the culture. (It is then cooled so it doesn't kill the bacteria being transferred.)
+Q: Why is the lid taped at a few points, but not sealed? | To stop it coming off and microbes getting in, while letting oxygen in so harmful bacteria that grow without oxygen don't grow.
+Q: Why are cultures incubated at 25 °C in school? | Human pathogens grow best at about 37 °C, so at 25 °C harmful bacteria are much less likely to grow.
+Q: A clear zone has a diameter of 10 mm. What is its area? | r = 5 mm; area = π × 5² = 78.5 mm².
+SUM: Bacteria multiply by binary fission, doubling in number each time, as often as every 20 minutes in good conditions.
+SUM: Number of bacteria = starting number × 2^{number of divisions}, where the number of divisions is the time divided by the mean division time.
+SUM: Bacteria are grown in nutrient broth or as colonies on agar plates; investigations need uncontaminated cultures.
+SUM: Aseptic technique: sterilise dishes, media and loops; lift the lid only a little; tape the lid at a few points; store upside down.
+SUM: School cultures are incubated at 25 °C, because human pathogens grow best near 37 °C.
+SUM: The area of a colony or clear zone is πr², using the radius; a bigger clear zone usually means a more effective substance.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.6 "Culturing microorganisms (biology only)" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Microbiology, section 9.1 "How Microbes Grow": binary fission; E. coli can double in as little as 20 minutes in optimal laboratory conditions; number of cells after n generations | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow
+SRC: OpenStax, Microbiology, section 9.4 "Temperature and Microbial Growth": human pathogens are mesophiles, growing best near body temperature | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/9-4-temperature-and-microbial-growth
+SRC: OpenStax, Microbiology, sections 13.1 "Controlling Microbial Growth" (sterilisation; incineration of inoculating loops) and 13.4 "Testing the Effectiveness of Antiseptics and Disinfectants" (clear zones of inhibition around discs; larger zones usually mean more effective) | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-4-testing-the-effectiveness-of-antiseptics-and-disinfectants
 `;

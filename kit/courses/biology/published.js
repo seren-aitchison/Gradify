@@ -4,13 +4,14 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
   "u15-03": "Cell specialisation",
   "u15-04": "Cell differentiation",
-  "u15-05": "Microscopy"
+  "u15-05": "Microscopy",
+  "u15-06": "Culturing microorganisms"
  },
  "lessons": {
   "u15-01": {
@@ -71,6 +72,23 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.1.1.5.a",
     "aqa-gcse-biology:4.1.1.5.b",
     "aqa-gcse-biology:4.1.1.5.c"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-06": {
+   "topic": "biology/culturing-microorganisms",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "c4f7eb9f617d9539",
+   "reqs": [
+    "aqa-gcse-biology:4.1.1.6.a",
+    "aqa-gcse-biology:4.1.1.6.b",
+    "aqa-gcse-biology:4.1.1.6.c",
+    "aqa-gcse-biology:4.1.1.6.d",
+    "aqa-gcse-biology:4.1.1.6.e",
+    "aqa-gcse-biology:4.1.1.6.f",
+    "aqa-gcse-biology:4.1.1.6.g",
+    "aqa-gcse-biology:4.1.1.6.h"
    ],
    "publishedOn": "2026-12-06"
   }

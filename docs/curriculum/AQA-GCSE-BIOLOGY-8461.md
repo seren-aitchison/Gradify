@@ -35,13 +35,13 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-459 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **105 strong** (a lesson that very likely teaches it), **254 moderate** (a related lesson, which may teach all or part of it) and **100 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+451 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **103 strong** (a lesson that very likely teaches it), **250 moderate** (a related lesson, which may teach all or part of it) and **98 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
 | Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|
-| 4.1 Cell biology | 63 | 16 | 17 | 24 | 6 |
+| 4.1 Cell biology | 63 | 24 | 15 | 20 | 4 |
 | 4.2 Organisation | 65 | 0 | 19 | 34 | 12 |
 | 4.3 Infection and response | 48 | 0 | 9 | 24 | 15 |
 | 4.4 Bioenergetics | 27 | 0 | 4 | 15 | 8 |
@@ -49,14 +49,12 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 4.6 Inheritance, variation and evolution | 110 | 0 | 25 | 70 | 15 |
 | 4.7 Ecology | 81 | 0 | 14 | 45 | 22 |
 
-### Likely gaps (100)
+### Likely gaps (98)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 4.1.1.6.c | Culturing microorganisms | content; bio only | 18 | u09-21 Antibiotics |
-| 4.1.1.6.e | Culturing microorganisms | skill; bio only | 18 | u09-25 Microbial culture |
 | 4.1.1.6.RP2 | Culturing microorganisms | practical; bio only | 18 | u09-04 Bacterial growth |
 | 4.1.2.2.h | Mitosis and the cell cycle | skill | 19 | u05-03 Mitosis |
 | 4.1.2.3.i | Stem cells | content | 20 | u08-02 Plant tissues |
@@ -156,7 +154,7 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (110)
+### Lessons proposed for several statements (108)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
@@ -205,12 +203,10 @@ A lesson proposed for many statements is either central to the specification or 
 | u07-14 Blood vessels | 4 | 2 | 4.2.2.2.a, 4.2.2.2.d, 4.2.2.2.e, 4.2.2.2.f |
 | u08-09 Water transport | 4 | 1 | 4.1.3.3.b, 4.2.3.2.e, 4.2.3.2.g, 4.2.3.2.h |
 | u08-11 Mineral nutrition | 4 | 2 | 4.1.3.3.b, 4.3.3.1.d, 4.4.1.3.b, 4.7.2.2.e |
-| u09-25 Microbial culture | 4 | 2 | 4.1.1.6.b, 4.1.1.6.d, 4.1.1.6.f, 4.1.1.6.g |
 | u11-12 Carbon cycle | 4 | 2 | 4.7.2.2.a, 4.7.2.2.c, 4.7.3.3.c, 4.7.3.5.b |
 | u11-26 Climate change and ecosystems | 4 | 2 | 4.6.3.6.a, 4.6.3.6.b, 4.7.2.4.a, 4.7.2.4.b |
 | u11-30 Sustainable ecosystems | 4 | 0 | 4.7.5.1.a, 4.7.5.1.b, 4.7.5.1.d, 4.7.5.3.b |
 | u01-03 Levels of biological organisation | 3 | 1 | 4.2.1.a, 4.2.1.c, 4.7.1.1.a |
-| u01-16 Scientific notation | 3 | 0 | 4.1.1.6.h, 4.2.2.5.f, 4.2.2.6.f |
 | u02-03 Eukaryotic cells | 3 | 0 | 4.1.2.1.b, 4.1.2.2.c, 4.6.2.5.c |
 | u02-21 Osmosis | 3 | 1 | 4.1.3.2.a, 4.1.3.2.RP3, 4.5.3.3.f |
 | u03-17 Protein primary structure | 3 | 0 | 4.6.1.4.c, 4.6.1.5.c, 4.6.1.5.h |
@@ -236,6 +232,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u12-21 Biopharmaceuticals | 3 | 2 | 4.3.2.1.a, 4.3.2.2.a, 4.3.2.2.c |
 | u01-02 Characteristics of living organisms | 2 | 0 | 4.6.1.6.f, 4.7.1.1.d |
 | u01-06 The three domains of life | 2 | 0 | 4.6.4.a, 4.6.4.f |
+| u01-16 Scientific notation | 2 | 0 | 4.2.2.5.f, 4.2.2.6.f |
 | u01-19 Sampling methods | 2 | 0 | 4.7.2.1.RP9, 4.7.5.1.b |
 | u02-09 Nucleus and nucleolus | 2 | 1 | 4.1.2.1.a, 4.1.2.1.b |
 | u02-10 Mitochondria | 2 | 1 | 4.4.2.1.c, 4.4.2.2.a |
@@ -262,7 +259,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u08-19 Plant hormones | 2 | 2 | 4.5.4.2.a, 4.5.4.2.b |
 | u08-21 Gibberellins | 2 | 1 | 4.5.4.1.b, 4.5.4.2.e |
 | u08-24 Ethylene | 2 | 2 | 4.5.4.1.c, 4.5.4.2.d |
-| u09-04 Bacterial growth | 2 | 0 | 4.1.1.6.a, 4.1.1.6.g |
 | u09-12 Protozoa | 2 | 1 | 4.3.1.5.a, 4.3.1.5.b |
 | u09-21 Antibiotics | 2 | 0 | 4.3.1.8.d, 4.3.1.9.e |
 | u10-20 Vaccination | 2 | 0 | 4.3.1.7.a, 4.3.1.7.c |
@@ -273,7 +269,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 | u14-18 Data visualisation | 2 | 1 | 4.1.3.2.c, 4.7.2.1.g |
 
-225 of 396 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+227 of 397 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -296,14 +292,14 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.1.1.5.a | Microscopy | skill | 17 | Provisionally mapped — awaiting verification | moderate | u15-05 |
 | 4.1.1.5.b | Microscopy | content | 17 | Provisionally mapped — awaiting verification | moderate | u15-05 |
 | 4.1.1.5.c | Microscopy | skill | 17 | Provisionally mapped — awaiting verification | moderate | u15-05 |
-| 4.1.1.6.a | Culturing microorganisms | content; bio only | 18 | Awaiting verification | moderate | u09-04 |
-| 4.1.1.6.b | Culturing microorganisms | content; bio only | 18 | Awaiting verification | strong | u09-25 |
-| 4.1.1.6.c | Culturing microorganisms | content; bio only | 18 | Awaiting verification | likely gap | none (nearest u09-21) |
-| 4.1.1.6.d | Culturing microorganisms | skill; bio only | 18 | Awaiting verification | strong | u09-25 |
-| 4.1.1.6.e | Culturing microorganisms | skill; bio only | 18 | Awaiting verification | likely gap | none (nearest u09-25) |
-| 4.1.1.6.f | Culturing microorganisms | skill; bio only | 18 | Awaiting verification | moderate | u09-25 |
-| 4.1.1.6.g | Culturing microorganisms | skill; bio only | 18 | Awaiting verification | moderate | u09-25, u09-04 |
-| 4.1.1.6.h | Culturing microorganisms | skill; HT, bio only | 18 | Awaiting verification | moderate | u01-16 |
+| 4.1.1.6.a | Culturing microorganisms | content; bio only | 18 | Provisionally mapped — awaiting verification | moderate | u15-06 |
+| 4.1.1.6.b | Culturing microorganisms | content; bio only | 18 | Provisionally mapped — awaiting verification | strong | u15-06 |
+| 4.1.1.6.c | Culturing microorganisms | content; bio only | 18 | Provisionally mapped — awaiting verification | none | u15-06 |
+| 4.1.1.6.d | Culturing microorganisms | skill; bio only | 18 | Provisionally mapped — awaiting verification | strong | u15-06 |
+| 4.1.1.6.e | Culturing microorganisms | skill; bio only | 18 | Provisionally mapped — awaiting verification | none | u15-06 |
+| 4.1.1.6.f | Culturing microorganisms | skill; bio only | 18 | Provisionally mapped — awaiting verification | moderate | u15-06 |
+| 4.1.1.6.g | Culturing microorganisms | skill; bio only | 18 | Provisionally mapped — awaiting verification | moderate | u15-06 |
+| 4.1.1.6.h | Culturing microorganisms | skill; HT, bio only | 18 | Provisionally mapped — awaiting verification | moderate | u15-06 |
 | 4.1.1.6.RP2 | Culturing microorganisms | practical; bio only | 18 | Awaiting verification | likely gap | none (nearest u09-04) |
 | 4.1.2.1.a | Chromosomes | content | 19 | Awaiting verification | strong | u02-09, u04-05 |
 | 4.1.2.1.b | Chromosomes | content | 19 | Awaiting verification | moderate | u04-05, u02-03, u02-09 |

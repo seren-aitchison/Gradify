@@ -869,7 +869,7 @@ test("the content factory: a template carries everything an external model needs
 test("the library's standard is measured per course and per lesson, without changing anything", async () => {
   const { measure, table } = await import("../scripts/content/standards.mjs");
   const m = await measure({ courses: ["biology"] });
-  assert.equal(m.rows[0].lessons, 396); assert.equal(m.lessons.length, 396);
+  assert.equal(m.rows[0].lessons, 397); assert.equal(m.lessons.length, 397);
   assert.ok(m.rows[0].topicsMet <= m.rows[0].topics && m.rows[0].lessonsMet <= m.rows[0].lessons);
   assert.match(table(m), /^\| Course \| Lessons \| Flashcards/);
 });

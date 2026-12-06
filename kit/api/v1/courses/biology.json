@@ -2416,6 +2416,11 @@
      "id": "u15-05",
      "title": "Microscopy",
      "module": "Cell biology"
+    },
+    {
+     "id": "u15-06",
+     "title": "Culturing microorganisms",
+     "module": "Cell biology"
     }
    ]
   }
