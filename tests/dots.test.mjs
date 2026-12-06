@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { TRACKERS, THEMES, PALETTE, SURFACES, mix, rampFor, themeFor, hueOf, customTracker, headline, caption, milestone, weeksGrid, summaryLine, monthStats, topCourse, dayValues, levelOf, colourOf, legend, yearGrid, yearStats, yearsWith, setLog, weekReceipt, gradeNeeded, topicTiles } from "../kit/game/dots.js";
+import { TRACKERS, THEMES, PALETTE, SURFACES, mix, rampFor, themeFor, hueOf, customTracker, headline, caption, milestone, weeksGrid, summaryLine, monthStats, topCourse, dayValues, levelOf, colourOf, legend, yearGrid, yearStats, yearsWith, setLog, weekReceipt, gradeNeeded, topicTiles, courseMastery } from "../kit/game/dots.js";
 import { dayKey } from "../kit/game/engine.js";
 
 const NOW = new Date(2026, 11, 5, 15).getTime();   // Saturday 5 Dec 2026, 3pm local
@@ -260,7 +260,12 @@ test("the sample year: the same every time, nothing after today, and believable"
   assert.deepEqual(a, b, "the same day gives the same sample");
   const days = Object.values(a.logs).flatMap((x) => Object.keys(x));
   assert.ok(days.every((d) => d >= "2026-01-01" && d <= "2026-12-05"));
-  assert.ok(a.events.every((e) => e.t <= NOW && e.k !== "game" && e.course === null));
+  const slugs = new Set(a.courses.map((c) => c.slug));
+  assert.ok(a.events.every((e) => e.t <= NOW && e.k !== "game" && (e.course === null || slugs.has(e.course))));
+  assert.ok([...slugs].every((x) => x.startsWith("sample-")), "sample courses can't be mistaken for real ones");
+  const [all, ...each] = courseMastery(a.courses, a.events, { now: NOW });
+  assert.equal(all.name, "All subjects"); assert.equal(each.length, 3);
+  assert.ok(each.every((c, i) => c.pct > 0 && c.pct < 1 && (i === 0 || each[i - 1].pct > c.pct)), "each further along than the next, none finished");
   const hours = yearStats(yearGrid(dayValues(TRACKERS.hours, [], a.logs), TRACKERS.hours, { year: 2026, now: NOW }));
   assert.ok(hours.share > .5 && hours.share < .95, `studies on most days, not all (${hours.share})`);
   const may = Object.keys(a.logs.hours).filter((d) => d.slice(5, 7) === "05").length, aug = Object.keys(a.logs.hours).filter((d) => d.slice(5, 7) === "08").length;

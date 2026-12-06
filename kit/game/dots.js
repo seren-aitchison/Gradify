@@ -472,9 +472,17 @@ export const ROW_HUES = ["cobalt", "emerald", "amber", "plum", "teal", "coral", 
 // weeks. It is never stored: the year view draws it instead of the learner's own data while the preview is on, says
 // so on the page and on every card, and nothing here ever reaches their logs, the feed or a sync.
 function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
-/** { logs, events } from 1 January to today: logs as the learner's would be, events as engine.js eventsOf gives them */
+// three made-up courses for the Topics tab, each further along than the next
+const SAMPLE_COURSES = [
+  { slug: "sample-biology", name: "Biology", done: .74, units: ["Cell biology", "Organisation", "Infection and response", "Bioenergetics", "Homeostasis", "Inheritance", "Ecology"] },
+  { slug: "sample-chemistry", name: "Chemistry", done: .46, units: ["Atomic structure", "Bonding", "Quantitative chemistry", "Chemical changes", "Energy changes", "Rates of reaction", "Organic chemistry"] },
+  { slug: "sample-maths", name: "Maths", done: .28, units: ["Number", "Algebra", "Ratio and proportion", "Geometry", "Probability", "Statistics"] },
+];
+/** { logs, events, courses } from 1 January to today: logs as the learner's would be, events as engine.js eventsOf
+ *  gives them, courses as the course pages keep them (units of lessons, with what's done and started) */
 export function sampleYear({ now = Date.now(), seed = 2026 } = {}) {
   const year = new Date(now).getFullYear(), r = rng(seed + year), pick = (xs) => xs[Math.floor(r() * xs.length)];
+  const rc = rng(seed * 7 + year), slugs = ["sample-biology", "sample-biology", "sample-chemistry", "sample-chemistry", "sample-maths"];
   const logs = { hours: {}, mood: {}, sleep: {}, water: {}, workout: {}, period: {}, phonefree: {} }, events = [];
   const today = dayKey(now), firstPeriod = 6 + Math.floor(r() * 10);
   for (let t = new Date(year, 0, 1, 12).getTime(); dayKey(t) <= today; t += DAY) {
@@ -485,7 +493,7 @@ export function sampleYear({ now = Date.now(), seed = 2026 } = {}) {
       logs.hours[d] = Math.min(8, Math.max(.5, Math.round((pick([1, 2, 2, 3, 3, 4, 5, 6]) * season) * 2) / 2));
       if (r() < .85) {
         const at = (h) => new Date(dt.getFullYear(), m, dt.getDate(), h, Math.floor(r() * 60)).getTime();
-        for (let i = 0, n = 1 + Math.floor(r() * 3); i < n; i++) events.push({ t: at(16 + i), xp: 10, k: "lesson", id: null, course: null });
+        for (let i = 0, n = 1 + Math.floor(r() * 3); i < n; i++) events.push({ t: at(16 + i), xp: 10, k: "lesson", id: null, course: slugs[Math.floor(rc() * slugs.length)] });
         for (let i = 0, n = Math.floor(r() * 28); i < n; i++) events.push({ t: at(19), xp: 1, k: "review", id: null, course: null });
         for (let i = 0, n = Math.floor(r() * 14); i < n; i++) events.push({ t: at(20), xp: 2, k: "check", id: null, course: null });
       }
@@ -498,5 +506,13 @@ export function sampleYear({ now = Date.now(), seed = 2026 } = {}) {
     const cycle = (Math.round((t - new Date(year, 0, firstPeriod, 12).getTime()) / DAY) % 28 + 28) % 28;
     if (cycle < 5) logs.period[d] = [2, 3, 2, 1, 1][cycle];
   }
-  return { logs, events };
+  // the further into the year, the further along; units fill in order, with a couple of lessons started past the edge
+  const along = Math.min(1, (Date.parse(today) - new Date(year, 0, 1).getTime()) / (DAY * 340));
+  const courses = SAMPLE_COURSES.map((c) => {
+    const units = c.units.map((title, u) => ({ title, lessons: Array.from({ length: 4 + ((u * 3 + c.name.length) % 3) }, (_, i) => ({ id: `${c.slug}-${u}-${i}`, title: `${title} ${i + 1}` })) }));
+    const ids = units.flatMap((u) => u.lessons.map((l) => l.id)), n = Math.round(ids.length * c.done * along), S = { done: {}, time: {} };
+    ids.forEach((id, i) => { if (i < n) S.done[id] = 1; else if (i < n + 2) S.time[id] = 60; });
+    return { slug: c.slug, name: c.name, units, S };
+  });
+  return { logs, events, courses };
 }

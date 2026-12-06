@@ -300,8 +300,11 @@ export function drawMastery({ m, theme, format = "story", priv = false }) {
   text(g, m.name, L, story ? 290 : 270, { size: story ? 72 : 64, weight: 800, colour: theme.ink, max: R - L, track: -1.5 });
   // the bars, the ones under way first so the card shows the momentum (each keeps its colour)
   const ordered = m.units.map((u, i) => ({ ...u, i })), going = ordered.filter((u) => u.done || u.started).sort((a, b) => b.pct - a.pct || a.i - b.i);
-  const list = going.length ? going : ordered, later = ordered.length - list.length, ROW = 92;
-  const r = story ? 180 : 130, lw = story ? 34 : 26, gapBelow = story ? 150 : 70, bottom = H - 230;
+  const list = going.length ? going : ordered, later = ordered.length - list.length;
+  // a story with only a few bars gives them, and the ring, more room, with the numbers in a strip along the bottom
+  const roomy = story && list.length <= 4, ROW = roomy ? 116 : 92, BAR = roomy ? 22 : 18;
+  const stats = roomy && !priv ? [[m.slug === "all" ? "Subjects going" : "Topics going", String(going.length), `of ${ordered.length}`], m.run > 1 ? ["Run", String(m.run), "days"] : ["Lessons started", String(m.started), ""], ["XP", fmt(m.xp), ""]] : null;
+  const r = roomy ? 210 : story ? 180 : 130, lw = story ? 34 : 26, gapBelow = story ? 150 : 70, bottom = H - 230 - (stats ? 190 : 0);
   // with only a few bars, the ring and bars sit centred in the space under the title rather than leaving a gap below
   const head = story ? 340 : 310, room = Math.max(1, Math.floor((bottom - head - 2 * r - gapBelow) / ROW));
   const shown = Math.min(list.length, list.length > room ? room - 1 : room), more = list.length - shown + later;
@@ -322,18 +325,23 @@ export function drawMastery({ m, theme, format = "story", priv = false }) {
     text(g, priv ? "Lessons done" : `${m.done} of ${m.total} lessons`, x, cy + (sub && !priv ? -30 : 14), { size: 40, weight: 700, colour: theme.ink, max: R - x });
     if (!priv && sub) text(g, sub, x, cy + 26, { size: 32, weight: 500, colour: theme.mute, max: R - x });
   } else if (!priv) {
-    text(g, `${m.done} of ${m.total} lessons${m.run > 1 ? ` · ${m.run}-day run` : ""}`, W / 2, cy + r + 82, { size: 36, weight: 600, colour: theme.mute, align: "center", max: R - L });
+    text(g, stats ? `${m.done} of ${m.total} lessons` : `${m.done} of ${m.total} lessons${m.run > 1 ? ` · ${m.run}-day run` : ""}`, W / 2, cy + r + 82, { size: 36, weight: 600, colour: theme.mute, align: "center", max: R - L });
   }
   const top = cy + r + gapBelow, rows = list.slice(0, shown);
   hair(g, theme, L, R, top - 30);
   rows.forEach((u, i) => {
     const y = top + i * ROW, hex = mix(ROW_HEX[u.i % ROW_HEX.length], theme.dark ? "#ffffff" : "#000000", theme.dark ? .1 : 0);
-    text(g, u.title || "Lessons", L, y + 22, { size: 30, weight: 600, colour: theme.ink, max: R - L - (priv ? 0 : 130) });
+    text(g, u.title || "Lessons", L, y + 22, { size: roomy ? 34 : 30, weight: 600, colour: theme.ink, max: R - L - (priv ? 0 : 130) });
     if (!priv) text(g, `${u.done}/${u.total}`, R, y + 22, { size: 28, weight: 600, colour: theme.mute, align: "right" });
-    fill(g, theme.track, L, y + 44, R - L, 18, 9);
-    if (u.started) fill(g, mix(hex, theme.card, .6), L, y + 44, Math.max(18, (R - L) * Math.min(1, (u.done + u.started) / u.total)), 18, 9);
-    if (u.done) fill(g, hex, L, y + 44, Math.max(18, (R - L) * u.pct), 18, 9);
+    fill(g, theme.track, L, y + 46, R - L, BAR, BAR / 2);
+    if (u.started) fill(g, mix(hex, theme.card, .6), L, y + 46, Math.max(BAR, (R - L) * Math.min(1, (u.done + u.started) / u.total)), BAR, BAR / 2);
+    if (u.done) fill(g, hex, L, y + 46, Math.max(BAR, (R - L) * u.pct), BAR, BAR / 2);
   });
+  if (stats) {
+    const y = H - 330, cw = (R - L) / 3;
+    hair(g, theme, L, R, y - 70);
+    stats.forEach(([k, v, u], i) => { const x = L + i * cw + (i ? 28 : 0); text(g, k, x, y, { size: 28, weight: 500, colour: theme.mute }); figure(g, v, u, x, y + 66, { size: 58, theme, max: cw - 40 }); if (i) g.fillStyle = theme.line, g.fillRect(L + i * cw, y - 34, 2, 120); });
+  }
   if (more) text(g, going.length && more === later ? `${later} more ${m.slug === "all" ? "subject" : "topic"}${later === 1 ? "" : "s"} to start` : `and ${more} more`, L, top + rows.length * ROW + 22, { size: 28, weight: 500, colour: theme.mute });
   mark(g, theme, H);
   return c;

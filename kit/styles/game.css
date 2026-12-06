@@ -451,3 +451,28 @@ body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 .dt-mrcal i.on { background: var(--dt-accent); }
 .dt-mrcal i.x { visibility: hidden; }
 .dt-receipt dd.up { color: #1f8a5b; }
+
+/* premium pass: a top-edge highlight on every card, a richer month card, room to breathe on wide screens */
+.dt-board { container: dots / inline-size; }
+.dt-card2 { box-shadow: 0 0 0 1px var(--dt-line), inset 0 1px 0 rgb(255 255 255 / 4%), 0 18px 40px -30px rgb(0 0 0 / 40%); }
+.dt-w { box-shadow: 0 0 0 1px color-mix(in srgb, var(--hue) 22%, var(--dt-line)), inset 0 1px 0 rgb(255 255 255 / 5%), 0 18px 40px -30px rgb(0 0 0 / 40%); }
+.dt-otop { display: grid; gap: 12px; }
+.dt-tbar i { background: linear-gradient(90deg, var(--dt-accent2), var(--dt-accent)); box-shadow: 0 0 12px color-mix(in srgb, var(--dt-accent) 45%, transparent); }
+.dt-mreview { position: relative; overflow: hidden; background: radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--dt-accent) 20%, transparent), transparent 60%), var(--dt-card);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--dt-accent) 28%, var(--dt-line)), inset 0 1px 0 rgb(255 255 255 / 6%), 0 18px 40px -30px rgb(0 0 0 / 40%); }
+.dt-mreview .dt-kick { display: inline-flex; align-items: center; gap: 6px; color: var(--dt-accent); font-weight: 600; letter-spacing: .02em; }
+.dt-mreview .dt-kick::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; box-shadow: 0 0 8px currentColor; }
+.dt-board .dt-mreview .dt-mrbody h3 { font: 700 22px/1.2 var(--sans); letter-spacing: -.02em; text-wrap: balance; }
+.dt-mrbody h3 em { font-style: normal; color: var(--dt-accent); }
+.dt-mrcal { padding: 12px; border-radius: 16px; background: color-mix(in srgb, var(--dt-ink) 4%, transparent); box-shadow: inset 0 0 0 1px var(--dt-line); }
+.dt-mrcal b { font: 600 10px var(--sans); color: var(--dt-mute); text-align: center; }
+.dt-mrcal i.on { box-shadow: 0 0 6px color-mix(in srgb, var(--dt-accent) 50%, transparent); }
+.dt-chips { -webkit-mask: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask: linear-gradient(90deg, #000 calc(100% - 28px), transparent); padding-right: 28px; }
+@container dots (min-width: 860px) {
+  .dt-widgets { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .dt-checks { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+  .dt-checks li:nth-child(2) { border-top: 0; }
+  .dt-mrbody { flex-wrap: nowrap; padding-right: 8px; }
+  .dt-others ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+  .dt-others li:nth-child(2) { border-top: 0; }
+}
