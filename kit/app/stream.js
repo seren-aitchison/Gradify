@@ -4,7 +4,7 @@
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
 import { confirmDestructive, openDrawer } from "../ui/overlay.js";
-import { cardHtml, profileHtml, CLUBS, avatar, streamCss, adoptHabit } from "../game/stream.js";
+import { cardHtml, profileHtml, CLUBS, avatar, streamCss, adoptHabit, liveHtml } from "../game/stream.js";
 import { TRACKERS } from "../game/dots.js";
 
 const BLOCKED = "gradify.community.blocked";
@@ -25,12 +25,19 @@ export async function renderStream(C) {
       <button type="button" class="chip" data-scope="following">${icon("people")}Following</button><button type="button" class="chip" data-scope="community">${icon("globe")}Community</button>
       ${CLUBS.map(([k, n, ic]) => `<button type="button" class="chip" data-scope="club:${k}">${icon(ic)}${esc(n)}</button>`).join("")}</nav>
       <a class="st-post" href="/journey.html#dots">${icon("sparkles")}<span>Post a dot</span></a></div>
+    <div class="st-livebox"></div>
     <div class="st-starter"></div>
     <div class="st-club"></div>
     <div class="st-list" aria-live="polite"><p class="sub">Loading…</p></div>
     <button type="button" class="btn btn-ghost lg btn-sm st-moreb" hidden><span>Show older</span></button>
     <p class="sub st-rules">${icon("lock")}Only habits you share show here, and only to who you chose. Rate my day, Did I cry today? and Period never leave your device.</p></div>`;
   const list = C.body.querySelector(".st-list"), moreB = C.body.querySelector(".st-moreb"), club = C.body.querySelector(".st-club"), starter = C.body.querySelector(".st-starter");
+  // friends in a study session right now (kit/game/live.js); quietly nothing if the table isn't there yet
+  const liveBox = C.body.querySelector(".st-livebox"), drawLive = async () => {
+    if (!liveBox.isConnected) return clearInterval(liveTick);
+    const { data, error } = await C.db.rpc("dot_live_now"); liveBox.innerHTML = error ? "" : liveHtml(data || []);
+  };
+  const liveTick = setInterval(drawLive, 60000); drawLive();
   // until someone shares a habit, a card at the top shares one in a tap (dismissible, and gone once they share)
   const drawStarter = () => {
     starter.innerHTML = sharesAny || read(STARTER, false) ? "" : `<article class="st-empty st-first"><button type="button" class="st-x" data-starter-x aria-label="Dismiss">${icon("x")}</button>

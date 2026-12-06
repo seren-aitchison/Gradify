@@ -92,3 +92,13 @@ test("the board's game in words: titles by club, the ghost pace, the life shape"
   const by = Object.fromEntries(shape.map((r) => [r.slug, r.days]));
   assert.equal(by.fitness, 11); assert.equal(by.creative, 1); assert.equal(by.wellness, 0, "private trackers never count");
 });
+
+test("studying now: you first, friends after, names escaped, nothing when no one is", async () => {
+  const { liveHtml } = await import("../kit/game/stream.js");
+  assert.equal(liveHtml([]), "");
+  const now = new Date(2026, 11, 6, 15).getTime(), at = new Date(now - 12 * 60000).toISOString();
+  const h = liveHtml([{ user_id: "b", display_name: "<Ben>", what: "Vectors", started_at: at }, { user_id: "a", display_name: "Ann", what: "", started_at: at, me: true }], { now });
+  assert.ok(h.includes("1 friend") && h.includes("&lt;Ben&gt;") && !h.includes("<Ben>"));
+  assert.ok(h.indexOf("You") < h.indexOf("&lt;Ben&gt;"), "you first");
+  assert.ok(h.includes("Vectors · 12 min"));
+});

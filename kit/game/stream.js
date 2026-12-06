@@ -164,3 +164,12 @@ export function lifeShape(list, { now = Date.now(), days = 90 } = {}) {
   }
   return CLUBS.map(([slug, name, ic]) => ({ slug, name, icon: ic, days: by[slug].size, share: by[slug].size / days }));
 }
+
+/** the "Studying now" strip at the top of the stream: friends in a study session right now (rows from dot_live_now) */
+export function liveHtml(rows = [], { now = Date.now() } = {}) {
+  const others = rows.filter((r) => !r.me), me = rows.find((r) => r.me);
+  if (!others.length && !me) return "";
+  const mins = (r) => Math.max(1, Math.round((now - new Date(r.started_at).getTime()) / 60000));
+  return `<section class="st-live" aria-label="Studying now"><span class="st-lhead"><i class="st-pulse" aria-hidden="true"></i><b>Studying now</b><small>${others.length ? `${others.length} friend${others.length === 1 ? "" : "s"}` : "Just you so far"}</small></span>
+    <ul>${[...(me ? [me] : []), ...others].map((r) => `<li${r.me ? ` class="me"` : ""}>${avatar(r.user_id, r.display_name)}<span><b>${r.me ? "You" : esc(r.display_name)}</b><small>${r.what ? `${esc(r.what)} · ` : ""}${mins(r)} min</small></span></li>`).join("")}</ul></section>`;
+}

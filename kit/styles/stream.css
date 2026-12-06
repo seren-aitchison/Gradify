@@ -134,3 +134,14 @@
 .st-follow { display: grid; gap: 8px; margin-top: 18px; justify-items: start; } .st-follow small { color: var(--g-sub, var(--mute)); font-size: 13px; }
 @media (prefers-reduced-motion: reduce) { .st-kudos.pop svg { animation: none; } }
 @media (max-width: 460px) { .st-top { flex-wrap: wrap; } .st-strip { gap: 4px; } .st-track span { display: none; } }
+
+/* studying now: friends in a study session right now, a soft green pulse */
+.st-live { display: grid; gap: 10px; padding: 12px 14px; border-radius: 14px; background: color-mix(in srgb, #1fae8c 10%, transparent); }
+.st-lhead { display: flex; align-items: center; gap: 8px; } .st-lhead b { font-size: 14px; } .st-lhead small { color: var(--g-sub); font-size: 12px; }
+.st-pulse { width: 10px; height: 10px; border-radius: 50%; background: #1fae8c; box-shadow: 0 0 0 0 rgb(31 174 140 / 50%); animation: st-pulse 1.8s ease-out infinite; }
+@keyframes st-pulse { to { box-shadow: 0 0 0 10px rgb(31 174 140 / 0%); } }
+@media (prefers-reduced-motion: reduce) { .st-pulse { animation: none; } }
+.st-live ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 16px; }
+.st-live li { display: flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; }
+.st-live li > span:not(.st-av) { display: grid; min-width: 0; } .st-live li b { font-size: 14px; }
+.st-live li small { font-size: 12px; color: var(--g-sub); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
