@@ -57,10 +57,13 @@ function harvard() {
     <h2>The reference list</h2>
     <ul>
       <li>One list at the end, headed References, with every source you cited and nothing you didn't.</li>
-      <li>In alphabetical order of the first author's surname (or organisation name). Several works by one author go in date order.</li>
+      <li>In alphabetical order of the first author's surname (or organisation name). Several works by one author go in date order, oldest first.</li>
       <li>Italicise the title of the book, journal or web page; an article's title goes in single quotation marks.</li>
       <li>A bibliography is different: it also lists sources you read but didn't cite. Use one only if your course asks for it.</li>
     </ul>
+    <h2>Check your reference list</h2>
+    <p>Paste your reference list, one reference per line. It checks the order, the years, links and access dates, and duplicates. Nothing is uploaded.</p>
+    <div class="tool" data-tool="refcheck" data-mod="tools-write"><div class="grid"><div class="full"><label for="list">Your reference list</label><textarea id="list" name="list" rows="8" placeholder="Kahneman, D. (2011) Thinking, fast and slow. London: Allen Lane."></textarea></div></div><div class="result" role="status" aria-live="polite"></div></div>
     <h2>Harvard isn't one fixed style</h2>
     <p>Unlike APA or MLA, there's no single official Harvard manual, so punctuation varies between universities: some put the year without brackets, or "Available from" instead of "Available at". Follow your department's guide where it differs from the examples here, and be consistent.</p>
     ${f.html}
@@ -278,7 +281,7 @@ function nmcCode() {
     </tbody></table></div>
     ${f.html}
     ${sources(NMC_SOURCES)}
-    ${related("Nursing revision", [["nursegradify/", "NurseGradify", "free nursing notes and practice"], ["harvard-referencing/", "Harvard referencing", "including the NMC Code"], ["postgradify/literature-review/", "Literature reviews", "for dissertations"]])}`,
+    ${related("Nursing revision", [["nursegradify/", "NurseGradify", "free nursing notes and practice"], ["tools/drug-calculation-practice/", "Drug calculation practice", "tablets, liquids, IV and drip rates"], ["harvard-referencing/", "Harvard referencing", "including the NMC Code"], ["postgradify/literature-review/", "Literature reviews", "for dissertations"]])}`,
     schema: [article("The NMC Code explained", "The four themes of the NMC Code and the requirements for NMC revalidation."), f.schema],
   };
 }
