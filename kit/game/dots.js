@@ -318,9 +318,32 @@ export function weekdayPattern(grid) {
 // ---------- today's check-in ----------
 /** a day's check-in across trackers ([{ tracker, values }]): each one done or not, and the share done */
 export function checkIn(list = [], d) {
-  const items = list.map(({ tracker, values }) => { const v = values.get(d) || 0; return { tracker, v, lvl: levelOf(tracker, v), done: v > 0 }; });
-  const done = items.filter((x) => x.done).length;
-  return { d, items, done, total: items.length, pct: items.length ? done / items.length : 0 };
+  // a private tracker (period, mood, did I cry) is listed but never counts toward the day: nobody should feel a day was
+  // less than perfect because they didn't have a period or didn't rate it
+  const items = list.map(({ tracker, values }) => { const v = values.get(d) || 0; return { tracker, v, lvl: levelOf(tracker, v), done: v > 0, counts: !tracker.sensitive }; });
+  const counted = items.filter((x) => x.counts), done = counted.filter((x) => x.done).length;
+  return { d, items, done, total: counted.length, pct: counted.length ? done / counted.length : 0, perfect: counted.length > 0 && done === counted.length,
+    left: counted.filter((x) => !x.done).map((x) => x.tracker) };
+}
+
+// ---------- the game: streaks and levels ----------
+/** the run of days checked in (anything counted logged), ending today, or yesterday while today is still open:
+ *  { run, best, today } (today: whether today already counts) */
+export function checkInStreak(list = [], { now = Date.now(), days = 400 } = {}) {
+  const on = (d) => checkIn(list, d).done > 0, today = dayKey(now);
+  let t = on(today) ? now : now - DAY, run = 0;
+  while (run < days && on(dayKey(t))) { run++; t -= DAY; }
+  let best = run, cur = 0;
+  for (let i = days; i >= 0; i--) { if (on(dayKey(now - i * DAY))) best = Math.max(best, ++cur); else cur = 0; }
+  return { run, best, today: on(today) };
+}
+/** days logged to reach each level: level 1 is the start, level 13 a full year */
+export const LEVELS = [0, 3, 7, 14, 30, 50, 75, 100, 150, 200, 250, 300, 365];
+/** a tracker's level from its days this year: { level, days, from, to (null at the top), need, pct } */
+export function trackerLevel(days = 0) {
+  let i = 0; while (i + 1 < LEVELS.length && days >= LEVELS[i + 1]) i++;
+  const from = LEVELS[i], to = LEVELS[i + 1] ?? null;
+  return { level: i + 1, days, from, to, need: to == null ? 0 : to - days, pct: to == null ? 1 : (days - from) / (to - from) };
 }
 
 /** the years that have something in them, plus this one, newest first */
@@ -345,13 +368,15 @@ export function restoreLog(logs, trackerId, d, v) {
 }
 
 // ---------- the weekly Lock-In Receipt ----------
-/** this week (Monday to Sunday) as receipt lines, from events and logs; weekOffset -1 is last week */
-export function weekReceipt(events = [], logs = {}, { now = Date.now(), weekOffset = 0, courseNames = {} } = {}) {
+/** this week (Monday to Sunday) as receipt lines, from events and logs; weekOffset -1 is last week; through (1–7)
+ *  counts only that many days from Monday, for comparing a week in progress with the same days of another */
+export function weekReceipt(events = [], logs = {}, { now = Date.now(), weekOffset = 0, courseNames = {}, through = 7 } = {}) {
   const d0 = new Date(now); d0.setHours(0, 0, 0, 0); d0.setDate(d0.getDate() - ((d0.getDay() + 6) % 7) + 7 * weekOffset);
   const start = d0.getTime(), end = new Date(d0.getFullYear(), d0.getMonth(), d0.getDate() + 7).getTime();
-  const week = events.filter((e) => e && e.t >= start && e.t < end && e.k !== "game");
+  const cut = new Date(d0.getFullYear(), d0.getMonth(), d0.getDate() + Math.max(1, Math.min(7, through))).getTime();
+  const week = events.filter((e) => e && e.t >= start && e.t < Math.min(end, cut) && e.k !== "game");
   const count = (id) => week.reduce((a, e) => a + (TRACKERS[id].of(e) ? 1 : 0), 0);
-  const keys = Array.from({ length: 7 }, (_, i) => dayKey(new Date(d0.getFullYear(), d0.getMonth(), d0.getDate() + i, 12).getTime()));
+  const keys = Array.from({ length: Math.max(1, Math.min(7, through)) }, (_, i) => dayKey(new Date(d0.getFullYear(), d0.getMonth(), d0.getDate() + i, 12).getTime()));
   const hours = keys.reduce((a, k) => a + (Number(logs.hours?.[k]) || 0), 0);
   const moods = keys.map((k) => Number(logs.mood?.[k]) || 0).filter((v) => v > 0);
   const cried = keys.filter((k) => Number(logs.cry?.[k]) > 0).length, papers = keys.reduce((a, k) => a + (Number(logs.mock?.[k]) || 0), 0);
@@ -370,7 +395,53 @@ export function weekReceipt(events = [], logs = {}, { now = Date.now(), weekOffs
     ...(moods.length ? [["Average day", `${(moods.reduce((a, b) => a + b, 0) / moods.length).toFixed(1)} / 5`]] : []),
     ...(cried ? [["Cries", cried]] : []),
   ];
-  return { start, end, keys, lines, xp, days: days.size, top: top ? (courseNames[top[0]] || top[0]) : null, bestDay: best ? { d: best[0], xp: best[1] } : null, hours };
+  return { start, end, keys, lines, xp, days: days.size, top: top ? (courseNames[top[0]] || top[0]) : null, bestDay: best ? { d: best[0], xp: best[1] } : null, hours,
+    n: { days: days.size, hours: Math.round(hours * 10) / 10, xp, lessons: count("lessons"), reviews: count("flashcards"), questions: count("questions"), papers } };
+}
+
+/** this week against the one before, honestly either way: [{ key, label, now, before, delta, text }] for the numbers
+ *  either week has; text reads "+2 days", "+4.5h", "1.5h less", "same" */
+/** the week shown and the one to hold it against: a week still going is compared with the same days of the week
+ *  before ("so far"), a finished one with the whole week before. { cur, prev, sofar } */
+export function weekPair(events = [], logs = {}, { now = Date.now(), weekOffset = 0, courseNames = {} } = {}) {
+  const sofar = weekOffset === 0, through = sofar ? ((new Date(now).getDay() + 6) % 7) + 1 : 7;
+  return { cur: weekReceipt(events, logs, { now, weekOffset, courseNames }), prev: weekReceipt(events, logs, { now, weekOffset: weekOffset - 1, courseNames, through }), sofar, through };
+}
+export function compareWeeks(cur, prev) {
+  if (!cur?.n || !prev?.n) return [];
+  const rows = [["days", "Days locked in", (d) => `${Math.abs(d)} day${Math.abs(d) === 1 ? "" : "s"}`], ["hours", "Study hours", (d) => `${Math.round(Math.abs(d) * 10) / 10}h`],
+    ["xp", "XP", (d) => `${Math.abs(d)} XP`], ["lessons", "Lessons", (d) => `${Math.abs(d)}`], ["reviews", "Flashcard reviews", (d) => `${Math.abs(d)}`], ["questions", "Questions", (d) => `${Math.abs(d)}`]];
+  return rows.filter(([k]) => cur.n[k] || prev.n[k]).map(([key, label, say]) => {
+    const now = cur.n[key], before = prev.n[key], delta = Math.round((now - before) * 10) / 10;
+    return { key, label, now, before, delta, text: delta > 0 ? `+${say(delta)}` : delta < 0 ? `${say(delta)} less` : "same" };
+  });
+}
+
+// ---------- the month in review ----------
+/** which month to look back on: the one just finished during the first week of a month, else this one so far */
+export function reviewMonth(now = Date.now()) {
+  const d = new Date(now), early = d.getDate() <= 7, m = early ? new Date(d.getFullYear(), d.getMonth() - 1, 1) : new Date(d.getFullYear(), d.getMonth(), 1);
+  return { year: m.getFullYear(), month: m.getMonth(), done: early, key: `${m.getFullYear()}-${String(m.getMonth() + 1).padStart(2, "0")}` };
+}
+/** a month's story from its trackers ([{ tracker, values }]) and events: days studied (anything learned, or study
+ *  hours logged), the best run of them, hours, lessons, the top subject, and each tracker's days in the month */
+export function monthReview(list = [], events = [], { year, month, now = Date.now(), names = {} } = {}) {
+  const today = dayKey(now), n = daysIn(year, month), keys = [];
+  for (let i = 1; i <= n; i++) { const d = `${year}-${String(month + 1).padStart(2, "0")}-${String(i).padStart(2, "0")}`; if (d <= today) keys.push(d); }
+  const from = new Date(year, month, 1).getTime(), to = new Date(year, month + 1, 1).getTime();
+  const inMonth = events.filter((e) => e && e.k !== "game" && e.t >= from && e.t < to && e.t <= now);
+  const hoursOf = list.find((x) => x.tracker.id === "hours")?.values || new Map();
+  const studied = new Set([...inMonth.filter((e) => e.xp > 0).map((e) => dayKey(e.t)), ...keys.filter((d) => (hoursOf.get(d) || 0) > 0)]);
+  let run = 0, bestRun = 0; for (const d of keys) { run = studied.has(d) ? run + 1 : 0; bestRun = Math.max(bestRun, run); }
+  const hours = Math.round(keys.reduce((a, d) => a + (hoursOf.get(d) || 0), 0) * 10) / 10;
+  const rows = list.map(({ tracker: t, values }) => {
+    const on = keys.filter((d) => (values.get(d) || 0) > 0), total = on.reduce((a, d) => a + values.get(d), 0);
+    return { tracker: t, dots: on.length, total: Math.round(total * 10) / 10, share: keys.length ? on.length / keys.length : 0 };
+  }).filter((r) => r.dots).sort((a, b) => b.dots - a.dots);
+  const top = topCourse(inMonth, { names });
+  return { year, month, name: new Date(year, month, 1).toLocaleDateString("en-GB", { month: "long" }), days: keys.length, of: n, studied: studied.size, bestRun, hours,
+    xp: inMonth.reduce((a, e) => a + (e.xp || 0), 0), lessons: inMonth.filter((e) => TRACKERS.lessons.of(e)).length, top: top?.name || null, rows,
+    standout: rows.filter((r) => !r.tracker.sensitive && r.tracker.id !== "hours" && r.tracker.id !== "learning")[0] || null, keys, studiedDays: [...studied].sort() };
 }
 
 // ---------- Grade needed on the final ----------
@@ -424,9 +495,17 @@ export const ROW_HUES = ["cobalt", "emerald", "amber", "plum", "teal", "coral", 
 // weeks. It is never stored: the year view draws it instead of the learner's own data while the preview is on, says
 // so on the page and on every card, and nothing here ever reaches their logs, the feed or a sync.
 function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
-/** { logs, events } from 1 January to today: logs as the learner's would be, events as engine.js eventsOf gives them */
+// three made-up courses for the Topics tab, each further along than the next
+const SAMPLE_COURSES = [
+  { slug: "sample-biology", name: "Biology", done: .74, units: ["Cell biology", "Organisation", "Infection and response", "Bioenergetics", "Homeostasis", "Inheritance", "Ecology"] },
+  { slug: "sample-chemistry", name: "Chemistry", done: .46, units: ["Atomic structure", "Bonding", "Quantitative chemistry", "Chemical changes", "Energy changes", "Rates of reaction", "Organic chemistry"] },
+  { slug: "sample-maths", name: "Maths", done: .28, units: ["Number", "Algebra", "Ratio and proportion", "Geometry", "Probability", "Statistics"] },
+];
+/** { logs, events, courses } from 1 January to today: logs as the learner's would be, events as engine.js eventsOf
+ *  gives them, courses as the course pages keep them (units of lessons, with what's done and started) */
 export function sampleYear({ now = Date.now(), seed = 2026 } = {}) {
   const year = new Date(now).getFullYear(), r = rng(seed + year), pick = (xs) => xs[Math.floor(r() * xs.length)];
+  const rc = rng(seed * 7 + year), slugs = ["sample-biology", "sample-biology", "sample-chemistry", "sample-chemistry", "sample-maths"];
   const logs = { hours: {}, mood: {}, sleep: {}, water: {}, workout: {}, period: {}, phonefree: {} }, events = [];
   const today = dayKey(now), firstPeriod = 6 + Math.floor(r() * 10);
   for (let t = new Date(year, 0, 1, 12).getTime(); dayKey(t) <= today; t += DAY) {
@@ -437,7 +516,7 @@ export function sampleYear({ now = Date.now(), seed = 2026 } = {}) {
       logs.hours[d] = Math.min(8, Math.max(.5, Math.round((pick([1, 2, 2, 3, 3, 4, 5, 6]) * season) * 2) / 2));
       if (r() < .85) {
         const at = (h) => new Date(dt.getFullYear(), m, dt.getDate(), h, Math.floor(r() * 60)).getTime();
-        for (let i = 0, n = 1 + Math.floor(r() * 3); i < n; i++) events.push({ t: at(16 + i), xp: 10, k: "lesson", id: null, course: null });
+        for (let i = 0, n = 1 + Math.floor(r() * 3); i < n; i++) events.push({ t: at(16 + i), xp: 10, k: "lesson", id: null, course: slugs[Math.floor(rc() * slugs.length)] });
         for (let i = 0, n = Math.floor(r() * 28); i < n; i++) events.push({ t: at(19), xp: 1, k: "review", id: null, course: null });
         for (let i = 0, n = Math.floor(r() * 14); i < n; i++) events.push({ t: at(20), xp: 2, k: "check", id: null, course: null });
       }
@@ -450,5 +529,13 @@ export function sampleYear({ now = Date.now(), seed = 2026 } = {}) {
     const cycle = (Math.round((t - new Date(year, 0, firstPeriod, 12).getTime()) / DAY) % 28 + 28) % 28;
     if (cycle < 5) logs.period[d] = [2, 3, 2, 1, 1][cycle];
   }
-  return { logs, events };
+  // the further into the year, the further along; units fill in order, with a couple of lessons started past the edge
+  const along = Math.min(1, (Date.parse(today) - new Date(year, 0, 1).getTime()) / (DAY * 340));
+  const courses = SAMPLE_COURSES.map((c) => {
+    const units = c.units.map((title, u) => ({ title, lessons: Array.from({ length: 4 + ((u * 3 + c.name.length) % 3) }, (_, i) => ({ id: `${c.slug}-${u}-${i}`, title: `${title} ${i + 1}` })) }));
+    const ids = units.flatMap((u) => u.lessons.map((l) => l.id)), n = Math.round(ids.length * c.done * along), S = { done: {}, time: {} };
+    ids.forEach((id, i) => { if (i < n) S.done[id] = 1; else if (i < n + 2) S.time[id] = 60; });
+    return { slug: c.slug, name: c.name, units, S };
+  });
+  return { logs, events, courses };
 }

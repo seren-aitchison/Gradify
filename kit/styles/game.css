@@ -438,3 +438,84 @@ button.dt-tick.on { animation: dt-pop .35s cubic-bezier(.3, 1.6, .5, 1); }
 /* notices wait while a tracker sheet or the share studio is open, so nothing sits over a card */
 body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 @media (prefers-reduced-motion: reduce) { .dt-sheetbg { backdrop-filter: none; } }
+
+/* month in review, for the first week of the next month */
+.dt-mreview { display: grid; gap: 10px; }
+.dt-mrtop { display: flex; align-items: center; justify-content: space-between; }
+.dt-mrbody { display: flex; gap: 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.dt-mrbody > div:first-child { flex: 1 1 220px; display: grid; gap: 8px; justify-items: start; }
+.dt-board .dt-mreview .dt-mrbody h3 { margin: 0; font: 600 20px/1.25 var(--sans); color: var(--dt-ink); }
+.dt-mrbody p { margin: 0; color: var(--dt-mute); font-size: 14px; }
+.dt-mrcal { display: grid; grid-template-columns: repeat(7, 12px); gap: 4px; }
+.dt-mrcal i { width: 12px; height: 12px; border-radius: 3px; background: color-mix(in srgb, var(--dt-ink) 10%, transparent); }
+.dt-mrcal i.on { background: var(--dt-accent); }
+.dt-mrcal i.x { visibility: hidden; }
+.dt-receipt dd.up { color: #1f8a5b; }
+
+/* premium pass: a top-edge highlight on every card, a richer month card, room to breathe on wide screens */
+.dt-board { container: dots / inline-size; }
+.dt-card2 { box-shadow: 0 0 0 1px var(--dt-line), inset 0 1px 0 rgb(255 255 255 / 4%), 0 18px 40px -30px rgb(0 0 0 / 40%); }
+.dt-w { box-shadow: 0 0 0 1px color-mix(in srgb, var(--hue) 22%, var(--dt-line)), inset 0 1px 0 rgb(255 255 255 / 5%), 0 18px 40px -30px rgb(0 0 0 / 40%); }
+.dt-otop { display: grid; gap: 12px; }
+.dt-tbar i { background: linear-gradient(90deg, var(--dt-accent2), var(--dt-accent)); box-shadow: 0 0 12px color-mix(in srgb, var(--dt-accent) 45%, transparent); }
+.dt-mreview { position: relative; overflow: hidden; background: radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--dt-accent) 20%, transparent), transparent 60%), var(--dt-card);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--dt-accent) 28%, var(--dt-line)), inset 0 1px 0 rgb(255 255 255 / 6%), 0 18px 40px -30px rgb(0 0 0 / 40%); }
+.dt-mreview .dt-kick { display: inline-flex; align-items: center; gap: 6px; color: var(--dt-accent); font-weight: 600; letter-spacing: .02em; }
+.dt-mreview .dt-kick::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; box-shadow: 0 0 8px currentColor; }
+.dt-board .dt-mreview .dt-mrbody h3 { font: 700 22px/1.2 var(--sans); letter-spacing: -.02em; text-wrap: balance; }
+.dt-mrbody h3 em { font-style: normal; color: var(--dt-accent); }
+.dt-mrcal { padding: 12px; border-radius: 16px; background: color-mix(in srgb, var(--dt-ink) 4%, transparent); box-shadow: inset 0 0 0 1px var(--dt-line); }
+.dt-mrcal b { font: 600 10px var(--sans); color: var(--dt-mute); text-align: center; }
+.dt-mrcal i.on { box-shadow: 0 0 6px color-mix(in srgb, var(--dt-accent) 50%, transparent); }
+.dt-chips { -webkit-mask: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask: linear-gradient(90deg, #000 calc(100% - 28px), transparent); padding-right: 28px; }
+@container dots (min-width: 860px) {
+  .dt-widgets { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .dt-checks { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+  .dt-checks li:nth-child(2) { border-top: 0; }
+  .dt-mrbody { flex-wrap: nowrap; padding-right: 8px; }
+  .dt-others ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+  .dt-others li:nth-child(2) { border-top: 0; }
+}
+
+/* the game: a check-in streak, a perfect day, tracker levels */
+.dt-thr { display: flex; align-items: center; gap: 10px; }
+.dt-streak { display: inline-flex; align-items: center; gap: 4px; padding: 4px 10px 4px 7px; border-radius: 999px; font-size: 13px; color: var(--dt-mute);
+  background: color-mix(in srgb, var(--dt-ink) 7%, transparent); }
+.dt-streak .ico { width: 16px; height: 16px; }
+.dt-streak b { font-size: 15px; color: var(--dt-ink); }
+.dt-streak.lit { color: #b4470f; background: linear-gradient(135deg, rgb(255 140 60 / 22%), rgb(255 70 90 / 16%)); box-shadow: inset 0 0 0 1px rgb(255 140 60 / 35%); }
+.dt-streak.lit .ico { color: #ff8a3d; filter: drop-shadow(0 0 6px rgb(255 120 40 / 70%)); }
+.dt-streak.lit b { color: #8a320a; }
+.dt-board[data-dark="1"] .dt-streak.lit { color: #ffb36b; } .dt-board[data-dark="1"] .dt-streak.lit b { color: #ffd2a8; }
+.dt-count { color: var(--dt-mute); font-size: 14px; } .dt-count b { color: var(--dt-ink); font-size: 17px; }
+.dt-pday { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px 4px 9px; border-radius: 999px; font: 700 13px var(--sans); color: #1d1300;
+  background: linear-gradient(135deg, #ffe08a, #ffb84d); box-shadow: 0 0 18px rgb(255 190 80 / 40%); }
+.dt-pday .ico { width: 15px; height: 15px; }
+.dt-left { margin: -4px 0 0; font-size: 13px; color: var(--dt-mute); }
+.dt-today { position: relative; }
+.dt-today.perfect { box-shadow: 0 0 0 1px rgb(255 200 90 / 45%), inset 0 1px 0 rgb(255 255 255 / 6%), 0 0 40px -12px rgb(255 190 80 / 45%); }
+.dt-today.perfect .dt-tbar i { background: linear-gradient(90deg, #ffb84d, #ffe08a, #ffb84d); background-size: 200% 100%; animation: dt-shine 2.4s linear infinite; box-shadow: 0 0 12px rgb(255 190 80 / 60%); }
+@keyframes dt-shine { to { background-position: -200% 0; } }
+/* the whole row ticks or logs, not just the circle */
+.dt-checks li:has(button.dt-tick) { cursor: pointer; border-radius: 10px; transition: background .15s; }
+.dt-checks li:has(button.dt-tick):hover { background: color-mix(in srgb, var(--dt-ink) 4%, transparent); }
+/* levels on the widgets */
+.dt-wlv { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 8px; row-gap: 3px; margin-top: 4px; }
+.dt-wlv b { font: 800 11px var(--sans); letter-spacing: .04em; padding: 2px 7px; border-radius: 6px; color: var(--acc); background: color-mix(in srgb, var(--hue) 18%, transparent); }
+.dt-xp { height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--hue) 12%, var(--dt-track)); overflow: hidden; }
+.dt-xp i { display: block; height: 100%; border-radius: 3px; background: linear-gradient(90deg, color-mix(in srgb, var(--acc) 70%, transparent), var(--acc)); }
+.dt-wlv small { grid-column: 1 / -1; font-size: 12px; color: var(--dt-mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dt-w.yay { animation: dt-pop .5s cubic-bezier(.3, 1.6, .5, 1); }
+/* the level track on a tracker's year */
+.dt-level { position: relative; display: grid; gap: 10px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--dt-line); }
+.dt-lvhead { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; color: var(--dt-mute); flex-wrap: wrap; }
+.dt-lvhead b { color: var(--dt-ink); }
+.dt-lvbadge { display: inline-flex; align-items: center; gap: 6px; font: 700 15px var(--sans); color: var(--dt-ink); }
+.dt-lvbadge .ico { width: 18px; height: 18px; color: var(--acc); }
+.dt-lvtrack { height: 8px; border-radius: 4px; background: var(--dt-track); overflow: hidden; }
+.dt-lvtrack i { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, color-mix(in srgb, var(--acc) 60%, transparent), var(--acc)); box-shadow: 0 0 10px color-mix(in srgb, var(--acc) 50%, transparent); }
+.dt-ladder { display: flex; justify-content: space-between; list-style: none; margin: 0; padding: 0; }
+.dt-ladder li { width: 8px; height: 8px; border-radius: 50%; background: var(--dt-track); }
+.dt-ladder li.on { background: color-mix(in srgb, var(--acc) 55%, var(--dt-track)); }
+.dt-ladder li.now { background: var(--acc); box-shadow: 0 0 0 3px color-mix(in srgb, var(--acc) 25%, transparent); }
+@media (prefers-reduced-motion: reduce) { .dt-today.perfect .dt-tbar i, .dt-w.yay { animation: none; } }
