@@ -1,0 +1,36 @@
+{
+ "id": "bio-gcse-coronary-arteries",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Coronary heart disease",
+ "title": "The coronary arteries, with one narrowed",
+ "caption": "The coronary arteries branch off the base of the aorta and spread over the heart, supplying its muscle with oxygenated blood. Where fatty material narrows one of them, the heart muscle beyond the narrowing gets too little blood, and so a lack of oxygen.",
+ "alt": "A heart seen from the front with the arched aorta on top. Three red coronary arteries run down over its surface from the base of the aorta. One has a small yellow plug of fatty material part way down; below it a shaded patch of heart muscle is marked as short of oxygen.",
+ "description": [
+  "The coronary arteries start at the base of the aorta.",
+  "They run over the outside of the heart to supply the heart muscle.",
+  "Fatty material narrows one artery.",
+  "The muscle beyond the narrowing gets a lack of oxygen."
+ ],
+ "template": "coronary",
+ "labels": [
+  "aorta",
+  "coronary arteries",
+  "fatty material",
+  "heart muscle",
+  "lack of oxygen"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fromAorta",
+   "text": "the coronary arteries branch off the aorta"
+  },
+  {
+   "type": "fact",
+   "id": "starvedBeyondBlock",
+   "text": "the muscle short of oxygen is beyond the narrowing"
+  }
+ ]
+}

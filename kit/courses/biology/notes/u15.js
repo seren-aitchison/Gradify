@@ -1089,6 +1089,273 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.3 "Activ
 SRC: OpenStax, Biology 2e, section 5.3 "Active Transport": moving a substance against its concentration gradient needs the cell's energy, usually ATP, and uses carrier proteins or pumps | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-3-active-transport
 SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": diffusion and osmosis move substances down their concentration gradients without the cell's energy | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
 
+## Observing cells with a light microscope
+TIER: AI-checked
+S: This is the first required practical in GCSE Biology: using a light microscope to look at plant and animal cells, then drawing and labelling what you see. It sounds simple, but there is a right way to focus a microscope without cracking the slide, a right way to draw so that another scientist can read your drawing, and a right way to record how much the image was magnified. This lesson takes you through all three, with the exam questions they lead to.
+LV: GCSE · Foundation and Higher
+O: Describe how to use a light microscope to observe plant and animal cells, focusing safely from low to high power
+O: Make a clear, labelled scientific drawing of cells, with the magnification or a scale bar
+O: Calculate the total magnification of a microscope, and use a drawing to estimate the real size of a cell
+REQ: aqa-gcse-biology:4.1.1.2.RP1 @1,2,3
+PRE: Animal and plant cells
+PRE: Microscopy
+H: Using the microscope @1
+HOOK: Microscope slides are thin glass and the objective lens is expensive. What is the one mistake that cracks slides and scratches lenses, and how do you avoid it?
+P: For this practical you need a light microscope and slides of plant and animal cells. These may be prepared slides, already made for you, or slides you make yourself, such as a thin layer of onion skin. Cells are mostly transparent, so a **stain** is often added to colour some parts, making them easier to see.
+D: bio-gcse-light-microscope
+P: A light microscope has two sets of lenses: the **eyepiece lens** you look through, and several **objective lenses** of different powers on a rotating nosepiece. Light from a lamp or mirror passes up through the slide on the **stage**. The **coarse focus** knob moves the lens or stage a long way; the **fine focus** knob moves it a tiny amount.
+P: The method:
+- Put the slide on the stage and clip it in place.
+- Turn the nosepiece to the **lowest-power** objective lens.
+- **Looking from the side**, not through the eyepiece, turn the coarse focus to bring the lens close to the slide. Watching from the side stops you crashing the lens into the slide.
+- Now look through the eyepiece and turn the coarse focus the other way, moving the lens **away** from the slide, until the cells come into view.
+- Use the **fine focus** to make the image sharp.
+- To see more detail, switch to a higher-power objective and use **only the fine focus** to refocus. At high power the lens is very close to the slide, so the coarse focus could easily push it into the glass.
+D: bio-gcse-microscope-focusing
+!: "Start with the highest power so you can see the most." At high power you see only a tiny area, so it is very hard to find the cells. Find and focus them at low power first, then switch up.
+!: "Focus by moving the lens towards the slide while looking through the eyepiece." That's how slides get cracked. Bring the lens close while watching from the side, then focus by moving it away.
+ALT: analogy | Finding cells at high power first is like looking for a friend in a stadium through binoculars: you see a tiny patch in great detail but have no idea where to point. Scan the whole crowd by eye first (low power), then zoom in on the right spot.
+M1@1: Why should you start with the lowest-power objective lens? | It shows a wider area, so the cells are easier to find | It shows the cells in the most detail possible | It is the only lens that works with a stained slide | It makes the cells appear much larger than they are | Low power shows the largest area of the slide, so it's easiest to find and focus on the cells; then you switch to higher power for detail. It doesn't give the most detail, and every objective works with stained slides.
+MS2@1: Which of these are good practice when focusing a light microscope? | Watch from the side while bringing the lens close to the slide ; Focus by moving the lens away from the slide ; Use only the fine focus at high power | Start with the highest-power objective lens ; Use the coarse focus at high power ; Look through the eyepiece while moving the lens towards the slide | Watching from the side, focusing by moving away, and using only fine focus at high power all stop the lens hitting the slide. Starting at high power makes cells hard to find, and moving the lens towards the slide while looking through the eyepiece risks cracking it.
+K: Start on **low power**; bring the lens close **watching from the side**; focus by moving it **away**; sharpen with **fine focus**; at high power use **fine focus only**.
+H: Drawing what you see @2
+P: A scientific drawing records what you observed, clearly enough for someone else to use. It isn't art: it should be simple, accurate and clearly labelled.
+D: bio-gcse-drawing-rules
+P: Rules for a good drawing:
+- Use a sharp **pencil** and clear, single lines. Don't shade or colour.
+- Draw **what you actually see**, not what a textbook shows, and keep the parts in **proportion**. Draw a few cells, not the whole field of view.
+- Draw **label lines with a ruler**. They shouldn't cross each other, and each should touch the part it labels.
+- Give the drawing a **title**, and write the **magnification** you used, or add a **scale bar**.
+P: What you can label depends on the cell. In both plant and animal cells you should see the **nucleus**, **cytoplasm** and **cell membrane**. Plant cells also show a **cell wall** and often a large **vacuole**, and green leaf cells show **chloroplasts**. Mitochondria and ribosomes are too small to see clearly with a school light microscope, so don't draw or label them.
+!: "Draw every cell you can see." A few cells drawn carefully and accurately are better than a crowded drawing that isn't to scale.
+!: "Label ribosomes and mitochondria, because all cells have them." Only label what you can actually see. Ribosomes are far too small for a light microscope to show: its resolution is too low, and you would need an electron microscope to see them.
+M2@2: Which is a rule for a good scientific drawing? | Label lines are drawn with a ruler and don't cross | Shade the cells to show the parts that are darker | Draw every cell in the field of view to be thorough | Label every part a cell has, even if you can't see it | Ruled label lines that don't cross make a drawing easy to read. Drawings shouldn't be shaded, should show just a few cells, and should label only what you actually saw.
+SA2@2: A student's drawing of onion cells is shaded and has labels for the nucleus, mitochondria and ribosomes. Give two ways to improve it. | Remove the shading and use clear, unshaded pencil lines. Remove the labels for mitochondria and ribosomes, because they are too small to see with a light microscope; label only parts that were actually seen, such as the nucleus and cell wall. | No shading (clear pencil lines) ; Remove labels for parts too small to see (mitochondria, ribosomes)
+K: Draw in **pencil** with clear lines and **no shading**; draw what you **see**, in **proportion**; use **ruled label lines** that don't cross; add a **title** and the **magnification** or a scale bar.
+H: Magnification and real size @3
+P: The **total magnification** of a light microscope is the magnification of the eyepiece lens multiplied by the magnification of the objective lens:
+E: total magnification = eyepiece magnification × objective magnification
+P: With a ×10 eyepiece and a ×40 objective, the total magnification is 10 × 40 = ×400. Write this under your drawing.
+P: You can use the magnification to estimate the **real size** of a cell, using the formula from the Microscopy lesson:
+E: real size = image size ÷ magnification
+D: bio-gcse-magnification
+P: A **scale bar** is a line on the drawing labelled with the real length it stands for, such as 50 µm. It still works if the drawing is enlarged or shrunk, which a written magnification doesn't.
+X: A student uses a ×10 eyepiece and a ×40 objective. In their drawing, one cell is 40 mm long. Estimate the real length of the cell in µm.
+> Total magnification = 10 × 40 = ×400.
+> Real size = image size ÷ magnification = 40 mm ÷ 400 = 0.1 mm.
+> Multiply by 1000 to convert mm to µm: 0.1 mm × 1000 = 100 µm.
+NUM1@3: A microscope has a ×10 eyepiece and a ×10 objective. What is the total magnification? | 100 | 0 | × | Total magnification = eyepiece × objective = 10 × 10 = ×100.
+NUM2@3: A cell measures 30 mm in a drawing made at a total magnification of ×300. Calculate the real length of the cell in µm. | 100 | 0 | µm | Real size = 30 mm ÷ 300 = 0.1 mm, and 0.1 mm × 1000 = 100 µm.
+M3@3: A student changes from a ×10 objective to a ×40 objective, keeping a ×10 eyepiece. What happens to the total magnification? | It goes from ×100 to ×400 | It goes from ×100 to ×140 | It goes from ×20 to ×50 | It stays the same, at ×100 | Total magnification = eyepiece × objective: 10 × 10 = ×100, then 10 × 40 = ×400. The magnifications are multiplied, not added.
+K: **Total magnification** = eyepiece × objective. **Real size** = image size ÷ magnification. A **scale bar** shows a real length on the drawing.
+EXAM3#biology-u15-24-e1@1: Describe how to use a light microscope to observe the cells on a prepared slide. | 4 | Put the slide on the stage and select the lowest-power objective lens. Watching from the side, use the coarse focus to bring the lens close to the slide. Looking through the eyepiece, turn the coarse focus to move the lens away until the cells come into focus, then sharpen the image with the fine focus. To see more detail, change to a higher-power objective and refocus using only the fine focus. | Slide on the stage, lowest-power objective first ; Lens brought close while watching from the side ; Coarse focus away from the slide, then fine focus ; Higher power, refocus with fine focus only | Starting with the highest-power lens ; Focusing towards the slide while looking through the eyepiece ; Missing out the fine focus |  | Describe means give the steps in order. Examiners look for the safe sequence: low power first, watch from the side, focus away from the slide, fine focus at high power.
+EXAM2#biology-u15-24-e2@2: Suggest why a student who drew onion cells could not label any mitochondria or ribosomes. | 2 | Mitochondria and ribosomes are very small, smaller than a light microscope can show clearly, because its resolution is limited. You would need an electron microscope to see them. | They are too small (to see clearly) ; The resolution of a light microscope is too low (an electron microscope is needed) | Saying onion cells have no mitochondria ; Saying the stain didn't work ; Saying the student used the wrong lens |  | Suggest means apply what you know. Onion cells do contain mitochondria and ribosomes: the point is that they are too small for the light microscope to resolve.
+EXAM2#biology-u15-24-e3@3: Calculate the real length of a cell that is 24 mm long in a drawing made using a ×10 eyepiece and a ×40 objective. Give your answer in µm. | 3 | Total magnification = 10 × 40 = ×400. Real size = 24 mm ÷ 400 = 0.06 mm. Multiply by 1000 to convert to µm: 0.06 mm × 1000 = 60 µm. | Total magnification ×400 ; Real size = image size ÷ magnification = 0.06 mm ; Multiply by 1000 to convert mm to µm (60 µm) | Adding the lens magnifications (×50) ; Multiplying by the magnification instead of dividing ; Not converting mm to µm |  | Three steps, a mark each: total magnification, real size in mm, then convert to µm by multiplying by 1000. Show each step so a slip in one doesn't cost all the marks.
+EV: established | The total magnification of a compound light microscope is the product of the eyepiece and objective magnifications; the coarse focus is used with low-power objectives and the fine focus with high-power ones; stains make cell structures easier to see.
+EV: established | Mitochondria and ribosomes are below or near the limit of resolution of a school light microscope, which shows the nucleus, cytoplasm, cell membrane, cell wall, vacuole and chloroplasts.
+T: Objective lens | The lens nearest the slide; a microscope has several, of different powers
+T: Eyepiece lens | The lens you look through, at the top of the microscope
+T: Coarse focus | The knob that moves the lens a long way, used at low power
+T: Fine focus | The knob that moves the lens a tiny amount, to sharpen the image
+T: Stain | A dye that colours parts of a cell so they are easier to see
+T: Scale bar | A line on a drawing or image labelled with the real length it represents
+Q: Which objective lens should you start with? | The lowest-power one.
+Q: Why watch from the side when bringing the lens close to the slide? | So the lens doesn't hit and crack the slide.
+Q: Which focus knob do you use at high power? | Only the fine focus.
+Q: Why add a stain to a slide? | To colour parts of the cells so they are easier to see.
+Q: How do you calculate total magnification? | Eyepiece magnification × objective magnification.
+Q: Give three rules for a scientific drawing. | Pencil with clear lines and no shading; ruled label lines that don't cross; a title and the magnification.
+Q: Which parts of a plant cell can you usually see with a light microscope? | Cell wall, cell membrane, cytoplasm, nucleus, vacuole, and chloroplasts in green cells.
+Q: Why can't you see ribosomes with a light microscope? | They are too small: the light microscope's resolution is too low.
+SUM: Start on the lowest-power objective, bring the lens close while watching from the side, then focus by moving it away.
+SUM: Sharpen with the fine focus; at high power use the fine focus only.
+SUM: Draw in pencil with clear lines and no shading, label with ruled lines, and add a title and the magnification or a scale bar.
+SUM: Label only what you see: nucleus, cytoplasm, membrane, and in plant cells the wall, vacuole and chloroplasts.
+SUM: Total magnification = eyepiece × objective; real size = image size ÷ magnification.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.2, required practical activity 1 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Microscopy": method for focusing from low to high power and drawing cells with the magnification | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Microbiology, section 2.3 "Instruments of Microscopy": total magnification is the product of the ocular and objective magnifications; coarse focus with low-power objectives, fine focus with high-power ones | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/2-3-instruments-of-microscopy
+SRC: OpenStax, Microbiology, section 2.4 "Staining Microscopic Specimens": staining colours features of a specimen so they can be seen with a light microscope | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens
+
+## Antiseptics and zones of inhibition
+TIER: AI-checked
+S: This is the second required practical in GCSE Biology (biology only): testing which antiseptic stops bacteria growing best. Paper discs soaked in different antiseptics sit on a plate of bacteria, and the clear zone that forms around each disc shows how well it worked. This lesson covers how to plan and run the test safely, how to measure the clear zones and turn them into areas, and how to judge what your results do and don't show.
+LV: GCSE · Foundation and Higher (biology only)
+O: Describe how to test the effect of antiseptics on bacterial growth with paper discs, and identify the variables and the control
+O: Measure a clear zone, find its mean diameter and calculate its area with πr²
+O: Evaluate the results of the practical, including what a clear zone can and can't tell you
+REQ: aqa-gcse-biology:4.1.1.6.RP2 @1,2,3
+PRE: Culturing microorganisms
+H: Planning and running the test @1
+HOOK: Mouthwash, hand gel and antiseptic cream all claim to kill germs. How could you find out, on a single dish, which one stops bacteria best?
+P: An **antiseptic** is a chemical that kills microorganisms or stops them growing, and is gentle enough to use on skin or other living tissue. A **disinfectant** does the same job on non-living surfaces such as floors and benches. An **antibiotic** is a medicine that kills bacteria inside the body. All three can be compared with the same practical.
+P: You start with an agar plate whose surface has been spread evenly with bacteria, so they will grow into a continuous layer, often called a **lawn**. A safe, harmless type of bacteria is used. Every step uses the **aseptic technique** from the Culturing microorganisms lesson, so that only the bacteria you chose grow on the plate.
+D: bio-gcse-aseptic-technique
+P: The method:
+- Wash your hands and wipe the bench with disinfectant before you start.
+- Draw on the **base** of the plate, not the lid (which can turn), to split it into sections, one for each antiseptic. Label each section.
+- Soak a small paper disc in each antiseptic, all for the same time, and shake off any excess so it doesn't run across the agar.
+- Lift the lid only a little and use **sterile forceps** to put one disc in the middle of each section.
+- Hold the lid on with a few short strips of tape, not all the way round, and turn the plate upside down.
+- Incubate at **25 °C** for about two days.
+- Measure the **clear zone** around each disc, without opening the plate.
+D: bio-gcse-disc-method
+P: The **independent variable** is the antiseptic: the thing you change. The **dependent variable** is the size of the clear zone: what you measure. **Control variables** are kept the same so the test is fair: the type of bacteria, the size of the discs, how long they soak, the incubation temperature and the incubation time.
+D: bio-gcse-disc-variables
+P: One disc is soaked in **sterile water** instead of an antiseptic. This is the **control disc**. No clear zone should form around it, which shows that any clear zone around the other discs is caused by the antiseptic, not by the paper disc itself or by the way the discs were handled.
+!: "The control disc has no antiseptic, so it doesn't matter." The control disc is what lets you be sure the antiseptics caused the clear zones. Without it you couldn't rule out the disc or your handling as the cause.
+!: "Open the plate after incubation so you can measure the zones accurately." Once the bacteria have grown there are millions of them, and some could be harmful. Measure through the base of the plate and keep it closed; afterwards it is sterilised in an autoclave before disposal.
+ALT: analogy | The control disc is like a placebo in a drug trial. It goes through everything the real treatment does except the active ingredient, so any difference you see must come from that ingredient.
+M1@1: Why is one disc soaked in sterile water? | It shows the antiseptics caused the clear zones | It gives the bacteria water so that they can grow | It stops the other discs from drying out too fast | It kills any bacteria that fall onto the plate | The sterile-water disc is the control. If no clear zone forms around it, the clear zones around the other discs must be caused by the antiseptics, not by the disc or by handling.
+MS2@1: Which of these are control variables in the antiseptics practical? | The type of bacteria on the plate ; The size of the paper discs ; The incubation temperature | The type of antiseptic used ; The size of the clear zone ; The number of antiseptics tested | The type of bacteria, disc size and incubation temperature are kept the same. The type of antiseptic is the independent variable, and the size of the clear zone is the dependent variable.
+K: Mark the **base** into sections; soak discs **for the same time** and shake off excess; place them with **sterile forceps**, lid lifted a little; tape at a few points; incubate at **25 °C**. Include a **sterile water** control disc.
+H: Measuring the clear zones @2
+P: After incubation the plate is cloudy with bacteria, except for a **clear zone** around each disc whose antiseptic stopped them growing. The clear zone is sometimes called the **zone of inhibition**, because growth there has been inhibited, meaning held back.
+D: bio-gcse-clear-zones
+P: Clear zones are rarely perfect circles. So measure the **diameter** of each zone twice, at right angles to each other, and work out the **mean**. Measure across the whole clear zone, including the disc in the middle.
+P: The size of a clear zone can be compared as a diameter, but its **area** is better, because it shows how much of the plate the antiseptic protected. Use the formula for the area of a circle from the Culturing microorganisms lesson, remembering that the radius is half the mean diameter:
+E: area = πr^{2}
+X: Two measurements of the clear zone around an antiseptic disc are 14 mm and 16 mm. Calculate the area of the clear zone.
+> Mean diameter = (14 + 16) ÷ 2 = 15 mm.
+> Radius = half the mean diameter: r = 15 ÷ 2 = 7.5 mm.
+> area = πr^{2} = π × 7.5^{2} = π × 56.25.
+> area = 176.7 mm^{2}, or about 177 mm^{2}.
+!: "Measure the diameter once, across the widest part." A clear zone that isn't a perfect circle would then seem larger than it really is. Two measurements at right angles, then a mean, give a fairer value.
+NUM1@2: The clear zone around a disc measures 10 mm one way and 12 mm at right angles to it. Calculate the area of the clear zone in mm², to the nearest whole number. | 95 | 1 | mm² | Mean diameter = (10 + 12) ÷ 2 = 11 mm, so the radius = 11 ÷ 2 = 5.5 mm. Area = π × 5.5². Taking π as 3.1416: area = 3.1416 × 30.25 = 95.03 mm², which rounds to 95 mm².
+M2@2: Why is the diameter of each clear zone measured twice, at right angles? | Clear zones are not perfect circles, so a mean is fairer | The first measurement always disturbs the bacteria | It shows whether the bacteria are still growing | It is the only way to see the edge of the clear zone | A clear zone is rarely a perfect circle, so one measurement could be too big or too small. Taking two at right angles and finding the mean gives a fairer diameter.
+K: Measure each clear zone's **diameter twice at right angles**; take the **mean**; radius = mean diameter ÷ 2; area = **πr²**.
+H: Evaluating the results @3
+P: A **larger clear zone usually means a more effective antiseptic** against those bacteria. With your results as areas, you can rank the antiseptics from most to least effective.
+P: But a clear zone doesn't depend only on how well the antiseptic kills bacteria. The antiseptic has to **spread out from the disc through the agar**, and some substances dissolve in water and spread more easily than others. An antiseptic that spreads poorly could give a small clear zone even if it is very good at killing bacteria. So the test is best for comparing antiseptics against one kind of bacteria in the same conditions, not for proving exactly how strong each one is.
+P: Other things can make results less accurate or less repeatable:
+- The **edge** of a clear zone can be fuzzy, so it is hard to judge where to measure.
+- If the bacteria were **not spread evenly**, a zone could look bigger on one side.
+- Discs that held **different amounts** of antiseptic, or that slid after being placed, would give an unfair comparison.
+- **Contamination** by other microorganisms could grow in a clear zone or change the results.
+P: To make the results more **repeatable**, set up several plates and calculate a mean area for each antiseptic. A result very different from the others, an **anomaly**, can then be spotted and left out of the mean.
+!: "The antiseptic with the biggest clear zone will be the best one to use on a cut." The test only shows which antiseptic held back these bacteria on agar. On skin there are many kinds of microorganism, and the antiseptic must also be safe for living tissue.
+SA1@3: A student's antiseptic discs all slid across the agar when the plates were turned upside down. Suggest how this would affect the results. | The antiseptic would spread over a different part of the plate as each disc moved, so the clear zones would be smeared or the wrong shape. The zones would be harder to measure, and the results would not be a fair comparison. | Clear zones smeared or the wrong shape ; Harder to measure (results not a fair comparison)
+M3@3: Why might an effective antiseptic give only a small clear zone? | It does not spread easily through the agar from the disc | It kills the bacteria much too quickly to see a zone | It makes the bacteria grow faster around the disc | It only works on bacteria at temperatures above 25 °C | The antiseptic has to spread out from the disc through the agar. One that spreads poorly may give a small zone even if it is very good at killing bacteria.
+K: A **larger clear zone usually means a more effective antiseptic**, but zone size also depends on how well the antiseptic **spreads through the agar**. Repeat with several plates and use **mean areas**.
+EXAM3#biology-u15-25-e1@1: Describe how a student could compare the effect of three antiseptics on the growth of bacteria. | 4 | Use an agar plate spread evenly with bacteria, with its base divided into sections. Soak paper discs in each antiseptic for the same time and place one disc in each section with sterile forceps, lifting the lid only a little. Tape the lid at a few points and incubate at 25 °C. Measure across each disc's clear zone and calculate its area; the bigger the clear zone, the more effective the antiseptic. | Discs soaked in each antiseptic (for the same time) ; Discs placed on an agar plate spread with bacteria, using sterile forceps ; Incubate at 25 °C (lid taped at a few points) ; Measure the clear zone diameter and calculate its area | Not saying how the clear zone is measured ; Incubating at 37 °C ; Sealing the lid all the way round |  | Describe means give the steps in order. Examiners look for discs soaked in each antiseptic, placed on a plate of bacteria, incubated safely, then the clear zones measured and compared.
+EXAM2#biology-u15-25-e2@1: Explain why one disc in the investigation is soaked in sterile water. | 2 | The sterile water disc is a control. If no clear zone forms around it, this shows that the clear zones around the other discs are caused by the antiseptics, not by the paper disc or by handling. | It is a control disc ; → It shows the clear zones are caused by the antiseptics (not by the disc itself) | Just saying "to make it fair" ; Not linking the control to the antiseptics causing the clear zones |  | Explain means give the reason. One mark for naming it as a control, one for linking it to what it shows: that the antiseptics, not the disc, caused the clear zones.
+EXAM2#biology-u15-25-e3@2: Calculate the area of a clear zone whose diameter measured 20 mm one way and 22 mm at right angles to it. Give your answer to the nearest whole number. | 3 | Mean diameter = (20 + 22) ÷ 2 = 21 mm. Radius = half the mean diameter = 21 ÷ 2 = 10.5 mm. Area = πr² = π × 10.5² = π × 110.25 = 346.4, so the area is 346 mm². | Mean diameter = 21 mm ; Radius = half the mean diameter = 10.5 mm ; Area = πr² = 346 mm² | Using the diameter instead of the radius ; Not finding the mean diameter first ; Squaring π instead of the radius |  | Three steps, a mark each: the mean diameter, the radius, then πr². Halve the diameter before squaring, or the area comes out four times too big.
+EV: established | Antiseptics are antimicrobial chemicals safe for use on living skin or tissue, disinfectants are used on non-living surfaces, and antibiotics are medicines that kill bacteria in the body.
+EV: established | In the disc diffusion test, discs soaked in an antimicrobial chemical are placed on a lawn of bacteria; a clear zone of inhibition forms where growth is prevented. Larger zones usually mean greater effectiveness, but zone size also depends on how well the chemical dissolves in water and spreads through the agar.
+T: Antiseptic | A chemical that kills microorganisms or stops them growing, safe to use on skin or living tissue
+T: Disinfectant | A chemical that kills microorganisms on non-living surfaces such as benches and floors
+T: Clear zone | The area around a disc where bacteria have not grown; also called the zone of inhibition
+T: Control disc | A disc soaked in sterile water, to show that clear zones are caused by the antiseptics
+T: Independent variable | The variable you change in an investigation
+T: Dependent variable | The variable you measure in an investigation
+Q: What is the difference between an antiseptic and a disinfectant? | An antiseptic is safe to use on living tissue such as skin; a disinfectant is used on non-living surfaces.
+Q: Why mark the base of the plate, not the lid? | The lid can turn, so labels on it could end up over the wrong disc.
+Q: What is the independent variable in this practical? | The type of antiseptic.
+Q: What is the dependent variable? | The size (diameter or area) of the clear zone.
+Q: Why is a disc soaked in sterile water? | It is a control, showing the clear zones are caused by the antiseptics.
+Q: How do you find the area of a clear zone? | Find the mean diameter, halve it to get the radius, then use area = πr².
+Q: Why might a small clear zone not mean a weak antiseptic? | The antiseptic may not spread easily through the agar.
+Q: Why shouldn't you open the plate after incubation? | It holds millions of bacteria, some of which could be harmful.
+SUM: Discs soaked in different antiseptics are placed on an agar plate spread with bacteria, using aseptic technique, and incubated at 25 °C.
+SUM: A disc soaked in sterile water is the control: it shows the clear zones are caused by the antiseptics.
+SUM: Measure each clear zone's diameter twice at right angles, take the mean, halve it for the radius and calculate the area with πr².
+SUM: A larger clear zone usually means a more effective antiseptic, but zone size also depends on how well the antiseptic spreads through the agar.
+SUM: Repeat with several plates and use mean areas to make the results more repeatable.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.6, required practical activity 2 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Microbiology": method for placing antiseptic-soaked discs on a plate, taping the lid, incubating at 25 °C and measuring clear zones | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Microbiology, section 13.1 "Controlling Microbial Growth": antiseptics are used on living skin or tissue, disinfectants on non-living surfaces | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth
+SRC: OpenStax, Microbiology, section 13.4 "Testing the Effectiveness of Antiseptics and Disinfectants": the disk-diffusion method; larger zones of inhibition usually mean greater effectiveness, but zone size also depends on solubility and diffusion through the agar | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-4-testing-the-effectiveness-of-antiseptics-and-disinfectants
+
+## Osmosis in potato tissue
+TIER: AI-checked
+S: This is the third required practical in GCSE Biology: finding out how the concentration of a sugar or salt solution affects the mass of potato tissue. The Osmosis lesson explains why the potato gains or loses water and shows the basic calculations. This lesson goes further into the practical itself: why each step of the method matters, how to process a full set of results with repeats, and how to evaluate the investigation and improve it, which is where many exam marks are found.
+LV: GCSE · Foundation and Higher
+O: Explain the reason for each step of the potato osmosis method, and identify its variables
+O: Process results with repeats, spotting anomalies and calculating means, and use a graph to estimate the concentration inside the potato cells
+O: Evaluate the investigation, identifying sources of error and suggesting improvements
+REQ: aqa-gcse-biology:4.1.3.2.RP3 @1,2,3
+PRE: Osmosis
+H: Why each step matters @1
+HOOK: Two students do the same osmosis practical with the same solutions, but get very different results. Before reading on, think of three things one of them might have done differently.
+P: The Osmosis lesson set out the method: equal potato cylinders are weighed, left in a range of solutions for the same time, blotted and weighed again. Each step has a reason, and exam questions often ask for it.
+D: bio-gcse-osmosis-practical
+- **Use a cork borer** so every cylinder has the **same diameter**, and cut them to the same length. Pieces of different sizes have different surface areas, so water would move in or out at different rates.
+- **Remove the skin.** The skin is a protective layer that water crosses less easily than the cut surface, so a piece with skin on would gain or lose water differently.
+- **Cut all the cylinders from the same potato.** The solution inside the cells may differ from one potato to another.
+- **Use the same volume of each solution**, so every piece has the same amount of water around it.
+- **Leave every cylinder for the same time, at the same temperature.** Osmosis carries on over time and is faster when warmer, so both would change the results.
+- **Blot each cylinder gently in the same way** before weighing. Solution left on the surface would add to the mass.
+D: bio-gcse-osmosis-method
+P: The **independent variable** is the concentration of the solution. The **dependent variable** is the **percentage change in mass**. Everything else listed above is a **control variable**, kept the same to make the test fair.
+D: bio-gcse-osmosis-variables
+P: A balance that reads to **0.01 g** is used, because the masses only change by a fraction of a gram. Including **distilled water** gives a result at zero concentration, where the potato should gain the most water.
+!: "Leaving the skin on doesn't matter, because water goes in through the ends." Water enters and leaves through every surface. Skin on some pieces but not others would change how fast water moves, so the comparison wouldn't be fair.
+!: "The same mass of potato is a control variable, so each piece must weigh exactly the same." The pieces are cut to the same size, but their starting masses won't match exactly. That is why you compare the percentage change, which allows for different starting masses.
+ALT: analogy | Blotting is like weighing yourself after a swim. If you step on the scales dripping wet, the water on your skin adds to your mass. Dry off in the same way each time, and the reading shows only what is really you.
+M1@1: Why are all the potato cylinders cut from the same potato? | The inside of different potatoes may not be equally concentrated | It makes the potato cylinders easier to cut to the same length | Only one potato will fit inside a single boiling tube at a time | Different potatoes would need different types of sugar solution | The concentration of the solution inside the cells may differ between potatoes, so using one potato keeps that the same for every piece.
+MS2@1: Which of these are control variables in the potato osmosis practical? | The volume of solution in each tube ; The temperature ; The diameter of the potato cylinders | The concentration of the solution ; The percentage change in mass ; The final mass of each cylinder | Volume, temperature and cylinder size are kept the same. Concentration is the independent variable, and the percentage change in mass (worked out from the final mass) is the dependent variable.
+K: Same **diameter** (cork borer) and **length**; **no skin**; **one potato**; same **volume**, **time** and **temperature**; **blot** the same way each time. Weigh on a **0.01 g** balance.
+H: Processing the results @2
+P: A good set of results has **repeats**: several cylinders in each solution. For each cylinder, calculate the percentage change in mass, as in the Osmosis lesson:
+E: percentage change in mass = (final mass − initial mass) ÷ initial mass × 100
+P: Then look along the repeats for each concentration. A result that is very different from the others is an **anomaly**. Check for a mistake if you can, and leave an anomaly out when you work out the **mean**.
+X: Here are made-up results for three cylinders in 0.5 mol/dm³ sugar solution: −33.9%, −34.6% and −21.0%. Find the mean percentage change in mass.
+> −21.0% is very different from the other two, so it is an anomaly. Leave it out.
+> Mean of the other two: (33.9 + 34.6) ÷ 2 = 34.25.
+> The mean percentage change is about −34.3%.
+P: Plot the **mean percentage change in mass** on the y-axis against **concentration** on the x-axis. The y-axis must include negative values, because tissue in strong solutions loses mass. Draw a smooth **curve of best fit**.
+D: bio-gcse-osmosis-graph
+P: Where the curve crosses the x-axis, at zero change in mass, the tissue neither gained nor lost water. The solution there has about the **same concentration as the inside of the potato cells**. You read this concentration from the graph.
+X: In AQA's trial, the potato gained 8.4% of its mass in distilled water and lost 24.8% in 0.25 mol/dm³ solution, and these were the only results near zero. Estimate the concentration where the change in mass is zero by joining these two points with a straight line.
+> The line falls 8.4 + 24.8 = 33.2 percentage points over 0.25 mol/dm³.
+> It reaches zero after 8.4 ÷ 33.2 of that distance: 8.4 ÷ 33.2 × 0.25 = 0.063.
+> The concentration inside the potato cells is about 0.06 mol/dm³. This is only an estimate, because the real curve between the points is not a straight line.
+NUM1@2: Four cylinders in one solution changed mass by −12.2%, −11.8%, −19.5% and −12.0%. Ignoring the anomaly, calculate the mean percentage change in mass. | -12 | 0.05 | % | −19.5% is the anomaly. The mean of the others: (−12.2 − 11.8 − 12.0) ÷ 3 = −12.0%.
+M2@2: On the graph of results, what does the point where the curve crosses zero change in mass show? | The solution is as concentrated as the inside of the cells | The potato has lost the greatest possible mass of water | Every cell in the potato has burst and lost its water | The solution has no dissolved sugar or salt at all in it | At zero change, water moves in and out at the same rate. The solution there has the same concentration as the inside of the cells.
+K: Calculate **% change** for each cylinder; leave out **anomalies**; find the **mean**. Plot mean % change against concentration; where the curve crosses **zero**, the solution matches the **inside of the cells**.
+H: Evaluating the investigation @3
+P: To evaluate, think about what could have made the results wrong, and how to make them better.
+P: **Random errors** make repeats differ unpredictably. Examples here:
+- Blotting some cylinders harder than others, so different amounts of surface water are removed.
+- Pieces that are not quite the same size.
+- Water **evaporating** from uncovered tubes, which makes the solutions more concentrated. Covering the tubes reduces this.
+P: A **systematic error** shifts every result by the same amount in the same direction. A balance that is not set to zero before weighing would add the same error to every mass.
+P: To improve the investigation:
+- Do **more repeats** at each concentration, so anomalies are easier to spot and the means are more reliable.
+- Use **more concentrations close to where the curve crosses zero**, so that the crossing point can be read more accurately. In AQA's trial the crossing point lay between 0 and 0.25 mol/dm³, so extra solutions in that range would help most.
+- Measure **change in length** as well as mass, as a second check on the results.
+!: "More repeats make the results more accurate." Repeats make the results more **repeatable** and help you spot anomalies, so the mean is more reliable. They don't remove a systematic error, such as a balance that isn't zeroed: every repeat would carry the same error.
+SA1@3: A student's results for the same concentration varied a lot between repeats. Suggest one cause and one improvement. | The student may have blotted the cylinders differently, removing different amounts of surface water. They should blot each cylinder in the same way, for example rolling it once on paper towel, and do more repeats so anomalies can be spotted. | Blotting cylinders differently (or pieces not the same size) ; Blot every cylinder in the same way (or do more repeats)
+M3@3: Which change would most improve the estimate of the concentration inside the potato cells? | Use more solutions close to where the curve crosses zero | Use more solutions with very high concentrations of sugar | Leave the potato cylinders in the tubes for a shorter time | Use potato cylinders with the skin left on for protection | The crossing point is read from the graph, so more results close to it let you draw the curve there more accurately.
+K: **Random errors**: uneven blotting, unequal pieces, evaporation. **Systematic error**: a balance not zeroed. Improve with **more repeats** and **more concentrations near the crossing point**.
+EXAM2#biology-u15-26-e1@1: Explain why the student calculated the percentage change in mass, rather than just the change in mass. | 2 | The potato cylinders did not all have the same starting mass. The percentage change allows for the different starting masses, so the results for different cylinders can be compared fairly. | The cylinders have different starting masses ; → Percentage change allows the results to be compared fairly | Just saying "it is more accurate" ; Not linking the different starting masses to a fair comparison |  | Explain means give the reason. One mark for the different starting masses, one for linking this to a fair comparison.
+EXAM2#biology-u15-26-e2@3: Suggest two ways to improve the investigation so that the concentration inside the potato cells can be found more accurately. | 2 | Use more solutions with concentrations close to where the curve crosses zero, so the crossing point can be read more accurately. Do more repeats at each concentration and calculate a mean, leaving out anomalies. | More concentrations close to where the curve crosses zero ; More repeats at each concentration and calculate a mean | Saying "use a better balance" without a reason ; Suggesting more concentrations without saying where |  | Suggest means apply what you know. The crossing point is what you want, so more results close to it help most; more repeats make the mean more reliable.
+EXAM3#biology-u15-26-e3@2: Calculate the mean percentage change in mass from these repeats: −20.1%, −19.5%, −28.0% and −20.4%. Leave out any anomaly. | 3 | −28.0% is very different from the others, so it is an anomaly and is left out. The mean of the other three: (20.1 + 19.5 + 20.4) ÷ 3 = 20.0, so the mean percentage change in mass is −20.0%. | The anomaly is left out of the mean ; Mean of the other three: (20.1 + 19.5 + 20.4) ÷ 3 ; Mean percentage change = −20.0% | Including the anomaly in the mean ; Giving the answer as a positive number ; Dividing by 4 instead of 3 |  | Three steps, a mark each: spot the anomaly, add the other three and divide by three, then give the answer as a loss (negative).
+EV: established | In AQA's trial of the required practical, potato cylinders gained 8.4% of their mass in distilled water and lost 24.8% in 0.25 mol/dm³ sugar solution, so the concentration giving no change lay between these two.
+EV: established | Random errors make repeated measurements vary unpredictably; systematic errors shift every measurement in the same direction. Repeats and means reduce the effect of random errors but not of systematic ones.
+T: Anomaly | A result that doesn't fit the pattern of the others; left out when calculating a mean
+T: Mean | The total of a set of results divided by the number of results
+T: Random error | An error that makes repeated measurements vary unpredictably
+T: Systematic error | An error that shifts every measurement by the same amount in the same direction
+T: Control variable | A variable kept the same so that a test is fair
+T: Cork borer | A metal tube used to cut cylinders of tissue of the same diameter
+Q: Why is the skin removed from the potato cylinders? | Water crosses the skin less easily, so pieces with skin would change mass differently.
+Q: Why is each cylinder blotted before weighing? | To remove surface solution, which would add to the mass.
+Q: Why are all cylinders cut from the same potato? | Different potatoes may have different concentrations inside their cells.
+Q: What should you do with an anomaly when calculating a mean? | Leave it out (and check for a mistake if you can).
+Q: What does the point where the graph crosses zero show? | The concentration that matches the inside of the potato cells.
+Q: Give one random error in this practical. | Blotting cylinders differently (or pieces of different sizes, or evaporation).
+Q: Give one systematic error in this practical. | A balance not set to zero before weighing.
+Q: How could you find the concentration inside the cells more accurately? | Use more concentrations close to where the curve crosses zero.
+SUM: Cut cylinders of the same diameter and length from one potato, with no skin, and keep volume, time and temperature the same.
+SUM: Blot each cylinder in the same way before weighing, so surface solution doesn't add to the mass.
+SUM: Calculate the percentage change for each cylinder, leave out anomalies and find the mean for each concentration.
+SUM: Where the graph of mean percentage change against concentration crosses zero, the solution matches the inside of the cells.
+SUM: Improve the investigation with more repeats and more concentrations close to the crossing point; repeats don't remove systematic errors.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.2, required practical activity 3 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Osmosis": method with cork-borer cylinders, skin removed, blotting and weighing to 0.01 g, and trial results of +8.4% in distilled water and −24.8% in 0.25 mol/dm³ sugar solution | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": osmosis is the movement of water across a semipermeable membrane from where solutes are less concentrated to where they are more concentrated | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+
 ## Organisation and the digestive system
 TIER: AI-checked
 S: A human is built from trillions of cells, but they aren't just piled together: they are organised, level by level, into tissues, organs and organ systems that each do a job. The digestive system is a good example. This lesson covers the levels of organisation, and how the organs of the digestive system work together to break food down and get it into the blood.
@@ -1576,4 +1843,988 @@ SUM: Red blood cells are biconcave with no nucleus and full of haemoglobin.
 SUM: White blood cells have a nucleus; some engulf pathogens, others make antibodies.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.3 "Blood" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 40.2 "Components of the Blood": plasma and its dissolved contents; red and white cells and platelets; platelets clot; red cells biconcave with no nucleus, packed with haemoglobin; white cells in the immune response, phagocytic macrophages and lymphocytes | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-2-components-of-the-blood
+
+## Coronary heart disease
+TIER: AI-checked
+S: The heart pumps blood to every other organ, but its own muscle needs a blood supply too. This lesson explains how coronary heart disease starves the heart muscle of oxygen, what can go wrong with heart valves, and how doctors treat these problems with drugs, mechanical devices and transplants, weighing up the advantages and disadvantages of each.
+LV: GCSE · Foundation and Higher
+O: Describe coronary heart disease and how stents and statins are used to treat it
+O: Describe the consequences of faulty heart valves and how they can be replaced
+O: Describe the treatments for heart failure, and evaluate treatments for cardiovascular diseases
+REQ: aqa-gcse-biology:4.2.2.4.b @1
+REQ: aqa-gcse-biology:4.2.2.4.c @2
+REQ: aqa-gcse-biology:4.2.2.4.d @3
+REQ: aqa-gcse-biology:4.2.2.4.a @1,2,3
+PRE: The heart and lungs
+H: Coronary heart disease @1
+HOOK: The heart pumps about 70 times a minute for your whole life. What would happen to that muscle if its own blood supply were partly blocked?
+P: **Cardiovascular diseases** are diseases of the heart and blood vessels. They are non-communicable: you can't catch them from someone else.
+P: The **heart muscle** is working all the time, so it needs a constant supply of oxygen and glucose for respiration. These are brought by the **coronary arteries**, which branch off the base of the **aorta** and spread over the surface of the heart.
+P: In **coronary heart disease** (CHD), **fatty material** slowly collects in the walls of the coronary arteries. This makes them narrower, so less blood can flow through them, and the heart muscle beyond the narrowing gets a **lack of oxygen**. This can cause chest pain, and if an artery is blocked completely, a heart attack.
+D: bio-gcse-coronary-arteries
+P: Inside a healthy coronary artery the **lumen**, the space the blood flows through, is wide. In CHD the fatty material, built up under the lining of the **artery wall**, leaves a much narrower lumen.
+D: bio-gcse-narrowed-artery
+!: "Coronary arteries carry blood through the inside of the heart's chambers." They carry blood over the outside of the heart, to supply the heart muscle itself; the blood inside the chambers doesn't supply the muscle.
+M1@1: What builds up inside the coronary arteries in coronary heart disease? | Fatty material | Red blood cells | Glucose | Heart muscle | Layers of fatty material build up in the artery walls, narrowing the arteries and reducing blood flow to the heart muscle.
+K: In **coronary heart disease**, **fatty material** builds up in the **coronary arteries**, narrowing them. Less blood reaches the **heart muscle**, so it gets too little **oxygen**.
+H: Stents and statins @1
+P: A **stent** is a small mesh tube that keeps a narrowed coronary artery open. It is put in on a deflated **balloon**, threaded through a blood vessel (often from the wrist or groin) to the narrowed artery. The balloon is inflated, which opens the stent and squashes the fatty material against the artery wall; then the balloon is removed, and the stent is left behind to hold the artery open, so blood flows freely again.
+D: bio-gcse-stent
+P: **Statins** are drugs that lower the level of **cholesterol** in the blood. Cholesterol is a fatty substance, and a high blood cholesterol level speeds up the build-up of fatty material in the arteries. By lowering it, statins **slow down** the rate at which fatty material is deposited.
+P: Doctors weigh up the **advantages** and **disadvantages** of each treatment:
+- **Stents:** work straight away and widen the artery, and the patient usually recovers quickly, with no major surgery. But there is a small risk of complications during the procedure, such as bleeding or a heart attack, and the artery can narrow again, or a blood clot can form at the stent.
+- **Statins:** taken as tablets, they reduce the risk of a heart attack or stroke, and may slightly raise levels of "good" cholesterol. But they have to be taken **every day for life**, they take time to work, and some people get side effects such as muscle aches. They slow the disease; they don't remove fatty material that is already there.
+!: "Statins clear the blocked arteries." Statins lower blood cholesterol, which slows down further build-up. They don't remove the fatty material already in the arteries.
+M2@1: How does a statin help someone at risk of coronary heart disease? | It lowers blood cholesterol, slowing fatty build-up | It widens the coronary artery straight away | It removes the fatty material already present | It makes the heart muscle need less oxygen | Statins reduce blood cholesterol, which slows the rate at which fatty material is deposited in the arteries.
+M3@1: Which is a disadvantage of statins compared with a stent? | They must be taken every day for life | They need major open heart surgery | They can only be used in an emergency | They make the artery narrower | Statins are tablets taken long term, and they take time to work; a stent works straight away after one procedure.
+K: A **stent** is a mesh tube that holds a narrowed artery open. **Statins** lower blood **cholesterol**, slowing the build-up of fatty material.
+H: Faulty heart valves @2
+P: The heart's valves make sure blood flows only one way through the heart. In some people a valve becomes faulty:
+- A **stiff valve** doesn't open fully, so less blood gets through and the heart has to pump harder.
+- A **leaky valve** doesn't close properly, so some blood flows backwards.
+P: Either way, blood is not pumped round the body efficiently. The person may feel tired and out of breath, especially when exercising, because their tissues get less oxygen, and in time the extra strain can weaken the heart. A **healthy valve** opens fully and closes tightly.
+D: bio-gcse-faulty-valves
+P: A badly faulty valve can be replaced with:
+- a **mechanical valve**, made from metal and carbon, which lasts a long time, but the patient needs to take drugs to stop blood clotting for the rest of their life;
+- a **biological valve**, taken from an animal (such as a pig or cow) or a human donor, which doesn't need lifelong anti-clotting drugs, but wears out and may need replacing after some years.
+P: Valve replacement is a major operation, often open heart surgery, with a long recovery time and risks such as infection.
+!: "A faulty valve makes blood flow the wrong way round the body." A leaky valve lets some blood leak back the way it came; most blood still flows the right way, but the heart has to work harder to pump enough.
+SA1@2: Explain why a person with a leaky heart valve might get tired easily. | Some blood leaks backwards through the valve, so less blood is pumped round the body with each beat. The tissues get less oxygen for respiration, so the person tires easily. | Blood leaks backwards ; Less blood is pumped round the body ; Tissues get less oxygen for respiration
+M2@2: Which is an advantage of a mechanical heart valve over a biological valve? | It lasts much longer | It needs no drugs afterwards | It needs no operation | It can never let blood clot | Mechanical valves last a long time, but patients need anti-clotting drugs for life. Biological valves avoid those drugs but wear out sooner.
+K: A **stiff valve** doesn't open fully; a **leaky valve** lets blood flow backwards. Faulty valves can be replaced with **mechanical** or **biological** valves.
+H: Heart failure: transplants and artificial hearts @3
+P: In **heart failure** the heart can no longer pump enough blood round the body. If other treatments haven't helped, the patient may be given a **heart transplant**: a healthy heart from a donor who has died. Where the lungs are also damaged, a **heart and lungs** can be transplanted together.
+P: An **artificial heart** is a mechanical pump. It is used only occasionally:
+- to keep a patient alive while they **wait for a donor heart**;
+- to let the patient's own heart **rest**, as an aid to recovery.
+P: Comparing the treatments for cardiovascular diseases:
+- **Drugs** (like statins): no surgery needed, but they must be taken long term and can have side effects.
+- **Mechanical devices** (stents, mechanical valves, artificial hearts): can work straight away, but fitting them carries surgical risks, and some need lifelong drugs to stop blood clots.
+- **Transplants:** can give a long-term cure, but there aren't enough donors, it's major surgery, and the patient must take drugs to stop their immune system rejecting the new organ for the rest of their life.
+!: "An artificial heart is a permanent replacement for a heart." Artificial hearts are used occasionally and usually only for a while: to keep a patient alive until a donor heart is found, or to rest their own heart.
+M3@3: Why must a patient who has had a heart transplant take drugs for the rest of their life? | To stop their immune system rejecting the heart | To stop the new heart beating too quickly | To dissolve fatty material in the new arteries | To help the donor heart grow larger | The immune system recognises the donor heart as foreign and could attack it, so drugs are taken to suppress this rejection.
+MS2@3: Which are uses of an artificial heart? | Keeping a patient alive while they wait for a transplant ; Letting the patient's own heart rest, to help it recover | Lowering the patient's blood cholesterol ; Widening narrowed coronary arteries ; Replacing a faulty valve inside the heart | An artificial heart is a pump used occasionally to keep someone alive until a donor heart is available, or to rest their own heart so it can recover.
+K: For **heart failure**, doctors can transplant a **donor heart**, or a heart together with lungs. **Artificial hearts** keep patients alive while they wait for a transplant, or let the heart rest.
+EXAM3#biology-u15-20-e1@1: Explain how coronary heart disease can damage the heart muscle. | 3 | Fatty material builds up in the coronary arteries. This narrows them and reduces blood flow to the heart muscle. So the heart muscle gets too little oxygen for respiration, and can be damaged. | Fatty material builds up in the coronary arteries ; → This narrows them and reduces blood flow ; → So the heart muscle gets too little oxygen | Saying the blood inside the heart chambers is blocked ; Saying the heart muscle gets too much oxygen ; Not saying which arteries are narrowed |  | Follow the chain: fatty build-up, narrower coronary arteries, less blood flow, less oxygen for the muscle.
+EXAM4#biology-u15-20-e2@3: Evaluate the use of stents and statins to treat coronary heart disease. | 4 | A stent widens the artery straight away and recovery is quick, but fitting it carries a small risk of complications and the artery may narrow again. Statins lower blood cholesterol and slow the build-up of fatty material, with no surgery, but they must be taken every day for life and can cause side effects. A stent is better for an artery that is already badly narrowed, while statins help to prevent further build-up, so the two are often used together. | Stent: works straight away, quick recovery ; Stent: risk of complications, or the artery may narrow again ; Statins: slow fatty build-up with no surgery, but must be taken long term and have side effects ; A judgement: e.g. a stent for a badly narrowed artery, statins to prevent further build-up | Saying statins remove fatty material ; Giving only advantages ; Not reaching a judgement |  | Give an advantage and a disadvantage of each, then a reasoned conclusion.
+EV: established | In coronary heart disease the coronary arteries are narrowed by fatty deposits (atheroma), reducing the heart's blood supply; a stent is a short wire mesh tube left in a coronary artery after a balloon has stretched it open.
+EV: established | Statins lower blood cholesterol by reducing the amount the body makes, and are usually taken long term.
+EV: established | Faulty heart valves can be replaced with mechanical valves or valves made from human or animal tissue; severe heart failure may be treated with a heart transplant or a pumping device.
+T: Coronary arteries | Arteries that supply the heart muscle with oxygenated blood
+T: Coronary heart disease | A disease in which fatty material narrows the coronary arteries, reducing blood flow to the heart muscle
+T: Stent | A mesh tube placed in an artery to hold it open
+T: Statin | A drug that lowers blood cholesterol and slows the build-up of fatty material
+T: Heart failure | When the heart can no longer pump enough blood round the body
+Q: What do the coronary arteries do? | They supply the heart muscle with oxygenated blood.
+Q: What happens in coronary heart disease? | Fatty material narrows the coronary arteries, so the heart muscle gets less blood and oxygen.
+Q: What does a stent do? | Holds a narrowed artery open so blood can flow.
+Q: How do statins help? | They lower blood cholesterol, slowing the build-up of fatty material.
+Q: What are two faults a heart valve can have? | It can be stiff and not open fully, or leak and let blood flow backwards.
+Q: When is an artificial heart used? | To keep a patient alive while they wait for a transplant, or to let their heart rest.
+SUM: In coronary heart disease, fatty material narrows the coronary arteries and the heart muscle gets too little oxygen.
+SUM: Stents hold arteries open; statins lower cholesterol and slow the build-up.
+SUM: Faulty valves can be replaced by mechanical or biological valves.
+SUM: Heart failure can be treated by a transplant; artificial hearts are used while waiting, or to rest the heart.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.4 "Coronary heart disease: a non-communicable disease" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: NHS, "Coronary heart disease": a build-up of fatty deposits (atheroma) in the coronary arteries blocks or interrupts the heart's blood supply; risk raised by smoking, alcohol, high cholesterol, high blood pressure and diabetes | guidance | 2026-12-06 | https://www.nhs.uk/conditions/coronary-heart-disease/
+SRC: NHS, "Coronary angioplasty and stent insertion": a balloon stretches open a narrowed coronary artery and a short wire mesh tube, the stent, is left in place permanently | guidance | 2026-12-06 | https://www.nhs.uk/conditions/coronary-angioplasty/
+SRC: NHS, "Statins": medicines that lower cholesterol by reducing the amount the body makes, usually taken long term, to reduce the risk of heart attack and stroke | guidance | 2026-12-06 | https://www.nhs.uk/conditions/statins/
+SRC: NHS, "What is a heart valve replacement?": a damaged valve is replaced with a mechanical valve of carbon and metal or one made from human or animal tissue; narrow and leaky valves | guidance | 2026-12-06 | https://www.nhs.uk/tests-and-treatments/heart-valve-replacement/what-it-is/
+SRC: NHS, "Heart failure": the heart cannot pump blood properly; severe cases may be offered a pumping device or a heart transplant | guidance | 2026-12-06 | https://www.nhs.uk/conditions/heart-failure/
+
+## Health and disease
+TIER: AI-checked
+S: Being healthy is more than not being ill. This lesson defines health, shows how communicable and non-communicable diseases, diet, stress and life situations affect it, explains how different diseases can interact, and shows how scientists use samples, frequency tables and charts to study how common a disease is.
+LV: GCSE · Foundation and Higher
+O: Describe what health is, and the factors that affect physical and mental health
+O: Describe how different types of disease can interact
+O: Use samples, frequency tables, bar charts and scatter diagrams to interpret disease incidence data
+REQ: aqa-gcse-biology:4.2.2.5.b @1
+REQ: aqa-gcse-biology:4.2.2.5.c @1
+REQ: aqa-gcse-biology:4.2.2.5.d @2
+REQ: aqa-gcse-biology:4.2.2.5.a @1,2
+REQ: aqa-gcse-biology:4.2.2.5.e @3
+REQ: aqa-gcse-biology:4.2.2.5.f @3
+PRE: Coronary heart disease
+H: What is health? @1
+HOOK: Two people have no infections and no illness that a doctor could find. One is calm and happy; the other is anxious and can't sleep. Are they equally healthy?
+P: **Health** is a state of **physical** and **mental well-being**: being well in body and in mind, not just free from disease.
+P: **Disease** is a major cause of **ill health**. There are two types:
+- **Communicable diseases** are caused by **pathogens** (such as bacteria and viruses) and can spread from person to person, or from animals to people. Examples: measles, flu, tuberculosis.
+- **Non-communicable diseases** can't be passed on. Examples: coronary heart disease, most cancers, Type 2 diabetes.
+P: Other factors can strongly affect both physical and mental health:
+- **Diet:** too little food, or the wrong balance, can cause deficiency diseases or obesity.
+- **Stress:** long-term stress can affect sleep, raise blood pressure and harm mental health.
+- **Life situations:** where you live, your income, and access to clean water, healthcare and education all affect how likely you are to become ill and how well you recover.
+!: "If you don't have a disease, you are healthy." Health means physical and mental well-being. Stress, a poor diet or a difficult life situation can make someone unwell without any disease.
+M1@1: Which best describes health? | A state of physical and mental well-being | Simply not having any infectious disease | Being free from any pathogens in the body | Being able to run and play sports well | Health is physical and mental well-being, not just the absence of disease.
+MATCH1@1: Match each disease to its type. | Measles = Communicable ; Coronary heart disease = Non-communicable ; Flu = Communicable ; Type 2 diabetes = Non-communicable | Measles and flu are caused by viruses that spread between people. Coronary heart disease and Type 2 diabetes can't be caught.
+K: **Health** is **physical and mental well-being**. **Communicable** and **non-communicable diseases**, **diet**, **stress** and **life situations** all affect it.
+H: How diseases interact @2
+P: Different types of disease can **interact**: having one can make another more likely.
+- **Defects in the immune system** make a person more likely to suffer from **infectious diseases**. For example, people with HIV whose immune system has been damaged catch infections such as tuberculosis more easily.
+- **Viruses** living inside cells can trigger **cancers**. For example, the human papillomavirus (HPV) can cause cervical cancer.
+- When the immune system reacts to a **pathogen**, that **immune reaction** can later set off **allergies**, such as skin rashes and asthma.
+- Serious **physical ill health** can bring on **depression** and other mental illnesses, for example after a serious injury or a long illness.
+D: bio-gcse-disease-links
+!: "Communicable and non-communicable diseases have nothing to do with each other." They can interact: for example a virus (a communicable disease) can trigger cancer (non-communicable).
+M2@2: Why is a person with a defect in their immune system more likely to suffer from infectious diseases? | Their body is less able to destroy pathogens | Their blood cells carry less oxygen | They make too many white blood cells | Their pathogens cannot reproduce at all | With a damaged immune system, the body can't fight off pathogens as well, so infections are more likely.
+SA2@2: Give two examples of how different types of disease can interact. | A virus living in cells can trigger cancer, such as HPV causing cervical cancer. Serious physical illness can bring on depression. | A virus can trigger cancer ; Serious physical illness can bring on depression ; A defect in the immune system makes infections more likely ; An immune reaction to a pathogen can trigger allergies
+K: Diseases **interact**: immune defects make **infections** more likely, some **viruses** trigger **cancers**, immune reactions can trigger **allergies**, and severe physical illness can lead to **depression**.
+H: Studying disease: samples and data @3
+P: **Epidemiology** is the study of how often diseases happen and why. The **incidence** of a disease is the number of new cases in a population over a period of time, often given per 1000 or per 100000 people so that groups of different sizes can be compared.
+P: Scientists can't study everyone, so they study a **sample**: a smaller group from the **population**. The principles of **sampling** are the same for all scientific data, including **epidemiological** data. A good sample is:
+- **large enough**, so that chance differences between people even out;
+- chosen at **random**, so every person has an equal chance of being picked and the sample is likely to represent the whole population;
+- **representative**, for example including people of different ages and both sexes, if those things might matter.
+D: bio-gcse-sampling
+P: Data from a sample can be recorded in a **frequency table**, which shows how many times each value occurs, and shown as a **bar chart**. For data in ranges, such as age groups or heights, a **histogram** is used, with no gaps between the bars. To translate between forms, read each bar's height to get the numbers, or draw a bar for each number in the table.
+P: Example (made-up data): 50 students were asked how many colds they had last year. The frequency table has 0 colds: 8 students; 1 cold: 15; 2 colds: 14; 3 colds: 9; 4 colds: 4. The bar chart shows the same numbers.
+D: bio-gcse-colds-chart
+X: Calculate the mean number of colds per student.
+> Multiply each number of colds by its frequency: 0 × 8 = 0, 1 × 15 = 15, 2 × 14 = 28, 3 × 9 = 27, 4 × 4 = 16.
+> Add them up: 0 + 15 + 28 + 27 + 16 = 86 colds in total.
+> Divide by the number of students: 86 ÷ 50 = 1.72 colds per student.
+P: A **scatter diagram** plots two variables for each person or group, to see whether there is a **correlation**: whether one tends to rise (or fall) as the other rises. You'll use scatter diagrams for risk factors in the next lesson.
+!: "A sample of a few volunteers is fine." A small sample, or one where people choose themselves, may not represent the population: it should be large and chosen at random.
+NUM2@3: In a town of 20000 people, 150 new cases of a disease were recorded in a year. What is the incidence per 1000 people? | 7.5 | 0.01 | cases per 1000 | Incidence per 1000 = 150 ÷ 20000 × 1000 = 7.5 cases per 1000 people per year.
+M3@3: A study of a disease uses a sample of 20 people who volunteered at one gym. Why might the results be unreliable? | The sample is small and not random | The sample has too many different people | Scientists should never use samples | Gym members cannot catch any diseases | A small sample of volunteers from one place is unlikely to represent the whole population; a large random sample is better.
+NUM3@3: Using the cold data (0: 8, 1: 15, 2: 14, 3: 9, 4: 4), what percentage of the 50 students had 3 or more colds? | 26 | 0.1 | % | Students with 3 or more colds = 9 + 4 = 13. Percentage = 13 ÷ 50 × 100 = 26%.
+K: **Incidence** is the number of new cases in a population over time. Scientists study a large **random sample**, record it in a **frequency table**, and show it in a **bar chart**, **histogram** or **scatter diagram**.
+EXAM2#biology-u15-21-e1@1: Describe what is meant by health, and give two factors other than disease that can affect it. | 3 | Health is a state of physical and mental well-being. Other factors include diet, stress and life situations. | Health is physical and mental well-being ; Diet ; Stress ; Life situations (e.g. income, housing, access to healthcare) | Saying health just means having no disease ; Giving two diseases as the factors ; Describing only physical health |  | One mark for the definition, then one for each factor.
+EXAM3#biology-u15-21-e2@3: Explain how scientists should choose a sample to study how common a disease is in a country. | 3 | The sample should be large, so chance differences even out. It should be chosen at random, so everyone has the same chance of being picked. Then the sample is likely to represent the whole population, so the results can be applied to it. | A large sample ; Chosen at random ; → So it represents the whole population | Saying they should test only people who are ill ; Saying a small sample is enough ; Not explaining why randomness matters |  | Each feature of the sample should be linked to why it makes the results more trustworthy.
+EV: established | Health is defined as a state of physical, mental and social well-being, not merely the absence of disease (WHO); diet, stress and life situations affect health as well as disease.
+EV: established | Disease interactions: immune defects such as HIV raise the risk of infections; some viruses, such as HPV, can cause cancer; immune reactions can trigger allergies; serious physical illness raises the risk of depression.
+T: Health | A state of physical and mental well-being
+T: Communicable disease | A disease caused by a pathogen that can spread from person to person
+T: Non-communicable disease | A disease that can't be passed from one person to another
+T: Incidence | The number of new cases of a disease in a population over a period of time
+T: Sample | A smaller group studied to find out about a whole population
+T: Correlation | A link between two variables: as one changes, the other tends to change too
+Q: What is health? | A state of physical and mental well-being.
+Q: What causes communicable diseases? | Pathogens, such as bacteria and viruses.
+Q: How can a virus interact with a non-communicable disease? | Some viruses living in cells can trigger cancer.
+Q: What is the incidence of a disease? | The number of new cases in a population over a period of time.
+Q: What makes a good sample? | It is large and chosen at random, so it represents the population.
+Q: What chart is used for data in ranges? | A histogram.
+SUM: Health is physical and mental well-being; disease, diet, stress and life situations affect it.
+SUM: Diseases interact: immune defects, viruses, immune reactions and physical illness can lead to other diseases.
+SUM: Epidemiologists study large random samples and record incidence in frequency tables and charts.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.5 "Health issues" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: NHS, "Cancer": a condition in which cells in the body grow in an uncontrolled way | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cancer/
+
+## Risk factors and non-communicable diseases
+TIER: AI-checked
+S: Why do some people get heart disease or lung cancer and others don't? Scientists look for risk factors: things linked to a higher rate of a disease. This lesson explains how diet, smoking, alcohol and exercise affect the risk of non-communicable diseases, what those diseases cost, and how to read the data that links them.
+LV: GCSE · Foundation and Higher
+O: Describe what a risk factor is, and the difference between a correlation and a causal mechanism
+O: Explain how diet, exercise, smoking and alcohol affect the risk of non-communicable diseases, and their human and financial costs
+O: Interpret charts, tables and scatter diagrams about risk factors
+REQ: aqa-gcse-biology:4.2.2.6.b @1
+REQ: aqa-gcse-biology:4.2.2.6.c @1
+REQ: aqa-gcse-biology:4.2.2.6.d @1,2
+REQ: aqa-gcse-biology:4.2.2.6.e @1
+REQ: aqa-gcse-biology:4.2.2.6.a @2
+REQ: aqa-gcse-biology:4.2.2.6.f @3
+REQ: aqa-gcse-biology:4.2.2.6.g @3
+REQ: aqa-gcse-biology:4.2.2.6.h @3
+PRE: Health and disease
+H: Risk factors @1
+HOOK: Not every smoker gets lung cancer, and some people who have never smoked do. So how do scientists know that smoking causes it?
+P: A **risk factor** is something linked to a **higher rate** of a disease: people who have it are more likely to get the disease, though not certain to. Risk factors can be:
+- parts of a person's **lifestyle**, such as diet, smoking, drinking alcohol and how much exercise they take;
+- **substances** found in the **body**, or in the **environment** around the person, such as high blood cholesterol, or air pollution and ionising radiation.
+P: Finding a **correlation** (a link) between a risk factor and a disease doesn't prove one causes the other. For some risk factors scientists have also found a **causal mechanism**: they know *how* the factor causes the disease. For example, chemicals in tobacco smoke damage the DNA in lung cells. For others, a causal mechanism hasn't yet been proven.
+P: Most of these diseases have several causes, and it is the **interaction** of those factors that matters. Heart disease, for example, is more likely with a poor diet, smoking, too little exercise and a family history all together.
+!: "A risk factor means you will get the disease." It only raises the chance. Many people with a risk factor never get the disease, and some without it do.
+M1@1: What is a risk factor? | Something linked to an higher rate of a disease | Something that is certain to cause a disease | A pathogen that spreads a communicable disease | A treatment that reduces the rate of a disease | A risk factor is linked to a higher rate of a disease, but doesn't mean a person will definitely get it.
+K: A **risk factor** is linked to a **higher rate** of a disease. It may be part of a person's **lifestyle** or a **substance** in their body or surroundings. Some have a proven **causal mechanism**.
+H: Lifestyle and disease @2
+P: Proven effects of lifestyle risk factors include:
+- **Diet, smoking and exercise and cardiovascular disease:** a diet high in saturated fat raises blood cholesterol; smoking damages the artery walls and raises blood pressure; both speed up fatty build-up in the arteries. Regular exercise lowers blood pressure and cholesterol, reducing the risk.
+- **Obesity and Type 2 diabetes:** being very overweight is a major risk factor for **Type 2 diabetes**, in which the body's cells stop responding properly to insulin, the hormone made by the **pancreas**.
+- **Alcohol and the liver and brain:** alcohol is broken down in the **liver**, and drinking too much over a long time damages it (for example cirrhosis). Alcohol also affects **brain** function, slowing reactions, and heavy drinking over a long time can damage the brain.
+- **Smoking and lung disease:** tar in tobacco smoke contains **carcinogens**, which cause **lung cancer**; smoking also causes lung diseases such as bronchitis and emphysema.
+- **Smoking and alcohol and unborn babies:** smoking in pregnancy reduces the oxygen the fetus gets, raising the risk of low birth weight and premature birth; alcohol in pregnancy can damage the baby's brain and body (fetal alcohol spectrum disorder).
+- **Carcinogens**, including **ionising radiation** (such as X-rays, and ultraviolet light from the Sun on the skin), are risk factors in cancer.
+D: bio-gcse-risk-organs
+P: These diseases have big **human costs**: illness, pain, shorter lives, and grief for families. They also have **financial costs**:
+- to an **individual**: losing income if they can't work, or paying for care;
+- to a **local community**: carers' time, and pressure on local health services;
+- to a **nation**: the cost of treatment in the NHS, and lost working days;
+- **globally**: non-communicable diseases cause most deaths worldwide, and are rising in poorer countries.
+P: Lifestyle factors also change the **incidence** of these diseases at **local**, **national** and **global** levels. For example, areas where more people smoke, or where people have less money for a healthy diet, tend to have higher rates of heart disease and lung cancer; as smoking falls in a country, the rate of lung cancer there falls years later.
+!: "Only heavy drinkers and smokers get these diseases." The risk rises with how much someone smokes or drinks, but other factors, such as genes and the environment, also play a part.
+M2@2: Which organ is mainly damaged by drinking too much alcohol over a long time? | The liver | The lungs | The pancreas | The heart valves | Alcohol is broken down in the liver, and long-term heavy drinking damages it.
+MATCH2@2: Match each risk factor to a disease it is linked to. | Smoking = Lung cancer ; Obesity = Type 2 diabetes ; Alcohol = Liver damage ; Ionising radiation = Cancer | Smoking causes lung cancer, obesity raises the risk of Type 2 diabetes, alcohol damages the liver, and ionising radiation is a carcinogen.
+SA2@2: Explain why smoking during pregnancy can harm an unborn baby. | Smoking reduces the oxygen carried in the mother's blood, so the fetus gets less oxygen. This can cause low birth weight or premature birth. | Less oxygen reaches the fetus ; Low birth weight ; Premature birth
+K: **Diet, smoking and lack of exercise** raise the risk of **cardiovascular disease**; **obesity** of **Type 2 diabetes**; **alcohol** harms the **liver** and **brain**; **smoking** causes **lung cancer**; **carcinogens** such as **ionising radiation** cause cancer. These diseases have **human** and **financial costs**.
+H: Interpreting data on risk factors @3
+P: The same principles of **sampling** are applied to scientific data on risk factors. Studies of risk factors use large, **random samples**, so that the results represent the population and aren't distorted by chance. Researchers try to compare groups that differ only in the risk factor, for example smokers and non-smokers of the same ages.
+P: A **scatter diagram** plots one variable against another. If the points slope upwards, there is a **positive correlation**: as one increases, the other tends to increase. If they slope downwards, the correlation is negative. Points scattered with no pattern show no correlation.
+P: Example (made-up data): eight groups of people who smoke different numbers of cigarettes a day, from 0 to 40. The more a group smokes, the more cases of lung cancer there are per 1000 people: the points slope upwards, a positive correlation.
+D: bio-gcse-smoking-scatter
+P: Example (made-up data): the percentage of people with Type 2 diabetes in four groups with different body mass index (BMI): under 25, 3%; 25 to 29.9, 7%; 30 to 34.9, 14%; 35 and over, 22%. A higher BMI means a person is heavier for their height.
+D: bio-gcse-bmi-diabetes
+P: You may need to translate between graphical and numerical forms: extract the values from a graph or chart into a table, or plot the numbers from a table as a graph.
+X: How many times more common is Type 2 diabetes in the group with a BMI of 35 and over than in the group under 25?
+> Divide the two percentages: 22 ÷ 3 = 7.33.
+> So it is about 7 times more common in the heaviest group.
+!: "A correlation proves that one thing causes the other." A correlation only shows a link. Scientists need other evidence, such as a causal mechanism, to show causation.
+NUM2@3: In a sample of 400 smokers, 36 developed a lung disease. In a sample of 400 non-smokers, 6 did. How many times more common was the disease in smokers? | 6 | 0 | times | Rate in smokers = 36 ÷ 400 = 0.09. Rate in non-smokers = 6 ÷ 400 = 0.015. Ratio = 0.09 ÷ 0.015 = 6 times more common.
+M3@3: A scatter diagram shows that people who eat more fast food tend to have higher blood pressure. What can you conclude? | There is a positive correlation between the two | Fast food is proved to cause high blood pressure | High blood pressure makes people eat fast food | There is no link between the two variables | The points show a positive correlation. On its own, this doesn't prove that one causes the other.
+K: Risk factor studies use large **random samples**. A **scatter diagram** shows whether two variables are **correlated**, but a correlation alone doesn't prove **causation**.
+EXAM4#biology-u15-22-e1@2: Explain how diet, smoking and exercise affect the risk of cardiovascular disease. | 4 | A diet high in saturated fat raises blood cholesterol, which speeds up the build-up of fatty material in the arteries. Smoking damages the artery walls and raises blood pressure, which also speeds up the build-up. Regular exercise lowers blood pressure and cholesterol, so it reduces the risk. So a poor diet and smoking increase the risk of cardiovascular disease, and exercise lowers it. | A high-fat diet raises blood cholesterol ; Smoking damages arteries and raises blood pressure ; → Both speed up fatty build-up in the arteries ; Exercise lowers blood pressure and cholesterol, reducing the risk | Saying smoking causes cardiovascular disease only through lung cancer ; Saying exercise raises cholesterol ; Listing the factors without saying how they work |  | Each factor needs an effect on the body, linked to the build-up of fatty material.
+EXAM3#biology-u15-22-e2@3: Evaluate whether a study showing that people who smoke more cigarettes a day have a higher rate of lung cancer proves that smoking causes lung cancer. | 3 | The data show a positive correlation between the number of cigarettes and the rate of lung cancer. A correlation alone doesn't prove causation. But a causal mechanism is known: carcinogens in tobacco smoke damage the DNA in lung cells. So, with this mechanism, the evidence does show that smoking causes lung cancer. | The data show a positive correlation ; A correlation alone doesn't prove causation ; A causal mechanism is known (carcinogens in smoke damage DNA), so it does cause lung cancer | Saying a correlation always proves causation ; Saying smokers will definitely get lung cancer ; Not reaching a conclusion |  | Separate the correlation from the mechanism, then reach a conclusion.
+EV: established | Risk factors for cardiovascular disease include smoking, high blood pressure, high cholesterol, diabetes and inactivity; obesity is a major risk factor for Type 2 diabetes.
+EV: established | Long-term heavy drinking damages the liver; alcohol in pregnancy can cause fetal alcohol spectrum disorder; smoking in pregnancy raises the risk of premature birth and low birth weight.
+EV: established | Tobacco smoke contains carcinogens and causes lung cancer; ionising radiation and UV light are carcinogens.
+T: Risk factor | Something linked to an higher rate of a disease
+T: Causal mechanism | The way in which a factor actually causes a disease
+T: Carcinogen | Something that can cause cancer, such as chemicals in tobacco smoke or ionising radiation
+T: Positive correlation | As one variable increases, the other tends to increase too
+Q: What is a risk factor? | Something linked to an higher rate of a disease.
+Q: What two kinds of risk factor are there? | Parts of a person's lifestyle, and substances in their body or surroundings.
+Q: Which disease is obesity a risk factor for? | Type 2 diabetes.
+Q: Which organs does alcohol damage? | The liver and the brain.
+Q: Does a correlation prove causation? | No: it shows a link, but a causal mechanism is needed to show causation.
+Q: Name a carcinogen. | Ionising radiation, or chemicals in tobacco smoke.
+SUM: A risk factor is linked to an higher rate of a disease; some have a proven causal mechanism.
+SUM: Diet, smoking, exercise, obesity, alcohol and carcinogens affect the risk of non-communicable diseases.
+SUM: These diseases have human and financial costs, from individuals to the whole world.
+SUM: Scatter diagrams show correlations, but a correlation alone doesn't prove causation.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.6 "Risk factors" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: NHS, "Coronary heart disease": fatty deposits in the coronary arteries; risk raised by smoking, alcohol, high cholesterol, high blood pressure and diabetes | guidance | 2026-12-06 | https://www.nhs.uk/conditions/coronary-heart-disease/
+SRC: NHS, "Alcohol-related liver disease (ARLD)": the liver is damaged by drinking too much alcohol over a long time | guidance | 2026-12-06 | https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/
+SRC: NHS, "Foetal alcohol spectrum disorder": alcohol drunk in pregnancy can damage the baby's brain and body | guidance | 2026-12-06 | https://www.nhs.uk/conditions/foetal-alcohol-spectrum-disorder/
+SRC: NHS, "Stop smoking in pregnancy": smoking in pregnancy reduces the oxygen the baby gets and raises the risk of premature birth and low birth weight | guidance | 2026-12-06 | https://www.nhs.uk/pregnancy/keeping-well/stop-smoking/
+SRC: NHS, "Type 2 diabetes": being overweight or obese raises the risk | guidance | 2026-12-06 | https://www.nhs.uk/conditions/type-2-diabetes/
+
+## Cancer
+TIER: AI-checked
+S: Your cells divide only when new cells are needed, for growth and repair. In cancer, that control is lost. This lesson explains how changes in cells cause uncontrolled growth and division, the difference between benign and malignant tumours, how cancers spread, and the lifestyle and genetic risk factors for cancer.
+LV: GCSE · Foundation and Higher
+O: Explain how changes in a cell's genes can make it divide out of control, causing cancer
+O: Describe the difference between benign and malignant tumours, and how cancers spread
+O: Describe the lifestyle and genetic risk factors for cancer
+REQ: aqa-gcse-biology:4.2.2.7.a @1
+REQ: aqa-gcse-biology:4.2.2.7.b @2
+REQ: aqa-gcse-biology:4.2.2.7.c @2
+REQ: aqa-gcse-biology:4.2.2.7.d @3
+PRE: Risk factors and non-communicable diseases
+H: Uncontrolled cell division @1
+HOOK: A cut on your skin heals and then your skin cells stop dividing. What would happen if they didn't stop?
+P: **Normal cells** divide by mitosis only when new cells are needed, for growth or to repair damage, and then they stop.
+P: In **cancer**, **changes in cells** (changes to their genes, in their DNA) cause **uncontrolled growth and division**. A **changed cell** keeps dividing when it shouldn't, and its daughter cells do the same. The result is a mass of abnormal cells called a **tumour**.
+D: bio-gcse-tumour-growth
+!: "All tumours are cancers." A tumour is any mass of abnormal cells from uncontrolled division. Only malignant tumours are cancers; benign tumours are not.
+M1@1: What is cancer the result of? | Changes in cells causing uncontrolled division | Cells that stop dividing completely and die | An infection by bacteria that grow in the blood | Cells that divide only when needed for repair | Changes in cells cause the uncontrolled growth and division of cancer.
+K: In **cancer**, **changes in cells** cause **uncontrolled growth and division**, forming a **tumour**.
+H: Benign and malignant tumours @2
+P: There are two kinds of tumour:
+- A **benign tumour** is a growth of abnormal cells that stays **in one area**, usually inside a **membrane**. It doesn't invade other parts of the body. Benign tumours can still be harmful if they press on an organ, such as the brain, but they are **not cancer**.
+- A **malignant tumour** is a **cancer**. Its cells **invade** the tissues around it, and can break away, get into a **blood vessel**, and spread to other parts of the body in the blood (or lymph).
+D: bio-gcse-benign-malignant
+P: Cells carried away in the blood can settle in other organs and grow into new tumours there, called **secondary tumours**. The tumour where the cancer started is the **primary tumour**. For example, a lung cancer can spread to the liver, the brain or the bones.
+D: bio-gcse-secondary-tumours
+!: "Benign tumours spread round the body." Benign tumours stay in one place, usually inside a membrane. It is malignant tumours whose cells spread in the blood and form secondary tumours.
+M2@2: Which describes a malignant tumour? | Its cells invade nearby tissues and spread | It is held inside a membrane in one place | It is a growth that is never harmful | It is a mass of normal, healthy cells | Malignant tumours are cancers: their cells invade nearby tissues and spread in the blood to form secondary tumours.
+SEQ2@2: Put these steps in the order a cancer spreads. | A cell's genes change ; The cell divides out of control and forms a tumour ; Cells invade nearby tissues ; Cells are carried in the blood ; Secondary tumours form in other organs | Changes in a cell cause uncontrolled division, forming a malignant tumour whose cells invade tissues, travel in the blood and form secondary tumours.
+SA2@2: Explain how a malignant tumour can lead to secondary tumours. | Cells from the malignant tumour invade nearby tissues and get into the blood. The blood carries them to other parts of the body, where they settle and divide to form secondary tumours. | Cells invade nearby tissues ; They are carried in the blood ; They settle elsewhere and form secondary tumours
+K: A **benign tumour** stays in **one area**, usually inside a **membrane**, and is not cancer. A **malignant tumour** is a **cancer**: its cells **invade** neighbouring tissues and spread in the **blood** to form **secondary tumours**.
+H: Risk factors for cancer @3
+P: Scientists have identified **lifestyle risk factors** for different types of cancer:
+- **Smoking:** the main cause of lung cancer, and linked to cancers of the mouth, throat and bladder.
+- **Obesity:** linked to bowel, liver and kidney cancer, among others.
+- **Alcohol:** linked to cancers of the mouth, throat, liver and breast.
+- **UV light** from the Sun or sunbeds: causes skin cancer.
+- **Viral infection:** for example, infection with HPV can cause cervical cancer.
+P: Some cancers also have **genetic risk factors**: people can inherit faulty versions of certain genes from their parents. For example, inheriting faulty BRCA genes greatly raises the risk of breast and ovarian cancer.
+P: Cancer is usually caused by a combination of factors, so having a risk factor raises the chance of cancer but doesn't make it certain.
+!: "Cancer is always inherited." Some people inherit genes that raise their risk, but most cancers are linked to changes that happen during a person's life, many to lifestyle factors.
+M3@3: Which is a genetic risk factor for cancer? | Inheriting faulty BRCA genes | Spending long periods on a sunbed | Smoking twenty cigarettes a day | Drinking a lot of alcohol each week | Inherited faulty BRCA genes raise the risk of breast and ovarian cancer. Sunbeds, smoking and alcohol are lifestyle risk factors.
+MS3@3: Which are lifestyle risk factors for cancer? | Smoking ; Obesity ; UV light from sunbeds | Inheriting faulty BRCA genes ; Being the child of a parent with cancer ; Having a benign tumour | Smoking, obesity and UV exposure are lifestyle risk factors. Inherited genes are genetic risk factors, and a benign tumour is not cancer.
+K: Cancer has **lifestyle risk factors** (smoking, obesity, alcohol, UV light, some viral infections) and, for some cancers, **genetic risk factors** (inherited faulty genes).
+EXAM3#biology-u15-23-e1@2: Compare benign and malignant tumours. | 3 | Both are masses of abnormal cells formed by uncontrolled cell division. A benign tumour stays in one area, usually inside a membrane, and doesn't invade other tissues. A malignant tumour is a cancer: its cells invade neighbouring tissues and spread in the blood to form secondary tumours. | Both form from uncontrolled cell division ; Benign: stays in one area, inside a membrane, doesn't spread ; Malignant: invades tissues and spreads in the blood to form secondary tumours | Saying benign tumours are cancers ; Saying benign tumours spread in the blood ; Describing only one type of tumour |  | A comparison needs a similarity or difference of both types, side by side.
+EXAM2#biology-u15-23-e2@3: Give two lifestyle risk factors and one genetic risk factor for cancer. | 3 | Lifestyle risk factors include smoking and UV light from sunbeds. A genetic risk factor is inheriting faulty BRCA genes. | Smoking ; UV light (or obesity, alcohol, viral infection) ; Inherited faulty genes, e.g. BRCA | Giving a treatment instead of a risk factor ; Calling smoking a genetic risk factor ; Saying all cancer is inherited |  | Two marks for lifestyle factors, one for a genetic factor.
+EV: established | Cancer is a condition in which cells grow in an uncontrolled way; it results from changes (mutations) to genes that control the cell cycle.
+EV: established | Malignant tumours invade nearby tissue and can spread through the blood and lymph to form secondary tumours; benign tumours do not spread.
+EV: established | Smoking, obesity, alcohol, UV radiation and some infections such as HPV are cancer risk factors; inherited BRCA1 and BRCA2 variants raise the risk of breast and ovarian cancer.
+T: Cancer | A disease in which changes in cells cause uncontrolled growth and division
+T: Tumour | A mass of abnormal cells formed by uncontrolled cell division
+T: Benign tumour | A tumour that stays in one area, usually inside a membrane, and is not cancer
+T: Malignant tumour | A cancerous tumour whose cells invade tissues and spread to form secondary tumours
+T: Secondary tumour | A new tumour formed where cancer cells carried in the blood settle
+Q: What is cancer? | Uncontrolled growth and division of cells, caused by changes in the cells.
+Q: What is a tumour? | A mass of abnormal cells formed by uncontrolled division.
+Q: What is a benign tumour? | A tumour that stays in one area, usually in a membrane, and doesn't spread.
+Q: How do malignant tumours spread? | Their cells invade nearby tissues and travel in the blood to form secondary tumours.
+Q: Give a genetic risk factor for cancer. | Inheriting faulty genes, such as BRCA genes.
+SUM: In cancer, changes in cells cause uncontrolled growth and division.
+SUM: Benign tumours stay in one area; malignant tumours invade tissues and spread in the blood to form secondary tumours.
+SUM: Cancer has lifestyle and genetic risk factors.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.7 "Cancer" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: NHS, "Cancer": a condition in which cells in the body grow in an uncontrolled way | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cancer/
+SRC: OpenStax, Concepts of Biology, section 6.3 "Cancer and the Cell Cycle": cancer results from mutations in genes that regulate the cell cycle, leading to uncontrolled cell division | secondary | 2026-12-06 | https://openstax.org/books/concepts-biology/pages/6-3-cancer-and-the-cell-cycle
+
+## Plant tissues and the leaf
+TIER: AI-checked
+S: A leaf looks thin and simple, but a slice through one shows several tissues stacked in layers, each suited to a different job. This lesson describes the plant tissues, explains how the structure of each layer of a leaf suits its function in photosynthesis and gas exchange, and shows how guard cells open and close the stomata.
+LV: GCSE · Foundation and Higher
+O: Name the main plant tissues and say where they are found
+O: Explain how the structure of each tissue in a leaf is related to its function
+O: Describe how stomata and guard cells control gas exchange and water loss
+REQ: aqa-gcse-biology:4.2.3.1.b @1
+REQ: aqa-gcse-biology:4.2.3.1.c @2
+REQ: aqa-gcse-biology:4.2.3.1.a @2
+REQ: aqa-gcse-biology:4.2.3.2.i @3
+PRE: Organisation and the digestive system
+H: Plant tissues @1
+HOOK: A leaf is only about a quarter of a millimetre thick, yet it holds about five layers of different cells. Why would a leaf need so many?
+P: Plants, like animals, are built from **tissues**: groups of similar cells that work together to do a job. The main plant tissues are:
+- **epidermal tissues**, which cover the surfaces of the plant;
+- **palisade mesophyll** and **spongy mesophyll**, in the leaf, where photosynthesis happens;
+- **xylem** and **phloem**, the transport tissues;
+- **meristem tissue**, at the **growing tips** of roots and shoots, where cells divide to make new cells that can differentiate into any type of plant cell.
+D: bio-gcse-meristems
+P: Several tissues working together form an **organ**. The **leaf** is a plant organ, and so are the stem and the roots.
+!: "A leaf is a tissue." A leaf is an organ: it is made of several different tissues (epidermis, mesophyll, xylem and phloem) working together.
+M1@1: Where in a plant is meristem tissue? | At the growing tips of roots and shoots | Only inside the leaves of a plant | In the waxy layer covering each leaf | Between the xylem and the phloem in roots | Meristem tissue is at the tips of roots and shoots, where cells keep dividing so the plant can grow.
+MATCH1@1: Match each tissue to where it is found. | Palisade mesophyll = Near the top of the leaf ; Meristem = Growing tips of roots and shoots ; Epidermis = Covering the plant's surfaces ; Xylem = In the veins of leaves, and in stems and roots | Each tissue is found where its job is done: palisade cells where the light is, meristems where the plant grows, epidermis on the outside, xylem throughout the plant.
+K: Plant **tissues** include **epidermal** tissues, **xylem**, **phloem**, **palisade** and **spongy mesophyll**, and **meristem** tissue at the growing tips. The **leaf** is an **organ**.
+H: The tissues of a leaf @2
+P: A leaf is adapted for **photosynthesis**: it must absorb light, take in carbon dioxide, and get water. In cross-section, from top to bottom:
+- **Waxy cuticle:** a waterproof layer on top that reduces water loss by evaporation.
+- **Upper epidermis:** a single layer of **transparent** cells with no chloroplasts, so light passes straight through to the cells below.
+- **Palisade mesophyll:** tall, tightly packed cells **full of chloroplasts**, near the top of the leaf where the light is brightest. Most photosynthesis happens here.
+- **Spongy mesophyll:** rounded, loosely packed cells with large **air spaces** between them, so carbon dioxide and oxygen can **diffuse** quickly through the leaf. The air spaces also give a large surface area for gas exchange.
+- **Xylem and phloem**, in the veins: xylem brings water and mineral ions to the leaf, and phloem carries away the sugars it makes.
+- **Lower epidermis:** contains most of the **stomata**, the pores that let gases in and out, each surrounded by two **guard cells**.
+D: bio-gcse-leaf-section
+!: "The epidermis is where most photosynthesis happens." The epidermis is transparent and has (almost) no chloroplasts. Most photosynthesis happens in the palisade mesophyll just below it.
+M2@2: Why are the palisade mesophyll cells near the top of the leaf? | They get the most light for photosynthesis | They need to lose water to the air quickly | They protect the leaf from being eaten | They let gases into the leaf through pores | Near the top they receive the most light, and they are packed with chloroplasts, so most photosynthesis happens there.
+M3@2: How does the spongy mesophyll help gas exchange? | Its air spaces let gases diffuse quickly | Its cells are packed tightly with no gaps | It has a waxy layer that lets gases in | It pumps air through the leaf's veins | Air spaces between the loosely packed cells let carbon dioxide and oxygen diffuse quickly through the leaf, and give a large surface area.
+SA2@2: Explain how the upper epidermis and the palisade mesophyll are adapted for photosynthesis. | The upper epidermis is thin and transparent, so light passes through it to the cells below. The palisade mesophyll cells are packed with chloroplasts and are near the top of the leaf, so they absorb a lot of light. | Upper epidermis is transparent, so light passes through ; Palisade cells have many chloroplasts ; Palisade cells are near the top, where they get the most light
+K: **Waxy cuticle** cuts water loss; the **upper epidermis** is transparent; the **palisade mesophyll** is packed with chloroplasts; the **spongy mesophyll** has **air spaces** for diffusion; **xylem** and **phloem** carry water and sugars; the **lower epidermis** has the **stomata**.
+H: Stomata and guard cells @3
+P: Each **stoma** (plural stomata) is a tiny pore, surrounded by a pair of **guard cells**. Stomata let **carbon dioxide** diffuse into the leaf for photosynthesis, and let **oxygen** and **water vapour** diffuse out. So their job is to control **gas exchange** and **water loss**.
+P: Guard cells change shape to open and close the stoma:
+- When the guard cells take in water by osmosis they become **turgid** (swollen). Their inner walls are thicker, so they bend apart and the stoma **opens**. This usually happens in the light, when the plant needs carbon dioxide.
+- When the guard cells lose water they become **flaccid** and straighten, and the stoma **closes**. This happens in the dark, or when the plant is short of water, which reduces water loss.
+D: bio-gcse-stomata
+P: Most stomata are on the **lower** surface of the leaf, which is cooler and shaded, so less water evaporates from them.
+!: "Stomata are only there to let water out." Stomata are needed to let carbon dioxide in for photosynthesis; losing water vapour is the price the plant pays for that.
+M2@3: What makes a stoma open? | The guard cells take in water and swell | The guard cells lose water and shrink | The waxy cuticle melts in the warm sun | The xylem pushes the pore open with water | When guard cells take in water they become turgid and bend apart, opening the stoma.
+MS3@3: Which are jobs of the stomata and guard cells? | Letting carbon dioxide into the leaf ; Controlling how much water vapour is lost | Making sugars by photosynthesis ; Carrying water up from the roots ; Storing starch for the winter | Stomata let carbon dioxide in and oxygen and water vapour out, and the guard cells control this by opening and closing them.
+K: **Guard cells** open and close the **stomata**, controlling **gas exchange** and **water loss**. Turgid guard cells open the stoma; flaccid ones close it.
+EXAM4#biology-u15-27-e1@2: Explain how the structure of a leaf is adapted for photosynthesis. | 4 | The upper epidermis is transparent, so light reaches the cells below. The palisade mesophyll cells are packed with chloroplasts and are near the top, so they absorb a lot of light. The spongy mesophyll has air spaces, so carbon dioxide can diffuse to the cells quickly. Stomata let carbon dioxide into the leaf, and xylem brings water. | Transparent upper epidermis lets light through ; Palisade cells packed with chloroplasts, near the top ; Air spaces in the spongy mesophyll let carbon dioxide diffuse ; Stomata let carbon dioxide in (or xylem brings water) | Saying photosynthesis happens mainly in the epidermis ; Saying stomata let oxygen in for photosynthesis ; Naming tissues without saying how they help |  | Each mark is for a feature linked to how it helps photosynthesis.
+EXAM3#biology-u15-27-e2@3: Describe how guard cells open and close a stoma. | 3 | When the guard cells take in water they become turgid, bend apart and open the stoma. When they lose water they become flaccid, and the stoma closes. This controls gas exchange and water loss. | Guard cells take in water and become turgid ; → They bend apart and open the stoma ; Losing water makes them flaccid, and the stoma closes | Saying the stoma itself is a cell ; Saying stomata open in the dark to save water ; Not mentioning water moving in or out |  | Link the water content of the guard cells to whether the stoma is open or closed.
+EV: established | The mesophyll of most leaves has a palisade layer of tightly packed columnar cells above a spongy layer of loosely packed cells; stomata on the leaf underside allow gas exchange; a waxy cuticle reduces water loss.
+EV: established | Guard cells open the stoma when they take up water and become turgid, and close it when they lose water.
+T: Tissue | A group of similar cells that work together to do a job
+T: Palisade mesophyll | Tall leaf cells, packed with chloroplasts, where most photosynthesis happens
+T: Spongy mesophyll | Loosely packed leaf cells with air spaces for gas exchange
+T: Stoma | A pore in the leaf surface that lets gases in and out (plural stomata)
+T: Guard cells | A pair of cells that open and close a stoma
+T: Meristem | Tissue at the growing tips of roots and shoots, where cells divide
+Q: Name four plant tissues. | Epidermis, palisade mesophyll, spongy mesophyll, xylem, phloem, meristem (any four).
+Q: Where does most photosynthesis happen? | In the palisade mesophyll.
+Q: What is the waxy cuticle for? | To reduce water loss from the leaf.
+Q: Why does the spongy mesophyll have air spaces? | So gases can diffuse quickly through the leaf.
+Q: What do guard cells do? | Open and close the stomata, to control gas exchange and water loss.
+SUM: Plant tissues include epidermis, palisade and spongy mesophyll, xylem, phloem and meristem; the leaf is an organ.
+SUM: Each layer of a leaf is adapted to its job in photosynthesis or gas exchange.
+SUM: Guard cells open and close the stomata, controlling gas exchange and water loss.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.2.3.1 "Plant tissues" and 4.2.3.2 "Plant organ system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 30.4 "Leaves": upper and lower epidermis; columnar, tightly packed palisade cells above loosely packed spongy cells; stomata on the underside for gas exchange; guard cells; a waxy cuticle to minimise water loss | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-4-leaves
+
+## Transport in plants
+TIER: AI-checked
+S: A tall tree has to lift water tens of metres from its roots to its leaves, and send sugars from its leaves down to its roots. This lesson shows how roots, stem and leaves work together as an organ system, and how root hair cells, xylem and phloem suit their jobs of moving water, mineral ions and sugars around the plant.
+LV: GCSE · Foundation and Higher
+O: Describe the roots, stem and leaves as an organ system for transport
+O: Explain how root hair cells and xylem are adapted to take in and carry water and mineral ions
+O: Explain how phloem is adapted to carry dissolved sugars, in translocation
+REQ: aqa-gcse-biology:4.2.3.2.e @1
+REQ: aqa-gcse-biology:4.2.3.2.g @2
+REQ: aqa-gcse-biology:4.2.3.2.h @2
+REQ: aqa-gcse-biology:4.2.3.2.j @3
+REQ: aqa-gcse-biology:4.2.3.2.k @3
+REQ: aqa-gcse-biology:4.2.3.2.a @2,3
+PRE: Plant tissues and the leaf
+H: A plant organ system @1
+HOOK: You can water a pot plant only at its roots, yet within an hour the leaves at the top have the water. How does it get there?
+P: The **roots**, **stem** and **leaves** of a plant together form a plant **organ system**, which moves substances around the plant:
+- The roots take in **water** and **mineral ions** from the soil.
+- The stem holds the leaves up to the light, and carries the transport tissues.
+- The leaves make **sugars** by photosynthesis.
+P: Two transport tissues run through all three organs. **Xylem** carries water and mineral ions **upwards**, from the roots to the stem and leaves. **Phloem** carries dissolved sugars from the leaves to every other part of the plant, **both up and down**.
+D: bio-gcse-plant-transport
+!: "Xylem and phloem both carry water and sugars both ways." Xylem carries water and mineral ions one way, up from the roots. Phloem carries dissolved sugars, and can carry them up or down.
+M1@1: What does xylem carry? | Water and mineral ions | Dissolved sugars | Oxygen and carbon dioxide | Starch and proteins | Xylem carries water and mineral ions from the roots up to the stem and leaves.
+K: The **roots**, **stem** and **leaves** form an **organ system** for transport. **Xylem** carries water and mineral ions up; **phloem** carries dissolved sugars up and down.
+H: Root hair cells and xylem @2
+P: **Root hair cells** grow on the outside of roots near their tips. Each has a long, thin **root hair** that sticks out into the soil. They are adapted for taking in water and mineral ions efficiently:
+- The root hairs give the roots a huge **surface area** for absorption.
+- Water moves in by **osmosis**, from the dilute soil water into the more concentrated cell sap.
+- **Mineral ions** are usually more concentrated inside the cell than in the soil, so they are taken in by **active transport**, against the concentration gradient. Root hair cells have many **mitochondria** to release the energy this needs.
+D: bio-gcse-root-hair-cell
+P: **Xylem** tissue carries water and mineral ions from the roots up through the stem to the leaves. Its structure suits this job:
+- Xylem cells are **dead**, and joined end to end with **no end walls** between them, forming long, continuous **hollow tubes** that water flows through easily.
+- Their walls are **strengthened by lignin**, which stops the tubes collapsing and helps support the plant.
+P: The flow of water up the xylem, from the roots to the leaves, is called the **transpiration stream**. You'll see what drives it in the next lesson.
+D: bio-gcse-xylem
+!: "Root hair cells take in mineral ions by osmosis." Osmosis is only the movement of water. Mineral ions are taken in by active transport, which uses energy, because they move against their concentration gradient.
+M2@2: How do root hair cells take in mineral ions from the soil? | By active transport, using energy | By osmosis, down a water gradient | By diffusion from the cell into the soil | By the xylem pulling them out of the soil | Mineral ions are more concentrated inside the root hair cell, so they are taken in against the gradient by active transport.
+M3@2: Why are there no end walls between xylem cells? | So water can flow through a continuous tube | So the cells can divide to make new xylem | So sugars can pass from cell to cell | So that the lignin can be broken down | With no end walls, xylem forms long hollow tubes that water and mineral ions flow through easily.
+SA2@2: Explain how xylem is adapted to transport water. | Xylem cells are dead and have no end walls, forming hollow tubes that water flows through. Their walls are strengthened with lignin, so the tubes don't collapse and they support the plant. | Hollow tubes ; No end walls, so water flows through ; Walls strengthened by lignin
+K: **Root hair cells** have a large **surface area**, use **osmosis** for water and **active transport** for mineral ions. **Xylem** is made of **hollow tubes** with no end walls, **strengthened by lignin**.
+H: Phloem and translocation @3
+P: **Phloem** tissue carries **dissolved sugars**, made in the leaves by photosynthesis, to the rest of the plant. Sugars are used straight away, for respiration and growth, or **stored**, for example as starch in roots, seeds and tubers. The movement of dissolved food molecules through the phloem is called **translocation**.
+P: Phloem is adapted for this:
+- It is made of tubes of **elongated** (long) living cells.
+- The ends of these cells are **sieve plates**, end walls with **pores** in them, so **cell sap** can flow from one phloem cell to the next.
+- Each tube cell has a **companion cell** beside it, which supplies the energy it needs.
+D: bio-gcse-phloem
+!: "Phloem only carries sugars downwards." Translocation goes wherever the sugars are needed: down to roots for storage, or up to growing tips, flowers and fruits.
+M2@3: What is translocation? | The movement of dissolved sugars through the phloem | The movement of water through the xylem | The loss of water vapour from the leaves | Taking in mineral ions by active transport | Translocation is the movement of dissolved food molecules, such as sugars, through phloem tissue.
+MATCH2@3: Match each structure to its feature. | Xylem = Hollow tubes strengthened by lignin ; Phloem = Elongated living cells with pores in their end walls ; Root hair cell = Long, thin extension that increases surface area | Xylem is a dead, lignified tube; phloem is a column of living cells joined by sieve plates; root hair cells are long and thin for absorption.
+K: **Phloem** carries **dissolved sugars** from the leaves for immediate use or storage: **translocation**. It is made of **elongated** cells with **pores in their end walls** (sieve plates).
+EXAM4#biology-u15-28-e1@2: Compare the structure and function of xylem and phloem. | 4 | Xylem carries water and mineral ions, up from the roots; phloem carries dissolved sugars, both up and down. Xylem is made of dead cells forming hollow tubes with no end walls, strengthened by lignin. Phloem is made of living, elongated cells, with pores in their end walls so cell sap can move between them. | Xylem carries water and mineral ions; phloem carries dissolved sugars ; Xylem: one way, up; phloem: up and down ; Xylem: dead hollow tubes with no end walls, strengthened by lignin ; Phloem: living elongated cells with pores in the end walls | Saying xylem carries sugars ; Saying phloem cells are dead ; Describing only one tissue |  | A comparison needs both tissues, side by side, for each feature.
+EXAM3#biology-u15-28-e2@2: Explain how root hair cells are adapted for taking in water and mineral ions. | 3 | Root hairs are long and thin, giving a large surface area for absorption. Water moves in by osmosis. Mineral ions are taken in by active transport, so the cells have many mitochondria to release energy. | Large surface area ; Water taken in by osmosis ; Mineral ions by active transport, using energy from many mitochondria | Saying mineral ions move in by osmosis ; Saying root hair cells photosynthesise ; Naming features without saying how they help |  | Link each feature to the process it helps.
+EV: established | Water and minerals move from the roots up the xylem; xylem vessels are dead, hollow and lignified, with no end walls; root hairs increase surface area for absorption.
+EV: established | Phloem sieve-tube elements are joined by sieve plates with pores that allow translocation of phloem sap; companion cells supply them with energy; sugars move from sources (leaves) to sinks (roots, growing tips, fruits).
+T: Xylem | Tissue of hollow tubes, strengthened by lignin, that carries water and mineral ions up the plant
+T: Phloem | Tissue of living cells that carries dissolved sugars around the plant
+T: Translocation | The movement of dissolved sugars through the phloem
+T: Root hair cell | A root cell with a long, thin extension that takes in water and mineral ions
+T: Lignin | A tough substance that strengthens the walls of xylem
+Q: Which organs form the plant's transport system? | The roots, stem and leaves.
+Q: What does phloem carry? | Dissolved sugars, both up and down the plant.
+Q: How is water taken into root hair cells? | By osmosis.
+Q: What strengthens xylem? | Lignin.
+Q: What is translocation? | The movement of dissolved sugars through the phloem.
+Q: How does cell sap move between phloem cells? | Through pores in the end walls (sieve plates).
+SUM: Roots, stem and leaves form an organ system for transport.
+SUM: Root hair cells absorb water by osmosis; they take in mineral ions by active transport.
+SUM: Xylem is hollow tubes strengthened by lignin, carrying water and mineral ions up.
+SUM: Phloem carries dissolved sugars up and down: translocation.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.3.2 "Plant organ system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": water moves up the xylem, pulled by transpiration; phloem sieve-tube elements connected by sieve plates with pores; companion cells; translocation of sugars from sources to sinks | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
+SRC: OpenStax, Biology 2e, section 30.3 "Roots": root hairs increase the surface area for absorbing water and minerals | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-3-roots
+
+## Transpiration
+TIER: AI-checked
+S: A large tree can lose hundreds of litres of water in a day, almost all of it as water vapour from its leaves. This lesson explains transpiration and how it pulls water up the plant, how temperature, humidity, air movement and light intensity change its rate, and how to measure the rate with a potometer.
+LV: GCSE · Foundation and Higher
+O: Describe the process of transpiration and the transpiration stream
+O: Explain how the rate of transpiration is changed by temperature, humidity, air movement and light intensity
+O: Calculate and interpret rates of transpiration from measurements and graphs
+REQ: aqa-gcse-biology:4.2.3.2.f @1
+REQ: aqa-gcse-biology:4.2.3.2.b @2
+REQ: aqa-gcse-biology:4.2.3.2.c @3
+REQ: aqa-gcse-biology:4.2.3.2.d @3
+PRE: Transport in plants
+H: The transpiration stream @1
+HOOK: There is no pump in a plant, yet water climbs to the top of trees 100 metres tall. What pulls it up?
+P: **Transpiration** is the loss of water vapour from the leaves of a plant:
+- Water moves out of the **mesophyll cells** and **evaporates** into the air spaces inside the leaf.
+- The water vapour **diffuses** out of the leaf through the **stomata**, into the air.
+P: As water is lost from the leaves, more water is drawn out of the xylem in the leaf to replace it. This pulls a continuous column of water up the xylem from the roots, and more water enters the **root hair cells** from the soil by osmosis. This flow, from the roots up the stem to the leaves and out into the air, is the **transpiration stream**.
+D: bio-gcse-transpiration-stream
+P: The transpiration stream brings the leaves the water they need for photosynthesis and keeps their cells turgid, carries mineral ions up from the roots, and cools the leaves as water evaporates.
+P: So the plant's two kinds of transport work differently: **transpiration** moves water and mineral ions up the xylem, while **translocation** moves dissolved sugars through the phloem, up or down.
+!: "The roots pump water up to the leaves." Water is mainly pulled up from above: evaporation from the leaves draws water up the xylem, like sucking on a straw.
+SEQ1@1: Put the steps of the transpiration stream in order. | Water enters root hair cells by osmosis ; Water moves up the xylem ; Water moves into the mesophyll cells ; Water evaporates into the air spaces ; Water vapour diffuses out through the stomata | Water enters at the roots, travels up the xylem, reaches the leaf cells, evaporates, and leaves through the stomata as vapour.
+M1@1: What is transpiration? | The loss of water vapour from the leaves | The movement of sugars in the phloem | The uptake of mineral ions by roots | The making of glucose in the leaves | Transpiration is the evaporation and diffusion of water vapour out of a plant's leaves, mainly through the stomata.
+K: **Transpiration** is the loss of **water vapour** from leaves, by **evaporation** and **diffusion** through the **stomata**. It pulls water up the **xylem** in the **transpiration stream**.
+H: What changes the rate of transpiration? @2
+P: Anything that speeds up evaporation or diffusion of water vapour, or opens the stomata wider, increases the **rate of transpiration**:
+- **Temperature:** higher temperature gives water molecules more energy, so they evaporate and diffuse faster. The rate increases.
+- **Humidity:** in humid air there is already a lot of water vapour, so the concentration gradient between the inside of the leaf and the air is smaller. The rate decreases as humidity rises.
+- **Air movement (wind):** moving air carries away water vapour from around the leaf, keeping the concentration gradient steep. The rate increases.
+- **Light intensity:** stomata open wider in brighter light, to let in carbon dioxide for photosynthesis, so more water vapour escapes. The rate increases, until the stomata are fully open; in the dark, most stomata close.
+D: bio-gcse-transpiration-light
+P: Example (made-up data): the graph shows the rate of transpiration rising steeply as light intensity increases from darkness, then levelling off once the stomata are fully open.
+!: "Plants transpire faster in humid air because there is more water around." Humid air reduces transpiration: there is less difference in water vapour concentration between the leaf and the air, so water vapour diffuses out more slowly.
+M2@2: Why does a plant lose water faster on a windy day? | Wind carries water vapour away, keeping the gradient steep | Wind makes the guard cells close all the stomata | Wind cools the leaf so water evaporates faster | Wind pushes water vapour back into the leaf | Moving air removes the water vapour near the leaf, so the concentration gradient stays steep and diffusion is faster.
+MS2@2: Which changes would increase the rate of transpiration? | A rise in temperature ; More air movement ; Brighter light | A rise in humidity ; Moving the plant into the dark ; Coating the lower surface of the leaves with grease | Warmth, wind and light all speed transpiration up. Humid air, darkness and blocking the stomata slow it down.
+SA3@2: Explain why the rate of transpiration is lower at night. | In the dark, the guard cells close most of the stomata, because no carbon dioxide is needed for photosynthesis. So less water vapour can diffuse out of the leaves. It is usually also cooler, so evaporation is slower. | Most stomata close in the dark ; So less water vapour diffuses out ; Cooler, so slower evaporation
+K: The rate of **transpiration** increases with **temperature**, **air movement** and **light intensity**, and decreases as **humidity** rises.
+H: Measuring the rate of transpiration @3
+P: A **potometer** measures how fast a leafy shoot takes up water, which is very close to the rate of transpiration (a small amount of water is used in photosynthesis and to keep cells turgid).
+- Cut the shoot under water, so no air gets into its xylem, and seal it into the apparatus with no air leaks.
+- Let an **air bubble** into the **capillary tube**. As the shoot takes up water, the bubble moves towards the shoot.
+- Measure the distance the bubble moves along the **scale** in a set time. Use water from the **reservoir** to push the bubble back to the start, and repeat.
+- Change one factor at a time (for example, use a fan for air movement, or a lamp at different distances for light), keeping the others the same.
+D: bio-gcse-potometer
+P: The **rate of transpiration** is a **compound measure**: a quantity per unit of time, such as millimetres per minute.
+X: In a potometer, the air bubble moved 42 mm in 6 minutes. Calculate the rate of water uptake.
+> Rate = distance ÷ time.
+> Rate = 42 ÷ 6 = 7 mm per minute.
+P: You may need to translate between graphical and numerical form: plot results as a graph with a sensible scale on each axis (the factor you changed on the x-axis, the rate on the y-axis), and read values from graphs, charts and tables.
+!: "The potometer measures water lost by the leaves." A potometer measures the water the shoot takes up. This is close to the water lost, but not quite the same, because a little is used in the plant.
+NUM2@3: An air bubble moved 54 mm along a potometer's scale in 9 minutes. What was the rate of water uptake, in mm per minute? | 6 | 0 | mm per minute | Rate = distance ÷ time = 54 ÷ 9 = 6 mm per minute.
+NUM3@3: With a fan on, the bubble moved 36 mm in 4 minutes; with no fan, 18 mm in 4 minutes. By what percentage did the fan increase the rate? | 100 | 0.5 | % | Rate with fan = 36 ÷ 4 = 9 mm per minute. Rate without = 18 ÷ 4 = 4.5 mm per minute. Increase = (9 − 4.5) ÷ 4.5 × 100 = 100%.
+M3@3: Why must the shoot be cut under water before putting it in a potometer? | So that no air gets into the xylem | So that the leaves can't photosynthesise | So that the stomata all close at once | So that the shoot takes up less water | An air bubble in the xylem would break the column of water and stop it taking water up properly.
+K: A **potometer** measures water uptake by the distance an **air bubble** moves in a set time. **Rate = distance ÷ time**, a compound measure such as mm per minute.
+EXAM4#biology-u15-29-e1@2: Explain how temperature and humidity affect the rate of transpiration. | 4 | A higher temperature gives water molecules more energy, so water evaporates and diffuses out of the leaf faster, increasing the rate of transpiration. Higher humidity means there is more water vapour in the air, so the concentration gradient between the leaf and the air is smaller. Water vapour diffuses out more slowly, so the rate of transpiration decreases. | Higher temperature: faster evaporation and diffusion ; → So the rate increases ; Higher humidity: smaller concentration gradient ; → So the rate decreases | Saying humidity increases transpiration ; Saying higher temperature closes the stomata ; Giving the effect without the reason |  | One mark for each effect and one for each reason.
+EXAM3#biology-u15-29-e2@3: Describe how a potometer can be used to measure the effect of air movement on the rate of transpiration. | 3 | Set up the potometer with a leafy shoot cut under water and sealed in. Measure the distance the air bubble moves in a set time, with and without a fan, keeping the temperature and light intensity the same. Calculate the rate as distance divided by time for each, and compare. | Measure the distance the bubble moves in a set time ; Compare with and without a fan (or at different fan speeds), keeping other factors the same ; Rate = distance ÷ time | Saying to measure how much the leaves weigh ; Changing more than one factor at a time ; Not saying how the rate is calculated |  | A method needs what is measured, what is changed and controlled, and how the rate is worked out.
+EV: established | Transpiration is the loss of water vapour from leaves through the stomata; evaporation at the leaf surfaces creates the tension that pulls water up the xylem from the roots.
+EV: established | The rate of transpiration rises with temperature, light intensity (stomata open) and air movement, and falls as humidity rises, because the water vapour concentration gradient is smaller.
+T: Transpiration | The loss of water vapour from the leaves of a plant
+T: Transpiration stream | The flow of water from the roots, up the xylem, to the leaves and out into the air
+T: Potometer | Apparatus that measures the rate at which a leafy shoot takes up water
+T: Humidity | The amount of water vapour in the air
+T: Compound measure | A quantity combining two measurements, such as distance per unit of time
+Q: What is transpiration? | The loss of water vapour from the leaves.
+Q: What is the transpiration stream? | The flow of water from the roots up the xylem to the leaves, and out into the air.
+Q: Which factors increase the rate of transpiration? | Higher temperature, more air movement and brighter light.
+Q: How does humidity affect transpiration? | Higher humidity lowers the rate, because the concentration gradient is smaller.
+Q: What does a potometer measure? | The rate at which a leafy shoot takes up water.
+Q: How do you work out the rate from a potometer? | Distance the bubble moves ÷ time.
+SUM: Transpiration is the loss of water vapour from leaves; it pulls water up the xylem in the transpiration stream.
+SUM: Temperature, air movement and light intensity increase the rate; humidity decreases it.
+SUM: A potometer measures the rate of water uptake: distance the bubble moves ÷ time.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.3.2 "Plant organ system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": transpiration is the loss of water vapour through the stomata, and the tension it creates pulls water up the xylem; at night the stomata shut and transpiration stops; humidity affects the rate | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
+SRC: OpenStax, Biology 2e, section 30.4 "Leaves": stomata and guard cells control gas exchange and water loss | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-4-leaves
+
+## Investigating amylase and pH
+TIER: AI-checked
+S: This is the fifth required practical in GCSE Biology: finding out how pH affects the rate at which the enzyme amylase breaks down starch. The Enzymes lesson explains why pH matters and sets out the basic method. This lesson goes further into the practical itself: why each step is done, how to turn your timings into rates and a graph, and how to judge how good your results are.
+LV: GCSE · Foundation and Higher
+O: Explain the reason for each step of the amylase method, and identify its variables
+O: Calculate rates of reaction from timings, and plot and interpret a graph of rate against pH
+O: Evaluate the investigation, including the limits of the sampling method, and suggest improvements
+REQ: aqa-gcse-biology:4.2.2.1.RP5 @1,2,3
+PRE: Enzymes
+H: Why each step matters @1
+HOOK: Amylase is the enzyme in your saliva that starts digesting bread. How could you watch starch disappearing, when starch and sugar solutions both look like water?
+P: **Amylase** breaks down **starch** into sugars. You can't see this happening, but **iodine solution** shows whether starch is still there: it turns **blue-black** with starch and stays **orange-brown** without it. So you test small samples of the reacting mixture with iodine until no starch is left. Testing samples at regular times like this is called **continuous sampling**.
+D: bio-gcse-amylase-practical
+P: Each step of the method has a reason:
+- **Use a buffer solution** for each pH. A buffer keeps the pH of the mixture at a fixed value, so you know exactly which pH you are testing.
+- **Warm the starch, the buffer and the amylase in a water bath** before mixing them, for example at 35 °C. Temperature also affects enzymes, so it must be the same for every pH. Warming them first means the reaction starts at the right temperature.
+- **Start the timer as soon as the amylase is added**, because that is when the reaction begins.
+- **Put a fresh drop of iodine** in each dip of the spotting tile, and **rinse the glass rod** after each sample, so that no starch is carried from one test to the next.
+- **Put a drop of starch on iodine at the start** as a comparison: it shows the blue-black colour you are looking for.
+- **Use the same volumes and concentrations** of starch and amylase every time.
+D: bio-gcse-amylase-method
+P: The **independent variable** is the pH. The **dependent variable** is how long the amylase takes to break down all the starch, which you use to work out the rate. The temperature, the volumes and concentrations of the solutions, and the time between samples are **control variables**.
+D: bio-gcse-amylase-variables
+!: "The buffer speeds up the reaction." A buffer only keeps the pH steady. It is how you set the pH you want to test.
+!: "The water bath just keeps the enzyme warm so that it works." It keeps the temperature the same for every test. If the temperature changed, you couldn't tell whether a change in rate was caused by the pH or by the temperature.
+ALT: analogy | Continuous sampling is like checking a cake in the oven. You can't see inside, so every few minutes you test it with a skewer. When the skewer comes out clean, it's done, and you know roughly when it finished.
+M1@1: Why is a buffer solution added to the starch and amylase? | It keeps the pH of the mixture fixed at one value | It speeds up the breakdown of the starch to sugars | It stops the iodine from reacting with the starch | It keeps the mixture at the same temperature | A buffer keeps the pH steady at a known value, so you can test the effect of that pH. It doesn't speed up the reaction or control the temperature.
+MS2@1: Which of these are control variables in the amylase practical? | The temperature of the water bath ; The volume of amylase solution ; The time between samples | The pH of the buffer solution ; How long the amylase takes to break down the starch ; The colour of the iodine | Temperature, volume of amylase and sampling interval are kept the same. pH is the independent variable, and how long it takes is the dependent variable.
+K: A **buffer** fixes the pH; a **water bath** keeps the temperature the same; start the timer when the **amylase** is added; test a drop every **10 s** on fresh iodine; stop when the iodine stays **orange-brown**.
+H: Rates and graphs @2
+P: The reaction is finished when all the starch has gone. So the **shorter the time**, the **faster the rate**. You can turn each time into a rate:
+E: rate = 1000 ÷ time
+P: Using 1 ÷ time would also work, but it gives tiny numbers; multiplying by 1000 makes them easier to plot. The units are then "1000 ÷ seconds", so always say how the rate was calculated.
+X: In AQA's trial at 35 °C, the starch was broken down in 29 seconds at pH 5 and in 160 seconds at pH 7. Calculate the rate at each pH.
+> pH 5: rate = 1000 ÷ 29 = 34.5.
+> pH 7: rate = 1000 ÷ 160 = 6.25, or about 6.3.
+> The rate at pH 5 was more than five times the rate at pH 7 (34.5 ÷ 6.25 = 5.5).
+P: Plot the **rate** on the y-axis against the **pH** on the x-axis. The highest point on the graph shows the pH at which the amylase worked fastest, out of those you tested. This is closest to the enzyme's **optimum pH**.
+D: bio-gcse-amylase-ph-graph
+P: If the starch is still not broken down after a long time, record the time as "more than" that time, for example "more than 300 s". The rate is then less than 1000 ÷ 300 = 3.3.
+!: "A longer time means a faster reaction, because more happened." A longer time means the enzyme took longer to break down the same amount of starch, so the rate was slower.
+NUM1@2: At pH 6, a student's amylase broke down all the starch in 50 seconds. Calculate the rate as 1000 ÷ time. | 20 | 0 | 1000/s | Rate = 1000 ÷ 50 = 20.
+M2@2: In AQA's trial, pH 5 gave the fastest rate of the pH values tested (5, 6, 7 and 8). What can you conclude? | The amylase worked fastest at pH 5 of the values tested | The optimum pH of the amylase is exactly pH 5 | The amylase is denatured at all pH values above 5 | Amylase cannot work at all in an acidic solution | pH 5 gave the fastest rate of the values tested. It was also the lowest pH tested, so the true optimum could be at pH 5 or below it; you can't say it is exactly pH 5.
+K: Rate = **1000 ÷ time**: the shorter the time, the faster the rate. Plot **rate against pH**; the highest point is the pH, of those tested, closest to the **optimum**.
+H: Evaluating the investigation @3
+P: The sampling method has limits that affect your results:
+- You only test every 10 seconds, so you only know that the starch ran out **between** two samples. The real time could be up to 10 seconds earlier than the one you record. This matters most when the reaction is fast.
+- Deciding when the iodine has **stopped changing colour** is a judgement. Different people may choose different samples as the end point, especially when the colour changes gradually.
+- If the water bath **cools down** during the experiment, later tests run at a lower temperature, so they are not a fair comparison.
+- Amylase slowly **loses its activity** once it is made up as a solution, so results taken on different days may not be comparable. A fresh solution should be used for each set of tests.
+P: To improve the investigation:
+- **Sample more often**, for example every 5 seconds, to pin down the end time more precisely.
+- **Repeat** each pH several times and calculate a **mean** time.
+- **Test more pH values** around the fastest one. In AQA's trial, pH 5 was both the fastest and the lowest pH tested, so testing pH values below 5, and between 5 and 6, would show where the optimum really is.
+- Compare each sample with a **colour chart**, or the starch-and-iodine drop, to make the end point less of a guess.
+!: "pH 5 gave the fastest rate, so that is the optimum." It is only the fastest of the pH values tested. If it is also the lowest one tested, the optimum could be lower still. Test more values either side to find it.
+SA1@3: Suggest why the time recorded for the amylase to break down all the starch may be longer than the real time. | Samples are only taken every 10 seconds, so the starch may have run out at any point between the last blue-black sample and the first orange-brown one. The recorded time is the first sample with no starch, which could be up to 10 seconds after it really ran out. | Samples taken only every 10 seconds ; Starch may have run out between samples (up to 10 s earlier)
+M3@3: How could the student find the optimum pH of the amylase more precisely? | Test more pH values close to the pH with the fastest rate | Use a hotter water bath so the reaction finishes sooner | Use a stronger buffer so the colour changes more clearly | Test fewer pH values but repeat each of them more often | More pH values close to the fastest one show more precisely where the peak of the graph is. A hotter water bath would change a control variable.
+K: The end time is only known to within the **sampling interval**, and the **colour change** is a judgement. Improve with **more frequent sampling**, **repeats** and **more pH values near the fastest one**.
+EXAM2#biology-u15-30-e1@1: Explain why the starch, buffer and amylase are all put in a water bath before they are mixed. | 2 | Temperature affects the rate of enzyme reactions, so it must be kept the same for every pH. Warming the solutions first means the reaction starts at the right temperature, so any difference in rate is caused by the pH. | Temperature affects enzyme activity, so it must be the same for every test ; → So any difference in rate is caused by the pH (a fair test) | Saying the water bath makes the enzyme work ; Not linking the same temperature to the pH being the only cause |  | Explain means give the reason. One mark for temperature being a control variable, one for linking it to a fair test of pH.
+EXAM2#biology-u15-30-e2@2: Calculate the rate of reaction when amylase broke down all the starch in 46 seconds. Use rate = 1000 ÷ time and give your answer to 3 significant figures. | 2 | Rate of reaction = 1000 ÷ 46 = 21.739..., which is 21.7 to 3 significant figures. | Rate = 1000 ÷ 46 ; Rate of reaction = 21.7 | Multiplying instead of dividing ; Not giving 3 significant figures |  | Two marks: one for the working, one for the answer rounded correctly.
+EXAM2#biology-u15-30-e3@3: Suggest two ways to improve the investigation so that the optimum pH of the amylase can be found more precisely. | 2 | Test more pH values close to the pH that gave the fastest rate, including values on both sides of it. Take samples more often, for example every 5 seconds, so the end time is measured more precisely. | Test more pH values close to the fastest one (on both sides) ; Sample more often, e.g. every 5 seconds | Suggesting a different temperature ; Saying "repeat it" without saying how this helps |  | Suggest means apply what you know. The optimum is the peak of the graph, so more pH values around it and more precise times help most.
+EV: established | Amylase breaks down starch into sugars; iodine solution turns blue-black with starch and stays orange-brown without it; buffers hold a solution at a fixed pH.
+EV: established | In AQA's trial at 35 °C with fungal amylase, the starch was broken down in 29 s at pH 5, 46 s at pH 6 and 160 s at pH 7, and not within 300 s at pH 8.
+T: Amylase | An enzyme that breaks down starch into sugars
+T: Buffer solution | A solution that keeps the pH at a fixed value
+T: Continuous sampling | Testing samples of a reaction at regular time intervals
+T: Optimum pH | The pH at which an enzyme works fastest
+T: Rate of reaction | How fast a reaction happens; here worked out as 1000 ÷ time
+T: Sampling interval | The time between one sample and the next
+Q: What colour is iodine with starch, and without it? | Blue-black with starch; orange-brown without it.
+Q: Why is a buffer used? | To keep the pH fixed at a known value.
+Q: Why is a water bath used? | To keep the temperature the same for every pH tested.
+Q: Why rinse the glass rod between samples? | So no starch is carried over into the next test.
+Q: How do you turn a time into a rate? | Rate = 1000 ÷ time.
+Q: Why might the recorded time be longer than the real time? | The starch could have run out between samples.
+Q: How could you measure the end time more precisely? | Take samples more often, for example every 5 seconds.
+Q: The fastest rate was at the lowest pH tested. What should you do? | Test lower pH values too, to find the real optimum.
+SUM: Iodine turns blue-black with starch and stays orange-brown when the amylase has broken it all down.
+SUM: A buffer fixes the pH and a water bath keeps the temperature the same; start the timer when the amylase is added.
+SUM: Rate = 1000 ÷ time; plot rate against pH, and the highest point is closest to the optimum pH.
+SUM: The end time is only known to within the sampling interval, and judging the colour change is subjective.
+SUM: Improve with more frequent samples, repeats and more pH values around the fastest one.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1, required practical activity 5 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Enzymes": continuous sampling with iodine every 10 seconds at 35 °C, and trial results of 29 s at pH 5, 46 s at pH 6, 160 s at pH 7 and over 300 s at pH 8 | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperature and pH outside an optimal range affect the active site, and extreme pH can denature enzymes | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+
+## Photosynthesis
+TIER: AI-checked
+S: Almost every food chain on Earth starts with photosynthesis. This lesson gives the word and symbol equations for photosynthesis, explains why it is an endothermic reaction powered by light, and follows the glucose it makes into respiration, storage, cell walls and proteins.
+LV: GCSE · Foundation and Higher
+O: Write the word and symbol equations for photosynthesis
+O: Describe photosynthesis as an endothermic reaction that takes in energy from light
+O: Describe how plants use the glucose made in photosynthesis
+REQ: aqa-gcse-biology:4.4.1.1.a @1
+REQ: aqa-gcse-biology:4.4.1.1.b @2
+REQ: aqa-gcse-biology:4.4.1.3.a @3
+REQ: aqa-gcse-biology:4.4.1.3.b @3
+PRE: Plant tissues and the leaf
+H: The photosynthesis equation @1
+HOOK: A tree that grows from a tiny seed into a giant weighing tonnes gets almost none of that mass from the soil. Where does it come from?
+P: **Photosynthesis** is the process in which green plants and algae use energy from **light** to make **glucose**, a sugar, from **carbon dioxide** and **water**. **Oxygen** is given off as a by-product. It happens in the **chloroplasts**, mainly in the leaves.
+P: The word equation is:
+- carbon dioxide + water → glucose + oxygen, with light written above the arrow, because light supplies the energy.
+P: The symbol equation uses chemical formulae: **CO₂** is carbon dioxide, **H₂O** is water, **C₆H₁₂O₆** is glucose and **O₂** is oxygen. Balanced, it is: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.
+P: The plant gets each reactant in a different way: carbon dioxide diffuses into the leaves from the air through the stomata; water is taken up by the roots and carried to the leaves in the xylem; light is absorbed by the chloroplasts.
+D: bio-gcse-photosynthesis-inputs
+!: "Plants get their food from the soil." Plants make their own food, glucose, by photosynthesis. From the soil they take only water and mineral ions, which make up a tiny part of their mass.
+M1@1: What are the products of photosynthesis? | Glucose and oxygen | Carbon dioxide and water | Glucose and carbon dioxide | Oxygen and water | Photosynthesis turns carbon dioxide and water into glucose, with oxygen as a by-product.
+MATCH1@1: Match each substance to its formula. | Carbon dioxide = CO₂ ; Water = H₂O ; Glucose = C₆H₁₂O₆ ; Oxygen = O₂ | These are the four substances in the photosynthesis equation.
+K: Photosynthesis: **carbon dioxide + water → glucose + oxygen**, using energy from **light**. In symbols: CO₂, H₂O, C₆H₁₂O₆ and O₂.
+H: An endothermic reaction @2
+P: An **endothermic** reaction takes in energy from its surroundings. Photosynthesis is endothermic: light carries energy from the surroundings into the chloroplasts (**by light**). The energy ends up stored in the glucose molecules.
+P: Inside the chloroplasts, a green pigment called **chlorophyll** absorbs the light. Palisade mesophyll cells are packed with chloroplasts, so they absorb a lot of light. Their chloroplasts sit in a thin layer of cytoplasm around a large vacuole, close to the light.
+D: bio-gcse-chloroplast
+P: This stored energy is later released by respiration, in the plant itself or in the animals that eat it. That is why photosynthesis supplies the energy for almost every food chain.
+!: "Photosynthesis gives out energy." Photosynthesis takes in energy from light, so it is endothermic. Respiration is the reaction that releases energy.
+M2@2: Why is photosynthesis described as endothermic? | It takes in energy from light | It gives out heat to the leaf | It releases energy from glucose | It happens only in warm weather | In photosynthesis, light carries energy from the surroundings into the chloroplasts, so it takes in energy: it is endothermic.
+M3@2: Which substance in a chloroplast absorbs light? | Chlorophyll | Cellulose | Starch | Glucose | Chlorophyll, the green pigment in chloroplasts, absorbs the light energy that drives photosynthesis.
+K: Photosynthesis is **endothermic**: light carries energy from the surroundings into the **chloroplasts**, where **chlorophyll** absorbs it.
+H: How plants use glucose @3
+P: The glucose made in photosynthesis may be:
+- used for **respiration**, to release energy for the plant's cells;
+- converted into **starch** for storage. Starch is **insoluble**, so it doesn't affect the water balance of cells by osmosis, and it can be stored in leaves, roots, seeds and tubers;
+- used to make **fats and oils** for storage, especially in seeds;
+- turned into **cellulose**, which makes cell walls stronger;
+- used to make **amino acids**, which are joined to make proteins.
+P: To make amino acids, plants also need **nitrogen**, which they get by taking up **nitrate ions** from the soil through their roots.
+D: bio-gcse-glucose-uses
+!: "Plants store glucose as glucose." Plants mostly convert glucose into insoluble starch for storage. Glucose is soluble and would draw water into cells by osmosis.
+MS2@3: Which are uses of the glucose made in photosynthesis? | Making cellulose for cell walls ; Converting into starch for storage ; Respiration | Making nitrate ions for the soil ; Turning into chlorophyll ; Making carbon dioxide for the leaf | Glucose is used for respiration, stored as starch, fats and oils, and used to make cellulose and amino acids.
+SA3@3: Explain why plants store glucose as starch. | Starch is insoluble, so it doesn't dissolve in the cell's water. This means it doesn't affect the movement of water into and out of the cells by osmosis, so it can be stored in large amounts. | Starch is insoluble ; So it doesn't affect osmosis ; So it can be stored in large amounts
+NUM2@3: A potato plant made 120 g of glucose in a week and stored 45 g of it as starch. What percentage of the glucose was stored as starch? | 37.5 | 0.1 | % | Percentage = 45 ÷ 120 × 100 = 37.5%.
+K: Glucose is used for **respiration**, stored as **starch** or **fats and oils**, made into **cellulose** for cell walls, and made into **amino acids** for proteins, using **nitrate ions** from the soil.
+EXAM3#biology-u15-31-e1@1: Describe how a plant obtains the raw materials it needs for photosynthesis. | 3 | Carbon dioxide diffuses into the leaves from the air through the stomata. Water is taken up from the soil by the roots, by osmosis, and carried to the leaves in the xylem. Light is absorbed by chlorophyll in the chloroplasts. | Carbon dioxide diffuses in through the stomata ; Water taken up by the roots and carried in the xylem ; Light absorbed by chlorophyll | Saying the plant takes in oxygen for photosynthesis ; Saying the plant takes in glucose from the soil ; Saying carbon dioxide is taken up by the roots |  | One mark each for how carbon dioxide, water and light reach the chloroplasts.
+EXAM4#biology-u15-31-e2@3: Explain how a plant uses the glucose it makes to grow and to store food. | 4 | Glucose is used to make cellulose, which strengthens new cell walls as the plant grows. It is combined with nitrate ions from the soil to make amino acids, which are joined into proteins for new cells. For storage, glucose is converted into insoluble starch, or into fats and oils in seeds. Some glucose is used in respiration, releasing the energy needed for growth. | Cellulose for cell walls ; Amino acids (with nitrate ions) made into proteins ; Stored as insoluble starch, or as fats and oils ; Respiration releases energy for growth | Saying nitrate ions are made from glucose ; Saying glucose is stored as glucose ; Listing uses without linking them to growth or storage |  | Link each use to growth or to storage.
+EV: established | Photosynthesis uses light energy to convert carbon dioxide and water into glucose and oxygen; it takes place in the chloroplasts, where chlorophyll absorbs light.
+EV: established | Plants convert glucose to starch for storage, use it to make cellulose and other molecules, and combine products of photosynthesis with nitrogen from the soil to make amino acids.
+T: Photosynthesis | The process in which plants use light energy to make glucose and oxygen from carbon dioxide and water
+T: Endothermic | Taking in energy from the surroundings
+T: Chlorophyll | The green pigment in chloroplasts that absorbs light
+T: Starch | An insoluble carbohydrate made from glucose, used for storage
+T: Cellulose | A carbohydrate made from glucose that strengthens plant cell walls
+Q: What is the word equation for photosynthesis? | Carbon dioxide + water → glucose + oxygen (using light).
+Q: What is the formula of glucose? | C₆H₁₂O₆.
+Q: Why is photosynthesis endothermic? | It takes in energy, transferred to the chloroplasts by light.
+Q: Why do plants store starch rather than glucose? | Starch is insoluble, so it doesn't affect osmosis.
+Q: What do plants need from the soil to make amino acids? | Nitrate ions.
+SUM: Photosynthesis: carbon dioxide + water → glucose + oxygen, using light.
+SUM: It is endothermic: light transfers energy to the chloroplasts.
+SUM: Glucose is used for respiration, stored as starch, fats and oils, and made into cellulose and amino acids.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.4.1.1 "Photosynthetic reaction" and 4.4.1.3 "Uses of glucose from photosynthesis" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": light energy, carbon dioxide and water produce sugar and oxygen; chloroplasts; chlorophyll absorbs light | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
+SRC: OpenStax, Biology 2e, section 8.3 "Using Light Energy to Make Organic Molecules": glucose is used to make starch, cellulose and other molecules | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules
+
+## The rate of photosynthesis
+TIER: AI-checked
+S: On a cold, bright morning a plant may photosynthesise slowly even with plenty of light. This lesson explains how light intensity, temperature, the amount of chlorophyll and carbon dioxide concentration affect the rate of photosynthesis, how to tell which is the limiting factor from a graph, how light intensity follows the inverse square law, and how growers use all this in greenhouses.
+LV: GCSE · Foundation and Higher
+O: Explain how light intensity, temperature, chlorophyll and carbon dioxide concentration affect the rate of photosynthesis
+O: Interpret graphs of photosynthesis rate and identify the limiting factor
+O: Use the inverse square law for light intensity, and calculate rates of photosynthesis
+O: Explain how limiting factors are used to manage greenhouses profitably
+REQ: aqa-gcse-biology:4.4.1.2.a @1
+REQ: aqa-gcse-biology:4.4.1.2.c @2
+REQ: aqa-gcse-biology:4.4.1.2.d @2
+REQ: aqa-gcse-biology:4.4.1.2.b @2,3
+REQ: aqa-gcse-biology:4.4.1.2.e @3
+REQ: aqa-gcse-biology:4.4.1.2.f @4
+PRE: Photosynthesis
+H: Factors that affect the rate @1
+HOOK: A tomato grower can pump extra carbon dioxide into a greenhouse. When would that make the tomatoes grow faster, and when would it be a waste of money?
+P: Four factors affect the rate of photosynthesis:
+- **Light intensity:** light supplies the energy. Brighter light raises the rate, until another factor stops it rising further.
+- **Carbon dioxide concentration:** carbon dioxide is a reactant. More of it raises the rate, until another factor limits it.
+- **Temperature:** photosynthesis is controlled by **enzymes**. Warmth speeds up the reactions, up to an optimum; above that, the enzymes start to **denature** and the rate falls quickly.
+- **Amount of chlorophyll:** less chlorophyll means less light is absorbed. Plants can lose chlorophyll through disease, or a shortage of magnesium ions, or in leaves that grow in the shade.
+D: bio-gcse-photosynthesis-temperature
+!: "Higher temperature always means faster photosynthesis." Above the optimum temperature the enzymes denature, and the rate falls sharply.
+M1@1: Why does the rate of photosynthesis fall at very high temperatures? | The enzymes denature | The light becomes too dim | The carbon dioxide is used up | The chlorophyll absorbs more light | Photosynthesis is controlled by enzymes; above the optimum temperature they denature and stop working.
+K: The rate of photosynthesis depends on **light intensity**, **carbon dioxide concentration**, **temperature** (enzymes) and the **amount of chlorophyll**.
+H: Limiting factors @2
+P: In the exam you may need to extract and interpret data from graphs involving two factors, or plot and draw such a graph yourself, selecting which variable goes on which of the axes.
+P: The factors **interact**. Whichever is the **limiting factor** at the moment is the one in shortest supply, which stops the rate going any higher. Increasing the limiting factor increases the rate; increasing any other factor makes no difference.
+P: On a graph of rate against one factor, such as light intensity:
+- where the line is **rising**, that factor (here light intensity) is the limiting factor;
+- where the line **levels off**, something else is limiting, such as the carbon dioxide concentration or the temperature.
+P: Graphs with two or three lines show this clearly. In the graph below, at high light intensity, raising the carbon dioxide concentration raises the plateau: so in bright light, carbon dioxide was the limiting factor. At low light intensity both lines are the same, because light is the limiting factor there.
+D: bio-gcse-limiting-factors
+P: You can measure the rate of photosynthesis by counting the bubbles of oxygen given off by pondweed in a set time, or by measuring the volume of gas collected. Rate = amount ÷ time, for example bubbles per minute. In the usual set-up, a lamp is placed at measured distances along a metre ruler, and you count the oxygen bubbles rising from the cut stem. The tube of pondweed stands in a beaker of water, which absorbs heat from the lamp so the temperature stays the same.
+D: bio-gcse-pondweed
+X: A piece of pondweed gave off 54 bubbles in 3 minutes. Calculate the rate of photosynthesis.
+> Rate = number of bubbles ÷ time.
+> Rate = 54 ÷ 3 = 18 bubbles per minute.
+P: Results are usually plotted as a graph with the factor that was changed on the x-axis and the rate on the y-axis, with a sensible scale chosen for each axis so the points fill most of the grid.
+!: "When the graph levels off, photosynthesis has stopped." When the line levels off, the rate stays constant: photosynthesis carries on, but at a rate set by another limiting factor.
+M2@2: On a graph of rate against light intensity, the line levels off. What does this show? | Another factor is now limiting the rate | Light is now the limiting factor | Photosynthesis has stopped completely | The plant has run out of chlorophyll for good | Where the line is flat, increasing light makes no difference, so a different factor, such as carbon dioxide or temperature, is limiting.
+M3@2: A plant is in bright, warm conditions. Its rate of photosynthesis rises only when a paraffin burner is lit nearby, at the same temperature. Which factor was limiting? | Carbon dioxide | Light | Temperature | Water | Increasing the limiting factor raises the rate, so carbon dioxide was limiting.
+NUM2@2: Pondweed released 84 bubbles of oxygen in 4 minutes. What was the rate of photosynthesis, in bubbles per minute? | 21 | 0 | bubbles per minute | Rate = number of bubbles ÷ time = 84 ÷ 4 = 21 bubbles per minute.
+K: The **limiting factor** is the one in shortest supply. Where a graph **rises**, the factor on the x-axis is limiting; where it **levels off**, another factor is.
+H: Light intensity and the inverse square law @3
+P: Light spreads out from a lamp. Twice as far away, the same light is spread over **four times** the area, so the **light intensity** is a quarter. This is the **inverse square law**: light intensity is **inversely proportional** to the **square** of the distance from the lamp:
+- light intensity ∝ 1 ÷ distance²
+D: bio-gcse-inverse-square
+X: A lamp is moved from 10 cm to 30 cm from some pondweed. By what factor does the light intensity change?
+> The distance is multiplied by 30 ÷ 10 = 3.
+> The light intensity is divided by 3^2 = 9.
+> So the light intensity is 1/9 of what it was.
+!: "Twice as far away, half the light." Light intensity follows an inverse square law: twice the distance gives a quarter of the light intensity, not half.
+NUM3@3: A lamp is moved from 40 cm to 20 cm from a plant. By what factor does the light intensity increase? | 4 | 0 | times | The distance is halved: 40 ÷ 20 = 2. Light intensity rises by 2^2 = 4 times.
+M3@3: A lamp 10 cm from a plant gives a light intensity of 800 units. What is the light intensity at 20 cm? | 200 units | 400 units | 1600 units | 100 units | Doubling the distance divides the intensity by 2² = 4, so 800 ÷ 4 = 200 units.
+K: Light intensity is **inversely proportional** to the **square of the distance** from the lamp: double the distance, a quarter of the intensity.
+H: Limiting factors in greenhouses @4
+P: Commercial growers use greenhouses to keep conditions close to ideal, so their crops photosynthesise and grow faster: The glass lets light in and keeps heat in.
+- **lamps** give extra light on dull days and at night;
+- **heaters** keep the temperature warm (but not too hot);
+- extra **carbon dioxide** can be added, for example from a paraffin heater.
+D: bio-gcse-greenhouse
+P: Each of these costs money, for fuel and electricity. Growers must balance the cost against the extra crop. Adding more of a factor that **isn't** limiting is wasted money, so the aim is to supply just enough of each factor to get close to the maximum rate of photosynthesis **while still making a profit**.
+!: "A grower should always raise every factor as high as possible." Raising a factor that isn't limiting doesn't increase the rate, so it adds cost without adding yield.
+SA3@4: Explain why adding extra carbon dioxide to a greenhouse on a dull winter day may waste money. | On a dull day light intensity is probably the limiting factor. Adding carbon dioxide won't increase the rate of photosynthesis unless carbon dioxide is limiting, so the grower pays for it without getting a bigger crop. | Light is the limiting factor on a dull day ; Increasing a factor that isn't limiting doesn't raise the rate ; So it costs money with no extra yield
+K: Greenhouses use **lamps**, **heaters** and extra **carbon dioxide** to raise the rate of photosynthesis, but growers only add a factor while it is **limiting**, to keep a **profit**.
+EXAM4#biology-u15-32-e1@1: Explain how temperature affects the rate of photosynthesis. | 4 | Photosynthesis is controlled by enzymes. As temperature rises, the molecules move faster and collide more often, so the rate increases. The rate is highest at the optimum temperature. Above the optimum, the enzymes denature, their active sites change shape, and the rate falls quickly. | Photosynthesis is controlled by enzymes ; Rate increases as temperature rises (more collisions) ; Fastest at the optimum ; Above the optimum the enzymes denature and the rate falls | Saying enzymes are killed ; Saying the rate keeps rising with temperature ; Not mentioning enzymes |  | Describe the rise, the optimum and the fall, and explain each using enzymes.
+EXAM3#biology-u15-32-e2@4: Evaluate the use of lamps to raise crop yields in a greenhouse in winter. | 3 | In winter light is often the limiting factor, so lamps increase the rate of photosynthesis and the crop grows faster, giving a bigger yield. However, lamps cost money for electricity, and once light is no longer limiting, more light gives no extra growth. So lamps are worth using only if the value of the extra crop is greater than the cost. | Light is often limiting in winter, so lamps raise the rate and the yield ; Lamps cost money, and extra light is wasted once another factor limits ; A judgement: worth it only if the extra crop earns more than the cost | Saying more light always increases the rate ; Ignoring cost ; Not reaching a conclusion |  | Give a benefit and a drawback, then a reasoned conclusion.
+EV: established | The rate of photosynthesis is limited by light intensity, carbon dioxide concentration and temperature; the factor in shortest supply limits the rate.
+EV: established | Light intensity from a point source is inversely proportional to the square of the distance.
+T: Limiting factor | The factor in shortest supply, which stops the rate increasing
+T: Inverse square law | Light intensity is inversely proportional to the square of the distance from the source
+T: Rate of photosynthesis | How fast photosynthesis happens, e.g. bubbles of oxygen per minute
+T: Optimum temperature | The temperature at which an enzyme-controlled process is fastest
+Q: Name four factors that affect the rate of photosynthesis. | Light intensity, carbon dioxide concentration, temperature and the amount of chlorophyll.
+Q: What is a limiting factor? | The factor in shortest supply, which stops the rate going higher.
+Q: What does a flat section on a rate graph show? | Another factor is limiting the rate.
+Q: What happens to light intensity if you double the distance from the lamp? | It falls to a quarter.
+Q: Why don't growers always raise every factor? | Raising a factor that isn't limiting costs money but doesn't increase the rate.
+SUM: Light intensity, carbon dioxide, temperature and chlorophyll affect the rate of photosynthesis.
+SUM: The limiting factor is the one in shortest supply; raising it raises the rate.
+SUM: Light intensity is inversely proportional to the square of the distance.
+SUM: Greenhouse growers balance the cost of light, heat and carbon dioxide against the extra yield.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.1.2 "Rate of photosynthesis" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": photosynthesis needs light, carbon dioxide and water, and is controlled by enzymes in the chloroplasts | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
+
+## Aerobic and anaerobic respiration
+TIER: AI-checked
+S: Every living cell in your body is releasing energy right now, without stopping. This lesson describes respiration as an exothermic reaction, explains what organisms need the energy for, and compares aerobic respiration with anaerobic respiration in muscles, plants and yeast, including fermentation in making bread and alcoholic drinks.
+LV: GCSE · Foundation and Higher
+O: Describe respiration as an exothermic reaction that happens all the time in living cells, and what the energy is used for
+O: Write the equations for aerobic respiration and for anaerobic respiration in muscles, plants and yeast
+O: Compare aerobic and anaerobic respiration
+REQ: aqa-gcse-biology:4.4.2.1.a @1
+REQ: aqa-gcse-biology:4.4.2.1.b @1
+REQ: aqa-gcse-biology:4.4.2.1.e @1
+REQ: aqa-gcse-biology:4.4.2.1.c @2
+REQ: aqa-gcse-biology:4.4.2.1.f @2
+REQ: aqa-gcse-biology:4.4.2.1.g @2
+REQ: aqa-gcse-biology:4.4.2.1.h @2
+REQ: aqa-gcse-biology:4.4.2.1.d @3
+PRE: Photosynthesis
+H: Respiration releases energy @1
+HOOK: You are respiring even when you are fast asleep. What is all that energy being used for?
+P: **Cellular respiration** is a reaction that releases energy from glucose. It is **exothermic**: it transfers energy to the surroundings. It happens **continuously** in every living cell, plant and animal, day and night.
+P: Every living process is powered by the energy it releases. Organisms need energy for:
+- **chemical reactions that build larger molecules**, such as joining amino acids into proteins;
+- **movement**, such as muscles contracting;
+- **keeping warm**: mammals and birds use energy to keep a steady body temperature.
+D: bio-gcse-energy-uses
+!: "Respiration means breathing." Breathing moves air in and out of the lungs. Respiration is the chemical reaction in cells that releases energy from glucose.
+M1@1: Why is respiration described as exothermic? | It transfers energy to the surroundings | It takes in energy from light | It only happens when it is warm | It uses up heat from the body | Respiration releases energy from glucose, transferring it to the surroundings, so it is exothermic.
+K: **Respiration** is an **exothermic** reaction that happens **continuously** in living cells. The energy it releases is used for **building larger molecules**, **movement** and **keeping warm**.
+H: Aerobic and anaerobic respiration @2
+P: Respiration can be **aerobic**, using oxygen, or **anaerobic**, without it.
+P: **Aerobic respiration** happens in the **mitochondria**. Glucose and oxygen are brought to the cells by the blood; carbon dioxide is carried away.
+- glucose + oxygen → carbon dioxide + water
+- in symbols: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O
+D: bio-gcse-aerobic-cell
+P: **Anaerobic respiration in muscles** happens when the muscles can't get enough oxygen, for example during hard exercise:
+- glucose → lactic acid
+P: **Anaerobic respiration in plant and yeast cells** makes different products:
+- glucose → ethanol + carbon dioxide
+P: In yeast this is called **fermentation**. It is important to the economy: the **carbon dioxide** makes bread dough rise, and the **ethanol** is the alcohol in beer and wine.
+D: bio-gcse-anaerobic
+!: "Anaerobic respiration in humans makes alcohol." In human muscles anaerobic respiration makes only lactic acid. It is yeast and plant cells that make ethanol and carbon dioxide.
+MATCH2@2: Match each type of respiration to its products. | Aerobic respiration = Carbon dioxide and water ; Anaerobic respiration in muscles = Lactic acid ; Fermentation in yeast = Ethanol and carbon dioxide | Aerobic respiration makes carbon dioxide and water; anaerobic respiration makes lactic acid in muscles and ethanol plus carbon dioxide in yeast and plants.
+M2@2: Why does bread dough rise when yeast is added? | Yeast makes carbon dioxide in fermentation | Yeast makes lactic acid in the dough | Yeast makes oxygen by photosynthesis | Yeast makes water that swells the flour | Fermenting yeast releases carbon dioxide, and the gas bubbles make the dough rise.
+K: **Aerobic**: glucose + oxygen → carbon dioxide + water. **Anaerobic in muscles**: glucose → lactic acid. **Anaerobic in plants and yeast** (**fermentation**): glucose → ethanol + carbon dioxide.
+H: Comparing aerobic and anaerobic respiration @3
+P: The two types differ in three ways:
+- **Oxygen:** aerobic respiration needs oxygen; anaerobic respiration doesn't.
+- **Products:** aerobic makes carbon dioxide and water; anaerobic makes lactic acid (in muscles) or ethanol and carbon dioxide (in plants and yeast).
+- **Energy:** in anaerobic respiration the **oxidation** of glucose is **incomplete**: the products, such as lactic acid, still hold a lot of energy. So anaerobic respiration transfers **much less energy** per glucose molecule than aerobic respiration.
+P: This is why our muscles respire aerobically whenever they can, and switch to anaerobic respiration only when oxygen runs short.
+!: "Anaerobic respiration releases no energy." It does release some energy, which is why it can keep muscles working for a short time, but much less than aerobic respiration.
+M3@3: Why does anaerobic respiration release much less energy than aerobic respiration? | The oxidation of glucose is incomplete | It uses more oxygen than aerobic respiration | It only happens in yeast cells | It makes more carbon dioxide | Without oxygen, glucose is only partly broken down: the products still contain much of its energy.
+P: Compare the two with regard to whether oxygen is needed, their differing products and the relative amount of energy transferred: aerobic respiration transfers far more.
+SA3@3: Compare aerobic respiration with anaerobic respiration in muscles. | Aerobic respiration needs oxygen; anaerobic doesn't. Aerobic makes carbon dioxide and water; anaerobic makes lactic acid. Aerobic transfers much more energy, because anaerobic only partly oxidises the glucose. | Aerobic needs oxygen, anaerobic doesn't ; Products: carbon dioxide and water, or lactic acid ; Aerobic transfers much more energy
+K: Aerobic respiration needs **oxygen** and transfers **much more energy**. Anaerobic respiration needs no oxygen, makes **different products**, and transfers less energy because the **oxidation of glucose is incomplete**.
+EXAM4#biology-u15-33-e1@3: Compare aerobic respiration in humans with anaerobic respiration in yeast. | 4 | Aerobic respiration needs oxygen, but anaerobic respiration in yeast doesn't. Aerobic respiration produces carbon dioxide and water, while yeast produces ethanol and carbon dioxide. Both release energy from glucose, but aerobic respiration transfers much more energy, because in anaerobic respiration the glucose isn't fully oxidised. | Aerobic needs oxygen, anaerobic doesn't ; Aerobic makes carbon dioxide and water; yeast makes ethanol and carbon dioxide ; Both release energy from glucose (both make carbon dioxide) ; Aerobic transfers much more energy: glucose is fully oxidised | Saying yeast makes lactic acid ; Saying anaerobic respiration releases no energy ; Describing only one type |  | Each mark needs both types compared on the same point.
+EXAM2#biology-u15-33-e2@2: Give the word equation for anaerobic respiration in yeast, and one use of this reaction. | 2 | Glucose → ethanol + carbon dioxide. It is used in making bread, where the carbon dioxide makes the dough rise (or in brewing alcoholic drinks). | glucose → ethanol + carbon dioxide ; Making bread or alcoholic drinks | Writing lactic acid as the product ; Including oxygen as a reactant ; Giving a use that isn't fermentation |  | One mark for the equation, one for the use.
+EV: established | Aerobic respiration oxidises glucose to carbon dioxide and water in the mitochondria, releasing much more energy than anaerobic pathways.
+EV: established | Without oxygen, muscle cells convert pyruvate to lactic acid, and yeast ferments sugar to ethanol and carbon dioxide; fermentation is used in baking and brewing.
+T: Aerobic respiration | Respiration using oxygen: glucose + oxygen → carbon dioxide + water
+T: Anaerobic respiration | Respiration without oxygen, which releases much less energy
+T: Fermentation | Anaerobic respiration in yeast, making ethanol and carbon dioxide
+T: Exothermic | Transferring energy to the surroundings
+T: Lactic acid | The product of anaerobic respiration in muscles
+Q: What is the word equation for aerobic respiration? | Glucose + oxygen → carbon dioxide + water.
+Q: What does anaerobic respiration in muscles produce? | Lactic acid.
+Q: What does fermentation in yeast produce? | Ethanol and carbon dioxide.
+Q: Which releases more energy: aerobic or anaerobic respiration? | Aerobic respiration.
+Q: What three things do organisms need energy for? | Building larger molecules, movement and keeping warm.
+SUM: Respiration is an exothermic reaction happening all the time in living cells.
+SUM: Aerobic: glucose + oxygen → carbon dioxide + water, in the mitochondria.
+SUM: Anaerobic: glucose → lactic acid in muscles; glucose → ethanol + carbon dioxide in plants and yeast.
+SUM: Anaerobic respiration transfers much less energy, because glucose isn't fully oxidised.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.2.1 "Aerobic and anaerobic respiration" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 7.1 "Energy in Living Systems": cells release energy from glucose in respiration to power cellular work | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems
+SRC: OpenStax, Biology 2e, section 7.5 "Metabolism without Oxygen": lactic acid fermentation in muscle cells; alcohol fermentation in yeast produces ethanol and carbon dioxide; fermentation yields far less energy | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen
+
+## Respiration and exercise
+TIER: AI-checked
+S: Sprint up a flight of stairs and you'll be out of breath with burning legs, and still panting a minute after you stop. This lesson explains how the body responds to the demand for energy during exercise, what happens when muscles run short of oxygen, and how the oxygen debt is repaid afterwards.
+LV: GCSE · Foundation and Higher
+O: Describe how heart rate, breathing rate and breath volume change during exercise, and why
+O: Explain how anaerobic respiration in muscles leads to lactic acid build-up, fatigue and an oxygen debt
+O: Describe how the oxygen debt is repaid after exercise
+REQ: aqa-gcse-biology:4.4.2.2.a @1
+REQ: aqa-gcse-biology:4.4.2.2.b @1
+REQ: aqa-gcse-biology:4.4.2.2.c @2
+REQ: aqa-gcse-biology:4.4.2.2.d @3
+PRE: Aerobic and anaerobic respiration
+H: The body's response to exercise @1
+HOOK: Why do you keep breathing hard for several minutes after a race has finished, even though you are standing still?
+P: During exercise, the muscles contract more often and more strongly, so they need more energy, from more respiration. To meet this **increased demand for energy**, the body supplies the muscles with more **oxygenated blood** (and more glucose):
+- **Heart rate** increases, so blood is pumped round faster.
+- **Breathing rate** increases: you breathe more often.
+- **Breath volume** increases: you breathe more deeply.
+P: Together these bring more oxygen into the blood in the lungs and carry it to the muscles faster, and remove the extra carbon dioxide.
+P: Example (made-up data): a student's breathing rate was 14 breaths per minute at rest, 38 during exercise, 26 two minutes afterwards and 16 five minutes afterwards.
+D: bio-gcse-breathing-chart
+!: "The heart beats faster to cool the body." The heart beats faster to deliver more oxygen and glucose to the muscles, and remove carbon dioxide, so they can respire faster.
+M1@1: Why does breathing rate increase during exercise? | To get more oxygen into the blood for the muscles | To cool the lungs down | To get rid of lactic acid through the lungs | To take in more glucose from the air | Faster, deeper breathing brings more oxygen into the blood for the muscles' increased respiration, and removes more carbon dioxide.
+NUM1@1: A student's heart rate was 70 beats per minute at rest and 154 during exercise. By what percentage did it increase? | 120 | 0.5 | % | Increase = 154 − 70 = 84. Percentage increase = 84 ÷ 70 × 100 = 120%.
+K: During exercise **heart rate**, **breathing rate** and **breath volume** all rise, so the muscles get more **oxygenated blood**.
+H: Lactic acid and fatigue @2
+P: During hard exercise, the muscles may need energy faster than oxygen can be delivered. If there is **not enough oxygen**, the muscles respire **anaerobically** as well. The **incomplete oxidation** of glucose makes **lactic acid**, which builds up in the muscles.
+P: This builds up an **oxygen debt**. If vigorous activity goes on for a long time, muscles become **fatigued**: they get tired and stop contracting efficiently.
+!: "Muscles respire only anaerobically during exercise." Muscles keep respiring aerobically as much as their oxygen supply allows; anaerobic respiration is extra, when oxygen can't be delivered fast enough.
+M2@2: When do muscles start to respire anaerobically? | When they can't get enough oxygen | As soon as exercise starts | Only after exercise has stopped | When there is too much oxygen | Anaerobic respiration adds to aerobic respiration when the oxygen supply can't keep up with the demand for energy.
+K: Without enough oxygen, muscles respire **anaerobically**; the **incomplete oxidation** of glucose makes **lactic acid** and an **oxygen debt**. Long, vigorous activity makes muscles **fatigued**.
+H: Repaying the oxygen debt @3
+P: After exercise, **blood** flowing through the muscles carries the **lactic acid** to the **liver**. There it is turned back into **glucose**. This needs oxygen.
+D: bio-gcse-lactic-acid
+P: The **oxygen debt** is the extra oxygen needed once exercise has stopped, to react with the built-up lactic acid and clear it out of the cells. That is why heart rate and breathing stay high for a while after you stop: the extra oxygen is being taken in to repay the debt.
+D: bio-gcse-oxygen-debt
+!: "The oxygen debt is the oxygen used during exercise." It is the extra oxygen needed after exercise, to deal with the lactic acid built up during it.
+M3@3: Where is lactic acid converted back into glucose? | In the liver | In the lungs | In the muscles themselves | In the kidneys | The blood carries lactic acid to the liver. There it is turned back into glucose.
+SA3@3: Explain why a person keeps breathing deeply for some time after hard exercise. | During exercise the muscles respired anaerobically and lactic acid built up, creating an oxygen debt. Extra oxygen is needed after exercise to react with the lactic acid, which is carried to the liver and converted back into glucose. So breathing stays deep to take in the extra oxygen. | Lactic acid built up from anaerobic respiration ; An oxygen debt was created ; Extra oxygen is needed to remove the lactic acid (in the liver)
+K: After exercise the blood carries **lactic acid** to the **liver**. There it is turned back into **glucose**. The **oxygen debt** is the extra oxygen needed to remove the lactic acid.
+EXAM4#biology-u15-34-e1@1: Explain how the body responds to the increased demand for energy during exercise. | 4 | The muscles need more energy, so they respire faster. Heart rate increases, so blood is pumped to the muscles faster. Breathing rate and breath volume increase, so more oxygen enters the blood and more carbon dioxide is removed. So the muscles receive more oxygenated blood for aerobic respiration. | Muscles respire faster to release more energy ; Heart rate increases ; Breathing rate and breath volume increase ; → To supply more oxygenated blood to the muscles | Saying the heart beats faster to remove lactic acid ; Saying the muscles make oxygen ; Listing changes without the reason |  | Link each change to supplying the muscles with oxygen.
+EXAM3#biology-u15-34-e2@3: Describe what is meant by an oxygen debt and how it is repaid. | 3 | During hard exercise, muscles respire anaerobically and lactic acid builds up. The oxygen debt is the extra oxygen needed after exercise to react with the lactic acid and clear it out of the cells. The blood carries the lactic acid to the liver. There it is turned back into glucose. | Lactic acid builds up from anaerobic respiration ; Oxygen debt: extra oxygen needed after exercise to remove the lactic acid ; Lactic acid is carried to the liver and converted to glucose | Saying the oxygen debt is the oxygen breathed in during exercise ; Saying lactic acid is breathed out ; Saying lactic acid is converted in the lungs |  | Define the debt, then say where and how the lactic acid is removed.
+EV: established | Strenuous exercise produces an oxygen debt: oxygen is needed afterwards to convert lactic acid, partly in the liver, into glucose or glycogen.
+EV: established | Without enough oxygen, muscles convert pyruvic acid to lactic acid, which may contribute to muscle fatigue.
+T: Oxygen debt | The extra oxygen needed after exercise to react with lactic acid and clear it out of the cells
+T: Muscle fatigue | When muscles get tired and stop contracting efficiently
+T: Breath volume | The volume of air taken in with each breath
+T: Heart rate | The number of heartbeats per minute
+Q: How do heart rate and breathing change during exercise? | Heart rate, breathing rate and breath volume all increase.
+Q: Why do they increase? | So the muscles get more oxygenated blood.
+Q: What builds up in muscles during anaerobic respiration? | Lactic acid.
+Q: What is the oxygen debt? | The extra oxygen needed after exercise to remove lactic acid.
+Q: What happens to lactic acid in the liver? | It is converted back into glucose.
+SUM: Heart rate, breathing rate and breath volume rise during exercise, to supply more oxygenated blood.
+SUM: Short of oxygen, muscles respire anaerobically, making lactic acid and an oxygen debt; muscles fatigue.
+SUM: After exercise, lactic acid is carried to the liver and converted back into glucose, using extra oxygen.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.2.2 "Response to exercise" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Anatomy and Physiology 2e, section 10.3 "Muscle Fiber Contraction and Relaxation": without enough oxygen, pyruvic acid becomes lactic acid, which may contribute to fatigue; intense activity creates an oxygen debt; the liver converts lactic acid into glucose | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation
+
+## Metabolism
+TIER: AI-checked
+S: Your cells are building and breaking down thousands of molecules every second. This lesson defines metabolism, shows how energy from respiration drives the enzyme-controlled reactions that make new molecules, and explains how sugars, amino acids, fatty acids and glycerol are used to build and break down carbohydrates, proteins and lipids.
+LV: GCSE · Foundation and Higher
+O: Define metabolism and explain how it is powered by respiration
+O: Explain how carbohydrates, lipids and proteins are built from, and broken down into, smaller molecules
+O: Describe how excess protein is broken down to urea
+REQ: aqa-gcse-biology:4.4.2.3.b @1
+REQ: aqa-gcse-biology:4.4.2.3.c @1
+REQ: aqa-gcse-biology:4.4.2.3.d @2,3
+REQ: aqa-gcse-biology:4.4.2.3.a @2
+PRE: Aerobic and anaerobic respiration
+H: What is metabolism? @1
+HOOK: Even fast asleep, your body uses energy all the time. If you aren't moving, what is all that energy doing?
+P: **Metabolism** means the **sum of all the reactions** happening in a cell or in the body. Every one of these reactions is controlled by an **enzyme**.
+P: Many of these reactions **synthesise** (build) new, larger molecules. Building molecules needs energy, and that energy comes from **respiration**. So respiration provides the energy for the continual, enzyme-controlled reactions of metabolism. Respiration is itself one of the reactions of metabolism.
+!: "Metabolism is just how fast you digest food." Metabolism includes every reaction in the body: building molecules, breaking them down, respiration and more, not only digestion.
+M1@1: What is metabolism? | The sum of all the reactions happening in a cell or in the body | Only the reactions that digest food in the gut | Only the reactions of respiration in mitochondria | The rate at which a person breathes | Metabolism means all the reactions in a cell or in the body, each controlled by an enzyme.
+K: **Metabolism** means the **sum of all the reactions** happening in a cell or in the body. These **enzyme-controlled** reactions use energy from **respiration** to **synthesise** new molecules.
+H: Building and breaking down molecules @2
+P: The large molecules of living things are built from small ones, and can be broken back down into them:
+- **Carbohydrates:** glucose, a sugar, is joined into **starch** (stored in plants), **glycogen** (stored in animals, in the liver and muscles) and **cellulose** (in plant cell walls). Carbohydrates are broken back down into sugars.
+- **Lipids:** a lipid molecule is formed from three **fatty acids** joined to one **glycerol** molecule. Lipids are broken back down into fatty acids and glycerol.
+- **Proteins:** **amino acids** are joined into proteins. Plants make amino acids from glucose and **nitrate ions**. Proteins are broken back down into amino acids.
+D: bio-gcse-biomolecules
+P: Building up (synthesis) needs energy from respiration; breaking down, as in digestion, releases the small molecules so they can be absorbed, respired, or used to build the body's own molecules.
+D: bio-gcse-glucose-uses
+!: "A lipid is made of three glycerol molecules." A lipid is one glycerol molecule joined to three fatty acids.
+MATCH2@2: Match each large molecule to the small molecules it is built from. | Starch = Glucose ; Lipid = Glycerol and fatty acids ; Protein = Amino acids ; Glycogen = Glucose | Carbohydrates such as starch and glycogen are built from glucose; lipids from glycerol and fatty acids; proteins from amino acids.
+M2@2: What does a plant need, as well as glucose, to make amino acids? | Nitrate ions | Glycerol | Lactic acid | Starch | Amino acids contain nitrogen, which plants get by absorbing nitrate ions from the soil.
+NUM2@2: A protein is made of 250 amino acids. How many amino acids are there in 6 molecules of this protein? | 1500 | 0 | amino acids | Number = 250 × 6 = 1500 amino acids.
+K: **Glucose** builds **starch**, **glycogen** and **cellulose**; **glycerol** + three **fatty acids** make a **lipid**; **amino acids** make **proteins**. Each can be broken back down.
+H: Breaking down excess protein @3
+P: The body can't store excess proteins or amino acids. In the **liver**, excess amino acids are broken down, and the nitrogen-containing part is made into **urea**. Urea is carried in the blood to the **kidneys**, which filter it out into urine for **excretion**. The urine is stored in the **bladder** until it is released.
+D: bio-gcse-urea
+P: So the reactions of metabolism include: converting glucose to starch, glycogen and cellulose; forming lipids from glycerol and fatty acids; using glucose and nitrate ions to make amino acids and then proteins; respiration; and breaking down excess proteins to form urea.
+!: "Urea is made in the kidneys." Urea is made in the liver; the kidneys remove it from the blood.
+M3@3: What is urea made from? | Excess amino acids from proteins | Excess glucose from carbohydrates | Excess fatty acids from lipids | Lactic acid from the muscles | The liver breaks down excess amino acids, from proteins, into urea.
+SA3@3: Describe what happens to excess protein in the body. | Excess protein, as amino acids, can't be stored. It is broken down in the liver to form urea. Urea travels in the blood to the kidneys, which excrete it in urine. | Excess amino acids can't be stored ; Broken down in the liver to urea ; Urea excreted by the kidneys
+K: Excess proteins are broken down in the **liver** to form **urea**, which the **kidneys** excrete.
+EXAM4#biology-u15-35-e1@2: Explain why sugars, amino acids, glycerol and fatty acids are important in metabolism. | 4 | Sugars such as glucose are joined to make carbohydrates such as starch, glycogen and cellulose, and are broken down in respiration to release energy. Amino acids are joined to make proteins, and excess amino acids are broken down to urea. One glycerol and three fatty acids join to make a lipid. When these large molecules are broken down, the small molecules are released again, so they can be used to build new molecules. | Sugars build carbohydrates (starch, glycogen, cellulose) ; Amino acids build proteins ; Glycerol and three fatty acids build lipids ; Large molecules are broken back down to these small molecules for reuse or respiration | Saying lipids are made of amino acids ; Saying proteins are made of glucose ; Naming the molecules without saying what they build |  | One mark for each building block linked to what it makes, and one for breakdown.
+EXAM2#biology-u15-35-e2@1: Describe what is meant by metabolism, and why it needs respiration. | 2 | Metabolism means the sum of all the reactions happening in a cell or in the body. Respiration transfers energy → this is needed for the enzyme-controlled reactions that synthesise new molecules. | Sum of all reactions in a cell or body ; → Respiration transfers the energy used to synthesise new molecules | Saying metabolism means digestion ; Saying respiration makes new molecules directly ; Leaving out the energy link |  | One mark for the definition, one for the link to respiration.
+EV: established | Metabolism means the sum of all chemical reactions in an organism; anabolic reactions build molecules and need energy, catabolic reactions break them down.
+EV: established | Carbohydrates, lipids and proteins are broken down to their monomers, which can be respired or used to build new molecules; excess amino acids are deaminated, producing urea.
+T: Metabolism | The sum of all the reactions happening in a cell or in the body
+T: Glycogen | A carbohydrate made from glucose, stored in the liver and muscles
+T: Lipid | A fat or oil, made of one glycerol and three fatty acids
+T: Urea | A waste product made in the liver from excess amino acids
+T: Synthesis | Building larger molecules from smaller ones
+Q: What is metabolism? | The sum of all the reactions happening in a cell or in the body.
+Q: Where does the energy for metabolism come from? | Respiration.
+Q: What is a lipid made from? | One glycerol and three fatty acids.
+Q: What is glycogen made from? | Glucose.
+Q: What happens to excess amino acids? | They are broken down in the liver to make urea.
+SUM: Metabolism means the sum of all the reactions happening in a cell or in the body, powered by respiration.
+SUM: Glucose builds starch, glycogen and cellulose; glycerol and fatty acids build lipids; amino acids build proteins.
+SUM: Excess protein is broken down to urea in the liver, and excreted by the kidneys.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.2.3 "Metabolism" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 6.1 "Energy and Metabolism": metabolism is all the chemical reactions in a cell or organism; building molecules needs energy, breaking them down releases it | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism
+SRC: OpenStax, Biology 2e, section 7.6 "Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways": glycogen, triglycerides of glycerol and fatty acids, and proteins are broken down to feed respiration; amino acids are deaminated and the nitrogen excreted as urea | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways
 `;

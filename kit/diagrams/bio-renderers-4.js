@@ -1144,6 +1144,992 @@ T.threeWays = (() => {
 })();
 
 // ======================================================================== the renderer
+
+// ================================================================== 4.2.2.4–4.2.2.7: heart disease, health, risk, cancer
+const YELLOW = "#eab308", PURPLE = C.a5, BROWN = "#9a3412";
+// a person from the front, centred on cx: head circle and an outline of the body and limbs, 290 tall from top
+const bodyOutline = (cx, top = 6) => E(cx, top + 24, 21, 23, { fill: FLESH, op: 0.08, stroke: C.ink, w: 1.6 }) +
+  P(`M${cx - 12} ${top + 46} L${cx - 13} ${top + 56} Q${cx - 58} ${top + 60} ${cx - 64} ${top + 82} L${cx - 78} ${top + 176} L${cx - 64} ${top + 178} L${cx - 50} ${top + 100} L${cx - 48} ${top + 186} L${cx - 42} ${top + 286} L${cx - 12} ${top + 286} L${cx - 4} ${top + 196} L${cx + 4} ${top + 196} L${cx + 12} ${top + 286} L${cx + 42} ${top + 286} L${cx + 48} ${top + 186} L${cx + 50} ${top + 100} L${cx + 64} ${top + 178} L${cx + 78} ${top + 176} L${cx + 64} ${top + 82} Q${cx + 58} ${top + 60} ${cx + 13} ${top + 56} L${cx + 12} ${top + 46}`, { fill: FLESH, op: 0.08, stroke: C.ink, w: 1.6 });
+// organ positions in that outline (cx 210, top 6)
+const ORG = { brain: [210, 26, 15, 11], lungs: [[190, 102, 15, 30], [230, 102, 15, 30]], heart: [214, 122, 10, 10], liver: [198, 154, 26, 12], pancreas: [226, 168, 16, 5] };
+const organs = (which = ["brain", "lungs", "heart", "liver", "pancreas"]) => {
+  const o = {};
+  o.brain = E(...ORG.brain, { fill: FLESH, op: 0.35, stroke: FLESH, w: 1.6 }) + P("M200 24 Q205 18 210 24 Q215 30 220 24", { stroke: FLESH, w: 1 });
+  o.lungs = ORG.lungs.map((l) => E(...l, { fill: FLESH, op: 0.3, stroke: FLESH, w: 1.6 })).join("") + P("M210 62 L210 80 M210 80 L196 90 M210 80 L224 90", { stroke: C.soft, w: 2.4 });
+  o.heart = E(...ORG.heart, { fill: RED, op: 0.7, stroke: RED, w: 1.4 });
+  o.liver = E(...ORG.liver, { fill: BROWN, op: 0.45, stroke: BROWN, w: 1.6 });
+  o.pancreas = E(...ORG.pancreas, { fill: YELLOW, op: 0.55, stroke: YELLOW, w: 1.4 });
+  return Object.fromEntries(which.map((k) => [k, o[k]]));
+};
+
+// ------------------------------------------------------------------ the coronary arteries on the heart, one blocked
+T.coronary = (() => {
+  const G = { start: [212, 86], block: [216, 150], starved: [224, 214], branches: 3 };
+  return {
+    parts: { aorta: "The main artery: the coronary arteries branch off it at its base.", "coronary arteries": "Carry oxygenated blood to the heart muscle itself.", "fatty material": "Builds up inside a coronary artery and narrows it, so less blood flows.", "heart muscle": "Needs a constant supply of oxygen for respiration, so that it can keep contracting.", "lack of oxygen": "Muscle beyond the blockage gets too little blood, so too little oxygen." },
+    facts: { fromAorta: () => G.start[1] < G.block[1], starvedBeyondBlock: () => G.starved[1] > G.block[1] },
+    draw() {
+      let s = ""; const m = [];
+      s += part("aorta", this.parts.aorta, tube("M214 92 L214 44 Q214 18 246 18 Q278 18 284 46 L286 74", RED, 22));
+      s += part("heart muscle", this.parts["heart muscle"], P("M156 84 Q92 104 98 176 Q108 238 222 290 Q322 230 324 158 Q324 94 264 80 Q214 70 156 84 Z", { fill: FLESH, op: 0.3, stroke: FLESH, w: 2.4 }));
+      s += part("lack of oxygen", this.parts["lack of oxygen"], E(224, 222, 34, 40, { fill: C.soft, op: 0.28, stroke: C.soft, w: 1.2, dash: "4 3" }));
+      const art = (d) => P(d, { stroke: C.ink, w: 7 }) + P(d, { stroke: RED, w: 4.5 });
+      s += part("coronary arteries", this.parts["coronary arteries"], art("M206 90 Q160 102 140 150 Q128 192 150 232") + art("M232 90 Q280 112 286 160 Q286 204 252 250") + art("M216 92 Q214 150 222 258") + art("M140 150 Q118 160 112 178") + art("M286 160 Q302 176 304 194"));
+      s += part("fatty material", this.parts["fatty material"], E(...G.block, 6, 10, { fill: YELLOW, op: 0.95, stroke: BROWN, w: 1.2 }));
+      m.push(["aorta", 250, 18, "R"], ["coronary arteries", 136, 160, "L"], ["fatty material", 220, 150, "R"], ["heart muscle", 300, 120, "R"], ["lack of oxygen", 204, 236, "L"]);
+      return { s, m, t: [[210, 296, "the heart from the front", { size: 11, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a coronary artery in cross-section: healthy and narrowed
+T.arterySection = (() => {
+  const G = { outer: 80, wall: 18, lumenHealthy: 62, lumenNarrow: 26 };
+  return {
+    w: 420, h: 250,
+    parts: { "artery wall": "Thick muscle and elastic fibres.", lumen: "The space the blood flows through.", "fatty material": "Built up inside the wall, leaving a much narrower lumen, so less blood gets through." },
+    facts: { narrower: () => G.lumenNarrow < G.lumenHealthy / 2, sameWall: () => G.outer - G.wall === G.lumenHealthy },
+    draw() {
+      let s = ""; const m = [], c = [[110, 112], [310, 112]];
+      s += part("artery wall", this.parts["artery wall"], c.map(([x, y]) => E(x, y, G.outer, G.outer, { fill: FLESH, op: 0.4, stroke: FLESH, w: 2 })).join(""));
+      s += part("fatty material", this.parts["fatty material"], E(c[1][0], c[1][1], G.lumenHealthy, G.lumenHealthy, { fill: YELLOW, op: 0.75, stroke: BROWN, w: 1.2 }));
+      s += part("lumen", this.parts.lumen, E(c[0][0], c[0][1], G.lumenHealthy, G.lumenHealthy, { fill: RED, op: 0.55, stroke: RED, w: 1.4 }) + E(c[1][0] + 18, c[1][1] - 16, G.lumenNarrow, G.lumenNarrow, { fill: RED, op: 0.55, stroke: RED, w: 1.4 }));
+      m.push(["artery wall", 40, 80, "L"], ["lumen", 80, 140, "L"], ["fatty material", 300, 160, "R"]);
+      return { s, m, t: [[110, 214, "healthy coronary artery", { size: 12, weight: 700 }], [310, 214, "coronary heart disease", { size: 12, weight: 700 }], [310, 232, "a much narrower lumen", { size: 11, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ fitting a stent, in three steps
+T.stent = (() => {
+  const G = { gapBefore: 6, gapAfter: 16 };
+  const zig = (x0, x1, y0, y1, n = 10) => { let d = `M${x0} ${y0}`; for (let i = 1; i <= n; i++) d += ` L${f1(x0 + ((x1 - x0) * i) / n)} ${i % 2 ? y1 : y0}`; return d; };
+  return {
+    parts: { "fatty material": "Narrows the artery.", balloon: "Inflated inside the artery to open the stent.", stent: "A mesh tube left in place to hold the artery open.", "artery wall": "The muscular wall of the coronary artery." },
+    facts: { opensArtery: () => G.gapAfter > G.gapBefore * 2 },
+    draw() {
+      let s = ""; const m = [], ys = [60, 152, 244];
+      let wall = "", fat = "";
+      for (const c of ys) {
+        wall += R(30, c - 34, 360, 12, { fill: FLESH, op: 0.45, stroke: FLESH, w: 1.2 }, 3) + R(30, c + 22, 360, 12, { fill: FLESH, op: 0.45, stroke: FLESH, w: 1.2 }, 3) + R(30, c - 22, 360, 44, { fill: RED, op: 0.12, stroke: "none", w: 0 });
+      }
+      const [a, b, c3] = ys, g = G.gapBefore, h = G.gapAfter;
+      for (const c of [a, b]) fat += P(`M140 ${c - 22} Q210 ${c - 22 + (22 - g) * 2} 280 ${c - 22} Z M140 ${c + 22} Q210 ${c + 22 - (22 - g) * 2} 280 ${c + 22} Z`, { fill: YELLOW, op: 0.85, stroke: BROWN, w: 1 });
+      fat += R(140, c3 - 22, 140, 22 - h, { fill: YELLOW, op: 0.85, stroke: BROWN, w: 1 }) + R(140, c3 + h, 140, 22 - h, { fill: YELLOW, op: 0.85, stroke: BROWN, w: 1 });
+      s += part("artery wall", this.parts["artery wall"], wall) + part("fatty material", this.parts["fatty material"], fat);
+      s += P(`M30 ${b} L150 ${b}`, { stroke: C.soft, w: 2 });
+      s += part("balloon", this.parts.balloon, E(210, b, 64, 3.5, { fill: C.a1, op: 0.5, stroke: C.a1, w: 1.2 }));
+      s += part("stent", this.parts.stent, P(zig(146, 274, b - 5, b + 5, 16), { stroke: C.ink, w: 1.4 }) + P(zig(140, 280, c3 - h, c3 - h + 7, 14) + zig(140, 280, c3 + h, c3 + h - 7, 14), { stroke: C.ink, w: 1.6 }));
+      s += AR(60, a, 120, a, RED, 2) + AR(300, a, 330, a, RED, 1.4) + AR(60, c3, 360, c3, RED, 2.6);
+      m.push(["fatty material", 230, a - 12, "R"], ["artery wall", 60, a + 28, "L"], ["balloon", 250, b, "R"], ["stent", 180, c3 - h + 3, "L"]);
+      const t = [[210, a - 44, "1  an artery narrowed by fatty material", { size: 11, fill: C.soft }], [210, b - 44, "2  a stent on a balloon is pushed in and the balloon inflated", { size: 11, fill: C.soft }], [210, c3 - 44, "3  the stent stays and holds the artery open", { size: 11, fill: C.soft }]];
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ heart valves: healthy, stiff and leaky
+T.valveFaults = (() => {
+  const G = { healthyOpen: 26, stiffOpen: 7, leakGap: 8 };
+  return {
+    w: 420, h: 280,
+    parts: { "healthy valve": "Opens fully to let blood through, and closes tightly.", "stiff valve": "Doesn't open fully, so less blood gets through and the heart works harder.", "leaky valve": "Doesn't close properly, so some blood flows backwards." },
+    facts: { stiffNarrower: () => G.stiffOpen < G.healthyOpen / 2, leakLetsBack: () => G.leakGap > 0 },
+    draw() {
+      let s = ""; const m = [];
+      const tube2 = (x) => R(x - 40, 30, 80, 210, { fill: RED, op: 0.14, stroke: C.ink, w: 2 }, 6);
+      const flaps = (x, gap) => P(`M${x - 40} 170 Q${x - 30} 140 ${x - gap} 112 M${x + 40} 170 Q${x + 30} 140 ${x + gap} 112`, { stroke: C.ink, w: 3.4 });
+      s += tube2(70) + tube2(210) + tube2(350);
+      s += part("healthy valve", this.parts["healthy valve"], flaps(70, G.healthyOpen)) + AR(70, 226, 70, 50, RED, 3.4);
+      s += part("stiff valve", this.parts["stiff valve"], flaps(210, G.stiffOpen)) + AR(210, 226, 210, 70, RED, 1.4);
+      s += part("leaky valve", this.parts["leaky valve"], P(`M310 170 Q320 140 ${350 - G.leakGap / 2} 112 M390 170 Q380 140 ${350 + G.leakGap / 2} 112`, { stroke: C.ink, w: 3.4, fill: RED, op: 0.15 })) + AR(350, 50, 350, 200, RED, 1.6);
+      m.push(["healthy valve", 70, 252, "T"], ["stiff valve", 210, 252, "T"], ["leaky valve", 350, 252, "T"]);
+      const t = [[70, 270, "opens fully", { size: 11, fill: C.soft }], [210, 270, "doesn't open fully", { size: 11, fill: C.soft }], [350, 270, "blood leaks backwards", { size: 11, fill: C.soft }], [210, 16, "↑ the way blood should flow", { size: 11, fill: C.soft }]];
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ how different kinds of disease interact
+T.diseaseLinks = (() => {
+  const G = { links: [["immune system defect", "infectious diseases"], ["virus living in cells", "cancers"], ["immune reaction to a pathogen", "allergies"], ["severe physical ill health", "depression"]] };
+  const germ = (x, y, a = 0) => `<g transform="rotate(${a} ${f1(x)} ${f1(y)})">${R(x - 9, y - 4, 18, 8, { fill: GREEN, op: 0.5, stroke: GREEN, w: 1.2 }, 4)}</g>`;
+  const virus = (x, y, r = 6) => { let o = E(x, y, r, r, { fill: C.a3, op: 0.6, stroke: C.a3, w: 1.2 }); for (let i = 0; i < 6; i++) { const a = (i * Math.PI) / 3; o += P(`M${f1(x + r * Math.cos(a))} ${f1(y + r * Math.sin(a))} L${f1(x + (r + 4) * Math.cos(a))} ${f1(y + (r + 4) * Math.sin(a))}`, { stroke: C.a3, w: 1.2 }); } return o; };
+  return {
+    w: 600, h: 330,
+    parts: { "infectious diseases": "A defect in the immune system makes infections more likely.", cancers: "Some viruses living in cells can trigger cancer.", allergies: "An immune reaction first caused by a pathogen can trigger allergies such as skin rashes and asthma.", depression: "Severe physical ill health can lead to depression and other mental illness." },
+    facts: { fourInteractions: () => G.links.length === 4 },
+    draw() {
+      let s = ""; const m = [], t = [], r = rng(7);
+      const box = [[10, 10], [305, 10], [10, 170], [305, 170]];
+      box.forEach(([x, y], i) => { s += R(x, y, 285, 150, { fill: C.panel, stroke: C.soft, w: 1 }, 8); t.push([x + 142, y + 18, G.links[i][0], { size: 11, fill: C.soft }]); s += AR(x + 118, y + 78, x + 162, y + 78, C.soft, 1.8); });
+      // 1: a weakened white blood cell and bacteria
+      let a = E(70, 88, 26, 26, { fill: C.a5, op: 0.12, stroke: C.a5, w: 1.4, dash: "4 3" }) + E(70, 88, 10, 10, { fill: C.a5, op: 0.2, stroke: C.a5, w: 1 });
+      let b1 = ""; for (let i = 0; i < 9; i++) b1 += germ(190 + r() * 80, 50 + r() * 70, r() * 180);
+      s += a + part("infectious diseases", this.parts["infectious diseases"], b1);
+      // 2: a cell with viruses inside, then a tumour
+      s += E(370, 88, 34, 30, { fill: FLESH, op: 0.18, stroke: FLESH, w: 1.6 }) + E(370, 88, 10, 10, { fill: C.a5, op: 0.3, stroke: C.a5, w: 1 }) + virus(352, 76) + virus(388, 98) + virus(386, 72);
+      let tum = ""; for (let i = 0; i < 14; i++) { const ang = r() * 6.28, d = r() * 26; tum += E(520 + d * Math.cos(ang), 90 + d * Math.sin(ang) * 0.8, 9, 9, { fill: C.a3, op: 0.35, stroke: C.a3, w: 1.2 }); }
+      s += part("cancers", this.parts.cancers, tum);
+      // 3: a pathogen, then skin with a rash
+      s += virus(60, 250, 9) + germ(92, 236, 30);
+      let skin = R(172, 250, 106, 22, { fill: FLESH, op: 0.25, stroke: FLESH, w: 1.4 }, 3); for (let i = 0; i < 6; i++) skin += E(184 + i * 17, 250, 6, 4, { fill: RED, op: 0.6, stroke: RED, w: 1 });
+      s += part("allergies", this.parts.allergies, skin);
+      // 4: someone ill in bed, then a low mood
+      s += R(330, 250, 110, 16, { fill: C.a1, op: 0.25, stroke: C.ink, w: 1.4 }, 3) + E(346, 242, 10, 10, { fill: FLESH, op: 0.2, stroke: C.ink, w: 1.4 }) + R(360, 240, 76, 12, { fill: WHITE, stroke: C.ink, w: 1.2 }, 4);
+      s += part("depression", this.parts.depression, E(524, 252, 18, 18, { fill: FLESH, op: 0.15, stroke: C.ink, w: 1.4 }) + P("M516 262 Q524 255 532 262", { stroke: C.ink, w: 1.4 }) + E(518, 247, 1.6, 1.6, { fill: C.ink }) + E(530, 247, 1.6, 1.6, { fill: C.ink }) + P("M500 222 Q500 210 514 210 Q518 198 532 202 Q546 198 548 212 Q556 214 552 222 Z", { fill: C.soft, op: 0.35, stroke: C.soft, w: 1.2 }));
+      m.push(["infectious diseases", 152, 146, "T"], ["cancers", 447, 146, "T"], ["allergies", 152, 306, "T"], ["depression", 447, 306, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a random sample from a population
+T.sample = (() => {
+  const G = { size: 100, sample: 10 };
+  return {
+    w: 420, h: 256,
+    parts: { population: "Everyone the study is about: too many to test them all.", sample: "A smaller group chosen at random, so it is likely to represent the population." },
+    facts: { smaller: () => G.sample < G.size, spread: () => new Set(G.picked.map((i) => Math.floor(i / 10))).size >= 6 },
+    draw() {
+      let s = "", pop = "", smp = ""; const m = [], r = rng(31);
+      const picked = new Set(); while (picked.size < G.sample) picked.add(Math.floor(r() * G.size)); G.picked = [...picked];
+      for (let i = 0; i < G.size; i++) {
+        const x = 90 + (i % 10) * 26, y = 20 + Math.floor(i / 10) * 21, on = picked.has(i);
+        const fig = E(x, y - 1, 3.2, 3.2, { fill: on ? C.a2 : C.soft, op: on ? 0.9 : 0.45, stroke: "none", w: 0 }) + R(x - 4, y + 3.5, 8, 7, { fill: on ? C.a2 : C.soft, op: on ? 0.9 : 0.45, stroke: "none", w: 0 }, 3);
+        if (on) smp += fig + E(x, y + 3, 9, 10, { stroke: C.a2, w: 1.4 }); else pop += fig;
+      }
+      s += part("population", this.parts.population, pop) + part("sample", this.parts.sample, smp);
+      const first = G.picked[0], sx = 90 + (first % 10) * 26, sy = 20 + Math.floor(first / 10) * 21;
+      m.push(["population", 90 + 9 * 26, 20 + 9 * 21, "R"], ["sample", sx, sy + 3, "R"]);
+      return { s, m, t: [[207, 232, `population: ${G.size} people`, { size: 11.5, fill: C.soft }], [207, 246, `random sample: ${G.sample}`, { size: 11.5, fill: C.a2, weight: 700 }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ where lifestyle risk factors act in the body
+T.bodyRisks = (() => {
+  const G = { risk: { lungs: ["smoking"], liver: ["alcohol"], brain: ["alcohol"], heart: ["diet", "smoking", "lack of exercise"], pancreas: ["obesity"] } };
+  return {
+    parts: { brain: "Alcohol affects brain function.", lungs: "Smoking causes lung disease and lung cancer.", heart: "Diet, smoking and too little exercise raise the risk of cardiovascular disease.", liver: "Alcohol damages the liver.", pancreas: "Obesity is a risk factor for Type 2 diabetes, in which the body stops responding properly to insulin from the pancreas." },
+    facts: { alcoholLiverBrain: () => G.risk.liver.includes("alcohol") && G.risk.brain.includes("alcohol"), smokingLungs: () => G.risk.lungs.includes("smoking"), liverBelowLungs: () => ORG.liver[1] > ORG.lungs[0][1] },
+    draw() {
+      const o = organs(); let s = bodyOutline(210);
+      for (const k of Object.keys(o)) s += part(k, this.parts[k], o[k]);
+      const m = [["brain", 200, 26, "L"], ["lungs", 186, 96, "L"], ["liver", 186, 156, "L"], ["heart", 218, 120, "R"], ["pancreas", 234, 168, "R"]];
+      return { s, m };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a cell whose genes change divides out of control
+T.tumourGrowth = (() => {
+  const G = { normal: 12 };
+  return {
+    w: 540, h: 230,
+    parts: { "normal cells": "Divide only when new cells are needed, for growth and repair.", "changed cell": "A change in its genes means it no longer stops dividing.", tumour: "A mass of abnormal cells from uncontrolled growth and division." },
+    facts: { moreCells: () => G.tumourCount > G.normal },
+    draw() {
+      let s = "", nm = "", tm = ""; const m = [], r = rng(5);
+      for (let i = 0; i < G.normal; i++) { const x = 24 + (i % 4) * 34, y = 70 + Math.floor(i / 4) * 34; nm += R(x, y, 32, 32, { fill: FLESH, op: 0.18, stroke: FLESH, w: 1.4 }, 6) + E(x + 16, y + 16, 6, 6, { fill: C.a5, op: 0.45, stroke: C.a5, w: 1 }); }
+      s += part("normal cells", this.parts["normal cells"], nm) + AR(168, 120, 206, 120, C.soft, 1.8);
+      s += part("changed cell", this.parts["changed cell"], R(226, 98, 48, 46, { fill: FLESH, op: 0.22, stroke: C.a3, w: 2 }, 8) + E(250, 121, 10, 10, { fill: C.a3, op: 0.5, stroke: C.a3, w: 1.2 }) + P("M244 116 L256 126 M256 116 L244 126", { stroke: RED, w: 2 }));
+      s += AR(288, 120, 326, 120, C.soft, 1.8);
+      let base = ""; for (let i = 0; i < 6; i++) base += R(340 + i * 32, 168, 30, 30, { fill: FLESH, op: 0.18, stroke: FLESH, w: 1.4 }, 6);
+      const pts = []; let tries = 0; while (pts.length < 26 && tries++ < 4000) { const x = 360 + r() * 150, y = 60 + r() * 104, dx = (x - 436) / 76, dy = (y - 166) / 104; if (dx * dx + dy * dy > 1) continue; if (pts.some(([a, b]) => Math.hypot(a - x, b - y) < 17)) continue; pts.push([x, y]); }
+      G.tumourCount = pts.length;
+      for (const [x, y] of pts) tm += E(x, y, 9, 9, { fill: C.a3, op: 0.32, stroke: C.a3, w: 1.2 }) + E(x, y, 3, 3, { fill: C.a3, op: 0.8, stroke: "none", w: 0 });
+      s += base + part("tumour", this.parts.tumour, tm);
+      m.push(["normal cells", 92, 54, "T"], ["changed cell", 250, 168, "T"], ["tumour", 436, 46, "T"]);
+      return { s, m, t: [[92, 186, "divide only when needed", { size: 11, fill: C.soft }], [436, 214, "uncontrolled growth and division", { size: 11, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ benign and malignant tumours
+T.benignMalignant = (() => {
+  const G = { capsule: [135, 118, 56, 44], vessel: { y0: 196, y1: 222 } };
+  return {
+    w: 540, h: 270,
+    parts: { "benign tumour": "Abnormal cells that stay in one area and don't invade other parts of the body.", membrane: "Usually surrounds a benign tumour, keeping it in one place.", "malignant tumour": "Cancer: its cells invade neighbouring tissues.", "blood vessel": "Malignant cells can get into the blood and be carried to other parts of the body, where they form secondary tumours." },
+    facts: { benignContained: () => G.benign.every(([x, y]) => ((x - G.capsule[0]) / (G.capsule[2] - 9)) ** 2 + ((y - G.capsule[1]) / (G.capsule[3] - 9)) ** 2 <= 1), reachesBlood: () => G.malignant.some(([, y]) => y > G.vessel.y0 && y < G.vessel.y1) },
+    draw() {
+      let s = "", tissue = ""; const m = [], r = rng(17);
+      for (const x0 of [14, 284]) { tissue += R(x0, 30, 242, 200, { fill: FLESH, op: 0.06, stroke: C.soft, w: 1 }, 6); for (let i = 0; i < 8; i++) for (let j = 0; j < 6; j++) tissue += E(x0 + 16 + i * 30 + (j % 2) * 10, 46 + j * 30, 11, 10, { fill: FLESH, op: 0.14, stroke: FLESH, so: 0.4, w: 0.8 }); }
+      s += tissue;
+      const pack = (cx, cy, rx, ry, n, keep = () => true) => { const pts = []; let k = 0; while (pts.length < n && k++ < 5000) { const x = cx + (r() * 2 - 1) * rx, y = cy + (r() * 2 - 1) * ry; if (((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 > 1 || !keep(x, y)) continue; if (pts.some(([a, b]) => Math.hypot(a - x, b - y) < 15)) continue; pts.push([x, y]); } return pts; };
+      const [cx, cy, crx, cry] = G.capsule;
+      G.benign = pack(cx, cy, crx - 9, cry - 9, 16);
+      s += part("benign tumour", this.parts["benign tumour"], G.benign.map(([x, y]) => E(x, y, 8, 8, { fill: C.a3, op: 0.4, stroke: C.a3, w: 1.1 })).join(""));
+      s += part("membrane", this.parts.membrane, E(cx, cy, crx, cry, { stroke: C.ink, w: 2.6 }));
+      // malignant: a ragged mass with cells invading outwards and into a vessel
+      s += part("blood vessel", this.parts["blood vessel"], R(284, G.vessel.y0, 242, G.vessel.y1 - G.vessel.y0, { fill: RED, op: 0.35, stroke: RED, w: 1.6 }, 4)) + AR(470, 209, 520, 209, RED, 1.8);
+      G.malignant = [...pack(390, 106, 50, 40, 14), [452, 84], [448, 140], [338, 150], [330, 70], [412, 162], [418, 182], [424, 209], [446, 209]];
+      s += part("malignant tumour", this.parts["malignant tumour"], G.malignant.map(([x, y]) => E(x, y, 8, 8, { fill: C.a3, op: 0.55, stroke: C.a3, w: 1.1 })).join(""));
+      m.push(["benign tumour", 130, 118, "L"], ["membrane", 135, 74, "L"], ["malignant tumour", 400, 92, "R"], ["blood vessel", 500, 214, "R"]);
+      return { s, m, t: [[135, 16, "benign: stays in one area", { size: 11.5, weight: 700 }], [405, 16, "malignant: invades and spreads", { size: 11.5, weight: 700 }], [405, 252, "cells carried away in the blood", { size: 11, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ malignant cells spread in the blood to form secondary tumours
+T.secondaryTumours = (() => {
+  const G = { primary: [230, 96], secondaries: [[200, 154], [202, 22], [232, 244]] };
+  return {
+    parts: { "primary tumour": "Where the cancer started: here, in a lung.", blood: "Carries cancer cells that break away to other parts of the body.", "secondary tumours": "New tumours formed where the carried cells settle: here in the liver, brain and bone." },
+    facts: { spreadsAway: () => G.secondaries.every(([x, y]) => Math.hypot(x - G.primary[0], y - G.primary[1]) > 40) },
+    draw() {
+      const o = organs(["brain", "lungs", "liver"]); let s = bodyOutline(210) + o.brain + o.lungs + o.liver; const m = [];
+      const blob = (x, y, r) => P(`M${x - r} ${y} Q${x - r} ${y - r} ${x} ${y - r} Q${x + r * 1.2} ${y - r * 0.8} ${x + r} ${y + 1} Q${x + r * 0.6} ${y + r} ${x - 1} ${y + r} Q${x - r * 1.2} ${y + r * 0.7} ${x - r} ${y} Z`, { fill: C.a3, op: 0.75, stroke: C.a3, w: 1.2 });
+      s += part("primary tumour", this.parts["primary tumour"], blob(...G.primary, 9));
+      s += part("blood", this.parts.blood, P("M236 104 Q262 120 250 150 Q244 170 214 158 M246 120 Q256 70 230 44 Q220 32 210 28 M250 150 Q262 200 240 240", { stroke: RED, w: 2.4, dash: "6 4" }));
+      s += AR(222, 158, 210, 156, RED, 1.8) + AR(216, 34, 210, 28, RED, 1.8) + AR(242, 232, 236, 242, RED, 1.8);
+      s += part("secondary tumours", this.parts["secondary tumours"], G.secondaries.map(([x, y]) => blob(x, y, 6)).join(""));
+      m.push(["primary tumour", 236, 96, "R"], ["blood", 256, 190, "R"], ["secondary tumours", 198, 154, "L"]);
+      return { s, m };
+    },
+  };
+})();
+
+// ================================================================== 4.2.3: plant tissues, transport and transpiration
+const chl = (x, y, r = 3) => `<ellipse cx="${f1(x)}" cy="${f1(y)}" rx="${r}" ry="${f1(r * 0.7)}" fill="${GREEN}" fill-opacity=".75"/>`;
+const SOIL = "#a16207";
+
+// ------------------------------------------------------------------ a leaf in cross-section
+T.leafSection = (() => {
+  const G = { cuticle: 20, upper: [26, 50], palisade: [50, 128], spongy: [128, 222], lower: [222, 246], stoma: 430, bundle: [270, 176] };
+  return {
+    w: 560, h: 280,
+    parts: { "waxy cuticle": "A waterproof layer that cuts water loss from the leaf surface.", "upper epidermis": "Thin and transparent, so light passes through to the cells below.", "palisade mesophyll": "Tall cells packed with chloroplasts, near the top of the leaf: where most photosynthesis happens.", "spongy mesophyll": "Rounded cells with air spaces between them, so gases diffuse in and out quickly.", "air spaces": "Let carbon dioxide and water vapour diffuse through the leaf.", xylem: "Brings water and mineral ions into the leaf.", phloem: "Carries sugars made in the leaf to the rest of the plant.", "lower epidermis": "The bottom layer of cells; it has most of the stomata.", "guard cells": "Open and close the stoma.", stoma: "A pore that lets carbon dioxide in and water vapour and oxygen out." },
+    facts: { palisadeAbove: () => G.palisade[1] <= G.spongy[0], stomaBelow: () => G.stoma > 0 && G.lower[0] > G.spongy[0], moreChloroplastsOnTop: () => G.nPal > G.nSpon },
+    draw() {
+      let s = "", pal = "", spon = "", ue = "", le = ""; const m = [], r = rng(9);
+      s += part("waxy cuticle", this.parts["waxy cuticle"], R(10, G.cuticle, 540, 6, { fill: YELLOW, op: 0.35, stroke: "none", w: 0 }) + R(10, G.lower[1], 540, 5, { fill: YELLOW, op: 0.35, stroke: "none", w: 0 }));
+      for (let x = 10; x < 550; x += 30) ue += R(x, G.upper[0], 30, 24, { fill: WHITE, stroke: C.ink, w: 1 }, 3);
+      s += part("upper epidermis", this.parts["upper epidermis"], ue);
+      G.nPal = 0; for (let x = 12; x < 548; x += 24) { pal += R(x, G.palisade[0] + 2, 22, 74, { fill: GREEN, op: 0.08, stroke: GREEN, w: 1.2 }, 9); for (let k = 0; k < 6; k++) { pal += chl(x + 6 + (k % 2) * 10, G.palisade[0] + 12 + k * 11); G.nPal++; } }
+      s += part("palisade mesophyll", this.parts["palisade mesophyll"], pal);
+      const [bx, by] = G.bundle; G.nSpon = 0;
+      const sp = []; let k = 0; while (sp.length < 30 && k++ < 3000) { const x = 22 + r() * 516, y = G.spongy[0] + 14 + r() * 66; if (Math.hypot(x - bx, y - by) < 62) continue; if (Math.abs(x - G.stoma) < 30 && y > 186) continue; if (sp.some(([a, b]) => Math.hypot(a - x, b - y) < 34)) continue; sp.push([x, y]); }
+      for (const [x, y] of sp) { spon += E(x, y, 15, 12, { fill: GREEN, op: 0.06, stroke: GREEN, w: 1.2 }); spon += chl(x - 5, y - 2, 2.6) + chl(x + 5, y + 3, 2.6); G.nSpon += 2; }
+      s += part("air spaces", this.parts["air spaces"], R(10, G.spongy[0], 540, G.spongy[1] - G.spongy[0], { fill: C.a1, op: 0.05, stroke: "none", w: 0 }));
+      s += part("spongy mesophyll", this.parts["spongy mesophyll"], spon);
+      s += E(bx, by, 56, 42, { fill: WHITE, stroke: C.soft, w: 1.2 });
+      let xy = ""; for (const [dx, dy] of [[-26, -16], [-4, -20], [18, -16], [-14, 2], [8, 0]]) xy += E(bx + dx, by + dy, 9, 9, { fill: C.a1, op: 0.15, stroke: C.a1, w: 2.4 });
+      let ph = ""; for (const [dx, dy] of [[-22, 22], [-8, 26], [6, 26], [20, 22]]) ph += E(bx + dx, by + dy, 6, 5, { fill: C.a3, op: 0.3, stroke: C.a3, w: 1.2 });
+      s += part("xylem", this.parts.xylem, xy) + part("phloem", this.parts.phloem, ph);
+      for (let x = 10; x < 550; x += 30) if (Math.abs(x + 15 - G.stoma) > 30) le += R(x, G.lower[0], 30, 24, { fill: WHITE, stroke: C.ink, w: 1 }, 3);
+      s += part("lower epidermis", this.parts["lower epidermis"], le);
+      const g = (side) => { const x = G.stoma + side * 14; return E(x, G.lower[0] + 12, 10, 13, { fill: GREEN, op: 0.2, stroke: C.ink, w: 1.4 }) + chl(x, G.lower[0] + 7, 2.4) + chl(x, G.lower[0] + 16, 2.4); };
+      s += part("guard cells", this.parts["guard cells"], g(-1) + g(1));
+      s += part("stoma", this.parts.stoma, R(G.stoma - 3, G.lower[0], 6, 26, { fill: C.a1, op: 0.15, stroke: "none", w: 0 }));
+      s += AR(G.stoma + 40, 270, G.stoma + 6, 250, C.soft, 1.4) + AR(G.stoma - 6, 250, G.stoma - 40, 270, C.a1, 1.4);
+      const air = sp.reduce((best, p) => best);
+      m.push(["waxy cuticle", 40, G.cuticle + 3, "L"], ["upper epidermis", 60, 38, "L"], ["palisade mesophyll", 40, 90, "L"], ["spongy mesophyll", sp.find(([x]) => x < 200)?.[0] ?? 60, sp.find(([x]) => x < 200)?.[1] ?? 170, "L"], ["lower epidermis", 60, 234, "L"],
+        ["xylem", bx + 18, by - 16, "R"], ["phloem", bx + 20, by + 22, "R"], ["air spaces", bx + 90, 212, "R"], ["guard cells", G.stoma + 14, G.lower[0] + 12, "R"], ["stoma", G.stoma, G.lower[0] + 20, "R"]);
+      return { s, m, t: [[G.stoma + 62, 276, "CO₂ in", { size: 10.5, fill: C.soft }], [G.stoma - 66, 276, "water vapour out", { size: 10.5, fill: C.a1 }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ stomata from below: open and closed
+T.stomata = (() => {
+  const G = { openGap: 14, closedGap: 1 };
+  return {
+    w: 420, h: 250,
+    parts: { "guard cells": "A pair of cells around each stoma. When they take in water and swell they bend apart; when they lose water they straighten and close the gap.", stoma: "The pore between the guard cells (plural stomata)." },
+    facts: { openWider: () => G.openGap > 5 * G.closedGap },
+    draw() {
+      let s = "", bg = ""; const m = [];
+      for (const ox of [10, 220]) { bg += R(ox, 14, 190, 190, { fill: C.panel, stroke: C.soft, w: 1 }, 8); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) bg += P(`M${ox + 4 + i * 47} ${18 + j * 47} q20 -6 44 0 q6 22 0 44 q-22 6 -44 0 q-6 -22 0 -44`, { stroke: C.soft, w: 0.8, so: 0.6 }); }
+      s += bg;
+      const pair = (cx, cy, gap, bulge) => { let o = ""; for (const sd of [-1, 1]) { const inner = cx + sd * gap, outer = cx + sd * (gap + bulge); o += P(`M${cx} ${cy - 54} Q${cx + sd * 2 * (gap + bulge)} ${cy} ${cx} ${cy + 54} Q${cx + sd * 2 * gap} ${cy} ${cx} ${cy - 54} Z`, { fill: GREEN, op: 0.25, stroke: C.ink, w: 1.6 }); o += chl(cx + sd * (gap + bulge * 0.45), cy - 18) + chl(cx + sd * (gap + bulge * 0.55), cy) + chl(cx + sd * (gap + bulge * 0.45), cy + 18); } return o; };
+      const pore = (cx, cy, gap) => E(cx, cy, Math.max(gap, 1), 26, { fill: C.ink, op: 0.75, stroke: "none", w: 0 });
+      s += part("stoma", this.parts.stoma, pore(105, 108, G.openGap) + pore(315, 108, G.closedGap));
+      s += part("guard cells", this.parts["guard cells"], pair(105, 108, G.openGap, 22) + pair(315, 108, G.closedGap, 26));
+      m.push(["guard cells", 76, 130, "L"], ["stoma", 105, 96, "L"]);
+      return { s, m, t: [[105, 222, "open: guard cells swollen with water", { size: 11, fill: C.soft }], [315, 222, "closed: guard cells have lost water", { size: 11, fill: C.soft }], [105, 240, "usually in the light", { size: 10.5, fill: C.soft }], [315, 240, "in the dark, or when water is short", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a plant's transport system: xylem up, phloem both ways
+T.plantTransport = (() => {
+  const G = { xylem: ["up"], phloem: ["up", "down"] };
+  return {
+    w: 420, h: 330,
+    parts: { roots: "Take in water and mineral ions from the soil, and anchor the plant.", stem: "Holds the leaves up to the light and carries xylem and phloem between roots and leaves.", leaves: "Make sugars by photosynthesis; lose water vapour through their stomata.", xylem: "Carries water and mineral ions up from the roots to the stem and leaves.", phloem: "Carries dissolved sugars from the leaves to the rest of the plant: up and down." },
+    facts: { xylemOneWay: () => G.xylem.length === 1 && G.xylem[0] === "up", phloemBothWays: () => G.phloem.includes("up") && G.phloem.includes("down") },
+    draw() {
+      let s = R(0, 230, 420, 100, { fill: SOIL, op: 0.15, stroke: "none", w: 0 }) + P("M0 230 L420 230", { stroke: SOIL, w: 1.4 }); const m = [];
+      s += part("roots", this.parts.roots, P("M210 230 Q206 262 176 300 M210 230 Q214 270 248 306 M210 230 L210 318 M192 276 Q170 280 150 270 M228 270 Q252 268 272 276", { stroke: SOIL, w: 4 }));
+      s += part("stem", this.parts.stem, R(196, 44, 28, 186, { fill: GREEN, op: 0.2, stroke: GREEN, w: 2 }, 6));
+      const leaf = (x, y, dir) => P(`M210 ${y} Q${210 + dir * 40} ${y - 40} ${x} ${y - 10} Q${210 + dir * 60} ${y + 26} 210 ${y} Z`, { fill: GREEN, op: 0.35, stroke: GREEN, w: 1.8 });
+      s += part("leaves", this.parts.leaves, leaf(80, 130, -1) + leaf(340, 96, 1) + leaf(90, 186, -1));
+      s += E(210, 34, 18, 14, { fill: C.a3, op: 0.35, stroke: C.a3, w: 1.6 });
+      s += part("xylem", this.parts.xylem, P("M203 300 L203 52", { stroke: C.a1, w: 4 }) + AR(203, 210, 203, 170, C.a1, 2.6) + AR(203, 120, 203, 80, C.a1, 2.6) + AR(203, 140, 140, 130, C.a1, 1.6) + AR(203, 104, 280, 92, C.a1, 1.6));
+      s += part("phloem", this.parts.phloem, P("M217 300 L217 48", { stroke: C.a3, w: 4 }) + AR(290, 104, 220, 116, C.a3, 1.6) + AR(217, 90, 217, 52, C.a3, 2.6) + AR(217, 150, 217, 200, C.a3, 2.6) + AR(217, 250, 217, 296, C.a3, 2.2));
+      m.push(["roots", 176, 300, "L"], ["stem", 200, 66, "L"], ["leaves", 100, 132, "L"], ["xylem", 203, 240, "L"], ["phloem", 217, 180, "R"]);
+      return { s, m, t: [[236, 196, "water and mineral ions: up", { size: 10.5, fill: C.a1, weight: 700, anchor: "start" }], [236, 212, "dissolved sugars: up and down", { size: 10.5, fill: C.a3, weight: 700, anchor: "start" }], [210, 14, "growing tips and fruits", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the transpiration stream, from soil to air
+T.transpirationStream = (() => {
+  const G = { path: [["root hair cell", 280], ["xylem", 180], ["mesophyll cells", 60], ["stoma", 104]] };
+  return {
+    w: 420, h: 330,
+    parts: { "root hair cell": "Takes in water from the soil by osmosis.", xylem: "Hollow tubes that carry the water up the stem to the leaves.", "mesophyll cells": "Water moves out of these cells and evaporates into the air spaces.", stoma: "Water vapour diffuses out of the leaf through the stomata.", "water vapour": "Lost to the air: this loss pulls more water up the xylem." },
+    facts: { upwards: () => G.path[0][1] > G.path[1][1] && G.path[1][1] > G.path[2][1] },
+    draw() {
+      let s = R(0, 252, 420, 78, { fill: SOIL, op: 0.15, stroke: "none", w: 0 }) + P("M0 252 L420 252", { stroke: SOIL, w: 1.4 }); const m = [];
+      // leaf, cut open
+      s += P("M30 70 Q200 -4 400 64 Q220 140 30 70 Z", { fill: GREEN, op: 0.08, stroke: GREEN, w: 2 });
+      let mes = ""; for (const [x, y] of [[90, 62], [130, 50], [170, 46], [250, 50], [290, 58], [330, 66], [120, 82], [270, 86]]) mes += E(x, y, 14, 11, { fill: GREEN, op: 0.15, stroke: GREEN, w: 1.2 }) + chl(x - 4, y, 2.4) + chl(x + 4, y + 2, 2.4);
+      s += part("mesophyll cells", this.parts["mesophyll cells"], mes);
+      s += part("stoma", this.parts.stoma, E(340, 96, 6, 4, { fill: C.ink, op: 0.8, stroke: "none", w: 0 }) + E(330, 96, 5, 4, { fill: GREEN, op: 0.4, stroke: C.ink, w: 1 }) + E(350, 96, 5, 4, { fill: GREEN, op: 0.4, stroke: C.ink, w: 1 }));
+      let vap = ""; for (const [x, y] of [[352, 116], [366, 128], [348, 138], [374, 146], [360, 156]]) vap += E(x, y, 3, 3, { fill: C.a1, op: 0.5, stroke: C.a1, w: 0.8 });
+      s += part("water vapour", this.parts["water vapour"], vap) + AR(344, 104, 372, 136, C.a1, 1.6);
+      // xylem up the stem and into the leaf
+      s += R(196, 80, 28, 174, { fill: GREEN, op: 0.15, stroke: GREEN, w: 1.6 }, 4);
+      s += part("xylem", this.parts.xylem, P("M210 300 L210 70 Q260 70 320 84", { stroke: C.a1, w: 6, so: 0.7 }) + AR(210, 230, 210, 170, WHITE, 2) + AR(210, 150, 210, 100, WHITE, 2));
+      // root hair cell
+      s += part("root hair cell", this.parts["root hair cell"], R(120, 272, 84, 26, { fill: WHITE, stroke: GREEN, w: 2 }, 6) + R(70, 280, 52, 10, { fill: WHITE, stroke: GREEN, w: 2 }, 5));
+      s += AR(40, 286, 70, 286, C.a1, 1.8) + AR(150, 284, 196, 284, C.a1, 1.8);
+      m.push(["root hair cell", 90, 285, "L"], ["xylem", 210, 150, "R"], ["mesophyll cells", 130, 50, "L"], ["stoma", 340, 96, "R"], ["water vapour", 366, 128, "R"]);
+      return { s, m, t: [[56, 318, "water from the soil", { size: 10.5, fill: C.a1 }], [310, 222, "pulled up as water", { size: 10.5, fill: C.soft }], [310, 236, "evaporates from the leaves", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a bubble potometer
+T.potometer = (() => {
+  const G = { bubble: 380, towards: "shoot" };
+  return {
+    w: 560, h: 250,
+    parts: { "leafy shoot": "Cut under water and sealed into the tube, so it takes up water only from the apparatus.", "capillary tube": "A narrow tube of water: the air bubble moves along it as the shoot takes up water.", "air bubble": "Moves towards the shoot; the distance it moves in a set time measures the rate of water uptake.", scale: "Used to measure how far the bubble moves.", reservoir: "Water from here pushes the bubble back to the start, to repeat the reading." },
+    facts: { bubbleToShoot: () => G.towards === "shoot" },
+    draw() {
+      let s = ""; const m = [];
+      const leaf = (x, y, d) => P(`M90 ${y} Q${90 + d * 24} ${y - 22} ${x} ${y - 6} Q${90 + d * 30} ${y + 14} 90 ${y} Z`, { fill: GREEN, op: 0.35, stroke: GREEN, w: 1.6 });
+      s += part("leafy shoot", this.parts["leafy shoot"], P("M90 30 L90 128", { stroke: GREEN, w: 4 }) + leaf(40, 50, -1) + leaf(140, 62, 1) + leaf(46, 90, -1) + leaf(136, 104, 1));
+      s += R(78, 126, 24, 14, { fill: C.ink, op: 0.85, stroke: C.ink, w: 1 }, 3);
+      s += P("M90 140 L90 196 Q90 206 100 206 L540 206", { stroke: C.ink, w: 10 }) + P("M90 140 L90 196 Q90 206 100 206 L540 206", { stroke: C.a1, w: 7, so: 0.35 });
+      s += part("capillary tube", this.parts["capillary tube"], P("M250 206 L540 206", { stroke: C.ink, w: 1 }));
+      s += part("reservoir", this.parts.reservoir, P("M180 206 L180 150", { stroke: C.ink, w: 6 }) + P("M160 90 L200 90 L194 150 L166 150 Z", { fill: C.a1, op: 0.25, stroke: C.ink, w: 1.6 }) + R(172, 160, 16, 8, { fill: C.soft, stroke: C.ink, w: 1 }, 2));
+      let sc = ""; for (let i = 0; i <= 25; i++) sc += P(`M${260 + i * 10} 214 L${260 + i * 10} ${i % 5 ? 220 : 226}`, { stroke: C.ink, w: 1 });
+      s += part("scale", this.parts.scale, sc);
+      s += part("air bubble", this.parts["air bubble"], E(G.bubble, 206, 9, 3.5, { fill: WHITE, stroke: C.ink, w: 1.2 }));
+      s += AR(G.bubble - 14, 190, G.bubble - 64, 190, C.a2, 2);
+      m.push(["leafy shoot", 46, 90, "L"], ["reservoir", 166, 120, "L"], ["capillary tube", 500, 206, "R"], ["air bubble", G.bubble, 206, "R"], ["scale", 470, 222, "R"]);
+      return { s, m, t: [[G.bubble - 40, 178, "bubble moves this way", { size: 10.5, fill: C.a2 }], [212, 238, "measure the distance moved in a set time", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ================================================================== 4.4: photosynthesis, respiration and metabolism
+const sun = (x, y, r = 22) => { let o = E(x, y, r, r, { fill: YELLOW, op: 0.85, stroke: YELLOW, w: 1.6 }); for (let i = 0; i < 10; i++) { const a = (i * Math.PI) / 5; o += P(`M${f1(x + (r + 5) * Math.cos(a))} ${f1(y + (r + 5) * Math.sin(a))} L${f1(x + (r + 14) * Math.cos(a))} ${f1(y + (r + 14) * Math.sin(a))}`, { stroke: YELLOW, w: 2.4 }); } return o; };
+const hexa = (x, y, r = 9, fill = C.a3) => P(Array.from({ length: 6 }, (_, i) => `${i ? "L" : "M"}${f1(x + r * Math.cos((i * Math.PI) / 3 + Math.PI / 6))} ${f1(y + r * Math.sin((i * Math.PI) / 3 + Math.PI / 6))}`).join(" ") + " Z", { fill, op: 0.35, stroke: fill, w: 1.4 });
+const mitoR = (x, y, rx = 22, ry = 11, a = 0) => `<g transform="rotate(${a} ${f1(x)} ${f1(y)})">${E(x, y, rx, ry, { fill: C.a3, op: 0.3, stroke: C.a3, w: 1.6 })}${P(`M${f1(x - rx + 5)} ${f1(y)} q4 -7 8 0 t8 0 t8 0 t8 0 t8 0`, { stroke: C.a3, w: 1.2 })}</g>`;
+const bubbles = (pts, colour = C.a1) => pts.map(([x, y, r = 3.4]) => E(x, y, r, r, { fill: WHITE, stroke: colour, w: 1.2 })).join("");
+const into = (arrowEnd, arrowStart, centre) => Math.hypot(arrowEnd[0] - centre[0], arrowEnd[1] - centre[1]) < Math.hypot(arrowStart[0] - centre[0], arrowStart[1] - centre[1]);
+
+// ------------------------------------------------------------------ what goes into and out of a leaf in photosynthesis
+T.photoInputs = (() => {
+  const leaf = [292, 128], A = { light: [[74, 70], [252, 116]], "carbon dioxide": [[410, 70], [324, 112]], oxygen: [[318, 150], [404, 196]], water: [[230, 236], [230, 150]] };
+  return {
+    w: 420, h: 300,
+    parts: { light: "Transfers energy from the Sun to the chloroplasts.", "carbon dioxide": "Diffuses into the leaf from the air, through the stomata.", water: "Taken up by the roots and carried up the xylem to the leaf.", oxygen: "Made in photosynthesis; diffuses out of the leaf.", glucose: "The sugar made in the leaf.", chloroplasts: "Contain chlorophyll, which absorbs the light." },
+    facts: { lightIn: () => into(A.light[1], A.light[0], leaf), co2In: () => into(A["carbon dioxide"][1], A["carbon dioxide"][0], leaf), oxygenOut: () => !into(A.oxygen[1], A.oxygen[0], leaf), waterUp: () => A.water[1][1] < A.water[0][1] },
+    draw() {
+      let s = R(0, 240, 420, 60, { fill: SOIL, op: 0.15, stroke: "none", w: 0 }) + P("M0 240 L420 240", { stroke: SOIL, w: 1.4 }); const m = [];
+      s += sun(50, 48) + P("M230 290 L230 240 M230 260 Q210 276 192 290 M230 262 Q254 276 270 292", { stroke: SOIL, w: 3 }) + P("M230 240 L230 118", { stroke: GREEN, w: 6 });
+      s += P(`M232 130 Q280 70 364 102 Q330 176 232 130 Z`, { fill: GREEN, op: 0.3, stroke: GREEN, w: 2 }) + P("M232 130 Q300 116 360 104", { stroke: GREEN, w: 1.2 });
+      let chl2 = ""; for (const [x, y] of [[268, 116], [290, 108], [312, 112], [300, 132], [276, 130], [326, 122]]) chl2 += chl(x, y, 4);
+      s += part("chloroplasts", this.parts.chloroplasts, chl2);
+      s += part("glucose", this.parts.glucose, hexa(296, 120, 7, C.a2));
+      s += part("light", this.parts.light, P(`M${A.light[0].join(" ")} L${A.light[1].join(" ")}`, { stroke: YELLOW, w: 3, dash: "7 4" }) + AR(...A.light[0], ...A.light[1], YELLOW, 2.4));
+      s += part("carbon dioxide", this.parts["carbon dioxide"], AR(...A["carbon dioxide"][0], ...A["carbon dioxide"][1], C.soft, 2.4));
+      s += part("oxygen", this.parts.oxygen, AR(...A.oxygen[0], ...A.oxygen[1], C.a1, 2.4));
+      s += part("water", this.parts.water, AR(...A.water[0], ...A.water[1], C.a1, 3));
+      m.push(["light", 150, 92, "L"], ["water", 230, 210, "L"], ["chloroplasts", 268, 116, "L"], ["carbon dioxide", 390, 76, "R"], ["glucose", 296, 120, "R"], ["oxygen", 380, 182, "R"]);
+      return { s, m };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a palisade cell and one chloroplast, absorbing light
+T.palisadeCell = (() => {
+  const G = { chloroplast: [320, 150], light: [[320, 20], [320, 92]] };
+  return {
+    w: 420, h: 280,
+    parts: { "cell wall": "Made of cellulose: strengthens the cell.", vacuole: "Filled with cell sap; keeps the cell firm.", chloroplast: "Where photosynthesis happens.", chlorophyll: "The green substance in chloroplasts that absorbs light energy." },
+    facts: { lightIntoChloroplast: () => G.light[1][1] < G.chloroplast[1] && G.light[1][1] > G.light[0][1] },
+    draw() {
+      let s = ""; const m = [];
+      s += part("cell wall", this.parts["cell wall"], R(40, 30, 110, 230, { fill: GREEN, op: 0.05, stroke: GREEN, w: 4 }, 24));
+      s += part("vacuole", this.parts.vacuole, R(66, 70, 58, 150, { fill: C.a1, op: 0.12, stroke: C.a1, w: 1.2 }, 20));
+      let c = ""; for (let i = 0; i < 9; i++) c += chl(52 + (i % 2) * 86, 50 + i * 22, 6);
+      s += part("chloroplast", this.parts.chloroplast, c + E(...G.chloroplast, 70, 44, { fill: GREEN, op: 0.15, stroke: GREEN, w: 2 }));
+      s += P("M138 72 L254 116 M138 94 L262 186", { stroke: C.soft, w: 1, dash: "4 3" });
+      let gr = ""; for (const dx of [-40, -14, 12, 38]) for (let k = 0; k < 4; k++) gr += R(G.chloroplast[0] + dx - 10, G.chloroplast[1] - 12 + k * 6, 20, 4.5, { fill: GREEN, op: 0.8, stroke: "none", w: 0 }, 2);
+      s += part("chlorophyll", this.parts.chlorophyll, gr);
+      for (const dx of [-30, 0, 30]) s += AR(G.light[0][0] + dx, G.light[0][1], G.light[1][0] + dx, G.light[1][1] + (dx ? 8 : 0), YELLOW, 2.4);
+      m.push(["cell wall", 40, 230, "L"], ["vacuole", 80, 150, "L"], ["chloroplast", 380, 170, "R"], ["chlorophyll", 338, 150, "R"]);
+      return { s, m, t: [[320, 222, "light energy is absorbed:", { size: 11, fill: C.soft }], [320, 238, "photosynthesis is endothermic", { size: 11, fill: C.soft, weight: 700 }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ what a plant does with its glucose
+T.glucoseUses = (() => {
+  const G = { uses: ["respiration", "starch", "fats and oils", "cellulose", "amino acids"], proteinNeeds: "nitrate ions" };
+  return {
+    w: 600, h: 360,
+    parts: { glucose: "Made in photosynthesis.", respiration: "Glucose is broken down to release energy.", starch: "Glucose is joined into starch: insoluble, so it can be stored.", "fats and oils": "Made from glucose and stored, especially in seeds.", cellulose: "Made from glucose; strengthens the cell wall.", "amino acids": "Made from glucose and nitrate ions; joined to make proteins.", "nitrate ions": "Absorbed from the soil by the roots; supply the nitrogen for amino acids." },
+    facts: { fiveUses: () => G.uses.length === 5, proteinNeedsNitrate: () => G.proteinNeeds === "nitrate ions" },
+    draw() {
+      let s = ""; const m = [], c = [300, 150];
+      s += part("glucose", this.parts.glucose, hexa(...c, 26, C.a2));
+      const spots = { respiration: [100, 64], starch: [500, 64], "fats and oils": [96, 236], cellulose: [504, 236], "amino acids": [300, 268] };
+      for (const [k, [x, y]] of Object.entries(spots)) s += AR(c[0] + (x - c[0]) * 0.18, c[1] + (y - c[1]) * 0.18, c[0] + (x - c[0]) * 0.7, c[1] + (y - c[1]) * 0.7, C.soft, 2);
+      s += part("respiration", this.parts.respiration, mitoR(100, 64, 34, 16));
+      s += part("starch", this.parts.starch, [0, 1, 2].map((i) => E(474 + i * 26, 64, 11 - i * 0, 14, { fill: WHITE, stroke: C.ink, w: 1.2 }) + E(474 + i * 26, 64, 6, 8, { stroke: C.soft, w: 1 })).join(""));
+      s += part("fats and oils", this.parts["fats and oils"], E(96, 236, 40, 26, { fill: SOIL, op: 0.15, stroke: SOIL, w: 1.6 }) + [[80, 230], [96, 244], [110, 228], [92, 220]].map(([x, y]) => E(x, y, 6, 6, { fill: YELLOW, op: 0.8, stroke: BROWN, w: 0.8 })).join(""));
+      let wall = R(474, 210, 60, 52, { stroke: GREEN, w: 1 }); for (let i = 0; i < 7; i++) wall += P(`M${474 + i * 10} 210 L${474 + i * 10 - 10} 262 M${474 + i * 10 - 10} 210 L${474 + i * 10} 262`, { stroke: GREEN, w: 1.4 });
+      s += part("cellulose", this.parts.cellulose, wall);
+      s += part("amino acids", this.parts["amino acids"], [0, 1, 2, 3, 4, 5].map((i) => E(258 + i * 17, 268 + (i % 2) * 6, 7, 7, { fill: [C.a1, C.a2, C.a3, C.a4, C.a5, GREEN][i], op: 0.55, stroke: C.ink, w: 1 })).join("") + P("M258 268 L275 274 L292 268 L309 274 L326 268 L343 274", { stroke: C.ink, w: 1 }));
+      s += part("nitrate ions", this.parts["nitrate ions"], R(380, 316, 100, 20, { fill: SOIL, op: 0.15, stroke: "none", w: 0 }, 4) + [396, 418, 440, 462].map((x) => E(x, 326, 4, 4, { fill: C.a4, op: 0.7, stroke: C.a4, w: 1 })).join("")) + AR(380, 320, 350, 284, C.a4, 1.6);
+      m.push(["glucose", 300, 194, "T"], ["respiration", 100, 100, "T"], ["starch", 500, 100, "T"], ["fats and oils", 96, 284, "T"], ["cellulose", 504, 284, "T"], ["amino acids", 300, 300, "T"], ["nitrate ions", 430, 350, "T"]);
+      return { s, m, t: [[100, 116, "releases energy", { size: 10.5, fill: C.soft }], [500, 116, "insoluble, for storage", { size: 10.5, fill: C.soft }], [504, 300, "strengthens cell walls", { size: 10.5, fill: C.soft }], [96, 300, "stored in seeds", { size: 10.5, fill: C.soft }], [300, 316, "joined to make proteins", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ pondweed under a lamp, at a measured distance
+T.pondweed = (() => {
+  const G = { lamp: 80, tube: 420 };
+  return {
+    w: 560, h: 272,
+    parts: { lamp: "The light source: moved to different distances to change the light intensity.", "metre ruler": "Measures the distance from the lamp to the pondweed.", "beaker of water": "Absorbs heat from the lamp, so the temperature stays the same.", pondweed: "Photosynthesises, giving off oxygen from its cut stem.", "oxygen bubbles": "Counted, or collected, to measure the rate of photosynthesis." },
+    facts: { rulerSpans: () => G.tube - G.lamp > 200 },
+    draw() {
+      let s = ""; const m = [];
+      s += part("lamp", this.parts.lamp, P(`M${G.lamp - 40} 100 L${G.lamp + 10} 80 L${G.lamp + 10} 160 L${G.lamp - 40} 140 Z`, { fill: C.soft, op: 0.3, stroke: C.ink, w: 1.6 }) + E(G.lamp + 14, 120, 10, 30, { fill: YELLOW, op: 0.8, stroke: YELLOW, w: 1 }) + P(`M${G.lamp - 20} 140 L${G.lamp - 20} 214`, { stroke: C.ink, w: 3 }));
+      for (const dy of [-24, 0, 24]) s += AR(G.lamp + 30, 120 + dy, G.lamp + 110, 120 + dy * 1.3, YELLOW, 1.6);
+      let r = R(G.lamp - 30, 214, G.tube - G.lamp + 60, 16, { fill: YELLOW, op: 0.25, stroke: C.ink, w: 1.2 }, 2); for (let i = 0; i <= 34; i++) r += P(`M${G.lamp - 20 + i * 11} 214 L${G.lamp - 20 + i * 11} ${i % 5 ? 220 : 226}`, { stroke: C.ink, w: 0.9 });
+      s += part("metre ruler", this.parts["metre ruler"], r);
+      s += AR(250, 242, G.lamp + 14, 242, C.a2, 1.4) + AR(250, 242, G.tube, 242, C.a2, 1.4);
+      s += part("beaker of water", this.parts["beaker of water"], P(`M${G.tube - 60} 70 L${G.tube - 60} 210 L${G.tube + 60} 210 L${G.tube + 60} 70`, { stroke: C.ink, w: 2 }) + R(G.tube - 58, 96, 116, 113, { fill: C.a1, op: 0.15, stroke: "none", w: 0 }));
+      s += P(`M${G.tube - 14} 40 L${G.tube - 14} 196 Q${G.tube - 14} 206 ${G.tube} 206 Q${G.tube + 14} 206 ${G.tube + 14} 196 L${G.tube + 14} 40`, { stroke: C.ink, w: 1.6 }) + R(G.tube - 13, 60, 26, 140, { fill: C.a1, op: 0.15, stroke: "none", w: 0 });
+      s += part("pondweed", this.parts.pondweed, P(`M${G.tube} 196 L${G.tube} 110 M${G.tube} 180 l-10 -12 M${G.tube} 160 l10 -12 M${G.tube} 140 l-10 -12 M${G.tube} 124 l9 -10`, { stroke: GREEN, w: 3 }));
+      s += part("oxygen bubbles", this.parts["oxygen bubbles"], bubbles([[G.tube, 98], [G.tube + 2, 84], [G.tube - 1, 72], [G.tube + 1, 62]]));
+      m.push(["lamp", G.lamp - 20, 110, "L"], ["metre ruler", G.lamp + 40, 222, "L"], ["pondweed", G.tube - 6, 160, "R"], ["oxygen bubbles", G.tube + 2, 84, "R"], ["beaker of water", G.tube + 58, 190, "R"]);
+      return { s, m, t: [[250, 260, "distance from the lamp", { size: 10.5, fill: C.a2 }], [G.tube, 26, "count the bubbles each minute", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the inverse square law: twice as far, a quarter of the light
+T.inverseSquare = (() => {
+  const G = { d1: 160, d2: 320, s1: 40 };
+  return {
+    w: 560, h: 260,
+    parts: { lamp: "Light spreads out in all directions from the lamp.", light: "The same light is spread over a larger area further away, so the light intensity is lower." },
+    facts: { quarter: () => G.d2 === 2 * G.d1 && ((G.s1 * G.d2) / G.d1) ** 2 === 4 * G.s1 ** 2 },
+    draw() {
+      let s = ""; const m = [], x0 = 40, y0 = 130, s2 = (G.s1 * G.d2) / G.d1;
+      s += part("lamp", this.parts.lamp, E(x0, y0, 12, 12, { fill: YELLOW, op: 0.9, stroke: BROWN, w: 1.2 }));
+      s += part("light", this.parts.light, P(`M${x0} ${y0} L${x0 + G.d2} ${y0 - s2 / 2} M${x0} ${y0} L${x0 + G.d2} ${y0 + s2 / 2}`, { stroke: YELLOW, w: 1.6, dash: "5 4" }) + P(`M${x0} ${y0} L${x0 + G.d2} ${y0 - s2 / 2} L${x0 + G.d2} ${y0 + s2 / 2} Z`, { fill: YELLOW, op: 0.12, stroke: "none", w: 0 }));
+      s += R(x0 + G.d1 - 3, y0 - G.s1 / 2, 6, G.s1, { fill: C.a2, op: 0.6, stroke: C.a2, w: 1.4 });
+      s += R(x0 + G.d2 - 3, y0 - s2 / 2, 6, s2, { fill: C.a1, op: 0.35, stroke: C.a1, w: 1.4 }) + P(`M${x0 + G.d2 - 6} ${y0} L${x0 + G.d2 + 6} ${y0}`, { stroke: C.a1, w: 1.4 });
+      // the two screens, seen face on
+      s += R(420, 30, G.s1 / 1.5, G.s1 / 1.5, { fill: C.a2, op: 0.5, stroke: C.a2, w: 1.4 });
+      const big = s2 / 1.5; s += R(420, 110, big, big, { fill: C.a1, op: 0.15, stroke: C.a1, w: 1.4 }) + P(`M${420 + big / 2} 110 L${420 + big / 2} ${110 + big} M420 ${110 + big / 2} L${420 + big} ${110 + big / 2}`, { stroke: C.a1, w: 1.2 });
+      m.push(["lamp", x0 + 4, y0 + 30, "T"], ["light", x0 + 90, y0 - 14, "T"]);
+      return { s, m, t: [[x0 + G.d1, y0 + G.s1 / 2 + 18, "distance d", { size: 11, fill: C.a2, weight: 700 }], [x0 + G.d2, y0 + s2 / 2 + 18, "distance 2d", { size: 11, fill: C.a1, weight: 700 }], [470, 22, "at d: 1 square", { size: 10.5, fill: C.a2 }], [470, 222, "at 2d: 4 squares", { size: 10.5, fill: C.a1 }], [470, 238, "¼ of the intensity", { size: 10.5, fill: C.a1, weight: 700 }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a commercial greenhouse
+T.greenhouse = (() => {
+  const G = { controlled: ["light", "temperature", "carbon dioxide"] };
+  return {
+    w: 460, h: 290,
+    parts: { glass: "Lets light in and traps heat.", lamps: "Give extra light, so photosynthesis can continue on dull days and at night.", heater: "Keeps the greenhouse warm; a paraffin heater also releases carbon dioxide.", "carbon dioxide": "Extra carbon dioxide raises the rate when it is the limiting factor.", plants: "Grow faster when no factor is limiting." },
+    facts: { threeFactors: () => G.controlled.length === 3 },
+    draw() {
+      let s = R(0, 250, 460, 40, { fill: SOIL, op: 0.15, stroke: "none", w: 0 }); const m = [];
+      let g = P("M40 250 L40 110 L230 30 L420 110 L420 250", { fill: C.a1, op: 0.05, stroke: C.ink, w: 2.4 }); for (const x of [100, 160, 230, 300, 360]) g += P(`M${x} 250 L${x} ${x <= 230 ? 110 - ((x - 40) / 190) * 80 : 110 - ((420 - x) / 190) * 80}`, { stroke: C.soft, w: 1 });
+      s += part("glass", this.parts.glass, g + P("M40 110 L420 110", { stroke: C.soft, w: 1 }));
+      let pl = ""; for (let i = 0; i < 8; i++) { const x = 70 + i * 44; pl += P(`M${x} 250 L${x} 214`, { stroke: GREEN, w: 2.4 }) + E(x - 9, 220, 9, 5, { fill: GREEN, op: 0.5, stroke: GREEN, w: 1 }) + E(x + 9, 212, 9, 5, { fill: GREEN, op: 0.5, stroke: GREEN, w: 1 }); }
+      s += part("plants", this.parts.plants, pl);
+      let lm = ""; for (const x of [140, 320]) lm += P(`M${x} 84 L${x} 122`, { stroke: C.ink, w: 1.2 }) + P(`M${x - 18} 122 L${x + 18} 122 L${x + 10} 132 L${x - 10} 132 Z`, { fill: C.soft, op: 0.4, stroke: C.ink, w: 1.2 }) + P(`M${x - 8} 136 L${x - 18} 164 M${x} 136 L${x} 168 M${x + 8} 136 L${x + 18} 164`, { stroke: YELLOW, w: 2 });
+      s += part("lamps", this.parts.lamps, lm);
+      s += part("heater", this.parts.heater, R(380, 214, 30, 36, { fill: RED, op: 0.2, stroke: C.ink, w: 1.4 }, 3) + P("M388 208 q-4 -6 0 -12 q4 -6 0 -12 M400 208 q-4 -6 0 -12 q4 -6 0 -12", { stroke: RED, w: 1.4 }));
+      s += part("carbon dioxide", this.parts["carbon dioxide"], [[372, 176], [360, 164], [376, 156], [352, 150]].map(([x, y]) => E(x, y, 4, 4, { fill: C.soft, op: 0.5, stroke: C.soft, w: 1 })).join(""));
+      m.push(["glass", 300, 70, "R"], ["lamps", 320, 128, "R"], ["carbon dioxide", 360, 164, "R"], ["heater", 410, 230, "R"], ["plants", 70, 230, "L"]);
+      return { s, m, t: [[230, 276, "more light, warmth and carbon dioxide: faster growth, but each costs money", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ aerobic respiration in a cell
+T.respCell = (() => {
+  const C0 = [230, 140], A = { glucose: [[40, 110], [160, 126]], oxygen: [[40, 170], [160, 156]], "carbon dioxide": [[300, 146], [400, 146]], water: [[292, 176], [400, 204]] };
+  return {
+    w: 420, h: 280,
+    parts: { mitochondria: "Where aerobic respiration happens.", glucose: "Brought to the cell by the blood.", oxygen: "Brought to the cell by the blood; needed for aerobic respiration.", "carbon dioxide": "A waste product: carried away by the blood to the lungs.", water: "A product of aerobic respiration.", nucleus: "Controls the cell." },
+    facts: { inputsIn: () => into(A.glucose[1], A.glucose[0], C0) && into(A.oxygen[1], A.oxygen[0], C0), productsOut: () => !into(A["carbon dioxide"][1], A["carbon dioxide"][0], C0) && !into(A.water[1], A.water[0], C0) },
+    draw() {
+      let s = E(...C0, 80, 70, { fill: FLESH, op: 0.12, stroke: FLESH, w: 2 }); const m = [];
+      s += part("nucleus", this.parts.nucleus, E(200, 120, 20, 18, { fill: C.a5, op: 0.35, stroke: C.a5, w: 1.4 }));
+      s += part("mitochondria", this.parts.mitochondria, mitoR(258, 110, 22, 10, 20) + mitoR(250, 174, 22, 10, -10) + mitoR(196, 176, 20, 9, 10) + mitoR(282, 148, 18, 9, 80));
+      s += part("glucose", this.parts.glucose, AR(...A.glucose[0], ...A.glucose[1], C.a2, 2.4) + hexa(40, 110, 8, C.a2));
+      s += part("oxygen", this.parts.oxygen, AR(...A.oxygen[0], ...A.oxygen[1], C.a1, 2.4));
+      s += part("carbon dioxide", this.parts["carbon dioxide"], AR(...A["carbon dioxide"][0], ...A["carbon dioxide"][1], C.soft, 2.4));
+      s += part("water", this.parts.water, AR(...A.water[0], ...A.water[1], C.a1, 2.4));
+      m.push(["glucose", 40, 110, "L"], ["oxygen", 40, 170, "L"], ["nucleus", 200, 120, "L"], ["mitochondria", 258, 110, "R"], ["carbon dioxide", 400, 146, "R"], ["water", 400, 204, "R"]);
+      return { s, m, t: [[230, 240, "energy is released: respiration is exothermic", { size: 11, fill: C.soft, weight: 700 }], [230, 258, "it happens all the time in every living cell", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ anaerobic respiration: in muscle, and in yeast
+T.anaerobicTwo = (() => {
+  const G = { muscle: ["lactic acid"], yeast: ["ethanol", "carbon dioxide"] };
+  return {
+    w: 560, h: 280,
+    parts: { "muscle cells": "Respire anaerobically when they can't get enough oxygen.", "lactic acid": "The only product of anaerobic respiration in muscles; it builds up.", "yeast cells": "Single-celled fungi that respire anaerobically in fermentation.", ethanol: "Alcohol: made by yeast in fermentation.", "carbon dioxide": "Made by yeast in fermentation: the bubbles that make bread rise." },
+    facts: { muscleOneProduct: () => G.muscle.length === 1, yeastTwoProducts: () => G.yeast.length === 2 && G.yeast.includes("carbon dioxide") },
+    draw() {
+      let s = R(10, 10, 260, 230, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(290, 10, 260, 230, { fill: C.panel, stroke: C.soft, w: 1 }, 8); const m = [], r = rng(3);
+      let mu = ""; for (let i = 0; i < 3; i++) { const y = 70 + i * 40; mu += R(30, y, 220, 30, { fill: FLESH, op: 0.2, stroke: FLESH, w: 1.4 }, 14); for (let k = 0; k < 14; k++) mu += P(`M${44 + k * 14} ${y + 4} L${44 + k * 14} ${y + 26}`, { stroke: FLESH, w: 0.8, so: 0.6 }); }
+      s += part("muscle cells", this.parts["muscle cells"], mu);
+      let la = ""; for (let i = 0; i < 22; i++) la += E(40 + r() * 200, 74 + Math.floor(r() * 3) * 40 + r() * 22, 2.4, 2.4, { fill: C.a5, op: 0.8, stroke: "none", w: 0 });
+      s += part("lactic acid", this.parts["lactic acid"], la);
+      s += P("M380 60 L380 110 L330 210 Q326 222 340 222 L500 222 Q514 222 510 210 L460 110 L460 60", { stroke: C.ink, w: 2 }) + P("M372 150 L468 150 L506 214 Q508 220 500 220 L340 220 Q332 220 334 214 Z", { fill: YELLOW, op: 0.2, stroke: "none", w: 0 });
+      s += part("ethanol", this.parts.ethanol, P("M356 172 L484 172", { stroke: YELLOW, w: 2, so: 0.7 }));
+      let ye = ""; for (const [x, y] of [[380, 196], [410, 204], [440, 192], [466, 204], [396, 182], [452, 180]]) ye += E(x, y, 8, 6, { fill: WHITE, stroke: BROWN, w: 1.2 }) + E(x + 8, y - 4, 3.5, 3, { fill: WHITE, stroke: BROWN, w: 1 });
+      s += part("yeast cells", this.parts["yeast cells"], ye);
+      s += part("carbon dioxide", this.parts["carbon dioxide"], bubbles([[420, 162], [432, 140], [416, 124], [428, 100], [420, 80]], C.soft));
+      m.push(["muscle cells", 30, 85, "L"], ["lactic acid", 150, 160, "L"], ["yeast cells", 466, 204, "R"], ["ethanol", 484, 172, "R"], ["carbon dioxide", 428, 100, "R"]);
+      return { s, m, t: [[140, 30, "muscle cells", { size: 12, weight: 700 }], [140, 48, "glucose → lactic acid", { size: 11.5, fill: C.a5, weight: 700 }], [420, 30, "yeast and plant cells", { size: 12, weight: 700 }], [420, 48, "glucose → ethanol + carbon dioxide", { size: 11.5, fill: BROWN, weight: 700 }], [140, 220, "no oxygen needed; little energy released", { size: 10.5, fill: C.soft }], [420, 262, "fermentation", { size: 11, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ what organisms use the energy from respiration for
+T.energyUses = (() => {
+  const G = { uses: ["building larger molecules", "movement", "keeping warm"] };
+  return {
+    w: 600, h: 210,
+    parts: { "building larger molecules": "Small molecules are joined into large ones, such as proteins: this needs energy.", movement: "Muscles use energy to contract.", "keeping warm": "Mammals and birds use energy to keep their body temperature steady." },
+    facts: { threeUses: () => G.uses.length === 3 },
+    draw() {
+      let s = ""; const m = [];
+      [10, 210, 410].forEach((x) => { s += R(x, 10, 180, 160, { fill: C.panel, stroke: C.soft, w: 1 }, 8); });
+      let b = ""; const cols = [C.a1, C.a2, C.a3, C.a4]; for (let i = 0; i < 4; i++) b += E(40 + i * 14, 60, 6, 6, { fill: cols[i], op: 0.6, stroke: C.ink, w: 1 }); b += AR(98, 60, 120, 60, C.soft, 1.6); for (let i = 0; i < 4; i++) b += E(130 + i * 12, 60 + (i % 2) * 6, 6, 6, { fill: cols[i], op: 0.6, stroke: C.ink, w: 1 }); b += P("M130 60 L142 66 L154 60 L166 66", { stroke: C.ink, w: 1.2 });
+      s += part("building larger molecules", this.parts["building larger molecules"], b);
+      s += part("movement", this.parts.movement, E(300, 44, 9, 9, { fill: FLESH, op: 0.2, stroke: C.ink, w: 1.6 }) + P("M300 53 L296 96 M298 64 L276 82 M298 64 L322 74 M296 96 L276 126 M296 96 L318 118 L330 132", { stroke: C.ink, w: 2.4 }) + P("M262 70 L250 70 M262 90 L246 90 M262 110 L252 110", { stroke: C.soft, w: 1.4 }));
+      s += part("keeping warm", this.parts["keeping warm"], R(486, 40, 12, 86, { fill: WHITE, stroke: C.ink, w: 1.4 }, 6) + E(492, 132, 12, 12, { fill: RED, op: 0.8, stroke: C.ink, w: 1.4 }) + R(489, 70, 6, 60, { fill: RED, op: 0.8, stroke: "none", w: 0 }) + P("M450 120 q-6 -10 0 -20 q6 -10 0 -20 M530 120 q-6 -10 0 -20 q6 -10 0 -20", { stroke: RED, w: 1.6 }));
+      m.push(["building larger molecules", 100, 150, "T"], ["movement", 300, 150, "T"], ["keeping warm", 500, 150, "T"]);
+      return { s, m, t: [[300, 196, "energy transferred by respiration is used for every living process", { size: 11, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ lactic acid carried from muscles to the liver
+T.lacticLiver = (() => {
+  const G = { muscle: [190, 222], liver: [198, 154] };
+  return {
+    parts: { muscles: "Working leg muscles: when short of oxygen they respire anaerobically and lactic acid builds up.", "lactic acid": "Builds up in the muscles and is carried away in the blood.", blood: "Carries the lactic acid from the muscles to the liver.", liver: "Converts the lactic acid back into glucose, using oxygen: the oxygen debt.", lungs: "Breathing stays fast and deep after exercise, to take in the extra oxygen.", heart: "Beats faster to pump more blood to the muscles." },
+    facts: { liverAboveMuscles: () => G.liver[1] < G.muscle[1] },
+    draw() {
+      const o = organs(["lungs", "heart", "liver"]); let s = bodyOutline(210) + o.lungs; const m = [];
+      s += part("heart", this.parts.heart, o.heart) + part("liver", this.parts.liver, o.liver) + part("lungs", this.parts.lungs, "");
+      s += part("muscles", this.parts.muscles, E(190, 226, 13, 30, { fill: RED, op: 0.3, stroke: RED, w: 1.4 }) + E(230, 226, 13, 30, { fill: RED, op: 0.3, stroke: RED, w: 1.4 }));
+      s += part("lactic acid", this.parts["lactic acid"], [[186, 214], [194, 226], [184, 238], [228, 216], [234, 230], [226, 240]].map(([x, y]) => E(x, y, 2.6, 2.6, { fill: C.a5, op: 0.9, stroke: "none", w: 0 })).join(""));
+      s += part("blood", this.parts.blood, P("M176 228 Q160 200 170 170 Q176 160 184 158", { stroke: RED, w: 2.4, dash: "6 4" }) + AR(172, 176, 184, 158, RED, 1.8));
+      m.push(["lungs", 190, 100, "L"], ["liver", 186, 156, "L"], ["blood", 166, 196, "L"], ["heart", 216, 122, "R"], ["muscles", 236, 210, "R"], ["lactic acid", 228, 240, "R"]);
+      return { s, m };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ building and breaking down the large molecules
+T.biomolecules = (() => {
+  const G = { fattyAcids: 3 };
+  return {
+    w: 600, h: 300,
+    parts: { glucose: "A simple sugar: the building block of carbohydrates.", "starch, glycogen and cellulose": "Large carbohydrates made by joining many glucose molecules.", glycerol: "One glycerol molecule forms the backbone of a lipid.", "fatty acids": "Three fatty acids join to one glycerol to make a lipid.", lipid: "A fat or oil: one glycerol and three fatty acids.", "amino acids": "The building blocks of proteins.", protein: "A long chain of amino acids, folded into a shape." },
+    facts: { threeFattyAcids: () => G.fattyAcids === 3 },
+    draw() {
+      let s = ""; const m = [];
+      for (const y of [56, 150, 244]) s += AR(250, y - 8, 350, y - 8, C.a4, 1.8) + AR(350, y + 8, 250, y + 8, C.soft, 1.8);
+      s += part("glucose", this.parts.glucose, [0, 1, 2].map((i) => hexa(80 + i * 40, 56, 12, C.a2)).join(""));
+      s += part("starch, glycogen and cellulose", this.parts["starch, glycogen and cellulose"], Array.from({ length: 8 }, (_, i) => hexa(400 + i * 22, 56 + (i % 2) * 8, 11, C.a2)).join(""));
+      s += part("glycerol", this.parts.glycerol, R(56, 122, 14, 56, { fill: C.a3, op: 0.5, stroke: C.a3, w: 1.4 }, 3));
+      const tail = (x, y) => P(`M${x} ${y} l12 -6 l12 6 l12 -6 l12 6 l12 -6 l12 6`, { stroke: YELLOW, w: 3 });
+      s += part("fatty acids", this.parts["fatty acids"], Array.from({ length: G.fattyAcids }, (_, i) => tail(110, 128 + i * 22)).join(""));
+      s += part("lipid", this.parts.lipid, R(410, 122, 14, 56, { fill: C.a3, op: 0.5, stroke: C.a3, w: 1.4 }, 3) + [0, 1, 2].map((i) => tail(424, 128 + i * 22)).join(""));
+      const cols = [C.a1, C.a2, C.a3, C.a4, C.a5, GREEN];
+      s += part("amino acids", this.parts["amino acids"], [0, 1, 2, 3].map((i) => E(70 + i * 32, 244, 9, 9, { fill: cols[i], op: 0.55, stroke: C.ink, w: 1 })).join(""));
+      let pr = P("M392 232 Q420 214 446 232 T500 232 T548 250 Q540 272 500 268 T420 262", { stroke: C.ink, w: 1 }); [[392, 232], [410, 222], [428, 222], [446, 232], [464, 242], [482, 240], [500, 232], [518, 230], [536, 240], [548, 250], [538, 266], [518, 270], [500, 268], [480, 264], [460, 262], [440, 264], [420, 262]].forEach(([x, y], i) => { pr += E(x, y, 6.5, 6.5, { fill: cols[i % 6], op: 0.55, stroke: C.ink, w: 0.9 }); });
+      s += part("protein", this.parts.protein, pr);
+      m.push(["glucose", 120, 84, "T"], ["starch, glycogen and cellulose", 478, 92, "T"], ["glycerol", 63, 192, "T"], ["fatty acids", 146, 108, "T"], ["lipid", 470, 196, "T"], ["amino acids", 118, 272, "T"], ["protein", 470, 290, "T"]);
+      return { s, m, t: [[300, 26, "synthesis (needs energy) →", { size: 10.5, fill: C.a4, weight: 700 }], [300, 290, "← breakdown (digestion)", { size: 10.5, fill: C.soft, weight: 700 }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ excess protein becomes urea, excreted by the kidneys
+T.ureaPath = (() => {
+  const G = { liver: [198, 154], kidneys: [[196, 182], [226, 182]], bladder: [212, 214] };
+  return {
+    parts: { liver: "Breaks down excess amino acids from proteins, making urea.", urea: "A waste product made from excess protein; carried in the blood.", kidneys: "Filter urea out of the blood into the urine.", bladder: "Stores urine until it is released." },
+    facts: { liverFirst: () => G.liver[1] < G.kidneys[0][1] && G.kidneys[0][1] < G.bladder[1] },
+    draw() {
+      const o = organs(["liver"]); let s = bodyOutline(210); const m = [];
+      s += part("liver", this.parts.liver, o.liver);
+      s += part("kidneys", this.parts.kidneys, G.kidneys.map(([x, y]) => E(x, y, 7, 11, { fill: BROWN, op: 0.5, stroke: BROWN, w: 1.2 }) + E(x + (x < 210 ? 5 : -5), y, 2.5, 4, { fill: WHITE, stroke: BROWN, w: 0.8 })).join("") + P("M194 194 Q200 206 208 210 M228 194 Q222 206 216 210", { stroke: C.soft, w: 1.4 }));
+      s += part("bladder", this.parts.bladder, E(...G.bladder, 10, 8, { fill: YELLOW, op: 0.4, stroke: BROWN, w: 1.2 }));
+      s += part("urea", this.parts.urea, [[204, 164], [208, 170], [214, 176]].map(([x, y]) => E(x, y, 2.4, 2.4, { fill: C.a4, op: 0.9, stroke: "none", w: 0 })).join("") + AR(206, 162, 220, 178, C.a4, 1.4));
+      const k = 1.9, z = ([n, x, y, sd]) => [n, 210 + (x - 210) * k, 160 + (y - 160) * k, sd];
+      m.push(...[["liver", 186, 156, "L"], ["kidneys", 196, 182, "L"], ["bladder", 212, 216, "L"], ["urea", 210, 172, "R"]].map(z));
+      return { s: `<defs><clipPath id="urea-clip"><rect x="0" y="0" width="420" height="300"/></clipPath></defs><g clip-path="url(#urea-clip)"><g transform="translate(210 160) scale(${k}) translate(-210 -160)">${s}</g></g>`, m, t: [[300, 290, "the torso, enlarged", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
+// ================================================================== required practicals as pictures (RP1–RP3)
+const pnlR = (x, y, w, h) => R(x, y, w, h, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + E(x + 15, y + 15, 10, 10, { fill: WHITE, stroke: C.ink, w: 1.3 });
+const stepNo = (x, y, n) => [x + 15, y + 15.5, String(n), { size: 11, weight: 700 }];
+const capR = (cx, y, a, b) => [[cx, y, a, { size: 11, weight: 700 }]].concat(b ? [[cx, y + 15, b, { size: 10, fill: C.soft }]] : []);
+const clockI = (x, y, r = 14) => E(x, y, r, r, { fill: WHITE, stroke: C.ink, w: 1.6 }) + P(`M${x} ${y} L${x} ${y - r * 0.7} M${x} ${y} L${x + r * 0.5} ${y + 2}`, { stroke: C.ink, w: 1.6 });
+const thermoI = (x, y, h = 40) => R(x - 4, y, 8, h, { fill: WHITE, stroke: C.ink, w: 1.3 }, 4) + R(x - 1.5, y + h * 0.35, 3, h * 0.65 + 2, { fill: RED, op: 0.8, stroke: "none", w: 0 }) + E(x, y + h + 4, 7, 7, { fill: RED, op: 0.85, stroke: C.ink, w: 1.2 });
+const balanceI = (x, y) => E(x, y, 30, 4, { fill: C.panel, stroke: C.ink, w: 1.4 }) + R(x - 3, y + 4, 6, 6, { fill: C.panel, stroke: C.ink, w: 1.2 }) + R(x - 40, y + 10, 80, 32, { fill: C.panel, stroke: C.ink, w: 1.8 }, 6) + R(x - 24, y + 17, 48, 16, { fill: WHITE, stroke: C.ink, w: 1.1 }, 2);
+const lawnR = (x, y, r) => E(x, y, r, r, { fill: "#d6c49a", op: 0.55, stroke: C.ink, w: 1.8 });
+const discR = (x, y, r = 5) => E(x, y, r, r, { fill: WHITE, stroke: C.ink, w: 1.2 });
+const forcepsR = (x1, y1, x2, y2) => P(`M${x1 - 4} ${y1} L${x2} ${y2} M${x1 + 4} ${y1} L${x2} ${y2}`, { stroke: C.ink, w: 2 });
+const eyeR = (x, y, dx = 0, dy = 0) => P(`M${x - 11} ${y} Q${x} ${y - 9} ${x + 11} ${y} Q${x} ${y + 9} ${x - 11} ${y} Z`, { fill: WHITE, stroke: C.ink, w: 1.4 }) + E(x + dx, y + dy, 3.6, 3.6, { fill: C.ink, stroke: "none", w: 0 });
+const rulerR = (x, y, len, h = 10) => R(x, y, len, h, { fill: "#fde68a", op: 0.85, stroke: C.ink, w: 1.2 }, 1) + P(Array.from({ length: Math.floor(len / 6) }, (_, i) => `M${x + 3 + i * 6} ${y} L${x + 3 + i * 6} ${y + (i % 5 ? 3 : 6)}`).join(" "), { stroke: C.ink, w: 0.8 });
+const potatoCyl = (x, y, len, d = 10) => R(x, y, len, d, { fill: "#fde68a", op: 0.95, stroke: "#a16207", w: 1.2 }, 3);
+
+// ------------------------------------------------------------------ RP2: the antiseptic disc method, step by step
+T.discMethod = (() => {
+  const G = { tapes: 4, incubate: 25, steps: 6 };
+  const X = [8, 206, 404], Y = [8, 186], NX = [6, 204], NY = [6, 182, 358], PW = 190, PH = 170;
+  return {
+    w: 400, h: 534,
+    parts: { disinfectant: "Kills microorganisms on the bench before you start.", "paper disc": "Soaked in one antiseptic; excess shaken off.", lid: "Lifted only a little, so microorganisms from the air don't fall in.", "sterile forceps": "Place each disc without touching it.", tape: "A few short strips: the lid is held on but not sealed.", "clear zone": "Where the antiseptic stopped the bacteria growing." },
+    facts: { schoolTemp: () => G.incubate === 25, tapedNotSealed: () => G.tapes > 0 && G.tapes < 8, sixSteps: () => G.steps === 6 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      for (let i = 0; i < 6; i++) { const x = NX[i % 2], y = NY[Math.floor(i / 2)]; s += pnlR(x, y, PW, PH); t.push(stepNo(x, y, i + 1)); }
+      const out = [];
+      { let s = ""; const m = [], t = [];
+      // 1 wash and wipe
+      s += R(20, 112, 164, 8, { fill: SOIL, op: 0.35, stroke: C.ink, w: 1.2 });
+      s += part("disinfectant", this.parts.disinfectant, R(50, 70, 30, 42, { fill: BLUE, op: 0.25, stroke: C.ink, w: 1.5 }, 4) + R(58, 58, 14, 12, { fill: C.panel, stroke: C.ink, w: 1.3 }) + P("M58 60 L44 60 L44 66", { stroke: C.ink, w: 1.6 }) + [[36, 58], [32, 64], [36, 70]].map(([a, b]) => E(a, b, 1.6, 1.6, { fill: BLUE, op: 0.8, stroke: "none", w: 0 })).join(""));
+      s += P("M110 112 Q118 100 132 104 Q146 96 160 104 Q170 106 172 112 Z", { fill: C.a4, op: 0.35, stroke: C.a4, w: 1.4 });
+      m.push(["disinfectant", 128, 70, "T"]);
+      t.push(...capR(102, 146, "wash hands, wipe the bench", "with disinfectant"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 2 mark the base
+      s += lawnR(290, 74, 44) + P("M246 74 L334 74 M290 30 L290 118", { stroke: C.ink, w: 1.4 });
+      t.push(...[["A", 272, 56], ["B", 308, 56], ["C", 272, 92], ["W", 308, 92]].map(([l, a, b]) => [a, b, l, { size: 11, weight: 700 }]));
+      s += `<g transform="rotate(35 360 60)">${R(352, 30, 12, 52, { fill: C.a5, op: 0.5, stroke: C.ink, w: 1.3 }, 2)}${P("M352 82 L358 92 L364 82", { fill: C.ink, stroke: C.ink, w: 1 })}</g>`;
+      t.push(...capR(300, 146, "mark the base, not the lid", "a section for each; W is sterile water"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 3 soak the discs
+      s += P("M430 96 Q498 128 566 96", { fill: C.a2, op: 0.18, stroke: C.ink, w: 1.6 }) + P("M432 97 L564 97", { stroke: C.a2, w: 1.2, so: 0.6 });
+      s += E(470, 104, 7, 2.5, { fill: WHITE, stroke: C.ink, w: 1 }) + E(518, 106, 7, 2.5, { fill: WHITE, stroke: C.ink, w: 1 });
+      s += part("paper disc", this.parts["paper disc"], discR(500, 70, 6)) + forcepsR(548, 30, 504, 66) + E(500, 82, 1.6, 2.2, { fill: C.a2, op: 0.9, stroke: "none", w: 0 });
+      m.push(["paper disc", 462, 56, "T"]);
+      t.push(...capR(498, 146, "soak each disc in an antiseptic", "same time; shake off the excess"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 4 place with forceps, lid lifted a little
+      s += R(30, 286, 140, 16, { fill: C.panel, stroke: C.ink, w: 1.6 }, 2) + R(32, 288, 136, 8, { fill: "#fde68a", op: 0.7, stroke: "none", w: 0 });
+      s += part("lid", this.parts.lid, `<g transform="rotate(-9 30 280)">${R(26, 274, 148, 6, { fill: WHITE, op: 0.7, stroke: C.ink, w: 1.6 }, 2)}</g>`);
+      s += part("sterile forceps", this.parts["sterile forceps"], forcepsR(150, 214, 104, 284)) + discR(104, 286, 5);
+      m.push(["lid", 52, 262, "T"], ["sterile forceps", 82, 222, "T"]);
+      t.push(...capR(102, 324, "lift the lid only a little", "place each disc with forceps"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 5 tape, turn over, incubate
+      s += R(224, 206, 152, 98, { fill: WHITE, stroke: C.ink, w: 2 }, 6) + R(232, 214, 136, 82, { fill: C.panel, stroke: C.soft, w: 1 }, 4) + P("M236 272 L364 272", { stroke: C.ink, w: 1.4 });
+      s += R(260, 262, 80, 6, { fill: C.panel, stroke: C.ink, w: 1.4 }) + R(264, 250, 72, 12, { fill: C.panel, stroke: C.ink, w: 1.4 }) + R(266, 252, 68, 5, { fill: "#fde68a", op: 0.8, stroke: "none", w: 0 });
+      s += part("tape", this.parts.tape, [258, 334].map((x) => R(x, 250, 8, 18, { fill: C.a3, op: 0.6, stroke: C.a3, w: 1 })).join(""));
+      s += R(330, 220, 32, 16, { fill: WHITE, stroke: C.ink, w: 1.1 }, 2);
+      t.push([346, 228.5, `${G.incubate} °C`, { size: 9.5, weight: 700 }], [276, 236, "upside down", { size: 10, fill: C.soft }]);
+      m.push(["tape", 300, 286, "T"]);
+      t.push(...capR(300, 324, "tape at a few points, turn over", `incubate at ${G.incubate} °C for about 2 days`));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 6 measure the clear zones
+      s += lawnR(490, 262, 52);
+      let z = ""; for (const [x, y, r] of [[470, 242, 10], [512, 244, 16], [472, 284, 20], [512, 286, 0]]) { if (r) z += E(x, y, r, r, { fill: "#fefce8", stroke: C.soft, w: 1, dash: "3 2" }); }
+      s += part("clear zone", this.parts["clear zone"], z);
+      for (const [x, y] of [[470, 242], [512, 244], [472, 284], [512, 286]]) s += discR(x, y, 4);
+      s += rulerR(446, 300, 56, 9);
+      m.push(["clear zone", 552, 206, "T"]);
+      t.push(...capR(498, 324, "measure each clear zone", "through the base: don't open it"));
+      out.push([s, m, t]); }
+      out.forEach(([ps, pm, pt], i) => {
+        const dx = NX[i % 2] - X[i % 3], dy = NY[Math.floor(i / 2)] - Y[Math.floor(i / 3)];
+        s += `<g transform="translate(${dx} ${dy})">${ps}</g>`;
+        pm.forEach((q) => m.push([q[0], q[1] + dx, q[2] + dy, q[3]]));
+        pt.forEach((q) => t.push([q[0] + dx, q[1] + dy, q[2], q[3]]));
+      });
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP2: the variables, shown on the finished plate
+T.discVariables = (() => {
+  const G = { discs: [{ n: "A", r: 12 }, { n: "B", r: 24 }, { n: "C", r: 17 }, { n: "W", r: 0 }] };
+  return {
+    w: 560, h: 290,
+    parts: { antiseptic: "Each disc is soaked in a different antiseptic: the independent variable.", "clear zone": "Its diameter, then area, is measured: the dependent variable.", "control disc": "Soaked in sterile water: no clear zone forms round it." },
+    facts: { controlHasNoZone: () => G.discs.find((d) => d.n === "W").r === 0 && G.discs.filter((d) => d.n !== "W").every((d) => d.r > 0) },
+    draw() {
+      let s = ""; const m = [], t = [], cx = 140, cy = 140, pos = [[100, 100], [182, 100], [100, 182], [182, 182]];
+      s += lawnR(cx, cy, 118) + P(`M${cx - 118} ${cy} L${cx + 118} ${cy} M${cx} ${cy - 118} L${cx} ${cy + 118}`, { stroke: C.ink, w: 1.2, so: 0.6 });
+      let z = ""; G.discs.forEach((d, i) => { const [x, y] = pos[i]; if (d.r) z += E(x, y, d.r * 1.4, d.r * 1.4, { fill: "#fefce8", stroke: C.soft, w: 1, dash: "3 2" }); });
+      s += part("clear zone", this.parts["clear zone"], z);
+      s += part("antiseptic", this.parts.antiseptic, pos.slice(0, 3).map(([x, y]) => discR(x, y, 7)).join(""));
+      s += part("control disc", this.parts["control disc"], discR(...pos[3], 7));
+      G.discs.forEach((d, i) => t.push([pos[i][0], pos[i][1] + 0.5, d.n, { size: 8.5, weight: 700 }]));
+      s += rulerR(182 - 34, 100 + 36, 68, 9);
+      m.push(["antiseptic", 94, 96, "L"], ["clear zone", 100, 114, "L"], ["control disc", 176, 186, "L"]);
+      // the three kinds of variable, each with a small picture
+      const x0 = 300;
+      s += R(x0, 18, 250, 74, { fill: C.panel, stroke: C.a1, w: 1.4 }, 8) + R(x0, 104, 250, 74, { fill: C.panel, stroke: C.a2, w: 1.4 }, 8) + R(x0, 190, 250, 92, { fill: C.panel, stroke: C.a5, w: 1.4 }, 8);
+      s += [[322, 44, C.a1], [340, 60, C.a2], [358, 44, C.a5]].map(([x, y, c]) => E(x, y, 8, 8, { fill: c, op: 0.35, stroke: C.ink, w: 1.2 })).join("");
+      s += E(340, 140, 20, 20, { fill: "#fefce8", stroke: C.soft, w: 1, dash: "3 2" }) + discR(340, 140, 5) + rulerR(318, 150, 44, 8);
+      s += clockI(326, 228, 12) + thermoI(352, 212, 30) + discR(328, 262, 7) + discR(352, 266, 7);
+      const tx = 378, a = { size: 11.5, weight: 700, anchor: "start" }, b = { size: 10.5, anchor: "start" };
+      t.push([tx, 40, "independent variable", { ...a, fill: C.a1 }], [tx, 58, "which antiseptic: A, B or C", b]);
+      t.push([tx, 126, "dependent variable", { ...a, fill: C.a2 }], [tx, 144, "size of the clear zone", b], [tx, 160, "(diameter, then area)", { ...b, fill: C.soft }]);
+      t.push([tx, 210, "control variables", { ...a, fill: C.a5 }], [tx, 228, "same bacteria, disc size", b], [tx, 244, "same soaking time", b], [tx, 260, "same temperature, time", b]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP1: a good and a poor biological drawing
+T.drawingRules = (() => {
+  // label lines on each drawing: [x1,y1,x2,y2]
+  const good = [[96, 92, 200, 92], [120, 130, 200, 130], [104, 170, 200, 170]], poor = [[386, 100, 480, 160], [400, 160, 480, 96], [420, 132, 478, 128]];
+  const cross = (a, b) => { const d = (p, q, r) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]); const [p1, p2, p3, p4] = [[a[0], a[1]], [a[2], a[3]], [b[0], b[1]], [b[2], b[3]]]; return d(p1, p2, p3) * d(p1, p2, p4) < 0 && d(p3, p4, p1) * d(p3, p4, p2) < 0; };
+  const anyCross = (L) => L.some((a, i) => L.some((b, j) => j > i && cross(a, b)));
+  const G = { goodTitle: true, goodMag: true, poorTitle: false };
+  return {
+    w: 600, h: 290,
+    parts: { title: "Says what the specimen is.", pencil: "Clear, single, unbroken lines.", magnification: "The magnification used, or a scale bar.", shading: "Don't shade: it hides the outlines." },
+    facts: { goodLinesDontCross: () => !anyCross(good) && anyCross(poor), goodHasTitleAndMag: () => G.goodTitle && G.goodMag && !G.poorTitle },
+    draw() {
+      let s = ""; const m = [], t = [], pencil = "#475569";
+      s += R(10, 10, 280, 270, { fill: WHITE, stroke: C.soft, w: 1 }, 6) + R(310, 10, 280, 270, { fill: WHITE, stroke: C.soft, w: 1 }, 6);
+      const cells = (ox, oy) => [[0, 0], [62, 0], [0, 40], [62, 40], [0, 80], [62, 80]].map(([a, b]) => [ox + a, oy + b]);
+      // good
+      let g = ""; for (const [x, y] of cells(36, 72)) g += R(x, y, 62, 40, { fill: "none", stroke: pencil, w: 1.4 }, 3);
+      g += [[60, 92], [118, 90], [64, 130], [124, 172]].map(([x, y]) => E(x, y, 6, 5, { fill: "none", stroke: pencil, w: 1.4 })).join("");
+      s += part("pencil", this.parts.pencil, g);
+      s += good.map(([a, b, c, d]) => P(`M${a} ${b} L${c} ${d}`, { stroke: pencil, w: 1 })).join("");
+      t.push([206, 92, "cell wall", { size: 10.5, fill: pencil, anchor: "start" }], [206, 130, "nucleus", { size: 10.5, fill: pencil, anchor: "start" }], [206, 170, "cytoplasm", { size: 10.5, fill: pencil, anchor: "start" }]);
+      t.push([162, 40, "Onion epidermis cells", { size: 12, weight: 700, fill: pencil }], [150, 232, "×400", { size: 12, weight: 700, fill: pencil }]);
+      t.push([150, 262, "✓ a good drawing", { size: 12, weight: 700, fill: GREEN }]);
+      s += part("title", this.parts.title, R(70, 30, 160, 20, { fill: "none", stroke: "none", w: 0 })) + part("magnification", this.parts.magnification, R(130, 222, 40, 20, { fill: "none", stroke: "none", w: 0 }));
+      m.push(["title", 44, 40, "L"], ["pencil", 36, 150, "L"], ["magnification", 110, 232, "L"]);
+      // poor: sketchy, shaded, crossing freehand label lines, no title
+      let p = ""; const r = rng(11);
+      for (const [x, y] of cells(336, 72)) { p += R(x + r() * 3, y + r() * 3, 62, 40, { fill: "none", stroke: pencil, w: 1 }, 3) + R(x - 2 + r() * 3, y - 1 + r() * 3, 60, 41, { fill: "none", stroke: pencil, w: 0.8 }, 3); }
+      let sh = ""; for (let i = 0; i < 18; i++) sh += P(`M${340 + i * 7} ${116} l-6 34`, { stroke: pencil, w: 0.9 });
+      s += p + part("shading", this.parts.shading, sh + E(364, 92, 7, 6, { fill: pencil, op: 0.6, stroke: pencil, w: 1 }) + E(420, 134, 7, 6, { fill: pencil, op: 0.6, stroke: pencil, w: 1 }));
+      s += poor.map(([a, b, c, d]) => P(`M${a} ${b} Q${(a + c) / 2 + 8} ${(b + d) / 2 - 10} ${c} ${d}`, { stroke: pencil, w: 1 })).join("");
+      t.push([484, 160, "ribosomes", { size: 10.5, fill: pencil, anchor: "start" }], [484, 96, "nucleus", { size: 10.5, fill: pencil, anchor: "start" }], [482, 128, "mitochondria", { size: 10.5, fill: pencil, anchor: "start" }]);
+      t.push([450, 262, "✗ a poor drawing", { size: 12, weight: 700, fill: RED }], [450, 40, "no title, no magnification", { size: 10.5, fill: RED }], [450, 232, "labels cross; parts it can't show", { size: 10.5, fill: RED }]);
+      m.push(["shading", 404, 140, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP1: focusing a light microscope safely
+T.microscopeFocusing = (() => {
+  const G = { gap: [4, 22, 22], objective: [4, 4, 40] };   // gap between lens and slide in each step
+  const mic = (x, gap, hi = "") => {
+    const slideTop = 166, lensBottom = slideTop - gap, lensTop = lensBottom - 26;
+    let o = R(x + 4, 232, 104, 12, { fill: C.panel, stroke: C.ink, w: 1.6 }, 3);
+    o += P(`M${x + 94} 232 L${x + 98} 100 Q${x + 100} 70 ${x + 66} 64`, { stroke: C.ink, w: 11 }) + P(`M${x + 94} 232 L${x + 98} 100 Q${x + 100} 70 ${x + 66} 64`, { stroke: C.panel, w: 7 });
+    o += R(x + 32, 30, 24, 30, { fill: C.panel, stroke: C.ink, w: 1.6 }, 3) + E(x + 44, 30, 12, 3, { fill: BLUE, op: 0.3, stroke: C.ink, w: 1.1 });
+    o += P(`M${x + 36} 60 L${x + 52} 60 L${x + 54} ${lensTop} L${x + 38} ${lensTop} Z`, { fill: C.panel, stroke: C.ink, w: 1.6 });
+    o += R(x + 38, lensTop, 16, 26, { fill: C.panel, stroke: C.ink, w: 1.6 }, 2) + E(x + 46, lensBottom, 7, 2.4, { fill: BLUE, op: 0.4, stroke: C.ink, w: 1 });
+    o += R(x + 10, 172, 90, 8, { fill: C.panel, stroke: C.ink, w: 1.6 }) + R(x + 22, slideTop, 48, 6, { fill: BLUE, op: 0.15, stroke: C.ink, w: 1.1 }) + E(x + 46, slideTop + 3, 7, 1.8, { fill: FLESH, op: 0.8, stroke: "none", w: 0 });
+    o += E(x + 46, 210, 9, 9, { fill: YELLOW, op: 0.7, stroke: C.ink, w: 1.3 });
+    o += E(x + 98, 142, 11, 11, { fill: hi === "coarse" ? C.a3 : C.panel, op: hi === "coarse" ? 0.45 : 1, stroke: C.ink, w: 1.6 }) + E(x + 98, 186, 6, 6, { fill: hi === "fine" ? C.a3 : C.panel, op: hi === "fine" ? 0.45 : 1, stroke: C.ink, w: 1.4 });
+    return o;
+  };
+  return {
+    w: 400, h: 592,
+    parts: { "eyepiece lens": "The lens you look through.", "objective lens": "Start with the lowest power.", slide: "Clipped onto the stage.", stage: "Holds the slide.", "coarse focus": "Large movements: use it at low power only.", "fine focus": "Small movements: sharpens the image; the only knob to use at high power." },
+    facts: { closeThenAway: () => G.gap[0] < G.gap[1], lowPowerFirst: () => G.objective[0] < G.objective[2], fineAtHigh: () => G.objective[2] === 40 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      [[6, 6], [204, 6], [6, 300], [204, 300]].forEach(([x, y], i) => { s += pnlR(x, y, 190, 286); t.push(stepNo(x, y, i + 1)); });
+      const out = [];
+      { let s = ""; const m = [], t = [];
+      // 1: watch from the side as the lens comes down
+      s += part("eyepiece lens", this.parts["eyepiece lens"], "") + part("objective lens", this.parts["objective lens"], "") + part("slide", this.parts.slide, "") + part("stage", this.parts.stage, "");
+      s += mic(60, G.gap[0]) + eyeR(30, 160, 4, 0) + P("M42 160 L102 163", { stroke: C.soft, w: 1, dash: "3 3" }) + AR(124, 112, 124, 150, C.a2, 2);
+      m.push(["eyepiece lens", 94, 44, "L"], ["objective lens", 100, 146, "L"], ["slide", 84, 169, "L"], ["stage", 72, 176, "L"]);
+      t.push(...capR(102, 258, "lowest power; watch from the side", "lower the lens close to the slide"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 2: look down the eyepiece, coarse focus moves it away
+      s += mic(258, G.gap[1], "coarse") + eyeR(302, 18, 0, 3) + AR(320, 140, 320, 104, C.a2, 2);
+      m.push(["coarse focus", 356, 118, "T"]);
+      t.push(...capR(300, 258, "look through the eyepiece", "coarse focus: move the lens away"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 3: fine focus, sharp image; at high power fine focus only
+      s += part("coarse focus", this.parts["coarse focus"], "") + part("fine focus", this.parts["fine focus"], "");
+      s += mic(440, G.gap[2], "fine") + eyeR(484, 18, 0, 3);
+      s += E(560, 80, 24, 24, { fill: WHITE, stroke: C.ink, w: 1.4 }) + [[552, 72], [568, 74], [552, 90], [568, 92]].map(([a, b]) => R(a - 7, b - 6, 14, 12, { fill: "none", stroke: FLESH, w: 1.1 }, 2) + E(a, b, 2, 2, { fill: C.a5, op: 0.8, stroke: "none", w: 0 })).join("");
+      m.push(["fine focus", 540, 206, "T"]);
+      t.push([560, 116, "sharp", { size: 10, fill: C.soft }]);
+      t.push(...capR(498, 258, "fine focus to sharpen", "at high power, fine focus only"));
+      out.push([s, m, t]); }
+      const OX = [8, 206, 404], NP = [[6, 6], [204, 6], [6, 300]];
+      out.forEach(([ps, pm, pt], i) => {
+        const dx = NP[i][0] - OX[i], dy = NP[i][1] - 8;
+        s += `<g transform="translate(${dx} ${dy})">${ps}</g>`;
+        pm.forEach((q) => m.push([q[0], q[1] + dx, q[2] + dy, q[3]]));
+        pt.forEach((q) => t.push([q[0] + dx, q[1] + dy, q[2], q[3]]));
+      });
+      // 4: what you see at low and at high power
+      const cellsIn = (cx, cy, r, n, size) => { const id = `mf-${cy}`; let o = `<clipPath id="${id}"><circle cx="${cx}" cy="${cy}" r="${r - 1}"/></clipPath>` + E(cx, cy, r, r, { fill: WHITE, stroke: C.ink, w: 1.6 }) + `<g clip-path="url(#${id})">`; const k = Math.ceil(Math.sqrt(n)); for (let a = 0; a < k + 2; a++) for (let b = 0; b < k + 2; b++) { const x = cx - r + a * size * 1.3 + (b % 2) * size * 0.4, y = cy - r + b * size; if (Math.hypot(x + size * 0.6 - cx, y + size * 0.4 - cy) < r) o += R(x, y, size * 1.2, size * 0.8, { fill: "none", stroke: FLESH, w: 1 }, 2) + E(x + size * 0.6, y + size * 0.4, size * 0.12, size * 0.12, { fill: C.a5, op: 0.8, stroke: "none", w: 0 }); } return o + "</g>"; };
+      s += cellsIn(299, 396, 48, 30, 14) + cellsIn(299, 512, 48, 4, 44);
+      t.push([299, 454, "low power: a wide view", { size: 10.5, fill: C.soft }], [299, 572, "high power: more detail", { size: 10.5, fill: C.soft }]);
+      t.push(...capR(299, 330, "find the cells at low power", ""));
+            return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP3: the potato osmosis method, step by step
+T.osmosisMethod = (() => {
+  const G = { concs: [0, 0.25, 0.5, 0.75, 1.0], sameTime: true, blotBoth: true };
+  const X = [8, 206, 404], Y = [8, 186], NX = [6, 204], NY = [6, 182, 358], PW = 190, PH = 170;
+  return {
+    w: 400, h: 534,
+    parts: { "cork borer": "Cuts cylinders that all have the same diameter.", "paper towel": "Blot each cylinder the same way, so surface solution doesn't add to the mass.", balance: "Reads to 0.01 g.", "distilled water": "The 0 mol/dm³ tube: here the potato gains the most water." },
+    facts: { sameTimeForAll: () => G.sameTime, blottedBeforeEachWeighing: () => G.blotBoth, includesWater: () => G.concs[0] === 0 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      for (let i = 0; i < 6; i++) { const x = NX[i % 2], y = NY[Math.floor(i / 2)]; s += pnlR(x, y, PW, PH); t.push(stepNo(x, y, i + 1)); }
+      const out = [];
+      { let s = ""; const m = [], t = [];
+      // 1 cork borer
+      s += E(84, 96, 52, 24, { fill: "#d6a86a", op: 0.6, stroke: "#92400e", w: 1.6 });
+      s += part("cork borer", this.parts["cork borer"], R(74, 44, 20, 64, { fill: "#cbd5e1", op: 0.8, stroke: C.ink, w: 1.5 }, 2) + R(62, 36, 44, 10, { fill: C.panel, stroke: C.ink, w: 1.5 }, 3));
+      s += potatoCyl(152, 70, 12, 40);
+      m.push(["cork borer", 140, 46, "T"]);
+      t.push(...capR(102, 146, "cut cylinders with a cork borer", "same diameter, from one potato"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 2 trim to length, no skin
+      s += R(220, 96, 160, 20, { fill: WHITE, stroke: C.ink, w: 1.3 }, 2) + potatoCyl(240, 80, 90, 14) + potatoCyl(338, 80, 12, 14) + rulerR(240, 60, 96, 10);
+      s += P("M352 40 L340 94", { stroke: C.ink, w: 2.4 }) + P("M352 40 L360 28", { stroke: C.soft, w: 6 });
+      t.push(...capR(300, 146, "trim to the same length", "and remove any skin"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 3 blot and weigh
+      s += part("paper towel", this.parts["paper towel"], R(418, 92, 54, 22, { fill: WHITE, stroke: C.soft, w: 1.2 }, 2) + P("M418 100 L472 100 M418 107 L472 107", { stroke: C.soft, w: 0.7, dash: "2 2" })) + potatoCyl(424, 84, 40, 9);
+      s += part("balance", this.parts.balance, balanceI(530, 70)) + potatoCyl(512, 58, 36, 9);
+      t.push([530, 95.5, "2.45 g", { size: 10, weight: 700 }]);
+      m.push(["paper towel", 446, 46, "T"], ["balance", 530, 40, "T"]);
+      t.push(...capR(498, 146, "blot, then weigh", "record the starting mass"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 4 one cylinder per solution
+      let tb = ""; G.concs.forEach((c, i) => { const x = 40 + i * 30; tb += testTube(x, 214, 296, c === 0 ? BLUE : C.a3, { op: 0.1 + c * 0.35, level: 0.8 }) + R(x - 4, 244, 8, 40, { fill: "#fde68a", op: 0.95, stroke: "#a16207", w: 1 }, 2); });
+      s += part("distilled water", this.parts["distilled water"], "") + tb;
+      t.push(...G.concs.map((c, i) => [40 + i * 30, 306, String(c), { size: 9, fill: C.soft }]));
+      m.push(["distilled water", 90, 204, "T"]);
+      t.push(...capR(102, 326, "one cylinder per solution", "same volume in every tube"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 5 leave: same time, same temperature
+      s += G.concs.slice(0, 3).map((c, i) => testTube(244 + i * 28, 214, 296, i === 0 ? BLUE : C.a3, { op: 0.1 + c * 0.35, level: 0.8 }) + R(240 + i * 28, 244, 8, 40, { fill: "#fde68a", op: 0.95, stroke: "#a16207", w: 1 }, 2)).join("");
+      s += clockI(334, 236, 18) + thermoI(364, 224, 44);
+      t.push(...capR(300, 326, "leave them all", "same time, same temperature"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 6 blot and weigh again
+      s += R(418, 270, 54, 22, { fill: WHITE, stroke: C.soft, w: 1.2 }, 2) + potatoCyl(422, 262, 46, 10);
+      s += balanceI(530, 258) + potatoCyl(508, 245, 44, 10);
+      t.push([530, 283.5, "2.66 g", { size: 10, weight: 700 }], [498, 210, "% change =", { size: 10 }], [498, 224, "(final − start) ÷ start × 100", { size: 9.5, fill: C.soft }]);
+      t.push(...capR(498, 326, "blot and weigh again", "work out the % change in mass"));
+      out.push([s, m, t]); }
+      out.forEach(([ps, pm, pt], i) => {
+        const dx = NX[i % 2] - X[i % 3], dy = NY[Math.floor(i / 2)] - Y[Math.floor(i / 3)];
+        s += `<g transform="translate(${dx} ${dy})">${ps}</g>`;
+        pm.forEach((q) => m.push([q[0], q[1] + dx, q[2] + dy, q[3]]));
+        pt.forEach((q) => t.push([q[0] + dx, q[1] + dy, q[2], q[3]]));
+      });
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP3: the variables, shown on the tubes
+T.osmosisVariables = (() => {
+  const G = { concs: [0, 0.25, 0.5, 0.75, 1.0], len: [62, 52, 48, 47, 47], start: 54 };
+  return {
+    w: 560, h: 310,
+    parts: { "distilled water": "The 0 mol/dm³ tube: the cylinder gains water and grows.", "sugar solution": "The concentration is the independent variable.", "potato cylinder": "Its percentage change in mass is the dependent variable." },
+    facts: { gainsInWater: () => G.len[0] > G.start, losesInStrong: () => G.len.slice(1).every((l) => l < G.start) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(8, 8, 300, 206, { fill: C.panel, stroke: C.a1, w: 1.4 }, 8) + R(320, 8, 232, 206, { fill: C.panel, stroke: C.a2, w: 1.4 }, 8) + R(8, 222, 544, 80, { fill: C.panel, stroke: C.a5, w: 1.4 }, 8);
+      let tb = "", cy = ""; G.concs.forEach((c, i) => { const x = 48 + i * 56; tb += testTube(x, 44, 170, c === 0 ? BLUE : C.a3, { op: 0.1 + c * 0.35, level: 0.85 }); const L = G.len[i], w = 8 * Math.sqrt(L / G.start); cy += R(x - w / 2, 160 - L - 4, w, L, { fill: "#fde68a", op: 0.95, stroke: "#a16207", w: 1.1 }, 2); });
+      s += part("distilled water", this.parts["distilled water"], "") + part("sugar solution", this.parts["sugar solution"], tb) + part("potato cylinder", this.parts["potato cylinder"], cy);
+      t.push(...G.concs.map((c, i) => [48 + i * 56, 184, String(c), { size: 10.5 }]), [158, 30, "independent variable: concentration (mol/dm³)", { size: 11, weight: 700, fill: C.a1 }]);
+      m.push(["distilled water", 62, 200, "T"], ["sugar solution", 216, 200, "T"]);
+      // dependent: before and after on the balance
+      s += balanceI(380, 96) + potatoCyl(360, 84, 40, 9) + balanceI(490, 96) + potatoCyl(466, 84, 48, 9) + AR(426, 120, 444, 120, C.soft, 1.6);
+      t.push([380, 121.5, "2.50 g", { size: 10, weight: 700 }], [490, 121.5, "2.71 g", { size: 10, weight: 700 }], [380, 160, "before", { size: 10, fill: C.soft }], [490, 160, "after", { size: 10, fill: C.soft }]);
+      t.push([436, 30, "dependent variable:", { size: 11, weight: 700, fill: C.a2 }], [436, 46, "% change in mass", { size: 11, weight: 700, fill: C.a2 }], [436, 186, "(2.71 − 2.50) ÷ 2.50 × 100 = +8.4%", { size: 10 }]);
+      // control variables, each as a small picture
+      t.push([90, 240, "control variables:", { size: 11, weight: 700, fill: C.a5 }]);
+      s += `<g transform="translate(0 8)">` + potatoCyl(60, 252, 40, 9) + potatoCyl(60, 266, 40, 9) + E(196, 262, 18, 12, { fill: "#d6a86a", op: 0.6, stroke: "#92400e", w: 1.4 });
+      s += R(266, 232, 18, 46, { fill: BLUE, op: 0.12, stroke: C.ink, w: 1.3 }, 2) + R(267, 250, 16, 27, { fill: BLUE, op: 0.3, stroke: "none", w: 0 }) + clockI(380, 256, 16) + thermoI(476, 230, 36) + "</g>";
+      t.push([80, 294, "same size", { size: 10 }], [196, 294, "one potato", { size: 10 }], [275, 294, "same volume", { size: 10 }], [380, 294, "same time", { size: 10 }], [476, 294, "same temperature", { size: 10 }]);
+      return { s, m, t };
+    },
+  };
+})();
+
 export const ANATOMY = T;
 function anatomyDraw(spec, W, narrow) {
   const tpl = T[spec.template];

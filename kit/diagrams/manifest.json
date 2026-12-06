@@ -77725,7 +77725,13 @@
   ],
   "course": "biology",
   "lesson": "Cell specialisation",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Transport in plants"
+   }
+  ],
   "renderer": "section",
   "status": "validated",
   "review": null,
@@ -77738,6 +77744,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Transport in plants",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -77791,7 +77802,7 @@
    {
     "course": "biology",
     "unit": "u15",
-    "lesson": "Active transport"
+    "lesson": "Transport in plants"
    }
   ],
   "renderer": "section",
@@ -77808,7 +77819,7 @@
     "ok": true
    },
    {
-    "name": "also placed in biology: Active transport",
+    "name": "also placed in biology: Transport in plants",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
    },
@@ -77921,7 +77932,13 @@
   ],
   "course": "biology",
   "lesson": "Cell specialisation",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Transport in plants"
+   }
+  ],
   "renderer": "section",
   "status": "validated",
   "review": null,
@@ -77934,6 +77951,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Transport in plants",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -81095,7 +81117,13 @@
   ],
   "course": "biology",
   "lesson": "Cell differentiation",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Plant tissues and the leaf"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -81108,6 +81136,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Plant tissues and the leaf",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -81269,6 +81302,2925 @@
     "name": "the muscle cell has more mitochondria than the unspecialised cell",
     "ok": true,
     "detail": "moreMitochondria"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-benign-malignant": {
+  "title": "Benign and malignant tumours",
+  "caption": "A benign tumour stays in one area, held inside a membrane, and doesn't invade other parts of the body. A malignant tumour is a cancer: its cells invade the neighbouring tissue, and some get into a blood vessel and are carried away to other parts of the body.",
+  "alt": "Two panels of tissue. On the left, a neat cluster of abnormal cells sits inside a dark oval membrane. On the right, a ragged cluster of abnormal cells reaches out into the tissue around it, and a trail of cells leads down into a red blood vessel, with an arrow showing them carried away.",
+  "description": [
+   "Benign: a tumour inside a membrane, in one area.",
+   "Malignant: cells invade nearby tissue.",
+   "Malignant cells enter a blood vessel and are carried away."
+  ],
+  "course": "biology",
+  "lesson": "Cancer",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"benignMalignant\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every benign tumour cell is inside the membrane",
+    "ok": true,
+    "detail": "benignContained"
+   },
+   {
+    "name": "malignant cells reach the blood vessel",
+    "ok": true,
+    "detail": "reachesBlood"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-bmi-diabetes": {
+  "title": "BMI and Type 2 diabetes (example data)",
+  "caption": "Made-up example data: the percentage of people with Type 2 diabetes rises with body mass index (BMI), from 3% in the group under 25 to 22% in the group of 35 and over, about 7 times as many. Obesity is a risk factor for Type 2 diabetes.",
+  "alt": "A bar chart of the percentage of people with Type 2 diabetes in four BMI groups. Under 25: 3%. 25 to 29.9: 7%. 30 to 34.9: 14%. 35 and over: 22%. The bars rise from left to right.",
+  "description": [
+   "BMI under 25: 3%.",
+   "25 to 29.9: 7%.",
+   "30 to 34.9: 14%.",
+   "35 and over: 22%."
+  ],
+  "course": "biology",
+  "lesson": "Risk factors and non-communicable diseases",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Risk factors and non-communicable diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the heaviest group has the highest rate",
+    "ok": true,
+    "detail": "computed 35+"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "bio-gcse-colds-chart": {
+  "title": "Colds in a year: 50 students (example data)",
+  "caption": "Made-up example data, the same as the frequency table in the lesson: 8 students had no colds, 15 had one, 14 had two, 9 had three and 4 had four. The most common number (the mode) is 1, and the mean is 86 ÷ 50 = 1.72 colds per student.",
+  "alt": "A bar chart of the number of students against the number of colds in a year. Bars: 0 colds, 8 students; 1 cold, 15; 2 colds, 14; 3 colds, 9; 4 colds, 4.",
+  "description": [
+   "0 colds: 8 students.",
+   "1 cold: 15 students.",
+   "2 colds: 14 students.",
+   "3 colds: 9 students.",
+   "4 colds: 4 students.",
+   "50 students in total; mean 1.72 colds."
+  ],
+  "course": "biology",
+  "lesson": "Health and disease",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Health and disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "total = 50",
+    "ok": true,
+    "detail": "computed 50"
+   },
+   {
+    "name": "mode = 1",
+    "ok": true,
+    "detail": "computed 1"
+   },
+   {
+    "name": "mean = 1.72",
+    "ok": true,
+    "detail": "computed 1.72"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "bio-gcse-coronary-arteries": {
+  "title": "The coronary arteries, with one narrowed",
+  "caption": "The coronary arteries branch off the base of the aorta and spread over the heart, supplying its muscle with oxygenated blood. Where fatty material narrows one of them, the heart muscle beyond the narrowing gets too little blood, and so a lack of oxygen.",
+  "alt": "A heart seen from the front with the arched aorta on top. Three red coronary arteries run down over its surface from the base of the aorta. One has a small yellow plug of fatty material part way down; below it a shaded patch of heart muscle is marked as short of oxygen.",
+  "description": [
+   "The coronary arteries start at the base of the aorta.",
+   "They run over the outside of the heart to supply the heart muscle.",
+   "Fatty material narrows one artery.",
+   "The muscle beyond the narrowing gets a lack of oxygen."
+  ],
+  "course": "biology",
+  "lesson": "Coronary heart disease",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Coronary heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"coronary\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the coronary arteries branch off the aorta",
+    "ok": true,
+    "detail": "fromAorta"
+   },
+   {
+    "name": "the muscle short of oxygen is beyond the narrowing",
+    "ok": true,
+    "detail": "starvedBeyondBlock"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-disease-links": {
+  "title": "How different kinds of disease interact",
+  "caption": "Having one disease can make another more likely: a defect in the immune system makes infectious diseases more likely; a virus living in cells can trigger cancers; an immune reaction to a pathogen can trigger allergies such as skin rashes; and severe physical ill health can lead to depression.",
+  "alt": "Four panels. 1: a faint, dashed white blood cell and an arrow to many bacteria: infectious diseases. 2: a cell with viruses inside and an arrow to a clump of abnormal cells: cancers. 3: a pathogen and an arrow to skin covered in red bumps: allergies. 4: a person lying in bed and an arrow to a sad face under a grey cloud: depression.",
+  "description": [
+   "Immune system defect: infectious diseases are more likely.",
+   "Virus living in cells: can trigger cancers.",
+   "Immune reaction to a pathogen: can trigger allergies.",
+   "Severe physical ill health: can lead to depression."
+  ],
+  "course": "biology",
+  "lesson": "Health and disease",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Health and disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"diseaseLinks\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four ways diseases interact",
+    "ok": true,
+    "detail": "fourInteractions"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-faulty-valves": {
+  "title": "Healthy, stiff and leaky heart valves",
+  "caption": "A healthy valve opens fully to let blood through and closes tightly. A stiff valve doesn't open fully, so less blood gets through. A leaky valve doesn't close properly, so some blood flows backwards. Either way the heart has to work harder.",
+  "alt": "Three tubes side by side, each with a pair of valve flaps. In the first the flaps are open wide and a thick red arrow passes upwards. In the second the flaps stay close together and only a thin arrow passes. In the third the flaps nearly meet but leave a gap, and a red arrow points downwards, backwards.",
+  "description": [
+   "Healthy valve: opens fully.",
+   "Stiff valve: doesn't open fully, so less blood passes.",
+   "Leaky valve: blood leaks backwards."
+  ],
+  "course": "biology",
+  "lesson": "Coronary heart disease",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Coronary heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"valveFaults\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a stiff valve opens less than half as wide",
+    "ok": true,
+    "detail": "stiffNarrower"
+   },
+   {
+    "name": "a leaky valve leaves a gap when closed",
+    "ok": true,
+    "detail": "leakLetsBack"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-narrowed-artery": {
+  "title": "A healthy and a narrowed coronary artery",
+  "caption": "Cut across, a healthy coronary artery has a wide lumen for blood to flow through. In coronary heart disease fatty material has built up inside the artery wall, leaving a lumen less than half as wide, so much less blood can flow.",
+  "alt": "Two circles side by side, each a cross-section of an artery with a pink wall. In the left one the red lumen fills the inside. In the right one a thick yellow layer of fatty material fills most of the inside, leaving a small red lumen off to one side.",
+  "description": [
+   "Healthy: the lumen is wide.",
+   "Coronary heart disease: fatty material fills much of the inside.",
+   "The narrow lumen lets much less blood through."
+  ],
+  "course": "biology",
+  "lesson": "Coronary heart disease",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Coronary heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"arterySection\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lumen is less than half as wide in coronary heart disease",
+    "ok": true,
+    "detail": "narrower"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-risk-organs": {
+  "title": "Where lifestyle risk factors act",
+  "caption": "Lifestyle risk factors harm particular organs: smoking causes lung disease and lung cancer; diet, smoking and too little exercise affect the heart and blood vessels; alcohol damages the liver and affects the brain; and obesity is a risk factor for Type 2 diabetes, in which cells stop responding to insulin from the pancreas.",
+  "alt": "An outline of a person from the front, with the brain in the head, two lungs in the chest, the heart between them, the liver below the lungs and the pancreas beside it. Each organ is labelled with the risk factor that affects it.",
+  "description": [
+   "Brain: alcohol.",
+   "Lungs: smoking.",
+   "Heart: diet, smoking, lack of exercise.",
+   "Liver: alcohol.",
+   "Pancreas: obesity (Type 2 diabetes)."
+  ],
+  "course": "biology",
+  "lesson": "Risk factors and non-communicable diseases",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Risk factors and non-communicable diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"bodyRisks\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "alcohol affects the liver and brain",
+    "ok": true,
+    "detail": "alcoholLiverBrain"
+   },
+   {
+    "name": "smoking harms the lungs",
+    "ok": true,
+    "detail": "smokingLungs"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-sampling": {
+  "title": "A random sample from a population",
+  "caption": "Scientists can't test everyone, so they study a sample. Picking 10 people at random from a population of 100 gives everyone the same chance of being chosen, so the sample is spread across the whole population and is likely to represent it.",
+  "alt": "A grid of 100 small grey figures, 10 rows of 10. Ten figures scattered across different rows are coloured and circled: the random sample.",
+  "description": [
+   "Population: 100 people.",
+   "A random sample of 10, spread across the whole population."
+  ],
+  "course": "biology",
+  "lesson": "Health and disease",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Health and disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sample\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the sample is smaller than the population",
+    "ok": true,
+    "detail": "smaller"
+   },
+   {
+    "name": "the random sample comes from many different rows",
+    "ok": true,
+    "detail": "spread"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-secondary-tumours": {
+  "title": "How a cancer spreads to form secondary tumours",
+  "caption": "Cells break away from a malignant primary tumour, here in a lung, and are carried in the blood to other parts of the body, where they settle and grow into secondary tumours: here in the liver, the brain and a leg bone.",
+  "alt": "An outline of a person with a dark tumour in the right lung. Dashed red lines with arrows lead from it to the liver, the brain and the thigh, where smaller dark tumours have formed.",
+  "description": [
+   "Primary tumour: in a lung.",
+   "Cells carried in the blood.",
+   "Secondary tumours: liver, brain, bone."
+  ],
+  "course": "biology",
+  "lesson": "Cancer",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"secondaryTumours\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the secondary tumours are in other parts of the body",
+    "ok": true,
+    "detail": "spreadsAway"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-smoking-scatter": {
+  "title": "Smoking and lung cancer (example data)",
+  "caption": "Made-up example data for eight groups of people. The more cigarettes a group smokes each day, the more cases of lung cancer per 1000 people: the points slope upwards, a strong positive correlation (r = 0.998). The correlation alone doesn't prove causation; the known causal mechanism (carcinogens in smoke damaging DNA) does.",
+  "alt": "A scatter diagram of lung cancer cases per 1000 people against cigarettes smoked per day, from 0 to 40. Eight points rise steadily from 0.1 at 0 cigarettes to 3.0 at 40, close to a straight line of best fit.",
+  "description": [
+   "0 a day: 0.1 cases per 1000.",
+   "20 a day: 1.6.",
+   "40 a day: 3.0.",
+   "The points rise together: a positive correlation."
+  ],
+  "course": "biology",
+  "lesson": "Risk factors and non-communicable diseases",
+  "also": [],
+  "renderer": "scatter",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Risk factors and non-communicable diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the line is the least-squares line y = 0.082 + 0.074x",
+    "ok": true,
+    "detail": "from the data y = 0.0822 + 0.0741x"
+   },
+   {
+    "name": "r = 0.998",
+    "ok": true,
+    "detail": "r = 0.9977"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 640×380"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 380×340"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "bio-gcse-stent": {
+  "title": "Fitting a stent",
+  "caption": "A narrowed coronary artery is opened with a stent: a mesh tube on a deflated balloon is threaded to the narrowing, the balloon is inflated to open the stent and squash the fatty material against the wall, and the balloon is removed, leaving the stent to hold the artery open.",
+  "alt": "Three lengths of artery, one above the other. In the first, yellow fatty material bulges in from both walls, leaving a narrow gap. In the second, a wire carries a folded zigzag stent around a thin balloon into the gap. In the third, the zigzag stent lines the artery, the fatty material is pressed flat against the walls and a long red arrow passes through.",
+  "description": [
+   "1: fatty material narrows the artery.",
+   "2: a stent on a balloon is threaded in and the balloon inflated.",
+   "3: the stent stays, holding the artery open so blood flows freely."
+  ],
+  "course": "biology",
+  "lesson": "Coronary heart disease",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Coronary heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"stent\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the stent leaves the artery more than twice as wide open",
+    "ok": true,
+    "detail": "opensArtery"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-tumour-growth": {
+  "title": "From a changed cell to a tumour",
+  "caption": "Normal cells divide only when new cells are needed. A change in a cell's genes can stop it controlling its division: it and its daughter cells keep dividing, piling up into a tumour, a mass of abnormal cells.",
+  "alt": "Three drawings with arrows between them. A neat block of twelve square cells; one cell with a red cross on its nucleus; and a dome-shaped pile of many round abnormal cells rising out of a row of normal cells.",
+  "description": [
+   "Normal cells divide only when needed.",
+   "A cell's genes change.",
+   "Uncontrolled growth and division forms a tumour."
+  ],
+  "course": "biology",
+  "lesson": "Cancer",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"tumourGrowth\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the tumour has more cells than the normal block",
+    "ok": true,
+    "detail": "moreCells"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-disc-method": {
+  "title": "Testing antiseptics with paper discs",
+  "caption": "Mark the base of a plate already spread with bacteria into sections. Soak paper discs in each antiseptic and, lifting the lid only a little, place one disc in each section with forceps. Tape the lid at a few points, incubate at 25 °C, then measure the clear zone around each disc.",
+  "alt": "Six numbered pictures of the method. 1: a disinfectant spray bottle and cloth on a bench. 2: the base of a plate spread with bacteria, divided by pen lines into sections A, B, C and W. 3: forceps lifting a paper disc out of a dish of antiseptic. 4: side view of a plate with its lid lifted slightly while forceps place a disc on the agar. 5: the plate taped at two points, upside down in an incubator at 25 °C. 6: the plate after incubation, with clear zones of different sizes round three discs and none round the fourth, and a ruler beneath.",
+  "description": [
+   "1 Wash hands; wipe the bench with disinfectant.",
+   "2 Mark the base into sections; W is sterile water.",
+   "3 Soak each disc in an antiseptic; shake off the excess.",
+   "4 Lift the lid only a little; place each disc with sterile forceps.",
+   "5 Tape at a few points, turn over, incubate at 25 °C.",
+   "6 Measure each clear zone through the base."
+  ],
+  "course": "biology",
+  "lesson": "Antiseptics and zones of inhibition",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antiseptics and zones of inhibition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"discMethod\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "incubated at 25 °C",
+    "ok": true,
+    "detail": "schoolTemp"
+   },
+   {
+    "name": "the lid is taped at a few points, not sealed",
+    "ok": true,
+    "detail": "tapedNotSealed"
+   },
+   {
+    "name": "the method has six steps",
+    "ok": true,
+    "detail": "sixSteps"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-disc-variables": {
+  "title": "Variables in the antiseptic investigation",
+  "caption": "The independent variable is the antiseptic used; the dependent variable is the size of the clear zone. To make it a fair test, keep the bacteria, the size of the discs, the volume of antiseptic, and the time and temperature of incubation the same.",
+  "alt": "On the left, a plate of bacteria seen from below, divided into four sections. Discs A, B and C are surrounded by clear zones of different sizes, with a ruler under one; disc W, soaked in sterile water, has no clear zone. On the right, three boxes: independent variable, with three coloured discs; dependent variable, with a clear zone and a ruler; control variables, with a clock, a thermometer and two equal discs.",
+  "description": [
+   "Independent variable: which antiseptic (A, B or C).",
+   "Dependent variable: the size of the clear zone.",
+   "Control variables: same bacteria, disc size, soaking time, temperature and time.",
+   "Disc W, in sterile water, is the control: no clear zone."
+  ],
+  "course": "biology",
+  "lesson": "Antiseptics and zones of inhibition",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antiseptics and zones of inhibition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"discVariables\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the control disc has no clear zone, the antiseptic discs do",
+    "ok": true,
+    "detail": "controlHasNoZone"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-drawing-rules": {
+  "title": "Making a scientific drawing",
+  "caption": "A good biological drawing is made in pencil with clear, unbroken lines and no shading. Label lines are drawn with a ruler and don't cross. The drawing has a title and states the magnification or a scale bar.",
+  "alt": "Two drawings of the same onion cells side by side. Left, a good drawing: clean single pencil outlines, ruled label lines that don't cross to cell wall, nucleus and cytoplasm, the title 'Onion epidermis cells' and '×400' below. Right, a poor drawing: sketchy doubled lines, shaded cells, curved label lines crossing each other, labels for ribosomes and mitochondria, and no title or magnification.",
+  "description": [
+   "Good: a title, clear pencil lines, ruled label lines that don't cross, the magnification.",
+   "Poor: sketchy lines, shading, crossing label lines, labels for parts too small to see, no title or magnification."
+  ],
+  "course": "biology",
+  "lesson": "Observing cells with a light microscope",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Observing cells with a light microscope"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"drawingRules\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the good drawing's label lines don't cross; the poor drawing's do",
+    "ok": true,
+    "detail": "goodLinesDontCross"
+   },
+   {
+    "name": "the good drawing has a title and magnification",
+    "ok": true,
+    "detail": "goodHasTitleAndMag"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-microscope-focusing": {
+  "title": "Focusing a light microscope",
+  "caption": "Start with the lowest-power objective lens. Looking from the side, bring the lens close to the slide; then, looking through the eyepiece, move it away until the cells appear, and sharpen them with the fine focus. Only then switch to a higher-power lens and refocus with the fine focus.",
+  "alt": "Four numbered panels. 1: a microscope with an eye level with the stage, watching from the side as an arrow shows the objective lens lowered close to the slide. 2: the eye at the eyepiece and an arrow showing the lens moved up, away from the slide, with the coarse focus knob highlighted. 3: the eye at the eyepiece, the small fine focus knob highlighted, and a sharp view of cells. 4: two circular views: many small cells at low power, and one large cell at high power.",
+  "description": [
+   "1 Lowest power; watch from the side and lower the lens close to the slide.",
+   "2 Look through the eyepiece; coarse focus moves the lens away.",
+   "3 Sharpen with the fine focus; at high power use the fine focus only.",
+   "4 Low power shows a wide view; high power shows more detail."
+  ],
+  "course": "biology",
+  "lesson": "Observing cells with a light microscope",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Observing cells with a light microscope"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"microscopeFocusing\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lens is brought close first, then moved away to focus",
+    "ok": true,
+    "detail": "closeThenAway"
+   },
+   {
+    "name": "start with the lowest-power objective",
+    "ok": true,
+    "detail": "lowPowerFirst"
+   },
+   {
+    "name": "fine focus only at high power",
+    "ok": true,
+    "detail": "fineAtHigh"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-osmosis-method": {
+  "title": "Measuring osmosis in potato cylinders",
+  "caption": "Cut potato cylinders of the same diameter with a cork borer, remove any skin and trim them to the same length. Blot, weigh and measure each, put each in a different solution for the same time, then blot and weigh again. Calculate the percentage change in mass.",
+  "alt": "Six numbered pictures of the method. 1: a cork borer pushed into a potato, with a cylinder beside it. 2: a cylinder on a tile under a ruler, with a scalpel trimming the end. 3: a cylinder on paper towel, and one on a balance reading 2.45 g. 4: five boiling tubes of increasing sugar concentration from 0 (distilled water) to 1.0, each with a cylinder. 5: three tubes beside a clock and a thermometer. 6: a cylinder blotted again and weighed at 2.66 g, with the formula for percentage change in mass.",
+  "description": [
+   "1 Cut cylinders with a cork borer: same diameter, one potato.",
+   "2 Trim to the same length; remove any skin.",
+   "3 Blot, then weigh.",
+   "4 One cylinder per solution, same volume; include distilled water.",
+   "5 Leave them all for the same time, at the same temperature.",
+   "6 Blot and weigh again; work out the percentage change in mass."
+  ],
+  "course": "biology",
+  "lesson": "Osmosis in potato tissue",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Osmosis in potato tissue"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"osmosisMethod\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every cylinder is left for the same time",
+    "ok": true,
+    "detail": "sameTimeForAll"
+   },
+   {
+    "name": "cylinders are blotted before each weighing",
+    "ok": true,
+    "detail": "blottedBeforeEachWeighing"
+   },
+   {
+    "name": "distilled water is one of the solutions",
+    "ok": true,
+    "detail": "includesWater"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-osmosis-variables": {
+  "title": "Variables in the osmosis investigation",
+  "caption": "The independent variable is the concentration of the solution; the dependent variable is the change in mass, calculated as a percentage. Control variables include the size of the potato pieces, the type of potato, the volume of solution, the time and the temperature.",
+  "alt": "Top left: five boiling tubes, from distilled water (0) to 1.0 mol/dm³ sugar solution, labelled independent variable. The cylinder in distilled water is longer than the rest; those in stronger solutions are shorter. Top right: a cylinder weighed before (2.50 g) and after (2.71 g), labelled dependent variable: percentage change in mass, +8.4%. Below: control variables as small pictures: two equal cylinders, one potato, a measuring cylinder, a clock and a thermometer.",
+  "description": [
+   "Independent variable: the concentration of the solution.",
+   "Dependent variable: percentage change in mass.",
+   "Control variables: same size cylinders, one potato, same volume, time and temperature."
+  ],
+  "course": "biology",
+  "lesson": "Osmosis in potato tissue",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Osmosis in potato tissue"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"osmosisVariables\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "in distilled water the cylinder gains water",
+    "ok": true,
+    "detail": "gainsInWater"
+   },
+   {
+    "name": "in the sugar solutions it loses water",
+    "ok": true,
+    "detail": "losesInStrong"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-leaf-section": {
+  "title": "A leaf in cross-section",
+  "caption": "From top to bottom: a waxy cuticle cuts water loss; the transparent upper epidermis lets light through; tall palisade mesophyll cells, packed with chloroplasts, do most of the photosynthesis; the spongy mesophyll has air spaces for gases to diffuse; a vein holds xylem and phloem; and the lower epidermis has stomata, each between two guard cells, where carbon dioxide enters and water vapour leaves.",
+  "alt": "A slice through a leaf. A thin yellow cuticle on top of a row of clear rectangular cells; below them a row of tall green cells full of chloroplast dots; below those, scattered round green cells with gaps between them and an oval vein holding large blue xylem cells above small orange phloem cells; at the bottom a row of clear cells with a gap between two small green guard cells: the stoma.",
+  "description": [
+   "Waxy cuticle: cuts water loss.",
+   "Upper epidermis: transparent.",
+   "Palisade mesophyll: tall cells full of chloroplasts.",
+   "Spongy mesophyll: rounded cells with air spaces.",
+   "Vein: xylem above, phloem below.",
+   "Lower epidermis with a stoma between two guard cells."
+  ],
+  "course": "biology",
+  "lesson": "Plant tissues and the leaf",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Plant tissues and the leaf"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"leafSection\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "10 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the palisade mesophyll lies above the spongy mesophyll",
+    "ok": true,
+    "detail": "palisadeAbove"
+   },
+   {
+    "name": "the stoma is in the lower epidermis",
+    "ok": true,
+    "detail": "stomaBelow"
+   },
+   {
+    "name": "the palisade cells hold more chloroplasts than the spongy cells",
+    "ok": true,
+    "detail": "moreChloroplastsOnTop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-plant-transport": {
+  "title": "Transport in a plant: xylem and phloem",
+  "caption": "The roots, stem and leaves form an organ system for transport. Xylem (blue) carries water and mineral ions up from the roots to the stem and leaves. Phloem (orange) carries dissolved sugars from the leaves both up, to growing tips and fruits, and down, to the roots.",
+  "alt": "A plant growing in soil, with roots below, a green stem, three leaves and a fruit at the top. A blue line runs up the stem from the roots with arrows pointing up and out into the leaves. An orange line beside it has arrows from a leaf going both up to the fruit and down to the roots.",
+  "description": [
+   "Xylem: water and mineral ions, up only.",
+   "Phloem: dissolved sugars, from the leaves up and down."
+  ],
+  "course": "biology",
+  "lesson": "Transport in plants",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transport in plants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"plantTransport\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "xylem carries water one way, up",
+    "ok": true,
+    "detail": "xylemOneWay"
+   },
+   {
+    "name": "phloem carries sugars both up and down",
+    "ok": true,
+    "detail": "phloemBothWays"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-potometer": {
+  "title": "A bubble potometer",
+  "caption": "A leafy shoot is sealed into a tube of water that leads to a narrow capillary tube. As the shoot takes up water, an air bubble in the capillary tube moves towards the shoot; the distance it moves along the scale in a set time gives the rate of water uptake. Water from the reservoir resets the bubble.",
+  "alt": "A leafy shoot pushed into a black seal at the top of a water-filled tube. The tube runs down and then along to the right as a long narrow capillary tube with a scale beneath it and a small air bubble inside. A funnel-shaped reservoir with a tap joins the tube near the shoot. An arrow above the bubble points left, towards the shoot.",
+  "description": [
+   "The leafy shoot takes up water.",
+   "The air bubble moves along the capillary tube, towards the shoot.",
+   "Read the distance moved on the scale in a set time.",
+   "The reservoir resets the bubble."
+  ],
+  "course": "biology",
+  "lesson": "Transpiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transpiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"potometer\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the bubble moves towards the shoot",
+    "ok": true,
+    "detail": "bubbleToShoot"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-stomata": {
+  "title": "Open and closed stomata",
+  "caption": "Seen from below, each stoma is a pore between two guard cells. When the guard cells take in water and swell, they bend apart and the stoma opens, usually in the light. When they lose water they straighten and the stoma closes, in the dark or when the plant is short of water.",
+  "alt": "Two views of the underside of a leaf, each a patch of jigsaw-shaped epidermis cells. On the left, two bean-shaped green guard cells bow apart around a dark open pore. On the right, the two guard cells lie straight against each other and the pore is closed.",
+  "description": [
+   "Open: guard cells swollen with water, bowed apart.",
+   "Closed: guard cells have lost water and lie straight."
+  ],
+  "course": "biology",
+  "lesson": "Plant tissues and the leaf",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Plant tissues and the leaf"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"stomata\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the open stoma is many times wider than the closed one",
+    "ok": true,
+    "detail": "openWider"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-transpiration-light": {
+  "title": "Light intensity and the rate of transpiration (example data)",
+  "caption": "Made-up example data. In darkness most stomata are closed and the rate of transpiration is low. As light intensity rises the stomata open wider and the rate rises steeply, then levels off at about 12 mm per minute once the stomata are fully open and another factor limits the rate.",
+  "alt": "A graph of the rate of transpiration, in millimetres per minute, against light intensity from 0 to 100 percent. A curve starts at 1 at zero light, rises steeply, then levels off near 12.",
+  "description": [
+   "At 0% light the rate is low, about 1 mm per minute: most stomata are closed.",
+   "The rate rises steeply as the light gets brighter and the stomata open.",
+   "Above about 70% the curve levels off near 12 mm per minute: the stomata are fully open."
+  ],
+  "course": "biology",
+  "lesson": "Transpiration",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transpiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "in darkness the rate is low but not zero",
+    "ok": true,
+    "detail": "1+11*(1-exp(-x/25)) at 0 = 1; expected 0.5–1.5"
+   },
+   {
+    "name": "in bright light the rate levels off near 12 mm per minute",
+    "ok": true,
+    "detail": "1+11*(1-exp(-x/25)) at 100 = 11.8; expected 11–12.5"
+   },
+   {
+    "name": "the rate rises steeply in dim light",
+    "ok": true,
+    "detail": "gradient 0.2949"
+   },
+   {
+    "name": "the curve is almost flat in bright light",
+    "ok": true,
+    "detail": "gradient 0.0120"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-transpiration-stream": {
+  "title": "The transpiration stream",
+  "caption": "Water enters a root hair cell from the soil by osmosis, is pulled up the xylem in the stem, moves into the mesophyll cells of the leaf, evaporates into the air spaces, and diffuses out of the stomata as water vapour. The loss from the leaves pulls more water up behind it.",
+  "alt": "A leaf cut open at the top, with round green mesophyll cells, and a stoma on its lower side with blue dots of water vapour drifting out. A blue xylem tube runs up a green stem from the soil into the leaf, with arrows pointing up. In the soil at the bottom a root hair cell joins the xylem, with arrows showing water moving in from the soil.",
+  "description": [
+   "Water enters the root hair cell from the soil.",
+   "It is pulled up the xylem.",
+   "It reaches the mesophyll cells and evaporates.",
+   "Water vapour diffuses out of the stoma."
+  ],
+  "course": "biology",
+  "lesson": "Transpiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transpiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"transpirationStream\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "water moves upwards from the root to the leaf",
+    "ok": true,
+    "detail": "upwards"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-amylase-method": {
+  "title": "Timing amylase at one pH",
+  "caption": "Warm the starch, buffer and amylase to the same temperature in a water bath. Mix the buffer and starch, add the amylase and start the timer. Every 10 seconds, test a drop of the mixture with iodine on a spotting tile, until the iodine no longer turns blue-black.",
+  "alt": "Six boxes in order: iodine drops on a spotting tile; warm starch, buffer and amylase in a water bath; mix buffer and starch, add amylase and start the timer; every 10 seconds add a drop to iodine; stop when the iodine stays orange-brown; repeat at other pH values.",
+  "description": [
+   "Put a drop of iodine solution in each dip of a spotting tile.",
+   "Warm the starch, the pH buffer and the amylase in a water bath until all are at the same temperature.",
+   "Mix the buffer with the starch, then add the amylase and start the timer at once.",
+   "Every 10 seconds, put a drop of the mixture onto a fresh drop of iodine, rinsing the glass rod each time.",
+   "When a drop no longer turns the iodine blue-black, all the starch has been broken down: record the time.",
+   "Repeat with a buffer of a different pH, using fresh solutions."
+  ],
+  "course": "biology",
+  "lesson": "Investigating amylase and pH",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Investigating amylase and pH"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-amylase-ph-graph": {
+  "title": "Rate of amylase activity at different pH",
+  "caption": "AQA's trial at 35 °C: the starch was broken down in 29 s at pH 5, 46 s at pH 6 and 160 s at pH 7, and not within 300 s at pH 8. As rates (1000 ÷ time) these are 34.5, 21.7 and 6.3, and under 3.3 at pH 8.",
+  "alt": "A graph of rate, 1000 divided by time in seconds, against pH from 5 to 8. Points: 34.5 at pH 5, 21.7 at pH 6, 6.3 at pH 7, and below 3.3 at pH 8. A curve of best fit falls as the pH rises.",
+  "description": [
+   "pH 5: 29 s, so the rate is 1000 ÷ 29 = 34.5.",
+   "pH 6: 46 s, rate 21.7.",
+   "pH 7: 160 s, rate 6.3.",
+   "pH 8: not finished in 300 s, so the rate was below 3.3.",
+   "Of the pH values tested, the amylase worked fastest at pH 5."
+  ],
+  "course": "biology",
+  "lesson": "Investigating amylase and pH",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Investigating amylase and pH"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the fit is close to the measured rate at pH 5 (34.5)",
+    "ok": true,
+    "detail": "36/(1+exp(2.2*(x-6.25))) at 5 = 33.84; expected 31–37"
+   },
+   {
+    "name": "the fit is close to the measured rate at pH 6 (21.7)",
+    "ok": true,
+    "detail": "36/(1+exp(2.2*(x-6.25))) at 6 = 22.83; expected 19–25"
+   },
+   {
+    "name": "at pH 8 the fit is below 3.3, as the starch was not broken down in 300 s",
+    "ok": true,
+    "detail": "36/(1+exp(2.2*(x-6.25))) at 8 = 0.75; expected 0–3.3"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-amylase-variables": {
+  "title": "Variables in the amylase investigation",
+  "caption": "The independent variable is the pH; the dependent variable is the time taken for the starch to be broken down, used to work out the rate. Temperature, the volumes and concentrations of starch and amylase, and the sampling interval are kept the same.",
+  "alt": "Three boxes: independent variable (pH of the buffer); dependent variable (time until no starch is left, then rate); control variables (temperature, volumes and concentrations of starch and amylase, sampling interval).",
+  "description": [
+   "Independent variable, the one you change: the pH of the buffer.",
+   "Dependent variable, the one you measure: time until no starch is left, then the rate.",
+   "Control variables, kept the same: temperature, volume and concentration of starch and amylase, sampling interval."
+  ],
+  "course": "biology",
+  "lesson": "Investigating amylase and pH",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Investigating amylase and pH"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-aerobic-cell": {
+  "title": "Aerobic respiration in a cell",
+  "caption": "Glucose and oxygen enter the cell from the blood. In the mitochondria they react in aerobic respiration, releasing energy; carbon dioxide and water are produced, and the carbon dioxide leaves the cell.",
+  "alt": "A round animal cell with a nucleus and four mitochondria. From the left, a pink arrow brings glucose and a blue arrow brings oxygen into the cell. On the right, a grey arrow takes carbon dioxide out and a blue arrow takes water out.",
+  "description": [
+   "In: glucose and oxygen.",
+   "In the mitochondria: aerobic respiration, releasing energy.",
+   "Out: carbon dioxide and water."
+  ],
+  "course": "biology",
+  "lesson": "Aerobic and anaerobic respiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Aerobic and anaerobic respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"respCell\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "glucose and oxygen go into the cell",
+    "ok": true,
+    "detail": "inputsIn"
+   },
+   {
+    "name": "carbon dioxide and water come out",
+    "ok": true,
+    "detail": "productsOut"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-anaerobic": {
+  "title": "Anaerobic respiration in muscle and in yeast",
+  "caption": "In muscle cells, anaerobic respiration turns glucose into lactic acid, which builds up in the cells. In yeast and plant cells it turns glucose into ethanol and carbon dioxide: fermentation, which makes bread rise and makes the alcohol in drinks.",
+  "alt": "Two panels. Left: three long striped muscle cells speckled with purple dots of lactic acid, headed glucose to lactic acid. Right: a conical flask of yellow liquid, with yeast cells at the bottom and bubbles of carbon dioxide rising, headed glucose to ethanol plus carbon dioxide.",
+  "description": [
+   "Muscle: glucose → lactic acid.",
+   "Yeast and plants: glucose → ethanol + carbon dioxide (fermentation)."
+  ],
+  "course": "biology",
+  "lesson": "Aerobic and anaerobic respiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Aerobic and anaerobic respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"anaerobicTwo\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "muscle makes one product, lactic acid",
+    "ok": true,
+    "detail": "muscleOneProduct"
+   },
+   {
+    "name": "yeast makes ethanol and carbon dioxide",
+    "ok": true,
+    "detail": "yeastTwoProducts"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-biomolecules": {
+  "title": "Building and breaking down large molecules",
+  "caption": "Glucose molecules join to make starch, glycogen and cellulose; one glycerol and three fatty acids join to make a lipid; amino acids join to make a protein. Synthesis needs energy from respiration; breakdown releases the small molecules again.",
+  "alt": "Three rows, each with a pair of arrows between left and right: three pink hexagons and a long chain of hexagons; an orange bar with three yellow zigzag tails beside it, and the same joined into one E-shaped molecule; four coloured beads and a long folded chain of beads.",
+  "description": [
+   "Glucose ⇄ starch, glycogen and cellulose.",
+   "Glycerol + 3 fatty acids ⇄ lipid.",
+   "Amino acids ⇄ protein."
+  ],
+  "course": "biology",
+  "lesson": "Metabolism",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"biomolecules\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a lipid has three fatty acids",
+    "ok": true,
+    "detail": "threeFattyAcids"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-breathing-chart": {
+  "title": "Breathing rate before, during and after exercise (example data)",
+  "caption": "Made-up example data: 14 breaths per minute at rest, 38 during exercise, 26 two minutes afterwards and 16 five minutes afterwards. Breathing stays fast for a while after exercise, to repay the oxygen debt.",
+  "alt": "A bar chart of breaths per minute. Resting: 14. During exercise: 38. 2 minutes later: 26. 5 minutes later: 16.",
+  "description": [
+   "At rest: 14 breaths per minute.",
+   "During exercise: 38.",
+   "2 minutes after: 26.",
+   "5 minutes after: 16."
+  ],
+  "course": "biology",
+  "lesson": "Respiration and exercise",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Respiration and exercise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "breathing is fastest during exercise",
+    "ok": true,
+    "detail": "computed exercise"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "bio-gcse-chloroplast": {
+  "title": "Light absorbed by a chloroplast",
+  "caption": "A palisade cell is packed with chloroplasts. Inside each chloroplast, stacks of membranes hold chlorophyll, which absorbs light. Because energy is taken in from the light, photosynthesis is endothermic.",
+  "alt": "On the left, a tall plant cell with a thick green wall, a central vacuole and chloroplasts round its edge. Dashed lines lead from one chloroplast to an enlarged oval chloroplast on the right, which contains stacks of green chlorophyll membranes. Three yellow arrows of light point down into it.",
+  "description": [
+   "A palisade cell with many chloroplasts.",
+   "One chloroplast, enlarged: stacks of chlorophyll.",
+   "Light energy goes in: photosynthesis is endothermic."
+  ],
+  "course": "biology",
+  "lesson": "Photosynthesis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"palisadeCell\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "light energy goes into the chloroplast",
+    "ok": true,
+    "detail": "lightIntoChloroplast"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-energy-uses": {
+  "title": "What the energy from respiration is used for",
+  "caption": "The energy transferred by respiration supplies every living process: building larger molecules from smaller ones, movement, and keeping warm.",
+  "alt": "Three panels: small coloured beads joining into a chain (building larger molecules); a running stick figure (movement); and a thermometer with heat waves (keeping warm).",
+  "description": [
+   "Building larger molecules.",
+   "Movement.",
+   "Keeping warm."
+  ],
+  "course": "biology",
+  "lesson": "Aerobic and anaerobic respiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Aerobic and anaerobic respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"energyUses\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three uses of the energy",
+    "ok": true,
+    "detail": "threeUses"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-glucose-uses": {
+  "title": "How a plant uses its glucose",
+  "caption": "The glucose made in photosynthesis is used for respiration, converted into insoluble starch for storage, made into fats and oils (stored in seeds), made into cellulose to strengthen cell walls, and made into amino acids, using nitrate ions from the soil, which are joined to make proteins.",
+  "alt": "A pink glucose hexagon in the centre with five arrows leading out: to a mitochondrion (respiration), three starch grains (starch), a seed with yellow oil droplets (fats and oils), a mesh of cell wall fibres (cellulose), and a chain of coloured beads (amino acids), with nitrate ions coming in from a strip of soil.",
+  "description": [
+   "Respiration: releases energy.",
+   "Starch: insoluble, for storage.",
+   "Fats and oils: stored in seeds.",
+   "Cellulose: strengthens cell walls.",
+   "Amino acids, with nitrate ions from the soil: made into proteins."
+  ],
+  "course": "biology",
+  "lesson": "Photosynthesis",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Metabolism"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: Metabolism",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"glucoseUses\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "five uses of glucose",
+    "ok": true,
+    "detail": "fiveUses"
+   },
+   {
+    "name": "making amino acids needs nitrate ions",
+    "ok": true,
+    "detail": "proteinNeedsNitrate"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-greenhouse": {
+  "title": "A commercial greenhouse",
+  "caption": "Growers control the limiting factors in a greenhouse: the glass lets light in and traps heat, lamps add light, and a heater keeps it warm and (if it burns paraffin) adds carbon dioxide. Each extra costs money, so growers add only what raises the rate enough to pay for itself.",
+  "alt": "A glass greenhouse with rows of young plants. Two lamps hang from the roof shining down, and a heater stands in the corner giving off heat and small grey bubbles of carbon dioxide.",
+  "description": [
+   "Glass: lets light in, keeps heat in.",
+   "Lamps: extra light.",
+   "Heater: warmth, and carbon dioxide.",
+   "Plants grow faster, but each factor costs money."
+  ],
+  "course": "biology",
+  "lesson": "The rate of photosynthesis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The rate of photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"greenhouse\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the greenhouse controls light, temperature and carbon dioxide",
+    "ok": true,
+    "detail": "threeFactors"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-inverse-square": {
+  "title": "The inverse square law for light",
+  "caption": "Light spreads out from a lamp. At twice the distance, the same light covers four times the area, so the light intensity is a quarter. Light intensity is inversely proportional to the square of the distance.",
+  "alt": "A small lamp on the left with a cone of light spreading to the right. A small pink screen stands at distance d, and a screen twice as tall stands at distance 2d. On the right, face-on views: the near screen is one small square; the far screen is a square of four such squares.",
+  "description": [
+   "At distance d the light falls on one square.",
+   "At distance 2d the same light covers four squares.",
+   "So the light intensity is a quarter."
+  ],
+  "course": "biology",
+  "lesson": "The rate of photosynthesis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The rate of photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"inverseSquare\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "twice the distance spreads the light over four times the area",
+    "ok": true,
+    "detail": "quarter"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-lactic-acid": {
+  "title": "Lactic acid and the oxygen debt",
+  "caption": "During hard exercise the leg muscles respire anaerobically and lactic acid builds up. Afterwards the blood carries the lactic acid to the liver, which converts it back into glucose; the extra oxygen this needs is the oxygen debt, taken in by deep breathing.",
+  "alt": "An outline of a person with red leg muscles speckled with purple dots of lactic acid. A dashed red line of blood leads from the leg muscles up to the liver. The lungs and heart are shown in the chest.",
+  "description": [
+   "Lactic acid builds up in the working muscles.",
+   "The blood carries it to the liver.",
+   "The liver converts it to glucose, using extra oxygen."
+  ],
+  "course": "biology",
+  "lesson": "Respiration and exercise",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Respiration and exercise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"lacticLiver\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lactic acid is carried up to the liver",
+    "ok": true,
+    "detail": "liverAboveMuscles"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-limiting-factors": {
+  "title": "Light intensity, carbon dioxide and the rate of photosynthesis",
+  "caption": "Illustrative curves. At low light intensity both lines rise together: light is the limiting factor. At high light intensity each line levels off, and the line with more carbon dioxide levels off higher: there, carbon dioxide concentration is the limiting factor.",
+  "alt": "A graph of the rate of photosynthesis against light intensity with two curves. Both rise steeply together from the origin. The curve labelled high carbon dioxide levels off at about 40; the curve labelled low carbon dioxide levels off at about 20.",
+  "description": [
+   "Both curves rise together at low light intensity: light is limiting.",
+   "The low carbon dioxide curve levels off at about 20.",
+   "The high carbon dioxide curve levels off higher, at about 40: carbon dioxide was limiting."
+  ],
+  "course": "biology",
+  "lesson": "The rate of photosynthesis",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The rate of photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "with more carbon dioxide the rate levels off higher",
+    "ok": true,
+    "detail": "40*(1-exp(-x/40)) at 100 = 36.72; expected 35–40"
+   },
+   {
+    "name": "with less carbon dioxide the rate levels off near 20",
+    "ok": true,
+    "detail": "20*(1-exp(-x/20)) at 100 = 19.87; expected 19–20"
+   },
+   {
+    "name": "at low light both curves rise steeply",
+    "ok": true,
+    "detail": "gradient 0.7788"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-oxygen-debt": {
+  "title": "Oxygen uptake before, during and after exercise",
+  "caption": "Illustrative curve. At rest oxygen uptake is low. When exercise starts it rises, but takes time to meet the muscles' demand, so they also respire anaerobically. When exercise stops, uptake stays high for several minutes and falls slowly: this extra oxygen repays the oxygen debt.",
+  "alt": "A graph of oxygen uptake against time in minutes. It is flat and low from 0 to 2 minutes, rises quickly to a high level during exercise from 2 to 10 minutes, then after exercise stops at 10 minutes falls gradually back to the resting level by about 20 minutes.",
+  "description": [
+   "0 to 2 minutes: resting, low uptake.",
+   "2 to 10 minutes: exercise; uptake rises to a high level.",
+   "After 10 minutes: exercise stops, but uptake stays high and falls slowly: repaying the oxygen debt."
+  ],
+  "course": "biology",
+  "lesson": "Respiration and exercise",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Respiration and exercise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "uptake is still high just after exercise stops",
+    "ok": true,
+    "detail": "0.3+2.2*exp(-(x-10)/2.5) at 10 = 2.5; expected 2.4–2.6"
+   },
+   {
+    "name": "it falls back to the resting level",
+    "ok": true,
+    "detail": "0.3+2.2*exp(-(x-10)/2.5) at 20 = 0.34; expected 0.3–0.4"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-photosynthesis-inputs": {
+  "title": "What goes into and out of a leaf in photosynthesis",
+  "caption": "Light from the Sun transfers energy to the chloroplasts in the leaf. Carbon dioxide diffuses in from the air and water arrives from the roots up the stem; glucose is made in the leaf and oxygen diffuses out.",
+  "alt": "A plant growing in soil with the Sun at the top left. A yellow dashed arrow runs from the Sun to the leaf. A grey arrow brings carbon dioxide from the air into the leaf, a blue arrow carries water up the stem into it, and a blue arrow leads oxygen out of it. Inside the leaf are green chloroplasts and a small pink hexagon of glucose.",
+  "description": [
+   "Light: from the Sun to the leaf.",
+   "Carbon dioxide: in from the air.",
+   "Water: up from the roots.",
+   "Inside the leaf the chloroplasts make glucose.",
+   "Oxygen: out into the air."
+  ],
+  "course": "biology",
+  "lesson": "Photosynthesis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"photoInputs\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "light goes into the leaf",
+    "ok": true,
+    "detail": "lightIn"
+   },
+   {
+    "name": "carbon dioxide goes into the leaf",
+    "ok": true,
+    "detail": "co2In"
+   },
+   {
+    "name": "oxygen comes out of the leaf",
+    "ok": true,
+    "detail": "oxygenOut"
+   },
+   {
+    "name": "water travels up to the leaf",
+    "ok": true,
+    "detail": "waterUp"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-photosynthesis-temperature": {
+  "title": "Temperature and the rate of photosynthesis",
+  "caption": "Illustrative curve. The rate rises with temperature up to an optimum, here about 37 °C, as the enzyme-controlled reactions speed up. Above the optimum the enzymes denature and the rate falls steeply.",
+  "alt": "A graph of the rate of photosynthesis against temperature from 0 to 60 degrees Celsius. The curve rises gradually to a peak at about 37 degrees, then falls steeply to almost zero by 55 degrees.",
+  "description": [
+   "The rate rises gradually as temperature increases.",
+   "It peaks at the optimum, about 37 °C.",
+   "Above that the enzymes denature and the rate falls steeply."
+  ],
+  "course": "biology",
+  "lesson": "The rate of photosynthesis",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The rate of photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the rate is highest at the optimum",
+    "ok": true,
+    "detail": "30*exp(-(x-37)^2/(2*12^2)) at 37 = 30; expected 29.9–30.1"
+   },
+   {
+    "name": "well above the optimum the rate falls almost to zero",
+    "ok": true,
+    "detail": "30*exp(-(x-37)^2/(2*7^2)) at 55 = 1.1; expected 0–2"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-pondweed": {
+  "title": "Measuring the rate of photosynthesis with pondweed",
+  "caption": "Pondweed in a tube of water gives off bubbles of oxygen as it photosynthesises. A lamp is placed at a measured distance on a metre ruler; counting the bubbles each minute at different distances shows how light intensity affects the rate. A beaker of water around the tube absorbs heat from the lamp, so the temperature stays the same.",
+  "alt": "A lamp on the left shining to the right. On the right, a boiling tube of water with a sprig of pondweed inside stands in a beaker of water, and small bubbles rise from the cut stem. A metre ruler runs along the bottom from the lamp to the tube, with a double-headed arrow marking the distance.",
+  "description": [
+   "The lamp is the light source.",
+   "The ruler measures its distance from the pondweed.",
+   "The beaker of water keeps the temperature steady.",
+   "Count the oxygen bubbles each minute."
+  ],
+  "course": "biology",
+  "lesson": "The rate of photosynthesis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The rate of photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pondweed\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the ruler measures the distance from lamp to pondweed",
+    "ok": true,
+    "detail": "rulerSpans"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-urea": {
+  "title": "Excess protein becomes urea",
+  "caption": "Excess amino acids are broken down in the liver, making urea. The urea is carried in the blood to the kidneys, which filter it into the urine, stored in the bladder until it is released.",
+  "alt": "An enlarged view of the torso: a brown liver, with green dots of urea and an arrow leading down to two bean-shaped kidneys, joined by tubes to a yellow bladder below.",
+  "description": [
+   "Liver: makes urea from excess amino acids.",
+   "Kidneys: filter urea into urine.",
+   "Bladder: stores urine."
+  ],
+  "course": "biology",
+  "lesson": "Metabolism",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"ureaPath\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "urea goes from the liver to the kidneys to the bladder",
+    "ok": true,
+    "detail": "liverFirst"
    },
    {
     "name": "the picture makes at least one checked claim",

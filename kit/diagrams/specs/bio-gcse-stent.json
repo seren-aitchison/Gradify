@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-stent",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Coronary heart disease",
+ "title": "Fitting a stent",
+ "caption": "A narrowed coronary artery is opened with a stent: a mesh tube on a deflated balloon is threaded to the narrowing, the balloon is inflated to open the stent and squash the fatty material against the wall, and the balloon is removed, leaving the stent to hold the artery open.",
+ "alt": "Three lengths of artery, one above the other. In the first, yellow fatty material bulges in from both walls, leaving a narrow gap. In the second, a wire carries a folded zigzag stent around a thin balloon into the gap. In the third, the zigzag stent lines the artery, the fatty material is pressed flat against the walls and a long red arrow passes through.",
+ "description": [
+  "1: fatty material narrows the artery.",
+  "2: a stent on a balloon is threaded in and the balloon inflated.",
+  "3: the stent stays, holding the artery open so blood flows freely."
+ ],
+ "template": "stent",
+ "labels": [
+  "fatty material",
+  "artery wall",
+  "balloon",
+  "stent"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "opensArtery",
+   "text": "the stent leaves the artery more than twice as wide open"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "bio-gcse-drawing-rules",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Observing cells with a light microscope",
+ "title": "Making a scientific drawing",
+ "caption": "A good biological drawing is made in pencil with clear, unbroken lines and no shading. Label lines are drawn with a ruler and don't cross. The drawing has a title and states the magnification or a scale bar.",
+ "alt": "Two drawings of the same onion cells side by side. Left, a good drawing: clean single pencil outlines, ruled label lines that don't cross to cell wall, nucleus and cytoplasm, the title 'Onion epidermis cells' and '×400' below. Right, a poor drawing: sketchy doubled lines, shaded cells, curved label lines crossing each other, labels for ribosomes and mitochondria, and no title or magnification.",
+ "description": [
+  "Good: a title, clear pencil lines, ruled label lines that don't cross, the magnification.",
+  "Poor: sketchy lines, shading, crossing label lines, labels for parts too small to see, no title or magnification."
+ ],
+ "template": "drawingRules",
+ "labels": [
+  "title",
+  "pencil",
+  "magnification",
+  "shading"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "goodLinesDontCross",
+   "text": "the good drawing's label lines don't cross; the poor drawing's do"
+  },
+  {
+   "type": "fact",
+   "id": "goodHasTitleAndMag",
+   "text": "the good drawing has a title and magnification"
+  }
+ ]
+}

@@ -30,7 +30,7 @@ export const PUBLISH = {
   folders: ["assets", "kit", "sitemaps",
     // search pages written by scripts/build-seo.mjs (SEO_FOLDERS there)
     "tools", "guides", "compare", "glossary", "templates", "topics", "study-plan", "pdf-to-flashcards", "lecture-notes-to-mind-map", "notes-to-cheat-sheet",
-    "checklists", "vs", "questions", "exam-traps", "exam-boards", "exam-prep", "subjects", "revision", "library", "changelog", "youtube-to-flashcards", "notes-to-study-chant", "notes-to-flashcards", "powerpoint-to-flashcards", "study-guide-maker", "what-is-a-good-gpa", ".well-known", "terms", "research", "lessons", "features"],
+    "checklists", "vs", "questions", "exam-traps", "exam-boards", "exam-prep", "subjects", "revision", "library", "changelog", "youtube-to-flashcards", "notes-to-study-chant", "notes-to-flashcards", "powerpoint-to-flashcards", "study-guide-maker", "what-is-a-good-gpa", "how-to-take-notes", ".well-known", "terms", "research", "lessons", "features"],
   subsite: /^[a-z]+gradify$/,
 };
 
@@ -127,46 +127,54 @@ export async function build(out, { root = REPO, files = tracked(root) } = {}) {
 // Each module's import.meta.url is rewritten to its original address, so the data, styles and vendor files it finds
 // relative to itself are found exactly as they are in the repository.
 export const BUNDLE_DIR = "kit/bundle";
+// pages that are one app module rather than a course: app.html (the dashboard) loads about 160 modules unbundled
+const BUNDLED_APPS = ["kit/app/main.js"];
 const MODULE_SCRIPT = /<script type="module"(?: src="([^"]+)")?>([\s\S]*?)<\/script>\s*/g;
 export async function bundlePages(out, { root = REPO, publish }) {
   const entries = {}, sources = {};
   for (const f of publish.filter((x) => x.endsWith(".html"))) {
     const html = await readFile(join(root, f), "utf8"), dir = posix.dirname(f);
-    if (!/<script type="module">[^<]*kit\/course\/course\.js/.test(html)) continue;   // a course page
+    const course = /<script type="module">[^<]*kit\/course\/course\.js/.test(html);
+    if (!course && ![...html.matchAll(MODULE_SCRIPT)].some(([, src]) => src && BUNDLED_APPS.includes(target(f, src)))) continue;   // a course page, or an app below
     const parts = [...html.matchAll(MODULE_SCRIPT)].map(([, src, body]) => (src ? `import ${JSON.stringify(`/${target(f, src)}`)};` : body.replace(/(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.{1,2}\/[^"']+)\2/g, (m, pre, q, ref) => `${pre}${q}/${target(f, ref)}${q}`)));
     if (!parts.length) continue;
-    const name = dir.replace(/\/course$/, "").replace(/\//g, "-") || "course";
+    const name = course ? dir.replace(/\/course$/, "").replace(/\//g, "-") || "course" : [dir === "." ? "" : dir.replace(/\//g, "-"), posix.basename(f, ".html")].filter(Boolean).join("-");
     // each script stays its own module, run in the page's order
     parts.forEach((code, i) => { sources[`${name}/${i}.js`] = code; });
     sources[`${name}.js`] = parts.map((_, i) => `import "./${name}/${i}.js";`).join("\n");
-    entries[name] = { page: f, entry: `page:${name}.js` };
+    entries[name] = { page: f, entry: `page:${name}.js`, group: course ? "course" : "app" };
   }
   if (!Object.keys(entries).length) return [];
   const kitRoot = join(root, "kit") + sep;
-  const result = await esbuild({
-    entryPoints: Object.fromEntries(Object.entries(entries).map(([n, e]) => [n, e.entry])),
-    bundle: true, splitting: true, format: "esm", minify: true, legalComments: "none", target: "es2020",
-    outdir: join(out, BUNDLE_DIR), entryNames: "[name]-[hash]", chunkNames: "c-[hash]", metafile: true, write: true,
-    absWorkingDir: root, logLevel: "silent", external: ["node:*"],   // a node: import only runs under Node (tests, scripts)
-    plugins: [{
-      name: "gradify-pages",
-      setup(b) {
-        b.onResolve({ filter: /^page:/ }, (a) => ({ path: a.path.slice(5), namespace: "page" }));
-        b.onResolve({ filter: /^\.\// , namespace: "page" }, (a) => ({ path: posix.join(posix.dirname(a.importer), a.path), namespace: "page" }));
-        b.onResolve({ filter: /^\//, namespace: "page" }, (a) => ({ path: join(root, a.path.slice(1)) }));
-        b.onLoad({ filter: /.*/, namespace: "page" }, (a) => ({ contents: sources[a.path], loader: "js", resolveDir: root }));
-        // a module finds its files relative to where it lives in the repository, not where its chunk is published
-        b.onLoad({ filter: /\.js$/ }, async (a) => {
-          if (!a.path.startsWith(kitRoot) && a.path !== join(root, "gradify.config.js")) return undefined;
-          const src = await readFile(a.path, "utf8");
-          if (!src.includes("import.meta.url")) return undefined;
-          const rel = relative(join(out, BUNDLE_DIR), join(out, relative(root, a.path))).split(sep).join("/");
-          return { contents: src.replace(/\bimport\.meta\.url\b/g, `new URL(${JSON.stringify(rel)}, import.meta.url).href`), loader: "js" };
-        });
-      },
-    }],
-  });
-  const outputs = result.metafile.outputs, made = [];
+  // course pages and app pages are bundled apart: in one build their few shared modules split each page into ~50 chunks
+  const outputs = {};
+  for (const group of new Set(Object.values(entries).map((e) => e.group))) {
+    const result = await esbuild({
+      entryPoints: Object.fromEntries(Object.entries(entries).filter(([, e]) => e.group === group).map(([n, e]) => [n, e.entry])),
+      bundle: true, splitting: true, format: "esm", minify: true, legalComments: "none", target: "es2020",
+      outdir: join(out, BUNDLE_DIR), entryNames: "[name]-[hash]", chunkNames: "c-[hash]", metafile: true, write: true,
+      absWorkingDir: root, logLevel: "silent", external: ["node:*"],   // a node: import only runs under Node (tests, scripts)
+      plugins: [{
+        name: "gradify-pages",
+        setup(b) {
+          b.onResolve({ filter: /^page:/ }, (a) => ({ path: a.path.slice(5), namespace: "page" }));
+          b.onResolve({ filter: /^\.\// , namespace: "page" }, (a) => ({ path: posix.join(posix.dirname(a.importer), a.path), namespace: "page" }));
+          b.onResolve({ filter: /^\//, namespace: "page" }, (a) => ({ path: join(root, a.path.slice(1)) }));
+          b.onLoad({ filter: /.*/, namespace: "page" }, (a) => ({ contents: sources[a.path], loader: "js", resolveDir: root }));
+          // a module finds its files relative to where it lives in the repository, not where its chunk is published
+          b.onLoad({ filter: /\.js$/ }, async (a) => {
+            if (!a.path.startsWith(kitRoot) && a.path !== join(root, "gradify.config.js")) return undefined;
+            const src = await readFile(a.path, "utf8");
+            if (!src.includes("import.meta.url")) return undefined;
+            const rel = relative(join(out, BUNDLE_DIR), join(out, relative(root, a.path))).split(sep).join("/");
+            return { contents: src.replace(/\bimport\.meta\.url\b/g, `new URL(${JSON.stringify(rel)}, import.meta.url).href`), loader: "js" };
+          });
+        },
+      }],
+    });
+    Object.assign(outputs, result.metafile.outputs);
+  }
+  const made = [];
   for (const [file, o] of Object.entries(outputs)) {
     const rel = relative(out, resolve(root, file)).split(sep).join("/");
     made.push([rel, createHash("sha256").update(await readFile(join(out, rel))).digest("hex")]);
@@ -181,6 +189,7 @@ export async function bundlePages(out, { root = REPO, publish }) {
     html = html.replace(/<meta http-equiv="Content-Security-Policy" content="[^"]*">/, "");
     // the preload list of every source module (scripts/preload-modules.mjs) is for the unbundled page
     html = html.replace(/\s*<!-- module-preload:[\s\S]*?<!-- \/module-preload -->/, "");
+    html = html.replace(/\s*<link rel="modulepreload" href="[^"]*">/g, "");   // a source module's preload, now inside the bundle
     let first = true;
     html = html.replace(MODULE_SCRIPT, () => {
       if (!first) return "";

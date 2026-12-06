@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-biomolecules",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Metabolism",
+ "title": "Building and breaking down large molecules",
+ "caption": "Glucose molecules join to make starch, glycogen and cellulose; one glycerol and three fatty acids join to make a lipid; amino acids join to make a protein. Synthesis needs energy from respiration; breakdown releases the small molecules again.",
+ "alt": "Three rows, each with a pair of arrows between left and right: three pink hexagons and a long chain of hexagons; an orange bar with three yellow zigzag tails beside it, and the same joined into one E-shaped molecule; four coloured beads and a long folded chain of beads.",
+ "description": [
+  "Glucose ⇄ starch, glycogen and cellulose.",
+  "Glycerol + 3 fatty acids ⇄ lipid.",
+  "Amino acids ⇄ protein."
+ ],
+ "template": "biomolecules",
+ "labels": [
+  "glucose",
+  "starch, glycogen and cellulose",
+  "glycerol",
+  "fatty acids",
+  "lipid",
+  "amino acids",
+  "protein"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeFattyAcids",
+   "text": "a lipid has three fatty acids"
+  }
+ ]
+}

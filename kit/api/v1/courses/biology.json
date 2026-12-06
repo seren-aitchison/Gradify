@@ -2453,6 +2453,21 @@
      "module": "Cell biology"
     },
     {
+     "id": "u15-24",
+     "title": "Observing cells with a light microscope",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-25",
+     "title": "Antiseptics and zones of inhibition",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-26",
+     "title": "Osmosis in potato tissue",
+     "module": "Cell biology"
+    },
+    {
      "id": "u15-13",
      "title": "Organisation and the digestive system",
      "module": "Organisation"
@@ -2486,6 +2501,71 @@
      "id": "u15-19",
      "title": "Blood",
      "module": "Organisation"
+    },
+    {
+     "id": "u15-20",
+     "title": "Coronary heart disease",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-21",
+     "title": "Health and disease",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-22",
+     "title": "Risk factors and non-communicable diseases",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-23",
+     "title": "Cancer",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-27",
+     "title": "Plant tissues and the leaf",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-28",
+     "title": "Transport in plants",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-29",
+     "title": "Transpiration",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-30",
+     "title": "Investigating amylase and pH",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-31",
+     "title": "Photosynthesis",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-32",
+     "title": "The rate of photosynthesis",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-33",
+     "title": "Aerobic and anaerobic respiration",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-34",
+     "title": "Respiration and exercise",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-35",
+     "title": "Metabolism",
+     "module": "Bioenergetics"
     }
    ]
   }

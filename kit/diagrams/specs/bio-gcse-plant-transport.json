@@ -1,0 +1,34 @@
+{
+ "id": "bio-gcse-plant-transport",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Transport in plants",
+ "title": "Transport in a plant: xylem and phloem",
+ "caption": "The roots, stem and leaves form an organ system for transport. Xylem (blue) carries water and mineral ions up from the roots to the stem and leaves. Phloem (orange) carries dissolved sugars from the leaves both up, to growing tips and fruits, and down, to the roots.",
+ "alt": "A plant growing in soil, with roots below, a green stem, three leaves and a fruit at the top. A blue line runs up the stem from the roots with arrows pointing up and out into the leaves. An orange line beside it has arrows from a leaf going both up to the fruit and down to the roots.",
+ "description": [
+  "Xylem: water and mineral ions, up only.",
+  "Phloem: dissolved sugars, from the leaves up and down."
+ ],
+ "template": "plantTransport",
+ "labels": [
+  "roots",
+  "stem",
+  "leaves",
+  "xylem",
+  "phloem"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "xylemOneWay",
+   "text": "xylem carries water one way, up"
+  },
+  {
+   "type": "fact",
+   "id": "phloemBothWays",
+   "text": "phloem carries sugars both up and down"
+  }
+ ]
+}

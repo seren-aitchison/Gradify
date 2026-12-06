@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-narrowed-artery",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Coronary heart disease",
+ "title": "A healthy and a narrowed coronary artery",
+ "caption": "Cut across, a healthy coronary artery has a wide lumen for blood to flow through. In coronary heart disease fatty material has built up inside the artery wall, leaving a lumen less than half as wide, so much less blood can flow.",
+ "alt": "Two circles side by side, each a cross-section of an artery with a pink wall. In the left one the red lumen fills the inside. In the right one a thick yellow layer of fatty material fills most of the inside, leaving a small red lumen off to one side.",
+ "description": [
+  "Healthy: the lumen is wide.",
+  "Coronary heart disease: fatty material fills much of the inside.",
+  "The narrow lumen lets much less blood through."
+ ],
+ "template": "arterySection",
+ "labels": [
+  "artery wall",
+  "lumen",
+  "fatty material"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "narrower",
+   "text": "the lumen is less than half as wide in coronary heart disease"
+  }
+ ]
+}

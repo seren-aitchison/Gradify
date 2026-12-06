@@ -117,5 +117,6 @@ export const CONCEPTS = {
     // School 15: GCSE Biology (lessons written at GCSE level, reached through qualification tracks)
     "u15/Cell biology": [CELLS],
     "u15/Organisation": ["u15/Cell biology"],
+    "u15/Bioenergetics": ["u15/Organisation"],
   },
 };
