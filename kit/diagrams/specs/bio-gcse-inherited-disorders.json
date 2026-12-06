@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-inherited-disorders",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Inherited disorders and sex determination",
+ "title": "Two inherited disorders",
+ "caption": "Polydactyly, having an extra finger or toe, is caused by a dominant allele. Cystic fibrosis is caused by a recessive allele: it affects cell membranes and causes thick mucus to build up in the lungs.",
+ "alt": "Left: a hand with six fingers, the extra one outlined. Right: a pair of lungs on the windpipe, with blobs of green mucus inside.",
+ "description": [
+  "Polydactyly: an extra finger; dominant allele.",
+  "Cystic fibrosis: thick mucus in the lungs; recessive allele."
+ ],
+ "template": "inheritedDisorders",
+ "labels": [
+  "polydactyly",
+  "cystic fibrosis",
+  "mucus"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "polyDominant",
+   "text": "polydactyly is dominant"
+  },
+  {
+   "type": "fact",
+   "id": "cfRecessive",
+   "text": "cystic fibrosis is recessive"
+  }
+ ]
+}

@@ -5,11 +5,11 @@
  "unit": "u15",
  "lesson": "Bacterial diseases",
  "title": "Gonorrhoea: spread, symptoms and control",
- "caption": "Gonorrhoea is a sexually transmitted disease caused by a bacterium. It causes a thick yellow or green discharge and pain when urinating. It is treated with antibiotics, though many strains are now resistant to penicillin, and condoms reduce its spread.",
- "alt": "A box labelled gonorrhoea, a bacterium, linked to three boxes: spread (sexual contact); symptoms (thick yellow or green discharge, pain when urinating); control (antibiotics, condoms).",
+ "caption": "Gonorrhoea is a sexually transmitted disease caused by a bacterium. Symptoms include a thick discharge, yellow or green, and pain when urinating. It is treated with antibiotics, though many strains are now resistant to penicillin, and condoms reduce its spread.",
+ "alt": "A box labelled gonorrhoea, a bacterium, linked to three boxes: spread (sexual contact); symptoms (a thick discharge, yellow or green; pain when urinating); control (antibiotics, condoms).",
  "description": [
   "It is spread by sexual contact: it is a sexually transmitted disease.",
-  "Symptoms: a thick yellow or green discharge from the vagina or penis, and pain when urinating.",
+  "Symptoms: a thick discharge, coloured yellow or green, from the vagina or penis, and pain when urinating.",
   "Control: treatment with antibiotics (many strains now resist penicillin), and condoms to stop it spreading."
  ],
  "layout": "grid",
@@ -33,7 +33,7 @@
   {
    "id": "b",
    "label": "symptoms",
-   "sub": "yellow or green discharge; pain urinating",
+   "sub": "thick discharge; pain urinating",
    "tone": "a2",
    "col": 1,
    "row": 1

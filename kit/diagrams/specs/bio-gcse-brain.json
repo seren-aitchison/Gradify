@@ -1,0 +1,34 @@
+{
+ "id": "bio-gcse-brain",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The brain",
+ "title": "Three parts of the brain",
+ "caption": "The cerebral cortex is the folded outer layer, used for thinking, speech and decision-making. The cerebellum, at the back, coordinates muscle activity and balance. The medulla, at the base, controls automatic activities such as breathing and heart rate.",
+ "alt": "A side view of the brain, front on the left. The large folded cerebral cortex covers the top; the striped cerebellum sits below it at the back; the medulla runs down from the base into the spinal cord.",
+ "description": [
+  "Cerebral cortex: the large, folded outer layer.",
+  "Cerebellum: at the back, below the cortex.",
+  "Medulla: at the base, joining the spinal cord."
+ ],
+ "template": "brain",
+ "labels": [
+  "cerebral cortex",
+  "cerebellum",
+  "medulla",
+  "spinal cord"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "cerebellumAtBack",
+   "text": "the cerebellum is at the back, below the cortex"
+  },
+  {
+   "type": "fact",
+   "id": "medullaAtBase",
+   "text": "the medulla is at the base of the brain"
+  }
+ ]
+}

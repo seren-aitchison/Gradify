@@ -1,0 +1,33 @@
+{
+ "id": "bio-gcse-adult-cloning",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cloning",
+ "title": "Adult cell cloning",
+ "caption": "1: a skin cell is taken from sheep A. 2: an egg cell from sheep B has its nucleus removed. 3: A's nucleus goes into the empty egg. 4: an electric shock starts it dividing. 5: the embryo goes into the womb of host mother C. 6: the lamb is a clone of sheep A.",
+ "alt": "Six numbered panels. A black-faced sheep and a skin cell with a nucleus; a pale-faced sheep and an egg cell with its nucleus being drawn out by a needle; a nucleus moving into an empty egg; the egg between two lightning bolts; a ball of cells and a host sheep with its womb shaded; a black-faced sheep beside a black-faced lamb.",
+ "description": [
+  "Skin cell from A.",
+  "Egg from B, nucleus removed.",
+  "A's nucleus in.",
+  "Electric shock.",
+  "Embryo into C's womb.",
+  "Lamb: a clone of A."
+ ],
+ "template": "adultCloning",
+ "labels": [
+  "skin cell",
+  "egg cell",
+  "electric shock",
+  "embryo",
+  "womb"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "cloneOfDonor",
+   "text": "the clone matches the nucleus donor"
+  }
+ ]
+}

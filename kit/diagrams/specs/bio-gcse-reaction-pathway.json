@@ -1,0 +1,68 @@
+{
+ "id": "bio-gcse-reaction-pathway",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Measuring reaction time",
+ "title": "From seeing the ruler fall to catching it",
+ "caption": "Light from the falling ruler is detected by receptors in the eyes. Impulses travel along sensory neurones to the brain, which sends impulses along motor neurones to the muscles of the hand.",
+ "alt": "Five boxes in a line: stimulus (ruler falls); receptors (in the eyes); coordinator (the brain); effectors (hand muscles); response (fingers close on the ruler).",
+ "description": [
+  "Stimulus: the ruler starts to fall.",
+  "Receptors in the eyes detect it, and impulses travel along sensory neurones.",
+  "The brain processes the information and sends impulses along motor neurones.",
+  "The muscles of the hand contract.",
+  "The fingers close and catch the ruler."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "stimulus",
+   "sub": "the ruler starts to fall",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "receptors",
+   "sub": "light-sensitive cells in the eyes",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "coordinator",
+   "sub": "the brain (CNS)",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "effectors",
+   "sub": "muscles in the hand",
+   "tone": "a3"
+  },
+  {
+   "id": "e",
+   "label": "response",
+   "sub": "fingers close on the ruler",
+   "tone": "a5"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  },
+  {
+   "from": "d",
+   "to": "e"
+  }
+ ]
+}

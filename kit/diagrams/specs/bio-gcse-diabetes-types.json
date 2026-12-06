@@ -1,0 +1,51 @@
+{
+ "id": "bio-gcse-diabetes-types",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Diabetes",
+ "title": "Type 1 and Type 2 diabetes",
+ "caption": "In Type 1 diabetes the pancreas doesn't make enough insulin. In Type 2 diabetes the body's cells no longer respond properly to insulin.",
+ "alt": "A box labelled diabetes linked to two boxes: Type 1 (pancreas makes too little insulin; treated with insulin injections); Type 2 (cells don't respond to insulin; treated with diet and exercise; obesity is a risk factor).",
+ "description": [
+  "Type 1: the pancreas makes too little insulin. Treated with insulin injections.",
+  "Type 2: body cells no longer respond to insulin. Treated with a carbohydrate-controlled diet and exercise; obesity is a risk factor."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "diabetes",
+   "sub": "blood glucose not controlled",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "Type 1",
+   "sub": "too little insulin made",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "Type 2",
+   "sub": "cells don't respond to insulin",
+   "tone": "a2",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  }
+ ]
+}

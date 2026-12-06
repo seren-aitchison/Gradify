@@ -2568,6 +2568,11 @@
      "module": "Bioenergetics"
     },
     {
+     "id": "u15-47",
+     "title": "Light intensity and photosynthesis",
+     "module": "Bioenergetics"
+    },
+    {
      "id": "u15-36",
      "title": "Communicable diseases",
      "module": "Infection and response"
@@ -2621,6 +2626,201 @@
      "id": "u15-46",
      "title": "Plant defences",
      "module": "Infection and response"
+    },
+    {
+     "id": "u15-48",
+     "title": "Measuring reaction time",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-49",
+     "title": "Seedlings, light and gravity",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-71",
+     "title": "Homeostasis",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-72",
+     "title": "The nervous system and reflexes",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-73",
+     "title": "The brain",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-74",
+     "title": "The eye",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-75",
+     "title": "Defects of the eye",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-76",
+     "title": "Controlling body temperature",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-77",
+     "title": "The endocrine system",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-78",
+     "title": "Controlling blood glucose",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-79",
+     "title": "Diabetes",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-80",
+     "title": "Water balance and the kidneys",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-81",
+     "title": "ADH, urea and kidney failure",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-82",
+     "title": "Hormones in human reproduction",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-83",
+     "title": "Hormone interactions in the menstrual cycle",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-84",
+     "title": "Contraception",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-85",
+     "title": "Treating infertility",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-86",
+     "title": "Adrenaline and thyroxine",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-50",
+     "title": "Sampling with quadrats and transects",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-51",
+     "title": "Temperature and the decay of milk",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-52",
+     "title": "Sexual and asexual reproduction",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-53",
+     "title": "Meiosis",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-54",
+     "title": "DNA and the genome",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-55",
+     "title": "Protein synthesis and mutations",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-56",
+     "title": "Genetic inheritance",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-57",
+     "title": "Inherited disorders and sex determination",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-58",
+     "title": "Variation",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-59",
+     "title": "Evolution by natural selection",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-60",
+     "title": "Selective breeding",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-61",
+     "title": "Genetic engineering",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-62",
+     "title": "Cloning",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-63",
+     "title": "Darwin and the theory of evolution",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-64",
+     "title": "Wallace and speciation",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-65",
+     "title": "Understanding genetics",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-66",
+     "title": "Fossils and the evidence for evolution",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-67",
+     "title": "Extinction",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-68",
+     "title": "Antibiotic-resistant bacteria",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-69",
+     "title": "Classification and the Linnaean system",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-70",
+     "title": "New models of classification",
+     "module": "Inheritance, variation and evolution"
     }
    ]
   }

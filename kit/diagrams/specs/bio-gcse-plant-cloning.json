@@ -25,5 +25,12 @@
    "id": "identical",
    "text": "many genetically identical clones from one parent"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Cloning"
+  }
  ]
 }

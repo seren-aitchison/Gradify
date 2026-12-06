@@ -1,0 +1,43 @@
+{
+ "id": "bio-gcse-endocrine-glands",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The endocrine system",
+ "title": "Where the endocrine glands are",
+ "caption": "The pituitary gland sits at the base of the brain, the thyroid in the neck, the pancreas below the stomach and an adrenal gland on top of each kidney. Females have two ovaries; males have two testes.",
+ "alt": "Female and male body outlines. In both: the pituitary gland in the head, the thyroid in the neck, the pancreas across the upper abdomen, an adrenal gland on top of each kidney. The ovaries are low in the female's abdomen; the testes below the male's.",
+ "description": [
+  "Pituitary gland: base of the brain.",
+  "Thyroid: neck.",
+  "Pancreas: below the stomach.",
+  "Adrenal glands: on top of the kidneys.",
+  "Ovaries (female) and testes (male)."
+ ],
+ "template": "endocrineGlands",
+ "labels": [
+  "pituitary gland",
+  "thyroid",
+  "pancreas",
+  "adrenal gland",
+  "ovary",
+  "testes"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "pituitaryInHead",
+   "text": "the pituitary gland is in the head"
+  },
+  {
+   "type": "fact",
+   "id": "thyroidInNeck",
+   "text": "the thyroid is in the neck"
+  },
+  {
+   "type": "fact",
+   "id": "adrenalOnKidney",
+   "text": "each adrenal gland sits on top of a kidney"
+  }
+ ]
+}

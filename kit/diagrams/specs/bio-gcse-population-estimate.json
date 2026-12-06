@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-population-estimate",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Sampling with quadrats and transects",
+ "title": "From quadrat counts to a population",
+ "caption": "Find the mean number of plants per quadrat, divide by the area of one quadrat to get the number per square metre, then multiply by the total area.",
+ "alt": "Four boxes in a line: count in each quadrat; mean per quadrat; divide by quadrat area for the number per square metre; multiply by the total area.",
+ "description": [
+  "Count the plants in each random quadrat.",
+  "Find the mean number per quadrat.",
+  "Divide by the area of one quadrat to get the number per square metre.",
+  "Multiply by the total area to estimate the population."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "count in each quadrat",
+   "sub": "e.g. 10 random quadrats",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "mean per quadrat",
+   "sub": "total ÷ number of quadrats",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "per m²",
+   "sub": "mean ÷ area of one quadrat",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "× total area",
+   "sub": "estimated population",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  }
+ ]
+}

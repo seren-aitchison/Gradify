@@ -1,0 +1,33 @@
+{
+ "id": "bio-gcse-slow-acceptance",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Darwin and the theory of evolution",
+ "title": "Why acceptance was slow",
+ "caption": "Darwin's theory was accepted only gradually: it challenged religious belief, there was too little evidence in 1859, and how characteristics are inherited wasn't understood for another 50 years.",
+ "alt": "Three panels: a church with a cross; a book with a magnifying glass and a question mark; a DNA ladder with a question mark.",
+ "description": [
+  "Challenged religious belief.",
+  "Not enough evidence yet.",
+  "Inheritance not understood."
+ ],
+ "template": "slowAcceptance",
+ "labels": [
+  "religion",
+  "evidence",
+  "inheritance"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeReasons",
+   "text": "three reasons"
+  },
+  {
+   "type": "fact",
+   "id": "fiftyYears",
+   "text": "50-year gap"
+  }
+ ]
+}

@@ -394,3 +394,17 @@ test("comebacks: checking in again after two or more days away, shields aside", 
   assert.equal(trophies(list, [], { now: NOW }).find((x) => x.id === "comeback").got, true);
   assert.equal(dotXP(list, [], { now: NOW }).parts.comebacks, 2);
 });
+
+test("yearInDots: one dot a day for the year, shaded by how much was checked in", async () => {
+  const { yearInDots } = await import("../kit/game/dots.js");
+  const w = new Map(["2026-12-01", "2026-12-02", "2026-12-04"].map((d) => [d, 1])), s = new Map([["2026-12-01", 8]]);
+  const list = [{ tracker: TRACKERS.workout, values: w }, { tracker: TRACKERS.sleep, values: s }, { tracker: TRACKERS.period, values: new Map([["2026-12-03", 2]]) }];
+  const y = yearInDots(list, { now: NOW, frozen: ["2026-12-03"] }), dec = y.months[11];
+  assert.equal(y.months.length, 12); assert.equal(y.months[1].length, 28); assert.equal(dec.length, 31);
+  assert.equal(dec[0].lvl, 4); assert.equal(dec[0].perfect, true, "both open trackers done");
+  assert.equal(dec[1].lvl, 2, "half of it");
+  assert.equal(dec[2].done, 0, "the period alone isn't a check-in"); assert.equal(dec[2].shield, true);
+  assert.equal(dec[4].today, true); assert.equal(dec[5].future, true);
+  assert.deepEqual(y.stats, { days: 3, perfect: 1, best: 3, shields: 1 }, "a shield keeps the run without adding to it");
+  assert.equal(yearInDots(list, { now: NOW }).stats.best, 2);
+});

@@ -1,0 +1,81 @@
+{
+ "id": "bio-gcse-light-rate-graph",
+ "renderer": "graph",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Light intensity and photosynthesis",
+ "title": "Light intensity and the rate of photosynthesis",
+ "caption": "As light intensity increases, the rate of photosynthesis rises, so light is the limiting factor. At higher light intensities the curve levels off: another factor, such as carbon dioxide or temperature, is now limiting.",
+ "alt": "A graph of rate of photosynthesis against light intensity. The curve rises steeply at first, then levels off. The rising part is labelled light limits the rate; the flat part is labelled another factor limits the rate.",
+ "description": [
+  "At low light intensity, the rate rises steeply as light increases: light is the limiting factor.",
+  "At high light intensity, the curve levels off: more light makes no difference, because another factor, such as carbon dioxide concentration or temperature, is limiting."
+ ],
+ "range": {
+  "x": [
+   0,
+   105
+  ],
+  "y": [
+   0,
+   25
+  ]
+ },
+ "ticks": [
+  [],
+  []
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "light intensity",
+  "rate of photosynthesis"
+ ],
+ "curves": [
+  {
+   "expr": "20*(1-exp(-x/25))",
+   "colour": "a1",
+   "domain": [
+    0,
+    100
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 12,
+   "y": 7.7,
+   "label": "light limits",
+   "colour": "a2",
+   "dx": 12,
+   "dy": 4
+  },
+  {
+   "x": 70,
+   "y": 18.8,
+   "label": "another factor limits",
+   "colour": "a3",
+   "dx": -40,
+   "dy": -16
+  }
+ ],
+ "checks": [
+  {
+   "type": "slope",
+   "expr": "20*(1-exp(-x/25))",
+   "x": 5,
+   "value": 0.655,
+   "name": "at low light the rate rises steeply"
+  },
+  {
+   "type": "slope",
+   "expr": "20*(1-exp(-x/25))",
+   "x": 95,
+   "value": 0.018,
+   "name": "at high light the curve has levelled off"
+  }
+ ]
+}

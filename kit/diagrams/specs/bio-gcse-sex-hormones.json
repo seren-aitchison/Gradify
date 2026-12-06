@@ -1,0 +1,51 @@
+{
+ "id": "bio-gcse-sex-hormones",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Hormones in human reproduction",
+ "title": "The main reproductive hormones",
+ "caption": "At puberty, secondary sex characteristics develop, controlled by reproductive hormones. Testosterone is the main male hormone; oestrogen is the main female hormone.",
+ "alt": "A box labelled puberty linked to two boxes: testosterone, made in the testes, stimulates sperm production; oestrogen, made in the ovaries, eggs begin to mature.",
+ "description": [
+  "Testosterone: made by the testes; stimulates sperm production.",
+  "Oestrogen: made in the ovaries; at puberty eggs begin to mature."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "puberty",
+   "sub": "secondary sex characteristics develop",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "testosterone",
+   "sub": "testes; sperm production",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "oestrogen",
+   "sub": "ovaries; eggs mature",
+   "tone": "a2",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  }
+ ]
+}

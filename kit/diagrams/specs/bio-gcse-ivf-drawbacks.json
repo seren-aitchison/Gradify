@@ -1,0 +1,64 @@
+{
+ "id": "bio-gcse-ivf-drawbacks",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Treating infertility",
+ "title": "Drawbacks of fertility treatment",
+ "caption": "Fertility treatment gives a woman a chance of having her own baby, but it has drawbacks.",
+ "alt": "A box labelled drawbacks linked to three boxes: stressful, emotionally and physically; success rates are not high; multiple births, a risk to babies and mother.",
+ "description": [
+  "It is very stressful, emotionally and physically.",
+  "Success rates are not high.",
+  "Multiple births can happen, and these put the mother and babies at risk."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "drawbacks",
+   "sub": "",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "stressful",
+   "sub": "emotionally and physically",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "low success rates",
+   "sub": "often doesn't work",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "multiple births",
+   "sub": "risky",
+   "tone": "a4",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  }
+ ]
+}

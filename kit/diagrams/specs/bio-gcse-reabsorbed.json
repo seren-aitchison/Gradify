@@ -1,0 +1,51 @@
+{
+ "id": "bio-gcse-reabsorbed",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Water balance and the kidneys",
+ "title": "How much of each substance is reabsorbed",
+ "caption": "After filtration, almost all of the glucose, water and ions are reabsorbed, but much less of the urea. The numbers are illustrative.",
+ "alt": "A bar chart of the percentage of each filtered substance that is reabsorbed: glucose 100, water 99, ions 98, urea 45.",
+ "description": [
+  "Glucose: all of it is reabsorbed.",
+  "Water and ions: almost all is reabsorbed.",
+  "Urea: less than half is reabsorbed; the rest leaves in urine.",
+  "The values are illustrative."
+ ],
+ "renderer": "barchart",
+ "categories": [
+  "glucose",
+  "water",
+  "ions",
+  "urea"
+ ],
+ "values": [
+  100,
+  99,
+  98,
+  45
+ ],
+ "range": {
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  25,
+  50,
+  75,
+  100
+ ],
+ "axisLabels": [
+  "substance",
+  "% of filtered amount reabsorbed"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "glucose",
+   "name": "glucose is the most reabsorbed"
+  }
+ ]
+}

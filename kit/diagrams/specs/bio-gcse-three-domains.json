@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-three-domains",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "New models of classification",
+ "title": "The three domains",
+ "caption": "Carl Woese's three domains: archaea, often in extreme places such as hot springs; bacteria, the true bacteria; and eukaryota, organisms with a nucleus: protists, fungi, plants and animals.",
+ "alt": "Three panels: orange cells above a steaming hot spring; green rod-shaped bacteria with tails; a single cell with a nucleus, a mushroom, a plant and a mouse.",
+ "description": [
+  "Archaea.",
+  "Bacteria.",
+  "Eukaryota."
+ ],
+ "template": "threeDomains",
+ "labels": [
+  "archaea",
+  "bacteria",
+  "eukaryota"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three domains"
+  }
+ ]
+}
