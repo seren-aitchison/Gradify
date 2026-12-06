@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-mab-cancer",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Monoclonal antibodies",
+ "title": "Targeting cancer cells",
+ "caption": "A monoclonal antibody that binds to cancer cells is attached to a radioactive substance, a toxic drug, or a chemical that stops cells dividing. It carries the substance to the cancer cells, so other body cells aren't harmed.",
+ "alt": "Four boxes in a line: attach a drug to the antibody; inject it; it binds only to cancer cells; the drug acts on the cancer cells, not other cells.",
+ "description": [
+  "A radioactive substance, a toxic drug or a chemical that stops cells dividing is attached to the antibody.",
+  "The antibody, with its drug, is given to the patient.",
+  "The antibody binds only to cancer cells.",
+  "The drug acts on the cancer cells, and other body cells aren't harmed."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "attach a drug",
+   "sub": "radioactive, toxic, or stops division",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "inject",
+   "sub": "into the blood",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "binds to cancer cells",
+   "sub": "only these cells",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "drug acts",
+   "sub": "other cells unharmed",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  }
+ ]
+}

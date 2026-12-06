@@ -1,0 +1,64 @@
+{
+ "id": "bio-gcse-physical-defences",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Plant defences",
+ "title": "Physical barriers",
+ "caption": "Three physical barriers make it hard for microorganisms to get into a plant: cellulose cell walls, a tough waxy cuticle on the leaves, and layers of dead cells (bark) that fall off, taking microorganisms with them.",
+ "alt": "A box labelled physical barriers linked to three boxes: cellulose cell walls; waxy cuticle on leaves; bark, dead cells that fall off.",
+ "description": [
+  "Cellulose cell walls are a barrier around every cell.",
+  "A tough, waxy cuticle covers the leaves.",
+  "Layers of dead cells around stems, such as bark, fall off and take microorganisms with them."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "physical barriers",
+   "sub": "keep microorganisms out",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "cell walls",
+   "sub": "made of cellulose",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "waxy cuticle",
+   "sub": "tough layer on leaves",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "bark",
+   "sub": "dead cells that fall off",
+   "tone": "a4",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  }
+ ]
+}

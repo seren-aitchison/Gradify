@@ -85243,5 +85243,420 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "bio-gcse-ion-deficiency": {
+  "title": "Ion deficiencies in plants",
+  "caption": "Not every problem is caused by a pathogen. A shortage of nitrate ions means a plant can't make enough protein, so its growth is stunted. A shortage of magnesium ions, which plants need for photosynthesis, makes the leaves turn yellow (chlorosis).",
+  "alt": "A box labelled ion deficiency linked to two boxes: nitrate deficiency (less protein; stunted growth); magnesium deficiency (chlorosis, yellow leaves).",
+  "description": [
+   "Nitrate deficiency: nitrate is needed to make proteins, so growth is stunted.",
+   "Magnesium deficiency: magnesium is needed for photosynthesis, and without enough the leaves turn yellow (chlorosis)."
+  ],
+  "course": "biology",
+  "lesson": "Detecting and identifying plant diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Detecting and identifying plant diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-mab-cancer": {
+  "title": "Targeting cancer cells",
+  "caption": "A monoclonal antibody that binds to cancer cells is attached to a radioactive substance, a toxic drug, or a chemical that stops cells dividing. It carries the substance to the cancer cells, so other body cells aren't harmed.",
+  "alt": "Four boxes in a line: attach a drug to the antibody; inject it; it binds only to cancer cells; the drug acts on the cancer cells, not other cells.",
+  "description": [
+   "A radioactive substance, a toxic drug or a chemical that stops cells dividing is attached to the antibody.",
+   "The antibody, with its drug, is given to the patient.",
+   "The antibody binds only to cancer cells.",
+   "The drug acts on the cancer cells, and other body cells aren't harmed."
+  ],
+  "course": "biology",
+  "lesson": "Monoclonal antibodies",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Monoclonal antibodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-mab-production": {
+  "title": "Making monoclonal antibodies",
+  "caption": "A mouse is injected with an antigen so its lymphocytes make the antibody wanted. The lymphocytes are fused with tumour cells to make hybridoma cells, which divide and make the antibody. One hybridoma cell is cloned, and the antibody is collected and purified.",
+  "alt": "Six boxes in order: inject a mouse with the antigen; its lymphocytes make the antibody; fuse lymphocytes with tumour cells; hybridoma cells divide and make the antibody; clone a single hybridoma cell; collect and purify the antibody.",
+  "description": [
+   "A mouse is injected with the antigen, the protein the antibody should bind to.",
+   "The mouse's lymphocytes are stimulated to make an antibody against it.",
+   "The lymphocytes are fused with tumour cells, which divide again and again.",
+   "The fused cell, a hybridoma cell, can both divide and make the antibody.",
+   "A single hybridoma cell is cloned into many identical cells, all making the same antibody.",
+   "Large amounts of the antibody are collected and purified."
+  ],
+  "course": "biology",
+  "lesson": "Monoclonal antibodies",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Monoclonal antibodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-mab-uses": {
+  "title": "Uses of monoclonal antibodies",
+  "caption": "Because each monoclonal antibody binds to one specific molecule, it can be used to detect that molecule, measure it, find it in a cell, or carry a drug straight to it.",
+  "alt": "A box labelled monoclonal antibodies linked to four boxes: pregnancy tests; laboratory tests (hormone levels, pathogens); research (find molecules with a fluorescent dye); treating cancer (carry a drug to cancer cells).",
+  "description": [
+   "Diagnosis: for example, in pregnancy tests.",
+   "Laboratories use them to measure hormones and other chemicals in blood, or to detect pathogens.",
+   "Research: attached to a fluorescent dye, they show where a particular molecule is in a cell or tissue.",
+   "Treatment: they can carry a drug to cancer cells."
+  ],
+  "course": "biology",
+  "lesson": "Monoclonal antibodies",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Monoclonal antibodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-physical-defences": {
+  "title": "Physical barriers",
+  "caption": "Three physical barriers make it hard for microorganisms to get into a plant: cellulose cell walls, a tough waxy cuticle on the leaves, and layers of dead cells (bark) that fall off, taking microorganisms with them.",
+  "alt": "A box labelled physical barriers linked to three boxes: cellulose cell walls; waxy cuticle on leaves; bark, dead cells that fall off.",
+  "description": [
+   "Cellulose cell walls are a barrier around every cell.",
+   "A tough, waxy cuticle covers the leaves.",
+   "Layers of dead cells around stems, such as bark, fall off and take microorganisms with them."
+  ],
+  "course": "biology",
+  "lesson": "Plant defences",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Plant defences"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-plant-defences": {
+  "title": "How plants defend themselves",
+  "caption": "Plants can't run away, so they defend themselves in three ways: physical barriers that keep microorganisms out, chemicals, and mechanical adaptations that put animals off.",
+  "alt": "A box labelled plant defences linked to three boxes: physical (cell walls, cuticle, bark); chemical (antibacterial chemicals, poisons); mechanical (thorns and hairs, drooping leaves, mimicry).",
+  "description": [
+   "Physical: cellulose cell walls, a waxy cuticle, and bark keep microorganisms out.",
+   "Chemical: antibacterial chemicals kill bacteria; poisons put off animals that eat plants.",
+   "Mechanical: thorns and hairs, leaves that droop or curl when touched, and mimicry."
+  ],
+  "course": "biology",
+  "lesson": "Plant defences",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Plant defences"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-plant-identify": {
+  "title": "Identifying a plant disease",
+  "caption": "Once you know a plant is diseased, you can identify the cause by checking a gardening manual or website, by sending a sample to a laboratory, or with a testing kit that uses monoclonal antibodies.",
+  "alt": "A box labelled identify the disease linked to three boxes: gardening manual or website; laboratory tests; testing kits with monoclonal antibodies.",
+  "description": [
+   "Compare the symptoms with a gardening manual or website.",
+   "Send infected plants to a laboratory, where the pathogen can be identified.",
+   "Use a testing kit containing monoclonal antibodies that bind to a particular pathogen."
+  ],
+  "course": "biology",
+  "lesson": "Detecting and identifying plant diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Detecting and identifying plant diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-plant-signs-2": {
+  "title": "Signs of plant disease (2)",
+  "caption": "Other signs of disease: stems or leaves that are the wrong shape, leaves that change colour, and pests on the plant.",
+  "alt": "A box labelled more signs linked to three boxes: malformed stems or leaves; discolouration; pests present.",
+  "description": [
+   "Malformed stems or leaves: they grow the wrong shape.",
+   "Discolouration: leaves change colour, for example turning yellow.",
+   "The presence of pests, such as insects."
+  ],
+  "course": "biology",
+  "lesson": "Detecting and identifying plant diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Detecting and identifying plant diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-plant-signs": {
+  "title": "Signs of plant disease (1)",
+  "caption": "Some signs that a plant is diseased: it grows less than it should, its leaves have spots, parts of it are rotting, or it has unusual growths.",
+  "alt": "A box labelled signs of disease linked to four boxes: stunted growth; spots on leaves; areas of decay or rot; growths.",
+  "description": [
+   "Stunted growth: the plant is smaller than it should be.",
+   "Spots on the leaves.",
+   "Areas of decay, or rot.",
+   "Growths: unusual lumps on the plant."
+  ],
+  "course": "biology",
+  "lesson": "Detecting and identifying plant diseases",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Detecting and identifying plant diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-mechanical-defences": {
+  "title": "Mechanical adaptations",
+  "caption": "Mechanical adaptations protect a plant from animals: thorns and hairs make it hard to eat, leaves that droop or curl when touched can put an animal off, and mimicry tricks animals into leaving the plant alone.",
+  "alt": "A box labelled mechanical adaptations linked to three boxes: thorns and hairs; leaves that droop or curl when touched; mimicry.",
+  "description": [
+   "Thorns and hairs make the plant painful or difficult to eat.",
+   "Leaves that droop or curl when touched can put off an animal about to eat them.",
+   "Mimicry: the plant looks like something else, tricking animals."
+  ],
+  "course": "biology",
+  "lesson": "Plant defences",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Plant defences"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }
