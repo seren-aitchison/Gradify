@@ -282,8 +282,62 @@ function goodGpa() {
     schema: [{ "@type": "Article", headline: "What is a good GPA?", dateModified: "2026-12-06", author: ORG, publisher: ORG, description: "What counts as a good GPA in high school and college, with sources." }, f.schema],
   };
 }
+
+// "how to take notes": workstream 2 (US college searches). Method first, the research stated with its limits, then
+// the step that makes notes useful (testing yourself on them)
+const NOTE_SOURCES = [
+  ["https://doi.org/10.1177/0956797614524581", "Mueller, P. A. and Oppenheimer, D. M. (2014) 'The pen is mightier than the keyboard', Psychological Science, 25(6)"],
+  ["https://doi.org/10.1007/s10648-019-09468-2", "Morehead, K., Dunlosky, J. and Rawson, K. A. (2019) 'How much mightier is the pen than the keyboard for note-taking?', Educational Psychology Review, 31"],
+  ["https://doi.org/10.1111/j.1467-9280.2006.01693.x", "Roediger, H. L. and Karpicke, J. D. (2006) 'Test-enhanced learning', Psychological Science, 17(3)"],
+];
+function takeNotes() {
+  const qs = [
+    ["What is the best way to take notes in college?", "Write the structure, the examples and anything the lecturer stresses, in your own words, rather than everything that's said. Leave room to add to them, and within a day turn the main points into questions you answer from memory. The method (Cornell, outline, map) matters less than reviewing them that way."],
+    ["Is it better to take notes by hand or on a laptop?", "A 2014 study found students who wrote by hand did better on conceptual questions, but a 2019 replication found little or no difference. What helps is summarising in your own words rather than copying verbatim, whichever you use, and not having other tabs open."],
+    ["How do I take notes from a textbook?", "Skim the headings first, then read one section at a time. Close the book and write what you remember, then check and fill the gaps in another colour. Those gaps are what to revise."],
+    ["What is the Cornell method?", "Divide the page into a narrow left column, a wide right column and a strip at the bottom. Take notes on the right, write questions or cue words on the left after class, and summarise the page at the bottom. To revise, cover the right column and answer the questions."],
+  ];
+  const f = faq(qs);
+  return {
+    path: "how-to-take-notes/index.html", title: "How to Take Notes in College: Methods That Work · Gradify", updated: "2026-12-06",
+    description: "How to take notes in lectures and from textbooks: what to write down, the Cornell, outline and mapping methods, laptop or handwriting, and the review that makes notes stick.",
+    crumbs: [["How to take notes", "how-to-take-notes/"]],
+    body: `<h1>How to take notes</h1>
+    <p class="answer">Don't try to write everything down. Note the structure, the examples and whatever the lecturer stresses, in your own words, and leave space to fill in later. Then, within a day, turn the main points into questions and answer them from memory: notes help most when you test yourself on them, not when you reread them.</p>
+    <h2>In a lecture or class</h2>
+    <ul>
+      <li><b>Before:</b> skim the slides or reading so the main headings are familiar. You'll write less and follow more.</li>
+      <li><b>During:</b> write headings, key terms, examples and anything the lecturer repeats, writes on the board or says will be on the exam. Use abbreviations, and mark what you missed with a "?" to check later.</li>
+      <li><b>After, within a day:</b> fill the gaps from the slides or a classmate, then write a question for each main point. Answering those questions later is the revision.</li>
+    </ul>
+    <h2>Which method to use</h2>
+    <div class="scroll"><table><thead><tr><th>Method</th><th>How it works</th><th>Best for</th></tr></thead><tbody>
+      <tr><td><a href="/glossary/cornell-notes/">Cornell</a></td><td>Notes on the right, questions or cue words on the left after class, a summary at the bottom</td><td>Lectures you'll be tested on: the questions column is built-in self-testing</td></tr>
+      <tr><td>Outline</td><td>Headings and indented points</td><td>Well-organised lectures and textbook chapters</td></tr>
+      <tr><td>Mapping</td><td>The main idea in the middle, branches for subtopics</td><td>Topics where the links matter, like causes and effects</td></tr>
+      <tr><td>Charting</td><td>A table with one row per item and one column per feature</td><td>Comparing things: theories, cases, drugs, organisms</td></tr>
+    </tbody></table></div>
+    <h2>From a textbook or reading</h2>
+    <ol>
+      <li>Skim the headings, summary and questions at the end first.</li>
+      <li>Read one section, then close the book.</li>
+      <li>Write what you remember, in your own words.</li>
+      <li>Open the book, check, and add what you missed in a different colour. Those additions are what to revise.</li>
+    </ol>
+    <p>Copying sentences out of the book feels productive but isn't: writing from memory is what shows you what you know.</p>
+    <h2>Laptop or handwriting?</h2>
+    <p>A well-known 2014 study found that students who took notes by hand did better on conceptual questions than those who typed, apparently because typists copied lectures word for word. A replication in 2019 found little or no difference between the two. The practical rule from both: summarise in your own words rather than transcribe, whatever you write with, and close other tabs.</p>
+    <h2>Make your notes do the work</h2>
+    <p>Reading notes again feels like revision but does little for memory. Testing yourself on them does more: in a classic study, students who practised recalling a text remembered more of it a week later than students who reread it. Turn each main point into a question, answer it without looking, and come back to the ones you miss over the following days.</p>
+    <p><a class="btn" href="/notes-to-flashcards/">Turn your notes into flashcards</a> <span class="small">Free, in your browser, no sign-up.</span></p>
+    ${f.html}
+    <h2>Sources</h2><ul class="small">${NOTE_SOURCES.map(([u, t]) => `<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}</ul>
+    ${related("Study smarter", [["guides/active-recall/", "Active recall", "the complete guide"], ["glossary/cornell-notes/", "Cornell notes", "the method in detail"], ["exam-prep/", "Exam preparation", "planners, guides and checklists"]])}`,
+    schema: [{ "@type": "Article", headline: "How to take notes", dateModified: "2026-12-06", author: ORG, publisher: ORG, description: "How to take notes in lectures and from textbooks, with the research on what works." }, f.schema],
+  };
+}
 export function hubPages() {
-  return [goodGpa(), examBoards(), examPrep(), changelog(), bookmarklet(), briefs(), investorTools(),
+  return [takeNotes(), goodGpa(), examBoards(), examPrep(), changelog(), bookmarklet(), briefs(), investorTools(),
     { raw: true, path: "send.html", html: SEND },
     { raw: true, path: ".well-known/security.txt", html: SECURITY }];
 }
