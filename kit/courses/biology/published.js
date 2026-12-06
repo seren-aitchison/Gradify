@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -40,7 +40,11 @@ export const PUBLISHED = {
   "u15-32": "The rate of photosynthesis",
   "u15-33": "Aerobic and anaerobic respiration",
   "u15-34": "Respiration and exercise",
-  "u15-35": "Metabolism"
+  "u15-35": "Metabolism",
+  "u15-36": "Communicable diseases",
+  "u15-37": "Viral diseases",
+  "u15-38": "Bacterial diseases",
+  "u15-39": "Fungal and protist diseases"
  },
  "lessons": {
   "u15-01": {
@@ -511,6 +515,56 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.4.2.3.c",
     "aqa-gcse-biology:4.4.2.3.d",
     "aqa-gcse-biology:4.4.2.3.a"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-36": {
+   "topic": "biology/communicable-diseases",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "384b0e4357db0992",
+   "reqs": [
+    "aqa-gcse-biology:4.3.1.1.c",
+    "aqa-gcse-biology:4.3.1.1.d",
+    "aqa-gcse-biology:4.3.1.1.e",
+    "aqa-gcse-biology:4.3.1.1.f",
+    "aqa-gcse-biology:4.3.1.1.a",
+    "aqa-gcse-biology:4.3.1.1.b"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-37": {
+   "topic": "biology/viral-diseases",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "fdaaebce05e5d87f",
+   "reqs": [
+    "aqa-gcse-biology:4.3.1.2.a",
+    "aqa-gcse-biology:4.3.1.2.b",
+    "aqa-gcse-biology:4.3.1.2.c"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-38": {
+   "topic": "biology/bacterial-diseases",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "313474e1a289c189",
+   "reqs": [
+    "aqa-gcse-biology:4.3.1.3.a",
+    "aqa-gcse-biology:4.3.1.3.b"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-39": {
+   "topic": "biology/fungal-and-protist-diseases",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "3d3c3ab86e9bebef",
+   "reqs": [
+    "aqa-gcse-biology:4.3.1.4.a",
+    "aqa-gcse-biology:4.3.1.5.a",
+    "aqa-gcse-biology:4.3.1.5.b"
    ],
    "publishedOn": "2026-12-06"
   }

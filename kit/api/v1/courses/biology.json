@@ -2566,6 +2566,26 @@
      "id": "u15-35",
      "title": "Metabolism",
      "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-36",
+     "title": "Communicable diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-37",
+     "title": "Viral diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-38",
+     "title": "Bacterial diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-39",
+     "title": "Fungal and protist diseases",
+     "module": "Infection and response"
     }
    ]
   }

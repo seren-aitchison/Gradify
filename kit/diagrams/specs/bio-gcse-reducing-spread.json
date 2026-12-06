@@ -1,0 +1,77 @@
+{
+ "id": "bio-gcse-reducing-spread",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Communicable diseases",
+ "title": "Ways to reduce the spread of disease",
+ "caption": "The spread of disease can be reduced by good hygiene, by isolating infected individuals, by destroying or controlling vectors, and by vaccination.",
+ "alt": "A box labelled reducing spread linked to four boxes: hygiene (hand washing, clean food and water); isolation (keeping infected people or plants apart); controlling vectors (stopping mosquitoes breeding); vaccination (making people immune).",
+ "description": [
+  "Hygiene: washing hands, and keeping food and water clean.",
+  "Isolation: keeping infected people, animals or plants away from others.",
+  "Controlling vectors: destroying the organisms that carry a pathogen, or stopping them breeding.",
+  "Vaccination: so people are immune and can't pass the pathogen on."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "reducing the spread",
+   "sub": "",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "hygiene",
+   "sub": "hand washing, clean water",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "isolation",
+   "sub": "keep the infected apart",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "control vectors",
+   "sub": "e.g. stop mosquitoes breeding",
+   "tone": "a4",
+   "col": 2,
+   "row": 1
+  },
+  {
+   "id": "d",
+   "label": "vaccination",
+   "sub": "makes people immune",
+   "tone": "a3",
+   "col": 3,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  },
+  {
+   "from": "m",
+   "to": "d"
+  }
+ ]
+}

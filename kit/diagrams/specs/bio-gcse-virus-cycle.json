@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-virus-cycle",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Viral diseases",
+ "title": "How a virus damages cells",
+ "caption": "A virus gets into a host cell and uses it to make many copies of itself. The new viruses are released, often damaging or killing the cell, and go on to infect more cells.",
+ "alt": "Four boxes in a line: a virus enters a host cell; it makes the cell copy the virus; new viruses are released, damaging the cell; they infect more cells.",
+ "description": [
+  "A virus enters a host cell. Viruses can only reproduce inside cells.",
+  "The virus makes the cell produce many copies of the virus.",
+  "The new viruses are released, damaging or killing the cell.",
+  "The new viruses infect more cells, so their numbers rise quickly."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "virus enters a cell",
+   "sub": "it can't reproduce outside one",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "cell copies the virus",
+   "sub": "many new virus particles",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "viruses released",
+   "sub": "the cell is damaged or killed",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "more cells infected",
+   "sub": "numbers rise quickly",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  }
+ ]
+}
