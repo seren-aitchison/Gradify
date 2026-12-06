@@ -84378,11 +84378,11 @@
  },
  "bio-gcse-gonorrhoea": {
   "title": "Gonorrhoea: spread, symptoms and control",
-  "caption": "Gonorrhoea is a sexually transmitted disease caused by a bacterium. It causes a thick yellow or green discharge and pain when urinating. It is treated with antibiotics, though many strains are now resistant to penicillin, and condoms reduce its spread.",
-  "alt": "A box labelled gonorrhoea, a bacterium, linked to three boxes: spread (sexual contact); symptoms (thick yellow or green discharge, pain when urinating); control (antibiotics, condoms).",
+  "caption": "Gonorrhoea is a sexually transmitted disease caused by a bacterium. Symptoms include a thick discharge, yellow or green, and pain when urinating. It is treated with antibiotics, though many strains are now resistant to penicillin, and condoms reduce its spread.",
+  "alt": "A box labelled gonorrhoea, a bacterium, linked to three boxes: spread (sexual contact); symptoms (a thick discharge, yellow or green; pain when urinating); control (antibiotics, condoms).",
   "description": [
    "It is spread by sexual contact: it is a sexually transmitted disease.",
-   "Symptoms: a thick yellow or green discharge from the vagina or penis, and pain when urinating.",
+   "Symptoms: a thick discharge, coloured yellow or green, from the vagina or penis, and pain when urinating.",
    "Control: treatment with antibiotics (many strains now resist penicillin), and condoms to stop it spreading."
   ],
   "course": "biology",
@@ -84419,12 +84419,12 @@
  },
  "bio-gcse-hiv-aids": {
   "title": "From HIV infection to AIDS",
-  "caption": "HIV first causes a flu-like illness. Without antiretroviral drugs, the virus attacks the body's immune cells. In late-stage HIV, or AIDS, the immune system is so damaged that other infections and cancers can't be fought off.",
+  "caption": "HIV first causes a flu-like illness. Without antiretroviral drugs, the virus goes on to damage the immune cells. In late-stage HIV, or AIDS, the immune system is so damaged that other infections and cancers can't be fought off.",
   "alt": "Four boxes in a line: HIV infection; a flu-like illness; HIV attacks immune cells unless antiretroviral drugs control it; AIDS, when the immune system can no longer fight other infections.",
   "description": [
    "A person is infected with HIV through sexual contact or body fluids such as blood.",
    "At first, HIV causes a flu-like illness.",
-   "Unless antiretroviral drugs control it, the virus attacks the body's immune cells.",
+   "Unless antiretroviral drugs control it, the virus damages immune cells.",
    "In AIDS, the immune system is so damaged that it can't deal with other infections or cancers."
   ],
   "course": "biology",
@@ -84628,10 +84628,10 @@
  },
  "bio-gcse-salmonella-control": {
   "title": "Controlling Salmonella",
-  "caption": "In the UK, poultry are vaccinated against Salmonella. Cooking food thoroughly and preparing it hygienically also stop the bacteria spreading.",
+  "caption": "In the UK, chickens and other poultry are given a Salmonella vaccine. Cooking food thoroughly and preparing it hygienically also stop the bacteria spreading.",
   "alt": "A box labelled controlling Salmonella linked to three boxes: vaccinate poultry; cook food thoroughly; prepare food hygienically.",
   "description": [
-   "Poultry in the UK are vaccinated against Salmonella.",
+   "UK poultry are given a Salmonella vaccine.",
    "Cooking food thoroughly kills the bacteria.",
    "Preparing food hygienically, with clean hands and surfaces, stops the bacteria spreading to food."
   ],
@@ -85305,10 +85305,10 @@
  },
  "bio-gcse-mab-cancer": {
   "title": "Targeting cancer cells",
-  "caption": "A monoclonal antibody that binds to cancer cells is attached to a radioactive substance, a toxic drug, or a chemical that stops cells dividing. It carries the substance to the cancer cells, so other body cells aren't harmed.",
+  "caption": "A monoclonal antibody that binds to cancer cells has a toxic drug, a radioactive substance or a chemical that stops cells dividing attached to it. It carries the substance to the cancer cells, so other body cells aren't harmed.",
   "alt": "Four boxes in a line: attach a drug to the antibody; inject it; it binds only to cancer cells; the drug acts on the cancer cells, not other cells.",
   "description": [
-   "A radioactive substance, a toxic drug or a chemical that stops cells dividing is attached to the antibody.",
+   "The antibody is joined to a toxic drug, a radioactive substance or a chemical that stops cells dividing.",
    "The antibody, with its drug, is given to the patient.",
    "The antibody binds only to cancer cells.",
    "The drug acts on the cancer cells, and other body cells aren't harmed."
@@ -85353,7 +85353,7 @@
    "A mouse is injected with the antigen, the protein the antibody should bind to.",
    "The mouse's lymphocytes are stimulated to make an antibody against it.",
    "The lymphocytes are fused with tumour cells, which divide again and again.",
-   "The fused cell, a hybridoma cell, can both divide and make the antibody.",
+   "The fused cell is a hybridoma cell: it divides, and it also makes the antibody.",
    "A single hybridoma cell is cloned into many identical cells, all making the same antibody.",
    "Large amounts of the antibody are collected and purified."
   ],
@@ -85395,7 +85395,7 @@
   "alt": "A box labelled monoclonal antibodies linked to four boxes: pregnancy tests; laboratory tests (hormone levels, pathogens); research (find molecules with a fluorescent dye); treating cancer (carry a drug to cancer cells).",
   "description": [
    "Diagnosis: for example, in pregnancy tests.",
-   "Laboratories use them to measure hormones and other chemicals in blood, or to detect pathogens.",
+   "Laboratories use them to measure how much of a hormone or other chemical is in a blood sample, or to detect pathogens.",
    "Research: attached to a fluorescent dye, they show where a particular molecule is in a cell or tissue.",
    "Treatment: they can carry a drug to cancer cells."
   ],
@@ -85598,7 +85598,7 @@
  "bio-gcse-plant-signs": {
   "title": "Signs of plant disease (1)",
   "caption": "Some signs that a plant is diseased: it grows less than it should, its leaves have spots, parts of it are rotting, or it has unusual growths.",
-  "alt": "A box labelled signs of disease linked to four boxes: stunted growth; spots on leaves; areas of decay or rot; growths.",
+  "alt": "A box labelled signs of disease linked to four boxes: spots on leaves; stunted growth; areas of decay or rot; growths.",
   "description": [
    "Stunted growth: the plant is smaller than it should be.",
    "Spots on the leaves.",
@@ -89990,10 +89990,10 @@
  },
  "bio-gcse-accommodation": {
   "title": "Focusing on near and distant objects",
-  "caption": "For a near object, the ciliary muscles contract, the suspensory ligaments slacken and the lens becomes thicker, refracting light strongly. For a distant object, the ciliary muscles relax, the ligaments are pulled tight and the lens is pulled thin.",
+  "caption": "To focus on something close, the ciliary muscles contract, the suspensory ligaments slacken and the lens becomes thicker, refracting light strongly. To focus on something far away, the ciliary muscles relax, the ligaments are pulled tight and the lens is pulled thin.",
   "alt": "Two eyes side by side. Near object: light spreading from a close point, a thick rounded lens, bunched ciliary muscles and slack ligaments. Distant object: parallel light, a thin lens, relaxed ciliary muscles and taut ligaments. Both focus the light on the retina.",
   "description": [
-   "Near: ciliary muscles contract, ligaments slacken, lens thicker.",
+   "Close up: the ciliary muscles contract; the ligaments slacken; the lens is thicker.",
    "Distant: ciliary muscles relax, ligaments pulled tight, lens thinner.",
    "Either way, the light is focused on the retina."
   ],
@@ -90066,7 +90066,7 @@
  },
  "bio-gcse-brain-mapping": {
   "title": "How scientists map the brain",
-  "caption": "Scientists have linked regions of the brain to particular functions by studying people with brain damage, by stimulating parts of the brain, and with MRI scans.",
+  "caption": "Scientists have worked out what each brain region does by studying people with brain damage, by stimulating parts of the brain, and with MRI scans.",
   "alt": "A box labelled mapping the brain linked to three boxes: patients with brain damage; stimulating parts of the brain; MRI scanning.",
   "description": [
    "Study patients with damage to one area, and see which functions are affected.",
@@ -90536,7 +90536,7 @@
  },
  "bio-gcse-nerve-pathway": {
   "title": "From stimulus to response",
-  "caption": "Information passes from a receptor along neurones, as electrical impulses, to the central nervous system, which coordinates the response of an effector.",
+  "caption": "Electrical impulses carry information from a receptor along neurones to the CNS (central nervous system), which coordinates the response of an effector.",
   "alt": "Five boxes in a line: stimulus; receptor; coordinator (the CNS); effector; response.",
   "description": [
    "A stimulus, such as a hot object.",
@@ -91007,7 +91007,7 @@
  },
  "bio-gcse-diabetes-treatment": {
   "title": "Treating diabetes",
-  "caption": "Type 1 diabetes is normally treated with insulin injections. Type 2 is commonly treated with a carbohydrate-controlled diet and an exercise regime.",
+  "caption": "Type 1 diabetes is normally treated with insulin injections. Type 2 is commonly treated by controlling carbohydrate in the diet and exercising regularly.",
   "alt": "A box labelled treatment linked to two boxes: Type 1, insulin injections; Type 2, carbohydrate-controlled diet and exercise.",
   "description": [
    "Type 1: insulin injections replace the missing insulin.",
@@ -91713,6 +91713,633 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-adrenaline-effects": {
+  "title": "Adrenaline: fight or flight",
+  "caption": "In times of fear or stress, the adrenal glands release adrenaline, which prepares the body for 'fight or flight'.",
+  "alt": "A box labelled adrenal glands, adrenaline, linked to two boxes: heart rate increases; more oxygen and glucose delivered to the muscles and brain.",
+  "description": [
+   "Adrenaline increases the heart rate.",
+   "More oxygen and glucose then reach the muscles and brain."
+  ],
+  "course": "biology",
+  "lesson": "Adrenaline and thyroxine",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Adrenaline and thyroxine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-cycle-hormones": {
+  "title": "Four hormones in the menstrual cycle",
+  "caption": "FSH and LH come from the pituitary gland. Oestrogen and progesterone come from the ovaries.",
+  "alt": "A box labelled menstrual cycle linked to four boxes: FSH, an egg matures; LH, the egg is released; oestrogen, lining builds up; progesterone, lining maintained.",
+  "description": [
+   "FSH (from the pituitary gland): causes an egg to mature in the ovary.",
+   "LH (from the pituitary gland): stimulates the release of the egg.",
+   "Oestrogen (from the ovaries): makes the uterus lining build up.",
+   "Progesterone (from the ovaries): keeps the uterus lining in place."
+  ],
+  "course": "biology",
+  "lesson": "Hormones in human reproduction",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Hormones in human reproduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-fertility-drug": {
+  "title": "A fertility drug",
+  "caption": "A woman who doesn't produce enough FSH can be given FSH and LH as a fertility drug. Eggs mature and are released, and she can then become pregnant naturally.",
+  "alt": "Three boxes in a line: FSH and LH given; eggs mature and are released; pregnancy, naturally.",
+  "description": [
+   "The woman is given FSH and LH.",
+   "Eggs mature and are released.",
+   "She can then become pregnant naturally."
+  ],
+  "course": "biology",
+  "lesson": "Treating infertility",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Treating infertility"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-hormonal-contraception": {
+  "title": "Hormonal contraception",
+  "caption": "Hormonal methods stop eggs maturing or being released.",
+  "alt": "A box labelled hormonal methods linked to two boxes: oral contraceptive, inhibits FSH so no eggs mature; and an injection, implant or skin patch, which releases progesterone slowly for months or years.",
+  "description": [
+   "Oral contraceptive pills contain hormones that inhibit FSH, so no eggs mature.",
+   "An injection, implant or skin patch releases progesterone slowly, stopping eggs maturing and being released for months or years."
+  ],
+  "course": "biology",
+  "lesson": "Contraception",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Contraception"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-hormone-interactions": {
+  "title": "How the four hormones control each other",
+  "caption": "FSH makes an egg mature and the ovary release oestrogen. High oestrogen triggers a surge of LH, which causes ovulation. Progesterone then inhibits FSH and LH. If there's no pregnancy, progesterone falls, the lining breaks down and FSH rises again.",
+  "alt": "A cycle of five boxes: FSH rises, an egg matures; ovary releases oestrogen; high oestrogen triggers an LH surge, ovulation; progesterone inhibits FSH and LH; progesterone falls, lining breaks down.",
+  "description": [
+   "FSH from the pituitary makes an egg mature in its follicle.",
+   "The developing follicle releases oestrogen, which builds up the uterus lining.",
+   "High oestrogen triggers a surge of LH, which causes ovulation.",
+   "After ovulation the ovary releases progesterone, which maintains the lining and inhibits FSH and LH.",
+   "With no pregnancy, progesterone falls: the lining breaks down and FSH can rise again."
+  ],
+  "course": "biology",
+  "lesson": "Hormone interactions in the menstrual cycle",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Hormone interactions in the menstrual cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-ivf-drawbacks": {
+  "title": "Drawbacks of fertility treatment",
+  "caption": "Fertility treatment gives a woman a chance of having her own baby, but it has drawbacks.",
+  "alt": "A box labelled drawbacks linked to three boxes: stressful, emotionally and physically; success rates are not high; multiple births, a risk to babies and mother.",
+  "description": [
+   "It is very stressful, emotionally and physically.",
+   "Success rates are not high.",
+   "Multiple births can happen, and these put the mother and babies at risk."
+  ],
+  "course": "biology",
+  "lesson": "Treating infertility",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Treating infertility"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-ivf-steps": {
+  "title": "In vitro fertilisation (IVF)",
+  "caption": "In IVF, eggs are fertilised outside the body, in a laboratory, and one or two embryos are placed in the mother's uterus.",
+  "alt": "Five numbered steps: FSH and LH make several eggs mature; eggs collected; fertilised by sperm in the laboratory; embryos develop; one or two embryos inserted into the uterus.",
+  "description": [
+   "The mother is given FSH and LH so that several eggs mature.",
+   "The eggs are collected from the mother.",
+   "In the laboratory, the eggs are mixed with the father's sperm and fertilised.",
+   "The fertilised eggs develop into embryos.",
+   "Once each is a small ball of cells, one or two embryos are placed in the mother's uterus."
+  ],
+  "course": "biology",
+  "lesson": "Treating infertility",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Treating infertility"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-menstrual-cycle": {
+  "title": "The menstrual cycle",
+  "caption": "The cycle lasts about 28 days on average. The uterus lining breaks down at the start, builds up again, an egg is released at about day 14, and the lining is kept in place in case an embryo implants.",
+  "alt": "A cycle of four boxes: days 1 to 4, menstruation, lining breaks down; days 5 to 13, lining builds up; about day 14, ovulation, egg released; days 15 to 28, lining maintained.",
+  "description": [
+   "Days 1 to 4: the uterus lining breaks down and leaves the body.",
+   "The uterus lining builds up again.",
+   "About day 14: an egg is released from an ovary.",
+   "The lining is kept thick. If there's no pregnancy, it breaks down and the cycle starts again."
+  ],
+  "course": "biology",
+  "lesson": "Hormones in human reproduction",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Hormones in human reproduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-menstrual-hormones": {
+  "title": "Hormone levels during the menstrual cycle",
+  "caption": "FSH is highest early in the cycle. Oestrogen peaks just before day 14, when LH surges and ovulation happens. Progesterone is high in the second half and falls at the end. The levels are illustrative.",
+  "alt": "A graph of relative hormone level against day of the cycle, 0 to 28, with four curves. FSH is raised at the start with a small peak at day 14. Oestrogen rises to a peak at about day 12. LH stays low except for a sharp, tall peak at day 14. Progesterone is low until ovulation, then peaks at about day 21 and falls by day 28.",
+  "description": [
+   "FSH: raised early in the cycle.",
+   "Oestrogen: peaks at about day 12.",
+   "LH: a sharp peak at day 14; ovulation follows.",
+   "Progesterone: peaks at about day 21, then falls.",
+   "The levels are illustrative."
+  ],
+  "course": "biology",
+  "lesson": "Hormone interactions in the menstrual cycle",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Hormone interactions in the menstrual cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "LH surges at day 14",
+    "ok": true,
+    "detail": "2+12*exp(-((x-14)/1.2)^2) at 14 = 14; expected 13.5–14.5"
+   },
+   {
+    "name": "LH is low before the surge",
+    "ok": true,
+    "detail": "2+12*exp(-((x-14)/1.2)^2) at 7 = 2; expected 1.9–2.5"
+   },
+   {
+    "name": "oestrogen peaks before ovulation",
+    "ok": true,
+    "detail": "2+7*exp(-((x-12)/3)^2)+3*exp(-((x-21)/4)^2) at 12 = 9.02; expected 8.5–9.5"
+   },
+   {
+    "name": "progesterone peaks after ovulation",
+    "ok": true,
+    "detail": "1+9*exp(-((x-21)/4)^2) at 21 = 10; expected 9.5–10.5"
+   },
+   {
+    "name": "progesterone is low before ovulation",
+    "ok": true,
+    "detail": "1+9*exp(-((x-21)/4)^2) at 7 = 1; expected 0.9–1.2"
+   },
+   {
+    "name": "FSH is raised early in the cycle",
+    "ok": true,
+    "detail": "2+3*exp(-((x-3)/4)^2)+3*exp(-((x-14)/1.2)^2) at 3 = 5; expected 4.5–5.5"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-non-hormonal-contraception": {
+  "title": "Non-hormonal contraception",
+  "caption": "Non-hormonal methods stop sperm reaching an egg, kill sperm, or stop an embryo implanting.",
+  "alt": "A box labelled non-hormonal methods linked to four boxes: barrier methods (condom, diaphragm); intrauterine device; spermicide; sterilisation.",
+  "description": [
+   "Barrier methods such as condoms and diaphragms stop sperm reaching the egg.",
+   "An intrauterine device (IUD) in the uterus stops an embryo implanting; some types release a hormone.",
+   "Spermicides kill or disable sperm.",
+   "Surgical sterilisation of a man or a woman is permanent."
+  ],
+  "course": "biology",
+  "lesson": "Contraception",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Contraception"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-sex-hormones": {
+  "title": "The main reproductive hormones",
+  "caption": "At puberty, secondary sex characteristics develop, controlled by reproductive hormones. Testosterone is the main male hormone; oestrogen is the main female hormone.",
+  "alt": "A box labelled puberty linked to two boxes: testosterone, made in the testes, stimulates sperm production; oestrogen, made in the ovaries, eggs begin to mature.",
+  "description": [
+   "Testosterone: made by the testes; stimulates sperm production.",
+   "Oestrogen: made in the ovaries; at puberty eggs begin to mature."
+  ],
+  "course": "biology",
+  "lesson": "Hormones in human reproduction",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Hormones in human reproduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-thyroxine-feedback": {
+  "title": "Controlling thyroxine",
+  "caption": "When thyroxine is low, the pituitary gland releases TSH, which stimulates the thyroid to release thyroxine. As thyroxine returns to normal, less TSH is released: negative feedback.",
+  "alt": "A cycle of four boxes: thyroxine level low; pituitary releases TSH; thyroid releases thyroxine; thyroxine back to normal, so less TSH released.",
+  "description": [
+   "The thyroxine level in the blood falls too low.",
+   "The pituitary gland releases TSH.",
+   "TSH stimulates the thyroid gland to release thyroxine.",
+   "Thyroxine returns to normal, so less TSH is released."
+  ],
+  "course": "biology",
+  "lesson": "Adrenaline and thyroxine",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Adrenaline and thyroxine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-hormone-effects": {
+  "title": "Which hormone affects which",
+  "caption": "Some of the cycle's hormones act on the glands that make the others. A high level of oestrogen triggers the LH surge; progesterone inhibits FSH and LH.",
+  "alt": "A box labelled effects on other hormones linked to two boxes: high oestrogen, triggers the LH surge; progesterone, inhibits FSH and LH.",
+  "description": [
+   "A high level of oestrogen triggers the LH surge, which causes ovulation.",
+   "Progesterone inhibits FSH and LH, so no more eggs mature."
+  ],
+  "course": "biology",
+  "lesson": "Hormone interactions in the menstrual cycle",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Hormone interactions in the menstrual cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-contraception-failure": {
+  "title": "How often each method fails",
+  "caption": "The percentage of women who become pregnant within a year while using each method, in typical use. The implant is under 1%, shown here as 1; barrier methods range from 15 to 24%, shown here as 20.",
+  "alt": "A bar chart of failure rate in typical use over a year: implant about 1%; injection 3%; pill or patch 8%; barrier methods about 20%.",
+  "description": [
+   "Implant: under 1% become pregnant in a year.",
+   "Injection: 3%.",
+   "Pill or patch: 8%.",
+   "Barrier methods: 15 to 24%, shown as 20.",
+   "Lower bars mean the method is more effective."
+  ],
+  "course": "biology",
+  "lesson": "Contraception",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Contraception"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "barrier methods fail most often",
+    "ok": true,
+    "detail": "computed barrier"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "11 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
    }
   ]
  }

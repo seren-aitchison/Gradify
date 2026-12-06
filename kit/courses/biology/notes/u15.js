@@ -4700,6 +4700,356 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.3 "Maint
 SRC: OpenStax, Biology 2e, sections 41.4 "Nitrogenous Wastes" and 41.5 "Hormonal Control of Osmoregulatory Functions": ammonia is toxic and is converted to urea in the liver; ADH from the pituitary increases the water permeability of the collecting ducts, with negative feedback | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-5-hormonal-control-of-osmoregulatory-functions
 SRC: OpenStax, Biology 2e, section 41.1 "Osmoregulation and Osmotic Balance": dialysis removes wastes and excess water from the blood by diffusion; patients may dialyse until they are eligible for a kidney transplant | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance
 
+## Hormones in human reproduction
+TIER: AI-checked
+S: Hormones control how the body becomes able to reproduce at puberty, and then control the monthly menstrual cycle. This lesson covers the main male and female reproductive hormones and the four hormones of the menstrual cycle.
+LV: GCSE · Foundation and Higher
+O: Describe the roles of testosterone and oestrogen, including at puberty
+O: Outline the stages of the monthly cycle, including ovulation
+O: Describe what FSH, LH, oestrogen and progesterone each do during the cycle
+REQ: aqa-gcse-biology:4.5.3.4.a @3
+REQ: aqa-gcse-biology:4.5.3.4.b @1
+REQ: aqa-gcse-biology:4.5.3.4.c @1
+REQ: aqa-gcse-biology:4.5.3.4.d @1
+REQ: aqa-gcse-biology:4.5.3.4.e @3
+PRE: The endocrine system
+H: Puberty and the sex hormones @1
+HOOK: Between about 10 and 15, the body changes a lot: voices deepen, hair grows, and the body becomes able to reproduce. What sets all this off?
+P: At **puberty**, the **secondary sex characteristics** develop, under the control of reproductive hormones: changes such as body hair growing and, in boys, the voice deepening.
+D: bio-gcse-sex-hormones
+- **Testosterone** is the main male reproductive hormone. It is made in the **testes**. It stimulates **sperm production**.
+- **Oestrogen** is the main female reproductive hormone. It is made in the **ovaries**. From puberty, **eggs** begin to **mature** in the ovaries.
+!: "Hormones are only important at puberty." Reproductive hormones go on working throughout adult life, for example controlling the menstrual cycle every month.
+M1@1: Which hormone stimulates sperm production? | Testosterone | Oestrogen | Progesterone | Insulin | Testosterone, made by the testes, stimulates sperm production.
+SA1@1: Name the main female reproductive hormone and where it is made. | Oestrogen, made in the ovaries. | Oestrogen ; Made in the ovaries
+K: **Testosterone** (testes): sperm production. **Oestrogen** (ovaries): main female hormone. At puberty they cause **secondary sex characteristics**.
+H: The menstrual cycle @2
+P: From puberty, a woman's body goes through a monthly cycle that prepares the uterus for a possible pregnancy. On average the cycle takes about **28 days**, though it varies from person to person.
+D: bio-gcse-menstrual-cycle
+- **Menstruation** (days 1 to 4): the uterus lining breaks down and leaves the body as a period.
+- **Lining builds up** (days 5 to 13): the lining of the uterus thickens again.
+- **Ovulation** (about day 14): an egg is released from an ovary. This happens roughly once each cycle.
+- **Lining maintained** (days 15 to 28): the lining is kept in place in case an embryo arrives. If no pregnancy happens, it breaks down and the cycle starts again.
+M2@2: What is ovulation? | The release of an egg from an ovary | The breakdown of the uterus lining | The thickening of the uterus lining | The fertilisation of an egg by sperm | Ovulation is the release of an egg from an ovary, at about day 14.
+NUM1@2: A woman's menstrual cycles each last 28 days. How many cycles does she have in 364 days? | 13 | 0 | cycles | Number of cycles = 364 ÷ 28 = 13.
+K: The cycle lasts about **28 days**: **menstruation**, the **lining builds up**, **ovulation** at about day 14, then the **lining** is **maintained**.
+H: Four hormones control the cycle @3
+P: Four hormones work together in the menstrual cycle. Two come from the **pituitary gland** and two from the **ovaries**.
+D: bio-gcse-cycle-hormones
+- **FSH** (follicle stimulating hormone), from the pituitary: makes **an egg mature** in the ovary.
+- **LH** (luteinising hormone), from the pituitary: makes **the egg** be **released** (ovulation).
+- **Oestrogen**, from the ovaries: makes the uterus **lining build up**.
+- **Progesterone**, from the ovaries: keeps the **lining maintained**. When progesterone falls, the lining breaks down.
+!: "LH makes the egg mature." FSH makes the egg mature; LH triggers its release.
+M3@3: Which hormone makes an egg mature in the ovary? | FSH | LH | Progesterone | Testosterone | FSH (follicle stimulating hormone) causes an egg to mature in the ovary.
+SA2@3: Give the role of LH in the menstrual cycle. | LH stimulates the release of an egg from the ovary (ovulation). | Stimulates release of an egg ; Ovulation
+SA3@3: Name the two hormones that keep the uterus lining in place. | Oestrogen and progesterone. | Oestrogen ; Progesterone
+K: **FSH**: egg matures. **LH**: egg released. **Oestrogen** and **progesterone**: build up and maintain the **uterus lining**.
+EXAM2#biology-u15-82-e1@1: Describe the role of testosterone. | 2 | Testosterone is the main male reproductive hormone, made by the testes. It stimulates sperm production. | Made by the testes ; Stimulates sperm production | Saying it is made by the pituitary ; Saying it matures eggs |  | Describe means say what it does. One mark for where it is made, one for its effect.
+EXAM3#biology-u15-82-e2@2: Describe what happens to the uterus lining during one menstrual cycle. | 3 | At the start of the cycle the uterus lining breaks down during menstruation. It then builds up again. After ovulation the lining is maintained, and if no pregnancy happens it breaks down again. | Lining breaks down at menstruation ; Lining builds up again ; Lining maintained after ovulation | Confusing the lining with the egg ; Missing out that the lining builds up |  | Describe means give the stages in order. One mark for each stage.
+EXAM4#biology-u15-82-e3@3: Describe what FSH, LH, oestrogen and progesterone each do in the menstrual cycle. | 4 | FSH makes an egg mature in the ovary. LH triggers release of the egg. Oestrogen makes the uterus lining build up. Progesterone keeps the lining maintained. | FSH: egg matures ; LH: egg released ; Oestrogen: lining builds up ; Progesterone: lining maintained | Swapping FSH and LH ; Saying progesterone releases the egg |  | Describe means give each hormone's role. One mark per hormone.
+EV: established | Testosterone is made by the testes and stimulates sperm production; estrogen is made by the ovaries; reproductive hormones produce secondary sex characteristics at puberty.
+EV: established | FSH stimulates egg development; a surge in LH causes ovulation at about day 14 of an average 28-day cycle; estradiol causes the endometrium to thicken; progesterone maintains the uterine lining, and the lining breaks down when progesterone falls.
+T: Puberty | The stage when the body becomes able to reproduce
+T: Secondary sex characteristics | Body changes at puberty, such as body hair and a deeper voice in boys
+T: Testosterone | The main male reproductive hormone, made by the testes
+T: Oestrogen | The main female reproductive hormone, made in the ovaries
+T: Ovulation | The release of an egg from an ovary
+T: Menstruation | The breakdown of the uterus lining at the start of the cycle
+T: FSH | Follicle stimulating hormone: makes an egg mature
+T: LH | Luteinising hormone: stimulates the release of an egg
+T: Progesterone | A hormone from the ovaries that maintains the uterus lining
+Q: What do reproductive hormones cause at puberty? | Secondary sex characteristics to develop.
+Q: Where is testosterone made? | In the testes.
+Q: What does testosterone stimulate? | Sperm production.
+Q: Where is oestrogen made? | In the ovaries.
+Q: About how long is a menstrual cycle? | About 28 days on average.
+Q: When does ovulation happen? | At about day 14.
+Q: What does FSH do? | Makes an egg mature in the ovary.
+Q: What does LH do? | Stimulates release of the egg.
+Q: What do oestrogen and progesterone do? | Build up and maintain the uterus lining.
+SUM: At puberty, secondary sex characteristics develop, controlled by reproductive hormones.
+SUM: Testosterone, from the testes, stimulates sperm production; oestrogen is made in the ovaries.
+SUM: The menstrual cycle lasts about 28 days; an egg is released at ovulation, about day 14.
+SUM: FSH makes an egg mature; LH stimulates its release.
+SUM: Oestrogen and progesterone build up and maintain the uterus lining.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.4 "Hormones in human reproduction" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 43.4 "Hormonal Control of Human Reproduction": testosterone and sperm production; FSH, LH, estrogen and progesterone in the ovarian and menstrual cycles; average 28-day cycle with ovulation at about day 14 | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-4-hormonal-control-of-human-reproduction
+SRC: OpenStax, Biology 2e, section 37.5 "Endocrine Glands": the testes produce testosterone and the ovaries produce estradiol and progesterone | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
+
+## Hormone interactions in the menstrual cycle
+TIER: AI-checked
+S: The four menstrual-cycle hormones don't act alone: each one changes how much of the others is released, so the cycle runs on by itself, month after month. This Higher-tier lesson explains how FSH, LH, oestrogen and progesterone control each other, and how to read a graph of their levels.
+LV: GCSE · Higher
+O: Explain how FSH, oestrogen, LH and progesterone affect each other to control the cycle (Higher)
+O: Read and interpret a graph of hormone levels across the cycle (Higher)
+REQ: aqa-gcse-biology:4.5.3.4.f @1
+REQ: aqa-gcse-biology:4.5.3.4.g @2
+PRE: Hormones in human reproduction
+H: How the hormones control each other (Higher) @1
+HOOK: Nobody has to remember to start the next cycle: it happens by itself. How do the hormones keep it going?
+P: Each hormone acts on a target, and some of those targets are the glands that make the other hormones. Follow the cycle round:
+D: bio-gcse-hormone-interactions
+- **FSH** from the pituitary gland makes **an egg mature** inside a follicle in the ovary.
+- The developing follicle releases **oestrogen**. Oestrogen makes the uterus **lining build up**.
+- When oestrogen reaches a high level, it triggers a sudden rise in **LH**: the **LH surge**. The surge causes **ovulation**.
+- After ovulation, the ovary releases **progesterone**. Progesterone keeps the lining in place, and it **inhibits FSH and LH**, so no more eggs mature for now. Later in the cycle, oestrogen also helps keep FSH low.
+- If there's no pregnancy, **progesterone falls**. The **lining breaks down** (menstruation), and with progesterone gone, FSH can rise again, so a new cycle begins.
+!: "Oestrogen causes ovulation." Oestrogen triggers the LH surge; it is LH that causes ovulation.
+M1@1: What causes the LH surge before ovulation? | A high level of oestrogen | A high level of progesterone | A fall in FSH | The lining breaking down | When oestrogen reaches a high level, it triggers the LH surge, which causes ovulation.
+SA1@1: Explain why no more eggs mature after ovulation. | The ovary releases progesterone, which inhibits FSH, so no more eggs mature. | Progesterone released ; Inhibits FSH, so no eggs mature
+D: bio-gcse-hormone-effects
+P: So oestrogen and progesterone don't just act on the uterus: they also change what the **pituitary gland** releases. This is what keeps the cycle running.
+K: **FSH** → egg matures, follicle releases **oestrogen** → high oestrogen → **LH surge** → **ovulation** → **progesterone** **inhibits FSH and LH**. Progesterone falls → lining breaks down → FSH rises.
+H: Reading a hormone graph (Higher) @2
+P: Exam questions often give you a graph showing how each hormone's level changes through one cycle, and ask you to extract data from it. Read it by asking which hormone is high at each point, and what that hormone does.
+D: bio-gcse-menstrual-hormones
+- **FSH** is raised early in the cycle, as an egg matures.
+- **Oestrogen** rises to a peak at about day 12, as the lining builds up.
+- **LH** stays low, then shows a sharp, tall peak at **day 14**: ovulation follows.
+- **Progesterone** is low until ovulation, then peaks at about day 21, and falls by day 28: the lining then breaks down.
+!: "The tallest peak is the most important hormone." The heights only show each hormone's own changes. What matters is the timing: which rise comes before which.
+M2@2: On the graph, which hormone peaks at day 14? | LH | Progesterone | FSH | Oestrogen | LH shows a sharp peak at day 14, and this causes ovulation.
+M3@2: Why does progesterone fall at the end of the cycle? | No pregnancy has happened | LH has reached its peak | FSH has stopped the ovary | A new egg is maturing | With no pregnancy, progesterone falls, so the lining breaks down.
+NUM1@2: On the graph, LH is about 2 units on day 7 and about 14 units on day 14. How many times higher is LH at its peak? | 7 | 0.2 | times | 14 ÷ 2 = 7, so LH at its peak is about 7 times its level on day 7.
+K: On the graph: **oestrogen** peaks just before **day 14**; the **LH** peak at day 14 means **ovulation**; **progesterone** is high in the second half, then falls.
+EXAM4#biology-u15-83-e1@1: Explain how FSH, oestrogen, LH and progesterone interact to control the menstrual cycle. | 4 | FSH makes an egg mature, and the follicle releases oestrogen. A high level of oestrogen triggers a surge of LH. The LH surge causes ovulation. After ovulation, progesterone is released, which inhibits FSH and LH. | FSH: egg matures, oestrogen released ; High oestrogen triggers LH surge ; → LH causes ovulation ; Progesterone inhibits FSH and LH | Saying oestrogen causes ovulation ; Listing hormones without links between them |  | Explain means link each hormone to the next. One mark for each link in the sequence.
+EXAM2#biology-u15-83-e2@2: Explain, using the graph, why ovulation happens at about day 14. | 2 | Oestrogen peaks just before day 14 and triggers the LH surge. LH peaks at day 14, and LH causes ovulation. | Oestrogen peaks before day 14, triggering LH ; → LH peaks at day 14, causing ovulation | Saying FSH peaks cause ovulation ; Giving the day without a reason |  | Explain means use the graph to give reasons. One mark for the oestrogen peak, one for LH causing ovulation.
+EXAM2#biology-u15-83-e3@1: Explain why the uterus lining breaks down at the end of a cycle in which no pregnancy happens. | 2 | With no pregnancy, progesterone falls. Progesterone maintains the lining, so when it falls the lining breaks down. | Progesterone falls ; → So the lining is no longer maintained and breaks down | Saying oestrogen breaks down the lining ; Saying LH causes menstruation |  | Explain means give the cause. One mark for progesterone falling, one for linking it to the lining.
+EV: established | FSH stimulates follicle development and the follicles release estrogen; a high level of estrogen causes a rapid rise in LH, which causes ovulation; progesterone inhibits FSH and LH release; FSH is inhibited by progesterone and estradiol in the luteal phase; the endometrium degenerates as progesterone levels drop.
+T: Follicle | A small structure in the ovary in which an egg matures
+T: LH surge | The sudden rise in LH just before ovulation
+T: Inhibit | Reduce or stop the release of something
+Q: What does the follicle release as the egg matures? | Oestrogen.
+Q: What triggers the LH surge? | A high level of oestrogen.
+Q: What does the LH surge cause? | Ovulation.
+Q: Which two hormones does progesterone inhibit? | FSH and LH.
+Q: What happens to the lining when progesterone falls? | It breaks down.
+Q: On the graph, which hormone peaks at day 14? | LH.
+Q: When is progesterone highest? | In the second half of the cycle, at about day 21.
+SUM: FSH makes an egg mature; the follicle releases oestrogen (Higher).
+SUM: A high level of oestrogen triggers the LH surge, which causes ovulation.
+SUM: Progesterone maintains the lining and inhibits FSH and LH.
+SUM: When progesterone falls, the lining breaks down and FSH rises again.
+SUM: On a hormone graph, LH peaks at day 14, just after oestrogen peaks.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.4 "Hormones in human reproduction" (interactions and graphs: Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 43.4 "Hormonal Control of Human Reproduction": follicles release estrogen; high estrogen causes FSH and especially LH to rise rapidly; the LH spike causes ovulation; progesterone inhibits FSH and LH; the endometrium degenerates as progesterone drops | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-4-hormonal-control-of-human-reproduction
+
+## Contraception
+TIER: AI-checked
+S: Contraception lets people choose whether and when to have children. Some methods use hormones to stop eggs maturing; others stop sperm and egg meeting in other ways. This lesson covers how each method works and how to weigh one method against another.
+LV: GCSE · Foundation and Higher
+O: Describe how hormonal methods of contraception work
+O: Describe how non-hormonal methods of contraception work
+O: Evaluate methods of contraception, using data on how effective they are
+REQ: aqa-gcse-biology:4.5.3.5.b @1
+REQ: aqa-gcse-biology:4.5.3.5.c @1
+REQ: aqa-gcse-biology:4.5.3.5.c @2
+REQ: aqa-gcse-biology:4.5.3.5.a @3
+PRE: Hormones in human reproduction
+H: Hormonal methods @1
+HOOK: The hormones that control the menstrual cycle can be used to switch part of it off. How?
+P: **Contraception** means preventing pregnancy: a way of keeping fertility controlled. People can choose from a wide variety of methods, both **hormonal** and **non-hormonal**. Hormonal methods work by stopping eggs from maturing or being released, so there is no egg to fertilise.
+D: bio-gcse-hormonal-contraception
+- The **oral contraceptive** ("the pill") contains hormones that **inhibit FSH**. Without FSH, no eggs mature.
+- An **injection**, an **implant** under the skin or a **skin patch** releases **progesterone** slowly. This stops eggs maturing and being released, and one injection or implant works for **months or years**.
+!: "Hormonal contraception kills sperm." Hormonal methods act on the woman's eggs, not on sperm: they stop eggs maturing or being released.
+M1@1: How does the oral contraceptive prevent pregnancy? | It inhibits FSH, so no eggs mature | It kills sperm in the vagina | It blocks sperm reaching the uterus | It stops the lining building up | The pill contains hormones that inhibit FSH, so no eggs mature.
+SA1@1: Name the hormone released slowly by a contraceptive implant. | Progesterone. | Progesterone
+K: **Hormonal** methods: the **oral contraceptive** **inhibits FSH**, so no eggs mature; an **injection**, **implant** or **skin patch** releases **progesterone** slowly, for months or years.
+H: Non-hormonal methods @2
+P: Non-hormonal methods use no hormones. They stop sperm reaching an egg, kill sperm, stop an embryo implanting, or avoid sex when an egg could be fertilised.
+D: bio-gcse-non-hormonal-contraception
+- **Barrier methods**, like **condoms** and **diaphragms**, block sperm from getting to the egg.
+- An **intrauterine device** (IUD) is placed in the uterus. It stops an embryo from implanting; some types also release a hormone.
+- **Spermicides** are chemicals that kill sperm or stop them working.
+- **Abstaining**: not having sex around the time when an egg may be present in the oviduct.
+- **Surgical sterilisation**: an operation on a man or a woman that is permanent.
+!: "An IUD is a barrier method." An IUD doesn't block sperm: it stops an embryo implanting in the uterus.
+M2@2: How do condoms prevent pregnancy? | They stop sperm reaching the egg | They stop eggs from maturing | They stop an embryo implanting | They inhibit FSH and LH | Condoms are a barrier method: they block sperm from reaching the egg.
+SA2@2: Describe how an intrauterine device prevents pregnancy. | It stops an embryo implanting in the uterus; some types release a hormone. | Stops an embryo implanting ; Some release a hormone
+K: **Non-hormonal**: **barrier methods** (**condoms**, **diaphragms**) block sperm; an **IUD** stops implantation; **spermicides** kill sperm; **abstaining** around ovulation; **sterilisation** is permanent.
+H: Evaluating the methods @3
+P: To evaluate a method, weigh up how well it works against its drawbacks. One measure of how well it works is the failure rate: the percentage of women using it who become pregnant within a year, in typical use.
+D: bio-gcse-contraception-failure
+- The **implant** fails in under 1% of women a year, and lasts for months or years, so there is nothing to remember each day.
+- The **injection** fails in 3%, and the **pill or patch** in 8%: the pill has to be taken regularly.
+- **Barrier methods** fail in 15 to 24%, the highest of these.
+- **Sterilisation** fails in under 1%, but it is **permanent**, so it only suits people who don't want children in future.
+- **Abstaining** around ovulation needs no hormones or devices, but it fails more often, in 12 to 25%.
+!: "The best method is the one with the lowest failure rate." Evaluate means weighing several points: effectiveness, how long it lasts, whether it can be reversed, and what suits the person.
+M3@3: Which method in the chart has the highest failure rate? | Barrier methods | The implant | The injection | The pill or patch | Barrier methods fail in 15 to 24% of women a year, the highest in the chart.
+NUM1@3: In a group of 200 women using the pill for a year, 8% become pregnant. How many women is that? | 16 | 0 | women | 8% of 200 = 0.08 × 200 = 16.
+SA3@3: Give one advantage and one disadvantage of sterilisation. | Advantage: it fails in under 1% of cases. Disadvantage: it is permanent. | Very effective, under 1% fail ; It is permanent
+K: To **evaluate**, compare **failure rates** (implant and sterilisation under 1%; barrier 15 to 24%) and other points, such as how long it lasts and whether it is **permanent**.
+EXAM2#biology-u15-84-e1@1: Explain how the oral contraceptive prevents pregnancy. | 2 | It contains hormones that inhibit FSH. So no eggs mature, and there is no egg to fertilise. | Hormones inhibit FSH ; → So no eggs mature | Saying it kills sperm ; Saying it blocks sperm |  | Explain means give how it works and the result. One mark each.
+EXAM3#biology-u15-84-e2@2: Describe three non-hormonal methods of contraception and how each one works. | 3 | Condoms are a barrier method that stops sperm reaching the egg. Spermicides kill sperm. An intrauterine device stops an embryo implanting. | Barrier (condom or diaphragm): stops sperm reaching egg ; Spermicide: kills sperm ; IUD: stops implantation | Naming the pill or implant as non-hormonal ; Naming methods without how they work |  | Describe means name each method and say how it works. One mark for each method with its action.
+EXAM4#biology-u15-84-e3@3: Evaluate the use of a contraceptive implant compared with condoms. | 4 | The implant fails in under 1% of women a year, but barrier methods such as condoms fail in 15 to 24%. The implant lasts for months or years, so there is nothing to remember. But the implant uses hormones, while condoms don't. Overall, the implant is more effective. | Implant under 1% vs barrier 15 to 24% ; Implant lasts months or years ; Condoms use no hormones ; Overall judgement, implant more effective | Only describing one method ; No conclusion |  | Evaluate means give points for both and reach a judgement. Up to three marks for points, one for the conclusion.
+EV: established | Hormonal methods use synthetic progesterone, sometimes with estrogen, to stop FSH and LH being released so no egg is available; barrier methods block sperm; IUDs prevent implantation; spermicides kill sperm; sterilisation is permanent. Typical-use failure rates over 12 months: implant under 1%, injection 3%, oral, patch or ring 8%, barrier 15 to 24%, natural family planning 12 to 25%, sterilisation under 1%.
+T: Contraception | Preventing pregnancy
+T: Oral contraceptive | A pill containing hormones that inhibit FSH
+T: Implant | A small device under the skin that releases progesterone slowly
+T: Barrier method | A method, such as a condom, that stops sperm reaching an egg
+T: Intrauterine device | A device in the uterus that stops an embryo implanting
+T: Spermicide | A chemical that kills sperm
+T: Sterilisation | A permanent operation that prevents pregnancy
+T: Failure rate | The percentage of women using a method who become pregnant in a year
+Q: Which hormone does the oral contraceptive inhibit? | FSH.
+Q: Which hormone does an implant release? | Progesterone.
+Q: How long can an implant or injection work? | Months or years.
+Q: Name two barrier methods. | Condoms and diaphragms.
+Q: How does an IUD prevent pregnancy? | It stops an embryo implanting.
+Q: What do spermicides do? | Kill or disable sperm.
+Q: Which method is permanent? | Sterilisation.
+Q: Which methods in the chart fail most often? | Barrier methods.
+SUM: Contraception uses hormonal and non-hormonal methods.
+SUM: The pill inhibits FSH; implants, injections and patches release progesterone for months or years.
+SUM: Barrier methods block sperm; IUDs stop implantation; spermicides kill sperm.
+SUM: Sterilisation is permanent; abstaining avoids sex around ovulation.
+SUM: To evaluate, compare failure rates and other points such as permanence.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.5 "Contraception" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 43.5 "Human Pregnancy and Birth", Contraception and Birth Control and Table 43.3: how each method works, and failure rates in typical use over 12 months | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-5-human-pregnancy-and-birth
+
+## Treating infertility
+TIER: AI-checked
+S: Some couples can't conceive a baby. The same hormones that control the menstrual cycle can be given as medicines to help. This Higher-tier lesson covers fertility drugs and IVF, and why fertility treatment is hard on the people who have it.
+LV: GCSE · Higher
+O: Explain how FSH and LH are used in a fertility drug (Higher)
+O: Describe the steps of IVF treatment (Higher)
+O: Evaluate fertility treatment, including its drawbacks (Higher)
+REQ: aqa-gcse-biology:4.5.3.6.a @1
+REQ: aqa-gcse-biology:4.5.3.6.b @1
+REQ: aqa-gcse-biology:4.5.3.6.c @2
+REQ: aqa-gcse-biology:4.5.3.6.d @3
+PRE: Hormones in human reproduction
+H: Fertility drugs (Higher) @1
+HOOK: If a woman's eggs don't mature, she can't become pregnant. Which hormones could fix that?
+P: One cause of **infertility** is that a woman doesn't release enough of the hormones that make eggs mature. Hormones are used in modern reproductive technologies to treat this.
+D: bio-gcse-fertility-drug
+- **FSH and LH** are **given** to the woman as a "**fertility drug**".
+- FSH makes **eggs mature**, and LH makes them be released.
+- She can then become pregnant naturally, through sex: this gives a **pregnancy** without any laboratory step.
+!: "Fertility drugs fertilise the egg." The drug only makes eggs mature and be released. Fertilisation still happens inside the body, by sperm.
+M1@1: Which two hormones are given in a fertility drug? | FSH and LH | Insulin and glucagon | Oestrogen and testosterone | ADH and thyroxine | A fertility drug contains FSH, which makes eggs mature, and LH, which makes them be released.
+SA1@1: Explain how a fertility drug helps a woman become pregnant. | It contains FSH and LH. FSH makes eggs mature and LH stimulates their release, so they can be fertilised. | FSH: eggs mature ; LH: eggs released
+K: A **fertility drug** contains **FSH and LH**: **eggs mature** and are released, so the woman may become pregnant naturally.
+H: IVF (Higher) @2
+P: **In vitro fertilisation** (IVF) means fertilisation outside the body, in a laboratory. It can help when, for example, eggs can't reach the uterus.
+D: bio-gcse-ivf-steps
+- **FSH and LH**: the mother is given these hormones, so several eggs mature at once.
+- **Eggs collected**: the eggs are removed from the mother.
+- **Fertilised**: in the laboratory, the eggs are mixed with sperm from the father.
+- **Embryos develop**: each fertilised egg divides to form an embryo.
+- **Inserted**: when the embryos are still tiny balls of cells, one or two of them are placed into the mother's uterus.
+!: "In IVF the baby grows in the laboratory." Only fertilisation and the first few days happen in the laboratory. The embryo then develops in the mother's uterus.
+M2@2: Where are the eggs fertilised in IVF? | In a laboratory | In the mother's uterus | In the mother's ovary | In the mother's oviduct | In IVF, the eggs are collected and fertilised by sperm in a laboratory.
+M3@2: Why is the mother given FSH and LH at the start of IVF? | So several eggs mature | So the uterus lining breaks down | So sperm can swim faster | So the embryo is inserted | FSH and LH make several eggs mature, so several can be collected.
+SA2@2: Describe what happens to the embryos at the end of IVF. | Once each has become a small ball of cells, one or two embryos are placed in the mother's uterus. | One or two embryos ; Placed in the uterus
+K: IVF: **FSH and LH** → several eggs mature → **eggs collected** → **fertilised** by sperm in a laboratory → **embryos develop** → one or two **inserted** into the uterus.
+H: Drawbacks of fertility treatment (Higher) @3
+P: Fertility treatment lets a woman try for a baby who is biologically her own. But it has drawbacks that people weigh up before starting:
+D: bio-gcse-ivf-drawbacks
+- It is very **stressful**, both emotionally and physically.
+- It has **low success rates**: many treatments don't lead to a baby.
+- It can lead to **multiple births**, such as twins, and these are a risk to both the mother and the babies. Inserting fewer embryos lowers this risk, but makes success less likely.
+!: "IVF always works." Success rates are not high, and couples may have several attempts.
+M4@3: Why can IVF lead to twins or triplets? | More than one embryo may be inserted | FSH makes eggs split in two | Sperm fertilise one egg twice | LH makes the uterus larger | One or two embryos are inserted, and more than one may develop, giving a multiple birth.
+SA3@3: Give two drawbacks of fertility treatment. | It is emotionally and physically stressful, success rates are not high, and it can cause multiple births. | Stressful ; Low success rates ; Multiple births
+K: Fertility treatment drawbacks: **stressful**, **low success rates**, risk of **multiple births**.
+EXAM2#biology-u15-85-e1@1: Explain how a fertility drug can treat infertility in a woman. | 2 | The drug contains FSH and LH. FSH makes eggs mature and LH stimulates their release, so they can be fertilised and she can become pregnant. | Contains FSH and LH ; → Eggs mature and are released | Saying the drug fertilises eggs ; Naming oestrogen or progesterone |  | Explain means say how it works. One mark for the hormones, one for their effect.
+EXAM4#biology-u15-85-e2@2: Describe the steps of IVF treatment. | 4 | The mother is given FSH and LH so several eggs mature. The eggs are collected and fertilised by the father's sperm in a laboratory. The fertilised eggs develop into embryos. The doctor inserts one or two embryos into her uterus. | FSH and LH given, eggs mature ; Eggs collected ; Fertilised by sperm in a laboratory ; Embryos inserted into the uterus | Saying the baby grows in the laboratory ; Missing the hormone step |  | Describe means give the steps in order. One mark for each step.
+EXAM4#biology-u15-85-e3@3: Evaluate the use of IVF to treat infertility. | 4 | IVF lets a woman try for a baby who is biologically her own. However, it is very stressful, emotionally and physically, and many treatments fail, so success rates are low. Multiple births can happen, putting the mother and babies at risk. Overall, it is worthwhile for some couples, but they need to weigh up the risks. | Lets her try for her own baby ; Stressful ; Low success rates or multiple births risky ; Judgement | Only giving drawbacks ; No conclusion |  | Evaluate means give points for and against and reach a judgement. Up to three marks for points, one for the conclusion.
+EV: established | The specification states that a fertility drug containing FSH and LH can be given to a woman, and describes the steps of IVF and its drawbacks: stress, low success rates and multiple births.
+EV: established | In IVF, eggs collected after hormonal treatment are fertilised outside the body and one or more embryos are placed in the uterus; the procedures can result in multiple births.
+T: Infertility | Being unable to conceive a baby
+T: Fertility drug | A medicine containing FSH and LH that makes eggs mature and be released
+T: IVF | In vitro fertilisation: fertilising eggs outside the body, in a laboratory
+T: Embryo | The ball of cells that develops from a fertilised egg
+T: Multiple birth | Having more than one baby at once, such as twins
+Q: Which hormones does a fertility drug contain? | FSH and LH.
+Q: What does IVF stand for? | In vitro fertilisation.
+Q: Where are eggs fertilised in IVF? | In a laboratory.
+Q: Why is the mother given FSH and LH in IVF? | So several eggs mature.
+Q: How many embryos are usually inserted? | One or two.
+Q: Give three drawbacks of fertility treatment. | Stressful, low success rates, multiple births.
+SUM: A fertility drug of FSH and LH makes eggs mature and be released (Higher).
+SUM: In IVF, FSH and LH make several eggs mature, and the eggs are collected.
+SUM: The eggs are fertilised by sperm in a laboratory and develop into embryos.
+SUM: One or two of the embryos are then inserted into the uterus.
+SUM: Fertility treatment is stressful, has low success rates and can lead to risky multiple births.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.6 "The use of hormones to treat infertility" (Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 43.5 "Human Pregnancy and Birth", Infertility: in IVF, eggs are collected after hormonal treatment, fertilised outside the body, and embryos are placed in the uterus; the procedures can result in multiple births | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-5-human-pregnancy-and-birth
+
+## Adrenaline and thyroxine
+TIER: AI-checked
+S: Two more hormones prepare the body for action and keep it ticking over. Adrenaline gets you ready to face danger in seconds; thyroxine sets how fast your body's chemical reactions run, day in, day out. This Higher-tier lesson covers what each one does and how thyroxine is kept at the right level by negative feedback.
+LV: GCSE · Higher
+O: Explain the role of adrenaline in the 'fight or flight' response (Higher)
+O: Explain the role of thyroxine in metabolism, growth and development (Higher)
+O: Explain how thyroxine levels are controlled by negative feedback (Higher)
+REQ: aqa-gcse-biology:4.5.3.7.a @1
+REQ: aqa-gcse-biology:4.5.3.7.b @1
+REQ: aqa-gcse-biology:4.5.3.7.c @2
+REQ: aqa-gcse-biology:4.5.3.7.d @3
+PRE: The endocrine system
+H: Adrenaline (Higher) @1
+HOOK: A loud bang behind you: your heart pounds and you are ready to run before you have even thought about it. What's going on?
+P: When you are frightened or stressed, your **adrenal glands**, which sit on top of the kidneys, release the hormone **adrenaline** into the blood.
+D: bio-gcse-adrenaline-effects
+- Adrenaline makes the **heart rate increase**, and breathing gets faster.
+- This delivers **more oxygen and glucose** to the muscles and brain.
+- With more oxygen and glucose, muscle cells can respire faster and release more energy, so the body is ready to fight or run away: the **'fight or flight'** response.
+!: "Adrenaline is only released during exercise." Adrenaline is released when you are afraid or stressed, preparing you for action before you start moving.
+M1@1: Which glands release adrenaline? | The adrenal glands | The thyroid gland | The pituitary gland | The pancreas | Adrenaline is released by the adrenal glands, which sit on top of the kidneys.
+SA1@1: Explain how adrenaline prepares the body for 'fight or flight'. | It increases the heart rate, so more oxygen and glucose reach the brain and muscles. | Increases heart rate ; More oxygen and glucose to brain and muscles
+K: In fear or stress, the **adrenal glands** release **adrenaline**: **heart rate increases**, delivering **more oxygen and glucose** to the muscles and brain, for **'fight or flight'**.
+H: Thyroxine (Higher) @2
+P: **Thyroxine** is made by the **thyroid** gland in the neck. It stimulates the **basal metabolic rate**: how quickly the body's chemical reactions happen when it is at rest. Thyroxine increases the amount of energy that cells release.
+D: bio-gcse-endocrine-glands
+P: Thyroxine is also important for normal **growth and development**. On the diagram, find the **thyroid** in the neck and an **adrenal gland** on top of each kidney. The **pituitary gland** in the head controls the thyroid; the **pancreas**, each **ovary** and the **testes** make other hormones.
+!: "Thyroxine is made by the pituitary gland." Thyroxine comes from the thyroid. The pituitary releases a different hormone, TSH, which controls the thyroid.
+M2@2: What does thyroxine stimulate? | The basal metabolic rate | The heart rate in danger | The release of an egg | The reabsorption of water | Thyroxine stimulates the basal metabolic rate: the rate of the body's chemical reactions at rest.
+SA2@2: Give two roles of thyroxine in the body. | It stimulates the basal metabolic rate, and it is important for growth and development. | Stimulates basal metabolic rate ; Growth and development
+K: **Thyroxine**, from the **thyroid**, stimulates the **basal metabolic rate** and is important for **growth and development**.
+H: Controlling thyroxine (Higher) @3
+P: The thyroxine level is kept steady by **negative feedback**, through a second hormone called **TSH**, released by the pituitary gland.
+D: bio-gcse-thyroxine-feedback
+- **Thyroxine low**: the level of thyroxine in the blood falls.
+- **TSH released**: the pituitary gland releases more TSH.
+- **Thyroxine released**: TSH stimulates the thyroid to release more thyroxine.
+- **Back to normal**: as thyroxine rises to normal, the pituitary releases less TSH, so the thyroid releases less thyroxine.
+P: It also works the other way round: if thyroxine is too high, less TSH is released, so less thyroxine is made.
+!: "Negative feedback means the hormone always goes down." Negative feedback reverses any change: it brings a low level up and a high level down, back to normal.
+M3@3: The thyroxine level falls. What happens next? | The pituitary releases more TSH | The thyroid stops making thyroxine | The adrenal glands release TSH | The pituitary releases less TSH | When thyroxine falls, the pituitary releases more TSH, which stimulates the thyroid.
+SA3@3: Explain what happens when the thyroxine level is too high. | The pituitary releases less TSH, so the thyroid releases less thyroxine, and the level falls back to normal. | Less TSH released ; Thyroid releases less thyroxine
+K: **Negative feedback**: **thyroxine low** → pituitary releases **TSH** → thyroid releases thyroxine → **back to normal** → less TSH.
+EXAM3#biology-u15-86-e1@1: Explain how adrenaline prepares the body for 'fight or flight'. | 3 | In fear or stress, the adrenal glands release adrenaline. It increases the heart rate. This delivers more oxygen and glucose to the muscles and brain, so muscle cells can respire faster. | Released by adrenal glands in fear or stress ; Increases heart rate ; → More oxygen and glucose to brain and muscles | Saying adrenaline comes from the pituitary ; Saying it lowers heart rate |  | Explain means link each effect to the next. One mark for each step.
+EXAM2#biology-u15-86-e2@2: Describe the roles of thyroxine in the body. | 2 | The thyroid gland releases thyroxine, which stimulates the basal metabolic rate. It is also important for growth and development. | Stimulates basal metabolic rate ; Important for growth and development | Saying thyroxine is made by the pituitary ; Confusing it with adrenaline |  | Describe means state what it does. One mark for each role.
+EXAM4#biology-u15-86-e3@3: Explain how negative feedback keeps the level of thyroxine in the blood steady. | 4 | When the thyroxine level falls, the pituitary gland releases TSH. TSH stimulates the thyroid to release thyroxine. As thyroxine returns to normal, less TSH is released. So the change is reversed. | Thyroxine low, pituitary releases TSH ; TSH stimulates the thyroid ; → Thyroid releases thyroxine ; Less TSH when back to normal | Saying the thyroid releases TSH ; Not saying how the response stops |  | Explain means give each step and how it links to the next. One mark for each step.
+EV: established | Epinephrine (adrenaline) from the adrenal medulla is released in response to stress, preparing the body for fight or flight; it increases heart rate, breathing rate, blood pressure and blood glucose.
+EV: established | The thyroid makes thyroxine, which increases the rate of ATP production and maintains metabolism; TSH from the anterior pituitary stimulates its release; hormone release is regulated by negative feedback.
+T: Adrenaline | A hormone from the adrenal glands that prepares the body for 'fight or flight'
+T: Fight or flight | The body's response that prepares it to face or escape danger
+T: Thyroxine | A hormone from the thyroid gland that stimulates the basal metabolic rate
+T: Basal metabolic rate | How quickly the body's chemical reactions happen at rest
+T: TSH | A hormone from the pituitary gland that stimulates the thyroid
+T: Negative feedback | A change triggers a response that reverses it, back to normal
+Q: Where is adrenaline made? | In the adrenal glands.
+Q: When is adrenaline released? | In times of fear or stress.
+Q: What does adrenaline do to the heart rate? | Increases it.
+Q: Why does adrenaline help in danger? | More oxygen and glucose reach the brain and muscles.
+Q: Which gland makes thyroxine? | The thyroid.
+Q: What does thyroxine stimulate? | The basal metabolic rate.
+Q: Which hormone stimulates the thyroid? | TSH, from the pituitary gland.
+Q: How is the thyroxine level controlled? | By negative feedback.
+SUM: In fear or stress, the adrenal glands release adrenaline (Higher).
+SUM: Adrenaline increases heart rate, delivering more oxygen and glucose to the muscles and brain.
+SUM: Thyroxine from the thyroid stimulates the basal metabolic rate and matters for growth and development.
+SUM: When thyroxine is low, the pituitary releases TSH, which stimulates the thyroid.
+SUM: Thyroxine is kept steady by negative feedback.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.7 "Negative feedback" (Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 37.5 "Endocrine Glands": the adrenal medulla releases epinephrine in response to stress, increasing heart rate and blood glucose; the thyroid makes thyroxine, which increases ATP production; TSH from the pituitary stimulates the thyroid; negative feedback regulates hormone release | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
+
 ## Sampling with quadrats and transects
 TIER: AI-checked
 S: This is the ninth required practical in GCSE Biology: estimating the population of a common plant, then finding out how a factor such as light affects where it grows. You can't count every daisy in a field, so ecologists count them in small sample areas and scale up. This lesson covers random sampling with quadrats, estimating a population, sampling along a transect, using mean, median and mode, and evaluating fieldwork.

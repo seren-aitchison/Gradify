@@ -1,0 +1,77 @@
+{
+ "id": "bio-gcse-cycle-hormones",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Hormones in human reproduction",
+ "title": "Four hormones in the menstrual cycle",
+ "caption": "FSH and LH come from the pituitary gland. Oestrogen and progesterone come from the ovaries.",
+ "alt": "A box labelled menstrual cycle linked to four boxes: FSH, an egg matures; LH, the egg is released; oestrogen, lining builds up; progesterone, lining maintained.",
+ "description": [
+  "FSH (from the pituitary gland): causes an egg to mature in the ovary.",
+  "LH (from the pituitary gland): stimulates the release of the egg.",
+  "Oestrogen (from the ovaries): makes the uterus lining build up.",
+  "Progesterone (from the ovaries): keeps the uterus lining in place."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "menstrual cycle",
+   "sub": "",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "FSH",
+   "sub": "an egg matures",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "LH",
+   "sub": "the egg is released",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "oestrogen",
+   "sub": "lining builds up",
+   "tone": "a4",
+   "col": 2,
+   "row": 1
+  },
+  {
+   "id": "d",
+   "label": "progesterone",
+   "sub": "lining maintained",
+   "tone": "a3",
+   "col": 3,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  },
+  {
+   "from": "m",
+   "to": "d"
+  }
+ ]
+}

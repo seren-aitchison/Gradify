@@ -1730,7 +1730,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Autonomic nervous system: The part of the peripheral nervous system that controls involuntary functions, with sympathetic and parasympathetic branches (https://getgradify.com/terms/autonomic-nervous-system/)
 - Autonomy: Respect for people's right to make their own decisions (https://getgradify.com/terms/autonomy/)
 - Barrier to entry: A factor that makes it difficult for new firms to enter an industry (https://getgradify.com/terms/barrier-to-entry/)
-- Basal metabolic rate: The energy the body uses at complete rest to maintain basic functions (https://getgradify.com/terms/basal-metabolic-rate/)
+- Basal metabolic rate: How quickly the body's chemical reactions happen at rest (https://getgradify.com/terms/basal-metabolic-rate/)
 - Baseline: The pencil line where samples are spotted (https://getgradify.com/terms/baseline/)
 - Behavioural activation: A therapy that increases engagement in rewarding activities (https://getgradify.com/terms/behavioural-activation/)
 - Beneficence: Acting to benefit others and promote their wellbeing (https://getgradify.com/terms/beneficence/)

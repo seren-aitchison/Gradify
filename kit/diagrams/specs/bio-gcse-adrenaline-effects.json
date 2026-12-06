@@ -1,0 +1,51 @@
+{
+ "id": "bio-gcse-adrenaline-effects",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Adrenaline and thyroxine",
+ "title": "Adrenaline: fight or flight",
+ "caption": "In times of fear or stress, the adrenal glands release adrenaline, which prepares the body for 'fight or flight'.",
+ "alt": "A box labelled adrenal glands, adrenaline, linked to two boxes: heart rate increases; more oxygen and glucose delivered to the muscles and brain.",
+ "description": [
+  "Adrenaline increases the heart rate.",
+  "More oxygen and glucose then reach the muscles and brain."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "adrenaline",
+   "sub": "from the adrenal glands",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "heart rate increases",
+   "sub": "",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "more oxygen and glucose",
+   "sub": "to the muscles and brain",
+   "tone": "a2",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  }
+ ]
+}

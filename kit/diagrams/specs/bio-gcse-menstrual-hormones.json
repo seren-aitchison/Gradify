@@ -1,0 +1,173 @@
+{
+ "id": "bio-gcse-menstrual-hormones",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Hormone interactions in the menstrual cycle",
+ "title": "Hormone levels during the menstrual cycle",
+ "caption": "FSH is highest early in the cycle. Oestrogen peaks just before day 14, when LH surges and ovulation happens. Progesterone is high in the second half and falls at the end. The levels are illustrative.",
+ "alt": "A graph of relative hormone level against day of the cycle, 0 to 28, with four curves. FSH is raised at the start with a small peak at day 14. Oestrogen rises to a peak at about day 12. LH stays low except for a sharp, tall peak at day 14. Progesterone is low until ovulation, then peaks at about day 21 and falls by day 28.",
+ "description": [
+  "FSH: raised early in the cycle.",
+  "Oestrogen: peaks at about day 12.",
+  "LH: a sharp peak at day 14; ovulation follows.",
+  "Progesterone: peaks at about day 21, then falls.",
+  "The levels are illustrative."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   28
+  ],
+  "y": [
+   0,
+   16
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   7,
+   14,
+   21,
+   28
+  ],
+  [
+   4,
+   8,
+   12,
+   16
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "day of cycle",
+  "relative hormone level"
+ ],
+ "curves": [
+  {
+   "expr": "2+3*exp(-((x-3)/4)^2)+3*exp(-((x-14)/1.2)^2)",
+   "colour": "a1",
+   "domain": [
+    0,
+    28
+   ],
+   "label": "FSH",
+   "labelAt": [
+    2,
+    6
+   ]
+  },
+  {
+   "expr": "2+12*exp(-((x-14)/1.2)^2)",
+   "colour": "a2",
+   "domain": [
+    0,
+    28
+   ],
+   "label": "LH",
+   "labelAt": [
+    16.5,
+    14
+   ]
+  },
+  {
+   "expr": "2+7*exp(-((x-12)/3)^2)+3*exp(-((x-21)/4)^2)",
+   "colour": "a3",
+   "domain": [
+    0,
+    28
+   ],
+   "label": "oestrogen",
+   "labelAt": [
+    8,
+    10
+   ]
+  },
+  {
+   "expr": "1+9*exp(-((x-21)/4)^2)",
+   "colour": "a4",
+   "domain": [
+    0,
+    28
+   ],
+   "label": "progesterone",
+   "labelAt": [
+    24,
+    11.5
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "x": 14,
+   "label": "ovulation"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "2+12*exp(-((x-14)/1.2)^2)",
+   "x": 14,
+   "between": [
+    13.5,
+    14.5
+   ],
+   "name": "LH surges at day 14"
+  },
+  {
+   "type": "value",
+   "expr": "2+12*exp(-((x-14)/1.2)^2)",
+   "x": 7,
+   "between": [
+    1.9,
+    2.5
+   ],
+   "name": "LH is low before the surge"
+  },
+  {
+   "type": "value",
+   "expr": "2+7*exp(-((x-12)/3)^2)+3*exp(-((x-21)/4)^2)",
+   "x": 12,
+   "between": [
+    8.5,
+    9.5
+   ],
+   "name": "oestrogen peaks before ovulation"
+  },
+  {
+   "type": "value",
+   "expr": "1+9*exp(-((x-21)/4)^2)",
+   "x": 21,
+   "between": [
+    9.5,
+    10.5
+   ],
+   "name": "progesterone peaks after ovulation"
+  },
+  {
+   "type": "value",
+   "expr": "1+9*exp(-((x-21)/4)^2)",
+   "x": 7,
+   "between": [
+    0.9,
+    1.2
+   ],
+   "name": "progesterone is low before ovulation"
+  },
+  {
+   "type": "value",
+   "expr": "2+3*exp(-((x-3)/4)^2)+3*exp(-((x-14)/1.2)^2)",
+   "x": 3,
+   "between": [
+    4.5,
+    5.5
+   ],
+   "name": "FSH is raised early in the cycle"
+  }
+ ]
+}

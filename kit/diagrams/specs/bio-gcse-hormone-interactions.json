@@ -1,0 +1,72 @@
+{
+ "id": "bio-gcse-hormone-interactions",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Hormone interactions in the menstrual cycle",
+ "title": "How the four hormones control each other",
+ "caption": "FSH makes an egg mature and the ovary release oestrogen. High oestrogen triggers a surge of LH, which causes ovulation. Progesterone then inhibits FSH and LH. If there's no pregnancy, progesterone falls, the lining breaks down and FSH rises again.",
+ "alt": "A cycle of five boxes: FSH rises, an egg matures; ovary releases oestrogen; high oestrogen triggers an LH surge, ovulation; progesterone inhibits FSH and LH; progesterone falls, lining breaks down.",
+ "description": [
+  "FSH from the pituitary makes an egg mature in its follicle.",
+  "The developing follicle releases oestrogen, which builds up the uterus lining.",
+  "High oestrogen triggers a surge of LH, which causes ovulation.",
+  "After ovulation the ovary releases progesterone, which maintains the lining and inhibits FSH and LH.",
+  "With no pregnancy, progesterone falls: the lining breaks down and FSH can rise again."
+ ],
+ "layout": "cycle",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "FSH",
+   "sub": "an egg matures",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "oestrogen",
+   "sub": "lining builds up",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "LH surge",
+   "sub": "ovulation",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "progesterone",
+   "sub": "inhibits FSH and LH",
+   "tone": "a3"
+  },
+  {
+   "id": "e",
+   "label": "progesterone falls",
+   "sub": "lining breaks down",
+   "tone": "a5"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  },
+  {
+   "from": "d",
+   "to": "e"
+  },
+  {
+   "from": "e",
+   "to": "a"
+  }
+ ]
+}

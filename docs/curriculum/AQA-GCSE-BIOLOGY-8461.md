@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-105 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **23 strong** (a lesson that very likely teaches it), **55 moderate** (a related lesson, which may teach all or part of it) and **27 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+87 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **19 strong** (a lesson that very likely teaches it), **45 moderate** (a related lesson, which may teach all or part of it) and **23 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -45,20 +45,16 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 4.2 Organisation | 65 | 65 | 0 | 0 | 0 |
 | 4.3 Infection and response | 48 | 48 | 0 | 0 | 0 |
 | 4.4 Bioenergetics | 27 | 27 | 0 | 0 | 0 |
-| 4.5 Homeostasis and response | 81 | 55 | 9 | 12 | 5 |
+| 4.5 Homeostasis and response | 81 | 73 | 5 | 2 | 1 |
 | 4.6 Inheritance, variation and evolution | 110 | 110 | 0 | 0 | 0 |
 | 4.7 Ecology | 81 | 2 | 14 | 43 | 22 |
 
-### Likely gaps (27)
+### Likely gaps (23)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 4.5.3.5.c | Contraception | content | 47 | u07-31 Reproductive system |
-| 4.5.3.6.d | The use of hormones to treat infertility | content; HT | 48 | u07-31 Reproductive system |
-| 4.5.3.7.b | Negative feedback | content; HT | 48 | u07-09 Endocrine system |
-| 4.5.3.7.c | Negative feedback | content; HT | 48 | u07-09 Endocrine system |
 | 4.5.4.2.c | Use of plant hormones | content; HT, bio only | 49 | u08-20 Auxins |
 | 4.7.1.1.b | Communities | skill | 65 | u11-01 Introduction to ecology |
 | 4.7.1.1.e | Communities | content | 65 | u08-11 Mineral nutrition |
@@ -83,13 +79,12 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (22)
+### Lessons proposed for several statements (20)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
-| u07-31 Reproductive system | 12 | 3 | 4.5.3.4.a, 4.5.3.4.b, 4.5.3.4.c, 4.5.3.4.d, 4.5.3.4.e, 4.5.3.4.f, 4.5.3.4.g, 4.5.3.5.a, 4.5.3.5.b, 4.5.3.6.a, 4.5.3.6.b, 4.5.3.6.c |
 | u11-06 Food chains | 9 | 0 | 4.7.2.1.a, 4.7.2.1.b, 4.7.2.1.e, 4.7.2.1.f, 4.7.4.1.b, 4.7.4.1.c, 4.7.4.1.d, 4.7.4.1.e, 4.7.4.1.f |
 | u11-09 Trophic levels | 8 | 5 | 4.7.2.1.a, 4.7.4.1.a, 4.7.4.2.a, 4.7.4.2.b, 4.7.4.3.a, 4.7.4.3.c, 4.7.4.3.f, 4.7.4.3.g |
 | u01-17 Graphs and data presentation | 6 | 3 | 4.7.1.1.g, 4.7.1.2.a, 4.7.1.2.c, 4.7.1.3.a, 4.7.1.3.c, 4.7.2.1.g |
@@ -102,7 +97,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-07 Food webs | 3 | 0 | 4.7.4.1.a, 4.7.5.1.a, 4.7.5.1.b |
 | u11-21 Biodiversity | 3 | 1 | 4.7.3.1.a, 4.7.3.1.b, 4.7.3.6.a |
 | u06-04 Adaptation | 2 | 0 | 4.7.1.4.a, 4.7.1.4.b |
-| u07-02 Homeostasis | 2 | 1 | 4.5.3.7.d, 4.7.3.6.a |
 | u08-19 Plant hormones | 2 | 2 | 4.5.4.2.a, 4.5.4.2.b |
 | u08-21 Gibberellins | 2 | 1 | 4.5.4.1.b, 4.5.4.2.e |
 | u08-24 Ethylene | 2 | 2 | 4.5.4.1.c, 4.5.4.2.d |
@@ -112,7 +106,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-26 Climate change and ecosystems | 2 | 1 | 4.7.2.4.a, 4.7.2.4.b |
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 
-348 of 472 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+351 of 477 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -375,24 +369,24 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.5.3.3.k | Maintaining water and nitrogen balance in the body | skill; HT, bio only | 46 | Provisionally mapped — awaiting verification | strong | u15-81 |
 | 4.5.3.3.l | Maintaining water and nitrogen balance in the body | content; HT, bio only | 46 | Provisionally mapped — awaiting verification | moderate | u15-81 |
 | 4.5.3.3.m | Maintaining water and nitrogen balance in the body | content; bio only | 46 | Provisionally mapped — awaiting verification | strong | u15-81 |
-| 4.5.3.4.a | Hormones in human reproduction | skill | 47 | Awaiting verification | moderate | u07-31 |
-| 4.5.3.4.b | Hormones in human reproduction | content | 47 | Awaiting verification | moderate | u07-31 |
-| 4.5.3.4.c | Hormones in human reproduction | content | 47 | Awaiting verification | moderate | u07-31 |
-| 4.5.3.4.d | Hormones in human reproduction | content | 47 | Awaiting verification | moderate | u07-31 |
-| 4.5.3.4.e | Hormones in human reproduction | content | 47 | Awaiting verification | moderate | u07-31 |
-| 4.5.3.4.f | Hormones in human reproduction | skill; HT | 47 | Awaiting verification | strong | u07-31 |
-| 4.5.3.4.g | Hormones in human reproduction | skill; HT | 47 | Awaiting verification | moderate | u07-31 |
-| 4.5.3.5.a | Contraception | skill | 47 | Awaiting verification | strong | u07-31 |
-| 4.5.3.5.b | Contraception | content | 47 | Awaiting verification | strong | u07-31 |
-| 4.5.3.5.c | Contraception | content | 47 | Awaiting verification | likely gap | none (nearest u07-31) |
-| 4.5.3.6.a | The use of hormones to treat infertility | skill; HT | 48 | Awaiting verification | moderate | u07-31, u11-28 |
-| 4.5.3.6.b | The use of hormones to treat infertility | content; HT | 48 | Awaiting verification | moderate | u07-31 |
-| 4.5.3.6.c | The use of hormones to treat infertility | content; HT | 48 | Awaiting verification | moderate | u07-31 |
-| 4.5.3.6.d | The use of hormones to treat infertility | content; HT | 48 | Awaiting verification | likely gap | none (nearest u07-31) |
-| 4.5.3.7.a | Negative feedback | skill; HT | 48 | Awaiting verification | moderate | u07-07 |
-| 4.5.3.7.b | Negative feedback | content; HT | 48 | Awaiting verification | likely gap | none (nearest u07-09) |
-| 4.5.3.7.c | Negative feedback | content; HT | 48 | Awaiting verification | likely gap | none (nearest u07-09) |
-| 4.5.3.7.d | Negative feedback | content; HT | 48 | Awaiting verification | strong | u07-02 |
+| 4.5.3.4.a | Hormones in human reproduction | skill | 47 | Provisionally mapped — awaiting verification | moderate | u15-82 |
+| 4.5.3.4.b | Hormones in human reproduction | content | 47 | Provisionally mapped — awaiting verification | moderate | u15-82 |
+| 4.5.3.4.c | Hormones in human reproduction | content | 47 | Provisionally mapped — awaiting verification | moderate | u15-82 |
+| 4.5.3.4.d | Hormones in human reproduction | content | 47 | Provisionally mapped — awaiting verification | moderate | u15-82 |
+| 4.5.3.4.e | Hormones in human reproduction | content | 47 | Provisionally mapped — awaiting verification | moderate | u15-82 |
+| 4.5.3.4.f | Hormones in human reproduction | skill; HT | 47 | Provisionally mapped — awaiting verification | strong | u15-83 |
+| 4.5.3.4.g | Hormones in human reproduction | skill; HT | 47 | Provisionally mapped — awaiting verification | moderate | u15-83 |
+| 4.5.3.5.a | Contraception | skill | 47 | Provisionally mapped — awaiting verification | strong | u15-84 |
+| 4.5.3.5.b | Contraception | content | 47 | Provisionally mapped — awaiting verification | strong | u15-84 |
+| 4.5.3.5.c | Contraception | content | 47 | Provisionally mapped — awaiting verification | none | u15-84 |
+| 4.5.3.6.a | The use of hormones to treat infertility | skill; HT | 48 | Provisionally mapped — awaiting verification | moderate | u15-85 |
+| 4.5.3.6.b | The use of hormones to treat infertility | content; HT | 48 | Provisionally mapped — awaiting verification | moderate | u15-85 |
+| 4.5.3.6.c | The use of hormones to treat infertility | content; HT | 48 | Provisionally mapped — awaiting verification | moderate | u15-85 |
+| 4.5.3.6.d | The use of hormones to treat infertility | content; HT | 48 | Provisionally mapped — awaiting verification | none | u15-85 |
+| 4.5.3.7.a | Negative feedback | skill; HT | 48 | Provisionally mapped — awaiting verification | moderate | u15-86 |
+| 4.5.3.7.b | Negative feedback | content; HT | 48 | Provisionally mapped — awaiting verification | none | u15-86 |
+| 4.5.3.7.c | Negative feedback | content; HT | 48 | Provisionally mapped — awaiting verification | none | u15-86 |
+| 4.5.3.7.d | Negative feedback | content; HT | 48 | Provisionally mapped — awaiting verification | strong | u15-86 |
 | 4.5.4.1.a | Control and coordination | content; bio only | 49 | Awaiting verification | moderate | u08-25 |
 | 4.5.4.1.b | Control and coordination | content; HT, bio only | 49 | Awaiting verification | strong | u08-21 |
 | 4.5.4.1.c | Control and coordination | content; HT, bio only | 49 | Awaiting verification | strong | u08-24 |

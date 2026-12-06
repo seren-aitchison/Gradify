@@ -10217,9 +10217,9 @@
    ]
   },
   "4.5.3.4.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-31",
      "coverage": "partial",
@@ -10231,12 +10231,25 @@
       "cycle"
      ]
     }
+   ],
+   "hash": "a46f0fa74e1d75a9",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-82",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.4.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-31",
      "coverage": "partial",
@@ -10247,12 +10260,25 @@
       "reproductive"
      ]
     }
+   ],
+   "hash": "0185a04325ff6469",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-82",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.4.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-31",
      "coverage": "partial",
@@ -10266,12 +10292,25 @@
       "reproductive"
      ]
     }
+   ],
+   "hash": "4abc9da8f863bbdc",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-82",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.4.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-31",
      "coverage": "partial",
@@ -10283,12 +10322,25 @@
       "reproductive"
      ]
     }
+   ],
+   "hash": "9189eec04a5354fc",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-82",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.4.e": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-31",
      "coverage": "partial",
@@ -10303,12 +10355,25 @@
       "cycle"
      ]
     }
+   ],
+   "hash": "def45524ac374cf3",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-82",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.4.f": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-31",
      "coverage": "partial",
@@ -10324,12 +10389,25 @@
       "control"
      ]
     }
+   ],
+   "hash": "835a4dbe7170556f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-83",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.4.g": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-31",
      "coverage": "partial",
@@ -10341,12 +10419,25 @@
       "cycle"
      ]
     }
+   ],
+   "hash": "23080d1658e642ea",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-83",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.5.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-31",
      "coverage": "partial",
@@ -10359,12 +10450,25 @@
       "method"
      ]
     }
+   ],
+   "hash": "38eceeb503d87c1a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-84",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.5.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-31",
      "coverage": "partial",
@@ -10378,13 +10482,25 @@
       "method"
      ]
     }
+   ],
+   "hash": "c844ec2856f28384",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-84",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.5.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u07-31",
@@ -10414,21 +10530,24 @@
      ]
     }
    ],
-   "notInGradify": [
-    "oral",
-    "contraceptiv",
-    "mature",
-    "injection",
-    "implant",
-    "month",
-    "condom",
-    "diaphragm"
+   "hash": "557035e231cab32e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-84",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.6.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-31",
      "coverage": "partial",
@@ -10450,12 +10569,25 @@
       "modern"
      ]
     }
+   ],
+   "hash": "670f4c64ad8c089a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-85",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.6.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-31",
      "coverage": "partial",
@@ -10467,12 +10599,25 @@
       "fertility"
      ]
     }
+   ],
+   "hash": "090bae1362a28288",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-85",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.6.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-31",
      "coverage": "partial",
@@ -10486,13 +10631,25 @@
       "treatment"
      ]
     }
+   ],
+   "hash": "267f622d4fa07875",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-85",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.6.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u07-31",
@@ -10517,20 +10674,24 @@
      ]
     }
    ],
-   "notInGradify": [
-    "although",
-    "woman",
-    "baby",
-    "her",
-    "emotionally",
-    "stressful",
-    "mother"
+   "hash": "a26823ee7156701b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-85",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.7.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-07",
      "coverage": "partial",
@@ -10542,13 +10703,25 @@
       "rol"
      ]
     }
+   ],
+   "hash": "b543e8e78acb8924",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-86",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.7.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u07-09",
@@ -10573,19 +10746,24 @@
      ]
     }
    ],
-   "notInGradify": [
-    "adrenal",
-    "fear",
-    "boost",
-    "flight",
-    "fight"
+   "hash": "3d8d87d396876106",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-86",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.7.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u07-09",
@@ -10609,18 +10787,24 @@
      ]
     }
    ],
-   "notInGradify": [
-    "thyroxine",
-    "thyroid",
-    "stimulat",
-    "basal",
-    "play"
+   "hash": "1e60aa919e84c08f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-86",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.3.7.d": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "strong",
-   "lessons": [
+   "candidates": [
     {
      "id": "u07-02",
      "coverage": "partial",
@@ -10631,6 +10815,19 @@
       "feedback",
       "negative"
      ]
+    }
+   ],
+   "hash": "9d13a48597233af3",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-86",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
     }
    ]
   },
