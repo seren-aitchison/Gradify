@@ -1,0 +1,46 @@
+{
+ "id": "bio-gcse-glucose-uses",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Photosynthesis",
+ "title": "How a plant uses its glucose",
+ "caption": "The glucose made in photosynthesis is used for respiration, converted into insoluble starch for storage, made into fats and oils (stored in seeds), made into cellulose to strengthen cell walls, and made into amino acids, using nitrate ions from the soil, which are joined to make proteins.",
+ "alt": "A pink glucose hexagon in the centre with five arrows leading out: to a mitochondrion (respiration), three starch grains (starch), a seed with yellow oil droplets (fats and oils), a mesh of cell wall fibres (cellulose), and a chain of coloured beads (amino acids), with nitrate ions coming in from a strip of soil.",
+ "description": [
+  "Respiration: releases energy.",
+  "Starch: insoluble, for storage.",
+  "Fats and oils: stored in seeds.",
+  "Cellulose: strengthens cell walls.",
+  "Amino acids, with nitrate ions from the soil: made into proteins."
+ ],
+ "template": "glucoseUses",
+ "labels": [
+  "glucose",
+  "respiration",
+  "starch",
+  "fats and oils",
+  "cellulose",
+  "amino acids",
+  "nitrate ions"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fiveUses",
+   "text": "five uses of glucose"
+  },
+  {
+   "type": "fact",
+   "id": "proteinNeedsNitrate",
+   "text": "making amino acids needs nitrate ions"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Metabolism"
+  }
+ ]
+}

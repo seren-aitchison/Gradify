@@ -2476,4 +2476,355 @@ SUM: Improve with more frequent samples, repeats and more pH values around the f
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1, required practical activity 5 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Enzymes": continuous sampling with iodine every 10 seconds at 35 °C, and trial results of 29 s at pH 5, 46 s at pH 6, 160 s at pH 7 and over 300 s at pH 8 | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperature and pH outside an optimal range affect the active site, and extreme pH can denature enzymes | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+
+## Photosynthesis
+TIER: AI-checked
+S: Almost every food chain on Earth starts with photosynthesis. This lesson gives the word and symbol equations for photosynthesis, explains why it is an endothermic reaction powered by light, and follows the glucose it makes into respiration, storage, cell walls and proteins.
+LV: GCSE · Foundation and Higher
+O: Write the word and symbol equations for photosynthesis
+O: Describe photosynthesis as an endothermic reaction that takes in energy from light
+O: Describe how plants use the glucose made in photosynthesis
+REQ: aqa-gcse-biology:4.4.1.1.a @1
+REQ: aqa-gcse-biology:4.4.1.1.b @2
+REQ: aqa-gcse-biology:4.4.1.3.a @3
+REQ: aqa-gcse-biology:4.4.1.3.b @3
+PRE: Plant tissues and the leaf
+H: The photosynthesis equation @1
+HOOK: A tree that grows from a tiny seed into a giant weighing tonnes gets almost none of that mass from the soil. Where does it come from?
+P: **Photosynthesis** is the process in which green plants and algae use energy from **light** to make **glucose**, a sugar, from **carbon dioxide** and **water**. **Oxygen** is given off as a by-product. It happens in the **chloroplasts**, mainly in the leaves.
+P: The word equation is:
+- carbon dioxide + water → glucose + oxygen, with light written above the arrow, because light supplies the energy.
+P: The symbol equation uses chemical formulae: **CO₂** is carbon dioxide, **H₂O** is water, **C₆H₁₂O₆** is glucose and **O₂** is oxygen. Balanced, it is: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.
+P: The plant gets each reactant in a different way: carbon dioxide diffuses into the leaves from the air through the stomata; water is taken up by the roots and carried to the leaves in the xylem; light is absorbed by the chloroplasts.
+D: bio-gcse-photosynthesis-inputs
+!: "Plants get their food from the soil." Plants make their own food, glucose, by photosynthesis. From the soil they take only water and mineral ions, which make up a tiny part of their mass.
+M1@1: What are the products of photosynthesis? | Glucose and oxygen | Carbon dioxide and water | Glucose and carbon dioxide | Oxygen and water | Photosynthesis turns carbon dioxide and water into glucose, with oxygen as a by-product.
+MATCH1@1: Match each substance to its formula. | Carbon dioxide = CO₂ ; Water = H₂O ; Glucose = C₆H₁₂O₆ ; Oxygen = O₂ | These are the four substances in the photosynthesis equation.
+K: Photosynthesis: **carbon dioxide + water → glucose + oxygen**, using energy from **light**. In symbols: CO₂, H₂O, C₆H₁₂O₆ and O₂.
+H: An endothermic reaction @2
+P: An **endothermic** reaction takes in energy from its surroundings. Photosynthesis is endothermic: light carries energy from the surroundings into the chloroplasts (**by light**). The energy ends up stored in the glucose molecules.
+P: Inside the chloroplasts, a green pigment called **chlorophyll** absorbs the light. Palisade mesophyll cells are packed with chloroplasts, so they absorb a lot of light. Their chloroplasts sit in a thin layer of cytoplasm around a large vacuole, close to the light.
+D: bio-gcse-chloroplast
+P: This stored energy is later released by respiration, in the plant itself or in the animals that eat it. That is why photosynthesis supplies the energy for almost every food chain.
+!: "Photosynthesis gives out energy." Photosynthesis takes in energy from light, so it is endothermic. Respiration is the reaction that releases energy.
+M2@2: Why is photosynthesis described as endothermic? | It takes in energy from light | It gives out heat to the leaf | It releases energy from glucose | It happens only in warm weather | In photosynthesis, light carries energy from the surroundings into the chloroplasts, so it takes in energy: it is endothermic.
+M3@2: Which substance in a chloroplast absorbs light? | Chlorophyll | Cellulose | Starch | Glucose | Chlorophyll, the green pigment in chloroplasts, absorbs the light energy that drives photosynthesis.
+K: Photosynthesis is **endothermic**: light carries energy from the surroundings into the **chloroplasts**, where **chlorophyll** absorbs it.
+H: How plants use glucose @3
+P: The glucose made in photosynthesis may be:
+- used for **respiration**, to release energy for the plant's cells;
+- converted into **starch** for storage. Starch is **insoluble**, so it doesn't affect the water balance of cells by osmosis, and it can be stored in leaves, roots, seeds and tubers;
+- used to make **fats and oils** for storage, especially in seeds;
+- turned into **cellulose**, which makes cell walls stronger;
+- used to make **amino acids**, which are joined to make proteins.
+P: To make amino acids, plants also need **nitrogen**, which they get by taking up **nitrate ions** from the soil through their roots.
+D: bio-gcse-glucose-uses
+!: "Plants store glucose as glucose." Plants mostly convert glucose into insoluble starch for storage. Glucose is soluble and would draw water into cells by osmosis.
+MS2@3: Which are uses of the glucose made in photosynthesis? | Making cellulose for cell walls ; Converting into starch for storage ; Respiration | Making nitrate ions for the soil ; Turning into chlorophyll ; Making carbon dioxide for the leaf | Glucose is used for respiration, stored as starch, fats and oils, and used to make cellulose and amino acids.
+SA3@3: Explain why plants store glucose as starch. | Starch is insoluble, so it doesn't dissolve in the cell's water. This means it doesn't affect the movement of water into and out of the cells by osmosis, so it can be stored in large amounts. | Starch is insoluble ; So it doesn't affect osmosis ; So it can be stored in large amounts
+NUM2@3: A potato plant made 120 g of glucose in a week and stored 45 g of it as starch. What percentage of the glucose was stored as starch? | 37.5 | 0.1 | % | Percentage = 45 ÷ 120 × 100 = 37.5%.
+K: Glucose is used for **respiration**, stored as **starch** or **fats and oils**, made into **cellulose** for cell walls, and made into **amino acids** for proteins, using **nitrate ions** from the soil.
+EXAM3#biology-u15-31-e1@1: Describe how a plant obtains the raw materials it needs for photosynthesis. | 3 | Carbon dioxide diffuses into the leaves from the air through the stomata. Water is taken up from the soil by the roots, by osmosis, and carried to the leaves in the xylem. Light is absorbed by chlorophyll in the chloroplasts. | Carbon dioxide diffuses in through the stomata ; Water taken up by the roots and carried in the xylem ; Light absorbed by chlorophyll | Saying the plant takes in oxygen for photosynthesis ; Saying the plant takes in glucose from the soil ; Saying carbon dioxide is taken up by the roots |  | One mark each for how carbon dioxide, water and light reach the chloroplasts.
+EXAM4#biology-u15-31-e2@3: Explain how a plant uses the glucose it makes to grow and to store food. | 4 | Glucose is used to make cellulose, which strengthens new cell walls as the plant grows. It is combined with nitrate ions from the soil to make amino acids, which are joined into proteins for new cells. For storage, glucose is converted into insoluble starch, or into fats and oils in seeds. Some glucose is used in respiration, releasing the energy needed for growth. | Cellulose for cell walls ; Amino acids (with nitrate ions) made into proteins ; Stored as insoluble starch, or as fats and oils ; Respiration releases energy for growth | Saying nitrate ions are made from glucose ; Saying glucose is stored as glucose ; Listing uses without linking them to growth or storage |  | Link each use to growth or to storage.
+EV: established | Photosynthesis uses light energy to convert carbon dioxide and water into glucose and oxygen; it takes place in the chloroplasts, where chlorophyll absorbs light.
+EV: established | Plants convert glucose to starch for storage, use it to make cellulose and other molecules, and combine products of photosynthesis with nitrogen from the soil to make amino acids.
+T: Photosynthesis | The process in which plants use light energy to make glucose and oxygen from carbon dioxide and water
+T: Endothermic | Taking in energy from the surroundings
+T: Chlorophyll | The green pigment in chloroplasts that absorbs light
+T: Starch | An insoluble carbohydrate made from glucose, used for storage
+T: Cellulose | A carbohydrate made from glucose that strengthens plant cell walls
+Q: What is the word equation for photosynthesis? | Carbon dioxide + water → glucose + oxygen (using light).
+Q: What is the formula of glucose? | C₆H₁₂O₆.
+Q: Why is photosynthesis endothermic? | It takes in energy, transferred to the chloroplasts by light.
+Q: Why do plants store starch rather than glucose? | Starch is insoluble, so it doesn't affect osmosis.
+Q: What do plants need from the soil to make amino acids? | Nitrate ions.
+SUM: Photosynthesis: carbon dioxide + water → glucose + oxygen, using light.
+SUM: It is endothermic: light transfers energy to the chloroplasts.
+SUM: Glucose is used for respiration, stored as starch, fats and oils, and made into cellulose and amino acids.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.4.1.1 "Photosynthetic reaction" and 4.4.1.3 "Uses of glucose from photosynthesis" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": light energy, carbon dioxide and water produce sugar and oxygen; chloroplasts; chlorophyll absorbs light | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
+SRC: OpenStax, Biology 2e, section 8.3 "Using Light Energy to Make Organic Molecules": glucose is used to make starch, cellulose and other molecules | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules
+
+## The rate of photosynthesis
+TIER: AI-checked
+S: On a cold, bright morning a plant may photosynthesise slowly even with plenty of light. This lesson explains how light intensity, temperature, the amount of chlorophyll and carbon dioxide concentration affect the rate of photosynthesis, how to tell which is the limiting factor from a graph, how light intensity follows the inverse square law, and how growers use all this in greenhouses.
+LV: GCSE · Foundation and Higher
+O: Explain how light intensity, temperature, chlorophyll and carbon dioxide concentration affect the rate of photosynthesis
+O: Interpret graphs of photosynthesis rate and identify the limiting factor
+O: Use the inverse square law for light intensity, and calculate rates of photosynthesis
+O: Explain how limiting factors are used to manage greenhouses profitably
+REQ: aqa-gcse-biology:4.4.1.2.a @1
+REQ: aqa-gcse-biology:4.4.1.2.c @2
+REQ: aqa-gcse-biology:4.4.1.2.d @2
+REQ: aqa-gcse-biology:4.4.1.2.b @2,3
+REQ: aqa-gcse-biology:4.4.1.2.e @3
+REQ: aqa-gcse-biology:4.4.1.2.f @4
+PRE: Photosynthesis
+H: Factors that affect the rate @1
+HOOK: A tomato grower can pump extra carbon dioxide into a greenhouse. When would that make the tomatoes grow faster, and when would it be a waste of money?
+P: Four factors affect the rate of photosynthesis:
+- **Light intensity:** light supplies the energy. Brighter light raises the rate, until another factor stops it rising further.
+- **Carbon dioxide concentration:** carbon dioxide is a reactant. More of it raises the rate, until another factor limits it.
+- **Temperature:** photosynthesis is controlled by **enzymes**. Warmth speeds up the reactions, up to an optimum; above that, the enzymes start to **denature** and the rate falls quickly.
+- **Amount of chlorophyll:** less chlorophyll means less light is absorbed. Plants can lose chlorophyll through disease, or a shortage of magnesium ions, or in leaves that grow in the shade.
+D: bio-gcse-photosynthesis-temperature
+!: "Higher temperature always means faster photosynthesis." Above the optimum temperature the enzymes denature, and the rate falls sharply.
+M1@1: Why does the rate of photosynthesis fall at very high temperatures? | The enzymes denature | The light becomes too dim | The carbon dioxide is used up | The chlorophyll absorbs more light | Photosynthesis is controlled by enzymes; above the optimum temperature they denature and stop working.
+K: The rate of photosynthesis depends on **light intensity**, **carbon dioxide concentration**, **temperature** (enzymes) and the **amount of chlorophyll**.
+H: Limiting factors @2
+P: In the exam you may need to extract and interpret data from graphs involving two factors, or plot and draw such a graph yourself, selecting which variable goes on which of the axes.
+P: The factors **interact**. Whichever is the **limiting factor** at the moment is the one in shortest supply, which stops the rate going any higher. Increasing the limiting factor increases the rate; increasing any other factor makes no difference.
+P: On a graph of rate against one factor, such as light intensity:
+- where the line is **rising**, that factor (here light intensity) is the limiting factor;
+- where the line **levels off**, something else is limiting, such as the carbon dioxide concentration or the temperature.
+P: Graphs with two or three lines show this clearly. In the graph below, at high light intensity, raising the carbon dioxide concentration raises the plateau: so in bright light, carbon dioxide was the limiting factor. At low light intensity both lines are the same, because light is the limiting factor there.
+D: bio-gcse-limiting-factors
+P: You can measure the rate of photosynthesis by counting the bubbles of oxygen given off by pondweed in a set time, or by measuring the volume of gas collected. Rate = amount ÷ time, for example bubbles per minute. In the usual set-up, a lamp is placed at measured distances along a metre ruler, and you count the oxygen bubbles rising from the cut stem. The tube of pondweed stands in a beaker of water, which absorbs heat from the lamp so the temperature stays the same.
+D: bio-gcse-pondweed
+X: A piece of pondweed gave off 54 bubbles in 3 minutes. Calculate the rate of photosynthesis.
+> Rate = number of bubbles ÷ time.
+> Rate = 54 ÷ 3 = 18 bubbles per minute.
+P: Results are usually plotted as a graph with the factor that was changed on the x-axis and the rate on the y-axis, with a sensible scale chosen for each axis so the points fill most of the grid.
+!: "When the graph levels off, photosynthesis has stopped." When the line levels off, the rate stays constant: photosynthesis carries on, but at a rate set by another limiting factor.
+M2@2: On a graph of rate against light intensity, the line levels off. What does this show? | Another factor is now limiting the rate | Light is now the limiting factor | Photosynthesis has stopped completely | The plant has run out of chlorophyll for good | Where the line is flat, increasing light makes no difference, so a different factor, such as carbon dioxide or temperature, is limiting.
+M3@2: A plant is in bright, warm conditions. Its rate of photosynthesis rises only when a paraffin burner is lit nearby, at the same temperature. Which factor was limiting? | Carbon dioxide | Light | Temperature | Water | Increasing the limiting factor raises the rate, so carbon dioxide was limiting.
+NUM2@2: Pondweed released 84 bubbles of oxygen in 4 minutes. What was the rate of photosynthesis, in bubbles per minute? | 21 | 0 | bubbles per minute | Rate = number of bubbles ÷ time = 84 ÷ 4 = 21 bubbles per minute.
+K: The **limiting factor** is the one in shortest supply. Where a graph **rises**, the factor on the x-axis is limiting; where it **levels off**, another factor is.
+H: Light intensity and the inverse square law @3
+P: Light spreads out from a lamp. Twice as far away, the same light is spread over **four times** the area, so the **light intensity** is a quarter. This is the **inverse square law**: light intensity is **inversely proportional** to the **square** of the distance from the lamp:
+- light intensity ∝ 1 ÷ distance²
+D: bio-gcse-inverse-square
+X: A lamp is moved from 10 cm to 30 cm from some pondweed. By what factor does the light intensity change?
+> The distance is multiplied by 30 ÷ 10 = 3.
+> The light intensity is divided by 3^2 = 9.
+> So the light intensity is 1/9 of what it was.
+!: "Twice as far away, half the light." Light intensity follows an inverse square law: twice the distance gives a quarter of the light intensity, not half.
+NUM3@3: A lamp is moved from 40 cm to 20 cm from a plant. By what factor does the light intensity increase? | 4 | 0 | times | The distance is halved: 40 ÷ 20 = 2. Light intensity rises by 2^2 = 4 times.
+M3@3: A lamp 10 cm from a plant gives a light intensity of 800 units. What is the light intensity at 20 cm? | 200 units | 400 units | 1600 units | 100 units | Doubling the distance divides the intensity by 2² = 4, so 800 ÷ 4 = 200 units.
+K: Light intensity is **inversely proportional** to the **square of the distance** from the lamp: double the distance, a quarter of the intensity.
+H: Limiting factors in greenhouses @4
+P: Commercial growers use greenhouses to keep conditions close to ideal, so their crops photosynthesise and grow faster: The glass lets light in and keeps heat in.
+- **lamps** give extra light on dull days and at night;
+- **heaters** keep the temperature warm (but not too hot);
+- extra **carbon dioxide** can be added, for example from a paraffin heater.
+D: bio-gcse-greenhouse
+P: Each of these costs money, for fuel and electricity. Growers must balance the cost against the extra crop. Adding more of a factor that **isn't** limiting is wasted money, so the aim is to supply just enough of each factor to get close to the maximum rate of photosynthesis **while still making a profit**.
+!: "A grower should always raise every factor as high as possible." Raising a factor that isn't limiting doesn't increase the rate, so it adds cost without adding yield.
+SA3@4: Explain why adding extra carbon dioxide to a greenhouse on a dull winter day may waste money. | On a dull day light intensity is probably the limiting factor. Adding carbon dioxide won't increase the rate of photosynthesis unless carbon dioxide is limiting, so the grower pays for it without getting a bigger crop. | Light is the limiting factor on a dull day ; Increasing a factor that isn't limiting doesn't raise the rate ; So it costs money with no extra yield
+K: Greenhouses use **lamps**, **heaters** and extra **carbon dioxide** to raise the rate of photosynthesis, but growers only add a factor while it is **limiting**, to keep a **profit**.
+EXAM4#biology-u15-32-e1@1: Explain how temperature affects the rate of photosynthesis. | 4 | Photosynthesis is controlled by enzymes. As temperature rises, the molecules move faster and collide more often, so the rate increases. The rate is highest at the optimum temperature. Above the optimum, the enzymes denature, their active sites change shape, and the rate falls quickly. | Photosynthesis is controlled by enzymes ; Rate increases as temperature rises (more collisions) ; Fastest at the optimum ; Above the optimum the enzymes denature and the rate falls | Saying enzymes are killed ; Saying the rate keeps rising with temperature ; Not mentioning enzymes |  | Describe the rise, the optimum and the fall, and explain each using enzymes.
+EXAM3#biology-u15-32-e2@4: Evaluate the use of lamps to raise crop yields in a greenhouse in winter. | 3 | In winter light is often the limiting factor, so lamps increase the rate of photosynthesis and the crop grows faster, giving a bigger yield. However, lamps cost money for electricity, and once light is no longer limiting, more light gives no extra growth. So lamps are worth using only if the value of the extra crop is greater than the cost. | Light is often limiting in winter, so lamps raise the rate and the yield ; Lamps cost money, and extra light is wasted once another factor limits ; A judgement: worth it only if the extra crop earns more than the cost | Saying more light always increases the rate ; Ignoring cost ; Not reaching a conclusion |  | Give a benefit and a drawback, then a reasoned conclusion.
+EV: established | The rate of photosynthesis is limited by light intensity, carbon dioxide concentration and temperature; the factor in shortest supply limits the rate.
+EV: established | Light intensity from a point source is inversely proportional to the square of the distance.
+T: Limiting factor | The factor in shortest supply, which stops the rate increasing
+T: Inverse square law | Light intensity is inversely proportional to the square of the distance from the source
+T: Rate of photosynthesis | How fast photosynthesis happens, e.g. bubbles of oxygen per minute
+T: Optimum temperature | The temperature at which an enzyme-controlled process is fastest
+Q: Name four factors that affect the rate of photosynthesis. | Light intensity, carbon dioxide concentration, temperature and the amount of chlorophyll.
+Q: What is a limiting factor? | The factor in shortest supply, which stops the rate going higher.
+Q: What does a flat section on a rate graph show? | Another factor is limiting the rate.
+Q: What happens to light intensity if you double the distance from the lamp? | It falls to a quarter.
+Q: Why don't growers always raise every factor? | Raising a factor that isn't limiting costs money but doesn't increase the rate.
+SUM: Light intensity, carbon dioxide, temperature and chlorophyll affect the rate of photosynthesis.
+SUM: The limiting factor is the one in shortest supply; raising it raises the rate.
+SUM: Light intensity is inversely proportional to the square of the distance.
+SUM: Greenhouse growers balance the cost of light, heat and carbon dioxide against the extra yield.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.1.2 "Rate of photosynthesis" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": photosynthesis needs light, carbon dioxide and water, and is controlled by enzymes in the chloroplasts | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
+
+## Aerobic and anaerobic respiration
+TIER: AI-checked
+S: Every living cell in your body is releasing energy right now, without stopping. This lesson describes respiration as an exothermic reaction, explains what organisms need the energy for, and compares aerobic respiration with anaerobic respiration in muscles, plants and yeast, including fermentation in making bread and alcoholic drinks.
+LV: GCSE · Foundation and Higher
+O: Describe respiration as an exothermic reaction that happens all the time in living cells, and what the energy is used for
+O: Write the equations for aerobic respiration and for anaerobic respiration in muscles, plants and yeast
+O: Compare aerobic and anaerobic respiration
+REQ: aqa-gcse-biology:4.4.2.1.a @1
+REQ: aqa-gcse-biology:4.4.2.1.b @1
+REQ: aqa-gcse-biology:4.4.2.1.e @1
+REQ: aqa-gcse-biology:4.4.2.1.c @2
+REQ: aqa-gcse-biology:4.4.2.1.f @2
+REQ: aqa-gcse-biology:4.4.2.1.g @2
+REQ: aqa-gcse-biology:4.4.2.1.h @2
+REQ: aqa-gcse-biology:4.4.2.1.d @3
+PRE: Photosynthesis
+H: Respiration releases energy @1
+HOOK: You are respiring even when you are fast asleep. What is all that energy being used for?
+P: **Cellular respiration** is a reaction that releases energy from glucose. It is **exothermic**: it transfers energy to the surroundings. It happens **continuously** in every living cell, plant and animal, day and night.
+P: Every living process is powered by the energy it releases. Organisms need energy for:
+- **chemical reactions that build larger molecules**, such as joining amino acids into proteins;
+- **movement**, such as muscles contracting;
+- **keeping warm**: mammals and birds use energy to keep a steady body temperature.
+D: bio-gcse-energy-uses
+!: "Respiration means breathing." Breathing moves air in and out of the lungs. Respiration is the chemical reaction in cells that releases energy from glucose.
+M1@1: Why is respiration described as exothermic? | It transfers energy to the surroundings | It takes in energy from light | It only happens when it is warm | It uses up heat from the body | Respiration releases energy from glucose, transferring it to the surroundings, so it is exothermic.
+K: **Respiration** is an **exothermic** reaction that happens **continuously** in living cells. The energy it releases is used for **building larger molecules**, **movement** and **keeping warm**.
+H: Aerobic and anaerobic respiration @2
+P: Respiration can be **aerobic**, using oxygen, or **anaerobic**, without it.
+P: **Aerobic respiration** happens in the **mitochondria**. Glucose and oxygen are brought to the cells by the blood; carbon dioxide is carried away.
+- glucose + oxygen → carbon dioxide + water
+- in symbols: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O
+D: bio-gcse-aerobic-cell
+P: **Anaerobic respiration in muscles** happens when the muscles can't get enough oxygen, for example during hard exercise:
+- glucose → lactic acid
+P: **Anaerobic respiration in plant and yeast cells** makes different products:
+- glucose → ethanol + carbon dioxide
+P: In yeast this is called **fermentation**. It is important to the economy: the **carbon dioxide** makes bread dough rise, and the **ethanol** is the alcohol in beer and wine.
+D: bio-gcse-anaerobic
+!: "Anaerobic respiration in humans makes alcohol." In human muscles anaerobic respiration makes only lactic acid. It is yeast and plant cells that make ethanol and carbon dioxide.
+MATCH2@2: Match each type of respiration to its products. | Aerobic respiration = Carbon dioxide and water ; Anaerobic respiration in muscles = Lactic acid ; Fermentation in yeast = Ethanol and carbon dioxide | Aerobic respiration makes carbon dioxide and water; anaerobic respiration makes lactic acid in muscles and ethanol plus carbon dioxide in yeast and plants.
+M2@2: Why does bread dough rise when yeast is added? | Yeast makes carbon dioxide in fermentation | Yeast makes lactic acid in the dough | Yeast makes oxygen by photosynthesis | Yeast makes water that swells the flour | Fermenting yeast releases carbon dioxide, and the gas bubbles make the dough rise.
+K: **Aerobic**: glucose + oxygen → carbon dioxide + water. **Anaerobic in muscles**: glucose → lactic acid. **Anaerobic in plants and yeast** (**fermentation**): glucose → ethanol + carbon dioxide.
+H: Comparing aerobic and anaerobic respiration @3
+P: The two types differ in three ways:
+- **Oxygen:** aerobic respiration needs oxygen; anaerobic respiration doesn't.
+- **Products:** aerobic makes carbon dioxide and water; anaerobic makes lactic acid (in muscles) or ethanol and carbon dioxide (in plants and yeast).
+- **Energy:** in anaerobic respiration the **oxidation** of glucose is **incomplete**: the products, such as lactic acid, still hold a lot of energy. So anaerobic respiration transfers **much less energy** per glucose molecule than aerobic respiration.
+P: This is why our muscles respire aerobically whenever they can, and switch to anaerobic respiration only when oxygen runs short.
+!: "Anaerobic respiration releases no energy." It does release some energy, which is why it can keep muscles working for a short time, but much less than aerobic respiration.
+M3@3: Why does anaerobic respiration release much less energy than aerobic respiration? | The oxidation of glucose is incomplete | It uses more oxygen than aerobic respiration | It only happens in yeast cells | It makes more carbon dioxide | Without oxygen, glucose is only partly broken down: the products still contain much of its energy.
+P: Compare the two with regard to whether oxygen is needed, their differing products and the relative amount of energy transferred: aerobic respiration transfers far more.
+SA3@3: Compare aerobic respiration with anaerobic respiration in muscles. | Aerobic respiration needs oxygen; anaerobic doesn't. Aerobic makes carbon dioxide and water; anaerobic makes lactic acid. Aerobic transfers much more energy, because anaerobic only partly oxidises the glucose. | Aerobic needs oxygen, anaerobic doesn't ; Products: carbon dioxide and water, or lactic acid ; Aerobic transfers much more energy
+K: Aerobic respiration needs **oxygen** and transfers **much more energy**. Anaerobic respiration needs no oxygen, makes **different products**, and transfers less energy because the **oxidation of glucose is incomplete**.
+EXAM4#biology-u15-33-e1@3: Compare aerobic respiration in humans with anaerobic respiration in yeast. | 4 | Aerobic respiration needs oxygen, but anaerobic respiration in yeast doesn't. Aerobic respiration produces carbon dioxide and water, while yeast produces ethanol and carbon dioxide. Both release energy from glucose, but aerobic respiration transfers much more energy, because in anaerobic respiration the glucose isn't fully oxidised. | Aerobic needs oxygen, anaerobic doesn't ; Aerobic makes carbon dioxide and water; yeast makes ethanol and carbon dioxide ; Both release energy from glucose (both make carbon dioxide) ; Aerobic transfers much more energy: glucose is fully oxidised | Saying yeast makes lactic acid ; Saying anaerobic respiration releases no energy ; Describing only one type |  | Each mark needs both types compared on the same point.
+EXAM2#biology-u15-33-e2@2: Give the word equation for anaerobic respiration in yeast, and one use of this reaction. | 2 | Glucose → ethanol + carbon dioxide. It is used in making bread, where the carbon dioxide makes the dough rise (or in brewing alcoholic drinks). | glucose → ethanol + carbon dioxide ; Making bread or alcoholic drinks | Writing lactic acid as the product ; Including oxygen as a reactant ; Giving a use that isn't fermentation |  | One mark for the equation, one for the use.
+EV: established | Aerobic respiration oxidises glucose to carbon dioxide and water in the mitochondria, releasing much more energy than anaerobic pathways.
+EV: established | Without oxygen, muscle cells convert pyruvate to lactic acid, and yeast ferments sugar to ethanol and carbon dioxide; fermentation is used in baking and brewing.
+T: Aerobic respiration | Respiration using oxygen: glucose + oxygen → carbon dioxide + water
+T: Anaerobic respiration | Respiration without oxygen, which releases much less energy
+T: Fermentation | Anaerobic respiration in yeast, making ethanol and carbon dioxide
+T: Exothermic | Transferring energy to the surroundings
+T: Lactic acid | The product of anaerobic respiration in muscles
+Q: What is the word equation for aerobic respiration? | Glucose + oxygen → carbon dioxide + water.
+Q: What does anaerobic respiration in muscles produce? | Lactic acid.
+Q: What does fermentation in yeast produce? | Ethanol and carbon dioxide.
+Q: Which releases more energy: aerobic or anaerobic respiration? | Aerobic respiration.
+Q: What three things do organisms need energy for? | Building larger molecules, movement and keeping warm.
+SUM: Respiration is an exothermic reaction happening all the time in living cells.
+SUM: Aerobic: glucose + oxygen → carbon dioxide + water, in the mitochondria.
+SUM: Anaerobic: glucose → lactic acid in muscles; glucose → ethanol + carbon dioxide in plants and yeast.
+SUM: Anaerobic respiration transfers much less energy, because glucose isn't fully oxidised.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.2.1 "Aerobic and anaerobic respiration" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 7.1 "Energy in Living Systems": cells release energy from glucose in respiration to power cellular work | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems
+SRC: OpenStax, Biology 2e, section 7.5 "Metabolism without Oxygen": lactic acid fermentation in muscle cells; alcohol fermentation in yeast produces ethanol and carbon dioxide; fermentation yields far less energy | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen
+
+## Respiration and exercise
+TIER: AI-checked
+S: Sprint up a flight of stairs and you'll be out of breath with burning legs, and still panting a minute after you stop. This lesson explains how the body responds to the demand for energy during exercise, what happens when muscles run short of oxygen, and how the oxygen debt is repaid afterwards.
+LV: GCSE · Foundation and Higher
+O: Describe how heart rate, breathing rate and breath volume change during exercise, and why
+O: Explain how anaerobic respiration in muscles leads to lactic acid build-up, fatigue and an oxygen debt
+O: Describe how the oxygen debt is repaid after exercise
+REQ: aqa-gcse-biology:4.4.2.2.a @1
+REQ: aqa-gcse-biology:4.4.2.2.b @1
+REQ: aqa-gcse-biology:4.4.2.2.c @2
+REQ: aqa-gcse-biology:4.4.2.2.d @3
+PRE: Aerobic and anaerobic respiration
+H: The body's response to exercise @1
+HOOK: Why do you keep breathing hard for several minutes after a race has finished, even though you are standing still?
+P: During exercise, the muscles contract more often and more strongly, so they need more energy, from more respiration. To meet this **increased demand for energy**, the body supplies the muscles with more **oxygenated blood** (and more glucose):
+- **Heart rate** increases, so blood is pumped round faster.
+- **Breathing rate** increases: you breathe more often.
+- **Breath volume** increases: you breathe more deeply.
+P: Together these bring more oxygen into the blood in the lungs and carry it to the muscles faster, and remove the extra carbon dioxide.
+P: Example (made-up data): a student's breathing rate was 14 breaths per minute at rest, 38 during exercise, 26 two minutes afterwards and 16 five minutes afterwards.
+D: bio-gcse-breathing-chart
+!: "The heart beats faster to cool the body." The heart beats faster to deliver more oxygen and glucose to the muscles, and remove carbon dioxide, so they can respire faster.
+M1@1: Why does breathing rate increase during exercise? | To get more oxygen into the blood for the muscles | To cool the lungs down | To get rid of lactic acid through the lungs | To take in more glucose from the air | Faster, deeper breathing brings more oxygen into the blood for the muscles' increased respiration, and removes more carbon dioxide.
+NUM1@1: A student's heart rate was 70 beats per minute at rest and 154 during exercise. By what percentage did it increase? | 120 | 0.5 | % | Increase = 154 − 70 = 84. Percentage increase = 84 ÷ 70 × 100 = 120%.
+K: During exercise **heart rate**, **breathing rate** and **breath volume** all rise, so the muscles get more **oxygenated blood**.
+H: Lactic acid and fatigue @2
+P: During hard exercise, the muscles may need energy faster than oxygen can be delivered. If there is **not enough oxygen**, the muscles respire **anaerobically** as well. The **incomplete oxidation** of glucose makes **lactic acid**, which builds up in the muscles.
+P: This builds up an **oxygen debt**. If vigorous activity goes on for a long time, muscles become **fatigued**: they get tired and stop contracting efficiently.
+!: "Muscles respire only anaerobically during exercise." Muscles keep respiring aerobically as much as their oxygen supply allows; anaerobic respiration is extra, when oxygen can't be delivered fast enough.
+M2@2: When do muscles start to respire anaerobically? | When they can't get enough oxygen | As soon as exercise starts | Only after exercise has stopped | When there is too much oxygen | Anaerobic respiration adds to aerobic respiration when the oxygen supply can't keep up with the demand for energy.
+K: Without enough oxygen, muscles respire **anaerobically**; the **incomplete oxidation** of glucose makes **lactic acid** and an **oxygen debt**. Long, vigorous activity makes muscles **fatigued**.
+H: Repaying the oxygen debt @3
+P: After exercise, **blood** flowing through the muscles carries the **lactic acid** to the **liver**. There it is turned back into **glucose**. This needs oxygen.
+D: bio-gcse-lactic-acid
+P: The **oxygen debt** is the extra oxygen needed once exercise has stopped, to react with the built-up lactic acid and clear it out of the cells. That is why heart rate and breathing stay high for a while after you stop: the extra oxygen is being taken in to repay the debt.
+D: bio-gcse-oxygen-debt
+!: "The oxygen debt is the oxygen used during exercise." It is the extra oxygen needed after exercise, to deal with the lactic acid built up during it.
+M3@3: Where is lactic acid converted back into glucose? | In the liver | In the lungs | In the muscles themselves | In the kidneys | The blood carries lactic acid to the liver. There it is turned back into glucose.
+SA3@3: Explain why a person keeps breathing deeply for some time after hard exercise. | During exercise the muscles respired anaerobically and lactic acid built up, creating an oxygen debt. Extra oxygen is needed after exercise to react with the lactic acid, which is carried to the liver and converted back into glucose. So breathing stays deep to take in the extra oxygen. | Lactic acid built up from anaerobic respiration ; An oxygen debt was created ; Extra oxygen is needed to remove the lactic acid (in the liver)
+K: After exercise the blood carries **lactic acid** to the **liver**. There it is turned back into **glucose**. The **oxygen debt** is the extra oxygen needed to remove the lactic acid.
+EXAM4#biology-u15-34-e1@1: Explain how the body responds to the increased demand for energy during exercise. | 4 | The muscles need more energy, so they respire faster. Heart rate increases, so blood is pumped to the muscles faster. Breathing rate and breath volume increase, so more oxygen enters the blood and more carbon dioxide is removed. So the muscles receive more oxygenated blood for aerobic respiration. | Muscles respire faster to release more energy ; Heart rate increases ; Breathing rate and breath volume increase ; → To supply more oxygenated blood to the muscles | Saying the heart beats faster to remove lactic acid ; Saying the muscles make oxygen ; Listing changes without the reason |  | Link each change to supplying the muscles with oxygen.
+EXAM3#biology-u15-34-e2@3: Describe what is meant by an oxygen debt and how it is repaid. | 3 | During hard exercise, muscles respire anaerobically and lactic acid builds up. The oxygen debt is the extra oxygen needed after exercise to react with the lactic acid and clear it out of the cells. The blood carries the lactic acid to the liver. There it is turned back into glucose. | Lactic acid builds up from anaerobic respiration ; Oxygen debt: extra oxygen needed after exercise to remove the lactic acid ; Lactic acid is carried to the liver and converted to glucose | Saying the oxygen debt is the oxygen breathed in during exercise ; Saying lactic acid is breathed out ; Saying lactic acid is converted in the lungs |  | Define the debt, then say where and how the lactic acid is removed.
+EV: established | Strenuous exercise produces an oxygen debt: oxygen is needed afterwards to convert lactic acid, partly in the liver, into glucose or glycogen.
+EV: established | Without enough oxygen, muscles convert pyruvic acid to lactic acid, which may contribute to muscle fatigue.
+T: Oxygen debt | The extra oxygen needed after exercise to react with lactic acid and clear it out of the cells
+T: Muscle fatigue | When muscles get tired and stop contracting efficiently
+T: Breath volume | The volume of air taken in with each breath
+T: Heart rate | The number of heartbeats per minute
+Q: How do heart rate and breathing change during exercise? | Heart rate, breathing rate and breath volume all increase.
+Q: Why do they increase? | So the muscles get more oxygenated blood.
+Q: What builds up in muscles during anaerobic respiration? | Lactic acid.
+Q: What is the oxygen debt? | The extra oxygen needed after exercise to remove lactic acid.
+Q: What happens to lactic acid in the liver? | It is converted back into glucose.
+SUM: Heart rate, breathing rate and breath volume rise during exercise, to supply more oxygenated blood.
+SUM: Short of oxygen, muscles respire anaerobically, making lactic acid and an oxygen debt; muscles fatigue.
+SUM: After exercise, lactic acid is carried to the liver and converted back into glucose, using extra oxygen.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.2.2 "Response to exercise" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Anatomy and Physiology 2e, section 10.3 "Muscle Fiber Contraction and Relaxation": without enough oxygen, pyruvic acid becomes lactic acid, which may contribute to fatigue; intense activity creates an oxygen debt; the liver converts lactic acid into glucose | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation
+
+## Metabolism
+TIER: AI-checked
+S: Your cells are building and breaking down thousands of molecules every second. This lesson defines metabolism, shows how energy from respiration drives the enzyme-controlled reactions that make new molecules, and explains how sugars, amino acids, fatty acids and glycerol are used to build and break down carbohydrates, proteins and lipids.
+LV: GCSE · Foundation and Higher
+O: Define metabolism and explain how it is powered by respiration
+O: Explain how carbohydrates, lipids and proteins are built from, and broken down into, smaller molecules
+O: Describe how excess protein is broken down to urea
+REQ: aqa-gcse-biology:4.4.2.3.b @1
+REQ: aqa-gcse-biology:4.4.2.3.c @1
+REQ: aqa-gcse-biology:4.4.2.3.d @2,3
+REQ: aqa-gcse-biology:4.4.2.3.a @2
+PRE: Aerobic and anaerobic respiration
+H: What is metabolism? @1
+HOOK: Even fast asleep, your body uses energy all the time. If you aren't moving, what is all that energy doing?
+P: **Metabolism** means the **sum of all the reactions** happening in a cell or in the body. Every one of these reactions is controlled by an **enzyme**.
+P: Many of these reactions **synthesise** (build) new, larger molecules. Building molecules needs energy, and that energy comes from **respiration**. So respiration provides the energy for the continual, enzyme-controlled reactions of metabolism. Respiration is itself one of the reactions of metabolism.
+!: "Metabolism is just how fast you digest food." Metabolism includes every reaction in the body: building molecules, breaking them down, respiration and more, not only digestion.
+M1@1: What is metabolism? | The sum of all the reactions happening in a cell or in the body | Only the reactions that digest food in the gut | Only the reactions of respiration in mitochondria | The rate at which a person breathes | Metabolism means all the reactions in a cell or in the body, each controlled by an enzyme.
+K: **Metabolism** means the **sum of all the reactions** happening in a cell or in the body. These **enzyme-controlled** reactions use energy from **respiration** to **synthesise** new molecules.
+H: Building and breaking down molecules @2
+P: The large molecules of living things are built from small ones, and can be broken back down into them:
+- **Carbohydrates:** glucose, a sugar, is joined into **starch** (stored in plants), **glycogen** (stored in animals, in the liver and muscles) and **cellulose** (in plant cell walls). Carbohydrates are broken back down into sugars.
+- **Lipids:** a lipid molecule is formed from three **fatty acids** joined to one **glycerol** molecule. Lipids are broken back down into fatty acids and glycerol.
+- **Proteins:** **amino acids** are joined into proteins. Plants make amino acids from glucose and **nitrate ions**. Proteins are broken back down into amino acids.
+D: bio-gcse-biomolecules
+P: Building up (synthesis) needs energy from respiration; breaking down, as in digestion, releases the small molecules so they can be absorbed, respired, or used to build the body's own molecules.
+D: bio-gcse-glucose-uses
+!: "A lipid is made of three glycerol molecules." A lipid is one glycerol molecule joined to three fatty acids.
+MATCH2@2: Match each large molecule to the small molecules it is built from. | Starch = Glucose ; Lipid = Glycerol and fatty acids ; Protein = Amino acids ; Glycogen = Glucose | Carbohydrates such as starch and glycogen are built from glucose; lipids from glycerol and fatty acids; proteins from amino acids.
+M2@2: What does a plant need, as well as glucose, to make amino acids? | Nitrate ions | Glycerol | Lactic acid | Starch | Amino acids contain nitrogen, which plants get by absorbing nitrate ions from the soil.
+NUM2@2: A protein is made of 250 amino acids. How many amino acids are there in 6 molecules of this protein? | 1500 | 0 | amino acids | Number = 250 × 6 = 1500 amino acids.
+K: **Glucose** builds **starch**, **glycogen** and **cellulose**; **glycerol** + three **fatty acids** make a **lipid**; **amino acids** make **proteins**. Each can be broken back down.
+H: Breaking down excess protein @3
+P: The body can't store excess proteins or amino acids. In the **liver**, excess amino acids are broken down, and the nitrogen-containing part is made into **urea**. Urea is carried in the blood to the **kidneys**, which filter it out into urine for **excretion**. The urine is stored in the **bladder** until it is released.
+D: bio-gcse-urea
+P: So the reactions of metabolism include: converting glucose to starch, glycogen and cellulose; forming lipids from glycerol and fatty acids; using glucose and nitrate ions to make amino acids and then proteins; respiration; and breaking down excess proteins to form urea.
+!: "Urea is made in the kidneys." Urea is made in the liver; the kidneys remove it from the blood.
+M3@3: What is urea made from? | Excess amino acids from proteins | Excess glucose from carbohydrates | Excess fatty acids from lipids | Lactic acid from the muscles | The liver breaks down excess amino acids, from proteins, into urea.
+SA3@3: Describe what happens to excess protein in the body. | Excess protein, as amino acids, can't be stored. It is broken down in the liver to form urea. Urea travels in the blood to the kidneys, which excrete it in urine. | Excess amino acids can't be stored ; Broken down in the liver to urea ; Urea excreted by the kidneys
+K: Excess proteins are broken down in the **liver** to form **urea**, which the **kidneys** excrete.
+EXAM4#biology-u15-35-e1@2: Explain why sugars, amino acids, glycerol and fatty acids are important in metabolism. | 4 | Sugars such as glucose are joined to make carbohydrates such as starch, glycogen and cellulose, and are broken down in respiration to release energy. Amino acids are joined to make proteins, and excess amino acids are broken down to urea. One glycerol and three fatty acids join to make a lipid. When these large molecules are broken down, the small molecules are released again, so they can be used to build new molecules. | Sugars build carbohydrates (starch, glycogen, cellulose) ; Amino acids build proteins ; Glycerol and three fatty acids build lipids ; Large molecules are broken back down to these small molecules for reuse or respiration | Saying lipids are made of amino acids ; Saying proteins are made of glucose ; Naming the molecules without saying what they build |  | One mark for each building block linked to what it makes, and one for breakdown.
+EXAM2#biology-u15-35-e2@1: Describe what is meant by metabolism, and why it needs respiration. | 2 | Metabolism means the sum of all the reactions happening in a cell or in the body. Respiration transfers energy → this is needed for the enzyme-controlled reactions that synthesise new molecules. | Sum of all reactions in a cell or body ; → Respiration transfers the energy used to synthesise new molecules | Saying metabolism means digestion ; Saying respiration makes new molecules directly ; Leaving out the energy link |  | One mark for the definition, one for the link to respiration.
+EV: established | Metabolism means the sum of all chemical reactions in an organism; anabolic reactions build molecules and need energy, catabolic reactions break them down.
+EV: established | Carbohydrates, lipids and proteins are broken down to their monomers, which can be respired or used to build new molecules; excess amino acids are deaminated, producing urea.
+T: Metabolism | The sum of all the reactions happening in a cell or in the body
+T: Glycogen | A carbohydrate made from glucose, stored in the liver and muscles
+T: Lipid | A fat or oil, made of one glycerol and three fatty acids
+T: Urea | A waste product made in the liver from excess amino acids
+T: Synthesis | Building larger molecules from smaller ones
+Q: What is metabolism? | The sum of all the reactions happening in a cell or in the body.
+Q: Where does the energy for metabolism come from? | Respiration.
+Q: What is a lipid made from? | One glycerol and three fatty acids.
+Q: What is glycogen made from? | Glucose.
+Q: What happens to excess amino acids? | They are broken down in the liver to make urea.
+SUM: Metabolism means the sum of all the reactions happening in a cell or in the body, powered by respiration.
+SUM: Glucose builds starch, glycogen and cellulose; glycerol and fatty acids build lipids; amino acids build proteins.
+SUM: Excess protein is broken down to urea in the liver, and excreted by the kidneys.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.2.3 "Metabolism" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 6.1 "Energy and Metabolism": metabolism is all the chemical reactions in a cell or organism; building molecules needs energy, breaking them down releases it | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism
+SRC: OpenStax, Biology 2e, section 7.6 "Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways": glycogen, triglycerides of glycerol and fatty acids, and proteins are broken down to feed respiration; amino acids are deaminated and the nitrogen excreted as urea | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways
 `;

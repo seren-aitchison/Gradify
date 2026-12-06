@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -35,7 +35,12 @@ export const PUBLISHED = {
   "u15-27": "Plant tissues and the leaf",
   "u15-28": "Transport in plants",
   "u15-29": "Transpiration",
-  "u15-30": "Investigating amylase and pH"
+  "u15-30": "Investigating amylase and pH",
+  "u15-31": "Photosynthesis",
+  "u15-32": "The rate of photosynthesis",
+  "u15-33": "Aerobic and anaerobic respiration",
+  "u15-34": "Respiration and exercise",
+  "u15-35": "Metabolism"
  },
  "lessons": {
   "u15-01": {
@@ -435,6 +440,77 @@ export const PUBLISHED = {
    "hash": "f71e3d08c542bbb4",
    "reqs": [
     "aqa-gcse-biology:4.2.2.1.RP5"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-31": {
+   "topic": "biology/photosynthesis",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "262fe2d544e3cef9",
+   "reqs": [
+    "aqa-gcse-biology:4.4.1.1.a",
+    "aqa-gcse-biology:4.4.1.1.b",
+    "aqa-gcse-biology:4.4.1.3.a",
+    "aqa-gcse-biology:4.4.1.3.b"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-32": {
+   "topic": "biology/the-rate-of-photosynthesis",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "e72654da9f06b3ae",
+   "reqs": [
+    "aqa-gcse-biology:4.4.1.2.a",
+    "aqa-gcse-biology:4.4.1.2.c",
+    "aqa-gcse-biology:4.4.1.2.d",
+    "aqa-gcse-biology:4.4.1.2.b",
+    "aqa-gcse-biology:4.4.1.2.e",
+    "aqa-gcse-biology:4.4.1.2.f"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-33": {
+   "topic": "biology/aerobic-and-anaerobic-respiration",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "369ddd106ef66f12",
+   "reqs": [
+    "aqa-gcse-biology:4.4.2.1.a",
+    "aqa-gcse-biology:4.4.2.1.b",
+    "aqa-gcse-biology:4.4.2.1.e",
+    "aqa-gcse-biology:4.4.2.1.c",
+    "aqa-gcse-biology:4.4.2.1.f",
+    "aqa-gcse-biology:4.4.2.1.g",
+    "aqa-gcse-biology:4.4.2.1.h",
+    "aqa-gcse-biology:4.4.2.1.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-34": {
+   "topic": "biology/respiration-and-exercise",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "a9b588446c9f879e",
+   "reqs": [
+    "aqa-gcse-biology:4.4.2.2.a",
+    "aqa-gcse-biology:4.4.2.2.b",
+    "aqa-gcse-biology:4.4.2.2.c",
+    "aqa-gcse-biology:4.4.2.2.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-35": {
+   "topic": "biology/metabolism",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "312bd7e32edd276a",
+   "reqs": [
+    "aqa-gcse-biology:4.4.2.3.b",
+    "aqa-gcse-biology:4.4.2.3.c",
+    "aqa-gcse-biology:4.4.2.3.d",
+    "aqa-gcse-biology:4.4.2.3.a"
    ],
    "publishedOn": "2026-12-06"
   }

@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-energy-uses",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Aerobic and anaerobic respiration",
+ "title": "What the energy from respiration is used for",
+ "caption": "The energy transferred by respiration supplies every living process: building larger molecules from smaller ones, movement, and keeping warm.",
+ "alt": "Three panels: small coloured beads joining into a chain (building larger molecules); a running stick figure (movement); and a thermometer with heat waves (keeping warm).",
+ "description": [
+  "Building larger molecules.",
+  "Movement.",
+  "Keeping warm."
+ ],
+ "template": "energyUses",
+ "labels": [
+  "building larger molecules",
+  "movement",
+  "keeping warm"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeUses",
+   "text": "three uses of the energy"
+  }
+ ]
+}

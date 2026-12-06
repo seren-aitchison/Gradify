@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-lactic-acid",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Respiration and exercise",
+ "title": "Lactic acid and the oxygen debt",
+ "caption": "During hard exercise the leg muscles respire anaerobically and lactic acid builds up. Afterwards the blood carries the lactic acid to the liver, which converts it back into glucose; the extra oxygen this needs is the oxygen debt, taken in by deep breathing.",
+ "alt": "An outline of a person with red leg muscles speckled with purple dots of lactic acid. A dashed red line of blood leads from the leg muscles up to the liver. The lungs and heart are shown in the chest.",
+ "description": [
+  "Lactic acid builds up in the working muscles.",
+  "The blood carries it to the liver.",
+  "The liver converts it to glucose, using extra oxygen."
+ ],
+ "template": "lacticLiver",
+ "labels": [
+  "lungs",
+  "liver",
+  "blood",
+  "heart",
+  "muscles",
+  "lactic acid"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "liverAboveMuscles",
+   "text": "the lactic acid is carried up to the liver"
+  }
+ ]
+}

@@ -83006,5 +83006,1048 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "bio-gcse-aerobic-cell": {
+  "title": "Aerobic respiration in a cell",
+  "caption": "Glucose and oxygen enter the cell from the blood. In the mitochondria they react in aerobic respiration, releasing energy; carbon dioxide and water are produced, and the carbon dioxide leaves the cell.",
+  "alt": "A round animal cell with a nucleus and four mitochondria. From the left, a pink arrow brings glucose and a blue arrow brings oxygen into the cell. On the right, a grey arrow takes carbon dioxide out and a blue arrow takes water out.",
+  "description": [
+   "In: glucose and oxygen.",
+   "In the mitochondria: aerobic respiration, releasing energy.",
+   "Out: carbon dioxide and water."
+  ],
+  "course": "biology",
+  "lesson": "Aerobic and anaerobic respiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Aerobic and anaerobic respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"respCell\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "glucose and oxygen go into the cell",
+    "ok": true,
+    "detail": "inputsIn"
+   },
+   {
+    "name": "carbon dioxide and water come out",
+    "ok": true,
+    "detail": "productsOut"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-anaerobic": {
+  "title": "Anaerobic respiration in muscle and in yeast",
+  "caption": "In muscle cells, anaerobic respiration turns glucose into lactic acid, which builds up in the cells. In yeast and plant cells it turns glucose into ethanol and carbon dioxide: fermentation, which makes bread rise and makes the alcohol in drinks.",
+  "alt": "Two panels. Left: three long striped muscle cells speckled with purple dots of lactic acid, headed glucose to lactic acid. Right: a conical flask of yellow liquid, with yeast cells at the bottom and bubbles of carbon dioxide rising, headed glucose to ethanol plus carbon dioxide.",
+  "description": [
+   "Muscle: glucose → lactic acid.",
+   "Yeast and plants: glucose → ethanol + carbon dioxide (fermentation)."
+  ],
+  "course": "biology",
+  "lesson": "Aerobic and anaerobic respiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Aerobic and anaerobic respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"anaerobicTwo\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "muscle makes one product, lactic acid",
+    "ok": true,
+    "detail": "muscleOneProduct"
+   },
+   {
+    "name": "yeast makes ethanol and carbon dioxide",
+    "ok": true,
+    "detail": "yeastTwoProducts"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-biomolecules": {
+  "title": "Building and breaking down large molecules",
+  "caption": "Glucose molecules join to make starch, glycogen and cellulose; one glycerol and three fatty acids join to make a lipid; amino acids join to make a protein. Synthesis needs energy from respiration; breakdown releases the small molecules again.",
+  "alt": "Three rows, each with a pair of arrows between left and right: three pink hexagons and a long chain of hexagons; an orange bar with three yellow zigzag tails beside it, and the same joined into one E-shaped molecule; four coloured beads and a long folded chain of beads.",
+  "description": [
+   "Glucose ⇄ starch, glycogen and cellulose.",
+   "Glycerol + 3 fatty acids ⇄ lipid.",
+   "Amino acids ⇄ protein."
+  ],
+  "course": "biology",
+  "lesson": "Metabolism",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"biomolecules\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a lipid has three fatty acids",
+    "ok": true,
+    "detail": "threeFattyAcids"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-breathing-chart": {
+  "title": "Breathing rate before, during and after exercise (example data)",
+  "caption": "Made-up example data: 14 breaths per minute at rest, 38 during exercise, 26 two minutes afterwards and 16 five minutes afterwards. Breathing stays fast for a while after exercise, to repay the oxygen debt.",
+  "alt": "A bar chart of breaths per minute. Resting: 14. During exercise: 38. 2 minutes later: 26. 5 minutes later: 16.",
+  "description": [
+   "At rest: 14 breaths per minute.",
+   "During exercise: 38.",
+   "2 minutes after: 26.",
+   "5 minutes after: 16."
+  ],
+  "course": "biology",
+  "lesson": "Respiration and exercise",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Respiration and exercise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "breathing is fastest during exercise",
+    "ok": true,
+    "detail": "computed exercise"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "10 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "bio-gcse-chloroplast": {
+  "title": "Light absorbed by a chloroplast",
+  "caption": "A palisade cell is packed with chloroplasts. Inside each chloroplast, stacks of membranes hold chlorophyll, which absorbs light. Because energy is taken in from the light, photosynthesis is endothermic.",
+  "alt": "On the left, a tall plant cell with a thick green wall, a central vacuole and chloroplasts round its edge. Dashed lines lead from one chloroplast to an enlarged oval chloroplast on the right, which contains stacks of green chlorophyll membranes. Three yellow arrows of light point down into it.",
+  "description": [
+   "A palisade cell with many chloroplasts.",
+   "One chloroplast, enlarged: stacks of chlorophyll.",
+   "Light energy goes in: photosynthesis is endothermic."
+  ],
+  "course": "biology",
+  "lesson": "Photosynthesis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"palisadeCell\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "light energy goes into the chloroplast",
+    "ok": true,
+    "detail": "lightIntoChloroplast"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-energy-uses": {
+  "title": "What the energy from respiration is used for",
+  "caption": "The energy transferred by respiration supplies every living process: building larger molecules from smaller ones, movement, and keeping warm.",
+  "alt": "Three panels: small coloured beads joining into a chain (building larger molecules); a running stick figure (movement); and a thermometer with heat waves (keeping warm).",
+  "description": [
+   "Building larger molecules.",
+   "Movement.",
+   "Keeping warm."
+  ],
+  "course": "biology",
+  "lesson": "Aerobic and anaerobic respiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Aerobic and anaerobic respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"energyUses\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three uses of the energy",
+    "ok": true,
+    "detail": "threeUses"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-glucose-uses": {
+  "title": "How a plant uses its glucose",
+  "caption": "The glucose made in photosynthesis is used for respiration, converted into insoluble starch for storage, made into fats and oils (stored in seeds), made into cellulose to strengthen cell walls, and made into amino acids, using nitrate ions from the soil, which are joined to make proteins.",
+  "alt": "A pink glucose hexagon in the centre with five arrows leading out: to a mitochondrion (respiration), three starch grains (starch), a seed with yellow oil droplets (fats and oils), a mesh of cell wall fibres (cellulose), and a chain of coloured beads (amino acids), with nitrate ions coming in from a strip of soil.",
+  "description": [
+   "Respiration: releases energy.",
+   "Starch: insoluble, for storage.",
+   "Fats and oils: stored in seeds.",
+   "Cellulose: strengthens cell walls.",
+   "Amino acids, with nitrate ions from the soil: made into proteins."
+  ],
+  "course": "biology",
+  "lesson": "Photosynthesis",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Metabolism"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: Metabolism",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"glucoseUses\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "five uses of glucose",
+    "ok": true,
+    "detail": "fiveUses"
+   },
+   {
+    "name": "making amino acids needs nitrate ions",
+    "ok": true,
+    "detail": "proteinNeedsNitrate"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-greenhouse": {
+  "title": "A commercial greenhouse",
+  "caption": "Growers control the limiting factors in a greenhouse: the glass lets light in and traps heat, lamps add light, and a heater keeps it warm and (if it burns paraffin) adds carbon dioxide. Each extra costs money, so growers add only what raises the rate enough to pay for itself.",
+  "alt": "A glass greenhouse with rows of young plants. Two lamps hang from the roof shining down, and a heater stands in the corner giving off heat and small grey bubbles of carbon dioxide.",
+  "description": [
+   "Glass: lets light in, keeps heat in.",
+   "Lamps: extra light.",
+   "Heater: warmth, and carbon dioxide.",
+   "Plants grow faster, but each factor costs money."
+  ],
+  "course": "biology",
+  "lesson": "The rate of photosynthesis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The rate of photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"greenhouse\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the greenhouse controls light, temperature and carbon dioxide",
+    "ok": true,
+    "detail": "threeFactors"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-inverse-square": {
+  "title": "The inverse square law for light",
+  "caption": "Light spreads out from a lamp. At twice the distance, the same light covers four times the area, so the light intensity is a quarter. Light intensity is inversely proportional to the square of the distance.",
+  "alt": "A small lamp on the left with a cone of light spreading to the right. A small pink screen stands at distance d, and a screen twice as tall stands at distance 2d. On the right, face-on views: the near screen is one small square; the far screen is a square of four such squares.",
+  "description": [
+   "At distance d the light falls on one square.",
+   "At distance 2d the same light covers four squares.",
+   "So the light intensity is a quarter."
+  ],
+  "course": "biology",
+  "lesson": "The rate of photosynthesis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The rate of photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"inverseSquare\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "twice the distance spreads the light over four times the area",
+    "ok": true,
+    "detail": "quarter"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-lactic-acid": {
+  "title": "Lactic acid and the oxygen debt",
+  "caption": "During hard exercise the leg muscles respire anaerobically and lactic acid builds up. Afterwards the blood carries the lactic acid to the liver, which converts it back into glucose; the extra oxygen this needs is the oxygen debt, taken in by deep breathing.",
+  "alt": "An outline of a person with red leg muscles speckled with purple dots of lactic acid. A dashed red line of blood leads from the leg muscles up to the liver. The lungs and heart are shown in the chest.",
+  "description": [
+   "Lactic acid builds up in the working muscles.",
+   "The blood carries it to the liver.",
+   "The liver converts it to glucose, using extra oxygen."
+  ],
+  "course": "biology",
+  "lesson": "Respiration and exercise",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Respiration and exercise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"lacticLiver\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lactic acid is carried up to the liver",
+    "ok": true,
+    "detail": "liverAboveMuscles"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-limiting-factors": {
+  "title": "Light intensity, carbon dioxide and the rate of photosynthesis",
+  "caption": "Illustrative curves. At low light intensity both lines rise together: light is the limiting factor. At high light intensity each line levels off, and the line with more carbon dioxide levels off higher: there, carbon dioxide concentration is the limiting factor.",
+  "alt": "A graph of the rate of photosynthesis against light intensity with two curves. Both rise steeply together from the origin. The curve labelled high carbon dioxide levels off at about 40; the curve labelled low carbon dioxide levels off at about 20.",
+  "description": [
+   "Both curves rise together at low light intensity: light is limiting.",
+   "The low carbon dioxide curve levels off at about 20.",
+   "The high carbon dioxide curve levels off higher, at about 40: carbon dioxide was limiting."
+  ],
+  "course": "biology",
+  "lesson": "The rate of photosynthesis",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The rate of photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "with more carbon dioxide the rate levels off higher",
+    "ok": true,
+    "detail": "40*(1-exp(-x/40)) at 100 = 36.72; expected 35–40"
+   },
+   {
+    "name": "with less carbon dioxide the rate levels off near 20",
+    "ok": true,
+    "detail": "20*(1-exp(-x/20)) at 100 = 19.87; expected 19–20"
+   },
+   {
+    "name": "at low light both curves rise steeply",
+    "ok": true,
+    "detail": "gradient 0.7788"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-oxygen-debt": {
+  "title": "Oxygen uptake before, during and after exercise",
+  "caption": "Illustrative curve. At rest oxygen uptake is low. When exercise starts it rises, but takes time to meet the muscles' demand, so they also respire anaerobically. When exercise stops, uptake stays high for several minutes and falls slowly: this extra oxygen repays the oxygen debt.",
+  "alt": "A graph of oxygen uptake against time in minutes. It is flat and low from 0 to 2 minutes, rises quickly to a high level during exercise from 2 to 10 minutes, then after exercise stops at 10 minutes falls gradually back to the resting level by about 20 minutes.",
+  "description": [
+   "0 to 2 minutes: resting, low uptake.",
+   "2 to 10 minutes: exercise; uptake rises to a high level.",
+   "After 10 minutes: exercise stops, but uptake stays high and falls slowly: repaying the oxygen debt."
+  ],
+  "course": "biology",
+  "lesson": "Respiration and exercise",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Respiration and exercise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "uptake is still high just after exercise stops",
+    "ok": true,
+    "detail": "0.3+2.2*exp(-(x-10)/2.5) at 10 = 2.5; expected 2.4–2.6"
+   },
+   {
+    "name": "it falls back to the resting level",
+    "ok": true,
+    "detail": "0.3+2.2*exp(-(x-10)/2.5) at 20 = 0.34; expected 0.3–0.4"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-photosynthesis-inputs": {
+  "title": "What goes into and out of a leaf in photosynthesis",
+  "caption": "Light from the Sun transfers energy to the chloroplasts in the leaf. Carbon dioxide diffuses in from the air and water arrives from the roots up the stem; glucose is made in the leaf and oxygen diffuses out.",
+  "alt": "A plant growing in soil with the Sun at the top left. A yellow dashed arrow runs from the Sun to the leaf. A grey arrow brings carbon dioxide from the air into the leaf, a blue arrow carries water up the stem into it, and a blue arrow leads oxygen out of it. Inside the leaf are green chloroplasts and a small pink hexagon of glucose.",
+  "description": [
+   "Light: from the Sun to the leaf.",
+   "Carbon dioxide: in from the air.",
+   "Water: up from the roots.",
+   "Inside the leaf the chloroplasts make glucose.",
+   "Oxygen: out into the air."
+  ],
+  "course": "biology",
+  "lesson": "Photosynthesis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"photoInputs\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "light goes into the leaf",
+    "ok": true,
+    "detail": "lightIn"
+   },
+   {
+    "name": "carbon dioxide goes into the leaf",
+    "ok": true,
+    "detail": "co2In"
+   },
+   {
+    "name": "oxygen comes out of the leaf",
+    "ok": true,
+    "detail": "oxygenOut"
+   },
+   {
+    "name": "water travels up to the leaf",
+    "ok": true,
+    "detail": "waterUp"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-photosynthesis-temperature": {
+  "title": "Temperature and the rate of photosynthesis",
+  "caption": "Illustrative curve. The rate rises with temperature up to an optimum, here about 37 °C, as the enzyme-controlled reactions speed up. Above the optimum the enzymes denature and the rate falls steeply.",
+  "alt": "A graph of the rate of photosynthesis against temperature from 0 to 60 degrees Celsius. The curve rises gradually to a peak at about 37 degrees, then falls steeply to almost zero by 55 degrees.",
+  "description": [
+   "The rate rises gradually as temperature increases.",
+   "It peaks at the optimum, about 37 °C.",
+   "Above that the enzymes denature and the rate falls steeply."
+  ],
+  "course": "biology",
+  "lesson": "The rate of photosynthesis",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The rate of photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the rate is highest at the optimum",
+    "ok": true,
+    "detail": "30*exp(-(x-37)^2/(2*12^2)) at 37 = 30; expected 29.9–30.1"
+   },
+   {
+    "name": "well above the optimum the rate falls almost to zero",
+    "ok": true,
+    "detail": "30*exp(-(x-37)^2/(2*7^2)) at 55 = 1.1; expected 0–2"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-pondweed": {
+  "title": "Measuring the rate of photosynthesis with pondweed",
+  "caption": "Pondweed in a tube of water gives off bubbles of oxygen as it photosynthesises. A lamp is placed at a measured distance on a metre ruler; counting the bubbles each minute at different distances shows how light intensity affects the rate. A beaker of water around the tube absorbs heat from the lamp, so the temperature stays the same.",
+  "alt": "A lamp on the left shining to the right. On the right, a boiling tube of water with a sprig of pondweed inside stands in a beaker of water, and small bubbles rise from the cut stem. A metre ruler runs along the bottom from the lamp to the tube, with a double-headed arrow marking the distance.",
+  "description": [
+   "The lamp is the light source.",
+   "The ruler measures its distance from the pondweed.",
+   "The beaker of water keeps the temperature steady.",
+   "Count the oxygen bubbles each minute."
+  ],
+  "course": "biology",
+  "lesson": "The rate of photosynthesis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The rate of photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pondweed\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the ruler measures the distance from lamp to pondweed",
+    "ok": true,
+    "detail": "rulerSpans"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-urea": {
+  "title": "Excess protein becomes urea",
+  "caption": "Excess amino acids are broken down in the liver, making urea. The urea is carried in the blood to the kidneys, which filter it into the urine, stored in the bladder until it is released.",
+  "alt": "An enlarged view of the torso: a brown liver, with green dots of urea and an arrow leading down to two bean-shaped kidneys, joined by tubes to a yellow bladder below.",
+  "description": [
+   "Liver: makes urea from excess amino acids.",
+   "Kidneys: filter urea into urine.",
+   "Bladder: stores urine."
+  ],
+  "course": "biology",
+  "lesson": "Metabolism",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"ureaPath\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "urea goes from the liver to the kidneys to the bladder",
+    "ok": true,
+    "detail": "liverFirst"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
  }
 }

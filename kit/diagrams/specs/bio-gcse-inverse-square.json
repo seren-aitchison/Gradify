@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-inverse-square",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The rate of photosynthesis",
+ "title": "The inverse square law for light",
+ "caption": "Light spreads out from a lamp. At twice the distance, the same light covers four times the area, so the light intensity is a quarter. Light intensity is inversely proportional to the square of the distance.",
+ "alt": "A small lamp on the left with a cone of light spreading to the right. A small pink screen stands at distance d, and a screen twice as tall stands at distance 2d. On the right, face-on views: the near screen is one small square; the far screen is a square of four such squares.",
+ "description": [
+  "At distance d the light falls on one square.",
+  "At distance 2d the same light covers four squares.",
+  "So the light intensity is a quarter."
+ ],
+ "template": "inverseSquare",
+ "labels": [
+  "lamp",
+  "light"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "quarter",
+   "text": "twice the distance spreads the light over four times the area"
+  }
+ ]
+}

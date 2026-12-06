@@ -2541,6 +2541,31 @@
      "id": "u15-30",
      "title": "Investigating amylase and pH",
      "module": "Organisation"
+    },
+    {
+     "id": "u15-31",
+     "title": "Photosynthesis",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-32",
+     "title": "The rate of photosynthesis",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-33",
+     "title": "Aerobic and anaerobic respiration",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-34",
+     "title": "Respiration and exercise",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-35",
+     "title": "Metabolism",
+     "module": "Bioenergetics"
     }
    ]
   }
