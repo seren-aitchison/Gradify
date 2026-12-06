@@ -17,7 +17,7 @@
 //
 //   mountDots(el, { events, courses, now })
 import { TRACKERS, PALETTE, SURFACES, DEFAULT_SURFACE, DEFAULT_STACK, CUSTOM_ICONS, MONTH_NAMES, WEEKDAYS, SOURCE_NAMES, ROW_HUES, dayValues, levelOf, colourOf, summaryLine, headline, caption, milestone,
-  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog, sampleYear } from "./dots.js";
+  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog, sampleYear, weekPair, compareWeeks, reviewMonth, monthReview, checkInStreak, trackerLevel, LEVELS } from "./dots.js";
 import { readFeed, onDots } from "./dots-bridge.js";
 import { toast } from "../ui/feedback.js";
 import { esc } from "../core/text.js";
@@ -46,7 +46,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   const sample = () => (sampleData ||= sampleYear({ now: now() }));
   const evsNow = () => (D.sample ? sample().events : realEvs), logsNow = () => (D.sample ? sample().logs : D.logs), feedNow = () => (D.sample ? {} : feed);
   const hasOwnData = () => realEvs.some((e) => e.xp > 0) || Object.values(D.logs).some((days) => Object.values(days || {}).some((v) => Number(v) > 0)) || Object.keys(feed).length > 0;
-  const names = Object.fromEntries(courses.map((c) => [c.slug, c.name || c.slug]));
+  const realNames = Object.fromEntries(courses.map((c) => [c.slug, c.name || c.slug]));
+  const names = () => D.sample ? Object.fromEntries(sample().courses.map((c) => [c.slug, c.name])) : realNames;
 
   // every tracker: built-in, the learner's own, then their habits from the habits board (checked in there)
   function trackers() {
@@ -71,26 +72,48 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const f = full(t), th = themeOf(t), h = headline(t, f.stats), logged = t.kind === "logged";
     const mx = weeksGrid(values(t), t, { now: now() }).map((col) => `<span>${col.map((c) => `<i class="${c.future ? "f" : ""}${c.today ? " t" : ""}" ${c.lvl && !c.future ? `style="--c:${colourOf(t, c.lvl, th)}"` : ""}></i>`).join("")}</span>`).join("");
     const sub = f.stats.best > 1 ? `Best run ${f.stats.best} days` : logged ? (f.stats.dots ? "Keep it going" : "Log your first day") : t.kind === "habit" ? "From your habits" : "Fills in as you study";
+    const lv = levelOf2(t, f), word = t.dayWord || "day";
+    const lvl = lv ? `<span class="dt-wlv"><b>Lv ${lv.level}</b><span class="dt-xp"><i style="width:${Math.round(lv.pct * 100)}%"></i></span><small>${lv.to ? `${lv.need} ${word}${lv.need === 1 ? "" : "s"} to Lv ${lv.level + 1}` : "Max level"}</small></span>` : "";
     return `<article class="dt-w" style="${tint(t)}">
       <button type="button" class="dt-wmain" data-zoom="${esc(t.id)}" aria-label="${esc(`${t.name}: ${h.value} ${h.unit}. Open its year`)}">
         <span class="dt-wh">${icon(t.icon || "check")}<b>${esc(t.name)}</b></span>
-        <span class="dt-wfig">${figure(h.value, h.unit)}</span><span class="dt-wsub">${esc(sub)}</span>
+        <span class="dt-wfig">${figure(h.value, h.unit)}</span>${lvl || `<span class="dt-wsub">${esc(sub)}</span>`}
         <span class="dt-mx" aria-hidden="true">${mx}</span></button>
       ${logged ? `<button type="button" class="dt-plus" data-quick="${esc(t.id)}" aria-label="${esc(`Log ${t.name}`)}"></button>` : ""}</article>`;
   }
+  // the game: a tracker levels up with the days it's logged this year (never a private one: no levels for periods)
+  function levelOf2(t, f = full(t)) { return t.sensitive || !f.stats.dots || year !== new Date(now()).getFullYear() ? null : trackerLevel(f.stats.dots); }
+
   function overviewHtml() {
     const intro = !D.sample && !hasOwnData() ? `<article class="dt-card2 dt-intro"><div><h3>See what a year looks like</h3><p>Preview a sample year with every tracker filled in, and try the share cards. It's clearly marked, never mixed with your own days, and gone in one tap.</p></div>
       <button type="button" class="dt-btn" data-sample="on">${icon("sparkles")}Preview a sample year</button></article>` : "";
-    return `${intro}${todayHtml()}<div class="dt-ohead"><h3>All trackers</h3><button type="button" class="dt-link" data-manage>Edit</button></div>
+    const mc = monthCardHtml();
+    return `${intro}<div class="dt-otop">${mc}${todayHtml()}</div><div class="dt-ohead"><h3>All trackers</h3><button type="button" class="dt-link" data-manage>Edit</button></div>
       <div class="dt-widgets">${pinned().map(widget).join("")}<button type="button" class="dt-w dt-wadd" data-new>${icon("sparkles")}<b>New tracker</b><span>Yes/no or a 1–4 scale, in your colour</span></button></div>
       <p class="dt-note">Tap a tracker to see its year. Kept on this device.</p>`;
+  }
+
+  // ---------- Year: the month just finished, for the first week of the next one ----------
+  function monthCardHtml() {
+    const r = review();
+    if (!r.done || D.monthSeen === r.key || !(r.studied || r.rows.length)) return "";
+    const first = new Date(r.year, r.month, 1).getDay(), studied = new Set(r.studiedDays);
+    const kept = r.standout && (r.studied || r.standout !== r.rows[0]) ? `Kept up ${r.standout.tracker.name.toLowerCase()} ${r.standout.dots} ${r.standout.tracker.dayWord || "day"}s` : "";
+    const line = [r.bestRun > 1 ? `${r.bestRun}-day best run` : "", r.hours ? `${fmt(r.hours)}h logged` : "", r.lessons ? `${r.lessons} lesson${r.lessons === 1 ? "" : "s"}` : "", kept].filter(Boolean).join(" · ");
+    return `<article class="dt-card2 dt-mreview">
+      <div class="dt-mrtop"><span class="dt-kick">Month in review</span><button type="button" class="dt-x" data-month-seen="${r.key}" aria-label="Dismiss ${esc(r.name)} in review">${icon("x")}</button></div>
+      <div class="dt-mrbody"><div><h3>${r.studied || !r.rows[0] ? `${esc(r.name)}: <em>${r.studied}</em> of ${r.of} days studied` : `${esc(r.name)}: ${esc(r.rows[0].tracker.name)} on <em>${r.rows[0].dots}</em> ${r.rows[0].tracker.dayWord || "day"}${r.rows[0].dots === 1 ? "" : "s"}`}</h3>${line ? `<p>${esc(line)}</p>` : ""}
+        <button type="button" class="dt-btn" data-share-month>${icon("share")}Share ${esc(r.name)}</button></div>
+        <div class="dt-mrcal" role="img" aria-label="${esc(`${r.studied} days studied in ${r.name}`)}">${WEEKDAYS.map((w) => `<b>${w}</b>`).join("")}${Array.from({ length: first }, () => "<i class=\"x\"></i>").join("")}${Array.from({ length: r.of }, (_, i) => `<i class="${studied.has(`${r.year}-${String(r.month + 1).padStart(2, "0")}-${String(i + 1).padStart(2, "0")}`) ? "on" : ""}"></i>`).join("")}</div></div></article>`;
   }
 
   // ---------- Year: today's check-in, and the six days before it ----------
   function todayHtml() {
     const list = pinned().map((t) => ({ tracker: t, values: values(t) })), days = Array.from({ length: 7 }, (_, i) => keyOf(now() - (6 - i) * DAY));
     if (!list.length) return "";
-    const day = days.includes(checkDay) ? checkDay : days[6], c = checkIn(list, day), pct = Math.round(c.pct * 100);
+    const day = days.includes(checkDay) ? checkDay : days[6], c = checkIn(list, day), pct = Math.round(c.pct * 100), st = checkInStreak(list, { now: now() }), isToday = day === days[6];
+    const streak = st.run ? `<span class="dt-streak${st.today ? " lit" : ""}" title="${esc(`Best: ${st.best} days`)}">${icon("flame")}<b>${st.run}</b><span>day${st.run === 1 ? "" : "s"}</span></span>` : "";
+    const left = c.perfect ? "" : isToday && !st.today && st.run ? `Check in today to keep your ${st.run}-day streak going` : c.left.length ? `${c.left.length} to go: ${c.left.slice(0, 3).map((t) => t.name).join(", ")}${c.left.length > 3 ? ` and ${c.left.length - 3} more` : ""}` : "";
     const pill = (d, i) => { const ci = checkIn(list, d), p = Math.round(ci.pct * 100);
       return `<button type="button" role="radio" aria-checked="${d === day}" data-cday="${d}" aria-label="${esc(`${i === 6 ? "Today" : longDate(d)}: ${ci.done} of ${ci.total}`)}"><small>${i === 6 ? "Today" : new Date(`${d}T12:00`).toLocaleDateString("en-GB", { weekday: "short" })}</small><b>${Number(d.slice(8))}</b><i style="--p:${p}%"></i></button>`; };
     // every row ends in the same round tick: yes/no trackers tick in one tap, the others open the log sheet on that
@@ -106,9 +129,10 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         : `<button type="button" class="dt-tick ${done ? "on" : ""} more" data-log="${esc(t.id)}" data-day="${day}" aria-label="${esc(`${done ? "Change" : "Log"} ${what}`)}"></button>`;
       return `<li style="${tint(t)}">${icon(t.icon || "check")}<span><b>${esc(t.name)}</b>${sub ? `<small>${esc(sub.charAt(0).toUpperCase() + sub.slice(1))}</small>` : ""}</span>${ctl}</li>`;
     };
-    return `<article class="dt-card2 dt-today">
-      <div class="dt-thead"><h3>${day === days[6] ? "Today" : longDate(day)}</h3><span><b>${c.done}</b> of ${c.total}</span></div>
+    return `<article class="dt-card2 dt-today${c.perfect ? " perfect" : ""}">
+      <div class="dt-thead"><h3>${isToday ? "Today" : longDate(day)}</h3><div class="dt-thr">${streak}${c.perfect ? `<span class="dt-pday">${icon("sparkles")}Perfect day</span>` : `<span class="dt-count"><b>${c.done}</b> of ${c.total}</span>`}</div></div>
       <div class="dt-tbar" role="progressbar" aria-label="Checked in" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></div>
+      ${left ? `<p class="dt-left">${esc(left)}</p>` : ""}
       <div class="dt-cdays" role="radiogroup" aria-label="Day">${days.map(pill).join("")}</div>
       <ul class="dt-checks">${c.items.map(row).join("")}</ul></article>`;
   }
@@ -152,8 +176,15 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <div class="dt-cal"><div class="dt-wd" aria-hidden="true">${WEEKDAYS.map((d) => `<span>${d}</span>`).join("")}</div>${g.weeks.map((w) => `<div>${w.map(cell).join("")}</div>`).join("")}</div>
       ${pat && !pat.even ? `<p class="dt-pat">Most often on <b>${pat.best}</b> (${Math.round(pat.bestRate * 100)}%), least on <b>${pat.worst}</b> (${Math.round(pat.worstRate * 100)}%) this year.</p>` : pat ? `<p class="dt-pat">Spread evenly across the week this year.</p>` : ""}</article>`;
   }
+  function levelHtml(t, f) {
+    const lv = levelOf2(t, f); if (!lv) return "";
+    const word = t.dayWord || "day";
+    return `<div class="dt-level"><div class="dt-lvhead"><span class="dt-lvbadge">${icon("trophy")}Level ${lv.level}</span><span>${lv.to ? `<b>${lv.need}</b> more ${word}${lv.need === 1 ? "" : "s"} to Level ${lv.level + 1}` : "Top level: every day of a year"}</span></div>
+      <div class="dt-lvtrack" role="progressbar" aria-label="${esc(`Level ${lv.level}, on the way to the next`)}" aria-valuemin="${lv.from}" aria-valuemax="${lv.to ?? lv.from}" aria-valuenow="${lv.days}"><i style="width:${Math.round(lv.pct * 100)}%"></i></div>
+      <ol class="dt-ladder" aria-hidden="true">${LEVELS.map((n, i) => `<li class="${i + 1 < lv.level ? "on" : i + 1 === lv.level ? "now" : ""}" title="Level ${i + 1}: ${n} ${word}s"></li>`).join("")}</ol></div>`;
+  }
   function trackerHtml(t) {
-    const f = full(t), { stats: s } = f, th = themeOf(t), top = topCourse(evsNow(), { ...yearSpan(), names });
+    const f = full(t), { stats: s } = f, th = themeOf(t), top = topCourse(evsNow(), { ...yearSpan(), names: names() });
     const plural = (n) => (n === 1 ? "day" : "days"), h = headline(t, s);
     const stats = [["Current run", s.current, plural(s.current)], ["Best run", s.best, plural(s.best)],
       t.id === "hours" ? ["Logged", fmt(s.total), "h"] : t.id === "learning" && top ? ["Top subject", top.name, ""] : t.id === "sleep" || t.scale === "mood" ? ["Average", h.value, t.id === "sleep" ? "h" : "/ 5"] : ["Total", fmt(s.total), t.unit === "XP" ? "XP" : ""]];
@@ -166,7 +197,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         ${logged && s.dots ? `<button type="button" class="dt-link" data-log="${esc(t.id)}">${icon("pencil")}Log</button>` : ""}</div>`;
     const summary = s.dots ? `<article class="dt-card2 dt-summary">${head}
         <div class="dt-hero"><b>${fmt(s.dots)}</b><span><em>active ${t.dayWord || "day"}${s.dots === 1 ? "" : "s"}</em>${esc(caption(t, s) || `of ${s.days} so far`)}</span></div>
-        <dl class="dt-stats">${stats.map(([k, v, u]) => `<div><dt>${esc(k)}</dt><dd class="${String(v).length > 7 ? "sm" : ""}">${figure(v, u)}</dd></div>`).join("")}</dl></article>`
+        <dl class="dt-stats">${stats.map(([k, v, u]) => `<div><dt>${esc(k)}</dt><dd class="${String(v).length > 7 ? "sm" : ""}">${figure(v, u)}</dd></div>`).join("")}</dl>${levelHtml(t, f)}</article>`
       : `<article class="dt-card2 dt-summary">${head}<div class="dt-start"><div><h3>Start your ${year}</h3><p>${logged ? "Log today and it becomes the first mark on your year. A minute a day, and by the end of term you'll have something worth sharing." : t.kind === "habit" ? "Check this habit in on the habits board and it fills in here." : "Finish a lesson, review some cards or answer a few questions and today fills itself in."}</p></div>
           ${logged ? `<button type="button" class="dt-btn" data-log="${esc(t.id)}">${icon("pencil")}Log today</button>` : t.kind === "auto" ? `<a class="dt-btn" href="/explore.html">${icon("book")}Find a course</a>` : ""}</div></article>`;
     return `<button type="button" class="dt-back" data-zoom="">‹ All trackers</button>
@@ -179,17 +210,26 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
 
   // ---------- Week, Topics, Grade ----------
-  const receipt = () => weekReceipt(evsNow(), logsNow(), { now: now(), weekOffset: D.week || 0, courseNames: names });
+  const receipt = () => weekReceipt(evsNow(), logsNow(), { now: now(), weekOffset: D.week || 0, courseNames: names() });
+  // the week against the one before: a week still going against the same days last week; nothing to say if the
+  // week before was empty
+  const comparison = () => {
+    const p = weekPair(evsNow(), logsNow(), { now: now(), weekOffset: D.week || 0, courseNames: names() }), had = Object.values(p.prev.n).some((v) => v > 0);
+    return had ? { rows: compareWeeks(p.cur, p.prev).slice(0, 4), sofar: p.sofar } : null;
+  };
+  // the month in review: the one just finished in the first week of a month, else this one so far
+  const review = () => { const m = reviewMonth(now()); return { ...monthReview(trackers().filter((t) => t.kind !== "habit").map((t) => ({ tracker: t, values: values(t) })), evsNow(), { ...m, now: now(), names: names() }), done: m.done, key: m.key }; };
   function weekHtml() {
     const r = receipt(), f = (t) => new Date(t).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
     return `<div class="dt-bar"><div class="dt-seg sm" role="radiogroup" aria-label="Week"><button type="button" role="radio" aria-checked="${!D.week}" data-week="0">This week</button><button type="button" role="radio" aria-checked="${D.week === -1}" data-week="-1">Last week</button></div></div>
       <article class="dt-receipt" aria-label="Lock-in receipt"><h3>GRADIFY</h3><p class="dt-rsub">LOCK-IN RECEIPT</p><p class="dt-rsub">${f(r.start).toUpperCase()} – ${f(r.end - 1).toUpperCase()}</p><hr>
         <dl>${r.lines.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl><hr>
         ${r.top || r.bestDay ? `<dl>${r.top ? `<div><dt>Top subject</dt><dd>${esc(r.top)}</dd></div>` : ""}${r.bestDay ? `<div><dt>Best day</dt><dd>${longDate(r.bestDay.d).split(" ")[0]} · ${r.bestDay.xp} XP</dd></div>` : ""}</dl><hr>` : ""}
+        ${(() => { const c = comparison(); return c?.rows.length ? `<p class="dt-rsub dt-vs">${c.sofar ? "VS THIS POINT LAST WEEK" : "VS THE WEEK BEFORE"}</p><dl>${c.rows.map((x) => `<div><dt>${esc(x.label)}</dt><dd class="${x.delta > 0 ? "up" : ""}">${esc(x.text)}</dd></div>`).join("")}</dl><hr>` : ""; })()}
         <p class="dt-total"><span>TOTAL</span><span>${r.xp} XP</span></p>
         <p class="dt-rsub">${r.days >= 5 ? "*** LOCKED IN ***" : r.days >= 3 ? "** SOLID WEEK **" : "* EVERY DAY COUNTS *"}</p></article>`;
   }
-  const mastery = () => courseMastery(courses, realEvs, { now: now() });
+  const mastery = () => D.sample ? courseMastery(sample().courses, sample().events, { now: now() }) : courseMastery(courses, realEvs, { now: now() });
   const ring = (pct, hex, size = 132) => { const r = 54, c = 2 * Math.PI * r;
     return `<svg class="dt-ring" viewBox="0 0 132 132" width="${size}" height="${size}" aria-hidden="true"><circle cx="66" cy="66" r="${r}" /><circle cx="66" cy="66" r="${r}" style="stroke:${hex}" stroke-dasharray="${(c * pct).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 66 66)" /></svg>`; };
   function topicsHtml() {
@@ -250,12 +290,17 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
   function logDay(t, day, v) {
     if (D.sample) return sampleNotice();
-    const before = D.logs[t.id]?.[day];
+    const before = D.logs[t.id]?.[day], list = () => pinned().map((x) => ({ tracker: x, values: values(x) }));
+    const lv0 = levelOf2(t)?.level || 0, perfect0 = checkIn(list(), day).perfect;
     D.logs = setLog(D.logs, t.id, day, v); save(); paint();
     const after = D.logs[t.id]?.[day];
     if (after === before) return;
     const what = after == null ? `${t.name} cleared` : after === NOT_DONE ? `${t.name}: not done` : t.options.length === 1 ? `${t.name}: done` : `${t.name}: ${valueLabel(t, after)}`;
-    toast(`${what} ${dayWord(day)}`, { key: `dt-log:${t.id}:${day}`, undo: () => {
+    // the wins: a level reached, or the last thing of the day ticked off
+    const lv1 = levelOf2(t)?.level || 0, perfect1 = checkIn(list(), day).perfect, wins = [];
+    if (lv1 > lv0 && lv0) { wins.push(`${t.name} reached Level ${lv1}!`); celebrate(el.querySelector(`.dt-w [data-zoom="${CSS.escape(t.id)}"]`)?.parentElement || el.querySelector(".dt-level")); }
+    if (perfect1 && !perfect0) { wins.push("Perfect day!"); celebrate(el.querySelector(".dt-today")); }
+    toast(wins.length ? `${what} ${dayWord(day)} · ${wins.join(" ")}` : `${what} ${dayWord(day)}`, { key: `dt-log:${t.id}:${day}`, undo: () => {
       if (D.logs[t.id]?.[day] !== after) return false;
       D.logs = restoreLog(D.logs, t.id, day, before); save(); paint();
     } });
@@ -369,7 +414,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // ---------- the share studio ----------
   function layouts() {
     const lifeRows = pinned().map(full).filter((r) => r.stats.dots), ms = milestone(trackers().map(full));
-    return [["tracker", "Tracker"], ["life", "Life grid"], ...(ms ? [["milestone", "Milestone"]] : []), ["receipt", "Receipt"], ...(mastery().length ? [["topics", "Mastery"]] : []), ["grade", "Grade"]]
+    return [["tracker", "Tracker"], ["life", "Life grid"], ...(ms ? [["milestone", "Milestone"]] : []), ...(review().studied || review().rows.length ? [["month", "Month"]] : []), ["receipt", "Receipt"], ...(mastery().length ? [["topics", "Mastery"]] : []), ["grade", "Grade"]]
       .map(([k, l]) => ({ k, l, ms, lifeRows }));
   }
   const shareTracker = () => (D.zoom && byId(D.zoom)) || pinned().map(full).sort((a, b) => b.stats.dots - a.stats.dots)[0]?.tracker || TRACKERS.hours;
@@ -379,7 +424,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     if (layout === "tracker") {
       const t = shareTracker(), th = themeOf(t, surf), others = pinned().filter((x) => x.id !== t.id).map((x) => ({ ...full(x), theme: themeOf(x, surf) }));
       const f = full(t);
-      return [S.drawYear({ main: f, others, theme: th, year, format, priv, cap: caption(t, f.stats), top: t.id === "learning" ? topCourse(evsNow(), { ...yearSpan(), names }) : null }), `gradify-${t.id}-${year}.png`, `${t.name} · ${year}`];
+      return [S.drawYear({ main: f, others, theme: th, year, format, priv, cap: caption(t, f.stats), top: t.id === "learning" ? topCourse(evsNow(), { ...yearSpan(), names: names() }) : null }), `gradify-${t.id}-${year}.png`, `${t.name} · ${year}`];
     }
     if (layout === "life") {
       let rows = pinned().map(full).filter((r) => r.stats.dots); if (!rows.length) rows = pinned().map(full);
@@ -388,7 +433,11 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     }
     if (layout === "milestone") { const ms = milestone(trackers().map(full)); return ms ? [S.drawMilestone({ ms, theme: themeOf(ms.tracker, surf), year, format, priv }), "gradify-milestone.png", `${ms.n} ${ms.label}`] : null; }
     const th = themeFor(surf, "indigo");
-    if (layout === "receipt") return [S.drawReceipt({ receipt: receipt(), theme: th, format }), "gradify-lock-in-receipt.png", "My lock-in receipt"];
+    if (layout === "receipt") return [S.drawReceipt({ receipt: receipt(), theme: th, format, compare: comparison() }), "gradify-lock-in-receipt.png", "My lock-in receipt"];
+    if (layout === "month") {
+      const r = review(), rows = r.rows.filter((x) => x.tracker.id !== "learning" && x.tracker.id !== "hours").map((x) => ({ ...x, theme: themeOf(x.tracker, surf) }));
+      return [S.drawMonth({ review: r, rows, theme: th, format, priv }), `gradify-${r.key}.png`, `${r.name} in Gradify`];
+    }
     if (layout === "topics") { const list = mastery(), c = list[Math.min(course, list.length - 1)]; return c ? [S.drawMastery({ m: c, theme: th, format, priv }), "gradify-mastery.png", `${c.name}: ${Math.round(c.pct * 100)}%`] : null; }
     const r = gradeNeeded(D.grade); return r ? [S.drawGrade({ result: r, input: D.grade, theme: th, subject: D.grade.subject, format }), "gradify-grade-needed.png", "Grade needed"] : null;
   }
@@ -396,14 +445,16 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   function privateByDefault(layout) {
     if (layout === "tracker") return !!shareTracker().sensitive;
     if (layout === "life") return pinned().map(full).filter((r) => r.stats.dots).slice(0, 6).some((r) => r.tracker.sensitive);
+    if (layout === "month") return review().rows.filter((x) => x.tracker.id !== "learning" && x.tracker.id !== "hours").slice(0, 4).some((x) => x.tracker.sensitive);
     return false;
   }
-  async function openShare() {
+  async function openShare(start = null) {
     if (busy) return; busy = true;
     try {
       const S = await import("./share-card.js");
       const L = layouts(), tabDefault = { year: D.zoom ? "tracker" : "life", week: "receipt", topics: "topics", grade: "grade" }[D.tab];
-      let layout = L.some((x) => x.k === tabDefault) ? tabDefault : "tracker", format = S.FORMATS[D.share?.format] ? D.share.format : "story", priv = null, made = null;
+      const want = start || tabDefault;
+      let layout = L.some((x) => x.k === want) ? want : "tracker", format = S.FORMATS[D.share?.format] ? D.share.format : "story", priv = null, made = null;
       sheet("", (box) => {
         box.classList.add("dt-studio");
         const render = async (focusSel) => {
@@ -459,7 +510,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
 
   el.addEventListener("click", (e) => {
-    const b = e.target.closest("button"); if (!b || !el.contains(b)) return;
+    // a tap anywhere on a check-in row works its tick
+    const b = e.target.closest("button") || e.target.closest(".dt-checks li")?.querySelector("button.dt-tick"); if (!b || !el.contains(b)) return;
     const ds = b.dataset;
     if (ds.tab) { D.tab = ds.tab; save(); paint(); el.querySelector(`[data-tab="${ds.tab}"]`)?.focus(); }
     else if (ds.zoom != null) { const from = D.zoom; D.zoom = ds.zoom || null; D.tab = "year"; save(); paint(); (D.zoom ? el.querySelector(".dt-back") : el.querySelector(`[data-zoom="${CSS.escape(from || "")}"]`) || el.querySelector("[data-zoom]"))?.focus(); el.querySelector(".dt-view")?.scrollIntoView?.({ block: "nearest" }); }
@@ -480,6 +532,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else if (ds.year) { year = Number(ds.year); paint(); }
     else if (ds.week != null) { D.week = Number(ds.week); save(); paint(); el.querySelector(`[data-week="${ds.week}"]`)?.focus(); }
     else if ("share" in ds) openShare();
+    else if ("shareMonth" in ds) openShare("month");
+    else if (ds.monthSeen) { D.monthSeen = ds.monthSeen; save(); paint(); el.querySelector("[data-tab][aria-selected=true]")?.focus(); }
   });
   el.addEventListener("input", (e) => {
     const f = e.target.closest("[data-grade-form]"); if (!f) return;

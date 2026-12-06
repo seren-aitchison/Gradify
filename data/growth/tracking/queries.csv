@@ -103,44 +103,44 @@ q101,how to study for finals,US,2,long,/exam-prep/,existing
 q102,harvard referencing generator,UK,3,head,/tools/citation-helper/,existing
 q103,harvard referencing tool,UK,3,mid,/tools/citation-helper/,existing
 q104,harvard referencing,UK,3,head,/tools/citation-helper/,existing
-q105,harvard referencing example,UK,3,long,/harvard-referencing/,planned
-q106,harvard referencing a website,UK,3,long,/harvard-referencing/,planned
-q107,harvard referencing book,UK,3,mid,/harvard-referencing/,planned
-q108,harvard referencing journal article,UK,3,long,/harvard-referencing/,planned
-q109,harvard referencing in text,UK,3,long,/harvard-referencing/,planned
-q110,harvard referencing no date,UK,3,long,/harvard-referencing/,planned
-q111,harvard referencing multiple authors,UK,3,long,/harvard-referencing/,planned
-q112,harvard referencing direct quote,UK,3,long,/harvard-referencing/,planned
-q113,harvard referencing reference list,UK,3,long,/harvard-referencing/,planned
-q114,harvard referencing vs apa,UK,3,long,/harvard-referencing/,planned
-q115,how to write a dissertation,UK,3,long,/postgradify/dissertation/,planned
-q116,dissertation structure,UK,3,mid,/postgradify/dissertation/,planned
-q117,dissertation vs thesis,UK,3,long,/postgradify/dissertation/,planned
-q118,dissertation outline,UK,3,mid,/postgradify/dissertation/,planned
-q119,dissertation proposal,UK,3,mid,/postgradify/dissertation/,planned
-q120,dissertation examples,UK,3,long,/postgradify/dissertation/,planned
-q121,dissertation acknowledgements,UK,3,mid,/postgradify/dissertation/,planned
-q122,dissertation question examples,UK,3,long,/postgradify/dissertation/,planned
-q123,how to write a methodology,UK,3,long,/postgradify/dissertation/,planned
-q124,literature review example,UK,3,head,/postgradify/literature-review/,planned
-q125,literature review template,UK,3,long,/postgradify/literature-review/,planned
-q126,literature review dissertation,UK,3,mid,/postgradify/literature-review/,planned
-q127,how to write a literature review,UK,3,long,/postgradify/literature-review/,planned
-q128,literature review format,UK,3,mid,/postgradify/literature-review/,planned
+q105,harvard referencing example,UK,3,long,/harvard-referencing/,existing
+q106,harvard referencing a website,UK,3,long,/harvard-referencing/,existing
+q107,harvard referencing book,UK,3,mid,/harvard-referencing/,existing
+q108,harvard referencing journal article,UK,3,long,/harvard-referencing/,existing
+q109,harvard referencing in text,UK,3,long,/harvard-referencing/,existing
+q110,harvard referencing no date,UK,3,long,/harvard-referencing/,existing
+q111,harvard referencing multiple authors,UK,3,long,/harvard-referencing/,existing
+q112,harvard referencing direct quote,UK,3,long,/harvard-referencing/,existing
+q113,harvard referencing reference list,UK,3,long,/harvard-referencing/,existing
+q114,harvard referencing vs apa,UK,3,long,/harvard-referencing/,existing
+q115,how to write a dissertation,UK,3,long,/postgradify/dissertation/,existing
+q116,dissertation structure,UK,3,mid,/postgradify/dissertation/,existing
+q117,dissertation vs thesis,UK,3,long,/postgradify/dissertation/,existing
+q118,dissertation outline,UK,3,mid,/postgradify/dissertation/,existing
+q119,dissertation proposal,UK,3,mid,/postgradify/dissertation/,existing
+q120,dissertation examples,UK,3,long,/postgradify/dissertation/,existing
+q121,dissertation acknowledgements,UK,3,mid,/postgradify/dissertation/,existing
+q122,dissertation question examples,UK,3,long,/postgradify/dissertation/,existing
+q123,how to write a methodology,UK,3,long,/postgradify/dissertation/,existing
+q124,literature review example,UK,3,head,/postgradify/literature-review/,existing
+q125,literature review template,UK,3,long,/postgradify/literature-review/,existing
+q126,literature review dissertation,UK,3,mid,/postgradify/literature-review/,existing
+q127,how to write a literature review,UK,3,long,/postgradify/literature-review/,existing
+q128,literature review format,UK,3,mid,/postgradify/literature-review/,existing
 q129,dissertation word count breakdown,UK,3,long,/tools/dissertation-word-count/,existing
-q130,sqe exam,UK,3,head,/lawgradify/sqe/,planned
-q131,sqe1,UK,3,head,/lawgradify/sqe/,planned
-q132,sqe2,UK,3,head,/lawgradify/sqe/,planned
-q133,sqe cost,UK,3,mid,/lawgradify/sqe/,planned
-q134,sqe dates 2027,UK,3,long,/lawgradify/sqe/,planned
-q135,sqe pass rate,UK,3,long,/lawgradify/sqe/,planned
-q136,sqe topics,UK,3,mid,/lawgradify/sqe/,planned
-q137,sqe vs lpc,UK,3,long,/lawgradify/sqe/,planned
-q138,sqe questions,UK,3,mid,/lawgradify/sqe/,planned
-q139,nmc code,UK,3,head,/nursegradify/nmc-code/,planned
-q140,nmc the code,UK,3,mid,/nursegradify/nmc-code/,planned
-q141,nmc code of conduct,UK,3,long,/nursegradify/nmc-code/,planned
-q142,nmc revalidation,UK,3,mid,/nursegradify/nmc-code/,planned
+q130,sqe exam,UK,3,head,/lawgradify/sqe/,existing
+q131,sqe1,UK,3,head,/lawgradify/sqe/,existing
+q132,sqe2,UK,3,head,/lawgradify/sqe/,existing
+q133,sqe cost,UK,3,mid,/lawgradify/sqe/,existing
+q134,sqe dates 2027,UK,3,long,/lawgradify/sqe/,existing
+q135,sqe pass rate,UK,3,long,/lawgradify/sqe/,existing
+q136,sqe topics,UK,3,mid,/lawgradify/sqe/,existing
+q137,sqe vs lpc,UK,3,long,/lawgradify/sqe/,existing
+q138,sqe questions,UK,3,mid,/lawgradify/sqe/,existing
+q139,nmc code,UK,3,head,/nursegradify/nmc-code/,existing
+q140,nmc the code,UK,3,mid,/nursegradify/nmc-code/,existing
+q141,nmc code of conduct,UK,3,long,/nursegradify/nmc-code/,existing
+q142,nmc revalidation,UK,3,mid,/nursegradify/nmc-code/,existing
 q143,news2,UK,3,head,/nursegradify/,existing
 q144,news2 score,UK,3,mid,/nursegradify/,existing
 q145,abcde assessment,UK,3,mid,/nursegradify/,existing
