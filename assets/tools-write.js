@@ -20,7 +20,11 @@ export function coverage(points, text, need = 0.6) {
 }
 
 // ---------- references ----------
-const names = (s) => String(s).split(/;|\band\b|&/).map((x) => x.trim()).filter(Boolean).map((n) => { const [last, first = ""] = n.includes(",") ? n.split(",").map((x) => x.trim()) : [n.split(" ").pop(), n.split(" ").slice(0, -1).join(" ")]; return { last, first, init: first.split(/[\s.-]+/).filter(Boolean).map((p) => `${p[0].toUpperCase()}.`).join(" ") }; });
+// an organisation as author ("Nursing and Midwifery Council", "World Health Organization"): kept whole, never split at "and"
+const ORG_WORD = /\b(council|association|organi[sz]ation|society|department|institute|university|agency|service|office|authority|committee|commission|board|group|foundation|trust|college|government|ministry|centre|center|nhs|bbc|who|ltd|inc)\b/i;
+const person = (n) => { const [last, first = ""] = n.includes(",") ? n.split(",").map((x) => x.trim()) : [n.split(" ").pop(), n.split(" ").slice(0, -1).join(" ")]; return { last, first, init: first.split(/[\s.-]+/).filter(Boolean).map((p) => `${p[0].toUpperCase()}.`).join(" ") }; };
+const names = (s) => String(s).split(";").map((x) => x.trim()).filter(Boolean).flatMap((n) => (!n.includes(",") && ORG_WORD.test(n) ? [{ last: n, first: "", init: "", org: true }] : n.split(/\band\b|&/).map((x) => x.trim()).filter(Boolean).map(person)));
+const li = (x) => (x.init ? `${x.last}, ${x.init}` : x.last);
 // full names for MLA and Chicago: "Roediger, Henry L." (first author) and "Jeffrey D. Karpicke" (the rest)
 const given = (x) => x.first.replace(/\b([A-Z])\b(?!\.)/g, "$1.");
 const inv = (x) => (x.first ? `${x.last}, ${given(x)}` : x.last), fwd = (x) => `${given(x)} ${x.last}`.trim();
@@ -30,7 +34,7 @@ export function cite(style, type, f) {
   const a = names(f.authors || "Anon."), y = f.year || "n.d.", t = f.title || "Untitled", src = f.source || "", vol = f.volume || "", iss = f.issue || "", pp = f.pages || "", link = f.url || f.doi || "", acc = f.accessed || "";
   const doi = f.doi ? (f.doi.startsWith("http") ? f.doi : `https://doi.org/${f.doi}`) : f.url || "";
   if (style === "apa") {
-    const au = joinAll(a.map((x) => `${x.last}, ${x.init}`), ", ", a.length > 1 ? ", & " : "");
+    const au = joinAll(a.map(li), ", ", a.length > 1 ? ", & " : "") + (a.at(-1)?.org ? "." : "");
     const ref = type === "journal" ? `${au} (${y}). ${t}. *${src}*${vol ? `, *${vol}*` : ""}${iss ? `(${iss})` : ""}${pp ? `, ${pp}` : ""}.${doi ? ` ${doi}` : ""}` : type === "book" ? `${au} (${y}). *${t}*${f.edition ? ` (${f.edition} ed.)` : ""}. ${f.publisher || src}.` : `${au} (${y}). *${t}*. ${src ? `${src}. ` : ""}${link}`;
     return { ref, intext: `(${a.length > 2 ? `${a[0].last} et al.` : a.map((x) => x.last).join(" & ")}, ${y})` };
   }
@@ -63,8 +67,8 @@ export function cite(style, type, f) {
     return { ref, intext: fn, label: "First footnote", note: `Add the page you cite before the final full stop${type === "journal" ? `, after a colon: (${y}): 251` : type === "book" ? `, after a comma: ${y}), 251` : ""}. Later notes to the same source can be short: surname, short title, page.` };
   }
   // Harvard (the common UK "Cite Them Right" form)
-  const au = joinAll(a.map((x) => `${x.last}, ${x.init}`), ", ", " and ");
-  const ref = type === "journal" ? `${au} (${y}) '${t}', *${src}*${vol ? `, ${vol}` : ""}${iss ? `(${iss})` : ""}${pp ? `, pp. ${pp}` : ""}.${f.doi ? ` Available at: ${doi}` : ""}` : type === "book" ? `${au} (${y}) *${t}*.${f.edition ? ` ${f.edition} edn.` : ""} ${f.place ? `${f.place}: ` : ""}${f.publisher || src}.` : `${au} (${y}) *${t}*. ${src ? `${src}. ` : ""}Available at: ${link}${acc ? ` (Accessed: ${acc})` : ""}.`;
+  const au = joinAll(a.map(li), ", ", " and ");
+  const ref = type === "journal" ? `${au} (${y}) '${t}', *${src}*${vol ? `, ${vol}` : ""}${iss ? `(${iss})` : ""}${pp ? `, pp. ${pp}` : ""}.${f.doi ? ` Available at: ${doi}` : ""}` : type === "book" ? `${au} (${y}) *${t}*.${f.edition ? ` ${f.edition} edn.` : ""}${f.publisher || src ? ` ${f.place ? `${f.place}: ` : ""}${f.publisher || src}.` : ""}` : `${au} (${y}) *${t}*. ${src ? `${src}. ` : ""}Available at: ${link}${acc ? ` (Accessed: ${acc})` : ""}.`;
   return { ref, intext: `(${a.length > 3 ? `${a[0].last} et al.` : joinAll(a.map((x) => x.last), ", ", " and ")}, ${y})` };
 }
 
