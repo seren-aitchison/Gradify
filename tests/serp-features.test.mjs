@@ -47,3 +47,33 @@ test("pages written for US students are in US English; the rest stay British", (
   }
   for (const f of ["tools/citation-helper", "harvard-referencing", "lawgradify/sqe"]) assert.match(readFileSync(`${f}/index.html`, "utf8"), /<html lang="en-GB">/, f);
 });
+
+test("drug calculations: the standard formulas, unit conversion, rounding and warnings", async () => {
+  const { drugCalc, drugQuestion } = await import("../assets/tools-plan.js");
+  assert.equal(drugCalc("tablets", { want: "1", wantUnit: "g", have: "500", haveUnit: "mg" }).answer, 2);
+  assert.equal(drugCalc("tablets", { want: "0.125", wantUnit: "mg", have: "62.5", haveUnit: "microgram" }).answer, 2);
+  assert.match(drugCalc("tablets", { want: "250", wantUnit: "mg", have: "200", haveUnit: "mg" }).warn, /half tablet/);
+  assert.equal(drugCalc("tablets", { want: "5", wantUnit: "mg", have: "10", haveUnit: "mg" }).warn, "");
+  assert.equal(drugCalc("liquid", { want: "375", wantUnit: "mg", have: "250", haveUnit: "mg", volume: "5" }).answer, 7.5);
+  assert.equal(drugCalc("pump", { volume: "1000", hours: "12" }).answer, 83.3);
+  assert.equal(drugCalc("drip", { volume: "1000", hours: "8", dropFactor: "20" }).answer, 42);
+  assert.equal(drugCalc("weight", { perKg: "15", perKgUnit: "mg", kg: "20" }).answer, 300);
+  assert.ok(drugCalc("pump", { volume: "0", hours: "8" }).error);
+  for (const k of ["tablets", "liquid", "pump", "drip", "weight"]) for (let i = 0; i < 20; i++) { const q = drugQuestion(k); const r = drugCalc(k, q.f); assert.ok(r.answer > 0 && !r.error, `${k}: ${q.text}`); if (k === "tablets") assert.equal(r.warn, "", q.text); }
+});
+
+test("Harvard reference list checker: order, years, links, access dates, duplicates, a and b", async () => {
+  const { checkRefList } = await import("../assets/tools-write.js");
+  const r = checkRefList(`Kahneman, D. (2011) Thinking, fast and slow. London: Allen Lane.
+Nursing and Midwifery Council (2018) The Code. Available at: https://www.nmc.org.uk/standards/code/
+Roediger, H. L. and Karpicke, J. D. (2006) 'Test-enhanced learning', Psychological Science, 17(3), pp. 249-255. Available at: https://doi.org/10.1111/j.1467-9280.2006.01693.x
+Smith, J. 2020 Something. https://example.org
+Smith, J. (2021) A.
+Smith, J. (2021) B.
+Adams, K. (2019) X.`);
+  const by = (n) => r.issues.filter((x) => x.line === n).map((x) => x.problem).join(" ");
+  assert.match(by(2), /accessed/); assert.equal(by(3), "");
+  assert.match(by(4), /No year/); assert.match(by(4), /Available at/);
+  assert.equal(by(5), ""); assert.match(by(6), /a and b/); assert.match(by(7), /alphabetical/);
+  assert.equal(checkRefList("Adams, K. (2019) X.\nBrown, L. (2020a) Y.\nBrown, L. (2020b) Z.").issues.length, 0);
+});
