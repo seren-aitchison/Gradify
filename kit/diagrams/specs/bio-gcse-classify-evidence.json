@@ -1,0 +1,35 @@
+{
+ "id": "bio-gcse-classify-evidence",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Classification and the Linnaean system",
+ "title": "Evidence for classifying",
+ "caption": "Linnaeus classified by external features. Better microscopes later showed structures inside cells, and chemical analysis of DNA showed which organisms are really closely related.",
+ "alt": "Three panels: a magnifying glass over a moth; a microscope beside a cell with a nucleus; three rows of coloured DNA base letters, the top two nearly identical.",
+ "description": [
+  "External features.",
+  "Microscopes: inside cells.",
+  "Chemical analysis: DNA."
+ ],
+ "template": "classifyEvidence",
+ "labels": [
+  "external features",
+  "microscopes",
+  "chemical analysis"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "chemicalLast",
+   "text": "chemical analysis came last"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "New models of classification"
+  }
+ ]
+}

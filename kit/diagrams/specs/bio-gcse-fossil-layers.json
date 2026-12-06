@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-fossil-layers",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Fossils and the evidence for evolution",
+ "title": "Rock layers and time",
+ "caption": "Rock layers build up over time, so deeper layers are older. The top layers hold fish and land animals, lower ones early fish and shelled animals, and the oldest layer only faint traces of soft-bodied life.",
+ "alt": "Four horizontal rock layers. Top: a fish and a four-legged animal. Next: small fish. Next: shells. Bottom, darkest: faint dashed traces. An arrow at the side points upwards, labelled time, from oldest to most recent.",
+ "description": [
+  "Top: most recent.",
+  "Bottom: oldest; few traces."
+ ],
+ "template": "fossilLayers",
+ "labels": [
+  "younger rock",
+  "older rock",
+  "soft-bodied"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "olderDeeper",
+   "text": "the oldest layer has the simplest life"
+  }
+ ]
+}

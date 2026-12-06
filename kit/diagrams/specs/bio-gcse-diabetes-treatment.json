@@ -1,0 +1,51 @@
+{
+ "id": "bio-gcse-diabetes-treatment",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Diabetes",
+ "title": "Treating diabetes",
+ "caption": "Type 1 diabetes is normally treated with insulin injections. Type 2 is commonly treated by controlling carbohydrate in the diet and exercising regularly.",
+ "alt": "A box labelled treatment linked to two boxes: Type 1, insulin injections; Type 2, carbohydrate-controlled diet and exercise.",
+ "description": [
+  "Type 1: insulin injections replace the missing insulin.",
+  "Type 2: a carbohydrate-controlled diet and regular exercise."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "treatment",
+   "sub": "",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "Type 1",
+   "sub": "insulin injections",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "Type 2",
+   "sub": "diet and exercise",
+   "tone": "a2",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  }
+ ]
+}

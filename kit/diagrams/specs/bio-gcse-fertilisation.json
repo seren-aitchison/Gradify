@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-fertilisation",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Meiosis",
+ "title": "Fertilisation restores the chromosome number",
+ "caption": "A sperm and an egg, each with 23 chromosomes, fuse at fertilisation to make a cell with 46. It divides by mitosis into 2, 4 and then many cells, and the embryo develops as its cells differentiate.",
+ "alt": "A sperm labelled 23 and an egg labelled 23 with arrows to a fertilised egg labelled 46, then two cells, four cells, a ball of cells and a curled embryo.",
+ "description": [
+  "Sperm (23) + egg (23) → fertilised egg (46).",
+  "Mitosis: more cells, each with 46.",
+  "The embryo's cells differentiate."
+ ],
+ "template": "fertilisationG",
+ "labels": [
+  "sperm",
+  "egg",
+  "fertilisation",
+  "embryo"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "restoresFullNumber",
+   "text": "23 + 23 = 46"
+  }
+ ]
+}

@@ -5,12 +5,12 @@
  "unit": "u15",
  "lesson": "Viral diseases",
  "title": "From HIV infection to AIDS",
- "caption": "HIV first causes a flu-like illness. Without antiretroviral drugs, the virus attacks the body's immune cells. In late-stage HIV, or AIDS, the immune system is so damaged that other infections and cancers can't be fought off.",
+ "caption": "HIV first causes a flu-like illness. Without antiretroviral drugs, the virus goes on to damage the immune cells. In late-stage HIV, or AIDS, the immune system is so damaged that other infections and cancers can't be fought off.",
  "alt": "Four boxes in a line: HIV infection; a flu-like illness; HIV attacks immune cells unless antiretroviral drugs control it; AIDS, when the immune system can no longer fight other infections.",
  "description": [
   "A person is infected with HIV through sexual contact or body fluids such as blood.",
   "At first, HIV causes a flu-like illness.",
-  "Unless antiretroviral drugs control it, the virus attacks the body's immune cells.",
+  "Unless antiretroviral drugs control it, the virus damages immune cells.",
   "In AIDS, the immune system is so damaged that it can't deal with other infections or cancers."
  ],
  "layout": "line",

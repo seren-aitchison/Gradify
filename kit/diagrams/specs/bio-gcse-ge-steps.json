@@ -1,0 +1,38 @@
+{
+ "id": "bio-gcse-ge-steps",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genetic engineering",
+ "title": "Making human insulin in bacteria (Higher)",
+ "caption": "1: enzymes cut the insulin gene from a human chromosome. 2: the same enzymes cut a bacterial plasmid open. 3: the gene is joined into the plasmid, which becomes the vector. 4: the vector goes into a bacterium. 5: the bacteria multiply, each making insulin. 6: the insulin is purified to treat diabetes.",
+ "alt": "Six numbered panels. A human cell beside a strip of DNA with a red gene section and cut marks; a bacterium with a ring of DNA cut open; a ring with a red section joined in; the ring entering a bacterium; a tank of many bacteria each with a ring; a bottle of insulin and a syringe.",
+ "description": [
+  "Cut out the gene.",
+  "Cut open the plasmid.",
+  "Join the gene in: the vector.",
+  "Into a bacterium.",
+  "Bacteria multiply.",
+  "Purify the insulin."
+ ],
+ "template": "geSteps",
+ "labels": [
+  "gene",
+  "enzymes",
+  "plasmid",
+  "vector",
+  "insulin"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "vectorBeforeBacteria",
+   "text": "the gene goes into the vector before the bacteria"
+  },
+  {
+   "type": "fact",
+   "id": "insulinLast",
+   "text": "insulin is the product"
+  }
+ ]
+}

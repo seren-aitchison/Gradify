@@ -2828,6 +2828,98 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.2.3 "Metab
 SRC: OpenStax, Biology 2e, section 6.1 "Energy and Metabolism": metabolism is all the chemical reactions in a cell or organism; building molecules needs energy, breaking them down releases it | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism
 SRC: OpenStax, Biology 2e, section 7.6 "Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways": glycogen, triglycerides of glycerol and fatty acids, and proteins are broken down to feed respiration; amino acids are deaminated and the nitrogen excreted as urea | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways
 
+## Light intensity and photosynthesis
+TIER: AI-checked
+S: This is the sixth required practical in GCSE Biology: finding out how light intensity affects the rate of photosynthesis in pondweed. Pondweed gives off bubbles of oxygen as it photosynthesises, so you can measure the rate directly. This lesson covers the method and why each step is done, how to calculate rates and use the inverse square law, and how to explain and evaluate the results using limiting factors.
+LV: GCSE · Foundation and Higher
+O: Describe how to measure the way light intensity changes the rate of photosynthesis in pondweed, explaining the reason for each step
+O: Calculate rates of photosynthesis, and use the inverse square law to compare light intensities (Higher)
+O: Explain the shape of a graph of rate against light intensity using limiting factors, and evaluate the investigation
+REQ: aqa-gcse-biology:4.4.1.2.RP6 @1,2,3
+H: Measuring photosynthesis @1
+HOOK: On a sunny day, a pond plant can be covered in tiny bubbles. What is in the bubbles, and why might there be fewer on a cloudy day?
+P: **Photosynthesis** is the process in which plants use **light energy** to make glucose from carbon dioxide and water. Oxygen is given off as a by-product:
+E: carbon dioxide + water → glucose + oxygen
+P: In this practical you investigate an **aquatic organism**, one that lives in water. An underwater plant such as pondweed releases the oxygen as **bubbles** of gas. The faster it photosynthesises, the more oxygen it gives off. So measuring the volume of gas made in a fixed time gives you the **rate of photosynthesis**.
+D: bio-gcse-pondweed-method
+P: The method, with the reason for each step:
+- Use a **freshly cut** piece of pondweed, with its cut end upwards, so that bubbles come out freely from the cut.
+- Put it in a beaker of water under an upturned **funnel**, with a **measuring cylinder** full of water over the funnel. Gas rising from the pondweed collects at the top of the cylinder, pushing the water down.
+- Put a lamp a measured distance away, for example 100 cm, using a **metre rule**. Changing the distance changes the **light intensity** the pondweed receives.
+- **Leave the pondweed for a few minutes** at each new distance before measuring, so it has time to adjust to the new light intensity.
+- **Measure the volume of gas**, or count the bubbles, over a fixed time such as 3 minutes.
+- Move the lamp closer, for example to 80, 60, 40 and 20 cm, and repeat.
+P: The **independent variable** is light intensity, changed by moving the lamp. The **dependent variable** is the volume of oxygen made in the fixed time. **Control variables** include the temperature, the amount of carbon dioxide in the water, the piece of pondweed, and the time for each reading.
+D: bio-gcse-photo-variables
+P: A lamp also gives off heat, which could warm the water and speed up photosynthesis. Keeping the pondweed in a large volume of water, or putting a beaker of water between the lamp and the pondweed, stops the temperature rising much. Check it with a **thermometer**. Light from windows or other lamps would also change the light intensity, so the room is often darkened.
+!: "Counting bubbles is just as good as measuring the volume." Bubbles can be different sizes, so the same number of bubbles doesn't always mean the same amount of oxygen. Measuring the volume of gas is more accurate.
+!: "The lamp's heat doesn't matter, because it is light we're testing." If the water warms up, the rate could rise because of the temperature, not the light. Temperature must be kept the same.
+M1@1: Why is the volume of gas a better measure than the number of bubbles? | Bubbles can be different sizes, so a count can mislead | Counting the bubbles always takes much longer to do | Bubbles contain carbon dioxide, not oxygen | The volume is not affected by the light intensity | Bubbles vary in size, so the same number of bubbles doesn't always hold the same volume of oxygen. Measuring the volume avoids this.
+MS2@1: Which of these should be kept the same in the pondweed investigation? | The temperature of the water ; The piece of pondweed ; The time for each reading | The distance of the lamp from the pondweed ; The volume of gas collected ; The light intensity | Temperature, the pondweed and the timing are control variables. The lamp's distance sets the light intensity (the independent variable), and the volume of gas is the dependent variable.
+K: Pondweed gives off **oxygen** bubbles; collect the gas in a **measuring cylinder** over a **funnel**. Change the **lamp distance** to change **light intensity**; keep **temperature** the same; measure for a **fixed time**.
+H: Rates and the inverse square law @2
+P: The rate of photosynthesis is the volume of oxygen made per minute:
+E: rate = volume of oxygen ÷ time
+X: The pondweed produced 3.6 cm³ of gas in 3 minutes with the lamp at 40 cm. Calculate the rate of photosynthesis.
+> rate = volume ÷ time = 3.6 ÷ 3 = 1.2 cm^{3} per minute.
+P: Moving the lamp closer increases the light intensity, but not in a straight line. **Light intensity is inversely proportional to the square of the distance** from the lamp. This is the **inverse square law**:
+E: light intensity ∝ 1 ÷ distance^{2}
+D: bio-gcse-inverse-square
+P: So if you **double** the distance, the light intensity falls to a **quarter**, because 2² = 4. If you halve the distance, it becomes four times greater. To compare two distances, divide the larger distance by the smaller one, then square the answer.
+X: (Higher) A lamp is moved from 20 cm to 10 cm from the pondweed. How many times greater is the light intensity?
+> The distance is halved: 20 ÷ 10 = 2 times closer.
+> Light intensity increases by 2^{2} = 4 times.
+> So the light intensity at 10 cm is 4 times the light intensity at 20 cm.
+P: You can plot your results with **light intensity** on the x-axis, worked out as 1 ÷ distance², or simply with **distance**. Remember that a shorter distance means a higher light intensity.
+!: "Moving the lamp twice as close doubles the light intensity." Light intensity depends on 1 ÷ distance², so halving the distance makes it four times greater, not twice.
+NUM1@2: Pondweed produced 4.5 cm³ of gas in 5 minutes. Calculate the rate in cm³ per minute. | 0.9 | 0.01 | cm³/min | Rate = 4.5 ÷ 5 = 0.9 cm³ per minute.
+NUM2@2: (Higher) A lamp is moved from 30 cm to 10 cm from the pondweed. How many times greater is the light intensity? | 9 | 0 | times | The lamp is 30 ÷ 10 = 3 times closer, so the light intensity is 3 × 3 = 9 times greater.
+M2@2: (Higher) A lamp is moved from 10 cm to 20 cm away from the pondweed. What happens to the light intensity? | It falls to a quarter of what it was | It falls to half of what it was | It stays the same as before | It doubles to twice what it was | Doubling the distance makes the light intensity 1 ÷ 2² = 1/4 of what it was: the inverse square law.
+K: Rate = **volume of oxygen ÷ time**. Light intensity **∝ 1 ÷ distance²**: double the distance and the intensity falls to a **quarter**.
+H: Limiting factors and evaluation @3
+P: A **limiting factor** is the factor that is in shortest supply, and so stops the rate of photosynthesis going any faster. The rate of photosynthesis can be limited by **light intensity**, **temperature**, **carbon dioxide concentration** or the **amount of chlorophyll**.
+D: bio-gcse-light-rate-graph
+P: A typical graph of rate against light intensity has two parts:
+- At **low light intensity**, the rate rises as the light increases. Light is the limiting factor: more light means faster photosynthesis.
+- At **high light intensity**, the curve **levels off**. More light makes no difference, because something else, such as the carbon dioxide concentration or the temperature, is now the limiting factor.
+P: When you evaluate the investigation, think about:
+- **Temperature**: if the water warmed as the lamp came closer, the readings at short distances may be too high.
+- **Bubble size**: counting bubbles is less accurate than measuring volume.
+- **Carbon dioxide**: the pondweed slowly uses up the carbon dioxide in the water, so it can become limiting in a long experiment.
+- **Other light** reaching the pondweed from windows or other lamps.
+- **Repeats**: taking each reading several times and finding a mean makes the results more repeatable.
+!: "When the graph levels off, the pondweed has stopped photosynthesising." It is still photosynthesising at its fastest rate for those conditions. The rate stays the same because light is no longer the limiting factor.
+SA1@3: In an experiment, the rate of photosynthesis stopped increasing above a certain light intensity. Suggest two factors that could have been limiting it. | Light was no longer the limiting factor. The rate could have been limited by the carbon dioxide concentration or by the temperature. | Carbon dioxide concentration ; Temperature
+M3@3: Why does the graph of rate against light intensity level off at high light intensity? | Another factor, such as carbon dioxide, is now limiting | The pondweed has stopped photosynthesising in bright light | The lamp is too hot and has denatured all the chlorophyll | Light intensity is still the limiting factor at that point | Above a certain light intensity, light is no longer limiting: another factor, such as carbon dioxide concentration or temperature, stops the rate rising further.
+K: A **limiting factor** stops the rate rising. At low light, **light** limits the rate; where the graph **levels off**, **carbon dioxide** or **temperature** limits it.
+EXAM2#biology-u15-47-e1@1: Explain why counting bubbles is a less accurate way to measure the rate of photosynthesis than collecting the gas in a measuring cylinder. | 2 | Bubbles can be different sizes, so the same number of bubbles may contain different amounts of oxygen. Collecting the gas measures the total volume of oxygen given off. | Bubbles can be different sizes ; → So a bubble count does not show the volume of oxygen (collecting gas measures the volume) | Saying bubbles are hard to count without a reason ; Not linking bubble size to the amount of oxygen |  | Explain means give the reason. One mark for bubble size, one for linking it to the amount of oxygen.
+EXAM2#biology-u15-47-e2@2: Calculate how many times greater the light intensity is when a lamp is moved from 40 cm to 20 cm from the pondweed. | 2 | The distance is halved: 40 ÷ 20 = 2. Light intensity ∝ 1 ÷ distance², so the light intensity increases by 2² = 4 times. | The distance is halved (40 ÷ 20 = 2) ; Light intensity increases by 2² = 4 times | Saying the intensity doubles ; Squaring the distances but not comparing them |  | Two marks: one for the ratio of the distances, one for squaring it, using the inverse square law.
+EXAM2#biology-u15-47-e3@3: Explain why the rate of photosynthesis stops increasing when the light intensity is high. | 2 | Light is no longer the limiting factor. Another factor, such as the carbon dioxide concentration or the temperature, is now limiting the rate of photosynthesis. | Light is no longer the limiting factor ; → Another factor (carbon dioxide concentration or temperature) is limiting | Saying the plant stops photosynthesising ; Naming another factor without saying it is limiting |  | Explain means give the reason. One mark for light no longer limiting, one for naming another limiting factor.
+EV: established | Photosynthesis uses light energy to make glucose from carbon dioxide and water, releasing oxygen; any one of light, temperature, carbon dioxide or chlorophyll can limit its rate.
+EV: established | The light intensity from a lamp is inversely proportional to the square of the distance from it.
+T: Photosynthesis | The process in which plants use light energy to make glucose from carbon dioxide and water, giving off oxygen
+T: Light intensity | How much light reaches a surface; here changed by moving the lamp
+T: Limiting factor | The factor in shortest supply, which stops a rate increasing
+T: Inverse square law | Light intensity is proportional to 1 ÷ distance², so doubling the distance gives a quarter of the light
+T: Rate of photosynthesis | How fast photosynthesis happens; here the volume of oxygen made per minute
+T: Control variable | A variable kept the same so that a test is fair
+Q: Which gas does pondweed give off when it photosynthesises? | Oxygen.
+Q: How do you change the light intensity in this practical? | Move the lamp closer to or further from the pondweed.
+Q: Why must the temperature be kept the same? | Temperature also affects the rate of photosynthesis.
+Q: Why is measuring the volume of gas better than counting bubbles? | Bubbles can be different sizes.
+Q: How do you calculate the rate of photosynthesis? | Volume of oxygen ÷ time.
+Q: (Higher) What happens to light intensity if you double the distance? | It falls to a quarter.
+Q: What is a limiting factor? | The factor in shortest supply, which stops the rate increasing.
+Q: Why does the graph level off at high light intensity? | Another factor, such as carbon dioxide or temperature, is limiting.
+SUM: Pondweed gives off oxygen as it photosynthesises; the volume made in a fixed time measures the rate.
+SUM: Move the lamp to change the light intensity, and keep the temperature, carbon dioxide and timing the same.
+SUM: Rate = volume of oxygen ÷ time.
+SUM: (Higher) Light intensity ∝ 1 ÷ distance²: doubling the distance gives a quarter of the light.
+SUM: At low light intensity, light limits the rate; where the graph levels off, another factor such as carbon dioxide or temperature is limiting.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.4.1.1 and 4.4.1.2: photosynthesis, limiting factors, the inverse square law, and required practical activity 6 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Photosynthesis": pondweed under a funnel and measuring cylinder, a lamp at measured distances from 100 cm to 20 cm, gas measured over 3 minutes, and the temperature kept steady | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": photosynthesis releases oxygen | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
+
 ## Communicable diseases
 TIER: AI-checked
 S: Colds, food poisoning and athlete's foot are all caused by living things too small to see, which pass from one person to the next. This lesson introduces the four kinds of microorganism that cause infectious disease, how bacteria and viruses make you ill, how pathogens spread between animals and plants, and the ways we can stop them spreading.
@@ -3649,4 +3741,2903 @@ SUM: Mechanical adaptations put off animals: thorns, hairs, drooping or curling 
 SUM: Each defence matches what it protects against: microorganisms or animals.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.3.2 "Plant defence responses" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", "Defense Responses against Herbivores and Pathogens": bark and the waxy cuticle protect plants; thorns deter animals; many metabolites are toxic | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
+
+## Measuring reaction time
+TIER: AI-checked
+S: This is the seventh required practical in GCSE Biology: planning and doing your own investigation of something that changes human reaction time. You measure reaction time with a simple ruler drop test, change one factor, such as practice or a distraction, and see whether the reaction time changes. This lesson covers the nervous pathway behind a reaction, how to plan a fair test, how to process the results, and how to evaluate an investigation where the subjects are people.
+LV: GCSE · Foundation and Higher
+O: Describe the pathway from stimulus to response when catching a ruler, and plan an investigation into a factor that affects reaction time
+O: Convert ruler distances into reaction times, calculate means and interpret results
+O: Evaluate a reaction time investigation and suggest improvements
+REQ: aqa-gcse-biology:4.5.2.1.RP7 @1,2,3
+H: Planning the investigation @1
+HOOK: A goalkeeper has a fraction of a second to react to a penalty. Can reaction time be improved with practice, and how could you test it with just a ruler?
+P: Your **reaction time** is the time between a **stimulus**, a change you detect, and your **response** to it. When you catch a falling ruler, information passes along a pathway in your nervous system:
+D: bio-gcse-reaction-pathway
+- **Receptors** in your eyes detect the ruler starting to fall.
+- Electrical **impulses** travel along **sensory neurones** to your **central nervous system**, or CNS, made up of the brain and spinal cord. It acts as the **coordinator**.
+- The brain sends impulses along **motor neurones** to the **effectors**: the muscles in your hand, which contract to catch the ruler.
+P: Catching a ruler is not a **reflex**. Reflexes are automatic and very fast, and happen without you thinking. Catching the ruler involves the conscious part of your brain deciding to act, which takes longer.
+P: The **ruler drop test** measures reaction time. The catcher sits with their arm resting on a table and their hand over the edge. A partner holds a metre rule upright with its **zero mark** level with the top of the catcher's thumb, then lets go without warning. The catcher grabs it as fast as possible. The **distance** the ruler fell is read off and converted into a time using a **conversion table**: the further it fell, the longer the reaction time.
+D: bio-gcse-ruler-drop-method
+P: To plan your investigation, choose **one factor** to change, such as practice, a distraction like music, or using the other hand. Make a **prediction**, for example "reaction time will get shorter with practice". Then keep everything else the same so the test is fair:
+- Use the **same hand**, usually the one you write with, and the **same starting position** each time.
+- The dropper should vary **when** they let go and **not give a warning**, so the catcher can't predict it.
+- Let the catcher **rest** briefly between drops.
+- Do **several drops** in each condition, so you can find a mean.
+D: bio-gcse-reaction-variables
+P: Any factor you test on people must be **safe**, and everyone taking part must **agree** to it.
+!: "Catching the ruler is a reflex, because it is so fast." Reflexes are automatic and don't need you to think. Catching a ruler needs your brain to decide to act, so it is a reaction, and slower than a reflex.
+!: "A bigger number on the ruler means a faster reaction." The number shows how far the ruler fell before you caught it. A bigger distance means you took longer, so the reaction time was longer.
+M1@1: Why shouldn't the dropper warn the catcher before letting go of the ruler? | The catcher could predict the drop instead of reacting to it | The ruler would fall faster if the catcher knew about it | The catcher would use the wrong hand to catch the ruler | It would make the ruler land on a different number | A warning lets the catcher predict when to grab, so the result would not measure their real reaction to seeing the ruler fall.
+MS2@1: Which are part of the pathway when you catch a falling ruler? | Receptors in the eyes ; Sensory neurones ; Muscles in the hand | Receptors in the skin of the hand ; Glands releasing hormones ; Neurones carrying impulses only within the spinal cord | Receptors in the eyes detect the falling ruler, impulses pass along sensory neurones to the brain, and motor neurones carry impulses to the hand muscles, which are the effectors.
+K: Stimulus → **receptor** (eyes) → **coordinator** (brain) → **effector** (hand muscles) → response. Change **one factor**; drop **without warning**; same **hand** and **start position**; **several drops** for a mean.
+H: Processing the results @2
+P: Convert each distance into a reaction time with the conversion table. For example, in AQA's table a drop of 20 cm gives 0.21 s, and a drop of 48 cm gives 0.31 s.
+P: Then calculate the **mean** reaction time for each condition: add the times to find the total, then divide the total by the number of drops. Compare the means. A result that is very different from the rest may be an **anomaly**: perhaps the catcher guessed or wasn't paying attention.
+X: In AQA's trial, one student did ten drops in a row. Their reaction times were 0.31, 0.30, 0.28, 0.24 and 0.23 s for the first five drops, and 0.26, 0.26, 0.21, 0.26 and 0.20 s for the last five. Compare the mean reaction times.
+> First five: (0.31 + 0.30 + 0.28 + 0.24 + 0.23) ÷ 5 = 0.272 s.
+> Last five: (0.26 + 0.26 + 0.21 + 0.26 + 0.20) ÷ 5 = 0.238 s.
+> The mean reaction time was about 0.03 s shorter in the last five drops (0.272 − 0.238 = 0.034), which suggests it fell with practice.
+D: bio-gcse-reaction-practice-graph
+P: A graph of reaction time against drop number shows the pattern. The individual times go up and down, but a **line of best fit** shows the overall trend. Reaction times vary from drop to drop, so one result on its own tells you very little: you need several to see a trend.
+!: "The fastest single drop shows your real reaction time." Reaction times vary a lot from drop to drop. A mean of several drops is a better estimate than any single result.
+NUM1@2: A student's reaction times were 0.25, 0.23, 0.27, 0.24 and 0.26 s. Calculate the mean reaction time in seconds. | 0.25 | 0.001 | s | Total = 0.25 + 0.23 + 0.27 + 0.24 + 0.26 = 1.25 s; mean = 1.25 ÷ 5 = 0.25 s.
+M2@2: In a ruler drop test, the ruler fell 15 cm before one student caught it and 30 cm before another caught it. What does this show? | The first student had the shorter reaction time | The second student had the shorter reaction time | Both students had the same reaction time | The second student caught the ruler more carefully | The shorter the distance the ruler falls, the shorter the reaction time, so the student who caught it after 15 cm reacted faster.
+K: Convert **distance → time** with the conversion table; a longer fall means a **longer** reaction time. Use the **mean** of several drops and look for **anomalies**.
+H: Evaluating the investigation @3
+P: Investigations on people are hard to control, because many things affect reaction time at once: how tired, alert or distracted someone is, for example. When you evaluate, consider:
+- **Anticipation**: if the catcher could guess when the ruler would drop, some results would be too fast.
+- **Reading the ruler**: judging exactly where the top of the thumb is can be a little out.
+- **Variation between people**: different people have different reaction times, so results from one person may not apply to others.
+- **Sample size**: a few drops by one or two people give only a rough idea.
+P: To improve the investigation:
+- Do **more drops** in each condition and calculate a **mean**.
+- Test **more people**, so you can see whether the pattern holds for others.
+- Make the drop **unpredictable**, for example by waiting a different, random time before each one.
+- Use a **computer reaction test**, which times the response electronically and avoids reading a ruler.
+!: "If my reaction time got shorter with practice, everyone's will." Results from one or two people can't show that something is true for everyone. Testing more people makes a conclusion more reliable.
+SA1@3: Suggest two ways to make a reaction time investigation using the ruler drop test give more reliable results. | Do more drops for each person in each condition, and calculate a mean. Test more people, so the conclusion doesn't depend on one person's results. | More drops for each person, and calculate a mean ; Test more people
+M3@3: Why might a ruler drop test give a reaction time that is too short? | The catcher could guess when the ruler would drop | The ruler was held with its zero mark at the thumb | The catcher was sitting with their arm on the table | The same hand was used for every drop | If the catcher anticipates the drop, they start to move before they see the ruler fall, so the reaction time recorded is too short.
+K: People vary, so use **more drops**, **more people** and **means**. Make the drop **unpredictable**. An electronic test avoids reading the ruler.
+EXAM2#biology-u15-48-e1@1: Explain why catching a falling ruler is not a reflex action. | 2 | Catching the ruler involves the conscious part of the brain deciding to act. Reflexes are automatic: they happen without you thinking, so they are faster. | Catching the ruler involves the conscious brain (deciding to act) ; → Reflexes are automatic and happen without thinking | Saying it is a reflex because it is fast ; Not linking the difference to conscious thought |  | Explain means give the reason. One mark for the conscious brain being involved, one for linking this to reflexes being automatic.
+EXAM2#biology-u15-48-e2@2: Calculate the mean reaction time for these drops: 0.28 s, 0.24 s, 0.26 s and 0.22 s. | 2 | Add the times to find the total: 0.28 + 0.24 + 0.26 + 0.22 = 1.00 s. Divide the total by the number of drops: mean = 1.00 ÷ 4 = 0.25 s. | Add the times to find the total (1.00 s) ; Divide the total by the number of drops (0.25 s) | Dividing by the wrong number ; Giving the answer without units |  | Two marks: add the times, then divide by the number of drops.
+EXAM3#biology-u15-48-e3@1: Describe how a student could use the ruler drop test to investigate whether practice affects reaction time. | 4 | The catcher sits with their arm on a table and their hand over the edge. A partner holds a ruler with its zero mark level with the top of the catcher's thumb and drops it without warning. Read the distance the ruler fell and convert it to a reaction time with a conversion table. Repeat many drops in a row, using the same hand, and compare the mean reaction time of the first few drops with that of the last few. | Ruler held with zero at the top of the thumb, dropped without warning ; Read the distance and convert it to a reaction time (conversion table) ; Same hand and same starting position each time ; Compare the mean of the first drops with the mean of the last drops | Not saying how the distance becomes a time ; Not keeping the hand or starting position the same ; Not using a mean |  | Describe means give the steps in order. Examiners look for the drop test itself, converting distance to time, keeping it fair, and comparing means before and after practice.
+EV: established | The nervous system carries information from receptors along sensory neurones to the central nervous system, which coordinates a response by effectors such as muscles; reflex actions are automatic and rapid and do not involve conscious thought.
+EV: established | In AQA's trial of the ruler drop test, one student's reaction times fell from about 0.3 s in the first drops to about 0.2 s by the tenth, with variation between drops.
+T: Reaction time | The time between a stimulus and the response to it
+T: Stimulus | A change in the surroundings that is detected by a receptor
+T: Receptor | A cell or group of cells that detects a stimulus, such as light-sensitive cells in the eye
+T: Effector | A muscle or gland that brings about a response
+T: Reflex action | An automatic, rapid response that happens without conscious thought
+T: Coordinator | The part of the nervous system, the brain or spinal cord, that processes information and sends impulses to effectors
+Q: What is the coordinator when you catch a ruler? | The brain (part of the central nervous system).
+Q: What are the effectors when you catch a ruler? | The muscles in your hand.
+Q: Why is catching a ruler not a reflex? | It involves your conscious brain deciding to act.
+Q: A ruler falls further before it is caught. What does this mean? | The reaction time was longer.
+Q: Why must the dropper not warn the catcher? | So the catcher can't predict the drop.
+Q: Why take the mean of several drops? | Reaction times vary from drop to drop.
+Q: Why test more people? | So the conclusion doesn't rest on one person's results.
+Q: Give one factor you could investigate. | Practice, a distraction, or using the other hand.
+SUM: Catching a ruler: receptors in the eyes → sensory neurones → brain → motor neurones → hand muscles.
+SUM: It is a reaction, not a reflex: reflexes are automatic and happen without conscious thought.
+SUM: Change one factor; drop the ruler without warning; use the same hand and starting position each time.
+SUM: Convert the distance fallen to a reaction time with a conversion table, and compare mean times.
+SUM: People vary, so improve the investigation with more drops, more people and an unpredictable drop.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.1 "Structure and function": the nervous system pathway, reflex actions and required practical activity 7 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Reaction time": the ruler drop test, a conversion table from distance to reaction time, and one student's trial times over ten drops | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+
+## Seedlings, light and gravity
+TIER: AI-checked
+S: This is the eighth required practical in GCSE Biology (biology only): finding out how light or gravity affects the way young seedlings grow. Shoots bend towards light and roots grow downwards, and both responses are controlled by a plant hormone called auxin. This lesson explains how auxin causes these responses, how to set up the practical and record your results as measurements and drawings, and how to evaluate what you find.
+LV: GCSE · Foundation and Higher (biology only)
+O: Explain how auxin causes shoots to grow towards light and roots to grow downwards
+O: Describe how to investigate how light or gravity changes the growth of seedlings, recording results as lengths and labelled drawings
+O: Process and evaluate the results, including calculating mean lengths and identifying variables that are hard to control
+REQ: aqa-gcse-biology:4.5.4.1.RP8 @1,2,3
+PRE: Observing cells with a light microscope
+H: How seedlings respond @1
+HOOK: A plant on a windowsill slowly leans towards the glass. Turn it round, and a few days later it leans the other way. What is it responding to, and how does it bend without any muscles?
+P: Plants can't move about, but they can change the direction they grow in. Growing in response to a stimulus from one direction is called a **tropism**:
+- **Phototropism** is a growth response to **light**. Shoots grow **towards** light, which helps the leaves absorb more light for photosynthesis.
+- **Gravitropism**, also called **geotropism**, is a growth response to **gravity**. Roots grow **downwards**, into the soil where they find water, and shoots grow upwards.
+P: These responses are controlled by a plant hormone called **auxin**. Auxin is made in the tips of shoots and roots, and affects how much cells grow longer, or **elongate**. When auxin is spread **unequally**, one side of a shoot or root grows faster than the other, and it bends.
+D: bio-gcse-phototropism
+P: In a **shoot** lit from one side, auxin builds up on the **shaded side**. In shoots, auxin makes cells elongate, so the shaded side grows faster than the lit side, and the shoot bends **towards the light**.
+D: bio-gcse-gravitropism
+P: In a **root** lying on its side, auxin collects on the **lower side**. In roots, a high concentration of auxin **slows** cell elongation. So the upper side grows faster than the lower side, and the root bends **downwards**.
+!: "Auxin makes the side nearest the light grow faster, pulling the shoot towards it." It is the other way round: auxin builds up on the shaded side, which grows faster and pushes the shoot towards the light.
+!: "Auxin has the same effect in roots and shoots." In shoots it makes cells elongate; in roots a high concentration slows elongation. That is why roots bend down while shoots bend up.
+ALT: analogy | Picture a shoot as a pair of railway tracks bending round a curve: the outer track must be longer than the inner one. The shaded side of the shoot is the outer track, growing longer, so the shoot curves towards the light.
+M1@1: Why does a shoot lit from one side bend towards the light? | Auxin collects on the shaded side, which grows faster | Auxin collects on the lit side, which grows faster | Auxin is destroyed on the shaded side, which stops growing | Light pulls the tip of the shoot towards it | Auxin builds up on the shaded side; in shoots it makes cells elongate, so the shaded side grows faster and the shoot bends towards the light.
+MS2@1: Which statements about auxin are correct? | It is a plant hormone ; In shoots, it makes cells elongate ; In roots, a high concentration slows cell elongation | It is made only in the leaves ; It makes roots grow towards light ; It is spread evenly in a shoot lit from one side | Auxin is a plant hormone made in shoot and root tips. In shoots it makes cells elongate; in roots a high concentration slows elongation. Light from one side makes it spread unevenly.
+K: **Phototropism**: shoots grow towards **light**. **Gravitropism**: roots grow **down**. **Auxin** collects unevenly: on the **shaded** side of a shoot (which grows faster) and the **lower** side of a root (which grows slower).
+H: Setting up the practical @2
+P: You can investigate either light or gravity. For **light**, a typical method is:
+D: bio-gcse-seedling-method
+- Line three dishes with cotton wool soaked in the **same volume of water**, and put the **same number of seeds**, such as ten white mustard seeds, in each.
+- Leave them somewhere warm to **germinate**, adding the same volume of water to each dish every day.
+- When they have germinated, **measure the height** of each seedling in millimetres with a ruler.
+- Put one dish in **full light**, one where the light comes **from one side only**, and one in **darkness**.
+- Measure the seedlings **every day** for several days, and look at the direction they grow in.
+P: For **gravity**, put germinated seeds on damp cotton wool in a dish standing on its edge, with the young roots pointing in different directions. Keep the dish in the **dark**, so that light can't affect the result. Over a few days, look at which way the roots grow.
+P: The **independent variable** is the light the seedlings receive, or their direction relative to gravity. The **dependent variables** are the **length** of the shoots or roots and the **direction** they grow in. **Control variables** include the type of seed, the number in each dish, the volume of water and the temperature.
+D: bio-gcse-seedling-variables
+P: The specification asks you to record your results in two ways:
+- **Length measurements**, in millimetres, in a results table. A curved shoot can be measured by laying a piece of thread along it, then measuring the thread against a ruler.
+- Careful, **labelled biological drawings** of the seedlings, to show the direction of growth. Use the rules from the microscope practical: pencil, clear lines, no shading, drawn in proportion, with ruled label lines, a title and a scale.
+!: "The seeds in the dark won't grow at all." The seeds start growing using food stored in the seed. You can still measure and draw seedlings grown in the dark and compare them with the others.
+M2@2: In the gravity investigation, why are the seedlings kept in the dark? | So that light can't affect the direction they grow | So that the seeds germinate faster in the dark | So that the roots can't see which way is down | So that the auxin is destroyed in the shoots | Light from one side would also affect growth. Keeping them in the dark means only gravity affects the direction of growth.
+SA2@2: Describe two ways the results of the seedling investigation should be recorded. | Measure the length of each seedling in millimetres and record it in a results table. Make careful, labelled biological drawings of the seedlings to show the direction they grow in. | Measure the length of each seedling in mm ; Labelled biological drawings (showing direction of growth)
+K: Same **number of seeds**, same **water**, same **temperature**. Light: full, **one side**, **dark**. Gravity: seeds in different directions, **in the dark**. Record **lengths** in mm and **labelled drawings**.
+H: Results and evaluation @3
+P: Calculate the **mean length** of the seedlings in each dish each day. Plot mean length against day, with one line for each condition, so you can compare how they grew.
+X: On day 4, the seedlings in one dish measured 18, 22, 20, 19 and 21 mm. Calculate their mean height.
+> Add the heights to find the total: 18 + 22 + 20 + 19 + 21 = 100 mm.
+> Divide the total by the number of seedlings: 100 ÷ 5 = 20 mm.
+P: In your conclusion, describe what happened and explain it using **auxin**. For example, seedlings lit from one side bend towards the light, because auxin collected on their shaded side. Seedlings in the dark grow straight up, because there is no light from one side to make them bend.
+P: Things that make this investigation hard to control:
+- **Temperature**: a sunny windowsill may be warmer than a dark cupboard, and temperature also affects growth. A difference in growth might then be caused by temperature, not light.
+- **Variation**: seeds of the same type don't all grow at the same rate, and some may not germinate. Using many seeds and calculating a mean helps.
+- **Water**: a dish in warm light may dry out faster than one in the dark.
+- **Measuring curved shoots** with a ruler is not very precise.
+P: To improve it, use more seeds in each dish, check that each dish is at the same temperature with a thermometer, and keep the cotton wool equally damp.
+!: "If the seedlings in the light were shorter, light must slow growth." Before concluding that, check the other variables. If the lit dish was warmer or drier, that could explain the difference instead.
+NUM1@3: Six seedlings measured 12, 15, 9, 14, 13 and 15 mm. Calculate their mean length in mm. | 13 | 0.05 | mm | Total = 12 + 15 + 9 + 14 + 13 + 15 = 78 mm; mean = 78 ÷ 6 = 13 mm.
+M3@3: A student put one dish of seedlings on a sunny windowsill and one in a cupboard. Why might this not be a fair comparison? | The temperature in the two places may be different | The seedlings on the windowsill had less water | The seedlings in the cupboard had more auxin | The two dishes contained different types of seed | Light was meant to be the only difference, but a sunny windowsill may be warmer than a cupboard, and temperature also affects growth.
+K: Find the **mean length** for each dish; plot it against **day**. Explain results with **auxin**. Watch for **temperature** and **drying out**; use **many seeds**.
+EXAM3#biology-u15-49-e1@1: Explain how auxin causes a shoot lit from one side to grow towards the light. | 3 | Auxin collects on the shaded side of the shoot. In shoots, auxin makes cells elongate, so cells on the shaded side grow longer than those on the lit side. The shaded side grows faster, so the shoot bends towards the light. | Auxin collects on the shaded side ; → Cells on the shaded side elongate more ; → So the shoot bends towards the light | Saying auxin collects on the lit side ; Not linking faster growth on the shaded side to bending |  | Explain means give the reasons in order: where the auxin goes, what it does to the cells there, and how that makes the shoot bend.
+EXAM2#biology-u15-49-e2@3: Calculate the mean height of four seedlings that measured 12 mm, 15 mm, 9 mm and 14 mm. | 2 | Add the heights to find the total: 12 + 15 + 9 + 14 = 50 mm. Divide the total by the number of seedlings: mean = 50 ÷ 4 = 12.5 mm. | Add the heights to find the total (50 mm) ; Divide the total by the number of seedlings (12.5 mm) | Dividing by the wrong number ; Leaving out the units |  | Two marks: add the heights, then divide by the number of seedlings.
+EXAM2#biology-u15-49-e3@3: Suggest why seedlings grown on a sunny windowsill and seedlings grown in a dark cupboard may not be a fair comparison of the effect of light. | 2 | The temperature on the windowsill may be different from the temperature in the cupboard. Temperature also affects growth, so differences in growth may be caused by temperature, not light. | The temperature may be different in the two places ; → Temperature also affects growth (so light is not the only variable) | Just saying "it isn't fair" ; Not linking the temperature to growth |  | Suggest means apply what you know. Light should be the only difference; spot another variable that could change, and say how it affects growth.
+EV: established | Shoots grow towards light and roots grow downwards in response to gravity; auxin accumulates on the shaded side of a shoot, where it increases cell elongation, and in roots a high concentration of auxin inhibits cell elongation.
+T: Auxin | A plant hormone that controls how much cells elongate in shoots and roots
+T: Phototropism | A growth response to light; shoots grow towards light
+T: Gravitropism | A growth response to gravity, also called geotropism; roots grow downwards
+T: Tropism | A growth response of a plant to a stimulus coming from one direction
+T: Elongation | Cells growing longer, which makes a shoot or root grow
+T: Germinate | When a seed starts to grow into a seedling
+Q: What is phototropism? | A growth response to light; shoots grow towards it.
+Q: What is gravitropism? | A growth response to gravity; roots grow down.
+Q: Where does auxin collect in a shoot lit from one side? | On the shaded side.
+Q: What does auxin do to cells in a shoot? | It makes them elongate.
+Q: What does a high concentration of auxin do in a root? | It slows cell elongation.
+Q: Why keep seedlings in the dark for a gravity investigation? | So that light can't affect their growth.
+Q: How can you measure a curved shoot? | Lay a thread along it, then measure the thread with a ruler.
+Q: Name a variable that is hard to control in this practical. | Temperature (or how quickly the cotton wool dries out).
+SUM: Shoots grow towards light (phototropism); roots grow downwards (gravitropism or geotropism).
+SUM: Auxin collects on the shaded side of a shoot and makes those cells elongate, so the shoot bends towards the light.
+SUM: In a root, auxin collects on the lower side and slows elongation there, so the root bends downwards.
+SUM: Keep the seed type, number, water and temperature the same; record lengths in mm and labelled drawings.
+SUM: Calculate mean lengths; temperature differences and seed variation can make results hard to interpret.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.4.1 "Control and coordination" (biology only): auxin, phototropism and gravitropism, and required practical activity 8 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Plant responses": mustard seeds germinated on damp cotton wool in three dishes, placed in full light, partial light and darkness, and measured daily | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses": auxin accumulates on the shaded side of a shoot and causes faster elongation there; in roots, a high concentration of auxin inhibits cell elongation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
+
+## Homeostasis
+TIER: AI-checked
+S: Whether you are sitting in the snow or running in the sun, your body temperature stays close to 37 °C. Keeping conditions inside the body steady like this is called homeostasis. This lesson explains why it matters, what the body controls, and the parts every control system has: receptors, coordination centres and effectors.
+LV: GCSE · Foundation and Higher
+O: Explain what homeostasis is and why it is needed for enzymes and cells to work
+O: Describe the parts of a control system: receptors, coordination centres and effectors
+O: Explain how negative feedback keeps conditions close to their optimum
+REQ: aqa-gcse-biology:4.5.1.a @1
+REQ: aqa-gcse-biology:4.5.1.b @1
+REQ: aqa-gcse-biology:4.5.1.c @1
+REQ: aqa-gcse-biology:4.5.1.d @2
+REQ: aqa-gcse-biology:4.5.1.e @2,3
+PRE: Enzymes
+H: What homeostasis is @1
+HOOK: On a freezing day your hands go pale; after a run your face goes red and you sweat. Both are your body doing the same job. What is it trying to keep the same?
+P: **Homeostasis** is keeping the **internal conditions** of a cell, or of a whole organism, **steady**, at the **optimum** (best) level for it to work, even when conditions inside or outside the body change.
+P: It matters because **enzymes** only work well within a narrow range of conditions. As the Enzymes lesson showed, if the temperature or pH moves too far from the optimum, enzymes work slowly or are **denatured**. Homeostasis maintains the optimal conditions for enzyme action, and for every other process in your cells.
+D: bio-gcse-homeostasis-examples
+P: In the human body, homeostasis controls:
+- **Blood glucose concentration**, so cells have a steady supply of glucose for respiration.
+- **Body temperature**, kept at about **37 °C**, the optimum for the body's enzymes.
+- **Water levels**, so cells don't gain or lose too much water by osmosis.
+!: "Homeostasis keeps everything in the body exactly constant." Conditions vary a little all the time. Homeostasis keeps them within a narrow range around the optimum.
+M1@1: Why does the body need to keep its temperature close to 37 °C? | Its enzymes work best at this temperature | Its cells can't respire at any other temperature | Water would boil at a higher temperature | Blood can only carry oxygen at 37 °C | Body temperature is kept near the optimum for the body's enzymes. Too far from it, they work slowly or denature.
+MS2@1: Which of these are controlled by homeostasis in the human body? | Blood glucose concentration ; Body temperature ; Water levels | Height ; Eye colour ; Blood group | Homeostasis keeps internal conditions such as glucose concentration, temperature and water levels steady. Height, eye colour and blood group aren't controlled conditions.
+K: **Homeostasis**: keeping **internal conditions** at the **optimum** for **enzymes** and cells. In humans: **blood glucose**, **body temperature** (about **37 °C**) and **water levels**.
+H: Control systems @2
+P: Homeostasis is carried out by **automatic control systems**. Some use the **nervous system**, which works by electrical impulses; others use **hormones**, chemicals carried in the blood.
+P: Every control system has three parts:
+D: bio-gcse-control-system
+- **Receptors**: cells that detect **stimuli**, changes in the environment inside or outside the body.
+- **Coordination centres**, such as the **brain**, the **spinal cord** and the **pancreas**: they receive information from the receptors and process it.
+- **Effectors**: **muscles** or **glands**, which bring about a **response** that brings conditions back to the optimum.
+!: "Receptors and effectors are the same thing." Receptors detect a change. Effectors are the muscles and glands that respond to it.
+M2@2: Which of these is an effector? | A gland that releases a hormone | Cells in the skin that detect heat | The brain processing information | A change in temperature outside the body | Effectors are muscles or glands that bring about a response. Skin cells that detect heat are receptors, and the brain is a coordination centre.
+SA1@2: Name the three parts of a control system and give the job of each. | Receptors detect stimuli; coordination centres, such as the brain, receive and process the information; effectors, muscles or glands, bring about a response. | Receptors detect stimuli ; Coordination centres process information ; Effectors (muscles or glands) bring about a response
+K: Control systems can be **nervous** or **chemical** (hormones). **Receptors** detect **stimuli**; **coordination centres** (brain, spinal cord, pancreas) process the information; **effectors** (muscles or glands) bring about a **response**.
+H: Negative feedback @3
+P: Control systems work by **negative feedback**: when a condition moves away from its optimum, the response **reverses** the change.
+D: bio-gcse-negative-feedback
+- If a level **rises** too high, the response brings it **down**.
+- If it **falls** too low, the response brings it **up**.
+P: Because the system keeps checking and correcting, the condition stays within a narrow range around the optimum.
+!: "Negative feedback means something bad is happening." Negative means the response goes in the opposite direction to the change, cancelling it out.
+M3@3: Body temperature rises above 37 °C. What does negative feedback do? | Brings the temperature back down | Makes the temperature rise further | Keeps the temperature at the new level | Stops the receptors detecting the change | Negative feedback reverses the change, so a rise in temperature triggers responses that bring it back down.
+SA2@3: Explain what is meant by negative feedback. | When a condition moves away from its optimum, the control system makes a response that reverses the change, bringing it back to the optimum. | A change away from the optimum is detected ; The response reverses the change
+K: **Negative feedback**: a change away from the optimum triggers a response that **reverses** it.
+EXAM2#biology-u15-71-e1@1: Explain why homeostasis is important for the body's cells. | 2 | Homeostasis keeps conditions such as temperature at the optimum. This means enzymes, and all cell processes, can work properly. | Keeps conditions at the optimum ; → So enzymes (and cell processes) work properly | Saying homeostasis keeps conditions exactly the same ; Not mentioning enzymes or cell functions |  | Explain means give the reason. One mark for what homeostasis does, one for why that matters to cells.
+EXAM3#biology-u15-71-e2@2: Describe the roles of receptors, coordination centres and effectors in a control system. | 3 | Receptors detect stimuli: changes inside or outside the body. Coordination centres, for example the brain, receive and process information from the receptors. Effectors, which are muscles or glands, bring about a response that restores the optimum level. | Receptors detect stimuli (changes) ; Coordination centres receive and process information ; Effectors (muscles or glands) bring about a response | Mixing up receptors and effectors ; Saying effectors detect changes |  | Describe means give the facts. One mark for each part.
+EXAM2#biology-u15-71-e3@3: Explain how negative feedback keeps a condition close to its optimum. | 2 | A rise above the optimum triggers a response that lowers it, and a fall triggers a response that raises it. So the change is reversed and the condition returns to the optimum. | A rise triggers a response that lowers it (or a fall, one that raises it) ; → So the change is reversed and the condition returns to the optimum | Saying the response makes the change bigger ; Only describing one direction without saying it is reversed |  | Explain means give the reason. One mark for the response, one for linking it to the condition returning to the optimum.
+EV: established | Homeostasis keeps internal conditions within a narrow range by negative feedback: a receptor detects a change, a control centre processes it and an effector reverses the change; human core temperature is about 37 °C.
+T: Homeostasis | Keeping internal conditions at the optimum for cells and enzymes
+T: Stimulus | A change in the environment, inside or outside the body
+T: Receptor | A cell that detects a stimulus
+T: Coordination centre | Part of the body, such as the brain, that receives and processes information from receptors
+T: Effector | A muscle or gland that brings about a response
+T: Negative feedback | Control in which the response reverses a change
+Q: What is homeostasis? | Keeping internal conditions at the optimum.
+Q: Why is homeostasis needed? | To keep conditions right for enzymes and all cell functions.
+Q: Name three conditions controlled in the human body. | Blood glucose concentration, body temperature and water levels.
+Q: What do receptors do? | Detect stimuli (changes).
+Q: Give an example of a coordination centre. | The brain, spinal cord or pancreas.
+Q: What are effectors? | Muscles or glands that bring about a response.
+Q: What two kinds of response can control systems use? | Nervous or chemical (hormonal).
+Q: What does negative feedback do? | Reverses a change, bringing the condition back to the optimum.
+SUM: Homeostasis keeps internal conditions at the optimum for enzymes and cell functions.
+SUM: In humans it controls blood glucose, body temperature (about 37 °C) and water levels.
+SUM: Control systems can be nervous or chemical.
+SUM: Receptors detect stimuli; coordination centres process information; effectors (muscles or glands) respond.
+SUM: Negative feedback reverses any change from the optimum.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.1 "Homeostasis" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 33.3 "Homeostasis": homeostasis is maintained by negative feedback, in which a receptor senses a change and signals a control centre | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/33-3-homeostasis
+SRC: OpenStax, Anatomy and Physiology 2e, section 24.6 "Energy and Heat Balance": core body temperature stays at around 36.5–37.5 °C | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance
+
+## The nervous system and reflexes
+TIER: AI-checked
+S: Touch something hot and your hand jerks away before you even feel the pain. This lesson follows a nerve impulse from a receptor to the brain or spinal cord and out to a muscle, explains how the neurones in a reflex arc are suited to their jobs, and shows why reflexes are so fast and so important.
+LV: GCSE · Foundation and Higher
+O: Describe how information passes from receptors through the central nervous system to effectors
+O: Explain how the sensory, relay and motor neurones and synapses in a reflex arc relate to their functions
+O: Explain why reflex actions are important, and interpret data about reaction times
+REQ: aqa-gcse-biology:4.5.2.1.a @1,2
+REQ: aqa-gcse-biology:4.5.2.1.b @1
+REQ: aqa-gcse-biology:4.5.2.1.c @1,2
+REQ: aqa-gcse-biology:4.5.2.1.d @3
+REQ: aqa-gcse-biology:4.5.2.1.e @3
+REQ: aqa-gcse-biology:4.5.2.1.f @3
+PRE: Homeostasis
+H: From stimulus to response @1
+HOOK: A ball flies towards your face and you duck before you've even decided to. How did the message get from your eyes to your muscles so quickly?
+P: The **nervous system** lets you **react** to your surroundings and **coordinate** what you do. It is one of the control systems from the Homeostasis lesson.
+D: bio-gcse-nerve-pathway
+- **Receptors** detect a **stimulus**, a change in the surroundings, such as light or heat.
+- Information travels from the receptors as **electrical impulses** along nerve cells, called **neurones**.
+- The impulses reach the **CNS**, short for **central nervous system**, which is made up of the **brain** and **spinal cord**. The CNS acts as the **coordinator**.
+- The CNS sends impulses to **effectors**: **muscles**, which **contract**, or **glands**, which **secrete** hormones.
+P: So every nervous response follows the same path: stimulus → receptor → coordinator → effector → response.
+!: "Nerves carry blood or chemicals around the body." Neurones carry electrical impulses. Chemicals carried in the blood are hormones, a separate system.
+M1@1: Which organs make up the CNS? | The brain and spinal cord | The brain and the receptors | All of the body's neurones | The spinal cord and the muscles | The CNS is the brain and the spinal cord. It coordinates the response to information from receptors.
+K: **Receptor** → impulses along **neurones** → **CNS** (**brain** and **spinal cord**), the **coordinator** → **effector** (**muscle** contracts or **gland** secretes) → **response**.
+H: The reflex arc @2
+P: A **reflex arc** is the pathway of a reflex, such as pulling your hand away from a hot object. Each structure suits its job:
+D: bio-gcse-reflex-arc
+- A **receptor** in the skin detects the **stimulus**, heat, and starts an impulse.
+- A **sensory neurone** carries the impulse from the receptor to the **spinal cord**. It is long, so one cell can reach all the way.
+- In the spinal cord, a **relay neurone** passes the impulse from the sensory neurone straight to a motor neurone, without waiting for the brain.
+- A **motor neurone** carries the impulse to the **effector**, a muscle, which contracts and pulls the hand away.
+- Between one neurone and the next is a tiny gap, a **synapse**. When an impulse arrives, a **chemical** is released, **diffuses** across the gap, and starts an impulse in the next neurone.
+P: Synapses make sure impulses only travel one way through the arc, from receptor to effector.
+!: "Neurones touch each other, so the impulse jumps straight across." There is a gap at each synapse. The signal crosses it as a chemical that diffuses across, which then starts a new impulse.
+ALT: analogy | A synapse is like a river with no bridge. The impulse can't cross directly, so a chemical messenger ferries the signal over, and a new impulse sets off on the other side.
+M2@2: What is the job of the relay neurone in a reflex arc? | Links the sensory neurone to the motor neurone | Detects the stimulus and starts an impulse | Carries the impulse straight to the muscle | Contracts to pull the hand away from heat | The relay neurone, in the spinal cord, links the sensory neurone to the motor neurone.
+SA1@2: Describe how a signal crosses a synapse. | When the impulse arrives, a chemical is released. It diffuses across the gap and starts an impulse in the next neurone. | A chemical is released ; It diffuses across the gap ; Starts an impulse in the next neurone
+K: **Receptor** → **sensory neurone** → **relay neurone** (in the **spinal cord**) → **motor neurone** → **effector**. At each **synapse** a **chemical** **diffuses** across the gap.
+H: Why reflexes matter @3
+P: **Reflex actions** are **automatic** and **rapid**: they happen without you deciding to, because the impulse doesn't have to pass through the **conscious** part of the brain.
+D: bio-gcse-reflex-vs-conscious
+P: That speed **protects** you. Pulling away from something hot, blinking when something flies at your eye, or your pupils narrowing in bright light all happen before you could think about them, so they reduce damage.
+P: Scientists measure **reaction times**, often in seconds, to study the nervous system. You need to be able to extract information from tables, charts and graphs about how the nervous system is functioning, and to translate reaction times between numerical form, in a table, and graphical form, on a graph. The Measuring reaction time lesson shows one way to collect them.
+!: "In a reflex, the brain decides what to do very quickly." The conscious part of the brain isn't involved: that's why reflexes are so fast.
+M3@3: Why is a reflex action faster than a conscious action? | It bypasses the conscious part of the brain | Its impulses travel along fewer receptors | It uses hormones instead of impulses | It only happens when you are asleep | A reflex is automatic: the impulse doesn't pass through the conscious part of the brain, so no time is spent deciding.
+NUM1@3: In three tests, a person's reaction times were 0.21 s, 0.24 s and 0.27 s. Calculate the mean reaction time in seconds. | 0.24 | 0.001 | s | Total = 0.21 + 0.24 + 0.27 = 0.72 s; mean = 0.72 ÷ 3 = 0.24 s.
+SA2@3: Explain why reflex actions are important. | Reflexes are automatic and rapid, so they protect the body from harm, such as pulling a hand away from a hot object before it is burnt. | Automatic and rapid ; Protect the body from harm (e.g. pulling away from heat)
+K: **Reflexes** are **automatic** and **rapid**, without the **conscious** part of the brain, so they **protect** the body.
+EXAM4#biology-u15-72-e1@2: Describe the pathway of a reflex arc when a person touches a hot object. | 4 | A receptor in the skin detects the heat. A sensory neurone carries the impulse to the spinal cord. A relay neurone passes it to a motor neurone. The motor neurone carries the impulse to a muscle, the effector, which contracts and pulls the hand away. | Receptor detects the heat ; Sensory neurone carries the impulse to the spinal cord ; Relay neurone passes it to a motor neurone ; Motor neurone carries it to the muscle (effector), which contracts | Saying the brain decides to move the hand ; Putting the neurones in the wrong order |  | Describe means give the steps in order. One mark for each step.
+EXAM2#biology-u15-72-e2@2: Explain how the signal passes from one neurone to the next. | 2 | At the synapse, a chemical is released when the impulse arrives. The chemical diffuses across the gap and starts an impulse in the next neurone. | A chemical is released at the synapse ; → It diffuses across the gap and starts an impulse in the next neurone | Saying the electrical impulse jumps the gap ; Not mentioning a chemical |  | Explain means give the reason. One mark for the chemical, one for how it starts the next impulse.
+EXAM2#biology-u15-72-e3@3: Explain why reflex actions are faster than conscious actions. | 2 | Reflexes are automatic: the impulse doesn't go through the conscious part of the brain. So no time is spent deciding what to do. | Reflexes don't involve the conscious part of the brain ; → So no time is spent deciding | Saying reflexes use faster neurones ; Saying the brain decides very quickly |  | Explain means give the reason. One mark for the pathway, one for linking it to speed.
+EV: established | Sensory neurones bring information into the CNS, motor neurones take impulses out of it to effectors, and interneurons (relay neurones) connect them; at a synapse a neurotransmitter diffuses across the gap.
+EV: established | Reflexes such as withdrawing a hand from a hot object are quick and unconscious because they involve local connections in the spinal cord.
+T: Neurone | A nerve cell that carries electrical impulses
+T: Central nervous system | The part of the nervous system made up of the brain and spinal cord
+T: Sensory neurone | Carries impulses from a receptor to the CNS
+T: Relay neurone | Carries impulses from a sensory neurone to a motor neurone, in the CNS
+T: Motor neurone | Carries impulses from the CNS to an effector
+T: Synapse | A gap between two neurones, crossed by a chemical
+T: Reflex action | An automatic, rapid response that doesn't involve the conscious part of the brain
+Q: What is the CNS? | The brain and spinal cord.
+Q: How does information travel along neurones? | As electrical impulses.
+Q: Give the two types of effector. | Muscles and glands.
+Q: Which neurone carries impulses to the spinal cord? | The sensory neurone.
+Q: Which neurone carries impulses to the effector? | The motor neurone.
+Q: What is a synapse? | A gap between two neurones, crossed by a chemical.
+Q: Why are reflexes fast? | They don't involve the conscious part of the brain.
+Q: Why are reflexes important? | They protect the body from harm.
+SUM: Receptors detect stimuli; impulses travel along neurones to the CNS, the brain and spinal cord.
+SUM: The CNS coordinates effectors: muscles contract or glands secrete.
+SUM: A reflex arc: receptor, sensory neurone, relay neurone, motor neurone, effector.
+SUM: At a synapse, a chemical diffuses across the gap to start an impulse in the next neurone.
+SUM: Reflexes are automatic and rapid, without the conscious part of the brain, so they protect the body.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.1 "Structure and function" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate": the neurotransmitter diffuses across the synaptic cleft and binds to receptor proteins | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
+SRC: OpenStax, Biology 2e, sections 35.3 and 35.4: sensory neurons carry information to the CNS, motor neurons to the muscles, and interneurons connect them; spinal reflexes such as removing a hand from a hot object are quick and unconscious | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system
+
+## The brain
+TIER: AI-checked
+S: Your brain lets you think, speak, keep your balance and breathe without trying. This lesson covers three of its regions, the cerebral cortex, the cerebellum and the medulla, and what each does. Higher tier students also look at how scientists have worked out which parts of the brain do what, and why brain disorders are so hard to study and treat.
+LV: GCSE · Foundation and Higher (biology only)
+O: Describe the brain as billions of connected neurones, with regions that do different jobs
+O: Identify the cerebral cortex, cerebellum and medulla, and describe their functions
+O: Explain how scientists map brain function, and why investigating and treating the brain is difficult (Higher)
+REQ: aqa-gcse-biology:4.5.2.2.a @1
+REQ: aqa-gcse-biology:4.5.2.2.b @2
+REQ: aqa-gcse-biology:4.5.2.2.c @3
+REQ: aqa-gcse-biology:4.5.2.2.d @3
+PRE: The nervous system and reflexes
+H: A network of neurones @1
+HOOK: Catching a ball means judging its speed, moving your hand to the right place and keeping your balance, all in under a second. Which parts of your brain make that possible?
+P: The **brain** is part of the central nervous system. It is made of **billions** of **neurones**, each connected to many others, forming a huge network.
+D: bio-gcse-brain-network
+P: The brain controls **complex behaviour**: everything from solving a problem to holding a conversation. Different **regions** of the brain carry out different **functions**.
+!: "Each neurone in the brain does one whole job, like memory." Brain functions depend on huge numbers of neurones working together, in particular regions.
+M1@1: What is the brain mainly made of? | Billions of connected neurones | A few large muscle cells | Glands that release hormones | Receptors that detect light | The brain is made of billions of neurones, each connected to many others.
+K: The brain is made of **billions** of connected **neurones**. Different **regions** carry out different **functions**, and together they control **complex behaviour**.
+H: Three regions of the brain @2
+P: You need to be able to find three regions on a diagram and say what each does:
+D: bio-gcse-brain
+- **Cerebral cortex**: the large, folded outer layer of the brain. It is involved in **thinking**, **speech** and **decision-making**.
+- **Cerebellum**: at the **back** of the brain, underneath the cortex. It coordinates **movement** and controls **balance**.
+- **Medulla**: at the **base** of the brain, where it joins the **spinal cord**. It controls **automatic** activities you don't think about, such as **breathing** and **heart rate**.
+!: "The cerebellum is the main thinking part of the brain." Thinking and decision-making involve the cerebral cortex. The cerebellum coordinates movement and balance.
+M2@2: Which region of the brain controls breathing and heart rate? | Medulla | Cerebellum | Cerebral cortex | Spinal cord | The medulla, at the base of the brain, controls automatic activities such as breathing and heart rate.
+MS3@2: Which of these are functions of the cerebellum? | Coordinating movement ; Balance | Breathing ; Heart rate ; Speech | The cerebellum coordinates movement and balance. The medulla controls breathing and heart rate; speech involves the cerebral cortex.
+K: **Cerebral cortex**: thinking, speech, decision-making. **Cerebellum**: **movement** and **balance**. **Medulla**: **breathing** and **heart rate**.
+H: Mapping and treating the brain (Higher) @3
+P: Neuroscientists have linked regions of the brain to particular functions in three main ways:
+D: bio-gcse-brain-mapping
+- Studying **patients with brain damage**: if damage to one region stops a person doing something, such as speaking, that region is likely to be involved.
+- **Electrically stimulating** parts of the brain, and recording what the person feels or does.
+- **MRI scans**, which show the brain's structure; a type called fMRI shows which areas are most active during a task.
+P: Even so, the brain is extremely **complex** and **delicate**. It is hard to reach, damage to it is often permanent, and one region can be involved in many functions. So investigating brain disorders, and treating them, for example with surgery or drugs, is very difficult.
+!: "Doctors can operate on any part of the brain to fix a problem." Brain tissue is delicate and hard to reach, so surgery risks damaging other functions.
+M3@3: How can MRI scanning help scientists map the brain? | It shows which areas are active during a task | It removes damaged parts of the brain | It stimulates neurones to make them fire | It counts the neurones in each region | MRI scans show the brain's structure, and fMRI shows which areas are most active while a person does a task.
+SA1@3: Suggest why it is difficult to treat brain damage. | The brain is complex and delicate. It is hard to reach without damaging other tissue, so treatment may cause more harm. | The brain is complex and delicate ; Hard to reach without damaging other tissue
+K: Brain mapping: studying **brain damage**, **electrical stimulation** and **MRI**. The brain is **complex** and **delicate**, so disorders are hard to investigate and treat.
+EXAM3#biology-u15-73-e1@2: Name the cerebral cortex, cerebellum and medulla, and describe the function of each. | 3 | The cerebral cortex is involved in thinking, speech and decision-making. The cerebellum coordinates movement and balance. The medulla controls breathing and heart rate. | Cerebral cortex: thinking, speech, decision-making ; Cerebellum: coordinates movement and balance ; Medulla: controls breathing and heart rate | Swapping the cerebellum and medulla ; Saying the cerebellum is for thinking |  | Name and describe means say what each part does. One mark for each region.
+EXAM2#biology-u15-73-e2@3: Describe two ways scientists have found out which parts of the brain do which jobs. | 2 | They have studied patients with damage to one area, to see which functions are lost. They have used MRI scans to see which areas are active during a task. Electrically stimulating parts of the brain is another way. | Studying patients with brain damage ; MRI scans (or electrically stimulating the brain) | Describing surgery as a way of mapping ; Giving the same method twice |  | Describe means give the facts. One mark for each method.
+EXAM2#biology-u15-73-e3@3: Explain why investigating and treating brain disorders is difficult. | 2 | The brain is complex and delicate, and hard to reach. So treatment, such as surgery, risks damaging other parts of the brain. | The brain is complex and delicate (hard to reach) ; → So treatment risks damaging other parts of the brain | Saying the brain can't be scanned ; Not giving a reason |  | Explain means give the reason. One mark for the brain's features, one for the consequence for treatment.
+EV: established | The cerebellum controls balance and coordinates movement; the brainstem, including the medulla, controls breathing and heart rate; the frontal cortex is involved in attention, speech and decision-making.
+EV: established | Brain function has been mapped by studying patients with injuries to specific areas, stimulating brain areas, and functional MRI.
+T: Cerebral cortex | The folded outer layer of the brain, involved in thinking, speech and decision-making
+T: Cerebellum | The region at the back of the brain that coordinates movement and balance
+T: Medulla | The region at the base of the brain that controls breathing and heart rate
+T: MRI scan | A scan that shows the brain's structure; fMRI shows which areas are active
+Q: What is the brain made of? | Billions of connected neurones.
+Q: What does the cerebral cortex do? | Thinking, speech and decision-making.
+Q: Where is the cerebellum? | At the back of the brain, under the cortex.
+Q: What does the cerebellum do? | Coordinates movement and balance.
+Q: Where is the medulla? | At the base of the brain, joining the spinal cord.
+Q: What does the medulla control? | Breathing and heart rate.
+Q: Give three ways the brain has been mapped. | Studying brain damage, electrical stimulation and MRI scans.
+Q: Why are brain disorders hard to treat? | The brain is complex, delicate and hard to reach.
+SUM: The brain is billions of connected neurones, with regions that do different jobs.
+SUM: The cerebral cortex is involved in thinking, speech and decision-making.
+SUM: The cerebellum coordinates movement and balance; the medulla controls breathing and heart rate.
+SUM: Brain regions are mapped by studying brain damage, electrical stimulation and MRI scans.
+SUM: The brain is complex and delicate, so its disorders are hard to investigate and treat.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.2 "The brain" (biology only; mapping and treatment Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 35.3 "The Central Nervous System": the cerebellum controls balance and coordinates movement; the brainstem controls breathing and heart rate; brain areas are studied through injuries, stimulation and fMRI | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system
+
+## The eye
+TIER: AI-checked
+S: Your eyes can read a phone held close to your face and, a moment later, a road sign far away, in sunlight or at dusk. This lesson goes through the parts of the eye and what each one does, then explains how the eye focuses on near and distant objects and how it adjusts to dim light.
+LV: GCSE · Foundation and Higher (biology only)
+O: Identify the structures of the eye and explain how each is related to its function
+O: Explain how the eye focuses on near and distant objects (accommodation)
+O: Explain how the eye adapts to dim and bright light
+REQ: aqa-gcse-biology:4.5.2.3.a @2,3
+REQ: aqa-gcse-biology:4.5.2.3.b @1
+REQ: aqa-gcse-biology:4.5.2.3.c @1
+REQ: aqa-gcse-biology:4.5.2.3.d @2
+REQ: aqa-gcse-biology:4.5.2.3.e @2
+REQ: aqa-gcse-biology:4.5.2.3.f @2
+PRE: The nervous system and reflexes
+H: Parts of the eye @1
+HOOK: When you look from your book to the window, everything is sharp almost at once. What changes inside your eye to make that happen?
+P: The **eye** is a **sense organ**. Its **receptors** respond to how bright the light is (its **intensity**) and to its **colour**. Each part of the eye has a job:
+D: bio-gcse-eye
+- **Cornea**: the transparent front of the eye. It **refracts** (bends) light as it enters.
+- **Iris**: a coloured ring of muscle. It controls the size of the **pupil**, the hole that lets light in, and so how much light enters.
+- **Lens**: focuses the light on the retina. Its shape can change.
+- **Ciliary muscles** and **suspensory ligaments**: the ciliary muscles form a ring around the lens, and the suspensory ligaments connect them to it. Together they change the lens's shape.
+- **Retina**: the light-sensitive layer at the back. Its receptor cells include **rods**, which detect dim light, and **cones**, which detect colour.
+- **Optic nerve**: carries impulses from the retina to the **brain**.
+- **Sclera**: the white outer layer that protects the eye.
+!: "We see with our eyes." The eye detects light and sends impulses along the optic nerve. The brain turns those impulses into what we see.
+M1@1: Which part of the eye contains the receptors that detect light? | Retina | Cornea | Iris | Sclera | The retina, at the back of the eye, contains the receptor cells: rods for dim light and cones for colour.
+MS2@1: Which parts of the eye refract (bend) light? | Cornea ; Lens | Retina ; Optic nerve ; Sclera | The cornea and the lens both refract light, focusing it on the retina. The others don't bend light.
+K: **Cornea** refracts light; **iris** controls the **pupil**; **lens** focuses light on the **retina** (receptors); **ciliary muscles** and **suspensory ligaments** change the lens's shape; **optic nerve** to the brain; **sclera** protects.
+H: Focusing: accommodation @2
+P: To see something clearly, light from it must be focused on the retina. Light from a near object spreads out more than light from a distant one, so the lens has to change shape. This is called **accommodation**.
+D: bio-gcse-accommodation
+P: **Looking at something near**: the **ciliary muscles contract**, so the **suspensory ligaments** go **slack**. The lens becomes **thicker** and more rounded, so it **refracts** light **more strongly**.
+P: **Looking at something far away**: the **ciliary muscles relax**, which pulls the **suspensory ligaments** **tight**. The lens is pulled **thinner**, so it refracts light **only slightly**.
+!: "When the ciliary muscles contract, they pull the lens thin." The ciliary muscles are a ring: when they contract, the ring gets smaller, the ligaments slacken, and the lens becomes thicker.
+ALT: analogy | Think of the lens as an elastic ball held in a ring by strings. Shrink the ring and the strings go slack, so the ball rounds up. Widen the ring and the strings pull it flat.
+M2@2: What happens to the lens when you look at a near object? | It gets thicker and bends light more | It becomes thinner and refracts light less | It moves closer to the retina | It stays the same while the pupil narrows | When you look at something near, the ciliary muscles contract, the ligaments slacken and the lens becomes thicker, refracting light strongly.
+SA1@2: Describe what happens in the eye when a person looks from a near object to a distant one. | The ciliary muscles relax, which pulls the suspensory ligaments tight. The lens is pulled thin, so it refracts light only slightly. | Ciliary muscles relax ; Suspensory ligaments pulled tight ; Lens pulled thin (refracts light only slightly)
+K: **Accommodation**: changing the lens's shape. **Near**: ciliary muscles **contract**, ligaments **slacken**, lens **thicker**. **Distant**: ciliary muscles **relax**, ligaments **tight**, lens **thinner**.
+H: Dim and bright light @3
+P: The eye also adjusts to how much light there is, using the **iris**.
+D: bio-gcse-pupil-light
+- In **dim light**, the **pupil** gets **larger**, so more light enters and reaches the retina.
+- In **bright light**, the pupil gets **smaller**, so less light enters, protecting the retina.
+P: This is a **reflex**: it happens automatically, without you deciding.
+!: "The pupil is a coloured part of the eye." The pupil is a hole, which is why it looks black. The iris around it is the coloured part.
+M3@3: What happens to the pupil when you walk into a dark room? | It gets larger, so more light enters | It gets smaller, so less light enters | It stays the same, but the lens gets thicker | It closes until your eyes adjust | In dim light the pupil gets larger, letting more light in to reach the retina.
+SA2@3: Explain why the pupil gets smaller in bright light. | The iris makes the pupil smaller, so less light enters the eye. This protects the retina from damage. | Pupil smaller so less light enters ; Protects the retina
+K: **Dim light**: pupil **larger**, more light in. **Bright light**: pupil **smaller**, less light in, protecting the **retina**. This is a **reflex**.
+EXAM3#biology-u15-74-e1@1: Describe the functions of the cornea, the retina and the optic nerve. | 3 | The cornea refracts light as it enters the eye. The retina contains receptors that detect light. The optic nerve carries impulses from the retina to the brain. | Cornea refracts light ; Retina contains receptors that detect light ; Optic nerve carries impulses to the brain | Saying the retina focuses light ; Saying the cornea controls the light entering |  | Describe means give the facts. One mark for each structure.
+EXAM3#biology-u15-74-e2@2: Explain how the eye focuses on a near object. | 3 | First, the ciliary muscles contract, so the suspensory ligaments become slack. The lens becomes thicker. So it refracts light more strongly, focusing it on the retina. | Ciliary muscles contract ; Suspensory ligaments become slack ; → Lens becomes thicker and refracts light more strongly | Saying the ciliary muscles relax ; Saying the ligaments pull the lens thicker |  | Explain means give the steps and why. One mark each for the muscles, the ligaments, and the lens.
+EXAM2#biology-u15-74-e3@3: Explain why the pupil gets larger in dim light. | 2 | The iris makes the pupil larger in dim light. So more light can enter the eye and reach the retina. | The pupil gets larger in dim light ; → So more light enters and reaches the retina | Saying the lens gets larger ; Saying the pupil gets smaller |  | Explain means give the reason. One mark for the change, one for why it helps.
+EV: established | The cornea and lens refract light to focus an image on the retina; the iris regulates the light entering, enlarging the pupil in low light; rods detect dim light and cones colour; the optic nerve carries signals to the brain.
+EV: established | Muscles stretch the lens flat or allow it to thicken, letting the eye focus on near and far objects.
+T: Cornea | The transparent front of the eye, which refracts light
+T: Iris | The coloured ring of muscle that controls the size of the pupil
+T: Retina | The light-sensitive layer at the back of the eye
+T: Ciliary muscles | A ring of muscle that changes the shape of the lens
+T: Suspensory ligaments | Connect the ciliary muscles to the lens
+T: Accommodation | Altering the lens's shape so the eye can focus on objects near or far
+Q: What does the cornea do? | Refracts light entering the eye.
+Q: What does the iris do? | Controls the size of the pupil.
+Q: Where are the eye's light receptors? | In the retina.
+Q: What does the optic nerve do? | Carries impulses to the brain.
+Q: What is accommodation? | Altering the lens's shape so the eye can focus on objects near or far.
+Q: What do the ciliary muscles do for a near object? | Contract.
+Q: What shape is the lens for a distant object? | Thin.
+Q: What happens to the pupil in dim light? | It gets larger.
+SUM: The eye is a sense organ with receptors sensitive to light intensity and colour.
+SUM: The cornea refracts light; the iris controls the pupil; the lens focuses light on the retina; the optic nerve carries impulses to the brain.
+SUM: Near object: ciliary muscles contract, ligaments slacken, lens thicker.
+SUM: Distant object: ciliary muscles relax, ligaments tight, lens thinner.
+SUM: In dim light the pupil gets larger; in bright light it gets smaller.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.3 "The eye" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 36.5 "Vision": the cornea and lens refract light; the iris enlarges the pupil in low light; rods detect dim light and cones colour; muscles let the lens thicken or flatten | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/36-5-vision
+
+## Defects of the eye
+TIER: AI-checked
+S: Many people need glasses to see the board, or to read a book. This lesson explains the two most common eye defects, short sight and long sight, using ray diagrams to show where light is focused, and how glasses, contact lenses, laser surgery and replacement lenses correct them.
+LV: GCSE · Foundation and Higher (biology only)
+O: Describe myopia and hyperopia, and where light is focused in each
+O: Interpret ray diagrams to show how spectacle lenses correct myopia and hyperopia
+O: Describe newer treatments: contact lenses, laser surgery and replacement lenses
+REQ: aqa-gcse-biology:4.5.2.3.g @1,2,3
+REQ: aqa-gcse-biology:4.5.2.3.h @2
+PRE: The eye
+H: Short and long sight @1
+HOOK: Someone can read their phone perfectly but can't make out a bus number until it's close. Another person is the other way round. What is different about their eyes?
+P: As the eye lesson showed, the cornea and lens must focus light exactly on the **retina** for a sharp image. In the two most common eye defects, light is **not focused on the retina**:
+D: bio-gcse-sight-defects
+- **Myopia** (**short sightedness**): light from distant objects is focused **in front of** the retina, often because the eyeball is too long. Near objects look sharp, but distant ones are blurred.
+- **Hyperopia** (**long sightedness**): light from near objects would be focused **behind** the retina, often because the eyeball is too short. Distant objects look sharp, but near ones are blurred.
+!: "Short-sighted people can't see things that are close." It's the other way round: short-sighted people see near things clearly, but distant things are blurred.
+M1@1: In myopia, where is light from a distant object focused? | In front of the retina | Behind the retina | Exactly on the retina | On the cornea | In myopia (short sight), light from distant objects is focused in front of the retina, so they look blurred.
+K: **Myopia** (short sight): focus **in front of** the retina; distant objects blurred. **Hyperopia** (long sight): focus **behind** the retina; near objects blurred.
+H: Correcting with spectacles @2
+P: The usual treatment is **spectacles** (glasses). Their lenses **refract** light before it enters the eye, so that the eye then focuses it on the retina. Ray diagrams show how:
+D: bio-gcse-eye-defects
+- **Myopia** is corrected with a **concave lens**, which is thinner in the middle. It is a **diverging** lens: it spreads the rays slightly apart, so the eye focuses them further back, on the retina.
+- **Hyperopia** is corrected with a **convex lens**, which is thicker in the middle. It is a **converging** lens: it bends the rays inwards, so the eye focuses them sooner, on the retina.
+P: In a ray diagram, check where the rays meet. If they cross before the retina, it shows myopia; if they would meet beyond it, hyperopia. After correction, they meet on the retina.
+!: "Glasses make your eyes stronger." Spectacle lenses only change the path of the light. Take them off and the eye focuses as it did before.
+M2@2: Which type of lens corrects hyperopia? | A convex (converging) lens | A concave (diverging) lens | A flat sheet of glass | A lens with a coloured tint | Hyperopia is corrected with a convex lens, which converges the rays so the eye focuses them on the retina.
+SA1@2: Explain how a concave lens corrects myopia. | A concave lens is a diverging lens: it spreads the light rays out slightly. So the eye focuses them further back, on the retina. | Spreads the rays out (diverging) ; So they are focused on the retina
+K: **Myopia**: **concave** (diverging) lens. **Hyperopia**: **convex** (converging) lens. Either way, the light is then focused **on the retina**.
+H: Newer treatments @3
+P: As well as spectacles, newer technologies can correct sight:
+D: bio-gcse-eye-treatments
+- **Contact lenses**, either **hard** or **soft**, sit on the surface of the eye and do the same job as spectacle lenses.
+- **Laser surgery** changes the shape of the **cornea**, so it refracts light by the right amount.
+- A **replacement lens**: the eye's own lens can be replaced with an artificial one.
+P: Each has advantages and drawbacks. For example, surgery can remove the need for glasses but, like any operation, carries risks.
+!: "Laser surgery works on the lens." Laser surgery reshapes the cornea, the transparent front of the eye.
+M3@3: What does laser eye surgery change? | The shape of the cornea | The shape of the lens | The length of the optic nerve | The size of the pupil | Laser surgery reshapes the cornea, changing how much it refracts light.
+SA2@3: Give two treatments for myopia other than spectacles. | Contact lenses, which can be hard or soft, and laser surgery to reshape the cornea. A replacement lens is another option. | Contact lenses (hard or soft) ; Laser surgery to reshape the cornea (or a replacement lens)
+K: Newer treatments: **contact lenses** (hard or soft), **laser surgery** to reshape the **cornea**, and a **replacement lens**.
+EXAM2#biology-u15-75-e1@1: Describe the difference between myopia and hyperopia. | 2 | In myopia, light is focused in front of the retina, so distant objects are blurred. In hyperopia, light is focused behind the retina, so near objects are blurred. | Myopia: focused in front of the retina (distant objects blurred) ; Hyperopia: focused behind the retina (near objects blurred) | Mixing up which is short and which is long sight ; Saying light doesn't reach the retina at all |  | Describe means give the facts. One mark for each defect.
+EXAM3#biology-u15-75-e2@2: Identify the defect shown when a ray diagram has light from a distant object meeting in front of the retina, and explain how it is corrected. | 3 | The defect is myopia (short sight). It is corrected with a concave lens. The lens spreads the rays out slightly, so the eye focuses them on the retina. | Myopia (short sight) ; Concave lens ; → Spreads the rays out, so they are focused on the retina | Naming hyperopia ; Saying a convex lens |  | Identify means name it; explain means say why. One mark for the defect, one for the lens, one for how it works.
+EXAM2#biology-u15-75-e3@3: Give two ways, other than spectacles, that a defect of the eye can be treated. | 2 | Contact lenses, which can be hard or soft. Laser surgery to reshape the cornea. | Contact lenses (hard or soft) ; Laser surgery to reshape the cornea (or a replacement lens) | Saying laser surgery changes the lens ; Giving spectacles as one answer |  | Give means a short answer. One mark for each treatment.
+EV: established | Myopia occurs when the image focus falls in front of the retina, often in an elongated eyeball; hyperopia, often in a short eyeball, focuses near objects behind it.
+EV: established | Nearsightedness is corrected with a diverging spectacle lens and farsightedness with a converging lens; contact lenses and laser reshaping of the cornea (LASIK) also correct vision.
+T: Myopia | Short sightedness: light from distant objects focuses in front of the retina
+T: Hyperopia | Long sightedness: light from near objects focuses behind the retina
+T: Concave lens | A diverging lens, thinner in the middle; corrects myopia
+T: Convex lens | A converging lens, thicker in the middle; corrects hyperopia
+T: Laser surgery | Surgery that reshapes the cornea to correct sight
+Q: What is myopia? | Short sightedness: focus in front of the retina.
+Q: What is hyperopia? | Long sightedness: focus behind the retina.
+Q: Which objects look blurred with myopia? | Distant objects.
+Q: Which lens corrects myopia? | A concave (diverging) lens.
+Q: Which lens corrects hyperopia? | A convex (converging) lens.
+Q: How do spectacle lenses work? | They refract light so the eye focuses it on the retina.
+Q: What does laser surgery change? | The shape of the cornea.
+Q: Give two newer treatments for eye defects. | Contact lenses and laser surgery (or a replacement lens).
+SUM: In myopia (short sight), light is focused in front of the retina; distant objects are blurred.
+SUM: In hyperopia (long sight), light is focused behind the retina; near objects are blurred.
+SUM: Myopia is corrected with a concave lens; hyperopia with a convex lens.
+SUM: Ray diagrams show where the rays meet, before and after correction.
+SUM: Newer treatments: contact lenses, laser surgery on the cornea, and replacement lenses.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.3 "The eye" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 36.5 "Vision": in myopia the eyeball is elongated and the image focus falls in front of the retina; hyperopia is caused by an eyeball that is too short | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/36-5-vision
+SRC: OpenStax, College Physics 2e, section 26.2 "Vision Correction": nearsightedness is corrected with a diverging lens and farsightedness with a converging lens; contact lenses and laser surgery (LASIK) also correct vision | secondary | 2026-12-06 | https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction
+
+## Controlling body temperature
+TIER: AI-checked
+S: Your body stays at about 37 °C whether you are in a sauna or a snowstorm. This lesson explains how the brain monitors your temperature, and what your blood vessels, sweat glands and muscles do to cool you down or warm you up. Higher tier students explain how each response changes the body's temperature in a given situation.
+LV: GCSE · Foundation and Higher (biology only)
+O: Describe how body temperature is monitored by the thermoregulatory centre and skin receptors
+O: Describe the responses when the body is too hot and when it is too cold
+O: Explain how vasodilation, sweating, vasoconstriction and shivering lower or raise body temperature (Higher)
+REQ: aqa-gcse-biology:4.5.2.4.a @1
+REQ: aqa-gcse-biology:4.5.2.4.b @2
+REQ: aqa-gcse-biology:4.5.2.4.c @2
+REQ: aqa-gcse-biology:4.5.2.4.d @3
+PRE: Homeostasis
+H: Monitoring temperature @1
+HOOK: After a long run your face goes red and sweaty. On a cold morning you go pale and start to shiver. How does your body know what to do?
+P: Body temperature is kept at about **37 °C**, the optimum for the body's enzymes. It is controlled by negative feedback, as in the Homeostasis lesson.
+D: bio-gcse-temperature-feedback
+- The **thermoregulatory centre**, in the **brain**, is the coordination centre. It contains **receptors** that detect the temperature of the **blood** flowing through it.
+- The **skin** also has **temperature receptors**. They send **nervous impulses** to the thermoregulatory centre.
+- The thermoregulatory centre then sends impulses to **effectors**, which bring the temperature back to normal.
+!: "Your skin controls your body temperature." Skin receptors send information, but the thermoregulatory centre in the brain coordinates the response.
+M1@1: Where is the thermoregulatory centre? | In the brain | In the skin | In the heart | In the sweat glands | The thermoregulatory centre is in the brain. It detects blood temperature and receives impulses from skin receptors.
+K: The **thermoregulatory centre** in the **brain** detects **blood** temperature; **skin** receptors send **impulses** to it. It coordinates the **effectors**.
+H: Too hot and too cold @2
+D: bio-gcse-too-hot-too-cold
+P: **If you are too hot**:
+- **Vasodilation**: the blood vessels supplying the skin get **wider** (**dilate**), so more blood flows near the surface.
+- **Sweat glands** release **sweat** onto the skin.
+- Both cause more **energy** to be **transferred** from the skin to the **surroundings**, so you cool down.
+P: **If you are too cold**:
+- **Vasoconstriction**: the blood vessels supplying the skin get **narrower** (**constrict**), so less blood flows near the surface.
+- **Sweating stops**.
+- **Skeletal muscles** contract quickly, again and again: you **shiver**.
+D: bio-gcse-skin-temperature
+!: "In vasodilation, blood vessels move closer to the skin surface." The vessels don't move. They get wider, so more blood flows through the ones near the surface.
+M2@2: Which response happens when the body is too cold? | Shivering | Vasodilation | Sweating | Blood vessels widening | When too cold, vessels constrict, sweating stops and skeletal muscles shiver. Vasodilation and sweating happen when too hot.
+MS3@2: Which of these happen when the body is too hot? | Vasodilation ; Sweating | Shivering ; Vasoconstriction ; Goose bumps | When too hot, blood vessels dilate and sweat is released. Shivering and vasoconstriction happen when too cold.
+K: **Too hot**: **vasodilation** and **sweating**. **Too cold**: **vasoconstriction**, **sweating stops** and **shivering**.
+H: How the responses work (Higher) @3
+P: Each response changes how much energy the body gains or loses:
+- **Vasodilation**: more warm blood flows close to the skin surface, so more energy is transferred to the surroundings.
+- **Sweating**: water in sweat **evaporates** from the skin. Evaporation transfers energy from the skin, cooling it.
+- **Vasoconstriction**: less blood flows near the surface, so less energy is transferred to the surroundings, keeping energy in the body.
+- **Shivering**: the muscle contractions need energy from **respiration**, and respiration releases energy that warms the body.
+P: In a question, decide first whether the body is too hot or too cold, then explain how each response changes the energy transferred.
+!: "Sweating cools you because the sweat is cold." Sweat cools you as it evaporates: evaporation transfers energy away from the skin.
+M3@3: How does shivering raise body temperature? | It increases respiration, releasing energy | It stops blood flowing to the skin surface | It moves the body closer to warmer air | It makes the sweat glands stop working | Shivering is rapid muscle contraction. It needs more respiration, and respiration releases energy that warms the body.
+SA1@3: Explain how vasoconstriction reduces energy loss from the body. | Blood vessels supplying the skin narrow, so less blood flows near the surface. So less energy is transferred from the skin to the surroundings. | Less blood flows near the surface ; Less energy transferred to the surroundings
+K: **Vasodilation** and **sweating** (evaporation) increase energy transfer to the surroundings. **Vasoconstriction** reduces it; **shivering** releases energy through **respiration**.
+EXAM3#biology-u15-76-e1@1: Describe how the body detects a change in its temperature. | 3 | The thermoregulatory centre in the brain contains receptors that detect the temperature of the blood. The skin also contains temperature receptors. They send nervous impulses to the thermoregulatory centre. | Thermoregulatory centre in the brain ; It detects the temperature of the blood ; Skin receptors send impulses to it | Saying the skin decides on the response ; Not naming the thermoregulatory centre |  | Describe means give the facts. One mark for the centre, one for what it detects, one for the skin receptors.
+EXAM4#biology-u15-76-e2@3: Explain how the body responds to lower its temperature after exercise. | 4 | Blood vessels supplying the skin dilate (vasodilation), so more blood flows near the surface. So more energy is transferred to the surroundings. Sweat glands release sweat. The sweat evaporates, transferring energy away from the skin. | Vasodilation ; → More blood near the surface, so more energy transferred to the surroundings ; Sweat is released ; → Sweat evaporates, transferring energy away from the skin | Saying vessels move nearer the surface ; Saying shivering cools the body |  | Explain means give each response and how it works. Two marks for vasodilation, two for sweating.
+EXAM2#biology-u15-76-e3@3: Suggest why a person stranded in the cold shivers. | 2 | Shivering is rapid contraction of skeletal muscles. This increases respiration, which releases energy and warms the body. | Skeletal muscles contract rapidly ; → Respiration releases energy, warming the body | Saying shivering stops sweating ; Not linking shivering to respiration |  | Suggest means apply what you know. One mark for what shivering is, one for how it warms the body.
+EV: established | The hypothalamus is the body's temperature control centre; vasodilation and sweating, with evaporation, cool the body; vasoconstriction reduces heat loss and shivering generates heat.
+EV: established | Core body temperature stays at around 36.5–37.5 °C.
+T: Thermoregulatory centre | The part of the brain that monitors and controls body temperature
+T: Vasodilation | Widening of blood vessels supplying the skin
+T: Vasoconstriction | Narrowing of blood vessels supplying the skin
+T: Sweat gland | A gland in the skin that releases sweat
+T: Shivering | Rapid contraction of skeletal muscles, which releases energy
+Q: Where is the thermoregulatory centre? | In the brain.
+Q: What does the thermoregulatory centre detect? | The temperature of the blood.
+Q: What do skin temperature receptors do? | Send impulses to the thermoregulatory centre.
+Q: What is vasodilation? | Widening of blood vessels supplying the skin.
+Q: Give two responses when the body is too hot. | Vasodilation and sweating.
+Q: Give three responses when the body is too cold. | Vasoconstriction, sweating stops, shivering.
+Q: How does sweat cool the body? | It evaporates, transferring energy away from the skin.
+Q: How does shivering warm the body? | Respiration in the muscles releases energy.
+SUM: Body temperature is kept at about 37 °C by negative feedback.
+SUM: The thermoregulatory centre in the brain detects blood temperature; skin receptors send it impulses.
+SUM: Too hot: vasodilation and sweating transfer more energy to the surroundings.
+SUM: Too cold: vasoconstriction, no sweating, and shivering.
+SUM: Shivering warms the body because respiration in the muscles releases energy.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.4 "Control of body temperature" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 33.3 "Homeostasis": temperature control centres in the hypothalamus; vasodilation and sweating when too warm; vasoconstriction and shivering when too cold | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/33-3-homeostasis
+SRC: OpenStax, Anatomy and Physiology 2e, section 24.6 "Energy and Heat Balance": sweat evaporating on the skin cools its surface; core temperature is around 36.5–37.5 °C | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance
+
+## The endocrine system
+TIER: AI-checked
+S: Not all of the body's messages travel along nerves. Hormones are chemical messengers carried in the blood, and they control growth, blood glucose, reproduction and much more. This lesson explains how the endocrine system works, how it differs from the nervous system, where the main glands are, and why the pituitary is called the master gland.
+LV: GCSE · Foundation and Higher
+O: Describe how glands secrete hormones into the blood, which carries them to target organs
+O: Compare hormonal and nervous control, and explain the role of the pituitary gland
+O: Identify the positions of the main endocrine glands on a diagram of the body
+REQ: aqa-gcse-biology:4.5.3.1.a @1,2
+REQ: aqa-gcse-biology:4.5.3.1.b @1,2
+REQ: aqa-gcse-biology:4.5.3.1.c @2
+REQ: aqa-gcse-biology:4.5.3.1.d @3
+PRE: The nervous system and reflexes
+H: Hormones and glands @1
+HOOK: A fright makes your heart race for minutes afterwards, long after the danger has gone. Why does that feeling last so much longer than a reflex?
+P: The **endocrine system** is made up of **glands**. Each gland **secretes** (releases) chemicals called **hormones**, which pass **directly** into the **blood**.
+D: bio-gcse-hormone-route
+P: The blood carries a hormone all round the body, but it only affects particular organs, its **target organs**. When it reaches a target organ, the hormone causes a response there.
+!: "Hormones travel along nerves." Hormones are carried in the blood. Nerves carry electrical impulses.
+M1@1: How does a hormone reach its target organ? | It is carried in the blood | It travels along neurones | It diffuses through the skin | It is pumped through the lymph glands | Glands secrete hormones straight into the blood, which carries them to their target organs.
+K: **Glands** secrete **hormones** directly into the **blood**, which carries them to **target organs**, where they cause an effect.
+H: Hormones compared with nerves @2
+P: Both the nervous system and the endocrine system coordinate the body, but they work differently:
+D: bio-gcse-nerves-hormones
+- **Nervous** responses use electrical impulses: they are very **fast**, but don't last long.
+- **Hormonal** responses are **slower**, because the hormone has to travel in the blood, but their effects **last longer**.
+P: The **pituitary gland**, at the base of the brain, is often called the **master gland**. It responds to conditions in the body by releasing several different hormones into the blood. Many of these act on **other glands**, making them release their own hormones.
+D: bio-gcse-master-gland
+!: "The pituitary gland controls everything directly." Many pituitary hormones work through other glands: they stimulate those glands to release their own hormones, which then have the effect.
+M2@2: How do hormonal responses compare with nervous responses? | Slower, but they last longer | Faster, and they last longer | Faster, but they are brief | Slower, and they are brief | Hormones travel in the blood, so their effects are slower to start than nervous responses but last longer.
+SA1@2: Explain why the pituitary gland is called the master gland. | It releases several hormones, many of which act on other glands, stimulating them to release their own hormones. | Releases several hormones ; They act on other glands to release their hormones
+K: Hormonal responses are **slower** than nervous ones but **last longer**. The **pituitary gland** is the **master gland**: its hormones act on **other glands**.
+H: Where the glands are @3
+P: You need to be able to find these glands on a diagram of the body:
+D: bio-gcse-endocrine-glands
+- **Pituitary gland**: at the base of the brain.
+- **Thyroid**: in the neck.
+- **Pancreas**: in the abdomen, below the stomach.
+- **Adrenal gland**: one on top of each kidney.
+- **Ovary**: females have two, low in the abdomen.
+- **Testes**: males have two, outside the abdomen.
+P: Later lessons cover what their hormones do: insulin and glucagon from the pancreas, adrenaline and thyroxine, and the reproductive hormones.
+!: "The adrenal glands are part of the kidneys." They sit on top of the kidneys, but they are separate glands that make hormones.
+M3@3: Where is the thyroid gland? | In the neck | On top of the kidneys | At the base of the brain | Below the stomach | The thyroid is in the neck. The adrenal glands sit on the kidneys, the pituitary at the base of the brain, and the pancreas below the stomach.
+MS4@3: Which glands are found in both males and females? | Pituitary gland ; Thyroid ; Pancreas ; Adrenal gland | Ovary ; Testes | Everyone has a pituitary gland, thyroid, pancreas and adrenal glands. Ovaries are found in females and testes in males.
+K: **Pituitary** (base of brain), **thyroid** (neck), **pancreas** (below stomach), **adrenal glands** (on the kidneys), **ovaries** (female), **testes** (male).
+EXAM3#biology-u15-77-e1@1: Describe how a hormone produces an effect in the body. | 3 | A gland secretes the hormone directly into the blood. The blood carries the hormone round the body. When it reaches its target organ, it produces an effect. | Gland secretes the hormone into the blood ; Carried in the blood ; Produces an effect on a target organ | Saying hormones travel along nerves ; Saying every organ responds |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-77-e2@2: Compare the effects of hormones with the effects of the nervous system. | 2 | Hormonal effects are slower to start than nervous effects. But hormonal effects last longer. | Hormonal effects are slower ; Hormonal effects last longer | Saying hormones are faster ; Only describing one system |  | Compare means say how they differ. One mark for speed, one for how long the effect lasts.
+EXAM2#biology-u15-77-e3@3: Name the glands found in the neck and on top of each kidney. | 2 | The thyroid gland is in the neck. An adrenal gland is on top of each kidney. | Thyroid (in the neck) ; Adrenal gland (on top of each kidney) | Swapping the two ; Naming the pituitary for the neck |  | Name means state the answer. One mark for each gland.
+EV: established | Hormones are released into body fluids, usually blood, which carry them to target cells; the pituitary, the 'master gland', at the base of the brain, releases hormones that regulate other endocrine glands.
+EV: established | The thyroid is in the neck, the adrenal glands on top of each kidney, and the pancreas between the stomach and small intestine.
+T: Endocrine system | The glands that secrete hormones into the blood
+T: Hormone | A chemical messenger, made by a gland, that travels in the blood
+T: Gland | An organ that secretes substances such as hormones
+T: Target organ | An organ that a particular hormone affects
+T: Pituitary gland | The master gland at the base of the brain; its hormones act on other glands
+Q: What is a hormone? | A chemical messenger carried in the blood.
+Q: Where do glands secrete hormones? | Directly into the blood.
+Q: What is a target organ? | An organ that a hormone affects.
+Q: How do hormonal effects compare with nervous ones? | Slower, but they last longer.
+Q: Why is the pituitary called the master gland? | Its hormones act on other glands.
+Q: Where is the pituitary gland? | At the base of the brain.
+Q: Where are the adrenal glands? | On top of the kidneys.
+Q: Which gland is in the neck? | The thyroid.
+SUM: Glands secrete hormones directly into the blood, which carries them to target organs.
+SUM: Hormonal effects are slower than nervous ones, but last longer.
+SUM: The pituitary is the master gland: many of its hormones act on other glands.
+SUM: The pituitary is at the base of the brain, the thyroid in the neck, the adrenal glands on the kidneys.
+SUM: The pancreas is below the stomach; ovaries are in females and testes in males.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.1 "Human endocrine system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, sections 37.1 "Types of Hormones" and 37.5 "Endocrine Glands": hormones are carried in the blood to target cells; the pituitary, the 'master gland', regulates other glands; positions of the thyroid, adrenal glands and pancreas | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
+
+## Controlling blood glucose
+TIER: AI-checked
+S: After a big meal, glucose floods into your blood; hours later, after exercise, it could run low. Yet your blood glucose stays within a narrow range. This lesson explains how the pancreas does this with the hormone insulin and, for Higher tier, how glucagon works with insulin in a negative feedback cycle.
+LV: GCSE · Foundation and Higher
+O: Describe how the pancreas monitors blood glucose and releases insulin when it is too high
+O: Explain how insulin lowers blood glucose, and how glucose is stored as glycogen
+O: Explain how glucagon and insulin work together by negative feedback (Higher)
+REQ: aqa-gcse-biology:4.5.3.2.a @1
+REQ: aqa-gcse-biology:4.5.3.2.b @1,2
+REQ: aqa-gcse-biology:4.5.3.2.c @2
+REQ: aqa-gcse-biology:4.5.3.2.h @3
+REQ: aqa-gcse-biology:4.5.3.2.i @3
+PRE: The endocrine system
+PRE: Homeostasis
+H: The pancreas and insulin @1
+HOOK: A sugary drink sends glucose into your blood within minutes, yet two hours later your blood glucose is back to where it started. Where did all that glucose go?
+P: Cells need a steady supply of **glucose** for **respiration**, so the **blood glucose concentration** is kept within a narrow range. It is **monitored** and **controlled** by the **pancreas**, which acts as both the receptor and the coordination centre.
+P: After a meal, glucose is absorbed from the gut and the blood glucose concentration **rises**. The pancreas detects this and releases the hormone **insulin** into the blood.
+D: bio-gcse-glucose-feedback
+!: "Insulin is a kind of sugar." Insulin is a hormone: a chemical messenger that makes cells take in glucose.
+M1@1: Which organ monitors the blood glucose concentration? | The pancreas | The liver | The kidneys | The pituitary gland | The pancreas monitors blood glucose and releases insulin when the concentration is too high.
+K: The **pancreas** monitors **blood glucose**. When it rises, the pancreas releases **insulin**.
+H: How insulin works @2
+P: Insulin travels in the blood to its target cells. It makes **glucose move out of the blood** and **into cells**, so the blood glucose concentration falls.
+P: In **liver** and **muscle** cells, extra glucose is turned into **glycogen**, an insoluble storage substance. Storing it as glycogen keeps it out of the blood until it is needed.
+D: bio-gcse-glucose-meal
+P: The graph shows a typical pattern: after a meal, blood glucose rises, insulin is released, and the level falls back to normal within about two hours.
+!: "Insulin breaks down glucose." Insulin makes glucose leave the blood and enter cells, which use it in respiration or store it as glycogen.
+M2@2: What does insulin cause to happen? | Glucose moves from the blood into cells | Glycogen is broken down into glucose | Glucose is released from the liver | The pancreas stops making hormones | Insulin makes glucose move from the blood into cells; liver and muscle cells store extra glucose as glycogen.
+SA1@2: Explain how insulin lowers the blood glucose concentration. | Insulin makes glucose move from the blood into cells. In liver and muscle cells, extra glucose is converted to glycogen for storage. | Glucose moves from the blood into cells ; Converted to glycogen (in liver and muscle cells)
+K: **Insulin** makes glucose move **from the blood into cells**. Liver and muscle cells store extra glucose as **glycogen**.
+H: Glucagon and negative feedback (Higher) @3
+P: When blood glucose falls **too low**, for example after exercise or a long time without food, the pancreas releases a different hormone, **glucagon**.
+D: bio-gcse-insulin-glucagon
+P: Glucagon makes **glycogen** be converted back into **glucose**, which is **released into the blood**, so the concentration rises again.
+P: Insulin and glucagon work together in a **negative feedback** cycle. A rise in blood glucose triggers insulin, which brings it down; a fall triggers glucagon, which brings it up. As the level returns to normal, less of each hormone is released. Each change is reversed, so blood glucose is kept close to its normal level.
+!: "Glucagon and glycogen are the same thing." Glucagon is a hormone from the pancreas. Glycogen is the storage substance it causes to be broken down.
+M3@3: What does glucagon do? | Causes glycogen to be converted into glucose | Causes glucose to move into cells | Causes glucose to be stored as glycogen | Causes the pancreas to make insulin | Glucagon is released when blood glucose is too low; it makes the liver break glycogen down into glucose, which enters the blood.
+SA2@3: Explain how insulin and glucagon keep the blood glucose concentration steady. | If glucose rises, insulin is released and glucose moves into cells. If glucose falls, glucagon is released and glycogen is converted into glucose. This negative feedback reverses each change. | Rise: insulin, glucose into cells ; Fall: glucagon, glycogen converted to glucose ; Negative feedback reverses each change
+K: **Glucagon** (Higher): when glucose is **too low**, glycogen is converted to **glucose** and released. **Insulin** and **glucagon** work by **negative feedback**.
+EXAM3#biology-u15-78-e1@2: Describe how the blood glucose concentration returns to normal after a meal. | 3 | The pancreas detects the rise in blood glucose and releases insulin. Insulin makes glucose move from the blood into cells. Liver and muscle cells convert excess glucose to glycogen for storage. | Pancreas releases insulin ; Glucose moves from the blood into cells ; Converted to glycogen in liver and muscle cells | Saying glucagon is released after a meal ; Saying insulin breaks down glucose |  | Describe means give the steps. One mark for each step.
+EXAM3#biology-u15-78-e2@3: Explain how the body responds to a low blood glucose concentration. | 3 | The pancreas detects the low concentration and releases glucagon. Glucagon causes glycogen to be converted into glucose. This glucose is released into the blood, so the concentration rises. | Pancreas releases glucagon ; Glycogen converted into glucose ; → Glucose released into the blood, so the level rises | Saying insulin is released ; Mixing up glucagon and glycogen |  | Explain means give each step and why. One mark for the hormone, one for its effect, one for the result.
+EXAM2#biology-u15-78-e3@3: Explain why insulin and glucagon are said to work by negative feedback. | 2 | A change in blood glucose triggers the hormone that reverses it: a rise triggers insulin, which lowers it; a fall triggers glucagon, which raises it. | A rise triggers insulin (which lowers it) or a fall triggers glucagon (which raises it) ; → Each change is reversed | Saying both hormones raise blood glucose ; Not saying the change is reversed |  | Explain means give the reason. One mark for the hormones' effects, one for linking them to reversing the change.
+EV: established | Insulin from the pancreatic beta cells lowers blood glucose by increasing glucose uptake by cells and glycogen synthesis in liver and muscle; glucagon stimulates the breakdown of glycogen to glucose; insulin release is controlled by negative feedback.
+T: Insulin | A hormone from the pancreas that lowers blood glucose
+T: Glucagon | A hormone from the pancreas that raises blood glucose
+T: Glycogen | A storage carbohydrate made from glucose in liver and muscle cells
+T: Blood glucose concentration | How much glucose is dissolved in the blood
+Q: Which organ controls blood glucose? | The pancreas.
+Q: When is insulin released? | When blood glucose is too high.
+Q: What does insulin do? | Makes glucose move from the blood into cells.
+Q: Where is glycogen stored? | In liver and muscle cells.
+Q: When is glucagon released? | When blood glucose is too low.
+Q: What does glucagon do? | Causes glycogen to be converted into glucose.
+Q: What is the difference between glucagon and glycogen? | Glucagon is a hormone; glycogen is a storage carbohydrate.
+Q: How do insulin and glucagon work together? | By negative feedback, each reversing a change.
+SUM: The pancreas monitors and controls blood glucose.
+SUM: When glucose is too high, insulin makes it move from the blood into cells.
+SUM: Liver and muscle cells store extra glucose as glycogen.
+SUM: When glucose is too low, glucagon causes glycogen to be converted to glucose (Higher).
+SUM: Insulin and glucagon work by negative feedback to keep blood glucose steady.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.2 "Control of blood glucose concentration" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes": insulin lowers blood glucose by increasing glucose uptake; glucagon stimulates glycogen breakdown to glucose; negative feedback | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes
+
+## Diabetes
+TIER: AI-checked
+S: Millions of people in the UK live with diabetes, a condition in which blood glucose isn't controlled properly. This lesson compares the two main types, Type 1 and Type 2, explains why each happens and how it is treated, and shows how to read graphs of blood glucose in people with and without diabetes.
+LV: GCSE · Foundation and Higher
+O: Describe why Type 1 diabetes happens and its usual treatment
+O: Describe the cause of Type 2 diabetes, its risk factor and its treatment, and compare the two types
+O: Interpret graphs of blood glucose in people with and without diabetes
+REQ: aqa-gcse-biology:4.5.3.2.d @1
+REQ: aqa-gcse-biology:4.5.3.2.e @2
+REQ: aqa-gcse-biology:4.5.3.2.f @1,2
+REQ: aqa-gcse-biology:4.5.3.2.g @3
+PRE: Controlling blood glucose
+H: Type 1 diabetes @1
+HOOK: Some people with diabetes inject insulin every day; others manage theirs mainly by changing what they eat. Why do the two groups need such different treatments?
+P: As the Controlling blood glucose lesson showed, insulin from the pancreas brings a high blood glucose concentration back down. In **diabetes**, this control fails.
+D: bio-gcse-diabetes-types
+P: In **Type 1 diabetes**, the **pancreas** doesn't make **enough insulin**. Without insulin, glucose can't move into cells properly, so the **blood glucose** concentration rises and stays **high**: it isn't controlled.
+P: Type 1 diabetes is normally treated with **insulin injections**, which replace the missing insulin. People also check their blood glucose regularly and match their insulin to what they eat and how active they are.
+!: "Type 1 diabetes is caused by eating too much sugar." In Type 1, the pancreas doesn't make enough insulin. Diet doesn't cause it.
+M1@1: What is the cause of Type 1 diabetes? | The pancreas makes too little insulin | Body cells stop responding to insulin | The liver stops making glycogen | The kidneys release too much glucose | In Type 1 diabetes, the pancreas doesn't produce enough insulin, so blood glucose isn't controlled.
+K: **Type 1**: the **pancreas** makes too little **insulin**; blood glucose stays **high**. Treated with **insulin injections**.
+H: Type 2 diabetes @2
+P: In **Type 2 diabetes**, the pancreas still makes insulin, but the body's **cells no longer respond** to it properly. So glucose isn't taken into cells as it should be, and blood glucose stays high.
+D: bio-gcse-diabetes-treatment
+- **Treatment**: commonly a **diet** that controls how much **carbohydrate** is eaten, and a regular **exercise** routine. Some people also need medicines.
+- **Risk factor**: **obesity** increases the risk of developing Type 2 diabetes. Losing weight and being more active can improve it.
+P: **Comparing** the two: in Type 1 there is too little insulin; in Type 2 there is insulin, but cells don't respond to it. Type 1 needs insulin injections; Type 2 is usually controlled with diet and exercise.
+!: "People with Type 2 diabetes don't make insulin." They usually do. The problem is that their cells no longer respond to it properly.
+M2@2: Which of these increases the risk of Type 2 diabetes? | Obesity | Insulin injections | A low-sugar diet | Regular exercise | Obesity raises the chance of developing Type 2. A carbohydrate-controlled diet and exercise are treatments.
+SA1@2: Compare what goes wrong in Type 1 and in Type 2 diabetes. | In Type 1 the pancreas makes too little insulin. In Type 2 insulin is made, but body cells no longer respond to it. | Type 1: too little insulin made ; Type 2: cells no longer respond to insulin
+K: **Type 2**: **cells** no longer **respond** to insulin. Treated with a **carbohydrate**-controlled **diet** and **exercise**. **Obesity** is a **risk factor**.
+H: Reading the graphs @3
+P: Graphs of blood glucose against time after a meal show the difference diabetes makes:
+D: bio-gcse-glucose-diabetes
+- **Without diabetes**: glucose rises a little, insulin is released, and it falls back to normal within about two hours.
+- **With untreated diabetes**: glucose starts higher, rises much further and stays high for longer, because too little insulin is acting.
+P: When reading such a graph, compare the starting level, the highest point (peak), and how long it takes to return to normal. Give values with units, for example mmol/dm³.
+!: "If the blood glucose of a person with diabetes falls a little, it is under control." Compare it with a person without diabetes: it still peaks far higher and stays high far longer.
+M3@3: On a graph, how does blood glucose after a meal differ in a person with untreated diabetes? | It peaks higher and stays high for longer | It peaks lower and falls back sooner | It stays exactly at the starting level | It falls below normal straight away | Without enough insulin, glucose rises much higher and takes much longer to come down.
+NUM1@3: A person's blood glucose rises from 5.0 to 8.2 mmol/dm³ after a meal. Calculate the increase in mmol/dm³. | 3.2 | 0.01 | mmol/dm³ | Increase = 8.2 − 5.0 = 3.2 mmol/dm³.
+K: On a graph, untreated diabetes means a **higher** start, a **higher peak** and a **slower return** to normal.
+EXAM4#biology-u15-79-e1@2: Compare Type 1 and Type 2 diabetes, including how each is treated. | 4 | In Type 1 diabetes the pancreas makes too little insulin; in Type 2 the cells of the body stop responding to insulin. Type 1 is treated with insulin injections. Type 2 is treated with a carbohydrate-controlled diet and exercise. | Type 1: too little insulin made ; Type 2: cells no longer respond to insulin ; Type 1 treated with insulin injections ; Type 2 treated with diet and exercise | Saying Type 2 makes no insulin ; Mixing up the treatments |  | Compare means give similarities or differences. One mark for each cause and each treatment.
+EXAM2#biology-u15-79-e2@2: Suggest why being obese makes Type 2 diabetes more likely, and how the risk could be reduced. | 2 | Obesity increases the risk of body cells no longer responding to insulin. Losing weight, with a controlled diet and exercise, reduces the risk. | Obesity increases the risk (cells stop responding to insulin) ; Losing weight through diet and exercise reduces the risk | Saying obesity stops the pancreas making insulin ; Suggesting insulin injections to prevent it |  | Suggest means apply what you know. One mark for the link, one for a way to reduce the risk.
+EXAM2#biology-u15-79-e3@3: Describe how blood glucose after a meal differs in a person with untreated diabetes compared with a person without diabetes. | 2 | In the person with diabetes, blood glucose rises to a much higher peak. It also stays high for longer instead of returning to normal within about two hours. | Rises to a much higher peak ; Stays high for longer (doesn't return to normal) | Only describing one person ; Not comparing the peaks |  | Describe means say what the graph shows. One mark for the peak, one for how long it stays high.
+EV: established | In type 1 diabetes the pancreatic beta cells do not produce insulin and insulin is given by injection or infusion; in type 2 diabetes cells become resistant to insulin, most people with it are overweight or obese, and weight loss and physical activity help.
+T: Diabetes | A condition in which blood glucose isn't controlled properly
+T: Type 1 diabetes | The pancreas makes too little insulin
+T: Type 2 diabetes | Body cells no longer respond properly to insulin
+T: Risk factor | Something that increases the chance of developing a disease
+Q: What is the cause of Type 1 diabetes? | The pancreas makes too little insulin.
+Q: How is Type 1 diabetes treated? | With insulin injections.
+Q: What is the cause of Type 2 diabetes? | Body cells no longer respond to insulin.
+Q: How is Type 2 diabetes treated? | A carbohydrate-controlled diet and exercise.
+Q: What increases the risk of Type 2 diabetes? | Obesity.
+Q: In which type is insulin still made? | Type 2.
+Q: How does diabetes show on a blood glucose graph? | A higher peak that stays high for longer.
+Q: What units is blood glucose often measured in? | mmol/dm³.
+SUM: In Type 1 diabetes the pancreas makes too little insulin; it is treated with insulin injections.
+SUM: In Type 2 diabetes cells no longer respond to insulin; it is treated with diet and exercise.
+SUM: Being obese increases the risk of Type 2 diabetes.
+SUM: Without control, blood glucose stays high.
+SUM: On a graph, untreated diabetes gives a higher peak that takes longer to fall.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.2 "Control of blood glucose concentration" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Anatomy and Physiology 2e, section 17.9 "The Endocrine Pancreas": type 1 diabetes, beta cells do not produce insulin, treated with insulin; type 2, cells resistant to insulin, linked to obesity, helped by weight loss and exercise | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas
+
+## Water balance and the kidneys
+TIER: AI-checked
+S: You lose water every time you breathe out, sweat or go to the toilet, yet the water content of your body stays steady. This lesson explains why the concentration of body fluids matters to cells, the ways water leaves the body, and how the kidneys make urine by filtering the blood and taking back what the body needs.
+LV: GCSE · Foundation and Higher (biology only)
+O: Explain how osmotic changes in body fluids affect cells
+O: Describe the routes by which the body loses water, ions and urea, and which losses are controlled
+O: Describe how the kidneys make urine by filtration and selective reabsorption, and interpret data on it
+REQ: aqa-gcse-biology:4.5.3.3.a @1
+REQ: aqa-gcse-biology:4.5.3.3.f @1
+REQ: aqa-gcse-biology:4.5.3.3.b @2
+REQ: aqa-gcse-biology:4.5.3.3.c @2
+REQ: aqa-gcse-biology:4.5.3.3.d @2
+REQ: aqa-gcse-biology:4.5.3.3.e @2
+REQ: aqa-gcse-biology:4.5.3.3.h @3
+REQ: aqa-gcse-biology:4.5.3.3.i @3
+REQ: aqa-gcse-biology:4.5.3.3.j @3
+PRE: Homeostasis
+H: Why water balance matters @1
+HOOK: On a hot day you sweat a lot and your urine becomes dark and small in volume. On a cold day, after lots of drinks, it is pale and plentiful. What is your body adjusting, and why?
+P: The body's cells are bathed in fluid. Water moves into or out of cells by **osmosis**, depending on how concentrated that fluid is:
+- If the body fluid becomes too **dilute**, cells **gain** water and **swell**.
+- If it becomes too **concentrated**, cells **lose** water and **shrivel**.
+P: Either way, if cells gain or lose too much water, they **don't work efficiently**. So the body keeps the concentration of its fluids steady: one of the jobs of homeostasis.
+!: "Drinking extra water can only be good for you." If body fluids become too dilute, cells take in too much water by osmosis and can't work properly.
+M1@1: What happens to body cells if the surrounding fluid becomes too concentrated? | They lose water by osmosis and shrivel | They gain water by osmosis and swell | They gain glucose by diffusion | Nothing, because cells control their own water | Water moves by osmosis out of the cells into the more concentrated fluid, so the cells shrivel and don't work efficiently.
+K: Too **dilute**: cells **gain** water and swell. Too **concentrated**: cells **lose** water and shrivel. Either way they **don't work efficiently**.
+H: How water leaves the body @2
+P: Water, ions and urea leave the body in three ways:
+D: bio-gcse-water-loss
+- **Lungs**: water leaves as water vapour when you **breathe out**.
+- **Skin**: **sweat** contains **water**, **ions** and **urea**.
+- **Kidneys**: **excess** water, ions and urea are removed in **urine**.
+P: The body has **no control** over how much water, ions or urea are lost from the lungs and skin. The **kidneys** are where the losses are **controlled**: they adjust the urine to keep the body's water balance.
+!: "We sweat to get rid of extra water." Sweating cools the body; the water, ions and urea lost in sweat aren't adjusted to keep the water balance. That is the kidneys' job.
+M2@2: Which organ controls how much water is lost from the body? | Kidneys | Lungs | Sweat glands | Liver | Water losses from the lungs and skin aren't controlled. The kidneys adjust how much water is lost in urine.
+MS3@2: What is lost from the body in sweat? | Water ; Ions ; Urea | Glucose ; Red blood cells ; Glycogen | Sweat contains water, ions and urea. Glucose and blood cells stay in the body.
+K: Water lost from the **lungs** (breathing out), **skin** (sweat: water, ions, urea) and **kidneys** (urine). Only the **kidneys** control the losses.
+H: How the kidneys make urine @3
+P: The kidneys make urine in two stages:
+D: bio-gcse-kidney-steps
+- **Filtration**: blood is filtered under pressure. Small molecules, including **water**, **glucose**, **ions** and **urea**, pass out of the blood. Blood cells and large proteins stay behind.
+- **Selective reabsorption**: useful substances are taken **back** into the blood. **All the glucose** is reabsorbed, along with **some ions** and **some water**: as much as the body needs.
+P: What is left, the **urea** with excess water and ions, forms **urine**, which is stored in the bladder.
+D: bio-gcse-reabsorbed
+P: Data about filtration often come as tables or bar charts showing how much glucose, ions and urea there are before and after filtration, or in the urine. Glucose is filtered but none is normally found in urine, because it is all reabsorbed; urea is concentrated in urine.
+!: "The kidneys only filter out the waste." Filtration removes useful substances too, such as glucose. They are then taken back by selective reabsorption.
+M3@3: Why is there normally no glucose in urine? | All the filtered glucose is reabsorbed | Glucose is too large to be filtered | Glucose is broken down in the bladder | Glucose leaves the body in sweat instead | Glucose is filtered out of the blood, but all of it is then reabsorbed, so none is normally left in urine.
+SA1@3: Describe how the kidneys produce urine. | The blood is filtered, so small molecules such as water, glucose, ions and urea pass out of it. Useful substances, all the glucose and some ions and water, are reabsorbed. The rest forms urine. | Blood is filtered ; Selective reabsorption of glucose, some ions and some water ; The rest forms urine
+K: **Filtration**, then **selective reabsorption** of **all the glucose**, **some ions** and **some water**. Urine: **urea**, excess water and ions.
+EXAM2#biology-u15-80-e1@1: Explain why it is important to keep the water content of body fluids steady. | 2 | If the fluids become too dilute or too concentrated, cells gain or lose water by osmosis. Cells that gain or lose too much water do not work efficiently. | Cells gain or lose water by osmosis ; → Cells then don't work efficiently | Saying cells only ever gain water ; Not mentioning osmosis |  | Explain means give the reason. One mark for osmosis, one for the effect on cells.
+EXAM3#biology-u15-80-e2@2: Describe the ways water is lost from the body, and state which of them is controlled. | 3 | Water is lost from the lungs when we breathe out, and in sweat from the skin. Excess water is also removed by the kidneys in urine. Only the loss through the kidneys is controlled. | Lungs, when breathing out ; Skin, in sweat ; Kidneys, in urine (the only controlled loss) | Saying sweat is controlled to keep water balance ; Leaving out the kidneys |  | Describe and state means give the facts. One mark for each route, with the kidneys named as controlled.
+EXAM2#biology-u15-80-e3@3: Explain why glucose is found in the filtrate but not in the urine of a healthy person. | 2 | Glucose is a small molecule, so it is filtered out of the blood. It is then all reabsorbed back into the blood, so none is left in the urine. | Glucose is filtered out of the blood ; → All of it is reabsorbed, so none is left in the urine | Saying glucose isn't filtered ; Saying glucose is broken down |  | Explain means give the reason. One mark for filtration, one for reabsorption.
+EV: established | Water is lost in exhaled air, and water and electrolytes in sweat; the kidneys filter blood in the glomerulus and reabsorb most nutrients, and urea is excreted in urine.
+EV: established | A cell in water tends to swell as it gains water; in a concentrated solution it tends to shrivel.
+T: Osmosis | The movement of water across a partially permeable membrane from a dilute to a more concentrated solution
+T: Filtration | Removing small molecules from the blood under pressure in the kidney
+T: Selective reabsorption | Taking useful substances back into the blood after filtration
+T: Urine | Urea, with excess water and ions, removed by the kidneys
+T: Urea | A waste product, made from excess amino acids, removed in urine
+Q: What happens to cells in a fluid that is too dilute? | They gain water by osmosis and swell.
+Q: How is water lost from the lungs? | In the air breathed out.
+Q: What does sweat contain? | Water, ions and urea.
+Q: Which losses of water can the body control? | Losses through the kidneys.
+Q: What are the two stages of making urine? | Filtration and selective reabsorption.
+Q: What is reabsorbed? | All the glucose, some ions and some water.
+Q: Why is there no glucose in normal urine? | It is all reabsorbed.
+Q: What does urine contain? | Urea, excess water and ions.
+SUM: If cells gain or lose too much water by osmosis, they don't work efficiently.
+SUM: Water leaves via the lungs (breathing out), skin (sweat) and kidneys (urine).
+SUM: Losses from the lungs and skin aren't controlled; the kidneys control the water balance.
+SUM: The kidneys filter the blood, then selectively reabsorb all the glucose, some ions and some water.
+SUM: Urine contains urea with excess water and ions.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.3 "Maintaining water and nitrogen balance in the body" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, sections 41.1 and 41.2: cells swell in water and shrivel in concentrated solutions; water is lost from the lungs and in sweat; the kidneys filter the blood and reabsorb most nutrients | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs
+
+## ADH, urea and kidney failure
+TIER: AI-checked
+S: Your kidneys do more than filter the blood: a hormone tells them how much water to keep, and they remove urea, the waste your liver makes from spare protein. This lesson covers how urea is made and how ADH controls the body's water level (both Higher tier), and how people whose kidneys fail are treated with dialysis or a transplant.
+LV: GCSE · Foundation and Higher (biology only)
+O: Explain how excess amino acids are converted to urea in the liver (Higher)
+O: Describe how ADH changes the permeability of the kidney tubules to control water balance by negative feedback (Higher)
+O: Describe the basic principles of kidney dialysis, and the treatment of kidney failure by transplant
+REQ: aqa-gcse-biology:4.5.3.3.g @1
+REQ: aqa-gcse-biology:4.5.3.3.k @2
+REQ: aqa-gcse-biology:4.5.3.3.l @2
+REQ: aqa-gcse-biology:4.5.3.3.m @3
+PRE: Water balance and the kidneys
+PRE: The endocrine system
+H: Making urea (Higher) @1
+HOOK: A high-protein meal gives you more amino acids than your body can use, and the body can't store the extra. What happens to them?
+P: When proteins are digested, they are broken down into **amino acids**. The body uses some to make new proteins, but any **excess** amino acids can't be stored, so they must be got rid of **safely**.
+D: bio-gcse-deamination
+- In the **liver**, the excess amino acids are **deaminated**: the part containing nitrogen is removed, forming **ammonia**.
+- **Ammonia** is **toxic**, so the liver **immediately** converts it to **urea**, which is much less harmful.
+- The **urea** is carried in the blood to the **kidneys**, which remove it in urine, stored in the **bladder**.
+D: bio-gcse-urea
+!: "Urea is made in the kidneys." Urea is made in the liver. The kidneys remove it from the blood.
+M1@1: Why is ammonia converted to urea straight away? | Ammonia is toxic | Urea is a useful protein | Ammonia can't dissolve in blood | Urea gives the body energy | Ammonia is toxic, so the liver immediately converts it to urea, which can be excreted safely.
+SA1@1: Describe how urea is made in the body. | In the liver, excess amino acids are deaminated, forming ammonia. Ammonia is toxic, so it is converted to urea. | Excess amino acids deaminated in the liver ; Forms ammonia ; Ammonia converted to urea
+K: **Excess amino acids** are **deaminated** in the **liver**, forming toxic **ammonia**, which is converted to **urea** and removed by the **kidneys**.
+H: ADH and water balance (Higher) @2
+P: The amount of water in the body is controlled by a hormone called **ADH**. Its target is the **kidney tubules**, the tubes where reabsorption happens.
+D: bio-gcse-adh-feedback
+- If the blood becomes **too concentrated**, for example after sweating a lot, the **pituitary gland** releases more **ADH**.
+- ADH makes the kidney tubules **more permeable** to water, so **more water** is **reabsorbed** into the blood.
+- The urine becomes smaller in volume and more concentrated, and the blood becomes less concentrated.
+P: This is **negative feedback**: once the blood concentration is back to normal, less ADH is released. If the blood is too dilute, little ADH is released, so less water is reabsorbed and more dilute urine is made.
+!: "ADH makes you produce more urine." ADH makes the tubules reabsorb more water, so less urine is produced, and it is more concentrated.
+M2@2: What effect does ADH have on the kidney tubules? | It makes them more permeable to water | It makes them filter more glucose | It stops them reabsorbing any water | It makes them produce more urea | ADH makes the tubules more permeable to water, so more water is reabsorbed into the blood.
+SA2@2: Explain how ADH helps when the blood is too concentrated. | The pituitary gland releases more ADH. ADH makes the kidney tubules more permeable, so more water is reabsorbed into the blood. | Pituitary releases more ADH ; Tubules more permeable, so more water reabsorbed
+K: **Blood too concentrated** → the **pituitary** releases **ADH** → tubules **more permeable** → **more water reabsorbed**. Controlled by **negative feedback**.
+H: Kidney failure @3
+P: If the kidneys stop working, urea and excess water build up in the blood. There are two treatments:
+D: bio-gcse-kidney-failure
+- **Kidney dialysis**: a machine takes over some of the kidneys' work, in regular sessions.
+- A **kidney transplant**: a healthy kidney from a donor replaces the failed ones. Many patients have dialysis while waiting for a transplant.
+P: The basic principle of dialysis is **diffusion**. The patient's blood flows through the machine, separated from **dialysis fluid** by a thin **membrane**. **Urea** and other wastes **diffuse** across the membrane, out of the blood where they are concentrated and into the fluid, which starts with none. Blood cells are too big to cross, so they stay in the blood.
+D: bio-gcse-dialysis
+!: "Dialysis cures kidney failure." Dialysis removes wastes for a while, so it has to be repeated regularly. It doesn't repair the kidneys.
+M3@3: How does urea get from the blood into the dialysis fluid? | By diffusion across a membrane | By active transport into the blood | By osmosis into the blood cells | It is filtered out by the liver | Urea is concentrated in the blood and absent from the fresh fluid, so it diffuses across the membrane into the fluid.
+SA3@3: Give two ways kidney failure can be treated. | Kidney dialysis, in regular sessions, or a kidney transplant from a donor. | Kidney dialysis ; Kidney transplant
+K: Kidney failure: **dialysis** or a **transplant**. In dialysis, **urea** **diffuses** from the **blood** across a **membrane** into **dialysis fluid**.
+EXAM3#biology-u15-81-e1@1: Explain why excess amino acids are converted to urea. | 3 | Excess amino acids can't be stored. In the liver they are deaminated, forming ammonia. Ammonia is toxic, so it is converted to urea, which can be excreted safely. | Excess amino acids can't be stored ; Deaminated in the liver, forming ammonia ; → Ammonia is toxic, so it is converted to urea | Saying urea is made in the kidneys ; Saying amino acids are stored as urea |  | Explain means give the reasons. One mark for why they must go, one for deamination, one for why urea is made.
+EXAM4#biology-u15-81-e2@2: Describe how the body responds when the blood becomes too concentrated. | 4 | The pituitary gland releases more ADH into the blood. ADH makes the kidney tubules more permeable to water. More water is reabsorbed into the blood. The blood becomes less concentrated, and less ADH is then released. | Pituitary gland releases more ADH ; Kidney tubules become more permeable ; More water reabsorbed into the blood ; Less ADH released as the blood returns to normal (negative feedback) | Saying ADH makes more urine ; Saying the kidney releases ADH |  | Describe means give the steps in order. One mark for each step.
+EXAM2#biology-u15-81-e3@3: Explain how dialysis removes urea from the blood. | 2 | Urea is concentrated in the blood but there is none in the fresh dialysis fluid. So urea diffuses across the membrane from the blood into the fluid. | Urea is concentrated in the blood, absent from the fluid ; → So it diffuses across the membrane into the fluid | Saying urea is pumped out by active transport ; Not mentioning diffusion |  | Explain means give the reason. One mark for the concentration difference, one for diffusion across the membrane.
+EV: established | Ammonia from nitrogenous wastes is toxic and is converted to urea in the liver, which is excreted in urine; ADH, released from the posterior pituitary when body fluids are too concentrated, makes the collecting ducts more permeable to water, and is controlled by negative feedback.
+EV: established | Dialysis removes wastes and excess water from the blood by diffusion; patients may have dialysis until they can have a kidney transplant.
+T: Deamination | Removing the nitrogen-containing part of an amino acid, forming ammonia
+T: Ammonia | A toxic substance made by deamination
+T: ADH | A hormone from the pituitary gland that makes the kidney tubules reabsorb more water
+T: Permeable | Letting substances pass through
+T: Dialysis | Treatment in which a machine removes urea and other wastes from the blood by diffusion
+T: Transplant | Replacing a failed organ with a healthy one from a donor
+Q: Where is urea made? | In the liver.
+Q: What is deamination? | Removing the nitrogen part of excess amino acids, forming ammonia.
+Q: Why is ammonia converted to urea? | Ammonia is toxic.
+Q: Which gland releases ADH? | The pituitary gland.
+Q: When is more ADH released? | When the blood is too concentrated.
+Q: What does ADH do? | Makes the kidney tubules more permeable, so more water is reabsorbed.
+Q: How does urea leave the blood in dialysis? | By diffusion across a membrane.
+Q: Give two treatments for kidney failure. | Dialysis and a kidney transplant.
+SUM: Excess amino acids are deaminated in the liver, forming toxic ammonia, which becomes urea (Higher).
+SUM: The kidneys remove urea from the blood in urine.
+SUM: When the blood is too concentrated, the pituitary releases ADH; the tubules reabsorb more water (Higher).
+SUM: ADH is controlled by negative feedback.
+SUM: Kidney failure is treated by dialysis, in which urea diffuses out of the blood, or by a transplant.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.3 "Maintaining water and nitrogen balance in the body" (biology only; urea and ADH Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, sections 41.4 "Nitrogenous Wastes" and 41.5 "Hormonal Control of Osmoregulatory Functions": ammonia is toxic and is converted to urea in the liver; ADH from the pituitary increases the water permeability of the collecting ducts, with negative feedback | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-5-hormonal-control-of-osmoregulatory-functions
+SRC: OpenStax, Biology 2e, section 41.1 "Osmoregulation and Osmotic Balance": dialysis removes wastes and excess water from the blood by diffusion; patients may dialyse until they are eligible for a kidney transplant | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance
+
+## Hormones in human reproduction
+TIER: AI-checked
+S: Hormones control how the body becomes able to reproduce at puberty, and then control the monthly menstrual cycle. This lesson covers the main male and female reproductive hormones and the four hormones of the menstrual cycle.
+LV: GCSE · Foundation and Higher
+O: Describe the roles of testosterone and oestrogen, including at puberty
+O: Outline the stages of the monthly cycle, including ovulation
+O: Describe what FSH, LH, oestrogen and progesterone each do during the cycle
+REQ: aqa-gcse-biology:4.5.3.4.a @3
+REQ: aqa-gcse-biology:4.5.3.4.b @1
+REQ: aqa-gcse-biology:4.5.3.4.c @1
+REQ: aqa-gcse-biology:4.5.3.4.d @1
+REQ: aqa-gcse-biology:4.5.3.4.e @3
+PRE: The endocrine system
+H: Puberty and the sex hormones @1
+HOOK: Between about 10 and 15, the body changes a lot: voices deepen, hair grows, and the body becomes able to reproduce. What sets all this off?
+P: At **puberty**, the **secondary sex characteristics** develop, under the control of reproductive hormones: changes such as body hair growing and, in boys, the voice deepening.
+D: bio-gcse-sex-hormones
+- **Testosterone** is the main male reproductive hormone. It is made in the **testes**. It stimulates **sperm production**.
+- **Oestrogen** is the main female reproductive hormone. It is made in the **ovaries**. From puberty, **eggs** begin to **mature** in the ovaries.
+!: "Hormones are only important at puberty." Reproductive hormones go on working throughout adult life, for example controlling the menstrual cycle every month.
+M1@1: Which hormone stimulates sperm production? | Testosterone | Oestrogen | Progesterone | Insulin | Testosterone, made by the testes, stimulates sperm production.
+SA1@1: Name the main female reproductive hormone and where it is made. | Oestrogen, made in the ovaries. | Oestrogen ; Made in the ovaries
+K: **Testosterone** (testes): sperm production. **Oestrogen** (ovaries): main female hormone. At puberty they cause **secondary sex characteristics**.
+H: The menstrual cycle @2
+P: From puberty, a woman's body goes through a monthly cycle that prepares the uterus for a possible pregnancy. On average the cycle takes about **28 days**, though it varies from person to person.
+D: bio-gcse-menstrual-cycle
+- **Menstruation** (days 1 to 4): the uterus lining breaks down and leaves the body as a period.
+- **Lining builds up** (days 5 to 13): the lining of the uterus thickens again.
+- **Ovulation** (about day 14): an egg is released from an ovary. This happens roughly once each cycle.
+- **Lining maintained** (days 15 to 28): the lining is kept in place in case an embryo arrives. If no pregnancy happens, it breaks down and the cycle starts again.
+M2@2: What is ovulation? | The release of an egg from an ovary | The breakdown of the uterus lining | The thickening of the uterus lining | The fertilisation of an egg by sperm | Ovulation is the release of an egg from an ovary, at about day 14.
+NUM1@2: A woman's menstrual cycles each last 28 days. How many cycles does she have in 364 days? | 13 | 0 | cycles | Number of cycles = 364 ÷ 28 = 13.
+K: The cycle lasts about **28 days**: **menstruation**, the **lining builds up**, **ovulation** at about day 14, then the **lining** is **maintained**.
+H: Four hormones control the cycle @3
+P: Four hormones work together in the menstrual cycle. Two come from the **pituitary gland** and two from the **ovaries**.
+D: bio-gcse-cycle-hormones
+- **FSH** (follicle stimulating hormone), from the pituitary: makes **an egg mature** in the ovary.
+- **LH** (luteinising hormone), from the pituitary: makes **the egg** be **released** (ovulation).
+- **Oestrogen**, from the ovaries: makes the uterus **lining build up**.
+- **Progesterone**, from the ovaries: keeps the **lining maintained**. When progesterone falls, the lining breaks down.
+!: "LH makes the egg mature." FSH makes the egg mature; LH triggers its release.
+M3@3: Which hormone makes an egg mature in the ovary? | FSH | LH | Progesterone | Testosterone | FSH (follicle stimulating hormone) causes an egg to mature in the ovary.
+SA2@3: Give the role of LH in the menstrual cycle. | LH stimulates the release of an egg from the ovary (ovulation). | Stimulates release of an egg ; Ovulation
+SA3@3: Name the two hormones that keep the uterus lining in place. | Oestrogen and progesterone. | Oestrogen ; Progesterone
+K: **FSH**: egg matures. **LH**: egg released. **Oestrogen** and **progesterone**: build up and maintain the **uterus lining**.
+EXAM2#biology-u15-82-e1@1: Describe the role of testosterone. | 2 | Testosterone is the main male reproductive hormone, made by the testes. It stimulates sperm production. | Made by the testes ; Stimulates sperm production | Saying it is made by the pituitary ; Saying it matures eggs |  | Describe means say what it does. One mark for where it is made, one for its effect.
+EXAM3#biology-u15-82-e2@2: Describe what happens to the uterus lining during one menstrual cycle. | 3 | At the start of the cycle the uterus lining breaks down during menstruation. It then builds up again. After ovulation the lining is maintained, and if no pregnancy happens it breaks down again. | Lining breaks down at menstruation ; Lining builds up again ; Lining maintained after ovulation | Confusing the lining with the egg ; Missing out that the lining builds up |  | Describe means give the stages in order. One mark for each stage.
+EXAM4#biology-u15-82-e3@3: Describe what FSH, LH, oestrogen and progesterone each do in the menstrual cycle. | 4 | FSH makes an egg mature in the ovary. LH triggers release of the egg. Oestrogen makes the uterus lining build up. Progesterone keeps the lining maintained. | FSH: egg matures ; LH: egg released ; Oestrogen: lining builds up ; Progesterone: lining maintained | Swapping FSH and LH ; Saying progesterone releases the egg |  | Describe means give each hormone's role. One mark per hormone.
+EV: established | Testosterone is made by the testes and stimulates sperm production; estrogen is made by the ovaries; reproductive hormones produce secondary sex characteristics at puberty.
+EV: established | FSH stimulates egg development; a surge in LH causes ovulation at about day 14 of an average 28-day cycle; estradiol causes the endometrium to thicken; progesterone maintains the uterine lining, and the lining breaks down when progesterone falls.
+T: Puberty | The stage when the body becomes able to reproduce
+T: Secondary sex characteristics | Body changes at puberty, such as body hair and a deeper voice in boys
+T: Testosterone | The main male reproductive hormone, made by the testes
+T: Oestrogen | The main female reproductive hormone, made in the ovaries
+T: Ovulation | The release of an egg from an ovary
+T: Menstruation | The breakdown of the uterus lining at the start of the cycle
+T: FSH | Follicle stimulating hormone: makes an egg mature
+T: LH | Luteinising hormone: stimulates the release of an egg
+T: Progesterone | A hormone from the ovaries that maintains the uterus lining
+Q: What do reproductive hormones cause at puberty? | Secondary sex characteristics to develop.
+Q: Where is testosterone made? | In the testes.
+Q: What does testosterone stimulate? | Sperm production.
+Q: Where is oestrogen made? | In the ovaries.
+Q: About how long is a menstrual cycle? | About 28 days on average.
+Q: When does ovulation happen? | At about day 14.
+Q: What does FSH do? | Makes an egg mature in the ovary.
+Q: What does LH do? | Stimulates release of the egg.
+Q: What do oestrogen and progesterone do? | Build up and maintain the uterus lining.
+SUM: At puberty, secondary sex characteristics develop, controlled by reproductive hormones.
+SUM: Testosterone, from the testes, stimulates sperm production; oestrogen is made in the ovaries.
+SUM: The menstrual cycle lasts about 28 days; an egg is released at ovulation, about day 14.
+SUM: FSH makes an egg mature; LH stimulates its release.
+SUM: Oestrogen and progesterone build up and maintain the uterus lining.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.4 "Hormones in human reproduction" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 43.4 "Hormonal Control of Human Reproduction": testosterone and sperm production; FSH, LH, estrogen and progesterone in the ovarian and menstrual cycles; average 28-day cycle with ovulation at about day 14 | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-4-hormonal-control-of-human-reproduction
+SRC: OpenStax, Biology 2e, section 37.5 "Endocrine Glands": the testes produce testosterone and the ovaries produce estradiol and progesterone | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
+
+## Hormone interactions in the menstrual cycle
+TIER: AI-checked
+S: The four menstrual-cycle hormones don't act alone: each one changes how much of the others is released, so the cycle runs on by itself, month after month. This Higher-tier lesson explains how FSH, LH, oestrogen and progesterone control each other, and how to read a graph of their levels.
+LV: GCSE · Higher
+O: Explain how FSH, oestrogen, LH and progesterone affect each other to control the cycle (Higher)
+O: Read and interpret a graph of hormone levels across the cycle (Higher)
+REQ: aqa-gcse-biology:4.5.3.4.f @1
+REQ: aqa-gcse-biology:4.5.3.4.g @2
+PRE: Hormones in human reproduction
+H: How the hormones control each other (Higher) @1
+HOOK: Nobody has to remember to start the next cycle: it happens by itself. How do the hormones keep it going?
+P: Each hormone acts on a target, and some of those targets are the glands that make the other hormones. Follow the cycle round:
+D: bio-gcse-hormone-interactions
+- **FSH** from the pituitary gland makes **an egg mature** inside a follicle in the ovary.
+- The developing follicle releases **oestrogen**. Oestrogen makes the uterus **lining build up**.
+- When oestrogen reaches a high level, it triggers a sudden rise in **LH**: the **LH surge**. The surge causes **ovulation**.
+- After ovulation, the ovary releases **progesterone**. Progesterone keeps the lining in place, and it **inhibits FSH and LH**, so no more eggs mature for now. Later in the cycle, oestrogen also helps keep FSH low.
+- If there's no pregnancy, **progesterone falls**. The **lining breaks down** (menstruation), and with progesterone gone, FSH can rise again, so a new cycle begins.
+!: "Oestrogen causes ovulation." Oestrogen triggers the LH surge; it is LH that causes ovulation.
+M1@1: What causes the LH surge before ovulation? | A high level of oestrogen | A high level of progesterone | A fall in FSH | The lining breaking down | When oestrogen reaches a high level, it triggers the LH surge, which causes ovulation.
+SA1@1: Explain why no more eggs mature after ovulation. | The ovary releases progesterone, which inhibits FSH, so no more eggs mature. | Progesterone released ; Inhibits FSH, so no eggs mature
+D: bio-gcse-hormone-effects
+P: So oestrogen and progesterone don't just act on the uterus: they also change what the **pituitary gland** releases. This is what keeps the cycle running.
+K: **FSH** → egg matures, follicle releases **oestrogen** → high oestrogen → **LH surge** → **ovulation** → **progesterone** **inhibits FSH and LH**. Progesterone falls → lining breaks down → FSH rises.
+H: Reading a hormone graph (Higher) @2
+P: Exam questions often give you a graph showing how each hormone's level changes through one cycle, and ask you to extract data from it. Read it by asking which hormone is high at each point, and what that hormone does.
+D: bio-gcse-menstrual-hormones
+- **FSH** is raised early in the cycle, as an egg matures.
+- **Oestrogen** rises to a peak at about day 12, as the lining builds up.
+- **LH** stays low, then shows a sharp, tall peak at **day 14**: ovulation follows.
+- **Progesterone** is low until ovulation, then peaks at about day 21, and falls by day 28: the lining then breaks down.
+!: "The tallest peak is the most important hormone." The heights only show each hormone's own changes. What matters is the timing: which rise comes before which.
+M2@2: On the graph, which hormone peaks at day 14? | LH | Progesterone | FSH | Oestrogen | LH shows a sharp peak at day 14, and this causes ovulation.
+M3@2: Why does progesterone fall at the end of the cycle? | No pregnancy has happened | LH has reached its peak | FSH has stopped the ovary | A new egg is maturing | With no pregnancy, progesterone falls, so the lining breaks down.
+NUM1@2: On the graph, LH is about 2 units on day 7 and about 14 units on day 14. How many times higher is LH at its peak? | 7 | 0.2 | times | 14 ÷ 2 = 7, so LH at its peak is about 7 times its level on day 7.
+K: On the graph: **oestrogen** peaks just before **day 14**; the **LH** peak at day 14 means **ovulation**; **progesterone** is high in the second half, then falls.
+EXAM4#biology-u15-83-e1@1: Explain how FSH, oestrogen, LH and progesterone interact to control the menstrual cycle. | 4 | FSH makes an egg mature, and the follicle releases oestrogen. A high level of oestrogen triggers a surge of LH. The LH surge causes ovulation. After ovulation, progesterone is released, which inhibits FSH and LH. | FSH: egg matures, oestrogen released ; High oestrogen triggers LH surge ; → LH causes ovulation ; Progesterone inhibits FSH and LH | Saying oestrogen causes ovulation ; Listing hormones without links between them |  | Explain means link each hormone to the next. One mark for each link in the sequence.
+EXAM2#biology-u15-83-e2@2: Explain, using the graph, why ovulation happens at about day 14. | 2 | Oestrogen peaks just before day 14 and triggers the LH surge. LH peaks at day 14, and LH causes ovulation. | Oestrogen peaks before day 14, triggering LH ; → LH peaks at day 14, causing ovulation | Saying FSH peaks cause ovulation ; Giving the day without a reason |  | Explain means use the graph to give reasons. One mark for the oestrogen peak, one for LH causing ovulation.
+EXAM2#biology-u15-83-e3@1: Explain why the uterus lining breaks down at the end of a cycle in which no pregnancy happens. | 2 | With no pregnancy, progesterone falls. Progesterone maintains the lining, so when it falls the lining breaks down. | Progesterone falls ; → So the lining is no longer maintained and breaks down | Saying oestrogen breaks down the lining ; Saying LH causes menstruation |  | Explain means give the cause. One mark for progesterone falling, one for linking it to the lining.
+EV: established | FSH stimulates follicle development and the follicles release estrogen; a high level of estrogen causes a rapid rise in LH, which causes ovulation; progesterone inhibits FSH and LH release; FSH is inhibited by progesterone and estradiol in the luteal phase; the endometrium degenerates as progesterone levels drop.
+T: Follicle | A small structure in the ovary in which an egg matures
+T: LH surge | The sudden rise in LH just before ovulation
+T: Inhibit | Reduce or stop the release of something
+Q: What does the follicle release as the egg matures? | Oestrogen.
+Q: What triggers the LH surge? | A high level of oestrogen.
+Q: What does the LH surge cause? | Ovulation.
+Q: Which two hormones does progesterone inhibit? | FSH and LH.
+Q: What happens to the lining when progesterone falls? | It breaks down.
+Q: On the graph, which hormone peaks at day 14? | LH.
+Q: When is progesterone highest? | In the second half of the cycle, at about day 21.
+SUM: FSH makes an egg mature; the follicle releases oestrogen (Higher).
+SUM: A high level of oestrogen triggers the LH surge, which causes ovulation.
+SUM: Progesterone maintains the lining and inhibits FSH and LH.
+SUM: When progesterone falls, the lining breaks down and FSH rises again.
+SUM: On a hormone graph, LH peaks at day 14, just after oestrogen peaks.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.4 "Hormones in human reproduction" (interactions and graphs: Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 43.4 "Hormonal Control of Human Reproduction": follicles release estrogen; high estrogen causes FSH and especially LH to rise rapidly; the LH spike causes ovulation; progesterone inhibits FSH and LH; the endometrium degenerates as progesterone drops | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-4-hormonal-control-of-human-reproduction
+
+## Contraception
+TIER: AI-checked
+S: Contraception lets people choose whether and when to have children. Some methods use hormones to stop eggs maturing; others stop sperm and egg meeting in other ways. This lesson covers how each method works and how to weigh one method against another.
+LV: GCSE · Foundation and Higher
+O: Describe how hormonal methods of contraception work
+O: Describe how non-hormonal methods of contraception work
+O: Evaluate methods of contraception, using data on how effective they are
+REQ: aqa-gcse-biology:4.5.3.5.b @1
+REQ: aqa-gcse-biology:4.5.3.5.c @1
+REQ: aqa-gcse-biology:4.5.3.5.c @2
+REQ: aqa-gcse-biology:4.5.3.5.a @3
+PRE: Hormones in human reproduction
+H: Hormonal methods @1
+HOOK: The hormones that control the menstrual cycle can be used to switch part of it off. How?
+P: **Contraception** means preventing pregnancy: a way of keeping fertility controlled. People can choose from a wide variety of methods, both **hormonal** and **non-hormonal**. Hormonal methods work by stopping eggs from maturing or being released, so there is no egg to fertilise.
+D: bio-gcse-hormonal-contraception
+- The **oral contraceptive** ("the pill") contains hormones that **inhibit FSH**. Without FSH, no eggs mature.
+- An **injection**, an **implant** under the skin or a **skin patch** releases **progesterone** slowly. This stops eggs maturing and being released, and one injection or implant works for **months or years**.
+!: "Hormonal contraception kills sperm." Hormonal methods act on the woman's eggs, not on sperm: they stop eggs maturing or being released.
+M1@1: How does the oral contraceptive prevent pregnancy? | It inhibits FSH, so no eggs mature | It kills sperm in the vagina | It blocks sperm reaching the uterus | It stops the lining building up | The pill contains hormones that inhibit FSH, so no eggs mature.
+SA1@1: Name the hormone released slowly by a contraceptive implant. | Progesterone. | Progesterone
+K: **Hormonal** methods: the **oral contraceptive** **inhibits FSH**, so no eggs mature; an **injection**, **implant** or **skin patch** releases **progesterone** slowly, for months or years.
+H: Non-hormonal methods @2
+P: Non-hormonal methods use no hormones. They stop sperm reaching an egg, kill sperm, stop an embryo implanting, or avoid sex when an egg could be fertilised.
+D: bio-gcse-non-hormonal-contraception
+- **Barrier methods**, like **condoms** and **diaphragms**, block sperm from getting to the egg.
+- An **intrauterine device** (IUD) is placed in the uterus. It stops an embryo from implanting; some types also release a hormone.
+- **Spermicides** are chemicals that kill sperm or stop them working.
+- **Abstaining**: not having sex around the time when an egg may be present in the oviduct.
+- **Surgical sterilisation**: an operation on a man or a woman that is permanent.
+!: "An IUD is a barrier method." An IUD doesn't block sperm: it stops an embryo implanting in the uterus.
+M2@2: How do condoms prevent pregnancy? | They stop sperm reaching the egg | They stop eggs from maturing | They stop an embryo implanting | They inhibit FSH and LH | Condoms are a barrier method: they block sperm from reaching the egg.
+SA2@2: Describe how an intrauterine device prevents pregnancy. | It stops an embryo implanting in the uterus; some types release a hormone. | Stops an embryo implanting ; Some release a hormone
+K: **Non-hormonal**: **barrier methods** (**condoms**, **diaphragms**) block sperm; an **IUD** stops implantation; **spermicides** kill sperm; **abstaining** around ovulation; **sterilisation** is permanent.
+H: Evaluating the methods @3
+P: To evaluate a method, weigh up how well it works against its drawbacks. One measure of how well it works is the failure rate: the percentage of women using it who become pregnant within a year, in typical use.
+D: bio-gcse-contraception-failure
+- The **implant** fails in under 1% of women a year, and lasts for months or years, so there is nothing to remember each day.
+- The **injection** fails in 3%, and the **pill or patch** in 8%: the pill has to be taken regularly.
+- **Barrier methods** fail in 15 to 24%, the highest of these.
+- **Sterilisation** fails in under 1%, but it is **permanent**, so it only suits people who don't want children in future.
+- **Abstaining** around ovulation needs no hormones or devices, but it fails more often, in 12 to 25%.
+!: "The best method is the one with the lowest failure rate." Evaluate means weighing several points: effectiveness, how long it lasts, whether it can be reversed, and what suits the person.
+M3@3: Which method in the chart has the highest failure rate? | Barrier methods | The implant | The injection | The pill or patch | Barrier methods fail in 15 to 24% of women a year, the highest in the chart.
+NUM1@3: In a group of 200 women using the pill for a year, 8% become pregnant. How many women is that? | 16 | 0 | women | 8% of 200 = 0.08 × 200 = 16.
+SA3@3: Give one advantage and one disadvantage of sterilisation. | Advantage: it fails in under 1% of cases. Disadvantage: it is permanent. | Very effective, under 1% fail ; It is permanent
+K: To **evaluate**, compare **failure rates** (implant and sterilisation under 1%; barrier 15 to 24%) and other points, such as how long it lasts and whether it is **permanent**.
+EXAM2#biology-u15-84-e1@1: Explain how the oral contraceptive prevents pregnancy. | 2 | It contains hormones that inhibit FSH. So no eggs mature, and there is no egg to fertilise. | Hormones inhibit FSH ; → So no eggs mature | Saying it kills sperm ; Saying it blocks sperm |  | Explain means give how it works and the result. One mark each.
+EXAM3#biology-u15-84-e2@2: Describe three non-hormonal methods of contraception and how each one works. | 3 | Condoms are a barrier method that stops sperm reaching the egg. Spermicides kill sperm. An intrauterine device stops an embryo implanting. | Barrier (condom or diaphragm): stops sperm reaching egg ; Spermicide: kills sperm ; IUD: stops implantation | Naming the pill or implant as non-hormonal ; Naming methods without how they work |  | Describe means name each method and say how it works. One mark for each method with its action.
+EXAM4#biology-u15-84-e3@3: Evaluate the use of a contraceptive implant compared with condoms. | 4 | The implant fails in under 1% of women a year, but barrier methods such as condoms fail in 15 to 24%. The implant lasts for months or years, so there is nothing to remember. But the implant uses hormones, while condoms don't. Overall, the implant is more effective. | Implant under 1% vs barrier 15 to 24% ; Implant lasts months or years ; Condoms use no hormones ; Overall judgement, implant more effective | Only describing one method ; No conclusion |  | Evaluate means give points for both and reach a judgement. Up to three marks for points, one for the conclusion.
+EV: established | Hormonal methods use synthetic progesterone, sometimes with estrogen, to stop FSH and LH being released so no egg is available; barrier methods block sperm; IUDs prevent implantation; spermicides kill sperm; sterilisation is permanent. Typical-use failure rates over 12 months: implant under 1%, injection 3%, oral, patch or ring 8%, barrier 15 to 24%, natural family planning 12 to 25%, sterilisation under 1%.
+T: Contraception | Preventing pregnancy
+T: Oral contraceptive | A pill containing hormones that inhibit FSH
+T: Implant | A small device under the skin that releases progesterone slowly
+T: Barrier method | A method, such as a condom, that stops sperm reaching an egg
+T: Intrauterine device | A device in the uterus that stops an embryo implanting
+T: Spermicide | A chemical that kills sperm
+T: Sterilisation | A permanent operation that prevents pregnancy
+T: Failure rate | The percentage of women using a method who become pregnant in a year
+Q: Which hormone does the oral contraceptive inhibit? | FSH.
+Q: Which hormone does an implant release? | Progesterone.
+Q: How long can an implant or injection work? | Months or years.
+Q: Name two barrier methods. | Condoms and diaphragms.
+Q: How does an IUD prevent pregnancy? | It stops an embryo implanting.
+Q: What do spermicides do? | Kill or disable sperm.
+Q: Which method is permanent? | Sterilisation.
+Q: Which methods in the chart fail most often? | Barrier methods.
+SUM: Contraception uses hormonal and non-hormonal methods.
+SUM: The pill inhibits FSH; implants, injections and patches release progesterone for months or years.
+SUM: Barrier methods block sperm; IUDs stop implantation; spermicides kill sperm.
+SUM: Sterilisation is permanent; abstaining avoids sex around ovulation.
+SUM: To evaluate, compare failure rates and other points such as permanence.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.5 "Contraception" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 43.5 "Human Pregnancy and Birth", Contraception and Birth Control and Table 43.3: how each method works, and failure rates in typical use over 12 months | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-5-human-pregnancy-and-birth
+
+## Treating infertility
+TIER: AI-checked
+S: Some couples can't conceive a baby. The same hormones that control the menstrual cycle can be given as medicines to help. This Higher-tier lesson covers fertility drugs and IVF, and why fertility treatment is hard on the people who have it.
+LV: GCSE · Higher
+O: Explain how FSH and LH are used in a fertility drug (Higher)
+O: Describe the steps of IVF treatment (Higher)
+O: Evaluate fertility treatment, including its drawbacks (Higher)
+REQ: aqa-gcse-biology:4.5.3.6.a @1
+REQ: aqa-gcse-biology:4.5.3.6.b @1
+REQ: aqa-gcse-biology:4.5.3.6.c @2
+REQ: aqa-gcse-biology:4.5.3.6.d @3
+PRE: Hormones in human reproduction
+H: Fertility drugs (Higher) @1
+HOOK: If a woman's eggs don't mature, she can't become pregnant. Which hormones could fix that?
+P: One cause of **infertility** is that a woman doesn't release enough of the hormones that make eggs mature. Hormones are used in modern reproductive technologies to treat this.
+D: bio-gcse-fertility-drug
+- **FSH and LH** are **given** to the woman as a "**fertility drug**".
+- FSH makes **eggs mature**, and LH makes them be released.
+- She can then become pregnant naturally, through sex: this gives a **pregnancy** without any laboratory step.
+!: "Fertility drugs fertilise the egg." The drug only makes eggs mature and be released. Fertilisation still happens inside the body, by sperm.
+M1@1: Which two hormones are given in a fertility drug? | FSH and LH | Insulin and glucagon | Oestrogen and testosterone | ADH and thyroxine | A fertility drug contains FSH, which makes eggs mature, and LH, which makes them be released.
+SA1@1: Explain how a fertility drug helps a woman become pregnant. | It contains FSH and LH. FSH makes eggs mature and LH stimulates their release, so they can be fertilised. | FSH: eggs mature ; LH: eggs released
+K: A **fertility drug** contains **FSH and LH**: **eggs mature** and are released, so the woman may become pregnant naturally.
+H: IVF (Higher) @2
+P: **In vitro fertilisation** (IVF) means fertilisation outside the body, in a laboratory. It can help when, for example, eggs can't reach the uterus.
+D: bio-gcse-ivf-steps
+- **FSH and LH**: the mother is given these hormones, so several eggs mature at once.
+- **Eggs collected**: the eggs are removed from the mother.
+- **Fertilised**: in the laboratory, the eggs are mixed with sperm from the father.
+- **Embryos develop**: each fertilised egg divides to form an embryo.
+- **Inserted**: when the embryos are still tiny balls of cells, one or two of them are placed into the mother's uterus.
+!: "In IVF the baby grows in the laboratory." Only fertilisation and the first few days happen in the laboratory. The embryo then develops in the mother's uterus.
+M2@2: Where are the eggs fertilised in IVF? | In a laboratory | In the mother's uterus | In the mother's ovary | In the mother's oviduct | In IVF, the eggs are collected and fertilised by sperm in a laboratory.
+M3@2: Why is the mother given FSH and LH at the start of IVF? | So several eggs mature | So the uterus lining breaks down | So sperm can swim faster | So the embryo is inserted | FSH and LH make several eggs mature, so several can be collected.
+SA2@2: Describe what happens to the embryos at the end of IVF. | Once each has become a small ball of cells, one or two embryos are placed in the mother's uterus. | One or two embryos ; Placed in the uterus
+K: IVF: **FSH and LH** → several eggs mature → **eggs collected** → **fertilised** by sperm in a laboratory → **embryos develop** → one or two **inserted** into the uterus.
+H: Drawbacks of fertility treatment (Higher) @3
+P: Fertility treatment lets a woman try for a baby who is biologically her own. But it has drawbacks that people weigh up before starting:
+D: bio-gcse-ivf-drawbacks
+- It is very **stressful**, both emotionally and physically.
+- It has **low success rates**: many treatments don't lead to a baby.
+- It can lead to **multiple births**, such as twins, and these are a risk to both the mother and the babies. Inserting fewer embryos lowers this risk, but makes success less likely.
+!: "IVF always works." Success rates are not high, and couples may have several attempts.
+M4@3: Why can IVF lead to twins or triplets? | More than one embryo may be inserted | FSH makes eggs split in two | Sperm fertilise one egg twice | LH makes the uterus larger | One or two embryos are inserted, and more than one may develop, giving a multiple birth.
+SA3@3: Give two drawbacks of fertility treatment. | It is emotionally and physically stressful, success rates are not high, and it can cause multiple births. | Stressful ; Low success rates ; Multiple births
+K: Fertility treatment drawbacks: **stressful**, **low success rates**, risk of **multiple births**.
+EXAM2#biology-u15-85-e1@1: Explain how a fertility drug can treat infertility in a woman. | 2 | The drug contains FSH and LH. FSH makes eggs mature and LH stimulates their release, so they can be fertilised and she can become pregnant. | Contains FSH and LH ; → Eggs mature and are released | Saying the drug fertilises eggs ; Naming oestrogen or progesterone |  | Explain means say how it works. One mark for the hormones, one for their effect.
+EXAM4#biology-u15-85-e2@2: Describe the steps of IVF treatment. | 4 | The mother is given FSH and LH so several eggs mature. The eggs are collected and fertilised by the father's sperm in a laboratory. The fertilised eggs develop into embryos. The doctor inserts one or two embryos into her uterus. | FSH and LH given, eggs mature ; Eggs collected ; Fertilised by sperm in a laboratory ; Embryos inserted into the uterus | Saying the baby grows in the laboratory ; Missing the hormone step |  | Describe means give the steps in order. One mark for each step.
+EXAM4#biology-u15-85-e3@3: Evaluate the use of IVF to treat infertility. | 4 | IVF lets a woman try for a baby who is biologically her own. However, it is very stressful, emotionally and physically, and many treatments fail, so success rates are low. Multiple births can happen, putting the mother and babies at risk. Overall, it is worthwhile for some couples, but they need to weigh up the risks. | Lets her try for her own baby ; Stressful ; Low success rates or multiple births risky ; Judgement | Only giving drawbacks ; No conclusion |  | Evaluate means give points for and against and reach a judgement. Up to three marks for points, one for the conclusion.
+EV: established | The specification states that a fertility drug containing FSH and LH can be given to a woman, and describes the steps of IVF and its drawbacks: stress, low success rates and multiple births.
+EV: established | In IVF, eggs collected after hormonal treatment are fertilised outside the body and one or more embryos are placed in the uterus; the procedures can result in multiple births.
+T: Infertility | Being unable to conceive a baby
+T: Fertility drug | A medicine containing FSH and LH that makes eggs mature and be released
+T: IVF | In vitro fertilisation: fertilising eggs outside the body, in a laboratory
+T: Embryo | The ball of cells that develops from a fertilised egg
+T: Multiple birth | Having more than one baby at once, such as twins
+Q: Which hormones does a fertility drug contain? | FSH and LH.
+Q: What does IVF stand for? | In vitro fertilisation.
+Q: Where are eggs fertilised in IVF? | In a laboratory.
+Q: Why is the mother given FSH and LH in IVF? | So several eggs mature.
+Q: How many embryos are usually inserted? | One or two.
+Q: Give three drawbacks of fertility treatment. | Stressful, low success rates, multiple births.
+SUM: A fertility drug of FSH and LH makes eggs mature and be released (Higher).
+SUM: In IVF, FSH and LH make several eggs mature, and the eggs are collected.
+SUM: The eggs are fertilised by sperm in a laboratory and develop into embryos.
+SUM: One or two of the embryos are then inserted into the uterus.
+SUM: Fertility treatment is stressful, has low success rates and can lead to risky multiple births.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.6 "The use of hormones to treat infertility" (Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 43.5 "Human Pregnancy and Birth", Infertility: in IVF, eggs are collected after hormonal treatment, fertilised outside the body, and embryos are placed in the uterus; the procedures can result in multiple births | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-5-human-pregnancy-and-birth
+
+## Adrenaline and thyroxine
+TIER: AI-checked
+S: Two more hormones prepare the body for action and keep it ticking over. Adrenaline gets you ready to face danger in seconds; thyroxine sets how fast your body's chemical reactions run, day in, day out. This Higher-tier lesson covers what each one does and how thyroxine is kept at the right level by negative feedback.
+LV: GCSE · Higher
+O: Explain the role of adrenaline in the 'fight or flight' response (Higher)
+O: Explain the role of thyroxine in metabolism, growth and development (Higher)
+O: Explain how thyroxine levels are controlled by negative feedback (Higher)
+REQ: aqa-gcse-biology:4.5.3.7.a @1
+REQ: aqa-gcse-biology:4.5.3.7.b @1
+REQ: aqa-gcse-biology:4.5.3.7.c @2
+REQ: aqa-gcse-biology:4.5.3.7.d @3
+PRE: The endocrine system
+H: Adrenaline (Higher) @1
+HOOK: A loud bang behind you: your heart pounds and you are ready to run before you have even thought about it. What's going on?
+P: When you are frightened or stressed, your **adrenal glands**, which sit on top of the kidneys, release the hormone **adrenaline** into the blood.
+D: bio-gcse-adrenaline-effects
+- Adrenaline makes the **heart rate increase**, and breathing gets faster.
+- This delivers **more oxygen and glucose** to the muscles and brain.
+- With more oxygen and glucose, muscle cells can respire faster and release more energy, so the body is ready to fight or run away: the **'fight or flight'** response.
+!: "Adrenaline is only released during exercise." Adrenaline is released when you are afraid or stressed, preparing you for action before you start moving.
+M1@1: Which glands release adrenaline? | The adrenal glands | The thyroid gland | The pituitary gland | The pancreas | Adrenaline is released by the adrenal glands, which sit on top of the kidneys.
+SA1@1: Explain how adrenaline prepares the body for 'fight or flight'. | It increases the heart rate, so more oxygen and glucose reach the brain and muscles. | Increases heart rate ; More oxygen and glucose to brain and muscles
+K: In fear or stress, the **adrenal glands** release **adrenaline**: **heart rate increases**, delivering **more oxygen and glucose** to the muscles and brain, for **'fight or flight'**.
+H: Thyroxine (Higher) @2
+P: **Thyroxine** is made by the **thyroid** gland in the neck. It stimulates the **basal metabolic rate**: how quickly the body's chemical reactions happen when it is at rest. Thyroxine increases the amount of energy that cells release.
+D: bio-gcse-endocrine-glands
+P: Thyroxine is also important for normal **growth and development**. On the diagram, find the **thyroid** in the neck and an **adrenal gland** on top of each kidney. The **pituitary gland** in the head controls the thyroid; the **pancreas**, each **ovary** and the **testes** make other hormones.
+!: "Thyroxine is made by the pituitary gland." Thyroxine comes from the thyroid. The pituitary releases a different hormone, TSH, which controls the thyroid.
+M2@2: What does thyroxine stimulate? | The basal metabolic rate | The heart rate in danger | The release of an egg | The reabsorption of water | Thyroxine stimulates the basal metabolic rate: the rate of the body's chemical reactions at rest.
+SA2@2: Give two roles of thyroxine in the body. | It stimulates the basal metabolic rate, and it is important for growth and development. | Stimulates basal metabolic rate ; Growth and development
+K: **Thyroxine**, from the **thyroid**, stimulates the **basal metabolic rate** and is important for **growth and development**.
+H: Controlling thyroxine (Higher) @3
+P: The thyroxine level is kept steady by **negative feedback**, through a second hormone called **TSH**, released by the pituitary gland.
+D: bio-gcse-thyroxine-feedback
+- **Thyroxine low**: the level of thyroxine in the blood falls.
+- **TSH released**: the pituitary gland releases more TSH.
+- **Thyroxine released**: TSH stimulates the thyroid to release more thyroxine.
+- **Back to normal**: as thyroxine rises to normal, the pituitary releases less TSH, so the thyroid releases less thyroxine.
+P: It also works the other way round: if thyroxine is too high, less TSH is released, so less thyroxine is made.
+!: "Negative feedback means the hormone always goes down." Negative feedback reverses any change: it brings a low level up and a high level down, back to normal.
+M3@3: The thyroxine level falls. What happens next? | The pituitary releases more TSH | The thyroid stops making thyroxine | The adrenal glands release TSH | The pituitary releases less TSH | When thyroxine falls, the pituitary releases more TSH, which stimulates the thyroid.
+SA3@3: Explain what happens when the thyroxine level is too high. | The pituitary releases less TSH, so the thyroid releases less thyroxine, and the level falls back to normal. | Less TSH released ; Thyroid releases less thyroxine
+K: **Negative feedback**: **thyroxine low** → pituitary releases **TSH** → thyroid releases thyroxine → **back to normal** → less TSH.
+EXAM3#biology-u15-86-e1@1: Explain how adrenaline prepares the body for 'fight or flight'. | 3 | In fear or stress, the adrenal glands release adrenaline. It increases the heart rate. This delivers more oxygen and glucose to the muscles and brain, so muscle cells can respire faster. | Released by adrenal glands in fear or stress ; Increases heart rate ; → More oxygen and glucose to brain and muscles | Saying adrenaline comes from the pituitary ; Saying it lowers heart rate |  | Explain means link each effect to the next. One mark for each step.
+EXAM2#biology-u15-86-e2@2: Describe the roles of thyroxine in the body. | 2 | The thyroid gland releases thyroxine, which stimulates the basal metabolic rate. It is also important for growth and development. | Stimulates basal metabolic rate ; Important for growth and development | Saying thyroxine is made by the pituitary ; Confusing it with adrenaline |  | Describe means state what it does. One mark for each role.
+EXAM4#biology-u15-86-e3@3: Explain how negative feedback keeps the level of thyroxine in the blood steady. | 4 | When the thyroxine level falls, the pituitary gland releases TSH. TSH stimulates the thyroid to release thyroxine. As thyroxine returns to normal, less TSH is released. So the change is reversed. | Thyroxine low, pituitary releases TSH ; TSH stimulates the thyroid ; → Thyroid releases thyroxine ; Less TSH when back to normal | Saying the thyroid releases TSH ; Not saying how the response stops |  | Explain means give each step and how it links to the next. One mark for each step.
+EV: established | Epinephrine (adrenaline) from the adrenal medulla is released in response to stress, preparing the body for fight or flight; it increases heart rate, breathing rate, blood pressure and blood glucose.
+EV: established | The thyroid makes thyroxine, which increases the rate of ATP production and maintains metabolism; TSH from the anterior pituitary stimulates its release; hormone release is regulated by negative feedback.
+T: Adrenaline | A hormone from the adrenal glands that prepares the body for 'fight or flight'
+T: Fight or flight | The body's response that prepares it to face or escape danger
+T: Thyroxine | A hormone from the thyroid gland that stimulates the basal metabolic rate
+T: Basal metabolic rate | How quickly the body's chemical reactions happen at rest
+T: TSH | A hormone from the pituitary gland that stimulates the thyroid
+T: Negative feedback | A change triggers a response that reverses it, back to normal
+Q: Where is adrenaline made? | In the adrenal glands.
+Q: When is adrenaline released? | In times of fear or stress.
+Q: What does adrenaline do to the heart rate? | Increases it.
+Q: Why does adrenaline help in danger? | More oxygen and glucose reach the brain and muscles.
+Q: Which gland makes thyroxine? | The thyroid.
+Q: What does thyroxine stimulate? | The basal metabolic rate.
+Q: Which hormone stimulates the thyroid? | TSH, from the pituitary gland.
+Q: How is the thyroxine level controlled? | By negative feedback.
+SUM: In fear or stress, the adrenal glands release adrenaline (Higher).
+SUM: Adrenaline increases heart rate, delivering more oxygen and glucose to the muscles and brain.
+SUM: Thyroxine from the thyroid stimulates the basal metabolic rate and matters for growth and development.
+SUM: When thyroxine is low, the pituitary releases TSH, which stimulates the thyroid.
+SUM: Thyroxine is kept steady by negative feedback.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.7 "Negative feedback" (Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 37.5 "Endocrine Glands": the adrenal medulla releases epinephrine in response to stress, increasing heart rate and blood glucose; the thyroid makes thyroxine, which increases ATP production; TSH from the pituitary stimulates the thyroid; negative feedback regulates hormone release | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
+
+## Sampling with quadrats and transects
+TIER: AI-checked
+S: This is the ninth required practical in GCSE Biology: estimating the population of a common plant, then finding out how a factor such as light affects where it grows. You can't count every daisy in a field, so ecologists count them in small sample areas and scale up. This lesson covers random sampling with quadrats, estimating a population, sampling along a transect, using mean, median and mode, and evaluating fieldwork.
+LV: GCSE · Foundation and Higher
+O: Describe how to use random sampling with quadrats to estimate the population of a plant species, and calculate the estimate
+O: Describe how to use a transect to investigate how a factor affects the distribution of a species
+O: Calculate the mean, median and mode of sample data, and evaluate a field investigation
+REQ: aqa-gcse-biology:4.7.2.1.RP9 @1,2,3
+H: Estimating a population @1
+HOOK: A school field is covered in daisies. Counting them all would take days. How could you get a good estimate in under an hour?
+P: A **quadrat** is a square frame, often 0.5 m × 0.5 m, that marks out a small area of ground. You count the plants of one species inside it. By counting in several quadrats, you can estimate the **population**, the number of that species in the whole area.
+P: The quadrats must be placed **at random**. If you chose where to put them, you might pick spots with more plants, or fewer, without meaning to: the sample would be **biased**. Random placement gives every part of the area the same chance of being sampled.
+D: bio-gcse-random-quadrats
+- Lay two **tape measures** at right angles along two sides of the area.
+- Use **random numbers**, from a random number generator or numbers drawn from a bag, as **coordinates** along the two tapes.
+- Place the quadrat at those coordinates and **count** the plants of your species inside it.
+- Repeat for **many quadrats**, for example 10 or more. The more quadrats, the more representative the sample.
+P: To estimate the population, scale up from the area you sampled to the whole area:
+E: estimated population = (total area ÷ area sampled) × number counted
+D: bio-gcse-population-estimate
+X: A field is 20 m × 30 m. A student counted 45 daisies in 10 quadrats, each 0.5 m × 0.5 m. Estimate the number of daisies in the field.
+> Total area = 20 × 30 = 600 m^{2}.
+> Area of one quadrat = 0.5 × 0.5 = 0.25 m^{2}, so the area sampled = 10 × 0.25 = 2.5 m^{2}.
+> Total area ÷ area sampled = 600 ÷ 2.5 = 240.
+> Estimated population = 240 × 45 = 10800 daisies.
+!: "Put the quadrats where there are plenty of plants, so you get good results." That would bias the sample and overestimate the population. Quadrats must be placed at random.
+ALT: analogy | Estimating a population with quadrats is like tasting soup. You don't drink the whole pot: you stir it and taste a few random spoonfuls. If the spoonfuls are random, they tell you about the whole pot.
+M1@1: Why are quadrats placed at random positions? | So the sample is not biased by where you choose to look | So that every quadrat contains some of the plants | So the quadrats are spaced exactly evenly apart | So fewer quadrats are needed to finish the survey | Random positions stop you choosing spots with more, or fewer, plants than average, so the sample represents the whole area.
+NUM1@1: In a 400 m² field, 20 daisies were counted in quadrats covering a total of 2 m². Estimate the population of daisies. | 4000 | 0 | daisies | 400 ÷ 2 = 200, and the estimated population = 200 × 20 = 4000.
+K: Place **quadrats at random**, using **random coordinates**, to avoid **bias**. Estimated population = (**total area ÷ area sampled**) × **number counted**.
+H: Sampling along a transect @2
+P: Random sampling tells you **how many** plants there are. To find out how the **distribution** of a species changes across an area, for example from shade into open ground, you use a **transect**.
+P: A transect is a line across the area, marked with a long tape measure. You place quadrats along it at **regular intervals**, for example every 2 m, rather than at random, because you want to see how things change from one end to the other.
+D: bio-gcse-transect-method
+- Lay the tape in a straight line from one habitat to another, for example from the base of a tree out into open grass.
+- Place a quadrat against the tape at the start, and count the plants of your species inside it.
+- Measure the **factor** you are investigating at the same spot, for example light intensity with a **light meter**.
+- Move the quadrat along by the same distance each time, and repeat to the end of the tape.
+P: For plants that are hard to count one by one, such as grass, estimate the **percentage cover** instead: the percentage of the quadrat's area the plant covers.
+P: Plot the number of plants, or percentage cover, against the factor you measured, such as light intensity. If the number of plants rises as light intensity rises, there is a **positive correlation**. But other factors, such as soil moisture, may also change along the transect, so a correlation doesn't prove that light is the cause.
+!: "A transect uses random sampling, like the population survey." A transect places quadrats at regular intervals along a line, so you can see how the species changes across the area.
+MS2@2: Which of these are part of using a transect? | A tape measure laid in a straight line ; Quadrats placed at regular intervals ; Measuring a factor such as light at each quadrat | Quadrats placed at random coordinates ; Counting every plant in the whole area ; Measuring light intensity only at the start | A transect is a line with quadrats at regular intervals; the factor is measured at every quadrat to see how it relates to the number of plants.
+M2@2: Along a transect, daisies became more common as light intensity increased. Why can't you be sure light caused this? | Other factors may also change along the transect | Light intensity can't be measured accurately | Daisies don't need light to grow | A transect can only show the population size | Soil moisture, temperature or trampling might also change from the tree to the open grass, so the correlation alone doesn't prove light is the cause.
+K: A **transect** is a line with quadrats at **regular intervals**. Count the plants and measure the **factor** at each one. A **correlation** doesn't prove the factor is the cause.
+H: Averages and evaluation @3
+P: Counts from several quadrats can be summarised with an average:
+- The **mean** is the total divided by the number of values.
+- The **median** is the middle value when the values are put in order.
+- The **mode** is the value that appears most often.
+X: A student counted plants in ten quadrats: 3, 5, 0, 4, 5, 2, 6, 5, 1 and 4. Find the mean, median and mode.
+> Mean: total = 3 + 5 + 0 + 4 + 5 + 2 + 6 + 5 + 1 + 4 = 35, and 35 ÷ 10 = 3.5 plants per quadrat.
+> Median: in order, the values are 0, 1, 2, 3, 4, 4, 5, 5, 5, 6. The middle two are 4 and 4, so the median is 4.
+> Mode: 5 appears three times, more than any other value, so the mode is 5.
+NUM2@3: Plants were counted in five quadrats: 2, 7, 4, 4 and 8. Calculate the mean number per quadrat. | 5 | 0 | plants | Total = 2 + 7 + 4 + 4 + 8 = 25; mean = 25 ÷ 5 = 5 plants per quadrat.
+P: When you evaluate fieldwork, think about:
+- **Sample size**: a few quadrats may not represent the whole area. More quadrats give a better estimate.
+- **Plants on the edge** of a quadrat: decide a rule, such as counting only plants more than half inside, and use it every time.
+- **Identification**: mistaking a similar plant for your species would change the counts.
+- **Uneven areas**: if the plants grow in patches, random quadrats may miss or hit the patches by chance, so more quadrats are needed.
+- **Changing conditions**: light intensity changes with clouds and time of day, so readings along a transect should be taken as close together in time as possible.
+!: "The mean, median and mode are always the same number." They are often different. In the example, the mean was 3.5, the median 4 and the mode 5.
+SA1@3: Suggest two ways to make an estimate of a plant population more accurate. | Use more quadrats, placed at random, so the sample is more representative of the whole area. Use a clear rule for plants on the edge of a quadrat, such as counting only plants more than half inside, and apply it every time. | Use more quadrats (placed at random) ; A clear rule for plants on the edge of a quadrat
+M3@3: Counts in six quadrats were 1, 3, 3, 4, 6 and 7. What is the median? | 3.5 | 3.0 | 4.0 | 5.0 | In order, the middle two values are 3 and 4, so the median is (3 + 4) ÷ 2 = 3.5.
+K: **Mean** = total ÷ number; **median** = middle value; **mode** = most common. Improve with **more quadrats**, a rule for **edge plants**, and careful **identification**.
+EXAM2#biology-u15-50-e1@1: Explain why quadrats should be placed at random when estimating a population. | 2 | Placing quadrats at random avoids bias, because you can't choose spots with more or fewer plants than average. So the sample is representative of the whole area. | It avoids bias (not choosing where to sample) ; → So the sample represents the whole area | Saying "to make it fair" without explaining ; Not linking random placement to a representative sample |  | Explain means give the reason. One mark for avoiding bias, one for linking it to a sample that represents the whole area.
+EXAM3#biology-u15-50-e2@1: Calculate the estimated population of buttercups in a field 40 m × 25 m, if 30 buttercups were counted in 10 quadrats each measuring 0.5 m × 0.5 m. | 3 | Total area = 40 × 25 = 1000 m². Area sampled = 10 × 0.25 = 2.5 m². 1000 ÷ 2.5 = 400, so the estimated population = 400 × 30 = 12000 buttercups. | Total area = 1000 m² ; Area sampled = 2.5 m² ; Estimated population = (1000 ÷ 2.5) × 30 = 12000 | Using the area of one quadrat instead of all ten ; Multiplying by the area sampled instead of dividing |  | Three steps, a mark each: the total area, the area sampled by all the quadrats, then scale up the count.
+EXAM3#biology-u15-50-e3@2: Describe how a student could use a transect to investigate how light intensity affects the number of daisies from the base of a tree into open grass. | 4 | Lay a tape measure in a straight line from the base of the tree into the open grass. Place a quadrat against the tape at the start and count the daisies in it. Measure the light intensity at the quadrat with a light meter. Move the quadrat along the tape at regular intervals, for example every 2 m, counting daisies and measuring light intensity each time, then plot the number of daisies against light intensity. | Tape measure laid from the tree into the open grass ; Quadrats placed at regular intervals along the tape ; Count the daisies in each quadrat ; Measure light intensity at each quadrat with a light meter | Placing the quadrats at random ; Not measuring light at each quadrat ; Not saying how the quadrats are spaced |  | Describe means give the steps in order. Examiners look for the line, regular intervals, counting, and measuring light at every quadrat.
+EV: established | Ecologists estimate population size by counting individuals in quadrats placed at random locations and scaling up to the whole habitat, and use transects with quadrats at intervals to study how distribution changes across an area.
+T: Quadrat | A square frame used to mark out a sample area for counting organisms
+T: Transect | A line across an area, along which quadrats are placed at regular intervals
+T: Random sampling | Choosing sample positions by chance, so the sample is not biased
+T: Population | The number of individuals of one species in an area
+T: Distribution | Where a species is found in an area
+T: Median | The middle value when a set of values is put in order
+Q: Why are quadrats placed at random? | To avoid bias, so the sample represents the whole area.
+Q: How do you choose random positions for quadrats? | Use random numbers as coordinates along two tapes at right angles.
+Q: Give the equation for estimating a population. | (Total area ÷ area sampled) × number counted.
+Q: What is a transect used for? | Seeing how a species' distribution changes across an area.
+Q: How are quadrats placed along a transect? | At regular intervals.
+Q: What is the mode? | The value that appears most often.
+Q: What can you use for plants that are hard to count? | Percentage cover.
+Q: Why doesn't a correlation along a transect prove cause? | Other factors may change along the transect too.
+SUM: Place quadrats at random, using random coordinates, so the sample isn't biased.
+SUM: Estimated population = (total area ÷ area sampled) × number counted.
+SUM: A transect has quadrats at regular intervals along a line; count the plants and measure a factor such as light at each.
+SUM: Mean = total ÷ number of values; median = middle value; mode = most common value.
+SUM: More quadrats, a rule for edge plants and careful identification improve the results; a correlation doesn't prove cause.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.1 "Levels of organisation": transects and quadrats, mean, median and mode, and required practical activity 9 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Field investigations": random quadrats placed with numbered coordinates along two tapes at right angles, scaling up to estimate a population, and a transect from a tree into open ground with a light meter | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 45.1 "Population Demography": multiple quadrat samples at random locations are used to estimate population size and density | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/45-1-population-demography
+
+## Temperature and the decay of milk
+TIER: AI-checked
+S: This is the tenth required practical in GCSE Biology (biology only): finding out how temperature affects the rate of decay of milk, by following the fall in pH. Real milk takes days to go sour, so the practical speeds things up with an enzyme, lipase, and uses an indicator that changes colour as the milk turns acidic. This lesson explains what is happening, how to carry out the practical and calculate rates, and how to explain and evaluate the results.
+LV: GCSE · Foundation and Higher (biology only)
+O: Explain why the pH of milk falls as it decays, and why lipase and an indicator are used in the practical
+O: Describe the method, and calculate mean times and rates of reaction from the results
+O: Explain the effect of temperature on the rate, and evaluate the investigation
+REQ: aqa-gcse-biology:4.7.2.3.RP10 @1,2,3
+PRE: Enzymes
+PRE: Digestive enzymes and bile
+H: Why milk turns acidic @1
+HOOK: Milk left out on a warm day goes sour much faster than milk in the fridge. What is happening in the milk, and how could you measure how fast it happens?
+P: **Decay** is the breakdown of dead material by **decomposers**, mainly bacteria and fungi. The rate of decay depends on **temperature**, **water** and the **availability of oxygen**. Decomposers use enzymes to break down the material, so, like other enzyme reactions, decay is faster when it is warmer, up to a point.
+P: When milk decays naturally, bacteria in it turn the sugar in the milk into **lactic acid**, so the **pH falls** and the milk tastes sour. This takes too long to watch in a lesson, so the practical uses a **model**. You investigate **fresh** milk, not milk that is already sour, and add the enzyme **lipase** to it, measuring the fall in pH as the milk changes.
+D: bio-gcse-milk-chemistry
+P: Milk contains fat. As the Digestive enzymes and bile lesson explained, lipase breaks fat down into **fatty acids** and glycerol. The fatty acids make the mixture more acidic, so the pH falls, as it does in real decay.
+P: To see the pH change, the practical uses an **indicator** called **cresol red**:
+- **Sodium carbonate** solution is added first to make the mixture **alkaline**, and cresol red is **purple** in alkaline conditions.
+- As the fatty acids are made, the pH falls. When it drops below about pH 7.2, cresol red turns **yellow**.
+- So the **time taken for the mixture to turn yellow** shows how fast the reaction happened: the shorter the time, the faster the rate.
+!: "Lipase is a decomposer." Lipase is an enzyme, not an organism. It is used to model decay because it lowers the pH of milk quickly, as bacteria do slowly.
+!: "Milk goes sour because the fat turns into acid." In natural decay, bacteria turn the sugar in milk into lactic acid. In the practical, lipase turns the fat into fatty acids. Both lower the pH.
+M1@1: Why is sodium carbonate solution added to the milk at the start? | To make the mixture alkaline, so the indicator starts purple | To speed up the reaction catalysed by the lipase | To break down the fat in the milk into fatty acids | To kill any bacteria already present in the milk | The sodium carbonate makes the mixture alkaline, so cresol red starts purple. As fatty acids are made and the pH falls, it turns yellow.
+MS2@1: Which statements about the milk practical are correct? | Lipase breaks fat down into fatty acids and glycerol ; The fatty acids lower the pH ; Cresol red turns from purple to yellow as the pH falls | Lipase is a decomposer that feeds on the milk ; Cresol red turns purple as the pH falls ; The pH rises as the milk decays | Lipase is an enzyme that breaks fat into fatty acids and glycerol; the fatty acids lower the pH, so cresol red changes from purple to yellow.
+K: **Lipase** breaks **fat** into **fatty acids** and glycerol, so the **pH falls**. **Sodium carbonate** makes it alkaline at the start; **cresol red** goes from **purple** to **yellow**.
+H: The method and results @2
+D: bio-gcse-milk-method
+P: The method, with the reasons:
+- Put milk, a few drops of **cresol red** and **sodium carbonate** solution in one boiling tube: it turns purple. Put **lipase** solution in a second tube.
+- Stand both tubes in a **water bath** at the chosen temperature until their contents reach it. Check with a **thermometer** in the milk tube. Warming them first means the reaction starts at the right temperature.
+- Add a measured volume of lipase to the milk and **start the timer at once**.
+- **Stir** and record the time taken for the mixture to turn **yellow**.
+- Repeat at several other temperatures, for example **at least five** between 20 °C and 60 °C.
+P: The **independent variable** is the temperature. The **dependent variable** is the time taken to turn yellow, used to work out the rate. **Control variables** include the volumes of milk, lipase, sodium carbonate and indicator, and the type of milk.
+D: bio-gcse-milk-variables
+P: Repeat each temperature, or combine your results with other groups', and calculate a **mean** time. Then work out a rate for each temperature:
+E: rate = 1000 ÷ time
+X: In AQA's trial at 20 °C, three repeats took 365, 360 and 345 seconds to turn yellow. Calculate the mean time and the rate.
+> Mean time: total = 365 + 360 + 345 = 1070, and 1070 ÷ 3 = 356.7 seconds.
+> Rate = 1000 ÷ 356.7 = 2.8.
+D: bio-gcse-decay-graph
+P: Plot the **rate** against **temperature**. In AQA's trial, the rate was much higher at 35 °C and 45 °C than at 20 °C.
+!: "A longer time to turn yellow means more decay happened." Every tube changes colour at the same pH, so the same amount of change has happened. A longer time means the reaction was slower.
+NUM1@2: At 45 °C, three repeats took 16, 19 and 22 seconds to turn yellow. Calculate the mean time in seconds. | 19 | 0.05 | s | Total = 16 + 19 + 22 = 57 s; mean = 57 ÷ 3 = 19 s.
+M2@2: Why are the milk and lipase tubes put in the water bath before they are mixed? | So the reaction starts at the chosen temperature | So the lipase can break down the indicator first | So that the sodium carbonate can evaporate | So the milk turns yellow before the lipase is added | Warming both tubes first means that, as soon as they are mixed, the reaction runs at the temperature being tested.
+K: Warm milk and lipase separately in a **water bath**, mix and **time until yellow**. Use **mean times**; rate = **1000 ÷ time**; plot **rate against temperature**.
+H: Explaining and evaluating @3
+P: As the temperature rises, the lipase and fat molecules move faster and **collide more often**, so the reaction speeds up. This is why the rate was much higher at 35 °C than at 20 °C.
+P: But lipase is an enzyme, so at high temperatures its **active site** changes shape and it is **denatured**. Above its **optimum temperature** the rate falls. AQA suggests an optimum somewhere between about 35 °C and 45 °C for this practical, so testing temperatures above this should show the rate falling again.
+P: The same ideas explain real decay: decomposers grow and their enzymes work faster when it is warm, which is why food decays quickly at room temperature and slowly in a fridge.
+P: When you evaluate the investigation, think about:
+- **The end point**: the colour change from purple to yellow can be gradual, so deciding exactly when it is yellow is a judgement. Comparing with a tube of the yellow colour, or using a pH meter, makes it more objective.
+- **Temperature**: the mixture may cool or warm a little during the test, especially at temperatures far from room temperature.
+- **Fast reactions**: at higher temperatures the change takes only seconds, so small timing errors are a large fraction of the result.
+- **The model**: lipase acting on fat is a model of decay. Real decay of milk is caused by bacteria making lactic acid, so the results only show how temperature might affect real decay.
+!: "The hotter it is, the faster milk will decay." Only up to a point: at high temperatures enzymes are denatured, and decomposers can be killed, so the rate falls.
+SA1@3: Suggest one way to make the end point of the milk practical less of a judgement. | Compare each tube with a reference tube that is already the yellow colour, or use a pH meter to measure when the pH falls to a set value. | Compare with a reference tube of the yellow colour (or use a pH meter)
+M3@3: Why does the rate fall at temperatures well above the optimum? | The lipase is denatured, so its active site changes shape | The fat in the milk has been used up by the bacteria | The indicator stops working at high temperatures | The molecules move too slowly to collide often | Above the optimum, the enzyme's active site changes shape (it is denatured), so fat no longer fits and the rate falls.
+K: Warmer → more **collisions** → faster, up to the **optimum**; above it, lipase is **denatured**. The **colour end point** is a judgement, and lipase is only a **model** of decay.
+EXAM2#biology-u15-51-e1@1: Explain why the pH of the mixture falls after lipase is added to milk. | 2 | Lipase breaks down the fat in the milk into fatty acids and glycerol. The fatty acids are acidic, so the pH falls. | Lipase breaks down fat into fatty acids (and glycerol) ; → The fatty acids lower the pH | Saying the lipase is an acid ; Saying bacteria make lactic acid in this practical |  | Explain means give the reason. One mark for what lipase makes, one for linking the fatty acids to the fall in pH.
+EXAM3#biology-u15-51-e2@2: Calculate the mean time and the rate of reaction at 35 °C, if three repeats took 21 s, 22 s and 26 s to turn yellow. Use rate = 1000 ÷ time. | 3 | Total = 21 + 22 + 26 = 69 s, and the mean time = 69 ÷ 3 = 23 s. Rate of reaction = 1000 ÷ 23 = 43.5. | Total = 69 s ; Mean time = 69 ÷ 3 = 23 s ; Rate of reaction = 1000 ÷ 23 = 43.5 | Dividing by the wrong number of repeats ; Calculating time ÷ 1000 instead of 1000 ÷ time |  | Three steps, a mark each: add the repeats, divide by three, then use the mean to find the rate.
+EXAM2#biology-u15-51-e3@3: Explain why the indicator turns yellow sooner at 35 °C than at 20 °C. | 2 | At the higher temperature the lipase and fat molecules move faster and collide more often, so the fat is broken down into fatty acids faster. The pH falls faster, so the indicator turns yellow sooner. | Molecules move faster and collide more often at 35 °C ; → So the fat is broken down faster and the pH falls sooner | Saying the enzyme is denatured at 20 °C ; Saying the lipase is "more active" without explaining |  | Explain means give the reasons. One mark for faster-moving molecules colliding more, one for linking this to a faster fall in pH.
+EV: established | Decay is the breakdown of dead material by decomposers; its rate depends on temperature, water and oxygen; lipase breaks fats into fatty acids and glycerol, and enzymes are denatured above their optimum temperature.
+EV: established | In AQA's model of milk decay, lipase lowers the pH by producing fatty acids, shown by cresol red turning from purple to yellow below about pH 7.2; in natural decay the fall in pH is due to lactic acid made by bacteria.
+T: Decay | The breakdown of dead material by decomposers
+T: Decomposer | An organism, such as a bacterium or fungus, that breaks down dead material
+T: Lipase | An enzyme that breaks down fats into fatty acids and glycerol
+T: Indicator | A substance that changes colour with pH
+T: Lactic acid | The acid made when bacteria break down the sugar in milk, making it sour
+T: Denatured | Describes an enzyme whose active site has changed shape, so it no longer works
+Q: What does lipase break fat down into? | Fatty acids and glycerol.
+Q: Why does the pH fall in the milk practical? | The fatty acids made by lipase are acidic.
+Q: What colour is cresol red in alkaline and in acidic conditions? | Purple in alkaline; yellow below about pH 7.2.
+Q: Why is sodium carbonate added? | To make the mixture alkaline at the start.
+Q: What makes milk sour in natural decay? | Bacteria turn the sugar in milk into lactic acid.
+Q: How do you calculate the rate from the time? | Rate = 1000 ÷ time.
+Q: Why does the rate fall at very high temperatures? | The lipase is denatured.
+Q: Why is the end point a source of error? | The colour change can be gradual, so judging it is subjective.
+SUM: Natural decay of milk: bacteria make lactic acid and the pH falls; the practical models this with lipase.
+SUM: Lipase breaks fat into fatty acids and glycerol; the fatty acids lower the pH, turning cresol red from purple to yellow.
+SUM: Warm the milk and lipase separately, mix, and time how long the mixture takes to turn yellow; rate = 1000 ÷ time.
+SUM: Higher temperatures speed up the reaction, up to the optimum; above it, lipase is denatured and the rate falls.
+SUM: The colour end point is a judgement and lipase is only a model, so the results must be interpreted with care.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.3 "Decomposition" (biology only), section 4.2.2.1 (lipase) and required practical activity 10 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Decay": lipase as a model of milk decay, cresol red and sodium carbonate, the fall in pH in natural decay being due to lactic acid, a suggested optimum of 35 to 45 °C, and trial times at 20, 35 and 45 °C | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": lipases break down lipids into fatty acids | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperatures outside the optimal range affect the active site, and enzymes can denature | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+
+## Sexual and asexual reproduction
+TIER: AI-checked
+S: Some living things need a partner to reproduce; others can copy themselves. This lesson compares sexual reproduction, where two gametes fuse, with asexual reproduction, where one parent makes identical copies, and weighs up the advantages of each, including organisms such as fungi and strawberries that can do both.
+LV: GCSE · Foundation and Higher
+O: Describe sexual reproduction as the fusion of male and female gametes, and asexual reproduction as one parent making clones
+O: Explain why sexual reproduction produces variation and asexual reproduction doesn't
+O: Evaluate the advantages and disadvantages of sexual and asexual reproduction, including for organisms that use both
+REQ: aqa-gcse-biology:4.6.1.1.b @1
+REQ: aqa-gcse-biology:4.6.1.1.d @1
+REQ: aqa-gcse-biology:4.6.1.1.a @2
+REQ: aqa-gcse-biology:4.6.1.1.c @2
+REQ: aqa-gcse-biology:4.6.1.3.a @3
+REQ: aqa-gcse-biology:4.6.1.3.b @3
+REQ: aqa-gcse-biology:4.6.1.3.c @3
+REQ: aqa-gcse-biology:4.6.1.3.d @3
+PRE: Mitosis and the cell cycle
+H: Two ways to reproduce @1
+HOOK: A single strawberry plant can fill a whole bed with new plants in one summer without ever flowering. Yet it flowers and makes seeds as well. Why would a plant bother with both?
+P: **Sexual reproduction** involves two parents. Each parent makes special sex cells called **gametes**. In animals the male gametes are **sperm** and the female gametes are **eggs**. In flowering plants the male gametes are in **pollen** and the female gametes are **egg cells** inside the flower.
+P: A male and a female gamete join, or **fuse**, in **fertilisation**. The fertilised egg then grows into a new individual.
+P: **Asexual reproduction** needs only **one parent**. No gametes are made and nothing fuses. The parent's cells divide by **mitosis** to make the new individuals, so they are genetically identical to the parent and to each other. Genetically identical offspring are called **clones**.
+D: bio-gcse-sexual-asexual
+!: "Asexual reproduction only happens in simple organisms like bacteria." Many plants, fungi and some animals, such as aphids, can reproduce asexually too.
+M1@1: How many parents are needed for asexual reproduction? | One | Two | Four | None at all | Asexual reproduction needs only one parent, and no gametes are involved.
+MATCH1@1: Match each term to its meaning. | Gamete = A sex cell such as a sperm or an egg ; Fertilisation = The fusion of a male and a female gamete ; Clone = A genetically identical copy ; Pollen = Carries the male gametes of a flowering plant | These are the key words for the two kinds of reproduction.
+K: **Sexual reproduction**: two parents; **gametes** (sperm and egg, or pollen and egg cell) fuse at **fertilisation**. **Asexual reproduction**: one parent, no gametes; cells divide by **mitosis** to make **clones**.
+H: Mixing genetic information @2
+P: Each gamete carries half of a parent's genetic information. When two gametes fuse, information from **two different parents is mixed**. So every offspring gets a new combination, and the offspring differ from each other and from their parents. This difference is called **variation**.
+P: Gametes are made by a special cell division called **meiosis**. Meiosis produces cells that are **not identical** to each other, which adds to the variety. Mitosis, by contrast, produces **identical** cells.
+P: In asexual reproduction there is **no mixing** of genetic information, and only **mitosis** happens. So the offspring are all clones, with no variation between them except any caused by the environment.
+!: "Brothers and sisters look alike because they are clones." Apart from identical twins, brothers and sisters each get a different mix of their parents' genetic information, so they vary.
+M2@2: Why do offspring of sexual reproduction show variation? | Two parents' genetic information mixes | Their cells divide only by mitosis | They have just one parent | Their gametes are all identical | Each offspring gets a new mix of information from two parents, and meiosis makes every gamete different.
+SEQ2@2: Put the steps of sexual reproduction in animals in order. | Each parent makes gametes by meiosis ; A sperm and an egg fuse at fertilisation ; The fertilised egg divides by mitosis ; The new individual grows and develops | Gametes are made, they fuse, and the fertilised egg then grows by mitosis.
+K: Sexual reproduction **mixes** genetic information from two parents, giving **variation**; gametes are made by **meiosis**, which makes non-identical cells. Asexual reproduction involves only **mitosis**, which makes identical cells, so there is no mixing.
+H: Advantages of each @3
+P: **Advantages of sexual reproduction:**
+- It produces **variation** among the offspring.
+- If the environment changes, for example a new disease or a hotter climate, some varied individuals may happen to survive it. They breed and pass on their alleles. This is **natural selection**, and variation gives the species a **survival advantage**.
+- Humans can use variation to speed up selection, choosing the best plants and animals to breed in **selective breeding**, which increases **food production**.
+D: bio-gcse-variation-survival
+P: **Advantages of asexual reproduction:**
+- Only **one parent** is needed.
+- It is more **time and energy efficient**, because the organism doesn't have to find a mate.
+- It is **quicker** than reproducing sexually.
+- **Many identical offspring** can be made quickly when conditions are good.
+P: Each method's advantage is the other's disadvantage. Sexual reproduction is slower, needs a mate and uses more energy. Asexual reproduction gives no variation, so a single new disease or change in conditions could wipe out every clone.
+P: Some organisms **use both methods**, depending on the circumstances:
+- The **malaria parasite** reproduces asexually inside a human, making huge numbers quickly, but reproduces sexually inside the mosquito.
+- Many **fungi** reproduce asexually by releasing **spores**, but they also reproduce sexually, which gives variation.
+- Many plants make **seeds** by sexual reproduction, but also reproduce asexually: strawberry plants send out **runners**, and daffodils form new bulbs as the **bulb** divides.
+D: bio-gcse-both-ways
+P: In the exam you may be given information about an organism you have never met. Use the same ideas: is speed and number most useful, or is variation most useful, in that organism's situation?
+!: "Asexual reproduction is always worse because there is no variation." When conditions are stable and good, making many well-suited copies quickly is a big advantage. That is why many organisms reproduce asexually when conditions suit them.
+M3@3: Which is an advantage of asexual reproduction? | It is faster and needs no mate | It gives variation in the offspring | It mixes genetic information | It helps survival when conditions change | Asexual reproduction is fast, needs only one parent and doesn't require finding a mate.
+SA3@3: Suggest why a strawberry plant reproduces using runners as well as by making seeds. | Runners are a fast way to make many identical new plants nearby, using only one parent, when conditions are good. Seeds come from sexual reproduction, so they give variation, which may help some offspring survive if conditions change. | Runners: quick, one parent, many offspring ; Seeds give variation ; Variation helps survival if conditions change
+K: Sexual: **variation**, so a better chance of **survival** when the environment changes, and **selective breeding** is possible. Asexual: **one parent**, **faster**, saves time and energy, **many offspring** when conditions are good. Some organisms, such as the malaria parasite, fungi and strawberries, use **both**.
+EXAM3#biology-u15-52-e1@2: Compare sexual and asexual reproduction. | 3 | Sexual reproduction needs two parents, but asexual reproduction needs only one. In sexual reproduction gametes fuse, so genetic information is mixed and the offspring vary; in asexual reproduction there are no gametes and only mitosis happens, so the offspring are clones. | Sexual needs two parents but asexual needs only one parent ; Gametes fuse in sexual, none in asexual ; → So sexual gives variation, asexual gives clones | Saying asexual reproduction uses meiosis ; Saying both kinds give variation ; Describing only one kind |  | One mark for each correct comparison; the comparison must cover both kinds.
+EXAM4#biology-u15-52-e2@3: Evaluate the advantages and disadvantages of asexual reproduction for a fungus growing on a large supply of food. | 4 | With plenty of food, asexual reproduction by spores lets the fungus quickly make huge numbers of offspring, and it needs only one parent and no mate, saving time and energy. However, all the offspring are clones with no variation, so if conditions change, for example the food runs out or a new disease appears, they could all die. Many fungi can also reproduce sexually, which gives variation. | Fast, many offspring while food lasts ; Only one parent; no mate needed, saving energy ; No variation, so all could die if conditions change ; → Conclusion linking the method to the conditions, e.g. sexual reproduction is useful when conditions change | Saying asexual reproduction gives variation ; Giving only advantages ; Not linking to the situation |  | Award marks for advantages and disadvantages, and one for a reasoned judgement.
+EV: established | Sexual reproduction combines genetic material from two parents through the fusion of gametes, producing genetically varied offspring; asexual reproduction produces offspring genetically identical to one parent.
+EV: established | Many organisms, including fungi and many plants, can reproduce both sexually and asexually; the malaria parasite reproduces asexually in humans and sexually in mosquitoes.
+T: Gamete | A sex cell: a sperm or egg in animals, or the male and female sex cells of a plant
+T: Fertilisation | The fusion of a male and a female gamete
+T: Clone | An organism that is genetically identical to another
+T: Variation | Differences between individuals of the same species
+T: Asexual reproduction | Reproduction with one parent and no gametes, giving clones
+Q: What fuses in sexual reproduction? | A male and a female gamete.
+Q: What are the gametes in flowering plants? | Pollen (male) and egg cells (female).
+Q: Why are the offspring of asexual reproduction clones? | There is no mixing of genetic information; only mitosis happens.
+Q: Give two advantages of sexual reproduction. | It gives variation, which can help survival when the environment changes; it allows selective breeding.
+Q: Give two advantages of asexual reproduction. | Only one parent is needed; it is faster and makes many offspring.
+Q: Name an organism that reproduces both sexually and asexually. | The malaria parasite, many fungi, strawberries or daffodils.
+SUM: Sexual reproduction: two parents' gametes fuse, mixing genetic information and giving variation.
+SUM: Asexual reproduction: one parent, no gametes, only mitosis, giving clones.
+SUM: Variation helps a species survive when the environment changes, and allows selective breeding.
+SUM: Asexual reproduction is faster and needs no mate, so it suits good, stable conditions.
+SUM: Some organisms, such as malaria parasites, fungi and strawberries, reproduce in both ways.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.1 "Sexual and asexual reproduction" and 4.6.1.3 "Advantages and disadvantages of sexual and asexual reproduction" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 11.2 "Sexual Reproduction": advantages of variation; life cycles that alternate asexual and sexual stages | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction
+SRC: OpenStax, Biology 2e, section 43.1 "Reproduction Methods": asexual and sexual reproduction compared | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-1-reproduction-methods
+
+## Meiosis
+TIER: AI-checked
+S: Your body cells have 46 chromosomes each, yet you grew from one cell made when a sperm met an egg. If each of those had 46 too, you would have 92. This lesson explains how meiosis gives gametes half the usual number of chromosomes, how fertilisation restores it, and how the embryo then grows by mitosis.
+LV: GCSE · Foundation and Higher
+O: Describe how cells in the reproductive organs divide by meiosis to form four genetically different gametes
+O: Explain how meiosis halves the chromosome number and fertilisation restores it
+O: Compare meiosis with mitosis
+REQ: aqa-gcse-biology:4.6.1.2.b @1
+REQ: aqa-gcse-biology:4.6.1.2.c @1
+REQ: aqa-gcse-biology:4.6.1.2.a @2
+REQ: aqa-gcse-biology:4.6.1.2.d @2
+PRE: Sexual and asexual reproduction
+PRE: Chromosomes
+H: How meiosis makes gametes @1
+HOOK: Two children of the same parents can have different eye colours, hair and heights. How can the same two people make children who are all different?
+P: Body cells hold their **chromosomes** in **pairs**: one chromosome of each pair came from the mother and one from the father. Humans have 23 pairs, 46 chromosomes in all.
+P: In the **reproductive organs**, the ovaries and testes in humans, and the anthers and ovaries of flowers, some cells divide by a special kind of cell division called **meiosis** to make **gametes**.
+P: In meiosis:
+- first, the cell makes **copies** of its genetic information, so each chromosome is copied;
+- then the cell **divides twice**, giving **four gametes**;
+- each gamete has a **single set** of chromosomes: one chromosome from each pair, so half the normal number;
+- every gamete is **genetically different** from the others, because the chromosomes are shared out in different combinations.
+D: bio-gcse-meiosis
+!: "Meiosis makes two cells, like mitosis." Meiosis involves two divisions, so one cell makes four gametes.
+M1@1: How many gametes does one cell make by meiosis? | Four | Two | One | Eight | The cell divides twice, giving four gametes.
+MS1@1: Which statements about meiosis are true? | It happens in the reproductive organs ; The cell divides twice ; The gametes are all genetically different | It makes two identical body cells ; It happens all over the body for growth ; Each gamete has the full number of chromosomes | Meiosis happens in reproductive organs; two divisions give four different gametes, each with half the chromosomes.
+K: In the **reproductive organs**, **meiosis** makes **gametes**: the genetic information is **copied**, then the cell **divides twice**, giving **four** gametes. Each has a **single set** of chromosomes and is **genetically different**.
+H: Halving and restoring the number @2
+P: A human body cell has 46 chromosomes. Because meiosis gives each gamete one chromosome from each pair, a human sperm has **23** chromosomes and a human egg has **23**.
+P: At **fertilisation** a sperm and an egg fuse. Their chromosomes come together: 23 + 23 = **46**, so the fertilised egg has the **normal number** again, in 23 pairs. Half its chromosomes came from each parent.
+P: If gametes weren't made by meiosis, the number of chromosomes would double in every generation. Halving it in the gametes keeps it the same from one generation to the next.
+P: The fertilised egg then divides by **mitosis**: one cell becomes two, then four, then many, all with 46 chromosomes. As the **embryo** develops, its cells **differentiate** into the specialised cells it needs, such as nerve and muscle cells.
+D: bio-gcse-fertilisation
+X: A dog's body cells have 78 chromosomes. How many chromosomes are in a dog's sperm, and how many in the fertilised egg?
+> Meiosis halves the number in gametes: 78 ÷ 2 = 39 in each sperm.
+> Fertilisation adds the sperm's and egg's chromosomes: 39 + 39 = 78 in the fertilised egg.
+!: "Fertilisation doubles the number of chromosomes, so the baby has more than its parents." The gametes each have half the number, so fertilisation just restores the normal number.
+NUM1@2: A pea plant's body cells have 14 chromosomes. How many chromosomes are in each of its gametes? | 7 | 0 | chromosomes | Meiosis halves the number: 14 ÷ 2 = 7.
+M2@2: Why must gametes have half the normal number of chromosomes? | So fertilisation restores the normal number | So the embryo can divide by mitosis | So the gametes are identical | So they can swim faster to the egg | Each gamete carries half, and fertilisation brings two halves together to make the full number again.
+K: **Meiosis halves** the chromosome number: human gametes have **23**. **Fertilisation restores** it: 23 + 23 = **46**. The new cell divides by **mitosis**, and as the **embryo** develops its cells **differentiate**.
+H: Mitosis and meiosis compared @3
+P: Mitosis and meiosis are both kinds of cell division, but they do different jobs:
+- **Mitosis** happens all over the body, for growth and repair, and in asexual reproduction. One division gives **two** cells, each with the **full number** of chromosomes, **genetically identical** to the parent cell.
+- **Meiosis** happens only in the reproductive organs, to make gametes. Two divisions give **four** cells, each with **half** the number, all **genetically different**.
+D: bio-gcse-mitosis-meiosis
+!: "Meiosis is just mitosis that happens twice." The second division doesn't copy the chromosomes again, so the number is halved, and the cells made are all different, unlike the identical cells of mitosis.
+M3@3: A cell divides once to make two cells with the full number of chromosomes. Which kind of division is this? | Mitosis | Meiosis | Fertilisation | Differentiation | One division giving two cells with the full number is mitosis.
+SA3@3: Compare the cells produced by mitosis with those produced by meiosis. | Mitosis makes two cells that are genetically identical and have the full number of chromosomes. Meiosis makes four cells that are genetically different and have half the number of chromosomes. | Mitosis: two cells, meiosis: four ; Mitosis: identical, meiosis: different ; Mitosis: full number, meiosis: half
+K: **Mitosis**: growth and repair; **two identical** cells with the **full** number. **Meiosis**: gametes; **four different** cells with **half** the number.
+EXAM3#biology-u15-53-e1@2: Explain how meiosis and fertilisation keep the number of chromosomes the same from one generation to the next. | 3 | Meiosis halves the number of chromosomes, so each gamete has one chromosome from each pair: 23 in humans. At fertilisation two gametes fuse, so their chromosomes add together to restore the full number, 46. Without the halving, the number would double every generation. | Meiosis halves the number in gametes ; Fertilisation joins two gametes ; → So the full number is restored (23 + 23 = 46) | Saying fertilisation halves the number ; Saying gametes have 46 chromosomes ; Not linking meiosis to fertilisation |  | Credit any correct numerical example.
+EXAM3#biology-u15-53-e2@1: Describe what happens when a cell in the testes divides to form sperm cells. | 3 | The cell divides by meiosis. First the genetic information is copied. Then the cell divides twice, forming four sperm cells, each with a single set of chromosomes, and each genetically different from the others. | The genetic information is copied first ; The cell divides twice, forming four sperm cells ; Each has a single set of chromosomes and is genetically different | Saying it divides by mitosis ; Saying two cells are made ; Saying the sperm are identical |  | Award one mark for each of any three correct points about meiosis.
+EV: established | Meiosis is a cell division that produces gametes with half the chromosome number of the parent cell; fertilisation restores the full number.
+EV: established | Meiosis involves one round of DNA replication followed by two divisions, producing four genetically different cells.
+T: Meiosis | Cell division in reproductive organs that makes four genetically different gametes with half the number of chromosomes
+T: Mitosis | Cell division that makes two genetically identical cells with the full number of chromosomes
+T: Embryo | The early stage of a new organism, growing from the fertilised egg by mitosis
+Q: Where does meiosis happen? | In the reproductive organs.
+Q: How many chromosomes are in a human gamete? | 23.
+Q: What does fertilisation do to the chromosome number? | Restores it to the full number, 46 in humans.
+Q: How does the fertilised egg grow into an embryo? | It divides by mitosis, and the cells then differentiate.
+Q: Name two differences between the cells made by mitosis and meiosis. | Mitosis: two, identical, full number. Meiosis: four, different, half the number.
+SUM: Meiosis in the reproductive organs copies the genetic information, then divides twice to make four different gametes.
+SUM: Each gamete has a single set of chromosomes: half the normal number.
+SUM: Fertilisation restores the full number; the fertilised egg then divides by mitosis and its cells differentiate.
+SUM: Mitosis makes two identical cells with the full number; meiosis makes four different cells with half.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.2 "Meiosis" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 11.1 "The Process of Meiosis": one round of replication and two divisions give four haploid cells; fertilisation restores the diploid number | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis
+
+## DNA and the genome
+TIER: AI-checked
+S: Every cell in your body carries a set of instructions about two metres long, folded into a nucleus far too small to see. This lesson describes DNA as a double helix of nucleotides, explains how three bases code for one amino acid, and asks why reading the whole human genome matters for medicine.
+LV: GCSE · Foundation and Higher (DNA structure: biology only)
+O: Describe DNA as a polymer of two strands in a double helix, found in chromosomes, and define a gene and the genome
+O: Describe DNA as made of nucleotides, each with a sugar, a phosphate and one of four bases
+O: Explain how the order of bases codes for the order of amino acids in a protein, and discuss the importance of the human genome
+REQ: aqa-gcse-biology:4.6.1.4.b @1
+REQ: aqa-gcse-biology:4.6.1.4.c @1
+REQ: aqa-gcse-biology:4.6.1.4.a @1,2
+REQ: aqa-gcse-biology:4.6.1.5.a @2
+REQ: aqa-gcse-biology:4.6.1.5.b @2
+REQ: aqa-gcse-biology:4.6.1.5.d @2
+REQ: aqa-gcse-biology:4.6.1.5.e @2
+REQ: aqa-gcse-biology:4.6.1.5.c @3
+REQ: aqa-gcse-biology:4.6.1.4.d @3
+REQ: aqa-gcse-biology:4.6.1.4.e @3
+PRE: Chromosomes
+H: DNA, genes and chromosomes @1
+HOOK: If you unwound all the DNA in one of your cells and laid it end to end, it would stretch about two metres. How does it fit, and how does it carry instructions?
+P: In the **nucleus** of a cell, the genetic material is a chemical called **DNA**, which is a **polymer**: a very long molecule made of many repeating units. It is made of **two strands** twisted round each other in a spiral called a **double helix**.
+P: The DNA is packed into structures called **chromosomes**. Each chromosome is one very long molecule of DNA, coiled up tightly.
+P: A **gene** is a short section of DNA on a chromosome. Every gene holds the code for one particular order of amino acids, which join together to make a **specific protein**: the gene **codes for** that protein. Proteins include enzymes, hormones and structural proteins such as collagen.
+D: bio-gcse-cell-to-gene
+!: "A gene is a whole chromosome." A chromosome carries hundreds or thousands of genes; each gene is just one small section of its DNA.
+M1@1: What is a gene? | A small section of DNA that codes for a protein | A whole chromosome found in the nucleus | The full set of DNA in an organism | A pair of matching chromosomes in a cell | A gene is a short section of DNA on a chromosome that codes for one protein.
+SEQ1@1: Put these in order from largest to smallest. | Nucleus ; Chromosome ; Gene ; Base | The nucleus holds chromosomes, each chromosome carries many genes, and each gene is a sequence of bases.
+K: **DNA** is a **polymer** of **two strands** in a **double helix**, packed into **chromosomes** in the **nucleus**. A **gene** is a short section of DNA that codes for a sequence of amino acids, making a **specific protein**.
+H: The structure of DNA @2
+P: DNA is a polymer made of repeating units called **nucleotides**. Each nucleotide has three parts:
+- a **sugar**, the same in every nucleotide;
+- a **phosphate** group, also the same in every nucleotide;
+- a **base**, attached to the sugar; there are four different bases.
+P: The four bases are **A**, **C**, **G** and **T**. Because there are four different bases, there are four different nucleotides.
+P: Along each strand the sugars and phosphates alternate, forming a long backbone of **sugar, phosphate, sugar, phosphate**. One base sticks out from each sugar. The bases on one strand link to the bases on the other strand, holding the two strands together like the rungs of a twisted ladder.
+D: bio-gcse-double-helix
+!: "DNA is made of amino acids." DNA is made of nucleotides. Amino acids are what proteins are made of; DNA carries the code for the order they join in.
+M2@2: What makes up one nucleotide? | A sugar, a phosphate and a base | A sugar, an amino acid and a base | Two strands of bases joined together | A phosphate and two different bases | Each nucleotide is a sugar, a phosphate group and one of four bases.
+MATCH2@2: Match each part of DNA to its description. | Base = One of A, C, G or T ; Sugar = Alternates with phosphate in the backbone, with a base attached ; Nucleotide = The repeating unit of the DNA polymer ; Double helix = Two strands twisted together | These are the parts of the DNA molecule.
+K: DNA is a polymer of repeating **nucleotides**. Each nucleotide is a **sugar**, a **phosphate** and one of four **bases**: **A, C, G and T**. The strands have a backbone of alternating sugar and phosphate, with a base attached to each sugar.
+H: The genetic code and the genome @3
+P: The order of the bases along DNA is a code. A group of **three bases** codes for one particular **amino acid**. The order of these groups decides the order in which amino acids are put together, and so which **protein** is made.
+D: bio-gcse-triplet-code
+X: A section of a gene is 18 bases long. How many amino acids does it code for?
+> Three bases code for one amino acid.
+> 18 ÷ 3 = 6, so the section codes for 6 amino acids.
+NUM2@3: A protein is 150 amino acids long. How many bases of its gene code for these amino acids? | 450 | 0 | bases | Each amino acid needs three bases: 150 × 3 = 450.
+P: The **genome** is the entire genetic material of an organism: all of its DNA. Scientists have now studied the **whole human genome**, reading the order of its bases.
+P: Understanding the human genome matters for **medicine**:
+- it helps scientists find the **genes linked to diseases**, such as cancers and inherited disorders;
+- it helps doctors **understand and treat inherited disorders**, and could lead to new treatments;
+- it can show how people's genes affect their response to medicines, so treatments could be chosen to suit each person;
+- it also lets scientists trace **human migration**: how our ancestors spread across the world.
+!: "Knowing the human genome means we can cure every inherited disease." Finding a gene linked to a disease is only a first step. Most characteristics and diseases involve many genes and the environment, and treatments take many years to develop.
+M3@3: What is the genome of an organism? | All of its genetic material | One gene that codes for a protein | The pair of sex chromosomes | The proteins its cells produce | The genome is the entire genetic material of an organism.
+SA3@3: Discuss why studying the human genome is important for medicine. | Knowing the order of bases in the human genome lets scientists find genes linked to diseases, such as inherited disorders and some cancers. This helps doctors understand and diagnose these diseases and may lead to new treatments, or to medicines matched to each person's genes. | Find genes linked to disease ; Helps understand and treat inherited disorders ; May lead to new or personalised treatments
+K: **Three bases** code for one **amino acid**; the base order sets the amino acid order, and so the **protein**. The **genome** is all of an organism's genetic material; studying the **human genome** helps find disease genes and develop treatments.
+EXAM4#biology-u15-54-e1@2: Describe the structure of DNA. | 4 | DNA is a polymer made of two strands twisted into a double helix. It is made of repeating units called nucleotides. Each nucleotide is a sugar and a phosphate with one of four bases, A, C, G or T, attached to the sugar. Each strand has a backbone of alternating sugar and phosphate. | Two strands in a double helix ; A polymer of nucleotides ; Each nucleotide: sugar, phosphate and one of four bases ; Alternating sugar and phosphate backbone | Saying DNA is made of amino acids ; Naming bases wrongly ; Saying DNA has one strand |  | One mark per point, up to four.
+EXAM2#biology-u15-54-e2@3: Explain how a gene controls the protein a cell makes. | 2 | A gene is a sequence of bases on DNA. Each group of three bases codes for one amino acid, so the order of the bases decides the order of the amino acids, which decides which protein is made. | Three bases code for one amino acid ; → So the base order decides the amino acid order, and so the protein | Saying each base codes for a protein ; Saying genes are made of protein ; Leaving out the order |  | One mark for the triplet code, one for the link to the order.
+EV: established | DNA is a double-stranded polymer of nucleotides, each consisting of a deoxyribose sugar, a phosphate group and one of four bases (A, C, G, T).
+EV: established | The sequence of DNA bases, read in groups of three, specifies the sequence of amino acids in a protein; the complete human genome sequence was published in the early 2000s.
+T: DNA | The polymer that carries genetic information: two strands forming a double helix
+T: Gene | A short section of DNA on a chromosome that codes for a particular protein
+T: Genome | The entire genetic material of an organism
+T: Nucleotide | The repeating unit of DNA: a sugar, a phosphate and one base
+T: Double helix | The shape of DNA: two strands twisted round each other
+Q: What shape is a DNA molecule? | A double helix.
+Q: What are the three parts of a nucleotide? | A sugar, a phosphate and a base.
+Q: Name the four bases in DNA. | A, C, G and T.
+Q: How many bases code for one amino acid? | Three.
+Q: Define the genome. | The entire genetic material of an organism.
+Q: Give one reason the human genome is important for medicine. | It helps find genes linked to diseases and develop treatments.
+SUM: DNA is a polymer of two strands in a double helix, packed into chromosomes in the nucleus.
+SUM: Each gene, a short stretch of DNA, codes for a specific protein.
+SUM: DNA is made of nucleotides: a sugar, a phosphate and one of four bases, A, C, G or T.
+SUM: Three bases code for one amino acid, so the order of bases sets the order of amino acids.
+SUM: The genome is all of an organism's genetic material; the human genome helps medicine find and treat disease.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.4 "DNA and the genome" and 4.6.1.5 "DNA structure" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 14.2 "DNA Structure and Sequencing": nucleotides of sugar, phosphate and base; the double helix and its sugar-phosphate backbone | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing
+SRC: OpenStax, Biology 2e, section 17.4 "Applying Genomics": using genome information to understand and treat disease | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-4-applying-genomics
+
+## Protein synthesis and mutations
+TIER: AI-checked
+S: A change to just one letter of DNA can leave a protein working perfectly, or stop it working at all. This Higher lesson follows how a gene's code is used to build a protein on a ribosome, and explains how changes in DNA, both in genes and in the stretches between them, can change a protein or how much of it is made.
+LV: GCSE · Higher (biology only)
+O: Describe how complementary base pairing holds the two strands of DNA together
+O: Describe simply how a protein is made on a ribosome and folds into its shape
+O: Explain how mutations and variants in coding and non-coding DNA can affect a protein and the phenotype
+REQ: aqa-gcse-biology:4.6.1.5.g @1
+REQ: aqa-gcse-biology:4.6.1.5.i @2
+REQ: aqa-gcse-biology:4.6.1.5.j @2
+REQ: aqa-gcse-biology:4.6.1.5.f @2,3
+REQ: aqa-gcse-biology:4.6.1.5.h @3
+REQ: aqa-gcse-biology:4.6.1.5.k @3
+REQ: aqa-gcse-biology:4.6.1.5.l @3
+REQ: aqa-gcse-biology:4.6.1.5.m @3
+PRE: DNA and the genome
+PRE: Enzymes
+H: Complementary strands @1
+HOOK: The two strands of DNA always match each other exactly. If you know the bases on one strand, you can write down the other. Why is that so useful to a cell?
+P: The two strands of DNA are **complementary**: each base on one strand links to a particular base opposite it on the other strand.
+- **C** always links to **G**.
+- **T** always links to **A**.
+P: So if one strand reads ATGC, the strand opposite reads TACG. This matching is what lets a cell make exact copies of its DNA, and use one strand as a pattern for making proteins.
+X: One strand of DNA reads CATTGA. Write the complementary strand.
+> C links to G, A to T, T to A, T to A, G to C and A to T.
+> The complementary strand reads GTAACT.
+!: "A pairs with C because they are next to each other in the alphabet." The pairs are fixed by the shapes of the bases: A always pairs with T, and C always pairs with G.
+M1@1: Which base links to G on the opposite DNA strand? | C | A | T | G | In complementary strands C always links to G, and T to A.
+K: The DNA strands are **complementary**: **C** always links to **G**, and **T** to **A**.
+H: Making a protein @2
+P: The DNA stays in the nucleus, but proteins are made on **ribosomes** in the cytoplasm. A simple description of **protein synthesis**:
+- A copy of the gene's base sequence is made in the **nucleus**. This copy is the **template**.
+- The template moves out of the nucleus to a **ribosome**.
+- **Carrier molecules** bring specific **amino acids** to the ribosome. Each carrier matches a particular group of three bases on the template, so the amino acids are added to the growing chain **in the correct order**.
+- When the chain is complete it **folds** up into a **unique shape**.
+D: bio-gcse-protein-synthesis
+P: The shape of a **protein** is what lets it do its job. Its shape lets an **enzyme** fit its substrate, a **hormone** fit its receptors, and structural proteins such as **collagen** form strong fibres in the body. The shape depends on the order of the amino acids, which depends on the order of bases in the gene.
+!: "Proteins are made in the nucleus, where the DNA is." The DNA stays in the nucleus, but a template copy leaves it, and the protein is built on ribosomes in the cytoplasm.
+M2@2: Where in a cell are proteins made? | On ribosomes | In the nucleus | On the cell membrane | In the vacuole | A template carries the code to ribosomes in the cytoplasm, where amino acids are joined.
+SEQ2@2: Put the steps of protein synthesis in order. | A template copy of the gene is made in the nucleus ; The template moves to a ribosome ; Carrier molecules bring amino acids in the right order ; The finished chain folds into its shape | The gene is copied, the copy goes to a ribosome, amino acids are joined in order, then the chain folds.
+K: A **template** copy of the gene goes from the **nucleus** to a **ribosome**. **Carrier molecules** bring **amino acids** in the order the template sets. The finished chain **folds** into a unique shape that lets it work as an **enzyme**, a **hormone** or a structural protein such as **collagen**.
+H: Mutations and genetic variants @3
+P: A **mutation** is a change in the DNA. Mutations **happen all the time**. Most have **no effect** on the protein, or change it so slightly that it still looks and works the same, for example when the changed base still codes for the same amino acid.
+P: A few mutations change one or more amino acids so that the protein folds into a **different shape**:
+- an **enzyme** may change shape so its **active site** no longer fits the **substrate**, so it stops working;
+- a **structural protein**, such as collagen, may lose its **strength**.
+D: bio-gcse-mutation-shape
+P: Changes like these are called **genetic variants**. A variant in **coding DNA**, the part of a gene that codes for a protein, can change how **active** the protein is.
+P: Not all DNA codes for proteins. **Non-coding DNA** includes stretches that act like switches, turning genes **on and off**. A variant in non-coding DNA doesn't change the protein itself, but it can change **how genes are expressed**: whether a gene is used, and how much of its protein is made.
+D: bio-gcse-gene-switch
+P: Either kind of variant can change the **phenotype**, the characteristics an organism shows.
+!: "All mutations are harmful." Most mutations have no effect, and a few are useful. Only a few change a protein in a way that causes harm.
+M3@3: A mutation changes one base in a gene for an enzyme. Why might the enzyme stop working? | Its active site changes shape | It is made in the nucleus | The enzyme gets bigger | Its substrate changes shape | A different amino acid can change how the protein folds, so the active site no longer fits the substrate.
+MS3@3: Which statements about mutations and variants are true? | Most mutations do not change the protein ; A variant in non-coding DNA can switch a gene off ; A mutation can change the shape of a protein | Every mutation makes a protein useless ; Non-coding DNA codes for enzymes ; Mutations only happen in old cells | Most mutations have no effect; some change a protein's shape; non-coding variants change gene expression.
+SA3@3: Explain how a change in one base of a gene could stop a structural protein such as collagen from working. | The change alters a group of three bases, so a different amino acid may be added to the chain. The protein then folds into a different shape. A structural protein with the wrong shape may lose its strength. | One base change alters a triplet ; A different amino acid in the chain ; The protein folds into a different shape ; So it may lose its strength
+K: **Mutations** happen continuously; most don't change the protein. A few change its **shape**: an **enzyme's active site** may not fit its **substrate**, or a structural protein may lose strength. Variants in **coding DNA** change protein activity; variants in **non-coding DNA** change **how genes are expressed**.
+EXAM4#biology-u15-55-e1@3: Explain how a change in the structure of DNA can result in an enzyme that does not work. | 4 | A mutation changes the sequence of bases in the gene. This can change a group of three bases, so a different amino acid is added to the protein chain. The chain then folds into a different shape. The active site has a different shape, so the substrate no longer fits and the enzyme cannot catalyse the reaction. | Base sequence changes ; Different amino acid added ; → Protein folds into a different shape ; → Active site no longer fits the substrate | Saying the substrate changes shape ; Saying all mutations stop proteins working ; Leaving out the folding step |  | One mark for each linked step.
+EXAM3#biology-u15-55-e2@2: Describe how a protein is made in a cell. | 3 | A template copy of the gene is made in the nucleus and moves to a ribosome. Carrier molecules bring specific amino acids, which are added to the growing chain in the order set by the template. The finished chain folds into its unique shape. | Template of the gene goes to a ribosome ; Carrier molecules bring amino acids in the right order ; The chain folds into a unique shape | Saying proteins are made in the nucleus ; Saying DNA leaves the nucleus ; Leaving out the order |  | Award one mark for each of any three correct steps of protein synthesis.
+EV: established | In DNA, adenine pairs with thymine and cytosine pairs with guanine; proteins are synthesised on ribosomes, with transfer molecules bringing amino acids in the order specified by a messenger copy of the gene.
+EV: established | Most mutations are neutral; some alter protein structure and function, and variants in non-coding regulatory DNA can change gene expression.
+T: Complementary | Matching: in DNA, C links to G and T links to A
+T: Ribosome | The part of a cell where proteins are made
+T: Mutation | A change in the DNA
+T: Non-coding DNA | DNA that doesn't code for a protein; some of it switches genes on and off
+T: Gene expression | Whether a gene is used to make its protein, and how much
+Q: Which bases link together in DNA? | C with G, and T with A.
+Q: Where are proteins made? | On ribosomes.
+Q: What do carrier molecules do? | Bring specific amino acids to the ribosome in the right order.
+Q: Why does a protein's shape matter? | It lets the protein do its job, for example as an enzyme.
+Q: How can a variant in non-coding DNA affect an organism? | It can switch genes on or off, changing how genes are expressed.
+SUM: The DNA strands are complementary: C with G, and T with A.
+SUM: A template of the gene goes to a ribosome, where carrier molecules bring amino acids in order.
+SUM: The finished chain folds into a unique shape, which lets it work as an enzyme, hormone or structural protein.
+SUM: Most mutations don't change the protein, but a few change its shape, so it may not work.
+SUM: Variants in non-coding DNA can change how genes are switched on and off.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.5 "DNA structure" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 15.5 "Ribosomes and Protein Synthesis": amino acids are brought to the ribosome and joined in the order set by the template | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
+SRC: OpenStax, Biology 2e, section 16.1 "Regulation of Gene Expression": genes are switched on and off by regulatory regions of DNA | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression
+
+## Genetic inheritance
+TIER: AI-checked
+S: Two brown mice can have a white baby. This lesson explains the words geneticists use, from alleles to phenotype, then shows how to use a Punnett square to predict the offspring of a cross, express the result as a ratio or probability, and read a family tree.
+LV: GCSE · Foundation and Higher
+O: Explain what is meant by allele, gene, chromosome, gamete, dominant and recessive, heterozygous and homozygous, phenotype and genotype
+O: Complete and interpret Punnett squares, and express outcomes as ratios, proportions and probabilities
+O: Extract and interpret information from family trees, and recall that most characteristics depend on many genes
+REQ: aqa-gcse-biology:4.6.1.6.a @1
+REQ: aqa-gcse-biology:4.6.1.6.b @1
+REQ: aqa-gcse-biology:4.6.1.6.c @1
+REQ: aqa-gcse-biology:4.6.1.6.d @1
+REQ: aqa-gcse-biology:4.6.1.6.e @1
+REQ: aqa-gcse-biology:4.6.1.6.h @2
+REQ: aqa-gcse-biology:4.6.1.6.i @2,3
+REQ: aqa-gcse-biology:4.6.1.6.j @2
+REQ: aqa-gcse-biology:4.6.1.6.f @3
+REQ: aqa-gcse-biology:4.6.1.6.g @3
+PRE: Meiosis
+PRE: DNA and the genome
+H: The language of inheritance @1
+HOOK: Two brown mice mate and one of their babies has white fur. Where did the white come from, if neither parent is white?
+P: A **gamete** is a sex cell. A **chromosome** is a long molecule of DNA carrying many genes. A **gene** is a short section of DNA that codes for a protein. Body cells have chromosomes in pairs, so they have two copies of each gene.
+P: A few characteristics depend on just one gene, a **single gene**. Examples are **fur colour in mice** and, in humans, **red-green colour blindness**. A gene can come in different forms called **alleles**. For mouse fur, one allele gives brown fur and another gives white fur.
+P: The alleles an organism has make up its **genotype**, written with letters, such as Bb. The alleles work at the level of molecules, through the proteins they code for, to produce the characteristic you see: the **phenotype**, such as brown fur.
+P: A **dominant** allele shows its effect whenever it is present, even as a single copy. It is shown by a capital letter, such as B for brown. A **recessive** allele only shows when there are **two copies** of it, with no dominant allele. It is shown by a small letter, such as b for white.
+P: If both alleles are the same, such as BB or bb, the organism is **homozygous** for that characteristic. If they are different, Bb, it is **heterozygous**.
+D: bio-gcse-allele-types
+!: "A dominant allele is more common than a recessive one." Dominant only means it is expressed when present. A dominant allele can be rare, as the allele for polydactyly is.
+M1@1: A mouse has the genotype Bb. B (brown) is dominant to b (white). What is its phenotype? | Brown fur | White fur | Patches of each colour | Pale brown fur | The dominant allele B is expressed even with only one copy, so the mouse is brown.
+MATCH1@1: Match each term to its meaning. | Allele = A different form of a gene ; Genotype = The alleles an organism has ; Phenotype = The characteristic that is shown ; Heterozygous = Having two different alleles ; Homozygous = Having two identical alleles | These are the words used to describe inheritance.
+K: **Alleles** are forms of a gene. **Genotype**: the alleles present; **phenotype**: the characteristic shown. **Dominant** alleles are expressed with one copy; **recessive** only with two. **Homozygous**: two the same; **heterozygous**: two different.
+H: Punnett squares @2
+P: A **genetic cross** predicts the offspring of two parents. A **Punnett square** sets it out:
+- write the genotypes of the two **parents**;
+- each parent's **gametes** carry one allele of each pair, so write each parent's possible gametes along one side of the square;
+- fill in each box by combining the allele above it with the allele beside it: each box is a possible **offspring** genotype;
+- then work out the phenotype for each box.
+P: Each box is **equally likely**, so with four boxes each has a probability of 1 in 4.
+D: bio-gcse-monohybrid
+X: Two brown mice, both Bb, are crossed. What proportion of the offspring are expected to be white?
+> Each parent makes gametes B and b.
+> The four boxes are BB, Bb, Bb and bb.
+> Only bb is white, so 1 out of 4 boxes is white.
+> The ratio is 3 brown : 1 white, and the probability of a white mouse is 1 ÷ 4 = 0.25, or 25%.
+P: You can express the outcome as a **ratio** (3 : 1), a **fraction** (1/4), a **proportion** (0.25) or a **percentage** (25%). It is only a **probability**: in a real litter of four, you might get two white mice or none, just as tossing a coin twice doesn't always give one head and one tail.
+!: "If a litter of four has one white mouse, the next litter must also have one." Each offspring is a separate chance. The 3 : 1 ratio is what you expect on average over many offspring.
+NUM1@2: A Bb mouse is crossed with a bb mouse. What percentage of the offspring are expected to be white? | 50 | 0 | % | Gametes B, b and b, b give Bb, Bb, bb, bb. Two of four are bb: 2 ÷ 4 × 100 = 50%.
+M2@2: Two heterozygous pea plants, Tt, are crossed. T (tall) is dominant. What is the expected ratio of tall to short plants? | 3 tall : 1 short | 1 tall : 1 short | 1 tall : 3 short | 2 tall : 2 short | The boxes are TT, Tt, Tt and tt: three tall to one short.
+K: In a **Punnett square**, each parent's **gametes** go along the sides and each box is a possible **offspring**, all **equally likely**. Express results as a **ratio**, fraction, proportion or percentage; they are **probabilities**, not certainties.
+H: Family trees and many genes @3
+P: A **family tree** shows how a characteristic passes through generations of a family. Squares are males, circles are females, and shaded symbols show people with the characteristic. A horizontal line joins two parents, and a vertical line leads down to their children.
+P: Family trees let you work out alleles. If two **unaffected** parents have an **affected** child, the allele for the characteristic must be **recessive**: each parent must carry one copy without showing it, and the child inherited one copy from each.
+D: bio-gcse-family-tree
+P: Single-gene characteristics are useful for learning genetics, but they are unusual. **Most characteristics** come from **multiple genes interacting**, not from one gene alone. Height, skin colour and eye colour are all controlled by many genes, as well as being affected by the environment. That is why simple Punnett square predictions only work for a few characteristics.
+!: "Eye colour is controlled by one gene, with brown dominant to blue." Eye colour is affected by several genes. A simple one-gene cross can't predict it reliably.
+M3@3: Two unaffected parents have a child with an inherited disorder. What does this show about the allele that causes it? | It is recessive | It is dominant | It is on the Y chromosome | It is caused by the environment | Each parent must carry the allele without showing it, so it is recessive.
+SA3@3: Explain why most human characteristics can't be predicted with a single Punnett square. | Most characteristics, such as height, are controlled by many genes interacting, not one gene. They are also affected by the environment. A Punnett square only follows one gene, so it can't predict these characteristics. | Most characteristics are controlled by many genes ; Environment also affects them ; A Punnett square follows only one gene
+K: In a **family tree**, two **unaffected** parents with an **affected** child show the allele is **recessive**. **Most characteristics** are controlled by **many genes** interacting, so single-gene crosses only predict a few.
+EXAM4#biology-u15-56-e1@2: Construct a Punnett square for a cross between a heterozygous brown mouse and a white mouse, and use it to predict the probability that an offspring is white. B is brown (dominant), b is white (recessive). | 4 | The heterozygous parent is Bb and the white parent is bb. The gametes are B and b from one parent and b and b from the other. The offspring genotypes are Bb, Bb, bb and bb. Two of the four are bb, so the probability of a white offspring is 2 in 4, which is 1/2 or 50%. | Parents Bb and bb ; Gametes B, b and b, b ; Offspring Bb, Bb, bb, bb ; → Probability of white 1/2 or 50% | Giving the white parent as Bb ; Writing gametes with two alleles ; Giving a ratio with no probability |  | Allow the probability as 0.5, 1/2 or 50%.
+EXAM2#biology-u15-56-e2@1: Define the terms genotype and phenotype. | 2 | The genotype is the combination of alleles an organism has, such as Bb. The phenotype is the characteristic that results, such as brown fur. | Genotype: the alleles present ; Phenotype: the characteristic shown | Swapping the two definitions ; Saying genotype means the genes on one chromosome ; Giving examples without definitions |  | One mark for each correct definition; examples alone earn nothing.
+EV: established | For a characteristic controlled by one gene with a dominant and a recessive allele, crossing two heterozygotes gives an expected 3 : 1 ratio of phenotypes in the offspring.
+EV: established | Most human traits, such as height and skin colour, are polygenic and influenced by the environment.
+T: Allele | A different form of the same gene
+T: Dominant | Describes an allele that shows its effect even when only one copy is there
+T: Recessive | Describes an allele that only shows its effect when two copies are there
+T: Homozygous | Having two identical alleles of a gene
+T: Heterozygous | Having two different alleles of a gene
+T: Genotype | The alleles an organism has
+T: Phenotype | The characteristic shown, resulting from the genotype
+Q: What is an allele? | A different form of a gene.
+Q: When is a recessive allele expressed? | Only when two copies are present.
+Q: What is the genotype of a heterozygous organism with alleles B and b? | Bb.
+Q: What ratio do you expect from a cross between two heterozygotes? | 3 dominant : 1 recessive.
+Q: What does a shaded circle show on a family tree? | A female with the characteristic.
+Q: Are most characteristics controlled by one gene? | No: most are controlled by many genes interacting.
+SUM: Alleles are different forms of a gene; the genotype is the alleles present, the phenotype the characteristic shown.
+SUM: A dominant allele is expressed with one copy; a recessive allele only with two.
+SUM: Homozygous means two identical alleles; heterozygous means two different alleles.
+SUM: A Punnett square predicts offspring as ratios and probabilities, not certainties.
+SUM: In a family tree, unaffected parents with an affected child show a recessive allele; most characteristics involve many genes.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.6 "Genetic inheritance" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 12.2 "Characteristics and Traits": alleles, dominant and recessive, genotype and phenotype, Punnett squares | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits
+SRC: OpenStax, Biology 2e, section 12.1 "Mendel's Experiments and the Laws of Probability": predicting offspring with probability | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
+
+## Inherited disorders and sex determination
+TIER: AI-checked
+S: Some disorders are passed down through families by alleles, and whether a baby is a boy or a girl is decided by one pair of chromosomes. This lesson covers polydactyly and cystic fibrosis, how to use crosses to predict them and to show sex inheritance, and the economic, social and ethical issues of screening embryos.
+LV: GCSE · Foundation and Higher
+O: Describe polydactyly and cystic fibrosis as inherited disorders caused by a dominant and a recessive allele
+O: Weigh up the economic, social and ethical issues of embryo screening to reach an informed judgement
+O: Describe how sex is determined by the X and Y chromosomes, and use a genetic cross to show how sex is inherited
+REQ: aqa-gcse-biology:4.6.1.7.a @1
+REQ: aqa-gcse-biology:4.6.1.7.b @2
+REQ: aqa-gcse-biology:4.6.1.8.a @3
+REQ: aqa-gcse-biology:4.6.1.8.b @3
+REQ: aqa-gcse-biology:4.6.1.8.c @3
+REQ: aqa-gcse-biology:4.6.1.8.d @3
+PRE: Genetic inheritance
+H: Two inherited disorders @1
+HOOK: Two healthy parents are told their baby has a 1 in 4 chance of having cystic fibrosis. Neither of them has it. How can that be?
+P: Some disorders are **inherited**: they are caused by inheriting certain alleles.
+P: **Polydactyly** means having **extra fingers or toes**. It is caused by a **dominant allele**, so a person needs only one copy to have it, and anyone with the allele shows it. It isn't usually harmful, and an extra finger can be removed by surgery.
+P: **Cystic fibrosis** affects **cell membranes**, and is a disorder of them. It causes thick, sticky **mucus** to build up in the lungs and digestive system, making breathing difficult and causing infections. It is caused by a **recessive allele**, so a person must inherit **two copies**, one from each parent, to have it.
+D: bio-gcse-inherited-disorders
+P: Someone with one copy of the cystic fibrosis allele doesn't have the disorder, but can pass the allele on. They are a **carrier**. If two carriers have a child, there is a 1 in 4 chance the child has cystic fibrosis.
+D: bio-gcse-cf-cross
+X: A carrier of cystic fibrosis (Ff) has children with someone who has two normal alleles (FF). What is the chance that a child has cystic fibrosis?
+> The gametes are F and f from the carrier, and F and F from the other parent.
+> The offspring are FF, FF, Ff and Ff.
+> None is ff, so the chance of cystic fibrosis is 0 out of 4: 0%. Half the children are expected to be carriers.
+!: "If one parent has polydactyly, all their children will have it." A parent with polydactyly is usually heterozygous, so each child has a 1 in 2 chance of inheriting the dominant allele.
+M1@1: What kind of allele causes cystic fibrosis? | A recessive allele | A dominant allele | An allele on the Y chromosome | Two dominant alleles together | Cystic fibrosis is caused by a recessive allele, so two copies are needed.
+NUM1@1: Two carriers of cystic fibrosis have a child. What is the percentage chance that the child is a carrier? | 50 | 0 | % | The offspring are FF, Ff, Ff and ff. Two of four are carriers: 2 ÷ 4 × 100 = 50%.
+K: **Polydactyly**, extra fingers or toes: a **dominant** allele. **Cystic fibrosis**, which affects **cell membranes**: a **recessive** allele; **carriers** have one copy and don't have the disorder.
+H: Screening embryos @2
+P: Couples at risk of passing on a disorder can have **embryo screening**. Eggs are fertilised in a laboratory, as in IVF. When the embryos are a few days old, one cell is removed from each and its DNA is tested for the faulty allele. Only embryos without the disorder are put into the mother's womb.
+P: Screening raises issues you need to weigh up. You will be given information to base your judgement on.
+- **Economic:** screening is expensive, but the lifelong cost of treating some disorders may be greater.
+- **Social:** it can prevent suffering in families. Some people worry it could lead to people choosing embryos for other characteristics, or that disabled people may feel less valued.
+- **Ethical:** unused embryos are destroyed, which some people think is wrong because an embryo could become a person. There is a small risk of damaging the embryo, and tests are not always accurate.
+P: Laws control what screening is allowed. In the UK, embryos can only be screened for serious medical conditions, not chosen for characteristics such as eye colour.
+!: "Embryo screening changes the faulty allele so the baby is healthy." Screening doesn't change any genes. It only tests the embryos and selects those without the faulty allele.
+M2@2: Which is an ethical objection to embryo screening? | Embryos with the faulty allele are destroyed | It costs more than ordinary IVF | It needs specialist laboratories | It takes several weeks to get results | Some people believe destroying embryos is wrong, because each could become a person.
+SA2@2: Evaluate whether embryo screening for cystic fibrosis should be offered to couples who are both carriers. | For: it means the child won't have cystic fibrosis, preventing suffering, and may save the long-term costs of treatment. Against: it is expensive, embryos with the disorder are destroyed, which some think is wrong, and it could lead to choosing embryos for other reasons. A reasoned conclusion, for example that it is acceptable for a serious disorder if strictly controlled by law. | Benefit: prevents the disorder and suffering ; Economic point: cost of screening versus treatment ; Ethical point: embryos destroyed ; Reasoned conclusion
+K: **Embryo screening** tests a cell from an IVF embryo and selects embryos without the faulty allele. Weigh the **economic** (cost), **social** (suffering prevented; fears of choosing characteristics) and **ethical** (embryos destroyed) issues.
+H: Boy or girl? @3
+P: Ordinary body cells in humans contain **23 pairs** of chromosomes.
+D: bio-gcse-chromosome-pairs
+P: Twenty-two pairs carry genes for characteristics only. The 23rd pair are the **sex chromosomes**, which carry the genes that decide sex:
+- **females** have two of the same, **XX**;
+- **males** have two different ones, **XY**.
+P: All of a woman's eggs carry an X chromosome. A man's sperm carry **either** an X **or** a Y, half of each. So it is the sperm that decides the baby's sex.
+D: bio-gcse-sex-cross
+P: The cross shows two XX boxes and two XY boxes: a ratio of **1 : 1**, so each baby has a **50%** chance of being a boy. In direct proportion, about half of all babies born are boys and half are girls.
+!: "The mother decides whether the baby is a boy or a girl." Every egg carries an X; whether the baby is XX or XY depends on whether the sperm carries an X or a Y.
+M3@3: Why does a baby have a 50% chance of being a boy? | Half of sperm carry a Y chromosome | Half of eggs carry a Y chromosome | Eggs carry two X chromosomes | Boys need two Y chromosomes | Eggs always carry X; half of sperm carry X and half carry Y.
+NUM2@3: A couple already have three girls. What is the percentage chance that their next baby is a boy? | 50 | 0 | % | Each baby is a separate chance: 2 ÷ 4 × 100 = 50% of the boxes in the cross are XY, whatever happened before.
+K: Body cells have **23 pairs** of chromosomes; one pair are the **sex chromosomes**: **XX** in females, **XY** in males. Eggs carry X; sperm carry X or Y, so the chance of a boy is **50%**, a **1 : 1** ratio.
+EXAM3#biology-u15-57-e1@3: Explain, using a genetic cross, why there is an equal chance of a baby being a boy or a girl. | 3 | The mother is XX, so all her eggs carry X. The father is XY, so half his sperm carry X and half carry Y. The cross gives XX, XX, XY and XY: two girls and two boys, a 1 : 1 ratio, so a 50% chance of each. | Mother XX gives X gametes; father XY gives X or Y ; Offspring XX, XX, XY, XY ; → 1 : 1 ratio, 50% chance | Giving the mother as XY ; Saying eggs carry Y ; Giving a ratio with no explanation |  | The cross may be shown as a Punnett square.
+EXAM3#biology-u15-57-e2@1: Explain how two parents who do not have cystic fibrosis can have a child who has it. | 3 | Cystic fibrosis is caused by a recessive allele. Both parents are carriers: each has one normal allele and one cystic fibrosis allele (Ff), so they don't have the disorder. If the child inherits the recessive allele from both parents (ff), it has cystic fibrosis; the chance of this is 1 in 4. | Cystic fibrosis allele is recessive ; Both parents are carriers, Ff ; → Child inherits two recessive alleles, ff (1 in 4 chance) | Saying cystic fibrosis is dominant ; Saying the child caught it ; Not saying both parents carry it |  | Credit a correct Punnett square.
+EV: established | Cystic fibrosis is an autosomal recessive disorder affecting cell membranes, causing thick mucus; two carrier parents have a 1 in 4 chance of an affected child with each pregnancy.
+EV: established | Polydactyly is commonly inherited as a dominant trait; in humans, females are XX and males XY, so the father's sperm determines sex.
+T: Inherited disorder | A disorder caused by inheriting certain alleles
+T: Carrier | A person with one copy of a recessive allele who doesn't have the disorder but can pass it on
+T: Embryo screening | Testing the DNA of embryos for faulty alleles before implantation
+T: Sex chromosomes | The pair of chromosomes that determine sex: XX in females and XY in males
+Q: What causes polydactyly? | A dominant allele.
+Q: What causes cystic fibrosis? | A recessive allele.
+Q: What is a carrier? | Someone with one copy of a recessive allele who doesn't have the disorder.
+Q: Give one ethical issue with embryo screening. | Embryos with the faulty allele are destroyed.
+Q: How many pairs of chromosomes are in a human body cell? | 23.
+Q: What are the sex chromosomes of a male? | XY.
+SUM: Polydactyly comes from a dominant allele; cystic fibrosis, which affects cell membranes, from a recessive allele.
+SUM: Two carriers of cystic fibrosis have a 1 in 4 chance of an affected child.
+SUM: Embryo screening raises economic, social and ethical issues to weigh up.
+SUM: Body cells have 23 pairs of chromosomes; females are XX and males XY.
+SUM: Sperm carry X or Y, so each baby has a 50% chance of being a boy.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.7 "Inherited disorders" and 4.6.1.8 "Sex determination" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: NHS, "Cystic fibrosis: causes": a faulty gene inherited from both parents; carriers; chances when two carriers have a baby | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cystic-fibrosis/causes/
+SRC: OpenStax, Biology 2e, section 13.2 "Chromosomal Basis of Inherited Disorders": sex chromosomes, XX and XY | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
+
+## Variation
+TIER: AI-checked
+S: No two people, dogs or daisies are exactly alike. This lesson looks at where those differences come from: the genes an organism inherits, the conditions it grows up in, or both together. It also explains why variation in a population is so large, and how new variants appear through mutation.
+LV: GCSE · Foundation and Higher
+O: Describe variation and explain that it can have genetic causes, environmental causes or both
+O: Describe simply how the genome and the environment together shape the phenotype
+O: Explain that all variants arise from mutations, and how often a mutation changes the phenotype
+REQ: aqa-gcse-biology:4.6.2.1.b @1
+REQ: aqa-gcse-biology:4.6.2.1.a @2
+REQ: aqa-gcse-biology:4.6.2.1.c @3
+REQ: aqa-gcse-biology:4.6.2.1.d @3
+PRE: Genetic inheritance
+PRE: Protein synthesis and mutations
+H: Why individuals differ @1
+HOOK: Identical twins share exactly the same genes. Yet by the time they are adults, one may be taller, heavier or have a scar the other doesn't. If the genes are the same, where do the differences come from?
+P: The differences between individuals of the same species are called **variation**. In any **population** there is variation in almost every characteristic: height, eye colour, leaf size, milk yield, resistance to disease.
+P: Variation has three possible causes:
+- **Genetic causes**: differences in the **genes** (alleles) an individual inherited from its parents. Eye colour, blood group and inherited disorders such as cystic fibrosis are examples.
+- **Environmental causes**: differences in the **conditions** the individual grew up in, such as diet, light, climate, disease or accidents. A scar, a language you speak or a dyed hair colour are examples.
+- **A combination of both**: most characteristics, such as height and body mass, depend on genes **and** the environment together.
+D: bio-gcse-variation-causes
+P: Plants show this clearly. Cuttings from one parent plant are **clones** with identical genes, but if one grows in good light and the other in shade, the shaded one will be smaller. That difference must be environmental.
+!: "Characteristics are caused either by genes or by the environment." Most are affected by both. A plant can inherit genes for being tall but will still grow short in poor soil.
+M1@1: Two clones of a plant grow to very different heights. What is the most likely cause? | The conditions they grew in | Different alleles inherited | A mutation in every cell | Different numbers of chromosomes | Clones have identical genes, so the difference must come from the environment, such as light or soil.
+MATCH1@1: Match each characteristic to the main cause of its variation. | Blood group = Genetic ; A scar on the knee = Environmental ; Adult height = Both genes and environment ; Language spoken = Environmental | Blood group depends only on inherited alleles; height depends on genes and diet.
+K: **Variation**: differences between individuals of the same species. Causes: **genetic** (inherited genes), **environmental** (the conditions they develop in) or, most often, **a combination of both**.
+H: Genome plus environment @2
+P: An organism's **genome** is all of its genetic material. Its **phenotype** is the set of characteristics it actually shows.
+P: The genome sets the **range** of what is possible; the environment decides where in that range the organism ends up. A wheat plant's genes might allow it to grow 120 cm tall, but if it is short of water or nitrogen it may only reach 80 cm. A dwarf wheat variety can never reach 120 cm, however well it is fed.
+P: So a simple way to put it: **phenotype = genotype + environment**, with the two interacting.
+X: A gardener grows a tall variety and a dwarf variety of pea, each in rich soil and in poor soil.
+> Tall variety, rich soil: about 120 cm. Tall variety, poor soil: about 80 cm.
+> Dwarf variety, rich soil: about 50 cm. Dwarf variety, poor soil: about 34 cm.
+> Within each variety the genes are the same, so the difference between soils is environmental.
+> The dwarf plants never reach the height of the tall ones, even in rich soil, so genes also matter.
+> Height here depends on both genes and environment.
+M2@2: What sets the upper limit to how tall a plant can grow? | Its genes | The amount of light | The soil it grows in | The amount of water | The genome sets the possible range; the environment decides where in that range the plant ends up.
+SA3@2: Describe how a person's genes and environment can both affect their adult body mass. | Genes inherited from their parents affect things such as body build and how the body uses food, setting a likely range. Environmental factors such as diet and exercise then affect where in that range the person's body mass ends up. | Genes give a likely range or build ; Diet and exercise are environmental ; Body mass depends on both
+K: The **genome** sets the possible range; the **environment** affects where the **phenotype** falls within it. Most characteristics come from the two interacting.
+H: Where new variants come from @3
+P: There is usually a **large amount of genetic variation** within a population. Most of a species' genes come in several versions, called **variants** (alleles).
+P: Every variant first appeared as a **mutation**: a change in the base sequence of DNA. Mutations happen **all the time**, for example when DNA is copied before a cell divides.
+P: When a mutation happens, its effect on the phenotype depends on where it is and what it changes:
+- **Most** have **no effect** at all on the phenotype.
+- **Some** have a small effect: they **influence** the phenotype.
+- **Very few** decide a characteristic on their own: they **determine** the phenotype.
+D: bio-gcse-variant-effects
+P: Very occasionally a mutation produces a **new phenotype**. Usually this is no help. But if the environment changes and the new phenotype happens to suit the new conditions, individuals with it survive and breed better. The new variant can then spread through the species **relatively quickly**.
+D: bio-gcse-variation-survival
+!: "All mutations are harmful." Most mutations have no effect at all, a few are harmful, and a very few turn out to be useful.
+M3@3: What is the effect on the phenotype of most mutations? | Nothing at all | A brand-new characteristic | The death of the organism | A harmful genetic disorder | Most mutations don't change the phenotype; only very few determine a characteristic.
+MS3@3: Which statements about mutations are true? | Mutations happen continuously ; All variants first arose as mutations | Most mutations cause disease ; Most mutations change the phenotype | Mutations occur all the time and are the source of every variant. Most have no effect on the phenotype, and only a few are harmful.
+K: All variants come from **mutations**, which happen **continuously**. Most have **no effect**, some **influence** the phenotype, very few **determine** it. A rare new phenotype that suits a **changed environment** can spread quickly.
+EXAM2#biology-u15-58-e1@1: Explain why one identical twin may be 3 cm taller than the other, even though identical twins have the same genes. | 2 | Identical twins have identical genes, so the difference cannot be genetic. It must be caused by the environment, such as differences in their diet or illness while growing. | Same genes so the difference is not genetic ; → So it is caused by the environment, e.g. diet | Saying it is caused by genes ; Saying it is caused by a mutation without explanation |  | Accept any sensible environmental factor such as diet, exercise or illness.
+EXAM3#biology-u15-58-e2@3: Explain how a mutation could cause a rapid change in a species. | 3 | Mutations occur all the time and occasionally one produces a new phenotype. If the environment changes and the new phenotype is suited to the new conditions, individuals with it are more likely to survive and reproduce. They pass on the new variant, so it spreads quickly through the species. | A mutation produces a new phenotype ; It suits a change in the environment, so these individuals survive and reproduce ; → So the new variant is passed on and spreads quickly | Saying all mutations are useful ; Saying the organism decides to mutate ; Not linking to an environmental change |  | The final mark needs the link between survival and passing on the variant.
+EV: established | Phenotypic variation results from genetic variation, environmental influences and interactions between the two.
+EV: established | New alleles arise by mutation; most mutations are neutral, some are harmful and a small number are beneficial.
+T: Variation | The differences between individuals of the same species
+T: Genome | All of the genetic material of an organism
+T: Phenotype | The characteristics an organism actually shows
+T: Variant | One of the different versions of a gene in a population
+T: Mutation | A change in the base sequence of DNA
+Q: Name the three possible causes of variation. | Genetic, environmental, or a combination of both.
+Q: Give an example of a characteristic with a purely genetic cause. | Eye colour, blood group, or an inherited disorder such as cystic fibrosis.
+Q: Why must differences between clones be environmental? | Clones have identical genes.
+Q: Where do all variants come from? | Mutations.
+Q: What effect do most mutations have on the phenotype? | None at all: the phenotype is unchanged.
+Q: When can a new phenotype spread quickly? | When it suits a change in the environment.
+SUM: Variation can be genetic, environmental or, most often, both.
+SUM: The genome sets a range; the environment decides where the phenotype falls in it.
+SUM: Populations usually have lots of genetic variation, and every variant began as a mutation.
+SUM: Most mutations have no effect, some influence the phenotype and very few determine it.
+SUM: A rare new phenotype that suits an environmental change can spread quickly.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.1 "Variation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 19.1 "Population Evolution": sources of genetic variation, mutation, and the effects of environment on phenotype | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/19-1-population-evolution
+SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair": mutations and their consequences | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/14-6-dna-repair
+
+## Evolution by natural selection
+TIER: AI-checked
+S: All living things today descend from simple cells that lived over three billion years ago. This lesson explains how that happened: variation, a struggle to survive, and the passing on of the alleles that helped. It ends with how one species can split into two.
+LV: GCSE · Foundation and Higher
+O: Describe evolution as inherited characteristics of a population changing over time, driven by natural selection
+O: Explain, step by step, how natural selection leads to evolution
+O: Explain how two populations of one species can become two separate species
+REQ: aqa-gcse-biology:4.6.2.2.a @1
+REQ: aqa-gcse-biology:4.6.2.2.b @1
+REQ: aqa-gcse-biology:4.6.2.2.c @2
+REQ: aqa-gcse-biology:4.6.2.2.d @3
+PRE: Variation
+H: Life's long history @1
+HOOK: In the 1800s, the peppered moths around Manchester were almost all pale. Within fifty years of factory soot blackening the trees, almost all of them were dark. Nobody bred them. What changed them?
+P: **Evolution** is a change, over time, in the **inherited characteristics** of a **population**. It happens through a process called **natural selection**, and over long periods it can produce **new species**.
+P: The **theory of evolution by natural selection** says that **every species alive today**, including humans, evolved from **simple life forms**. These first living things were simple single cells, and they appeared **more than three billion years ago**.
+D: bio-gcse-life-timeline
+P: The theory was put forward by **Charles Darwin** in 1859. It is now supported by a huge amount of evidence, from fossils to DNA.
+!: "Evolution means an individual animal changes during its life." Individuals don't evolve. Evolution is a change in a **population** over many generations.
+M1@1: When did the first simple life forms appear on Earth? | More than three billion years ago | About ten thousand years ago | About one million years ago | About sixty-six million years ago | The theory says all species evolved from simple single cells that first appeared over three billion years ago.
+K: **Evolution**: the **inherited characteristics** of a **population** change over many generations, by **natural selection**. All species evolved from **simple life forms** that appeared **over three billion years ago**.
+H: How natural selection works @2
+P: Natural selection works in a series of linked steps:
+- **Variation**: individuals in a population differ, because of their different alleles. Some variants arose by mutation.
+- **Competition**: more young are born than can survive. They compete for food, water, mates and space, and face predators and disease.
+- **Survival of the best suited**: individuals with the phenotypes **best suited** to the environment are more likely to survive.
+- **Reproduction**: those survivors breed and **pass on their alleles** to their offspring.
+- **Change over generations**: the useful alleles become more common in the population. Over many generations the population changes: it evolves.
+D: bio-gcse-natural-selection
+X: Peppered moths in a polluted wood.
+> Variation: most moths were pale, but a few dark ones existed because of a mutation.
+> Soot made the tree bark dark, so pale moths stood out to birds and dark moths were camouflaged.
+> Birds ate more pale moths; more dark moths survived.
+> The surviving dark moths bred and passed on the allele for dark wings.
+> Over many generations most of the moths became dark.
+!: "The moths turned dark so that they would be camouflaged." Organisms can't change their genes on purpose. The dark variant already existed; the environment just selected it.
+SEQ2@2: Put the steps of natural selection in order. | Individuals in a population show variation ; Those best suited to the environment survive ; The survivors reproduce ; Their alleles are passed on to the offspring ; Over many generations the population changes | Variation comes first; the environment selects; the alleles of the survivors become more common.
+M2@2: Why did dark peppered moths become more common in polluted areas? | Birds saw and ate fewer of them | They chose to change their wing colour | Soot on the trees gave them a mutation | Pale moths were unable to breed at all | The dark variant already existed; being camouflaged on dark bark, more dark moths survived to breed.
+SA3@2: Bacteria in a hospital vary in their resistance to an antibiotic. Explain how the population could become resistant over time. | Some bacteria have a variant that makes them resistant. When the antibiotic is used, the non-resistant bacteria die but the resistant ones survive. The survivors reproduce and pass on the resistance allele, so over many generations most of the population is resistant. | Some bacteria vary and are resistant ; The antibiotic kills the others; resistant ones survive ; They reproduce and pass on the allele ; The population becomes mostly resistant over time
+K: Natural selection: **variation** → **competition** → the **best suited survive** → they **reproduce** → they **pass on their alleles** → over many generations the population **evolves**.
+H: From one species to two @3
+P: A **species** is a group of organisms that can **interbreed to produce fertile offspring**.
+P: Sometimes one population gets split into two **isolated** groups that can no longer meet, for example by a new river, a mountain range or the sea. Each group lives in different conditions, so natural selection favours different phenotypes in each.
+P: Over many generations the two groups become more and more different. Eventually their phenotypes differ **so much** that, even if they met again, they **could not breed together** and have **fertile** young. They have become **two new species**.
+D: bio-gcse-speciation
+!: "A horse and a donkey must be one species because they can produce a mule." Mules are infertile, so horses and donkeys are separate species.
+M3@3: When have two populations become separate species? | They can't produce fertile offspring together | They look slightly different from each other | They live on different sides of a wide river | They eat different foods from each other | The test of a species is the ability to interbreed and produce fertile offspring.
+K: Two populations have become **two new species** once their phenotypes differ so much that they **can't breed together** and have **fertile offspring**.
+EXAM4#biology-u15-59-e1@2: Some rabbits in a cold, snowy area have thicker fur than others. Explain how natural selection could lead to most rabbits in the area having thick fur. | 4 | Rabbits show variation in fur thickness because of different alleles. Rabbits with thicker fur are better suited to the cold, so they are more likely to survive the winter. They reproduce and pass on the alleles for thick fur to their offspring. Over many generations the allele for thick fur becomes more common, so most rabbits have thick fur. | Variation in fur thickness due to different alleles ; Thick-furred rabbits more likely to survive the cold ; They reproduce and pass on their alleles ; → Over many generations most of the population has thick fur | Saying rabbits grow thicker fur because they need it ; Saying the cold causes the mutation ; Missing the idea of many generations |  | Marks are for the steps of natural selection applied to the rabbits.
+EXAM2#biology-u15-59-e2@3: Explain what it tells you about two populations of birds on different islands if they can no longer produce fertile offspring together. | 2 | They have become two separate species. Over time, natural selection made their phenotypes so different that they can no longer produce fertile offspring together. | They are now two different species ; → Because their phenotypes have become so different that they cannot produce fertile offspring | Saying they are the same species ; Saying they cannot breed because they are on different islands |  | The second mark needs the link between different phenotypes and not producing fertile offspring.
+EV: established | Natural selection acts on heritable variation; individuals with advantageous traits leave more offspring, so the frequency of those alleles increases in the population.
+EV: established | Earliest evidence of life comes from microfossils and chemical traces over 3.5 billion years old.
+EV: established | The rise of dark (melanic) peppered moths in industrial Britain and their decline after clean-air laws is a well-studied case of natural selection.
+T: Evolution | How a population's inherited characteristics change across many generations
+T: Natural selection | The process by which individuals best suited to their environment survive and pass on their alleles
+T: Species | A group of organisms that can interbreed to produce fertile offspring
+T: Competition | The struggle between organisms for limited resources such as food, mates and space
+Q: What is evolution? | A population's inherited characteristics changing over time, by natural selection.
+Q: From what did all species evolve? | Simple life forms that appeared over three billion years ago.
+Q: Which individuals are most likely to survive and reproduce? | Those with phenotypes best suited to their environment.
+Q: What do survivors pass on to their offspring? | Their alleles.
+Q: Why did dark moths increase in polluted areas? | They were camouflaged on dark bark, so birds ate fewer of them.
+Q: How do you know two populations are different species? | They can't breed together to give fertile young.
+SUM: Evolution is a change in a population's inherited characteristics over time, through natural selection.
+SUM: All species evolved from simple life forms that first appeared over three billion years ago.
+SUM: Variation, competition, survival of the best suited and passing on alleles drive natural selection.
+SUM: Populations change over many generations, not individuals during their lifetimes.
+SUM: Two populations become two species when they can no longer produce fertile offspring together.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.2 "Evolution" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": natural selection, variation and the origin of species | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
+SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species": reproductive isolation and allopatric speciation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
+
+## Selective breeding
+TIER: AI-checked
+S: Modern maize, Friesian cows and Labradors were all shaped by people choosing which animals and plants to breed. This lesson explains how selective breeding works, what people breed for, how it has changed our food, and why too much of it can harm a breed.
+LV: GCSE · Foundation and Higher
+O: Describe selective breeding as people choosing which plants and animals breed, to bring out chosen characteristics
+O: Describe the steps of selective breeding and give examples of characteristics chosen
+O: Explain the impact of selective breeding, including the problem of inbreeding
+REQ: aqa-gcse-biology:4.6.2.3.b @1
+REQ: aqa-gcse-biology:4.6.2.3.c @2
+REQ: aqa-gcse-biology:4.6.2.3.d @2
+REQ: aqa-gcse-biology:4.6.2.3.a @3
+REQ: aqa-gcse-biology:4.6.2.3.e @3
+PRE: Evolution by natural selection
+H: People doing the selecting @1
+HOOK: The wild grass that maize came from has ears the size of your little finger, with a handful of rock-hard seeds. Today a single maize cob holds about 500 soft, sweet grains. Nobody used a laboratory. How was it done?
+P: **Selective breeding**, also called **artificial selection**, is when **humans** decide which plants and animals breed, so that the offspring have particular **genetic characteristics**.
+P: It works like natural selection, except that **people** do the choosing instead of the environment. Humans have been doing it for **thousands of years**: since the first farmers bred **food crops** from **wild plants** and tamed wild animals to make **domesticated** ones such as cattle, sheep and dogs.
+D: bio-gcse-wild-to-crop
+M1@1: What is another name for selective breeding? | Artificial selection | Natural selection | Genetic engineering | Adult cell cloning | People, not the environment, choose which individuals breed, so it is called artificial selection.
+K: **Selective breeding** (**artificial selection**): **humans** choose which plants and animals breed, for particular characteristics. It has been done for **thousands of years**.
+H: How it is done @2
+P: The steps of selective breeding:
+- Start with a **mixed population** that shows variation.
+- Choose **parents** that show the **desired characteristic** most strongly, for example the cows that give the most milk.
+- **Breed** them together.
+- From the **offspring**, choose those that show the characteristic best, and breed them together.
+- **Repeat** for **many generations**, until **every** offspring has the characteristic.
+D: bio-gcse-selective-steps
+P: The characteristic may be chosen because it is **useful** or because people like its **appearance**. Examples:
+- **Disease resistance** in food crops such as wheat.
+- Cattle that give **more meat or milk**.
+- Pet dogs with a **gentle nature**.
+- Flowers that are **large or unusual**.
+D: bio-gcse-breeding-examples
+SEQ2@2: Put the steps of selective breeding in order. | Choose parents with the desired characteristic ; Breed them together ; Choose the offspring that show it best ; Breed these together ; Repeat over many generations | Each generation, the best are chosen to breed, until all offspring show the characteristic.
+M2@2: A farmer wants a herd of cattle that all give lots of milk. Which cows should she breed from? | The ones that give the most milk | Any healthy cows at random | The ones that give the least milk | The ones that are the youngest | Choosing parents with the desired characteristic makes the next generation more likely to show it.
+K: **Steps**: choose **parents** with the characteristic → breed → choose the best **offspring** → breed → **repeat** for many generations. Chosen for **usefulness** (disease resistance, more meat or milk) or **appearance** (large flowers, gentle dogs).
+H: Benefits and problems @3
+P: **Impact on food plants and animals:**
+- Crops give **higher yields** and better-tasting food, and resist disease, so more food can be grown on the same land.
+- Animals give more meat, milk, eggs or wool, so farming is more productive.
+- Selective breeding changes populations **much faster** than natural selection would.
+P: **Problems**: breeding the **closest relatives** with the best features again and again is called **inbreeding**. It reduces variation, so:
+- Harmful **recessive alleles** become more common, and more individuals inherit two copies. Some breeds are **prone to particular diseases** or **inherited defects**. Many pedigree dogs suffer from joint or breathing problems.
+- With little variation, a whole crop or breed could be wiped out by a **new disease** or a change in conditions, because none of them may resist it.
+!: "Selective breeding creates brand-new genes." It can only work with alleles already in the population. It changes how common they are.
+M3@3: Why are some pedigree dog breeds prone to inherited defects? | Inbreeding makes harmful recessive alleles common | Selective breeding causes many new mutations | The dogs are fed the wrong kind of diet | Their genes are changed in a laboratory first | Breeding close relatives reduces variation and makes it more likely that offspring inherit two harmful recessive alleles.
+SA3@3: Suggest one benefit and two problems of growing a field of wheat produced by many generations of selective breeding. | Benefit: it may give a high yield or resist a known disease. Problems: there is little variation, so a new disease could kill the whole crop; and inbreeding may have made harmful recessive alleles common. | A benefit such as higher yield or disease resistance ; Little variation, so a new disease could destroy it all ; Inbreeding may cause inherited defects
+K: **Benefits**: higher **yields**, better food, faster change than nature. **Problems**: **inbreeding** reduces variation, so breeds become **prone to disease** and **inherited defects**, and a new disease could wipe them out.
+EXAM4#biology-u15-60-e1@2: Describe how a plant breeder could produce a variety of tomato plant that is resistant to a disease. | 4 | Start with a mixed population of tomato plants and expose them to the disease. Choose the plants that resist the disease best and breed them together. From their offspring, again choose the most resistant plants and breed those. Repeat this over many generations until all the offspring are resistant. | Choose the most resistant plants as parents ; Breed them together ; Select the most resistant offspring and breed them ; Repeat over many generations until all offspring are resistant | Describing genetic engineering ; Saying the plants become resistant because they are exposed ; Missing the idea of many generations |  | One mark for each correct step in a logical sequence.
+EXAM3#biology-u15-60-e2@3: Explain why breeds of animal produced by selective breeding can suffer from inherited defects. | 3 | Selective breeding often involves breeding closely related animals, which is inbreeding. This reduces variation in the breed. So harmful recessive alleles become more common, and more offspring inherit two copies and show the defect. | Selective breeding often involves breeding close relatives (inbreeding) ; Variation in the breed is reduced ; → So harmful recessive alleles are more likely to be inherited in pairs | Saying selective breeding causes mutations ; Saying the defects are caused by the environment ; Not mentioning recessive alleles |  | The final mark needs the link from reduced variation to inheriting two harmful alleles.
+EV: established | Domestication of crops such as maize from teosinte, and of animals such as dogs and cattle, began about 10,000 years ago or earlier through human selection.
+EV: established | Inbreeding increases homozygosity, raising the frequency of disorders caused by recessive alleles in pedigree breeds.
+T: Selective breeding | People choosing which plants or animals breed, to bring out wanted characteristics
+T: Artificial selection | Another name for selective breeding
+T: Inbreeding | Breeding closely related individuals together
+T: Domesticated | Bred by people over generations from wild ancestors, for farming or as pets
+Q: What is selective breeding? | Humans choosing which plants and animals breed, for particular genetic characteristics.
+Q: How long have people been doing it? | Thousands of years.
+Q: Which individuals are chosen as parents? | Those that show the desired characteristic most strongly.
+Q: When does the process stop? | When all the offspring show the characteristic.
+Q: Give two characteristics people breed for. | Any two of: disease resistance, more meat or milk, gentle nature, large or unusual flowers.
+Q: What problem can inbreeding cause? | Breeds prone to disease or inherited defects.
+SUM: Selective breeding means humans choose which plants and animals breed.
+SUM: Choose the best parents, breed, choose the best offspring, and repeat for many generations.
+SUM: Characteristics are chosen for usefulness or appearance.
+SUM: It has greatly increased food production since farming began thousands of years ago.
+SUM: Inbreeding reduces variation, so breeds become prone to disease and inherited defects.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.3 "Selective breeding" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": artificial selection compared with natural selection | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
+SRC: Smithsonian National Museum of Natural History, "Teosinte to maize": domestication of maize by selection | secondary | 2026-12-06 | https://naturalhistory.si.edu/education/teaching-resources/life-science/teosinte-maize
+
+## Genetic engineering
+TIER: AI-checked
+S: Diabetics once injected insulin taken from pigs' pancreases. Today almost all of it is made by bacteria carrying a human gene. This lesson explains what genetic engineering is, how a gene is moved, what it is used for in farming and medicine, and why some people are worried about it.
+LV: GCSE · Foundation and Higher
+O: Describe genetic engineering as changing an organism's genome by adding a gene from another organism
+O: Give examples of genetic engineering in crops and bacteria, and explain its benefits, risks and objections
+O: Describe the main steps in genetic engineering (Higher)
+REQ: aqa-gcse-biology:4.6.2.4.a @1
+REQ: aqa-gcse-biology:4.6.2.4.e @1
+REQ: aqa-gcse-biology:4.6.2.4.b @2
+REQ: aqa-gcse-biology:4.6.2.4.c @2
+REQ: aqa-gcse-biology:4.6.2.4.d @2
+REQ: aqa-gcse-biology:4.6.2.4.f @2
+REQ: aqa-gcse-biology:4.6.2.4.g @2
+REQ: aqa-gcse-biology:4.6.2.4.h @2
+REQ: aqa-gcse-biology:4.6.2.4.i @3
+REQ: aqa-gcse-biology:4.6.2.4.j @3
+PRE: Selective breeding
+PRE: DNA and the genome
+H: Moving a gene between species @1
+HOOK: There are tobacco plants that glow in the dark, and goats whose milk contains spider-silk protein. Neither could ever have been made by selective breeding. How did the genes get there?
+P: **Genetic engineering** changes an organism's **genome** by adding a **gene taken from a different organism**, so that it gains a characteristic people want.
+P: Genes can be **cut out** of the chromosomes of humans and other organisms and **transferred** into the cells of a different organism, even one of a different species. Because the genetic code is the same in all living things, the new cell reads the gene and makes the protein.
+P: Unlike selective breeding, genetic engineering can add a characteristic the species never had, and it is much faster.
+!: "Genetic engineering is the same as selective breeding." Selective breeding works only with alleles already in the species, over many generations. Genetic engineering moves a gene from one organism into another, in one step.
+M1@1: What does genetic engineering do? | Adds a gene from another organism | Breeds the best parents together | Copies an organism exactly | Removes all mutations from a genome | A gene is cut from one organism and put into the genome of another.
+K: **Genetic engineering**: changing an organism's **genome** by putting in a **gene from another organism**, so it gains a characteristic people want. Genes are **cut out** and **transferred**.
+H: Uses, benefits and risks @2
+P: **In medicine:**
+- **Bacteria** have been engineered to make **human insulin** to treat **diabetes**. They grow fast in huge tanks, so large amounts can be made cheaply.
+- Medical research is exploring using genetic modification to treat some **inherited disorders**, such as cystic fibrosis, by giving cells a working copy of a gene. This is called **gene therapy**.
+P: **In agriculture:** crops whose genes have been modified are called **genetically modified (GM) crops**. Examples:
+- Crops that **resist insect attack** by making a substance that kills insects that eat them.
+- Crops that **resist herbicides** (weedkillers), so a field can be sprayed to kill weeds without killing the crop.
+- Crops that **resist diseases** or that give **bigger, better fruits**.
+P: GM crops **generally give higher yields**.
+D: bio-gcse-gm-crops
+P: **Concerns and objections:**
+- GM crops might affect **wild flowers and insects**. For example, pollen might carry herbicide resistance to wild plants, or insects that are not pests might be harmed.
+- Some people think the long-term effects on **human health** of eating GM food haven't yet been studied enough.
+- Some people object on **ethical** or religious grounds, feeling it is wrong to move genes between species.
+D: bio-gcse-ge-scales
+!: "GM food has been proved to be harmful." There is no good evidence that approved GM foods harm health, but some people feel long-term effects have not been studied enough.
+M2@2: Why are some GM crops made resistant to herbicides? | So weeds can be sprayed but the crop survives | So insects can no longer eat their leaves | So they can make their own human insulin | So they need no water at all to grow | Spraying weedkiller removes competition from weeds while the resistant crop survives.
+MS2@2: Which are concerns people have about GM crops? | Effects on wild flowers and insects ; Unknown long-term effects of eating them | Higher yields of food ; Making insulin for diabetes | The concerns are about wildlife and about health; higher yields and making insulin are benefits of genetic engineering.
+SA3@2: Evaluate the use of GM insect-resistant crops. | Benefit: the crop kills insects that eat it, so less is lost and yields are higher, and farmers need less insecticide spray. Risks: insects that are not pests might be harmed, genes might spread to wild plants, and some feel health effects are not fully known. A judgement weighing these, e.g. useful where insect damage is severe if wildlife is monitored. | Higher yield / less crop lost ; Less insecticide needed ; Possible harm to other insects or wild plants ; A reasoned judgement
+K: **Uses**: bacteria make **human insulin**; **GM crops** resist **insects**, **herbicides** or **disease**, or give **bigger fruits** and **higher yields**; research into treating **inherited disorders**. **Concerns**: **wild flowers and insects**, **human health** not fully explored, **ethical objections**.
+H: The main steps (Higher) @3
+P: The main steps of genetic engineering, using human insulin as the example:
+- **Enzymes** are used to **isolate** (cut out) the required gene, here the human insulin gene, from a chromosome.
+- The gene is inserted into a **vector**: something that will carry it into the target cell. The vector is usually a **bacterial plasmid** (a small ring of DNA) or a **virus**. The same enzymes cut the plasmid open, and the gene is joined in.
+- The vector then carries the gene **into the cells** that need it, here bacteria.
+- The bacteria multiply. Each one has the gene and makes **insulin**, which is collected and purified.
+D: bio-gcse-ge-steps
+P: When genes are transferred into **plants or animals**, it is done at an **early stage** of their **development**, for example into a fertilised egg or an embryo. Then every cell that grows from it contains the gene, and the organism develops with the desired characteristic.
+!: "The plasmid is the gene." The plasmid is only the carrier (vector). The useful gene is joined into it.
+SEQ3@3: Put the steps of making human insulin in bacteria in order. | Cut out the insulin gene with enzymes ; Cut open a plasmid with the same enzymes ; Insert the gene into the plasmid ; Put the plasmid into a bacterium ; The bacteria multiply and make insulin | The gene is isolated, put into a vector, and the vector carries it into the bacteria.
+M3@3: Why are genes put into plant or animal cells at an early stage of development? | So every cell that grows contains the gene | So the cells stop dividing at that point | So no vector is needed to carry the gene | So the gene can easily be removed later | All the cells of the organism come from that early cell, so they all carry the gene.
+K: **Steps (Higher)**: **enzymes** isolate the gene → it goes into a **vector** (**plasmid** or **virus**) → the vector inserts it into the **required cells** → for plants and animals, done at an **early stage** of development.
+EXAM4#biology-u15-61-e1@3: Describe how bacteria can be genetically engineered to produce human insulin. | 4 | Enzymes are used to cut the insulin gene out of a human chromosome. The same enzymes cut open a bacterial plasmid, and the insulin gene is inserted into it, so the plasmid becomes the vector. The plasmid is put into a bacterium. The bacteria multiply, and each makes human insulin, which is collected. | Enzymes isolate the insulin gene ; The gene is inserted into a plasmid (vector) ; The vector is put into bacteria ; The bacteria multiply and make insulin | Saying the bacteria are bred selectively ; Saying the whole chromosome is inserted ; Not naming a vector |  | One mark per correct step; accept a virus as the vector.
+EXAM4#biology-u15-61-e2@2: Some farmers grow GM maize that is resistant to herbicides. Evaluate the use of this GM maize. | 4 | Benefits: the field can be sprayed with herbicide to kill weeds without harming the maize, so the maize has less competition and gives a higher yield. Risks: the resistance gene might spread to wild plants, producing herbicide-resistant weeds, and wild flowers and the insects that depend on them could be reduced. Some people think health effects are not fully known. Overall it raises yields, but its effects on wildlife should be monitored. | Weeds killed without killing the crop ; Less competition, so a higher yield ; Gene could spread to wild plants, or wild flowers and insects reduced ; → A reasoned judgement weighing benefits against risks | Giving only benefits ; Saying GM maize kills insects ; No conclusion |  | Up to three marks for benefits and risks; one for a judgement linked to them.
+EV: established | Recombinant human insulin, produced by genetically modified bacteria, was approved for medical use in 1982 and has largely replaced animal insulin.
+EV: established | Insect-resistant (Bt) and herbicide-tolerant GM crops are widely grown; scientific reviews have found no evidence that approved GM foods are less safe to eat than conventional foods, while effects on wildlife remain studied and debated.
+T: Genetic engineering | Changing an organism's genome by putting in a gene from another organism
+T: GM crop | A crop plant whose genes have been changed by genetic engineering
+T: Vector | Something used to carry a gene into a cell, such as a plasmid or virus
+T: Plasmid | A small ring of DNA found in bacteria
+T: Herbicide | A chemical that kills weeds
+Q: What is genetic engineering? | Changing an organism's genome by adding a gene from another organism.
+Q: What useful substance is made by engineered bacteria? | Human insulin, to treat diabetes.
+Q: Give two ways crops have been genetically modified. | Any two of: resist insect attack, resist herbicides, resist disease, bigger better fruits.
+Q: Give two concerns about GM crops. | Effects on wild flowers and insects; health effects of eating them not fully explored.
+Q: Higher: what is used to cut out a gene? | Enzymes, which cut DNA at particular places.
+Q: Higher: name two types of vector. | A bacterial plasmid and a virus.
+SUM: Genetic engineering adds a gene from another organism to change a genome.
+SUM: Bacteria make human insulin; GM crops resist insects, herbicides or disease and give higher yields.
+SUM: Concerns include effects on wild flowers and insects and on human health.
+SUM: Research is exploring genetic modification to treat inherited disorders.
+SUM: Higher: enzymes isolate the gene, a vector carries it into cells, early in development.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.4 "Genetic engineering" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": gene cloning with plasmids, restriction enzymes and transgenic organisms | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+SRC: National Academies of Sciences, Engineering, and Medicine, "Genetically Engineered Crops: Experiences and Prospects" (2016) | secondary | 2016-05-17 | https://nap.nationalacademies.org/catalog/23395/genetically-engineered-crops-experiences-and-prospects
+
+## Cloning
+TIER: AI-checked
+S: In 1996 a sheep called Dolly was born with no father: she was a clone of an adult ewe. This lesson covers four ways of making clones, from a gardener's cuttings to adult cell cloning, and weighs up the benefits and risks of cloning plants and animals.
+LV: GCSE · Foundation and Higher
+O: Describe how plants are cloned by tissue culture and by cuttings
+O: Describe how animals are cloned by embryo transplants and by adult cell cloning
+O: Evaluate the benefits and risks of cloning
+REQ: aqa-gcse-biology:4.6.2.5.a @1
+REQ: aqa-gcse-biology:4.6.2.5.b @1
+REQ: aqa-gcse-biology:4.6.2.5.c @2
+REQ: aqa-gcse-biology:4.6.2.5.d @2
+PRE: Sexual and asexual reproduction
+PRE: Genetic engineering
+H: Cloning plants @1
+HOOK: Some orchids are so rare that only a few plants are left in the wild. Seeds from them are slow and unreliable. Yet a nursery can grow thousands of identical orchids from a single plant. How?
+P: A **clone** is genetically identical to its parent. Cloning is a kind of asexual reproduction: no gametes, only **mitosis**.
+P: **Tissue culture**: small groups of cells, often from a growing tip, are taken from part of a plant. They are grown on a sterile **growth medium** containing nutrients and **plant hormones**. The cells divide and develop into many **identical new plants**.
+- It is important for **preserving rare plant species**, because many plants can be grown from very little material.
+- It is used **commercially in nurseries** to produce large numbers of identical plants quickly, all year round.
+D: bio-gcse-plant-cloning
+P: **Cuttings**: an older, simpler method that gardeners use. A short piece of stem with a few leaves is cut from a **parent plant**, dipped in **rooting powder** (which contains hormones), and planted in damp **compost**. It grows roots and becomes a new plant. Many identical new plants can be made from one parent.
+D: bio-gcse-cuttings
+!: "Cuttings need pollination to grow." A cutting just grows roots by mitosis. No flowers, pollen or seeds are involved.
+M1@1: Why is tissue culture useful for conserving rare plants? | Many plants come from a few cells | It creates new varieties | It increases genetic variation | It needs pollination by insects | Tissue culture can make large numbers of identical plants from very little material.
+MATCH1@1: Match each plant cloning method to its description. | Tissue culture = Small groups of cells grown on a sterile medium ; Cuttings = A short piece of stem planted in compost ; Rooting powder = Contains hormones that help roots form ; Growth medium = Nutrients and hormones the cells grow on | Both methods give plants genetically identical to the parent.
+K: **Tissue culture**: small groups of cells grown on a **growth medium** into identical plants; used to **preserve rare species** and **in nurseries**. **Cuttings**: a piece of stem grows into a new plant; old, simple, used by **gardeners**.
+H: Cloning animals @2
+P: **Embryo transplants**: used to make many copies of prize farm animals.
+- Sperm from a prize bull fertilises an egg from a prize cow, and an embryo begins to develop.
+- While it is still a small ball of cells, **before the cells become specialised**, the embryo is **split apart** into several smaller embryos.
+- Each identical embryo is **transplanted** into a different **host mother**, which carries it to birth.
+- The calves are clones of **each other**, but not of their parents, because the embryo came from sexual reproduction.
+D: bio-gcse-embryo-transplant
+P: **Adult cell cloning**: makes a clone of an adult animal, as with Dolly the sheep.
+- An **unfertilised egg cell** is taken from a female, and its **nucleus** is removed.
+- A **skin cell** (or another **adult body cell**) is taken from the animal to be cloned, and its nucleus is put into the empty egg cell.
+- An **electric shock** makes the egg cell start to **divide**, forming an **embryo**.
+- The embryo's cells carry **the skin cell's genetic information**.
+- Once the embryo is a ball of cells, it is put into the **womb** of an adult female, a host mother, where it continues to develop.
+D: bio-gcse-adult-cloning
+X: Who is the lamb a clone of? A skin cell comes from sheep A, an egg cell from sheep B, and sheep C is the host mother.
+> The egg cell's own nucleus, from B, is removed.
+> The nucleus from A's skin cell goes into the egg, so almost all the genetic information is A's.
+> C only provides the womb; none of her genes are passed on.
+> So the lamb is a clone of sheep A.
+!: "A cloned lamb is a clone of the mother that gave birth to it." The host mother only carries it. The clone is of the animal that gave the nucleus.
+SEQ2@2: Put the steps of adult cell cloning in order. | Remove the nucleus from an unfertilised egg cell ; Insert the nucleus from an adult skin cell ; Give an electric shock to start division ; The embryo develops into a ball of cells ; Put the embryo into a host mother's womb | The nucleus swap comes first; the shock starts division; the embryo then goes into a womb.
+M2@2: In an embryo transplant, when is the embryo split apart? | Before its cells become specialised | After the calf is born | Before fertilisation takes place | After it has grown a heart | Unspecialised cells can still develop into a whole animal, so the split must happen early.
+M2@2: In adult cell cloning, what makes the egg cell start to divide? | An electric shock | A sperm cell | A plant hormone | Rooting powder | The shock stimulates the egg cell, now holding the adult nucleus, to divide and form an embryo.
+K: **Embryo transplants**: split an embryo **before its cells specialise**; put each piece into a **host mother**. **Adult cell cloning**: remove the **egg cell's nucleus** → insert an **adult skin cell nucleus** → **electric shock** → **embryo** → into a **womb**. The clone matches the **nucleus donor**.
+H: Is cloning a good idea? @3
+P: **Benefits:**
+- Plants and animals with useful characteristics, such as high milk yield or disease resistance, can be copied **quickly and in large numbers**.
+- **Rare or endangered** plants and animals can be saved.
+- Cloning research may help medicine, for example making cells for **therapeutic cloning**.
+P: **Risks and problems:**
+- Clones have **no variation**, so a single new disease could wipe out a whole crop or herd.
+- Adult cell cloning has a **low success rate**, and cloned animals may have health problems and shorter lives. Dolly developed arthritis and lung disease and died at six.
+- Some people have **ethical objections**, especially to the idea of cloning humans.
+!: "Cloning creates new characteristics." It only copies an existing genome. New characteristics need mutation, sexual reproduction or genetic engineering.
+M3@3: What is the main risk of planting a whole field with a single clone? | One disease could kill every plant | The plants will all grow to different heights | The plants will be unable to grow roots | The plants will produce no seeds at all | With no genetic variation, if one plant is not resistant to a disease, none of them are.
+SA3@3: Suggest why a farmer might use embryo transplants rather than natural breeding for a prize dairy herd. | Many calves can be produced from one pair of prize parents in a short time, because the embryos are split and carried by host mothers. All the calves have the same useful genes, so the herd is uniform. | Many offspring from the best parents quickly ; Host mothers carry them, not the prize cow ; All calves share the useful genes
+K: **Benefits**: copy useful organisms **quickly**, save **rare species**, medical research. **Risks**: **no variation** (disease could wipe them out), **low success rate** and health problems in animals, **ethical** concerns.
+EXAM4#biology-u15-62-e1@2: Describe how adult cell cloning is used to produce a clone of a sheep. | 4 | An unfertilised egg cell has its nucleus taken out. The nucleus of a skin cell from the sheep to be cloned is put into the empty egg. An electric shock makes the egg cell divide to form an embryo. The embryo is put into the womb of a host mother, where it develops into a lamb that is a clone of the sheep that gave the skin cell. | Remove the nucleus from an unfertilised egg cell ; Insert the nucleus from an adult body (skin) cell ; An electric shock makes it divide into an embryo ; The embryo is implanted into the womb of a host mother | Saying the egg is fertilised by sperm ; Saying the clone is of the egg donor ; Describing embryo transplants instead |  | One mark per correct step; steps should be in a logical order.
+EXAM3#biology-u15-62-e2@1: Explain why a nursery might use tissue culture rather than growing plants from seed. | 3 | Seeds come from sexual reproduction, so the plants would vary. Tissue culture gives plants that are genetically identical to a parent with the desired features, so the nursery can sell plants that are all the same. It also produces many plants quickly from a small amount of material, all year round. | Plants from seed vary, because of sexual reproduction ; → So tissue culture gives identical plants with the desired features ; Many plants quickly from little material | Saying tissue culture gives variation ; Saying seeds are clones ; Giving no reason |  | Credit any correct advantage of identical plants, such as uniform size or flowering time.
+EV: established | Plant tissue culture and micropropagation are widely used in horticulture and for conserving endangered plant species.
+EV: established | Dolly the sheep (1996) was the first mammal cloned from an adult somatic cell by nuclear transfer; she died in 2003 aged six.
+T: Clone | An organism that is genetically identical to its parent or to another organism
+T: Tissue culture | Growing new plants from small groups of cells on a growth medium
+T: Cuttings | Pieces of a plant that grow into new plants
+T: Embryo transplant | Splitting an embryo and putting the identical pieces into host mothers
+T: Adult cell cloning | Putting a body cell's nucleus into an empty egg cell to grow a clone of the adult
+Q: Give two uses of tissue culture. | Preserving rare plant species; producing plants commercially in nurseries.
+Q: What does rooting powder contain? | Plant hormones that help roots grow.
+Q: When must an embryo be split in an embryo transplant? | Before its cells become specialised.
+Q: What is removed from the egg cell in adult cell cloning? | Its nucleus.
+Q: What makes the egg cell start to divide? | An electric shock.
+Q: Who is a cloned animal genetically identical to? | The animal that gave the body cell nucleus.
+SUM: Tissue culture grows identical plants from small groups of cells; it preserves rare species and supplies nurseries.
+SUM: Cuttings are an old, simple way for gardeners to make identical plants.
+SUM: Embryo transplants split an early embryo before its cells specialise and use host mothers.
+SUM: Adult cell cloning: empty egg + adult nucleus + electric shock → embryo → womb.
+SUM: Clones lack variation, so disease is a risk; animal cloning has low success and raises ethical issues.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.5 "Cloning" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": reproductive cloning by somatic cell nuclear transfer | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+SRC: The Roslin Institute, University of Edinburgh, "Dolly the sheep" | secondary | 2026-12-06 | https://www.ed.ac.uk/roslin/about/dolly
+
+## Darwin and the theory of evolution
+TIER: AI-checked
+S: In 1859 Charles Darwin published a book that changed biology for ever. This lesson follows how he reached the theory of evolution by natural selection, how it differs from Lamarck's earlier idea, and why so many people took decades to accept it.
+LV: GCSE · Foundation and Higher
+O: Describe how Darwin developed the theory of evolution by natural selection and summarise its main ideas
+O: Explain why the theory was only accepted gradually
+O: Compare Lamarck's idea of inheritance with Darwin's theory
+REQ: aqa-gcse-biology:4.6.3.1.a @1
+REQ: aqa-gcse-biology:4.6.3.1.b @1
+REQ: aqa-gcse-biology:4.6.3.1.c @2
+REQ: aqa-gcse-biology:4.6.3.1.d @3
+PRE: Evolution by natural selection
+H: Darwin's journey to a theory @1
+HOOK: When Darwin visited the Galápagos Islands at the age of 26, he barely noticed the finches. Back in England, a bird expert told him they were over a dozen different species, each with a different beak. That puzzle stayed with him for twenty years.
+P: **Charles Darwin** sailed round the world on **HMS Beagle** from 1831 to 1836 as the ship's naturalist. He made careful **observations** of plants, animals, rocks and **fossils**. On the **Galápagos Islands** he found that each island had its own kinds of **finches**, with beaks suited to different foods.
+D: bio-gcse-darwin-voyage
+P: Back home he spent more than twenty years on **experiments** (for example, breeding pigeons), reading and **discussion** with other scientists. New ideas in **geology** showed that the Earth was very old, and **fossils** showed that living things had changed. These helped him to propose the **theory of evolution by natural selection**:
+- Individuals of a species show **a wide range of variation** in a characteristic.
+- Those whose characteristics **suit the environment best** are **more likely to survive** and breed successfully.
+- The characteristics that helped them survive are **passed on** to the next generation.
+P: Darwin published his ideas in the book **On the Origin of Species** in **1859**. The ideas were revolutionary, and caused great **controversy**.
+D: bio-gcse-natural-selection
+M1@1: In which year was On the Origin of Species published? | 1859 | 1831 | 1909 | 1953 | Darwin published his theory in 1859, after over twenty years of work following his voyage.
+MS1@1: Which helped Darwin develop his theory? | Observations made on his voyage ; Years of experiments and discussion ; Fossils and new ideas in geology | Knowledge of genes and DNA ; Studying bacteria with an electron microscope | Darwin used his observations, experiments, discussions, and the new knowledge of geology and fossils. Genes and DNA weren't understood until long after.
+K: **Darwin**: voyage on **HMS Beagle**, observations (e.g. **Galápagos finches**), experiments, discussion, **geology** and **fossils** → **natural selection**: **variation**; the **best suited survive** and breed; their characteristics are **passed on**. Published **On the Origin of Species**, **1859**.
+H: A slow acceptance @2
+P: Darwin's theory took many years to be accepted, for three main reasons:
+- It **challenged religious belief** (religion) that **God created every living thing** on Earth. Many people, including scientists, found that hard to accept.
+- In 1859 there **wasn't enough evidence** to convince many scientists.
+- Nobody knew **how** characteristics were inherited, or what caused variation. This **mechanism** wasn't understood until about **50 years later**, when genes were discovered.
+D: bio-gcse-slow-acceptance
+!: "Darwin's theory was accepted at once by scientists." Many scientists doubted it for decades, until genetics explained how variation and inheritance work.
+M2@2: Why couldn't Darwin explain how characteristics were inherited? | Genes hadn't been discovered yet | He never studied any animals | He didn't believe in variation | Fossils hadn't been found yet | The mechanism of inheritance only became clear about 50 years after his book.
+SA3@2: Suggest why many people in 1859 did not accept Darwin's theory. | It went against the religious belief that God created every living thing. There was little evidence at the time. Darwin could not explain how characteristics were inherited, because genes were unknown. | Challenged belief that God made all living things ; Not enough evidence at the time ; Mechanism of inheritance unknown
+K: Accepted **gradually** because it **challenged the idea that God made all living things**, there was **too little evidence** at first, and the **mechanism of inheritance** wasn't known for **50 years**.
+H: Lamarck's different idea @3
+P: Earlier, **Jean-Baptiste Lamarck** suggested a different theory. It was based mainly on one idea: changes that occur in an organism's body during its **lifetime** could be handed down to its offspring.
+- For example, he thought a giraffe stretching its neck to reach high leaves would get a slightly longer neck, and its young would be born with longer necks.
+- Similarly, he thought a muscle used a lot would grow bigger, and the bigger muscle would be inherited.
+P: Today we know this almost never works: in the **vast majority** of cases, such inheritance **can't occur**. A bodybuilder's children aren't born with big muscles. Only changes to the DNA in gametes can be inherited.
+D: bio-gcse-lamarck-darwin
+P: **Darwin's explanation** of long necks: giraffes already **varied** in neck length because of their alleles. In a drought, those with longer necks reached more food, survived and bred, passing on the alleles for long necks.
+!: "Lamarck's and Darwin's ideas are the same because both explain change." Lamarck said changes acquired during life are inherited; Darwin said existing variation is selected by the environment.
+M3@3: What was the main idea of Lamarck's theory? | Changes gained in life are inherited | Only the best-suited organisms survive | Variation comes from mutations | New species form when populations split | Lamarck thought characteristics acquired during an organism's life could be passed to its offspring.
+K: **Lamarck**: changes made **during an organism's life** are **inherited**. We now know this almost never happens. **Darwin**: existing **variation** is **selected**.
+EXAM3#biology-u15-63-e1@3: Compare how Lamarck and Darwin would explain why giraffes have long necks. | 3 | Lamarck would say giraffes stretched their necks to reach food during their lives, and this acquired change was inherited by their young. Darwin would say giraffes already varied in neck length; those with longer necks were more likely to survive and breed, and passed on the alleles for long necks. | Lamarck: necks stretched during life ; Lamarck: the acquired change was inherited ; → Darwin: variation already existed, and longer-necked giraffes survived and passed on their alleles | Saying Darwin thought giraffes stretched their necks ; Saying giraffes chose to grow longer necks ; Describing only one scientist |  | Marks need a point about each scientist; the third mark needs the link to survival and passing on alleles.
+EXAM3#biology-u15-63-e2@2: Give three reasons why Darwin's theory was only gradually accepted. | 3 | It went against the belief that God created every living thing. There was not enough evidence at the time to convince many scientists. How characteristics are inherited was not known until about 50 years later. | It went against the belief that God created every living thing ; Not enough evidence at the time ; How characteristics are inherited was not known | Saying Darwin was not a scientist ; Saying there were no fossils ; Giving the same reason twice |  | One mark for each different reason; accept equivalent wording.
+EV: established | Darwin's voyage on HMS Beagle (1831–1836), and later studies of Galápagos specimens, contributed to his theory, published in On the Origin of Species in 1859.
+EV: established | Inheritance of acquired characteristics (Lamarckism) is not supported for most traits; heritable change comes from changes in DNA passed on in gametes.
+T: Natural selection | The process by which the individuals best suited to their environment survive and pass on their characteristics
+T: Lamarckism | The idea that changes gained during an organism's life can be passed to its offspring
+T: Theory | A well-tested explanation supported by evidence
+Q: What ship did Darwin sail on? | HMS Beagle, from 1831 to 1836.
+Q: What did Darwin notice about Galápagos finches? | Each island had its own kinds, with beaks suited to different foods.
+Q: Name Darwin's book and its date. | On the Origin of Species, 1859.
+Q: Give one reason the theory was slow to be accepted. | It challenged the belief that God made all living things, there was little evidence, or inheritance wasn't understood.
+Q: How long after the book was the mechanism of inheritance known? | About 50 years.
+Q: What did Lamarck think was inherited? | Changes an organism developed during its life.
+SUM: Darwin's voyage, experiments, discussions, geology and fossils led to his theory of natural selection.
+SUM: Individuals vary; the best suited survive and breed; their characteristics are passed on.
+SUM: On the Origin of Species (1859) was controversial.
+SUM: It was accepted slowly: it challenged religious belief, lacked evidence and couldn't explain inheritance.
+SUM: Lamarck thought changes made during life are inherited; this almost never happens.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.1 "Theory of evolution" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": Darwin, the Galápagos and natural selection | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
+SRC: Natural History Museum, London, "Charles Darwin: history's most famous biologist" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html
+
+## Wallace and speciation
+TIER: AI-checked
+S: Darwin wasn't the only person to think of natural selection. This lesson tells the story of Alfred Russel Wallace, who reached the same idea on the other side of the world, his work on warning colours and on how new species form, and the steps by which one species can become two.
+LV: GCSE · Foundation and Higher
+O: Describe Wallace's work and how it led Darwin to publish the theory of natural selection
+O: Explain the impact of Darwin's and Wallace's ideas on biology
+O: Describe the steps that give rise to new species
+REQ: aqa-gcse-biology:4.6.3.2.a @1,2
+REQ: aqa-gcse-biology:4.6.3.2.b @1
+REQ: aqa-gcse-biology:4.6.3.2.c @1
+REQ: aqa-gcse-biology:4.6.3.2.d @3
+REQ: aqa-gcse-biology:4.6.3.2.e @3
+PRE: Darwin and the theory of evolution
+H: Alfred Russel Wallace @1
+HOOK: In 1858, lying ill with fever on an island in what is now Indonesia, Alfred Russel Wallace wrote out an idea and posted it to Darwin. It was almost exactly the theory Darwin had been working on, unpublished, for twenty years.
+P: **Alfred Russel Wallace** was a naturalist who **worked all over the world**, especially in the Amazon and South-East Asia, **collecting evidence** for evolution. Thinking about what he had seen, he came up with the **theory of evolution by natural selection** **independently** of Darwin.
+P: In **1858** Darwin and Wallace's ideas were presented together in **joint writings**: a joint paper read to scientists in London. This pushed Darwin to finish and publish **On the Origin of Species** the **following year**, **1859**.
+D: bio-gcse-darwin-wallace
+P: Wallace is best known for two things:
+- **Warning colouration**: he explained why some animals, such as wasps and poison frogs, have bright colours. Predators learn that the colours mean a sting or poison, so brightly coloured individuals are attacked less, survive and pass on their alleles.
+- His **theory of speciation**: how new species form.
+D: bio-gcse-warning-colours
+M1@1: What happened in 1858? | Darwin and Wallace's ideas were presented together | Darwin set off on his voyage on HMS Beagle | Mendel published his work on pea plants | The structure of DNA was finally discovered | After the joint writings of 1858, Darwin hurried to finish his book, which came out in 1859.
+M1@1: How does warning colouration help an animal survive? | Predators learn to avoid it | It keeps the animal warm | It hides it against the background | It helps it find a mate in the dark | Predators that have been stung or poisoned once learn to leave the brightly coloured pattern alone.
+K: **Wallace** gathered evidence **worldwide** and proposed natural selection **independently**. **Joint writings** with Darwin in **1858** prompted **On the Origin of Species** in **1859**. Best known for **warning colouration** and **speciation**.
+H: The impact of their ideas @2
+P: Darwin and Wallace's ideas changed biology completely:
+- Instead of each species being created separately and staying the same, all living things are seen as **related**, descended from **common ancestors**.
+- It gave one explanation for the huge **variety** of life, and for **adaptations**: features suited to the environment.
+- It changed how organisms are **classified**, so that groups reflect evolutionary relationships.
+- It underpins modern biology, from understanding **antibiotic resistance** to tracing how diseases spread.
+P: Some people still disagree with evolution for religious reasons, but in science the theory is now **widely accepted**, supported by evidence from fossils, genetics and observed change.
+M2@2: How did Darwin and Wallace's ideas change biology? | All species were seen as related | Species were shown never to change | Genes were found on chromosomes | Fossils were shown to be young | Natural selection means living things share common ancestors and change over time.
+K: **Impact**: all organisms are **related** through **common ancestors**; it explains **variety** and **adaptations**, shapes **classification**, and underpins modern biology.
+H: How new species form @3
+P: Wallace did a lot of **pioneering work** on speciation. Since then, much **more evidence** has built up, leading to our **current understanding** of how speciation happens.
+P: The steps that give rise to a new species:
+- **Isolation**: two populations of a species become separated, for example by a new river, a mountain range, or rising sea level, so they can't breed with each other.
+- **Genetic variation**: each population has a wide range of alleles, and the two populations have different ones.
+- **Natural selection**: conditions differ on each side, such as climate, food or predators. In each population the alleles for the best-suited phenotypes become more common, but they are **different** alleles in each.
+- **Speciation**: over a long time the two populations become so different that they can **no longer interbreed** to produce **fertile offspring**. They are now two species.
+D: bio-gcse-speciation-steps
+D: bio-gcse-speciation
+!: "Isolation alone makes a new species." Isolation only stops the populations mixing. They become new species only after natural selection has made them too different to produce fertile offspring together.
+SEQ3@3: Put the steps of speciation in order. | Two populations become isolated ; Each population has its own genetic variation ; Natural selection favours different alleles in each ; They can no longer produce fertile offspring together | Isolation, then different selection pressures, until the populations are too different to breed.
+SA3@3: A population of lizards is split by rising sea levels onto two islands, one hot and dry and one cool and wet. Suggest how this could lead to two new species. | The two populations are isolated, so they can't interbreed. Each has different variation. Different conditions on each island mean natural selection favours different alleles. Over many generations they become so different they can't produce fertile offspring together. | Isolated, so no interbreeding ; Different conditions favour different alleles ; Eventually can't produce fertile offspring: two species
+K: **Speciation**: **isolation** → **genetic variation** in each population → **natural selection** of different alleles → populations can **no longer produce fertile offspring** together.
+EXAM4#biology-u15-64-e1@3: Describe the steps that give rise to a new species. | 4 | Two populations of a species become isolated, for example by a river or the sea, so they can't interbreed. Each population has genetic variation. The conditions in each area are different, so natural selection favours different alleles in each population. Eventually the populations are so different that they cannot interbreed to produce fertile offspring, so they are two species. | Populations become isolated ; Genetic variation in each population ; Different conditions, so natural selection favours different alleles ; → So eventually they cannot produce fertile offspring together | Saying animals choose to change ; Missing isolation ; Saying isolation alone makes a new species |  | One mark per step; the last mark needs the link to fertile offspring.
+EXAM2#biology-u15-64-e2@1: Describe the part Alfred Russel Wallace played in the publication of Darwin's theory. | 2 | Wallace reached the theory of natural selection independently, from evidence he gathered around the world. His joint writings with Darwin in 1858 pushed Darwin into publishing On the Origin of Species in 1859. | Proposed the theory independently of Darwin ; Joint writings in 1858 led Darwin to publish in 1859 | Saying Wallace wrote On the Origin of Species ; Saying Wallace disagreed with natural selection ; Confusing Wallace with Mendel |  | Accept 'published with Darwin' for the second mark if the effect on Darwin is described.
+EV: established | Darwin's and Wallace's papers were read together at the Linnean Society in July 1858; On the Origin of Species was published in November 1859.
+EV: established | Allopatric speciation, in which geographically isolated populations diverge until reproductively isolated, is well documented.
+T: Speciation | The formation of a new species
+T: Isolation | When populations are separated and can't breed with each other
+T: Warning colouration | Bright colours that warn predators an animal is harmful or tastes bad
+T: Common ancestor | An earlier species from which two or more later species evolved
+Q: Who proposed natural selection independently of Darwin? | Alfred Russel Wallace.
+Q: What happened in 1858? | Darwin and Wallace's ideas were presented together in joint writings.
+Q: What is Wallace best known for? | His work on warning colours in animals, and on how new species form.
+Q: Why do some animals have warning colours? | Predators learn to avoid them, so they survive and pass on their alleles.
+Q: What must happen for two populations to be new species? | They can no longer interbreed to produce fertile offspring.
+Q: Name the four steps of speciation. | Isolation, genetic variation, natural selection, speciation.
+SUM: Wallace proposed natural selection independently, from evidence he collected worldwide.
+SUM: After joint writings in 1858, Darwin published On the Origin of Species in 1859.
+SUM: Wallace is known for work on warning colouration and on speciation.
+SUM: Their ideas showed all living things are related through common ancestors.
+SUM: Speciation: isolation, variation, natural selection, then no fertile offspring together.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.2 "Speciation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: Natural History Museum, London, "Who was Alfred Russel Wallace?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/who-was-alfred-russel-wallace.html
+SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species": allopatric speciation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
+
+## Understanding genetics
+TIER: AI-checked
+S: Today we know genes are sections of DNA on chromosomes. Working that out took about a hundred years and many scientists. This lesson follows the story from Mendel's pea plants to the structure of DNA, and asks why Mendel's discovery was ignored in his lifetime.
+LV: GCSE · Foundation and Higher
+O: Describe Mendel's breeding experiments and what he concluded about inheritance
+O: Explain why the importance of Mendel's work wasn't recognised until after his death
+O: Describe how later discoveries about chromosomes, genes and DNA led to the gene theory
+REQ: aqa-gcse-biology:4.6.3.3.b @1
+REQ: aqa-gcse-biology:4.6.3.3.a @1,2
+REQ: aqa-gcse-biology:4.6.3.3.c @3
+REQ: aqa-gcse-biology:4.6.3.3.d @3
+REQ: aqa-gcse-biology:4.6.3.3.e @3
+REQ: aqa-gcse-biology:4.6.3.3.f @3
+PRE: Genetic inheritance
+PRE: Darwin and the theory of evolution
+H: Mendel's peas @1
+HOOK: Gregor Mendel grew and counted almost 30,000 pea plants in a monastery garden. His results explained heredity, but when he died in 1884 hardly anyone had read them.
+P: In the **mid-19th century** (the 1850s and 1860s), **Gregor Mendel**, a monk in what is now the Czech Republic, did **breeding experiments** on **pea plants**. He studied clear-cut characteristics, such as **tall** or **dwarf** plants, and round or wrinkled seeds.
+P: He crossed pure-breeding tall plants with pure-breeding dwarf plants. **All** the offspring were tall. When he bred these offspring together, the dwarf characteristic **reappeared**: about **3 tall to 1 dwarf**.
+P: From his results he concluded that each characteristic is controlled by **'units'** that are **passed on to offspring unchanged**. The dwarf unit hadn't blended away in the tall offspring; it was hidden, then came back. Today we call these units **genes**, and the hidden version a **recessive allele**.
+D: bio-gcse-mendel-peas
+D: bio-gcse-monohybrid
+!: "Offspring are a blend of their parents." Mendel showed the units don't blend: a characteristic can skip a generation and reappear unchanged.
+M1@1: What did Mendel experiment on? | Pea plants | Fruit flies | Bacteria | Finches | Mendel bred pea plants and counted the characteristics of the offspring.
+NUM1@1: In Mendel's second generation, 300 plants were tall. Using a 3 : 1 ratio, how many plants would you expect to be dwarf? | 100 | 0 | plants | 3 tall : 1 dwarf, so dwarf = 300 ÷ 3 = 100.
+K: **Mendel** (mid-1800s) bred **pea plants**. Characteristics are controlled by **'units'** (genes) **passed on unchanged**; a hidden characteristic can reappear (e.g. **3 : 1**).
+H: Ignored for 35 years @2
+P: Mendel published his results in **1866**, but their importance wasn't recognised until after his death. Reasons include:
+- He published in a little-known journal, so few scientists read it.
+- He was a monk, not part of the main scientific community.
+- Nobody had seen **chromosomes** or **genes**, so there was no structure in the cell to explain his 'units'.
+- Many scientists believed characteristics **blended**, and his maths-based approach was unusual in biology.
+P: In **1900**, other scientists got similar results and found Mendel's paper. Only then was his work seen as important.
+M2@2: Why wasn't the importance of Mendel's work recognised in his lifetime? | Nobody knew of chromosomes or genes | His experiments gave no results | He studied animals, not plants | He worked after Darwin had died | With no known structure to explain his 'units', and little readership, his work was overlooked.
+SA3@2: Suggest why scientists in the 1860s did not see the importance of Mendel's work. | Few read it because it was in a little-known journal and he was not well known. Genes and chromosomes had not been discovered, so his 'units' could not be explained. Many believed characteristics blended. | Few scientists read it ; No knowledge of chromosomes or genes ; Belief in blending inheritance
+K: Mendel's work was **overlooked** until 1900: little-read, by an unknown monk, and **genes and chromosomes were unknown**.
+H: Building the gene theory @3
+P: The understanding of genetics developed step by step:
+- **Late 19th century**: improved microscopes and stains let scientists see **chromosomes** and how they behave when cells **divide**.
+- **Early 20th century**: scientists noticed that **chromosomes behaved in the same way as Mendel's 'units'**: they come in pairs and separate when gametes form. This suggested that the units, now called **genes**, are **located on chromosomes**.
+- **Mid-20th century**: in **1953** the **structure of DNA** was worked out by Watson and Crick, using X-ray images by Rosalind Franklin. Then scientists worked out **how genes work**: the base code that makes proteins.
+P: This work by **many scientists** over about a century led to the **gene theory**.
+D: bio-gcse-gene-timeline
+D: bio-gcse-double-helix
+SEQ3@3: Put these discoveries in order. | Mendel's 'units' from pea experiments ; Chromosomes seen during cell division ; Genes linked to chromosomes ; Structure of DNA worked out | Mid-1800s, late 1800s, early 1900s, then 1953.
+M3@3: What showed that genes are on chromosomes? | Chromosomes behaved like Mendel's units | The DNA structure was found in 1953 | Mendel saw them with a microscope | Darwin's finches had different beaks | Chromosomes pair and separate just as Mendel's units do, which suggested the units are on them.
+K: **Late 1800s**: chromosomes seen in cell division. **Early 1900s**: chromosomes behave like Mendel's units, so **genes are on chromosomes**. **1953**: **DNA structure**, then how genes work. Many scientists → **gene theory**.
+EXAM3#biology-u15-65-e1@1: Describe what Mendel did and what he concluded. | 3 | Mendel carried out breeding experiments on pea plants, crossing plants with different characteristics such as tall and dwarf and counting the offspring. He concluded that each characteristic is controlled by units that are passed on to offspring unchanged. | Breeding experiments on pea plants ; Counted characteristics of offspring over generations ; Concluded inheritance is by units passed on unchanged | Saying Mendel discovered DNA ; Saying he worked on fruit flies ; Saying characteristics blend |  | Accept 'genes' for 'units' in the final mark.
+EXAM4#biology-u15-65-e2@3: Describe how the understanding of genetics developed after Mendel's experiments. | 4 | In the late 19th century, scientists observed how chromosomes behave during cell division. In the early 20th century they saw that chromosomes behaved like Mendel's units, so they concluded the units, now called genes, were on chromosomes. In 1953 DNA's structure was worked out, and then how genes work. Many scientists' work together built the gene theory. | Late 1800s: chromosomes observed in cell division ; Early 1900s: chromosomes behave like Mendel's units ; → So genes are on chromosomes ; Mid-1900s: DNA structure and gene function worked out | Putting events in the wrong order ; Saying Mendel saw chromosomes ; Missing the link between units and chromosomes |  | Award marks for correct stages in the correct order.
+EV: established | Mendel presented his pea experiments in 1865 and published them in 1866; they were rediscovered independently in 1900 by de Vries, Correns and von Tschermak.
+EV: established | The Sutton–Boveri chromosome theory (about 1902–1903) proposed that Mendel's factors are carried on chromosomes; the double-helix structure of DNA was published in 1953.
+T: Gene | A short section of DNA on a chromosome that codes for a characteristic
+T: Gene theory | The theory that characteristics are inherited through genes on chromosomes
+T: Pure-breeding | Always producing offspring with the same characteristic when bred together
+Q: What did Mendel study? | Inheritance in pea plants.
+Q: What did Mendel call the things that control characteristics? | 'Units', now called genes.
+Q: What ratio did Mendel find in the second generation? | About 3 tall to 1 dwarf.
+Q: Give one reason Mendel's work was ignored. | Genes and chromosomes were unknown; few people read his paper.
+Q: What was observed in the late 19th century? | Chromosomes and how they behave during cell division.
+Q: When was the structure of DNA worked out? | 1953, the mid-20th century.
+SUM: Mendel bred pea plants and found characteristics are passed on as unchanged 'units'.
+SUM: His work was overlooked until after his death, partly because genes and chromosomes were unknown.
+SUM: Late 1800s: chromosomes observed during cell division.
+SUM: Early 1900s: chromosomes behave like Mendel's units, so genes are on chromosomes.
+SUM: 1953: DNA structure found, then how genes work; many scientists built the gene theory.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.3 "The understanding of genetics" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 12.1 "Mendel's Experiments and the Laws of Probability" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
+SRC: OpenStax, Biology 2e, section 13.1 "Chromosomal Theory and Genetic Linkage" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage
+
+## Fossils and the evidence for evolution
+TIER: AI-checked
+S: How do we know life has changed over billions of years? This lesson looks at the evidence: genes, fossils and bacteria that evolve before our eyes. It explains the three ways fossils form, why the record of early life is patchy, and how to read an evolutionary tree.
+LV: GCSE · Foundation and Higher
+O: Describe the evidence for evolution, including genes, fossils and antibiotic resistance
+O: Describe how fossils form and explain why the fossil record of early life is incomplete
+O: Interpret evolutionary trees and other information about how organisms have changed
+REQ: aqa-gcse-biology:4.6.3.4.a @1
+REQ: aqa-gcse-biology:4.6.3.4.b @1
+REQ: aqa-gcse-biology:4.6.3.4.c @1
+REQ: aqa-gcse-biology:4.6.3.5.a @2
+REQ: aqa-gcse-biology:4.6.3.5.b @2
+REQ: aqa-gcse-biology:4.6.3.5.c @2
+REQ: aqa-gcse-biology:4.6.3.5.d @3
+REQ: aqa-gcse-biology:4.6.3.5.e @3
+PRE: Understanding genetics
+H: The evidence @1
+HOOK: In 2004, scientists predicted that a fish with leg-like fins should be found in rocks about 375 million years old. They searched those rocks in Arctic Canada and found Tiktaalik: half fish, half land animal.
+P: Today, natural selection is **widely accepted** by scientists as the explanation of evolution. Darwin had little evidence; now there is a lot:
+- **Genes**: we now know characteristics are **inherited through genes**, which explains how variation is inherited, the missing piece in Darwin's time. DNA also shows how closely species are related.
+- **The fossil record**: fossils show how living things have changed over millions of years.
+- **Antibiotic resistance**: we can watch bacteria **evolve resistance** to antibiotics in just a few years.
+M1@1: Which of these is evidence for evolution? | Bacteria becoming resistant to antibiotics | Clones being identical to their parent | Plants growing taller in sunlight | Muscles growing with exercise | We can observe natural selection making bacteria resistant, which shows evolution happening.
+K: Evolution is now **widely accepted**. Evidence: **genes** pass characteristics on; the **fossil record**; how **antibiotic resistance** evolves in bacteria.
+H: How fossils form @2
+P: **Fossils** are what is left of organisms that lived **millions of years ago**, found in **rocks**. They form in three ways:
+- From parts of organisms that **didn't decay**, because at least one condition that decay needs was missing. For example, insects trapped in **amber** (tree resin) or animals frozen in ice, where there is too little oxygen, warmth or moisture for microorganisms.
+- When parts of an organism are **replaced by minerals** as they slowly decay. This is how most bone and shell fossils form: a rock copy of the original.
+- As **preserved traces**: **footprints**, **burrows** and **rootlet traces** left in mud that later hardened into rock.
+D: bio-gcse-fossil-types
+P: **Why is the fossil record incomplete?** Many of the earliest life forms were **soft-bodied**, so they left few traces. And most of those traces have been **destroyed by geological activity**, such as rocks being folded, melted or worn away. So scientists **cannot be certain how life began** on Earth.
+!: "Every organism that died left a fossil." Fossils only form in rare conditions, and soft bodies rarely fossilise, so the record has big gaps.
+MATCH2@2: Match each fossil to how it formed. | Insect in amber = Conditions for decay were absent ; Dinosaur bone in rock = Replaced by minerals ; Dinosaur footprint = A preserved trace ; Worm burrow = A preserved trace | Fossils form when decay is prevented, when minerals replace tissue, or as traces.
+M2@2: Why can't scientists be sure how life began? | Early life was soft-bodied and left few traces | Fossils of early life are all too large | Early organisms decayed far too slowly | Fossils are only found in amber | Soft bodies rarely fossilise, and geological activity destroyed most early traces.
+K: **Fossils**: remains in rock. Formed by **no decay** (e.g. amber), **mineral replacement**, or **traces** (footprints, burrows, rootlet traces). Early life was **soft-bodied** and traces were **destroyed by geological activity**, so how life began is **uncertain**.
+H: Reading the record @3
+P: Rock forms in layers, with the **oldest at the bottom**: older rock lies below younger rock. Fossils in deeper layers are generally older. Comparing layers shows **how much or how little organisms have changed** as life developed. Some, like sharks and horseshoe crabs, have changed little over hundreds of millions of years; others, like horses, have changed a lot.
+D: bio-gcse-fossil-layers
+P: An **evolutionary tree** shows how scientists believe organisms are **related**. It uses **classification data** for living organisms and **fossil data** for extinct ones.
+- The base of the tree is the **common ancestor**.
+- Each branching point is a common ancestor of the organisms above it.
+- Two organisms whose branches join **more recently** (closer to the tips) are **more closely related**.
+- A branch that stops before the present is an **extinct** species.
+D: bio-gcse-evo-tree
+P: In the exam you may need to **extract** information from **charts**, **graphs** or **tables** and interpret it, as well as from evolutionary trees: for example, a table of fossil dates or a graph of a species' numbers over time.
+X: Using the evolutionary tree of dogs, cats, lions and the sabre-tooth.
+> Lions and cats meet at the most recent branching point, so they are the most closely related.
+> The dog branch splits off nearest the base, so dogs are least closely related to the cats.
+> The sabre-tooth branch ends before today, so it is extinct; scientists know it only from fossils.
+!: "Humans evolved from modern chimpanzees." Humans and chimpanzees share a common ancestor that lived millions of years ago; neither evolved from the other.
+M3@3: On an evolutionary tree, which two species are most closely related? | Those sharing the most recent common ancestor | Those at opposite ends of the tree | Those whose branches end at the same height | Those with the longest branches | The more recently two branches split, the more closely related the organisms are.
+SA3@3: Explain how fossils in different rock layers can show that organisms have changed over time. | Rock layers form one on top of another, so deeper layers are older. Comparing fossils from deeper and shallower layers shows how organisms looked at different times, so you can see how much they have changed. | Deeper layers are older ; Compare fossils in different layers ; Shows how much organisms changed
+K: Lower rock layers are **older**; fossils show **how much or how little** organisms have changed. **Evolutionary trees** use classification and fossil data; organisms with a **more recent common ancestor** are **more closely related**.
+EXAM3#biology-u15-66-e1@2: Describe three ways in which fossils can be formed. | 3 | Parts of an organism do not decay because a condition needed for decay, such as oxygen, is missing. Minerals gradually replace parts of the organism as it decays. Traces of an organism, such as footprints or burrows, are preserved in rock. | Parts not decayed because conditions for decay are absent ; Parts replaced by minerals as they decay ; Preserved traces such as footprints, burrows or rootlet traces | Saying fossils form when organisms decay completely ; Describing only one way ; Saying all fossils are in amber |  | One mark for each correct way; examples alone without the process gain no marks.
+EXAM2#biology-u15-66-e2@2: Explain why there are very few fossils of the earliest forms of life. | 2 | The earliest life forms were soft-bodied, so they left few traces. Most traces that did form have been destroyed by geological activity. | Early organisms were soft-bodied, so few traces formed ; Traces destroyed by geological activity | Saying there was no life then ; Saying fossils decay over time ; Saying scientists haven't looked |  | Accept 'rocks moved, melted or eroded' for geological activity.
+EV: established | Fossils form by permineralisation, preservation in conditions that prevent decay (e.g. amber, ice) and as trace fossils.
+EV: established | Tiktaalik roseae, a 375-million-year-old transitional fossil between fish and four-limbed animals, was found in 2004 in rocks predicted to contain such forms.
+T: Fossil | The remains or traces of an organism from millions of years ago, found in rock
+T: Evolutionary tree | A diagram showing how scientists think organisms are related
+T: Fossil record | The history of life shown by all the fossils found
+T: Trace fossil | A preserved sign of an organism, such as a footprint or burrow
+Q: Name three kinds of evidence for evolution. | Genes, the fossil record, and antibiotic resistance in bacteria.
+Q: Why don't insects in amber decay? | Conditions needed for decay, such as oxygen, are absent.
+Q: Give two examples of trace fossils. | Footprints, burrows or rootlet traces.
+Q: Why are early life forms rare as fossils? | They were soft-bodied, and traces were destroyed by geological activity.
+Q: In rock layers, where are the oldest fossils? | Usually in the deepest layers.
+Q: What data are used to build evolutionary trees? | Classification data for living organisms and fossil data for extinct ones.
+SUM: Evolution is widely accepted; evidence comes from genes, fossils and antibiotic resistance.
+SUM: Fossils are remains of ancient organisms found in rocks.
+SUM: They form where decay is prevented, by mineral replacement, or as traces.
+SUM: Early soft-bodied life left few traces, so how life began is uncertain.
+SUM: Fossils show how much organisms changed; evolutionary trees show relationships.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.3.4 "Evidence for evolution" and 4.6.3.5 "Fossils" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": evidence of evolution from fossils and molecular biology | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
+SRC: Natural History Museum, London, "What is a fossil?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/what-are-fossils.html
+
+## Extinction
+TIER: AI-checked
+S: More than 99% of all species that have ever lived are now extinct. This lesson explains what extinction means, the factors that can wipe a species out, from new predators to asteroid strikes, and why the rate of extinction today worries scientists.
+LV: GCSE · Foundation and Higher
+O: Define extinction
+O: Describe factors that can lead to a species becoming extinct
+O: Explain how a combination of factors drove a real species to extinction
+REQ: aqa-gcse-biology:4.6.3.6.a @1
+REQ: aqa-gcse-biology:4.6.3.6.b @2,3
+PRE: Fossils and the evidence for evolution
+H: What extinction means @1
+HOOK: The last passenger pigeon, a bird called Martha, died in Cincinnati Zoo in 1914. Only a century earlier, flocks of billions had darkened the skies of North America for days.
+P: A species becomes **extinct** when **no individuals** of it are **still alive** anywhere. Once a species is extinct, it can't come back.
+P: Extinction is a normal part of evolution: most species that have ever lived are extinct, and we know them only from **fossils**. A species that is still alive but in danger of extinction is called **endangered**.
+D: bio-gcse-life-timeline
+M1@1: When is a species extinct? | No individuals of it are left alive | Only a few individuals are left | It lives only in zoos | It has stopped reproducing for a year | Extinction means there are no living individuals of the species anywhere.
+K: **Extinct**: **no individuals** of the species remain **alive**. Most species that ever lived are extinct.
+H: Causes of extinction @2
+P: Factors that can contribute to extinction:
+- **New predators**: a predator arrives that the species has no defence against.
+- **New diseases**: a disease, often brought in by people or other animals, that kills many individuals.
+- **New, more successful competitors**: another species is better at getting the same food, water or space.
+- **Habitat destruction**: for example, forests cut down for farming or building.
+- **Climate change**: conditions change faster than the species can adapt by natural selection.
+- **Single catastrophic events**: such as a huge volcanic eruption or an asteroid collision. An asteroid strike 66 million years ago helped wipe out the dinosaurs.
+D: bio-gcse-extinction-factors
+P: Species are most at risk when they have **small populations**, **little genetic variation**, or live in **only one place**, because then one change can affect them all.
+!: "Extinction is always caused by humans." Extinctions happened long before humans, but human activity is now making them much more common.
+MS2@2: Which factors can contribute to extinction? | A new predator ; A new disease ; Rapid climate change ; Destruction of habitat | A large, varied population ; Plenty of food | New predators, diseases, competitors, habitat loss, climate change and catastrophes can all cause extinction.
+M2@2: Why is a species with little genetic variation at greater risk of extinction? | None may survive a new disease | It cannot find mates in its own area | Its members are all too large | It reproduces too quickly | Without variation, no individuals may have alleles that let them survive a change.
+K: **Factors**: new **predators**, new **diseases**, new **competitors**, **habitat destruction**, **climate change**, **catastrophic events**. Small, uniform or isolated populations are most at risk.
+H: The dodo @3
+P: The **dodo** was a large, flightless bird found only on the island of **Mauritius**. With no natural predators, it nested on the ground.
+- From 1598, sailors arrived. They hunted the birds.
+- They brought **new predators**: rats, pigs, dogs and monkeys, which ate dodo eggs and chicks.
+- Forests were cleared, destroying **habitat**.
+- The dodo reproduced slowly and lived only on one island, so it couldn't recover.
+P: By about **1662** no dodos were left: within about 70 years of people arriving.
+D: bio-gcse-dodo-story
+SA3@3: The dodo had no natural predators before sailors arrived. Explain why the dodo became extinct so quickly. | The dodo had no defences because it had evolved without predators, so it nested on the ground and couldn't fly. People hunted it, and introduced rats, pigs and dogs ate its eggs. Its forest habitat was destroyed. It lived only on one island and bred slowly, so the population couldn't recover. | No defences against new predators ; Hunting and introduced animals eating eggs ; Habitat destroyed ; Small, isolated population that bred slowly
+M3@3: Which factor contributed most to the dodo's extinction? | New predators brought by sailors | An asteroid collision | Competition from other birds | A lack of food on the island | Rats, pigs and dogs ate eggs, and people hunted adults; the dodo had no defences.
+K: **Dodo**: flightless, only on **Mauritius**, no predators. People and **introduced animals** (rats, pigs, dogs), plus **habitat loss**, made it **extinct** by about **1662**.
+EXAM2#biology-u15-67-e1@1: State what is meant by the term extinct. | 1 | A species is extinct when there are no individuals of that species left alive. | No individuals of the species remain alive | Saying only a few are left ; Saying it is in a zoo ; Confusing extinct with endangered |  | Accept 'none of the species is alive anywhere' as an equivalent answer.
+EXAM4#biology-u15-67-e2@2: Describe four factors that could cause a species to become extinct. | 4 | A new predator may eat it faster than it can reproduce. A new disease may kill many individuals. A new competitor may take its food or space. Its habitat may be destroyed, the climate may change, or a catastrophic event such as an asteroid strike may kill it. | New predators ; New diseases ; New, more successful competitors ; Habitat destruction, climate change or a catastrophic event | Listing the same factor twice ; Saying 'too many babies' ; Giving vague answers such as 'humans' with no detail |  | One mark per different factor, to a maximum of four.
+EV: established | Most species that have ever existed are extinct; estimates commonly exceed 99%.
+EV: established | The dodo of Mauritius was last reliably recorded in 1662; hunting, introduced animals and habitat change contributed to its extinction.
+T: Extinct | When no individuals of a species are still alive
+T: Endangered | At risk of becoming extinct
+T: Habitat | The place where an organism lives
+Q: What does extinct mean? | No individuals of the species are still alive.
+Q: Name four factors that can cause extinction. | Any four of: new predators, new diseases, new competitors, habitat destruction, climate change, catastrophic events.
+Q: What kind of event helped wipe out the dinosaurs? | An asteroid collision about 66 million years ago.
+Q: Where did the dodo live? | Only on the island of Mauritius.
+Q: Which animals introduced by sailors harmed the dodo? | Rats, pigs and dogs, which ate eggs and chicks.
+Q: Why are small, isolated populations at greater risk? | One change can affect them all and there is little variation.
+SUM: A species is extinct when none of it is left alive.
+SUM: Most species that have ever lived are now extinct.
+SUM: New predators, diseases and competitors can cause extinction.
+SUM: So can habitat destruction, climate change and catastrophic events.
+SUM: The dodo died out within about 70 years of people reaching Mauritius.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.6 "Extinction" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: Natural History Museum, London, "What happened to the dodo?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/dodo-extinction.html
+SRC: OpenStax, Biology 2e, section 47.2 "Biodiversity, Mass Extinctions and Human Impact" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/47-2-threats-to-biodiversity
+
+## Antibiotic-resistant bacteria
+TIER: AI-checked
+S: Antibiotics once turned deadly infections into minor illnesses. Now some bacteria shrug them off. This lesson explains how bacteria evolve resistance so fast, why resistant strains like MRSA spread, and what doctors, patients and farmers can do to slow it down.
+LV: GCSE · Foundation and Higher
+O: Explain why bacteria can evolve rapidly and how an antibiotic-resistant strain develops and spreads
+O: Describe ways of reducing the rate at which resistant strains develop
+O: Explain why developing new antibiotics is unlikely to solve the problem
+REQ: aqa-gcse-biology:4.6.3.7.a @1
+REQ: aqa-gcse-biology:4.6.3.7.b @1
+REQ: aqa-gcse-biology:4.6.3.7.c @1
+REQ: aqa-gcse-biology:4.6.3.7.d @2
+REQ: aqa-gcse-biology:4.6.3.7.e @3
+PRE: Evolution by natural selection
+PRE: Fossils and the evidence for evolution
+H: Evolution in a hurry @1
+HOOK: Penicillin was first mass-produced in the 1940s. Within a few years, doctors were already finding Staphylococcus bacteria it couldn't kill.
+P: Bacteria can **evolve very quickly** because they **reproduce at a fast rate**. In good conditions, a bacterium can be dividing every 20 minutes or so: one becomes eight in one hour, giving many generations in a day. Natural selection can act on every generation.
+D: bio-gcse-bacteria-doubling
+P: How a resistant strain develops:
+- When bacteria divide, **mutations** sometimes happen. These produce **new strains** of the bacterium.
+- By chance, a mutation may make a strain **resistant** to an antibiotic, so the antibiotic **doesn't kill** it.
+- When the antibiotic is used, the non-resistant bacteria die but the resistant ones **survive and reproduce**. So the number of resistant bacteria **rises**.
+- The resistant strain then **spreads**, because nobody is **immune** to it yet and no treatment **works** against it.
+D: bio-gcse-resistance-steps
+P: **MRSA** (methicillin-resistant *Staphylococcus aureus*) is a well-known bacterium that is **resistant to many antibiotics**. It can cause serious infections, especially in hospitals.
+!: "Antibiotics make bacteria mutate into resistant forms." The mutation happens randomly. The antibiotic only selects the bacteria that already happen to be resistant.
+NUM1@1: A bacterium divides every 20 minutes. How many bacteria will there be after 2 hours, starting from one? | 64 | 0 | bacteria | Number of divisions = 120 ÷ 20 = 6; bacteria = 2 × 2 × 2 × 2 × 2 × 2 = 64.
+SEQ1@1: Put the steps in the development of a resistant strain in order. | A mutation makes one bacterium resistant ; An antibiotic kills the non-resistant bacteria ; The resistant bacteria survive and reproduce ; The resistant strain spreads | Natural selection in action: random mutation, selection by the antibiotic, then multiplication and spread.
+M1@1: What is MRSA? | A bacterium resistant to many antibiotics | A virus that infects bacteria | A new type of antibiotic | A vaccine against hospital infections | MRSA is a strain of Staphylococcus aureus that most antibiotics can't kill.
+K: Bacteria **reproduce fast**, so they **evolve quickly**. **Mutations** give new **strains**; a **resistant** strain survives the antibiotic, **reproduces** and **spreads** (no immunity, no treatment). **MRSA** is resistant to antibiotics.
+H: Slowing resistance down @2
+P: To **reduce the rate** at which resistant strains develop:
+- **Doctors** should **not prescribe antibiotics inappropriately**, for example for **non-serious** infections or for viral infections. Antibiotics don't work on viruses, so using them only selects resistant bacteria.
+- **Patients** should **complete their course** of antibiotics, even when they feel better, so that **every** bacterium is killed, leaving none to mutate into a resistant strain.
+- The use of antibiotics in **agriculture** (for example, given routinely to farm animals) should be **restricted**.
+D: bio-gcse-slow-resistance
+P: Hospitals also reduce the spread of resistant bacteria such as MRSA with good **hygiene**: handwashing, alcohol gels, and isolating infected patients.
+M2@2: Why should antibiotics not be prescribed for a cold? | Colds are caused by viruses | Colds are not infectious at all | Antibiotics make colds last longer | Colds are caused by fungi | Antibiotics don't kill viruses; using them needlessly helps resistant bacteria to be selected.
+SA3@2: Explain why patients should finish their course of antibiotics even if they feel better. | Feeling better doesn't mean every bacterium is dead. If the course is stopped early, some bacteria may survive. These may be the more resistant ones, which could reproduce and form a resistant strain. | Some bacteria may still be alive ; The survivors may be more resistant ; They could reproduce, forming a resistant strain
+K: **Slow resistance**: don't prescribe for **viral** or **non-serious** infections; **complete the course**; **restrict** antibiotics in **agriculture**. Good **hygiene** limits spread.
+H: Can new antibiotics keep up? @3
+P: Developing a **new antibiotic** is **costly and slow**: it can take 10 to 15 years and huge sums of money to discover, test and approve one. Meanwhile, new resistant strains keep appearing within a few years of an antibiotic being introduced.
+P: So new antibiotics are **unlikely to keep up** with the appearance of new resistant strains. That is why preventing resistance, by using antibiotics carefully, matters so much.
+M3@3: Why is developing new antibiotics unlikely to solve the problem of resistance? | Resistance evolves faster than new drugs are made | New antibiotics never work on bacteria | Bacteria cannot become resistant to new drugs | There are no more bacteria to study | Developing antibiotics is slow and expensive, while resistant strains appear quickly.
+K: New antibiotics are **costly and slow** to develop, so they're **unlikely to keep up** with new **resistant strains**.
+EXAM4#biology-u15-68-e1@1: Explain how a population of bacteria can become resistant to an antibiotic. | 4 | A mutation in one bacterium makes it resistant to the antibiotic. When the antibiotic is used, the non-resistant bacteria are killed, but the resistant one survives. It reproduces quickly, passing on the resistance allele. So the number of resistant bacteria increases. | A mutation produces a resistant bacterium ; The antibiotic kills the non-resistant bacteria ; The resistant bacteria survive and reproduce ; → So the resistant strain increases in the population | Saying the antibiotic causes the mutation ; Saying the bacteria become immune ; Saying people become resistant |  | Do not accept 'immune' for resistant; the final mark needs the link to the population.
+EXAM3#biology-u15-68-e2@2: Describe three ways to reduce the rate at which antibiotic-resistant strains of bacteria develop. | 3 | Doctors should not prescribe antibiotics for viral or minor infections. Patients should finish the whole course so every bacterium is killed. The use of antibiotics in agriculture should be restricted. | Don't prescribe for viral or minor infections ; Finish the whole course ; Restrict agricultural use | Saying 'take more antibiotics' ; Saying 'use antibiotics on viruses' ; Repeating the same point |  | One mark per correct method; accept hospital hygiene as an alternative only for spread, not development.
+EV: established | Antimicrobial resistance arises by mutation and gene transfer and is selected by antibiotic use; misuse in medicine and agriculture accelerates it.
+EV: established | Bringing a new antibiotic to market typically takes over a decade, and few new classes have been introduced since the 1980s.
+T: Antibiotic | A medicine that kills bacteria or stops them growing
+T: Strain | A genetic variant of a species of bacterium
+T: Antibiotic resistance | When bacteria are not killed by an antibiotic
+T: MRSA | A strain of Staphylococcus aureus resistant to many antibiotics
+Q: Why can bacteria evolve quickly? | They reproduce at a fast rate.
+Q: What produces new strains of bacteria? | Mutations.
+Q: Why does a resistant strain spread? | People aren't immune to it and there's no effective treatment.
+Q: Name a bacterium resistant to many antibiotics. | MRSA.
+Q: Give three ways to slow resistance. | Don't prescribe for viral or non-serious infections; complete the course; restrict use in farming.
+Q: Why won't new antibiotics solve the problem? | They are costly and slow to develop, so can't keep up.
+SUM: Bacteria evolve quickly because they reproduce fast.
+SUM: Mutations make new strains; resistant ones survive antibiotics, reproduce and spread.
+SUM: MRSA is resistant to antibiotics.
+SUM: Use antibiotics only when needed, finish the course and restrict farm use.
+SUM: New antibiotics are costly and slow, so unlikely to keep up with resistance.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.7 "Resistant bacteria" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: World Health Organization, "Antimicrobial resistance" fact sheet | guidance | 2026-12-06 | https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance
+SRC: NHS, "Antibiotic resistance" | guidance | 2026-12-06 | https://www.nhs.uk/conditions/antibiotics/antibiotic-antimicrobial-resistance/
+
+## Classification and the Linnaean system
+TIER: AI-checked
+S: There are around nine million species on Earth. To make sense of them, biologists sort them into groups. This lesson explains the system Carl Linnaeus devised in the 1700s, its seven levels from kingdom to species, and the two-part Latin names used for every species.
+LV: GCSE · Foundation and Higher
+O: Describe how Linnaeus classified living things by their structure and characteristics
+O: Name the seven levels of the Linnaean system, in order
+O: Use the binomial system and other information to show understanding of the Linnaean system
+REQ: aqa-gcse-biology:4.6.4.a @1
+REQ: aqa-gcse-biology:4.6.4.b @2,3
+REQ: aqa-gcse-biology:4.6.4.c @3
+PRE: Fossils and the evidence for evolution
+H: Sorting life into groups @1
+HOOK: A "robin" in Britain and a "robin" in North America are completely different birds. Without an agreed naming system, scientists in different countries could spend years arguing about animals that turn out not to be the same at all.
+P: **Classification** means sorting living things into **groups**. Traditionally, organisms were grouped according to their **structure** and **characteristics**: features you can see, such as whether an animal has a backbone, feathers or fur, or whether a plant has flowers.
+P: The system most used was developed in the 1700s by the Swedish scientist **Carl Linnaeus**. He sorted organisms into large groups, then split each group into smaller and smaller ones, based on the features they share. He relied on external features; later, microscopes and chemical analysis added new evidence.
+D: bio-gcse-classify-evidence
+!: "Linnaeus used DNA to classify organisms." DNA was unknown until the 20th century. Linnaeus used only features he could see.
+M1@1: What did Linnaeus use to classify organisms? | Their structure and characteristics | Their DNA base sequences in cells | Their chemical reactions inside cells | Their record in fossils only | Linnaeus grouped living things by observable features such as body structure.
+K: **Classification**: sorting organisms into **groups**. **Carl Linnaeus** grouped them by their **structure** and **characteristics**.
+H: The seven levels @2
+P: Linnaeus's system has seven levels, from the largest group to the smallest:
+- **Kingdom**: e.g. the animal kingdom.
+- **Phylum**: e.g. chordates, animals with a nerve cord (nearly all with a backbone).
+- **Class**: e.g. mammals.
+- **Order**: e.g. carnivores.
+- **Family**: e.g. the cat family.
+- **Genus**: e.g. *Panthera*, the big cats that roar.
+- **Species**: e.g. the lion.
+P: Each level contains **fewer** kinds of organism than the one above it, and the organisms in it share **more** features. Organisms in the same species are the most similar of all: they can breed together to produce fertile offspring.
+D: bio-gcse-linnaeus-levels
+P: A memory aid for the order: **K**ing **P**hilip **C**ame **O**ver **F**or **G**ood **S**oup.
+SEQ2@2: Put the Linnaean levels in order, from largest to smallest. | Kingdom ; Phylum ; Class ; Order ; Family ; Genus ; Species | King Philip Came Over For Good Soup.
+M2@2: Which level contains the fewest kinds of organism? | Species | Kingdom | Family | Class | Groups get smaller at each level; a species is the smallest.
+K: **Kingdom → phylum → class → order → family → genus → species**. Lower levels hold **fewer**, **more similar** organisms.
+H: Two-part names @3
+P: Every species is given a scientific name using the **binomial system** ("two names"):
+- The first part is the **genus**, written with a capital letter.
+- The second part is the **species**, written in lower case.
+- Both are in Latin and printed in *italics* (or underlined when handwritten).
+P: For example, the lion is ***Panthera leo***, the tiger is ***Panthera tigris*** and the leopard is ***Panthera pardus***. Sharing the genus *Panthera* shows they are closely related. The pet cat, ***Felis catus***, is in a different genus.
+D: bio-gcse-binomial-names
+P: Binomial names are the **same in every language**, so scientists everywhere know exactly which organism is meant, unlike common names such as "robin".
+X: The wolf is *Canis lupus*, the coyote is *Canis latrans* and the red fox is *Vulpes vulpes*.
+> The wolf and coyote share the genus *Canis*, so they are more closely related to each other than either is to the fox.
+> All three are in the dog family, so they also share family, order, class, phylum and kingdom.
+> The fox is in a different genus, *Vulpes*.
+!: "Two organisms in the same genus are the same species." A genus can hold several species; lions and tigers are both *Panthera*, but they are different species.
+M3@3: The brown bear is Ursus arctos. What is its genus? | Ursus | arctos | Ursidae | Mammalia | In a binomial name, the first part (with a capital letter) is the genus.
+SA3@3: Explain how you can tell from their scientific names that Panthera leo and Panthera tigris are closely related. | Both names start with the same genus, Panthera. Organisms in the same genus share more features than those in different genera, so the lion and tiger are closely related, though they are different species. | Same genus, Panthera ; Same genus means many shared features ; Different second name means different species
+K: **Binomial system**: **genus** (capital) + **species** (lower case), in italics, e.g. ***Panthera leo***. The same genus means **closely related**.
+EXAM2#biology-u15-69-e1@3: Explain the advantage of using binomial names rather than common names. | 2 | Binomial names are the same in every country and language, whereas common names vary. So scientists everywhere know exactly which organism is meant. | Binomial names are the same in every language or country ; → So there is no confusion about which organism is meant | Saying binomial names are shorter ; Saying common names are in Latin ; Not explaining the benefit |  | Accept an example of a confusing common name as part of the explanation.
+EXAM3#biology-u15-69-e2@2: Name the levels of the Linnaean system between kingdom and genus, in order. | 3 | Phylum, then class, then order, then family. | Phylum then class ; Then order ; Then family | Including species or kingdom ; Putting order before class ; Missing a level |  | Three marks for all four in the correct order; two for one error; one for two errors.
+EV: established | Carl Linnaeus introduced consistent binomial nomenclature in Species Plantarum (1753) and Systema Naturae (10th edition, 1758).
+EV: established | Scientific names are governed by international codes of nomenclature so that each species has one accepted name worldwide.
+T: Classification | Sorting living things into groups
+T: Binomial system | Naming a species with two parts: genus then species
+T: Genus | A group of closely related species; the first part of a binomial name
+T: Species | The smallest group; organisms that can breed to give fertile offspring
+T: Kingdom | The largest group in the Linnaean system
+Q: Who developed the traditional system of classification? | Carl Linnaeus.
+Q: What did he base groups on? | Structure and characteristics.
+Q: List the seven levels from largest to smallest. | Kingdom, phylum, class, order, family, genus, species.
+Q: Which two levels make up a binomial name? | Genus and species.
+Q: How is a binomial name written? | Genus with a capital letter, species lower case, in italics.
+Q: Why are the lion and tiger closely related? | They share the genus Panthera.
+SUM: Linnaeus classified living things by structure and characteristics.
+SUM: Levels: kingdom, phylum, class, order, family, genus, species.
+SUM: Lower levels contain fewer, more similar organisms.
+SUM: Binomial names give genus then species, e.g. Panthera leo.
+SUM: Binomial names are the same worldwide, avoiding confusion.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.4 "Classification of living organisms" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 20.1 "Organizing Life on Earth": taxonomic levels and binomial nomenclature | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth
+SRC: Natural History Museum, London, "What is taxonomy?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/what-is-taxonomy.html
+
+## New models of classification
+TIER: AI-checked
+S: Linnaeus could only sort organisms by what he could see. Better microscopes and chemical analysis of DNA changed that. This lesson explains how new evidence led to Carl Woese's three-domain system, and how evolutionary trees show the relationships between living and extinct organisms.
+LV: GCSE · Foundation and Higher
+O: Describe how improvements in microscopes and biochemistry led to new models of classification
+O: Describe the three-domain system and what each domain contains
+O: Interpret evolutionary trees and explain the data they are built from
+REQ: aqa-gcse-biology:4.6.4.d @1
+REQ: aqa-gcse-biology:4.6.4.e @1
+REQ: aqa-gcse-biology:4.6.4.f @2
+REQ: aqa-gcse-biology:4.6.4.g @3
+PRE: Classification and the Linnaean system
+H: New evidence, new groups @1
+HOOK: In 1977, Carl Woese compared a molecule found in every cell. Some "bacteria" from hot springs and salty lakes turned out to be as different from ordinary bacteria as bacteria are from humans.
+P: Linnaeus grouped organisms by external features he could see. As **biology developed**, scientists found new kinds of evidence, and **classification systems changed** to match:
+- **Microscopes improved**, especially the electron microscope, so scientists could study **internal structures** of cells, such as whether a cell has a nucleus.
+- Understanding of **biochemical processes** grew. Scientists could compare the chemicals inside cells, such as the base sequence of DNA and RNA, and the proteins they make.
+P: This evidence showed that some organisms that **looked** similar were not closely related, and some that looked different were. So **new models** of classification were proposed.
+D: bio-gcse-classify-evidence
+!: "A classification system, once made, never changes." Classification is a model that is updated as new evidence appears.
+M1@1: Which development allowed scientists to compare the DNA of organisms? | Chemical analysis of cells | Better hand lenses | Larger collections of fossils | Counting the number of legs | Analysing the chemicals in cells, such as DNA, showed how closely organisms are related.
+K: Better **microscopes** revealed **internal structures**; understanding of **biochemical processes** (e.g. DNA) grew. So **new models** of classification were proposed.
+H: The three-domain system @2
+P: Using evidence from **chemical analysis**, **Carl Woese** developed the **three-domain system** in 1990. A domain is a level above kingdom. Every organism belongs to one of three domains:
+- **Archaea**: primitive bacteria, mostly found in **extreme environments** such as hot springs, salt lakes or deep-sea vents. They look like bacteria but are chemically very different.
+- **Bacteria**: the **true bacteria**, such as those that cause disease or live in soil and in our gut.
+- **Eukaryota**: all organisms whose cells have a **nucleus**: **protists**, **fungi**, **plants** and **animals**.
+D: bio-gcse-three-domains
+MATCH2@2: Match each organism to its domain. | Microbe living in a boiling hot spring = Archaea ; Salmonella in food = Bacteria ; Mushroom = Eukaryota ; Oak tree = Eukaryota | Archaea live in extreme places; true bacteria are bacteria; anything with a nucleus is a eukaryote.
+M2@2: Which domain includes fungi, plants and animals? | Eukaryota | Archaea | Bacteria | Protista | All organisms with a nucleus in their cells belong to the domain Eukaryota.
+K: **Three-domain system** (**Carl Woese**), from **chemical analysis**: **archaea** (primitive bacteria, **extreme environments**), **bacteria** (**true bacteria**), **eukaryota** (**protists**, **fungi**, **plants**, **animals**).
+H: Evolutionary trees @3
+P: **Evolutionary trees** are a method scientists use to show the **relationships** they think exist between organisms. Trees are built from:
+- **current classification data** for **living** organisms, such as DNA and structure;
+- **fossil data** for **extinct** organisms.
+P: To read a tree: the base is a **common ancestor**; organisms whose branches join **more recently** are **more closely related**; a branch that stops before the present represents an **extinct** organism.
+D: bio-gcse-evo-tree
+!: "The organism at the end of the longest branch is the most evolved." Every living species at the tips has been evolving for the same length of time.
+M3@3: What data are used to place extinct organisms on an evolutionary tree? | Fossil data | DNA from living cells | Blood samples | Their binomial names alone | Extinct organisms can only be studied from fossils.
+SA3@3: Suggest why classification based on DNA can differ from classification based on appearance. | Organisms can look similar because they live in similar environments, not because they are closely related. DNA shows how many genetic differences there are, which reflects how recently they shared a common ancestor. So DNA can reveal relationships that appearance hides. | Similar appearance can come from similar environments ; DNA shows genetic similarity ; Reflects how recently they shared a common ancestor
+K: **Evolutionary trees** show how scientists believe organisms are **related**, drawing on **classification data** about living species and **fossil data** for extinct ones.
+EXAM3#biology-u15-70-e1@1: Explain why new models of classification have been proposed since Linnaeus. | 3 | Better microscopes showed internal structures of cells. Chemical analysis of DNA became possible as understanding of biochemical processes improved. So relationships were found that appearance had hidden, and new models were needed. | Better microscopes showed internal structures ; Chemical analysis of DNA became possible ; → So relationships were found that appearance had hidden | Saying Linnaeus used DNA ; Saying new species were invented ; Not linking new evidence to new models |  | The third mark needs the link between new evidence and changing the classification.
+EXAM3#biology-u15-70-e2@2: Describe the three-domain system. | 3 | Carl Woese divided organisms into three domains using evidence from chemical analysis. Archaea are primitive bacteria, mostly found in extreme environments; bacteria are the true bacteria; eukaryota include protists, fungi, plants and animals. | Archaea: primitive bacteria, mostly found in extreme environments ; Bacteria: true bacteria ; Eukaryota: protists, fungi, plants and animals | Naming kingdoms instead of domains ; Saying archaea have a nucleus ; Missing one domain |  | One mark for each correctly described domain.
+EV: established | Carl Woese and colleagues identified the Archaea from ribosomal RNA sequences in 1977 and proposed the three domains Archaea, Bacteria and Eukarya in 1990.
+EV: established | Phylogenetic trees are built from morphological, molecular and fossil data and are revised as new data emerge.
+T: Domain | The highest level of classification, above kingdom
+T: Archaea | Primitive bacteria, mostly found in extreme environments
+T: Eukaryota | Organisms whose cells contain a nucleus: protists, fungi, plants and animals
+T: Evolutionary tree | A diagram showing how scientists believe organisms are related
+Q: What two developments led to new classification models? | Better microscopes and better understanding of biochemical processes.
+Q: Who developed the three-domain system? | Carl Woese.
+Q: What kind of evidence was it based on? | Chemical analysis, such as comparing DNA and RNA.
+Q: Name the three domains. | Archaea, bacteria and eukaryota.
+Q: Where do archaea usually live? | Extreme environments, such as hot springs.
+Q: What data are evolutionary trees built from? | Current classification data for living species, and fossils for extinct ones.
+SUM: Better microscopes and biochemistry gave new evidence about relationships.
+SUM: New evidence led to new models of classification.
+SUM: Carl Woese's three-domain system is based on chemical analysis.
+SUM: Domains: archaea, bacteria and eukaryota.
+SUM: Evolutionary trees use classification data and fossil data to show relationships.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.4 "Classification of living organisms" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: Woese, C. R., Kandler, O. and Wheelis, M. L., "Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya", PNAS 87 (12), 4576–4579 | primary | 1990-06-01 | https://doi.org/10.1073/pnas.87.12.4576
+SRC: OpenStax, Biology 2e, section 20.2 "Determining Evolutionary Relationships" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships
 `;

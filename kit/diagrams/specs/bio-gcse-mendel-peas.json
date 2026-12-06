@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-mendel-peas",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Understanding genetics",
+ "title": "Mendel's pea crosses",
+ "caption": "Mendel crossed tall and dwarf pea plants. All the first generation were tall, but in the second generation the dwarf form reappeared: 3 tall to 1 dwarf. The 'units' pass on unchanged.",
+ "alt": "A tall and a dwarf pea plant in pots, with a multiplication sign. An arrow to four tall plants labelled first generation. Below, three tall plants and one dwarf plant labelled second generation, 3 tall : 1 dwarf.",
+ "description": [
+  "Tall × dwarf.",
+  "First generation: all tall.",
+  "Second generation: 3 tall : 1 dwarf."
+ ],
+ "template": "mendelPeas",
+ "labels": [
+  "tall",
+  "dwarf",
+  "units"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeToOne",
+   "text": "3 : 1 ratio"
+  }
+ ]
+}

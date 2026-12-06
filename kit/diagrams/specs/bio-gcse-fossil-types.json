@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-fossil-types",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Fossils and the evidence for evolution",
+ "title": "Three ways fossils form",
+ "caption": "An insect in amber did not decay because there was no oxygen. A bone was replaced by minerals as it decayed. Footprints and a burrow are preserved traces.",
+ "alt": "Three panels: an orange lump of amber with an insect inside; layers of rock with a dark fossil skeleton; a slab of rock with four footprints above a winding burrow.",
+ "description": [
+  "No decay: amber.",
+  "Minerals replace bone.",
+  "Traces: footprints, burrows."
+ ],
+ "template": "fossilTypes",
+ "labels": [
+  "no decay",
+  "minerals",
+  "traces"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeWays",
+   "text": "three ways"
+  }
+ ]
+}
