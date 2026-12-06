@@ -778,9 +778,9 @@ body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 .dt-grange { display: grid; gap: 10px; } .dt-grange[hidden] { display: none; }
 
 /* ---------- glow test: a soft aura in each habit's own colour, behind its dots ----------
-   Low strength (26% of the colour on dark, 14% on light), fading with dust to almost nothing. Only the tracker cards
+   Obsidian only, at low strength (20% of the colour; none on Paper), fading with dust to almost nothing. Only the tracker cards
    and the story hero (in the story's own amber); every other surface is unchanged. */
-.dt-board { --glow: .14; } .dt-board[data-dark="1"] { --glow: .26; }
+.dt-board { --glow: 0; } .dt-board[data-dark="1"] { --glow: .2; }
 .dt-w { --aura: calc(var(--glow) * (1 - var(--rest, 0) * 2.4) * 100%);
   background:
     radial-gradient(110% 75% at 50% 105%, color-mix(in srgb, var(--hue) var(--aura), transparent), transparent 72%),
