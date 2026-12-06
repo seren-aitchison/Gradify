@@ -3913,6 +3913,443 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.4.1 "Contr
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Plant responses": mustard seeds germinated on damp cotton wool in three dishes, placed in full light, partial light and darkness, and measured daily | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses": auxin accumulates on the shaded side of a shoot and causes faster elongation there; in roots, a high concentration of auxin inhibits cell elongation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
 
+## Homeostasis
+TIER: AI-checked
+S: Whether you are sitting in the snow or running in the sun, your body temperature stays close to 37 °C. Keeping conditions inside the body steady like this is called homeostasis. This lesson explains why it matters, what the body controls, and the parts every control system has: receptors, coordination centres and effectors.
+LV: GCSE · Foundation and Higher
+O: Explain what homeostasis is and why it is needed for enzymes and cells to work
+O: Describe the parts of a control system: receptors, coordination centres and effectors
+O: Explain how negative feedback keeps conditions close to their optimum
+REQ: aqa-gcse-biology:4.5.1.a @1
+REQ: aqa-gcse-biology:4.5.1.b @1
+REQ: aqa-gcse-biology:4.5.1.c @1
+REQ: aqa-gcse-biology:4.5.1.d @2
+REQ: aqa-gcse-biology:4.5.1.e @2,3
+PRE: Enzymes
+H: What homeostasis is @1
+HOOK: On a freezing day your hands go pale; after a run your face goes red and you sweat. Both are your body doing the same job. What is it trying to keep the same?
+P: **Homeostasis** is keeping the **internal conditions** of a cell, or of a whole organism, **steady**, at the **optimum** (best) level for it to work, even when conditions inside or outside the body change.
+P: It matters because **enzymes** only work well within a narrow range of conditions. As the Enzymes lesson showed, if the temperature or pH moves too far from the optimum, enzymes work slowly or are **denatured**. Homeostasis maintains the optimal conditions for enzyme action, and for every other process in your cells.
+D: bio-gcse-homeostasis-examples
+P: In the human body, homeostasis controls:
+- **Blood glucose concentration**, so cells have a steady supply of glucose for respiration.
+- **Body temperature**, kept at about **37 °C**, the optimum for the body's enzymes.
+- **Water levels**, so cells don't gain or lose too much water by osmosis.
+!: "Homeostasis keeps everything in the body exactly constant." Conditions vary a little all the time. Homeostasis keeps them within a narrow range around the optimum.
+M1@1: Why does the body need to keep its temperature close to 37 °C? | Its enzymes work best at this temperature | Its cells can't respire at any other temperature | Water would boil at a higher temperature | Blood can only carry oxygen at 37 °C | Body temperature is kept near the optimum for the body's enzymes. Too far from it, they work slowly or denature.
+MS2@1: Which of these are controlled by homeostasis in the human body? | Blood glucose concentration ; Body temperature ; Water levels | Height ; Eye colour ; Blood group | Homeostasis keeps internal conditions such as glucose concentration, temperature and water levels steady. Height, eye colour and blood group aren't controlled conditions.
+K: **Homeostasis**: keeping **internal conditions** at the **optimum** for **enzymes** and cells. In humans: **blood glucose**, **body temperature** (about **37 °C**) and **water levels**.
+H: Control systems @2
+P: Homeostasis is carried out by **automatic control systems**. Some use the **nervous system**, which works by electrical impulses; others use **hormones**, chemicals carried in the blood.
+P: Every control system has three parts:
+D: bio-gcse-control-system
+- **Receptors**: cells that detect **stimuli**, changes in the environment inside or outside the body.
+- **Coordination centres**, such as the **brain**, the **spinal cord** and the **pancreas**: they receive information from the receptors and process it.
+- **Effectors**: **muscles** or **glands**, which bring about a **response** that brings conditions back to the optimum.
+!: "Receptors and effectors are the same thing." Receptors detect a change. Effectors are the muscles and glands that respond to it.
+M2@2: Which of these is an effector? | A gland that releases a hormone | Cells in the skin that detect heat | The brain processing information | A change in temperature outside the body | Effectors are muscles or glands that bring about a response. Skin cells that detect heat are receptors, and the brain is a coordination centre.
+SA1@2: Name the three parts of a control system and give the job of each. | Receptors detect stimuli; coordination centres, such as the brain, receive and process the information; effectors, muscles or glands, bring about a response. | Receptors detect stimuli ; Coordination centres process information ; Effectors (muscles or glands) bring about a response
+K: Control systems can be **nervous** or **chemical** (hormones). **Receptors** detect **stimuli**; **coordination centres** (brain, spinal cord, pancreas) process the information; **effectors** (muscles or glands) bring about a **response**.
+H: Negative feedback @3
+P: Control systems work by **negative feedback**: when a condition moves away from its optimum, the response **reverses** the change.
+D: bio-gcse-negative-feedback
+- If a level **rises** too high, the response brings it **down**.
+- If it **falls** too low, the response brings it **up**.
+P: Because the system keeps checking and correcting, the condition stays within a narrow range around the optimum.
+!: "Negative feedback means something bad is happening." Negative means the response goes in the opposite direction to the change, cancelling it out.
+M3@3: Body temperature rises above 37 °C. What does negative feedback do? | Brings the temperature back down | Makes the temperature rise further | Keeps the temperature at the new level | Stops the receptors detecting the change | Negative feedback reverses the change, so a rise in temperature triggers responses that bring it back down.
+SA2@3: Explain what is meant by negative feedback. | When a condition moves away from its optimum, the control system makes a response that reverses the change, bringing it back to the optimum. | A change away from the optimum is detected ; The response reverses the change
+K: **Negative feedback**: a change away from the optimum triggers a response that **reverses** it.
+EXAM2#biology-u15-71-e1@1: Explain why homeostasis is important for the body's cells. | 2 | Homeostasis keeps conditions such as temperature at the optimum. This means enzymes, and all cell processes, can work properly. | Keeps conditions at the optimum ; → So enzymes (and cell processes) work properly | Saying homeostasis keeps conditions exactly the same ; Not mentioning enzymes or cell functions |  | Explain means give the reason. One mark for what homeostasis does, one for why that matters to cells.
+EXAM3#biology-u15-71-e2@2: Describe the roles of receptors, coordination centres and effectors in a control system. | 3 | Receptors detect stimuli: changes inside or outside the body. Coordination centres, for example the brain, receive and process information from the receptors. Effectors, which are muscles or glands, bring about a response that restores the optimum level. | Receptors detect stimuli (changes) ; Coordination centres receive and process information ; Effectors (muscles or glands) bring about a response | Mixing up receptors and effectors ; Saying effectors detect changes |  | Describe means give the facts. One mark for each part.
+EXAM2#biology-u15-71-e3@3: Explain how negative feedback keeps a condition close to its optimum. | 2 | A rise above the optimum triggers a response that lowers it, and a fall triggers a response that raises it. So the change is reversed and the condition returns to the optimum. | A rise triggers a response that lowers it (or a fall, one that raises it) ; → So the change is reversed and the condition returns to the optimum | Saying the response makes the change bigger ; Only describing one direction without saying it is reversed |  | Explain means give the reason. One mark for the response, one for linking it to the condition returning to the optimum.
+EV: established | Homeostasis keeps internal conditions within a narrow range by negative feedback: a receptor detects a change, a control centre processes it and an effector reverses the change; human core temperature is about 37 °C.
+T: Homeostasis | Keeping internal conditions at the optimum for cells and enzymes
+T: Stimulus | A change in the environment, inside or outside the body
+T: Receptor | A cell that detects a stimulus
+T: Coordination centre | Part of the body, such as the brain, that receives and processes information from receptors
+T: Effector | A muscle or gland that brings about a response
+T: Negative feedback | Control in which the response reverses a change
+Q: What is homeostasis? | Keeping internal conditions at the optimum.
+Q: Why is homeostasis needed? | To keep conditions right for enzymes and all cell functions.
+Q: Name three conditions controlled in the human body. | Blood glucose concentration, body temperature and water levels.
+Q: What do receptors do? | Detect stimuli (changes).
+Q: Give an example of a coordination centre. | The brain, spinal cord or pancreas.
+Q: What are effectors? | Muscles or glands that bring about a response.
+Q: What two kinds of response can control systems use? | Nervous or chemical (hormonal).
+Q: What does negative feedback do? | Reverses a change, bringing the condition back to the optimum.
+SUM: Homeostasis keeps internal conditions at the optimum for enzymes and cell functions.
+SUM: In humans it controls blood glucose, body temperature (about 37 °C) and water levels.
+SUM: Control systems can be nervous or chemical.
+SUM: Receptors detect stimuli; coordination centres process information; effectors (muscles or glands) respond.
+SUM: Negative feedback reverses any change from the optimum.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.1 "Homeostasis" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 33.3 "Homeostasis": homeostasis is maintained by negative feedback, in which a receptor senses a change and signals a control centre | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/33-3-homeostasis
+SRC: OpenStax, Anatomy and Physiology 2e, section 24.6 "Energy and Heat Balance": core body temperature stays at around 36.5–37.5 °C | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance
+
+## The nervous system and reflexes
+TIER: AI-checked
+S: Touch something hot and your hand jerks away before you even feel the pain. This lesson follows a nerve impulse from a receptor to the brain or spinal cord and out to a muscle, explains how the neurones in a reflex arc are suited to their jobs, and shows why reflexes are so fast and so important.
+LV: GCSE · Foundation and Higher
+O: Describe how information passes from receptors through the central nervous system to effectors
+O: Explain how the sensory, relay and motor neurones and synapses in a reflex arc relate to their functions
+O: Explain why reflex actions are important, and interpret data about reaction times
+REQ: aqa-gcse-biology:4.5.2.1.a @1,2
+REQ: aqa-gcse-biology:4.5.2.1.b @1
+REQ: aqa-gcse-biology:4.5.2.1.c @1,2
+REQ: aqa-gcse-biology:4.5.2.1.d @3
+REQ: aqa-gcse-biology:4.5.2.1.e @3
+REQ: aqa-gcse-biology:4.5.2.1.f @3
+PRE: Homeostasis
+H: From stimulus to response @1
+HOOK: A ball flies towards your face and you duck before you've even decided to. How did the message get from your eyes to your muscles so quickly?
+P: The **nervous system** lets you **react** to your surroundings and **coordinate** what you do. It is one of the control systems from the Homeostasis lesson.
+D: bio-gcse-nerve-pathway
+- **Receptors** detect a **stimulus**, a change in the surroundings, such as light or heat.
+- Information travels from the receptors as **electrical impulses** along nerve cells, called **neurones**.
+- The impulses reach the **CNS**, short for **central nervous system**, which is made up of the **brain** and **spinal cord**. The CNS acts as the **coordinator**.
+- The CNS sends impulses to **effectors**: **muscles**, which **contract**, or **glands**, which **secrete** hormones.
+P: So every nervous response follows the same path: stimulus → receptor → coordinator → effector → response.
+!: "Nerves carry blood or chemicals around the body." Neurones carry electrical impulses. Chemicals carried in the blood are hormones, a separate system.
+M1@1: Which organs make up the CNS? | The brain and spinal cord | The brain and the receptors | All of the body's neurones | The spinal cord and the muscles | The CNS is the brain and the spinal cord. It coordinates the response to information from receptors.
+K: **Receptor** → impulses along **neurones** → **CNS** (**brain** and **spinal cord**), the **coordinator** → **effector** (**muscle** contracts or **gland** secretes) → **response**.
+H: The reflex arc @2
+P: A **reflex arc** is the pathway of a reflex, such as pulling your hand away from a hot object. Each structure suits its job:
+D: bio-gcse-reflex-arc
+- A **receptor** in the skin detects the **stimulus**, heat, and starts an impulse.
+- A **sensory neurone** carries the impulse from the receptor to the **spinal cord**. It is long, so one cell can reach all the way.
+- In the spinal cord, a **relay neurone** passes the impulse from the sensory neurone straight to a motor neurone, without waiting for the brain.
+- A **motor neurone** carries the impulse to the **effector**, a muscle, which contracts and pulls the hand away.
+- Between one neurone and the next is a tiny gap, a **synapse**. When an impulse arrives, a **chemical** is released, **diffuses** across the gap, and starts an impulse in the next neurone.
+P: Synapses make sure impulses only travel one way through the arc, from receptor to effector.
+!: "Neurones touch each other, so the impulse jumps straight across." There is a gap at each synapse. The signal crosses it as a chemical that diffuses across, which then starts a new impulse.
+ALT: analogy | A synapse is like a river with no bridge. The impulse can't cross directly, so a chemical messenger ferries the signal over, and a new impulse sets off on the other side.
+M2@2: What is the job of the relay neurone in a reflex arc? | Links the sensory neurone to the motor neurone | Detects the stimulus and starts an impulse | Carries the impulse straight to the muscle | Contracts to pull the hand away from heat | The relay neurone, in the spinal cord, links the sensory neurone to the motor neurone.
+SA1@2: Describe how a signal crosses a synapse. | When the impulse arrives, a chemical is released. It diffuses across the gap and starts an impulse in the next neurone. | A chemical is released ; It diffuses across the gap ; Starts an impulse in the next neurone
+K: **Receptor** → **sensory neurone** → **relay neurone** (in the **spinal cord**) → **motor neurone** → **effector**. At each **synapse** a **chemical** **diffuses** across the gap.
+H: Why reflexes matter @3
+P: **Reflex actions** are **automatic** and **rapid**: they happen without you deciding to, because the impulse doesn't have to pass through the **conscious** part of the brain.
+D: bio-gcse-reflex-vs-conscious
+P: That speed **protects** you. Pulling away from something hot, blinking when something flies at your eye, or your pupils narrowing in bright light all happen before you could think about them, so they reduce damage.
+P: Scientists measure **reaction times**, often in seconds, to study the nervous system. You need to be able to extract information from tables, charts and graphs about how the nervous system is functioning, and to translate reaction times between numerical form, in a table, and graphical form, on a graph. The Measuring reaction time lesson shows one way to collect them.
+!: "In a reflex, the brain decides what to do very quickly." The conscious part of the brain isn't involved: that's why reflexes are so fast.
+M3@3: Why is a reflex action faster than a conscious action? | It bypasses the conscious part of the brain | Its impulses travel along fewer receptors | It uses hormones instead of impulses | It only happens when you are asleep | A reflex is automatic: the impulse doesn't pass through the conscious part of the brain, so no time is spent deciding.
+NUM1@3: In three tests, a person's reaction times were 0.21 s, 0.24 s and 0.27 s. Calculate the mean reaction time in seconds. | 0.24 | 0.001 | s | Total = 0.21 + 0.24 + 0.27 = 0.72 s; mean = 0.72 ÷ 3 = 0.24 s.
+SA2@3: Explain why reflex actions are important. | Reflexes are automatic and rapid, so they protect the body from harm, such as pulling a hand away from a hot object before it is burnt. | Automatic and rapid ; Protect the body from harm (e.g. pulling away from heat)
+K: **Reflexes** are **automatic** and **rapid**, without the **conscious** part of the brain, so they **protect** the body.
+EXAM4#biology-u15-72-e1@2: Describe the pathway of a reflex arc when a person touches a hot object. | 4 | A receptor in the skin detects the heat. A sensory neurone carries the impulse to the spinal cord. A relay neurone passes it to a motor neurone. The motor neurone carries the impulse to a muscle, the effector, which contracts and pulls the hand away. | Receptor detects the heat ; Sensory neurone carries the impulse to the spinal cord ; Relay neurone passes it to a motor neurone ; Motor neurone carries it to the muscle (effector), which contracts | Saying the brain decides to move the hand ; Putting the neurones in the wrong order |  | Describe means give the steps in order. One mark for each step.
+EXAM2#biology-u15-72-e2@2: Explain how the signal passes from one neurone to the next. | 2 | At the synapse, a chemical is released when the impulse arrives. The chemical diffuses across the gap and starts an impulse in the next neurone. | A chemical is released at the synapse ; → It diffuses across the gap and starts an impulse in the next neurone | Saying the electrical impulse jumps the gap ; Not mentioning a chemical |  | Explain means give the reason. One mark for the chemical, one for how it starts the next impulse.
+EXAM2#biology-u15-72-e3@3: Explain why reflex actions are faster than conscious actions. | 2 | Reflexes are automatic: the impulse doesn't go through the conscious part of the brain. So no time is spent deciding what to do. | Reflexes don't involve the conscious part of the brain ; → So no time is spent deciding | Saying reflexes use faster neurones ; Saying the brain decides very quickly |  | Explain means give the reason. One mark for the pathway, one for linking it to speed.
+EV: established | Sensory neurones bring information into the CNS, motor neurones take impulses out of it to effectors, and interneurons (relay neurones) connect them; at a synapse a neurotransmitter diffuses across the gap.
+EV: established | Reflexes such as withdrawing a hand from a hot object are quick and unconscious because they involve local connections in the spinal cord.
+T: Neurone | A nerve cell that carries electrical impulses
+T: Central nervous system | The part of the nervous system made up of the brain and spinal cord
+T: Sensory neurone | Carries impulses from a receptor to the CNS
+T: Relay neurone | Carries impulses from a sensory neurone to a motor neurone, in the CNS
+T: Motor neurone | Carries impulses from the CNS to an effector
+T: Synapse | A gap between two neurones, crossed by a chemical
+T: Reflex action | An automatic, rapid response that doesn't involve the conscious part of the brain
+Q: What is the CNS? | The brain and spinal cord.
+Q: How does information travel along neurones? | As electrical impulses.
+Q: Give the two types of effector. | Muscles and glands.
+Q: Which neurone carries impulses to the spinal cord? | The sensory neurone.
+Q: Which neurone carries impulses to the effector? | The motor neurone.
+Q: What is a synapse? | A gap between two neurones, crossed by a chemical.
+Q: Why are reflexes fast? | They don't involve the conscious part of the brain.
+Q: Why are reflexes important? | They protect the body from harm.
+SUM: Receptors detect stimuli; impulses travel along neurones to the CNS, the brain and spinal cord.
+SUM: The CNS coordinates effectors: muscles contract or glands secrete.
+SUM: A reflex arc: receptor, sensory neurone, relay neurone, motor neurone, effector.
+SUM: At a synapse, a chemical diffuses across the gap to start an impulse in the next neurone.
+SUM: Reflexes are automatic and rapid, without the conscious part of the brain, so they protect the body.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.1 "Structure and function" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate": the neurotransmitter diffuses across the synaptic cleft and binds to receptor proteins | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
+SRC: OpenStax, Biology 2e, sections 35.3 and 35.4: sensory neurons carry information to the CNS, motor neurons to the muscles, and interneurons connect them; spinal reflexes such as removing a hand from a hot object are quick and unconscious | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system
+
+## The brain
+TIER: AI-checked
+S: Your brain lets you think, speak, keep your balance and breathe without trying. This lesson covers three of its regions, the cerebral cortex, the cerebellum and the medulla, and what each does. Higher tier students also look at how scientists have worked out which parts of the brain do what, and why brain disorders are so hard to study and treat.
+LV: GCSE · Foundation and Higher (biology only)
+O: Describe the brain as billions of connected neurones, with regions that do different jobs
+O: Identify the cerebral cortex, cerebellum and medulla, and describe their functions
+O: Explain how scientists map brain function, and why investigating and treating the brain is difficult (Higher)
+REQ: aqa-gcse-biology:4.5.2.2.a @1
+REQ: aqa-gcse-biology:4.5.2.2.b @2
+REQ: aqa-gcse-biology:4.5.2.2.c @3
+REQ: aqa-gcse-biology:4.5.2.2.d @3
+PRE: The nervous system and reflexes
+H: A network of neurones @1
+HOOK: Catching a ball means judging its speed, moving your hand to the right place and keeping your balance, all in under a second. Which parts of your brain make that possible?
+P: The **brain** is part of the central nervous system. It is made of **billions** of **neurones**, each connected to many others, forming a huge network.
+D: bio-gcse-brain-network
+P: The brain controls **complex behaviour**: everything from solving a problem to holding a conversation. Different **regions** of the brain carry out different **functions**.
+!: "Each neurone in the brain does one whole job, like memory." Brain functions depend on huge numbers of neurones working together, in particular regions.
+M1@1: What is the brain mainly made of? | Billions of connected neurones | A few large muscle cells | Glands that release hormones | Receptors that detect light | The brain is made of billions of neurones, each connected to many others.
+K: The brain is made of **billions** of connected **neurones**. Different **regions** carry out different **functions**, and together they control **complex behaviour**.
+H: Three regions of the brain @2
+P: You need to be able to find three regions on a diagram and say what each does:
+D: bio-gcse-brain
+- **Cerebral cortex**: the large, folded outer layer of the brain. It is involved in **thinking**, **speech** and **decision-making**.
+- **Cerebellum**: at the **back** of the brain, underneath the cortex. It coordinates **movement** and controls **balance**.
+- **Medulla**: at the **base** of the brain, where it joins the **spinal cord**. It controls **automatic** activities you don't think about, such as **breathing** and **heart rate**.
+!: "The cerebellum is the main thinking part of the brain." Thinking and decision-making involve the cerebral cortex. The cerebellum coordinates movement and balance.
+M2@2: Which region of the brain controls breathing and heart rate? | Medulla | Cerebellum | Cerebral cortex | Spinal cord | The medulla, at the base of the brain, controls automatic activities such as breathing and heart rate.
+MS3@2: Which of these are functions of the cerebellum? | Coordinating movement ; Balance | Breathing ; Heart rate ; Speech | The cerebellum coordinates movement and balance. The medulla controls breathing and heart rate; speech involves the cerebral cortex.
+K: **Cerebral cortex**: thinking, speech, decision-making. **Cerebellum**: **movement** and **balance**. **Medulla**: **breathing** and **heart rate**.
+H: Mapping and treating the brain (Higher) @3
+P: Neuroscientists have linked regions of the brain to particular functions in three main ways:
+D: bio-gcse-brain-mapping
+- Studying **patients with brain damage**: if damage to one region stops a person doing something, such as speaking, that region is likely to be involved.
+- **Electrically stimulating** parts of the brain, and recording what the person feels or does.
+- **MRI scans**, which show the brain's structure; a type called fMRI shows which areas are most active during a task.
+P: Even so, the brain is extremely **complex** and **delicate**. It is hard to reach, damage to it is often permanent, and one region can be involved in many functions. So investigating brain disorders, and treating them, for example with surgery or drugs, is very difficult.
+!: "Doctors can operate on any part of the brain to fix a problem." Brain tissue is delicate and hard to reach, so surgery risks damaging other functions.
+M3@3: How can MRI scanning help scientists map the brain? | It shows which areas are active during a task | It removes damaged parts of the brain | It stimulates neurones to make them fire | It counts the neurones in each region | MRI scans show the brain's structure, and fMRI shows which areas are most active while a person does a task.
+SA1@3: Suggest why it is difficult to treat brain damage. | The brain is complex and delicate. It is hard to reach without damaging other tissue, so treatment may cause more harm. | The brain is complex and delicate ; Hard to reach without damaging other tissue
+K: Brain mapping: studying **brain damage**, **electrical stimulation** and **MRI**. The brain is **complex** and **delicate**, so disorders are hard to investigate and treat.
+EXAM3#biology-u15-73-e1@2: Name the cerebral cortex, cerebellum and medulla, and describe the function of each. | 3 | The cerebral cortex is involved in thinking, speech and decision-making. The cerebellum coordinates movement and balance. The medulla controls breathing and heart rate. | Cerebral cortex: thinking, speech, decision-making ; Cerebellum: coordinates movement and balance ; Medulla: controls breathing and heart rate | Swapping the cerebellum and medulla ; Saying the cerebellum is for thinking |  | Name and describe means say what each part does. One mark for each region.
+EXAM2#biology-u15-73-e2@3: Describe two ways scientists have found out which parts of the brain do which jobs. | 2 | They have studied patients with damage to one area, to see which functions are lost. They have used MRI scans to see which areas are active during a task. Electrically stimulating parts of the brain is another way. | Studying patients with brain damage ; MRI scans (or electrically stimulating the brain) | Describing surgery as a way of mapping ; Giving the same method twice |  | Describe means give the facts. One mark for each method.
+EXAM2#biology-u15-73-e3@3: Explain why investigating and treating brain disorders is difficult. | 2 | The brain is complex and delicate, and hard to reach. So treatment, such as surgery, risks damaging other parts of the brain. | The brain is complex and delicate (hard to reach) ; → So treatment risks damaging other parts of the brain | Saying the brain can't be scanned ; Not giving a reason |  | Explain means give the reason. One mark for the brain's features, one for the consequence for treatment.
+EV: established | The cerebellum controls balance and coordinates movement; the brainstem, including the medulla, controls breathing and heart rate; the frontal cortex is involved in attention, speech and decision-making.
+EV: established | Brain function has been mapped by studying patients with injuries to specific areas, stimulating brain areas, and functional MRI.
+T: Cerebral cortex | The folded outer layer of the brain, involved in thinking, speech and decision-making
+T: Cerebellum | The region at the back of the brain that coordinates movement and balance
+T: Medulla | The region at the base of the brain that controls breathing and heart rate
+T: MRI scan | A scan that shows the brain's structure; fMRI shows which areas are active
+Q: What is the brain made of? | Billions of connected neurones.
+Q: What does the cerebral cortex do? | Thinking, speech and decision-making.
+Q: Where is the cerebellum? | At the back of the brain, under the cortex.
+Q: What does the cerebellum do? | Coordinates movement and balance.
+Q: Where is the medulla? | At the base of the brain, joining the spinal cord.
+Q: What does the medulla control? | Breathing and heart rate.
+Q: Give three ways the brain has been mapped. | Studying brain damage, electrical stimulation and MRI scans.
+Q: Why are brain disorders hard to treat? | The brain is complex, delicate and hard to reach.
+SUM: The brain is billions of connected neurones, with regions that do different jobs.
+SUM: The cerebral cortex is involved in thinking, speech and decision-making.
+SUM: The cerebellum coordinates movement and balance; the medulla controls breathing and heart rate.
+SUM: Brain regions are mapped by studying brain damage, electrical stimulation and MRI scans.
+SUM: The brain is complex and delicate, so its disorders are hard to investigate and treat.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.2 "The brain" (biology only; mapping and treatment Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 35.3 "The Central Nervous System": the cerebellum controls balance and coordinates movement; the brainstem controls breathing and heart rate; brain areas are studied through injuries, stimulation and fMRI | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system
+
+## The eye
+TIER: AI-checked
+S: Your eyes can read a phone held close to your face and, a moment later, a road sign far away, in sunlight or at dusk. This lesson goes through the parts of the eye and what each one does, then explains how the eye focuses on near and distant objects and how it adjusts to dim light.
+LV: GCSE · Foundation and Higher (biology only)
+O: Identify the structures of the eye and explain how each is related to its function
+O: Explain how the eye focuses on near and distant objects (accommodation)
+O: Explain how the eye adapts to dim and bright light
+REQ: aqa-gcse-biology:4.5.2.3.a @2,3
+REQ: aqa-gcse-biology:4.5.2.3.b @1
+REQ: aqa-gcse-biology:4.5.2.3.c @1
+REQ: aqa-gcse-biology:4.5.2.3.d @2
+REQ: aqa-gcse-biology:4.5.2.3.e @2
+REQ: aqa-gcse-biology:4.5.2.3.f @2
+PRE: The nervous system and reflexes
+H: Parts of the eye @1
+HOOK: When you look from your book to the window, everything is sharp almost at once. What changes inside your eye to make that happen?
+P: The **eye** is a **sense organ**. Its **receptors** respond to how bright the light is (its **intensity**) and to its **colour**. Each part of the eye has a job:
+D: bio-gcse-eye
+- **Cornea**: the transparent front of the eye. It **refracts** (bends) light as it enters.
+- **Iris**: a coloured ring of muscle. It controls the size of the **pupil**, the hole that lets light in, and so how much light enters.
+- **Lens**: focuses the light on the retina. Its shape can change.
+- **Ciliary muscles** and **suspensory ligaments**: the ciliary muscles form a ring around the lens, and the suspensory ligaments connect them to it. Together they change the lens's shape.
+- **Retina**: the light-sensitive layer at the back. Its receptor cells include **rods**, which detect dim light, and **cones**, which detect colour.
+- **Optic nerve**: carries impulses from the retina to the **brain**.
+- **Sclera**: the white outer layer that protects the eye.
+!: "We see with our eyes." The eye detects light and sends impulses along the optic nerve. The brain turns those impulses into what we see.
+M1@1: Which part of the eye contains the receptors that detect light? | Retina | Cornea | Iris | Sclera | The retina, at the back of the eye, contains the receptor cells: rods for dim light and cones for colour.
+MS2@1: Which parts of the eye refract (bend) light? | Cornea ; Lens | Retina ; Optic nerve ; Sclera | The cornea and the lens both refract light, focusing it on the retina. The others don't bend light.
+K: **Cornea** refracts light; **iris** controls the **pupil**; **lens** focuses light on the **retina** (receptors); **ciliary muscles** and **suspensory ligaments** change the lens's shape; **optic nerve** to the brain; **sclera** protects.
+H: Focusing: accommodation @2
+P: To see something clearly, light from it must be focused on the retina. Light from a near object spreads out more than light from a distant one, so the lens has to change shape. This is called **accommodation**.
+D: bio-gcse-accommodation
+P: **Looking at something near**: the **ciliary muscles contract**, so the **suspensory ligaments** go **slack**. The lens becomes **thicker** and more rounded, so it **refracts** light **more strongly**.
+P: **Looking at something far away**: the **ciliary muscles relax**, which pulls the **suspensory ligaments** **tight**. The lens is pulled **thinner**, so it refracts light **only slightly**.
+!: "When the ciliary muscles contract, they pull the lens thin." The ciliary muscles are a ring: when they contract, the ring gets smaller, the ligaments slacken, and the lens becomes thicker.
+ALT: analogy | Think of the lens as an elastic ball held in a ring by strings. Shrink the ring and the strings go slack, so the ball rounds up. Widen the ring and the strings pull it flat.
+M2@2: What happens to the lens when you look at a near object? | It gets thicker and bends light more | It becomes thinner and refracts light less | It moves closer to the retina | It stays the same while the pupil narrows | When you look at something near, the ciliary muscles contract, the ligaments slacken and the lens becomes thicker, refracting light strongly.
+SA1@2: Describe what happens in the eye when a person looks from a near object to a distant one. | The ciliary muscles relax, which pulls the suspensory ligaments tight. The lens is pulled thin, so it refracts light only slightly. | Ciliary muscles relax ; Suspensory ligaments pulled tight ; Lens pulled thin (refracts light only slightly)
+K: **Accommodation**: changing the lens's shape. **Near**: ciliary muscles **contract**, ligaments **slacken**, lens **thicker**. **Distant**: ciliary muscles **relax**, ligaments **tight**, lens **thinner**.
+H: Dim and bright light @3
+P: The eye also adjusts to how much light there is, using the **iris**.
+D: bio-gcse-pupil-light
+- In **dim light**, the **pupil** gets **larger**, so more light enters and reaches the retina.
+- In **bright light**, the pupil gets **smaller**, so less light enters, protecting the retina.
+P: This is a **reflex**: it happens automatically, without you deciding.
+!: "The pupil is a coloured part of the eye." The pupil is a hole, which is why it looks black. The iris around it is the coloured part.
+M3@3: What happens to the pupil when you walk into a dark room? | It gets larger, so more light enters | It gets smaller, so less light enters | It stays the same, but the lens gets thicker | It closes until your eyes adjust | In dim light the pupil gets larger, letting more light in to reach the retina.
+SA2@3: Explain why the pupil gets smaller in bright light. | The iris makes the pupil smaller, so less light enters the eye. This protects the retina from damage. | Pupil smaller so less light enters ; Protects the retina
+K: **Dim light**: pupil **larger**, more light in. **Bright light**: pupil **smaller**, less light in, protecting the **retina**. This is a **reflex**.
+EXAM3#biology-u15-74-e1@1: Describe the functions of the cornea, the retina and the optic nerve. | 3 | The cornea refracts light as it enters the eye. The retina contains receptors that detect light. The optic nerve carries impulses from the retina to the brain. | Cornea refracts light ; Retina contains receptors that detect light ; Optic nerve carries impulses to the brain | Saying the retina focuses light ; Saying the cornea controls the light entering |  | Describe means give the facts. One mark for each structure.
+EXAM3#biology-u15-74-e2@2: Explain how the eye focuses on a near object. | 3 | First, the ciliary muscles contract, so the suspensory ligaments become slack. The lens becomes thicker. So it refracts light more strongly, focusing it on the retina. | Ciliary muscles contract ; Suspensory ligaments become slack ; → Lens becomes thicker and refracts light more strongly | Saying the ciliary muscles relax ; Saying the ligaments pull the lens thicker |  | Explain means give the steps and why. One mark each for the muscles, the ligaments, and the lens.
+EXAM2#biology-u15-74-e3@3: Explain why the pupil gets larger in dim light. | 2 | The iris makes the pupil larger in dim light. So more light can enter the eye and reach the retina. | The pupil gets larger in dim light ; → So more light enters and reaches the retina | Saying the lens gets larger ; Saying the pupil gets smaller |  | Explain means give the reason. One mark for the change, one for why it helps.
+EV: established | The cornea and lens refract light to focus an image on the retina; the iris regulates the light entering, enlarging the pupil in low light; rods detect dim light and cones colour; the optic nerve carries signals to the brain.
+EV: established | Muscles stretch the lens flat or allow it to thicken, letting the eye focus on near and far objects.
+T: Cornea | The transparent front of the eye, which refracts light
+T: Iris | The coloured ring of muscle that controls the size of the pupil
+T: Retina | The light-sensitive layer at the back of the eye
+T: Ciliary muscles | A ring of muscle that changes the shape of the lens
+T: Suspensory ligaments | Connect the ciliary muscles to the lens
+T: Accommodation | Altering the lens's shape so the eye can focus on objects near or far
+Q: What does the cornea do? | Refracts light entering the eye.
+Q: What does the iris do? | Controls the size of the pupil.
+Q: Where are the eye's light receptors? | In the retina.
+Q: What does the optic nerve do? | Carries impulses to the brain.
+Q: What is accommodation? | Altering the lens's shape so the eye can focus on objects near or far.
+Q: What do the ciliary muscles do for a near object? | Contract.
+Q: What shape is the lens for a distant object? | Thin.
+Q: What happens to the pupil in dim light? | It gets larger.
+SUM: The eye is a sense organ with receptors sensitive to light intensity and colour.
+SUM: The cornea refracts light; the iris controls the pupil; the lens focuses light on the retina; the optic nerve carries impulses to the brain.
+SUM: Near object: ciliary muscles contract, ligaments slacken, lens thicker.
+SUM: Distant object: ciliary muscles relax, ligaments tight, lens thinner.
+SUM: In dim light the pupil gets larger; in bright light it gets smaller.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.3 "The eye" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 36.5 "Vision": the cornea and lens refract light; the iris enlarges the pupil in low light; rods detect dim light and cones colour; muscles let the lens thicken or flatten | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/36-5-vision
+
+## Defects of the eye
+TIER: AI-checked
+S: Many people need glasses to see the board, or to read a book. This lesson explains the two most common eye defects, short sight and long sight, using ray diagrams to show where light is focused, and how glasses, contact lenses, laser surgery and replacement lenses correct them.
+LV: GCSE · Foundation and Higher (biology only)
+O: Describe myopia and hyperopia, and where light is focused in each
+O: Interpret ray diagrams to show how spectacle lenses correct myopia and hyperopia
+O: Describe newer treatments: contact lenses, laser surgery and replacement lenses
+REQ: aqa-gcse-biology:4.5.2.3.g @1,2,3
+REQ: aqa-gcse-biology:4.5.2.3.h @2
+PRE: The eye
+H: Short and long sight @1
+HOOK: Someone can read their phone perfectly but can't make out a bus number until it's close. Another person is the other way round. What is different about their eyes?
+P: As the eye lesson showed, the cornea and lens must focus light exactly on the **retina** for a sharp image. In the two most common eye defects, light is **not focused on the retina**:
+D: bio-gcse-sight-defects
+- **Myopia** (**short sightedness**): light from distant objects is focused **in front of** the retina, often because the eyeball is too long. Near objects look sharp, but distant ones are blurred.
+- **Hyperopia** (**long sightedness**): light from near objects would be focused **behind** the retina, often because the eyeball is too short. Distant objects look sharp, but near ones are blurred.
+!: "Short-sighted people can't see things that are close." It's the other way round: short-sighted people see near things clearly, but distant things are blurred.
+M1@1: In myopia, where is light from a distant object focused? | In front of the retina | Behind the retina | Exactly on the retina | On the cornea | In myopia (short sight), light from distant objects is focused in front of the retina, so they look blurred.
+K: **Myopia** (short sight): focus **in front of** the retina; distant objects blurred. **Hyperopia** (long sight): focus **behind** the retina; near objects blurred.
+H: Correcting with spectacles @2
+P: The usual treatment is **spectacles** (glasses). Their lenses **refract** light before it enters the eye, so that the eye then focuses it on the retina. Ray diagrams show how:
+D: bio-gcse-eye-defects
+- **Myopia** is corrected with a **concave lens**, which is thinner in the middle. It is a **diverging** lens: it spreads the rays slightly apart, so the eye focuses them further back, on the retina.
+- **Hyperopia** is corrected with a **convex lens**, which is thicker in the middle. It is a **converging** lens: it bends the rays inwards, so the eye focuses them sooner, on the retina.
+P: In a ray diagram, check where the rays meet. If they cross before the retina, it shows myopia; if they would meet beyond it, hyperopia. After correction, they meet on the retina.
+!: "Glasses make your eyes stronger." Spectacle lenses only change the path of the light. Take them off and the eye focuses as it did before.
+M2@2: Which type of lens corrects hyperopia? | A convex (converging) lens | A concave (diverging) lens | A flat sheet of glass | A lens with a coloured tint | Hyperopia is corrected with a convex lens, which converges the rays so the eye focuses them on the retina.
+SA1@2: Explain how a concave lens corrects myopia. | A concave lens is a diverging lens: it spreads the light rays out slightly. So the eye focuses them further back, on the retina. | Spreads the rays out (diverging) ; So they are focused on the retina
+K: **Myopia**: **concave** (diverging) lens. **Hyperopia**: **convex** (converging) lens. Either way, the light is then focused **on the retina**.
+H: Newer treatments @3
+P: As well as spectacles, newer technologies can correct sight:
+D: bio-gcse-eye-treatments
+- **Contact lenses**, either **hard** or **soft**, sit on the surface of the eye and do the same job as spectacle lenses.
+- **Laser surgery** changes the shape of the **cornea**, so it refracts light by the right amount.
+- A **replacement lens**: the eye's own lens can be replaced with an artificial one.
+P: Each has advantages and drawbacks. For example, surgery can remove the need for glasses but, like any operation, carries risks.
+!: "Laser surgery works on the lens." Laser surgery reshapes the cornea, the transparent front of the eye.
+M3@3: What does laser eye surgery change? | The shape of the cornea | The shape of the lens | The length of the optic nerve | The size of the pupil | Laser surgery reshapes the cornea, changing how much it refracts light.
+SA2@3: Give two treatments for myopia other than spectacles. | Contact lenses, which can be hard or soft, and laser surgery to reshape the cornea. A replacement lens is another option. | Contact lenses (hard or soft) ; Laser surgery to reshape the cornea (or a replacement lens)
+K: Newer treatments: **contact lenses** (hard or soft), **laser surgery** to reshape the **cornea**, and a **replacement lens**.
+EXAM2#biology-u15-75-e1@1: Describe the difference between myopia and hyperopia. | 2 | In myopia, light is focused in front of the retina, so distant objects are blurred. In hyperopia, light is focused behind the retina, so near objects are blurred. | Myopia: focused in front of the retina (distant objects blurred) ; Hyperopia: focused behind the retina (near objects blurred) | Mixing up which is short and which is long sight ; Saying light doesn't reach the retina at all |  | Describe means give the facts. One mark for each defect.
+EXAM3#biology-u15-75-e2@2: Identify the defect shown when a ray diagram has light from a distant object meeting in front of the retina, and explain how it is corrected. | 3 | The defect is myopia (short sight). It is corrected with a concave lens. The lens spreads the rays out slightly, so the eye focuses them on the retina. | Myopia (short sight) ; Concave lens ; → Spreads the rays out, so they are focused on the retina | Naming hyperopia ; Saying a convex lens |  | Identify means name it; explain means say why. One mark for the defect, one for the lens, one for how it works.
+EXAM2#biology-u15-75-e3@3: Give two ways, other than spectacles, that a defect of the eye can be treated. | 2 | Contact lenses, which can be hard or soft. Laser surgery to reshape the cornea. | Contact lenses (hard or soft) ; Laser surgery to reshape the cornea (or a replacement lens) | Saying laser surgery changes the lens ; Giving spectacles as one answer |  | Give means a short answer. One mark for each treatment.
+EV: established | Myopia occurs when the image focus falls in front of the retina, often in an elongated eyeball; hyperopia, often in a short eyeball, focuses near objects behind it.
+EV: established | Nearsightedness is corrected with a diverging spectacle lens and farsightedness with a converging lens; contact lenses and laser reshaping of the cornea (LASIK) also correct vision.
+T: Myopia | Short sightedness: light from distant objects focuses in front of the retina
+T: Hyperopia | Long sightedness: light from near objects focuses behind the retina
+T: Concave lens | A diverging lens, thinner in the middle; corrects myopia
+T: Convex lens | A converging lens, thicker in the middle; corrects hyperopia
+T: Laser surgery | Surgery that reshapes the cornea to correct sight
+Q: What is myopia? | Short sightedness: focus in front of the retina.
+Q: What is hyperopia? | Long sightedness: focus behind the retina.
+Q: Which objects look blurred with myopia? | Distant objects.
+Q: Which lens corrects myopia? | A concave (diverging) lens.
+Q: Which lens corrects hyperopia? | A convex (converging) lens.
+Q: How do spectacle lenses work? | They refract light so the eye focuses it on the retina.
+Q: What does laser surgery change? | The shape of the cornea.
+Q: Give two newer treatments for eye defects. | Contact lenses and laser surgery (or a replacement lens).
+SUM: In myopia (short sight), light is focused in front of the retina; distant objects are blurred.
+SUM: In hyperopia (long sight), light is focused behind the retina; near objects are blurred.
+SUM: Myopia is corrected with a concave lens; hyperopia with a convex lens.
+SUM: Ray diagrams show where the rays meet, before and after correction.
+SUM: Newer treatments: contact lenses, laser surgery on the cornea, and replacement lenses.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.3 "The eye" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 36.5 "Vision": in myopia the eyeball is elongated and the image focus falls in front of the retina; hyperopia is caused by an eyeball that is too short | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/36-5-vision
+SRC: OpenStax, College Physics 2e, section 26.2 "Vision Correction": nearsightedness is corrected with a diverging lens and farsightedness with a converging lens; contact lenses and laser surgery (LASIK) also correct vision | secondary | 2026-12-06 | https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction
+
+## Controlling body temperature
+TIER: AI-checked
+S: Your body stays at about 37 °C whether you are in a sauna or a snowstorm. This lesson explains how the brain monitors your temperature, and what your blood vessels, sweat glands and muscles do to cool you down or warm you up. Higher tier students explain how each response changes the body's temperature in a given situation.
+LV: GCSE · Foundation and Higher (biology only)
+O: Describe how body temperature is monitored by the thermoregulatory centre and skin receptors
+O: Describe the responses when the body is too hot and when it is too cold
+O: Explain how vasodilation, sweating, vasoconstriction and shivering lower or raise body temperature (Higher)
+REQ: aqa-gcse-biology:4.5.2.4.a @1
+REQ: aqa-gcse-biology:4.5.2.4.b @2
+REQ: aqa-gcse-biology:4.5.2.4.c @2
+REQ: aqa-gcse-biology:4.5.2.4.d @3
+PRE: Homeostasis
+H: Monitoring temperature @1
+HOOK: After a long run your face goes red and sweaty. On a cold morning you go pale and start to shiver. How does your body know what to do?
+P: Body temperature is kept at about **37 °C**, the optimum for the body's enzymes. It is controlled by negative feedback, as in the Homeostasis lesson.
+D: bio-gcse-temperature-feedback
+- The **thermoregulatory centre**, in the **brain**, is the coordination centre. It contains **receptors** that detect the temperature of the **blood** flowing through it.
+- The **skin** also has **temperature receptors**. They send **nervous impulses** to the thermoregulatory centre.
+- The thermoregulatory centre then sends impulses to **effectors**, which bring the temperature back to normal.
+!: "Your skin controls your body temperature." Skin receptors send information, but the thermoregulatory centre in the brain coordinates the response.
+M1@1: Where is the thermoregulatory centre? | In the brain | In the skin | In the heart | In the sweat glands | The thermoregulatory centre is in the brain. It detects blood temperature and receives impulses from skin receptors.
+K: The **thermoregulatory centre** in the **brain** detects **blood** temperature; **skin** receptors send **impulses** to it. It coordinates the **effectors**.
+H: Too hot and too cold @2
+D: bio-gcse-too-hot-too-cold
+P: **If you are too hot**:
+- **Vasodilation**: the blood vessels supplying the skin get **wider** (**dilate**), so more blood flows near the surface.
+- **Sweat glands** release **sweat** onto the skin.
+- Both cause more **energy** to be **transferred** from the skin to the **surroundings**, so you cool down.
+P: **If you are too cold**:
+- **Vasoconstriction**: the blood vessels supplying the skin get **narrower** (**constrict**), so less blood flows near the surface.
+- **Sweating stops**.
+- **Skeletal muscles** contract quickly, again and again: you **shiver**.
+D: bio-gcse-skin-temperature
+!: "In vasodilation, blood vessels move closer to the skin surface." The vessels don't move. They get wider, so more blood flows through the ones near the surface.
+M2@2: Which response happens when the body is too cold? | Shivering | Vasodilation | Sweating | Blood vessels widening | When too cold, vessels constrict, sweating stops and skeletal muscles shiver. Vasodilation and sweating happen when too hot.
+MS3@2: Which of these happen when the body is too hot? | Vasodilation ; Sweating | Shivering ; Vasoconstriction ; Goose bumps | When too hot, blood vessels dilate and sweat is released. Shivering and vasoconstriction happen when too cold.
+K: **Too hot**: **vasodilation** and **sweating**. **Too cold**: **vasoconstriction**, **sweating stops** and **shivering**.
+H: How the responses work (Higher) @3
+P: Each response changes how much energy the body gains or loses:
+- **Vasodilation**: more warm blood flows close to the skin surface, so more energy is transferred to the surroundings.
+- **Sweating**: water in sweat **evaporates** from the skin. Evaporation transfers energy from the skin, cooling it.
+- **Vasoconstriction**: less blood flows near the surface, so less energy is transferred to the surroundings, keeping energy in the body.
+- **Shivering**: the muscle contractions need energy from **respiration**, and respiration releases energy that warms the body.
+P: In a question, decide first whether the body is too hot or too cold, then explain how each response changes the energy transferred.
+!: "Sweating cools you because the sweat is cold." Sweat cools you as it evaporates: evaporation transfers energy away from the skin.
+M3@3: How does shivering raise body temperature? | It increases respiration, releasing energy | It stops blood flowing to the skin surface | It moves the body closer to warmer air | It makes the sweat glands stop working | Shivering is rapid muscle contraction. It needs more respiration, and respiration releases energy that warms the body.
+SA1@3: Explain how vasoconstriction reduces energy loss from the body. | Blood vessels supplying the skin narrow, so less blood flows near the surface. So less energy is transferred from the skin to the surroundings. | Less blood flows near the surface ; Less energy transferred to the surroundings
+K: **Vasodilation** and **sweating** (evaporation) increase energy transfer to the surroundings. **Vasoconstriction** reduces it; **shivering** releases energy through **respiration**.
+EXAM3#biology-u15-76-e1@1: Describe how the body detects a change in its temperature. | 3 | The thermoregulatory centre in the brain contains receptors that detect the temperature of the blood. The skin also contains temperature receptors. They send nervous impulses to the thermoregulatory centre. | Thermoregulatory centre in the brain ; It detects the temperature of the blood ; Skin receptors send impulses to it | Saying the skin decides on the response ; Not naming the thermoregulatory centre |  | Describe means give the facts. One mark for the centre, one for what it detects, one for the skin receptors.
+EXAM4#biology-u15-76-e2@3: Explain how the body responds to lower its temperature after exercise. | 4 | Blood vessels supplying the skin dilate (vasodilation), so more blood flows near the surface. So more energy is transferred to the surroundings. Sweat glands release sweat. The sweat evaporates, transferring energy away from the skin. | Vasodilation ; → More blood near the surface, so more energy transferred to the surroundings ; Sweat is released ; → Sweat evaporates, transferring energy away from the skin | Saying vessels move nearer the surface ; Saying shivering cools the body |  | Explain means give each response and how it works. Two marks for vasodilation, two for sweating.
+EXAM2#biology-u15-76-e3@3: Suggest why a person stranded in the cold shivers. | 2 | Shivering is rapid contraction of skeletal muscles. This increases respiration, which releases energy and warms the body. | Skeletal muscles contract rapidly ; → Respiration releases energy, warming the body | Saying shivering stops sweating ; Not linking shivering to respiration |  | Suggest means apply what you know. One mark for what shivering is, one for how it warms the body.
+EV: established | The hypothalamus is the body's temperature control centre; vasodilation and sweating, with evaporation, cool the body; vasoconstriction reduces heat loss and shivering generates heat.
+EV: established | Core body temperature stays at around 36.5–37.5 °C.
+T: Thermoregulatory centre | The part of the brain that monitors and controls body temperature
+T: Vasodilation | Widening of blood vessels supplying the skin
+T: Vasoconstriction | Narrowing of blood vessels supplying the skin
+T: Sweat gland | A gland in the skin that releases sweat
+T: Shivering | Rapid contraction of skeletal muscles, which releases energy
+Q: Where is the thermoregulatory centre? | In the brain.
+Q: What does the thermoregulatory centre detect? | The temperature of the blood.
+Q: What do skin temperature receptors do? | Send impulses to the thermoregulatory centre.
+Q: What is vasodilation? | Widening of blood vessels supplying the skin.
+Q: Give two responses when the body is too hot. | Vasodilation and sweating.
+Q: Give three responses when the body is too cold. | Vasoconstriction, sweating stops, shivering.
+Q: How does sweat cool the body? | It evaporates, transferring energy away from the skin.
+Q: How does shivering warm the body? | Respiration in the muscles releases energy.
+SUM: Body temperature is kept at about 37 °C by negative feedback.
+SUM: The thermoregulatory centre in the brain detects blood temperature; skin receptors send it impulses.
+SUM: Too hot: vasodilation and sweating transfer more energy to the surroundings.
+SUM: Too cold: vasoconstriction, no sweating, and shivering.
+SUM: Shivering warms the body because respiration in the muscles releases energy.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.4 "Control of body temperature" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 33.3 "Homeostasis": temperature control centres in the hypothalamus; vasodilation and sweating when too warm; vasoconstriction and shivering when too cold | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/33-3-homeostasis
+SRC: OpenStax, Anatomy and Physiology 2e, section 24.6 "Energy and Heat Balance": sweat evaporating on the skin cools its surface; core temperature is around 36.5–37.5 °C | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance
+
 ## Sampling with quadrats and transects
 TIER: AI-checked
 S: This is the ninth required practical in GCSE Biology: estimating the population of a common plant, then finding out how a factor such as light affects where it grows. You can't count every daisy in a field, so ecologists count them in small sample areas and scale up. This lesson covers random sampling with quadrats, estimating a population, sampling along a transect, using mean, median and mode, and evaluating fieldwork.

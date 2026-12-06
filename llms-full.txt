@@ -1672,7 +1672,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Absorption: Small soluble molecules passing from the gut into the blood (https://getgradify.com/terms/absorption/)
 - Abstract: A short summary of a paper (https://getgradify.com/terms/abstract/)
 - Acceleration: The rate of change of velocity, in m/s² (https://getgradify.com/terms/acceleration/)
-- Accommodation: The eye's lens becoming more curved to increase its power and focus on near objects. (https://getgradify.com/terms/accommodation/)
+- Accommodation: Altering the lens's shape so the eye can focus on objects near or far (https://getgradify.com/terms/accommodation/)
 - Accountability: Being answerable for your actions and omissions and able to justify them (https://getgradify.com/terms/accountability/)
 - Acoustic impedance: Z = ρc, which controls how much sound reflects at a boundary between media (https://getgradify.com/terms/acoustic-impedance/)
 - Activation energy: The energy needed to start a reaction (https://getgradify.com/terms/activation-energy/)

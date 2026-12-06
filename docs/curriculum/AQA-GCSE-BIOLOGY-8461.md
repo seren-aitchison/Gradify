@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-158 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **31 strong** (a lesson that very likely teaches it), **85 moderate** (a related lesson, which may teach all or part of it) and **42 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+131 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **28 strong** (a lesson that very likely teaches it), **73 moderate** (a related lesson, which may teach all or part of it) and **30 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -45,28 +45,16 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 4.2 Organisation | 65 | 65 | 0 | 0 | 0 |
 | 4.3 Infection and response | 48 | 48 | 0 | 0 | 0 |
 | 4.4 Bioenergetics | 27 | 27 | 0 | 0 | 0 |
-| 4.5 Homeostasis and response | 81 | 2 | 17 | 42 | 20 |
+| 4.5 Homeostasis and response | 81 | 29 | 14 | 30 | 8 |
 | 4.6 Inheritance, variation and evolution | 110 | 110 | 0 | 0 | 0 |
 | 4.7 Ecology | 81 | 2 | 14 | 43 | 22 |
 
-### Likely gaps (42)
+### Likely gaps (30)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 4.5.1.a | Homeostasis | skill | 40 | u07-02 Homeostasis |
-| 4.5.1.b | Homeostasis | content | 40 | u07-02 Homeostasis |
-| 4.5.2.1.f | Structure and function | skill | 41 | u02-11 Chloroplasts |
-| 4.5.2.2.d | The brain | content; HT, bio only | 42 | u07-07 Central nervous system |
-| 4.5.2.3.a | The eye | skill; bio only | 42 | u08-05 Leaves |
-| 4.5.2.3.b | The eye | content; bio only | 42 | u08-05 Leaves |
-| 4.5.2.3.c | The eye | skill; bio only | 43 | u07-27 Musculoskeletal system |
-| 4.5.2.3.d | The eye | content; bio only | 43 | u03-19 Protein tertiary structure |
-| 4.5.2.3.e | The eye | content; bio only | 43 | u07-27 Musculoskeletal system |
-| 4.5.2.3.f | The eye | content; bio only | 43 | u07-27 Musculoskeletal system |
-| 4.5.2.3.g | The eye | content; bio only | 43 | u12-11 Next-generation sequencing |
-| 4.5.2.3.h | The eye | skill; bio only | 43 | u13-17 Molecular visualisation |
 | 4.5.3.2.i | Control of blood glucose concentration | skill; HT | 45 | u07-02 Homeostasis |
 | 4.5.3.3.b | Maintaining water and nitrogen balance in the body | content; bio only | 46 | u07-34 Fluid and electrolyte balance |
 | 4.5.3.3.g | Maintaining water and nitrogen balance in the body | content; HT, bio only | 46 | u07-24 Renal system |
@@ -98,24 +86,21 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (30)
+### Lessons proposed for several statements (26)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
 | u07-31 Reproductive system | 12 | 3 | 4.5.3.4.a, 4.5.3.4.b, 4.5.3.4.c, 4.5.3.4.d, 4.5.3.4.e, 4.5.3.4.f, 4.5.3.4.g, 4.5.3.5.a, 4.5.3.5.b, 4.5.3.6.a, 4.5.3.6.b, 4.5.3.6.c |
-| u07-07 Central nervous system | 10 | 2 | 4.5.1.d, 4.5.1.e, 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.2.a, 4.5.2.2.b, 4.5.2.2.c, 4.5.3.7.a |
 | u11-06 Food chains | 9 | 0 | 4.7.2.1.a, 4.7.2.1.b, 4.7.2.1.e, 4.7.2.1.f, 4.7.4.1.b, 4.7.4.1.c, 4.7.4.1.d, 4.7.4.1.e, 4.7.4.1.f |
-| u01-17 Graphs and data presentation | 8 | 4 | 4.5.2.1.e, 4.5.3.3.j, 4.7.1.1.g, 4.7.1.2.a, 4.7.1.2.c, 4.7.1.3.a, 4.7.1.3.c, 4.7.2.1.g |
-| u07-09 Endocrine system | 8 | 0 | 4.5.1.c, 4.5.1.d, 4.5.3.1.a, 4.5.3.1.b, 4.5.3.1.c, 4.5.3.1.d, 4.5.3.2.c, 4.5.3.3.l |
 | u11-09 Trophic levels | 8 | 5 | 4.7.2.1.a, 4.7.4.1.a, 4.7.4.2.a, 4.7.4.2.b, 4.7.4.3.a, 4.7.4.3.c, 4.7.4.3.f, 4.7.4.3.g |
+| u01-17 Graphs and data presentation | 7 | 3 | 4.5.3.3.j, 4.7.1.1.g, 4.7.1.2.a, 4.7.1.2.c, 4.7.1.3.a, 4.7.1.3.c, 4.7.2.1.g |
 | u07-23 Liver and pancreas | 7 | 0 | 4.5.3.2.a, 4.5.3.2.b, 4.5.3.2.d, 4.5.3.2.e, 4.5.3.2.f, 4.5.3.2.g, 4.5.3.2.h |
 | u07-25 Kidney function | 7 | 3 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.i, 4.5.3.3.k, 4.5.3.3.l |
+| u07-09 Endocrine system | 6 | 0 | 4.5.3.1.a, 4.5.3.1.b, 4.5.3.1.c, 4.5.3.1.d, 4.5.3.2.c, 4.5.3.3.l |
 | u07-24 Renal system | 6 | 2 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.k, 4.5.3.3.m |
 | u11-08 Energy flow | 6 | 2 | 4.7.4.3.b, 4.7.4.3.c, 4.7.4.3.d, 4.7.4.3.f, 4.7.4.3.g, 4.7.5.2.a |
-| u07-03 Nervous system | 5 | 1 | 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.1.e |
-| u07-33 Skin and thermoregulation | 5 | 0 | 4.5.2.4.a, 4.5.2.4.b, 4.5.2.4.c, 4.5.2.4.d, 4.5.3.3.c |
 | u11-12 Carbon cycle | 4 | 2 | 4.7.2.2.a, 4.7.2.2.c, 4.7.3.3.c, 4.7.3.5.b |
 | u11-30 Sustainable ecosystems | 4 | 0 | 4.7.5.1.a, 4.7.5.1.b, 4.7.5.1.d, 4.7.5.3.b |
 | u08-29 Fertilisation | 3 | 0 | 4.5.4.2.a, 4.5.4.2.b, 4.5.4.2.e |
@@ -123,7 +108,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-01 Introduction to ecology | 3 | 2 | 4.7.1.1.a, 4.7.1.1.c, 4.7.2.2.a |
 | u11-07 Food webs | 3 | 0 | 4.7.4.1.a, 4.7.5.1.a, 4.7.5.1.b |
 | u11-21 Biodiversity | 3 | 1 | 4.7.3.1.a, 4.7.3.1.b, 4.7.3.6.a |
-| u03-27 Factors affecting enzyme activity | 2 | 0 | 4.5.1.c, 4.7.2.3.a |
 | u06-04 Adaptation | 2 | 0 | 4.7.1.4.a, 4.7.1.4.b |
 | u07-02 Homeostasis | 2 | 1 | 4.5.3.7.d, 4.7.3.6.a |
 | u08-19 Plant hormones | 2 | 2 | 4.5.4.2.a, 4.5.4.2.b |
@@ -135,7 +119,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-26 Climate change and ecosystems | 2 | 1 | 4.7.2.4.a, 4.7.2.4.b |
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 
-336 of 461 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+338 of 467 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -344,34 +328,34 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.4.2.3.b | Metabolism | content | 39 | Provisionally mapped — awaiting verification | none | u15-35 |
 | 4.4.2.3.c | Metabolism | content | 39 | Provisionally mapped — awaiting verification | none | u15-35 |
 | 4.4.2.3.d | Metabolism | content | 39 | Provisionally mapped — awaiting verification | moderate | u15-35 |
-| 4.5.1.a | Homeostasis | skill | 40 | Awaiting verification | likely gap | none (nearest u07-02) |
-| 4.5.1.b | Homeostasis | content | 40 | Awaiting verification | likely gap | none (nearest u07-02) |
-| 4.5.1.c | Homeostasis | content | 40 | Awaiting verification | moderate | u03-27, u07-09 |
-| 4.5.1.d | Homeostasis | content | 40 | Awaiting verification | moderate | u07-07, u07-08, u07-09 |
-| 4.5.1.e | Homeostasis | content | 40 | Awaiting verification | moderate | u07-07 |
-| 4.5.2.1.a | Structure and function | skill | 41 | Awaiting verification | strong | u07-03, u07-07 |
-| 4.5.2.1.b | Structure and function | content | 41 | Awaiting verification | moderate | u07-03, u07-07 |
-| 4.5.2.1.c | Structure and function | content | 41 | Awaiting verification | moderate | u07-03, u07-07 |
-| 4.5.2.1.d | Structure and function | content | 41 | Awaiting verification | moderate | u07-03, u07-07 |
-| 4.5.2.1.e | Structure and function | skill | 41 | Awaiting verification | strong | u01-17, u07-03 |
-| 4.5.2.1.f | Structure and function | skill | 41 | Awaiting verification | likely gap | none (nearest u02-11) |
+| 4.5.1.a | Homeostasis | skill | 40 | Provisionally mapped — awaiting verification | none | u15-71 |
+| 4.5.1.b | Homeostasis | content | 40 | Provisionally mapped — awaiting verification | none | u15-71 |
+| 4.5.1.c | Homeostasis | content | 40 | Provisionally mapped — awaiting verification | moderate | u15-71 |
+| 4.5.1.d | Homeostasis | content | 40 | Provisionally mapped — awaiting verification | moderate | u15-71 |
+| 4.5.1.e | Homeostasis | content | 40 | Provisionally mapped — awaiting verification | moderate | u15-71 |
+| 4.5.2.1.a | Structure and function | skill | 41 | Provisionally mapped — awaiting verification | strong | u15-72 |
+| 4.5.2.1.b | Structure and function | content | 41 | Provisionally mapped — awaiting verification | moderate | u15-72 |
+| 4.5.2.1.c | Structure and function | content | 41 | Provisionally mapped — awaiting verification | moderate | u15-72 |
+| 4.5.2.1.d | Structure and function | content | 41 | Provisionally mapped — awaiting verification | moderate | u15-72 |
+| 4.5.2.1.e | Structure and function | skill | 41 | Provisionally mapped — awaiting verification | strong | u15-72 |
+| 4.5.2.1.f | Structure and function | skill | 41 | Provisionally mapped — awaiting verification | none | u15-72 |
 | 4.5.2.1.RP7 | Structure and function | practical | 41 | Provisionally mapped — awaiting verification | none | u15-48 |
-| 4.5.2.2.a | The brain | content; bio only | 42 | Awaiting verification | moderate | u07-07 |
-| 4.5.2.2.b | The brain | skill; bio only | 42 | Awaiting verification | strong | u07-07 |
-| 4.5.2.2.c | The brain | skill; HT, bio only | 42 | Awaiting verification | moderate | u07-07 |
-| 4.5.2.2.d | The brain | content; HT, bio only | 42 | Awaiting verification | likely gap | none (nearest u07-07) |
-| 4.5.2.3.a | The eye | skill; bio only | 42 | Awaiting verification | likely gap | none (nearest u08-05) |
-| 4.5.2.3.b | The eye | content; bio only | 42 | Awaiting verification | likely gap | none (nearest u08-05) |
-| 4.5.2.3.c | The eye | skill; bio only | 43 | Awaiting verification | likely gap | none (nearest u07-27) |
-| 4.5.2.3.d | The eye | content; bio only | 43 | Awaiting verification | likely gap | none (nearest u03-19) |
-| 4.5.2.3.e | The eye | content; bio only | 43 | Awaiting verification | likely gap | none (nearest u07-27) |
-| 4.5.2.3.f | The eye | content; bio only | 43 | Awaiting verification | likely gap | none (nearest u07-27) |
-| 4.5.2.3.g | The eye | content; bio only | 43 | Awaiting verification | likely gap | none (nearest u12-11) |
-| 4.5.2.3.h | The eye | skill; bio only | 43 | Awaiting verification | likely gap | none (nearest u13-17) |
-| 4.5.2.4.a | Control of body temperature | content; bio only | 44 | Awaiting verification | moderate | u07-33 |
-| 4.5.2.4.b | Control of body temperature | content; bio only | 44 | Awaiting verification | moderate | u07-33 |
-| 4.5.2.4.c | Control of body temperature | content; bio only | 44 | Awaiting verification | moderate | u07-33 |
-| 4.5.2.4.d | Control of body temperature | skill; HT, bio only | 44 | Awaiting verification | moderate | u07-33 |
+| 4.5.2.2.a | The brain | content; bio only | 42 | Provisionally mapped — awaiting verification | moderate | u15-73 |
+| 4.5.2.2.b | The brain | skill; bio only | 42 | Provisionally mapped — awaiting verification | strong | u15-73 |
+| 4.5.2.2.c | The brain | skill; HT, bio only | 42 | Provisionally mapped — awaiting verification | moderate | u15-73 |
+| 4.5.2.2.d | The brain | content; HT, bio only | 42 | Provisionally mapped — awaiting verification | none | u15-73 |
+| 4.5.2.3.a | The eye | skill; bio only | 42 | Provisionally mapped — awaiting verification | none | u15-74 |
+| 4.5.2.3.b | The eye | content; bio only | 42 | Provisionally mapped — awaiting verification | none | u15-74 |
+| 4.5.2.3.c | The eye | skill; bio only | 43 | Provisionally mapped — awaiting verification | none | u15-74 |
+| 4.5.2.3.d | The eye | content; bio only | 43 | Provisionally mapped — awaiting verification | none | u15-74 |
+| 4.5.2.3.e | The eye | content; bio only | 43 | Provisionally mapped — awaiting verification | none | u15-74 |
+| 4.5.2.3.f | The eye | content; bio only | 43 | Provisionally mapped — awaiting verification | none | u15-74 |
+| 4.5.2.3.g | The eye | content; bio only | 43 | Provisionally mapped — awaiting verification | none | u15-75 |
+| 4.5.2.3.h | The eye | skill; bio only | 43 | Provisionally mapped — awaiting verification | none | u15-75 |
+| 4.5.2.4.a | Control of body temperature | content; bio only | 44 | Provisionally mapped — awaiting verification | moderate | u15-76 |
+| 4.5.2.4.b | Control of body temperature | content; bio only | 44 | Provisionally mapped — awaiting verification | moderate | u15-76 |
+| 4.5.2.4.c | Control of body temperature | content; bio only | 44 | Provisionally mapped — awaiting verification | moderate | u15-76 |
+| 4.5.2.4.d | Control of body temperature | skill; HT, bio only | 44 | Provisionally mapped — awaiting verification | moderate | u15-76 |
 | 4.5.3.1.a | Human endocrine system | skill | 44 | Awaiting verification | moderate | u07-09 |
 | 4.5.3.1.b | Human endocrine system | content | 44 | Awaiting verification | moderate | u07-09 |
 | 4.5.3.1.c | Human endocrine system | content | 44 | Awaiting verification | moderate | u07-09 |

@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n> Ecology\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n> Inheritance, variation and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n> Ecology\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n> Inheritance, variation and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -75,7 +75,13 @@ export const PUBLISHED = {
   "u15-67": "Extinction",
   "u15-68": "Antibiotic-resistant bacteria",
   "u15-69": "Classification and the Linnaean system",
-  "u15-70": "New models of classification"
+  "u15-70": "New models of classification",
+  "u15-71": "Homeostasis",
+  "u15-72": "The nervous system and reflexes",
+  "u15-73": "The brain",
+  "u15-74": "The eye",
+  "u15-75": "Defects of the eye",
+  "u15-76": "Controlling body temperature"
  },
  "lessons": {
   "u15-01": {
@@ -1024,6 +1030,87 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.6.4.e",
     "aqa-gcse-biology:4.6.4.f",
     "aqa-gcse-biology:4.6.4.g"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-71": {
+   "topic": "biology/homeostasis",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "82cf596a3622d083",
+   "reqs": [
+    "aqa-gcse-biology:4.5.1.a",
+    "aqa-gcse-biology:4.5.1.b",
+    "aqa-gcse-biology:4.5.1.c",
+    "aqa-gcse-biology:4.5.1.d",
+    "aqa-gcse-biology:4.5.1.e"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-72": {
+   "topic": "biology/the-nervous-system-and-reflexes",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "4a220e53a44c0716",
+   "reqs": [
+    "aqa-gcse-biology:4.5.2.1.a",
+    "aqa-gcse-biology:4.5.2.1.b",
+    "aqa-gcse-biology:4.5.2.1.c",
+    "aqa-gcse-biology:4.5.2.1.d",
+    "aqa-gcse-biology:4.5.2.1.e",
+    "aqa-gcse-biology:4.5.2.1.f"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-73": {
+   "topic": "biology/the-brain",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "fd86bab1123de41d",
+   "reqs": [
+    "aqa-gcse-biology:4.5.2.2.a",
+    "aqa-gcse-biology:4.5.2.2.b",
+    "aqa-gcse-biology:4.5.2.2.c",
+    "aqa-gcse-biology:4.5.2.2.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-74": {
+   "topic": "biology/the-eye",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "8144e66391c3dd89",
+   "reqs": [
+    "aqa-gcse-biology:4.5.2.3.a",
+    "aqa-gcse-biology:4.5.2.3.b",
+    "aqa-gcse-biology:4.5.2.3.c",
+    "aqa-gcse-biology:4.5.2.3.d",
+    "aqa-gcse-biology:4.5.2.3.e",
+    "aqa-gcse-biology:4.5.2.3.f"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-75": {
+   "topic": "biology/defects-of-the-eye",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "026fb482a3a9e11a",
+   "reqs": [
+    "aqa-gcse-biology:4.5.2.3.g",
+    "aqa-gcse-biology:4.5.2.3.h"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-76": {
+   "topic": "biology/controlling-body-temperature",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "af5dbae4ce2426ff",
+   "reqs": [
+    "aqa-gcse-biology:4.5.2.4.a",
+    "aqa-gcse-biology:4.5.2.4.b",
+    "aqa-gcse-biology:4.5.2.4.c",
+    "aqa-gcse-biology:4.5.2.4.d"
    ],
    "publishedOn": "2026-12-06"
   }

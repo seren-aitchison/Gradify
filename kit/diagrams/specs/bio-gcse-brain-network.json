@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-brain-network",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The brain",
+ "title": "From neurones to behaviour",
+ "caption": "The brain is built from billions of neurones, each connected to many others. Groups of them form regions with different functions, and together the regions control complex behaviour.",
+ "alt": "Four boxes in a line: billions of neurones; connected into a network; grouped into regions; complex behaviour.",
+ "description": [
+  "The brain contains billions of neurones.",
+  "Each neurone connects to many others, forming a network.",
+  "Groups of neurones form regions that carry out different functions.",
+  "Together, the regions control complex behaviour."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "neurones",
+   "sub": "billions of them",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "network",
+   "sub": "each linked to many others",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "regions",
+   "sub": "different functions",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "complex behaviour",
+   "sub": "",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  }
+ ]
+}

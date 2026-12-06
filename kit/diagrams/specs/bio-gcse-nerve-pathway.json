@@ -1,0 +1,68 @@
+{
+ "id": "bio-gcse-nerve-pathway",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The nervous system and reflexes",
+ "title": "From stimulus to response",
+ "caption": "Information passes from a receptor along neurones, as electrical impulses, to the central nervous system, which coordinates the response of an effector.",
+ "alt": "Five boxes in a line: stimulus; receptor; coordinator (the CNS); effector; response.",
+ "description": [
+  "A stimulus, such as a hot object.",
+  "A receptor detects it and starts an electrical impulse.",
+  "The impulse travels along neurones to the CNS, the brain and spinal cord, which coordinates a response.",
+  "Impulses travel to an effector: a muscle contracts or a gland secretes.",
+  "The response, such as pulling the hand away."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "stimulus",
+   "sub": "a change",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "receptor",
+   "sub": "starts an impulse",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "coordinator",
+   "sub": "the CNS",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "effector",
+   "sub": "muscle or gland",
+   "tone": "a3"
+  },
+  {
+   "id": "e",
+   "label": "response",
+   "sub": "",
+   "tone": "a5"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  },
+  {
+   "from": "d",
+   "to": "e"
+  }
+ ]
+}

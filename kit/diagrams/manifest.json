@@ -89987,5 +89987,938 @@
     "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
+ },
+ "bio-gcse-accommodation": {
+  "title": "Focusing on near and distant objects",
+  "caption": "For a near object, the ciliary muscles contract, the suspensory ligaments slacken and the lens becomes thicker, refracting light strongly. For a distant object, the ciliary muscles relax, the ligaments are pulled tight and the lens is pulled thin.",
+  "alt": "Two eyes side by side. Near object: light spreading from a close point, a thick rounded lens, bunched ciliary muscles and slack ligaments. Distant object: parallel light, a thin lens, relaxed ciliary muscles and taut ligaments. Both focus the light on the retina.",
+  "description": [
+   "Near: ciliary muscles contract, ligaments slacken, lens thicker.",
+   "Distant: ciliary muscles relax, ligaments pulled tight, lens thinner.",
+   "Either way, the light is focused on the retina."
+  ],
+  "course": "biology",
+  "lesson": "The eye",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The eye"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"accommodation\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lens is thicker for a near object",
+    "ok": true,
+    "detail": "nearLensThicker"
+   },
+   {
+    "name": "the ciliary muscles contract for near, relax for distant",
+    "ok": true,
+    "detail": "nearCiliaryContract"
+   },
+   {
+    "name": "the ligaments slacken for near, tighten for distant",
+    "ok": true,
+    "detail": "nearLigamentsSlack"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-brain-mapping": {
+  "title": "How scientists map the brain",
+  "caption": "Scientists have linked regions of the brain to particular functions by studying people with brain damage, by stimulating parts of the brain, and with MRI scans.",
+  "alt": "A box labelled mapping the brain linked to three boxes: patients with brain damage; stimulating parts of the brain; MRI scanning.",
+  "description": [
+   "Study patients with damage to one area, and see which functions are affected.",
+   "Stimulate an area, and see what the person feels or does.",
+   "MRI scans show the brain's structure and, as fMRI, which areas are active during a task."
+  ],
+  "course": "biology",
+  "lesson": "The brain",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The brain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-brain-network": {
+  "title": "From neurones to behaviour",
+  "caption": "The brain is built from billions of neurones, each connected to many others. Groups of them form regions with different functions, and together the regions control complex behaviour.",
+  "alt": "Four boxes in a line: billions of neurones; connected into a network; grouped into regions; complex behaviour.",
+  "description": [
+   "The brain contains billions of neurones.",
+   "Each neurone connects to many others, forming a network.",
+   "Groups of neurones form regions that carry out different functions.",
+   "Together, the regions control complex behaviour."
+  ],
+  "course": "biology",
+  "lesson": "The brain",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The brain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-brain": {
+  "title": "Three parts of the brain",
+  "caption": "The cerebral cortex is the folded outer layer, used for thinking, speech and decision-making. The cerebellum, at the back, coordinates muscle activity and balance. The medulla, at the base, controls automatic activities such as breathing and heart rate.",
+  "alt": "A side view of the brain, front on the left. The large folded cerebral cortex covers the top; the striped cerebellum sits below it at the back; the medulla runs down from the base into the spinal cord.",
+  "description": [
+   "Cerebral cortex: the large, folded outer layer.",
+   "Cerebellum: at the back, below the cortex.",
+   "Medulla: at the base, joining the spinal cord."
+  ],
+  "course": "biology",
+  "lesson": "The brain",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The brain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"brain\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the cerebellum is at the back, below the cortex",
+    "ok": true,
+    "detail": "cerebellumAtBack"
+   },
+   {
+    "name": "the medulla is at the base of the brain",
+    "ok": true,
+    "detail": "medullaAtBase"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-control-system": {
+  "title": "Every control system",
+  "caption": "A receptor detects a change, a coordination centre receives and processes the information, and an effector brings about a response that restores the optimum level.",
+  "alt": "Five boxes in a line: stimulus (a change); receptor (detects it); coordination centre (processes the information); effector (a muscle or gland); response (restores the optimum level).",
+  "description": [
+   "A stimulus: a change inside or outside the body.",
+   "Receptor cells detect the stimulus.",
+   "A coordination centre, such as the brain, spinal cord or pancreas, receives and processes the information.",
+   "An effector, a muscle or a gland, is made to act.",
+   "The response brings conditions back to the optimum level."
+  ],
+  "course": "biology",
+  "lesson": "Homeostasis",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Homeostasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-eye-defects": {
+  "title": "Short and long sight",
+  "caption": "In myopia (short sight), light is focused in front of the retina; a concave lens spreads the rays a little so the eye focuses them on the retina. In hyperopia (long sight), light would focus behind the retina; a convex lens bends the rays inwards so they focus on the retina.",
+  "alt": "Four eyes. Myopia: parallel rays meet in front of the retina. Corrected: a concave spectacle lens spreads them so they meet on the retina. Hyperopia: rays would meet behind the retina. Corrected: a convex spectacle lens converges them so they meet on the retina.",
+  "description": [
+   "Myopia: focus in front of the retina; corrected with a concave lens.",
+   "Hyperopia: focus behind the retina; corrected with a convex lens."
+  ],
+  "course": "biology",
+  "lesson": "Defects of the eye",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Defects of the eye"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"eyeDefects\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "in myopia the focus is in front of the retina, corrected by a concave lens",
+    "ok": true,
+    "detail": "myopiaInFront"
+   },
+   {
+    "name": "in hyperopia the focus is behind the retina, corrected by a convex lens",
+    "ok": true,
+    "detail": "hyperopiaBehind"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-eye-treatments": {
+  "title": "Ways to correct sight",
+  "caption": "Spectacles are the usual treatment for myopia and hyperopia. Newer options include contact lenses, laser surgery to reshape the cornea, and replacing the eye's lens.",
+  "alt": "A box labelled correcting sight linked to four boxes: spectacles; contact lenses (hard or soft); laser surgery (reshapes the cornea); replacement lens.",
+  "description": [
+   "Spectacle lenses refract light so it focuses on the retina.",
+   "Contact lenses sit on the eye and do the same job.",
+   "Laser surgery changes the shape of the cornea, so it refracts light by the right amount.",
+   "The eye's own lens can be replaced with an artificial one."
+  ],
+  "course": "biology",
+  "lesson": "Defects of the eye",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Defects of the eye"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-eye": {
+  "title": "Inside the eye",
+  "caption": "Light passes through the cornea, which refracts it, and the pupil, the gap in the iris. The lens focuses it on the retina, whose receptors are sensitive to light intensity and colour. The optic nerve carries impulses to the brain. Ciliary muscles and suspensory ligaments change the lens's shape; the white sclera protects the eye.",
+  "alt": "A horizontal section through an eye, light entering from the left: the curved cornea at the front; the iris either side of the pupil; the lens behind it, held by suspensory ligaments from ring-shaped ciliary muscles; the retina lining the back; the optic nerve leaving at the back; the sclera as the outer coat.",
+  "description": [
+   "Cornea: refracts light entering the eye.",
+   "Iris and pupil: control how much light enters.",
+   "Lens, ciliary muscles and suspensory ligaments: focus the light.",
+   "Retina: receptors detect light; optic nerve: carries impulses to the brain.",
+   "Sclera: the white outer layer."
+  ],
+  "course": "biology",
+  "lesson": "The eye",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The eye"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"eye\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "9 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the cornea is at the front of the eye",
+    "ok": true,
+    "detail": "corneaAtFront"
+   },
+   {
+    "name": "the retina lines the back of the eye",
+    "ok": true,
+    "detail": "retinaAtBack"
+   },
+   {
+    "name": "the lens is behind the iris",
+    "ok": true,
+    "detail": "lensBehindIris"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-homeostasis-examples": {
+  "title": "What the body keeps steady",
+  "caption": "In the human body, homeostasis controls blood glucose concentration, body temperature and water levels.",
+  "alt": "A box labelled homeostasis linked to three boxes: blood glucose concentration; body temperature; water levels.",
+  "description": [
+   "Blood glucose concentration.",
+   "Body temperature, kept at about 37 °C.",
+   "Water levels in the body."
+  ],
+  "course": "biology",
+  "lesson": "Homeostasis",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Homeostasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-negative-feedback": {
+  "title": "Negative feedback",
+  "caption": "When a condition rises above its optimum, the control system brings it back down; when it falls too low, the system brings it back up. Either way, the change is reversed.",
+  "alt": "A cycle of four boxes: level rises above the optimum; receptors detect it; effectors bring it down; level back to the optimum, and round again.",
+  "description": [
+   "A condition, such as body temperature, moves away from its optimum level.",
+   "Receptors detect the change.",
+   "The coordination centre makes effectors act to reverse the change.",
+   "The condition returns to its optimum level, and the cycle continues."
+  ],
+  "course": "biology",
+  "lesson": "Homeostasis",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Homeostasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-nerve-pathway": {
+  "title": "From stimulus to response",
+  "caption": "Information passes from a receptor along neurones, as electrical impulses, to the central nervous system, which coordinates the response of an effector.",
+  "alt": "Five boxes in a line: stimulus; receptor; coordinator (the CNS); effector; response.",
+  "description": [
+   "A stimulus, such as a hot object.",
+   "A receptor detects it and starts an electrical impulse.",
+   "The impulse travels along neurones to the CNS, the brain and spinal cord, which coordinates a response.",
+   "Impulses travel to an effector: a muscle contracts or a gland secretes.",
+   "The response, such as pulling the hand away."
+  ],
+  "course": "biology",
+  "lesson": "The nervous system and reflexes",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The nervous system and reflexes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-pupil-light": {
+  "title": "Bright and dim light",
+  "caption": "The iris changes the size of the pupil. In dim light the pupil gets larger, letting in more light; in bright light it gets smaller, protecting the retina.",
+  "alt": "A box labelled the iris adjusts the pupil linked to two boxes: dim light (pupil larger, more light in); bright light (pupil smaller, less light in).",
+  "description": [
+   "Dim light: the pupil becomes larger, so more light enters.",
+   "Bright light: the pupil becomes smaller, so less light enters."
+  ],
+  "course": "biology",
+  "lesson": "The eye",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The eye"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-reflex-arc": {
+  "title": "A reflex arc",
+  "caption": "Heat from a hot object stimulates a receptor in the skin. The impulse travels along a sensory neurone to the spinal cord, across a synapse to a relay neurone, across another synapse to a motor neurone, and on to the effector, a muscle, which pulls the hand away.",
+  "alt": "A hand above a hot object, with a receptor in the fingertip. A sensory neurone runs to a cross-section of the spinal cord, where a short relay neurone joins it to a motor neurone at two synapses. The motor neurone runs back to a muscle in the upper arm.",
+  "description": [
+   "Receptor in the skin detects heat.",
+   "Sensory neurone carries the impulse to the spinal cord.",
+   "In the spinal cord, a relay neurone passes it to a motor neurone, with a synapse at each junction.",
+   "The motor neurone carries the impulse to the effector, a muscle, which contracts."
+  ],
+  "course": "biology",
+  "lesson": "The nervous system and reflexes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The nervous system and reflexes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"reflexArc\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "8 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the relay neurone and its synapses are in the spinal cord",
+    "ok": true,
+    "detail": "relayInCord"
+   },
+   {
+    "name": "there are two synapses in the arc",
+    "ok": true,
+    "detail": "twoSynapses"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-reflex-vs-conscious": {
+  "title": "Reflex or conscious action?",
+  "caption": "A reflex is automatic and very fast, and doesn't involve the conscious part of the brain. A conscious action is decided on, so it takes longer.",
+  "alt": "A box labelled responses linked to two boxes: reflex (automatic, rapid, not conscious); conscious action (decided on, slower).",
+  "description": [
+   "Reflex: automatic and rapid, without the conscious part of the brain.",
+   "Conscious action: the brain decides what to do, which takes longer."
+  ],
+  "course": "biology",
+  "lesson": "The nervous system and reflexes",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The nervous system and reflexes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-sight-defects": {
+  "title": "Myopia and hyperopia compared",
+  "caption": "In myopia the eyeball is usually too long, so light focuses in front of the retina and distant objects look blurred. In hyperopia the eyeball is usually too short, so light would focus behind the retina and near objects look blurred.",
+  "alt": "A box labelled sight defects linked to two boxes: myopia, short sight (eyeball too long; focus in front of the retina; distant things blurred); hyperopia, long sight (eyeball too short; focus behind the retina; near things blurred).",
+  "description": [
+   "Myopia (short sight): the eyeball is often too long, so light focuses in front of the retina. Distant objects look blurred.",
+   "Hyperopia (long sight): the eyeball is often too short, so light would focus behind the retina. Near objects look blurred."
+  ],
+  "course": "biology",
+  "lesson": "Defects of the eye",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Defects of the eye"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-skin-temperature": {
+  "title": "The skin when too hot and too cold",
+  "caption": "Too hot: blood vessels near the skin surface dilate and sweat glands release sweat, so more energy is transferred from the skin to the surroundings. Too cold: the vessels constrict and sweating stops, so less energy is lost, and muscles shiver.",
+  "alt": "Two panels of skin in section. Too hot: a wide blood vessel near the surface, sweat on the surface, arrows of energy leaving. Too cold: a narrow blood vessel and no sweat.",
+  "description": [
+   "Too hot: vasodilation and sweating transfer more energy to the surroundings.",
+   "Too cold: vasoconstriction, no sweat, and shivering."
+  ],
+  "course": "biology",
+  "lesson": "Controlling body temperature",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Controlling body temperature"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"skinTemperature\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the blood vessel is wider when too hot",
+    "ok": true,
+    "detail": "hotVesselWider"
+   },
+   {
+    "name": "sweat is released only when too hot",
+    "ok": true,
+    "detail": "sweatOnlyWhenHot"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-temperature-feedback": {
+  "title": "Keeping body temperature steady",
+  "caption": "Receptors in the thermoregulatory centre and in the skin detect a change in temperature. The thermoregulatory centre sends impulses to effectors, which reverse the change.",
+  "alt": "A cycle of four boxes: temperature changes; receptors detect it (in the brain and skin); thermoregulatory centre sends impulses; effectors reverse the change.",
+  "description": [
+   "Body temperature rises or falls from about 37 °C.",
+   "Receptors in the thermoregulatory centre detect blood temperature; skin receptors send impulses too.",
+   "The thermoregulatory centre in the brain processes the information.",
+   "Blood vessels, sweat glands and muscles act to reverse the change."
+  ],
+  "course": "biology",
+  "lesson": "Controlling body temperature",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Controlling body temperature"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-too-hot-too-cold": {
+  "title": "Responses to heat and cold",
+  "caption": "When too hot, the body loses more energy; when too cold, it keeps energy in and makes more.",
+  "alt": "A box labelled body temperature linked to two boxes: too hot (vasodilation, sweating); too cold (vasoconstriction, sweating stops, shivering).",
+  "description": [
+   "Too hot: vessels near the skin dilate and sweat is produced.",
+   "Too cold: vessels constrict, sweating stops and skeletal muscles shiver."
+  ],
+  "course": "biology",
+  "lesson": "Controlling body temperature",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Controlling body temperature"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

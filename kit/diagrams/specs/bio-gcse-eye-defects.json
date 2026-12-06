@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-eye-defects",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Defects of the eye",
+ "title": "Short and long sight",
+ "caption": "In myopia (short sight), light is focused in front of the retina; a concave lens spreads the rays a little so the eye focuses them on the retina. In hyperopia (long sight), light would focus behind the retina; a convex lens bends the rays inwards so they focus on the retina.",
+ "alt": "Four eyes. Myopia: parallel rays meet in front of the retina. Corrected: a concave spectacle lens spreads them so they meet on the retina. Hyperopia: rays would meet behind the retina. Corrected: a convex spectacle lens converges them so they meet on the retina.",
+ "description": [
+  "Myopia: focus in front of the retina; corrected with a concave lens.",
+  "Hyperopia: focus behind the retina; corrected with a convex lens."
+ ],
+ "template": "eyeDefects",
+ "labels": [
+  "retina",
+  "concave lens",
+  "convex lens"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "myopiaInFront",
+   "text": "in myopia the focus is in front of the retina, corrected by a concave lens"
+  },
+  {
+   "type": "fact",
+   "id": "hyperopiaBehind",
+   "text": "in hyperopia the focus is behind the retina, corrected by a convex lens"
+  }
+ ]
+}
