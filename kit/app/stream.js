@@ -1,0 +1,116 @@
+// The dots stream (app.html#/community/stream): check-ins people chose to share, with kudos, profiles and hobby clubs.
+// Data and rules: supabase/migrations/20261206120000_dots_social.sql. Cards and profiles: kit/game/stream.js.
+// Posting happens on the dots board, where the habits are (kit/game/dots-view.js); this is where you read and cheer.
+import { icon } from "../core/icons.js";
+import { esc } from "../core/text.js";
+import { confirmDestructive, openDrawer } from "../ui/overlay.js";
+import { cardHtml, profileHtml, CLUBS, avatar, streamCss } from "../game/stream.js";
+
+const BLOCKED = "gradify.community.blocked";
+const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* fine */ } };
+const SCOPE = "gradify.stream.scope";
+
+/** C: { db, me, body, toast } from the community page */
+export async function renderStream(C) {
+  streamCss();
+  let scope = read(SCOPE, "following"), rows = [], more = false;
+  const blocked = new Set(read(BLOCKED, []));
+  C.body.innerHTML = `<div class="st">
+    <div class="st-top"><nav class="st-scope" aria-label="Whose dots">
+      <button type="button" data-scope="following">${icon("people")}Following</button><button type="button" data-scope="community">${icon("globe")}Community</button>
+      ${CLUBS.map(([k, n, ic]) => `<button type="button" data-scope="club:${k}">${icon(ic)}${esc(n)}</button>`).join("")}</nav>
+      <a class="st-post" href="/journey.html#dots">${icon("sparkles")}<span>Post from your dots</span></a></div>
+    <div class="st-club"></div>
+    <div class="st-list" aria-live="polite"><p class="sub">Loading…</p></div>
+    <button type="button" class="btn btn-ghost lg btn-sm st-moreb" hidden><span>Show older</span></button>
+    <p class="sub st-rules">${icon("lock")}Only habits you share show here, and only to who you chose. Rate my day, Did I cry today? and Period never leave your device.</p></div>`;
+  const list = C.body.querySelector(".st-list"), moreB = C.body.querySelector(".st-moreb"), club = C.body.querySelector(".st-club");
+
+  const empty = () => scope === "following"
+    ? `<div class="st-empty">${icon("people")}<b>Nothing from friends yet</b><p class="sub">Follow friends by their friend code on <a href="#/community/friends">Friends</a>, or look at <button type="button" class="linkish" data-scope="community">the whole community</button>.</p></div>`
+    : `<div class="st-empty">${icon("sparkles")}<b>Quiet here so far</b><p class="sub">Be the first: share a habit on your <a href="/journey.html#dots">dots board</a> and post today's check-in.</p></div>`;
+  const draw = () => {
+    const shown = rows.filter((p) => !blocked.has(p.user_id));
+    list.innerHTML = shown.length ? shown.map((p) => cardHtml(p)).join("") : empty();
+    moreB.hidden = !more;
+    C.body.querySelectorAll("[data-scope]").forEach((b) => b.closest(".st-scope") && b.setAttribute("aria-pressed", String(b.dataset.scope === scope)));
+  };
+  async function load(older = false) {
+    const before = older && rows.length ? rows.at(-1).created_at : null;
+    const { data, error } = await C.db.rpc("dot_feed", { p_scope: scope, p_before: before });
+    if (error) { list.innerHTML = /dot_feed|schema cache|42883/.test(`${error.code} ${error.message}`) ? `<p class="sub">The dots stream is being switched on. Try again in a few minutes.</p>` : `<p class="sub">${esc(error.message)}</p>`; return; }
+    rows = older ? [...rows, ...data] : data; more = data.length === 30; draw();
+  }
+  async function clubHead() {
+    if (!scope.startsWith("club:")) { club.innerHTML = ""; return; }
+    const slug = scope.slice(5), [, name, ic] = CLUBS.find(([k]) => k === slug) || [];
+    const [{ data: mine }, { data: board }] = await Promise.all([C.db.from("dot_club_members").select("club").eq("club", slug), C.db.rpc("dot_club_board", { p_club: slug })]);
+    const joined = (mine || []).length > 0, top = (board || []).filter((r) => r.days_week || r.days_90 || r.me).slice(0, 10), pillar = [...(board || [])].sort((a, b) => b.days_90 - a.days_90)[0];
+    club.innerHTML = `<article class="st-clubc"><header><span class="st-hab">${icon(ic)}</span><div><h3>${esc(name)}</h3><small>${joined ? "You're in" : "Days, not hours"} · ${(board || []).length} on the board · resets every Monday</small></div>
+      <button type="button" class="btn ${joined ? "btn-ghost" : "btn-light"} lg btn-sm" data-join="${joined ? "leave" : "join"}"><span>${joined ? "Leave" : "Join the club"}</span></button></header>
+      ${top.length ? `<ol class="st-board">${top.map((r, i) => `<li class="${r.me ? "me" : ""}"><span class="st-rank">${i + 1}</span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span>${pillar && pillar.user_id === r.user_id && r.days_90 >= 10 ? `<span class="st-crown" title="Most days in the last 90">${icon("award")}Pillar</span>` : ""}</li>`).join("")}</ol>`
+        : `<p class="sub">${joined ? "No one has posted to this club this week. Post a check-in and you're top." : "Join to show on this week's board. It counts days, not hours, so everyone can be on top."}</p>`}</article>`;
+  }
+  const go = (s) => { scope = s; write(SCOPE, s); rows = []; list.innerHTML = `<p class="sub">Loading…</p>`; draw(); load(); clubHead(); };
+
+  async function openProfile(uid) {
+    const d = openDrawer({ title: "Profile", body: `<p class="sub">Loading…</p>`, label: "Profile" });
+    const box = d.box?.querySelector(".gx-body") || d.box;
+    const paint = async () => {
+      const { data: pr, error } = await C.db.rpc("dot_profile", { p_user: uid });
+      if (error) { box.innerHTML = `<p class="sub">${esc(error.message)}</p>`; return; }
+      box.innerHTML = profileHtml(pr) + (pr && !pr.me ? `<div class="row-actions st-follow"><button type="button" class="btn ${pr.following ? "btn-ghost" : "btn-light"} lg btn-sm" data-follow="${pr.following ? "off" : "on"}"><span>${pr.following ? "Unfollow" : "Follow"}</span></button>
+        <small class="sub">${pr.friends ? "You follow each other, so you see what they share with friends." : pr.following ? "When they follow you back, you'll see what they share with friends." : "Following shows their community posts in your stream."}</small></div>` : "");
+    };
+    box.addEventListener("click", async (e) => {
+      const f = e.target.closest("[data-follow]");
+      if (f) { f.disabled = true; const r = f.dataset.follow === "on" ? await C.db.from("follows").insert({ followee: uid }) : await C.db.from("follows").delete().eq("followee", uid); if (r.error) C.toast(r.error.message); await paint(); return; }
+      act(e, box);
+    });
+    paint();
+  }
+
+  async function act(e, scopeEl) {
+    const k = e.target.closest("[data-kudos]");
+    if (k) {
+      const id = Number(k.dataset.kudos), on = k.getAttribute("aria-pressed") === "true", p = rows.find((x) => Number(x.id) === id);
+      const r = on ? await C.db.from("dot_kudos").delete().eq("post_id", id).eq("user_id", C.me.user_id) : await C.db.from("dot_kudos").insert({ post_id: id });
+      if (r.error) { C.toast(r.error.message); return; }
+      if (p) { p.kudoed = !on; p.kudos = Number(p.kudos) + (on ? -1 : 1); }
+      const n = (p?.kudos ?? Number(k.querySelector("b")?.textContent || 0) + (on ? -1 : 1));
+      k.setAttribute("aria-pressed", String(!on)); k.classList.toggle("pop", !on);
+      k.innerHTML = `${icon("flame")}<span>${on ? "Give kudos" : "Kudos given"}</span>${n > 0 ? `<b>${n}</b>` : ""}`;
+      if (!on) navigator.vibrate?.(12);
+      return;
+    }
+    const del = e.target.closest("[data-del]");
+    if (del) {
+      if (!(await confirmDestructive({ title: "Delete this post?", body: "It goes from the stream. The dot stays on your board.", confirm: "Delete the post" }))) return;
+      const { error } = await C.db.from("dot_posts").delete().eq("id", Number(del.dataset.del)); if (error) { C.toast(error.message); return; }
+      rows = rows.filter((x) => Number(x.id) !== Number(del.dataset.del)); del.closest(".st-card")?.remove(); draw(); return;
+    }
+    const rep = e.target.closest("[data-report]");
+    if (rep) {
+      if (!(await confirmDestructive({ title: "Report this post?", body: "Three reports hide a post for everyone. Report anything unkind, unsafe or fake.", confirm: "Report" }))) return;
+      const { error } = await C.db.from("dot_post_reports").insert({ post_id: Number(rep.dataset.report) });
+      C.toast(error ? (/duplicate|23505/.test(`${error.code} ${error.message}`) ? "You've reported this already." : error.message) : "Reported. Thank you for keeping Gradify kind."); return;
+    }
+    const bl = e.target.closest("[data-block]");
+    if (bl) {
+      if (!(await confirmDestructive({ title: "Block this person?", body: "You won't see their posts or messages on this device.", confirm: "Block" }))) return;
+      blocked.add(bl.dataset.block); write(BLOCKED, [...blocked]); draw(); scopeEl?.closest(".gx-drawer")?.querySelector("[data-gx-close]")?.click(); return;
+    }
+    const who = e.target.closest("[data-profile]");
+    if (who) openProfile(who.dataset.profile);
+  }
+
+  C.body.addEventListener("click", (e) => {
+    const s = e.target.closest("[data-scope]"); if (s) { go(s.dataset.scope); return; }
+    const j = e.target.closest("[data-join]");
+    if (j) { (async () => { const slug = scope.slice(5); const r = j.dataset.join === "join" ? await C.db.from("dot_club_members").insert({ club: slug }) : await C.db.from("dot_club_members").delete().eq("club", slug).eq("user_id", C.me.user_id); if (r.error) C.toast(r.error.message); clubHead(); })(); return; }
+    if (e.target.closest(".st-moreb")) { load(true); return; }
+    act(e, null);
+  });
+  draw(); load(); clubHead();
+}

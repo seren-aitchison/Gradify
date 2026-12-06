@@ -1,0 +1,106 @@
+// Dots, together: the pure parts of the stream (no DOM, no network), shared by the dots board and the community page.
+//   which club a habit belongs to, who a habit can be shared with, the 7-day strip a post carries, the post a check-in
+//   makes, and the HTML of a stream card and a learner's profile.
+// The rules themselves live in the database (supabase/migrations/20261206120000_dots_social.sql); this mirrors them so
+// the page never offers what the server would refuse.
+import { icon } from "../core/icons.js";
+import { esc } from "../core/text.js";
+import { PALETTE, DEFAULT_HUES, MONTHS } from "./dots.js";
+import { dayKey, DAY } from "./engine.js";
+
+/** the stream's styles, loaded the first time a card is drawn (the dots board lives on many pages) */
+export function streamCss() {
+  if (typeof document === "undefined" || document.querySelector("link[data-stream-css]")) return;
+  const l = Object.assign(document.createElement("link"), { rel: "stylesheet", href: new URL("../styles/stream.css", import.meta.url).href });
+  l.setAttribute("data-stream-css", ""); document.head.append(l);
+}
+
+/** who can see a habit: no entry is just you */
+export const AUDIENCES = [["", "Just me", "lock"], ["friends", "Friends", "people"], ["community", "Community", "globe"]];
+export const audienceName = (a) => (AUDIENCES.find(([k]) => k === (a || ""))?.[1] || "Just me");
+/** private trackers (Rate my day, Did I cry today?, Period) are never shared; the server refuses them too */
+export const shareable = (t) => !!t && !t.sensitive && !["mood", "cry", "period"].includes(t.id);
+
+export const CLUBS = [["study", "Study", "book"], ["reading", "Reading", "feather"], ["fitness", "Fitness", "dumbbell"], ["coding", "Coding", "cog"], ["creative", "Music and art", "music"], ["wellness", "Wellness", "leaf"]];
+const CLUB_OF = { hours: "study", learning: "study", lessons: "study", flashcards: "study", questions: "study", mock: "study", phonefree: "wellness", workout: "fitness", sleep: "wellness", water: "wellness" };
+const CLUB_WORDS = [[/read|book|page|chapter/i, "reading"], [/run|gym|walk|step|swim|yoga|sport|football|lift|cycle|workout|stretch/i, "fitness"], [/cod|program|python|javascript|leetcode|commit|kata/i, "coding"],
+  [/guitar|piano|music|sing|draw|paint|art|sketch|write|writing|poem|craft|violin|drum|photo/i, "creative"], [/sleep|water|meditat|outside|journal|phone|walk|breath|vitamin/i, "wellness"], [/study|revis|lesson|homework|exam|flashcard|learn/i, "study"]];
+/** the club a habit posts to: its own, or for a habit the learner made, a guess from its name (null if none fits) */
+export function clubFor(t) {
+  if (!t) return null;
+  if (CLUB_OF[t.id]) return CLUB_OF[t.id];
+  return CLUB_WORDS.find(([re]) => re.test(t.name || ""))?.[1] || null;
+}
+
+/** the last 7 days of a habit as bits: bit 0 is the day itself, bit i the day i days before */
+export function stripFor(values, d) {
+  const t = new Date(`${d}T12:00`).getTime(); let bits = 0;
+  for (let i = 0; i < 7; i++) if ((values.get(dayKey(t - i * DAY)) || 0) > 0) bits |= 1 << i;
+  return bits || 1;
+}
+/** the strip as 7 days, oldest first: [{ d, on }] */
+export function stripDays(strip, d) {
+  const t = new Date(`${d}T12:00`).getTime();
+  return Array.from({ length: 7 }, (_, k) => { const i = 6 - k; return { d: dayKey(t - i * DAY), on: (strip & (1 << i)) !== 0 }; });
+}
+export const stripCount = (strip) => { let n = 0; for (let i = 0; i < 7; i++) if (strip & (1 << i)) n++; return n; };
+
+/** the row a check-in posts. tracker, the day, its value and every day's values; label is what the day says ("2h") */
+export function postFor(t, d, { values = new Map(), label = "", caption = "", hue, lesson = false } = {}) {
+  return { tracker: t.id, habit: String(t.name || "Habit").slice(0, 40), icon: t.icon || "check", hue: hue || t.hue || DEFAULT_HUES[t.id] || "indigo",
+    club: clubFor(t), day: d, label: String(label || "").slice(0, 24), caption: String(caption || "").trim().slice(0, 140),
+    strip: stripFor(values, d), proof: lesson ? "lesson" : "tap" };
+}
+
+/** "Today", "Yesterday", "Mon 30 Nov" */
+export function dayWord(d, now = Date.now()) {
+  const today = dayKey(now); if (d === today) return "Today";
+  if (d === dayKey(now - DAY)) return "Yesterday";
+  return new Date(`${d}T12:00`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
+}
+const hex = (h) => (PALETTE[h] || PALETTE.indigo).hex;
+const initial = (name) => esc((String(name || "?").trim()[0] || "?").toUpperCase());
+// a learner's colour, the same everywhere they appear (from their id)
+export function personHue(id = "") { let h = 0; for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) >>> 0; const k = Object.keys(PALETTE); return k[h % k.length]; }
+export const avatar = (id, name, cls = "") => `<span class="st-av ${cls}" style="--a:${hex(personHue(id))}" aria-hidden="true">${initial(name)}</span>`;
+
+const WD = ["S", "M", "T", "W", "T", "F", "S"];
+/** a post on the stream. p: a dot_feed row; opts: { now, blocked } */
+export function cardHtml(p, { now = Date.now() } = {}) {
+  const days = stripDays(Number(p.strip) || 1, p.day), run = stripCount(Number(p.strip) || 1), c = hex(p.hue);
+  return `<article class="st-card" data-post="${esc(p.id)}" style="--c:${c}">
+    <header>${avatar(p.user_id, p.name)}<div><button type="button" class="st-who" data-profile="${esc(p.user_id)}">${esc(p.mine ? "You" : p.name)}</button>
+      <small>${esc(dayWord(p.day, now))}${p.verified ? ` · <span class="st-ver" title="Backed up by Gradify activity that day">${icon("check")}Verified</span>` : ""}</small></div></header>
+    <div class="st-body"><span class="st-hab">${icon(p.icon || "check")}</span><div><b>${esc(p.habit)}</b>${p.label ? `<span class="st-val">${esc(p.label)}</span>` : ""}</div>
+      <div class="st-strip" role="img" aria-label="${esc(`${run} of the last 7 days`)}">${days.map((x) => `<i class="${x.on ? "on" : ""}${x.d === p.day ? " now" : ""}"><span>${WD[new Date(`${x.d}T12:00`).getDay()]}</span></i>`).join("")}</div></div>
+    ${p.caption ? `<p class="st-cap">${esc(p.caption)}</p>` : ""}
+    <footer>${p.mine ? `<span class="st-kn">${Number(p.kudos) ? `${icon("flame")}${Number(p.kudos)} kudos` : "No kudos yet"}</span><button type="button" class="st-more" data-del="${esc(p.id)}">Delete</button>`
+      : `<button type="button" class="st-kudos" data-kudos="${esc(p.id)}" aria-pressed="${!!p.kudoed}">${icon("flame")}<span>${p.kudoed ? "Kudos given" : "Give kudos"}</span>${Number(p.kudos) ? `<b>${Number(p.kudos)}</b>` : ""}</button>
+        <button type="button" class="st-more" data-report="${esc(p.id)}">Report</button><button type="button" class="st-more" data-block="${esc(p.user_id)}">Block</button>`}</footer></article>`;
+}
+
+/** a year of story levels ({ day: lvl }) as twelve rows of dots */
+export function storyRows(story = {}, year = new Date().getFullYear(), now = Date.now()) {
+  const today = dayKey(now);
+  return MONTHS.map((m, mi) => `<div class="st-srow"><span>${m}</span><div>${Array.from({ length: new Date(year, mi + 1, 0).getDate() }, (_, i) => {
+    const d = dayKey(new Date(year, mi, i + 1, 12).getTime());
+    return `<i class="${d > today ? "f" : `l${story[d] || 0}`}"></i>`;
+  }).join("")}</div></div>`).join("");
+}
+
+/** a learner's profile. pr: dot_profile's answer */
+export function profileHtml(pr, { now = Date.now() } = {}) {
+  if (!pr) return `<p class="sub">This profile isn't available.</p>`;
+  const habits = pr.habits || [], days = habits.reduce((n, h) => Math.max(n, h.days), 0), ver = habits.reduce((n, h) => n + h.verified, 0);
+  const story = pr.story && Object.keys(pr.story).length ? pr.story : null, clubs = CLUBS.filter(([k]) => (pr.clubs || []).includes(k));
+  const rel = pr.me ? "This is you" : pr.friends ? "Friends" : pr.following ? "Following" : "";
+  return `<div class="st-prof">
+    <header>${avatar(pr.user_id, pr.name, "lg")}<div><h3>${esc(pr.name)}</h3>${rel ? `<span class="st-rel">${icon(pr.friends ? "people" : "check")}${rel}</span>` : ""}</div></header>
+    <dl class="st-pstats"><div><dt>Habits shared</dt><dd>${habits.length}</dd></div><div><dt>Best habit, days</dt><dd>${days}</dd></div><div><dt>Verified</dt><dd>${ver}</dd></div></dl>
+    ${story ? `<section class="st-story"><h4>${new Date(now).getFullYear()} in dots</h4>${storyRows(story, new Date(now).getFullYear(), now)}</section>`
+      : `<p class="sub st-quiet">${pr.me ? "Your story is just you. Share it from Story on your dots board." : "Their story isn't shared with you."}</p>`}
+    ${habits.length ? `<section><h4>Habits</h4><ul class="st-habits">${habits.map((h) => `<li style="--c:${hex(h.hue)}"><span class="st-hab">${icon(h.icon || "check")}</span><b>${esc(h.habit)}</b><span>${h.days} day${h.days === 1 ? "" : "s"} this year</span><small>${h.week} this week</small></li>`).join("")}</ul></section>` : ""}
+    ${clubs.length ? `<section><h4>Clubs</h4><div class="st-clubs">${clubs.map(([, n, ic]) => `<span>${icon(ic)}${esc(n)}</span>`).join("")}</div></section>` : ""}
+    ${(pr.posts || []).length ? `<section><h4>Latest</h4><div class="st-list">${pr.posts.map((p) => cardHtml({ ...p, user_id: pr.user_id, name: pr.name, mine: pr.me }, { now })).join("")}</div></section>` : ""}
+  </div>`;
+}

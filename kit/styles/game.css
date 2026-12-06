@@ -688,3 +688,34 @@ body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 @container dots (min-width: 860px) { .dt-gdots { grid-template-columns: repeat(28, minmax(0, 1fr)); } .dt-srail { gap: 4px; } }
 @media (max-width: 520px) { .dt-ststats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 10px; } .dt-ststats div:nth-child(odd) { padding-left: 0; border-left: 0; } .dt-board .dt-sthead h3 { font-size: 22px; } }
 @media (max-width: 420px) { .dt-ststats dd { font-size: 18px; } .dt-seg button { padding: 8px 4px; font-size: 13px; } }
+
+/* ---------- together: who sees a habit, posting, the story on a profile (kit/game/dots-social.js, stream.js) ---------- */
+.dt-sharec { display: grid; grid-template-columns: 22px 1fr; gap: 12px; align-items: start; }
+.dt-sharec > .ico, .dt-sharec > svg { width: 20px; height: 20px; color: var(--dt-accent); }
+.dt-sharec > p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--dt-mute); } .dt-sharec b { color: var(--dt-ink); }
+.dt-sharec a { color: var(--dt-accent); font-weight: 700; }
+.dt-sharec.on { grid-template-columns: 1fr; gap: 14px; }
+.dt-shtop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.dt-shtop > div:first-child { display: grid; gap: 2px; min-width: 0; } .dt-shtop small { color: var(--dt-mute); font-size: 13px; }
+.dt-board .dt-sharec .dt-seg, .dt-board .dt-stshare .dt-seg { margin: 0; }
+.dt-sharec .dt-seg button, .dt-stshare .dt-seg button { display: inline-flex; align-items: center; justify-content: center; gap: 5px; font-size: 13px; padding: 7px 10px; }
+.dt-sharec .dt-seg svg, .dt-stshare .dt-seg svg { width: 14px; height: 14px; }
+.dt-sharec .dt-btn { justify-self: start; background: var(--dt-accent); color: var(--dt-card); }
+.dt-sharec .dt-btn svg { width: 16px; height: 16px; }
+.dt-posted { margin: 0; display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--dt-mute); } .dt-posted svg { width: 15px; height: 15px; color: var(--dt-accent); }
+.dt-posted a { color: var(--dt-accent); font-weight: 700; }
+.dt-stshare { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--dt-line); }
+.dt-stshare > span { display: flex; gap: 10px; align-items: center; } .dt-stshare > span > svg { width: 18px; height: 18px; color: var(--dt-accent); flex: none; }
+.dt-stshare > span > span { display: grid; } .dt-stshare small { font-size: 12px; color: var(--dt-mute); }
+.dt-drows li.pst { grid-template-columns: 20px minmax(0, 1fr) auto auto; }
+.dt-drows li.scale.pst { grid-template-columns: 20px minmax(0, 1fr) auto; } .dt-drows li.scale.pst .dt-dpost { grid-column: 3; grid-row: 1; } .dt-drows li.scale.pst .dt-dchips { grid-column: 2 / -1; }
+.dt-dpost { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--dt-line); background: none; color: var(--dt-ink); cursor: pointer; }
+.dt-dpost svg { width: 15px; height: 15px; } .dt-dpost:hover { background: color-mix(in srgb, var(--dt-ink) 7%, transparent); }
+.dt-postf { display: grid; gap: 12px; }
+.dt-postf .st-card footer { display: none; }
+.dt-postf label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; } .dt-postf label small { font-weight: 500; color: var(--dt-mute); }
+.dt-postf textarea { font: 15px/1.4 var(--sans); color: var(--dt-ink); background: color-mix(in srgb, var(--dt-ink) 5%, transparent); border: 1px solid var(--dt-line); border-radius: 12px; padding: 10px 12px; resize: vertical; }
+.dt-postf .dt-cc { justify-self: end; }
+.dt-postf .dt-btn { justify-content: center; background: var(--dt-accent); color: var(--dt-card); } .dt-postf .dt-btn svg { width: 16px; height: 16px; }
+.dt-perr { margin: 0; color: #e5487a; font-size: 13px; } .dt-perr:empty { display: none; }
+.dt-pnote { display: flex; gap: 6px; align-items: center; color: var(--dt-mute); font-size: 12px; } .dt-pnote svg { width: 13px; height: 13px; flex: none; }
