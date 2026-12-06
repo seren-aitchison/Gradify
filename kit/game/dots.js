@@ -318,9 +318,32 @@ export function weekdayPattern(grid) {
 // ---------- today's check-in ----------
 /** a day's check-in across trackers ([{ tracker, values }]): each one done or not, and the share done */
 export function checkIn(list = [], d) {
-  const items = list.map(({ tracker, values }) => { const v = values.get(d) || 0; return { tracker, v, lvl: levelOf(tracker, v), done: v > 0 }; });
-  const done = items.filter((x) => x.done).length;
-  return { d, items, done, total: items.length, pct: items.length ? done / items.length : 0 };
+  // a private tracker (period, mood, did I cry) is listed but never counts toward the day: nobody should feel a day was
+  // less than perfect because they didn't have a period or didn't rate it
+  const items = list.map(({ tracker, values }) => { const v = values.get(d) || 0; return { tracker, v, lvl: levelOf(tracker, v), done: v > 0, counts: !tracker.sensitive }; });
+  const counted = items.filter((x) => x.counts), done = counted.filter((x) => x.done).length;
+  return { d, items, done, total: counted.length, pct: counted.length ? done / counted.length : 0, perfect: counted.length > 0 && done === counted.length,
+    left: counted.filter((x) => !x.done).map((x) => x.tracker) };
+}
+
+// ---------- the game: streaks and levels ----------
+/** the run of days checked in (anything counted logged), ending today, or yesterday while today is still open:
+ *  { run, best, today } (today: whether today already counts) */
+export function checkInStreak(list = [], { now = Date.now(), days = 400 } = {}) {
+  const on = (d) => checkIn(list, d).done > 0, today = dayKey(now);
+  let t = on(today) ? now : now - DAY, run = 0;
+  while (run < days && on(dayKey(t))) { run++; t -= DAY; }
+  let best = run, cur = 0;
+  for (let i = days; i >= 0; i--) { if (on(dayKey(now - i * DAY))) best = Math.max(best, ++cur); else cur = 0; }
+  return { run, best, today: on(today) };
+}
+/** days logged to reach each level: level 1 is the start, level 13 a full year */
+export const LEVELS = [0, 3, 7, 14, 30, 50, 75, 100, 150, 200, 250, 300, 365];
+/** a tracker's level from its days this year: { level, days, from, to (null at the top), need, pct } */
+export function trackerLevel(days = 0) {
+  let i = 0; while (i + 1 < LEVELS.length && days >= LEVELS[i + 1]) i++;
+  const from = LEVELS[i], to = LEVELS[i + 1] ?? null;
+  return { level: i + 1, days, from, to, need: to == null ? 0 : to - days, pct: to == null ? 1 : (days - from) / (to - from) };
 }
 
 /** the years that have something in them, plus this one, newest first */

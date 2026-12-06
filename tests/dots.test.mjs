@@ -307,3 +307,25 @@ test("month in review: the finished month for the first week, then this one so f
   assert.ok(!r.standout || !r.standout.tracker.sensitive, "a private tracker is never the headline");
   assert.equal(monthReview([], [], { year: 2026, month: 10, now: NOW }).studied, 0);
 });
+
+test("the game: a perfect day leaves private trackers out, the streak survives an open today, levels climb", async () => {
+  const { checkIn, checkInStreak, trackerLevel, LEVELS } = await import("../kit/game/dots.js");
+  const day = "2026-12-05", list = [
+    { tracker: TRACKERS.water, values: new Map([[day, 6]]) },
+    { tracker: TRACKERS.period, values: new Map() },
+    { tracker: TRACKERS.mood, values: new Map() }];
+  const c = checkIn(list, day);
+  assert.equal(c.total, 1, "period and mood are listed but don't count"); assert.equal(c.items.length, 3);
+  assert.equal(c.perfect, true); assert.deepEqual(c.left, []);
+  assert.equal(checkIn([{ tracker: TRACKERS.period, values: new Map() }], day).perfect, false, "nothing counted, nothing to be perfect about");
+  // logged the 1st to the 4th; on the 5th, not yet: the run still stands at 4 until the day's out
+  const m = new Map(["2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-11-20", "2026-11-21"].map((d) => [d, 1]));
+  const s = checkInStreak([{ tracker: TRACKERS.workout, values: m }], { now: NOW });
+  assert.deepEqual(s, { run: 4, best: 4, today: false });
+  m.set(day, 1); assert.deepEqual(checkInStreak([{ tracker: TRACKERS.workout, values: m }], { now: NOW }), { run: 5, best: 5, today: true });
+  m.delete(day); m.delete("2026-12-04");
+  assert.equal(checkInStreak([{ tracker: TRACKERS.workout, values: m }], { now: NOW }).run, 0, "a missed yesterday ends it");
+  assert.deepEqual(trackerLevel(0), { level: 1, days: 0, from: 0, to: 3, need: 3, pct: 0 });
+  assert.equal(trackerLevel(3).level, 2); assert.equal(trackerLevel(29).level, 4); assert.equal(trackerLevel(29).need, 1);
+  assert.equal(trackerLevel(365).level, LEVELS.length); assert.equal(trackerLevel(400).to, null); assert.equal(trackerLevel(400).pct, 1);
+});
