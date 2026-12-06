@@ -126,3 +126,41 @@ export function profileHtml(pr, { now = Date.now() } = {}) {
     ${(pr.posts || []).length ? `<section><h4>Latest</h4><div class="st-list">${pr.posts.map((p) => cardHtml({ ...p, user_id: pr.user_id, name: pr.name, mine: pr.me }, { now })).join("")}</div></section>` : ""}
   </div>`;
 }
+
+// ---------- the board's game, in words: titles, a ghost to race, the shape of a life ----------
+// a level's title, in the words of the habit's club: five tiers over the thirteen levels (kit/game/dots.js LEVELS)
+const TITLES = {
+  study: ["Fresher", "Scholar", "Bookish", "Professor", "Sage"],
+  reading: ["Page-turner", "Bookworm", "Bibliophile", "Librarian", "Living library"],
+  fitness: ["Warm-up", "Mover", "Athlete", "Iron will", "Legend"],
+  coding: ["Hello world", "Tinkerer", "Builder", "Engineer", "Architect"],
+  creative: ["Doodler", "Maker", "Artisan", "Virtuoso", "Maestro"],
+  wellness: ["Seedling", "Sprout", "In bloom", "Oak", "Evergreen"],
+  "": ["Starter", "Regular", "Steady", "Devoted", "Unbreakable"],
+};
+const TIER_AT = [1, 3, 5, 8, 11];   // the level each tier starts at
+export function levelTitle(level, club = "") {
+  const names = TITLES[club] || TITLES[""]; let i = 0;
+  while (i + 1 < TIER_AT.length && level >= TIER_AT[i + 1]) i++;
+  return { title: names[i], tier: i + 1, next: names[i + 1] || null, nextAt: TIER_AT[i + 1] ?? null };
+}
+
+/** the ghost: dots this month up to today against last month up to the same date (null early on or with nothing to race) */
+export function ghostPace(values, now = Date.now()) {
+  const t = new Date(now), y = t.getFullYear(), m = t.getMonth(), day = t.getDate();
+  const count = (yy, mm, upto) => { let n = 0; const last = new Date(yy, mm + 1, 0).getDate(); for (let d = 1; d <= Math.min(upto, last); d++) if ((values.get(dayKey(new Date(yy, mm, d, 12).getTime())) || 0) > 0) n++; return n; };
+  const py = m ? y : y - 1, pm = m ? m - 1 : 11, mine = count(y, m, day), ghost = count(py, pm, day);
+  if (day < 3 || (!mine && !ghost)) return null;
+  return { mine, ghost, diff: mine - ghost, month: new Date(py, pm, 1).toLocaleDateString("en-GB", { month: "long" }) };
+}
+export const ghostLine = (g) => !g ? "" : g.diff > 0 ? `${g.diff} dot${g.diff === 1 ? "" : "s"} ahead of your ${g.month} pace` : g.diff < 0 ? `${-g.diff} dot${g.diff === -1 ? "" : "s"} behind your ${g.month} pace` : `Level with your ${g.month} pace`;
+
+/** the shape of a life: for each club, the days in the last `days` with a dot in any habit of it (private trackers never count) */
+export function lifeShape(list, { now = Date.now(), days = 90 } = {}) {
+  const by = Object.fromEntries(CLUBS.map(([k]) => [k, new Set()]));
+  for (const { tracker, values } of list) {
+    const c = shareable(tracker) && clubFor(tracker); if (!c) continue;
+    for (let i = 0; i < days; i++) { const d = dayKey(now - i * DAY); if ((values.get(d) || 0) > 0) by[c].add(d); }
+  }
+  return CLUBS.map(([slug, name, ic]) => ({ slug, name, icon: ic, days: by[slug].size, share: by[slug].size / days }));
+}

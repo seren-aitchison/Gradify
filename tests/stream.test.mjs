@@ -68,3 +68,27 @@ test("stream: Track this adopts a habit onto your own board, never a private one
   assert.equal(fresh.added, true); assert.deepEqual(fresh.D.custom.at(-1), { id: `c:${(1e12).toString(36)}`, name: "Guitar practice", icon: "music", hue: "rose", mode: "yesno" });
   assert.equal(adoptHabit(D, { tracker: "c:y", habit: "Odd", icon: "<svg>", hue: "neon" }).D.custom.at(-1).icon, "check", "unknown icons and colours fall back");
 });
+
+test("the board's game in words: titles by club, the ghost pace, the life shape", async () => {
+  const { levelTitle, ghostPace, ghostLine, lifeShape } = await import("../kit/game/stream.js");
+  assert.equal(levelTitle(1, "reading").title, "Page-turner");
+  assert.deepEqual(levelTitle(6, "reading"), { title: "Bibliophile", tier: 3, next: "Librarian", nextAt: 8 });
+  assert.equal(levelTitle(13, "fitness").next, null);
+  assert.equal(levelTitle(4, "nope").title, "Regular", "no club: the plain titles");
+  const now = new Date(2026, 11, 6, 12).getTime(), v = new Map();
+  for (let d = 1; d <= 6; d++) v.set(`2026-11-0${d}`, 1);
+  for (let d = 1; d <= 4; d++) v.set(`2026-12-0${d}`, 1);
+  v.set("2026-11-20", 1);   // after the date: not part of the race
+  const g = ghostPace(v, now);
+  assert.deepEqual({ mine: g.mine, ghost: g.ghost, diff: g.diff, month: g.month }, { mine: 4, ghost: 6, diff: -2, month: "November" });
+  assert.equal(ghostLine(g), "2 dots behind your November pace");
+  assert.equal(ghostPace(v, new Date(2026, 11, 2, 12).getTime()), null, "too early in the month");
+  assert.equal(ghostPace(new Map(), now), null);
+  assert.equal(ghostLine({ diff: 1, month: "May" }), "1 dot ahead of your May pace");
+  const jan = new Map([["2025-12-01", 1], ["2026-01-02", 1]]);
+  assert.equal(ghostPace(jan, new Date(2026, 0, 5, 12).getTime()).month, "December", "January races last December");
+  const shape = lifeShape([{ tracker: { id: "workout", name: "Workout" }, values: v }, { tracker: { id: "c:1", name: "Guitar" }, values: new Map([["2026-12-05", 1]]) },
+    { tracker: { id: "mood", name: "Mood", sensitive: true }, values: v }], { now });
+  const by = Object.fromEntries(shape.map((r) => [r.slug, r.days]));
+  assert.equal(by.fitness, 11); assert.equal(by.creative, 1); assert.equal(by.wellness, 0, "private trackers never count");
+});
