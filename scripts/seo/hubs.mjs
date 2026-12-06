@@ -230,6 +230,8 @@ function examPrep() {
 const GPA_SOURCES = [
   ["https://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2022/20220311_NAGB_HSTSpressrelease_vF.pdf", "National Assessment Governing Board: 2019 NAEP High School Transcript Study results (March 2022)"],
   ["https://nces.ed.gov/nationsreportcard/hsts/", "NCES: the High School Transcript Study"],
+  ["https://www.aamc.org/news/us-medical-schools-enroll-record-number-students-2025", "AAMC: U.S. medical schools enroll record number of students in 2025"],
+  ["https://report.lsac.org/View.aspx?Format=PDF&Report=AdmissionTrendsApplicantsAdmitApps", "LSAC: admission trends, applicants and admitted applicants to ABA-approved law schools"],
   ["https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-668/subpart-C/section-668.34", "34 CFR 668.34: satisfactory academic progress for federal student aid"],
 ];
 function goodGpa() {
@@ -237,12 +239,14 @@ function goodGpa() {
     ["What is a good GPA in high school?", "Above the national average of 3.11 (the 2019 graduates in the federal High School Transcript Study) is above typical. A 3.5 or higher is a strong unweighted GPA for most colleges; very selective colleges look for close to 4.0 with hard classes. Your school's own average matters too, so ask your counselor."],
     ["What is a good GPA in college?", "A 3.0 (a B average) keeps most doors open: many graduate programs and employers that ask for a GPA list 3.0 as a minimum. A 3.5 or higher is strong. Below 2.0 usually means academic probation, and can put federal financial aid at risk."],
     ["Is a 3.0 GPA good?", "It's a solid B average, close to the 3.11 national high school average in 2019. In college it meets the minimum many graduate programs set. For selective colleges or competitive programs, aim higher."],
+    ["What GPA do you need for medical school?", "Most students who start medical school have very high GPAs: the mean for 2025 matriculants at US MD-granting schools was 3.81, and 3.67 for all applicants (AAMC). Schools weigh your science GPA and MCAT score too, and a few points below the mean isn't automatically a no."],
+    ["What GPA do you need for law school?", "Among applicants admitted to ABA-approved law schools in 2025, the median GPA was 3.68, and the middle half fell between 3.36 and 3.89 (LSAC). Each school publishes its own medians in its class profile, and the LSAT counts heavily alongside GPA."],
     ["Is a weighted GPA of 4.0 the same as an unweighted 4.0?", "No. A weighted GPA adds points for honors, AP or IB classes, so a 4.0 weighted could be a B+ average in hard classes. Colleges usually see both, and many recalculate GPA their own way."],
   ];
   const f = faq(qs);
   return {
     path: "what-is-a-good-gpa/index.html", title: "What Is a Good GPA? High School and College · Gradify", updated: "2026-12-06",
-    description: "What counts as a good GPA in high school and college: the national average (3.11), what 3.0 and 3.5 open up, the 2.0 line for financial aid, and weighted vs unweighted.",
+    description: "What counts as a good GPA in high school, college, and for medical or law school: the national average (3.11), what 3.0 and 3.5 open up, the 2.0 line for financial aid, with sources.",
     crumbs: [["What is a good GPA?", "what-is-a-good-gpa/"]],
     body: `<h1>What is a good GPA?</h1>
     <p class="answer">It depends on what it's for. The average high school graduate in 2019 had a 3.11 GPA, so anything above that is above typical. In college, 3.0 (a B average) is the minimum many graduate programs ask for, 3.5 and up is strong, and you need about a 2.0 (a C average) by the end of your second year to keep federal financial aid.</p>
@@ -262,6 +266,12 @@ function goodGpa() {
       <li><b>3.0 (B average):</b> a common minimum for graduate programs, scholarships and employers that screen on GPA. Each sets its own rule, so check the ones you want.</li>
       <li><b>3.5 and above:</b> strong. Many colleges set their dean's list and Latin honors cut-offs in this range, each with its own numbers.</li>
     </ul>
+    <h2>GPA for medical school and law school</h2>
+    <div class="scroll"><table><thead><tr><th>Program</th><th>Typical GPA</th><th>Source</th></tr></thead><tbody>
+      <tr><td>US MD medical school, students who started in 2025</td><td>Mean 3.81 (applicants: 3.67)</td><td>AAMC</td></tr>
+      <tr><td>ABA-approved law school, applicants admitted in 2025</td><td>Median 3.68; middle half 3.36 to 3.89</td><td>LSAC</td></tr>
+    </tbody></table></div>
+    <p>These are averages, not cut-offs. Medical schools also look closely at your science GPA and MCAT; law schools at your LSAT. Every school publishes its own class profile, and that's the number to compare yourself with.</p>
     <h2>Weighted or unweighted?</h2>
     <p>A weighted GPA adds points for honors, AP, IB or dual-enrollment classes (often +0.5 and +1.0), so it can go above 4.0. Compare like with like: a 4.2 weighted and a 3.8 unweighted can be the same record. The <a href="/tools/gpa-calculator/">GPA calculator</a> shows both.</p>
     <h2>Raising your GPA</h2>
