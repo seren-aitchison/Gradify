@@ -88,18 +88,18 @@ q086,gpa scale,US,2,head,/tools/gpa-calculator/,existing
 q087,what is a good gpa,US,2,head,/what-is-a-good-gpa/,existing
 q088,what is a good gpa in college,US,2,long,/what-is-a-good-gpa/,existing
 q089,what is a good gpa in high school,US,2,long,/what-is-a-good-gpa/,existing
-q090,what is a good gpa for law school,US,2,long,/what-is-a-good-gpa/,not started
-q091,what is a good gpa for med school,US,2,long,/what-is-a-good-gpa/,not started
+q090,what is a good gpa for law school,US,2,long,/what-is-a-good-gpa/,existing
+q091,what is a good gpa for med school,US,2,long,/what-is-a-good-gpa/,existing
 q092,what is a good gpa unweighted,US,2,long,/what-is-a-good-gpa/,existing
 q093,final grade calculator,US,2,head,/tools/final-grade-calculator/,existing
 q094,final exam grade calculator,US,2,long,/tools/final-grade-calculator/,existing
 q095,what do i need on my final,US,2,long,/tools/final-grade-calculator/,existing
 q096,weighted grade calculator,US,2,head,/tools/weighted-grade-calculator/,existing
 q097,grade calculator,US,2,head,/tools/weighted-grade-calculator/,existing
-q098,how to take notes in college,US,2,long,/how-to-take-notes/,planned
-q099,how to take notes cornell method,US,2,long,/how-to-take-notes/,planned
-q100,how to take notes from a textbook,US,2,long,/how-to-take-notes/,planned
-q101,how to study for finals,US,2,long,/how-to-take-notes/,planned
+q098,how to take notes in college,US,2,long,/how-to-take-notes/,existing
+q099,how to take notes cornell method,US,2,long,/how-to-take-notes/,existing
+q100,how to take notes from a textbook,US,2,long,/how-to-take-notes/,existing
+q101,how to study for finals,US,2,long,/exam-prep/,existing
 q102,harvard referencing generator,UK,3,head,/tools/citation-helper/,existing
 q103,harvard referencing tool,UK,3,mid,/tools/citation-helper/,existing
 q104,harvard referencing,UK,3,head,/tools/citation-helper/,existing
