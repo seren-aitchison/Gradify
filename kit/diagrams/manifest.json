@@ -77787,7 +77787,13 @@
   ],
   "course": "biology",
   "lesson": "Cell specialisation",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Active transport"
+   }
+  ],
   "renderer": "section",
   "status": "validated",
   "review": null,
@@ -77800,6 +77806,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Active transport",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -78528,6 +78539,356 @@
     "name": "the lesson exists",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js: Stem cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-active-transport": {
+  "title": "Active transport against the gradient",
+  "caption": "Active transport moves a substance from where it is less concentrated to where it is more concentrated, against its concentration gradient. Carrier proteins in the membrane do it, using energy released by respiration.",
+  "alt": "Three boxes joined by arrows: a low concentration outside the cell; a carrier protein in the membrane, using energy from respiration; a higher concentration inside the cell.",
+  "description": [
+   "Outside the cell the substance is at a low concentration.",
+   "A carrier protein in the membrane moves it across, using energy from respiration.",
+   "Inside the cell it is at a higher concentration: it has moved against its gradient."
+  ],
+  "course": "biology",
+  "lesson": "Active transport",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Active transport"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-diffusion": {
+  "title": "Diffusion down a concentration gradient",
+  "caption": "Particles move at random. Where they are crowded, more move away than move in, so overall they spread from the higher to the lower concentration, until they are evenly spread and there is no net movement.",
+  "alt": "Three boxes joined by arrows: a region of high concentration; net movement down the concentration gradient; a region of low concentration. A fourth box: evenly spread, no net movement.",
+  "description": [
+   "A region where the particles are at a high concentration.",
+   "Net movement down the concentration gradient: no energy needed from the cell.",
+   "A region of low concentration.",
+   "In the end the particles are evenly spread, and there is no net movement."
+  ],
+  "course": "biology",
+  "lesson": "Diffusion and exchange surfaces",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diffusion and exchange surfaces"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-exchange-surfaces": {
+  "title": "What makes an exchange surface efficient",
+  "caption": "Four features make an exchange surface efficient: a large surface area, a thin wall for a short diffusion path, and, in animals, a good blood supply and ventilation, which both keep the concentration gradient steep.",
+  "alt": "A central box, efficient exchange surface, with arrows to four boxes: large surface area, for example alveoli and villi; thin wall, a short diffusion path; good blood supply, in animals, keeps the gradient steep; ventilation, for gas exchange in animals, brings fresh air or water.",
+  "description": [
+   "A large surface area, for example millions of alveoli or villi.",
+   "A thin wall, so the diffusion path is short.",
+   "In animals, a good blood supply, which carries substances away and keeps the gradient steep.",
+   "In animals exchanging gases, ventilation, which brings in fresh air or water."
+  ],
+  "course": "biology",
+  "lesson": "Diffusion and exchange surfaces",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diffusion and exchange surfaces"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-osmosis-graph": {
+  "title": "Potato mass in sugar solutions",
+  "caption": "AQA's trial of the required practical: potato cylinders gained 8.4% of their mass in distilled water and lost mass in every sugar solution, from 24.8% at 0.25 mol/dm³ to about 33 to 36% at the higher concentrations. The curve of best fit crosses zero at a low concentration, close to that inside the potato cells.",
+  "alt": "A graph of percentage change in mass against sugar concentration from 0 to 1.0 mol per cubic decimetre. Five points: plus 8.4 at 0, minus 24.8 at 0.25, minus 34.4 at 0.5, minus 36.0 at 0.75 and minus 33.4 at 1.0. A curve of best fit falls steeply, crosses zero just above 0, then levels off near minus 34.",
+  "description": [
+   "Distilled water (0 mol/dm³): +8.4%: the potato gained water.",
+   "0.25 mol/dm³: −24.8%.",
+   "0.5 mol/dm³: −34.4%.",
+   "0.75 mol/dm³: −36.0%.",
+   "1.0 mol/dm³: −33.4%.",
+   "The curve of best fit crosses zero at a low concentration, then levels off: above that the tissue loses water by osmosis."
+  ],
+  "course": "biology",
+  "lesson": "Osmosis",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Osmosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "in distilled water the potato gains mass, as AQA's trial found (+8.4%)",
+    "ok": true,
+    "detail": "41*exp(-6*x)-34 at 0 = 7; expected 5–10"
+   },
+   {
+    "name": "at 0.25 mol/dm³ the fit is close to the measured −24.8%",
+    "ok": true,
+    "detail": "41*exp(-6*x)-34 at 0.25 = -24.85; expected -27–-22"
+   },
+   {
+    "name": "at 1.0 mol/dm³ the fit is close to the measured −33.4%",
+    "ok": true,
+    "detail": "41*exp(-6*x)-34 at 1 = -33.9; expected -36–-32"
+   },
+   {
+    "name": "mass change falls as concentration rises",
+    "ok": true,
+    "detail": "gradient -74.0938"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-osmosis-practical": {
+  "title": "Required practical: osmosis in potato",
+  "caption": "Cut equal potato cylinders with a cork borer and weigh them. Put one in each of a range of sugar or salt solutions and in distilled water, all for the same time. Blot them dry, reweigh them and calculate the percentage change in mass.",
+  "alt": "Five boxes in a row joined by arrows: cut equal cylinders with a cork borer; weigh each one; leave in a range of solutions for the same time; blot dry; reweigh and calculate the percentage change in mass.",
+  "description": [
+   "Cut potato cylinders of the same diameter and length with a cork borer.",
+   "Measure the mass of each cylinder.",
+   "Put each in a different concentration of solution, or distilled water, for the same time.",
+   "Remove each cylinder and blot it dry.",
+   "Reweigh and calculate the percentage change in mass."
+  ],
+  "course": "biology",
+  "lesson": "Osmosis",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Osmosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-osmosis": {
+  "title": "Osmosis across a partially permeable membrane",
+  "caption": "Water moves by osmosis from the dilute solution, which has more water, through the partially permeable membrane into the more concentrated solution. The larger sugar molecules can't cross the membrane.",
+  "alt": "Three boxes joined by arrows: a dilute solution with more water; a partially permeable membrane that lets water through but not sugar; a concentrated solution with less water.",
+  "description": [
+   "A dilute solution: a high proportion of water.",
+   "A partially permeable membrane: water passes through, the larger sugar molecules don't.",
+   "A concentrated solution: a lower proportion of water. Water moves into it by osmosis."
+  ],
+  "course": "biology",
+  "lesson": "Osmosis",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Osmosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-surface-volume": {
+  "title": "Bigger cubes, smaller ratio",
+  "caption": "A cube with sides of 1 cm has a surface area of 6 cm² and a volume of 1 cm³, a ratio of 6:1. At 2 cm the ratio is 24:8, or 3:1; at 3 cm it is 54:27, or 2:1. Volume grows faster than surface area, so the ratio falls as size increases.",
+  "alt": "Three boxes joined by arrows, each a bigger cube: 1 cm sides, surface area 6 square centimetres, volume 1 cubic centimetre, ratio 6 to 1; 2 cm sides, 24 and 8, ratio 3 to 1; 3 cm sides, 54 and 27, ratio 2 to 1.",
+  "description": [
+   "1 cm cube: surface area 6 × 1 × 1 = 6 cm², volume 1 cm³, ratio 6:1.",
+   "2 cm cube: surface area 6 × 2 × 2 = 24 cm², volume 8 cm³, ratio 3:1.",
+   "3 cm cube: surface area 6 × 3 × 3 = 54 cm², volume 27 cm³, ratio 2:1."
+  ],
+  "course": "biology",
+  "lesson": "Diffusion and exchange surfaces",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diffusion and exchange surfaces"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-transport-compared": {
+  "title": "Three ways across a membrane",
+  "caption": "Diffusion moves any small particle down its concentration gradient, and osmosis moves water only, from a dilute to a more concentrated solution; neither needs energy from the cell. Active transport moves substances against their gradient, using energy from respiration.",
+  "alt": "A box, crossing a cell membrane, with arrows to three boxes. Diffusion: particles down the gradient, no energy. Osmosis: water only, through a partially permeable membrane, no energy. Active transport: against the gradient, energy from respiration.",
+  "description": [
+   "Diffusion: small particles such as oxygen, down the gradient, no energy from the cell.",
+   "Osmosis: water only, dilute to concentrated, through a partially permeable membrane, no energy from the cell.",
+   "Active transport: substances such as mineral ions, against the gradient, energy from respiration."
+  ],
+  "course": "biology",
+  "lesson": "Active transport",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Active transport"
    },
    {
     "name": "the lesson places this diagram (D: line)",

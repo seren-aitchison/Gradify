@@ -808,4 +808,269 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.2.3 "Stem 
 SRC: National Institutes of Health, "Stem Cell Basics": embryonic (pluripotent) and adult stem cells; adult stem cells yield the specialised cells of their tissue and replace cells lost through wear, injury or disease; blood-forming stem cells | secondary | 2026-12-06 | https://stemcells.nih.gov/info/basics/stc-basics
 SRC: NHS, "Why a stem cell or bone marrow transplant is done": used to treat some cancers and blood conditions, such as leukaemia, by replacing unhealthy blood cells with healthy stem cells | guidance | 2026-12-06 | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/why-its-done/
 SRC: OpenStax, Biology 2e, section 30.1 "The Plant Body": meristems are regions of continuous cell division and growth, whose cells are undifferentiated or incompletely differentiated | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-1-the-plant-body
+
+## Diffusion and exchange surfaces
+TIER: AI-checked
+S: Every cell needs a steady supply of oxygen and food, and must get rid of waste. Much of that traffic across the cell membrane happens by diffusion, with no energy needed from the cell. This lesson explains diffusion and what speeds it up, why big organisms can't rely on their outer surface alone, and how lungs, gills, intestines, roots and leaves are built for exchange.
+LV: GCSE · Foundation and Higher
+O: Describe diffusion, and give examples of substances that move into and out of cells by diffusion
+O: Explain how the concentration gradient, temperature and surface area affect the rate of diffusion
+O: Work out surface area to volume ratios and compare them, and use them to explain why multicellular organisms need exchange surfaces and transport systems
+O: Explain how the small intestine, lungs, gills, roots and leaves are adapted for exchanging materials
+REQ: aqa-gcse-biology:4.1.3.1.a @1
+REQ: aqa-gcse-biology:4.1.3.1.b @1
+REQ: aqa-gcse-biology:4.1.3.1.c @1
+REQ: aqa-gcse-biology:4.1.3.1.d @2
+REQ: aqa-gcse-biology:4.1.3.1.e @2
+REQ: aqa-gcse-biology:4.1.3.1.f @3
+REQ: aqa-gcse-biology:4.1.3.1.g @3
+REQ: aqa-gcse-biology:4.1.3.1.h @3
+REQ: aqa-gcse-biology:4.1.3.1.i @4
+REQ: aqa-gcse-biology:4.1.3.1.j @4
+PRE: Animal and plant cells
+H: What diffusion is @1
+HOOK: Someone sprays perfume in one corner of a room. A minute later, people on the other side can smell it, although nobody has moved and the air seems still. How did the perfume get there?
+P: The particles of a gas, or of a substance dissolved in a liquid, are always moving about at random. Where there are lots of particles, more of them move away than move in, so overall they spread out. **Diffusion** is this spreading out of particles, giving a **net movement** from a region where they are at a **higher concentration** to a region where they are at a **lower concentration**.
+P: The difference in concentration between two regions is called the **concentration gradient**. Particles diffuse **down** a concentration gradient, from high to low, until they are evenly spread. Diffusion needs no energy from the cell: it happens because the particles are moving anyway.
+D: bio-gcse-diffusion
+P: Small molecules can diffuse across a cell's membrane, into or out of the cell. Examples you need to know:
+- **Oxygen** diffuses into cells, and **carbon dioxide** diffuses out, in gas exchange, for example in the lungs.
+- **Urea**, a waste product made in the liver, diffuses out of cells into the **blood plasma**, which carries it to the kidneys to be excreted.
+!: "Particles stop moving once they are evenly spread." They keep moving at random. When the concentration is the same everywhere, as many particles move one way as the other, so there is no net movement.
+!: "Diffusion moves particles from low to high concentration." It is always from higher to lower concentration: down the gradient.
+M1@1: Which describes diffusion? | The net movement of particles from a higher to a lower concentration | The net movement of particles from a lower to a higher concentration | Movement of particles across a membrane using energy from respiration | Movement of water only, through a partially permeable membrane | Diffusion is the spreading out of particles, giving a net movement down the concentration gradient, from higher to lower concentration. It needs no energy from the cell.
+MS1@1: Which substances move into or out of body cells by diffusion? | Oxygen ; Carbon dioxide ; Urea | Red blood cells ; Starch ; Whole proteins | Oxygen, carbon dioxide and urea are small molecules that diffuse across cell membranes. Red blood cells are whole cells, and starch and whole proteins are far too big to diffuse through a membrane.
+K: **Diffusion** is the spreading out of particles, giving a net movement from a **higher** to a **lower concentration**, down a **concentration gradient**. Oxygen, carbon dioxide and urea move into and out of cells this way.
+H: What speeds diffusion up @2
+P: Three factors affect the **rate** of diffusion, how much crosses in a given time:
+- **The concentration gradient.** The bigger the difference in concentration, the faster the net movement.
+- **The temperature.** At a higher temperature the particles have more energy and move faster, so they diffuse faster.
+- **The surface area of the membrane.** A bigger surface gives more room for particles to cross at the same time, so more cross each second.
+P: Distance matters too: the thinner the membrane or the shorter the path, the faster substances diffuse across it.
+!: "A higher temperature makes the particles bigger." It gives them more energy, so they move faster. That is why diffusion speeds up.
+M2@2: Which change would make oxygen diffuse into a cell more slowly? | Lowering the temperature | Increasing the concentration of oxygen outside the cell | Increasing the surface area of the membrane | Making the membrane thinner | At a lower temperature the particles move more slowly, so diffusion slows. A bigger concentration difference, a bigger surface area and a thinner membrane all speed it up.
+SA2@2: Explain why increasing the temperature increases the rate of diffusion. | At a higher temperature the particles have more kinetic energy, so they move faster. This means more particles move from the area of higher concentration to the area of lower concentration in a given time, so diffusion is faster. | Particles have more (kinetic) energy at a higher temperature ; So they move faster ; So more particles diffuse in a given time / net movement is faster
+K: Diffusion is faster with a **bigger concentration gradient**, a **higher temperature**, a **larger surface area** and a **shorter distance**.
+H: Surface area to volume ratio @3
+P: A cell takes in what it needs through its **surface**, but its needs depend on its **volume**. Compare the two with the **surface area to volume ratio** (SA:V): the surface area divided by the volume.
+E: SA:V ratio = surface area ÷ volume
+P: For a cube with sides of length L, each of its 6 faces has an area of L × L, so its surface area is 6L² and its volume is L³.
+X: Calculate the surface area to volume ratio of a cube with sides of 1 cm, and of a cube with sides of 3 cm.
+> 1 cm cube: surface area = 6 × 1 × 1 = 6 cm²; volume = 1 × 1 × 1 = 1 cm³.
+> Ratio = 6 ÷ 1 = 6, written 6:1.
+> 3 cm cube: surface area = 6 × 3 × 3 = 54 cm²; volume = 3 × 3 × 3 = 27 cm³.
+> Ratio = 54 ÷ 27 = 2, written 2:1. The bigger cube has the smaller ratio.
+D: bio-gcse-surface-volume
+P: As an object gets bigger, its volume grows faster than its surface area, so its SA:V ratio falls. A **single-celled organism** is tiny, so its SA:V ratio is **large**: its surface is big enough, and its inside close enough to the surface, for diffusion to supply all it needs.
+P: A large **multicellular organism**, such as a human, has a **small** SA:V ratio. Its outer surface is far too small for its volume, and most of its cells are far from that surface, so diffusion alone would be much too slow. It needs:
+- **exchange surfaces**: specialised surfaces with a huge area, such as the lungs and the small intestine, to take in and get rid of enough substances;
+- a **transport system**, such as the blood in its blood vessels, to carry substances between the exchange surfaces and every cell.
+!: "Big organisms have a bigger SA:V ratio, because they have more surface." They have more surface in total, but much more volume, so the ratio is smaller.
+NUM2@3: Calculate the surface area to volume ratio of a cube with sides of 2 cm. Give the ratio as a number, x, in x:1. | 3 | 0 | (x:1) | Surface area = 6 × 2 × 2 = 24 cm². Volume = 2 × 2 × 2 = 8 cm³. Ratio = 24 ÷ 8 = 3, so 3:1.
+M3@3: Why does a large multicellular organism need a transport system? | Its SA:V ratio is small, so diffusion alone can't supply cells deep inside | Its SA:V ratio is large, so substances would leak out too fast | Its cells are too large to carry out diffusion at all | Diffusion only happens in single-celled organisms | A large organism has a small surface for its volume, and many of its cells are a long way from the surface. Diffusion over such distances is far too slow, so a transport system carries substances to every cell.
+K: SA:V ratio = surface area ÷ volume. Small organisms have a **large** ratio, so diffusion is enough; large ones have a **small** ratio, so they need **exchange surfaces** and a **transport system**.
+H: Exchange surfaces @4
+P: In multicellular organisms, organs and surfaces are specialised for exchanging materials, so that enough molecules can get into and out of the cells. An exchange surface works better when it has:
+- a **large surface area**;
+- a **thin** membrane or wall, so the **diffusion path is short**;
+- in animals, a good **blood supply**, which carries substances away as soon as they cross, keeping the concentration gradient steep;
+- in animals that exchange gases, **ventilation** (breathing), which brings in fresh air or water and keeps the gradient steep.
+D: bio-gcse-exchange-surfaces
+P: How the main exchange surfaces are adapted:
+- **Lungs:** millions of tiny air sacs, the **alveoli**, give a huge surface area. Their walls are only **one cell thick**, and each is wrapped in capillaries, also one cell thick, so oxygen diffuses into the blood and carbon dioxide out over a very short distance. Breathing keeps fresh air coming in.
+- **Small intestine:** its lining is folded into millions of finger-like **villi**, each covered in tiny **microvilli**, giving a huge surface area for absorbing digested food. Each villus has a thin lining and a good network of capillaries.
+- **Fish gills:** thin **gill filaments**, each with many thin plates (**lamellae**), give a large surface area with a rich blood supply. Water flows over them all the time, bringing fresh oxygen.
+- **Roots:** **root hair cells** stick out into the soil, greatly increasing the surface area for absorbing water and mineral ions.
+- **Leaves:** a leaf is **flat and thin**, giving a large surface and a short distance for gases. **Stomata** (pores) on the underside let carbon dioxide in and oxygen and water vapour out, and **air spaces** inside the leaf let gases reach the cells.
+!: "A blood supply helps because blood pushes oxygen across the alveoli." It helps by carrying the oxygen away as soon as it arrives, which keeps the concentration in the blood low and the gradient steep.
+M4@4: How do villi help the small intestine absorb digested food? | They give a much larger surface area for absorption | They make the wall of the intestine thicker | They push food along the intestine faster | They produce the enzymes that digest food | Villi, and the microvilli on them, fold the lining into a huge surface area, so more digested food can be absorbed at once. Each villus also has a thin lining and a good blood supply.
+SEQ2@4: Put these in order of the path an oxygen molecule takes from the air to a red blood cell in the lungs. | Air in the alveolus ; The thin wall of the alveolus ; The thin wall of a capillary ; The blood plasma ; A red blood cell | Oxygen diffuses from the air in the alveolus across the one-cell-thick alveolar wall and capillary wall into the blood, where red blood cells pick it up.
+K: Exchange surfaces have a **large surface area** and a **thin** wall; in animals, a **good blood supply** and **ventilation** keep the gradient steep. Examples: **alveoli**, **villi**, **gill filaments**, **root hairs**, **leaves** with stomata.
+EXAM3#biology-u15-10-e1@4: Explain how the alveoli in the lungs are adapted for gas exchange. | 4 | There are millions of alveoli, which give a very large surface area. Their walls are one cell thick, so the diffusion path is short. Each alveolus is surrounded by many capillaries, giving a good blood supply that carries oxygen away and keeps the concentration gradient steep. Breathing ventilates the alveoli, bringing in fresh air with a high oxygen concentration. | Many alveoli give a large surface area ; Thin walls (one cell thick) give a short diffusion path ; Good blood supply (many capillaries) → keeps the concentration gradient steep ; Ventilation (breathing) brings in fresh air / keeps the gradient steep | Giving features with no explanation of how they help ; Saying alveoli have thick walls to protect them ; Saying oxygen is pumped into the blood |  | Explain questions want each feature linked to its effect on diffusion. "Large surface area" alone is a description; add what it does: more oxygen can diffuse at once.
+EXAM2#biology-u15-10-e2@3: Calculate the surface area to volume ratio of a cube-shaped cell with sides of 4 µm. Show your working. | 3 | Surface area = 6 × 4 × 4 = 96 µm². Volume = 4 × 4 × 4 = 64 µm³. Ratio = 96 ÷ 64 = 1.5, so 1.5:1. | Surface area = 6 × 4 × 4 = 96 µm² ; Volume = 4 × 4 × 4 = 64 µm³ ; Ratio = 96 ÷ 64 = 1.5 (1.5:1) | Using 4 × 4 = 16 for the surface area, forgetting the six faces ; Dividing volume by surface area ; Giving the ratio as 96:64 without simplifying |  | One mark for each step. Remember a cube has six faces, and divide the surface area by the volume, not the other way round.
+EXAM2#biology-u15-10-e3@2: Explain why oxygen diffuses into a cell faster when the oxygen concentration outside the cell is higher. | 2 | A higher concentration outside makes the concentration gradient steeper, so there is a bigger difference between the outside and the inside of the cell. More oxygen particles then move into the cell than move out in a given time, so the net rate of diffusion is faster. | The concentration gradient is steeper / bigger difference in concentration ; → So more particles move in than out in a given time / faster net movement | Saying the oxygen particles move faster ; Saying diffusion needs more energy ; Describing the change without linking it to the gradient |  | Two linked marks: name the steeper gradient, then link it to a faster net movement. A higher concentration doesn't make the particles themselves faster.
+EV: established | Diffusion is the net movement of a substance from higher to lower concentration, needing no energy from the cell; its rate rises with temperature, surface area and concentration difference, and falls with distance and membrane thickness.
+EV: established | As a cell or organism grows, its volume rises faster than its surface area, so its SA:V ratio falls and diffusion alone can't supply its needs; large animals rely on exchange surfaces and a circulatory system.
+EV: established | Alveoli have walls one cell thick in contact with capillaries; villi and microvilli increase the intestine's surface area; folded gill filaments with lamellae give a large surface; root hairs increase the root's surface area; stomata let gases into and out of leaves.
+T: Diffusion | The spreading out of particles, giving a net movement from a higher to a lower concentration
+T: Concentration gradient | The difference in concentration between two regions
+T: Surface area to volume ratio | The surface area of an object divided by its volume
+T: Exchange surface | A surface specialised for substances to pass into or out of an organism, such as the alveoli or villi
+T: Alveoli | Tiny air sacs in the lungs, where gas exchange takes place
+T: Villi | Finger-like folds of the small intestine's lining that increase its surface area for absorption
+T: Stomata | Pores, mostly on the underside of a leaf, that let gases in and out
+Q: What is diffusion? | The spreading out of particles, giving a net movement from a higher to a lower concentration.
+Q: Give three substances that move into or out of cells by diffusion. | Oxygen, carbon dioxide and urea.
+Q: Name three factors that affect the rate of diffusion. | The concentration gradient, the temperature and the surface area of the membrane.
+Q: How do you calculate a surface area to volume ratio? | Surface area ÷ volume.
+Q: Why do large organisms need exchange surfaces and a transport system? | Their SA:V ratio is small, so diffusion across the outer surface is too slow to supply all their cells.
+Q: Name four features of an efficient exchange surface. | A large surface area, a thin wall (short diffusion path), a good blood supply and ventilation.
+Q: How are alveoli adapted for gas exchange? | Many alveoli give a large surface area; walls one cell thick; many capillaries; ventilated by breathing.
+Q: How are leaves adapted for gas exchange? | Flat and thin; stomata let gases in and out; air spaces inside.
+SUM: Diffusion is the net movement of particles from a higher to a lower concentration, needing no energy from the cell.
+SUM: Oxygen, carbon dioxide and urea move into or out of cells by diffusion.
+SUM: Diffusion is faster with a bigger concentration gradient, a higher temperature and a larger surface area.
+SUM: SA:V ratio = surface area ÷ volume; it falls as size increases.
+SUM: Large organisms have a small SA:V ratio, so they need exchange surfaces and a transport system.
+SUM: Exchange surfaces have a large area and thin walls, and in animals a good blood supply and ventilation.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.1 "Diffusion" (including urea diffusing from cells into the blood plasma) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": diffusion from higher to lower concentration; factors affecting the rate (temperature, surface area, membrane thickness, distance); oxygen and carbon dioxide cross membranes by simple diffusion | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells": as a cell grows its volume rises faster than its surface area, so its surface area to volume ratio falls | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells
+SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": folded gill filaments and lamellae; alveoli one cell thick in contact with capillaries; ventilation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
+SRC: OpenStax, Biology 2e, sections 34.1 "Digestive Systems" (villi and microvilli increase the surface area for absorption), 30.3 "Roots" (root hairs increase the surface area for absorbing water and minerals) and 30.4 "Leaves" (stomata allow gas exchange) | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
+
+## Osmosis
+TIER: AI-checked
+S: Leave a potato chip in salty water and it goes soft and floppy; leave one in pure water and it goes firm. Both changes come from water moving into or out of cells by osmosis. This lesson explains osmosis, takes you through the required practical on potato tissue, and covers the percentage-change calculations and graph that go with it.
+LV: GCSE · Foundation and Higher
+O: Describe osmosis, and predict which way water will move between two solutions
+O: Describe how to investigate the effect of different concentrations of salt or sugar solution on the mass of plant tissue
+O: Calculate percentage change in mass and rate of water uptake, and plot and interpret a graph of the results
+REQ: aqa-gcse-biology:4.1.3.2.a @1
+REQ: aqa-gcse-biology:4.1.3.2.RP3 @2
+REQ: aqa-gcse-biology:4.1.3.2.b @3
+REQ: aqa-gcse-biology:4.1.3.2.c @3
+PRE: Diffusion and exchange surfaces
+H: What osmosis is @1
+HOOK: A slug crawls across a garden path scattered with salt. Before reading on, predict: will water move into the slug's skin cells, or out of them?
+P: **Osmosis** is the diffusion of **water** across a **partially permeable membrane**. Water passes from a **dilute solution**, which has more water and less dissolved substance, to a **more concentrated solution**, which has less water.
+P: A **partially permeable membrane** lets small molecules such as water through, but not larger ones such as sugar. The cell membrane is partially permeable, so cells gain or lose water by osmosis depending on the solution around them.
+D: bio-gcse-osmosis
+P: To predict the direction, compare the solutions on each side:
+- If the solution outside a cell is **more dilute** than the cytoplasm, water moves **into** the cell.
+- If it is **more concentrated**, water moves **out** of the cell.
+- If the two are equally concentrated, there is **no net movement**: water moves in and out at the same rate.
+P: Animal cells, such as red blood cells, can swell and burst if too much water enters, because they have no cell wall. Plant cells don't burst: the cell wall pushes back, and the cell becomes firm, or **turgid**. In a concentrated solution a plant cell loses water, and the membrane can pull away from the wall: this is called **plasmolysis**.
+!: "In osmosis, the dissolved substance (the solute) moves." Osmosis is the movement of water only. The membrane stops the larger dissolved molecules crossing.
+!: "Water moves towards the dilute solution." It moves from the dilute solution, where there is more water, into the concentrated one.
+M1@1: Which describes osmosis? | Diffusion of water from a dilute solution into a concentrated one, across a partially permeable membrane | Diffusion of sugar from a concentrated to a dilute solution through any membrane | Movement of water from a concentrated to a dilute solution using energy | Movement of any molecule against a concentration gradient | Osmosis is a special case of diffusion: water moves from the dilute solution, where there is more water, to the concentrated solution, across a membrane that lets water through but not larger molecules.
+M2@1: A red blood cell is placed in pure water. What happens? | Water enters by osmosis, and the cell swells and may burst | Water leaves by osmosis, and the cell shrinks | Salt enters by osmosis, and the cell swells | Nothing happens, because animal cells have a cell wall | Pure water is more dilute than the cytoplasm, so water moves into the cell. Animal cells have no cell wall to stop them swelling, so the cell can burst.
+K: In **osmosis**, water diffuses out of a **dilute** solution into a **more concentrated** one through a **partially permeable membrane**.
+H: Required practical: osmosis in potato @2
+P: In this required practical you investigate how the concentration of a sugar or salt solution affects the mass of pieces of plant tissue, usually potato.
+D: bio-gcse-osmosis-practical
+- Use a **cork borer** to cut potato cylinders of the **same diameter**, trim off any skin, and cut them all to the **same length**.
+- Measure the **mass** of each cylinder on a balance (and, if you like, its length).
+- Put the same volume, for example 10 cm³, of each solution into a separate labelled boiling tube: a range of concentrations, such as 0.25, 0.5, 0.75 and 1.0 mol/dm³, plus **distilled water**.
+- Put one cylinder into each tube and leave them all for the **same time**.
+- Take the cylinders out, **blot them dry** gently with paper towel, and measure the mass again.
+- Calculate the **percentage change in mass** of each cylinder.
+P: The **independent variable** is the concentration of the solution; the **dependent variable** is the change in mass. Control variables include the size and type of the potato pieces, the volume of solution, the time and the temperature. Blotting removes solution clinging to the outside, which would otherwise add to the mass and make the results inaccurate.
+!: "Compare the final masses of the cylinders." The cylinders don't start at exactly the same mass, so compare the **percentage change** in mass, which allows for different starting masses.
+M3@2: Why are the potato cylinders blotted dry before being weighed at the end? | To remove solution on the surface, which would add to the mass | To stop any more osmosis happening while they are weighed | To make the cylinders lose water so the change is bigger | To remove the skin from the potato | Liquid clinging to the outside isn't part of the potato. Blotting removes it, so the mass measured is the mass of the tissue itself.
+SA2@2: Explain why each potato cylinder must be the same length and diameter at the start. | The size of the cylinder is a control variable. Cylinders of the same length and diameter have the same surface area, so water can move in or out at the same rate in each. Then any difference in the change in mass is caused only by the concentration of the solution, making it a fair test. | Size is a control variable / makes it a fair test ; Same surface area (for water to move across) ; So any difference is due only to the concentration of the solution
+K: Required practical: equal-sized potato cylinders, weighed, left in a range of sugar or salt solutions and distilled water for the **same time**, **blotted dry** and reweighed; compare the **percentage change in mass**.
+H: Calculations and graphs @3
+P: Work out the change in mass as a percentage of the starting mass:
+E: percentage change in mass = (final mass − initial mass) ÷ initial mass × 100
+P: A positive answer means the tissue **gained** water; a negative answer means it **lost** water.
+X: In a trial by AQA, a potato cylinder of mass 5.98 g was left in distilled water and its final mass was 6.48 g. Another, of mass 5.92 g, was left in 0.25 mol/dm³ sugar solution and its final mass was 4.45 g. Calculate the percentage change in mass of each.
+> Distilled water: change = 6.48 − 5.98 = +0.50 g; 0.50 ÷ 5.98 × 100 = +8.4%.
+> 0.25 mol/dm³: change = 4.45 − 5.92 = −1.47 g; −1.47 ÷ 5.92 × 100 = −24.8%.
+> The cylinder in water gained mass, because water entered its cells by osmosis; the one in sugar solution lost mass, because water left.
+P: A **rate of water uptake** is the mass gained per unit of time:
+E: rate of water uptake = change in mass ÷ time
+X: The potato cylinder in distilled water gained 0.50 g in 30 minutes. Calculate its mean rate of water uptake in g per hour.
+> 30 minutes = 0.5 hours.
+> rate = 0.50 g ÷ 0.5 hours = 1.0 g per hour.
+P: To show the results, plot **percentage change in mass** on the y-axis against **concentration** on the x-axis, and draw a smooth curve of best fit. Where the curve crosses zero, the tissue neither gained nor lost mass: the solution there has about the **same concentration as the inside of the potato cells**.
+D: bio-gcse-osmosis-graph
+!: "Divide by the final mass." Percentage change is always calculated from the starting (initial) mass.
+NUM2@3: A potato cylinder had a mass of 6.08 g. After soaking in 1.0 mol/dm³ sugar solution its mass was 4.05 g. Calculate its percentage change in mass, to one decimal place. | -33.4 | 0.1 | % | Change = 4.05 − 6.08 = −2.03 g. Percentage change = −2.03 ÷ 6.08 × 100 = −33.4%.
+NUM3@3: A cylinder gained 0.36 g of mass in 45 minutes. Calculate its mean rate of water uptake in g per hour. | 0.48 | 0.01 | g per hour | 45 minutes = 0.75 hours. Rate = 0.36 ÷ 0.75 = 0.48 g per hour.
+M4@3: On a graph of percentage change in mass against concentration, the curve crosses zero at 0.3 mol/dm³. What does this show? | At 0.3 mol/dm³ there is no net water movement: it matches the concentration inside the cells | At 0.3 mol/dm³ the potato cells all burst | Above 0.3 mol/dm³ the potato gains mass | At 0.3 mol/dm³ osmosis is at its fastest | Zero change in mass means water entered and left at the same rate, so the solution was about as concentrated as the cytoplasm. Above it the tissue loses mass; below it the tissue gains mass.
+K: % change in mass = (final − initial) ÷ initial × 100. Rate of water uptake = change in mass ÷ time. Where the graph crosses zero, the solution matches the concentration inside the cells.
+EXAM3#biology-u15-11-e1@2: Describe a method to investigate the effect of sugar concentration on the mass of potato tissue. | 4 | Cut potato cylinders of the same length and diameter with a cork borer, and measure the mass of each. Put each cylinder into a boiling tube containing the same volume of a different concentration of sugar solution, and one in distilled water. Leave them all for the same time, at the same temperature. Remove them, blot them dry with paper towel, and measure the mass again; calculate the percentage change in mass. | Cut cylinders of the same size (length and diameter) and measure their mass ; Put each into a different concentration of sugar solution (and distilled water), same volume ; Leave for the same time (at the same temperature) ; Blot dry, reweigh, and calculate the percentage change in mass | Leaving the cylinders for different times ; Not blotting before weighing ; Comparing final masses instead of percentage changes |  | Describe a method in a sensible order, with the details that make it a fair test: same size, same volume, same time. Each step that controls a variable earns credit.
+EXAM2#biology-u15-11-e2@1: Explain why a potato cylinder gains mass in distilled water. | 2 | Distilled water is more dilute than the solution inside the potato cells. Water moves into the cells by osmosis, through the partially permeable cell membranes, so the cylinder gains mass. | Distilled water is more dilute than the inside of the cells / the cytoplasm is more concentrated ; → Water moves into the cells by osmosis (through the partially permeable membrane) | Saying sugar or salt moves out of the potato ; Saying water moves in by active transport ; Saying water moves into the more dilute solution |  | Two linked marks: compare the concentrations, then say water moves in by osmosis. The word osmosis is expected.
+EXAM3#biology-u15-11-e3@3: Calculate the percentage change in mass of a potato cylinder whose mass fell from 6.10 g to 4.00 g, and explain this change. | 3 | Change in mass = 4.00 − 6.10 = −2.10 g. Percentage change = −2.10 ÷ 6.10 × 100 = −34.4%. The solution was more concentrated than the inside of the cells, so water moved out of the cells by osmosis and the mass fell. | Change in mass = −2.10 g ; Percentage change = −2.10 ÷ 6.10 × 100 = −34.4% ; The solution was more concentrated, so water left the cells by osmosis | Dividing by the final mass, 4.00 g ; Giving the answer as a positive number ; Saying sugar entered the potato |  | Two marks for the calculation and one for the explanation. A fall in mass gives a negative percentage change: keep the minus sign.
+EV: established | Osmosis is the movement of water through a selectively permeable membrane down its concentration gradient, which is opposite to the gradient of dissolved substances; red blood cells can burst in a dilute solution, plant cell walls prevent bursting, and plant cells in a concentrated solution plasmolyse.
+EV: established | In AQA's trial of the required practical, potato cylinders gained about 8% of their mass in distilled water and lost about 25 to 36% in sugar solutions from 0.25 to 1.0 mol/dm³.
+T: Osmosis | Diffusion of water, out of a dilute solution and into a more concentrated one, across a partially permeable membrane
+T: Partially permeable membrane | A membrane that lets some molecules, such as water, through but not others
+T: Dilute solution | A solution with a low concentration of dissolved substance, so a high proportion of water
+T: Turgid | Describes a plant cell swollen with water, its cell wall pushing back
+T: Plasmolysis | When a plant cell loses so much water that its membrane pulls away from the cell wall
+T: Percentage change in mass | The change in mass divided by the starting mass, multiplied by 100
+Q: What is osmosis? | Water diffusing out of a dilute solution and into a more concentrated one, across a partially permeable membrane.
+Q: What does a partially permeable membrane do? | Lets small molecules such as water through, but not larger ones such as sugar.
+Q: What happens to an animal cell in pure water? | Water enters by osmosis; it swells and may burst.
+Q: Why doesn't a plant cell burst in pure water? | Its cell wall pushes back; the cell becomes turgid.
+Q: How do you calculate percentage change in mass? | (Final mass − initial mass) ÷ initial mass × 100.
+Q: Why are potato cylinders blotted before weighing? | To remove solution on the surface, which would add to the mass.
+Q: What does it mean where the graph of % change in mass crosses zero? | No net water movement: the solution has about the same concentration as the inside of the cells.
+SUM: In osmosis, water diffuses out of a dilute solution and into a more concentrated one, across a partially permeable membrane.
+SUM: Animal cells can burst in dilute solutions; plant cells become turgid, and in concentrated solutions they lose water and plasmolyse.
+SUM: Required practical: equal potato cylinders in a range of solutions for the same time, blotted and reweighed.
+SUM: Percentage change in mass = (final − initial) ÷ initial × 100; rate of water uptake = change in mass ÷ time.
+SUM: On the graph, the concentration where the change is zero is about the concentration inside the cells.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.2 "Osmosis" and required practical 3 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Osmosis": method (cork borer, same diameter and length, 10 cm³ of each solution, same time, blot dry, reweigh, percentage change) and the technician's trial data | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": osmosis through a semipermeable membrane; red blood cells lyse in hypotonic solutions; plant cell walls prevent lysis; plasmolysis | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+
+## Active transport
+TIER: AI-checked
+S: Diffusion and osmosis only ever move substances down a concentration gradient. Yet a root hair takes in mineral ions from soil water that holds far less of them than the root does, and your gut absorbs sugar into blood that already holds more. This lesson explains active transport, which moves substances the other way at the cost of energy, and compares all three ways substances cross a membrane.
+LV: GCSE · Foundation and Higher
+O: Describe active transport and explain why it needs energy from respiration
+O: Explain how plants use active transport to absorb mineral ions, and how the gut uses it to absorb sugar
+O: Describe how substances cross membranes by diffusion, osmosis and active transport, and explain the differences between them
+REQ: aqa-gcse-biology:4.1.3.3.a @1
+REQ: aqa-gcse-biology:4.1.3.3.b @2
+REQ: aqa-gcse-biology:4.1.3.3.c @2
+REQ: aqa-gcse-biology:4.1.3.3.d @3
+PRE: Osmosis
+H: Moving against the gradient @1
+HOOK: Water naturally runs downhill, but a pump can push it uphill, as long as it is supplied with energy. Which way do you think a cell would need a "pump" for: from high concentration to low, or from low to high?
+P: **Active transport** moves a substance **from where it is less concentrated to where it is more concentrated**: **against** its concentration gradient, the opposite way to diffusion.
+P: Because the substance is moving the "wrong" way, the cell must supply **energy**. That energy comes from **respiration**. Active transport is carried out by **carrier proteins** in the cell membrane, which pick up particles on one side and release them on the other.
+D: bio-gcse-active-transport
+P: So active transport depends on respiration. In plant and animal cells, aerobic respiration happens in the **mitochondria**, and a cell that can't respire can't carry out active transport.
+!: "Active transport moves substances down the gradient, but faster." It moves them up the gradient, from low to high concentration, which diffusion can never do.
+!: "Active transport uses energy from sunlight." The energy comes from respiration, in every living cell, plant or animal.
+M1@1: What is active transport? | Movement of a substance from a dilute to a more concentrated solution, using energy | Movement of a substance from a concentrated to a dilute solution, using no energy | Movement of water across a partially permeable membrane | Movement of particles by random collisions only | Active transport moves substances against their concentration gradient, from more dilute to more concentrated, and so needs energy from respiration.
+M2@1: Where does the energy for active transport come from? | Respiration | Photosynthesis | Diffusion | The concentration gradient | Active transport needs energy because it works against the concentration gradient. All living cells get this energy from respiration.
+K: **Active transport** moves substances from a **lower** to a **higher concentration**, **against** the concentration gradient, using **energy from respiration**.
+H: Active transport in plants and animals @2
+P: **In plant roots.** The soil water around a root holds only a very low concentration of **mineral ions**, often lower than inside the root hair cells. Diffusion would move ions **out** of the root, so the root hair cells take ions in by active transport. Plants need these ions for healthy growth: for example, nitrate ions are needed to make proteins.
+D: bio-gcse-root-hair-cell
+P: The energy for this comes from respiration in the root hair cells. If a root can't respire, for example in waterlogged soil with little oxygen, it takes up mineral ions much more slowly.
+P: **In the gut.** After a meal, sugar molecules such as glucose are absorbed from the small intestine into the blood. When the concentration of sugar in the gut falls below that in the blood, active transport keeps absorbing it, so very little is wasted. The sugar is then carried to cells, which use it in **respiration**.
+!: "Root hair cells absorb water by active transport." Water enters root hair cells by osmosis. It is the mineral ions that need active transport.
+MS2@2: Which of these are examples of active transport? | Mineral ions moving into root hair cells from dilute soil water ; Sugar moving from the gut into blood with a higher sugar concentration | Water moving into root hair cells from the soil ; Oxygen moving from the alveoli into the blood ; Carbon dioxide moving into a leaf through the stomata | Both mineral ion uptake by roots and sugar absorption into blood that already holds more sugar move substances against a gradient, so they need active transport. Water moves by osmosis, and oxygen and carbon dioxide by diffusion.
+SA3@2: Explain why root hair cells use energy to absorb mineral ions from the soil. | The concentration of mineral ions in the soil water is lower than inside the root hair cells, so the ions must be moved in against their concentration gradient. This is active transport, which needs energy, released by respiration in the cells' mitochondria. | The ion concentration in the soil is lower than in the cells ; So the ions move against the concentration gradient, by active transport ; Active transport needs energy, released by respiration (in mitochondria)
+K: Root hair cells absorb **mineral ions** from dilute soil water by active transport, powered by **respiration**. The gut absorbs **sugar** into blood with a higher concentration by active transport.
+H: Comparing the three processes @3
+P: Substances cross cell membranes in three ways. The key differences are what moves, which way, and whether energy is needed:
+- **Diffusion:** any small particle, such as oxygen or carbon dioxide, moves **down** its concentration gradient (high to low). **No energy** is needed from the cell. Example: oxygen entering the blood in the lungs.
+- **Osmosis:** **water only** moves, from a **dilute** to a **more concentrated** solution, through a **partially permeable membrane**. It is a kind of diffusion, so **no energy** is needed. Example: water entering root hair cells.
+- **Active transport:** substances such as mineral ions or sugar move **against** their concentration gradient (low to high). **Energy from respiration** is needed. Example: mineral ions entering root hair cells.
+D: bio-gcse-transport-compared
+!: "Osmosis is the movement of any molecule through a membrane." It is only water. Other substances cross by diffusion or active transport.
+M3@3: Which process both moves a substance against its concentration gradient and needs energy? | Active transport | Diffusion | Osmosis | Both diffusion and osmosis | Only active transport moves substances from low to high concentration. Diffusion and osmosis both go down a gradient and need no energy from the cell.
+MATCH2@3: Match each process to its description. | Diffusion = Any small particle, down its gradient, no energy needed ; Osmosis = Water only, through a partially permeable membrane ; Active transport = Against the gradient, using energy from respiration | Diffusion and osmosis both go down a gradient without energy from the cell, but osmosis is the movement of water only. Active transport works against a gradient, so it needs energy.
+K: **Diffusion**: down the gradient, no energy. **Osmosis**: water only, dilute to concentrated, through a partially permeable membrane, no energy. **Active transport**: against the gradient, **energy from respiration**.
+EXAM3#biology-u15-12-e1@3: Compare diffusion and active transport. | 4 | In diffusion, substances move down their concentration gradient, from a higher to a lower concentration, while in active transport they move against it, from a lower to a higher concentration. Diffusion needs no energy from the cell, but active transport needs energy from respiration. Both move substances across cell membranes, for example oxygen by diffusion and mineral ions by active transport. | Diffusion: down the concentration gradient (high to low) ; Active transport: against the concentration gradient (low to high) ; Diffusion needs no energy, but active transport needs energy from respiration ; Both move substances across cell membranes, with a correct example of each | Describing only one process ; Saying diffusion needs energy ; Saying active transport moves water |  | Compare means say how they are alike and how they differ, about both processes. Use words such as "whereas" or "but" to link each pair of points.
+EXAM2#biology-u15-12-e2@2: Explain why plants need active transport to absorb mineral ions from the soil. | 2 | The concentration of mineral ions in the soil water is lower than inside the root hair cells, so diffusion would move them out of the root. Active transport uses energy from respiration to move the ions into the root, against the concentration gradient. | The concentration of ions in the soil is lower than in the root hair cells ; → So ions must be moved against the concentration gradient, using energy (from respiration) | Saying the ions move in by osmosis ; Saying the soil has a higher ion concentration ; Saying the energy comes from sunlight |  | Two linked marks: the direction of the gradient, and why that needs active transport. Osmosis moves water only.
+EXAM2#biology-u15-12-e3@2: Suggest why the rate at which a root absorbs mineral ions falls when the soil is waterlogged and has no oxygen. | 2 | Without oxygen, the root cells can't carry out aerobic respiration, so they release much less energy. Active transport needs energy, so less of it can happen, and the root absorbs mineral ions more slowly. | Less (aerobic) respiration without oxygen, so less energy released ; → Active transport needs energy, so less ion uptake | Saying the ions are washed away ; Saying waterlogging stops osmosis ; Saying the roots need oxygen to make the ions |  | Suggest means use what you know in a new situation. Link oxygen to respiration, then respiration to the energy active transport needs.
+EV: established | Active transport moves substances against their concentration gradient and requires the cell's energy, usually as ATP, using carrier proteins or pumps in the membrane.
+EV: established | Plant roots absorb mineral ions from very dilute soil solutions by active transport, and the small intestine absorbs sugar into blood of higher sugar concentration by active transport.
+T: Active transport | Movement of a substance from a lower to a higher concentration, against the concentration gradient, using energy from respiration
+T: Carrier protein | A protein in the cell membrane that carries particles across it
+T: Mineral ions | Dissolved minerals, such as nitrate, that plants absorb from the soil for healthy growth
+T: Mitochondria | Sub-cellular structures where aerobic respiration releases energy
+Q: What is active transport? | Movement of a substance from a dilute to a more concentrated solution, against the gradient, using energy.
+Q: Where does the energy for active transport come from? | Respiration.
+Q: Why do root hair cells need active transport? | Soil water holds a lower concentration of mineral ions than the cells, so ions must be moved in against the gradient.
+Q: How does the gut use active transport? | To absorb sugar into the blood when the blood already has a higher sugar concentration.
+Q: Why can't a cell carry out active transport if it can't respire? | Active transport needs energy, and respiration (in the mitochondria) releases it.
+Q: Which of diffusion, osmosis and active transport need energy from the cell? | Only active transport.
+Q: Which process moves water only? | Osmosis.
+SUM: Active transport moves substances against their concentration gradient, using energy from respiration.
+SUM: Root hair cells absorb mineral ions from dilute soil water by active transport; plants need the ions for healthy growth.
+SUM: The gut absorbs sugar into blood with a higher sugar concentration by active transport; cells use the sugar for respiration.
+SUM: Diffusion and osmosis go down a gradient with no energy needed; osmosis moves water only.
+SUM: Active transport goes against the gradient and needs energy, so it stops if a cell can't respire.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.3 "Active transport" (mineral ion uptake by root hairs and sugar absorption from the gut), and section 4.4.1.3 (plants use nitrate ions from the soil to make proteins) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 5.3 "Active Transport": moving a substance against its concentration gradient needs the cell's energy, usually ATP, and uses carrier proteins or pumps | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-3-active-transport
+SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": diffusion and osmosis move substances down their concentration gradients without the cell's energy | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
 `;

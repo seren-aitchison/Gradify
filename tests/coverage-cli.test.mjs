@@ -49,22 +49,27 @@ test("refresh: a partial failure is loud and names what's stale; running it agai
   repoUnchanged(); rmSync(out, { recursive: true, force: true });
 });
 
+// a statement in a section no lesson is linked to yet (lessons are added section by section, so pick it from the map)
+const UNLINKED = (() => {
+  const links = JSON.parse(readFileSync(join(repo, WATCH[3]), "utf8").match(/export const LINKS = (\{[\s\S]*\});/)[1]);
+  return Object.keys(links).find((s) => links[s].state === "unchecked" && !links[s].lessons.length && !links[s].partial.length);
+})();
 test("apply then revoke: a person's decision reaches every derived view, and its revocation removes it everywhere", () => {
-  const out = sandbox(), csv = join(out, "review.csv");
-  const row = { ref: "4.1.3.1.a", lessons: "u02-09", reviewer: "A Reviewer", reviewed_on: "2026-11-26" };
+  const out = sandbox(), csv = join(out, "review.csv"), REF = `${UNLINKED}.a`;
+  const row = { ref: REF, lessons: "u02-09", reviewer: "A Reviewer", reviewed_on: "2026-11-26" };
   writeFileSync(csv, sheet([{ ...row, decision: "full", note: "section 2 teaches every part" }]));
   const r = engine(out, "apply", FW, csv);
   assert.equal(r.status, 0, r.stderr || "apply hung or failed");
   const map = JSON.parse(read(out, WATCH[0]));
-  assert.equal(map.links["4.1.3.1.a"].status, "verified"); assert.equal(map.links["4.1.3.1.a"].reviewer, "A Reviewer");
+  assert.equal(map.links[REF].status, "verified"); assert.equal(map.links[REF].reviewer, "A Reviewer");
   assert.match(read(out, WATCH[2]), /^\| 1 \| 0 \| 0 \| 474 \|$/m, "the specification's report counts it");
-  assert.match(read(out, WATCH[3]), /"4\.1\.3\.1": \{[^}]*"evidence": "verified"/, "the specification pages show it");
+  assert.match(read(out, WATCH[3]), new RegExp(`"${UNLINKED.replace(/\./g, "\\.")}": \\{[^}]*"evidence": "verified"`), "the specification pages show it");
   // revoked: out of every count and page, the history kept
-  writeFileSync(csv, sheet([{ ...row, decision: "revoke", note: "the lesson never covers diffusion", reviewer: "B Reviewer" }]));
+  writeFileSync(csv, sheet([{ ...row, decision: "revoke", note: "the lesson never covers this", reviewer: "B Reviewer" }]));
   const v = engine(out, "apply", FW, csv);
   assert.equal(v.status, 0, v.stderr);
-  const after = JSON.parse(read(out, WATCH[0])).links["4.1.3.1.a"];
-  assert.equal(after.status, "proposed"); assert.equal(after.revoked[0].was.reviewer, "A Reviewer"); assert.equal(after.revoked[0].why, "the lesson never covers diffusion");
+  const after = JSON.parse(read(out, WATCH[0])).links[REF];
+  assert.equal(after.status, "proposed"); assert.equal(after.revoked[0].was.reviewer, "A Reviewer"); assert.equal(after.revoked[0].why, "the lesson never covers this");
   assert.match(read(out, WATCH[2]), /^\| 0 \| 0 \| 0 \| 475 \|$/m, "the report no longer counts it");
   assert.equal(read(out, WATCH[3]), readFileSync(join(repo, WATCH[3]), "utf8"), "the pages are back to the repository's");
   repoUnchanged(); rmSync(out, { recursive: true, force: true });

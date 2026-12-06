@@ -1,0 +1,68 @@
+{
+ "id": "bio-gcse-osmosis-practical",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Osmosis",
+ "title": "Required practical: osmosis in potato",
+ "caption": "Cut equal potato cylinders with a cork borer and weigh them. Put one in each of a range of sugar or salt solutions and in distilled water, all for the same time. Blot them dry, reweigh them and calculate the percentage change in mass.",
+ "alt": "Five boxes in a row joined by arrows: cut equal cylinders with a cork borer; weigh each one; leave in a range of solutions for the same time; blot dry; reweigh and calculate the percentage change in mass.",
+ "description": [
+  "Cut potato cylinders of the same diameter and length with a cork borer.",
+  "Measure the mass of each cylinder.",
+  "Put each in a different concentration of solution, or distilled water, for the same time.",
+  "Remove each cylinder and blot it dry.",
+  "Reweigh and calculate the percentage change in mass."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "cut cylinders",
+   "sub": "same diameter and length",
+   "tone": "a2"
+  },
+  {
+   "id": "n1",
+   "label": "weigh",
+   "sub": "initial mass",
+   "tone": "a5"
+  },
+  {
+   "id": "n2",
+   "label": "soak",
+   "sub": "range of solutions, same time",
+   "tone": "a1"
+  },
+  {
+   "id": "n3",
+   "label": "blot dry",
+   "sub": "removes surface liquid",
+   "tone": "a4"
+  },
+  {
+   "id": "n4",
+   "label": "reweigh",
+   "sub": "% change in mass",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  },
+  {
+   "from": "n2",
+   "to": "n3"
+  },
+  {
+   "from": "n3",
+   "to": "n4"
+  }
+ ]
+}

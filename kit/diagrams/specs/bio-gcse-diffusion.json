@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-diffusion",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Diffusion and exchange surfaces",
+ "title": "Diffusion down a concentration gradient",
+ "caption": "Particles move at random. Where they are crowded, more move away than move in, so overall they spread from the higher to the lower concentration, until they are evenly spread and there is no net movement.",
+ "alt": "Three boxes joined by arrows: a region of high concentration; net movement down the concentration gradient; a region of low concentration. A fourth box: evenly spread, no net movement.",
+ "description": [
+  "A region where the particles are at a high concentration.",
+  "Net movement down the concentration gradient: no energy needed from the cell.",
+  "A region of low concentration.",
+  "In the end the particles are evenly spread, and there is no net movement."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "high concentration",
+   "sub": "many particles",
+   "tone": "a2"
+  },
+  {
+   "id": "n1",
+   "label": "net movement",
+   "sub": "down the gradient; no energy needed",
+   "tone": "a5"
+  },
+  {
+   "id": "n2",
+   "label": "low concentration",
+   "sub": "few particles",
+   "tone": "a1"
+  },
+  {
+   "id": "n3",
+   "label": "evenly spread",
+   "sub": "no net movement",
+   "tone": "a4"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  },
+  {
+   "from": "n2",
+   "to": "n3"
+  }
+ ]
+}

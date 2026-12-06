@@ -33,5 +33,12 @@
    "id": "longHair",
    "text": "the root hair is longer than the rest of the cell is wide"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Active transport"
+  }
  ]
 }

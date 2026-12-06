@@ -1,0 +1,46 @@
+{
+ "id": "bio-gcse-osmosis",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Osmosis",
+ "title": "Osmosis across a partially permeable membrane",
+ "caption": "Water moves by osmosis from the dilute solution, which has more water, through the partially permeable membrane into the more concentrated solution. The larger sugar molecules can't cross the membrane.",
+ "alt": "Three boxes joined by arrows: a dilute solution with more water; a partially permeable membrane that lets water through but not sugar; a concentrated solution with less water.",
+ "description": [
+  "A dilute solution: a high proportion of water.",
+  "A partially permeable membrane: water passes through, the larger sugar molecules don't.",
+  "A concentrated solution: a lower proportion of water. Water moves into it by osmosis."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "n0",
+   "label": "dilute solution",
+   "sub": "more water, less sugar",
+   "tone": "a2"
+  },
+  {
+   "id": "n1",
+   "label": "partially permeable membrane",
+   "sub": "water moves across; sugar can't",
+   "tone": "a5"
+  },
+  {
+   "id": "n2",
+   "label": "concentrated solution",
+   "sub": "less water, more sugar",
+   "tone": "a1"
+  }
+ ],
+ "edges": [
+  {
+   "from": "n0",
+   "to": "n1"
+  },
+  {
+   "from": "n1",
+   "to": "n2"
+  }
+ ]
+}

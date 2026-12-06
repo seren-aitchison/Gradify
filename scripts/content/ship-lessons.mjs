@@ -119,9 +119,29 @@ export const REBUILD = [
 ];
 export function rebuild() {
   for (const c of REBUILD) { process.stdout.write(`→ ${c}\n`); execSync(c, { cwd: ROOT, stdio: ["ignore", "ignore", "inherit"] }); }
+  knowledgeLessons();
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+/**
+ * The knowledge engine's AQA lessons (scripts/knowledge/batch.json) pick diagrams from the library, so a new diagram can
+ * change one. tests/knowledge.test.mjs compares them with the committed notes, but only where the AQA text is imported,
+ * so CI never sees the drift. Rebuild them all, and keep only the lessons whose notes changed (a rebuild also reorders
+ * candidate lists that nothing reads).
+ */
+export function knowledgeLessons() {
+  if (!existsSync(rel("data/curriculum/specs/aqa-gcse-biology.json"))) { process.stdout.write("  (knowledge lessons skipped: AQA text not imported)\n"); return; }
+  process.stdout.write("→ knowledge lessons (scripts/knowledge/batch.json)\n");
+  const batch = JSON.parse(readFileSync(rel("scripts/knowledge/batch.json"), "utf8")).requirements.filter((x) => x.id.startsWith("aqa"));
+  for (const { id } of batch) execSync(`node scripts/knowledge/pipeline.mjs build ${id}`, { cwd: ROOT, stdio: "ignore" });
+  const changed = execSync("git status --short data/knowledge/lessons", { cwd: ROOT, encoding: "utf8" }).split("\n").filter(Boolean).map((l) => l.slice(3).split("/").slice(0, 4).join("/"));
+  for (const dir of new Set(changed)) {
+    const notes = execSync(`git status --short ${dir}/notes.txt`, { cwd: ROOT, encoding: "utf8" }).trim();
+    if (notes) process.stdout.write(`  rebuilt ${dir.split("/").pop()} (its notes changed)\n`);
+    else execSync(`git checkout -- ${dir}`, { cwd: ROOT });
+  }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const draft = file && readFileSync(file, "utf8");
   if (["check", "all"].includes(cmd)) {
     const r = await check(draft);

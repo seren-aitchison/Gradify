@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -14,7 +14,10 @@ export const PUBLISHED = {
   "u15-06": "Culturing microorganisms",
   "u15-07": "Chromosomes",
   "u15-08": "Mitosis and the cell cycle",
-  "u15-09": "Stem cells"
+  "u15-09": "Stem cells",
+  "u15-10": "Diffusion and exchange surfaces",
+  "u15-11": "Osmosis",
+  "u15-12": "Active transport"
  },
  "lessons": {
   "u15-01": {
@@ -138,6 +141,51 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.1.2.3.g",
     "aqa-gcse-biology:4.1.2.3.h",
     "aqa-gcse-biology:4.1.2.3.i"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-10": {
+   "topic": "biology/diffusion-and-exchange-surfaces",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "19a06570ad349f8e",
+   "reqs": [
+    "aqa-gcse-biology:4.1.3.1.a",
+    "aqa-gcse-biology:4.1.3.1.b",
+    "aqa-gcse-biology:4.1.3.1.c",
+    "aqa-gcse-biology:4.1.3.1.d",
+    "aqa-gcse-biology:4.1.3.1.e",
+    "aqa-gcse-biology:4.1.3.1.f",
+    "aqa-gcse-biology:4.1.3.1.g",
+    "aqa-gcse-biology:4.1.3.1.h",
+    "aqa-gcse-biology:4.1.3.1.i",
+    "aqa-gcse-biology:4.1.3.1.j"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-11": {
+   "topic": "biology/osmosis",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "28b8646f07decdd6",
+   "reqs": [
+    "aqa-gcse-biology:4.1.3.2.a",
+    "aqa-gcse-biology:4.1.3.2.RP3",
+    "aqa-gcse-biology:4.1.3.2.b",
+    "aqa-gcse-biology:4.1.3.2.c"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-12": {
+   "topic": "biology/active-transport",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "7009d5b33f774226",
+   "reqs": [
+    "aqa-gcse-biology:4.1.3.3.a",
+    "aqa-gcse-biology:4.1.3.3.b",
+    "aqa-gcse-biology:4.1.3.3.c",
+    "aqa-gcse-biology:4.1.3.3.d"
    ],
    "publishedOn": "2026-12-06"
   }

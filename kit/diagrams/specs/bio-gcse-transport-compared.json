@@ -1,0 +1,65 @@
+{
+ "id": "bio-gcse-transport-compared",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Active transport",
+ "title": "Three ways across a membrane",
+ "caption": "Diffusion moves any small particle down its concentration gradient, and osmosis moves water only, from a dilute to a more concentrated solution; neither needs energy from the cell. Active transport moves substances against their gradient, using energy from respiration.",
+ "alt": "A box, crossing a cell membrane, with arrows to three boxes. Diffusion: particles down the gradient, no energy. Osmosis: water only, through a partially permeable membrane, no energy. Active transport: against the gradient, energy from respiration.",
+ "description": [
+  "Diffusion: small particles such as oxygen, down the gradient, no energy from the cell.",
+  "Osmosis: water only, dilute to concentrated, through a partially permeable membrane, no energy from the cell.",
+  "Active transport: substances such as mineral ions, against the gradient, energy from respiration."
+ ],
+ "layout": "grid",
+ "rowHeight": 110,
+ "nodes": [
+  {
+   "id": "top",
+   "label": "crossing a cell membrane",
+   "sub": "three ways",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "n0",
+   "label": "diffusion",
+   "sub": "particles down the gradient; no energy",
+   "tone": "a2",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "n1",
+   "label": "osmosis",
+   "sub": "water only, through a partially permeable membrane; no energy",
+   "tone": "a5",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "n2",
+   "label": "active transport",
+   "sub": "against the gradient; energy from respiration",
+   "tone": "a1",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "top",
+   "to": "n0"
+  },
+  {
+   "from": "top",
+   "to": "n1"
+  },
+  {
+   "from": "top",
+   "to": "n2"
+  }
+ ]
+}

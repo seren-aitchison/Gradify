@@ -2436,6 +2436,21 @@
      "id": "u15-09",
      "title": "Stem cells",
      "module": "Cell biology"
+    },
+    {
+     "id": "u15-10",
+     "title": "Diffusion and exchange surfaces",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-11",
+     "title": "Osmosis",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-12",
+     "title": "Active transport",
+     "module": "Cell biology"
     }
    ]
   }

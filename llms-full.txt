@@ -1691,7 +1691,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Agonist: A drug that binds a receptor and activates it (https://getgradify.com/terms/agonist/)
 - Aliasing: The misrepresentation of high-frequency signals as lower frequencies due to insufficient sampling (https://getgradify.com/terms/aliasing/)
 - Alt text: A short text alternative for an image, read by screen readers and shown if the image fails to load (https://getgradify.com/terms/alt-text/)
-- Alveoli: Tiny air sacs at the end of the bronchioles where gas exchange takes place (https://getgradify.com/terms/alveoli/)
+- Alveoli: Tiny air sacs in the lungs, where gas exchange takes place (https://getgradify.com/terms/alveoli/)
 - Anachronism: Placing something in the wrong period, or judging the past by later assumptions (https://getgradify.com/terms/anachronism/)
 - Anaemia: A lower than normal concentration of haemoglobin in the blood (https://getgradify.com/terms/anaemia/)
 - Analogy: A mapping of the structure of a known situation onto a new problem (https://getgradify.com/terms/analogy/)
