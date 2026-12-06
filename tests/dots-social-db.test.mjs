@@ -43,6 +43,9 @@ test("dots social: sharing, the stream, kudos, reports, profiles and club boards
   const row = (await d.sql(`select * from public.dot_posts where id = ${h.id}`))[0];
   assert.equal(row.name, "Ann"); assert.equal(row.audience, "community"); assert.equal(row.verified, false, "no Gradify activity that day: not verified, whatever the browser says");
   assert.equal((await d.sql(`select strip from public.dot_posts where id = ${w.id}`))[0].strip, 7, "the post's own day is always on the strip");
+  assert.equal((await last(A, post("c:abc", { strip: 16383 }))) != null, true, "a 14-day strip fits");
+  await assert.rejects(as(A, post("c:abc", { day: "current_date - 1", strip: 16384 })), "but not 15 days");
+  await as(A, "delete from public.dot_posts where tracker = 'c:abc'");
   await assert.rejects(as(A, post("workout")), "one post a habit a day");
   await assert.rejects(as(A, post("c:abc", { day: "current_date - 5" })), /last two days/);
   await assert.rejects(as(A, post("c:abc", { caption: "dm me at ann@example.com" })), /email/);
@@ -120,3 +123,28 @@ test("dots social: sharing, the stream, kudos, reports, profiles and club boards
 
 // Dan makes a profile so he can report
 async function profile3(as) { await as(D, "insert into public.community_profiles (display_name, over_13) values ('Dan', true)"); }
+
+test("studying now: friends only, never past its end, under the chat rules", async () => {
+  const { d, as, n } = await db();
+  for (const [u, name] of [[A, "Ann"], [B, "Ben"], [C, "Cat"]]) await as(u, `insert into public.community_profiles (display_name, over_13) values ('${name}', true)`);
+  await assert.rejects(as(D, "insert into public.dot_live (what, until_at) values ('Maths', now() + interval '25 minutes')"), /community profile/);
+  await assert.rejects(as(A, "insert into public.dot_live (what, until_at) values ('ring 07700900123 x', now() + interval '25 minutes')"), /phone/);
+  await as(A, "insert into public.dot_live (what, until_at) values ('  Maths: vectors ', now() + interval '9 hours')");
+  const row = (await d.sql("select what, until_at - now() < interval '3 hours 1 minute' as capped from public.dot_live"))[0];
+  assert.equal(row.what, "Maths: vectors"); assert.equal(row.capped, true, "three hours at most");
+  await as(A, `insert into public.follows (followee) values ('${B}')`);
+  assert.equal(await n(B, "select * from public.dot_live_now()"), 0, "one-way follow: not friends");
+  await as(B, `insert into public.follows (followee) values ('${A}')`);
+  assert.equal(await n(B, "select * from public.dot_live_now()"), 1, "friends see it");
+  assert.equal(await n(C, "select * from public.dot_live_now()"), 0, "the community doesn't");
+  assert.equal(await n(C, "select * from public.dot_live"), 0, "nor the table");
+  await assert.rejects(as(null, "select * from public.dot_live_now()"), "never signed out");
+  await as(B, `update public.dot_live set what = 'x' where user_id = '${A}'`);
+  assert.equal((await d.sql("select what from public.dot_live"))[0].what, "Maths: vectors", "can't touch someone else's");
+  // as if the tab closed and time passed (the trigger never lets a learner set an end in the past)
+  await d.sql("alter table public.dot_live disable trigger dot_live_check; update public.dot_live set until_at = now() - interval '1 minute'; alter table public.dot_live enable trigger dot_live_check;");
+  assert.equal(await n(B, "select * from public.dot_live_now()"), 0, "past its end: gone");
+  await as(A, "delete from public.dot_live");
+  assert.equal((await d.sql("select count(*)::int as n from public.dot_live"))[0].n, 0);
+  await d.close?.();
+});

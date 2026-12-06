@@ -723,3 +723,24 @@ body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 .dt-postf .st-card { --g-tile: var(--dt-card); --g-ink: var(--dt-ink); --g-sub: var(--dt-mute); --g-edge: var(--dt-line); --g-shadow: none; --line-strong: var(--dt-line);
   --inset: color-mix(in srgb, var(--dt-ink) 5%, transparent); --off: color-mix(in srgb, var(--dt-ink) 14%, transparent); }
 .dt-sheet:not([data-dark="1"]) .dt-postf { color-scheme: light; }
+
+/* ---------- the board's game, in words: the sticker, a level's title, the ghost, the life shape, trophy groups ---------- */
+.dt-shot.sticker { aspect-ratio: 3 / 2; min-height: 0; background: repeating-conic-gradient(rgb(128 128 128 / 22%) 0 25%, transparent 0 50%) 0 0 / 22px 22px; }
+.dt-sthint { margin: 0; font-size: 13px; color: var(--dt-mute); }
+.dt-lvnext { margin: 2px 0 0; font-size: 13px; color: var(--dt-mute); } .dt-lvnext b { color: var(--dt-ink); }
+.dt-ghost { display: flex; align-items: center; gap: 10px; margin: 16px 0 0; padding: 10px 12px; border-radius: 14px; background: color-mix(in srgb, var(--dt-accent) 10%, transparent); }
+.dt-ghost > svg { flex: none; width: 20px; height: 20px; color: var(--dt-accent); }
+.dt-ghost span { display: grid; gap: 1px; } .dt-ghost b { font-size: 14px; color: var(--dt-ink); } .dt-ghost small { font-size: 12px; color: var(--dt-mute); }
+.dt-shape { display: grid; gap: 12px; }
+.dt-shbody { display: grid; grid-template-columns: minmax(150px, 220px) minmax(0, 1fr); gap: 16px; align-items: center; }
+.dt-shbody svg { width: 100%; height: auto; overflow: visible; }
+.dt-shbody .g { fill: none; stroke: var(--dt-line); stroke-width: 1; }
+.dt-shbody .s { fill: color-mix(in srgb, var(--dt-accent) 22%, transparent); stroke: var(--dt-accent); stroke-width: 2; stroke-linejoin: round; }
+.dt-shbody ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.dt-shbody li { display: grid; grid-template-columns: 18px minmax(0, 1fr) auto; gap: 8px; align-items: center; font-size: 14px; color: var(--dt-ink); }
+.dt-shbody li svg { width: 18px; height: 18px; color: var(--dt-accent); }
+.dt-shbody li.none { color: var(--dt-mute); } .dt-shbody li.none svg { color: var(--dt-mute); }
+.dt-shbody li b { font-variant-numeric: tabular-nums; } .dt-shbody li small { font-weight: 500; color: var(--dt-mute); }
+@media (max-width: 460px) { .dt-shbody { grid-template-columns: 1fr; } .dt-shbody svg { max-width: 220px; justify-self: center; } }
+.dt-tgh { display: flex; align-items: baseline; gap: 6px; margin: 2px 0 0; font: 600 13px/1.2 var(--sans); color: var(--dt-mute); text-transform: uppercase; letter-spacing: .04em; }
+.dt-tgh small { font-weight: 500; letter-spacing: 0; }

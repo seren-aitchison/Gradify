@@ -5,6 +5,7 @@
 //   drawMilestone  a poster for the biggest milestone (a 100-day run, 1,000 hours…)
 //   drawMastery    a subject (or all of them): a ring for the share of lessons done, a bar per topic in turn colours
 //   drawReceipt / drawGrade, fitted to the format
+//   drawSticker    the last 30 days as dots on a see-through PNG, to lay over a photo
 // One look across all of them: a quiet surface (Obsidian, Paper, or Tinted with the colour), one raised card,
 // hairlines, line icons (kit/core/icons.js), a small getgradify.com mark. `priv` (Hide numbers) leaves every number
 // off, so a period or mood grid can be shared without the figures. The numbers come from kit/game/dots.js.
@@ -363,6 +364,38 @@ function fit(src, theme, format, { mark: withMark = false } = {}) {
 /** share the canvas as a PNG (the phone's share sheet where there is one), otherwise save it */
 /** mark a card made from the sample year, on the image itself: a pill at the top of the card and a faint word across
  *  it, so a cropped or forwarded copy still can't pass for someone's real year */
+/** a sticker: the last 30 days as dots on a see-through PNG (1080×720), to lay over a photo or a story. No surface:
+ *  light ink for Obsidian (dark photos), dark ink for Paper and Tinted. cells: 30 days, oldest first, { lvl }. */
+export function drawSticker({ tracker, cells, theme, streak = 0, title = "", club = null }) {
+  const H = 720, [c, g] = canvas(H), ink = theme.dark ? "#ffffff" : "#16161a", soft = theme.dark ? "rgba(255,255,255,.72)" : "rgba(22,22,26,.66)";
+  g.clearRect(0, 0, W, H);
+  // a soft shadow keeps the ink legible on a busy photo
+  g.shadowColor = theme.dark ? "rgba(0,0,0,.45)" : "rgba(255,255,255,.6)"; g.shadowBlur = 18;
+  drawIcon(g, tracker.icon || "check", 72, 66, 64, theme.accent);
+  text(g, tracker.name, 158, 116, { size: 56, weight: 800, colour: ink, max: 560, track: -1 });
+  const on = cells.filter((x) => x.lvl > 0).length;
+  text(g, `${on}/30`, W - 72, 116, { size: 64, weight: 800, colour: ink, align: "right", track: -1.5 });
+  const pitch = (W - 144) / 10, r = pitch * .38;
+  cells.slice(-30).forEach((x, i) => {
+    const cx = 72 + (i % 10) * pitch + pitch / 2, cy = 196 + Math.floor(i / 10) * pitch + pitch / 2;
+    if (x.lvl > 0) { g.fillStyle = colourOf(tracker, x.lvl, theme); g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.fill(); }
+    else { g.save(); g.shadowBlur = 0; g.strokeStyle = soft; g.globalAlpha = .55; g.lineWidth = 5; g.beginPath(); g.arc(cx, cy, r - 3, 0, Math.PI * 2); g.stroke(); g.restore(); }
+  });
+  const by = 196 + 3 * pitch + 78; let x = 72;
+  const pill = (label, ic) => {
+    g.font = `700 36px ${SANS}`; const w = g.measureText(label).width + (ic ? 76 : 44);
+    g.save(); g.shadowBlur = 0; g.globalAlpha = theme.dark ? .16 : .1; fill(g, ink, x, by - 50, w, 70, 35); g.restore();
+    if (ic) drawIcon(g, ic, x + 22, by - 32, 34, theme.accent);
+    text(g, label, x + (ic ? 64 : 22), by, { size: 36, weight: 700, colour: ink }); x += w + 18;
+  };
+  if (streak > 1) pill(`${streak}-day streak`, "flame");
+  if (title) pill(title, "trophy");
+  if (club) pill(club.name, club.icon);
+  g.shadowBlur = 0;
+  text(g, "getgradify.com", 72, H - 48, { size: 30, weight: 600, colour: soft });
+  return c;
+}
+
 export function stampSample(c) {
   const g = c.getContext("2d"), H = c.height, dark = (() => { const [r, gg, b] = g.getImageData(W / 2, 100, 1, 1).data; return r + gg + b < 384; })();
   g.save();
