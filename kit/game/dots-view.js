@@ -17,7 +17,7 @@
 //
 //   mountDots(el, { events, courses, now })
 import { TRACKERS, PALETTE, SURFACES, DEFAULT_SURFACE, DEFAULT_STACK, CUSTOM_ICONS, MONTH_NAMES, WEEKDAYS, SOURCE_NAMES, ROW_HUES, dayValues, levelOf, colourOf, summaryLine, headline, caption, milestone,
-  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog } from "./dots.js";
+  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog, sampleYear } from "./dots.js";
 import { readFeed, onDots } from "./dots-bridge.js";
 import { toast } from "../ui/feedback.js";
 import { esc } from "../core/text.js";
@@ -40,7 +40,12 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   if (!TABS.some(([k]) => k === D.tab)) D.tab = "year";
   let year = new Date(now()).getFullYear(), course = 0, busy = false, feed = readFeed(), checkDay = null, month = null;
   const save = () => write(D);
-  const evs = events.filter((e) => e.k !== "game");
+  const realEvs = events.filter((e) => e.k !== "game");
+  // the sample year (D.sample): drawn instead of the learner's own data while it's on, never written anywhere
+  let sampleData = null;
+  const sample = () => (sampleData ||= sampleYear({ now: now() }));
+  const evsNow = () => (D.sample ? sample().events : realEvs), logsNow = () => (D.sample ? sample().logs : D.logs), feedNow = () => (D.sample ? {} : feed);
+  const hasOwnData = () => realEvs.some((e) => e.xp > 0) || Object.values(D.logs).some((days) => Object.values(days || {}).some((v) => Number(v) > 0)) || Object.keys(feed).length > 0;
   const names = Object.fromEntries(courses.map((c) => [c.slug, c.name || c.slug]));
 
   // every tracker: built-in, the learner's own, then their habits from the habits board (checked in there)
@@ -49,13 +54,15 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     return [...Object.values(TRACKERS), ...(D.custom || []).map(customTracker), ...own];
   }
   const byId = (id) => trackers().find((t) => t.id === id) || null;
-  const values = (t) => dayValues(t, evs, t.kind === "habit" ? { [t.id]: t.checks } : D.logs, t.kind === "habit" ? {} : feed);
+  const values = (t) => (D.sample && (t.kind === "habit" || t.custom) ? new Map() : dayValues(t, evsNow(), t.kind === "habit" ? { [t.id]: t.checks } : logsNow(), t.kind === "habit" ? {} : feedNow()));
   const pageSurface = () => (D.surface === "obsidian" ? "obsidian" : "paper");
   const themeOf = (t, surface = pageSurface()) => themeFor(surface, hueOf(t, D.colours));
   const full = (t) => { const grid = yearGrid(values(t), t, { year, now: now() }); return { tracker: t, grid, stats: yearStats(grid), months: monthStats(grid) }; };
   const yearSpan = () => ({ from: new Date(year, 0, 1).getTime(), to: new Date(year + 1, 0, 1).getTime() });
   const valueLabel = (t, v) => t.options?.find(([x]) => x === v)?.[1] || `${fmt(v)}${t.unit ? ` ${t.unit}${v === 1 ? "" : "s"}` : ""}`;
-  const pinned = () => D.pinned.map(byId).filter(Boolean);
+  // the sample year shows off a fuller grid; the learner's own choice (D.pinned) is left as it was
+  const SAMPLE_PINS = ["hours", "learning", "mood", "sleep", "water", "workout", "period", "phonefree"];
+  const pinned = () => (D.sample ? SAMPLE_PINS : D.pinned).map(byId).filter(Boolean);
   const figure = (v, u) => `${esc(v)}${u ? `<i class="${u.length <= 2 ? "tight" : ""}">${esc(u)}</i>` : ""}`;
   const tint = (t) => { const th = themeOf(t); return `--hue:${th.hex};--acc:${th.accent}`; };
 
@@ -72,7 +79,9 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       ${logged ? `<button type="button" class="dt-plus" data-quick="${esc(t.id)}" aria-label="${esc(`Log ${t.name}`)}"></button>` : ""}</article>`;
   }
   function overviewHtml() {
-    return `${todayHtml()}<div class="dt-ohead"><h3>All trackers</h3><button type="button" class="dt-link" data-manage>Edit</button></div>
+    const intro = !D.sample && !hasOwnData() ? `<article class="dt-card2 dt-intro"><div><h3>See what a year looks like</h3><p>Preview a sample year with every tracker filled in, and try the share cards. It's clearly marked, never mixed with your own days, and gone in one tap.</p></div>
+      <button type="button" class="dt-btn" data-sample="on">${icon("sparkles")}Preview a sample year</button></article>` : "";
+    return `${intro}${todayHtml()}<div class="dt-ohead"><h3>All trackers</h3><button type="button" class="dt-link" data-manage>Edit</button></div>
       <div class="dt-widgets">${pinned().map(widget).join("")}<button type="button" class="dt-w dt-wadd" data-new>${icon("sparkles")}<b>New tracker</b><span>Yes/no or a 1–4 scale, in your colour</span></button></div>
       <p class="dt-note">Tap a tracker to see its year. Kept on this device.</p>`;
   }
@@ -87,7 +96,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     // every row ends in the same round tick: yes/no trackers tick in one tap, the others open the log sheet on that
     // day, automatic ones and habits show their state; what was logged reads under the name
     const row = ({ tracker: t, v, done }) => {
-      const src = t.kind === "logged" ? sourceOf(t.id, day, D.logs, feed) : null, yesno = t.kind === "logged" && t.options.length === 1;
+      const src = t.kind === "logged" ? sourceOf(t.id, day, logsNow(), feedNow()) : null, yesno = t.kind === "logged" && t.options.length === 1;
       const value = !done || yesno ? "" : t.kind === "logged" ? valueLabel(t, v) : t.kind === "auto" ? `${fmt(v)} ${t.unit === "XP" ? "XP" : `${t.unit}${v === 1 ? "" : "s"}`}` : "";
       const from = t.kind === "auto" ? "Automatic" : t.kind === "habit" ? "Habits board" : src && src !== "manual" ? `from ${SOURCE_NAMES[src]}` : "";
       const sub = [value, from].filter(Boolean).join(" · ");
@@ -144,7 +153,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       ${pat && !pat.even ? `<p class="dt-pat">Most often on <b>${pat.best}</b> (${Math.round(pat.bestRate * 100)}%), least on <b>${pat.worst}</b> (${Math.round(pat.worstRate * 100)}%) this year.</p>` : pat ? `<p class="dt-pat">Spread evenly across the week this year.</p>` : ""}</article>`;
   }
   function trackerHtml(t) {
-    const f = full(t), { stats: s } = f, th = themeOf(t), top = topCourse(evs, { ...yearSpan(), names });
+    const f = full(t), { stats: s } = f, th = themeOf(t), top = topCourse(evsNow(), { ...yearSpan(), names });
     const plural = (n) => (n === 1 ? "day" : "days"), h = headline(t, s);
     const stats = [["Current run", s.current, plural(s.current)], ["Best run", s.best, plural(s.best)],
       t.id === "hours" ? ["Logged", fmt(s.total), "h"] : t.id === "learning" && top ? ["Top subject", top.name, ""] : t.id === "sleep" || t.scale === "mood" ? ["Average", h.value, t.id === "sleep" ? "h" : "/ 5"] : ["Total", fmt(s.total), t.unit === "XP" ? "XP" : ""]];
@@ -170,7 +179,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
 
   // ---------- Week, Topics, Grade ----------
-  const receipt = () => weekReceipt(evs, D.logs, { now: now(), weekOffset: D.week || 0, courseNames: names });
+  const receipt = () => weekReceipt(evsNow(), logsNow(), { now: now(), weekOffset: D.week || 0, courseNames: names });
   function weekHtml() {
     const r = receipt(), f = (t) => new Date(t).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
     return `<div class="dt-bar"><div class="dt-seg sm" role="radiogroup" aria-label="Week"><button type="button" role="radio" aria-checked="${!D.week}" data-week="0">This week</button><button type="button" role="radio" aria-checked="${D.week === -1}" data-week="-1">Last week</button></div></div>
@@ -180,7 +189,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         <p class="dt-total"><span>TOTAL</span><span>${r.xp} XP</span></p>
         <p class="dt-rsub">${r.days >= 5 ? "*** LOCKED IN ***" : r.days >= 3 ? "** SOLID WEEK **" : "* EVERY DAY COUNTS *"}</p></article>`;
   }
-  const mastery = () => courseMastery(courses, evs, { now: now() });
+  const mastery = () => courseMastery(courses, realEvs, { now: now() });
   const ring = (pct, hex, size = 132) => { const r = 54, c = 2 * Math.PI * r;
     return `<svg class="dt-ring" viewBox="0 0 132 132" width="${size}" height="${size}" aria-hidden="true"><circle cx="66" cy="66" r="${r}" /><circle cx="66" cy="66" r="${r}" style="stroke:${hex}" stroke-dasharray="${(c * pct).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 66 66)" /></svg>`; };
   function topicsHtml() {
@@ -223,6 +232,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     el.innerHTML = `<header class="dt-top"><div><span class="dt-kick">Your year</span><h2>${year} in Gradify</h2></div>
         <button type="button" class="dt-btn" data-share>${icon("share")}Share</button></header>
       <div class="dt-seg" role="tablist" aria-label="Views">${TABS.map(([k, l]) => `<button type="button" role="tab" aria-selected="${k === D.tab}" data-tab="${k}">${l}</button>`).join("")}</div>
+      ${D.sample ? `<div class="dt-sample" role="status"><span><b>Sample year</b>Made-up numbers to show what a year looks like. Nothing here is yours or saved.</span><button type="button" class="dt-btn soft" data-sample="off">Clear sample</button></div>` : ""}
       <div class="dt-view" role="tabpanel">${view}</div>`;
   }
 
@@ -230,7 +240,16 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // Every quick log is saved at once and offered back with Undo (the shared notice, and ⌘Z / Ctrl+Z while it shows).
   // Undo puts that one day back as it was, and only if it hasn't been changed again since.
   const dayWord = (d) => (d === keyOf(now()) ? "today" : d === keyOf(now() - DAY) ? "yesterday" : longDate(d));
+  // while the sample year is on, nothing is logged: the learner is offered their own year instead
+  function sampleNotice() {
+    toast("This is a sample year, so nothing is logged. Clear it to start your own.", { key: "dt-sample", action: { label: "Clear sample", run: () => setSample(false) } });
+  }
+  function setSample(on) {
+    D.sample = on; save(); paint();
+    if (!on) toast("Sample year cleared. This is yours now.", { key: "dt-sample", undo: () => { D.sample = true; save(); paint(); } });
+  }
   function logDay(t, day, v) {
+    if (D.sample) return sampleNotice();
     const before = D.logs[t.id]?.[day];
     D.logs = setLog(D.logs, t.id, day, v); save(); paint();
     const after = D.logs[t.id]?.[day];
@@ -260,6 +279,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // Log: pick a day from the last week, then a value
   function openLog(id, start = null) {
     const t = byId(id); if (!t || t.kind !== "logged") return;
+    if (D.sample) return sampleNotice();
     let day = start && start <= keyOf(now()) ? start : keyOf(now());
     const days = Array.from({ length: 7 }, (_, i) => keyOf(now() - i * DAY)), th = themeOf(t);
     if (!days.includes(day)) days[6] = day;
@@ -309,10 +329,12 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         box.innerHTML = `<header class="dt-sh"><b>Trackers</b>${closeX}</header>
           <ul class="dt-mlist">${trackers().map((t) => `<li style="${tint(t)}"><button type="button" class="dt-mrow" data-open="${esc(t.id)}">${icon(t.icon || "check")}<span>${esc(t.name)}</span><small>${t.kind === "auto" ? "Automatic" : t.kind === "habit" ? "Habit" : t.custom ? "Yours" : "You log it"}</small></button>
             <input type="checkbox" role="switch" data-pin="${esc(t.id)}" ${D.pinned.includes(t.id) ? "checked" : ""} aria-label="${esc(`Show ${t.name} on the overview`)}"></li>`).join("")}</ul>
-          <button type="button" class="dt-btn soft" data-new>${icon("sparkles")}New tracker</button>`;
+          <button type="button" class="dt-btn soft" data-new>${icon("sparkles")}New tracker</button>
+          <button type="button" class="dt-link" data-sample-toggle>${D.sample ? "Clear the sample year" : "Preview a sample year"}</button>`;
         box.querySelectorAll("[data-pin]").forEach((c) => c.addEventListener("change", () => { const id = c.dataset.pin; D.pinned = c.checked ? [...D.pinned.filter((x) => x !== id), id] : D.pinned.filter((x) => x !== id); save(); paint(); }));
         box.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => { close(); openSettings(b.dataset.open); }));
         box.querySelector("[data-new]").addEventListener("click", () => { close(); openNew(); });
+        box.querySelector("[data-sample-toggle]").addEventListener("click", () => { close(); setSample(!D.sample); });
       };
       draw();
     }, { label: "Trackers" });
@@ -357,7 +379,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     if (layout === "tracker") {
       const t = shareTracker(), th = themeOf(t, surf), others = pinned().filter((x) => x.id !== t.id).map((x) => ({ ...full(x), theme: themeOf(x, surf) }));
       const f = full(t);
-      return [S.drawYear({ main: f, others, theme: th, year, format, priv, cap: caption(t, f.stats), top: t.id === "learning" ? topCourse(evs, { ...yearSpan(), names }) : null }), `gradify-${t.id}-${year}.png`, `${t.name} · ${year}`];
+      return [S.drawYear({ main: f, others, theme: th, year, format, priv, cap: caption(t, f.stats), top: t.id === "learning" ? topCourse(evsNow(), { ...yearSpan(), names }) : null }), `gradify-${t.id}-${year}.png`, `${t.name} · ${year}`];
     }
     if (layout === "life") {
       let rows = pinned().map(full).filter((r) => r.stats.dots); if (!rows.length) rows = pinned().map(full);
@@ -388,6 +410,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
           const p = priv ?? privateByDefault(layout);
           made = await cardFor(layout, { format, priv: p });
           if (!made) { layout = "tracker"; made = await cardFor(layout, { format, priv: priv ?? privateByDefault(layout) }); }
+          // a card from the sample year says so on the image itself, so it can't pass for someone's real year
+          if (D.sample && made) { S.stampSample(made[0]); made = [made[0], `sample-${made[1]}`, `${made[2]} (sample)`]; }
           const [c, , ttl] = made, i = L.findIndex((x) => x.k === layout);
           box.innerHTML = `<div class="dt-shotwrap" data-swipe><img class="dt-shot ${format}" src="${c.toDataURL("image/png")}" alt="${esc(ttl)}" draggable="false">
               <span class="dt-pager" aria-hidden="true">${L.map((x, j) => `<i class="${j === i ? "on" : ""}"></i>`).join("")}</span></div>
@@ -397,7 +421,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
               <div class="dt-seg sm" role="radiogroup" aria-label="Background">${Object.entries(SURFACES).map(([k, s]) => `<button type="button" role="radio" aria-checked="${k === D.surface}" data-surface="${k}">${s.name}</button>`).join("")}</div>
               ${["receipt", "grade"].includes(layout) ? "" : `<label class="dt-switch"><span>Hide numbers</span><input type="checkbox" role="switch" data-priv ${p ? "checked" : ""}></label>`}</div>
             <div class="dt-shotacts"><button type="button" class="dt-btn" data-go-share>${icon("share")}Share</button><button type="button" class="dt-btn soft" data-go-save>${icon("upload")}Save image</button><button type="button" class="dt-x" data-close aria-label="Close">${icon("x")}</button></div>
-            <p class="dt-status" role="status"></p>`;
+            <p class="dt-status" role="status">${D.sample ? "Sample year: the card is marked as sample data." : ""}</p>`;
           box.setAttribute("style", el.style.cssText); box.dataset.dark = el.dataset.dark;
           if (focusSel) box.querySelector(focusSel)?.focus();
           wire();
@@ -414,7 +438,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
           sw.addEventListener("pointerup", (e) => { if (x0 == null) return; const dx = e.clientX - x0; x0 = null; if (Math.abs(dx) < 40) return; const i = L.findIndex((x) => x.k === layout), j = Math.max(0, Math.min(L.length - 1, i + (dx < 0 ? 1 : -1))); if (j !== i) go(L[j].k, "[data-swipe]"); });
           sw.tabIndex = 0; sw.setAttribute("aria-label", "Card preview. Use the left and right arrow keys to change layout");
           sw.addEventListener("keydown", (e) => { if (!["ArrowLeft", "ArrowRight"].includes(e.key)) return; e.preventDefault(); const i = L.findIndex((x) => x.k === layout), j = Math.max(0, Math.min(L.length - 1, i + (e.key === "ArrowRight" ? 1 : -1))); if (j !== i) go(L[j].k, "[data-swipe]"); });
-          const done = (how) => { const st = box.querySelector(".dt-status"); if (how === "cancelled" || !st) return; st.textContent = how === "shared" ? "Shared. Nice year." : "Saved. Nice year."; celebrate(box.querySelector(".dt-shotwrap")); };
+          const done = (how) => { const st = box.querySelector(".dt-status"); if (how === "cancelled" || !st) return; st.textContent = D.sample ? `${how === "shared" ? "Shared" : "Saved"}, marked as a sample.` : how === "shared" ? "Shared. Nice year." : "Saved. Nice year."; celebrate(box.querySelector(".dt-shotwrap")); };
           box.querySelector("[data-go-share]").addEventListener("click", async () => done(await S.shareCanvas(made[0], { file: made[1], title: made[2] })));
           box.querySelector("[data-go-save]").addEventListener("click", async () => done(await S.saveCanvas(made[0], made[1])));
         };
@@ -443,7 +467,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else if (ds.log) openLog(ds.log, ds.day || null);
     else if (ds.toggle) {
       // ticking sets the day; unticking clears it, or marks it "not done" when another section filled it in
-      const id = ds.toggle, day = checkDay || keyOf(now()), t = byId(id), on = (values(t).get(day) || 0) > 0, fed = Object.keys(feed[id]?.[day] || {}).length > 0;
+      const id = ds.toggle, day = checkDay || keyOf(now()), t = byId(id), on = (values(t).get(day) || 0) > 0, fed = Object.keys(feedNow()[id]?.[day] || {}).length > 0;
       logDay(t, day, on ? (fed ? NOT_DONE : 0) : (fed && D.logs[id]?.[day] === NOT_DONE ? 0 : 1)); el.querySelector(`[data-toggle="${CSS.escape(ds.toggle)}"]`)?.focus(); }
     else if (ds.cday) { checkDay = ds.cday; paint(); el.querySelector(`[data-cday="${ds.cday}"]`)?.focus(); }
     else if (ds.view) { D.view = ds.view; save(); paint(); el.querySelector(`[data-view="${ds.view}"]`)?.focus(); }
@@ -451,6 +475,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else if (ds.course != null) { course = Number(ds.course); paint(); el.querySelector(`[data-course="${ds.course}"]`)?.focus(); }
     else if (ds.settings) openSettings(ds.settings);
     else if ("manage" in ds) openManage();
+    else if (ds.sample) { setSample(ds.sample === "on"); el.querySelector(ds.sample === "on" ? "[data-sample=off]" : "[data-tab][aria-selected=true]")?.focus(); }
     else if ("new" in ds) openNew();
     else if (ds.year) { year = Number(ds.year); paint(); }
     else if (ds.week != null) { D.week = Number(ds.week); save(); paint(); el.querySelector(`[data-week="${ds.week}"]`)?.focus(); }
@@ -461,6 +486,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const fd = new FormData(f); D.grade = { subject: String(fd.get("subject") || "").slice(0, 40), current: fd.get("current"), weight: fd.get("weight"), target: fd.get("target") }; save();
     const out = el.querySelector(".dt-need"); if (out) out.innerHTML = needHtml();
   });
+  // ?sample (a link from a video, say) opens the preview, but only for someone with no year of their own yet
+  if (!D.sample && !hasOwnData() && new URLSearchParams(location.search).has("sample")) { D.sample = true; save(); }
   // dots sent by other sections (Gradify Fit, the app): repaint when they arrive, here or in another tab
   onDots((f) => { feed = f; if (el.isConnected) paint(); });
   paint();

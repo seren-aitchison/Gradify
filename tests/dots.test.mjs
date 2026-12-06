@@ -253,3 +253,20 @@ test("Undo puts a day back exactly as it was", async () => {
   assert.equal(restoreLog(logs, "workout", "2026-12-05", NOT_DONE).workout["2026-12-05"], NOT_DONE);
   assert.equal(logs.hours["2026-12-05"], 5, "the original is left alone");
 });
+
+test("the sample year: the same every time, nothing after today, and believable", async () => {
+  const { sampleYear } = await import("../kit/game/dots.js");
+  const a = sampleYear({ now: NOW }), b = sampleYear({ now: NOW });
+  assert.deepEqual(a, b, "the same day gives the same sample");
+  const days = Object.values(a.logs).flatMap((x) => Object.keys(x));
+  assert.ok(days.every((d) => d >= "2026-01-01" && d <= "2026-12-05"));
+  assert.ok(a.events.every((e) => e.t <= NOW && e.k !== "game" && e.course === null));
+  const hours = yearStats(yearGrid(dayValues(TRACKERS.hours, [], a.logs), TRACKERS.hours, { year: 2026, now: NOW }));
+  assert.ok(hours.share > .5 && hours.share < .95, `studies on most days, not all (${hours.share})`);
+  const may = Object.keys(a.logs.hours).filter((d) => d.slice(5, 7) === "05").length, aug = Object.keys(a.logs.hours).filter((d) => d.slice(5, 7) === "08").length;
+  assert.ok(may > aug, "exam season is busier than August");
+  const period = Object.keys(a.logs.period).sort(), starts = period.filter((d, i) => i === 0 || Date.parse(d) - Date.parse(period[i - 1]) > 864e5);
+  assert.ok(starts.length >= 11 && starts.length <= 13, "about every four weeks");
+  assert.ok(Object.values(a.logs).every((x) => Object.values(x).every((v) => v > 0)));
+  assert.ok(dayValues(TRACKERS.lessons, a.events).size > 150);
+});
