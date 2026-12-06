@@ -32,5 +32,12 @@
    "id": "pairsMatch",
    "text": "the bases pair consistently"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Understanding genetics"
+  }
  ]
 }

@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-dodo-story",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Extinction",
+ "title": "How the dodo died out",
+ "caption": "The dodo lived only on Mauritius, with no predators. Ships brought people, rats, pigs and dogs, which ate its eggs. By about 1662 none were left alive.",
+ "alt": "Three panels: two plump grey dodos with hooked beaks beside an egg; a sailing ship with a rat, a pig and a broken egg; a faded dodo crossed out in red.",
+ "description": [
+  "Mauritius: no predators.",
+  "Ships bring new predators.",
+  "About 1662: extinct."
+ ],
+ "template": "dodoStory",
+ "labels": [
+  "dodo",
+  "new predators",
+  "extinction"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "gone",
+   "text": "extinct before 1700"
+  }
+ ]
+}

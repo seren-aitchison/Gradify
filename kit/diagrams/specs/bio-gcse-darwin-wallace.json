@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-darwin-wallace",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Wallace and speciation",
+ "title": "Darwin, Wallace and the Origin",
+ "caption": "Darwin and Wallace reached natural selection separately. Their joint writings were presented in 1858, and Darwin published On the Origin of Species the following year, 1859.",
+ "alt": "Two figures labelled Darwin and Wallace, an arrow to a page of writing labelled 1858, then an arrow to a green book labelled Origin, 1859.",
+ "description": [
+  "Two scientists, one idea.",
+  "1858: joint writings.",
+  "1859: On the Origin of Species."
+ ],
+ "template": "darwinWallace",
+ "labels": [
+  "joint paper",
+  "On the Origin of Species"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "oneYearLater",
+   "text": "the book followed a year later"
+  }
+ ]
+}

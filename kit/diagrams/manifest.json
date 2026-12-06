@@ -86672,7 +86672,13 @@
   ],
   "course": "biology",
   "lesson": "DNA and the genome",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Understanding genetics"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -86685,6 +86691,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Understanding genetics",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -87157,7 +87168,13 @@
   ],
   "course": "biology",
   "lesson": "Genetic inheritance",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Understanding genetics"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -87170,6 +87187,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Understanding genetics",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -88127,7 +88149,13 @@
   ],
   "course": "biology",
   "lesson": "Evolution by natural selection",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Extinction"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -88140,6 +88168,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Extinction",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -88194,7 +88227,13 @@
   ],
   "course": "biology",
   "lesson": "Evolution by natural selection",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Darwin and the theory of evolution"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -88207,6 +88246,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Darwin and the theory of evolution",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -88326,7 +88370,13 @@
   ],
   "course": "biology",
   "lesson": "Evolution by natural selection",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Wallace and speciation"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -88339,6 +88389,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Wallace and speciation",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -88570,6 +88625,1356 @@
     "name": "the crop has many more grains",
     "ok": true,
     "detail": "muchBigger"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-bacteria-doubling": {
+  "title": "Bacteria multiply fast",
+  "caption": "A bacterium can divide about every 20 minutes. Starting from one: 2 after 20 minutes, 4 after 40, 8 after an hour. Fast reproduction lets bacteria evolve quickly.",
+  "alt": "Four groups of red rod-shaped bacteria with arrows between them: 1 at 0 minutes, 2 at 20, 4 at 40 and 8 at 60 minutes, with a clock.",
+  "description": [
+   "0 min: 1.",
+   "20 min: 2.",
+   "40 min: 4.",
+   "60 min: 8."
+  ],
+  "course": "biology",
+  "lesson": "Antibiotic-resistant bacteria",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antibiotic-resistant bacteria"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"bacteriaDoubling\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "eight after an hour",
+    "ok": true,
+    "detail": "eightAfterHour"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-darwin-voyage": {
+  "title": "Darwin's voyage",
+  "caption": "Darwin sailed round the world on HMS Beagle from 1831 to 1836. On the Galápagos Islands, off South America, he found finches with beaks suited to different foods: small seeds, insects, and large, hard seeds.",
+  "alt": "A stylised world map with a dashed route looping round the continents, a small sailing ship, and a cluster of dots marking the Galápagos Islands. Below, three finch heads: one with a short beak, one with a long thin beak, and one with a deep, strong beak.",
+  "description": [
+   "Voyage: 1831–1836.",
+   "Galápagos finches with different beaks."
+  ],
+  "course": "biology",
+  "lesson": "Darwin and the theory of evolution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Darwin and the theory of evolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"darwinVoyage\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the voyage lasted five years",
+    "ok": true,
+    "detail": "fiveYears"
+   },
+   {
+    "name": "three beak types",
+    "ok": true,
+    "detail": "threeBeaks"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-darwin-wallace": {
+  "title": "Darwin, Wallace and the Origin",
+  "caption": "Darwin and Wallace reached natural selection separately. Their joint writings were presented in 1858, and Darwin published On the Origin of Species the following year, 1859.",
+  "alt": "Two figures labelled Darwin and Wallace, an arrow to a page of writing labelled 1858, then an arrow to a green book labelled Origin, 1859.",
+  "description": [
+   "Two scientists, one idea.",
+   "1858: joint writings.",
+   "1859: On the Origin of Species."
+  ],
+  "course": "biology",
+  "lesson": "Wallace and speciation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Wallace and speciation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"darwinWallace\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the book followed a year later",
+    "ok": true,
+    "detail": "oneYearLater"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-dodo-story": {
+  "title": "How the dodo died out",
+  "caption": "The dodo lived only on Mauritius, with no predators. Ships brought people, rats, pigs and dogs, which ate its eggs. By about 1662 none were left alive.",
+  "alt": "Three panels: two plump grey dodos with hooked beaks beside an egg; a sailing ship with a rat, a pig and a broken egg; a faded dodo crossed out in red.",
+  "description": [
+   "Mauritius: no predators.",
+   "Ships bring new predators.",
+   "About 1662: extinct."
+  ],
+  "course": "biology",
+  "lesson": "Extinction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Extinction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"dodoStory\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "extinct before 1700",
+    "ok": true,
+    "detail": "gone"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-evo-tree": {
+  "title": "Reading an evolutionary tree",
+  "caption": "A tree from one common ancestor. Dogs branch off first; lions and cats share the most recent common ancestor, so they are most closely related. The sabre-tooth branch stops before today: it is extinct.",
+  "alt": "A branching tree drawn in black lines from a dot at the base. Three branches reach a dashed line marked today, topped by heads of a dog, a lion with a mane and a cat. A shorter branch ends below the line with a grey sabre-toothed head.",
+  "description": [
+   "Common ancestor at the base.",
+   "Lion and cat: closely related.",
+   "Sabre-tooth: extinct."
+  ],
+  "course": "biology",
+  "lesson": "Fossils and the evidence for evolution",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "New models of classification"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Fossils and the evidence for evolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: New models of classification",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"evoTree\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "one extinct branch",
+    "ok": true,
+    "detail": "oneExtinct"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-extinction-factors": {
+  "title": "Six causes of extinction",
+  "caption": "A species may become extinct because of a new predator, a new disease, a more successful competitor, habitat loss, climate change or a catastrophic event such as an asteroid strike.",
+  "alt": "Six panels: a predator chasing a mouse; green virus-like particles; two mice by one piece of food; a tree beside cut logs; a thermometer and a hot sun; an asteroid streaking towards the ground.",
+  "description": [
+   "Predators, disease, competition.",
+   "Habitat loss, climate change, catastrophes."
+  ],
+  "course": "biology",
+  "lesson": "Extinction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Extinction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"extinctionFactors\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "six factors",
+    "ok": true,
+    "detail": "six"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-fossil-layers": {
+  "title": "Rock layers and time",
+  "caption": "Rock layers build up over time, so deeper layers are older. The top layers hold fish and land animals, lower ones early fish and shelled animals, and the oldest layer only faint traces of soft-bodied life.",
+  "alt": "Four horizontal rock layers. Top: a fish and a four-legged animal. Next: small fish. Next: shells. Bottom, darkest: faint dashed traces. An arrow at the side points upwards, labelled time, from oldest to most recent.",
+  "description": [
+   "Top: most recent.",
+   "Bottom: oldest; few traces."
+  ],
+  "course": "biology",
+  "lesson": "Fossils and the evidence for evolution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Fossils and the evidence for evolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fossilLayers\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the oldest layer has the simplest life",
+    "ok": true,
+    "detail": "olderDeeper"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-fossil-types": {
+  "title": "Three ways fossils form",
+  "caption": "An insect in amber did not decay because there was no oxygen. A bone was replaced by minerals as it decayed. Footprints and a burrow are preserved traces.",
+  "alt": "Three panels: an orange lump of amber with an insect inside; layers of rock with a dark fossil skeleton; a slab of rock with four footprints above a winding burrow.",
+  "description": [
+   "No decay: amber.",
+   "Minerals replace bone.",
+   "Traces: footprints, burrows."
+  ],
+  "course": "biology",
+  "lesson": "Fossils and the evidence for evolution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Fossils and the evidence for evolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fossilTypes\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three ways",
+    "ok": true,
+    "detail": "threeWays"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-gene-timeline": {
+  "title": "How the gene theory developed",
+  "caption": "1860s: Mendel's pea experiments. 1880s: chromosomes seen during cell division. 1900s: genes placed on chromosomes. 1953: the structure of DNA. Many scientists built the gene theory.",
+  "alt": "A timeline with four points: a pea plant (1860s), a cell with chromosomes (1880s), a chromosome with coloured bands for genes (1900s), and a DNA double helix (1953).",
+  "description": [
+   "Mendel.",
+   "Chromosomes.",
+   "Genes on chromosomes.",
+   "DNA."
+  ],
+  "course": "biology",
+  "lesson": "Understanding genetics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Understanding genetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"geneTimeline\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "dates are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-lamarck-darwin": {
+  "title": "Lamarck and Darwin explain long necks",
+  "caption": "Lamarck thought a giraffe that stretched its neck during its life passed the longer neck to its young; this is wrong. Darwin: giraffes already vary in neck length; in a drought the short-necked ones starve, and the long-necked survivors pass on their alleles.",
+  "alt": "Left panel, marked wrong: a giraffe stretching up to leaves, then a young giraffe with a longer neck, with a question mark. Right panel: giraffes with short, medium and long necks, the short one crossed out, one reaching a tall tree; below, four long-necked giraffes.",
+  "description": [
+   "Lamarck: stretching in life, then inherited (wrong).",
+   "Darwin: variation; long necks survive; alleles passed on."
+  ],
+  "course": "biology",
+  "lesson": "Darwin and the theory of evolution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Darwin and the theory of evolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"lamarckDarwin\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "both ideas are shown",
+    "ok": true,
+    "detail": "twoIdeas"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-mendel-peas": {
+  "title": "Mendel's pea crosses",
+  "caption": "Mendel crossed tall and dwarf pea plants. All the first generation were tall, but in the second generation the dwarf form reappeared: 3 tall to 1 dwarf. The 'units' pass on unchanged.",
+  "alt": "A tall and a dwarf pea plant in pots, with a multiplication sign. An arrow to four tall plants labelled first generation. Below, three tall plants and one dwarf plant labelled second generation, 3 tall : 1 dwarf.",
+  "description": [
+   "Tall × dwarf.",
+   "First generation: all tall.",
+   "Second generation: 3 tall : 1 dwarf."
+  ],
+  "course": "biology",
+  "lesson": "Understanding genetics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Understanding genetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mendelPeas\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "3 : 1 ratio",
+    "ok": true,
+    "detail": "threeToOne"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-resistance-steps": {
+  "title": "How a resistant strain develops",
+  "caption": "1: one bacterium mutates and becomes resistant. 2: the antibiotic kills the rest. 3: the resistant one survives and multiplies. 4: the resistant strain spreads between people.",
+  "alt": "Four numbered panels with oval dishes of bacteria. One red bacterium among many green; green ones crossed out beside an antibiotic bottle; a dish full of red bacteria; two people with red bacteria passing between them.",
+  "description": [
+   "Mutation.",
+   "Antibiotic kills the rest.",
+   "Resistant strain multiplies.",
+   "It spreads."
+  ],
+  "course": "biology",
+  "lesson": "Antibiotic-resistant bacteria",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antibiotic-resistant bacteria"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"resistanceSteps\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "only one is resistant at first",
+    "ok": true,
+    "detail": "oneMutant"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-slow-acceptance": {
+  "title": "Why acceptance was slow",
+  "caption": "Darwin's theory was accepted only gradually: it challenged religious belief, there was too little evidence in 1859, and how characteristics are inherited wasn't understood for another 50 years.",
+  "alt": "Three panels: a church with a cross; a book with a magnifying glass and a question mark; a DNA ladder with a question mark.",
+  "description": [
+   "Challenged religious belief.",
+   "Not enough evidence yet.",
+   "Inheritance not understood."
+  ],
+  "course": "biology",
+  "lesson": "Darwin and the theory of evolution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Darwin and the theory of evolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"slowAcceptance\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three reasons",
+    "ok": true,
+    "detail": "threeReasons"
+   },
+   {
+    "name": "50-year gap",
+    "ok": true,
+    "detail": "fiftyYears"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-slow-resistance": {
+  "title": "Slowing antibiotic resistance",
+  "caption": "Don't prescribe antibiotics for viral or non-serious infections; complete the course; restrict the use of antibiotics in farming.",
+  "alt": "Three panels: a virus particle crossed out with a pill; a row of seven capsules, each ticked; a pig beside a crossed-out pill.",
+  "description": [
+   "Not for viruses.",
+   "Finish the course.",
+   "Restrict farm use."
+  ],
+  "course": "biology",
+  "lesson": "Antibiotic-resistant bacteria",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antibiotic-resistant bacteria"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"slowResistance\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three actions",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-speciation-steps": {
+  "title": "The steps of speciation",
+  "caption": "1: the sea splits one population of mice onto two islands (isolation). 2: each group has its own variation. 3: snow on one island and dark rock on the other select different alleles (natural selection). 4: pale and dark mice can no longer breed together: two species.",
+  "alt": "Four numbered panels, each showing two green islands in blue sea. Grey mice; then mixed shades on each island; then a white mouse by snowy peaks and a dark mouse by dark rock; then three white mice and three dark mice with a red cross between them.",
+  "description": [
+   "Isolation.",
+   "Variation.",
+   "Natural selection.",
+   "New species."
+  ],
+  "course": "biology",
+  "lesson": "Wallace and speciation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Wallace and speciation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"speciationSteps\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four steps",
+    "ok": true,
+    "detail": "fourSteps"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-warning-colours": {
+  "title": "Warning colouration",
+  "caption": "A striped wasp and a red, spotted poison frog advertise that they sting or are poisonous. A bird that has been stung learns to avoid them. Wallace explained these colours by natural selection.",
+  "alt": "A black and yellow striped wasp, a bright red frog with black spots and yellow eyes, and a blue bird with an arrow pointing away from them.",
+  "description": [
+   "Bright colours warn predators.",
+   "Predators learn to avoid them."
+  ],
+  "course": "biology",
+  "lesson": "Wallace and speciation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Wallace and speciation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"warningColours\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "predators avoid them",
+    "ok": true,
+    "detail": "avoided"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-binomial-names": {
+  "title": "Binomial names",
+  "caption": "Lion, tiger and leopard share the genus Panthera: Panthera leo, Panthera tigris, Panthera pardus. The pet cat is Felis catus, a different genus. The genus comes first with a capital letter; the species second.",
+  "alt": "Four cat faces with their scientific names below: a lion, a striped tiger and a spotted leopard inside a dashed box labelled same genus, Panthera; a grey pet cat outside it.",
+  "description": [
+   "Genus first, then species.",
+   "Same genus: closely related."
+  ],
+  "course": "biology",
+  "lesson": "Classification and the Linnaean system",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Classification and the Linnaean system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"binomialNames\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three share Panthera",
+    "ok": true,
+    "detail": "threeShareGenus"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-classify-evidence": {
+  "title": "Evidence for classifying",
+  "caption": "Linnaeus classified by external features. Better microscopes later showed structures inside cells, and chemical analysis of DNA showed which organisms are really closely related.",
+  "alt": "Three panels: a magnifying glass over a moth; a microscope beside a cell with a nucleus; three rows of coloured DNA base letters, the top two nearly identical.",
+  "description": [
+   "External features.",
+   "Microscopes: inside cells.",
+   "Chemical analysis: DNA."
+  ],
+  "course": "biology",
+  "lesson": "Classification and the Linnaean system",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "New models of classification"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Classification and the Linnaean system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: New models of classification",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"classifyEvidence\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "chemical analysis came last",
+    "ok": true,
+    "detail": "chemicalLast"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-linnaeus-levels": {
+  "title": "From kingdom to species",
+  "caption": "The seven Linnaean levels, narrowing down to the lion: kingdom Animalia, phylum Chordata, class Mammalia, order Carnivora, family Felidae, genus Panthera, species Panthera leo. Each level holds fewer, more similar organisms.",
+  "alt": "Seven stacked bars, each narrower than the one above, like a funnel. The top bar shows a fish, a moth, a worm, a bird, a mouse, a dog and a lion; lower bars show fewer animals, ending with only the lion.",
+  "description": [
+   "Kingdom: all animals.",
+   "Down through phylum, class, order, family, genus.",
+   "Species: lions only."
+  ],
+  "course": "biology",
+  "lesson": "Classification and the Linnaean system",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Classification and the Linnaean system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"linnaeusLevels\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "seven levels",
+    "ok": true,
+    "detail": "seven"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-three-domains": {
+  "title": "The three domains",
+  "caption": "Carl Woese's three domains: archaea, often in extreme places such as hot springs; bacteria, the true bacteria; and eukaryota, organisms with a nucleus: protists, fungi, plants and animals.",
+  "alt": "Three panels: orange cells above a steaming hot spring; green rod-shaped bacteria with tails; a single cell with a nucleus, a mushroom, a plant and a mouse.",
+  "description": [
+   "Archaea.",
+   "Bacteria.",
+   "Eukaryota."
+  ],
+  "course": "biology",
+  "lesson": "New models of classification",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: New models of classification"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"threeDomains\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three domains",
+    "ok": true,
+    "detail": "three"
    },
    {
     "name": "the picture makes at least one checked claim",

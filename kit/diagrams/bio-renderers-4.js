@@ -2994,6 +2994,519 @@ T.adultCloning = (() => {
   };
 })();
 
+// ================================================================== 4.6.3 the development of understanding of genetics and evolution
+const GIRAFFE = "#e9b949";
+const giraffeG = (x, y, neck = 50, s = 1, col = GIRAFFE) => {
+  let o = [-14, -6, 8, 16].map((dx) => P(`M${x + dx * s} ${y - 30 * s} L${x + dx * s} ${y}`, { stroke: C.ink, w: 2.4 * s })).join("");
+  o += E(x, y - 36 * s, 24 * s, 11 * s, { fill: col, stroke: C.ink, w: 1.3 });
+  const nx = x + 18 * s, ny = y - 40 * s, hx = nx + 8 * s, hy = ny - neck * s;
+  o += P(`M${nx - 4 * s} ${ny} L${hx - 4 * s} ${hy} L${hx + 4 * s} ${hy} L${nx + 6 * s} ${ny + 2 * s} Z`, { fill: col, stroke: C.ink, w: 1.3 });
+  o += E(hx + 6 * s, hy - 2 * s, 10 * s, 5 * s, { fill: col, stroke: C.ink, w: 1.3 }) + P(`M${hx - 1 * s} ${hy - 6 * s} l0 ${-6 * s} M${hx + 3 * s} ${hy - 6 * s} l0 ${-6 * s}`, { stroke: C.ink, w: 1.4 }) + E(hx + 4 * s, hy - 3 * s, 1.4 * s, 1.4 * s, { fill: C.ink, stroke: "none", w: 0 });
+  for (const [dx, dy] of [[-12, -38], [0, -32], [10, -40]]) o += E(x + dx * s, y + dy * s, 3.5 * s, 3 * s, { fill: "#92400e", op: 0.7, stroke: "none", w: 0 });
+  return o;
+};
+const treeG = (x, y, h = 120, w = 46) => R(x - 5, y - h * 0.55, 10, h * 0.55, { fill: SOIL, op: 0.8, stroke: C.ink, w: 1.1 }) + E(x, y - h * 0.7, w, h * 0.32, { fill: GREEN, op: 0.45, stroke: C.ink, w: 1.2 });
+const bookG = (x, y, w = 30, h = 40, col = C.a1) => R(x - w / 2, y - h / 2, w, h, { fill: col, op: 0.5, stroke: C.ink, w: 1.3 }, 2) + P(`M${x - w / 2 + 4} ${y - h / 2} L${x - w / 2 + 4} ${y + h / 2}`, { stroke: C.ink, w: 1 });
+const bactG = (x, y, col = C.a4, s = 1, op = 0.35) => E(x, y, 11 * s, 6 * s, { fill: col, op, stroke: col === C.a4 ? C.a4 : C.ink, w: 1.1 });
+
+// ------------------------------------------------------------------ Lamarck versus Darwin
+T.lamarckDarwin = (() => {
+  const G = { lamarckInherits: true, darwinSelectsExisting: true };
+  return {
+    w: 600, h: 300,
+    parts: { "stretching": "Lamarck: a giraffe stretches its neck during its life, and he thought the longer neck was then inherited.", variation: "Darwin: giraffes already vary in neck length.", survive: "Darwin: in a drought, long-necked giraffes reach more leaves, survive and breed." },
+    facts: { twoIdeas: () => G.lamarckInherits && G.darwinSelectsExisting },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(6, 10, 220, 280, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(232, 10, 362, 280, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      t.push([116, 30, "Lamarck's idea (wrong)", { size: 12, weight: 700, fill: RED }], [413, 30, "Darwin's natural selection", { size: 12, weight: 700, fill: GREEN }]);
+      s += E(140, 48, 50, 14, { fill: GREEN, op: 0.45, stroke: C.ink, w: 1 }) + P("M190 48 L216 44", { stroke: SOIL, w: 3 }) + part("stretching", this.parts.stretching, giraffeG(60, 150, 50, 0.85)) + P("M88 76 l0 -14 M84 66 l4 -6 l4 6", { stroke: C.a2, w: 1.6 });
+      s += AR(60, 168, 60, 192, C.soft, 1.4) + giraffeG(60, 270, 64, 0.65);
+      t.push([92, 162, "stretches in its life", { size: 10 }], [122, 236, "young born with", { size: 10, anchor: "start" }], [122, 250, "long necks?", { size: 10, anchor: "start" }]);
+      s += part("variation", this.parts.variation, giraffeG(270, 150, 30, 0.7) + giraffeG(330, 150, 48, 0.7) + giraffeG(390, 150, 62, 0.7));
+      s += treeG(560, 150, 110, 26) + AR(430, 110, 462, 110, C.soft, 1.4) + giraffeG(486, 150, 62, 0.7) + P("M262 96 L292 132 M292 96 L262 132", { stroke: RED, w: 2 });
+      s += AR(413, 168, 413, 192, C.soft, 1.4) + part("survive", this.parts.survive, giraffeG(300, 266, 62, 0.6) + giraffeG(360, 266, 64, 0.6) + giraffeG(420, 266, 60, 0.6) + giraffeG(480, 266, 66, 0.6));
+      t.push([330, 164, "short necks starve in a drought", { size: 10 }], [413, 284, "the survivors pass on long-neck alleles", { size: 10 }]);
+      m.push(["stretching", 70, 108, "L"], ["variation", 330, 54, "T"], ["survive", 470, 190, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ Darwin's voyage and finches
+T.darwinVoyage = (() => {
+  const G = { years: 5, finches: 3 };
+  return {
+    w: 600, h: 290,
+    parts: { "HMS Beagle": "Darwin sailed round the world on HMS Beagle, 1831 to 1836.", "Galápagos Islands": "Islands off South America where each island had its own kinds of finch and tortoise.", finches: "Finches with beaks suited to different foods: seeds, insects, cactus." },
+    facts: { fiveYears: () => G.years === 5, threeBeaks: () => G.finches === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(6, 10, 588, 200, { fill: BLUE, op: 0.08, stroke: C.soft, w: 1 }, 8);
+      const land = [["M60 40 Q120 30 150 60 Q140 90 110 100 Q70 90 60 40 Z"], ["M170 90 Q200 80 210 120 Q200 170 180 190 Q160 150 170 90 Z"], ["M270 30 Q320 20 340 50 Q330 70 300 80 Q280 60 270 30 Z"], ["M300 90 Q340 80 350 120 Q330 160 310 150 Q290 120 300 90 Z"], ["M390 40 Q470 20 520 60 Q500 90 440 90 Q400 70 390 40 Z"], ["M490 130 Q540 120 560 150 Q530 170 500 160 Z"]];
+      land.forEach(([d]) => (s += P(d, { fill: GREEN, op: 0.3, stroke: C.ink, w: 1 })));
+      s += P("M290 70 Q250 110 200 104 Q150 120 140 150 Q150 190 190 196 Q120 130 110 110 Q60 140 40 110 M300 150 Q360 180 520 170 Q560 140 560 110 Q440 120 360 100 Q320 80 290 70", { stroke: C.a2, w: 1.6, dash: "5 4" });
+      s += part("Galápagos Islands", this.parts["Galápagos Islands"], E(132, 122, 4, 3, { fill: C.ink, stroke: "none", w: 0 }) + E(140, 128, 3, 2, { fill: C.ink, stroke: "none", w: 0 }) + E(127, 130, 3, 2, { fill: C.ink, stroke: "none", w: 0 }));
+      s += part("HMS Beagle", this.parts["HMS Beagle"], P("M374 152 L414 152 L406 162 L382 162 Z", { fill: SOIL, stroke: C.ink, w: 1.1 }) + P("M394 152 L394 126 L408 146 Z M390 152 L390 132 L378 148 Z", { fill: WHITE, stroke: C.ink, w: 1 }));
+      const finch = (x, beak, label) => E(x, 250, 18, 14, { fill: "#a16207", op: 0.45, stroke: C.ink, w: 1.2 }) + E(x + 6, 246, 2, 2, { fill: C.ink, stroke: "none", w: 0 }) + P(beak(x), { fill: "#57534e", stroke: C.ink, w: 1 });
+      s += part("finches", this.parts.finches, finch(200, (x) => `M${x + 16} 244 L${x + 32} 250 L${x + 16} 256 Z`) + finch(300, (x) => `M${x + 16} 246 L${x + 42} 251 L${x + 16} 254 Z`) + finch(400, (x) => `M${x + 15} 240 Q${x + 34} 250 ${x + 15} 262 Z`));
+      t.push([210, 278, "small seeds", { size: 10 }], [312, 278, "insects", { size: 10 }], [410, 278, "large, hard seeds", { size: 10 }], [480, 196, "1831–1836", { size: 10, fill: C.soft }]);
+      m.push(["Galápagos Islands", 130, 126, "L"], ["HMS Beagle", 394, 128, "T"], ["finches", 200, 236, "L"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ why the theory was accepted slowly
+T.slowAcceptance = (() => {
+  const G = { reasons: 3, gapYears: 50 };
+  return {
+    w: 600, h: 230,
+    parts: { religion: "It challenged the belief that God made every animal and plant.", evidence: "In 1859 there was too little evidence to convince many scientists.", inheritance: "How characteristics are inherited wasn't understood until about 50 years later." },
+    facts: { threeReasons: () => G.reasons === 3, fiftyYears: () => G.gapYears === 50 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      [6, 204, 402].forEach((x) => (s += R(x, 10, 192, 210, { fill: C.panel, stroke: C.soft, w: 1 }, 8)));
+      s += part("religion", this.parts.religion, P("M60 170 L60 100 L102 70 L144 100 L144 170 Z", { fill: WHITE, stroke: C.ink, w: 1.4 }) + P("M102 70 L102 40 M92 50 L112 50", { stroke: C.ink, w: 2 }) + R(92, 136, 20, 34, { fill: SOIL, op: 0.5, stroke: C.ink, w: 1 }, 8));
+      s += part("evidence", this.parts.evidence, bookG(270, 120, 44, 60, C.a1) + E(330, 110, 22, 22, { fill: "none", stroke: C.ink, w: 2.4 }) + P("M346 126 L366 146", { stroke: C.ink, w: 4 }) + text(330, 112, "?", { size: 18, weight: 700 }));
+      let dna = ""; for (let i = 0; i < 9; i++) { const y = 60 + i * 12, dx = 16 * Math.sin(i * 0.8); dna += E(480 + dx, y, 3.5, 3.5, { fill: C.a1, stroke: "none", w: 0 }) + E(520 - dx, y, 3.5, 3.5, { fill: C.a2, stroke: "none", w: 0 }) + P(`M${480 + dx} ${y} L${520 - dx} ${y}`, { stroke: C.soft, w: 1 }); }
+      s += part("inheritance", this.parts.inheritance, dna + text(546, 100, "?", { size: 22, weight: 700 }));
+      t.push([102, 192, "challenged religious belief", { size: 10.5 }], [300, 192, "not enough evidence yet", { size: 10.5 }], [300, 206, "in 1859", { size: 10, fill: C.soft }], [498, 192, "inheritance not understood", { size: 10.5 }], [498, 206, "for another 50 years", { size: 10, fill: C.soft }]);
+      m.push(["religion", 102, 30, "T"], ["evidence", 300, 30, "T"], ["inheritance", 498, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ Darwin and Wallace publish
+T.darwinWallace = (() => {
+  const G = { joint: 1858, origin: 1859 };
+  return {
+    w: 560, h: 230,
+    parts: { "joint paper": "Darwin and Wallace's ideas were presented together in 1858.", "On the Origin of Species": "Darwin's book, published the following year, 1859." },
+    facts: { oneYearLater: () => G.origin - G.joint === 1 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += personG(70, 110, { s: 1.4, fill: "#e7e5e4" }) + personG(170, 110, { s: 1.4, fill: "#d6d3d1" });
+      t.push([70, 150, "Darwin", { size: 11, weight: 700 }], [170, 150, "Wallace", { size: 11, weight: 700 }], [120, 168, "reached the same idea separately", { size: 10, fill: C.soft }]);
+      s += AR(204, 100, 254, 100, C.soft, 1.4) + part("joint paper", this.parts["joint paper"], R(266, 70, 46, 60, { fill: WHITE, stroke: C.ink, w: 1.3 }, 2) + [80, 90, 100, 110, 120].map((y) => P(`M274 ${y} L304 ${y}`, { stroke: C.soft, w: 1.2 })).join(""));
+      s += AR(322, 100, 372, 100, C.soft, 1.4) + part("On the Origin of Species", this.parts["On the Origin of Species"], bookG(420, 100, 54, 74, "#166534") + text(422, 96, "Origin", { size: 10, weight: 700, fill: WHITE }) + text(422, 110, "1859", { size: 9.5, fill: WHITE }));
+      t.push([289, 150, "1858", { size: 11, weight: 700 }], [420, 150, "1859", { size: 11, weight: 700 }]);
+      m.push(["joint paper", 289, 52, "T"], ["On the Origin of Species", 420, 52, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ warning colouration
+T.warningColours = (() => {
+  const G = { avoided: true };
+  return {
+    w: 560, h: 220,
+    parts: { "warning colours": "Bright colours that advertise a sting, a bad taste or poison.", predator: "A bird that has been stung once learns to avoid the pattern." },
+    facts: { avoided: () => G.avoided },
+    draw() {
+      let s = ""; const m = [], t = [];
+      let wasp = E(110, 110, 34, 16, { fill: YELLOW, stroke: C.ink, w: 1.3 }); [96, 112, 128].forEach((x) => (wasp += R(x - 4, 95, 8, 30, { fill: C.ink, op: 0.85, stroke: "none", w: 0 })));
+      wasp += E(66, 106, 12, 12, { fill: C.ink, op: 0.85, stroke: "none", w: 0 }) + P("M144 110 L156 110", { stroke: C.ink, w: 2 }) + E(100, 86, 18, 8, { fill: BLUE, op: 0.15, stroke: C.soft, w: 1 }) + E(122, 86, 18, 8, { fill: BLUE, op: 0.15, stroke: C.soft, w: 1 });
+      let frog = E(300, 120, 36, 24, { fill: RED, op: 0.85, stroke: C.ink, w: 1.3 }); [[284, 110], [306, 126], [318, 108], [290, 132]].forEach(([x, y]) => (frog += E(x, y, 5, 4, { fill: C.ink, stroke: "none", w: 0 }))); frog += E(282, 98, 7, 7, { fill: YELLOW, stroke: C.ink, w: 1 }) + E(318, 98, 7, 7, { fill: YELLOW, stroke: C.ink, w: 1 });
+      s += part("warning colours", this.parts["warning colours"], wasp + frog);
+      s += part("predator", this.parts.predator, E(470, 110, 30, 20, { fill: C.a1, op: 0.4, stroke: C.ink, w: 1.3 }) + E(446, 92, 14, 13, { fill: C.a1, op: 0.4, stroke: C.ink, w: 1.3 }) + P("M434 90 L420 94 L434 98 Z", { fill: YELLOW, stroke: C.ink, w: 1 }) + E(444, 88, 2, 2, { fill: C.ink, stroke: "none", w: 0 }));
+      s += P("M410 70 L380 70 M380 70 l8 -6 M380 70 l8 6", { stroke: C.ink, w: 1.4 }) + P("M360 50 L400 90 M400 50 L360 90", { stroke: RED, w: 0 });
+      t.push([110, 160, "wasp: stings", { size: 10.5 }], [300, 172, "poison frog", { size: 10.5 }], [470, 160, "bird learns to avoid them", { size: 10.5 }], [280, 204, "Wallace explained these colours by natural selection", { size: 10.5, fill: C.soft }]);
+      m.push(["warning colours", 200, 40, "T"], ["predator", 470, 40, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the steps of speciation
+T.speciationSteps = (() => {
+  const NX = [6, 204], NY = [6, 172], PW = 190, PH = 160;
+  const G = { steps: ["isolation", "variation", "natural selection", "new species"] };
+  return {
+    w: 400, h: 338,
+    parts: { isolation: "A barrier such as a rising sea splits one population into two.", variation: "Each population has its own range of alleles.", "natural selection": "Different conditions favour different alleles in each population.", "new species": "Eventually the two can't interbreed to produce fertile offspring." },
+    facts: { fourSteps: () => G.steps.length === 4 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const O = (i) => [NX[i % 2], NY[Math.floor(i / 2)]];
+      for (let i = 0; i < 4; i++) { const [x, y] = O(i); s += pnlR(x, y, PW, PH) + R(x + 14, y + 40, PW - 28, 70, { fill: BLUE, op: 0.18, stroke: "none", w: 0 }, 6); t.push(stepNo(x, y, i + 1)); }
+      const isl = (x, y, w) => E(x, y, w, 22, { fill: "#d9f99d", op: 0.9, stroke: C.ink, w: 1.1 });
+      let [x, y] = O(0);
+      s += part("isolation", this.parts.isolation, isl(x + 58, y + 76, 40) + isl(x + 136, y + 76, 40) + R(x + 92, y + 66, 10, 20, { fill: BLUE, op: 0.45, stroke: "none", w: 0 }));
+      s += mouseG(x + 54, y + 74, "#a8a29e", 0.6) + mouseG(x + 132, y + 74, "#78716c", 0.6);
+      m.push(["isolation", x + 95, y + 30, "T"]); t.push(...capR(x + 95, y + 128, "the sea splits", "one population into two"));
+      [x, y] = O(1);
+      s += isl(x + 50, y + 76, 36) + isl(x + 140, y + 76, 36) + part("variation", this.parts.variation, ["#d6d3d1", "#78716c", "#a8a29e"].map((c, i) => mouseG(x + 36 + i * 14, y + 70 + (i % 2) * 8, c, 0.45)).join("") + ["#57534e", "#d6d3d1", "#a8a29e"].map((c, i) => mouseG(x + 126 + i * 14, y + 70 + (i % 2) * 8, c, 0.45)).join(""));
+      m.push(["variation", x + 95, y + 30, "T"]); t.push(...capR(x + 95, y + 128, "each group varies", "in its own way"));
+      [x, y] = O(2);
+      s += isl(x + 50, y + 76, 36) + P(`M${x + 30} ${y + 70} l6 -10 l6 10 M${x + 52} ${y + 66} l6 -10 l6 10`, { fill: WHITE, stroke: C.ink, w: 1 }) + isl(x + 140, y + 76, 36) + R(x + 120, y + 66, 40, 10, { fill: "#57534e", op: 0.5, stroke: "none", w: 0 }, 3);
+      s += part("natural selection", this.parts["natural selection"], mouseG(x + 50, y + 82, "#f5f5f4", 0.45) + mouseG(x + 140, y + 82, "#44403c", 0.45));
+      m.push(["natural selection", x + 95, y + 30, "T"]); t.push(...capR(x + 95, y + 128, "different conditions", "select different alleles"));
+      [x, y] = O(3);
+      s += isl(x + 50, y + 76, 36) + isl(x + 140, y + 76, 36) + part("new species", this.parts["new species"], [0, 1, 2].map((i) => mouseG(x + 36 + i * 14, y + 74, "#f5f5f4", 0.45) + mouseG(x + 126 + i * 14, y + 74, "#44403c", 0.45)).join(""));
+      s += P(`M${x + 86} ${y + 62} L${x + 104} ${y + 80} M${x + 104} ${y + 62} L${x + 86} ${y + 80}`, { stroke: RED, w: 2.2 });
+      m.push(["new species", x + 95, y + 30, "T"]); t.push(...capR(x + 95, y + 128, "they can no longer", "breed together: two species"));
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ Mendel's peas
+T.mendelPeas = (() => {
+  const G = { f2: { tall: 3, dwarf: 1 } };
+  return {
+    w: 600, h: 290,
+    parts: { tall: "A pure-breeding tall pea plant.", dwarf: "A pure-breeding dwarf pea plant.", units: "Mendel's 'units' (genes) pass on unchanged: dwarfness hides in the first generation and reappears in the next." },
+    facts: { threeToOne: () => G.f2.tall / G.f2.dwarf === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const pea = (x, y, h) => potG(x, y, 30, 22) + plantG(x, y, h, 0.8) + E(x + 8, y - h * 0.6, 4, 3, { fill: FLESH, op: 0.8, stroke: "none", w: 0 });
+      s += part("tall", this.parts.tall, pea(80, 120, 90)) + text(130, 90, "×", { size: 20, weight: 700 }) + part("dwarf", this.parts.dwarf, pea(180, 120, 40));
+      t.push([130, 160, "parents", { size: 11, weight: 700 }]);
+      s += AR(220, 100, 260, 100, C.soft, 1.4); [290, 330, 370, 410].forEach((x) => (s += pea(x, 120, 90)));
+      t.push([350, 160, "first generation: all tall", { size: 11, weight: 700 }]);
+      s += AR(350, 168, 350, 192, C.soft, 1.4);
+      let f2 = ""; [[230, 90], [290, 90], [350, 90], [410, 40]].forEach(([x, h]) => (f2 += pea(x, 260, h)));
+      s += part("units", this.parts.units, f2);
+      t.push([110, 224, "second generation:", { size: 11, weight: 700 }], [110, 240, "3 tall : 1 dwarf", { size: 11 }]);
+      m.push(["tall", 80, 18, "T"], ["dwarf", 180, 62, "T"], ["units", 420, 222, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the gene theory develops
+T.geneTimeline = (() => {
+  const G = { dates: [1866, 1880, 1903, 1953] };
+  return {
+    w: 600, h: 230,
+    parts: { Mendel: "Mid-1800s: Mendel's breeding experiments with peas; inherited 'units'.", chromosomes: "Late 1800s: chromosomes seen behaving in particular ways as cells divide.", genes: "Early 1900s: 'units' and chromosomes behave alike, so the units (genes) must be on chromosomes.", DNA: "1953: the structure of DNA worked out, then how genes work." },
+    facts: { inOrder: () => G.dates.every((d, i) => !i || d > G.dates[i - 1]) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += AR(20, 170, 584, 170, C.ink, 2);
+      const X = [80, 225, 370, 515];
+      G.dates.forEach((d, i) => { s += P(`M${X[i]} 164 L${X[i]} 176`, { stroke: C.ink, w: 1.4 }); t.push([X[i], 194, ["1860s", "1880s", "1900s", "1953"][i], { size: 11, weight: 700 }]); });
+      s += part("Mendel", this.parts.Mendel, potG(80, 140, 30, 20) + plantG(80, 140, 60, 0.8) + E(90, 100, 6, 6, { fill: GREEN, op: 0.6, stroke: C.ink, w: 1 }));
+      s += part("chromosomes", this.parts.chromosomes, cellG(225, 110, 34) + chromoG(212, 100, 14, C.a1) + chromoG(238, 120, 14, C.a2) + chromoG(214, 124, 10, C.a1) + chromoG(236, 98, 10, C.a2));
+      s += part("genes", this.parts.genes, R(360, 60, 20, 90, { fill: C.a1, op: 0.35, stroke: C.ink, w: 1.2 }, 10) + [72, 96, 118, 134].map((y, i) => R(360, y, 20, 8, { fill: [RED, YELLOW, GREEN, BLUE][i], op: 0.8, stroke: "none", w: 0 })).join(""));
+      let dna = ""; for (let i = 0; i < 9; i++) { const y = 66 + i * 10, dx = 14 * Math.sin(i * 0.8); dna += P(`M${500 + dx} ${y} L${530 - dx} ${y}`, { stroke: C.soft, w: 1 }) + E(500 + dx, y, 3, 3, { fill: C.a1, stroke: "none", w: 0 }) + E(530 - dx, y, 3, 3, { fill: C.a2, stroke: "none", w: 0 }); }
+      s += part("DNA", this.parts.DNA, dna);
+      t.push([300, 218, "the work of many scientists built the gene theory", { size: 10.5, fill: C.soft }]);
+      m.push(["Mendel", 80, 40, "T"], ["chromosomes", 225, 40, "T"], ["genes", 370, 40, "T"], ["DNA", 515, 40, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ three ways fossils form
+T.fossilTypes = (() => {
+  const G = { ways: 3 };
+  return {
+    w: 600, h: 240,
+    parts: { "no decay": "Parts that didn't decay because conditions for decay were missing: an insect trapped in amber, with no oxygen.", minerals: "Bone replaced by minerals as it slowly decayed, leaving a rock copy.", traces: "Traces left behind: footprints, burrows and rootlet traces." },
+    facts: { threeWays: () => G.ways === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      [6, 204, 402].forEach((x) => (s += R(x, 10, 192, 220, { fill: C.panel, stroke: C.soft, w: 1 }, 8)));
+      s += part("no decay", this.parts["no decay"], P("M60 70 Q102 40 146 76 Q158 130 112 160 Q60 160 52 116 Z", { fill: "#f59e0b", op: 0.55, stroke: "#b45309", w: 1.6 }) + E(102, 108, 14, 6, { fill: C.ink, op: 0.75, stroke: "none", w: 0 }) + E(96, 98, 10, 5, { fill: WHITE, op: 0.6, stroke: C.ink, w: 0.8 }) + E(110, 98, 10, 5, { fill: WHITE, op: 0.6, stroke: C.ink, w: 0.8 }) + P("M90 112 l-8 8 M100 114 l-2 10 M112 114 l6 8", { stroke: C.ink, w: 1 }));
+      let rock = ""; [50, 80, 110, 140, 170].forEach((y, i) => (rock += R(216, y, 168, 30, { fill: ["#d6d3d1", "#a8a29e", "#c4b5a5", "#a8a29e", "#d6d3d1"][i], op: 0.7, stroke: "none", w: 0 })));
+      s += rock + part("minerals", this.parts.minerals, P("M240 126 Q260 116 300 122 Q340 118 360 128 M300 122 L290 104 L276 96 M300 122 L314 104 L326 98 M260 120 l-10 -14 M344 124 l10 -14", { stroke: "#57534e", w: 4 }) + E(372, 128, 10, 8, { fill: "#57534e", op: 0.9, stroke: "none", w: 0 }));
+      let tr = R(414, 140, 168, 70, { fill: "#c4b5a5", op: 0.6, stroke: "none", w: 0 });
+      [[440, 70], [480, 96], [520, 70], [560, 96]].forEach(([x, y]) => (tr += E(x, y, 10, 14, { fill: "#78716c", op: 0.7, stroke: C.ink, w: 1 }) + [-8, 0, 8].map((dx) => E(x + dx, y - 18, 3, 4, { fill: "#78716c", op: 0.7, stroke: "none", w: 0 })).join("")));
+      tr += P("M430 150 Q470 190 520 160 Q560 140 570 196", { stroke: "#57534e", w: 6, op: 0.7 });
+      s += R(414, 50, 168, 90, { fill: "#e7d3b0", op: 0.6, stroke: "none", w: 0 }) + part("traces", this.parts.traces, tr);
+      t.push([102, 192, "insect in amber", { size: 10.5 }], [102, 208, "no oxygen, so no decay", { size: 10, fill: C.soft }], [300, 214, "bone replaced by minerals", { size: 10.5 }], [498, 222, "footprints and a burrow", { size: 10.5 }]);
+      m.push(["no decay", 102, 30, "T"], ["minerals", 300, 30, "T"], ["traces", 498, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ rock layers record change
+T.fossilLayers = (() => {
+  const G = { layers: ["fish and land animals", "early fish", "shelled sea animals", "simple cells?"] };
+  return {
+    w: 560, h: 290,
+    parts: { "younger rock": "Layers near the top formed most recently.", "older rock": "Deeper layers are older; the oldest hold few or no fossils.", "soft-bodied": "Early soft-bodied life left few traces, and many were destroyed by geological activity." },
+    facts: { olderDeeper: () => G.layers.at(-1).startsWith("simple") },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const cols = ["#e7d3b0", "#d6c49a", "#c4b5a5", "#a8a29e"];
+      cols.forEach((c, i) => (s += R(60, 20 + i * 64, 300, 64, { fill: c, op: 0.8, stroke: C.ink, w: 1 })));
+      s += part("younger rock", this.parts["younger rock"], fishG(130, 52, C.a1, null, 0.8) + E(240, 50, 26, 10, { fill: "#78716c", op: 0.7, stroke: C.ink, w: 1 }) + [-18, -6, 6, 18].map((dx) => P(`M${240 + dx} 58 l0 12`, { stroke: C.ink, w: 1.6 })).join(""));
+      s += fishG(150, 116, C.a5, null, 0.6) + fishG(260, 120, C.a5, null, 0.5);
+      for (const x of [110, 200, 290]) s += P(`M${x - 14} 190 Q${x} 160 ${x + 14} 190 Z`, { fill: "#a16207", op: 0.5, stroke: C.ink, w: 1 }) + P(`M${x} 190 L${x} 168 M${x - 7} 190 L${x - 4} 172 M${x + 7} 190 L${x + 4} 172`, { stroke: C.ink, w: 0.8 });
+      s += part("soft-bodied", this.parts["soft-bodied"], P("M150 230 q20 -10 40 0 M250 244 q14 -8 30 0", { stroke: C.soft, w: 1.4, dash: "3 3" }));
+      s += part("older rock", this.parts["older rock"], R(60, 212, 300, 64, { fill: "none", stroke: "none", w: 0 }));
+      s += AR(400, 270, 400, 30, C.ink, 2);
+      t.push([420, 34, "most recent", { size: 10.5, anchor: "start" }], [420, 270, "oldest", { size: 10.5, anchor: "start" }], [420, 150, "time", { size: 11, weight: 700, anchor: "start" }]);
+      m.push(["younger rock", 60, 40, "L"], ["older rock", 60, 260, "L"], ["soft-bodied", 170, 228, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ an evolutionary tree
+T.evoTree = (() => {
+  const G = { tips: ["lion", "cat", "dog", "sabre-tooth"], extinct: ["sabre-tooth"] };
+  return {
+    w: 560, h: 300,
+    parts: { "common ancestor": "The shared ancestor of every organism on the tree.", extinct: "A branch that ends before the present: known only from fossils.", "closely related": "Lions and cats share a recent common ancestor, so they are closely related." },
+    facts: { oneExtinct: () => G.extinct.length === 1 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += P("M280 260 L280 220 M120 220 L420 220 M120 220 L120 70 M420 220 L420 150 M360 150 L480 150 M360 150 L360 70 M480 150 L480 70 M250 220 L250 120", { stroke: C.ink, w: 3 });
+      s += P("M40 60 L520 60", { stroke: C.soft, w: 1, dash: "4 3" });
+      t.push([520, 52, "today", { size: 10, fill: C.soft }]);
+      s += part("common ancestor", this.parts["common ancestor"], E(280, 260, 6, 6, { fill: C.ink, stroke: "none", w: 0 }));
+      s += part("extinct", this.parts.extinct, P("M244 120 L256 120", { stroke: C.ink, w: 3 }) + E(250, 104, 16, 10, { fill: "#a8a29e", op: 0.8, stroke: C.ink, w: 1 }) + P("M240 108 l2 10 M248 110 l2 10", { stroke: WHITE, w: 2 }));
+      const head = (x, col, mane) => (mane ? E(x, 44, 22, 20, { fill: "#b45309", op: 0.6, stroke: C.ink, w: 1 }) : "") + E(x, 44, 14, 13, { fill: col, stroke: C.ink, w: 1.2 }) + E(x - 5, 41, 1.6, 1.6, { fill: C.ink, stroke: "none", w: 0 }) + E(x + 5, 41, 1.6, 1.6, { fill: C.ink, stroke: "none", w: 0 }) + P(`M${x - 12} 34 L${x - 10} 24 L${x - 4} 32 M${x + 12} 34 L${x + 10} 24 L${x + 4} 32`, { fill: col, stroke: C.ink, w: 1 });
+      s += head(120, "#d6a86a", false) + part("closely related", this.parts["closely related"], head(360, GIRAFFE, true) + head(480, "#fb923c", false));
+      t.push([120, 82, "dog", { size: 10.5, weight: 700, anchor: "start", dx: 8 }], [372, 86, "lion", { size: 10.5, weight: 700, anchor: "start" }], [492, 86, "cat", { size: 10.5, weight: 700, anchor: "start" }], [250, 136, "sabre-tooth", { size: 10, anchor: "middle" }]);
+      t.push([300, 282, "fossil data for extinct species; classification data for living ones", { size: 10, fill: C.soft }]);
+      m.push(["common ancestor", 280, 260, "L"], ["extinct", 266, 104, "R"], ["closely related", 486, 150, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ what can make a species extinct
+T.extinctionFactors = (() => {
+  const G = { factors: 6 };
+  return {
+    w: 600, h: 346,
+    parts: { "new predator": "A new predator that the species can't escape.", "new disease": "A new disease that kills many individuals.", competition: "A more successful competitor for food or space.", "habitat loss": "Its habitat is destroyed, e.g. forests cleared.", "climate change": "The climate changes faster than the species can adapt.", "catastrophic event": "A single disaster, such as an asteroid strike or a huge volcanic eruption." },
+    facts: { six: () => G.factors === 6 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const P6 = [[6, 10], [204, 10], [402, 10], [6, 170], [204, 170], [402, 170]];
+      P6.forEach(([x, y]) => (s += R(x, y, 192, 152, { fill: C.panel, stroke: C.soft, w: 1 }, 8)));
+      const cx = (i) => P6[i][0] + 96, cy = (i) => P6[i][1] + 86;
+      s += part("new predator", this.parts["new predator"], E(cx(0) - 30, cy(0), 16, 10, { fill: "#a8a29e", stroke: C.ink, w: 1 }) + mouseG(cx(0) + 30, cy(0), "#57534e", 1) + AR(cx(0) + 6, cy(0), cx(0) - 12, cy(0), RED, 1.4));
+      s += part("new disease", this.parts["new disease"], [[-20, -6], [10, 10], [26, -10], [-6, 18], [0, -16]].map(([dx, dy]) => E(cx(1) + dx, cy(1) + dy, 6, 6, { fill: GREEN, op: 0.6, stroke: C.ink, w: 1 }) + [0, 1, 2, 3, 4, 5].map((k) => P(`M${cx(1) + dx + 6 * Math.cos(k)} ${cy(1) + dy + 6 * Math.sin(k)} l${4 * Math.cos(k)} ${4 * Math.sin(k)}`, { stroke: C.ink, w: 1 })).join("")).join(""));
+      s += part("competition", this.parts.competition, mouseG(cx(2) - 34, cy(2), "#a8a29e", 0.8) + mouseG(cx(2) + 36, cy(2), "#57534e", 1) + E(cx(2), cy(2) + 14, 8, 5, { fill: YELLOW, stroke: C.ink, w: 1 }));
+      s += part("habitat loss", this.parts["habitat loss"], treeG(cx(3) - 40, cy(3) + 44, 74, 22) + [-6, 20, 46].map((dx) => R(cx(3) + dx, cy(3) + 30, 12, 10, { fill: SOIL, op: 0.8, stroke: C.ink, w: 1 }, 2)).join(""));
+      s += part("climate change", this.parts["climate change"], thermoI(cx(4) - 20, cy(4) - 40, 70) + sun(cx(4) + 30, cy(4) - 10, 16));
+      s += part("catastrophic event", this.parts["catastrophic event"], E(cx(5) + 20, cy(5) - 30, 12, 12, { fill: "#78716c", stroke: C.ink, w: 1.2 }) + P(`M${cx(5) + 12} ${cy(5) - 22} L${cx(5) - 40} ${cy(5) + 20}`, { stroke: "#f97316", w: 5, op: 0.6 }) + P(`M${cx(5) - 60} ${cy(5) + 36} L${cx(5) + 60} ${cy(5) + 36}`, { stroke: SOIL, w: 3 }));
+      P6.forEach(([x, y], i) => m.push([Object.keys(this.parts)[i], x + 96, y + 26, "T"]));
+      t.push([300, 338, "any of these can leave no individuals of a species alive", { size: 10.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the dodo
+T.dodoStory = (() => {
+  const G = { year: 1662 };
+  return {
+    w: 600, h: 230,
+    parts: { dodo: "A large flightless bird found only on Mauritius, with no natural predators.", "new predators": "Sailors arrived with rats, pigs and dogs, which ate dodo eggs; people hunted the birds.", extinction: "By about 1662 no dodos were left alive." },
+    facts: { gone: () => G.year < 1700 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      [6, 204, 402].forEach((x) => (s += R(x, 10, 192, 210, { fill: C.panel, stroke: C.soft, w: 1 }, 8)));
+      const dodo = (x, y, op = 1) => E(x, y, 26, 22, { fill: "#a8a29e", op, stroke: C.ink, w: 1.2 }) + E(x - 22, y - 22, 12, 11, { fill: "#a8a29e", op, stroke: C.ink, w: 1.2 }) + P(`M${x - 32} ${y - 24} Q${x - 50} ${y - 22} ${x - 46} ${y - 12} Q${x - 38} ${y - 14} ${x - 30} ${y - 18}`, { fill: YELLOW, op, stroke: C.ink, w: 1 }) + P(`M${x - 6} ${y + 20} l0 14 M${x + 8} ${y + 20} l0 14`, { stroke: C.ink, w: 2 }) + E(x - 24, y - 24, 1.6, 1.6, { fill: C.ink, stroke: "none", w: 0 });
+      s += part("dodo", this.parts.dodo, dodo(110, 110) + dodo(70, 150) + E(150, 166, 8, 10, { fill: WHITE, stroke: C.ink, w: 1 }));
+      s += part("new predators", this.parts["new predators"], P("M226 70 L280 70 L272 82 L234 82 Z", { fill: SOIL, stroke: C.ink, w: 1.1 }) + P("M252 70 L252 40 L268 64 Z", { fill: WHITE, stroke: C.ink, w: 1 }) + mouseG(310, 150, "#57534e", 0.9) + E(360, 160, 18, 12, { fill: "#f9a8d4", stroke: C.ink, w: 1.1 }) + E(240, 166, 8, 10, { fill: WHITE, stroke: C.ink, w: 1 }) + P("M232 160 l16 12", { stroke: C.ink, w: 1.4 }));
+      s += part("extinction", this.parts.extinction, dodo(500, 110, 0.25) + P("M462 72 L540 150 M540 72 L462 150", { stroke: RED, w: 3 }));
+      t.push([102, 200, "Mauritius: no predators", { size: 10.5 }], [300, 200, "ships bring rats, pigs, dogs", { size: 10.5 }], [500, 190, "about 1662:", { size: 10.5 }], [500, 206, "none left alive", { size: 10.5, weight: 700 }]);
+      m.push(["dodo", 102, 30, "T"], ["new predators", 300, 30, "T"], ["extinction", 500, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ how an antibiotic-resistant strain appears and spreads
+T.resistanceSteps = (() => {
+  const NX = [6, 204], NY = [6, 172], PW = 190, PH = 160;
+  const G = { start: 12, resistantStart: 1 };
+  return {
+    w: 400, h: 338,
+    parts: { mutation: "A random mutation makes one bacterium resistant.", antibiotic: "The antibiotic kills the bacteria that aren't resistant.", "resistant strain": "The resistant bacterium survives and reproduces fast.", spread: "The strain spreads: people aren't immune and there is no effective treatment." },
+    facts: { oneMutant: () => G.resistantStart === 1 && G.start > G.resistantStart },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const O = (i) => [NX[i % 2], NY[Math.floor(i / 2)]];
+      for (let i = 0; i < 4; i++) { const [x, y] = O(i); s += pnlR(x, y, PW, PH) + E(x + 95, y + 80, 64, 42, { fill: "#fef3c7", op: 0.6, stroke: C.ink, w: 1.6 }); t.push(stepNo(x, y, i + 1)); }
+      const grid = (x, y) => Array.from({ length: 12 }, (_, i) => [x + 58 + (i % 4) * 25, y + 62 + Math.floor(i / 4) * 18]);
+      let [x, y] = O(0); let g = grid(x, y);
+      s += g.slice(1).map(([a, b]) => bactG(a, b)).join("") + part("mutation", this.parts.mutation, bactG(g[0][0], g[0][1], RED, 1, 0.8));
+      m.push(["mutation", x + 110, y + 30, "T"]); t.push(...capR(x + 95, y + 136, "bacteria vary; one mutates", ""));
+      [x, y] = O(1); g = grid(x, y);
+      s += g.slice(1).map(([a, b]) => bactG(a, b, "#a8a29e", 1, 0.3) + P(`M${a - 6} ${b - 5} L${a + 6} ${b + 5}`, { stroke: C.soft, w: 1 })).join("") + bactG(g[0][0], g[0][1], RED, 1, 0.8);
+      s += part("antibiotic", this.parts.antibiotic, R(x + 150, y + 30, 14, 34, { fill: WHITE, stroke: C.ink, w: 1.2 }, 6) + R(x + 150, y + 46, 14, 18, { fill: C.a2, op: 0.5, stroke: "none", w: 0 }, 2));
+      m.push(["antibiotic", x + 95, y + 30, "T"]); t.push(...capR(x + 95, y + 136, "the antibiotic kills the rest", ""));
+      [x, y] = O(2); g = grid(x, y);
+      s += part("resistant strain", this.parts["resistant strain"], g.map(([a, b]) => bactG(a, b, RED, 1, 0.8)).join(""));
+      m.push(["resistant strain", x + 95, y + 30, "T"]); t.push(...capR(x + 95, y + 136, "it survives and multiplies", ""));
+      [x, y] = O(3);
+      s += part("spread", this.parts.spread, personG(x + 60, y + 96, { s: 1.1 }) + personG(x + 130, y + 96, { s: 1.1 }) + [[-8, -26], [6, -10], [62, -20], [78, -4]].map(([dx, dy]) => bactG(x + 60 + dx, y + 96 + dy, RED, 0.7, 0.8)).join("") + AR(x + 78, y + 70, x + 112, y + 70, RED, 1.2));
+      m.push(["spread", x + 95, y + 30, "T"]); t.push(...capR(x + 95, y + 136, "the new strain spreads", ""));
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ slowing the rise of resistance
+T.slowResistance = (() => {
+  const G = { actions: 3 };
+  return {
+    w: 600, h: 230,
+    parts: { "viral infections": "Doctors shouldn't prescribe antibiotics for viral or non-serious infections.", "complete the course": "Patients should finish the course so that no bacteria survive to become resistant.", "farm animals": "Limit antibiotics given to farm animals." },
+    facts: { three: () => G.actions === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      [6, 204, 402].forEach((x) => (s += R(x, 10, 192, 210, { fill: C.panel, stroke: C.soft, w: 1 }, 8)));
+      let v = E(102, 110, 26, 26, { fill: C.a5, op: 0.25, stroke: C.a5, w: 1.6 }); for (let k = 0; k < 10; k++) { const a = (k * Math.PI) / 5; v += P(`M${102 + 26 * Math.cos(a)} ${110 + 26 * Math.sin(a)} l${8 * Math.cos(a)} ${8 * Math.sin(a)}`, { stroke: C.a5, w: 1.6 }) + E(102 + 36 * Math.cos(a), 110 + 36 * Math.sin(a), 3, 3, { fill: C.a5, stroke: "none", w: 0 }); }
+      s += part("viral infections", this.parts["viral infections"], v + P("M60 66 L144 154", { stroke: RED, w: 3 }) + R(126, 140, 30, 14, { fill: WHITE, stroke: C.ink, w: 1.1 }, 7));
+      let pills = ""; for (let i = 0; i < 7; i++) { const px = 236 + i * 20; pills += R(px, 100, 14, 26, { fill: i < 7 ? C.a2 : WHITE, op: 0.5, stroke: C.ink, w: 1 }, 7) + P(`M${px + 2} 96 l10 -8`, { stroke: GREEN, w: 1.8 }); }
+      s += part("complete the course", this.parts["complete the course"], pills);
+      s += part("farm animals", this.parts["farm animals"], E(480, 120, 34, 22, { fill: "#f9a8d4", stroke: C.ink, w: 1.3 }) + E(450, 112, 14, 12, { fill: "#f9a8d4", stroke: C.ink, w: 1.3 }) + E(440, 114, 5, 4, { fill: "#f472b6", stroke: C.ink, w: 1 }) + [-20, -6, 10, 24].map((dx) => P(`M${480 + dx} 140 l0 14`, { stroke: C.ink, w: 2.2 })).join("") + R(526, 70, 26, 14, { fill: WHITE, stroke: C.ink, w: 1.1 }, 7) + P("M520 64 L556 92", { stroke: RED, w: 2.4 }));
+      t.push([102, 192, "not for viruses or", { size: 10.5 }], [102, 206, "minor infections", { size: 10.5 }], [300, 192, "finish every dose", { size: 10.5 }], [498, 192, "restrict use in farming", { size: 10.5 }]);
+      m.push(["viral infections", 102, 30, "T"], ["complete the course", 300, 30, "T"], ["farm animals", 498, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ bacteria multiply fast
+T.bacteriaDoubling = (() => {
+  const G = { minutes: 20, steps: 4 };
+  return {
+    w: 600, h: 220,
+    parts: { "dividing": "A bacterium splits in two; in good conditions this can happen about every 20 minutes.", "one hour": "After one hour, one bacterium has become eight." },
+    facts: { eightAfterHour: () => 2 ** (60 / G.minutes) === 8 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const X = [60, 200, 340, 490];
+      X.forEach((x, i) => {
+        const n = 2 ** i; let b = "";
+        for (let k = 0; k < n; k++) b += bactG(x + ((k % 2) - (n > 1 ? 0.5 : 0)) * 28, 100 + (Math.floor(k / 2) - (n > 2 ? (n / 2 - 1) / 2 : 0)) * 18, RED, 1.1, 0.6);
+        s += i === 1 ? part("dividing", this.parts.dividing, b) : i === 3 ? part("one hour", this.parts["one hour"], b) : b;
+        if (i < 3) s += AR(x + 40, 100, X[i + 1] - 44, 100, C.soft, 1.4);
+        t.push([x, 180, `${i * 20} min`, { size: 11, weight: 700 }], [x, 196, `${n} bacteri${n > 1 ? "a" : "um"}`, { size: 10.5 }]);
+      });
+      s += clockI(560, 40, 16);
+      t.push([300, 30, "fast reproduction lets bacteria evolve quickly", { size: 11, fill: C.soft }]);
+      m.push(["dividing", 200, 60, "T"], ["one hour", 490, 150, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ================================================================== 4.6.4 classification
+const lionG = (x, y, s = 1, mane = true, col = GIRAFFE, stripes = false, spots = false) => {
+  let o = (mane ? E(x, y, 20 * s, 19 * s, { fill: "#b45309", op: 0.65, stroke: C.ink, w: 1 }) : "") + E(x, y, 13 * s, 12 * s, { fill: col, stroke: C.ink, w: 1.2 });
+  o += P(`M${x - 11 * s} ${y - 6 * s} L${x - 10 * s} ${y - 15 * s} L${x - 4 * s} ${y - 10 * s} M${x + 11 * s} ${y - 6 * s} L${x + 10 * s} ${y - 15 * s} L${x + 4 * s} ${y - 10 * s}`, { fill: col, stroke: C.ink, w: 1 });
+  if (stripes) o += P(`M${x - 12 * s} ${y - 2 * s} l6 ${2 * s} M${x + 12 * s} ${y - 2 * s} l-6 ${2 * s} M${x} ${y - 11 * s} l0 ${5 * s}`, { stroke: C.ink, w: 1.4 });
+  if (spots) for (const [dx, dy] of [[-7, -5], [7, -5], [-8, 4], [8, 4]]) o += E(x + dx * s, y + dy * s, 1.8 * s, 1.8 * s, { fill: C.ink, stroke: "none", w: 0 });
+  return o + E(x - 4.5 * s, y - 2 * s, 1.5 * s, 1.5 * s, { fill: C.ink, stroke: "none", w: 0 }) + E(x + 4.5 * s, y - 2 * s, 1.5 * s, 1.5 * s, { fill: C.ink, stroke: "none", w: 0 }) + P(`M${x - 2 * s} ${y + 4 * s} L${x + 2 * s} ${y + 4 * s} L${x} ${y + 6 * s} Z`, { fill: C.ink, stroke: "none", w: 0 });
+};
+
+// ------------------------------------------------------------------ Linnaeus's levels, narrowing to the lion
+T.linnaeusLevels = (() => {
+  const G = { levels: ["kingdom", "phylum", "class", "order", "family", "genus", "species"], lion: ["Animalia", "Chordata", "Mammalia", "Carnivora", "Felidae", "Panthera", "leo"] };
+  return {
+    w: 600, h: 400,
+    parts: Object.fromEntries(["kingdom", "phylum", "class", "order", "family", "genus", "species"].map((k, i) => [k, ["All animals.", "Animals with a nerve cord, nearly all with a backbone.", "Mammals: hair, and milk for their young.", "Carnivores: meat-eaters with sharp teeth.", "The cat family.", "Big cats that can roar.", "Lions only."][i]])),
+    facts: { seven: () => G.levels.length === 7 && G.lion.length === 7 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const icons = [
+        [(x) => fishG(x, 0, C.a1, null, 0.5), (x) => mothG(x, 0, YELLOW, 0.6), (x) => E(x, 0, 6, 4, { fill: "#a16207", op: 0.6, stroke: C.ink, w: 1 }) + P(`M${x - 6} 0 q-6 -6 -10 0`, { stroke: C.ink, w: 1 }), (x) => birdG(x, 0, 0.5), (x) => mouseG(x, 0, "#a8a29e", 0.5), (x) => dogG(x, 0, 0.35), (x) => lionG(x, 0, 0.6, true)],
+        [(x) => fishG(x, 0, C.a1, null, 0.5), (x) => birdG(x, 0, 0.5), (x) => mouseG(x, 0, "#a8a29e", 0.5), (x) => dogG(x, 0, 0.35), (x) => lionG(x, 0, 0.6, true)],
+        [(x) => mouseG(x, 0, "#a8a29e", 0.5), (x) => dogG(x, 0, 0.35), (x) => sheepG(x, 0, 0.35), (x) => lionG(x, 0, 0.6, true)],
+        [(x) => dogG(x, 0, 0.35), (x) => lionG(x, 0, 0.6, false, "#fb923c"), (x) => lionG(x, 0, 0.6, true)],
+        [(x) => lionG(x, 0, 0.6, false, "#fb923c"), (x) => lionG(x, 0, 0.6, false, "#fbbf24", true), (x) => lionG(x, 0, 0.6, true)],
+        [(x) => lionG(x, 0, 0.6, false, "#fbbf24", true), (x) => lionG(x, 0, 0.6, false, "#fde68a", false, true), (x) => lionG(x, 0, 0.6, true)],
+        [(x) => lionG(x, 0, 0.6, true)],
+      ];
+      G.levels.forEach((lv, i) => {
+        const y = 14 + i * 54, w = 380 - i * 44, x0 = 250 - w / 2;
+        s += R(x0, y, w, 46, { fill: C.a1, op: 0.06 + i * 0.05, stroke: C.soft, w: 1 }, 6);
+        const list = icons[i]; let row = "";
+        list.forEach((f, k) => { const cx = x0 + (k + 0.5) * (w / list.length); row += `<g transform="translate(0 ${y + 24})">${f(cx)}</g>`; });
+        s += part(lv, this.parts[lv], row);
+        t.push([480, y + 20, lv, { size: 11.5, weight: 700, anchor: "start" }], [480, y + 36, i === 6 ? "Panthera leo" : G.lion[i], { size: 10.5, fill: C.soft, anchor: "start", italic: i >= 5 }]);
+        m.push([lv, x0, y + 24, "L"]);
+      });
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ binomial names
+T.binomialNames = (() => {
+  const G = { names: [["Panthera", "leo"], ["Panthera", "tigris"], ["Panthera", "pardus"], ["Felis", "catus"]] };
+  return {
+    w: 600, h: 220,
+    parts: { genus: "The first part, with a capital letter: the group of closely related species.", species: "The second part, all lower case: the particular species." },
+    facts: { threeShareGenus: () => G.names.filter((n) => n[0] === "Panthera").length === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const X = [116, 246, 376, 516];
+      s += R(70, 10, 364, 200, { fill: C.a1, op: 0.07, stroke: C.a1, w: 1.4, dash: "5 4" }, 10);
+      [[true, GIRAFFE], [false, "#fbbf24", true], [false, "#fde68a", false, true], [false, "#a8a29e"]].forEach(([mane, col, st, sp], i) => (s += lionG(X[i], 80, 1.6, mane, col, st, sp)));
+      G.names.forEach(([g, sp], i) => t.push([X[i], 140, g, { size: 12, weight: 700, italic: true }], [X[i], 158, sp, { size: 12, italic: true, fill: C.a2 }], [X[i], 178, ["lion", "tiger", "leopard", "pet cat"][i], { size: 10.5, fill: C.soft }]));
+      s += part("genus", this.parts.genus, E(36, 140, 0.1, 0.1, { fill: C.ink, stroke: "none", w: 0 }));
+      s += part("species", this.parts.species, E(36, 158, 0.1, 0.1, { fill: C.ink, stroke: "none", w: 0 }));
+      t.push([246, 198, "same genus, Panthera", { size: 10.5, fill: C.a1 }]);
+      m.push(["genus", 36, 140, "T"], ["species", 36, 158, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ three domains
+T.threeDomains = (() => {
+  const G = { domains: ["archaea", "bacteria", "eukaryota"] };
+  return {
+    w: 600, h: 250,
+    parts: { archaea: "Primitive bacteria-like cells, often living in extreme places such as hot springs.", bacteria: "True bacteria.", eukaryota: "Cells with a nucleus: protists, fungi, plants and animals." },
+    facts: { three: () => G.domains.length === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      [6, 204, 402].forEach((x) => (s += R(x, 10, 192, 230, { fill: C.panel, stroke: C.soft, w: 1 }, 8)));
+      let a = P("M30 180 Q102 150 174 180 L174 200 L30 200 Z", { fill: BLUE, op: 0.3, stroke: C.ink, w: 1.2 }) + P("M70 150 q6 -12 0 -24 M100 146 q6 -12 0 -24 M130 150 q6 -12 0 -24", { stroke: C.soft, w: 1.4 });
+      [[60, 100], [90, 84], [120, 104], [146, 88]].forEach(([x, y]) => (a += E(x, y, 10, 7, { fill: "#f97316", op: 0.35, stroke: "#c2410c", w: 1.2 })));
+      s += part("archaea", this.parts.archaea, a);
+      let b = ""; [[250, 90], [290, 120], [330, 86], [270, 160], [340, 150]].forEach(([x, y]) => (b += bactG(x, y, C.a4, 1.8, 0.35) + P(`M${x + 18} ${y} q8 4 14 -2`, { stroke: C.a4, w: 1 })));
+      s += part("bacteria", this.parts.bacteria, b);
+      let e = E(450, 90, 24, 18, { fill: C.a5, op: 0.2, stroke: C.a5, w: 1.4 }) + E(450, 90, 6, 6, { fill: C.a5, op: 0.7, stroke: "none", w: 0 });
+      e += P("M530 104 Q552 70 574 104 Z", { fill: "#b45309", op: 0.5, stroke: C.ink, w: 1.1 }) + R(548, 104, 8, 20, { fill: "#fef3c7", stroke: C.ink, w: 1 }) + plantG(450, 200, 50, 0.7) + mouseG(536, 186, "#a8a29e", 0.8);
+      s += part("eukaryota", this.parts.eukaryota, e);
+      t.push([102, 220, "extreme places, e.g. hot springs", { size: 10 }], [300, 220, "true bacteria", { size: 10 }], [498, 220, "protists, fungi, plants, animals", { size: 10 }]);
+      m.push(["archaea", 102, 32, "T"], ["bacteria", 300, 32, "T"], ["eukaryota", 498, 32, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ new evidence, new classification
+T.classifyEvidence = (() => {
+  const G = { order: ["features", "microscopes", "chemical analysis"] };
+  return {
+    w: 600, h: 240,
+    parts: { "external features": "Linnaeus grouped organisms by structure and features he could see.", microscopes: "Better microscopes revealed internal structures of cells.", "chemical analysis": "Comparing DNA and other molecules showed which organisms are truly related." },
+    facts: { chemicalLast: () => G.order.at(-1) === "chemical analysis" },
+    draw() {
+      let s = ""; const m = [], t = [];
+      [6, 204, 402].forEach((x) => (s += R(x, 10, 192, 220, { fill: C.panel, stroke: C.soft, w: 1 }, 8)));
+      s += part("external features", this.parts["external features"], E(90, 110, 30, 30, { fill: "none", stroke: C.ink, w: 3 }) + P("M112 132 L146 166", { stroke: C.ink, w: 6 }) + mothG(90, 108, YELLOW, 0.9));
+      s += part("microscopes", this.parts.microscopes, R(270, 170, 70, 12, { fill: C.soft, stroke: C.ink, w: 1.2 }, 3) + P("M300 170 L300 150 Q330 140 326 90 L318 60", { stroke: C.ink, w: 6 }) + R(310, 46, 18, 20, { fill: C.soft, stroke: C.ink, w: 1.2 }, 2) + E(256, 100, 22, 22, { fill: C.a5, op: 0.08, stroke: C.a5, w: 1.4 }) + E(256, 100, 7, 7, { fill: C.a5, op: 0.6, stroke: "none", w: 0 }) + E(246, 112, 5, 3, { fill: GREEN, op: 0.6, stroke: "none", w: 0 }));
+      let seq = ""; const bases = ["ATGCCA", "ATGCGA", "TTACGG"]; bases.forEach((b, r) => b.split("").forEach((c, k) => (seq += R(440 + k * 20, 70 + r * 36, 18, 26, { fill: { A: C.a1, T: C.a2, G: GREEN, C: YELLOW }[c], op: 0.5, stroke: C.ink, w: 0.8 }, 2))));
+      s += part("chemical analysis", this.parts["chemical analysis"], seq);
+      bases.forEach((b, r) => b.split("").forEach((c, k) => t.push([449 + k * 20, 88 + r * 36, c, { size: 11, weight: 700 }])));
+      t.push([102, 200, "Linnaeus: what you can see", { size: 10.5 }], [300, 200, "microscopes: inside cells", { size: 10.5 }], [498, 200, "chemical analysis: DNA", { size: 10.5 }], [498, 216, "the top two are closely related", { size: 9.5, fill: C.soft }]);
+      m.push(["external features", 102, 32, "T"], ["microscopes", 300, 32, "T"], ["chemical analysis", 498, 32, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
 export const ANATOMY = T;
 function anatomyDraw(spec, W, narrow) {
   const tpl = T[spec.template];

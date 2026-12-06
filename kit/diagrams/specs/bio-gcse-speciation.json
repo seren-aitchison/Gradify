@@ -29,5 +29,12 @@
    "id": "differ",
    "text": "the groups end up different"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Wallace and speciation"
+  }
  ]
 }

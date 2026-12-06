@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-slow-resistance",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Antibiotic-resistant bacteria",
+ "title": "Slowing antibiotic resistance",
+ "caption": "Don't prescribe antibiotics for viral or non-serious infections; complete the course; restrict the use of antibiotics in farming.",
+ "alt": "Three panels: a virus particle crossed out with a pill; a row of seven capsules, each ticked; a pig beside a crossed-out pill.",
+ "description": [
+  "Not for viruses.",
+  "Finish the course.",
+  "Restrict farm use."
+ ],
+ "template": "slowResistance",
+ "labels": [
+  "viral infections",
+  "complete the course",
+  "farm animals"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three actions"
+  }
+ ]
+}

@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-195 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **39 strong** (a lesson that very likely teaches it), **109 moderate** (a related lesson, which may teach all or part of it) and **47 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+158 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **31 strong** (a lesson that very likely teaches it), **85 moderate** (a related lesson, which may teach all or part of it) and **42 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -46,10 +46,10 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 4.3 Infection and response | 48 | 48 | 0 | 0 | 0 |
 | 4.4 Bioenergetics | 27 | 27 | 0 | 0 | 0 |
 | 4.5 Homeostasis and response | 81 | 2 | 17 | 42 | 20 |
-| 4.6 Inheritance, variation and evolution | 110 | 73 | 8 | 24 | 5 |
+| 4.6 Inheritance, variation and evolution | 110 | 110 | 0 | 0 | 0 |
 | 4.7 Ecology | 81 | 2 | 14 | 43 | 22 |
 
-### Likely gaps (47)
+### Likely gaps (42)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
@@ -75,11 +75,6 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.5.3.7.b | Negative feedback | content; HT | 48 | u07-09 Endocrine system |
 | 4.5.3.7.c | Negative feedback | content; HT | 48 | u07-09 Endocrine system |
 | 4.5.4.2.c | Use of plant hormones | content; HT, bio only | 49 | u08-20 Auxins |
-| 4.6.3.3.e | The understanding of genetics | content; bio only | 61 | u04-02 DNA structure |
-| 4.6.3.5.b | Fossils | content | 62 | u06-19 Fossil evidence |
-| 4.6.3.5.c | Fossils | content | 62 | u06-01 Origins of evolutionary thought |
-| 4.6.3.7.d | Resistant bacteria | content | 63 | u06-23 Evolution of resistance |
-| 4.6.4.e | Classification of living organisms | content | 64 | u01-06 The three domains of life |
 | 4.7.1.1.b | Communities | skill | 65 | u11-01 Introduction to ecology |
 | 4.7.1.1.e | Communities | content | 65 | u08-11 Mineral nutrition |
 | 4.7.1.1.f | Communities | content | 65 | u08-30 Seed formation |
@@ -103,40 +98,33 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (36)
+### Lessons proposed for several statements (30)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
 | u07-31 Reproductive system | 12 | 3 | 4.5.3.4.a, 4.5.3.4.b, 4.5.3.4.c, 4.5.3.4.d, 4.5.3.4.e, 4.5.3.4.f, 4.5.3.4.g, 4.5.3.5.a, 4.5.3.5.b, 4.5.3.6.a, 4.5.3.6.b, 4.5.3.6.c |
-| u06-01 Origins of evolutionary thought | 11 | 2 | 4.6.3.1.a, 4.6.3.1.b, 4.6.3.1.c, 4.6.3.1.d, 4.6.3.2.a, 4.6.3.2.b, 4.6.3.2.c, 4.6.3.2.d, 4.6.3.2.e, 4.6.3.3.f, 4.6.3.4.b |
 | u07-07 Central nervous system | 10 | 2 | 4.5.1.d, 4.5.1.e, 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.2.a, 4.5.2.2.b, 4.5.2.2.c, 4.5.3.7.a |
-| u01-17 Graphs and data presentation | 9 | 5 | 4.5.2.1.e, 4.5.3.3.j, 4.6.3.5.e, 4.7.1.1.g, 4.7.1.2.a, 4.7.1.2.c, 4.7.1.3.a, 4.7.1.3.c, 4.7.2.1.g |
 | u11-06 Food chains | 9 | 0 | 4.7.2.1.a, 4.7.2.1.b, 4.7.2.1.e, 4.7.2.1.f, 4.7.4.1.b, 4.7.4.1.c, 4.7.4.1.d, 4.7.4.1.e, 4.7.4.1.f |
+| u01-17 Graphs and data presentation | 8 | 4 | 4.5.2.1.e, 4.5.3.3.j, 4.7.1.1.g, 4.7.1.2.a, 4.7.1.2.c, 4.7.1.3.a, 4.7.1.3.c, 4.7.2.1.g |
 | u07-09 Endocrine system | 8 | 0 | 4.5.1.c, 4.5.1.d, 4.5.3.1.a, 4.5.3.1.b, 4.5.3.1.c, 4.5.3.1.d, 4.5.3.2.c, 4.5.3.3.l |
 | u11-09 Trophic levels | 8 | 5 | 4.7.2.1.a, 4.7.4.1.a, 4.7.4.2.a, 4.7.4.2.b, 4.7.4.3.a, 4.7.4.3.c, 4.7.4.3.f, 4.7.4.3.g |
-| u06-23 Evolution of resistance | 7 | 2 | 4.6.3.4.a, 4.6.3.4.b, 4.6.3.4.c, 4.6.3.7.a, 4.6.3.7.b, 4.6.3.7.c, 4.6.3.7.e |
 | u07-23 Liver and pancreas | 7 | 0 | 4.5.3.2.a, 4.5.3.2.b, 4.5.3.2.d, 4.5.3.2.e, 4.5.3.2.f, 4.5.3.2.g, 4.5.3.2.h |
 | u07-25 Kidney function | 7 | 3 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.i, 4.5.3.3.k, 4.5.3.3.l |
 | u07-24 Renal system | 6 | 2 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.k, 4.5.3.3.m |
 | u11-08 Energy flow | 6 | 2 | 4.7.4.3.b, 4.7.4.3.c, 4.7.4.3.d, 4.7.4.3.f, 4.7.4.3.g, 4.7.5.2.a |
-| u01-05 Classification and taxonomy | 5 | 1 | 4.6.3.6.a, 4.6.4.b, 4.6.4.c, 4.6.4.d, 4.6.4.g |
 | u07-03 Nervous system | 5 | 1 | 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.1.e |
 | u07-33 Skin and thermoregulation | 5 | 0 | 4.5.2.4.a, 4.5.2.4.b, 4.5.2.4.c, 4.5.2.4.d, 4.5.3.3.c |
 | u11-12 Carbon cycle | 4 | 2 | 4.7.2.2.a, 4.7.2.2.c, 4.7.3.3.c, 4.7.3.5.b |
-| u11-26 Climate change and ecosystems | 4 | 2 | 4.6.3.6.a, 4.6.3.6.b, 4.7.2.4.a, 4.7.2.4.b |
 | u11-30 Sustainable ecosystems | 4 | 0 | 4.7.5.1.a, 4.7.5.1.b, 4.7.5.1.d, 4.7.5.3.b |
-| u04-20 Mendelian genetics | 3 | 0 | 4.6.3.3.a, 4.6.3.3.b, 4.6.3.3.d |
 | u08-29 Fertilisation | 3 | 0 | 4.5.4.2.a, 4.5.4.2.b, 4.5.4.2.e |
 | u08-34 Plant biotechnology | 3 | 0 | 4.7.5.4.a, 4.7.5.4.b, 4.7.5.4.d |
 | u11-01 Introduction to ecology | 3 | 2 | 4.7.1.1.a, 4.7.1.1.c, 4.7.2.2.a |
 | u11-07 Food webs | 3 | 0 | 4.7.4.1.a, 4.7.5.1.a, 4.7.5.1.b |
 | u11-21 Biodiversity | 3 | 1 | 4.7.3.1.a, 4.7.3.1.b, 4.7.3.6.a |
-| u01-06 The three domains of life | 2 | 0 | 4.6.4.a, 4.6.4.f |
 | u03-27 Factors affecting enzyme activity | 2 | 0 | 4.5.1.c, 4.7.2.3.a |
 | u06-04 Adaptation | 2 | 0 | 4.7.1.4.a, 4.7.1.4.b |
-| u06-19 Fossil evidence | 2 | 0 | 4.6.3.5.a, 4.6.3.5.d |
 | u07-02 Homeostasis | 2 | 1 | 4.5.3.7.d, 4.7.3.6.a |
 | u08-19 Plant hormones | 2 | 2 | 4.5.4.2.a, 4.5.4.2.b |
 | u08-21 Gibberellins | 2 | 1 | 4.5.4.1.b, 4.5.4.2.e |
@@ -144,9 +132,10 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-11 Nutrient cycles | 2 | 0 | 4.7.2.2.a, 4.7.2.2.b |
 | u11-14 Water cycle | 2 | 0 | 4.7.2.2.c, 4.7.2.2.d |
 | u11-17 Predation | 2 | 0 | 4.7.2.1.f, 4.7.2.1.g |
+| u11-26 Climate change and ecosystems | 2 | 1 | 4.7.2.4.a, 4.7.2.4.b |
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 
-322 of 453 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+336 of 461 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -509,43 +498,43 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.6.2.5.b | Cloning | content; bio only | 59 | Provisionally mapped — awaiting verification | moderate | u15-62 |
 | 4.6.2.5.c | Cloning | content; bio only | 59 | Provisionally mapped — awaiting verification | moderate | u15-62 |
 | 4.6.2.5.d | Cloning | content; bio only | 59 | Provisionally mapped — awaiting verification | moderate | u15-62 |
-| 4.6.3.1.a | Theory of evolution | content; bio only | 60 | Awaiting verification | moderate | u06-01 |
-| 4.6.3.1.b | Theory of evolution | content; bio only | 60 | Awaiting verification | moderate | u06-01 |
-| 4.6.3.1.c | Theory of evolution | content; bio only | 60 | Awaiting verification | moderate | u06-01 |
-| 4.6.3.1.d | Theory of evolution | content; bio only | 60 | Awaiting verification | moderate | u06-01 |
-| 4.6.3.2.a | Speciation | skill; bio only | 61 | Awaiting verification | strong | u06-01 |
-| 4.6.3.2.b | Speciation | content; bio only | 61 | Awaiting verification | moderate | u06-01 |
-| 4.6.3.2.c | Speciation | content; bio only | 61 | Awaiting verification | moderate | u06-01 |
-| 4.6.3.2.d | Speciation | content; bio only | 61 | Awaiting verification | moderate | u06-01 |
-| 4.6.3.2.e | Speciation | skill; bio only | 61 | Awaiting verification | moderate | u06-01, u06-12 |
-| 4.6.3.3.a | The understanding of genetics | skill; bio only | 61 | Awaiting verification | moderate | u04-20 |
-| 4.6.3.3.b | The understanding of genetics | content; bio only | 61 | Awaiting verification | moderate | u04-20 |
-| 4.6.3.3.c | The understanding of genetics | content; bio only | 61 | Awaiting verification | moderate | u05-04 |
-| 4.6.3.3.d | The understanding of genetics | content; bio only | 61 | Awaiting verification | moderate | u04-20 |
-| 4.6.3.3.e | The understanding of genetics | content; bio only | 61 | Awaiting verification | likely gap | none (nearest u04-02) |
-| 4.6.3.3.f | The understanding of genetics | content; bio only | 61 | Awaiting verification | strong | u14-20, u06-01, u01-08 |
-| 4.6.3.4.a | Evidence for evolution | skill | 62 | Awaiting verification | strong | u06-23 |
-| 4.6.3.4.b | Evidence for evolution | content | 62 | Awaiting verification | strong | u06-01, u06-23, u06-03 |
-| 4.6.3.4.c | Evidence for evolution | content | 62 | Awaiting verification | moderate | u06-23 |
-| 4.6.3.5.a | Fossils | content | 62 | Awaiting verification | moderate | u06-19, u06-21 |
-| 4.6.3.5.b | Fossils | content | 62 | Awaiting verification | likely gap | none (nearest u06-19) |
-| 4.6.3.5.c | Fossils | content | 62 | Awaiting verification | likely gap | none (nearest u06-01) |
-| 4.6.3.5.d | Fossils | content | 62 | Awaiting verification | moderate | u06-19 |
-| 4.6.3.5.e | Fossils | skill | 62 | Awaiting verification | strong | u01-17, u06-17 |
-| 4.6.3.6.a | Extinction | content | 62 | Awaiting verification | moderate | u11-26, u01-05, u06-15 |
-| 4.6.3.6.b | Extinction | skill | 62 | Awaiting verification | strong | u11-26 |
-| 4.6.3.7.a | Resistant bacteria | content | 63 | Awaiting verification | moderate | u06-23 |
-| 4.6.3.7.b | Resistant bacteria | content | 63 | Awaiting verification | moderate | u06-23 |
-| 4.6.3.7.c | Resistant bacteria | content | 63 | Awaiting verification | strong | u06-23 |
-| 4.6.3.7.d | Resistant bacteria | content | 63 | Awaiting verification | likely gap | none (nearest u06-23) |
-| 4.6.3.7.e | Resistant bacteria | content | 63 | Awaiting verification | moderate | u06-23 |
-| 4.6.4.a | Classification of living organisms | content | 64 | Awaiting verification | moderate | u01-06 |
-| 4.6.4.b | Classification of living organisms | content | 64 | Awaiting verification | strong | u01-05 |
-| 4.6.4.c | Classification of living organisms | skill | 64 | Awaiting verification | moderate | u01-05 |
-| 4.6.4.d | Classification of living organisms | skill | 64 | Awaiting verification | moderate | u01-05 |
-| 4.6.4.e | Classification of living organisms | content | 64 | Awaiting verification | likely gap | none (nearest u01-06) |
-| 4.6.4.f | Classification of living organisms | content | 64 | Awaiting verification | moderate | u01-06 |
-| 4.6.4.g | Classification of living organisms | content | 64 | Awaiting verification | moderate | u01-05 |
+| 4.6.3.1.a | Theory of evolution | content; bio only | 60 | Provisionally mapped — awaiting verification | moderate | u15-63 |
+| 4.6.3.1.b | Theory of evolution | content; bio only | 60 | Provisionally mapped — awaiting verification | moderate | u15-63 |
+| 4.6.3.1.c | Theory of evolution | content; bio only | 60 | Provisionally mapped — awaiting verification | moderate | u15-63 |
+| 4.6.3.1.d | Theory of evolution | content; bio only | 60 | Provisionally mapped — awaiting verification | moderate | u15-63 |
+| 4.6.3.2.a | Speciation | skill; bio only | 61 | Provisionally mapped — awaiting verification | strong | u15-64 |
+| 4.6.3.2.b | Speciation | content; bio only | 61 | Provisionally mapped — awaiting verification | moderate | u15-64 |
+| 4.6.3.2.c | Speciation | content; bio only | 61 | Provisionally mapped — awaiting verification | moderate | u15-64 |
+| 4.6.3.2.d | Speciation | content; bio only | 61 | Provisionally mapped — awaiting verification | moderate | u15-64 |
+| 4.6.3.2.e | Speciation | skill; bio only | 61 | Provisionally mapped — awaiting verification | moderate | u15-64 |
+| 4.6.3.3.a | The understanding of genetics | skill; bio only | 61 | Provisionally mapped — awaiting verification | moderate | u15-65 |
+| 4.6.3.3.b | The understanding of genetics | content; bio only | 61 | Provisionally mapped — awaiting verification | moderate | u15-65 |
+| 4.6.3.3.c | The understanding of genetics | content; bio only | 61 | Provisionally mapped — awaiting verification | moderate | u15-65 |
+| 4.6.3.3.d | The understanding of genetics | content; bio only | 61 | Provisionally mapped — awaiting verification | moderate | u15-65 |
+| 4.6.3.3.e | The understanding of genetics | content; bio only | 61 | Provisionally mapped — awaiting verification | none | u15-65 |
+| 4.6.3.3.f | The understanding of genetics | content; bio only | 61 | Provisionally mapped — awaiting verification | strong | u15-65 |
+| 4.6.3.4.a | Evidence for evolution | skill | 62 | Provisionally mapped — awaiting verification | strong | u15-66 |
+| 4.6.3.4.b | Evidence for evolution | content | 62 | Provisionally mapped — awaiting verification | strong | u15-66 |
+| 4.6.3.4.c | Evidence for evolution | content | 62 | Provisionally mapped — awaiting verification | moderate | u15-66 |
+| 4.6.3.5.a | Fossils | content | 62 | Provisionally mapped — awaiting verification | moderate | u15-66 |
+| 4.6.3.5.b | Fossils | content | 62 | Provisionally mapped — awaiting verification | none | u15-66 |
+| 4.6.3.5.c | Fossils | content | 62 | Provisionally mapped — awaiting verification | none | u15-66 |
+| 4.6.3.5.d | Fossils | content | 62 | Provisionally mapped — awaiting verification | moderate | u15-66 |
+| 4.6.3.5.e | Fossils | skill | 62 | Provisionally mapped — awaiting verification | strong | u15-66 |
+| 4.6.3.6.a | Extinction | content | 62 | Provisionally mapped — awaiting verification | moderate | u15-67 |
+| 4.6.3.6.b | Extinction | skill | 62 | Provisionally mapped — awaiting verification | strong | u15-67 |
+| 4.6.3.7.a | Resistant bacteria | content | 63 | Provisionally mapped — awaiting verification | moderate | u15-68 |
+| 4.6.3.7.b | Resistant bacteria | content | 63 | Provisionally mapped — awaiting verification | moderate | u15-68 |
+| 4.6.3.7.c | Resistant bacteria | content | 63 | Provisionally mapped — awaiting verification | strong | u15-68 |
+| 4.6.3.7.d | Resistant bacteria | content | 63 | Provisionally mapped — awaiting verification | none | u15-68 |
+| 4.6.3.7.e | Resistant bacteria | content | 63 | Provisionally mapped — awaiting verification | moderate | u15-68 |
+| 4.6.4.a | Classification of living organisms | content | 64 | Provisionally mapped — awaiting verification | moderate | u15-69 |
+| 4.6.4.b | Classification of living organisms | content | 64 | Provisionally mapped — awaiting verification | strong | u15-69 |
+| 4.6.4.c | Classification of living organisms | skill | 64 | Provisionally mapped — awaiting verification | moderate | u15-69 |
+| 4.6.4.d | Classification of living organisms | skill | 64 | Provisionally mapped — awaiting verification | moderate | u15-70 |
+| 4.6.4.e | Classification of living organisms | content | 64 | Provisionally mapped — awaiting verification | none | u15-70 |
+| 4.6.4.f | Classification of living organisms | content | 64 | Provisionally mapped — awaiting verification | moderate | u15-70 |
+| 4.6.4.g | Classification of living organisms | content | 64 | Provisionally mapped — awaiting verification | moderate | u15-70 |
 | 4.7.1.1.a | Communities | skill | 65 | Awaiting verification | strong | u11-01, u01-03, u11-16 |
 | 4.7.1.1.b | Communities | skill | 65 | Awaiting verification | likely gap | none (nearest u11-01) |
 | 4.7.1.1.c | Communities | content | 65 | Awaiting verification | strong | u11-01 |

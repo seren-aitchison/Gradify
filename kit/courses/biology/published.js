@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n> Ecology\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n> Inheritance, variation and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n> Ecology\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n> Inheritance, variation and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -67,7 +67,15 @@ export const PUBLISHED = {
   "u15-59": "Evolution by natural selection",
   "u15-60": "Selective breeding",
   "u15-61": "Genetic engineering",
-  "u15-62": "Cloning"
+  "u15-62": "Cloning",
+  "u15-63": "Darwin and the theory of evolution",
+  "u15-64": "Wallace and speciation",
+  "u15-65": "Understanding genetics",
+  "u15-66": "Fossils and the evidence for evolution",
+  "u15-67": "Extinction",
+  "u15-68": "Antibiotic-resistant bacteria",
+  "u15-69": "Classification and the Linnaean system",
+  "u15-70": "New models of classification"
  },
  "lessons": {
   "u15-01": {
@@ -907,6 +915,115 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.6.2.5.b",
     "aqa-gcse-biology:4.6.2.5.c",
     "aqa-gcse-biology:4.6.2.5.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-63": {
+   "topic": "biology/darwin-and-the-theory-of-evolution",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "e83a26cd41005e32",
+   "reqs": [
+    "aqa-gcse-biology:4.6.3.1.a",
+    "aqa-gcse-biology:4.6.3.1.b",
+    "aqa-gcse-biology:4.6.3.1.c",
+    "aqa-gcse-biology:4.6.3.1.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-64": {
+   "topic": "biology/wallace-and-speciation",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "188144c5a7cce312",
+   "reqs": [
+    "aqa-gcse-biology:4.6.3.2.a",
+    "aqa-gcse-biology:4.6.3.2.b",
+    "aqa-gcse-biology:4.6.3.2.c",
+    "aqa-gcse-biology:4.6.3.2.d",
+    "aqa-gcse-biology:4.6.3.2.e"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-65": {
+   "topic": "biology/understanding-genetics",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "356ec4c9220c06fb",
+   "reqs": [
+    "aqa-gcse-biology:4.6.3.3.b",
+    "aqa-gcse-biology:4.6.3.3.a",
+    "aqa-gcse-biology:4.6.3.3.c",
+    "aqa-gcse-biology:4.6.3.3.d",
+    "aqa-gcse-biology:4.6.3.3.e",
+    "aqa-gcse-biology:4.6.3.3.f"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-66": {
+   "topic": "biology/fossils-and-the-evidence-for-evolution",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "c4a37cb6f47ccdb2",
+   "reqs": [
+    "aqa-gcse-biology:4.6.3.4.a",
+    "aqa-gcse-biology:4.6.3.4.b",
+    "aqa-gcse-biology:4.6.3.4.c",
+    "aqa-gcse-biology:4.6.3.5.a",
+    "aqa-gcse-biology:4.6.3.5.b",
+    "aqa-gcse-biology:4.6.3.5.c",
+    "aqa-gcse-biology:4.6.3.5.d",
+    "aqa-gcse-biology:4.6.3.5.e"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-67": {
+   "topic": "biology/extinction",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "9c4127c83e9d7754",
+   "reqs": [
+    "aqa-gcse-biology:4.6.3.6.a",
+    "aqa-gcse-biology:4.6.3.6.b"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-68": {
+   "topic": "biology/antibiotic-resistant-bacteria",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "6e3d00c361693eae",
+   "reqs": [
+    "aqa-gcse-biology:4.6.3.7.a",
+    "aqa-gcse-biology:4.6.3.7.b",
+    "aqa-gcse-biology:4.6.3.7.c",
+    "aqa-gcse-biology:4.6.3.7.d",
+    "aqa-gcse-biology:4.6.3.7.e"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-69": {
+   "topic": "biology/classification-and-the-linnaean-system",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "5500e70c59c5f7a6",
+   "reqs": [
+    "aqa-gcse-biology:4.6.4.a",
+    "aqa-gcse-biology:4.6.4.b",
+    "aqa-gcse-biology:4.6.4.c"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-70": {
+   "topic": "biology/new-models-of-classification",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "61c3da95d319682c",
+   "reqs": [
+    "aqa-gcse-biology:4.6.4.d",
+    "aqa-gcse-biology:4.6.4.e",
+    "aqa-gcse-biology:4.6.4.f",
+    "aqa-gcse-biology:4.6.4.g"
    ],
    "publishedOn": "2026-12-06"
   }

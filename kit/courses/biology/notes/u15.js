@@ -4951,4 +4951,556 @@ SUM: Clones lack variation, so disease is a risk; animal cloning has low success
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.5 "Cloning" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": reproductive cloning by somatic cell nuclear transfer | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 SRC: The Roslin Institute, University of Edinburgh, "Dolly the sheep" | secondary | 2026-12-06 | https://www.ed.ac.uk/roslin/about/dolly
+
+## Darwin and the theory of evolution
+TIER: AI-checked
+S: In 1859 Charles Darwin published a book that changed biology for ever. This lesson follows how he reached the theory of evolution by natural selection, how it differs from Lamarck's earlier idea, and why so many people took decades to accept it.
+LV: GCSE · Foundation and Higher
+O: Describe how Darwin developed the theory of evolution by natural selection and summarise its main ideas
+O: Explain why the theory was only accepted gradually
+O: Compare Lamarck's idea of inheritance with Darwin's theory
+REQ: aqa-gcse-biology:4.6.3.1.a @1
+REQ: aqa-gcse-biology:4.6.3.1.b @1
+REQ: aqa-gcse-biology:4.6.3.1.c @2
+REQ: aqa-gcse-biology:4.6.3.1.d @3
+PRE: Evolution by natural selection
+H: Darwin's journey to a theory @1
+HOOK: When Darwin visited the Galápagos Islands at the age of 26, he barely noticed the finches. Back in England, a bird expert told him they were over a dozen different species, each with a different beak. That puzzle stayed with him for twenty years.
+P: **Charles Darwin** sailed round the world on **HMS Beagle** from 1831 to 1836 as the ship's naturalist. He made careful **observations** of plants, animals, rocks and **fossils**. On the **Galápagos Islands** he found that each island had its own kinds of **finches**, with beaks suited to different foods.
+D: bio-gcse-darwin-voyage
+P: Back home he spent more than twenty years on **experiments** (for example, breeding pigeons), reading and **discussion** with other scientists. New ideas in **geology** showed that the Earth was very old, and **fossils** showed that living things had changed. These helped him to propose the **theory of evolution by natural selection**:
+- Individuals of a species show **a wide range of variation** in a characteristic.
+- Those whose characteristics **suit the environment best** are **more likely to survive** and breed successfully.
+- The characteristics that helped them survive are **passed on** to the next generation.
+P: Darwin published his ideas in the book **On the Origin of Species** in **1859**. The ideas were revolutionary, and caused great **controversy**.
+D: bio-gcse-natural-selection
+M1@1: In which year was On the Origin of Species published? | 1859 | 1831 | 1909 | 1953 | Darwin published his theory in 1859, after over twenty years of work following his voyage.
+MS1@1: Which helped Darwin develop his theory? | Observations made on his voyage ; Years of experiments and discussion ; Fossils and new ideas in geology | Knowledge of genes and DNA ; Studying bacteria with an electron microscope | Darwin used his observations, experiments, discussions, and the new knowledge of geology and fossils. Genes and DNA weren't understood until long after.
+K: **Darwin**: voyage on **HMS Beagle**, observations (e.g. **Galápagos finches**), experiments, discussion, **geology** and **fossils** → **natural selection**: **variation**; the **best suited survive** and breed; their characteristics are **passed on**. Published **On the Origin of Species**, **1859**.
+H: A slow acceptance @2
+P: Darwin's theory took many years to be accepted, for three main reasons:
+- It **challenged religious belief** (religion) that **God created every living thing** on Earth. Many people, including scientists, found that hard to accept.
+- In 1859 there **wasn't enough evidence** to convince many scientists.
+- Nobody knew **how** characteristics were inherited, or what caused variation. This **mechanism** wasn't understood until about **50 years later**, when genes were discovered.
+D: bio-gcse-slow-acceptance
+!: "Darwin's theory was accepted at once by scientists." Many scientists doubted it for decades, until genetics explained how variation and inheritance work.
+M2@2: Why couldn't Darwin explain how characteristics were inherited? | Genes hadn't been discovered yet | He never studied any animals | He didn't believe in variation | Fossils hadn't been found yet | The mechanism of inheritance only became clear about 50 years after his book.
+SA3@2: Suggest why many people in 1859 did not accept Darwin's theory. | It went against the religious belief that God created every living thing. There was little evidence at the time. Darwin could not explain how characteristics were inherited, because genes were unknown. | Challenged belief that God made all living things ; Not enough evidence at the time ; Mechanism of inheritance unknown
+K: Accepted **gradually** because it **challenged the idea that God made all living things**, there was **too little evidence** at first, and the **mechanism of inheritance** wasn't known for **50 years**.
+H: Lamarck's different idea @3
+P: Earlier, **Jean-Baptiste Lamarck** suggested a different theory. It was based mainly on one idea: changes that occur in an organism's body during its **lifetime** could be handed down to its offspring.
+- For example, he thought a giraffe stretching its neck to reach high leaves would get a slightly longer neck, and its young would be born with longer necks.
+- Similarly, he thought a muscle used a lot would grow bigger, and the bigger muscle would be inherited.
+P: Today we know this almost never works: in the **vast majority** of cases, such inheritance **can't occur**. A bodybuilder's children aren't born with big muscles. Only changes to the DNA in gametes can be inherited.
+D: bio-gcse-lamarck-darwin
+P: **Darwin's explanation** of long necks: giraffes already **varied** in neck length because of their alleles. In a drought, those with longer necks reached more food, survived and bred, passing on the alleles for long necks.
+!: "Lamarck's and Darwin's ideas are the same because both explain change." Lamarck said changes acquired during life are inherited; Darwin said existing variation is selected by the environment.
+M3@3: What was the main idea of Lamarck's theory? | Changes gained in life are inherited | Only the best-suited organisms survive | Variation comes from mutations | New species form when populations split | Lamarck thought characteristics acquired during an organism's life could be passed to its offspring.
+K: **Lamarck**: changes made **during an organism's life** are **inherited**. We now know this almost never happens. **Darwin**: existing **variation** is **selected**.
+EXAM3#biology-u15-63-e1@3: Compare how Lamarck and Darwin would explain why giraffes have long necks. | 3 | Lamarck would say giraffes stretched their necks to reach food during their lives, and this acquired change was inherited by their young. Darwin would say giraffes already varied in neck length; those with longer necks were more likely to survive and breed, and passed on the alleles for long necks. | Lamarck: necks stretched during life ; Lamarck: the acquired change was inherited ; → Darwin: variation already existed, and longer-necked giraffes survived and passed on their alleles | Saying Darwin thought giraffes stretched their necks ; Saying giraffes chose to grow longer necks ; Describing only one scientist |  | Marks need a point about each scientist; the third mark needs the link to survival and passing on alleles.
+EXAM3#biology-u15-63-e2@2: Give three reasons why Darwin's theory was only gradually accepted. | 3 | It went against the belief that God created every living thing. There was not enough evidence at the time to convince many scientists. How characteristics are inherited was not known until about 50 years later. | It went against the belief that God created every living thing ; Not enough evidence at the time ; How characteristics are inherited was not known | Saying Darwin was not a scientist ; Saying there were no fossils ; Giving the same reason twice |  | One mark for each different reason; accept equivalent wording.
+EV: established | Darwin's voyage on HMS Beagle (1831–1836), and later studies of Galápagos specimens, contributed to his theory, published in On the Origin of Species in 1859.
+EV: established | Inheritance of acquired characteristics (Lamarckism) is not supported for most traits; heritable change comes from changes in DNA passed on in gametes.
+T: Natural selection | The process by which the individuals best suited to their environment survive and pass on their characteristics
+T: Lamarckism | The idea that changes gained during an organism's life can be passed to its offspring
+T: Theory | A well-tested explanation supported by evidence
+Q: What ship did Darwin sail on? | HMS Beagle, from 1831 to 1836.
+Q: What did Darwin notice about Galápagos finches? | Each island had its own kinds, with beaks suited to different foods.
+Q: Name Darwin's book and its date. | On the Origin of Species, 1859.
+Q: Give one reason the theory was slow to be accepted. | It challenged the belief that God made all living things, there was little evidence, or inheritance wasn't understood.
+Q: How long after the book was the mechanism of inheritance known? | About 50 years.
+Q: What did Lamarck think was inherited? | Changes an organism developed during its life.
+SUM: Darwin's voyage, experiments, discussions, geology and fossils led to his theory of natural selection.
+SUM: Individuals vary; the best suited survive and breed; their characteristics are passed on.
+SUM: On the Origin of Species (1859) was controversial.
+SUM: It was accepted slowly: it challenged religious belief, lacked evidence and couldn't explain inheritance.
+SUM: Lamarck thought changes made during life are inherited; this almost never happens.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.1 "Theory of evolution" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": Darwin, the Galápagos and natural selection | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
+SRC: Natural History Museum, London, "Charles Darwin: history's most famous biologist" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html
+
+## Wallace and speciation
+TIER: AI-checked
+S: Darwin wasn't the only person to think of natural selection. This lesson tells the story of Alfred Russel Wallace, who reached the same idea on the other side of the world, his work on warning colours and on how new species form, and the steps by which one species can become two.
+LV: GCSE · Foundation and Higher
+O: Describe Wallace's work and how it led Darwin to publish the theory of natural selection
+O: Explain the impact of Darwin's and Wallace's ideas on biology
+O: Describe the steps that give rise to new species
+REQ: aqa-gcse-biology:4.6.3.2.a @1,2
+REQ: aqa-gcse-biology:4.6.3.2.b @1
+REQ: aqa-gcse-biology:4.6.3.2.c @1
+REQ: aqa-gcse-biology:4.6.3.2.d @3
+REQ: aqa-gcse-biology:4.6.3.2.e @3
+PRE: Darwin and the theory of evolution
+H: Alfred Russel Wallace @1
+HOOK: In 1858, lying ill with fever on an island in what is now Indonesia, Alfred Russel Wallace wrote out an idea and posted it to Darwin. It was almost exactly the theory Darwin had been working on, unpublished, for twenty years.
+P: **Alfred Russel Wallace** was a naturalist who **worked all over the world**, especially in the Amazon and South-East Asia, **collecting evidence** for evolution. Thinking about what he had seen, he came up with the **theory of evolution by natural selection** **independently** of Darwin.
+P: In **1858** Darwin and Wallace's ideas were presented together in **joint writings**: a joint paper read to scientists in London. This pushed Darwin to finish and publish **On the Origin of Species** the **following year**, **1859**.
+D: bio-gcse-darwin-wallace
+P: Wallace is best known for two things:
+- **Warning colouration**: he explained why some animals, such as wasps and poison frogs, have bright colours. Predators learn that the colours mean a sting or poison, so brightly coloured individuals are attacked less, survive and pass on their alleles.
+- His **theory of speciation**: how new species form.
+D: bio-gcse-warning-colours
+M1@1: What happened in 1858? | Darwin and Wallace's ideas were presented together | Darwin set off on his voyage on HMS Beagle | Mendel published his work on pea plants | The structure of DNA was finally discovered | After the joint writings of 1858, Darwin hurried to finish his book, which came out in 1859.
+M1@1: How does warning colouration help an animal survive? | Predators learn to avoid it | It keeps the animal warm | It hides it against the background | It helps it find a mate in the dark | Predators that have been stung or poisoned once learn to leave the brightly coloured pattern alone.
+K: **Wallace** gathered evidence **worldwide** and proposed natural selection **independently**. **Joint writings** with Darwin in **1858** prompted **On the Origin of Species** in **1859**. Best known for **warning colouration** and **speciation**.
+H: The impact of their ideas @2
+P: Darwin and Wallace's ideas changed biology completely:
+- Instead of each species being created separately and staying the same, all living things are seen as **related**, descended from **common ancestors**.
+- It gave one explanation for the huge **variety** of life, and for **adaptations**: features suited to the environment.
+- It changed how organisms are **classified**, so that groups reflect evolutionary relationships.
+- It underpins modern biology, from understanding **antibiotic resistance** to tracing how diseases spread.
+P: Some people still disagree with evolution for religious reasons, but in science the theory is now **widely accepted**, supported by evidence from fossils, genetics and observed change.
+M2@2: How did Darwin and Wallace's ideas change biology? | All species were seen as related | Species were shown never to change | Genes were found on chromosomes | Fossils were shown to be young | Natural selection means living things share common ancestors and change over time.
+K: **Impact**: all organisms are **related** through **common ancestors**; it explains **variety** and **adaptations**, shapes **classification**, and underpins modern biology.
+H: How new species form @3
+P: Wallace did a lot of **pioneering work** on speciation. Since then, much **more evidence** has built up, leading to our **current understanding** of how speciation happens.
+P: The steps that give rise to a new species:
+- **Isolation**: two populations of a species become separated, for example by a new river, a mountain range, or rising sea level, so they can't breed with each other.
+- **Genetic variation**: each population has a wide range of alleles, and the two populations have different ones.
+- **Natural selection**: conditions differ on each side, such as climate, food or predators. In each population the alleles for the best-suited phenotypes become more common, but they are **different** alleles in each.
+- **Speciation**: over a long time the two populations become so different that they can **no longer interbreed** to produce **fertile offspring**. They are now two species.
+D: bio-gcse-speciation-steps
+D: bio-gcse-speciation
+!: "Isolation alone makes a new species." Isolation only stops the populations mixing. They become new species only after natural selection has made them too different to produce fertile offspring together.
+SEQ3@3: Put the steps of speciation in order. | Two populations become isolated ; Each population has its own genetic variation ; Natural selection favours different alleles in each ; They can no longer produce fertile offspring together | Isolation, then different selection pressures, until the populations are too different to breed.
+SA3@3: A population of lizards is split by rising sea levels onto two islands, one hot and dry and one cool and wet. Suggest how this could lead to two new species. | The two populations are isolated, so they can't interbreed. Each has different variation. Different conditions on each island mean natural selection favours different alleles. Over many generations they become so different they can't produce fertile offspring together. | Isolated, so no interbreeding ; Different conditions favour different alleles ; Eventually can't produce fertile offspring: two species
+K: **Speciation**: **isolation** → **genetic variation** in each population → **natural selection** of different alleles → populations can **no longer produce fertile offspring** together.
+EXAM4#biology-u15-64-e1@3: Describe the steps that give rise to a new species. | 4 | Two populations of a species become isolated, for example by a river or the sea, so they can't interbreed. Each population has genetic variation. The conditions in each area are different, so natural selection favours different alleles in each population. Eventually the populations are so different that they cannot interbreed to produce fertile offspring, so they are two species. | Populations become isolated ; Genetic variation in each population ; Different conditions, so natural selection favours different alleles ; → So eventually they cannot produce fertile offspring together | Saying animals choose to change ; Missing isolation ; Saying isolation alone makes a new species |  | One mark per step; the last mark needs the link to fertile offspring.
+EXAM2#biology-u15-64-e2@1: Describe the part Alfred Russel Wallace played in the publication of Darwin's theory. | 2 | Wallace reached the theory of natural selection independently, from evidence he gathered around the world. His joint writings with Darwin in 1858 pushed Darwin into publishing On the Origin of Species in 1859. | Proposed the theory independently of Darwin ; Joint writings in 1858 led Darwin to publish in 1859 | Saying Wallace wrote On the Origin of Species ; Saying Wallace disagreed with natural selection ; Confusing Wallace with Mendel |  | Accept 'published with Darwin' for the second mark if the effect on Darwin is described.
+EV: established | Darwin's and Wallace's papers were read together at the Linnean Society in July 1858; On the Origin of Species was published in November 1859.
+EV: established | Allopatric speciation, in which geographically isolated populations diverge until reproductively isolated, is well documented.
+T: Speciation | The formation of a new species
+T: Isolation | When populations are separated and can't breed with each other
+T: Warning colouration | Bright colours that warn predators an animal is harmful or tastes bad
+T: Common ancestor | An earlier species from which two or more later species evolved
+Q: Who proposed natural selection independently of Darwin? | Alfred Russel Wallace.
+Q: What happened in 1858? | Darwin and Wallace's ideas were presented together in joint writings.
+Q: What is Wallace best known for? | His work on warning colours in animals, and on how new species form.
+Q: Why do some animals have warning colours? | Predators learn to avoid them, so they survive and pass on their alleles.
+Q: What must happen for two populations to be new species? | They can no longer interbreed to produce fertile offspring.
+Q: Name the four steps of speciation. | Isolation, genetic variation, natural selection, speciation.
+SUM: Wallace proposed natural selection independently, from evidence he collected worldwide.
+SUM: After joint writings in 1858, Darwin published On the Origin of Species in 1859.
+SUM: Wallace is known for work on warning colouration and on speciation.
+SUM: Their ideas showed all living things are related through common ancestors.
+SUM: Speciation: isolation, variation, natural selection, then no fertile offspring together.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.2 "Speciation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: Natural History Museum, London, "Who was Alfred Russel Wallace?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/who-was-alfred-russel-wallace.html
+SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species": allopatric speciation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
+
+## Understanding genetics
+TIER: AI-checked
+S: Today we know genes are sections of DNA on chromosomes. Working that out took about a hundred years and many scientists. This lesson follows the story from Mendel's pea plants to the structure of DNA, and asks why Mendel's discovery was ignored in his lifetime.
+LV: GCSE · Foundation and Higher
+O: Describe Mendel's breeding experiments and what he concluded about inheritance
+O: Explain why the importance of Mendel's work wasn't recognised until after his death
+O: Describe how later discoveries about chromosomes, genes and DNA led to the gene theory
+REQ: aqa-gcse-biology:4.6.3.3.b @1
+REQ: aqa-gcse-biology:4.6.3.3.a @1,2
+REQ: aqa-gcse-biology:4.6.3.3.c @3
+REQ: aqa-gcse-biology:4.6.3.3.d @3
+REQ: aqa-gcse-biology:4.6.3.3.e @3
+REQ: aqa-gcse-biology:4.6.3.3.f @3
+PRE: Genetic inheritance
+PRE: Darwin and the theory of evolution
+H: Mendel's peas @1
+HOOK: Gregor Mendel grew and counted almost 30,000 pea plants in a monastery garden. His results explained heredity, but when he died in 1884 hardly anyone had read them.
+P: In the **mid-19th century** (the 1850s and 1860s), **Gregor Mendel**, a monk in what is now the Czech Republic, did **breeding experiments** on **pea plants**. He studied clear-cut characteristics, such as **tall** or **dwarf** plants, and round or wrinkled seeds.
+P: He crossed pure-breeding tall plants with pure-breeding dwarf plants. **All** the offspring were tall. When he bred these offspring together, the dwarf characteristic **reappeared**: about **3 tall to 1 dwarf**.
+P: From his results he concluded that each characteristic is controlled by **'units'** that are **passed on to offspring unchanged**. The dwarf unit hadn't blended away in the tall offspring; it was hidden, then came back. Today we call these units **genes**, and the hidden version a **recessive allele**.
+D: bio-gcse-mendel-peas
+D: bio-gcse-monohybrid
+!: "Offspring are a blend of their parents." Mendel showed the units don't blend: a characteristic can skip a generation and reappear unchanged.
+M1@1: What did Mendel experiment on? | Pea plants | Fruit flies | Bacteria | Finches | Mendel bred pea plants and counted the characteristics of the offspring.
+NUM1@1: In Mendel's second generation, 300 plants were tall. Using a 3 : 1 ratio, how many plants would you expect to be dwarf? | 100 | 0 | plants | 3 tall : 1 dwarf, so dwarf = 300 ÷ 3 = 100.
+K: **Mendel** (mid-1800s) bred **pea plants**. Characteristics are controlled by **'units'** (genes) **passed on unchanged**; a hidden characteristic can reappear (e.g. **3 : 1**).
+H: Ignored for 35 years @2
+P: Mendel published his results in **1866**, but their importance wasn't recognised until after his death. Reasons include:
+- He published in a little-known journal, so few scientists read it.
+- He was a monk, not part of the main scientific community.
+- Nobody had seen **chromosomes** or **genes**, so there was no structure in the cell to explain his 'units'.
+- Many scientists believed characteristics **blended**, and his maths-based approach was unusual in biology.
+P: In **1900**, other scientists got similar results and found Mendel's paper. Only then was his work seen as important.
+M2@2: Why wasn't the importance of Mendel's work recognised in his lifetime? | Nobody knew of chromosomes or genes | His experiments gave no results | He studied animals, not plants | He worked after Darwin had died | With no known structure to explain his 'units', and little readership, his work was overlooked.
+SA3@2: Suggest why scientists in the 1860s did not see the importance of Mendel's work. | Few read it because it was in a little-known journal and he was not well known. Genes and chromosomes had not been discovered, so his 'units' could not be explained. Many believed characteristics blended. | Few scientists read it ; No knowledge of chromosomes or genes ; Belief in blending inheritance
+K: Mendel's work was **overlooked** until 1900: little-read, by an unknown monk, and **genes and chromosomes were unknown**.
+H: Building the gene theory @3
+P: The understanding of genetics developed step by step:
+- **Late 19th century**: improved microscopes and stains let scientists see **chromosomes** and how they behave when cells **divide**.
+- **Early 20th century**: scientists noticed that **chromosomes behaved in the same way as Mendel's 'units'**: they come in pairs and separate when gametes form. This suggested that the units, now called **genes**, are **located on chromosomes**.
+- **Mid-20th century**: in **1953** the **structure of DNA** was worked out by Watson and Crick, using X-ray images by Rosalind Franklin. Then scientists worked out **how genes work**: the base code that makes proteins.
+P: This work by **many scientists** over about a century led to the **gene theory**.
+D: bio-gcse-gene-timeline
+D: bio-gcse-double-helix
+SEQ3@3: Put these discoveries in order. | Mendel's 'units' from pea experiments ; Chromosomes seen during cell division ; Genes linked to chromosomes ; Structure of DNA worked out | Mid-1800s, late 1800s, early 1900s, then 1953.
+M3@3: What showed that genes are on chromosomes? | Chromosomes behaved like Mendel's units | The DNA structure was found in 1953 | Mendel saw them with a microscope | Darwin's finches had different beaks | Chromosomes pair and separate just as Mendel's units do, which suggested the units are on them.
+K: **Late 1800s**: chromosomes seen in cell division. **Early 1900s**: chromosomes behave like Mendel's units, so **genes are on chromosomes**. **1953**: **DNA structure**, then how genes work. Many scientists → **gene theory**.
+EXAM3#biology-u15-65-e1@1: Describe what Mendel did and what he concluded. | 3 | Mendel carried out breeding experiments on pea plants, crossing plants with different characteristics such as tall and dwarf and counting the offspring. He concluded that each characteristic is controlled by units that are passed on to offspring unchanged. | Breeding experiments on pea plants ; Counted characteristics of offspring over generations ; Concluded inheritance is by units passed on unchanged | Saying Mendel discovered DNA ; Saying he worked on fruit flies ; Saying characteristics blend |  | Accept 'genes' for 'units' in the final mark.
+EXAM4#biology-u15-65-e2@3: Describe how the understanding of genetics developed after Mendel's experiments. | 4 | In the late 19th century, scientists observed how chromosomes behave during cell division. In the early 20th century they saw that chromosomes behaved like Mendel's units, so they concluded the units, now called genes, were on chromosomes. In 1953 DNA's structure was worked out, and then how genes work. Many scientists' work together built the gene theory. | Late 1800s: chromosomes observed in cell division ; Early 1900s: chromosomes behave like Mendel's units ; → So genes are on chromosomes ; Mid-1900s: DNA structure and gene function worked out | Putting events in the wrong order ; Saying Mendel saw chromosomes ; Missing the link between units and chromosomes |  | Award marks for correct stages in the correct order.
+EV: established | Mendel presented his pea experiments in 1865 and published them in 1866; they were rediscovered independently in 1900 by de Vries, Correns and von Tschermak.
+EV: established | The Sutton–Boveri chromosome theory (about 1902–1903) proposed that Mendel's factors are carried on chromosomes; the double-helix structure of DNA was published in 1953.
+T: Gene | A short section of DNA on a chromosome that codes for a characteristic
+T: Gene theory | The theory that characteristics are inherited through genes on chromosomes
+T: Pure-breeding | Always producing offspring with the same characteristic when bred together
+Q: What did Mendel study? | Inheritance in pea plants.
+Q: What did Mendel call the things that control characteristics? | 'Units', now called genes.
+Q: What ratio did Mendel find in the second generation? | About 3 tall to 1 dwarf.
+Q: Give one reason Mendel's work was ignored. | Genes and chromosomes were unknown; few people read his paper.
+Q: What was observed in the late 19th century? | Chromosomes and how they behave during cell division.
+Q: When was the structure of DNA worked out? | 1953, the mid-20th century.
+SUM: Mendel bred pea plants and found characteristics are passed on as unchanged 'units'.
+SUM: His work was overlooked until after his death, partly because genes and chromosomes were unknown.
+SUM: Late 1800s: chromosomes observed during cell division.
+SUM: Early 1900s: chromosomes behave like Mendel's units, so genes are on chromosomes.
+SUM: 1953: DNA structure found, then how genes work; many scientists built the gene theory.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.3 "The understanding of genetics" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 12.1 "Mendel's Experiments and the Laws of Probability" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
+SRC: OpenStax, Biology 2e, section 13.1 "Chromosomal Theory and Genetic Linkage" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage
+
+## Fossils and the evidence for evolution
+TIER: AI-checked
+S: How do we know life has changed over billions of years? This lesson looks at the evidence: genes, fossils and bacteria that evolve before our eyes. It explains the three ways fossils form, why the record of early life is patchy, and how to read an evolutionary tree.
+LV: GCSE · Foundation and Higher
+O: Describe the evidence for evolution, including genes, fossils and antibiotic resistance
+O: Describe how fossils form and explain why the fossil record of early life is incomplete
+O: Interpret evolutionary trees and other information about how organisms have changed
+REQ: aqa-gcse-biology:4.6.3.4.a @1
+REQ: aqa-gcse-biology:4.6.3.4.b @1
+REQ: aqa-gcse-biology:4.6.3.4.c @1
+REQ: aqa-gcse-biology:4.6.3.5.a @2
+REQ: aqa-gcse-biology:4.6.3.5.b @2
+REQ: aqa-gcse-biology:4.6.3.5.c @2
+REQ: aqa-gcse-biology:4.6.3.5.d @3
+REQ: aqa-gcse-biology:4.6.3.5.e @3
+PRE: Understanding genetics
+H: The evidence @1
+HOOK: In 2004, scientists predicted that a fish with leg-like fins should be found in rocks about 375 million years old. They searched those rocks in Arctic Canada and found Tiktaalik: half fish, half land animal.
+P: Today, natural selection is **widely accepted** by scientists as the explanation of evolution. Darwin had little evidence; now there is a lot:
+- **Genes**: we now know characteristics are **inherited through genes**, which explains how variation is inherited, the missing piece in Darwin's time. DNA also shows how closely species are related.
+- **The fossil record**: fossils show how living things have changed over millions of years.
+- **Antibiotic resistance**: we can watch bacteria **evolve resistance** to antibiotics in just a few years.
+M1@1: Which of these is evidence for evolution? | Bacteria becoming resistant to antibiotics | Clones being identical to their parent | Plants growing taller in sunlight | Muscles growing with exercise | We can observe natural selection making bacteria resistant, which shows evolution happening.
+K: Evolution is now **widely accepted**. Evidence: **genes** pass characteristics on; the **fossil record**; how **antibiotic resistance** evolves in bacteria.
+H: How fossils form @2
+P: **Fossils** are what is left of organisms that lived **millions of years ago**, found in **rocks**. They form in three ways:
+- From parts of organisms that **didn't decay**, because at least one condition that decay needs was missing. For example, insects trapped in **amber** (tree resin) or animals frozen in ice, where there is too little oxygen, warmth or moisture for microorganisms.
+- When parts of an organism are **replaced by minerals** as they slowly decay. This is how most bone and shell fossils form: a rock copy of the original.
+- As **preserved traces**: **footprints**, **burrows** and **rootlet traces** left in mud that later hardened into rock.
+D: bio-gcse-fossil-types
+P: **Why is the fossil record incomplete?** Many of the earliest life forms were **soft-bodied**, so they left few traces. And most of those traces have been **destroyed by geological activity**, such as rocks being folded, melted or worn away. So scientists **cannot be certain how life began** on Earth.
+!: "Every organism that died left a fossil." Fossils only form in rare conditions, and soft bodies rarely fossilise, so the record has big gaps.
+MATCH2@2: Match each fossil to how it formed. | Insect in amber = Conditions for decay were absent ; Dinosaur bone in rock = Replaced by minerals ; Dinosaur footprint = A preserved trace ; Worm burrow = A preserved trace | Fossils form when decay is prevented, when minerals replace tissue, or as traces.
+M2@2: Why can't scientists be sure how life began? | Early life was soft-bodied and left few traces | Fossils of early life are all too large | Early organisms decayed far too slowly | Fossils are only found in amber | Soft bodies rarely fossilise, and geological activity destroyed most early traces.
+K: **Fossils**: remains in rock. Formed by **no decay** (e.g. amber), **mineral replacement**, or **traces** (footprints, burrows, rootlet traces). Early life was **soft-bodied** and traces were **destroyed by geological activity**, so how life began is **uncertain**.
+H: Reading the record @3
+P: Rock forms in layers, with the **oldest at the bottom**: older rock lies below younger rock. Fossils in deeper layers are generally older. Comparing layers shows **how much or how little organisms have changed** as life developed. Some, like sharks and horseshoe crabs, have changed little over hundreds of millions of years; others, like horses, have changed a lot.
+D: bio-gcse-fossil-layers
+P: An **evolutionary tree** shows how scientists believe organisms are **related**. It uses **classification data** for living organisms and **fossil data** for extinct ones.
+- The base of the tree is the **common ancestor**.
+- Each branching point is a common ancestor of the organisms above it.
+- Two organisms whose branches join **more recently** (closer to the tips) are **more closely related**.
+- A branch that stops before the present is an **extinct** species.
+D: bio-gcse-evo-tree
+P: In the exam you may need to **extract** information from **charts**, **graphs** or **tables** and interpret it, as well as from evolutionary trees: for example, a table of fossil dates or a graph of a species' numbers over time.
+X: Using the evolutionary tree of dogs, cats, lions and the sabre-tooth.
+> Lions and cats meet at the most recent branching point, so they are the most closely related.
+> The dog branch splits off nearest the base, so dogs are least closely related to the cats.
+> The sabre-tooth branch ends before today, so it is extinct; scientists know it only from fossils.
+!: "Humans evolved from modern chimpanzees." Humans and chimpanzees share a common ancestor that lived millions of years ago; neither evolved from the other.
+M3@3: On an evolutionary tree, which two species are most closely related? | Those sharing the most recent common ancestor | Those at opposite ends of the tree | Those whose branches end at the same height | Those with the longest branches | The more recently two branches split, the more closely related the organisms are.
+SA3@3: Explain how fossils in different rock layers can show that organisms have changed over time. | Rock layers form one on top of another, so deeper layers are older. Comparing fossils from deeper and shallower layers shows how organisms looked at different times, so you can see how much they have changed. | Deeper layers are older ; Compare fossils in different layers ; Shows how much organisms changed
+K: Lower rock layers are **older**; fossils show **how much or how little** organisms have changed. **Evolutionary trees** use classification and fossil data; organisms with a **more recent common ancestor** are **more closely related**.
+EXAM3#biology-u15-66-e1@2: Describe three ways in which fossils can be formed. | 3 | Parts of an organism do not decay because a condition needed for decay, such as oxygen, is missing. Minerals gradually replace parts of the organism as it decays. Traces of an organism, such as footprints or burrows, are preserved in rock. | Parts not decayed because conditions for decay are absent ; Parts replaced by minerals as they decay ; Preserved traces such as footprints, burrows or rootlet traces | Saying fossils form when organisms decay completely ; Describing only one way ; Saying all fossils are in amber |  | One mark for each correct way; examples alone without the process gain no marks.
+EXAM2#biology-u15-66-e2@2: Explain why there are very few fossils of the earliest forms of life. | 2 | The earliest life forms were soft-bodied, so they left few traces. Most traces that did form have been destroyed by geological activity. | Early organisms were soft-bodied, so few traces formed ; Traces destroyed by geological activity | Saying there was no life then ; Saying fossils decay over time ; Saying scientists haven't looked |  | Accept 'rocks moved, melted or eroded' for geological activity.
+EV: established | Fossils form by permineralisation, preservation in conditions that prevent decay (e.g. amber, ice) and as trace fossils.
+EV: established | Tiktaalik roseae, a 375-million-year-old transitional fossil between fish and four-limbed animals, was found in 2004 in rocks predicted to contain such forms.
+T: Fossil | The remains or traces of an organism from millions of years ago, found in rock
+T: Evolutionary tree | A diagram showing how scientists think organisms are related
+T: Fossil record | The history of life shown by all the fossils found
+T: Trace fossil | A preserved sign of an organism, such as a footprint or burrow
+Q: Name three kinds of evidence for evolution. | Genes, the fossil record, and antibiotic resistance in bacteria.
+Q: Why don't insects in amber decay? | Conditions needed for decay, such as oxygen, are absent.
+Q: Give two examples of trace fossils. | Footprints, burrows or rootlet traces.
+Q: Why are early life forms rare as fossils? | They were soft-bodied, and traces were destroyed by geological activity.
+Q: In rock layers, where are the oldest fossils? | Usually in the deepest layers.
+Q: What data are used to build evolutionary trees? | Classification data for living organisms and fossil data for extinct ones.
+SUM: Evolution is widely accepted; evidence comes from genes, fossils and antibiotic resistance.
+SUM: Fossils are remains of ancient organisms found in rocks.
+SUM: They form where decay is prevented, by mineral replacement, or as traces.
+SUM: Early soft-bodied life left few traces, so how life began is uncertain.
+SUM: Fossils show how much organisms changed; evolutionary trees show relationships.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.3.4 "Evidence for evolution" and 4.6.3.5 "Fossils" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": evidence of evolution from fossils and molecular biology | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
+SRC: Natural History Museum, London, "What is a fossil?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/what-are-fossils.html
+
+## Extinction
+TIER: AI-checked
+S: More than 99% of all species that have ever lived are now extinct. This lesson explains what extinction means, the factors that can wipe a species out, from new predators to asteroid strikes, and why the rate of extinction today worries scientists.
+LV: GCSE · Foundation and Higher
+O: Define extinction
+O: Describe factors that can lead to a species becoming extinct
+O: Explain how a combination of factors drove a real species to extinction
+REQ: aqa-gcse-biology:4.6.3.6.a @1
+REQ: aqa-gcse-biology:4.6.3.6.b @2,3
+PRE: Fossils and the evidence for evolution
+H: What extinction means @1
+HOOK: The last passenger pigeon, a bird called Martha, died in Cincinnati Zoo in 1914. Only a century earlier, flocks of billions had darkened the skies of North America for days.
+P: A species becomes **extinct** when **no individuals** of it are **still alive** anywhere. Once a species is extinct, it can't come back.
+P: Extinction is a normal part of evolution: most species that have ever lived are extinct, and we know them only from **fossils**. A species that is still alive but in danger of extinction is called **endangered**.
+D: bio-gcse-life-timeline
+M1@1: When is a species extinct? | No individuals of it are left alive | Only a few individuals are left | It lives only in zoos | It has stopped reproducing for a year | Extinction means there are no living individuals of the species anywhere.
+K: **Extinct**: **no individuals** of the species remain **alive**. Most species that ever lived are extinct.
+H: Causes of extinction @2
+P: Factors that can contribute to extinction:
+- **New predators**: a predator arrives that the species has no defence against.
+- **New diseases**: a disease, often brought in by people or other animals, that kills many individuals.
+- **New, more successful competitors**: another species is better at getting the same food, water or space.
+- **Habitat destruction**: for example, forests cut down for farming or building.
+- **Climate change**: conditions change faster than the species can adapt by natural selection.
+- **Single catastrophic events**: such as a huge volcanic eruption or an asteroid collision. An asteroid strike 66 million years ago helped wipe out the dinosaurs.
+D: bio-gcse-extinction-factors
+P: Species are most at risk when they have **small populations**, **little genetic variation**, or live in **only one place**, because then one change can affect them all.
+!: "Extinction is always caused by humans." Extinctions happened long before humans, but human activity is now making them much more common.
+MS2@2: Which factors can contribute to extinction? | A new predator ; A new disease ; Rapid climate change ; Destruction of habitat | A large, varied population ; Plenty of food | New predators, diseases, competitors, habitat loss, climate change and catastrophes can all cause extinction.
+M2@2: Why is a species with little genetic variation at greater risk of extinction? | None may survive a new disease | It cannot find mates in its own area | Its members are all too large | It reproduces too quickly | Without variation, no individuals may have alleles that let them survive a change.
+K: **Factors**: new **predators**, new **diseases**, new **competitors**, **habitat destruction**, **climate change**, **catastrophic events**. Small, uniform or isolated populations are most at risk.
+H: The dodo @3
+P: The **dodo** was a large, flightless bird found only on the island of **Mauritius**. With no natural predators, it nested on the ground.
+- From 1598, sailors arrived. They hunted the birds.
+- They brought **new predators**: rats, pigs, dogs and monkeys, which ate dodo eggs and chicks.
+- Forests were cleared, destroying **habitat**.
+- The dodo reproduced slowly and lived only on one island, so it couldn't recover.
+P: By about **1662** no dodos were left: within about 70 years of people arriving.
+D: bio-gcse-dodo-story
+SA3@3: The dodo had no natural predators before sailors arrived. Explain why the dodo became extinct so quickly. | The dodo had no defences because it had evolved without predators, so it nested on the ground and couldn't fly. People hunted it, and introduced rats, pigs and dogs ate its eggs. Its forest habitat was destroyed. It lived only on one island and bred slowly, so the population couldn't recover. | No defences against new predators ; Hunting and introduced animals eating eggs ; Habitat destroyed ; Small, isolated population that bred slowly
+M3@3: Which factor contributed most to the dodo's extinction? | New predators brought by sailors | An asteroid collision | Competition from other birds | A lack of food on the island | Rats, pigs and dogs ate eggs, and people hunted adults; the dodo had no defences.
+K: **Dodo**: flightless, only on **Mauritius**, no predators. People and **introduced animals** (rats, pigs, dogs), plus **habitat loss**, made it **extinct** by about **1662**.
+EXAM2#biology-u15-67-e1@1: State what is meant by the term extinct. | 1 | A species is extinct when there are no individuals of that species left alive. | No individuals of the species remain alive | Saying only a few are left ; Saying it is in a zoo ; Confusing extinct with endangered |  | Accept 'none of the species is alive anywhere' as an equivalent answer.
+EXAM4#biology-u15-67-e2@2: Describe four factors that could cause a species to become extinct. | 4 | A new predator may eat it faster than it can reproduce. A new disease may kill many individuals. A new competitor may take its food or space. Its habitat may be destroyed, the climate may change, or a catastrophic event such as an asteroid strike may kill it. | New predators ; New diseases ; New, more successful competitors ; Habitat destruction, climate change or a catastrophic event | Listing the same factor twice ; Saying 'too many babies' ; Giving vague answers such as 'humans' with no detail |  | One mark per different factor, to a maximum of four.
+EV: established | Most species that have ever existed are extinct; estimates commonly exceed 99%.
+EV: established | The dodo of Mauritius was last reliably recorded in 1662; hunting, introduced animals and habitat change contributed to its extinction.
+T: Extinct | When no individuals of a species are still alive
+T: Endangered | At risk of becoming extinct
+T: Habitat | The place where an organism lives
+Q: What does extinct mean? | No individuals of the species are still alive.
+Q: Name four factors that can cause extinction. | Any four of: new predators, new diseases, new competitors, habitat destruction, climate change, catastrophic events.
+Q: What kind of event helped wipe out the dinosaurs? | An asteroid collision about 66 million years ago.
+Q: Where did the dodo live? | Only on the island of Mauritius.
+Q: Which animals introduced by sailors harmed the dodo? | Rats, pigs and dogs, which ate eggs and chicks.
+Q: Why are small, isolated populations at greater risk? | One change can affect them all and there is little variation.
+SUM: A species is extinct when none of it is left alive.
+SUM: Most species that have ever lived are now extinct.
+SUM: New predators, diseases and competitors can cause extinction.
+SUM: So can habitat destruction, climate change and catastrophic events.
+SUM: The dodo died out within about 70 years of people reaching Mauritius.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.6 "Extinction" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: Natural History Museum, London, "What happened to the dodo?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/dodo-extinction.html
+SRC: OpenStax, Biology 2e, section 47.2 "Biodiversity, Mass Extinctions and Human Impact" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/47-2-threats-to-biodiversity
+
+## Antibiotic-resistant bacteria
+TIER: AI-checked
+S: Antibiotics once turned deadly infections into minor illnesses. Now some bacteria shrug them off. This lesson explains how bacteria evolve resistance so fast, why resistant strains like MRSA spread, and what doctors, patients and farmers can do to slow it down.
+LV: GCSE · Foundation and Higher
+O: Explain why bacteria can evolve rapidly and how an antibiotic-resistant strain develops and spreads
+O: Describe ways of reducing the rate at which resistant strains develop
+O: Explain why developing new antibiotics is unlikely to solve the problem
+REQ: aqa-gcse-biology:4.6.3.7.a @1
+REQ: aqa-gcse-biology:4.6.3.7.b @1
+REQ: aqa-gcse-biology:4.6.3.7.c @1
+REQ: aqa-gcse-biology:4.6.3.7.d @2
+REQ: aqa-gcse-biology:4.6.3.7.e @3
+PRE: Evolution by natural selection
+PRE: Fossils and the evidence for evolution
+H: Evolution in a hurry @1
+HOOK: Penicillin was first mass-produced in the 1940s. Within a few years, doctors were already finding Staphylococcus bacteria it couldn't kill.
+P: Bacteria can **evolve very quickly** because they **reproduce at a fast rate**. In good conditions, a bacterium can be dividing every 20 minutes or so: one becomes eight in one hour, giving many generations in a day. Natural selection can act on every generation.
+D: bio-gcse-bacteria-doubling
+P: How a resistant strain develops:
+- When bacteria divide, **mutations** sometimes happen. These produce **new strains** of the bacterium.
+- By chance, a mutation may make a strain **resistant** to an antibiotic, so the antibiotic **doesn't kill** it.
+- When the antibiotic is used, the non-resistant bacteria die but the resistant ones **survive and reproduce**. So the number of resistant bacteria **rises**.
+- The resistant strain then **spreads**, because nobody is **immune** to it yet and no treatment **works** against it.
+D: bio-gcse-resistance-steps
+P: **MRSA** (methicillin-resistant *Staphylococcus aureus*) is a well-known bacterium that is **resistant to many antibiotics**. It can cause serious infections, especially in hospitals.
+!: "Antibiotics make bacteria mutate into resistant forms." The mutation happens randomly. The antibiotic only selects the bacteria that already happen to be resistant.
+NUM1@1: A bacterium divides every 20 minutes. How many bacteria will there be after 2 hours, starting from one? | 64 | 0 | bacteria | Number of divisions = 120 ÷ 20 = 6; bacteria = 2 × 2 × 2 × 2 × 2 × 2 = 64.
+SEQ1@1: Put the steps in the development of a resistant strain in order. | A mutation makes one bacterium resistant ; An antibiotic kills the non-resistant bacteria ; The resistant bacteria survive and reproduce ; The resistant strain spreads | Natural selection in action: random mutation, selection by the antibiotic, then multiplication and spread.
+M1@1: What is MRSA? | A bacterium resistant to many antibiotics | A virus that infects bacteria | A new type of antibiotic | A vaccine against hospital infections | MRSA is a strain of Staphylococcus aureus that most antibiotics can't kill.
+K: Bacteria **reproduce fast**, so they **evolve quickly**. **Mutations** give new **strains**; a **resistant** strain survives the antibiotic, **reproduces** and **spreads** (no immunity, no treatment). **MRSA** is resistant to antibiotics.
+H: Slowing resistance down @2
+P: To **reduce the rate** at which resistant strains develop:
+- **Doctors** should **not prescribe antibiotics inappropriately**, for example for **non-serious** infections or for viral infections. Antibiotics don't work on viruses, so using them only selects resistant bacteria.
+- **Patients** should **complete their course** of antibiotics, even when they feel better, so that **every** bacterium is killed, leaving none to mutate into a resistant strain.
+- The use of antibiotics in **agriculture** (for example, given routinely to farm animals) should be **restricted**.
+D: bio-gcse-slow-resistance
+P: Hospitals also reduce the spread of resistant bacteria such as MRSA with good **hygiene**: handwashing, alcohol gels, and isolating infected patients.
+M2@2: Why should antibiotics not be prescribed for a cold? | Colds are caused by viruses | Colds are not infectious at all | Antibiotics make colds last longer | Colds are caused by fungi | Antibiotics don't kill viruses; using them needlessly helps resistant bacteria to be selected.
+SA3@2: Explain why patients should finish their course of antibiotics even if they feel better. | Feeling better doesn't mean every bacterium is dead. If the course is stopped early, some bacteria may survive. These may be the more resistant ones, which could reproduce and form a resistant strain. | Some bacteria may still be alive ; The survivors may be more resistant ; They could reproduce, forming a resistant strain
+K: **Slow resistance**: don't prescribe for **viral** or **non-serious** infections; **complete the course**; **restrict** antibiotics in **agriculture**. Good **hygiene** limits spread.
+H: Can new antibiotics keep up? @3
+P: Developing a **new antibiotic** is **costly and slow**: it can take 10 to 15 years and huge sums of money to discover, test and approve one. Meanwhile, new resistant strains keep appearing within a few years of an antibiotic being introduced.
+P: So new antibiotics are **unlikely to keep up** with the appearance of new resistant strains. That is why preventing resistance, by using antibiotics carefully, matters so much.
+M3@3: Why is developing new antibiotics unlikely to solve the problem of resistance? | Resistance evolves faster than new drugs are made | New antibiotics never work on bacteria | Bacteria cannot become resistant to new drugs | There are no more bacteria to study | Developing antibiotics is slow and expensive, while resistant strains appear quickly.
+K: New antibiotics are **costly and slow** to develop, so they're **unlikely to keep up** with new **resistant strains**.
+EXAM4#biology-u15-68-e1@1: Explain how a population of bacteria can become resistant to an antibiotic. | 4 | A mutation in one bacterium makes it resistant to the antibiotic. When the antibiotic is used, the non-resistant bacteria are killed, but the resistant one survives. It reproduces quickly, passing on the resistance allele. So the number of resistant bacteria increases. | A mutation produces a resistant bacterium ; The antibiotic kills the non-resistant bacteria ; The resistant bacteria survive and reproduce ; → So the resistant strain increases in the population | Saying the antibiotic causes the mutation ; Saying the bacteria become immune ; Saying people become resistant |  | Do not accept 'immune' for resistant; the final mark needs the link to the population.
+EXAM3#biology-u15-68-e2@2: Describe three ways to reduce the rate at which antibiotic-resistant strains of bacteria develop. | 3 | Doctors should not prescribe antibiotics for viral or minor infections. Patients should finish the whole course so every bacterium is killed. The use of antibiotics in agriculture should be restricted. | Don't prescribe for viral or minor infections ; Finish the whole course ; Restrict agricultural use | Saying 'take more antibiotics' ; Saying 'use antibiotics on viruses' ; Repeating the same point |  | One mark per correct method; accept hospital hygiene as an alternative only for spread, not development.
+EV: established | Antimicrobial resistance arises by mutation and gene transfer and is selected by antibiotic use; misuse in medicine and agriculture accelerates it.
+EV: established | Bringing a new antibiotic to market typically takes over a decade, and few new classes have been introduced since the 1980s.
+T: Antibiotic | A medicine that kills bacteria or stops them growing
+T: Strain | A genetic variant of a species of bacterium
+T: Antibiotic resistance | When bacteria are not killed by an antibiotic
+T: MRSA | A strain of Staphylococcus aureus resistant to many antibiotics
+Q: Why can bacteria evolve quickly? | They reproduce at a fast rate.
+Q: What produces new strains of bacteria? | Mutations.
+Q: Why does a resistant strain spread? | People aren't immune to it and there's no effective treatment.
+Q: Name a bacterium resistant to many antibiotics. | MRSA.
+Q: Give three ways to slow resistance. | Don't prescribe for viral or non-serious infections; complete the course; restrict use in farming.
+Q: Why won't new antibiotics solve the problem? | They are costly and slow to develop, so can't keep up.
+SUM: Bacteria evolve quickly because they reproduce fast.
+SUM: Mutations make new strains; resistant ones survive antibiotics, reproduce and spread.
+SUM: MRSA is resistant to antibiotics.
+SUM: Use antibiotics only when needed, finish the course and restrict farm use.
+SUM: New antibiotics are costly and slow, so unlikely to keep up with resistance.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.7 "Resistant bacteria" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: World Health Organization, "Antimicrobial resistance" fact sheet | guidance | 2026-12-06 | https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance
+SRC: NHS, "Antibiotic resistance" | guidance | 2026-12-06 | https://www.nhs.uk/conditions/antibiotics/antibiotic-antimicrobial-resistance/
+
+## Classification and the Linnaean system
+TIER: AI-checked
+S: There are around nine million species on Earth. To make sense of them, biologists sort them into groups. This lesson explains the system Carl Linnaeus devised in the 1700s, its seven levels from kingdom to species, and the two-part Latin names used for every species.
+LV: GCSE · Foundation and Higher
+O: Describe how Linnaeus classified living things by their structure and characteristics
+O: Name the seven levels of the Linnaean system, in order
+O: Use the binomial system and other information to show understanding of the Linnaean system
+REQ: aqa-gcse-biology:4.6.4.a @1
+REQ: aqa-gcse-biology:4.6.4.b @2,3
+REQ: aqa-gcse-biology:4.6.4.c @3
+PRE: Fossils and the evidence for evolution
+H: Sorting life into groups @1
+HOOK: A "robin" in Britain and a "robin" in North America are completely different birds. Without an agreed naming system, scientists in different countries could spend years arguing about animals that turn out not to be the same at all.
+P: **Classification** means sorting living things into **groups**. Traditionally, organisms were grouped according to their **structure** and **characteristics**: features you can see, such as whether an animal has a backbone, feathers or fur, or whether a plant has flowers.
+P: The system most used was developed in the 1700s by the Swedish scientist **Carl Linnaeus**. He sorted organisms into large groups, then split each group into smaller and smaller ones, based on the features they share. He relied on external features; later, microscopes and chemical analysis added new evidence.
+D: bio-gcse-classify-evidence
+!: "Linnaeus used DNA to classify organisms." DNA was unknown until the 20th century. Linnaeus used only features he could see.
+M1@1: What did Linnaeus use to classify organisms? | Their structure and characteristics | Their DNA base sequences in cells | Their chemical reactions inside cells | Their record in fossils only | Linnaeus grouped living things by observable features such as body structure.
+K: **Classification**: sorting organisms into **groups**. **Carl Linnaeus** grouped them by their **structure** and **characteristics**.
+H: The seven levels @2
+P: Linnaeus's system has seven levels, from the largest group to the smallest:
+- **Kingdom**: e.g. the animal kingdom.
+- **Phylum**: e.g. chordates, animals with a nerve cord (nearly all with a backbone).
+- **Class**: e.g. mammals.
+- **Order**: e.g. carnivores.
+- **Family**: e.g. the cat family.
+- **Genus**: e.g. *Panthera*, the big cats that roar.
+- **Species**: e.g. the lion.
+P: Each level contains **fewer** kinds of organism than the one above it, and the organisms in it share **more** features. Organisms in the same species are the most similar of all: they can breed together to produce fertile offspring.
+D: bio-gcse-linnaeus-levels
+P: A memory aid for the order: **K**ing **P**hilip **C**ame **O**ver **F**or **G**ood **S**oup.
+SEQ2@2: Put the Linnaean levels in order, from largest to smallest. | Kingdom ; Phylum ; Class ; Order ; Family ; Genus ; Species | King Philip Came Over For Good Soup.
+M2@2: Which level contains the fewest kinds of organism? | Species | Kingdom | Family | Class | Groups get smaller at each level; a species is the smallest.
+K: **Kingdom → phylum → class → order → family → genus → species**. Lower levels hold **fewer**, **more similar** organisms.
+H: Two-part names @3
+P: Every species is given a scientific name using the **binomial system** ("two names"):
+- The first part is the **genus**, written with a capital letter.
+- The second part is the **species**, written in lower case.
+- Both are in Latin and printed in *italics* (or underlined when handwritten).
+P: For example, the lion is ***Panthera leo***, the tiger is ***Panthera tigris*** and the leopard is ***Panthera pardus***. Sharing the genus *Panthera* shows they are closely related. The pet cat, ***Felis catus***, is in a different genus.
+D: bio-gcse-binomial-names
+P: Binomial names are the **same in every language**, so scientists everywhere know exactly which organism is meant, unlike common names such as "robin".
+X: The wolf is *Canis lupus*, the coyote is *Canis latrans* and the red fox is *Vulpes vulpes*.
+> The wolf and coyote share the genus *Canis*, so they are more closely related to each other than either is to the fox.
+> All three are in the dog family, so they also share family, order, class, phylum and kingdom.
+> The fox is in a different genus, *Vulpes*.
+!: "Two organisms in the same genus are the same species." A genus can hold several species; lions and tigers are both *Panthera*, but they are different species.
+M3@3: The brown bear is Ursus arctos. What is its genus? | Ursus | arctos | Ursidae | Mammalia | In a binomial name, the first part (with a capital letter) is the genus.
+SA3@3: Explain how you can tell from their scientific names that Panthera leo and Panthera tigris are closely related. | Both names start with the same genus, Panthera. Organisms in the same genus share more features than those in different genera, so the lion and tiger are closely related, though they are different species. | Same genus, Panthera ; Same genus means many shared features ; Different second name means different species
+K: **Binomial system**: **genus** (capital) + **species** (lower case), in italics, e.g. ***Panthera leo***. The same genus means **closely related**.
+EXAM2#biology-u15-69-e1@3: Explain the advantage of using binomial names rather than common names. | 2 | Binomial names are the same in every country and language, whereas common names vary. So scientists everywhere know exactly which organism is meant. | Binomial names are the same in every language or country ; → So there is no confusion about which organism is meant | Saying binomial names are shorter ; Saying common names are in Latin ; Not explaining the benefit |  | Accept an example of a confusing common name as part of the explanation.
+EXAM3#biology-u15-69-e2@2: Name the levels of the Linnaean system between kingdom and genus, in order. | 3 | Phylum, then class, then order, then family. | Phylum then class ; Then order ; Then family | Including species or kingdom ; Putting order before class ; Missing a level |  | Three marks for all four in the correct order; two for one error; one for two errors.
+EV: established | Carl Linnaeus introduced consistent binomial nomenclature in Species Plantarum (1753) and Systema Naturae (10th edition, 1758).
+EV: established | Scientific names are governed by international codes of nomenclature so that each species has one accepted name worldwide.
+T: Classification | Sorting living things into groups
+T: Binomial system | Naming a species with two parts: genus then species
+T: Genus | A group of closely related species; the first part of a binomial name
+T: Species | The smallest group; organisms that can breed to give fertile offspring
+T: Kingdom | The largest group in the Linnaean system
+Q: Who developed the traditional system of classification? | Carl Linnaeus.
+Q: What did he base groups on? | Structure and characteristics.
+Q: List the seven levels from largest to smallest. | Kingdom, phylum, class, order, family, genus, species.
+Q: Which two levels make up a binomial name? | Genus and species.
+Q: How is a binomial name written? | Genus with a capital letter, species lower case, in italics.
+Q: Why are the lion and tiger closely related? | They share the genus Panthera.
+SUM: Linnaeus classified living things by structure and characteristics.
+SUM: Levels: kingdom, phylum, class, order, family, genus, species.
+SUM: Lower levels contain fewer, more similar organisms.
+SUM: Binomial names give genus then species, e.g. Panthera leo.
+SUM: Binomial names are the same worldwide, avoiding confusion.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.4 "Classification of living organisms" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 20.1 "Organizing Life on Earth": taxonomic levels and binomial nomenclature | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth
+SRC: Natural History Museum, London, "What is taxonomy?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/what-is-taxonomy.html
+
+## New models of classification
+TIER: AI-checked
+S: Linnaeus could only sort organisms by what he could see. Better microscopes and chemical analysis of DNA changed that. This lesson explains how new evidence led to Carl Woese's three-domain system, and how evolutionary trees show the relationships between living and extinct organisms.
+LV: GCSE · Foundation and Higher
+O: Describe how improvements in microscopes and biochemistry led to new models of classification
+O: Describe the three-domain system and what each domain contains
+O: Interpret evolutionary trees and explain the data they are built from
+REQ: aqa-gcse-biology:4.6.4.d @1
+REQ: aqa-gcse-biology:4.6.4.e @1
+REQ: aqa-gcse-biology:4.6.4.f @2
+REQ: aqa-gcse-biology:4.6.4.g @3
+PRE: Classification and the Linnaean system
+H: New evidence, new groups @1
+HOOK: In 1977, Carl Woese compared a molecule found in every cell. Some "bacteria" from hot springs and salty lakes turned out to be as different from ordinary bacteria as bacteria are from humans.
+P: Linnaeus grouped organisms by external features he could see. As **biology developed**, scientists found new kinds of evidence, and **classification systems changed** to match:
+- **Microscopes improved**, especially the electron microscope, so scientists could study **internal structures** of cells, such as whether a cell has a nucleus.
+- Understanding of **biochemical processes** grew. Scientists could compare the chemicals inside cells, such as the base sequence of DNA and RNA, and the proteins they make.
+P: This evidence showed that some organisms that **looked** similar were not closely related, and some that looked different were. So **new models** of classification were proposed.
+D: bio-gcse-classify-evidence
+!: "A classification system, once made, never changes." Classification is a model that is updated as new evidence appears.
+M1@1: Which development allowed scientists to compare the DNA of organisms? | Chemical analysis of cells | Better hand lenses | Larger collections of fossils | Counting the number of legs | Analysing the chemicals in cells, such as DNA, showed how closely organisms are related.
+K: Better **microscopes** revealed **internal structures**; understanding of **biochemical processes** (e.g. DNA) grew. So **new models** of classification were proposed.
+H: The three-domain system @2
+P: Using evidence from **chemical analysis**, **Carl Woese** developed the **three-domain system** in 1990. A domain is a level above kingdom. Every organism belongs to one of three domains:
+- **Archaea**: primitive bacteria, mostly found in **extreme environments** such as hot springs, salt lakes or deep-sea vents. They look like bacteria but are chemically very different.
+- **Bacteria**: the **true bacteria**, such as those that cause disease or live in soil and in our gut.
+- **Eukaryota**: all organisms whose cells have a **nucleus**: **protists**, **fungi**, **plants** and **animals**.
+D: bio-gcse-three-domains
+MATCH2@2: Match each organism to its domain. | Microbe living in a boiling hot spring = Archaea ; Salmonella in food = Bacteria ; Mushroom = Eukaryota ; Oak tree = Eukaryota | Archaea live in extreme places; true bacteria are bacteria; anything with a nucleus is a eukaryote.
+M2@2: Which domain includes fungi, plants and animals? | Eukaryota | Archaea | Bacteria | Protista | All organisms with a nucleus in their cells belong to the domain Eukaryota.
+K: **Three-domain system** (**Carl Woese**), from **chemical analysis**: **archaea** (primitive bacteria, **extreme environments**), **bacteria** (**true bacteria**), **eukaryota** (**protists**, **fungi**, **plants**, **animals**).
+H: Evolutionary trees @3
+P: **Evolutionary trees** are a method scientists use to show the **relationships** they think exist between organisms. Trees are built from:
+- **current classification data** for **living** organisms, such as DNA and structure;
+- **fossil data** for **extinct** organisms.
+P: To read a tree: the base is a **common ancestor**; organisms whose branches join **more recently** are **more closely related**; a branch that stops before the present represents an **extinct** organism.
+D: bio-gcse-evo-tree
+!: "The organism at the end of the longest branch is the most evolved." Every living species at the tips has been evolving for the same length of time.
+M3@3: What data are used to place extinct organisms on an evolutionary tree? | Fossil data | DNA from living cells | Blood samples | Their binomial names alone | Extinct organisms can only be studied from fossils.
+SA3@3: Suggest why classification based on DNA can differ from classification based on appearance. | Organisms can look similar because they live in similar environments, not because they are closely related. DNA shows how many genetic differences there are, which reflects how recently they shared a common ancestor. So DNA can reveal relationships that appearance hides. | Similar appearance can come from similar environments ; DNA shows genetic similarity ; Reflects how recently they shared a common ancestor
+K: **Evolutionary trees** show how scientists believe organisms are **related**, drawing on **classification data** about living species and **fossil data** for extinct ones.
+EXAM3#biology-u15-70-e1@1: Explain why new models of classification have been proposed since Linnaeus. | 3 | Better microscopes showed internal structures of cells. Chemical analysis of DNA became possible as understanding of biochemical processes improved. So relationships were found that appearance had hidden, and new models were needed. | Better microscopes showed internal structures ; Chemical analysis of DNA became possible ; → So relationships were found that appearance had hidden | Saying Linnaeus used DNA ; Saying new species were invented ; Not linking new evidence to new models |  | The third mark needs the link between new evidence and changing the classification.
+EXAM3#biology-u15-70-e2@2: Describe the three-domain system. | 3 | Carl Woese divided organisms into three domains using evidence from chemical analysis. Archaea are primitive bacteria, mostly found in extreme environments; bacteria are the true bacteria; eukaryota include protists, fungi, plants and animals. | Archaea: primitive bacteria, mostly found in extreme environments ; Bacteria: true bacteria ; Eukaryota: protists, fungi, plants and animals | Naming kingdoms instead of domains ; Saying archaea have a nucleus ; Missing one domain |  | One mark for each correctly described domain.
+EV: established | Carl Woese and colleagues identified the Archaea from ribosomal RNA sequences in 1977 and proposed the three domains Archaea, Bacteria and Eukarya in 1990.
+EV: established | Phylogenetic trees are built from morphological, molecular and fossil data and are revised as new data emerge.
+T: Domain | The highest level of classification, above kingdom
+T: Archaea | Primitive bacteria, mostly found in extreme environments
+T: Eukaryota | Organisms whose cells contain a nucleus: protists, fungi, plants and animals
+T: Evolutionary tree | A diagram showing how scientists believe organisms are related
+Q: What two developments led to new classification models? | Better microscopes and better understanding of biochemical processes.
+Q: Who developed the three-domain system? | Carl Woese.
+Q: What kind of evidence was it based on? | Chemical analysis, such as comparing DNA and RNA.
+Q: Name the three domains. | Archaea, bacteria and eukaryota.
+Q: Where do archaea usually live? | Extreme environments, such as hot springs.
+Q: What data are evolutionary trees built from? | Current classification data for living species, and fossils for extinct ones.
+SUM: Better microscopes and biochemistry gave new evidence about relationships.
+SUM: New evidence led to new models of classification.
+SUM: Carl Woese's three-domain system is based on chemical analysis.
+SUM: Domains: archaea, bacteria and eukaryota.
+SUM: Evolutionary trees use classification data and fossil data to show relationships.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.4 "Classification of living organisms" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: Woese, C. R., Kandler, O. and Wheelis, M. L., "Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya", PNAS 87 (12), 4576–4579 | primary | 1990-06-01 | https://doi.org/10.1073/pnas.87.12.4576
+SRC: OpenStax, Biology 2e, section 20.2 "Determining Evolutionary Relationships" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships
 `;

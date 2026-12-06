@@ -1,0 +1,26 @@
+{
+ "id": "bio-gcse-warning-colours",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Wallace and speciation",
+ "title": "Warning colouration",
+ "caption": "A striped wasp and a red, spotted poison frog advertise that they sting or are poisonous. A bird that has been stung learns to avoid them. Wallace explained these colours by natural selection.",
+ "alt": "A black and yellow striped wasp, a bright red frog with black spots and yellow eyes, and a blue bird with an arrow pointing away from them.",
+ "description": [
+  "Bright colours warn predators.",
+  "Predators learn to avoid them."
+ ],
+ "template": "warningColours",
+ "labels": [
+  "warning colours",
+  "predator"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "avoided",
+   "text": "predators avoid them"
+  }
+ ]
+}

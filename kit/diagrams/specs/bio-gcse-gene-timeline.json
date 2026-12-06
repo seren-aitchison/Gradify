@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-gene-timeline",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Understanding genetics",
+ "title": "How the gene theory developed",
+ "caption": "1860s: Mendel's pea experiments. 1880s: chromosomes seen during cell division. 1900s: genes placed on chromosomes. 1953: the structure of DNA. Many scientists built the gene theory.",
+ "alt": "A timeline with four points: a pea plant (1860s), a cell with chromosomes (1880s), a chromosome with coloured bands for genes (1900s), and a DNA double helix (1953).",
+ "description": [
+  "Mendel.",
+  "Chromosomes.",
+  "Genes on chromosomes.",
+  "DNA."
+ ],
+ "template": "geneTimeline",
+ "labels": [
+  "Mendel",
+  "chromosomes",
+  "genes",
+  "DNA"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "dates are in order"
+  }
+ ]
+}
