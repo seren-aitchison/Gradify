@@ -21,11 +21,12 @@ test("stream: private trackers are never shareable; clubs come from the habit", 
 test("stream: the 7-day strip and the post a check-in makes", async () => {
   const { stripFor, stripDays, stripCount, postFor } = await import("../kit/game/stream.js");
   const { TRACKERS } = await import("../kit/game/dots.js");
-  const v = new Map([["2026-12-05", 2], ["2026-12-04", 1], ["2026-11-29", 1], ["2026-11-28", 1]]);
+  const v = new Map([["2026-12-05", 2], ["2026-12-04", 1], ["2026-11-29", 1], ["2026-11-22", 1], ["2026-11-21", 1]]);
   const s = stripFor(v, "2026-12-05");
-  assert.equal(s, 0b1000011, "today, yesterday and six days before; eight days before is off the strip");
-  assert.deepEqual(stripDays(s, "2026-12-05").map((x) => x.on), [true, false, false, false, false, true, true]);
-  assert.equal(stripDays(s, "2026-12-05")[6].d, "2026-12-05"); assert.equal(stripCount(s), 3);
+  assert.equal(s, 0b10000001000011, "today, yesterday, six and thirteen days before; fourteen days before is off the strip");
+  assert.equal(stripDays(s, "2026-12-05").length, 14); assert.equal(stripDays(s, "2026-12-05")[13].d, "2026-12-05");
+  assert.deepEqual(stripDays(s, "2026-12-05").map((x) => x.on).slice(-7), [true, false, false, false, false, true, true]);
+  assert.equal(stripCount(s), 4); assert.equal(stripCount(0b1000011, 7), 3, "an older 7-day strip still counts");
   assert.equal(stripFor(new Map(), "2026-12-05"), 1, "a post always marks its own day");
   const p = postFor(TRACKERS.hours, "2026-12-05", { values: v, label: "2h", caption: "  Mock tomorrow  ", lesson: false });
   assert.deepEqual({ ...p, strip: undefined }, { tracker: "hours", habit: "Study hours", icon: "clock", hue: "indigo", club: "study", day: "2026-12-05", label: "2h", caption: "Mock tomorrow", strip: undefined, proof: "tap" });
@@ -39,9 +40,10 @@ test("stream: a card and a profile are escaped and say only what they're given",
   const h = cardHtml(p, { now: NOW });
   assert.ok(!h.includes("<script>") && h.includes("&lt;script&gt;") && h.includes("&lt;b&gt;Ann"), "escaped");
   assert.ok(h.includes("Verified") && h.includes('data-kudos="7"') && h.includes('aria-pressed="false"') && h.includes("<b>2</b>"));
-  assert.ok(h.includes("2 of the last 7 days")); assert.ok(h.includes("Today"));
+  assert.ok(h.includes("2 of the last 14 days")); assert.ok(h.includes("Today"));
+  assert.ok(h.includes('data-track="hours"') && h.includes('data-th="Study hours"'), "someone else's post: Track this");
   const mine = cardHtml({ ...p, mine: true, kudos: 0 }, { now: NOW });
-  assert.ok(mine.includes("You") && mine.includes("data-del") && !mine.includes("data-report") && !mine.includes("data-kudos"), "your own: delete, not kudos or report");
+  assert.ok(mine.includes("You") && mine.includes("data-del") && !mine.includes("data-report") && !mine.includes("data-kudos") && !mine.includes("data-track"), "your own: delete, not kudos, report or track");
   assert.equal(dayWord("2026-12-04", NOW), "Yesterday");
 
   const pr = { user_id: "u1", name: "Ann", me: false, friends: true, following: true, clubs: ["reading"], story: { "2026-12-01": 4, "2026-12-02": 2 },
@@ -51,4 +53,52 @@ test("stream: a card and a profile are escaped and say only what they're given",
   assert.equal((ph.match(/class="l4"/g) || []).length, 1); assert.equal((ph.match(/class="l2"/g) || []).length, 1);
   assert.ok(profileHtml({ ...pr, story: null }, { now: NOW }).includes("Their story isn't shared with you."));
   assert.ok(profileHtml(null).includes("isn't available"));
+});
+
+test("stream: Track this adopts a habit onto your own board, never a private one", async () => {
+  const { adoptHabit } = await import("../kit/game/stream.js");
+  const D = { pinned: ["hours"], custom: [{ id: "c:old", name: "Read 20 pages", icon: "book", hue: "emerald", mode: "yesno" }] };
+  const w = adoptHabit(D, { tracker: "workout" });
+  assert.equal(w.added, true); assert.deepEqual(w.D.pinned, ["hours", "workout"]); assert.equal(D.pinned.length, 1, "the original isn't changed");
+  assert.equal(adoptHabit(D, { tracker: "hours" }).added, false, "already there");
+  assert.equal(adoptHabit(D, { tracker: "period" }).id, null, "a private tracker is never adopted");
+  const same = adoptHabit(D, { tracker: "c:theirs", habit: "read 20 PAGES" });
+  assert.equal(same.id, "c:old"); assert.deepEqual(same.D.pinned, ["hours", "c:old"], "your own by that name, pinned");
+  const fresh = adoptHabit(D, { tracker: "c:x", habit: "Guitar practice", icon: "music", hue: "rose" }, { now: 1e12 });
+  assert.equal(fresh.added, true); assert.deepEqual(fresh.D.custom.at(-1), { id: `c:${(1e12).toString(36)}`, name: "Guitar practice", icon: "music", hue: "rose", mode: "yesno" });
+  assert.equal(adoptHabit(D, { tracker: "c:y", habit: "Odd", icon: "<svg>", hue: "neon" }).D.custom.at(-1).icon, "check", "unknown icons and colours fall back");
+});
+
+test("the board's game in words: titles by club, the ghost pace, the life shape", async () => {
+  const { levelTitle, ghostPace, ghostLine, lifeShape } = await import("../kit/game/stream.js");
+  assert.equal(levelTitle(1, "reading").title, "Page-turner");
+  assert.deepEqual(levelTitle(6, "reading"), { title: "Bibliophile", tier: 3, next: "Librarian", nextAt: 8 });
+  assert.equal(levelTitle(13, "fitness").next, null);
+  assert.equal(levelTitle(4, "nope").title, "Regular", "no club: the plain titles");
+  const now = new Date(2026, 11, 6, 12).getTime(), v = new Map();
+  for (let d = 1; d <= 6; d++) v.set(`2026-11-0${d}`, 1);
+  for (let d = 1; d <= 4; d++) v.set(`2026-12-0${d}`, 1);
+  v.set("2026-11-20", 1);   // after the date: not part of the race
+  const g = ghostPace(v, now);
+  assert.deepEqual({ mine: g.mine, ghost: g.ghost, diff: g.diff, month: g.month }, { mine: 4, ghost: 6, diff: -2, month: "November" });
+  assert.equal(ghostLine(g), "2 dots behind your November pace");
+  assert.equal(ghostPace(v, new Date(2026, 11, 2, 12).getTime()), null, "too early in the month");
+  assert.equal(ghostPace(new Map(), now), null);
+  assert.equal(ghostLine({ diff: 1, month: "May" }), "1 dot ahead of your May pace");
+  const jan = new Map([["2025-12-01", 1], ["2026-01-02", 1]]);
+  assert.equal(ghostPace(jan, new Date(2026, 0, 5, 12).getTime()).month, "December", "January races last December");
+  const shape = lifeShape([{ tracker: { id: "workout", name: "Workout" }, values: v }, { tracker: { id: "c:1", name: "Guitar" }, values: new Map([["2026-12-05", 1]]) },
+    { tracker: { id: "mood", name: "Mood", sensitive: true }, values: v }], { now });
+  const by = Object.fromEntries(shape.map((r) => [r.slug, r.days]));
+  assert.equal(by.fitness, 11); assert.equal(by.creative, 1); assert.equal(by.wellness, 0, "private trackers never count");
+});
+
+test("studying now: you first, friends after, names escaped, nothing when no one is", async () => {
+  const { liveHtml } = await import("../kit/game/stream.js");
+  assert.equal(liveHtml([]), "");
+  const now = new Date(2026, 11, 6, 15).getTime(), at = new Date(now - 12 * 60000).toISOString();
+  const h = liveHtml([{ user_id: "b", display_name: "<Ben>", what: "Vectors", started_at: at }, { user_id: "a", display_name: "Ann", what: "", started_at: at, me: true }], { now });
+  assert.ok(h.includes("1 friend") && h.includes("&lt;Ben&gt;") && !h.includes("<Ben>"));
+  assert.ok(h.indexOf("You") < h.indexOf("&lt;Ben&gt;"), "you first");
+  assert.ok(h.includes("Vectors · 12 min"));
 });

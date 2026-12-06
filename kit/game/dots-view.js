@@ -22,7 +22,7 @@ import { readFeed, onDots } from "./dots-bridge.js";
 import { toast } from "../ui/feedback.js";
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
-import { shareable, AUDIENCES, postFor, cardHtml, streamCss } from "./stream.js";
+import { shareable, AUDIENCES, postFor, cardHtml, streamCss, clubFor, CLUBS, levelTitle, ghostPace, ghostLine, lifeShape } from "./stream.js";
 
 const KEY = "gradify.dots";
 const read = (k) => { try { return JSON.parse(localStorage.getItem(k) || "null") || {}; } catch { return {}; } };
@@ -105,7 +105,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // Story: the year in dots across everything, notes as memories, the month, every tracker and the trophies
   function storyHtml() {
     const mc = monthCardHtml();
-    return `${introHtml()}${storyHeroHtml()}${memoriesHtml()}${mc}
+    return `${introHtml()}${storyHeroHtml()}${shapeHtml()}${memoriesHtml()}${mc}
       <div class="dt-ohead"><h3>All trackers</h3><button type="button" class="dt-link" data-manage>Edit</button></div>
       <div class="dt-widgets">${pinned().map(widget).join("")}<button type="button" class="dt-w dt-wadd" data-new>${icon("sparkles")}<b>New tracker</b><span>Yes/no or a 1–4 scale, in your colour</span></button></div>
       ${trophiesHtml()}
@@ -178,6 +178,21 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <dl class="dt-ststats">${stats.map(([k, v]) => `<div><dt>${k}</dt><dd>${fmt(v)}</dd></div>`).join("")}</dl>
       <div role="group" aria-label="${esc(`${year}, one dot a day: ${st.days} days checked in`)}">${monthView ? calView : yearView}</div>
       <p class="dt-legend2 dt-slegend"><span class="dt-ramp"><small>Less</small>${[0, 1, 2, 3, 4].map((l) => `<i class="l${l}"></i>`).join("")}<small>More</small></span><span class="pf"><i></i>Perfect</span><span class="sh"><i></i>Shield</span><span class="nt"><i></i>Note</span></p>${storyShareHtml()}</article>`;
+  }
+  // the shape of a life: the last 90 days by club (study, reading, fitness…), as a radar; private trackers never count
+  function shapeHtml() {
+    const rows = lifeShape(trackers().map((t) => ({ tracker: t, values: values(t) })), { now: now() });
+    if (rows.filter((r) => r.days).length < 2) return "";
+    const cx = 110, cy = 104, R = 78, n = rows.length, max = Math.max(...rows.map((r) => r.days), 1);
+    const pt = (i, f) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / n; return [cx + Math.cos(a) * R * f, cy + Math.sin(a) * R * f].map((v) => v.toFixed(1)).join(","); };
+    const ring = (f) => rows.map((_, i) => pt(i, f)).join(" ");
+    const top = [...rows].sort((a, b) => b.days - a.days)[0];
+    return `<article class="dt-card2 dt-shape"><div class="dt-qhead"><div><h3>Life shape</h3><small>The last 90 days, by what you put them into</small></div></div>
+      <div class="dt-shbody"><svg viewBox="0 0 220 208" role="img" aria-label="${esc(`Life shape, last 90 days: ${rows.map((r) => `${r.name} ${r.days} days`).join(", ")}`)}">
+        ${[1, .66, .33].map((f) => `<polygon class="g" points="${ring(f)}"/>`).join("")}${rows.map((_, i) => `<line class="g" x1="${cx}" y1="${cy}" x2="${pt(i, 1).split(",")[0]}" y2="${pt(i, 1).split(",")[1]}"/>`).join("")}
+        <polygon class="s" points="${rows.map((r, i) => pt(i, Math.max(.06, r.days / max))).join(" ")}"/></svg>
+        <ul>${rows.map((r) => `<li class="${r.days ? "" : "none"}">${icon(r.icon)}<span>${esc(r.name)}</span><b>${r.days}<small> day${r.days === 1 ? "" : "s"}</small></b></li>`).join("")}</ul></div>
+      <p class="dt-next">Most of your days went into <b>${esc(top.name.toLowerCase())}</b>. Private trackers are never counted.</p></article>`;
   }
   // a line kept about a day, read back later: the newest first, a tap opens the day
   function memoriesHtml() {
@@ -258,8 +273,9 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const next = list.filter((x) => !x.got).sort((a, b) => b.have / b.goal - a.have / a.goal)[0];
     return `<article class="dt-card2 dt-trophies">
       <div class="dt-qhead"><div><h3>Trophies</h3><small>${got} of ${list.length} won this year</small></div><span class="dt-tcount">${icon("trophy")}<b>${got}</b></span></div>
-      <ul class="dt-tgrid">${list.map((x) => `<li class="${x.got ? "got" : ""}${fresh.has(x.id) ? " new" : ""}" style="--p:${Math.round((x.have / x.goal) * 100)}" title="${esc(`${x.name}: ${x.desc}${x.got ? "" : ` (${fmt(x.have)} of ${x.goal})`}`)}">
-        <span class="dt-tb">${icon(x.got ? x.icon : "lock")}</span><b>${esc(x.name)}</b><small>${fresh.has(x.id) ? "New!" : x.got ? "Won" : `${fmt(x.have)}/${x.goal}`}</small></li>`).join("")}</ul>
+      ${[["Earned", list.filter((x) => x.got)], ["Next up", list.filter((x) => !x.got).sort((a, b) => b.have / b.goal - a.have / a.goal)]].filter(([, l]) => l.length).map(([h, l]) => `<h4 class="dt-tgh">${h}<small>${l.length}</small></h4>
+      <ul class="dt-tgrid">${l.map((x) => `<li class="${x.got ? "got" : ""}${fresh.has(x.id) ? " new" : ""}" style="--p:${Math.round((x.have / x.goal) * 100)}" title="${esc(`${x.name}: ${x.desc}${x.got ? "" : ` (${fmt(x.have)} of ${x.goal})`}`)}">
+        <span class="dt-tb">${icon(x.got ? x.icon : "lock")}</span><b>${esc(x.name)}</b><small>${fresh.has(x.id) ? "New!" : x.got ? "Won" : `${fmt(x.have)}/${x.goal}`}</small></li>`).join("")}</ul>`).join("")}
       ${next ? `<p class="dt-next">Next up: <b>${esc(next.name)}</b>, ${esc(next.desc.charAt(0).toLowerCase() + next.desc.slice(1))} · <b>${fmt(next.goal - next.have)}</b> to go</p>` : `<p class="dt-next">Every trophy won this year.</p>`}</article>`;
   }
   // what's newly won since last time: trophies, quests, a cleared week (never in the sample, and silently the first time)
@@ -370,12 +386,19 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <div class="dt-cal"><div class="dt-wd" aria-hidden="true">${WEEKDAYS.map((d) => `<span>${d}</span>`).join("")}</div>${g.weeks.map((w) => `<div>${w.map(cell).join("")}</div>`).join("")}</div>
       ${pat && !pat.even ? `<p class="dt-pat">Most often on <b>${pat.best}</b> (${Math.round(pat.bestRate * 100)}%), least on <b>${pat.worst}</b> (${Math.round(pat.worstRate * 100)}%) this year.</p>` : pat ? `<p class="dt-pat">Spread evenly across the week this year.</p>` : ""}${legendHtml()}</article>`;
   }
+  // the ghost: this month so far raced against last month to the same date
+  function ghostHtml(t) {
+    if (D.sample || t.sensitive || year !== new Date(now()).getFullYear()) return "";
+    const g = ghostPace(values(t), now()); if (!g) return "";
+    return `<p class="dt-ghost ${g.diff > 0 ? "up" : g.diff < 0 ? "down" : ""}">${icon("route")}<span><b>${esc(ghostLine(g))}</b><small>${g.mine} this month, ${g.ghost} by this date in ${esc(g.month)}</small></span></p>`;
+  }
   function levelHtml(t, f) {
     const lv = levelOf2(t, f); if (!lv) return "";
-    const word = t.dayWord || "day";
-    return `<div class="dt-level"><div class="dt-lvhead"><span class="dt-lvbadge">${icon("trophy")}Level ${lv.level}</span><span>${lv.to ? `<b>${lv.need}</b> more ${word}${lv.need === 1 ? "" : "s"} to Level ${lv.level + 1}` : "Top level: every day of a year"}</span></div>
+    const word = t.dayWord || "day", ti = levelTitle(lv.level, clubFor(t) || "");
+    return `<div class="dt-level"><div class="dt-lvhead"><span class="dt-lvbadge">${icon("trophy")}Level ${lv.level} · ${esc(ti.title)}</span><span>${lv.to ? `<b>${lv.need}</b> more ${word}${lv.need === 1 ? "" : "s"} to Level ${lv.level + 1}` : "Top level: every day of a year"}</span></div>
       <div class="dt-lvtrack" role="progressbar" aria-label="${esc(`Level ${lv.level}, on the way to the next`)}" aria-valuemin="${lv.from}" aria-valuemax="${lv.to ?? lv.from}" aria-valuenow="${lv.days}"><i style="width:${Math.round(lv.pct * 100)}%"></i></div>
-      <ol class="dt-ladder" aria-hidden="true">${LEVELS.map((n, i) => `<li class="${i + 1 < lv.level ? "on" : i + 1 === lv.level ? "now" : ""}" title="Level ${i + 1}: ${n} ${word}s"></li>`).join("")}</ol></div>`;
+      <ol class="dt-ladder" aria-hidden="true">${LEVELS.map((n, i) => `<li class="${i + 1 < lv.level ? "on" : i + 1 === lv.level ? "now" : ""}" title="Level ${i + 1}: ${n} ${word}s"></li>`).join("")}</ol>
+      ${ti.next ? `<p class="dt-lvnext">Level ${ti.nextAt} makes you <b>${esc(ti.next)}</b></p>` : ""}</div>`;
   }
   function trackerHtml(t) {
     const f = full(t), { stats: s } = f, th = themeOf(t), top = topCourse(evsNow(), { ...yearSpan(), names: names() });
@@ -391,7 +414,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         ${logged && s.dots ? `<button type="button" class="dt-link" data-log="${esc(t.id)}">${icon("pencil")}Log</button>` : ""}</div>`;
     const summary = s.dots ? `<article class="dt-card2 dt-summary">${head}
         <div class="dt-hero"><b>${fmt(s.dots)}</b><span><em>active ${t.dayWord || "day"}${s.dots === 1 ? "" : "s"}</em>${esc(caption(t, s) || `of ${s.days} so far`)}</span></div>
-        <dl class="dt-stats">${stats.map(([k, v, u]) => `<div><dt>${esc(k)}</dt><dd class="${String(v).length > 7 ? "sm" : ""}">${figure(v, u)}</dd></div>`).join("")}</dl>${levelHtml(t, f)}</article>`
+        <dl class="dt-stats">${stats.map(([k, v, u]) => `<div><dt>${esc(k)}</dt><dd class="${String(v).length > 7 ? "sm" : ""}">${figure(v, u)}</dd></div>`).join("")}</dl>${ghostHtml(t)}${levelHtml(t, f)}</article>`
       : `<article class="dt-card2 dt-summary">${head}<div class="dt-start"><div><h3>Start your ${year}</h3><p>${logged ? "Log today and it becomes the first mark on your year. A minute a day, and by the end of term you'll have something worth sharing." : t.kind === "habit" ? "Check this habit in on the habits board and it fills in here." : "Finish a lesson, review some cards or answer a few questions and today fills itself in."}</p></div>
           ${logged ? `<button type="button" class="dt-btn" data-log="${esc(t.id)}">${icon("pencil")}Log today</button>` : t.kind === "auto" ? `<a class="dt-btn" href="/explore.html">${icon("book")}Find a course</a>` : ""}</div></article>`;
     return `<button type="button" class="dt-back" data-zoom="">‹ All trackers</button>
@@ -622,7 +645,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // ---------- the share studio ----------
   function layouts() {
     const lifeRows = pinned().map(full).filter((r) => r.stats.dots), ms = milestone(trackers().map(full));
-    return [["tracker", "Tracker"], ["life", "Life grid"], ...(ms ? [["milestone", "Milestone"]] : []), ...(review().studied || review().rows.length ? [["month", "Month"]] : []), ["receipt", "Receipt"], ...(mastery().length ? [["topics", "Mastery"]] : []), ["grade", "Grade"]]
+    return [["tracker", "Tracker"], ...(shareable(shareTracker()) ? [["sticker", "Sticker"]] : []), ["life", "Life grid"], ...(ms ? [["milestone", "Milestone"]] : []), ...(review().studied || review().rows.length ? [["month", "Month"]] : []), ["receipt", "Receipt"], ...(mastery().length ? [["topics", "Mastery"]] : []), ["grade", "Grade"]]
       .map(([k, l]) => ({ k, l, ms, lifeRows }));
   }
   const shareTracker = () => (D.zoom && byId(D.zoom)) || pinned().map(full).sort((a, b) => b.stats.dots - a.stats.dots)[0]?.tracker || TRACKERS.hours;
@@ -633,6 +656,11 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       const t = shareTracker(), th = themeOf(t, surf), others = pinned().filter((x) => x.id !== t.id).map((x) => ({ ...full(x), theme: themeOf(x, surf) }));
       const f = full(t);
       return [S.drawYear({ main: f, others, theme: th, year, format, priv, cap: caption(t, f.stats), top: t.id === "learning" ? topCourse(evsNow(), { ...yearSpan(), names: names() }) : null }), `gradify-${t.id}-${year}.png`, `${t.name} · ${year}`];
+    }
+    if (layout === "sticker") {
+      const t = shareTracker(), v = values(t), f = full(t), lv = levelOf2(t, f), ck = clubFor(t), cl = CLUBS.find(([k]) => k === ck);
+      const cells = Array.from({ length: 30 }, (_, k) => ({ lvl: levelOf(t, v.get(keyOf(now() - (29 - k) * DAY)) || 0) }));
+      return [S.drawSticker({ tracker: t, cells, theme: themeOf(t, surf), streak: f.stats.current, title: lv ? levelTitle(lv.level, ck || "").title : "", club: cl ? { name: cl[1], icon: cl[2] } : null }), `gradify-${t.id}-sticker.png`, `${t.name}: my last 30 days`];
     }
     if (layout === "life") {
       let rows = pinned().map(full).filter((r) => r.stats.dots); if (!rows.length) rows = pinned().map(full);
@@ -672,13 +700,13 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
           // a card from the sample year says so on the image itself, so it can't pass for someone's real year
           if (D.sample && made) { S.stampSample(made[0]); made = [made[0], `sample-${made[1]}`, `${made[2]} (sample)`]; }
           const [c, , ttl] = made, i = L.findIndex((x) => x.k === layout);
-          box.innerHTML = `<div class="dt-shotwrap" data-swipe><img class="dt-shot ${format}" src="${c.toDataURL("image/png")}" alt="${esc(ttl)}" draggable="false">
+          box.innerHTML = `<div class="dt-shotwrap" data-swipe><img class="dt-shot ${layout === "sticker" ? "sticker" : format}" src="${c.toDataURL("image/png")}" alt="${esc(ttl)}" draggable="false">
               <span class="dt-pager" aria-hidden="true">${L.map((x, j) => `<i class="${j === i ? "on" : ""}"></i>`).join("")}</span></div>
             <div class="dt-chips" role="radiogroup" aria-label="Layout">${L.map((x) => `<button type="button" role="radio" aria-checked="${x.k === layout}" data-layout="${x.k}">${x.l}</button>`).join("")}</div>
             <div class="dt-controls">
-              <div class="dt-seg sm" role="radiogroup" aria-label="Format">${Object.entries(S.FORMATS).map(([k, f]) => `<button type="button" role="radio" aria-checked="${k === format}" data-format="${k}">${f.name} ${k === "story" ? "9:16" : "4:5"}</button>`).join("")}</div>
+              ${layout === "sticker" ? `<p class="dt-sthint">See-through PNG: lay it over a photo or a story.</p>` : ""}<div class="dt-seg sm" role="radiogroup" aria-label="Format" ${layout === "sticker" ? "hidden" : ""}>${Object.entries(S.FORMATS).map(([k, f]) => `<button type="button" role="radio" aria-checked="${k === format}" data-format="${k}">${f.name} ${k === "story" ? "9:16" : "4:5"}</button>`).join("")}</div>
               <div class="dt-seg sm" role="radiogroup" aria-label="Background">${Object.entries(SURFACES).map(([k, s]) => `<button type="button" role="radio" aria-checked="${k === D.surface}" data-surface="${k}">${s.name}</button>`).join("")}</div>
-              ${["receipt", "grade"].includes(layout) ? "" : `<label class="dt-switch"><span>Hide numbers</span><input type="checkbox" role="switch" data-priv ${p ? "checked" : ""}></label>`}</div>
+              ${["receipt", "grade", "sticker"].includes(layout) ? "" : `<label class="dt-switch"><span>Hide numbers</span><input type="checkbox" role="switch" data-priv ${p ? "checked" : ""}></label>`}</div>
             <div class="dt-shotacts"><button type="button" class="dt-btn" data-go-share>${icon("share")}Share</button><button type="button" class="dt-btn soft" data-go-save>${icon("upload")}Save image</button><button type="button" class="dt-x" data-close aria-label="Close">${icon("x")}</button></div>
             <p class="dt-status" role="status">${D.sample ? "Sample year: the card is marked as sample data." : ""}</p>`;
           box.setAttribute("style", el.style.cssText); box.dataset.dark = el.dataset.dark;
