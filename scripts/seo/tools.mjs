@@ -106,7 +106,7 @@ export const TOOLS = [
     ],
   },
   {
-    slug: "final-grade-calculator", updated: "2026-12-06", name: "Final exam grade calculator", line: "The mark you need on the final to hit your target.",
+    slug: "final-grade-calculator", updated: "2026-12-06", lang: "en-US", name: "Final exam grade calculator", line: "The score you need on the final to hit your target.",
     title: "What Do I Need on My Final? Final Grade Calculator · Gradify",
     description: "What do you need on your final to keep an A, get a B or pass? Enter your current grade and the final's weight to see the score you need for each letter grade. Free.",
     body: () => `<h1>What do I need on my final exam?</h1>
@@ -119,9 +119,9 @@ export const TOOLS = [
     <p>You have 65% going into a final worth 40%, and you want 70% overall. (70 − 65 × 0.6) ÷ 0.4 = (70 − 39) ÷ 0.4 = <b>77.5%</b>.</p>
     <h2>Where to find your numbers</h2>
     <p>Your current grade is in your school's gradebook (Canvas, Blackboard, PowerSchool or similar). The final's weight is in the syllabus, often in a grading breakdown table. If the gradebook total already includes the final as a zero, use the grade before the final instead. If your class uses points rather than percentages, divide the final's points by the course's total points for its weight.</p>
-    <h2>Got a high number? Plan the revision, not the panic</h2>
-    <p>The fastest way to raise an exam mark is to test yourself rather than re-read. Turn your lecture notes into flashcards, revise them with <a href="/glossary/spaced-repetition/">spaced repetition</a>, and do past papers under timed conditions in the final week. <a href="/guides/active-recall/">Our active recall guide</a> shows how.</p>`,
-    faq: [["How do I calculate what I need on my final?", "Subtract your current grade multiplied by the share of the course already done from your target, then divide by the final's weight. With 65% so far, a 40% final and a 70% target: (70 − 65 × 0.6) ÷ 0.4 = 77.5%."], ["What do I need on my final to pass?", "Put your passing grade (often 60% for a D, or 70% for a C if your program needs one) as the target. The table under the result shows A, B, C and D at once. With 65% so far and a 40% final, you need 52.5% for a D."], ["What do I need on my final to keep an A?", "Set the target to your class's A cut-off, usually 90%. With a 93% average and a 25% final, you need 81% on the final to stay at 90% overall."], ["What if I need more than 100%?", "Then the target can't be reached through the final alone. Ask whether any coursework can still be resubmitted or improved, and aim for the highest grade that is reachable."]],
+    <h2>Got a high number? Plan your studying, not the panic</h2>
+    <p>The fastest way to raise an exam score is to test yourself rather than reread. Turn your lecture notes into flashcards, review them with <a href="/glossary/spaced-repetition/">spaced repetition</a>, and do past papers under timed conditions in the final week. <a href="/guides/active-recall/">Our active recall guide</a> shows how.</p>`,
+    faq: [["How do I calculate what I need on my final?", "Subtract your current grade multiplied by the share of the course already done from your target, then divide by the final's weight. With 65% so far, a 40% final and a 70% target: (70 − 65 × 0.6) ÷ 0.4 = 77.5%."], ["What do I need on my final to pass?", "Put your passing grade (often 60% for a D, or 70% for a C if your program needs one) as the target. The table under the result shows A, B, C and D at once. With 65% so far and a 40% final, you need 52.5% for a D."], ["What do I need on my final to keep an A?", "Set the target to your class's A cut-off, usually 90%. With a 93% average and a 25% final, you need 81% on the final to stay at 90% overall."], ["What if I need more than 100%?", "Then the target can't be reached through the final alone. Ask whether any assignments can still be resubmitted or improved, and aim for the highest grade that is reachable."]],
   },
   {
     slug: "weighted-grade-calculator", name: "Weighted grade calculator", line: "Your module average from assessments of different weights.",
@@ -135,7 +135,7 @@ export const TOOLS = [
     faq: [["How do weighted grades work?", "Each assessment counts in proportion to its weight. A 50% exam affects your grade five times as much as a 10% quiz, so multiply each score by its weight, add them up and divide by the total weight."]],
   },
   {
-    slug: "gpa-calculator", updated: "2026-12-06", name: "GPA calculator (4.0 scale)", line: "Semester, cumulative, weighted and unweighted GPA from letter grades and credits.",
+    slug: "gpa-calculator", updated: "2026-12-06", lang: "en-US", name: "GPA calculator (4.0 scale)", line: "Semester, cumulative, weighted and unweighted GPA from letter grades and credits.",
     title: "GPA Calculator: Weighted, Unweighted and Cumulative · Gradify",
     description: "Free GPA calculator on the 4.0 scale: add letter grades and credit hours for your semester GPA, mark honors and AP classes for weighted GPA, and add your transcript for cumulative GPA.",
     body: () => `<h1>GPA calculator: semester, cumulative, weighted and unweighted</h1>
@@ -196,7 +196,7 @@ export function toolPages() {
     const ex = ` data-example='${JSON.stringify(t.example).replace(/'/g, "&#39;")}'`;
     const body = t.body().replace(/(<div class="tool" data-tool="[a-z]+")/, `<p class="tool-tools no-print"><button type="button" class="mini" data-pin>☆ Pin this tool</button> <button type="button" class="mini" data-focus>Focus mode</button> <span class="best">${esc(t.best)}</span></p>\n    $1${ex}`)
       .replace(/(<h2>Worked example<\/h2>\s*<p>[\s\S]*?<\/p>)/, '$1<p class="no-print"><button type="button" class="mini" data-load-example>Load an example into the calculator</button></p>');
-    return { path: `tools/${t.slug}/index.html`, title: t.title, description: t.description, crumbs: [["Free study tools", "tools/"], [t.name, `tools/${t.slug}/`]], schema: [APP(t.name), f.schema], updated: "2026-11-23",
+    return { path: `tools/${t.slug}/index.html`, title: t.title, description: t.description, crumbs: [["Free study tools", "tools/"], [t.name, `tools/${t.slug}/`]], schema: [APP(t.name), f.schema], updated: t.updated || "2026-11-23", ...(t.lang ? { lang: t.lang } : {}),
       body: `${body}${toolExtraHtml(t.slug)}${seriesNav(`tools/${t.slug}/`)}${f.html}${optIn()}${MORE_TOOLS(t.slug)}<p class="hub-back"><a href="/tools/">← All free study tools</a></p>` };
   });
   const ALL = [...TOOLS, ...TOOLS2];

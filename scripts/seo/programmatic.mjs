@@ -8,7 +8,7 @@ import { actionCard } from "../../kit/core/action-card.js";
 // without JavaScript, each linking into the live lesson.
 import { readFile } from "node:fs/promises";
 import { specsFor } from "../../kit/specs/index.js";
-import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST } from "./shell.mjs";
+import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
 import { TERM_SERP } from "./term-serp.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
@@ -117,6 +117,7 @@ function unitPage(c, u) {
     schema: [{ "@type": "Course", name: `${c.name}: ${u.title}`, description, url: `https://getgradify.com${c.page}#/learn/${u.id}`, provider: { "@id": "https://getgradify.com/#org" }, isAccessibleForFree: true, inLanguage: "en-GB", hasCourseInstance: { "@type": "CourseInstance", courseMode: "online", courseWorkload: `PT${Math.max(1, Math.round(u.lessons.length * 0.25))}H` }, offers: { "@type": "Offer", price: "0", priceCurrency: "GBP", category: "Free" } },
       ...(terms.length ? [{ "@type": "DefinedTermSet", name: `${u.title} key terms`, hasDefinedTerm: terms.map(([t, d]) => ({ "@type": "DefinedTerm", name: plain(t), description: plain(d) })) }] : []),
       ...(paa.schema ? [paa.schema] : []),
+      ...(sample.length ? [flashcardQuiz(`${u.title} flashcards`, u.title, sample.map((x) => [plain(x.q), plain(x.a)]))].filter(Boolean) : []),
       ...(mcq.length ? [{ "@type": "Quiz", name: `${u.title} quick quiz`, about: u.title, educationalLevel: c.name, hasPart: mcq.map((m) => ({ "@type": "Question", eduQuestionType: "Multiple choice", text: plain(m.q), acceptedAnswer: { "@type": "Answer", text: plain(m.right) } })) }] : [])],
     body: `<div data-topic>
     <h1>${esc(u.title)}: revision notes</h1>
