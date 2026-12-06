@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -24,7 +24,23 @@ export const PUBLISHED = {
   "u15-16": "Food tests",
   "u15-17": "The heart and lungs",
   "u15-18": "Blood vessels",
-  "u15-19": "Blood"
+  "u15-19": "Blood",
+  "u15-20": "Coronary heart disease",
+  "u15-21": "Health and disease",
+  "u15-22": "Risk factors and non-communicable diseases",
+  "u15-23": "Cancer",
+  "u15-24": "Observing cells with a light microscope",
+  "u15-25": "Antiseptics and zones of inhibition",
+  "u15-26": "Osmosis in potato tissue",
+  "u15-27": "Plant tissues and the leaf",
+  "u15-28": "Transport in plants",
+  "u15-29": "Transpiration",
+  "u15-30": "Investigating amylase and pH",
+  "u15-31": "Photosynthesis",
+  "u15-32": "The rate of photosynthesis",
+  "u15-33": "Aerobic and anaerobic respiration",
+  "u15-34": "Respiration and exercise",
+  "u15-35": "Metabolism"
  },
  "lessons": {
   "u15-01": {
@@ -285,6 +301,216 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.2.2.3.a",
     "aqa-gcse-biology:4.2.2.3.b",
     "aqa-gcse-biology:4.2.2.3.c"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-20": {
+   "topic": "biology/coronary-heart-disease",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "af5924c0f3bed886",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.4.b",
+    "aqa-gcse-biology:4.2.2.4.c",
+    "aqa-gcse-biology:4.2.2.4.d",
+    "aqa-gcse-biology:4.2.2.4.a"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-21": {
+   "topic": "biology/health-and-disease",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "d465df6d27d79630",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.5.b",
+    "aqa-gcse-biology:4.2.2.5.c",
+    "aqa-gcse-biology:4.2.2.5.d",
+    "aqa-gcse-biology:4.2.2.5.a",
+    "aqa-gcse-biology:4.2.2.5.e",
+    "aqa-gcse-biology:4.2.2.5.f"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-22": {
+   "topic": "biology/risk-factors-and-non-communicable-diseases",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "0b87638afb423b18",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.6.b",
+    "aqa-gcse-biology:4.2.2.6.c",
+    "aqa-gcse-biology:4.2.2.6.d",
+    "aqa-gcse-biology:4.2.2.6.e",
+    "aqa-gcse-biology:4.2.2.6.a",
+    "aqa-gcse-biology:4.2.2.6.f",
+    "aqa-gcse-biology:4.2.2.6.g",
+    "aqa-gcse-biology:4.2.2.6.h"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-23": {
+   "topic": "biology/cancer",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "9175eabd56c572e5",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.7.a",
+    "aqa-gcse-biology:4.2.2.7.b",
+    "aqa-gcse-biology:4.2.2.7.c",
+    "aqa-gcse-biology:4.2.2.7.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-24": {
+   "topic": "biology/observing-cells-with-a-light-microscope",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "67b1949aaac74c6e",
+   "reqs": [
+    "aqa-gcse-biology:4.1.1.2.RP1"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-25": {
+   "topic": "biology/antiseptics-and-zones-of-inhibition",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "2073330f5d04cf3e",
+   "reqs": [
+    "aqa-gcse-biology:4.1.1.6.RP2"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-26": {
+   "topic": "biology/osmosis-in-potato-tissue",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "3f9dbd62434dc975",
+   "reqs": [
+    "aqa-gcse-biology:4.1.3.2.RP3"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-27": {
+   "topic": "biology/plant-tissues-and-the-leaf",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "af12c8a200d33784",
+   "reqs": [
+    "aqa-gcse-biology:4.2.3.1.b",
+    "aqa-gcse-biology:4.2.3.1.c",
+    "aqa-gcse-biology:4.2.3.1.a",
+    "aqa-gcse-biology:4.2.3.2.i"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-28": {
+   "topic": "biology/transport-in-plants",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "6cbec54074cfde54",
+   "reqs": [
+    "aqa-gcse-biology:4.2.3.2.e",
+    "aqa-gcse-biology:4.2.3.2.g",
+    "aqa-gcse-biology:4.2.3.2.h",
+    "aqa-gcse-biology:4.2.3.2.j",
+    "aqa-gcse-biology:4.2.3.2.k",
+    "aqa-gcse-biology:4.2.3.2.a"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-29": {
+   "topic": "biology/transpiration",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "b89768e10a56e201",
+   "reqs": [
+    "aqa-gcse-biology:4.2.3.2.f",
+    "aqa-gcse-biology:4.2.3.2.b",
+    "aqa-gcse-biology:4.2.3.2.c",
+    "aqa-gcse-biology:4.2.3.2.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-30": {
+   "topic": "biology/investigating-amylase-and-ph",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "f71e3d08c542bbb4",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.1.RP5"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-31": {
+   "topic": "biology/photosynthesis",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "262fe2d544e3cef9",
+   "reqs": [
+    "aqa-gcse-biology:4.4.1.1.a",
+    "aqa-gcse-biology:4.4.1.1.b",
+    "aqa-gcse-biology:4.4.1.3.a",
+    "aqa-gcse-biology:4.4.1.3.b"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-32": {
+   "topic": "biology/the-rate-of-photosynthesis",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "e72654da9f06b3ae",
+   "reqs": [
+    "aqa-gcse-biology:4.4.1.2.a",
+    "aqa-gcse-biology:4.4.1.2.c",
+    "aqa-gcse-biology:4.4.1.2.d",
+    "aqa-gcse-biology:4.4.1.2.b",
+    "aqa-gcse-biology:4.4.1.2.e",
+    "aqa-gcse-biology:4.4.1.2.f"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-33": {
+   "topic": "biology/aerobic-and-anaerobic-respiration",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "369ddd106ef66f12",
+   "reqs": [
+    "aqa-gcse-biology:4.4.2.1.a",
+    "aqa-gcse-biology:4.4.2.1.b",
+    "aqa-gcse-biology:4.4.2.1.e",
+    "aqa-gcse-biology:4.4.2.1.c",
+    "aqa-gcse-biology:4.4.2.1.f",
+    "aqa-gcse-biology:4.4.2.1.g",
+    "aqa-gcse-biology:4.4.2.1.h",
+    "aqa-gcse-biology:4.4.2.1.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-34": {
+   "topic": "biology/respiration-and-exercise",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "a9b588446c9f879e",
+   "reqs": [
+    "aqa-gcse-biology:4.4.2.2.a",
+    "aqa-gcse-biology:4.4.2.2.b",
+    "aqa-gcse-biology:4.4.2.2.c",
+    "aqa-gcse-biology:4.4.2.2.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-35": {
+   "topic": "biology/metabolism",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "312bd7e32edd276a",
+   "reqs": [
+    "aqa-gcse-biology:4.4.2.3.b",
+    "aqa-gcse-biology:4.4.2.3.c",
+    "aqa-gcse-biology:4.4.2.3.d",
+    "aqa-gcse-biology:4.4.2.3.a"
    ],
    "publishedOn": "2026-12-06"
   }

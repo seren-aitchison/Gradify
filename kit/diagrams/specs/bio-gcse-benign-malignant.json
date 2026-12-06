@@ -1,0 +1,34 @@
+{
+ "id": "bio-gcse-benign-malignant",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cancer",
+ "title": "Benign and malignant tumours",
+ "caption": "A benign tumour stays in one area, held inside a membrane, and doesn't invade other parts of the body. A malignant tumour is a cancer: its cells invade the neighbouring tissue, and some get into a blood vessel and are carried away to other parts of the body.",
+ "alt": "Two panels of tissue. On the left, a neat cluster of abnormal cells sits inside a dark oval membrane. On the right, a ragged cluster of abnormal cells reaches out into the tissue around it, and a trail of cells leads down into a red blood vessel, with an arrow showing them carried away.",
+ "description": [
+  "Benign: a tumour inside a membrane, in one area.",
+  "Malignant: cells invade nearby tissue.",
+  "Malignant cells enter a blood vessel and are carried away."
+ ],
+ "template": "benignMalignant",
+ "labels": [
+  "benign tumour",
+  "membrane",
+  "malignant tumour",
+  "blood vessel"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "benignContained",
+   "text": "every benign tumour cell is inside the membrane"
+  },
+  {
+   "type": "fact",
+   "id": "reachesBlood",
+   "text": "malignant cells reach the blood vessel"
+  }
+ ]
+}

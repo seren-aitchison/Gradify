@@ -1,0 +1,84 @@
+{
+ "id": "bio-gcse-smoking-scatter",
+ "renderer": "scatter",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Risk factors and non-communicable diseases",
+ "title": "Smoking and lung cancer (example data)",
+ "caption": "Made-up example data for eight groups of people. The more cigarettes a group smokes each day, the more cases of lung cancer per 1000 people: the points slope upwards, a strong positive correlation (r = 0.998). The correlation alone doesn't prove causation; the known causal mechanism (carcinogens in smoke damaging DNA) does.",
+ "alt": "A scatter diagram of lung cancer cases per 1000 people against cigarettes smoked per day, from 0 to 40. Eight points rise steadily from 0.1 at 0 cigarettes to 3.0 at 40, close to a straight line of best fit.",
+ "description": [
+  "0 a day: 0.1 cases per 1000.",
+  "20 a day: 1.6.",
+  "40 a day: 3.0.",
+  "The points rise together: a positive correlation."
+ ],
+ "points": [
+  [
+   0,
+   0.1
+  ],
+  [
+   5,
+   0.4
+  ],
+  [
+   10,
+   0.9
+  ],
+  [
+   15,
+   1.1
+  ],
+  [
+   20,
+   1.6
+  ],
+  [
+   25,
+   1.9
+  ],
+  [
+   30,
+   2.4
+  ],
+  [
+   40,
+   3.0
+  ]
+ ],
+ "line": {
+  "a": 0.0822,
+  "b": 0.0741
+ },
+ "r": 0.998,
+ "range": {
+  "x": [
+   0,
+   42
+  ],
+  "y": [
+   0,
+   3.4
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   10,
+   20,
+   30,
+   40
+  ],
+  [
+   0,
+   1,
+   2,
+   3
+  ]
+ ],
+ "axisLabels": [
+  "cigarettes smoked per day",
+  "lung cancer cases per 1000 people"
+ ]
+}

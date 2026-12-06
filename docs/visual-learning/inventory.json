@@ -5,35 +5,44 @@
   "sitesServingCourses": 31,
   "courses": 34,
   "coursesWithPlan": 6,
-  "lessons": 10131,
-  "written": 9998,
+  "lessons": 10147,
+  "written": 10014,
   "assessed": 2920,
   "plannedVisual": 1484,
   "plannedDiagram": 1347,
   "plannedLab": 409,
   "excluded": 1436,
-  "notAssessed": 7078,
-  "withDiagram": 1368,
+  "notAssessed": 7094,
+  "withDiagram": 1384,
   "withLab": 870,
   "withBoth": 306,
-  "withAny": 1932,
+  "withAny": 1948,
   "plannedNotDelivered": 0,
-  "placements": 1436,
+  "placements": 1492,
   "withInteractiveDiagram": 275,
   "withSimulation": 397,
   "withLabActivity": 232
  },
  "diagrams": {
-  "manifest": 1358,
-  "uniquePlaced": 1358,
-  "placements": 1436,
-  "reused": 71,
-  "byStatus": {"ai-reviewed":4,"approved":11,"validated":1343},
-  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1343},
+  "manifest": 1402,
+  "uniquePlaced": 1402,
+  "placements": 1492,
+  "reused": 82,
+  "byStatus": {"ai-reviewed":4,"approved":11,"validated":1387},
+  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1387},
   "failing": [],
   "unplaced": []
  },
- "problems": [],
+ "problems": [
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-amylase-practical in u15 Investigating amylase and pH"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-aseptic-technique in u15 Antiseptics and zones of inhibition"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-clear-zones in u15 Antiseptics and zones of inhibition"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-light-microscope in u15 Observing cells with a light microscope"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-magnification in u15 Observing cells with a light microscope"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-osmosis-graph in u15 Osmosis in potato tissue"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-osmosis-practical in u15 Osmosis in potato tissue"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-root-hair-cell in u15 Active transport"}
+ ],
  "sites": [
   {
    "name": "UnderGradify",
@@ -583,20 +592,20 @@
    "pages": ["scigradify/biology/index.html","scigradify/chemistry/index.html","scigradify/physics/index.html"],
    "courses": ["biology","chemistry","physics"],
    "totals": {
-    "lessons": 2178,
-    "written": 2128,
+    "lessons": 2194,
+    "written": 2144,
     "assessed": 1935,
     "plannedVisual": 953,
     "plannedDiagram": 852,
     "plannedLab": 322,
     "excluded": 982,
-    "notAssessed": 193,
-    "withDiagram": 872,
+    "notAssessed": 209,
+    "withDiagram": 888,
     "withLab": 346,
     "withBoth": 246,
-    "withAny": 972,
+    "withAny": 988,
     "plannedNotDelivered": 0,
-    "placements": 936,
+    "placements": 992,
     "withInteractiveDiagram": 88,
     "withSimulation": 228,
     "withLabActivity": 43
@@ -1487,20 +1496,20 @@
    "plan": ["kit/diagrams/plans/biology.mjs"],
    "labs": 35,
    "totals": {
-    "lessons": 410,
-    "written": 410,
+    "lessons": 426,
+    "written": 426,
     "assessed": 391,
     "plannedVisual": 217,
     "plannedDiagram": 174,
     "plannedLab": 100,
     "excluded": 174,
-    "notAssessed": 19,
-    "withDiagram": 194,
+    "notAssessed": 35,
+    "withDiagram": 210,
     "withLab": 103,
     "withBoth": 61,
-    "withAny": 236,
+    "withAny": 252,
     "plannedNotDelivered": 0,
-    "placements": 255,
+    "placements": 311,
     "withInteractiveDiagram": 34,
     "withSimulation": 61,
     "withLabActivity": 8
@@ -3249,20 +3258,20 @@
      "title": "GCSE Biology",
      "writtenUnit": true,
      "totals": {
-      "lessons": 19,
-      "written": 19,
+      "lessons": 35,
+      "written": 35,
       "assessed": 0,
       "plannedVisual": 0,
       "plannedDiagram": 0,
       "plannedLab": 0,
       "excluded": 0,
-      "notAssessed": 19,
-      "withDiagram": 19,
+      "notAssessed": 35,
+      "withDiagram": 35,
       "withLab": 3,
       "withBoth": 3,
-      "withAny": 19,
+      "withAny": 35,
       "plannedNotDelivered": 0,
-      "placements": 60,
+      "placements": 116,
       "withInteractiveDiagram": 3,
       "withSimulation": 0,
       "withLabActivity": 0
@@ -3372,6 +3381,45 @@
        "plan": {"verdict":"not yet assessed"}
       },
       {
+       "id": "u15-24",
+       "title": "Observing cells with a light microscope",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-light-microscope","status":"validated"},
+        {"id":"bio-gcse-microscope-focusing","status":"validated"},
+        {"id":"bio-gcse-drawing-rules","status":"validated"},
+        {"id":"bio-gcse-magnification","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-25",
+       "title": "Antiseptics and zones of inhibition",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-aseptic-technique","status":"validated"},
+        {"id":"bio-gcse-disc-method","status":"validated"},
+        {"id":"bio-gcse-disc-variables","status":"validated"},
+        {"id":"bio-gcse-clear-zones","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-26",
+       "title": "Osmosis in potato tissue",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-osmosis-practical","status":"validated"},
+        {"id":"bio-gcse-osmosis-method","status":"validated"},
+        {"id":"bio-gcse-osmosis-variables","status":"validated"},
+        {"id":"bio-gcse-osmosis-graph","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
        "id": "u15-13",
        "title": "Organisation and the digestive system",
        "written": true,
@@ -3429,6 +3477,131 @@
        "title": "Blood",
        "written": true,
        "diagrams": [{"id":"bio-gcse-blood-components","status":"validated"},{"id":"bio-gcse-red-blood-cell","status":"validated"},{"id":"bio-gcse-white-blood-cells","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-20",
+       "title": "Coronary heart disease",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-coronary-arteries","status":"validated"},
+        {"id":"bio-gcse-narrowed-artery","status":"validated"},
+        {"id":"bio-gcse-stent","status":"validated"},
+        {"id":"bio-gcse-faulty-valves","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-21",
+       "title": "Health and disease",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-disease-links","status":"validated"},{"id":"bio-gcse-sampling","status":"validated"},{"id":"bio-gcse-colds-chart","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-22",
+       "title": "Risk factors and non-communicable diseases",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-risk-organs","status":"validated"},{"id":"bio-gcse-smoking-scatter","status":"validated"},{"id":"bio-gcse-bmi-diabetes","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-23",
+       "title": "Cancer",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-tumour-growth","status":"validated"},{"id":"bio-gcse-benign-malignant","status":"validated"},{"id":"bio-gcse-secondary-tumours","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-27",
+       "title": "Plant tissues and the leaf",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-meristems","status":"validated"},{"id":"bio-gcse-leaf-section","status":"validated"},{"id":"bio-gcse-stomata","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-28",
+       "title": "Transport in plants",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-plant-transport","status":"validated"},
+        {"id":"bio-gcse-root-hair-cell","status":"validated"},
+        {"id":"bio-gcse-xylem","status":"validated"},
+        {"id":"bio-gcse-phloem","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-29",
+       "title": "Transpiration",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-transpiration-stream","status":"validated"},{"id":"bio-gcse-transpiration-light","status":"validated"},{"id":"bio-gcse-potometer","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-30",
+       "title": "Investigating amylase and pH",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-amylase-practical","status":"validated"},
+        {"id":"bio-gcse-amylase-method","status":"validated"},
+        {"id":"bio-gcse-amylase-variables","status":"validated"},
+        {"id":"bio-gcse-amylase-ph-graph","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-31",
+       "title": "Photosynthesis",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-photosynthesis-inputs","status":"validated"},{"id":"bio-gcse-chloroplast","status":"validated"},{"id":"bio-gcse-glucose-uses","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-32",
+       "title": "The rate of photosynthesis",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-photosynthesis-temperature","status":"validated"},
+        {"id":"bio-gcse-limiting-factors","status":"validated"},
+        {"id":"bio-gcse-pondweed","status":"validated"},
+        {"id":"bio-gcse-inverse-square","status":"validated"},
+        {"id":"bio-gcse-greenhouse","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-33",
+       "title": "Aerobic and anaerobic respiration",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-energy-uses","status":"validated"},{"id":"bio-gcse-aerobic-cell","status":"validated"},{"id":"bio-gcse-anaerobic","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-34",
+       "title": "Respiration and exercise",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-breathing-chart","status":"validated"},{"id":"bio-gcse-lactic-acid","status":"validated"},{"id":"bio-gcse-oxygen-debt","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-35",
+       "title": "Metabolism",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-biomolecules","status":"validated"},{"id":"bio-gcse-glucose-uses","status":"validated"},{"id":"bio-gcse-urea","status":"validated"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       }

@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-urea",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Metabolism",
+ "title": "Excess protein becomes urea",
+ "caption": "Excess amino acids are broken down in the liver, making urea. The urea is carried in the blood to the kidneys, which filter it into the urine, stored in the bladder until it is released.",
+ "alt": "An enlarged view of the torso: a brown liver, with green dots of urea and an arrow leading down to two bean-shaped kidneys, joined by tubes to a yellow bladder below.",
+ "description": [
+  "Liver: makes urea from excess amino acids.",
+  "Kidneys: filter urea into urine.",
+  "Bladder: stores urine."
+ ],
+ "template": "ureaPath",
+ "labels": [
+  "liver",
+  "kidneys",
+  "bladder",
+  "urea"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "liverFirst",
+   "text": "urea goes from the liver to the kidneys to the bladder"
+  }
+ ]
+}
