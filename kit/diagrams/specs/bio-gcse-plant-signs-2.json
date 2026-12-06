@@ -1,0 +1,64 @@
+{
+ "id": "bio-gcse-plant-signs-2",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Detecting and identifying plant diseases",
+ "title": "Signs of plant disease (2)",
+ "caption": "Other signs of disease: stems or leaves that are the wrong shape, leaves that change colour, and pests on the plant.",
+ "alt": "A box labelled more signs linked to three boxes: malformed stems or leaves; discolouration; pests present.",
+ "description": [
+  "Malformed stems or leaves: they grow the wrong shape.",
+  "Discolouration: leaves change colour, for example turning yellow.",
+  "The presence of pests, such as insects."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "more signs",
+   "sub": "",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "malformed",
+   "sub": "stems or leaves the wrong shape",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "discolouration",
+   "sub": "leaves change colour",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "pests",
+   "sub": "insects on the plant",
+   "tone": "a4",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  }
+ ]
+}

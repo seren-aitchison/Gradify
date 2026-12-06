@@ -1,0 +1,64 @@
+{
+ "id": "bio-gcse-mechanical-defences",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Plant defences",
+ "title": "Mechanical adaptations",
+ "caption": "Mechanical adaptations protect a plant from animals: thorns and hairs make it hard to eat, leaves that droop or curl when touched can put an animal off, and mimicry tricks animals into leaving the plant alone.",
+ "alt": "A box labelled mechanical adaptations linked to three boxes: thorns and hairs; leaves that droop or curl when touched; mimicry.",
+ "description": [
+  "Thorns and hairs make the plant painful or difficult to eat.",
+  "Leaves that droop or curl when touched can put off an animal about to eat them.",
+  "Mimicry: the plant looks like something else, tricking animals."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "mechanical adaptations",
+   "sub": "put off animals",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "thorns and hairs",
+   "sub": "hard or painful to eat",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "drooping leaves",
+   "sub": "droop or curl when touched",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "mimicry",
+   "sub": "looks like something else",
+   "tone": "a4",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  }
+ ]
+}
