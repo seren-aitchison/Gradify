@@ -20,7 +20,7 @@ export async function renderStream(C) {
     <div class="st-top"><nav class="seg-chips st-scope" aria-label="Whose dots">
       <button type="button" class="chip" data-scope="following">${icon("people")}Following</button><button type="button" class="chip" data-scope="community">${icon("globe")}Community</button>
       ${CLUBS.map(([k, n, ic]) => `<button type="button" class="chip" data-scope="club:${k}">${icon(ic)}${esc(n)}</button>`).join("")}</nav>
-      <a class="btn btn-light lg btn-sm" href="/journey.html#dots">${icon("sparkles")}<span>Post a dot</span></a></div>
+      <a class="st-post" href="/journey.html#dots">${icon("sparkles")}<span>Post a dot</span></a></div>
     <div class="st-club"></div>
     <div class="st-list" aria-live="polite"><p class="sub">Loading…</p></div>
     <button type="button" class="btn btn-ghost lg btn-sm st-moreb" hidden><span>Show older</span></button>
