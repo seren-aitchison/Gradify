@@ -479,8 +479,10 @@ html[data-motion="reduce"] :is(.gx-toast, .gx-layer, .gx-dialog, .gx-panel, .gx-
 .gx-pw-hits { margin-bottom: 10px; }
 /* breadcrumbs collapse on a phone: Gradify, then the last two steps */
 @media (max-width: 640px) {
-  .gx-ex-crumbs > :not(:first-child):not(:nth-last-child(-n + 2)) { display: none; }
-  .gx-ex-crumbs > :nth-last-child(2):not(:nth-child(2))::before { content: "› … ›"; }
+  /* phones: the last three steps in full ("Explore › SciGradify › Biology"), never an ellipsis that hides the way back;
+     the header's logo already goes home */
+  .gx-ex-crumbs > :not(:nth-last-child(-n + 3)) { display: none; }
+  .gx-ex-crumbs > :nth-last-child(3)::before { content: none; }
   .gx-pw-head { flex-direction: column; gap: 10px; }
 }
 
