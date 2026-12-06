@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -31,7 +31,10 @@ export const PUBLISHED = {
   "u15-23": "Cancer",
   "u15-24": "Observing cells with a light microscope",
   "u15-25": "Antiseptics and zones of inhibition",
-  "u15-26": "Osmosis in potato tissue"
+  "u15-26": "Osmosis in potato tissue",
+  "u15-27": "Plant tissues and the leaf",
+  "u15-28": "Transport in plants",
+  "u15-29": "Transpiration"
  },
  "lessons": {
   "u15-01": {
@@ -380,6 +383,47 @@ export const PUBLISHED = {
    "hash": "3f9dbd62434dc975",
    "reqs": [
     "aqa-gcse-biology:4.1.3.2.RP3"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-27": {
+   "topic": "biology/plant-tissues-and-the-leaf",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "af12c8a200d33784",
+   "reqs": [
+    "aqa-gcse-biology:4.2.3.1.b",
+    "aqa-gcse-biology:4.2.3.1.c",
+    "aqa-gcse-biology:4.2.3.1.a",
+    "aqa-gcse-biology:4.2.3.2.i"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-28": {
+   "topic": "biology/transport-in-plants",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "6cbec54074cfde54",
+   "reqs": [
+    "aqa-gcse-biology:4.2.3.2.e",
+    "aqa-gcse-biology:4.2.3.2.g",
+    "aqa-gcse-biology:4.2.3.2.h",
+    "aqa-gcse-biology:4.2.3.2.j",
+    "aqa-gcse-biology:4.2.3.2.k",
+    "aqa-gcse-biology:4.2.3.2.a"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-29": {
+   "topic": "biology/transpiration",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "b89768e10a56e201",
+   "reqs": [
+    "aqa-gcse-biology:4.2.3.2.f",
+    "aqa-gcse-biology:4.2.3.2.b",
+    "aqa-gcse-biology:4.2.3.2.c",
+    "aqa-gcse-biology:4.2.3.2.d"
    ],
    "publishedOn": "2026-12-06"
   }

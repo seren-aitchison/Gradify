@@ -35,27 +35,26 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-361 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **74 strong** (a lesson that very likely teaches it), **204 moderate** (a related lesson, which may teach all or part of it) and **83 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+347 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **69 strong** (a lesson that very likely teaches it), **196 moderate** (a related lesson, which may teach all or part of it) and **82 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
 | Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|
 | 4.1 Cell biology | 63 | 63 | 0 | 0 | 0 |
-| 4.2 Organisation | 65 | 51 | 5 | 8 | 1 |
+| 4.2 Organisation | 65 | 65 | 0 | 0 | 0 |
 | 4.3 Infection and response | 48 | 0 | 9 | 24 | 15 |
 | 4.4 Bioenergetics | 27 | 0 | 4 | 15 | 8 |
 | 4.5 Homeostasis and response | 81 | 0 | 17 | 42 | 22 |
 | 4.6 Inheritance, variation and evolution | 110 | 0 | 25 | 70 | 15 |
 | 4.7 Ecology | 81 | 0 | 14 | 45 | 22 |
 
-### Likely gaps (83)
+### Likely gaps (82)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 4.2.3.2.k | Plant organ system | content | 29 | u08-08 Phloem |
 | 4.3.1.2.a | Viral diseases | content | 31 | u09-08 Viral structure |
 | 4.3.1.2.c | Viral diseases | content | 31 | u09-17 Pathogenic microorganisms |
 | 4.3.1.3.a | Bacterial diseases | content | 31 | u09-17 Pathogenic microorganisms |
@@ -139,7 +138,7 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (79)
+### Lessons proposed for several statements (73)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
@@ -148,8 +147,8 @@ A lesson proposed for many statements is either central to the specification or 
 | u06-01 Origins of evolutionary thought | 14 | 4 | 4.6.2.2.a, 4.6.2.2.b, 4.6.2.2.c, 4.6.3.1.a, 4.6.3.1.b, 4.6.3.1.c, 4.6.3.1.d, 4.6.3.2.a, 4.6.3.2.b, 4.6.3.2.c, 4.6.3.2.d, 4.6.3.2.e, 4.6.3.3.f, 4.6.3.4.b |
 | u07-31 Reproductive system | 13 | 4 | 4.5.3.4.a, 4.5.3.4.b, 4.5.3.4.c, 4.5.3.4.d, 4.5.3.4.e, 4.5.3.4.f, 4.5.3.4.g, 4.5.3.5.a, 4.5.3.5.b, 4.5.3.6.a, 4.5.3.6.b, 4.5.3.6.c, 4.6.1.2.b |
 | u09-17 Pathogenic microorganisms | 12 | 2 | 4.3.1.1.a, 4.3.1.1.b, 4.3.1.1.c, 4.3.1.1.d, 4.3.1.1.e, 4.3.1.1.f, 4.3.1.8.a, 4.3.1.8.b, 4.3.1.8.c, 4.3.1.8.d, 4.3.1.8.e, 4.3.3.1.c |
-| u01-17 Graphs and data presentation | 10 | 5 | 4.2.3.2.d, 4.5.2.1.e, 4.5.3.3.j, 4.6.3.5.e, 4.7.1.1.g, 4.7.1.2.a, 4.7.1.2.c, 4.7.1.3.a, 4.7.1.3.c, 4.7.2.1.g |
 | u07-07 Central nervous system | 10 | 2 | 4.5.1.d, 4.5.1.e, 4.5.2.1.a, 4.5.2.1.b, 4.5.2.1.c, 4.5.2.1.d, 4.5.2.2.a, 4.5.2.2.b, 4.5.2.2.c, 4.5.3.7.a |
+| u01-17 Graphs and data presentation | 9 | 5 | 4.5.2.1.e, 4.5.3.3.j, 4.6.3.5.e, 4.7.1.1.g, 4.7.1.2.a, 4.7.1.2.c, 4.7.1.3.a, 4.7.1.3.c, 4.7.2.1.g |
 | u08-12 Photosynthesis | 9 | 2 | 4.4.1.1.a, 4.4.1.1.b, 4.4.1.2.a, 4.4.1.2.c, 4.4.1.2.d, 4.4.1.2.e, 4.4.1.2.f, 4.4.1.2.RP6, 4.7.4.3.b |
 | u08-34 Plant biotechnology | 9 | 0 | 4.6.2.4.b, 4.6.2.4.d, 4.6.2.4.f, 4.6.2.4.g, 4.6.2.4.h, 4.6.2.4.i, 4.7.5.4.a, 4.7.5.4.b, 4.7.5.4.d |
 | u11-06 Food chains | 9 | 0 | 4.7.2.1.a, 4.7.2.1.b, 4.7.2.1.e, 4.7.2.1.f, 4.7.4.1.b, 4.7.4.1.c, 4.7.4.1.d, 4.7.4.1.e, 4.7.4.1.f |
@@ -160,7 +159,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u06-23 Evolution of resistance | 7 | 2 | 4.6.3.4.a, 4.6.3.4.b, 4.6.3.4.c, 4.6.3.7.a, 4.6.3.7.b, 4.6.3.7.c, 4.6.3.7.e |
 | u07-23 Liver and pancreas | 7 | 0 | 4.5.3.2.a, 4.5.3.2.b, 4.5.3.2.d, 4.5.3.2.e, 4.5.3.2.f, 4.5.3.2.g, 4.5.3.2.h |
 | u07-25 Kidney function | 7 | 3 | 4.5.3.3.d, 4.5.3.3.e, 4.5.3.3.f, 4.5.3.3.h, 4.5.3.3.i, 4.5.3.3.k, 4.5.3.3.l |
-| u08-06 Plant vascular tissue | 7 | 2 | 4.2.3.1.a, 4.2.3.1.b, 4.2.3.2.a, 4.2.3.2.e, 4.2.3.2.g, 4.2.3.2.h, 4.2.3.2.j |
 | u08-32 Plant reproduction | 7 | 1 | 4.6.1.1.b, 4.6.1.1.c, 4.6.1.1.d, 4.6.1.3.a, 4.6.1.3.b, 4.6.1.3.c, 4.6.1.3.d |
 | u11-08 Energy flow | 7 | 2 | 4.4.2.1.b, 4.7.4.3.b, 4.7.4.3.c, 4.7.4.3.d, 4.7.4.3.f, 4.7.4.3.g, 4.7.5.2.a |
 | u05-04 Meiosis | 6 | 2 | 4.6.1.1.c, 4.6.1.2.a, 4.6.1.2.b, 4.6.1.2.c, 4.6.1.2.d, 4.6.3.3.c |
@@ -183,16 +181,12 @@ A lesson proposed for many statements is either central to the specification or 
 | u04-20 Mendelian genetics | 3 | 0 | 4.6.3.3.a, 4.6.3.3.b, 4.6.3.3.d |
 | u04-21 Dominant and recessive inheritance | 3 | 1 | 4.6.1.6.a, 4.6.1.6.d, 4.6.1.7.a |
 | u06-04 Adaptation | 3 | 0 | 4.6.2.2.c, 4.7.1.4.a, 4.7.1.4.b |
-| u08-05 Leaves | 3 | 2 | 4.2.3.1.c, 4.2.3.2.f, 4.2.3.2.i |
-| u08-09 Water transport | 3 | 1 | 4.2.3.2.e, 4.2.3.2.g, 4.2.3.2.h |
-| u08-10 Transpiration | 3 | 1 | 4.2.3.2.b, 4.2.3.2.c, 4.2.3.2.f |
 | u08-11 Mineral nutrition | 3 | 1 | 4.3.3.1.d, 4.4.1.3.b, 4.7.2.2.e |
 | u08-18 Cellular respiration in plants | 3 | 0 | 4.4.1.3.b, 4.4.2.1.a, 4.7.4.3.e |
 | u08-29 Fertilisation | 3 | 0 | 4.5.4.2.a, 4.5.4.2.b, 4.5.4.2.e |
 | u08-33 Plant responses to stress | 3 | 2 | 4.3.3.2.a, 4.3.3.2.b, 4.3.3.2.c |
 | u11-01 Introduction to ecology | 3 | 2 | 4.7.1.1.a, 4.7.1.1.c, 4.7.2.2.a |
 | u11-07 Food webs | 3 | 0 | 4.7.4.1.a, 4.7.5.1.a, 4.7.5.1.b |
-| u11-14 Water cycle | 3 | 0 | 4.2.3.2.c, 4.7.2.2.c, 4.7.2.2.d |
 | u11-21 Biodiversity | 3 | 1 | 4.7.3.1.a, 4.7.3.1.b, 4.7.3.6.a |
 | u12-16 Recombinant proteins | 3 | 0 | 4.3.2.1.a, 4.3.2.1.b, 4.3.2.1.c |
 | u12-21 Biopharmaceuticals | 3 | 2 | 4.3.2.1.a, 4.3.2.2.a, 4.3.2.2.c |
@@ -211,8 +205,6 @@ A lesson proposed for many statements is either central to the specification or 
 | u06-12 Speciation | 2 | 0 | 4.6.2.2.d, 4.6.3.2.e |
 | u06-19 Fossil evidence | 2 | 0 | 4.6.3.5.a, 4.6.3.5.d |
 | u07-02 Homeostasis | 2 | 1 | 4.5.3.7.d, 4.7.3.6.a |
-| u08-03 Roots and root systems | 2 | 2 | 4.2.3.2.a, 4.2.3.2.g |
-| u08-08 Phloem | 2 | 0 | 4.2.3.2.f, 4.2.3.2.j |
 | u08-19 Plant hormones | 2 | 2 | 4.5.4.2.a, 4.5.4.2.b |
 | u08-21 Gibberellins | 2 | 1 | 4.5.4.1.b, 4.5.4.2.e |
 | u08-24 Ethylene | 2 | 2 | 4.5.4.1.c, 4.5.4.2.d |
@@ -221,11 +213,12 @@ A lesson proposed for many statements is either central to the specification or 
 | u10-20 Vaccination | 2 | 0 | 4.3.1.7.a, 4.3.1.7.c |
 | u11-02 Organisms and populations | 2 | 0 | 4.7.2.1.c, 4.7.2.1.RP9 |
 | u11-11 Nutrient cycles | 2 | 0 | 4.7.2.2.a, 4.7.2.2.b |
+| u11-14 Water cycle | 2 | 0 | 4.7.2.2.c, 4.7.2.2.d |
 | u11-17 Predation | 2 | 0 | 4.7.2.1.f, 4.7.2.1.g |
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 
-256 of 417 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+266 of 420 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -345,20 +338,20 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.2.2.7.b | Cancer | content | 28 | Provisionally mapped — awaiting verification | moderate | u15-23 |
 | 4.2.2.7.c | Cancer | content | 28 | Provisionally mapped — awaiting verification | strong | u15-23 |
 | 4.2.2.7.d | Cancer | content | 28 | Provisionally mapped — awaiting verification | moderate | u15-23 |
-| 4.2.3.1.a | Plant tissues | skill | 28 | Awaiting verification | moderate | u08-01, u08-02, u08-06 |
-| 4.2.3.1.b | Plant tissues | content | 28 | Awaiting verification | moderate | u08-06 |
-| 4.2.3.1.c | Plant tissues | content | 28 | Awaiting verification | strong | u08-05 |
-| 4.2.3.2.a | Plant organ system | skill | 29 | Awaiting verification | strong | u08-06, u08-03 |
-| 4.2.3.2.b | Plant organ system | skill | 29 | Awaiting verification | moderate | u08-10 |
-| 4.2.3.2.c | Plant organ system | skill | 29 | Awaiting verification | moderate | u08-10, u11-14 |
-| 4.2.3.2.d | Plant organ system | skill | 29 | Awaiting verification | moderate | u01-17 |
-| 4.2.3.2.e | Plant organ system | content | 29 | Awaiting verification | strong | u08-06, u08-09, u08-04 |
-| 4.2.3.2.f | Plant organ system | skill | 29 | Awaiting verification | strong | u08-10, u08-05, u08-08 |
-| 4.2.3.2.g | Plant organ system | content | 29 | Awaiting verification | moderate | u08-09, u08-03, u08-06 |
-| 4.2.3.2.h | Plant organ system | content | 29 | Awaiting verification | moderate | u08-06, u08-07, u08-09 |
-| 4.2.3.2.i | Plant organ system | content | 29 | Awaiting verification | strong | u08-05 |
-| 4.2.3.2.j | Plant organ system | content | 29 | Awaiting verification | moderate | u08-06, u08-08 |
-| 4.2.3.2.k | Plant organ system | content | 29 | Awaiting verification | likely gap | none (nearest u08-08) |
+| 4.2.3.1.a | Plant tissues | skill | 28 | Provisionally mapped — awaiting verification | moderate | u15-27 |
+| 4.2.3.1.b | Plant tissues | content | 28 | Provisionally mapped — awaiting verification | moderate | u15-27 |
+| 4.2.3.1.c | Plant tissues | content | 28 | Provisionally mapped — awaiting verification | strong | u15-27 |
+| 4.2.3.2.a | Plant organ system | skill | 29 | Provisionally mapped — awaiting verification | strong | u15-28 |
+| 4.2.3.2.b | Plant organ system | skill | 29 | Provisionally mapped — awaiting verification | moderate | u15-29 |
+| 4.2.3.2.c | Plant organ system | skill | 29 | Provisionally mapped — awaiting verification | moderate | u15-29 |
+| 4.2.3.2.d | Plant organ system | skill | 29 | Provisionally mapped — awaiting verification | moderate | u15-29 |
+| 4.2.3.2.e | Plant organ system | content | 29 | Provisionally mapped — awaiting verification | strong | u15-28 |
+| 4.2.3.2.f | Plant organ system | skill | 29 | Provisionally mapped — awaiting verification | strong | u15-29 |
+| 4.2.3.2.g | Plant organ system | content | 29 | Provisionally mapped — awaiting verification | moderate | u15-28 |
+| 4.2.3.2.h | Plant organ system | content | 29 | Provisionally mapped — awaiting verification | moderate | u15-28 |
+| 4.2.3.2.i | Plant organ system | content | 29 | Provisionally mapped — awaiting verification | strong | u15-27 |
+| 4.2.3.2.j | Plant organ system | content | 29 | Provisionally mapped — awaiting verification | moderate | u15-28 |
+| 4.2.3.2.k | Plant organ system | content | 29 | Provisionally mapped — awaiting verification | none | u15-28 |
 | 4.3.1.1.a | Communicable (infectious) diseases | skill | 30 | Awaiting verification | strong | u09-17, u01-07 |
 | 4.3.1.1.b | Communicable (infectious) diseases | skill | 30 | Awaiting verification | moderate | u09-17 |
 | 4.3.1.1.c | Communicable (infectious) diseases | content | 30 | Awaiting verification | moderate | u09-17 |

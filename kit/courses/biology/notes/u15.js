@@ -2166,4 +2166,227 @@ SUM: Cancer has lifestyle and genetic risk factors.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.7 "Cancer" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: NHS, "Cancer": a condition in which cells in the body grow in an uncontrolled way | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cancer/
 SRC: OpenStax, Concepts of Biology, section 6.3 "Cancer and the Cell Cycle": cancer results from mutations in genes that regulate the cell cycle, leading to uncontrolled cell division | secondary | 2026-12-06 | https://openstax.org/books/concepts-biology/pages/6-3-cancer-and-the-cell-cycle
+
+## Plant tissues and the leaf
+TIER: AI-checked
+S: A leaf looks thin and simple, but a slice through one shows several tissues stacked in layers, each suited to a different job. This lesson describes the plant tissues, explains how the structure of each layer of a leaf suits its function in photosynthesis and gas exchange, and shows how guard cells open and close the stomata.
+LV: GCSE · Foundation and Higher
+O: Name the main plant tissues and say where they are found
+O: Explain how the structure of each tissue in a leaf is related to its function
+O: Describe how stomata and guard cells control gas exchange and water loss
+REQ: aqa-gcse-biology:4.2.3.1.b @1
+REQ: aqa-gcse-biology:4.2.3.1.c @2
+REQ: aqa-gcse-biology:4.2.3.1.a @2
+REQ: aqa-gcse-biology:4.2.3.2.i @3
+PRE: Organisation and the digestive system
+H: Plant tissues @1
+HOOK: A leaf is only about a quarter of a millimetre thick, yet it holds about five layers of different cells. Why would a leaf need so many?
+P: Plants, like animals, are built from **tissues**: groups of similar cells that work together to do a job. The main plant tissues are:
+- **epidermal tissues**, which cover the surfaces of the plant;
+- **palisade mesophyll** and **spongy mesophyll**, in the leaf, where photosynthesis happens;
+- **xylem** and **phloem**, the transport tissues;
+- **meristem tissue**, at the **growing tips** of roots and shoots, where cells divide to make new cells that can differentiate into any type of plant cell.
+D: bio-gcse-meristems
+P: Several tissues working together form an **organ**. The **leaf** is a plant organ, and so are the stem and the roots.
+!: "A leaf is a tissue." A leaf is an organ: it is made of several different tissues (epidermis, mesophyll, xylem and phloem) working together.
+M1@1: Where in a plant is meristem tissue? | At the growing tips of roots and shoots | Only inside the leaves of a plant | In the waxy layer covering each leaf | Between the xylem and the phloem in roots | Meristem tissue is at the tips of roots and shoots, where cells keep dividing so the plant can grow.
+MATCH1@1: Match each tissue to where it is found. | Palisade mesophyll = Near the top of the leaf ; Meristem = Growing tips of roots and shoots ; Epidermis = Covering the plant's surfaces ; Xylem = In the veins of leaves, and in stems and roots | Each tissue is found where its job is done: palisade cells where the light is, meristems where the plant grows, epidermis on the outside, xylem throughout the plant.
+K: Plant **tissues** include **epidermal** tissues, **xylem**, **phloem**, **palisade** and **spongy mesophyll**, and **meristem** tissue at the growing tips. The **leaf** is an **organ**.
+H: The tissues of a leaf @2
+P: A leaf is adapted for **photosynthesis**: it must absorb light, take in carbon dioxide, and get water. In cross-section, from top to bottom:
+- **Waxy cuticle:** a waterproof layer on top that reduces water loss by evaporation.
+- **Upper epidermis:** a single layer of **transparent** cells with no chloroplasts, so light passes straight through to the cells below.
+- **Palisade mesophyll:** tall, tightly packed cells **full of chloroplasts**, near the top of the leaf where the light is brightest. Most photosynthesis happens here.
+- **Spongy mesophyll:** rounded, loosely packed cells with large **air spaces** between them, so carbon dioxide and oxygen can **diffuse** quickly through the leaf. The air spaces also give a large surface area for gas exchange.
+- **Xylem and phloem**, in the veins: xylem brings water and mineral ions to the leaf, and phloem carries away the sugars it makes.
+- **Lower epidermis:** contains most of the **stomata**, the pores that let gases in and out, each surrounded by two **guard cells**.
+D: bio-gcse-leaf-section
+!: "The epidermis is where most photosynthesis happens." The epidermis is transparent and has (almost) no chloroplasts. Most photosynthesis happens in the palisade mesophyll just below it.
+M2@2: Why are the palisade mesophyll cells near the top of the leaf? | They get the most light for photosynthesis | They need to lose water to the air quickly | They protect the leaf from being eaten | They let gases into the leaf through pores | Near the top they receive the most light, and they are packed with chloroplasts, so most photosynthesis happens there.
+M3@2: How does the spongy mesophyll help gas exchange? | Its air spaces let gases diffuse quickly | Its cells are packed tightly with no gaps | It has a waxy layer that lets gases in | It pumps air through the leaf's veins | Air spaces between the loosely packed cells let carbon dioxide and oxygen diffuse quickly through the leaf, and give a large surface area.
+SA2@2: Explain how the upper epidermis and the palisade mesophyll are adapted for photosynthesis. | The upper epidermis is thin and transparent, so light passes through it to the cells below. The palisade mesophyll cells are packed with chloroplasts and are near the top of the leaf, so they absorb a lot of light. | Upper epidermis is transparent, so light passes through ; Palisade cells have many chloroplasts ; Palisade cells are near the top, where they get the most light
+K: **Waxy cuticle** cuts water loss; the **upper epidermis** is transparent; the **palisade mesophyll** is packed with chloroplasts; the **spongy mesophyll** has **air spaces** for diffusion; **xylem** and **phloem** carry water and sugars; the **lower epidermis** has the **stomata**.
+H: Stomata and guard cells @3
+P: Each **stoma** (plural stomata) is a tiny pore, surrounded by a pair of **guard cells**. Stomata let **carbon dioxide** diffuse into the leaf for photosynthesis, and let **oxygen** and **water vapour** diffuse out. So their job is to control **gas exchange** and **water loss**.
+P: Guard cells change shape to open and close the stoma:
+- When the guard cells take in water by osmosis they become **turgid** (swollen). Their inner walls are thicker, so they bend apart and the stoma **opens**. This usually happens in the light, when the plant needs carbon dioxide.
+- When the guard cells lose water they become **flaccid** and straighten, and the stoma **closes**. This happens in the dark, or when the plant is short of water, which reduces water loss.
+D: bio-gcse-stomata
+P: Most stomata are on the **lower** surface of the leaf, which is cooler and shaded, so less water evaporates from them.
+!: "Stomata are only there to let water out." Stomata are needed to let carbon dioxide in for photosynthesis; losing water vapour is the price the plant pays for that.
+M2@3: What makes a stoma open? | The guard cells take in water and swell | The guard cells lose water and shrink | The waxy cuticle melts in the warm sun | The xylem pushes the pore open with water | When guard cells take in water they become turgid and bend apart, opening the stoma.
+MS3@3: Which are jobs of the stomata and guard cells? | Letting carbon dioxide into the leaf ; Controlling how much water vapour is lost | Making sugars by photosynthesis ; Carrying water up from the roots ; Storing starch for the winter | Stomata let carbon dioxide in and oxygen and water vapour out, and the guard cells control this by opening and closing them.
+K: **Guard cells** open and close the **stomata**, controlling **gas exchange** and **water loss**. Turgid guard cells open the stoma; flaccid ones close it.
+EXAM4#biology-u15-27-e1@2: Explain how the structure of a leaf is adapted for photosynthesis. | 4 | The upper epidermis is transparent, so light reaches the cells below. The palisade mesophyll cells are packed with chloroplasts and are near the top, so they absorb a lot of light. The spongy mesophyll has air spaces, so carbon dioxide can diffuse to the cells quickly. Stomata let carbon dioxide into the leaf, and xylem brings water. | Transparent upper epidermis lets light through ; Palisade cells packed with chloroplasts, near the top ; Air spaces in the spongy mesophyll let carbon dioxide diffuse ; Stomata let carbon dioxide in (or xylem brings water) | Saying photosynthesis happens mainly in the epidermis ; Saying stomata let oxygen in for photosynthesis ; Naming tissues without saying how they help |  | Each mark is for a feature linked to how it helps photosynthesis.
+EXAM3#biology-u15-27-e2@3: Describe how guard cells open and close a stoma. | 3 | When the guard cells take in water they become turgid, bend apart and open the stoma. When they lose water they become flaccid, and the stoma closes. This controls gas exchange and water loss. | Guard cells take in water and become turgid ; → They bend apart and open the stoma ; Losing water makes them flaccid, and the stoma closes | Saying the stoma itself is a cell ; Saying stomata open in the dark to save water ; Not mentioning water moving in or out |  | Link the water content of the guard cells to whether the stoma is open or closed.
+EV: established | The mesophyll of most leaves has a palisade layer of tightly packed columnar cells above a spongy layer of loosely packed cells; stomata on the leaf underside allow gas exchange; a waxy cuticle reduces water loss.
+EV: established | Guard cells open the stoma when they take up water and become turgid, and close it when they lose water.
+T: Tissue | A group of similar cells that work together to do a job
+T: Palisade mesophyll | Tall leaf cells, packed with chloroplasts, where most photosynthesis happens
+T: Spongy mesophyll | Loosely packed leaf cells with air spaces for gas exchange
+T: Stoma | A pore in the leaf surface that lets gases in and out (plural stomata)
+T: Guard cells | A pair of cells that open and close a stoma
+T: Meristem | Tissue at the growing tips of roots and shoots, where cells divide
+Q: Name four plant tissues. | Epidermis, palisade mesophyll, spongy mesophyll, xylem, phloem, meristem (any four).
+Q: Where does most photosynthesis happen? | In the palisade mesophyll.
+Q: What is the waxy cuticle for? | To reduce water loss from the leaf.
+Q: Why does the spongy mesophyll have air spaces? | So gases can diffuse quickly through the leaf.
+Q: What do guard cells do? | Open and close the stomata, to control gas exchange and water loss.
+SUM: Plant tissues include epidermis, palisade and spongy mesophyll, xylem, phloem and meristem; the leaf is an organ.
+SUM: Each layer of a leaf is adapted to its job in photosynthesis or gas exchange.
+SUM: Guard cells open and close the stomata, controlling gas exchange and water loss.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.2.3.1 "Plant tissues" and 4.2.3.2 "Plant organ system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 30.4 "Leaves": upper and lower epidermis; columnar, tightly packed palisade cells above loosely packed spongy cells; stomata on the underside for gas exchange; guard cells; a waxy cuticle to minimise water loss | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-4-leaves
+
+## Transport in plants
+TIER: AI-checked
+S: A tall tree has to lift water tens of metres from its roots to its leaves, and send sugars from its leaves down to its roots. This lesson shows how roots, stem and leaves work together as an organ system, and how root hair cells, xylem and phloem suit their jobs of moving water, mineral ions and sugars around the plant.
+LV: GCSE · Foundation and Higher
+O: Describe the roots, stem and leaves as an organ system for transport
+O: Explain how root hair cells and xylem are adapted to take in and carry water and mineral ions
+O: Explain how phloem is adapted to carry dissolved sugars, in translocation
+REQ: aqa-gcse-biology:4.2.3.2.e @1
+REQ: aqa-gcse-biology:4.2.3.2.g @2
+REQ: aqa-gcse-biology:4.2.3.2.h @2
+REQ: aqa-gcse-biology:4.2.3.2.j @3
+REQ: aqa-gcse-biology:4.2.3.2.k @3
+REQ: aqa-gcse-biology:4.2.3.2.a @2,3
+PRE: Plant tissues and the leaf
+H: A plant organ system @1
+HOOK: You can water a pot plant only at its roots, yet within an hour the leaves at the top have the water. How does it get there?
+P: The **roots**, **stem** and **leaves** of a plant together form a plant **organ system**, which moves substances around the plant:
+- The roots take in **water** and **mineral ions** from the soil.
+- The stem holds the leaves up to the light, and carries the transport tissues.
+- The leaves make **sugars** by photosynthesis.
+P: Two transport tissues run through all three organs. **Xylem** carries water and mineral ions **upwards**, from the roots to the stem and leaves. **Phloem** carries dissolved sugars from the leaves to every other part of the plant, **both up and down**.
+D: bio-gcse-plant-transport
+!: "Xylem and phloem both carry water and sugars both ways." Xylem carries water and mineral ions one way, up from the roots. Phloem carries dissolved sugars, and can carry them up or down.
+M1@1: What does xylem carry? | Water and mineral ions | Dissolved sugars | Oxygen and carbon dioxide | Starch and proteins | Xylem carries water and mineral ions from the roots up to the stem and leaves.
+K: The **roots**, **stem** and **leaves** form an **organ system** for transport. **Xylem** carries water and mineral ions up; **phloem** carries dissolved sugars up and down.
+H: Root hair cells and xylem @2
+P: **Root hair cells** grow on the outside of roots near their tips. Each has a long, thin **root hair** that sticks out into the soil. They are adapted for taking in water and mineral ions efficiently:
+- The root hairs give the roots a huge **surface area** for absorption.
+- Water moves in by **osmosis**, from the dilute soil water into the more concentrated cell sap.
+- **Mineral ions** are usually more concentrated inside the cell than in the soil, so they are taken in by **active transport**, against the concentration gradient. Root hair cells have many **mitochondria** to release the energy this needs.
+D: bio-gcse-root-hair-cell
+P: **Xylem** tissue carries water and mineral ions from the roots up through the stem to the leaves. Its structure suits this job:
+- Xylem cells are **dead**, and joined end to end with **no end walls** between them, forming long, continuous **hollow tubes** that water flows through easily.
+- Their walls are **strengthened by lignin**, which stops the tubes collapsing and helps support the plant.
+P: The flow of water up the xylem, from the roots to the leaves, is called the **transpiration stream**. You'll see what drives it in the next lesson.
+D: bio-gcse-xylem
+!: "Root hair cells take in mineral ions by osmosis." Osmosis is only the movement of water. Mineral ions are taken in by active transport, which uses energy, because they move against their concentration gradient.
+M2@2: How do root hair cells take in mineral ions from the soil? | By active transport, using energy | By osmosis, down a water gradient | By diffusion from the cell into the soil | By the xylem pulling them out of the soil | Mineral ions are more concentrated inside the root hair cell, so they are taken in against the gradient by active transport.
+M3@2: Why are there no end walls between xylem cells? | So water can flow through a continuous tube | So the cells can divide to make new xylem | So sugars can pass from cell to cell | So that the lignin can be broken down | With no end walls, xylem forms long hollow tubes that water and mineral ions flow through easily.
+SA2@2: Explain how xylem is adapted to transport water. | Xylem cells are dead and have no end walls, forming hollow tubes that water flows through. Their walls are strengthened with lignin, so the tubes don't collapse and they support the plant. | Hollow tubes ; No end walls, so water flows through ; Walls strengthened by lignin
+K: **Root hair cells** have a large **surface area**, use **osmosis** for water and **active transport** for mineral ions. **Xylem** is made of **hollow tubes** with no end walls, **strengthened by lignin**.
+H: Phloem and translocation @3
+P: **Phloem** tissue carries **dissolved sugars**, made in the leaves by photosynthesis, to the rest of the plant. Sugars are used straight away, for respiration and growth, or **stored**, for example as starch in roots, seeds and tubers. The movement of dissolved food molecules through the phloem is called **translocation**.
+P: Phloem is adapted for this:
+- It is made of tubes of **elongated** (long) living cells.
+- The ends of these cells are **sieve plates**, end walls with **pores** in them, so **cell sap** can flow from one phloem cell to the next.
+- Each tube cell has a **companion cell** beside it, which supplies the energy it needs.
+D: bio-gcse-phloem
+!: "Phloem only carries sugars downwards." Translocation goes wherever the sugars are needed: down to roots for storage, or up to growing tips, flowers and fruits.
+M2@3: What is translocation? | The movement of dissolved sugars through the phloem | The movement of water through the xylem | The loss of water vapour from the leaves | Taking in mineral ions by active transport | Translocation is the movement of dissolved food molecules, such as sugars, through phloem tissue.
+MATCH2@3: Match each structure to its feature. | Xylem = Hollow tubes strengthened by lignin ; Phloem = Elongated living cells with pores in their end walls ; Root hair cell = Long, thin extension that increases surface area | Xylem is a dead, lignified tube; phloem is a column of living cells joined by sieve plates; root hair cells are long and thin for absorption.
+K: **Phloem** carries **dissolved sugars** from the leaves for immediate use or storage: **translocation**. It is made of **elongated** cells with **pores in their end walls** (sieve plates).
+EXAM4#biology-u15-28-e1@2: Compare the structure and function of xylem and phloem. | 4 | Xylem carries water and mineral ions, up from the roots; phloem carries dissolved sugars, both up and down. Xylem is made of dead cells forming hollow tubes with no end walls, strengthened by lignin. Phloem is made of living, elongated cells, with pores in their end walls so cell sap can move between them. | Xylem carries water and mineral ions; phloem carries dissolved sugars ; Xylem: one way, up; phloem: up and down ; Xylem: dead hollow tubes with no end walls, strengthened by lignin ; Phloem: living elongated cells with pores in the end walls | Saying xylem carries sugars ; Saying phloem cells are dead ; Describing only one tissue |  | A comparison needs both tissues, side by side, for each feature.
+EXAM3#biology-u15-28-e2@2: Explain how root hair cells are adapted for taking in water and mineral ions. | 3 | Root hairs are long and thin, giving a large surface area for absorption. Water moves in by osmosis. Mineral ions are taken in by active transport, so the cells have many mitochondria to release energy. | Large surface area ; Water taken in by osmosis ; Mineral ions by active transport, using energy from many mitochondria | Saying mineral ions move in by osmosis ; Saying root hair cells photosynthesise ; Naming features without saying how they help |  | Link each feature to the process it helps.
+EV: established | Water and minerals move from the roots up the xylem; xylem vessels are dead, hollow and lignified, with no end walls; root hairs increase surface area for absorption.
+EV: established | Phloem sieve-tube elements are joined by sieve plates with pores that allow translocation of phloem sap; companion cells supply them with energy; sugars move from sources (leaves) to sinks (roots, growing tips, fruits).
+T: Xylem | Tissue of hollow tubes, strengthened by lignin, that carries water and mineral ions up the plant
+T: Phloem | Tissue of living cells that carries dissolved sugars around the plant
+T: Translocation | The movement of dissolved sugars through the phloem
+T: Root hair cell | A root cell with a long, thin extension that takes in water and mineral ions
+T: Lignin | A tough substance that strengthens the walls of xylem
+Q: Which organs form the plant's transport system? | The roots, stem and leaves.
+Q: What does phloem carry? | Dissolved sugars, both up and down the plant.
+Q: How is water taken into root hair cells? | By osmosis.
+Q: What strengthens xylem? | Lignin.
+Q: What is translocation? | The movement of dissolved sugars through the phloem.
+Q: How does cell sap move between phloem cells? | Through pores in the end walls (sieve plates).
+SUM: Roots, stem and leaves form an organ system for transport.
+SUM: Root hair cells absorb water by osmosis; they take in mineral ions by active transport.
+SUM: Xylem is hollow tubes strengthened by lignin, carrying water and mineral ions up.
+SUM: Phloem carries dissolved sugars up and down: translocation.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.3.2 "Plant organ system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": water moves up the xylem, pulled by transpiration; phloem sieve-tube elements connected by sieve plates with pores; companion cells; translocation of sugars from sources to sinks | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
+SRC: OpenStax, Biology 2e, section 30.3 "Roots": root hairs increase the surface area for absorbing water and minerals | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-3-roots
+
+## Transpiration
+TIER: AI-checked
+S: A large tree can lose hundreds of litres of water in a day, almost all of it as water vapour from its leaves. This lesson explains transpiration and how it pulls water up the plant, how temperature, humidity, air movement and light intensity change its rate, and how to measure the rate with a potometer.
+LV: GCSE · Foundation and Higher
+O: Describe the process of transpiration and the transpiration stream
+O: Explain how the rate of transpiration is changed by temperature, humidity, air movement and light intensity
+O: Calculate and interpret rates of transpiration from measurements and graphs
+REQ: aqa-gcse-biology:4.2.3.2.f @1
+REQ: aqa-gcse-biology:4.2.3.2.b @2
+REQ: aqa-gcse-biology:4.2.3.2.c @3
+REQ: aqa-gcse-biology:4.2.3.2.d @3
+PRE: Transport in plants
+H: The transpiration stream @1
+HOOK: There is no pump in a plant, yet water climbs to the top of trees 100 metres tall. What pulls it up?
+P: **Transpiration** is the loss of water vapour from the leaves of a plant:
+- Water moves out of the **mesophyll cells** and **evaporates** into the air spaces inside the leaf.
+- The water vapour **diffuses** out of the leaf through the **stomata**, into the air.
+P: As water is lost from the leaves, more water is drawn out of the xylem in the leaf to replace it. This pulls a continuous column of water up the xylem from the roots, and more water enters the **root hair cells** from the soil by osmosis. This flow, from the roots up the stem to the leaves and out into the air, is the **transpiration stream**.
+D: bio-gcse-transpiration-stream
+P: The transpiration stream brings the leaves the water they need for photosynthesis and keeps their cells turgid, carries mineral ions up from the roots, and cools the leaves as water evaporates.
+P: So the plant's two kinds of transport work differently: **transpiration** moves water and mineral ions up the xylem, while **translocation** moves dissolved sugars through the phloem, up or down.
+!: "The roots pump water up to the leaves." Water is mainly pulled up from above: evaporation from the leaves draws water up the xylem, like sucking on a straw.
+SEQ1@1: Put the steps of the transpiration stream in order. | Water enters root hair cells by osmosis ; Water moves up the xylem ; Water moves into the mesophyll cells ; Water evaporates into the air spaces ; Water vapour diffuses out through the stomata | Water enters at the roots, travels up the xylem, reaches the leaf cells, evaporates, and leaves through the stomata as vapour.
+M1@1: What is transpiration? | The loss of water vapour from the leaves | The movement of sugars in the phloem | The uptake of mineral ions by roots | The making of glucose in the leaves | Transpiration is the evaporation and diffusion of water vapour out of a plant's leaves, mainly through the stomata.
+K: **Transpiration** is the loss of **water vapour** from leaves, by **evaporation** and **diffusion** through the **stomata**. It pulls water up the **xylem** in the **transpiration stream**.
+H: What changes the rate of transpiration? @2
+P: Anything that speeds up evaporation or diffusion of water vapour, or opens the stomata wider, increases the **rate of transpiration**:
+- **Temperature:** higher temperature gives water molecules more energy, so they evaporate and diffuse faster. The rate increases.
+- **Humidity:** in humid air there is already a lot of water vapour, so the concentration gradient between the inside of the leaf and the air is smaller. The rate decreases as humidity rises.
+- **Air movement (wind):** moving air carries away water vapour from around the leaf, keeping the concentration gradient steep. The rate increases.
+- **Light intensity:** stomata open wider in brighter light, to let in carbon dioxide for photosynthesis, so more water vapour escapes. The rate increases, until the stomata are fully open; in the dark, most stomata close.
+D: bio-gcse-transpiration-light
+P: Example (made-up data): the graph shows the rate of transpiration rising steeply as light intensity increases from darkness, then levelling off once the stomata are fully open.
+!: "Plants transpire faster in humid air because there is more water around." Humid air reduces transpiration: there is less difference in water vapour concentration between the leaf and the air, so water vapour diffuses out more slowly.
+M2@2: Why does a plant lose water faster on a windy day? | Wind carries water vapour away, keeping the gradient steep | Wind makes the guard cells close all the stomata | Wind cools the leaf so water evaporates faster | Wind pushes water vapour back into the leaf | Moving air removes the water vapour near the leaf, so the concentration gradient stays steep and diffusion is faster.
+MS2@2: Which changes would increase the rate of transpiration? | A rise in temperature ; More air movement ; Brighter light | A rise in humidity ; Moving the plant into the dark ; Coating the lower surface of the leaves with grease | Warmth, wind and light all speed transpiration up. Humid air, darkness and blocking the stomata slow it down.
+SA3@2: Explain why the rate of transpiration is lower at night. | In the dark, the guard cells close most of the stomata, because no carbon dioxide is needed for photosynthesis. So less water vapour can diffuse out of the leaves. It is usually also cooler, so evaporation is slower. | Most stomata close in the dark ; So less water vapour diffuses out ; Cooler, so slower evaporation
+K: The rate of **transpiration** increases with **temperature**, **air movement** and **light intensity**, and decreases as **humidity** rises.
+H: Measuring the rate of transpiration @3
+P: A **potometer** measures how fast a leafy shoot takes up water, which is very close to the rate of transpiration (a small amount of water is used in photosynthesis and to keep cells turgid).
+- Cut the shoot under water, so no air gets into its xylem, and seal it into the apparatus with no air leaks.
+- Let an **air bubble** into the **capillary tube**. As the shoot takes up water, the bubble moves towards the shoot.
+- Measure the distance the bubble moves along the **scale** in a set time. Use water from the **reservoir** to push the bubble back to the start, and repeat.
+- Change one factor at a time (for example, use a fan for air movement, or a lamp at different distances for light), keeping the others the same.
+D: bio-gcse-potometer
+P: The **rate of transpiration** is a **compound measure**: a quantity per unit of time, such as millimetres per minute.
+X: In a potometer, the air bubble moved 42 mm in 6 minutes. Calculate the rate of water uptake.
+> Rate = distance ÷ time.
+> Rate = 42 ÷ 6 = 7 mm per minute.
+P: You may need to translate between graphical and numerical form: plot results as a graph with a sensible scale on each axis (the factor you changed on the x-axis, the rate on the y-axis), and read values from graphs, charts and tables.
+!: "The potometer measures water lost by the leaves." A potometer measures the water the shoot takes up. This is close to the water lost, but not quite the same, because a little is used in the plant.
+NUM2@3: An air bubble moved 54 mm along a potometer's scale in 9 minutes. What was the rate of water uptake, in mm per minute? | 6 | 0 | mm per minute | Rate = distance ÷ time = 54 ÷ 9 = 6 mm per minute.
+NUM3@3: With a fan on, the bubble moved 36 mm in 4 minutes; with no fan, 18 mm in 4 minutes. By what percentage did the fan increase the rate? | 100 | 0.5 | % | Rate with fan = 36 ÷ 4 = 9 mm per minute. Rate without = 18 ÷ 4 = 4.5 mm per minute. Increase = (9 − 4.5) ÷ 4.5 × 100 = 100%.
+M3@3: Why must the shoot be cut under water before putting it in a potometer? | So that no air gets into the xylem | So that the leaves can't photosynthesise | So that the stomata all close at once | So that the shoot takes up less water | An air bubble in the xylem would break the column of water and stop it taking water up properly.
+K: A **potometer** measures water uptake by the distance an **air bubble** moves in a set time. **Rate = distance ÷ time**, a compound measure such as mm per minute.
+EXAM4#biology-u15-29-e1@2: Explain how temperature and humidity affect the rate of transpiration. | 4 | A higher temperature gives water molecules more energy, so water evaporates and diffuses out of the leaf faster, increasing the rate of transpiration. Higher humidity means there is more water vapour in the air, so the concentration gradient between the leaf and the air is smaller. Water vapour diffuses out more slowly, so the rate of transpiration decreases. | Higher temperature: faster evaporation and diffusion ; → So the rate increases ; Higher humidity: smaller concentration gradient ; → So the rate decreases | Saying humidity increases transpiration ; Saying higher temperature closes the stomata ; Giving the effect without the reason |  | One mark for each effect and one for each reason.
+EXAM3#biology-u15-29-e2@3: Describe how a potometer can be used to measure the effect of air movement on the rate of transpiration. | 3 | Set up the potometer with a leafy shoot cut under water and sealed in. Measure the distance the air bubble moves in a set time, with and without a fan, keeping the temperature and light intensity the same. Calculate the rate as distance divided by time for each, and compare. | Measure the distance the bubble moves in a set time ; Compare with and without a fan (or at different fan speeds), keeping other factors the same ; Rate = distance ÷ time | Saying to measure how much the leaves weigh ; Changing more than one factor at a time ; Not saying how the rate is calculated |  | A method needs what is measured, what is changed and controlled, and how the rate is worked out.
+EV: established | Transpiration is the loss of water vapour from leaves through the stomata; evaporation at the leaf surfaces creates the tension that pulls water up the xylem from the roots.
+EV: established | The rate of transpiration rises with temperature, light intensity (stomata open) and air movement, and falls as humidity rises, because the water vapour concentration gradient is smaller.
+T: Transpiration | The loss of water vapour from the leaves of a plant
+T: Transpiration stream | The flow of water from the roots, up the xylem, to the leaves and out into the air
+T: Potometer | Apparatus that measures the rate at which a leafy shoot takes up water
+T: Humidity | The amount of water vapour in the air
+T: Compound measure | A quantity combining two measurements, such as distance per unit of time
+Q: What is transpiration? | The loss of water vapour from the leaves.
+Q: What is the transpiration stream? | The flow of water from the roots up the xylem to the leaves, and out into the air.
+Q: Which factors increase the rate of transpiration? | Higher temperature, more air movement and brighter light.
+Q: How does humidity affect transpiration? | Higher humidity lowers the rate, because the concentration gradient is smaller.
+Q: What does a potometer measure? | The rate at which a leafy shoot takes up water.
+Q: How do you work out the rate from a potometer? | Distance the bubble moves ÷ time.
+SUM: Transpiration is the loss of water vapour from leaves; it pulls water up the xylem in the transpiration stream.
+SUM: Temperature, air movement and light intensity increase the rate; humidity decreases it.
+SUM: A potometer measures the rate of water uptake: distance the bubble moves ÷ time.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.3.2 "Plant organ system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": transpiration is the loss of water vapour through the stomata, and the tension it creates pulls water up the xylem; at night the stomata shut and transpiration stops; humidity affects the rate | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
+SRC: OpenStax, Biology 2e, section 30.4 "Leaves": stomata and guard cells control gas exchange and water loss | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-4-leaves
 `;

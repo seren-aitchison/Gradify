@@ -2112,6 +2112,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Melatonin: A hormone released by the pineal gland in darkness, signalling night (https://getgradify.com/terms/melatonin/)
 - Memory cell: A long-lived lymphocyte that responds quickly to re-exposure (https://getgradify.com/terms/memory-cell/)
 - Mental state examination: A structured description of a person's current mental state (https://getgradify.com/terms/mental-state-examination/)
+- Meristem: A region of dividing cells in a plant (https://getgradify.com/terms/meristem/)
 - Meritocracy: A system allocating positions by ability and effort (https://getgradify.com/terms/meritocracy/)
 - Meta-analysis: Statistical combination of results from several studies (https://getgradify.com/terms/meta-analysis/)
 - Metadata: Data about data, such as an image's width, height and colour depth (https://getgradify.com/terms/metadata/)

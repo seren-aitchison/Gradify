@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-potometer",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Transpiration",
+ "title": "A bubble potometer",
+ "caption": "A leafy shoot is sealed into a tube of water that leads to a narrow capillary tube. As the shoot takes up water, an air bubble in the capillary tube moves towards the shoot; the distance it moves along the scale in a set time gives the rate of water uptake. Water from the reservoir resets the bubble.",
+ "alt": "A leafy shoot pushed into a black seal at the top of a water-filled tube. The tube runs down and then along to the right as a long narrow capillary tube with a scale beneath it and a small air bubble inside. A funnel-shaped reservoir with a tap joins the tube near the shoot. An arrow above the bubble points left, towards the shoot.",
+ "description": [
+  "The leafy shoot takes up water.",
+  "The air bubble moves along the capillary tube, towards the shoot.",
+  "Read the distance moved on the scale in a set time.",
+  "The reservoir resets the bubble."
+ ],
+ "template": "potometer",
+ "labels": [
+  "leafy shoot",
+  "reservoir",
+  "capillary tube",
+  "air bubble",
+  "scale"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "bubbleToShoot",
+   "text": "the bubble moves towards the shoot"
+  }
+ ]
+}

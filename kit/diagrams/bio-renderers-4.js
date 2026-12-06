@@ -1390,6 +1390,143 @@ T.secondaryTumours = (() => {
     },
   };
 })();
+
+// ================================================================== 4.2.3: plant tissues, transport and transpiration
+const chl = (x, y, r = 3) => `<ellipse cx="${f1(x)}" cy="${f1(y)}" rx="${r}" ry="${f1(r * 0.7)}" fill="${GREEN}" fill-opacity=".75"/>`;
+const SOIL = "#a16207";
+
+// ------------------------------------------------------------------ a leaf in cross-section
+T.leafSection = (() => {
+  const G = { cuticle: 20, upper: [26, 50], palisade: [50, 128], spongy: [128, 222], lower: [222, 246], stoma: 430, bundle: [270, 176] };
+  return {
+    w: 560, h: 280,
+    parts: { "waxy cuticle": "A waterproof layer that cuts water loss from the leaf surface.", "upper epidermis": "Thin and transparent, so light passes through to the cells below.", "palisade mesophyll": "Tall cells packed with chloroplasts, near the top of the leaf: where most photosynthesis happens.", "spongy mesophyll": "Rounded cells with air spaces between them, so gases diffuse in and out quickly.", "air spaces": "Let carbon dioxide and water vapour diffuse through the leaf.", xylem: "Brings water and mineral ions into the leaf.", phloem: "Carries sugars made in the leaf to the rest of the plant.", "lower epidermis": "The bottom layer of cells; it has most of the stomata.", "guard cells": "Open and close the stoma.", stoma: "A pore that lets carbon dioxide in and water vapour and oxygen out." },
+    facts: { palisadeAbove: () => G.palisade[1] <= G.spongy[0], stomaBelow: () => G.stoma > 0 && G.lower[0] > G.spongy[0], moreChloroplastsOnTop: () => G.nPal > G.nSpon },
+    draw() {
+      let s = "", pal = "", spon = "", ue = "", le = ""; const m = [], r = rng(9);
+      s += part("waxy cuticle", this.parts["waxy cuticle"], R(10, G.cuticle, 540, 6, { fill: YELLOW, op: 0.35, stroke: "none", w: 0 }) + R(10, G.lower[1], 540, 5, { fill: YELLOW, op: 0.35, stroke: "none", w: 0 }));
+      for (let x = 10; x < 550; x += 30) ue += R(x, G.upper[0], 30, 24, { fill: WHITE, stroke: C.ink, w: 1 }, 3);
+      s += part("upper epidermis", this.parts["upper epidermis"], ue);
+      G.nPal = 0; for (let x = 12; x < 548; x += 24) { pal += R(x, G.palisade[0] + 2, 22, 74, { fill: GREEN, op: 0.08, stroke: GREEN, w: 1.2 }, 9); for (let k = 0; k < 6; k++) { pal += chl(x + 6 + (k % 2) * 10, G.palisade[0] + 12 + k * 11); G.nPal++; } }
+      s += part("palisade mesophyll", this.parts["palisade mesophyll"], pal);
+      const [bx, by] = G.bundle; G.nSpon = 0;
+      const sp = []; let k = 0; while (sp.length < 30 && k++ < 3000) { const x = 22 + r() * 516, y = G.spongy[0] + 14 + r() * 66; if (Math.hypot(x - bx, y - by) < 62) continue; if (Math.abs(x - G.stoma) < 30 && y > 186) continue; if (sp.some(([a, b]) => Math.hypot(a - x, b - y) < 34)) continue; sp.push([x, y]); }
+      for (const [x, y] of sp) { spon += E(x, y, 15, 12, { fill: GREEN, op: 0.06, stroke: GREEN, w: 1.2 }); spon += chl(x - 5, y - 2, 2.6) + chl(x + 5, y + 3, 2.6); G.nSpon += 2; }
+      s += part("air spaces", this.parts["air spaces"], R(10, G.spongy[0], 540, G.spongy[1] - G.spongy[0], { fill: C.a1, op: 0.05, stroke: "none", w: 0 }));
+      s += part("spongy mesophyll", this.parts["spongy mesophyll"], spon);
+      s += E(bx, by, 56, 42, { fill: WHITE, stroke: C.soft, w: 1.2 });
+      let xy = ""; for (const [dx, dy] of [[-26, -16], [-4, -20], [18, -16], [-14, 2], [8, 0]]) xy += E(bx + dx, by + dy, 9, 9, { fill: C.a1, op: 0.15, stroke: C.a1, w: 2.4 });
+      let ph = ""; for (const [dx, dy] of [[-22, 22], [-8, 26], [6, 26], [20, 22]]) ph += E(bx + dx, by + dy, 6, 5, { fill: C.a3, op: 0.3, stroke: C.a3, w: 1.2 });
+      s += part("xylem", this.parts.xylem, xy) + part("phloem", this.parts.phloem, ph);
+      for (let x = 10; x < 550; x += 30) if (Math.abs(x + 15 - G.stoma) > 30) le += R(x, G.lower[0], 30, 24, { fill: WHITE, stroke: C.ink, w: 1 }, 3);
+      s += part("lower epidermis", this.parts["lower epidermis"], le);
+      const g = (side) => { const x = G.stoma + side * 14; return E(x, G.lower[0] + 12, 10, 13, { fill: GREEN, op: 0.2, stroke: C.ink, w: 1.4 }) + chl(x, G.lower[0] + 7, 2.4) + chl(x, G.lower[0] + 16, 2.4); };
+      s += part("guard cells", this.parts["guard cells"], g(-1) + g(1));
+      s += part("stoma", this.parts.stoma, R(G.stoma - 3, G.lower[0], 6, 26, { fill: C.a1, op: 0.15, stroke: "none", w: 0 }));
+      s += AR(G.stoma + 40, 270, G.stoma + 6, 250, C.soft, 1.4) + AR(G.stoma - 6, 250, G.stoma - 40, 270, C.a1, 1.4);
+      const air = sp.reduce((best, p) => best);
+      m.push(["waxy cuticle", 40, G.cuticle + 3, "L"], ["upper epidermis", 60, 38, "L"], ["palisade mesophyll", 40, 90, "L"], ["spongy mesophyll", sp.find(([x]) => x < 200)?.[0] ?? 60, sp.find(([x]) => x < 200)?.[1] ?? 170, "L"], ["lower epidermis", 60, 234, "L"],
+        ["xylem", bx + 18, by - 16, "R"], ["phloem", bx + 20, by + 22, "R"], ["air spaces", bx + 90, 212, "R"], ["guard cells", G.stoma + 14, G.lower[0] + 12, "R"], ["stoma", G.stoma, G.lower[0] + 20, "R"]);
+      return { s, m, t: [[G.stoma + 62, 276, "CO₂ in", { size: 10.5, fill: C.soft }], [G.stoma - 66, 276, "water vapour out", { size: 10.5, fill: C.a1 }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ stomata from below: open and closed
+T.stomata = (() => {
+  const G = { openGap: 14, closedGap: 1 };
+  return {
+    w: 420, h: 250,
+    parts: { "guard cells": "A pair of cells around each stoma. When they take in water and swell they bend apart; when they lose water they straighten and close the gap.", stoma: "The pore between the guard cells (plural stomata)." },
+    facts: { openWider: () => G.openGap > 5 * G.closedGap },
+    draw() {
+      let s = "", bg = ""; const m = [];
+      for (const ox of [10, 220]) { bg += R(ox, 14, 190, 190, { fill: C.panel, stroke: C.soft, w: 1 }, 8); for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) bg += P(`M${ox + 4 + i * 47} ${18 + j * 47} q20 -6 44 0 q6 22 0 44 q-22 6 -44 0 q-6 -22 0 -44`, { stroke: C.soft, w: 0.8, so: 0.6 }); }
+      s += bg;
+      const pair = (cx, cy, gap, bulge) => { let o = ""; for (const sd of [-1, 1]) { const inner = cx + sd * gap, outer = cx + sd * (gap + bulge); o += P(`M${cx} ${cy - 54} Q${cx + sd * 2 * (gap + bulge)} ${cy} ${cx} ${cy + 54} Q${cx + sd * 2 * gap} ${cy} ${cx} ${cy - 54} Z`, { fill: GREEN, op: 0.25, stroke: C.ink, w: 1.6 }); o += chl(cx + sd * (gap + bulge * 0.45), cy - 18) + chl(cx + sd * (gap + bulge * 0.55), cy) + chl(cx + sd * (gap + bulge * 0.45), cy + 18); } return o; };
+      const pore = (cx, cy, gap) => E(cx, cy, Math.max(gap, 1), 26, { fill: C.ink, op: 0.75, stroke: "none", w: 0 });
+      s += part("stoma", this.parts.stoma, pore(105, 108, G.openGap) + pore(315, 108, G.closedGap));
+      s += part("guard cells", this.parts["guard cells"], pair(105, 108, G.openGap, 22) + pair(315, 108, G.closedGap, 26));
+      m.push(["guard cells", 76, 130, "L"], ["stoma", 105, 96, "L"]);
+      return { s, m, t: [[105, 222, "open: guard cells swollen with water", { size: 11, fill: C.soft }], [315, 222, "closed: guard cells have lost water", { size: 11, fill: C.soft }], [105, 240, "usually in the light", { size: 10.5, fill: C.soft }], [315, 240, "in the dark, or when water is short", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a plant's transport system: xylem up, phloem both ways
+T.plantTransport = (() => {
+  const G = { xylem: ["up"], phloem: ["up", "down"] };
+  return {
+    w: 420, h: 330,
+    parts: { roots: "Take in water and mineral ions from the soil, and anchor the plant.", stem: "Holds the leaves up to the light and carries xylem and phloem between roots and leaves.", leaves: "Make sugars by photosynthesis; lose water vapour through their stomata.", xylem: "Carries water and mineral ions up from the roots to the stem and leaves.", phloem: "Carries dissolved sugars from the leaves to the rest of the plant: up and down." },
+    facts: { xylemOneWay: () => G.xylem.length === 1 && G.xylem[0] === "up", phloemBothWays: () => G.phloem.includes("up") && G.phloem.includes("down") },
+    draw() {
+      let s = R(0, 230, 420, 100, { fill: SOIL, op: 0.15, stroke: "none", w: 0 }) + P("M0 230 L420 230", { stroke: SOIL, w: 1.4 }); const m = [];
+      s += part("roots", this.parts.roots, P("M210 230 Q206 262 176 300 M210 230 Q214 270 248 306 M210 230 L210 318 M192 276 Q170 280 150 270 M228 270 Q252 268 272 276", { stroke: SOIL, w: 4 }));
+      s += part("stem", this.parts.stem, R(196, 44, 28, 186, { fill: GREEN, op: 0.2, stroke: GREEN, w: 2 }, 6));
+      const leaf = (x, y, dir) => P(`M210 ${y} Q${210 + dir * 40} ${y - 40} ${x} ${y - 10} Q${210 + dir * 60} ${y + 26} 210 ${y} Z`, { fill: GREEN, op: 0.35, stroke: GREEN, w: 1.8 });
+      s += part("leaves", this.parts.leaves, leaf(80, 130, -1) + leaf(340, 96, 1) + leaf(90, 186, -1));
+      s += E(210, 34, 18, 14, { fill: C.a3, op: 0.35, stroke: C.a3, w: 1.6 });
+      s += part("xylem", this.parts.xylem, P("M203 300 L203 52", { stroke: C.a1, w: 4 }) + AR(203, 210, 203, 170, C.a1, 2.6) + AR(203, 120, 203, 80, C.a1, 2.6) + AR(203, 140, 140, 130, C.a1, 1.6) + AR(203, 104, 280, 92, C.a1, 1.6));
+      s += part("phloem", this.parts.phloem, P("M217 300 L217 48", { stroke: C.a3, w: 4 }) + AR(290, 104, 220, 116, C.a3, 1.6) + AR(217, 90, 217, 52, C.a3, 2.6) + AR(217, 150, 217, 200, C.a3, 2.6) + AR(217, 250, 217, 296, C.a3, 2.2));
+      m.push(["roots", 176, 300, "L"], ["stem", 200, 66, "L"], ["leaves", 100, 132, "L"], ["xylem", 203, 240, "L"], ["phloem", 217, 180, "R"]);
+      return { s, m, t: [[236, 196, "water and mineral ions: up", { size: 10.5, fill: C.a1, weight: 700, anchor: "start" }], [236, 212, "dissolved sugars: up and down", { size: 10.5, fill: C.a3, weight: 700, anchor: "start" }], [210, 14, "growing tips and fruits", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the transpiration stream, from soil to air
+T.transpirationStream = (() => {
+  const G = { path: [["root hair cell", 280], ["xylem", 180], ["mesophyll cells", 60], ["stoma", 104]] };
+  return {
+    w: 420, h: 330,
+    parts: { "root hair cell": "Takes in water from the soil by osmosis.", xylem: "Hollow tubes that carry the water up the stem to the leaves.", "mesophyll cells": "Water moves out of these cells and evaporates into the air spaces.", stoma: "Water vapour diffuses out of the leaf through the stomata.", "water vapour": "Lost to the air: this loss pulls more water up the xylem." },
+    facts: { upwards: () => G.path[0][1] > G.path[1][1] && G.path[1][1] > G.path[2][1] },
+    draw() {
+      let s = R(0, 252, 420, 78, { fill: SOIL, op: 0.15, stroke: "none", w: 0 }) + P("M0 252 L420 252", { stroke: SOIL, w: 1.4 }); const m = [];
+      // leaf, cut open
+      s += P("M30 70 Q200 -4 400 64 Q220 140 30 70 Z", { fill: GREEN, op: 0.08, stroke: GREEN, w: 2 });
+      let mes = ""; for (const [x, y] of [[90, 62], [130, 50], [170, 46], [250, 50], [290, 58], [330, 66], [120, 82], [270, 86]]) mes += E(x, y, 14, 11, { fill: GREEN, op: 0.15, stroke: GREEN, w: 1.2 }) + chl(x - 4, y, 2.4) + chl(x + 4, y + 2, 2.4);
+      s += part("mesophyll cells", this.parts["mesophyll cells"], mes);
+      s += part("stoma", this.parts.stoma, E(340, 96, 6, 4, { fill: C.ink, op: 0.8, stroke: "none", w: 0 }) + E(330, 96, 5, 4, { fill: GREEN, op: 0.4, stroke: C.ink, w: 1 }) + E(350, 96, 5, 4, { fill: GREEN, op: 0.4, stroke: C.ink, w: 1 }));
+      let vap = ""; for (const [x, y] of [[352, 116], [366, 128], [348, 138], [374, 146], [360, 156]]) vap += E(x, y, 3, 3, { fill: C.a1, op: 0.5, stroke: C.a1, w: 0.8 });
+      s += part("water vapour", this.parts["water vapour"], vap) + AR(344, 104, 372, 136, C.a1, 1.6);
+      // xylem up the stem and into the leaf
+      s += R(196, 80, 28, 174, { fill: GREEN, op: 0.15, stroke: GREEN, w: 1.6 }, 4);
+      s += part("xylem", this.parts.xylem, P("M210 300 L210 70 Q260 70 320 84", { stroke: C.a1, w: 6, so: 0.7 }) + AR(210, 230, 210, 170, WHITE, 2) + AR(210, 150, 210, 100, WHITE, 2));
+      // root hair cell
+      s += part("root hair cell", this.parts["root hair cell"], R(120, 272, 84, 26, { fill: WHITE, stroke: GREEN, w: 2 }, 6) + R(70, 280, 52, 10, { fill: WHITE, stroke: GREEN, w: 2 }, 5));
+      s += AR(40, 286, 70, 286, C.a1, 1.8) + AR(150, 284, 196, 284, C.a1, 1.8);
+      m.push(["root hair cell", 90, 285, "L"], ["xylem", 210, 150, "R"], ["mesophyll cells", 130, 50, "L"], ["stoma", 340, 96, "R"], ["water vapour", 366, 128, "R"]);
+      return { s, m, t: [[56, 318, "water from the soil", { size: 10.5, fill: C.a1 }], [310, 222, "pulled up as water", { size: 10.5, fill: C.soft }], [310, 236, "evaporates from the leaves", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a bubble potometer
+T.potometer = (() => {
+  const G = { bubble: 380, towards: "shoot" };
+  return {
+    w: 560, h: 250,
+    parts: { "leafy shoot": "Cut under water and sealed into the tube, so it takes up water only from the apparatus.", "capillary tube": "A narrow tube of water: the air bubble moves along it as the shoot takes up water.", "air bubble": "Moves towards the shoot; the distance it moves in a set time measures the rate of water uptake.", scale: "Used to measure how far the bubble moves.", reservoir: "Water from here pushes the bubble back to the start, to repeat the reading." },
+    facts: { bubbleToShoot: () => G.towards === "shoot" },
+    draw() {
+      let s = ""; const m = [];
+      const leaf = (x, y, d) => P(`M90 ${y} Q${90 + d * 24} ${y - 22} ${x} ${y - 6} Q${90 + d * 30} ${y + 14} 90 ${y} Z`, { fill: GREEN, op: 0.35, stroke: GREEN, w: 1.6 });
+      s += part("leafy shoot", this.parts["leafy shoot"], P("M90 30 L90 128", { stroke: GREEN, w: 4 }) + leaf(40, 50, -1) + leaf(140, 62, 1) + leaf(46, 90, -1) + leaf(136, 104, 1));
+      s += R(78, 126, 24, 14, { fill: C.ink, op: 0.85, stroke: C.ink, w: 1 }, 3);
+      s += P("M90 140 L90 196 Q90 206 100 206 L540 206", { stroke: C.ink, w: 10 }) + P("M90 140 L90 196 Q90 206 100 206 L540 206", { stroke: C.a1, w: 7, so: 0.35 });
+      s += part("capillary tube", this.parts["capillary tube"], P("M250 206 L540 206", { stroke: C.ink, w: 1 }));
+      s += part("reservoir", this.parts.reservoir, P("M180 206 L180 150", { stroke: C.ink, w: 6 }) + P("M160 90 L200 90 L194 150 L166 150 Z", { fill: C.a1, op: 0.25, stroke: C.ink, w: 1.6 }) + R(172, 160, 16, 8, { fill: C.soft, stroke: C.ink, w: 1 }, 2));
+      let sc = ""; for (let i = 0; i <= 25; i++) sc += P(`M${260 + i * 10} 214 L${260 + i * 10} ${i % 5 ? 220 : 226}`, { stroke: C.ink, w: 1 });
+      s += part("scale", this.parts.scale, sc);
+      s += part("air bubble", this.parts["air bubble"], E(G.bubble, 206, 9, 3.5, { fill: WHITE, stroke: C.ink, w: 1.2 }));
+      s += AR(G.bubble - 14, 190, G.bubble - 64, 190, C.a2, 2);
+      m.push(["leafy shoot", 46, 90, "L"], ["reservoir", 166, 120, "L"], ["capillary tube", 500, 206, "R"], ["air bubble", G.bubble, 206, "R"], ["scale", 470, 222, "R"]);
+      return { s, m, t: [[G.bubble - 40, 178, "bubble moves this way", { size: 10.5, fill: C.a2 }], [212, 238, "measure the distance moved in a set time", { size: 10.5, fill: C.soft }]] };
+    },
+  };
+})();
 export const ANATOMY = T;
 function anatomyDraw(spec, W, narrow) {
   const tpl = T[spec.template];

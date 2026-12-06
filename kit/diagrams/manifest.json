@@ -77725,7 +77725,13 @@
   ],
   "course": "biology",
   "lesson": "Cell specialisation",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Transport in plants"
+   }
+  ],
   "renderer": "section",
   "status": "validated",
   "review": null,
@@ -77738,6 +77744,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Transport in plants",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -77791,7 +77802,7 @@
    {
     "course": "biology",
     "unit": "u15",
-    "lesson": "Active transport"
+    "lesson": "Transport in plants"
    }
   ],
   "renderer": "section",
@@ -77808,7 +77819,7 @@
     "ok": true
    },
    {
-    "name": "also placed in biology: Active transport",
+    "name": "also placed in biology: Transport in plants",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
    },
@@ -77921,7 +77932,13 @@
   ],
   "course": "biology",
   "lesson": "Cell specialisation",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Transport in plants"
+   }
+  ],
   "renderer": "section",
   "status": "validated",
   "review": null,
@@ -77934,6 +77951,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Transport in plants",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -81095,7 +81117,13 @@
   ],
   "course": "biology",
   "lesson": "Cell differentiation",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Plant tissues and the leaf"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -81108,6 +81136,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Plant tissues and the leaf",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -82429,6 +82462,410 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-leaf-section": {
+  "title": "A leaf in cross-section",
+  "caption": "From top to bottom: a waxy cuticle cuts water loss; the transparent upper epidermis lets light through; tall palisade mesophyll cells, packed with chloroplasts, do most of the photosynthesis; the spongy mesophyll has air spaces for gases to diffuse; a vein holds xylem and phloem; and the lower epidermis has stomata, each between two guard cells, where carbon dioxide enters and water vapour leaves.",
+  "alt": "A slice through a leaf. A thin yellow cuticle on top of a row of clear rectangular cells; below them a row of tall green cells full of chloroplast dots; below those, scattered round green cells with gaps between them and an oval vein holding large blue xylem cells above small orange phloem cells; at the bottom a row of clear cells with a gap between two small green guard cells: the stoma.",
+  "description": [
+   "Waxy cuticle: cuts water loss.",
+   "Upper epidermis: transparent.",
+   "Palisade mesophyll: tall cells full of chloroplasts.",
+   "Spongy mesophyll: rounded cells with air spaces.",
+   "Vein: xylem above, phloem below.",
+   "Lower epidermis with a stoma between two guard cells."
+  ],
+  "course": "biology",
+  "lesson": "Plant tissues and the leaf",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Plant tissues and the leaf"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"leafSection\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "10 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the palisade mesophyll lies above the spongy mesophyll",
+    "ok": true,
+    "detail": "palisadeAbove"
+   },
+   {
+    "name": "the stoma is in the lower epidermis",
+    "ok": true,
+    "detail": "stomaBelow"
+   },
+   {
+    "name": "the palisade cells hold more chloroplasts than the spongy cells",
+    "ok": true,
+    "detail": "moreChloroplastsOnTop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-plant-transport": {
+  "title": "Transport in a plant: xylem and phloem",
+  "caption": "The roots, stem and leaves form an organ system for transport. Xylem (blue) carries water and mineral ions up from the roots to the stem and leaves. Phloem (orange) carries dissolved sugars from the leaves both up, to growing tips and fruits, and down, to the roots.",
+  "alt": "A plant growing in soil, with roots below, a green stem, three leaves and a fruit at the top. A blue line runs up the stem from the roots with arrows pointing up and out into the leaves. An orange line beside it has arrows from a leaf going both up to the fruit and down to the roots.",
+  "description": [
+   "Xylem: water and mineral ions, up only.",
+   "Phloem: dissolved sugars, from the leaves up and down."
+  ],
+  "course": "biology",
+  "lesson": "Transport in plants",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transport in plants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"plantTransport\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "xylem carries water one way, up",
+    "ok": true,
+    "detail": "xylemOneWay"
+   },
+   {
+    "name": "phloem carries sugars both up and down",
+    "ok": true,
+    "detail": "phloemBothWays"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-potometer": {
+  "title": "A bubble potometer",
+  "caption": "A leafy shoot is sealed into a tube of water that leads to a narrow capillary tube. As the shoot takes up water, an air bubble in the capillary tube moves towards the shoot; the distance it moves along the scale in a set time gives the rate of water uptake. Water from the reservoir resets the bubble.",
+  "alt": "A leafy shoot pushed into a black seal at the top of a water-filled tube. The tube runs down and then along to the right as a long narrow capillary tube with a scale beneath it and a small air bubble inside. A funnel-shaped reservoir with a tap joins the tube near the shoot. An arrow above the bubble points left, towards the shoot.",
+  "description": [
+   "The leafy shoot takes up water.",
+   "The air bubble moves along the capillary tube, towards the shoot.",
+   "Read the distance moved on the scale in a set time.",
+   "The reservoir resets the bubble."
+  ],
+  "course": "biology",
+  "lesson": "Transpiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transpiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"potometer\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the bubble moves towards the shoot",
+    "ok": true,
+    "detail": "bubbleToShoot"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-stomata": {
+  "title": "Open and closed stomata",
+  "caption": "Seen from below, each stoma is a pore between two guard cells. When the guard cells take in water and swell, they bend apart and the stoma opens, usually in the light. When they lose water they straighten and the stoma closes, in the dark or when the plant is short of water.",
+  "alt": "Two views of the underside of a leaf, each a patch of jigsaw-shaped epidermis cells. On the left, two bean-shaped green guard cells bow apart around a dark open pore. On the right, the two guard cells lie straight against each other and the pore is closed.",
+  "description": [
+   "Open: guard cells swollen with water, bowed apart.",
+   "Closed: guard cells have lost water and lie straight."
+  ],
+  "course": "biology",
+  "lesson": "Plant tissues and the leaf",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Plant tissues and the leaf"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"stomata\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the open stoma is many times wider than the closed one",
+    "ok": true,
+    "detail": "openWider"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-transpiration-light": {
+  "title": "Light intensity and the rate of transpiration (example data)",
+  "caption": "Made-up example data. In darkness most stomata are closed and the rate of transpiration is low. As light intensity rises the stomata open wider and the rate rises steeply, then levels off at about 12 mm per minute once the stomata are fully open and another factor limits the rate.",
+  "alt": "A graph of the rate of transpiration, in millimetres per minute, against light intensity from 0 to 100 percent. A curve starts at 1 at zero light, rises steeply, then levels off near 12.",
+  "description": [
+   "At 0% light the rate is low, about 1 mm per minute: most stomata are closed.",
+   "The rate rises steeply as the light gets brighter and the stomata open.",
+   "Above about 70% the curve levels off near 12 mm per minute: the stomata are fully open."
+  ],
+  "course": "biology",
+  "lesson": "Transpiration",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transpiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "in darkness the rate is low but not zero",
+    "ok": true,
+    "detail": "1+11*(1-exp(-x/25)) at 0 = 1; expected 0.5–1.5"
+   },
+   {
+    "name": "in bright light the rate levels off near 12 mm per minute",
+    "ok": true,
+    "detail": "1+11*(1-exp(-x/25)) at 100 = 11.8; expected 11–12.5"
+   },
+   {
+    "name": "the rate rises steeply in dim light",
+    "ok": true,
+    "detail": "gradient 0.2949"
+   },
+   {
+    "name": "the curve is almost flat in bright light",
+    "ok": true,
+    "detail": "gradient 0.0120"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-transpiration-stream": {
+  "title": "The transpiration stream",
+  "caption": "Water enters a root hair cell from the soil by osmosis, is pulled up the xylem in the stem, moves into the mesophyll cells of the leaf, evaporates into the air spaces, and diffuses out of the stomata as water vapour. The loss from the leaves pulls more water up behind it.",
+  "alt": "A leaf cut open at the top, with round green mesophyll cells, and a stoma on its lower side with blue dots of water vapour drifting out. A blue xylem tube runs up a green stem from the soil into the leaf, with arrows pointing up. In the soil at the bottom a root hair cell joins the xylem, with arrows showing water moving in from the soil.",
+  "description": [
+   "Water enters the root hair cell from the soil.",
+   "It is pulled up the xylem.",
+   "It reaches the mesophyll cells and evaporates.",
+   "Water vapour diffuses out of the stoma."
+  ],
+  "course": "biology",
+  "lesson": "Transpiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transpiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"transpirationStream\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "water moves upwards from the root to the leaf",
+    "ok": true,
+    "detail": "upwards"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }
