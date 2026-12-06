@@ -329,3 +329,31 @@ test("the game: a perfect day leaves private trackers out, the streak survives a
   assert.equal(trackerLevel(3).level, 2); assert.equal(trackerLevel(29).level, 4); assert.equal(trackerLevel(29).need, 1);
   assert.equal(trackerLevel(365).level, LEVELS.length); assert.equal(trackerLevel(400).to, null); assert.equal(trackerLevel(400).pct, 1);
 });
+
+test("weekly quests: the same three all week, a check-in quest first, never a private tracker", async () => {
+  const { weekQuests, weekDays } = await import("../kit/game/dots.js");
+  assert.deepEqual(weekDays(NOW), ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06"], "Monday to Sunday");
+  const water = new Map(["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"].map((d) => [d, 6]));
+  const list = [{ tracker: TRACKERS.water, values: water }, { tracker: TRACKERS.workout, values: new Map() }, { tracker: TRACKERS.period, values: new Map([["2026-12-01", 2]]) }, { tracker: TRACKERS.hours, values: new Map([["2026-12-01", 3]]) }];
+  const a = weekQuests(list, [], { now: NOW }), b = weekQuests(list, [], { now: NOW - 3 * 864e5 });
+  assert.equal(a.quests.length, 3); assert.equal(a.quests[0].id, "checkin");
+  assert.deepEqual(a.quests.map((q) => q.id), b.quests.map((q) => q.id), "the same quests all week");
+  assert.ok(a.quests.every((q) => !q.id.includes("period")));
+  assert.equal(a.quests[0].have, 5); assert.equal(a.quests[0].done, true);
+  assert.equal(a.left, 1, "Sunday still to come");
+  const other = weekQuests(list, [], { now: NOW + 7 * 864e5 * 3 });
+  assert.notEqual(other.key, a.key);
+});
+
+test("trophies: won from this year's days, with how close the rest are", async () => {
+  const { trophies } = await import("../kit/game/dots.js");
+  const days = Array.from({ length: 8 }, (_, i) => new Date(2026, 10, 20 + i, 12).toLocaleDateString("en-CA"));
+  const list = [{ tracker: TRACKERS.workout, values: new Map(days.map((d) => [d, 1])) }, { tracker: TRACKERS.period, values: new Map(days.map((d) => [d, 2])) }];
+  const t = Object.fromEntries(trophies(list, [], { now: NOW, levels: { workout: 3 } }).map((x) => [x.id, x]));
+  assert.equal(t.first.got, true); assert.equal(t.streak7.got, true); assert.equal(t.streak30.have, 8);
+  assert.equal(t.perfect7.got, true, "every counted tracker done eight days running");
+  assert.equal(t.level5.got, false); assert.equal(t.level5.have, 3);
+  assert.equal(t.allround.have, 1, "the period is never counted");
+  assert.equal("hours100" in t, false, "no hours trophy without the hours tracker");
+  assert.ok(trophies([], [], { now: NOW }).every((x) => !x.got));
+});
