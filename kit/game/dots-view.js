@@ -17,7 +17,7 @@
 //
 //   mountDots(el, { events, courses, now })
 import { TRACKERS, PALETTE, SURFACES, DEFAULT_SURFACE, DEFAULT_STACK, CUSTOM_ICONS, MONTH_NAMES, WEEKDAYS, SOURCE_NAMES, ROW_HUES, dayValues, levelOf, colourOf, summaryLine, headline, caption, milestone,
-  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog, sampleYear, weekPair, compareWeeks, reviewMonth, monthReview, checkInStreak, trackerLevel, LEVELS, weekQuests, trophies, useFreezes, dotXP, MAX_FREEZES, comebacks } from "./dots.js";
+  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog, sampleYear, weekPair, compareWeeks, reviewMonth, monthReview, checkInStreak, trackerLevel, LEVELS, weekQuests, trophies, useFreezes, dotXP, MAX_FREEZES, comebacks, yearInDots } from "./dots.js";
 import { readFeed, onDots } from "./dots-bridge.js";
 import { toast } from "../ui/feedback.js";
 import { esc } from "../core/text.js";
@@ -26,7 +26,9 @@ import { icon } from "../core/icons.js";
 const KEY = "gradify.dots";
 const read = (k) => { try { return JSON.parse(localStorage.getItem(k) || "null") || {}; } catch { return {}; } };
 const write = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch { /* private mode: lasts this visit */ } };
-const TABS = [["year", "Year"], ["week", "Week"], ["topics", "Topics"], ["grade", "Grade"]];
+// Today is for doing (today's check-in and the week's quests); Story is for looking back (the year in dots, notes,
+// every tracker, the trophies)
+const TABS = [["today", "Today"], ["story", "Story"], ["week", "Week"], ["topics", "Topics"], ["grade", "Grade"]];
 const fmt = (n) => Number(n).toLocaleString("en-GB", { maximumFractionDigits: 1 });
 const longDate = (d) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
 const DAY = 864e5;
@@ -35,9 +37,10 @@ const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 export function mountDots(el, { events = [], courses = [], now = () => Date.now() } = {}) {
   if (!el) return;
-  let D = { surface: DEFAULT_SURFACE, tab: "year", zoom: null, colours: {}, pinned: DEFAULT_STACK, custom: [], logs: {}, grade: { current: 62, weight: 40, target: 70, subject: "" }, week: 0, share: {}, ...read(KEY) };
+  let D = { surface: DEFAULT_SURFACE, tab: "today", zoom: null, colours: {}, pinned: DEFAULT_STACK, custom: [], logs: {}, grade: { current: 62, weight: 40, target: 70, subject: "" }, week: 0, share: {}, ...read(KEY) };
   if (!SURFACES[D.surface]) D.surface = DEFAULT_SURFACE;
-  if (!TABS.some(([k]) => k === D.tab)) D.tab = "year";
+  if (D.tab === "year") D.tab = D.zoom ? "story" : "today";   // the one Year tab became Today and Story
+  if (!TABS.some(([k]) => k === D.tab)) D.tab = "today";
   let year = new Date(now()).getFullYear(), course = 0, busy = false, feed = readFeed(), checkDay = null, month = null, pick = null, memo = {};
   const save = () => write(D);
   const realEvs = events.filter((e) => e.k !== "game");
@@ -84,14 +87,53 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // the game: a tracker levels up with the days it's logged this year (never a private one: no levels for periods)
   function levelOf2(t, f = full(t)) { return t.sensitive || !f.stats.dots || year !== new Date(now()).getFullYear() ? null : trackerLevel(f.stats.dots); }
 
-  function overviewHtml() {
-    const intro = !D.sample && !hasOwnData() ? `<article class="dt-card2 dt-intro"><div><h3>See what a year looks like</h3><p>Preview a sample year with every tracker filled in, and try the share cards. It's clearly marked, never mixed with your own days, and gone in one tap.</p></div>
+  const introHtml = () => !D.sample && !hasOwnData() ? `<article class="dt-card2 dt-intro"><div><h3>See what a year looks like</h3><p>Preview a sample year with every tracker filled in, and try the share cards. It's clearly marked, never mixed with your own days, and gone in one tap.</p></div>
       <button type="button" class="dt-btn" data-sample="on">${icon("sparkles")}Preview a sample year</button></article>` : "";
+  // Today: only what there is to do now, and a glimpse of the story it adds to
+  function todayTabHtml() {
+    return `${introHtml()}<div class="dt-otop">${todayHtml()}${questsHtml()}${glimpseHtml()}</div>
+      <p class="dt-note">Kept on this device.</p>`;
+  }
+  // the last four weeks in dots, and the way into the whole story
+  function glimpseHtml() {
+    const y = storyNow(), all = y.months.flat().filter((c) => !c.future).slice(-28);
+    if (!all.some((c) => c.lvl || c.shield)) return "";
+    return `<button type="button" class="dt-card2 dt-glimpse" data-tab="story"><span class="dt-gtext"><span class="dt-kick">Your story</span><b>${y.stats.days} day${y.stats.days === 1 ? "" : "s"} in dots this year</b></span>
+      <span class="dt-gdots" aria-hidden="true">${all.map((c) => `<i class="l${c.lvl}${c.perfect ? " pf" : ""}${c.shield ? " sh" : ""}"></i>`).join("")}</span><span class="dt-gmore">See your story ${icon("route")}</span></button>`;
+  }
+  // Story: the year in dots across everything, notes as memories, the month, every tracker and the trophies
+  function storyHtml() {
     const mc = monthCardHtml();
-    return `${intro}<div class="dt-otop">${todayHtml()}${questsHtml()}${mc}</div><div class="dt-ohead"><h3>All trackers</h3><button type="button" class="dt-link" data-manage>Edit</button></div>
+    return `${introHtml()}${storyHeroHtml()}${memoriesHtml()}${mc}
+      <div class="dt-ohead"><h3>All trackers</h3><button type="button" class="dt-link" data-manage>Edit</button></div>
       <div class="dt-widgets">${pinned().map(widget).join("")}<button type="button" class="dt-w dt-wadd" data-new>${icon("sparkles")}<b>New tracker</b><span>Yes/no or a 1–4 scale, in your colour</span></button></div>
       ${trophiesHtml()}
-      <p class="dt-note">Tap a tracker to see its year. Kept on this device.</p>`;
+      <p class="dt-note">Tap a day to open it, a tracker to see its year. Kept on this device.</p>`;
+  }
+  const storyNow = () => once("story", () => yearInDots(listNow(), { year, now: now(), frozen: shields().used }));
+  function storyHeroHtml() {
+    const y = storyNow(), st = y.stats, back = backNow().size, monthView = D.sview === "month";
+    const dot = (c) => c.future ? `<i class="fut"></i>` : `<i class="l${c.lvl}${c.perfect ? " pf" : ""}${c.shield ? " sh" : ""}${!D.sample && D.notes?.[c.d] ? " nt" : ""}${c.today ? " now" : ""}" data-dayview="${c.d}" title="${esc(`${longDate(c.d)}: ${c.shield ? "covered by a shield" : c.total ? `${c.done} of ${c.total}` : "nothing tracked"}${c.perfect ? ", a perfect day" : ""}`)}"></i>`;
+    const yearView = `<div class="dt-sgrid">${y.months.map((m, i) => `<div class="dt-srow"><span class="dt-m">${MONTH_NAMES[i]}</span><span class="dt-srail">${m.map(dot).join("")}</span><span class="dt-n">${m.filter((c) => c.lvl).length || "–"}</span></div>`).join("")}</div>`;
+    const cur = month || { y: year, m: new Date(now()).getMonth() }, mm = cur.y === year ? y.months[cur.m] : null;
+    const calView = mm ? `<div class="dt-mhead"><button type="button" data-month="-1" ${cur.m === 0 ? "disabled" : ""} aria-label="Earlier month">‹</button><b>${MONTH_NAMES[cur.m]} ${cur.y}</b><button type="button" data-month="1" ${cur.m >= new Date(now()).getMonth() && cur.y === new Date(now()).getFullYear() ? "disabled" : ""} aria-label="Later month">›</button></div>
+      <div class="dt-scal"><div class="dt-wd" aria-hidden="true">${WEEKDAYS.map((w) => `<span>${w}</span>`).join("")}</div><div class="dt-scells">${Array.from({ length: new Date(cur.y, cur.m, 1).getDay() }, () => "<span></span>").join("")}${mm.map((c) => c.future ? `<span class="fut">${c.day}</span>` : `<button type="button" class="l${c.lvl}${c.perfect ? " pf" : ""}${c.shield ? " sh" : ""}${!D.sample && D.notes?.[c.d] ? " nt" : ""}${c.today ? " now" : ""}" data-dayview="${c.d}" aria-label="${esc(`${longDate(c.d)}: ${c.done} of ${c.total}. Open the day`)}">${c.day}</button>`).join("")}</div></div>` : "";
+    const stats = [["Days in dots", st.days], ["Perfect days", st.perfect], ["Best streak", st.best], ["Comebacks", back]];
+    return `<article class="dt-card2 dt-story">
+      <div class="dt-sthead"><div><span class="dt-kick">Your story</span><h3>${year} in dots</h3></div>
+        <div class="dt-seg sm" role="radiogroup" aria-label="Show"><button type="button" role="radio" aria-checked="${!monthView}" data-sview="year">Year</button><button type="button" role="radio" aria-checked="${monthView}" data-sview="month">Month</button></div></div>
+      <dl class="dt-ststats">${stats.map(([k, v]) => `<div><dt>${k}</dt><dd>${fmt(v)}</dd></div>`).join("")}</dl>
+      <div role="group" aria-label="${esc(`${year}, one dot a day: ${st.days} days checked in`)}">${monthView ? calView : yearView}</div>
+      <p class="dt-legend2 dt-slegend"><span class="dt-ramp"><small>Less</small>${[0, 1, 2, 3, 4].map((l) => `<i class="l${l}"></i>`).join("")}<small>More</small></span><span class="pf"><i></i>Perfect</span><span class="sh"><i></i>Shield</span><span class="nt"><i></i>Note</span></p></article>`;
+  }
+  // a line kept about a day, read back later: the newest first, a tap opens the day
+  function memoriesHtml() {
+    if (D.sample) return "";
+    const notes = Object.entries(D.notes || {}).filter(([d]) => d.startsWith(String(year))).sort((a, b) => (a[0] < b[0] ? 1 : -1));
+    if (!notes.length) return `<article class="dt-card2 dt-memories empty">${icon("pencil")}<p><b>Your notes live here.</b> Tap any day and add a line about it: a win, a rough patch, what it felt like. Months from now, it's the part you'll want to read.</p></article>`;
+    return `<article class="dt-card2 dt-memories"><div class="dt-qhead"><div><h3>Notes</h3><small>${notes.length} day${notes.length === 1 ? "" : "s"} with a line this year</small></div></div>
+      <ul>${notes.slice(0, D.allNotes ? 60 : 4).map(([d, t]) => `<li><button type="button" data-dayview="${d}"><time datetime="${d}">${esc(new Date(`${d}T12:00`).toLocaleDateString("en-GB", { day: "numeric", month: "short" }))}</time><span>${esc(t)}</span></button></li>`).join("")}</ul>
+      ${notes.length > 4 ? `<button type="button" class="dt-link" data-allnotes>${D.allNotes ? "Show fewer" : `All ${notes.length} notes`}</button>` : ""}</article>`;
   }
 
   // ---------- Year: the game's weekly quests and the trophy case ----------
@@ -366,7 +408,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     if (D.zoom && !zt) D.zoom = null;
     el.style.cssText = `--dt-bg:${th.bg};--dt-card:${th.card};--dt-ink:${th.ink};--dt-mute:${th.mute};--dt-line:${th.line};--dt-track:${th.track};--dt-accent:${th.accent};--dt-accent2:${th.ramp[1]}`;
     el.dataset.dark = th.dark ? "1" : "";
-    const view = { year: () => (zt ? trackerHtml(zt) : overviewHtml()), week: weekHtml, topics: topicsHtml, grade: gradeHtml }[D.tab]();
+    const view = { today: todayTabHtml, story: () => (zt ? trackerHtml(zt) : storyHtml()), week: weekHtml, topics: topicsHtml, grade: gradeHtml }[D.tab]();
     el.innerHTML = `<header class="dt-top"><div><span class="dt-kick">Your year</span><h2>${year} in Gradify</h2></div>
         <button type="button" class="dt-btn" data-share>${icon("share")}Share</button></header>${playerHtml()}
       <div class="dt-seg" role="tablist" aria-label="Views">${TABS.map(([k, l]) => `<button type="button" role="tab" aria-selected="${k === D.tab}" data-tab="${k}">${l}</button>`).join("")}</div>
@@ -562,7 +604,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     if (busy) return; busy = true;
     try {
       const S = await import("./share-card.js");
-      const L = layouts(), tabDefault = { year: D.zoom ? "tracker" : "life", week: "receipt", topics: "topics", grade: "grade" }[D.tab];
+      const L = layouts(), tabDefault = { today: "life", story: D.zoom ? "tracker" : "life", week: "receipt", topics: "topics", grade: "grade" }[D.tab];
       const want = start || tabDefault;
       let layout = L.some((x) => x.k === want) ? want : "tracker", format = S.FORMATS[D.share?.format] ? D.share.format : "story", priv = null, made = null;
       sheet("", (box) => {
@@ -631,8 +673,10 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     // a tap anywhere on a check-in row works its tick
     const b = e.target.closest("button") || e.target.closest(".dt-checks li")?.querySelector("button.dt-tick"); if (!b || !el.contains(b)) return;
     const ds = b.dataset;
-    if (ds.tab) { D.tab = ds.tab; save(); paint(); el.querySelector(`[data-tab="${ds.tab}"]`)?.focus(); }
-    else if (ds.zoom != null) { const from = D.zoom; D.zoom = ds.zoom || null; D.tab = "year"; save(); paint(); (D.zoom ? el.querySelector(".dt-back") : el.querySelector(`[data-zoom="${CSS.escape(from || "")}"]`) || el.querySelector("[data-zoom]"))?.focus(); el.querySelector(".dt-view")?.scrollIntoView?.({ block: "nearest" }); }
+    if (ds.tab) { D.tab = ds.tab; if (ds.tab === "story") D.zoom = null; save(); paint(); el.querySelector(`[data-tab="${ds.tab}"][role=tab]`)?.focus(); if (b.classList.contains("dt-glimpse")) el.scrollIntoView({ block: "start", behavior: reduced() ? "auto" : "smooth" }); }
+    else if (ds.sview) { D.sview = ds.sview; save(); paint(); el.querySelector(`[data-sview="${ds.sview}"]`)?.focus(); }
+    else if ("allnotes" in ds) { D.allNotes = !D.allNotes; save(); paint(); }
+    else if (ds.zoom != null) { const from = D.zoom; D.zoom = ds.zoom || null; D.tab = "story"; save(); paint(); (D.zoom ? el.querySelector(".dt-back") : el.querySelector(`[data-zoom="${CSS.escape(from || "")}"]`) || el.querySelector("[data-zoom]"))?.focus(); el.querySelector(".dt-view")?.scrollIntoView?.({ block: "nearest" }); }
     else if (ds.quick) openLog(ds.quick);
     else if (ds.log) openLog(ds.log, ds.day || null);
     else if (ds.toggle) {

@@ -634,3 +634,57 @@ body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 .dt-note2 textarea { resize: vertical; min-height: 56px; border: 0; border-radius: 12px; padding: 10px 12px; font: 400 15px/1.4 var(--sans); color: var(--dt-ink); background: color-mix(in srgb, var(--dt-ink) 6%, transparent); box-shadow: inset 0 0 0 1px var(--dt-line); }
 .dt-note2 textarea:focus { outline: 2px solid var(--dt-accent); outline-offset: 1px; }
 .dt-daysheet { max-height: min(86vh, 760px); overflow: auto; }
+
+/* Story: the year in dots, one dot a day for everything (l0–l4: none to all; pf perfect, sh shield, nt a note) */
+.dt-story { display: grid; gap: 16px; }
+.dt-sthead { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.dt-board .dt-sthead h3 { margin: 2px 0 0; font: 800 26px/1.1 var(--sans); letter-spacing: -.025em; color: var(--dt-ink); }
+.dt-ststats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding: 12px 0; border-block: 1px solid var(--dt-line); }
+.dt-ststats div { min-width: 0; padding: 0 10px; } .dt-ststats div:first-child { padding-left: 0; } .dt-ststats div + div { border-left: 1px solid var(--dt-line); }
+.dt-ststats dt { font-size: 11px; color: var(--dt-mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .dt-ststats dd { margin: 3px 0 0; font: 800 22px var(--sans); letter-spacing: -.02em; }
+.dt-sgrid { display: grid; gap: 6px; }
+.dt-srow { display: grid; grid-template-columns: 30px minmax(0, 1fr) 26px; align-items: center; gap: 10px; }
+.dt-srail { display: grid; grid-template-columns: repeat(31, minmax(0, 1fr)); gap: 2px; }
+.dt-srail i, .dt-gdots i, .dt-ramp i { aspect-ratio: 1; border-radius: 50%; background: var(--dt-track); }
+.dt-srail i { position: relative; cursor: pointer; }
+.dt-srail i.fut { cursor: default; opacity: .4; }
+:is(.dt-srail, .dt-gdots, .dt-ramp) i.l1, .dt-scells .l1 { background: color-mix(in srgb, var(--dt-accent) 30%, var(--dt-track)); }
+:is(.dt-srail, .dt-gdots, .dt-ramp) i.l2, .dt-scells .l2 { background: color-mix(in srgb, var(--dt-accent) 55%, var(--dt-track)); }
+:is(.dt-srail, .dt-gdots, .dt-ramp) i.l3, .dt-scells .l3 { background: color-mix(in srgb, var(--dt-accent) 80%, var(--dt-track)); }
+:is(.dt-srail, .dt-gdots, .dt-ramp) i.l4, .dt-scells .l4 { background: var(--dt-accent); }
+:is(.dt-srail, .dt-gdots) i.pf, .dt-scells .pf { box-shadow: 0 0 0 1.5px #ffc24d, 0 0 6px rgb(255 190 70 / 55%); }
+:is(.dt-srail, .dt-gdots) i.sh, .dt-scells .sh { background: none; box-shadow: inset 0 0 0 1.5px #5aa8ff; }
+.dt-srail i.nt::after { content: ""; position: absolute; left: 50%; top: 50%; width: 34%; height: 34%; transform: translate(-50%, -50%); border-radius: 50%; background: var(--dt-ink); }
+.dt-srail i.now { outline: 1.5px solid var(--dt-ink); outline-offset: 1px; }
+.dt-srail i:not(.fut):hover { transform: scale(1.5); z-index: 1; }
+.dt-scal { display: grid; gap: 6px; width: 100%; max-width: 440px; justify-self: center; }
+.dt-scal .dt-wd { display: grid; grid-template-columns: repeat(7, 1fr); }
+.dt-scells { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.dt-scells > * { position: relative; display: grid; place-items: center; aspect-ratio: 1; border: 0; border-radius: 50%; padding: 0; font: 600 13px var(--sans); color: var(--dt-ink); background: var(--dt-track); }
+.dt-scells > button { cursor: pointer; } .dt-scells > .fut { background: none; color: var(--dt-mute); opacity: .5; } .dt-scells > span:empty { background: none; }
+.dt-scells .l3, .dt-scells .l4 { color: rgb(255 255 255); }
+.dt-scells .now { outline: 2px solid var(--dt-ink); outline-offset: 2px; }
+.dt-scells .nt::after { content: ""; position: absolute; top: 3px; right: 3px; width: 6px; height: 6px; border-radius: 50%; background: var(--dt-ink); }
+.dt-story > div[role=group] { display: grid; gap: 12px; justify-items: stretch; }
+.dt-story .dt-mhead { justify-self: center; }
+.dt-ramp { display: inline-flex; align-items: center; gap: 3px; } .dt-ramp i { width: 10px; height: 10px; }
+.dt-slegend .pf i, .dt-slegend .sh i, .dt-slegend .nt i { border-radius: 50%; }
+/* Notes, read back */
+.dt-memories { display: grid; gap: 10px; }
+.dt-memories ul { list-style: none; margin: 0; padding: 0; } .dt-memories li + li { border-top: 1px solid var(--dt-line); }
+.dt-memories li button { width: 100%; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 10px 0; border: 0; background: none; text-align: left; cursor: pointer; font: inherit; color: var(--dt-ink); }
+.dt-memories time { font: 700 12px var(--sans); color: var(--dt-accent); text-transform: uppercase; letter-spacing: .04em; }
+.dt-memories li span { font-size: 15px; line-height: 1.4; }
+.dt-memories.empty { display: grid; grid-template-columns: 22px 1fr; gap: 12px; align-items: start; } .dt-memories.empty .ico { color: var(--dt-accent); }
+.dt-memories.empty p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--dt-mute); } .dt-memories.empty b { color: var(--dt-ink); }
+.dt-memories .dt-link { justify-self: start; }
+/* Today's glimpse of the story */
+.dt-glimpse { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px 16px; width: 100%; border: 0; text-align: left; cursor: pointer; font: inherit; color: var(--dt-ink); }
+.dt-gtext { display: grid; gap: 2px; } .dt-gtext b { font: 700 16px var(--sans); }
+.dt-gdots { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 4px; }
+.dt-gmore { grid-row: 1; grid-column: 2; display: inline-flex; align-items: center; gap: 6px; font: 600 14px var(--sans); color: var(--dt-accent); }
+.dt-gmore .ico { width: 16px; height: 16px; }
+.dt-glimpse:hover { filter: brightness(1.05); }
+@container dots (min-width: 860px) { .dt-gdots { grid-template-columns: repeat(28, minmax(0, 1fr)); } .dt-srail { gap: 4px; } }
+@media (max-width: 520px) { .dt-ststats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 10px; } .dt-ststats div:nth-child(odd) { padding-left: 0; border-left: 0; } .dt-board .dt-sthead h3 { font-size: 22px; } }
+@media (max-width: 420px) { .dt-ststats dd { font-size: 18px; } .dt-seg button { padding: 8px 4px; font-size: 13px; } }
