@@ -26,6 +26,10 @@ T: Tidal forces | Differences in gravity over large regions that reveal true cur
 SUM: Locally, the effects of gravity are indistinguishable from those of acceleration, and a freely falling observer feels no gravity at all.
 SUM: In Einstein's elevator, gravity can be transformed away locally, so it must be a property of spacetime itself.
 SUM: The equivalence is only local: over large regions tidal forces reveal true curvature.
+EV: established | Locally, the effects of gravity are indistinguishable from those of acceleration, and a freely falling observer feels no gravity at all.
+SRC: OpenStax, University Physics Volume 1, section 13.7 "Einstein's Theory of Gravity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-7-einsteins-theory-of-gravity
+SRC: OpenStax, Astronomy 2e, section 24.1 "Introducing General Relativity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-1-introducing-general-relativity
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: State the weak equivalence principle. | All bodies fall with the same acceleration in a gravitational field, regardless of their composition.
 Q: Why must light bend in gravity, by the equivalence principle? | In an accelerating frame light appears to curve; by equivalence it must curve in gravity too.
 M1#physics-u26-01-q1: Astronauts on the ISS float because: | They're in free fall with the station | There's no gravity at that height | They're above the atmosphere | Magnetism | Equivalence.
@@ -57,6 +61,9 @@ T: Unruh effect | An accelerating observer should see the vacuum as a warm bath 
 SUM: Accelerated frames experience inertial forces that mimic gravity, and clocks at different heights run at different rates.
 SUM: A uniformly accelerating observer has a horizon at c^{2}/a, from beyond which light can never catch up.
 SUM: Special relativity handles acceleration perfectly well; general relativity is needed for gravity, not for acceleration itself.
+EV: established | Accelerated frames experience inertial forces that mimic gravity, and clocks at different heights run at different rates.
+SRC: OpenStax, Astronomy 2e, section 24.1 "Introducing General Relativity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-1-introducing-general-relativity
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: What is the Sagnac effect? | A time difference for light travelling opposite ways round a rotating loop, used in optical gyroscopes.
 Q: What is the Unruh effect? | An accelerating observer perceives the vacuum as thermal radiation at a temperature proportional to acceleration.
 M1#physics-u26-02-q1: A uniformly accelerating observer has a horizon at distance: | c^{2}/a | c/a | a/c^{2} | Infinite | Rindler horizon.
@@ -88,6 +95,10 @@ T: Curvature | The bending of spacetime caused by mass and energy, which free-fa
 SUM: General relativity describes gravity not as a force but as the curvature of spacetime caused by mass and energy.
 SUM: Locally curvature is invisible, but it appears as tidal forces between nearby free-falling particles.
 SUM: For everyday gravity it's mostly the curvature of time that matters: clocks run slower closer to Earth.
+EV: established | General relativity describes gravity not as a force but as the curvature of spacetime caused by mass and energy.
+SRC: OpenStax, Astronomy 2e, section 24.2 "Spacetime and Gravity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-2-spacetime-and-gravity
+SRC: OpenStax, University Physics Volume 1, section 13.7 "Einstein's Theory of Gravity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-7-einsteins-theory-of-gravity
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: How does general relativity describe gravity? | As the curvature of spacetime by mass and energy, with free particles following geodesics.
 Q: How does curvature show up physically? | As tidal forces: relative accelerations between nearby free-falling objects.
 M1#physics-u26-03-q1: In GR, a planet orbits the Sun because it: | Follows a geodesic in curved spacetime | Is pulled by a force | Is pushed by the ether | Is magnetic | Free fall.
@@ -121,6 +132,9 @@ T: Christoffel symbols | Quantities from derivatives of g that give how vectors 
 SUM: The metric tensor defines distances and times in spacetime, determining its geometry.
 SUM: In weak gravity g_{00} ≈ 1 + 2Φ/c^{2}, linking the metric to the Newtonian potential.
 SUM: Metric components depend on coordinates; curvature computed from them is what's physically meaningful.
+EV: established | The metric tensor defines distances and times in spacetime, determining its geometry.
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: What does the metric tensor determine? | Spacetime intervals: distances, times and the geometry of spacetime.
 Q: How is the Newtonian potential related to the metric in weak fields? | g_{00} ≈ 1 + 2Φ/c^{2}.
 M1#physics-u26-04-q1: The metric tensor has how many independent components in 4D? | 10 | 16 | 4 | 6 | Symmetric.
@@ -156,6 +170,9 @@ T: ISCO | The innermost stable circular orbit, at 3r_{s} for non-rotating black 
 SUM: Freely falling particles follow timelike geodesics and light follows null geodesics.
 SUM: In weak fields the geodesic equation reduces to Newton's d^{2}x/dt^{2} = −∇Φ.
 SUM: Geodesics in spacetime aren't geodesics in space; a straight spacetime path can look like an orbit in space.
+EV: established | Freely falling particles follow timelike geodesics and light follows null geodesics.
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: What path does a freely falling object follow in GR? | A timelike geodesic.
 Q: What is the photon sphere? | The radius (1.5r_{s} for a non-rotating black hole) where light can orbit.
 M1#physics-u26-05-q1: Great circles are geodesics on: | A sphere | A plane | A cylinder only | A cone | Shortest paths.
@@ -189,6 +206,9 @@ T: Weyl tensor | The tidal curvature that can exist in empty space, such as grav
 SUM: The Riemann tensor measures how a vector changes around a small loop and how nearby geodesics converge or diverge.
 SUM: Contractions give the Ricci tensor and Ricci scalar, while the Weyl tensor holds curvature that can exist in empty space.
 SUM: Curvature isn't the same as non-zero Christoffel symbols, which can appear in flat space.
+EV: established | The Riemann tensor measures how a vector changes around a small loop and how nearby geodesics converge or diverge.
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: What does the Riemann tensor measure? | Spacetime curvature: tidal effects and the change in vectors carried around loops.
 Q: What is the Weyl tensor? | The part of curvature not determined locally by matter: tidal fields and gravitational waves in vacuum.
 M1#physics-u26-06-q1: Spacetime is flat if and only if: | The Riemann tensor vanishes | The metric is diagonal | Christoffel symbols vanish | Mass is zero nearby | Coordinate-independent test.
@@ -221,6 +241,9 @@ T: Cosmological constant | Λ in the field equations, associated with dark energ
 SUM: Einstein's field equations relate spacetime curvature to the energy and momentum within it.
 SUM: They're nonlinear: gravity's own energy gravitates, so superposition fails.
 SUM: The weak-field limit gives Newton's ∇^{2}Φ = 4πGρ, and most realistic situations need numerical relativity.
+EV: established | Einstein's field equations relate spacetime curvature to the energy and momentum within it.
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: State Einstein's field equations. | G_{μν} + Λg_{μν} = (8πG/c^{4})T_{μν}.
 Q: Why are the field equations nonlinear? | Gravitational field energy itself gravitates.
 M1#physics-u26-07-q1: The cosmological constant represents: | Vacuum energy (dark energy) | Dark matter | Black holes | Photons | Λ.
@@ -253,6 +276,9 @@ T: Perfect fluid | Matter described by T^{μν} = (ρ + p/c^{2})U^{μ}U^{ν} −
 SUM: The stress–energy tensor is the source term in Einstein's equations: energy, momentum, pressure and stress all curve spacetime.
 SUM: In GR the effective gravitating density is ρ + 3p/c^{2}, so pressure gravitates.
 SUM: Dark energy's negative pressure gives repulsive gravity and accelerating expansion, though its energy density is positive.
+EV: established | The stress–energy tensor is the source term in Einstein's equations: energy, momentum, pressure and stress all curve spacetime.
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: What does the stress–energy tensor describe? | The density and flux of energy and momentum, including pressure and stress.
 Q: Why does dark energy accelerate expansion? | Its negative pressure makes ρ + 3p/c^{2} negative, giving repulsive gravity.
 M1#physics-u26-08-q1: For radiation, pressure is: | ρc^{2}/3 | 0 | −ρc^{2} | ρc^{2} | Equation of state w = 1/3.
@@ -286,6 +312,9 @@ T: Birkhoff's theorem | Any spherically symmetric vacuum is Schwarzschild.
 SUM: The Schwarzschild solution describes spacetime outside a spherical, non-rotating, uncharged mass.
 SUM: Key radii are the event horizon at r_{s}, the photon sphere at 1.5r_{s} and the innermost stable circular orbit at 3r_{s}.
 SUM: The singularity at r_{s} is removable in better coordinates, while r = 0 is a true curvature singularity.
+EV: established | The Schwarzschild solution describes spacetime outside a spherical, non-rotating, uncharged mass.
+SRC: OpenStax, University Physics Volume 1, section 13.7 "Einstein's Theory of Gravity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/13-7-einsteins-theory-of-gravity
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: What is the Schwarzschild radius? | r_{s} = 2GM/c^{2}, the event horizon radius of a non-rotating black hole.
 Q: What does Birkhoff's theorem state? | Any spherically symmetric vacuum solution is Schwarzschild (static).
 M1#physics-u26-09-q1: The Sun's Schwarzschild radius is about: | 3 km | 3 m | 300 km | 3 mm | r_{s} ∝ M.
@@ -319,6 +348,9 @@ T: No-hair theorem | Black holes are described only by mass, spin and charge.
 SUM: The Kerr solution describes a rotating black hole, defined by just mass and spin.
 SUM: Its outer event horizon shrinks with spin, and the ergosphere outside it drags everything to co-rotate.
 SUM: The Penrose process and Blandford–Znajek mechanism can extract rotational energy.
+EV: established | The Kerr solution describes a rotating black hole, defined by just mass and spin.
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: What is the ergosphere? | The region outside a rotating black hole's horizon where nothing can remain stationary relative to distant stars.
 Q: What does the no-hair theorem say? | Black holes are fully described by their mass, spin and charge.
 M1#physics-u26-10-q1: Black hole spin parameter χ ranges from: | 0 to 1 | 0 to infinity | −1 to 0 | 1 to 10 | Kerr bound.
@@ -353,6 +385,9 @@ T: Relativistic geodesy | Using optical clocks to measure height differences in 
 SUM: Clocks deeper in a gravitational potential run slower than clocks higher up.
 SUM: Pound–Rebka, Gravity Probe A, optical clocks and GPS all confirm the effect.
 SUM: Gravitational time dilation depends on potential, not on the local strength of gravity.
+EV: established | Clocks deeper in a gravitational potential run slower than clocks higher up.
+SRC: OpenStax, Astronomy 2e, section 24.4 "Time in General Relativity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-4-time-in-general-relativity
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: Do clocks run faster or slower lower in a gravitational field? | Slower.
 Q: What did the Pound–Rebka experiment measure? | The gravitational frequency shift of gamma rays over a 22.5 m height.
 M1#physics-u26-11-q1: Optical clocks have detected gravitational time dilation over: | Centimetres | Kilometres only | Light-years | Never | Height differences ~1 cm.
@@ -385,6 +420,9 @@ T: Weak field | The regime where z ≈ GM/(rc^{2}) = ΔΦ/c^{2}.
 SUM: Light climbing out of a gravitational well loses energy and is shifted to longer wavelengths.
 SUM: Photon energy loss and slow clocks at the bottom both describe the same effect.
 SUM: Gravitational redshift isn't a Doppler shift; it occurs even when source and observer are at rest relative to each other.
+EV: established | Light climbing out of a gravitational well loses energy and is shifted to longer wavelengths.
+SRC: OpenStax, Astronomy 2e, section 24.4 "Time in General Relativity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-4-time-in-general-relativity
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: What is gravitational redshift? | The increase in wavelength of light escaping a gravitational potential well.
 Q: Where has gravitational redshift been measured in astronomy? | White dwarfs, the Sun, stars orbiting Sgr A*, and accretion discs near black holes.
 M1#physics-u26-12-q1: Light from a neutron star's surface has redshift around: | 0.2–0.3 | 10^{-6} | 10 | 0 | Compact object.
@@ -417,6 +455,9 @@ T: Effective potential | In GR it gains an extra term ∝ −1/r^{3}, strengthen
 SUM: General relativity predicts that orbits around a massive body aren't closed ellipses, explaining Mercury's anomalous 43″ per century.
 SUM: The extra −1/r^{3} term in the effective potential makes each loop finish slightly ahead of where it began.
 SUM: Most of Mercury's observed precession is Newtonian, caused by other planets; only the 43″ residue needs GR.
+EV: established | General relativity predicts that orbits around a massive body aren't closed ellipses, explaining Mercury's anomalous 43″ per century.
+SRC: OpenStax, Astronomy 2e, section 24.3 "Tests of General Relativity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: How much of Mercury's perihelion precession does GR explain? | About 43 arcseconds per century.
 Q: Why do GR orbits precess? | An extra term in the effective potential makes radial and angular periods differ slightly.
 M1#physics-u26-13-q1: The hypothetical planet proposed to explain Mercury's precession was: | Vulcan | Nemesis | Planet X | Neptune | Le Verrier.
@@ -453,6 +494,9 @@ T: Shapiro delay | The delay of signals passing the Sun, about 200 μs.
 SUM: GR predicts twice the light deflection Newtonian reasoning gives, first confirmed during the 1919 eclipse.
 SUM: Strong lensing gives multiple images, arcs and Einstein rings, weak lensing maps dark matter, and microlensing finds planets.
 SUM: Galaxy clusters act as cosmic magnifiers, and time delays between images measure the Hubble constant.
+EV: established | GR predicts twice the light deflection Newtonian reasoning gives, first confirmed during the 1919 eclipse.
+SRC: OpenStax, Astronomy 2e, section 24.3 "Tests of General Relativity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: How much does light bend grazing the Sun? | 1.75 arcseconds.
 Q: What is the Shapiro delay? | The extra time for signals passing near a massive body due to spacetime curvature.
 M1#physics-u26-14-q1: The 1919 eclipse expedition was led by: | Eddington and Dyson | Einstein | Hubble | Michelson | Confirmed light bending.
@@ -487,6 +531,10 @@ T: Spaghettify | What tidal forces of a small black hole would do to an infaller
 SUM: A black hole is a region where gravity is so strong that nothing, not even light, can escape, bounded by the event horizon.
 SUM: Evidence includes X-ray binaries, stars orbiting Sgr A*, gravitational waves and Event Horizon Telescope images.
 SUM: Black holes don't suck things in; at a distance they attract like any other object of the same mass.
+EV: established | A black hole is a region where gravity is so strong that nothing, not even light, can escape, bounded by the event horizon.
+SRC: OpenStax, Astronomy 2e, section 24.5 "Black Holes" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-5-black-holes
+SRC: OpenStax, Astronomy 2e, section 24.6 "Evidence for Black Holes" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-6-evidence-for-black-holes
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: What is an event horizon? | The boundary beyond which nothing can escape to infinity.
 Q: What did the Event Horizon Telescope image? | The shadows of the black holes M87* and Sgr A*.
 M1#physics-u26-15-q1: The supermassive black hole at the Milky Way's centre has about: | 4 million solar masses | 4 solar masses | 4 billion | 400 | Sgr A*.
@@ -520,6 +568,9 @@ T: Trapped surface | A surface from which light can't escape outward; once one f
 SUM: Singularities are places where general relativity predicts infinite curvature and the theory breaks down.
 SUM: The Penrose–Hawking theorems show singularities are generic once a trapped surface forms.
 SUM: Quantum gravity is expected to replace singularities with something finite.
+EV: established | Singularities are places where general relativity predicts infinite curvature and the theory breaks down.
+SRC: OpenStax, Astronomy 2e, section 24.5 "Black Holes" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-5-black-holes
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: What do the Penrose–Hawking theorems show? | Under general conditions, GR predicts singularities in gravitational collapse and the Big Bang.
 Q: What is cosmic censorship? | The conjecture that singularities from collapse are hidden behind event horizons.
 M1#physics-u26-16-q1: The Kerr singularity is shaped like: | A ring | A point | A sphere | A plane | Rotating black holes.
@@ -551,6 +602,9 @@ T: Strain | The fractional stretching h of space; about 10^{-21} at Earth from m
 SUM: Gravitational waves are ripples in spacetime curvature that travel at the speed of light, produced by accelerating masses.
 SUM: They're transverse with two polarisations and barely interact with matter.
 SUM: GW150914 was a black hole merger, and GW170817 confirmed gravitational waves travel at c.
+EV: established | Gravitational waves are ripples in spacetime curvature that travel at the speed of light, produced by accelerating masses.
+SRC: OpenStax, Astronomy 2e, section 24.7 "Gravitational Wave Astronomy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: How were gravitational waves first directly detected? | By LIGO in 2015 (GW150914), from merging black holes.
 Q: Why do gravitational waves carry information so cleanly? | They interact very weakly with matter, passing through it unaltered.
 M1#physics-u26-17-q1: Gravitational-wave strain from distant mergers at Earth is about: | 10^{-21} | 10^{-6} | 1 | 10^{-50} | Tiny.
@@ -584,6 +638,9 @@ T: Standard sirens | Mergers used to measure distance and the Hubble constant fr
 SUM: Two compact objects orbiting each other emit gravitational waves, losing energy and spiralling together.
 SUM: The Hulse–Taylor pulsar's orbital period shrinks matching GR's gravitational-wave prediction to 0.2%.
 SUM: A binary's gravitational-wave frequency is twice its orbital frequency.
+EV: established | Two compact objects orbiting each other emit gravitational waves, losing energy and spiralling together.
+SRC: OpenStax, Astronomy 2e, section 24.7 "Gravitational Wave Astronomy" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: What did the Hulse–Taylor binary pulsar demonstrate? | Orbital decay matching energy loss to gravitational waves predicted by GR.
 Q: What is the chirp mass? | The mass combination controlling a binary's frequency evolution during inspiral.
 M1#physics-u26-18-q1: The three phases of a merger signal are: | Inspiral, merger, ringdown | Rise, fall, rise | Pulse, pause, pulse | Inflation, collapse, bounce | Waveform.
@@ -618,6 +675,10 @@ T: Scale factor | a(t), describing how space stretches; 1 + z = a_{now}/a_{then}
 SUM: Applying general relativity to a universe uniform on large scales gives the expanding FLRW models.
 SUM: Space itself stretches, so light's wavelength stretches with the scale factor.
 SUM: The Big Bang wasn't an explosion at a point in space; it happened everywhere as space expanded.
+EV: established | Applying general relativity to a universe uniform on large scales gives the expanding FLRW models.
+SRC: OpenStax, Astronomy 2e, section 29.2 "A Model of the Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/29-2-a-model-of-the-universe
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: What does the FLRW metric assume? | A homogeneous, isotropic universe (the cosmological principle).
 Q: How is redshift related to the scale factor? | 1 + z = a_{now}/a_{then}.
 M1#physics-u26-19-q1: Observations indicate the universe's spatial curvature is: | Nearly flat | Strongly closed | Strongly open | Undefined | k ≈ 0.
@@ -651,6 +712,9 @@ T: Hubble tension | The disagreement between early-universe estimates of H_{0} (
 SUM: The Friedmann equations govern how the universe's expansion rate changes given its contents.
 SUM: Matter density falls as a^{−3}, radiation as a^{−4}, while dark energy stays constant.
 SUM: Integrating them gives an age of 13.8 billion years, and the Hubble tension is a major open question.
+EV: established | The Friedmann equations govern how the universe's expansion rate changes given its contents.
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: How does radiation energy density scale with the scale factor? | As a^{−4} (dilution plus redshift).
 Q: What is the Hubble tension? | Disagreement between early-universe and local measurements of the Hubble constant.
 M1#physics-u26-20-q1: Today the largest component of the universe's energy is: | Dark energy | Dark matter | Ordinary matter | Radiation | ~69%.
@@ -687,6 +751,9 @@ T: Lunar laser ranging | A modern test of the strong equivalence principle and o
 SUM: General relativity has passed every experimental test for over a century, from the solar system to merging black holes.
 SUM: PPN parameters quantify deviations, and Cassini gives |γ − 1| < 2.3 × 10^{-5}.
 SUM: Passing tests doesn't prove GR final; it constrains how any new theory must agree with it in tested regimes.
+EV: established | General relativity has passed every experimental test for over a century, from the solar system to merging black holes.
+SRC: OpenStax, Astronomy 2e, section 24.3 "Tests of General Relativity" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity
+SRC: Schutz B.F., A First Course in General Relativity, 2nd edition, Cambridge University Press | secondary | 2009
 Q: Name three classic tests of general relativity. | Mercury's perihelion precession, light deflection and gravitational redshift.
 Q: What did Gravity Probe B measure? | The geodetic effect and frame dragging around Earth.
 M1#physics-u26-21-q1: In GR, the PPN parameter γ equals: | 1 | 0 | 2 | ½ | Space curvature.
@@ -718,6 +785,9 @@ T: Moving puncture | One of the 2005 approaches that first simulated binary blac
 SUM: Numerical relativity solves Einstein's equations on supercomputers when no exact solution exists.
 SUM: In 2005 Pretorius and the moving puncture groups first simulated binary black hole mergers through to ringdown.
 SUM: A few hundred simulations calibrate fast approximate models used to search LIGO data.
+EV: established | Numerical relativity solves Einstein's equations on supercomputers when no exact solution exists.
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
+SRC: Newman M., Computational Physics, CreateSpace | secondary | 2013
 Q: What was achieved in 2005 in numerical relativity? | The first stable simulations of binary black hole mergers.
 Q: How do numerical simulations help gravitational-wave astronomy? | They provide accurate merger waveforms for searching and interpreting data.
 M1#physics-u26-22-q1: Merging black holes can give the remnant a recoil "kick" of up to: | Thousands of km s^{-1} | 1 m s^{-1} | The speed of light | Zero always | Asymmetric emission.
@@ -750,6 +820,9 @@ T: Planck scale | About 10^{19} GeV or 10^{-35} m, where quantum effects of grav
 SUM: Quantum mechanics and general relativity are both successful but don't fit together, and GR as a quantum field theory is non-renormalisable.
 SUM: Hawking radiation and the information paradox are key black hole puzzles.
 SUM: Quantum gravity matters only at extreme curvatures and energies, not for everyday gravitational physics.
+EV: established | Quantum mechanics and general relativity are both successful but don't fit together, and GR as a quantum field theory is non-renormalisable.
+SRC: OpenStax, College Physics 2e, section 34.2 "General Relativity and Quantum Gravity" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-2-general-relativity-and-quantum-gravity
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: What is Hawking radiation? | Thermal radiation emitted by black holes due to quantum effects near the horizon.
 Q: What is the black hole information paradox? | Whether information falling into a black hole is lost when it evaporates, conflicting with quantum unitarity.
 M1#physics-u26-23-q1: The Planck length is about: | 10^{-35} m | 10^{-15} m | 10^{-10} m | 10^{-20} m | √(ħG/c^{3}).

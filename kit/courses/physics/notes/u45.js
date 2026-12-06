@@ -30,6 +30,9 @@ T: Microstructure | Structure at the micrometre scale: grains, phases, precipita
 SUM: A material's properties come from its structure at every scale, from bonding to microstructure.
 SUM: Processing controls structure, so the same composition can give very different properties.
 SUM: Grain refinement strengthens metals, as the Hall–Petch relation describes.
+EV: established | A material's properties, such as strength, conductivity, colour and magnetism, come from its structure at every scale: the bonding between atoms, the crystal lattice, defects, grains and microstructure
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What does the Hall–Petch relation describe? | Yield strength increasing as grain size decreases, σ_{y} ∝ d^{−1/2}.
 Q: Why are diamond and graphite so different? | Different bonding (sp^{3} 3D network vs sp^{2} layers) gives different structures and properties.
 M1#physics-u45-01-q1: Quenching steel produces: | Hard, brittle martensite | Soft ferrite | Liquid steel | Amorphous glass only | Trapped carbon distorts the lattice.
@@ -72,6 +75,9 @@ T: Polymorphism | The ability of a material to take different crystal structures
 SUM: Bonding type sets strength and conductivity.
 SUM: Lattice structure sets packing, slip and anisotropy.
 SUM: FCC and HCP have the same packing fraction but different ductility because of slip-system geometry.
+EV: established | Atoms bond through ionic, covalent, metallic and van der Waals interactions, and their arrangement into crystal lattices determines density, slip systems, cleavage and much more
+SRC: OpenStax, University Physics Volume 3, section 9.3 "Bonding in Crystalline Solids" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-3-bonding-in-crystalline-solids
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the coordination number of BCC? | 8.
 Q: Why are FCC metals typically ductile? | They have 12 slip systems on close-packed planes.
 M1#physics-u45-02-q1: Ionic solids are usually: | Brittle and insulating | Ductile and conducting | Soft | Magnetic | Fixed ion arrangement.
@@ -112,6 +118,9 @@ T: Precipitation hardening | Strengthening by fine particles that pin dislocatio
 SUM: No crystal is perfect, and defects control diffusion, strength, colour and conductivity.
 SUM: Dislocations make metals ductile and explain why they deform at low stresses.
 SUM: Anything that impedes dislocation motion strengthens metals.
+EV: established | Dislocations, in particular, explain why metals deform at stresses thousands of times lower than perfect-crystal theory predicts
+SRC: OpenStax, University Physics Volume 1, section 12.4 "Elasticity and Plasticity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What is a Burgers vector? | The vector describing the magnitude and direction of lattice distortion caused by a dislocation.
 Q: How does precipitation hardening work? | Fine precipitates obstruct dislocation motion.
 M1#physics-u45-03-q1: Schmid factor is maximal (0.5) when: | φ = λ = 45° | φ = 0° | λ = 90° | φ = 90° | cos 45° cos 45°.
@@ -151,6 +160,9 @@ T: Kirkendall | Marker movement and voids caused by unequal diffusion rates of t
 SUM: Diffusion follows Fick's laws with Arrhenius temperature dependence.
 SUM: Diffusion distances scale as √(Dt), so doubling the distance needs four times the time.
 SUM: Diffusion controls heat treatment, doping, corrosion and battery charging rates.
+EV: established | Atoms in solids move by hopping between sites, driven by random thermal motion and concentration gradients
+SRC: OpenStax, College Physics 2e, section 12.7 "Molecular Transport Phenomena: Diffusion, Osmosis, and Related Processes" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: Why is interstitial diffusion faster than substitutional? | Interstitial atoms don't need a vacancy next to them and have lower activation energies.
 Q: What is the Kirkendall effect? | Marker movement and voids caused by unequal diffusion rates of two species.
 M1#physics-u45-04-q1: Diffusion length scales as: | √(Dt) | Dt | D/t | t^{2} | Random walk.
@@ -188,6 +200,9 @@ T: Pearlite | Alternating layers of ferrite and cementite formed from austenite 
 SUM: Phase diagrams map which phases are stable at each temperature and composition.
 SUM: The lever rule gives phase fractions and the phase rule counts degrees of freedom.
 SUM: Phase diagrams describe equilibrium, so fast processing can produce structures not on the diagram.
+EV: established | Phase diagrams map which phases are stable at each temperature and composition
+SRC: OpenStax, University Physics Volume 2, section 1.5 "Phase Changes" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What is a eutectic? | A composition where liquid transforms directly into two solid phases at the lowest melting temperature.
 Q: What is pearlite? | Alternating layers of ferrite and cementite formed from austenite at the eutectoid.
 M1#physics-u45-05-q1: The eutectoid temperature in steel is: | 727 °C | 1538 °C | 912 °C | 183 °C | γ → α + Fe_{3}C.
@@ -225,6 +240,9 @@ T: TTT | Time-temperature-transformation diagrams showing transformation progres
 SUM: Phase transformations proceed by nucleation and growth or by shear.
 SUM: Their kinetics, captured in TTT diagrams, set microstructures.
 SUM: Larger undercooling doesn't always speed transformation because diffusion becomes too slow at low temperature.
+EV: established | Phase transformations change a material's structure: solidification, precipitation, eutectoid reactions and martensitic changes
+SRC: OpenStax, University Physics Volume 2, section 1.5 "Phase Changes" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What is martensite? | A hard, metastable phase formed by diffusionless shear transformation during rapid quenching.
 Q: Why is heterogeneous nucleation easier? | Surfaces reduce the interfacial energy cost, lowering the barrier.
 M1#physics-u45-06-q1: The critical nucleus radius shrinks with: | Greater undercooling | Higher surface energy | Higher temperature | Less driving force | |ΔG_{v}| grows.
@@ -266,6 +284,10 @@ T: Fatigue | Crack growth under cyclic stresses below yield, the cause of most m
 SUM: Stiffness, strength, ductility and toughness are distinct properties.
 SUM: Fracture and fatigue often control real failures.
 SUM: A strong material isn't necessarily tough, as glass shatters from small flaws.
+EV: established | Mechanical properties describe how materials respond to forces: stiffness, strength, ductility, hardness, toughness and resistance to fatigue and creep
+SRC: OpenStax, University Physics Volume 1, section 12.3 "Stress, Strain, and Elastic Modulus" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus
+SRC: OpenStax, University Physics Volume 1, section 12.4 "Elasticity and Plasticity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What is fracture toughness? | A material's resistance to crack propagation, K_{IC}.
 Q: What is creep? | Slow, time-dependent plastic deformation under constant load, usually at high temperature.
 M1#physics-u45-07-q1: Young's modulus of steel is about: | 200 GPa | 2 GPa | 2000 GPa | 20 MPa | Stiff metal.
@@ -305,6 +327,10 @@ T: Wiedemann–Franz | The law that thermal to electrical conductivity ratio in 
 SUM: Phonons and electrons carry heat in solids.
 SUM: Heat capacity follows the Debye law at low temperature, and expansion comes from anharmonic bonds.
 SUM: Constrained thermal expansion creates large stresses, so expansion joints and matched materials prevent cracking.
+EV: established | Thermal properties describe how materials store heat, conduct it and change size with temperature
+SRC: OpenStax, University Physics Volume 2, section 1.3 "Thermal Expansion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What does the Wiedemann–Franz law state? | The ratio of thermal to electrical conductivity in metals is proportional to temperature.
 Q: Why does diamond conduct heat so well? | Stiff bonds and light atoms give fast phonons with little scattering.
 M1#physics-u45-08-q1: At low temperature, insulator heat capacity scales as: | T^{3} | T | constant | T^{−1} | Debye law.
@@ -340,6 +366,10 @@ T: Residual resistivity | The low-temperature resistivity of a metal from impuri
 SUM: Conductivity equals carrier density × charge × mobility.
 SUM: Band structure decides carrier density and scattering decides mobility.
 SUM: Semiconductors conduct better when hot while metals conduct worse.
+EV: established | Band structure, carrier density and scattering explain why copper conducts, silicon semiconducts and quartz insulates
+SRC: OpenStax, University Physics Volume 3, section 9.5 "Band Theory of Solids" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids
+SRC: OpenStax, University Physics Volume 2, section 9.3 "Resistivity and Resistance" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is Matthiessen's rule? | Total resistivity is the sum of contributions from independent scattering mechanisms.
 Q: Why does a semiconductor's resistivity fall with temperature? | More carriers are thermally excited across the band gap.
 M1#physics-u45-09-q1: Metal resistivity at low T is dominated by: | Impurities and defects | Phonons | Band gap | Superconductivity always | Residual resistivity.
@@ -378,6 +408,9 @@ T: Coercivity | The reverse field needed to reduce magnetisation to zero.
 SUM: Magnetism comes from electron spin and orbital moments.
 SUM: The exchange interaction produces spontaneous order in ferro-, ferri- and antiferromagnets.
 SUM: Ferromagnetism is a quantum effect, since classical dipole interactions are far too weak.
+EV: established | Materials respond to magnetic fields in different ways: weakly opposing (diamagnetism), weakly aligning (paramagnetism), or strongly ordering (ferro-, ferri- and antiferromagnetism)
+SRC: OpenStax, University Physics Volume 2, section 12.7 "Magnetism in Matter" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the Curie temperature? | The temperature above which a ferromagnet loses spontaneous magnetisation.
 Q: What is coercivity? | The reverse field needed to reduce magnetisation to zero.
 M1#physics-u45-10-q1: Diamagnetic susceptibility is: | Small and negative | Large positive | Zero | Infinite | All materials, weak.
@@ -417,6 +450,9 @@ T: Dispersion | The variation of refractive index with wavelength.
 SUM: Optical properties come from a material's electrons and band structure.
 SUM: Band gaps control absorption in semiconductors and insulators, while the plasma frequency controls reflection in metals.
 SUM: A material transparent in the visible can be opaque in UV or IR, so always specify wavelength.
+EV: established | A material's optical properties, how it absorbs, reflects, transmits and emits light, come from its electrons and their band structure
+SRC: OpenStax, University Physics Volume 3, section 9.5 "Band Theory of Solids" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: Why are metals shiny? | Free electrons reflect light below the plasma frequency.
 Q: Why is ruby red? | Cr^{3+} impurities absorb green and violet light.
 M1#physics-u45-11-q1: Silicon is transparent at: | 1.5 μm | 500 nm | 300 nm | 100 nm | Below its band gap energy.
@@ -456,6 +492,9 @@ T: Dielectric strength | The field a material withstands before breakdown.
 SUM: Dielectrics polarise in electric fields by several mechanisms.
 SUM: Permittivity, loss and breakdown strength define their applications.
 SUM: Permittivity is frequency-dependent because higher-frequency fields freeze out slower mechanisms.
+EV: established | Dielectrics are insulators that polarise in electric fields, storing energy and reducing field strength inside
+SRC: OpenStax, University Physics Volume 2, section 8.5 "Molecular Model of a Dielectric" | secondary | 2016 | https://openstax.org/books/university-physics-volume-2/pages/8-5-molecular-model-of-a-dielectric
+SRC: Griffiths D.J., Introduction to Electrodynamics, 4th edition, Cambridge University Press | secondary | 2017
 Q: What is a ferroelectric? | A material with spontaneous electric polarisation that can be switched by an applied field.
 Q: Why are high-k dielectrics used in transistors? | They give high capacitance with a thicker layer, reducing leakage current.
 M1#physics-u45-12-q1: Piezoelectric materials convert: | Mechanical stress to electric polarisation | Heat to light | Magnetism to heat | Light to sound only | And vice versa.
@@ -496,6 +535,9 @@ T: Einstein relation | D/μ = k_{B}T/e, linking diffusion coefficient and mobili
 SUM: Doping controls carrier type and density in semiconductors.
 SUM: The mass-action law np = n_{i}^{2} links electrons and holes.
 SUM: Dopant concentrations of parts per million change conductivity by orders of magnitude, so purity is critical.
+EV: established | Semiconductors have band gaps small enough that their conductivity can be controlled by temperature, doping, light and electric fields
+SRC: OpenStax, University Physics Volume 3, section 9.6 "Semiconductors and Doping" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping
+SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
 Q: What is an acceptor? | A dopant (like boron in silicon) that creates holes by accepting electrons from the valence band.
 Q: Why are GaN and SiC used in power electronics? | Wide band gaps give high breakdown fields and operation at high temperature.
 M1#physics-u45-13-q1: In n-type Si, majority carriers are: | Electrons | Holes | Ions | Phonons | Donors provide electrons.
@@ -535,6 +577,10 @@ T: Type II | Superconductors that allow partial flux penetration as vortices bet
 SUM: Superconductors have zero resistance and expel magnetic flux below a critical temperature.
 SUM: Cooper pairing explains conventional superconductors, while high-T_{c} mechanisms remain open.
 SUM: The Meissner effect distinguishes a superconductor from a perfect conductor.
+EV: established | Superconductors carry current with zero resistance and expel magnetic fields below a critical temperature
+SRC: OpenStax, University Physics Volume 3, section 9.8 "Superconductivity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-8-superconductivity
+SRC: OpenStax, College Physics 2e, section 34.6 "High-temperature Superconductors" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-6-high-temperature-superconductors
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the Meissner effect? | Expulsion of magnetic flux from a superconductor below T_{c}.
 Q: Why is the flux quantum h/2e? | The charge carriers are Cooper pairs with charge 2e.
 M1#physics-u45-14-q1: Type II superconductors allow: | Partial flux penetration as vortices | No flux ever | Only zero field | Ferromagnetism | Between H_{c1} and H_{c2}.
@@ -571,6 +617,9 @@ T: Eddy currents | Induced currents in cores whose loss grows with f^{2}t^{2}/ρ
 SUM: Soft magnets minimise loss for switching in transformers and motors.
 SUM: Hard magnets maximise stored energy, with NdFeB the strongest.
 SUM: Permanent magnets lose coercivity when hot and can be demagnetised.
+EV: established | Magnetic materials are engineered for specific jobs: soft magnets that switch easily in transformers and motors, hard magnets that hold strong fields in electric vehicles and wind turbines, and thin films that store data and sense fields
+SRC: OpenStax, College Physics 2e, section 22.2 "Ferromagnets and Electromagnets" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What does (BH)_{max} measure? | The maximum magnetic energy a permanent magnet can supply per unit volume.
 Q: Why are transformer cores laminated? | Thin insulated layers reduce eddy-current losses.
 M1#physics-u45-15-q1: The strongest commercial permanent magnets are: | NdFeB | Alnico | Ferrite | Iron | Neodymium magnets.
@@ -605,6 +654,9 @@ T: Auxetic | A material with negative Poisson's ratio that gets wider when stret
 SUM: Metamaterials get their properties from sub-wavelength structure.
 SUM: They enable negative refraction, cloaking and flat optics.
 SUM: Most cloaks work only at narrow bands and specific angles, and losses limit performance.
+EV: established | Metamaterials are engineered structures whose properties come from their designed architecture rather than chemistry
+SRC: OpenStax, University Physics Volume 3, section 1.3 "Refraction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is a metasurface? | A thin layer of sub-wavelength scatterers that imposes designed phase and amplitude changes on waves.
 Q: What is an auxetic material? | One with a negative Poisson's ratio: it gets wider when stretched.
 M1#physics-u45-16-q1: Negative refraction requires: | ε < 0 and μ < 0 | ε > 0 only | μ = 0 | Very high temperature | Double-negative medium.
@@ -642,6 +694,9 @@ T: Chirality | How a graphene sheet is rolled, deciding whether a carbon nanotub
 SUM: At the nanoscale, surfaces and quantum confinement dominate properties.
 SUM: Smaller quantum dots have wider gaps and emit bluer light.
 SUM: Nano doesn't automatically mean better, since agglomeration, defects and toxicity can undermine performance.
+EV: established | Nanostructured materials have features between about 1 and 100 nm, where surface effects and quantum confinement change properties dramatically
+SRC: OpenStax, University Physics Volume 3, section 7.4 "The Quantum Particle in a Box" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/7-4-the-quantum-particle-in-a-box
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: Why do quantum dots change colour with size? | Quantum confinement widens the band gap as size shrinks.
 Q: What determines whether a carbon nanotube is metallic? | Its chirality (how the graphene sheet is rolled).
 M1#physics-u45-17-q1: Surface-to-volume ratio scales as: | 1/r | r | r^{2} | constant | Smaller particles, more surface.
@@ -681,6 +736,10 @@ T: Lattice mismatch | f = (a_{film} − a_{sub})/a_{sub}, which causes strain an
 SUM: Deposition method and growth mode control film structure.
 SUM: Mismatch strain and stress decide film quality and adhesion.
 SUM: Film properties can differ greatly from bulk values.
+EV: established | Thin films, layers from a few atoms to several micrometres thick, give surfaces new functions: anti-reflection, hardness, corrosion protection, conductivity and the active layers of chips, solar cells and displays
+SRC: OpenStax, University Physics Volume 3, section 3.4 "Interference in Thin Films" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/3-4-interference-in-thin-films
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What makes ALD special? | Self-limiting surface reactions give atomic-level thickness control and conformal coating.
 Q: What is Stranski–Krastanov growth? | Layer-by-layer growth followed by island formation, used to make quantum dots.
 M1#physics-u45-18-q1: MBE requires: | Ultra-high vacuum | Atmospheric pressure | Liquid solvents | No substrate | Atomic beams.
@@ -717,6 +776,9 @@ T: Metallic glasses | Amorphous metals with very high strength and elasticity an
 SUM: Amorphous solids have short-range but no long-range order.
 SUM: The glass transition is a kinetic freezing of the liquid that depends on cooling rate.
 SUM: Glass is not a slow-flowing liquid at room temperature.
+EV: established | Amorphous materials lack long-range crystalline order while keeping short-range order between neighbouring atoms
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is the glass transition temperature? | The temperature where a supercooled liquid's viscosity becomes so high it behaves as a solid (~10^{12} Pa s).
 Q: Why are metallic glasses strong? | No grain boundaries or dislocations to allow easy plastic flow.
 M1#physics-u45-19-q1: Amorphous materials' diffraction patterns show: | Broad halos | Sharp Bragg peaks | Nothing | Single spots | No long-range order.
@@ -754,6 +816,9 @@ T: Osseointegration | Direct structural and functional connection between living
 SUM: Biomaterials must meet mechanical needs while being biocompatible and durable in the body.
 SUM: Stiffer isn't better in implants because mismatch with bone causes stress shielding.
 SUM: Surface roughness, chemistry and porosity guide cell attachment and osseointegration.
+EV: established | Biomaterials are materials designed to interact with the body: implants, prosthetics, scaffolds and drug-delivery systems
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
+SRC: Hobbie R.K. and Roth B.J., Intermediate Physics for Medicine and Biology, 5th edition, Springer | secondary | 2015
 Q: What is osseointegration? | Direct structural and functional connection between living bone and an implant surface.
 Q: Why is hydroxyapatite used as a coating? | It is chemically similar to bone mineral and promotes bone bonding.
 M1#physics-u45-20-q1: Nitinol stents use: | Superelasticity and shape memory | Magnetism | Biodegradation | Piezoelectricity | Ni–Ti alloy.
@@ -793,6 +858,9 @@ T: Electrochromic | Changing colour or tint when a voltage is applied.
 SUM: Smart materials couple mechanical, thermal, electrical, magnetic and optical responses for sensing and actuation.
 SUM: Piezoelectrics are fast with small strain, while SMAs give large strain but are slow.
 SUM: Every smart material involves trade-offs and none is best at everything.
+EV: established | Smart materials change a property, such as shape, colour, stiffness or electrical output, in a controlled way in response to stimuli like stress, temperature, light or fields
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What is a magnetorheological fluid? | A suspension whose viscosity increases sharply in a magnetic field.
 Q: What do electrochromic windows do? | Change tint when a voltage is applied, controlling light and heat.
 M1#physics-u45-21-q1: Piezoelectric actuators are known for: | Fast response, small strain | Huge strain, slow | No response | Only heating | ~0.1% strain.
@@ -829,6 +897,9 @@ T: Detwinning | Reorientation of twinned martensite under stress without permane
 SUM: Reversible martensitic transformation gives shape memory on heating and superelasticity under load.
 SUM: Transformation stress rises with temperature according to the Clausius–Clapeyron relation.
 SUM: SMA transformation temperatures are very composition-sensitive.
+EV: established | These effects come from a reversible martensitic phase transformation
+SRC: OpenStax, University Physics Volume 1, section 12.4 "Elasticity and Plasticity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What is superelasticity? | Large, recoverable strain due to stress-induced martensite that reverts on unloading above A_{f}.
 Q: How does the shape-memory effect work? | Deformed martensite reverts to austenite on heating, recovering the original shape.
 M1#physics-u45-22-q1: The NiTi high-temperature phase is: | Austenite (B2 cubic) | Martensite | Ferrite | Amorphous | Parent phase.
@@ -866,6 +937,9 @@ T: Shock compression | Using gas guns or lasers to reach TPa pressures for nanos
 SUM: Extreme pressures, temperatures, radiation and strain rates create new phases and failure modes.
 SUM: Experiments with anvils, shocks and irradiation map these extremes.
 SUM: Many high-pressure phases are unstable at ambient conditions.
+EV: established | Extreme pressures, temperatures, radiation and strain rates transform materials, creating new phases and revealing fundamental physics
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
+SRC: Lowrie W., Fundamentals of Geophysics, 2nd edition, Cambridge University Press | secondary | 2007
 Q: How is pressure measured in a diamond anvil cell? | From the shift of ruby fluorescence lines (or Raman of diamond).
 Q: What does dpa measure? | Displacements per atom, the average number of times each atom is knocked from its site by radiation.
 M1#physics-u45-23-q1: Hydride superconductors like LaH_{10} need: | Megabar pressures | Ambient conditions | Vacuum | Liquid helium only | ~170 GPa.
@@ -907,6 +981,9 @@ T: Fractography | SEM imaging of fracture surfaces, for example to find fatigue 
 SUM: No single technique tells the whole story.
 SUM: Complementary methods should be matched to scale, depth and sensitivity.
 SUM: Sample preparation can create artefacts, so its effects must always be considered.
+EV: established | Characterisation techniques probe materials from atomic to macroscopic scales
+SRC: OpenStax, University Physics Volume 3, section 4.6 "X-Ray Diffraction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/4-6-x-ray-diffraction
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What does atom probe tomography do? | Field-evaporates atoms from a sharp tip to reconstruct 3D compositional maps atom by atom.
 Q: Why use X-ray computed tomography in materials science? | To see internal pores, cracks and structure in 3D non-destructively.
 M1#physics-u45-24-q1: Fatigue striations are observed with: | SEM fractography | XRD | DSC | Hall measurements | Fracture surface imaging.

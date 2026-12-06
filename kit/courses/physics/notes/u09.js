@@ -28,6 +28,9 @@ T: Ultimate tensile strength | The maximum engineering stress on the stress–st
 SUM: Stress is internal force per unit area; strain is the fractional deformation it produces.
 SUM: Describing materials by stress and strain makes results independent of the sample's size.
 SUM: Strain has no units, so percentages are common.
+EV: established | Stress is internal force per unit area; strain is the fractional deformation it produces.
+SRC: OpenStax, University Physics Volume 1, section 12.3 "Stress, Strain, and Elastic Modulus" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
 Q: Why use stress and strain instead of force and extension? | They describe the material itself, independent of the sample's dimensions.
 Q: What is the ultimate tensile strength? | The maximum stress a material can withstand in tension before necking and failure.
 M1#physics-u09-01-q1: Stress has units of: | Pa | N | m | None | Force per area.
@@ -55,6 +58,9 @@ T: Searle's method | Measuring a test wire's extension beside a reference wire t
 SUM: Young's modulus is the ratio of tensile stress to tensile strain in the linear elastic region.
 SUM: It measures a material's stiffness, regardless of how strong it is.
 SUM: In Searle's method the wire diameter, squared, usually dominates the uncertainty.
+EV: established | Young's modulus is the ratio of tensile stress to tensile strain in the linear elastic region.
+SRC: OpenStax, University Physics Volume 1, section 12.3 "Stress, Strain, and Elastic Modulus" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What does Young's modulus measure? | A material's stiffness in tension: stress per unit strain in the elastic region.
 Q: Why use a reference wire in Searle's method? | To cancel effects of temperature changes and support movement.
 M1#physics-u09-02-q1: Which has the highest Young's modulus? | Diamond | Steel | Rubber | Aluminium | ~1000 GPa.
@@ -85,6 +91,9 @@ T: Torsion | Twisting, such as of a shaft or spring wire, which is resisted by t
 SUM: The shear modulus relates shear stress to shear strain: how a material resists being skewed.
 SUM: Liquids have G = 0, so they can't resist static shear and S-waves don't pass through them.
 SUM: Shear strain is an angle in radians, not a fractional length change.
+EV: established | The shear modulus relates shear stress to shear strain: how a material resists being skewed.
+SRC: OpenStax, University Physics Volume 1, section 12.3 "Stress, Strain, and Elastic Modulus" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
 Q: Why can't S-waves travel through liquid? | Liquids have zero shear modulus.
 Q: How is G related to E for an isotropic material? | G = E/(2(1 + ν)).
 M1#physics-u09-03-q1: Torsional stiffness of a solid shaft scales with radius as: | r^{4} | r^{2} | r | r^{3} | Polar moment of area ∝ r^{4}.
@@ -115,6 +124,9 @@ T: Compressibility | β = 1/K, the inverse of the bulk modulus.
 SUM: The bulk modulus measures resistance to uniform compression: pressure per fractional change in volume.
 SUM: It sets the speed of sound in fluids, c = √(K/ρ).
 SUM: A gas's bulk modulus is p when compressed isothermally and γp adiabatically.
+EV: established | The bulk modulus measures resistance to uniform compression: pressure per fractional change in volume.
+SRC: OpenStax, University Physics Volume 1, section 12.3 "Stress, Strain, and Elastic Modulus" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
 Q: Define bulk modulus. | The ratio of pressure change to fractional volume decrease, K = −Δp/(ΔV/V).
 Q: Why did Newton's speed of sound in air come out too low? | He assumed isothermal compression; sound is adiabatic, with K = γp.
 M1#physics-u09-04-q1: Speed of sound in a medium depends on: | √(K/ρ) | K/ρ | ρ/K | Kρ | c = √(modulus/density).
@@ -144,6 +156,9 @@ T: Limit of proportionality | The point up to which extension stays proportional
 SUM: Hooke's law states that extension is proportional to the applied force, up to the limit of proportionality.
 SUM: It holds because interatomic forces near equilibrium behave like springs.
 SUM: Rubber doesn't obey Hooke's law beyond small strains; its stiffness comes from entropy.
+EV: established | Hooke's law states that extension is proportional to the applied force, up to the limit of proportionality.
+SRC: OpenStax, College Physics 2e, section 16.1 "Hooke’s Law: Stress and Strain Revisited" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-1-hookes-law-stress-and-strain-revisited
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: State Hooke's law. | Extension is proportional to force, F = kx, up to the limit of proportionality.
 Q: Why do most solids obey Hooke's law for small strains? | Interatomic potentials are approximately quadratic near equilibrium.
 M1#physics-u09-05-q1: Two springs (k each) in parallel have total stiffness: | 2k | k/2 | k | k^{2} | Parallel springs share the load.
@@ -178,6 +193,9 @@ T: Annealing | Heating that lets dislocations rearrange, softening the metal.
 SUM: Elastic deformation is reversible; plastic deformation is permanent, carried by dislocations.
 SUM: Ductile materials deform plastically a lot before breaking; brittle ones break with little plastic deformation.
 SUM: The elastic limit and the limit of proportionality are different.
+EV: established | Elastic deformation is reversible; plastic deformation is permanent, carried by dislocations.
+SRC: OpenStax, University Physics Volume 1, section 12.4 "Elasticity and Plasticity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: What carries plastic deformation in metals? | The movement of dislocations.
 Q: What is work hardening? | Strengthening by plastic deformation, as dislocations multiply and tangle.
 M1#physics-u09-06-q1: Annealing a metal makes it: | Softer and more ductile | Harder and more brittle | Stiffer | Denser | Dislocations rearrange and annihilate.
@@ -206,6 +224,9 @@ T: Auxetic | Having a negative Poisson's ratio, so the material gets fatter when
 SUM: Poisson's ratio is the ratio of sideways contraction strain to lengthwise extension strain.
 SUM: For isotropic materials it lies between −1 and 0.5, and ν = 0.5 means no volume change.
 SUM: Auxetic materials have negative ν and get fatter when stretched.
+EV: established | Poisson's ratio is the ratio of sideways contraction strain to lengthwise extension strain.
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: Define Poisson's ratio. | Minus the ratio of lateral strain to axial strain.
 Q: Why is cork good for bottle stoppers? | Its Poisson's ratio is near zero, so it doesn't bulge sideways when compressed.
 M1#physics-u09-07-q1: A material with ν = 0.5 is: | Incompressible | Auxetic | Rigid | Brittle | Volume conserved.
@@ -240,6 +261,9 @@ T: Hysteresis | A difference between loading and unloading curves; the enclosed 
 SUM: Work done deforming a material elastically is stored as elastic potential energy.
 SUM: The energy stored is ½Fx, not F × x, because the force grows from zero.
 SUM: Stored strain energy drives fractures and earthquakes.
+EV: established | Work done deforming a material elastically is stored as elastic potential energy.
+SRC: OpenStax, College Physics 2e, section 16.5 "Energy and the Simple Harmonic Oscillator" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/16-5-energy-and-the-simple-harmonic-oscillator
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
 Q: What is the elastic energy per unit volume? | ½σε = σ^{2}/(2E).
 Q: What does the area of a hysteresis loop represent? | Energy dissipated per cycle as heat.
 M1#physics-u09-08-q1: Doubling a spring's extension multiplies its stored energy by: | 4 | 2 | 8 | √2 | ∝ x^{2}.
@@ -269,6 +293,9 @@ T: Second moment of area | I, the geometric property of a section that sets bend
 SUM: When a beam bends, one side stretches and the other compresses, with a neutral axis between.
 SUM: Depth matters most, so I-beams put material far from the neutral axis.
 SUM: Hollow tubes are almost as stiff in torsion as solid rods but much lighter.
+EV: established | When a beam bends, one side stretches and the other compresses, with a neutral axis between.
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume II, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/II_toc.html
 Q: Why are I-beams efficient? | They place most material far from the neutral axis, maximising I for their mass.
 Q: Where is the stress largest in a twisted solid shaft? | At the outer surface.
 M1#physics-u09-09-q1: Doubling a rectangular beam's depth multiplies its bending stiffness by: | 8 | 2 | 4 | 16 | I ∝ h^{3}.
@@ -302,6 +329,9 @@ T: Simply supported | A beam resting on supports at both ends.
 SUM: Engineers predict beam sag using the Euler–Bernoulli beam equation.
 SUM: Deflection depends strongly on span: doubling it can increase sag sixteen-fold.
 SUM: Beam theory assumes small deflections and slender beams.
+EV: established | Engineers predict beam sag using the Euler–Bernoulli beam equation.
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume II, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/II_toc.html
 Q: How does a cantilever's tip deflection depend on its length? | ∝ L^{3} for a point load at the tip.
 Q: How do atomic force microscopes measure forces? | From the tiny deflection of a cantilever, F = kδ.
 M1#physics-u09-10-q1: Doubling the span of a uniformly loaded beam increases sag by: | 16 | 4 | 8 | 2 | ∝ L^{4}.
@@ -333,6 +363,9 @@ T: Diamond anvil cells | Devices that reach pressures above 300 GPa.
 SUM: Materials under pressure compress, and their structure can change.
 SUM: Hoop stress is twice axial stress, so overpressured pipes split lengthwise.
 SUM: Thin-wall formulas only work when t is much less than r.
+EV: established | Materials under pressure compress, and their structure can change.
+SRC: OpenStax, University Physics Volume 1, section 12.3 "Stress, Strain, and Elastic Modulus" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: Why do pressurised pipes split along their length? | The hoop stress is twice the axial stress.
 Q: Why is Earth's inner core solid? | The enormous pressure raises iron's melting point above the core temperature.
 M1#physics-u09-11-q1: For a thin sphere and cylinder of the same r, t and p, the sphere's stress is: | Half the cylinder's hoop stress | Twice | Equal | Zero | pr/2t vs pr/t.
@@ -365,6 +398,9 @@ T: Griffith's theory | A crack grows when the elastic energy released exceeds th
 SUM: Materials fail by yielding, fracture, buckling or fatigue.
 SUM: Real materials break far below their theoretical strength because tiny flaws concentrate stress.
 SUM: Brittle materials such as concrete are much stronger in compression than in tension.
+EV: established | Materials fail by yielding, fracture, buckling or fatigue.
+SRC: OpenStax, University Physics Volume 1, section 12.4 "Elasticity and Plasticity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
 Q: Why are real materials weaker than theory predicts? | Flaws and cracks concentrate stress.
 Q: What does the Euler buckling formula predict? | The critical compressive load at which a slender column buckles, ∝ EI/L^{2}.
 M1#physics-u09-12-q1: Aircraft windows have rounded corners to: | Reduce stress concentration | Improve the view | Save weight | Let in more light | Sharp corners concentrate stress.
@@ -399,6 +435,9 @@ T: Relaxation time | τ = η/E for a Maxwell material, the time for stress to fa
 SUM: Viscoelastic materials behave partly like elastic solids and partly like viscous fluids.
 SUM: Their response depends on how fast and how long you load them.
 SUM: Whether a material counts as solid or liquid depends on the timescale compared with its relaxation time.
+EV: established | Viscoelastic materials behave partly like elastic solids and partly like viscous fluids.
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
 Q: What is creep? | Gradual increase of strain under constant stress.
 Q: Why does the mantle behave as a solid for earthquakes but a fluid for plate tectonics? | Its relaxation time is long: short loading gives an elastic response, long loading lets it flow.
 M1#physics-u09-13-q1: Which is a viscoelastic material? | Silly putty | Steel at room temperature | Water | Diamond | Elastic bounce, viscous flow.
@@ -433,6 +472,9 @@ T: Anisotropy | Dependence of properties on direction, as in single crystals and
 SUM: In crystals, elastic properties depend on direction because atoms are arranged in regular lattices.
 SUM: Crystal symmetry reduces the stiffness tensor from 81 components to as few as 3 independent constants.
 SUM: Isotropic formulas don't apply to single crystals.
+EV: established | In crystals, elastic properties depend on direction because atoms are arranged in regular lattices.
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
 Q: How many independent elastic constants does a cubic crystal have? | Three.
 Q: Why do polycrystalline metals appear isotropic? | Many randomly oriented grains average out the directional differences.
 M1#physics-u09-14-q1: An isotropic material needs how many independent elastic constants? | 2 | 1 | 3 | 21 | e.g. E and ν.
@@ -466,6 +508,9 @@ T: Phonons | Quantised lattice vibrations that carry heat and sound in crystals.
 SUM: Solids carry compressional (P), shear (S) and surface waves.
 SUM: Their speeds depend on the elastic moduli and density, which is how seismology maps Earth's interior.
 SUM: The S-wave shadow showed Earth's outer core is liquid.
+EV: established | Solids carry compressional (P), shear (S) and surface waves.
+SRC: Stein S. and Wysession M., An Introduction to Seismology, Earthquakes, and Earth Structure, Blackwell | secondary | 2003
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
 Q: Why can't S-waves pass through Earth's outer core? | It's liquid, and liquids have zero shear modulus.
 Q: How is the distance to an earthquake found? | From the delay between P- and S-wave arrivals.
 M1#physics-u09-15-q1: Which seismic waves arrive first? | P-waves | S-waves | Love waves | Rayleigh waves | Fastest.
@@ -496,6 +541,9 @@ T: Traction | The force per area on a surface with normal n, t_i = σ_ij n_j.
 SUM: The force on a small surface depends on its orientation, so stress needs a tensor.
 SUM: The stress tensor is symmetric, with 6 independent components.
 SUM: Uniaxial tension still produces shear stress on planes at 45°.
+EV: established | The force on a small surface depends on its orientation, so stress needs a tensor.
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume II, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/II_toc.html
 Q: What does σ_{ij} mean? | The i-component of force per unit area on a surface whose normal points along j.
 Q: Why is the stress tensor symmetric? | Otherwise a small element would have unbalanced torque and infinite angular acceleration.
 M1#physics-u09-16-q1: How many independent components does the stress tensor have? | 6 | 9 | 3 | 81 | Symmetric 3 × 3.
@@ -528,6 +576,9 @@ T: Finite element method | Dividing a body into elements, approximating displace
 SUM: Continuum mechanics treats solids and fluids as continuous media described by fields.
 SUM: It provides the general framework from which elasticity, fluid dynamics and plasticity follow.
 SUM: Balance laws are universal; constitutive laws are not, and most modelling errors come from the wrong material model.
+EV: established | Continuum mechanics treats solids and fluids as continuous media described by fields.
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
+SRC: Landau L.D. and Lifshitz E.M., Fluid Mechanics, 2nd edition, Pergamon | secondary | 1987
 Q: What is the continuum hypothesis? | Matter is treated as continuous, with smoothly varying fields, at scales much larger than atomic.
 Q: What does a constitutive law describe? | How a specific material responds: the relation between stress and strain or strain rate.
 M1#physics-u09-17-q1: The finite element method is used to: | Solve continuum problems numerically | Measure stress | Make materials | Count atoms | Discretised PDEs.
@@ -560,6 +611,9 @@ T: Imperfection-sensitive | Describing structures, such as thin shells, whose bu
 SUM: A structure is stable if small disturbances die away and unstable if they grow.
 SUM: Stable equilibrium is a minimum of potential energy, which can flatten and disappear as the load rises.
 SUM: Real structures with imperfections buckle below the ideal load, so safety factors matter.
+EV: established | A structure is stable if small disturbances die away and unstable if they grow.
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
+SRC: Strogatz S.H., Nonlinear Dynamics and Chaos, 2nd edition, Westview Press | secondary | 2015
 Q: What is the Considère criterion? | Necking begins when the slope of the true stress–strain curve equals the true stress.
 Q: Why do real shells buckle below their theoretical load? | Small imperfections greatly reduce the critical load.
 M1#physics-u09-18-q1: Stable equilibrium corresponds to: | A minimum of potential energy | A maximum | A saddle point | Zero energy | Small disturbances return.
@@ -593,6 +647,9 @@ T: Endurance limit | A stress amplitude below which steels don't fail by fatigue
 SUM: Repeated loading well below a material's strength can grow cracks until a part fails.
 SUM: Fracture mechanics predicts how cracks grow and when they become critical.
 SUM: A part can pass a static strength test and still fail by fatigue in service.
+EV: established | Repeated loading well below a material's strength can grow cracks until a part fails.
+SRC: Callister W.D. and Rethwisch D.G., Materials Science and Engineering: An Introduction, 10th edition, Wiley | secondary | 2018
+SRC: Landau L.D. and Lifshitz E.M., Theory of Elasticity, 3rd edition, Pergamon | secondary | 1986
 Q: What is the endurance limit? | The stress amplitude below which a material (like steel) can survive indefinitely many cycles.
 Q: What does fracture toughness K_{IC} measure? | A material's resistance to fast crack propagation.
 M1#physics-u09-19-q1: Fatigue failure is caused by: | Repeated cyclic loading | A single overload | Corrosion only | High temperature only | Cracks grow cycle by cycle.

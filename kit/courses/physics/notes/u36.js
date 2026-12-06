@@ -32,6 +32,9 @@ T: Einstein relations | Relations linking the A and B coefficients of absorption
 SUM: Photonic devices rely on absorption, spontaneous emission and stimulated emission, with E = hf.
 SUM: In equilibrium absorption beats stimulated emission, so gain needs a population inversion created by pumping.
 SUM: A two-level system cannot reach steady-state inversion by optical pumping.
+EV: established | Light and matter exchange energy by absorption, spontaneous emission and stimulated emission
+SRC: OpenStax, University Physics Volume 3, section 8.6 "Lasers" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is the photon energy in eV at wavelength λ in nm? | E ≈ 1240/λ.
 Q: What property makes stimulated emission special? | The emitted photon is identical in frequency, phase, direction and polarisation to the stimulating photon.
 M1#physics-u36-01-q1: Net optical gain requires: | Population inversion | Thermal equilibrium | Only spontaneous emission | A wider band gap | More atoms must be in the upper level.
@@ -68,6 +71,9 @@ T: Auger | Recombination giving energy to a third carrier, a cause of LED droop.
 SUM: Semiconductors emit light when conduction-band electrons recombine with valence-band holes.
 SUM: The band gap sets the colour: λ ≈ 1240/E_{g}(eV) nm.
 SUM: Silicon is a poor light emitter because its gap is indirect, not because its gap is the wrong size.
+EV: established | Semiconductors emit light when electrons in the conduction band recombine with holes in the valence band, and the band gap sets the colour
+SRC: OpenStax, University Physics Volume 3, section 9.5 "Band Theory of Solids" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: Why is GaAs a good light emitter but Si is not? | GaAs has a direct gap; Si's is indirect, needing a phonon for each photon.
 Q: What causes LED efficiency droop at high current? | Mainly Auger recombination, plus carrier leakage.
 M1#physics-u36-02-q1: A semiconductor with E_{g} = 1.9 eV emits about: | 650 nm | 450 nm | 1550 nm | 250 nm | 1240/1.9.
@@ -110,6 +116,10 @@ T: VCSELs | Vertical-cavity surface-emitting lasers with circular beams, used in
 SUM: LEDs and laser diodes are forward-biased p–n junctions that turn current into light.
 SUM: LED efficiency is often limited by light extraction because high n traps light by total internal reflection.
 SUM: A laser diode adds an optical cavity so stimulated emission dominates above threshold.
+EV: established | LEDs and laser diodes are forward-biased p–n junctions that turn current into light
+SRC: OpenStax, University Physics Volume 3, section 9.5 "Band Theory of Solids" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids
+SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: How is white light made in most LEDs? | A blue InGaN chip excites a yellow phosphor; blue plus yellow looks white.
 Q: What is a VCSEL? | A vertical-cavity surface-emitting laser that emits perpendicular to the wafer.
 M1#physics-u36-03-q1: Below threshold a laser diode behaves like: | An LED | A photodiode | A resistor | A capacitor | Spontaneous emission dominates.
@@ -150,6 +160,10 @@ T: Shot noise | Noise current √(2eIΔf) that, with dark current and thermal no
 SUM: Photodetectors convert light into an electrical signal, balancing sensitivity, speed, noise and wavelength range.
 SUM: Responsivity rises with wavelength until photons no longer exceed the band gap.
 SUM: APD excess noise grows with gain, so more gain does not always mean better SNR.
+EV: established | Photodetectors convert light into an electrical signal
+SRC: OpenStax, University Physics Volume 3, section 6.2 "Photoelectric Effect" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect
+SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is the cutoff wavelength of silicon? | About 1.1 μm, set by its 1.12 eV band gap.
 Q: How does a SPAD detect single photons? | Biased above breakdown, one photo-electron triggers a self-sustaining avalanche that is then quenched.
 M1#physics-u36-04-q1: A photodiode with η = 1 at 1240 nm has responsivity: | 1 A W^{-1} | 0.5 A W^{-1} | 2 A W^{-1} | 1240 A W^{-1} | R = ηλ(μm)/1.24.
@@ -190,6 +204,9 @@ T: 16-QAM | A coherent format carrying 4 bits per symbol.
 SUM: Optical modulators impose information on light by changing its intensity, phase or polarisation.
 SUM: A Mach–Zehnder modulator converts phase into intensity via interference.
 SUM: Phase modulation alone changes no intensity; an interferometer is needed to see it on a simple detector.
+EV: established | Optical modulators impose information on light by changing its intensity, phase or polarisation at high speed
+SRC: OpenStax, University Physics Volume 3, section 1.7 "Polarization" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is V_{π}? | The voltage needed to shift the optical phase by π, switching an MZM from fully on to fully off.
 Q: Which effect do silicon modulators use? | The free-carrier plasma dispersion effect.
 M1#physics-u36-05-q1: The Pockels effect gives: | Δn ∝ E | Δn ∝ E^{2} | Δn ∝ 1/E | No change | It is linear in field.
@@ -228,6 +245,9 @@ T: Co-packaged optics | Transceivers placed next to switch chips to cut power in
 SUM: Photonic integrated circuits put lasers, waveguides, modulators, filters and detectors on a single chip.
 SUM: The choice of platform trades lasers, loss, speed and cost.
 SUM: Silicon cannot easily make its own lasers, so light sources are usually added from III–V materials.
+EV: established | Photonic integrated circuits put many optical components, such as lasers, waveguides, modulators, filters and detectors, on a single chip
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
+SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
 Q: What does an arrayed waveguide grating do? | It separates or combines many wavelength channels on a chip.
 Q: Why is silicon photonics attractive? | It uses mature CMOS fabrication for dense, low-cost, high-volume chips.
 M1#physics-u36-06-q1: A ring resonator's FSR falls if: | The ring gets larger | The wavelength increases | The group index falls | The ring shrinks | FSR ∝ 1/L.
@@ -265,6 +285,9 @@ T: Evanescent fields | Fields extending into the cladding that enable couplers a
 SUM: Waveguides confine light with a high-index core surrounded by lower-index cladding.
 SUM: A step-index fibre is single-mode when V < 2.405.
 SUM: A single-mode fibre is multimode at shorter wavelengths because V rises as λ falls.
+EV: established | Optical fibres and on-chip waveguides rely on a high-index core surrounded by lower-index cladding
+SRC: OpenStax, University Physics Volume 3, section 1.4 "Total Internal Reflection" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is the single-mode condition for a step-index fibre? | V < 2.405.
 Q: What is the evanescent field? | The part of a guided mode that decays exponentially into the cladding.
 M1#physics-u36-07-q1: Numerical aperture increases if: | Core–cladding index difference grows | Core radius shrinks | Wavelength grows | Cladding index rises | NA depends on n_{1}^{2} − n_{2}^{2}.
@@ -305,6 +328,9 @@ T: WDM | Wavelength-division multiplexing, carrying about 100 channels on one fi
 SUM: Fibre-optic communication sends data as light pulses through glass fibres across oceans and into homes.
 SUM: Silica fibre loss is only about 0.15–0.2 dB km^{-1} at 1550 nm, and dB values add.
 SUM: Amplifiers and DSP handle loss and dispersion, letting one fibre carry tens of terabits per second.
+EV: established | Low loss, enormous bandwidth and optical amplifiers make fibre the backbone of the internet
+SRC: OpenStax, College Physics 2e, section 25.4 "Total Internal Reflection" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/25-4-total-internal-reflection
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: Why is 1550 nm used for long-haul fibre? | Lowest loss (~0.2 dB/km) and erbium amplifiers work there.
 Q: What does WDM do? | It sends many wavelengths on one fibre, each carrying its own data channel.
 M1#physics-u36-08-q1: 30 dB of loss reduces power by: | 1000× | 30× | 100× | 3× | 10^{3}.
@@ -341,6 +367,9 @@ T: Phase matching | The condition needed for efficient conversion as waves stay 
 SUM: At high intensities a material's response is no longer proportional to the field, so new frequencies appear.
 SUM: χ^{(2)} processes need non-centrosymmetric crystals, while χ^{(3)} processes occur in all materials.
 SUM: Silica's tiny n_{2} matters greatly over kilometres of fibre.
+EV: established | At high intensities a material's response to light is no longer proportional to the field, so new frequencies appear
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: Which nonlinear order occurs in all materials? | Third order, χ^{(3)}.
 Q: What is a fibre soliton? | A pulse whose self-phase modulation balances dispersion, so it travels without changing shape.
 M1#physics-u36-09-q1: Second-harmonic generation requires: | A non-centrosymmetric crystal | Any glass | A metal | Vacuum | χ^{(2)} must be nonzero.
@@ -382,6 +411,9 @@ T: Coherence length | The length after which conversion reverses because waves d
 SUM: Frequency conversion uses nonlinear crystals to double, triple, sum and split photons.
 SUM: Conversion must conserve energy and momentum, so phase matching is essential.
 SUM: In the low-conversion limit SHG power scales with the square of input power.
+EV: established | Frequency conversion uses nonlinear crystals to make new colours of laser light
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What is quasi-phase matching? | Periodically reversing the crystal's nonlinear coefficient to reset the phase every coherence length.
 Q: How is a green laser pointer made? | An infrared diode pumps Nd:YVO_{4} at 1064 nm, and a KTP crystal doubles it to 532 nm.
 M1#physics-u36-10-q1: Doubling the input power to an SHG crystal (low efficiency) gives: | 4× the output | 2× | 8× | No change | P_{2ω} ∝ P_{ω}^{2}.
@@ -421,6 +453,9 @@ T: Time–bandwidth product | Δt Δf ≥ 0.441 for Gaussian pulses: short pulse
 SUM: Ultrafast lasers produce pulses lasting picoseconds to femtoseconds.
 SUM: Short pulses need broad bandwidth, and mode-locking brings that bandwidth into phase.
 SUM: Peak power can be enormous while average power is modest.
+EV: established | Mode-locking locks many cavity modes in phase so their interference produces a train of intense, brief pulses
+SRC: OpenStax, University Physics Volume 3, section 8.6 "Lasers" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What did chirped-pulse amplification solve? | It stretched pulses before amplification to avoid damaging peak intensities, then compressed them.
 Q: Why does a 10 fs pulse need a broad spectrum? | Time–bandwidth: short duration requires many frequencies.
 M1#physics-u36-11-q1: A 3 m cavity gives a repetition rate of: | 50 MHz | 100 MHz | 25 MHz | 3 GHz | c/(2L).
@@ -462,6 +497,9 @@ T: Frequency combs | A mode-locked laser's evenly spaced lines acting as an opti
 SUM: Femtosecond optics deals with how ultrashort pulses are measured, shaped and used.
 SUM: Even a few millimetres of glass reshape a pulse, so dispersion management is essential.
 SUM: Pulses must measure themselves because they are too fast for electronics.
+EV: established | Dispersion, chirp and nonlinear effects matter hugely for ultrashort pulses
+SRC: OpenStax, University Physics Volume 3, section 1.5 "Dispersion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/1-5-dispersion
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: How do frequency combs work as rulers? | Each line is at n × f_{rep} + f_{ceo}; measuring both pins every line's frequency.
 Q: What is pump–probe spectroscopy? | A pump pulse excites a system; a delayed probe pulse records its evolution.
 M1#physics-u36-12-q1: Shorter input pulses broaden in glass: | More | Less | Not at all | Only in vacuum | Broader spectra suffer more dispersion.
@@ -497,6 +535,9 @@ T: Hong–Ou–Mandel effect | Two identical photons entering a beam splitter fr
 SUM: Quantum optics treats light as photons with quantum states, revealing antibunching, squeezing and entanglement.
 SUM: Photon statistics, not just intensity, reveal the quantum nature of light.
 SUM: A very attenuated laser is not a single-photon source; it still has Poissonian statistics.
+EV: established | Quantum optics treats light as made of photons with quantum states, revealing antibunching, squeezing, entanglement and two-photon interference
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
+SRC: Foot C.J., Atomic Physics, Oxford University Press | secondary | 2005
 Q: What is g^{(2)}(0) for a perfect single-photon source? | 0.
 Q: What is the Hong–Ou–Mandel effect? | Two indistinguishable photons meeting at a 50:50 beam splitter always exit together.
 M1#physics-u36-13-q1: Laser light has photon statistics that are: | Poissonian | Sub-Poissonian | Super-Poissonian with g^{(2)} = 2 | Fixed number | Coherent states.
@@ -533,6 +574,9 @@ T: Purcell effect | Faster, directed emission when an emitter is placed in a cav
 SUM: Single-photon sources emit exactly one photon on demand, ideally indistinguishable from every other.
 SUM: Real sources trade purity, indistinguishability, efficiency and on-demand operation.
 SUM: Heralded sources are probabilistic, so multiplexing or a deterministic emitter is needed.
+EV: established | Single-photon sources are essential for quantum key distribution, photonic quantum computing and quantum networks
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
+SRC: Nielsen M.A. and Chuang I.L., Quantum Computation and Quantum Information, 10th anniversary edition, Cambridge University Press | secondary | 2010
 Q: What does heralding mean? | Detecting one photon of a pair to announce the presence of its partner.
 Q: What does the Purcell effect do? | A cavity enhances and directs an emitter's spontaneous emission.
 M1#physics-u36-14-q1: Indistinguishability is tested with: | Hong–Ou–Mandel interference | A power meter | An oscilloscope | A thermometer | Identical photons bunch.
@@ -571,6 +615,9 @@ T: Slow light | Near the band edge, group velocity can drop by 100×.
 SUM: Photonic crystals have periodic refractive index on the scale of the wavelength of light.
 SUM: Their band gaps let engineers mirror, trap, slow and steer light by design.
 SUM: A band gap appears only for wavelengths comparable to the period.
+EV: established | Photonic crystals have periodic refractive index on the scale of the wavelength of light, giving photons band structures and band gaps
+SRC: OpenStax, University Physics Volume 3, section 3.4 "Interference in Thin Films" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/3-4-interference-in-thin-films
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What causes structural colour in butterfly wings? | Photonic nanostructures that reflect particular wavelengths by interference.
 Q: What is a hollow-core fibre? | A fibre guiding light in an air core using a photonic band gap or anti-resonance.
 M1#physics-u36-15-q1: A fibre Bragg grating's reflected wavelength rises when it is: | Stretched | Cooled heavily | Removed | Painted | Strain increases Λ and changes n.
@@ -607,6 +654,9 @@ T: SERS | Surface-enhanced Raman scattering, boosting Raman signals by up to 10^
 SUM: Plasmonics uses electron oscillations at metal surfaces to squeeze light far below its wavelength.
 SUM: Gold nanospheres resonate near 520 nm, so transmitted light looks red.
 SUM: There is always a trade-off between confinement and propagation length because of metal losses.
+EV: established | Surface plasmons are collective oscillations of electrons at metal surfaces that squeeze light into regions far smaller than its wavelength
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
+SRC: Kittel C., Introduction to Solid State Physics, 8th edition, Wiley | secondary | 2005
 Q: What condition gives a localised plasmon resonance in a small sphere? | ε_{metal} = −2ε_{dielectric}.
 Q: How does SERS work? | Plasmonic hot spots greatly enhance the local field, boosting Raman signals.
 M1#physics-u36-16-q1: Surface plasmons can exist at the interface of: | A metal and a dielectric | Two glasses | Two vacuum regions | Two insulators of equal index | They need negative ε on one side.
@@ -644,6 +694,9 @@ T: Sagnac effect | A rotation-induced phase shift used in fibre-optic gyroscopes
 SUM: Optical sensors use light to measure temperature, strain, chemistry, rotation and pressure.
 SUM: They are immune to electromagnetic interference and can be multiplexed along a single fibre.
 SUM: FBGs respond to both strain and temperature, which must be separated.
+EV: established | Optical sensors are immune to electromagnetic interference and can be multiplexed along a single fibre
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
 Q: What effect does a fibre-optic gyroscope use? | The Sagnac effect: rotation changes the phase between counter-propagating beams.
 Q: Name an advantage of fibre sensors. | Immune to electromagnetic interference, intrinsically safe and multiplexable.
 M1#physics-u36-17-q1: Distributed acoustic sensing along a telecom fibre uses: | Rayleigh backscatter | LED emission | Photoelectric effect | Pair production | Phase changes in backscattered light.
@@ -680,6 +733,9 @@ T: Point clouds | Centimetre-accurate 3D maps produced by automotive lidar.
 SUM: Lidar measures distance by timing laser pulses or measuring frequency shifts of returning light.
 SUM: It guides self-driving cars, surveys forests, measures wind and maps the Moon.
 SUM: Fog, rain and dark surfaces reduce returns, so lidar complements radar and cameras.
+EV: established | Lidar measures distance by timing laser pulses or measuring frequency shifts of returning light
+SRC: OpenStax, University Physics Volume 3, section 8.6 "Lasers" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: Why use 1550 nm lidar? | Eye safety allows higher power, giving longer range, though detectors cost more.
 Q: What extra information does FMCW lidar give? | Velocity of each point, from the Doppler shift.
 M1#physics-u36-18-q1: Range resolution of 15 cm requires timing to about: | 1 ns | 1 ms | 1 μs | 1 s | Δt = 2ΔR/c.
@@ -719,6 +775,9 @@ T: Forward error correction | Coding that allows operation at raw BERs near 10^{
 SUM: Optical communications covers transmitters, channels, receivers and coding.
 SUM: Capacity depends on bandwidth and SNR.
 SUM: Increasing launch power does not raise capacity forever because fibre nonlinearity adds noise.
+EV: established | Optical communications moves information with light through transmitters, channels and receivers
+SRC: OpenStax, College Physics 2e, section 25.4 "Total Internal Reflection" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/25-4-total-internal-reflection
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
 Q: What is PAM4? | Four-level amplitude modulation, carrying 2 bits per symbol in direct detection links.
 Q: What is a passive optical network? | A fibre access network using passive splitters to share one fibre among many homes.
 M1#physics-u36-19-q1: 0 dBm is: | 1 mW | 0 W | 1 W | 10 mW | dBm is referenced to 1 mW.
@@ -759,6 +818,10 @@ T: Optical lattice clocks | Clocks reaching fractional uncertainties near 10^{-1
 SUM: Optical metrology uses light to measure length, shape, vibration and time with extraordinary precision.
 SUM: Since 1983 the metre is defined by fixing the speed of light.
 SUM: Air refractive index changes shift interferometer readings unless compensated.
+EV: established | Interferometers measure to fractions of a nanometre
+SRC: OpenStax, University Physics Volume 3, section 3.5 "The Michelson Interferometer" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/3-5-the-michelson-interferometer
+SRC: Hecht E., Optics, 5th edition, Pearson | secondary | 2017
+SRC: BIPM, The International System of Units (SI Brochure), 9th edition | standard | 2019 | https://www.bipm.org/en/publications/si-brochure
 Q: How far does a mirror move per fringe in a Michelson interferometer? | λ/2.
 Q: How is the metre defined? | By fixing the speed of light at 299 792 458 m s^{-1}; the metre is the distance light travels in 1/299 792 458 s.
 M1#physics-u36-20-q1: Ellipsometry measures: | Thin-film thickness and optical constants | Temperature only | Radio signals | Magnetic fields | From polarisation changes on reflection.
@@ -795,6 +858,9 @@ T: Thermo-optic | Phase shifting by heating, with dn/dT ≈ 1.8 × 10^{-4} K^{-1
 SUM: Silicon photonics builds optical circuits in silicon using the same foundries that make computer chips.
 SUM: Silicon's high index gives tight confinement but it is transparent only above ~1.1 μm.
 SUM: It trades material limits for the scale and cost of CMOS manufacturing.
+EV: established | Silicon photonics builds optical circuits in silicon using the same foundries that make computer chips
+SRC: Saleh B.E.A. and Teich M.C., Fundamentals of Photonics, 3rd edition, Wiley | secondary | 2019
+SRC: Sze S.M. and Ng K.K., Physics of Semiconductor Devices, 3rd edition, Wiley | secondary | 2007
 Q: Why are germanium detectors used in silicon photonics? | Ge absorbs telecom wavelengths and can be grown on silicon.
 Q: What is SOI? | Silicon-on-insulator: a thin silicon layer on buried oxide, forming high-contrast waveguides.
 M1#physics-u36-21-q1: Silicon modulators usually rely on: | Carrier depletion (plasma dispersion) | The Pockels effect | Electron-beam lithography | Stimulated emission | Silicon lacks χ^{(2)}.

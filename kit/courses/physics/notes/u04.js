@@ -24,6 +24,10 @@ T: Distance | The total path length travelled, a scalar.
 SUM: Displacement is the change in position; distance is the total path length.
 SUM: Distance is at least the size of the displacement, equal only for straight-line motion without reversing.
 SUM: Displacement can be zero or negative even when an object has moved a long way.
+EV: established | Displacement is the change in position; distance is the total path length.
+SRC: OpenStax, University Physics Volume 1, section 3.1 "Position, Displacement, and Average Velocity" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/3-1-position-displacement-and-average-velocity
+SRC: OpenStax, College Physics 2e, section 2.1 "Displacement" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/2-1-displacement
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is the difference between distance and displacement? | Distance is total path length (scalar); displacement is the straight-line change in position with direction (vector).
 Q: What does the gradient of a position–time graph give? | Velocity.
 M1#physics-u04-01-q1: A car drives 3 km east then 4 km north. What is the size of its displacement? | 5 km | 7 km | 1 km | 12 km | √(3^{2} + 4^{2}) = 5 km, at 53° north of east; the distance travelled is 7 km.
@@ -63,6 +67,10 @@ T: Harmonic mean | 2v_{1}v_{2}/(v_{1} + v_{2}), the average speed for equal dist
 SUM: Instantaneous velocity is the derivative of position and is always tangent to the path.
 SUM: Average speed is total distance over total time, not the magnitude of average velocity.
 SUM: Speedometers show speed, not velocity.
+EV: established | Instantaneous velocity is the derivative of position and is always tangent to the path.
+SRC: OpenStax, University Physics Volume 1, section 3.2 "Instantaneous Velocity and Speed" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed
+SRC: OpenStax, College Physics 2e, section 2.3 "Time, Velocity, and Speed" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/2-3-time-velocity-and-speed
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: How is instantaneous velocity defined? | v = dr/dt, the derivative of position with respect to time.
 Q: Can an object have constant speed but changing velocity? | Yes: in circular motion the direction changes.
 M1#physics-u04-02-q1: Which is a vector? | Velocity | Speed | Distance | Time | Velocity has direction.
@@ -102,6 +110,10 @@ T: Deceleration | Acceleration opposite to velocity, not necessarily negative ac
 SUM: Acceleration can change an object's speed, its direction, or both.
 SUM: The gradient of a velocity–time graph is acceleration and the area is displacement.
 SUM: Zero velocity doesn't mean zero acceleration.
+EV: established | Acceleration can change an object's speed, its direction, or both.
+SRC: OpenStax, University Physics Volume 1, section 3.3 "Average and Instantaneous Acceleration" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/3-3-average-and-instantaneous-acceleration
+SRC: OpenStax, College Physics 2e, section 2.4 "Acceleration" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/2-4-acceleration
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What does the area under a velocity–time graph represent? | Displacement.
 Q: What are the tangential and normal components of acceleration? | Tangential dv/dt changes speed; normal v^{2}/r changes direction.
 M1#physics-u04-03-q1: At the top of a vertical throw, the ball's acceleration is: | 9.8 m s^{-2} downward | Zero | 9.8 m s^{-2} upward | Undefined | Gravity still acts.
@@ -141,6 +153,10 @@ T: Reverses | An object reverses where its v–t graph crosses zero.
 SUM: Straight-line motion is described by signed position, velocity and acceleration along one axis.
 SUM: Displacement is the signed area; distance is the total unsigned area.
 SUM: a = v dv/dx is useful when acceleration depends on position.
+EV: established | Straight-line motion is described by signed position, velocity and acceleration along one axis.
+SRC: OpenStax, University Physics Volume 1, section 3.4 "Motion with Constant Acceleration" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration
+SRC: OpenStax, University Physics Volume 1, section 3.5 "Free Fall" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: When is a = v dv/dx useful? | When acceleration is given as a function of position rather than time.
 Q: How do you find when an object reverses direction? | Find when v = 0 (and changes sign).
 M1#physics-u04-04-q1: The area under an acceleration–time graph gives: | Change in velocity | Displacement | Speed | Jerk | ∫a dt = Δv.
@@ -182,6 +198,10 @@ T: Components | Perpendicular parts of a vector that each obey their own 1D equa
 SUM: In two and three dimensions position, velocity and acceleration are vectors.
 SUM: A 2D problem is two 1D problems linked by time.
 SUM: Add velocity vectors component by component, not speeds as numbers.
+EV: established | In two and three dimensions position, velocity and acceleration are vectors.
+SRC: OpenStax, University Physics Volume 1, section 4.1 "Displacement and Velocity Vectors" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/4-1-displacement-and-velocity-vectors
+SRC: OpenStax, University Physics Volume 1, section 4.2 "Acceleration Vector" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/4-2-acceleration-vector
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Why can perpendicular components of motion be treated separately? | They obey independent equations of motion linked only by time.
 Q: Which way does acceleration point on a curved path at constant speed? | Towards the centre of curvature, perpendicular to the velocity.
 M1#physics-u04-05-q1: r(t) = (2t^{2}, 3t). What is the acceleration? | (4, 0) | (4t, 3) | (2, 3) | (0, 0) | Differentiate twice.
@@ -229,6 +249,10 @@ T: Constant acceleration | The condition under which the suvat equations are val
 SUM: Each suvat equation leaves out one of the five quantities.
 SUM: Give every vector quantity a sign after choosing a positive direction.
 SUM: Don't use suvat for non-constant acceleration such as drag or springs.
+EV: established | Each suvat equation leaves out one of the five quantities.
+SRC: OpenStax, University Physics Volume 1, section 3.4 "Motion with Constant Acceleration" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration
+SRC: OpenStax, College Physics 2e, section 2.5 "Motion Equations for Constant Acceleration in One Dimension" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/2-5-motion-equations-for-constant-acceleration-in-one-dimension
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Which suvat equation has no time? | v^{2} = u^{2} + 2as.
 Q: When are the suvat equations valid? | Only for constant acceleration.
 M1#physics-u04-06-q1: A stone dropped from rest falls for 3.0 s (g = 9.8). How far? | 44 m | 29 m | 88 m | 15 m | s = ½ × 9.8 × 9.
@@ -275,6 +299,10 @@ T: Range | R = u^{2}sin 2θ/g on level ground without drag, maximum at 45°.
 SUM: A projectile's path is a parabola.
 SUM: Complementary angles such as 30° and 60° give the same range.
 SUM: Drag lowers the optimum angle below 45°.
+EV: established | A projectile's path is a parabola.
+SRC: OpenStax, University Physics Volume 1, section 4.3 "Projectile Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion
+SRC: OpenStax, College Physics 2e, section 3.4 "Projectile Motion" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/3-4-projectile-motion
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What angle gives maximum range on level ground (no drag)? | 45°.
 Q: What is the velocity at the top of the trajectory? | Horizontal, equal to u cos θ.
 M1#physics-u04-07-q1: A ball rolls off a 1.25 m high table at 2.0 m s^{-1} (g = 10). How far from the table does it land? | 1.0 m | 0.5 m | 2.0 m | 2.5 m | Fall time 0.5 s; 2.0 × 0.5 = 1.0 m.
@@ -317,6 +345,10 @@ T: Galilean addition | v_{AC} = v_{AB} + v_{BC}, valid when speeds are much less
 SUM: Velocities are measured relative to a frame.
 SUM: Accelerations are the same in all frames moving at constant velocity relative to each other.
 SUM: Near c, relativistic velocity addition replaces Galilean addition.
+EV: established | Velocities are measured relative to a frame.
+SRC: OpenStax, University Physics Volume 1, section 4.5 "Relative Motion in One and Two Dimensions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions
+SRC: OpenStax, College Physics 2e, section 3.5 "Addition of Velocities" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/3-5-addition-of-velocities
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: State the Galilean velocity addition rule. | v_{AC} = v_{AB} + v_{BC}.
 Q: To cross a river in the shortest time, which way should you aim? | Straight across (perpendicular to the bank).
 M1#physics-u04-08-q1: Two cars approach each other at 20 and 30 m s^{-1}. Their relative speed is: | 50 m s^{-1} | 10 m s^{-1} | 25 m s^{-1} | 600 m s^{-1} | Opposite directions add.
@@ -357,6 +389,9 @@ T: Centre-of-mass frame | The frame in which total momentum is zero; natural for
 SUM: Choosing a convenient frame can make a problem far simpler.
 SUM: The laws of mechanics are the same in all inertial frames.
 SUM: Kinetic energy is frame-dependent, but energy conservation holds in each inertial frame.
+EV: established | Choosing a convenient frame can make a problem far simpler.
+SRC: OpenStax, University Physics Volume 1, section 4.5 "Relative Motion in One and Two Dimensions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the Galilean principle of relativity? | The laws of mechanics are the same in every inertial frame.
 Q: Why is the centre-of-mass frame useful for collisions? | Total momentum is zero there, so the analysis is symmetric and simple.
 M1#physics-u04-09-q1: Which quantity is the same in all inertial frames (Galilean)? | Acceleration | Velocity | Kinetic energy | Momentum | Constant relative velocity doesn't change acceleration.
@@ -398,6 +433,10 @@ T: Third-law pair | Equal and opposite forces of the same type that two bodies e
 SUM: Force changes momentum: F_{net} = dp/dt = ma for constant mass.
 SUM: Isolate one body, draw all forces on it and write ΣF = ma per axis.
 SUM: Weight and the normal force on a book are not a third-law pair.
+EV: established | Force changes momentum: F_{net} = dp/dt = ma for constant mass.
+SRC: OpenStax, University Physics Volume 1, section 5.2 "Newton's First Law" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law
+SRC: OpenStax, University Physics Volume 1, section 5.3 "Newton's Second Law" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: State Newton's second law in terms of momentum. | The net force equals the rate of change of momentum, F = dp/dt.
 Q: What is the third-law partner of the Earth's gravitational pull on you? | Your gravitational pull on the Earth.
 M1#physics-u04-10-q1: A 1000 kg car accelerates at 2 m s^{-2}. The net force is: | 2000 N | 500 N | 1000 N | 4000 N | F = ma.
@@ -439,6 +478,9 @@ T: Coriolis | The fictitious force −2mω × v′ in a rotating frame, which de
 SUM: Newton's laws hold as written only in inertial frames.
 SUM: Fictitious forces are proportional to mass, which hints at the equivalence principle.
 SUM: In an inertial frame, centrifugal force doesn't exist.
+EV: established | Newton's laws hold as written only in inertial frames.
+SRC: OpenStax, College Physics 2e, section 6.4 "Fictitious Forces and Non-inertial Frames: The Coriolis Force" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/6-4-fictitious-forces-and-non-inertial-frames-the-coriolis-force
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is a fictitious force? | An apparent force needed to apply Newton's laws in a non-inertial frame; it has no physical source or reaction partner.
 Q: What do scales read in a freely falling lift? | Zero (apparent weightlessness).
 M1#physics-u04-11-q1: In a lift accelerating downward at g/2, your apparent weight is: | mg/2 | mg | 3mg/2 | 0 | R = m(g − a).
@@ -481,6 +523,9 @@ T: Equilibrium | When the forces on a body balance, so the arrows form a closed 
 SUM: A free-body diagram is the essential first step in any force problem.
 SUM: Each force must have a physical source, from contact or from fields.
 SUM: Don't include forces the body exerts on others.
+EV: established | A free-body diagram is the essential first step in any force problem.
+SRC: OpenStax, University Physics Volume 1, section 5.7 "Drawing Free-Body Diagrams" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What forces go on a free-body diagram? | All external forces acting on the chosen body, and nothing else.
 Q: Why is "ma" never drawn as a force? | It's the result of the net force, not a separate force.
 M1#physics-u04-12-q1: A ball hangs from a string at rest. Its free-body diagram has: | Weight and tension | Weight, tension and the ball's pull on the string | Tension only | Weight only | Only forces on the ball.
@@ -522,6 +567,10 @@ T: Atwood machine | Two masses hanging over a frictionless pulley.
 SUM: Constraint forces take whatever value the motion requires.
 SUM: The normal force is not always mg; on a slope N = mg cos θ.
 SUM: Ropes can't push: negative tension means the string has gone slack.
+EV: established | Constraint forces take whatever value the motion requires.
+SRC: OpenStax, University Physics Volume 1, section 5.6 "Common Forces" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/5-6-common-forces
+SRC: OpenStax, College Physics 2e, section 4.5 "Normal, Tension, and Other Examples of Forces" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is the normal force on a block on a slope of angle θ? | mg cos θ (if no other forces have perpendicular components).
 Q: When does a car lose contact going over a hump of radius r? | When v^{2}/r ≥ g, so N would have to be negative.
 M1#physics-u04-13-q1: A 5 kg mass hangs from a rope in a lift accelerating up at 2 m s^{-2} (g = 10). Tension? | 60 N | 50 N | 40 N | 10 N | T = m(g + a).
@@ -567,6 +616,10 @@ T: Drag | A force opposing motion through a fluid that grows with speed.
 SUM: Friction opposes relative sliding and is roughly independent of speed and contact area.
 SUM: Drag is ≈ bv at low speed and ½ρC_{d}Av^{2} for most everyday objects.
 SUM: Static friction isn't always μ_{s}N; that's only its maximum.
+EV: established | Friction opposes relative sliding and is roughly independent of speed and contact area.
+SRC: OpenStax, University Physics Volume 1, section 6.2 "Friction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/6-2-friction
+SRC: OpenStax, University Physics Volume 1, section 6.4 "Drag Force and Terminal Speed" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Why does ABS braking stop cars faster? | Wheels keep rolling, using static friction (higher than kinetic) instead of skidding.
 Q: How does high-speed drag depend on speed? | It's proportional to v^{2}.
 M1#physics-u04-14-q1: A 10 kg block is pushed with 20 N; μ_{s} = 0.5 (g = 10). The friction force is: | 20 N | 50 N | 0 | 30 N | Static friction matches the push until it exceeds 50 N.
@@ -607,6 +660,10 @@ T: Slip | A block starts to slip when tan θ = μ_{s}.
 SUM: Gravity's component mg sin θ drives motion down a slope.
 SUM: The perpendicular component mg cos θ sets the normal force and therefore friction.
 SUM: On a frictionless slope a = g sin θ.
+EV: established | Gravity's component mg sin θ drives motion down a slope.
+SRC: OpenStax, University Physics Volume 1, section 6.2 "Friction" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/6-2-friction
+SRC: OpenStax, College Physics 2e, section 5.1 "Friction" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/5-1-friction
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What component of weight acts down a slope? | mg sin θ.
 Q: How can you measure μ_{s} with a tilting ramp? | Increase the angle until the block just slips; μ_{s} = tan θ.
 M1#physics-u04-15-q1: A block is at rest on a 20° slope. What is the friction force for m = 5 kg (g = 10)? | 17 N | 47 N | 50 N | 0 | mg sin 20° = 50 × 0.342.
@@ -649,6 +706,10 @@ T: Centripetal acceleration | a = v^{2}/r = ω^{2}r, directed towards the centre
 SUM: An object moving in a circle accelerates towards the centre even at constant speed.
 SUM: The minimum speed at the top of a loop to stay in contact is √(gr).
 SUM: Circular motion at constant speed still needs a net force.
+EV: established | An object moving in a circle accelerates towards the centre even at constant speed.
+SRC: OpenStax, University Physics Volume 1, section 4.4 "Uniform and Nonuniform Circular Motion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-and-nonuniform-circular-motion
+SRC: OpenStax, University Physics Volume 1, section 6.3 "Centripetal Force" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is the minimum speed at the top of a vertical circle of radius r? | √(gr).
 Q: How are v and ω related? | v = ωr.
 M1#physics-u04-16-q1: A wheel turns at 600 rpm. Its angular velocity is: | 63 rad s^{-1} | 10 rad s^{-1} | 600 rad s^{-1} | 3770 rad s^{-1} | 10 rev/s × 2π.
@@ -689,6 +750,10 @@ T: Banked track | A tilted curve where, with no friction, tan θ = v^{2}/(rg).
 SUM: The centripetal force is always provided by real forces such as tension, gravity or friction.
 SUM: On a flat bend friction supplies it; for a satellite, gravity; for a conical pendulum, the horizontal component of tension.
 SUM: Don't add mv^{2}/r as an extra force on the free-body diagram.
+EV: established | The centripetal force is always provided by real forces such as tension, gravity or friction.
+SRC: OpenStax, College Physics 2e, section 6.2 "Centripetal Acceleration" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/6-2-centripetal-acceleration
+SRC: OpenStax, College Physics 2e, section 6.3 "Centripetal Force" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What provides the centripetal force for a satellite? | Gravity.
 Q: What is the design speed of a frictionless banked curve? | v = √(rg tan θ).
 M1#physics-u04-17-q1: A 1000 kg car takes a 50 m radius bend at 10 m s^{-1}. The friction needed is: | 2000 N | 200 N | 500 N | 20 000 N | mv^{2}/r = 1000 × 100/50.
@@ -727,6 +792,10 @@ T: Work–energy theorem | The net work on an object equals its change in kineti
 SUM: Work is energy transferred by a force acting through a displacement.
 SUM: Work is positive along the motion, negative against it and zero when perpendicular.
 SUM: Work and heating are the two ways energy moves between systems.
+EV: established | Work is energy transferred by a force acting through a displacement.
+SRC: OpenStax, University Physics Volume 1, section 7.1 "Work" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/7-1-work
+SRC: OpenStax, University Physics Volume 1, section 7.3 "Work-Energy Theorem" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: Why does a centripetal force do no work? | It is perpendicular to the velocity at every instant.
 Q: State the work–energy theorem. | The net work done on an object equals its change in kinetic energy.
 M1#physics-u04-18-q1: A 50 N force pulls a sledge 10 m at 60° to the ground. Work done: | 250 J | 500 J | 433 J | 0 | 50 × 10 × cos 60°.
@@ -768,6 +837,10 @@ T: Turning points | Positions where U = E, bounding the region a particle can re
 SUM: Converting between kinetic and potential energy, with total energy conserved, is behind falling, swinging and orbiting.
 SUM: Force is F = −dU/dx; minima of U are stable and maxima unstable.
 SUM: Only changes in potential energy matter, so use the same zero throughout.
+EV: established | Converting between kinetic and potential energy, with total energy conserved, is behind falling, swinging and orbiting.
+SRC: OpenStax, University Physics Volume 1, section 7.2 "Kinetic Energy" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/7-2-kinetic-energy
+SRC: OpenStax, University Physics Volume 1, section 8.1 "Potential Energy of a System" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: How is force related to the potential energy curve? | F = −dU/dx: force points downhill on the U(x) curve.
 Q: What is the elastic energy stored in a spring stretched by x? | ½kx^{2}.
 M1#physics-u04-19-q1: Doubling a car's speed multiplies its kinetic energy by: | 4 | 2 | √2 | 8 | ∝ v^{2}.
@@ -807,6 +880,9 @@ T: Non-conservative | Forces like friction and drag whose work depends on the pa
 SUM: Work by a conservative force around any closed loop is zero.
 SUM: Mechanical energy changes only by the work of non-conservative forces.
 SUM: Zero work and conservative are different properties.
+EV: established | Work by a conservative force around any closed loop is zero.
+SRC: OpenStax, University Physics Volume 1, section 8.2 "Conservative and Non-Conservative Forces" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/8-2-conservative-and-non-conservative-forces
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: How can you tell if a force is conservative? | The work round any closed path is zero (equivalently its curl is zero).
 Q: Why can't friction have a potential energy? | The work it does depends on the path taken, not just the end points.
 M1#physics-u04-20-q1: Which force is non-conservative? | Air resistance | Gravity | Spring force | Electrostatic force | Drag depends on path and speed.
@@ -846,6 +922,10 @@ T: Efficiency | The fraction of input energy that ends up in the useful form.
 SUM: Power is the rate of transferring energy; 1 W = 1 J s^{-1}.
 SUM: The Carnot limit 1 − T_{c}/T_{h} applies to heat engines.
 SUM: Heat pumps quoting 300% use a coefficient of performance, moving heat rather than creating it.
+EV: established | Power is the rate of transferring energy; 1 W = 1 J s^{-1}.
+SRC: OpenStax, University Physics Volume 1, section 7.4 "Power" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/7-4-power
+SRC: OpenStax, College Physics 2e, section 7.8 "Work, Energy, and Power in Humans" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/7-8-work-energy-and-power-in-humans
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: How is the power delivered by a force on a moving object found? | P = F·v.
 Q: What happens to the "wasted" energy in machines? | Mostly it's transferred to thermal energy in the surroundings.
 M1#physics-u04-21-q1: A 60 kg person climbs 3.0 m of stairs in 4.0 s. Power? | 441 W | 45 W | 180 W | 1764 W | mgh/t = 60 × 9.8 × 3/4.
@@ -886,6 +966,10 @@ T: Impulse | J = ∫F dt = Δp, the area under a force–time graph.
 SUM: A force changes momentum, and the total change is the impulse.
 SUM: Airbags, crumple zones and bent knees spread a collision over a longer time.
 SUM: Bouncing back produces a larger momentum change than stopping.
+EV: established | A force changes momentum, and the total change is the impulse.
+SRC: OpenStax, University Physics Volume 1, section 9.1 "Linear Momentum" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/9-1-linear-momentum
+SRC: OpenStax, University Physics Volume 1, section 9.2 "Impulse and Collisions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is impulse? | The product of force and time (∫F dt), equal to the change in momentum.
 Q: How do crumple zones reduce injury? | They increase the collision time, reducing the average force for the same momentum change.
 M1#physics-u04-22-q1: A 0.1 kg ball hits a wall at 10 m s^{-1} and rebounds at 10 m s^{-1}. Momentum change? | 2 kg m s^{-1} | 0 | 1 kg m s^{-1} | 20 kg m s^{-1} | 0.1 × (10 − (−10)).
@@ -927,6 +1011,9 @@ T: Recoil | The backward motion of a rifle or similar as the projectile moves fo
 SUM: If no net external force acts, total momentum is constant.
 SUM: Internal forces come in third-law pairs, so their impulses cancel.
 SUM: Momentum is conserved only for the whole isolated system.
+EV: established | If no net external force acts, total momentum is constant.
+SRC: OpenStax, University Physics Volume 1, section 9.3 "Conservation of Linear Momentum" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: When is the total momentum of a system conserved? | When the net external force on it is zero.
 Q: Why does a gun recoil? | Total momentum stays zero, so the gun gains backward momentum equal to the bullet's forward momentum.
 M1#physics-u04-23-q1: A 2 kg cart at 3 m s^{-1} couples to a stationary 4 kg cart. Final speed? | 1 m s^{-1} | 1.5 m s^{-1} | 3 m s^{-1} | 2 m s^{-1} | 6 = 6v.
@@ -971,6 +1058,10 @@ T: Explosion | Stored energy becomes KE while total momentum stays the same.
 SUM: Momentum is conserved in collisions and explosions because large internal forces act briefly.
 SUM: Kinetic energy may be conserved, partly lost or created from stored energy.
 SUM: In alpha decay the alpha particle carries about 98% of the released energy.
+EV: established | Momentum is conserved in collisions and explosions because large internal forces act briefly.
+SRC: OpenStax, University Physics Volume 1, section 9.4 "Types of Collisions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions
+SRC: OpenStax, University Physics Volume 1, section 9.5 "Collisions in Multiple Dimensions" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/9-5-collisions-in-multiple-dimensions
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: In an explosion from rest, which fragment gets more kinetic energy? | The lighter one.
 Q: What is a perfectly inelastic collision? | One in which the bodies stick together, losing the maximum kinetic energy.
 M1#physics-u04-24-q1: In which type of collision is KE conserved? | Elastic | Inelastic | Perfectly inelastic | Explosion | By definition.
@@ -1015,6 +1106,10 @@ T: Glancing collisions | Off-centre collisions; equal masses in an elastic one m
 SUM: Combined with momentum conservation, e gives final velocities in 1D collisions.
 SUM: Equal masses with the target at rest swap velocities.
 SUM: Only the KE relative to the centre of mass can be lost in a collision.
+EV: established | Combined with momentum conservation, e gives final velocities in 1D collisions.
+SRC: OpenStax, College Physics 2e, section 8.4 "Elastic Collisions in One Dimension" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/8-4-elastic-collisions-in-one-dimension
+SRC: OpenStax, College Physics 2e, section 8.5 "Inelastic Collisions in One Dimension" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/8-5-inelastic-collisions-in-one-dimension
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What is the coefficient of restitution? | The ratio of relative speed of separation to relative speed of approach.
 Q: What happens when equal masses collide elastically, one at rest? | They exchange velocities.
 M1#physics-u04-25-q1: A ball with e = 0.5 is dropped from 4 m. It rebounds to: | 1 m | 2 m | 0.5 m | 3 m | h = e^{2} × 4.
@@ -1056,6 +1151,9 @@ T: Centre of gravity | The point where weight acts; equal to the CM in a uniform
 SUM: The centre of mass moves as if all the mass were concentrated there.
 SUM: The CM can lie outside the material, as in a ring.
 SUM: An object is stable if a vertical line through its CM falls inside the base.
+EV: established | The centre of mass moves as if all the mass were concentrated there.
+SRC: OpenStax, University Physics Volume 1, section 9.6 "Center of Mass" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: How does the centre of mass of a system move? | As if all the mass were there and all external forces acted there.
 Q: When is an object resting on a base stable? | When the vertical line through its centre of mass passes within its base.
 M1#physics-u04-26-q1: A uniform 4 m plank has a 20 kg child at one end; the plank is 10 kg. CM from that end? | 0.67 m | 2 m | 1 m | 1.33 m | (20 × 0 + 10 × 2)/30.
@@ -1096,6 +1194,9 @@ T: Internal forces | Forces between parts of a system, which cancel in pairs.
 SUM: A system's total momentum responds only to external forces.
 SUM: Kinetic energy is KE of the CM plus KE relative to the CM.
 SUM: Exoplanets are found from the wobble of their star around the system's CM.
+EV: established | A system's total momentum responds only to external forces.
+SRC: OpenStax, University Physics Volume 1, section 9.6 "Center of Mass" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the reduced mass of two bodies? | μ = m_{1}m_{2}/(m_{1} + m_{2}).
 Q: Can internal forces change a system's total momentum? | No, only external forces can.
 M1#physics-u04-27-q1: A system's internal forces can change its: | Kinetic energy | Total momentum | Centre-of-mass velocity | Total mass | Explosions create KE without changing P.
@@ -1135,6 +1236,9 @@ T: Tsiolkovsky rocket equation | Δv = u ln(m_{0}/m_{f}).
 SUM: When a system gains or loses mass, F = ma isn't enough.
 SUM: To double Δv you must square the mass ratio.
 SUM: Thrust in space doesn't need anything to push against.
+EV: established | When a system gains or loses mass, F = ma isn't enough.
+SRC: OpenStax, University Physics Volume 1, section 9.7 "Rocket Propulsion" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/9-7-rocket-propulsion
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: State the Tsiolkovsky rocket equation. | Δv = u ln(m_{0}/m_{f}).
 Q: What is rocket thrust? | Exhaust speed (relative to the rocket) times mass flow rate.
 M1#physics-u04-28-q1: Rocket exhaust speed 2500 m s^{-1}, mass flow 400 kg s^{-1}. Thrust? | 1.0 MN | 10 kN | 6.25 kN | 100 kN | 2500 × 400.
@@ -1176,6 +1280,9 @@ T: Quadratic drag | F = −cv^{2}, giving v_{t} = √(mg/c) when falling.
 SUM: With speed-dependent forces, Newton's second law becomes a differential equation.
 SUM: Motion approaches a steady state rather than accelerating forever.
 SUM: Assuming linear drag outside its regime can be wildly wrong.
+EV: established | With speed-dependent forces, Newton's second law becomes a differential equation.
+SRC: OpenStax, University Physics Volume 1, section 6.4 "Drag Force and Terminal Speed" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the time constant for linear drag? | τ = m/b.
 Q: Does a body coasting under quadratic drag ever stop? | Not in finite time in the ideal model; its speed falls as 1/t.
 M1#physics-u04-29-q1: With linear drag, after one time constant a falling object reaches: | 63% of terminal velocity | 37% | 100% | 50% | 1 − 1/e.
@@ -1217,6 +1324,10 @@ T: Viscometers | Devices such as falling-ball viscometers that use Stokes' law t
 SUM: At terminal velocity the net force is zero.
 SUM: Size, shape, mass and the fluid's density and viscosity set its value.
 SUM: At terminal velocity the object still moves; it's the acceleration that's zero.
+EV: established | At terminal velocity the net force is zero.
+SRC: OpenStax, University Physics Volume 1, section 6.4 "Drag Force and Terminal Speed" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed
+SRC: OpenStax, College Physics 2e, section 5.2 "Drag Forces" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/5-2-drag-forces
+SRC: Taylor J.R., Classical Mechanics, University Science Books | secondary | 2005
 Q: What is the condition for terminal velocity? | Drag (plus buoyancy) balances weight, so the net force is zero.
 Q: How did Millikan use terminal velocity? | Stokes' law gave each drop's radius and hence mass from its terminal speed.
 M1#physics-u04-30-q1: At terminal velocity, a skydiver's acceleration is: | Zero | g | g/2 | Increasing | Forces balance.
@@ -1257,6 +1368,10 @@ T: Couple | Two equal, opposite, offset forces with zero net force that make thi
 SUM: Static equilibrium needs zero net force and zero net torque.
 SUM: Take moments about the point where unknown forces act to eliminate them.
 SUM: Three non-parallel forces in equilibrium must meet at a point.
+EV: established | Static equilibrium needs zero net force and zero net torque.
+SRC: OpenStax, University Physics Volume 1, section 12.1 "Conditions for Static Equilibrium" | secondary | 2016 | https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium
+SRC: OpenStax, College Physics 2e, section 9.1 "The First Condition for Equilibrium" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/9-1-the-first-condition-for-equilibrium
+SRC: Kleppner D. and Kolenkow R., An Introduction to Mechanics, 2nd edition, Cambridge University Press | secondary | 2014
 Q: What are the two conditions for static equilibrium? | Zero net force and zero net torque.
 Q: Why take moments about an unknown force's point of action? | Its moment is zero there, eliminating it from the equation.
 M1#physics-u04-31-q1: A uniform 2 m seesaw pivoted at its centre has a 30 kg child 0.8 m from the pivot. Where must a 40 kg child sit? | 0.6 m on the other side | 0.8 m | 1.07 m | 0.4 m | 30 × 0.8 = 40 × d.
@@ -1300,6 +1415,9 @@ T: Velocity ratio | VR = d_{in}/d_{out}, the ideal MA.
 SUM: Machines trade force for distance; they can't create energy.
 SUM: Efficiency is η = MA/VR; an ideal machine has MA = VR.
 SUM: A large mechanical advantage means moving the effort through a large distance.
+EV: established | Machines trade force for distance; they can't create energy.
+SRC: OpenStax, College Physics 2e, section 9.5 "Simple Machines" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume I, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/I_toc.html
 Q: What is velocity ratio? | Distance moved by the effort divided by distance moved by the load.
 Q: How are MA, VR and efficiency related? | η = MA/VR.
 M1#physics-u04-32-q1: A lever has effort arm 1.5 m and load arm 0.3 m. Ideal MA? | 5 | 0.2 | 1.8 | 4.5 | 1.5/0.3.
@@ -1341,6 +1459,9 @@ T: Self-locking | When efficiency is below 50% so the load can't drive the machi
 SUM: Lever, wheel and axle, pulley, inclined plane, wedge and screw all trade force against distance.
 SUM: Every complex machine is built from the six simple machines.
 SUM: Third-class levers have MA < 1 and trade force for speed and range of movement.
+EV: established | Lever, wheel and axle, pulley, inclined plane, wedge and screw all trade force against distance.
+SRC: OpenStax, College Physics 2e, section 9.5 "Simple Machines" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines
+SRC: Feynman R.P., Leighton R.B. and Sands M., The Feynman Lectures on Physics, Volume I, New Millennium edition, Basic Books | secondary | 2011 | https://www.feynmanlectures.caltech.edu/I_toc.html
 Q: Name the six simple machines. | Lever, wheel and axle, pulley, inclined plane, wedge, screw.
 Q: Why is a screw jack self-locking? | Its efficiency is below 50%, so friction prevents the load driving it backwards.
 M1#physics-u04-33-q1: A ramp is 6 m long and rises 1.5 m. Ideal MA? | 4 | 1.5 | 6 | 0.25 | Length/height.

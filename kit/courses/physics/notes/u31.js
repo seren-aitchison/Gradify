@@ -28,6 +28,9 @@ T: Event horizon | With accelerating expansion, the distance (about 16 billion l
 SUM: The observable universe is the region from which light has had time to reach us since the Big Bang.
 SUM: Because space has expanded, its edge is now about 46 billion light-years away, though the universe is 13.8 billion years old.
 SUM: Its total mass–energy is about 5% ordinary matter, 27% dark matter and 68% dark energy.
+EV: established | The observable universe is the region from which light has had time to reach us since the Big Bang
+SRC: OpenStax, Astronomy 2e, section 29.2 "A Model of the Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/29-2-a-model-of-the-universe
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What is the particle horizon? | The maximum distance from which light could have reached us since the Big Bang.
 Q: How old is the universe? | About 13.8 billion years.
 M1#physics-u31-01-q1: The radius of the observable universe is about: | 46 billion light-years | 13.8 billion | 100 million | Infinite | Comoving.
@@ -63,6 +66,9 @@ T: Copernican principle | The principle that we don't occupy a special place in 
 SUM: The cosmological principle states that, on large enough scales, the universe is homogeneous and isotropic.
 SUM: The CMB is uniform to 1 part in 10^{5} and galaxy surveys become uniform above about 100 Mpc.
 SUM: The steady-state theory's perfect cosmological principle, adding unchanging in time, was ruled out by the CMB and evolving galaxy populations.
+EV: established | On large enough scales the universe looks the same everywhere and in every direction
+SRC: OpenStax, Astronomy 2e, section 29.2 "A Model of the Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/29-2-a-model-of-the-universe
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: State the cosmological principle. | On large scales, the universe is homogeneous and isotropic.
 Q: What causes the CMB dipole? | Our motion relative to the CMB rest frame.
 M1#physics-u31-02-q1: Above what scale does the universe look homogeneous? | ~100 Mpc | 1 kpc | 1 AU | 1 Gpc only | End of greatness.
@@ -97,6 +103,9 @@ T: Comoving distance | Distance measured in coordinates that expand with space, 
 SUM: Distant galaxies are moving apart not through space but because space itself stretches, and there is no centre.
 SUM: Bound systems such as atoms, the Solar System, galaxies and clusters don't expand.
 SUM: The expansion, discovered in the 1920s, has been accelerating for the last ~5 billion years, as type Ia supernovae showed in 1998.
+EV: established | Distant galaxies are moving apart, not through space but because space itself stretches
+SRC: OpenStax, Astronomy 2e, section 26.5 "The Expanding Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What is the scale factor? | The function a(t) describing how distances between unbound objects grow with time.
 Q: Who discovered the accelerating expansion? | Riess, Schmidt and Perlmutter's teams using type Ia supernovae (1998).
 M1#physics-u31-03-q1: Galaxies held together by gravity: | Don't expand | Expand with space | Shrink | Vanish | Bound systems.
@@ -130,6 +139,9 @@ T: Hubble tension | The ~5σ disagreement between early-universe (CMB) and local
 SUM: Hubble's law states that galaxies recede at speeds proportional to their distance, v = H_{0}d.
 SUM: The distance ladder gives H_{0} of about 73 while the CMB with ΛCDM gives about 67.4.
 SUM: Hubble's law is linear only at small distances; at high redshift, the relation depends on the expansion history.
+EV: established | Galaxies recede at speeds proportional to their distance
+SRC: OpenStax, Astronomy 2e, section 26.5 "The Expanding Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: State Hubble's law. | Recession velocity is proportional to distance: v = H_{0}d.
 Q: What is the Hubble tension? | The disagreement between early-universe (~67) and local (~73) measurements of H_{0}.
 M1#physics-u31-04-q1: The Hubble time 1/H_{0} is roughly: | The age of the universe | The age of the Sun | 1 billion years | Infinite | ~14 Gyr.
@@ -162,6 +174,9 @@ T: Angular diameter distance | d_{A}, defined by θ = size/d_{A}; it equals the 
 SUM: Redshift measures how much the universe has expanded since light left a source; turning it into distance requires a cosmological model.
 SUM: Standard candles give luminosity distance and standard rulers give angular diameter distance.
 SUM: Distance is ambiguous in cosmology, so always specify which one, especially at high redshift.
+EV: established | Redshift measures how much the universe has expanded since light left a source; turning redshift into distance requires a cosmological model
+SRC: OpenStax, Astronomy 2e, section 26.4 "The Extragalactic Distance Scale" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/26-4-the-extragalactic-distance-scale
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What is luminosity distance? | The distance inferred from observed flux and known luminosity, F = L/(4πd_{L}^{2}).
 Q: Why do very distant galaxies appear larger than intermediate ones? | Angular diameter distance decreases beyond z ≈ 1.6: we see them when the universe was smaller.
 M1#physics-u31-05-q1: A galaxy at z = 2 emitted light when the universe was: | 1/3 its current size | Half its size | Twice its size | The same size | 1/(1 + z).
@@ -198,6 +213,10 @@ T: de Sitter | A Λ-only universe in which a grows exponentially, a ∝ e^{Ht}.
 SUM: FLRW models are the family of general-relativistic universes that are homogeneous and isotropic.
 SUM: Radiation, then matter, then dark energy dominate in turn, with a ∝ t^{1/2}, t^{2/3} and e^{Ht} respectively.
 SUM: With Λ dominant, expansion accelerates forever towards a cold heat death.
+EV: established | FLRW models are the family of general-relativistic universes that are homogeneous and isotropic
+SRC: OpenStax, Astronomy 2e, section 29.2 "A Model of the Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/29-2-a-model-of-the-universe
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: What does the equation of state parameter w describe? | The ratio of pressure to energy density for a cosmic component.
 Q: When did cosmic acceleration begin? | About 5 billion years ago (z ≈ 0.6–0.7 for onset of acceleration; Λ dominance near z ≈ 0.3).
 M1#physics-u31-06-q1: A matter-dominated universe expands as: | t^{2/3} | t^{1/2} | e^{Ht} | t | Einstein–de Sitter.
@@ -236,6 +255,10 @@ T: Reionisation | The process, complete by about 1 Gyr, after the first stars fo
 SUM: The Big Bang theory states that the universe began about 13.8 billion years ago in an extremely hot, dense state and has been expanding and cooling ever since.
 SUM: Its four pillars are Hubble expansion, the cosmic microwave background, light element abundances and the evolution of galaxies and quasars.
 SUM: The Big Bang didn't happen at a point in space; it happened everywhere at once, and the theory doesn't explain what came before.
+EV: established | The universe began about 13.8 billion years ago in an extremely hot, dense state and has been expanding and cooling ever since
+SRC: OpenStax, Astronomy 2e, section 29.3 "The Beginning of the Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/29-3-the-beginning-of-the-universe
+SRC: OpenStax, University Physics Volume 3, section 11.6 "The Big Bang" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-6-the-big-bang
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What are the four main pieces of evidence for the Big Bang? | Expansion, the CMB, light-element abundances and cosmic evolution of galaxies.
 Q: When was the CMB released? | About 380 000 years after the Big Bang.
 M1#physics-u31-07-q1: Big Bang nucleosynthesis happened at about: | 3 minutes | 380 000 years | 1 billion years | 10^{-36} s | First minutes.
@@ -271,6 +294,9 @@ T: B-modes | A polarisation pattern from primordial gravitational waves, sought 
 SUM: The CMB is light released when the universe became transparent 380 000 years after it began.
 SUM: It has a near-perfect blackbody spectrum at 2.7255 K with about 410 photons per cm^{3}.
 SUM: Its power spectrum peaks come from acoustic oscillations in the photon–baryon plasma; the first peak shows spatial flatness.
+EV: established | The cosmic microwave background is light released when the universe became transparent 380 000 years after it began
+SRC: OpenStax, Astronomy 2e, section 29.4 "The Cosmic Microwave Background" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: Why is the CMB a blackbody? | The early universe was in thermal equilibrium, and expansion preserves the blackbody shape while lowering the temperature.
 Q: What does the first acoustic peak's position tell us? | The universe is spatially flat.
 M1#physics-u31-08-q1: The CMB was discovered by: | Penzias and Wilson | Hubble | COBE | Planck | 1965.
@@ -303,6 +329,10 @@ T: Lithium problem | Lithium-7 is about 3 times lower than predicted, possibly f
 SUM: In the first few minutes, protons and neutrons fused into deuterium, helium and a little lithium.
 SUM: Nearly all neutrons end up in helium-4, giving a helium mass fraction of about 0.25.
 SUM: Deuterium gives Ω_{b}h^{2} ≈ 0.022, agreeing with the CMB: ordinary matter is only ~5% of the universe.
+EV: established | In the first few minutes after the Big Bang, protons and neutrons fused into deuterium, helium and a little lithium, and the predicted abundances match observations
+SRC: OpenStax, Astronomy 2e, section 29.3 "The Beginning of the Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/29-3-the-beginning-of-the-universe
+SRC: OpenStax, University Physics Volume 3, section 11.7 "Evolution of the Early Universe" | secondary | 2016 | https://openstax.org/books/university-physics-volume-3/pages/11-7-evolution-of-the-early-universe
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What did Big Bang nucleosynthesis produce? | Hydrogen, helium-4 (~25% by mass), deuterium, helium-3 and traces of lithium-7.
 Q: Why couldn't BBN make heavier elements? | No stable nuclei at mass 5 or 8, and the universe cooled too fast.
 M1#physics-u31-09-q1: The primordial helium mass fraction is about: | 25% | 75% | 2% | 50% | Y_{p}.
@@ -335,6 +365,9 @@ T: Haloes | Collapsed structures that form when the linear density contrast reac
 SUM: Galaxies, clusters and the cosmic web grew from tiny density fluctuations, amplified by gravity over billions of years.
 SUM: Dark matter provided the scaffolding; baryons coupled to photons could not collapse until recombination.
 SUM: Without dark matter, there wouldn't have been enough time to form galaxies from the tiny CMB fluctuations.
+EV: established | Galaxies, clusters and the cosmic web grew from tiny density fluctuations in the early universe, amplified by gravity
+SRC: OpenStax, Astronomy 2e, section 28.5 "The Formation and Evolution of Galaxies and Structure in the Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/28-5-the-formation-and-evolution-of-galaxies-and-structure-in-the-universe
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What seeded cosmic structure? | Quantum fluctuations stretched to cosmic scales by inflation.
 Q: Why is structure formation called hierarchical? | Small objects form first and merge into larger ones.
 M1#physics-u31-10-q1: Hot dark matter would: | Suppress small-scale structure | Form galaxies first | Cause acceleration | Heat the CMB | Free streaming.
@@ -370,6 +403,9 @@ T: Axions | A dark matter candidate sought with axion haloscopes such as ADMX.
 SUM: Dark matter makes up about 27% of the universe's energy and 85% of its matter, interacting through gravity but not light.
 SUM: It must be cold, collisionless or weakly self-interacting, stable and not baryonic.
 SUM: Many searches for candidates such as WIMPs and axions have made no detection yet.
+EV: established | Dark matter interacts through gravity but not light and holds galaxies and clusters together
+SRC: OpenStax, Astronomy 2e, section 28.4 "The Challenge of Dark Matter" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What fraction of matter is dark? | About 85%.
 Q: Why can't dark matter be ordinary matter? | Nucleosynthesis and the CMB limit baryons to ~5% of the universe, far below total matter.
 M1#physics-u31-11-q1: The Bullet Cluster shows dark matter: | Separated from hot gas | Is hot gas | Doesn't exist | Is dark energy | Lensing offset.
@@ -409,6 +445,9 @@ T: Negative pressure | Dark energy acts like a smooth energy with negative press
 SUM: Dark energy causes the universe's expansion to accelerate and makes up about 68% of its energy.
 SUM: Evidence includes type Ia supernovae fainter than expected, CMB flatness with low matter density, and BAO.
 SUM: DESI's BAO measurements hint at dynamical dark energy that may weaken over time.
+EV: established | Dark energy is the component causing the universe's expansion to accelerate, making up about 68% of the universe's energy
+SRC: OpenStax, Astronomy 2e, section 29.5 "What Is the Universe Really Made Of?" | secondary | 2022
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What is dark energy? | The component causing the accelerating expansion, with negative pressure.
 Q: What equation of state does a cosmological constant have? | w = −1.
 M1#physics-u31-12-q1: Dark energy makes up about: | 68% of the universe | 27% | 5% | 95% | Largest component.
@@ -440,6 +479,9 @@ T: Coincidence problem | The puzzle of why Λ's density is comparable to matter 
 SUM: Einstein added Λ in 1917 for a static universe, abandoned it, and the 1998 discovery of acceleration revived it.
 SUM: Its density stays constant while matter dilutes, so it inevitably dominates.
 SUM: Naive quantum field theory estimates exceed the observed value by about 10^{120}, the worst prediction in physics.
+EV: established | The cosmological constant is a term in Einstein's equations representing a constant energy density of empty space
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: Why did Einstein introduce the cosmological constant? | To allow a static universe.
 Q: What is the cosmological constant problem? | Quantum field theory predicts vacuum energy vastly larger (~10^{120}) than observed.
 M1#physics-u31-13-q1: The cosmological constant behaves like: | Vacuum energy with negative pressure | Dark matter | Radiation | Ordinary matter | w = −1.
@@ -475,6 +517,9 @@ T: Horizon problem | Why opposite sides of the CMB, never in causal contact in s
 SUM: Inflation explains why the universe is so flat and uniform and seeds cosmic structure from quantum fluctuations.
 SUM: Its confirmed predictions include flat geometry and nearly scale-invariant fluctuations with n_{s} ≈ 0.965.
 SUM: Primordial gravitational waves giving B-mode polarisation are still sought; current limits rule out the simplest models.
+EV: hypothetical | Inflation is a proposed period of extremely rapid exponential expansion that explains why the universe is so flat and uniform
+SRC: OpenStax, Astronomy 2e, section 29.6 "The Inflationary Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/29-6-the-inflationary-universe
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What three problems does inflation solve? | The horizon, flatness and monopole problems.
 Q: What would detecting primordial B-modes confirm? | Gravitational waves from inflation.
 M1#physics-u31-14-q1: Inflation was first proposed by: | Alan Guth | Einstein | Hubble | Hawking | 1981.
@@ -506,6 +551,9 @@ T: Correlation function | A statistic of galaxy pairs; BAO appears as a bump at 
 SUM: Before recombination, sound waves rippled through the plasma of photons and baryons and froze in place when the universe became transparent.
 SUM: They left a characteristic separation of ~150 Mpc between galaxies: a cosmic standard ruler.
 SUM: The BAO signal is statistical, a slight excess of galaxy pairs, and is robust because it is set by simple early-universe physics.
+EV: established | Sound waves in the photon-baryon plasma froze at recombination, leaving a characteristic separation of about 150 Mpc between galaxies: a cosmic standard ruler
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
+SRC: Planck Collaboration, "Planck 2018 results. VI. Cosmological parameters", Astronomy & Astrophysics 641:A6 | primary | 2020
 Q: What are baryon acoustic oscillations? | Frozen sound waves from the early universe, imprinting a preferred galaxy separation of ~150 Mpc.
 Q: Why is BAO a good standard ruler? | Its scale is set by well-understood early-universe physics.
 M1#physics-u31-15-q1: The BAO scale is about: | 150 Mpc | 1 Mpc | 15 kpc | 1.5 Gpc | Sound horizon.
@@ -540,6 +588,9 @@ T: Zel'dovich approximation | Explains pancake formation: gravitational collapse
 SUM: On large scales, galaxies form a cosmic web of clusters, filaments, sheets and voids.
 SUM: Statistics such as ξ(r), P(k) and σ_{8} test cosmological models.
 SUM: Weak lensing surveys find slightly lower clustering than predicted from the CMB in ΛCDM: the S_{8} tension.
+EV: established | Galaxies form a cosmic web of dense clusters linked by filaments and sheets surrounding vast empty voids
+SRC: OpenStax, Astronomy 2e, section 28.3 "The Distribution of Galaxies in Space" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What is the cosmic web? | The network of galaxy clusters, filaments and sheets surrounding cosmic voids.
 Q: What is the S_{8} tension? | Weak lensing measures less clumpy matter than ΛCDM predicts from the CMB.
 M1#physics-u31-16-q1: Our home supercluster is: | Laniakea | Virgo | Coma | Shapley | 2014.
@@ -574,6 +625,9 @@ T: Redshift-space distortions | Distortions of maps by peculiar velocities, meas
 SUM: Galaxy surveys map millions to billions of galaxies to trace large-scale structure and test dark energy and gravity.
 SUM: Spectroscopic surveys give precise redshifts; photometric surveys cover many more galaxies with approximate redshifts.
 SUM: Systematic errors such as photometric redshift biases must be controlled to about the 0.1% level.
+EV: established | Galaxy surveys map the positions, distances and properties of millions to billions of galaxies
+SRC: OpenStax, Astronomy 2e, section 28.3 "The Distribution of Galaxies in Space" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What's the difference between spectroscopic and photometric surveys? | Spectroscopic gives precise redshifts for fewer objects; photometric gives approximate redshifts for many more.
 Q: What does DESI measure? | Baryon acoustic oscillations and redshift-space distortions from tens of millions of galaxy redshifts.
 M1#physics-u31-17-q1: Redshift-space distortions measure: | The growth rate of structure | Galaxy colours | Star ages | Black hole masses | Peculiar velocities.
@@ -609,6 +663,10 @@ T: Anchors | Geometric calibrations such as Gaia parallaxes, LMC eclipsing binar
 SUM: The cosmic distance ladder measures distances step by step, each method calibrating the next.
 SUM: It runs from radar and parallax through Cepheids and the TRGB to type Ia supernovae.
 SUM: Each rung's uncertainty adds to the next, so independent anchors and methods matter.
+EV: established | The cosmic distance ladder measures distances step by step: each method calibrates the next
+SRC: OpenStax, Astronomy 2e, section 26.4 "The Extragalactic Distance Scale" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/26-4-the-extragalactic-distance-scale
+SRC: OpenStax, Astronomy 2e, section 19.3 "Variable Stars: One Key to Cosmic Distances" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/19-3-variable-stars-one-key-to-cosmic-distances
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What is Leavitt's law? | Cepheid variables' periods correlate with their luminosities.
 Q: What is the most direct way to measure stellar distances? | Trigonometric parallax.
 M1#physics-u31-18-q1: Gaia measures distances using: | Parallax | Redshift | Supernovae | Cepheids only | Astrometry.
@@ -643,6 +701,10 @@ T: Closed | Positive curvature: finite volume and triangle angles greater than 1
 SUM: Combining the expansion rate and contents gives an age of 13.8 billion years and a geometry flat to within 0.2%.
 SUM: Independent ages from the oldest stars, about 12–13.5 Gyr, agree.
 SUM: The CMB peaks' angular size of about 1° depends on geometry, showing a flat universe as inflation predicts.
+EV: established | Combining the expansion rate and the universe's contents gives its age, 13.8 billion years, and its geometry, flat to within 0.2%
+SRC: OpenStax, Astronomy 2e, section 29.1 "The Age of the Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/29-1-the-age-of-the-universe
+SRC: Planck Collaboration, "Planck 2018 results. VI. Cosmological parameters", Astronomy & Astrophysics 641:A6 | primary | 2020
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: How old is the universe? | About 13.8 billion years.
 Q: How does the CMB reveal geometry? | The angular size of acoustic peaks (a known ruler) depends on spatial curvature.
 M1#physics-u31-19-q1: The universe's spatial curvature is: | Consistent with flat | Strongly positive | Strongly negative | Unmeasured | |Ω_{k}| < 0.002.
@@ -674,6 +736,10 @@ T: Big Crunch | The recollapse of a closed universe without Λ.
 SUM: The geometry of the universe depends on its total density compared with the critical density.
 SUM: Closed universes curve back on themselves, open ones curve like saddles, and flat ones follow Euclidean geometry.
 SUM: With dark energy, geometry and fate decouple: a closed universe with enough Λ still expands forever.
+EV: established | The overall geometry of the universe depends on its total density compared with the critical density
+SRC: OpenStax, Astronomy 2e, section 29.2 "A Model of the Universe" | secondary | 2022 | https://openstax.org/books/astronomy-2e/pages/29-2-a-model-of-the-universe
+SRC: OpenStax, College Physics 2e, section 34.4 "Dark Matter and Closure" | secondary | 2022 | https://openstax.org/books/college-physics-2e/pages/34-4-dark-matter-and-closure
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What determines whether the universe is open, flat or closed? | Its total density relative to the critical density.
 Q: Does a closed universe necessarily recollapse? | No; with enough dark energy, it can expand forever.
 M1#physics-u31-20-q1: Ω > 1 corresponds to: | Closed (positive curvature) | Open | Flat | Static | k = +1.
@@ -710,6 +776,9 @@ T: Missing baryons | Baryons in intergalactic space, found in 2020 using fast ra
 SUM: Density parameters give each component's density as a fraction of the critical density.
 SUM: Today Ω_{Λ} ≈ 0.685, Ω_{c} ≈ 0.265 and Ω_{b} ≈ 0.049, with Ω_{k} ≈ 0.
 SUM: Density parameters change with time; quoted values are today's.
+EV: established | Density parameters give each component's density as a fraction of the critical density
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
+SRC: Planck Collaboration, "Planck 2018 results. VI. Cosmological parameters", Astronomy & Astrophysics 641:A6 | primary | 2020
 Q: What is a density parameter? | A component's density divided by the critical density.
 Q: Where are most of the universe's baryons? | In hot, diffuse gas around and between galaxies.
 M1#physics-u31-21-q1: Baryons make up about what fraction of all matter? | ~16% | 50% | 85% | 100% | 0.049/0.31.
@@ -744,6 +813,9 @@ T: f(R) gravity | A theory that replaces R in the action with a function f(R).
 SUM: Modified gravity theories change general relativity on large scales or at low accelerations to explain acceleration or galaxy dynamics.
 SUM: Modifications must hide in the Solar System through screening mechanisms.
 SUM: GW170817 showed gravitational waves travel at c to 10^{-15}, ruling out many scalar–tensor theories.
+EV: established | Modified gravity theories change general relativity on large scales or at low accelerations, and observations increasingly constrain them
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: What is a screening mechanism? | A way for modified gravity effects to be suppressed in dense regions like the Solar System.
 Q: What is MOND? | Modified Newtonian Dynamics, altering gravity at very low accelerations to explain galaxy rotation without dark matter.
 M1#physics-u31-22-q1: GW170817 constrained the speed of gravity to equal c within: | 10^{-15} | 1% | 10% | 10^{-3} | Arrival times.
@@ -776,6 +848,9 @@ T: Ekpyrotic | A cyclic model in which slow contraction smooths the universe ins
 SUM: Alternatives to inflationary Big Bang include cyclic universes, bouncing cosmologies and steady-state theories.
 SUM: Steady state and tired light were ruled out by the CMB and time dilation of supernova light curves.
 SUM: B-modes from primordial gravitational waves would favour inflation over ekpyrotic models.
+EV: established | The steady state model was ruled out by the CMB and evolving radio source counts
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
+SRC: Carroll S.M., Spacetime and Geometry: An Introduction to General Relativity, Addison-Wesley | secondary | 2004
 Q: Why was the steady-state theory abandoned? | The CMB and evolving galaxy and quasar populations contradicted it.
 Q: How could B-mode polarisation discriminate between inflation and cyclic models? | Inflation predicts primordial gravitational waves; ekpyrotic models predict almost none.
 M1#physics-u31-23-q1: Supernova time dilation rules out: | Tired light | The Big Bang | Dark energy | Inflation | Light-curve stretching.
@@ -809,6 +884,9 @@ T: Tensions | Disagreements such as H_{0} (~5σ) and S_{8} (~2–3σ) that may b
 SUM: Modern cosmology combines many independent observations, each constraining different parameters.
 SUM: The six-parameter ΛCDM model fits them remarkably well, though tensions hint at possible new physics.
 SUM: Combining probes breaks degeneracies and cross-checks systematics.
+EV: established | The six-parameter ΛCDM model fits many independent observations remarkably well
+SRC: Planck Collaboration, "Planck 2018 results. VI. Cosmological parameters", Astronomy & Astrophysics 641:A6 | primary | 2020
+SRC: Ryden B., Introduction to Cosmology, 2nd edition, Cambridge University Press | secondary | 2016
 Q: How many free parameters does basic ΛCDM have? | Six.
 Q: Name two current tensions in cosmology. | The Hubble tension and the S_{8} tension (also evolving dark energy hints).
 M1#physics-u31-24-q1: Cosmological data constrain the sum of neutrino masses to below about: | 0.1 eV | 10 eV | 1 keV | 1 eV | Tight bound.
