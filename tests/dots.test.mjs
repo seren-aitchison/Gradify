@@ -270,3 +270,35 @@ test("the sample year: the same every time, nothing after today, and believable"
   assert.ok(Object.values(a.logs).every((x) => Object.values(x).every((v) => v > 0)));
   assert.ok(dayValues(TRACKERS.lessons, a.events).size > 150);
 });
+
+test("this week against the week before: a week still going is compared with the same days", async () => {
+  const { weekPair, compareWeeks } = await import("../kit/game/dots.js");
+  const at = (d, h = 10) => new Date(2026, 11, d, h).getTime(), ago = (d) => new Date(2026, 10, d, 10).getTime();
+  const ev = (t) => ({ type: "lesson", t, xp: 10, course: "bio" });
+  // this week (Sun 29 Nov – Sat 5 Dec... weeks start on the receipt's own day); last week had a lesson on its 7th day too
+  const events = [ev(at(1)), ev(at(2)), ev(ago(24)), ev(ago(28))];
+  const logs = { hours: { "2026-12-01": 2, "2026-11-24": 3 } };
+  const p = weekPair(events, logs, { now: NOW });
+  assert.equal(p.sofar, true);
+  assert.ok(p.through >= 1 && p.through <= 7);
+  assert.equal(p.prev.n.days <= p.through, true, "the week before is cut at the same point");
+  const rows = compareWeeks(p.cur, p.prev), hours = rows.find((r) => r.key === "hours");
+  assert.equal(hours.text, "1h less");
+  assert.equal(weekPair(events, logs, { now: NOW, weekOffset: 1 }).sofar, false, "a finished week is compared whole");
+  assert.deepEqual(compareWeeks({ n: { days: 0, hours: 0, xp: 0, lessons: 0, reviews: 0, questions: 0, papers: 0 } }, { n: { days: 0, hours: 0, xp: 0, lessons: 0, reviews: 0, questions: 0, papers: 0 } }), [], "nothing either week, nothing to say");
+});
+
+test("month in review: the finished month for the first week, then this one so far", async () => {
+  const { reviewMonth, monthReview, sampleYear } = await import("../kit/game/dots.js");
+  assert.deepEqual(reviewMonth(NOW), { year: 2026, month: 10, done: true, key: "2026-11" });
+  assert.deepEqual(reviewMonth(new Date(2026, 11, 9).getTime()), { year: 2026, month: 11, done: false, key: "2026-12" });
+  assert.equal(reviewMonth(new Date(2027, 0, 3).getTime()).key, "2026-12", "January looks back at December");
+  const s = sampleYear({ now: NOW }), list = Object.values(TRACKERS).filter((t) => t.kind !== "habit").map((t) => ({ tracker: t, values: dayValues(t, s.events, s.logs) }));
+  const r = monthReview(list, s.events, { ...reviewMonth(NOW), now: NOW });
+  assert.equal(r.name, "November"); assert.equal(r.of, 30);
+  assert.ok(r.studied > 0 && r.studied <= 30 && r.studiedDays.length === r.studied);
+  assert.ok(r.bestRun >= 1 && r.bestRun <= r.studied);
+  assert.ok(r.rows.every((x, i, a) => i === 0 || a[i - 1].dots >= x.dots), "busiest trackers first");
+  assert.ok(!r.standout || !r.standout.tracker.sensitive, "a private tracker is never the headline");
+  assert.equal(monthReview([], [], { year: 2026, month: 10, now: NOW }).studied, 0);
+});

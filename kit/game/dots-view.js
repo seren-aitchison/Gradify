@@ -17,7 +17,7 @@
 //
 //   mountDots(el, { events, courses, now })
 import { TRACKERS, PALETTE, SURFACES, DEFAULT_SURFACE, DEFAULT_STACK, CUSTOM_ICONS, MONTH_NAMES, WEEKDAYS, SOURCE_NAMES, ROW_HUES, dayValues, levelOf, colourOf, summaryLine, headline, caption, milestone,
-  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog, sampleYear } from "./dots.js";
+  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog, sampleYear, weekPair, compareWeeks, reviewMonth, monthReview } from "./dots.js";
 import { readFeed, onDots } from "./dots-bridge.js";
 import { toast } from "../ui/feedback.js";
 import { esc } from "../core/text.js";
@@ -81,9 +81,23 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   function overviewHtml() {
     const intro = !D.sample && !hasOwnData() ? `<article class="dt-card2 dt-intro"><div><h3>See what a year looks like</h3><p>Preview a sample year with every tracker filled in, and try the share cards. It's clearly marked, never mixed with your own days, and gone in one tap.</p></div>
       <button type="button" class="dt-btn" data-sample="on">${icon("sparkles")}Preview a sample year</button></article>` : "";
-    return `${intro}${todayHtml()}<div class="dt-ohead"><h3>All trackers</h3><button type="button" class="dt-link" data-manage>Edit</button></div>
+    return `${intro}${monthCardHtml()}${todayHtml()}<div class="dt-ohead"><h3>All trackers</h3><button type="button" class="dt-link" data-manage>Edit</button></div>
       <div class="dt-widgets">${pinned().map(widget).join("")}<button type="button" class="dt-w dt-wadd" data-new>${icon("sparkles")}<b>New tracker</b><span>Yes/no or a 1–4 scale, in your colour</span></button></div>
       <p class="dt-note">Tap a tracker to see its year. Kept on this device.</p>`;
+  }
+
+  // ---------- Year: the month just finished, for the first week of the next one ----------
+  function monthCardHtml() {
+    const r = review();
+    if (!r.done || D.monthSeen === r.key || !(r.studied || r.rows.length)) return "";
+    const first = new Date(r.year, r.month, 1).getDay(), studied = new Set(r.studiedDays);
+    const kept = r.standout ? `Kept up ${r.standout.tracker.name.toLowerCase()} ${r.standout.dots} ${r.standout.tracker.dayWord || "day"}s` : "";
+    const line = [r.bestRun > 1 ? `${r.bestRun}-day best run` : "", r.hours ? `${fmt(r.hours)}h logged` : "", r.lessons ? `${r.lessons} lesson${r.lessons === 1 ? "" : "s"}` : "", kept].filter(Boolean).join(" · ");
+    return `<article class="dt-card2 dt-mreview">
+      <div class="dt-mrtop"><span class="dt-kick">Month in review</span><button type="button" class="dt-x" data-month-seen="${r.key}" aria-label="Dismiss ${esc(r.name)} in review">${icon("x")}</button></div>
+      <div class="dt-mrbody"><div><h3>${esc(r.name)}: ${r.studied} of ${r.of} days studied</h3>${line ? `<p>${esc(line)}</p>` : ""}
+        <button type="button" class="dt-btn" data-share-month>${icon("share")}Share ${esc(r.name)}</button></div>
+        <div class="dt-mrcal" role="img" aria-label="${esc(`${r.studied} days studied in ${r.name}`)}">${Array.from({ length: first }, () => "<i class=\"x\"></i>").join("")}${Array.from({ length: r.of }, (_, i) => `<i class="${studied.has(`${r.year}-${String(r.month + 1).padStart(2, "0")}-${String(i + 1).padStart(2, "0")}`) ? "on" : ""}"></i>`).join("")}</div></div></article>`;
   }
 
   // ---------- Year: today's check-in, and the six days before it ----------
@@ -180,12 +194,21 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
 
   // ---------- Week, Topics, Grade ----------
   const receipt = () => weekReceipt(evsNow(), logsNow(), { now: now(), weekOffset: D.week || 0, courseNames: names });
+  // the week against the one before: a week still going against the same days last week; nothing to say if the
+  // week before was empty
+  const comparison = () => {
+    const p = weekPair(evsNow(), logsNow(), { now: now(), weekOffset: D.week || 0, courseNames: names }), had = Object.values(p.prev.n).some((v) => v > 0);
+    return had ? { rows: compareWeeks(p.cur, p.prev).slice(0, 4), sofar: p.sofar } : null;
+  };
+  // the month in review: the one just finished in the first week of a month, else this one so far
+  const review = () => { const m = reviewMonth(now()); return { ...monthReview(trackers().filter((t) => t.kind !== "habit").map((t) => ({ tracker: t, values: values(t) })), evsNow(), { ...m, now: now(), names }), done: m.done, key: m.key }; };
   function weekHtml() {
     const r = receipt(), f = (t) => new Date(t).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
     return `<div class="dt-bar"><div class="dt-seg sm" role="radiogroup" aria-label="Week"><button type="button" role="radio" aria-checked="${!D.week}" data-week="0">This week</button><button type="button" role="radio" aria-checked="${D.week === -1}" data-week="-1">Last week</button></div></div>
       <article class="dt-receipt" aria-label="Lock-in receipt"><h3>GRADIFY</h3><p class="dt-rsub">LOCK-IN RECEIPT</p><p class="dt-rsub">${f(r.start).toUpperCase()} – ${f(r.end - 1).toUpperCase()}</p><hr>
         <dl>${r.lines.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl><hr>
         ${r.top || r.bestDay ? `<dl>${r.top ? `<div><dt>Top subject</dt><dd>${esc(r.top)}</dd></div>` : ""}${r.bestDay ? `<div><dt>Best day</dt><dd>${longDate(r.bestDay.d).split(" ")[0]} · ${r.bestDay.xp} XP</dd></div>` : ""}</dl><hr>` : ""}
+        ${(() => { const c = comparison(); return c?.rows.length ? `<p class="dt-rsub dt-vs">${c.sofar ? "VS THIS POINT LAST WEEK" : "VS THE WEEK BEFORE"}</p><dl>${c.rows.map((x) => `<div><dt>${esc(x.label)}</dt><dd class="${x.delta > 0 ? "up" : ""}">${esc(x.text)}</dd></div>`).join("")}</dl><hr>` : ""; })()}
         <p class="dt-total"><span>TOTAL</span><span>${r.xp} XP</span></p>
         <p class="dt-rsub">${r.days >= 5 ? "*** LOCKED IN ***" : r.days >= 3 ? "** SOLID WEEK **" : "* EVERY DAY COUNTS *"}</p></article>`;
   }
@@ -369,7 +392,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // ---------- the share studio ----------
   function layouts() {
     const lifeRows = pinned().map(full).filter((r) => r.stats.dots), ms = milestone(trackers().map(full));
-    return [["tracker", "Tracker"], ["life", "Life grid"], ...(ms ? [["milestone", "Milestone"]] : []), ["receipt", "Receipt"], ...(mastery().length ? [["topics", "Mastery"]] : []), ["grade", "Grade"]]
+    return [["tracker", "Tracker"], ["life", "Life grid"], ...(ms ? [["milestone", "Milestone"]] : []), ...(review().studied || review().rows.length ? [["month", "Month"]] : []), ["receipt", "Receipt"], ...(mastery().length ? [["topics", "Mastery"]] : []), ["grade", "Grade"]]
       .map(([k, l]) => ({ k, l, ms, lifeRows }));
   }
   const shareTracker = () => (D.zoom && byId(D.zoom)) || pinned().map(full).sort((a, b) => b.stats.dots - a.stats.dots)[0]?.tracker || TRACKERS.hours;
@@ -388,7 +411,11 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     }
     if (layout === "milestone") { const ms = milestone(trackers().map(full)); return ms ? [S.drawMilestone({ ms, theme: themeOf(ms.tracker, surf), year, format, priv }), "gradify-milestone.png", `${ms.n} ${ms.label}`] : null; }
     const th = themeFor(surf, "indigo");
-    if (layout === "receipt") return [S.drawReceipt({ receipt: receipt(), theme: th, format }), "gradify-lock-in-receipt.png", "My lock-in receipt"];
+    if (layout === "receipt") return [S.drawReceipt({ receipt: receipt(), theme: th, format, compare: comparison() }), "gradify-lock-in-receipt.png", "My lock-in receipt"];
+    if (layout === "month") {
+      const r = review(), rows = r.rows.filter((x) => x.tracker.id !== "learning" && x.tracker.id !== "hours").map((x) => ({ ...x, theme: themeOf(x.tracker, surf) }));
+      return [S.drawMonth({ review: r, rows, theme: th, format, priv }), `gradify-${r.key}.png`, `${r.name} in Gradify`];
+    }
     if (layout === "topics") { const list = mastery(), c = list[Math.min(course, list.length - 1)]; return c ? [S.drawMastery({ m: c, theme: th, format, priv }), "gradify-mastery.png", `${c.name}: ${Math.round(c.pct * 100)}%`] : null; }
     const r = gradeNeeded(D.grade); return r ? [S.drawGrade({ result: r, input: D.grade, theme: th, subject: D.grade.subject, format }), "gradify-grade-needed.png", "Grade needed"] : null;
   }
@@ -396,14 +423,16 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   function privateByDefault(layout) {
     if (layout === "tracker") return !!shareTracker().sensitive;
     if (layout === "life") return pinned().map(full).filter((r) => r.stats.dots).slice(0, 6).some((r) => r.tracker.sensitive);
+    if (layout === "month") return review().rows.filter((x) => x.tracker.id !== "learning" && x.tracker.id !== "hours").slice(0, 4).some((x) => x.tracker.sensitive);
     return false;
   }
-  async function openShare() {
+  async function openShare(start = null) {
     if (busy) return; busy = true;
     try {
       const S = await import("./share-card.js");
       const L = layouts(), tabDefault = { year: D.zoom ? "tracker" : "life", week: "receipt", topics: "topics", grade: "grade" }[D.tab];
-      let layout = L.some((x) => x.k === tabDefault) ? tabDefault : "tracker", format = S.FORMATS[D.share?.format] ? D.share.format : "story", priv = null, made = null;
+      const want = start || tabDefault;
+      let layout = L.some((x) => x.k === want) ? want : "tracker", format = S.FORMATS[D.share?.format] ? D.share.format : "story", priv = null, made = null;
       sheet("", (box) => {
         box.classList.add("dt-studio");
         const render = async (focusSel) => {
@@ -480,6 +509,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else if (ds.year) { year = Number(ds.year); paint(); }
     else if (ds.week != null) { D.week = Number(ds.week); save(); paint(); el.querySelector(`[data-week="${ds.week}"]`)?.focus(); }
     else if ("share" in ds) openShare();
+    else if ("shareMonth" in ds) openShare("month");
+    else if (ds.monthSeen) { D.monthSeen = ds.monthSeen; save(); paint(); el.querySelector("[data-tab][aria-selected=true]")?.focus(); }
   });
   el.addEventListener("input", (e) => {
     const f = e.target.closest("[data-grade-form]"); if (!f) return;

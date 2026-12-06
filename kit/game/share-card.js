@@ -153,6 +153,50 @@ export function drawLife({ rows, theme, year, format = "story", priv = false }) 
   return c;
 }
 
+/** a month in review: how many days were studied, the month as a calendar of them, its best run, hours and lessons,
+ *  and the trackers kept most, each in its own colour */
+export function drawMonth({ review: r, rows = [], theme, format = "story", priv = false }) {
+  const story = format === "story", H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144;
+  surface(g, theme, H);
+  drawIcon(g, "calendar", L, 150, 38, theme.accent);
+  kicker(g, `Gradify · Month in review`, L + 56, 180, theme);
+  text(g, `${r.name} ${r.year}`, L, story ? 290 : 268, { size: story ? 76 : 66, weight: 800, colour: theme.ink, track: -1.5, max: R - L });
+  let y = story ? 470 : 410;
+  if (priv) text(g, "days I studied", L, y - 30, { size: 46, weight: 700, colour: theme.ink });
+  else {
+    const big = text(g, String(r.studied), L - 6, y, { size: story ? 190 : 150, weight: 800, colour: theme.ink, track: -7 });
+    text(g, `of ${r.done === false && r.days < r.of ? `${r.days} so far` : r.of}`, L + big + 18, y - (story ? 76 : 60), { size: 40, weight: 700, colour: theme.ink });
+    text(g, "days studied", L + big + 18, y - (story ? 24 : 14), { size: 34, weight: 500, colour: theme.mute });
+  }
+  // the month, Sunday first, a rounded square a day, filled on the days studied
+  const first = new Date(r.year, r.month, 1).getDay(), rowsN = Math.ceil((first + r.of) / 7), gap = 14;
+  const cell = Math.min((R - L - gap * 6) / 7, (story ? 640 : 380) / rowsN - gap), top = y + (story ? 70 : 50), gx = L + (R - L - (cell * 7 + gap * 6)) / 2;
+  const studied = new Set(r.studiedDays), today = new Set(r.keys);
+  ["S", "M", "T", "W", "T", "F", "S"].forEach((d, i) => text(g, d, gx + i * (cell + gap) + cell / 2, top, { size: 24, weight: 600, colour: theme.mute, align: "center" }));
+  for (let i = 0; i < r.of; i++) {
+    const k = `${r.year}-${String(r.month + 1).padStart(2, "0")}-${String(i + 1).padStart(2, "0")}`, slot = first + i;
+    const x = gx + (slot % 7) * (cell + gap), cy = top + 26 + Math.floor(slot / 7) * (cell + gap);
+    fill(g, studied.has(k) ? theme.accent : today.has(k) ? theme.track : mix(theme.track, theme.card, .5), x, cy, cell, cell, cell * .3);
+  }
+  y = top + 26 + rowsN * (cell + gap) + (story ? 60 : 30);
+  hair(g, theme, L, R, y); y += story ? 80 : 64;
+  if (!priv) {
+    const stats = [["Best run", `${r.bestRun}`, r.bestRun === 1 ? "day" : "days"], r.hours ? ["Logged", fmt(r.hours), "h"] : ["XP", fmt(r.xp), ""], ["Lessons", String(r.lessons), ""]], cw = (R - L) / 3;
+    stats.forEach(([k, v, u], i) => { const x = L + i * cw + (i ? 28 : 0); text(g, k, x, y, { size: 28, weight: 500, colour: theme.mute }); figure(g, v, u, x, y + 66, { size: 58, theme, max: cw - 40 }); if (i) g.fillStyle = theme.line, g.fillRect(L + i * cw, y - 34, 2, 120); });
+    y += story ? 160 : 130;
+  }
+  // the trackers kept most (story only: room for them), each a dot in its colour
+  if (story) for (const row of rows.slice(0, priv ? 5 : 4)) {
+    if (y > H - 290) break;
+    fill(g, row.theme.accent, L, y - 24, 26, 26, 8);
+    text(g, row.tracker.name, L + 48, y, { size: 32, weight: 600, colour: theme.ink, max: R - L - 260 });
+    if (!priv) text(g, `${row.dots} ${row.tracker.dayWord || "day"}${row.dots === 1 ? "" : "s"}`, R, y, { size: 30, weight: 600, colour: theme.mute, align: "right" });
+    y += 64;
+  }
+  mark(g, theme, H);
+  return c;
+}
+
 /** a milestone poster: one big number, what it means, and whose it is */
 export function drawMilestone({ ms, theme, year, format = "story", priv = false }) {
   const story = format === "story", H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144;
@@ -177,8 +221,9 @@ export function drawMilestone({ ms, theme, year, format = "story", priv = false 
 }
 
 /** the weekly Lock-In Receipt: a thermal receipt of the week */
-export function drawReceipt({ receipt, theme, format = "story" }) {
-  const lines = receipt.lines, nat = 1500 + Math.max(0, lines.length - 6) * 64, [c, g] = canvas(nat);
+export function drawReceipt({ receipt, theme, format = "story", compare = null }) {
+  const lines = receipt.lines, cmp = compare?.rows?.slice(0, 4) || [];
+  const nat = 1500 + Math.max(0, lines.length - 6) * 64 + (cmp.length ? 110 + cmp.length * 62 : 0), [c, g] = canvas(nat);
   g.fillStyle = theme.bg; g.fillRect(0, 0, W, nat);
   const px = 150, pw = W - 300, py = 70, ph = nat - 200;
   g.save(); g.shadowColor = theme.dark ? "rgba(0,0,0,.6)" : "rgba(0,0,0,.12)"; g.shadowBlur = 50; g.shadowOffsetY = 16;
@@ -201,6 +246,14 @@ export function drawReceipt({ receipt, theme, format = "story" }) {
   if (receipt.top || receipt.bestDay) {
     if (receipt.top) { text(g, "TOP SUBJECT", L, y, { size: 30, weight: 500, colour: ink, font: MONO }); text(g, receipt.top.toUpperCase(), R, y, { size: 30, weight: 700, colour: ink, align: "right", font: MONO, max: 360 }); y += 62; }
     if (receipt.bestDay) { text(g, "BEST DAY", L, y, { size: 30, weight: 500, colour: ink, font: MONO }); text(g, `${new Date(`${receipt.bestDay.d}T12:00`).toLocaleDateString("en-GB", { weekday: "short" }).toUpperCase()} · ${receipt.bestDay.xp} XP`, R, y, { size: 30, weight: 700, colour: ink, align: "right", font: MONO }); y += 62; }
+    y -= 20; dash();
+  }
+  if (cmp.length) {
+    text(g, compare.sofar ? "VS THIS POINT LAST WEEK" : "VS THE WEEK BEFORE", L, y, { size: 26, weight: 600, colour: soft, font: MONO, track: 2 }); y += 62;
+    for (const r of cmp) {
+      text(g, r.label.toUpperCase(), L, y, { size: 30, weight: 500, colour: ink, font: MONO, max: R - L - 240 });
+      text(g, r.text.toUpperCase(), R, y, { size: 30, weight: 700, colour: ink, align: "right", font: MONO }); y += 62;
+    }
     y -= 20; dash();
   }
   text(g, "TOTAL", L, y + 8, { size: 50, weight: 800, colour: ink, font: MONO });

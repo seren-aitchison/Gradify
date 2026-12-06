@@ -438,3 +438,16 @@ button.dt-tick.on { animation: dt-pop .35s cubic-bezier(.3, 1.6, .5, 1); }
 /* notices wait while a tracker sheet or the share studio is open, so nothing sits over a card */
 body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 @media (prefers-reduced-motion: reduce) { .dt-sheetbg { backdrop-filter: none; } }
+
+/* month in review, for the first week of the next month */
+.dt-mreview { display: grid; gap: 10px; }
+.dt-mrtop { display: flex; align-items: center; justify-content: space-between; }
+.dt-mrbody { display: flex; gap: 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.dt-mrbody > div:first-child { flex: 1 1 220px; display: grid; gap: 8px; justify-items: start; }
+.dt-board .dt-mreview .dt-mrbody h3 { margin: 0; font: 600 20px/1.25 var(--sans); color: var(--dt-ink); }
+.dt-mrbody p { margin: 0; color: var(--dt-mute); font-size: 14px; }
+.dt-mrcal { display: grid; grid-template-columns: repeat(7, 12px); gap: 4px; }
+.dt-mrcal i { width: 12px; height: 12px; border-radius: 3px; background: color-mix(in srgb, var(--dt-ink) 10%, transparent); }
+.dt-mrcal i.on { background: var(--dt-accent); }
+.dt-mrcal i.x { visibility: hidden; }
+.dt-receipt dd.up { color: #1f8a5b; }
