@@ -1,0 +1,77 @@
+{
+ "id": "bio-gcse-plant-signs",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Detecting and identifying plant diseases",
+ "title": "Signs of plant disease (1)",
+ "caption": "Some signs that a plant is diseased: it grows less than it should, its leaves have spots, parts of it are rotting, or it has unusual growths.",
+ "alt": "A box labelled signs of disease linked to four boxes: stunted growth; spots on leaves; areas of decay or rot; growths.",
+ "description": [
+  "Stunted growth: the plant is smaller than it should be.",
+  "Spots on the leaves.",
+  "Areas of decay, or rot.",
+  "Growths: unusual lumps on the plant."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "signs of disease",
+   "sub": "what to look for",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "stunted growth",
+   "sub": "smaller than it should be",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "spots on leaves",
+   "sub": "",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "rot",
+   "sub": "areas of decay",
+   "tone": "a4",
+   "col": 2,
+   "row": 1
+  },
+  {
+   "id": "d",
+   "label": "growths",
+   "sub": "unusual lumps",
+   "tone": "a3",
+   "col": 3,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  },
+  {
+   "from": "m",
+   "to": "d"
+  }
+ ]
+}
