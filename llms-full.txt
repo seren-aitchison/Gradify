@@ -2298,6 +2298,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Residual: Observed minus fitted value: e = y − ŷ (https://getgradify.com/terms/residual/)
 - Resilience: The ability of a supply chain to withstand and recover from disruption (https://getgradify.com/terms/resilience/)
 - Resolution: The smallest distance between two points that can still be seen as separate (https://getgradify.com/terms/resolution/)
+- Resolving power: How close together two points can be and still be seen as separate; the higher it is, the finer the detail (https://getgradify.com/terms/resolving-power/)
 - Resonance: Absorption of radio waves that flips nuclear spin (https://getgradify.com/terms/resonance/)
 - ReSPECT: A process for recording personalised recommendations for emergency care, including CPR (https://getgradify.com/terms/respect/)
 - Resultant force: The single force with the same effect as all forces acting on an object (https://getgradify.com/terms/resultant-force/)

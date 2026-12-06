@@ -78041,5 +78041,47 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "bio-gcse-microscopy-timeline": {
+  "title": "How microscopes let us see more of the cell",
+  "caption": "Each step in the history of microscopes showed more of the cell. Early light microscopes revealed cells and bacteria; better lenses and stains showed some parts inside cells; electron microscopes, with far higher magnification and resolving power, revealed the many small structures inside cells.",
+  "alt": "Four boxes in a row, joined by arrows: Hooke names cells in 1665; van Leeuwenhoek sees bacteria in the 1670s; better lenses and stains show parts inside cells; electron microscopes reveal sub-cellular structures in fine detail.",
+  "description": [
+   "1665: Robert Hooke looks at cork through a lens and names the box-like structures cells.",
+   "1670s: Antony van Leeuwenhoek, a skilled lens-maker, sees bacteria and other single-celled organisms.",
+   "Later, better lenses and staining let scientists see some parts inside cells, such as the nucleus.",
+   "Electron microscopes use a beam of electrons, giving much higher magnification and resolving power, and reveal structures such as ribosomes."
+  ],
+  "course": "biology",
+  "lesson": "Microscopy",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Microscopy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

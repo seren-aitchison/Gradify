@@ -4,12 +4,13 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
   "u15-03": "Cell specialisation",
-  "u15-04": "Cell differentiation"
+  "u15-04": "Cell differentiation",
+  "u15-05": "Microscopy"
  },
  "lessons": {
   "u15-01": {
@@ -60,6 +61,18 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.1.1.4.c"
    ],
    "publishedOn": "2026-12-05"
+  },
+  "u15-05": {
+   "topic": "biology/microscopy",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "9c35cc931a0ced1a",
+   "reqs": [
+    "aqa-gcse-biology:4.1.1.5.a",
+    "aqa-gcse-biology:4.1.1.5.b",
+    "aqa-gcse-biology:4.1.1.5.c"
+   ],
+   "publishedOn": "2026-12-06"
   }
  },
  "blurb": "Lessons written at exam level, each teaching the requirements of the qualifications that need it, and checked against cited sources. Each one says whether AI or a subject expert checked it.",

@@ -2411,6 +2411,11 @@
      "id": "u15-04",
      "title": "Cell differentiation",
      "module": "Cell biology"
+    },
+    {
+     "id": "u15-05",
+     "title": "Microscopy",
+     "module": "Cell biology"
     }
    ]
   }
@@ -2424,7 +2429,8 @@
    "note": "Typical sizes, rounded: real cells of one type vary. The light-microscope limit is taken as about 200 nm.",
    "tasks": null,
    "lessons": [
-    "u15-01"
+    "u15-01",
+    "u15-05"
    ],
    "url": "https://getgradify.com/scigradify/biology/#/practice/cell-scale"
   },

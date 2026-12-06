@@ -381,4 +381,93 @@ SRC: OpenStax, Anatomy and Physiology 2e, section 3.6 "Cellular Differentiation"
 SRC: OpenStax, Biology 2e, sections 30.1 "The Plant Body" and 30.2 "Stems": meristems at root and shoot tips make cells that differentiate; stems and roots grow throughout life | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/30-1-the-plant-body
 SRC: OpenStax, Biology 2e, section 32.3 "Asexual Reproduction": plants propagated from stem cuttings | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/32-3-asexual-reproduction
 SRC: OpenStax, Anatomy and Physiology 2e, sections 18.3 "Erythrocytes" (red blood cells live up to 120 days; more than 2 million made per second) and 5.1 "Layers of the Skin" (basal cells divide; surface cells shed and replaced) | secondary | 2026-12-05 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes
+
+## Microscopy
+TIER: AI-checked
+S: Almost everything you know about cells was discovered through microscopes. Light microscopes revealed cells in the 1600s; electron microscopes, much later, revealed the small structures inside them. This lesson compares the two kinds of microscope, explains why electron microscopes show so much more, and shows you how to calculate magnification, real size and image size.
+LV: GCSE · Foundation and Higher
+O: Describe how microscopes have developed over time, and explain how electron microscopes have increased our understanding of the parts inside cells
+O: Compare light and electron microscopes in terms of magnification and resolving power
+O: Calculate magnification, real size or image size, giving answers in standard form where needed
+REQ: aqa-gcse-biology:4.1.1.5.a @1
+REQ: aqa-gcse-biology:4.1.1.5.b @1,2
+REQ: aqa-gcse-biology:4.1.1.5.c @3
+PRE: Eukaryotes and prokaryotes
+H: How microscopes developed @1
+HOOK: In 1665, a scientist looked at a thin slice of cork through a lens and saw rows of tiny empty boxes. He called them "cells". What do you think he could not see, that a modern microscope shows?
+P: Cells are far too small to see with the naked eye, so the history of cell biology is the history of the **microscope**. Each improvement let scientists see more:
+- **1665:** Robert Hooke looked at cork through a lens and named the box-like units he saw **cells**.
+- **1670s:** Antony van Leeuwenhoek, a skilled lens-maker, saw bacteria and other single-celled organisms for the first time.
+- **Later:** better lenses, better-built microscopes and **stains** (dyes that colour parts of a cell) let scientists see some parts inside cells, such as the nucleus.
+- **Much later:** the **electron microscope** was invented. It uses a beam of electrons instead of light, and shows cells in far finer detail.
+D: bio-gcse-microscopy-timeline
+P: Light microscopes showed that living things are made of cells, but they could not show most of what is inside a cell. **Electron microscopes** changed that. They let biologists see many more **sub-cellular structures** and the detail inside them: ribosomes, which are far too small for a light microscope; the folded inner membrane of a mitochondrion; and the membranes inside a chloroplast. Seeing these structures helped biologists work out what each one does.
+M1@1: How did electron microscopes increase our understanding of cells? | They revealed many small parts of cells in fine detail | They let us watch living cells moving and dividing | They showed for the first time that cells exist | They let us see the colours of the parts of cells | Electron microscopes revealed small structures such as ribosomes, and the detail inside mitochondria and chloroplasts. Cells were first seen with light microscopes in the 1600s, and an electron microscope cannot show living cells or true colours.
+K: Microscopes improved over time; **electron microscopes** revealed many more **sub-cellular structures**, and helped biologists work out what they do.
+H: Light and electron microscopes @2
+P: Two things decide how much a microscope can show:
+- **Magnification**: how many times bigger the image is than the real object.
+- **Resolving power** (resolution): how close together two points can be and still be seen as two separate points. The higher the resolving power, the sharper and more detailed the image.
+P: Magnifying alone is not enough. If you blow up a blurry photo it gets bigger but no clearer. A microscope can only show detail its resolving power can separate, so resolving power sets how much detail you can see.
+- **Light microscope:** a school one usually magnifies up to about ×400 (about ×1000 with a special oil lens). It can't separate points closer than about 200 nm. It can show living cells, in colour, and it is cheap and easy to use.
+- **Electron microscope:** a much higher magnification, ×100 000 or more, and a much higher resolving power: it can separate points far less than 1 nm apart. But the specimen must be in a vacuum and is killed when it is prepared, so living cells can't be viewed, and the microscope is large and expensive.
+P: An electron microscope wins on both counts: it magnifies far more **and** resolves far finer detail, so it shows the inside of a cell far more clearly.
+!: "An electron microscope is better just because it magnifies more." Its key advantage is its much higher resolving power. Without that, extra magnification would only make a blurry image bigger.
+!: "You can watch living cells with an electron microscope." The specimen is in a vacuum and is killed when it is prepared. To watch living cells, scientists use a light microscope.
+IX: cell-scale
+M2@2: What does the resolving power of a microscope tell you? | How close two points can be and still be seen as separate | How many times larger the image is than the object | How bright the light or beam passing through it is | How large an object can be and still fit on a slide | Resolving power is the ability to distinguish two points that are close together. How many times bigger the image is, is magnification.
+MS1@2: Which of these are advantages of an electron microscope over a light microscope? | Much higher magnification ; Much higher resolving power ; Shows sub-cellular structures in finer detail | Can be used to view living cells ; Is cheaper and smaller ; Shows the natural colours of cells | Electron microscopes magnify far more and resolve far finer detail, so they show small structures clearly. Light microscopes are the ones that show living cells, in colour, and are cheaper and smaller.
+K: Compared with a light microscope, an electron microscope magnifies far more and has a far higher **resolving power**, so it shows far more detail; a light microscope can show living cells.
+H: Calculating magnification @3
+P: Magnification is the size of the image divided by the real size of the object:
+E: magnification = image size ÷ real size
+P: You can rearrange it to find the real size or the image size. A formula triangle can help: cover the quantity you want.
+E: real size = image size ÷ magnification
+E: image size = magnification × real size
+P: Two rules matter. First, **the two sizes must be in the same unit** before you divide: convert using 1 mm = 1000 µm and 1 µm = 1000 nm. Second, **magnification has no unit**: it is just a number of times, written like ×500.
+X: In a drawing, a cell is 30 mm across. The real cell is 60 µm across. Calculate the magnification.
+> Put both sizes in the same unit: 30 mm = 30 × 1000 = 30 000 µm.
+> magnification = image size ÷ real size = 30 000 µm ÷ 60 µm = 500.
+> The magnification is ×500 (no unit).
+X: In an electron micrograph at ×20 000, a mitochondrion is 30 mm long. Calculate its real length in metres, in standard form.
+> real size = image size ÷ magnification = 30 mm ÷ 20 000 = 0.0015 mm.
+> Convert to metres: 0.0015 mm ÷ 1000 = 0.0000015 m.
+> In standard form: 1.5 × 10^{-6} m (which is 1.5 µm).
+X: A cell is 25 µm across. A student views it at ×400. How big will its image be, in millimetres?
+> image size = magnification × real size = 400 × 25 µm = 10 000 µm.
+> Convert to millimetres: 10 000 µm ÷ 1000 = 10 mm.
+!: "Magnification is measured in millimetres." Magnification has no unit, because it is one length divided by another. It is written as a number of times, such as ×400.
+!: "Divide the image in mm by the real size in µm straight away." The units must match first. 30 mm ÷ 60 µm is not 0.5; convert 30 mm to 30 000 µm, giving 500.
+NUM2@3: A cheek cell is 50 µm across. In a photo, its image is 20 mm across. What is the magnification? | 400 | 0 | times | Convert the image to µm: 20 mm × 1000 = 20 000 µm. Then magnification = 20 000 µm ÷ 50 µm = 400, so ×400.
+NUM3@3: In an electron micrograph at ×50 000, a ribosome's image is 1.25 mm across. What is the real width of the ribosome, in nm? | 25 | 0 | nm | Real size = 1.25 mm ÷ 50 000 = 0.000025 mm. Convert: 0.000025 mm × 1000 = 0.025 µm, and 0.025 µm × 1000 = 25 nm.
+M3@3: A chloroplast's real length is 0.005 mm. Which is this length in metres, in standard form? | 5 × 10^{-6} m | 5 × 10^{-3} m | 5 × 10^{-5} m | 5 × 10^{-4} m | 0.005 mm ÷ 1000 = 0.000005 m. Count the places the decimal point moves to reach 5: six, so it is 5 × 10^{-6} m (5 µm).
+SA2@2: Explain why an electron microscope shows ribosomes but a light microscope does not. | Ribosomes are very small, smaller than the smallest detail a light microscope can resolve (about 200 nm), so with light they cannot be seen as separate structures, however much the image is magnified. An electron microscope has a far higher resolving power, so it can separate structures that small and show them clearly. | Ribosomes are very small (smaller than about 200 nm) ; Light microscope resolving power is too low to separate them ; Electron microscope has much higher resolving power
+K: magnification = image size ÷ real size. Put both sizes in the **same unit** first; magnification has **no unit**; give tiny real sizes in **standard form**.
+EXAM2#biology-u15-05-e1@3: Calculate the magnification of a student's drawing of a cell. The drawing is 40 mm wide and the real cell is 0.08 mm wide. | 2 | magnification = image size ÷ real size = 40 mm ÷ 0.08 mm = 500. The magnification is ×500, with no unit. | Uses magnification = image size ÷ real size (40 ÷ 0.08) ; Magnification is ×500 (no unit) | Dividing the real size by the image size (0.002) ; Giving a unit such as mm with the answer |  | A calculate question gives one mark for using the right method and one for the answer. Both sizes are already in mm, so no conversion is needed here; check the units match before you divide.
+EXAM3#biology-u15-05-e2@2: Compare a light microscope with an electron microscope. | 4 | Both magnify images of cells. Compared with a light microscope, an electron microscope gives a far greater magnification and a far higher resolving power, so it shows sub-cellular structures such as ribosomes in finer detail. A light microscope can be used to view living cells, whereas an electron microscope cannot, because the specimen is in a vacuum and is killed. | Both magnify images (of cells) ; Electron microscope gives greater magnification ; Electron microscope has higher resolving power (shows finer detail) ; Light microscope can view living cells, electron cannot | Saying only that the electron microscope is "better" ; Mixing up magnification and resolving power ; Describing only one microscope |  | Compare needs similarities and differences, side by side. The two differences examiners look for first are magnification and resolving power; the living-cells point and a similarity earn the rest.
+EXAM3#biology-u15-05-e3@1: Explain how the development of the electron microscope increased biologists' understanding of cells. | 3 | Compared with a light microscope, the electron microscope magnifies far more and has a far higher resolving power. This meant cells could be seen in far more detail. So biologists could see sub-cellular structures, such as ribosomes, that were too small to see before, and work out what they do. | Magnifies more and has higher resolving power ; → So cells can be seen in far more detail ; → So more sub-cellular structures were seen (and understood) | Saying only that it magnifies more ; Saying that it showed cells for the first time ; Not linking the detail to understanding |  | Explain questions reward a chain of linked reasons. Start with the difference in the microscope, link it to finer detail, then link that to seeing and understanding sub-cellular structures. A list of facts with no links scores less.
+EV: established | Light microscopes used in schools magnify up to about ×400 (about ×1000 with oil immersion) and resolve to about 200 nm; electron microscopes magnify about ×100 000 or more and resolve far finer detail, but cannot view living specimens.
+EV: established | Hooke named cells in 1665 and van Leeuwenhoek observed bacteria in the 1670s; later improvements in lenses and staining revealed structures inside cells.
+T: Magnification | How many times bigger an image is than the real object; image size ÷ real size, with no unit
+T: Resolving power | How close together two points can be and still be seen as separate; the higher it is, the finer the detail
+T: Light microscope | A microscope that uses light and glass lenses; it can show living cells, in colour
+T: Electron microscope | A microscope that uses a beam of electrons; much higher magnification and resolving power, but no living cells
+T: Micrograph | A photograph taken through a microscope
+T: Stain | A dye used to colour parts of a cell so they show up under a microscope
+Q: What is the formula for magnification? | magnification = image size ÷ real size
+Q: What is resolving power? | How close two points can be and still be seen as separate; it decides how much detail a microscope shows.
+Q: Give two advantages of an electron microscope over a light microscope. | Much higher magnification and much higher resolving power, so finer detail of sub-cellular structures.
+Q: Give one advantage of a light microscope over an electron microscope. | It can show living cells (also: it is cheaper, smaller and shows colour).
+Q: Does magnification have a unit? | No: it is a number of times, written like ×400.
+Q: What must you do before dividing image size by real size? | Put both sizes in the same unit (1 mm = 1000 µm).
+Q: An image is 10 mm long at ×400. What is the real size in µm? | 10 mm = 10 000 µm; 10 000 ÷ 400 = 25 µm.
+Q: Who named cells, and when? | Robert Hooke, in 1665, from looking at cork.
+SUM: Cells were first seen with light microscopes in the 1600s; better lenses and stains later showed some parts inside them.
+SUM: Electron microscopes magnify far more than light microscopes and resolve far finer detail, so they show far more of a cell.
+SUM: Electron microscopes revealed many more sub-cellular structures, such as ribosomes, and helped biologists work out what they do.
+SUM: Light microscopes can show living cells; electron microscopes can't, because specimens are killed and kept in a vacuum.
+SUM: magnification = image size ÷ real size, with both sizes in the same unit and no unit on the answer.
+SUM: Rearrange the formula to find real size or image size, and give very small sizes in standard form.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.5 "Microscopy" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells": Hooke (1665) and van Leeuwenhoek (1670s); lenses and staining; light microscopes about ×400 (×1000 with oil), resolution about 200 nm; electron microscopes about ×100 000, resolution 50 pm; specimens killed, vacuum, no living cells; bulkier and more expensive | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
 `;

@@ -563,9 +563,9 @@
    ]
   },
   "4.1.1.5.a": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-26",
      "coverage": "partial",
@@ -578,12 +578,25 @@
       "structur"
      ]
     }
+   ],
+   "hash": "9dd5283faf2a1997",
+   "by": "content-engine",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-05",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
    ]
   },
   "4.1.1.5.b": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-26",
      "coverage": "partial",
@@ -600,12 +613,26 @@
       "structur"
      ]
     }
+   ],
+   "hash": "faa2d440b6536c6a",
+   "by": "content-engine",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-05",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ],
+     "published": true
+    }
    ]
   },
   "4.1.1.5.c": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u09-26",
      "coverage": "partial",
@@ -618,6 +645,19 @@
       "microscopy",
       "size"
      ]
+    }
+   ],
+   "hash": "0ff14b680a68d12b",
+   "by": "content-engine",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-05",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
     }
    ]
   },
