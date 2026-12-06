@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-resistance",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Antibiotics and painkillers",
+ "title": "How antibiotic resistance spreads",
+ "caption": "Bacteria vary. An antibiotic kills most of them, but any that happen to be resistant survive and reproduce. Their offspring are resistant too, so a resistant strain builds up and can spread.",
+ "alt": "Four boxes in a line: bacteria vary and a few are resistant; the antibiotic kills the rest; resistant bacteria survive and reproduce; a resistant strain spreads.",
+ "description": [
+  "In a population of bacteria, a few happen to be resistant to an antibiotic.",
+  "The antibiotic kills the bacteria that aren't resistant.",
+  "The resistant bacteria survive and reproduce, passing on resistance.",
+  "A resistant strain builds up and spreads, and the antibiotic no longer works against it."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "bacteria vary",
+   "sub": "a few happen to be resistant",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "antibiotic used",
+   "sub": "kills the non-resistant ones",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "survivors reproduce",
+   "sub": "offspring are resistant",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "resistant strain",
+   "sub": "spreads; the antibiotic fails",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  }
+ ]
+}

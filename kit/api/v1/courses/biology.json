@@ -2586,6 +2586,26 @@
      "id": "u15-39",
      "title": "Fungal and protist diseases",
      "module": "Infection and response"
+    },
+    {
+     "id": "u15-40",
+     "title": "Human defence systems",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-41",
+     "title": "Vaccination",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-42",
+     "title": "Antibiotics and painkillers",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-43",
+     "title": "Discovering and testing new drugs",
+     "module": "Infection and response"
     }
    ]
   }
