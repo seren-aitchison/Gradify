@@ -1,0 +1,64 @@
+{
+ "id": "bio-gcse-photo-variables",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Light intensity and photosynthesis",
+ "title": "Variables in the photosynthesis investigation",
+ "caption": "The independent variable is light intensity, changed by moving the lamp; the dependent variable is the rate of oxygen production. Temperature, carbon dioxide, the pondweed and the time for each reading are kept the same.",
+ "alt": "Three boxes: independent variable (light intensity, set by lamp distance); dependent variable (volume of oxygen or number of bubbles in a fixed time); control variables (temperature, carbon dioxide, same pondweed, same time).",
+ "description": [
+  "Independent variable, the one you change: light intensity, set by the lamp's distance.",
+  "Dependent variable, the one you measure: volume of oxygen, or bubbles, in a fixed time.",
+  "Control variables, kept the same: temperature, carbon dioxide, the same pondweed, the same time."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "a fair test",
+   "sub": "",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "independent variable",
+   "sub": "light intensity, set by the lamp's distance",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "dependent variable",
+   "sub": "volume of oxygen, or bubbles, in a fixed time",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "control variables",
+   "sub": "temperature, carbon dioxide, the same pondweed, the same time",
+   "tone": "a5",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  }
+ ]
+}

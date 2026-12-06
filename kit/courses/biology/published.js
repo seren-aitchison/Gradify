@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n> Ecology\n* Sampling with quadrats and transects\n* Temperature and the decay of milk",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -51,7 +51,12 @@ export const PUBLISHED = {
   "u15-43": "Discovering and testing new drugs",
   "u15-44": "Monoclonal antibodies",
   "u15-45": "Detecting and identifying plant diseases",
-  "u15-46": "Plant defences"
+  "u15-46": "Plant defences",
+  "u15-47": "Light intensity and photosynthesis",
+  "u15-48": "Measuring reaction time",
+  "u15-49": "Seedlings, light and gravity",
+  "u15-50": "Sampling with quadrats and transects",
+  "u15-51": "Temperature and the decay of milk"
  },
  "lessons": {
   "u15-01": {
@@ -669,6 +674,56 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.3.3.2.b",
     "aqa-gcse-biology:4.3.3.2.c",
     "aqa-gcse-biology:4.3.3.2.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-47": {
+   "topic": "biology/light-intensity-and-photosynthesis",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "bdaeedcf88df123b",
+   "reqs": [
+    "aqa-gcse-biology:4.4.1.2.RP6"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-48": {
+   "topic": "biology/measuring-reaction-time",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "56a98c4e3ac5f496",
+   "reqs": [
+    "aqa-gcse-biology:4.5.2.1.RP7"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-49": {
+   "topic": "biology/seedlings-light-and-gravity",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "7204e1dc25fff58a",
+   "reqs": [
+    "aqa-gcse-biology:4.5.4.1.RP8"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-50": {
+   "topic": "biology/sampling-with-quadrats-and-transects",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "bcde4197af7e7b06",
+   "reqs": [
+    "aqa-gcse-biology:4.7.2.1.RP9"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-51": {
+   "topic": "biology/temperature-and-the-decay-of-milk",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "ad289a2d4346f27d",
+   "reqs": [
+    "aqa-gcse-biology:4.7.2.3.RP10"
    ],
    "publishedOn": "2026-12-06"
   }

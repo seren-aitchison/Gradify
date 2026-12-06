@@ -1,0 +1,57 @@
+{
+ "id": "bio-gcse-gravitropism",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Seedlings, light and gravity",
+ "title": "Why a root grows downwards",
+ "caption": "In a root lying on its side, auxin collects on the lower side. In roots, auxin slows cell elongation, so the upper side grows faster and the root bends downwards.",
+ "alt": "Four boxes in a line: root lying on its side; auxin collects on the lower side; cells on the lower side elongate less; the root bends downwards.",
+ "description": [
+  "A root is lying on its side.",
+  "Auxin collects on the lower side of the root.",
+  "In roots, auxin slows cell elongation, so the upper side grows faster.",
+  "The root bends downwards."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "root on its side",
+   "sub": "gravity acts downwards",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "auxin on the lower side",
+   "sub": "pulled down by gravity",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "lower side grows less",
+   "sub": "in roots auxin slows elongation",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "root bends down",
+   "sub": "positive gravitropism",
+   "tone": "a3"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  }
+ ]
+}

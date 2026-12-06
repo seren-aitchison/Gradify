@@ -1,0 +1,91 @@
+{
+ "id": "bio-gcse-seedling-method",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Seedlings, light and gravity",
+ "title": "Growing seedlings in different light",
+ "caption": "Germinate the same number of seeds on equally damp cotton wool in three dishes. Measure the seedlings, then put one dish in full light, one in light from one side, and one in the dark. Measure every day and draw them.",
+ "alt": "Six boxes in order: damp cotton wool in three dishes; same number of seeds in each; let them germinate; measure each seedling; put dishes in different light; measure daily and draw.",
+ "description": [
+  "Line three dishes with cotton wool soaked in the same amount of water.",
+  "Put the same number of seeds, for example ten, in each dish.",
+  "Leave them in a warm place to germinate, adding the same amount of water to each dish every day.",
+  "Measure the height of each seedling in millimetres.",
+  "Put one dish in full light, one where light comes from one side, and one in the dark.",
+  "Measure every day for several days, work out the mean height, and make labelled drawings."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "three dishes",
+   "sub": "cotton wool, same amount of water",
+   "tone": "a4",
+   "col": 0,
+   "row": 0
+  },
+  {
+   "id": "b",
+   "label": "same number of seeds",
+   "sub": "e.g. ten in each dish",
+   "tone": "a1",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "c",
+   "label": "germinate",
+   "sub": "warm place, watered daily",
+   "tone": "a2",
+   "col": 2,
+   "row": 0
+  },
+  {
+   "id": "d",
+   "label": "measure",
+   "sub": "height of each seedling, in mm",
+   "tone": "a5",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "e",
+   "label": "different light",
+   "sub": "full light, one side, darkness",
+   "tone": "a3",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "f",
+   "label": "measure daily, draw",
+   "sub": "mean height; labelled drawings",
+   "tone": "a1",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  },
+  {
+   "from": "d",
+   "to": "e"
+  },
+  {
+   "from": "e",
+   "to": "f"
+  }
+ ]
+}

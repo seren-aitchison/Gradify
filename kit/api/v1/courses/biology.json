@@ -2568,6 +2568,11 @@
      "module": "Bioenergetics"
     },
     {
+     "id": "u15-47",
+     "title": "Light intensity and photosynthesis",
+     "module": "Bioenergetics"
+    },
+    {
      "id": "u15-36",
      "title": "Communicable diseases",
      "module": "Infection and response"
@@ -2621,6 +2626,26 @@
      "id": "u15-46",
      "title": "Plant defences",
      "module": "Infection and response"
+    },
+    {
+     "id": "u15-48",
+     "title": "Measuring reaction time",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-49",
+     "title": "Seedlings, light and gravity",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-50",
+     "title": "Sampling with quadrats and transects",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-51",
+     "title": "Temperature and the decay of milk",
+     "module": "Ecology"
     }
    ]
   }

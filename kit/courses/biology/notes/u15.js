@@ -2828,6 +2828,98 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.2.3 "Metab
 SRC: OpenStax, Biology 2e, section 6.1 "Energy and Metabolism": metabolism is all the chemical reactions in a cell or organism; building molecules needs energy, breaking them down releases it | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism
 SRC: OpenStax, Biology 2e, section 7.6 "Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways": glycogen, triglycerides of glycerol and fatty acids, and proteins are broken down to feed respiration; amino acids are deaminated and the nitrogen excreted as urea | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways
 
+## Light intensity and photosynthesis
+TIER: AI-checked
+S: This is the sixth required practical in GCSE Biology: finding out how light intensity affects the rate of photosynthesis in pondweed. Pondweed gives off bubbles of oxygen as it photosynthesises, so you can measure the rate directly. This lesson covers the method and why each step is done, how to calculate rates and use the inverse square law, and how to explain and evaluate the results using limiting factors.
+LV: GCSE · Foundation and Higher
+O: Describe how to measure the way light intensity changes the rate of photosynthesis in pondweed, explaining the reason for each step
+O: Calculate rates of photosynthesis, and use the inverse square law to compare light intensities (Higher)
+O: Explain the shape of a graph of rate against light intensity using limiting factors, and evaluate the investigation
+REQ: aqa-gcse-biology:4.4.1.2.RP6 @1,2,3
+H: Measuring photosynthesis @1
+HOOK: On a sunny day, a pond plant can be covered in tiny bubbles. What is in the bubbles, and why might there be fewer on a cloudy day?
+P: **Photosynthesis** is the process in which plants use **light energy** to make glucose from carbon dioxide and water. Oxygen is given off as a by-product:
+E: carbon dioxide + water → glucose + oxygen
+P: In this practical you investigate an **aquatic organism**, one that lives in water. An underwater plant such as pondweed releases the oxygen as **bubbles** of gas. The faster it photosynthesises, the more oxygen it gives off. So measuring the volume of gas made in a fixed time gives you the **rate of photosynthesis**.
+D: bio-gcse-pondweed-method
+P: The method, with the reason for each step:
+- Use a **freshly cut** piece of pondweed, with its cut end upwards, so that bubbles come out freely from the cut.
+- Put it in a beaker of water under an upturned **funnel**, with a **measuring cylinder** full of water over the funnel. Gas rising from the pondweed collects at the top of the cylinder, pushing the water down.
+- Put a lamp a measured distance away, for example 100 cm, using a **metre rule**. Changing the distance changes the **light intensity** the pondweed receives.
+- **Leave the pondweed for a few minutes** at each new distance before measuring, so it has time to adjust to the new light intensity.
+- **Measure the volume of gas**, or count the bubbles, over a fixed time such as 3 minutes.
+- Move the lamp closer, for example to 80, 60, 40 and 20 cm, and repeat.
+P: The **independent variable** is light intensity, changed by moving the lamp. The **dependent variable** is the volume of oxygen made in the fixed time. **Control variables** include the temperature, the amount of carbon dioxide in the water, the piece of pondweed, and the time for each reading.
+D: bio-gcse-photo-variables
+P: A lamp also gives off heat, which could warm the water and speed up photosynthesis. Keeping the pondweed in a large volume of water, or putting a beaker of water between the lamp and the pondweed, stops the temperature rising much. Check it with a **thermometer**. Light from windows or other lamps would also change the light intensity, so the room is often darkened.
+!: "Counting bubbles is just as good as measuring the volume." Bubbles can be different sizes, so the same number of bubbles doesn't always mean the same amount of oxygen. Measuring the volume of gas is more accurate.
+!: "The lamp's heat doesn't matter, because it is light we're testing." If the water warms up, the rate could rise because of the temperature, not the light. Temperature must be kept the same.
+M1@1: Why is the volume of gas a better measure than the number of bubbles? | Bubbles can be different sizes, so a count can mislead | Counting the bubbles always takes much longer to do | Bubbles contain carbon dioxide, not oxygen | The volume is not affected by the light intensity | Bubbles vary in size, so the same number of bubbles doesn't always hold the same volume of oxygen. Measuring the volume avoids this.
+MS2@1: Which of these should be kept the same in the pondweed investigation? | The temperature of the water ; The piece of pondweed ; The time for each reading | The distance of the lamp from the pondweed ; The volume of gas collected ; The light intensity | Temperature, the pondweed and the timing are control variables. The lamp's distance sets the light intensity (the independent variable), and the volume of gas is the dependent variable.
+K: Pondweed gives off **oxygen** bubbles; collect the gas in a **measuring cylinder** over a **funnel**. Change the **lamp distance** to change **light intensity**; keep **temperature** the same; measure for a **fixed time**.
+H: Rates and the inverse square law @2
+P: The rate of photosynthesis is the volume of oxygen made per minute:
+E: rate = volume of oxygen ÷ time
+X: The pondweed produced 3.6 cm³ of gas in 3 minutes with the lamp at 40 cm. Calculate the rate of photosynthesis.
+> rate = volume ÷ time = 3.6 ÷ 3 = 1.2 cm^{3} per minute.
+P: Moving the lamp closer increases the light intensity, but not in a straight line. **Light intensity is inversely proportional to the square of the distance** from the lamp. This is the **inverse square law**:
+E: light intensity ∝ 1 ÷ distance^{2}
+D: bio-gcse-inverse-square
+P: So if you **double** the distance, the light intensity falls to a **quarter**, because 2² = 4. If you halve the distance, it becomes four times greater. To compare two distances, divide the larger distance by the smaller one, then square the answer.
+X: (Higher) A lamp is moved from 20 cm to 10 cm from the pondweed. How many times greater is the light intensity?
+> The distance is halved: 20 ÷ 10 = 2 times closer.
+> Light intensity increases by 2^{2} = 4 times.
+> So the light intensity at 10 cm is 4 times the light intensity at 20 cm.
+P: You can plot your results with **light intensity** on the x-axis, worked out as 1 ÷ distance², or simply with **distance**. Remember that a shorter distance means a higher light intensity.
+!: "Moving the lamp twice as close doubles the light intensity." Light intensity depends on 1 ÷ distance², so halving the distance makes it four times greater, not twice.
+NUM1@2: Pondweed produced 4.5 cm³ of gas in 5 minutes. Calculate the rate in cm³ per minute. | 0.9 | 0.01 | cm³/min | Rate = 4.5 ÷ 5 = 0.9 cm³ per minute.
+NUM2@2: (Higher) A lamp is moved from 30 cm to 10 cm from the pondweed. How many times greater is the light intensity? | 9 | 0 | times | The lamp is 30 ÷ 10 = 3 times closer, so the light intensity is 3 × 3 = 9 times greater.
+M2@2: (Higher) A lamp is moved from 10 cm to 20 cm away from the pondweed. What happens to the light intensity? | It falls to a quarter of what it was | It falls to half of what it was | It stays the same as before | It doubles to twice what it was | Doubling the distance makes the light intensity 1 ÷ 2² = 1/4 of what it was: the inverse square law.
+K: Rate = **volume of oxygen ÷ time**. Light intensity **∝ 1 ÷ distance²**: double the distance and the intensity falls to a **quarter**.
+H: Limiting factors and evaluation @3
+P: A **limiting factor** is the factor that is in shortest supply, and so stops the rate of photosynthesis going any faster. The rate of photosynthesis can be limited by **light intensity**, **temperature**, **carbon dioxide concentration** or the **amount of chlorophyll**.
+D: bio-gcse-light-rate-graph
+P: A typical graph of rate against light intensity has two parts:
+- At **low light intensity**, the rate rises as the light increases. Light is the limiting factor: more light means faster photosynthesis.
+- At **high light intensity**, the curve **levels off**. More light makes no difference, because something else, such as the carbon dioxide concentration or the temperature, is now the limiting factor.
+P: When you evaluate the investigation, think about:
+- **Temperature**: if the water warmed as the lamp came closer, the readings at short distances may be too high.
+- **Bubble size**: counting bubbles is less accurate than measuring volume.
+- **Carbon dioxide**: the pondweed slowly uses up the carbon dioxide in the water, so it can become limiting in a long experiment.
+- **Other light** reaching the pondweed from windows or other lamps.
+- **Repeats**: taking each reading several times and finding a mean makes the results more repeatable.
+!: "When the graph levels off, the pondweed has stopped photosynthesising." It is still photosynthesising at its fastest rate for those conditions. The rate stays the same because light is no longer the limiting factor.
+SA1@3: In an experiment, the rate of photosynthesis stopped increasing above a certain light intensity. Suggest two factors that could have been limiting it. | Light was no longer the limiting factor. The rate could have been limited by the carbon dioxide concentration or by the temperature. | Carbon dioxide concentration ; Temperature
+M3@3: Why does the graph of rate against light intensity level off at high light intensity? | Another factor, such as carbon dioxide, is now limiting | The pondweed has stopped photosynthesising in bright light | The lamp is too hot and has denatured all the chlorophyll | Light intensity is still the limiting factor at that point | Above a certain light intensity, light is no longer limiting: another factor, such as carbon dioxide concentration or temperature, stops the rate rising further.
+K: A **limiting factor** stops the rate rising. At low light, **light** limits the rate; where the graph **levels off**, **carbon dioxide** or **temperature** limits it.
+EXAM2#biology-u15-47-e1@1: Explain why counting bubbles is a less accurate way to measure the rate of photosynthesis than collecting the gas in a measuring cylinder. | 2 | Bubbles can be different sizes, so the same number of bubbles may contain different amounts of oxygen. Collecting the gas measures the total volume of oxygen given off. | Bubbles can be different sizes ; → So a bubble count does not show the volume of oxygen (collecting gas measures the volume) | Saying bubbles are hard to count without a reason ; Not linking bubble size to the amount of oxygen |  | Explain means give the reason. One mark for bubble size, one for linking it to the amount of oxygen.
+EXAM2#biology-u15-47-e2@2: Calculate how many times greater the light intensity is when a lamp is moved from 40 cm to 20 cm from the pondweed. | 2 | The distance is halved: 40 ÷ 20 = 2. Light intensity ∝ 1 ÷ distance², so the light intensity increases by 2² = 4 times. | The distance is halved (40 ÷ 20 = 2) ; Light intensity increases by 2² = 4 times | Saying the intensity doubles ; Squaring the distances but not comparing them |  | Two marks: one for the ratio of the distances, one for squaring it, using the inverse square law.
+EXAM2#biology-u15-47-e3@3: Explain why the rate of photosynthesis stops increasing when the light intensity is high. | 2 | Light is no longer the limiting factor. Another factor, such as the carbon dioxide concentration or the temperature, is now limiting the rate of photosynthesis. | Light is no longer the limiting factor ; → Another factor (carbon dioxide concentration or temperature) is limiting | Saying the plant stops photosynthesising ; Naming another factor without saying it is limiting |  | Explain means give the reason. One mark for light no longer limiting, one for naming another limiting factor.
+EV: established | Photosynthesis uses light energy to make glucose from carbon dioxide and water, releasing oxygen; any one of light, temperature, carbon dioxide or chlorophyll can limit its rate.
+EV: established | The light intensity from a lamp is inversely proportional to the square of the distance from it.
+T: Photosynthesis | The process in which plants use light energy to make glucose from carbon dioxide and water, giving off oxygen
+T: Light intensity | How much light reaches a surface; here changed by moving the lamp
+T: Limiting factor | The factor in shortest supply, which stops a rate increasing
+T: Inverse square law | Light intensity is proportional to 1 ÷ distance², so doubling the distance gives a quarter of the light
+T: Rate of photosynthesis | How fast photosynthesis happens; here the volume of oxygen made per minute
+T: Control variable | A variable kept the same so that a test is fair
+Q: Which gas does pondweed give off when it photosynthesises? | Oxygen.
+Q: How do you change the light intensity in this practical? | Move the lamp closer to or further from the pondweed.
+Q: Why must the temperature be kept the same? | Temperature also affects the rate of photosynthesis.
+Q: Why is measuring the volume of gas better than counting bubbles? | Bubbles can be different sizes.
+Q: How do you calculate the rate of photosynthesis? | Volume of oxygen ÷ time.
+Q: (Higher) What happens to light intensity if you double the distance? | It falls to a quarter.
+Q: What is a limiting factor? | The factor in shortest supply, which stops the rate increasing.
+Q: Why does the graph level off at high light intensity? | Another factor, such as carbon dioxide or temperature, is limiting.
+SUM: Pondweed gives off oxygen as it photosynthesises; the volume made in a fixed time measures the rate.
+SUM: Move the lamp to change the light intensity, and keep the temperature, carbon dioxide and timing the same.
+SUM: Rate = volume of oxygen ÷ time.
+SUM: (Higher) Light intensity ∝ 1 ÷ distance²: doubling the distance gives a quarter of the light.
+SUM: At low light intensity, light limits the rate; where the graph levels off, another factor such as carbon dioxide or temperature is limiting.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.4.1.1 and 4.4.1.2: photosynthesis, limiting factors, the inverse square law, and required practical activity 6 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Photosynthesis": pondweed under a funnel and measuring cylinder, a lamp at measured distances from 100 cm to 20 cm, gas measured over 3 minutes, and the temperature kept steady | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": photosynthesis releases oxygen | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
+
 ## Communicable diseases
 TIER: AI-checked
 S: Colds, food poisoning and athlete's foot are all caused by living things too small to see, which pass from one person to the next. This lesson introduces the four kinds of microorganism that cause infectious disease, how bacteria and viruses make you ill, how pathogens spread between animals and plants, and the ways we can stop them spreading.
@@ -3649,4 +3741,354 @@ SUM: Mechanical adaptations put off animals: thorns, hairs, drooping or curling 
 SUM: Each defence matches what it protects against: microorganisms or animals.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.3.2 "Plant defence responses" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", "Defense Responses against Herbivores and Pathogens": bark and the waxy cuticle protect plants; thorns deter animals; many metabolites are toxic | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
+
+## Measuring reaction time
+TIER: AI-checked
+S: This is the seventh required practical in GCSE Biology: planning and doing your own investigation of something that changes human reaction time. You measure reaction time with a simple ruler drop test, change one factor, such as practice or a distraction, and see whether the reaction time changes. This lesson covers the nervous pathway behind a reaction, how to plan a fair test, how to process the results, and how to evaluate an investigation where the subjects are people.
+LV: GCSE · Foundation and Higher
+O: Describe the pathway from stimulus to response when catching a ruler, and plan an investigation into a factor that affects reaction time
+O: Convert ruler distances into reaction times, calculate means and interpret results
+O: Evaluate a reaction time investigation and suggest improvements
+REQ: aqa-gcse-biology:4.5.2.1.RP7 @1,2,3
+H: Planning the investigation @1
+HOOK: A goalkeeper has a fraction of a second to react to a penalty. Can reaction time be improved with practice, and how could you test it with just a ruler?
+P: Your **reaction time** is the time between a **stimulus**, a change you detect, and your **response** to it. When you catch a falling ruler, information passes along a pathway in your nervous system:
+D: bio-gcse-reaction-pathway
+- **Receptors** in your eyes detect the ruler starting to fall.
+- Electrical **impulses** travel along **sensory neurones** to your **central nervous system**, or CNS, made up of the brain and spinal cord. It acts as the **coordinator**.
+- The brain sends impulses along **motor neurones** to the **effectors**: the muscles in your hand, which contract to catch the ruler.
+P: Catching a ruler is not a **reflex**. Reflexes are automatic and very fast, and happen without you thinking. Catching the ruler involves the conscious part of your brain deciding to act, which takes longer.
+P: The **ruler drop test** measures reaction time. The catcher sits with their arm resting on a table and their hand over the edge. A partner holds a metre rule upright with its **zero mark** level with the top of the catcher's thumb, then lets go without warning. The catcher grabs it as fast as possible. The **distance** the ruler fell is read off and converted into a time using a **conversion table**: the further it fell, the longer the reaction time.
+D: bio-gcse-ruler-drop-method
+P: To plan your investigation, choose **one factor** to change, such as practice, a distraction like music, or using the other hand. Make a **prediction**, for example "reaction time will get shorter with practice". Then keep everything else the same so the test is fair:
+- Use the **same hand**, usually the one you write with, and the **same starting position** each time.
+- The dropper should vary **when** they let go and **not give a warning**, so the catcher can't predict it.
+- Let the catcher **rest** briefly between drops.
+- Do **several drops** in each condition, so you can find a mean.
+D: bio-gcse-reaction-variables
+P: Any factor you test on people must be **safe**, and everyone taking part must **agree** to it.
+!: "Catching the ruler is a reflex, because it is so fast." Reflexes are automatic and don't need you to think. Catching a ruler needs your brain to decide to act, so it is a reaction, and slower than a reflex.
+!: "A bigger number on the ruler means a faster reaction." The number shows how far the ruler fell before you caught it. A bigger distance means you took longer, so the reaction time was longer.
+M1@1: Why shouldn't the dropper warn the catcher before letting go of the ruler? | The catcher could predict the drop instead of reacting to it | The ruler would fall faster if the catcher knew about it | The catcher would use the wrong hand to catch the ruler | It would make the ruler land on a different number | A warning lets the catcher predict when to grab, so the result would not measure their real reaction to seeing the ruler fall.
+MS2@1: Which are part of the pathway when you catch a falling ruler? | Receptors in the eyes ; Sensory neurones ; Muscles in the hand | Receptors in the skin of the hand ; Glands releasing hormones ; Neurones carrying impulses only within the spinal cord | Receptors in the eyes detect the falling ruler, impulses pass along sensory neurones to the brain, and motor neurones carry impulses to the hand muscles, which are the effectors.
+K: Stimulus → **receptor** (eyes) → **coordinator** (brain) → **effector** (hand muscles) → response. Change **one factor**; drop **without warning**; same **hand** and **start position**; **several drops** for a mean.
+H: Processing the results @2
+P: Convert each distance into a reaction time with the conversion table. For example, in AQA's table a drop of 20 cm gives 0.21 s, and a drop of 48 cm gives 0.31 s.
+P: Then calculate the **mean** reaction time for each condition: add the times to find the total, then divide the total by the number of drops. Compare the means. A result that is very different from the rest may be an **anomaly**: perhaps the catcher guessed or wasn't paying attention.
+X: In AQA's trial, one student did ten drops in a row. Their reaction times were 0.31, 0.30, 0.28, 0.24 and 0.23 s for the first five drops, and 0.26, 0.26, 0.21, 0.26 and 0.20 s for the last five. Compare the mean reaction times.
+> First five: (0.31 + 0.30 + 0.28 + 0.24 + 0.23) ÷ 5 = 0.272 s.
+> Last five: (0.26 + 0.26 + 0.21 + 0.26 + 0.20) ÷ 5 = 0.238 s.
+> The mean reaction time was about 0.03 s shorter in the last five drops (0.272 − 0.238 = 0.034), which suggests it fell with practice.
+D: bio-gcse-reaction-practice-graph
+P: A graph of reaction time against drop number shows the pattern. The individual times go up and down, but a **line of best fit** shows the overall trend. Reaction times vary from drop to drop, so one result on its own tells you very little: you need several to see a trend.
+!: "The fastest single drop shows your real reaction time." Reaction times vary a lot from drop to drop. A mean of several drops is a better estimate than any single result.
+NUM1@2: A student's reaction times were 0.25, 0.23, 0.27, 0.24 and 0.26 s. Calculate the mean reaction time in seconds. | 0.25 | 0.001 | s | Total = 0.25 + 0.23 + 0.27 + 0.24 + 0.26 = 1.25 s; mean = 1.25 ÷ 5 = 0.25 s.
+M2@2: In a ruler drop test, the ruler fell 15 cm before one student caught it and 30 cm before another caught it. What does this show? | The first student had the shorter reaction time | The second student had the shorter reaction time | Both students had the same reaction time | The second student caught the ruler more carefully | The shorter the distance the ruler falls, the shorter the reaction time, so the student who caught it after 15 cm reacted faster.
+K: Convert **distance → time** with the conversion table; a longer fall means a **longer** reaction time. Use the **mean** of several drops and look for **anomalies**.
+H: Evaluating the investigation @3
+P: Investigations on people are hard to control, because many things affect reaction time at once: how tired, alert or distracted someone is, for example. When you evaluate, consider:
+- **Anticipation**: if the catcher could guess when the ruler would drop, some results would be too fast.
+- **Reading the ruler**: judging exactly where the top of the thumb is can be a little out.
+- **Variation between people**: different people have different reaction times, so results from one person may not apply to others.
+- **Sample size**: a few drops by one or two people give only a rough idea.
+P: To improve the investigation:
+- Do **more drops** in each condition and calculate a **mean**.
+- Test **more people**, so you can see whether the pattern holds for others.
+- Make the drop **unpredictable**, for example by waiting a different, random time before each one.
+- Use a **computer reaction test**, which times the response electronically and avoids reading a ruler.
+!: "If my reaction time got shorter with practice, everyone's will." Results from one or two people can't show that something is true for everyone. Testing more people makes a conclusion more reliable.
+SA1@3: Suggest two ways to make a reaction time investigation using the ruler drop test give more reliable results. | Do more drops for each person in each condition, and calculate a mean. Test more people, so the conclusion doesn't depend on one person's results. | More drops for each person, and calculate a mean ; Test more people
+M3@3: Why might a ruler drop test give a reaction time that is too short? | The catcher could guess when the ruler would drop | The ruler was held with its zero mark at the thumb | The catcher was sitting with their arm on the table | The same hand was used for every drop | If the catcher anticipates the drop, they start to move before they see the ruler fall, so the reaction time recorded is too short.
+K: People vary, so use **more drops**, **more people** and **means**. Make the drop **unpredictable**. An electronic test avoids reading the ruler.
+EXAM2#biology-u15-48-e1@1: Explain why catching a falling ruler is not a reflex action. | 2 | Catching the ruler involves the conscious part of the brain deciding to act. Reflexes are automatic: they happen without you thinking, so they are faster. | Catching the ruler involves the conscious brain (deciding to act) ; → Reflexes are automatic and happen without thinking | Saying it is a reflex because it is fast ; Not linking the difference to conscious thought |  | Explain means give the reason. One mark for the conscious brain being involved, one for linking this to reflexes being automatic.
+EXAM2#biology-u15-48-e2@2: Calculate the mean reaction time for these drops: 0.28 s, 0.24 s, 0.26 s and 0.22 s. | 2 | Add the times to find the total: 0.28 + 0.24 + 0.26 + 0.22 = 1.00 s. Divide the total by the number of drops: mean = 1.00 ÷ 4 = 0.25 s. | Add the times to find the total (1.00 s) ; Divide the total by the number of drops (0.25 s) | Dividing by the wrong number ; Giving the answer without units |  | Two marks: add the times, then divide by the number of drops.
+EXAM3#biology-u15-48-e3@1: Describe how a student could use the ruler drop test to investigate whether practice affects reaction time. | 4 | The catcher sits with their arm on a table and their hand over the edge. A partner holds a ruler with its zero mark level with the top of the catcher's thumb and drops it without warning. Read the distance the ruler fell and convert it to a reaction time with a conversion table. Repeat many drops in a row, using the same hand, and compare the mean reaction time of the first few drops with that of the last few. | Ruler held with zero at the top of the thumb, dropped without warning ; Read the distance and convert it to a reaction time (conversion table) ; Same hand and same starting position each time ; Compare the mean of the first drops with the mean of the last drops | Not saying how the distance becomes a time ; Not keeping the hand or starting position the same ; Not using a mean |  | Describe means give the steps in order. Examiners look for the drop test itself, converting distance to time, keeping it fair, and comparing means before and after practice.
+EV: established | The nervous system carries information from receptors along sensory neurones to the central nervous system, which coordinates a response by effectors such as muscles; reflex actions are automatic and rapid and do not involve conscious thought.
+EV: established | In AQA's trial of the ruler drop test, one student's reaction times fell from about 0.3 s in the first drops to about 0.2 s by the tenth, with variation between drops.
+T: Reaction time | The time between a stimulus and the response to it
+T: Stimulus | A change in the surroundings that is detected by a receptor
+T: Receptor | A cell or group of cells that detects a stimulus, such as light-sensitive cells in the eye
+T: Effector | A muscle or gland that brings about a response
+T: Reflex action | An automatic, rapid response that happens without conscious thought
+T: Coordinator | The part of the nervous system, the brain or spinal cord, that processes information and sends impulses to effectors
+Q: What is the coordinator when you catch a ruler? | The brain (part of the central nervous system).
+Q: What are the effectors when you catch a ruler? | The muscles in your hand.
+Q: Why is catching a ruler not a reflex? | It involves your conscious brain deciding to act.
+Q: A ruler falls further before it is caught. What does this mean? | The reaction time was longer.
+Q: Why must the dropper not warn the catcher? | So the catcher can't predict the drop.
+Q: Why take the mean of several drops? | Reaction times vary from drop to drop.
+Q: Why test more people? | So the conclusion doesn't rest on one person's results.
+Q: Give one factor you could investigate. | Practice, a distraction, or using the other hand.
+SUM: Catching a ruler: receptors in the eyes → sensory neurones → brain → motor neurones → hand muscles.
+SUM: It is a reaction, not a reflex: reflexes are automatic and happen without conscious thought.
+SUM: Change one factor; drop the ruler without warning; use the same hand and starting position each time.
+SUM: Convert the distance fallen to a reaction time with a conversion table, and compare mean times.
+SUM: People vary, so improve the investigation with more drops, more people and an unpredictable drop.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.1 "Structure and function": the nervous system pathway, reflex actions and required practical activity 7 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Reaction time": the ruler drop test, a conversion table from distance to reaction time, and one student's trial times over ten drops | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+
+## Seedlings, light and gravity
+TIER: AI-checked
+S: This is the eighth required practical in GCSE Biology (biology only): finding out how light or gravity affects the way young seedlings grow. Shoots bend towards light and roots grow downwards, and both responses are controlled by a plant hormone called auxin. This lesson explains how auxin causes these responses, how to set up the practical and record your results as measurements and drawings, and how to evaluate what you find.
+LV: GCSE · Foundation and Higher (biology only)
+O: Explain how auxin causes shoots to grow towards light and roots to grow downwards
+O: Describe how to investigate how light or gravity changes the growth of seedlings, recording results as lengths and labelled drawings
+O: Process and evaluate the results, including calculating mean lengths and identifying variables that are hard to control
+REQ: aqa-gcse-biology:4.5.4.1.RP8 @1,2,3
+PRE: Observing cells with a light microscope
+H: How seedlings respond @1
+HOOK: A plant on a windowsill slowly leans towards the glass. Turn it round, and a few days later it leans the other way. What is it responding to, and how does it bend without any muscles?
+P: Plants can't move about, but they can change the direction they grow in. Growing in response to a stimulus from one direction is called a **tropism**:
+- **Phototropism** is a growth response to **light**. Shoots grow **towards** light, which helps the leaves absorb more light for photosynthesis.
+- **Gravitropism**, also called **geotropism**, is a growth response to **gravity**. Roots grow **downwards**, into the soil where they find water, and shoots grow upwards.
+P: These responses are controlled by a plant hormone called **auxin**. Auxin is made in the tips of shoots and roots, and affects how much cells grow longer, or **elongate**. When auxin is spread **unequally**, one side of a shoot or root grows faster than the other, and it bends.
+D: bio-gcse-phototropism
+P: In a **shoot** lit from one side, auxin builds up on the **shaded side**. In shoots, auxin makes cells elongate, so the shaded side grows faster than the lit side, and the shoot bends **towards the light**.
+D: bio-gcse-gravitropism
+P: In a **root** lying on its side, auxin collects on the **lower side**. In roots, a high concentration of auxin **slows** cell elongation. So the upper side grows faster than the lower side, and the root bends **downwards**.
+!: "Auxin makes the side nearest the light grow faster, pulling the shoot towards it." It is the other way round: auxin builds up on the shaded side, which grows faster and pushes the shoot towards the light.
+!: "Auxin has the same effect in roots and shoots." In shoots it makes cells elongate; in roots a high concentration slows elongation. That is why roots bend down while shoots bend up.
+ALT: analogy | Picture a shoot as a pair of railway tracks bending round a curve: the outer track must be longer than the inner one. The shaded side of the shoot is the outer track, growing longer, so the shoot curves towards the light.
+M1@1: Why does a shoot lit from one side bend towards the light? | Auxin collects on the shaded side, which grows faster | Auxin collects on the lit side, which grows faster | Auxin is destroyed on the shaded side, which stops growing | Light pulls the tip of the shoot towards it | Auxin builds up on the shaded side; in shoots it makes cells elongate, so the shaded side grows faster and the shoot bends towards the light.
+MS2@1: Which statements about auxin are correct? | It is a plant hormone ; In shoots, it makes cells elongate ; In roots, a high concentration slows cell elongation | It is made only in the leaves ; It makes roots grow towards light ; It is spread evenly in a shoot lit from one side | Auxin is a plant hormone made in shoot and root tips. In shoots it makes cells elongate; in roots a high concentration slows elongation. Light from one side makes it spread unevenly.
+K: **Phototropism**: shoots grow towards **light**. **Gravitropism**: roots grow **down**. **Auxin** collects unevenly: on the **shaded** side of a shoot (which grows faster) and the **lower** side of a root (which grows slower).
+H: Setting up the practical @2
+P: You can investigate either light or gravity. For **light**, a typical method is:
+D: bio-gcse-seedling-method
+- Line three dishes with cotton wool soaked in the **same volume of water**, and put the **same number of seeds**, such as ten white mustard seeds, in each.
+- Leave them somewhere warm to **germinate**, adding the same volume of water to each dish every day.
+- When they have germinated, **measure the height** of each seedling in millimetres with a ruler.
+- Put one dish in **full light**, one where the light comes **from one side only**, and one in **darkness**.
+- Measure the seedlings **every day** for several days, and look at the direction they grow in.
+P: For **gravity**, put germinated seeds on damp cotton wool in a dish standing on its edge, with the young roots pointing in different directions. Keep the dish in the **dark**, so that light can't affect the result. Over a few days, look at which way the roots grow.
+P: The **independent variable** is the light the seedlings receive, or their direction relative to gravity. The **dependent variables** are the **length** of the shoots or roots and the **direction** they grow in. **Control variables** include the type of seed, the number in each dish, the volume of water and the temperature.
+D: bio-gcse-seedling-variables
+P: The specification asks you to record your results in two ways:
+- **Length measurements**, in millimetres, in a results table. A curved shoot can be measured by laying a piece of thread along it, then measuring the thread against a ruler.
+- Careful, **labelled biological drawings** of the seedlings, to show the direction of growth. Use the rules from the microscope practical: pencil, clear lines, no shading, drawn in proportion, with ruled label lines, a title and a scale.
+!: "The seeds in the dark won't grow at all." The seeds start growing using food stored in the seed. You can still measure and draw seedlings grown in the dark and compare them with the others.
+M2@2: In the gravity investigation, why are the seedlings kept in the dark? | So that light can't affect the direction they grow | So that the seeds germinate faster in the dark | So that the roots can't see which way is down | So that the auxin is destroyed in the shoots | Light from one side would also affect growth. Keeping them in the dark means only gravity affects the direction of growth.
+SA2@2: Describe two ways the results of the seedling investigation should be recorded. | Measure the length of each seedling in millimetres and record it in a results table. Make careful, labelled biological drawings of the seedlings to show the direction they grow in. | Measure the length of each seedling in mm ; Labelled biological drawings (showing direction of growth)
+K: Same **number of seeds**, same **water**, same **temperature**. Light: full, **one side**, **dark**. Gravity: seeds in different directions, **in the dark**. Record **lengths** in mm and **labelled drawings**.
+H: Results and evaluation @3
+P: Calculate the **mean length** of the seedlings in each dish each day. Plot mean length against day, with one line for each condition, so you can compare how they grew.
+X: On day 4, the seedlings in one dish measured 18, 22, 20, 19 and 21 mm. Calculate their mean height.
+> Add the heights to find the total: 18 + 22 + 20 + 19 + 21 = 100 mm.
+> Divide the total by the number of seedlings: 100 ÷ 5 = 20 mm.
+P: In your conclusion, describe what happened and explain it using **auxin**. For example, seedlings lit from one side bend towards the light, because auxin collected on their shaded side. Seedlings in the dark grow straight up, because there is no light from one side to make them bend.
+P: Things that make this investigation hard to control:
+- **Temperature**: a sunny windowsill may be warmer than a dark cupboard, and temperature also affects growth. A difference in growth might then be caused by temperature, not light.
+- **Variation**: seeds of the same type don't all grow at the same rate, and some may not germinate. Using many seeds and calculating a mean helps.
+- **Water**: a dish in warm light may dry out faster than one in the dark.
+- **Measuring curved shoots** with a ruler is not very precise.
+P: To improve it, use more seeds in each dish, check that each dish is at the same temperature with a thermometer, and keep the cotton wool equally damp.
+!: "If the seedlings in the light were shorter, light must slow growth." Before concluding that, check the other variables. If the lit dish was warmer or drier, that could explain the difference instead.
+NUM1@3: Six seedlings measured 12, 15, 9, 14, 13 and 15 mm. Calculate their mean length in mm. | 13 | 0.05 | mm | Total = 12 + 15 + 9 + 14 + 13 + 15 = 78 mm; mean = 78 ÷ 6 = 13 mm.
+M3@3: A student put one dish of seedlings on a sunny windowsill and one in a cupboard. Why might this not be a fair comparison? | The temperature in the two places may be different | The seedlings on the windowsill had less water | The seedlings in the cupboard had more auxin | The two dishes contained different types of seed | Light was meant to be the only difference, but a sunny windowsill may be warmer than a cupboard, and temperature also affects growth.
+K: Find the **mean length** for each dish; plot it against **day**. Explain results with **auxin**. Watch for **temperature** and **drying out**; use **many seeds**.
+EXAM3#biology-u15-49-e1@1: Explain how auxin causes a shoot lit from one side to grow towards the light. | 3 | Auxin collects on the shaded side of the shoot. In shoots, auxin makes cells elongate, so cells on the shaded side grow longer than those on the lit side. The shaded side grows faster, so the shoot bends towards the light. | Auxin collects on the shaded side ; → Cells on the shaded side elongate more ; → So the shoot bends towards the light | Saying auxin collects on the lit side ; Not linking faster growth on the shaded side to bending |  | Explain means give the reasons in order: where the auxin goes, what it does to the cells there, and how that makes the shoot bend.
+EXAM2#biology-u15-49-e2@3: Calculate the mean height of four seedlings that measured 12 mm, 15 mm, 9 mm and 14 mm. | 2 | Add the heights to find the total: 12 + 15 + 9 + 14 = 50 mm. Divide the total by the number of seedlings: mean = 50 ÷ 4 = 12.5 mm. | Add the heights to find the total (50 mm) ; Divide the total by the number of seedlings (12.5 mm) | Dividing by the wrong number ; Leaving out the units |  | Two marks: add the heights, then divide by the number of seedlings.
+EXAM2#biology-u15-49-e3@3: Suggest why seedlings grown on a sunny windowsill and seedlings grown in a dark cupboard may not be a fair comparison of the effect of light. | 2 | The temperature on the windowsill may be different from the temperature in the cupboard. Temperature also affects growth, so differences in growth may be caused by temperature, not light. | The temperature may be different in the two places ; → Temperature also affects growth (so light is not the only variable) | Just saying "it isn't fair" ; Not linking the temperature to growth |  | Suggest means apply what you know. Light should be the only difference; spot another variable that could change, and say how it affects growth.
+EV: established | Shoots grow towards light and roots grow downwards in response to gravity; auxin accumulates on the shaded side of a shoot, where it increases cell elongation, and in roots a high concentration of auxin inhibits cell elongation.
+T: Auxin | A plant hormone that controls how much cells elongate in shoots and roots
+T: Phototropism | A growth response to light; shoots grow towards light
+T: Gravitropism | A growth response to gravity, also called geotropism; roots grow downwards
+T: Tropism | A growth response of a plant to a stimulus coming from one direction
+T: Elongation | Cells growing longer, which makes a shoot or root grow
+T: Germinate | When a seed starts to grow into a seedling
+Q: What is phototropism? | A growth response to light; shoots grow towards it.
+Q: What is gravitropism? | A growth response to gravity; roots grow down.
+Q: Where does auxin collect in a shoot lit from one side? | On the shaded side.
+Q: What does auxin do to cells in a shoot? | It makes them elongate.
+Q: What does a high concentration of auxin do in a root? | It slows cell elongation.
+Q: Why keep seedlings in the dark for a gravity investigation? | So that light can't affect their growth.
+Q: How can you measure a curved shoot? | Lay a thread along it, then measure the thread with a ruler.
+Q: Name a variable that is hard to control in this practical. | Temperature (or how quickly the cotton wool dries out).
+SUM: Shoots grow towards light (phototropism); roots grow downwards (gravitropism or geotropism).
+SUM: Auxin collects on the shaded side of a shoot and makes those cells elongate, so the shoot bends towards the light.
+SUM: In a root, auxin collects on the lower side and slows elongation there, so the root bends downwards.
+SUM: Keep the seed type, number, water and temperature the same; record lengths in mm and labelled drawings.
+SUM: Calculate mean lengths; temperature differences and seed variation can make results hard to interpret.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.4.1 "Control and coordination" (biology only): auxin, phototropism and gravitropism, and required practical activity 8 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Plant responses": mustard seeds germinated on damp cotton wool in three dishes, placed in full light, partial light and darkness, and measured daily | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses": auxin accumulates on the shaded side of a shoot and causes faster elongation there; in roots, a high concentration of auxin inhibits cell elongation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
+
+## Sampling with quadrats and transects
+TIER: AI-checked
+S: This is the ninth required practical in GCSE Biology: estimating the population of a common plant, then finding out how a factor such as light affects where it grows. You can't count every daisy in a field, so ecologists count them in small sample areas and scale up. This lesson covers random sampling with quadrats, estimating a population, sampling along a transect, using mean, median and mode, and evaluating fieldwork.
+LV: GCSE · Foundation and Higher
+O: Describe how to use random sampling with quadrats to estimate the population of a plant species, and calculate the estimate
+O: Describe how to use a transect to investigate how a factor affects the distribution of a species
+O: Calculate the mean, median and mode of sample data, and evaluate a field investigation
+REQ: aqa-gcse-biology:4.7.2.1.RP9 @1,2,3
+H: Estimating a population @1
+HOOK: A school field is covered in daisies. Counting them all would take days. How could you get a good estimate in under an hour?
+P: A **quadrat** is a square frame, often 0.5 m × 0.5 m, that marks out a small area of ground. You count the plants of one species inside it. By counting in several quadrats, you can estimate the **population**, the number of that species in the whole area.
+P: The quadrats must be placed **at random**. If you chose where to put them, you might pick spots with more plants, or fewer, without meaning to: the sample would be **biased**. Random placement gives every part of the area the same chance of being sampled.
+D: bio-gcse-random-quadrats
+- Lay two **tape measures** at right angles along two sides of the area.
+- Use **random numbers**, from a random number generator or numbers drawn from a bag, as **coordinates** along the two tapes.
+- Place the quadrat at those coordinates and **count** the plants of your species inside it.
+- Repeat for **many quadrats**, for example 10 or more. The more quadrats, the more representative the sample.
+P: To estimate the population, scale up from the area you sampled to the whole area:
+E: estimated population = (total area ÷ area sampled) × number counted
+D: bio-gcse-population-estimate
+X: A field is 20 m × 30 m. A student counted 45 daisies in 10 quadrats, each 0.5 m × 0.5 m. Estimate the number of daisies in the field.
+> Total area = 20 × 30 = 600 m^{2}.
+> Area of one quadrat = 0.5 × 0.5 = 0.25 m^{2}, so the area sampled = 10 × 0.25 = 2.5 m^{2}.
+> Total area ÷ area sampled = 600 ÷ 2.5 = 240.
+> Estimated population = 240 × 45 = 10800 daisies.
+!: "Put the quadrats where there are plenty of plants, so you get good results." That would bias the sample and overestimate the population. Quadrats must be placed at random.
+ALT: analogy | Estimating a population with quadrats is like tasting soup. You don't drink the whole pot: you stir it and taste a few random spoonfuls. If the spoonfuls are random, they tell you about the whole pot.
+M1@1: Why are quadrats placed at random positions? | So the sample is not biased by where you choose to look | So that every quadrat contains some of the plants | So the quadrats are spaced exactly evenly apart | So fewer quadrats are needed to finish the survey | Random positions stop you choosing spots with more, or fewer, plants than average, so the sample represents the whole area.
+NUM1@1: In a 400 m² field, 20 daisies were counted in quadrats covering a total of 2 m². Estimate the population of daisies. | 4000 | 0 | daisies | 400 ÷ 2 = 200, and the estimated population = 200 × 20 = 4000.
+K: Place **quadrats at random**, using **random coordinates**, to avoid **bias**. Estimated population = (**total area ÷ area sampled**) × **number counted**.
+H: Sampling along a transect @2
+P: Random sampling tells you **how many** plants there are. To find out how the **distribution** of a species changes across an area, for example from shade into open ground, you use a **transect**.
+P: A transect is a line across the area, marked with a long tape measure. You place quadrats along it at **regular intervals**, for example every 2 m, rather than at random, because you want to see how things change from one end to the other.
+D: bio-gcse-transect-method
+- Lay the tape in a straight line from one habitat to another, for example from the base of a tree out into open grass.
+- Place a quadrat against the tape at the start, and count the plants of your species inside it.
+- Measure the **factor** you are investigating at the same spot, for example light intensity with a **light meter**.
+- Move the quadrat along by the same distance each time, and repeat to the end of the tape.
+P: For plants that are hard to count one by one, such as grass, estimate the **percentage cover** instead: the percentage of the quadrat's area the plant covers.
+P: Plot the number of plants, or percentage cover, against the factor you measured, such as light intensity. If the number of plants rises as light intensity rises, there is a **positive correlation**. But other factors, such as soil moisture, may also change along the transect, so a correlation doesn't prove that light is the cause.
+!: "A transect uses random sampling, like the population survey." A transect places quadrats at regular intervals along a line, so you can see how the species changes across the area.
+MS2@2: Which of these are part of using a transect? | A tape measure laid in a straight line ; Quadrats placed at regular intervals ; Measuring a factor such as light at each quadrat | Quadrats placed at random coordinates ; Counting every plant in the whole area ; Measuring light intensity only at the start | A transect is a line with quadrats at regular intervals; the factor is measured at every quadrat to see how it relates to the number of plants.
+M2@2: Along a transect, daisies became more common as light intensity increased. Why can't you be sure light caused this? | Other factors may also change along the transect | Light intensity can't be measured accurately | Daisies don't need light to grow | A transect can only show the population size | Soil moisture, temperature or trampling might also change from the tree to the open grass, so the correlation alone doesn't prove light is the cause.
+K: A **transect** is a line with quadrats at **regular intervals**. Count the plants and measure the **factor** at each one. A **correlation** doesn't prove the factor is the cause.
+H: Averages and evaluation @3
+P: Counts from several quadrats can be summarised with an average:
+- The **mean** is the total divided by the number of values.
+- The **median** is the middle value when the values are put in order.
+- The **mode** is the value that appears most often.
+X: A student counted plants in ten quadrats: 3, 5, 0, 4, 5, 2, 6, 5, 1 and 4. Find the mean, median and mode.
+> Mean: total = 3 + 5 + 0 + 4 + 5 + 2 + 6 + 5 + 1 + 4 = 35, and 35 ÷ 10 = 3.5 plants per quadrat.
+> Median: in order, the values are 0, 1, 2, 3, 4, 4, 5, 5, 5, 6. The middle two are 4 and 4, so the median is 4.
+> Mode: 5 appears three times, more than any other value, so the mode is 5.
+NUM2@3: Plants were counted in five quadrats: 2, 7, 4, 4 and 8. Calculate the mean number per quadrat. | 5 | 0 | plants | Total = 2 + 7 + 4 + 4 + 8 = 25; mean = 25 ÷ 5 = 5 plants per quadrat.
+P: When you evaluate fieldwork, think about:
+- **Sample size**: a few quadrats may not represent the whole area. More quadrats give a better estimate.
+- **Plants on the edge** of a quadrat: decide a rule, such as counting only plants more than half inside, and use it every time.
+- **Identification**: mistaking a similar plant for your species would change the counts.
+- **Uneven areas**: if the plants grow in patches, random quadrats may miss or hit the patches by chance, so more quadrats are needed.
+- **Changing conditions**: light intensity changes with clouds and time of day, so readings along a transect should be taken as close together in time as possible.
+!: "The mean, median and mode are always the same number." They are often different. In the example, the mean was 3.5, the median 4 and the mode 5.
+SA1@3: Suggest two ways to make an estimate of a plant population more accurate. | Use more quadrats, placed at random, so the sample is more representative of the whole area. Use a clear rule for plants on the edge of a quadrat, such as counting only plants more than half inside, and apply it every time. | Use more quadrats (placed at random) ; A clear rule for plants on the edge of a quadrat
+M3@3: Counts in six quadrats were 1, 3, 3, 4, 6 and 7. What is the median? | 3.5 | 3.0 | 4.0 | 5.0 | In order, the middle two values are 3 and 4, so the median is (3 + 4) ÷ 2 = 3.5.
+K: **Mean** = total ÷ number; **median** = middle value; **mode** = most common. Improve with **more quadrats**, a rule for **edge plants**, and careful **identification**.
+EXAM2#biology-u15-50-e1@1: Explain why quadrats should be placed at random when estimating a population. | 2 | Placing quadrats at random avoids bias, because you can't choose spots with more or fewer plants than average. So the sample is representative of the whole area. | It avoids bias (not choosing where to sample) ; → So the sample represents the whole area | Saying "to make it fair" without explaining ; Not linking random placement to a representative sample |  | Explain means give the reason. One mark for avoiding bias, one for linking it to a sample that represents the whole area.
+EXAM3#biology-u15-50-e2@1: Calculate the estimated population of buttercups in a field 40 m × 25 m, if 30 buttercups were counted in 10 quadrats each measuring 0.5 m × 0.5 m. | 3 | Total area = 40 × 25 = 1000 m². Area sampled = 10 × 0.25 = 2.5 m². 1000 ÷ 2.5 = 400, so the estimated population = 400 × 30 = 12000 buttercups. | Total area = 1000 m² ; Area sampled = 2.5 m² ; Estimated population = (1000 ÷ 2.5) × 30 = 12000 | Using the area of one quadrat instead of all ten ; Multiplying by the area sampled instead of dividing |  | Three steps, a mark each: the total area, the area sampled by all the quadrats, then scale up the count.
+EXAM3#biology-u15-50-e3@2: Describe how a student could use a transect to investigate how light intensity affects the number of daisies from the base of a tree into open grass. | 4 | Lay a tape measure in a straight line from the base of the tree into the open grass. Place a quadrat against the tape at the start and count the daisies in it. Measure the light intensity at the quadrat with a light meter. Move the quadrat along the tape at regular intervals, for example every 2 m, counting daisies and measuring light intensity each time, then plot the number of daisies against light intensity. | Tape measure laid from the tree into the open grass ; Quadrats placed at regular intervals along the tape ; Count the daisies in each quadrat ; Measure light intensity at each quadrat with a light meter | Placing the quadrats at random ; Not measuring light at each quadrat ; Not saying how the quadrats are spaced |  | Describe means give the steps in order. Examiners look for the line, regular intervals, counting, and measuring light at every quadrat.
+EV: established | Ecologists estimate population size by counting individuals in quadrats placed at random locations and scaling up to the whole habitat, and use transects with quadrats at intervals to study how distribution changes across an area.
+T: Quadrat | A square frame used to mark out a sample area for counting organisms
+T: Transect | A line across an area, along which quadrats are placed at regular intervals
+T: Random sampling | Choosing sample positions by chance, so the sample is not biased
+T: Population | The number of individuals of one species in an area
+T: Distribution | Where a species is found in an area
+T: Median | The middle value when a set of values is put in order
+Q: Why are quadrats placed at random? | To avoid bias, so the sample represents the whole area.
+Q: How do you choose random positions for quadrats? | Use random numbers as coordinates along two tapes at right angles.
+Q: Give the equation for estimating a population. | (Total area ÷ area sampled) × number counted.
+Q: What is a transect used for? | Seeing how a species' distribution changes across an area.
+Q: How are quadrats placed along a transect? | At regular intervals.
+Q: What is the mode? | The value that appears most often.
+Q: What can you use for plants that are hard to count? | Percentage cover.
+Q: Why doesn't a correlation along a transect prove cause? | Other factors may change along the transect too.
+SUM: Place quadrats at random, using random coordinates, so the sample isn't biased.
+SUM: Estimated population = (total area ÷ area sampled) × number counted.
+SUM: A transect has quadrats at regular intervals along a line; count the plants and measure a factor such as light at each.
+SUM: Mean = total ÷ number of values; median = middle value; mode = most common value.
+SUM: More quadrats, a rule for edge plants and careful identification improve the results; a correlation doesn't prove cause.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.1 "Levels of organisation": transects and quadrats, mean, median and mode, and required practical activity 9 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Field investigations": random quadrats placed with numbered coordinates along two tapes at right angles, scaling up to estimate a population, and a transect from a tree into open ground with a light meter | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 45.1 "Population Demography": multiple quadrat samples at random locations are used to estimate population size and density | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/45-1-population-demography
+
+## Temperature and the decay of milk
+TIER: AI-checked
+S: This is the tenth required practical in GCSE Biology (biology only): finding out how temperature affects the rate of decay of milk, by following the fall in pH. Real milk takes days to go sour, so the practical speeds things up with an enzyme, lipase, and uses an indicator that changes colour as the milk turns acidic. This lesson explains what is happening, how to carry out the practical and calculate rates, and how to explain and evaluate the results.
+LV: GCSE · Foundation and Higher (biology only)
+O: Explain why the pH of milk falls as it decays, and why lipase and an indicator are used in the practical
+O: Describe the method, and calculate mean times and rates of reaction from the results
+O: Explain the effect of temperature on the rate, and evaluate the investigation
+REQ: aqa-gcse-biology:4.7.2.3.RP10 @1,2,3
+PRE: Enzymes
+PRE: Digestive enzymes and bile
+H: Why milk turns acidic @1
+HOOK: Milk left out on a warm day goes sour much faster than milk in the fridge. What is happening in the milk, and how could you measure how fast it happens?
+P: **Decay** is the breakdown of dead material by **decomposers**, mainly bacteria and fungi. The rate of decay depends on **temperature**, **water** and the **availability of oxygen**. Decomposers use enzymes to break down the material, so, like other enzyme reactions, decay is faster when it is warmer, up to a point.
+P: When milk decays naturally, bacteria in it turn the sugar in the milk into **lactic acid**, so the **pH falls** and the milk tastes sour. This takes too long to watch in a lesson, so the practical uses a **model**. You investigate **fresh** milk, not milk that is already sour, and add the enzyme **lipase** to it, measuring the fall in pH as the milk changes.
+D: bio-gcse-milk-chemistry
+P: Milk contains fat. As the Digestive enzymes and bile lesson explained, lipase breaks fat down into **fatty acids** and glycerol. The fatty acids make the mixture more acidic, so the pH falls, as it does in real decay.
+P: To see the pH change, the practical uses an **indicator** called **cresol red**:
+- **Sodium carbonate** solution is added first to make the mixture **alkaline**, and cresol red is **purple** in alkaline conditions.
+- As the fatty acids are made, the pH falls. When it drops below about pH 7.2, cresol red turns **yellow**.
+- So the **time taken for the mixture to turn yellow** shows how fast the reaction happened: the shorter the time, the faster the rate.
+!: "Lipase is a decomposer." Lipase is an enzyme, not an organism. It is used to model decay because it lowers the pH of milk quickly, as bacteria do slowly.
+!: "Milk goes sour because the fat turns into acid." In natural decay, bacteria turn the sugar in milk into lactic acid. In the practical, lipase turns the fat into fatty acids. Both lower the pH.
+M1@1: Why is sodium carbonate solution added to the milk at the start? | To make the mixture alkaline, so the indicator starts purple | To speed up the reaction catalysed by the lipase | To break down the fat in the milk into fatty acids | To kill any bacteria already present in the milk | The sodium carbonate makes the mixture alkaline, so cresol red starts purple. As fatty acids are made and the pH falls, it turns yellow.
+MS2@1: Which statements about the milk practical are correct? | Lipase breaks fat down into fatty acids and glycerol ; The fatty acids lower the pH ; Cresol red turns from purple to yellow as the pH falls | Lipase is a decomposer that feeds on the milk ; Cresol red turns purple as the pH falls ; The pH rises as the milk decays | Lipase is an enzyme that breaks fat into fatty acids and glycerol; the fatty acids lower the pH, so cresol red changes from purple to yellow.
+K: **Lipase** breaks **fat** into **fatty acids** and glycerol, so the **pH falls**. **Sodium carbonate** makes it alkaline at the start; **cresol red** goes from **purple** to **yellow**.
+H: The method and results @2
+D: bio-gcse-milk-method
+P: The method, with the reasons:
+- Put milk, a few drops of **cresol red** and **sodium carbonate** solution in one boiling tube: it turns purple. Put **lipase** solution in a second tube.
+- Stand both tubes in a **water bath** at the chosen temperature until their contents reach it. Check with a **thermometer** in the milk tube. Warming them first means the reaction starts at the right temperature.
+- Add a measured volume of lipase to the milk and **start the timer at once**.
+- **Stir** and record the time taken for the mixture to turn **yellow**.
+- Repeat at several other temperatures, for example **at least five** between 20 °C and 60 °C.
+P: The **independent variable** is the temperature. The **dependent variable** is the time taken to turn yellow, used to work out the rate. **Control variables** include the volumes of milk, lipase, sodium carbonate and indicator, and the type of milk.
+D: bio-gcse-milk-variables
+P: Repeat each temperature, or combine your results with other groups', and calculate a **mean** time. Then work out a rate for each temperature:
+E: rate = 1000 ÷ time
+X: In AQA's trial at 20 °C, three repeats took 365, 360 and 345 seconds to turn yellow. Calculate the mean time and the rate.
+> Mean time: total = 365 + 360 + 345 = 1070, and 1070 ÷ 3 = 356.7 seconds.
+> Rate = 1000 ÷ 356.7 = 2.8.
+D: bio-gcse-decay-graph
+P: Plot the **rate** against **temperature**. In AQA's trial, the rate was much higher at 35 °C and 45 °C than at 20 °C.
+!: "A longer time to turn yellow means more decay happened." Every tube changes colour at the same pH, so the same amount of change has happened. A longer time means the reaction was slower.
+NUM1@2: At 45 °C, three repeats took 16, 19 and 22 seconds to turn yellow. Calculate the mean time in seconds. | 19 | 0.05 | s | Total = 16 + 19 + 22 = 57 s; mean = 57 ÷ 3 = 19 s.
+M2@2: Why are the milk and lipase tubes put in the water bath before they are mixed? | So the reaction starts at the chosen temperature | So the lipase can break down the indicator first | So that the sodium carbonate can evaporate | So the milk turns yellow before the lipase is added | Warming both tubes first means that, as soon as they are mixed, the reaction runs at the temperature being tested.
+K: Warm milk and lipase separately in a **water bath**, mix and **time until yellow**. Use **mean times**; rate = **1000 ÷ time**; plot **rate against temperature**.
+H: Explaining and evaluating @3
+P: As the temperature rises, the lipase and fat molecules move faster and **collide more often**, so the reaction speeds up. This is why the rate was much higher at 35 °C than at 20 °C.
+P: But lipase is an enzyme, so at high temperatures its **active site** changes shape and it is **denatured**. Above its **optimum temperature** the rate falls. AQA suggests an optimum somewhere between about 35 °C and 45 °C for this practical, so testing temperatures above this should show the rate falling again.
+P: The same ideas explain real decay: decomposers grow and their enzymes work faster when it is warm, which is why food decays quickly at room temperature and slowly in a fridge.
+P: When you evaluate the investigation, think about:
+- **The end point**: the colour change from purple to yellow can be gradual, so deciding exactly when it is yellow is a judgement. Comparing with a tube of the yellow colour, or using a pH meter, makes it more objective.
+- **Temperature**: the mixture may cool or warm a little during the test, especially at temperatures far from room temperature.
+- **Fast reactions**: at higher temperatures the change takes only seconds, so small timing errors are a large fraction of the result.
+- **The model**: lipase acting on fat is a model of decay. Real decay of milk is caused by bacteria making lactic acid, so the results only show how temperature might affect real decay.
+!: "The hotter it is, the faster milk will decay." Only up to a point: at high temperatures enzymes are denatured, and decomposers can be killed, so the rate falls.
+SA1@3: Suggest one way to make the end point of the milk practical less of a judgement. | Compare each tube with a reference tube that is already the yellow colour, or use a pH meter to measure when the pH falls to a set value. | Compare with a reference tube of the yellow colour (or use a pH meter)
+M3@3: Why does the rate fall at temperatures well above the optimum? | The lipase is denatured, so its active site changes shape | The fat in the milk has been used up by the bacteria | The indicator stops working at high temperatures | The molecules move too slowly to collide often | Above the optimum, the enzyme's active site changes shape (it is denatured), so fat no longer fits and the rate falls.
+K: Warmer → more **collisions** → faster, up to the **optimum**; above it, lipase is **denatured**. The **colour end point** is a judgement, and lipase is only a **model** of decay.
+EXAM2#biology-u15-51-e1@1: Explain why the pH of the mixture falls after lipase is added to milk. | 2 | Lipase breaks down the fat in the milk into fatty acids and glycerol. The fatty acids are acidic, so the pH falls. | Lipase breaks down fat into fatty acids (and glycerol) ; → The fatty acids lower the pH | Saying the lipase is an acid ; Saying bacteria make lactic acid in this practical |  | Explain means give the reason. One mark for what lipase makes, one for linking the fatty acids to the fall in pH.
+EXAM3#biology-u15-51-e2@2: Calculate the mean time and the rate of reaction at 35 °C, if three repeats took 21 s, 22 s and 26 s to turn yellow. Use rate = 1000 ÷ time. | 3 | Total = 21 + 22 + 26 = 69 s, and the mean time = 69 ÷ 3 = 23 s. Rate of reaction = 1000 ÷ 23 = 43.5. | Total = 69 s ; Mean time = 69 ÷ 3 = 23 s ; Rate of reaction = 1000 ÷ 23 = 43.5 | Dividing by the wrong number of repeats ; Calculating time ÷ 1000 instead of 1000 ÷ time |  | Three steps, a mark each: add the repeats, divide by three, then use the mean to find the rate.
+EXAM2#biology-u15-51-e3@3: Explain why the indicator turns yellow sooner at 35 °C than at 20 °C. | 2 | At the higher temperature the lipase and fat molecules move faster and collide more often, so the fat is broken down into fatty acids faster. The pH falls faster, so the indicator turns yellow sooner. | Molecules move faster and collide more often at 35 °C ; → So the fat is broken down faster and the pH falls sooner | Saying the enzyme is denatured at 20 °C ; Saying the lipase is "more active" without explaining |  | Explain means give the reasons. One mark for faster-moving molecules colliding more, one for linking this to a faster fall in pH.
+EV: established | Decay is the breakdown of dead material by decomposers; its rate depends on temperature, water and oxygen; lipase breaks fats into fatty acids and glycerol, and enzymes are denatured above their optimum temperature.
+EV: established | In AQA's model of milk decay, lipase lowers the pH by producing fatty acids, shown by cresol red turning from purple to yellow below about pH 7.2; in natural decay the fall in pH is due to lactic acid made by bacteria.
+T: Decay | The breakdown of dead material by decomposers
+T: Decomposer | An organism, such as a bacterium or fungus, that breaks down dead material
+T: Lipase | An enzyme that breaks down fats into fatty acids and glycerol
+T: Indicator | A substance that changes colour with pH
+T: Lactic acid | The acid made when bacteria break down the sugar in milk, making it sour
+T: Denatured | Describes an enzyme whose active site has changed shape, so it no longer works
+Q: What does lipase break fat down into? | Fatty acids and glycerol.
+Q: Why does the pH fall in the milk practical? | The fatty acids made by lipase are acidic.
+Q: What colour is cresol red in alkaline and in acidic conditions? | Purple in alkaline; yellow below about pH 7.2.
+Q: Why is sodium carbonate added? | To make the mixture alkaline at the start.
+Q: What makes milk sour in natural decay? | Bacteria turn the sugar in milk into lactic acid.
+Q: How do you calculate the rate from the time? | Rate = 1000 ÷ time.
+Q: Why does the rate fall at very high temperatures? | The lipase is denatured.
+Q: Why is the end point a source of error? | The colour change can be gradual, so judging it is subjective.
+SUM: Natural decay of milk: bacteria make lactic acid and the pH falls; the practical models this with lipase.
+SUM: Lipase breaks fat into fatty acids and glycerol; the fatty acids lower the pH, turning cresol red from purple to yellow.
+SUM: Warm the milk and lipase separately, mix, and time how long the mixture takes to turn yellow; rate = 1000 ÷ time.
+SUM: Higher temperatures speed up the reaction, up to the optimum; above it, lipase is denatured and the rate falls.
+SUM: The colour end point is a judgement and lipase is only a model, so the results must be interpreted with care.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.3 "Decomposition" (biology only), section 4.2.2.1 (lipase) and required practical activity 10 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Decay": lipase as a model of milk decay, cresol red and sodium carbonate, the fall in pH in natural decay being due to lactic acid, a suggested optimum of 35 to 45 °C, and trial times at 20, 35 and 45 °C | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": lipases break down lipids into fatty acids | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperatures outside the optimal range affect the active site, and enzymes can denature | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 `;

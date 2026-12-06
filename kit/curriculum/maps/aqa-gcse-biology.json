@@ -7348,9 +7348,9 @@
    ]
   },
   "4.4.1.2.RP6": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u08-12",
      "coverage": "partial",
@@ -7371,6 +7371,21 @@
      "matched": [
       "investigate"
      ]
+    }
+   ],
+   "hash": "d89cb9fe70abb7ad",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-47",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
     }
    ]
   },
@@ -8443,10 +8458,9 @@
    ]
   },
   "4.5.2.1.RP7": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u05-18",
@@ -8469,6 +8483,21 @@
       "function",
       "structure"
      ]
+    }
+   ],
+   "hash": "553fc55ace9b710a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-48",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
     }
    ]
   },
@@ -10086,10 +10115,9 @@
    ]
   },
   "4.5.4.1.RP8": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u01-14",
@@ -10114,11 +10142,20 @@
      ]
     }
    ],
-   "notInGradify": [
-    "gravity",
-    "germinated",
-    "careful",
-    "labelled"
+   "hash": "ec92d330dd7800df",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-49",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
+    }
    ]
   },
   "4.5.4.2.a": {
@@ -13702,9 +13739,9 @@
    ]
   },
   "4.7.2.1.RP9": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u01-19",
      "coverage": "partial",
@@ -13741,6 +13778,21 @@
       "size",
       "population"
      ]
+    }
+   ],
+   "hash": "84ac5602cfc4512d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-50",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
     }
    ]
   },
@@ -14001,9 +14053,9 @@
    ]
   },
   "4.7.2.3.RP10": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u03-27",
      "coverage": "partial",
@@ -14014,6 +14066,21 @@
       "investigate",
       "temperature"
      ]
+    }
+   ],
+   "hash": "d1fb2f1989d3e5ec",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-51",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
     }
    ]
   },

@@ -83744,25 +83744,26 @@
   ]
  },
  "bio-gcse-inverse-square": {
-  "title": "The inverse square law for light",
-  "caption": "Light spreads out from a lamp. At twice the distance, the same light covers four times the area, so the light intensity is a quarter. Light intensity is inversely proportional to the square of the distance.",
-  "alt": "A small lamp on the left with a cone of light spreading to the right. A small pink screen stands at distance d, and a screen twice as tall stands at distance 2d. On the right, face-on views: the near screen is one small square; the far screen is a square of four such squares.",
+  "title": "Light intensity and distance from the lamp",
+  "caption": "Light intensity is inversely proportional to the square of the distance from the lamp. Doubling the distance from 10 cm to 20 cm cuts the light intensity to a quarter; doubling it again to 40 cm cuts it to a sixteenth.",
+  "alt": "A graph of relative light intensity against distance from the lamp, from 10 to 50 centimetres. The curve falls steeply: 100 at 10 cm, 25 at 20 cm and 6.25 at 40 cm.",
   "description": [
-   "At distance d the light falls on one square.",
-   "At distance 2d the same light covers four squares.",
-   "So the light intensity is a quarter."
+   "At 10 cm the relative light intensity is 100.",
+   "At 20 cm, twice as far, it is 100 ÷ 2² = 25, a quarter.",
+   "At 40 cm, four times as far, it is 100 ÷ 4² = 6.25, a sixteenth.",
+   "Light intensity ∝ 1 ÷ distance²."
   ],
   "course": "biology",
-  "lesson": "The rate of photosynthesis",
+  "lesson": "Light intensity and photosynthesis",
   "also": [],
-  "renderer": "anatomy",
+  "renderer": "graph",
   "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/biology/notes/u15.js: The rate of photosynthesis"
+    "detail": "kit/courses/biology/notes/u15.js: Light intensity and photosynthesis"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -83773,39 +83774,24 @@
     "ok": true
    },
    {
-    "name": "the template \"inverseSquare\" is known",
+    "name": "100 at 10 cm",
     "ok": true,
-    "detail": ""
+    "detail": "y(10) = 100"
    },
    {
-    "name": "every labelled part is drawn, and has a name and a function",
+    "name": "a quarter at twice the distance",
     "ok": true,
-    "detail": "2 parts"
+    "detail": "y(20) = 25"
    },
    {
-    "name": "at least two parts are labelled",
+    "name": "a sixteenth at four times the distance",
     "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "every label is named in the lesson",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "twice the distance spreads the light over four times the area",
-    "ok": true,
-    "detail": "quarter"
-   },
-   {
-    "name": "the picture makes at least one checked claim",
-    "ok": true,
-    "detail": ""
+    "detail": "y(40) = 6.25"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "760px wide, shown at 93% (labels 14.0px)"
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -85638,6 +85624,786 @@
     "name": "the lesson exists",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js: Plant defences"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-decay-graph": {
+  "title": "Temperature and the rate of milk decay",
+  "caption": "AQA's trial, using lipase: mean times to turn yellow were 357 s at 20 °C, 23 s at 35 °C and 19 s at 45 °C. As rates (1000 ÷ time) that is 2.8, 43.5 and 52.6: the reaction was far faster at the warmer temperatures.",
+  "alt": "A graph of rate, 1000 divided by time in seconds, against temperature from 15 to 50 degrees Celsius. Points: 2.8 at 20, 43.5 at 35 and 52.6 at 45. A curve of best fit rises steeply between 20 and 35, then more slowly.",
+  "description": [
+   "20 °C: mean time 357 s, rate 1000 ÷ 357 = 2.8.",
+   "35 °C: mean time 23 s, rate 43.5.",
+   "45 °C: mean time 19 s, rate 52.6.",
+   "The rate rose with temperature over this range."
+  ],
+  "course": "biology",
+  "lesson": "Temperature and the decay of milk",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Temperature and the decay of milk"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the fit is close to the measured rate at 20 °C (2.8)",
+    "ok": true,
+    "detail": "53/(1+exp(-0.33*(x-29))) at 20 = 2.59; expected 1–5"
+   },
+   {
+    "name": "the fit is close to the measured rate at 35 °C (43.5)",
+    "ok": true,
+    "detail": "53/(1+exp(-0.33*(x-29))) at 35 = 46.57; expected 40–49"
+   },
+   {
+    "name": "the fit is close to the measured rate at 45 °C (52.6)",
+    "ok": true,
+    "detail": "53/(1+exp(-0.33*(x-29))) at 45 = 52.73; expected 50–55"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-gravitropism": {
+  "title": "Why a root grows downwards",
+  "caption": "In a root lying on its side, auxin collects on the lower side. In roots, auxin slows cell elongation, so the upper side grows faster and the root bends downwards.",
+  "alt": "Four boxes in a line: root lying on its side; auxin collects on the lower side; cells on the lower side elongate less; the root bends downwards.",
+  "description": [
+   "A root is lying on its side.",
+   "Auxin collects on the lower side of the root.",
+   "In roots, auxin slows cell elongation, so the upper side grows faster.",
+   "The root bends downwards."
+  ],
+  "course": "biology",
+  "lesson": "Seedlings, light and gravity",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Seedlings, light and gravity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-light-rate-graph": {
+  "title": "Light intensity and the rate of photosynthesis",
+  "caption": "As light intensity increases, the rate of photosynthesis rises, so light is the limiting factor. At higher light intensities the curve levels off: another factor, such as carbon dioxide or temperature, is now limiting.",
+  "alt": "A graph of rate of photosynthesis against light intensity. The curve rises steeply at first, then levels off. The rising part is labelled light limits the rate; the flat part is labelled another factor limits the rate.",
+  "description": [
+   "At low light intensity, the rate rises steeply as light increases: light is the limiting factor.",
+   "At high light intensity, the curve levels off: more light makes no difference, because another factor, such as carbon dioxide concentration or temperature, is limiting."
+  ],
+  "course": "biology",
+  "lesson": "Light intensity and photosynthesis",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Light intensity and photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "at low light the rate rises steeply",
+    "ok": true,
+    "detail": "gradient 0.6550"
+   },
+   {
+    "name": "at high light the curve has levelled off",
+    "ok": true,
+    "detail": "gradient 0.0179"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-milk-chemistry": {
+  "title": "Why the indicator changes colour",
+  "caption": "Lipase breaks down the fat in milk into fatty acids and glycerol. The fatty acids lower the pH, and cresol red changes from purple to yellow when the pH falls far enough.",
+  "alt": "Four boxes in a line: fat in milk; lipase breaks it into fatty acids and glycerol; the pH falls; cresol red turns from purple to yellow.",
+  "description": [
+   "The milk contains fat, and the sodium carbonate makes the mixture alkaline.",
+   "Lipase breaks the fat down into fatty acids and glycerol.",
+   "The fatty acids make the pH fall.",
+   "When the pH falls far enough, cresol red changes from purple to yellow."
+  ],
+  "course": "biology",
+  "lesson": "Temperature and the decay of milk",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Temperature and the decay of milk"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-milk-method": {
+  "title": "Timing the decay of milk",
+  "caption": "Mix milk, sodium carbonate solution and cresol red indicator, which turns purple. Warm it and the lipase to the chosen temperature, add the lipase, and time how long the mixture takes to turn yellow. Repeat at other temperatures.",
+  "alt": "Six boxes in order: milk with indicator and sodium carbonate, purple; lipase in another tube; both into a water bath; add lipase and start timing; time until yellow; repeat at other temperatures.",
+  "description": [
+   "Put milk in a tube with cresol red indicator and sodium carbonate solution: it turns purple.",
+   "Put lipase solution in a separate tube.",
+   "Stand both tubes in a water bath until they reach the chosen temperature.",
+   "Add the lipase to the milk and start the timer straight away.",
+   "Stir, and record the time taken for the mixture to turn yellow.",
+   "Repeat at other temperatures."
+  ],
+  "course": "biology",
+  "lesson": "Temperature and the decay of milk",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Temperature and the decay of milk"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-milk-variables": {
+  "title": "Variables in the milk investigation",
+  "caption": "The independent variable is temperature; the dependent variable is the time for the indicator to turn yellow, used to work out the rate. The volumes of milk, lipase, sodium carbonate and indicator are kept the same.",
+  "alt": "Three boxes: independent variable (temperature); dependent variable (time to turn yellow, then rate); control variables (volumes of milk, lipase, sodium carbonate and indicator; type of milk).",
+  "description": [
+   "Independent variable, the one you change: temperature of the water bath.",
+   "Dependent variable, the one you measure: time to turn yellow, then the rate.",
+   "Control variables, kept the same: volumes of milk, lipase, sodium carbonate and indicator; type of milk."
+  ],
+  "course": "biology",
+  "lesson": "Temperature and the decay of milk",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Temperature and the decay of milk"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-photo-variables": {
+  "title": "Variables in the photosynthesis investigation",
+  "caption": "The independent variable is light intensity, changed by moving the lamp; the dependent variable is the rate of oxygen production. Temperature, carbon dioxide, the pondweed and the time for each reading are kept the same.",
+  "alt": "Three boxes: independent variable (light intensity, set by lamp distance); dependent variable (volume of oxygen or number of bubbles in a fixed time); control variables (temperature, carbon dioxide, same pondweed, same time).",
+  "description": [
+   "Independent variable, the one you change: light intensity, set by the lamp's distance.",
+   "Dependent variable, the one you measure: volume of oxygen, or bubbles, in a fixed time.",
+   "Control variables, kept the same: temperature, carbon dioxide, the same pondweed, the same time."
+  ],
+  "course": "biology",
+  "lesson": "Light intensity and photosynthesis",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Light intensity and photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-phototropism": {
+  "title": "Why a shoot bends towards light",
+  "caption": "When light comes from one side, auxin builds up on the shaded side of the shoot. Cells there grow longer than on the lit side, so the shoot bends towards the light.",
+  "alt": "Four boxes in a line: light from one side; auxin collects on the shaded side; cells on the shaded side elongate more; the shoot bends towards the light.",
+  "description": [
+   "Light shines on the shoot from one side.",
+   "Auxin builds up on the shaded side of the shoot.",
+   "In a shoot, auxin makes cells grow longer, so the shaded side grows faster.",
+   "The shoot bends towards the light."
+  ],
+  "course": "biology",
+  "lesson": "Seedlings, light and gravity",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Seedlings, light and gravity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-pondweed-method": {
+  "title": "Measuring photosynthesis in pondweed",
+  "caption": "Put pondweed in water under an upturned funnel with a measuring cylinder over it. Place a lamp at a measured distance, let the pondweed adjust, then collect or count the oxygen bubbles for a fixed time. Repeat at other distances.",
+  "alt": "Six boxes in order: pondweed under a funnel in water; measuring cylinder full of water over the funnel; lamp at a measured distance; leave the pondweed to adjust; collect or count bubbles for a fixed time; move the lamp and repeat.",
+  "description": [
+   "Put a freshly cut piece of pondweed in a beaker of water, under an upturned funnel.",
+   "Fill a measuring cylinder with water and turn it upside down over the funnel to collect the gas.",
+   "Use a metre rule to put the lamp a measured distance from the pondweed.",
+   "Leave the pondweed for a few minutes at the new light intensity before measuring.",
+   "Measure the volume of gas collected, or count the bubbles, in a fixed time.",
+   "Move the lamp to a new distance and repeat."
+  ],
+  "course": "biology",
+  "lesson": "Light intensity and photosynthesis",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Light intensity and photosynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-population-estimate": {
+  "title": "From quadrat counts to a population",
+  "caption": "Find the mean number of plants per quadrat, divide by the area of one quadrat to get the number per square metre, then multiply by the total area.",
+  "alt": "Four boxes in a line: count in each quadrat; mean per quadrat; divide by quadrat area for the number per square metre; multiply by the total area.",
+  "description": [
+   "Count the plants in each random quadrat.",
+   "Find the mean number per quadrat.",
+   "Divide by the area of one quadrat to get the number per square metre.",
+   "Multiply by the total area to estimate the population."
+  ],
+  "course": "biology",
+  "lesson": "Sampling with quadrats and transects",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Sampling with quadrats and transects"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-random-quadrats": {
+  "title": "Random sampling with quadrats",
+  "caption": "Lay out two tape measures at right angles. Use random numbers as coordinates to place each quadrat, count the plants inside, and repeat for many quadrats. Scale the mean up to the whole area.",
+  "alt": "Six boxes in order: two tapes at right angles; random numbers as coordinates; place the quadrat; count the plants; repeat for many quadrats; estimate the population.",
+  "description": [
+   "Lay two tape measures at right angles along two sides of the area.",
+   "Pick two random numbers to use as coordinates along the tapes.",
+   "Put the quadrat down at those coordinates.",
+   "Count the plants of the chosen species inside the quadrat.",
+   "Repeat at many random positions.",
+   "Use the results to estimate the population of the whole area."
+  ],
+  "course": "biology",
+  "lesson": "Sampling with quadrats and transects",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Sampling with quadrats and transects"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-reaction-pathway": {
+  "title": "From seeing the ruler fall to catching it",
+  "caption": "Light from the falling ruler is detected by receptors in the eyes. Impulses travel along sensory neurones to the brain, which sends impulses along motor neurones to the muscles of the hand.",
+  "alt": "Five boxes in a line: stimulus (ruler falls); receptors (in the eyes); coordinator (the brain); effectors (hand muscles); response (fingers close on the ruler).",
+  "description": [
+   "Stimulus: the ruler starts to fall.",
+   "Receptors in the eyes detect it, and impulses travel along sensory neurones.",
+   "The brain processes the information and sends impulses along motor neurones.",
+   "The muscles of the hand contract.",
+   "The fingers close and catch the ruler."
+  ],
+  "course": "biology",
+  "lesson": "Measuring reaction time",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Measuring reaction time"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-reaction-practice-graph": {
+  "title": "Reaction times with practice",
+  "caption": "One student's ten ruler drop tests in AQA's trial. The reaction times vary from drop to drop, but the line of best fit shows they tended to get shorter with practice.",
+  "alt": "A graph of reaction time in seconds against attempt number from 1 to 10. Points: 0.31, 0.30, 0.28, 0.24, 0.23, 0.26, 0.26, 0.21, 0.26, 0.20. A straight line of best fit slopes downwards.",
+  "description": [
+   "Attempts 1 to 5: 0.31, 0.30, 0.28, 0.24 and 0.23 seconds.",
+   "Attempts 6 to 10: 0.26, 0.26, 0.21, 0.26 and 0.20 seconds.",
+   "The times vary, but the line of best fit slopes down: with practice, the reaction time tended to fall."
+  ],
+  "course": "biology",
+  "lesson": "Measuring reaction time",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Measuring reaction time"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the line of best fit slopes downwards: times fell with practice",
+    "ok": true,
+    "detail": "gradient -0.0093"
+   },
+   {
+    "name": "the fit starts near the first attempts (0.31, 0.30)",
+    "ok": true,
+    "detail": "0.3060+(-0.0093)*x at 1 = 0.3; expected 0.27–0.31"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-gcse-reaction-variables": {
+  "title": "Variables in a reaction time investigation",
+  "caption": "Choose one factor to change, such as practice, a distraction, or which hand is used. Measure reaction time with the ruler drop, and keep the ruler, the starting position, the person and the conditions the same.",
+  "alt": "Three boxes: independent variable (the factor you choose, e.g. practice or distraction); dependent variable (reaction time from the ruler drop); control variables (same ruler and starting position, same person, same hand, rest between drops).",
+  "description": [
+   "Independent variable, the one you change: the factor you choose, e.g. practice or a distraction.",
+   "Dependent variable, the one you measure: reaction time, from the distance the ruler falls.",
+   "Control variables, kept the same: same ruler and start position, same person and hand, rest between drops."
+  ],
+  "course": "biology",
+  "lesson": "Measuring reaction time",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Measuring reaction time"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-ruler-drop-method": {
+  "title": "The ruler drop test",
+  "caption": "One person holds a ruler with its zero mark between the other's thumb and finger. They drop it without warning; the catcher grabs it as fast as possible, and the distance it fell is converted to a reaction time.",
+  "alt": "Five boxes in order: sit with arm on the table; ruler's zero mark between thumb and finger; partner drops it without warning; catch and read the distance; convert to a reaction time.",
+  "description": [
+   "The catcher sits with the forearm of their dominant arm on the table and their hand over the edge.",
+   "The partner holds the ruler upright with its zero mark level with the catcher's thumb and finger.",
+   "The partner lets go without saying when.",
+   "The catcher grabs the ruler as fast as possible; read the distance level with the top of the thumb.",
+   "Use a conversion table to turn the distance into a reaction time."
+  ],
+  "course": "biology",
+  "lesson": "Measuring reaction time",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Measuring reaction time"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-seedling-method": {
+  "title": "Growing seedlings in different light",
+  "caption": "Germinate the same number of seeds on equally damp cotton wool in three dishes. Measure the seedlings, then put one dish in full light, one in light from one side, and one in the dark. Measure every day and draw them.",
+  "alt": "Six boxes in order: damp cotton wool in three dishes; same number of seeds in each; let them germinate; measure each seedling; put dishes in different light; measure daily and draw.",
+  "description": [
+   "Line three dishes with cotton wool soaked in the same amount of water.",
+   "Put the same number of seeds, for example ten, in each dish.",
+   "Leave them in a warm place to germinate, adding the same amount of water to each dish every day.",
+   "Measure the height of each seedling in millimetres.",
+   "Put one dish in full light, one where light comes from one side, and one in the dark.",
+   "Measure every day for several days, work out the mean height, and make labelled drawings."
+  ],
+  "course": "biology",
+  "lesson": "Seedlings, light and gravity",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Seedlings, light and gravity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-seedling-variables": {
+  "title": "Variables in the seedling investigation",
+  "caption": "The independent variable is the light the seedlings receive; the dependent variables are their height and direction of growth. The type of seed, the number in each dish, the water, the temperature and the time are kept the same.",
+  "alt": "Three boxes: independent variable (light: full, one-sided or dark); dependent variable (height in mm and direction of growth); control variables (type and number of seeds, water, temperature, time).",
+  "description": [
+   "Independent variable, the one you change: the light: full, from one side, or dark.",
+   "Dependent variable, the one you measure: height in mm, and the direction of growth.",
+   "Control variables, kept the same: type and number of seeds, water, temperature, time."
+  ],
+  "course": "biology",
+  "lesson": "Seedlings, light and gravity",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Seedlings, light and gravity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-transect-method": {
+  "title": "Sampling along a transect",
+  "caption": "Run a tape from one habitat to another, such as from under a tree into open ground. Place a quadrat at regular intervals, counting the plants and measuring a factor such as light intensity at each one.",
+  "alt": "Five boxes in a line: lay a tape across the habitat; quadrat at 0 m; count the plants and measure light; move along a fixed distance; repeat to the end.",
+  "description": [
+   "Lay a long tape measure in a straight line across the change in habitat.",
+   "Put a quadrat against the tape at the start.",
+   "Count the plants in the quadrat and measure the factor, such as light intensity.",
+   "Move the quadrat along the tape by a regular interval.",
+   "Repeat to the end of the tape, then plot the number of plants against the factor."
+  ],
+  "course": "biology",
+  "lesson": "Sampling with quadrats and transects",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Sampling with quadrats and transects"
    },
    {
     "name": "the lesson places this diagram (D: line)",
