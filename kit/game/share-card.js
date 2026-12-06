@@ -3,11 +3,13 @@
 //   drawYear       one tracker: the headline number, three stats, the year as a ribbon, in the tracker's own colour
 //   drawLife       "My 2026 in Gradify": up to six trackers as tiles, each a little year in its own colour
 //   drawMilestone  a poster for the biggest milestone (a 100-day run, 1,000 hours…)
-//   drawReceipt / drawTopics / drawGrade, fitted to the format
+//   drawMastery    a subject (or all of them): a ring for the share of lessons done, a bar per topic in turn colours
+//   drawReceipt / drawGrade, fitted to the format
 // One look across all of them: a quiet surface (Obsidian, Paper, or Tinted with the colour), one raised card,
 // hairlines, line icons (kit/core/icons.js), a small getgradify.com mark. `priv` (Hide numbers) leaves every number
 // off, so a period or mood grid can be shared without the figures. The numbers come from kit/game/dots.js.
-import { MONTH_NAMES, colourOf, summaryLine, headline, mix } from "./dots.js";
+import { MONTH_NAMES, PALETTE, ROW_HUES, colourOf, summaryLine, headline, mix } from "./dots.js";
+const ROW_HEX = ROW_HUES.map((k) => PALETTE[k].hex);
 import { ICONS } from "../core/icons.js";
 
 const W = 1080, SANS = "Inter, -apple-system, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif", MONO = "'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace";
@@ -237,32 +239,51 @@ export function drawGrade({ result, input, theme, subject = "", format = "story"
 }
 
 /** Topics: each unit as a row of segments, one per lesson: done, started, not yet */
-export function drawTopics({ course, theme, format = "story" }) {
-  const units = [], L = 144, R = W - 144;
-  for (const t of course.tiles) { const u = units.at(-1); if (u && u.title === t.unit) u.tiles.push(t); else units.push({ title: t.unit || "", tiles: [t] }); }
-  const shown = units.slice(0, format === "post" ? 6 : 10), rowH = 104, H = Math.max(1350, 560 + shown.length * rowH + 300), [c, g] = canvas(H);
+export function drawMastery({ m, theme, format = "story", priv = false }) {
+  const story = format === "story", H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144;
   surface(g, theme, H);
-  g.save(); g.translate(0, 34);
-  const done = theme.accent, started = theme.ramp[1];
-  drawIcon(g, "book", L, 128, 40, theme.accent);
-  kicker(g, "Gradify · Topics", L + 58, 160, theme);
-  text(g, course.name, L, 262, { size: 72, weight: 800, colour: theme.ink, max: R - L, track: -1.5 });
-  const big = text(g, `${Math.round(course.pct * 100)}%`, L - 6, 440, { size: 160, weight: 800, colour: theme.ink, track: -6 });
-  text(g, "done", L + big + 18, 392, { size: 40, weight: 600, colour: theme.ink });
-  text(g, `${course.done} of ${course.tiles.length} lessons${course.started ? ` · ${course.started} started` : ""}`, L + big + 18, 438, { size: 32, weight: 500, colour: theme.mute });
-  hair(g, theme, L, R, 500);
-  let y = 560;
-  for (const u of shown) {
-    text(g, u.title, L, y + 8, { size: 30, weight: 600, colour: theme.ink, max: R - L - 120 });
-    text(g, `${u.tiles.filter((t) => t.s === 2).length}/${u.tiles.length}`, R, y + 8, { size: 28, weight: 600, colour: theme.mute, align: "right" });
-    const gap = 6, sw = (R - L - gap * (u.tiles.length - 1)) / u.tiles.length;
-    u.tiles.forEach((t, i) => fill(g, t.s === 2 ? done : t.s === 1 ? started : theme.track, L + i * (sw + gap), y + 30, sw, 22, 11));
-    y += rowH;
-  }
-  if (units.length > shown.length) text(g, `and ${units.length - shown.length} more`, L, y, { size: 28, weight: 500, colour: theme.mute });
+  drawIcon(g, "book", L, 150, 38, theme.accent);
+  kicker(g, m.slug === "all" ? "Gradify · Mastery" : "Gradify · Subject mastery", L + 56, 180, theme);
+  text(g, m.name, L, story ? 290 : 270, { size: story ? 72 : 64, weight: 800, colour: theme.ink, max: R - L, track: -1.5 });
+  // the bars, the ones under way first so the card shows the momentum (each keeps its colour)
+  const ordered = m.units.map((u, i) => ({ ...u, i })), going = ordered.filter((u) => u.done || u.started).sort((a, b) => b.pct - a.pct || a.i - b.i);
+  const list = going.length ? going : ordered, later = ordered.length - list.length, ROW = 92;
+  const r = story ? 180 : 130, lw = story ? 34 : 26, gapBelow = story ? 150 : 70, bottom = H - 230;
+  // with only a few bars, the ring and bars sit centred in the space under the title rather than leaving a gap below
+  const head = story ? 340 : 310, room = Math.max(1, Math.floor((bottom - head - 2 * r - gapBelow) / ROW));
+  const shown = Math.min(list.length, list.length > room ? room - 1 : room), more = list.length - shown + later;
+  const blockH = 2 * r + gapBelow + shown * ROW + (more ? 40 : 0), free = Math.max(0, bottom - head - blockH);
+  const cx = story ? W / 2 : L + 150, cy = head + free / 2 + r;
+  // the ring, with the share done in the middle
+  g.save(); g.lineCap = "round"; g.lineWidth = lw; g.strokeStyle = theme.track; g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.stroke();
+  if (m.pct > 0) { g.strokeStyle = theme.accent; g.beginPath(); g.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.max(.01, m.pct)); g.stroke(); }
   g.restore();
+  if (!priv) {
+    const n = String(Math.round(m.pct * 100)), size = story ? 150 : 100, nw = text(g, n, -9999, 0, { size, weight: 800, track: -5 }), pw = text(g, "%", -9999, 0, { size: size * .45, weight: 700 });
+    text(g, n, cx - (nw + pw + 4) / 2, cy + size * .36, { size, weight: 800, colour: theme.ink, track: -5 });
+    text(g, "%", cx - (nw + pw + 4) / 2 + nw + 4, cy + size * .36, { size: size * .45, weight: 700, colour: theme.mute });
+  }
+  if (!story) {
+    const x = L + 340;
+    const sub = [m.run > 1 ? `${m.run}-day run` : "", m.xp ? `${fmt(m.xp)} XP` : ""].filter(Boolean).join(" · ");
+    text(g, priv ? "Lessons done" : `${m.done} of ${m.total} lessons`, x, cy + (sub && !priv ? -30 : 14), { size: 40, weight: 700, colour: theme.ink, max: R - x });
+    if (!priv && sub) text(g, sub, x, cy + 26, { size: 32, weight: 500, colour: theme.mute, max: R - x });
+  } else if (!priv) {
+    text(g, `${m.done} of ${m.total} lessons${m.run > 1 ? ` · ${m.run}-day run` : ""}`, W / 2, cy + r + 82, { size: 36, weight: 600, colour: theme.mute, align: "center", max: R - L });
+  }
+  const top = cy + r + gapBelow, rows = list.slice(0, shown);
+  hair(g, theme, L, R, top - 30);
+  rows.forEach((u, i) => {
+    const y = top + i * ROW, hex = mix(ROW_HEX[u.i % ROW_HEX.length], theme.dark ? "#ffffff" : "#000000", theme.dark ? .1 : 0);
+    text(g, u.title || "Lessons", L, y + 22, { size: 30, weight: 600, colour: theme.ink, max: R - L - (priv ? 0 : 130) });
+    if (!priv) text(g, `${u.done}/${u.total}`, R, y + 22, { size: 28, weight: 600, colour: theme.mute, align: "right" });
+    fill(g, theme.track, L, y + 44, R - L, 18, 9);
+    if (u.started) fill(g, mix(hex, theme.card, .6), L, y + 44, Math.max(18, (R - L) * Math.min(1, (u.done + u.started) / u.total)), 18, 9);
+    if (u.done) fill(g, hex, L, y + 44, Math.max(18, (R - L) * u.pct), 18, 9);
+  });
+  if (more) text(g, going.length && more === later ? `${later} more ${m.slug === "all" ? "subject" : "topic"}${later === 1 ? "" : "s"} to start` : `and ${more} more`, L, top + rows.length * ROW + 22, { size: 28, weight: 500, colour: theme.mute });
   mark(g, theme, H);
-  return fit(c, theme, format);
+  return c;
 }
 
 // a card drawn at its own height, fitted into the chosen format: scaled down if it's too tall, centred on the surface
