@@ -1,0 +1,68 @@
+{
+ "id": "bio-gcse-drawing-rules",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Observing cells with a light microscope",
+ "title": "Making a scientific drawing",
+ "caption": "A good biological drawing is made in pencil with clear, unbroken lines and no shading. Label lines are drawn with a ruler and don't cross. The drawing has a title and states the magnification or a scale bar.",
+ "alt": "Five boxes in order: draw in pencil with clear lines and no shading; draw what you see, in proportion; add ruled label lines that don't cross; add a title; add the magnification or a scale bar.",
+ "description": [
+  "Use a sharp pencil and clear, unbroken lines, with no shading.",
+  "Draw what you actually see, keeping the parts in proportion.",
+  "Draw label lines with a ruler; they shouldn't cross, and they should touch the part they label.",
+  "Give the drawing a title.",
+  "Write the magnification, or add a scale bar."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "pencil, clear lines",
+   "sub": "no shading or sketchy lines",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "draw what you see",
+   "sub": "parts in proportion",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "ruled label lines",
+   "sub": "not crossing; touching the part",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "a title",
+   "sub": "what the specimen is",
+   "tone": "a3"
+  },
+  {
+   "id": "e",
+   "label": "magnification or scale bar",
+   "sub": "e.g. ×400",
+   "tone": "a5"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  },
+  {
+   "from": "d",
+   "to": "e"
+  }
+ ]
+}

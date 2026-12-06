@@ -1,0 +1,65 @@
+{
+ "id": "bio-gcse-disc-variables",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Antiseptics and zones of inhibition",
+ "title": "Variables in the antiseptic investigation",
+ "caption": "The independent variable is the antiseptic used; the dependent variable is the size of the clear zone. To make it a fair test, keep the bacteria, the size of the discs, the volume of antiseptic, and the time and temperature of incubation the same.",
+ "alt": "Three boxes: independent variable (the type of antiseptic); dependent variable (clear zone diameter or area); control variables (same bacteria, disc size, amount of antiseptic, incubation time and temperature).",
+ "description": [
+  "Independent variable, the one you change: the type of antiseptic or antibiotic.",
+  "Dependent variable, the one you measure: the diameter of the clear zone, used to work out its area.",
+  "Control variables, kept the same: the type of bacteria, the size of the discs, the amount of antiseptic on each disc, and the incubation time and temperature.",
+  "A disc soaked in sterile water is a control: it should give no clear zone."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "a fair test",
+   "sub": "",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "independent variable",
+   "sub": "type of antiseptic",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "dependent variable",
+   "sub": "clear zone diameter, then area",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "control variables",
+   "sub": "same bacteria, disc size, amount of antiseptic, time and temperature",
+   "tone": "a5",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  }
+ ]
+}

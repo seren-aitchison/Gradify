@@ -1,0 +1,65 @@
+{
+ "id": "bio-gcse-osmosis-variables",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Osmosis in potato tissue",
+ "title": "Variables in the osmosis investigation",
+ "caption": "The independent variable is the concentration of the solution; the dependent variable is the change in mass, calculated as a percentage. Control variables include the size of the potato pieces, the type of potato, the volume of solution, the time and the temperature.",
+ "alt": "Three boxes: independent variable (concentration of sugar or salt solution); dependent variable (percentage change in mass); control variables (same size cylinders from one potato, volume of solution, time, temperature).",
+ "description": [
+  "Independent variable: the concentration of the sugar or salt solution.",
+  "Dependent variable: the mass of the potato cylinder, compared as a percentage change.",
+  "Control variables: cylinders of the same size from the same potato, the same volume of solution, the same time and the same temperature.",
+  "Blotting every cylinder the same way before weighing also matters."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "a fair test",
+   "sub": "",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "independent variable",
+   "sub": "concentration of the solution",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "dependent variable",
+   "sub": "percentage change in mass",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "control variables",
+   "sub": "same-size cylinders from one potato; volume, time, temperature",
+   "tone": "a5",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "bio-gcse-microscope-focusing",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Observing cells with a light microscope",
+ "title": "Focusing a light microscope",
+ "caption": "Start with the lowest-power objective lens. Looking from the side, bring the lens close to the slide; then, looking through the eyepiece, move it away until the cells appear, and sharpen them with the fine focus. Only then switch to a higher-power lens and refocus with the fine focus.",
+ "alt": "Six boxes in order: slide on the stage; lowest-power objective; lens close to the slide, watching from the side; coarse focus away from the slide; fine focus; higher power, then fine focus again.",
+ "description": [
+  "Put the slide on the stage and clip it in place.",
+  "Choose the lowest-power objective lens.",
+  "Watching from the side, use the coarse focus to bring the lens close to the slide without touching it.",
+  "Looking through the eyepiece, turn the coarse focus to move the lens away until the cells come into focus.",
+  "Use the fine focus to make the image sharp.",
+  "Switch to a higher-power objective and use only the fine focus to refocus."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "slide on the stage",
+   "sub": "clipped in place",
+   "tone": "a4",
+   "col": 0,
+   "row": 0
+  },
+  {
+   "id": "b",
+   "label": "lowest-power objective",
+   "sub": "usually ×4",
+   "tone": "a1",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "c",
+   "label": "lens close to slide",
+   "sub": "watch from the side",
+   "tone": "a2",
+   "col": 2,
+   "row": 0
+  },
+  {
+   "id": "d",
+   "label": "coarse focus",
+   "sub": "look through the eyepiece; move lens away",
+   "tone": "a5",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "e",
+   "label": "fine focus",
+   "sub": "make the image sharp",
+   "tone": "a3",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "f",
+   "label": "higher power",
+   "sub": "refocus with fine focus only",
+   "tone": "a1",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  },
+  {
+   "from": "d",
+   "to": "e"
+  },
+  {
+   "from": "e",
+   "to": "f"
+  }
+ ]
+}

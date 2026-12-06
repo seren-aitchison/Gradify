@@ -356,9 +356,9 @@
    ]
   },
   "4.1.1.2.RP1": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "moderate",
-   "lessons": [
+   "candidates": [
     {
      "id": "u02-05",
      "coverage": "partial",
@@ -370,6 +370,21 @@
       "plant",
       "cell"
      ]
+    }
+   ],
+   "hash": "c91271790a2decde",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-24",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
     }
    ]
   },
@@ -941,10 +956,9 @@
    ]
   },
   "4.1.1.6.RP2": {
-   "status": "proposed",
+   "status": "ai-confirmed",
    "confidence": "none",
-   "lessons": [],
-   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "candidates": [],
    "nearest": [
     {
      "id": "u09-04",
@@ -968,8 +982,20 @@
      ]
     }
    ],
-   "notInGradify": [
-    "plat"
+   "hash": "423057a8a21721f0",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-06",
+   "lessons": [
+    {
+     "id": "u15-25",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
+    }
    ]
   },
   "4.1.2.1.a": {
@@ -2343,10 +2369,12 @@
    "on": "2026-12-06",
    "lessons": [
     {
-     "id": "u15-11",
+     "id": "u15-26",
      "coverage": "full",
      "objectives": [
-      2
+      1,
+      2,
+      3
      ],
      "published": true
     }

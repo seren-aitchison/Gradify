@@ -1,0 +1,91 @@
+{
+ "id": "bio-gcse-osmosis-method",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Osmosis in potato tissue",
+ "title": "Measuring osmosis in potato cylinders",
+ "caption": "Cut potato cylinders of the same diameter with a cork borer, remove any skin and trim them to the same length. Blot, weigh and measure each, put each in a different solution for the same time, then blot and weigh again. Calculate the percentage change in mass.",
+ "alt": "Six boxes in order: cut cylinders with a cork borer; trim to the same length, no skin; blot, weigh and measure; one cylinder in each solution; leave for the same time; blot and weigh again, then calculate the percentage change.",
+ "description": [
+  "Cut cylinders of potato with a cork borer, so they all have the same diameter.",
+  "Remove any skin and trim them to the same length.",
+  "Blot each one dry, then record its mass and length.",
+  "Put one cylinder in each boiling tube, with the same volume of each solution, including distilled water.",
+  "Leave them all for the same time.",
+  "Remove, blot dry, weigh and measure again, then calculate the percentage change in mass."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "cut cylinders",
+   "sub": "cork borer: same diameter",
+   "tone": "a4",
+   "col": 0,
+   "row": 0
+  },
+  {
+   "id": "b",
+   "label": "trim",
+   "sub": "same length; no skin",
+   "tone": "a1",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "c",
+   "label": "blot, weigh, measure",
+   "sub": "starting mass and length",
+   "tone": "a2",
+   "col": 2,
+   "row": 0
+  },
+  {
+   "id": "d",
+   "label": "one per solution",
+   "sub": "same volume; include distilled water",
+   "tone": "a5",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "e",
+   "label": "leave",
+   "sub": "same time for all",
+   "tone": "a3",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "f",
+   "label": "blot and weigh again",
+   "sub": "then % change in mass",
+   "tone": "a1",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  },
+  {
+   "from": "d",
+   "to": "e"
+  },
+  {
+   "from": "e",
+   "to": "f"
+  }
+ ]
+}

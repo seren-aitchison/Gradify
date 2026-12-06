@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -28,7 +28,10 @@ export const PUBLISHED = {
   "u15-20": "Coronary heart disease",
   "u15-21": "Health and disease",
   "u15-22": "Risk factors and non-communicable diseases",
-  "u15-23": "Cancer"
+  "u15-23": "Cancer",
+  "u15-24": "Observing cells with a light microscope",
+  "u15-25": "Antiseptics and zones of inhibition",
+  "u15-26": "Osmosis in potato tissue"
  },
  "lessons": {
   "u15-01": {
@@ -347,6 +350,36 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.2.2.7.b",
     "aqa-gcse-biology:4.2.2.7.c",
     "aqa-gcse-biology:4.2.2.7.d"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-24": {
+   "topic": "biology/observing-cells-with-a-light-microscope",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "67b1949aaac74c6e",
+   "reqs": [
+    "aqa-gcse-biology:4.1.1.2.RP1"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-25": {
+   "topic": "biology/antiseptics-and-zones-of-inhibition",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "2073330f5d04cf3e",
+   "reqs": [
+    "aqa-gcse-biology:4.1.1.6.RP2"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-26": {
+   "topic": "biology/osmosis-in-potato-tissue",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "3f9dbd62434dc975",
+   "reqs": [
+    "aqa-gcse-biology:4.1.3.2.RP3"
    ],
    "publishedOn": "2026-12-06"
   }

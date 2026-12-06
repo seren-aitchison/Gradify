@@ -1089,6 +1089,273 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.3 "Activ
 SRC: OpenStax, Biology 2e, section 5.3 "Active Transport": moving a substance against its concentration gradient needs the cell's energy, usually ATP, and uses carrier proteins or pumps | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-3-active-transport
 SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": diffusion and osmosis move substances down their concentration gradients without the cell's energy | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
 
+## Observing cells with a light microscope
+TIER: AI-checked
+S: This is the first required practical in GCSE Biology: using a light microscope to look at plant and animal cells, then drawing and labelling what you see. It sounds simple, but there is a right way to focus a microscope without cracking the slide, a right way to draw so that another scientist can read your drawing, and a right way to record how much the image was magnified. This lesson takes you through all three, with the exam questions they lead to.
+LV: GCSE · Foundation and Higher
+O: Describe how to use a light microscope to observe plant and animal cells, focusing safely from low to high power
+O: Make a clear, labelled scientific drawing of cells, with the magnification or a scale bar
+O: Calculate the total magnification of a microscope, and use a drawing to estimate the real size of a cell
+REQ: aqa-gcse-biology:4.1.1.2.RP1 @1,2,3
+PRE: Animal and plant cells
+PRE: Microscopy
+H: Using the microscope @1
+HOOK: Microscope slides are thin glass and the objective lens is expensive. What is the one mistake that cracks slides and scratches lenses, and how do you avoid it?
+P: For this practical you need a light microscope and slides of plant and animal cells. These may be prepared slides, already made for you, or slides you make yourself, such as a thin layer of onion skin. Cells are mostly transparent, so a **stain** is often added to colour some parts, making them easier to see.
+D: bio-gcse-light-microscope
+P: A light microscope has two sets of lenses: the **eyepiece lens** you look through, and several **objective lenses** of different powers on a rotating nosepiece. Light from a lamp or mirror passes up through the slide on the **stage**. The **coarse focus** knob moves the lens or stage a long way; the **fine focus** knob moves it a tiny amount.
+P: The method:
+- Put the slide on the stage and clip it in place.
+- Turn the nosepiece to the **lowest-power** objective lens.
+- **Looking from the side**, not through the eyepiece, turn the coarse focus to bring the lens close to the slide. Watching from the side stops you crashing the lens into the slide.
+- Now look through the eyepiece and turn the coarse focus the other way, moving the lens **away** from the slide, until the cells come into view.
+- Use the **fine focus** to make the image sharp.
+- To see more detail, switch to a higher-power objective and use **only the fine focus** to refocus. At high power the lens is very close to the slide, so the coarse focus could easily push it into the glass.
+D: bio-gcse-microscope-focusing
+!: "Start with the highest power so you can see the most." At high power you see only a tiny area, so it is very hard to find the cells. Find and focus them at low power first, then switch up.
+!: "Focus by moving the lens towards the slide while looking through the eyepiece." That's how slides get cracked. Bring the lens close while watching from the side, then focus by moving it away.
+ALT: analogy | Finding cells at high power first is like looking for a friend in a stadium through binoculars: you see a tiny patch in great detail but have no idea where to point. Scan the whole crowd by eye first (low power), then zoom in on the right spot.
+M1@1: Why should you start with the lowest-power objective lens? | It shows a wider area, so the cells are easier to find | It shows the cells in the most detail possible | It is the only lens that works with a stained slide | It makes the cells appear much larger than they are | Low power shows the largest area of the slide, so it's easiest to find and focus on the cells; then you switch to higher power for detail. It doesn't give the most detail, and every objective works with stained slides.
+MS2@1: Which of these are good practice when focusing a light microscope? | Watch from the side while bringing the lens close to the slide ; Focus by moving the lens away from the slide ; Use only the fine focus at high power | Start with the highest-power objective lens ; Use the coarse focus at high power ; Look through the eyepiece while moving the lens towards the slide | Watching from the side, focusing by moving away, and using only fine focus at high power all stop the lens hitting the slide. Starting at high power makes cells hard to find, and moving the lens towards the slide while looking through the eyepiece risks cracking it.
+K: Start on **low power**; bring the lens close **watching from the side**; focus by moving it **away**; sharpen with **fine focus**; at high power use **fine focus only**.
+H: Drawing what you see @2
+P: A scientific drawing records what you observed, clearly enough for someone else to use. It isn't art: it should be simple, accurate and clearly labelled.
+D: bio-gcse-drawing-rules
+P: Rules for a good drawing:
+- Use a sharp **pencil** and clear, single lines. Don't shade or colour.
+- Draw **what you actually see**, not what a textbook shows, and keep the parts in **proportion**. Draw a few cells, not the whole field of view.
+- Draw **label lines with a ruler**. They shouldn't cross each other, and each should touch the part it labels.
+- Give the drawing a **title**, and write the **magnification** you used, or add a **scale bar**.
+P: What you can label depends on the cell. In both plant and animal cells you should see the **nucleus**, **cytoplasm** and **cell membrane**. Plant cells also show a **cell wall** and often a large **vacuole**, and green leaf cells show **chloroplasts**. Mitochondria and ribosomes are too small to see clearly with a school light microscope, so don't draw or label them.
+!: "Draw every cell you can see." A few cells drawn carefully and accurately are better than a crowded drawing that isn't to scale.
+!: "Label ribosomes and mitochondria, because all cells have them." Only label what you can actually see. Ribosomes are far too small for a light microscope to show: its resolution is too low, and you would need an electron microscope to see them.
+M2@2: Which is a rule for a good scientific drawing? | Label lines are drawn with a ruler and don't cross | Shade the cells to show the parts that are darker | Draw every cell in the field of view to be thorough | Label every part a cell has, even if you can't see it | Ruled label lines that don't cross make a drawing easy to read. Drawings shouldn't be shaded, should show just a few cells, and should label only what you actually saw.
+SA2@2: A student's drawing of onion cells is shaded and has labels for the nucleus, mitochondria and ribosomes. Give two ways to improve it. | Remove the shading and use clear, unshaded pencil lines. Remove the labels for mitochondria and ribosomes, because they are too small to see with a light microscope; label only parts that were actually seen, such as the nucleus and cell wall. | No shading (clear pencil lines) ; Remove labels for parts too small to see (mitochondria, ribosomes)
+K: Draw in **pencil** with clear lines and **no shading**; draw what you **see**, in **proportion**; use **ruled label lines** that don't cross; add a **title** and the **magnification** or a scale bar.
+H: Magnification and real size @3
+P: The **total magnification** of a light microscope is the magnification of the eyepiece lens multiplied by the magnification of the objective lens:
+E: total magnification = eyepiece magnification × objective magnification
+P: With a ×10 eyepiece and a ×40 objective, the total magnification is 10 × 40 = ×400. Write this under your drawing.
+P: You can use the magnification to estimate the **real size** of a cell, using the formula from the Microscopy lesson:
+E: real size = image size ÷ magnification
+D: bio-gcse-magnification
+P: A **scale bar** is a line on the drawing labelled with the real length it stands for, such as 50 µm. It still works if the drawing is enlarged or shrunk, which a written magnification doesn't.
+X: A student uses a ×10 eyepiece and a ×40 objective. In their drawing, one cell is 40 mm long. Estimate the real length of the cell in µm.
+> Total magnification = 10 × 40 = ×400.
+> Real size = image size ÷ magnification = 40 mm ÷ 400 = 0.1 mm.
+> Multiply by 1000 to convert mm to µm: 0.1 mm × 1000 = 100 µm.
+NUM1@3: A microscope has a ×10 eyepiece and a ×10 objective. What is the total magnification? | 100 | 0 | × | Total magnification = eyepiece × objective = 10 × 10 = ×100.
+NUM2@3: A cell measures 30 mm in a drawing made at a total magnification of ×300. Calculate the real length of the cell in µm. | 100 | 0 | µm | Real size = 30 mm ÷ 300 = 0.1 mm, and 0.1 mm × 1000 = 100 µm.
+M3@3: A student changes from a ×10 objective to a ×40 objective, keeping a ×10 eyepiece. What happens to the total magnification? | It goes from ×100 to ×400 | It goes from ×100 to ×140 | It goes from ×20 to ×50 | It stays the same, at ×100 | Total magnification = eyepiece × objective: 10 × 10 = ×100, then 10 × 40 = ×400. The magnifications are multiplied, not added.
+K: **Total magnification** = eyepiece × objective. **Real size** = image size ÷ magnification. A **scale bar** shows a real length on the drawing.
+EXAM3#biology-u15-24-e1@1: Describe how to use a light microscope to observe the cells on a prepared slide. | 4 | Put the slide on the stage and select the lowest-power objective lens. Watching from the side, use the coarse focus to bring the lens close to the slide. Looking through the eyepiece, turn the coarse focus to move the lens away until the cells come into focus, then sharpen the image with the fine focus. To see more detail, change to a higher-power objective and refocus using only the fine focus. | Slide on the stage, lowest-power objective first ; Lens brought close while watching from the side ; Coarse focus away from the slide, then fine focus ; Higher power, refocus with fine focus only | Starting with the highest-power lens ; Focusing towards the slide while looking through the eyepiece ; Missing out the fine focus |  | Describe means give the steps in order. Examiners look for the safe sequence: low power first, watch from the side, focus away from the slide, fine focus at high power.
+EXAM2#biology-u15-24-e2@2: Suggest why a student who drew onion cells could not label any mitochondria or ribosomes. | 2 | Mitochondria and ribosomes are very small, smaller than a light microscope can show clearly, because its resolution is limited. You would need an electron microscope to see them. | They are too small (to see clearly) ; The resolution of a light microscope is too low (an electron microscope is needed) | Saying onion cells have no mitochondria ; Saying the stain didn't work ; Saying the student used the wrong lens |  | Suggest means apply what you know. Onion cells do contain mitochondria and ribosomes: the point is that they are too small for the light microscope to resolve.
+EXAM2#biology-u15-24-e3@3: Calculate the real length of a cell that is 24 mm long in a drawing made using a ×10 eyepiece and a ×40 objective. Give your answer in µm. | 3 | Total magnification = 10 × 40 = ×400. Real size = 24 mm ÷ 400 = 0.06 mm. Multiply by 1000 to convert to µm: 0.06 mm × 1000 = 60 µm. | Total magnification ×400 ; Real size = image size ÷ magnification = 0.06 mm ; Multiply by 1000 to convert mm to µm (60 µm) | Adding the lens magnifications (×50) ; Multiplying by the magnification instead of dividing ; Not converting mm to µm |  | Three steps, a mark each: total magnification, real size in mm, then convert to µm by multiplying by 1000. Show each step so a slip in one doesn't cost all the marks.
+EV: established | The total magnification of a compound light microscope is the product of the eyepiece and objective magnifications; the coarse focus is used with low-power objectives and the fine focus with high-power ones; stains make cell structures easier to see.
+EV: established | Mitochondria and ribosomes are below or near the limit of resolution of a school light microscope, which shows the nucleus, cytoplasm, cell membrane, cell wall, vacuole and chloroplasts.
+T: Objective lens | The lens nearest the slide; a microscope has several, of different powers
+T: Eyepiece lens | The lens you look through, at the top of the microscope
+T: Coarse focus | The knob that moves the lens a long way, used at low power
+T: Fine focus | The knob that moves the lens a tiny amount, to sharpen the image
+T: Stain | A dye that colours parts of a cell so they are easier to see
+T: Scale bar | A line on a drawing or image labelled with the real length it represents
+Q: Which objective lens should you start with? | The lowest-power one.
+Q: Why watch from the side when bringing the lens close to the slide? | So the lens doesn't hit and crack the slide.
+Q: Which focus knob do you use at high power? | Only the fine focus.
+Q: Why add a stain to a slide? | To colour parts of the cells so they are easier to see.
+Q: How do you calculate total magnification? | Eyepiece magnification × objective magnification.
+Q: Give three rules for a scientific drawing. | Pencil with clear lines and no shading; ruled label lines that don't cross; a title and the magnification.
+Q: Which parts of a plant cell can you usually see with a light microscope? | Cell wall, cell membrane, cytoplasm, nucleus, vacuole, and chloroplasts in green cells.
+Q: Why can't you see ribosomes with a light microscope? | They are too small: the light microscope's resolution is too low.
+SUM: Start on the lowest-power objective, bring the lens close while watching from the side, then focus by moving it away.
+SUM: Sharpen with the fine focus; at high power use the fine focus only.
+SUM: Draw in pencil with clear lines and no shading, label with ruled lines, and add a title and the magnification or a scale bar.
+SUM: Label only what you see: nucleus, cytoplasm, membrane, and in plant cells the wall, vacuole and chloroplasts.
+SUM: Total magnification = eyepiece × objective; real size = image size ÷ magnification.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.2, required practical activity 1 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Microscopy": method for focusing from low to high power and drawing cells with the magnification | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Microbiology, section 2.3 "Instruments of Microscopy": total magnification is the product of the ocular and objective magnifications; coarse focus with low-power objectives, fine focus with high-power ones | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/2-3-instruments-of-microscopy
+SRC: OpenStax, Microbiology, section 2.4 "Staining Microscopic Specimens": staining colours features of a specimen so they can be seen with a light microscope | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens
+
+## Antiseptics and zones of inhibition
+TIER: AI-checked
+S: This is the second required practical in GCSE Biology (biology only): testing which antiseptic stops bacteria growing best. Paper discs soaked in different antiseptics sit on a plate of bacteria, and the clear zone that forms around each disc shows how well it worked. This lesson covers how to plan and run the test safely, how to measure the clear zones and turn them into areas, and how to judge what your results do and don't show.
+LV: GCSE · Foundation and Higher (biology only)
+O: Describe how to test the effect of antiseptics on bacterial growth with paper discs, and identify the variables and the control
+O: Measure a clear zone, find its mean diameter and calculate its area with πr²
+O: Evaluate the results of the practical, including what a clear zone can and can't tell you
+REQ: aqa-gcse-biology:4.1.1.6.RP2 @1,2,3
+PRE: Culturing microorganisms
+H: Planning and running the test @1
+HOOK: Mouthwash, hand gel and antiseptic cream all claim to kill germs. How could you find out, on a single dish, which one stops bacteria best?
+P: An **antiseptic** is a chemical that kills microorganisms or stops them growing, and is gentle enough to use on skin or other living tissue. A **disinfectant** does the same job on non-living surfaces such as floors and benches. An **antibiotic** is a medicine that kills bacteria inside the body. All three can be compared with the same practical.
+P: You start with an agar plate whose surface has been spread evenly with bacteria, so they will grow into a continuous layer, often called a **lawn**. A safe, harmless type of bacteria is used. Every step uses the **aseptic technique** from the Culturing microorganisms lesson, so that only the bacteria you chose grow on the plate.
+D: bio-gcse-aseptic-technique
+P: The method:
+- Wash your hands and wipe the bench with disinfectant before you start.
+- Draw on the **base** of the plate, not the lid (which can turn), to split it into sections, one for each antiseptic. Label each section.
+- Soak a small paper disc in each antiseptic, all for the same time, and shake off any excess so it doesn't run across the agar.
+- Lift the lid only a little and use **sterile forceps** to put one disc in the middle of each section.
+- Hold the lid on with a few short strips of tape, not all the way round, and turn the plate upside down.
+- Incubate at **25 °C** for about two days.
+- Measure the **clear zone** around each disc, without opening the plate.
+D: bio-gcse-disc-method
+P: The **independent variable** is the antiseptic: the thing you change. The **dependent variable** is the size of the clear zone: what you measure. **Control variables** are kept the same so the test is fair: the type of bacteria, the size of the discs, how long they soak, the incubation temperature and the incubation time.
+D: bio-gcse-disc-variables
+P: One disc is soaked in **sterile water** instead of an antiseptic. This is the **control disc**. No clear zone should form around it, which shows that any clear zone around the other discs is caused by the antiseptic, not by the paper disc itself or by the way the discs were handled.
+!: "The control disc has no antiseptic, so it doesn't matter." The control disc is what lets you be sure the antiseptics caused the clear zones. Without it you couldn't rule out the disc or your handling as the cause.
+!: "Open the plate after incubation so you can measure the zones accurately." Once the bacteria have grown there are millions of them, and some could be harmful. Measure through the base of the plate and keep it closed; afterwards it is sterilised in an autoclave before disposal.
+ALT: analogy | The control disc is like a placebo in a drug trial. It goes through everything the real treatment does except the active ingredient, so any difference you see must come from that ingredient.
+M1@1: Why is one disc soaked in sterile water? | It shows the antiseptics caused the clear zones | It gives the bacteria water so that they can grow | It stops the other discs from drying out too fast | It kills any bacteria that fall onto the plate | The sterile-water disc is the control. If no clear zone forms around it, the clear zones around the other discs must be caused by the antiseptics, not by the disc or by handling.
+MS2@1: Which of these are control variables in the antiseptics practical? | The type of bacteria on the plate ; The size of the paper discs ; The incubation temperature | The type of antiseptic used ; The size of the clear zone ; The number of antiseptics tested | The type of bacteria, disc size and incubation temperature are kept the same. The type of antiseptic is the independent variable, and the size of the clear zone is the dependent variable.
+K: Mark the **base** into sections; soak discs **for the same time** and shake off excess; place them with **sterile forceps**, lid lifted a little; tape at a few points; incubate at **25 °C**. Include a **sterile water** control disc.
+H: Measuring the clear zones @2
+P: After incubation the plate is cloudy with bacteria, except for a **clear zone** around each disc whose antiseptic stopped them growing. The clear zone is sometimes called the **zone of inhibition**, because growth there has been inhibited, meaning held back.
+D: bio-gcse-clear-zones
+P: Clear zones are rarely perfect circles. So measure the **diameter** of each zone twice, at right angles to each other, and work out the **mean**. Measure across the whole clear zone, including the disc in the middle.
+P: The size of a clear zone can be compared as a diameter, but its **area** is better, because it shows how much of the plate the antiseptic protected. Use the formula for the area of a circle from the Culturing microorganisms lesson, remembering that the radius is half the mean diameter:
+E: area = πr^{2}
+X: Two measurements of the clear zone around an antiseptic disc are 14 mm and 16 mm. Calculate the area of the clear zone.
+> Mean diameter = (14 + 16) ÷ 2 = 15 mm.
+> Radius = half the mean diameter: r = 15 ÷ 2 = 7.5 mm.
+> area = πr^{2} = π × 7.5^{2} = π × 56.25.
+> area = 176.7 mm^{2}, or about 177 mm^{2}.
+!: "Measure the diameter once, across the widest part." A clear zone that isn't a perfect circle would then seem larger than it really is. Two measurements at right angles, then a mean, give a fairer value.
+NUM1@2: The clear zone around a disc measures 10 mm one way and 12 mm at right angles to it. Calculate the area of the clear zone in mm², to the nearest whole number. | 95 | 1 | mm² | Mean diameter = (10 + 12) ÷ 2 = 11 mm, so the radius = 11 ÷ 2 = 5.5 mm. Area = π × 5.5². Taking π as 3.1416: area = 3.1416 × 30.25 = 95.03 mm², which rounds to 95 mm².
+M2@2: Why is the diameter of each clear zone measured twice, at right angles? | Clear zones are not perfect circles, so a mean is fairer | The first measurement always disturbs the bacteria | It shows whether the bacteria are still growing | It is the only way to see the edge of the clear zone | A clear zone is rarely a perfect circle, so one measurement could be too big or too small. Taking two at right angles and finding the mean gives a fairer diameter.
+K: Measure each clear zone's **diameter twice at right angles**; take the **mean**; radius = mean diameter ÷ 2; area = **πr²**.
+H: Evaluating the results @3
+P: A **larger clear zone usually means a more effective antiseptic** against those bacteria. With your results as areas, you can rank the antiseptics from most to least effective.
+P: But a clear zone doesn't depend only on how well the antiseptic kills bacteria. The antiseptic has to **spread out from the disc through the agar**, and some substances dissolve in water and spread more easily than others. An antiseptic that spreads poorly could give a small clear zone even if it is very good at killing bacteria. So the test is best for comparing antiseptics against one kind of bacteria in the same conditions, not for proving exactly how strong each one is.
+P: Other things can make results less accurate or less repeatable:
+- The **edge** of a clear zone can be fuzzy, so it is hard to judge where to measure.
+- If the bacteria were **not spread evenly**, a zone could look bigger on one side.
+- Discs that held **different amounts** of antiseptic, or that slid after being placed, would give an unfair comparison.
+- **Contamination** by other microorganisms could grow in a clear zone or change the results.
+P: To make the results more **repeatable**, set up several plates and calculate a mean area for each antiseptic. A result very different from the others, an **anomaly**, can then be spotted and left out of the mean.
+!: "The antiseptic with the biggest clear zone will be the best one to use on a cut." The test only shows which antiseptic held back these bacteria on agar. On skin there are many kinds of microorganism, and the antiseptic must also be safe for living tissue.
+SA1@3: A student's antiseptic discs all slid across the agar when the plates were turned upside down. Suggest how this would affect the results. | The antiseptic would spread over a different part of the plate as each disc moved, so the clear zones would be smeared or the wrong shape. The zones would be harder to measure, and the results would not be a fair comparison. | Clear zones smeared or the wrong shape ; Harder to measure (results not a fair comparison)
+M3@3: Why might an effective antiseptic give only a small clear zone? | It does not spread easily through the agar from the disc | It kills the bacteria much too quickly to see a zone | It makes the bacteria grow faster around the disc | It only works on bacteria at temperatures above 25 °C | The antiseptic has to spread out from the disc through the agar. One that spreads poorly may give a small zone even if it is very good at killing bacteria.
+K: A **larger clear zone usually means a more effective antiseptic**, but zone size also depends on how well the antiseptic **spreads through the agar**. Repeat with several plates and use **mean areas**.
+EXAM3#biology-u15-25-e1@1: Describe how a student could compare the effect of three antiseptics on the growth of bacteria. | 4 | Use an agar plate spread evenly with bacteria, with its base divided into sections. Soak paper discs in each antiseptic for the same time and place one disc in each section with sterile forceps, lifting the lid only a little. Tape the lid at a few points and incubate at 25 °C. Measure across each disc's clear zone and calculate its area; the bigger the clear zone, the more effective the antiseptic. | Discs soaked in each antiseptic (for the same time) ; Discs placed on an agar plate spread with bacteria, using sterile forceps ; Incubate at 25 °C (lid taped at a few points) ; Measure the clear zone diameter and calculate its area | Not saying how the clear zone is measured ; Incubating at 37 °C ; Sealing the lid all the way round |  | Describe means give the steps in order. Examiners look for discs soaked in each antiseptic, placed on a plate of bacteria, incubated safely, then the clear zones measured and compared.
+EXAM2#biology-u15-25-e2@1: Explain why one disc in the investigation is soaked in sterile water. | 2 | The sterile water disc is a control. If no clear zone forms around it, this shows that the clear zones around the other discs are caused by the antiseptics, not by the paper disc or by handling. | It is a control disc ; → It shows the clear zones are caused by the antiseptics (not by the disc itself) | Just saying "to make it fair" ; Not linking the control to the antiseptics causing the clear zones |  | Explain means give the reason. One mark for naming it as a control, one for linking it to what it shows: that the antiseptics, not the disc, caused the clear zones.
+EXAM2#biology-u15-25-e3@2: Calculate the area of a clear zone whose diameter measured 20 mm one way and 22 mm at right angles to it. Give your answer to the nearest whole number. | 3 | Mean diameter = (20 + 22) ÷ 2 = 21 mm. Radius = half the mean diameter = 21 ÷ 2 = 10.5 mm. Area = πr² = π × 10.5² = π × 110.25 = 346.4, so the area is 346 mm². | Mean diameter = 21 mm ; Radius = half the mean diameter = 10.5 mm ; Area = πr² = 346 mm² | Using the diameter instead of the radius ; Not finding the mean diameter first ; Squaring π instead of the radius |  | Three steps, a mark each: the mean diameter, the radius, then πr². Halve the diameter before squaring, or the area comes out four times too big.
+EV: established | Antiseptics are antimicrobial chemicals safe for use on living skin or tissue, disinfectants are used on non-living surfaces, and antibiotics are medicines that kill bacteria in the body.
+EV: established | In the disc diffusion test, discs soaked in an antimicrobial chemical are placed on a lawn of bacteria; a clear zone of inhibition forms where growth is prevented. Larger zones usually mean greater effectiveness, but zone size also depends on how well the chemical dissolves in water and spreads through the agar.
+T: Antiseptic | A chemical that kills microorganisms or stops them growing, safe to use on skin or living tissue
+T: Disinfectant | A chemical that kills microorganisms on non-living surfaces such as benches and floors
+T: Clear zone | The area around a disc where bacteria have not grown; also called the zone of inhibition
+T: Control disc | A disc soaked in sterile water, to show that clear zones are caused by the antiseptics
+T: Independent variable | The variable you change in an investigation
+T: Dependent variable | The variable you measure in an investigation
+Q: What is the difference between an antiseptic and a disinfectant? | An antiseptic is safe to use on living tissue such as skin; a disinfectant is used on non-living surfaces.
+Q: Why mark the base of the plate, not the lid? | The lid can turn, so labels on it could end up over the wrong disc.
+Q: What is the independent variable in this practical? | The type of antiseptic.
+Q: What is the dependent variable? | The size (diameter or area) of the clear zone.
+Q: Why is a disc soaked in sterile water? | It is a control, showing the clear zones are caused by the antiseptics.
+Q: How do you find the area of a clear zone? | Find the mean diameter, halve it to get the radius, then use area = πr².
+Q: Why might a small clear zone not mean a weak antiseptic? | The antiseptic may not spread easily through the agar.
+Q: Why shouldn't you open the plate after incubation? | It holds millions of bacteria, some of which could be harmful.
+SUM: Discs soaked in different antiseptics are placed on an agar plate spread with bacteria, using aseptic technique, and incubated at 25 °C.
+SUM: A disc soaked in sterile water is the control: it shows the clear zones are caused by the antiseptics.
+SUM: Measure each clear zone's diameter twice at right angles, take the mean, halve it for the radius and calculate the area with πr².
+SUM: A larger clear zone usually means a more effective antiseptic, but zone size also depends on how well the antiseptic spreads through the agar.
+SUM: Repeat with several plates and use mean areas to make the results more repeatable.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.6, required practical activity 2 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Microbiology": method for placing antiseptic-soaked discs on a plate, taping the lid, incubating at 25 °C and measuring clear zones | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Microbiology, section 13.1 "Controlling Microbial Growth": antiseptics are used on living skin or tissue, disinfectants on non-living surfaces | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth
+SRC: OpenStax, Microbiology, section 13.4 "Testing the Effectiveness of Antiseptics and Disinfectants": the disk-diffusion method; larger zones of inhibition usually mean greater effectiveness, but zone size also depends on solubility and diffusion through the agar | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-4-testing-the-effectiveness-of-antiseptics-and-disinfectants
+
+## Osmosis in potato tissue
+TIER: AI-checked
+S: This is the third required practical in GCSE Biology: finding out how the concentration of a sugar or salt solution affects the mass of potato tissue. The Osmosis lesson explains why the potato gains or loses water and shows the basic calculations. This lesson goes further into the practical itself: why each step of the method matters, how to process a full set of results with repeats, and how to evaluate the investigation and improve it, which is where many exam marks are found.
+LV: GCSE · Foundation and Higher
+O: Explain the reason for each step of the potato osmosis method, and identify its variables
+O: Process results with repeats, spotting anomalies and calculating means, and use a graph to estimate the concentration inside the potato cells
+O: Evaluate the investigation, identifying sources of error and suggesting improvements
+REQ: aqa-gcse-biology:4.1.3.2.RP3 @1,2,3
+PRE: Osmosis
+H: Why each step matters @1
+HOOK: Two students do the same osmosis practical with the same solutions, but get very different results. Before reading on, think of three things one of them might have done differently.
+P: The Osmosis lesson set out the method: equal potato cylinders are weighed, left in a range of solutions for the same time, blotted and weighed again. Each step has a reason, and exam questions often ask for it.
+D: bio-gcse-osmosis-practical
+- **Use a cork borer** so every cylinder has the **same diameter**, and cut them to the same length. Pieces of different sizes have different surface areas, so water would move in or out at different rates.
+- **Remove the skin.** The skin is a protective layer that water crosses less easily than the cut surface, so a piece with skin on would gain or lose water differently.
+- **Cut all the cylinders from the same potato.** The solution inside the cells may differ from one potato to another.
+- **Use the same volume of each solution**, so every piece has the same amount of water around it.
+- **Leave every cylinder for the same time, at the same temperature.** Osmosis carries on over time and is faster when warmer, so both would change the results.
+- **Blot each cylinder gently in the same way** before weighing. Solution left on the surface would add to the mass.
+D: bio-gcse-osmosis-method
+P: The **independent variable** is the concentration of the solution. The **dependent variable** is the **percentage change in mass**. Everything else listed above is a **control variable**, kept the same to make the test fair.
+D: bio-gcse-osmosis-variables
+P: A balance that reads to **0.01 g** is used, because the masses only change by a fraction of a gram. Including **distilled water** gives a result at zero concentration, where the potato should gain the most water.
+!: "Leaving the skin on doesn't matter, because water goes in through the ends." Water enters and leaves through every surface. Skin on some pieces but not others would change how fast water moves, so the comparison wouldn't be fair.
+!: "The same mass of potato is a control variable, so each piece must weigh exactly the same." The pieces are cut to the same size, but their starting masses won't match exactly. That is why you compare the percentage change, which allows for different starting masses.
+ALT: analogy | Blotting is like weighing yourself after a swim. If you step on the scales dripping wet, the water on your skin adds to your mass. Dry off in the same way each time, and the reading shows only what is really you.
+M1@1: Why are all the potato cylinders cut from the same potato? | The inside of different potatoes may not be equally concentrated | It makes the potato cylinders easier to cut to the same length | Only one potato will fit inside a single boiling tube at a time | Different potatoes would need different types of sugar solution | The concentration of the solution inside the cells may differ between potatoes, so using one potato keeps that the same for every piece.
+MS2@1: Which of these are control variables in the potato osmosis practical? | The volume of solution in each tube ; The temperature ; The diameter of the potato cylinders | The concentration of the solution ; The percentage change in mass ; The final mass of each cylinder | Volume, temperature and cylinder size are kept the same. Concentration is the independent variable, and the percentage change in mass (worked out from the final mass) is the dependent variable.
+K: Same **diameter** (cork borer) and **length**; **no skin**; **one potato**; same **volume**, **time** and **temperature**; **blot** the same way each time. Weigh on a **0.01 g** balance.
+H: Processing the results @2
+P: A good set of results has **repeats**: several cylinders in each solution. For each cylinder, calculate the percentage change in mass, as in the Osmosis lesson:
+E: percentage change in mass = (final mass − initial mass) ÷ initial mass × 100
+P: Then look along the repeats for each concentration. A result that is very different from the others is an **anomaly**. Check for a mistake if you can, and leave an anomaly out when you work out the **mean**.
+X: Here are made-up results for three cylinders in 0.5 mol/dm³ sugar solution: −33.9%, −34.6% and −21.0%. Find the mean percentage change in mass.
+> −21.0% is very different from the other two, so it is an anomaly. Leave it out.
+> Mean of the other two: (33.9 + 34.6) ÷ 2 = 34.25.
+> The mean percentage change is about −34.3%.
+P: Plot the **mean percentage change in mass** on the y-axis against **concentration** on the x-axis. The y-axis must include negative values, because tissue in strong solutions loses mass. Draw a smooth **curve of best fit**.
+D: bio-gcse-osmosis-graph
+P: Where the curve crosses the x-axis, at zero change in mass, the tissue neither gained nor lost water. The solution there has about the **same concentration as the inside of the potato cells**. You read this concentration from the graph.
+X: In AQA's trial, the potato gained 8.4% of its mass in distilled water and lost 24.8% in 0.25 mol/dm³ solution, and these were the only results near zero. Estimate the concentration where the change in mass is zero by joining these two points with a straight line.
+> The line falls 8.4 + 24.8 = 33.2 percentage points over 0.25 mol/dm³.
+> It reaches zero after 8.4 ÷ 33.2 of that distance: 8.4 ÷ 33.2 × 0.25 = 0.063.
+> The concentration inside the potato cells is about 0.06 mol/dm³. This is only an estimate, because the real curve between the points is not a straight line.
+NUM1@2: Four cylinders in one solution changed mass by −12.2%, −11.8%, −19.5% and −12.0%. Ignoring the anomaly, calculate the mean percentage change in mass. | -12 | 0.05 | % | −19.5% is the anomaly. The mean of the others: (−12.2 − 11.8 − 12.0) ÷ 3 = −12.0%.
+M2@2: On the graph of results, what does the point where the curve crosses zero change in mass show? | The solution is as concentrated as the inside of the cells | The potato has lost the greatest possible mass of water | Every cell in the potato has burst and lost its water | The solution has no dissolved sugar or salt at all in it | At zero change, water moves in and out at the same rate. The solution there has the same concentration as the inside of the cells.
+K: Calculate **% change** for each cylinder; leave out **anomalies**; find the **mean**. Plot mean % change against concentration; where the curve crosses **zero**, the solution matches the **inside of the cells**.
+H: Evaluating the investigation @3
+P: To evaluate, think about what could have made the results wrong, and how to make them better.
+P: **Random errors** make repeats differ unpredictably. Examples here:
+- Blotting some cylinders harder than others, so different amounts of surface water are removed.
+- Pieces that are not quite the same size.
+- Water **evaporating** from uncovered tubes, which makes the solutions more concentrated. Covering the tubes reduces this.
+P: A **systematic error** shifts every result by the same amount in the same direction. A balance that is not set to zero before weighing would add the same error to every mass.
+P: To improve the investigation:
+- Do **more repeats** at each concentration, so anomalies are easier to spot and the means are more reliable.
+- Use **more concentrations close to where the curve crosses zero**, so that the crossing point can be read more accurately. In AQA's trial the crossing point lay between 0 and 0.25 mol/dm³, so extra solutions in that range would help most.
+- Measure **change in length** as well as mass, as a second check on the results.
+!: "More repeats make the results more accurate." Repeats make the results more **repeatable** and help you spot anomalies, so the mean is more reliable. They don't remove a systematic error, such as a balance that isn't zeroed: every repeat would carry the same error.
+SA1@3: A student's results for the same concentration varied a lot between repeats. Suggest one cause and one improvement. | The student may have blotted the cylinders differently, removing different amounts of surface water. They should blot each cylinder in the same way, for example rolling it once on paper towel, and do more repeats so anomalies can be spotted. | Blotting cylinders differently (or pieces not the same size) ; Blot every cylinder in the same way (or do more repeats)
+M3@3: Which change would most improve the estimate of the concentration inside the potato cells? | Use more solutions close to where the curve crosses zero | Use more solutions with very high concentrations of sugar | Leave the potato cylinders in the tubes for a shorter time | Use potato cylinders with the skin left on for protection | The crossing point is read from the graph, so more results close to it let you draw the curve there more accurately.
+K: **Random errors**: uneven blotting, unequal pieces, evaporation. **Systematic error**: a balance not zeroed. Improve with **more repeats** and **more concentrations near the crossing point**.
+EXAM2#biology-u15-26-e1@1: Explain why the student calculated the percentage change in mass, rather than just the change in mass. | 2 | The potato cylinders did not all have the same starting mass. The percentage change allows for the different starting masses, so the results for different cylinders can be compared fairly. | The cylinders have different starting masses ; → Percentage change allows the results to be compared fairly | Just saying "it is more accurate" ; Not linking the different starting masses to a fair comparison |  | Explain means give the reason. One mark for the different starting masses, one for linking this to a fair comparison.
+EXAM2#biology-u15-26-e2@3: Suggest two ways to improve the investigation so that the concentration inside the potato cells can be found more accurately. | 2 | Use more solutions with concentrations close to where the curve crosses zero, so the crossing point can be read more accurately. Do more repeats at each concentration and calculate a mean, leaving out anomalies. | More concentrations close to where the curve crosses zero ; More repeats at each concentration and calculate a mean | Saying "use a better balance" without a reason ; Suggesting more concentrations without saying where |  | Suggest means apply what you know. The crossing point is what you want, so more results close to it help most; more repeats make the mean more reliable.
+EXAM3#biology-u15-26-e3@2: Calculate the mean percentage change in mass from these repeats: −20.1%, −19.5%, −28.0% and −20.4%. Leave out any anomaly. | 3 | −28.0% is very different from the others, so it is an anomaly and is left out. The mean of the other three: (20.1 + 19.5 + 20.4) ÷ 3 = 20.0, so the mean percentage change in mass is −20.0%. | The anomaly is left out of the mean ; Mean of the other three: (20.1 + 19.5 + 20.4) ÷ 3 ; Mean percentage change = −20.0% | Including the anomaly in the mean ; Giving the answer as a positive number ; Dividing by 4 instead of 3 |  | Three steps, a mark each: spot the anomaly, add the other three and divide by three, then give the answer as a loss (negative).
+EV: established | In AQA's trial of the required practical, potato cylinders gained 8.4% of their mass in distilled water and lost 24.8% in 0.25 mol/dm³ sugar solution, so the concentration giving no change lay between these two.
+EV: established | Random errors make repeated measurements vary unpredictably; systematic errors shift every measurement in the same direction. Repeats and means reduce the effect of random errors but not of systematic ones.
+T: Anomaly | A result that doesn't fit the pattern of the others; left out when calculating a mean
+T: Mean | The total of a set of results divided by the number of results
+T: Random error | An error that makes repeated measurements vary unpredictably
+T: Systematic error | An error that shifts every measurement by the same amount in the same direction
+T: Control variable | A variable kept the same so that a test is fair
+T: Cork borer | A metal tube used to cut cylinders of tissue of the same diameter
+Q: Why is the skin removed from the potato cylinders? | Water crosses the skin less easily, so pieces with skin would change mass differently.
+Q: Why is each cylinder blotted before weighing? | To remove surface solution, which would add to the mass.
+Q: Why are all cylinders cut from the same potato? | Different potatoes may have different concentrations inside their cells.
+Q: What should you do with an anomaly when calculating a mean? | Leave it out (and check for a mistake if you can).
+Q: What does the point where the graph crosses zero show? | The concentration that matches the inside of the potato cells.
+Q: Give one random error in this practical. | Blotting cylinders differently (or pieces of different sizes, or evaporation).
+Q: Give one systematic error in this practical. | A balance not set to zero before weighing.
+Q: How could you find the concentration inside the cells more accurately? | Use more concentrations close to where the curve crosses zero.
+SUM: Cut cylinders of the same diameter and length from one potato, with no skin, and keep volume, time and temperature the same.
+SUM: Blot each cylinder in the same way before weighing, so surface solution doesn't add to the mass.
+SUM: Calculate the percentage change for each cylinder, leave out anomalies and find the mean for each concentration.
+SUM: Where the graph of mean percentage change against concentration crosses zero, the solution matches the inside of the cells.
+SUM: Improve the investigation with more repeats and more concentrations close to the crossing point; repeats don't remove systematic errors.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.2, required practical activity 3 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: AQA, GCSE Biology (8461) Required practical handbook, "Osmosis": method with cork-borer cylinders, skin removed, blotting and weighing to 0.01 g, and trial results of +8.4% in distilled water and −24.8% in 0.25 mol/dm³ sugar solution | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": osmosis is the movement of water across a semipermeable membrane from where solutes are less concentrated to where they are more concentrated | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+
 ## Organisation and the digestive system
 TIER: AI-checked
 S: A human is built from trillions of cells, but they aren't just piled together: they are organised, level by level, into tissues, organs and organ systems that each do a job. The digestive system is a good example. This lesson covers the levels of organisation, and how the organs of the digestive system work together to break food down and get it into the blood.

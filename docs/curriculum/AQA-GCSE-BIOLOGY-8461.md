@@ -35,13 +35,13 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-363 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **74 strong** (a lesson that very likely teaches it), **205 moderate** (a related lesson, which may teach all or part of it) and **84 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+361 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **74 strong** (a lesson that very likely teaches it), **204 moderate** (a related lesson, which may teach all or part of it) and **83 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
 | Topic | Statements | Reviewed | Strong | Moderate | Likely gap |
 |---|---|---|---|---|---|
-| 4.1 Cell biology | 63 | 61 | 0 | 1 | 1 |
+| 4.1 Cell biology | 63 | 63 | 0 | 0 | 0 |
 | 4.2 Organisation | 65 | 51 | 5 | 8 | 1 |
 | 4.3 Infection and response | 48 | 0 | 9 | 24 | 15 |
 | 4.4 Bioenergetics | 27 | 0 | 4 | 15 | 8 |
@@ -49,13 +49,12 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 4.6 Inheritance, variation and evolution | 110 | 0 | 25 | 70 | 15 |
 | 4.7 Ecology | 81 | 0 | 14 | 45 | 22 |
 
-### Likely gaps (84)
+### Likely gaps (83)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 4.1.1.6.RP2 | Culturing microorganisms | practical; bio only | 18 | u09-04 Bacterial growth |
 | 4.2.3.2.k | Plant organ system | content | 29 | u08-08 Phloem |
 | 4.3.1.2.a | Viral diseases | content | 31 | u09-08 Viral structure |
 | 4.3.1.2.c | Viral diseases | content | 31 | u09-17 Pathogenic microorganisms |
@@ -226,7 +225,7 @@ A lesson proposed for many statements is either central to the specification or 
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 | u12-04 DNA ligase | 2 | 0 | 4.6.2.4.e, 4.6.2.4.i |
 
-255 of 414 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+256 of 417 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -240,7 +239,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.1.1.2.c | Animal and plant cells | content | 15 | Provisionally mapped — awaiting verification | strong | u15-02 |
 | 4.1.1.2.d | Animal and plant cells | content | 15 | Provisionally mapped — awaiting verification | strong | u15-02 |
 | 4.1.1.2.e | Animal and plant cells | skill | 16 | Provisionally mapped — awaiting verification | moderate | u15-02 |
-| 4.1.1.2.RP1 | Animal and plant cells | practical | 16 | Awaiting verification | moderate | u02-05 |
+| 4.1.1.2.RP1 | Animal and plant cells | practical | 16 | Provisionally mapped — awaiting verification | moderate | u15-24 |
 | 4.1.1.3.a | Cell specialisation | skill | 16 | Provisionally mapped — awaiting verification | strong | u15-03 |
 | 4.1.1.3.b | Cell specialisation | content | 16 | Provisionally mapped — awaiting verification | strong | u15-03 |
 | 4.1.1.4.a | Cell differentiation | skill | 16 | Provisionally mapped — awaiting verification | moderate | u15-04 |
@@ -257,7 +256,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.1.1.6.f | Culturing microorganisms | skill; bio only | 18 | Provisionally mapped — awaiting verification | moderate | u15-06 |
 | 4.1.1.6.g | Culturing microorganisms | skill; bio only | 18 | Provisionally mapped — awaiting verification | moderate | u15-06 |
 | 4.1.1.6.h | Culturing microorganisms | skill; HT, bio only | 18 | Provisionally mapped — awaiting verification | moderate | u15-06 |
-| 4.1.1.6.RP2 | Culturing microorganisms | practical; bio only | 18 | Awaiting verification | likely gap | none (nearest u09-04) |
+| 4.1.1.6.RP2 | Culturing microorganisms | practical; bio only | 18 | Provisionally mapped — awaiting verification | none | u15-25 |
 | 4.1.2.1.a | Chromosomes | content | 19 | Provisionally mapped — awaiting verification | strong | u15-07 |
 | 4.1.2.1.b | Chromosomes | content | 19 | Provisionally mapped — awaiting verification | moderate | u15-07 |
 | 4.1.2.2.a | Mitosis and the cell cycle | content | 19 | Provisionally mapped — awaiting verification | moderate | u15-08 |
@@ -290,7 +289,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.1.3.2.a | Osmosis | content | 22 | Provisionally mapped — awaiting verification | strong | u15-11 |
 | 4.1.3.2.b | Osmosis | skill | 22 | Provisionally mapped — awaiting verification | none | u15-11 |
 | 4.1.3.2.c | Osmosis | skill | 22 | Provisionally mapped — awaiting verification | strong | u15-11 |
-| 4.1.3.2.RP3 | Osmosis | practical | 22 | Provisionally mapped — awaiting verification | moderate | u15-11 |
+| 4.1.3.2.RP3 | Osmosis | practical | 22 | Provisionally mapped — awaiting verification | moderate | u15-26 |
 | 4.1.3.3.a | Active transport | content | 22 | Provisionally mapped — awaiting verification | strong | u15-12 |
 | 4.1.3.3.b | Active transport | content | 22 | Provisionally mapped — awaiting verification | strong | u15-12 |
 | 4.1.3.3.c | Active transport | content | 22 | Provisionally mapped — awaiting verification | moderate | u15-12 |

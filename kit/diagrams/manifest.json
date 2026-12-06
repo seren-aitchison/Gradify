@@ -82172,5 +82172,264 @@
     "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
+ },
+ "bio-gcse-disc-method": {
+  "title": "Testing antiseptics with paper discs",
+  "caption": "Mark the base of a plate already spread with bacteria into sections. Soak paper discs in each antiseptic and, lifting the lid only a little, place one disc in each section with forceps. Tape the lid at a few points, incubate at 25 °C, then measure the clear zone around each disc.",
+  "alt": "Six boxes in order: clean hands and bench; mark the base of the plate; soak discs in antiseptic; place discs with forceps, lid lifted slightly; tape the lid at a few points and incubate at 25 °C; measure each clear zone.",
+  "description": [
+   "Wash your hands and disinfect the bench.",
+   "Mark the base (not the lid) of a plate already spread with bacteria into sections, with labels.",
+   "Soak a paper disc in each antiseptic, shaking off the excess.",
+   "Lift the lid slightly and use forceps to put one disc in the middle of each section.",
+   "Tape the lid at a few points, not all the way round, and incubate at 25 °C for about 2 days.",
+   "Measure the diameter of each clear zone twice, at right angles, and find the mean."
+  ],
+  "course": "biology",
+  "lesson": "Antiseptics and zones of inhibition",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antiseptics and zones of inhibition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-disc-variables": {
+  "title": "Variables in the antiseptic investigation",
+  "caption": "The independent variable is the antiseptic used; the dependent variable is the size of the clear zone. To make it a fair test, keep the bacteria, the size of the discs, the volume of antiseptic, and the time and temperature of incubation the same.",
+  "alt": "Three boxes: independent variable (the type of antiseptic); dependent variable (clear zone diameter or area); control variables (same bacteria, disc size, amount of antiseptic, incubation time and temperature).",
+  "description": [
+   "Independent variable, the one you change: the type of antiseptic or antibiotic.",
+   "Dependent variable, the one you measure: the diameter of the clear zone, used to work out its area.",
+   "Control variables, kept the same: the type of bacteria, the size of the discs, the amount of antiseptic on each disc, and the incubation time and temperature.",
+   "A disc soaked in sterile water is a control: it should give no clear zone."
+  ],
+  "course": "biology",
+  "lesson": "Antiseptics and zones of inhibition",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antiseptics and zones of inhibition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-drawing-rules": {
+  "title": "Making a scientific drawing",
+  "caption": "A good biological drawing is made in pencil with clear, unbroken lines and no shading. Label lines are drawn with a ruler and don't cross. The drawing has a title and states the magnification or a scale bar.",
+  "alt": "Five boxes in order: draw in pencil with clear lines and no shading; draw what you see, in proportion; add ruled label lines that don't cross; add a title; add the magnification or a scale bar.",
+  "description": [
+   "Use a sharp pencil and clear, unbroken lines, with no shading.",
+   "Draw what you actually see, keeping the parts in proportion.",
+   "Draw label lines with a ruler; they shouldn't cross, and they should touch the part they label.",
+   "Give the drawing a title.",
+   "Write the magnification, or add a scale bar."
+  ],
+  "course": "biology",
+  "lesson": "Observing cells with a light microscope",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Observing cells with a light microscope"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-microscope-focusing": {
+  "title": "Focusing a light microscope",
+  "caption": "Start with the lowest-power objective lens. Looking from the side, bring the lens close to the slide; then, looking through the eyepiece, move it away until the cells appear, and sharpen them with the fine focus. Only then switch to a higher-power lens and refocus with the fine focus.",
+  "alt": "Six boxes in order: slide on the stage; lowest-power objective; lens close to the slide, watching from the side; coarse focus away from the slide; fine focus; higher power, then fine focus again.",
+  "description": [
+   "Put the slide on the stage and clip it in place.",
+   "Choose the lowest-power objective lens.",
+   "Watching from the side, use the coarse focus to bring the lens close to the slide without touching it.",
+   "Looking through the eyepiece, turn the coarse focus to move the lens away until the cells come into focus.",
+   "Use the fine focus to make the image sharp.",
+   "Switch to a higher-power objective and use only the fine focus to refocus."
+  ],
+  "course": "biology",
+  "lesson": "Observing cells with a light microscope",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Observing cells with a light microscope"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-osmosis-method": {
+  "title": "Measuring osmosis in potato cylinders",
+  "caption": "Cut potato cylinders of the same diameter with a cork borer, remove any skin and trim them to the same length. Blot, weigh and measure each, put each in a different solution for the same time, then blot and weigh again. Calculate the percentage change in mass.",
+  "alt": "Six boxes in order: cut cylinders with a cork borer; trim to the same length, no skin; blot, weigh and measure; one cylinder in each solution; leave for the same time; blot and weigh again, then calculate the percentage change.",
+  "description": [
+   "Cut cylinders of potato with a cork borer, so they all have the same diameter.",
+   "Remove any skin and trim them to the same length.",
+   "Blot each one dry, then record its mass and length.",
+   "Put one cylinder in each boiling tube, with the same volume of each solution, including distilled water.",
+   "Leave them all for the same time.",
+   "Remove, blot dry, weigh and measure again, then calculate the percentage change in mass."
+  ],
+  "course": "biology",
+  "lesson": "Osmosis in potato tissue",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Osmosis in potato tissue"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-osmosis-variables": {
+  "title": "Variables in the osmosis investigation",
+  "caption": "The independent variable is the concentration of the solution; the dependent variable is the change in mass, calculated as a percentage. Control variables include the size of the potato pieces, the type of potato, the volume of solution, the time and the temperature.",
+  "alt": "Three boxes: independent variable (concentration of sugar or salt solution); dependent variable (percentage change in mass); control variables (same size cylinders from one potato, volume of solution, time, temperature).",
+  "description": [
+   "Independent variable: the concentration of the sugar or salt solution.",
+   "Dependent variable: the mass of the potato cylinder, compared as a percentage change.",
+   "Control variables: cylinders of the same size from the same potato, the same volume of solution, the same time and the same temperature.",
+   "Blotting every cylinder the same way before weighing also matters."
+  ],
+  "course": "biology",
+  "lesson": "Osmosis in potato tissue",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Osmosis in potato tissue"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }
