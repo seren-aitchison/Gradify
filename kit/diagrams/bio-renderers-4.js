@@ -1803,6 +1803,333 @@ T.ureaPath = (() => {
     },
   };
 })();
+// ================================================================== required practicals as pictures (RP1–RP3)
+const pnlR = (x, y, w, h) => R(x, y, w, h, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + E(x + 15, y + 15, 10, 10, { fill: WHITE, stroke: C.ink, w: 1.3 });
+const stepNo = (x, y, n) => [x + 15, y + 15.5, String(n), { size: 11, weight: 700 }];
+const capR = (cx, y, a, b) => [[cx, y, a, { size: 11, weight: 700 }]].concat(b ? [[cx, y + 15, b, { size: 10, fill: C.soft }]] : []);
+const clockI = (x, y, r = 14) => E(x, y, r, r, { fill: WHITE, stroke: C.ink, w: 1.6 }) + P(`M${x} ${y} L${x} ${y - r * 0.7} M${x} ${y} L${x + r * 0.5} ${y + 2}`, { stroke: C.ink, w: 1.6 });
+const thermoI = (x, y, h = 40) => R(x - 4, y, 8, h, { fill: WHITE, stroke: C.ink, w: 1.3 }, 4) + R(x - 1.5, y + h * 0.35, 3, h * 0.65 + 2, { fill: RED, op: 0.8, stroke: "none", w: 0 }) + E(x, y + h + 4, 7, 7, { fill: RED, op: 0.85, stroke: C.ink, w: 1.2 });
+const balanceI = (x, y) => E(x, y, 30, 4, { fill: C.panel, stroke: C.ink, w: 1.4 }) + R(x - 3, y + 4, 6, 6, { fill: C.panel, stroke: C.ink, w: 1.2 }) + R(x - 40, y + 10, 80, 32, { fill: C.panel, stroke: C.ink, w: 1.8 }, 6) + R(x - 24, y + 17, 48, 16, { fill: WHITE, stroke: C.ink, w: 1.1 }, 2);
+const lawnR = (x, y, r) => E(x, y, r, r, { fill: "#d6c49a", op: 0.55, stroke: C.ink, w: 1.8 });
+const discR = (x, y, r = 5) => E(x, y, r, r, { fill: WHITE, stroke: C.ink, w: 1.2 });
+const forcepsR = (x1, y1, x2, y2) => P(`M${x1 - 4} ${y1} L${x2} ${y2} M${x1 + 4} ${y1} L${x2} ${y2}`, { stroke: C.ink, w: 2 });
+const eyeR = (x, y, dx = 0, dy = 0) => P(`M${x - 11} ${y} Q${x} ${y - 9} ${x + 11} ${y} Q${x} ${y + 9} ${x - 11} ${y} Z`, { fill: WHITE, stroke: C.ink, w: 1.4 }) + E(x + dx, y + dy, 3.6, 3.6, { fill: C.ink, stroke: "none", w: 0 });
+const rulerR = (x, y, len, h = 10) => R(x, y, len, h, { fill: "#fde68a", op: 0.85, stroke: C.ink, w: 1.2 }, 1) + P(Array.from({ length: Math.floor(len / 6) }, (_, i) => `M${x + 3 + i * 6} ${y} L${x + 3 + i * 6} ${y + (i % 5 ? 3 : 6)}`).join(" "), { stroke: C.ink, w: 0.8 });
+const potatoCyl = (x, y, len, d = 10) => R(x, y, len, d, { fill: "#fde68a", op: 0.95, stroke: "#a16207", w: 1.2 }, 3);
+
+// ------------------------------------------------------------------ RP2: the antiseptic disc method, step by step
+T.discMethod = (() => {
+  const G = { tapes: 4, incubate: 25, steps: 6 };
+  const X = [8, 206, 404], Y = [8, 186], NX = [6, 204], NY = [6, 182, 358], PW = 190, PH = 170;
+  return {
+    w: 400, h: 534,
+    parts: { disinfectant: "Kills microorganisms on the bench before you start.", "paper disc": "Soaked in one antiseptic; excess shaken off.", lid: "Lifted only a little, so microorganisms from the air don't fall in.", "sterile forceps": "Place each disc without touching it.", tape: "A few short strips: the lid is held on but not sealed.", "clear zone": "Where the antiseptic stopped the bacteria growing." },
+    facts: { schoolTemp: () => G.incubate === 25, tapedNotSealed: () => G.tapes > 0 && G.tapes < 8, sixSteps: () => G.steps === 6 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      for (let i = 0; i < 6; i++) { const x = NX[i % 2], y = NY[Math.floor(i / 2)]; s += pnlR(x, y, PW, PH); t.push(stepNo(x, y, i + 1)); }
+      const out = [];
+      { let s = ""; const m = [], t = [];
+      // 1 wash and wipe
+      s += R(20, 112, 164, 8, { fill: SOIL, op: 0.35, stroke: C.ink, w: 1.2 });
+      s += part("disinfectant", this.parts.disinfectant, R(50, 70, 30, 42, { fill: BLUE, op: 0.25, stroke: C.ink, w: 1.5 }, 4) + R(58, 58, 14, 12, { fill: C.panel, stroke: C.ink, w: 1.3 }) + P("M58 60 L44 60 L44 66", { stroke: C.ink, w: 1.6 }) + [[36, 58], [32, 64], [36, 70]].map(([a, b]) => E(a, b, 1.6, 1.6, { fill: BLUE, op: 0.8, stroke: "none", w: 0 })).join(""));
+      s += P("M110 112 Q118 100 132 104 Q146 96 160 104 Q170 106 172 112 Z", { fill: C.a4, op: 0.35, stroke: C.a4, w: 1.4 });
+      m.push(["disinfectant", 128, 70, "T"]);
+      t.push(...capR(102, 146, "wash hands, wipe the bench", "with disinfectant"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 2 mark the base
+      s += lawnR(290, 74, 44) + P("M246 74 L334 74 M290 30 L290 118", { stroke: C.ink, w: 1.4 });
+      t.push(...[["A", 272, 56], ["B", 308, 56], ["C", 272, 92], ["W", 308, 92]].map(([l, a, b]) => [a, b, l, { size: 11, weight: 700 }]));
+      s += `<g transform="rotate(35 360 60)">${R(352, 30, 12, 52, { fill: C.a5, op: 0.5, stroke: C.ink, w: 1.3 }, 2)}${P("M352 82 L358 92 L364 82", { fill: C.ink, stroke: C.ink, w: 1 })}</g>`;
+      t.push(...capR(300, 146, "mark the base, not the lid", "a section for each; W is sterile water"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 3 soak the discs
+      s += P("M430 96 Q498 128 566 96", { fill: C.a2, op: 0.18, stroke: C.ink, w: 1.6 }) + P("M432 97 L564 97", { stroke: C.a2, w: 1.2, so: 0.6 });
+      s += E(470, 104, 7, 2.5, { fill: WHITE, stroke: C.ink, w: 1 }) + E(518, 106, 7, 2.5, { fill: WHITE, stroke: C.ink, w: 1 });
+      s += part("paper disc", this.parts["paper disc"], discR(500, 70, 6)) + forcepsR(548, 30, 504, 66) + E(500, 82, 1.6, 2.2, { fill: C.a2, op: 0.9, stroke: "none", w: 0 });
+      m.push(["paper disc", 462, 56, "T"]);
+      t.push(...capR(498, 146, "soak each disc in an antiseptic", "same time; shake off the excess"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 4 place with forceps, lid lifted a little
+      s += R(30, 286, 140, 16, { fill: C.panel, stroke: C.ink, w: 1.6 }, 2) + R(32, 288, 136, 8, { fill: "#fde68a", op: 0.7, stroke: "none", w: 0 });
+      s += part("lid", this.parts.lid, `<g transform="rotate(-9 30 280)">${R(26, 274, 148, 6, { fill: WHITE, op: 0.7, stroke: C.ink, w: 1.6 }, 2)}</g>`);
+      s += part("sterile forceps", this.parts["sterile forceps"], forcepsR(150, 214, 104, 284)) + discR(104, 286, 5);
+      m.push(["lid", 52, 262, "T"], ["sterile forceps", 82, 222, "T"]);
+      t.push(...capR(102, 324, "lift the lid only a little", "place each disc with forceps"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 5 tape, turn over, incubate
+      s += R(224, 206, 152, 98, { fill: WHITE, stroke: C.ink, w: 2 }, 6) + R(232, 214, 136, 82, { fill: C.panel, stroke: C.soft, w: 1 }, 4) + P("M236 272 L364 272", { stroke: C.ink, w: 1.4 });
+      s += R(260, 262, 80, 6, { fill: C.panel, stroke: C.ink, w: 1.4 }) + R(264, 250, 72, 12, { fill: C.panel, stroke: C.ink, w: 1.4 }) + R(266, 252, 68, 5, { fill: "#fde68a", op: 0.8, stroke: "none", w: 0 });
+      s += part("tape", this.parts.tape, [258, 334].map((x) => R(x, 250, 8, 18, { fill: C.a3, op: 0.6, stroke: C.a3, w: 1 })).join(""));
+      s += R(330, 220, 32, 16, { fill: WHITE, stroke: C.ink, w: 1.1 }, 2);
+      t.push([346, 228.5, `${G.incubate} °C`, { size: 9.5, weight: 700 }], [276, 236, "upside down", { size: 10, fill: C.soft }]);
+      m.push(["tape", 300, 286, "T"]);
+      t.push(...capR(300, 324, "tape at a few points, turn over", `incubate at ${G.incubate} °C for about 2 days`));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 6 measure the clear zones
+      s += lawnR(490, 262, 52);
+      let z = ""; for (const [x, y, r] of [[470, 242, 10], [512, 244, 16], [472, 284, 20], [512, 286, 0]]) { if (r) z += E(x, y, r, r, { fill: "#fefce8", stroke: C.soft, w: 1, dash: "3 2" }); }
+      s += part("clear zone", this.parts["clear zone"], z);
+      for (const [x, y] of [[470, 242], [512, 244], [472, 284], [512, 286]]) s += discR(x, y, 4);
+      s += rulerR(446, 300, 56, 9);
+      m.push(["clear zone", 552, 206, "T"]);
+      t.push(...capR(498, 324, "measure each clear zone", "through the base: don't open it"));
+      out.push([s, m, t]); }
+      out.forEach(([ps, pm, pt], i) => {
+        const dx = NX[i % 2] - X[i % 3], dy = NY[Math.floor(i / 2)] - Y[Math.floor(i / 3)];
+        s += `<g transform="translate(${dx} ${dy})">${ps}</g>`;
+        pm.forEach((q) => m.push([q[0], q[1] + dx, q[2] + dy, q[3]]));
+        pt.forEach((q) => t.push([q[0] + dx, q[1] + dy, q[2], q[3]]));
+      });
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP2: the variables, shown on the finished plate
+T.discVariables = (() => {
+  const G = { discs: [{ n: "A", r: 12 }, { n: "B", r: 24 }, { n: "C", r: 17 }, { n: "W", r: 0 }] };
+  return {
+    w: 560, h: 290,
+    parts: { antiseptic: "Each disc is soaked in a different antiseptic: the independent variable.", "clear zone": "Its diameter, then area, is measured: the dependent variable.", "control disc": "Soaked in sterile water: no clear zone forms round it." },
+    facts: { controlHasNoZone: () => G.discs.find((d) => d.n === "W").r === 0 && G.discs.filter((d) => d.n !== "W").every((d) => d.r > 0) },
+    draw() {
+      let s = ""; const m = [], t = [], cx = 140, cy = 140, pos = [[100, 100], [182, 100], [100, 182], [182, 182]];
+      s += lawnR(cx, cy, 118) + P(`M${cx - 118} ${cy} L${cx + 118} ${cy} M${cx} ${cy - 118} L${cx} ${cy + 118}`, { stroke: C.ink, w: 1.2, so: 0.6 });
+      let z = ""; G.discs.forEach((d, i) => { const [x, y] = pos[i]; if (d.r) z += E(x, y, d.r * 1.4, d.r * 1.4, { fill: "#fefce8", stroke: C.soft, w: 1, dash: "3 2" }); });
+      s += part("clear zone", this.parts["clear zone"], z);
+      s += part("antiseptic", this.parts.antiseptic, pos.slice(0, 3).map(([x, y]) => discR(x, y, 7)).join(""));
+      s += part("control disc", this.parts["control disc"], discR(...pos[3], 7));
+      G.discs.forEach((d, i) => t.push([pos[i][0], pos[i][1] + 0.5, d.n, { size: 8.5, weight: 700 }]));
+      s += rulerR(182 - 34, 100 + 36, 68, 9);
+      m.push(["antiseptic", 94, 96, "L"], ["clear zone", 100, 114, "L"], ["control disc", 176, 186, "L"]);
+      // the three kinds of variable, each with a small picture
+      const x0 = 300;
+      s += R(x0, 18, 250, 74, { fill: C.panel, stroke: C.a1, w: 1.4 }, 8) + R(x0, 104, 250, 74, { fill: C.panel, stroke: C.a2, w: 1.4 }, 8) + R(x0, 190, 250, 92, { fill: C.panel, stroke: C.a5, w: 1.4 }, 8);
+      s += [[322, 44, C.a1], [340, 60, C.a2], [358, 44, C.a5]].map(([x, y, c]) => E(x, y, 8, 8, { fill: c, op: 0.35, stroke: C.ink, w: 1.2 })).join("");
+      s += E(340, 140, 20, 20, { fill: "#fefce8", stroke: C.soft, w: 1, dash: "3 2" }) + discR(340, 140, 5) + rulerR(318, 150, 44, 8);
+      s += clockI(326, 228, 12) + thermoI(352, 212, 30) + discR(328, 262, 7) + discR(352, 266, 7);
+      const tx = 378, a = { size: 11.5, weight: 700, anchor: "start" }, b = { size: 10.5, anchor: "start" };
+      t.push([tx, 40, "independent variable", { ...a, fill: C.a1 }], [tx, 58, "which antiseptic: A, B or C", b]);
+      t.push([tx, 126, "dependent variable", { ...a, fill: C.a2 }], [tx, 144, "size of the clear zone", b], [tx, 160, "(diameter, then area)", { ...b, fill: C.soft }]);
+      t.push([tx, 210, "control variables", { ...a, fill: C.a5 }], [tx, 228, "same bacteria, disc size", b], [tx, 244, "same soaking time", b], [tx, 260, "same temperature, time", b]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP1: a good and a poor biological drawing
+T.drawingRules = (() => {
+  // label lines on each drawing: [x1,y1,x2,y2]
+  const good = [[96, 92, 200, 92], [120, 130, 200, 130], [104, 170, 200, 170]], poor = [[386, 100, 480, 160], [400, 160, 480, 96], [420, 132, 478, 128]];
+  const cross = (a, b) => { const d = (p, q, r) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]); const [p1, p2, p3, p4] = [[a[0], a[1]], [a[2], a[3]], [b[0], b[1]], [b[2], b[3]]]; return d(p1, p2, p3) * d(p1, p2, p4) < 0 && d(p3, p4, p1) * d(p3, p4, p2) < 0; };
+  const anyCross = (L) => L.some((a, i) => L.some((b, j) => j > i && cross(a, b)));
+  const G = { goodTitle: true, goodMag: true, poorTitle: false };
+  return {
+    w: 600, h: 290,
+    parts: { title: "Says what the specimen is.", pencil: "Clear, single, unbroken lines.", magnification: "The magnification used, or a scale bar.", shading: "Don't shade: it hides the outlines." },
+    facts: { goodLinesDontCross: () => !anyCross(good) && anyCross(poor), goodHasTitleAndMag: () => G.goodTitle && G.goodMag && !G.poorTitle },
+    draw() {
+      let s = ""; const m = [], t = [], pencil = "#475569";
+      s += R(10, 10, 280, 270, { fill: WHITE, stroke: C.soft, w: 1 }, 6) + R(310, 10, 280, 270, { fill: WHITE, stroke: C.soft, w: 1 }, 6);
+      const cells = (ox, oy) => [[0, 0], [62, 0], [0, 40], [62, 40], [0, 80], [62, 80]].map(([a, b]) => [ox + a, oy + b]);
+      // good
+      let g = ""; for (const [x, y] of cells(36, 72)) g += R(x, y, 62, 40, { fill: "none", stroke: pencil, w: 1.4 }, 3);
+      g += [[60, 92], [118, 90], [64, 130], [124, 172]].map(([x, y]) => E(x, y, 6, 5, { fill: "none", stroke: pencil, w: 1.4 })).join("");
+      s += part("pencil", this.parts.pencil, g);
+      s += good.map(([a, b, c, d]) => P(`M${a} ${b} L${c} ${d}`, { stroke: pencil, w: 1 })).join("");
+      t.push([206, 92, "cell wall", { size: 10.5, fill: pencil, anchor: "start" }], [206, 130, "nucleus", { size: 10.5, fill: pencil, anchor: "start" }], [206, 170, "cytoplasm", { size: 10.5, fill: pencil, anchor: "start" }]);
+      t.push([162, 40, "Onion epidermis cells", { size: 12, weight: 700, fill: pencil }], [150, 232, "×400", { size: 12, weight: 700, fill: pencil }]);
+      t.push([150, 262, "✓ a good drawing", { size: 12, weight: 700, fill: GREEN }]);
+      s += part("title", this.parts.title, R(70, 30, 160, 20, { fill: "none", stroke: "none", w: 0 })) + part("magnification", this.parts.magnification, R(130, 222, 40, 20, { fill: "none", stroke: "none", w: 0 }));
+      m.push(["title", 44, 40, "L"], ["pencil", 36, 150, "L"], ["magnification", 110, 232, "L"]);
+      // poor: sketchy, shaded, crossing freehand label lines, no title
+      let p = ""; const r = rng(11);
+      for (const [x, y] of cells(336, 72)) { p += R(x + r() * 3, y + r() * 3, 62, 40, { fill: "none", stroke: pencil, w: 1 }, 3) + R(x - 2 + r() * 3, y - 1 + r() * 3, 60, 41, { fill: "none", stroke: pencil, w: 0.8 }, 3); }
+      let sh = ""; for (let i = 0; i < 18; i++) sh += P(`M${340 + i * 7} ${116} l-6 34`, { stroke: pencil, w: 0.9 });
+      s += p + part("shading", this.parts.shading, sh + E(364, 92, 7, 6, { fill: pencil, op: 0.6, stroke: pencil, w: 1 }) + E(420, 134, 7, 6, { fill: pencil, op: 0.6, stroke: pencil, w: 1 }));
+      s += poor.map(([a, b, c, d]) => P(`M${a} ${b} Q${(a + c) / 2 + 8} ${(b + d) / 2 - 10} ${c} ${d}`, { stroke: pencil, w: 1 })).join("");
+      t.push([484, 160, "ribosomes", { size: 10.5, fill: pencil, anchor: "start" }], [484, 96, "nucleus", { size: 10.5, fill: pencil, anchor: "start" }], [482, 128, "mitochondria", { size: 10.5, fill: pencil, anchor: "start" }]);
+      t.push([450, 262, "✗ a poor drawing", { size: 12, weight: 700, fill: RED }], [450, 40, "no title, no magnification", { size: 10.5, fill: RED }], [450, 232, "labels cross; parts it can't show", { size: 10.5, fill: RED }]);
+      m.push(["shading", 404, 140, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP1: focusing a light microscope safely
+T.microscopeFocusing = (() => {
+  const G = { gap: [4, 22, 22], objective: [4, 4, 40] };   // gap between lens and slide in each step
+  const mic = (x, gap, hi = "") => {
+    const slideTop = 166, lensBottom = slideTop - gap, lensTop = lensBottom - 26;
+    let o = R(x + 4, 232, 104, 12, { fill: C.panel, stroke: C.ink, w: 1.6 }, 3);
+    o += P(`M${x + 94} 232 L${x + 98} 100 Q${x + 100} 70 ${x + 66} 64`, { stroke: C.ink, w: 11 }) + P(`M${x + 94} 232 L${x + 98} 100 Q${x + 100} 70 ${x + 66} 64`, { stroke: C.panel, w: 7 });
+    o += R(x + 32, 30, 24, 30, { fill: C.panel, stroke: C.ink, w: 1.6 }, 3) + E(x + 44, 30, 12, 3, { fill: BLUE, op: 0.3, stroke: C.ink, w: 1.1 });
+    o += P(`M${x + 36} 60 L${x + 52} 60 L${x + 54} ${lensTop} L${x + 38} ${lensTop} Z`, { fill: C.panel, stroke: C.ink, w: 1.6 });
+    o += R(x + 38, lensTop, 16, 26, { fill: C.panel, stroke: C.ink, w: 1.6 }, 2) + E(x + 46, lensBottom, 7, 2.4, { fill: BLUE, op: 0.4, stroke: C.ink, w: 1 });
+    o += R(x + 10, 172, 90, 8, { fill: C.panel, stroke: C.ink, w: 1.6 }) + R(x + 22, slideTop, 48, 6, { fill: BLUE, op: 0.15, stroke: C.ink, w: 1.1 }) + E(x + 46, slideTop + 3, 7, 1.8, { fill: FLESH, op: 0.8, stroke: "none", w: 0 });
+    o += E(x + 46, 210, 9, 9, { fill: YELLOW, op: 0.7, stroke: C.ink, w: 1.3 });
+    o += E(x + 98, 142, 11, 11, { fill: hi === "coarse" ? C.a3 : C.panel, op: hi === "coarse" ? 0.45 : 1, stroke: C.ink, w: 1.6 }) + E(x + 98, 186, 6, 6, { fill: hi === "fine" ? C.a3 : C.panel, op: hi === "fine" ? 0.45 : 1, stroke: C.ink, w: 1.4 });
+    return o;
+  };
+  return {
+    w: 400, h: 592,
+    parts: { "eyepiece lens": "The lens you look through.", "objective lens": "Start with the lowest power.", slide: "Clipped onto the stage.", stage: "Holds the slide.", "coarse focus": "Large movements: use it at low power only.", "fine focus": "Small movements: sharpens the image; the only knob to use at high power." },
+    facts: { closeThenAway: () => G.gap[0] < G.gap[1], lowPowerFirst: () => G.objective[0] < G.objective[2], fineAtHigh: () => G.objective[2] === 40 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      [[6, 6], [204, 6], [6, 300], [204, 300]].forEach(([x, y], i) => { s += pnlR(x, y, 190, 286); t.push(stepNo(x, y, i + 1)); });
+      const out = [];
+      { let s = ""; const m = [], t = [];
+      // 1: watch from the side as the lens comes down
+      s += part("eyepiece lens", this.parts["eyepiece lens"], "") + part("objective lens", this.parts["objective lens"], "") + part("slide", this.parts.slide, "") + part("stage", this.parts.stage, "");
+      s += mic(60, G.gap[0]) + eyeR(30, 160, 4, 0) + P("M42 160 L102 163", { stroke: C.soft, w: 1, dash: "3 3" }) + AR(124, 112, 124, 150, C.a2, 2);
+      m.push(["eyepiece lens", 94, 44, "L"], ["objective lens", 100, 146, "L"], ["slide", 84, 169, "L"], ["stage", 72, 176, "L"]);
+      t.push(...capR(102, 258, "lowest power; watch from the side", "lower the lens close to the slide"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 2: look down the eyepiece, coarse focus moves it away
+      s += mic(258, G.gap[1], "coarse") + eyeR(302, 18, 0, 3) + AR(320, 140, 320, 104, C.a2, 2);
+      m.push(["coarse focus", 356, 118, "T"]);
+      t.push(...capR(300, 258, "look through the eyepiece", "coarse focus: move the lens away"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 3: fine focus, sharp image; at high power fine focus only
+      s += part("coarse focus", this.parts["coarse focus"], "") + part("fine focus", this.parts["fine focus"], "");
+      s += mic(440, G.gap[2], "fine") + eyeR(484, 18, 0, 3);
+      s += E(560, 80, 24, 24, { fill: WHITE, stroke: C.ink, w: 1.4 }) + [[552, 72], [568, 74], [552, 90], [568, 92]].map(([a, b]) => R(a - 7, b - 6, 14, 12, { fill: "none", stroke: FLESH, w: 1.1 }, 2) + E(a, b, 2, 2, { fill: C.a5, op: 0.8, stroke: "none", w: 0 })).join("");
+      m.push(["fine focus", 540, 206, "T"]);
+      t.push([560, 116, "sharp", { size: 10, fill: C.soft }]);
+      t.push(...capR(498, 258, "fine focus to sharpen", "at high power, fine focus only"));
+      out.push([s, m, t]); }
+      const OX = [8, 206, 404], NP = [[6, 6], [204, 6], [6, 300]];
+      out.forEach(([ps, pm, pt], i) => {
+        const dx = NP[i][0] - OX[i], dy = NP[i][1] - 8;
+        s += `<g transform="translate(${dx} ${dy})">${ps}</g>`;
+        pm.forEach((q) => m.push([q[0], q[1] + dx, q[2] + dy, q[3]]));
+        pt.forEach((q) => t.push([q[0] + dx, q[1] + dy, q[2], q[3]]));
+      });
+      // 4: what you see at low and at high power
+      const cellsIn = (cx, cy, r, n, size) => { const id = `mf-${cy}`; let o = `<clipPath id="${id}"><circle cx="${cx}" cy="${cy}" r="${r - 1}"/></clipPath>` + E(cx, cy, r, r, { fill: WHITE, stroke: C.ink, w: 1.6 }) + `<g clip-path="url(#${id})">`; const k = Math.ceil(Math.sqrt(n)); for (let a = 0; a < k + 2; a++) for (let b = 0; b < k + 2; b++) { const x = cx - r + a * size * 1.3 + (b % 2) * size * 0.4, y = cy - r + b * size; if (Math.hypot(x + size * 0.6 - cx, y + size * 0.4 - cy) < r) o += R(x, y, size * 1.2, size * 0.8, { fill: "none", stroke: FLESH, w: 1 }, 2) + E(x + size * 0.6, y + size * 0.4, size * 0.12, size * 0.12, { fill: C.a5, op: 0.8, stroke: "none", w: 0 }); } return o + "</g>"; };
+      s += cellsIn(299, 396, 48, 30, 14) + cellsIn(299, 512, 48, 4, 44);
+      t.push([299, 454, "low power: a wide view", { size: 10.5, fill: C.soft }], [299, 572, "high power: more detail", { size: 10.5, fill: C.soft }]);
+      t.push(...capR(299, 330, "find the cells at low power", ""));
+            return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP3: the potato osmosis method, step by step
+T.osmosisMethod = (() => {
+  const G = { concs: [0, 0.25, 0.5, 0.75, 1.0], sameTime: true, blotBoth: true };
+  const X = [8, 206, 404], Y = [8, 186], NX = [6, 204], NY = [6, 182, 358], PW = 190, PH = 170;
+  return {
+    w: 400, h: 534,
+    parts: { "cork borer": "Cuts cylinders that all have the same diameter.", "paper towel": "Blot each cylinder the same way, so surface solution doesn't add to the mass.", balance: "Reads to 0.01 g.", "distilled water": "The 0 mol/dm³ tube: here the potato gains the most water." },
+    facts: { sameTimeForAll: () => G.sameTime, blottedBeforeEachWeighing: () => G.blotBoth, includesWater: () => G.concs[0] === 0 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      for (let i = 0; i < 6; i++) { const x = NX[i % 2], y = NY[Math.floor(i / 2)]; s += pnlR(x, y, PW, PH); t.push(stepNo(x, y, i + 1)); }
+      const out = [];
+      { let s = ""; const m = [], t = [];
+      // 1 cork borer
+      s += E(84, 96, 52, 24, { fill: "#d6a86a", op: 0.6, stroke: "#92400e", w: 1.6 });
+      s += part("cork borer", this.parts["cork borer"], R(74, 44, 20, 64, { fill: "#cbd5e1", op: 0.8, stroke: C.ink, w: 1.5 }, 2) + R(62, 36, 44, 10, { fill: C.panel, stroke: C.ink, w: 1.5 }, 3));
+      s += potatoCyl(152, 70, 12, 40);
+      m.push(["cork borer", 140, 46, "T"]);
+      t.push(...capR(102, 146, "cut cylinders with a cork borer", "same diameter, from one potato"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 2 trim to length, no skin
+      s += R(220, 96, 160, 20, { fill: WHITE, stroke: C.ink, w: 1.3 }, 2) + potatoCyl(240, 80, 90, 14) + potatoCyl(338, 80, 12, 14) + rulerR(240, 60, 96, 10);
+      s += P("M352 40 L340 94", { stroke: C.ink, w: 2.4 }) + P("M352 40 L360 28", { stroke: C.soft, w: 6 });
+      t.push(...capR(300, 146, "trim to the same length", "and remove any skin"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 3 blot and weigh
+      s += part("paper towel", this.parts["paper towel"], R(418, 92, 54, 22, { fill: WHITE, stroke: C.soft, w: 1.2 }, 2) + P("M418 100 L472 100 M418 107 L472 107", { stroke: C.soft, w: 0.7, dash: "2 2" })) + potatoCyl(424, 84, 40, 9);
+      s += part("balance", this.parts.balance, balanceI(530, 70)) + potatoCyl(512, 58, 36, 9);
+      t.push([530, 95.5, "2.45 g", { size: 10, weight: 700 }]);
+      m.push(["paper towel", 446, 46, "T"], ["balance", 530, 40, "T"]);
+      t.push(...capR(498, 146, "blot, then weigh", "record the starting mass"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 4 one cylinder per solution
+      let tb = ""; G.concs.forEach((c, i) => { const x = 40 + i * 30; tb += testTube(x, 214, 296, c === 0 ? BLUE : C.a3, { op: 0.1 + c * 0.35, level: 0.8 }) + R(x - 4, 244, 8, 40, { fill: "#fde68a", op: 0.95, stroke: "#a16207", w: 1 }, 2); });
+      s += part("distilled water", this.parts["distilled water"], "") + tb;
+      t.push(...G.concs.map((c, i) => [40 + i * 30, 306, String(c), { size: 9, fill: C.soft }]));
+      m.push(["distilled water", 90, 204, "T"]);
+      t.push(...capR(102, 326, "one cylinder per solution", "same volume in every tube"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 5 leave: same time, same temperature
+      s += G.concs.slice(0, 3).map((c, i) => testTube(244 + i * 28, 214, 296, i === 0 ? BLUE : C.a3, { op: 0.1 + c * 0.35, level: 0.8 }) + R(240 + i * 28, 244, 8, 40, { fill: "#fde68a", op: 0.95, stroke: "#a16207", w: 1 }, 2)).join("");
+      s += clockI(334, 236, 18) + thermoI(364, 224, 44);
+      t.push(...capR(300, 326, "leave them all", "same time, same temperature"));
+      out.push([s, m, t]); }
+
+      { let s = ""; const m = [], t = [];
+      // 6 blot and weigh again
+      s += R(418, 270, 54, 22, { fill: WHITE, stroke: C.soft, w: 1.2 }, 2) + potatoCyl(422, 262, 46, 10);
+      s += balanceI(530, 258) + potatoCyl(508, 245, 44, 10);
+      t.push([530, 283.5, "2.66 g", { size: 10, weight: 700 }], [498, 210, "% change =", { size: 10 }], [498, 224, "(final − start) ÷ start × 100", { size: 9.5, fill: C.soft }]);
+      t.push(...capR(498, 326, "blot and weigh again", "work out the % change in mass"));
+      out.push([s, m, t]); }
+      out.forEach(([ps, pm, pt], i) => {
+        const dx = NX[i % 2] - X[i % 3], dy = NY[Math.floor(i / 2)] - Y[Math.floor(i / 3)];
+        s += `<g transform="translate(${dx} ${dy})">${ps}</g>`;
+        pm.forEach((q) => m.push([q[0], q[1] + dx, q[2] + dy, q[3]]));
+        pt.forEach((q) => t.push([q[0] + dx, q[1] + dy, q[2], q[3]]));
+      });
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP3: the variables, shown on the tubes
+T.osmosisVariables = (() => {
+  const G = { concs: [0, 0.25, 0.5, 0.75, 1.0], len: [62, 52, 48, 47, 47], start: 54 };
+  return {
+    w: 560, h: 310,
+    parts: { "distilled water": "The 0 mol/dm³ tube: the cylinder gains water and grows.", "sugar solution": "The concentration is the independent variable.", "potato cylinder": "Its percentage change in mass is the dependent variable." },
+    facts: { gainsInWater: () => G.len[0] > G.start, losesInStrong: () => G.len.slice(1).every((l) => l < G.start) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(8, 8, 300, 206, { fill: C.panel, stroke: C.a1, w: 1.4 }, 8) + R(320, 8, 232, 206, { fill: C.panel, stroke: C.a2, w: 1.4 }, 8) + R(8, 222, 544, 80, { fill: C.panel, stroke: C.a5, w: 1.4 }, 8);
+      let tb = "", cy = ""; G.concs.forEach((c, i) => { const x = 48 + i * 56; tb += testTube(x, 44, 170, c === 0 ? BLUE : C.a3, { op: 0.1 + c * 0.35, level: 0.85 }); const L = G.len[i], w = 8 * Math.sqrt(L / G.start); cy += R(x - w / 2, 160 - L - 4, w, L, { fill: "#fde68a", op: 0.95, stroke: "#a16207", w: 1.1 }, 2); });
+      s += part("distilled water", this.parts["distilled water"], "") + part("sugar solution", this.parts["sugar solution"], tb) + part("potato cylinder", this.parts["potato cylinder"], cy);
+      t.push(...G.concs.map((c, i) => [48 + i * 56, 184, String(c), { size: 10.5 }]), [158, 30, "independent variable: concentration (mol/dm³)", { size: 11, weight: 700, fill: C.a1 }]);
+      m.push(["distilled water", 62, 200, "T"], ["sugar solution", 216, 200, "T"]);
+      // dependent: before and after on the balance
+      s += balanceI(380, 96) + potatoCyl(360, 84, 40, 9) + balanceI(490, 96) + potatoCyl(466, 84, 48, 9) + AR(426, 120, 444, 120, C.soft, 1.6);
+      t.push([380, 121.5, "2.50 g", { size: 10, weight: 700 }], [490, 121.5, "2.71 g", { size: 10, weight: 700 }], [380, 160, "before", { size: 10, fill: C.soft }], [490, 160, "after", { size: 10, fill: C.soft }]);
+      t.push([436, 30, "dependent variable:", { size: 11, weight: 700, fill: C.a2 }], [436, 46, "% change in mass", { size: 11, weight: 700, fill: C.a2 }], [436, 186, "(2.71 − 2.50) ÷ 2.50 × 100 = +8.4%", { size: 10 }]);
+      // control variables, each as a small picture
+      t.push([90, 240, "control variables:", { size: 11, weight: 700, fill: C.a5 }]);
+      s += `<g transform="translate(0 8)">` + potatoCyl(60, 252, 40, 9) + potatoCyl(60, 266, 40, 9) + E(196, 262, 18, 12, { fill: "#d6a86a", op: 0.6, stroke: "#92400e", w: 1.4 });
+      s += R(266, 232, 18, 46, { fill: BLUE, op: 0.12, stroke: C.ink, w: 1.3 }, 2) + R(267, 250, 16, 27, { fill: BLUE, op: 0.3, stroke: "none", w: 0 }) + clockI(380, 256, 16) + thermoI(476, 230, 36) + "</g>";
+      t.push([80, 294, "same size", { size: 10 }], [196, 294, "one potato", { size: 10 }], [275, 294, "same volume", { size: 10 }], [380, 294, "same time", { size: 10 }], [476, 294, "same temperature", { size: 10 }]);
+      return { s, m, t };
+    },
+  };
+})();
+
 export const ANATOMY = T;
 function anatomyDraw(spec, W, narrow) {
   const tpl = T[spec.template];

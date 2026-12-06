@@ -82209,19 +82209,19 @@
  "bio-gcse-disc-method": {
   "title": "Testing antiseptics with paper discs",
   "caption": "Mark the base of a plate already spread with bacteria into sections. Soak paper discs in each antiseptic and, lifting the lid only a little, place one disc in each section with forceps. Tape the lid at a few points, incubate at 25 °C, then measure the clear zone around each disc.",
-  "alt": "Six boxes in order: clean hands and bench; mark the base of the plate; soak discs in antiseptic; place discs with forceps, lid lifted slightly; tape the lid at a few points and incubate at 25 °C; measure each clear zone.",
+  "alt": "Six numbered pictures of the method. 1: a disinfectant spray bottle and cloth on a bench. 2: the base of a plate spread with bacteria, divided by pen lines into sections A, B, C and W. 3: forceps lifting a paper disc out of a dish of antiseptic. 4: side view of a plate with its lid lifted slightly while forceps place a disc on the agar. 5: the plate taped at two points, upside down in an incubator at 25 °C. 6: the plate after incubation, with clear zones of different sizes round three discs and none round the fourth, and a ruler beneath.",
   "description": [
-   "Wash your hands and disinfect the bench.",
-   "Mark the base (not the lid) of a plate already spread with bacteria into sections, with labels.",
-   "Soak a paper disc in each antiseptic, shaking off the excess.",
-   "Lift the lid slightly and use forceps to put one disc in the middle of each section.",
-   "Tape the lid at a few points, not all the way round, and incubate at 25 °C for about 2 days.",
-   "Measure the diameter of each clear zone twice, at right angles, and find the mean."
+   "1 Wash hands; wipe the bench with disinfectant.",
+   "2 Mark the base into sections; W is sterile water.",
+   "3 Soak each disc in an antiseptic; shake off the excess.",
+   "4 Lift the lid only a little; place each disc with sterile forceps.",
+   "5 Tape at a few points, turn over, incubate at 25 °C.",
+   "6 Measure each clear zone through the base."
   ],
   "course": "biology",
   "lesson": "Antiseptics and zones of inhibition",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -82239,31 +82239,66 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"discMethod\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "incubated at 25 °C",
+    "ok": true,
+    "detail": "schoolTemp"
+   },
+   {
+    "name": "the lid is taped at a few points, not sealed",
+    "ok": true,
+    "detail": "tapedNotSealed"
+   },
+   {
+    "name": "the method has six steps",
+    "ok": true,
+    "detail": "sixSteps"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-disc-variables": {
   "title": "Variables in the antiseptic investigation",
   "caption": "The independent variable is the antiseptic used; the dependent variable is the size of the clear zone. To make it a fair test, keep the bacteria, the size of the discs, the volume of antiseptic, and the time and temperature of incubation the same.",
-  "alt": "Three boxes: independent variable (the type of antiseptic); dependent variable (clear zone diameter or area); control variables (same bacteria, disc size, amount of antiseptic, incubation time and temperature).",
+  "alt": "On the left, a plate of bacteria seen from below, divided into four sections. Discs A, B and C are surrounded by clear zones of different sizes, with a ruler under one; disc W, soaked in sterile water, has no clear zone. On the right, three boxes: independent variable, with three coloured discs; dependent variable, with a clear zone and a ruler; control variables, with a clock, a thermometer and two equal discs.",
   "description": [
-   "Independent variable, the one you change: the type of antiseptic or antibiotic.",
-   "Dependent variable, the one you measure: the diameter of the clear zone, used to work out its area.",
-   "Control variables, kept the same: the type of bacteria, the size of the discs, the amount of antiseptic on each disc, and the incubation time and temperature.",
-   "A disc soaked in sterile water is a control: it should give no clear zone."
+   "Independent variable: which antiseptic (A, B or C).",
+   "Dependent variable: the size of the clear zone.",
+   "Control variables: same bacteria, disc size, soaking time, temperature and time.",
+   "Disc W, in sterile water, is the control: no clear zone."
   ],
   "course": "biology",
   "lesson": "Antiseptics and zones of inhibition",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -82281,32 +82316,54 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"discVariables\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the control disc has no clear zone, the antiseptic discs do",
+    "ok": true,
+    "detail": "controlHasNoZone"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-drawing-rules": {
   "title": "Making a scientific drawing",
   "caption": "A good biological drawing is made in pencil with clear, unbroken lines and no shading. Label lines are drawn with a ruler and don't cross. The drawing has a title and states the magnification or a scale bar.",
-  "alt": "Five boxes in order: draw in pencil with clear lines and no shading; draw what you see, in proportion; add ruled label lines that don't cross; add a title; add the magnification or a scale bar.",
+  "alt": "Two drawings of the same onion cells side by side. Left, a good drawing: clean single pencil outlines, ruled label lines that don't cross to cell wall, nucleus and cytoplasm, the title 'Onion epidermis cells' and '×400' below. Right, a poor drawing: sketchy doubled lines, shaded cells, curved label lines crossing each other, labels for ribosomes and mitochondria, and no title or magnification.",
   "description": [
-   "Use a sharp pencil and clear, unbroken lines, with no shading.",
-   "Draw what you actually see, keeping the parts in proportion.",
-   "Draw label lines with a ruler; they shouldn't cross, and they should touch the part they label.",
-   "Give the drawing a title.",
-   "Write the magnification, or add a scale bar."
+   "Good: a title, clear pencil lines, ruled label lines that don't cross, the magnification.",
+   "Poor: sketchy lines, shading, crossing label lines, labels for parts too small to see, no title or magnification."
   ],
   "course": "biology",
   "lesson": "Observing cells with a light microscope",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -82324,33 +82381,61 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"drawingRules\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the good drawing's label lines don't cross; the poor drawing's do",
+    "ok": true,
+    "detail": "goodLinesDontCross"
+   },
+   {
+    "name": "the good drawing has a title and magnification",
+    "ok": true,
+    "detail": "goodHasTitleAndMag"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-microscope-focusing": {
   "title": "Focusing a light microscope",
   "caption": "Start with the lowest-power objective lens. Looking from the side, bring the lens close to the slide; then, looking through the eyepiece, move it away until the cells appear, and sharpen them with the fine focus. Only then switch to a higher-power lens and refocus with the fine focus.",
-  "alt": "Six boxes in order: slide on the stage; lowest-power objective; lens close to the slide, watching from the side; coarse focus away from the slide; fine focus; higher power, then fine focus again.",
+  "alt": "Four numbered panels. 1: a microscope with an eye level with the stage, watching from the side as an arrow shows the objective lens lowered close to the slide. 2: the eye at the eyepiece and an arrow showing the lens moved up, away from the slide, with the coarse focus knob highlighted. 3: the eye at the eyepiece, the small fine focus knob highlighted, and a sharp view of cells. 4: two circular views: many small cells at low power, and one large cell at high power.",
   "description": [
-   "Put the slide on the stage and clip it in place.",
-   "Choose the lowest-power objective lens.",
-   "Watching from the side, use the coarse focus to bring the lens close to the slide without touching it.",
-   "Looking through the eyepiece, turn the coarse focus to move the lens away until the cells come into focus.",
-   "Use the fine focus to make the image sharp.",
-   "Switch to a higher-power objective and use only the fine focus to refocus."
+   "1 Lowest power; watch from the side and lower the lens close to the slide.",
+   "2 Look through the eyepiece; coarse focus moves the lens away.",
+   "3 Sharpen with the fine focus; at high power use the fine focus only.",
+   "4 Low power shows a wide view; high power shows more detail."
   ],
   "course": "biology",
   "lesson": "Observing cells with a light microscope",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -82368,33 +82453,68 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"microscopeFocusing\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the lens is brought close first, then moved away to focus",
+    "ok": true,
+    "detail": "closeThenAway"
+   },
+   {
+    "name": "start with the lowest-power objective",
+    "ok": true,
+    "detail": "lowPowerFirst"
+   },
+   {
+    "name": "fine focus only at high power",
+    "ok": true,
+    "detail": "fineAtHigh"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-osmosis-method": {
   "title": "Measuring osmosis in potato cylinders",
   "caption": "Cut potato cylinders of the same diameter with a cork borer, remove any skin and trim them to the same length. Blot, weigh and measure each, put each in a different solution for the same time, then blot and weigh again. Calculate the percentage change in mass.",
-  "alt": "Six boxes in order: cut cylinders with a cork borer; trim to the same length, no skin; blot, weigh and measure; one cylinder in each solution; leave for the same time; blot and weigh again, then calculate the percentage change.",
+  "alt": "Six numbered pictures of the method. 1: a cork borer pushed into a potato, with a cylinder beside it. 2: a cylinder on a tile under a ruler, with a scalpel trimming the end. 3: a cylinder on paper towel, and one on a balance reading 2.45 g. 4: five boiling tubes of increasing sugar concentration from 0 (distilled water) to 1.0, each with a cylinder. 5: three tubes beside a clock and a thermometer. 6: a cylinder blotted again and weighed at 2.66 g, with the formula for percentage change in mass.",
   "description": [
-   "Cut cylinders of potato with a cork borer, so they all have the same diameter.",
-   "Remove any skin and trim them to the same length.",
-   "Blot each one dry, then record its mass and length.",
-   "Put one cylinder in each boiling tube, with the same volume of each solution, including distilled water.",
-   "Leave them all for the same time.",
-   "Remove, blot dry, weigh and measure again, then calculate the percentage change in mass."
+   "1 Cut cylinders with a cork borer: same diameter, one potato.",
+   "2 Trim to the same length; remove any skin.",
+   "3 Blot, then weigh.",
+   "4 One cylinder per solution, same volume; include distilled water.",
+   "5 Leave them all for the same time, at the same temperature.",
+   "6 Blot and weigh again; work out the percentage change in mass."
   ],
   "course": "biology",
   "lesson": "Osmosis in potato tissue",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -82412,31 +82532,65 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"osmosisMethod\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every cylinder is left for the same time",
+    "ok": true,
+    "detail": "sameTimeForAll"
+   },
+   {
+    "name": "cylinders are blotted before each weighing",
+    "ok": true,
+    "detail": "blottedBeforeEachWeighing"
+   },
+   {
+    "name": "distilled water is one of the solutions",
+    "ok": true,
+    "detail": "includesWater"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-osmosis-variables": {
   "title": "Variables in the osmosis investigation",
   "caption": "The independent variable is the concentration of the solution; the dependent variable is the change in mass, calculated as a percentage. Control variables include the size of the potato pieces, the type of potato, the volume of solution, the time and the temperature.",
-  "alt": "Three boxes: independent variable (concentration of sugar or salt solution); dependent variable (percentage change in mass); control variables (same size cylinders from one potato, volume of solution, time, temperature).",
+  "alt": "Top left: five boiling tubes, from distilled water (0) to 1.0 mol/dm³ sugar solution, labelled independent variable. The cylinder in distilled water is longer than the rest; those in stronger solutions are shorter. Top right: a cylinder weighed before (2.50 g) and after (2.71 g), labelled dependent variable: percentage change in mass, +8.4%. Below: control variables as small pictures: two equal cylinders, one potato, a measuring cylinder, a clock and a thermometer.",
   "description": [
-   "Independent variable: the concentration of the sugar or salt solution.",
-   "Dependent variable: the mass of the potato cylinder, compared as a percentage change.",
-   "Control variables: cylinders of the same size from the same potato, the same volume of solution, the same time and the same temperature.",
-   "Blotting every cylinder the same way before weighing also matters."
+   "Independent variable: the concentration of the solution.",
+   "Dependent variable: percentage change in mass.",
+   "Control variables: same size cylinders, one potato, same volume, time and temperature."
   ],
   "course": "biology",
   "lesson": "Osmosis in potato tissue",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -82454,14 +82608,44 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"osmosisVariables\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "in distilled water the cylinder gains water",
+    "ok": true,
+    "detail": "gainsInWater"
+   },
+   {
+    "name": "in the sugar solutions it loses water",
+    "ok": true,
+    "detail": "losesInStrong"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },

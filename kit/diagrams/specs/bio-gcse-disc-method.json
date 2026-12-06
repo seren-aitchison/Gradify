@@ -1,91 +1,44 @@
 {
  "id": "bio-gcse-disc-method",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Antiseptics and zones of inhibition",
  "title": "Testing antiseptics with paper discs",
  "caption": "Mark the base of a plate already spread with bacteria into sections. Soak paper discs in each antiseptic and, lifting the lid only a little, place one disc in each section with forceps. Tape the lid at a few points, incubate at 25 °C, then measure the clear zone around each disc.",
- "alt": "Six boxes in order: clean hands and bench; mark the base of the plate; soak discs in antiseptic; place discs with forceps, lid lifted slightly; tape the lid at a few points and incubate at 25 °C; measure each clear zone.",
+ "alt": "Six numbered pictures of the method. 1: a disinfectant spray bottle and cloth on a bench. 2: the base of a plate spread with bacteria, divided by pen lines into sections A, B, C and W. 3: forceps lifting a paper disc out of a dish of antiseptic. 4: side view of a plate with its lid lifted slightly while forceps place a disc on the agar. 5: the plate taped at two points, upside down in an incubator at 25 °C. 6: the plate after incubation, with clear zones of different sizes round three discs and none round the fourth, and a ruler beneath.",
  "description": [
-  "Wash your hands and disinfect the bench.",
-  "Mark the base (not the lid) of a plate already spread with bacteria into sections, with labels.",
-  "Soak a paper disc in each antiseptic, shaking off the excess.",
-  "Lift the lid slightly and use forceps to put one disc in the middle of each section.",
-  "Tape the lid at a few points, not all the way round, and incubate at 25 °C for about 2 days.",
-  "Measure the diameter of each clear zone twice, at right angles, and find the mean."
+  "1 Wash hands; wipe the bench with disinfectant.",
+  "2 Mark the base into sections; W is sterile water.",
+  "3 Soak each disc in an antiseptic; shake off the excess.",
+  "4 Lift the lid only a little; place each disc with sterile forceps.",
+  "5 Tape at a few points, turn over, incubate at 25 °C.",
+  "6 Measure each clear zone through the base."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "a",
-   "label": "clean hands and bench",
-   "sub": "disinfectant",
-   "tone": "a4",
-   "col": 0,
-   "row": 0
-  },
-  {
-   "id": "b",
-   "label": "mark the base",
-   "sub": "sections, labels, date",
-   "tone": "a1",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "c",
-   "label": "soak the discs",
-   "sub": "one antiseptic each; shake off excess",
-   "tone": "a2",
-   "col": 2,
-   "row": 0
-  },
-  {
-   "id": "d",
-   "label": "place the discs",
-   "sub": "forceps; lid lifted only a little",
-   "tone": "a5",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "e",
-   "label": "tape and incubate",
-   "sub": "a few pieces of tape; 25 °C, about 2 days",
-   "tone": "a3",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "f",
-   "label": "measure the clear zones",
-   "sub": "diameter twice, at right angles; mean",
-   "tone": "a1",
-   "col": 2,
-   "row": 1
-  }
+ "template": "discMethod",
+ "labels": [
+  "disinfectant",
+  "paper disc",
+  "sterile forceps",
+  "lid",
+  "tape",
+  "clear zone"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "a",
-   "to": "b"
+   "type": "fact",
+   "id": "schoolTemp",
+   "text": "incubated at 25 °C"
   },
   {
-   "from": "b",
-   "to": "c"
+   "type": "fact",
+   "id": "tapedNotSealed",
+   "text": "the lid is taped at a few points, not sealed"
   },
   {
-   "from": "c",
-   "to": "d"
-  },
-  {
-   "from": "d",
-   "to": "e"
-  },
-  {
-   "from": "e",
-   "to": "f"
+   "type": "fact",
+   "id": "sixSteps",
+   "text": "the method has six steps"
   }
  ]
 }

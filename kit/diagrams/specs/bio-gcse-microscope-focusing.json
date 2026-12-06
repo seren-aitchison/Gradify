@@ -1,91 +1,42 @@
 {
  "id": "bio-gcse-microscope-focusing",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Observing cells with a light microscope",
  "title": "Focusing a light microscope",
  "caption": "Start with the lowest-power objective lens. Looking from the side, bring the lens close to the slide; then, looking through the eyepiece, move it away until the cells appear, and sharpen them with the fine focus. Only then switch to a higher-power lens and refocus with the fine focus.",
- "alt": "Six boxes in order: slide on the stage; lowest-power objective; lens close to the slide, watching from the side; coarse focus away from the slide; fine focus; higher power, then fine focus again.",
+ "alt": "Four numbered panels. 1: a microscope with an eye level with the stage, watching from the side as an arrow shows the objective lens lowered close to the slide. 2: the eye at the eyepiece and an arrow showing the lens moved up, away from the slide, with the coarse focus knob highlighted. 3: the eye at the eyepiece, the small fine focus knob highlighted, and a sharp view of cells. 4: two circular views: many small cells at low power, and one large cell at high power.",
  "description": [
-  "Put the slide on the stage and clip it in place.",
-  "Choose the lowest-power objective lens.",
-  "Watching from the side, use the coarse focus to bring the lens close to the slide without touching it.",
-  "Looking through the eyepiece, turn the coarse focus to move the lens away until the cells come into focus.",
-  "Use the fine focus to make the image sharp.",
-  "Switch to a higher-power objective and use only the fine focus to refocus."
+  "1 Lowest power; watch from the side and lower the lens close to the slide.",
+  "2 Look through the eyepiece; coarse focus moves the lens away.",
+  "3 Sharpen with the fine focus; at high power use the fine focus only.",
+  "4 Low power shows a wide view; high power shows more detail."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "a",
-   "label": "slide on the stage",
-   "sub": "clipped in place",
-   "tone": "a4",
-   "col": 0,
-   "row": 0
-  },
-  {
-   "id": "b",
-   "label": "lowest-power objective",
-   "sub": "usually ×4",
-   "tone": "a1",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "c",
-   "label": "lens close to slide",
-   "sub": "watch from the side",
-   "tone": "a2",
-   "col": 2,
-   "row": 0
-  },
-  {
-   "id": "d",
-   "label": "coarse focus",
-   "sub": "look through the eyepiece; move lens away",
-   "tone": "a5",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "e",
-   "label": "fine focus",
-   "sub": "make the image sharp",
-   "tone": "a3",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "f",
-   "label": "higher power",
-   "sub": "refocus with fine focus only",
-   "tone": "a1",
-   "col": 2,
-   "row": 1
-  }
+ "template": "microscopeFocusing",
+ "labels": [
+  "eyepiece lens",
+  "objective lens",
+  "slide",
+  "stage",
+  "coarse focus",
+  "fine focus"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "a",
-   "to": "b"
+   "type": "fact",
+   "id": "closeThenAway",
+   "text": "the lens is brought close first, then moved away to focus"
   },
   {
-   "from": "b",
-   "to": "c"
+   "type": "fact",
+   "id": "lowPowerFirst",
+   "text": "start with the lowest-power objective"
   },
   {
-   "from": "c",
-   "to": "d"
-  },
-  {
-   "from": "d",
-   "to": "e"
-  },
-  {
-   "from": "e",
-   "to": "f"
+   "type": "fact",
+   "id": "fineAtHigh",
+   "text": "fine focus only at high power"
   }
  ]
 }
