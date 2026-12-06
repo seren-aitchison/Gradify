@@ -1,7 +1,7 @@
 /* Inter (the Gradify typeface) and Geist Mono (code and maths working), self-hosted (assets/fonts/, SIL Open Font License:
    assets/fonts/OFL-Inter.txt, OFL-Geist.txt), subset to Latin, Greek, punctuation, arrows and maths symbols. One variable
    file per family covers every weight; Inter's optical-size axis gives headlines its tighter Display cut automatically. */
-@font-face { font-family: "Inter"; src: url("/assets/fonts/Inter-Variable.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("/assets/fonts/Inter-Variable.woff2") format("woff2"); font-weight: 400 800; font-style: normal; font-display: swap; }
 @font-face { font-family: "Geist Mono"; src: url("/assets/fonts/GeistMono-Variable.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 /* Gradify Kit: base styles. Tokens, background, glass, liquid glass, buttons, pills and the top bar.
    Every Gradify site loads this first. Dark only. */
