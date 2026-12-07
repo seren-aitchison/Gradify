@@ -29,8 +29,11 @@ test("refresh: rewrites every derived output from the map, and never writes a de
   const out = sandbox(), r = engine(out, "refresh", FW);
   assert.equal(r.status, 0, r.stderr || "refresh hung or failed");
   // the map is unchanged, so the derived files are the repository's (dates aside)
-  for (const f of WATCH.slice(1)) assert.equal(undate(read(out, f)), undate(readFileSync(join(repo, f), "utf8")), f);
-  assert.deepEqual(files(out).sort(), WATCH.slice(1).sort(), "only derived outputs: no decisions, history or learner data written");
+  // the subject's report also rewrites the page of every other imported specification of the subject (A level beside GCSE)
+  const wrote = files(out);
+  for (const f of wrote) assert.equal(undate(read(out, f)), undate(readFileSync(join(repo, f), "utf8")), f);
+  for (const f of WATCH.slice(1)) assert.ok(wrote.includes(f), `${f} was rewritten`);
+  assert.ok(wrote.every((f) => WATCH.includes(f) || /^docs\/curriculum\/[A-Z0-9-]+\.md$/.test(f)), "only derived outputs: no decisions, history or learner data written");
   repoUnchanged(); rmSync(out, { recursive: true, force: true });
 });
 
