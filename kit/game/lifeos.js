@@ -596,3 +596,42 @@ export function postcardDays(from, to, levelOn, { perfect = () => false, mark = 
   while (t <= end && out.length < 120) { const d = dayKey(t); out.push({ d, lvl: levelOn(d) || 0, pf: !!perfect(d), mark: d === mark }); t += DAY; }
   return out;
 }
+
+// ---------- overview: focus volume, insight days, the day's pulse, the stack ----------
+/** minutes of focus a day over the last `days`, the total, the period before and the change between them */
+export function focusSeries(sessions = [], { days = 7, now = Date.now() } = {}) {
+  const per = new Map(); for (const s of sessions) { const d = dayKey(s.t); per.set(d, (per.get(d) || 0) + (s.m || 0)); }
+  const pts = Array.from({ length: days }, (_, i) => { const d = dayKey(now - (days - 1 - i) * DAY); return { d, m: Math.round(per.get(d) || 0) }; });
+  const total = pts.reduce((a, p) => a + p.m, 0);
+  let prev = 0; for (let i = days; i < days * 2; i++) prev += per.get(dayKey(now - i * DAY)) || 0;
+  return { pts, total, prev: Math.round(prev), delta: prev > 0 ? Math.round(((total - prev) / prev) * 100) : null };
+}
+/** a smooth area under a series, as SVG paths (line and fill) in a w×h box */
+export function areaPath(values = [], w = 300, h = 80, pad = 4) {
+  if (!values.length) return { line: "", fill: "" };
+  const max = Math.max(1, ...values), n = values.length, x = (i) => (n === 1 ? w / 2 : (i / (n - 1)) * w), y = (v) => h - pad - (v / max) * (h - pad * 2);
+  const p = values.map((v, i) => [x(i), y(v)]);
+  let d = `M${p[0][0].toFixed(1)},${p[0][1].toFixed(1)}`;
+  for (let i = 0; i < p.length - 1; i++) {
+    const [x0, y0] = p[Math.max(0, i - 1)], [x1, y1] = p[i], [x2, y2] = p[i + 1], [x3, y3] = p[Math.min(p.length - 1, i + 2)];
+    const c1 = [x1 + (x2 - x0) / 6, y1 + (y2 - y0) / 6], c2 = [x2 - (x3 - x1) / 6, y2 - (y3 - y1) / 6];
+    d += ` C${c1[0].toFixed(1)},${Math.min(h, c1[1]).toFixed(1)} ${c2[0].toFixed(1)},${Math.min(h, c2[1]).toFixed(1)} ${x2.toFixed(1)},${y2.toFixed(1)}`;
+  }
+  return { line: d, fill: `${d} L${w},${h} L0,${h} Z` };
+}
+/** the days an insight is about: every next day after the lead, and the ones where the habit got done */
+export function insightDays({ lead, ctx = {}, sleep = null, values = new Map(), now = Date.now(), days = 120 } = {}) {
+  const on = lead === "sleep8" ? (d) => (sleep?.get(d) || 0) >= 8 : (d) => (ctx[d] || []).includes(lead), same = lead === "sleep8";
+  const after = new Set(), hit = new Set(), today = dayKey(now);
+  for (let i = days; i >= 1; i--) { const d = dayKey(now - i * DAY); if (!on(d)) continue; const nx = same ? d : dayKey(at(d) + DAY); if (nx > today) continue; after.add(nx); if ((values.get(nx) || 0) > 0) hit.add(nx); }
+  return { after, hit };
+}
+/** a one-line pulse for the Today header, by time of day and how far along the day is */
+export function dayPulse({ hour = 12, done = 0, total = 0, perfect = false, left = [], streak = 0, todayIn = false } = {}) {
+  if (!total) return "";
+  if (perfect) return `All ${total} in. Leave one line for tomorrow?`;
+  const n = total - done, first = left[0] ? left[0].toLowerCase() : "";
+  if (hour < 12) return streak && !todayIn ? `Morning: one dot keeps your ${streak}-day streak${first ? `. Start with ${first}` : ""}.` : `Morning: ${n} to go${first ? `, start with ${first}` : ""}.`;
+  if (hour < 17) return `${n} to go this afternoon${first ? `: ${left.slice(0, 2).map((x) => x.toLowerCase()).join(", ")}` : ""}.`;
+  return streak && !todayIn ? `Evening: one dot, even a floor, keeps your ${streak}-day streak.` : `Evening: ${n} left. The floors count in full.`;
+}
