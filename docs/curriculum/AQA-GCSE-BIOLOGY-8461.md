@@ -65,7 +65,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-407 of 511 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+411 of 515 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 

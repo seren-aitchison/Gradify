@@ -8105,6 +8105,292 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.3.6 "Maint
 SRC: Durrell Wildlife Conservation Trust, "Mauritius kestrel" | secondary | 2026-12-07 | https://www.durrell.org/wildlife/animals/mauritius-kestrel/
 SRC: OpenStax, Biology 2e, section 47.3 "Preserving Biodiversity" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/47-3-preserving-biodiversity
 
+## Monomers, polymers, condensation and hydrolysis
+TIER: AI-checked
+S: Living things are astonishingly varied, yet their cells are built from only a few kinds of carbon-based molecule. This lesson introduces the small units, monomers, that cells join into large molecules, polymers, and the two reactions that make and break them: condensation and hydrolysis.
+LV: A level · AS and A level
+O: Explain what is meant by a monomer and a polymer, giving monosaccharides, amino acids and nucleotides as examples of monomers
+O: Describe a condensation reaction and a hydrolysis reaction in terms of chemical bonds and water
+O: Explain why the shared biochemistry of all organisms is evidence that they are related
+REQ: aqa-a-level-biology:3.1.1.a @1
+REQ: aqa-a-level-biology:3.1.1.b @1
+REQ: aqa-a-level-biology:3.1.1.c @1
+REQ: aqa-a-level-biology:3.1.1.d @1
+REQ: aqa-a-level-biology:3.1.1.e @2
+REQ: aqa-a-level-biology:3.1.1.f @3
+PRE: Digestive enzymes and bile
+H: A shared chemistry @1
+HOOK: A bacterium, an oak tree and you look nothing alike. Yet all three build their cells from the same few families of molecule, assembled from the same small building blocks.
+P: Life on Earth is enormously **varied**, both today and in the fossil record, but the **biochemistry** underneath is strikingly **similar** in every organism. All cells use carbohydrates, lipids, proteins and nucleic acids, made from the same small units. This shared chemistry is indirect evidence that all organisms are related through **evolution** from common ancestors.
+P: Most large biological molecules are built in the same way: many small, similar units are joined into a chain.
+- A **monomer** is one of these small units.
+- A **polymer** is a large molecule made of many monomers joined together.
+D: bio-monomers-al
+P: Three kinds of monomer matter most at A level:
+- **Monosaccharides**, such as glucose, join to make **polysaccharides** such as starch.
+- **Amino acids** join to make **polypeptides**, the chains that form proteins.
+- **Nucleotides** join to make **polynucleotides**, such as DNA and RNA.
+!: "Lipids are polymers too." Triglycerides and phospholipids are made from glycerol and fatty acids, not a long chain of repeating monomers, so they aren't polymers.
+M1@1: Which molecule is a monomer? | An amino acid | A polypeptide | A polysaccharide | DNA | Amino acids are the monomers that join to make polypeptides; the other three are polymers.
+SA1@1: What is the difference between a monomer and a polymer? | A monomer is a small unit; a polymer is a large molecule made of many monomers joined together. | Monomer is a small unit ; Polymer is made of many monomers joined
+K: A **monomer** is a small unit; a **polymer** is many monomers joined. **Monosaccharides**, **amino acids** and **nucleotides** are monomers, and all organisms share this **biochemistry**.
+H: Condensation: joining molecules @2
+P: Monomers are joined in a **condensation reaction**. Two molecules react, a new **chemical bond** forms between them, and a molecule of **water** is removed, or eliminated. An –OH from one molecule and an –H from the other make the water.
+D: bio-peptide-bond
+P: For example, the amino acids glycine and alanine join by condensation to make the dipeptide glycylalanine and one molecule of water. Repeating the reaction adds one monomer at a time, so a polymer of n monomers needs n − 1 condensation reactions and releases n − 1 molecules of water.
+- The bond that forms has a different name in each kind of polymer: a **glycosidic bond** in carbohydrates, a **peptide bond** in proteins and a **phosphodiester bond** in nucleic acids.
+- In cells, each condensation reaction is catalysed by an enzyme.
+!: "Condensation means water is added." Water is removed when two molecules join: it is a product of condensation.
+M2@2: What is released when two monomers join by condensation? | A molecule of water | A molecule of oxygen | A molecule of carbon dioxide | A molecule of glucose | Condensation forms a bond and eliminates one molecule of water.
+SA2@2: Describe what happens in a condensation reaction. | Two molecules join together, a chemical bond forms between them and a molecule of water is removed. | Two molecules join ; A chemical bond forms ; Water is removed
+K: **Condensation** joins two molecules with a new **chemical bond** and removes a molecule of **water**.
+H: Hydrolysis: breaking bonds @3
+P: The reverse reaction is **hydrolysis**, a word that means "to split water". A **water molecule is used** to **break** the chemical bond between two monomers: the water splits, an –H going to one monomer and an –OH to the other. Digestion is mostly hydrolysis: enzymes in the gut hydrolyse polymers in food into monomers small enough to absorb.
+D: bio-hydrolysis-al
+P: Maltose, for example, is hydrolysed into two α-glucose molecules, using one water molecule. Condensation and hydrolysis are therefore two directions of the same change:
+- **condensation**: monomer + monomer → dimer + water (a bond forms);
+- **hydrolysis**: dimer + water → monomer + monomer (a bond breaks).
+!: "Hydrolysis releases water." Hydrolysis uses water to break a bond; it is condensation that releases water.
+M3@3: A polysaccharide of 500 glucose units is fully hydrolysed. How many water molecules are used? | 499 | 500 | 501 | 250 | Each glycosidic bond joins two neighbouring units, so a chain of 500 has 499 bonds, and hydrolysing each one uses one molecule of water.
+SA3@3: Explain how hydrolysis differs from condensation. | Hydrolysis uses a molecule of water to break the bond holding two molecules together, whereas condensation forms a bond and removes water. | Hydrolysis breaks a bond ; Hydrolysis uses water ; Condensation forms a bond and removes water
+K: **Hydrolysis** breaks the bond between two molecules and **uses** a molecule of **water**: the reverse of **condensation**.
+EXAM2#biology-u15-121-e1@1: Explain what is meant by a polymer. Give one example. | 2 | A polymer is a large molecule made of many monomers joined together. For example, a polypeptide is a polymer made of many amino acids. | Many monomers joined together ; A correct example, such as a polypeptide made of amino acids | Calling a triglyceride a polymer ; Saying a polymer is made of different types of molecule only |  | One mark for the definition and one for a correct example with its monomer.
+EXAM3#biology-u15-121-e2@2: Describe the reaction in which two amino acids join to form a dipeptide. Name the type of reaction. | 3 | It is a condensation reaction. A chemical bond, a peptide bond, forms between the two amino acids. A molecule of water is removed. | Condensation reaction ; A bond forms between the amino acids ; A molecule of water is removed | Saying water is used ; Calling it hydrolysis |  | Name the reaction, then describe the bond and the water. One mark each.
+EXAM3#biology-u15-121-e3@3: Explain why hydrolysis reactions are important in digestion. | 3 | Food contains large polymers, such as starch and proteins, that are too big to be absorbed. Enzymes hydrolyse the bonds between their monomers, using water. This produces monomers small enough to be absorbed into the blood. | Food polymers are too big to absorb ; Bonds are hydrolysed using water ; Producing small monomers that can be absorbed | Saying hydrolysis releases water ; Saying digestion joins molecules |  | Explain means link the reaction to its purpose. One mark each.
+EV: established | The specification states that the biochemical basis of life is similar in all living things, and its overview links this common chemistry to evidence for evolution.
+EV: established | Monomers are joined by dehydration (condensation) synthesis, which releases water, and polymers are broken into monomers by hydrolysis, which uses water (OpenStax 3.1).
+T: Monomer | A small unit from which larger molecules are made
+T: Polymer | A large molecule made of many monomers joined together
+T: Condensation reaction | A reaction that joins two molecules with a new bond and removes a molecule of water
+T: Hydrolysis reaction | A reaction that breaks the bond between two molecules using a molecule of water
+Q: Name three kinds of monomer. | Monosaccharides, amino acids and nucleotides.
+Q: What is made when many amino acids join? | A polypeptide.
+Q: What does a condensation reaction remove? | A molecule of water.
+Q: What does a hydrolysis reaction use? | A molecule of water.
+Q: How many water molecules are released when 10 monomers join in a chain? | 9.
+SUM: All organisms share a similar biochemistry.
+SUM: Polymers are made of many monomers joined together.
+SUM: Monosaccharides, amino acids and nucleotides are monomers.
+SUM: Condensation forms a bond and removes water; hydrolysis breaks a bond using water.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1 "Biological molecules" and 3.1.1 "Monomers and polymers" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 3.1 "Synthesis of Biological Macromolecules": dehydration synthesis releases water; hydrolysis uses water to break polymers into monomers; enzymes catalyse both | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/3-1-synthesis-of-biological-macromolecules
+
+## Monosaccharides and disaccharides
+TIER: AI-checked
+S: Sugars are the simplest carbohydrates and a main fuel for respiration. This lesson covers the monosaccharides glucose, galactose and fructose, the two ring forms of glucose, and how pairs of monosaccharides join by glycosidic bonds to make the disaccharides maltose, sucrose and lactose.
+LV: A level · AS and A level
+O: Name glucose, galactose and fructose as common monosaccharides and recognise that they are isomers
+O: Describe the difference between α-glucose and β-glucose
+O: Describe how maltose, sucrose and lactose form by condensation, making a glycosidic bond
+REQ: aqa-a-level-biology:3.1.2.a @1
+REQ: aqa-a-level-biology:3.1.2.d @2
+REQ: aqa-a-level-biology:3.1.2.b @3
+REQ: aqa-a-level-biology:3.1.2.c @3
+PRE: Monomers, polymers, condensation and hydrolysis
+H: Monosaccharides @1
+HOOK: Glucose, galactose and fructose each contain six carbon, twelve hydrogen and six oxygen atoms. They are still three different sugars, and your body treats them differently.
+P: **Monosaccharides** are the **monomers** of carbohydrates: single sugar units from which larger carbohydrates are built. They are sweet and dissolve in water. Cells use them as a **respiratory substrate**, a fuel for respiration, and as building blocks.
+P: Three common monosaccharides each have six carbon atoms:
+- **glucose**, the main respiratory substrate in most cells;
+- **galactose**, found joined to glucose in the milk sugar lactose;
+- **fructose**, the sugar of many fruits.
+D: bio-hexose-isomers
+P: All three have the same molecular formula, **C₆H₁₂O₆**, but their atoms are arranged differently. Molecules with the same formula but different structures are **isomers**.
+!: "Glucose, galactose and fructose are the same molecule because they have the same formula." Their atoms are arranged differently, so they are different molecules with different properties: isomers.
+M1@1: What do glucose, galactose and fructose have in common? | The same molecular formula | The same arrangement of atoms | Each has a five-membered ring | Each is a disaccharide | They are isomers: the same formula, but different structures.
+SA1@1: Explain why glucose and galactose are described as isomers. | They have the same molecular formula, C₆H₁₂O₆, but their atoms are arranged differently, so they have different structures. | Same molecular formula ; Atoms arranged differently or different structures
+K: **Monosaccharides** are the monomers of carbohydrates. **Glucose**, **galactose** and **fructose** are **isomers**: all **C₆H₁₂O₆**, arranged differently.
+H: α-glucose and β-glucose @2
+P: In water, glucose exists mostly as a **ring** of five carbon atoms and one oxygen. The ring can close in two ways, giving two **isomers** of glucose:
+- in **α-glucose** the –OH group on carbon 1 points **below** the ring;
+- in **β-glucose** the –OH group on carbon 1 points **above** the ring.
+D: bio-alpha-beta-glucose
+P: The rest of the molecule is identical, yet this small difference matters. When many glucose units join, the orientation of that –OH decides the shape of the polymer: **α-glucose** makes **starch** and **glycogen**, while **β-glucose** makes **cellulose**.
+!: "α- and β-glucose differ in the number of –OH groups." Both have the same atoms and the same groups; only the direction of the –OH on carbon 1 differs.
+M2@2: How does β-glucose differ from α-glucose? | The –OH on carbon 1 points above the ring | It has one more –OH group on its ring | Its ring contains six carbon atoms | It has the formula C₆H₁₀O₅ | Only the –OH on carbon 1 changes: below the ring in α-glucose, above it in β-glucose.
+SA2@2: Describe the difference between the structures of α-glucose and β-glucose. | In α-glucose the –OH group on carbon 1 is below the ring, and in β-glucose the –OH group on carbon 1 is above the ring. | –OH group on carbon 1 ; Below the ring in α-glucose ; Above the ring in β-glucose
+K: **α-glucose** and **β-glucose** differ only in the **–OH on carbon 1**: **below** the ring in α, **above** it in β.
+H: Disaccharides and the glycosidic bond @3
+P: Two monosaccharides join in a **condensation reaction**, which removes one molecule of water and forms a **glycosidic bond** between them. The product is a **disaccharide**.
+D: bio-disaccharides-al
+- **Maltose** = glucose + glucose, joined by a 1,4 glycosidic bond, between carbon 1 of one glucose and carbon 4 of the other.
+- **Sucrose** = glucose + fructose. It is table sugar, and the sugar that plants transport in the phloem.
+- **Lactose** = glucose + galactose. It is the sugar in milk.
+P: Every disaccharide of two hexoses has the formula **C₁₂H₂₂O₁₁**: two C₆H₁₂O₆ units minus one H₂O. Hydrolysis, using one molecule of water, breaks the glycosidic bond and gives the two monosaccharides back.
+!: "Sucrose is made of two glucose molecules." That is maltose. Sucrose is glucose + fructose.
+M3@3: Which pair of monosaccharides makes lactose? | Glucose and galactose | Glucose and glucose | Glucose and fructose | Fructose and galactose | Lactose, the sugar in milk, is glucose joined to galactose.
+SA3@3: Explain why maltose has the formula C₁₂H₂₂O₁₁ and not C₁₂H₂₄O₁₂. | Maltose forms from two glucose molecules, each C₆H₁₂O₆, by a condensation reaction that removes one molecule of water, H₂O. | Two glucose molecules, each C₆H₁₂O₆ ; Condensation reaction ; Removes one molecule of water
+K: Two monosaccharides join by **condensation**, making a **glycosidic bond** and a **disaccharide**: **maltose** = glucose + glucose; **sucrose** = glucose + fructose; **lactose** = glucose + galactose.
+EXAM2#biology-u15-122-e1@1: Name the three common monosaccharides, and state the molecular formula they share. | 2 | Glucose, galactose and fructose. They all have the molecular formula C₆H₁₂O₆. | Glucose, galactose and fructose ; Molecular formula C₆H₁₂O₆ | Naming sucrose or maltose as a monosaccharide ; Writing C₁₂H₂₂O₁₁ |  | One mark for all three names and one for the formula.
+EXAM3#biology-u15-122-e2@2: Describe the difference between α-glucose and β-glucose, and state which polysaccharides each one forms. | 3 | In α-glucose the –OH on carbon 1 is below the ring; in β-glucose it is above the ring. α-glucose forms starch and glycogen. β-glucose forms cellulose. | –OH on carbon 1 below the ring in α, above in β ; α-glucose forms starch and glycogen ; β-glucose forms cellulose | Saying they have different formulae ; Saying β-glucose forms glycogen |  | One mark for the structural difference and one for each correct polymer.
+EXAM3#biology-u15-122-e3@3: Describe how a molecule of sucrose is formed. | 3 | A glucose molecule and a fructose molecule join in a condensation reaction. A glycosidic bond forms between them. One molecule of water is removed. | Glucose and fructose ; Condensation reaction ; Glycosidic bond forms and water is removed | Saying two glucose molecules ; Calling the bond a peptide bond |  | One mark each for the two monomers, the reaction, and the bond with water removed.
+EV: established | Glucose, galactose and fructose are monosaccharides with the formula C₆H₁₂O₆, and isomers of one another; in solution they mostly form rings, and α and β glucose differ in the orientation of the hydroxyl group on carbon 1 (OpenStax 3.2).
+EV: established | Maltose is glucose + glucose, lactose is glucose + galactose and sucrose is glucose + fructose, each joined by a glycosidic bond formed in dehydration (condensation) synthesis (OpenStax 3.2; specification).
+EV: established | Starch and glycogen are formed from α-glucose and cellulose from β-glucose (specification); sucrose is the sugar transported in the phloem (AQA AS/A-level Biology mark scheme, June 2023).
+T: Monosaccharide | A single sugar unit; the monomer of carbohydrates
+T: Isomers | Molecules with the same molecular formula but different structures
+T: Disaccharide | A sugar made of two monosaccharides joined by a glycosidic bond
+T: Glycosidic bond | The bond formed between two monosaccharides in a condensation reaction
+Q: Name three common monosaccharides. | Glucose, galactose and fructose.
+Q: What is the molecular formula of glucose? | C₆H₁₂O₆.
+Q: Where is the –OH on carbon 1 in β-glucose? | Above the ring.
+Q: Which two monosaccharides make maltose? | Two glucose molecules.
+Q: Which two monosaccharides make sucrose? | Glucose and fructose.
+Q: Which two monosaccharides make lactose? | Glucose and galactose.
+SUM: Glucose, galactose and fructose are monosaccharides and isomers, all C₆H₁₂O₆.
+SUM: α- and β-glucose differ in the –OH on carbon 1: below or above the ring.
+SUM: Condensation of two monosaccharides forms a glycosidic bond and a disaccharide.
+SUM: Maltose = glucose + glucose; sucrose = glucose + fructose; lactose = glucose + galactose.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.2 "Carbohydrates" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 3.2 "Carbohydrates": glucose, galactose and fructose are isomers (C₆H₁₂O₆); ring forms; α and β glucose differ in the carbon-1 hydroxyl; maltose, lactose and sucrose and their glycosidic bonds; lactose in milk; sucrose as table sugar | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/3-2-carbohydrates
+SRC: AQA, AS and A-level Biology 7401/1 mark scheme, June 2023: sucrose is transported into the phloem | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74011-MS-JUN23.PDF
+
+## Starch, glycogen and cellulose
+TIER: AI-checked
+S: Plants and animals store glucose in huge polysaccharide molecules, and plant cell walls are made of another. This lesson shows how starch and glycogen are built from α-glucose and cellulose from β-glucose, and how the structure of each suits its job in the cell.
+LV: A level · AS and A level
+O: Describe how glycogen, starch and cellulose are formed by condensation of α-glucose or β-glucose
+O: Describe the basic structure of glycogen, starch and cellulose
+O: Explain how the structure of each polysaccharide is related to its function in animal or plant cells
+REQ: aqa-a-level-biology:3.1.2.d @1
+REQ: aqa-a-level-biology:3.1.2.e @2,3
+PRE: Monosaccharides and disaccharides
+H: Polysaccharides from glucose @1
+HOOK: Cotton wool and a potato are both made almost entirely of glucose units. One is soft, white fibre you can't digest; the other is a food. The difference starts with a single –OH group.
+P: A **polysaccharide** is a polymer of many glucose units, made by **condensation**, each unit joined to the next by a **glycosidic bond**. Every new bond removes one molecule of water. Three polysaccharides matter at A level:
+- **starch**, the energy store of plants, made from **α-glucose**;
+- **glycogen**, the energy store of animals, also made from **α-glucose**;
+- **cellulose**, the main structural material of plant cell walls, made from **β-glucose**.
+D: bio-alpha-beta-glucose
+P: Because the –OH on carbon 1 points below the ring in α-glucose and above it in β-glucose, chains of the two isomers take very different shapes: α-glucose chains coil, while β-glucose chains are straight.
+!: "Starch and cellulose are made of different sugars." Both are made only of glucose; starch uses α-glucose and cellulose β-glucose.
+M1@1: Which polysaccharide is formed by the condensation of β-glucose? | Cellulose | Starch | Glycogen | Amylopectin | Starch and glycogen are made from α-glucose; only cellulose is made from β-glucose.
+SA1@1: Name the monomer of glycogen, and the type of reaction that joins these monomers. | Glycogen is made from α-glucose, joined by condensation reactions. | α-glucose ; Condensation
+K: **Starch** and **glycogen** are formed by **condensation** of **α-glucose**; **cellulose** is formed by condensation of **β-glucose**.
+H: Starch and glycogen: energy stores @2
+P: **Starch** is a mixture of two polysaccharides, both made of α-glucose:
+- **amylose**: long, **unbranched** chains joined by 1,4 glycosidic bonds, which coil into a **helix**;
+- **amylopectin**: chains joined by 1,4 glycosidic bonds, with **branches** joined by 1,6 glycosidic bonds.
+D: bio-starch-branch-al
+P: **Glycogen** is like amylopectin but **more highly branched**. Animals store it in liver and muscle cells, and break it down to release glucose when the concentration of glucose in the blood falls.
+P: The structure of these stores suits their function:
+- They are **insoluble**, so they don't affect the **water potential** of the cell, and water doesn't move in by osmosis.
+- They are **large** molecules, so they can't leave the cell.
+- Amylose's coiled, helical chains are **compact**, so a lot of glucose fits in a small space.
+- Hydrolysis releases **α-glucose**, an important source of energy that cells use in respiration.
+!: "Starch is stored because it dissolves easily." The opposite: it is insoluble, so it doesn't lower the water potential of the cell.
+M2@2: Why does the insolubility of starch make it a good storage molecule? | It has no effect on the cell's water potential | It lets starch diffuse out of the cell | It makes the cell take in water by osmosis | It speeds up respiration | An insoluble store has no effect on water potential, so water doesn't enter the cell by osmosis.
+SA2@2: Explain why being large and insoluble suits starch as an energy store. | Starch is insoluble, so it doesn't affect the water potential of the cell, and it is a large molecule, so it can't leave the cell. | Insoluble so doesn't affect water potential ; Large so can't leave the cell
+K: **Starch** (**amylose**, helical; **amylopectin**, branched) and **glycogen** (more branched) are **insoluble**, **compact** stores of **α-glucose** that don't affect **water potential**.
+H: Cellulose: strength for cell walls @3
+P: **Cellulose** is made of **β-glucose**. Because of the β position of the –OH on carbon 1, each glucose unit is **flipped** relative to the next, so the chain is **long, straight and unbranched**.
+D: bio-cellulose-al
+P: Straight chains lie side by side, and **hydrogen bonds** form between neighbouring chains. Many weak hydrogen bonds together are strong, linking the chains into **microfibrils**. Microfibrils give the **cell wall** its **strength**, so a plant cell can take up water without bursting and stays firm.
+!: "A single hydrogen bond makes cellulose strong." Each hydrogen bond is weak; cellulose is strong because there are very many of them between the chains.
+M3@3: What links cellulose chains together into microfibrils? | Hydrogen bonds between neighbouring chains | Glycosidic bonds between neighbouring chains | Peptide bonds between β-glucose units | Ionic bonds between α-glucose units | Hydrogen bonds form between parallel straight chains; many together make microfibrils strong.
+SA3@3: Explain how the structure of cellulose makes it suitable for plant cell walls. | Cellulose is made of β-glucose, so its chains are long and straight. Neighbouring chains are linked by many hydrogen bonds, forming microfibrils, which give the cell wall strength. | β-glucose gives long straight chains ; Many hydrogen bonds between chains ; Form microfibrils ; Give the cell wall strength
+K: **Cellulose**: **β-glucose** gives **straight**, unbranched chains; many **hydrogen bonds** link them into **microfibrils**, giving the **cell wall** **strength**.
+EXAM2#biology-u15-123-e1@1: State two differences between the structures of starch and cellulose. | 2 | Starch is made of α-glucose but cellulose is made of β-glucose. Starch is coiled and branched but cellulose is straight and unbranched. | Starch α-glucose, cellulose β-glucose ; Starch coiled or branched, cellulose straight or unbranched | Saying they are made of different monosaccharides ; Giving features of one molecule without comparing |  | Each point must compare the two molecules. One mark each.
+EXAM3#biology-u15-123-e2@2: Explain how the structure of starch makes it suitable as an energy store in plant cells. | 3 | Starch is insoluble, so it doesn't affect the water potential of the cell. It is coiled and branched, so it is compact. It is a large molecule, so it can't leave the cell. | Insoluble so doesn't affect water potential ; Coiled or branched so compact ; Large so can't leave the cell | Saying starch is soluble ; Listing features without saying how they help |  | Explain means link each feature to its use. One mark each.
+EXAM3#biology-u15-123-e3@3: Explain how the structure of cellulose is related to its function. | 3 | Cellulose is made of β-glucose, which forms long, straight chains. The chains are linked by many hydrogen bonds into microfibrils. Microfibrils provide strength to the plant cell wall. | Long straight chains of β-glucose ; Many hydrogen bonds form microfibrils ; Strength for the cell wall | Saying cellulose is made of α-glucose ; Saying cellulose is a store of energy |  | One mark each for the chain, the bonding and the function.
+EV: established | Starch is a mixture of amylose (unbranched, α 1-4 bonds) and amylopectin (branched, α 1-4 and α 1-6 bonds); glycogen, the animal store in liver and muscle, is more highly branched and is broken down to release glucose when blood glucose falls; cellulose is β 1-4 linked glucose with every other unit flipped, and hydrogen bonds hold its chains in strong microfibrils (OpenStax 3.2).
+EV: established | Starch is insoluble, so it does not affect water potential; it is helical and compact; and as a large molecule it cannot leave the cell. Cellulose's long, straight chains are linked by many hydrogen bonds to form fibrils that strengthen the cell wall (AQA specimen mark scheme, 7402/1).
+T: Polysaccharide | A polymer made of many monosaccharides joined by glycosidic bonds
+T: Amylose | The unbranched, helical part of starch, made of α-glucose
+T: Amylopectin | The branched part of starch, made of α-glucose
+T: Glycogen | The highly branched storage polysaccharide of animals, made of α-glucose
+T: Cellulose | The structural polysaccharide of plant cell walls, made of β-glucose
+T: Microfibril | A bundle of cellulose chains held together by hydrogen bonds
+Q: Which monomer makes starch and glycogen? | α-glucose.
+Q: Which monomer makes cellulose? | β-glucose.
+Q: Which is more highly branched, amylopectin or glycogen? | Glycogen.
+Q: Why doesn't starch affect the water potential of a cell? | It is insoluble.
+Q: What holds cellulose chains together in microfibrils? | Hydrogen bonds.
+Q: Where do animals store glycogen? | In liver and muscle cells.
+SUM: Starch and glycogen are made of α-glucose; cellulose of β-glucose.
+SUM: Amylose is unbranched and helical; amylopectin and glycogen are branched.
+SUM: Starch and glycogen are insoluble, compact stores that don't affect water potential.
+SUM: Cellulose's straight chains form microfibrils held by hydrogen bonds, strengthening cell walls.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.2 "Carbohydrates" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 3.2 "Carbohydrates": amylose and amylopectin with helical chains; glycogen more highly branched, stored in liver and muscle, broken down when blood glucose falls; glucose an important source of energy; cellulose β 1-4 bonds, alternate units flipped, hydrogen-bonded microfibrils | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/3-2-carbohydrates
+SRC: AQA, A-level Biology Paper 1 (7402/1) specimen mark scheme, version 1.1, questions 04.1–04.3: starch insoluble, no effect on water potential, helical, compact, large; cellulose long straight chains, hydrogen bonds, fibrils, strength | standard | 2015 | https://filestore.aqa.org.uk/resources/biology/AQA-74021-SMS.PDF
+
+## Biochemical tests for biological molecules
+TIER: AI-checked
+S: Simple chemical tests show which biological molecules a sample contains. This lesson covers the four you need: Benedict's solution for sugars, reducing and non-reducing; iodine for starch; ethanol and water for lipids; and biuret reagent for proteins. For each: what to do and what a positive result looks like.
+LV: A level · AS and A level
+O: Describe how to use Benedict's solution to test for reducing sugars, and how to adapt the test for non-reducing sugars
+O: Describe the iodine test for starch
+O: Describe how lipids are detected with the emulsion test, and proteins with biuret reagent
+REQ: aqa-a-level-biology:3.1.2.f @1,2
+REQ: aqa-a-level-biology:3.1.3.g @3
+REQ: aqa-a-level-biology:3.1.4.1.f @3
+PRE: Food tests
+PRE: Monosaccharides and disaccharides
+H: Reducing sugars and starch @1
+HOOK: A drop of blue solution, a few minutes in hot water, and a sample of fruit juice turns brick red. That colour change tells you the juice contains a reducing sugar, and roughly how much.
+P: **Reducing sugars** include all the monosaccharides, such as glucose, and some disaccharides, such as maltose. They are detected with **Benedict's** solution, which is blue.
+D: bio-gcse-food-tests
+- Add Benedict's solution to the sample in solution, in a test tube.
+- **Heat** it in a **water bath**, at about 65 °C or above, for a few minutes.
+- A **positive** result: the blue colour changes to green, yellow, orange or **brick red**, as a coloured precipitate forms. If no reducing sugar is present, it stays blue.
+D: bio-gcse-benedicts-test
+P: The colour depends on how much reducing sugar there is: green for a little, through yellow and orange, to brick red for a lot. This makes the test **semi-quantitative**: it can compare samples, but by eye it can't give an exact concentration.
+P: **Starch** is detected with **iodine** in potassium iodide solution, which is orange-brown. Add a few drops to the sample: a **blue-black** colour shows starch. No heating is needed.
+!: "Benedict's test works at room temperature." The mixture must be heated, in a water bath at about 65 °C or above; without heating there is no colour change.
+M1@1: A sample is heated with Benedict's solution and turns brick red. What does this show? | A lot of reducing sugar is present | No reducing sugar is present at all | Starch is present | Protein is present | Brick red is the colour for a high concentration of reducing sugar; a little sugar gives green.
+SA1@1: Describe how to test a sample for starch. | Add a few drops of iodine in potassium iodide solution; it changes from orange-brown to blue-black if starch is present. | Add iodine in potassium iodide solution ; Orange-brown to blue-black
+K: **Benedict's**: heat in a **water bath**; blue → green, yellow, orange or **brick red** shows a **reducing sugar**. **Iodine**: orange-brown → **blue-black** shows **starch**.
+H: Non-reducing sugars @2
+P: **Sucrose** is a **non-reducing sugar**: heated with Benedict's solution, it stays blue. To detect it, its glycosidic bond must first be broken, giving glucose and fructose, which are reducing sugars.
+D: bio-sucrose-hydrolysis-al
+- First do Benedict's test on the sample. If it stays **blue**, no reducing sugar is present.
+- Boil a fresh sample with dilute **hydrochloric acid**. The acid **hydrolyses** any non-reducing sugar into monosaccharides.
+- **Neutralise** the solution with an alkali such as sodium hydrogencarbonate.
+- Heat with **Benedict's** solution again. An orange or brick-red precipitate now shows that a **non-reducing sugar** was present.
+!: "A negative first Benedict's test means there is no sugar." It means there is no reducing sugar: a non-reducing sugar such as sucrose only shows up after hydrolysis.
+M2@2: Why is a sample boiled with dilute acid in the test for non-reducing sugars? | To hydrolyse it into reducing sugars | To make Benedict's solution work faster | To remove any reducing sugar | To turn starch into protein | Acid hydrolysis breaks the glycosidic bonds, releasing monosaccharides that Benedict's can detect.
+SA2@2: Explain why sucrose gives a positive Benedict's result only after it has been boiled with acid. | Sucrose is a non-reducing sugar. Boiling with acid hydrolyses its glycosidic bond, giving glucose and fructose, which are reducing sugars. | Sucrose is non-reducing ; Acid hydrolyses the glycosidic bond ; Giving glucose and fructose, which are reducing sugars
+K: **Non-reducing sugar**: negative Benedict's, then **boil** with **acid** to **hydrolyse**, **neutralise**, and repeat **Benedict's**; orange or brick red shows a non-reducing sugar.
+H: Lipids and proteins @3
+P: **Lipids** don't dissolve in water. They are detected with the **emulsion test**:
+- Shake the sample with **ethanol**.
+- Pour the mixture into **water**, or add water, and mix.
+- A **milky white emulsion** shows a lipid. If no lipid is present, the mixture stays clear.
+P: **Proteins** are detected with **Biuret** reagent, a mixture of sodium hydroxide and copper sulfate solution, which is blue:
+- Add biuret reagent to the sample in solution.
+- A **purple** or lilac colour shows **protein**; without protein it stays blue.
+!: "In the emulsion test you heat the mixture." Heating isn't part of the test: you shake with ethanol and then add water, and look for a milky white emulsion.
+M3@3: A sample is shaken with ethanol and poured into water. A milky white emulsion forms. What does the sample contain? | A lipid | A protein | A reducing sugar | Starch | A milky white emulsion after shaking with ethanol and adding water is the positive result for lipids.
+SA3@3: Describe the biuret test for proteins and give a positive result. | Add biuret reagent, sodium hydroxide and copper sulfate, to the sample; a purple colour shows protein is present. | Add biuret reagent ; Sodium hydroxide and copper sulfate ; Purple colour shows protein
+K: **Emulsion test**: shake with **ethanol**, add **water**; a **milky white emulsion** shows **lipid**. **Biuret**: blue → **purple** shows **protein**.
+EXAM2#biology-u15-124-e1@1: Describe how you would test a solution for a reducing sugar. | 2 | Add Benedict's solution and heat it in a water bath. A colour change from blue to green, orange or brick red shows a reducing sugar. | Add Benedict's solution and heat ; Blue to green, orange or brick red shows a reducing sugar | Not heating ; Saying it turns blue-black |  | One mark for the method, including heating, and one for the result.
+EXAM3#biology-u15-124-e2@2: Describe how you would test for a non-reducing sugar in a solution that gave a negative result with Benedict's solution. | 4 | Boil a fresh sample with dilute hydrochloric acid to hydrolyse it. Neutralise it with sodium hydrogencarbonate. Heat it with Benedict's solution in a water bath. An orange or brick-red colour shows a non-reducing sugar. | Boil with dilute acid ; Neutralise with an alkali such as sodium hydrogencarbonate ; Heat with Benedict's solution ; Orange or brick red shows a non-reducing sugar | Leaving out neutralisation ; Saying it turns purple |  | Describe means give the steps in order. One mark for each step.
+EXAM2#biology-u15-124-e3@3: Describe the emulsion test for lipids. | 2 | Shake the sample with ethanol, then add water. A milky white emulsion shows a lipid is present. | Shake with ethanol then add water ; Milky white emulsion shows lipid | Heating the emulsion ; Calling the result a precipitate |  | One mark for the method in the right order and one for the result.
+EV: established | Benedict's solution heated in a water bath at about 65 °C or above turns green, yellow, orange or brick red with reducing sugars; iodine turns from orange-brown to blue-black with starch; biuret turns from blue to purple with protein (AQA GCSE practical handbook and mark scheme; AQA AS mark scheme 7401/2, 2021).
+EV: established | Sucrose is not a reducing sugar (AQA GCSE practical handbook); maltose gives a positive Benedict's result (AQA AS mark scheme 7401/2, 2022); the specification requires Benedict's tests for both reducing and non-reducing sugars, and acid hydrolysis breaks glycosidic bonds to release monosaccharides.
+EV: established | Emulsion test: shake with ethanol, then add water; a white, milky emulsion shows lipid (AQA AS mark scheme 7401/2, 2021).
+T: Reducing sugar | A sugar that gives a positive Benedict's test, such as glucose or maltose
+T: Non-reducing sugar | A sugar, such as sucrose, that gives a positive Benedict's test only after hydrolysis
+T: Benedict's solution | A blue reagent that changes colour when heated with a reducing sugar
+T: Emulsion test | The test for lipids: shake with ethanol, add water, look for a milky white emulsion
+T: Biuret reagent | A blue reagent that turns purple with protein
+Q: What colour does Benedict's solution go with a lot of reducing sugar? | Brick red.
+Q: What colour shows starch in the iodine test? | Blue-black.
+Q: Name a non-reducing sugar. | Sucrose.
+Q: Which two sugars does hydrolysis of sucrose produce? | Glucose and fructose.
+Q: What does a milky white emulsion show? | A lipid is present.
+Q: What colour shows protein in the biuret test? | Purple.
+SUM: Benedict's, heated: blue to green, orange or brick red shows a reducing sugar.
+SUM: Non-reducing sugars: hydrolyse with acid, neutralise, then do Benedict's test again.
+SUM: Iodine turns blue-black with starch.
+SUM: Emulsion test: ethanol then water gives a milky emulsion with lipid; biuret turns purple with protein.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, sections 3.1.2, 3.1.3 and 3.1.4.1 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS Biology 7401/2 mark scheme, June 2021: emulsion test (ethanol, then water, white or milky emulsion); Benedict's heated, red, green or orange with a reducing sugar such as maltose | standard | 2021-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74012-MS-NOV21.PDF
+SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Food tests": Benedict's, iodine, ethanol and Biuret methods; sucrose is not a reducing sugar | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: AQA, GCSE Combined Science: Trilogy 8464/B/1H mark scheme, November 2021: Biuret turns purple or lilac; iodine turns blue-black; Benedict's heated at 65 °C or above turns brick red, orange, brown, green or yellow | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-8464B1H-MS-NOV21.PDF
+SRC: OpenStax, Biology 2e, section 3.1 "Synthesis of Biological Macromolecules": hydrolysis breaks the bonds between monomers | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/3-1-synthesis-of-biological-macromolecules
+
 ## Eukaryotic cell structure and organelles
 TIER: AI-checked
 S: Every animal, plant, fungus and protist is built from eukaryotic cells, each divided into membrane-bound compartments with separate jobs. This lesson goes organelle by organelle, then shows how cells specialise and are organised into tissues, organs and systems.

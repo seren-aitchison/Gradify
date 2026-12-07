@@ -66,38 +66,38 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 511 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 515 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
 | Ref | Section | Kind | PDF page | Status | Matcher | Lessons |
 |---|---|---|---|---|---|---|
-| 3.1.1.a | Monomers and polymers | content | 12 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.1.b | Monomers and polymers | content | 12 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.1.c | Monomers and polymers | content | 12 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.1.d | Monomers and polymers | content | 12 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.1.e | Monomers and polymers | content | 12 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.1.f | Monomers and polymers | content | 12 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.2.a | Carbohydrates | content | 13 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.2.b | Carbohydrates | content | 13 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.2.c | Carbohydrates | content | 13 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.2.d | Carbohydrates | content | 13 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.2.e | Carbohydrates | content | 13 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.2.f | Carbohydrates | content | 13 | Awaiting verification | likely gap | none (nearest –) |
+| 3.1.1.a | Monomers and polymers | content | 12 | Awaiting verification | undefined | u15-121 |
+| 3.1.1.b | Monomers and polymers | content | 12 | Awaiting verification | undefined | u15-121 |
+| 3.1.1.c | Monomers and polymers | content | 12 | Awaiting verification | undefined | u15-121 |
+| 3.1.1.d | Monomers and polymers | content | 12 | Awaiting verification | undefined | u15-121 |
+| 3.1.1.e | Monomers and polymers | content | 12 | Awaiting verification | undefined | u15-121 |
+| 3.1.1.f | Monomers and polymers | content | 12 | Awaiting verification | undefined | u15-121 |
+| 3.1.2.a | Carbohydrates | content | 13 | Awaiting verification | undefined | u15-122 |
+| 3.1.2.b | Carbohydrates | content | 13 | Awaiting verification | undefined | u15-122 |
+| 3.1.2.c | Carbohydrates | content | 13 | Awaiting verification | undefined | u15-122 |
+| 3.1.2.d | Carbohydrates | content | 13 | Awaiting verification | undefined | u15-122, u15-123 |
+| 3.1.2.e | Carbohydrates | content | 13 | Awaiting verification | undefined | u15-123 |
+| 3.1.2.f | Carbohydrates | content | 13 | Awaiting verification | undefined | u15-124 |
 | 3.1.3.a | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.3.b | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.3.c | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.3.d | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.3.e | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.3.f | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.3.g | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
+| 3.1.3.g | Lipids | content | 14 | Awaiting verification | undefined | u15-124 |
 | 3.1.3.h | Lipids | skill | 14 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.4.1.a | General properties of proteins | content | 15 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.4.1.b | General properties of proteins | content | 15 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.4.1.c | General properties of proteins | content | 15 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.4.1.d | General properties of proteins | content | 15 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.4.1.e | General properties of proteins | content | 15 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.4.1.f | General properties of proteins | content | 15 | Awaiting verification | likely gap | none (nearest –) |
+| 3.1.4.1.f | General properties of proteins | content | 15 | Awaiting verification | undefined | u15-124 |
 | 3.1.4.1.g | General properties of proteins | skill | 15 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.4.2.a | Many proteins are enzymes | content | 16 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.4.2.b | Many proteins are enzymes | content | 16 | Awaiting verification | likely gap | none (nearest –) |

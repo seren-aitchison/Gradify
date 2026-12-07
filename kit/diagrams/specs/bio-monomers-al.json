@@ -1,0 +1,43 @@
+{
+ "id": "bio-monomers-al",
+ "renderer": "structures",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Monomers, polymers, condensation and hydrolysis",
+ "title": "Three kinds of monomer",
+ "caption": "A monosaccharide, an amino acid and a nucleotide: three of the small units, or monomers, that cells join into larger molecules. Many glucose units make a polysaccharide, many amino acids a polypeptide and many nucleotides a polynucleotide.",
+ "alt": "Structures of alpha-glucose, the amino acid glycine and a DNA nucleotide containing adenine, side by side.",
+ "description": [
+  "α-glucose, a monosaccharide: the monomer of starch, glycogen and cellulose.",
+  "Glycine, an amino acid: the monomer of polypeptides.",
+  "A DNA nucleotide (deoxyribose, a phosphate group and the base adenine): the monomer of DNA."
+ ],
+ "panels": [
+  {
+   "smiles": "OC[C@H]1O[C@H](O)[C@H](O)[C@@H](O)[C@@H]1O",
+   "label": "monosaccharide",
+   "sub": "α-glucose",
+   "formula": "C6H12O6"
+  },
+  {
+   "smiles": "NCC(=O)O",
+   "label": "amino acid",
+   "sub": "glycine",
+   "formula": "C2H5NO2",
+   "groups": [
+    "carboxylic acid",
+    "primary amine"
+   ]
+  },
+  {
+   "smiles": "Nc1ncnc2c1ncn2[C@H]1C[C@H](O)[C@@H](COP(=O)(O)O)O1",
+   "label": "nucleotide",
+   "sub": "a DNA nucleotide",
+   "formula": "C10H14N5O6P"
+  }
+ ],
+ "bond": [
+  26,
+  22
+ ]
+}

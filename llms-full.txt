@@ -1968,6 +1968,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Global warming potential: Warming effect of a gas relative to CO₂ (https://getgradify.com/terms/global-warming-potential/)
 - Globalisation: The increasing integration of economies through trade, investment, technology and the movement of people (https://getgradify.com/terms/globalisation/)
 - Glomerular filtration rate: The volume of plasma filtered by the glomeruli per minute (https://getgradify.com/terms/glomerular-filtration-rate/)
+- Glycogen: A carbohydrate made from glucose, stored in the liver and muscles (https://getgradify.com/terms/glycogen/)
 - Goal-setting theory: The theory that specific, challenging goals improve performance when accepted (https://getgradify.com/terms/goal-setting-theory/)
 - Golden ratio: The proportion of about 1.618 to 1, in which the whole is to the larger part as the larger part is to the smaller (https://getgradify.com/terms/golden-ratio/)
 - Goodwill: The value of a business as a whole in excess of the fair value of its separable net assets (https://getgradify.com/terms/goodwill/)

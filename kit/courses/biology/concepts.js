@@ -115,6 +115,7 @@ export const CONCEPTS = {
     "u14/Statistics and visualisation": [MD],
     "u14/Research practice and integrity": [DE, ETH],
     // School 15: GCSE Biology (lessons written at GCSE level, reached through qualification tracks)
+    "u15/Biological molecules": ["u15/Organisation"],   // AQA A level 3.1: builds on the GCSE food tests and digestive enzymes
     "u15/Cells": [CELLS],   // AQA A level 3.2
     "u15/Cell biology": [CELLS],
     "u15/Organisation": ["u15/Cell biology"],
