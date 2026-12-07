@@ -635,3 +635,46 @@ export function dayPulse({ hour = 12, done = 0, total = 0, perfect = false, left
   if (hour < 17) return `${n} to go this afternoon${first ? `: ${left.slice(0, 2).map((x) => x.toLowerCase()).join(", ")}` : ""}.`;
   return streak && !todayIn ? `Evening: one dot, even a floor, keeps your ${streak}-day streak.` : `Evening: ${n} left. The floors count in full.`;
 }
+
+// ---------- ease round ----------
+// consistency over a rolling window: the share of habits checked in on each day, averaged over the days before
+// today (today is still going), against the window before it. dayShare(d) gives 0..1, or null for a day with nothing
+// to do (paused, before the first habit), which is left out rather than counted as a miss.
+export function rollingConsistency(dayShare, { now = Date.now(), days = 30 } = {}) {
+  const avg = (from) => { let s = 0, n = 0; for (let i = from; i < from + days; i++) { const v = dayShare(dayKey(now - i * DAY)); if (v == null) continue; s += Math.max(0, Math.min(1, v)); n++; } return n >= Math.min(7, days) ? s / n : null; };
+  const cur = avg(1), prev = avg(1 + days);
+  if (cur == null) return null;
+  const pct = Math.round(cur * 100);
+  return { pct, prev: prev == null ? null : Math.round(prev * 100), delta: prev == null ? null : pct - Math.round(prev * 100) };
+}
+
+// calendar events that look like a habit: "Gym" finds Workout, "Revision: maths" finds Study hours. Returns one
+// find a habit at most, with the value to log (hours habits get the booked time, capped by their options)
+const SYN = { workout: ["gym", "workout", "run", "running", "swim", "yoga", "pilates", "training", "football", "netball", "climb", "cycle", "spin"], hours: ["study", "revision", "revise", "lecture", "seminar", "tutorial", "lesson", "homework", "library", "lab"], read: ["read", "reading", "book club"], meditate: ["meditate", "meditation", "mindful"], walk: ["walk", "hike"] };
+const words = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(/\s+/).filter(Boolean);
+export function calendarFinds(habits = [], events = [], { now = Date.now() } = {}) {
+  const out = [];
+  for (const h of habits) {
+    if (h.sensitive || h.done || !h.options?.length) continue;
+    const own = words(h.name).filter((w) => w.length >= 4), keys = [...own, ...(SYN[h.id] || [])];
+    const hits = events.filter((e) => e.end <= now && keys.some((k) => (` ${words(e.title).join(" ")} `).includes(` ${k} `)));
+    if (!hits.length) continue;
+    const mins = hits.reduce((a, e) => a + Math.max(0, (e.end - e.start) / 60000), 0);
+    const opts = h.options.map(([v]) => v).sort((a, b) => a - b);
+    let value = opts[0];
+    if (h.unit === "hour") { const hrs = mins / 60; value = opts.filter((v) => v <= hrs + 0.01).pop() ?? opts[0]; if (hrs < opts[0] * 0.5) continue; }
+    out.push({ id: h.id, name: h.name, value, mins: Math.round(mins), titles: hits.map((e) => e.title).slice(0, 2), key: hits.map((e) => `${e.start}`).join(",") });
+  }
+  return out;
+}
+
+// where focus breaks down: of the sessions that set a length, how often each length was finished, over the last weeks
+export function focusFriction(sessions = [], { now = Date.now(), days = 56, min = 3 } = {}) {
+  const from = now - days * DAY, by = new Map();
+  for (const s of sessions) { if (!s.pl || s.t < from) continue; const b = by.get(s.pl) || { pl: s.pl, n: 0, full: 0 }; b.n++; if (s.ok || s.m >= s.pl * 0.95) b.full++; by.set(s.pl, b); }
+  const rows = [...by.values()].filter((b) => b.n >= min).map((b) => ({ ...b, rate: Math.round((100 * b.full) / b.n) })).sort((a, b) => a.pl - b.pl);
+  if (!rows.length) return null;
+  const best = rows.slice().sort((a, b) => b.rate - a.rate || b.pl - a.pl)[0], worst = rows.slice().sort((a, b) => a.rate - b.rate)[0];
+  const line = rows.length > 1 && best.rate - worst.rate >= 20 ? `You finish ${best.rate}% of ${best.pl}-minute blocks and ${worst.rate}% of ${worst.pl}-minute ones. ${best.pl < worst.pl ? `Try two ${best.pl}s instead of one ${worst.pl}.` : `The longer block suits you.`}` : `You finish ${best.rate}% of the ${best.pl}-minute blocks you start.`;
+  return { rows, best, worst, line };
+}
