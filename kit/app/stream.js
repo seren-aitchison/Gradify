@@ -4,7 +4,7 @@
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
 import { confirmDestructive, openDrawer } from "../ui/overlay.js";
-import { cardHtml, profileHtml, CLUBS, avatar, streamCss, adoptHabit, liveHtml, slipHtml, spotlightHtml, stampsHtml } from "../game/stream.js";
+import { cardHtml, profileHtml, CLUBS, avatar, streamCss, adoptHabit, liveHtml, slipHtml, spotlightHtml, stampsHtml, seasonHtml, mosaicHtml, withPacer, PACES } from "../game/stream.js";
 import { TRACKERS } from "../game/dots.js";
 // a card-shaped placeholder while the stream loads (no spinner, no layout jump)
 const skel = (n = 3) => `<div class="st-skels" aria-busy="true" aria-label="Loading">${Array.from({ length: n }, () => `<div class="st-card st-skel"><i class="a"></i><i class="l w60"></i><i class="l w40"></i><i class="b"></i></div>`).join("")}</div>`;
@@ -91,20 +91,23 @@ export async function renderStream(C) {
       draw();
     });
   }
+  // the Pacer: a steady rabbit on the weekly board (3, 5 or 7 days a week, or none), chosen on this device
+  const PACE = "gradify.stream.pacer";
+  const pacerPace = () => { const v = read(PACE); return typeof v === "number" && (v === 0 || PACES.includes(v)) ? v : 5; };
   async function clubHead() {
     if (!scope.startsWith("club:")) { club.innerHTML = ""; return; }
     const slug = scope.slice(5), [, name, ic] = CLUBS.find(([k]) => k === slug) || [];
     const [{ data: mine }, { data: board }, spot, weeks] = await Promise.all([C.db.from("dot_club_members").select("club").eq("club", slug), C.db.rpc("dot_club_board", { p_club: slug, p_verified: verified }),
       C.db.rpc("dot_club_spotlight", { p_club: slug }), C.db.rpc("dot_club_weeks", { p_club: slug })]);
-    const joined = (mine || []).length > 0, top = (board || []).filter((r) => r.days_week || r.days_90 || r.me).slice(0, 10);
+    const joined = (mine || []).length > 0, pace = pacerPace(), top = withPacer((board || []).filter((r) => r.days_week || r.days_90 || r.me).slice(0, 10), pace);
     // the 90-day pillars: the three most consistent members over the last 90 days
     const pillars = [...(board || [])].filter((r) => r.days_90 > 0).sort((a, b) => b.days_90 - a.days_90).slice(0, 3);
     club.innerHTML = `<article class="st-clubc"><header><span class="st-hab">${icon(ic)}</span><div><h3>${esc(name)}</h3><small>${joined ? "You're in" : "Days, not hours"} · ${(board || []).length} on the board · resets every Monday</small></div>
       <button type="button" class="btn ${joined ? "btn-ghost" : "btn-light"} lg btn-sm" data-join="${joined ? "leave" : "join"}"><span>${joined ? "Leave" : "Join the club"}</span></button></header>
-      ${weeks.error ? "" : stampsHtml(weeks.data || [])}${spot.error ? "" : spotlightHtml(spot.data || [])}
+      ${weeks.error ? "" : `${seasonHtml(weeks.data || [])}${stampsHtml(weeks.data || [])}${mosaicHtml(weeks.data || [], { club: slug })}`}${spot.error ? "" : spotlightHtml(spot.data || [])}
       ${pillars.length ? `<div class="st-pillars"><h4>${icon("award")}90-day pillars</h4><ol>${pillars.map((r, i) => `<li>${avatar(r.user_id, r.display_name)}<span><b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><small>${i === 0 ? "Pillar · " : ""}${r.days_90} of 90 days</small></span></li>`).join("")}</ol></div>` : ""}
-      <div class="st-bhead"><h4>This week</h4><div class="seg-chips st-vseg" role="group" aria-label="Which days count"><button type="button" class="chip" data-verified="0" aria-pressed="${!verified}">All days</button><button type="button" class="chip" data-verified="1" aria-pressed="${verified}">${icon("check")}Verified only</button></div></div>
-      ${top.length ? `<ol class="st-board">${top.map((r, i) => `<li class="${r.me ? "me" : ""}"><span class="st-rank">${i + 1}</span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>`).join("")}</ol>`
+      <div class="st-bhead"><h4>This week</h4><div class="seg-chips st-pseg" role="group" aria-label="The Pacer's pace">${[...PACES, 0].map((p) => `<button type="button" class="chip" data-pace="${p}" aria-pressed="${p === pace}">${p ? `${p}/wk` : "No pacer"}</button>`).join("")}</div><div class="seg-chips st-vseg" role="group" aria-label="Which days count"><button type="button" class="chip" data-verified="0" aria-pressed="${!verified}">All days</button><button type="button" class="chip" data-verified="1" aria-pressed="${verified}">${icon("check")}Verified only</button></div></div>
+      ${top.length ? `<ol class="st-board">${top.map((r, i) => r.pacer ? `<li class="st-pacer"><span class="st-rank">${icon("route")}</span><span class="st-pav" aria-hidden="true">${icon("flame")}</span><b>Pacer<small>${r.pace} days a week, steady</small></b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>` : `<li class="${r.me ? "me" : ""}"><span class="st-rank">${i + 1 - top.slice(0, i).filter((x) => x.pacer).length}</span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>`).join("")}</ol>`
         : `<p class="sub">${verified ? "No verified days this week yet. A post is verified when Gradify activity, like a lesson or a review, backs it up." : joined ? "No one has posted to this club this week. Post a check-in and you're top." : "Join to show on this week's board. It counts days, not hours, so everyone can be on top."}</p>`}</article>`;
   }
   const go = (s) => { scope = s; write(SCOPE, s); rows = []; list.innerHTML = skel(); draw(); load(); clubHead(); };
@@ -182,6 +185,7 @@ export async function renderStream(C) {
       return;
     }
     const v = e.target.closest("[data-verified]"); if (v) { verified = v.dataset.verified === "1"; clubHead(); return; }
+    const pc = e.target.closest("[data-pace]"); if (pc) { write(PACE, Number(pc.dataset.pace)); clubHead(); return; }
     if (e.target.closest("[data-starter-x]")) { write(STARTER, true); drawStarter(); return; }
     const st = e.target.closest("[data-starter]");
     if (st) {
