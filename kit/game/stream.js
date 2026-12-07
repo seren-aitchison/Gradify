@@ -166,15 +166,17 @@ export function lifeShape(list, { now = Date.now(), days = 90 } = {}) {
 }
 
 /** the "Studying now" strip at the top of the stream: friends in a study session right now (rows from dot_live_now) */
-export function liveHtml(rows = [], { now = Date.now(), cheers = null } = {}) {
+export function liveHtml(rows = [], { now = Date.now(), cheers = null, total = 0 } = {}) {
   const others = rows.filter((r) => !r.me), me = rows.find((r) => r.me);
-  if (!others.length && !me) return "";
+  // everyone in a session right now (dot_live_session_count): a number only, and only from five up
+  const all = total >= 5 ? `<span class="st-ltotal">${icon("globe")}${total.toLocaleString("en-GB")} studying on Gradify right now</span>` : "";
+  if (!others.length && !me) return all ? `<section class="st-live st-live0" aria-label="Studying now"><span class="st-lhead"><i class="st-pulse" aria-hidden="true"></i><b>Studying now</b></span>${all}</section>` : "";
   const mins = (r) => Math.max(1, Math.round((now - new Date(r.started_at).getTime()) / 60000));
   // cheers (the third migration): a button on each friend's row, a count on your own; nothing until it's there
   const ch = (r) => cheers?.get(r.user_id) || { cheers: 0, cheered: false };
   const tail = (r) => !cheers ? "" : r.me ? (ch(r).cheers ? `<span class="st-cheers">${icon("flame")}${ch(r).cheers} cheer${ch(r).cheers === 1 ? "" : "s"}</span>` : "")
     : `<button type="button" class="st-cheer" data-cheer="${esc(r.user_id)}" ${ch(r).cheered ? "disabled" : ""} aria-label="${esc(ch(r).cheered ? `You cheered ${r.display_name}` : `Cheer ${r.display_name} on`)}">${icon("flame")}<span>${ch(r).cheered ? "Cheered" : "Cheer"}</span></button>`;
-  return `<section class="st-live" aria-label="Studying now"><span class="st-lhead"><i class="st-pulse" aria-hidden="true"></i><b>Studying now</b><small>${others.length ? `${others.length} friend${others.length === 1 ? "" : "s"}` : "Just you so far"}</small></span>
+  return `<section class="st-live" aria-label="Studying now"><span class="st-lhead"><i class="st-pulse" aria-hidden="true"></i><b>Studying now</b><small>${others.length ? `${others.length} friend${others.length === 1 ? "" : "s"}` : "Just you so far"}</small></span>${all}
     <ul>${[...(me ? [me] : []), ...others].map((r) => `<li${r.me ? ` class="me"` : ""}>${avatar(r.user_id, r.display_name)}<span><b>${r.me ? "You" : esc(r.display_name)}</b><small>${r.what ? `${esc(r.what)} · ` : ""}${mins(r)} min</small></span>${tail(r)}</li>`).join("")}</ul></section>`;
 }
 

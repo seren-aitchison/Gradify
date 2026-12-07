@@ -103,6 +103,15 @@ test("studying now: you first, friends after, names escaped, nothing when no one
   assert.ok(h.includes("Vectors · 12 min"));
 });
 
+test("studying now: the everyone count shows from five up, as a number only", async () => {
+  const { liveHtml } = await import("../kit/game/stream.js");
+  assert.equal(liveHtml([], { total: 4 }), "");
+  assert.match(liveHtml([], { total: 1234 }), /1,234 studying on Gradify right now/);
+  const at = new Date().toISOString();
+  assert.ok(!liveHtml([{ user_id: "a", display_name: "Ann", started_at: at, me: true }], { total: 3 }).includes("studying on Gradify"));
+  assert.ok(liveHtml([{ user_id: "a", display_name: "Ann", started_at: at, me: true }], { total: 12 }).includes("12 studying on Gradify"));
+});
+
 test("club blocks: six-week seasons and four-week mosaics from the year's first Monday", async () => {
   const { blockOf, seasonHtml, mosaicOf, emblemArt } = await import("../kit/game/stream.js");
   const s = blockOf(new Date(2026, 11, 7, 12).getTime(), 6);

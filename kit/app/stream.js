@@ -40,9 +40,9 @@ export async function renderStream(C) {
   // friends in a study session right now (kit/game/live.js); quietly nothing if the table isn't there yet
   const liveBox = C.body.querySelector(".st-livebox"), drawLive = async () => {
     if (!liveBox.isConnected) return clearInterval(liveTick);
-    const [{ data, error }, ch] = await Promise.all([C.db.rpc("dot_live_now"), C.db.rpc("dot_live_cheers_now")]);
+    const [{ data, error }, ch, ct] = await Promise.all([C.db.rpc("dot_live_now"), C.db.rpc("dot_live_cheers_now"), C.db.rpc("dot_live_session_count")]);
     const cheers = ch.error ? null : new Map((ch.data || []).map((r) => [r.user_id, r]));
-    liveBox.innerHTML = error ? "" : liveHtml(data || [], { cheers });
+    liveBox.innerHTML = error ? "" : liveHtml(data || [], { cheers, total: ct.error ? 0 : Number(ct.data) || 0 });
   };
   // slipstreams open to you right now (the third migration): quietly nothing until it's there
   const slipBox = C.body.querySelector(".st-slipbox"), drawSlip = async () => {
@@ -96,6 +96,9 @@ export async function renderStream(C) {
   // the Pacer: a steady rabbit on the weekly board (3, 5 or 7 days a week, or none), chosen on this device
   const PACE = "gradify.stream.pacer";
   const pacerPace = () => { const v = read(PACE); return typeof v === "number" && (v === 0 || PACES.includes(v)) ? v : 5; };
+  // inside a club, three tabs instead of one long scroll: the week's board, the season, and the people
+  const CTABS = [["week", "This week", "calendar"], ["season", "Season", "trophy"], ["people", "People", "people"]];
+  let clubTab = "week";
   async function clubHead() {
     if (!scope.startsWith("club:")) { club.innerHTML = ""; return; }
     const slug = scope.slice(5), [, name, ic] = CLUBS.find(([k]) => k === slug) || [];
@@ -113,13 +116,19 @@ export async function renderStream(C) {
     const pillars = [...(board || [])].filter((r) => r.days_90 > 0).sort((a, b) => b.days_90 - a.days_90).slice(0, 3);
     club.innerHTML = `<article class="st-clubc"><header><span class="st-hab">${icon(ic)}</span><div><h3>${esc(name)}</h3><small>${joined ? "You're in" : "Days, not hours"} · ${(board || []).length} on the board · resets every Monday</small></div>
       <button type="button" class="btn ${joined ? "btn-ghost" : "btn-light"} lg btn-sm" data-join="${joined ? "leave" : "join"}"><span>${joined ? "Leave" : "Join the club"}</span></button></header>
+      <div class="st-ctabs" role="tablist" aria-label="${esc(name)}">${CTABS.map(([k, l, ic2]) => `<button type="button" role="tab" id="st-ct-${k}" aria-controls="st-cp-${k}" aria-selected="${clubTab === k}" tabindex="${clubTab === k ? 0 : -1}" data-ctab="${k}">${icon(ic2)}${l}</button>`).join("")}</div>
+      <div class="st-cpanel" role="tabpanel" id="st-cp-week" aria-labelledby="st-ct-week" ${clubTab === "week" ? "" : "hidden"}>
       ${sessionHtml(sess, { members: sc.data?.[0]?.members || 0, me: !!sc.data?.[0]?.me })}
-      ${shelfOn && joined && !shelfMine.error ? shelfHtml(slug, { mine: shelfNow, peers: shelfPeers.data || [], titles: (shelfTitles.data || []).filter((t) => !shelfNow || t.title.toLowerCase() !== shelfNow.title.toLowerCase()).slice(0, 6) }) : ""}
-      ${weeks.error ? "" : `${seasonHtml(weeks.data || [])}${stampsHtml(weeks.data || [])}${mosaicHtml(weeks.data || [], { club: slug })}`}${spot.error ? "" : spotlightHtml(spot.data || [])}${hall.error ? "" : hallHtml(hall.data || [])}
-      ${pillars.length ? `<div class="st-pillars"><h4>${icon("award")}90-day pillars</h4><ol>${pillars.map((r, i) => `<li>${avatar(r.user_id, r.display_name)}<span><b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><small>${i === 0 ? "Pillar · " : ""}${r.days_90} of 90 days</small></span></li>`).join("")}</ol></div>` : ""}
       <div class="st-bhead"><h4>This week</h4><div class="seg-chips st-pseg" role="group" aria-label="The Pacer's pace">${[...PACES, 0].map((p) => `<button type="button" class="chip" data-pace="${p}" aria-pressed="${p === pace}">${p ? `${p}/wk` : "No pacer"}</button>`).join("")}</div><div class="seg-chips st-vseg" role="group" aria-label="Which days count"><button type="button" class="chip" data-verified="0" aria-pressed="${!verified}">All days</button><button type="button" class="chip" data-verified="1" aria-pressed="${verified}">${icon("check")}Verified only</button></div></div>
       ${top.length ? `<ol class="st-board">${top.map((r, i) => r.pacer ? `<li class="st-pacer"><span class="st-rank">${icon("route")}</span><span class="st-pav" aria-hidden="true">${icon("flame")}</span><b>Pacer<small>${r.pace} days a week, steady</small></b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>` : `<li class="${r.me ? "me" : ""}"><span class="st-rank">${i + 1 - top.slice(0, i).filter((x) => x.pacer).length}</span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>`).join("")}</ol>`
-        : `<p class="sub">${verified ? "No verified days this week yet. A post is verified when Gradify activity, like a lesson or a review, backs it up." : joined ? "No one has posted to this club this week. Post a check-in and you're top." : "Join to show on this week's board. It counts days, not hours, so everyone can be on top."}</p>`}</article>`;
+        : `<p class="sub">${verified ? "No verified days this week yet. A post is verified when Gradify activity, like a lesson or a review, backs it up." : joined ? "No one has posted to this club this week. Post a check-in and you're top." : "Join to show on this week's board. It counts days, not hours, so everyone can be on top."}</p>`}</div>
+      <div class="st-cpanel" role="tabpanel" id="st-cp-season" aria-labelledby="st-ct-season" ${clubTab === "season" ? "" : "hidden"}>
+      ${weeks.error ? "" : `${seasonHtml(weeks.data || [])}${stampsHtml(weeks.data || [])}${mosaicHtml(weeks.data || [], { club: slug })}`}</div>
+      <div class="st-cpanel" role="tabpanel" id="st-cp-people" aria-labelledby="st-ct-people" ${clubTab === "people" ? "" : "hidden"}>
+      ${pillars.length ? `<div class="st-pillars"><h4>${icon("award")}90-day pillars</h4><ol>${pillars.map((r, i) => `<li>${avatar(r.user_id, r.display_name)}<span><b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><small>${i === 0 ? "Pillar · " : ""}${r.days_90} of 90 days</small></span></li>`).join("")}</ol></div>` : ""}
+      ${spot.error ? "" : spotlightHtml(spot.data || [])}${hall.error ? "" : hallHtml(hall.data || [])}
+      ${shelfOn && joined && !shelfMine.error ? shelfHtml(slug, { mine: shelfNow, peers: shelfPeers.data || [], titles: (shelfTitles.data || []).filter((t) => !shelfNow || t.title.toLowerCase() !== shelfNow.title.toLowerCase()).slice(0, 6) }) : ""}</div></article>`;
+    for (const p of club.querySelectorAll(".st-cpanel")) if (!p.children.length) p.innerHTML = `<p class="sub">${p.id === "st-cp-season" ? "The season starts showing once the club has a week of days together." : "Pillars, comebacks and the shelf show up here as the club fills in."}</p>`;
   }
   // duels and accountability partners, with friends (shown on Following); quietly nothing before the migration
   let shelfNow = null;
@@ -181,6 +190,17 @@ export async function renderStream(C) {
     const r = e.target.closest("[data-shelfp]"); if (!r || !scope.startsWith("club:")) return;
     const { error } = await C.db.from("dot_shelf").update({ progress: Number(r.value) }).eq("club", scope.slice(5)).eq("user_id", C.me.user_id);
     if (error) say(error.message); else clubHead();
+  });
+  function setClubTab(k, focus = false) {
+    clubTab = k;
+    club.querySelectorAll("[data-ctab]").forEach((b) => { const on = b.dataset.ctab === k; b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1; if (on && focus) b.focus(); });
+    club.querySelectorAll(".st-cpanel").forEach((p) => { p.hidden = p.id !== `st-cp-${k}`; });
+  }
+  club.addEventListener("keydown", (e) => {
+    const t = e.target.closest?.("[data-ctab]"); if (!t || !["ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key)) return;
+    const ks = CTABS.map(([k]) => k), i = ks.indexOf(t.dataset.ctab);
+    const n = e.key === "Home" ? 0 : e.key === "End" ? ks.length - 1 : (i + (e.key === "ArrowRight" ? 1 : -1) + ks.length) % ks.length;
+    e.preventDefault(); setClubTab(ks[n], true);
   });
   const go = (s) => { scope = s; write(SCOPE, s); rows = []; list.innerHTML = skel(); draw(); load(); clubHead(); drawDuo(); };
 
@@ -280,6 +300,7 @@ export async function renderStream(C) {
     }
     if (e.target.closest("[data-shelfset]")) { setShelf(scope.slice(5)); return; }
     const sp = e.target.closest("[data-shelfpick]"); if (sp) { setShelf(scope.slice(5), { title: sp.dataset.shelfpick, kind: sp.dataset.kind }); return; }
+    const ct = e.target.closest("[data-ctab]"); if (ct) { setClubTab(ct.dataset.ctab); return; }
     const v = e.target.closest("[data-verified]"); if (v) { verified = v.dataset.verified === "1"; clubHead(); return; }
     const pc = e.target.closest("[data-pace]"); if (pc) { write(PACE, Number(pc.dataset.pace)); clubHead(); return; }
     if (e.target.closest("[data-starter-x]")) { write(STARTER, true); drawStarter(); return; }
