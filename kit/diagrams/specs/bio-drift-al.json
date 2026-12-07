@@ -1,0 +1,28 @@
+{
+ "id": "bio-drift-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Speciation and genetic drift",
+ "title": "Genetic drift in large and small populations",
+ "caption": "In a large population the brown allele stays near 50% by chance. In a small population chance alone takes it from 50% to 70% to 100%, so the yellow allele is lost.",
+ "alt": "Two panels of three jars. Large population: each jar holds many brown and yellow beads, about half brown. Small population: jars of ten beads with five, seven and then ten brown, the last jar outlined in red.",
+ "description": [
+  "Large population.",
+  "Small population.",
+  "Allele lost."
+ ],
+ "template": "driftAL",
+ "labels": [
+  "large population",
+  "small population",
+  "allele lost"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "smallChanges",
+   "text": "chance alone"
+  }
+ ]
+}

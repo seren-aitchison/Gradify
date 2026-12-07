@@ -1,0 +1,98 @@
+{
+ "id": "bio-countercurrent-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Gas exchange in fish",
+ "title": "Counter-current flow keeps a gradient",
+ "caption": "With blood and water flowing in opposite directions, blood meets water that always has a little more oxygen than it does, so oxygen diffuses into the blood along the whole length of the lamella. Illustrative values.",
+ "alt": "Two parallel straight lines of oxygen saturation against distance along the lamella: the water line is always just above the blood line.",
+ "description": [
+  "The horizontal axis is distance along the lamella, from where water enters.",
+  "Water's oxygen saturation falls from 100% to 20% as it passes along.",
+  "Blood, flowing the other way, rises from 10% to 90%.",
+  "At every point the water has more oxygen than the blood, so the concentration gradient is kept all along the lamella."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   100
+  ],
+  "y": [
+   0,
+   105
+  ]
+ },
+ "ticks": [
+  [
+   20,
+   40,
+   60,
+   80,
+   100
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "distance along lamella (water enters at 0)",
+  "% saturation with oxygen"
+ ],
+ "curves": [
+  {
+   "expr": "100-0.8*x",
+   "colour": "a1",
+   "label": "water",
+   "labelAt": [
+    30,
+    84
+   ]
+  },
+  {
+   "expr": "90-0.8*x",
+   "colour": "a2",
+   "label": "blood (flows ←)",
+   "labelAt": [
+    50,
+    26
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "order",
+   "a": "100-0.8*x",
+   "b": "90-0.8*x",
+   "x": 5,
+   "rel": ">",
+   "name": "water has more oxygen than blood where the water enters"
+  },
+  {
+   "type": "order",
+   "a": "100-0.8*x",
+   "b": "90-0.8*x",
+   "x": 95,
+   "rel": ">",
+   "name": "water still has more oxygen than blood where the water leaves"
+  },
+  {
+   "type": "value",
+   "expr": "90-0.8*x",
+   "x": 0,
+   "between": [
+    85,
+    95
+   ],
+   "name": "blood leaving the lamella is about 90% saturated"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "bio-conservation-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Succession and the conservation of habitats",
+ "title": "Managing succession to conserve heathland",
+ "caption": "Grazing by sheep and controlled burning stop trees taking over, so the heathland stays open. Left alone, succession turns it into woodland.",
+ "alt": "Two panels: heather with two sheep and a small fire, labelled managed: stays heathland; and tall trees with a few heather plants, labelled unmanaged: succession to woodland.",
+ "description": [
+  "Heathland.",
+  "Grazing.",
+  "Controlled burning."
+ ],
+ "template": "conservationAL",
+ "labels": [
+  "heathland",
+  "grazing",
+  "controlled burning"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "held",
+   "text": "stays open"
+  }
+ ]
+}

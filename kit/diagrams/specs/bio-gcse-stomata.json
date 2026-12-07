@@ -22,5 +22,12 @@
    "id": "openWider",
    "text": "the open stoma is many times wider than the closed one"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Gas exchange in leaves and xerophytes"
+  }
  ]
 }

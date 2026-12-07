@@ -50,10 +50,11 @@ export function ambient(kind = "brown", { volume = 0.18 } = {}) {
 }
 
 // ---------- swipes on Today's rows ----------
-/** what a horizontal drag of dx on a row w wide means: "full" past 45% right, "floor" from 18%, "later" past 22% left */
+/** what a horizontal drag of dx on a row w wide means: "full" past 45% right, "floor" from 18%, "later" past 22% left,
+ *  "focus" past 55% left (a focus block on it) */
 export function swipeIntent(dx = 0, w = 300) {
   const f = dx / Math.max(1, w);
-  return f >= 0.45 ? "full" : f >= 0.18 ? "floor" : f <= -0.22 ? "later" : null;
+  return f >= 0.45 ? "full" : f >= 0.18 ? "floor" : f <= -0.55 ? "focus" : f <= -0.22 ? "later" : null;
 }
 /** follow a pointer across rows in root that match sel; onSwipe(row, intent). Vertical scrolling is left alone. */
 export function bindSwipes(root, sel, onSwipe) {
@@ -110,6 +111,41 @@ export function bindLoupe(root, sel, { label = (d) => d, hold = 320, span = 4 } 
     draw(e.clientX, e.clientY);
   });
   // while the loupe is up, the finger drags it, not the page
+  root.addEventListener("touchmove", (e) => { if (on) e.preventDefault(); }, { passive: false });
+  root.addEventListener("pointerup", stop); root.addEventListener("pointercancel", stop);
+  root.addEventListener("contextmenu", (e) => { if (on || timer) e.preventDefault(); });
+  root.addEventListener("click", (e) => { if (swallow && e.target.closest(sel)) { e.stopPropagation(); e.preventDefault(); swallow = false; } }, true);
+}
+
+// ---------- peek: press and hold any dot strip, then slide; a pill follows with the day under your finger ----------
+/** root: where to listen; sel: the strips ([data-peek]); a cell is any child with a title or an aria-label. The same
+ *  everywhere: a tap still opens the cell, a hold starts the peek, each new cell gives a tiny haptic tick, letting go
+ *  opens nothing. */
+export function bindPeek(root, sel, { hold = 300 } = {}) {
+  let timer = null, on = false, pill = null, cur = null, x0 = 0, y0 = 0, id = null, swallow = false;
+  const cellAt = (x, y) => { const e = document.elementFromPoint(x, y); const s = e?.closest?.(sel); if (!s) return null; const c = e.closest("[title], [aria-label]"); return c && s.contains(c) && c !== s ? c : null; };
+  const draw = (x, y) => {
+    if (pill) { pill.style.left = `${x}px`; pill.style.top = `${y}px`; }
+    const c = cellAt(x, y); if (!c || c === cur) return;
+    cur?.classList.remove("peeked"); cur = c; c.classList.add("peeked"); try { navigator.vibrate?.(3); } catch { /* fine */ }
+    pill.textContent = c.getAttribute("title") || c.getAttribute("aria-label");
+  };
+  const stop = () => { clearTimeout(timer); timer = null; if (on) { on = false; pill?.remove(); pill = null; cur?.classList.remove("peeked"); cur = null; document.documentElement.classList.remove("dt-peeking"); } id = null; };
+  root.addEventListener("pointerdown", (e) => {
+    if (e.pointerType === "mouse" || !e.target.closest(sel)) return;
+    x0 = e.clientX; y0 = e.clientY; id = e.pointerId; swallow = false;
+    timer = setTimeout(() => {
+      on = true; swallow = true; document.documentElement.classList.add("dt-peeking");
+      pill = document.createElement("div"); pill.className = "dt-peek"; pill.setAttribute("aria-hidden", "true");
+      const host = root.closest?.(".dt-board, .dt-sheet") || root; pill.style.cssText = host.style?.cssText || ""; pill.dataset.dark = host.dataset?.dark || "";
+      document.body.append(pill); draw(x0, y0);
+    }, hold);
+  });
+  root.addEventListener("pointermove", (e) => {
+    if (e.pointerId !== id) return;
+    if (!on) { if (Math.hypot(e.clientX - x0, e.clientY - y0) > 8) stop(); return; }
+    draw(e.clientX, e.clientY);
+  });
   root.addEventListener("touchmove", (e) => { if (on) e.preventDefault(); }, { passive: false });
   root.addEventListener("pointerup", stop); root.addEventListener("pointercancel", stop);
   root.addEventListener("contextmenu", (e) => { if (on || timer) e.preventDefault(); });

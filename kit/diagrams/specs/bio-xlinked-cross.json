@@ -57,5 +57,12 @@
    "phenotype": "haemophiliac male",
    "value": 0.25
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Sex linkage and X-linked disorders"
+  }
  ]
 }

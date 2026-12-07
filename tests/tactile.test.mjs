@@ -22,7 +22,7 @@ test("the chime climbs the pentatonic scale an octave at a time, and stops climb
 });
 
 test("swipes: right for the full dot, a shorter right for the floor, left for later", () => {
-  assert.equal(swipeIntent(150, 300), "full"); assert.equal(swipeIntent(60, 300), "floor"); assert.equal(swipeIntent(-70, 300), "later"); assert.equal(swipeIntent(20, 300), null);
+  assert.equal(swipeIntent(150, 300), "full"); assert.equal(swipeIntent(60, 300), "floor"); assert.equal(swipeIntent(-70, 300), "later"); assert.equal(swipeIntent(-180, 300), "focus"); assert.equal(swipeIntent(20, 300), null);
 });
 
 test("the mixer reads the old one-sound setting, and app icons unlock from milestones", async () => {

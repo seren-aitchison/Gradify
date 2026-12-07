@@ -33,5 +33,12 @@
    "id": "polarBlocked",
    "text": "polar and charged particles are blocked"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Gas exchange in single-celled organisms and insects"
+  }
  ]
 }

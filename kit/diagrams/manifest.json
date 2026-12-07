@@ -24766,7 +24766,13 @@
   ],
   "course": "biology",
   "lesson": "Codominance",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Genotype, phenotype and monohybrid inheritance"
+   }
+  ],
   "renderer": "cross",
   "status": "validated",
   "review": null,
@@ -24779,6 +24785,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Genotype, phenotype and monohybrid inheritance",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -26281,6 +26292,11 @@
     "course": "biology",
     "unit": "u04",
     "lesson": "Recombination"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Autosomal linkage and epistasis"
    }
   ],
   "renderer": "crossover",
@@ -26300,6 +26316,11 @@
     "name": "also placed in biology: Recombination",
     "ok": true,
     "detail": "kit/courses/biology/notes/u04.js"
+   },
+   {
+    "name": "also placed in biology: Autosomal linkage and epistasis",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -26468,7 +26489,13 @@
   ],
   "course": "biology",
   "lesson": "Dihybrid crosses",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Dihybrid crosses and independent assortment"
+   }
+  ],
   "renderer": "cross",
   "status": "validated",
   "review": null,
@@ -26481,6 +26508,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Dihybrid crosses and independent assortment",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -27284,7 +27316,13 @@
   ],
   "course": "biology",
   "lesson": "Genetic drift",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Speciation and genetic drift"
+   }
+  ],
   "renderer": "drift",
   "status": "validated",
   "review": null,
@@ -27297,6 +27335,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Speciation and genetic drift",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -27577,6 +27620,11 @@
     "course": "biology",
     "unit": "u06",
     "lesson": "Population genetics"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Populations, gene pools and the Hardy–Weinberg principle"
    }
   ],
   "renderer": "graph",
@@ -27596,6 +27644,11 @@
     "name": "also placed in biology: Population genetics",
     "ok": true,
     "detail": "kit/courses/biology/notes/u06.js"
+   },
+   {
+    "name": "also placed in biology: Populations, gene pools and the Hardy–Weinberg principle",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -28593,7 +28646,13 @@
   ],
   "course": "biology",
   "lesson": "Monohybrid crosses",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Genotype, phenotype and monohybrid inheritance"
+   }
+  ],
   "renderer": "cross",
   "status": "validated",
   "review": null,
@@ -28606,6 +28665,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Genotype, phenotype and monohybrid inheritance",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -29352,7 +29416,13 @@
   ],
   "course": "biology",
   "lesson": "Pedigree analysis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Sex linkage and X-linked disorders"
+   }
+  ],
   "renderer": "pedigree",
   "status": "validated",
   "review": null,
@@ -29365,6 +29435,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Sex linkage and X-linked disorders",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -30540,7 +30615,13 @@
   ],
   "course": "biology",
   "lesson": "Natural selection",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Variation, natural selection and types of selection"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -30553,6 +30634,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Variation, natural selection and types of selection",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -30759,7 +30845,13 @@
   ],
   "course": "biology",
   "lesson": "Diffusion",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Surface area to volume ratio and exchange"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -30772,6 +30864,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Surface area to volume ratio and exchange",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -31414,7 +31511,13 @@
   ],
   "course": "biology",
   "lesson": "Sex-linked inheritance",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Sex linkage and X-linked disorders"
+   }
+  ],
   "renderer": "cross",
   "status": "validated",
   "review": null,
@@ -31427,6 +31530,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Sex linkage and X-linked disorders",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -40990,7 +41098,13 @@
   ],
   "course": "biology",
   "lesson": "Respiratory system",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The human gas exchange system"
+   }
+  ],
   "renderer": "tract",
   "status": "validated",
   "review": null,
@@ -41003,6 +41117,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: The human gas exchange system",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -79521,7 +79640,13 @@
   ],
   "course": "biology",
   "lesson": "Diffusion and exchange surfaces",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Surface area to volume ratio and exchange"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -79534,6 +79659,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Surface area to volume ratio and exchange",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -80532,7 +80662,18 @@
   ],
   "course": "biology",
   "lesson": "The heart and lungs",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The human gas exchange system"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Ventilation of the lungs"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -80545,6 +80686,16 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: The human gas exchange system",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Ventilation of the lungs",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -82501,7 +82652,13 @@
   ],
   "course": "biology",
   "lesson": "Risk factors and non-communicable diseases",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Lung disease and risk factors"
+   }
+  ],
   "renderer": "scatter",
   "status": "validated",
   "review": null,
@@ -82514,6 +82671,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Lung disease and risk factors",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -83145,7 +83307,13 @@
   ],
   "course": "biology",
   "lesson": "Plant tissues and the leaf",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Gas exchange in leaves and xerophytes"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -83158,6 +83326,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Gas exchange in leaves and xerophytes",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -83357,7 +83530,13 @@
   ],
   "course": "biology",
   "lesson": "Plant tissues and the leaf",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Gas exchange in leaves and xerophytes"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -83370,6 +83549,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Gas exchange in leaves and xerophytes",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -95953,6 +96137,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Abiotic and biotic factors"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Ecosystems, niches and carrying capacity"
    }
   ],
   "renderer": "anatomy",
@@ -95970,6 +96159,11 @@
    },
    {
     "name": "also placed in biology: Abiotic and biotic factors",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Ecosystems, niches and carrying capacity",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
    },
@@ -100301,7 +100495,13 @@
   ],
   "course": "biology",
   "lesson": "Diffusion, osmosis and water potential",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Gas exchange in single-celled organisms and insects"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -100314,6 +100514,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Gas exchange in single-celled organisms and insects",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -101870,7 +102075,13 @@
   ],
   "course": "biology",
   "lesson": "Biodiversity and the index of diversity",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Succession and the conservation of habitats"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -101883,6 +102094,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Succession and the conservation of habitats",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -109924,6 +110140,2932 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-alveolus-al": {
+  "title": "Gas exchange in an alveolus",
+  "caption": "Oxygen diffuses from the air in the alveolus, through the alveolar epithelium and the capillary endothelium, into the blood; carbon dioxide diffuses the other way. Both walls are a single layer of thin, flattened cells, so the diffusion path is very short.",
+  "alt": "A large air sac on the left with a thin pink wall; a capillary on the right with red blood cells. A blue arrow labelled O₂ points into the capillary; a grey arrow labelled CO₂ points out.",
+  "description": [
+   "Alveolus: an air sac.",
+   "Alveolar epithelium: one layer of thin, flattened cells.",
+   "Capillary endothelium: also one thin cell thick.",
+   "Red blood cells carry oxygen away, keeping the gradient steep."
+  ],
+  "course": "biology",
+  "lesson": "The human gas exchange system",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Lung disease and risk factors"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The human gas exchange system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: Lung disease and risk factors",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"alveolusAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the diffusion path is two thin cells",
+    "ok": true,
+    "detail": "shortPath"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-countercurrent-al": {
+  "title": "Counter-current flow keeps a gradient",
+  "caption": "With blood and water flowing in opposite directions, blood meets water that always has a little more oxygen than it does, so oxygen diffuses into the blood along the whole length of the lamella. Illustrative values.",
+  "alt": "Two parallel straight lines of oxygen saturation against distance along the lamella: the water line is always just above the blood line.",
+  "description": [
+   "The horizontal axis is distance along the lamella, from where water enters.",
+   "Water's oxygen saturation falls from 100% to 20% as it passes along.",
+   "Blood, flowing the other way, rises from 10% to 90%.",
+   "At every point the water has more oxygen than the blood, so the concentration gradient is kept all along the lamella."
+  ],
+  "course": "biology",
+  "lesson": "Gas exchange in fish",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Gas exchange in fish"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "water has more oxygen than blood where the water enters",
+    "ok": true,
+    "detail": "96 > 86"
+   },
+   {
+    "name": "water still has more oxygen than blood where the water leaves",
+    "ok": true,
+    "detail": "24 > 14"
+   },
+   {
+    "name": "blood leaving the lamella is about 90% saturated",
+    "ok": true,
+    "detail": "90-0.8*x at 0 = 90; expected 85–95"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-expiration-al": {
+  "title": "Breathing out",
+  "caption": "The diaphragm relaxes and domes upwards; the external intercostal muscles relax and, in forced breathing, the internal intercostal muscles contract, moving the ribcage down and in. The volume of the thoracic cavity decreases, the pressure rises above atmospheric, and air flows out.",
+  "alt": "Four numbered panels: a domed diaphragm under the ribs; the ribs moving down and in; a box growing smaller; lungs with an arrow of air going out.",
+  "description": [
+   "The diaphragm relaxes and domes upwards.",
+   "The internal intercostal muscles contract (the external ones relax), moving the ribcage down and in.",
+   "The volume of the thoracic cavity decreases and the pressure rises.",
+   "Air flows out of the lungs, down the pressure gradient."
+  ],
+  "course": "biology",
+  "lesson": "Ventilation of the lungs",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Ventilation of the lungs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_expirationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gills-al": {
+  "title": "Gill filaments and lamellae",
+  "caption": "Each gill arch carries many thin gill filaments, and each filament is covered in gill lamellae: a very large surface with capillaries close to the water. Blood in the lamellae flows in the opposite direction to the water passing over them.",
+  "alt": "Left: a curved gill arch with many red filaments. Right: one filament enlarged, with rows of lamellae above and below; blue arrows show water flowing right to left, and a red arrow shows blood flowing left to right.",
+  "description": [
+   "Gill filaments: thin plates attached to the gill arch.",
+   "Gill lamellae: many thin folds on each filament, giving a large surface area.",
+   "Water flow: over the lamellae in one direction.",
+   "Blood flow: through the lamellae in the opposite direction."
+  ],
+  "course": "biology",
+  "lesson": "Gas exchange in fish",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Gas exchange in fish"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"gillsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "blood and water flow in opposite directions",
+    "ok": true,
+    "detail": "counterCurrent"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-insect-water-al": {
+  "title": "Insects: gas exchange against water loss",
+  "caption": "Every opening that lets oxygen in also lets water vapour out. Insects limit water loss with a cuticle that lets little water through, spiracles that can close, and hairs around the spiracles.",
+  "alt": "A picture of an insect's abdomen with spiracles at the top, linked to pictures of: a thick cuticle; a spiracle open and closed; a spiracle ringed with hairs.",
+  "description": [
+   "Insects on land: spiracles let oxygen in, but water vapour out.",
+   "Impermeable cuticle: the exoskeleton lets little water through.",
+   "Spiracles close: valves shut them, so less water vapour is lost.",
+   "Hairs around spiracles: reduce water loss."
+  ],
+  "course": "biology",
+  "lesson": "Gas exchange in single-celled organisms and insects",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Gas exchange in single-celled organisms and insects"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_insectWaterAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-inspiration-al": {
+  "title": "Breathing in",
+  "caption": "The diaphragm contracts and flattens, and the external intercostal muscles contract, moving the ribcage up and out. The volume of the thoracic cavity increases, so the pressure falls below atmospheric pressure, and air flows in.",
+  "alt": "Four numbered panels: a flattened diaphragm under the ribs; the ribs moving up and out; a box growing larger; lungs with an arrow of air going in.",
+  "description": [
+   "The diaphragm contracts and flattens.",
+   "The external intercostal muscles contract, moving the ribcage up and out.",
+   "The volume of the thoracic cavity increases and the pressure falls.",
+   "Air flows into the lungs, down the pressure gradient."
+  ],
+  "course": "biology",
+  "lesson": "Ventilation of the lungs",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Ventilation of the lungs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_inspirationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-large-organisms-al": {
+  "title": "How larger organisms exchange enough",
+  "caption": "As an organism gets larger, its surface area to volume ratio falls, so its surface alone can't supply all its cells. Larger organisms are adapted with a flattened shape, specialised exchange surfaces, or a mass transport system.",
+  "alt": "A picture of a large and a small cube at the top, linked to pictures of: a flattened worm; lungs and gills; a heart and blood vessel.",
+  "description": [
+   "Surface area to volume ratio: falls as an organism gets bigger.",
+   "Flattened shape: keeps every cell close to the surface, as in a flatworm.",
+   "Specialised exchange surfaces: lungs and gills give a large surface.",
+   "Mass transport: a heart and blood vessels carry substances to and from the exchange surface."
+  ],
+  "course": "biology",
+  "lesson": "Surface area to volume ratio and exchange",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Surface area to volume ratio and exchange"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_largeOrganismsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-lung-disease-al": {
+  "title": "How lung diseases reduce gas exchange",
+  "caption": "In fibrosis, the lung tissue becomes stiff, so the lungs expand less easily. In emphysema, mostly caused by smoking, the alveolar walls are destroyed, so the surface area for gas exchange falls. In asthma, inflamed airways narrow, so less air moves in and out.",
+  "alt": "Lungs at the top, linked to pictures of: alveoli with stiff, thick-edged walls; a few large merged air sacs; an airway that narrows.",
+  "description": [
+   "Lung disease: reduces gas exchange or ventilation.",
+   "Fibrosis: the lung tissue becomes stiff.",
+   "Emphysema: alveolar walls destroyed, less surface area.",
+   "Asthma: inflamed airways narrow."
+  ],
+  "course": "biology",
+  "lesson": "Lung disease and risk factors",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Lung disease and risk factors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_lungDiseaseAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-parallel-flow-al": {
+  "title": "If blood and water flowed the same way",
+  "caption": "If blood flowed in the same direction as the water, the two would quickly reach the same oxygen concentration, about half-saturated, and diffusion would stop part-way along the lamella. Illustrative values.",
+  "alt": "Two curves of oxygen saturation against distance: water falls from 100% and blood rises from 0%, and they meet at about 50%.",
+  "description": [
+   "Water's oxygen saturation falls from 100%.",
+   "Blood, flowing the same way, rises from 0%.",
+   "The curves meet at about 50%: there is no gradient left, so diffusion stops.",
+   "So parallel flow would load the blood with far less oxygen than counter-current flow."
+  ],
+  "course": "biology",
+  "lesson": "Gas exchange in fish",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Gas exchange in fish"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "blood levels off at about 50% saturation",
+    "ok": true,
+    "detail": "50-50*exp(-x/20) at 100 = 49.66; expected 49–50"
+   },
+   {
+    "name": "water levels off at about 50%: no gradient remains",
+    "ok": true,
+    "detail": "50+50*exp(-x/20) at 100 = 50.34; expected 50–51"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-tracheal-system-al": {
+  "title": "The tracheal system of an insect",
+  "caption": "Air enters through spiracles in the body wall and passes along the tracheae, which branch into very fine tracheoles. The tracheoles reach right into the tissues, so oxygen diffuses directly into the respiring cells, such as muscle cells, over a very short distance.",
+  "alt": "An insect's body from the side, with round spiracles along the bottom. Blue tubes run up from each spiracle and join a long tube; fine branches spread from it and end at red muscle cells.",
+  "description": [
+   "Spiracles: openings in the body wall.",
+   "Tracheae: tubes carrying air into the body.",
+   "Tracheoles: fine, highly branched tubes reaching into the tissues.",
+   "Muscle cells: oxygen diffuses into them directly from the tracheoles."
+  ],
+  "course": "biology",
+  "lesson": "Gas exchange in single-celled organisms and insects",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Gas exchange in single-celled organisms and insects"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"trachealAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the tracheoles reach the respiring cells",
+    "ok": true,
+    "detail": "tracheolesReachCells"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-xerophyte-al": {
+  "title": "Xerophytes: limiting water loss",
+  "caption": "Xerophytes are plants adapted to dry places. A thick waxy cuticle, stomata sunken in pits, hairs and leaves reduced to spines all reduce water loss, while still letting carbon dioxide reach the mesophyll.",
+  "alt": "A cactus at the top, linked to pictures of: a thick waxy layer on a leaf surface; a stoma sunk in a pit; hairs on a leaf surface; a stem with spines.",
+  "description": [
+   "Xerophytes: plants of dry places.",
+   "Thick waxy cuticle: less evaporation from the surface.",
+   "Sunken stomata: set in pits below the leaf surface.",
+   "Hairs: block air flow across the leaf surface.",
+   "Spines: leaves reduced to spines, a small surface area."
+  ],
+  "course": "biology",
+  "lesson": "Gas exchange in leaves and xerophytes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Gas exchange in leaves and xerophytes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_xerophyteAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-allopatric-al": {
+  "title": "Allopatric speciation",
+  "caption": "A geographical barrier such as a river splits a population. Different selection pressures on each side change the gene pools until the two groups become new species that cannot interbreed.",
+  "alt": "Three panels: six green beetles together; a blue river dividing beetles, with a cloud on one side and sun on the other; and yellow beetles and blue beetles separated by a red cross.",
+  "description": [
+   "Geographical barrier.",
+   "Different selection pressures.",
+   "New species."
+  ],
+  "course": "biology",
+  "lesson": "Speciation and genetic drift",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Speciation and genetic drift"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"allopatricAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cannot interbreed",
+    "ok": true,
+    "detail": "noBreed"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-belt-transect-al": {
+  "title": "A belt transect from a wood into a field",
+  "caption": "Quadrats placed end to end along a tape measure form a belt transect. A light meter records light intensity at intervals, which rises from 8% in the wood to 85% in the field.",
+  "alt": "Two trees on the left and grass on the right, a yellow tape measure along the ground with a row of red quadrats touching end to end, a light meter above, and light readings of 8, 15, 40, 70 and 85% below.",
+  "description": [
+   "Tape measure.",
+   "Belt transect.",
+   "Light meter."
+  ],
+  "course": "biology",
+  "lesson": "Estimating population size and RP12",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Estimating population size and RP12"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"beltTransectAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "rises from 8% in the wood",
+    "ok": true,
+    "detail": "rises"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-carrying-capacity-al": {
+  "title": "Population growth and carrying capacity",
+  "caption": "With plenty of resources the population shows rapid growth. Limiting factors then slow it until numbers level off at the carrying capacity.",
+  "alt": "A graph of number against time: an S-shaped curve rising slowly, then steeply, then levelling off at a red dashed line, with small rabbits near the start and a box listing food, space, predators, disease and competition.",
+  "description": [
+   "Carrying capacity.",
+   "Rapid growth.",
+   "Limiting factors."
+  ],
+  "course": "biology",
+  "lesson": "Ecosystems, niches and carrying capacity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Ecosystems, niches and carrying capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"carryingCapacityAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "level off",
+    "ok": true,
+    "detail": "levels"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-chi-decision-al": {
+  "title": "Comparing χ² with the critical value",
+  "caption": "At 3 degrees of freedom and a probability of 0.05 the critical value is 7.82. A calculated value of 0.5 is smaller, so the null hypothesis is accepted: the difference is due to chance.",
+  "alt": "A number line of χ² values from 0 to 12, green up to a red dashed critical value at 7.82 and red beyond it, with a blue arrow at 0.5 in the green 'accept the null hypothesis' zone.",
+  "description": [
+   "Critical value.",
+   "Calculated value."
+  ],
+  "course": "biology",
+  "lesson": "The chi-squared test in genetics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The chi-squared test in genetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"chiDecisionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "accept the null hypothesis",
+    "ok": true,
+    "detail": "accept"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-chi-squared-al": {
+  "title": "Observed and expected numbers",
+  "caption": "For each phenotype the observed number (solid bar) is compared with the expected number (dashed bar). Here the differences are small, and χ² is about 0.5.",
+  "alt": "Four pairs of bars, solid observed and dashed expected, of 315 and 313, 108 and 104, 101 and 104, and 32 and 35, with a pea picture under each pair and the chi-squared formula below.",
+  "description": [
+   "Observed.",
+   "Expected."
+  ],
+  "course": "biology",
+  "lesson": "The chi-squared test in genetics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The chi-squared test in genetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"chiSquaredAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the differences are small",
+    "ok": true,
+    "detail": "close"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-codominance-al": {
+  "title": "Codominance in roan cattle",
+  "caption": "A red parent (CᴿCᴿ) crossed with a white parent (CᵂCᵂ) gives a roan calf (CᴿCᵂ). Both alleles are expressed, so the calf has a mix of red and white hairs.",
+  "alt": "A dark red cow and a white cow with a multiplication sign between them, and arrows to a pale reddish calf speckled with red and white hairs.",
+  "description": [
+   "Red parent.",
+   "White parent.",
+   "Roan calf."
+  ],
+  "course": "biology",
+  "lesson": "Genotype, phenotype and monohybrid inheritance",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genotype, phenotype and monohybrid inheritance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"codominanceAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "both alleles are expressed",
+    "ok": true,
+    "detail": "both"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-conservation-al": {
+  "title": "Managing succession to conserve heathland",
+  "caption": "Grazing by sheep and controlled burning stop trees taking over, so the heathland stays open. Left alone, succession turns it into woodland.",
+  "alt": "Two panels: heather with two sheep and a small fire, labelled managed: stays heathland; and tall trees with a few heather plants, labelled unmanaged: succession to woodland.",
+  "description": [
+   "Heathland.",
+   "Grazing.",
+   "Controlled burning."
+  ],
+  "course": "biology",
+  "lesson": "Succession and the conservation of habitats",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Succession and the conservation of habitats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"conservationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "stays open",
+    "ok": true,
+    "detail": "held"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-differential-survival-al": {
+  "title": "Differential survival and reproduction",
+  "caption": "Predation, disease and competition kill some individuals more than others. The survivors with advantageous alleles have more offspring, so those alleles become more frequent.",
+  "alt": "Four panels: a fox chasing a pale rabbit; a rabbit surrounded by bacteria; two rabbits facing a small patch of grass; and a group of dark rabbits with young.",
+  "description": [
+   "Predation.",
+   "Disease.",
+   "Competition.",
+   "More offspring."
+  ],
+  "course": "biology",
+  "lesson": "Variation, natural selection and types of selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Variation, natural selection and types of selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"differentialSurvivalAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "predation, disease and competition",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-dihybrid-peas-al": {
+  "title": "The four phenotypes of a dihybrid cross",
+  "caption": "Mendel crossed RrYy plants and counted 315 round yellow, 108 round green, 101 wrinkled yellow and 32 wrinkled green peas: close to a 9 : 3 : 3 : 1 ratio.",
+  "alt": "Four bars with pea pictures above: round yellow peas over a tall bar of 315, round green over 108, wrinkled yellow over 101 and one wrinkled green pea over a short bar of 32, with 9, 3, 3, 1 underneath.",
+  "description": [
+   "Round yellow.",
+   "Round green.",
+   "Wrinkled yellow.",
+   "Wrinkled green."
+  ],
+  "course": "biology",
+  "lesson": "Dihybrid crosses and independent assortment",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The chi-squared test in genetics"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Dihybrid crosses and independent assortment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: The chi-squared test in genetics",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"dihybridPeasAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "9 : 3 : 3 : 1",
+    "ok": true,
+    "detail": "ratio"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-drift-al": {
+  "title": "Genetic drift in large and small populations",
+  "caption": "In a large population the brown allele stays near 50% by chance. In a small population chance alone takes it from 50% to 70% to 100%, so the yellow allele is lost.",
+  "alt": "Two panels of three jars. Large population: each jar holds many brown and yellow beads, about half brown. Small population: jars of ten beads with five, seven and then ten brown, the last jar outlined in red.",
+  "description": [
+   "Large population.",
+   "Small population.",
+   "Allele lost."
+  ],
+  "course": "biology",
+  "lesson": "Speciation and genetic drift",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Speciation and genetic drift"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"driftAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "chance alone",
+    "ok": true,
+    "detail": "smallChanges"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-ecosystem-levels-al": {
+  "title": "Population, community and ecosystem",
+  "caption": "A population is one species; a community is all the populations living together; an ecosystem is the community plus abiotic factors such as light, water and soil.",
+  "alt": "Three panels: four rabbits on grass; rabbits, a fox, a bird, a beetle and a flower; and the same kind of community with a sun, rain cloud and a band of soil.",
+  "description": [
+   "Population.",
+   "Community.",
+   "Ecosystem.",
+   "Abiotic factors."
+  ],
+  "course": "biology",
+  "lesson": "Ecosystems, niches and carrying capacity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Ecosystems, niches and carrying capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"ecosystemLevelsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "community plus abiotic factors",
+    "ok": true,
+    "detail": "nested"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-epistasis-al": {
+  "title": "Epistasis in mouse coat colour",
+  "caption": "Gene A codes for enzyme 1, which turns a colourless precursor into an intermediate; gene B codes for enzyme 2, which turns that into pigment. An aa mouse makes no enzyme 1, so it is albino whatever its alleles of gene B.",
+  "alt": "A pathway of three boxes, colourless, intermediate and black pigment, joined by arrows with enzyme 1 (gene A) and enzyme 2 (gene B); below, a black mouse (A_B_), a brown mouse (A_bb) and a white mouse (aa).",
+  "description": [
+   "Precursor.",
+   "Pigment.",
+   "Albino."
+  ],
+  "course": "biology",
+  "lesson": "Autosomal linkage and epistasis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Autosomal linkage and epistasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"epistasisAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "gene A masks gene B",
+    "ok": true,
+    "detail": "masks"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gametes-dihybrid-al": {
+  "title": "Independent assortment gives four kinds of gamete",
+  "caption": "A parent cell that is RrYy, with the two genes on different chromosomes, makes four kinds of gamete in equal numbers: RY, Ry, rY and ry.",
+  "alt": "A large cell with a long and a short pair of chromosomes, each with coloured allele bands, and an arrow labelled meiosis to four small gametes, each with one long and one short chromosome, labelled RY, Ry, rY and ry.",
+  "description": [
+   "Parent cell.",
+   "Independent assortment.",
+   "Gametes."
+  ],
+  "course": "biology",
+  "lesson": "Dihybrid crosses and independent assortment",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Dihybrid crosses and independent assortment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"gametesDihybridAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four kinds of gamete",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gene-pool-al": {
+  "title": "A population and its gene pool",
+  "caption": "Ten snails make a population. Their twenty shell-colour alleles make the gene pool: 12 B and 8 b, so the allele frequencies are p = 0.6 and q = 0.4, which add up to 1.",
+  "alt": "Ten brown and yellow snails on grass, and beside them a dashed oval holding twelve brown and eight yellow beads, with p (B) = 0.6 and q (b) = 0.4 written beneath.",
+  "description": [
+   "Population.",
+   "Gene pool.",
+   "Allele frequency."
+  ],
+  "course": "biology",
+  "lesson": "Populations, gene pools and the Hardy–Weinberg principle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Populations, gene pools and the Hardy–Weinberg principle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"genePoolAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "add up to 1",
+    "ok": true,
+    "detail": "sumOne"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-geno-pheno-al": {
+  "title": "Genotype and environment make the phenotype",
+  "caption": "A homozygous pair carries the same allele at a locus; a heterozygous pair carries different alleles. The phenotype depends on the genotype and on the environment.",
+  "alt": "Three panels: two chromosome pairs, one with matching red bands (RR) and one with red and yellow bands (Rr), with lines marking the locus; a sun, cloud, rain and soil; and two red-flowered plants of different heights.",
+  "description": [
+   "Homozygous.",
+   "Heterozygous.",
+   "Locus.",
+   "Environment.",
+   "Phenotype."
+  ],
+  "course": "biology",
+  "lesson": "Genotype, phenotype and monohybrid inheritance",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genotype, phenotype and monohybrid inheritance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"genoPhenoAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "different alleles",
+    "ok": true,
+    "detail": "heteroDiffers"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-haemophilia-family-al": {
+  "title": "How haemophilia passes through a family",
+  "caption": "A carrier mother (XᴴXʰ) and an unaffected father (XᴴY) can have unaffected daughters, carrier daughters, unaffected sons and affected sons (XʰY). An affected son gets Xʰ from his mother.",
+  "alt": "A family tree of figures: a mother with a red dot (carrier) and a father, joined to four children: an unaffected daughter, a carrier daughter, an unaffected son and a red affected son, each with their genotype.",
+  "description": [
+   "Carrier mother.",
+   "Affected son."
+  ],
+  "course": "biology",
+  "lesson": "Sex linkage and X-linked disorders",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Sex linkage and X-linked disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"haemophiliaFamilyAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "from his mother",
+    "ok": true,
+    "detail": "sonFromMother"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-hw-conditions-al": {
+  "title": "When the Hardy–Weinberg principle applies",
+  "caption": "Allele frequencies stay the same from one generation to the next only with a large population, no mutation, no migration, random mating and no selection.",
+  "alt": "Five panels: many beads; a DNA strand with a red base crossed out; a barrier with arrows crossed out; four snails of two colours joined by dashed lines; and a bird above two snails crossed out.",
+  "description": [
+   "Large population.",
+   "No mutation.",
+   "No migration.",
+   "Random mating.",
+   "No selection."
+  ],
+  "course": "biology",
+  "lesson": "Populations, gene pools and the Hardy–Weinberg principle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Populations, gene pools and the Hardy–Weinberg principle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"hwConditionsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "five conditions",
+    "ok": true,
+    "detail": "five"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-linked-genes-al": {
+  "title": "Linked genes and crossing over",
+  "caption": "Two linked genes sit close together on the same chromosome, so parental gametes (AB and ab) are common. Recombinant gametes (Ab and aB) form only if crossing over happens between the loci, so they are rarer.",
+  "alt": "Three panels: a chromosome pair with A and B bands on one and a and b on the other; two chromatids crossing in an X with a chiasma; two large gametes marked AB many and ab many, and two smaller ones marked Ab and aB few.",
+  "description": [
+   "Linked genes.",
+   "Crossing over.",
+   "Parental gametes.",
+   "Recombinant gametes."
+  ],
+  "course": "biology",
+  "lesson": "Autosomal linkage and epistasis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Autosomal linkage and epistasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"linkedGenesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "recombinant gametes are rarer",
+    "ok": true,
+    "detail": "rarer"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mark-recapture-al": {
+  "title": "Mark–release–recapture",
+  "caption": "20 woodlice are caught and marked, released to mix, and later 25 are caught, of which 5 are marked. Population = 20 × 25 ÷ 5 = 100.",
+  "alt": "Three panels: a tray of woodlice each with a yellow dot; many woodlice scattered on soil, a few marked; and a tray of woodlice in which two carry yellow dots; the calculation is written underneath.",
+  "description": [
+   "First sample.",
+   "Release.",
+   "Second sample.",
+   "Recaptured."
+  ],
+  "course": "biology",
+  "lesson": "Estimating population size and RP12",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Estimating population size and RP12"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"markRecaptureAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "20 × 25 ÷ 5 = 100",
+    "ok": true,
+    "detail": "n"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-niche-al": {
+  "title": "Three bird species with different niches",
+  "caption": "Three similar birds share one tree but feed in different places: the treetop feeder, the mid-canopy feeder and the ground feeder. Different niches reduce competition between them.",
+  "alt": "A tree with one small bird among the top leaves, one in the middle of the crown and one on the ground beneath it.",
+  "description": [
+   "Treetop feeder.",
+   "Mid-canopy feeder.",
+   "Ground feeder."
+  ],
+  "course": "biology",
+  "lesson": "Ecosystems, niches and carrying capacity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Ecosystems, niches and carrying capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"nicheAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "different niches",
+    "ok": true,
+    "detail": "different"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-random-quadrat-al": {
+  "title": "Placing quadrats at random",
+  "caption": "Tape measures along two edges make a grid. Random coordinates, such as (2, 7) and (6, 3), place each quadrat so the sample is not biased.",
+  "alt": "A square field of daisies with yellow tape measures along the bottom and left, numbered 0 to 10, five red quadrat squares at different places, and a box listing five pairs of coordinates.",
+  "description": [
+   "Tape measures.",
+   "Random coordinates.",
+   "Quadrat."
+  ],
+  "course": "biology",
+  "lesson": "Estimating population size and RP12",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Estimating population size and RP12"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"randomQuadratAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "random coordinates",
+    "ok": true,
+    "detail": "random"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-selection-types-al": {
+  "title": "Stabilising, directional and disruptive selection",
+  "caption": "Stabilising selection favours the average, such as medium birth weight. Directional selection favours one extreme, such as dark peppered moths on sooty trees. Disruptive selection favours both extremes, such as small and large beaks.",
+  "alt": "Three panels: small, medium and large babies with only the medium one ticked; a dark tree trunk with a dark moth ticked and a pale moth crossed, and a bird above; three bird heads with small, medium and large beaks, the medium one crossed, above small and large seeds.",
+  "description": [
+   "Stabilising selection.",
+   "Directional selection.",
+   "Disruptive selection."
+  ],
+  "course": "biology",
+  "lesson": "Variation, natural selection and types of selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Variation, natural selection and types of selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"selectionTypesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "both extremes",
+    "ok": true,
+    "detail": "disruptive"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-succession-al": {
+  "title": "Primary succession from bare rock",
+  "caption": "Pioneer species such as lichens colonise bare rock. As soil builds up, mosses, grasses, shrubs and finally trees take over, forming the climax community.",
+  "alt": "A strip of grey rock with stages from left to right: bare rock, lichens, mosses, grasses with a flower, shrubs and trees, with a brown layer of soil getting deeper towards the right and an arrow showing time.",
+  "description": [
+   "Pioneer species.",
+   "Soil.",
+   "Climax community."
+  ],
+  "course": "biology",
+  "lesson": "Succession and the conservation of habitats",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Succession and the conservation of habitats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"successionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "gets deeper",
+    "ok": true,
+    "detail": "deeper"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-sympatric-al": {
+  "title": "Sympatric speciation",
+  "caption": "Two groups of plants in the same area flower at different times, so no pollen passes between them. This reproductive isolation lets their gene pools separate without a geographical barrier.",
+  "alt": "A single meadow with pink flowers on the left labelled flowers in May and blue flowers on the right labelled flowers in July, joined by a dashed line with a red cross and the words no pollen transfer.",
+  "description": [
+   "Same area.",
+   "Different flowering times.",
+   "Reproductive isolation."
+  ],
+  "course": "biology",
+  "lesson": "Speciation and genetic drift",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Speciation and genetic drift"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sympatricAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "without a geographical barrier",
+    "ok": true,
+    "detail": "noBarrier"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-variation-sources-al": {
+  "title": "Where variation comes from",
+  "caption": "Mutation, meiosis and random fertilisation make genetic variation, and the environment adds more, so a population shows a wide range of phenotypes.",
+  "alt": "Four pictures across the top, a DNA strand with a changed base, a cell dividing into four, sperm reaching an egg and a sun with a cloud, with arrows converging on a row of snails of graded sizes and shell colours.",
+  "description": [
+   "Mutation.",
+   "Meiosis.",
+   "Random fertilisation.",
+   "Environment."
+  ],
+  "course": "biology",
+  "lesson": "Variation, natural selection and types of selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Variation, natural selection and types of selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"variationSourcesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four sources",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-xy-al": {
+  "title": "The X and Y chromosomes",
+  "caption": "A sex-linked gene lies on the part of the X chromosome that has no matching part on the Y. Females (XX) have two copies of the gene; males (XY) have one.",
+  "alt": "A long pink X chromosome with a red band near the top and a short blue Y chromosome with a dashed line showing no matching allele; beside them a female figure labelled XX, two copies, and a male figure labelled XY, one copy.",
+  "description": [
+   "X chromosome.",
+   "Y chromosome.",
+   "Sex-linked gene."
+  ],
+  "course": "biology",
+  "lesson": "Sex linkage and X-linked disorders",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Sex linkage and X-linked disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"xyAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no matching allele on the Y",
+    "ok": true,
+    "detail": "noPartner"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-lung-pressure-al": {
+  "title": "Pressure in the lungs during one breath",
+  "caption": "While breathing in, the pressure in the lungs falls below atmospheric pressure, so air flows in. While breathing out, it rises above atmospheric pressure, so air flows out. Illustrative values.",
+  "alt": "A curve of the pressure in the lungs relative to atmospheric pressure against time over four seconds: it dips below zero for the first two seconds, while air flows in, then rises above zero for the next two seconds, while air flows out.",
+  "description": [
+   "Zero on the y-axis is atmospheric pressure.",
+   "0–2 s, breathing in: lung pressure below atmospheric, so air flows in.",
+   "2–4 s, breathing out: lung pressure above atmospheric, so air flows out.",
+   "At 0, 2 and 4 s the pressures are equal and no air flows."
+  ],
+  "course": "biology",
+  "lesson": "Ventilation of the lungs",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Ventilation of the lungs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "lung pressure is below atmospheric while breathing in",
+    "ok": true,
+    "detail": "-0.2*sin(3.14159265*x/2) at 1 = -0.2; expected -0.21–-0.19"
+   },
+   {
+    "name": "lung pressure is above atmospheric while breathing out",
+    "ok": true,
+    "detail": "-0.2*sin(3.14159265*x/2) at 3 = 0.2; expected 0.19–0.21"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-carb-digestion-al": {
+  "title": "Digesting starch to glucose",
+  "caption": "Amylase, from the salivary glands and the pancreas, hydrolyses starch to maltose. Maltase, a disaccharidase bound to the membranes of the epithelial cells lining the ileum, hydrolyses maltose to glucose, which can then be absorbed.",
+  "alt": "Four numbered panels: a chain of glucose rings; the chain cut into pairs; a pair on an enzyme in a cell membrane, split into two rings; single rings passing through the membrane.",
+  "description": [
+   "Starch: a long chain of α-glucose.",
+   "Amylase hydrolyses starch to maltose.",
+   "Maltase, bound to the epithelial cell membrane, hydrolyses maltose to glucose.",
+   "Glucose is absorbed."
+  ],
+  "course": "biology",
+  "lesson": "Digestion in mammals",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "failed",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": false,
+    "detail": "biology: Digestion in mammals not found"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": false
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_carbDigestionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-peptidases-al": {
+  "title": "Endopeptidases, exopeptidases and dipeptidases",
+  "caption": "Endopeptidases hydrolyse peptide bonds inside a polypeptide, making many shorter chains with more ends. Exopeptidases hydrolyse the bonds at the ends, releasing single amino acids and dipeptides. Membrane-bound dipeptidases on the ileum's epithelial cells hydrolyse dipeptides into amino acids.",
+  "alt": "Three rows. Top: a chain of twelve beads cut in two places in the middle. Middle: three short chains, each with the end bead cut off. Bottom: a pair of beads on a purple enzyme in a membrane, with an arrow to two separate beads.",
+  "description": [
+   "Endopeptidases cut peptide bonds inside the chain.",
+   "Exopeptidases cut the peptide bonds at the ends.",
+   "Dipeptidases, on the epithelial cell membrane, split dipeptides.",
+   "The products are amino acids."
+  ],
+  "course": "biology",
+  "lesson": "Digestion in mammals",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "failed",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": false,
+    "detail": "biology: Digestion in mammals not found"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": false
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"peptidasesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "endopeptidases cut inside the chain",
+    "ok": true,
+    "detail": "internalCuts"
+   },
+   {
+    "name": "exopeptidases cut at the ends",
+    "ok": true,
+    "detail": "terminalCuts"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-lipid-absorption-al": {
+  "title": "Digesting and absorbing lipids",
+  "caption": "Bile salts emulsify fat into small droplets, giving lipase a larger surface to act on. Lipase hydrolyses triglycerides to monoglycerides and fatty acids, which bile salts carry in micelles to the epithelial cells. These diffuse in and are made back into triglycerides, which leave the cell as chylomicrons and enter the lymphatic vessels.",
+  "alt": "Six numbered panels: a large fat drop becoming many small droplets; a triglyceride with its fatty acid tails cut off; a micelle of bile salts round fatty acids; a micelle next to a cell with a triglyceride inside; a chylomicron coated in proteins; chylomicrons in a lymphatic vessel.",
+  "description": [
+   "Bile salts emulsify fat into small droplets.",
+   "Lipase hydrolyses triglycerides to monoglycerides and fatty acids.",
+   "Micelles carry them to the epithelial cells.",
+   "They diffuse in and are made back into triglycerides.",
+   "Chylomicrons leave the cell by exocytosis.",
+   "Chylomicrons enter the lymphatic vessels."
+  ],
+  "course": "biology",
+  "lesson": "Absorption in the ileum",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "failed",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": false,
+    "detail": "biology: Absorption in the ileum not found"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": false
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_lipidAbsorptionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-haemoglobin-al": {
+  "title": "Haemoglobin and red blood cells",
+  "caption": "Haemoglobin is a protein with a quaternary structure: four polypeptide chains, two α and two β. Each chain holds a haem group whose iron ion binds one oxygen molecule, so one haemoglobin can carry four. Red blood cells are packed with haemoglobin.",
+  "alt": "A picture of a four-part haemoglobin molecule and a red blood cell at the top, linked to pictures of: the four chains marked α and β; a red diamond marked Fe binding O₂; several red blood cells.",
+  "description": [
+   "Haemoglobin: a protein with a quaternary structure.",
+   "Four polypeptide chains: two α and two β.",
+   "Haem group: its iron ion binds one oxygen molecule.",
+   "Red blood cells: packed with haemoglobin."
+  ],
+  "course": "biology",
+  "lesson": "Haemoglobin and the transport of oxygen",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "failed",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": false,
+    "detail": "biology: Haemoglobin and the transport of oxygen not found"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": false
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_haemoglobinAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cooperative-binding-al": {
+  "title": "Cooperative binding of oxygen",
+  "caption": "The first oxygen molecule binds to haemoglobin with difficulty. Its binding changes the shape of the haemoglobin, which makes it easier for the second and third oxygens to bind. This is cooperative binding, and it gives the dissociation curve its S shape.",
+  "alt": "Four numbered panels: a haemoglobin molecule with one oxygen arriving; the molecule changing to a more open shape; three oxygens bound; four oxygens bound.",
+  "description": [
+   "The first oxygen binds with difficulty.",
+   "Its binding changes the shape of haemoglobin.",
+   "The second and third oxygens then bind more easily.",
+   "Each haemoglobin carries up to four oxygen molecules."
+  ],
+  "course": "biology",
+  "lesson": "Haemoglobin and the transport of oxygen",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "failed",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": false,
+    "detail": "biology: Haemoglobin and the transport of oxygen not found"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": false
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_cooperativeAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-tissue-fluid-al": {
+  "title": "Forming tissue fluid and returning it",
+  "caption": "At the arteriole end of a capillary, hydrostatic pressure forces fluid out into the spaces between the cells: tissue fluid. Plasma proteins stay in the blood, so its water potential is lower than the tissue fluid's. At the venule end, hydrostatic pressure has fallen, and water returns by osmosis. The excess drains into lymph vessels and back to the blood.",
+  "alt": "Four numbered panels: a capillary with arrows pointing out; cells surrounded by fluid; a capillary with arrows pointing in and protein dots inside; a green lymph vessel collecting fluid.",
+  "description": [
+   "Arteriole end: high hydrostatic pressure forces fluid out.",
+   "Tissue fluid bathes the cells.",
+   "Venule end: water returns by osmosis.",
+   "Lymph vessels return the excess to the blood."
+  ],
+  "course": "biology",
+  "lesson": "Blood vessels and tissue fluid",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "failed",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": false,
+    "detail": "biology: Blood vessels and tissue fluid not found"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": false
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_tissueFluidAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-capillary-pressure-al": {
+  "title": "Pressures along a capillary",
+  "caption": "Hydrostatic pressure, which pushes fluid out, falls along the capillary as fluid leaves. The osmotic pressure of the plasma proteins, which draws water back in, stays about the same. Where hydrostatic pressure is higher, fluid leaves; where it is lower, water returns.",
+  "alt": "Two lines of pressure in mm Hg against distance along a capillary: hydrostatic pressure falls in a straight line from 35 to 18; osmotic pressure stays level at 25. They cross a little past the middle.",
+  "description": [
+   "Hydrostatic pressure: about 35 mm Hg at the arteriole end, falling to about 18 at the venule end.",
+   "Osmotic pressure from plasma proteins: about 25 mm Hg all along.",
+   "Arteriole end: hydrostatic is higher, so fluid is forced out.",
+   "Venule end: osmotic is higher, so water returns."
+  ],
+  "course": "biology",
+  "lesson": "Blood vessels and tissue fluid",
+  "also": [],
+  "renderer": "graph",
+  "status": "failed",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": false,
+    "detail": "biology: Blood vessels and tissue fluid not found"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": false
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "hydrostatic is higher at the arteriole end: fluid leaves",
+    "ok": true,
+    "detail": "34.15 > 25"
+   },
+   {
+    "name": "osmotic is higher at the venule end: water returns",
+    "ok": true,
+    "detail": "18.85 < 25"
+   },
+   {
+    "name": "hydrostatic pressure about 18 mm Hg at the venule end",
+    "ok": true,
+    "detail": "35-17*x at 1 = 18; expected 17–19"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  }

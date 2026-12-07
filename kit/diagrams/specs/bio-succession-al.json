@@ -1,0 +1,28 @@
+{
+ "id": "bio-succession-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Succession and the conservation of habitats",
+ "title": "Primary succession from bare rock",
+ "caption": "Pioneer species such as lichens colonise bare rock. As soil builds up, mosses, grasses, shrubs and finally trees take over, forming the climax community.",
+ "alt": "A strip of grey rock with stages from left to right: bare rock, lichens, mosses, grasses with a flower, shrubs and trees, with a brown layer of soil getting deeper towards the right and an arrow showing time.",
+ "description": [
+  "Pioneer species.",
+  "Soil.",
+  "Climax community."
+ ],
+ "template": "successionAL",
+ "labels": [
+  "pioneer species",
+  "soil",
+  "climax community"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "deeper",
+   "text": "gets deeper"
+  }
+ ]
+}

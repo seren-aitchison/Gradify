@@ -767,5 +767,236 @@ T.replicationAL = (() => {
     },
   };
 })();
+// ------------------------------------------------------------------ AQA A level 3.3.1–3.3.2: surface area, gas exchange (pictures)
+const flatworm = (x = 0, y = 0, k = 1) => G(x, y, P("M-46 0 Q-40 -14 0 -12 Q40 -12 48 0 Q40 12 0 12 Q-40 14 -46 0 Z", { fill: ORANGE, op: 0.3, stroke: ORANGE, w: 1.5 }) + dots([[34, -4], [34, 4]], 1.8, C.ink), k);
+const cubes = () => R(-46, -22, 44, 44, { fill: BLUE, op: 0.2, stroke: BLUE, w: 1.5 }) + R(14, 6, 16, 16, { fill: BLUE, op: 0.2, stroke: BLUE, w: 1.5 }) + TX(-24, 30, "low SA:V", 6.5, C.soft) + TX(22, 30, "high SA:V", 6.5, C.soft);
+// an insect abdomen seen from the side: segments, with a spiracle on each
+const abdomen = (x = 0, y = 0, k = 1, { col = BROWN, cut = 1.4 } = {}) => G(x, y, P("M-44 -12 Q-44 -20 -30 -20 L34 -18 Q48 -14 48 0 Q48 14 34 18 L-30 20 Q-44 20 -44 12 Z", { fill: col, op: 0.25, stroke: col, w: cut }) + [-28, -10, 8, 26].map((sx) => L(sx, -19, sx, 19, col, 0.9)).join(""), k);
+const spiracle = (x, y, open = true, r = 4) => E(x, y, r, r, { fill: WHITE, stroke: C.ink, w: 1.1 }) + (open ? "" : L(x - r, y, x + r, y, C.ink, 2.2));
+// a strip of leaf surface: epidermis (y 0) with a cuticle of thickness t on top
+const epidermis = (t = 3) => R(-50, -t, 100, t, { fill: YELLOW, op: 0.7, stroke: "#a16207", w: 1 }) + Array.from({ length: 6 }, (_, i) => R(-50 + i * 16.7, 0, 16.7, 12, { fill: LEAF, op: 0.2, stroke: GREEN, w: 1 })).join("");
+const guardPair = (x, y) => E(x - 5, y, 4.5, 3, { fill: LEAF, op: 0.75, stroke: GREEN, w: 1 }) + E(x + 5, y, 4.5, 3, { fill: LEAF, op: 0.75, stroke: GREEN, w: 1 });
+const alveoliCluster = (x = 0, y = 0, k = 1, { scar = false, merged = false } = {}) => G(x, y, (merged
+  ? E(-12, 0, 20, 18, { fill: PINK, op: 0.18, stroke: PINK, w: 1.5 }) + E(18, 2, 14, 13, { fill: PINK, op: 0.18, stroke: PINK, w: 1.5 })
+  : [[-22, -8], [-6, -14], [10, -8], [24, 2], [-16, 10], [2, 6], [16, 16]].map(([a, b]) => E(a, b, 9, 9, { fill: PINK, op: 0.18, stroke: PINK, w: scar ? 3.2 : 1.3 })).join("")) +
+  (scar ? P("M-30 -18 L-20 -4 M-4 -24 L2 -10 M18 -18 L26 -6 M-24 20 L-12 14", { stroke: BROWN, w: 2.2 }) : "") + L(0, -36, 0, -22, C.ink, 3), k);
+const bronchiole = (narrow = false) => E(0, 0, 24, 24, { fill: PINK, op: narrow ? 0.55 : 0.3, stroke: PINK, w: 1.5 }) + E(0, 0, narrow ? 6 : 15, narrow ? 6 : 15, { fill: WHITE, stroke: C.ink, w: 1.2 });
+const ribcage = (expanded = false) => { const s = expanded ? 1.12 : 1; return G(0, 0, [-16, -6, 4, 14].map((y) => P(`M${f1(-26 * s)} ${y + 6} Q0 ${y - (expanded ? 10 : 4)} ${f1(26 * s)} ${y + 6}`, { stroke: C.ink, w: 1.8 })).join("") + L(0, -24, 0, 18, C.ink, 2.4)); };
+const dome = (flat = false) => P(flat ? "M-34 24 Q0 20 34 24" : "M-34 26 Q0 0 34 26", { stroke: RED, w: 3 });
+Object.assign(ICON, {
+  saTop: () => cubes(),
+  flatShape: () => flatworm(0, 0, 1),
+  exchangeOrgan: () => lungs(-20, 4, 1) + P("M14 -14 Q24 -20 34 -14 M14 -4 Q24 -10 34 -4 M14 6 Q24 0 34 6 M14 16 Q24 10 34 16", { stroke: RED, w: 1.6 }) + TX(24, 26, "gills", 7, C.soft),
+  massTransport: () => heart(-28, 0, 1.3) + vessel(18, 0, 60, RED, 1),
+  insectTop: () => abdomen(0, 0, 1) + spiracle(-19, 10) + spiracle(-1, 10) + spiracle(17, 10) + spiracle(35, 8),
+  insectCuticle: () => abdomen(0, 0, 1, { col: ORANGE, cut: 4 }) + TX(0, 0, "cuticle", 8, ORANGE),
+  spiraclesClose: () => spiracle(-24, 0, true, 10) + AR(-8, 0, 8, 0, C.ink, 1.6) + spiracle(24, 0, false, 10) + TX(-24, 20, "open", 7, C.soft) + TX(24, 20, "closed", 7, C.soft),
+  spiracleHairs: () => spiracle(0, 0, true, 10) + ring(14, 16).map(([a, b]) => L(a, b, a * 1.6, b * 1.6, BROWN, 1.3)).join("") + water(30, -20, 0.8),
+  xeroTop: () => G(0, 4, R(-10, -30, 20, 56, { fill: LEAF, op: 0.55, stroke: GREEN, w: 1.5 }, 9) + [-20, -6, 8].map((y) => L(-10, y, -18, y - 5, C.ink, 1) + L(10, y + 4, 18, y - 1, C.ink, 1)).join("")) + sun(34, -20, 0.6),
+  thickCuticle: () => G(0, 4, epidermis(9)),
+  sunkenStomata: () => G(0, 0, P("M-50 0 L-12 0 Q-8 18 0 18 Q8 18 12 0 L50 0", { stroke: "#a16207", w: 3 }) + guardPair(0, 15) + water(0, -16, 0.7) + E(0, 4, 9, 6, { fill: BLUE, op: 0.15, stroke: "none", w: 0 })),
+  leafHairs: () => G(0, 6, epidermis(3) + Array.from({ length: 9 }, (_, i) => P(`M${-44 + i * 11} -3 Q${-48 + i * 11} -16 ${-40 + i * 11} -26`, { stroke: GREEN, w: 1.4 })).join("") + guardPair(0, 13)),
+  spines: () => G(-6, 4, R(-10, -30, 20, 56, { fill: LEAF, op: 0.55, stroke: GREEN, w: 1.5 }, 9) + [-20, -6, 8].map((y) => L(-10, y, -20, y - 6, C.ink, 1.2) + L(10, y + 4, 20, y - 2, C.ink, 1.2)).join("")) + TX(32, 0, "small SA:V", 7, C.soft),
+  lungDiseaseTop: () => lungs(0, 4, 1.3),
+  fibrosis: () => alveoliCluster(0, 4, 1, { scar: true }),
+  emphysema: () => alveoliCluster(0, 4, 1, { merged: true }),
+  asthma: () => G(-22, 2, bronchiole(false)) + AR(6, 2, 16, 2, C.ink, 1.6) + G(38, 2, bronchiole(true)),
+  diaphragmFlat: () => G(0, -6, ribcage(false)) + dome(true) + AR(0, -4, 0, 14, RED, 1.6),
+  diaphragmUp: () => G(0, -6, ribcage(false)) + dome(false) + AR(0, 20, 0, 4, RED, 1.6),
+  ribsOut: () => ribcage(true) + AR(32, 6, 44, -6, C.ink, 1.6) + AR(-32, 6, -44, -6, C.ink, 1.6),
+  ribsIn: () => ribcage(false) + AR(44, -6, 32, 6, C.ink, 1.6) + AR(-44, -6, -32, 6, C.ink, 1.6),
+  volumeUp: () => R(-20, -14, 40, 28, { fill: BLUE, op: 0.12, stroke: BLUE, w: 1.4, dash: "3 2" }) + R(-30, -22, 60, 44, { fill: BLUE, op: 0.12, stroke: BLUE, w: 1.6 }) + TX(0, -7, "volume ↑", 7) + TX(0, 7, "pressure ↓", 7),
+  volumeDown: () => R(-30, -22, 60, 44, { fill: BLUE, op: 0.12, stroke: BLUE, w: 1.4, dash: "3 2" }) + R(-20, -14, 40, 28, { fill: BLUE, op: 0.12, stroke: BLUE, w: 1.6 }) + TX(0, -6, "volume ↓", 6.5) + TX(0, 6, "pressure ↑", 6.5),
+  airIn: () => lungs(0, 6, 1) + AR(0, -38, 0, -22, BLUE, 2),
+  airOut: () => lungs(0, 6, 1) + AR(0, -22, 0, -38, BLUE, 2),
+});
+Object.assign(D, {
+  largeOrganismsAL: ["hub", [["surface area to volume ratio", "Falls as an organism gets bigger.", "saTop", "falls as size increases"], ["flattened shape", "Keeps every cell close to the surface.", "flatShape", "e.g. a flatworm"], ["specialised exchange surfaces", "Lungs and gills add a large surface.", "exchangeOrgan", "lungs, gills"], ["mass transport", "A heart and blood vessels carry substances.", "massTransport", "heart and blood vessels"]]],
+  insectWaterAL: ["hub", [["insects on land", "Spiracles let gases in but water vapour out.", "insectTop", "gas exchange vs water loss"], ["impermeable cuticle", "The exoskeleton lets little water through.", "insectCuticle", "little water passes through"], ["spiracles close", "Valves close the spiracles, so less water vapour is lost.", "spiraclesClose", "less water vapour lost"], ["hairs around spiracles", "They reduce water loss from the spiracles.", "spiracleHairs", "less water lost"]]],
+  xerophyteAL: ["hub", [["xerophytes", "Plants adapted to dry places.", "xeroTop", "plants of dry places"], ["thick waxy cuticle", "Cuts evaporation from the leaf surface.", "thickCuticle", "less evaporation"], ["sunken stomata", "Set in pits below the leaf surface.", "sunkenStomata", "below the surface"], ["hairs", "Block air flow across the leaf surface.", "leafHairs", "block air flow"], ["spines", "Leaves reduced to spines: a small surface area.", "spines", "less surface"]]],
+  lungDiseaseAL: ["hub", [["lung disease", "Reduces gas exchange or ventilation.", "lungDiseaseTop", "less gas exchange"], ["fibrosis", "The lung tissue becomes stiff.", "fibrosis", "stiff lungs"], ["emphysema", "Alveolar walls are destroyed.", "emphysema", "less surface area"], ["asthma", "Inflamed airways narrow.", "asthma", "narrow airways"]]],
+  inspirationAL: ["steps", [["diaphragm contracts", "It flattens, moving down.", "diaphragmFlat", "flattens"], ["external intercostal muscles contract", "The ribcage moves up and out.", "ribsOut", "ribs up and out"], ["volume increases", "Pressure in the thoracic cavity falls.", "volumeUp", "pressure falls"], ["air flows in", "From higher pressure outside.", "airIn", "down the pressure gradient"]]],
+  expirationAL: ["steps", [["diaphragm relaxes", "It domes upwards.", "diaphragmUp", "moves up"], ["internal intercostal muscles contract", "External ones relax; the ribcage moves down and in.", "ribsIn", "ribs down and in"], ["volume decreases", "Pressure in the thoracic cavity rises.", "volumeDown", "pressure rises"], ["air flows out", "To lower pressure outside.", "airOut", "down the pressure gradient"]]],
+});
+
+// ------------------------------------------------------------------ the insect tracheal system
+T.trachealAL = (() => {
+  const G0 = { spiracles: 4, tracheolesReachCells: true };
+  return {
+    w: 560, h: 250,
+    parts: {
+      spiracles: "Openings in the body wall; air enters and leaves through them, and they can close.",
+      tracheae: "Tubes, supported by rings of chitin, that carry air into the body.",
+      tracheoles: "Very fine, highly branched tubes with thin walls that reach into the tissues.",
+      "muscle cells": "Respiring cells that oxygen reaches directly by diffusion from the tracheoles.",
+    },
+    facts: { spiracleCount: () => G0.spiracles >= 2, tracheolesReachCells: () => G0.tracheolesReachCells },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += P("M40 60 Q40 30 90 30 L470 34 Q520 40 520 120 Q520 200 470 206 L90 210 Q40 210 40 180 Z", { fill: BROWN, op: 0.12, stroke: BROWN, w: 2 });
+      for (const x of [150, 250, 350, 450]) s += L(x, 31, x, 209, BROWN, 0.8);
+      const sx = [110, 210, 310, 410];
+      let sp = ""; for (const x of sx) sp += E(x, 200, 7, 7, { fill: WHITE, stroke: C.ink, w: 1.4 });
+      s += part("spiracles", this.parts.spiracles, sp);
+      let tr = ""; for (const x of sx) tr += P(`M${x} 193 L${x} 140 Q${x} 130 ${x + 20} 126`, { stroke: BLUE, w: 5, so: 0.75 });
+      tr += P("M110 130 L430 126", { stroke: BLUE, w: 5, so: 0.75 });
+      for (const x of sx) for (let y = 186; y > 140; y -= 7) tr += L(x - 3.5, y, x + 3.5, y, WHITE, 1);
+      s += part("tracheae", this.parts.tracheae, tr);
+      let tl = ""; const ends = [];
+      for (const [x0, y0] of [[130, 128], [230, 128], [330, 127], [430, 126]]) for (const [dx, dy] of [[-30, -60], [0, -72], [30, -58]]) {
+        const x1 = x0 + dx * 0.5, y1 = y0 + dy * 0.5, x2 = x0 + dx, y2 = y0 + dy;
+        tl += P(`M${x0} ${y0} Q${x1 - 6} ${y1} ${x2} ${y2}`, { stroke: BLUE, w: 1.3 }) + P(`M${x1} ${y1} L${x1 + 12} ${y1 - 10}`, { stroke: BLUE, w: 1 });
+        ends.push([x2, y2]);
+      }
+      s += part("tracheoles", this.parts.tracheoles, tl);
+      let mc = ""; for (const [x, y] of ends) mc += E(x, y - 4, 11, 7, { fill: RED, op: 0.28, stroke: RED, w: 1.1 });
+      s += part("muscle cells", this.parts["muscle cells"], mc);
+      t.push([270, 236, "air in and out through the spiracles; oxygen diffuses along the tubes to the cells", { size: 10, fill: C.soft }]);
+      m.push(["spiracles", 110, 207, "L"], ["tracheae", 210, 160, "L"], ["tracheoles", 245, 92, "R"], ["muscle cells", 460, 66, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ fish gills: filaments, lamellae and counter-current flow
+T.gillsAL = (() => {
+  const water = -1, blood = 1; // directions along a lamella: water flows one way, blood the other
+  return {
+    w: 560, h: 260,
+    parts: {
+      "gill filaments": "Thin plates attached to the gill arch, stacked so water passes between them.",
+      "gill lamellae": "Many thin folds on each filament: a large surface area, with capillaries close to the water.",
+      "water flow": "Water passes over the lamellae in one direction.",
+      "blood flow": "Blood in the lamellae flows the opposite way to the water: the counter-current principle.",
+    },
+    facts: { counterCurrent: () => water * blood < 0 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      // left: a gill arch with filaments
+      s += P("M40 40 Q30 130 40 220", { stroke: BROWN, w: 10, so: 0.6 });
+      let fil = ""; for (let y = 50; y <= 210; y += 16) fil += P(`M44 ${y} L190 ${y + 4}`, { stroke: RED, w: 5, so: 0.45 });
+      s += part("gill filaments", this.parts["gill filaments"], fil);
+      s += R(150, 110, 60, 40, { stroke: C.soft, w: 1.2, dash: "4 3" }) + P("M210 110 L268 40 M210 150 L268 230", { stroke: C.soft, w: 1, dash: "4 3" });
+      // right: one filament enlarged, with lamellae
+      s += R(270, 120, 260, 24, { fill: RED, op: 0.3, stroke: RED, w: 1.6 }, 6);
+      let lam = ""; for (let x = 286; x <= 510; x += 22) lam += R(x, 70, 12, 50, { fill: RED, op: 0.18, stroke: RED, w: 1.2 }, 4) + R(x, 144, 12, 50, { fill: RED, op: 0.18, stroke: RED, w: 1.2 }, 4);
+      s += part("gill lamellae", this.parts["gill lamellae"], lam);
+      s += part("water flow", this.parts["water flow"], AR(520, 52, 290, 52, BLUE, 2.6) + AR(520, 212, 290, 212, BLUE, 2.6));
+      s += part("blood flow", this.parts["blood flow"], AR(290, 132, 510, 132, RED, 2.6));
+      t.push([405, 40, "water", { size: 10.5, fill: BLUE, weight: 700 }], [400, 248, "water and blood flow in opposite directions", { size: 10, fill: C.soft }]);
+      m.push(["gill filaments", 120, 100, "L"], ["gill lamellae", 450, 92, "R"], ["water flow", 330, 212, "R"], ["blood flow", 460, 132, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ an alveolus and its capillary
+T.alveolusAL = (() => {
+  const cellsThick = 2; // the diffusion path: one alveolar epithelial cell and one endothelial cell
+  return {
+    w: 520, h: 250,
+    parts: {
+      alveolus: "A tiny air sac at the end of a bronchiole; there are millions in each lung.",
+      "alveolar epithelium": "A single layer of thin, flattened cells lining each alveolus.",
+      "capillary endothelium": "The wall of the capillary, also one thin, flattened cell thick.",
+      "red blood cell": "Carries oxygen away from the alveolus, keeping the concentration gradient steep.",
+    },
+    facts: { shortPath: () => cellsThick === 2 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("alveolus", this.parts.alveolus, E(180, 120, 140, 96, { fill: BLUE, op: 0.07, stroke: "none", w: 0 }));
+      s += part("alveolar epithelium", this.parts["alveolar epithelium"], P("M40 120 A140 96 0 1 1 320 120 A140 96 0 1 1 40 120 Z", { stroke: PINK, w: 5, so: 0.8 }) + [[60, 64], [180, 26], [300, 64], [300, 176], [60, 176]].map(([x, y]) => E(x, y, 6, 2.6, { fill: PURPLE, op: 0.7, stroke: "none", w: 0 })).join(""));
+      s += part("capillary endothelium", this.parts["capillary endothelium"], P("M330 10 Q336 120 330 240 M372 10 Q378 120 372 240", { stroke: RED, w: 3.5, so: 0.8 }));
+      s += R(334, 10, 36, 230, { fill: RED, op: 0.08, stroke: "none", w: 0 });
+      s += part("red blood cell", this.parts["red blood cell"], [60, 130, 200].map((y) => E(352, y, 13, 9, { fill: RED, op: 0.6, stroke: RED, w: 1.2 })).join(""));
+      s += AR(280, 104, 344, 104, BLUE, 2.2) + AR(346, 150, 282, 150, GREY, 2.2);
+      t.push([258, 94, "O₂", { size: 12, weight: 700, fill: BLUE }], [262, 166, "CO₂", { size: 12, weight: 700, fill: C.soft }], [180, 124, "air", { size: 12, fill: C.soft }], [352, 248, "blood", { size: 10, fill: RED }], [460, 150, "two thin cells:", { size: 10, fill: C.soft }], [460, 164, "short diffusion path", { size: 10, fill: C.soft }]);
+      m.push(["alveolus", 120, 120, "L"], ["alveolar epithelium", 300, 64, "R"], ["capillary endothelium", 372, 40, "R"], ["red blood cell", 352, 200, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+// ------------------------------------------------------------------ A-level 3.3.3: digestion and absorption
+const glcChain = (x0, y, n, gap = 15, k = 0.85) => Array.from({ length: n }, (_, i) => glucose(x0 + i * gap, y, k)).join("");
+const epithelium = (y = 18, w = 104) => R(-w / 2, y, w, 9, { fill: PINK, op: 0.25, stroke: PINK, w: 1.3 }) + [-36, -12, 12, 36].map((x) => L(x, y, x, y + 9, PINK, 1)).join("");
+const lollipop = (x, y, a) => G(x, y, `<g transform="rotate(${a})">${L(0, 0, 0, 9, "#a16207", 1.3)}${E(0, 0, 2.6, 2.6, { fill: YELLOW, op: 0.8, stroke: "#a16207", w: 0.9 })}</g>`);
+const micelle = (x = 0, y = 0, r = 16) => G(x, y, ring(10, r).map(([a, b], i) => lollipop(a, b, (i * 36) + 180)).join("") + dots([[-3, -2], [4, 3], [0, 5]], 2, ORANGE, 0.8));
+const triglyceride = (x = 0, y = 0, cut = false) => G(x, y, R(-14, -14, 8, 28, { fill: GREY, op: 0.4, stroke: C.ink, w: 1.1 }) + [-9, 0, 9].map((b, i) => P(`M${cut && i ? 0 : -6} ${b} Q${cut && i ? 12 : 6} ${b - 3} ${cut && i ? 24 : 18} ${b} T${cut && i ? 42 : 34} ${b}`, { stroke: ORANGE, w: 2 })).join(""));
+const chylo = (x = 0, y = 0, r = 12) => G(x, y, E(0, 0, r, r, { fill: YELLOW, op: 0.35, stroke: "#a16207", w: 1.2 }) + dots(ring(7, r), 2.4, BLUE, 0.85));
+Object.assign(ICON, {
+  starchChain: () => glcChain(-45, 0, 7),
+  amylaseCut: () => [-36, -4, 28].map((x) => glcChain(x - 6, 0, 2, 13)).join("") + [-22, 12].map((x) => L(x - 4, -10, x + 4, 10, RED, 2)).join(""),
+  maltaseMembrane: () => epithelium(14) + E(0, 8, 13, 7, { fill: PURPLE, op: 0.55, stroke: PURPLE, w: 1.2 }) + glcChain(-6, -12, 2, 13) + AR(24, -12, 40, -12, C.ink, 1.4) + glucose(48, -18, 0.75) + glucose(48, -4, 0.75),
+  glucoseAbsorbed: () => epithelium(10) + glucose(-16, -14, 0.9) + glucose(4, -16, 0.9) + AR(20, -16, 20, 24, BLUE, 1.6),
+  emulsify: () => E(-30, 0, 16, 16, { fill: YELLOW, op: 0.45, stroke: "#a16207", w: 1.3 }) + AR(-10, 0, 6, 0, C.ink, 1.6) + dots([[18, -12], [32, -4], [22, 6], [38, 12], [16, 16], [42, -14]], 5, YELLOW, 0.6),
+  lipaseCut: () => triglyceride(-24, 0, true) + [6, 6].map((x, i) => L(x - 3, i ? 4 : -14, x + 3, i ? 14 : -4, RED, 2)).join(""),
+  micelleIcon: () => micelle(0, 0, 18),
+  intoCell: () => cell(16, 6, 28, PINK, 0.14) + micelle(-36, 6, 11) + AR(-22, 6, -10, 6, C.ink, 1.4) + G(10, 6, triglyceride(0, 0), 0.75),
+  chylomicron: () => chylo(-14, 0, 14) + AR(6, 0, 26, 0, C.ink, 1.4) + chylo(40, 0, 9),
+  lymph: () => G(0, 4, R(-46, -10, 92, 20, { fill: GREEN, op: 0.12, stroke: GREEN, w: 1.4 }, 10) + chylo(-22, 0, 6) + chylo(4, 0, 6) + chylo(28, 0, 6)),
+});
+Object.assign(D, {
+  carbDigestionAL: ["steps", [["starch", "A polysaccharide: a long chain of α-glucose.", "starchChain", "in food"], ["amylase", "Made by the salivary glands and pancreas; hydrolyses starch to maltose.", "amylaseCut", "starch → maltose"], ["maltase", "A disaccharidase bound to the membranes of the ileum's epithelial cells.", "maltaseMembrane", "membrane-bound"], ["glucose", "A monosaccharide, small enough to be absorbed.", "glucoseAbsorbed", "absorbed"]]],
+  lipidAbsorptionAL: ["steps", [["bile salts", "Emulsify fat into small droplets, so lipase has more surface to act on.", "emulsify", "emulsify fat"], ["lipase", "Hydrolyses ester bonds in triglycerides.", "lipaseCut", "monoglycerides + fatty acids"], ["micelles", "Tiny spheres of bile salts round monoglycerides and fatty acids.", "micelleIcon", "carry them to the cells"], ["epithelial cell", "Monoglycerides and fatty acids diffuse in and are made back into triglycerides.", "intoCell", "triglycerides re-formed"], ["chylomicrons", "Triglycerides coated with proteins; they leave the cell by exocytosis.", "chylomicron", "leave by exocytosis"], ["lymphatic vessels", "Chylomicrons enter the lymph, and later the blood.", "lymph", "then into the blood"]]],
+});
+// ------------------------------------------------------------------ A-level 3.3.4.1: haemoglobin
+const hb = (x = 0, y = 0, k = 1, o2 = 0, relaxed = false) => G(x, y, [[-11, -10, C.a1], [11, -10, C.a2], [-11, 10, C.a2], [11, 10, C.a1]].map(([a, b, col], i) => E(a * (relaxed ? 1.15 : 1), b * (relaxed ? 1.15 : 1), 11, relaxed ? 10 : 11, { fill: col, op: 0.4, stroke: C.ink, w: 1.1 }) + P(`M${a * (relaxed ? 1.15 : 1)} ${b * (relaxed ? 1.15 : 1) - 4} l4 4 l-4 4 l-4 -4 Z`, { fill: RED, op: 0.85, stroke: "none", w: 0 }) + (i < o2 ? E(a * (relaxed ? 1.15 : 1) + (a > 0 ? 9 : -9), b * (relaxed ? 1.15 : 1) + (b > 0 ? 9 : -9), 4, 4, { fill: BLUE, op: 0.85, stroke: C.ink, w: 0.8 }) : "")).join(""), k);
+const rbcIcon = (x = 0, y = 0, k = 1) => G(x, y, E(0, 0, 20, 12, { fill: RED, op: 0.55, stroke: RED, w: 1.4 }) + E(0, 0, 9, 4.5, { fill: RED, op: 0.35, stroke: "none", w: 0 }), k);
+Object.assign(ICON, {
+  hbTop: () => hb(-24, 0, 1.1, 4) + rbcIcon(30, 0, 0.9),
+  fourChains: () => hb(0, 0, 1.2) + TX(-36, -14, "α", 9, C.a1) + TX(36, -14, "β", 9, C.a2),
+  haemGroup: () => P("M0 -16 l16 16 l-16 16 l-16 -16 Z", { fill: RED, op: 0.3, stroke: RED, w: 1.4 }) + TX(0, 0, "Fe", 9, RED) + E(26, -14, 5, 5, { fill: BLUE, op: 0.85, stroke: C.ink, w: 0.8 }) + TX(26, -26, "O₂", 7, BLUE),
+  rbcs: () => rbcIcon(-24, -8) + rbcIcon(14, -12, 0.9) + rbcIcon(-6, 14, 0.95) + rbcIcon(30, 12, 0.8),
+  firstO2: () => hb(-6, 0, 1.15, 1) + AR(-46, -18, -30, -12, BLUE, 1.4),
+  shapeChange: () => hb(-30, 0, 0.85, 1) + AR(-10, 0, 8, 0, C.ink, 1.5) + hb(34, 0, 0.85, 1, true),
+  moreO2: () => hb(0, 0, 1.15, 3, true),
+  fourthO2: () => hb(0, 0, 1.15, 4, true) + TX(40, 22, "×4", 8, BLUE),
+});
+Object.assign(D, {
+  haemoglobinAL: ["hub", [["haemoglobin", "A protein with a quaternary structure that carries oxygen.", "hbTop", "carries oxygen"], ["four polypeptide chains", "Two α and two β chains: the quaternary structure.", "fourChains", "2 α + 2 β"], ["haem group", "One in each chain; its iron ion binds one oxygen molecule.", "haemGroup", "iron binds O₂"], ["red blood cells", "Packed with haemoglobin, they carry oxygen in the blood.", "rbcs", "packed with haemoglobin"]]],
+  cooperativeAL: ["steps", [["first oxygen binds", "The first oxygen molecule binds with difficulty.", "firstO2", "with difficulty"], ["haemoglobin changes shape", "Binding the first oxygen changes the shape of the molecule.", "shapeChange", "change in shape"], ["more oxygen binds easily", "The second and third oxygens bind more easily.", "moreO2", "cooperative binding"], ["fourth oxygen", "Each haemoglobin carries up to four oxygen molecules.", "fourthO2", "four O₂ in all"]]],
+});
+// ------------------------------------------------------------------ A-level 3.3.4.1: tissue fluid
+const capTube = (x = 0, y = 0, w = 96) => G(x, y, R(-w / 2, -9, w, 18, { fill: RED, op: 0.14, stroke: RED, w: 1.5 }, 9) + dots([[-w / 2 + 14, 0], [-w / 2 + 40, 2], [w / 2 - 24, -1]], 4, RED, 0.6));
+Object.assign(ICON, {
+  arterioleEnd: () => capTube(0, -6) + [-30, -6, 18].map((x) => AR(x, 4, x, 26, BLUE, 1.5)).join("") + TX(14, -24, "high pressure", 7, RED),
+  tissueFluid: () => R(-50, -24, 100, 48, { fill: BLUE, op: 0.08, stroke: BLUE, w: 1, dash: "3 3" }) + cell(-26, 0, 15, PINK, 0.18) + cell(4, 4, 14, PINK, 0.18) + cell(32, -4, 14, PINK, 0.18) + dots([[-8, -16], [16, 18], [40, 16], [-40, 16]], 2.4, BLUE, 0.7),
+  venuleEnd: () => capTube(0, -6) + [-24, 0, 24].map((x) => AR(x, 26, x, 6, BLUE, 1.5)).join("") + dots([[-34, -6], [-12, -4], [12, -8], [34, -5]], 2.6, PURPLE, 0.9) + TX(30, -24, "proteins stay in", 7, PURPLE),
+  lymphVessels: () => G(0, 4, R(-46, -10, 92, 20, { fill: GREEN, op: 0.12, stroke: GREEN, w: 1.4 }, 10) + dots([[-24, 0], [0, 2], [24, -1]], 3, BLUE, 0.6)) + AR(-40, -26, -30, -10, BLUE, 1.4) + AR(40, -26, 30, -10, BLUE, 1.4),
+});
+Object.assign(D, {
+  tissueFluidAL: ["steps", [["arteriole end", "Hydrostatic pressure in the capillary is high, so fluid is forced out.", "arterioleEnd", "fluid forced out"], ["tissue fluid", "Bathes the cells; substances are exchanged with it.", "tissueFluid", "bathes the cells"], ["venule end", "Hydrostatic pressure has fallen; plasma proteins lower the water potential of the blood, so water returns by osmosis.", "venuleEnd", "water returns by osmosis"], ["lymph vessels", "Excess tissue fluid drains into them and returns to the blood.", "lymphVessels", "excess returns to the blood"]]],
+});
+T.peptidasesAL = (() => {
+  const n = 12, endoCuts = [4, 8], exoCuts = [[0, 3], [3, 3]];
+  const bead = (x, y, i) => E(x, y, 9, 9, { fill: [C.a1, C.a2, C.a3, C.a4, C.a5][i % 5], op: 0.55, stroke: C.ink, w: 1.1 });
+  const snip = (x, y) => L(x - 5, y - 12, x + 5, y + 12, RED, 2.6);
+  return {
+    w: 560, h: 290,
+    parts: {
+      polypeptide: "A long chain of amino acids joined by peptide bonds.",
+      endopeptidase: "Hydrolyses peptide bonds inside the chain, making many shorter polypeptides.",
+      exopeptidase: "Hydrolyses the peptide bonds at the ends of a chain, releasing single amino acids or dipeptides.",
+      dipeptidase: "Bound to the membranes of the ileum's epithelial cells; hydrolyses a dipeptide into two amino acids.",
+      "amino acid": "The monomer: small enough to be absorbed.",
+    },
+    facts: { internalCuts: () => endoCuts.every((c) => c > 0 && c < n), terminalCuts: () => exoCuts.every(([, len]) => len > 1) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const x0 = 40, g = 24;
+      s += part("polypeptide", this.parts.polypeptide, Array.from({ length: n }, (_, i) => bead(x0 + i * g + (i >= 4) * 10 + (i >= 8) * 10, 50, i)).join("") + L(x0, 50, x0 + (n - 1) * g + 20, 50, C.ink, 1));
+      s += part("endopeptidase", this.parts.endopeptidase, endoCuts.map((c, k) => snip(x0 + c * g - 7 + k * 10, 50)).join(""));
+      [[40, 0], [160, 1], [280, 2]].forEach(([x, j]) => { s += L(x, 140, x + 2 * g, 140, C.ink, 1) + [0, 1, 2].map((i) => bead(x + i * g, 140, j * 3 + i)).join("") + bead(x + 3 * g + 14, 140, j * 3 + 3); });
+      s += part("exopeptidase", this.parts.exopeptidase, [40, 160, 280].map((x) => snip(x + 2 * g + 19, 140)).join(""));
+      s += R(30, 238, 500, 16, { fill: PINK, op: 0.22, stroke: PINK, w: 1.4 }) + [80, 160, 240, 320, 400, 480].map((x) => L(x, 238, x, 254, PINK, 1)).join("");
+      s += part("dipeptidase", this.parts.dipeptidase, E(150, 230, 26, 11, { fill: PURPLE, op: 0.5, stroke: PURPLE, w: 1.3 }));
+      s += L(138, 210, 162, 210, C.ink, 1) + bead(138, 210, 1) + bead(162, 210, 2) + AR(200, 210, 250, 210, C.ink, 1.8);
+      s += part("amino acid", this.parts["amino acid"], bead(282, 204, 1) + bead(312, 216, 2));
+      t.push([20, 18, "1  Inside the chain", { size: 11, weight: 700, fill: C.soft, anchor: "start" }], [20, 104, "2  At the ends", { size: 11, weight: 700, fill: C.soft, anchor: "start" }], [20, 180, "3  On the epithelium", { size: 11, weight: 700, fill: C.soft, anchor: "start" }], [380, 262, "ileum epithelial cell membrane", { size: 9, fill: PINK }]);
+      m.push(["polypeptide", 40, 50, "L"], ["endopeptidase", x0 + 8 * g + 3, 38, "R"], ["exopeptidase", 280 + 2 * g + 19, 128, "R"], ["dipeptidase", 150, 238, "L"], ["amino acid", 312, 216, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
 for (const [name, [layout, panels]] of Object.entries(D)) T[`pic_${name}`] = picture(layout, panels);
 export const PICTURES = D;

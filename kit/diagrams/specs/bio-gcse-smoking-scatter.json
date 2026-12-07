@@ -80,5 +80,12 @@
  "axisLabels": [
   "cigarettes smoked per day",
   "lung cancer cases per 1000 people"
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Lung disease and risk factors"
+  }
  ]
 }

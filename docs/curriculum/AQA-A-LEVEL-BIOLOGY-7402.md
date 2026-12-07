@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 561 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 579 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -159,15 +159,15 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.2.4.k | Cell recognition and the immune system | content | 26 | Awaiting verification | undefined | u15-117 |
 | 3.2.4.l | Cell recognition and the immune system | content | 26 | Awaiting verification | undefined | u15-117 |
 | 3.2.4.m | Cell recognition and the immune system | skill | 26 | Awaiting verification | undefined | u15-117 |
-| 3.3.1.a | Surface area to volume ratio | content | 27 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.1.b | Surface area to volume ratio | content | 27 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.1.c | Surface area to volume ratio | skill | 27 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.2.a | Gas exchange | content | 28 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.2.b | Gas exchange | content | 28 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.2.c | Gas exchange | content | 28 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.2.d | Gas exchange | content | 28 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.2.e | Gas exchange | content | 28 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.2.f | Gas exchange | skill | 28 | Awaiting verification | likely gap | none (nearest –) |
+| 3.3.1.a | Surface area to volume ratio | content | 27 | Awaiting verification | undefined | u15-182 |
+| 3.3.1.b | Surface area to volume ratio | content | 27 | Awaiting verification | undefined | u15-182 |
+| 3.3.1.c | Surface area to volume ratio | skill | 27 | Awaiting verification | undefined | u15-182 |
+| 3.3.2.a | Gas exchange | content | 28 | Awaiting verification | undefined | u15-183, u15-184, u15-185 |
+| 3.3.2.b | Gas exchange | content | 28 | Awaiting verification | undefined | u15-183, u15-185 |
+| 3.3.2.c | Gas exchange | content | 28 | Awaiting verification | undefined | u15-186 |
+| 3.3.2.d | Gas exchange | content | 28 | Awaiting verification | undefined | u15-186 |
+| 3.3.2.e | Gas exchange | content | 28 | Awaiting verification | undefined | u15-187 |
+| 3.3.2.f | Gas exchange | skill | 28 | Awaiting verification | undefined | u15-188 |
 | 3.3.3.a | Digestion and absorption | content | 29 | Awaiting verification | likely gap | none (nearest –) |
 | 3.3.3.b | Digestion and absorption | content | 29 | Awaiting verification | likely gap | none (nearest –) |
 | 3.3.3.c | Digestion and absorption | content | 29 | Awaiting verification | likely gap | none (nearest –) |
@@ -283,24 +283,24 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.6.4.3.a | Control of blood water potential | content | 48 | Awaiting verification | undefined | u15-150 |
 | 3.6.4.3.b | Control of blood water potential | content | 48 | Awaiting verification | undefined | u15-150 |
 | 3.6.4.3.c | Control of blood water potential | content | 48 | Awaiting verification | undefined | u15-150 |
-| 3.7.1.a | Inheritance | content | 49 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.1.b | Inheritance | content | 49 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.1.c | Inheritance | content | 49 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.2.a | Populations | content | 50 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.2.b | Populations | content | 50 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.3.a | Evolution may lead to speciation | content | 51 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.3.b | Evolution may lead to speciation | content | 51 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.3.c | Evolution may lead to speciation | content | 51 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.3.d | Evolution may lead to speciation | content | 51 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.3.e | Evolution may lead to speciation | skill | 51 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.a | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.b | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.c | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.d | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.e | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.f | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.g | Populations in ecosystems | skill | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.RP12 | Populations in ecosystems | practical | 53 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.1.a | Inheritance | content | 49 | Awaiting verification | undefined | u15-171 |
+| 3.7.1.b | Inheritance | content | 49 | Awaiting verification | undefined | u15-171, u15-172, u15-173, u15-174 |
+| 3.7.1.c | Inheritance | content | 49 | Awaiting verification | undefined | u15-175 |
+| 3.7.2.a | Populations | content | 50 | Awaiting verification | undefined | u15-176 |
+| 3.7.2.b | Populations | content | 50 | Awaiting verification | undefined | u15-176 |
+| 3.7.3.a | Evolution may lead to speciation | content | 51 | Awaiting verification | undefined | u15-177 |
+| 3.7.3.b | Evolution may lead to speciation | content | 51 | Awaiting verification | undefined | u15-177, u15-178 |
+| 3.7.3.c | Evolution may lead to speciation | content | 51 | Awaiting verification | undefined | u15-178 |
+| 3.7.3.d | Evolution may lead to speciation | content | 51 | Awaiting verification | undefined | u15-178 |
+| 3.7.3.e | Evolution may lead to speciation | skill | 51 | Awaiting verification | undefined | u15-177, u15-178 |
+| 3.7.4.a | Populations in ecosystems | content | 52 | Awaiting verification | undefined | u15-179 |
+| 3.7.4.b | Populations in ecosystems | content | 52 | Awaiting verification | undefined | u15-179 |
+| 3.7.4.c | Populations in ecosystems | content | 52 | Awaiting verification | undefined | u15-179 |
+| 3.7.4.d | Populations in ecosystems | content | 52 | Awaiting verification | undefined | u15-180 |
+| 3.7.4.e | Populations in ecosystems | content | 52 | Awaiting verification | undefined | u15-181 |
+| 3.7.4.f | Populations in ecosystems | content | 52 | Awaiting verification | undefined | u15-181 |
+| 3.7.4.g | Populations in ecosystems | skill | 52 | Awaiting verification | undefined | u15-180, u15-181 |
+| 3.7.4.RP12 | Populations in ecosystems | practical | 53 | Awaiting verification | undefined | u15-180 |
 | 3.8.1.a | Alteration of the sequence of bases in DNA can alter the structure of proteins | content | 53 | Awaiting verification | undefined | u15-156 |
 | 3.8.1.b | Alteration of the sequence of bases in DNA can alter the structure of proteins | content | 53 | Awaiting verification | undefined | u15-156 |
 | 3.8.1.c | Alteration of the sequence of bases in DNA can alter the structure of proteins | skill | 53 | Awaiting verification | undefined | u15-156 |

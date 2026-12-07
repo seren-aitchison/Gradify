@@ -27,5 +27,17 @@
    "id": "thinWalls",
    "text": "the alveolus and capillary walls are each one cell thick"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "The human gas exchange system"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Ventilation of the lungs"
+  }
  ]
 }

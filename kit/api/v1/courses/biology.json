@@ -3058,6 +3058,41 @@
      "module": "Cells"
     },
     {
+     "id": "u15-182",
+     "title": "Surface area to volume ratio and exchange",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-183",
+     "title": "Gas exchange in single-celled organisms and insects",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-184",
+     "title": "Gas exchange in fish",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-185",
+     "title": "Gas exchange in leaves and xerophytes",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-186",
+     "title": "The human gas exchange system",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-187",
+     "title": "Ventilation of the lungs",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-188",
+     "title": "Lung disease and risk factors",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
      "id": "u15-121",
      "title": "DNA in prokaryotes, eukaryotes and organelles",
      "module": "Genetic information, variation and relationships between organisms"
@@ -3186,6 +3221,61 @@
      "id": "u15-150",
      "title": "Osmoregulation and the nephron",
      "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-171",
+     "title": "Genotype, phenotype and monohybrid inheritance",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-172",
+     "title": "Dihybrid crosses and independent assortment",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-173",
+     "title": "Sex linkage and X-linked disorders",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-174",
+     "title": "Autosomal linkage and epistasis",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-175",
+     "title": "The chi-squared test in genetics",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-176",
+     "title": "Populations, gene pools and the Hardy–Weinberg principle",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-177",
+     "title": "Variation, natural selection and types of selection",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-178",
+     "title": "Speciation and genetic drift",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-179",
+     "title": "Ecosystems, niches and carrying capacity",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-180",
+     "title": "Estimating population size and RP12",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-181",
+     "title": "Succession and the conservation of habitats",
+     "module": "Genetics, populations, evolution and ecosystems"
     },
     {
      "id": "u15-156",

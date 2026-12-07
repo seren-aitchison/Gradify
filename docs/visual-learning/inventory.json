@@ -5,33 +5,41 @@
   "sitesServingCourses": 31,
   "courses": 34,
   "coursesWithPlan": 6,
-  "lessons": 10282,
-  "written": 10149,
+  "lessons": 10300,
+  "written": 10167,
   "assessed": 2920,
   "plannedVisual": 1484,
   "plannedDiagram": 1347,
   "plannedLab": 409,
   "excluded": 1436,
-  "notAssessed": 7229,
-  "withDiagram": 1519,
+  "notAssessed": 7247,
+  "withDiagram": 1537,
   "withLab": 870,
   "withBoth": 306,
-  "withAny": 2083,
+  "withAny": 2101,
   "plannedNotDelivered": 0,
-  "placements": 1949,
+  "placements": 2009,
   "withInteractiveDiagram": 275,
   "withSimulation": 397,
   "withLabActivity": 232
  },
  "diagrams": {
-  "manifest": 1782,
-  "uniquePlaced": 1782,
-  "placements": 1949,
-  "reused": 144,
-  "byStatus": {"ai-reviewed":4,"approved":11,"validated":1767},
-  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1767},
-  "failing": [],
-  "unplaced": []
+  "manifest": 1827,
+  "uniquePlaced": 1820,
+  "placements": 2009,
+  "reused": 162,
+  "byStatus": {"ai-reviewed":4,"approved":11,"failed":7,"validated":1805},
+  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1805},
+  "failing": [
+   {"id":"bio-carb-digestion-al","course":"biology","lesson":"Digestion in mammals","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
+   {"id":"bio-peptidases-al","course":"biology","lesson":"Digestion in mammals","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
+   {"id":"bio-lipid-absorption-al","course":"biology","lesson":"Absorption in the ileum","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
+   {"id":"bio-haemoglobin-al","course":"biology","lesson":"Haemoglobin and the transport of oxygen","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
+   {"id":"bio-cooperative-binding-al","course":"biology","lesson":"Haemoglobin and the transport of oxygen","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
+   {"id":"bio-tissue-fluid-al","course":"biology","lesson":"Blood vessels and tissue fluid","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
+   {"id":"bio-capillary-pressure-al","course":"biology","lesson":"Blood vessels and tissue fluid","failed":["the lesson exists","the lesson places this diagram (D: line)"]}
+  ],
+  "unplaced": ["bio-capillary-pressure-al","bio-carb-digestion-al","bio-cooperative-binding-al","bio-haemoglobin-al","bio-lipid-absorption-al","bio-peptidases-al","bio-tissue-fluid-al"]
  },
  "problems": [
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-amylase-practical in u15 Investigating amylase and pH"},
@@ -601,20 +609,20 @@
    "pages": ["scigradify/biology/index.html","scigradify/chemistry/index.html","scigradify/physics/index.html"],
    "courses": ["biology","chemistry","physics"],
    "totals": {
-    "lessons": 2329,
-    "written": 2279,
+    "lessons": 2347,
+    "written": 2297,
     "assessed": 1935,
     "plannedVisual": 953,
     "plannedDiagram": 852,
     "plannedLab": 322,
     "excluded": 982,
-    "notAssessed": 344,
-    "withDiagram": 1023,
+    "notAssessed": 362,
+    "withDiagram": 1041,
     "withLab": 346,
     "withBoth": 246,
-    "withAny": 1123,
+    "withAny": 1141,
     "plannedNotDelivered": 0,
-    "placements": 1449,
+    "placements": 1509,
     "withInteractiveDiagram": 88,
     "withSimulation": 228,
     "withLabActivity": 43
@@ -1505,20 +1513,20 @@
    "plan": ["kit/diagrams/plans/biology.mjs"],
    "labs": 35,
    "totals": {
-    "lessons": 561,
-    "written": 561,
+    "lessons": 579,
+    "written": 579,
     "assessed": 391,
     "plannedVisual": 217,
     "plannedDiagram": 174,
     "plannedLab": 100,
     "excluded": 174,
-    "notAssessed": 170,
-    "withDiagram": 345,
+    "notAssessed": 188,
+    "withDiagram": 363,
     "withLab": 103,
     "withBoth": 61,
-    "withAny": 387,
+    "withAny": 405,
     "plannedNotDelivered": 0,
-    "placements": 768,
+    "placements": 828,
     "withInteractiveDiagram": 34,
     "withSimulation": 61,
     "withLabActivity": 8
@@ -3267,20 +3275,20 @@
      "title": "Biology lessons",
      "writtenUnit": true,
      "totals": {
-      "lessons": 170,
-      "written": 170,
+      "lessons": 188,
+      "written": 188,
       "assessed": 0,
       "plannedVisual": 0,
       "plannedDiagram": 0,
       "plannedLab": 0,
       "excluded": 0,
-      "notAssessed": 170,
-      "withDiagram": 170,
+      "notAssessed": 188,
+      "withDiagram": 188,
       "withLab": 3,
       "withBoth": 3,
-      "withAny": 170,
+      "withAny": 188,
       "plannedNotDelivered": 0,
-      "placements": 573,
+      "placements": 633,
       "withInteractiveDiagram": 3,
       "withSimulation": 0,
       "withLabActivity": 0
@@ -4523,6 +4531,62 @@
        "plan": {"verdict":"not yet assessed"}
       },
       {
+       "id": "u15-182",
+       "title": "Surface area to volume ratio and exchange",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-surface-volume","status":"validated"},{"id":"bio-surface-area-volume","status":"validated"},{"id":"bio-large-organisms-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-183",
+       "title": "Gas exchange in single-celled organisms and insects",
+       "written": true,
+       "diagrams": [{"id":"bio-simple-diffusion-al","status":"validated"},{"id":"bio-tracheal-system-al","status":"validated"},{"id":"bio-insect-water-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-184",
+       "title": "Gas exchange in fish",
+       "written": true,
+       "diagrams": [{"id":"bio-gills-al","status":"validated"},{"id":"bio-countercurrent-al","status":"validated"},{"id":"bio-parallel-flow-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-185",
+       "title": "Gas exchange in leaves and xerophytes",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-leaf-section","status":"validated"},{"id":"bio-gcse-stomata","status":"validated"},{"id":"bio-xerophyte-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-186",
+       "title": "The human gas exchange system",
+       "written": true,
+       "diagrams": [{"id":"bio-airway","status":"validated"},{"id":"bio-gcse-airways","status":"validated"},{"id":"bio-alveolus-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-187",
+       "title": "Ventilation of the lungs",
+       "written": true,
+       "diagrams": [{"id":"bio-inspiration-al","status":"validated"},{"id":"bio-gcse-airways","status":"validated"},{"id":"bio-expiration-al","status":"validated"},{"id":"bio-lung-pressure-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-188",
+       "title": "Lung disease and risk factors",
+       "written": true,
+       "diagrams": [{"id":"bio-alveolus-al","status":"validated"},{"id":"bio-lung-disease-al","status":"validated"},{"id":"bio-gcse-smoking-scatter","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
        "id": "u15-121",
        "title": "DNA in prokaryotes, eukaryotes and organelles",
        "written": true,
@@ -4760,6 +4824,104 @@
        "title": "Osmoregulation and the nephron",
        "written": true,
        "diagrams": [{"id":"bio-nephron-al","status":"validated"},{"id":"bio-ultrafiltration-al","status":"validated"},{"id":"bio-loop-henle-al","status":"validated"},{"id":"bio-adh-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-171",
+       "title": "Genotype, phenotype and monohybrid inheritance",
+       "written": true,
+       "diagrams": [{"id":"bio-geno-pheno-al","status":"validated"},{"id":"bio-monohybrid-cross","status":"validated"},{"id":"bio-codominance-al","status":"validated"},{"id":"bio-abo-cross","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-172",
+       "title": "Dihybrid crosses and independent assortment",
+       "written": true,
+       "diagrams": [{"id":"bio-gametes-dihybrid-al","status":"validated"},{"id":"bio-dihybrid-cross","status":"validated"},{"id":"bio-dihybrid-peas-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-173",
+       "title": "Sex linkage and X-linked disorders",
+       "written": true,
+       "diagrams": [{"id":"bio-xy-al","status":"validated"},{"id":"bio-xlinked-cross","status":"validated"},{"id":"bio-haemophilia-family-al","status":"validated"},{"id":"bio-pedigree-xlinked","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-174",
+       "title": "Autosomal linkage and epistasis",
+       "written": true,
+       "diagrams": [{"id":"bio-linked-genes-al","status":"validated"},{"id":"bio-crossover-linkage","status":"validated"},{"id":"bio-epistasis-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-175",
+       "title": "The chi-squared test in genetics",
+       "written": true,
+       "diagrams": [{"id":"bio-dihybrid-peas-al","status":"validated"},{"id":"bio-chi-squared-al","status":"validated"},{"id":"bio-chi-decision-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-176",
+       "title": "Populations, gene pools and the Hardy–Weinberg principle",
+       "written": true,
+       "diagrams": [{"id":"bio-gene-pool-al","status":"validated"},{"id":"bio-hw-conditions-al","status":"validated"},{"id":"bio-hardy-weinberg","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-177",
+       "title": "Variation, natural selection and types of selection",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-variation-sources-al","status":"validated"},
+        {"id":"bio-differential-survival-al","status":"validated"},
+        {"id":"bio-selection-types-al","status":"validated"},
+        {"id":"bio-selection-disruptive","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-178",
+       "title": "Speciation and genetic drift",
+       "written": true,
+       "diagrams": [{"id":"bio-allopatric-al","status":"validated"},{"id":"bio-sympatric-al","status":"validated"},{"id":"bio-drift-al","status":"validated"},{"id":"bio-genetic-drift","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-179",
+       "title": "Ecosystems, niches and carrying capacity",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-ecosystem-levels-al","status":"validated"},
+        {"id":"bio-niche-al","status":"validated"},
+        {"id":"bio-carrying-capacity-al","status":"validated"},
+        {"id":"bio-gcse-predator-prey","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-180",
+       "title": "Estimating population size and RP12",
+       "written": true,
+       "diagrams": [{"id":"bio-random-quadrat-al","status":"validated"},{"id":"bio-mark-recapture-al","status":"validated"},{"id":"bio-belt-transect-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-181",
+       "title": "Succession and the conservation of habitats",
+       "written": true,
+       "diagrams": [{"id":"bio-succession-al","status":"validated"},{"id":"bio-conservation-al","status":"validated"},{"id":"bio-farming-conservation-al","status":"validated"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },

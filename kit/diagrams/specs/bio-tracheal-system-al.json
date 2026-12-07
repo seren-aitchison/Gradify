@@ -1,0 +1,30 @@
+{
+ "id": "bio-tracheal-system-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Gas exchange in single-celled organisms and insects",
+ "title": "The tracheal system of an insect",
+ "caption": "Air enters through spiracles in the body wall and passes along the tracheae, which branch into very fine tracheoles. The tracheoles reach right into the tissues, so oxygen diffuses directly into the respiring cells, such as muscle cells, over a very short distance.",
+ "alt": "An insect's body from the side, with round spiracles along the bottom. Blue tubes run up from each spiracle and join a long tube; fine branches spread from it and end at red muscle cells.",
+ "description": [
+  "Spiracles: openings in the body wall.",
+  "Tracheae: tubes carrying air into the body.",
+  "Tracheoles: fine, highly branched tubes reaching into the tissues.",
+  "Muscle cells: oxygen diffuses into them directly from the tracheoles."
+ ],
+ "renderer": "anatomy",
+ "template": "trachealAL",
+ "labels": [
+  "spiracles",
+  "tracheae",
+  "tracheoles",
+  "muscle cells"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "tracheolesReachCells",
+   "text": "the tracheoles reach the respiring cells"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "bio-xerophyte-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Gas exchange in leaves and xerophytes",
+ "title": "Xerophytes: limiting water loss",
+ "caption": "Xerophytes are plants adapted to dry places. A thick waxy cuticle, stomata sunken in pits, hairs and leaves reduced to spines all reduce water loss, while still letting carbon dioxide reach the mesophyll.",
+ "alt": "A cactus at the top, linked to pictures of: a thick waxy layer on a leaf surface; a stoma sunk in a pit; hairs on a leaf surface; a stem with spines.",
+ "description": [
+  "Xerophytes: plants of dry places.",
+  "Thick waxy cuticle: less evaporation from the surface.",
+  "Sunken stomata: set in pits below the leaf surface.",
+  "Hairs: block air flow across the leaf surface.",
+  "Spines: leaves reduced to spines, a small surface area."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_xerophyteAL",
+ "labels": [
+  "xerophytes",
+  "thick waxy cuticle",
+  "sunken stomata",
+  "hairs",
+  "spines"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every panel is linked to the top one"
+  }
+ ]
+}
