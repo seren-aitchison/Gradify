@@ -2,6 +2,8 @@
 // Every other exam board's specification for a subject, covered from the lessons Gradify already has (built for AQA),
 // with new writing only where nothing teaches a point. The handover is docs/handover/OTHER-BOARDS.md.
 //
+//   Every command takes --subject (default biology); each subject has its own private folder, so subjects run side by side.
+//   node scripts/curriculum/boards.mjs fetch <sheet id> [--tabs Biology,Sources|all]   workbook tabs → data/curriculum/workbook/sheet/ (private)
 //   node scripts/curriculum/boards.mjs match <tab.csv> [--subject biology] [--units u15] [--all]
 //        reads one subject tab of the private specification workbook, merges bullets that say the same thing across
 //        boards (one idea, many boards), runs the lesson matcher (engine.mjs `propose`) on each idea against every
@@ -10,6 +12,9 @@
 //        couldn't settle, near-identical ones merged, each with its candidate lessons' titles and objectives
 //   node scripts/curriculum/boards.mjs send [--model claude-opus-5-5] / collect   the ask files through the Batch API
 //        (needs ANTHROPIC_API_KEY), or answer them with subagents instead (docs/handover/OTHER-BOARDS.md)
+//   node scripts/curriculum/boards.mjs packets [--per 8] [--only 01,02]   one self-contained file per writer (brief, points,
+//        the sources of the lessons to extend, a template for new ones): a writer reads one file and writes one draft
+//   node scripts/curriculum/boards.mjs check <NN>        a writer's draft: the lesson gates, and no 8 words copied from any board
 //   node scripts/curriculum/boards.mjs lesson <id>        one lesson's source, to extend it without reading its unit
 //   node scripts/curriculum/boards.mjs apply               read the model's replies (ask-NN.out.txt)
 //   node scripts/curriculum/boards.mjs plan                what to write: extend a lesson, or a new one, ranked by
@@ -29,8 +34,14 @@ import { lessonsOf } from "../growth/lesson-readiness.mjs";
 import { SPEC_ROWS } from "../../kit/curriculum/catalogue.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
-const DIR = path.join(root, "data/curriculum/workbook/boards"), STATE = path.join(DIR, "state.json");
 const args = process.argv.slice(2), cmd = args[0], opt = (k, d = null) => { const i = args.indexOf(`--${k}`); return i >= 0 ? args[i + 1] : d; }, flag = (k) => args.includes(`--${k}`);
+// one private folder per subject, so subjects can run side by side (biology's state from before moves into its own)
+const BASE = path.join(root, "data/curriculum/workbook/boards"), SUBJECT = opt("subject", "biology");
+const DIR = path.join(BASE, SUBJECT), STATE = path.join(DIR, "state.json");
+if (SUBJECT === "biology" && fs.existsSync(path.join(BASE, "state.json")) && !fs.existsSync(STATE)) {
+  fs.mkdirSync(DIR, { recursive: true });
+  for (const f of fs.readdirSync(BASE)) if (fs.statSync(path.join(BASE, f)).isFile()) fs.renameSync(path.join(BASE, f), path.join(DIR, f));
+}
 const today = () => new Date().toISOString().slice(0, 10);
 const load = () => { if (!fs.existsSync(STATE)) { console.log("no state yet: run `match <Biology tab CSV>` first (docs/handover/OTHER-BOARDS.md)"); process.exit(1); } return JSON.parse(fs.readFileSync(STATE, "utf8")); };
 const save = (s) => { fs.mkdirSync(DIR, { recursive: true }); fs.writeFileSync(STATE, JSON.stringify(s)); };
@@ -277,16 +288,113 @@ function plan() {
     lines.push("");
   }
   fs.writeFileSync(path.join(DIR, "plan.md"), lines.join("\n"));
+  fs.writeFileSync(path.join(DIR, "plan.json"), JSON.stringify(ranked.map((g) => {
+    const L = s.lessons[g.target], near = g.items.map((x) => x.cands[0]?.id).filter(Boolean);
+    return { kind: !L || g.items.filter((x) => x.verdict.v === "N").length > 6 ? "NEW" : "EXTEND", target: L ? g.target : null, name: L ? L.t : g.target.replace(/^new: /, ""),
+      nearest: L ? g.target : near.sort((a, b) => near.filter((v) => v === b).length - near.filter((v) => v === a).length)[0] || null, specs: [...g.specs], weight: g.weight,
+      items: g.items.map((x) => ({ id: x.id, v: x.verdict.v, note: x.verdict.note || "", text: x.text.replace(/\s+/g, " ").slice(0, 200), boards: [...new Set(x.members.map((m) => m.spec.split("-")[0]))] })) };
+  })));
   console.log(`${work.length} points to write in ${ranked.length} groups: ${ranked.filter((g) => s.lessons[g.target]).length} lessons to extend, ${ranked.filter((g) => !s.lessons[g.target]).length} new topics. Plan: ${path.relative(root, path.join(DIR, "plan.md"))}`);
 }
 
 // ---------- lesson: one lesson's source, without reading its whole unit (u15 is about 2 MB) ----------
-function lesson() {
-  const s = load(), id = args[1], l = s.lessons[id]; if (!l) throw new Error(`usage: boards.mjs lesson <id> (unknown ${id})`);
-  const src = fs.readFileSync(path.join(root, "kit/courses", s.subject, "notes", `${l.u}.js`), "utf8");
-  const at = src.indexOf(`\n## ${l.t}\n`); if (at < 0) throw new Error(`"${l.t}" not found in ${l.u}.js`);
+const unitSrc = new Map();
+function block(s, id) {
+  const l = s.lessons[id]; if (!l) return null;
+  const f = path.join(root, "kit/courses", s.subject, "notes", `${l.u}.js`);
+  if (!unitSrc.has(f)) unitSrc.set(f, fs.readFileSync(f, "utf8"));
+  const src = unitSrc.get(f), at = src.indexOf(`\n## ${l.t}\n`); if (at < 0) return null;
   const end = src.indexOf("\n## ", at + 4);
-  console.log(`# ${id} in kit/courses/${s.subject}/notes/${l.u}.js (republish the edited block under the same title)\n${src.slice(at + 1, end < 0 ? src.lastIndexOf("`") : end)}`);
+  // the notes file is a template literal: publish escapes \\, ` and ${ (ship-lessons.mjs), so undo exactly that, or a
+  // republished lesson would be escaped twice
+  return src.slice(at + 1, end < 0 ? src.lastIndexOf("`") : end).replace(/\\([\\`$])/g, "$1").trimEnd();
+}
+function lesson() {
+  const s = load(), id = args[1], b = block(s, id); if (!b) throw new Error(`usage: boards.mjs lesson <id> (unknown ${id})`);
+  console.log(`# ${id} (republish the edited block under the same title)\n${b}`);
+}
+
+// ---------- packets: one self-contained file per writer ----------
+// A writer reads its packet in one call and writes one draft: the brief, then each group's points, with the current
+// source of every lesson to extend (so it never opens a 2 MB unit file) and, for new lessons, the nearest lesson as the
+// format to follow. Groups go to packets in plan order, about `--per` lessons each.
+const BRIEF = (n, draft) => `Gradify writer packet ${n}. Write in Gradify's own words: the "board" text below is the exam boards' copyright, for
+reference only; never copy 8 words in a row from it (the checker refuses it).
+
+Do exactly this:
+1. For each EXTEND group: copy the lesson's source shown, keep its "## Title" line and everything that is right, and add
+   what the points need: a short H: section (or bullets in the nearest one), any new T: terms, and one question that
+   checks the new material. Keep the lesson's level and voice. Do not renumber or drop existing exam questions.
+2. For each NEW group: write one lesson that teaches the points, in exactly the format of the template lesson shown
+   (the same line prefixes, sections, terms, summary, questions and three EXAM questions with mark points). Give it
+   REQ: lines copied from the nearest lesson. New exam question ids are written as EXAM<marks>#NEW-e1, #NEW-e2, …:
+   publishing gives them real ids. Diagrams: reuse an existing D: line from a related lesson; don't invent new ones.
+3. Put every lesson, one after another, in ${draft} with ONE Write call.
+4. Run: node scripts/curriculum/boards.mjs check ${n} --subject ${SUBJECT}   (the lesson gates, plus no copying of the boards)
+   Fix what it reports with Edit, and run it again, until it reports no problems (at most 4 rounds).
+5. Reply with one line only: "packet ${n}: N lessons, check clean" (or the problems you could not fix).
+Read no other file. Do not publish.`;
+function packets() {
+  const s = load(), per = Number(opt("per", 8)), only = opt("only");
+  const plan = JSON.parse(fs.readFileSync(path.join(DIR, "plan.json"), "utf8")), out = [];
+  let cur = [];
+  for (const g of plan) { cur.push(g); if (cur.length >= per) { out.push(cur); cur = []; } }
+  if (cur.length) out.push(cur);
+  for (const f of fs.readdirSync(DIR).filter((f) => /^write-\d+\.(md|ids\.json)$/.test(f))) fs.rmSync(path.join(DIR, f));
+  let chars = 0;
+  out.forEach((gs, i) => {
+    const n = String(i + 1).padStart(2, "0"); if (only && !only.split(",").includes(n)) return;
+    const draft = path.join(DIR, `write-${n}.draft.txt`), parts = [BRIEF(n, draft)], shown = new Set();
+    const tpl = gs.find((g) => g.kind === "NEW" && g.nearest)?.nearest;
+    if (tpl && !gs.some((g) => g.kind === "EXTEND")) { parts.push(`\n=== TEMPLATE lesson (format to follow): ${tpl}\n${block(s, tpl)}`); shown.add(tpl); }
+    for (const g of gs) {
+      parts.push(`\n=== ${g.kind} ${g.kind === "EXTEND" ? `${g.target} "${g.name}"` : `"${g.name}" (place it after ${g.nearest || "the end of the unit"})`}  · boards: ${g.specs.join(", ")}`);
+      for (const x of g.items) parts.push(`- ${x.v}${x.note ? `: ${x.note}` : ""}  | board: ${x.text}  [${x.boards.join(" ")}]`);
+      if (g.kind === "EXTEND" && !shown.has(g.target)) { parts.push(`--- current source of ${g.target}:\n${block(s, g.target)}`); shown.add(g.target); }
+      else if (g.kind === "NEW" && g.nearest && !shown.has(g.nearest)) parts.push(`--- nearest lesson ${g.nearest}: "${s.lessons[g.nearest]?.t}" (its REQ: lines: ${(block(s, g.nearest)?.match(/^REQ:.*$/gm) || []).slice(0, 3).join(" · ")})`);
+    }
+    if (!tpl && !gs.some((g) => g.kind === "EXTEND")) parts.push("\n(no template: copy the format of any lesson printed by node scripts/curriculum/boards.mjs lesson <id>)");
+    const text = parts.join("\n"); chars += text.length;
+    fs.writeFileSync(path.join(DIR, `write-${n}.md`), text + "\n");
+    fs.writeFileSync(path.join(DIR, `write-${n}.ids.json`), JSON.stringify(gs.flatMap((g) => g.items.map((x) => x.id))));
+  });
+  console.log(`${plan.length} groups in ${out.length} packets (${Math.round(chars / 4 / 1000)}k tokens to read in all) in ${path.relative(root, DIR)}/write-NN.md`);
+  console.log(`writer prompt: "Read <packet> in one call and follow it exactly." Then publish each clean draft in turn: node scripts/content/ship-lessons.mjs publish <draft> --subject ${SUBJECT}`);
+}
+
+// ---------- check: a writer's draft passes the lesson gates and copies no board's wording ----------
+// ship-lessons.mjs only compares a draft with AQA's text (its REQ lines); the other boards' bullets are private, so the
+// copy check against them runs here, on the full text of every point in the packet.
+async function checkDraft() {
+  const n = String(args[1] || "").padStart(2, "0"), draft = path.join(DIR, `write-${n}.draft.txt`), ids = path.join(DIR, `write-${n}.ids.json`);
+  if (!fs.existsSync(draft)) throw new Error(`no draft ${path.relative(root, draft)}`);
+  const { execFileSync } = await import("node:child_process"), { longestSharedRun } = await import("../knowledge/lib.mjs");
+  let ok = true;
+  try { process.stdout.write(execFileSync("node", [path.join(root, "scripts/content/ship-lessons.mjs"), "check", draft, "--subject", SUBJECT], { encoding: "utf8" })); }
+  catch (e) { ok = false; process.stdout.write(`${e.stdout || ""}${e.stderr || ""}`); }
+  const want = new Set(fs.existsSync(ids) ? JSON.parse(fs.readFileSync(ids, "utf8")) : []), text = fs.readFileSync(draft, "utf8");
+  for (const x of load().ideas.filter((i) => want.has(i.id))) {
+    const run = longestSharedRun(text, x.text);
+    if (run.words >= 8) { ok = false; console.log(`copies ${run.words} words of a board's wording ("${run.run}"): say it in Gradify's own words`); }
+  }
+  console.log(ok ? `packet ${n}: clean` : `packet ${n}: fix the problems above`); if (!ok) process.exitCode = 1;
+}
+
+// ---------- fetch: the workbook's tabs straight from the sheet (private: saved outside git) ----------
+// node scripts/curriculum/boards.mjs fetch <sheet id> [--tabs Biology,Sources]. The sheet must be shared "anyone with the
+// link" and docs.google.com allowed by the environment's network. The id is not stored anywhere in the repository.
+async function fetchSheet() {
+  const id = args[1] && !args[1].startsWith("--") ? args[1] : process.env.GRADIFY_SHEET; if (!id) throw new Error("usage: boards.mjs fetch <sheet id> [--tabs Biology,Sources]");
+  const want = opt("tabs", "Biology,Sources"), dir = path.join(root, "data/curriculum/workbook/sheet"); fs.mkdirSync(dir, { recursive: true });
+  const html = await (await fetch(`https://docs.google.com/spreadsheets/d/${id}/htmlview`)).text();
+  const gid = new Map([...html.matchAll(/\{name: "([^"]*)"[^}]*?gid: "(\d+)"/g)].map((m) => [m[1], m[2]]));
+  // "all" for workbook.mjs, which rebuilds the whole public catalogue from every subject tab
+  const tabs = want === "all" ? [...gid.keys()] : want.split(",");
+  for (const t of tabs) {
+    const g = gid.get(t) || [...gid].find(([k]) => k.startsWith(t))?.[1]; if (!g) { console.log(`no tab "${t}" (tabs: ${[...gid.keys()].join(", ")})`); continue; }
+    const csv = await (await fetch(`https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&gid=${g}`)).text();
+    const f = path.join(dir, `${t.replace(/[ /,]/g, "_")}.csv`); fs.writeFileSync(f, csv); console.log(`${t}: ${Math.round(csv.length / 1024)} KB → ${path.relative(root, f)}`);
+  }
 }
 
 // ---------- catalogue: each board's sections with the lessons that teach them ----------
@@ -327,6 +435,6 @@ function status() {
   for (const sp of s.specs) console.log(`    ${String(sp.id).padEnd(54)} ${String(sp.bullets).padStart(5)} bullets  (${sp.board}: ${sp.name})`);
 }
 
-const CMDS = { match, ask, send, collect, apply, plan, lesson, catalogue, status };
-if (!CMDS[cmd]) { console.error("usage: boards.mjs match <tab.csv> | ask | send | collect | apply | plan | lesson <id> | catalogue | status"); process.exit(1); }
+const CMDS = { fetch: fetchSheet, check: checkDraft, match, ask, send, collect, apply, plan, packets, lesson, catalogue, status };
+if (!CMDS[cmd]) { console.error("usage: boards.mjs fetch <sheet id> | match <tab.csv> | ask | send | collect | apply | plan | packets [--per 8] | check <NN> | lesson <id> | catalogue | status   [--subject biology]"); process.exit(1); }
 await CMDS[cmd]();

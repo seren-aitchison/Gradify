@@ -82,8 +82,10 @@ export async function publish(draftText) {
   let next = Math.max(...Object.keys(P.ids).map((id) => Number(id.slice(4)))) + 1;
   const linked = [], done = [];
   for (const l of splitUnit(draftText)) {
-    const text = l.text.split("\n").filter((x, i) => i === 0 || !/^\s*TIER:/.test(x)), withTier = [text[0], "TIER: AI-checked", ...text.slice(1)].join("\n");
+    const text = l.text.split("\n").filter((x, i) => i === 0 || !/^\s*TIER:/.test(x));
     const id = byKey.get(titleKey(l.title)) || `${P.id}-${String(next++).padStart(2, "0")}`;
+    // writers working in parallel can't know the lesson id, so they write EXAM3#NEW-e1; give those their real id here
+    const withTier = [text[0], "TIER: AI-checked", ...text.slice(1)].join("\n").replace(/#NEW-e(\d+)/g, `#${subject}-${id}-e$1`);
     const reqs = [...withTier.matchAll(/^REQ:\s*(\S+)/gm)].map((m) => m[1]);
     P.ids[id] = l.title; byKey.set(titleKey(l.title), id); texts.set(id, withTier);
     P.lessons[id] = { topic: `${subject}/${titleKey(l.title).replace(/\s+/g, "-")}`, module: placeOf(reqs)?.topic || "Other", tier: "AI-checked", hash: fp(withTier), reqs, publishedOn: P.lessons[id]?.publishedOn || today() };
