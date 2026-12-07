@@ -145,3 +145,18 @@
 .st-live li { display: flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; }
 .st-live li > span:not(.st-av) { display: grid; min-width: 0; } .st-live li b { font-size: 14px; }
 .st-live li small { font-size: 12px; color: var(--g-sub); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* loading: card-shaped placeholders with a slow shimmer (still under reduced motion) */
+.st-skels { display: grid; gap: 14px; }
+.st-skel { display: grid; grid-template-columns: 38px 1fr; gap: 10px 12px; padding: 16px; }
+.st-skel i { display: block; height: 12px; border-radius: 6px; background: linear-gradient(90deg, color-mix(in srgb, var(--g-ink) 7%, transparent) 30%, color-mix(in srgb, var(--g-ink) 12%, transparent) 50%, color-mix(in srgb, var(--g-ink) 7%, transparent) 70%) 0 0 / 300% 100%; animation: st-shim 1.4s ease-in-out infinite; }
+.st-skel .a { width: 38px; height: 38px; border-radius: 50%; grid-row: span 2; }
+.st-skel .w60 { width: 60%; align-self: end; } .st-skel .w40 { width: 40%; }
+.st-skel .b { grid-column: 1 / -1; height: 64px; border-radius: 10px; }
+@keyframes st-shim { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@media (prefers-reduced-motion: reduce) { .st-skel i { animation: none; } }
+
+/* 44px tap targets: the controls keep their look, their hit area grows to at least 44×44 */
+.st :is(.st-scope .chip, .st-starters .chip, .st-who, .st-kudos, .st-track, .st-more) { position: relative; }
+.st :is(.st-scope .chip, .st-starters .chip, .st-who, .st-kudos, .st-track, .st-more, .st-x)::after { content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
+.st-scope { padding-block: 3px; } .st-more { min-height: 44px; }

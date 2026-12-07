@@ -365,32 +365,57 @@ function fit(src, theme, format, { mark: withMark = false } = {}) {
 /** mark a card made from the sample year, on the image itself: a pill at the top of the card and a faint word across
  *  it, so a cropped or forwarded copy still can't pass for someone's real year */
 /** a sticker: the last 30 days as dots on a see-through PNG (1080×720), to lay over a photo or a story. No surface:
- *  light ink for Obsidian (dark photos), dark ink for Paper and Tinted. cells: 30 days, oldest first, { lvl }. */
-export function drawSticker({ tracker, cells, theme, streak = 0, title = "", club = null }) {
+ *  light ink for Obsidian (dark photos), dark ink for Paper and Tinted. cells: 30 days, oldest first, { lvl }.
+ *  style "grid" is a strict 10×3; "constellation" nudges each dot a little off the grid and joins the days of a run with
+ *  a hairline (about 1.5px on screen, half the accent's strength), the last day of a 3-day run or longer glowing.
+ *  bare (Hide stats): only the dots and the getgradify.com mark, for a quiet background. */
+export function drawSticker({ tracker, cells, theme, streak = 0, title = "", club = null, shape = "", style = "grid", bare = false }) {
   const H = 720, [c, g] = canvas(H), ink = theme.dark ? "#ffffff" : "#16161a", soft = theme.dark ? "rgba(255,255,255,.72)" : "rgba(22,22,26,.66)";
+  const glowInk = theme.dark ? "rgba(0,0,0,.45)" : "rgba(255,255,255,.6)", star = style === "constellation";
   g.clearRect(0, 0, W, H);
   // a soft shadow keeps the ink legible on a busy photo
-  g.shadowColor = theme.dark ? "rgba(0,0,0,.45)" : "rgba(255,255,255,.6)"; g.shadowBlur = 18;
-  drawIcon(g, tracker.icon || "check", 72, 66, 64, theme.accent);
-  text(g, tracker.name, 158, 116, { size: 56, weight: 800, colour: ink, max: 560, track: -1 });
-  const on = cells.filter((x) => x.lvl > 0).length;
-  text(g, `${on}/30`, W - 72, 116, { size: 64, weight: 800, colour: ink, align: "right", track: -1.5 });
-  const pitch = (W - 144) / 10, r = pitch * .38;
-  cells.slice(-30).forEach((x, i) => {
-    const cx = 72 + (i % 10) * pitch + pitch / 2, cy = 196 + Math.floor(i / 10) * pitch + pitch / 2;
-    if (x.lvl > 0) { g.fillStyle = colourOf(tracker, x.lvl, theme); g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.fill(); }
+  g.shadowColor = glowInk; g.shadowBlur = 18;
+  const days = cells.slice(-30), on = days.filter((x) => x.lvl > 0).length;
+  if (!bare) {
+    drawIcon(g, tracker.icon || "check", 72, 66, 64, theme.accent);
+    text(g, tracker.name, 158, 116, { size: 56, weight: 800, colour: ink, max: 560, track: -1 });
+    text(g, `${on}/30`, W - 72, 116, { size: 64, weight: 800, colour: ink, align: "right", track: -1.5 });
+  }
+  const top = bare ? 150 : 196, pitch = (W - 144) / 10, r = pitch * (star ? .3 : .38);
+  // where each day sits: on the grid, or (constellation) nudged by a fixed pattern so the same days always look the same
+  const jit = (i, k) => { const x = Math.sin((i + 1) * (k ? 78.233 : 12.9898)) * 43758.5453; return (x - Math.floor(x) - .5) * pitch * .34; };
+  // constellation runs as a snake (the middle row right to left), so the next day is always beside the last
+  const col = (i) => (star && Math.floor(i / 10) % 2 ? 9 - (i % 10) : i % 10);
+  const pos = days.map((_, i) => [72 + col(i) * pitch + pitch / 2 + (star ? jit(i, 0) : 0), top + Math.floor(i / 10) * pitch + pitch / 2 + (star ? jit(i, 1) : 0)]);
+  if (star) {
+    g.save(); g.shadowBlur = 0; g.strokeStyle = theme.accent; g.globalAlpha = .5; g.lineWidth = 4; g.lineCap = "round";
+    for (let i = 1; i < days.length; i++) if (days[i].lvl > 0 && days[i - 1].lvl > 0) { g.beginPath(); g.moveTo(...pos[i - 1]); g.lineTo(...pos[i]); g.stroke(); }
+    g.restore();
+  }
+  let run = 0;
+  days.forEach((x, i) => {
+    const [cx, cy] = pos[i];
+    run = x.lvl > 0 ? run + 1 : 0;
+    if (x.lvl > 0) {
+      const peak = star && run >= 3 && !(days[i + 1]?.lvl > 0);
+      g.save(); if (peak) { g.shadowColor = theme.accent; g.shadowBlur = 34; } else if (star) g.shadowBlur = 0;
+      g.fillStyle = colourOf(tracker, x.lvl, theme); g.beginPath(); g.arc(cx, cy, peak ? r * 1.15 : r, 0, Math.PI * 2); g.fill(); g.restore();
+    } else if (star) { g.save(); g.shadowBlur = 0; g.fillStyle = soft; g.globalAlpha = .45; g.beginPath(); g.arc(cx, cy, 5, 0, Math.PI * 2); g.fill(); g.restore(); }
     else { g.save(); g.shadowBlur = 0; g.strokeStyle = soft; g.globalAlpha = .55; g.lineWidth = 5; g.beginPath(); g.arc(cx, cy, r - 3, 0, Math.PI * 2); g.stroke(); g.restore(); }
   });
-  const by = 196 + 3 * pitch + 78; let x = 72;
-  const pill = (label, ic) => {
-    g.font = `700 36px ${SANS}`; const w = g.measureText(label).width + (ic ? 76 : 44);
-    g.save(); g.shadowBlur = 0; g.globalAlpha = theme.dark ? .16 : .1; fill(g, ink, x, by - 50, w, 70, 35); g.restore();
-    if (ic) drawIcon(g, ic, x + 22, by - 32, 34, theme.accent);
-    text(g, label, x + (ic ? 64 : 22), by, { size: 36, weight: 700, colour: ink }); x += w + 18;
-  };
-  if (streak > 1) pill(`${streak}-day streak`, "flame");
-  if (title) pill(title, "trophy");
-  if (club) pill(club.name, club.icon);
+  if (!bare) {
+    const by = top + 3 * pitch + 78; let x = 72;
+    const pill = (label, ic) => {
+      g.font = `700 36px ${SANS}`; const w = g.measureText(label).width + (ic ? 76 : 44);
+      if (x + w > W - 72) return;
+      g.save(); g.shadowBlur = 0; g.globalAlpha = theme.dark ? .16 : .1; fill(g, ink, x, by - 50, w, 70, 35); g.restore();
+      if (ic) drawIcon(g, ic, x + 22, by - 32, 34, theme.accent);
+      text(g, label, x + (ic ? 64 : 22), by, { size: 36, weight: 700, colour: ink }); x += w + 18;
+    };
+    if (streak > 1) pill(`${streak}-day streak`, "flame");
+    if (title) pill(title, "trophy");
+    if (shape) pill(shape, "sparkles"); else if (club) pill(club.name, club.icon);
+  }
   g.shadowBlur = 0;
   text(g, "getgradify.com", 72, H - 48, { size: 30, weight: 600, colour: soft });
   return c;
