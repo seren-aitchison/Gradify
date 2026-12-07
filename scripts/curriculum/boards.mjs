@@ -275,7 +275,8 @@ function plan() {
   const clusters = [];
   for (const x of loose) {
     const b = bag(x); let best = null, bs = 0.2;
-    for (const c of clusters) { let n = 0; for (const t of b) if (c.bag.has(t)) n++; const sc = n / Math.min(b.size, c.seed.size || 1); if (sc > bs) { bs = sc; best = c; } }
+    // against the cluster's first point only, and at most 12 a cluster: a growing word bag swallowed unrelated points
+    for (const c of clusters) { if (c.items.length >= 12) continue; let n = 0; for (const t of b) if (c.seed.has(t)) n++; const sc = n / Math.min(b.size, c.seed.size || 1); if (sc > bs) { bs = sc; best = c; } }
     if (best) { best.items.push(x); for (const t of b) best.bag.add(t); } else clusters.push({ seed: b, bag: new Set(b), items: [x] });
   }
   for (const c of clusters) { const name = c.items.find((x) => x.verdict.note)?.verdict.note || c.items[0].text.slice(0, 60); groups.set(`new: ${name}`, { target: `new: ${name}`, items: c.items }); }
@@ -351,9 +352,11 @@ own words, never 8 words in a row from it (the checker refuses it). Match the le
    bullet, D:, M1@n/MS1@n question and closing K: lines, plus any new T: terms, one Q: card, one SUM: line, and REQ:
    lines only if a new AQA statement applies. To add lines inside an existing section instead, put "@@ <start of the
    existing line they follow>" before them. The script places everything; never repeat existing lines.
-2. NEW groups: write the whole lesson, "## <Title>", in exactly the format of the TEMPLATE lesson (same line kinds,
-   sections, terms, cards, summary, sources, and three EXAM questions with mark points). REQ: lines from the nearest
-   lesson's list that fit best.
+2. NEW groups: write one whole lesson per coherent topic, "## <Title>", in exactly the format of the TEMPLATE lesson
+   (same line kinds, sections, terms, cards, summary, sources, and three EXAM questions with mark points). If a group
+   mixes unrelated points, write a lesson per topic; if a point belongs in the nearest lesson shown, add it there as a
+   patch instead (rule 1). Never repeat what the nearest lesson's outline already teaches. A new title must not be any
+   existing lesson's title. REQ: lines from the nearest lesson's that fit best.
 3. Exam ids: EXAM<marks>#NEW-e1, #NEW-e2, … (real ids are given on publishing). Diagrams: reuse a D: line shown here.
 ${api ? `4. Reply with the draft only: every patch and lesson, one after another, and nothing else (no preamble, no code fence).
    A checker runs the lesson gates on it and sends back anything to fix.` : `4. One Write call: all patches and lessons, one after another, to ${draft}
@@ -362,16 +365,23 @@ ${api ? `4. Reply with the draft only: every patch and lesson, one after another
 Read no other file. Do not publish.`}`;
 
 function packets() {
-  const s = load(), only = opt("only"), per = { EXTEND: Number(opt("per", 10)), NEW: Number(opt("per-new", 3)) };
+  const s = load(), only = opt("only"), per = { EXTEND: Number(opt("per", 10)), NEW: Number(opt("per-new", 5)) };
   const plan = JSON.parse(fs.readFileSync(path.join(DIR, "plan.json"), "utf8")), out = [];
   // NEW groups together and EXTEND groups together, so a packet needs at most one full template lesson
-  for (const kind of ["EXTEND", "NEW"]) { const gs = plan.filter((g) => g.kind === kind); for (let i = 0; i < gs.length; i += per[kind]) out.push(gs.slice(i, i + per[kind])); }
+  const ext = plan.filter((g) => g.kind === "EXTEND"); for (let i = 0; i < ext.length; i += per.EXTEND) out.push(ext.slice(i, i + per.EXTEND));
+  // new topics sorted by their nearest lesson, so related ones reach the same writer (no two lessons on one topic),
+  // packed by points: up to 20 points, at most --per-new groups
+  const nu = plan.filter((g) => g.kind === "NEW").sort((a, b) => (a.nearest || "~").localeCompare(b.nearest || "~", undefined, { numeric: true }));
+  for (let cur = [], pts = 0, i = 0; i < nu.length; i++) {
+    cur.push(nu[i]); pts += nu[i].items.length;
+    if (pts >= 20 || cur.length >= per.NEW || i === nu.length - 1) { out.push(cur); cur = []; pts = 0; }
+  }
   // new packets: every earlier draft, fix note and round count goes, except what was shipped
   for (const f of fs.readdirSync(DIR).filter((f) => /^write-\d+\.(md|ids\.json|draft\.txt|full\.txt|problems\.txt|round)$/.test(f))) fs.rmSync(path.join(DIR, f));
   let chars = 0;
   out.forEach((gs, i) => {
     const n = String(i + 1).padStart(2, "0"); if (only && !only.split(",").includes(n)) return;
-    const parts = [BRIEF(n, path.join(DIR, `write-${n}.draft.txt`), flag("api"))];
+    const parts = [BRIEF(n, path.join(DIR, `write-${n}.draft.txt`), flag("api"))], outlined = new Set();
     const tpl = gs.find((g) => g.kind === "NEW" && g.nearest)?.nearest || (gs[0].kind === "NEW" ? Object.keys(s.lessons).find((id) => block(s, id)) : null);
     if (tpl) parts.push(`\n=== TEMPLATE lesson (the format to follow): ${tpl}\n${block(s, tpl)}`);
     else parts.push(`\n=== FORMAT: a section and closing lines from ${gs[0].target} (copy the syntax, not the content)\n${sample(s, gs[0].target)}`);
@@ -379,7 +389,8 @@ function packets() {
       parts.push(`\n=== ${g.kind} ${g.kind === "EXTEND" ? `${g.target} "${g.name}"` : `"${g.name}" (goes after ${g.nearest || "the last lesson"})`}  · boards: ${g.specs.join(", ")}`);
       for (const x of g.items) parts.push(`- ${x.v}${x.note ? `: ${x.note}` : ""}  | board: ${x.text}`);
       if (g.kind === "EXTEND") parts.push(`--- outline of ${g.target} (what it already has):\n${outline(s, g.target)}`);
-      else if (g.nearest && g.nearest !== tpl) parts.push(`--- nearest lesson ${g.nearest} "${s.lessons[g.nearest]?.t}": ${(block(s, g.nearest)?.match(/^(REQ|D):.*$/gm) || []).join(" · ")}`);
+      else if (g.nearest && !outlined.has(g.nearest)) { outlined.add(g.nearest); parts.push(`--- nearest lesson, outline of ${g.nearest} (what it already teaches; patch it with "+++ ${g.nearest}"):\n${outline(s, g.nearest)}`); }
+      else if (g.nearest) parts.push(`--- nearest lesson: ${g.nearest} (outline above)`);
     }
     const text = parts.join("\n"); chars += text.length;
     fs.writeFileSync(path.join(DIR, `write-${n}.md`), text + "\n");
@@ -393,7 +404,11 @@ function packets() {
 function assemble(s, draftText) {
   const out = [], problems = [];
   for (const chunk of draftText.split(/\n(?=\+\+\+ |## )/).map((c) => c.trim()).filter(Boolean)) {
-    if (chunk.startsWith("## ")) { out.push(chunk); continue; }
+    if (chunk.startsWith("## ")) {
+      const t = chunk.split("\n")[0].slice(3).trim(), used = Object.entries(s.lessons).find(([, l]) => l.t.toLowerCase() === t.toLowerCase());
+      if (used) problems.push(`"${t}" is already lesson ${used[0]}'s title: publishing would replace it. Choose a new title, or patch ${used[0]}`);
+      out.push(chunk); continue;
+    }
     const id = chunk.match(/^\+\+\+\s*(\S+)/)?.[1], base = id && block(s, id);
     if (!base) { problems.push(`patch "${chunk.split("\n")[0]}": no such lesson`); continue; }
     const L = base.split("\n"), last = (re) => L.reduce((m, x, i) => (re.test(x) ? i : m), -1);
