@@ -34,7 +34,13 @@ export function createSocial({ onChange = () => {} } = {}) {
     if (r.error) { if (was) S.aud[tracker] = was; else delete S.aud[tracker]; onChange(S); throw r.error; }
   };
   S.post = async (row) => {
-    const { data, error } = await S.db.from("dot_posts").insert(row).select("id, verified").single();
+    // the slipstream columns arrive with the third migration; before it, ask for what's there
+    let { data, error } = await S.db.from("dot_posts").insert(row).select("id, verified, slip_name").single();
+    if (error && /slip_name|42703|schema cache/.test(`${error.code} ${error.message}`)) {
+      const again = await S.db.from("dot_posts").select("id, verified").eq("user_id", S.me.user_id).eq("tracker", row.tracker).eq("day", row.day).maybeSingle();
+      if (again.data) return again.data;
+      ({ data, error } = await S.db.from("dot_posts").insert(row).select("id, verified").single());
+    }
     if (error) throw error;
     return data;
   };
