@@ -4572,6 +4572,624 @@ T.goldenRice = (() => {
     },
   };
 })();
+// ================================================================== AQA A level 3.2 Cells (part 1: cell structure, division)
+// an X-shaped chromosome (two chromatids joined at a centromere) at x, y; h = arm length, rot in degrees
+const chromX = (x, y, h, col, rot = 0) => `<g transform="rotate(${rot} ${f1(x)} ${f1(y)})">` + P(`M${f1(x - 3)} ${f1(y - h)} Q${f1(x + 1)} ${f1(y)} ${f1(x - 3)} ${f1(y + h)} M${f1(x + 3)} ${f1(y - h)} Q${f1(x - 1)} ${f1(y)} ${f1(x + 3)} ${f1(y + h)}`, { stroke: col, w: 3.4 }) + E(x, y, 2.4, 2.4, { fill: C.ink, stroke: C.ink, w: 0.6 }) + `</g>`;
+// a single chromatid (a V when pulled by its centromere) pointing towards px
+const chromV = (x, y, h, col, dir = 1) => P(`M${f1(x + dir * h * 0.7)} ${f1(y - h * 0.6)} L${f1(x)} ${f1(y)} L${f1(x + dir * h * 0.7)} ${f1(y + h * 0.6)}`, { stroke: col, w: 3.2 }) + E(x, y, 2.2, 2.2, { fill: C.ink, stroke: C.ink, w: 0.6 });
+const ribo = (x, y) => E(x, y, 1.8, 1.8, { fill: C.ink, stroke: C.ink, w: 0.4 });
+const PINKC = "#f9a8d4", ORANGE = "#f97316";
+
+// ------------------------------------------------------------------ eukaryotic organelles, close up
+T.organellesAL = (() => {
+  const G = { mitoMembranes: 2, chloroMembranes: 2, nucleusMembranes: 2, lysosomeMembranes: 1 };
+  return {
+    w: 600, h: 330,
+    parts: {
+      nucleus: "Holds the chromosomes; a double nuclear envelope with nuclear pores; one or more nucleoli make ribosomes.",
+      mitochondrion: "Site of aerobic respiration: a double membrane, the inner one folded into cristae, around the matrix.",
+      chloroplast: "Site of photosynthesis: a double membrane around the stroma, with thylakoids stacked into grana.",
+      "Golgi apparatus": "Stacked, flattened sacs that modify proteins and lipids and package them into Golgi vesicles.",
+      "rough ER": "Rough endoplasmic reticulum: flattened sacs covered in ribosomes that make and transport proteins.",
+      "smooth ER": "Tubular sacs without ribosomes: makes and processes lipids.",
+      lysosome: "A vesicle of hydrolytic enzymes, with a single membrane.",
+      ribosomes: "Small granules of RNA and protein where proteins are made: 80S in eukaryotic cytoplasm.",
+    },
+    facts: { doubleMito: () => G.mitoMembranes === 2, doubleChloro: () => G.chloroMembranes === 2, doubleNucleus: () => G.nucleusMembranes === 2, singleLysosome: () => G.lysosomeMembranes === 1 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const X = [6, 204, 402], Y = [10, 172];
+      for (const y of Y) for (const x of X) s += R(x, y, 192, 152, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      // nucleus: double envelope with pores, nucleolus, chromatin
+      let n = E(102, 96, 62, 48, { fill: PURPLE, op: 0.18, stroke: PURPLE, w: 2 }) + E(102, 96, 56, 42, { fill: "none", stroke: PURPLE, w: 1.4 });
+      for (const a of [0.4, 1.4, 2.4, 3.5, 4.6, 5.6]) n += E(102 + 59 * Math.cos(a), 96 + 45 * Math.sin(a), 3, 3, { fill: WHITE, stroke: WHITE, w: 0.5 });
+      n += E(118, 100, 15, 13, { fill: PURPLE, op: 0.55, stroke: PURPLE, w: 1 });
+      n += P("M66 84 q6 -8 12 0 t12 0 M70 112 q6 6 12 0 t12 0 M132 76 q4 6 10 2", { stroke: PURPLE, w: 1.4 });
+      s += part("nucleus", this.parts.nucleus, n);
+      t.push([118, 124, "nucleolus", { size: 9.5 }], [102, 160, "pores in the double envelope", { size: 9.5, fill: C.soft }]);
+      // mitochondrion: double membrane, folded cristae
+      let mi = E(300, 92, 78, 38, { fill: ORANGE, op: 0.2, stroke: ORANGE, w: 2.2 }) + E(300, 92, 72, 32, { fill: "none", stroke: ORANGE, w: 1.4 });
+      for (let i = 0; i < 6; i++) { const x = 250 + i * 20, up = i % 2 === 0; mi += P(up ? `M${x} 62 L${x} 98 Q${x + 5} 104 ${x + 10} 98 L${x + 10} 62` : `M${x} 122 L${x} 86 Q${x + 5} 80 ${x + 10} 86 L${x + 10} 122`, { stroke: ORANGE, w: 1.3 }); }
+      s += part("mitochondrion", this.parts.mitochondrion, mi);
+      t.push([300, 146, "cristae: folded inner membrane", { size: 9.5 }], [300, 160, "matrix inside", { size: 9.5, fill: C.soft }]);
+      // chloroplast: double membrane, grana of thylakoids in stroma
+      let ch = E(498, 92, 82, 42, { fill: GREEN, op: 0.15, stroke: GREEN, w: 2.2 }) + E(498, 92, 76, 36, { fill: "none", stroke: GREEN, w: 1.4 });
+      for (const [gx, gy] of [[448, 92], [478, 78], [508, 100], [540, 86]]) { for (let k = 0; k < 4; k++) ch += R(gx - 11, gy - 12 + k * 6, 22, 5, { fill: GREEN, op: 0.7, stroke: GREEN, w: 0.6 }, 2); }
+      ch += P("M459 92 L467 80 M489 86 L497 98 M519 100 L529 88", { stroke: GREEN, w: 1 });
+      s += part("chloroplast", this.parts.chloroplast, ch);
+      t.push([498, 146, "grana: stacks of thylakoids", { size: 9.5 }], [498, 160, "stroma around them", { size: 9.5, fill: C.soft }]);
+      // Golgi: curved stack of cisternae and budding vesicles
+      let go = "";
+      for (let k = 0; k < 5; k++) go += P(`M${50 + k * 3} ${210 + k * 14} Q102 ${196 + k * 14} ${154 - k * 3} ${210 + k * 14}`, { stroke: PURPLE, w: 4.5 });
+      for (const [vx, vy] of [[166, 214], [172, 240], [164, 268], [40, 226], [36, 262]]) go += E(vx, vy, 6, 6, { fill: PURPLE, op: 0.25, stroke: PURPLE, w: 1.4 });
+      s += part("Golgi apparatus", this.parts["Golgi apparatus"], go);
+      t.push([102, 300, "Golgi vesicles bud off", { size: 9.5 }]);
+      // rough and smooth ER
+      let rer = "";
+      for (let k = 0; k < 3; k++) { const y = 196 + k * 22; rer += P(`M220 ${y} L340 ${y} Q352 ${y + 6} 340 ${y + 12} L220 ${y + 12}`, { fill: BLUE, op: 0.12, stroke: BLUE, w: 1.6 }); for (let x = 224; x < 340; x += 9) rer += ribo(x, y - 3) + ribo(x + 4, y + 15); }
+      s += part("rough ER", this.parts["rough ER"], rer);
+      s += part("smooth ER", this.parts["smooth ER"], P("M222 280 q14 -14 28 0 t28 0 t28 0 t28 0 M226 298 q14 -12 28 0 t28 0 t28 0", { stroke: BLUE, w: 5, so: 0.5 }));
+      t.push([300, 314, "no ribosomes", { size: 9.5, fill: C.soft }]);
+      // lysosome and free ribosomes
+      let ly = E(450, 240, 34, 34, { fill: PINKC, op: 0.35, stroke: FLESH, w: 1.8 });
+      for (const [dx, dy] of [[-12, -10], [8, -16], [14, 6], [-6, 12], [-16, 6], [2, -2]]) ly += P(`M${450 + dx - 4} ${240 + dy} l4 -4 l4 4`, { stroke: FLESH, w: 1.4 });
+      s += part("lysosome", this.parts.lysosome, ly);
+      let rb = ""; for (const [rx, ry] of [[530, 210], [544, 226], [526, 240], [552, 252], [536, 270], [560, 214]]) rb += E(rx, ry, 4, 3, { fill: C.ink, stroke: C.ink, w: 0.4 }) + E(rx + 1, ry - 4, 3, 2.4, { fill: C.ink, stroke: C.ink, w: 0.4 });
+      s += part("ribosomes", this.parts.ribosomes, rb);
+      t.push([450, 292, "hydrolytic enzymes inside", { size: 9.5 }], [544, 292, "80S", { size: 9.5 }]);
+      m.push(["nucleus", 102, 26, "T"], ["mitochondrion", 300, 26, "T"], ["chloroplast", 498, 26, "T"], ["Golgi apparatus", 102, 186, "T"], ["rough ER", 300, 186, "T"], ["smooth ER", 300, 268, "T"], ["lysosome", 450, 196, "T"], ["ribosomes", 546, 196, "T"]);
+      return { s, m: m.map((q) => (q[3] === "B" ? [q[0], q[1], q[2], "R"] : q)), t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ cells adapted by their organelles
+T.adaptedCellsAL = (() => {
+  const G = { mitoEpithelial: 9, chloroPalisade: 12 };
+  return {
+    w: 600, h: 260,
+    parts: {
+      microvilli: "Folds of the cell-surface membrane: a larger surface area for absorbing digested food.",
+      "many mitochondria": "Release energy as ATP for active transport into the cell.",
+      "many chloroplasts": "Absorb as much light as possible for photosynthesis.",
+      "rough endoplasmic reticulum": "Extensive in cells that secrete protein: the ribosomes on it make the enzymes.",
+      "Golgi vesicles": "Carry the packaged enzymes to the cell-surface membrane for secretion.",
+    },
+    facts: { epiMito: () => G.mitoEpithelial > 5, paliChloro: () => G.chloroPalisade > 8 },
+    draw() {
+      let s = panelsN(3, 240); const m = [], t = [], X = colX(3);
+      // epithelial cell of the ileum
+      const ex = X[0];
+      s += R(ex - 40, 70, 80, 150, { fill: FLESH, op: 0.12, stroke: FLESH, w: 1.8 }, 4) + E(ex, 180, 16, 12, { fill: PURPLE, op: 0.4, stroke: PURPLE, w: 1.2 });
+      let mv = ""; for (let x = ex - 36; x <= ex + 32; x += 8) mv += R(x, 50, 6, 22, { fill: FLESH, op: 0.25, stroke: FLESH, w: 1.2 }, 3);
+      s += part("microvilli", this.parts.microvilli, mv);
+      let mi = ""; for (let i = 0; i < G.mitoEpithelial; i++) mi += E(ex - 24 + (i % 3) * 24, 96 + Math.floor(i / 3) * 22, 9, 5, { fill: ORANGE, op: 0.5, stroke: ORANGE, w: 1 });
+      s += part("many mitochondria", this.parts["many mitochondria"], mi);
+      t.push([ex, 236, "epithelial cell, small intestine", { size: 9.5 }]);
+      // palisade cell
+      const px = X[1];
+      s += R(px - 32, 44, 64, 180, { fill: GREEN, op: 0.08, stroke: GREEN, w: 2.4 }, 10) + R(px - 18, 60, 36, 148, { fill: BLUE, op: 0.12, stroke: BLUE, w: 1 }, 10);
+      let ch = ""; for (let i = 0; i < G.chloroPalisade; i++) ch += E(px + (i % 2 ? 24 : -24), 62 + Math.floor(i / 2) * 28, 6, 10, { fill: GREEN, op: 0.6, stroke: GREEN, w: 1 });
+      s += part("many chloroplasts", this.parts["many chloroplasts"], ch);
+      t.push([px, 236, "palisade cell, leaf", { size: 9.5 }]);
+      // pancreatic secretory cell
+      const sx = X[2];
+      s += E(sx, 130, 66, 80, { fill: PINKC, op: 0.15, stroke: FLESH, w: 1.8 }) + E(sx - 10, 170, 18, 14, { fill: PURPLE, op: 0.4, stroke: PURPLE, w: 1.2 });
+      let rer = ""; for (let k = 0; k < 4; k++) { const y = 150 + k * 12; rer += P(`M${sx + 4} ${y} L${sx + 48} ${y}`, { stroke: BLUE, w: 3, so: 0.6 }); for (let x = sx + 6; x < sx + 48; x += 7) rer += ribo(x, y - 4); }
+      s += part("rough endoplasmic reticulum", this.parts["rough endoplasmic reticulum"], rer);
+      let ves = ""; for (let k = 0; k < 4; k++) ves += P(`M${sx - 40 + k * 2} ${92 + k * 9} Q${sx - 14} ${84 + k * 9} ${sx + 12 - k * 2} ${92 + k * 9}`, { stroke: PURPLE, w: 3 });
+      for (const [vx, vy] of [[sx - 30, 70], [sx - 6, 62], [sx + 22, 70], [sx + 40, 96]]) ves += E(vx, vy, 5, 5, { fill: PURPLE, op: 0.3, stroke: PURPLE, w: 1.2 });
+      s += part("Golgi vesicles", this.parts["Golgi vesicles"], ves);
+      s += AR(sx, 58, sx, 26, C.soft, 1.6);
+      t.push([sx + 28, 34, "enzymes secreted", { size: 9.5, anchor: "start" }], [sx, 236, "enzyme-secreting cell, pancreas", { size: 9.5 }]);
+      m.push(["microvilli", ex, 30, "T"], ["many mitochondria", ex - 24, 118, "L"], ["many chloroplasts", px + 24, 90, "R"], ["Golgi vesicles", sx - 30, 70, "R"], ["rough endoplasmic reticulum", sx + 30, 162, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a virus particle
+T.virusParticleAL = (() => {
+  const G = { acellular: true };
+  return {
+    w: 420, h: 280,
+    parts: {
+      capsid: "A protein coat made of repeating subunits that protects the genetic material.",
+      "genetic material": "DNA or RNA: the instructions for making new virus particles.",
+      "attachment protein": "Binds to a complementary receptor on the host cell's surface.",
+      "lipid envelope": "Some viruses, such as HIV, also have an outer envelope taken from the host's membrane.",
+    },
+    facts: { noOrganelles: () => G.acellular },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const cx = 210, cy = 140, r = 92;
+      s += part("lipid envelope", this.parts["lipid envelope"], E(cx, cy, r + 10, r + 10, { fill: "#fde68a", op: 0.25, stroke: "#ca8a04", w: 2, dash: "6 4" }));
+      let cap = ""; const hex = (rr) => Array.from({ length: 6 }, (_, i) => `${f1(cx + rr * Math.cos((i * Math.PI) / 3 + Math.PI / 6))} ${f1(cy + rr * Math.sin((i * Math.PI) / 3 + Math.PI / 6))}`).join(" L");
+      cap += P(`M${hex(r - 8)} Z`, { fill: BLUE, op: 0.15, stroke: BLUE, w: 2.4 });
+      for (let i = 0; i < 24; i++) { const a = (i / 24) * Math.PI * 2; cap += E(cx + (r - 16) * Math.cos(a), cy + (r - 16) * Math.sin(a), 6, 6, { fill: BLUE, op: 0.45, stroke: BLUE, w: 1 }); }
+      s += part("capsid", this.parts.capsid, cap);
+      s += part("genetic material", this.parts["genetic material"], P(`M${cx - 40} ${cy} q10 -26 20 0 t20 0 t20 0 t20 0 M${cx - 30} ${cy + 22} q10 -20 20 0 t20 0 t20 0`, { stroke: FLESH, w: 2.6 }));
+      let at = ""; for (let i = 0; i < 10; i++) { const a = (i / 10) * Math.PI * 2 + 0.3, x1 = cx + (r + 10) * Math.cos(a), y1 = cy + (r + 10) * Math.sin(a), x2 = cx + (r + 26) * Math.cos(a), y2 = cy + (r + 26) * Math.sin(a); at += P(`M${f1(x1)} ${f1(y1)} L${f1(x2)} ${f1(y2)}`, { stroke: GREEN, w: 2.4 }) + E(x2, y2, 5, 5, { fill: GREEN, op: 0.7, stroke: GREEN, w: 1 }); }
+      s += part("attachment protein", this.parts["attachment protein"], at);
+      t.push([cx, 274, "about 100 nm across: no cytoplasm, ribosomes or membrane-bound organelles", { size: 9.5, fill: C.soft }]);
+      const a0 = 0.3; m.push(["attachment protein", cx + (r + 26) * Math.cos(a0), cy + (r + 26) * Math.sin(a0), "R"], ["lipid envelope", cx + (r + 10) * Math.cos(-0.5), cy + (r + 10) * Math.sin(-0.5), "R"], ["capsid", cx - r + 14, cy - 30, "L"], ["genetic material", cx - 30, cy + 2, "L"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ eukaryotic cell, prokaryotic cell and virus to scale
+T.sizeCompareAL = (() => {
+  const G = { euk: 20, pro: 2, virus: 0.1 };
+  return {
+    w: 600, h: 250,
+    parts: { "eukaryotic cell": "Typically 10–100 µm across: here 20 µm.", "prokaryotic cell": "Typically 0.1–10 µm long: here 2 µm, a tenth of the eukaryotic cell.", virus: "Typically 20–300 nm: here 100 nm, a twentieth of the bacterium." },
+    facts: { tenTimes: () => G.euk / G.pro === 10, twentyTimes: () => Math.round(G.pro / G.virus) === 20 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      // panel 1: eukaryotic cell with a bacterium beside it at the same scale (20 µm = 180 px)
+      s += R(6, 10, 290, 230, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(304, 10, 290, 230, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      s += part("eukaryotic cell", this.parts["eukaryotic cell"], E(120, 120, 90, 80, { fill: FLESH, op: 0.12, stroke: FLESH, w: 2 }) + E(110, 116, 24, 22, { fill: PURPLE, op: 0.35, stroke: PURPLE, w: 1.4 }) + E(160, 90, 12, 6, { fill: ORANGE, op: 0.5, stroke: ORANGE, w: 1 }) + E(84, 160, 12, 6, { fill: ORANGE, op: 0.5, stroke: ORANGE, w: 1 }));
+      s += part("prokaryotic cell", this.parts["prokaryotic cell"], E(250, 150, 9, 4.5, { fill: C.a4, op: 0.5, stroke: C.a4, w: 1.4 }) + R(234, 136, 32, 28, { stroke: C.soft, w: 1, fill: "none" }));
+      s += P("M30 220 L210 220", { stroke: C.ink, w: 2 }) + P("M30 215 L30 225 M210 215 L210 225", { stroke: C.ink, w: 2 });
+      t.push([120, 234, "20 µm", { size: 10 }]);
+      s += P("M266 136 L330 40 M266 164 L330 200", { stroke: C.soft, w: 1, dash: "3 3" });
+      // panel 2: the bacterium enlarged ten times (2 µm = 180 px), with a virus to the same scale
+      s += E(420, 120, 90, 42, { fill: C.a4, op: 0.25, stroke: C.a4, w: 2 }) + P("M380 120 q10 -14 20 0 t20 0 t20 0", { stroke: FLESH, w: 1.6 });
+      let v = ""; const hx = (cx, cy, rr) => P(`M${Array.from({ length: 6 }, (_, i) => `${f1(cx + rr * Math.cos((i * Math.PI) / 3))} ${f1(cy + rr * Math.sin((i * Math.PI) / 3))}`).join(" L")} Z`, { fill: BLUE, op: 0.5, stroke: BLUE, w: 1.2 });
+      v += hx(540, 72, 4.5);
+      s += part("virus", this.parts.virus, v);
+      s += P("M330 220 L510 220", { stroke: C.ink, w: 2 }) + P("M330 215 L330 225 M510 215 L510 225", { stroke: C.ink, w: 2 });
+      t.push([420, 234, "2 µm (enlarged ×10)", { size: 10 }], [540, 92, "100 nm", { size: 9.5 }]);
+      m.push(["eukaryotic cell", 60, 60, "L"], ["prokaryotic cell", 250, 150, "R"], ["virus", 540, 72, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ optical, TEM and SEM
+T.microscopesAL = (() => {
+  const RES = { optical: 200, TEM: 0.1, SEM: 20 };
+  return {
+    w: 600, h: 300,
+    parts: {
+      "optical microscope": "Light focused by glass lenses: living specimens and colour, but resolution only about 200 nm.",
+      TEM: "A transmission electron microscope: electrons pass through a very thin section, focused by electromagnets: resolution about 0.1 nm, flat black-and-white images of internal structure; specimens must be in a vacuum, so dead.",
+      SEM: "A scanning electron microscope: electrons scan across a coated surface and bounce off: 3-D images of the surface, resolution about 20 nm.",
+    },
+    facts: { temBest: () => RES.TEM < RES.SEM && RES.SEM < RES.optical },
+    draw() {
+      let s = panelsN(3, 280); const m = [], t = [], X = colX(3);
+      const col = (x, top, bot, beam) => P(`M${x - 16} ${top} L${x - 16} ${bot} M${x + 16} ${top} L${x + 16} ${bot}`, { stroke: C.ink, w: 1.6 }) + P(`M${x} ${top + 6} L${x} ${bot - 4}`, { stroke: beam, w: 2.4, dash: "4 3" });
+      // optical: bulb, condenser, specimen, objective, eyepiece, eye
+      const o = X[0];
+      let op = col(o, 40, 196, YELLOW) + E(o, 206, 10, 10, { fill: YELLOW, op: 0.8, stroke: C.ink, w: 1.2 });
+      for (const y of [176, 110, 54]) op += E(o, y, 18, 5, { fill: "#bae6fd", op: 0.8, stroke: C.ink, w: 1.2 });
+      op += R(o - 26, 148, 52, 4, { fill: WHITE, stroke: C.ink, w: 1 }) + E(o, 40, 9, 5, { fill: WHITE, stroke: C.ink, w: 1.2 }) + E(o, 40, 3, 3, { fill: C.ink, stroke: C.ink, w: 1 });
+      s += part("optical microscope", this.parts["optical microscope"], op);
+      s += E(o, 244, 22, 22, { fill: FLESH, op: 0.25, stroke: FLESH, w: 1.4 }) + E(o, 244, 7, 7, { fill: PURPLE, op: 0.6, stroke: PURPLE, w: 1 });
+      t.push([o, 126, "glass lenses", { size: 9.5, fill: C.soft }], [o, 276, "≈ 200 nm · colour, living cells", { size: 9.5 }], [o + 30, 152, "slide", { size: 9.5, anchor: "start", fill: C.soft }]);
+      // TEM: gun at top, electromagnets, thin section, screen
+      const tx = X[1];
+      let te = col(tx, 30, 200, BLUE) + R(tx - 14, 22, 28, 12, { fill: "#94a3b8", stroke: C.ink, w: 1.2 }, 3);
+      for (const y of [64, 128, 170]) te += R(tx - 26, y - 6, 12, 12, { fill: "#b45309", op: 0.6, stroke: C.ink, w: 1 }, 2) + R(tx + 14, y - 6, 12, 12, { fill: "#b45309", op: 0.6, stroke: C.ink, w: 1 }, 2);
+      te += P(`M${tx - 22} 100 L${tx + 22} 100`, { stroke: C.ink, w: 1 }) + R(tx - 30, 200, 60, 8, { fill: GREEN, op: 0.7, stroke: C.ink, w: 1 });
+      s += part("TEM", this.parts.TEM, te);
+      let img = E(tx, 244, 22, 22, { fill: "#e5e7eb", stroke: C.ink, w: 1.4 }) + E(tx - 4, 244, 8, 7, { fill: "#475569", stroke: C.ink, w: 1 });
+      for (const [dx, dy] of [[10, -10], [12, 8], [-12, 12]]) img += E(tx + dx, 244 + dy, 4, 2.4, { fill: "#475569", stroke: "none", w: 0 });
+      s += img;
+      t.push([tx + 30, 100, "thin section", { size: 9.5, anchor: "start", fill: C.soft }], [tx + 30, 66, "electromagnets", { size: 9.5, anchor: "start", fill: C.soft }], [tx, 276, "≈ 0.1 nm · flat, inside detail", { size: 9.5 }]);
+      // SEM: gun, scanning beam hitting a solid specimen, detector
+      const sx = X[2];
+      let se = col(sx, 30, 150, BLUE) + R(sx - 14, 22, 28, 12, { fill: "#94a3b8", stroke: C.ink, w: 1.2 }, 3);
+      for (const y of [64, 110]) se += R(sx - 26, y - 6, 12, 12, { fill: "#b45309", op: 0.6, stroke: C.ink, w: 1 }, 2) + R(sx + 14, y - 6, 12, 12, { fill: "#b45309", op: 0.6, stroke: C.ink, w: 1 }, 2);
+      se += P(`M${sx} 150 L${sx - 14} 182 M${sx} 150 L${sx + 14} 182`, { stroke: BLUE, w: 1.4, dash: "3 3" }) + P(`M${sx - 30} 190 Q${sx - 16} 176 ${sx} 188 Q${sx + 16} 176 ${sx + 30} 190 Z`, { fill: "#cbd5e1", stroke: C.ink, w: 1.2 });
+      se += R(sx + 44, 156, 16, 22, { fill: "#94a3b8", stroke: C.ink, w: 1.1 }, 3) + AR(sx + 10, 182, sx + 42, 166, BLUE, 1.4);
+      s += part("SEM", this.parts.SEM, se);
+      let sur = E(sx, 244, 22, 22, { fill: "#d1d5db", stroke: C.ink, w: 1.4 }); for (const [dx, dy] of [[-8, -6], [6, -10], [8, 6], [-6, 10]]) sur += E(sx + dx, 244 + dy, 5, 5, { fill: "#9ca3af", stroke: "#4b5563", w: 0.8 });
+      s += sur + E(sx - 6, 236, 18, 16, { fill: WHITE, op: 0.3, stroke: "none", w: 0 });
+      t.push([sx + 52, 194, "detector", { size: 9.5, fill: C.soft }], [sx, 276, "≈ 20 nm · 3-D surface", { size: 9.5 }]);
+      m.push(["optical microscope", o, 16, "T"], ["TEM", tx, 16, "T"], ["SEM", sx, 16, "T"]);
+      return { s, m: m.map((q) => [q[0], q[1], q[2] + 0, q[3]]), t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ calibrating an eyepiece graticule
+T.graticuleAL = (() => {
+  const G = { stageDivs: 10, stageUm: 10, gratDivs: 40, cellDivs: 12 };
+  const perDiv = () => (G.stageDivs * G.stageUm) / G.gratDivs;   // 100 µm / 40 = 2.5 µm
+  return {
+    w: 600, h: 250,
+    parts: {
+      "eyepiece graticule": "A glass disc in the eyepiece with a scale of 100 equal divisions; their size is unknown until it is calibrated.",
+      "stage micrometer": "A slide with a scale of known size: here each division is 10 µm.",
+      cell: "Measured with the calibrated graticule: 12 divisions × 2.5 µm = 30 µm.",
+    },
+    facts: { calibrated: () => perDiv() === 2.5, cellSize: () => G.cellDivs * perDiv() === 30 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += E(150, 120, 110, 110, { fill: WHITE, stroke: C.ink, w: 2 }) + E(450, 120, 110, 110, { fill: WHITE, stroke: C.ink, w: 2 });
+      // graticule scale: 0 to 50 shown across 200 px (each division 4 px) at y 100
+      const gx = (d) => 50 + d * 4.5;
+      let g = P(`M${gx(0)} 100 L${gx(44)} 100`, { stroke: C.ink, w: 1.4 });
+      for (let d = 0; d <= 44; d++) g += P(`M${f1(gx(d))} 100 L${f1(gx(d))} ${d % 10 === 0 ? 88 : d % 5 === 0 ? 92 : 95}`, { stroke: C.ink, w: 1 });
+      s += part("eyepiece graticule", this.parts["eyepiece graticule"], g);
+      [0, 10, 20, 30, 40].forEach((d) => t.push([gx(d), 84, String(d), { size: 9 }]));
+      // stage micrometer: 10 divisions of 10 µm spanning 40 graticule divisions
+      const sxp = (k) => gx(0) + (k * G.gratDivs * 4.5) / G.stageDivs;
+      let sm = R(gx(0) - 4, 104, sxp(10) - gx(0) + 8, 22, { fill: BLUE, op: 0.12, stroke: "none", w: 0 }) + P(`M${gx(0)} 104 L${sxp(10)} 104`, { stroke: BLUE, w: 1.6 });
+      for (let k = 0; k <= 10; k++) sm += P(`M${f1(sxp(k))} 104 L${f1(sxp(k))} ${k % 5 === 0 ? 124 : 116}`, { stroke: BLUE, w: 1.4 });
+      s += part("stage micrometer", this.parts["stage micrometer"], sm);
+      t.push([150, 146, "10 divisions = 100 µm", { size: 10, fill: BLUE }], [150, 164, "lines up with 40 graticule divisions", { size: 10 }], [150, 184, "1 division = 100 ÷ 40 = 2.5 µm", { size: 10, weight: 700 }]);
+      // same graticule over a cell at the same magnification
+      const hx = (d) => 350 + d * 4.5;
+      let g2 = P(`M${hx(0)} 100 L${hx(44)} 100`, { stroke: C.ink, w: 1.4 });
+      for (let d = 0; d <= 44; d++) g2 += P(`M${f1(hx(d))} 100 L${f1(hx(d))} ${d % 10 === 0 ? 88 : d % 5 === 0 ? 92 : 95}`, { stroke: C.ink, w: 1 });
+      s += g2;
+      [0, 10, 20, 30, 40].forEach((d) => t.push([hx(d), 84, String(d), { size: 9 }]));
+      const c0 = hx(10), c1 = hx(10 + G.cellDivs);
+      s += part("cell", this.parts.cell, E((c0 + c1) / 2, 132, (c1 - c0) / 2, 22, { fill: FLESH, op: 0.2, stroke: FLESH, w: 1.8 }) + E((c0 + c1) / 2, 132, 7, 6, { fill: PURPLE, op: 0.5, stroke: PURPLE, w: 1 }) + P(`M${c0} 104 L${c0} 160 M${c1} 104 L${c1} 160`, { stroke: FLESH, w: 1, dash: "3 2" }));
+      t.push([450, 176, "cell = 12 divisions", { size: 10 }], [450, 194, "12 × 2.5 µm = 30 µm", { size: 10, weight: 700 }]);
+      t.push([150, 246, "calibrate at each magnification", { size: 9.5, fill: C.soft }], [450, 246, "same objective lens", { size: 9.5, fill: C.soft }]);
+      m.push(["eyepiece graticule", gx(30), 96, "L"], ["stage micrometer", sxp(3), 116, "L"], ["cell", (c0 + c1) / 2 + 20, 140, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ cell fractionation and ultracentrifugation
+T.fractionationAL = (() => {
+  const ORDER = ["nuclei", "mitochondria", "ribosomes"];
+  return {
+    w: 600, h: 280,
+    parts: {
+      homogenate: "Tissue blended in a cold, isotonic, buffered solution: the cells break open and release their organelles.",
+      filter: "Removes whole cells and large debris.",
+      ultracentrifuge: "Spins the tubes so fast that organelles are forced to the bottom, the densest first.",
+      pellet: "Sediment of the heaviest organelles at that speed; the supernatant above is spun again faster.",
+      supernatant: "The fluid left above the pellet, which still holds the lighter organelles.",
+    },
+    facts: { nucleiFirst: () => ORDER[0] === "nuclei", ribosomesLast: () => ORDER[2] === "ribosomes" },
+    draw() {
+      let s = ""; const m = [], t = [];
+      // blender with ice
+      let b = P("M30 60 L80 60 L74 150 L36 150 Z", { fill: FLESH, op: 0.25, stroke: C.ink, w: 1.6 }) + R(28, 150, 54, 22, { fill: "#94a3b8", stroke: C.ink, w: 1.2 }, 3) + P("M44 132 L66 126 M44 126 L66 132", { stroke: C.ink, w: 1.6 });
+      for (const [x, y] of [[44, 80], [64, 92], [50, 104], [60, 114]]) b += E(x, y, 3, 3, { fill: ORANGE, op: 0.7, stroke: "none", w: 0 }) + E(x + 6, y + 4, 4, 3.5, { fill: PURPLE, op: 0.6, stroke: "none", w: 0 });
+      s += part("homogenate", this.parts.homogenate, b);
+      t.push([55, 190, "cold, isotonic, buffered", { size: 9.5 }]);
+      // filter funnel
+      s += AR(90, 100, 118, 100, C.ink, 1.8);
+      s += part("filter", this.parts.filter, P("M126 70 L176 70 L156 110 L156 140 L146 140 L146 110 Z", { fill: WHITE, stroke: C.ink, w: 1.4 }) + P("M132 74 L170 74 L151 104 Z", { fill: "#e5e7eb", stroke: C.soft, w: 1, dash: "2 2" }));
+      // tubes: three spins
+      const tube = (x, pelletCol, label, speed, liquid) => {
+        let o = P(`M${x - 14} 70 L${x - 14} 160 Q${x} 180 ${x + 14} 160 L${x + 14} 70`, { fill: liquid, op: 0.3, stroke: C.ink, w: 1.6 });
+        o += P(`M${x - 13} 162 Q${x} 176 ${x + 13} 162 L${x + 13} 154 L${x - 13} 154 Z`, { fill: pelletCol, op: 0.8, stroke: "none", w: 0 });
+        t.push([x, 196, label, { size: 10, weight: 700 }], [x, 212, speed, { size: 9.5, fill: C.soft }]);
+        return o;
+      };
+      s += AR(184, 120, 212, 120, C.ink, 1.8);
+      s += part("ultracentrifuge", this.parts.ultracentrifuge, R(212, 40, 370, 186, { fill: C.panel, stroke: C.soft, w: 1.2 }, 12) + E(232, 58, 9, 9, { fill: WHITE, stroke: C.ink, w: 1.2 }) + P("M232 58 m-6 -2 a6 6 0 1 1 3 7", { stroke: C.ink, w: 1.2 }));
+      s += tube(270, PURPLE, "nuclei", "slow: about 1000 g", FLESH);
+      s += tube(390, ORANGE, "mitochondria", "faster: 10 000 g", FLESH);
+      s += tube(510, C.ink, "ribosomes", "fastest: 100 000 g", FLESH);
+      s += part("pellet", this.parts.pellet, E(510, 164, 12, 5, { fill: "none", stroke: "none", w: 0 }));
+      s += part("supernatant", this.parts.supernatant, E(510, 110, 10, 30, { fill: "none", stroke: "none", w: 0 }));
+      s += AR(288, 90, 372, 90, C.soft, 1.6) + AR(408, 90, 492, 90, C.soft, 1.6);
+      t.push([330, 82, "spin the supernatant", { size: 9.5, fill: C.soft }], [450, 82, "spin it again", { size: 9.5, fill: C.soft }], [400, 260, "densest organelles settle first; the supernatant is spun again, faster each time", { size: 9.5, fill: C.soft }]);
+      m.push(["homogenate", 55, 28, "T"], ["filter", 151, 50, "T"], ["ultracentrifuge", 397, 30, "T"], ["pellet", 520, 164, "R"], ["supernatant", 520, 110, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the stages of mitosis
+T.mitosisStagesAL = (() => {
+  const G = { chromosomes: 4 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      interphase: "The cell grows and its DNA replicates; the chromosomes are long and thin, so not visible.",
+      prophase: "Chromosomes condense and become visible as two chromatids; the nuclear envelope breaks down and the spindle forms.",
+      metaphase: "Chromosomes line up across the middle of the cell, attached to spindle fibres by their centromeres.",
+      anaphase: "Centromeres divide and spindle fibres shorten, pulling the sister chromatids to opposite poles.",
+      telophase: "Chromatids reach the poles and uncoil; a nuclear envelope forms around each set; cytokinesis follows.",
+      "spindle fibres": "Protein fibres from each pole that attach to the centromeres and pull the chromatids apart.",
+      centromere: "Where the two sister chromatids of a chromosome are joined, and where spindle fibres attach.",
+      cytokinesis: "The cytoplasm divides, producing two genetically identical cells.",
+    },
+    facts: { fourEachEnd: () => G.chromosomes === 4 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const X = [62, 180, 298, 416, 534], cy = 118, cols = [BLUE, FLESH, BLUE, FLESH];
+      const cell = (x, rx = 54, ry = 60) => E(x, cy, rx, ry, { fill: FLESH, op: 0.08, stroke: FLESH, w: 1.8 });
+      // interphase: nucleus with tangled chromatin and nucleolus
+      s += part("interphase", this.parts.interphase, cell(X[0]) + E(X[0], cy, 28, 26, { fill: PURPLE, op: 0.15, stroke: PURPLE, w: 1.4 }) + P(`M${X[0] - 18} ${cy - 6} q6 -10 12 0 t12 0 t12 0 M${X[0] - 16} ${cy + 10} q6 8 12 0 t12 0`, { stroke: PURPLE, w: 1.2 }) + E(X[0] + 8, cy - 2, 6, 5, { fill: PURPLE, op: 0.5, stroke: PURPLE, w: 1 }));
+      // prophase: condensed X chromosomes, envelope breaking, centrioles moving
+      let pr = cell(X[1]) + E(X[1], cy, 30, 28, { fill: "none", stroke: PURPLE, w: 1.2, dash: "5 4" });
+      [[-12, -10, 10], [10, -12, -20], [-10, 12, 30], [12, 10, -10]].forEach(([dx, dy, r], i) => (pr += chromX(X[1] + dx, cy + dy, 9, cols[i], r)));
+      pr += P(`M${X[1] - 44} ${cy - 30} L${X[1] - 40} ${cy - 26} M${X[1] + 40} ${cy + 26} L${X[1] + 44} ${cy + 30}`, { stroke: C.ink, w: 3 });
+      s += part("prophase", this.parts.prophase, pr);
+      // metaphase: chromosomes on the equator, spindle from poles
+      let sp = ""; for (const dy of [-27, -9, 9, 27]) sp += P(`M${X[2] - 48} ${cy} L${X[2]} ${cy + dy} M${X[2] + 48} ${cy} L${X[2]} ${cy + dy}`, { stroke: "#64748b", w: 1 });
+      let me = cell(X[2]);
+      [-27, -9, 9, 27].forEach((dy, i) => (me += chromX(X[2], cy + dy, 8, cols[i], 90)));
+      s += part("spindle fibres", this.parts["spindle fibres"], sp);
+      s += part("metaphase", this.parts.metaphase, me);
+      s += part("centromere", this.parts.centromere, E(X[2], cy - 9, 2.4, 2.4, { fill: C.ink, stroke: C.ink, w: 0.6 }));
+      // anaphase: chromatids pulled apart as V shapes
+      let an = cell(X[3], 54, 52);
+      [-21, -7, 7, 21].forEach((dy, i) => { an += chromV(X[3] - 26, cy + dy, 9, cols[i], 1) + chromV(X[3] + 26, cy + dy, 9, cols[i], -1); an += P(`M${X[3] - 48} ${cy} L${X[3] - 26} ${cy + dy} M${X[3] + 48} ${cy} L${X[3] + 26} ${cy + dy}`, { stroke: "#64748b", w: 0.9 }); });
+      s += part("anaphase", this.parts.anaphase, an);
+      // telophase: two nuclei forming, cell pinching in
+      const tx = X[4];
+      let te = P(`M${tx} ${cy - 58} Q${tx - 60} ${cy - 62} ${tx - 58} ${cy} Q${tx - 60} ${cy + 62} ${tx} ${cy + 58} Q${tx + 60} ${cy + 62} ${tx + 58} ${cy} Q${tx + 60} ${cy - 62} ${tx} ${cy - 58}`, { fill: FLESH, op: 0.08, stroke: FLESH, w: 1.8 });
+      te += E(tx, cy - 28, 22, 18, { fill: PURPLE, op: 0.12, stroke: PURPLE, w: 1.2 }) + E(tx, cy + 28, 22, 18, { fill: PURPLE, op: 0.12, stroke: PURPLE, w: 1.2 });
+      [-12, -4, 4, 12].forEach((dx, i) => { te += P(`M${tx + dx} ${cy - 36} l0 14`, { stroke: cols[i], w: 2.4 }) + P(`M${tx + dx} ${cy + 22} l0 14`, { stroke: cols[i], w: 2.4 }); });
+      s += part("telophase", this.parts.telophase, te);
+      s += part("cytokinesis", this.parts.cytokinesis, P(`M${tx - 58} ${cy} L${tx - 40} ${cy} M${tx + 40} ${cy} L${tx + 58} ${cy}`, { stroke: FLESH, w: 3 }));
+      
+      m.push(["interphase", X[0], 26, "T"], ["prophase", X[1], 26, "T"], ["metaphase", X[2], 26, "T"], ["anaphase", X[3], 26, "T"], ["telophase", X[4], 26, "T"], ["spindle fibres", 232, 214, "T"], ["centromere", 372, 214, "T"], ["cytokinesis", tx + 50, cy, "R"]);
+      s += P(`M${X[2] - 30} ${cy - 12} L250 200`, { stroke: C.soft, w: 1 }) + P(`M${X[2] + 3} ${cy - 9} L360 200`, { stroke: C.soft, w: 1 });
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the cell cycle as a clock face
+T.cellCycleAL = (() => {
+  const H = { G1: 10, S: 7, G2: 4, M: 1 };   // hours, a typical human cell in culture
+  return {
+    w: 420, h: 310,
+    parts: {
+      interphase: "Most of the cycle: the cell grows (G1), replicates its DNA (S) and makes proteins and organelles (G2).",
+      "DNA replication": "In the S phase each chromosome is copied, so it then has two identical chromatids.",
+      mitosis: "The nucleus divides: about an hour of a 22-hour cycle.",
+      cytokinesis: "The cytoplasm divides, giving two cells.",
+    },
+    facts: { interphaseLongest: () => H.G1 + H.S + H.G2 > 10 * H.M },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const cx = 210, cy = 164, r = 100, total = H.G1 + H.S + H.G2 + H.M;
+      let a = -Math.PI / 2; const arcs = [["G1", H.G1, "#bae6fd"], ["S", H.S, "#c4b5fd"], ["G2", H.G2, "#bbf7d0"], ["M", H.M, "#fbcfe8"]], mid = {};
+      for (const [k, h, col] of arcs) {
+        const b = a + (h / total) * Math.PI * 2, large = b - a > Math.PI ? 1 : 0;
+        const d = `M${cx} ${cy} L${f1(cx + r * Math.cos(a))} ${f1(cy + r * Math.sin(a))} A${r} ${r} 0 ${large} 1 ${f1(cx + r * Math.cos(b))} ${f1(cy + r * Math.sin(b))} Z`;
+        const piece = P(d, { fill: col, stroke: C.ink, w: 1.4 });
+        mid[k] = (a + b) / 2;
+        if (k === "S") s += part("DNA replication", this.parts["DNA replication"], piece); else if (k === "M") s += part("mitosis", this.parts.mitosis, piece); else s += piece;
+        a = b;
+      }
+      s += part("interphase", this.parts.interphase, P(`M${f1(cx + (r + 10) * Math.cos(-Math.PI / 2))} ${f1(cy + (r + 10) * Math.sin(-Math.PI / 2))} A${r + 10} ${r + 10} 0 1 1 ${f1(cx + (r + 10) * Math.cos(mid.M - 0.15))} ${f1(cy + (r + 10) * Math.sin(mid.M - 0.15))}`, { stroke: BLUE, w: 3 }));
+      // little pictures in each sector
+      const at = (k, rr) => [cx + rr * Math.cos(mid[k]), cy + rr * Math.sin(mid[k])];
+      const [g1x, g1y] = at("G1", 52); s += E(g1x, g1y, 14, 12, { fill: FLESH, op: 0.2, stroke: FLESH, w: 1.2 }) + E(g1x, g1y, 5, 5, { fill: PURPLE, op: 0.5, stroke: PURPLE, w: 1 });
+      const [sx, sy] = at("S", 62); s += P(`M${sx - 6} ${sy - 12} L${sx - 6} ${sy + 12}`, { stroke: BLUE, w: 3 }) + chromX(sx + 10, sy, 11, BLUE);
+      const [g2x, g2y] = at("G2", 52); s += E(g2x, g2y, 18, 15, { fill: FLESH, op: 0.2, stroke: FLESH, w: 1.2 }) + E(g2x - 4, g2y, 3.5, 2, { fill: ORANGE, stroke: "none", w: 0 }) + E(g2x + 6, g2y + 4, 3.5, 2, { fill: ORANGE, stroke: "none", w: 0 });
+      s += part("cytokinesis", this.parts.cytokinesis, E(cx - 8, 22, 12, 10, { fill: FLESH, op: 0.25, stroke: FLESH, w: 1.2 }) + E(cx + 16, 22, 12, 10, { fill: FLESH, op: 0.25, stroke: FLESH, w: 1.2 }));
+      const lab = (k, txt) => { const [x, y] = at(k, 84); t.push([x, y, txt, { size: 10, weight: 700 }]); };
+      lab("G1", "G1"); lab("S", "S"); lab("G2", "G2");
+      t.push([cx, 296, "a typical 22-hour cycle: interphase ≈ 21 h, mitosis ≈ 1 h", { size: 9.5, fill: C.soft }]);
+      const [mx, my] = at("M", r - 10);
+      m.push(["interphase", cx + (r + 10) * Math.cos(mid.G1), cy + (r + 10) * Math.sin(mid.G1), "R"], ["DNA replication", ...at("S", 70), "R"], ["mitosis", mx, my, "L"], ["cytokinesis", cx - 20, 22, "L"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP2: a root tip squash
+T.rootTipSquashAL = (() => {
+  const G = { tipMm: 5, acidC: 60 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "root tip": "Cut the last 5 mm of a growing root: the meristem, where cells divide.",
+      "hydrochloric acid": "Warm acid at about 60 °C breaks down the material that holds the cells together.",
+      stain: "Toluidine blue (or acetic orcein) stains the chromosomes so they show up.",
+      squash: "Pressing down on the coverslip spreads the cells into a layer one cell thick, so light passes through.",
+    },
+    facts: { fiveMm: () => G.tipMm === 5, sixty: () => G.acidC === 60 },
+    draw() {
+      let s = panelsN(4, 200); const m = [], t = [], X = colX(4);
+      // garlic clove with roots; scalpel cutting the tip
+      const a = X[0];
+      let r = P(`M${a - 24} 90 Q${a} 40 ${a + 24} 90 Q${a + 20} 116 ${a} 118 Q${a - 20} 116 ${a - 24} 90 Z`, { fill: "#fef3c7", stroke: C.ink, w: 1.4 });
+      for (const dx of [-10, 0, 10]) r += P(`M${a + dx} 118 L${a + dx * 1.4} 170`, { stroke: "#d6d3d1", w: 2.6 });
+      r += P(`M${a - 20} 158 L${a + 26} 150`, { stroke: "#64748b", w: 2.4 }) + E(a + 14, 166, 2.5, 6, { fill: "#d6d3d1", stroke: C.ink, w: 0.8 });
+      s += part("root tip", this.parts["root tip"], r);
+      t.push([a, 196, "cut the last 5 mm", { size: 9.5 }]);
+      // tube in water bath with acid
+      const b = X[1];
+      let h = R(b - 44, 110, 88, 66, { fill: BLUE, op: 0.15, stroke: C.ink, w: 1.4 }, 4) + P(`M${b - 8} 70 L${b - 8} 150 Q${b} 160 ${b + 8} 150 L${b + 8} 70`, { fill: "#fef9c3", op: 0.7, stroke: C.ink, w: 1.4 }) + E(b, 146, 2.5, 5, { fill: "#d6d3d1", stroke: C.ink, w: 0.8 }) + thermoI(b + 28, 74, 50);
+      s += part("hydrochloric acid", this.parts["hydrochloric acid"], h);
+      t.push([b, 196, "1 M HCl, 60 °C, 5 min", { size: 9.5 }]);
+      // stain drop on a slide
+      const c = X[2];
+      let st = R(c - 50, 126, 100, 18, { fill: WHITE, stroke: C.ink, w: 1.2 }, 2) + E(c, 120, 12, 6, { fill: BLUE, op: 0.6, stroke: BLUE, w: 1 }) + E(c, 120, 2.5, 5, { fill: "#d6d3d1", stroke: C.ink, w: 0.8 });
+      st += P(`M${c - 4} 64 L${c - 4} 96 Q${c} 104 ${c + 4} 96 L${c + 4} 64`, { fill: WHITE, stroke: C.ink, w: 1.2 }) + E(c, 106, 3, 4, { fill: BLUE, stroke: BLUE, w: 0.8 });
+      s += part("stain", this.parts.stain, st);
+      t.push([c, 196, "toluidine blue stain", { size: 9.5 }]);
+      // thumb pressing a coverslip
+      const d = X[3];
+      let sq = R(d - 50, 136, 100, 16, { fill: WHITE, stroke: C.ink, w: 1.2 }, 2) + R(d - 22, 130, 44, 6, { fill: "#e0f2fe", stroke: C.ink, w: 1 }) + E(d, 133, 16, 2, { fill: BLUE, op: 0.5, stroke: "none", w: 0 });
+      sq += P(`M${d - 18} 126 Q${d - 20} 88 ${d} 80 Q${d + 20} 88 ${d + 18} 126 Z`, { fill: "#fcd9b6", stroke: C.ink, w: 1.3 }) + AR(d, 60, d, 78, C.ink, 1.8);
+      s += part("squash", this.parts.squash, sq);
+      t.push([d, 196, "press: one cell thick", { size: 9.5 }]);
+      for (let i = 0; i < 3; i++) s += AR(X[i] + 56, 110, X[i + 1] - 56, 110, C.soft, 1.4);
+      m.push(["root tip", a, 30, "T"], ["hydrochloric acid", b, 30, "T"], ["stain", c, 30, "T"], ["squash", d, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP2: counting for the mitotic index
+T.mitoticIndexAL = (() => {
+  const COLS = 8, ROWS = 5, DIVIDING = [[1, 0, "P"], [5, 0, "M"], [3, 1, "A"], [6, 2, "P"], [0, 3, "T"], [4, 3, "M"], [2, 4, "P"], [7, 4, "A"]];
+  return {
+    w: 600, h: 260,
+    parts: {
+      "cell in mitosis": "Chromosomes visible: prophase, metaphase, anaphase or telophase.",
+      "cell in interphase": "A rounded nucleus with no visible chromosomes.",
+      "mitotic index": "The proportion of cells in mitosis: 8 of 40 = 0.2.",
+    },
+    facts: { index: () => DIVIDING.length / (COLS * ROWS) === 0.2 },
+    draw() {
+      let s = E(210, 128, 196, 118, { fill: WHITE, stroke: C.ink, w: 2 }); const m = [], t = [];
+      const cw = 44, ch = 40, x0 = 210 - (COLS * cw) / 2, y0 = 128 - (ROWS * ch) / 2;
+      const isDiv = (c, r) => DIVIDING.find((d) => d[0] === c && d[1] === r);
+      let inter = "", div = "";
+      for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
+        const x = x0 + c * cw, y = y0 + r * ch, cx = x + cw / 2, cy = y + ch / 2, d = isDiv(c, r);
+        const box = R(x + 1, y + 1, cw - 2, ch - 2, { fill: BLUE, op: 0.06, stroke: BLUE, w: 1 }, 3);
+        if (!d) { inter += box + E(cx, cy, 8, 7, { fill: BLUE, op: 0.45, stroke: BLUE, w: 1 }); continue; }
+        let g = box;
+        if (d[2] === "P") g += P(`M${cx - 8} ${cy - 4} q4 -6 8 0 t8 0 M${cx - 6} ${cy + 5} q4 -5 8 0 t6 0`, { stroke: "#1e3a8a", w: 2 });
+        if (d[2] === "M") g += P(`M${cx} ${cy - 12} L${cx} ${cy + 12}`, { stroke: "#1e3a8a", w: 4 });
+        if (d[2] === "A") g += P(`M${cx - 10} ${cy - 10} l4 10 l-4 10 M${cx + 10} ${cy - 10} l-4 10 l4 10`, { stroke: "#1e3a8a", w: 2.4 });
+        if (d[2] === "T") g += E(cx - 10, cy, 6, 8, { fill: "#1e3a8a", op: 0.6, stroke: "#1e3a8a", w: 1 }) + E(cx + 10, cy, 6, 8, { fill: "#1e3a8a", op: 0.6, stroke: "#1e3a8a", w: 1 }) + P(`M${cx} ${y + 2} L${cx} ${y + ch - 2}`, { stroke: BLUE, w: 1 });
+        div += g;
+      }
+      s += part("cell in interphase", this.parts["cell in interphase"], inter);
+      s += part("cell in mitosis", this.parts["cell in mitosis"], div);
+      s += part("mitotic index", this.parts["mitotic index"], R(430, 80, 160, 96, { fill: C.panel, stroke: C.soft, w: 1 }, 8));
+      t.push([510, 104, "cells in mitosis = 8", { size: 10 }], [510, 122, "total cells = 40", { size: 10 }], [510, 146, "8 ÷ 40 = 0.2", { size: 11, weight: 700 }], [510, 164, "(20% of cells dividing)", { size: 9.5, fill: C.soft }]);
+      const [mc, mr] = DIVIDING[1];
+      m.push(["cell in mitosis", x0 + mc * cw + cw / 2, y0 + mr * ch + ch / 2, "R"], ["cell in interphase", x0 + 2 * cw + cw / 2, y0 + ch / 2, "L"], ["mitotic index", 510, 66, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ binary fission in a prokaryote
+T.binaryFissionAL = (() => {
+  const G = { daughters: [{ dna: 1, plasmids: 2 }, { dna: 1, plasmids: 3 }] };
+  return {
+    w: 600, h: 220,
+    parts: {
+      "circular DNA": "The single circular chromosome is replicated; one copy goes to each daughter cell.",
+      plasmids: "Small rings of DNA that replicate separately, so the daughter cells may get different numbers.",
+      "cytoplasm divides": "The membrane and wall grow inwards across the middle, splitting the cytoplasm in two.",
+      "daughter cells": "Each has one copy of the circular DNA and a variable number of plasmids.",
+    },
+    facts: { oneEach: () => G.daughters.every((d) => d.dna === 1), variable: () => G.daughters[0].plasmids !== G.daughters[1].plasmids },
+    draw() {
+      let s = panelsN(4, 200); const m = [], t = [], X = colX(4), cy = 100;
+      const body = (x, rx = 56) => E(x, cy, rx, 30, { fill: C.a4, op: 0.15, stroke: C.a4, w: 2.4 });
+      const ring = (x, y, rx, ry, col = FLESH, w = 2.2) => E(x, y, rx, ry, { fill: "none", stroke: col, w });
+      const pl = (x, y) => ring(x, y, 5, 4, PURPLE, 1.6);
+      // 1 one cell
+      let a = body(X[0]) + ring(X[0] - 6, cy, 22, 13); a += pl(X[0] + 30, cy - 12) + pl(X[0] + 34, cy + 12);
+      s += part("circular DNA", this.parts["circular DNA"], ring(X[0] - 6, cy, 22, 13));
+      s += a;
+      // 2 DNA and plasmids replicate
+      let b = body(X[1], 60) + ring(X[1] - 18, cy, 18, 11) + ring(X[1] + 18, cy, 18, 11);
+      b += pl(X[1] - 44, cy - 14) + pl(X[1] + 44, cy - 14) + pl(X[1] + 40, cy + 16) + pl(X[1] - 40, cy + 16) + pl(X[1] + 4, cy + 22);
+      s += part("plasmids", this.parts.plasmids, pl(X[1] - 44, cy - 14) + pl(X[1] + 44, cy - 14));
+      s += b;
+      // 3 cell elongates; cytoplasm divides
+      const c = X[2];
+      let cc = P(`M${c} ${cy - 30} Q${c - 64} ${cy - 34} ${c - 64} ${cy} Q${c - 64} ${cy + 34} ${c} ${cy + 30} Q${c + 64} ${cy + 34} ${c + 64} ${cy} Q${c + 64} ${cy - 34} ${c} ${cy - 30}`, { fill: C.a4, op: 0.15, stroke: C.a4, w: 2.4 });
+      cc += ring(c - 32, cy, 16, 10) + ring(c + 32, cy, 16, 10) + pl(c - 50, cy - 16) + pl(c - 52, cy + 16) + pl(c + 50, cy - 16) + pl(c + 52, cy + 16) + pl(c + 40, cy + 20);
+      s += cc;
+      s += part("cytoplasm divides", this.parts["cytoplasm divides"], P(`M${c} ${cy - 30} L${c} ${cy - 10} M${c} ${cy + 30} L${c} ${cy + 10}`, { stroke: C.a4, w: 3 }));
+      // 4 two daughter cells
+      const d = X[3];
+      let dd = E(d, cy - 24, 44, 22, { fill: C.a4, op: 0.15, stroke: C.a4, w: 2.4 }) + E(d, cy + 40, 44, 22, { fill: C.a4, op: 0.15, stroke: C.a4, w: 2.4 });
+      dd += ring(d - 8, cy - 24, 15, 9) + ring(d - 8, cy + 40, 15, 9) + pl(d + 24, cy - 32) + pl(d + 26, cy - 16) + pl(d + 24, cy + 32) + pl(d + 28, cy + 46) + pl(d + 14, cy + 52);
+      s += part("daughter cells", this.parts["daughter cells"], dd);
+      for (let i = 0; i < 3; i++) s += AR(X[i] + 62, 170, X[i + 1] - 62, 170, C.soft, 1.4);
+      t.push([X[1], 150, "DNA and plasmids copied", { size: 9.5 }], [X[3], 196, "2 plasmids · 3 plasmids", { size: 9.5 }]);
+      m.push(["circular DNA", X[0], 30, "T"], ["plasmids", X[1], 30, "T"], ["cytoplasm divides", c, 30, "T"], ["daughter cells", d, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the host cell replicates a virus
+T.virusReplicationAL = (() => {
+  const G = { divides: false, newParticles: 6 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "attachment protein": "Binds to a complementary receptor on the host cell's surface membrane.",
+      "nucleic acid": "The virus's DNA or RNA is injected (or released) into the host cell.",
+      "host cell": "Its ribosomes, enzymes, ATP and nucleotides copy the nucleic acid and make new capsid proteins.",
+      "virus particles": "New particles are assembled and released, often bursting the cell.",
+    },
+    facts: { noDivision: () => G.divides === false, many: () => G.newParticles > 1 },
+    draw() {
+      let s = panelsN(4, 210); const m = [], t = [], X = colX(4);
+      const hx = (cx, cy, rr) => P(`M${Array.from({ length: 6 }, (_, i) => `${f1(cx + rr * Math.cos((i * Math.PI) / 3))} ${f1(cy + rr * Math.sin((i * Math.PI) / 3))}`).join(" L")} Z`, { fill: BLUE, op: 0.4, stroke: BLUE, w: 1.4 });
+      const cellTop = (x) => P(`M${x - 66} 110 Q${x} 96 ${x + 66} 110 L${x + 66} 200 L${x - 66} 200 Z`, { fill: FLESH, op: 0.1, stroke: FLESH, w: 2 });
+      // 1 attach
+      const a = X[0];
+      s += cellTop(a) + P(`M${a - 4} 104 L${a - 4} 96 M${a + 4} 104 L${a + 4} 96`, { stroke: PURPLE, w: 2.4 });
+      s += hx(a, 72, 16) + P(`M${a - 6} 72 q3 -5 6 0 t6 0`, { stroke: FLESH, w: 1.6 });
+      s += part("attachment protein", this.parts["attachment protein"], P(`M${a - 4} 86 L${a - 4} 94 M${a + 4} 86 L${a + 4} 94`, { stroke: GREEN, w: 2.6 }));
+      t.push([a, 214, "binds a receptor", { size: 9.5 }]);
+      // 2 inject nucleic acid
+      const b = X[1];
+      s += cellTop(b) + hx(b, 72, 16) + P(`M${b} 88 L${b} 104`, { stroke: GREEN, w: 2.6 });
+      s += part("nucleic acid", this.parts["nucleic acid"], P(`M${b} 112 q6 8 0 16 t0 16 t0 16`, { stroke: FLESH, w: 2.4 }));
+      t.push([b, 214, "injected", { size: 9.5 }]);
+      // 3 host machinery copies it
+      const c = X[2];
+      let hc = cellTop(c);
+      for (const [dx, dy] of [[-30, 130], [30, 136], [-10, 170], [24, 176]]) hc += P(`M${c + dx - 8} ${dy} q4 -6 8 0 t8 0`, { stroke: FLESH, w: 2 });
+      for (const [dx, dy] of [[-44, 150], [-20, 150], [44, 156], [4, 140], [-40, 184], [44, 190]]) hc += E(c + dx, dy, 4, 3, { fill: C.ink, stroke: C.ink, w: 0.4 });
+      s += part("host cell", this.parts["host cell"], hc);
+      t.push([c, 66, "copies nucleic acid", { size: 9.5 }], [c, 82, "makes capsids", { size: 9.5 }]);
+      // 4 new particles released
+      const d = X[3];
+      let nv = P(`M${d - 66} 110 Q${d - 40} 104 ${d - 20} 108 M${d + 20} 108 Q${d + 40} 104 ${d + 66} 110 L${d + 66} 200 L${d - 66} 200 Z`, { fill: FLESH, op: 0.1, stroke: FLESH, w: 2, dash: "5 3" });
+      for (const [dx, dy] of [[-40, 150], [0, 170], [36, 140], [-10, 60], [20, 76], [-34, 84]]) nv += hx(d + dx, dy, 9);
+      s += part("virus particles", this.parts["virus particles"], nv);
+      t.push([d + 30, 214, "released", { size: 9.5 }]);
+      for (let i = 0; i < 3; i++) s += AR(X[i] + 62, 150, X[i + 1] - 62, 150, C.ink, 1.6);
+      m.push(["attachment protein", a, 30, "T"], ["nucleic acid", b, 30, "T"], ["host cell", c, 30, "T"], ["virus particles", d, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ how cancer drugs slow cell division
+T.cancerDrugsAL = (() => {
+  const G = { targets: ["DNA replication", "spindle fibres"] };
+  return {
+    w: 600, h: 240,
+    parts: {
+      tumour: "A mass of cells dividing by mitosis with no control.",
+      "blocks DNA replication": "Some drugs stop DNA being copied in interphase, so the cell cannot enter mitosis.",
+      "blocks spindle fibres": "Some drugs stop spindle fibres forming or shortening, so the chromatids cannot separate.",
+    },
+    facts: { two: () => G.targets.length === 2 },
+    draw() {
+      let s = panelsN(3, 220); const m = [], t = [], X = colX(3);
+      // tumour: a lump of crowded cells in a tissue layer
+      const a = X[0]; let tu = "";
+      for (let i = 0; i < 7; i++) tu += E(a - 72 + i * 24, 180, 11, 9, { fill: FLESH, op: 0.15, stroke: FLESH, w: 1 });
+      const rnd = rng(7); for (let i = 0; i < 26; i++) { const ang = rnd() * Math.PI, rr = rnd() * 52; tu += E(a + rr * Math.cos(ang) * 1.2, 168 - rr * Math.sin(ang), 8, 7, { fill: ORANGE, op: 0.55, stroke: C.ink, w: 0.8 }); }
+      s += part("tumour", this.parts.tumour, tu);
+      t.push([a, 208, "uncontrolled mitosis", { size: 9.5 }]);
+      // DNA replication blocked: a strand being copied, with a drug molecule jammed in
+      const b = X[1];
+      let dr = P(`M${b - 60} 110 L${b + 60} 110 M${b - 60} 130 L${b - 4} 130`, { stroke: BLUE, w: 4 }) + P(`M${b - 60} 130 L${b - 4} 130`, { stroke: FLESH, w: 2 });
+      for (let x = b - 56; x < b - 4; x += 8) dr += P(`M${x} 112 L${x} 128`, { stroke: "#94a3b8", w: 1.4 });
+      dr += P(`M${b - 4} 130 Q${b + 30} 150 ${b + 60} 146`, { stroke: BLUE, w: 4, so: 0.5 }) + E(b + 6, 124, 10, 10, { fill: RED, op: 0.8, stroke: C.ink, w: 1 }) + P(`M${b + 1} 119 l10 10 M${b + 11} 119 l-10 10`, { stroke: WHITE, w: 2 });
+      s += part("blocks DNA replication", this.parts["blocks DNA replication"], dr);
+      t.push([b, 176, "drug stops DNA polymerase", { size: 9.5 }], [b, 192, "cell stays in interphase", { size: 9.5, fill: C.soft }]);
+      // spindle blocked: metaphase cell with broken spindle
+      const c = X[2];
+      let sp = E(c, 120, 56, 56, { fill: FLESH, op: 0.08, stroke: FLESH, w: 1.6 });
+      for (const dy of [-24, -8, 8, 24]) sp += P(`M${c - 50} 120 L${c - 20} ${120 + dy * 0.6} M${c + 50} 120 L${c + 20} ${120 + dy * 0.6}`, { stroke: "#64748b", w: 1, dash: "3 3" }) + chromX(c, 120 + dy, 8, dy < 0 ? BLUE : FLESH, 90);
+      sp += E(c + 32, 86, 10, 10, { fill: RED, op: 0.8, stroke: C.ink, w: 1 }) + P(`M${c + 27} 81 l10 10 M${c + 37} 81 l-10 10`, { stroke: WHITE, w: 2 });
+      s += part("blocks spindle fibres", this.parts["blocks spindle fibres"], sp);
+      t.push([c, 192, "chromatids can't separate", { size: 9.5 }]);
+      m.push(["tumour", a, 30, "T"], ["blocks DNA replication", b, 30, "T"], ["blocks spindle fibres", c, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
 export const ANATOMY = T;
 function anatomyDraw(spec, W, narrow) {
   const tpl = T[spec.template];

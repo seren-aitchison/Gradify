@@ -1,0 +1,30 @@
+{
+ "id": "bio-virus-particle-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Prokaryotic cells and virus particles",
+ "title": "A virus particle",
+ "caption": "A virus particle about 100 nm across: genetic material inside a protein capsid, with attachment proteins on the surface. Some viruses also have a lipid envelope. There is no cytoplasm and there are no organelles.",
+ "alt": "A blue hexagonal capsid made of small round subunits, with a pink wavy strand of genetic material inside, surrounded by a dashed yellow envelope with green lollipop-shaped attachment proteins sticking out.",
+ "description": [
+  "Genetic material.",
+  "Capsid.",
+  "Attachment protein.",
+  "Lipid envelope."
+ ],
+ "template": "virusParticleAL",
+ "labels": [
+  "genetic material",
+  "capsid",
+  "attachment protein",
+  "lipid envelope"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "noOrganelles",
+   "text": "a virus particle has no organelles"
+  }
+ ]
+}

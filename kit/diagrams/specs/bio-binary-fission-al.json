@@ -1,0 +1,35 @@
+{
+ "id": "bio-binary-fission-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cancer, binary fission and virus replication",
+ "title": "Binary fission",
+ "caption": "The circular DNA and the plasmids replicate; the cytoplasm divides; each daughter cell has one copy of the circular DNA but a variable number of plasmids, here 2 and 3.",
+ "alt": "Four panels of a teal rod-shaped bacterium: one with a pink DNA loop and two small purple plasmid rings; one with two DNA loops and more plasmids; one pinching in across the middle; and two daughter cells, each with one DNA loop, one with two plasmids and one with three.",
+ "description": [
+  "Circular DNA.",
+  "Plasmids.",
+  "Cytoplasm divides.",
+  "Daughter cells."
+ ],
+ "template": "binaryFissionAL",
+ "labels": [
+  "circular DNA",
+  "plasmids",
+  "cytoplasm divides",
+  "daughter cells"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "oneEach",
+   "text": "each daughter cell has one copy of the circular DNA"
+  },
+  {
+   "type": "fact",
+   "id": "variable",
+   "text": "the daughters have different numbers of plasmids"
+  }
+ ]
+}

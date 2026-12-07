@@ -5,32 +5,43 @@
   "sitesServingCourses": 31,
   "courses": 34,
   "coursesWithPlan": 6,
-  "lessons": 10216,
-  "written": 10083,
+  "lessons": 10221,
+  "written": 10088,
   "assessed": 2920,
   "plannedVisual": 1484,
   "plannedDiagram": 1347,
   "plannedLab": 409,
   "excluded": 1436,
-  "notAssessed": 7163,
-  "withDiagram": 1453,
+  "notAssessed": 7168,
+  "withDiagram": 1448,
   "withLab": 870,
-  "withBoth": 306,
-  "withAny": 2017,
-  "plannedNotDelivered": 0,
-  "placements": 1719,
+  "withBoth": 305,
+  "withAny": 2013,
+  "plannedNotDelivered": 10,
+  "placements": 1737,
   "withInteractiveDiagram": 275,
   "withSimulation": 397,
   "withLabActivity": 232
  },
  "diagrams": {
-  "manifest": 1603,
-  "uniquePlaced": 1603,
-  "placements": 1719,
-  "reused": 107,
-  "byStatus": {"ai-reviewed":4,"approved":11,"validated":1588},
-  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1588},
-  "failing": [],
+  "manifest": 1617,
+  "uniquePlaced": 1617,
+  "placements": 1737,
+  "reused": 109,
+  "byStatus": {"ai-reviewed":4,"approved":11,"failed":10,"validated":1592},
+  "placedByStatus": {"ai-reviewed":4,"approved":11,"failed":10,"validated":1592},
+  "failing": [
+   {"id":"bio-alpha-beta-glucose","course":"biology","lesson":"Monosaccharides","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-amino-acids","course":"biology","lesson":"Amino acids","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-cholesterol","course":"biology","lesson":"Steroids","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-condensation-maltose","course":"biology","lesson":"Disaccharides","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-fatty-acids","course":"biology","lesson":"Fatty acids","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-hexose-isomers","course":"biology","lesson":"Monosaccharides","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-nucleobases","course":"biology","lesson":"Nucleic acids","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-peptide-bond","course":"biology","lesson":"Peptide bonds","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-phospholipid","course":"biology","lesson":"Phospholipids","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-triglyceride-formation","course":"biology","lesson":"Triglycerides","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]}
+  ],
   "unplaced": []
  },
  "problems": [
@@ -601,20 +612,20 @@
    "pages": ["scigradify/biology/index.html","scigradify/chemistry/index.html","scigradify/physics/index.html"],
    "courses": ["biology","chemistry","physics"],
    "totals": {
-    "lessons": 2263,
-    "written": 2213,
+    "lessons": 2268,
+    "written": 2218,
     "assessed": 1935,
     "plannedVisual": 953,
     "plannedDiagram": 852,
     "plannedLab": 322,
     "excluded": 982,
-    "notAssessed": 278,
-    "withDiagram": 957,
+    "notAssessed": 283,
+    "withDiagram": 952,
     "withLab": 346,
-    "withBoth": 246,
-    "withAny": 1057,
-    "plannedNotDelivered": 0,
-    "placements": 1219,
+    "withBoth": 245,
+    "withAny": 1053,
+    "plannedNotDelivered": 10,
+    "placements": 1237,
     "withInteractiveDiagram": 88,
     "withSimulation": 228,
     "withLabActivity": 43
@@ -1505,20 +1516,20 @@
    "plan": ["kit/diagrams/plans/biology.mjs"],
    "labs": 35,
    "totals": {
-    "lessons": 495,
-    "written": 495,
+    "lessons": 500,
+    "written": 500,
     "assessed": 391,
     "plannedVisual": 217,
     "plannedDiagram": 174,
     "plannedLab": 100,
     "excluded": 174,
-    "notAssessed": 104,
-    "withDiagram": 279,
+    "notAssessed": 109,
+    "withDiagram": 274,
     "withLab": 103,
-    "withBoth": 61,
-    "withAny": 321,
-    "plannedNotDelivered": 0,
-    "placements": 538,
+    "withBoth": 60,
+    "withAny": 317,
+    "plannedNotDelivered": 10,
+    "placements": 556,
     "withInteractiveDiagram": 34,
     "withSimulation": 61,
     "withLabActivity": 8
@@ -1821,11 +1832,11 @@
       "plannedLab": 12,
       "excluded": 5,
       "notAssessed": 0,
-      "withDiagram": 21,
+      "withDiagram": 11,
       "withLab": 11,
-      "withBoth": 7,
-      "withAny": 25,
-      "plannedNotDelivered": 0,
+      "withBoth": 6,
+      "withAny": 16,
+      "plannedNotDelivered": 10,
       "placements": 23,
       "withInteractiveDiagram": 6,
       "withSimulation": 5,
@@ -1841,34 +1852,76 @@
        "id": "u03-06",
        "title": "Monosaccharides",
        "written": true,
-       "diagrams": [{"id":"bio-hexose-isomers","status":"validated"},{"id":"bio-alpha-beta-glucose","status":"validated"}],
+       "diagrams": [{"id":"bio-hexose-isomers","status":"failed"},{"id":"bio-alpha-beta-glucose","status":"failed"}],
        "labs": [],
-       "plan": {"verdict":"diagram","diagrams":["bio-hexose-isomers","bio-alpha-beta-glucose"]}
+       "plan": {"verdict":"diagram","diagrams":["bio-hexose-isomers","bio-alpha-beta-glucose"],"notDelivered":["bio-hexose-isomers","bio-alpha-beta-glucose"]}
       },
       {
        "id": "u03-07",
        "title": "Disaccharides",
        "written": true,
-       "diagrams": [{"id":"bio-condensation-maltose","status":"validated"}],
+       "diagrams": [{"id":"bio-condensation-maltose","status":"failed"}],
        "labs": [],
-       "plan": {"verdict":"diagram","diagrams":["bio-condensation-maltose"]}
+       "plan": {"verdict":"diagram","diagrams":["bio-condensation-maltose"],"notDelivered":["bio-condensation-maltose"]}
       },
-      {"id":"u03-08","title":"Polysaccharides","written":true,"diagrams":[{"id":"bio-alpha-beta-glucose","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-alpha-beta-glucose"]}},
+      {
+       "id": "u03-08",
+       "title": "Polysaccharides",
+       "written": true,
+       "diagrams": [{"id":"bio-alpha-beta-glucose","status":"failed"}],
+       "labs": [],
+       "plan": {"verdict":"diagram","diagrams":["bio-alpha-beta-glucose"],"notDelivered":["bio-alpha-beta-glucose"]}
+      },
       {"id":"u03-09","title":"Lipids","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"none","reason":"an overview of the lipid classes: each is drawn in its own lesson"}},
-      {"id":"u03-10","title":"Fatty acids","written":true,"diagrams":[{"id":"bio-fatty-acids","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-fatty-acids"]}},
+      {
+       "id": "u03-10",
+       "title": "Fatty acids",
+       "written": true,
+       "diagrams": [{"id":"bio-fatty-acids","status":"failed"}],
+       "labs": [],
+       "plan": {"verdict":"diagram","diagrams":["bio-fatty-acids"],"notDelivered":["bio-fatty-acids"]}
+      },
       {
        "id": "u03-11",
        "title": "Triglycerides",
        "written": true,
-       "diagrams": [{"id":"bio-triglyceride-formation","status":"validated"}],
+       "diagrams": [{"id":"bio-triglyceride-formation","status":"failed"}],
        "labs": [],
-       "plan": {"verdict":"diagram","diagrams":["bio-triglyceride-formation"]}
+       "plan": {"verdict":"diagram","diagrams":["bio-triglyceride-formation"],"notDelivered":["bio-triglyceride-formation"]}
       },
-      {"id":"u03-12","title":"Phospholipids","written":true,"diagrams":[{"id":"bio-phospholipid","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-phospholipid"]}},
-      {"id":"u03-13","title":"Steroids","written":true,"diagrams":[{"id":"bio-cholesterol","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-cholesterol"]}},
+      {
+       "id": "u03-12",
+       "title": "Phospholipids",
+       "written": true,
+       "diagrams": [{"id":"bio-phospholipid","status":"failed"}],
+       "labs": [],
+       "plan": {"verdict":"diagram","diagrams":["bio-phospholipid"],"notDelivered":["bio-phospholipid"]}
+      },
+      {
+       "id": "u03-13",
+       "title": "Steroids",
+       "written": true,
+       "diagrams": [{"id":"bio-cholesterol","status":"failed"}],
+       "labs": [],
+       "plan": {"verdict":"diagram","diagrams":["bio-cholesterol"],"notDelivered":["bio-cholesterol"]}
+      },
       {"id":"u03-14","title":"Proteins","written":true,"diagrams":[{"id":"bio-protein-levels","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-protein-levels"]}},
-      {"id":"u03-15","title":"Amino acids","written":true,"diagrams":[{"id":"bio-amino-acids","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-amino-acids"]}},
-      {"id":"u03-16","title":"Peptide bonds","written":true,"diagrams":[{"id":"bio-peptide-bond","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-peptide-bond"]}},
+      {
+       "id": "u03-15",
+       "title": "Amino acids",
+       "written": true,
+       "diagrams": [{"id":"bio-amino-acids","status":"failed"}],
+       "labs": [],
+       "plan": {"verdict":"diagram","diagrams":["bio-amino-acids"],"notDelivered":["bio-amino-acids"]}
+      },
+      {
+       "id": "u03-16",
+       "title": "Peptide bonds",
+       "written": true,
+       "diagrams": [{"id":"bio-peptide-bond","status":"failed"}],
+       "labs": [],
+       "plan": {"verdict":"diagram","diagrams":["bio-peptide-bond"],"notDelivered":["bio-peptide-bond"]}
+      },
       {"id":"u03-17","title":"Protein primary structure","written":true,"diagrams":[],"labs":["protein-viewer"],"plan":{"verdict":"lab","labs":["protein-viewer"]}},
       {"id":"u03-18","title":"Protein secondary structure","written":true,"diagrams":[],"labs":["protein-viewer"],"plan":{"verdict":"lab","labs":["protein-viewer"]}},
       {"id":"u03-19","title":"Protein tertiary structure","written":true,"diagrams":[],"labs":["protein-viewer"],"plan":{"verdict":"lab","labs":["protein-viewer"]}},
@@ -1919,9 +1972,9 @@
        "id": "u03-28",
        "title": "Nucleic acids",
        "written": true,
-       "diagrams": [{"id":"bio-nucleobases","status":"validated"}],
+       "diagrams": [{"id":"bio-nucleobases","status":"failed"}],
        "labs": ["dna-helix"],
-       "plan": {"verdict":"diagram+lab","diagrams":["bio-nucleobases"],"labs":["dna-helix"]}
+       "plan": {"verdict":"diagram+lab","diagrams":["bio-nucleobases"],"labs":["dna-helix"],"notDelivered":["bio-nucleobases"]}
       },
       {
        "id": "u03-29",
@@ -3264,23 +3317,23 @@
     },
     {
      "id": "u15",
-     "title": "GCSE Biology",
+     "title": "Biology lessons",
      "writtenUnit": true,
      "totals": {
-      "lessons": 104,
-      "written": 104,
+      "lessons": 109,
+      "written": 109,
       "assessed": 0,
       "plannedVisual": 0,
       "plannedDiagram": 0,
       "plannedLab": 0,
       "excluded": 0,
-      "notAssessed": 104,
-      "withDiagram": 104,
+      "notAssessed": 109,
+      "withDiagram": 109,
       "withLab": 3,
       "withBoth": 3,
-      "withAny": 104,
+      "withAny": 109,
       "plannedNotDelivered": 0,
-      "placements": 343,
+      "placements": 361,
       "withInteractiveDiagram": 3,
       "withSimulation": 0,
       "withLabActivity": 0
@@ -3429,165 +3482,6 @@
        "plan": {"verdict":"not yet assessed"}
       },
       {
-       "id": "u15-100",
-       "title": "Trophic levels",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-trophic-levels","status":"validated"},{"id":"bio-gcse-food-chain-g","status":"validated"},{"id":"bio-gcse-decomposer-enzymes","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-101",
-       "title": "Pyramids of biomass",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-biomass-pyramid","status":"validated"},{"id":"bio-gcse-light-capture","status":"validated"},{"id":"bio-gcse-biomass-losses","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-102",
-       "title": "Food security",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-population-food","status":"validated"},{"id":"bio-gcse-food-security-threats","status":"validated"},{"id":"bio-gcse-food-miles","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-103",
-       "title": "Farming and fisheries",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-intensive-farming","status":"validated"},
-        {"id":"bio-gcse-energy-housing","status":"validated"},
-        {"id":"bio-gcse-fish-nets","status":"validated"},
-        {"id":"bio-gcse-fish-quota","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-104",
-       "title": "Biotechnology and food",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-mycoprotein","status":"validated"},{"id":"bio-gcse-ge-steps","status":"validated"},{"id":"bio-gcse-gm-crops","status":"validated"},{"id":"bio-gcse-golden-rice","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-50",
-       "title": "Sampling with quadrats and transects",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-random-quadrats","status":"validated"},{"id":"bio-gcse-population-estimate","status":"validated"},{"id":"bio-gcse-transect-method","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-51",
-       "title": "Temperature and the decay of milk",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-milk-chemistry","status":"validated"},
-        {"id":"bio-gcse-milk-method","status":"validated"},
-        {"id":"bio-gcse-milk-variables","status":"validated"},
-        {"id":"bio-gcse-decay-graph","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-89",
-       "title": "Ecosystems and interdependence",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-eco-levels","status":"validated"},{"id":"bio-gcse-competition-for","status":"validated"},{"id":"bio-gcse-interdependence","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-90",
-       "title": "Abiotic and biotic factors",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-abiotic-factors","status":"validated"},{"id":"bio-gcse-biotic-factors","status":"validated"},{"id":"bio-gcse-predator-prey","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-91",
-       "title": "Adaptations",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-adaptation-types","status":"validated"},{"id":"bio-gcse-desert-adaptations","status":"validated"},{"id":"bio-gcse-extremophiles","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-92",
-       "title": "Food chains and predator–prey cycles",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-food-chain-g","status":"validated"},{"id":"bio-gcse-predator-prey","status":"validated"},{"id":"bio-gcse-quadrat-averages","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-93",
-       "title": "The carbon and water cycles",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-carbon-cycle","status":"validated"},{"id":"bio-gcse-water-cycle","status":"validated"},{"id":"bio-gcse-decomposers-return","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-94",
-       "title": "Decomposition",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-decay-conditions","status":"validated"},
-        {"id":"bio-gcse-decay-graph","status":"validated"},
-        {"id":"bio-gcse-compost-bin","status":"validated"},
-        {"id":"bio-gcse-biogas-gen","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-95",
-       "title": "Environmental change and distribution",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-distribution-change","status":"validated"},{"id":"bio-gcse-abiotic-factors","status":"validated"},{"id":"bio-gcse-change-causes","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-96",
-       "title": "Biodiversity and pollution",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-biodiversity-compare","status":"validated"},{"id":"bio-gcse-waste-growth","status":"validated"},{"id":"bio-gcse-pollution-types","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-97",
-       "title": "Land use and deforestation",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-land-use","status":"validated"},{"id":"bio-gcse-peat-bog","status":"validated"},{"id":"bio-gcse-deforestation","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-98",
-       "title": "Global warming",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-greenhouse-effect","status":"validated"},{"id":"bio-gcse-gas-rise","status":"validated"},{"id":"bio-gcse-warming-effects","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-99",
-       "title": "Maintaining biodiversity",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-human-balance","status":"validated"},{"id":"bio-gcse-conservation-programmes","status":"validated"},{"id":"bio-gcse-hedgerow-farm","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
        "id": "u15-13",
        "title": "Organisation and the digestive system",
        "written": true,
@@ -3728,65 +3622,6 @@
        "plan": {"verdict":"not yet assessed"}
       },
       {
-       "id": "u15-31",
-       "title": "Photosynthesis",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-photosynthesis-inputs","status":"validated"},{"id":"bio-gcse-chloroplast","status":"validated"},{"id":"bio-gcse-glucose-uses","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-32",
-       "title": "The rate of photosynthesis",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-photosynthesis-temperature","status":"validated"},
-        {"id":"bio-gcse-limiting-factors","status":"validated"},
-        {"id":"bio-gcse-pondweed","status":"validated"},
-        {"id":"bio-gcse-inverse-square","status":"validated"},
-        {"id":"bio-gcse-greenhouse","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-33",
-       "title": "Aerobic and anaerobic respiration",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-energy-uses","status":"validated"},{"id":"bio-gcse-aerobic-cell","status":"validated"},{"id":"bio-gcse-anaerobic","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-34",
-       "title": "Respiration and exercise",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-breathing-chart","status":"validated"},{"id":"bio-gcse-lactic-acid","status":"validated"},{"id":"bio-gcse-oxygen-debt","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-35",
-       "title": "Metabolism",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-biomolecules","status":"validated"},{"id":"bio-gcse-glucose-uses","status":"validated"},{"id":"bio-gcse-urea","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-47",
-       "title": "Light intensity and photosynthesis",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-pondweed-method","status":"validated"},
-        {"id":"bio-gcse-photo-variables","status":"validated"},
-        {"id":"bio-gcse-inverse-square","status":"validated"},
-        {"id":"bio-gcse-light-rate-graph","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
        "id": "u15-36",
        "title": "Communicable diseases",
        "written": true,
@@ -3892,6 +3727,65 @@
        "title": "Plant defences",
        "written": true,
        "diagrams": [{"id":"bio-gcse-plant-defences","status":"validated"},{"id":"bio-gcse-physical-defences","status":"validated"},{"id":"bio-gcse-mechanical-defences","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-31",
+       "title": "Photosynthesis",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-photosynthesis-inputs","status":"validated"},{"id":"bio-gcse-chloroplast","status":"validated"},{"id":"bio-gcse-glucose-uses","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-32",
+       "title": "The rate of photosynthesis",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-photosynthesis-temperature","status":"validated"},
+        {"id":"bio-gcse-limiting-factors","status":"validated"},
+        {"id":"bio-gcse-pondweed","status":"validated"},
+        {"id":"bio-gcse-inverse-square","status":"validated"},
+        {"id":"bio-gcse-greenhouse","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-33",
+       "title": "Aerobic and anaerobic respiration",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-energy-uses","status":"validated"},{"id":"bio-gcse-aerobic-cell","status":"validated"},{"id":"bio-gcse-anaerobic","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-34",
+       "title": "Respiration and exercise",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-breathing-chart","status":"validated"},{"id":"bio-gcse-lactic-acid","status":"validated"},{"id":"bio-gcse-oxygen-debt","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-35",
+       "title": "Metabolism",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-biomolecules","status":"validated"},{"id":"bio-gcse-glucose-uses","status":"validated"},{"id":"bio-gcse-urea","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-47",
+       "title": "Light intensity and photosynthesis",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-pondweed-method","status":"validated"},
+        {"id":"bio-gcse-photo-variables","status":"validated"},
+        {"id":"bio-gcse-inverse-square","status":"validated"},
+        {"id":"bio-gcse-light-rate-graph","status":"validated"}
+       ],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -4250,6 +4144,215 @@
        "title": "New models of classification",
        "written": true,
        "diagrams": [{"id":"bio-gcse-classify-evidence","status":"validated"},{"id":"bio-gcse-three-domains","status":"validated"},{"id":"bio-gcse-evo-tree","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-100",
+       "title": "Trophic levels",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-trophic-levels","status":"validated"},{"id":"bio-gcse-food-chain-g","status":"validated"},{"id":"bio-gcse-decomposer-enzymes","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-101",
+       "title": "Pyramids of biomass",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-biomass-pyramid","status":"validated"},{"id":"bio-gcse-light-capture","status":"validated"},{"id":"bio-gcse-biomass-losses","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-102",
+       "title": "Food security",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-population-food","status":"validated"},{"id":"bio-gcse-food-security-threats","status":"validated"},{"id":"bio-gcse-food-miles","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-103",
+       "title": "Farming and fisheries",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-intensive-farming","status":"validated"},
+        {"id":"bio-gcse-energy-housing","status":"validated"},
+        {"id":"bio-gcse-fish-nets","status":"validated"},
+        {"id":"bio-gcse-fish-quota","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-104",
+       "title": "Biotechnology and food",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-mycoprotein","status":"validated"},{"id":"bio-gcse-ge-steps","status":"validated"},{"id":"bio-gcse-gm-crops","status":"validated"},{"id":"bio-gcse-golden-rice","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-50",
+       "title": "Sampling with quadrats and transects",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-random-quadrats","status":"validated"},{"id":"bio-gcse-population-estimate","status":"validated"},{"id":"bio-gcse-transect-method","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-51",
+       "title": "Temperature and the decay of milk",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-milk-chemistry","status":"validated"},
+        {"id":"bio-gcse-milk-method","status":"validated"},
+        {"id":"bio-gcse-milk-variables","status":"validated"},
+        {"id":"bio-gcse-decay-graph","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-89",
+       "title": "Ecosystems and interdependence",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-eco-levels","status":"validated"},{"id":"bio-gcse-competition-for","status":"validated"},{"id":"bio-gcse-interdependence","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-90",
+       "title": "Abiotic and biotic factors",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-abiotic-factors","status":"validated"},{"id":"bio-gcse-biotic-factors","status":"validated"},{"id":"bio-gcse-predator-prey","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-91",
+       "title": "Adaptations",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-adaptation-types","status":"validated"},{"id":"bio-gcse-desert-adaptations","status":"validated"},{"id":"bio-gcse-extremophiles","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-92",
+       "title": "Food chains and predator–prey cycles",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-food-chain-g","status":"validated"},{"id":"bio-gcse-predator-prey","status":"validated"},{"id":"bio-gcse-quadrat-averages","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-93",
+       "title": "The carbon and water cycles",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-carbon-cycle","status":"validated"},{"id":"bio-gcse-water-cycle","status":"validated"},{"id":"bio-gcse-decomposers-return","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-94",
+       "title": "Decomposition",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-decay-conditions","status":"validated"},
+        {"id":"bio-gcse-decay-graph","status":"validated"},
+        {"id":"bio-gcse-compost-bin","status":"validated"},
+        {"id":"bio-gcse-biogas-gen","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-95",
+       "title": "Environmental change and distribution",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-distribution-change","status":"validated"},{"id":"bio-gcse-abiotic-factors","status":"validated"},{"id":"bio-gcse-change-causes","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-96",
+       "title": "Biodiversity and pollution",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-biodiversity-compare","status":"validated"},{"id":"bio-gcse-waste-growth","status":"validated"},{"id":"bio-gcse-pollution-types","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-97",
+       "title": "Land use and deforestation",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-land-use","status":"validated"},{"id":"bio-gcse-peat-bog","status":"validated"},{"id":"bio-gcse-deforestation","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-98",
+       "title": "Global warming",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-greenhouse-effect","status":"validated"},{"id":"bio-gcse-gas-rise","status":"validated"},{"id":"bio-gcse-warming-effects","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-99",
+       "title": "Maintaining biodiversity",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-human-balance","status":"validated"},{"id":"bio-gcse-conservation-programmes","status":"validated"},{"id":"bio-gcse-hedgerow-farm","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-105",
+       "title": "Eukaryotic cell structure and organelles",
+       "written": true,
+       "diagrams": [{"id":"bio-animal-cell","status":"validated"},{"id":"bio-plant-cell","status":"validated"},{"id":"bio-organelles-al","status":"validated"},{"id":"bio-adapted-cells-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-106",
+       "title": "Prokaryotic cells and virus particles",
+       "written": true,
+       "diagrams": [{"id":"bio-size-compare-al","status":"validated"},{"id":"bio-prokaryotic-cell","status":"validated"},{"id":"bio-virus-particle-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-107",
+       "title": "Microscopes, magnification and cell fractionation",
+       "written": true,
+       "diagrams": [{"id":"bio-microscopes-al","status":"validated"},{"id":"bio-graticule-al","status":"validated"},{"id":"bio-fractionation-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-108",
+       "title": "The cell cycle and mitosis",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-cell-cycle-al","status":"validated"},
+        {"id":"bio-mitosis-stages-al","status":"validated"},
+        {"id":"bio-root-tip-squash-al","status":"validated"},
+        {"id":"bio-mitotic-index-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-109",
+       "title": "Cancer, binary fission and virus replication",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-benign-malignant","status":"validated"},
+        {"id":"bio-cancer-drugs-al","status":"validated"},
+        {"id":"bio-binary-fission-al","status":"validated"},
+        {"id":"bio-virus-replication-al","status":"validated"}
+       ],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       }

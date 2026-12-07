@@ -19,7 +19,7 @@ import { runGates } from "./gates.mjs";
 import { longestSharedRun } from "../knowledge/lib.mjs";
 import { fp, today } from "./lib.mjs";
 import { splitUnit } from "./shorthand.mjs";
-import { placeOf, linkLessons } from "./publish.mjs";
+import { placeOf, linkLessons, unitTitle } from "./publish.mjs";
 import { parseNotes } from "../../kit/course/notes.js";
 import { examScore, usesKeyWords, COMMANDS } from "../../kit/assess/types.js";
 import { lessonProblems } from "../lesson-standard.mjs";
@@ -89,9 +89,15 @@ export async function publish(draftText) {
     P.lessons[id] = { topic: `${subject}/${titleKey(l.title).replace(/\s+/g, "-")}`, module: placeOf(reqs)?.topic || "Other", tier: "AI-checked", hash: fp(withTier), reqs, publishedOn: P.lessons[id]?.publishedOn || today() };
     linked.push({ id, reqs, text: withTier, by: "claude-code (agent mode)" }); done.push(`${id} ${l.title}`);
   }
-  // modules in specification order, lessons in id order within each
-  const modules = new Map();
-  for (const id of Object.keys(P.ids).sort()) { const m = P.lessons[id].module; if (!modules.has(m)) modules.set(m, []); modules.get(m).push(id); }
+  // modules by level (GCSE before A level), then in specification order (4.1 before 4.2); lessons in id order within each
+  const byModule = new Map();
+  for (const id of Object.keys(P.ids).sort()) { const m = P.lessons[id].module; if (!byModule.has(m)) byModule.set(m, []); byModule.get(m).push(id); }
+  const LEVELS = ["GCSE", "AS level", "A level"];
+  const rank = (ids) => ids.map((id) => placeOf(P.lessons[id].reqs)).filter(Boolean).map((p) => [LEVELS.indexOf(p.level), ...p.ref.split(".").map(Number)])
+    .reduce((best, r) => (!best || cmp(r, best) < 0 ? r : best), null) || [Infinity];
+  const cmp = (x, y) => { for (let i = 0; i < Math.max(x.length, y.length); i++) if ((x[i] ?? -1) !== (y[i] ?? -1)) return (x[i] ?? -1) - (y[i] ?? -1); return 0; };
+  const modules = new Map([...byModule].sort((a, b) => cmp(rank(a[1]), rank(b[1]))));
+  P.title = unitTitle(subject, P.lessons); if (P.track) P.track.name = P.title;
   P.syllabus = `${P.n}. ${P.title}\n${[...modules].map(([m, ids]) => `> ${m}\n${ids.map((id) => `* ${P.ids[id]}`).join("\n")}`).join("\n")}`;
   const body = [...modules.values()].flat().map((id) => texts.get(id)).join("\n\n").replace(/\\/g, "\\\\").replace(/`/g, "\\`").replace(/\$\{/g, "\\${");
   const head = readFileSync(notes, "utf8").split("export default `")[0];

@@ -25168,7 +25168,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25190,44 +25190,14 @@
     "ok": true
    },
    {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: contains [CX4;R]([OX2H1])[O;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "α-glucose: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "β-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "β-glucose: contains [CX4;R]([OX2H1])[O;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "β-glucose: atom 1 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "the two are diastereomers: same structure, stereoisomers but not mirror images",
-    "ok": true,
-    "detail": "[(0, 'S'), (1, 'S')] against [(0, 'S'), (1, 'R')]"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -25247,7 +25217,7 @@
   "lesson": "Amino acids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25264,124 +25234,14 @@
     "ok": true
    },
    {
-    "name": "glycine: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "glycine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glycine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: formula C3H7NO2",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2"
-   },
-   {
-    "name": "alanine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "serine: formula C3H7NO3",
-    "ok": true,
-    "detail": "RDKit: C3H7NO3"
-   },
-   {
-    "name": "serine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "serine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "serine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "aspartic acid: formula C4H7NO4",
-    "ok": true,
-    "detail": "RDKit: C4H7NO4"
-   },
-   {
-    "name": "aspartic acid: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "aspartic acid: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "aspartic acid: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "lysine: formula C6H14N2O2",
-    "ok": true,
-    "detail": "RDKit: C6H14N2O2"
-   },
-   {
-    "name": "lysine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lysine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lysine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "cysteine: formula C3H7NO2S",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2S"
-   },
-   {
-    "name": "cysteine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cysteine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cysteine: atom 1 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -25400,7 +25260,13 @@
   ],
   "course": "biology",
   "lesson": "Animal cells",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Eukaryotic cell structure and organelles"
+   }
+  ],
   "renderer": "cellmap",
   "status": "validated",
   "review": null,
@@ -25413,6 +25279,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Eukaryotic cell structure and organelles",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -25877,7 +25748,7 @@
   "lesson": "Steroids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25894,34 +25765,14 @@
     "ok": true
    },
    {
-    "name": "cholesterol: formula C27H46O",
-    "ok": true,
-    "detail": "RDKit: C27H46O"
-   },
-   {
-    "name": "cholesterol: contains alcohol",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cholesterol: contains steroid nucleus",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cholesterol: 4 ring(s)",
-    "ok": true,
-    "detail": "found 4"
-   },
-   {
-    "name": "cholesterol: 8 chiral centre(s)",
-    "ok": true,
-    "detail": "found 8"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -26126,7 +25977,7 @@
   "lesson": "Disaccharides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -26143,39 +25994,14 @@
     "ok": true
    },
    {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "maltose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -26856,7 +26682,7 @@
   "lesson": "Fatty acids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -26873,64 +26699,14 @@
     "ok": true
    },
    {
-    "name": "stearic acid: formula C18H36O2",
-    "ok": true,
-    "detail": "RDKit: C18H36O2"
-   },
-   {
-    "name": "stearic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "stearic acid: has no alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: formula C18H34O2",
-    "ok": true,
-    "detail": "RDKit: C18H34O2"
-   },
-   {
-    "name": "oleic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: formula C18H32O2",
-    "ok": true,
-    "detail": "RDKit: C18H32O2"
-   },
-   {
-    "name": "linoleic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -27535,7 +27311,7 @@
   "lesson": "Monosaccharides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -27552,99 +27328,14 @@
     "ok": true
    },
    {
-    "name": "glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "glucose: contains aldehyde",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glucose: atom 2 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "glucose: atom 4 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "galactose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "galactose: contains aldehyde",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "galactose: atom 2 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "galactose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "galactose: atom 4 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "galactose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "fructose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "fructose: contains ketone",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "fructose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "fructose: atom 4 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "fructose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose, galactose, fructose: same formula, different compounds",
-    "ok": true,
-    "detail": "formulae ['C6H12O6']; 3 distinct structures"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -28809,7 +28500,7 @@
   "lesson": "Nucleic acids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -28826,109 +28517,14 @@
     "ok": true
    },
    {
-    "name": "adenine (A): formula C5H5N5",
-    "ok": true,
-    "detail": "RDKit: C5H5N5"
-   },
-   {
-    "name": "adenine (A): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "adenine (A): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "adenine (A): 2 ring(s)",
-    "ok": true,
-    "detail": "found 2"
-   },
-   {
-    "name": "guanine (G): formula C5H5N5O",
-    "ok": true,
-    "detail": "RDKit: C5H5N5O"
-   },
-   {
-    "name": "guanine (G): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "guanine (G): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "guanine (G): 2 ring(s)",
-    "ok": true,
-    "detail": "found 2"
-   },
-   {
-    "name": "cytosine (C): formula C4H5N3O",
-    "ok": true,
-    "detail": "RDKit: C4H5N3O"
-   },
-   {
-    "name": "cytosine (C): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cytosine (C): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cytosine (C): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
-   },
-   {
-    "name": "thymine (T): formula C5H6N2O2",
-    "ok": true,
-    "detail": "RDKit: C5H6N2O2"
-   },
-   {
-    "name": "thymine (T): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "thymine (T): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "thymine (T): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
-   },
-   {
-    "name": "uracil (U): formula C4H4N2O2",
-    "ok": true,
-    "detail": "RDKit: C4H4N2O2"
-   },
-   {
-    "name": "uracil (U): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "uracil (U): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "uracil (U): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -29159,7 +28755,7 @@
   "lesson": "Peptide bonds",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -29176,44 +28772,14 @@
     "ok": true
    },
    {
-    "name": "glycine: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "alanine: formula C3H7NO2",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2"
-   },
-   {
-    "name": "glycylalanine: formula C5H10N2O3",
-    "ok": true,
-    "detail": "RDKit: C5H10N2O3"
-   },
-   {
-    "name": "glycylalanine: contains peptide link",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glycylalanine: contains peptide link",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 5, 'H': 12, 'N': 2, 'O': 4} → {'C': 5, 'H': 12, 'N': 2, 'O': 4}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -29230,7 +28796,7 @@
   "lesson": "Phospholipids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -29247,34 +28813,14 @@
     "ok": true
    },
    {
-    "name": "phosphatidylcholine: formula C42H82NO8P",
-    "ok": true,
-    "detail": "RDKit: C42H82NO8P"
-   },
-   {
-    "name": "phosphatidylcholine: contains ester",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains quaternary ammonium",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains [PX4](=O)([O-])(O)O",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains ester",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -29392,6 +28938,11 @@
     "course": "biology",
     "unit": "u08",
     "lesson": "Plant cell structure"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Eukaryotic cell structure and organelles"
    }
   ],
   "renderer": "cellmap",
@@ -29411,6 +28962,11 @@
     "name": "also placed in biology: Plant cell structure",
     "ok": true,
     "detail": "kit/courses/biology/notes/u08.js"
+   },
+   {
+    "name": "also placed in biology: Eukaryotic cell structure and organelles",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -29499,6 +29055,11 @@
     "course": "biology",
     "unit": "u09",
     "lesson": "Bacterial structure"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Prokaryotic cells and virus particles"
    }
   ],
   "renderer": "cellmap",
@@ -29518,6 +29079,11 @@
     "name": "also placed in biology: Bacterial structure",
     "ok": true,
     "detail": "kit/courses/biology/notes/u09.js"
+   },
+   {
+    "name": "also placed in biology: Prokaryotic cells and virus particles",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -30747,7 +30313,7 @@
   "lesson": "Triglycerides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -30764,54 +30330,14 @@
     "ok": true
    },
    {
-    "name": "glycerol: formula C3H8O3",
-    "ok": true,
-    "detail": "RDKit: C3H8O3"
-   },
-   {
-    "name": "glycerol: contains alcohol",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "3 × octanoic acid: formula C8H16O2",
-    "ok": true,
-    "detail": "RDKit: C8H16O2"
-   },
-   {
-    "name": "3 × octanoic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "triglyceride (tricaprylin): formula C27H50O6",
-    "ok": true,
-    "detail": "RDKit: C27H50O6"
-   },
-   {
-    "name": "triglyceride (tricaprylin): contains ester",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "triglyceride (tricaprylin): has no carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "3 × water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 27, 'H': 56, 'O': 9} → {'C': 27, 'H': 56, 'O': 9}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -81359,7 +80885,13 @@
   ],
   "course": "biology",
   "lesson": "Cancer",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Cancer, binary fission and virus replication"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -81372,6 +80904,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Cancer, binary fission and virus replication",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -97382,6 +96919,997 @@
     "name": "population rises",
     "ok": true,
     "detail": "rising"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-adapted-cells-al": {
+  "title": "Cells adapted by their organelles",
+  "caption": "An epithelial cell of the small intestine has microvilli and many mitochondria; a palisade cell has many chloroplasts; an enzyme-secreting pancreatic cell has extensive rough ER and many Golgi vesicles.",
+  "alt": "Three panels. A tall pink cell with a fringe of microvilli on top and rows of orange mitochondria. A tall green-walled palisade cell lined with green chloroplasts around a vacuole. A round cell with stacks of rough ER dotted with ribosomes and a Golgi stack releasing vesicles, with an arrow showing enzymes leaving the top.",
+  "description": [
+   "Microvilli.",
+   "Many mitochondria.",
+   "Many chloroplasts.",
+   "Golgi vesicles.",
+   "Rough endoplasmic reticulum."
+  ],
+  "course": "biology",
+  "lesson": "Eukaryotic cell structure and organelles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Eukaryotic cell structure and organelles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"adaptedCellsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the epithelial cell has many mitochondria",
+    "ok": true,
+    "detail": "epiMito"
+   },
+   {
+    "name": "the palisade cell has many chloroplasts",
+    "ok": true,
+    "detail": "paliChloro"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-binary-fission-al": {
+  "title": "Binary fission",
+  "caption": "The circular DNA and the plasmids replicate; the cytoplasm divides; each daughter cell has one copy of the circular DNA but a variable number of plasmids, here 2 and 3.",
+  "alt": "Four panels of a teal rod-shaped bacterium: one with a pink DNA loop and two small purple plasmid rings; one with two DNA loops and more plasmids; one pinching in across the middle; and two daughter cells, each with one DNA loop, one with two plasmids and one with three.",
+  "description": [
+   "Circular DNA.",
+   "Plasmids.",
+   "Cytoplasm divides.",
+   "Daughter cells."
+  ],
+  "course": "biology",
+  "lesson": "Cancer, binary fission and virus replication",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cancer, binary fission and virus replication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"binaryFissionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "each daughter cell has one copy of the circular DNA",
+    "ok": true,
+    "detail": "oneEach"
+   },
+   {
+    "name": "the daughters have different numbers of plasmids",
+    "ok": true,
+    "detail": "variable"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cancer-drugs-al": {
+  "title": "How cancer treatments slow cell division",
+  "caption": "A tumour forms by uncontrolled mitosis. Some drugs block DNA replication, so cells can't leave interphase; others block spindle fibres, so chromatids can't separate.",
+  "alt": "Three panels: a lump of orange cells piled on a layer of pink tissue cells; a DNA molecule being copied with a red crossed circle jammed where it is unzipping; a cell in metaphase with dashed, broken spindle fibres and a red crossed circle.",
+  "description": [
+   "Tumour.",
+   "Blocks DNA replication.",
+   "Blocks spindle fibres."
+  ],
+  "course": "biology",
+  "lesson": "Cancer, binary fission and virus replication",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cancer, binary fission and virus replication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"cancerDrugsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two targets in the cell cycle",
+    "ok": true,
+    "detail": "two"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cell-cycle-al": {
+  "title": "The cell cycle",
+  "caption": "A typical 22-hour cycle: interphase (G1 growth, S DNA replication, G2) takes about 21 hours; mitosis about one hour, followed by cytokinesis.",
+  "alt": "A circle divided into a large blue G1 sector with a small cell, a purple S sector with a chromosome being copied, a green G2 sector with a larger cell, and a thin pink mitosis sector at the top. A blue arc round the outside marks interphase, and two pink cells at the top show cytokinesis.",
+  "description": [
+   "Interphase.",
+   "DNA replication.",
+   "Mitosis.",
+   "Cytokinesis."
+  ],
+  "course": "biology",
+  "lesson": "The cell cycle and mitosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The cell cycle and mitosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"cellCycleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "interphase is far longer than mitosis",
+    "ok": true,
+    "detail": "interphaseLongest"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-fractionation-al": {
+  "title": "Cell fractionation and ultracentrifugation",
+  "caption": "Tissue is homogenised in a cold, isotonic, buffered solution and filtered. Spun slowly, nuclei form a pellet; the supernatant is spun faster for mitochondria, then faster again for ribosomes.",
+  "alt": "A blender of pink homogenate with organelles, an arrow to a filter funnel, then a grey ultracentrifuge box holding three tubes: the first with a purple pellet of nuclei, the second an orange pellet of mitochondria, the third a dark pellet of ribosomes, with arrows showing the supernatant moved on each time.",
+  "description": [
+   "Homogenate.",
+   "Filter.",
+   "Ultracentrifuge.",
+   "Pellet.",
+   "Supernatant."
+  ],
+  "course": "biology",
+  "lesson": "Microscopes, magnification and cell fractionation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Microscopes, magnification and cell fractionation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fractionationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "nuclei sediment first",
+    "ok": true,
+    "detail": "nucleiFirst"
+   },
+   {
+    "name": "ribosomes sediment last",
+    "ok": true,
+    "detail": "ribosomesLast"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-graticule-al": {
+  "title": "Calibrating an eyepiece graticule",
+  "caption": "Ten 10 µm divisions of the stage micrometer, 100 µm, line up with 40 graticule divisions, so one division is 2.5 µm. At the same magnification a cell spans 12 divisions: 12 × 2.5 µm = 30 µm.",
+  "alt": "Two circular fields of view. Left: the graticule scale numbered 0 to 40 above a blue stage micrometer scale whose ten divisions span 40 graticule divisions. Right: the same graticule above a pink cell that spans 12 divisions, with the working 12 × 2.5 µm = 30 µm.",
+  "description": [
+   "Eyepiece graticule.",
+   "Stage micrometer.",
+   "Cell."
+  ],
+  "course": "biology",
+  "lesson": "Microscopes, magnification and cell fractionation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Microscopes, magnification and cell fractionation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"graticuleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "one division is 2.5 µm",
+    "ok": true,
+    "detail": "calibrated"
+   },
+   {
+    "name": "the cell is 30 µm",
+    "ok": true,
+    "detail": "cellSize"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-microscopes-al": {
+  "title": "Optical, transmission and scanning electron microscopes",
+  "caption": "An optical microscope focuses light through glass lenses: resolution about 200 nm, living cells in colour. A TEM sends electrons through a thin section, focused by electromagnets: resolution about 0.1 nm, flat images of internal detail. An SEM scans electrons over a surface and collects them in a detector: 3-D surface images, resolution about 20 nm.",
+  "alt": "Three panels. A light microscope column with a bulb, glass lenses, a slide and an eye, above a coloured image of a cell. A TEM column with an electron gun, brown electromagnets, a thin section and a green screen, above a grey image of a cell's interior. An SEM column whose beam fans onto a solid specimen, with electrons going to a detector, above a textured 3-D surface image.",
+  "description": [
+   "Optical microscope.",
+   "TEM.",
+   "SEM."
+  ],
+  "course": "biology",
+  "lesson": "Microscopes, magnification and cell fractionation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Microscopes, magnification and cell fractionation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"microscopesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the TEM has the best resolution, then the SEM, then the optical microscope",
+    "ok": true,
+    "detail": "temBest"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mitosis-stages-al": {
+  "title": "The stages of mitosis",
+  "caption": "Interphase: chromosomes not visible. Prophase: chromosomes condense; the envelope breaks down. Metaphase: chromosomes on the equator, attached to spindle fibres at their centromeres. Anaphase: chromatids pulled to opposite poles. Telophase: new nuclei form; cytokinesis divides the cell.",
+  "alt": "Five cells in a row. The first has a nucleus with thin tangled threads. The second has X-shaped chromosomes in a dashed, breaking envelope. The third has four X-shaped chromosomes lined up across the middle with grey spindle fibres from each pole. The fourth has V-shaped chromatids moving to each end. The fifth is pinching in with a new nucleus at each end.",
+  "description": [
+   "Interphase.",
+   "Prophase.",
+   "Metaphase.",
+   "Anaphase.",
+   "Telophase.",
+   "Spindle fibres.",
+   "Centromere.",
+   "Cytokinesis."
+  ],
+  "course": "biology",
+  "lesson": "The cell cycle and mitosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The cell cycle and mitosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mitosisStagesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "8 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "each new nucleus receives all four chromosomes",
+    "ok": true,
+    "detail": "fourEachEnd"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mitotic-index-al": {
+  "title": "Counting cells for the mitotic index",
+  "caption": "In this field of view, 8 of 40 cells are in mitosis, so the mitotic index is 8 ÷ 40 = 0.2.",
+  "alt": "A circular field of view with 40 boxy cells in five rows. Most have a round blue nucleus; eight show stained chromosomes as threads, a line across the middle, two V-shapes or two new nuclei. A box beside it shows the count and calculation.",
+  "description": [
+   "Cell in mitosis.",
+   "Cell in interphase.",
+   "Mitotic index."
+  ],
+  "course": "biology",
+  "lesson": "The cell cycle and mitosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The cell cycle and mitosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mitoticIndexAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "8 ÷ 40 = 0.2",
+    "ok": true,
+    "detail": "index"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-organelles-al": {
+  "title": "Eukaryotic organelles close up",
+  "caption": "Organelles as an electron microscope shows them. The nucleus, mitochondrion and chloroplast each have a double membrane; the mitochondrion's inner membrane folds into cristae, and the chloroplast's thylakoids stack into grana. The Golgi apparatus buds off vesicles; rough ER carries ribosomes and smooth ER has none; a lysosome is a single-membrane bag of hydrolytic enzymes.",
+  "alt": "Six panels. A nucleus with a double envelope, pores and a dark nucleolus. A sausage-shaped mitochondrion with a double outline and folded inner membrane. An oval chloroplast with stacks of green discs. A curved stack of purple Golgi sacs with small round vesicles. Parallel sacs dotted with black ribosomes above wavy tubes without them. A pink round lysosome with enzyme marks inside, beside scattered black ribosomes.",
+  "description": [
+   "Nucleus: double envelope with pores; nucleolus.",
+   "Mitochondrion: double membrane; cristae; matrix.",
+   "Chloroplast: double membrane; grana of thylakoids; stroma.",
+   "Golgi apparatus: stacked sacs; vesicles bud off.",
+   "Rough ER has ribosomes; smooth ER has none.",
+   "Lysosome: single membrane, hydrolytic enzymes. Ribosomes: no membrane."
+  ],
+  "course": "biology",
+  "lesson": "Eukaryotic cell structure and organelles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Eukaryotic cell structure and organelles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"organellesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "8 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a mitochondrion has two membranes",
+    "ok": true,
+    "detail": "doubleMito"
+   },
+   {
+    "name": "a chloroplast has two membranes",
+    "ok": true,
+    "detail": "doubleChloro"
+   },
+   {
+    "name": "the nuclear envelope has two membranes",
+    "ok": true,
+    "detail": "doubleNucleus"
+   },
+   {
+    "name": "a lysosome has one membrane",
+    "ok": true,
+    "detail": "singleLysosome"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-root-tip-squash-al": {
+  "title": "Required practical 2: a root tip squash",
+  "caption": "Cut the last 5 mm of a root tip; warm it in 1 M hydrochloric acid at 60 °C; stain it with toluidine blue; squash it under a coverslip to one cell thick.",
+  "alt": "Four panels: a garlic clove with roots and a scalpel cutting a root tip; a tube of acid in a water bath with a thermometer; a dropper adding blue stain to the tip on a slide; a thumb pressing down on a coverslip.",
+  "description": [
+   "Root tip.",
+   "Hydrochloric acid.",
+   "Stain.",
+   "Squash."
+  ],
+  "course": "biology",
+  "lesson": "The cell cycle and mitosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The cell cycle and mitosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"rootTipSquashAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the last 5 mm is cut",
+    "ok": true,
+    "detail": "fiveMm"
+   },
+   {
+    "name": "the acid is at 60 °C",
+    "ok": true,
+    "detail": "sixty"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-size-compare-al": {
+  "title": "Cells and viruses to scale",
+  "caption": "A eukaryotic cell 20 µm across with a bacterium 2 µm long beside it at the same scale; then the bacterium enlarged ten times, with a virus 100 nm across drawn to the same scale.",
+  "alt": "Left: a large pink animal cell with a scale bar of 20 µm and a tiny teal bacterium in a box beside it. Dashed lines lead to the right panel, where the bacterium is drawn large with a 2 µm scale bar and a tiny blue hexagonal virus near its corner.",
+  "description": [
+   "Eukaryotic cell.",
+   "Prokaryotic cell.",
+   "Virus."
+  ],
+  "course": "biology",
+  "lesson": "Prokaryotic cells and virus particles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Prokaryotic cells and virus particles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sizeCompareAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the eukaryotic cell is ten times longer than the bacterium",
+    "ok": true,
+    "detail": "tenTimes"
+   },
+   {
+    "name": "the bacterium is twenty times longer than the virus",
+    "ok": true,
+    "detail": "twentyTimes"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-virus-particle-al": {
+  "title": "A virus particle",
+  "caption": "A virus particle about 100 nm across: genetic material inside a protein capsid, with attachment proteins on the surface. Some viruses also have a lipid envelope. There is no cytoplasm and there are no organelles.",
+  "alt": "A blue hexagonal capsid made of small round subunits, with a pink wavy strand of genetic material inside, surrounded by a dashed yellow envelope with green lollipop-shaped attachment proteins sticking out.",
+  "description": [
+   "Genetic material.",
+   "Capsid.",
+   "Attachment protein.",
+   "Lipid envelope."
+  ],
+  "course": "biology",
+  "lesson": "Prokaryotic cells and virus particles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Prokaryotic cells and virus particles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"virusParticleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a virus particle has no organelles",
+    "ok": true,
+    "detail": "noOrganelles"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-virus-replication-al": {
+  "title": "A host cell replicates a virus",
+  "caption": "The virus's attachment protein binds to a receptor; its nucleic acid is injected; the host cell copies the nucleic acid and makes capsid proteins; new virus particles are released.",
+  "alt": "Four panels of the top of a pink host cell: a blue hexagonal virus binding to receptors with green attachment proteins; a pink strand of nucleic acid entering the cell; the cell full of pink copies and black ribosomes; the cell membrane broken with new blue virus particles escaping.",
+  "description": [
+   "Attachment protein.",
+   "Nucleic acid.",
+   "Host cell.",
+   "Virus particles."
+  ],
+  "course": "biology",
+  "lesson": "Cancer, binary fission and virus replication",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cancer, binary fission and virus replication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"virusReplicationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the virus does not divide",
+    "ok": true,
+    "detail": "noDivision"
+   },
+   {
+    "name": "many new particles are made",
+    "ok": true,
+    "detail": "many"
    },
    {
     "name": "the picture makes at least one checked claim",
