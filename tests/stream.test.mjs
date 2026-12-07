@@ -154,3 +154,12 @@ test("stream flow: topic links into search, haptics stay quiet without a device"
   const now = Date.now(), live = sessionHtml({ name: "Deep Work", from: now - 6e5, to: now + 36e5, live: true }, { now });
   assert.match(live, /journey\.html#focus=1/); assert.doesNotMatch(sessionHtml({ name: "Deep Work", from: now - 6e5, to: now + 36e5, live: true }, { now, me: true }), /focus=1/);
 });
+
+test("craft: shelf titles put it on yours, with a study link on Study only; a session's Focus carries its club", async () => {
+  const { shelfHtml, sessionHtml } = await import("../kit/game/rivals.js");
+  const st = shelfHtml("study", { titles: [{ title: "Vectors", kind: "topic", readers: 3 }] });
+  assert.match(st, /data-shelfpick="Vectors"/); assert.match(st, /3 on it/); assert.match(st, /class="st-tsearch" href="#\/search\?q=Vectors"/);
+  assert.doesNotMatch(shelfHtml("reading", { titles: [{ title: "Dune", kind: "book", readers: 2 }] }), /st-tsearch/);
+  const now = Date.now(), to = now + 36e5, h = sessionHtml({ name: "Deep Work", from: now - 6e5, to, live: true }, { now, club: "study" });
+  assert.ok(h.includes(`#focus=1&amp;club=study&amp;until=${to}`) || h.includes(`#focus=1&club=study&until=${to}`));
+});

@@ -58,12 +58,12 @@ export function sessionAt(clubs, t = Date.now()) {
 const clock = (t) => new Date(t).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
 const dayName = (t, now) => { const a = dayKey(t), b = dayKey(now); return a === b ? "today" : a === dayKey(now + DAY) ? "tomorrow" : new Date(t).toLocaleDateString([], { weekday: "long" }); };
 /** the banner on a club page: live (with how many are in), soon, or the next one */
-export function sessionHtml(s, { members = 0, me = false, now = Date.now() } = {}) {
+export function sessionHtml(s, { members = 0, me = false, now = Date.now(), club = "" } = {}) {
   if (!s) return "";
   const when = `${dayName(s.from, now)} ${clock(s.from)} to ${clock(s.to)}`;
   return `<div class="st-open${s.live ? " live" : ""}">${icon(s.live ? "flame" : "calendar")}<span><b>${esc(s.name)}</b><small>${s.live
     ? `On now until ${clock(s.to)} · ${members ? `${members} checked in` : "be the first in"}${me ? " · you've got the stamp" : ""}`
-    : `Open session ${when}. Check in and post inside it for a shared stamp.`}</small></span>${s.live && !me ? `<a class="btn btn-light lg btn-sm st-ojoin" href="/journey.html#focus=1"><span>Focus in it</span></a>` : ""}</div>`;
+    : `Open session ${when}. Check in and post inside it for a shared stamp.`}</small></span>${s.live && !me ? `<a class="btn btn-light lg btn-sm st-ojoin" href="/journey.html#focus=1${club ? `&club=${encodeURIComponent(club)}&until=${new Date(s.to).getTime()}` : ""}"><span>Focus in it</span></a>` : ""}</div>`;
 }
 
 // ---------- duels ----------
@@ -123,7 +123,7 @@ export function shelfHtml(club, { mine = null, peers = [], titles = [] } = {}) {
       <button type="button" class="btn btn-ghost lg btn-sm" data-shelfset><span>Change</span></button></div>
       ${others.length ? `<ol class="st-peers">${others.map((p) => `<li><span><b>${esc(p.display_name)}</b><small>${Number(p.progress)}%</small></span><span class="st-bar"><i style="width:${Math.max(2, Math.min(100, Number(p.progress) || 0))}%"></i></span></li>`).join("")}</ol>` : `<p class="sub">No one else in the club is on this one yet.</p>`}`
       : `<button type="button" class="st-shelfq" data-shelfset><i class="st-plus" aria-hidden="true">+</i><span><b>What are you ${what} right now?</b><small>See how far along everyone on the same one is</small></span></button>`}
-    ${titles.length ? `<div class="st-titles"><small>On the club's shelf</small>${titles.map((t) => `<button type="button" class="chip" data-shelfpick="${esc(t.title)}" data-kind="${esc(t.kind)}">${esc(t.title)}<b>${Number(t.readers)}</b></button>`).join("")}</div>` : ""}</div>`;
+    ${titles.length ? `<div class="st-titles"><small>On the club's shelf</small>${titles.map((t) => `<span class="st-tchip"><button type="button" class="chip" data-shelfpick="${esc(t.title)}" data-kind="${esc(t.kind)}" aria-label="${esc(`Put ${t.title} on my shelf: ${Number(t.readers)} on it`)}"><i class="st-tplus" aria-hidden="true">+</i>${esc(t.title)}<b>${Number(t.readers)} on it</b></button>${what === "studying" && topicHref(t.title) ? `<a class="st-tsearch" href="${esc(topicHref(t.title))}" aria-label="${esc(`Study ${t.title} in Gradify`)}" title="Lessons, questions and flashcards on it">${icon("search")}</a>` : ""}</span>`).join("")}</div>` : ""}</div>`;
 }
 
 // ---------- partners ----------
@@ -135,6 +135,6 @@ export function partnersHtml(rows = [], { now = Date.now() } = {}) {
   return `<div class="st-partners"><h4>${icon("people")}Accountability partners</h4>
     ${rows.length ? `<ul>${rows.map((p) => `<li><span><b>${esc(p.display_name)}</b><small>${p.mutual ? (p.can_ping ? (late ? "Still open tonight? Send a ripple" : "Ripples open from 5pm") : "Rippled today") : "Waiting for them to pick you too"}</small></span>
       ${p.mutual ? `<button type="button" class="btn btn-light lg btn-sm" data-ripple="${esc(p.user_id)}"${p.can_ping && late ? "" : " disabled"}>${icon("heartbeat")}<span>Ripple</span></button>` : ""}
-      <button type="button" class="st-unp" data-unpartner="${esc(p.user_id)}" aria-label="Stop partnering with ${esc(p.display_name)}">${icon("x")}</button></li>`).join("")}</ul>` : `<p class="sub">Pick up to three friends who pick you back. When a habit is still open late, one tap sends them a ripple: no words, just a nudge.</p>`}
+      <button type="button" class="st-unp" data-unpartner="${esc(p.user_id)}" aria-label="Stop partnering with ${esc(p.display_name)}">${icon("x")}</button></li>`).join("")}</ul>` : `<p class="sub">Up to three friends who can nudge you when a habit's still open late.</p>`}
     ${rows.length < 3 ? `<button type="button" class="btn btn-ghost lg btn-sm" data-partner-add><span>Pick a partner</span></button>` : ""}</div>`;
 }

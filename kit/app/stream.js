@@ -28,6 +28,9 @@ export async function renderStream(C) {
   let scope = read(SCOPE, "following"), rows = [], more = false, verified = false, sharesAny = true;
   { const q = hashQ(), k = q.get("club"); if (k && CLUBS.some(([c]) => c === k)) { scope = `club:${k}`; write(SCOPE, scope); } const t = q.get("tab"); if (t && k) write(CTAB, { ...read(CTAB, {}), [k]: t === "this-week" ? "week" : t }); }
   const blocked = new Set(read(BLOCKED, []));
+  // who you share something with, as you've seen them here: studying now, or on a club board with you (for picking a
+  // duel or a partner); also picked: the clubs whose tab you chose this visit, which a live session then won't override
+  const seen = new Map(), picked = new Set();
   C.body.innerHTML = `<div class="st">
     <div class="st-top"><nav class="st-scope st-mode" aria-label="Whose dots">
       <button type="button" data-scope="following">${icon("people")}<span>Following</span></button><button type="button" data-scope="community">${icon("globe")}<span>Community</span></button><button type="button" data-scope="clubs">${icon("award")}<span>Clubs</span></button></nav>
@@ -47,6 +50,7 @@ export async function renderStream(C) {
     if (!liveBox.isConnected) return clearInterval(liveTick);
     const [{ data, error }, ch, ct] = await Promise.all([C.db.rpc("dot_live_now"), C.db.rpc("dot_live_cheers_now"), C.db.rpc("dot_live_session_count")]);
     const cheers = ch.error ? null : new Map((ch.data || []).map((r) => [r.user_id, r]));
+    for (const r of error ? [] : data || []) if (!r.me && r.user_id) seen.set(r.user_id, r.what ? `Studying ${String(r.what).slice(0, 30)} now` : "Studying now");
     liveBox.innerHTML = error ? "" : liveHtml(data || [], { cheers, total: ct.error ? 0 : Number(ct.data) || 0, folded: !!folds().live });
   };
   // slipstreams open to you right now (the third migration): quietly nothing until it's there
@@ -59,7 +63,7 @@ export async function renderStream(C) {
   // until someone shares a habit, a card at the top shares one in a tap (dismissible, and gone once they share)
   const drawStarter = () => {
     starter.innerHTML = sharesAny || read(STARTER, false) ? "" : `<article class="st-empty st-first"><button type="button" class="st-x" data-starter-x aria-label="Dismiss">${icon("x")}</button>
-      ${icon("sparkles")}<b>Share your first dot</b><p>Every habit starts as just you, so the stream is quiet until people share. Pick one to share with friends: post it after you check in.</p>
+      ${icon("sparkles")}<b>Share your first dot</b><p>Pick one to share with friends, then post it when you check in.</p>
       <div class="st-starters">${STARTERS.map((id) => `<button type="button" class="chip" data-starter="${id}">${icon(TRACKERS[id].icon)}${esc(TRACKERS[id].name)}</button>`).join("")}</div>
       <a class="st-flink" href="/journey.html#dots">Or open your dots board →</a></article>`;
   };
@@ -123,11 +127,13 @@ export async function renderStream(C) {
     const joined = (mine || []).length > 0, pace = pacerPace(), top = withPacer((board || []).filter((r) => r.days_week || r.days_90 || r.me).slice(0, 10), pace);
     // the 90-day pillars: the three most consistent members over the last 90 days
     const pillars = [...(board || [])].filter((r) => r.days_90 > 0).sort((a, b) => b.days_90 - a.days_90).slice(0, 3);
-    club.innerHTML = `<article class="st-clubc"><header><span class="st-hab">${icon(ic)}</span><div><h3>${esc(name)}</h3><small>${joined ? "You're in" : "Days, not hours"} · ${(board || []).length} on the board · resets every Monday</small></div>
+    if (sess?.live && !picked.has(slug)) clubTab = "week";
+    if (joined) for (const r of board || []) if (!r.me && r.user_id) seen.set(r.user_id, seen.get(r.user_id) || `In ${name} with you`);
+    club.innerHTML = `<article class="st-clubc${sess?.live ? " st-live-s" : ""}"><header><span class="st-hab">${icon(ic)}</span><div><h3>${esc(name)}</h3><small>${joined ? "You're in" : "Days, not hours"} · ${(board || []).length} on the board · resets every Monday</small></div>
       <button type="button" class="btn ${joined ? "btn-ghost" : "btn-light"} lg btn-sm" data-join="${joined ? "leave" : "join"}"><span>${joined ? "Leave" : "Join the club"}</span></button></header>
       <div class="st-ctabs" role="tablist" aria-label="${esc(name)}" style="--i:${CTABS.findIndex(([k]) => k === clubTab)};--n:${CTABS.length}"><i class="st-ctpill" aria-hidden="true"></i>${CTABS.map(([k, l, ic2]) => `<button type="button" role="tab" id="st-ct-${k}" aria-controls="st-cp-${k}" aria-selected="${clubTab === k}" tabindex="${clubTab === k ? 0 : -1}" data-ctab="${k}">${icon(ic2)}${l}</button>`).join("")}</div>
       <div class="st-cpanel" role="tabpanel" id="st-cp-week" aria-labelledby="st-ct-week" ${clubTab === "week" ? "" : "hidden"}>
-      ${sessionHtml(sess, { members: sc.data?.[0]?.members || 0, me: !!sc.data?.[0]?.me })}
+      ${sessionHtml(sess, { members: sc.data?.[0]?.members || 0, me: !!sc.data?.[0]?.me, club: slug })}
       <div class="st-bhead${folds().pacer ? " folded" : ""}"><h4>This week</h4><button type="button" class="st-psum" data-pacefold aria-expanded="${!folds().pacer}">${icon("route")}${pace ? `${pace}/wk` : "No pacer"} · ${verified ? "Verified only" : "All days"}<i class="st-chev${folds().pacer ? "" : " up"}" aria-hidden="true"></i></button><div class="seg-chips st-pseg" role="group" aria-label="The Pacer's pace">${[...PACES, 0].map((p) => `<button type="button" class="chip" data-pace="${p}" aria-pressed="${p === pace}">${p ? `${p}/wk` : "No pacer"}</button>`).join("")}</div><div class="seg-chips st-vseg" role="group" aria-label="Which days count"><button type="button" class="chip" data-verified="0" aria-pressed="${!verified}">All days</button><button type="button" class="chip" data-verified="1" aria-pressed="${verified}">${icon("check")}Verified only</button></div></div>
       ${top.length ? `<ol class="st-board">${top.map((r, i) => r.pacer ? `<li class="st-pacer"><span class="st-rank">${icon("route")}</span><span class="st-pav" aria-hidden="true">${icon("flame")}</span><b>Pacer<small>${r.pace} days a week, steady</small></b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>` : `<li class="${r.me ? "me" : ""}"><span class="st-rank">${i + 1 - top.slice(0, i).filter((x) => x.pacer).length}</span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>`).join("")}</ol>`
         : `<p class="sub">${verified ? "No verified days this week yet. A post is verified when Gradify activity, like a lesson or a review, backs it up." : joined ? "No one has posted to this club this week. Post a check-in and you're top." : "Join to show on this week's board. It counts days, not hours, so everyone can be on top."}</p>`}</div>
@@ -147,7 +153,7 @@ export async function renderStream(C) {
     if (du.error || pa.error || scope !== "following") { duo.innerHTML = ""; return; }
     const duels = (du.data || []).filter((d) => d.status === "pending" || !d.starts || new Date(`${d.starts}T12:00:00`).getTime() + 7 * 864e5 > Date.now() - 3 * 864e5);
     duo.innerHTML = `<article class="st-clubc st-duo-c"><div class="st-duels"><h4>${icon("trophy")}Duels</h4>
-      ${duels.length ? `<ul>${duels.map((d) => duelHtml(d)).join("")}</ul>` : `<p class="sub">Best of seven with a friend on one habit. A day you both do scores a point each, so you're rooting for each other.</p>`}
+      ${duels.length ? `<ul>${duels.map((d) => duelHtml(d)).join("")}</ul>` : `<p class="sub">Seven days, one habit, a friend: a day you both do scores for both.</p>`}
       <button type="button" class="btn btn-ghost lg btn-sm" data-duel-new><span>Challenge a friend</span></button></div>
       ${partnersHtml(pa.data || [])}</article>`;
   };
@@ -155,7 +161,8 @@ export async function renderStream(C) {
   async function pickFriend(title, then) {
     const { data, error } = await C.db.rpc("my_friends");
     if (error) { say(error.message); return; }
-    const d = openDrawer({ title, label: title, body: (data || []).length ? `<div class="st-pick">${data.map((f) => `<button type="button" class="st-pickr" data-f="${esc(f.user_id)}">${avatar(f.user_id, f.display_name)}<b>${esc(f.display_name)}</b></button>`).join("")}</div>`
+    const ranked = [...(data || [])].sort((a, b) => (seen.has(b.user_id) ? 1 : 0) - (seen.has(a.user_id) ? 1 : 0));
+    const d = openDrawer({ title, label: title, body: ranked.length ? `<div class="st-pick">${ranked.map((f) => `<button type="button" class="st-pickr" data-f="${esc(f.user_id)}">${avatar(f.user_id, f.display_name)}<b>${esc(f.display_name)}</b>${seen.has(f.user_id) ? `<small>${esc(seen.get(f.user_id))}</small>` : ""}</button>`).join("")}</div>`
       : `<p class="sub">Friends are people you follow who follow you back. Add them with their friend code on <a href="#/community/friends">Friends</a>.</p>` });
     const box = d.box?.querySelector(".gx-body") || d.box;
     box.addEventListener("click", (e) => { const b = e.target.closest("[data-f]"); if (b) then(b.dataset.f, b.querySelector("b").textContent, box, d); });
@@ -202,6 +209,7 @@ export async function renderStream(C) {
   });
   function setClubTab(k, focus = false) {
     if (k !== clubTab) haptic("selection");
+    if (scope.startsWith("club:")) picked.add(scope.slice(5));
     clubTab = k; if (scope.startsWith("club:")) write(CTAB, { ...read(CTAB, {}), [scope.slice(5)]: k });
     club.querySelector(".st-ctabs")?.style.setProperty("--i", String(CTABS.findIndex(([x]) => x === k)));
     club.querySelectorAll("[data-ctab]").forEach((b) => { const on = b.dataset.ctab === k; b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1; if (on && focus) b.focus(); });
