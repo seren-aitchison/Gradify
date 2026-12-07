@@ -1,61 +1,30 @@
 {
  "id": "bio-gcse-negative-feedback",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Homeostasis",
  "title": "Negative feedback",
  "caption": "When a condition rises above its optimum, the control system brings it back down; when it falls too low, the system brings it back up. Either way, the change is reversed.",
- "alt": "A cycle of four boxes: level rises above the optimum; receptors detect it; effectors bring it down; level back to the optimum, and round again.",
+ "alt": "Picture panels round a loop of arrows: a change (rises or falls); then receptors (detect the change); then effectors (reverse the change); then back to the optimum; then back to the start.",
  "description": [
   "A condition, such as body temperature, moves away from its optimum level.",
   "Receptors detect the change.",
   "The coordination centre makes effectors act to reverse the change.",
   "The condition returns to its optimum level, and the cycle continues."
  ],
- "layout": "cycle",
- "nodes": [
-  {
-   "id": "a",
-   "label": "level changes",
-   "sub": "rises or falls from the optimum",
-   "tone": "a1"
-  },
-  {
-   "id": "b",
-   "label": "receptors detect it",
-   "sub": "",
-   "tone": "a2"
-  },
-  {
-   "id": "c",
-   "label": "effectors act",
-   "sub": "to reverse the change",
-   "tone": "a4"
-  },
-  {
-   "id": "d",
-   "label": "back to optimum",
-   "sub": "",
-   "tone": "a3"
-  }
+ "template": "pic_negativeFeedback",
+ "labels": [
+  "a change",
+  "receptors",
+  "effectors",
+  "back to the optimum"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "a",
-   "to": "b"
-  },
-  {
-   "from": "b",
-   "to": "c"
-  },
-  {
-   "from": "c",
-   "to": "d"
-  },
-  {
-   "from": "d",
-   "to": "a"
+   "type": "fact",
+   "id": "closesLoop",
+   "text": "the last step leads back to the first"
   }
  ]
 }

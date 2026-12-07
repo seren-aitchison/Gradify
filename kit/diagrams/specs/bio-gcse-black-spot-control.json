@@ -1,51 +1,27 @@
 {
  "id": "bio-gcse-black-spot-control",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Fungal and protist diseases",
  "title": "Treating rose black spot",
  "caption": "Rose black spot is treated with fungicides, and by removing and destroying the infected leaves so their spores can't spread.",
- "alt": "A box labelled treating rose black spot linked to two boxes: fungicides; remove and destroy infected leaves.",
+ "alt": "A picture of rose black spot (how it is treated) at the top, linked to pictures of: fungicides (kill fungi); infected leaves (removed and destroyed).",
  "description": [
   "Spray with fungicides, chemicals that kill fungi.",
   "Remove and destroy infected leaves, so their spores can't spread to other leaves or plants."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "treating rose black spot",
-   "sub": "",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "fungicides",
-   "sub": "chemicals that kill fungi",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "remove infected leaves",
-   "sub": "and destroy them",
-   "tone": "a2",
-   "col": 2,
-   "row": 1
-  }
+ "template": "pic_blackSpotControl",
+ "labels": [
+  "rose black spot",
+  "fungicides",
+  "infected leaves"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }

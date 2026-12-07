@@ -1,77 +1,31 @@
 {
  "id": "bio-gcse-mab-uses",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Monoclonal antibodies",
  "title": "Uses of monoclonal antibodies",
  "caption": "Because each monoclonal antibody binds to one specific molecule, it can be used to detect that molecule, measure it, find it in a cell, or carry a drug straight to it.",
- "alt": "A box labelled monoclonal antibodies linked to four boxes: pregnancy tests; laboratory tests (hormone levels, pathogens); research (find molecules with a fluorescent dye); treating cancer (carry a drug to cancer cells).",
+ "alt": "A picture of monoclonal antibodies (bind one specific molecule) at the top, linked to pictures of: pregnancy tests (diagnosis); in the lab (hormones; pathogens); research (fluorescent dye); treating cancer (carry a drug).",
  "description": [
   "Diagnosis: for example, in pregnancy tests.",
   "Laboratories use them to measure how much of a hormone or other chemical is in a blood sample, or to detect pathogens.",
   "Research: attached to a fluorescent dye, they show where a particular molecule is in a cell or tissue.",
   "Treatment: they can carry a drug to cancer cells."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "monoclonal antibodies",
-   "sub": "bind to one specific molecule",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "pregnancy tests",
-   "sub": "diagnosis",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "lab tests",
-   "sub": "hormone levels; pathogens",
-   "tone": "a2",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "c",
-   "label": "research",
-   "sub": "fluorescent dye shows the molecule",
-   "tone": "a4",
-   "col": 2,
-   "row": 1
-  },
-  {
-   "id": "d",
-   "label": "treating cancer",
-   "sub": "carry a drug to cancer cells",
-   "tone": "a3",
-   "col": 3,
-   "row": 1
-  }
+ "template": "pic_mabUses",
+ "labels": [
+  "monoclonal antibodies",
+  "pregnancy tests",
+  "in the lab",
+  "research",
+  "treating cancer"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
-  },
-  {
-   "from": "m",
-   "to": "c"
-  },
-  {
-   "from": "m",
-   "to": "d"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }

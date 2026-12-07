@@ -1,57 +1,30 @@
 {
  "id": "bio-gcse-salmonella",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Bacterial diseases",
  "title": "How Salmonella makes you ill",
  "caption": "Salmonella bacteria are swallowed in food that is contaminated or prepared unhygienically. They multiply in the body and release toxins, causing fever, stomach cramps, vomiting and diarrhoea.",
- "alt": "Four boxes in a line: contaminated food is eaten; the bacteria multiply in the body; they release toxins; fever, cramps, vomiting and diarrhoea.",
+ "alt": "Numbered picture panels joined by arrows: 1, food poisoning (from contaminated food); 2, multiplying inside the body (inside the body); 3, toxins (released by the bacteria); 4, symptoms (fever, cramps, vomiting).",
  "description": [
   "Salmonella bacteria are eaten in contaminated food, or food prepared in unhygienic conditions.",
   "The bacteria reproduce rapidly inside the body.",
   "The bacteria release toxins.",
   "The bacteria and their toxins cause fever, stomach cramps, vomiting and diarrhoea."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "a",
-   "label": "contaminated food",
-   "sub": "or food prepared unhygienically",
-   "tone": "a1"
-  },
-  {
-   "id": "b",
-   "label": "bacteria multiply",
-   "sub": "rapidly, inside the body",
-   "tone": "a2"
-  },
-  {
-   "id": "c",
-   "label": "toxins",
-   "sub": "released by the bacteria",
-   "tone": "a4"
-  },
-  {
-   "id": "d",
-   "label": "symptoms",
-   "sub": "fever, cramps, vomiting, diarrhoea",
-   "tone": "a3"
-  }
+ "template": "pic_salmonella",
+ "labels": [
+  "food poisoning",
+  "multiplying inside the body",
+  "toxins",
+  "symptoms"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "a",
-   "to": "b"
-  },
-  {
-   "from": "b",
-   "to": "c"
-  },
-  {
-   "from": "c",
-   "to": "d"
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
   }
  ]
 }

@@ -84256,7 +84256,7 @@
  "bio-gcse-black-spot-control": {
   "title": "Treating rose black spot",
   "caption": "Rose black spot is treated with fungicides, and by removing and destroying the infected leaves so their spores can't spread.",
-  "alt": "A box labelled treating rose black spot linked to two boxes: fungicides; remove and destroy infected leaves.",
+  "alt": "A picture of rose black spot (how it is treated) at the top, linked to pictures of: fungicides (kill fungi); infected leaves (removed and destroyed).",
   "description": [
    "Spray with fungicides, chemicals that kill fungi.",
    "Remove and destroy infected leaves, so their spores can't spread to other leaves or plants."
@@ -84264,7 +84264,7 @@
   "course": "biology",
   "lesson": "Fungal and protist diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84282,21 +84282,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_blackSpotControl\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-black-spot": {
   "title": "Rose black spot",
   "caption": "Spores of the rose black spot fungus are spread by water or wind. Purple or black spots form on the leaves, which often turn yellow and fall early, so the plant photosynthesises less and grows less.",
-  "alt": "Four boxes in a line: spores spread by water or wind; purple or black spots on leaves; leaves turn yellow and fall early; less photosynthesis and slower growth.",
+  "alt": "Numbered picture panels joined by arrows: 1, spreads by water and wind (spores carried); 2, black spots (on the leaves); 3, fall off early (leaves turn yellow); 4, grows less (less photosynthesis).",
   "description": [
    "Spores of the fungus are carried by water or wind.",
    "Purple or black spots develop on the leaves.",
@@ -84306,7 +84331,7 @@
   "course": "biology",
   "lesson": "Fungal and protist diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84324,21 +84349,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_blackSpot\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-disease-spread": {
   "title": "How pathogens spread",
   "caption": "Pathogens pass from one organism to another by direct contact, in water, or through the air. Some are carried by a vector, such as a mosquito.",
-  "alt": "A box labelled how pathogens spread linked to three boxes: direct contact (touching, sexual contact, plant to plant); water (dirty water, rain splash); air (droplets from coughs and sneezes, spores on the wind).",
+  "alt": "A picture of how pathogens spread (from one host to the next) at the top, linked to pictures of: direct contact (touch, sex, plant to plant); water (dirty water, rain splash); air (droplets, spores on the wind).",
   "description": [
    "Direct contact: touching an infected person or surface, sexual contact, or infected plants touching healthy ones.",
    "Water: drinking or washing in contaminated water, or spores splashed by rain.",
@@ -84347,7 +84397,7 @@
   "course": "biology",
   "lesson": "Communicable diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84365,21 +84415,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_diseaseSpread\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-gonorrhoea": {
   "title": "Gonorrhoea: spread, symptoms and control",
   "caption": "Gonorrhoea is a sexually transmitted disease caused by a bacterium. Symptoms include a thick discharge, yellow or green, and pain when urinating. It is treated with antibiotics, though many strains are now resistant to penicillin, and condoms reduce its spread.",
-  "alt": "A box labelled gonorrhoea, a bacterium, linked to three boxes: spread (sexual contact); symptoms (a thick discharge, yellow or green; pain when urinating); control (antibiotics, condoms).",
+  "alt": "A picture of gonorrhoea (caused by a bacterium) at the top, linked to pictures of: spread (sexual contact); symptoms (discharge; pain urinating); control (antibiotics; condoms).",
   "description": [
    "It is spread by sexual contact: it is a sexually transmitted disease.",
    "Symptoms: a thick discharge, coloured yellow or green, from the vagina or penis, and pain when urinating.",
@@ -84388,7 +84463,7 @@
   "course": "biology",
   "lesson": "Bacterial diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84406,21 +84481,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_gonorrhoea\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-hiv-aids": {
   "title": "From HIV infection to AIDS",
   "caption": "HIV first causes a flu-like illness. Without antiretroviral drugs, the virus goes on to damage the immune cells. In late-stage HIV, or AIDS, the immune system is so damaged that other infections and cancers can't be fought off.",
-  "alt": "Four boxes in a line: HIV infection; a flu-like illness; HIV attacks immune cells unless antiretroviral drugs control it; AIDS, when the immune system can no longer fight other infections.",
+  "alt": "Numbered picture panels joined by arrows: 1, HIV infection (sexual contact or body fluids); 2, flu-like illness (at first); 3, immune cells (attacked unless drugs control it); 4, AIDS (other infections can't be fought).",
   "description": [
    "A person is infected with HIV through sexual contact or body fluids such as blood.",
    "At first, HIV causes a flu-like illness.",
@@ -84430,7 +84530,7 @@
   "course": "biology",
   "lesson": "Viral diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84448,21 +84548,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_hivAids\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-malaria-control": {
   "title": "Controlling malaria",
   "caption": "Malaria is controlled by stopping the vector, the mosquito, from breeding, and by using mosquito nets so people aren't bitten.",
-  "alt": "A box labelled controlling malaria linked to two boxes: stop mosquitoes breeding; mosquito nets to avoid bites.",
+  "alt": "A picture of controlling malaria (target the vector) at the top, linked to pictures of: stop mosquitoes breeding (of the mosquito); mosquito nets (avoid being bitten).",
   "description": [
    "Stop mosquitoes, the vectors, from breeding.",
    "Sleep under mosquito nets so you aren't bitten."
@@ -84470,7 +84595,7 @@
   "course": "biology",
   "lesson": "Fungal and protist diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84488,21 +84613,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_malariaControl\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-malaria-cycle": {
   "title": "How malaria spreads",
   "caption": "Malaria is caused by a protist. A mosquito that bites an infected person takes in the protist, which develops inside the mosquito. When the mosquito bites someone else, the protist passes into their blood and they become ill.",
-  "alt": "Four boxes in a cycle: a mosquito bites an infected person; the protist develops inside the mosquito; the mosquito bites another person; the protist infects them and causes fever; then back to the start.",
+  "alt": "Picture panels round a loop of arrows: mosquito bites (an infected person); then inside the mosquito (the protist develops); then bites another person (the protist is passed on); then malaria (recurrent fever); then back to the start.",
   "description": [
    "A mosquito bites a person who has malaria and takes in the protist with their blood.",
    "The protist develops inside the mosquito.",
@@ -84512,7 +84662,7 @@
   "course": "biology",
   "lesson": "Fungal and protist diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84530,21 +84680,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_malariaCycle\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the last step leads back to the first",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-pathogen-types": {
   "title": "Four kinds of pathogen",
   "caption": "Pathogens are microorganisms that cause infectious disease. They can be viruses, bacteria, protists or fungi, and can infect animals or plants.",
-  "alt": "A box labelled pathogens linked to four boxes: viruses (measles, HIV, tobacco mosaic virus); bacteria (Salmonella, gonorrhoea); protists (malaria); fungi (rose black spot).",
+  "alt": "A picture of pathogens (cause infectious disease) at the top, linked to pictures of: viruses (measles, HIV, TMV); bacteria (Salmonella, gonorrhoea); protists (malaria); fungi (rose black spot).",
   "description": [
    "Pathogens are microorganisms that cause infectious, or communicable, disease.",
    "Viruses: for example measles, HIV and tobacco mosaic virus.",
@@ -84555,7 +84730,7 @@
   "course": "biology",
   "lesson": "Communicable diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84573,21 +84748,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_pathogenTypes\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-reducing-spread": {
   "title": "Ways to reduce the spread of disease",
   "caption": "The spread of disease can be reduced by good hygiene, by isolating infected individuals, by destroying or controlling vectors, and by vaccination.",
-  "alt": "A box labelled reducing spread linked to four boxes: hygiene (hand washing, clean food and water); isolation (keeping infected people or plants apart); controlling vectors (stopping mosquitoes breeding); vaccination (making people immune).",
+  "alt": "A picture of reducing the spread at the top, linked to pictures of: hygiene (hand washing, clean water); isolation (keep the infected apart); controlling vectors (e.g. stop mosquitoes breeding); vaccination (makes people immune).",
   "description": [
    "Hygiene: washing hands, and keeping food and water clean.",
    "Isolation: keeping infected people, animals or plants away from others.",
@@ -84597,7 +84797,7 @@
   "course": "biology",
   "lesson": "Communicable diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84615,21 +84815,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_reducingSpread\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-salmonella-control": {
   "title": "Controlling Salmonella",
   "caption": "In the UK, chickens and other poultry are given a Salmonella vaccine. Cooking food thoroughly and preparing it hygienically also stop the bacteria spreading.",
-  "alt": "A box labelled controlling Salmonella linked to three boxes: vaccinate poultry; cook food thoroughly; prepare food hygienically.",
+  "alt": "A picture of food poisoning (stopping Salmonella) at the top, linked to pictures of: vaccinating poultry (done in the UK); cooking food thoroughly (heat kills the bacteria); preparing food hygienically (clean hands and surfaces).",
   "description": [
    "UK poultry are given a Salmonella vaccine.",
    "Cooking food thoroughly kills the bacteria.",
@@ -84638,7 +84863,7 @@
   "course": "biology",
   "lesson": "Bacterial diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84656,21 +84881,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_salmonellaControl\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-salmonella": {
   "title": "How Salmonella makes you ill",
   "caption": "Salmonella bacteria are swallowed in food that is contaminated or prepared unhygienically. They multiply in the body and release toxins, causing fever, stomach cramps, vomiting and diarrhoea.",
-  "alt": "Four boxes in a line: contaminated food is eaten; the bacteria multiply in the body; they release toxins; fever, cramps, vomiting and diarrhoea.",
+  "alt": "Numbered picture panels joined by arrows: 1, food poisoning (from contaminated food); 2, multiplying inside the body (inside the body); 3, toxins (released by the bacteria); 4, symptoms (fever, cramps, vomiting).",
   "description": [
    "Salmonella bacteria are eaten in contaminated food, or food prepared in unhygienic conditions.",
    "The bacteria reproduce rapidly inside the body.",
@@ -84680,7 +84930,7 @@
   "course": "biology",
   "lesson": "Bacterial diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84698,21 +84948,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_salmonella\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-tmv-effect": {
   "title": "How TMV slows a plant's growth",
   "caption": "Tobacco mosaic virus discolours parts of the leaves in a mosaic pattern. Those parts can't photosynthesise properly, so the plant makes less glucose and grows less.",
-  "alt": "Four boxes in a line: TMV infects the plant; a mosaic pattern of discoloured patches on the leaves; less photosynthesis; slower growth.",
+  "alt": "Numbered picture panels joined by arrows: 1, TMV (e.g. tomato plants); 2, mosaic pattern (discoloured patches); 3, less photosynthesis; 4, grows less (less glucose made).",
   "description": [
    "Tobacco mosaic virus infects a plant, such as a tomato plant.",
    "Patches of the leaves become discoloured in a mosaic pattern.",
@@ -84722,7 +84997,7 @@
   "course": "biology",
   "lesson": "Viral diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84740,21 +85015,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_tmvEffect\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-virus-cycle": {
   "title": "How a virus damages cells",
   "caption": "A virus gets into a host cell and uses it to make many copies of itself. The new viruses are released, often damaging or killing the cell, and go on to infect more cells.",
-  "alt": "Four boxes in a line: a virus enters a host cell; it makes the cell copy the virus; new viruses are released, damaging the cell; they infect more cells.",
+  "alt": "Numbered picture panels joined by arrows: 1, virus (enters a cell); 2, reproduce inside cells (many new particles); 3, damage (the cell is damaged); 4, infected (more cells, numbers rise).",
   "description": [
    "A virus enters a host cell. Viruses can only reproduce inside cells.",
    "The virus makes the cell produce many copies of the virus.",
@@ -84764,7 +85064,7 @@
   "course": "biology",
   "lesson": "Viral diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84782,14 +85082,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_virusCycle\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -84848,7 +85173,7 @@
  "bio-gcse-body-barriers": {
   "title": "The body's first lines of defence",
   "caption": "Before the immune system acts, non-specific defences stop many pathogens getting in: the skin, the nose, the trachea and bronchi, and the stomach.",
-  "alt": "A box labelled non-specific defences linked to four boxes: skin (a continuous barrier); nose (mucus traps pathogens); trachea and bronchi (mucus traps pathogens, cilia move it away); stomach (acid stops pathogens growing).",
+  "alt": "A picture of non-specific defences (keep pathogens out) at the top, linked to pictures of: skin (a barrier); nose (mucus traps them); trachea and bronchi (mucus and cilia); stomach (acid).",
   "description": [
    "These defences work against any pathogen, so they are called non-specific.",
    "Skin: a continuous physical barrier that pathogens can't easily cross.",
@@ -84859,7 +85184,7 @@
   "course": "biology",
   "lesson": "Human defence systems",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84877,21 +85202,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_bodyBarriers\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-double-blind": {
   "title": "A double blind trial",
   "caption": "Patients are split into two groups at random: one gets the drug and the other a placebo. In a double blind trial, neither the patients nor the doctors know who is getting which, so their expectations can't affect the results.",
-  "alt": "A box labelled patients split at random linked to two boxes: drug group (given the new drug); placebo group (given a dummy with no drug). Neither patients nor doctors know who is in which group.",
+  "alt": "A picture of double blind trial (groups chosen at random) at the top, linked to pictures of: drug group (given the new drug); placebo group (given a dummy).",
   "description": [
    "One group is given the new drug.",
    "The other group is given a placebo, which looks the same but contains no drug."
@@ -84899,7 +85249,7 @@
   "course": "biology",
   "lesson": "Discovering and testing new drugs",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84917,21 +85267,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_doubleBlind\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-drug-sources": {
   "title": "Drugs that came from living things",
   "caption": "Many drugs were first extracted from plants and microorganisms: digitalis from foxgloves, aspirin from willow, and penicillin from Penicillium mould, discovered by Alexander Fleming.",
-  "alt": "A box labelled drugs from nature linked to three boxes: digitalis, a heart drug, from foxgloves; aspirin, a painkiller, from willow; penicillin, an antibiotic, from Penicillium mould.",
+  "alt": "A picture of where drugs come from (from plants and microbes) at the top, linked to pictures of: digitalis (heart drug, foxgloves); aspirin (painkiller, willow); penicillin (antibiotic, mould).",
   "description": [
    "Digitalis, a heart drug, originally came from foxgloves.",
    "Aspirin, a painkiller, originally came from willow.",
@@ -84940,7 +85315,7 @@
   "course": "biology",
   "lesson": "Discovering and testing new drugs",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -84958,21 +85333,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_drugSources\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-drug-testing": {
   "title": "Testing a new drug",
   "caption": "A new drug is first tested in the laboratory on cells, tissues and live animals. If it passes, clinical trials begin on healthy volunteers at very low doses, then on patients to find the best dose. Only then can it be approved.",
-  "alt": "Six boxes in order: drug discovered or made; preclinical tests on cells and tissues; preclinical tests on live animals; clinical trial with healthy volunteers at very low doses; clinical trials with patients to find the optimum dose; approved for use.",
+  "alt": "Numbered picture panels joined by arrows: 1, new drug (made or extracted); 2, cells and tissues (preclinical, in the lab); 3, live animals (preclinical); 4, healthy volunteers (very low doses); 5, patients (find the optimum dose); 6, it works (safe and effective).",
   "description": [
    "A possible new drug is made by chemists, or extracted from a plant or microorganism.",
    "Preclinical testing: the drug is tested on cells and tissues in a laboratory.",
@@ -84984,7 +85384,7 @@
   "course": "biology",
   "lesson": "Discovering and testing new drugs",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85002,21 +85402,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_drugTesting\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-herd-immunity": {
   "title": "Why vaccinating most people protects everyone",
   "caption": "When a large proportion of a population is immune, a pathogen meets few people it can infect, so it can't spread far. This protects people who can't be vaccinated too.",
-  "alt": "A box labelled most people vaccinated linked to three boxes: few people can catch the pathogen; it can't spread far; people who aren't vaccinated are protected too.",
+  "alt": "Numbered picture panels joined by arrows: 1, large proportion (are vaccinated); 2, few people (it can infect); 3, can't spread far (it can't pass on far); 4, herd immunity (e.g. the very young).",
   "description": [
    "The pathogen meets few people it can infect.",
    "Each case passes the pathogen on to few others, so it can't spread far.",
@@ -85025,7 +85450,7 @@
   "course": "biology",
   "lesson": "Vaccination",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85043,21 +85468,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_herdImmunity\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-medicines": {
   "title": "What different medicines do",
   "caption": "Antibiotics kill bacteria inside the body, but have no effect on viruses. Painkillers and other medicines ease symptoms but don't kill pathogens. Drugs that kill viruses are hard to make without harming the body's cells.",
-  "alt": "A box labelled medicines linked to three boxes: antibiotics (kill bacteria in the body; no effect on viruses); painkillers (treat symptoms; don't kill pathogens); antiviral drugs (hard to develop without harming cells).",
+  "alt": "A picture of medicines at the top, linked to pictures of: antibiotics (kill bacteria, not viruses); painkillers (ease symptoms only); antiviral drugs (hard to make safely).",
   "description": [
    "Antibiotics, such as penicillin, kill bacteria inside the body. They can't kill viruses.",
    "Painkillers and other medicines treat symptoms but don't kill pathogens.",
@@ -85066,7 +85516,7 @@
   "course": "biology",
   "lesson": "Antibiotics and painkillers",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85084,21 +85534,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_medicines\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-phagocytosis": {
   "title": "Phagocytosis",
   "caption": "A phagocyte, a type of white blood cell, moves towards a pathogen, surrounds and engulfs it, and digests it with enzymes.",
-  "alt": "Four boxes in a line: a phagocyte finds a pathogen; it surrounds and engulfs it; enzymes digest it; the pathogen is destroyed.",
+  "alt": "Numbered picture panels joined by arrows: 1, phagocytes (white blood cells); 2, engulf pathogens (surround them); 3, digests it (with enzymes); 4, destroy.",
   "description": [
    "A phagocyte, a type of white blood cell, moves towards a pathogen.",
    "It surrounds the pathogen and takes it into the cell.",
@@ -85108,7 +85583,7 @@
   "course": "biology",
   "lesson": "Human defence systems",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85126,21 +85601,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_phagocytosis\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-resistance": {
   "title": "How antibiotic resistance spreads",
   "caption": "Bacteria vary. An antibiotic kills most of them, but any that happen to be resistant survive and reproduce. Their offspring are resistant too, so a resistant strain builds up and can spread.",
-  "alt": "Four boxes in a line: bacteria vary and a few are resistant; the antibiotic kills the rest; resistant bacteria survive and reproduce; a resistant strain spreads.",
+  "alt": "Numbered picture panels joined by arrows: 1, bacteria vary (a few are resistant); 2, the antibiotic is used (kills the rest); 3, survive and reproduce (offspring resistant); 4, resistant strain (spreads; antibiotic fails).",
   "description": [
    "In a population of bacteria, a few happen to be resistant to an antibiotic.",
    "The antibiotic kills the bacteria that aren't resistant.",
@@ -85150,7 +85650,7 @@
   "course": "biology",
   "lesson": "Antibiotics and painkillers",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85168,21 +85668,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_resistance\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-vaccination-steps": {
   "title": "How a vaccine protects you",
   "caption": "A vaccine contains a small amount of a dead or inactive pathogen. White blood cells respond by making antibodies, and the body is left able to respond quickly. If the real pathogen gets in later, the right antibodies are made fast enough to stop you becoming ill.",
-  "alt": "Five boxes in a line: vaccine with dead or inactive pathogen; white blood cells make antibodies; the body can now respond quickly; the real pathogen enters; antibodies are made fast and you don't become ill.",
+  "alt": "Numbered picture panels joined by arrows: 1, vaccine (dead or inactive pathogen); 2, antibodies made (white blood cells respond); 3, white blood cells (kept, ready to respond); 4, real pathogen (enters later); 5, respond quickly (no illness).",
   "description": [
    "A small amount of a dead or inactive form of the pathogen is put into the body.",
    "White blood cells respond to its antigens by making antibodies.",
@@ -85193,7 +85718,7 @@
   "course": "biology",
   "lesson": "Vaccination",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85211,21 +85736,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_vaccinationSteps\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-white-cell-defences": {
   "title": "Three ways white blood cells fight pathogens",
   "caption": "White blood cells destroy pathogens by phagocytosis, make antibodies that target a particular pathogen, and make antitoxins that neutralise the toxins bacteria release.",
-  "alt": "A box labelled white blood cells linked to three boxes: phagocytosis (engulf and digest pathogens); antibodies (made by lymphocytes, specific to one pathogen); antitoxins (neutralise toxins).",
+  "alt": "A picture of white blood cells (the immune system) at the top, linked to pictures of: phagocytosis (engulf and digest); antibodies (specific to one pathogen); antitoxins (neutralise toxins).",
   "description": [
    "Phagocytosis: some white blood cells engulf and digest pathogens.",
    "Antibody production: lymphocytes make antibodies that fit the antigens on one particular pathogen.",
@@ -85234,7 +85784,7 @@
   "course": "biology",
   "lesson": "Human defence systems",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85252,21 +85802,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_whiteCellDefences\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-ion-deficiency": {
   "title": "Ion deficiencies in plants",
   "caption": "Not every problem is caused by a pathogen. A shortage of nitrate ions means a plant can't make enough protein, so its growth is stunted. A shortage of magnesium ions, which plants need for photosynthesis, makes the leaves turn yellow (chlorosis).",
-  "alt": "A box labelled ion deficiency linked to two boxes: nitrate deficiency (less protein; stunted growth); magnesium deficiency (chlorosis, yellow leaves).",
+  "alt": "A picture of deficiency (not a pathogen) at the top, linked to pictures of: nitrate deficiency (stunted growth); magnesium deficiency (chlorosis: yellow leaves).",
   "description": [
    "Nitrate deficiency: nitrate is needed to make proteins, so growth is stunted.",
    "Magnesium deficiency: magnesium is needed for photosynthesis, and without enough the leaves turn yellow (chlorosis)."
@@ -85274,7 +85849,7 @@
   "course": "biology",
   "lesson": "Detecting and identifying plant diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85292,21 +85867,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_ionDeficiency\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-mab-cancer": {
   "title": "Targeting cancer cells",
   "caption": "A monoclonal antibody that binds to cancer cells has a toxic drug, a radioactive substance or a chemical that stops cells dividing attached to it. It carries the substance to the cancer cells, so other body cells aren't harmed.",
-  "alt": "Four boxes in a line: attach a drug to the antibody; inject it; it binds only to cancer cells; the drug acts on the cancer cells, not other cells.",
+  "alt": "Numbered picture panels joined by arrows: 1, toxic drug (joined to the antibody); 2, inject (into the blood); 3, cancer cells (the antibody binds only here); 4, delivers the substance (other cells unharmed).",
   "description": [
    "The antibody is joined to a toxic drug, a radioactive substance or a chemical that stops cells dividing.",
    "The antibody, with its drug, is given to the patient.",
@@ -85316,7 +85916,7 @@
   "course": "biology",
   "lesson": "Monoclonal antibodies",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85334,21 +85934,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_mabCancer\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-mab-production": {
   "title": "Making monoclonal antibodies",
   "caption": "A mouse is injected with an antigen so its lymphocytes make the antibody wanted. The lymphocytes are fused with tumour cells to make hybridoma cells, which divide and make the antibody. One hybridoma cell is cloned, and the antibody is collected and purified.",
-  "alt": "Six boxes in order: inject a mouse with the antigen; its lymphocytes make the antibody; fuse lymphocytes with tumour cells; hybridoma cells divide and make the antibody; clone a single hybridoma cell; collect and purify the antibody.",
+  "alt": "Numbered picture panels joined by arrows: 1, mouse (injected with the antigen); 2, lymphocytes (make the antibody); 3, fuse (with a tumour cell); 4, hybridoma cell (divides, makes antibody); 5, clone (one hybridoma cell); 6, collect (and purify).",
   "description": [
    "A mouse is injected with the antigen, the protein the antibody should bind to.",
    "The mouse's lymphocytes are stimulated to make an antibody against it.",
@@ -85360,7 +85985,7 @@
   "course": "biology",
   "lesson": "Monoclonal antibodies",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85378,21 +86003,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_mabProduction\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-mab-uses": {
   "title": "Uses of monoclonal antibodies",
   "caption": "Because each monoclonal antibody binds to one specific molecule, it can be used to detect that molecule, measure it, find it in a cell, or carry a drug straight to it.",
-  "alt": "A box labelled monoclonal antibodies linked to four boxes: pregnancy tests; laboratory tests (hormone levels, pathogens); research (find molecules with a fluorescent dye); treating cancer (carry a drug to cancer cells).",
+  "alt": "A picture of monoclonal antibodies (bind one specific molecule) at the top, linked to pictures of: pregnancy tests (diagnosis); in the lab (hormones; pathogens); research (fluorescent dye); treating cancer (carry a drug).",
   "description": [
    "Diagnosis: for example, in pregnancy tests.",
    "Laboratories use them to measure how much of a hormone or other chemical is in a blood sample, or to detect pathogens.",
@@ -85402,7 +86052,7 @@
   "course": "biology",
   "lesson": "Monoclonal antibodies",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85420,21 +86070,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_mabUses\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-physical-defences": {
   "title": "Physical barriers",
   "caption": "Three physical barriers make it hard for microorganisms to get into a plant: cellulose cell walls, a tough waxy cuticle on the leaves, and layers of dead cells (bark) that fall off, taking microorganisms with them.",
-  "alt": "A box labelled physical barriers linked to three boxes: cellulose cell walls; waxy cuticle on leaves; bark, dead cells that fall off.",
+  "alt": "A picture of physical barriers (keep microorganisms out) at the top, linked to pictures of: cell walls (cellulose); waxy cuticle (on leaves); bark (dead cells fall off).",
   "description": [
    "Cellulose cell walls are a barrier around every cell.",
    "A tough, waxy cuticle covers the leaves.",
@@ -85443,7 +86118,7 @@
   "course": "biology",
   "lesson": "Plant defences",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85461,21 +86136,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_physicalDefences\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-plant-defences": {
   "title": "How plants defend themselves",
   "caption": "Plants can't run away, so they defend themselves in three ways: physical barriers that keep microorganisms out, chemicals, and mechanical adaptations that put animals off.",
-  "alt": "A box labelled plant defences linked to three boxes: physical (cell walls, cuticle, bark); chemical (antibacterial chemicals, poisons); mechanical (thorns and hairs, drooping leaves, mimicry).",
+  "alt": "A picture of plant defences at the top, linked to pictures of: physical (walls, cuticle, bark); chemical (antibacterials; poisons); mechanical (thorns, hairs, mimicry).",
   "description": [
    "Physical: cellulose cell walls, a waxy cuticle, and bark keep microorganisms out.",
    "Chemical: antibacterial chemicals kill bacteria; poisons put off animals that eat plants.",
@@ -85484,7 +86184,7 @@
   "course": "biology",
   "lesson": "Plant defences",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85502,21 +86202,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_plantDefences\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-plant-identify": {
   "title": "Identifying a plant disease",
   "caption": "Once you know a plant is diseased, you can identify the cause by checking a gardening manual or website, by sending a sample to a laboratory, or with a testing kit that uses monoclonal antibodies.",
-  "alt": "A box labelled identify the disease linked to three boxes: gardening manual or website; laboratory tests; testing kits with monoclonal antibodies.",
+  "alt": "A picture of identify the disease at the top, linked to pictures of: manual or website (compare the symptoms); laboratory (identify the pathogen); testing kit (monoclonal antibodies).",
   "description": [
    "Compare the symptoms with a gardening manual or website.",
    "Send infected plants to a laboratory, where the pathogen can be identified.",
@@ -85525,7 +86250,7 @@
   "course": "biology",
   "lesson": "Detecting and identifying plant diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85543,21 +86268,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_plantIdentify\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-plant-signs-2": {
   "title": "Signs of plant disease (2)",
   "caption": "Other signs of disease: stems or leaves that are the wrong shape, leaves that change colour, and pests on the plant.",
-  "alt": "A box labelled more signs linked to three boxes: malformed stems or leaves; discolouration; pests present.",
+  "alt": "A picture of signs of disease (more to look for) at the top, linked to pictures of: malformed (wrong shape); discolouration (leaves change colour); pests (insects on the plant).",
   "description": [
    "Malformed stems or leaves: they grow the wrong shape.",
    "Discolouration: leaves change colour, for example turning yellow.",
@@ -85566,7 +86316,7 @@
   "course": "biology",
   "lesson": "Detecting and identifying plant diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85584,21 +86334,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_plantSigns2\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-plant-signs": {
   "title": "Signs of plant disease (1)",
   "caption": "Some signs that a plant is diseased: it grows less than it should, its leaves have spots, parts of it are rotting, or it has unusual growths.",
-  "alt": "A box labelled signs of disease linked to four boxes: spots on leaves; stunted growth; areas of decay or rot; growths.",
+  "alt": "A picture of signs of disease (what to look for) at the top, linked to pictures of: stunted growth (smaller than normal); spots on leaves; rot (areas of decay); growths (unusual lumps).",
   "description": [
    "Stunted growth: the plant is smaller than it should be.",
    "Spots on the leaves.",
@@ -85608,7 +86383,7 @@
   "course": "biology",
   "lesson": "Detecting and identifying plant diseases",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85626,21 +86401,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_plantSigns\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-mechanical-defences": {
   "title": "Mechanical adaptations",
   "caption": "Mechanical adaptations protect a plant from animals: thorns and hairs make it hard to eat, leaves that droop or curl when touched can put an animal off, and mimicry tricks animals into leaving the plant alone.",
-  "alt": "A box labelled mechanical adaptations linked to three boxes: thorns and hairs; leaves that droop or curl when touched; mimicry.",
+  "alt": "A picture of mechanical adaptations (put off animals) at the top, linked to pictures of: thorns and hairs (hard to eat); droop or curl (droop when touched); mimicry (looks like something else).",
   "description": [
    "Thorns and hairs make the plant painful or difficult to eat.",
    "Leaves that droop or curl when touched can put off an animal about to eat them.",
@@ -85649,7 +86449,7 @@
   "course": "biology",
   "lesson": "Plant defences",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -85667,14 +86467,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_mechanicalDefences\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -90067,7 +90892,7 @@
  "bio-gcse-brain-mapping": {
   "title": "How scientists map the brain",
   "caption": "Scientists have worked out what each brain region does by studying people with brain damage, by stimulating parts of the brain, and with MRI scans.",
-  "alt": "A box labelled mapping the brain linked to three boxes: patients with brain damage; stimulating parts of the brain; MRI scanning.",
+  "alt": "A picture of brain mapping (linking regions to functions) at the top, linked to pictures of: brain damage (what can't they do?); stimulation (what happens?); MRI scans (which areas are active?).",
   "description": [
    "Study patients with damage to one area, and see which functions are affected.",
    "Stimulate an area, and see what the person feels or does.",
@@ -90076,7 +90901,7 @@
   "course": "biology",
   "lesson": "The brain",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90094,21 +90919,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_brainMapping\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-brain-network": {
   "title": "From neurones to behaviour",
   "caption": "The brain is built from billions of neurones, each connected to many others. Groups of them form regions with different functions, and together the regions control complex behaviour.",
-  "alt": "Four boxes in a line: billions of neurones; connected into a network; grouped into regions; complex behaviour.",
+  "alt": "Numbered picture panels joined by arrows: 1, neurones (billions); 2, network (each linked to many); 3, regions (different functions); 4, complex behaviour.",
   "description": [
    "The brain contains billions of neurones.",
    "Each neurone connects to many others, forming a network.",
@@ -90118,7 +90968,7 @@
   "course": "biology",
   "lesson": "The brain",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90136,14 +90986,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_brainNetwork\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -90221,7 +91096,7 @@
  "bio-gcse-control-system": {
   "title": "Every control system",
   "caption": "A receptor detects a change, a coordination centre receives and processes the information, and an effector brings about a response that restores the optimum level.",
-  "alt": "Five boxes in a line: stimulus (a change); receptor (detects it); coordination centre (processes the information); effector (a muscle or gland); response (restores the optimum level).",
+  "alt": "Numbered picture panels joined by arrows: 1, stimulus (a change); 2, receptor (detects the change); 3, coordination centre (e.g. the brain); 4, effector (a muscle or gland); 5, response (restores the optimum).",
   "description": [
    "A stimulus: a change inside or outside the body.",
    "Receptor cells detect the stimulus.",
@@ -90232,7 +91107,7 @@
   "course": "biology",
   "lesson": "Homeostasis",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90250,14 +91125,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_controlSystem\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -90334,7 +91234,7 @@
  "bio-gcse-eye-treatments": {
   "title": "Ways to correct sight",
   "caption": "Spectacles are the usual treatment for myopia and hyperopia. Newer options include contact lenses, laser surgery to reshape the cornea, and replacing the eye's lens.",
-  "alt": "A box labelled correcting sight linked to four boxes: spectacles; contact lenses (hard or soft); laser surgery (reshapes the cornea); replacement lens.",
+  "alt": "A picture of correct sight at the top, linked to pictures of: spectacles (lenses in front); contact lenses (hard or soft); laser surgery (reshapes the cornea); replacement lens (inside the eye).",
   "description": [
    "Spectacle lenses refract light so it focuses on the retina.",
    "Contact lenses sit on the eye and do the same job.",
@@ -90344,7 +91244,7 @@
   "course": "biology",
   "lesson": "Defects of the eye",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90362,14 +91262,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_eyeTreatments\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -90454,7 +91379,7 @@
  "bio-gcse-homeostasis-examples": {
   "title": "What the body keeps steady",
   "caption": "In the human body, homeostasis controls blood glucose concentration, body temperature and water levels.",
-  "alt": "A box labelled homeostasis linked to three boxes: blood glucose concentration; body temperature; water levels.",
+  "alt": "A picture of homeostasis (keeps conditions steady) at the top, linked to pictures of: blood glucose (concentration); body temperature (about 37 °C); water levels.",
   "description": [
    "Blood glucose concentration.",
    "Body temperature, kept at about 37 °C.",
@@ -90463,7 +91388,7 @@
   "course": "biology",
   "lesson": "Homeostasis",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90481,21 +91406,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_homeostasisExamples\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-negative-feedback": {
   "title": "Negative feedback",
   "caption": "When a condition rises above its optimum, the control system brings it back down; when it falls too low, the system brings it back up. Either way, the change is reversed.",
-  "alt": "A cycle of four boxes: level rises above the optimum; receptors detect it; effectors bring it down; level back to the optimum, and round again.",
+  "alt": "Picture panels round a loop of arrows: a change (rises or falls); then receptors (detect the change); then effectors (reverse the change); then back to the optimum; then back to the start.",
   "description": [
    "A condition, such as body temperature, moves away from its optimum level.",
    "Receptors detect the change.",
@@ -90505,7 +91455,7 @@
   "course": "biology",
   "lesson": "Homeostasis",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90523,21 +91473,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_negativeFeedback\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the last step leads back to the first",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-nerve-pathway": {
   "title": "From stimulus to response",
   "caption": "Electrical impulses carry information from a receptor along neurones to the CNS (central nervous system), which coordinates the response of an effector.",
-  "alt": "Five boxes in a line: stimulus; receptor; coordinator (the CNS); effector; response.",
+  "alt": "Numbered picture panels joined by arrows: 1, stimulus (a change); 2, receptor (starts an impulse); 3, coordinator (the CNS); 4, effector (muscle or gland); 5, response.",
   "description": [
    "A stimulus, such as a hot object.",
    "A receptor detects it and starts an electrical impulse.",
@@ -90548,7 +91523,7 @@
   "course": "biology",
   "lesson": "The nervous system and reflexes",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90566,21 +91541,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_nervePathway\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-pupil-light": {
   "title": "Bright and dim light",
   "caption": "The iris changes the size of the pupil. In dim light the pupil gets larger, letting in more light; in bright light it gets smaller, protecting the retina.",
-  "alt": "A box labelled the iris adjusts the pupil linked to two boxes: dim light (pupil larger, more light in); bright light (pupil smaller, less light in).",
+  "alt": "A picture of iris (adjusts the pupil) at the top, linked to pictures of: dim light (pupil larger); bright light (pupil smaller).",
   "description": [
    "Dim light: the pupil becomes larger, so more light enters.",
    "Bright light: the pupil becomes smaller, so less light enters."
@@ -90588,7 +91588,7 @@
   "course": "biology",
   "lesson": "The eye",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90606,14 +91606,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_pupilLight\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -90692,7 +91717,7 @@
  "bio-gcse-reflex-vs-conscious": {
   "title": "Reflex or conscious action?",
   "caption": "A reflex is automatic and very fast, and doesn't involve the conscious part of the brain. A conscious action is decided on, so it takes longer.",
-  "alt": "A box labelled responses linked to two boxes: reflex (automatic, rapid, not conscious); conscious action (decided on, slower).",
+  "alt": "A picture of nervous response (two kinds) at the top, linked to pictures of: reflex (automatic and rapid); conscious action (decided on; slower).",
   "description": [
    "Reflex: automatic and rapid, without the conscious part of the brain.",
    "Conscious action: the brain decides what to do, which takes longer."
@@ -90700,7 +91725,7 @@
   "course": "biology",
   "lesson": "The nervous system and reflexes",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90718,21 +91743,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_reflexVsConscious\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-sight-defects": {
   "title": "Myopia and hyperopia compared",
   "caption": "In myopia the eyeball is usually too long, so light focuses in front of the retina and distant objects look blurred. In hyperopia the eyeball is usually too short, so light would focus behind the retina and near objects look blurred.",
-  "alt": "A box labelled sight defects linked to two boxes: myopia, short sight (eyeball too long; focus in front of the retina; distant things blurred); hyperopia, long sight (eyeball too short; focus behind the retina; near things blurred).",
+  "alt": "A picture of eye defects (not focused on the retina) at the top, linked to pictures of: myopia (focus in front); hyperopia (focus behind).",
   "description": [
    "Myopia (short sight): the eyeball is often too long, so light focuses in front of the retina. Distant objects look blurred.",
    "Hyperopia (long sight): the eyeball is often too short, so light would focus behind the retina. Near objects look blurred."
@@ -90740,7 +91790,7 @@
   "course": "biology",
   "lesson": "Defects of the eye",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90758,14 +91808,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_sightDefects\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -90842,7 +91917,7 @@
  "bio-gcse-temperature-feedback": {
   "title": "Keeping body temperature steady",
   "caption": "Receptors in the thermoregulatory centre and in the skin detect a change in temperature. The thermoregulatory centre sends impulses to effectors, which reverse the change.",
-  "alt": "A cycle of four boxes: temperature changes; receptors detect it (in the brain and skin); thermoregulatory centre sends impulses; effectors reverse the change.",
+  "alt": "Picture panels round a loop of arrows: too hot or too cold (too high or too low); then receptors (blood temperature, skin); then thermoregulatory centre (in the brain); then effectors (vessels, sweat, muscles); then back to the start.",
   "description": [
    "Body temperature rises or falls from about 37 °C.",
    "Receptors in the thermoregulatory centre detect blood temperature; skin receptors send impulses too.",
@@ -90852,7 +91927,7 @@
   "course": "biology",
   "lesson": "Controlling body temperature",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90870,21 +91945,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_temperatureFeedback\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the last step leads back to the first",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-too-hot-too-cold": {
   "title": "Responses to heat and cold",
   "caption": "When too hot, the body loses more energy; when too cold, it keeps energy in and makes more.",
-  "alt": "A box labelled body temperature linked to two boxes: too hot (vasodilation, sweating); too cold (vasoconstriction, sweating stops, shivering).",
+  "alt": "A picture of body temperature (about 37 °C) at the top, linked to pictures of: too hot (vasodilation; sweating); too cold (vasoconstriction; shivering).",
   "description": [
    "Too hot: vessels near the skin dilate and sweat is produced.",
    "Too cold: vessels constrict, sweating stops and skeletal muscles shiver."
@@ -90892,7 +91992,7 @@
   "course": "biology",
   "lesson": "Controlling body temperature",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90910,21 +92010,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_tooHotTooCold\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-adh-feedback": {
   "title": "ADH and water balance",
   "caption": "When the blood is too concentrated, the pituitary releases ADH. ADH makes the kidney tubules reabsorb more water, so the blood becomes less concentrated, and less ADH is released: negative feedback.",
-  "alt": "A cycle of four boxes: blood too concentrated; pituitary releases ADH; tubules reabsorb more water; blood less concentrated, so less ADH released.",
+  "alt": "Picture panels round a loop of arrows: blood too concentrated (too little water); then ADH released (by the pituitary); then more water reabsorbed (tubules permeable); then back to normal (less ADH released); then back to the start.",
   "description": [
    "The blood becomes too concentrated, for example after sweating a lot.",
    "The pituitary gland releases more ADH into the blood.",
@@ -90934,7 +92059,7 @@
   "course": "biology",
   "lesson": "ADH, urea and kidney failure",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90952,21 +92077,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_adhFeedback\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the last step leads back to the first",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-deamination": {
   "title": "From excess protein to urea",
   "caption": "Excess amino acids can't be stored. In the liver they are deaminated, forming ammonia. Ammonia is toxic, so it is immediately converted to urea, which the kidneys excrete.",
-  "alt": "Four boxes in a line: excess amino acids; deamination in the liver; ammonia (toxic); urea, excreted by the kidneys.",
+  "alt": "Numbered picture panels joined by arrows: 1, excess amino acids (from protein); 2, deamination (in the liver); 3, ammonia (toxic); 4, urea (safe to excrete).",
   "description": [
    "Digesting protein can give more amino acids than the body needs.",
    "In the liver, the excess amino acids are deaminated.",
@@ -90976,7 +92126,7 @@
   "course": "biology",
   "lesson": "ADH, urea and kidney failure",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -90994,21 +92144,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_deamination\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-diabetes-treatment": {
   "title": "Treating diabetes",
   "caption": "Type 1 diabetes is normally treated with insulin injections. Type 2 is commonly treated by controlling carbohydrate in the diet and exercising regularly.",
-  "alt": "A box labelled treatment linked to two boxes: Type 1, insulin injections; Type 2, carbohydrate-controlled diet and exercise.",
+  "alt": "A picture of treatment at the top, linked to pictures of: Type 1 (insulin injections); Type 2 (diet and exercise).",
   "description": [
    "Type 1: insulin injections replace the missing insulin.",
    "Type 2: a carbohydrate-controlled diet and regular exercise."
@@ -91016,7 +92191,7 @@
   "course": "biology",
   "lesson": "Diabetes",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91034,21 +92209,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_diabetesTreatment\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-diabetes-types": {
   "title": "Type 1 and Type 2 diabetes",
   "caption": "In Type 1 diabetes the pancreas doesn't make enough insulin. In Type 2 diabetes the body's cells no longer respond properly to insulin.",
-  "alt": "A box labelled diabetes linked to two boxes: Type 1 (pancreas makes too little insulin; treated with insulin injections); Type 2 (cells don't respond to insulin; treated with diet and exercise; obesity is a risk factor).",
+  "alt": "A picture of diabetes (glucose not controlled) at the top, linked to pictures of: Type 1 (too little insulin); Type 2 (cells don't respond).",
   "description": [
    "Type 1: the pancreas makes too little insulin. Treated with insulin injections.",
    "Type 2: body cells no longer respond to insulin. Treated with a carbohydrate-controlled diet and exercise; obesity is a risk factor."
@@ -91056,7 +92256,7 @@
   "course": "biology",
   "lesson": "Diabetes",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91074,14 +92274,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_diabetesTypes\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -91283,7 +92508,7 @@
  "bio-gcse-glucose-feedback": {
   "title": "Controlling blood glucose",
   "caption": "When blood glucose rises, the pancreas releases insulin and glucose moves into cells. When it falls too low, the pancreas releases glucagon and glucose is released from the liver. Either way it returns to normal.",
-  "alt": "A cycle of four boxes: blood glucose rises; pancreas releases insulin; glucose moves into cells and is stored as glycogen; blood glucose falls back to normal.",
+  "alt": "Picture panels round a loop of arrows: glucose rises (e.g. after a meal); then insulin released (by the pancreas); then glucose into cells (stored as glycogen); then back to normal; then back to the start.",
   "description": [
    "After a meal, blood glucose concentration rises.",
    "The pancreas detects the rise and releases insulin.",
@@ -91293,7 +92518,7 @@
   "course": "biology",
   "lesson": "Controlling blood glucose",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91311,14 +92536,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_glucoseFeedback\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the last step leads back to the first",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -91372,7 +92622,7 @@
  "bio-gcse-hormone-route": {
   "title": "How a hormone works",
   "caption": "A gland secretes a hormone straight into the blood. The blood carries it all round the body, but it only affects its target organ.",
-  "alt": "Four boxes in a line: gland secretes a hormone; into the bloodstream; reaches the target organ; produces an effect.",
+  "alt": "Numbered picture panels joined by arrows: 1, gland (secretes a hormone); 2, blood (carries it round); 3, target organ; 4, effect.",
   "description": [
    "An endocrine gland secretes a hormone.",
    "The hormone passes directly into the blood, which carries it round the body.",
@@ -91382,7 +92632,7 @@
   "course": "biology",
   "lesson": "The endocrine system",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91400,21 +92650,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_hormoneRoute\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-insulin-glucagon": {
   "title": "Insulin and glucagon",
   "caption": "Two hormones from the pancreas act in opposite directions. Insulin lowers blood glucose; glucagon raises it.",
-  "alt": "A box labelled pancreas linked to two boxes: glucose too high, insulin (glucose into cells, glycogen stored); glucose too low, glucagon (glycogen to glucose, released into blood).",
+  "alt": "A picture of pancreas (monitors blood glucose) at the top, linked to pictures of: insulin (when glucose is too high); glucagon (when glucose is too low).",
   "description": [
    "Too high: insulin makes glucose move into cells; liver and muscle cells convert it to glycogen.",
    "Too low (Higher): glucagon makes the liver convert glycogen to glucose and release it into the blood."
@@ -91422,7 +92697,7 @@
   "course": "biology",
   "lesson": "Controlling blood glucose",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91440,21 +92715,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_insulinGlucagon\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-kidney-failure": {
   "title": "Treating kidney failure",
   "caption": "People whose kidneys fail can be treated with kidney dialysis, in regular sessions, or with a kidney transplant.",
-  "alt": "A box labelled kidney failure linked to two boxes: dialysis (a machine removes wastes from the blood, in regular sessions); transplant (a donated kidney).",
+  "alt": "A picture of kidney failure at the top, linked to pictures of: dialysis (a machine); transplant (a donated kidney).",
   "description": [
    "Dialysis: a machine removes urea and excess water from the blood, in regular sessions.",
    "Transplant: a healthy kidney from a donor replaces the failed ones."
@@ -91462,7 +92762,7 @@
   "course": "biology",
   "lesson": "ADH, urea and kidney failure",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91480,21 +92780,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_kidneyFailure\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-kidney-steps": {
   "title": "How the kidneys make urine",
   "caption": "Blood is filtered: small molecules pass out of it. Useful substances, such as all the glucose, some ions and some water, are then reabsorbed. What is left, including urea, becomes urine.",
-  "alt": "Three boxes in a line: filtration (small molecules filtered out of the blood); selective reabsorption (glucose, some ions, some water taken back); urine (urea, excess water and ions).",
+  "alt": "Numbered picture panels joined by arrows: 1, filtration (out of the blood); 2, selective reabsorption (glucose, ions, water); 3, urine (urea, water, ions).",
   "description": [
    "The blood is filtered: water, glucose, ions and urea pass out of it.",
    "Useful substances are taken back into the blood: all the glucose, and the ions and water the body needs.",
@@ -91503,7 +92828,7 @@
   "course": "biology",
   "lesson": "Water balance and the kidneys",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91521,21 +92846,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_kidneySteps\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-master-gland": {
   "title": "The pituitary: the master gland",
   "caption": "The pituitary gland releases hormones in response to conditions in the body. Several of them act on other glands, making those glands release their own hormones.",
-  "alt": "A box labelled pituitary gland linked to three boxes: thyroid; adrenal glands; ovaries or testes.",
+  "alt": "A picture of pituitary gland (the 'master gland') at the top, linked to pictures of: thyroid; adrenal glands; ovaries (or testes).",
   "description": [
    "One pituitary hormone stimulates the thyroid.",
    "Another acts on the adrenal glands.",
@@ -91544,7 +92894,7 @@
   "course": "biology",
   "lesson": "The endocrine system",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91562,21 +92912,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_masterGland\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-nerves-hormones": {
   "title": "Nerves and hormones compared",
   "caption": "Nervous responses are fast and short-lived; hormonal responses are slower but last longer.",
-  "alt": "A box labelled two control systems linked to two boxes: nervous (electrical impulses, very fast, short-lived); hormonal (chemicals in the blood, slower, longer-lasting).",
+  "alt": "A picture of coordinate the body (two systems) at the top, linked to pictures of: nervous system (fast, short-lived); endocrine system (slower, last longer).",
   "description": [
    "Nervous: electrical impulses along neurones; very fast, but the effect is brief.",
    "Endocrine: hormones carried in the blood; slower, but the effect lasts longer."
@@ -91584,7 +92959,7 @@
   "course": "biology",
   "lesson": "The endocrine system",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91602,14 +92977,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_nervesHormones\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -91678,7 +93078,7 @@
  "bio-gcse-water-loss": {
   "title": "How the body loses water",
   "caption": "Water leaves the body in three ways. Losses from the lungs and skin aren't controlled; the kidneys adjust how much water, ions and urea are lost in urine.",
-  "alt": "A box labelled water lost linked to three boxes: lungs (water vapour in exhaled air; not controlled); skin (sweat: water, ions and urea; not controlled); kidneys (urine: excess water, ions and urea; controlled).",
+  "alt": "A picture of water lost at the top, linked to pictures of: lungs (breathed out); skin (sweat); kidneys (urine; controlled).",
   "description": [
    "Lungs: water vapour leaves in the air you breathe out. Not controlled.",
    "Skin: sweat contains water, ions and urea. Not controlled for water balance.",
@@ -91687,7 +93087,7 @@
   "course": "biology",
   "lesson": "Water balance and the kidneys",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91705,21 +93105,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_waterLoss\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-adrenaline-effects": {
   "title": "Adrenaline: fight or flight",
   "caption": "In times of fear or stress, the adrenal glands release adrenaline, which prepares the body for 'fight or flight'.",
-  "alt": "A box labelled adrenal glands, adrenaline, linked to two boxes: heart rate increases; more oxygen and glucose delivered to the muscles and brain.",
+  "alt": "A picture of adrenaline (from the adrenal glands) at the top, linked to pictures of: heart rate increases; more oxygen and glucose (to muscles and brain).",
   "description": [
    "Adrenaline increases the heart rate.",
    "More oxygen and glucose then reach the muscles and brain."
@@ -91727,7 +93152,7 @@
   "course": "biology",
   "lesson": "Adrenaline and thyroxine",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91745,21 +93170,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_adrenalineEffects\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-cycle-hormones": {
   "title": "Four hormones in the menstrual cycle",
   "caption": "FSH and LH come from the pituitary gland. Oestrogen and progesterone come from the ovaries.",
-  "alt": "A box labelled menstrual cycle linked to four boxes: FSH, an egg matures; LH, the egg is released; oestrogen, lining builds up; progesterone, lining maintained.",
+  "alt": "A picture of menstrual cycle at the top, linked to pictures of: FSH (an egg matures); LH (egg released); oestrogen (lining builds up); progesterone (lining maintained).",
   "description": [
    "FSH (from the pituitary gland): causes an egg to mature in the ovary.",
    "LH (from the pituitary gland): stimulates the release of the egg.",
@@ -91769,7 +93219,7 @@
   "course": "biology",
   "lesson": "Hormones in human reproduction",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91787,21 +93237,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_cycleHormones\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-fertility-drug": {
   "title": "A fertility drug",
   "caption": "A woman who doesn't produce enough FSH can be given FSH and LH as a fertility drug. Eggs mature and are released, and she can then become pregnant naturally.",
-  "alt": "Three boxes in a line: FSH and LH given; eggs mature and are released; pregnancy, naturally.",
+  "alt": "Numbered picture panels joined by arrows: 1, FSH and LH given (a 'fertility drug'); 2, eggs mature (and are released); 3, pregnancy (naturally).",
   "description": [
    "The woman is given FSH and LH.",
    "Eggs mature and are released.",
@@ -91810,7 +93285,7 @@
   "course": "biology",
   "lesson": "Treating infertility",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91828,21 +93303,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_fertilityDrug\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-hormonal-contraception": {
   "title": "Hormonal contraception",
   "caption": "Hormonal methods stop eggs maturing or being released.",
-  "alt": "A box labelled hormonal methods linked to two boxes: oral contraceptive, inhibits FSH so no eggs mature; and an injection, implant or skin patch, which releases progesterone slowly for months or years.",
+  "alt": "A picture of hormonal methods (stop eggs maturing) at the top, linked to pictures of: oral contraceptive (inhibits FSH); skin patch (injection, implant or patch).",
   "description": [
    "Oral contraceptive pills contain hormones that inhibit FSH, so no eggs mature.",
    "An injection, implant or skin patch releases progesterone slowly, stopping eggs maturing and being released for months or years."
@@ -91850,7 +93350,7 @@
   "course": "biology",
   "lesson": "Contraception",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91868,21 +93368,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_hormonalContraception\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-hormone-interactions": {
   "title": "How the four hormones control each other",
   "caption": "FSH makes an egg mature and the ovary release oestrogen. High oestrogen triggers a surge of LH, which causes ovulation. Progesterone then inhibits FSH and LH. If there's no pregnancy, progesterone falls, the lining breaks down and FSH rises again.",
-  "alt": "A cycle of five boxes: FSH rises, an egg matures; ovary releases oestrogen; high oestrogen triggers an LH surge, ovulation; progesterone inhibits FSH and LH; progesterone falls, lining breaks down.",
+  "alt": "Picture panels round a loop of arrows: FSH (an egg matures); then oestrogen (lining builds up); then LH surge (ovulation); then progesterone (inhibits FSH and LH); then progesterone falls (lining breaks down); then back to the start.",
   "description": [
    "FSH from the pituitary makes an egg mature in its follicle.",
    "The developing follicle releases oestrogen, which builds up the uterus lining.",
@@ -91893,7 +93418,7 @@
   "course": "biology",
   "lesson": "Hormone interactions in the menstrual cycle",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91911,21 +93436,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_hormoneInteractions\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the last step leads back to the first",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-ivf-drawbacks": {
   "title": "Drawbacks of fertility treatment",
   "caption": "Fertility treatment gives a woman a chance of having her own baby, but it has drawbacks.",
-  "alt": "A box labelled drawbacks linked to three boxes: stressful, emotionally and physically; success rates are not high; multiple births, a risk to babies and mother.",
+  "alt": "A picture of drawbacks at the top, linked to pictures of: stressful (emotionally, physically); low success rates (often doesn't work); multiple births (risky).",
   "description": [
    "It is very stressful, emotionally and physically.",
    "Success rates are not high.",
@@ -91934,7 +93484,7 @@
   "course": "biology",
   "lesson": "Treating infertility",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91952,21 +93502,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_ivfDrawbacks\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-ivf-steps": {
   "title": "In vitro fertilisation (IVF)",
   "caption": "In IVF, eggs are fertilised outside the body, in a laboratory, and one or two embryos are placed in the mother's uterus.",
-  "alt": "Five numbered steps: FSH and LH make several eggs mature; eggs collected; fertilised by sperm in the laboratory; embryos develop; one or two embryos inserted into the uterus.",
+  "alt": "Numbered picture panels joined by arrows: 1, FSH and LH (several eggs mature); 2, eggs collected (from the mother); 3, fertilised (in the laboratory); 4, embryos develop (tiny balls of cells); 5, inserted (one or two embryos).",
   "description": [
    "The mother is given FSH and LH so that several eggs mature.",
    "The eggs are collected from the mother.",
@@ -91977,7 +93552,7 @@
   "course": "biology",
   "lesson": "Treating infertility",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -91995,21 +93570,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_ivfSteps\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-menstrual-cycle": {
   "title": "The menstrual cycle",
   "caption": "The cycle lasts about 28 days on average. The uterus lining breaks down at the start, builds up again, an egg is released at about day 14, and the lining is kept in place in case an embryo implants.",
-  "alt": "A cycle of four boxes: days 1 to 4, menstruation, lining breaks down; days 5 to 13, lining builds up; about day 14, ovulation, egg released; days 15 to 28, lining maintained.",
+  "alt": "Picture panels round a loop of arrows: menstruation (days 1–4); then lining builds up (days 5–13); then ovulation (about day 14); then lining maintained (days 15–28); then back to the start.",
   "description": [
    "Days 1 to 4: the uterus lining breaks down and leaves the body.",
    "The uterus lining builds up again.",
@@ -92019,7 +93619,7 @@
   "course": "biology",
   "lesson": "Hormones in human reproduction",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -92037,14 +93637,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_menstrualCycle\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the last step leads back to the first",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -92119,7 +93744,7 @@
  "bio-gcse-non-hormonal-contraception": {
   "title": "Non-hormonal contraception",
   "caption": "Non-hormonal methods stop sperm reaching an egg, kill sperm, or stop an embryo implanting.",
-  "alt": "A box labelled non-hormonal methods linked to four boxes: barrier methods (condom, diaphragm); intrauterine device; spermicide; sterilisation.",
+  "alt": "A picture of non-hormonal methods at the top, linked to pictures of: barrier methods (condom, diaphragm); intrauterine device (stops implantation); spermicide (kills sperm); sterilisation (permanent).",
   "description": [
    "Barrier methods such as condoms and diaphragms stop sperm reaching the egg.",
    "An intrauterine device (IUD) in the uterus stops an embryo implanting; some types release a hormone.",
@@ -92129,7 +93754,7 @@
   "course": "biology",
   "lesson": "Contraception",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -92147,21 +93772,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_nonHormonalContraception\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-sex-hormones": {
   "title": "The main reproductive hormones",
   "caption": "At puberty, secondary sex characteristics develop, controlled by reproductive hormones. Testosterone is the main male hormone; oestrogen is the main female hormone.",
-  "alt": "A box labelled puberty linked to two boxes: testosterone, made in the testes, stimulates sperm production; oestrogen, made in the ovaries, eggs begin to mature.",
+  "alt": "A picture of puberty (sex characteristics develop) at the top, linked to pictures of: testosterone (testes; sperm); oestrogen (ovaries; eggs mature).",
   "description": [
    "Testosterone: made by the testes; stimulates sperm production.",
    "Oestrogen: made in the ovaries; at puberty eggs begin to mature."
@@ -92169,7 +93819,7 @@
   "course": "biology",
   "lesson": "Hormones in human reproduction",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -92187,21 +93837,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_sexHormones\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-thyroxine-feedback": {
   "title": "Controlling thyroxine",
   "caption": "When thyroxine is low, the pituitary gland releases TSH, which stimulates the thyroid to release thyroxine. As thyroxine returns to normal, less TSH is released: negative feedback.",
-  "alt": "A cycle of four boxes: thyroxine level low; pituitary releases TSH; thyroid releases thyroxine; thyroxine back to normal, so less TSH released.",
+  "alt": "Picture panels round a loop of arrows: thyroxine low; then TSH released (by the pituitary); then thyroxine released (by the thyroid); then back to normal (less TSH released); then back to the start.",
   "description": [
    "The thyroxine level in the blood falls too low.",
    "The pituitary gland releases TSH.",
@@ -92211,7 +93886,7 @@
   "course": "biology",
   "lesson": "Adrenaline and thyroxine",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -92229,21 +93904,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_thyroxineFeedback\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the last step leads back to the first",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-hormone-effects": {
   "title": "Which hormone affects which",
   "caption": "Some of the cycle's hormones act on the glands that make the others. A high level of oestrogen triggers the LH surge; progesterone inhibits FSH and LH.",
-  "alt": "A box labelled effects on other hormones linked to two boxes: high oestrogen, triggers the LH surge; progesterone, inhibits FSH and LH.",
+  "alt": "A picture of control each other at the top, linked to pictures of: high oestrogen (triggers the LH surge); progesterone (inhibits FSH and LH).",
   "description": [
    "A high level of oestrogen triggers the LH surge, which causes ovulation.",
    "Progesterone inhibits FSH and LH, so no more eggs mature."
@@ -92251,7 +93951,7 @@
   "course": "biology",
   "lesson": "Hormone interactions in the menstrual cycle",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -92269,14 +93969,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_hormoneEffects\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
@@ -92346,7 +94071,7 @@
  "bio-gcse-auxin-uses": {
   "title": "Uses of auxins",
   "caption": "Auxins are used as weed killers, in rooting powders to make cuttings grow roots, and to promote growth in tissue culture.",
-  "alt": "A box labelled auxins linked to three boxes: weed killers; rooting powders, cuttings grow roots; tissue culture, promotes growth.",
+  "alt": "A picture of auxins at the top, linked to pictures of: weed killers (herbicides); rooting powders (cuttings grow roots); tissue culture (promotes growth).",
   "description": [
    "Weed killers: many synthetic auxins are used as herbicides.",
    "Rooting powders: a cutting dipped in auxin grows roots.",
@@ -92355,7 +94080,7 @@
   "course": "biology",
   "lesson": "Using plant hormones",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -92373,21 +94098,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_auxinUses\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-ethene-ripening": {
   "title": "Controlling ripening with ethene",
   "caption": "Fruit can be picked unripe, and its ripening controlled during storage and transport, then ripened with ethene when it is needed.",
-  "alt": "Four boxes in a line: picked unripe; stored and transported; ethene added; ripe for sale.",
+  "alt": "Numbered picture panels joined by arrows: 1, picked unripe; 2, stored and transported (ripening controlled); 3, ethene added; 4, ripe for sale.",
   "description": [
    "Fruit is picked before it is ripe.",
    "Its ripening is controlled while it is stored and transported.",
@@ -92397,7 +94147,7 @@
   "course": "biology",
   "lesson": "Using plant hormones",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -92415,21 +94165,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_etheneRipening\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-gibberellin-uses": {
   "title": "Uses of gibberellins",
   "caption": "Growers use gibberellins to end seed dormancy, to promote flowering, and to make fruit bigger.",
-  "alt": "A box labelled gibberellins linked to three boxes: end seed dormancy; promote flowering; bigger fruit.",
+  "alt": "A picture of gibberellins at the top, linked to pictures of: end seed dormancy (seeds germinate); promote flowering; bigger fruit (e.g. grapes).",
   "description": [
    "End seed dormancy: seeds germinate when they otherwise wouldn't.",
    "Promote flowering.",
@@ -92438,7 +94213,7 @@
   "course": "biology",
   "lesson": "Using plant hormones",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -92456,21 +94231,46 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_gibberellinUses\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
  "bio-gcse-plant-hormone-roles": {
   "title": "Three plant hormones",
   "caption": "Auxin controls the direction of growth in shoots and roots. Gibberellins start seed germination. Ethene controls cell division and the ripening of fruit.",
-  "alt": "A box labelled plant hormones linked to three boxes: auxin, unequal growth, tropisms; gibberellins, start germination; ethene, cell division and fruit ripening.",
+  "alt": "A picture of plant hormones (coordinate growth) at the top, linked to pictures of: auxin (tropisms); gibberellins (start germination); ethene (division; ripening).",
   "description": [
    "Auxin: spread unequally, it makes one side grow faster than the other, so shoots and roots bend.",
    "Gibberellins (Higher): important in starting seed germination.",
@@ -92479,7 +94279,7 @@
   "course": "biology",
   "lesson": "Plant hormones",
   "also": [],
-  "renderer": "flow",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
@@ -92497,14 +94297,39 @@
     "ok": true
    },
    {
-    "name": "every step is linked: no box without an arrow",
+    "name": "the template \"pic_plantHormoneRoles\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "700px wide, shown at 101% (labels 15.2px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }

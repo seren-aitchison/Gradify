@@ -1,51 +1,27 @@
 {
  "id": "bio-gcse-kidney-failure",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "ADH, urea and kidney failure",
  "title": "Treating kidney failure",
  "caption": "People whose kidneys fail can be treated with kidney dialysis, in regular sessions, or with a kidney transplant.",
- "alt": "A box labelled kidney failure linked to two boxes: dialysis (a machine removes wastes from the blood, in regular sessions); transplant (a donated kidney).",
+ "alt": "A picture of kidney failure at the top, linked to pictures of: dialysis (a machine); transplant (a donated kidney).",
  "description": [
   "Dialysis: a machine removes urea and excess water from the blood, in regular sessions.",
   "Transplant: a healthy kidney from a donor replaces the failed ones."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "kidney failure",
-   "sub": "",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "dialysis",
-   "sub": "a machine cleans the blood",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "transplant",
-   "sub": "a donated kidney",
-   "tone": "a2",
-   "col": 2,
-   "row": 1
-  }
+ "template": "pic_kidneyFailure",
+ "labels": [
+  "kidney failure",
+  "dialysis",
+  "transplant"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }
