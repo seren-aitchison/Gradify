@@ -1,0 +1,118 @@
+// Life OS on the dots board (kit/game/lifeos.js): goals and velocity, tasks, buckets, pages and refs, cues, context
+// insights, blueprints, projects, reviews, the vault and the command bar.
+import test from "node:test";
+import assert from "node:assert/strict";
+import * as L from "../kit/game/lifeos.js";
+
+const T = (d, h = 12) => new Date(`${d}T${String(h).padStart(2, "0")}:00:00`).getTime();
+const now = T("2026-12-07", 18), DAY = 864e5;
+const k = (n) => L.dayKey(now - n * DAY);
+
+test("a goal rolls up its habits, and the velocity says when it lands", () => {
+  const g = L.newGoal({ name: "100 revision hours", metric: "sum", target: 100, habits: ["hours", "mood"], unit: "hours", due: "2027-01-31", now: now - 20 * DAY });
+  assert.deepEqual(g.habits, ["hours"]);   // private trackers never roll up
+  const hours = new Map(Array.from({ length: 20 }, (_, i) => [k(i), 2]));
+  const p = L.goalProgress(g, (id) => (id === "hours" ? hours : null), [], { now });
+  assert.equal(p.done, 40); assert.equal(p.share, 0.4);
+  const v = L.goalVelocity(g, p.done, 40, { now });
+  assert.equal(Math.round(v.perWeek), 13);
+  assert.ok(v.early > 0); assert.match(v.line, /you'll hit 100 hours \d+ days before 31 Jan/);
+  assert.match(L.goalVelocity(g, 0, 0, { now }).line, /a week from now gets there/);
+  assert.match(L.goalVelocity(g, 100, 10, { now }).line, /Done/);
+  assert.throws(() => L.newGoal({ name: "x", due: "2026-12-01", now }));
+  assert.match(L.goalRing(0.5), /stroke-dasharray/);
+});
+
+test("three tasks a day at most; carrying moves what's unfinished onto Monday", () => {
+  let tasks = [L.newTask("Submit lab report", k(2)), L.newTask("Book dentist", k(1)), L.newTask("Email tutor", k(1))];
+  tasks = L.toggleTask(tasks, tasks[2].id, now);
+  assert.equal(tasks[2].done, true); assert.equal(tasks[2].doneDay, k(0));
+  const to = L.dayKey(now + DAY), c = L.carryTasks(tasks, to);
+  assert.equal(c.moved, 2); assert.equal(L.tasksOn(c.tasks, to).length, 2);
+  assert.equal(L.canAddTask([...c.tasks, L.newTask("x", to)], to), false);
+  assert.throws(() => L.newTask("   ", k(0)));
+});
+
+test("buckets fold up once everything in them is done", () => {
+  const b = L.bucketed([{ id: "a", done: true }, { id: "b", done: false }, { id: "c", done: false }], (id) => ({ a: "morning", b: "evening" })[id]);
+  assert.deepEqual(b.map((x) => [x.k, x.folded]), [["morning", true], ["evening", false], ["anytime", false]]);
+  assert.equal(L.bucketed([{ id: "a", done: true }], () => "morning")[0].folded, false);
+  assert.equal(L.bucketNow(T("2026-12-07", 9)), "morning"); assert.equal(L.bucketNow(T("2026-12-07", 19)), "evening");
+});
+
+test("#tags and @habits link every page, note and pin that mentions them", () => {
+  assert.deepEqual(L.refsOf("Mock on #Organic-Chem with @reading, not#this"), { tags: ["organic-chem"], mentions: ["reading"] });
+  const idx = L.refIndex({ pages: { [k(1)]: { bullets: ["Did #organic-chem chapter 4"], win: "Finished #organic-chem", first: "" } }, notes: { [k(3)]: "Tired. #organic-chem anyway" }, pins: { [`hours|${k(2)}`]: "In the library #exam" } });
+  assert.equal(idx.get("#organic-chem").length, 3); assert.equal(idx.get("#organic-chem")[0].day, k(1)); assert.equal(idx.get("#exam")[0].where, "pin");
+  assert.match(L.linkRefs("see #exam"), /data-ref="#exam"/);
+  assert.equal(L.mentionMatches("Read 10 pages", "read-10-pages"), true); assert.equal(L.mentionMatches("Reading", "reading"), true);
+  assert.deepEqual(L.cleanPage({ bullets: [" a ", "", "b"], win: "w".repeat(200) }).bullets, ["a", "b"]);
+});
+
+test("cue cards read as an implementation intention and an identity vote", () => {
+  const c = L.cleanCue({ after: "morning coffee", where: "the armchair", identity: "a reader" });
+  assert.equal(L.cueLine(c, "Read 10 pages"), "After morning coffee, I will read 10 pages in the armchair.");
+  assert.equal(L.voteLine(c, 12), "12 votes for becoming a reader");
+  assert.equal(L.cueLine({}, "x"), "");
+});
+
+test("context leads: what a tag (or 8h sleep) does to the next day, only with enough days", () => {
+  const ctx = {}, study = new Map(), sleep = new Map();
+  for (let i = 1; i <= 60; i++) { const d = k(i), next = k(i - 1); if (i % 3 === 0) { ctx[d] = ["poorsleep"]; } else study.set(next, 1); if (i % 2) sleep.set(d, 8); }
+  const out = L.leadInsights(ctx, [{ id: "hours", name: "Study", values: study }], { now, days: 60, sleep });
+  const ps = out.find((x) => x.lead === "poorsleep");
+  assert.ok(ps); assert.equal(ps.with, 0); assert.match(ps.line, /Days after poor sleep, your Study completion drops from \d+% to 0%/);
+  assert.equal(L.leadInsights({ [k(2)]: ["travel"] }, [{ id: "hours", name: "Study", values: study }], { now }).filter((x) => x.lead === "travel").length, 0);
+});
+
+test("a blueprint pins habits, adds a linked 90-day goal and a quest, and keeps what was there", () => {
+  const bp = L.BLUEPRINTS.find((b) => b.id === "creator");
+  const r = L.applyBlueprint({ pinned: ["mood"], custom: [] }, bp, { now });
+  assert.ok(r.D.pinned.includes("mood")); assert.equal(r.D.custom.length, 2);
+  assert.equal(r.D.goals.length, 1); assert.deepEqual(r.D.goals[0].habits, [r.D.custom[0].id]);
+  assert.equal(r.D.quest.text, "Ship one thing this week"); assert.equal(r.D.surface, "lavender");
+  assert.equal(L.applyBlueprint(r.D, bp, { now }).D.goals.length, 1);   // twice doesn't double the goal
+  for (const b of L.BLUEPRINTS) assert.ok(b.habits.length >= 4 && b.habits.length <= 5);
+});
+
+test("projects: milestones and the days the work moved", () => {
+  let p = L.newProject("Dissertation", { now });
+  p = L.addMilestone(p, "Lit review"); p = L.addMilestone(p, "Methods");
+  p = L.toggleMilestone(p, p.milestones[0].id, now); p = L.markMoved(p, k(3));
+  const s = L.projectStrip(p, { now });
+  assert.equal(s.done, 1); assert.equal(s.total, 2); assert.equal(s.moved, 2); assert.equal(s.days.at(-1).on, true);
+});
+
+test("a review writes up the week: share, bottleneck day, best run, wins and open tasks", () => {
+  const mon = L.weekStart(now - 7 * DAY), days = Array.from({ length: 7 }, (_, i) => L.dayKey(T(mon) + i * DAY));
+  const a = new Map(days.map((d) => [d, 1])), b = new Map(days.filter((_, i) => i !== 3).map((d) => [d, 1]));
+  const r = L.reviewOf("week", mon, { habits: [{ id: "a", name: "Read", values: a }, { id: "b", name: "Gym", values: b }], pages: { [days[1]]: { win: "PB on deadlift" } }, tasks: [{ day: days[2], done: false }], now });
+  assert.equal(r.days, 7); assert.equal(r.bottleneck.day, days[3]); assert.equal(r.top.name, "Read"); assert.equal(r.top.best, 7);
+  assert.equal(r.wins[0].text, "PB on deadlift"); assert.equal(r.tasks.open, 1);
+  assert.match(L.reviewTitle(r), /^Week of/);
+  const due = L.reviewsDue([], now); assert.deepEqual(due.map((x) => x.kind), ["week", "month"]);
+  assert.equal(L.reviewsDue([{ kind: "week", key: due[0].key }, { kind: "month", key: due[1].key }], now).length, 0);
+});
+
+test("the vault: Markdown keeps private trackers out unless asked; .ics goes both ways", () => {
+  const md = L.vaultMarkdown({ year: 2026, trackers: [{ name: "Study", values: new Map([["2026-12-01", 1]]) }, { name: "Period", sensitive: true, values: new Map([["2026-12-01", 1]]) }], pages: { "2026-12-01": { bullets: ["#exam prep"], win: "Done", first: "" } }, tasks: [{ id: "k:1", day: "2026-12-01", text: "Lab", done: true }] });
+  assert.match(md, /### 2026-12-01\nHabits: Study/); assert.doesNotMatch(md, /Period/); assert.match(md, /- \[x\] Lab/);
+  const ics = L.icsOf({ blocks: [{ day: "2026-12-08", start: 540, end: 600, title: "Focus, chem" }], tasks: [{ id: "k:1", day: "2026-12-08", text: "Lab; report", done: false }], deadline: { day: "2027-01-10", name: "Finals" } });
+  assert.match(ics, /DTSTART:20261208T090000/); assert.ok(ics.includes("SUMMARY:Lab\\; report")); assert.match(ics, /DTSTART;VALUE=DATE:20270110/);
+  const back = L.icsBlocks(ics, { from: "2026-12-08", to: "2026-12-08" });
+  assert.deepEqual(back, [{ day: "2026-12-08", start: 540, end: 600, title: "Focus, chem" }]);
+  assert.equal(L.clockOf(570), "9:30am"); assert.equal(L.clockOf(780), "1pm");
+});
+
+test("the command bar: fuzzy matching and dates in plain words", () => {
+  assert.ok(L.fuzzy("wo", "Log Workout") > 0); assert.ok(L.fuzzy("lw", "Log Workout") > 0); assert.equal(L.fuzzy("zz", "Log Workout"), 0);
+  assert.ok(L.fuzzy("log", "Log Workout") > L.fuzzy("log", "Open the blog"));
+  assert.equal(L.parseDay("yesterday", now), k(1)); assert.equal(L.parseDay("3 dec", now), "2026-12-03"); assert.equal(L.parseDay("dec 3", now), "2026-12-03");
+  assert.equal(L.parseDay("3/12", now), "2026-12-03"); assert.equal(L.parseDay("2026-02-30", now), null); assert.equal(L.parseDay("mon", now), k(7));
+});
+
+test("carrying from a review leaves today's own tasks where they are", () => {
+  const today = L.dayKey(now), tasks = [L.newTask("Old", L.dayKey(now - 2 * DAY)), L.newTask("Today's", today)], to = L.dayKey(now + 6 * DAY);
+  const c = L.carryTasks(tasks, to, { before: today });
+  assert.equal(c.moved, 1); assert.equal(c.tasks[1].day, today); assert.equal(c.tasks[0].day, to);
+});
