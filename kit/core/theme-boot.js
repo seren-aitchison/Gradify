@@ -148,3 +148,22 @@ document.addEventListener("click", function (e) {
   var s = document.createElement("script"); s.src = src.replace(/theme-boot\.js(\?.*)?$/, "consent.js"); s.async = true;
   document.head.appendChild(s);
 })();
+
+// The app icon a learner picked on the dots board (kit/game/app-icons.js, localStorage "gradify.appicon"): the tab icon
+// on every page, and the icon iPhone and iPad use the next time Gradify is added to the Home Screen. No choice, no change.
+(function () {
+  function apply() {
+    var v = null; try { v = JSON.parse(localStorage.getItem("gradify.appicon") || "null"); } catch (e) { /* storage blocked */ }
+    var links = document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"]');
+    for (var i = 0; i < links.length; i++) {
+      var l = links[i];
+      if (!l.dataset.gHref) l.dataset.gHref = l.getAttribute("href") || "";
+      if (!v || !v.svg) { l.setAttribute("href", l.dataset.gHref); continue; }
+      if (l.rel === "apple-touch-icon") { if (v.png) l.setAttribute("href", v.png); }
+      else { l.setAttribute("href", v.svg); l.setAttribute("type", "image/svg+xml"); l.removeAttribute("sizes"); }
+    }
+  }
+  window.gradifyAppIcon = apply;
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply); else apply();
+  window.addEventListener("storage", function (e) { if (e.key === "gradify.appicon") apply(); });
+})();

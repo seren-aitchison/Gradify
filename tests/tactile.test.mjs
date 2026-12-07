@@ -24,3 +24,14 @@ test("the chime climbs the pentatonic scale an octave at a time, and stops climb
 test("swipes: right for the full dot, a shorter right for the floor, left for later", () => {
   assert.equal(swipeIntent(150, 300), "full"); assert.equal(swipeIntent(60, 300), "floor"); assert.equal(swipeIntent(-70, 300), "later"); assert.equal(swipeIntent(20, 300), null);
 });
+
+test("the mixer reads the old one-sound setting, and app icons unlock from milestones", async () => {
+  const { mixOf, LAYERS } = await import("../kit/game/tactile.js");
+  assert.deepEqual(Object.keys(LAYERS), ["brown", "rain", "pages", "lofi"]);
+  assert.deepEqual(mixOf({ fsound: "rain" }), { rain: 0.6 }); assert.deepEqual(mixOf({ fsound: "off" }), {}); assert.deepEqual(mixOf({ mix: { lofi: 0.4 }, fsound: "rain" }), { lofi: 0.4 });
+  const { unlockedIcons, iconSvg, APP_ICONS } = await import("../kit/game/app-icons.js");
+  assert.deepEqual([...unlockedIcons({})], ["classic"]);
+  assert.deepEqual([...unlockedIcons({ days: 120, comebacks: 1, best: 31 })].sort(), ["century", "classic", "comeback"]);
+  assert.ok(!unlockedIcons({ comebacks: 0, best: 40 }).has("comeback"), "a streak alone isn't a comeback");
+  for (const i of APP_ICONS) assert.match(iconSvg(i.id, "#5b5bd6", "#3d3da0"), /^<svg xmlns="http:\/\/www.w3.org\/2000\/svg" viewBox="0 0 180 180"/);
+});

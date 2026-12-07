@@ -29,7 +29,7 @@ import { archetype, restState, comebacksOf, rarityOf, RARITY_NAMES, closeLine, w
 import { hybridBadges, blockOf } from "./stream.js";
 import { sealCapsule, capsuleState, capsuleDays, capsuleSuggestions, opensIn, CAPSULE_MAX, orbitOf, orbitSvg, stackLift, stackLine, ringsSvg } from "./story-more.js";
 import { rhythmOf, rhythmLine, rhythmSvg, hourName, newSkill, dueSkills, checkSkill, skillLine, SKILL_STEPS, runwayOf, dailyMin, resetDue, weekOf, topThree, isMorning, briefOf } from "./rhythm.js";
-import { TRAINS, trainState, clock, hoursFor, chime, ambient, SOUNDS, bindSwipes, bindLoupe } from "./tactile.js";
+import { TRAINS, trainState, clock, hoursFor, chime, LAYERS, mixer, mixOf, bindSwipes, bindLoupe } from "./tactile.js";
 import { shareable, AUDIENCES, postFor, cardHtml, streamCss, clubFor, CLUBS, levelTitle, ghostPace, ghostLine, lifeShape } from "./stream.js";
 
 const KEY = "gradify.dots";
@@ -258,6 +258,44 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <div class="dt-sview" role="group" aria-label="${esc(`${year}, one dot a day: ${st.days} days checked in`)}">${(views[sv] || yearView)()}</div>
       ${sv === "year" || sv === "month" ? `<p class="dt-legend2 dt-slegend"><span class="dt-ramp"><small>Less</small>${[0, 1, 2, 3, 4].map((l) => `<i class="l${l}"></i>`).join("")}<small>More</small></span><span class="pf"><i></i>Perfect</span><span class="sh"><i></i>Shield</span><span class="miss"><i></i>Missed</span><span class="ms"><i></i>Milestone</span><span class="nt"><i></i>Note</span></p>` : ""}
       ${erasHtml()}${storyShareHtml()}</article>`;
+  }
+  // ---------- app icons (kit/game/app-icons.js): milestones unlock icons, drawn in a colour from the palette ----------
+  const shade = (hex, k = 0.28) => { const n = parseInt(hex.slice(1), 16), c = (v) => Math.round(v * (1 - k)).toString(16).padStart(2, "0"); return `#${c(n >> 16)}${c((n >> 8) & 255)}${c(n & 255)}`; };
+  const iconState = () => once("icons", () => {
+    const st = storyNow().stats, back90 = Array.from({ length: 90 }, (_, i) => keyOf(now() - i * DAY));
+    const pillar = Math.max(0, ...pinned().filter((t) => !t.sensitive).map((t) => { const v = values(t); return back90.filter((d) => (v.get(d) || 0) > 0).length; }));
+    return { comebacks: backNow().size, best: st.best, perfect: st.perfect, days: st.days, pillar, evolved: pinned().some((t) => (levelOf2(t)?.level || 0) >= 3) };
+  });
+  // a toast the first time a new icon unlocks (what was unlocked before this existed isn't news)
+  async function iconCheck() {
+    if (D.sample) return;
+    const A = await import("./app-icons.js"), got = [...A.unlockedIcons(iconState())];
+    if (!Array.isArray(D.iconsSeen)) { D.iconsSeen = got; save(); return; }
+    const fresh = got.filter((id) => !D.iconsSeen.includes(id)); if (!fresh.length) return;
+    D.iconsSeen = [...D.iconsSeen, ...fresh]; save();
+    const x = A.APP_ICONS.find((i) => i.id === fresh[0]);
+    toast(`New app icon unlocked: ${x.name}`, { key: "dt-icon", action: { label: "See it", run: () => openIcons(x.id) } });
+  }
+  function openIcons(start = null) {
+    if (D.sample) return sampleNotice();
+    import("./app-icons.js").then((A) => {
+      const got = A.unlockedIcons(iconState()), cur = A.currentIcon();
+      let pick = start || cur?.id || "classic", hue = D.iconHue && PALETTE[D.iconHue] ? D.iconHue : Object.keys(PALETTE)[0];
+      sheet("", (box, close) => {
+        const draw = () => {
+          const hex = PALETTE[hue].hex, x = A.APP_ICONS.find((i) => i.id === pick);
+          box.innerHTML = `<header class="dt-sh">${icon("grid")}<b>App icons</b>${closeX}</header>
+            <ul class="dt-iconsgrid">${A.APP_ICONS.map((i) => { const on = got.has(i.id); return `<li><button type="button" class="dt-iconpick${on ? "" : " locked"}" data-ipick="${i.id}" aria-pressed="${i.id === pick}" ${on ? "" : "disabled"} aria-label="${esc(`${i.name}${on ? "" : `: locked. ${i.how}`}`)}"><span class="dt-iconimg">${A.iconSvg(i.id, on ? hex : "#a1a1aa", on ? shade(hex) : "#71717a")}${on ? "" : `<i>${icon("lock")}</i>`}</span><b>${esc(i.name)}</b><small>${esc(on ? (cur?.id === i.id ? "In use" : "Unlocked") : i.how)}</small></button></li>`; }).join("")}</ul>
+            <div class="dt-field"><span>Colour</span>${swatches(hue, "data-ihue")}</div>
+            <p class="dt-note">The tab icon changes on every page at once. A Home Screen icon can't change by itself on the web: on iPhone and iPad it uses this one the next time you add Gradify to the Home Screen.</p>
+            <button type="button" class="dt-btn" data-iuse>Use ${esc(x.name)}</button>`;
+          box.querySelectorAll("[data-ipick]").forEach((b) => b.addEventListener("click", () => { pick = b.dataset.ipick; draw(); box.querySelector(`[data-ipick="${pick}"]`)?.focus(); }));
+          box.querySelectorAll("[data-ihue]").forEach((b) => b.addEventListener("click", () => { hue = b.dataset.ihue; draw(); box.querySelector(`[data-ihue="${hue}"]`)?.focus(); }));
+          box.querySelector("[data-iuse]").addEventListener("click", async () => { D.iconHue = hue; save(); await A.useIcon(pick, hex, shade(hex)); close(); toast(`App icon: ${x.name}`, { key: "dt-icon", undo: cur ? () => A.useIcon(cur.id, ...(cur.colours || [])) : () => A.useIcon("classic") }); });
+        };
+        draw();
+      }, { label: "App icons", cls: "dt-iconsheet" });
+    });
   }
   // ---------- the rhythm finder (kit/game/rhythm.js): when in the day things get done ----------
   const rhythmNow = () => once("rhythm", () => {
@@ -827,7 +865,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const list = trophiesNow(), got = list.filter((x) => x.got).length;
     const next = list.filter((x) => !x.got).sort((a, b) => b.have / b.goal - a.have / a.goal)[0];
     return `<article class="dt-card2 dt-trophies">
-      <div class="dt-qhead"><div><h3>Trophies</h3><small>${got} of ${list.length} won this year</small></div><span class="dt-tcount">${icon("trophy")}<b>${got}</b></span></div>
+      <div class="dt-qhead"><div><h3>Trophies</h3><small>${got} of ${list.length} won this year</small></div><span class="dt-thacts"><button type="button" class="dt-link" data-appicons>${icon("grid")}App icons</button><span class="dt-tcount">${icon("trophy")}<b>${got}</b></span></span></div>
       ${[["Earned", list.filter((x) => x.got)], ["Next up", list.filter((x) => !x.got).sort((a, b) => b.have / b.goal - a.have / a.goal)]].filter(([, l]) => l.length).map(([h, l]) => `<h4 class="dt-tgh">${h}<small>${l.length}</small></h4>
       <ul class="dt-tgrid">${l.map((x) => `<li class="${x.got ? "got" : ""}${fresh.has(x.id) ? " new" : ""}" style="--p:${Math.round((x.have / x.goal) * 100)}" title="${esc(`${x.name}: ${x.desc}${x.got ? "" : ` (${fmt(x.have)} of ${x.goal})`}`)}">
         <span class="dt-tb">${trophyGlass(x)}</span><b>${esc(x.name)}</b><em class="dt-rar ${rarityOf(x.id)}">${RARITY_NAMES[rarityOf(x.id)]}</em><small class="${closeLine(x) ? "close" : ""}">${fresh.has(x.id) ? "New!" : x.got ? "Won" : closeLine(x) || `${fmt(x.have)}/${x.goal}`}</small></li>`).join("")}</ul>`).join("")}
@@ -1172,6 +1210,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     at.forEach((f) => celebrate(f()));
     // the keystone: a faint ripple runs out into tomorrow's dot on every card
     if (t.id === D.keystone && after > 0 && !(before > 0) && day === keyOf(now()) && !reduced()) el.querySelectorAll(".dt-mx i.echo").forEach((x, i) => { x.style.animationDelay = `${i * 40}ms`; x.classList.add("ripple"); });
+    if (after > 0) iconCheck();
     const gain = xpNow().xp - xp0.xp;   // newWins may have added a quest or trophy
     if (gain > 0) floatXP(t.id, gain);
     if (gain > 0 && !reduced()) navigator.vibrate?.(wins.length ? [12, 40, 18] : 10);
@@ -1236,9 +1275,10 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
             : `<div class="dt-seg sm" role="radiogroup" aria-label="Train">${Object.entries(TRAINS).map(([k, v]) => `<button type="button" role="radio" aria-checked="${k === train}" data-ftrain="${k}">${v.name}</button>`).join("")}</div>
                <p class="dt-note">Everyone on the ${TRAINS[train].name} keeps the same clock: focus from the hour${train === "25/5" ? " and the half hour" : ""}, a break at the bell. ${st.phase === "focus" ? `It's in focus now: the next bell is at <b>${bell}</b>.` : `It's on a break: focus starts again at <b>${bell}</b>.`} With Studying now on, friends see you're on the train.</p>`}
           ${logged.length ? `<label class="dt-field"><span>Counts toward</span><select data-fhabit>${logged.map((t) => `<option value="${esc(t.id)}" ${t.id === hid ? "selected" : ""}>${esc(t.name)}</option>`).join("")}</select></label>` : ""}
-          <div class="dt-field"><span>Sound</span><div class="dt-seg sm" role="radiogroup" aria-label="Sound">${Object.entries(SOUNDS).map(([k, v]) => `<button type="button" role="radio" aria-checked="${k === (D.fsound || "off")}" data-fsound="${k}">${v}</button>`).join("")}</div></div>
+          <div class="dt-field"><span>Sound <small>layer as many as you like</small></span>${mixHtml()}</div>
           <button type="button" class="dt-btn" data-fgo>${mode === "solo" ? `Start ${mins} minutes` : `Board the ${TRAINS[train].name}`}</button>`;
-        const pickers = { fm: (v) => { mode = v; }, fmins: (v) => { mins = Number(v); }, ftrain: (v) => { train = v; }, fsound: (v) => { D.fsound = v; } };
+        const pickers = { fm: (v) => { mode = v; }, fmins: (v) => { mins = Number(v); }, ftrain: (v) => { train = v; } };
+        wireMix(box, null);
         for (const [k, f] of Object.entries(pickers)) box.querySelectorAll(`[data-${k}]`).forEach((b) => b.addEventListener("click", () => { f(b.dataset[k]); draw(); box.querySelector(`[data-${k}="${b.dataset[k]}"]`)?.focus(); }));
         box.querySelector("[data-fhabit]")?.addEventListener("change", (e) => { hid = e.target.value; });
         box.querySelector("[data-fgo]").addEventListener("click", () => { D.fmode = mode; D.fmins = mins; D.ftrain = train; D.fhabit = hid; save(); close(); curtain({ mode, mins, train, habit: byId(hid) }); });
@@ -1255,16 +1295,28 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const v = t.id === "hours" ? Math.max(cur, hoursFor(total, t.options)) : t.options.length === 1 ? 1 : cur || Math.min(...t.options.map(([x]) => x));
     if (v !== cur) logDay(t, day, v, { quiet: true }); else save();
   }
+  // the soundscape mixer (kit/game/tactile.js): a slider a layer, saved for next time
+  const mixHtml = () => { const m = mixOf(D); return `<div class="dt-mix">${Object.entries(LAYERS).map(([k, n]) => `<label class="dt-mixrow"><span>${esc(n)}</span><input type="range" min="0" max="100" step="5" value="${Math.round((m[k] || 0) * 100)}" data-mix="${k}" aria-label="${esc(n)}"></label>`).join("")}</div>`; };
+  // in the focus sheet a slider previews its layer for a few seconds; in the curtain it changes the live sound
+  function wireMix(root, live) {
+    let preview = null, pt = 0;
+    root.querySelectorAll("[data-mix]").forEach((r) => r.addEventListener("input", () => {
+      const k = r.dataset.mix, v = Number(r.value) / 100; D.mix = { ...mixOf(D), [k]: v }; delete D.fsound; save();
+      if (live) return live.set(k, v);
+      preview ||= mixer({}); for (const x of Object.keys(LAYERS)) preview.set(x, x === k ? v : 0);
+      clearTimeout(pt); pt = setTimeout(() => { preview?.stop(); preview = null; }, 4000);
+    }));
+  }
   // the focus curtain: everything else folds away to one glowing dot, a ring counting down and, if you like, a sound
   function curtain({ mode, mins, train, habit }) {
     const c = document.createElement("div"), hex = habit ? themeOf(habit, "obsidian").hex : "#7c77ff", R = 96, L = 2 * Math.PI * R;
     c.className = "dt-curtain"; c.setAttribute("role", "dialog"); c.setAttribute("aria-modal", "true"); c.setAttribute("aria-label", "Focus");
     c.innerHTML = `<div class="dt-cin" style="--h:${hex}"><svg class="dt-cring" viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="${R}" class="tr"/><circle cx="110" cy="110" r="${R}" class="pr" stroke-dasharray="${L}" stroke-dashoffset="0"/></svg>
-      <span class="dt-cdot" aria-hidden="true"></span><b class="dt-ctime" aria-live="off">0:00</b><span class="dt-clabel"></span>
-      <div class="dt-cacts"><select class="dt-csound" aria-label="Sound">${Object.entries(SOUNDS).map(([k, v]) => `<option value="${k}" ${k === (D.fsound || "off") ? "selected" : ""}>${v}</option>`).join("")}</select><button type="button" class="dt-cend">End</button></div><p class="dt-cstatus" role="status"></p></div>`;
+      <span class="dt-cdot" aria-hidden="true"></span><b class="dt-ctime" aria-live="off">0:00</b><span class="dt-clabel"></span><div class="dt-cmix" hidden>${mixHtml()}</div>
+      <div class="dt-cacts"><button type="button" class="dt-cmixb" aria-expanded="false">${icon("sound")}Sound</button><button type="button" class="dt-cend">End</button></div><p class="dt-cstatus" role="status"></p></div>`;
     document.body.append(c); document.documentElement.classList.add("dt-curtained");
     const back = document.activeElement, $ = (q) => c.querySelector(q), t0 = Date.now(), end0 = t0 + mins * 60000;
-    let snd = ambient(D.fsound || "off"), lock = null, credited = 0, lastPhase = null, timer = 0, done = false;
+    let snd = mixer(mixOf(D)), lock = null, credited = 0, lastPhase = null, timer = 0, done = false;
     navigator.wakeLock?.request("screen").then((l) => { lock = l; }).catch(() => {});
     if (mode === "train") import("./live.js").then((L) => L.goLive({ what: `On the ${TRAINS[train].name}`, minutes: Math.ceil(trainState(train).left / 60000) })).catch(() => {});
     const close = () => {
@@ -1281,7 +1333,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const key = (e) => { if (e.key === "Escape") close(); };
     document.addEventListener("keydown", key);
     $(".dt-cend").addEventListener("click", close);
-    $(".dt-csound").addEventListener("change", (e) => { D.fsound = e.target.value; save(); snd.stop(); snd = ambient(D.fsound); });
+    $(".dt-cmixb").addEventListener("click", (e) => { const m = $(".dt-cmix"), open = m.hidden; m.hidden = !open; e.currentTarget.setAttribute("aria-expanded", String(open)); if (open) m.querySelector("input")?.focus(); });
+    wireMix(c, snd);
     const tick = () => {
       let left, total, label;
       if (mode === "solo") { left = end0 - Date.now(); total = mins * 60000; label = habit ? `${habit.name} · ${mins} minutes` : `${mins} minutes`;
@@ -1700,6 +1753,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else if ("cmpstack" in ds) { D.cmp = { ...(D.cmp || {}), stack: !D.cmp?.stack }; save(); paint(); el.querySelector("[data-cmpstack]")?.focus(); }
     else if ("capsule" in ds) openCapsule();
     else if ("deadline" in ds) openDeadline();
+    else if ("appicons" in ds) openIcons();
     else if ("skills" in ds) openSkills();
     else if (ds.skok || ds.skshaky) { const id = ds.skok || ds.skshaky, ok = !!ds.skok; D.skills = (D.skills || []).map((x) => (x.id === id ? checkSkill(x, ok, { now: now() }) : x)); save(); paint(); const sk = D.skills.find((x) => x.id === id); toast(ok ? `${sk.name}: still got it. Next check-in ${skillLine(sk, now()).split("next ")[1]}.` : `${sk.name}: back to a check-in in three days. That's how it sticks.`, { key: "dt-skill" }); }
     else if ("reset" in ds) openReset();
@@ -1759,7 +1813,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   if (!D.sample && !hasOwnData() && new URLSearchParams(location.search).has("sample")) { D.sample = true; save(); }
   // dots sent by other sections (Gradify Fit, the app): repaint when they arrive, here or in another tab
   onDots((f) => { feed = f; if (el.isConnected) paint(); });
-  if (!D.sample && !Array.isArray(D.won)) newWins();   // what was already won before trophies existed isn't news
+  if (!D.sample && !Array.isArray(D.won)) newWins();
+  if (!D.sample && !Array.isArray(D.iconsSeen) && hasOwnData()) iconCheck();   // what was already won before trophies existed isn't news
   if (!D.sample && D.freeze?.n) {
     // a paused day is already covered: shields are only spent on real misses, and only real shield days are kept
     const pz = pausedNow(), r = useFreezes(listNow(), { now: now(), freeze: { ...D.freeze, used: frozenNow() } });
