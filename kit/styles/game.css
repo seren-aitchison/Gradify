@@ -969,3 +969,57 @@ body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
 .dt-board:not([data-dark="1"]) .dt-srail i.now, .dt-board:not([data-dark="1"]) .dt-scells .now { outline-color: color-mix(in srgb, var(--dt-ink) 70%, transparent); }
 .dt-board:not([data-dark="1"]) .dt-sthead h3, .dt-board:not([data-dark="1"]) .dt-top h2 { letter-spacing: -.028em; }
 .dt-sheet:not([data-dark="1"]) { box-shadow: 0 0 0 1px var(--dt-line), 0 30px 70px -24px rgb(60 45 25 / 35%); }
+
+/* ---------- one snackbar, the dock, the dial, the folder deck (kit/game/dots-view.js) ---------- */
+/* the dock: a floating glass pill (Today, Stream, Story, Clubs) and a detached +, only on the Journey page */
+.dt-dock { position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 500; display: flex; align-items: center; gap: 10px; transform: translate(-50%, 140%); opacity: 0;
+  transition: transform .35s cubic-bezier(.2, .9, .3, 1), opacity .25s; pointer-events: none; color: var(--dt-ink); }
+.dt-dock.on { transform: translate(-50%, 0); opacity: 1; pointer-events: auto; }
+.dt-dpill { display: flex; gap: 2px; padding: 5px; border-radius: 999px; background: color-mix(in srgb, var(--dt-card) 78%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.4); backdrop-filter: blur(18px) saturate(1.4);
+  box-shadow: 0 0 0 1px var(--dt-line), 0 14px 34px -14px rgb(0 0 0 / 45%); }
+.dt-dk { display: grid; justify-items: center; gap: 2px; min-width: 62px; min-height: 48px; padding: 6px 10px; border: 0; border-radius: 999px; background: none; color: var(--dt-mute); font: 600 11px var(--sans); text-decoration: none; cursor: pointer; }
+.dt-dk .ico { width: 20px; height: 20px; }
+.dt-dk[aria-current="page"] { color: var(--dt-ink); background: color-mix(in srgb, var(--dt-ink) 9%, transparent); }
+.dt-dk:hover { color: var(--dt-ink); }
+.dt-dplus { position: relative; width: 56px; height: 56px; flex: none; border: 0; border-radius: 50%; cursor: pointer; background: var(--dt-ink); box-shadow: 0 0 0 1px var(--dt-line), 0 14px 30px -12px rgb(0 0 0 / 55%); }
+.dt-dplus i::before, .dt-dplus i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 20px; height: 2.5px; border-radius: 2px; background: var(--dt-bg); transform: translate(-50%, -50%); }
+.dt-dplus i::after { transform: translate(-50%, -50%) rotate(90deg); }
+.dt-dock :focus-visible { outline: 2px solid var(--dt-accent); outline-offset: 2px; }
+body.dt-docked .gx-toasts { bottom: calc(86px + env(safe-area-inset-bottom)); }
+body:has(.dt-dock.on) .gx-totop { bottom: calc(90px + env(safe-area-inset-bottom)); }
+@media (prefers-reduced-motion: reduce) { .dt-dock { transition: opacity .2s; } }
+@media (prefers-reduced-transparency: reduce) { .dt-dpill { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--dt-card); } }
+@media (max-width: 380px) { .dt-dk { min-width: 54px; padding: 6px 6px; } .dt-dplus { width: 50px; height: 50px; } }
+.dt-quick .dt-mrow { flex: 1; } .dt-quick li { gap: 8px; } .dt-quick .dt-tick { pointer-events: none; }
+/* the dial: a ruler of amounts under a needle, scrubbed sideways, snapping to each */
+.dt-dialbox { display: grid; gap: 12px; justify-items: center; }
+.dt-dialv { font: 800 44px/1 var(--sans); letter-spacing: -.02em; color: var(--c); transition: color .2s; }
+.dt-dial { position: relative; width: 100%; border-radius: 18px; background: color-mix(in srgb, var(--dt-ink) 4%, transparent); box-shadow: inset 0 0 0 1px var(--dt-line); outline-offset: 3px; }
+.dt-dtrack { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 14px calc(50% - 32px) 10px; -webkit-mask: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); mask: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); }
+.dt-dtrack::-webkit-scrollbar { display: none; }
+.dt-dtick { flex: none; width: 64px; display: grid; justify-items: center; gap: 8px; border: 0; padding: 0; background: none; cursor: pointer; scroll-snap-align: center; color: var(--dt-mute); font: 600 13px var(--sans);
+  background-image: repeating-linear-gradient(90deg, transparent 0 15px, color-mix(in srgb, var(--dt-ink) 18%, transparent) 15px 16px); background-size: 100% 8px; background-repeat: no-repeat; background-position: 0 6px; }
+.dt-dtick i { width: 3px; height: 26px; border-radius: 2px; background: color-mix(in srgb, var(--dt-ink) 30%, transparent); transition: height .15s, background .15s; }
+.dt-dtick.on { color: var(--dt-ink); } .dt-dtick.on i { height: 34px; background: var(--c); }
+.dt-dneedle { position: absolute; left: 50%; top: 4px; width: 0; height: 0; margin-left: -6px; border: 6px solid transparent; border-top-color: var(--dt-ink); pointer-events: none; }
+.dt-dialbox .dt-btn { width: 100%; justify-content: center; min-height: 48px; }
+/* the folder deck: each part of life a folder, its trackers peeking out like cards in a wallet */
+.dt-oacts { display: inline-flex; align-items: center; gap: 12px; }
+.dt-deck { display: grid; gap: 10px; }
+.dt-folder { border-radius: 22px; background: linear-gradient(165deg, color-mix(in srgb, var(--hue) 12%, var(--dt-card)), var(--dt-card) 70%); box-shadow: 0 0 0 1px color-mix(in srgb, var(--hue) 20%, var(--dt-line)), 0 14px 30px -24px rgb(0 0 0 / 45%); overflow: hidden; }
+.dt-ftab { width: 100%; display: grid; grid-template-columns: 74px minmax(0, 1fr) 20px; align-items: center; gap: 14px; padding: 16px 18px; border: 0; background: none; color: var(--dt-ink); cursor: pointer; text-align: left; font: inherit; }
+.dt-fstack { position: relative; height: 52px; }
+.dt-fstack i { position: absolute; left: calc(var(--k) * 8px); top: calc(var(--k) * 6px); width: 50px; height: 36px; border-radius: 9px; background: linear-gradient(160deg, var(--hue), color-mix(in srgb, var(--hue) 65%, #000)); box-shadow: 0 0 0 2px var(--dt-card), 0 6px 12px -6px rgb(0 0 0 / 45%); transition: transform .3s cubic-bezier(.2, .9, .3, 1.3); }
+.dt-fstack i:nth-child(1) { z-index: 3; } .dt-fstack i:nth-child(2) { z-index: 2; opacity: .92; } .dt-fstack i:nth-child(3) { z-index: 1; opacity: .85; }
+.dt-ftab:hover .dt-fstack i { transform: translateY(calc(var(--k) * -3px)) rotate(calc(var(--k) * -3deg)); }
+.dt-fname { display: grid; gap: 2px; min-width: 0; } .dt-fname .ico { width: 16px; height: 16px; color: var(--acc); } .dt-fname b { font: 700 16px var(--sans); } .dt-fname small { color: var(--dt-mute); font-size: 13px; }
+.dt-fname { grid-template-columns: auto 1fr; column-gap: 6px; align-items: center; } .dt-fname small { grid-column: 1 / -1; }
+.dt-fchev { width: 9px; height: 9px; border: solid var(--dt-mute); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .25s; justify-self: center; }
+.dt-folder.open .dt-fchev { transform: rotate(-135deg); }
+.dt-folder.open .dt-fstack i { transform: translateX(calc(var(--k) * 6px)) rotate(calc(var(--k) * 4deg)); }
+.dt-folder > .dt-widgets { padding: 0 12px 12px; animation: dt-fan .35s cubic-bezier(.2, .9, .3, 1) both; }
+@keyframes dt-fan { from { opacity: 0; transform: translateY(-14px) scale(.98); } }
+.dt-fnew { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 18px; border: 0; font: 600 15px var(--sans); color: var(--dt-mute); cursor: pointer; background: none; box-shadow: inset 0 0 0 1.5px var(--dt-line); }
+.dt-fnew .ico { color: var(--dt-accent); }
+@media (prefers-reduced-motion: reduce) { .dt-folder > .dt-widgets { animation: none; } .dt-fstack i, .dt-fchev { transition: none; } }
+.dt-dial:focus-visible { outline: 2px solid var(--dt-accent); }

@@ -19,7 +19,7 @@
 import { TRACKERS, PALETTE, SURFACES, BOARD_THEMES, DEFAULT_SURFACE, DEFAULT_STACK, CUSTOM_ICONS, MONTH_NAMES, WEEKDAYS, SOURCE_NAMES, ROW_HUES, dayValues, levelOf, colourOf, summaryLine, headline, caption, milestone,
   customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog, sampleYear, weekPair, compareWeeks, reviewMonth, monthReview, checkInStreak, trackerLevel, LEVELS, weekQuests, trophies, useFreezes, dotXP, MAX_FREEZES, comebacks, yearInDots, weekDays, SLIP_XP } from "./dots.js";
 import { readFeed, onDots } from "./dots-bridge.js";
-import { toast } from "../ui/feedback.js";
+import { toast as uiToast } from "../ui/feedback.js";
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { archetype, restState, comebacksOf, rarityOf, RARITY_NAMES, closeLine, windowRace, ghostWindow, raceLine, milestoneDays, bounceBack, dotStyleOf, lineupWeek } from "./collect.js";
@@ -36,8 +36,10 @@ const longDate = (d) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", { 
 const DAY = 864e5;
 const keyOf = (t) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+// one snackbar for the whole board: each new message (and its Undo) takes the place of the last instead of stacking
+const toast = (m, o = {}) => uiToast(m, { ...o, key: "dt" });
 
-export function mountDots(el, { events = [], courses = [], now = () => Date.now() } = {}) {
+export function mountDots(el, { events = [], courses = [], now = () => Date.now(), dock = false } = {}) {
   if (!el) return;
   let D = { surface: DEFAULT_SURFACE, tab: "today", zoom: null, colours: {}, pinned: DEFAULT_STACK, custom: [], logs: {}, grade: { current: 62, weight: 40, target: 70, subject: "" }, week: 0, share: {}, ...read(KEY) };
   if (!SURFACES[D.surface]) D.surface = DEFAULT_SURFACE;
@@ -117,10 +119,25 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   function storyHtml() {
     const mc = monthCardHtml();
     return `${introHtml()}${storyHeroHtml()}${shapeHtml()}${memoriesHtml()}${mc}
-      <div class="dt-ohead"><h3>All trackers</h3><button type="button" class="dt-link" data-manage>Edit</button></div>
-      <div class="dt-widgets">${pinned().map(widget).join("")}<button type="button" class="dt-w dt-wadd" data-new>${icon("sparkles")}<b>New tracker</b><span>Yes/no or a 1–4 scale, in your colour</span></button></div>
+      <div class="dt-ohead"><h3>All trackers</h3><span class="dt-oacts"><span class="dt-seg sm" role="radiogroup" aria-label="Show trackers as"><button type="button" role="radio" aria-checked="${!D.deck}" data-deck="0">Grid</button><button type="button" role="radio" aria-checked="${!!D.deck}" data-deck="1">Folders</button></span><button type="button" class="dt-link" data-manage>Edit</button></span></div>
+      ${D.deck ? deckHtml() : `<div class="dt-widgets">${pinned().map(widget).join("")}<button type="button" class="dt-w dt-wadd" data-new>${icon("sparkles")}<b>New tracker</b><span>Yes/no or a 1–4 scale, in your colour</span></button></div>`}
       ${trophiesHtml()}
       <p class="dt-note">Tap a day to open it, a tracker to see its year. Kept on this device.</p>`;
+  }
+  // the folder deck: trackers grouped by the part of life they belong to, stacked like cards in a wallet; one opens
+  // at a time and fans out into its widgets
+  function deckHtml() {
+    const groups = new Map();
+    for (const t of pinned()) { const k = t.sensitive ? "private" : clubFor(t) || "other"; groups.set(k, [...(groups.get(k) || []), t]); }
+    const NAMES = { ...Object.fromEntries(CLUBS.map(([k, n, ic]) => [k, [n, ic]])), private: ["Private", "lock"], other: ["Everything else", "check"] };
+    const order = [...CLUBS.map(([k]) => k), "other", "private"].filter((k) => groups.has(k)), open = order.includes(D.deckOpen) ? D.deckOpen : null;
+    return `<div class="dt-deck">${order.map((k) => {
+      const ts = groups.get(k), [name, ic] = NAMES[k], days = ts.reduce((n, t) => n + full(t).stats.dots, 0), isOpen = open === k;
+      return `<section class="dt-folder${isOpen ? " open" : ""}" style="${tint(ts[0])}">
+        <button type="button" class="dt-ftab" data-folder="${k}" aria-expanded="${isOpen}"><span class="dt-fstack" aria-hidden="true">${ts.slice(0, 3).map((t, i) => `<i style="${tint(t)};--k:${i}"></i>`).join("")}</span>
+          <span class="dt-fname">${icon(ic)}<b>${esc(name)}</b><small>${ts.length} tracker${ts.length === 1 ? "" : "s"}${k === "private" ? " · just you" : ` · ${fmt(days)} days this year`}</small></span><span class="dt-fchev" aria-hidden="true"></span></button>
+        ${isOpen ? `<div class="dt-widgets">${ts.map(widget).join("")}</div>` : ""}</section>`;
+    }).join("")}<button type="button" class="dt-folder dt-fnew" data-new>${icon("sparkles")}<b>New tracker</b></button></div>`;
   }
   const storyNow = () => once("story", () => yearInDots(listNow(), { year, now: now(), frozen: shields().used }));
   // ---------- together: who sees a habit, posting a check-in, the story on a profile (kit/game/dots-social.js) ----------
@@ -737,6 +754,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <div class="dt-seg" role="tablist" aria-label="Views">${TABS.map(([k, l]) => `<button type="button" role="tab" aria-selected="${k === D.tab}" data-tab="${k}">${l}</button>`).join("")}</div>
       ${D.sample ? `<div class="dt-sample" role="status"><span><b>Sample year</b>Made-up numbers to show what a year looks like. Nothing here is yours or saved.</span><button type="button" class="dt-btn soft" data-sample="off">Clear sample</button></div>` : ""}
       <div class="dt-view" role="tabpanel">${view}</div>`;
+    paintDock();
   }
 
   // ---------- logging, with Undo ----------
@@ -817,14 +835,91 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         const cur = D.logs[t.id]?.[day];
         box.innerHTML = `<header class="dt-sh" style="${tint(t)}">${icon(t.icon)}<b>${esc(t.name)}</b>${closeX}</header>
           <div class="dt-days" role="radiogroup" aria-label="Day">${days.map((d, i) => `<button type="button" role="radio" aria-checked="${d === day}" data-day="${d}"><small>${i === 0 ? "Today" : i === 1 ? "Yest." : new Date(`${d}T12:00`).toLocaleDateString("en-GB", { weekday: "short" })}</small><b>${Number(d.slice(8))}</b>${Number(D.logs[t.id]?.[d]) > 0 ? "<i></i>" : ""}</button>`).join("")}</div>
-          <div class="dt-opts" role="group" aria-label="${esc(t.name)} on ${longDate(day)}">${t.options.map(([v, l]) => `<button type="button" data-val="${v}" aria-pressed="${cur === v}" style="--c:${colourOf(t, levelOf(t, v), th)}">${esc(l)}</button>`).join("")}</div>
+          ${t.options.length >= 3 ? dialHtml(t, cur, th) : `<div class="dt-opts" role="group" aria-label="${esc(t.name)} on ${longDate(day)}">${t.options.map(([v, l]) => `<button type="button" data-val="${v}" aria-pressed="${cur === v}" style="--c:${colourOf(t, levelOf(t, v), th)}">${esc(l)}</button>`).join("")}</div>`}
           ${!cur && sourceOf(t.id, day, D.logs, feed) ? `<p class="dt-note">${esc(SOURCE_NAMES[sourceOf(t.id, day, D.logs, feed)])} filled this day in. Anything you pick here takes its place.</p>` : ""}
           ${cur ? `<button type="button" class="dt-btn soft" data-val="0">Clear ${longDate(day)}</button>` : ""}`;
         box.querySelectorAll("[data-day]").forEach((b) => b.addEventListener("click", () => { day = b.dataset.day; draw(); box.querySelector(`[data-day="${day}"]`)?.focus(); }));
         box.querySelectorAll("[data-val]").forEach((b) => b.addEventListener("click", () => { close(); logDay(t, day, Number(b.dataset.val)); }));
+        wireDial(box, t, th, (v) => { close(); logDay(t, day, v); });
       };
       draw();
     }, { label: `Log ${t.name}` });
+  }
+  // ---------- the dial: a scale's amounts on a ruler you scrub with a thumb, snapping to each one ----------
+  function dialHtml(t, cur, th) {
+    const i0 = Math.max(0, t.options.findIndex(([v]) => v === cur)), start = cur ? i0 : Math.floor((t.options.length - 1) / 2), [v0, l0] = t.options[start];
+    return `<div class="dt-dialbox"><output class="dt-dialv" style="--c:${colourOf(t, levelOf(t, v0), th)}">${esc(l0)}</output>
+      <div class="dt-dial" role="slider" tabindex="0" aria-label="${esc(`${t.name}: how much`)}" aria-valuemin="0" aria-valuemax="${t.options.length - 1}" aria-valuenow="${start}" aria-valuetext="${esc(l0)}" data-dial="${start}">
+        <div class="dt-dtrack">${t.options.map(([v, l], i) => `<button type="button" tabindex="-1" class="dt-dtick" data-di="${i}" style="--c:${colourOf(t, levelOf(t, v), th)}"><i></i><span>${esc(l)}</span></button>`).join("")}</div><span class="dt-dneedle" aria-hidden="true"></span></div>
+      <button type="button" class="dt-btn" data-dialgo>Log ${esc(l0)}</button></div>`;
+  }
+  function wireDial(box, t, th, done) {
+    const dial = box.querySelector(".dt-dial"); if (!dial) return;
+    const track = dial.querySelector(".dt-dtrack"), ticks = [...dial.querySelectorAll(".dt-dtick")], out = box.querySelector(".dt-dialv"), go = box.querySelector("[data-dialgo]");
+    let i = Number(dial.dataset.dial), raf = 0;
+    const show = (k, scroll = false) => {
+      k = Math.max(0, Math.min(ticks.length - 1, k)); const [v, l] = t.options[k];
+      if (k !== i) { i = k; navigator.vibrate?.(6); }
+      ticks.forEach((x, j) => x.classList.toggle("on", j === k));
+      out.textContent = l; out.style.setProperty("--c", colourOf(t, levelOf(t, v), th)); go.textContent = `Log ${l}`;
+      dial.setAttribute("aria-valuenow", String(k)); dial.setAttribute("aria-valuetext", l);
+      if (scroll) track.scrollTo({ left: ticks[k].offsetLeft - (track.clientWidth - ticks[k].offsetWidth) / 2, behavior: reduced() ? "auto" : "smooth" });
+    };
+    const nearest = () => { const mid = track.scrollLeft + track.clientWidth / 2; let best = 0, d = Infinity; ticks.forEach((x, j) => { const c = x.offsetLeft + x.offsetWidth / 2, e = Math.abs(c - mid); if (e < d) { d = e; best = j; } }); return best; };
+    track.addEventListener("scroll", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => show(nearest())); }, { passive: true });
+    ticks.forEach((x, j) => x.addEventListener("click", () => show(j, true)));
+    dial.addEventListener("keydown", (e) => {
+      const k = { ArrowLeft: i - 1, ArrowDown: i - 1, ArrowRight: i + 1, ArrowUp: i + 1, Home: 0, End: ticks.length - 1 }[e.key];
+      if (k != null) { e.preventDefault(); show(k, true); } else if (e.key === "Enter") { e.preventDefault(); done(t.options[i][0]); }
+    });
+    go.addEventListener("click", () => done(t.options[i][0]));
+    requestAnimationFrame(() => { track.scrollLeft = ticks[i].offsetLeft - (track.clientWidth - ticks[i].offsetWidth) / 2; show(i); });
+  }
+  // ---------- the dock: Today, Stream, Story, Clubs, and a + to log, floating at the bottom while the board's in view ----------
+  // Only on the Journey page: inside the app, its own bottom bar stays the way around. Stream and Clubs open the stream.
+  let dockEl = null;
+  function mountDock() {
+    if (!dock || dockEl) return;
+    document.querySelectorAll(".dt-dock").forEach((x) => x.remove());   // the page repainted the board: one dock
+    dockEl = document.createElement("nav"); dockEl.className = "dt-dock"; dockEl.setAttribute("aria-label", "Your dots");
+    document.body.append(dockEl);
+    const io = new IntersectionObserver(([e]) => { const on = e.isIntersecting; dockEl.classList.toggle("on", on); document.body.classList.toggle("dt-docked", on); dockEl.inert = !on; }, { rootMargin: "-30% 0px -30% 0px" });
+    io.observe(el);
+    dockEl.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-dock]"); if (!b) return;
+      const k = b.dataset.dock;
+      if (k === "today" || k === "story") { D.tab = k; if (k === "story") D.zoom = null; save(); paint(); el.scrollIntoView({ block: "start", behavior: reduced() ? "auto" : "smooth" }); }
+      else if (k === "log") openQuick();
+      else if (k === "clubs") { try { localStorage.setItem("gradify.stream.scope", JSON.stringify("clubs")); } catch { /* fine */ } }
+    });
+  }
+  function paintDock() {
+    if (!dockEl) return;
+    dockEl.setAttribute("style", el.style.cssText); dockEl.dataset.dark = el.dataset.dark;
+    const at = D.tab === "story" ? "story" : D.tab === "today" ? "today" : "";
+    const item = (k, label, ic, href) => href ? `<a class="dt-dk" href="${href}" data-dock="${k}">${icon(ic)}<span>${label}</span></a>`
+      : `<button type="button" class="dt-dk" data-dock="${k}" ${at === k ? `aria-current="page"` : ""}>${icon(ic)}<span>${label}</span></button>`;
+    dockEl.innerHTML = `<div class="dt-dpill">${item("today", "Today", "check")}${item("stream", "Stream", "people", "/app.html#/community/stream")}${item("story", "Story", "sparkles")}${item("clubs", "Clubs", "award", "/app.html#/community/stream")}</div>
+      <button type="button" class="dt-dplus" data-dock="log" aria-label="Log a habit"><i aria-hidden="true"></i></button>`;
+  }
+  // the dock's +: every habit you log, a tap from done
+  function openQuick() {
+    if (D.sample) return sampleNotice();
+    const day = keyOf(now()), list = pinned().filter((t) => t.kind === "logged");
+    sheet("", (box, close) => {
+      const draw = () => {
+        box.innerHTML = `<header class="dt-sh">${icon("pencil")}<b>Log today</b>${closeX}</header>
+          <ul class="dt-mlist dt-quick">${list.map((t) => { const v = values(t).get(day) || 0, yes = t.options.length === 1;
+            return `<li style="${tint(t)}"><button type="button" class="dt-mrow" data-ql="${esc(t.id)}">${icon(t.icon || "check")}<span>${esc(t.name)}</span><small>${v > 0 ? (yes ? "Done" : valueLabel(t, v)) : yes ? "Tap: done" : "Pick how much"}</small></button>${v > 0 ? `<span class="dt-tick on" aria-hidden="true"></span>` : ""}</li>`; }).join("")}</ul>
+          ${list.length ? "" : `<p class="dt-note">Pin a habit you log yourself (study hours, water, a workout) and it shows up here.</p>`}`;
+        box.querySelectorAll("[data-ql]").forEach((b) => b.addEventListener("click", () => {
+          const t = byId(b.dataset.ql);
+          if (t.options.length === 1) { const on = (values(t).get(day) || 0) > 0; logDay(t, day, on ? 0 : 1); draw(); box.querySelector(`[data-ql="${CSS.escape(t.id)}"]`)?.focus(); }
+          else { close(); openLog(t.id); }
+        }));
+      };
+      draw();
+    }, { label: "Log today", cls: "dt-quicksheet" });
   }
   // one tracker's colour, whether it's on the grid, and (for the learner's own) deleting it
   function openSettings(id, after = null) {
@@ -1033,6 +1128,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         .catch((err) => toast(err?.message || "Couldn't change that. Try again.", { key: "dt-aud" }));
       paint(); el.querySelector(`[data-saud="${ds.saud}"]`)?.focus(); }
     else if (ds.sview) { D.sview = ds.sview; save(); paint(); el.querySelector(`[data-sview="${ds.sview}"]`)?.focus(); }
+    else if (ds.deck != null) { D.deck = ds.deck === "1"; save(); paint(); el.querySelector(`[data-deck="${ds.deck}"]`)?.focus(); }
+    else if (ds.folder) { D.deckOpen = D.deckOpen === ds.folder ? null : ds.folder; save(); paint(); el.querySelector(`[data-folder="${ds.folder}"]`)?.focus(); }
     else if (ds.swk) { D.swk = Math.min(0, (D.swk || 0) + Number(ds.swk)); save(); paint(); el.querySelector(`[data-swk="${ds.swk}"]`)?.focus(); }
     else if (ds.lyear) { year = Number(ds.lyear); D.sview = "year"; save(); paint(); el.querySelector("[data-sview=year]")?.focus(); }
     else if (ds.era != null) openEra(ds.era);
@@ -1084,6 +1181,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const r = useFreezes(listNow(), { now: now(), freeze: D.freeze });
     if (r.saved.length) { D.freeze = r.freeze; save(); setTimeout(() => toast(`A streak shield covered ${r.saved.length === 1 ? "yesterday" : `${r.saved.length} missed days`}. Your ${r.run}-day streak lives on`, { key: "dt-shield" }), 400); }
   }
+  mountDock();
   paint();
   // signed in: who sees each habit, and keep a shared story up to date (once a day)
   if (signedIn()) import("./dots-social.js").then(({ createSocial }) => {

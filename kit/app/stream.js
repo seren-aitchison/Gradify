@@ -24,7 +24,7 @@ export async function renderStream(C) {
   const blocked = new Set(read(BLOCKED, []));
   C.body.innerHTML = `<div class="st">
     <div class="st-top"><nav class="seg-chips st-scope" aria-label="Whose dots">
-      <button type="button" class="chip" data-scope="following">${icon("people")}Following</button><button type="button" class="chip" data-scope="community">${icon("globe")}Community</button>
+      <button type="button" class="chip" data-scope="following">${icon("people")}Following</button><button type="button" class="chip" data-scope="community">${icon("globe")}Community</button><button type="button" class="chip" data-scope="clubs">${icon("award")}Clubs</button>
       ${CLUBS.map(([k, n, ic]) => `<button type="button" class="chip" data-scope="club:${k}">${icon(ic)}${esc(n)}</button>`).join("")}</nav>
       <a class="st-post" href="/journey.html#dots">${icon("sparkles")}<span>Post a dot</span></a></div>
     <div class="st-livebox"></div>
@@ -63,12 +63,23 @@ export async function renderStream(C) {
     ? `<div class="st-empty">${icon("people")}<b>Nothing from friends yet</b><p>Follow friends with their friend code on <a href="#/community/friends">Friends</a>, or see <button type="button" class="linkish" data-scope="community">the whole community</button>. Or share your first dot:</p>${firstDot}<a class="btn btn-light lg btn-sm" href="/journey.html#dots"><span>Share your first dot</span></a></div>`
     : `<div class="st-empty">${icon("sparkles")}<b>Be the first dot here</b><p>Every habit starts as just you. Share one and it shows up here:</p>${firstDot}<a class="btn btn-light lg btn-sm" href="/journey.html#dots"><span>Share your first dot</span></a></div>`;
   const draw = () => {
+    if (scope === "clubs") { C.body.querySelectorAll("[data-scope]").forEach((b) => b.closest(".st-scope") && b.setAttribute("aria-pressed", String(b.dataset.scope === scope))); return; }
     const shown = rows.filter((p) => !blocked.has(p.user_id));
     list.innerHTML = shown.length ? shown.map((p) => cardHtml(p)).join("") : empty();
     moreB.hidden = !more;
     C.body.querySelectorAll("[data-scope]").forEach((b) => b.closest(".st-scope") && b.setAttribute("aria-pressed", String(b.dataset.scope === scope)));
   };
+  // every club as a stacked deck of cards, like a wallet: the ones you're in on top; a tap opens one
+  async function clubDeck() {
+    const { data } = await C.db.from("dot_club_members").select("club");
+    const mine = new Set((data || []).map((r) => r.club)), order = [...CLUBS].sort((a, b) => mine.has(b[0]) - mine.has(a[0]));
+    list.innerHTML = `<div class="st-deck" role="list">${order.map(([k, n, ic], i) => `<button type="button" role="listitem" class="st-dcard${mine.has(k) ? " in" : ""}" data-scope="club:${k}" style="--k:${i};--c:${["#5b55f0", "#9a4dcc", "#1f9d68", "#2f7cf6", "#f0643f", "#12a2a8"][i % 6]}">
+      <span class="st-hab">${icon(ic)}</span><span class="st-dtext"><b>${esc(n)}</b><small>${mine.has(k) ? "You're in" : "Join to show on its weekly board"}</small></span>${icon("route")}</button>`).join("")}</div>
+      <p class="sub st-rules">${icon("award")}Clubs count days, not hours, and reset every Monday, so the top is always within reach.</p>`;
+    moreB.hidden = true;
+  }
   async function load(older = false) {
+    if (scope === "clubs") return clubDeck();
     const before = older && rows.length ? rows.at(-1).created_at : null;
     const { data, error } = await C.db.rpc("dot_feed", { p_scope: scope, p_before: before });
     if (error) { list.innerHTML = /dot_feed|schema cache|42883/.test(`${error.code} ${error.message}`) ? `<p class="sub">The dots stream is being switched on. Try again in a few minutes.</p>` : `<p class="sub">${esc(error.message)}</p>`; return; }
