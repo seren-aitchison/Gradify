@@ -1444,3 +1444,5 @@ html.dt-louping, html.dt-louping body { -webkit-user-select: none; user-select: 
 .dt-inline { padding: 2px; margin: -2px; } .dt-inline .dt-btn { flex: none; }
 .dt-kbtn kbd { white-space: nowrap; }
 @media (max-width: 520px) { .dt-kbtn { padding: 10px; } .dt-kbtn kbd { display: none; } }
+/* room under the board so the floating dock never sits on the last card when scrolled to the end */
+body:has(.dt-dock) .dt-board { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
