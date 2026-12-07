@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-adaptation-types",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Adaptations",
+ "title": "Three kinds of adaptation",
+ "caption": "Structural: a polar bear's thick fur and small ears. Behavioural: swallows migrating south for winter. Functional: a camel losing very little water in its urine.",
+ "alt": "Three panels: a white polar bear on ice; a flock of birds with an arrow pointing south; a camel with a hump and a tiny drop beneath it.",
+ "description": [
+  "Structural.",
+  "Behavioural.",
+  "Functional."
+ ],
+ "template": "adaptationTypes",
+ "labels": [
+  "structural",
+  "behavioural",
+  "functional"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three kinds"
+  }
+ ]
+}

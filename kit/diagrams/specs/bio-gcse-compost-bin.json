@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-compost-bin",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Decomposition",
+ "title": "A compost bin",
+ "caption": "Garden waste in a bin with a lid and air holes is kept warm, moist and supplied with oxygen, so it decays quickly into compost used as fertiliser.",
+ "alt": "A green compost bin with a lid, air holes down both sides, layers of leaves and peelings, and dark compost at the bottom; an arrow to compost spread around growing plants.",
+ "description": [
+  "Lid.",
+  "Air holes.",
+  "Garden waste.",
+  "Compost."
+ ],
+ "template": "compostBin",
+ "labels": [
+  "lid",
+  "air holes",
+  "garden waste",
+  "compost"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "optimum",
+   "text": "optimum conditions"
+  }
+ ]
+}

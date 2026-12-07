@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-change-causes",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Environmental change and distribution",
+ "title": "Kinds of environmental change",
+ "caption": "Changes can be seasonal (geese arriving for winter), geographic (cold in the north, warm in the south) or caused by human interaction (forest cleared for crops).",
+ "alt": "Three panels: a flock of birds above W and S symbols with an arrow; three coloured bands labelled cold, mild and warm; a tree beside cut logs and a field.",
+ "description": [
+  "Seasonal.",
+  "Geographic.",
+  "Human interaction."
+ ],
+ "template": "changeCauses",
+ "labels": [
+  "seasonal",
+  "geographic",
+  "human interaction"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three kinds"
+  }
+ ]
+}

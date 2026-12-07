@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-distribution-change",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Environmental change and distribution",
+ "title": "Environmental change and distribution",
+ "caption": "Warming moves the tree line uphill; a drought shrinks a pond and the plants that need wet ground; air pollution such as sulfur dioxide keeps sensitive lichens away from cities.",
+ "alt": "Three panels: a mountain with a dashed old tree line and a higher new one; a pond shrinking inside its old dashed outline; a smoking chimney beside a tree trunk with patches of green lichen.",
+ "description": [
+  "Temperature.",
+  "Water.",
+  "Atmospheric gases."
+ ],
+ "template": "distributionChange",
+ "labels": [
+  "temperature",
+  "availability of water",
+  "atmospheric gases"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three changes"
+  }
+ ]
+}

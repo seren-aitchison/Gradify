@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-food-chain-g",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Food chains and predator–prey cycles",
+ "title": "A food chain",
+ "caption": "Grass (producer) → rabbit (primary consumer) → fox (secondary consumer) → eagle (tertiary consumer). The arrows show the direction biomass and energy move.",
+ "alt": "The sun above a clump of grass, then arrows to a rabbit, a fox and an eagle.",
+ "description": [
+  "Producer.",
+  "Primary consumer.",
+  "Secondary consumer.",
+  "Tertiary consumer."
+ ],
+ "template": "foodChainG",
+ "labels": [
+  "producer",
+  "primary consumer",
+  "secondary consumer",
+  "tertiary consumer"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "four",
+   "text": "four levels"
+  }
+ ]
+}

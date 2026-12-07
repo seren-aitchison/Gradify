@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-79 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **14 strong** (a lesson that very likely teaches it), **43 moderate** (a related lesson, which may teach all or part of it) and **22 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+44 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **6 strong** (a lesson that very likely teaches it), **27 moderate** (a related lesson, which may teach all or part of it) and **11 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -47,25 +47,14 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 4.4 Bioenergetics | 27 | 27 | 0 | 0 | 0 |
 | 4.5 Homeostasis and response | 81 | 81 | 0 | 0 | 0 |
 | 4.6 Inheritance, variation and evolution | 110 | 110 | 0 | 0 | 0 |
-| 4.7 Ecology | 81 | 2 | 14 | 43 | 22 |
+| 4.7 Ecology | 81 | 37 | 6 | 27 | 11 |
 
-### Likely gaps (22)
+### Likely gaps (11)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 4.7.1.1.b | Communities | skill | 65 | u11-01 Introduction to ecology |
-| 4.7.1.1.e | Communities | content | 65 | u08-11 Mineral nutrition |
-| 4.7.1.1.f | Communities | content | 65 | u08-30 Seed formation |
-| 4.7.1.2.b | Abiotic factors | content | 66 | u02-11 Chloroplasts |
-| 4.7.1.3.b | Biotic factors | content | 66 | u11-06 Food chains |
-| 4.7.1.4.c | Adaptations | content | 67 | u03-27 Factors affecting enzyme activity |
-| 4.7.2.1.d | Levels of organisation | content | 67 | u14-18 Data visualisation |
-| 4.7.2.3.b | Decomposition | skill; bio only | 68 | u14-18 Data visualisation |
-| 4.7.2.3.c | Decomposition | content; bio only | 68 | u08-34 Plant biotechnology |
-| 4.7.2.3.d | Decomposition | content; bio only | 68 | u08-18 Cellular respiration in plants |
-| 4.7.2.4.c | Impact of environmental change | content; HT, bio only | 69 | u11-14 Water cycle |
 | 4.7.3.1.c | Biodiversity | content | 69 | u11-21 Biodiversity |
 | 4.7.3.2.a | Waste management | content | 69 | u11-27 Pollution |
 | 4.7.3.3.a | Land use | content | 70 | u11-14 Water cycle |
@@ -78,30 +67,23 @@ Statements no lesson matched well enough. Each needs a reviewer to confirm it's 
 | 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
 | 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (16)
+### Lessons proposed for several statements (9)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
-| u11-06 Food chains | 9 | 0 | 4.7.2.1.a, 4.7.2.1.b, 4.7.2.1.e, 4.7.2.1.f, 4.7.4.1.b, 4.7.4.1.c, 4.7.4.1.d, 4.7.4.1.e, 4.7.4.1.f |
-| u11-09 Trophic levels | 8 | 5 | 4.7.2.1.a, 4.7.4.1.a, 4.7.4.2.a, 4.7.4.2.b, 4.7.4.3.a, 4.7.4.3.c, 4.7.4.3.f, 4.7.4.3.g |
-| u01-17 Graphs and data presentation | 6 | 3 | 4.7.1.1.g, 4.7.1.2.a, 4.7.1.2.c, 4.7.1.3.a, 4.7.1.3.c, 4.7.2.1.g |
+| u11-09 Trophic levels | 7 | 5 | 4.7.4.1.a, 4.7.4.2.a, 4.7.4.2.b, 4.7.4.3.a, 4.7.4.3.c, 4.7.4.3.f, 4.7.4.3.g |
 | u11-08 Energy flow | 6 | 2 | 4.7.4.3.b, 4.7.4.3.c, 4.7.4.3.d, 4.7.4.3.f, 4.7.4.3.g, 4.7.5.2.a |
-| u11-12 Carbon cycle | 4 | 2 | 4.7.2.2.a, 4.7.2.2.c, 4.7.3.3.c, 4.7.3.5.b |
+| u11-06 Food chains | 5 | 0 | 4.7.4.1.b, 4.7.4.1.c, 4.7.4.1.d, 4.7.4.1.e, 4.7.4.1.f |
 | u11-30 Sustainable ecosystems | 4 | 0 | 4.7.5.1.a, 4.7.5.1.b, 4.7.5.1.d, 4.7.5.3.b |
 | u08-34 Plant biotechnology | 3 | 0 | 4.7.5.4.a, 4.7.5.4.b, 4.7.5.4.d |
-| u11-01 Introduction to ecology | 3 | 2 | 4.7.1.1.a, 4.7.1.1.c, 4.7.2.2.a |
 | u11-07 Food webs | 3 | 0 | 4.7.4.1.a, 4.7.5.1.a, 4.7.5.1.b |
 | u11-21 Biodiversity | 3 | 1 | 4.7.3.1.a, 4.7.3.1.b, 4.7.3.6.a |
-| u06-04 Adaptation | 2 | 0 | 4.7.1.4.a, 4.7.1.4.b |
-| u11-11 Nutrient cycles | 2 | 0 | 4.7.2.2.a, 4.7.2.2.b |
-| u11-14 Water cycle | 2 | 0 | 4.7.2.2.c, 4.7.2.2.d |
-| u11-17 Predation | 2 | 0 | 4.7.2.1.f, 4.7.2.1.g |
-| u11-26 Climate change and ecosystems | 2 | 1 | 4.7.2.4.a, 4.7.2.4.b |
+| u11-12 Carbon cycle | 2 | 0 | 4.7.3.3.c, 4.7.3.5.b |
 | u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 
-357 of 479 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+372 of 486 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -501,43 +483,43 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.6.4.e | Classification of living organisms | content | 64 | Provisionally mapped — awaiting verification | none | u15-70 |
 | 4.6.4.f | Classification of living organisms | content | 64 | Provisionally mapped — awaiting verification | moderate | u15-70 |
 | 4.6.4.g | Classification of living organisms | content | 64 | Provisionally mapped — awaiting verification | moderate | u15-70 |
-| 4.7.1.1.a | Communities | skill | 65 | Awaiting verification | strong | u11-01, u01-03, u11-16 |
-| 4.7.1.1.b | Communities | skill | 65 | Awaiting verification | likely gap | none (nearest u11-01) |
-| 4.7.1.1.c | Communities | content | 65 | Awaiting verification | strong | u11-01 |
-| 4.7.1.1.d | Communities | content | 65 | Awaiting verification | moderate | u01-02 |
-| 4.7.1.1.e | Communities | content | 65 | Awaiting verification | likely gap | none (nearest u08-11) |
-| 4.7.1.1.f | Communities | content | 65 | Awaiting verification | likely gap | none (nearest u08-30) |
-| 4.7.1.1.g | Communities | skill | 65 | Awaiting verification | strong | u01-17 |
-| 4.7.1.2.a | Abiotic factors | skill | 66 | Awaiting verification | moderate | u01-17, u11-04 |
-| 4.7.1.2.b | Abiotic factors | content | 66 | Awaiting verification | likely gap | none (nearest u02-11) |
-| 4.7.1.2.c | Abiotic factors | skill | 66 | Awaiting verification | strong | u01-17 |
-| 4.7.1.3.a | Biotic factors | skill | 66 | Awaiting verification | moderate | u01-17 |
-| 4.7.1.3.b | Biotic factors | content | 66 | Awaiting verification | likely gap | none (nearest u11-06) |
-| 4.7.1.3.c | Biotic factors | skill | 66 | Awaiting verification | strong | u01-17 |
-| 4.7.1.4.a | Adaptations | skill | 67 | Awaiting verification | moderate | u06-04 |
-| 4.7.1.4.b | Adaptations | content | 67 | Awaiting verification | moderate | u06-04 |
-| 4.7.1.4.c | Adaptations | content | 67 | Awaiting verification | likely gap | none (nearest u03-27) |
-| 4.7.2.1.a | Levels of organisation | skill | 67 | Awaiting verification | moderate | u11-06, u11-09 |
-| 4.7.2.1.b | Levels of organisation | content | 67 | Awaiting verification | moderate | u11-06 |
-| 4.7.2.1.c | Levels of organisation | content | 67 | Awaiting verification | moderate | u11-02 |
-| 4.7.2.1.d | Levels of organisation | content | 67 | Awaiting verification | likely gap | none (nearest u14-18) |
-| 4.7.2.1.e | Levels of organisation | content | 67 | Awaiting verification | moderate | u11-06 |
-| 4.7.2.1.f | Levels of organisation | content | 67 | Awaiting verification | moderate | u11-17, u11-06 |
-| 4.7.2.1.g | Levels of organisation | skill | 67 | Awaiting verification | moderate | u11-17, u01-17, u14-18 |
+| 4.7.1.1.a | Communities | skill | 65 | Provisionally mapped — awaiting verification | strong | u15-89 |
+| 4.7.1.1.b | Communities | skill | 65 | Provisionally mapped — awaiting verification | none | u15-89 |
+| 4.7.1.1.c | Communities | content | 65 | Provisionally mapped — awaiting verification | strong | u15-89 |
+| 4.7.1.1.d | Communities | content | 65 | Provisionally mapped — awaiting verification | moderate | u15-89 |
+| 4.7.1.1.e | Communities | content | 65 | Provisionally mapped — awaiting verification | none | u15-89 |
+| 4.7.1.1.f | Communities | content | 65 | Provisionally mapped — awaiting verification | none | u15-89 |
+| 4.7.1.1.g | Communities | skill | 65 | Provisionally mapped — awaiting verification | strong | u15-89 |
+| 4.7.1.2.a | Abiotic factors | skill | 66 | Provisionally mapped — awaiting verification | moderate | u15-90 |
+| 4.7.1.2.b | Abiotic factors | content | 66 | Provisionally mapped — awaiting verification | none | u15-90 |
+| 4.7.1.2.c | Abiotic factors | skill | 66 | Provisionally mapped — awaiting verification | strong | u15-90 |
+| 4.7.1.3.a | Biotic factors | skill | 66 | Provisionally mapped — awaiting verification | moderate | u15-90 |
+| 4.7.1.3.b | Biotic factors | content | 66 | Provisionally mapped — awaiting verification | none | u15-90 |
+| 4.7.1.3.c | Biotic factors | skill | 66 | Provisionally mapped — awaiting verification | strong | u15-90 |
+| 4.7.1.4.a | Adaptations | skill | 67 | Provisionally mapped — awaiting verification | moderate | u15-91 |
+| 4.7.1.4.b | Adaptations | content | 67 | Provisionally mapped — awaiting verification | moderate | u15-91 |
+| 4.7.1.4.c | Adaptations | content | 67 | Provisionally mapped — awaiting verification | none | u15-91 |
+| 4.7.2.1.a | Levels of organisation | skill | 67 | Provisionally mapped — awaiting verification | moderate | u15-92 |
+| 4.7.2.1.b | Levels of organisation | content | 67 | Provisionally mapped — awaiting verification | moderate | u15-92 |
+| 4.7.2.1.c | Levels of organisation | content | 67 | Provisionally mapped — awaiting verification | moderate | u15-92 |
+| 4.7.2.1.d | Levels of organisation | content | 67 | Provisionally mapped — awaiting verification | none | u15-92 |
+| 4.7.2.1.e | Levels of organisation | content | 67 | Provisionally mapped — awaiting verification | moderate | u15-92 |
+| 4.7.2.1.f | Levels of organisation | content | 67 | Provisionally mapped — awaiting verification | moderate | u15-92 |
+| 4.7.2.1.g | Levels of organisation | skill | 67 | Provisionally mapped — awaiting verification | moderate | u15-92 |
 | 4.7.2.1.RP9 | Levels of organisation | practical | 67 | Provisionally mapped — awaiting verification | moderate | u15-50 |
-| 4.7.2.2.a | How materials are cycled | skill | 68 | Awaiting verification | strong | u11-12, u11-01, u11-11 |
-| 4.7.2.2.b | How materials are cycled | content | 68 | Awaiting verification | moderate | u11-11 |
-| 4.7.2.2.c | How materials are cycled | content | 68 | Awaiting verification | strong | u11-12, u11-14 |
-| 4.7.2.2.d | How materials are cycled | content | 68 | Awaiting verification | moderate | u11-14 |
-| 4.7.2.2.e | How materials are cycled | skill | 68 | Awaiting verification | moderate | u08-11 |
-| 4.7.2.3.a | Decomposition | skill; bio only | 68 | Awaiting verification | moderate | u03-27 |
-| 4.7.2.3.b | Decomposition | skill; bio only | 68 | Awaiting verification | likely gap | none (nearest u14-18) |
-| 4.7.2.3.c | Decomposition | content; bio only | 68 | Awaiting verification | likely gap | none (nearest u08-34) |
-| 4.7.2.3.d | Decomposition | content; bio only | 68 | Awaiting verification | likely gap | none (nearest u08-18) |
+| 4.7.2.2.a | How materials are cycled | skill | 68 | Provisionally mapped — awaiting verification | strong | u15-93 |
+| 4.7.2.2.b | How materials are cycled | content | 68 | Provisionally mapped — awaiting verification | moderate | u15-93 |
+| 4.7.2.2.c | How materials are cycled | content | 68 | Provisionally mapped — awaiting verification | strong | u15-93 |
+| 4.7.2.2.d | How materials are cycled | content | 68 | Provisionally mapped — awaiting verification | moderate | u15-93 |
+| 4.7.2.2.e | How materials are cycled | skill | 68 | Provisionally mapped — awaiting verification | moderate | u15-93 |
+| 4.7.2.3.a | Decomposition | skill; bio only | 68 | Provisionally mapped — awaiting verification | moderate | u15-94 |
+| 4.7.2.3.b | Decomposition | skill; bio only | 68 | Provisionally mapped — awaiting verification | none | u15-94 |
+| 4.7.2.3.c | Decomposition | content; bio only | 68 | Provisionally mapped — awaiting verification | none | u15-94 |
+| 4.7.2.3.d | Decomposition | content; bio only | 68 | Provisionally mapped — awaiting verification | none | u15-94 |
 | 4.7.2.3.RP10 | Decomposition | practical; bio only | 68 | Provisionally mapped — awaiting verification | moderate | u15-51 |
-| 4.7.2.4.a | Impact of environmental change | skill; HT, bio only | 69 | Awaiting verification | strong | u11-26 |
-| 4.7.2.4.b | Impact of environmental change | content; HT, bio only | 69 | Awaiting verification | moderate | u11-26 |
-| 4.7.2.4.c | Impact of environmental change | content; HT, bio only | 69 | Awaiting verification | likely gap | none (nearest u11-14) |
+| 4.7.2.4.a | Impact of environmental change | skill; HT, bio only | 69 | Provisionally mapped — awaiting verification | strong | u15-95 |
+| 4.7.2.4.b | Impact of environmental change | content; HT, bio only | 69 | Provisionally mapped — awaiting verification | moderate | u15-95 |
+| 4.7.2.4.c | Impact of environmental change | content; HT, bio only | 69 | Provisionally mapped — awaiting verification | none | u15-95 |
 | 4.7.3.1.a | Biodiversity | content | 69 | Awaiting verification | strong | u11-21 |
 | 4.7.3.1.b | Biodiversity | content | 69 | Awaiting verification | moderate | u11-21 |
 | 4.7.3.1.c | Biodiversity | content | 69 | Awaiting verification | likely gap | none (nearest u11-21) |

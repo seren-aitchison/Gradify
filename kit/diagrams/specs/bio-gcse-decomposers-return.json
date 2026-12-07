@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-decomposers-return",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The carbon and water cycles",
+ "title": "Decomposers return materials",
+ "caption": "Microorganisms feed on dead leaves and respire, releasing carbon dioxide into the air for photosynthesis and mineral ions into the soil for plant roots.",
+ "alt": "Dead leaves on the soil with orange microbes and a small fungus; an arrow up to CO₂ and on to a plant's leaves; purple mineral ions in the soil with an arrow to the plant's roots.",
+ "description": [
+  "CO₂ to the air.",
+  "Mineral ions to the soil."
+ ],
+ "template": "decomposersReturn",
+ "labels": [
+  "dead leaves",
+  "microorganisms",
+  "carbon dioxide",
+  "mineral ions"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "two",
+   "text": "two returns"
+  }
+ ]
+}
