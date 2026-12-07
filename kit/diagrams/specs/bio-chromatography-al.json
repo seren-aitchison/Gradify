@@ -1,0 +1,32 @@
+{
+ "id": "bio-chromatography-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 7: chromatography of leaf pigments",
+ "title": "Separating leaf pigments by chromatography",
+ "caption": "AQA's example method: rule a pencil origin 2 cm from the bottom of the paper; crush a leaf disc onto it; hang the paper in a stoppered tube with the solvent below the origin; take it out just before the solvent reaches the top and mark the solvent front at once; then circle the spots and calculate an Rf value for each.",
+ "alt": "Five numbered panels: a strip of paper with a pencil line near the bottom; a leaf with a disc cut out and a green spot on the paper's line; the paper hanging in a tube of solvent below the line; the paper with a dashed blue line at the top and green, light green and yellow spots; the paper with arrows measuring a spot and the solvent front, and the letters Rf.",
+ "description": [
+  "Rule a pencil origin line.",
+  "Crush a leaf disc onto the origin.",
+  "Hang the paper in solvent below the origin.",
+  "Mark the solvent front as soon as you remove it.",
+  "Calculate Rf = spot distance ÷ solvent distance."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_chromatographyAL",
+ "labels": [
+  "origin",
+  "leaf disc",
+  "solvent",
+  "solvent front",
+  "Rf value"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

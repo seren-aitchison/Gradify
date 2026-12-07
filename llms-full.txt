@@ -1725,6 +1725,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Asymptote: A line the graph approaches but never reaches; tan θ has asymptotes at 90°, 270°, … (https://getgradify.com/terms/asymptote/)
 - Atherosclerosis: Build-up of fatty plaques in artery walls (https://getgradify.com/terms/atherosclerosis/)
 - Atomic number: The number of protons in the nucleus of an atom of an element (https://getgradify.com/terms/atomic-number/)
+- ATP synthase: The enzyme in the inner membrane that makes ATP as protons flow through it (https://getgradify.com/terms/atp-synthase/)
 - ATP: Adenosine triphosphate, the cell's energy currency (https://getgradify.com/terms/atp/)
 - Attrition: Wear from tooth-to-tooth contact (https://getgradify.com/terms/attrition/)
 - Automaticity: Performing a behaviour with little conscious thought (https://getgradify.com/terms/automaticity/)

@@ -16474,6 +16474,11 @@
     "course": "chemistry",
     "unit": "u19",
     "lesson": "Thin-layer chromatography"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 7: chromatography of leaf pigments"
    }
   ],
   "renderer": "apparatus",
@@ -16498,6 +16503,11 @@
     "name": "also placed in chemistry: Thin-layer chromatography",
     "ok": true,
     "detail": "kit/courses/chemistry/notes/u19.js"
+   },
+   {
+    "name": "also placed in biology: Required practical 7: chromatography of leaf pigments",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -25810,7 +25820,13 @@
   ],
   "course": "biology",
   "lesson": "Calvin cycle",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The light-independent reaction"
+   }
+  ],
   "renderer": "carbonflow",
   "status": "validated",
   "review": null,
@@ -25823,6 +25839,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: The light-independent reaction",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -28222,7 +28243,13 @@
   ],
   "course": "biology",
   "lesson": "Photosynthesis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Limiting factors and agricultural practices"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -28235,6 +28262,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Limiting factors and agricultural practices",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -29666,7 +29698,18 @@
   ],
   "course": "biology",
   "lesson": "Photosynthesis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The light-dependent reaction"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The light-independent reaction"
+   }
+  ],
   "renderer": "flow",
   "status": "validated",
   "review": null,
@@ -29679,6 +29722,16 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: The light-dependent reaction",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: The light-independent reaction",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -84517,7 +84570,13 @@
   ],
   "course": "biology",
   "lesson": "The rate of photosynthesis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Limiting factors and agricultural practices"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -84530,6 +84589,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Limiting factors and agricultural practices",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -109957,7 +110021,13 @@
   ],
   "course": "biology",
   "lesson": "ATP: hydrolysis and resynthesis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The light-dependent reaction"
+   }
+  ],
   "renderer": "structures",
   "status": "validated",
   "review": null,
@@ -109970,6 +110040,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: The light-dependent reaction",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -113803,6 +113878,474 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-thylakoid-al": {
+  "title": "The light-dependent reaction in the thylakoid membrane",
+  "caption": "Light absorbed by chlorophyll in photosystem II excites electrons, which are lost (photoionisation). They pass along the electron transfer chain, and the energy released moves protons into the thylakoid space. Photolysis of water replaces the lost electrons and adds protons and oxygen. A second photosystem re-excites the electrons, which reduce NADP in the stroma. Protons diffuse back into the stroma through ATP synthase, which makes ATP: chemiosmosis.",
+  "alt": "A horizontal membrane between the stroma above and the thylakoid space below. From left: a green photosystem II hit by a light arrow, with water splitting below it; purple electron carriers with a red arrow carrying H⁺ down across the membrane; a green photosystem I hit by light, with a dashed electron path up to NADP becoming reduced NADP; an orange ATP synthase with a red arrow carrying H⁺ up and ADP + Pi becoming ATP. Red dots of H⁺ crowd the thylakoid space.",
+  "description": [
+   "Chlorophyll absorbs light; electrons are lost (photoionisation).",
+   "Photolysis: water → protons, electrons and oxygen.",
+   "Electrons pass along the electron transfer chain, moving protons into the thylakoid space.",
+   "Electrons reduce NADP in the stroma.",
+   "Protons diffuse back through ATP synthase, which makes ATP."
+  ],
+  "course": "biology",
+  "lesson": "The light-dependent reaction",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 8: dehydrogenase activity in chloroplasts"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The light-dependent reaction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 8: dehydrogenase activity in chloroplasts",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"thylakoidAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the electron transfer chain moves protons into the thylakoid space",
+    "ok": true,
+    "detail": "protonsPumpedOut"
+   },
+   {
+    "name": "protons return through ATP synthase",
+    "ok": true,
+    "detail": "protonsReturnThroughSynthase"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-calvin-al": {
+  "title": "The Calvin cycle",
+  "caption": "In the stroma, carbon dioxide combines with ribulose bisphosphate (RuBP), catalysed by rubisco, forming two molecules of glycerate 3-phosphate (GP). ATP and reduced NADP from the light-dependent reaction reduce GP to triose phosphate. Most triose phosphate is used to regenerate RuBP, which also uses ATP; the rest is converted to useful organic substances.",
+  "alt": "Four panels in a cycle: a five-carbon chain with phosphates meeting one CO₂, labelled rubisco; two three-carbon chains marked ×2; a three-carbon chain with arrows from ATP and reduced NADP; a five-carbon chain marked uses ATP, leading back to the start.",
+  "description": [
+   "Carbon dioxide combines with RuBP, catalysed by rubisco.",
+   "Two molecules of glycerate 3-phosphate (GP) form.",
+   "ATP and reduced NADP reduce GP to triose phosphate.",
+   "Most triose phosphate regenerates RuBP, using ATP."
+  ],
+  "course": "biology",
+  "lesson": "The light-independent reaction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The light-independent reaction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_calvinCycleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the cycle returns to its start",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-greenhouse-co2-al": {
+  "title": "Carbon dioxide in a closed greenhouse over a day (example data)",
+  "caption": "Made-up example data, shaped like the measurements reviewed by Wang and colleagues (2022). At night the crop only respires, so carbon dioxide builds up in the closed greenhouse. After sunrise photosynthesis takes it up faster than respiration releases it, and by midday the concentration inside is well below the outside air. In the daytime, carbon dioxide is then the limiting factor, which is why growers add it.",
+  "alt": "A graph of carbon dioxide concentration in parts per million against time of day from 0 to 24 hours. A solid curve, inside the greenhouse, starts at about 650 at midnight, falls to about 190 at midday and rises back to about 650 at midnight. A dashed flat line, outside air, stays at 420. The solid curve is below the dashed line from about 6 am to 6 pm.",
+  "description": [
+   "At night: respiration only, so carbon dioxide builds up inside.",
+   "In the day: photosynthesis takes up carbon dioxide faster than respiration releases it.",
+   "Around midday the inside concentration falls well below the outside air.",
+   "Made-up example data."
+  ],
+  "course": "biology",
+  "lesson": "Limiting factors and agricultural practices",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Limiting factors and agricultural practices"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "about 190 ppm inside at midday",
+    "ok": true,
+    "detail": "420+230*cos(6.2832*x/24) at 12 = 190; expected 180–200"
+   },
+   {
+    "name": "inside below outside at midday",
+    "ok": true,
+    "detail": "420 > 190"
+   },
+   {
+    "name": "inside above outside at night",
+    "ok": true,
+    "detail": "642.16 > 420"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-chromatography-al": {
+  "title": "Separating leaf pigments by chromatography",
+  "caption": "AQA's example method: rule a pencil origin 2 cm from the bottom of the paper; crush a leaf disc onto it; hang the paper in a stoppered tube with the solvent below the origin; take it out just before the solvent reaches the top and mark the solvent front at once; then circle the spots and calculate an Rf value for each.",
+  "alt": "Five numbered panels: a strip of paper with a pencil line near the bottom; a leaf with a disc cut out and a green spot on the paper's line; the paper hanging in a tube of solvent below the line; the paper with a dashed blue line at the top and green, light green and yellow spots; the paper with arrows measuring a spot and the solvent front, and the letters Rf.",
+  "description": [
+   "Rule a pencil origin line.",
+   "Crush a leaf disc onto the origin.",
+   "Hang the paper in solvent below the origin.",
+   "Mark the solvent front as soon as you remove it.",
+   "Calculate Rf = spot distance ÷ solvent distance."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 7: chromatography of leaf pigments",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 7: chromatography of leaf pigments"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_chromatographyAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-leaf-chromatogram-al": {
+  "title": "Chromatograms of two leaves (example data)",
+  "caption": "Made-up example data. Each lane shows the pigments from one leaf. Spots that match in Rf value are the same pigment. Leaf B has the same yellow and green spots as leaf A, plus an extra spot that leaf A lacks, so the two leaves contain different pigments.",
+  "alt": "A paper chromatogram with two lanes. Lane leaf A has three spots, at Rf 0.18, 0.32 and 0.94. Lane leaf B has four spots, at 0.18, 0.32, 0.55 and 0.94. A pencil origin line runs along the bottom and a solvent front line along the top.",
+  "description": [
+   "Leaf A: spots at Rf 0.18, 0.32 and 0.94.",
+   "Leaf B: the same three spots, plus one at Rf 0.55.",
+   "Spots with the same Rf value are the same pigment.",
+   "Made-up example data."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 7: chromatography of leaf pigments",
+  "also": [],
+  "renderer": "apparatus",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 7: chromatography of leaf pigments"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the baseline is above the solvent, so the spots do not dissolve into it",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every spot lies between the baseline and the solvent front (0 < Rf < 1)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "leaf A and leaf B share a spot at Rf 0.18",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "leaf A and leaf B share a spot at Rf 0.32",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "Rf = 4.4 ÷ 8 = 0.55",
+    "ok": true,
+    "detail": "0.550"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-dcpip-method-al": {
+  "title": "Measuring dehydrogenase activity with DCPIP",
+  "caption": "AQA's example method: blend spinach leaves in cold isolation medium, filter through muslin into a beaker on ice to make a chloroplast suspension, then mix DCPIP with the suspension in a tube near a bright lamp and time how long the colour takes to change from blue-green to green. A faster change means a higher rate of dehydrogenase activity.",
+  "alt": "Four numbered panels: a blender jug of pale blue liquid with leaf pieces; a funnel lined with green muslin over a green-filled beaker on ice cubes; a lamp shining on a blue-green tube as DCPIP is added; a blue-green tube with an arrow to a green tube.",
+  "description": [
+   "Blend spinach in cold isolation medium.",
+   "Filter on ice to make a chloroplast suspension.",
+   "Add DCPIP near a bright lamp and start the timer.",
+   "Time the change from blue-green to green."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 8: dehydrogenase activity in chloroplasts",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 8: dehydrogenase activity in chloroplasts"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_dcpipMethodAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-dcpip-tubes-al": {
+  "title": "The tubes in the DCPIP practical",
+  "caption": "Tube X holds DCPIP and chloroplast suspension in the light, and loses its blue as DCPIP is reduced. Tube A is wrapped in foil and tube B has no chloroplasts: neither changes, so both light and chloroplasts are needed. Tube C has no DCPIP and shows the end colour. Tube Y tests the named factor, ammonium hydroxide; in AQA's trial no end point was timed within 300 seconds.",
+  "alt": "A wide panel of a green tube marked X under a lamp, linked to four panels below: a tube wrapped in grey foil; a blue tube under a lamp; a green tube; a dark green tube under a lamp.",
+  "description": [
+   "Tube X: light, chloroplasts and DCPIP; turns green.",
+   "Tube A: in foil, no light; stays blue-green.",
+   "Tube B: no chloroplasts; stays blue.",
+   "Tube C: no DCPIP; the colour standard.",
+   "Tube Y: the named factor."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 8: dehydrogenase activity in chloroplasts",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 8: dehydrogenase activity in chloroplasts"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_dcpipTubesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }

@@ -11934,6 +11934,364 @@ SUM: Random samples, means and standard deviations describe variation within a s
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.7 "Investigating diversity" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: The Chimpanzee Sequencing and Analysis Consortium (2005) "Initial sequence of the chimpanzee genome and comparison with the human genome", Nature 437 | primary | 2005-09-01 | https://doi.org/10.1038/nature04072
 
+## The light-dependent reaction
+TIER: AI-checked
+S: Photosynthesis begins when light strikes chlorophyll in the membranes of a chloroplast. This lesson explains how that light energy is turned into chemical energy: photoionisation of chlorophyll, the making of ATP by chemiosmosis, the reduction of NADP, and the splitting of water that releases oxygen.
+LV: A level · AS and A level
+O: Describe where the light-dependent reaction happens, and explain photoionisation of chlorophyll
+O: Explain how electron transfer and chemiosmosis produce ATP and reduced NADP in the thylakoid membranes
+O: Describe photolysis of water and the fate of its products
+REQ: aqa-a-level-biology:3.5.1.a @1,2,3
+PRE: ATP: hydrolysis and resynthesis
+H: Light energy and photoionisation @1
+HOOK: Almost every molecule of oxygen you breathe was split from water inside a chloroplast, by light.
+P: Photosynthesis happens in **chloroplasts** in two stages:
+- The **light-dependent reaction** happens in the **thylakoid membranes**. It uses light energy to make **ATP** and **reduced NADP**, and releases **oxygen**.
+- The **light-independent reaction** happens in the **stroma**, the fluid around the thylakoids. It uses the ATP and reduced NADP to turn carbon dioxide into sugars.
+D: bio-photosynthesis-outline
+P: The light-dependent reaction starts with **chlorophyll**, held in **photosystems** in the thylakoid membranes:
+- Chlorophyll **absorbs light**. The energy **excites** electrons in the chlorophyll, raising them to a **higher energy level**.
+- The excited electrons **leave** the chlorophyll. The chlorophyll has lost electrons, so it has become **ionised**. This is **photoionisation**.
+- Some of the energy of these electrons is then **conserved** in two products: **ATP** and **reduced NADP**.
+!: "Light energy is turned straight into ATP." Light first excites electrons in chlorophyll; the energy of those electrons is then used to make ATP and reduced NADP.
+M1@1: What is photoionisation of chlorophyll? | Chlorophyll losing excited electrons after absorbing light | Chlorophyll gaining electrons from carbon dioxide | Chlorophyll splitting into ions in water | Chlorophyll absorbing oxygen released from water | Light excites electrons in chlorophyll, and they leave it, so the chlorophyll is ionised.
+SA1@1: Describe what happens to chlorophyll when it absorbs light. | Light energy excites electrons in the chlorophyll to a higher energy level. The excited electrons leave the chlorophyll, so it is ionised: photoionisation. | Excites electrons ; Higher energy level ; Electrons leave the chlorophyll ; Photoionisation
+K: **Light-dependent reaction**: **thylakoid membranes**; makes **ATP**, **reduced NADP** and **oxygen**. Light **excites** electrons in **chlorophyll**, which **leave** it: **photoionisation**.
+H: Making ATP and reduced NADP @2
+P: The excited electrons pass along an **electron transfer chain**: a series of carrier proteins in the thylakoid membrane.
+- As electrons move from carrier to carrier, they lose energy. Some of this energy is used to move **protons** (H⁺) across the thylakoid membrane, from the stroma **into the thylakoid space**.
+- This builds up a **proton gradient**: a high H⁺ concentration inside the thylakoid, a low one in the stroma.
+- Protons **diffuse back** into the stroma through **ATP synthase**, an enzyme embedded in the membrane. The flow of protons drives ATP synthase to join **ADP and Pi**, making **ATP**.
+- This way of making ATP, using a proton gradient across a membrane, is called **chemiosmosis**: the **chemiosmotic theory**.
+- At the end of the chain, light excites the electrons again in a second photosystem. They are then passed, with a proton, to **NADP**, forming **reduced NADP** in the stroma.
+D: bio-thylakoid-al
+P: The diagram shows each step: **chlorophyll** is photoionised; **photolysis** of water replaces the lost electrons; the **electron transfer chain** sets up the gradient across the **thylakoid membrane**; **ATP synthase** makes ATP; and **reduced NADP** forms in the stroma.
+D: bio-atp-al
+!: "The energy for ATP synthase comes straight from light." ATP synthase is driven by protons diffusing down their gradient; the gradient was set up using energy from excited electrons.
+M2@2: What drives ATP synthase in the thylakoid membrane? | Protons diffusing back into the stroma | Electrons diffusing into the thylakoid space | Oxygen leaving the thylakoid | Light striking the ATP synthase directly | Protons flow down their concentration gradient through ATP synthase, which makes ATP from ADP and Pi.
+SA2@2: Explain how ATP is produced in the light-dependent reaction. | Electrons pass along the electron transfer chain, releasing energy. This energy moves protons into the thylakoid space, making a proton gradient. Protons diffuse back through ATP synthase, which makes ATP. | Electron transfer chain ; Protons moved into the thylakoid space ; Proton gradient ; Protons diffuse back through ATP synthase, which makes ATP
+K: Electrons pass along the **electron transfer chain**; the energy moves **protons** into the **thylakoid space**. Protons diffuse back through **ATP synthase**, making **ATP**: **chemiosmosis**. Electrons finally reduce **NADP**.
+H: Photolysis of water @3
+P: Chlorophyll has lost electrons, so they must be **replaced**. They come from water. In **photolysis**, light energy splits water:
+- 2H₂O → 4H⁺ + 4e⁻ + O₂
+- The **electrons** replace those lost from chlorophyll.
+- The **protons** add to the proton gradient in the thylakoid space, and are used to reduce NADP.
+- The **oxygen** is a by-product. Some is used by the plant in respiration; the rest diffuses out of the leaf.
+!: "The oxygen released in photosynthesis comes from carbon dioxide." It comes from water, split by photolysis in the light-dependent reaction.
+M3@3: Which molecule is the source of the oxygen released by photosynthesis? | Water | Carbon dioxide | Glucose | Reduced NADP | Photolysis splits water into protons, electrons and oxygen.
+SA3@3: Describe photolysis and state what happens to each of its products. | Light energy splits water into protons, electrons and oxygen. The electrons replace those lost by chlorophyll. The protons are used to reduce NADP. The oxygen is used in respiration or diffuses out. | Light splits water ; Electrons replace those lost by chlorophyll ; Protons used to reduce NADP ; Oxygen used in respiration or diffuses out
+K: **Photolysis**: light splits **water** into **protons**, **electrons** and **oxygen**. Electrons **replace** those lost by chlorophyll; protons reduce **NADP**; oxygen is a **by-product**.
+EXAM3#biology-u15-198-e1@1: Describe what happens in photoionisation of chlorophyll, and why it is important. | 3 | Chlorophyll absorbs light, which excites its electrons to a higher energy level. The electrons leave the chlorophyll, so it is ionised. Some energy of these electrons is used to make ATP and reduced NADP. | Light excites electrons ; Electrons leave the chlorophyll ; Energy used to make ATP and reduced NADP | Saying chlorophyll gains electrons ; Saying light makes ATP directly |  | Describe means give the steps. One mark for each point.
+EXAM4#biology-u15-198-e2@2: Explain how the chemiosmotic theory accounts for the production of ATP in the light-dependent reaction. | 4 | Electrons pass along the electron transfer chain in the thylakoid membrane. Energy released moves protons into the thylakoid space, making a proton gradient. Protons diffuse back through ATP synthase. ATP synthase makes ATP from ADP and Pi. | Electrons pass along the electron transfer chain ; Protons moved into the thylakoid space ; Protons diffuse back through ATP synthase ; ATP from ADP and Pi | Saying protons are moved by diffusion into the thylakoid ; Saying ATP synthase is in the stroma |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-198-e3@3: Explain the role of water in the light-dependent reaction. | 3 | Photolysis splits water using light energy. The electrons replace those lost from chlorophyll. The protons are used to reduce NADP, and oxygen is released. | Photolysis splits water ; Electrons replace those lost from chlorophyll ; Protons reduce NADP and oxygen is released | Saying water is split by the light-independent reaction ; Saying the oxygen comes from carbon dioxide |  | Explain means give reasons. One mark for each point.
+EV: established | The light-dependent reactions convert light energy into chemical energy as ATP and NADPH; absorbing a photon excites a chlorophyll electron, which then leaves the reaction centre and must be replaced; electrons travel along an electron transport chain, which moves protons across the thylakoid membrane into the lumen; splitting water adds protons to the lumen and releases electrons and oxygen; ATP synthase uses the electrochemical gradient to make ATP; electrons from photosystem I reduce NADP; about 10 percent of the oxygen is used by mitochondria in the leaf (OpenStax Biology 2e 8.2).
+EV: established | The light-dependent reactions take place in the thylakoid membranes, and the Calvin cycle in the stroma (OpenStax Biology 2e 8.1).
+EV: established | Mark points: less thylakoid membrane or chlorophyll means reduced light absorption, so reduced production of ATP and reduced NADP, and a slower rate of photosynthesis (AQA A-level Biology 7402/1 mark scheme, November 2021, question 05.4).
+T: Photoionisation | Loss of electrons from chlorophyll after they are excited by light
+T: Electron transfer chain | A series of carrier proteins that pass electrons along, releasing energy
+T: Chemiosmosis | Making ATP using a proton gradient across a membrane, as protons diffuse through ATP synthase
+T: ATP synthase | An enzyme in a membrane that makes ATP from ADP and Pi as protons flow through it
+T: Photolysis | The splitting of water by light energy into protons, electrons and oxygen
+Q: Where does the light-dependent reaction happen? | In the thylakoid membranes of the chloroplast.
+Q: What are the products of the light-dependent reaction? | ATP, reduced NADP and oxygen.
+Q: What is photoionisation? | Chlorophyll losing electrons after light excites them.
+Q: Where are protons pumped to in the light-dependent reaction? | Into the thylakoid space.
+Q: What enzyme makes ATP as protons flow through it? | ATP synthase.
+Q: What does photolysis produce? | Protons, electrons and oxygen.
+SUM: Light excites electrons in chlorophyll, which leave it: photoionisation.
+SUM: The electron transfer chain sets up a proton gradient across the thylakoid membrane.
+SUM: Protons flow back through ATP synthase, making ATP; electrons reduce NADP.
+SUM: Photolysis of water replaces the electrons and releases oxygen.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.1 "Photosynthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 8.2 "The Light-Dependent Reactions of Photosynthesis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis
+SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": where the two stages happen | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
+SRC: AQA, A-level Biology 7402/1 mark scheme, November 2021, question 05.4: thylakoid membrane, light absorption and ATP | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
+
+## The light-independent reaction
+TIER: AI-checked
+S: The ATP and reduced NADP made in the thylakoids are used in the stroma to build sugar from carbon dioxide. This lesson explains how the light-independent reaction uses them, steps through the Calvin cycle from RuBP to triose phosphate and back, and counts the carbon atoms to show how sugars are made.
+LV: A level · AS and A level
+O: Explain the roles of ATP and reduced NADP, made in the thylakoids, in the light-independent reaction
+O: Describe the Calvin cycle: fixing carbon dioxide with RuBP, reducing GP to triose phosphate, and regenerating RuBP
+O: Explain how triose phosphate is used to regenerate RuBP and to make useful organic substances
+REQ: aqa-a-level-biology:3.5.1.b @1
+REQ: aqa-a-level-biology:3.5.1.c @2,3
+PRE: The light-dependent reaction
+H: Using ATP and reduced NADP @1
+HOOK: The light-independent reaction doesn't need light directly, yet it stops within moments in the dark, because its supplies run out.
+P: The **light-independent reaction** happens in the **stroma** of the chloroplast. It turns carbon dioxide into a simple sugar, using two products of the light-dependent reaction:
+- **Reduced NADP** provides the **hydrogen**, and electrons, to **reduce** carbon compounds.
+- The **hydrolysis of ATP** provides the extra **energy** needed.
+D: bio-photosynthesis-outline
+P: So the two stages depend on each other. Without light, no new ATP or reduced NADP is made, and the light-independent reaction soon stops. It is called light-independent because light is not used directly in it.
+!: "The light-independent reaction happens at night." It happens in the light, at the same time as the light-dependent reaction; it simply doesn't use light directly, and stops when ATP and reduced NADP run out.
+M1@1: What does reduced NADP provide in the light-independent reaction? | Hydrogen to reduce glycerate 3-phosphate | Energy from the hydrolysis of ATP | Carbon dioxide to combine with RuBP | Oxygen to oxidise triose phosphate | Reduced NADP is a hydrogen carrier: it donates hydrogen to reduce GP to triose phosphate.
+SA1@1: Explain why the light-independent reaction stops soon after a plant is put in the dark. | No light means no light-dependent reaction. So no ATP or reduced NADP is made. These are needed to reduce GP to triose phosphate and to regenerate RuBP. | No light-dependent reaction ; No ATP or reduced NADP ; Needed to reduce GP ; Needed to regenerate RuBP
+K: In the **stroma**, **reduced NADP** supplies **hydrogen** to reduce carbon compounds, and **ATP hydrolysis** supplies **energy**. No light → no ATP or reduced NADP → the reaction stops.
+H: The Calvin cycle @2
+P: The light-independent reaction is a cycle of reactions, the **Calvin cycle**:
+- **Carbon dioxide** combines with **ribulose bisphosphate** (**RuBP**), a 5-carbon compound. The enzyme **rubisco** catalyses this. This fixes carbon dioxide into an organic compound.
+- The 6-carbon product is unstable and splits at once into **two molecules of glycerate 3-phosphate** (**GP**), each with 3 carbons.
+- GP is **reduced** to **triose phosphate** (TP), another 3-carbon compound. This uses **ATP** and **reduced NADP**.
+- Some triose phosphate is used to **regenerate RuBP**, which also uses **ATP**, so the cycle can continue.
+D: bio-calvin-al
+!: "Rubisco joins carbon dioxide to triose phosphate." Rubisco catalyses the reaction of carbon dioxide with RuBP, which forms two molecules of GP.
+M2@2: What is formed when carbon dioxide reacts with RuBP? | Two molecules of glycerate 3-phosphate | One molecule of triose phosphate | One molecule of glucose | Two molecules of reduced NADP | Rubisco catalyses the reaction of CO₂ with RuBP, forming two molecules of GP.
+SA2@2: Describe the Calvin cycle. | Carbon dioxide combines with RuBP, catalysed by rubisco, forming two molecules of GP. ATP and reduced NADP reduce GP to triose phosphate. Some triose phosphate regenerates RuBP, using ATP. | Carbon dioxide combines with RuBP ; Rubisco ; Two molecules of GP ; Reduce GP to triose phosphate ; Regenerates RuBP
+K: **CO₂ + RuBP** (rubisco) → **2 GP**. **ATP** and **reduced NADP** reduce GP → **triose phosphate**. Triose phosphate **regenerates RuBP**, using **ATP**.
+H: Counting the carbons @3
+P: Each turn of the cycle fixes **one** carbon dioxide molecule. Counting the carbon atoms shows why most of the triose phosphate must go back into the cycle:
+- Three turns: 3 CO₂ (3 carbons) combine with 3 RuBP (15 carbons), forming 6 GP (18 carbons), which are reduced to 6 triose phosphate.
+- **Five** triose phosphate (15 carbons) are used to **regenerate** the 3 RuBP.
+- **One** triose phosphate (3 carbons) leaves the cycle. So it takes **six turns** to make enough for one **glucose** molecule (6 carbons).
+D: bio-calvin-cycle
+P: The triose phosphate that leaves the cycle is converted into **useful organic substances**: sugars such as **glucose** and **sucrose**, and from these, the other organic substances the plant needs.
+!: "Every triose phosphate made in the cycle becomes sugar." Five in every six are used to regenerate RuBP; only one in six leaves the cycle.
+M3@3: How many turns of the Calvin cycle are needed to make one glucose molecule? | Six | Three | One | Twelve | Each turn fixes one carbon, and glucose has six carbons.
+SA3@3: Explain why most of the triose phosphate made in the Calvin cycle is not used to make sugars. | Most triose phosphate is used to regenerate RuBP. RuBP is needed to combine with more carbon dioxide, so the cycle can continue. Only one triose phosphate in six leaves the cycle. | Used to regenerate RuBP ; Needed to combine with more carbon dioxide ; Cycle can continue ; One in six leaves the cycle
+K: Each turn fixes **one CO₂**. Of 6 triose phosphate, **5 regenerate RuBP** and **1 leaves** to make **useful organic substances**. **Six turns** make one **glucose**.
+EXAM2#biology-u15-199-e1@1: Explain the roles of ATP and reduced NADP in the light-independent reaction. | 2 | Reduced NADP provides hydrogen to reduce GP to triose phosphate. ATP hydrolysis provides the energy needed. | Reduced NADP provides hydrogen to reduce GP ; ATP provides the energy | Saying ATP provides hydrogen ; Saying reduced NADP is made in the light-independent reaction |  | One mark for each role.
+EXAM4#biology-u15-199-e2@2: Describe how carbon dioxide is converted to triose phosphate in the light-independent reaction. | 4 | Carbon dioxide combines with RuBP. Rubisco catalyses this reaction. Two molecules of GP are formed. GP is reduced to triose phosphate using ATP and reduced NADP. | Carbon dioxide combines with RuBP ; Rubisco catalyses this reaction ; Two molecules of GP formed ; Reduced to triose phosphate using ATP and reduced NADP | Saying carbon dioxide combines with triose phosphate ; Saying GP is oxidised |  | Describe means give the steps in order. One mark for each step.
+EXAM2#biology-u15-199-e3@3: Explain why a plant needs six turns of the Calvin cycle to produce one glucose molecule. | 2 | Each turn fixes one carbon dioxide molecule, so one carbon. Glucose contains six carbons, so six turns are needed. | Each turn fixes one carbon dioxide molecule ; Glucose contains six carbons | Saying each turn makes one glucose ; Saying each turn fixes three carbons |  | Explain means give reasons. One mark for each point.
+EV: established | The light-independent reactions in the stroma use the ATP and NADPH made in the light-dependent reactions; the enzyme RuBisCO catalyses the reaction between CO₂ and RuBP, a five-carbon molecule with two phosphates, forming two molecules of 3-PGA (glycerate 3-phosphate); ATP and NADPH reduce 3-PGA to G3P (triose phosphate); five of every six G3P regenerate RuBP, using more ATP, and one leaves the cycle; one CO₂ is fixed per turn, so three turns make one G3P and six turns make one glucose; G3P can be converted into glucose, sucrose and other sugars (OpenStax Biology 2e 8.3).
+EV: established | Mark points: faster production of ATP and reduced NADP gives a faster light-independent reaction, producing more sugars (AQA A-level Biology 7402/2 specimen mark scheme).
+T: Light-independent reaction | The stage of photosynthesis in the stroma that makes sugars from carbon dioxide, using ATP and reduced NADP
+T: RuBP | Ribulose bisphosphate: the 5-carbon compound that combines with carbon dioxide
+T: Rubisco | The enzyme that catalyses the reaction of carbon dioxide with RuBP
+T: Glycerate 3-phosphate | GP: the 3-carbon compound formed when carbon dioxide combines with RuBP
+T: Triose phosphate | The 3-carbon compound formed when GP is reduced, used to regenerate RuBP and make sugars
+Q: Where does the light-independent reaction happen? | In the stroma of the chloroplast.
+Q: Which enzyme catalyses the reaction of CO₂ with RuBP? | Rubisco.
+Q: What is GP reduced to? | Triose phosphate.
+Q: What provides the hydrogen to reduce GP? | Reduced NADP.
+Q: Of every six triose phosphate, how many regenerate RuBP? | Five.
+Q: How many turns of the cycle make one glucose? | Six.
+SUM: The light-independent reaction uses reduced NADP and ATP from the light-dependent reaction.
+SUM: Rubisco catalyses CO₂ + RuBP → two GP.
+SUM: GP is reduced to triose phosphate; most triose phosphate regenerates RuBP.
+SUM: The rest is made into useful organic substances; six turns make one glucose.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.1 "Photosynthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 8.3 "Using Light Energy to Make Organic Molecules": the Calvin cycle | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules
+SRC: AQA, A-level Biology 7402/2 specimen mark scheme: ATP, reduced NADP and the light-independent reaction | standard | 2015 | https://filestore.aqa.org.uk/resources/biology/AQA-74022-SMS.PDF
+
+## Limiting factors and agricultural practices
+TIER: AI-checked
+S: Light, carbon dioxide and temperature each set an upper limit on how fast a plant can photosynthesise. This lesson explains how each factor acts on the light-dependent or light-independent reaction, how to read limiting-factor graphs, and how to evaluate data on what growers do in greenhouses to raise yields.
+LV: A level · AS and A level
+O: Name the environmental factors that can limit photosynthesis, and explain how each one acts on the two stages
+O: Use graphs to decide which factor is limiting the rate of photosynthesis
+O: Evaluate data on greenhouse practices, such as adding carbon dioxide, heat and light, that raise crop yields
+REQ: aqa-a-level-biology:3.5.1.d @1,2,3
+PRE: The light-independent reaction
+H: Three limiting factors @1
+HOOK: In a sealed greenhouse on a sunny day, a crop can use up so much carbon dioxide that the air inside ends up with less than half the concentration of the air outside.
+P: The rate of photosynthesis depends on several conditions at once. At any moment, the rate is held back by the one that is in shortest supply. This is the **limiting factor**: raising it raises the rate, while raising the others makes no difference. The main environmental limiting factors are:
+- **Light intensity**. Light drives the **light-dependent reaction**. In dim light, little **ATP** and **reduced NADP** are made, so GP is reduced to triose phosphate slowly.
+- **Carbon dioxide concentration**. Carbon dioxide combines with **RuBP** in the **light-independent reaction**. At a low concentration, little GP is made.
+- **Temperature**. The reactions of photosynthesis are catalysed by **enzymes**, such as **rubisco**. At low temperatures the molecules have little kinetic energy, so enzyme-substrate complexes form slowly. Too high a temperature **denatures** the enzymes and the rate falls.
+!: "The factor with the biggest value is the limiting factor." The limiting factor is the one in shortest supply: the one that would raise the rate if you increased it.
+M1@1: Why does the light-independent reaction slow down in dim light? | Less ATP and reduced NADP are made to reduce GP | Rubisco is denatured by the lack of light | Less carbon dioxide diffuses into the leaf | RuBP is broken down faster in the dark | Dim light slows the light-dependent reaction, so less ATP and reduced NADP are available.
+SA1@1: Explain how temperature can limit the rate of photosynthesis. | Photosynthesis involves reactions catalysed by enzymes, such as rubisco. At low temperatures the molecules have little kinetic energy, so enzyme-substrate complexes form slowly. At high temperatures the enzymes denature. | Enzymes ; Rubisco ; Little kinetic energy ; Enzyme-substrate complexes form slowly ; Enzymes denature
+K: The **limiting factor** is the one in shortest supply. **Light intensity** limits ATP and reduced NADP; **carbon dioxide** limits GP formation; **temperature** limits **enzymes** such as **rubisco**.
+H: Reading limiting-factor graphs @2
+P: To find the limiting factor on a graph, look at what happens to the rate when one factor changes:
+- Where the line **rises** as light intensity increases, **light** is the limiting factor.
+- Where the line is **flat**, increasing light has no effect. Another factor, such as carbon dioxide concentration or temperature, is now limiting.
+- If raising carbon dioxide concentration lifts the flat part of the line, then carbon dioxide **was** the limiting factor there.
+D: bio-limiting-factors
+P: You can also reason about what happens inside the Calvin cycle when one factor changes suddenly:
+- If the **light** is turned down, less ATP and reduced NADP are made. GP is still formed from RuBP, but it is reduced to triose phosphate more slowly, so **GP builds up** and **RuBP falls**.
+- If the **carbon dioxide** concentration falls, less RuBP is used to make GP, but RuBP is still regenerated, so **RuBP builds up** and **GP falls**.
+!: "Once a curve levels off, the plant has reached its maximum rate." It has reached the maximum for those conditions; another factor is limiting, and raising that factor can raise the rate further.
+M2@2: A rate of photosynthesis graph against light intensity is flat at high light. What does this show? | A factor other than light is limiting | Light is the limiting factor | The plant's enzymes have been denatured | Photosynthesis has stopped completely | When raising light intensity has no effect, something else, such as carbon dioxide concentration, limits the rate.
+SA2@2: Explain why GP builds up in a chloroplast when the light is turned down. | Less light means less ATP and reduced NADP are made. So GP is reduced to triose phosphate more slowly. GP is still formed from RuBP and carbon dioxide, so it builds up. | Less ATP and reduced NADP ; GP reduced more slowly ; GP still formed from RuBP
+K: A **rising** line: the factor on the x-axis is limiting. A **flat** line: another factor is limiting. Lower **light** → GP **builds up**, RuBP falls. Lower **CO₂** → RuBP **builds up**, GP falls.
+H: Overcoming limiting factors in agriculture @3
+P: Growers use **greenhouses** to control limiting factors and raise yields:
+- **Heating** keeps the temperature near the best for the crop's enzymes.
+- **Artificial lighting** adds light in dull weather or extends the day.
+- **Carbon dioxide enrichment** adds carbon dioxide. A heater that **burns fuel** such as natural gas releases carbon dioxide as well as heat; compressed carbon dioxide can also be piped in.
+D: bio-gcse-greenhouse
+P: Data from greenhouses show why carbon dioxide matters. In a closed greenhouse, the crop takes up carbon dioxide during the day, and the concentration inside the greenhouse can fall to 100 to 250 ppm. The **outside air** is around 350 to 450 ppm, and the best concentration for many crops is about 800 to 1000 ppm. So in the daytime, carbon dioxide is often the limiting factor.
+D: bio-greenhouse-co2-al
+P: When you **evaluate data** on these practices, consider:
+- **How big is the gain?** In one analysis of 73 studies on cucumbers, enriched carbon dioxide raised the rate of photosynthesis by about 56%, but yield by only about 22%.
+- **Do factors interact?** The same analysis found carbon dioxide worked best together with high light intensity and a suitable temperature: raising one factor helps only until another becomes limiting.
+- **Is it worth the cost?** Fuel, lighting and carbon dioxide cost money, and extra carbon dioxide is partly lost to the air outside. A grower adds them only while the extra yield pays for them.
+!: "Adding more carbon dioxide always raises the yield." Above a point, another factor, such as light or temperature, becomes limiting, and extra carbon dioxide costs money without raising yield.
+M3@3: A grower adds carbon dioxide to a greenhouse, but the yield does not rise. What is the most likely reason? | Another factor, such as light, is now limiting | Carbon dioxide is toxic to all crop plants | The plants stop the light-dependent reaction | Rubisco cannot use carbon dioxide from a heater | Once carbon dioxide is no longer the factor in shortest supply, adding more has no effect.
+SA3@3: Suggest why burning natural gas in a greenhouse heater can raise crop yield. | Burning fuel releases heat, so the temperature is nearer the optimum for enzymes. It also releases carbon dioxide, which is often limiting during the day. So the rate of photosynthesis rises. | Releases heat ; Nearer the optimum for enzymes ; Releases carbon dioxide ; Rate of photosynthesis rises
+K: Greenhouses control limiting factors: **heating**, **artificial lighting** and **carbon dioxide enrichment**. When evaluating data, weigh the size of the gain, **interacting factors** and the **cost**.
+EXAM3#biology-u15-200-e1@1: Explain why increasing the carbon dioxide concentration can increase the rate of photosynthesis. | 3 | Carbon dioxide combines with RuBP, catalysed by rubisco. More carbon dioxide means more GP is made. More GP is reduced to triose phosphate, so more sugar is made. | Carbon dioxide combines with RuBP ; More GP is made ; More triose phosphate, so more sugar | Saying carbon dioxide is used in the light-dependent reaction ; Saying carbon dioxide provides energy |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-200-e2@2: Explain why the amount of RuBP in chloroplasts falls when the light is turned off. | 2 | No ATP and reduced NADP were made, so GP was not reduced and RuBP was not regenerated. RuBP was still used up combining with carbon dioxide, so RuBP fell. | RuBP not regenerated ; RuBP still combines with carbon dioxide | Saying RuBP is broken down by light ; Saying carbon dioxide stops entering |  | Explain means give reasons. One mark for each point.
+EXAM4#biology-u15-200-e3@3: A grower is deciding whether to add carbon dioxide to a greenhouse of cucumbers. Evaluate this practice. | 4 | Carbon dioxide is often the limiting factor during the day, as the crop uses it up. Studies show it raises the rate of photosynthesis and yield, but yield rises less than the rate. It works best with high light and a suitable temperature, because another factor can become limiting. Fuel and carbon dioxide cost money, so the extra yield must pay for them. | Carbon dioxide often the limiting factor during the day ; Raises the rate of photosynthesis and yield ; Another factor can become limiting ; Extra yield must pay for the cost | Saying adding more carbon dioxide always raises yield ; Giving only advantages |  | Evaluate means give points for and against, then judge. One mark for each point.
+EV: established | In a closed greenhouse, crop uptake of carbon dioxide can lower the daytime concentration to 100–250 µmol mol⁻¹, below ambient air (350–450) and far below the 800–1000 µmol mol⁻¹ optimal for crop growth; carbon dioxide builds up at night from crop respiration; heating by burning natural gas, coal or biomass supplies carbon dioxide and is widely used; a moderate level of 550–650 is suggested as a balance of cost and environmental protection (Wang et al. 2022, Frontiers in Plant Science 13).
+EV: established | A meta-analysis of 73 studies on cucumbers found elevated carbon dioxide increased net photosynthetic rate by 56.31% and yield by 21.98%, with an optimum of 800–1200 ppm; combining it with high light intensity, a suitable temperature, humidity and fertiliser had a synergistic effect (Liu et al. 2026, Frontiers in Plant Science 17).
+EV: established | Mark points: sucrose in the leaves inhibiting rubisco means less carbon dioxide is fixed into GP, so less light-independent reaction (AQA A-level Biology 7402/3 mark scheme, November 2021, question 06.5).
+T: Limiting factor | The factor in shortest supply, which limits the rate of a process
+T: Carbon dioxide enrichment | Adding carbon dioxide to a greenhouse to raise the rate of photosynthesis
+T: Rubisco | The enzyme that catalyses the reaction of carbon dioxide with RuBP
+Q: What is a limiting factor? | The factor in shortest supply, which holds back the rate.
+Q: Name three environmental factors that limit photosynthesis. | Light intensity, carbon dioxide concentration and temperature.
+Q: On a rate–light graph, what does a flat line show? | A factor other than light is limiting.
+Q: What happens to GP when the light is turned down? | It builds up.
+Q: Give one way a greenhouse heater can raise yield, other than warmth. | Burning fuel releases carbon dioxide.
+Q: Why might adding carbon dioxide not raise yield? | Another factor, such as light, is limiting.
+SUM: The limiting factor is the one in shortest supply.
+SUM: Light limits ATP and reduced NADP; carbon dioxide limits GP formation; temperature limits enzymes.
+SUM: A flat line on a graph means another factor is limiting.
+SUM: Greenhouses add heat, light and carbon dioxide; evaluate the gain, interactions and cost.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.1 "Photosynthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: Wang A, Lv J, Wang J and others, "CO2 enrichment in greenhouse production: Towards a sustainable approach", Frontiers in Plant Science 13 (2022), doi:10.3389/fpls.2022.1029901 | secondary | 2022 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9634482/
+SRC: Liu X, Liu X, Xu Y and others, "Optimizing carbon dioxide enrichment with environmental management to improve photosynthesis, water use efficiency and yield in cucumbers: a meta-analysis study", Frontiers in Plant Science 17 (2026), doi:10.3389/fpls.2026.1826536 | primary | 2026 | https://pmc.ncbi.nlm.nih.gov/articles/PMC13254091/
+SRC: AQA, A-level Biology 7402/3 mark scheme, November 2021, question 06.5: rubisco and fixing carbon dioxide | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74023-MS-NOV21.PDF
+
+## Required practical 7: chromatography of leaf pigments
+TIER: AI-checked
+S: A green leaf holds several pigments, not just one. This lesson takes you through AQA's example method for separating them by paper chromatography, how to calculate and compare Rf values, and how to use chromatograms to compare the pigments in different leaves.
+LV: A level · AS and A level
+O: Describe how to separate the pigments in a leaf by paper chromatography, and explain the reason for each step
+O: Calculate Rf values and explain why different pigments travel different distances
+O: Use chromatograms to compare the pigments in leaves from different plants
+REQ: aqa-a-level-biology:3.5.1.RP7 @1,2,3
+PRE: The light-dependent reaction
+H: The method @1
+HOOK: A green leaf looks a single colour, yet a strip of paper and a few drops of solvent can split its colour into several separate spots.
+P: Plants have more than one photosynthetic pigment. There are two main groups: the **chlorophylls**, such as **chlorophyll a** and **chlorophyll b**, and the **carotenoids**, which are yellow, orange or red. **Chromatography** separates them. In AQA's example method:
+- Rule a **pencil** line 2 cm from the bottom of the chromatography paper. This is the **origin**. Pencil is used because it doesn't dissolve and move with the solvent, as ink would.
+- Cut a **leaf disc** with a cork borer, avoiding the veins and midrib. Crush it onto the centre of the origin with a glass rod, leaving a stain.
+- Hang the paper in a boiling tube containing a little **solvent**, with a bung on top. The end of the paper must dip into the solvent, but the **solvent** must stay **below the origin**, or the pigments would dissolve into the solvent instead of moving up the paper.
+- Leave the tube still. Remove the paper just before the solvent reaches the top, and at once draw a pencil line to mark the **solvent front**.
+- Let the **chromatogram** dry, and draw round each coloured spot in pencil. The spots fade quickly, especially in light, so mark them straight away.
+D: bio-chromatography-al
+P: **Safety.** The solvent in AQA's example is a mixture of propanone and petroleum ether. Both are **highly flammable**, and propanone causes serious eye irritation. So wear **eye protection**, work in a well-ventilated room or fume cupboard, keep the tubes stoppered, and have **no naked flames**.
+!: "The origin can be drawn in pen, as long as it is neat." Ink contains dyes that would dissolve and separate along with the pigments; pencil stays put.
+M1@1: Why must the solvent start below the origin? | So pigments travel up the paper, not into the solvent | So the solvent front can be marked more easily at the end | So the leaf disc stays wet while the paper is drying | So the paper doesn't touch the sides of the boiling tube | If the origin were under the solvent, the pigments would dissolve into it rather than travel up the paper.
+SA1@1: Explain why the origin line is drawn in pencil rather than ink. | Ink contains dyes that dissolve in the solvent. They would move up the paper and separate, mixing with the pigment spots. Pencil does not dissolve, so it stays put. | Ink dissolves in the solvent ; Would separate and mix with the pigment spots ; Pencil does not dissolve
+K: **Pencil origin** 2 cm up; crush a **leaf disc** onto it; hang in **solvent** that stays **below the origin**; mark the **solvent front** at once. **Highly flammable** solvent: eye protection, ventilation, no naked flames.
+H: Rf values @2
+P: Each pigment travels a characteristic distance. To compare spots, calculate the **Rf value**:
+- Rf = distance moved by the pigment from the origin to the centre of the spot ÷ distance moved by the solvent from the origin to the solvent front.
+- Rf is always between 0 and 1, and has no units.
+- For example, if a spot's centre is 4.4 cm from the origin and the solvent front is 8.0 cm from the origin, Rf = 4.4 ÷ 8.0 = 0.55.
+D: bio-leaf-chromatogram-al
+P: Pigments travel different distances because they have different **solubilities** in the solvent and different attraction to the paper. A pigment that is very soluble in the solvent moves far up the paper and has a high Rf value. A pigment that is held more strongly by the paper moves less, so it has a low Rf value. In the same solvent, the same pigment always has the same Rf value.
+!: "Measure to the top of each spot." Measure to the centre of the spot, from the origin, and measure the solvent from the origin too, not from the bottom of the paper.
+M2@2: A spot's centre is 2.4 cm from the origin. The solvent front is 8.0 cm from the origin. What is its Rf? | 0.30 | 0.33 | 3.33 | 5.6 | Rf = 2.4 ÷ 8.0 = 0.30. Both distances are measured from the origin.
+SA2@2: Explain why two pigments from the same leaf have different Rf values. | The pigments have different solubilities in the solvent. They are also attracted to the paper by different amounts. So one moves further up the paper than the other. | Different solubilities in the solvent ; Attracted to the paper by different amounts ; One moves further up the paper
+K: **Rf** = distance to the **centre** of the spot ÷ distance to the **solvent front**, both from the **origin**. Different **solubilities** give different Rf values; the same pigment in the same solvent has the same Rf.
+H: Comparing leaves @3
+P: AQA suggests you investigate the pigments isolated from different leaves: leaves of different colours, or a leaf from a **shade-tolerant** plant and one from a **shade-intolerant** plant. In trials, a red-leaved beet and a spinach leaf were used. Run a chromatogram for each leaf in the same way, then compare:
+- Spots with the **same Rf value** and colour in both lanes are the **same pigment**.
+- A spot in one lane with no match in the other is a pigment only that leaf contains.
+- Plants that grow in the shade have adapted to low light by changing the relative amounts of their chlorophyll pigments, so their chromatograms can differ in the size of the chlorophyll spots.
+P: To make the comparison fair, use the same **solvent**, the same size of **leaf disc**, and the same distance to the solvent front. Rf values let you compare chromatograms even when the solvent ran different distances.
+D: chem-paper-chromatography
+!: "Two spots with the same colour must be the same pigment." Several pigments can look alike; compare the Rf values, measured in the same solvent.
+M3@3: Leaf B has a spot at Rf 0.55 that leaf A lacks. What does this show? | Leaf B contains a pigment that leaf A does not | Leaf A contains more chlorophyll than leaf B | The solvent ran further up chromatogram B | Leaf B was crushed more firmly onto the origin | A spot with no match in the other lane is a pigment found only in that leaf.
+SA3@3: Describe how you would use chromatography to find whether two leaves contain the same pigments. | Run a chromatogram of each leaf with the same solvent. Calculate the Rf value of each spot. Spots with the same Rf value are the same pigment. A spot without a match shows a different pigment. | Same solvent ; Calculate the Rf value ; Same Rf value is the same pigment ; Spot without a match shows a different pigment
+K: Compare leaves with the **same solvent** and the **same size of leaf disc**. **Same Rf** = **same pigment**; an unmatched spot = a pigment only one leaf contains.
+EXAM4#biology-u15-201-e1@1: Describe how you would produce a chromatogram of the pigments in a leaf. | 4 | Draw an origin line in pencil near the bottom of the paper. Crush a leaf disc onto the origin. Stand the paper in solvent, keeping the solvent below the origin. Remove the paper before the solvent reaches the top, and mark the solvent front. | Draw an origin line in pencil ; Crush a leaf disc onto the origin ; Solvent below the origin ; Mark the solvent front | Saying the origin should be under the solvent ; Drawing the origin in ink |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-201-e2@2: Explain why calculating Rf values is better than comparing the distances moved by spots. | 2 | Rf values divide by the distance moved by the solvent. So spots can be compared even if the solvent ran different distances on different chromatograms. | Divide by the distance moved by the solvent ; Compared even if the solvent ran different distances | Saying Rf values have units ; Saying Rf values show how much pigment there is |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-201-e3@3: Suggest one hazard in this practical, and how you would reduce the risk. | 3 | The solvent is highly flammable. So keep the tubes stoppered and have no naked flames. Also wear eye protection, because propanone causes eye irritation. | Solvent is highly flammable ; No naked flames ; Wear eye protection | Saying the leaf is hazardous ; Giving a hazard with no way to reduce it |  | Suggest means apply what you know. One mark for each point.
+EV: established | AQA's example method for required practical 7: rule a pencil origin 2 cm from the bottom of the chromatography paper; cut a leaf disc with a cork borer avoiding veins and midrib; crush it onto the origin with a glass rod; dip the paper in 3 cm³ of solvent in a stoppered boiling tube, keeping the solvent below the origin; remove before the solvent reaches the top and mark the solvent front; draw round the spots; calculate Rf values. The solvent is propanone and petroleum ether, 1 to 9, both highly flammable; propanone causes serious eye irritation; use good ventilation, no naked flames and eye protection; chromatograms fade quickly, especially in light; red-leaved beet and spinach were used in trials (AQA A-level Biology practical handbook, required practical 7).
+EV: established | Chlorophylls and carotenoids are the two major classes of photosynthetic pigments; chlorophyll a and b are found in higher plant chloroplasts; plants that commonly grow in the shade have adapted to low light by changing the relative concentrations of their chlorophyll pigments; chromatography separates pigments by their relative affinities to solid and mobile phases (OpenStax Biology 2e 8.2).
+EV: established | Mark points: draw the origin on the paper in pencil; add the pigment to the origin; solvent below the origin; remove before the solvent reaches the end, or mark the solvent front; pigments that separate differently in two solvents have different solubilities in them (AQA A-level Biology 7402/2 mark scheme, June 2023, questions 01.1 and 01.2).
+T: Chromatography | A method that separates the substances in a mixture as a solvent carries them along paper
+T: Origin | The pencil line where the mixture is placed at the start
+T: Solvent front | The furthest point the solvent reaches up the paper
+T: Rf value | Distance moved by a spot ÷ distance moved by the solvent, both from the origin
+T: Carotenoids | Yellow, orange or red photosynthetic pigments, found with the chlorophylls
+Q: Why is the origin drawn in pencil? | Pencil doesn't dissolve in the solvent.
+Q: Where must the solvent start? | Below the origin.
+Q: What is the Rf formula? | Distance moved by the spot ÷ distance moved by the solvent.
+Q: Why do pigments travel different distances? | Different solubilities in the solvent.
+Q: What do two spots with the same Rf show? | They are the same pigment.
+Q: Why must you mark the spots straight away? | They fade quickly, especially in light.
+SUM: A leaf disc is crushed onto a pencil origin, and solvent carries the pigments up the paper.
+SUM: Keep the solvent below the origin, and mark the solvent front at once.
+SUM: Rf = spot distance ÷ solvent distance; it depends on solubility in the solvent.
+SUM: Same Rf in the same solvent means the same pigment.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.1 "Photosynthesis", required practical 7 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 7 (pigments in leaves) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+SRC: OpenStax, Biology 2e, section 8.2 "The Light-Dependent Reactions of Photosynthesis": photosynthetic pigments | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis
+SRC: AQA, A-level Biology 7402/2 mark scheme, June 2023, questions 01.1 and 01.2: chromatography | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74022-MS-JUN23.PDF
+
+## Required practical 8: dehydrogenase activity in chloroplasts
+TIER: AI-checked
+S: Chloroplasts taken out of a leaf can still release electrons in the light, and a blue dye can show it happening. This lesson takes you through AQA's example method using DCPIP and a chloroplast suspension, explains the purpose of each control tube, and shows how to test whether a named factor speeds up or slows down dehydrogenase activity.
+LV: A level · AS and A level
+O: Describe how to prepare a chloroplast suspension, and explain why the isolation medium is cold
+O: Explain how DCPIP shows dehydrogenase activity, and the purpose of each control tube
+O: Plan how to test a named factor, and process the results as a rate
+REQ: aqa-a-level-biology:3.5.1.RP8 @1,2,3
+PRE: The light-dependent reaction
+H: Making a chloroplast suspension @1
+HOOK: Blend a few spinach leaves and filter the green liquid: the chloroplasts in it can still release electrons when light shines on them, outside any cell.
+P: In AQA's example method, you first separate chloroplasts from spinach leaves:
+- Tear eight spinach leaves into small pieces, leaving out the midrib and leaf stalk. Put them in about 50 cm³ of cold **isolation medium**.
+- **Blend** for about 15 seconds.
+- **Filter** the mixture through three layers of muslin in a funnel, into a small beaker that stands on **ice**. The green filtrate is the **chloroplast suspension**.
+D: bio-dcpip-method-al
+P: The isolation medium is sucrose and potassium chloride dissolved in a **phosphate buffer**, and everything is kept **cold**. Each feature protects the chloroplasts:
+- **Cold** slows down enzymes that would damage the chloroplasts.
+- The sucrose gives the medium the **same water potential** as the chloroplasts, so they don't gain water by osmosis and burst.
+- The **buffer** keeps the pH constant, so the proteins in the chloroplasts are not denatured.
+P: The leaves are left in the light for a few hours before the practical, but must not get too hot.
+!: "The medium is cold so the chloroplasts don't photosynthesise too fast." It is cold to slow down enzymes that would damage the chloroplasts while they are being separated.
+M1@1: Why is sucrose added to the isolation medium? | So chloroplasts don't gain water by osmosis and burst | So the chloroplasts have sugar to use in respiration | So the enzymes in the chloroplasts are slowed down | So the pH of the suspension stays the same | Sucrose gives the medium the same water potential as the chloroplasts.
+SA1@1: Explain why the chloroplast suspension is kept in a cold, buffered solution. | Cold slows down enzymes that would damage the chloroplasts. The buffer keeps the pH constant. So the proteins in the chloroplasts are not denatured. | Cold slows down enzymes ; Damage the chloroplasts ; Buffer keeps the pH constant ; Proteins not denatured
+K: Blend leaves in **cold isolation medium**, then **filter** on **ice**: the **chloroplast suspension**. **Cold** slows damaging enzymes; **same water potential** stops bursting; **buffer** keeps pH constant.
+H: DCPIP and the control tubes @2
+P: **DCPIP** is a blue dye. It goes from **blue to colourless** when it takes up electrons released by chlorophyll, just as NADP does in the light-dependent reaction. The faster the blue disappears, the higher the rate of **dehydrogenase activity**. Because the suspension is green, the mixture looks **blue-green** at first and turns **green** as the blue goes.
+D: bio-thylakoid-al
+P: In AQA's example, all the tubes stand in ice, about 10 cm from a bright lamp:
+- **tube X**: 5 cm³ DCPIP, 1 cm³ water and 1 cm³ chloroplast suspension, in the light. Time how long it takes for all the blue to disappear.
+- **tube A**: the same as X, but wrapped completely in foil. With **no light**, DCPIP is not reduced. This shows that **light** is needed.
+- **tube B**: isolation medium in place of the suspension. With **no chloroplasts**, DCPIP is not reduced. This shows that **chloroplasts** are needed.
+- **tube C**: suspension and water, but no DCPIP. It is a **colour standard**, showing the colour when the change is complete.
+D: bio-dcpip-tubes-al
+P: In AQA's trial, tube A was still blue-green at the end, tube B was still blue, and tube C was green.
+!: "DCPIP turns green when it is reduced." Reduced DCPIP is colourless; the mixture looks green because of the chlorophyll in the suspension.
+M2@2: Tube A is wrapped in foil. What does it show? | That light is needed for DCPIP to be reduced | That chloroplasts are needed for the reaction | What colour the tube is when the change is done | That DCPIP is not affected by the foil itself | With no light, the DCPIP stays blue-green, so light is needed.
+SA2@2: Explain why tube B contains isolation medium instead of chloroplast suspension. | Tube B is a control. Without chloroplasts, DCPIP is not reduced. This shows that the colour change in tube X is caused by the chloroplasts. | Control ; DCPIP is not reduced ; Colour change caused by the chloroplasts
+K: **DCPIP** goes **blue → colourless** as it takes up electrons from chlorophyll. Controls: **tube A** (no light), **tube B** (no chloroplasts). **Tube C** (no DCPIP) is the **colour standard**.
+H: Testing a named factor @3
+P: The **named factor** in AQA's example is **ammonium hydroxide**, which mimics the effect of a weed killer:
+- **tube Y**: 5 cm³ DCPIP, 1 cm³ ammonium hydroxide and 1 cm³ suspension. Time it as for tube X, stopping at 300 seconds if the blue has not gone.
+- Repeat each of X and Y five times, and record the results in a table.
+- In AQA's trial, tube X took a mean of 185 seconds. For tube Y, no time could be recorded within 300 seconds, so ammonium hydroxide slowed the reaction.
+P: To turn a time into a **rate**, calculate **1 ÷ time**. For example, 1 ÷ 185 s = 0.0054 s⁻¹. A shorter time means a higher rate.
+P: Judging the end point by eye is hard. A **colorimeter** gives better results: zero it using tube C, then measure the **absorbance** of each tube after exactly two minutes. Less blue left means a lower absorbance and a higher rate of dehydrogenase activity.
+P: **Safety:** the lamp is very bright, so don't look directly at it, and keep water away from the electrical connections.
+!: "A longer time means a faster reaction." A longer time to lose the blue means a slower rate; rate = 1 ÷ time.
+M3@3: Tube X took 200 seconds to lose its blue colour. What was the rate? | 0.005 s⁻¹ | 0.05 s⁻¹ | 200 s⁻¹ | 2 s⁻¹ | Rate = 1 ÷ time = 1 ÷ 200 = 0.005 per second.
+SA3@3: Suggest why a colorimeter gives more reliable results than judging the colour change by eye. | Judging the end point by eye is hard and subjective. A colorimeter measures absorbance as a number. Measuring every tube after exactly two minutes makes them easy to compare. | End point by eye is hard ; Measures absorbance as a number ; After exactly two minutes
+K: **Named factor** in AQA's example: **ammonium hydroxide**. Repeat, then **rate = 1 ÷ time**. A **colorimeter**, zeroed with tube C, measures **absorbance** after exactly two minutes.
+EXAM3#biology-u15-202-e1@1: Describe how you would prepare a chloroplast suspension from spinach leaves. | 3 | Tear the leaves into cold isolation medium and blend them. Filter the mixture through muslin. Collect the filtrate in a beaker kept on ice. | Blend in cold isolation medium ; Filter through muslin ; Beaker kept on ice | Saying the medium should be warm ; Leaving out filtering |  | Describe means give the steps. One mark for each step.
+EXAM3#biology-u15-202-e2@2: Explain why the blue colour of DCPIP disappears when it is mixed with chloroplast suspension in the light. | 3 | Light excites electrons in chlorophyll, which are released. DCPIP takes up the electrons. So it is reduced and becomes colourless. | Electrons released by chlorophyll ; DCPIP takes up the electrons ; Reduced and becomes colourless | Saying DCPIP turns green when reduced ; Saying DCPIP takes up oxygen |  | Explain means give reasons. One mark for each point.
+EXAM4#biology-u15-202-e3@3: A student timed how long the blue took to disappear with and without ammonium hydroxide. Explain how they should process and present their results. | 4 | Repeat each condition and calculate the mean time. Convert each mean time to a rate using 1 ÷ time. Present the results in a table with units. Compare the rates: a lower rate shows the factor slowed dehydrogenase activity. | Calculate the mean time ; Rate = 1 ÷ time ; Table with units ; Lower rate shows the factor slowed dehydrogenase activity | Saying a longer time is a faster rate ; Leaving out repeats |  | Explain means give reasons. One mark for each point.
+EV: established | AQA's example method for required practical 8: tear eight spinach leaves into about 50 cm³ of cold isolation medium, avoiding midrib and stalk; blend for about 15 s; filter through three layers of muslin into a small beaker on ice to give the chloroplast suspension; tubes in ice, lamp about 10 cm away; tube A, DCPIP, water and suspension wrapped in foil; tube B, DCPIP, water and isolation medium; tube C, water and suspension as a colour standard; tube X, DCPIP, water and suspension, timed from blue-green to green; tube Y, with ammonium hydroxide, recording the colour if no change within 300 s; repeat five times. DCPIP goes from blue to colourless when it takes up electrons released by chlorophyll. Ammonium hydroxide mimics the effect of weed killer. Isolation medium is sucrose and KCl in phosphate buffer, kept cool; leaves left in the light for a few hours beforehand. A colorimeter, zeroed with tube C and read after exactly two minutes, gives better results. Sample results: tube X mean 185 s; tube Y dark green after five minutes; A blue-green, B blue, C green. Caution not to look directly at the very bright light; take care with water next to electrical connections (AQA A-level Biology practical handbook, required practical 8).
+EV: established | Mark points for isolating chloroplasts: blend the leaves and filter; in a cold solution with the same water potential and controlled pH (isotonic, buffered); centrifuge (AQA A-level Biology 7402/1 mark scheme, November 2021, question 05.1).
+T: Chloroplast suspension | A liquid containing chloroplasts separated from leaf cells
+T: Isolation medium | A cold, buffered solution with the same water potential as the organelles, used to separate them
+T: DCPIP | A blue dye that becomes colourless when it takes up electrons
+T: Dehydrogenase | An enzyme that removes hydrogen, and so electrons, from a substance
+T: Colorimeter | An instrument that measures how much light a solution absorbs
+Q: What colour change shows that DCPIP has been reduced? | Blue to colourless.
+Q: Why does the mixture end up green, not colourless? | The chloroplasts in it are green.
+Q: What does the tube wrapped in foil show? | That light is needed.
+Q: What is tube C for? | It is the colour standard for the end point.
+Q: How do you turn a time into a rate? | Calculate 1 ÷ time.
+Q: Why is the isolation medium cold? | To slow enzymes that damage the chloroplasts.
+SUM: A chloroplast suspension is made by blending leaves in cold isolation medium and filtering on ice.
+SUM: DCPIP turns from blue to colourless when it takes up electrons from chlorophyll.
+SUM: Controls with no light and no chloroplasts show both are needed; tube C is the colour standard.
+SUM: Time the change with and without the named factor, and convert to rate = 1 ÷ time.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.1 "Photosynthesis", required practical 8 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 8 (DCPIP and chloroplasts) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+SRC: AQA, A-level Biology 7402/1 mark scheme, November 2021, question 05.1: isolating chloroplasts | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
+
 ## Plant growth factors, IAA and tropisms
 TIER: AI-checked
 S: Plants cannot walk towards light or water, but they can grow towards them. This lesson explains why responding to the environment helps survival, and how a growth factor called IAA bends shoots and roots.

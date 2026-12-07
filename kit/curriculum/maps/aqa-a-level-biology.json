@@ -4274,6 +4274,117 @@
      "published": true
     }
    ]
+  },
+  "3.5.1.a": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "8eab6ddc1b1f273e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-198",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.5.1.b": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "8787c479da43c5e8",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-199",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.5.1.c": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "694fd71c58357606",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-199",
+     "coverage": "full",
+     "objectives": [
+      2,
+      3
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.5.1.d": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "00c528af3edf269c",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-200",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.5.1.RP7": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "5f443035e3c24006",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-201",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.5.1.RP8": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "7976b9b390787d2d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-202",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
+    }
+   ]
   }
  }
 }

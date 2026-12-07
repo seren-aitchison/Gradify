@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 588 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 593 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -215,12 +215,12 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.4.7.b | Investigating diversity | skill | 37 | Awaiting verification | undefined | u15-132 |
 | 3.4.7.c | Investigating diversity | content | 37 | Awaiting verification | undefined | u15-132 |
 | 3.4.7.d | Investigating diversity | content | 37 | Awaiting verification | undefined | u15-132 |
-| 3.5.1.a | Photosynthesis | content | 38 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.1.b | Photosynthesis | content | 38 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.1.c | Photosynthesis | content | 38 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.1.d | Photosynthesis | skill | 38 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.1.RP7 | Photosynthesis | practical | 39 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.1.RP8 | Photosynthesis | practical | 39 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.1.a | Photosynthesis | content | 38 | Awaiting verification | undefined | u15-198 |
+| 3.5.1.b | Photosynthesis | content | 38 | Awaiting verification | undefined | u15-199 |
+| 3.5.1.c | Photosynthesis | content | 38 | Awaiting verification | undefined | u15-199 |
+| 3.5.1.d | Photosynthesis | skill | 38 | Awaiting verification | undefined | u15-200 |
+| 3.5.1.RP7 | Photosynthesis | practical | 39 | Awaiting verification | undefined | u15-201 |
+| 3.5.1.RP8 | Photosynthesis | practical | 39 | Awaiting verification | undefined | u15-202 |
 | 3.5.2.a | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
 | 3.5.2.b | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
 | 3.5.2.c | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |

@@ -1139,5 +1139,48 @@ const chemiosmosis = (kind) => {
 };
 T.thylakoidAL = chemiosmosis("thylakoid");
 T.mitoMembraneAL = chemiosmosis("mito");
+// ------------------------------------------------------------------ A-level 3.5.1: the Calvin cycle
+const carbons = (x, y, n, col, p = 0, r = 6) => G(x, y, Array.from({ length: n }, (_, i) => E((i - (n - 1) / 2) * r * 2.1, 0, r, r, { fill: col, op: 0.45, stroke: C.ink, w: 1 })).join("") + (p ? [-1, 1].slice(0, p).map((sgn) => E(sgn * ((n - 1) / 2 * r * 2.1 + r * 1.9), 0, r * 0.7, r * 0.7, { fill: YELLOW, op: 0.8, stroke: C.ink, w: 0.8 })).join("") : ""));
+Object.assign(ICON, {
+  co2Fixed: () => carbons(-18, -12, 5, GREEN, 2) + carbons(38, -12, 1, GREY) + TX(38, -28, "CO₂", 7) + TX(0, 16, "rubisco", 8, PURPLE),
+  twoGP: () => carbons(0, -10, 3, BLUE, 1) + carbons(0, 12, 3, BLUE, 1) + TX(36, 0, "×2", 8, BLUE),
+  reduceGP: () => carbons(-10, 0, 3, ORANGE, 1) + TX(30, -16, "ATP", 7, RED) + TX(30, 16, "reduced NADP", 7, GREEN) + AR(34, -8, 18, -2, RED, 1.2) + AR(34, 8, 18, 2, GREEN, 1.2),
+  rubpBack: () => carbons(0, -6, 5, GREEN, 2) + TX(0, 16, "uses ATP", 7, RED),
+});
+Object.assign(D, {
+  calvinCycleAL: ["cycle", [["carbon dioxide", "CO₂ combines with RuBP, a 5-carbon compound; the enzyme rubisco catalyses it.", "co2Fixed", "joins RuBP"], ["glycerate 3-phosphate", "Two molecules of GP, each with 3 carbons, form.", "twoGP", "2 × GP"], ["triose phosphate", "ATP and reduced NADP reduce GP to triose phosphate.", "reduceGP", "GP reduced"], ["RuBP", "Most triose phosphate regenerates RuBP, using ATP.", "rubpBack", "regenerated"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.1 RP7: chromatography of leaf pigments
+const chromPaper = (x = 0, y = 0, h = 64) => R(x - 12, y - h / 2, 24, h, { fill: WHITE, stroke: C.ink, w: 1.2 });
+const chromTube = (x = 0, y = 0) => P(`M${x - 18} ${y - 40} L${x - 18} ${y + 30} Q${x - 18} ${y + 42} ${x} ${y + 42} Q${x + 18} ${y + 42} ${x + 18} ${y + 30} L${x + 18} ${y - 40}`, { stroke: C.ink, w: 1.4 }) + R(x - 20, y - 46, 40, 8, { fill: GREY, op: 0.6, stroke: C.ink, w: 1 });
+Object.assign(ICON, {
+  originLine: () => chromPaper(0, 0) + L(-12, 20, 12, 20, C.ink, 1.2) + TX(22, 22, "2 cm", 6.5, C.ink) + P("M28 -6 L22 14", { stroke: GREY, w: 2.4 }),
+  leafDisc: () => E(-18, -4, 16, 10, { fill: LEAF, op: 0.35, stroke: LEAF, w: 1.4 }) + E(-18, -4, 5, 5, { fill: WHITE, stroke: C.ink, w: 1 }) + chromPaper(22, 0) + L(10, 20, 34, 20, C.ink, 1) + E(22, 20, 4, 3, { fill: GREEN }) + L(22, -16, 22, 14, GREY, 3),
+  inSolvent: () => chromTube(0, 0) + R(-16, 22, 32, 14, { fill: BLUE, op: 0.18 }) + chromPaper(0, -4, 60) + L(-12, 16, 12, 16, C.ink, 1) + E(0, 16, 3.5, 2.5, { fill: GREEN }) + TX(42, 30, "solvent", 6.5, BLUE),
+  solventFront: () => chromPaper(0, 0) + L(-12, 20, 12, 20, C.ink, 1) + P("M-12 -24 L12 -24", { stroke: BLUE, w: 1.4, dash: "3 2" }) + E(0, 4, 4, 3, { fill: GREEN }) + E(0, -8, 4, 3, { fill: "#84cc16" }) + E(0, -18, 4, 3, { fill: YELLOW }),
+  rfCalc: () => chromPaper(-14, 0) + L(-26, 20, -2, 20, C.ink, 1) + L(-26, -24, -2, -24, BLUE, 1.2) + E(-14, -4, 4, 3, { fill: GREEN }) + AR(6, 20, 6, -4, C.ink, 1.2) + AR(16, 20, 16, -24, BLUE, 1.2) + TX(30, 2, "Rf", 9, C.ink),
+});
+Object.assign(D, {
+  chromatographyAL: ["steps", [["origin", "Rule a pencil line 2 cm from the bottom of the paper: the origin.", "originLine", "pencil line"], ["leaf disc", "Crush a leaf disc onto the origin with a glass rod.", "leafDisc", "crush onto paper"], ["solvent", "Hang the paper in the solvent, which must stay below the origin.", "inSolvent", "below the origin"], ["solvent front", "Remove the paper just before the solvent reaches the top, and mark the solvent front.", "solventFront", "mark at once"], ["Rf value", "Rf = distance moved by a spot ÷ distance moved by the solvent.", "rfCalc", "spot ÷ solvent"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.1 RP8: DCPIP and chloroplast extracts
+const DCBLUE = "#2563eb", DCBG = "#0d9488";
+const ttube = (x, y, fill, op = 0.55) => R(x - 7, y - 4, 14, 26, { fill, op }) + P(`M${x - 8} ${y - 26} L${x - 8} ${y + 20} Q${x - 8} ${y + 28} ${x} ${y + 28} Q${x + 8} ${y + 28} ${x + 8} ${y + 20} L${x + 8} ${y - 26}`, { stroke: C.ink, w: 1.3 });
+const lamp = (x, y) => P(`M${x - 10} ${y - 6} L${x + 10} ${y - 6} L${x + 6} ${y + 6} L${x - 6} ${y + 6} Z`, { fill: GREY, stroke: C.ink, w: 1 }) + L(x - 8, y + 12, x - 14, y + 20, YELLOW, 1.6) + L(x, y + 12, x, y + 22, YELLOW, 1.6) + L(x + 8, y + 12, x + 14, y + 20, YELLOW, 1.6);
+Object.assign(ICON, {
+  blendCold: () => P("M-22 -24 L-16 26 L16 26 L22 -24 Z", { fill: BLUE, op: 0.12, stroke: C.ink, w: 1.3 }) + E(-6, 4, 7, 4, { fill: LEAF, op: 0.7 }) + E(8, 12, 6, 3.5, { fill: LEAF, op: 0.7 }) + E(2, -8, 6, 3.5, { fill: LEAF, op: 0.7 }),
+  filterIce: () => P("M-20 -26 L20 -26 L4 -4 L4 6 L-4 6 L-4 -4 Z", { fill: WHITE, stroke: C.ink, w: 1.3 }) + P("M-16 -22 L16 -22", { stroke: LEAF, w: 3 }) + R(-14, 10, 28, 20, { fill: LEAF, op: 0.35, stroke: C.ink, w: 1.1 }) + E(-22, 32, 5, 3, { fill: "#e0f2fe", stroke: BLUE, w: 0.8 }) + E(22, 32, 5, 3, { fill: "#e0f2fe", stroke: BLUE, w: 0.8 }),
+  addDcpip: () => lamp(-22, -26) + ttube(8, 0, DCBG) + AR(26, -26, 12, -14, C.ink, 1.2) + TX(30, -32, "DCPIP", 6.5, DCBLUE) + TX(-22, 40, "timer on", 6.5, C.ink),
+  blueToGreen: () => ttube(-16, 0, DCBG) + AR(-4, 0, 6, 0, C.ink, 1.2) + ttube(18, 0, GREEN) + TX(-16, 42, "blue-green", 6.5, DCBG) + TX(18, 42, "green", 6.5, GREEN),
+  dcpipTop: () => lamp(-26, -22) + ttube(0, 0, GREEN) + TX(26, -6, "X", 10, C.ink),
+  tubeFoil: () => R(-10, -28, 20, 58, { fill: GREY, op: 0.7, stroke: C.ink, w: 1.2 }) + TX(0, 42, "stays blue-green", 6.5, DCBG),
+  tubeNoChl: () => lamp(-24, -22) + ttube(0, 0, DCBLUE) + TX(0, 42, "stays blue", 6.5, DCBLUE),
+  tubeStandard: () => ttube(0, 0, GREEN) + TX(0, 42, "colour end point", 6.5, GREEN),
+  tubeInhibitor: () => lamp(-24, -22) + ttube(0, 0, "#166534", 0.7) + TX(0, 42, "no time by 300 s", 6.5, C.ink),
+});
+Object.assign(D, {
+  dcpipMethodAL: ["steps", [["isolation medium", "Blend spinach leaves in cold isolation medium.", "blendCold", "blend, keep cold"], ["chloroplast suspension", "Filter through muslin into a beaker on ice: the chloroplast suspension.", "filterIce", "filter on ice"], ["bright lamp", "Mix DCPIP and suspension in a tube near a bright lamp, and start the timer.", "addDcpip", "start the timer"], ["blue-green", "Time how long it takes to go from blue-green to green, matching tube C.", "blueToGreen", "time to turn green"]]],
+  dcpipTubesAL: ["hub", [["tube X", "DCPIP with chloroplast suspension in the light: the blue disappears as DCPIP is reduced.", "dcpipTop", "turns green"], ["tube A", "No light: wrapped in foil: DCPIP is not reduced, so light is needed.", "tubeFoil", "control"], ["tube B", "No chloroplasts: isolation medium instead: DCPIP is not reduced, so chloroplasts are needed.", "tubeNoChl", "control"], ["tube C", "No DCPIP: suspension and water: shows the colour when the change is complete.", "tubeStandard", "standard"], ["tube Y", "Ammonium hydroxide. In AQA's trial no end point was timed within 300 s, so the factor slowed the reaction.", "tubeInhibitor", "named factor"]]],
+});
 for (const [name, [layout, panels]] of Object.entries(D)) T[`pic_${name}`] = picture(layout, panels);
 export const PICTURES = D;
