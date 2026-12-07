@@ -152,11 +152,14 @@ async function match() {
   }
   // a re-run keeps every answer already paid for (by the point's words), except a partly/not-taught point whose best
   // candidate is a lesson written since: that one is asked again, so the new lesson gets the credit
-  const prev = fs.existsSync(STATE) ? load() : null, old = new Map((prev?.ideas || []).filter((x) => x.verdict?.by === "model").map((x) => [x.key, x.verdict]));
+  const prev = fs.existsSync(STATE) ? load() : null, old = new Map((prev?.ideas || []).filter((x) => x.verdict?.by === "model").map((x) => [x.key, x.verdict])),
+    written = new Set((prev?.ideas || []).filter((x) => x.written).map((x) => x.key));
   let kept = 0;
   for (const x of list) {
     const v = old.get(x.key); if (!v || x.status === "auto" || x.status === "rule") continue;
     if (/[PN]/.test(v.v) && x.cands[0] && !prev.lessons[x.cands[0].id]) continue;
+    // written for since (ship marks a packet's points): ask again, against the extended or new lessons
+    if (/[PN]/.test(v.v) && written.has(x.key)) continue;
     x.verdict = v; kept++;
   }
   if (prev) console.log(`kept ${kept} earlier answers`);
@@ -266,7 +269,9 @@ const PRIORITY = { pearson: 3, ocr: 3, cambridge: 3, eduqas: 2, wjec: 2, ccea: 2
 function plan() {
   const s = load(), work = s.ideas.filter((x) => x.verdict && /[PN]/.test(x.verdict.v)), groups = new Map(), loose = [];
   for (const x of work) {
-    const near = x.verdict.lesson || (x.cands[0]?.share >= 0.15 ? x.cands[0].id : null);
+    // only a point the model said a lesson partly teaches extends that lesson; a not-taught point joins a new topic (a
+    // shared word or two put ECG traces in a fossils lesson)
+    const near = x.verdict.v === "P" ? x.verdict.lesson : null;
     if (!near) { loose.push(x); continue; }
     const g = groups.get(near) || groups.set(near, { target: near, items: [] }).get(near); g.items.push(x);
   }
@@ -347,6 +352,9 @@ function sample(s, id) {
 const BRIEF = (n, draft, api = false) => `Gradify writer packet ${n}. The "board" text is the exam boards' copyright, for reference only: write in Gradify's
 own words, never 8 words in a row from it (the checker refuses it). Match the level and voice of the lessons shown.
 
+0. Fit comes first: add a point to a lesson only if it belongs in that lesson's topic AND level (its LV: line; A-level
+   detail never goes into a GCSE lesson). A point that doesn't fit: leave it out and name it in your reply; it is
+   planned again as its own lesson. Never add a sentence only to satisfy the checker: improve the real content.
 1. EXTEND groups: write ONLY the new lines, as a patch headed "+++ <lesson id>". Usually one new section: an
    "O: <objective>" line (it becomes the next objective number), then "H: <heading> @<that number>" with its P:,
    bullet, D:, M1@n/MS1@n question and closing K: lines, plus any new T: terms, one Q: card, one SUM: line, and REQ:
@@ -548,6 +556,9 @@ async function ship() {
   const t = fs.readFileSync(tf, "utf8"), re = /assert\.equal\(m\.rows\[0\]\.lessons, \d+\); assert\.equal\(m\.lessons\.length, \d+\)/;
   if (SUBJECT === "biology" && re.test(t)) fs.writeFileSync(tf, t.replace(re, `assert.equal(m.rows[0].lessons, ${m.rows[0].lessons}); assert.equal(m.lessons.length, ${m.lessons.length})`));
   for (const [n] of good) fs.writeFileSync(path.join(DIR, `write-${n}.shipped`), new Date().toISOString());
+  // the next match asks these points again, so the lessons just written get the credit (and what a writer left out is planned again)
+  const st = load(), done = new Set(good.flatMap(([n]) => JSON.parse(fs.readFileSync(path.join(DIR, `write-${n}.ids.json`), "utf8"))));
+  for (const x of st.ideas) if (done.has(x.id)) x.written = today(); save(st);
   // commit, then test the commit the way CI does (clean-test.sh runs the whole suite too); print only what failed
   sh("git add -A"); sh(`git commit -q -m "Other boards (${SUBJECT}): ${r.done.length} lessons from packets ${good.map(([n]) => n).join(", ")}"`);
   try { sh("bash scripts/content/clean-test.sh"); console.log("✓ clean-test (CI checks) passed → push, then merge to main"); }
