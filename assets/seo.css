@@ -836,3 +836,6 @@ main.seo .mt-table td.hit { background: var(--fg); color: var(--bg); font-weight
 .mt-pick input { width: 5em; }
 .mt-pick output { font-size: 20px; font-weight: 700; color: var(--fg); }
 @media print { .pt { min-width: 0; } .pt-el { min-height: 40px; } .selftest details { break-inside: avoid; } }
+.mnemonic { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 16px; font-size: 18px; }
+.mnemonic > span { display: inline-flex; flex-direction: column; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; color: var(--fg); }
+.mnemonic .mw { font-size: 18px; } .mnemonic b { font-size: 20px; } .mnemonic small { font-size: 12px; color: var(--mute); }
