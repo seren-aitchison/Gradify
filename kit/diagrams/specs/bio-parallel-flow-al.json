@@ -1,0 +1,93 @@
+{
+ "id": "bio-parallel-flow-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Gas exchange in fish",
+ "title": "If blood and water flowed the same way",
+ "caption": "If blood flowed in the same direction as the water, the two would quickly reach the same oxygen concentration, about half-saturated, and diffusion would stop part-way along the lamella. Illustrative values.",
+ "alt": "Two curves of oxygen saturation against distance: water falls from 100% and blood rises from 0%, and they meet at about 50%.",
+ "description": [
+  "Water's oxygen saturation falls from 100%.",
+  "Blood, flowing the same way, rises from 0%.",
+  "The curves meet at about 50%: there is no gradient left, so diffusion stops.",
+  "So parallel flow would load the blood with far less oxygen than counter-current flow."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   100
+  ],
+  "y": [
+   0,
+   105
+  ]
+ },
+ "ticks": [
+  [
+   20,
+   40,
+   60,
+   80,
+   100
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "distance along lamella",
+  "% saturation with oxygen"
+ ],
+ "curves": [
+  {
+   "expr": "50+50*exp(-x/20)",
+   "colour": "a1",
+   "label": "water",
+   "labelAt": [
+    18,
+    86
+   ]
+  },
+  {
+   "expr": "50-50*exp(-x/20)",
+   "colour": "a2",
+   "dash": "7 5",
+   "label": "blood (flows →)",
+   "labelAt": [
+    18,
+    14
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "50-50*exp(-x/20)",
+   "x": 100,
+   "between": [
+    49,
+    50
+   ],
+   "name": "blood levels off at about 50% saturation"
+  },
+  {
+   "type": "value",
+   "expr": "50+50*exp(-x/20)",
+   "x": 100,
+   "between": [
+    50,
+    51
+   ],
+   "name": "water levels off at about 50%: no gradient remains"
+  }
+ ]
+}

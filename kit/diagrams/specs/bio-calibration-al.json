@@ -1,0 +1,30 @@
+{
+ "id": "bio-calibration-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Diffusion, osmosis and water potential",
+ "title": "Required practical 3: a calibration curve",
+ "caption": "Potato cylinders in sucrose from 0 to 1.0 mol dm⁻³ gain mass in dilute solutions and lose it in concentrated ones. The curve crosses no change in mass at 0.3 mol dm⁻³, so the tissue has the water potential of that solution.",
+ "alt": "Left: six test tubes with increasingly blue sucrose solutions labelled 0.0 to 1.0, each holding a yellow potato cylinder. Right: a graph of percentage change in mass falling from +20 to −26 as concentration rises, crossing zero at 0.3, marked with a red circle and dashed line.",
+ "description": [
+  "Dilution series.",
+  "Potato cylinders.",
+  "Calibration curve.",
+  "No change in mass."
+ ],
+ "template": "calibrationAL",
+ "labels": [
+  "dilution series",
+  "potato cylinders",
+  "calibration curve",
+  "no change in mass"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "crossesAt",
+   "text": "the curve crosses zero at 0.3 mol dm⁻³"
+  }
+ ]
+}

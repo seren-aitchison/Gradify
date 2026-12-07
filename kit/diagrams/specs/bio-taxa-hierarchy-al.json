@@ -1,0 +1,43 @@
+{
+ "id": "bio-taxa-hierarchy-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Species, courtship and phylogenetic classification",
+ "title": "Taxonomic hierarchy for the lion",
+ "caption": "Eight nested taxa from domain Eukarya, kingdom Animalia, phylum Chordata, class Mammalia, order Carnivora, family Felidae and genus Panthera to the species Panthera leo. Each group sits wholly inside the next with no overlap; the tiger shares the genus but not the species.",
+ "alt": "Eight coloured rounded boxes nested inside one another, each labelled with its rank and its name. A lion sits in the innermost box. A tiger sits inside the genus box but outside the species box; a dog is in the order box, a mouse, fish and bird in outer boxes, and a leaf and a cell in the domain box.",
+ "description": [
+  "Domain.",
+  "Kingdom.",
+  "Phylum.",
+  "Class.",
+  "Order.",
+  "Family.",
+  "Genus.",
+  "Species."
+ ],
+ "template": "taxaHierarchyAL",
+ "labels": [
+  "domain",
+  "kingdom",
+  "phylum",
+  "class",
+  "order",
+  "family",
+  "genus",
+  "species"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "eight",
+   "text": "there are eight ranks"
+  },
+  {
+   "type": "fact",
+   "id": "nested",
+   "text": "the groups do not overlap"
+  }
+ ]
+}

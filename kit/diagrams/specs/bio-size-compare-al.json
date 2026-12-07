@@ -1,0 +1,33 @@
+{
+ "id": "bio-size-compare-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Prokaryotic cells and virus particles",
+ "title": "Cells and viruses to scale",
+ "caption": "A eukaryotic cell 20 µm across with a bacterium 2 µm long beside it at the same scale; then the bacterium enlarged ten times, with a virus 100 nm across drawn to the same scale.",
+ "alt": "Left: a large pink animal cell with a scale bar of 20 µm and a tiny teal bacterium in a box beside it. Dashed lines lead to the right panel, where the bacterium is drawn large with a 2 µm scale bar and a tiny blue hexagonal virus near its corner.",
+ "description": [
+  "Eukaryotic cell.",
+  "Prokaryotic cell.",
+  "Virus."
+ ],
+ "template": "sizeCompareAL",
+ "labels": [
+  "eukaryotic cell",
+  "prokaryotic cell",
+  "virus"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "tenTimes",
+   "text": "the eukaryotic cell is ten times longer than the bacterium"
+  },
+  {
+   "type": "fact",
+   "id": "twentyTimes",
+   "text": "the bacterium is twenty times longer than the virus"
+  }
+ ]
+}

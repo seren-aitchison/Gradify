@@ -1940,7 +1940,7 @@ async function renderProgress() {
         <div class="forecast">${forecast.map((n, k) => `<div><span>${n}</span><i style="height:${(n / fmax) * 100}%"></i><em>${k === 0 ? "Today" : fmtDate(Date.now() + k * DAY, { weekday: "short" })}</em></div>`).join("")}</div>
       </article>
     </div>
-    <section class="dt-board" id="lo-dots" data-pane="year" aria-label="Your year in Gradify"></section>
+    <section class="dt-board" id="lo-dots" data-pane="year" aria-label="Your year in Gradify"><div class="dt-skel" aria-hidden="true"><i class="t"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div></section>
     <section class="gj lo-journey" id="lo-journey" aria-label="Level, quests and achievements"><p class="sub">Loading your level, quests and achievements…</p></section>
   </section>`;
   drawMyTree(view, s.acts).catch((e) => console.warn("Tree", e));
@@ -2347,8 +2347,10 @@ async function renderCommunity(arg) {
 routes.community = renderCommunity;
 routes.history = (arg, more, view) => renderHistory(view, { toast });
 // Search (kit/search/view.js): everything in Gradify and everything of the learner's, grouped, filtered and previewed
-routes.search = async (arg, more, view) => (await import("../search/view.js")).renderSearch(view, { store: async () => store, app: location.pathname, site: SITE || null, toast,
+routes.search = async (arg, more, view) => { await (await import("../search/view.js")).renderSearch(view, { store: async () => store, app: location.pathname, site: SITE || null, toast,
   screens: allScreens(SECTIONS, SETTINGS), actions: appActions() });
+  // came from a topic in the stream: one tap back to the club tab you were on
+  try { const b = JSON.parse(sessionStorage.getItem("gradify.back") || "null"); if (b && Date.now() - b.at < 18e5 && /^#\/community\/stream/.test(b.href) && !view.querySelector(".back-chip")) { const a = document.createElement("a"); a.className = "back-chip"; a.href = b.href; a.textContent = `← ${b.label}`; a.addEventListener("click", () => sessionStorage.removeItem("gradify.back")); view.prepend(a); } } catch { /* fine */ } };
 // Import flashcards (kit/app/import-view.js): preview, column matching, duplicates, progress, resume, confirmation
 routes.import = async (arg, more, view) => (await import("./import-view.js")).renderImport(view, { store, toast, site: profile.site || SITE || "Gradify", subject: (await learningContext(profile, {}, { subjectName: subjectOf })).course?.name || "" });
 routes.collections = (arg, more, view) => renderCollections(view, arg, { toast, more, store: async () => store, restorePack });

@@ -21,15 +21,17 @@
 // as separate content; the working scientifically, maths and practical skills sections (5 onwards) are cross-cutting
 // skills, assessed through the content, so they're not mapped to lessons here.
 
-const HEAD = /^(4(?:\.\d+){1,3})\s+(.+)$/;
+// a numbered heading under the subject content's top number: GCSE 8461 and 8462 number it 4, AS and A-level 7401/7402 3
+const headOf = (top) => new RegExp(`^(${top}(?:\\.\\d+){1,3})\\s+(.+)$`);
 const COLUMN = 410;                 // the skills column usually starts at x≈417; each table's header says where exactly
 const DEFAULT_MARGIN = 46;          // Biology 8461: headings and required practicals at x≈43, table content at x≈48 (measured per document in extractAqa)
 const SCOPE = /^(Limited to|This is limited to|Knowledge (and understanding )?(of|is)\b.*\b(not required|restricted to|limited to)|.*\b(is|are) not required\.?$|Students (are not|do not need|will not be) (expected|required|need)|Students should not|No (knowledge|details?) of)/i;
 // "(biology only)", "(chemistry only)", "(physics only)": separate-science content, not in Combined Science: Trilogy
-const flags = (t) => { const only = t.match(/\((biology|chemistry|physics) only\)/i)?.[1]?.toLowerCase(); return { ...(/\(HT only\)/.test(t) ? { higherTier: true } : {}), ...(only ? { [`${only}Only`]: true } : {}) }; };
+// "(A-level only)": in A level 7402 but not AS 7401
+const flags = (t) => { const only = t.match(/\((biology|chemistry|physics) only\)/i)?.[1]?.toLowerCase(); return { ...(/\(HT only\)/.test(t) ? { higherTier: true } : {}), ...(only ? { [`${only}Only`]: true } : {}), ...(/\(A-\s?level only\)/i.test(t) ? { aLevelOnly: true } : {}) }; };
 // "C 6 H 12 O 6" → "C6H12O6": pdftotext sets subscripts apart
 const formulae = (t) => t.replace(/\b((?:[A-Z][a-z]?\d*)*[A-Z][a-z]?) (\d{1,2})(?=[\s,.;)]|$)/g, "$1$2").replace(/\b((?:[A-Z][a-z]?\d+)+) (?=(?:[A-Z][a-z]?\d+)+\b)/g, "$1").replace(/\b((?:[A-Z][a-z]?\d+)+) (?=(?:[A-Z][a-z]?\d+)+\b)/g, "$1").replace(/\b([A-Z][a-z]?\d+) ([A-Z])(?=[\s,.;)]|$)/g, "$1$2").replace(/(\d) (st|nd|rd|th)\b/g, "$1$2").replace(/ ,/g, ",").replace(/ \./g, ".");
-const clean = (t) => formulae(t.replace(/\(HT only\)\s*/g, "").replace(/\((biology|chemistry|physics) only\)\s*/gi, "").replace(/\s+/g, " ").trim());
+const clean = (t) => formulae(t.replace(/\(HT only\)\s*/g, "").replace(/\((biology|chemistry|physics) only\)\s*/gi, "").replace(/\(A-\s?level only\)\s*/gi, "").replace(/\s+/g, " ").trim());
 const tidy = (lines) => lines.join("\n").replace(/•\s*•\s*/g, "• ").replace(/-\n(?=[a-z])/g, "-").replace(/\n•/g, " •").replace(/\n/g, " ").replace(/\s+/g, " ").trim();
 const letter = (i) => (i < 26 ? String.fromCharCode(97 + i) : letter(Math.floor(i / 26) - 1) + String.fromCharCode(97 + (i % 26)));
 const ends = (t) => /[.?!)]$|\.”$|\.’$/.test(t);
@@ -48,7 +50,12 @@ function paragraphs(lines) {
  * Statements from AQA layout pages: { sections: [{ ref, title, page, ...flags }], statements: [...] }.
  * `from`/`to` bound the subject content (the contents pages repeat the headings with page numbers).
  */
-export function extractAqa(pages, { first = "4.1", stop = /^4\.\d+\s+Key ideas\b|^5\s+Scheme/ } = {}) {
+// AS and A level (7401/7402, `split`): content and skills columns share a line often enough that pdftotext joins them
+// into one block, the skills column also holds prose ("Students could use …"), and required practicals sit in the
+// content column. So a block crossing the skills column is split by its words' positions, and the right half kept
+// only for its codes
+export function extractAqa(pages, { first = "4.1", stop = /^4\.\d+\s+Key ideas\b|^5\s+Scheme/, split = false } = {}) {
+  const HEAD = headOf(first.split(".")[0]);
   // headings sit at the page's left margin and table content a little to its right. The margin differs between AQA
   // documents (Biology 8461 at x≈43, Chemistry 8462 at x≈57), so it's measured: the leftmost numbered heading, plus 2
   const lefts = pages.flatMap((pg) => pg.blocks.filter((b) => HEAD.test(b.lines[0] || "") || /^\d+(\.\d+)?$/.test(b.lines[0] || "")).map((b) => b.x));
@@ -83,8 +90,14 @@ export function extractAqa(pages, { first = "4.1", stop = /^4\.\d+\s+Key ideas\b
       }
       if (!on || !sec) continue;
       if (stop.test(b.lines[0])) { on = false; continue; }
+      if (/^(Key )?[Oo]pportunities for/.test(tidy(b.lines))) { col = b.x - 4; continue; }   // this table's skills column (A level: "Opportunities for …")
+      if (split && b.words && b.x < col - 4 && b.x2 > col) {
+        const left = b.words.map((l) => l.filter((w) => w.x < col - 2).map((w) => w.w).join(" ")).filter(Boolean);
+        const right = b.words.map((l) => l.filter((w) => w.x >= col - 2).map((w) => w.w).join(" ")).filter(Boolean);
+        if (left.length && right.length) { body.splice(bi + 1, 0, { x: col, y: b.y, x2: b.x2, y2: b.y2, lines: right }); b.lines = left; b.x2 = col - 2; delete b.words; }
+      }
       const text = tidy(b.lines);
-      if (/^Key opportunities for/.test(text)) { col = b.x - 4; continue; }   // this table's skills column
+      if (/^(Key )?[Oo]pportunities for/.test(text)) { col = b.x - 4; continue; }   // this table's skills column (A level: "Opportunities for …")
       if (/^Content$/.test(text)) continue;
 
       if (b.x < MARGIN) {   // margin text inside a section: required practicals, or a section's introduction
@@ -110,8 +123,13 @@ export function extractAqa(pages, { first = "4.1", stop = /^4\.\d+\s+Key ideas\b
         const raw = tidy(para), t = clean(raw);
         if (!t) continue;
         if (/^This section assumes/.test(t)) { sec.assumes = t; continue; }   // prior knowledge, not a statement
-        if (/^All of these aspects are covered in more detail/.test(t)) { sec.note = t; continue; }   // a cross-reference
+        if (/^All of these aspects are covered in more detail/.test(t) || /^[A-Z][\w ,-]* (is|are) covered in section \d/.test(t)) { sec.note = t; continue; }   // a cross-reference
         // a scope limit belongs to the statement before it
+        // A level: a required practical in the content column, and a bullet that carries on the statement above it
+        const rpIn = split && t.match(/^Required practical (\d+):\s*(.+)$/);
+        if (rpIn) { practicals = +rpIn[1]; add({ ref: `${sec.ref}.RP${rpIn[1]}`, section: sec.ref, kind: "practical", text: rpIn[2], page: pg.page, skills: [], ...secFlags(sec.ref), _y: b.y }); continue; }
+        if (split && last && last.section === sec.ref && last.kind === "practical" && !ends(last.text)) { last.text = `${last.text} ${t}`; continue; }
+        if (split && /^•/.test(t) && last && last.section === sec.ref) { last.text = `${last.text} ${t}`; Object.assign(last, flags(raw)); continue; }
         if (SCOPE.test(t) && last && last.section === sec.ref) { (last.scope ||= []).push(t); continue; }
         // a continuation: the previous statement hadn't finished (a page break, a list, a formula laid out on lines)
         // a bare lead-in ("For example:") whose example AQA prints as an image has no text of its own: it stays with

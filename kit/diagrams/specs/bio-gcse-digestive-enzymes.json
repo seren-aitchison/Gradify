@@ -1,0 +1,41 @@
+{
+ "id": "bio-gcse-digestive-enzymes",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Digestive enzymes and bile",
+ "title": "Three enzymes, three kinds of food molecule",
+ "caption": "Amylase breaks starch, a chain of sugar units, into sugars. Protease breaks a protein, a chain of amino acids, into amino acids. Lipase breaks a lipid into glycerol and three fatty acids.",
+ "alt": "Three rows. Top: a chain of five hexagons, starch, is cut by an enzyme, amylase, into five separate hexagons, sugars. Middle: a chain of five coloured beads, protein, is cut by protease into five separate amino acids. Bottom: a lipid, a glycerol bar with three zigzag fatty acids, is split by lipase into glycerol and three fatty acids.",
+ "description": [
+  "Amylase: starch → sugars.",
+  "Protease: protein → amino acids.",
+  "Lipase: lipid → glycerol + 3 fatty acids."
+ ],
+ "template": "breakdown",
+ "labels": [
+  "starch",
+  "protein",
+  "lipid",
+  "amylase",
+  "protease",
+  "lipase"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "starchToSugars",
+   "text": "every sugar unit in starch becomes one sugar"
+  },
+  {
+   "type": "fact",
+   "id": "proteinToAminoAcids",
+   "text": "every amino acid in the protein is released"
+  },
+  {
+   "type": "fact",
+   "id": "lipidToThree",
+   "text": "a lipid gives one glycerol and three fatty acids"
+  }
+ ]
+}

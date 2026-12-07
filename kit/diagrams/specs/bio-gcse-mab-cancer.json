@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-mab-cancer",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Monoclonal antibodies",
+ "title": "Targeting cancer cells",
+ "caption": "A monoclonal antibody that binds to cancer cells has a toxic drug, a radioactive substance or a chemical that stops cells dividing attached to it. It carries the substance to the cancer cells, so other body cells aren't harmed.",
+ "alt": "Numbered picture panels joined by arrows: 1, toxic drug (joined to the antibody); 2, inject (into the blood); 3, cancer cells (the antibody binds only here); 4, delivers the substance (other cells unharmed).",
+ "description": [
+  "The antibody is joined to a toxic drug, a radioactive substance or a chemical that stops cells dividing.",
+  "The antibody, with its drug, is given to the patient.",
+  "The antibody binds only to cancer cells.",
+  "The drug acts on the cancer cells, and other body cells aren't harmed."
+ ],
+ "template": "pic_mabCancer",
+ "labels": [
+  "toxic drug",
+  "inject",
+  "cancer cells",
+  "delivers the substance"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

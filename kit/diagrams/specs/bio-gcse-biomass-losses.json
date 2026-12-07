@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-biomass-losses",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Pyramids of biomass",
+ "title": "Where the biomass goes",
+ "caption": "Of the grass a cow eats, some is lost in faeces, some as carbon dioxide and water from respiration, some in urine; only about 10% becomes new tissue.",
+ "alt": "A cow next to grass marked 100%. Arrows lead up for carbon dioxide and water, down to faeces and urine, and a thick green arrow to a box reading about 10%.",
+ "description": [
+  "Faeces.",
+  "Respiration.",
+  "Urine.",
+  "New tissue."
+ ],
+ "template": "biomassLosses",
+ "labels": [
+  "faeces",
+  "respiration",
+  "urine",
+  "new tissue"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "tenPercent",
+   "text": "about 10%"
+  }
+ ]
+}

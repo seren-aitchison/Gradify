@@ -120,7 +120,7 @@ export async function mountJourney(root, { embedded = false, store = null, dotsE
       </section>
       ${steps.length ? `<section class="gj-next" aria-label="What to do next">${steps.slice(0, 2).map((x) => `<a class="gj-card gj-step ${x.kind}" href="${x.lesson ? href(x.lesson.course, x.lesson.id) : x.unit ? `${COURSES[x.unit.course]}#/quiz/${x.unit.id}` : "#challenge"}"><span class="gj-label">${{ return: "Gently back", recover: "Recover", next: "Next", stretch: "Stretch", continue: "Continue" }[x.kind]}</span><b>${esc(x.title)}</b><span class="gj-sub">${esc(x.text)}</span></a>`).join("")}</section>` : ""}
       <section class="hb-board" id="habits" aria-label="Your habits"></section>
-      ${dotsEl ? "" : `<section class="dt-board" id="dots" aria-label="Your year in Gradify"></section>`}
+      ${dotsEl ? "" : `<section class="dt-board" id="dots" aria-label="Your year in Gradify"><div class="dt-skel" aria-hidden="true"><i class="t"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div></section>`}
       <div class="gj-cols">
         <div>
           ${questsHtml("Today's quests", Q.filter((q) => q.kind === "daily"))}
@@ -150,7 +150,7 @@ export async function mountJourney(root, { embedded = false, store = null, dotsE
         practise: { label: "Answer questions", href: studied ? `${base}#/target/m5_fmixed_sstudied` : `${base}#/home` }, goal: { label: "Keep going", href: `${base}#/home` } }[id];
     } });
     // Your year in Gradify: the same events a day at a time, plus what the learner logs, with share cards (kit/game/dots-view.js)
-    mountDots(dotsEl || root.querySelector("#dots"), { events: s.events, courses });
+    mountDots(dotsEl || root.querySelector("#dots"), { events: s.events, courses, dock: !embedded });
     root.querySelector("[data-goal]")?.addEventListener("change", (e) => { game = { ...game, goal: Number(e.target.value) }; write(GAME_KEY, game); paint(); });
     root.querySelectorAll("[data-claim]").forEach((b) => b.addEventListener("click", () => { const q = Q.find((x) => x.key === b.dataset.claim); if (q) pay(q, q.title); }));
     paintChallenge(s);
@@ -167,7 +167,7 @@ export async function mountJourney(root, { embedded = false, store = null, dotsE
   const badge = (a) => `<span class="gj-badge ${a.tier} ${a.done ? "on" : ""}">${ic(a.icon)}</span>`;
   function groups(A) {
     const by = new Map(); for (const a of A) (by.get(a.group) || by.set(a.group, []).get(a.group)).push(a);
-    return [...by].map(([g, list]) => `<h3>${esc(g)}</h3><ul class="gj-achs">${list.map((a) => `<li class="${a.done ? "on" : ""}" title="${esc(a.d)}">${badge(a)}<b>${esc(a.name)}</b><span class="gj-sub">${esc(a.d)}</span>${a.done ? `<span class="gj-sub">Unlocked${a.xp ? ` · +${a.xp} XP` : ""}</span>` : `<div class="gj-bar"><i style="width:${(100 * a.n) / a.of}%"></i></div><span class="gj-sub">${fmt(a.n)} / ${fmt(a.of)}</span>`}</li>`).join("")}</ul>`).join("");
+    return [...by].map(([g, list]) => `<h3>${esc(g)}</h3><ul class="gj-achs">${list.map((a) => `<li class="${a.done ? "on" : ""}" title="${esc(a.d)}">${badge(a)}<b>${esc(a.name)}</b><span class="gj-sub">${esc(a.d)}</span>${a.done ? `<span class="gj-sub">Unlocked${a.xp ? ` · +${a.xp} XP` : ""}</span>` : `<div class="gj-bar"><i style="width:${(100 * a.n) / a.of}%"></i></div><span class="gj-sub">${a.of === 1 ? "Not yet: one to go" : a.n ? `${fmt(a.n)} of ${fmt(a.of)}` : `Not started · ${fmt(a.of)} to go`}</span>`}</li>`).join("")}</ul>`).join("");
   }
   function calendar(cal, rest) {
     const today = new Date(); today.setHours(0, 0, 0, 0);

@@ -106,20 +106,22 @@ export const TOOLS = [
     ],
   },
   {
-    slug: "final-grade-calculator", name: "Final exam grade calculator", line: "The mark you need on the final to hit your target.",
-    title: "Final Exam Grade Calculator: What Do I Need on My Final? · Gradify",
-    description: "Free final grade calculator: enter your current grade, how much the final is worth and your target, and see exactly what you need to score on the final exam.",
+    slug: "final-grade-calculator", updated: "2026-12-06", lang: "en-US", name: "Final exam grade calculator", line: "The score you need on the final to hit your target.",
+    title: "What Do I Need on My Final? Final Grade Calculator · Gradify",
+    description: "What do you need on your final to keep an A, get a B or pass? Enter your current grade and the final's weight to see the score you need for each letter grade. Free.",
     body: () => `<h1>What do I need on my final exam?</h1>
-    <p class="answer">Enter your current grade, the final's weight and the grade you want. The mark you need is (target − current × (1 − weight)) ÷ weight.</p>
+    <p class="answer">Enter your current grade, how much the final is worth and the grade you want. You'll see the score you need on the final, and what you need for an A, B, C or D. The formula is (target − current × (1 − weight)) ÷ weight.</p>
     <div class="tool" data-tool="needed">
       <div class="grid"><div><label for="current">Current grade %</label><input id="current" name="current" type="number" min="0" max="100" step="0.1" value="65" inputmode="decimal"></div><div><label for="weight">Final exam weight %</label><input id="weight" name="weight" type="number" min="1" max="100" step="1" value="40" inputmode="numeric"></div><div><label for="target">Target overall %</label><input id="target" name="target" type="number" min="0" max="100" step="0.1" value="70" inputmode="decimal"></div></div>
       <div class="result" role="status" aria-live="polite"></div>
     </div>
     <h2>Worked example</h2>
     <p>You have 65% going into a final worth 40%, and you want 70% overall. (70 − 65 × 0.6) ÷ 0.4 = (70 − 39) ÷ 0.4 = <b>77.5%</b>.</p>
-    <h2>Got a high number? Plan the revision, not the panic</h2>
-    <p>The fastest way to raise an exam mark is to test yourself rather than re-read. Turn your lecture notes into flashcards, revise them with <a href="/glossary/spaced-repetition/">spaced repetition</a>, and do past papers under timed conditions in the final week. <a href="/guides/active-recall/">Our active recall guide</a> shows how.</p>`,
-    faq: [["How do I calculate what I need on my final?", "Subtract your current grade multiplied by the share of the course already done from your target, then divide by the final's weight. With 65% so far, a 40% final and a 70% target: (70 − 65 × 0.6) ÷ 0.4 = 77.5%."], ["What if I need more than 100%?", "Then the target can't be reached through the final alone. Ask whether any coursework can still be resubmitted or improved, and aim for the highest grade that is reachable."]],
+    <h2>Where to find your numbers</h2>
+    <p>Your current grade is in your school's gradebook (Canvas, Blackboard, PowerSchool or similar). The final's weight is in the syllabus, often in a grading breakdown table. If the gradebook total already includes the final as a zero, use the grade before the final instead. If your class uses points rather than percentages, divide the final's points by the course's total points for its weight.</p>
+    <h2>Got a high number? Plan your studying, not the panic</h2>
+    <p>The fastest way to raise an exam score is to test yourself rather than reread. Turn your lecture notes into flashcards, review them with <a href="/glossary/spaced-repetition/">spaced repetition</a>, and do past papers under timed conditions in the final week. <a href="/guides/active-recall/">Our active recall guide</a> shows how.</p>`,
+    faq: [["How do I calculate what I need on my final?", "Subtract your current grade multiplied by the share of the course already done from your target, then divide by the final's weight. With 65% so far, a 40% final and a 70% target: (70 − 65 × 0.6) ÷ 0.4 = 77.5%."], ["What do I need on my final to pass?", "Put your passing grade (often 60% for a D, or 70% for a C if your program needs one) as the target. The table under the result shows A, B, C and D at once. With 65% so far and a 40% final, you need 52.5% for a D."], ["What do I need on my final to keep an A?", "Set the target to your class's A cut-off, usually 90%. With a 93% average and a 25% final, you need 81% on the final to stay at 90% overall."], ["What if I need more than 100%?", "Then the target can't be reached through the final alone. Ask whether any assignments can still be resubmitted or improved, and aim for the highest grade that is reachable."]],
   },
   {
     slug: "weighted-grade-calculator", name: "Weighted grade calculator", line: "Your module average from assessments of different weights.",
@@ -133,16 +135,23 @@ export const TOOLS = [
     faq: [["How do weighted grades work?", "Each assessment counts in proportion to its weight. A 50% exam affects your grade five times as much as a 10% quiz, so multiply each score by its weight, add them up and divide by the total weight."]],
   },
   {
-    slug: "gpa-calculator", name: "GPA calculator (4.0 scale)", line: "Your grade point average from letter grades and credits.",
-    title: "GPA Calculator (4.0 Scale) for College and University · Gradify",
-    description: "Free GPA calculator on the US 4.0 scale: add each course's letter grade and credit hours to get your semester or cumulative GPA.",
-    body: () => `<h1>GPA calculator</h1>
-    <p class="answer">Choose each course's letter grade and credit hours. Your GPA is the total of grade points × credits, divided by total credits, on the standard 4.0 scale.</p>
-    <div class="tool" data-tool="gpa"><div class="rows"></div><div class="actions"><button type="button" class="ghost" data-add>Add a course</button></div><div class="result" role="status" aria-live="polite"></div></div>
+    slug: "gpa-calculator", updated: "2026-12-06", lang: "en-US", name: "GPA calculator (4.0 scale)", line: "Semester, cumulative, weighted and unweighted GPA from letter grades and credits.",
+    title: "GPA Calculator: Weighted, Unweighted and Cumulative · Gradify",
+    description: "Free GPA calculator on the 4.0 scale: add letter grades and credit hours for your semester GPA, mark honors and AP classes for weighted GPA, and add your transcript for cumulative GPA.",
+    body: () => `<h1>GPA calculator: semester, cumulative, weighted and unweighted</h1>
+    <p class="answer">Choose each course's letter grade, credit hours and level. Your semester GPA is the total of grade points × credits, divided by total credits, on the 4.0 scale. Mark honors or AP classes to see your weighted GPA too, and add the GPA and credits on your transcript to see your new cumulative GPA.</p>
+    <div class="tool" data-tool="gpa"><div class="rows"></div><div class="actions"><button type="button" class="ghost" data-add>Add a course</button></div>
+      <div class="grid"><div><label for="aplus">An A+ counts as</label><select id="aplus" name="aplus"><option value="4">4.0 (most schools)</option><option value="4.3">4.3</option></select></div><div><label for="prevGpa">GPA so far (optional)</label><input id="prevGpa" name="prevGpa" type="number" min="0" max="5" step="0.01" inputmode="decimal" placeholder="e.g. 3.42"></div><div><label for="prevCredits">Credits so far</label><input id="prevCredits" name="prevCredits" type="number" min="0" step="0.5" inputmode="decimal" placeholder="e.g. 45"></div><div><label for="prevKind">That GPA is</label><select id="prevKind" name="prevKind"><option value="unweighted">Unweighted</option><option value="weighted">Weighted</option></select></div></div>
+      <div class="result" role="status" aria-live="polite"></div></div>
     <h2>The 4.0 scale</h2>
     <div class="scroll"><table><thead><tr><th>Grade</th><th>Points</th><th>Grade</th><th>Points</th></tr></thead><tbody><tr><td>A / A+</td><td>4.0</td><td>C+</td><td>2.3</td></tr><tr><td>A−</td><td>3.7</td><td>C</td><td>2.0</td></tr><tr><td>B+</td><td>3.3</td><td>C−</td><td>1.7</td></tr><tr><td>B</td><td>3.0</td><td>D+ / D / D−</td><td>1.3 / 1.0 / 0.7</td></tr><tr><td>B−</td><td>2.7</td><td>F</td><td>0</td></tr></tbody></table></div>
-    <p>Some colleges give an A+ 4.3; check your registrar's scale.</p>`,
-    faq: [["How is GPA calculated?", "Multiply each course's grade points by its credit hours, add those up, and divide by your total credit hours. A (4.0) in a 3-credit course and B (3.0) in a 4-credit course gives (12 + 12) ÷ 7 = 3.43."]],
+    <p>Some colleges give an A+ 4.3; choose that above if yours does, and check your registrar's scale.</p>
+    <h2>Weighted and unweighted GPA</h2>
+    <p>An unweighted GPA treats every class the same, on the 4.0 scale. A weighted GPA adds points for harder classes. The most common rule, used here, adds 0.5 for an honors class and 1.0 for AP, IB or dual-enrollment classes, so an A in an AP class counts as 5.0. Many high schools follow this, but not all: some add nothing, some cap the bonus, and most colleges recalculate GPA their own way when you apply. Your school's handbook has its own rule.</p>
+    <h2>Cumulative GPA</h2>
+    <p>Your cumulative GPA covers every graded credit so far. Multiply your current GPA by the credits it covers, add this semester's grade points, and divide by all the credits together. One semester moves a long record less than a short one: a 4.0 semester of 15 credits lifts a 3.0 GPA over 45 credits to 3.25, but a 3.0 over 15 credits to 3.5.</p>
+    <p>Wondering where your number stands? See <a href="/what-is-a-good-gpa/">what counts as a good GPA</a>.</p>`,
+    faq: [["How is GPA calculated?", "Multiply each course's grade points by its credit hours, add those up, and divide by your total credit hours. A (4.0) in a 3-credit course and B (3.0) in a 4-credit course gives (12 + 12) ÷ 7 = 3.43."], ["What is the difference between weighted and unweighted GPA?", "Unweighted GPA uses the 4.0 scale for every class. Weighted GPA adds points for harder classes, usually 0.5 for honors and 1.0 for AP or IB, so it can go above 4.0. Schools set their own weighting rules."], ["How do I calculate my cumulative GPA?", "Multiply your current GPA by the credits it covers, add this semester's grade points (each grade's points × its credits), and divide by the total credits. A 3.0 over 45 credits plus a 4.0 semester of 15 credits gives (135 + 60) ÷ 60 = 3.25."]],
   },
   {
     slug: "exam-countdown", name: "Exam countdown and revision hours", line: "Days to go, real study hours left, and a story card to share.",
@@ -187,7 +196,7 @@ export function toolPages() {
     const ex = ` data-example='${JSON.stringify(t.example).replace(/'/g, "&#39;")}'`;
     const body = t.body().replace(/(<div class="tool" data-tool="[a-z]+")/, `<p class="tool-tools no-print"><button type="button" class="mini" data-pin>☆ Pin this tool</button> <button type="button" class="mini" data-focus>Focus mode</button> <span class="best">${esc(t.best)}</span></p>\n    $1${ex}`)
       .replace(/(<h2>Worked example<\/h2>\s*<p>[\s\S]*?<\/p>)/, '$1<p class="no-print"><button type="button" class="mini" data-load-example>Load an example into the calculator</button></p>');
-    return { path: `tools/${t.slug}/index.html`, title: t.title, description: t.description, crumbs: [["Free study tools", "tools/"], [t.name, `tools/${t.slug}/`]], schema: [APP(t.name), f.schema], updated: "2026-11-23",
+    return { path: `tools/${t.slug}/index.html`, title: t.title, description: t.description, crumbs: [["Free study tools", "tools/"], [t.name, `tools/${t.slug}/`]], schema: [APP(t.name), f.schema], updated: t.updated || "2026-11-23", ...(t.lang ? { lang: t.lang } : {}),
       body: `${body}${toolExtraHtml(t.slug)}${seriesNav(`tools/${t.slug}/`)}${f.html}${optIn()}${MORE_TOOLS(t.slug)}<p class="hub-back"><a href="/tools/">← All free study tools</a></p>` };
   });
   const ALL = [...TOOLS, ...TOOLS2];

@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-lamarck-darwin",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Darwin and the theory of evolution",
+ "title": "Lamarck and Darwin explain long necks",
+ "caption": "Lamarck thought a giraffe that stretched its neck during its life passed the longer neck to its young; this is wrong. Darwin: giraffes already vary in neck length; in a drought the short-necked ones starve, and the long-necked survivors pass on their alleles.",
+ "alt": "Left panel, marked wrong: a giraffe stretching up to leaves, then a young giraffe with a longer neck, with a question mark. Right panel: giraffes with short, medium and long necks, the short one crossed out, one reaching a tall tree; below, four long-necked giraffes.",
+ "description": [
+  "Lamarck: stretching in life, then inherited (wrong).",
+  "Darwin: variation; long necks survive; alleles passed on."
+ ],
+ "template": "lamarckDarwin",
+ "labels": [
+  "stretching",
+  "variation",
+  "survive"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "twoIdeas",
+   "text": "both ideas are shown"
+  }
+ ]
+}

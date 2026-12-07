@@ -1,0 +1,34 @@
+{
+ "id": "bio-gcse-mab-production",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Monoclonal antibodies",
+ "title": "Making monoclonal antibodies",
+ "caption": "A mouse is injected with an antigen so its lymphocytes make the antibody wanted. The lymphocytes are fused with tumour cells to make hybridoma cells, which divide and make the antibody. One hybridoma cell is cloned, and the antibody is collected and purified.",
+ "alt": "Numbered picture panels joined by arrows: 1, mouse (injected with the antigen); 2, lymphocytes (make the antibody); 3, fuse (with a tumour cell); 4, hybridoma cell (divides, makes antibody); 5, clone (one hybridoma cell); 6, collect (and purify).",
+ "description": [
+  "A mouse is injected with the antigen, the protein the antibody should bind to.",
+  "The mouse's lymphocytes are stimulated to make an antibody against it.",
+  "The lymphocytes are fused with tumour cells, which divide again and again.",
+  "The fused cell is a hybridoma cell: it divides, and it also makes the antibody.",
+  "A single hybridoma cell is cloned into many identical cells, all making the same antibody.",
+  "Large amounts of the antibody are collected and purified."
+ ],
+ "template": "pic_mabProduction",
+ "labels": [
+  "mouse",
+  "lymphocytes",
+  "fuse",
+  "hybridoma cell",
+  "clone",
+  "collect"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "bio-simple-diffusion-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Diffusion, osmosis and water potential",
+ "title": "Simple diffusion through the bilayer",
+ "caption": "Small, non-polar oxygen and carbon dioxide diffuse straight through the hydrophobic core; large, polar glucose and charged ions cannot.",
+ "alt": "A horizontal phospholipid bilayer. Red oxygen pairs cross downwards with an arrow and carbon dioxide molecules cross upwards; a yellow hexagonal glucose and purple charged ions bounce off the top surface, marked with red crosses.",
+ "description": [
+  "Oxygen.",
+  "Carbon dioxide.",
+  "Glucose.",
+  "Ions.",
+  "Hydrophobic core."
+ ],
+ "template": "simpleDiffusionAL",
+ "labels": [
+  "oxygen",
+  "carbon dioxide",
+  "glucose",
+  "ions",
+  "hydrophobic core"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "smallPass",
+   "text": "small non-polar molecules pass"
+  },
+  {
+   "type": "fact",
+   "id": "polarBlocked",
+   "text": "polar and charged particles are blocked"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Gas exchange in single-celled organisms and insects"
+  }
+ ]
+}

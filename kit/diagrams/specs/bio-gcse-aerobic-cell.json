@@ -1,0 +1,35 @@
+{
+ "id": "bio-gcse-aerobic-cell",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Aerobic and anaerobic respiration",
+ "title": "Aerobic respiration in a cell",
+ "caption": "Glucose and oxygen enter the cell from the blood. In the mitochondria they react in aerobic respiration, releasing energy; carbon dioxide and water are produced, and the carbon dioxide leaves the cell.",
+ "alt": "A round animal cell with a nucleus and four mitochondria. From the left, a pink arrow brings glucose and a blue arrow brings oxygen into the cell. On the right, a grey arrow takes carbon dioxide out and a blue arrow takes water out.",
+ "description": [
+  "In: glucose and oxygen.",
+  "In the mitochondria: aerobic respiration, releasing energy.",
+  "Out: carbon dioxide and water."
+ ],
+ "template": "respCell",
+ "labels": [
+  "glucose",
+  "oxygen",
+  "mitochondria",
+  "carbon dioxide",
+  "water"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inputsIn",
+   "text": "glucose and oxygen go into the cell"
+  },
+  {
+   "type": "fact",
+   "id": "productsOut",
+   "text": "carbon dioxide and water come out"
+  }
+ ]
+}

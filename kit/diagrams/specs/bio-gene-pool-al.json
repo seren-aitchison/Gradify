@@ -1,0 +1,28 @@
+{
+ "id": "bio-gene-pool-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Populations, gene pools and the Hardy–Weinberg principle",
+ "title": "A population and its gene pool",
+ "caption": "Ten snails make a population. Their twenty shell-colour alleles make the gene pool: 12 B and 8 b, so the allele frequencies are p = 0.6 and q = 0.4, which add up to 1.",
+ "alt": "Ten brown and yellow snails on grass, and beside them a dashed oval holding twelve brown and eight yellow beads, with p (B) = 0.6 and q (b) = 0.4 written beneath.",
+ "description": [
+  "Population.",
+  "Gene pool.",
+  "Allele frequency."
+ ],
+ "template": "genePoolAL",
+ "labels": [
+  "population",
+  "gene pool",
+  "allele frequency"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "sumOne",
+   "text": "add up to 1"
+  }
+ ]
+}

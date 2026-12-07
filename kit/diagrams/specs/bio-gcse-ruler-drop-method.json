@@ -1,0 +1,68 @@
+{
+ "id": "bio-gcse-ruler-drop-method",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Measuring reaction time",
+ "title": "The ruler drop test",
+ "caption": "One person holds a ruler with its zero mark between the other's thumb and finger. They drop it without warning; the catcher grabs it as fast as possible, and the distance it fell is converted to a reaction time.",
+ "alt": "Five boxes in order: sit with arm on the table; ruler's zero mark between thumb and finger; partner drops it without warning; catch and read the distance; convert to a reaction time.",
+ "description": [
+  "The catcher sits with the forearm of their dominant arm on the table and their hand over the edge.",
+  "The partner holds the ruler upright with its zero mark level with the catcher's thumb and finger.",
+  "The partner lets go without saying when.",
+  "The catcher grabs the ruler as fast as possible; read the distance level with the top of the thumb.",
+  "Use a conversion table to turn the distance into a reaction time."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "sit, arm on table",
+   "sub": "hand over the edge",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "ruler at zero",
+   "sub": "zero mark between thumb and finger",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "drop",
+   "sub": "no warning of when",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "catch and read",
+   "sub": "distance at the top of the thumb",
+   "tone": "a3"
+  },
+  {
+   "id": "e",
+   "label": "convert",
+   "sub": "distance → time, from a table",
+   "tone": "a5"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  },
+  {
+   "from": "d",
+   "to": "e"
+  }
+ ]
+}

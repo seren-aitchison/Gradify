@@ -1,0 +1,28 @@
+{
+ "id": "bio-random-quadrat-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Estimating population size and RP12",
+ "title": "Placing quadrats at random",
+ "caption": "Tape measures along two edges make a grid. Random coordinates, such as (2, 7) and (6, 3), place each quadrat so the sample is not biased.",
+ "alt": "A square field of daisies with yellow tape measures along the bottom and left, numbered 0 to 10, five red quadrat squares at different places, and a box listing five pairs of coordinates.",
+ "description": [
+  "Tape measures.",
+  "Random coordinates.",
+  "Quadrat."
+ ],
+ "template": "randomQuadratAL",
+ "labels": [
+  "tape measures",
+  "random coordinates",
+  "quadrat"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "random",
+   "text": "random coordinates"
+  }
+ ]
+}

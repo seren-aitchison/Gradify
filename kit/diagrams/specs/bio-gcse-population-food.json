@@ -1,0 +1,26 @@
+{
+ "id": "bio-gcse-population-food",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Food security",
+ "title": "World population",
+ "caption": "World population: 2.5 billion in 1950, 8.0 billion in 2023, about 9.7 billion projected for 2050.",
+ "alt": "A line graph rising from 1950 to 2023, continuing as a dashed line to 2050; a small person and some wheat ears beside it.",
+ "description": [
+  "World population.",
+  "Projected."
+ ],
+ "template": "populationFood",
+ "labels": [
+  "world population",
+  "projected"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "rising",
+   "text": "population rises"
+  }
+ ]
+}

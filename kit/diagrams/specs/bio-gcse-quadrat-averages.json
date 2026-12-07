@@ -1,0 +1,34 @@
+{
+ "id": "bio-gcse-quadrat-averages",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Food chains and predator–prey cycles",
+ "title": "Quadrat counts and averages",
+ "caption": "Five quadrats hold 3, 5, 2, 5 and 10 daisies. Mean = 25 ÷ 5 = 5; median (middle of 2, 3, 5, 5, 10) = 5; mode (most common) = 5.",
+ "alt": "A green field with five square quadrats containing small white daisies, labelled Q1 to Q5 with their counts. Beside it, three boxes for mean, median and mode, each giving 5.",
+ "description": [
+  "Mean = 5.",
+  "Median = 5.",
+  "Mode = 5."
+ ],
+ "template": "quadratAverages",
+ "labels": [
+  "quadrat",
+  "mean",
+  "median",
+  "mode"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "mean5",
+   "text": "mean is 5"
+  },
+  {
+   "type": "fact",
+   "id": "median5",
+   "text": "median is 5"
+  }
+ ]
+}

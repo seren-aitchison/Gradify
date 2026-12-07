@@ -1,0 +1,36 @@
+{
+ "id": "bio-gcse-herd-immunity",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Vaccination",
+ "title": "Why vaccinating most people protects everyone",
+ "caption": "When a large proportion of a population is immune, a pathogen meets few people it can infect, so it can't spread far. This protects people who can't be vaccinated too.",
+ "alt": "Numbered picture panels joined by arrows: 1, large proportion (are vaccinated); 2, few people (it can infect); 3, can't spread far (it can't pass on far); 4, herd immunity (e.g. the very young).",
+ "description": [
+  "The pathogen meets few people it can infect.",
+  "Each case passes the pathogen on to few others, so it can't spread far.",
+  "People who aren't vaccinated are less likely to meet the pathogen, so they are protected too."
+ ],
+ "template": "pic_herdImmunity",
+ "labels": [
+  "large proportion",
+  "few people",
+  "can't spread far",
+  "herd immunity"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Vaccines and active and passive immunity"
+  }
+ ]
+}

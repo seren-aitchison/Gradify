@@ -69,7 +69,7 @@
    "to": "#3b82f6"
   },
   {
-   "name": "GCSE Biology",
+   "name": "Biology lessons",
    "units": [
     15
    ],
@@ -279,7 +279,7 @@
   },
   {
    "id": "stage-7",
-   "title": "GCSE Biology",
+   "title": "Biology lessons",
    "sub": "Mixed questions from every written school in this stage.",
    "units": [
     15
@@ -2389,7 +2389,7 @@
   {
    "id": "u15",
    "n": 15,
-   "title": "GCSE Biology",
+   "title": "Biology lessons",
    "written": true,
    "lessons": [
     {
@@ -2406,6 +2406,931 @@
      "id": "u15-03",
      "title": "Cell specialisation",
      "module": "Cell biology"
+    },
+    {
+     "id": "u15-04",
+     "title": "Cell differentiation",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-05",
+     "title": "Microscopy",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-06",
+     "title": "Culturing microorganisms",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-07",
+     "title": "Chromosomes",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-08",
+     "title": "Mitosis and the cell cycle",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-09",
+     "title": "Stem cells",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-10",
+     "title": "Diffusion and exchange surfaces",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-11",
+     "title": "Osmosis",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-12",
+     "title": "Active transport",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-24",
+     "title": "Observing cells with a light microscope",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-25",
+     "title": "Antiseptics and zones of inhibition",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-26",
+     "title": "Osmosis in potato tissue",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-118",
+     "title": "Key ideas: molecules, cells and organ systems",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-13",
+     "title": "Organisation and the digestive system",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-14",
+     "title": "Enzymes",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-15",
+     "title": "Digestive enzymes and bile",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-16",
+     "title": "Food tests",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-17",
+     "title": "The heart and lungs",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-18",
+     "title": "Blood vessels",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-19",
+     "title": "Blood",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-20",
+     "title": "Coronary heart disease",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-21",
+     "title": "Health and disease",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-22",
+     "title": "Risk factors and non-communicable diseases",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-23",
+     "title": "Cancer",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-27",
+     "title": "Plant tissues and the leaf",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-28",
+     "title": "Transport in plants",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-29",
+     "title": "Transpiration",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-30",
+     "title": "Investigating amylase and pH",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-36",
+     "title": "Communicable diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-37",
+     "title": "Viral diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-38",
+     "title": "Bacterial diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-39",
+     "title": "Fungal and protist diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-40",
+     "title": "Human defence systems",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-41",
+     "title": "Vaccination",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-42",
+     "title": "Antibiotics and painkillers",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-43",
+     "title": "Discovering and testing new drugs",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-44",
+     "title": "Monoclonal antibodies",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-45",
+     "title": "Detecting and identifying plant diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-46",
+     "title": "Plant defences",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-119",
+     "title": "Key ideas: energy and the cycling of matter",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-31",
+     "title": "Photosynthesis",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-32",
+     "title": "The rate of photosynthesis",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-33",
+     "title": "Aerobic and anaerobic respiration",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-34",
+     "title": "Respiration and exercise",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-35",
+     "title": "Metabolism",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-47",
+     "title": "Light intensity and photosynthesis",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-48",
+     "title": "Measuring reaction time",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-49",
+     "title": "Seedlings, light and gravity",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-71",
+     "title": "Homeostasis",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-72",
+     "title": "The nervous system and reflexes",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-73",
+     "title": "The brain",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-74",
+     "title": "The eye",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-75",
+     "title": "Defects of the eye",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-76",
+     "title": "Controlling body temperature",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-77",
+     "title": "The endocrine system",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-78",
+     "title": "Controlling blood glucose",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-79",
+     "title": "Diabetes",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-80",
+     "title": "Water balance and the kidneys",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-81",
+     "title": "ADH, urea and kidney failure",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-82",
+     "title": "Hormones in human reproduction",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-83",
+     "title": "Hormone interactions in the menstrual cycle",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-84",
+     "title": "Contraception",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-85",
+     "title": "Treating infertility",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-86",
+     "title": "Adrenaline and thyroxine",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-87",
+     "title": "Plant hormones",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-88",
+     "title": "Using plant hormones",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-120",
+     "title": "Key ideas: genes, environment and evolution",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-52",
+     "title": "Sexual and asexual reproduction",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-53",
+     "title": "Meiosis",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-54",
+     "title": "DNA and the genome",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-55",
+     "title": "Protein synthesis and mutations",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-56",
+     "title": "Genetic inheritance",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-57",
+     "title": "Inherited disorders and sex determination",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-58",
+     "title": "Variation",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-59",
+     "title": "Evolution by natural selection",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-60",
+     "title": "Selective breeding",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-61",
+     "title": "Genetic engineering",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-62",
+     "title": "Cloning",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-63",
+     "title": "Darwin and the theory of evolution",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-64",
+     "title": "Wallace and speciation",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-65",
+     "title": "Understanding genetics",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-66",
+     "title": "Fossils and the evidence for evolution",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-67",
+     "title": "Extinction",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-68",
+     "title": "Antibiotic-resistant bacteria",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-69",
+     "title": "Classification and the Linnaean system",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-70",
+     "title": "New models of classification",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-100",
+     "title": "Trophic levels",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-101",
+     "title": "Pyramids of biomass",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-102",
+     "title": "Food security",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-103",
+     "title": "Farming and fisheries",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-104",
+     "title": "Biotechnology and food",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-50",
+     "title": "Sampling with quadrats and transects",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-51",
+     "title": "Temperature and the decay of milk",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-89",
+     "title": "Ecosystems and interdependence",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-90",
+     "title": "Abiotic and biotic factors",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-91",
+     "title": "Adaptations",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-92",
+     "title": "Food chains and predator–prey cycles",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-93",
+     "title": "The carbon and water cycles",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-94",
+     "title": "Decomposition",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-95",
+     "title": "Environmental change and distribution",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-96",
+     "title": "Biodiversity and pollution",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-97",
+     "title": "Land use and deforestation",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-98",
+     "title": "Global warming",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-99",
+     "title": "Maintaining biodiversity",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-133",
+     "title": "Monomers, polymers, condensation and hydrolysis",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-134",
+     "title": "Monosaccharides and disaccharides",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-135",
+     "title": "Starch, glycogen and cellulose",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-136",
+     "title": "Biochemical tests for biological molecules",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-151",
+     "title": "Triglycerides and phospholipids",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-152",
+     "title": "Amino acids and protein structure",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-153",
+     "title": "How enzymes work",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-154",
+     "title": "Factors that affect the rate of enzyme reactions",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-155",
+     "title": "Required practical 1: how temperature affects an enzyme's rate",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-167",
+     "title": "Structure of DNA and RNA",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-168",
+     "title": "Semi-conservative replication of DNA",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-169",
+     "title": "ATP: hydrolysis and resynthesis",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-170",
+     "title": "Water and inorganic ions",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-105",
+     "title": "Eukaryotic cell structure and organelles",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-106",
+     "title": "Prokaryotic cells and virus particles",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-107",
+     "title": "Microscopes, magnification and cell fractionation",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-108",
+     "title": "The cell cycle and mitosis",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-109",
+     "title": "Cancer, binary fission and virus replication",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-110",
+     "title": "The fluid-mosaic model of membranes",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-111",
+     "title": "Diffusion, osmosis and water potential",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-112",
+     "title": "Active transport, co-transport and transport rates",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-113",
+     "title": "Antigens and phagocytosis",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-114",
+     "title": "T cells, B cells and antibodies",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-115",
+     "title": "Vaccines and active and passive immunity",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-116",
+     "title": "HIV, AIDS and antibiotics",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-117",
+     "title": "Monoclonal antibodies and the ELISA test",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-182",
+     "title": "Surface area to volume ratio and exchange",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-183",
+     "title": "Gas exchange in single-celled organisms and insects",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-184",
+     "title": "Gas exchange in fish",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-185",
+     "title": "Gas exchange in leaves and xerophytes",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-186",
+     "title": "The human gas exchange system",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-187",
+     "title": "Ventilation of the lungs",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-188",
+     "title": "Lung disease and risk factors",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-121",
+     "title": "DNA in prokaryotes, eukaryotes and organelles",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-122",
+     "title": "Genes, loci and the triplet code",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-123",
+     "title": "Genome, proteome, mRNA and tRNA",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-124",
+     "title": "Transcription and splicing of pre-mRNA",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-125",
+     "title": "Translation at the ribosome",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-126",
+     "title": "Gene mutations and non-disjunction",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-127",
+     "title": "Meiosis and genetic variation",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-128",
+     "title": "Genetic diversity and natural selection",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-129",
+     "title": "Directional and stabilising selection",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-130",
+     "title": "Species, courtship and phylogenetic classification",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-131",
+     "title": "Biodiversity and the index of diversity",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-132",
+     "title": "Investigating genetic diversity",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-137",
+     "title": "Plant growth factors, IAA and tropisms",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-138",
+     "title": "Taxes, kineses and simple reflexes",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-139",
+     "title": "The Pacinian corpuscle and generator potentials",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-140",
+     "title": "Rods, cones and the human retina",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-141",
+     "title": "Myogenic heartbeat and control of heart rate",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-142",
+     "title": "Myelinated motor neurones and the resting potential",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-143",
+     "title": "Action potentials and their conduction",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-144",
+     "title": "Cholinergic synapses and the neuromuscular junction",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-145",
+     "title": "Skeletal muscle structure and fibre types",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-146",
+     "title": "The sliding filament model of contraction",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-147",
+     "title": "Homeostasis, negative and positive feedback",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-148",
+     "title": "Insulin, glucagon, adrenaline and the liver",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-149",
+     "title": "Diabetes and measuring glucose concentration",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-150",
+     "title": "Osmoregulation and the nephron",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-171",
+     "title": "Genotype, phenotype and monohybrid inheritance",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-172",
+     "title": "Dihybrid crosses and independent assortment",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-173",
+     "title": "Sex linkage and X-linked disorders",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-174",
+     "title": "Autosomal linkage and epistasis",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-175",
+     "title": "The chi-squared test in genetics",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-176",
+     "title": "Populations, gene pools and the Hardy–Weinberg principle",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-177",
+     "title": "Variation, natural selection and types of selection",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-178",
+     "title": "Speciation and genetic drift",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-179",
+     "title": "Ecosystems, niches and carrying capacity",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-180",
+     "title": "Estimating population size and RP12",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-181",
+     "title": "Succession and the conservation of habitats",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-156",
+     "title": "Gene mutations and their effects on polypeptides",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-157",
+     "title": "Totipotent, pluripotent and induced stem cells",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-158",
+     "title": "Transcription factors, RNA interference and phenotype",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-159",
+     "title": "Epigenetic control of gene expression",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-160",
+     "title": "Tumours, oncogenes and tumour suppressor genes",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-161",
+     "title": "Genome projects, genomes and proteomes",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-162",
+     "title": "Producing DNA fragments for gene technology",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-163",
+     "title": "Amplifying DNA by PCR and in host cells",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-164",
+     "title": "Recombinant DNA technology, its uses and gene therapy",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-165",
+     "title": "DNA probes, screening and genetic counselling",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-166",
+     "title": "Genetic fingerprinting and gel electrophoresis",
+     "module": "The control of gene expression"
     }
    ]
   }
@@ -2419,7 +3344,8 @@
    "note": "Typical sizes, rounded: real cells of one type vary. The light-microscope limit is taken as about 200 nm.",
    "tasks": null,
    "lessons": [
-    "u15-01"
+    "u15-01",
+    "u15-05"
    ],
    "url": "https://getgradify.com/scigradify/biology/#/practice/cell-scale"
   },

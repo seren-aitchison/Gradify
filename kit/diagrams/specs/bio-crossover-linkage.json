@@ -18,6 +18,11 @@
    "course": "biology",
    "unit": "u04",
    "lesson": "Recombination"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Autosomal linkage and epistasis"
   }
  ],
  "genes": [

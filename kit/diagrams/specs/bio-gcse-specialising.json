@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-specialising",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cell differentiation",
+ "title": "A cell gains what its job needs",
+ "caption": "As a cell differentiates it gains the sub-cellular structures its job needs. A muscle cell becomes long and thin, able to contract, and gains many more mitochondria to release the energy for contraction.",
+ "alt": "Left: a round unspecialised cell with a nucleus and two mitochondria. An arrow labelled differentiates points to a long, spindle-shaped muscle cell containing nine mitochondria.",
+ "description": [
+  "An unspecialised cell: a few mitochondria.",
+  "It differentiates into a muscle cell.",
+  "The muscle cell has many more mitochondria."
+ ],
+ "template": "specialising",
+ "labels": [
+  "unspecialised cell",
+  "muscle cell",
+  "mitochondria"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "moreMitochondria",
+   "text": "the muscle cell has more mitochondria than the unspecialised cell"
+  }
+ ]
+}

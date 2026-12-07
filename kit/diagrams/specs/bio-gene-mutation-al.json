@@ -1,0 +1,33 @@
+{
+ "id": "bio-gene-mutation-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Gene mutations and non-disjunction",
+ "title": "Substitution and deletion",
+ "caption": "The original template strand codes for Met Pro Gly Lys. A substitution of T for A in the second triplet changes nothing, because the code is degenerate. A different substitution changes Gly to Val. Deleting one base shifts the frame, so every later triplet changes.",
+ "alt": "Four rows of base tiles, each above a chain of amino acid beads. In row two one tile is outlined in red but the beads are unchanged. In row three a red-outlined tile and one changed bead. Row four is one tile shorter and its beads are red, ending in a question mark.",
+ "description": [
+  "Original DNA.",
+  "Substitution.",
+  "Deletion."
+ ],
+ "template": "geneMutationAL",
+ "labels": [
+  "original DNA",
+  "substitution",
+  "deletion"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "silentPossible",
+   "text": "one substitution changes no amino acid"
+  },
+  {
+   "type": "fact",
+   "id": "missenseOne",
+   "text": "the other substitution changes one amino acid"
+  }
+ ]
+}

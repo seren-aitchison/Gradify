@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-selective-steps",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Selective breeding",
+ "title": "Selective breeding over generations",
+ "caption": "In each generation the cows that give the most milk are chosen to breed. Over the generations milk yield rises, until all the offspring give lots of milk.",
+ "alt": "Three rows of six cows labelled gen 1, gen 2 and gen 3, each with a bar for milk yield. In gen 1 and gen 2 the two cows with the tallest bars are boxed in green; the bars get taller and more even each generation.",
+ "description": [
+  "Gen 1: choose the best parents.",
+  "Gen 2: choose the best offspring.",
+  "Gen 3: all give lots of milk."
+ ],
+ "template": "selectiveSteps",
+ "labels": [
+  "parents",
+  "offspring",
+  "generations"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "rises",
+   "text": "average yield rises every generation"
+  }
+ ]
+}

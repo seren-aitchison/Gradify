@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-fertility-drug",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Treating infertility",
+ "title": "A fertility drug",
+ "caption": "A woman who doesn't produce enough FSH can be given FSH and LH as a fertility drug. Eggs mature and are released, and she can then become pregnant naturally.",
+ "alt": "Numbered picture panels joined by arrows: 1, FSH and LH given (a 'fertility drug'); 2, eggs mature (and are released); 3, pregnancy (naturally).",
+ "description": [
+  "The woman is given FSH and LH.",
+  "Eggs mature and are released.",
+  "She can then become pregnant naturally."
+ ],
+ "template": "pic_fertilityDrug",
+ "labels": [
+  "FSH and LH given",
+  "eggs mature",
+  "pregnancy"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

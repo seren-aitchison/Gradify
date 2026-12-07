@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-reducing-spread",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Communicable diseases",
+ "title": "Ways to reduce the spread of disease",
+ "caption": "The spread of disease can be reduced by good hygiene, by isolating infected individuals, by destroying or controlling vectors, and by vaccination.",
+ "alt": "A picture of reducing the spread at the top, linked to pictures of: hygiene (hand washing, clean water); isolation (keep the infected apart); controlling vectors (e.g. stop mosquitoes breeding); vaccination (makes people immune).",
+ "description": [
+  "Hygiene: washing hands, and keeping food and water clean.",
+  "Isolation: keeping infected people, animals or plants away from others.",
+  "Controlling vectors: destroying the organisms that carry a pathogen, or stopping them breeding.",
+  "Vaccination: so people are immune and can't pass the pathogen on."
+ ],
+ "template": "pic_reducingSpread",
+ "labels": [
+  "reducing the spread",
+  "hygiene",
+  "isolation",
+  "controlling vectors",
+  "vaccination"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

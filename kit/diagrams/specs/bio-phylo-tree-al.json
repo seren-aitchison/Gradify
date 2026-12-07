@@ -1,0 +1,26 @@
+{
+ "id": "bio-phylo-tree-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Species, courtship and phylogenetic classification",
+ "title": "A phylogenetic tree",
+ "caption": "Five present-day species at the tips; red dots mark common ancestors. The mouse and the human share the most recent common ancestor, so they are most closely related.",
+ "alt": "A green branching tree with its root at the bottom. Its five tips are a shark, a frog, a mouse, a human and a pigeon. Red dots mark the branch points.",
+ "description": [
+  "Common ancestor.",
+  "Present-day species."
+ ],
+ "template": "phyloTreeAL",
+ "labels": [
+  "common ancestor",
+  "present-day species"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fiveTips",
+   "text": "five species are shown"
+  }
+ ]
+}

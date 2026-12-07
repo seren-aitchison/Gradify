@@ -1,0 +1,35 @@
+{
+ "id": "bio-virus-replication-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cancer, binary fission and virus replication",
+ "title": "A host cell replicates a virus",
+ "caption": "The virus's attachment protein binds to a receptor; its nucleic acid is injected; the host cell copies the nucleic acid and makes capsid proteins; new virus particles are released.",
+ "alt": "Four panels of the top of a pink host cell: a blue hexagonal virus binding to receptors with green attachment proteins; a pink strand of nucleic acid entering the cell; the cell full of pink copies and black ribosomes; the cell membrane broken with new blue virus particles escaping.",
+ "description": [
+  "Attachment protein.",
+  "Nucleic acid.",
+  "Host cell.",
+  "Virus particles."
+ ],
+ "template": "virusReplicationAL",
+ "labels": [
+  "attachment protein",
+  "nucleic acid",
+  "host cell",
+  "virus particles"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "noDivision",
+   "text": "the virus does not divide"
+  },
+  {
+   "type": "fact",
+   "id": "many",
+   "text": "many new particles are made"
+  }
+ ]
+}

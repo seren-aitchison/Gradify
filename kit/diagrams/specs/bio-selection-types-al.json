@@ -1,0 +1,28 @@
+{
+ "id": "bio-selection-types-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Variation, natural selection and types of selection",
+ "title": "Stabilising, directional and disruptive selection",
+ "caption": "Stabilising selection favours the average, such as medium birth weight. Directional selection favours one extreme, such as dark peppered moths on sooty trees. Disruptive selection favours both extremes, such as small and large beaks.",
+ "alt": "Three panels: small, medium and large babies with only the medium one ticked; a dark tree trunk with a dark moth ticked and a pale moth crossed, and a bird above; three bird heads with small, medium and large beaks, the medium one crossed, above small and large seeds.",
+ "description": [
+  "Stabilising selection.",
+  "Directional selection.",
+  "Disruptive selection."
+ ],
+ "template": "selectionTypesAL",
+ "labels": [
+  "stabilising selection",
+  "directional selection",
+  "disruptive selection"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "disruptive",
+   "text": "both extremes"
+  }
+ ]
+}

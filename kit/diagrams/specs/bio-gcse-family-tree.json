@@ -1,0 +1,26 @@
+{
+ "id": "bio-gcse-family-tree",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genetic inheritance",
+ "title": "Reading a family tree",
+ "caption": "Two unaffected parents have an affected daughter, so the allele must be recessive: both parents are carriers.",
+ "alt": "A family tree. Generation 1: an unshaded square (father) joined to an unshaded circle (mother). Generation 2: two unshaded squares (sons) and one shaded circle (an affected daughter). A key shows that squares are male, circles female and shading means the person has the disorder.",
+ "description": [
+  "Unaffected parents, affected child.",
+  "So the allele is recessive; both parents are carriers."
+ ],
+ "template": "familyTree",
+ "labels": [
+  "unaffected",
+  "affected"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "recessiveInferred",
+   "text": "unaffected parents with an affected child"
+  }
+ ]
+}

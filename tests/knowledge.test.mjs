@@ -98,12 +98,12 @@ test("the publishing gate: hard rules, and similarity never stands in for permis
   for (const re of [/not approved/, /no named reviewer/, /hasn't been reviewed/, /no person has confirmed its licence/]) assert.ok(p.some((x) => re.test(x)), String(re));
   // everything a person would do: approve, review every item, confirm every licence → publishable
   const notes = "## The approved text\nS: exactly what the reviewer read";
-  const ok = { ...lesson, status: "approved", review: { approvedBy: "A. Reviewer", notesHash: notesHash(notes) } };
+  const ok = { ...lesson, status: "approved", qa: { ...lesson.qa, notesHash: notesHash(notes) }, review: { approvedBy: "A. Reviewer", notesHash: notesHash(notes) } };   // QA ran on, and the reviewer read, this text
   const reviewed = its.map((k) => ({ ...k, status: "reviewed", reviewedBy: "A. Reviewer", reviewedOn: "2026-12-01" }));
   const confirmed = Object.fromEntries(Object.entries(sources).map(([id, s]) => [id, { ...s, licenceConfirmed: { by: "A. Owner", on: "2026-12-01" } }]));
   assert.deepEqual(publishGate({ lesson: ok, items: reviewed, sources: confirmed, evidence, attributed: lesson.attributed, stale: [], notes }), []);
   // approval is of a text: edited notes, notes not read, or an approval with no fingerprint all block publishing
-  assert.ok(publishGate({ lesson: ok, items: reviewed, sources: confirmed, evidence, attributed: lesson.attributed, stale: [], notes: `${notes} (edited)` }).some((x) => /notes changed after approval/.test(x)));
+  assert.ok(publishGate({ lesson: ok, items: reviewed, sources: confirmed, evidence, attributed: lesson.attributed, stale: [], notes: `${notes} (edited)` }).some((x) => /notes changed after approval|aren't the ones that passed automated QA/.test(x)));
   assert.ok(publishGate({ lesson: ok, items: reviewed, sources: confirmed, evidence, attributed: lesson.attributed, stale: [] }).some((x) => /notes weren't read/.test(x)));
   assert.ok(publishGate({ lesson: { ...ok, review: { approvedBy: "A. Reviewer" } }, items: reviewed, sources: confirmed, evidence, attributed: lesson.attributed, stale: [], notes }).some((x) => /doesn't record which text/.test(x)));
   // knowledge that changed after QA and approval blocks publishing, and so does skipping the change check

@@ -3,11 +3,17 @@
 //   drawYear       one tracker: the headline number, three stats, the year as a ribbon, in the tracker's own colour
 //   drawLife       "My 2026 in Gradify": up to six trackers as tiles, each a little year in its own colour
 //   drawMilestone  a poster for the biggest milestone (a 100-day run, 1,000 hours…)
-//   drawReceipt / drawTopics / drawGrade, fitted to the format
+//   drawMastery    a subject (or all of them): a ring for the share of lessons done, a bar per topic in turn colours
+//   drawReceipt / drawGrade, fitted to the format
+//   drawSticker    the last 30 days as dots on a see-through PNG, to lay over a photo
+//   drawPostcard   one chapter or bookmarked day: its days as dots, three numbers and the win
+//   drawWrapped    "My year in dots": the year, its number of days, four stats
+//   replayCanvas / recordReplay   the year filling in dot by dot, as a short video
 // One look across all of them: a quiet surface (Obsidian, Paper, or Tinted with the colour), one raised card,
 // hairlines, line icons (kit/core/icons.js), a small getgradify.com mark. `priv` (Hide numbers) leaves every number
 // off, so a period or mood grid can be shared without the figures. The numbers come from kit/game/dots.js.
-import { MONTH_NAMES, colourOf, summaryLine, headline, mix } from "./dots.js";
+import { MONTH_NAMES, PALETTE, ROW_HUES, colourOf, summaryLine, headline, mix } from "./dots.js";
+const ROW_HEX = ROW_HUES.map((k) => PALETTE[k].hex);
 import { ICONS } from "../core/icons.js";
 
 const W = 1080, SANS = "Inter, -apple-system, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif", MONO = "'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace";
@@ -151,6 +157,50 @@ export function drawLife({ rows, theme, year, format = "story", priv = false }) 
   return c;
 }
 
+/** a month in review: how many days were studied, the month as a calendar of them, its best run, hours and lessons,
+ *  and the trackers kept most, each in its own colour */
+export function drawMonth({ review: r, rows = [], theme, format = "story", priv = false }) {
+  const story = format === "story", H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144;
+  surface(g, theme, H);
+  drawIcon(g, "calendar", L, 150, 38, theme.accent);
+  kicker(g, `Gradify · Month in review`, L + 56, 180, theme);
+  text(g, `${r.name} ${r.year}`, L, story ? 290 : 268, { size: story ? 76 : 66, weight: 800, colour: theme.ink, track: -1.5, max: R - L });
+  let y = story ? 470 : 410;
+  if (priv) text(g, "days I studied", L, y - 30, { size: 46, weight: 700, colour: theme.ink });
+  else {
+    const big = text(g, String(r.studied), L - 6, y, { size: story ? 190 : 150, weight: 800, colour: theme.ink, track: -7 });
+    text(g, `of ${r.done === false && r.days < r.of ? `${r.days} so far` : r.of}`, L + big + 18, y - (story ? 76 : 60), { size: 40, weight: 700, colour: theme.ink });
+    text(g, "days studied", L + big + 18, y - (story ? 24 : 14), { size: 34, weight: 500, colour: theme.mute });
+  }
+  // the month, Sunday first, a rounded square a day, filled on the days studied
+  const first = new Date(r.year, r.month, 1).getDay(), rowsN = Math.ceil((first + r.of) / 7), gap = 14;
+  const cell = Math.min((R - L - gap * 6) / 7, (story ? 640 : 380) / rowsN - gap), top = y + (story ? 70 : 50), gx = L + (R - L - (cell * 7 + gap * 6)) / 2;
+  const studied = new Set(r.studiedDays), today = new Set(r.keys);
+  ["S", "M", "T", "W", "T", "F", "S"].forEach((d, i) => text(g, d, gx + i * (cell + gap) + cell / 2, top, { size: 24, weight: 600, colour: theme.mute, align: "center" }));
+  for (let i = 0; i < r.of; i++) {
+    const k = `${r.year}-${String(r.month + 1).padStart(2, "0")}-${String(i + 1).padStart(2, "0")}`, slot = first + i;
+    const x = gx + (slot % 7) * (cell + gap), cy = top + 26 + Math.floor(slot / 7) * (cell + gap);
+    fill(g, studied.has(k) ? theme.accent : today.has(k) ? theme.track : mix(theme.track, theme.card, .5), x, cy, cell, cell, cell * .3);
+  }
+  y = top + 26 + rowsN * (cell + gap) + (story ? 60 : 30);
+  hair(g, theme, L, R, y); y += story ? 80 : 64;
+  if (!priv) {
+    const stats = [["Best run", `${r.bestRun}`, r.bestRun === 1 ? "day" : "days"], r.hours ? ["Logged", fmt(r.hours), "h"] : ["XP", fmt(r.xp), ""], ["Lessons", String(r.lessons), ""]], cw = (R - L) / 3;
+    stats.forEach(([k, v, u], i) => { const x = L + i * cw + (i ? 28 : 0); text(g, k, x, y, { size: 28, weight: 500, colour: theme.mute }); figure(g, v, u, x, y + 66, { size: 58, theme, max: cw - 40 }); if (i) g.fillStyle = theme.line, g.fillRect(L + i * cw, y - 34, 2, 120); });
+    y += story ? 160 : 130;
+  }
+  // the trackers kept most (story only: room for them), each a dot in its colour
+  if (story) for (const row of rows.slice(0, priv ? 5 : 4)) {
+    if (y > H - 290) break;
+    fill(g, row.theme.accent, L, y - 24, 26, 26, 8);
+    text(g, row.tracker.name, L + 48, y, { size: 32, weight: 600, colour: theme.ink, max: R - L - 260 });
+    if (!priv) text(g, `${row.dots} ${row.tracker.dayWord || "day"}${row.dots === 1 ? "" : "s"}`, R, y, { size: 30, weight: 600, colour: theme.mute, align: "right" });
+    y += 64;
+  }
+  mark(g, theme, H);
+  return c;
+}
+
 /** a milestone poster: one big number, what it means, and whose it is */
 export function drawMilestone({ ms, theme, year, format = "story", priv = false }) {
   const story = format === "story", H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144;
@@ -175,8 +225,9 @@ export function drawMilestone({ ms, theme, year, format = "story", priv = false 
 }
 
 /** the weekly Lock-In Receipt: a thermal receipt of the week */
-export function drawReceipt({ receipt, theme, format = "story" }) {
-  const lines = receipt.lines, nat = 1500 + Math.max(0, lines.length - 6) * 64, [c, g] = canvas(nat);
+export function drawReceipt({ receipt, theme, format = "story", compare = null }) {
+  const lines = receipt.lines, cmp = compare?.rows?.slice(0, 4) || [];
+  const nat = 1500 + Math.max(0, lines.length - 6) * 64 + (cmp.length ? 110 + cmp.length * 62 : 0), [c, g] = canvas(nat);
   g.fillStyle = theme.bg; g.fillRect(0, 0, W, nat);
   const px = 150, pw = W - 300, py = 70, ph = nat - 200;
   g.save(); g.shadowColor = theme.dark ? "rgba(0,0,0,.6)" : "rgba(0,0,0,.12)"; g.shadowBlur = 50; g.shadowOffsetY = 16;
@@ -199,6 +250,14 @@ export function drawReceipt({ receipt, theme, format = "story" }) {
   if (receipt.top || receipt.bestDay) {
     if (receipt.top) { text(g, "TOP SUBJECT", L, y, { size: 30, weight: 500, colour: ink, font: MONO }); text(g, receipt.top.toUpperCase(), R, y, { size: 30, weight: 700, colour: ink, align: "right", font: MONO, max: 360 }); y += 62; }
     if (receipt.bestDay) { text(g, "BEST DAY", L, y, { size: 30, weight: 500, colour: ink, font: MONO }); text(g, `${new Date(`${receipt.bestDay.d}T12:00`).toLocaleDateString("en-GB", { weekday: "short" }).toUpperCase()} · ${receipt.bestDay.xp} XP`, R, y, { size: 30, weight: 700, colour: ink, align: "right", font: MONO }); y += 62; }
+    y -= 20; dash();
+  }
+  if (cmp.length) {
+    text(g, compare.sofar ? "VS THIS POINT LAST WEEK" : "VS THE WEEK BEFORE", L, y, { size: 26, weight: 600, colour: soft, font: MONO, track: 2 }); y += 62;
+    for (const r of cmp) {
+      text(g, r.label.toUpperCase(), L, y, { size: 30, weight: 500, colour: ink, font: MONO, max: R - L - 240 });
+      text(g, r.text.toUpperCase(), R, y, { size: 30, weight: 700, colour: ink, align: "right", font: MONO }); y += 62;
+    }
     y -= 20; dash();
   }
   text(g, "TOTAL", L, y + 8, { size: 50, weight: 800, colour: ink, font: MONO });
@@ -237,32 +296,59 @@ export function drawGrade({ result, input, theme, subject = "", format = "story"
 }
 
 /** Topics: each unit as a row of segments, one per lesson: done, started, not yet */
-export function drawTopics({ course, theme, format = "story" }) {
-  const units = [], L = 144, R = W - 144;
-  for (const t of course.tiles) { const u = units.at(-1); if (u && u.title === t.unit) u.tiles.push(t); else units.push({ title: t.unit || "", tiles: [t] }); }
-  const shown = units.slice(0, format === "post" ? 6 : 10), rowH = 104, H = Math.max(1350, 560 + shown.length * rowH + 300), [c, g] = canvas(H);
+export function drawMastery({ m, theme, format = "story", priv = false }) {
+  const story = format === "story", H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144;
   surface(g, theme, H);
-  g.save(); g.translate(0, 34);
-  const done = theme.accent, started = theme.ramp[1];
-  drawIcon(g, "book", L, 128, 40, theme.accent);
-  kicker(g, "Gradify · Topics", L + 58, 160, theme);
-  text(g, course.name, L, 262, { size: 72, weight: 800, colour: theme.ink, max: R - L, track: -1.5 });
-  const big = text(g, `${Math.round(course.pct * 100)}%`, L - 6, 440, { size: 160, weight: 800, colour: theme.ink, track: -6 });
-  text(g, "done", L + big + 18, 392, { size: 40, weight: 600, colour: theme.ink });
-  text(g, `${course.done} of ${course.tiles.length} lessons${course.started ? ` · ${course.started} started` : ""}`, L + big + 18, 438, { size: 32, weight: 500, colour: theme.mute });
-  hair(g, theme, L, R, 500);
-  let y = 560;
-  for (const u of shown) {
-    text(g, u.title, L, y + 8, { size: 30, weight: 600, colour: theme.ink, max: R - L - 120 });
-    text(g, `${u.tiles.filter((t) => t.s === 2).length}/${u.tiles.length}`, R, y + 8, { size: 28, weight: 600, colour: theme.mute, align: "right" });
-    const gap = 6, sw = (R - L - gap * (u.tiles.length - 1)) / u.tiles.length;
-    u.tiles.forEach((t, i) => fill(g, t.s === 2 ? done : t.s === 1 ? started : theme.track, L + i * (sw + gap), y + 30, sw, 22, 11));
-    y += rowH;
-  }
-  if (units.length > shown.length) text(g, `and ${units.length - shown.length} more`, L, y, { size: 28, weight: 500, colour: theme.mute });
+  drawIcon(g, "book", L, 150, 38, theme.accent);
+  kicker(g, m.slug === "all" ? "Gradify · Mastery" : "Gradify · Subject mastery", L + 56, 180, theme);
+  text(g, m.name, L, story ? 290 : 270, { size: story ? 72 : 64, weight: 800, colour: theme.ink, max: R - L, track: -1.5 });
+  // the bars, the ones under way first so the card shows the momentum (each keeps its colour)
+  const ordered = m.units.map((u, i) => ({ ...u, i })), going = ordered.filter((u) => u.done || u.started).sort((a, b) => b.pct - a.pct || a.i - b.i);
+  const list = going.length ? going : ordered, later = ordered.length - list.length;
+  // a story with only a few bars gives them, and the ring, more room, with the numbers in a strip along the bottom
+  const roomy = story && list.length <= 4, ROW = roomy ? 116 : 92, BAR = roomy ? 22 : 18;
+  const stats = roomy && !priv ? [[m.slug === "all" ? "Subjects going" : "Topics going", String(going.length), `of ${ordered.length}`], m.run > 1 ? ["Run", String(m.run), "days"] : ["Lessons started", String(m.started), ""], ["XP", fmt(m.xp), ""]] : null;
+  const r = roomy ? 210 : story ? 180 : 130, lw = story ? 34 : 26, gapBelow = story ? 150 : 70, bottom = H - 230 - (stats ? 190 : 0);
+  // with only a few bars, the ring and bars sit centred in the space under the title rather than leaving a gap below
+  const head = story ? 340 : 310, room = Math.max(1, Math.floor((bottom - head - 2 * r - gapBelow) / ROW));
+  const shown = Math.min(list.length, list.length > room ? room - 1 : room), more = list.length - shown + later;
+  const blockH = 2 * r + gapBelow + shown * ROW + (more ? 40 : 0), free = Math.max(0, bottom - head - blockH);
+  const cx = story ? W / 2 : L + 150, cy = head + free / 2 + r;
+  // the ring, with the share done in the middle
+  g.save(); g.lineCap = "round"; g.lineWidth = lw; g.strokeStyle = theme.track; g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.stroke();
+  if (m.pct > 0) { g.strokeStyle = theme.accent; g.beginPath(); g.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.max(.01, m.pct)); g.stroke(); }
   g.restore();
+  if (!priv) {
+    const n = String(Math.round(m.pct * 100)), size = story ? 150 : 100, nw = text(g, n, -9999, 0, { size, weight: 800, track: -5 }), pw = text(g, "%", -9999, 0, { size: size * .45, weight: 700 });
+    text(g, n, cx - (nw + pw + 4) / 2, cy + size * .36, { size, weight: 800, colour: theme.ink, track: -5 });
+    text(g, "%", cx - (nw + pw + 4) / 2 + nw + 4, cy + size * .36, { size: size * .45, weight: 700, colour: theme.mute });
+  }
+  if (!story) {
+    const x = L + 340;
+    const sub = [m.run > 1 ? `${m.run}-day run` : "", m.xp ? `${fmt(m.xp)} XP` : ""].filter(Boolean).join(" · ");
+    text(g, priv ? "Lessons done" : `${m.done} of ${m.total} lessons`, x, cy + (sub && !priv ? -30 : 14), { size: 40, weight: 700, colour: theme.ink, max: R - x });
+    if (!priv && sub) text(g, sub, x, cy + 26, { size: 32, weight: 500, colour: theme.mute, max: R - x });
+  } else if (!priv) {
+    text(g, stats ? `${m.done} of ${m.total} lessons` : `${m.done} of ${m.total} lessons${m.run > 1 ? ` · ${m.run}-day run` : ""}`, W / 2, cy + r + 82, { size: 36, weight: 600, colour: theme.mute, align: "center", max: R - L });
+  }
+  const top = cy + r + gapBelow, rows = list.slice(0, shown);
+  hair(g, theme, L, R, top - 30);
+  rows.forEach((u, i) => {
+    const y = top + i * ROW, hex = mix(ROW_HEX[u.i % ROW_HEX.length], theme.dark ? "#ffffff" : "#000000", theme.dark ? .1 : 0);
+    text(g, u.title || "Lessons", L, y + 22, { size: roomy ? 34 : 30, weight: 600, colour: theme.ink, max: R - L - (priv ? 0 : 130) });
+    if (!priv) text(g, `${u.done}/${u.total}`, R, y + 22, { size: 28, weight: 600, colour: theme.mute, align: "right" });
+    fill(g, theme.track, L, y + 46, R - L, BAR, BAR / 2);
+    if (u.started) fill(g, mix(hex, theme.card, .6), L, y + 46, Math.max(BAR, (R - L) * Math.min(1, (u.done + u.started) / u.total)), BAR, BAR / 2);
+    if (u.done) fill(g, hex, L, y + 46, Math.max(BAR, (R - L) * u.pct), BAR, BAR / 2);
+  });
+  if (stats) {
+    const y = H - 330, cw = (R - L) / 3;
+    hair(g, theme, L, R, y - 70);
+    stats.forEach(([k, v, u], i) => { const x = L + i * cw + (i ? 28 : 0); text(g, k, x, y, { size: 28, weight: 500, colour: theme.mute }); figure(g, v, u, x, y + 66, { size: 58, theme, max: cw - 40 }); if (i) g.fillStyle = theme.line, g.fillRect(L + i * cw, y - 34, 2, 120); });
+  }
+  if (more) text(g, going.length && more === later ? `${later} more ${m.slug === "all" ? "subject" : "topic"}${later === 1 ? "" : "s"} to start` : `and ${more} more`, L, top + rows.length * ROW + 22, { size: 28, weight: 500, colour: theme.mute });
   mark(g, theme, H);
-  return fit(c, theme, format);
+  return c;
 }
 
 // a card drawn at its own height, fitted into the chosen format: scaled down if it's too tall, centred on the surface
@@ -279,6 +365,79 @@ function fit(src, theme, format, { mark: withMark = false } = {}) {
 }
 
 /** share the canvas as a PNG (the phone's share sheet where there is one), otherwise save it */
+/** mark a card made from the sample year, on the image itself: a pill at the top of the card and a faint word across
+ *  it, so a cropped or forwarded copy still can't pass for someone's real year */
+/** a sticker: the last 30 days as dots on a see-through PNG (1080×720), to lay over a photo or a story. No surface:
+ *  light ink for Obsidian (dark photos), dark ink for Paper and Tinted. cells: 30 days, oldest first, { lvl }.
+ *  style "grid" is a strict 10×3; "constellation" nudges each dot a little off the grid and joins the days of a run with
+ *  a hairline (about 1.5px on screen, half the accent's strength), the last day of a 3-day run or longer glowing.
+ *  bare (Hide stats): only the dots and the getgradify.com mark, for a quiet background. */
+export function drawSticker({ tracker, cells, theme, streak = 0, title = "", club = null, shape = "", style = "grid", bare = false }) {
+  const H = 720, [c, g] = canvas(H), ink = theme.dark ? "#ffffff" : "#16161a", soft = theme.dark ? "rgba(255,255,255,.72)" : "rgba(22,22,26,.66)";
+  const glowInk = theme.dark ? "rgba(0,0,0,.45)" : "rgba(255,255,255,.6)", star = style === "constellation";
+  g.clearRect(0, 0, W, H);
+  // a soft shadow keeps the ink legible on a busy photo
+  g.shadowColor = glowInk; g.shadowBlur = 18;
+  const days = cells.slice(-30), on = days.filter((x) => x.lvl > 0).length;
+  if (!bare) {
+    drawIcon(g, tracker.icon || "check", 72, 66, 64, theme.accent);
+    text(g, tracker.name, 158, 116, { size: 56, weight: 800, colour: ink, max: 560, track: -1 });
+    text(g, `${on}/30`, W - 72, 116, { size: 64, weight: 800, colour: ink, align: "right", track: -1.5 });
+  }
+  const top = bare ? 150 : 196, pitch = (W - 144) / 10, r = pitch * (star ? .3 : .38);
+  // where each day sits: on the grid, or (constellation) nudged by a fixed pattern so the same days always look the same
+  const jit = (i, k) => { const x = Math.sin((i + 1) * (k ? 78.233 : 12.9898)) * 43758.5453; return (x - Math.floor(x) - .5) * pitch * .34; };
+  // constellation runs as a snake (the middle row right to left), so the next day is always beside the last
+  const col = (i) => (star && Math.floor(i / 10) % 2 ? 9 - (i % 10) : i % 10);
+  const pos = days.map((_, i) => [72 + col(i) * pitch + pitch / 2 + (star ? jit(i, 0) : 0), top + Math.floor(i / 10) * pitch + pitch / 2 + (star ? jit(i, 1) : 0)]);
+  if (star) {
+    g.save(); g.shadowBlur = 0; g.strokeStyle = theme.accent; g.globalAlpha = .5; g.lineWidth = 4; g.lineCap = "round";
+    for (let i = 1; i < days.length; i++) if (days[i].lvl > 0 && days[i - 1].lvl > 0) { g.beginPath(); g.moveTo(...pos[i - 1]); g.lineTo(...pos[i]); g.stroke(); }
+    g.restore();
+  }
+  let run = 0;
+  days.forEach((x, i) => {
+    const [cx, cy] = pos[i];
+    run = x.lvl > 0 ? run + 1 : 0;
+    if (x.lvl > 0) {
+      const peak = star && run >= 3 && !(days[i + 1]?.lvl > 0);
+      g.save(); if (peak) { g.shadowColor = theme.accent; g.shadowBlur = 34; } else if (star) g.shadowBlur = 0;
+      g.fillStyle = colourOf(tracker, x.lvl, theme); g.beginPath(); g.arc(cx, cy, peak ? r * 1.15 : r, 0, Math.PI * 2); g.fill(); g.restore();
+    } else if (star) { g.save(); g.shadowBlur = 0; g.fillStyle = soft; g.globalAlpha = .45; g.beginPath(); g.arc(cx, cy, 5, 0, Math.PI * 2); g.fill(); g.restore(); }
+    else { g.save(); g.shadowBlur = 0; g.strokeStyle = soft; g.globalAlpha = .55; g.lineWidth = 5; g.beginPath(); g.arc(cx, cy, r - 3, 0, Math.PI * 2); g.stroke(); g.restore(); }
+  });
+  if (!bare) {
+    const by = top + 3 * pitch + 78; let x = 72;
+    const pill = (label, ic) => {
+      g.font = `700 36px ${SANS}`; const w = g.measureText(label).width + (ic ? 76 : 44);
+      if (x + w > W - 72) return;
+      g.save(); g.shadowBlur = 0; g.globalAlpha = theme.dark ? .16 : .1; fill(g, ink, x, by - 50, w, 70, 35); g.restore();
+      if (ic) drawIcon(g, ic, x + 22, by - 32, 34, theme.accent);
+      text(g, label, x + (ic ? 64 : 22), by, { size: 36, weight: 700, colour: ink }); x += w + 18;
+    };
+    if (streak > 1) pill(`${streak}-day streak`, "flame");
+    if (title) pill(title, "trophy");
+    if (shape) pill(shape, "sparkles"); else if (club) pill(club.name, club.icon);
+  }
+  g.shadowBlur = 0;
+  text(g, "getgradify.com", 72, H - 48, { size: 30, weight: 600, colour: soft });
+  return c;
+}
+
+export function stampSample(c) {
+  const g = c.getContext("2d"), H = c.height, dark = (() => { const [r, gg, b] = g.getImageData(W / 2, 100, 1, 1).data; return r + gg + b < 384; })();
+  g.save();
+  g.translate(W / 2, H / 2); g.rotate(-Math.PI / 7); g.globalAlpha = dark ? .07 : .06;
+  for (let y = -H; y <= H; y += 520) text(g, "SAMPLE", 0, y, { size: 210, weight: 800, colour: dark ? "#ffffff" : "#000000", align: "center", track: 18 });
+  g.restore();
+  g.save();
+  const label = "Sample data", w = text(g, label, -9999, 0, { size: 28, weight: 700 }) + 48, x = W - 144 - w, y = 128;
+  fill(g, "#e8960c", x, y, w, 52, 26);
+  text(g, label, x + w / 2, y + 36, { size: 28, weight: 700, colour: "#1d1405", align: "center" });
+  g.restore();
+  return c;
+}
+
 export async function shareCanvas(c, { file = "gradify.png", title = "Gradify" } = {}) {
   const blob = await new Promise((r) => c.toBlob(r, "image/png"));
   if (!blob) throw new Error("no image");
@@ -287,4 +446,115 @@ export async function shareCanvas(c, { file = "gradify.png", title = "Gradify" }
   saveBlob(blob, file); return "saved";
 }
 export async function saveCanvas(c, file = "gradify.png") { const blob = await new Promise((r) => c.toBlob(r, "image/png")); if (blob) saveBlob(blob, file); return blob ? "saved" : "failed"; }
+/** share a video (or any file) where the device can, else save it */
+export async function shareBlob(blob, { file, title = "Gradify" } = {}) {
+  const f = new File([blob], file, { type: blob.type });
+  if (navigator.canShare?.({ files: [f] })) { try { await navigator.share({ files: [f], title }); return "shared"; } catch (e) { if (e?.name === "AbortError") return "cancelled"; } }
+  saveBlob(blob, file); return "saved";
+}
 function saveBlob(blob, file) { const a = document.createElement("a"), u = URL.createObjectURL(blob); a.href = u; a.download = file; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000); }
+
+// ---------- the story of a year: the wrapped card and the replay ----------
+// the story's own amber, deeper on a light surface so it reads like ink on paper
+export const storyRamp = (theme) => (theme.dark ? ["#4a3a1c", "#8a6a2a", "#c9952f", "#f5b84b"] : ["#f1dcae", "#e2b45a", "#c4851a", "#93600a"]);
+function yearDots(g, months, theme, { x, y, w, upto = Infinity, label = true, rowGap = 1.18 }) {
+  const ramp = storyRamp(theme), labelW = label ? 70 : 0, pitch = (w - labelW) / 31, r = pitch * .36;
+  let i = 0;
+  months.forEach((month, m) => {
+    const ry = y + m * pitch * rowGap;
+    if (label) text(g, MONTH_NAMES[m], x, ry + 9, { size: 24, weight: 600, colour: theme.mute });
+    for (const c of month) {
+      const cx = x + labelW + (c.day - .5) * pitch, cy = ry; i++;
+      g.beginPath(); g.arc(cx, cy, c.lvl && i <= upto ? r : r * .5, 0, Math.PI * 2);
+      g.fillStyle = c.future ? "transparent" : c.lvl && i <= upto ? ramp[c.lvl - 1] : theme.track; g.fill();
+      if (c.perfect && i <= upto) { g.strokeStyle = theme.dark ? "#ffd27a" : "#c4851a"; g.lineWidth = 3; g.beginPath(); g.arc(cx, cy, r + 4, 0, Math.PI * 2); g.stroke(); }
+    }
+  });
+  return 12 * pitch * rowGap;
+}
+/** a postcard of one chapter (a run of days) or one bookmarked day and the fortnight around it: a title, the days
+ *  as dots a week to a row, up to three stats and the top win. `priv` leaves the numbers off */
+export function drawPostcard({ card, theme, format = "story", priv = false }) {
+  const story = format === "story", H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144, ramp = storyRamp(theme);
+  surface(g, theme, H);
+  drawIcon(g, card.icon || "flag", L, 150, 38, theme.accent);
+  kicker(g, `Gradify · ${card.kind === "mark" ? "Bookmark" : "Chapter"}`, L + 56, 180, theme);
+  let y = story ? 360 : 300;
+  text(g, card.title, L, y, { size: story ? 96 : 84, weight: 800, colour: theme.ink, track: -3, max: R - L }); y += story ? 70 : 60;
+  text(g, card.range, L, y, { size: 34, weight: 500, colour: theme.mute, max: R - L }); y += story ? 110 : 80;
+  // the days, a week to a row
+  const cols = 7, rows = Math.ceil(card.days.length / cols), pitch = Math.min((R - L) / cols, (story ? 620 : 420) / Math.max(rows, 1)), r = pitch * .34;
+  card.days.forEach((d, i) => {
+    const cx = L + (i % cols + .5) * pitch, cy = y + Math.floor(i / cols) * pitch + pitch / 2;
+    g.beginPath(); g.arc(cx, cy, d.lvl ? r : r * .45, 0, Math.PI * 2); g.fillStyle = d.lvl ? ramp[Math.min(4, d.lvl) - 1] : theme.track; g.fill();
+    if (d.pf) { g.strokeStyle = theme.dark ? "#ffd27a" : "#c4851a"; g.lineWidth = 3; g.beginPath(); g.arc(cx, cy, r + 6, 0, Math.PI * 2); g.stroke(); }
+    if (d.mark) { g.strokeStyle = theme.ink; g.lineWidth = 4; g.beginPath(); g.arc(cx, cy, r + 12, 0, Math.PI * 2); g.stroke(); }
+  });
+  y += rows * pitch + (story ? 80 : 50);
+  if (!priv && card.stats?.length) {
+    hair(g, theme, L, R, y); y += story ? 110 : 90;
+    const cw = (R - L) / card.stats.length;
+    card.stats.forEach(([v, l], i) => { text(g, v, L + i * cw, y, { size: story ? 80 : 68, weight: 800, colour: theme.ink, track: -2, max: cw - 20 }); text(g, l, L + i * cw, y + 48, { size: 28, weight: 500, colour: theme.mute, max: cw - 20 }); });
+    y += story ? 130 : 100;
+  }
+  if (card.win && y < H - 330) {
+    kicker(g, card.kind === "mark" ? "The win" : "Top win", L, y, theme); y += 64;
+    text(g, `“${card.win}”`, L, y, { size: story ? 50 : 44, weight: 700, colour: theme.ink, max: R - L });
+  }
+  mark(g, theme, H);
+  return c;
+}
+/** "My year in dots": the year, the number of days, four stats and the shape it took */
+export function drawWrapped({ story, theme, year, rows = [], shape = "", format = "story", priv = false }) {
+  const H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144, isStory = format === "story";
+  surface(g, theme, H);
+  let y = isStory ? 230 : 190;
+  kicker(g, `My ${year} in dots`, L, y, theme); y += isStory ? 150 : 120;
+  if (!priv) { figure(g, fmt(story.stats.days), "days", L, y, { size: isStory ? 168 : 132, theme }); y += isStory ? 70 : 50; }
+  else y -= 40;
+  if (shape) { text(g, shape, L, y + 10, { size: 40, weight: 700, colour: storyRamp(theme)[3] }); y += 40; }
+  y += isStory ? 70 : 46;
+  y += yearDots(g, story.months, theme, { x: L, y, w: R - L, rowGap: isStory ? 1.75 : 1.18 }) + (isStory ? 40 : 18);
+  if (!priv && rows.length) {
+    hair(g, theme, L, R, y); y += isStory ? 80 : 64;
+    const colW = (R - L) / 2;
+    rows.slice(0, 4).forEach(([k, v], i) => {
+      const x = L + (i % 2) * colW, yy = y + Math.floor(i / 2) * (isStory ? 150 : 118);
+      text(g, k, x, yy, { size: 28, weight: 600, colour: theme.mute });
+      text(g, v, x, yy + (isStory ? 66 : 56), { size: isStory ? 58 : 48, weight: 800, colour: theme.ink, track: -1, max: colW - 30 });
+    });
+  }
+  mark(g, theme, H);
+  return c;
+}
+/** the replay: the year filling in dot by dot. frame(p) draws it p (0–1) of the way through */
+export function replayCanvas({ story, theme, year, format = "post" }) {
+  const H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144, cells = story.months.flat(), total = cells.filter((x) => !x.future).length;
+  const frame = (p) => {
+    const upto = Math.round(Math.min(1, p) * total);
+    let n = 0, i = 0; for (const x of cells) { i++; if (i > upto) break; if (x.lvl) n++; }
+    surface(g, theme, H);
+    kicker(g, `${year} in dots`, L, 200, theme);
+    figure(g, fmt(n), n === 1 ? "day" : "days", L, 330, { size: 120, theme });
+    yearDots(g, story.months, theme, { x: L, y: 430, w: R - L, upto });
+    mark(g, theme, H);
+  };
+  frame(0);
+  return { canvas: c, frame };
+}
+/** record the replay as a short video (4 seconds filling in, then a beat on the full year). null where the browser
+ *  can't record a canvas */
+export async function recordReplay(opts, { seconds = 4, hold = 1.2 } = {}) {
+  const types = ["video/mp4;codecs=avc1", "video/mp4", "video/webm;codecs=vp9", "video/webm"];
+  const type = typeof MediaRecorder !== "undefined" && types.find((t) => MediaRecorder.isTypeSupported?.(t));
+  const { canvas: c, frame } = replayCanvas(opts);
+  if (!type || !c.captureStream) return null;
+  const rec = new MediaRecorder(c.captureStream(30), { mimeType: type, videoBitsPerSecond: 4e6 }), parts = [];
+  rec.ondataavailable = (e) => e.data.size && parts.push(e.data);
+  const done = new Promise((ok) => { rec.onstop = ok; });
+  rec.start(250);
+  const t0 = performance.now();
+  await new Promise((ok) => { const tick = () => { const s = (performance.now() - t0) / 1000; frame(s / seconds); if (s < seconds + hold) requestAnimationFrame(tick); else ok(); }; tick(); });
+  rec.stop(); await done;
+  return { blob: new Blob(parts, { type: type.split(";")[0] }), ext: type.includes("mp4") ? "mp4" : "webm" };
+}

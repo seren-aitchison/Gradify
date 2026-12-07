@@ -305,3 +305,19 @@ body.map-embedded .aurora { display: none; }
 .sub-links a[aria-current="page"]::after { opacity: 1; transform: scaleX(1); }
 .sub-links .sub-more summary { border-radius: 12px; }
 .sub-right { gap: 10px; }
+
+/* audience hub: guides, free tools and what Pro adds (written by scripts/seo/audience.mjs) */
+.aud { margin: 0 0 40px; }
+.aud h2 { font-size: clamp(24px, 3vw, 32px); letter-spacing: -.03em; margin: 0 0 16px; }
+.aud h3 { font-size: 15px; margin: 0 0 10px; }
+.aud-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px; }
+.aud-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.aud-links li { display: grid; gap: 2px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.aud-links a { color: var(--fg); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.aud-links span { color: var(--mute); font-size: 14px; }
+.aud-pro { margin-top: 28px; padding: 22px 24px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--panel); }
+.aud-pro p, .aud-pro li { max-width: 70ch; line-height: 1.55; }
+.aud-pro ul { margin: 10px 0 12px; padding-left: 20px; }
+.aud-pro li { margin-bottom: 6px; }
+.aud-pro .aud-small { color: var(--mute); font-size: 14px; margin: 0; }
+.aud-pro a { color: var(--fg); }

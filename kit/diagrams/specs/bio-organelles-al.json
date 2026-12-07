@@ -1,0 +1,51 @@
+{
+ "id": "bio-organelles-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Eukaryotic cell structure and organelles",
+ "title": "Eukaryotic organelles close up",
+ "caption": "Organelles as an electron microscope shows them. The nucleus, mitochondrion and chloroplast each have a double membrane; the mitochondrion's inner membrane folds into cristae, and the chloroplast's thylakoids stack into grana. The Golgi apparatus buds off vesicles; rough ER carries ribosomes and smooth ER has none; a lysosome is a single-membrane bag of hydrolytic enzymes.",
+ "alt": "Six panels. A nucleus with a double envelope, pores and a dark nucleolus. A sausage-shaped mitochondrion with a double outline and folded inner membrane. An oval chloroplast with stacks of green discs. A curved stack of purple Golgi sacs with small round vesicles. Parallel sacs dotted with black ribosomes above wavy tubes without them. A pink round lysosome with enzyme marks inside, beside scattered black ribosomes.",
+ "description": [
+  "Nucleus: double envelope with pores; nucleolus.",
+  "Mitochondrion: double membrane; cristae; matrix.",
+  "Chloroplast: double membrane; grana of thylakoids; stroma.",
+  "Golgi apparatus: stacked sacs; vesicles bud off.",
+  "Rough ER has ribosomes; smooth ER has none.",
+  "Lysosome: single membrane, hydrolytic enzymes. Ribosomes: no membrane."
+ ],
+ "template": "organellesAL",
+ "labels": [
+  "nucleus",
+  "mitochondrion",
+  "chloroplast",
+  "Golgi apparatus",
+  "rough ER",
+  "smooth ER",
+  "lysosome",
+  "ribosomes"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "doubleMito",
+   "text": "a mitochondrion has two membranes"
+  },
+  {
+   "type": "fact",
+   "id": "doubleChloro",
+   "text": "a chloroplast has two membranes"
+  },
+  {
+   "type": "fact",
+   "id": "doubleNucleus",
+   "text": "the nuclear envelope has two membranes"
+  },
+  {
+   "type": "fact",
+   "id": "singleLysosome",
+   "text": "a lysosome has one membrane"
+  }
+ ]
+}

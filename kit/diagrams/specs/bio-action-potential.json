@@ -172,5 +172,12 @@
    "y": -70,
    "name": "the resting potential is restored"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Action potentials and their conduction"
+  }
  ]
 }

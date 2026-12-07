@@ -1,0 +1,28 @@
+{
+ "id": "bio-nmj-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cholinergic synapses and the neuromuscular junction",
+ "title": "A neuromuscular junction",
+ "caption": "At a neuromuscular junction a motor neurone releases acetylcholine onto the motor end plate of a muscle fibre. The end plate is folded, so it has many receptors; transmission is always excitatory.",
+ "alt": "An axon terminal with vesicles sitting on a long striped muscle fibre; the membrane beneath it is folded into a row of ridges.",
+ "description": [
+  "Motor neurone.",
+  "Motor end plate.",
+  "Muscle fibre."
+ ],
+ "template": "nmjAL",
+ "labels": [
+  "motor neurone",
+  "motor end plate",
+  "muscle fibre"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "excitatory",
+   "text": "always excitatory"
+  }
+ ]
+}

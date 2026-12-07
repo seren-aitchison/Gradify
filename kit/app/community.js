@@ -13,7 +13,7 @@ import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
 import { confirmDestructive, askText } from "../ui/overlay.js";
 
-const TABS = [["chats", "Subject chats", "share"], ["groups", "Study groups", "people"], ["friends", "Friends and leaderboards", "trophy"], ["tutors", "Tutors", "cap"], ["mentors", "Student mentors", "people"], ["internships", "InternshipGradify", "briefcase"]];
+const TABS = [["stream", "Dots stream", "flame"], ["chats", "Subject chats", "share"], ["groups", "Study groups", "people"], ["friends", "Friends and leaderboards", "trophy"], ["tutors", "Tutors", "cap"], ["mentors", "Student mentors", "people"], ["internships", "InternshipGradify", "briefcase"]];
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* fine */ } };
 const when = (iso) => { const d = new Date(iso), s = (Date.now() - d) / 1000; return s < 60 ? "just now" : s < 3600 ? `${Math.floor(s / 60)} min ago` : s < 86400 ? `${Math.floor(s / 3600)} h ago` : d.toLocaleDateString("en-GB", { day: "numeric", month: "short" }); };
@@ -48,10 +48,10 @@ export function matchOpportunities(subjects, list = OPPORTUNITIES) {
 /** Draw the community screen. ctx: { view, store, toast, courses: [{ slug, name }], subjects: [slug], appProfile } */
 export async function renderCommunity(ctx, arg) {
   const { view, store } = ctx;
-  const tab = TABS.some(([t]) => t === arg) ? arg : "chats";
+  const tab = TABS.some(([t]) => t === arg) ? arg : "stream";
   const db = store?.mode === "cloud" ? store.db : null;
   view.innerHTML = `<section class="community-route cm">
-    <div class="deck-head"><div><span class="kicker lo-kicker">${icon("people")}Community</span><h1>Learn with other people</h1><p class="sub">Subject chats, study groups, friends' and school leaderboards, tutors and student mentors, and work experience matched to what you study.</p></div></div>
+    <div class="deck-head"><div><span class="kicker lo-kicker">${icon("people")}Community</span><h1>Learn with other people</h1><p class="sub">Friends' dots, subject chats, study groups, friends' and school leaderboards, tutors and student mentors, and work experience matched to what you study.</p></div></div>
     <nav class="seg-chips cm-tabs" aria-label="Community">${TABS.map(([t, label, ic]) => `<a class="chip" href="#/community/${t}"${t === tab ? ' aria-current="page"' : ""}>${icon(ic)}${label}</a>`).join("")}</nav>
     <div class="cm-body"></div></section>`;
   const body = view.querySelector(".cm-body");
@@ -63,7 +63,7 @@ export async function renderCommunity(ctx, arg) {
   const head = `<p class="sub cm-me">You're <b>${esc(me.display_name)}</b> · friend code <code>${esc(me.friend_code)}</code> · <a href="#/community/profile">Edit profile</a></p>`;
   body.insertAdjacentHTML("beforebegin", head);
   const C = { ...ctx, db, me, body };
-  return ({ chats, groups, friends, tutors: (c) => helpers(c, "tutor"), mentors: (c) => helpers(c, "mentor") })[tab](C);
+  return ({ stream: async (c) => (await import("./stream.js")).renderStream(c), chats, groups, friends, tutors: (c) => helpers(c, "tutor"), mentors: (c) => helpers(c, "mentor") })[tab](C);
 }
 
 function profileForm(body, ctx, db, me, back) {
@@ -85,7 +85,7 @@ function profileForm(body, ctx, db, me, back) {
     const row = { display_name: f.get("name").trim(), school: f.get("school").trim() || null, subjects: f.getAll("sub").slice(0, 12), bio: f.get("bio").trim(), on_leaderboards: f.has("lb"), is_tutor: f.has("tutor"), tutor_rate: f.get("rate").trim(), is_mentor: f.has("mentor"), mentor_stage: f.get("stage").trim(), over_13: f.has("age"), updated_at: new Date().toISOString() };
     const { error } = me ? await db.from("community_profiles").update(row).eq("user_id", me.user_id) : await db.from("community_profiles").insert(row);
     if (error) { body.querySelector(".cm-err").textContent = error.message; return; }
-    ctx.toast(me ? "Saved." : "Welcome to the Gradify community."); const to = `#/community/${back === "profile" ? "chats" : back}`; if (location.hash === to) dispatchEvent(new HashChangeEvent("hashchange")); else location.hash = to;
+    ctx.toast(me ? "Saved." : "Welcome to the Gradify community."); const to = `#/community/${back === "profile" ? "stream" : back}`; if (location.hash === to) dispatchEvent(new HashChangeEvent("hashchange")); else location.hash = to;
   });
 }
 

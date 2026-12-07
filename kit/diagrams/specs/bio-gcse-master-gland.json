@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-master-gland",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The endocrine system",
+ "title": "The pituitary: the master gland",
+ "caption": "The pituitary gland releases hormones in response to conditions in the body. Several of them act on other glands, making those glands release their own hormones.",
+ "alt": "A picture of pituitary gland (the 'master gland') at the top, linked to pictures of: thyroid; adrenal glands; ovaries (or testes).",
+ "description": [
+  "One pituitary hormone stimulates the thyroid.",
+  "Another acts on the adrenal glands.",
+  "Others act on the ovaries or testes."
+ ],
+ "template": "pic_masterGland",
+ "labels": [
+  "pituitary gland",
+  "thyroid",
+  "adrenal glands",
+  "ovaries"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

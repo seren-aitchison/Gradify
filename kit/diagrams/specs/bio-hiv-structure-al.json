@@ -1,0 +1,34 @@
+{
+ "id": "bio-hiv-structure-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "HIV, AIDS and antibiotics",
+ "title": "The structure of HIV",
+ "caption": "HIV: two strands of RNA and reverse transcriptase inside a cone-shaped capsid, surrounded by a protein matrix and a lipid envelope studded with attachment proteins.",
+ "alt": "A round particle with a thick yellow-brown outer envelope, a grey inner matrix ring, green knob-shaped attachment proteins on stalks, and a blue cone-shaped capsid holding two pink wavy RNA strands and two purple enzyme dots.",
+ "description": [
+  "Lipid envelope.",
+  "Attachment protein.",
+  "Matrix.",
+  "Capsid.",
+  "RNA.",
+  "Reverse transcriptase."
+ ],
+ "template": "hivStructureAL",
+ "labels": [
+  "lipid envelope",
+  "attachment protein",
+  "matrix",
+  "capsid",
+  "RNA",
+  "reverse transcriptase"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "twoRna",
+   "text": "two RNA strands"
+  }
+ ]
+}

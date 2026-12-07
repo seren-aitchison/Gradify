@@ -116,5 +116,12 @@
    "y": 1.0,
    "name": "trypsin's optimum is pH 8"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Factors that affect the rate of enzyme reactions"
+  }
  ]
 }

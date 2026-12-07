@@ -1,0 +1,46 @@
+{
+ "id": "bio-dna-rna-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genome, proteome, mRNA and tRNA",
+ "title": "DNA and RNA compared",
+ "caption": "A DNA nucleotide has deoxyribose and may carry thymine; an RNA nucleotide has ribose and carries uracil instead. DNA is a long double strand; RNA is a shorter single strand.",
+ "alt": "Two panels. Left: a yellow phosphate circle, a blue pentagon sugar and a red base tile marked T, above a long blue and pink double helix. Right: a phosphate, an orange pentagon sugar and an orange tile marked U, above a single orange strand with coloured base pegs.",
+ "description": [
+  "Deoxyribose.",
+  "Thymine.",
+  "Ribose.",
+  "Uracil.",
+  "Double-stranded DNA.",
+  "Single-stranded RNA."
+ ],
+ "template": "dnaRnaAL",
+ "labels": [
+  "deoxyribose",
+  "thymine",
+  "ribose",
+  "uracil",
+  "double-stranded DNA",
+  "single-stranded RNA"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "dnaTwo",
+   "text": "DNA has two strands"
+  },
+  {
+   "type": "fact",
+   "id": "rnaOne",
+   "text": "RNA has one strand"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Structure of DNA and RNA"
+  }
+ ]
+}

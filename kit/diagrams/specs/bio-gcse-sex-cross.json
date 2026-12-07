@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-sex-cross",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Inherited disorders and sex determination",
+ "title": "Inheriting sex",
+ "caption": "The mother (XX) makes eggs that all carry X; the father (XY) makes sperm carrying X or Y. The cross gives XX, XX, XY and XY: two girls to two boys, a 1 : 1 ratio, a 50% chance of a boy.",
+ "alt": "A woman labelled XX and a man labelled XY. A Punnett square with X and Y along the top and X and X down the side; the boxes show two girls labelled XX and two boys labelled XY.",
+ "description": [
+  "Mother XX: eggs carry X.",
+  "Father XY: sperm carry X or Y.",
+  "2 girls : 2 boys, 50% chance of a boy."
+ ],
+ "template": "sexCross",
+ "labels": [
+  "XX",
+  "XY"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "halfBoys",
+   "text": "half the boxes are boys"
+  }
+ ]
+}

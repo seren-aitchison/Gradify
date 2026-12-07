@@ -1,0 +1,30 @@
+{
+ "id": "bio-pregnancy-test-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Monoclonal antibodies and the ELISA test",
+ "title": "A pregnancy test",
+ "caption": "hCG in urine binds mobile antibodies carrying coloured beads; at the test line, immobilised antibodies trap hCG with its antibody; at the control line, they trap free antibody.",
+ "alt": "A long test strip. At the left a yellow sample pad with red hCG triangles; then blue antibodies with purple beads; then a purple test line and a purple control line further along.",
+ "description": [
+  "HCG.",
+  "Mobile antibodies.",
+  "Test line.",
+  "Control line."
+ ],
+ "template": "pregnancyTestAL",
+ "labels": [
+  "hCG",
+  "mobile antibodies",
+  "test line",
+  "control line"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "twoLines",
+   "text": "two lines mean pregnant"
+  }
+ ]
+}

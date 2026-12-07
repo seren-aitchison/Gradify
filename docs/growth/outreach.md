@@ -72,7 +72,7 @@ Their pages own the searches for "how to revise" and referencing. One link from 
 > I run Gradify (getgradify.com), a free study site for university students. Your [study-skills page or workshop
 > name] covers [revision, referencing or dissertations], and a few of our free tools might be useful alongside it:
 >
-> - **Citation generator** (Harvard, APA, Vancouver, IEEE): getgradify.com/tools/citation-helper/
+> - **Citation generator** (Harvard, APA, MLA, Chicago, Vancouver, IEEE): getgradify.com/tools/citation-helper/
 > - **Dissertation word count planner**: getgradify.com/tools/dissertation-word-count/
 > - **Revision timetable generator**: getgradify.com/tools/revision-timetable-generator/
 > - **Notes into flashcards**, each card linked to the sentence it came from: getgradify.com

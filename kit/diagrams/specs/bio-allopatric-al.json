@@ -1,0 +1,28 @@
+{
+ "id": "bio-allopatric-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Speciation and genetic drift",
+ "title": "Allopatric speciation",
+ "caption": "A geographical barrier such as a river splits a population. Different selection pressures on each side change the gene pools until the two groups become new species that cannot interbreed.",
+ "alt": "Three panels: six green beetles together; a blue river dividing beetles, with a cloud on one side and sun on the other; and yellow beetles and blue beetles separated by a red cross.",
+ "description": [
+  "Geographical barrier.",
+  "Different selection pressures.",
+  "New species."
+ ],
+ "template": "allopatricAL",
+ "labels": [
+  "geographical barrier",
+  "different selection pressures",
+  "new species"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "noBreed",
+   "text": "cannot interbreed"
+  }
+ ]
+}

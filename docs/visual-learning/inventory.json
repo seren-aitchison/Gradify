@@ -5,35 +5,61 @@
   "sitesServingCourses": 31,
   "courses": 34,
   "coursesWithPlan": 6,
-  "lessons": 10115,
-  "written": 9982,
+  "lessons": 10300,
+  "written": 10167,
   "assessed": 2920,
   "plannedVisual": 1484,
   "plannedDiagram": 1347,
   "plannedLab": 409,
   "excluded": 1436,
-  "notAssessed": 7062,
-  "withDiagram": 1352,
-  "withLab": 869,
-  "withBoth": 305,
-  "withAny": 1916,
+  "notAssessed": 7247,
+  "withDiagram": 1537,
+  "withLab": 870,
+  "withBoth": 306,
+  "withAny": 2101,
   "plannedNotDelivered": 0,
-  "placements": 1387,
-  "withInteractiveDiagram": 274,
+  "placements": 2009,
+  "withInteractiveDiagram": 275,
   "withSimulation": 397,
   "withLabActivity": 232
  },
  "diagrams": {
-  "manifest": 1310,
-  "uniquePlaced": 1310,
-  "placements": 1387,
-  "reused": 70,
-  "byStatus": {"ai-reviewed":4,"approved":11,"validated":1295},
-  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1295},
-  "failing": [],
-  "unplaced": []
+  "manifest": 1827,
+  "uniquePlaced": 1820,
+  "placements": 2009,
+  "reused": 162,
+  "byStatus": {"ai-reviewed":4,"approved":11,"failed":7,"validated":1805},
+  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1805},
+  "failing": [
+   {"id":"bio-carb-digestion-al","course":"biology","lesson":"Digestion in mammals","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
+   {"id":"bio-peptidases-al","course":"biology","lesson":"Digestion in mammals","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
+   {"id":"bio-lipid-absorption-al","course":"biology","lesson":"Absorption in the ileum","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
+   {"id":"bio-haemoglobin-al","course":"biology","lesson":"Haemoglobin and the transport of oxygen","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
+   {"id":"bio-cooperative-binding-al","course":"biology","lesson":"Haemoglobin and the transport of oxygen","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
+   {"id":"bio-tissue-fluid-al","course":"biology","lesson":"Blood vessels and tissue fluid","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
+   {"id":"bio-capillary-pressure-al","course":"biology","lesson":"Blood vessels and tissue fluid","failed":["the lesson exists","the lesson places this diagram (D: line)"]}
+  ],
+  "unplaced": ["bio-capillary-pressure-al","bio-carb-digestion-al","bio-cooperative-binding-al","bio-haemoglobin-al","bio-lipid-absorption-al","bio-peptidases-al","bio-tissue-fluid-al"]
  },
- "problems": [],
+ "problems": [
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-amylase-practical in u15 Investigating amylase and pH"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-aseptic-technique in u15 Antiseptics and zones of inhibition"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-bacterial-cell in u15 Antibiotics and painkillers"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-bacterial-cell in u15 Communicable diseases"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-clear-zones in u15 Antiseptics and zones of inhibition"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-endocrine-glands in u15 Adrenaline and thyroxine"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-gravitropism in u15 Plant hormones"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-inverse-square in u15 The rate of photosynthesis"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-light-microscope in u15 Observing cells with a light microscope"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-magnification in u15 Observing cells with a light microscope"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-osmosis-graph in u15 Osmosis in potato tissue"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-osmosis-practical in u15 Osmosis in potato tissue"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-phototropism in u15 Plant hormones"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-root-hair-cell in u15 Active transport"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-urea in u15 ADH, urea and kidney failure"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-virus-cycle in u15 Communicable diseases"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-white-blood-cells in u15 Human defence systems"}
+ ],
  "sites": [
   {
    "name": "UnderGradify",
@@ -583,21 +609,21 @@
    "pages": ["scigradify/biology/index.html","scigradify/chemistry/index.html","scigradify/physics/index.html"],
    "courses": ["biology","chemistry","physics"],
    "totals": {
-    "lessons": 2162,
-    "written": 2112,
+    "lessons": 2347,
+    "written": 2297,
     "assessed": 1935,
     "plannedVisual": 953,
     "plannedDiagram": 852,
     "plannedLab": 322,
     "excluded": 982,
-    "notAssessed": 177,
-    "withDiagram": 856,
-    "withLab": 345,
-    "withBoth": 245,
-    "withAny": 956,
+    "notAssessed": 362,
+    "withDiagram": 1041,
+    "withLab": 346,
+    "withBoth": 246,
+    "withAny": 1141,
     "plannedNotDelivered": 0,
-    "placements": 887,
-    "withInteractiveDiagram": 87,
+    "placements": 1509,
+    "withInteractiveDiagram": 88,
     "withSimulation": 228,
     "withLabActivity": 43
    }
@@ -1487,21 +1513,21 @@
    "plan": ["kit/diagrams/plans/biology.mjs"],
    "labs": 35,
    "totals": {
-    "lessons": 394,
-    "written": 394,
+    "lessons": 579,
+    "written": 579,
     "assessed": 391,
     "plannedVisual": 217,
     "plannedDiagram": 174,
     "plannedLab": 100,
     "excluded": 174,
-    "notAssessed": 3,
-    "withDiagram": 178,
-    "withLab": 102,
-    "withBoth": 60,
-    "withAny": 220,
+    "notAssessed": 188,
+    "withDiagram": 363,
+    "withLab": 103,
+    "withBoth": 61,
+    "withAny": 405,
     "plannedNotDelivered": 0,
-    "placements": 206,
-    "withInteractiveDiagram": 33,
+    "placements": 828,
+    "withInteractiveDiagram": 34,
     "withSimulation": 61,
     "withLabActivity": 8
    },
@@ -3246,24 +3272,24 @@
     },
     {
      "id": "u15",
-     "title": "GCSE Biology",
+     "title": "Biology lessons",
      "writtenUnit": true,
      "totals": {
-      "lessons": 3,
-      "written": 3,
+      "lessons": 188,
+      "written": 188,
       "assessed": 0,
       "plannedVisual": 0,
       "plannedDiagram": 0,
       "plannedLab": 0,
       "excluded": 0,
-      "notAssessed": 3,
-      "withDiagram": 3,
-      "withLab": 2,
-      "withBoth": 2,
-      "withAny": 3,
+      "notAssessed": 188,
+      "withDiagram": 188,
+      "withLab": 3,
+      "withBoth": 3,
+      "withAny": 188,
       "plannedNotDelivered": 0,
-      "placements": 11,
-      "withInteractiveDiagram": 2,
+      "placements": 633,
+      "withInteractiveDiagram": 3,
       "withSimulation": 0,
       "withLabActivity": 0
      },
@@ -3296,6 +3322,1704 @@
         {"id":"bio-gcse-xylem","status":"validated"},
         {"id":"bio-gcse-phloem","status":"validated"}
        ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-04",
+       "title": "Cell differentiation",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-differentiation","status":"validated"},{"id":"bio-gcse-specialising","status":"validated"},{"id":"bio-gcse-meristems","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-05",
+       "title": "Microscopy",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-light-microscope","status":"validated"},{"id":"bio-gcse-light-electron","status":"validated"},{"id":"bio-gcse-magnification","status":"validated"}],
+       "labs": ["cell-scale"],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-06",
+       "title": "Culturing microorganisms",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-binary-fission","status":"validated"},{"id":"bio-gcse-aseptic-technique","status":"validated"},{"id":"bio-gcse-clear-zones","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-07",
+       "title": "Chromosomes",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-cell-to-gene","status":"validated"},{"id":"bio-gcse-chromosome-pair","status":"validated"},{"id":"bio-gcse-chromosome-pairs","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-08",
+       "title": "Mitosis and the cell cycle",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-cell-cycle","status":"validated"},{"id":"bio-gcse-doubling-dividing","status":"validated"},{"id":"bio-gcse-root-tip-cells","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-09",
+       "title": "Stem cells",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-stem-cells","status":"validated"},{"id":"bio-gcse-therapeutic-cloning","status":"validated"},{"id":"bio-gcse-plant-cloning","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-10",
+       "title": "Diffusion and exchange surfaces",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-diffusion","status":"validated"},{"id":"bio-gcse-surface-volume","status":"validated"},{"id":"bio-gcse-exchange-surfaces","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-11",
+       "title": "Osmosis",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-osmosis","status":"validated"},{"id":"bio-gcse-osmosis-practical","status":"validated"},{"id":"bio-gcse-osmosis-graph","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-12",
+       "title": "Active transport",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-active-transport","status":"validated"},{"id":"bio-gcse-root-hair-cell","status":"validated"},{"id":"bio-gcse-transport-compared","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-24",
+       "title": "Observing cells with a light microscope",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-light-microscope","status":"validated"},
+        {"id":"bio-gcse-microscope-focusing","status":"validated"},
+        {"id":"bio-gcse-drawing-rules","status":"validated"},
+        {"id":"bio-gcse-magnification","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-25",
+       "title": "Antiseptics and zones of inhibition",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-aseptic-technique","status":"validated"},
+        {"id":"bio-gcse-disc-method","status":"validated"},
+        {"id":"bio-gcse-disc-variables","status":"validated"},
+        {"id":"bio-gcse-clear-zones","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-26",
+       "title": "Osmosis in potato tissue",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-osmosis-practical","status":"validated"},
+        {"id":"bio-gcse-osmosis-method","status":"validated"},
+        {"id":"bio-gcse-osmosis-variables","status":"validated"},
+        {"id":"bio-gcse-osmosis-graph","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-118",
+       "title": "Key ideas: molecules, cells and organ systems",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-key-gene-to-enzyme","status":"validated"},{"id":"bio-gcse-key-organisation","status":"validated"},{"id":"bio-gcse-key-exchange-surfaces","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-13",
+       "title": "Organisation and the digestive system",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-levels-of-organisation","status":"validated"},{"id":"bio-gcse-digestion-absorption","status":"validated"},{"id":"bio-gcse-digestive-system","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-14",
+       "title": "Enzymes",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-lock-and-key","status":"validated"},{"id":"bio-gcse-enzyme-denaturing","status":"validated"},{"id":"bio-gcse-amylase-practical","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-15",
+       "title": "Digestive enzymes and bile",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-digestive-enzymes","status":"validated"},{"id":"bio-gcse-enzyme-sites","status":"validated"},{"id":"bio-gcse-bile","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-16",
+       "title": "Food tests",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-food-tests","status":"validated"},{"id":"bio-gcse-food-sample","status":"validated"},{"id":"bio-gcse-benedicts-test","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-17",
+       "title": "The heart and lungs",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-double-circulation","status":"validated"},
+        {"id":"bio-gcse-heart-path","status":"validated"},
+        {"id":"bio-gcse-pacemaker","status":"validated"},
+        {"id":"bio-gcse-airways","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-18",
+       "title": "Blood vessels",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-vessel-circuit","status":"validated"},{"id":"bio-gcse-blood-vessels","status":"validated"},{"id":"bio-gcse-vein-valves","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-19",
+       "title": "Blood",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-blood-components","status":"validated"},{"id":"bio-gcse-red-blood-cell","status":"validated"},{"id":"bio-gcse-white-blood-cells","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-20",
+       "title": "Coronary heart disease",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-coronary-arteries","status":"validated"},
+        {"id":"bio-gcse-narrowed-artery","status":"validated"},
+        {"id":"bio-gcse-stent","status":"validated"},
+        {"id":"bio-gcse-faulty-valves","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-21",
+       "title": "Health and disease",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-disease-links","status":"validated"},{"id":"bio-gcse-sampling","status":"validated"},{"id":"bio-gcse-colds-chart","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-22",
+       "title": "Risk factors and non-communicable diseases",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-risk-organs","status":"validated"},{"id":"bio-gcse-smoking-scatter","status":"validated"},{"id":"bio-gcse-bmi-diabetes","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-23",
+       "title": "Cancer",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-tumour-growth","status":"validated"},{"id":"bio-gcse-benign-malignant","status":"validated"},{"id":"bio-gcse-secondary-tumours","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-27",
+       "title": "Plant tissues and the leaf",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-meristems","status":"validated"},{"id":"bio-gcse-leaf-section","status":"validated"},{"id":"bio-gcse-stomata","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-28",
+       "title": "Transport in plants",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-plant-transport","status":"validated"},
+        {"id":"bio-gcse-root-hair-cell","status":"validated"},
+        {"id":"bio-gcse-xylem","status":"validated"},
+        {"id":"bio-gcse-phloem","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-29",
+       "title": "Transpiration",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-transpiration-stream","status":"validated"},{"id":"bio-gcse-transpiration-light","status":"validated"},{"id":"bio-gcse-potometer","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-30",
+       "title": "Investigating amylase and pH",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-amylase-practical","status":"validated"},
+        {"id":"bio-gcse-amylase-method","status":"validated"},
+        {"id":"bio-gcse-amylase-variables","status":"validated"},
+        {"id":"bio-gcse-amylase-ph-graph","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-36",
+       "title": "Communicable diseases",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-pathogen-types","status":"validated"},
+        {"id":"bio-gcse-virus-cycle","status":"validated"},
+        {"id":"bio-gcse-bacterial-cell","status":"validated"},
+        {"id":"bio-gcse-disease-spread","status":"validated"},
+        {"id":"bio-gcse-reducing-spread","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-37",
+       "title": "Viral diseases",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-virus-cycle","status":"validated"},{"id":"bio-gcse-hiv-aids","status":"validated"},{"id":"bio-gcse-tmv-effect","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-38",
+       "title": "Bacterial diseases",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-salmonella","status":"validated"},{"id":"bio-gcse-salmonella-control","status":"validated"},{"id":"bio-gcse-gonorrhoea","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-39",
+       "title": "Fungal and protist diseases",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-black-spot","status":"validated"},
+        {"id":"bio-gcse-black-spot-control","status":"validated"},
+        {"id":"bio-gcse-malaria-cycle","status":"validated"},
+        {"id":"bio-gcse-malaria-control","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-40",
+       "title": "Human defence systems",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-body-barriers","status":"validated"},
+        {"id":"bio-gcse-white-blood-cells","status":"validated"},
+        {"id":"bio-gcse-white-cell-defences","status":"validated"},
+        {"id":"bio-gcse-phagocytosis","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-41",
+       "title": "Vaccination",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-vaccination-steps","status":"validated"},{"id":"bio-gcse-antibody-response","status":"validated"},{"id":"bio-gcse-herd-immunity","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-42",
+       "title": "Antibiotics and painkillers",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-medicines","status":"validated"},{"id":"bio-gcse-bacterial-cell","status":"validated"},{"id":"bio-gcse-resistance","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-43",
+       "title": "Discovering and testing new drugs",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-drug-sources","status":"validated"},{"id":"bio-gcse-drug-testing","status":"validated"},{"id":"bio-gcse-double-blind","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-44",
+       "title": "Monoclonal antibodies",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-mab-production","status":"validated"},{"id":"bio-gcse-mab-uses","status":"validated"},{"id":"bio-gcse-mab-cancer","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-45",
+       "title": "Detecting and identifying plant diseases",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-plant-signs","status":"validated"},
+        {"id":"bio-gcse-plant-signs-2","status":"validated"},
+        {"id":"bio-gcse-plant-identify","status":"validated"},
+        {"id":"bio-gcse-ion-deficiency","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-46",
+       "title": "Plant defences",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-plant-defences","status":"validated"},{"id":"bio-gcse-physical-defences","status":"validated"},{"id":"bio-gcse-mechanical-defences","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-119",
+       "title": "Key ideas: energy and the cycling of matter",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-key-photosynthesis","status":"validated"},{"id":"bio-gcse-key-energy-uses","status":"validated"},{"id":"bio-gcse-key-matter-cycle","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-31",
+       "title": "Photosynthesis",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-photosynthesis-inputs","status":"validated"},{"id":"bio-gcse-chloroplast","status":"validated"},{"id":"bio-gcse-glucose-uses","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-32",
+       "title": "The rate of photosynthesis",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-photosynthesis-temperature","status":"validated"},
+        {"id":"bio-gcse-limiting-factors","status":"validated"},
+        {"id":"bio-gcse-pondweed","status":"validated"},
+        {"id":"bio-gcse-inverse-square","status":"validated"},
+        {"id":"bio-gcse-greenhouse","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-33",
+       "title": "Aerobic and anaerobic respiration",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-energy-uses","status":"validated"},{"id":"bio-gcse-aerobic-cell","status":"validated"},{"id":"bio-gcse-anaerobic","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-34",
+       "title": "Respiration and exercise",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-breathing-chart","status":"validated"},{"id":"bio-gcse-lactic-acid","status":"validated"},{"id":"bio-gcse-oxygen-debt","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-35",
+       "title": "Metabolism",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-biomolecules","status":"validated"},{"id":"bio-gcse-glucose-uses","status":"validated"},{"id":"bio-gcse-urea","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-47",
+       "title": "Light intensity and photosynthesis",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-pondweed-method","status":"validated"},
+        {"id":"bio-gcse-photo-variables","status":"validated"},
+        {"id":"bio-gcse-inverse-square","status":"validated"},
+        {"id":"bio-gcse-light-rate-graph","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-48",
+       "title": "Measuring reaction time",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-reaction-pathway","status":"validated"},
+        {"id":"bio-gcse-ruler-drop-method","status":"validated"},
+        {"id":"bio-gcse-reaction-variables","status":"validated"},
+        {"id":"bio-gcse-reaction-practice-graph","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-49",
+       "title": "Seedlings, light and gravity",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-phototropism","status":"validated"},
+        {"id":"bio-gcse-gravitropism","status":"validated"},
+        {"id":"bio-gcse-seedling-method","status":"validated"},
+        {"id":"bio-gcse-seedling-variables","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-71",
+       "title": "Homeostasis",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-homeostasis-examples","status":"validated"},{"id":"bio-gcse-control-system","status":"validated"},{"id":"bio-gcse-negative-feedback","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-72",
+       "title": "The nervous system and reflexes",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-nerve-pathway","status":"validated"},{"id":"bio-gcse-reflex-arc","status":"validated"},{"id":"bio-gcse-reflex-vs-conscious","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-73",
+       "title": "The brain",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-brain-network","status":"validated"},{"id":"bio-gcse-brain","status":"validated"},{"id":"bio-gcse-brain-mapping","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-74",
+       "title": "The eye",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-eye","status":"validated"},{"id":"bio-gcse-accommodation","status":"validated"},{"id":"bio-gcse-pupil-light","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-75",
+       "title": "Defects of the eye",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-sight-defects","status":"validated"},{"id":"bio-gcse-eye-defects","status":"validated"},{"id":"bio-gcse-eye-treatments","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-76",
+       "title": "Controlling body temperature",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-temperature-feedback","status":"validated"},{"id":"bio-gcse-too-hot-too-cold","status":"validated"},{"id":"bio-gcse-skin-temperature","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-77",
+       "title": "The endocrine system",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-hormone-route","status":"validated"},
+        {"id":"bio-gcse-nerves-hormones","status":"validated"},
+        {"id":"bio-gcse-master-gland","status":"validated"},
+        {"id":"bio-gcse-endocrine-glands","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-78",
+       "title": "Controlling blood glucose",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-glucose-feedback","status":"validated"},{"id":"bio-gcse-glucose-meal","status":"validated"},{"id":"bio-gcse-insulin-glucagon","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-79",
+       "title": "Diabetes",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-diabetes-types","status":"validated"},{"id":"bio-gcse-diabetes-treatment","status":"validated"},{"id":"bio-gcse-glucose-diabetes","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-80",
+       "title": "Water balance and the kidneys",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-water-loss","status":"validated"},{"id":"bio-gcse-kidney-steps","status":"validated"},{"id":"bio-gcse-reabsorbed","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-81",
+       "title": "ADH, urea and kidney failure",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-deamination","status":"validated"},
+        {"id":"bio-gcse-urea","status":"validated"},
+        {"id":"bio-gcse-adh-feedback","status":"validated"},
+        {"id":"bio-gcse-kidney-failure","status":"validated"},
+        {"id":"bio-gcse-dialysis","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-82",
+       "title": "Hormones in human reproduction",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-sex-hormones","status":"validated"},{"id":"bio-gcse-menstrual-cycle","status":"validated"},{"id":"bio-gcse-cycle-hormones","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-83",
+       "title": "Hormone interactions in the menstrual cycle",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-hormone-interactions","status":"validated"},{"id":"bio-gcse-hormone-effects","status":"validated"},{"id":"bio-gcse-menstrual-hormones","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-84",
+       "title": "Contraception",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-hormonal-contraception","status":"validated"},{"id":"bio-gcse-non-hormonal-contraception","status":"validated"},{"id":"bio-gcse-contraception-failure","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-85",
+       "title": "Treating infertility",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-fertility-drug","status":"validated"},{"id":"bio-gcse-ivf-steps","status":"validated"},{"id":"bio-gcse-ivf-drawbacks","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-86",
+       "title": "Adrenaline and thyroxine",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-adrenaline-effects","status":"validated"},{"id":"bio-gcse-endocrine-glands","status":"validated"},{"id":"bio-gcse-thyroxine-feedback","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-87",
+       "title": "Plant hormones",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-phototropism","status":"validated"},{"id":"bio-gcse-gravitropism","status":"validated"},{"id":"bio-gcse-plant-hormone-roles","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-88",
+       "title": "Using plant hormones",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-auxin-uses","status":"validated"},{"id":"bio-gcse-ethene-ripening","status":"validated"},{"id":"bio-gcse-gibberellin-uses","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-120",
+       "title": "Key ideas: genes, environment and evolution",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-key-phenotype","status":"validated"},{"id":"bio-gcse-key-natural-selection","status":"validated"},{"id":"bio-gcse-key-evolutionary-tree","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-52",
+       "title": "Sexual and asexual reproduction",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-sexual-asexual","status":"validated"},{"id":"bio-gcse-variation-survival","status":"validated"},{"id":"bio-gcse-both-ways","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-53",
+       "title": "Meiosis",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-meiosis","status":"validated"},{"id":"bio-gcse-fertilisation","status":"validated"},{"id":"bio-gcse-mitosis-meiosis","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-54",
+       "title": "DNA and the genome",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-cell-to-gene","status":"validated"},{"id":"bio-gcse-double-helix","status":"validated"},{"id":"bio-gcse-triplet-code","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-55",
+       "title": "Protein synthesis and mutations",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-protein-synthesis","status":"validated"},{"id":"bio-gcse-mutation-shape","status":"validated"},{"id":"bio-gcse-gene-switch","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-56",
+       "title": "Genetic inheritance",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-allele-types","status":"validated"},{"id":"bio-gcse-monohybrid","status":"validated"},{"id":"bio-gcse-family-tree","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-57",
+       "title": "Inherited disorders and sex determination",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-inherited-disorders","status":"validated"},
+        {"id":"bio-gcse-cf-cross","status":"validated"},
+        {"id":"bio-gcse-chromosome-pairs","status":"validated"},
+        {"id":"bio-gcse-sex-cross","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-58",
+       "title": "Variation",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-variation-causes","status":"validated"},{"id":"bio-gcse-variant-effects","status":"validated"},{"id":"bio-gcse-variation-survival","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-59",
+       "title": "Evolution by natural selection",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-life-timeline","status":"validated"},{"id":"bio-gcse-natural-selection","status":"validated"},{"id":"bio-gcse-speciation","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-60",
+       "title": "Selective breeding",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-wild-to-crop","status":"validated"},{"id":"bio-gcse-selective-steps","status":"validated"},{"id":"bio-gcse-breeding-examples","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-61",
+       "title": "Genetic engineering",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-gm-crops","status":"validated"},{"id":"bio-gcse-ge-scales","status":"validated"},{"id":"bio-gcse-ge-steps","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-62",
+       "title": "Cloning",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-plant-cloning","status":"validated"},
+        {"id":"bio-gcse-cuttings","status":"validated"},
+        {"id":"bio-gcse-embryo-transplant","status":"validated"},
+        {"id":"bio-gcse-adult-cloning","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-63",
+       "title": "Darwin and the theory of evolution",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-darwin-voyage","status":"validated"},
+        {"id":"bio-gcse-natural-selection","status":"validated"},
+        {"id":"bio-gcse-slow-acceptance","status":"validated"},
+        {"id":"bio-gcse-lamarck-darwin","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-64",
+       "title": "Wallace and speciation",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-darwin-wallace","status":"validated"},
+        {"id":"bio-gcse-warning-colours","status":"validated"},
+        {"id":"bio-gcse-speciation-steps","status":"validated"},
+        {"id":"bio-gcse-speciation","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-65",
+       "title": "Understanding genetics",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-mendel-peas","status":"validated"},
+        {"id":"bio-gcse-monohybrid","status":"validated"},
+        {"id":"bio-gcse-gene-timeline","status":"validated"},
+        {"id":"bio-gcse-double-helix","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-66",
+       "title": "Fossils and the evidence for evolution",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-fossil-types","status":"validated"},{"id":"bio-gcse-fossil-layers","status":"validated"},{"id":"bio-gcse-evo-tree","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-67",
+       "title": "Extinction",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-life-timeline","status":"validated"},{"id":"bio-gcse-extinction-factors","status":"validated"},{"id":"bio-gcse-dodo-story","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-68",
+       "title": "Antibiotic-resistant bacteria",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-bacteria-doubling","status":"validated"},{"id":"bio-gcse-resistance-steps","status":"validated"},{"id":"bio-gcse-slow-resistance","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-69",
+       "title": "Classification and the Linnaean system",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-classify-evidence","status":"validated"},{"id":"bio-gcse-linnaeus-levels","status":"validated"},{"id":"bio-gcse-binomial-names","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-70",
+       "title": "New models of classification",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-classify-evidence","status":"validated"},{"id":"bio-gcse-three-domains","status":"validated"},{"id":"bio-gcse-evo-tree","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-100",
+       "title": "Trophic levels",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-trophic-levels","status":"validated"},{"id":"bio-gcse-food-chain-g","status":"validated"},{"id":"bio-gcse-decomposer-enzymes","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-101",
+       "title": "Pyramids of biomass",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-biomass-pyramid","status":"validated"},{"id":"bio-gcse-light-capture","status":"validated"},{"id":"bio-gcse-biomass-losses","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-102",
+       "title": "Food security",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-population-food","status":"validated"},{"id":"bio-gcse-food-security-threats","status":"validated"},{"id":"bio-gcse-food-miles","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-103",
+       "title": "Farming and fisheries",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-intensive-farming","status":"validated"},
+        {"id":"bio-gcse-energy-housing","status":"validated"},
+        {"id":"bio-gcse-fish-nets","status":"validated"},
+        {"id":"bio-gcse-fish-quota","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-104",
+       "title": "Biotechnology and food",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-mycoprotein","status":"validated"},{"id":"bio-gcse-ge-steps","status":"validated"},{"id":"bio-gcse-gm-crops","status":"validated"},{"id":"bio-gcse-golden-rice","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-50",
+       "title": "Sampling with quadrats and transects",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-random-quadrats","status":"validated"},{"id":"bio-gcse-population-estimate","status":"validated"},{"id":"bio-gcse-transect-method","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-51",
+       "title": "Temperature and the decay of milk",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-milk-chemistry","status":"validated"},
+        {"id":"bio-gcse-milk-method","status":"validated"},
+        {"id":"bio-gcse-milk-variables","status":"validated"},
+        {"id":"bio-gcse-decay-graph","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-89",
+       "title": "Ecosystems and interdependence",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-eco-levels","status":"validated"},{"id":"bio-gcse-competition-for","status":"validated"},{"id":"bio-gcse-interdependence","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-90",
+       "title": "Abiotic and biotic factors",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-abiotic-factors","status":"validated"},{"id":"bio-gcse-biotic-factors","status":"validated"},{"id":"bio-gcse-predator-prey","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-91",
+       "title": "Adaptations",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-adaptation-types","status":"validated"},{"id":"bio-gcse-desert-adaptations","status":"validated"},{"id":"bio-gcse-extremophiles","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-92",
+       "title": "Food chains and predator–prey cycles",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-food-chain-g","status":"validated"},{"id":"bio-gcse-predator-prey","status":"validated"},{"id":"bio-gcse-quadrat-averages","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-93",
+       "title": "The carbon and water cycles",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-carbon-cycle","status":"validated"},{"id":"bio-gcse-water-cycle","status":"validated"},{"id":"bio-gcse-decomposers-return","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-94",
+       "title": "Decomposition",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-decay-conditions","status":"validated"},
+        {"id":"bio-gcse-decay-graph","status":"validated"},
+        {"id":"bio-gcse-compost-bin","status":"validated"},
+        {"id":"bio-gcse-biogas-gen","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-95",
+       "title": "Environmental change and distribution",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-distribution-change","status":"validated"},{"id":"bio-gcse-abiotic-factors","status":"validated"},{"id":"bio-gcse-change-causes","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-96",
+       "title": "Biodiversity and pollution",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-biodiversity-compare","status":"validated"},{"id":"bio-gcse-waste-growth","status":"validated"},{"id":"bio-gcse-pollution-types","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-97",
+       "title": "Land use and deforestation",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-land-use","status":"validated"},{"id":"bio-gcse-peat-bog","status":"validated"},{"id":"bio-gcse-deforestation","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-98",
+       "title": "Global warming",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-greenhouse-effect","status":"validated"},{"id":"bio-gcse-gas-rise","status":"validated"},{"id":"bio-gcse-warming-effects","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-99",
+       "title": "Maintaining biodiversity",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-human-balance","status":"validated"},{"id":"bio-gcse-conservation-programmes","status":"validated"},{"id":"bio-gcse-hedgerow-farm","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-133",
+       "title": "Monomers, polymers, condensation and hydrolysis",
+       "written": true,
+       "diagrams": [{"id":"bio-monomers-al","status":"validated"},{"id":"bio-peptide-bond","status":"validated"},{"id":"bio-hydrolysis-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-134",
+       "title": "Monosaccharides and disaccharides",
+       "written": true,
+       "diagrams": [{"id":"bio-hexose-isomers","status":"validated"},{"id":"bio-alpha-beta-glucose","status":"validated"},{"id":"bio-disaccharides-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-135",
+       "title": "Starch, glycogen and cellulose",
+       "written": true,
+       "diagrams": [{"id":"bio-alpha-beta-glucose","status":"validated"},{"id":"bio-starch-branch-al","status":"validated"},{"id":"bio-cellulose-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-136",
+       "title": "Biochemical tests for biological molecules",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-food-tests","status":"validated"},{"id":"bio-gcse-benedicts-test","status":"validated"},{"id":"bio-sucrose-hydrolysis-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-151",
+       "title": "Triglycerides and phospholipids",
+       "written": true,
+       "diagrams": [{"id":"bio-triglyceride-formation","status":"validated"},{"id":"bio-fatty-acids","status":"validated"},{"id":"bio-lipids-compare-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-152",
+       "title": "Amino acids and protein structure",
+       "written": true,
+       "diagrams": [{"id":"bio-amino-acids","status":"validated"},{"id":"bio-peptide-bond","status":"validated"},{"id":"bio-disulfide-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-153",
+       "title": "How enzymes work",
+       "written": true,
+       "diagrams": [{"id":"bio-activation-energy-al","status":"validated"},{"id":"bio-gcse-lock-and-key","status":"validated"},{"id":"bio-induced-fit","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-154",
+       "title": "Factors that affect the rate of enzyme reactions",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-enzyme-temperature","status":"validated"},
+        {"id":"bio-enzyme-ph","status":"validated"},
+        {"id":"bio-michaelis-menten","status":"validated"},
+        {"id":"bio-enzyme-inhibition","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-155",
+       "title": "Required practical 1: how temperature affects an enzyme's rate",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-amylase-ph-graph","status":"validated"},{"id":"bio-initial-rate-al","status":"validated"},{"id":"bio-enzyme-temperature","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-167",
+       "title": "Structure of DNA and RNA",
+       "written": true,
+       "diagrams": [{"id":"bio-nucleotides-al","status":"validated"},{"id":"bio-phosphodiester-al","status":"validated"},{"id":"bio-dna-rna-pairing","status":"validated"},{"id":"bio-dna-rna-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-168",
+       "title": "Semi-conservative replication of DNA",
+       "written": true,
+       "diagrams": [{"id":"bio-replication-al","status":"validated"},{"id":"bio-dna-rna-pairing","status":"validated"},{"id":"bio-meselson-stahl","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-169",
+       "title": "ATP: hydrolysis and resynthesis",
+       "written": true,
+       "diagrams": [{"id":"bio-atp-al","status":"validated"},{"id":"bio-atp-cycle","status":"validated"},{"id":"bio-active-transport-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-170",
+       "title": "Water and inorganic ions",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-water-hbond","status":"validated"},
+        {"id":"bio-water-properties-al","status":"validated"},
+        {"id":"bio-ion-roles-al","status":"validated"},
+        {"id":"bio-active-transport-gut","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-105",
+       "title": "Eukaryotic cell structure and organelles",
+       "written": true,
+       "diagrams": [{"id":"bio-animal-cell","status":"validated"},{"id":"bio-plant-cell","status":"validated"},{"id":"bio-organelles-al","status":"validated"},{"id":"bio-adapted-cells-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-106",
+       "title": "Prokaryotic cells and virus particles",
+       "written": true,
+       "diagrams": [{"id":"bio-size-compare-al","status":"validated"},{"id":"bio-prokaryotic-cell","status":"validated"},{"id":"bio-virus-particle-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-107",
+       "title": "Microscopes, magnification and cell fractionation",
+       "written": true,
+       "diagrams": [{"id":"bio-microscopes-al","status":"validated"},{"id":"bio-graticule-al","status":"validated"},{"id":"bio-fractionation-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-108",
+       "title": "The cell cycle and mitosis",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-cell-cycle-al","status":"validated"},
+        {"id":"bio-mitosis-stages-al","status":"validated"},
+        {"id":"bio-root-tip-squash-al","status":"validated"},
+        {"id":"bio-mitotic-index-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-109",
+       "title": "Cancer, binary fission and virus replication",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-benign-malignant","status":"validated"},
+        {"id":"bio-cancer-drugs-al","status":"validated"},
+        {"id":"bio-binary-fission-al","status":"validated"},
+        {"id":"bio-virus-replication-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-110",
+       "title": "The fluid-mosaic model of membranes",
+       "written": true,
+       "diagrams": [{"id":"bio-membranes-al","status":"validated"},{"id":"bio-fluidity-al","status":"validated"},{"id":"bio-fluid-mosaic","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-111",
+       "title": "Diffusion, osmosis and water potential",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-simple-diffusion-al","status":"validated"},
+        {"id":"bio-facilitated-diffusion","status":"validated"},
+        {"id":"bio-osmosis-cells","status":"validated"},
+        {"id":"bio-calibration-al","status":"validated"},
+        {"id":"bio-permeability-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-112",
+       "title": "Active transport, co-transport and transport rates",
+       "written": true,
+       "diagrams": [{"id":"bio-active-transport-al","status":"validated"},{"id":"bio-active-transport-gut","status":"validated"},{"id":"bio-transport-rate-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-113",
+       "title": "Antigens and phagocytosis",
+       "written": true,
+       "diagrams": [{"id":"bio-cell-id-al","status":"validated"},{"id":"bio-antigen-variability-al","status":"validated"},{"id":"bio-phagocytosis-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-114",
+       "title": "T cells, B cells and antibodies",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-cellular-response-al","status":"validated"},
+        {"id":"bio-humoral-response-al","status":"validated"},
+        {"id":"bio-immune-response","status":"validated"},
+        {"id":"bio-antibody-al","status":"validated"},
+        {"id":"bio-agglutination-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-115",
+       "title": "Vaccines and active and passive immunity",
+       "written": true,
+       "diagrams": [{"id":"bio-vaccine-al","status":"validated"},{"id":"bio-gcse-herd-immunity","status":"validated"},{"id":"bio-active-passive-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-116",
+       "title": "HIV, AIDS and antibiotics",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-hiv-structure-al","status":"validated"},
+        {"id":"bio-hiv-replication-al","status":"validated"},
+        {"id":"bio-aids-course-al","status":"validated"},
+        {"id":"bio-antibiotic-virus-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-117",
+       "title": "Monoclonal antibodies and the ELISA test",
+       "written": true,
+       "diagrams": [{"id":"bio-mab-drug-al","status":"validated"},{"id":"bio-pregnancy-test-al","status":"validated"},{"id":"bio-elisa-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-182",
+       "title": "Surface area to volume ratio and exchange",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-surface-volume","status":"validated"},{"id":"bio-surface-area-volume","status":"validated"},{"id":"bio-large-organisms-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-183",
+       "title": "Gas exchange in single-celled organisms and insects",
+       "written": true,
+       "diagrams": [{"id":"bio-simple-diffusion-al","status":"validated"},{"id":"bio-tracheal-system-al","status":"validated"},{"id":"bio-insect-water-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-184",
+       "title": "Gas exchange in fish",
+       "written": true,
+       "diagrams": [{"id":"bio-gills-al","status":"validated"},{"id":"bio-countercurrent-al","status":"validated"},{"id":"bio-parallel-flow-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-185",
+       "title": "Gas exchange in leaves and xerophytes",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-leaf-section","status":"validated"},{"id":"bio-gcse-stomata","status":"validated"},{"id":"bio-xerophyte-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-186",
+       "title": "The human gas exchange system",
+       "written": true,
+       "diagrams": [{"id":"bio-airway","status":"validated"},{"id":"bio-gcse-airways","status":"validated"},{"id":"bio-alveolus-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-187",
+       "title": "Ventilation of the lungs",
+       "written": true,
+       "diagrams": [{"id":"bio-inspiration-al","status":"validated"},{"id":"bio-gcse-airways","status":"validated"},{"id":"bio-expiration-al","status":"validated"},{"id":"bio-lung-pressure-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-188",
+       "title": "Lung disease and risk factors",
+       "written": true,
+       "diagrams": [{"id":"bio-alveolus-al","status":"validated"},{"id":"bio-lung-disease-al","status":"validated"},{"id":"bio-gcse-smoking-scatter","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-121",
+       "title": "DNA in prokaryotes, eukaryotes and organelles",
+       "written": true,
+       "diagrams": [{"id":"bio-dna-types-al","status":"validated"},{"id":"bio-prokaryotic-cell","status":"validated"},{"id":"bio-dna-packing-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-122",
+       "title": "Genes, loci and the triplet code",
+       "written": true,
+       "diagrams": [{"id":"bio-gene-locus-al","status":"validated"},{"id":"bio-triplet-code-al","status":"validated"},{"id":"bio-intron-exon-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-123",
+       "title": "Genome, proteome, mRNA and tRNA",
+       "written": true,
+       "diagrams": [{"id":"bio-genome-proteome-al","status":"validated"},{"id":"bio-dna-rna-al","status":"validated"},{"id":"bio-mrna-trna-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-124",
+       "title": "Transcription and splicing of pre-mRNA",
+       "written": true,
+       "diagrams": [{"id":"bio-transcription-al","status":"validated"},{"id":"bio-splicing-al","status":"validated"},{"id":"bio-prok-euk-gene-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-125",
+       "title": "Translation at the ribosome",
+       "written": true,
+       "diagrams": [{"id":"bio-translation-al","status":"validated"},{"id":"bio-atp-translation-al","status":"validated"},{"id":"bio-genetic-code","status":"validated"},{"id":"bio-poly-u-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-126",
+       "title": "Gene mutations and non-disjunction",
+       "written": true,
+       "diagrams": [{"id":"bio-gene-mutation-al","status":"validated"},{"id":"bio-mutagens-al","status":"validated"},{"id":"bio-non-disjunction-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-127",
+       "title": "Meiosis and genetic variation",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-meiosis-al","status":"validated"},
+        {"id":"bio-gcse-meiosis","status":"validated"},
+        {"id":"bio-independent-seg-al","status":"validated"},
+        {"id":"bio-crossing-over-al","status":"validated"},
+        {"id":"bio-random-fertilisation-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-128",
+       "title": "Genetic diversity and natural selection",
+       "written": true,
+       "diagrams": [{"id":"bio-genetic-diversity-al","status":"validated"},{"id":"bio-natural-selection-al","status":"validated"},{"id":"bio-adaptations-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-129",
+       "title": "Directional and stabilising selection",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-selection-directional","status":"validated"},
+        {"id":"bio-antibiotic-resistance-al","status":"validated"},
+        {"id":"bio-selection-stabilising","status":"validated"},
+        {"id":"bio-birth-weight-al","status":"validated"},
+        {"id":"bio-gcse-aseptic-technique","status":"validated"},
+        {"id":"bio-rp6-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-130",
+       "title": "Species, courtship and phylogenetic classification",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-courtship-al","status":"validated"},
+        {"id":"bio-phylo-tree-al","status":"validated"},
+        {"id":"bio-taxa-hierarchy-al","status":"validated"},
+        {"id":"bio-immunology-compare-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-131",
+       "title": "Biodiversity and the index of diversity",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-habitat-scale-al","status":"validated"},
+        {"id":"bio-diversity-index-al","status":"validated"},
+        {"id":"bio-farming-conservation-al","status":"validated"},
+        {"id":"bio-gcse-hedgerow-farm","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-132",
+       "title": "Investigating genetic diversity",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-diversity-methods-al","status":"validated"},
+        {"id":"bio-sequence-compare-al","status":"validated"},
+        {"id":"bio-mean-sd-al","status":"validated"},
+        {"id":"bio-normal-distribution","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-137",
+       "title": "Plant growth factors, IAA and tropisms",
+       "written": true,
+       "diagrams": [{"id":"bio-phototropism-al","status":"validated"},{"id":"bio-gravitropism-al","status":"validated"},{"id":"bio-iaa-curve-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-138",
+       "title": "Taxes, kineses and simple reflexes",
+       "written": true,
+       "diagrams": [{"id":"bio-taxis-al","status":"validated"},{"id":"bio-gcse-reflex-arc","status":"validated"},{"id":"bio-kinesis-al","status":"validated"},{"id":"bio-choice-chamber-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-139",
+       "title": "The Pacinian corpuscle and generator potentials",
+       "written": true,
+       "diagrams": [{"id":"bio-pacinian-al","status":"validated"},{"id":"bio-stretch-channel-al","status":"validated"},{"id":"bio-generator-threshold-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-140",
+       "title": "Rods, cones and the human retina",
+       "written": true,
+       "diagrams": [{"id":"bio-retina-al","status":"validated"},{"id":"bio-rod-cone-acuity-al","status":"validated"},{"id":"bio-cone-pigments-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-141",
+       "title": "Myogenic heartbeat and control of heart rate",
+       "written": true,
+       "diagrams": [{"id":"bio-heart-conduction-al","status":"validated"},{"id":"bio-ecg-rate-al","status":"validated"},{"id":"bio-heart-rate-control-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-142",
+       "title": "Myelinated motor neurones and the resting potential",
+       "written": true,
+       "diagrams": [{"id":"bio-motor-neurone-al","status":"validated"},{"id":"bio-resting-potential-al","status":"validated"},{"id":"bio-microelectrode-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-143",
+       "title": "Action potentials and their conduction",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-action-potential","status":"validated"},
+        {"id":"bio-ap-channels-al","status":"validated"},
+        {"id":"bio-saltatory-al","status":"validated"},
+        {"id":"bio-refractory-speed-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-144",
+       "title": "Cholinergic synapses and the neuromuscular junction",
+       "written": true,
+       "diagrams": [{"id":"bio-synapse-al","status":"validated"},{"id":"bio-summation-al","status":"validated"},{"id":"bio-nmj-al","status":"validated"},{"id":"bio-synapse-drugs-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-145",
+       "title": "Skeletal muscle structure and fibre types",
+       "written": true,
+       "diagrams": [{"id":"bio-antagonistic-al","status":"validated"},{"id":"bio-muscle-structure-al","status":"validated"},{"id":"bio-sarcomere","status":"validated"},{"id":"bio-fibre-types-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-146",
+       "title": "The sliding filament model of contraction",
+       "written": true,
+       "diagrams": [{"id":"bio-sarcoplasmic-al","status":"validated"},{"id":"bio-cross-bridge-al","status":"validated"},{"id":"bio-phosphocreatine-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-147",
+       "title": "Homeostasis, negative and positive feedback",
+       "written": true,
+       "diagrams": [{"id":"bio-enzyme-limits-al","status":"validated"},{"id":"bio-separate-mechanisms-al","status":"validated"},{"id":"bio-positive-feedback-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-148",
+       "title": "Insulin, glucagon, adrenaline and the liver",
+       "written": true,
+       "diagrams": [{"id":"bio-liver-glucose-al","status":"validated"},{"id":"bio-insulin-action-al","status":"validated"},{"id":"bio-second-messenger-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-149",
+       "title": "Diabetes and measuring glucose concentration",
+       "written": true,
+       "diagrams": [{"id":"bio-glucose-factors-al","status":"validated"},{"id":"bio-diabetes-types-al","status":"validated"},{"id":"bio-glucose-colorimeter-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-150",
+       "title": "Osmoregulation and the nephron",
+       "written": true,
+       "diagrams": [{"id":"bio-nephron-al","status":"validated"},{"id":"bio-ultrafiltration-al","status":"validated"},{"id":"bio-loop-henle-al","status":"validated"},{"id":"bio-adh-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-171",
+       "title": "Genotype, phenotype and monohybrid inheritance",
+       "written": true,
+       "diagrams": [{"id":"bio-geno-pheno-al","status":"validated"},{"id":"bio-monohybrid-cross","status":"validated"},{"id":"bio-codominance-al","status":"validated"},{"id":"bio-abo-cross","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-172",
+       "title": "Dihybrid crosses and independent assortment",
+       "written": true,
+       "diagrams": [{"id":"bio-gametes-dihybrid-al","status":"validated"},{"id":"bio-dihybrid-cross","status":"validated"},{"id":"bio-dihybrid-peas-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-173",
+       "title": "Sex linkage and X-linked disorders",
+       "written": true,
+       "diagrams": [{"id":"bio-xy-al","status":"validated"},{"id":"bio-xlinked-cross","status":"validated"},{"id":"bio-haemophilia-family-al","status":"validated"},{"id":"bio-pedigree-xlinked","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-174",
+       "title": "Autosomal linkage and epistasis",
+       "written": true,
+       "diagrams": [{"id":"bio-linked-genes-al","status":"validated"},{"id":"bio-crossover-linkage","status":"validated"},{"id":"bio-epistasis-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-175",
+       "title": "The chi-squared test in genetics",
+       "written": true,
+       "diagrams": [{"id":"bio-dihybrid-peas-al","status":"validated"},{"id":"bio-chi-squared-al","status":"validated"},{"id":"bio-chi-decision-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-176",
+       "title": "Populations, gene pools and the Hardy–Weinberg principle",
+       "written": true,
+       "diagrams": [{"id":"bio-gene-pool-al","status":"validated"},{"id":"bio-hw-conditions-al","status":"validated"},{"id":"bio-hardy-weinberg","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-177",
+       "title": "Variation, natural selection and types of selection",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-variation-sources-al","status":"validated"},
+        {"id":"bio-differential-survival-al","status":"validated"},
+        {"id":"bio-selection-types-al","status":"validated"},
+        {"id":"bio-selection-disruptive","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-178",
+       "title": "Speciation and genetic drift",
+       "written": true,
+       "diagrams": [{"id":"bio-allopatric-al","status":"validated"},{"id":"bio-sympatric-al","status":"validated"},{"id":"bio-drift-al","status":"validated"},{"id":"bio-genetic-drift","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-179",
+       "title": "Ecosystems, niches and carrying capacity",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-ecosystem-levels-al","status":"validated"},
+        {"id":"bio-niche-al","status":"validated"},
+        {"id":"bio-carrying-capacity-al","status":"validated"},
+        {"id":"bio-gcse-predator-prey","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-180",
+       "title": "Estimating population size and RP12",
+       "written": true,
+       "diagrams": [{"id":"bio-random-quadrat-al","status":"validated"},{"id":"bio-mark-recapture-al","status":"validated"},{"id":"bio-belt-transect-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-181",
+       "title": "Succession and the conservation of habitats",
+       "written": true,
+       "diagrams": [{"id":"bio-succession-al","status":"validated"},{"id":"bio-conservation-al","status":"validated"},{"id":"bio-farming-conservation-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-156",
+       "title": "Gene mutations and their effects on polypeptides",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-mutation-kinds-al","status":"validated"},
+        {"id":"bio-mutagens-al","status":"validated"},
+        {"id":"bio-mutation-frameshift","status":"validated"},
+        {"id":"bio-mutation-effect-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-157",
+       "title": "Totipotent, pluripotent and induced stem cells",
+       "written": true,
+       "diagrams": [{"id":"bio-potency-al","status":"validated"},{"id":"bio-selective-genes-al","status":"validated"},{"id":"bio-ips-al","status":"validated"},{"id":"bio-marrow-transplant-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-158",
+       "title": "Transcription factors, RNA interference and phenotype",
+       "written": true,
+       "diagrams": [{"id":"bio-oestrogen-tf-al","status":"validated"},{"id":"bio-rnai-al","status":"validated"},{"id":"bio-twins-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-159",
+       "title": "Epigenetic control of gene expression",
+       "written": true,
+       "diagrams": [{"id":"bio-methylation-al","status":"validated"},{"id":"bio-acetylation-al","status":"validated"},{"id":"bio-epigenetic-therapy-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-160",
+       "title": "Tumours, oncogenes and tumour suppressor genes",
+       "written": true,
+       "diagrams": [{"id":"bio-tumour-types-al","status":"validated"},{"id":"bio-oncogene-al","status":"validated"},{"id":"bio-breast-oestrogen-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-161",
+       "title": "Genome projects, genomes and proteomes",
+       "written": true,
+       "diagrams": [{"id":"bio-genome-vaccine-al","status":"validated"},{"id":"bio-complex-genome-al","status":"validated"},{"id":"bio-sequencer-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-162",
+       "title": "Producing DNA fragments for gene technology",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-transgenic-al","status":"validated"},
+        {"id":"bio-reverse-transcriptase-al","status":"validated"},
+        {"id":"bio-sticky-ends-al","status":"validated"},
+        {"id":"bio-gene-machine-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-163",
+       "title": "Amplifying DNA by PCR and in host cells",
+       "written": true,
+       "diagrams": [{"id":"bio-pcr-al","status":"validated"},{"id":"bio-vector-insert-al","status":"validated"},{"id":"bio-transformation-al","status":"validated"},{"id":"bio-marker-gene-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-164",
+       "title": "Recombinant DNA technology, its uses and gene therapy",
+       "written": true,
+       "diagrams": [{"id":"bio-fermenter-al","status":"validated"},{"id":"bio-gcse-golden-rice","status":"validated"},{"id":"bio-gm-crop-al","status":"validated"},{"id":"bio-gene-therapy-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-165",
+       "title": "DNA probes, screening and genetic counselling",
+       "written": true,
+       "diagrams": [{"id":"bio-probe-al","status":"validated"},{"id":"bio-microarray-al","status":"validated"},{"id":"bio-counselling-al","status":"validated"},{"id":"bio-personalised-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-166",
+       "title": "Genetic fingerprinting and gel electrophoresis",
+       "written": true,
+       "diagrams": [{"id":"bio-vntr-al","status":"validated"},{"id":"bio-gel-tank-al","status":"validated"},{"id":"bio-gel-calibration","status":"validated"},{"id":"bio-fingerprints-al","status":"validated"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       }

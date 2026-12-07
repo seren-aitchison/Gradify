@@ -93,6 +93,18 @@ test("references: Harvard, APA, Vancouver and IEEE, with in-text forms", () => {
   assert.equal(cite("apa", "book", { authors: "A, B; C, D; E, F", year: "2020", title: "T" }).intext, "(A et al., 2020)");
 });
 
+test("references: MLA 9 and Chicago 18 (notes and bibliography)", () => {
+  const f = { authors: "Roediger, Henry L; Karpicke, Jeffrey D", year: "2006", title: "Test-enhanced learning", source: "Psychological Science", volume: "17", issue: "3", pages: "249-255", doi: "10.1111/j.1467-9280.2006.01693.x" };
+  assert.equal(cite("mla", "journal", f).ref, 'Roediger, Henry L., and Jeffrey D. Karpicke. "Test-enhanced learning." *Psychological Science*, vol. 17, no. 3, 2006, pp. 249-255. https://doi.org/10.1111/j.1467-9280.2006.01693.x.');
+  assert.equal(cite("mla", "journal", f).intext, "(Roediger and Karpicke)");
+  assert.equal(cite("mla", "book", { authors: "A, Bo; C, Di; E, Fa", year: "2020", title: "T", publisher: "P", edition: "2nd" }).ref, "A, Bo, et al. *T*. 2nd ed., P, 2020.");
+  const c = cite("chicago", "journal", f);
+  assert.equal(c.ref, 'Roediger, Henry L., and Jeffrey D. Karpicke. "Test-enhanced learning." *Psychological Science* 17, no. 3 (2006): 249-255. https://doi.org/10.1111/j.1467-9280.2006.01693.x.');
+  assert.equal(c.intext, 'Henry L. Roediger and Jeffrey D. Karpicke, "Test-enhanced learning," *Psychological Science* 17, no. 3 (2006).');
+  assert.equal(c.label, "First footnote");
+  assert.equal(cite("chicago", "book", { authors: "Smith, Jo", year: "2019", title: "T", place: "London", publisher: "P" }).ref, "Smith, Jo. *T*. London: P, 2019.");
+});
+
 test("essay, presentation, research question, literature review, group split and question deconstructor", () => {
   const o = essayOutline("Q", 2000, "T", 3);
   assert.equal(o.length, 6); assert.ok(Math.abs(o.reduce((a, p) => a + p.words, 0) - 2000) <= 30);
@@ -240,4 +252,14 @@ test("chemistry, maths and biology calculators: moles, titration, quadratics, Pu
   assert.equal(m.lincoln({ first: 10, second: 5, marked: 6 }), null);
   assert.ok(Math.abs(m.simpson({ counts: "10, 10, 10" }).D - 0.6897) < 1e-4);
   assert.ok(Math.abs(m.simpson({ counts: "28 2 1" }).D - 0.1849) < 1e-4);
+});
+
+test("references: an organisation as author is kept whole, in every style", () => {
+  const w = { authors: "Nursing and Midwifery Council", year: "2018", title: "The Code", url: "https://www.nmc.org.uk/standards/code/", accessed: "6 December 2026" };
+  assert.equal(cite("harvard", "web", w).intext, "(Nursing and Midwifery Council, 2018)");
+  assert.match(cite("harvard", "web", w).ref, /^Nursing and Midwifery Council \(2018\) \*The Code\*\. Available at:/);
+  assert.match(cite("apa", "web", w).ref, /^Nursing and Midwifery Council\. \(2018\)\./);
+  assert.equal(cite("mla", "web", w).intext, "(Nursing and Midwifery Council)");
+  // people joined with "and" are still two people
+  assert.equal(cite("harvard", "book", { authors: "Smith, J and Jones, K", year: "2020", title: "T" }).ref, "Smith, J. and Jones, K. (2020) *T*.");
 });

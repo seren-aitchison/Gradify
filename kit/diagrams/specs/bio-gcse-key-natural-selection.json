@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-key-natural-selection",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Key ideas: genes, environment and evolution",
+ "title": "Natural selection in beetles",
+ "caption": "Brown beetles on brown soil are harder for birds to see, so more survive and reproduce. Over many generations the population becomes mostly brown.",
+ "alt": "Numbered picture panels joined by arrows: 1, variation (from mutations); 2, best suited (more likely to survive); 3, reproduce (genes passed on); 4, evolution (the population changes).",
+ "description": [
+  "Variation: the beetles differ in colour.",
+  "The brown beetles, best suited to the brown soil, are more likely to survive.",
+  "They reproduce and pass on their genes.",
+  "Over many generations, most of the population is brown: evolution."
+ ],
+ "template": "pic_keyNaturalSelection",
+ "labels": [
+  "variation",
+  "best suited",
+  "reproduce",
+  "evolution"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

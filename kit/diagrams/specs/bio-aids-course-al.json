@@ -1,0 +1,28 @@
+{
+ "id": "bio-aids-course-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "HIV, AIDS and antibiotics",
+ "title": "From HIV infection to AIDS",
+ "caption": "Without treatment, helper T cells fall over about ten years while HIV levels rise again; below 200 per mm³, AIDS is diagnosed and opportunistic infections appear.",
+ "alt": "A graph over ten years: a green line of helper T cells falling from 1000 to about 120 per mm³, crossing a red dashed line at 200 marked AIDS; a red dashed line of HIV peaking early, dipping, then rising; small teal blobs for opportunistic infections near the end.",
+ "description": [
+  "Helper T cells.",
+  "HIV.",
+  "Opportunistic infections."
+ ],
+ "template": "aidsCourseAL",
+ "labels": [
+  "helper T cells",
+  "HIV",
+  "opportunistic infections"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "falls",
+   "text": "helper T cells fall below 200"
+  }
+ ]
+}

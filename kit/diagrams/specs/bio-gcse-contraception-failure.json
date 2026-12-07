@@ -1,0 +1,53 @@
+{
+ "id": "bio-gcse-contraception-failure",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Contraception",
+ "title": "How often each method fails",
+ "caption": "The percentage of women who become pregnant within a year while using each method, in typical use. The implant is under 1%, shown here as 1; barrier methods range from 15 to 24%, shown here as 20.",
+ "alt": "A bar chart of failure rate in typical use over a year: implant about 1%; injection 3%; pill or patch 8%; barrier methods about 20%.",
+ "description": [
+  "Implant: under 1% become pregnant in a year.",
+  "Injection: 3%.",
+  "Pill or patch: 8%.",
+  "Barrier methods: 15 to 24%, shown as 20.",
+  "Lower bars mean the method is more effective."
+ ],
+ "renderer": "barchart",
+ "categories": [
+  "implant",
+  "injection",
+  "pill or patch",
+  "barrier"
+ ],
+ "values": [
+  1,
+  3,
+  8,
+  20
+ ],
+ "range": {
+  "y": [
+   0,
+   25
+  ]
+ },
+ "ticks": [
+  5,
+  10,
+  15,
+  20,
+  25
+ ],
+ "axisLabels": [
+  "method",
+  "% pregnant within a year"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "barrier",
+   "name": "barrier methods fail most often"
+  }
+ ]
+}

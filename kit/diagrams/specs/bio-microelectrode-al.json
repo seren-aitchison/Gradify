@@ -1,0 +1,28 @@
+{
+ "id": "bio-microelectrode-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Myelinated motor neurones and the resting potential",
+ "title": "Measuring the resting potential",
+ "caption": "A microelectrode inside the axon and a reference electrode outside are connected to an oscilloscope. At rest it shows about −70 mV: the inside is negative relative to the outside.",
+ "alt": "A sausage-shaped axon with a fine glass electrode pushed into it and a second electrode in the fluid outside, both wired to an oscilloscope showing a flat line at −70 mV.",
+ "description": [
+  "Microelectrode.",
+  "Reference electrode.",
+  "Oscilloscope."
+ ],
+ "template": "microelectrodeAL",
+ "labels": [
+  "microelectrode",
+  "reference electrode",
+  "oscilloscope"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "negative",
+   "text": "the reading is negative"
+  }
+ ]
+}

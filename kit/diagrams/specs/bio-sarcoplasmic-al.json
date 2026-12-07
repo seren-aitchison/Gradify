@@ -1,0 +1,28 @@
+{
+ "id": "bio-sarcoplasmic-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The sliding filament model of contraction",
+ "title": "T-tubules and the sarcoplasmic reticulum",
+ "caption": "Depolarisation spreads along the sarcolemma and down the T-tubules into the fibre. This makes the sarcoplasmic reticulum release calcium ions among the myofibrils, starting contraction.",
+ "alt": "A muscle fibre with two banded myofibrils. Three vertical T-tubules cross it; purple sacs of sarcoplasmic reticulum sit beside them, releasing Ca²⁺.",
+ "description": [
+  "T-tubules.",
+  "Sarcoplasmic reticulum.",
+  "Myofibrils."
+ ],
+ "template": "sarcoplasmicAL",
+ "labels": [
+  "T-tubules",
+  "sarcoplasmic reticulum",
+  "myofibrils"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "store",
+   "text": "the reticulum stores calcium"
+  }
+ ]
+}

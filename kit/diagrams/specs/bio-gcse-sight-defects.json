@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-sight-defects",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Defects of the eye",
+ "title": "Myopia and hyperopia compared",
+ "caption": "In myopia the eyeball is usually too long, so light focuses in front of the retina and distant objects look blurred. In hyperopia the eyeball is usually too short, so light would focus behind the retina and near objects look blurred.",
+ "alt": "A picture of eye defects (not focused on the retina) at the top, linked to pictures of: myopia (focus in front); hyperopia (focus behind).",
+ "description": [
+  "Myopia (short sight): the eyeball is often too long, so light focuses in front of the retina. Distant objects look blurred.",
+  "Hyperopia (long sight): the eyeball is often too short, so light would focus behind the retina. Near objects look blurred."
+ ],
+ "template": "pic_sightDefects",
+ "labels": [
+  "eye defects",
+  "myopia",
+  "hyperopia"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

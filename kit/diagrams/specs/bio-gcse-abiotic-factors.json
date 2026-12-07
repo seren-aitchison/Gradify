@@ -1,0 +1,37 @@
+{
+ "id": "bio-gcse-abiotic-factors",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Abiotic and biotic factors",
+ "title": "Abiotic factors",
+ "caption": "Non-living factors that affect a community: light intensity, temperature, moisture, soil pH and minerals, wind, carbon dioxide for plants, and oxygen for animals in water.",
+ "alt": "A scene with the sun, a thermometer, a rain cloud, wind lines, plants with CO₂ arrowed towards them, a soil test tube, and a fish in water with bubbles and O₂.",
+ "description": [
+  "Seven abiotic factors."
+ ],
+ "template": "abioticFactors",
+ "labels": [
+  "light intensity",
+  "temperature",
+  "moisture levels",
+  "soil pH",
+  "wind",
+  "carbon dioxide",
+  "oxygen levels"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "seven",
+   "text": "seven factors"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Environmental change and distribution"
+  }
+ ]
+}

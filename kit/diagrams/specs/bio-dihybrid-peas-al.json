@@ -1,0 +1,37 @@
+{
+ "id": "bio-dihybrid-peas-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Dihybrid crosses and independent assortment",
+ "title": "The four phenotypes of a dihybrid cross",
+ "caption": "Mendel crossed RrYy plants and counted 315 round yellow, 108 round green, 101 wrinkled yellow and 32 wrinkled green peas: close to a 9 : 3 : 3 : 1 ratio.",
+ "alt": "Four bars with pea pictures above: round yellow peas over a tall bar of 315, round green over 108, wrinkled yellow over 101 and one wrinkled green pea over a short bar of 32, with 9, 3, 3, 1 underneath.",
+ "description": [
+  "Round yellow.",
+  "Round green.",
+  "Wrinkled yellow.",
+  "Wrinkled green."
+ ],
+ "template": "dihybridPeasAL",
+ "labels": [
+  "round yellow",
+  "round green",
+  "wrinkled yellow",
+  "wrinkled green"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "ratio",
+   "text": "9 : 3 : 3 : 1"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "The chi-squared test in genetics"
+  }
+ ]
+}

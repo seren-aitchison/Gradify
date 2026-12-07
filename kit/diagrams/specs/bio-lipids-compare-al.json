@@ -1,0 +1,45 @@
+{
+ "id": "bio-lipids-compare-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Triglycerides and phospholipids",
+ "title": "A triglyceride and a phospholipid",
+ "caption": "A triglyceride has three fatty acids joined to glycerol by ester bonds. In a phospholipid one fatty acid is replaced by a phosphate-containing group (shaded), which is polar and attracts water, while the two fatty acid tails are hydrophobic. The tails are drawn short (8 carbons) to fit.",
+ "alt": "Structures of a triglyceride with three fatty acid chains and a phospholipid with two fatty acid chains and a phosphate-containing group.",
+ "description": [
+  "A triglyceride: glycerol with three fatty acids, joined by three ester bonds.",
+  "A phospholipid: glycerol with two fatty acids, and a phosphate-containing group in place of the third.",
+  "The phosphate-containing group is polar, so it is hydrophilic; the fatty acid tails are hydrophobic."
+ ],
+ "renderer": "structures",
+ "panels": [
+  {
+   "smiles": "CCCCCCCC(=O)OCC(OC(=O)CCCCCCC)COC(=O)CCCCCCC",
+   "label": "triglyceride",
+   "sub": "three fatty acids",
+   "formula": "C27H50O6",
+   "groups": [
+    "ester"
+   ]
+  },
+  {
+   "smiles": "CCCCCCCC(=O)OCC(COP(=O)(O)OCCN)OC(=O)CCCCCCC",
+   "label": "phospholipid",
+   "sub": "two fatty acids + phosphate group",
+   "formula": "C21H42NO8P",
+   "groups": [
+    "ester"
+   ],
+   "highlight": [
+    {
+     "group": "[PX4](=O)(O)(O)O",
+     "colour": "a2"
+    }
+   ]
+  }
+ ],
+ "bond": [
+  22,
+  18
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "bio-iaa-curve-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Plant growth factors, IAA and tropisms",
+ "title": "How IAA concentration affects root and shoot growth",
+ "caption": "Roots are far more sensitive to IAA than shoots. A concentration that strongly speeds shoot growth already causes inhibition of root growth.",
+ "alt": "Two curves against IAA concentration on a log scale. Root growth peaks at a very low concentration and falls below zero into inhibition; shoot growth peaks at a much higher concentration.",
+ "description": [
+  "Root growth.",
+  "Shoot growth.",
+  "Inhibition."
+ ],
+ "template": "iaaCurveAL",
+ "labels": [
+  "root growth",
+  "shoot growth",
+  "inhibition"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "rootLower",
+   "text": "roots respond at lower concentrations"
+  }
+ ]
+}

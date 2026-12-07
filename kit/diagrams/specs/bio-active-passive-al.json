@@ -1,0 +1,35 @@
+{
+ "id": "bio-active-passive-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Vaccines and active and passive immunity",
+ "title": "Active and passive immunity",
+ "caption": "Active: a vaccine or infection stimulates the person's own B cells, making antibodies and memory cells, slow to start but long-lasting. Passive: antibodies from a mother or an injection give immediate but short-lived protection.",
+ "alt": "Left panel: a syringe, a B cell, an antibody and two memory cells above a graph whose line rises slowly and stays high. Right panel: a mother and baby with antibodies passing between them above a graph whose line jumps up at once then falls to zero.",
+ "description": [
+  "Active immunity.",
+  "Memory cells.",
+  "Passive immunity.",
+  "Antibodies from another source."
+ ],
+ "template": "activePassiveAL",
+ "labels": [
+  "active immunity",
+  "memory cells",
+  "passive immunity",
+  "antibodies from another source"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "activeLasts",
+   "text": "active immunity lasts longer"
+  },
+  {
+   "type": "fact",
+   "id": "passiveFaster",
+   "text": "passive immunity is immediate"
+  }
+ ]
+}

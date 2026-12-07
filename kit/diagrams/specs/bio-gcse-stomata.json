@@ -1,0 +1,33 @@
+{
+ "id": "bio-gcse-stomata",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Plant tissues and the leaf",
+ "title": "Open and closed stomata",
+ "caption": "Seen from below, each stoma is a pore between two guard cells. When the guard cells take in water and swell, they bend apart and the stoma opens, usually in the light. When they lose water they straighten and the stoma closes, in the dark or when the plant is short of water.",
+ "alt": "Two views of the underside of a leaf, each a patch of jigsaw-shaped epidermis cells. On the left, two bean-shaped green guard cells bow apart around a dark open pore. On the right, the two guard cells lie straight against each other and the pore is closed.",
+ "description": [
+  "Open: guard cells swollen with water, bowed apart.",
+  "Closed: guard cells have lost water and lie straight."
+ ],
+ "template": "stomata",
+ "labels": [
+  "guard cells",
+  "stoma"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "openWider",
+   "text": "the open stoma is many times wider than the closed one"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Gas exchange in leaves and xerophytes"
+  }
+ ]
+}

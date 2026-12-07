@@ -1,0 +1,95 @@
+{
+ "id": "bio-gcse-glucose-meal",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Controlling blood glucose",
+ "title": "Blood glucose after a meal",
+ "caption": "In a person without diabetes, blood glucose rises after a meal, insulin is released, and the level falls back to normal within about two hours. The numbers are illustrative.",
+ "alt": "A graph of blood glucose concentration against time after a meal. It starts at about 5, rises to a peak of about 8 at 45 minutes, and falls back to about 5 by 120 minutes.",
+ "description": [
+  "Before the meal: about 5 mmol/dm³.",
+  "After the meal it rises to a peak at about 45 minutes.",
+  "Insulin brings it back down to about 5 within two hours.",
+  "The values are illustrative."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   180
+  ],
+  "y": [
+   0,
+   20
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   30,
+   60,
+   90,
+   120,
+   150,
+   180
+  ],
+  [
+   5,
+   10,
+   15,
+   20
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time after meal / min",
+  "blood glucose / mmol/dm³"
+ ],
+ "curves": [
+  {
+   "expr": "5+3*exp(-((x-45)/30)^2)",
+   "colour": "a1",
+   "domain": [
+    0,
+    180
+   ],
+   "label": "without diabetes",
+   "labelAt": [
+    100,
+    10
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "x": 0,
+   "label": "meal"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "5+3*exp(-((x-45)/30)^2)",
+   "x": 45,
+   "between": [
+    7.5,
+    8.5
+   ],
+   "name": "glucose peaks after the meal"
+  },
+  {
+   "type": "value",
+   "expr": "5+3*exp(-((x-45)/30)^2)",
+   "x": 150,
+   "between": [
+    4.5,
+    5.5
+   ],
+   "name": "it falls back to normal"
+  }
+ ]
+}

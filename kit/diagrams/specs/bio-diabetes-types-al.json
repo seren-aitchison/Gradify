@@ -1,0 +1,28 @@
+{
+ "id": "bio-diabetes-types-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Diabetes and measuring glucose concentration",
+ "title": "Type I and type II diabetes",
+ "caption": "In type I diabetes the body's immune system destroys the beta cells, so almost no insulin is made. In type II diabetes insulin is still made, but target cells respond to it less well.",
+ "alt": "Two panels. Left: an islet with crossed-out cells and antibodies round it. Right: an islet of healthy blue beta cells releasing insulin towards a target cell whose receptors respond weakly.",
+ "description": [
+  "Type I diabetes.",
+  "Type II diabetes.",
+  "Beta cells."
+ ],
+ "template": "diabetesTypesAL",
+ "labels": [
+  "type I diabetes",
+  "type II diabetes",
+  "beta cells"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "differ",
+   "text": "insulin is absent in type I but made in type II"
+  }
+ ]
+}

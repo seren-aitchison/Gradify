@@ -1,0 +1,28 @@
+{
+ "id": "bio-positive-feedback-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Homeostasis, negative and positive feedback",
+ "title": "Positive feedback in childbirth",
+ "caption": "When the baby's head presses on the cervix, more oxytocin is released, so the uterus contracts harder and the head presses harder still. In positive feedback the change grows until birth ends it.",
+ "alt": "A uterus with a baby's head on the cervix, beside a loop of four boxes: head presses on cervix, more oxytocin, stronger contractions, head pushes harder.",
+ "description": [
+  "Cervix.",
+  "Oxytocin.",
+  "Positive feedback."
+ ],
+ "template": "positiveFeedbackAL",
+ "labels": [
+  "cervix",
+  "oxytocin",
+  "positive feedback"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "amplify",
+   "text": "the change is amplified"
+  }
+ ]
+}

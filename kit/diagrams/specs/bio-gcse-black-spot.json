@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-black-spot",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Fungal and protist diseases",
+ "title": "Rose black spot",
+ "caption": "Spores of the rose black spot fungus are spread by water or wind. Purple or black spots form on the leaves, which often turn yellow and fall early, so the plant photosynthesises less and grows less.",
+ "alt": "Numbered picture panels joined by arrows: 1, spreads by water and wind (spores carried); 2, black spots (on the leaves); 3, fall off early (leaves turn yellow); 4, grows less (less photosynthesis).",
+ "description": [
+  "Spores of the fungus are carried by water or wind.",
+  "Purple or black spots develop on the leaves.",
+  "The leaves often turn yellow and drop off early.",
+  "With fewer healthy leaves, the plant photosynthesises less and grows less."
+ ],
+ "template": "pic_blackSpot",
+ "labels": [
+  "spreads by water and wind",
+  "black spots",
+  "fall off early",
+  "grows less"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

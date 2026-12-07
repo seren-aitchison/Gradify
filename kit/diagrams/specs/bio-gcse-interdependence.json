@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-interdependence",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Ecosystems and interdependence",
+ "title": "Interdependence",
+ "caption": "Species depend on each other: bees pollinate flowers that feed them; birds spread seeds from berries they eat; trees shelter birds and insects. Removing one species affects others.",
+ "alt": "Three panels: a bee between two flowers; a bush of red berries with a bird flying off and a seedling growing from a dropped seed; a tree with a nest, a bird and a moth.",
+ "description": [
+  "Pollination.",
+  "Seed dispersal.",
+  "Shelter."
+ ],
+ "template": "interdependence",
+ "labels": [
+  "pollination",
+  "seed dispersal",
+  "shelter"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three links"
+  }
+ ]
+}

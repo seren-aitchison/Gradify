@@ -1,0 +1,30 @@
+{
+ "id": "bio-vector-insert-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Amplifying DNA by PCR and in host cells",
+ "title": "Putting a gene into a plasmid",
+ "caption": "A promoter and a terminator are added either side of the gene. The plasmid is cut with the same restriction enzyme, and DNA ligase joins the gene into it, making a recombinant plasmid.",
+ "alt": "A DNA fragment with a yellow promoter, green gene and red terminator, and an arrow to a blue plasmid ring with the green gene set into it and purple ligase at each join.",
+ "description": [
+  "Promoter.",
+  "Terminator.",
+  "Plasmid.",
+  "DNA ligase."
+ ],
+ "template": "vectorInsertAL",
+ "labels": [
+  "promoter",
+  "terminator",
+  "plasmid",
+  "DNA ligase"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "same",
+   "text": "the same enzyme cuts both"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-glucose-feedback",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Controlling blood glucose",
+ "title": "Controlling blood glucose",
+ "caption": "When blood glucose rises, the pancreas releases insulin and glucose moves into cells. When it falls too low, the pancreas releases glucagon and glucose is released from the liver. Either way it returns to normal.",
+ "alt": "Picture panels round a loop of arrows: glucose rises (e.g. after a meal); then insulin released (by the pancreas); then glucose into cells (stored as glycogen); then back to normal; then back to the start.",
+ "description": [
+  "After a meal, blood glucose concentration rises.",
+  "The pancreas detects the rise and releases insulin.",
+  "Glucose moves from the blood into cells; liver and muscle cells store it as glycogen.",
+  "Blood glucose falls back to normal."
+ ],
+ "template": "pic_glucoseFeedback",
+ "labels": [
+  "glucose rises",
+  "insulin released",
+  "glucose into cells",
+  "back to normal"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "closesLoop",
+   "text": "the last step leads back to the first"
+  }
+ ]
+}

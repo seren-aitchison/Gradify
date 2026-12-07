@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-phagocytosis",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Human defence systems",
+ "title": "Phagocytosis",
+ "caption": "A phagocyte, a type of white blood cell, moves towards a pathogen, surrounds and engulfs it, and digests it with enzymes.",
+ "alt": "Numbered picture panels joined by arrows: 1, phagocytes (white blood cells); 2, engulf pathogens (surround them); 3, digests it (with enzymes); 4, destroy.",
+ "description": [
+  "A phagocyte, a type of white blood cell, moves towards a pathogen.",
+  "It surrounds the pathogen and takes it into the cell.",
+  "Enzymes inside the phagocyte digest the pathogen.",
+  "The pathogen is destroyed."
+ ],
+ "template": "pic_phagocytosis",
+ "labels": [
+  "phagocytes",
+  "engulf pathogens",
+  "digests it",
+  "destroy"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

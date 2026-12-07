@@ -34,5 +34,12 @@
    "id": "companionNucleus",
    "text": "the companion cell has a nucleus"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Transport in plants"
+  }
  ]
 }

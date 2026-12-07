@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-chloroplast",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Photosynthesis",
+ "title": "Light absorbed by a chloroplast",
+ "caption": "A palisade cell is packed with chloroplasts. Inside each chloroplast, stacks of membranes hold chlorophyll, which absorbs light. Because energy is taken in from the light, photosynthesis is endothermic.",
+ "alt": "On the left, a tall plant cell with a thick green wall, a central vacuole and chloroplasts round its edge. Dashed lines lead from one chloroplast to an enlarged oval chloroplast on the right, which contains stacks of green chlorophyll membranes. Three yellow arrows of light point down into it.",
+ "description": [
+  "A palisade cell with many chloroplasts.",
+  "One chloroplast, enlarged: stacks of chlorophyll.",
+  "Light energy goes in: photosynthesis is endothermic."
+ ],
+ "template": "palisadeCell",
+ "labels": [
+  "cell wall",
+  "vacuole",
+  "chloroplast",
+  "chlorophyll"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "lightIntoChloroplast",
+   "text": "light energy goes into the chloroplast"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "bio-gcse-ge-scales",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genetic engineering",
+ "title": "Weighing up genetic engineering",
+ "caption": "Benefits include higher yields, medicines such as insulin, and possible treatments for inherited disorders. Concerns include effects on wild flowers and insects, health effects not fully known, and ethical objections.",
+ "alt": "A balance. The left pan, labelled benefits, holds a tomato, a medicine bottle and a plant. The right pan, labelled risks and objections, holds an insect, a flower and a question mark.",
+ "description": [
+  "Benefits: yields, insulin, treating disorders.",
+  "Risks: wildlife, health unknowns, ethics."
+ ],
+ "template": "geScales",
+ "labels": [
+  "benefits",
+  "risks"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "bothSides",
+   "text": "both benefits and risks"
+  }
+ ]
+}

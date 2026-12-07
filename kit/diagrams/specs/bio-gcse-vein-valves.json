@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-vein-valves",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Blood vessels",
+ "title": "Valves in a vein",
+ "caption": "Blood flowing towards the heart pushes the flaps of a valve open. If blood starts to flow backwards it fills the flaps and pushes them shut, so blood in the veins moves one way only.",
+ "alt": "Two lengths of vein side by side. In the left one an arrow points up, towards the heart, and the valve's two flaps are pushed open. In the right one an arrow points down, backwards, and the flaps meet in the middle, closed, with a red cross.",
+ "description": [
+  "Flow towards the heart: the valve opens.",
+  "Backflow: the flaps fill and close the vein."
+ ],
+ "template": "veinValves",
+ "labels": [
+  "vein",
+  "valve opens",
+  "valve closes"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "oneWay",
+   "text": "the valves let blood flow towards the heart only"
+  }
+ ]
+}

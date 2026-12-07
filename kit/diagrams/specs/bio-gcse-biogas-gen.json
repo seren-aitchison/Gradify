@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-biogas-gen",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Decomposition",
+ "title": "A biogas generator",
+ "caption": "Waste goes into a sealed tank where microorganisms break it down anaerobically, producing methane that is piped off as fuel; leftover slurry is used as fertiliser.",
+ "alt": "A brown box of waste feeding a domed underground tank filled with brown sludge, orange microbes and bubbles; a pipe from the top to a burner with a blue flame; a pipe out the bottom to a heap of slurry.",
+ "description": [
+  "Waste in.",
+  "Anaerobic decay.",
+  "Methane out.",
+  "Slurry out."
+ ],
+ "template": "biogasGen",
+ "labels": [
+  "waste",
+  "anaerobic decay",
+  "methane",
+  "slurry"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "methane",
+   "text": "methane is produced"
+  }
+ ]
+}

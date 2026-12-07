@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-tmv-effect",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Viral diseases",
+ "title": "How TMV slows a plant's growth",
+ "caption": "Tobacco mosaic virus discolours parts of the leaves in a mosaic pattern. Those parts can't photosynthesise properly, so the plant makes less glucose and grows less.",
+ "alt": "Numbered picture panels joined by arrows: 1, TMV (e.g. tomato plants); 2, mosaic pattern (discoloured patches); 3, less photosynthesis; 4, grows less (less glucose made).",
+ "description": [
+  "Tobacco mosaic virus infects a plant, such as a tomato plant.",
+  "Patches of the leaves become discoloured in a mosaic pattern.",
+  "The discoloured patches can't photosynthesise properly.",
+  "The plant makes less glucose, so it grows less."
+ ],
+ "template": "pic_tmvEffect",
+ "labels": [
+  "TMV",
+  "mosaic pattern",
+  "less photosynthesis",
+  "grows less"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

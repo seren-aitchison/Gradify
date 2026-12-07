@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-darwin-voyage",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Darwin and the theory of evolution",
+ "title": "Darwin's voyage",
+ "caption": "Darwin sailed round the world on HMS Beagle from 1831 to 1836. On the Galápagos Islands, off South America, he found finches with beaks suited to different foods: small seeds, insects, and large, hard seeds.",
+ "alt": "A stylised world map with a dashed route looping round the continents, a small sailing ship, and a cluster of dots marking the Galápagos Islands. Below, three finch heads: one with a short beak, one with a long thin beak, and one with a deep, strong beak.",
+ "description": [
+  "Voyage: 1831–1836.",
+  "Galápagos finches with different beaks."
+ ],
+ "template": "darwinVoyage",
+ "labels": [
+  "HMS Beagle",
+  "Galápagos Islands",
+  "finches"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fiveYears",
+   "text": "the voyage lasted five years"
+  },
+  {
+   "type": "fact",
+   "id": "threeBeaks",
+   "text": "three beak types"
+  }
+ ]
+}

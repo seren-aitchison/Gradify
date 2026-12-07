@@ -1,0 +1,28 @@
+{
+ "id": "bio-phosphocreatine-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The sliding filament model of contraction",
+ "title": "Phosphocreatine in a sprint",
+ "caption": "Muscle holds only a little ATP. Phosphocreatine passes its phosphate to ADP to remake ATP quickly without oxygen, for about ten seconds; after that, anaerobic respiration supplies more.",
+ "alt": "Top: PCr plus ADP gives ATP plus creatine. Below: a timeline of a sprint, with a short yellow block of stored ATP, a purple block of phosphocreatine to about 10 s, then a pink block of anaerobic respiration.",
+ "description": [
+  "Phosphocreatine.",
+  "ATP.",
+  "Anaerobic respiration."
+ ],
+ "template": "phosphocreatineAL",
+ "labels": [
+  "phosphocreatine",
+  "ATP",
+  "anaerobic respiration"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "pcrLonger",
+   "text": "PCr lasts longer than stored ATP"
+  }
+ ]
+}

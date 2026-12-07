@@ -1,0 +1,32 @@
+{
+ "id": "bio-cell-id-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Antigens and phagocytosis",
+ "title": "Surface molecules that identify cells",
+ "caption": "Body cells carry self molecules that the immune system ignores. Pathogens, cells from other individuals, abnormal body cells and toxins carry non-self molecules.",
+ "alt": "Five panels: a pink body cell ringed with green circles marked self; a teal bacterium with red triangles; a pink cell with orange squares; a lumpy cell with purple circles; scattered purple zigzag toxin molecules. All but the first are marked non-self.",
+ "description": [
+  "Body cell.",
+  "Pathogens.",
+  "Cells from other individuals.",
+  "Abnormal body cells.",
+  "Toxins."
+ ],
+ "template": "cellIdAL",
+ "labels": [
+  "body cell",
+  "pathogens",
+  "cells from other individuals",
+  "abnormal body cells",
+  "toxins"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "four",
+   "text": "four kinds of non-self"
+  }
+ ]
+}

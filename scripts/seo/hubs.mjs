@@ -2,7 +2,7 @@
 // the claims kit/curriculum/coverage.js can back), the changelog, the "Send to Gradify" bookmarklet and the page it
 // opens (send.html), CreateGradify design briefs, InvestorGradify's compound-interest tool, the RSS feed and
 // .well-known/security.txt.
-import { faq, related, esc, ORIGIN, longDate, SUBJECT_FIRST } from "./shell.mjs";
+import { faq, related, esc, ORIGIN, longDate, SUBJECT_FIRST, ORG } from "./shell.mjs";
 import { actionCard } from "../../kit/core/action-card.js";
 import { LANDINGS } from "./tools.mjs";
 import { QUALIFICATIONS, COURSES, STATUS, SYSTEMS } from "../../kit/curriculum/coverage.js";
@@ -225,8 +225,119 @@ function examPrep() {
     ${PREP.map(([h, line, items]) => `<h2>${esc(h)}</h2><p>${esc(line)}</p><ul class="cards">${items.map(([u, n, d]) => `<li><a href="/${u}">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul>`).join("\n    ")}`,
   };
 }
+
+// "what is a good GPA": the US finals search (workstream 2), answered with sourced numbers only, next to the calculator
+const GPA_SOURCES = [
+  ["https://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2022/20220311_NAGB_HSTSpressrelease_vF.pdf", "National Assessment Governing Board: 2019 NAEP High School Transcript Study results (March 2022)"],
+  ["https://nces.ed.gov/nationsreportcard/hsts/", "NCES: the High School Transcript Study"],
+  ["https://www.aamc.org/news/us-medical-schools-enroll-record-number-students-2025", "AAMC: U.S. medical schools enroll record number of students in 2025"],
+  ["https://report.lsac.org/View.aspx?Format=PDF&Report=AdmissionTrendsApplicantsAdmitApps", "LSAC: admission trends, applicants and admitted applicants to ABA-approved law schools"],
+  ["https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-668/subpart-C/section-668.34", "34 CFR 668.34: satisfactory academic progress for federal student aid"],
+];
+function goodGpa() {
+  const qs = [
+    ["What is a good GPA in high school?", "Above the national average of 3.11 (the 2019 graduates in the federal High School Transcript Study) is above typical. A 3.5 or higher is a strong unweighted GPA for most colleges; very selective colleges look for close to 4.0 with hard classes. Your school's own average matters too, so ask your counselor."],
+    ["What is a good GPA in college?", "A 3.0 (a B average) keeps most doors open: many graduate programs and employers that ask for a GPA list 3.0 as a minimum. A 3.5 or higher is strong. Below 2.0 usually means academic probation, and can put federal financial aid at risk."],
+    ["Is a 3.0 GPA good?", "It's a solid B average, close to the 3.11 national high school average in 2019. In college it meets the minimum many graduate programs set. For selective colleges or competitive programs, aim higher."],
+    ["What GPA do you need for medical school?", "Most students who start medical school have very high GPAs: the mean for 2025 matriculants at US MD-granting schools was 3.81, and 3.67 for all applicants (AAMC). Schools weigh your science GPA and MCAT score too, and a few points below the mean isn't automatically a no."],
+    ["What GPA do you need for law school?", "Among applicants admitted to ABA-approved law schools in 2025, the median GPA was 3.68, and the middle half fell between 3.36 and 3.89 (LSAC). Each school publishes its own medians in its class profile, and the LSAT counts heavily alongside GPA."],
+    ["Is a weighted GPA of 4.0 the same as an unweighted 4.0?", "No. A weighted GPA adds points for honors, AP or IB classes, so a 4.0 weighted could be a B+ average in hard classes. Colleges usually see both, and many recalculate GPA their own way."],
+  ];
+  const f = faq(qs);
+  return {
+    path: "what-is-a-good-gpa/index.html", lang: "en-US", title: "What Is a Good GPA? High School and College · Gradify", updated: "2026-12-06",
+    description: "What counts as a good GPA in high school, college, and for medical or law school: the national average (3.11), what 3.0 and 3.5 open up, the 2.0 line for financial aid, with sources.",
+    crumbs: [["What is a good GPA?", "what-is-a-good-gpa/"]],
+    body: `<h1>What is a good GPA?</h1>
+    <p class="answer">It depends on what it's for. The average high school graduate in 2019 had a 3.11 GPA, so anything above that is above typical. In college, 3.0 (a B average) is the minimum many graduate programs ask for, 3.5 and up is strong, and you need about a 2.0 (a C average) by the end of your second year to keep federal financial aid.</p>
+    <p><a class="btn" href="/tools/gpa-calculator/">Work out your GPA</a></p>
+    <h2>GPA in high school</h2>
+    <div class="scroll"><table><thead><tr><th>Unweighted GPA</th><th>What it usually means</th></tr></thead><tbody>
+      <tr><td>3.7 to 4.0</td><td>Mostly A's. Competitive for selective colleges, especially with hard classes.</td></tr>
+      <tr><td>3.5 to 3.6</td><td>A mix of A's and B's. Strong for most four-year colleges.</td></tr>
+      <tr><td>3.0 to 3.4</td><td>Mostly B's, around the national average of 3.11 (2019).</td></tr>
+      <tr><td>2.0 to 2.9</td><td>C's and B's. Many colleges admit students here, and most community colleges are open admission.</td></tr>
+      <tr><td>Below 2.0</td><td>Below a C average: talk to your counselor about a plan.</td></tr>
+    </tbody></table></div>
+    <p>The 3.11 comes from the federal High School Transcript Study, which looked at the transcripts of about 47,000 graduates from 2019. Average GPAs have risen: 2.68 in 1990 and 3.00 in 2009. A "good" GPA is partly relative, so colleges read it next to your school's grading and the classes you took.</p>
+    <h2>GPA in college</h2>
+    <ul>
+      <li><b>2.0 (C average):</b> federal rules for student aid expect at least a C average, or the standing your college needs to graduate, by the end of your second academic year. Many colleges use 2.0 as the line for good standing; below it usually means probation.</li>
+      <li><b>3.0 (B average):</b> a common minimum for graduate programs, scholarships and employers that screen on GPA. Each sets its own rule, so check the ones you want.</li>
+      <li><b>3.5 and above:</b> strong. Many colleges set their dean's list and Latin honors cut-offs in this range, each with its own numbers.</li>
+    </ul>
+    <h2>GPA for medical school and law school</h2>
+    <div class="scroll"><table><thead><tr><th>Program</th><th>Typical GPA</th><th>Source</th></tr></thead><tbody>
+      <tr><td>US MD medical school, students who started in 2025</td><td>Mean 3.81 (applicants: 3.67)</td><td>AAMC</td></tr>
+      <tr><td>ABA-approved law school, applicants admitted in 2025</td><td>Median 3.68; middle half 3.36 to 3.89</td><td>LSAC</td></tr>
+    </tbody></table></div>
+    <p>These are averages, not cut-offs. Medical schools also look closely at your science GPA and MCAT; law schools at your LSAT. Every school publishes its own class profile, and that's the number to compare yourself with.</p>
+    <h2>Weighted or unweighted?</h2>
+    <p>A weighted GPA adds points for honors, AP, IB or dual-enrollment classes (often +0.5 and +1.0), so it can go above 4.0. Compare like with like: a 4.2 weighted and a 3.8 unweighted can be the same record. The <a href="/tools/gpa-calculator/">GPA calculator</a> shows both.</p>
+    <h2>Raising your GPA</h2>
+    <p>Every new credit is diluted by the ones before it, so GPA moves fastest early. To see what this semester can do, add your current GPA and credits to the <a href="/tools/gpa-calculator/">calculator</a>. For a single class, the <a href="/tools/final-grade-calculator/">final grade calculator</a> shows what you need on the final. The <a href="/guides/active-recall/">active recall guide</a> covers one of the best-supported ways to study.</p>
+    ${f.html}
+    <h2>Sources</h2><ul class="small">${GPA_SOURCES.map(([u, t]) => `<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}</ul>
+    ${related("Grades and finals", [["tools/gpa-calculator/", "GPA calculator", "weighted, unweighted and cumulative"], ["tools/final-grade-calculator/", "Final grade calculator", "what you need on your final"], ["tools/weighted-grade-calculator/", "Weighted grade calculator", "where you stand in a class"]])}`,
+    schema: [{ "@type": "Article", headline: "What is a good GPA?", dateModified: "2026-12-06", author: ORG, publisher: ORG, description: "What counts as a good GPA in high school and college, with sources." }, f.schema],
+  };
+}
+
+// "how to take notes": workstream 2 (US college searches). Method first, the research stated with its limits, then
+// the step that makes notes useful (testing yourself on them)
+const NOTE_SOURCES = [
+  ["https://doi.org/10.1177/0956797614524581", "Mueller, P. A. and Oppenheimer, D. M. (2014) 'The pen is mightier than the keyboard', Psychological Science, 25(6)"],
+  ["https://doi.org/10.1007/s10648-019-09468-2", "Morehead, K., Dunlosky, J. and Rawson, K. A. (2019) 'How much mightier is the pen than the keyboard for note-taking?', Educational Psychology Review, 31"],
+  ["https://doi.org/10.1111/j.1467-9280.2006.01693.x", "Roediger, H. L. and Karpicke, J. D. (2006) 'Test-enhanced learning', Psychological Science, 17(3)"],
+];
+function takeNotes() {
+  const qs = [
+    ["What is the best way to take notes in college?", "Write the structure, the examples and anything the professor stresses, in your own words, rather than everything that's said. Leave room to add to them, and within a day turn the main points into questions you answer from memory. The method (Cornell, outline, map) matters less than reviewing them that way."],
+    ["Is it better to take notes by hand or on a laptop?", "A 2014 study found students who wrote by hand did better on conceptual questions, but a 2019 replication found little or no difference. What helps is summarizing in your own words rather than copying verbatim, whichever you use, and not having other tabs open."],
+    ["How do I take notes from a textbook?", "Skim the headings first, then read one section at a time. Close the book and write what you remember, then check and fill the gaps in another color. Those gaps are what to review."],
+    ["What is the Cornell method?", "Divide the page into a narrow left column, a wide right column and a strip at the bottom. Take notes on the right, write questions or cue words on the left after class, and summarize the page at the bottom. To review, cover the right column and answer the questions."],
+  ];
+  const f = faq(qs);
+  return {
+    path: "how-to-take-notes/index.html", lang: "en-US", title: "How to Take Notes in College: Methods That Work · Gradify", updated: "2026-12-06",
+    description: "How to take notes in lectures and from textbooks: what to write down, the Cornell, outline and mapping methods, laptop or handwriting, and the review that makes notes stick.",
+    crumbs: [["How to take notes", "how-to-take-notes/"]],
+    body: `<h1>How to take notes</h1>
+    <p class="answer">Don't try to write everything down. Note the structure, the examples and whatever the professor stresses, in your own words, and leave space to fill in later. Then, within a day, turn the main points into questions and answer them from memory: notes help most when you test yourself on them, not when you reread them.</p>
+    <h2>In a lecture or class</h2>
+    <ul>
+      <li><b>Before:</b> skim the slides or reading so the main headings are familiar. You'll write less and follow more.</li>
+      <li><b>During:</b> write headings, key terms, examples and anything the professor repeats, writes on the board or says will be on the exam. Use abbreviations, and mark what you missed with a "?" to check later.</li>
+      <li><b>After, within a day:</b> fill the gaps from the slides or a classmate, then write a question for each main point. Answering those questions later is your review.</li>
+    </ul>
+    <h2>Which method to use</h2>
+    <div class="scroll"><table><thead><tr><th>Method</th><th>How it works</th><th>Best for</th></tr></thead><tbody>
+      <tr><td><a href="/glossary/cornell-notes/">Cornell</a></td><td>Notes on the right, questions or cue words on the left after class, a summary at the bottom</td><td>Lectures you'll be tested on: the questions column is built-in self-testing</td></tr>
+      <tr><td>Outline</td><td>Headings and indented points</td><td>Well-organized lectures and textbook chapters</td></tr>
+      <tr><td>Mapping</td><td>The main idea in the middle, branches for subtopics</td><td>Topics where the links matter, like causes and effects</td></tr>
+      <tr><td>Charting</td><td>A table with one row per item and one column per feature</td><td>Comparing things: theories, cases, drugs, organisms</td></tr>
+    </tbody></table></div>
+    <h2>From a textbook or reading</h2>
+    <ol>
+      <li>Skim the headings, summary and questions at the end first.</li>
+      <li>Read one section, then close the book.</li>
+      <li>Write what you remember, in your own words.</li>
+      <li>Open the book, check, and add what you missed in a different color. Those additions are what to review.</li>
+    </ol>
+    <p>Copying sentences out of the book feels productive but isn't: writing from memory is what shows you what you know.</p>
+    <h2>Laptop or handwriting?</h2>
+    <p>A well-known 2014 study found that students who took notes by hand did better on conceptual questions than those who typed, apparently because typists copied lectures word for word. A replication in 2019 found little or no difference between the two. The practical rule from both: summarize in your own words rather than transcribe, whatever you write with, and close other tabs.</p>
+    <h2>Make your notes do the work</h2>
+    <p>Rereading notes feels like studying but does little for memory. Testing yourself on them does more: in a classic study, students who practiced recalling a text remembered more of it a week later than students who reread it. Turn each main point into a question, answer it without looking, and come back to the ones you miss over the following days.</p>
+    <p><a class="btn" href="/notes-to-flashcards/">Turn your notes into flashcards</a> <span class="small">Free, in your browser, no sign-up.</span></p>
+    ${f.html}
+    <h2>Sources</h2><ul class="small">${NOTE_SOURCES.map(([u, t]) => `<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}</ul>
+    ${related("Study smarter", [["guides/active-recall/", "Active recall", "the complete guide"], ["glossary/cornell-notes/", "Cornell notes", "the method in detail"], ["exam-prep/", "Exam preparation", "planners, guides and checklists"]])}`,
+    schema: [{ "@type": "Article", headline: "How to take notes", dateModified: "2026-12-06", author: ORG, publisher: ORG, description: "How to take notes in lectures and from textbooks, with the research on what works." }, f.schema],
+  };
+}
 export function hubPages() {
-  return [examBoards(), examPrep(), changelog(), bookmarklet(), briefs(), investorTools(),
+  return [takeNotes(), goodGpa(), examBoards(), examPrep(), changelog(), bookmarklet(), briefs(), investorTools(),
     { raw: true, path: "send.html", html: SEND },
     { raw: true, path: ".well-known/security.txt", html: SECURITY }];
 }

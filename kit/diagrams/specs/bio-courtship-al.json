@@ -1,0 +1,28 @@
+{
+ "id": "bio-courtship-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Species, courtship and phylogenetic classification",
+ "title": "Courtship in sticklebacks",
+ "caption": "A male stickleback with a red belly performs a zigzag dance. A female of the same species, swollen with eggs, responds with the right signal, and the male leads her to his nest, where she lays eggs that he fertilises.",
+ "alt": "An aquarium scene. A grey fish with a red belly and a red zigzag trail, an arrow to a grey female fish tilted head up, an arrow to a green nest of weed on the gravel with a fish leading towards it.",
+ "description": [
+  "Courtship display.",
+  "Species recognition.",
+  "Nest."
+ ],
+ "template": "courtshipAL",
+ "labels": [
+  "courtship display",
+  "species recognition",
+  "nest"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "sequence",
+   "text": "courtship is a sequence of steps"
+  }
+ ]
+}

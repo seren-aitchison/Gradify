@@ -115,6 +115,19 @@ export const CONCEPTS = {
     "u14/Statistics and visualisation": [MD],
     "u14/Research practice and integrity": [DE, ETH],
     // School 15: GCSE Biology (lessons written at GCSE level, reached through qualification tracks)
+    "u15/Biological molecules": ["u15/Organisation"],   // AQA A level 3.1: builds on the GCSE food tests and digestive enzymes
+    "u15/Cells": [CELLS],   // AQA A level 3.2
+    "u15/Organisms exchange substances with their environment": ["u15/Cells"],   // AQA A level 3.3
+    "u15/Genetic information, variation and relationships between organisms": ["u15/Cells"],   // AQA A level 3.4
+    "u15/Organisms respond to changes in their internal and external environments": ["u15/Cells"],   // AQA A level 3.6
+    "u15/Genetics, populations, evolution and ecosystems": ["u15/Genetic information, variation and relationships between organisms"],   // AQA A level 3.7
+    "u15/The control of gene expression": ["u15/Cells"],   // AQA A level 3.8
     "u15/Cell biology": [CELLS],
+    "u15/Organisation": ["u15/Cell biology"],
+    "u15/Infection and response": ["u15/Organisation"],
+    "u15/Bioenergetics": ["u15/Organisation"],
+    "u15/Homeostasis and response": ["u15/Organisation"],
+    "u15/Ecology": ["u15/Bioenergetics"],
+    "u15/Inheritance, variation and evolution": ["u15/Cell biology"],
   },
 };

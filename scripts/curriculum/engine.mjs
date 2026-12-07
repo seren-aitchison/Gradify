@@ -131,7 +131,8 @@ export function importSpec(id, file, { version, source, checked } = {}) {
   if (!registered && (!version || !source || !/^\d{4}-\d{2}-\d{2}$/.test(checked || ""))) throw new Error(pdf && s.document ? `this PDF (SHA-1 ${sha1}) isn't the registered ${s.document.version}: if it's a newer official version, give --version, --source and --checked, then update uk.js` : "--version, --source (the official URL) and --checked YYYY-MM-DD are required");
   const doc = { spec: id, title: s.title, code: s.code };
   if (pdf && s.body === "aqa") {
-    const r = extractAqa(pdfLayout(file));
+    // where the subject content starts and stops, if not GCSE's 4.1 to "5 Scheme of assessment" (uk.js `content`)
+    const r = extractAqa(pdfLayout(file), s.content ? { first: s.content.first, stop: new RegExp(s.content.stop), split: !!s.content.split } : {});
     Object.assign(doc, { extractedBy: "scripts/curriculum/aqa.mjs from the PDF's layout (pdftotext -bbox-layout)", sections: r.sections, statements: r.statements });
   } else {
     const statements = /\.csv$/i.test(file) ? parseSpecCsv(readText(readFileSync(file))) : parseSpecText(pdf ? execFileSync("pdftotext", ["-layout", file, "-"], { encoding: "utf8", maxBuffer: 64e6 }) : readFileSync(file, "utf8"));

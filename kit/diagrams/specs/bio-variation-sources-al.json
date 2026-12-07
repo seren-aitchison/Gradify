@@ -1,0 +1,30 @@
+{
+ "id": "bio-variation-sources-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Variation, natural selection and types of selection",
+ "title": "Where variation comes from",
+ "caption": "Mutation, meiosis and random fertilisation make genetic variation, and the environment adds more, so a population shows a wide range of phenotypes.",
+ "alt": "Four pictures across the top, a DNA strand with a changed base, a cell dividing into four, sperm reaching an egg and a sun with a cloud, with arrows converging on a row of snails of graded sizes and shell colours.",
+ "description": [
+  "Mutation.",
+  "Meiosis.",
+  "Random fertilisation.",
+  "Environment."
+ ],
+ "template": "variationSourcesAL",
+ "labels": [
+  "mutation",
+  "meiosis",
+  "random fertilisation",
+  "environment"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "four",
+   "text": "four sources"
+  }
+ ]
+}

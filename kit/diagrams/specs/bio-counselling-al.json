@@ -1,0 +1,28 @@
+{
+ "id": "bio-counselling-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "DNA probes, screening and genetic counselling",
+ "title": "Genetic counselling",
+ "caption": "Screening shows that both partners are carriers (Ff). Genetic counselling explains that each child has a 1 in 4 chance of being ff, an affected child, and sets out the options.",
+ "alt": "Two figures labelled Ff, a counsellor at a desk, and four babies labelled FF, Ff, Ff and ff, with the ff baby circled in red.",
+ "description": [
+  "Carriers.",
+  "Genetic counselling.",
+  "Chance of an affected child."
+ ],
+ "template": "counsellingAL",
+ "labels": [
+  "carriers",
+  "genetic counselling",
+  "chance of an affected child"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "quarter",
+   "text": "a 1 in 4 chance"
+  }
+ ]
+}

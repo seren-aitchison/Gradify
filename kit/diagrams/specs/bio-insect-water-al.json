@@ -1,0 +1,30 @@
+{
+ "id": "bio-insect-water-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Gas exchange in single-celled organisms and insects",
+ "title": "Insects: gas exchange against water loss",
+ "caption": "Every opening that lets oxygen in also lets water vapour out. Insects limit water loss with a cuticle that lets little water through, spiracles that can close, and hairs around the spiracles.",
+ "alt": "A picture of an insect's abdomen with spiracles at the top, linked to pictures of: a thick cuticle; a spiracle open and closed; a spiracle ringed with hairs.",
+ "description": [
+  "Insects on land: spiracles let oxygen in, but water vapour out.",
+  "Impermeable cuticle: the exoskeleton lets little water through.",
+  "Spiracles close: valves shut them, so less water vapour is lost.",
+  "Hairs around spiracles: reduce water loss."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_insectWaterAL",
+ "labels": [
+  "insects on land",
+  "impermeable cuticle",
+  "spiracles close",
+  "hairs around spiracles"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every panel is linked to the top one"
+  }
+ ]
+}

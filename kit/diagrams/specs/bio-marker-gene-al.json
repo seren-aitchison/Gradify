@@ -1,0 +1,28 @@
+{
+ "id": "bio-marker-gene-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Amplifying DNA by PCR and in host cells",
+ "title": "Marker genes find the transformed cells",
+ "caption": "A marker gene goes into the plasmid alongside the target gene. With antibiotic resistance, only transformed bacteria grow on antibiotic agar; with a fluorescent protein gene, fluorescent colonies glow under UV.",
+ "alt": "A plasmid with a green target gene and a cyan marker gene; a yellow agar plate with three white colonies; a dark plate with three bright green colonies among grey ones.",
+ "description": [
+  "Marker gene.",
+  "Antibiotic resistance.",
+  "Fluorescent colonies."
+ ],
+ "template": "markerGeneAL",
+ "labels": [
+  "marker gene",
+  "antibiotic resistance",
+  "fluorescent colonies"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "some",
+   "text": "some colonies are transformed"
+  }
+ ]
+}

@@ -20,14 +20,21 @@ export function coverage(points, text, need = 0.6) {
 }
 
 // ---------- references ----------
-const names = (s) => String(s).split(/;|\band\b|&/).map((x) => x.trim()).filter(Boolean).map((n) => { const [last, first = ""] = n.includes(",") ? n.split(",").map((x) => x.trim()) : [n.split(" ").pop(), n.split(" ").slice(0, -1).join(" ")]; return { last, first, init: first.split(/[\s.-]+/).filter(Boolean).map((p) => `${p[0].toUpperCase()}.`).join(" ") }; });
+// an organisation as author ("Nursing and Midwifery Council", "World Health Organization"): kept whole, never split at "and"
+const ORG_WORD = /\b(council|association|organi[sz]ation|society|department|institute|university|agency|service|office|authority|committee|commission|board|group|foundation|trust|college|government|ministry|centre|center|nhs|bbc|who|ltd|inc)\b/i;
+const person = (n) => { const [last, first = ""] = n.includes(",") ? n.split(",").map((x) => x.trim()) : [n.split(" ").pop(), n.split(" ").slice(0, -1).join(" ")]; return { last, first, init: first.split(/[\s.-]+/).filter(Boolean).map((p) => `${p[0].toUpperCase()}.`).join(" ") }; };
+const names = (s) => String(s).split(";").map((x) => x.trim()).filter(Boolean).flatMap((n) => (!n.includes(",") && ORG_WORD.test(n) ? [{ last: n, first: "", init: "", org: true }] : n.split(/\band\b|&/).map((x) => x.trim()).filter(Boolean).map(person)));
+const li = (x) => (x.init ? `${x.last}, ${x.init}` : x.last);
+// full names for MLA and Chicago: "Roediger, Henry L." (first author) and "Jeffrey D. Karpicke" (the rest)
+const given = (x) => x.first.replace(/\b([A-Z])\b(?!\.)/g, "$1.");
+const inv = (x) => (x.first ? `${x.last}, ${given(x)}` : x.last), fwd = (x) => `${given(x)} ${x.last}`.trim();
 const joinAll = (list, sep, last) => (list.length <= 1 ? list.join("") : `${list.slice(0, -1).join(sep)}${last}${list.at(-1)}`);
-/** a reference and its in-text form. style: harvard | apa | vancouver | ieee; type: journal | book | web */
+/** a reference and its in-text form. style: harvard | apa | mla | chicago | vancouver | ieee; type: journal | book | web */
 export function cite(style, type, f) {
   const a = names(f.authors || "Anon."), y = f.year || "n.d.", t = f.title || "Untitled", src = f.source || "", vol = f.volume || "", iss = f.issue || "", pp = f.pages || "", link = f.url || f.doi || "", acc = f.accessed || "";
   const doi = f.doi ? (f.doi.startsWith("http") ? f.doi : `https://doi.org/${f.doi}`) : f.url || "";
   if (style === "apa") {
-    const au = joinAll(a.map((x) => `${x.last}, ${x.init}`), ", ", a.length > 1 ? ", & " : "");
+    const au = joinAll(a.map(li), ", ", a.length > 1 ? ", & " : "") + (a.at(-1)?.org ? "." : "");
     const ref = type === "journal" ? `${au} (${y}). ${t}. *${src}*${vol ? `, *${vol}*` : ""}${iss ? `(${iss})` : ""}${pp ? `, ${pp}` : ""}.${doi ? ` ${doi}` : ""}` : type === "book" ? `${au} (${y}). *${t}*${f.edition ? ` (${f.edition} ed.)` : ""}. ${f.publisher || src}.` : `${au} (${y}). *${t}*. ${src ? `${src}. ` : ""}${link}`;
     return { ref, intext: `(${a.length > 2 ? `${a[0].last} et al.` : a.map((x) => x.last).join(" & ")}, ${y})` };
   }
@@ -41,10 +48,60 @@ export function cite(style, type, f) {
     const ref = type === "journal" ? `[1] ${au}, "${t}," *${src}*${vol ? `, vol. ${vol}` : ""}${iss ? `, no. ${iss}` : ""}${pp ? `, pp. ${pp}` : ""}, ${y}${f.doi ? `, doi: ${f.doi.replace(/^https?:\/\/doi.org\//, "")}` : ""}.` : type === "book" ? `[1] ${au}, *${t}*${f.edition ? `, ${f.edition} ed` : ""}. ${f.place ? `${f.place}: ` : ""}${f.publisher || src}, ${y}.` : `[1] ${au}, "${t}," ${src ? `${src}, ` : ""}${y}. [Online]. Available: ${link}${acc ? ` (accessed ${acc})` : ""}.`;
     return { ref, intext: "[1], numbered in order of first citation" };
   }
+  if (style === "mla") {
+    // MLA 9th edition: full names, first author inverted; three or more authors become "et al."
+    const au = a.length >= 3 ? `${inv(a[0])}, et al` : a.length === 2 ? `${inv(a[0])}, and ${fwd(a[1])}` : inv(a[0]);
+    const end = (x) => x.replace(/\.*$/, "") + ".";
+    const ref = type === "journal" ? `${end(au)} "${end(t)}" *${src}*${vol ? `, vol. ${vol}` : ""}${iss ? `, no. ${iss}` : ""}, ${y}${pp ? `, pp. ${pp}` : ""}.${f.doi ? ` ${doi}.` : ""}` : type === "book" ? `${end(au)} *${t}*.${f.edition ? ` ${f.edition} ed.,` : ""} ${f.publisher || src}, ${y}.` : `${end(au)} "${end(t)}" ${src ? `*${src}*, ` : ""}${y}${link ? `, ${link}` : ""}.${acc ? ` Accessed ${acc}.` : ""}`;
+    return { ref, intext: `(${a.length >= 3 ? `${a[0].last} et al.` : a.map((x) => x.last).join(" and ")})`, note: "When you quote, add the page after the name with no comma, e.g. (Smith 42)." };
+  }
+  if (style === "chicago") {
+    // Chicago 18th edition, notes and bibliography: the bibliography entry, and the first footnote
+    const list = a.length > 6 ? [...a.slice(0, 3)] : a;
+    const au = joinAll([inv(list[0]), ...list.slice(1).map(fwd)], ", ", ", and ") + (a.length > 6 ? ", et al." : "");
+    const nau = a.length >= 3 ? `${fwd(a[0])} et al.` : a.map(fwd).join(" and ");
+    const end = (x) => x.replace(/\.*$/, "") + ".";
+    const vi = `${vol}${iss ? `, no. ${iss}` : ""} (${y})`;
+    const ref = type === "journal" ? `${end(au)} "${end(t)}" *${src}* ${vi}${pp ? `: ${pp}` : ""}.${f.doi ? ` ${doi}.` : ""}` : type === "book" ? `${end(au)} *${t}*.${f.edition ? ` ${f.edition} ed.` : ""} ${f.place ? `${f.place}: ` : ""}${f.publisher || src}, ${y}.` : `${end(au)} "${end(t)}" ${src ? `${src}. ` : ""}${y}.${acc ? ` Accessed ${acc}.` : ""}${link ? ` ${link}.` : ""}`;
+    const fn = type === "journal" ? `${nau}, "${t}," *${src}* ${vi}.` : type === "book" ? `${nau}, *${t}*${f.edition ? `, ${f.edition} ed.` : ""} (${f.place ? `${f.place}: ` : ""}${f.publisher || src}, ${y}).` : `${nau}, "${t}," ${src ? `${src}, ` : ""}${y}${link ? `, ${link}` : ""}.`;
+    return { ref, intext: fn, label: "First footnote", note: `Add the page you cite before the final full stop${type === "journal" ? `, after a colon: (${y}): 251` : type === "book" ? `, after a comma: ${y}), 251` : ""}. Later notes to the same source can be short: surname, short title, page.` };
+  }
   // Harvard (the common UK "Cite Them Right" form)
-  const au = joinAll(a.map((x) => `${x.last}, ${x.init}`), ", ", " and ");
-  const ref = type === "journal" ? `${au} (${y}) '${t}', *${src}*${vol ? `, ${vol}` : ""}${iss ? `(${iss})` : ""}${pp ? `, pp. ${pp}` : ""}.${f.doi ? ` Available at: ${doi}` : ""}` : type === "book" ? `${au} (${y}) *${t}*.${f.edition ? ` ${f.edition} edn.` : ""} ${f.place ? `${f.place}: ` : ""}${f.publisher || src}.` : `${au} (${y}) *${t}*. ${src ? `${src}. ` : ""}Available at: ${link}${acc ? ` (Accessed: ${acc})` : ""}.`;
+  const au = joinAll(a.map(li), ", ", " and ");
+  const ref = type === "journal" ? `${au} (${y}) '${t}', *${src}*${vol ? `, ${vol}` : ""}${iss ? `(${iss})` : ""}${pp ? `, pp. ${pp}` : ""}.${f.doi ? ` Available at: ${doi}` : ""}` : type === "book" ? `${au} (${y}) *${t}*.${f.edition ? ` ${f.edition} edn.` : ""}${f.publisher || src ? ` ${f.place ? `${f.place}: ` : ""}${f.publisher || src}.` : ""}` : `${au} (${y}) *${t}*. ${src ? `${src}. ` : ""}Available at: ${link}${acc ? ` (Accessed: ${acc})` : ""}.`;
   return { ref, intext: `(${a.length > 3 ? `${a[0].last} et al.` : joinAll(a.map((x) => x.last), ", ", " and ")}, ${y})` };
+}
+
+// ---------- Harvard reference list checker (Cite Them Right conventions) ----------
+// order by author (the text before the year), then by year
+const authorOf = (r) => r.split(/\(|\b\d{4}\b/)[0].toLowerCase().replace(/^[^a-z0-9]+/, "").replace(/[\s.,]+$/, "");
+const yearOf = (r) => r.match(/\b(\d{4})/)?.[1] || "";
+const before = (a, b) => authorOf(a) < authorOf(b) || (authorOf(a) === authorOf(b) && yearOf(a) < yearOf(b));
+/**
+ * checks a pasted Harvard reference list, one reference per line. Returns { refs, issues: [{ line, ref, problem }] }.
+ * Finds: no year in brackets, out of alphabetical order, a link without "Available at:", a web link without an access
+ * date (DOIs don't need one), exact duplicates, and the same author and year twice without a, b.
+ */
+export function checkRefList(text) {
+  const refs = String(text).split(/\n+/).map((x) => x.replace(/^\s*(?:\d+[.)]|[•*-])\s*/, "").trim()).filter((x) => x.length > 3);
+  const issues = [], add = (i, problem) => issues.push({ line: i + 1, ref: refs[i], problem });
+  const seen = new Map(), byAuthorYear = new Map();
+  refs.forEach((r, i) => {
+    const year = r.match(/\((\d{4}[a-z]?|n\.d\.[a-z]?)\)/);
+    if (!year) add(i, "No year in brackets after the author, such as (2020) or (n.d.).");
+    if (/https?:\/\/|www\./i.test(r) && !/available at:?/i.test(r)) add(i, "Has a link but no 'Available at:' before it.");
+    if (/available at:?\s*https?:\/\/(?!(dx\.)?doi\.org)/i.test(r) && !/accessed:?/i.test(r)) add(i, "A web link needs the date you accessed it: (Accessed: 6 December 2026).");
+    const key = r.toLowerCase().replace(/\s+/g, " ");
+    if (seen.has(key)) add(i, `Same as reference ${seen.get(key) + 1}: list each source once.`); else seen.set(key, i);
+    if (year) {
+      const ay = `${r.slice(0, r.indexOf("(")).trim().toLowerCase()}|${year[1].replace(/[a-z]$/, "")}`;
+      const prev = byAuthorYear.get(ay);
+      if (prev !== undefined && !/[a-z]$/.test(year[1]) && seen.get(key) === i) add(i, `Same author and year as reference ${prev + 1}: add a and b after the years, such as (2020a) and (2020b).`);
+      if (prev === undefined) byAuthorYear.set(ay, i);
+    }
+    if (i > 0 && before(r, refs[i - 1])) add(i, `Out of alphabetical order: it should come before "${refs[i - 1].slice(0, 40)}…".`);
+  });
+  return { refs, issues };
 }
 
 // ---------- essay outline ----------
@@ -157,12 +214,20 @@ const TOOLS = {
       setNext(root, `<a href="/guides/command-words/">check what the command word wants</a> and <a href="/guides/long-answer-questions/">plan 6- and 8-mark answers</a>.`);
     });
   },
+  refcheck(root) {
+    formTool(root, "refcheck", (f) => {
+      if (!String(f.list || "").trim()) { out(root).textContent = "Paste your reference list, one reference per line."; return; }
+      const r = checkRefList(f.list);
+      out(root).innerHTML = r.issues.length ? `<p><b>${r.issues.length} thing${r.issues.length === 1 ? "" : "s"} to check</b> in ${r.refs.length} references:</p><ol>${r.issues.map((x) => `<li><b>Reference ${x.line}:</b> ${esc(x.problem)}<br><small>${esc(x.ref.slice(0, 90))}${x.ref.length > 90 ? "…" : ""}</small></li>`).join("")}</ol>` : `<p><b>No problems found</b> in ${r.refs.length} references.</p>`;
+      out(root).insertAdjacentHTML("beforeend", `<p class="small">This checks order, years, links and duplicates. It can't check that the details are right or match your in-text citations, and some universities' Harvard differs.</p>`);
+    });
+  },
   cite(root) {
     const sync = () => { const t = root.querySelector("[name=type]").value; root.querySelectorAll("[data-for]").forEach((el) => { el.hidden = !el.dataset.for.split(" ").includes(t); }); };
     root.querySelector("[name=type]").addEventListener("change", sync); sync();
     formTool(root, "cite", (f) => {
       const c = cite(f.style, f.type, f), md = (s) => esc(s).replace(/\*([^*]+)\*/g, "<i>$1</i>");
-      out(root).innerHTML = `<p><b>Reference list:</b><br><span class="ref">${md(c.ref)}</span></p><p><b>In the text:</b> ${esc(c.intext)}</p><p><button type="button" class="mini" data-copy-ref>Copy reference</button></p><p class="small">Styles vary between universities and journals: check your department's style guide for punctuation and italics before you submit.</p>`;
+      out(root).innerHTML = `<p><b>Reference list:</b><br><span class="ref">${md(c.ref)}</span></p><p><b>${c.label || "In the text"}:</b> ${md(c.intext)}</p>${c.note ? `<p class="small">${esc(c.note)}</p>` : ""}<p><button type="button" class="mini" data-copy-ref>Copy reference</button></p><p class="small">Styles vary between universities and journals: check your department's style guide for punctuation and italics before you submit.</p>`;
       out(root).querySelector("[data-copy-ref]").addEventListener("click", (e) => navigator.clipboard?.writeText(c.ref.replace(/\*/g, "")).then(() => { e.target.textContent = "Copied"; }));
       setNext(root, `<a href="/checklists/proofreading/">run the proofreading checklist</a> before you submit.`);
     });

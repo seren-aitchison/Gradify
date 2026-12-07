@@ -94,5 +94,12 @@
    "value": 50,
    "name": "at low [S] the rate rises in proportion to [S]: gradient Vmax ÷ Km = 50"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Factors that affect the rate of enzyme reactions"
+  }
  ]
 }

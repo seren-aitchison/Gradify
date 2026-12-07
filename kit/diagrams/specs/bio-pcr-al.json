@@ -1,0 +1,28 @@
+{
+ "id": "bio-pcr-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Amplifying DNA by PCR and in host cells",
+ "title": "The three temperatures of PCR",
+ "caption": "At 95 °C the strands separate (denaturation). At about 55 °C primers anneal. At 72 °C Taq polymerase copies each strand from the primers. Each cycle doubles the DNA.",
+ "alt": "Three panels each with a thermometer: two blue strands pulled apart at 95 °C; red primers on the strands at 55 °C; green new strands growing from the primers with green enzymes at 72 °C.",
+ "description": [
+  "Denaturation.",
+  "Primers.",
+  "Taq polymerase."
+ ],
+ "template": "pcrAL",
+ "labels": [
+  "denaturation",
+  "primers",
+  "Taq polymerase"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "hotFirst",
+   "text": "95, then 55, then 72 °C"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "bio-cellular-response-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "T cells, B cells and antibodies",
+ "title": "The cellular response",
+ "caption": "An antigen-presenting cell displays antigens; a helper T cell with a complementary receptor binds, divides into clones, and stimulates cytotoxic T cells to kill infected cells, B cells to make antibodies, and phagocytes to engulf pathogens.",
+ "alt": "A pink antigen-presenting cell with red triangles; a green helper T cell docked to one; an arrow to five green clone cells; green arrows to a red cytotoxic T cell beside a dashed infected cell, a blue B cell with antibodies, and a pink phagocyte beside a bacterium.",
+ "description": [
+  "Antigen-presenting cell.",
+  "Helper T cell.",
+  "Clones.",
+  "Cytotoxic T cells.",
+  "B cells.",
+  "Phagocytes."
+ ],
+ "template": "cellularResponseAL",
+ "labels": [
+  "antigen-presenting cell",
+  "helper T cell",
+  "clones",
+  "cytotoxic T cells",
+  "B cells",
+  "phagocytes"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three cell types stimulated"
+  }
+ ]
+}

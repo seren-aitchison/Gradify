@@ -1,0 +1,26 @@
+{
+ "id": "bio-cone-pigments-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Rods, cones and the human retina",
+ "title": "Absorption by rhodopsin and the three iodopsins",
+ "caption": "Rods contain rhodopsin, which is broken down even by dim light. Three types of cone each contain a different iodopsin, absorbing mainly blue, green or red light, which gives colour vision; iodopsin needs brighter light.",
+ "alt": "A graph of light absorbed against wavelength from 350 to 700 nm. A grey rhodopsin curve, and blue, green and red iodopsin curves peaking at different wavelengths.",
+ "description": [
+  "Rhodopsin.",
+  "Iodopsin."
+ ],
+ "template": "conePigmentsAL",
+ "labels": [
+  "rhodopsin",
+  "iodopsin"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeCones",
+   "text": "three cone types"
+  }
+ ]
+}

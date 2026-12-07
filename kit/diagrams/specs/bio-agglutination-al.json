@@ -1,0 +1,28 @@
+{
+ "id": "bio-agglutination-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "T cells, B cells and antibodies",
+ "title": "Agglutination",
+ "caption": "An antibody binds an antigen on a bacterium. Because each antibody has two binding sites, antibodies link bacteria into clumps, which a phagocyte engulfs together.",
+ "alt": "Three panels: one teal bacterium with an antibody bound; five bacteria clumped together by several antibodies; a pink phagocyte with a clump of bacteria inside it.",
+ "description": [
+  "Antigen-antibody complex.",
+  "Agglutination.",
+  "Phagocyte."
+ ],
+ "template": "agglutinationAL",
+ "labels": [
+  "antigen-antibody complex",
+  "agglutination",
+  "phagocyte"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "twoSites",
+   "text": "two binding sites per antibody"
+  }
+ ]
+}

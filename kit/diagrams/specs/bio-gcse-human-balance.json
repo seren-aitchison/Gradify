@@ -1,0 +1,26 @@
+{
+ "id": "bio-gcse-human-balance",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Maintaining biodiversity",
+ "title": "Weighing human impact",
+ "caption": "Negative interactions such as pollution, deforestation and landfill; positive ones such as nature reserves, replanting and recycling.",
+ "alt": "A balance scale: the left pan holds a factory, a stump and a bin bag; the right pan holds a tree, a seedling and a flower.",
+ "description": [
+  "Negative.",
+  "Positive."
+ ],
+ "template": "humanBalance",
+ "labels": [
+  "negative",
+  "positive"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three on each side"
+  }
+ ]
+}

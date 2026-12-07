@@ -1,0 +1,28 @@
+{
+ "id": "bio-sequence-compare-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Investigating genetic diversity",
+ "title": "Comparing DNA and amino acid sequences",
+ "caption": "The same nine bases from four species, with differences from the human sequence outlined: chimpanzee 1, gorilla 2, mouse 4. The counts give the branching order. The human and mouse amino acid sequences also differ.",
+ "alt": "Four rows of coloured base tiles labelled human, chimpanzee, gorilla and mouse, with red outlines on differing bases and a box at the end of each row with the count. A green branching tree beside the counts. Below, two rows of three amino acid beads.",
+ "description": [
+  "Base sequence.",
+  "Amino acid sequence.",
+  "Differences."
+ ],
+ "template": "sequenceCompareAL",
+ "labels": [
+  "base sequence",
+  "amino acid sequence",
+  "differences"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "ordered",
+   "text": "differences increase down the list"
+  }
+ ]
+}

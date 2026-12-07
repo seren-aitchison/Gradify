@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-transpiration-stream",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Transpiration",
+ "title": "The transpiration stream",
+ "caption": "Water enters a root hair cell from the soil by osmosis, is pulled up the xylem in the stem, moves into the mesophyll cells of the leaf, evaporates into the air spaces, and diffuses out of the stomata as water vapour. The loss from the leaves pulls more water up behind it.",
+ "alt": "A leaf cut open at the top, with round green mesophyll cells, and a stoma on its lower side with blue dots of water vapour drifting out. A blue xylem tube runs up a green stem from the soil into the leaf, with arrows pointing up. In the soil at the bottom a root hair cell joins the xylem, with arrows showing water moving in from the soil.",
+ "description": [
+  "Water enters the root hair cell from the soil.",
+  "It is pulled up the xylem.",
+  "It reaches the mesophyll cells and evaporates.",
+  "Water vapour diffuses out of the stoma."
+ ],
+ "template": "transpirationStream",
+ "labels": [
+  "root hair cell",
+  "xylem",
+  "mesophyll cells",
+  "stoma",
+  "water vapour"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "upwards",
+   "text": "water moves upwards from the root to the leaf"
+  }
+ ]
+}

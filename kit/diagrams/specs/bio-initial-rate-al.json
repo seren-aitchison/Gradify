@@ -1,0 +1,102 @@
+{
+ "id": "bio-initial-rate-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 1: how temperature affects an enzyme's rate",
+ "title": "Finding the initial rate from a tangent",
+ "caption": "As substrate is used up, the reaction slows, so the curve of product against time levels off. The initial rate is the gradient of a tangent drawn to the curve at time zero: here 10 units ÷ 2 minutes = 5 units per minute.",
+ "alt": "A curve of product formed against time, rising steeply then levelling off, with a straight tangent drawn at time zero.",
+ "description": [
+  "Product formed rises quickly at first, then more slowly, and levels off when the substrate is used up.",
+  "A tangent is drawn touching the curve at time zero.",
+  "Its gradient, change in y ÷ change in x, is the initial rate: 10 ÷ 2 = 5 units per minute."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   10
+  ],
+  "y": [
+   0,
+   12
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  [
+   2,
+   4,
+   6,
+   8,
+   10
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time / min",
+  "product formed (arbitrary units)"
+ ],
+ "curves": [
+  {
+   "expr": "10*(1-exp(-x/2))",
+   "colour": "a1",
+   "domain": [
+    0,
+    10
+   ]
+  },
+  {
+   "expr": "5*x",
+   "colour": "a2",
+   "domain": [
+    0,
+    2
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "y": 10,
+   "to": 2,
+   "label": "10 units at 2 min",
+   "dx": 60
+  }
+ ],
+ "checks": [
+  {
+   "type": "slope",
+   "expr": "10*(1-exp(-x/2))",
+   "x": 0.0001,
+   "value": 5,
+   "name": "the curve's gradient at time zero is 5 units per minute, the tangent's gradient"
+  },
+  {
+   "type": "value",
+   "expr": "10*(1-exp(-x/2))",
+   "x": 10,
+   "between": [
+    9.9,
+    10
+   ],
+   "name": "by 10 minutes the curve has levelled off near 10 units: the substrate is used up"
+  },
+  {
+   "type": "point",
+   "expr": "5*x",
+   "x": 2,
+   "y": 10,
+   "name": "the tangent reaches 10 units at 2 minutes: gradient 10 ÷ 2 = 5"
+  }
+ ]
+}

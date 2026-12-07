@@ -1,0 +1,30 @@
+{
+ "id": "bio-ecosystem-levels-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Ecosystems, niches and carrying capacity",
+ "title": "Population, community and ecosystem",
+ "caption": "A population is one species; a community is all the populations living together; an ecosystem is the community plus abiotic factors such as light, water and soil.",
+ "alt": "Three panels: four rabbits on grass; rabbits, a fox, a bird, a beetle and a flower; and the same kind of community with a sun, rain cloud and a band of soil.",
+ "description": [
+  "Population.",
+  "Community.",
+  "Ecosystem.",
+  "Abiotic factors."
+ ],
+ "template": "ecosystemLevelsAL",
+ "labels": [
+  "population",
+  "community",
+  "ecosystem",
+  "abiotic factors"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "nested",
+   "text": "community plus abiotic factors"
+  }
+ ]
+}

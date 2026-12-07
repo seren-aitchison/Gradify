@@ -1,0 +1,30 @@
+{
+ "id": "bio-inspiration-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Ventilation of the lungs",
+ "title": "Breathing in",
+ "caption": "The diaphragm contracts and flattens, and the external intercostal muscles contract, moving the ribcage up and out. The volume of the thoracic cavity increases, so the pressure falls below atmospheric pressure, and air flows in.",
+ "alt": "Four numbered panels: a flattened diaphragm under the ribs; the ribs moving up and out; a box growing larger; lungs with an arrow of air going in.",
+ "description": [
+  "The diaphragm contracts and flattens.",
+  "The external intercostal muscles contract, moving the ribcage up and out.",
+  "The volume of the thoracic cavity increases and the pressure falls.",
+  "Air flows into the lungs, down the pressure gradient."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_inspirationAL",
+ "labels": [
+  "diaphragm contracts",
+  "external intercostal muscles contract",
+  "volume increases",
+  "air flows in"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

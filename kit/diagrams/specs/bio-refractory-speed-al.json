@@ -1,0 +1,33 @@
+{
+ "id": "bio-refractory-speed-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Action potentials and their conduction",
+ "title": "The refractory period and conduction speed",
+ "caption": "Behind an action potential the membrane is in its refractory period, so the impulse cannot travel backwards and impulses stay separate. Speed rises with axon diameter and with temperature, up to about 40 °C.",
+ "alt": "Left: an axon with an action potential moving right and a shaded refractory region behind it. Middle: a thin and a wide axon with the wide one's arrow longer. Right: a thermometer beside two speed arrows.",
+ "description": [
+  "Refractory period.",
+  "Axon diameter.",
+  "Temperature."
+ ],
+ "template": "refractorySpeedAL",
+ "labels": [
+  "refractory period",
+  "axon diameter",
+  "temperature"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "oneWay",
+   "text": "impulses travel one way"
+  },
+  {
+   "type": "fact",
+   "id": "wider",
+   "text": "wider axons conduct faster"
+  }
+ ]
+}

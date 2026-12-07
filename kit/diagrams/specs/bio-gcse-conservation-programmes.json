@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-conservation-programmes",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Maintaining biodiversity",
+ "title": "Programmes to protect biodiversity",
+ "caption": "Breeding programmes, protecting rare habitats, hedgerows, reducing deforestation, and recycling.",
+ "alt": "Five panels: lions in a zoo enclosure; flowers and a bee inside a dashed protected area; a hedge with a bird; a tree and a seedling; a green recycling bin.",
+ "description": [
+  "Breeding programmes.",
+  "Rare habitats.",
+  "Hedgerows.",
+  "Deforestation.",
+  "Recycling."
+ ],
+ "template": "conservationProgrammes",
+ "labels": [
+  "breeding programmes",
+  "rare habitats",
+  "hedgerows",
+  "deforestation",
+  "recycling"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "five",
+   "text": "five programmes"
+  }
+ ]
+}

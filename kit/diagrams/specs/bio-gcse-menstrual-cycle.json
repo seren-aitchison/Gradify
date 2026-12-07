@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-menstrual-cycle",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Hormones in human reproduction",
+ "title": "The menstrual cycle",
+ "caption": "The cycle lasts about 28 days on average. The uterus lining breaks down at the start, builds up again, an egg is released at about day 14, and the lining is kept in place in case an embryo implants.",
+ "alt": "Picture panels round a loop of arrows: menstruation (days 1–4); then lining builds up (days 5–13); then ovulation (about day 14); then lining maintained (days 15–28); then back to the start.",
+ "description": [
+  "Days 1 to 4: the uterus lining breaks down and leaves the body.",
+  "The uterus lining builds up again.",
+  "About day 14: an egg is released from an ovary.",
+  "The lining is kept thick. If there's no pregnancy, it breaks down and the cycle starts again."
+ ],
+ "template": "pic_menstrualCycle",
+ "labels": [
+  "menstruation",
+  "lining builds up",
+  "ovulation",
+  "lining maintained"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "closesLoop",
+   "text": "the last step leads back to the first"
+  }
+ ]
+}

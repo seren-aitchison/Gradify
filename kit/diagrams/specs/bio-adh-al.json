@@ -1,0 +1,32 @@
+{
+ "id": "bio-adh-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Osmoregulation and the nephron",
+ "title": "ADH and water reabsorption",
+ "caption": "When blood water potential falls, osmoreceptors in the hypothalamus shrink. The posterior pituitary releases more ADH, which travels in the blood to the kidney. ADH makes more aquaporins go into the membranes of the collecting duct, so more water is reabsorbed.",
+ "alt": "A brain outline with the hypothalamus and osmoreceptors, a stalk to the posterior pituitary, a blood vessel carrying orange ADH dots to a collecting duct cell, where water channels let water in from the lumen.",
+ "description": [
+  "Hypothalamus.",
+  "Osmoreceptors.",
+  "Posterior pituitary.",
+  "ADH.",
+  "Aquaporins."
+ ],
+ "template": "adhAL",
+ "labels": [
+  "hypothalamus",
+  "osmoreceptors",
+  "posterior pituitary",
+  "ADH",
+  "aquaporins"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "lowWP",
+   "text": "low water potential means more ADH"
+  }
+ ]
+}

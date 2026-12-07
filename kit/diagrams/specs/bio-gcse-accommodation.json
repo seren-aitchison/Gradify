@@ -1,0 +1,39 @@
+{
+ "id": "bio-gcse-accommodation",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The eye",
+ "title": "Focusing on near and distant objects",
+ "caption": "To focus on something close, the ciliary muscles contract, the suspensory ligaments slacken and the lens becomes thicker, refracting light strongly. To focus on something far away, the ciliary muscles relax, the ligaments are pulled tight and the lens is pulled thin.",
+ "alt": "Two eyes side by side. Near object: light spreading from a close point, a thick rounded lens, bunched ciliary muscles and slack ligaments. Distant object: parallel light, a thin lens, relaxed ciliary muscles and taut ligaments. Both focus the light on the retina.",
+ "description": [
+  "Close up: the ciliary muscles contract; the ligaments slacken; the lens is thicker.",
+  "Distant: ciliary muscles relax, ligaments pulled tight, lens thinner.",
+  "Either way, the light is focused on the retina."
+ ],
+ "template": "accommodation",
+ "labels": [
+  "lens",
+  "ciliary muscles",
+  "suspensory ligaments",
+  "retina"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "nearLensThicker",
+   "text": "the lens is thicker for a near object"
+  },
+  {
+   "type": "fact",
+   "id": "nearCiliaryContract",
+   "text": "the ciliary muscles contract for near, relax for distant"
+  },
+  {
+   "type": "fact",
+   "id": "nearLigamentsSlack",
+   "text": "the ligaments slacken for near, tighten for distant"
+  }
+ ]
+}
