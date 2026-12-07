@@ -1,0 +1,33 @@
+{
+ "id": "bio-graticule-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Microscopes, magnification and cell fractionation",
+ "title": "Calibrating an eyepiece graticule",
+ "caption": "Ten 10 µm divisions of the stage micrometer, 100 µm, line up with 40 graticule divisions, so one division is 2.5 µm. At the same magnification a cell spans 12 divisions: 12 × 2.5 µm = 30 µm.",
+ "alt": "Two circular fields of view. Left: the graticule scale numbered 0 to 40 above a blue stage micrometer scale whose ten divisions span 40 graticule divisions. Right: the same graticule above a pink cell that spans 12 divisions, with the working 12 × 2.5 µm = 30 µm.",
+ "description": [
+  "Eyepiece graticule.",
+  "Stage micrometer.",
+  "Cell."
+ ],
+ "template": "graticuleAL",
+ "labels": [
+  "eyepiece graticule",
+  "stage micrometer",
+  "cell"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "calibrated",
+   "text": "one division is 2.5 µm"
+  },
+  {
+   "type": "fact",
+   "id": "cellSize",
+   "text": "the cell is 30 µm"
+  }
+ ]
+}

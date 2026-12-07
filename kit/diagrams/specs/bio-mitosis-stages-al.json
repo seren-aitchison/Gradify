@@ -1,0 +1,38 @@
+{
+ "id": "bio-mitosis-stages-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The cell cycle and mitosis",
+ "title": "The stages of mitosis",
+ "caption": "Interphase: chromosomes not visible. Prophase: chromosomes condense; the envelope breaks down. Metaphase: chromosomes on the equator, attached to spindle fibres at their centromeres. Anaphase: chromatids pulled to opposite poles. Telophase: new nuclei form; cytokinesis divides the cell.",
+ "alt": "Five cells in a row. The first has a nucleus with thin tangled threads. The second has X-shaped chromosomes in a dashed, breaking envelope. The third has four X-shaped chromosomes lined up across the middle with grey spindle fibres from each pole. The fourth has V-shaped chromatids moving to each end. The fifth is pinching in with a new nucleus at each end.",
+ "description": [
+  "Interphase.",
+  "Prophase.",
+  "Metaphase.",
+  "Anaphase.",
+  "Telophase.",
+  "Spindle fibres.",
+  "Centromere.",
+  "Cytokinesis."
+ ],
+ "template": "mitosisStagesAL",
+ "labels": [
+  "interphase",
+  "prophase",
+  "metaphase",
+  "anaphase",
+  "telophase",
+  "spindle fibres",
+  "centromere",
+  "cytokinesis"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fourEachEnd",
+   "text": "each new nucleus receives all four chromosomes"
+  }
+ ]
+}

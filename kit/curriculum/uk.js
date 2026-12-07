@@ -68,7 +68,13 @@ export const SPECS = [
   spec({ id: "ocr-gcse-21c-biology-b", body: "ocr", qual: "gcse", title: "OCR GCSE Twenty First Century Science Biology B", code: "J257", firstTeaching: 2016 }),
   spec({ id: "eduqas-gcse-biology", body: "eduqas", qual: "gcse", title: "WJEC Eduqas GCSE Biology", code: null, firstTeaching: 2016 }),
   // England, AS and A level
-  spec({ id: "aqa-a-level-biology", body: "aqa", qual: "a-level", title: "AQA A level Biology", code: "7402", firstTeaching: 2015 }),
+  // Checked 2026-12-07 against the PDF on AQA's file host: its cover and footers give "AQA AS and A-level Biology …
+  // Version 1.5 26 November 2021", one document for AS (7401) and A level (7402), first teaching 2015, exams from June 2016.
+  // AQA's specification page wasn't compared for a published SHA-1: this one is the file's own.
+  spec({ id: "aqa-a-level-biology", body: "aqa", qual: "a-level", title: "AQA A level Biology", code: "7402", firstTeaching: 2015, firstExams: 2016,
+    confirmed: true, version: "1.5", source: "https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF", checkedOn: "2026-12-07", statements: "imported", applies: { from: "2015", to: null },
+    content: { first: "3.1", stop: "^4\\s+Scheme", split: true },
+    document: { url: "https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF", sha1: "98cdb01fb651d63df2ab345a2547774092b43bbc", version: "1.5", versionDate: "2021-11-26", pages: 84, checkedOn: "2026-12-07" } }),
   spec({ id: "aqa-as-biology", body: "aqa", qual: "as", title: "AQA AS Biology", code: "7401", firstTeaching: 2015 }),
   spec({ id: "pearson-a-level-biology-a", body: "pearson", qual: "a-level", title: "Pearson Edexcel A level Biology A (Salters-Nuffield)", code: "9BN0", firstTeaching: 2015 }),
   spec({ id: "pearson-a-level-biology-b", body: "pearson", qual: "a-level", title: "Pearson Edexcel A level Biology B", code: "9BI0", firstTeaching: 2015 }),

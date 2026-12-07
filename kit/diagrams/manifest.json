@@ -24956,7 +24956,13 @@
   ],
   "course": "biology",
   "lesson": "Active transport",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Active transport, co-transport and transport rates"
+   }
+  ],
   "renderer": "membrane",
   "status": "validated",
   "review": null,
@@ -24969,6 +24975,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Active transport, co-transport and transport rates",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -25168,7 +25179,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25190,44 +25201,14 @@
     "ok": true
    },
    {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: contains [CX4;R]([OX2H1])[O;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "α-glucose: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "β-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "β-glucose: contains [CX4;R]([OX2H1])[O;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "β-glucose: atom 1 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "the two are diastereomers: same structure, stereoisomers but not mirror images",
-    "ok": true,
-    "detail": "[(0, 'S'), (1, 'S')] against [(0, 'S'), (1, 'R')]"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -25247,7 +25228,7 @@
   "lesson": "Amino acids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25264,124 +25245,14 @@
     "ok": true
    },
    {
-    "name": "glycine: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "glycine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glycine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: formula C3H7NO2",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2"
-   },
-   {
-    "name": "alanine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "serine: formula C3H7NO3",
-    "ok": true,
-    "detail": "RDKit: C3H7NO3"
-   },
-   {
-    "name": "serine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "serine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "serine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "aspartic acid: formula C4H7NO4",
-    "ok": true,
-    "detail": "RDKit: C4H7NO4"
-   },
-   {
-    "name": "aspartic acid: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "aspartic acid: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "aspartic acid: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "lysine: formula C6H14N2O2",
-    "ok": true,
-    "detail": "RDKit: C6H14N2O2"
-   },
-   {
-    "name": "lysine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lysine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lysine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "cysteine: formula C3H7NO2S",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2S"
-   },
-   {
-    "name": "cysteine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cysteine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cysteine: atom 1 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -25400,7 +25271,13 @@
   ],
   "course": "biology",
   "lesson": "Animal cells",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Eukaryotic cell structure and organelles"
+   }
+  ],
   "renderer": "cellmap",
   "status": "validated",
   "review": null,
@@ -25413,6 +25290,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Eukaryotic cell structure and organelles",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -25877,7 +25759,7 @@
   "lesson": "Steroids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25894,34 +25776,14 @@
     "ok": true
    },
    {
-    "name": "cholesterol: formula C27H46O",
-    "ok": true,
-    "detail": "RDKit: C27H46O"
-   },
-   {
-    "name": "cholesterol: contains alcohol",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cholesterol: contains steroid nucleus",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cholesterol: 4 ring(s)",
-    "ok": true,
-    "detail": "found 4"
-   },
-   {
-    "name": "cholesterol: 8 chiral centre(s)",
-    "ok": true,
-    "detail": "found 8"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -26126,7 +25988,7 @@
   "lesson": "Disaccharides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -26143,39 +26005,14 @@
     "ok": true
    },
    {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "maltose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -26767,7 +26604,13 @@
   ],
   "course": "biology",
   "lesson": "Facilitated diffusion",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Diffusion, osmosis and water potential"
+   }
+  ],
   "renderer": "membrane",
   "status": "validated",
   "review": null,
@@ -26780,6 +26623,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Diffusion, osmosis and water potential",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -26856,7 +26704,7 @@
   "lesson": "Fatty acids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -26873,64 +26721,14 @@
     "ok": true
    },
    {
-    "name": "stearic acid: formula C18H36O2",
-    "ok": true,
-    "detail": "RDKit: C18H36O2"
-   },
-   {
-    "name": "stearic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "stearic acid: has no alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: formula C18H34O2",
-    "ok": true,
-    "detail": "RDKit: C18H34O2"
-   },
-   {
-    "name": "oleic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: formula C18H32O2",
-    "ok": true,
-    "detail": "RDKit: C18H32O2"
-   },
-   {
-    "name": "linoleic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -27535,7 +27333,7 @@
   "lesson": "Monosaccharides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -27552,99 +27350,14 @@
     "ok": true
    },
    {
-    "name": "glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "glucose: contains aldehyde",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glucose: atom 2 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "glucose: atom 4 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "galactose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "galactose: contains aldehyde",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "galactose: atom 2 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "galactose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "galactose: atom 4 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "galactose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "fructose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "fructose: contains ketone",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "fructose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "fructose: atom 4 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "fructose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose, galactose, fructose: same formula, different compounds",
-    "ok": true,
-    "detail": "formulae ['C6H12O6']; 3 distinct structures"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -27665,6 +27378,11 @@
     "course": "biology",
     "unit": "u10",
     "lesson": "Immune memory"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "T cells, B cells and antibodies"
    }
   ],
   "renderer": "graph",
@@ -27684,6 +27402,11 @@
     "name": "also placed in biology: Immune memory",
     "ok": true,
     "detail": "kit/courses/biology/notes/u10.js"
+   },
+   {
+    "name": "also placed in biology: T cells, B cells and antibodies",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -28809,7 +28532,7 @@
   "lesson": "Nucleic acids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -28826,109 +28549,14 @@
     "ok": true
    },
    {
-    "name": "adenine (A): formula C5H5N5",
-    "ok": true,
-    "detail": "RDKit: C5H5N5"
-   },
-   {
-    "name": "adenine (A): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "adenine (A): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "adenine (A): 2 ring(s)",
-    "ok": true,
-    "detail": "found 2"
-   },
-   {
-    "name": "guanine (G): formula C5H5N5O",
-    "ok": true,
-    "detail": "RDKit: C5H5N5O"
-   },
-   {
-    "name": "guanine (G): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "guanine (G): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "guanine (G): 2 ring(s)",
-    "ok": true,
-    "detail": "found 2"
-   },
-   {
-    "name": "cytosine (C): formula C4H5N3O",
-    "ok": true,
-    "detail": "RDKit: C4H5N3O"
-   },
-   {
-    "name": "cytosine (C): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cytosine (C): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cytosine (C): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
-   },
-   {
-    "name": "thymine (T): formula C5H6N2O2",
-    "ok": true,
-    "detail": "RDKit: C5H6N2O2"
-   },
-   {
-    "name": "thymine (T): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "thymine (T): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "thymine (T): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
-   },
-   {
-    "name": "uracil (U): formula C4H4N2O2",
-    "ok": true,
-    "detail": "RDKit: C4H4N2O2"
-   },
-   {
-    "name": "uracil (U): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "uracil (U): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "uracil (U): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -28946,7 +28574,13 @@
   ],
   "course": "biology",
   "lesson": "Osmosis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Diffusion, osmosis and water potential"
+   }
+  ],
   "renderer": "tonicity",
   "status": "validated",
   "review": null,
@@ -28959,6 +28593,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Diffusion, osmosis and water potential",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -29159,7 +28798,7 @@
   "lesson": "Peptide bonds",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -29176,44 +28815,14 @@
     "ok": true
    },
    {
-    "name": "glycine: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "alanine: formula C3H7NO2",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2"
-   },
-   {
-    "name": "glycylalanine: formula C5H10N2O3",
-    "ok": true,
-    "detail": "RDKit: C5H10N2O3"
-   },
-   {
-    "name": "glycylalanine: contains peptide link",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glycylalanine: contains peptide link",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 5, 'H': 12, 'N': 2, 'O': 4} → {'C': 5, 'H': 12, 'N': 2, 'O': 4}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -29230,7 +28839,7 @@
   "lesson": "Phospholipids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -29247,34 +28856,14 @@
     "ok": true
    },
    {
-    "name": "phosphatidylcholine: formula C42H82NO8P",
-    "ok": true,
-    "detail": "RDKit: C42H82NO8P"
-   },
-   {
-    "name": "phosphatidylcholine: contains ester",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains quaternary ammonium",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains [PX4](=O)([O-])(O)O",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains ester",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -29392,6 +28981,11 @@
     "course": "biology",
     "unit": "u08",
     "lesson": "Plant cell structure"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Eukaryotic cell structure and organelles"
    }
   ],
   "renderer": "cellmap",
@@ -29411,6 +29005,11 @@
     "name": "also placed in biology: Plant cell structure",
     "ok": true,
     "detail": "kit/courses/biology/notes/u08.js"
+   },
+   {
+    "name": "also placed in biology: Eukaryotic cell structure and organelles",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -29499,6 +29098,11 @@
     "course": "biology",
     "unit": "u09",
     "lesson": "Bacterial structure"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Prokaryotic cells and virus particles"
    }
   ],
   "renderer": "cellmap",
@@ -29518,6 +29122,11 @@
     "name": "also placed in biology: Bacterial structure",
     "ok": true,
     "detail": "kit/courses/biology/notes/u09.js"
+   },
+   {
+    "name": "also placed in biology: Prokaryotic cells and virus particles",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -30747,7 +30356,7 @@
   "lesson": "Triglycerides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -30764,54 +30373,14 @@
     "ok": true
    },
    {
-    "name": "glycerol: formula C3H8O3",
-    "ok": true,
-    "detail": "RDKit: C3H8O3"
-   },
-   {
-    "name": "glycerol: contains alcohol",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "3 × octanoic acid: formula C8H16O2",
-    "ok": true,
-    "detail": "RDKit: C8H16O2"
-   },
-   {
-    "name": "3 × octanoic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "triglyceride (tricaprylin): formula C27H50O6",
-    "ok": true,
-    "detail": "RDKit: C27H50O6"
-   },
-   {
-    "name": "triglyceride (tricaprylin): contains ester",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "triglyceride (tricaprylin): has no carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "3 × water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 27, 'H': 56, 'O': 9} → {'C': 27, 'H': 56, 'O': 9}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -41887,7 +41456,13 @@
   ],
   "course": "biology",
   "lesson": "Membrane structure",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The fluid-mosaic model of membranes"
+   }
+  ],
   "renderer": "bilayer",
   "status": "validated",
   "review": null,
@@ -41900,6 +41475,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: The fluid-mosaic model of membranes",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -81359,7 +80939,13 @@
   ],
   "course": "biology",
   "lesson": "Cancer",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Cancer, binary fission and virus replication"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -81372,6 +80958,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Cancer, binary fission and virus replication",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -85449,7 +85040,13 @@
   ],
   "course": "biology",
   "lesson": "Vaccination",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Vaccines and active and passive immunity"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -85462,6 +85059,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Vaccines and active and passive immunity",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -97382,6 +96984,2579 @@
     "name": "population rises",
     "ok": true,
     "detail": "rising"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-adapted-cells-al": {
+  "title": "Cells adapted by their organelles",
+  "caption": "An epithelial cell of the small intestine has microvilli and many mitochondria; a palisade cell has many chloroplasts; an enzyme-secreting pancreatic cell has extensive rough ER and many Golgi vesicles.",
+  "alt": "Three panels. A tall pink cell with a fringe of microvilli on top and rows of orange mitochondria. A tall green-walled palisade cell lined with green chloroplasts around a vacuole. A round cell with stacks of rough ER dotted with ribosomes and a Golgi stack releasing vesicles, with an arrow showing enzymes leaving the top.",
+  "description": [
+   "Microvilli.",
+   "Many mitochondria.",
+   "Many chloroplasts.",
+   "Golgi vesicles.",
+   "Rough endoplasmic reticulum."
+  ],
+  "course": "biology",
+  "lesson": "Eukaryotic cell structure and organelles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Eukaryotic cell structure and organelles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"adaptedCellsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the epithelial cell has many mitochondria",
+    "ok": true,
+    "detail": "epiMito"
+   },
+   {
+    "name": "the palisade cell has many chloroplasts",
+    "ok": true,
+    "detail": "paliChloro"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-binary-fission-al": {
+  "title": "Binary fission",
+  "caption": "The circular DNA and the plasmids replicate; the cytoplasm divides; each daughter cell has one copy of the circular DNA but a variable number of plasmids, here 2 and 3.",
+  "alt": "Four panels of a teal rod-shaped bacterium: one with a pink DNA loop and two small purple plasmid rings; one with two DNA loops and more plasmids; one pinching in across the middle; and two daughter cells, each with one DNA loop, one with two plasmids and one with three.",
+  "description": [
+   "Circular DNA.",
+   "Plasmids.",
+   "Cytoplasm divides.",
+   "Daughter cells."
+  ],
+  "course": "biology",
+  "lesson": "Cancer, binary fission and virus replication",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cancer, binary fission and virus replication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"binaryFissionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "each daughter cell has one copy of the circular DNA",
+    "ok": true,
+    "detail": "oneEach"
+   },
+   {
+    "name": "the daughters have different numbers of plasmids",
+    "ok": true,
+    "detail": "variable"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cancer-drugs-al": {
+  "title": "How cancer treatments slow cell division",
+  "caption": "A tumour forms by uncontrolled mitosis. Some drugs block DNA replication, so cells can't leave interphase; others block spindle fibres, so chromatids can't separate.",
+  "alt": "Three panels: a lump of orange cells piled on a layer of pink tissue cells; a DNA molecule being copied with a red crossed circle jammed where it is unzipping; a cell in metaphase with dashed, broken spindle fibres and a red crossed circle.",
+  "description": [
+   "Tumour.",
+   "Blocks DNA replication.",
+   "Blocks spindle fibres."
+  ],
+  "course": "biology",
+  "lesson": "Cancer, binary fission and virus replication",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cancer, binary fission and virus replication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"cancerDrugsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two targets in the cell cycle",
+    "ok": true,
+    "detail": "two"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cell-cycle-al": {
+  "title": "The cell cycle",
+  "caption": "A typical 22-hour cycle: interphase (G1 growth, S DNA replication, G2) takes about 21 hours; mitosis about one hour, followed by cytokinesis.",
+  "alt": "A circle divided into a large blue G1 sector with a small cell, a purple S sector with a chromosome being copied, a green G2 sector with a larger cell, and a thin pink mitosis sector at the top. A blue arc round the outside marks interphase, and two pink cells at the top show cytokinesis.",
+  "description": [
+   "Interphase.",
+   "DNA replication.",
+   "Mitosis.",
+   "Cytokinesis."
+  ],
+  "course": "biology",
+  "lesson": "The cell cycle and mitosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The cell cycle and mitosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"cellCycleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "interphase is far longer than mitosis",
+    "ok": true,
+    "detail": "interphaseLongest"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-fractionation-al": {
+  "title": "Cell fractionation and ultracentrifugation",
+  "caption": "Tissue is homogenised in a cold, isotonic, buffered solution and filtered. Spun slowly, nuclei form a pellet; the supernatant is spun faster for mitochondria, then faster again for ribosomes.",
+  "alt": "A blender of pink homogenate with organelles, an arrow to a filter funnel, then a grey ultracentrifuge box holding three tubes: the first with a purple pellet of nuclei, the second an orange pellet of mitochondria, the third a dark pellet of ribosomes, with arrows showing the supernatant moved on each time.",
+  "description": [
+   "Homogenate.",
+   "Filter.",
+   "Ultracentrifuge.",
+   "Pellet.",
+   "Supernatant."
+  ],
+  "course": "biology",
+  "lesson": "Microscopes, magnification and cell fractionation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Microscopes, magnification and cell fractionation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fractionationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "nuclei sediment first",
+    "ok": true,
+    "detail": "nucleiFirst"
+   },
+   {
+    "name": "ribosomes sediment last",
+    "ok": true,
+    "detail": "ribosomesLast"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-graticule-al": {
+  "title": "Calibrating an eyepiece graticule",
+  "caption": "Ten 10 µm divisions of the stage micrometer, 100 µm, line up with 40 graticule divisions, so one division is 2.5 µm. At the same magnification a cell spans 12 divisions: 12 × 2.5 µm = 30 µm.",
+  "alt": "Two circular fields of view. Left: the graticule scale numbered 0 to 40 above a blue stage micrometer scale whose ten divisions span 40 graticule divisions. Right: the same graticule above a pink cell that spans 12 divisions, with the working 12 × 2.5 µm = 30 µm.",
+  "description": [
+   "Eyepiece graticule.",
+   "Stage micrometer.",
+   "Cell."
+  ],
+  "course": "biology",
+  "lesson": "Microscopes, magnification and cell fractionation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Microscopes, magnification and cell fractionation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"graticuleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "one division is 2.5 µm",
+    "ok": true,
+    "detail": "calibrated"
+   },
+   {
+    "name": "the cell is 30 µm",
+    "ok": true,
+    "detail": "cellSize"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-microscopes-al": {
+  "title": "Optical, transmission and scanning electron microscopes",
+  "caption": "An optical microscope focuses light through glass lenses: resolution about 200 nm, living cells in colour. A TEM sends electrons through a thin section, focused by electromagnets: resolution about 0.1 nm, flat images of internal detail. An SEM scans electrons over a surface and collects them in a detector: 3-D surface images, resolution about 20 nm.",
+  "alt": "Three panels. A light microscope column with a bulb, glass lenses, a slide and an eye, above a coloured image of a cell. A TEM column with an electron gun, brown electromagnets, a thin section and a green screen, above a grey image of a cell's interior. An SEM column whose beam fans onto a solid specimen, with electrons going to a detector, above a textured 3-D surface image.",
+  "description": [
+   "Optical microscope.",
+   "TEM.",
+   "SEM."
+  ],
+  "course": "biology",
+  "lesson": "Microscopes, magnification and cell fractionation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Microscopes, magnification and cell fractionation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"microscopesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the TEM has the best resolution, then the SEM, then the optical microscope",
+    "ok": true,
+    "detail": "temBest"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mitosis-stages-al": {
+  "title": "The stages of mitosis",
+  "caption": "Interphase: chromosomes not visible. Prophase: chromosomes condense; the envelope breaks down. Metaphase: chromosomes on the equator, attached to spindle fibres at their centromeres. Anaphase: chromatids pulled to opposite poles. Telophase: new nuclei form; cytokinesis divides the cell.",
+  "alt": "Five cells in a row. The first has a nucleus with thin tangled threads. The second has X-shaped chromosomes in a dashed, breaking envelope. The third has four X-shaped chromosomes lined up across the middle with grey spindle fibres from each pole. The fourth has V-shaped chromatids moving to each end. The fifth is pinching in with a new nucleus at each end.",
+  "description": [
+   "Interphase.",
+   "Prophase.",
+   "Metaphase.",
+   "Anaphase.",
+   "Telophase.",
+   "Spindle fibres.",
+   "Centromere.",
+   "Cytokinesis."
+  ],
+  "course": "biology",
+  "lesson": "The cell cycle and mitosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The cell cycle and mitosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mitosisStagesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "8 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "each new nucleus receives all four chromosomes",
+    "ok": true,
+    "detail": "fourEachEnd"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mitotic-index-al": {
+  "title": "Counting cells for the mitotic index",
+  "caption": "In this field of view, 8 of 40 cells are in mitosis, so the mitotic index is 8 ÷ 40 = 0.2.",
+  "alt": "A circular field of view with 40 boxy cells in five rows. Most have a round blue nucleus; eight show stained chromosomes as threads, a line across the middle, two V-shapes or two new nuclei. A box beside it shows the count and calculation.",
+  "description": [
+   "Cell in mitosis.",
+   "Cell in interphase.",
+   "Mitotic index."
+  ],
+  "course": "biology",
+  "lesson": "The cell cycle and mitosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The cell cycle and mitosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mitoticIndexAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "8 ÷ 40 = 0.2",
+    "ok": true,
+    "detail": "index"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-organelles-al": {
+  "title": "Eukaryotic organelles close up",
+  "caption": "Organelles as an electron microscope shows them. The nucleus, mitochondrion and chloroplast each have a double membrane; the mitochondrion's inner membrane folds into cristae, and the chloroplast's thylakoids stack into grana. The Golgi apparatus buds off vesicles; rough ER carries ribosomes and smooth ER has none; a lysosome is a single-membrane bag of hydrolytic enzymes.",
+  "alt": "Six panels. A nucleus with a double envelope, pores and a dark nucleolus. A sausage-shaped mitochondrion with a double outline and folded inner membrane. An oval chloroplast with stacks of green discs. A curved stack of purple Golgi sacs with small round vesicles. Parallel sacs dotted with black ribosomes above wavy tubes without them. A pink round lysosome with enzyme marks inside, beside scattered black ribosomes.",
+  "description": [
+   "Nucleus: double envelope with pores; nucleolus.",
+   "Mitochondrion: double membrane; cristae; matrix.",
+   "Chloroplast: double membrane; grana of thylakoids; stroma.",
+   "Golgi apparatus: stacked sacs; vesicles bud off.",
+   "Rough ER has ribosomes; smooth ER has none.",
+   "Lysosome: single membrane, hydrolytic enzymes. Ribosomes: no membrane."
+  ],
+  "course": "biology",
+  "lesson": "Eukaryotic cell structure and organelles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Eukaryotic cell structure and organelles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"organellesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "8 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a mitochondrion has two membranes",
+    "ok": true,
+    "detail": "doubleMito"
+   },
+   {
+    "name": "a chloroplast has two membranes",
+    "ok": true,
+    "detail": "doubleChloro"
+   },
+   {
+    "name": "the nuclear envelope has two membranes",
+    "ok": true,
+    "detail": "doubleNucleus"
+   },
+   {
+    "name": "a lysosome has one membrane",
+    "ok": true,
+    "detail": "singleLysosome"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-root-tip-squash-al": {
+  "title": "Required practical 2: a root tip squash",
+  "caption": "Cut the last 5 mm of a root tip; warm it in 1 M hydrochloric acid at 60 °C; stain it with toluidine blue; squash it under a coverslip to one cell thick.",
+  "alt": "Four panels: a garlic clove with roots and a scalpel cutting a root tip; a tube of acid in a water bath with a thermometer; a dropper adding blue stain to the tip on a slide; a thumb pressing down on a coverslip.",
+  "description": [
+   "Root tip.",
+   "Hydrochloric acid.",
+   "Stain.",
+   "Squash."
+  ],
+  "course": "biology",
+  "lesson": "The cell cycle and mitosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The cell cycle and mitosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"rootTipSquashAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the last 5 mm is cut",
+    "ok": true,
+    "detail": "fiveMm"
+   },
+   {
+    "name": "the acid is at 60 °C",
+    "ok": true,
+    "detail": "sixty"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-size-compare-al": {
+  "title": "Cells and viruses to scale",
+  "caption": "A eukaryotic cell 20 µm across with a bacterium 2 µm long beside it at the same scale; then the bacterium enlarged ten times, with a virus 100 nm across drawn to the same scale.",
+  "alt": "Left: a large pink animal cell with a scale bar of 20 µm and a tiny teal bacterium in a box beside it. Dashed lines lead to the right panel, where the bacterium is drawn large with a 2 µm scale bar and a tiny blue hexagonal virus near its corner.",
+  "description": [
+   "Eukaryotic cell.",
+   "Prokaryotic cell.",
+   "Virus."
+  ],
+  "course": "biology",
+  "lesson": "Prokaryotic cells and virus particles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Prokaryotic cells and virus particles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sizeCompareAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the eukaryotic cell is ten times longer than the bacterium",
+    "ok": true,
+    "detail": "tenTimes"
+   },
+   {
+    "name": "the bacterium is twenty times longer than the virus",
+    "ok": true,
+    "detail": "twentyTimes"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-virus-particle-al": {
+  "title": "A virus particle",
+  "caption": "A virus particle about 100 nm across: genetic material inside a protein capsid, with attachment proteins on the surface. Some viruses also have a lipid envelope. There is no cytoplasm and there are no organelles.",
+  "alt": "A blue hexagonal capsid made of small round subunits, with a pink wavy strand of genetic material inside, surrounded by a dashed yellow envelope with green lollipop-shaped attachment proteins sticking out.",
+  "description": [
+   "Genetic material.",
+   "Capsid.",
+   "Attachment protein.",
+   "Lipid envelope."
+  ],
+  "course": "biology",
+  "lesson": "Prokaryotic cells and virus particles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Prokaryotic cells and virus particles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"virusParticleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a virus particle has no organelles",
+    "ok": true,
+    "detail": "noOrganelles"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-virus-replication-al": {
+  "title": "A host cell replicates a virus",
+  "caption": "The virus's attachment protein binds to a receptor; its nucleic acid is injected; the host cell copies the nucleic acid and makes capsid proteins; new virus particles are released.",
+  "alt": "Four panels of the top of a pink host cell: a blue hexagonal virus binding to receptors with green attachment proteins; a pink strand of nucleic acid entering the cell; the cell full of pink copies and black ribosomes; the cell membrane broken with new blue virus particles escaping.",
+  "description": [
+   "Attachment protein.",
+   "Nucleic acid.",
+   "Host cell.",
+   "Virus particles."
+  ],
+  "course": "biology",
+  "lesson": "Cancer, binary fission and virus replication",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cancer, binary fission and virus replication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"virusReplicationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the virus does not divide",
+    "ok": true,
+    "detail": "noDivision"
+   },
+   {
+    "name": "many new particles are made",
+    "ok": true,
+    "detail": "many"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-active-passive-al": {
+  "title": "Active and passive immunity",
+  "caption": "Active: a vaccine or infection stimulates the person's own B cells, making antibodies and memory cells, slow to start but long-lasting. Passive: antibodies from a mother or an injection give immediate but short-lived protection.",
+  "alt": "Left panel: a syringe, a B cell, an antibody and two memory cells above a graph whose line rises slowly and stays high. Right panel: a mother and baby with antibodies passing between them above a graph whose line jumps up at once then falls to zero.",
+  "description": [
+   "Active immunity.",
+   "Memory cells.",
+   "Passive immunity.",
+   "Antibodies from another source."
+  ],
+  "course": "biology",
+  "lesson": "Vaccines and active and passive immunity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Vaccines and active and passive immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"activePassiveAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "active immunity lasts longer",
+    "ok": true,
+    "detail": "activeLasts"
+   },
+   {
+    "name": "passive immunity is immediate",
+    "ok": true,
+    "detail": "passiveFaster"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-active-transport-al": {
+  "title": "Active transport by a carrier protein",
+  "caption": "An ion binds to a carrier protein on the side where it is scarce; ATP is hydrolysed to ADP + Pi, changing the carrier's shape; the ion is released on the side where it is more concentrated.",
+  "alt": "Three panels of a membrane with a purple two-part carrier protein. Green ions are few above and many below. First the carrier opens upwards with an ion in it; next an ATP box beside it as it closes upwards and opens downwards; then the ion is released below beside an ADP + Pi box. A red arrow points down, against the gradient.",
+  "description": [
+   "Carrier protein.",
+   "ATP.",
+   "ADP + Pi.",
+   "Against the concentration gradient."
+  ],
+  "course": "biology",
+  "lesson": "Active transport, co-transport and transport rates",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Active transport, co-transport and transport rates"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"activeTransportAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the ion moves against its gradient",
+    "ok": true,
+    "detail": "against"
+   },
+   {
+    "name": "one ATP per cycle",
+    "ok": true,
+    "detail": "oneAtp"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-agglutination-al": {
+  "title": "Agglutination",
+  "caption": "An antibody binds an antigen on a bacterium. Because each antibody has two binding sites, antibodies link bacteria into clumps, which a phagocyte engulfs together.",
+  "alt": "Three panels: one teal bacterium with an antibody bound; five bacteria clumped together by several antibodies; a pink phagocyte with a clump of bacteria inside it.",
+  "description": [
+   "Antigen-antibody complex.",
+   "Agglutination.",
+   "Phagocyte."
+  ],
+  "course": "biology",
+  "lesson": "T cells, B cells and antibodies",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: T cells, B cells and antibodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"agglutinationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two binding sites per antibody",
+    "ok": true,
+    "detail": "twoSites"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-aids-course-al": {
+  "title": "From HIV infection to AIDS",
+  "caption": "Without treatment, helper T cells fall over about ten years while HIV levels rise again; below 200 per mm³, AIDS is diagnosed and opportunistic infections appear.",
+  "alt": "A graph over ten years: a green line of helper T cells falling from 1000 to about 120 per mm³, crossing a red dashed line at 200 marked AIDS; a red dashed line of HIV peaking early, dipping, then rising; small teal blobs for opportunistic infections near the end.",
+  "description": [
+   "Helper T cells.",
+   "HIV.",
+   "Opportunistic infections."
+  ],
+  "course": "biology",
+  "lesson": "HIV, AIDS and antibiotics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: HIV, AIDS and antibiotics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"aidsCourseAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "helper T cells fall below 200",
+    "ok": true,
+    "detail": "falls"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-antibiotic-virus-al": {
+  "title": "Why antibiotics don't work on viruses",
+  "caption": "An antibiotic weakens a bacterium's murein cell wall and the bacterium bursts. A virus inside a host cell has no wall or ribosomes of its own, so the antibiotic has nothing to target.",
+  "alt": "Left: a teal bacterium with a thick wall and orange antibiotic triangles, an arrow to a burst, broken wall. Right: a pink host cell holding blue hexagonal viruses, with an antibiotic outside and a red cross.",
+  "description": [
+   "Murein cell wall.",
+   "Bacterium bursts.",
+   "Virus inside host cell.",
+   "Nothing to target."
+  ],
+  "course": "biology",
+  "lesson": "HIV, AIDS and antibiotics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: HIV, AIDS and antibiotics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"antibioticVirusAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "viruses have no cell wall",
+    "ok": true,
+    "detail": "noWall"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-antibody-al": {
+  "title": "The structure of an antibody",
+  "caption": "An antibody has two heavy chains and two light chains, held by disulfide bridges. The variable regions at the tips form two antigen-binding sites; the constant region forms the stem.",
+  "alt": "A large Y: two long dark blue heavy chains forming the stem and arms, two shorter pale blue light chains along the outside of the arms, orange variable regions at the tips, yellow disulfide bridges, a dashed circle marking a binding site, and a red antigen on a teal particle fitting the right tip.",
+  "description": [
+   "Heavy chain.",
+   "Light chain.",
+   "Disulfide bridges.",
+   "Variable region.",
+   "Constant region.",
+   "Antigen-binding site.",
+   "Antigen."
+  ],
+  "course": "biology",
+  "lesson": "T cells, B cells and antibodies",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: T cells, B cells and antibodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"antibodyAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four polypeptide chains",
+    "ok": true,
+    "detail": "fourChains"
+   },
+   {
+    "name": "two binding sites",
+    "ok": true,
+    "detail": "twoSites"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-antigen-variability-al": {
+  "title": "Antigen variability",
+  "caption": "Memory cells and antibodies fit a virus's red triangular antigens. After a mutation, a new strain has round orange antigens that they don't fit, so the person is ill again; a new vaccine is needed.",
+  "alt": "Three panels. A blue hexagonal virus with red triangles above a memory cell with blue antibodies. The virus with orange circles instead, above the same memory cell, with a red cross. A syringe of orange vaccine above orange antibodies.",
+  "description": [
+   "Antigen.",
+   "Memory cells.",
+   "New strain.",
+   "New vaccine."
+  ],
+  "course": "biology",
+  "lesson": "Antigens and phagocytosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antigens and phagocytosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"antigenVariabilityAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the old antigen fits",
+    "ok": true,
+    "detail": "oldFits"
+   },
+   {
+    "name": "the new antigen doesn't fit",
+    "ok": true,
+    "detail": "newMisses"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-calibration-al": {
+  "title": "Required practical 3: a calibration curve",
+  "caption": "Potato cylinders in sucrose from 0 to 1.0 mol dm⁻³ gain mass in dilute solutions and lose it in concentrated ones. The curve crosses no change in mass at 0.3 mol dm⁻³, so the tissue has the water potential of that solution.",
+  "alt": "Left: six test tubes with increasingly blue sucrose solutions labelled 0.0 to 1.0, each holding a yellow potato cylinder. Right: a graph of percentage change in mass falling from +20 to −26 as concentration rises, crossing zero at 0.3, marked with a red circle and dashed line.",
+  "description": [
+   "Dilution series.",
+   "Potato cylinders.",
+   "Calibration curve.",
+   "No change in mass."
+  ],
+  "course": "biology",
+  "lesson": "Diffusion, osmosis and water potential",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diffusion, osmosis and water potential"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"calibrationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the curve crosses zero at 0.3 mol dm⁻³",
+    "ok": true,
+    "detail": "crossesAt"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cell-id-al": {
+  "title": "Surface molecules that identify cells",
+  "caption": "Body cells carry self molecules that the immune system ignores. Pathogens, cells from other individuals, abnormal body cells and toxins carry non-self molecules.",
+  "alt": "Five panels: a pink body cell ringed with green circles marked self; a teal bacterium with red triangles; a pink cell with orange squares; a lumpy cell with purple circles; scattered purple zigzag toxin molecules. All but the first are marked non-self.",
+  "description": [
+   "Body cell.",
+   "Pathogens.",
+   "Cells from other individuals.",
+   "Abnormal body cells.",
+   "Toxins."
+  ],
+  "course": "biology",
+  "lesson": "Antigens and phagocytosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antigens and phagocytosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"cellIdAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four kinds of non-self",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cellular-response-al": {
+  "title": "The cellular response",
+  "caption": "An antigen-presenting cell displays antigens; a helper T cell with a complementary receptor binds, divides into clones, and stimulates cytotoxic T cells to kill infected cells, B cells to make antibodies, and phagocytes to engulf pathogens.",
+  "alt": "A pink antigen-presenting cell with red triangles; a green helper T cell docked to one; an arrow to five green clone cells; green arrows to a red cytotoxic T cell beside a dashed infected cell, a blue B cell with antibodies, and a pink phagocyte beside a bacterium.",
+  "description": [
+   "Antigen-presenting cell.",
+   "Helper T cell.",
+   "Clones.",
+   "Cytotoxic T cells.",
+   "B cells.",
+   "Phagocytes."
+  ],
+  "course": "biology",
+  "lesson": "T cells, B cells and antibodies",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: T cells, B cells and antibodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"cellularResponseAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three cell types stimulated",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-elisa-al": {
+  "title": "An indirect ELISA",
+  "caption": "Antigen is fixed in a well; the patient's antibody binds it; after washing, an enzyme-linked antibody binds; after washing again, the substrate turns coloured if the patient had the antibody.",
+  "alt": "Four U-shaped wells: red antigen triangles on the bottom; blue antibodies bound to them, with a wash bottle; green antibodies with orange enzyme balls bound on top; the same well filled with purple colour.",
+  "description": [
+   "Antigen.",
+   "Primary antibody.",
+   "Wash.",
+   "Enzyme-linked antibody.",
+   "Colour change."
+  ],
+  "course": "biology",
+  "lesson": "Monoclonal antibodies and the ELISA test",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Monoclonal antibodies and the ELISA test"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"elisaAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two washes",
+    "ok": true,
+    "detail": "washes"
+   },
+   {
+    "name": "colour means the antibody is present",
+    "ok": true,
+    "detail": "colour"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-fluidity-al": {
+  "title": "Phospholipids, glycoproteins and cholesterol",
+  "caption": "A phospholipid has a hydrophilic head and two hydrophobic tails. In the bilayer, glycoproteins and glycolipids face outwards and the phospholipids move sideways. Cholesterol between the tails restricts their movement.",
+  "alt": "Three panels: one large phospholipid with an orange P head and two wavy grey tails; a bilayer with a purple protein carrying a green branched carbohydrate chain, a lipid with a green chain, and arrows pointing left and right below; a bilayer with yellow cholesterol rods tucked between the tails.",
+  "description": [
+   "Hydrophilic head.",
+   "Hydrophobic tails.",
+   "Glycoprotein.",
+   "Glycolipid.",
+   "Phospholipids move.",
+   "Cholesterol."
+  ],
+  "course": "biology",
+  "lesson": "The fluid-mosaic model of membranes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The fluid-mosaic model of membranes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fluidityAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cholesterol restricts movement",
+    "ok": true,
+    "detail": "restricts"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-hiv-replication-al": {
+  "title": "HIV replicates in a helper T cell",
+  "caption": "1 HIV binds a CD4 receptor; 2 its RNA and reverse transcriptase enter; 3 a DNA copy is made; 4 the viral DNA is inserted into the host DNA; 5 viral proteins are made; 6 new particles bud off.",
+  "alt": "A large oval green helper T cell with a purple nucleus. Numbered steps around it: a virus docking at a red receptor at the top left; pink RNA strands and a purple enzyme inside; blue DNA; a thick blue section inserted into the nucleus's DNA; mRNA and ribosomes; two new viruses budding off at the top right.",
+  "description": [
+   "CD4 receptor.",
+   "Reverse transcriptase.",
+   "Viral DNA.",
+   "Helper T cell.",
+   "New HIV particles."
+  ],
+  "course": "biology",
+  "lesson": "HIV, AIDS and antibiotics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: HIV, AIDS and antibiotics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"hivReplicationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "DNA is made before it is inserted",
+    "ok": true,
+    "detail": "rtBeforeInsert"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-hiv-structure-al": {
+  "title": "The structure of HIV",
+  "caption": "HIV: two strands of RNA and reverse transcriptase inside a cone-shaped capsid, surrounded by a protein matrix and a lipid envelope studded with attachment proteins.",
+  "alt": "A round particle with a thick yellow-brown outer envelope, a grey inner matrix ring, green knob-shaped attachment proteins on stalks, and a blue cone-shaped capsid holding two pink wavy RNA strands and two purple enzyme dots.",
+  "description": [
+   "Lipid envelope.",
+   "Attachment protein.",
+   "Matrix.",
+   "Capsid.",
+   "RNA.",
+   "Reverse transcriptase."
+  ],
+  "course": "biology",
+  "lesson": "HIV, AIDS and antibiotics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: HIV, AIDS and antibiotics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"hivStructureAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two RNA strands",
+    "ok": true,
+    "detail": "twoRna"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-humoral-response-al": {
+  "title": "The humoral response: clonal selection",
+  "caption": "Of many B cells, only the one with a complementary receptor binds the antigen and, signalled by a helper T cell, divides into a clone of plasma cells, which secrete antibodies, and memory cells.",
+  "alt": "A column of blue B cells with differently shaped receptors; one is circled in green with a red antigen bound and a small green helper T cell beside it. Arrows lead to a cluster of clone cells, then to two large plasma cells releasing many blue Y-shaped antibodies, and to two purple memory cells below.",
+  "description": [
+   "B cells.",
+   "Clonal selection.",
+   "Plasma cells.",
+   "Antibodies.",
+   "Memory cells."
+  ],
+  "course": "biology",
+  "lesson": "T cells, B cells and antibodies",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: T cells, B cells and antibodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"humoralResponseAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "one B cell of several is selected",
+    "ok": true,
+    "detail": "oneSelected"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mab-drug-al": {
+  "title": "Targeting a drug with a monoclonal antibody",
+  "caption": "A drug attached to a monoclonal antibody binds only to the cancer cell carrying the complementary antigen; normal cells lack it and aren't affected.",
+  "alt": "A blue Y-shaped antibody with a red drug ball at its stem. Arrows lead to an orange cancer cell with red triangular antigens, where an antibody with its drug is bound, and to a pink normal cell with green surface molecules, where an antibody is crossed out.",
+  "description": [
+   "Monoclonal antibody.",
+   "Therapeutic drug.",
+   "Cancer cell.",
+   "Normal cell."
+  ],
+  "course": "biology",
+  "lesson": "Monoclonal antibodies and the ELISA test",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Monoclonal antibodies and the ELISA test"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mabDrugAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the antibody binds only the cancer cell",
+    "ok": true,
+    "detail": "targeted"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-membranes-al": {
+  "title": "Every membrane has the same structure",
+  "caption": "The cell-surface membrane and the membranes around the nucleus, mitochondria, Golgi apparatus and vesicles all have the same basic structure: a phospholipid bilayer with proteins.",
+  "alt": "An animal cell with a double-lined nucleus, a mitochondrion, a Golgi stack and vesicles. Dashed lines lead to two close-up boxes, from the cell-surface membrane and from the mitochondrion, each showing an identical phospholipid bilayer with a purple protein.",
+  "description": [
+   "Cell-surface membrane.",
+   "Membranes around organelles.",
+   "Phospholipid bilayer."
+  ],
+  "course": "biology",
+  "lesson": "The fluid-mosaic model of membranes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The fluid-mosaic model of membranes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"membranesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the membranes share one structure",
+    "ok": true,
+    "detail": "sameStructure"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-permeability-al": {
+  "title": "Required practical 4: temperature and membrane permeability",
+  "caption": "Beetroot cubes in a water bath at 20–60 °C release more red pigment at higher temperatures; a colorimeter shows absorbance rising steeply above about 40 °C.",
+  "alt": "Five tubes of water in a water bath, each holding a dark red beetroot cube, the water redder from 20 °C to 60 °C. An arrow leads to a colorimeter, then a graph of absorbance against temperature rising slowly, then steeply above 40 °C.",
+  "description": [
+   "Beetroot.",
+   "Water bath.",
+   "Colorimeter.",
+   "Absorbance."
+  ],
+  "course": "biology",
+  "lesson": "Diffusion, osmosis and water potential",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diffusion, osmosis and water potential"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"permeabilityAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "absorbance rises with temperature",
+    "ok": true,
+    "detail": "rises"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-phagocytosis-al": {
+  "title": "Phagocytosis",
+  "caption": "A phagocyte binds a bacterium, engulfs it into a phagosome, a lysosome fuses with it, lysozymes hydrolyse the bacterium, and its antigens are presented on the phagocyte's surface.",
+  "alt": "Five panels of a pink phagocyte with a purple nucleus: a teal bacterium with red antigens above it; the cell's arms reaching round the bacterium; the bacterium inside a vesicle with a pink lysosome nearby; the vesicle pink with enzyme marks and broken bacterial pieces; red antigen triangles on the cell's surface.",
+  "description": [
+   "Phagocyte.",
+   "Phagosome.",
+   "Lysosome.",
+   "Lysozymes.",
+   "Antigen-presenting cell."
+  ],
+  "course": "biology",
+  "lesson": "Antigens and phagocytosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antigens and phagocytosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"phagocytosisAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "five steps",
+    "ok": true,
+    "detail": "five"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-pregnancy-test-al": {
+  "title": "A pregnancy test",
+  "caption": "hCG in urine binds mobile antibodies carrying coloured beads; at the test line, immobilised antibodies trap hCG with its antibody; at the control line, they trap free antibody.",
+  "alt": "A long test strip. At the left a yellow sample pad with red hCG triangles; then blue antibodies with purple beads; then a purple test line and a purple control line further along.",
+  "description": [
+   "HCG.",
+   "Mobile antibodies.",
+   "Test line.",
+   "Control line."
+  ],
+  "course": "biology",
+  "lesson": "Monoclonal antibodies and the ELISA test",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Monoclonal antibodies and the ELISA test"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pregnancyTestAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two lines mean pregnant",
+    "ok": true,
+    "detail": "twoLines"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-simple-diffusion-al": {
+  "title": "Simple diffusion through the bilayer",
+  "caption": "Small, non-polar oxygen and carbon dioxide diffuse straight through the hydrophobic core; large, polar glucose and charged ions cannot.",
+  "alt": "A horizontal phospholipid bilayer. Red oxygen pairs cross downwards with an arrow and carbon dioxide molecules cross upwards; a yellow hexagonal glucose and purple charged ions bounce off the top surface, marked with red crosses.",
+  "description": [
+   "Oxygen.",
+   "Carbon dioxide.",
+   "Glucose.",
+   "Ions.",
+   "Hydrophobic core."
+  ],
+  "course": "biology",
+  "lesson": "Diffusion, osmosis and water potential",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diffusion, osmosis and water potential"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"simpleDiffusionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "small non-polar molecules pass",
+    "ok": true,
+    "detail": "smallPass"
+   },
+   {
+    "name": "polar and charged particles are blocked",
+    "ok": true,
+    "detail": "polarBlocked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-transport-rate-al": {
+  "title": "What speeds up transport across a membrane",
+  "caption": "Microvilli give a larger surface area; more channel and carrier proteins carry more molecules; a steeper concentration gradient gives faster diffusion.",
+  "alt": "Three panels: a flat pink line beside a comb-like line of microvilli; a bilayer with two proteins above another bilayer with six proteins; two pairs of boxes, one with many dots beside an empty box and a thick arrow, one with similar numbers of dots and a thin arrow.",
+  "description": [
+   "Surface area.",
+   "Channel and carrier proteins.",
+   "Concentration gradient."
+  ],
+  "course": "biology",
+  "lesson": "Active transport, co-transport and transport rates",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Active transport, co-transport and transport rates"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"transportRateAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "more proteins in the lower membrane",
+    "ok": true,
+    "detail": "moreProteins"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-vaccine-al": {
+  "title": "How a vaccine protects",
+  "caption": "A vaccine injects antigens; a slow primary response makes antibodies and memory cells; memory cells stay for years; on infection, a fast secondary response destroys the pathogen.",
+  "alt": "Four panels: a syringe and red antigen triangles; a blue B cell, a green T cell and blue antibodies; four purple memory cells; red virus particles, one crossed out, among many antibodies.",
+  "description": [
+   "Vaccine.",
+   "Primary response.",
+   "Memory cells.",
+   "Secondary response."
+  ],
+  "course": "biology",
+  "lesson": "Vaccines and active and passive immunity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Vaccines and active and passive immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"vaccineAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the secondary response is faster",
+    "ok": true,
+    "detail": "faster"
    },
    {
     "name": "the picture makes at least one checked claim",

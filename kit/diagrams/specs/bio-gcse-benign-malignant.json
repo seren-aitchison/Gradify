@@ -30,5 +30,12 @@
    "id": "reachesBlood",
    "text": "malignant cells reach the blood vessel"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Cancer, binary fission and virus replication"
+  }
  ]
 }
