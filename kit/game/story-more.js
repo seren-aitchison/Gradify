@@ -27,9 +27,9 @@ export const capsuleState = (c, now = Date.now()) => (c.day > dayKey(now) ? "sea
 /** Map(day → capsules) for drawing a lock on the story */
 export function capsuleDays(caps = []) { const m = new Map(); for (const c of caps || []) m.set(c.day, [...(m.get(c.day) || []), c]); return m; }
 /** suggestions for when one opens: the end of a 90-day block, a month out, the end of the term or year */
-export function capsuleSuggestions(now = Date.now(), { exam = "" } = {}) {
+export function capsuleSuggestions(now = Date.now(), { exam = "", examName = "" } = {}) {
   const d = new Date(now), out = [["In 30 days", dayKey(now + 30 * DAY)], ["After a 90-day block", dayKey(now + 90 * DAY)]];
-  if (exam && exam > dayKey(now)) out.unshift(["Results day", exam]);
+  if (exam && exam > dayKey(now)) out.unshift([examName ? `After ${examName}` : "Exam day", exam]);
   const ny = dayKey(new Date(d.getFullYear(), 11, 31, 12).getTime()); if (ny > dayKey(now + 7 * DAY)) out.push(["New Year's Eve", ny]);
   return out;
 }

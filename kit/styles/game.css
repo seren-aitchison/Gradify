@@ -1225,3 +1225,44 @@ html.dt-louping, html.dt-louping body { -webkit-user-select: none; user-select: 
 .dt-lrow i.fut { background: none; box-shadow: inset 0 0 0 1px var(--dt-line); }
 .dt-lrow i.lhere { width: 28px; height: 28px; transform: none; outline: 2px solid var(--dt-ink); outline-offset: 2px; }
 .dt-ltext { max-width: 240px; font: 600 12.5px/1.3 var(--sans); text-align: center; }
+
+/* ---------- the thinking side (kit/game/rhythm.js): rhythm, skills, the runway, the Sunday reset, the morning brief ---------- */
+.dt-row2 { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px; }
+.dt-btn.sm { min-height: 34px; padding: 0 14px; font-size: 13px; }
+.dt-runline { display: inline-flex; align-items: center; gap: 5px; margin-top: 4px; font: 600 13px var(--sans); color: var(--dt-accent); } .dt-runline .ico { width: 14px; height: 14px; }
+.dt-kick .ico { width: 13px; height: 13px; margin-right: 5px; vertical-align: -2px; }
+.dt-runway .dt-tbar { margin: 10px 0 2px; }
+.dt-runrail { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin: 12px 0 4px; }
+.dt-runrail i { width: 9px; height: 9px; border-radius: 50%; box-shadow: inset 0 0 0 1.2px color-mix(in srgb, var(--dt-accent) 35%, transparent); }
+.dt-runrail i.now { box-shadow: inset 0 0 0 2px var(--dt-accent); } .dt-runrail i.now.on { background: var(--dt-accent); }
+.dt-runrail i.end { width: 12px; height: 12px; border-radius: 3px; background: var(--dt-accent); box-shadow: none; transform: rotate(45deg); }
+.dt-runrail span { font: 600 12px var(--sans); color: var(--dt-mute); }
+.dt-runhow { margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: var(--dt-ink); } .dt-runhow b { color: var(--dt-accent); }
+.dt-runway.done h3 { font-size: 17px; }
+.dt-rhythmrow { display: grid; grid-template-columns: minmax(150px, 220px) 1fr; align-items: center; gap: 18px; color: var(--dt-ink); }
+.dt-rhythmrow p { margin: 0; display: grid; gap: 8px; font: 600 16px/1.45 var(--sans); } .dt-rhythmrow .dt-note { margin: 0; font-weight: 400; }
+.dt-rhythm { width: 100%; height: auto; }
+@container dots (max-width: 520px) { .dt-rhythmrow { grid-template-columns: 1fr; justify-items: center; text-align: center; } .dt-rhythm { max-width: 230px; } }
+.dt-sklist { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+.dt-sklist li { display: flex; align-items: center; gap: 12px; } .dt-sklist li > .ico { width: 20px; height: 20px; color: var(--dt-accent); flex: none; }
+.dt-sklist li > span:not(.dt-skbtns) { display: grid; flex: 1; min-width: 0; } .dt-sklist small { color: var(--dt-mute); }
+.dt-skbtns { display: flex; gap: 6px; }
+.dt-skadd { display: flex; gap: 8px; } .dt-skadd input { flex: 1; min-width: 0; min-height: 44px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--dt-line); background: var(--dt-card); color: var(--dt-ink); font: 500 15px var(--sans); }
+.dt-caplist li .dt-link { margin-left: auto; }
+.dt-brief .dt-blines { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; font-size: 15px; line-height: 1.45; }
+.dt-brief .dt-blines li { padding-left: 16px; position: relative; } .dt-brief .dt-blines li::before { content: ""; position: absolute; left: 2px; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--dt-accent); opacity: .7; }
+.dt-rsteps { display: inline-flex; gap: 5px; margin-left: auto; margin-right: 10px; } .dt-rsteps i { width: 18px; height: 4px; border-radius: 2px; background: var(--dt-track); } .dt-rsteps i.on { background: var(--dt-accent); }
+.dt-rtitle { margin: 4px 0 0; font: 700 20px var(--sans); letter-spacing: -.01em; }
+.dt-rweek { display: flex; justify-content: space-between; gap: 6px; padding: 8px 4px; }
+.dt-rweek span { display: grid; justify-items: center; gap: 6px; } .dt-rweek i { width: 30px; height: 30px; border-radius: 50%; background: var(--dt-track); }
+.dt-rweek i.l1 { background: var(--st1); } .dt-rweek i.l2 { background: var(--st2); } .dt-rweek i.l3 { background: var(--st3); } .dt-rweek i.l4 { background: var(--st4); }
+.dt-rweek small { color: var(--dt-mute); font-size: 12px; }
+.dt-rline { margin: 0; font-size: 15px; }
+.dt-rbench { display: grid; gap: 14px; } .dt-rbench > div { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.dt-rbench h4 { width: 100%; margin: 0; font: 600 12px var(--sans); letter-spacing: .05em; text-transform: uppercase; color: var(--dt-mute); }
+.dt-rbench .dt-chip2 .ico { color: var(--hue); } .dt-rbench .dt-chip2[aria-pressed="true"] { border-color: color-mix(in srgb, var(--hue) 50%, transparent); background: color-mix(in srgb, var(--hue) 10%, var(--dt-card)); }
+.dt-rgoals { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.dt-rgoals li { display: flex; align-items: center; gap: 10px; } .dt-rgoals li > .ico { color: var(--hue); width: 18px; height: 18px; } .dt-rgoals b { flex: 1; }
+.dt-rgoals output { min-width: 3.2em; text-align: center; font-weight: 700; } .dt-rgoals output::after { content: " days"; font-weight: 400; color: var(--dt-mute); font-size: 12px; }
+.dt-resetcard .dt-capseal { background: linear-gradient(145deg, color-mix(in srgb, var(--dt-accent) 60%, rgb(255 255 255)), color-mix(in srgb, var(--dt-accent) 85%, rgb(0 0 0))); }
+.dt-capcard { border: 0; }

@@ -28,6 +28,7 @@ import { compareDays, compareLine } from "./collect.js";
 import { archetype, restState, comebacksOf, rarityOf, RARITY_NAMES, closeLine, windowRace, ghostWindow, raceLine, milestoneDays, bounceBack, dotStyleOf, lineupWeek } from "./collect.js";
 import { hybridBadges, blockOf } from "./stream.js";
 import { sealCapsule, capsuleState, capsuleDays, capsuleSuggestions, opensIn, CAPSULE_MAX, orbitOf, orbitSvg, stackLift, stackLine, ringsSvg } from "./story-more.js";
+import { rhythmOf, rhythmLine, rhythmSvg, hourName, newSkill, dueSkills, checkSkill, skillLine, SKILL_STEPS, runwayOf, dailyMin, resetDue, weekOf, topThree, isMorning, briefOf } from "./rhythm.js";
 import { TRAINS, trainState, clock, hoursFor, chime, ambient, SOUNDS, bindSwipes, bindLoupe } from "./tactile.js";
 import { shareable, AUDIENCES, postFor, cardHtml, streamCss, clubFor, CLUBS, levelTitle, ghostPace, ghostLine, lifeShape } from "./stream.js";
 
@@ -128,7 +129,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
   // Today: only what there is to do now, and a glimpse of the story it adds to
   function todayTabHtml() {
-    return `${firstDotHtml()}${introHtml()}<div class="dt-otop">${lettersHtml()}${todayHtml()}${lineupHtml()}${questsHtml()}${glimpseHtml()}</div>
+    return `${firstDotHtml()}${introHtml()}<div class="dt-otop">${lettersHtml()}${briefHtml()}${resetCardHtml()}${runwayHtml()}${todayHtml()}${skillsHtml()}${lineupHtml()}${questsHtml()}${glimpseHtml()}</div>
       <p class="dt-note">Kept on this device.</p>`;
   }
   // the last four weeks in dots, and the way into the whole story
@@ -141,7 +142,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // Story: the year in dots across everything, notes as memories, the month, every tracker and the trophies
   function storyHtml() {
     const mc = monthCardHtml();
-    return `${introHtml()}${storyHeroHtml()}${shapeHtml()}${memoriesHtml()}${mc}
+    return `${introHtml()}${storyHeroHtml()}${rhythmHtml()}${shapeHtml()}${memoriesHtml()}${mc}
       <div class="dt-ohead"><h3>All trackers</h3><span class="dt-oacts"><span class="dt-seg sm" role="radiogroup" aria-label="Show trackers as"><button type="button" role="radio" aria-checked="${!D.deck}" data-deck="0">Grid</button><button type="button" role="radio" aria-checked="${!!D.deck}" data-deck="1">Folders</button></span><button type="button" class="dt-link" data-manage>Edit</button></span></div>
       ${D.deck ? deckHtml() : `<div class="dt-widgets">${pinned().map(widget).join("")}<button type="button" class="dt-w dt-wadd" data-new>${icon("sparkles")}<b>New tracker</b><span>Yes/no or a 1–4 scale, in your colour</span></button></div>`}
       ${trophiesHtml()}
@@ -249,7 +250,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const bb = bounceNow();
     const stats = [["Days in dots", st.days], ["Perfect days", st.perfect], ["Best streak", st.best], ["Comebacks", back]];
     return `<article class="dt-card2 dt-story">
-      <div class="dt-sthead"><div><span class="dt-kick">Your story</span><h3>${year} in dots</h3></div>
+      <div class="dt-sthead"><div><span class="dt-kick">Your story</span><h3>${year} in dots</h3>${runLine()}</div>
         <div class="dt-stacts">${sv === "year" ? `<button type="button" class="dt-link" data-replay>${icon("sparkles")}Replay</button>` : ""}<button type="button" class="dt-link" data-wrapped>Your year</button><button type="button" class="dt-link" data-capsule>${icon("lock")}Letter</button><button type="button" class="dt-link" data-poster>${icon("print")}Print</button></div></div>
       <div class="dt-seg sm dt-sviews" role="radiogroup" aria-label="Show">${SVIEWS.map(([k, n]) => `<button type="button" role="radio" aria-checked="${sv === k}" data-sview="${k}">${n}</button>`).join("")}</div>
       <dl class="dt-ststats">${stats.map(([k, v]) => `<div><dt>${k}</dt><dd>${fmt(v)}</dd></div>`).join("")}</dl>
@@ -257,6 +258,144 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <div class="dt-sview" role="group" aria-label="${esc(`${year}, one dot a day: ${st.days} days checked in`)}">${(views[sv] || yearView)()}</div>
       ${sv === "year" || sv === "month" ? `<p class="dt-legend2 dt-slegend"><span class="dt-ramp"><small>Less</small>${[0, 1, 2, 3, 4].map((l) => `<i class="l${l}"></i>`).join("")}<small>More</small></span><span class="pf"><i></i>Perfect</span><span class="sh"><i></i>Shield</span><span class="miss"><i></i>Missed</span><span class="ms"><i></i>Milestone</span><span class="nt"><i></i>Note</span></p>` : ""}
       ${erasHtml()}${storyShareHtml()}</article>`;
+  }
+  // ---------- the rhythm finder (kit/game/rhythm.js): when in the day things get done ----------
+  const rhythmNow = () => once("rhythm", () => {
+    const pts = [...realEvs.filter((e) => e.t && e.k !== "game").map((e) => ({ t: e.t, w: 1 })), ...Object.values(D.times || {}).map((t) => ({ t, w: 0.7 })), ...(D.sessions || []).map((x) => ({ t: x.t + (x.m * 30000), w: Math.min(3, x.m / 25) }))];
+    return { ...rhythmOf(pts, { now: now() }), lessons: realEvs.filter((e) => e.t && now() - e.t < 90 * DAY).length, ticks: Object.keys(D.times || {}).length, sessions: (D.sessions || []).length };
+  });
+  function rhythmHtml() {
+    if (D.sample) return "";
+    const r = rhythmNow();
+    if (!r.n) return "";
+    const src = [[r.lessons, "lesson", "lessons and reviews"], [r.ticks, "tick", "habit ticks"], [r.sessions, "focus session", "focus sessions"]].filter(([n]) => n).map(([n, one, many]) => `${n} ${n === 1 ? one : many}`).join(", ");
+    return `<article class="dt-card2 dt-rhythmc"><div class="dt-qhead"><div><h3>Your rhythm</h3><small>From ${esc(src)}, the last 90 days</small></div></div>
+      <div class="dt-rhythmrow">${rhythmSvg(r)}<p>${esc(rhythmLine(r))}${r.ok ? `<span class="dt-note">Lessons and reviews in Gradify count most: they're verified. Recent weeks count more than old ones.</span>` : ""}</p></div></article>`;
+  }
+  // ---------- keep it fresh: spaced check-ins for skills ----------
+  function skillsHtml() {
+    if (D.sample) return "";
+    const due = dueSkills(D.skills, now());
+    if (!due.length) return "";
+    return `<article class="dt-card2 dt-skills"><div class="dt-qhead"><div><h3>Keep it fresh</h3><small>${due.length === 1 ? "One skill" : `${due.length} skills`} to check in on</small></div><button type="button" class="dt-link" data-skills>Skills</button></div>
+      <ul class="dt-sklist">${due.map((x) => `<li>${icon(x.icon || "sparkles")}<span><b>${esc(x.name)}</b><small>Still got it? ${esc(SKILL_STEPS[x.step])}-day check-in</small></span><span class="dt-skbtns"><button type="button" class="dt-btn soft sm" data-skshaky="${esc(x.id)}">Shaky</button><button type="button" class="dt-btn sm" data-skok="${esc(x.id)}">Got it</button></span></li>`).join("")}</ul></article>`;
+  }
+  function openSkills() {
+    if (D.sample) return sampleNotice();
+    sheet("", (box, close) => {
+      const draw = () => {
+        const list = (D.skills || []).filter((x) => !x.retired);
+        box.innerHTML = `<header class="dt-sh">${icon("sparkles")}<b>Keep a skill fresh</b>${closeX}</header>
+          <p class="dt-note">Learnt a song, a deck, a recipe, a proof? Gradify checks in at 3, 7, 14 and 30 days, then further apart. Shaky starts it again at three days: that's how things stick.</p>
+          <form class="dt-skadd" data-skadd><input name="n" maxlength="40" placeholder="Wonderwall on guitar, Spanish verbs, Mum's dal…" aria-label="A skill" autocomplete="off" autofocus><button type="submit" class="dt-btn">Add</button></form>
+          ${list.length ? `<ul class="dt-caplist">${list.map((x) => `<li>${icon(x.icon || "sparkles")}<span><b>${esc(x.name)}</b><small>${esc(skillLine(x, now()))}</small></span><button type="button" class="dt-link" data-skretire="${esc(x.id)}">Done with it</button></li>`).join("")}</ul>` : ""}`;
+        box.querySelector("[data-skadd]").addEventListener("submit", (e) => { e.preventDefault(); try { D.skills = [...(D.skills || []), newSkill(new FormData(e.target).get("n"), { now: now() })]; save(); paint(); draw(); box.querySelector("[data-skadd] input")?.focus(); } catch (err) { toast(err.message, { key: "dt-skill" }); } });
+        box.querySelectorAll("[data-skretire]").forEach((b) => b.addEventListener("click", () => { D.skills = (D.skills || []).map((x) => (x.id === b.dataset.skretire ? { ...x, retired: keyOf(now()) } : x)); save(); paint(); draw(); }));
+      };
+      draw();
+    }, { label: "Keep a skill fresh" });
+  }
+  // ---------- the runway to an exam or deadline ----------
+  const runwayNow = () => once("runway", () => {
+    const dl = D.deadline; if (!dl?.day || D.sample) return null;
+    const t = byId(dl.habit), v = t ? values(t) : new Map();
+    let done = 0; for (const [d, x] of v) if (d >= (dl.set || d) && d <= keyOf(now()) && x > 0) done += t.options.length === 1 ? 1 : x;
+    return { ...runwayOf(dl, done, { now: now() }), t, done };
+  });
+  const runLine = () => { const r = runwayNow(); return r && !r.passed ? `<small class="dt-runline">${icon("flag")}${r.left === 0 ? `${esc(D.deadline.name)} is today` : `${r.left} day${r.left === 1 ? "" : "s"} to ${esc(D.deadline.name)}`}</small>` : ""; };
+  function runwayHtml() {
+    const r = runwayNow(); if (!r) return "";
+    const dl = D.deadline, t = r.t;
+    if (r.passed) return `<article class="dt-card2 dt-runway done"><div class="dt-qhead"><div><h3>${esc(dl.name)} is behind you</h3><small>${esc(longDate(dl.day))}</small></div><button type="button" class="dt-link" data-deadline>New countdown</button></div></article>`;
+    const unit = t?.id === "hours" ? "hours" : t?.options.length === 1 ? "days" : "";
+    const min = t && dl.goal ? dailyMin(r.perDay, t.id === "hours" ? t.options : [[1]]) : 0;
+    const n = Math.min(r.left + 1, 42), today = keyOf(now()), doneToday = t && (values(t).get(today) || 0) > 0;
+    const dots = Array.from({ length: n }, (_, i) => `<i class="${i === 0 ? `now${doneToday ? " on" : ""}` : i === n - 1 && r.left < 42 ? "end" : ""}"></i>`).join("");
+    const how = !dl.goal ? (t ? `One ${esc(t.name)} dot a day${floorOf(D.floors, t.id) ? `, or the floor (${esc(floorOf(D.floors, t.id))}) on a hard one` : ""}, and you'll walk in ready.` : "")
+      : r.rest <= 0 ? `You've done the ${fmt(dl.goal)} ${unit} you planned. Anything more is a bonus: rest counts too.`
+      : `<b>${fmt(min)} ${t.id === "hours" ? (min === 1 ? "hour" : "hours") : "a day"}</b>${t.id === "hours" ? " a day" : ""} gets you to ${fmt(dl.goal)} ${unit} with no cramming. ${r.pace === "ahead" ? "You're ahead." : r.pace === "behind" ? "A little behind: today's a good day to catch up." : "Right on pace."}`;
+    return `<article class="dt-card2 dt-runway"><div class="dt-qhead"><div><span class="dt-kick">${icon("flag")}Countdown</span><h3>${r.left === 0 ? `${esc(dl.name)} is today` : `${r.left} day${r.left === 1 ? "" : "s"} to ${esc(dl.name)}`}</h3><small>${esc(longDate(dl.day))}${dl.goal ? ` · ${fmt(r.done)} of ${fmt(dl.goal)} ${unit}` : ""}</small></div><button type="button" class="dt-link" data-deadline>Edit</button></div>
+      ${dl.goal ? `<div class="dt-tbar" role="progressbar" aria-label="Toward the goal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(r.share * 100)}"><i style="width:${Math.round(r.share * 100)}%"></i></div>` : ""}
+      <div class="dt-runrail" aria-hidden="true">${dots}${r.left >= 42 ? `<span>+${r.left - 41}</span>` : ""}</div>
+      ${how ? `<p class="dt-runhow">${how}</p>` : ""}</article>`;
+  }
+  function openDeadline() {
+    if (D.sample) return sampleNotice();
+    const pool = pinned().filter((t) => t.kind === "logged" && !t.sensitive), cur = D.deadline || {};
+    let name = cur.name || "", day = cur.day || "", habit = cur.habit && byId(cur.habit) ? cur.habit : (pool.find((t) => t.id === "hours") || pool[0])?.id || "", goal = cur.goal || "";
+    sheet("", (box, close) => {
+      box.innerHTML = `<header class="dt-sh">${icon("flag")}<b>Count down to an exam</b>${closeX}</header>
+        <p class="dt-note">Today and your story turn into a runway: the days left, and the least each day needs so it all gets done without cramming.</p>
+        <label class="dt-field"><span>What's coming</span><input data-dlname maxlength="30" value="${esc(name)}" placeholder="Finals, Maths paper 1, the essay" autofocus></label>
+        <label class="dt-field"><span>On</span><input type="date" data-dlday min="${keyOf(now())}" value="${esc(day)}"></label>
+        ${pool.length ? `<label class="dt-field"><span>Getting ready means</span><select data-dlhabit>${pool.map((t) => `<option value="${esc(t.id)}" ${t.id === habit ? "selected" : ""}>${esc(t.name)}</option>`).join("")}</select></label>` : ""}
+        <label class="dt-field"><span>A goal, if you have one <small>${habit === "hours" ? "hours in all" : "days in all"}</small></span><input type="number" data-dlgoal min="0" max="2000" step="1" value="${esc(goal)}" placeholder="Optional"></label>
+        <div class="dt-row2"><button type="button" class="dt-btn" data-dlgo>${icon("flag")}Start the countdown</button>${cur.day ? `<button type="button" class="dt-link" data-dlend>Stop the countdown</button>` : ""}</div>`;
+      const q = (k) => box.querySelector(k);
+      q("[data-dlhabit]")?.addEventListener("change", (e) => { habit = e.target.value; q(".dt-field small") && (box.querySelectorAll(".dt-field small")[0].textContent = habit === "hours" ? "hours in all" : "days in all"); });
+      q("[data-dlgo]").addEventListener("click", () => {
+        name = q("[data-dlname]").value.trim().slice(0, 30); day = q("[data-dlday]").value; goal = Number(q("[data-dlgoal]").value) || 0;
+        if (!name || !day || day < keyOf(now())) return toast("Give it a name and a day from today on.", { key: "dt-dl" });
+        D.deadline = { name, day, habit, goal, set: cur.day === day && cur.set ? cur.set : keyOf(now()) }; save(); close(); paint(); toast(`Counting down to ${name}`, { key: "dt-dl" });
+      });
+      q("[data-dlend]")?.addEventListener("click", () => { const was = D.deadline; delete D.deadline; save(); close(); paint(); toast("Countdown stopped", { key: "dt-dl", undo: () => { D.deadline = was; save(); paint(); } }); });
+    }, { label: "Count down to an exam" });
+  }
+  // ---------- the Sunday reset: a minute at the end of the week ----------
+  function resetCardHtml() {
+    if (D.sample || !hasOwnData()) return "";
+    const wk = resetDue(D.resetDone, now()); if (!wk) return "";
+    return `<button type="button" class="dt-card2 dt-capcard dt-resetcard" data-reset><span class="dt-capseal" aria-hidden="true">${icon("refresh")}</span><span><b>Sunday reset</b><small>A minute: look back at the week, then set up the next one</small></span></button>`;
+  }
+  function openReset() {
+    if (D.sample) return sampleNotice();
+    const wk = resetDue(D.resetDone, now()) || weekOf(now()), days = Array.from({ length: 7 }, (_, i) => keyOf(at12(wk) + i * DAY)).filter((d) => d <= keyOf(now()));
+    const pool = pinned().filter((t) => !t.sensitive && t.kind !== "auto"), L = lineupNow();
+    let step = 0, core = L.core.length ? [...L.core] : pool.slice(0, 3).map((t) => t.id), goals = { ...L.goals };
+    const q = questsNow(), list = pinned().map((t) => ({ tracker: t, values: values(t) }));
+    sheet("", (box, close) => {
+      const steps = [
+        ["The week", () => { const cs = days.map((d) => ({ d, ...checkIn(list, d) })), on = cs.filter((c) => c.done).length;
+          return `<div class="dt-rweek">${cs.map((c) => `<span><i class="l${!c.done ? 0 : c.perfect ? 4 : c.pct >= 2 / 3 ? 3 : c.pct >= 1 / 3 ? 2 : 1}"></i><small>${new Date(at12(c.d)).toLocaleDateString("en-GB", { weekday: "narrow" })}</small></span>`).join("")}</div>
+            <p class="dt-rline"><b>${on} of ${days.length} days</b> in dots${cs.filter((c) => c.perfect).length ? `, ${cs.filter((c) => c.perfect).length} perfect` : ""}. ${on >= 5 ? "A strong week." : on >= 3 ? "A solid week." : "A quiet week happens. Next one's fresh."}</p>`; }],
+        ["Quests", () => q.quests.length ? `<ul class="dt-qlist">${q.quests.map((x) => `<li class="${x.done ? "done" : ""}">${icon(x.done ? "check" : x.icon)}<span><b>${esc(x.title)}</b></span></li>`).join("")}</ul><p class="dt-note">${q.done ? `${q.done} done: they go into your history and new ones start on Monday.` : "None finished this time. New ones start on Monday."}</p>` : `<p class="dt-note">No quests this week.</p>`],
+        ["The bench", () => `<p class="dt-note">Starters are the habits you'll aim at this week. Tap to swap one with the bench. Up to four.</p>
+          <div class="dt-rbench"><div><h4>Starters</h4>${core.map((id) => byId(id)).filter(Boolean).map((t) => `<button type="button" class="dt-chip2" data-rb="${esc(t.id)}" aria-pressed="true" style="${tint(t)}">${icon(t.icon || "check")}${esc(t.name)}</button>`).join("") || `<small>None yet</small>`}</div>
+          <div><h4>Bench</h4>${pool.filter((t) => !core.includes(t.id)).map((t) => `<button type="button" class="dt-chip2" data-rb="${esc(t.id)}" aria-pressed="false" style="${tint(t)}">${icon(t.icon || "check")}${esc(t.name)}</button>`).join("") || `<small>Empty</small>`}</div></div>`],
+        ["Next week", () => `<p class="dt-note">How many days for each? Go for what a normal week allows.</p><ul class="dt-rgoals">${core.map((id) => byId(id)).filter(Boolean).map((t) => { const g = goals[t.id] || 4; return `<li style="${tint(t)}">${icon(t.icon || "check")}<b>${esc(t.name)}</b><span class="dt-step"><button type="button" data-rg="${esc(t.id)}" data-d="-1" aria-label="${esc(`Fewer days of ${t.name}`)}">−</button><output>${g}</output><button type="button" data-rg="${esc(t.id)}" data-d="1" aria-label="${esc(`More days of ${t.name}`)}">+</button></span></li>`; }).join("")}</ul>`],
+      ];
+      const draw = () => {
+        const [title, body] = steps[step];
+        box.innerHTML = `<header class="dt-sh">${icon("refresh")}<b>Sunday reset</b><span class="dt-rsteps" aria-label="${esc(`Step ${step + 1} of ${steps.length}`)}">${steps.map((_, i) => `<i class="${i <= step ? "on" : ""}"></i>`).join("")}</span>${closeX}</header>
+          <h4 class="dt-rtitle">${esc(title)}</h4>${body()}
+          <div class="dt-row2">${step ? `<button type="button" class="dt-link" data-rback>Back</button>` : "<span></span>"}<button type="button" class="dt-btn" data-rnext>${step === steps.length - 1 ? "Set up the week" : "Next"}</button></div>`;
+        box.querySelectorAll("[data-rb]").forEach((b) => b.addEventListener("click", () => { const id = b.dataset.rb; if (core.includes(id)) core = core.filter((x) => x !== id); else if (core.length < 4) core = [...core, id]; else return toast("Four starters at most. Bench one first.", { key: "dt-reset" }); draw(); }));
+        box.querySelectorAll("[data-rg]").forEach((b) => b.addEventListener("click", () => { const id = b.dataset.rg; goals[id] = Math.max(1, Math.min(7, (goals[id] || 4) + Number(b.dataset.d))); draw(); box.querySelector(`[data-rg="${CSS.escape(id)}"][data-d="${b.dataset.d}"]`)?.focus(); }));
+        box.querySelector("[data-rback]")?.addEventListener("click", () => { step--; draw(); });
+        box.querySelector("[data-rnext]").addEventListener("click", () => {
+          if (step < steps.length - 1) { step++; draw(); box.querySelector("[data-rnext]")?.focus(); return; }
+          if (q.done) D.questLog = [...(D.questLog || []), { week: wk, done: q.quests.filter((x) => x.done).map((x) => x.title) }].slice(-52);
+          const next = keyOf(at12(wk) + 7 * DAY);
+          D.lineup = { core, goals: Object.fromEntries(core.map((id) => [id, goals[id] || 4])), week: next, swaps: 0 }; D.resetDone = wk; save(); close(); paint();
+          toast("Next week is set. Have a good Sunday.", { key: "dt-reset" });
+        });
+      };
+      draw();
+    }, { label: "Sunday reset", cls: "dt-resetsheet" });
+  }
+  // ---------- the morning brief: yesterday, today's three, open slipstreams ----------
+  let slips = null;
+  function briefNow() {
+    const today = keyOf(now()), list = pinned().map((t) => ({ tracker: t, values: values(t) })), y = checkIn(list, keyOf(now() - DAY)), st = checkInStreak(list, { now: now(), frozen: frozenNow() });
+    const rows = pinned().filter((t) => !t.sensitive && t.kind === "logged").map((t) => { const v = values(t); let n = 0; for (let i = 1; i <= 30; i++) if ((v.get(keyOf(now() - i * DAY)) || 0) > 0) n++; return { id: t.id, name: t.name, done: (v.get(today) || 0) > 0, c: n / 30 }; });
+    const roots = Object.values(anchors()), first = [D.deadline?.habit, ...roots].filter(Boolean);
+    return briefOf({ yesterday: { done: y.done, total: y.total }, streak: st.run, top: topThree(rows, { first }), slips: slips || [], due: dueSkills(D.skills, now()), runway: runwayNow(), deadline: D.deadline });
+  }
+  function briefHtml() {
+    if (D.sample || !hasOwnData() || !isMorning(now()) || D.briefSeen === keyOf(now())) return "";
+    const b = briefNow();
+    return `<article class="dt-card2 dt-brief"><div class="dt-qhead"><div><span class="dt-kick">${icon("sun")}Morning brief</span><h3>${esc(b.title)}</h3></div><button type="button" class="dt-link" data-briefok>Got it</button></div>
+      <ul class="dt-blines">${b.lines.map((l) => `<li>${esc(l)}</li>`).join("")}</ul></article>`;
   }
   // ---------- time capsules: a letter to a future dot (kit/game/story-more.js), on this device only ----------
   const capsNow = () => once("caps", () => (D.sample ? new Map() : capsuleDays(D.capsules || [])));
@@ -269,7 +408,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         box.innerHTML = `<header class="dt-sh">${icon("lock")}<b>A letter to a future dot</b>${closeX}</header>
           <p class="dt-note">Write to the you who reaches that day. It's sealed: you can't read it again until then, and it stays on this device.</p>
           <label class="dt-field"><span>The letter</span><textarea rows="4" maxlength="${CAPSULE_MAX}" data-captext placeholder="What do you hope you'll have done? What should future you remember about now?" autofocus>${esc(text)}</textarea></label>
-          <div class="dt-field"><span>Opens on</span><div class="dt-capdays">${capsuleSuggestions(now(), { exam: D.deadline?.day || "" }).map(([n, d]) => `<button type="button" class="dt-chip2" data-capday="${d}" aria-pressed="${d === day}">${esc(n)}<small>${esc(longDate(d))}</small></button>`).join("")}</div>
+          <div class="dt-field"><span>Opens on</span><div class="dt-capdays">${capsuleSuggestions(now(), { exam: D.deadline?.day || "", examName: D.deadline?.name || "" }).map(([n, d]) => `<button type="button" class="dt-chip2" data-capday="${d}" aria-pressed="${d === day}">${esc(n)}<small>${esc(longDate(d))}</small></button>`).join("")}</div>
             <input type="date" data-capdate min="${keyOf(now() + DAY)}" value="${esc(day)}" aria-label="Or pick a day"></div>
           <button type="button" class="dt-btn" data-capseal ${day && text.trim() ? "" : "disabled"}>${icon("lock")}Seal it</button>
           ${sealed.length ? `<h4 class="dt-tgh">Sealed<small>${sealed.length}</small></h4><ul class="dt-caplist">${sealed.map((c) => `<li>${icon("lock")}<span><b>${esc(longDate(c.day))}</b><small>Written ${esc(longDate(c.sealed))} · opens ${esc(opensIn(c.day, now()))}</small></span></li>`).join("")}</ul>` : ""}`;
@@ -782,7 +921,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <ul class="dt-checks">${(() => { const ord = chainOrder(c.items, chains), later = new Set(isToday ? D.later?.[day] || [] : []), now1 = ord.filter((x) => !later.has(x.tracker.id) || x.done), eve = ord.filter((x) => later.has(x.tracker.id) && !x.done);
         return `${now1.map(row).join("")}${eve.length ? `<li class="dt-eve" aria-hidden="true">${icon("moon")}This evening</li>${eve.map((x) => row(x).replace('<li class="', '<li class="later ')).join("")}` : ""}`; })()}</ul>
       <p class="dt-swipehint">Swipe a habit right to log it, a little right for its floor, left for this evening.</p>
-      <div class="dt-tfoot"><button type="button" class="dt-link" data-focus>${icon("clock")}Focus or join a study train</button><button type="button" class="dt-link" data-lifehappens>${icon("moon")}Life happens: pause a few days</button></div></article>${isToday ? burnoutHtml() : ""}`;
+      <div class="dt-tfoot"><button type="button" class="dt-link" data-focus>${icon("clock")}Focus or join a study train</button><button type="button" class="dt-link" data-lifehappens>${icon("moon")}Life happens: pause a few days</button>${D.deadline?.day ? "" : `<button type="button" class="dt-link" data-deadline>${icon("flag")}Count down to an exam</button>`}<button type="button" class="dt-link" data-skills>${icon("sparkles")}Keep a skill fresh</button></div></article>${isToday ? burnoutHtml() : ""}`;
   }
 
   // ---------- Year: one tracker, zoomed in ----------
@@ -1007,6 +1146,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     D.logs = setLog(D.logs, t.id, day, v); save(); paint();
     const after = D.logs[t.id]?.[day];
     if (after === before) return;
+    // when in the day things get done (the rhythm finder): the moment a habit is first ticked today
+    if (after > 0 && !(before > 0) && day === keyOf(now())) { const cut = keyOf(now() - 120 * DAY); D.times = Object.fromEntries(Object.entries({ ...(D.times || {}), [`${t.id}|${day}`]: now() }).filter(([k]) => k.slice(-10) >= cut)); save(); }
     if (after > 0 && !(before > 0) && D.sound !== false && !quiet) { const n = Date.now() - chimeAt < 90000 ? chimeRun + 1 : 0; chimeRun = n; chimeAt = Date.now(); chime(n); }
     const what = after == null ? `${t.name} cleared` : after === NOT_DONE ? `${t.name}: not done` : t.options.length === 1 ? `${t.name}: done` : `${t.name}: ${valueLabel(t, after)}`;
     // the wins: a level reached, the last thing of the day ticked off, a quest, a trophy
@@ -1108,6 +1249,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // credit focus minutes to a habit for today: Study hours counts them up; a yes/no habit is done; a scale gets its first step
   function creditFocus(t, minutes) {
     if (!t || minutes < 5) return;
+    D.sessions = [...(D.sessions || []).slice(-300), { t: now() - minutes * 60000, m: Math.round(minutes) }];
     const day = keyOf(now()); D.focusMin = { [day]: { ...(D.focusMin?.[day] || {}), [t.id]: (D.focusMin?.[day]?.[t.id] || 0) + Math.round(minutes) } };
     const total = D.focusMin[day][t.id], cur = D.logs[t.id]?.[day] || 0;
     const v = t.id === "hours" ? Math.max(cur, hoursFor(total, t.options)) : t.options.length === 1 ? 1 : cur || Math.min(...t.options.map(([x]) => x));
@@ -1557,6 +1699,11 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else if ("poster" in ds) openPoster();
     else if ("cmpstack" in ds) { D.cmp = { ...(D.cmp || {}), stack: !D.cmp?.stack }; save(); paint(); el.querySelector("[data-cmpstack]")?.focus(); }
     else if ("capsule" in ds) openCapsule();
+    else if ("deadline" in ds) openDeadline();
+    else if ("skills" in ds) openSkills();
+    else if (ds.skok || ds.skshaky) { const id = ds.skok || ds.skshaky, ok = !!ds.skok; D.skills = (D.skills || []).map((x) => (x.id === id ? checkSkill(x, ok, { now: now() }) : x)); save(); paint(); const sk = D.skills.find((x) => x.id === id); toast(ok ? `${sk.name}: still got it. Next check-in ${skillLine(sk, now()).split("next ")[1]}.` : `${sk.name}: back to a check-in in three days. That's how it sticks.`, { key: "dt-skill" }); }
+    else if ("reset" in ds) openReset();
+    else if ("briefok" in ds) { D.briefSeen = keyOf(now()); save(); paint(); }
     else if (ds.capopen) openLetter(ds.capopen);
     else if (ds.cmpmode) { D.cmp = { ...(D.cmp || {}), mode: ds.cmpmode }; save(); paint(); el.querySelector(`[data-cmpmode="${ds.cmpmode}"]`)?.focus(); }
     else if (ds.sview) { D.sview = ds.sview; save(); paint(); el.querySelector(`[data-sview="${ds.sview}"]`)?.focus(); }
@@ -1639,6 +1786,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     soc = createSocial({ onChange: () => { if (el.isConnected) paint(); } });
     return soc.start().then(() => {
       if (soc.state === "ready" && !D.sample && soc.story !== "private" && D.storySync !== keyOf(now())) soc.syncStory(storyLevels()).then(() => { D.storySync = keyOf(now()); save(); }).catch(() => {});
+      // the morning brief names friends with a slipstream open
+      if (soc.state === "ready" && isMorning(now()) && D.briefSeen !== keyOf(now())) soc.db.rpc("dot_slipstreams").then(({ data }) => { slips = (data || []).map((x) => ({ name: x.name, habit: x.habit })); if (slips.length && el.isConnected) paint(); }).catch(() => {});
     });
   }).catch(() => {});
   return { paint };
