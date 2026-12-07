@@ -88023,7 +88023,13 @@
   ],
   "course": "biology",
   "lesson": "Genetic engineering",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Biotechnology and food"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -88036,6 +88042,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Biotechnology and food",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -88094,7 +88105,13 @@
   ],
   "course": "biology",
   "lesson": "Genetic engineering",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Biotechnology and food"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -88107,6 +88124,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Biotechnology and food",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -93466,7 +93488,13 @@
   ],
   "course": "biology",
   "lesson": "Food chains and predator–prey cycles",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Trophic levels"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -93479,6 +93507,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Trophic levels",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -93789,6 +93822,1741 @@
     "name": "four processes",
     "ok": true,
     "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-biodiversity-compare": {
+  "title": "High and low biodiversity",
+  "caption": "A mixed wood holds many species; a field of one crop holds very few.",
+  "alt": "Left: a wood with three trees, flowers, a bee, a moth, birds, a rabbit and a fox. Right: rows of golden wheat under the sun.",
+  "description": [
+   "High biodiversity.",
+   "Low biodiversity."
+  ],
+  "course": "biology",
+  "lesson": "Biodiversity and pollution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Biodiversity and pollution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"biodiversityCompare\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the wood has more species",
+    "ok": true,
+    "detail": "richer"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-biomass-losses": {
+  "title": "Where the biomass goes",
+  "caption": "Of the grass a cow eats, some is lost in faeces, some as carbon dioxide and water from respiration, some in urine; only about 10% becomes new tissue.",
+  "alt": "A cow next to grass marked 100%. Arrows lead up for carbon dioxide and water, down to faeces and urine, and a thick green arrow to a box reading about 10%.",
+  "description": [
+   "Faeces.",
+   "Respiration.",
+   "Urine.",
+   "New tissue."
+  ],
+  "course": "biology",
+  "lesson": "Pyramids of biomass",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Pyramids of biomass"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"biomassLosses\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "about 10%",
+    "ok": true,
+    "detail": "tenPercent"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-biomass-pyramid": {
+  "title": "A pyramid of biomass",
+  "caption": "Oak leaves 500 g/m², caterpillars 60 g/m², blue tits 8 g/m², with bar widths drawn to scale and trophic level 1 at the bottom.",
+  "alt": "Three bars stacked: a wide green bar for oak leaves, a narrow yellow bar for caterpillars, and a very thin orange bar for blue tits.",
+  "description": [
+   "Trophic level 1.",
+   "Trophic level 2.",
+   "Trophic level 3."
+  ],
+  "course": "biology",
+  "lesson": "Pyramids of biomass",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Pyramids of biomass"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"biomassPyramid\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "bars narrow upwards",
+    "ok": true,
+    "detail": "shrinking"
+   },
+   {
+    "name": "drawn to scale",
+    "ok": true,
+    "detail": "scale"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-conservation-programmes": {
+  "title": "Programmes to protect biodiversity",
+  "caption": "Breeding programmes, protecting rare habitats, hedgerows, reducing deforestation, and recycling.",
+  "alt": "Five panels: lions in a zoo enclosure; flowers and a bee inside a dashed protected area; a hedge with a bird; a tree and a seedling; a green recycling bin.",
+  "description": [
+   "Breeding programmes.",
+   "Rare habitats.",
+   "Hedgerows.",
+   "Deforestation.",
+   "Recycling."
+  ],
+  "course": "biology",
+  "lesson": "Maintaining biodiversity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Maintaining biodiversity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"conservationProgrammes\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "five programmes",
+    "ok": true,
+    "detail": "five"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-decomposer-enzymes": {
+  "title": "How decomposers feed",
+  "caption": "A fungus secretes enzymes into a dead leaf; they digest large molecules into small soluble molecules, which diffuse into the fungus.",
+  "alt": "Pale fungal threads lying over a brown dead leaf. Blue enzyme shapes leave the threads and sit in the leaf; small green molecules move back up into the fungus.",
+  "description": [
+   "Dead leaf.",
+   "Fungus.",
+   "Enzymes.",
+   "Soluble molecules."
+  ],
+  "course": "biology",
+  "lesson": "Trophic levels",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Trophic levels"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"decomposerEnzymes\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three stages",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-deforestation": {
+  "title": "Tropical deforestation",
+  "caption": "Rainforest is cleared to graze cattle, grow rice and grow biofuel crops.",
+  "alt": "Rainforest trees on the left, then tree stumps and an axe, then cattle on grass, a flooded rice field, and palm-like biofuel crops with a fuel can.",
+  "description": [
+   "Rainforest.",
+   "Cattle.",
+   "Rice fields.",
+   "Biofuels."
+  ],
+  "course": "biology",
+  "lesson": "Land use and deforestation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Land use and deforestation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"deforestation\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three uses",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-energy-housing": {
+  "title": "Free range and housed animals",
+  "caption": "Outdoors, a chicken loses more energy moving and keeping warm; housed, more goes into growth.",
+  "alt": "Left: a chicken outdoors on grass with big red arrows of energy lost and a thin green arrow for growth. Right: a chicken inside a shed with a small red arrow and a thick green growth arrow.",
+  "description": [
+   "Free range.",
+   "Housed.",
+   "Growth."
+  ],
+  "course": "biology",
+  "lesson": "Farming and fisheries",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Farming and fisheries"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"energyHousing\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "housed animals grow more",
+    "ok": true,
+    "detail": "moreGrowth"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-fish-nets": {
+  "title": "Net mesh size",
+  "caption": "A net with a large mesh catches adult fish while young fish swim through the holes and escape.",
+  "alt": "A square fishing net in blue water holding two large fish; three small fish swim out through the mesh to the right.",
+  "description": [
+   "Mesh size.",
+   "Adult fish.",
+   "Young fish."
+  ],
+  "course": "biology",
+  "lesson": "Farming and fisheries",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Farming and fisheries"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fishNets\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "large mesh",
+    "ok": true,
+    "detail": "large"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-fish-quota": {
+  "title": "Fishing quotas and fish stocks",
+  "caption": "A quota limits a boat's catch. Model data: a stock falls with overfishing and recovers after quotas start.",
+  "alt": "Left: a fishing boat above a sign showing its catch limit. Right: a line graph of fish stock falling from 1970 to 2000, then rising after a dashed line marked quotas start.",
+  "description": [
+   "Fishing quotas.",
+   "Fish stocks."
+  ],
+  "course": "biology",
+  "lesson": "Farming and fisheries",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Farming and fisheries"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fishQuota\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "stock recovers",
+    "ok": true,
+    "detail": "recovers"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-food-miles": {
+  "title": "Food moved around the world",
+  "caption": "Foods grown in drier, poorer countries are shipped or flown to richer countries whose diets have changed.",
+  "alt": "Three panels linked by arrows: an avocado tree in dry ground under the sun; a cargo ship with food crates and an aeroplane; a plate of food on a table with a person.",
+  "description": [
+   "Grown far away.",
+   "Shipped or flown.",
+   "Eaten in richer countries."
+  ],
+  "course": "biology",
+  "lesson": "Food security",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Food security"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"foodMiles\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three stages",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-food-security-threats": {
+  "title": "Threats to food security",
+  "caption": "A rising birth rate, changing diets, new pests and pathogens, failed rains, the cost of inputs, and conflict all threaten food security.",
+  "alt": "Six panels: a family growing larger; a cargo ship of food crates; a locust on wheat with germs; a hot sun over cracked earth; a fertiliser sack and tractor; a red barrier in front of a well.",
+  "description": [
+   "Birth rate.",
+   "Changing diets.",
+   "Pests and pathogens.",
+   "Failed rains.",
+   "Costs.",
+   "Conflict."
+  ],
+  "course": "biology",
+  "lesson": "Food security",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Food security"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"foodSecurityThreats\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "six threats",
+    "ok": true,
+    "detail": "six"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-gas-rise": {
+  "title": "Rising greenhouse gases",
+  "caption": "Carbon dioxide rose from about 317 ppm in 1960 to 414 ppm in 2020; methane from about 1650 ppb in 1985 to 1879 ppb in 2020.",
+  "alt": "Two line graphs side by side: carbon dioxide in parts per million rising from 1960 to 2020, and methane in parts per billion rising from 1985 to 2020.",
+  "description": [
+   "Carbon dioxide.",
+   "Methane."
+  ],
+  "course": "biology",
+  "lesson": "Global warming",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Global warming"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"gasRise\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "CO₂ rises",
+    "ok": true,
+    "detail": "co2Rising"
+   },
+   {
+    "name": "methane rises",
+    "ok": true,
+    "detail": "ch4Rising"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-golden-rice": {
+  "title": "Golden rice",
+  "caption": "White rice has no beta-carotene. Genes from maize and a soil bacterium are inserted, and golden rice grains make beta-carotene, which the body turns into vitamin A.",
+  "alt": "Three panels: a bowl of white rice; a maize stalk and a bacterium with a gene between them; a bowl of golden-orange rice.",
+  "description": [
+   "White rice.",
+   "Genes.",
+   "Golden rice."
+  ],
+  "course": "biology",
+  "lesson": "Biotechnology and food",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Biotechnology and food"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"goldenRice\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two donor genes",
+    "ok": true,
+    "detail": "two"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-greenhouse-effect": {
+  "title": "The greenhouse effect",
+  "caption": "Sunlight warms the Earth. Carbon dioxide and methane absorb heat radiated by the Earth and re-radiate some back, so more of these gases means more warming.",
+  "alt": "The sun shines an arrow down through a blue band of atmosphere dotted with gas molecules to the green Earth. Red heat arrows rise; one escapes to space, another is turned back down.",
+  "description": [
+   "Sunlight.",
+   "Greenhouse gases.",
+   "Heat."
+  ],
+  "course": "biology",
+  "lesson": "Global warming",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Global warming"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"greenhouseEffect\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two gases",
+    "ok": true,
+    "detail": "two"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-hedgerow-farm": {
+  "title": "Hedgerows and field margins",
+  "caption": "A single huge field of one crop has low biodiversity; fields divided by hedgerows with flowery margins support far more species.",
+  "alt": "Left: one large striped yellow field. Right: four smaller fields separated by green hedges, with flowers along the edges, a bee and birds.",
+  "description": [
+   "Monoculture.",
+   "Hedgerows.",
+   "Field margins."
+  ],
+  "course": "biology",
+  "lesson": "Maintaining biodiversity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Maintaining biodiversity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"hedgerowFarm\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two farms compared",
+    "ok": true,
+    "detail": "two"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-human-balance": {
+  "title": "Weighing human impact",
+  "caption": "Negative interactions such as pollution, deforestation and landfill; positive ones such as nature reserves, replanting and recycling.",
+  "alt": "A balance scale: the left pan holds a factory, a stump and a bin bag; the right pan holds a tree, a seedling and a flower.",
+  "description": [
+   "Negative.",
+   "Positive."
+  ],
+  "course": "biology",
+  "lesson": "Maintaining biodiversity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Maintaining biodiversity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"humanBalance\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three on each side",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-intensive-farming": {
+  "title": "Intensive farming",
+  "caption": "Animals in small pens move less; a heated shed keeps them warm; high-protein feed makes them grow faster.",
+  "alt": "A farm shed in cross-section with chickens in three small pens, a heater and thermometer on the wall, and a trough of feed.",
+  "description": [
+   "Limited movement.",
+   "Controlled temperature.",
+   "High protein food."
+  ],
+  "course": "biology",
+  "lesson": "Farming and fisheries",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Farming and fisheries"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"intensiveFarming\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three methods",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-land-use": {
+  "title": "How humans use land",
+  "caption": "Building, quarrying, farming and dumping waste all take land from other animals and plants.",
+  "alt": "Four panels: houses on a road; a stepped quarry pit with a yellow truck; a wheat field with a cow; a landfill heap with birds.",
+  "description": [
+   "Building.",
+   "Quarrying.",
+   "Farming.",
+   "Dumping waste."
+  ],
+  "course": "biology",
+  "lesson": "Land use and deforestation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Land use and deforestation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"landUse\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four uses",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-light-capture": {
+  "title": "Light captured by a leaf",
+  "caption": "Of the light falling on a leaf, about 99% is reflected, passes through or isn't used; about 1% becomes biomass by photosynthesis.",
+  "alt": "The sun sends a thick yellow arrow (100%) to a green leaf. Three yellow arrows bounce or pass away; a thin green arrow leads down to a small box marked about 1%.",
+  "description": [
+   "Incident light.",
+   "Reflected.",
+   "Photosynthesis."
+  ],
+  "course": "biology",
+  "lesson": "Pyramids of biomass",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Pyramids of biomass"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"lightCapture\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "about 1%",
+    "ok": true,
+    "detail": "onePercent"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-mycoprotein": {
+  "title": "Making mycoprotein",
+  "caption": "Fusarium is grown in a fermenter on glucose syrup with air bubbled in; the biomass is harvested, purified and made into mycoprotein food.",
+  "alt": "A tall fermenter of yellow liquid with brown fungal threads and bubbles; glucose syrup enters at the top left, air at the bottom; arrows lead out to a purifying box and a tray of mycoprotein pieces.",
+  "description": [
+   "Glucose syrup.",
+   "Air.",
+   "Fusarium.",
+   "Harvested.",
+   "Mycoprotein."
+  ],
+  "course": "biology",
+  "lesson": "Biotechnology and food",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Biotechnology and food"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mycoprotein\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "aerobic conditions",
+    "ok": true,
+    "detail": "aerobic"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-peat-bog": {
+  "title": "Destroying a peat bog",
+  "caption": "A bog's moss and flowers sit on deep layers of peat. Digging it out for garden compost destroys the habitat, and decaying or burning peat releases carbon dioxide.",
+  "alt": "A cross-section of a bog: green moss and flowers on top, brown peat layers below, part dug away by a yellow digger. An arrow leads to green compost bags and a potted plant; arrows marked CO₂ rise from the bog and the bags.",
+  "description": [
+   "Peat bog.",
+   "Peat.",
+   "Compost.",
+   "Carbon dioxide."
+  ],
+  "course": "biology",
+  "lesson": "Land use and deforestation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Land use and deforestation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"peatBog\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "carbon dioxide is released",
+    "ok": true,
+    "detail": "co2"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-pollution-types": {
+  "title": "Pollution of water, air and land",
+  "caption": "Water is polluted by sewage, fertiliser and toxic chemicals; air by smoke and acidic gases; land by landfill and toxic chemicals.",
+  "alt": "Three panels: a pipe pouring green waste into a river with a dead fish; a factory chimney with smoke and an acid rain cloud over a tree; a landfill heap of bin bags with a leaking yellow barrel.",
+  "description": [
+   "Water pollution.",
+   "Air pollution.",
+   "Land pollution."
+  ],
+  "course": "biology",
+  "lesson": "Biodiversity and pollution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Biodiversity and pollution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pollutionTypes\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three places",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-population-food": {
+  "title": "World population",
+  "caption": "World population: 2.5 billion in 1950, 8.0 billion in 2023, about 9.7 billion projected for 2050.",
+  "alt": "A line graph rising from 1950 to 2023, continuing as a dashed line to 2050; a small person and some wheat ears beside it.",
+  "description": [
+   "World population.",
+   "Projected."
+  ],
+  "course": "biology",
+  "lesson": "Food security",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Food security"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"populationFood\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "population rises",
+    "ok": true,
+    "detail": "rising"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-trophic-levels": {
+  "title": "Trophic levels",
+  "caption": "Level 1 oak leaves (producers), level 2 caterpillar (herbivore), level 3 blue tit (carnivore), level 4 sparrowhawk (carnivore and apex predator).",
+  "alt": "Four stacked bars getting narrower upwards: green leaves at the bottom, a caterpillar, a blue tit, and a sparrowhawk wearing a small crown at the top.",
+  "description": [
+   "Level 1.",
+   "Level 2.",
+   "Level 3.",
+   "Level 4.",
+   "Apex predator."
+  ],
+  "course": "biology",
+  "lesson": "Trophic levels",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Trophic levels"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"trophicLevels\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four levels",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-warming-effects": {
+  "title": "Biological effects of global warming",
+  "caption": "Rising sea levels flood habitats; species move uphill or north; migration timing changes; species that can't adapt die out.",
+  "alt": "Four panels: houses with water rising above a dashed old sea level; butterflies moving up a mountain; birds with a clock and the sun; a polar bear on a small ice floe under the sun.",
+  "description": [
+   "Sea levels.",
+   "Distribution.",
+   "Migration.",
+   "Biodiversity."
+  ],
+  "course": "biology",
+  "lesson": "Global warming",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Global warming"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"warmingEffects\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four effects",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-waste-growth": {
+  "title": "More people, more waste",
+  "caption": "World population rose from about 2.5 billion in 1950 to about 8 billion in 2023; more people using more resources produce more waste.",
+  "alt": "A line graph of world population in billions rising from 1950 to 2023, with small people along it; beside it, a row of bin bags growing larger.",
+  "description": [
+   "Human population.",
+   "Waste."
+  ],
+  "course": "biology",
+  "lesson": "Biodiversity and pollution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Biodiversity and pollution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"wasteGrowth\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "population rises",
+    "ok": true,
+    "detail": "rising"
    },
    {
     "name": "the picture makes at least one checked claim",

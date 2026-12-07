@@ -35,7 +35,7 @@ Only a reviewer's decision moves a statement out of "awaiting verification".
 
 ## Proposed (the matcher's suggestions, not coverage)
 
-44 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **6 strong** (a lesson that very likely teaches it), **27 moderate** (a related lesson, which may teach all or part of it) and **11 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
+0 statements have proposals from matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section) (2026-11-24): **0 strong** (a lesson that very likely teaches it), **0 moderate** (a related lesson, which may teach all or part of it) and **0 likely gaps** (no lesson shares enough of the statement's vocabulary). A proposal is where a reviewer starts, never a decision: a strong match can still teach the idea at the wrong depth, and a likely gap can be taught under different words.
 
 Gradify's Biology course is a first-year university course (levels "Year 1 · Foundation / Application / Biological reasoning"), not a GCSE course. Many lessons match AQA statements by topic but go further than GCSE, or lack the GCSE examples AQA names (named diseases, required practicals, GCSE calculations). Reviewers decide whether a lesson teaches the statement in a way a GCSE student can use; "partial" with a note is the honest answer when it doesn't.
 
@@ -47,43 +47,25 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 4.4 Bioenergetics | 27 | 27 | 0 | 0 | 0 |
 | 4.5 Homeostasis and response | 81 | 81 | 0 | 0 | 0 |
 | 4.6 Inheritance, variation and evolution | 110 | 110 | 0 | 0 | 0 |
-| 4.7 Ecology | 81 | 37 | 6 | 27 | 11 |
+| 4.7 Ecology | 81 | 81 | 0 | 0 | 0 |
 
-### Likely gaps (11)
+### Likely gaps (0)
 
 Statements no lesson matched well enough. Each needs a reviewer to confirm it's a gap (then it becomes the content backlog) or name the lesson that teaches it.
 
 | Ref | Section | Kind | PDF page | Nearest lesson (weak) |
 |---|---|---|---|---|
-| 4.7.3.1.c | Biodiversity | content | 69 | u11-21 Biodiversity |
-| 4.7.3.2.a | Waste management | content | 69 | u11-27 Pollution |
-| 4.7.3.3.a | Land use | content | 70 | u11-14 Water cycle |
-| 4.7.3.3.b | Land use | content | 70 | u11-21 Biodiversity |
-| 4.7.3.5.a | Global warming | skill | 70 | u11-26 Climate change and ecosystems |
-| 4.7.3.6.b | Maintaining biodiversity | content | 71 | u11-21 Biodiversity |
-| 4.7.4.1.g | Trophic levels | content; bio only | 71 | u11-04 Ecosystems |
-| 4.7.5.1.c | Factors affecting food security | content; bio only | 73 | u11-30 Sustainable ecosystems |
-| 4.7.5.3.a | Sustainable fisheries | content; bio only | 74 | u12-01 Foundations of biotechnology |
-| 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | u11-09 Trophic levels |
-| 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | u08-34 Plant biotechnology |
 
-### Lessons proposed for several statements (9)
+
+### Lessons proposed for several statements (0)
 
 A lesson proposed for many statements is either central to the specification or matched for its broad vocabulary; reviewing it once against all its statements is quicker than one statement at a time.
 
 | Lesson | Statements | Strong | Refs |
 |---|---|---|---|
-| u11-09 Trophic levels | 7 | 5 | 4.7.4.1.a, 4.7.4.2.a, 4.7.4.2.b, 4.7.4.3.a, 4.7.4.3.c, 4.7.4.3.f, 4.7.4.3.g |
-| u11-08 Energy flow | 6 | 2 | 4.7.4.3.b, 4.7.4.3.c, 4.7.4.3.d, 4.7.4.3.f, 4.7.4.3.g, 4.7.5.2.a |
-| u11-06 Food chains | 5 | 0 | 4.7.4.1.b, 4.7.4.1.c, 4.7.4.1.d, 4.7.4.1.e, 4.7.4.1.f |
-| u11-30 Sustainable ecosystems | 4 | 0 | 4.7.5.1.a, 4.7.5.1.b, 4.7.5.1.d, 4.7.5.3.b |
-| u08-34 Plant biotechnology | 3 | 0 | 4.7.5.4.a, 4.7.5.4.b, 4.7.5.4.d |
-| u11-07 Food webs | 3 | 0 | 4.7.4.1.a, 4.7.5.1.a, 4.7.5.1.b |
-| u11-21 Biodiversity | 3 | 1 | 4.7.3.1.a, 4.7.3.1.b, 4.7.3.6.a |
-| u11-12 Carbon cycle | 2 | 0 | 4.7.3.3.c, 4.7.3.5.b |
-| u11-27 Pollution | 2 | 0 | 4.7.3.2.b, 4.7.3.2.c |
 
-372 of 486 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+
+391 of 495 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -520,47 +502,47 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.7.2.4.a | Impact of environmental change | skill; HT, bio only | 69 | Provisionally mapped — awaiting verification | strong | u15-95 |
 | 4.7.2.4.b | Impact of environmental change | content; HT, bio only | 69 | Provisionally mapped — awaiting verification | moderate | u15-95 |
 | 4.7.2.4.c | Impact of environmental change | content; HT, bio only | 69 | Provisionally mapped — awaiting verification | none | u15-95 |
-| 4.7.3.1.a | Biodiversity | content | 69 | Awaiting verification | strong | u11-21 |
-| 4.7.3.1.b | Biodiversity | content | 69 | Awaiting verification | moderate | u11-21 |
-| 4.7.3.1.c | Biodiversity | content | 69 | Awaiting verification | likely gap | none (nearest u11-21) |
-| 4.7.3.2.a | Waste management | content | 69 | Awaiting verification | likely gap | none (nearest u11-27) |
-| 4.7.3.2.b | Waste management | content | 69 | Awaiting verification | moderate | u11-27 |
-| 4.7.3.2.c | Waste management | content | 69 | Awaiting verification | moderate | u11-27 |
-| 4.7.3.3.a | Land use | content | 70 | Awaiting verification | likely gap | none (nearest u11-14) |
-| 4.7.3.3.b | Land use | content | 70 | Awaiting verification | likely gap | none (nearest u11-21) |
-| 4.7.3.3.c | Land use | content | 70 | Awaiting verification | moderate | u11-12 |
-| 4.7.3.4.a | Deforestation | content | 70 | Awaiting verification | moderate | u13-01 |
-| 4.7.3.5.a | Global warming | skill | 70 | Awaiting verification | likely gap | none (nearest u11-26) |
-| 4.7.3.5.b | Global warming | content | 70 | Awaiting verification | moderate | u11-12 |
-| 4.7.3.6.a | Maintaining biodiversity | skill | 71 | Awaiting verification | moderate | u11-21, u07-02, u14-03 |
-| 4.7.3.6.b | Maintaining biodiversity | content | 71 | Awaiting verification | likely gap | none (nearest u11-21) |
-| 4.7.3.6.c | Maintaining biodiversity | content | 71 | Awaiting verification | moderate | u08-14 |
-| 4.7.4.1.a | Trophic levels | skill; bio only | 71 | Awaiting verification | moderate | u11-09, u11-07 |
-| 4.7.4.1.b | Trophic levels | content; bio only | 71 | Awaiting verification | moderate | u11-06 |
-| 4.7.4.1.c | Trophic levels | content; bio only | 71 | Awaiting verification | moderate | u11-06 |
-| 4.7.4.1.d | Trophic levels | content; bio only | 71 | Awaiting verification | moderate | u11-06 |
-| 4.7.4.1.e | Trophic levels | content; bio only | 71 | Awaiting verification | moderate | u11-06 |
-| 4.7.4.1.f | Trophic levels | content; bio only | 71 | Awaiting verification | moderate | u11-06 |
-| 4.7.4.1.g | Trophic levels | content; bio only | 71 | Awaiting verification | likely gap | none (nearest u11-04) |
-| 4.7.4.2.a | Pyramids of biomass | content; bio only | 72 | Awaiting verification | strong | u11-09 |
-| 4.7.4.2.b | Pyramids of biomass | skill; bio only | 72 | Awaiting verification | strong | u11-09 |
-| 4.7.4.3.a | Transfer of biomass | skill; bio only | 72 | Awaiting verification | strong | u11-09 |
-| 4.7.4.3.b | Transfer of biomass | content; bio only | 72 | Awaiting verification | moderate | u11-08, u02-11, u08-12 |
-| 4.7.4.3.c | Transfer of biomass | content; bio only | 72 | Awaiting verification | strong | u11-09, u11-08 |
-| 4.7.4.3.d | Transfer of biomass | content; bio only | 72 | Awaiting verification | moderate | u11-08 |
-| 4.7.4.3.e | Transfer of biomass | content; bio only | 72 | Awaiting verification | moderate | u08-18 |
-| 4.7.4.3.f | Transfer of biomass | skill; bio only | 72 | Awaiting verification | moderate | u11-08, u11-09 |
-| 4.7.4.3.g | Transfer of biomass | skill; bio only | 72 | Awaiting verification | strong | u11-09, u11-08 |
-| 4.7.5.1.a | Factors affecting food security | skill; bio only | 73 | Awaiting verification | moderate | u11-30, u11-07 |
-| 4.7.5.1.b | Factors affecting food security | content; bio only | 73 | Awaiting verification | moderate | u11-07, u11-30, u01-19 |
-| 4.7.5.1.c | Factors affecting food security | content; bio only | 73 | Awaiting verification | likely gap | none (nearest u11-30) |
-| 4.7.5.1.d | Factors affecting food security | content; bio only | 73 | Awaiting verification | moderate | u11-30 |
-| 4.7.5.2.a | Farming techniques | content; bio only | 73 | Awaiting verification | moderate | u11-08 |
-| 4.7.5.2.b | Farming techniques | content; bio only | 73 | Awaiting verification | moderate | u08-31, u02-06 |
-| 4.7.5.3.a | Sustainable fisheries | content; bio only | 74 | Awaiting verification | likely gap | none (nearest u12-01) |
-| 4.7.5.3.b | Sustainable fisheries | content; bio only | 74 | Awaiting verification | moderate | u11-30 |
-| 4.7.5.4.a | Role of biotechnology | skill; bio only | 74 | Awaiting verification | moderate | u08-34 |
-| 4.7.5.4.b | Role of biotechnology | content; bio only | 74 | Awaiting verification | moderate | u08-34 |
-| 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | Awaiting verification | likely gap | none (nearest u11-09) |
-| 4.7.5.4.d | Role of biotechnology | content; bio only | 74 | Awaiting verification | moderate | u08-34 |
-| 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | Awaiting verification | likely gap | none (nearest u08-34) |
+| 4.7.3.1.a | Biodiversity | content | 69 | Provisionally mapped — awaiting verification | strong | u15-96 |
+| 4.7.3.1.b | Biodiversity | content | 69 | Provisionally mapped — awaiting verification | moderate | u15-96 |
+| 4.7.3.1.c | Biodiversity | content | 69 | Provisionally mapped — awaiting verification | none | u15-96 |
+| 4.7.3.2.a | Waste management | content | 69 | Provisionally mapped — awaiting verification | none | u15-96 |
+| 4.7.3.2.b | Waste management | content | 69 | Provisionally mapped — awaiting verification | moderate | u15-96 |
+| 4.7.3.2.c | Waste management | content | 69 | Provisionally mapped — awaiting verification | moderate | u15-96 |
+| 4.7.3.3.a | Land use | content | 70 | Provisionally mapped — awaiting verification | none | u15-97 |
+| 4.7.3.3.b | Land use | content | 70 | Provisionally mapped — awaiting verification | none | u15-97 |
+| 4.7.3.3.c | Land use | content | 70 | Provisionally mapped — awaiting verification | moderate | u15-97 |
+| 4.7.3.4.a | Deforestation | content | 70 | Provisionally mapped — awaiting verification | moderate | u15-97 |
+| 4.7.3.5.a | Global warming | skill | 70 | Provisionally mapped — awaiting verification | none | u15-98 |
+| 4.7.3.5.b | Global warming | content | 70 | Provisionally mapped — awaiting verification | moderate | u15-98 |
+| 4.7.3.6.a | Maintaining biodiversity | skill | 71 | Provisionally mapped — awaiting verification | moderate | u15-99 |
+| 4.7.3.6.b | Maintaining biodiversity | content | 71 | Provisionally mapped — awaiting verification | none | u15-99 |
+| 4.7.3.6.c | Maintaining biodiversity | content | 71 | Provisionally mapped — awaiting verification | moderate | u15-99 |
+| 4.7.4.1.a | Trophic levels | skill; bio only | 71 | Provisionally mapped — awaiting verification | moderate | u15-100 |
+| 4.7.4.1.b | Trophic levels | content; bio only | 71 | Provisionally mapped — awaiting verification | moderate | u15-100 |
+| 4.7.4.1.c | Trophic levels | content; bio only | 71 | Provisionally mapped — awaiting verification | moderate | u15-100 |
+| 4.7.4.1.d | Trophic levels | content; bio only | 71 | Provisionally mapped — awaiting verification | moderate | u15-100 |
+| 4.7.4.1.e | Trophic levels | content; bio only | 71 | Provisionally mapped — awaiting verification | moderate | u15-100 |
+| 4.7.4.1.f | Trophic levels | content; bio only | 71 | Provisionally mapped — awaiting verification | moderate | u15-100 |
+| 4.7.4.1.g | Trophic levels | content; bio only | 71 | Provisionally mapped — awaiting verification | none | u15-100 |
+| 4.7.4.2.a | Pyramids of biomass | content; bio only | 72 | Provisionally mapped — awaiting verification | strong | u15-101 |
+| 4.7.4.2.b | Pyramids of biomass | skill; bio only | 72 | Provisionally mapped — awaiting verification | strong | u15-101 |
+| 4.7.4.3.a | Transfer of biomass | skill; bio only | 72 | Provisionally mapped — awaiting verification | strong | u15-101 |
+| 4.7.4.3.b | Transfer of biomass | content; bio only | 72 | Provisionally mapped — awaiting verification | moderate | u15-101 |
+| 4.7.4.3.c | Transfer of biomass | content; bio only | 72 | Provisionally mapped — awaiting verification | strong | u15-101 |
+| 4.7.4.3.d | Transfer of biomass | content; bio only | 72 | Provisionally mapped — awaiting verification | moderate | u15-101 |
+| 4.7.4.3.e | Transfer of biomass | content; bio only | 72 | Provisionally mapped — awaiting verification | moderate | u15-101 |
+| 4.7.4.3.f | Transfer of biomass | skill; bio only | 72 | Provisionally mapped — awaiting verification | moderate | u15-101 |
+| 4.7.4.3.g | Transfer of biomass | skill; bio only | 72 | Provisionally mapped — awaiting verification | strong | u15-101 |
+| 4.7.5.1.a | Factors affecting food security | skill; bio only | 73 | Provisionally mapped — awaiting verification | moderate | u15-102 |
+| 4.7.5.1.b | Factors affecting food security | content; bio only | 73 | Provisionally mapped — awaiting verification | moderate | u15-102 |
+| 4.7.5.1.c | Factors affecting food security | content; bio only | 73 | Provisionally mapped — awaiting verification | none | u15-102 |
+| 4.7.5.1.d | Factors affecting food security | content; bio only | 73 | Provisionally mapped — awaiting verification | moderate | u15-102 |
+| 4.7.5.2.a | Farming techniques | content; bio only | 73 | Provisionally mapped — awaiting verification | moderate | u15-103 |
+| 4.7.5.2.b | Farming techniques | content; bio only | 73 | Provisionally mapped — awaiting verification | moderate | u15-103 |
+| 4.7.5.3.a | Sustainable fisheries | content; bio only | 74 | Provisionally mapped — awaiting verification | none | u15-103 |
+| 4.7.5.3.b | Sustainable fisheries | content; bio only | 74 | Provisionally mapped — awaiting verification | moderate | u15-103 |
+| 4.7.5.4.a | Role of biotechnology | skill; bio only | 74 | Provisionally mapped — awaiting verification | moderate | u15-104 |
+| 4.7.5.4.b | Role of biotechnology | content; bio only | 74 | Provisionally mapped — awaiting verification | moderate | u15-104 |
+| 4.7.5.4.c | Role of biotechnology | content; bio only | 74 | Provisionally mapped — awaiting verification | none | u15-104 |
+| 4.7.5.4.d | Role of biotechnology | content; bio only | 74 | Provisionally mapped — awaiting verification | moderate | u15-104 |
+| 4.7.5.4.e | Role of biotechnology | content; bio only | 74 | Provisionally mapped — awaiting verification | none | u15-104 |

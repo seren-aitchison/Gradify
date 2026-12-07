@@ -49,10 +49,12 @@ test("refresh: a partial failure is loud and names what's stale; running it agai
   repoUnchanged(); rmSync(out, { recursive: true, force: true });
 });
 
-// a statement in a section no lesson is linked to yet (lessons are added section by section, so pick it from the map)
-const UNLINKED = (() => {
+// a statement in a section no lesson is linked to yet (lessons are added section by section, so pick it from the map);
+// once every section is linked, a one-statement section, so a person's decision on its statement decides the whole section
+const { UNLINKED, WAS_LINKED } = (() => {
   const links = JSON.parse(readFileSync(join(repo, WATCH[3]), "utf8").match(/export const LINKS = (\{[\s\S]*\});/)[1]);
-  return Object.keys(links).find((s) => links[s].state === "unchecked" && !links[s].lessons.length && !links[s].partial.length);
+  const free = Object.keys(links).find((s) => links[s].state === "unchecked" && !links[s].lessons.length && !links[s].partial.length);
+  return free ? { UNLINKED: free, WAS_LINKED: false } : { UNLINKED: Object.keys(links).filter((s) => links[s].statements.total === 1).at(-1), WAS_LINKED: true };
 })();
 test("apply then revoke: a person's decision reaches every derived view, and its revocation removes it everywhere", () => {
   const out = sandbox(), csv = join(out, "review.csv"), REF = `${UNLINKED}.a`;
@@ -71,7 +73,9 @@ test("apply then revoke: a person's decision reaches every derived view, and its
   const after = JSON.parse(read(out, WATCH[0])).links[REF];
   assert.equal(after.status, "proposed"); assert.equal(after.revoked[0].was.reviewer, "A Reviewer"); assert.equal(after.revoked[0].why, "the lesson never covers this");
   assert.match(read(out, WATCH[2]), /^\| 0 \| 0 \| 0 \| 475 \|$/m, "the report no longer counts it");
-  assert.equal(read(out, WATCH[3]), readFileSync(join(repo, WATCH[3]), "utf8"), "the pages are back to the repository's");
+  // an unlinked section returns to exactly the repository's pages; a linked one loses its AI link too, since the revocation says the lesson never covers it
+  if (!WAS_LINKED) assert.equal(read(out, WATCH[3]), readFileSync(join(repo, WATCH[3]), "utf8"), "the pages are back to the repository's");
+  else assert.doesNotMatch(read(out, WATCH[3]), new RegExp(`"${UNLINKED.replace(/\./g, "\\.")}": \\{[^}]*"evidence": "verified"`), "the pages no longer show it verified");
   repoUnchanged(); rmSync(out, { recursive: true, force: true });
 });
 

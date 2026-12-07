@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-fish-nets",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Farming and fisheries",
+ "title": "Net mesh size",
+ "caption": "A net with a large mesh catches adult fish while young fish swim through the holes and escape.",
+ "alt": "A square fishing net in blue water holding two large fish; three small fish swim out through the mesh to the right.",
+ "description": [
+  "Mesh size.",
+  "Adult fish.",
+  "Young fish."
+ ],
+ "template": "fishNets",
+ "labels": [
+  "mesh size",
+  "adult fish",
+  "young fish"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "large",
+   "text": "large mesh"
+  }
+ ]
+}

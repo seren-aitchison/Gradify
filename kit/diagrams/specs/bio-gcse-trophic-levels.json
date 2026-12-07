@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-trophic-levels",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Trophic levels",
+ "title": "Trophic levels",
+ "caption": "Level 1 oak leaves (producers), level 2 caterpillar (herbivore), level 3 blue tit (carnivore), level 4 sparrowhawk (carnivore and apex predator).",
+ "alt": "Four stacked bars getting narrower upwards: green leaves at the bottom, a caterpillar, a blue tit, and a sparrowhawk wearing a small crown at the top.",
+ "description": [
+  "Level 1.",
+  "Level 2.",
+  "Level 3.",
+  "Level 4.",
+  "Apex predator."
+ ],
+ "template": "trophicLevels",
+ "labels": [
+  "level 1",
+  "level 2",
+  "level 3",
+  "level 4",
+  "apex predator"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "four",
+   "text": "four levels"
+  }
+ ]
+}

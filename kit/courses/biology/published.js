@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n* The endocrine system\n* Controlling blood glucose\n* Diabetes\n* Water balance and the kidneys\n* ADH, urea and kidney failure\n* Hormones in human reproduction\n* Hormone interactions in the menstrual cycle\n* Contraception\n* Treating infertility\n* Adrenaline and thyroxine\n* Plant hormones\n* Using plant hormones\n> Ecology\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n* Ecosystems and interdependence\n* Abiotic and biotic factors\n* Adaptations\n* Food chains and predator–prey cycles\n* The carbon and water cycles\n* Decomposition\n* Environmental change and distribution\n> Inheritance, variation and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification",
+ "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Ecology\n* Trophic levels\n* Pyramids of biomass\n* Food security\n* Farming and fisheries\n* Biotechnology and food\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n* Ecosystems and interdependence\n* Abiotic and biotic factors\n* Adaptations\n* Food chains and predator–prey cycles\n* The carbon and water cycles\n* Decomposition\n* Environmental change and distribution\n* Biodiversity and pollution\n* Land use and deforestation\n* Global warming\n* Maintaining biodiversity\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n* The endocrine system\n* Controlling blood glucose\n* Diabetes\n* Water balance and the kidneys\n* ADH, urea and kidney failure\n* Hormones in human reproduction\n* Hormone interactions in the menstrual cycle\n* Contraception\n* Treating infertility\n* Adrenaline and thyroxine\n* Plant hormones\n* Using plant hormones\n> Inheritance, variation and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -100,7 +100,16 @@ export const PUBLISHED = {
   "u15-92": "Food chains and predator–prey cycles",
   "u15-93": "The carbon and water cycles",
   "u15-94": "Decomposition",
-  "u15-95": "Environmental change and distribution"
+  "u15-95": "Environmental change and distribution",
+  "u15-96": "Biodiversity and pollution",
+  "u15-97": "Land use and deforestation",
+  "u15-98": "Global warming",
+  "u15-99": "Maintaining biodiversity",
+  "u15-100": "Trophic levels",
+  "u15-101": "Pyramids of biomass",
+  "u15-102": "Food security",
+  "u15-103": "Farming and fisheries",
+  "u15-104": "Biotechnology and food"
  },
  "lessons": {
   "u15-01": {
@@ -1389,6 +1398,131 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.7.2.4.b",
     "aqa-gcse-biology:4.7.2.4.c",
     "aqa-gcse-biology:4.7.2.4.a"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-96": {
+   "topic": "biology/biodiversity-and-pollution",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "9eaca5d5a1116a17",
+   "reqs": [
+    "aqa-gcse-biology:4.7.3.1.a",
+    "aqa-gcse-biology:4.7.3.1.b",
+    "aqa-gcse-biology:4.7.3.1.c",
+    "aqa-gcse-biology:4.7.3.2.a",
+    "aqa-gcse-biology:4.7.3.2.b",
+    "aqa-gcse-biology:4.7.3.2.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-97": {
+   "topic": "biology/land-use-and-deforestation",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "408995dfbb572f63",
+   "reqs": [
+    "aqa-gcse-biology:4.7.3.3.a",
+    "aqa-gcse-biology:4.7.3.3.b",
+    "aqa-gcse-biology:4.7.3.3.c",
+    "aqa-gcse-biology:4.7.3.4.a"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-98": {
+   "topic": "biology/global-warming",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "c66e356b31f33399",
+   "reqs": [
+    "aqa-gcse-biology:4.7.3.5.b",
+    "aqa-gcse-biology:4.7.3.5.a"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-99": {
+   "topic": "biology/maintaining-biodiversity",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "b52706464e85db6c",
+   "reqs": [
+    "aqa-gcse-biology:4.7.3.6.a",
+    "aqa-gcse-biology:4.7.3.6.b",
+    "aqa-gcse-biology:4.7.3.6.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-100": {
+   "topic": "biology/trophic-levels",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "ce92388a195f29d0",
+   "reqs": [
+    "aqa-gcse-biology:4.7.4.1.a",
+    "aqa-gcse-biology:4.7.4.1.b",
+    "aqa-gcse-biology:4.7.4.1.c",
+    "aqa-gcse-biology:4.7.4.1.d",
+    "aqa-gcse-biology:4.7.4.1.e",
+    "aqa-gcse-biology:4.7.4.1.f",
+    "aqa-gcse-biology:4.7.4.1.g"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-101": {
+   "topic": "biology/pyramids-of-biomass",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "29a4e06549aaf6fb",
+   "reqs": [
+    "aqa-gcse-biology:4.7.4.2.a",
+    "aqa-gcse-biology:4.7.4.2.b",
+    "aqa-gcse-biology:4.7.4.3.a",
+    "aqa-gcse-biology:4.7.4.3.b",
+    "aqa-gcse-biology:4.7.4.3.c",
+    "aqa-gcse-biology:4.7.4.3.d",
+    "aqa-gcse-biology:4.7.4.3.e",
+    "aqa-gcse-biology:4.7.4.3.g",
+    "aqa-gcse-biology:4.7.4.3.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-102": {
+   "topic": "biology/food-security",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "4263e8df276d9f96",
+   "reqs": [
+    "aqa-gcse-biology:4.7.5.1.b",
+    "aqa-gcse-biology:4.7.5.1.a",
+    "aqa-gcse-biology:4.7.5.1.c",
+    "aqa-gcse-biology:4.7.5.1.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-103": {
+   "topic": "biology/farming-and-fisheries",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "52190c73859a1b55",
+   "reqs": [
+    "aqa-gcse-biology:4.7.5.2.a",
+    "aqa-gcse-biology:4.7.5.2.b",
+    "aqa-gcse-biology:4.7.5.3.a",
+    "aqa-gcse-biology:4.7.5.3.b"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-104": {
+   "topic": "biology/biotechnology-and-food",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "b21948cff0f315da",
+   "reqs": [
+    "aqa-gcse-biology:4.7.5.4.b",
+    "aqa-gcse-biology:4.7.5.4.c",
+    "aqa-gcse-biology:4.7.5.4.d",
+    "aqa-gcse-biology:4.7.5.4.a",
+    "aqa-gcse-biology:4.7.5.4.e"
    ],
    "publishedOn": "2026-12-07"
   }

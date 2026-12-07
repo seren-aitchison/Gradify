@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-warming-effects",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Global warming",
+ "title": "Biological effects of global warming",
+ "caption": "Rising sea levels flood habitats; species move uphill or north; migration timing changes; species that can't adapt die out.",
+ "alt": "Four panels: houses with water rising above a dashed old sea level; butterflies moving up a mountain; birds with a clock and the sun; a polar bear on a small ice floe under the sun.",
+ "description": [
+  "Sea levels.",
+  "Distribution.",
+  "Migration.",
+  "Biodiversity."
+ ],
+ "template": "warmingEffects",
+ "labels": [
+  "sea levels",
+  "distribution",
+  "migration",
+  "biodiversity"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "four",
+   "text": "four effects"
+  }
+ ]
+}

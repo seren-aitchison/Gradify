@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-golden-rice",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Biotechnology and food",
+ "title": "Golden rice",
+ "caption": "White rice has no beta-carotene. Genes from maize and a soil bacterium are inserted, and golden rice grains make beta-carotene, which the body turns into vitamin A.",
+ "alt": "Three panels: a bowl of white rice; a maize stalk and a bacterium with a gene between them; a bowl of golden-orange rice.",
+ "description": [
+  "White rice.",
+  "Genes.",
+  "Golden rice."
+ ],
+ "template": "goldenRice",
+ "labels": [
+  "white rice",
+  "genes",
+  "golden rice"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "two",
+   "text": "two donor genes"
+  }
+ ]
+}

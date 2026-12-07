@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-hedgerow-farm",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Maintaining biodiversity",
+ "title": "Hedgerows and field margins",
+ "caption": "A single huge field of one crop has low biodiversity; fields divided by hedgerows with flowery margins support far more species.",
+ "alt": "Left: one large striped yellow field. Right: four smaller fields separated by green hedges, with flowers along the edges, a bee and birds.",
+ "description": [
+  "Monoculture.",
+  "Hedgerows.",
+  "Field margins."
+ ],
+ "template": "hedgerowFarm",
+ "labels": [
+  "monoculture",
+  "hedgerows",
+  "field margins"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "two",
+   "text": "two farms compared"
+  }
+ ]
+}

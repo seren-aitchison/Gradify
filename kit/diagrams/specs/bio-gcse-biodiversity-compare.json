@@ -1,0 +1,26 @@
+{
+ "id": "bio-gcse-biodiversity-compare",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Biodiversity and pollution",
+ "title": "High and low biodiversity",
+ "caption": "A mixed wood holds many species; a field of one crop holds very few.",
+ "alt": "Left: a wood with three trees, flowers, a bee, a moth, birds, a rabbit and a fox. Right: rows of golden wheat under the sun.",
+ "description": [
+  "High biodiversity.",
+  "Low biodiversity."
+ ],
+ "template": "biodiversityCompare",
+ "labels": [
+  "high biodiversity",
+  "low biodiversity"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "richer",
+   "text": "the wood has more species"
+  }
+ ]
+}

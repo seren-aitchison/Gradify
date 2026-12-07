@@ -5,31 +5,31 @@
   "sitesServingCourses": 31,
   "courses": 34,
   "coursesWithPlan": 6,
-  "lessons": 10207,
-  "written": 10074,
+  "lessons": 10216,
+  "written": 10083,
   "assessed": 2920,
   "plannedVisual": 1484,
   "plannedDiagram": 1347,
   "plannedLab": 409,
   "excluded": 1436,
-  "notAssessed": 7154,
-  "withDiagram": 1444,
+  "notAssessed": 7163,
+  "withDiagram": 1453,
   "withLab": 870,
   "withBoth": 306,
-  "withAny": 2008,
+  "withAny": 2017,
   "plannedNotDelivered": 0,
-  "placements": 1690,
+  "placements": 1719,
   "withInteractiveDiagram": 275,
   "withSimulation": 397,
   "withLabActivity": 232
  },
  "diagrams": {
-  "manifest": 1577,
-  "uniquePlaced": 1577,
-  "placements": 1690,
-  "reused": 104,
-  "byStatus": {"ai-reviewed":4,"approved":11,"validated":1562},
-  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1562},
+  "manifest": 1603,
+  "uniquePlaced": 1603,
+  "placements": 1719,
+  "reused": 107,
+  "byStatus": {"ai-reviewed":4,"approved":11,"validated":1588},
+  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1588},
   "failing": [],
   "unplaced": []
  },
@@ -601,20 +601,20 @@
    "pages": ["scigradify/biology/index.html","scigradify/chemistry/index.html","scigradify/physics/index.html"],
    "courses": ["biology","chemistry","physics"],
    "totals": {
-    "lessons": 2254,
-    "written": 2204,
+    "lessons": 2263,
+    "written": 2213,
     "assessed": 1935,
     "plannedVisual": 953,
     "plannedDiagram": 852,
     "plannedLab": 322,
     "excluded": 982,
-    "notAssessed": 269,
-    "withDiagram": 948,
+    "notAssessed": 278,
+    "withDiagram": 957,
     "withLab": 346,
     "withBoth": 246,
-    "withAny": 1048,
+    "withAny": 1057,
     "plannedNotDelivered": 0,
-    "placements": 1190,
+    "placements": 1219,
     "withInteractiveDiagram": 88,
     "withSimulation": 228,
     "withLabActivity": 43
@@ -1505,20 +1505,20 @@
    "plan": ["kit/diagrams/plans/biology.mjs"],
    "labs": 35,
    "totals": {
-    "lessons": 486,
-    "written": 486,
+    "lessons": 495,
+    "written": 495,
     "assessed": 391,
     "plannedVisual": 217,
     "plannedDiagram": 174,
     "plannedLab": 100,
     "excluded": 174,
-    "notAssessed": 95,
-    "withDiagram": 270,
+    "notAssessed": 104,
+    "withDiagram": 279,
     "withLab": 103,
     "withBoth": 61,
-    "withAny": 312,
+    "withAny": 321,
     "plannedNotDelivered": 0,
-    "placements": 509,
+    "placements": 538,
     "withInteractiveDiagram": 34,
     "withSimulation": 61,
     "withLabActivity": 8
@@ -3267,20 +3267,20 @@
      "title": "GCSE Biology",
      "writtenUnit": true,
      "totals": {
-      "lessons": 95,
-      "written": 95,
+      "lessons": 104,
+      "written": 104,
       "assessed": 0,
       "plannedVisual": 0,
       "plannedDiagram": 0,
       "plannedLab": 0,
       "excluded": 0,
-      "notAssessed": 95,
-      "withDiagram": 95,
+      "notAssessed": 104,
+      "withDiagram": 104,
       "withLab": 3,
       "withBoth": 3,
-      "withAny": 95,
+      "withAny": 104,
       "plannedNotDelivered": 0,
-      "placements": 314,
+      "placements": 343,
       "withInteractiveDiagram": 3,
       "withSimulation": 0,
       "withLabActivity": 0
@@ -3425,6 +3425,165 @@
         {"id":"bio-gcse-osmosis-variables","status":"validated"},
         {"id":"bio-gcse-osmosis-graph","status":"validated"}
        ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-100",
+       "title": "Trophic levels",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-trophic-levels","status":"validated"},{"id":"bio-gcse-food-chain-g","status":"validated"},{"id":"bio-gcse-decomposer-enzymes","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-101",
+       "title": "Pyramids of biomass",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-biomass-pyramid","status":"validated"},{"id":"bio-gcse-light-capture","status":"validated"},{"id":"bio-gcse-biomass-losses","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-102",
+       "title": "Food security",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-population-food","status":"validated"},{"id":"bio-gcse-food-security-threats","status":"validated"},{"id":"bio-gcse-food-miles","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-103",
+       "title": "Farming and fisheries",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-intensive-farming","status":"validated"},
+        {"id":"bio-gcse-energy-housing","status":"validated"},
+        {"id":"bio-gcse-fish-nets","status":"validated"},
+        {"id":"bio-gcse-fish-quota","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-104",
+       "title": "Biotechnology and food",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-mycoprotein","status":"validated"},{"id":"bio-gcse-ge-steps","status":"validated"},{"id":"bio-gcse-gm-crops","status":"validated"},{"id":"bio-gcse-golden-rice","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-50",
+       "title": "Sampling with quadrats and transects",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-random-quadrats","status":"validated"},{"id":"bio-gcse-population-estimate","status":"validated"},{"id":"bio-gcse-transect-method","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-51",
+       "title": "Temperature and the decay of milk",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-milk-chemistry","status":"validated"},
+        {"id":"bio-gcse-milk-method","status":"validated"},
+        {"id":"bio-gcse-milk-variables","status":"validated"},
+        {"id":"bio-gcse-decay-graph","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-89",
+       "title": "Ecosystems and interdependence",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-eco-levels","status":"validated"},{"id":"bio-gcse-competition-for","status":"validated"},{"id":"bio-gcse-interdependence","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-90",
+       "title": "Abiotic and biotic factors",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-abiotic-factors","status":"validated"},{"id":"bio-gcse-biotic-factors","status":"validated"},{"id":"bio-gcse-predator-prey","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-91",
+       "title": "Adaptations",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-adaptation-types","status":"validated"},{"id":"bio-gcse-desert-adaptations","status":"validated"},{"id":"bio-gcse-extremophiles","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-92",
+       "title": "Food chains and predator–prey cycles",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-food-chain-g","status":"validated"},{"id":"bio-gcse-predator-prey","status":"validated"},{"id":"bio-gcse-quadrat-averages","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-93",
+       "title": "The carbon and water cycles",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-carbon-cycle","status":"validated"},{"id":"bio-gcse-water-cycle","status":"validated"},{"id":"bio-gcse-decomposers-return","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-94",
+       "title": "Decomposition",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-decay-conditions","status":"validated"},
+        {"id":"bio-gcse-decay-graph","status":"validated"},
+        {"id":"bio-gcse-compost-bin","status":"validated"},
+        {"id":"bio-gcse-biogas-gen","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-95",
+       "title": "Environmental change and distribution",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-distribution-change","status":"validated"},{"id":"bio-gcse-abiotic-factors","status":"validated"},{"id":"bio-gcse-change-causes","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-96",
+       "title": "Biodiversity and pollution",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-biodiversity-compare","status":"validated"},{"id":"bio-gcse-waste-growth","status":"validated"},{"id":"bio-gcse-pollution-types","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-97",
+       "title": "Land use and deforestation",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-land-use","status":"validated"},{"id":"bio-gcse-peat-bog","status":"validated"},{"id":"bio-gcse-deforestation","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-98",
+       "title": "Global warming",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-greenhouse-effect","status":"validated"},{"id":"bio-gcse-gas-rise","status":"validated"},{"id":"bio-gcse-warming-effects","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-99",
+       "title": "Maintaining biodiversity",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-human-balance","status":"validated"},{"id":"bio-gcse-conservation-programmes","status":"validated"},{"id":"bio-gcse-hedgerow-farm","status":"validated"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -3914,88 +4073,6 @@
        "title": "Using plant hormones",
        "written": true,
        "diagrams": [{"id":"bio-gcse-auxin-uses","status":"validated"},{"id":"bio-gcse-ethene-ripening","status":"validated"},{"id":"bio-gcse-gibberellin-uses","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-50",
-       "title": "Sampling with quadrats and transects",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-random-quadrats","status":"validated"},{"id":"bio-gcse-population-estimate","status":"validated"},{"id":"bio-gcse-transect-method","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-51",
-       "title": "Temperature and the decay of milk",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-milk-chemistry","status":"validated"},
-        {"id":"bio-gcse-milk-method","status":"validated"},
-        {"id":"bio-gcse-milk-variables","status":"validated"},
-        {"id":"bio-gcse-decay-graph","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-89",
-       "title": "Ecosystems and interdependence",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-eco-levels","status":"validated"},{"id":"bio-gcse-competition-for","status":"validated"},{"id":"bio-gcse-interdependence","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-90",
-       "title": "Abiotic and biotic factors",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-abiotic-factors","status":"validated"},{"id":"bio-gcse-biotic-factors","status":"validated"},{"id":"bio-gcse-predator-prey","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-91",
-       "title": "Adaptations",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-adaptation-types","status":"validated"},{"id":"bio-gcse-desert-adaptations","status":"validated"},{"id":"bio-gcse-extremophiles","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-92",
-       "title": "Food chains and predator–prey cycles",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-food-chain-g","status":"validated"},{"id":"bio-gcse-predator-prey","status":"validated"},{"id":"bio-gcse-quadrat-averages","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-93",
-       "title": "The carbon and water cycles",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-carbon-cycle","status":"validated"},{"id":"bio-gcse-water-cycle","status":"validated"},{"id":"bio-gcse-decomposers-return","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-94",
-       "title": "Decomposition",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-decay-conditions","status":"validated"},
-        {"id":"bio-gcse-decay-graph","status":"validated"},
-        {"id":"bio-gcse-compost-bin","status":"validated"},
-        {"id":"bio-gcse-biogas-gen","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-95",
-       "title": "Environmental change and distribution",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-distribution-change","status":"validated"},{"id":"bio-gcse-abiotic-factors","status":"validated"},{"id":"bio-gcse-change-causes","status":"validated"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },

@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-intensive-farming",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Farming and fisheries",
+ "title": "Intensive farming",
+ "caption": "Animals in small pens move less; a heated shed keeps them warm; high-protein feed makes them grow faster.",
+ "alt": "A farm shed in cross-section with chickens in three small pens, a heater and thermometer on the wall, and a trough of feed.",
+ "description": [
+  "Limited movement.",
+  "Controlled temperature.",
+  "High protein food."
+ ],
+ "template": "intensiveFarming",
+ "labels": [
+  "limited movement",
+  "controlled temperature",
+  "high protein food"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three methods"
+  }
+ ]
+}
