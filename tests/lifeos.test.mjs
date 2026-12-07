@@ -254,3 +254,15 @@ test("flow: energy suggestions, stale tasks, closing time, capsules, postcards",
   assert.deepEqual(cap.items.map((x) => x[0]), ["pencil", "flag", "checklist", "clock", "check"]); assert.equal(L.capsuleOf({ day: k(2) }).empty, true);
   const pc = L.postcardDays(k(3), k(0), (d) => (d === k(1) ? 3 : 0), { mark: k(2) }); assert.equal(pc.length, 4); assert.equal(pc[2].lvl, 3); assert.equal(pc[1].mark, true);
 });
+
+test("overview: focus volume, area paths, insight days, the day's pulse", () => {
+  const ss = [{ t: T(k(0), 10), m: 30 }, { t: T(k(1), 10), m: 60 }, { t: T(k(8), 10), m: 45 }];
+  const f = L.focusSeries(ss, { days: 7, now }); assert.equal(f.pts.length, 7); assert.equal(f.total, 90); assert.equal(f.prev, 45); assert.equal(f.delta, 100);
+  assert.equal(L.focusSeries([], { now }).delta, null);
+  const a = L.areaPath([0, 30, 60], 300, 80); assert.match(a.line, /^M0\.0,76\.0 C/); assert.match(a.fill, /Z$/); assert.equal(L.areaPath([]).line, "");
+  const ctx = { [k(3)]: ["poorsleep"], [k(5)]: ["poorsleep"] }, vals = new Map([[k(2), 1]]);
+  const d = L.insightDays({ lead: "poorsleep", ctx, values: vals, now }); assert.deepEqual([...d.after].sort(), [k(4), k(2)].sort()); assert.deepEqual([...d.hit], [k(2)]);
+  const sl = new Map([[k(1), 8.5], [k(2), 6]]); assert.deepEqual([...L.insightDays({ lead: "sleep8", sleep: sl, values: new Map([[k(1), 1]]), now }).hit], [k(1)]);
+  assert.match(L.dayPulse({ hour: 8, done: 0, total: 3, left: ["Study hours"], streak: 12 }), /keeps your 12-day streak\. Start with study hours/);
+  assert.match(L.dayPulse({ hour: 20, done: 1, total: 3, todayIn: true }), /2 left/); assert.match(L.dayPulse({ perfect: true, total: 3, done: 3 }), /All 3 in/); assert.equal(L.dayPulse({ total: 0 }), "");
+});

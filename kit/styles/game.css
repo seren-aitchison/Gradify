@@ -1630,3 +1630,102 @@ body:has(.dt-dock.on) .dt-sheetbg { padding-bottom: env(safe-area-inset-bottom);
 .dt-stale form { flex: 1 1 100%; }
 .dt-esug, .dt-backdate { flex-wrap: wrap; } .dt-esug > span, .dt-backdate > span { flex: 1 1 210px; }
 .dt-gproof small { white-space: nowrap; }
+/* ---------- overview round ---------- */
+html:has(.dt-dock.on) { scroll-padding-bottom: calc(120px + env(safe-area-inset-bottom)); }
+.dt-curtain[hidden] { display: none !important; }
+.dt-cacts .dt-cmin { min-height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid rgb(255 255 255 / 14%); background: rgb(255 255 255 / 6%); color: #f5f5f7; font: 600 14px var(--sans); cursor: pointer; }
+/* the week as rings: the date inside, the day's initial under it */
+.dt-cdays button { gap: 4px; padding: 6px 0 7px; }
+.dt-dring { position: relative; display: grid; place-items: center; width: 40px; height: 40px; }
+.dt-dring svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.dt-dring circle { fill: none; stroke-width: 3; } .dt-dring .tr { stroke: var(--dt-track); } .dt-dring .pr { stroke: var(--dt-accent); stroke-linecap: round; }
+.dt-cdays button.full .dt-dring .pr { stroke: #1fae8c; } .dt-cdays button.ice .dt-dring .pr { stroke: #5aa8ff; stroke-dasharray: 6 4 !important; }
+.dt-cdays button[style*="--p:0"] .dt-dring .pr, .dt-dring .pr[stroke-dasharray^="0 "] { stroke: transparent; }
+.dt-dring b { position: relative; font-size: 15px; }
+.dt-cdays button.now small { color: var(--dt-accent); font-weight: 600; }
+.dt-cdays .peeked { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--dt-accent) 40%, transparent); }
+/* the live deck */
+.dt-ldeck { display: grid; gap: 10px; justify-items: center; text-align: center; --ring: #1fae8c; }
+.dt-lhead2 { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13.5px; color: var(--dt-mute); }
+.dt-live { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border-radius: 999px; font: 700 11.5px var(--sans); letter-spacing: .06em; color: #178a6f; background: color-mix(in srgb, #1fae8c 12%, transparent); }
+.dt-live i { width: 7px; height: 7px; border-radius: 50%; background: #1fae8c; box-shadow: 0 0 0 3px color-mix(in srgb, #1fae8c 25%, transparent); }
+.dt-board[data-dark="1"] .dt-live { color: #4fd1b0; }
+.dt-lwhat { font-weight: 600; color: var(--dt-ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dt-ltime { border: 0; background: none; cursor: pointer; padding: 0; color: var(--dt-ink); font: 750 52px/1 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: -.03em; }
+.dt-lctl { width: 100%; display: flex; align-items: center; gap: 8px; }
+.dt-lc { display: grid; place-items: center; width: 46px; height: 46px; border: 0; border-radius: 50%; cursor: pointer; color: var(--dt-ink); background: color-mix(in srgb, var(--dt-ink) 6%, transparent); }
+.dt-lc .ico, .dt-lc svg { width: 18px; height: 18px; } .dt-lc.x { color: #d64545; }
+.dt-lfin { margin-left: auto; min-height: 46px; padding: 0 20px; border-radius: 999px; background: #1fae8c; color: #fff; }
+.dt-laps { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; } .dt-laps span { padding: 3px 9px; border-radius: 999px; font-size: 12px; color: var(--dt-mute); background: color-mix(in srgb, var(--dt-ink) 5%, transparent); }
+.dt-lvol { width: 100%; display: grid; gap: 4px; text-align: left; font-size: 12.5px; color: var(--dt-mute); }
+.dt-lvol svg { width: 100%; height: 44px; } .dt-lvol .f { fill: color-mix(in srgb, #1fae8c 14%, transparent); } .dt-lvol .l { fill: none; stroke: #1fae8c; stroke-width: 2; vector-effect: non-scaling-stroke; }
+em.up { color: #178a6f; font-style: normal; font-weight: 600; } em.dn { color: #c0392b; font-style: normal; font-weight: 600; }
+/* Story hero: a big number between two wells, then four tiles */
+.dt-hero { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; padding: 8px 0 4px; }
+.dt-flank { display: grid; justify-items: center; gap: 4px; text-align: center; } .dt-flank b { font: 750 20px var(--sans); } .dt-flank small { font-size: 12px; color: var(--dt-mute); }
+.dt-herobig { display: grid; justify-items: center; } .dt-herobig b { font: 800 76px/1 var(--sans); letter-spacing: -.05em; background: linear-gradient(180deg, var(--dt-ink), color-mix(in srgb, var(--dt-ink) 55%, transparent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.dt-herobig small { margin-top: 4px; font: 600 14px var(--sans); color: var(--dt-ink); }
+.dt-ststats.dt-tiles { gap: 8px; border: 0; padding: 4px 0 12px; }
+.dt-ststats.dt-tiles div { padding: 12px; border: 0 !important; border-radius: 12px; background: color-mix(in srgb, var(--dt-ink) 4.5%, transparent); }
+.dt-ststats.dt-tiles dd { margin: 0; font-size: 22px; } .dt-ststats.dt-tiles dt { margin-top: 2px; }
+@media (max-width: 520px) { .dt-ststats.dt-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } .dt-ststats.dt-tiles div { padding: 10px 8px; } .dt-ststats.dt-tiles dd { font-size: 18px; } .dt-ststats.dt-tiles dt { white-space: normal; line-height: 1.2; } }
+.dt-grace, .dt-hibar { display: flex; align-items: flex-start; gap: 10px; margin: 12px 0 0; padding: 10px 12px; border-radius: 12px; font-size: 13.5px; color: var(--dt-mute); background: color-mix(in srgb, #3c78d8 6%, transparent); }
+.dt-grace b { color: var(--dt-ink); } .dt-grace > .ico, .dt-grace > svg, .dt-hibar > .ico, .dt-hibar > svg { width: 16px; height: 16px; margin-top: 2px; flex: none; color: #3c78d8; }
+.dt-hibar { margin: 0 0 10px; align-items: center; color: var(--dt-ink); background: color-mix(in srgb, #ff8a00 8%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #ff8a00 26%, transparent); }
+.dt-hibar > span { flex: 1; } .dt-hibar small { display: block; color: var(--dt-mute); } .dt-hibar > .ico, .dt-hibar > svg { color: #d9480f; }
+.dt-hion .dt-srail i:not(.hl):not(.fut) { opacity: .18; }
+.dt-hion .dt-srail i.hl { box-shadow: 0 0 0 1.5px #ff8a00; } .dt-hion .dt-srail i.hl.hit { box-shadow: 0 0 0 1.5px #ff8a00, 0 0 0 4px color-mix(in srgb, #ff8a00 25%, transparent); }
+.dt-ins li > span:last-child { display: grid; gap: 2px; justify-items: start; } .dt-ins .dt-link { min-height: 32px; display: inline-flex; align-items: center; gap: 5px; color: var(--dt-mute); font-weight: 500; } .dt-ins .dt-link .ico { width: 14px; height: 14px; }
+/* focus volume */
+.dt-fvol { display: grid; gap: 8px; } .dt-fvhead { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.dt-fvhead > div:first-child { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; } .dt-fvhead .dt-kick { flex-basis: 100%; } .dt-fvhead b { font: 800 30px var(--sans); letter-spacing: -.02em; }
+.dt-wave { width: 100%; height: 96px; } .dt-wave .l { fill: none; stroke: var(--dt-accent); stroke-width: 2.25; vector-effect: non-scaling-stroke; }
+.dt-fvfoot { display: flex; justify-content: space-between; margin: 0; font-size: 11.5px; color: var(--dt-mute); }
+/* a sticky share pill at the foot of Story */
+.dt-sharebar { position: sticky; bottom: calc(96px + env(safe-area-inset-bottom)); z-index: 3; display: flex; justify-content: center; padding: 10px 0 0; pointer-events: none; }
+.dt-sharepill { pointer-events: auto; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 26px; border: 0; border-radius: 999px; cursor: pointer; font: 650 15px var(--sans); color: var(--dt-bg); background: var(--dt-ink); box-shadow: 0 14px 30px -14px rgb(0 0 0 / 55%); }
+.dt-sharepill .ico, .dt-sharepill svg { width: 16px; height: 16px; }
+body:not(:has(.dt-dock.on)) .dt-sharebar { bottom: calc(16px + env(safe-area-inset-bottom)); }
+/* sound as atmospheric cards, peeking in a row */
+.dt-ambs { display: grid; grid-auto-flow: column; grid-auto-columns: 46%; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; scrollbar-width: none; }
+.dt-amb:not(.theme-tokens-skip) { scroll-snap-align: start; position: relative; display: grid; align-content: space-between; gap: 10px; min-height: 176px; padding: 12px; border-radius: 22px; color: #fff; background: var(--bg); overflow: hidden; isolation: isolate; }
+.dt-amb::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(120% 70% at 50% 110%, rgb(255 255 255 / 28%), transparent 60%); }
+.dt-amb.on { box-shadow: 0 0 0 2px #fff inset, 0 0 0 1px rgb(0 0 0 / 10%); }
+.dt-ambtag { justify-self: start; padding: 3px 9px; border-radius: 999px; font: 600 11px var(--sans); background: rgb(255 255 255 / 18%); backdrop-filter: blur(6px); }
+.dt-amb b { font: 700 17px var(--sans); }
+.dt-ambplay { justify-self: center; display: grid; place-items: center; width: 52px; height: 52px; border: 0; border-radius: 50%; cursor: pointer; color: #111; background: rgb(255 255 255 / 88%); }
+.dt-ambplay .ico, .dt-ambplay svg { width: 20px; height: 20px; }
+.dt-amb input[type=range] { width: 100%; accent-color: #fff; }
+/* projects as a wallet: stacked colour-washed tabs, fanned out on request */
+.dt-wtoggle { justify-self: end; min-height: 36px; color: var(--dt-mute); font-weight: 500; }
+.dt-wallet .dt-proj { background: linear-gradient(180deg, color-mix(in srgb, var(--c) 16%, var(--dt-card)), var(--dt-card) 70%); box-shadow: 0 -6px 16px -12px color-mix(in srgb, var(--c) 60%, transparent); }
+.dt-wallet:not(.open) { gap: 0; } .dt-wallet:not(.open) > li + li { margin-top: -54px; }
+.dt-wallet > li { position: relative; transition: margin .2s ease; } .dt-wallet:not(.open) > li:not(:last-child) .dt-proj { padding-bottom: 66px; }
+@media (prefers-reduced-motion: reduce) { .dt-wallet > li { transition: none; } }
+/* squircle wells for icons */
+.dt-checks li { grid-template-columns: 36px minmax(0, 1fr) auto; }
+.dt-checks li > .ico, .dt-checks li > svg.ico { box-sizing: border-box; width: 36px; height: 36px; padding: 8px; border-radius: 11px; color: var(--acc); background: linear-gradient(160deg, color-mix(in srgb, var(--hue) 16%, var(--dt-card)), color-mix(in srgb, var(--hue) 6%, var(--dt-card))); box-shadow: inset 0 1px 2px rgb(0 0 0 / 10%), inset 0 -1px 0 rgb(255 255 255 / 50%), 0 0 0 1px color-mix(in srgb, var(--hue) 18%, transparent); }
+.dt-board[data-dark="1"] .dt-checks li > .ico { box-shadow: inset 0 1px 3px rgb(0 0 0 / 45%), 0 0 0 1px color-mix(in srgb, var(--hue) 28%, transparent), 0 0 14px -6px var(--hue); }
+.dt-checks li.dt-qpick { padding-left: 48px; }
+.dt-well { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; color: var(--hue, var(--dt-accent)); background: linear-gradient(160deg, color-mix(in srgb, var(--hue, var(--dt-accent)) 18%, var(--dt-card, #fff)), color-mix(in srgb, var(--hue, var(--dt-accent)) 6%, var(--dt-card, #fff))); box-shadow: inset 0 1px 3px rgb(0 0 0 / 12%), 0 0 0 1px color-mix(in srgb, var(--hue, var(--dt-accent)) 20%, transparent); }
+.dt-well.big { width: 52px; height: 52px; border-radius: 16px; } .dt-well .ico, .dt-well svg { width: 22px; height: 22px; }
+/* run my stack */
+.dt-tool.stack { color: var(--dt-ink); background: color-mix(in srgb, var(--dt-accent) 9%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--dt-accent) 24%, transparent); }
+.dt-stackstep { display: grid; justify-items: center; gap: 6px; margin: 6px 0 16px; text-align: center; } .dt-stackstep b { font: 700 22px var(--sans); } .dt-stackstep small { color: var(--dt-mute); }
+.dt-stackstep .dt-well { --hue: var(--acc); width: 64px; height: 64px; border-radius: 20px; } .dt-stackstep .dt-well svg, .dt-stackstep .dt-well .ico { width: 28px; height: 28px; }
+.dt-qpick2 { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 18px; }
+.dt-stacknav { display: flex; align-items: center; justify-content: space-between; gap: 10px; } .dt-stacknav .dt-btn .ico { width: 16px; height: 16px; margin-left: 4px; }
+.dt-stackdots { display: flex; justify-content: center; gap: 6px; margin-top: 14px; } .dt-stackdots i { width: 7px; height: 7px; border-radius: 50%; background: var(--dt-track); } .dt-stackdots i.d { background: #1fae8c; } .dt-stackdots i.on { background: var(--dt-accent); }
+/* swiping further left: focus */
+.dt-today .dt-checks > li[data-intent="focus"] { background: color-mix(in srgb, #1fae8c 14%, transparent); } .dt-today .dt-checks > li[data-intent="focus"]::after { content: "Focus on it"; right: 12px; color: #178a6f; }
+/* peek: a floating pill over any dot strip */
+.dt-peek { position: fixed; z-index: 1000; transform: translate(-50%, calc(-100% - 22px)); padding: 7px 12px; border-radius: 999px; pointer-events: none; white-space: nowrap; max-width: 80vw; overflow: hidden; text-overflow: ellipsis; font: 600 13px var(--sans); color: var(--dt-bg); background: var(--dt-ink); box-shadow: 0 10px 24px -10px rgb(0 0 0 / 50%); }
+[data-peek] .peeked { outline: 2px solid var(--dt-accent); outline-offset: 1px; }
+html.dt-peeking { -webkit-user-select: none; user-select: none; }
+.dt-pstrip button.on { box-shadow: 0 0 0 1.5px var(--dt-card, #fff), 0 0 0 2.5px color-mix(in srgb, var(--c) 45%, transparent); }
+.dt-phint { display: block; margin: 6px 0 2px; font-size: 12px; color: var(--dt-mute); }
+/* clean grid: just the dots */
+.dt-cleangrid :is(.dt-streak, .dt-shield, .dt-count, .dt-pday, .dt-ststats, .dt-hero, .dt-xp, .dt-xpbar, .dt-quests, .dt-n, .dt-grace, .dt-fvol, .dt-bounce, .dt-gmore, .dt-trophies) { display: none !important; }
+.dt-ldeck .dt-btn.dt-lfin { background: #1fae8c; color: #fff; }
+.dt-ststats.dt-tiles dt { font-size: 10.5px; white-space: normal; line-height: 1.25; overflow: visible; }
+.dt-stacknav .dt-chev { margin-left: 6px; font-style: normal; font-size: 18px; }
