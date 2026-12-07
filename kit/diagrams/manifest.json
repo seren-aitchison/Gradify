@@ -85690,7 +85690,13 @@
   ],
   "course": "biology",
   "lesson": "Temperature and the decay of milk",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Decomposition"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -85703,6 +85709,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Decomposition",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -92505,6 +92516,1289 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-gcse-abiotic-factors": {
+  "title": "Abiotic factors",
+  "caption": "Non-living factors that affect a community: light intensity, temperature, moisture, soil pH and minerals, wind, carbon dioxide for plants, and oxygen for animals in water.",
+  "alt": "A scene with the sun, a thermometer, a rain cloud, wind lines, plants with CO₂ arrowed towards them, a soil test tube, and a fish in water with bubbles and O₂.",
+  "description": [
+   "Seven abiotic factors."
+  ],
+  "course": "biology",
+  "lesson": "Abiotic and biotic factors",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Environmental change and distribution"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Abiotic and biotic factors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: Environmental change and distribution",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"abioticFactors\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "seven factors",
+    "ok": true,
+    "detail": "seven"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-adaptation-types": {
+  "title": "Three kinds of adaptation",
+  "caption": "Structural: a polar bear's thick fur and small ears. Behavioural: swallows migrating south for winter. Functional: a camel losing very little water in its urine.",
+  "alt": "Three panels: a white polar bear on ice; a flock of birds with an arrow pointing south; a camel with a hump and a tiny drop beneath it.",
+  "description": [
+   "Structural.",
+   "Behavioural.",
+   "Functional."
+  ],
+  "course": "biology",
+  "lesson": "Adaptations",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Adaptations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"adaptationTypes\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three kinds",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-biogas-gen": {
+  "title": "A biogas generator",
+  "caption": "Waste goes into a sealed tank where microorganisms break it down anaerobically, producing methane that is piped off as fuel; leftover slurry is used as fertiliser.",
+  "alt": "A brown box of waste feeding a domed underground tank filled with brown sludge, orange microbes and bubbles; a pipe from the top to a burner with a blue flame; a pipe out the bottom to a heap of slurry.",
+  "description": [
+   "Waste in.",
+   "Anaerobic decay.",
+   "Methane out.",
+   "Slurry out."
+  ],
+  "course": "biology",
+  "lesson": "Decomposition",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Decomposition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"biogasGen\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "methane is produced",
+    "ok": true,
+    "detail": "methane"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-biotic-factors": {
+  "title": "Biotic factors",
+  "caption": "Living factors: availability of food, new predators, new pathogens, and being outcompeted, as red squirrels are by grey squirrels.",
+  "alt": "Four panels: a rabbit by grass; a fox chasing a rabbit; a pale rabbit surrounded by green germs; one red squirrel beside two grey squirrels.",
+  "description": [
+   "Food.",
+   "Predators.",
+   "Pathogens.",
+   "Competition."
+  ],
+  "course": "biology",
+  "lesson": "Abiotic and biotic factors",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Abiotic and biotic factors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"bioticFactors\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four factors",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-carbon-cycle": {
+  "title": "The carbon cycle",
+  "caption": "Plants take in carbon dioxide by photosynthesis. Carbon passes to animals by feeding. Respiration by plants, animals and decomposers, and combustion of fossil fuels, return carbon dioxide to the air.",
+  "alt": "A sky with a cloud labelled CO₂. A green arrow from it to a tree; arrows up from the tree, a rabbit and decomposing remains in the soil; a black arrow up from a burning factory fed by a seam of fossil fuel underground.",
+  "description": [
+   "Photosynthesis in.",
+   "Respiration, decay and combustion out."
+  ],
+  "course": "biology",
+  "lesson": "The carbon and water cycles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The carbon and water cycles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"carbonCycle\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "one way in, three out",
+    "ok": true,
+    "detail": "oneWayIn"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-change-causes": {
+  "title": "Kinds of environmental change",
+  "caption": "Changes can be seasonal (geese arriving for winter), geographic (cold in the north, warm in the south) or caused by human interaction (forest cleared for crops).",
+  "alt": "Three panels: a flock of birds above W and S symbols with an arrow; three coloured bands labelled cold, mild and warm; a tree beside cut logs and a field.",
+  "description": [
+   "Seasonal.",
+   "Geographic.",
+   "Human interaction."
+  ],
+  "course": "biology",
+  "lesson": "Environmental change and distribution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Environmental change and distribution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"changeCauses\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three kinds",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-competition-for": {
+  "title": "What organisms compete for",
+  "caption": "Plants compete for light and space, and for water and mineral ions in the soil. Animals compete for food, mates and territory.",
+  "alt": "Left: a tall tree shading small plants, with roots spreading through soil dotted with blue mineral ions. Right: two birds after one worm; two antlered deer either side of a female; two robins, each in its own dashed patch.",
+  "description": [
+   "Plants: light, space, water, mineral ions.",
+   "Animals: food, mates, territory."
+  ],
+  "course": "biology",
+  "lesson": "Ecosystems and interdependence",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Ecosystems and interdependence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"competitionFor\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four plant and three animal resources",
+    "ok": true,
+    "detail": "counts"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-compost-bin": {
+  "title": "A compost bin",
+  "caption": "Garden waste in a bin with a lid and air holes is kept warm, moist and supplied with oxygen, so it decays quickly into compost used as fertiliser.",
+  "alt": "A green compost bin with a lid, air holes down both sides, layers of leaves and peelings, and dark compost at the bottom; an arrow to compost spread around growing plants.",
+  "description": [
+   "Lid.",
+   "Air holes.",
+   "Garden waste.",
+   "Compost."
+  ],
+  "course": "biology",
+  "lesson": "Decomposition",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Decomposition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"compostBin\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "optimum conditions",
+    "ok": true,
+    "detail": "optimum"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-decay-conditions": {
+  "title": "Conditions for decay",
+  "caption": "Decay is faster when warm, moist and with oxygen (top row) than when cold, dry or sealed from air (bottom row).",
+  "alt": "Three panels, each with a rotting brown apple above and a fresh red apple below: warm thermometer vs cold thermometer; rain drops vs none; O₂ vs a sealed box.",
+  "description": [
+   "Temperature.",
+   "Water.",
+   "Oxygen."
+  ],
+  "course": "biology",
+  "lesson": "Decomposition",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Decomposition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"decayConditions\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three conditions",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-decomposers-return": {
+  "title": "Decomposers return materials",
+  "caption": "Microorganisms feed on dead leaves and respire, releasing carbon dioxide into the air for photosynthesis and mineral ions into the soil for plant roots.",
+  "alt": "Dead leaves on the soil with orange microbes and a small fungus; an arrow up to CO₂ and on to a plant's leaves; purple mineral ions in the soil with an arrow to the plant's roots.",
+  "description": [
+   "CO₂ to the air.",
+   "Mineral ions to the soil."
+  ],
+  "course": "biology",
+  "lesson": "The carbon and water cycles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The carbon and water cycles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"decomposersReturn\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two returns",
+    "ok": true,
+    "detail": "two"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-desert-adaptations": {
+  "title": "A cactus in the desert",
+  "caption": "A cactus has spines instead of leaves, a swollen green stem that stores water, a thick waxy cuticle, and long roots spreading wide under the sand.",
+  "alt": "A green cactus with two arms standing in sand under a hot sun, with spines along its sides, a dark outline for its cuticle, and roots spreading far to each side and down.",
+  "description": [
+   "Spines.",
+   "Swollen stem.",
+   "Waxy cuticle.",
+   "Long roots."
+  ],
+  "course": "biology",
+  "lesson": "Adaptations",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Adaptations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"desertAdaptations\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "features shown",
+    "ok": true,
+    "detail": "threeFeatures"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-distribution-change": {
+  "title": "Environmental change and distribution",
+  "caption": "Warming moves the tree line uphill; a drought shrinks a pond and the plants that need wet ground; air pollution such as sulfur dioxide keeps sensitive lichens away from cities.",
+  "alt": "Three panels: a mountain with a dashed old tree line and a higher new one; a pond shrinking inside its old dashed outline; a smoking chimney beside a tree trunk with patches of green lichen.",
+  "description": [
+   "Temperature.",
+   "Water.",
+   "Atmospheric gases."
+  ],
+  "course": "biology",
+  "lesson": "Environmental change and distribution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Environmental change and distribution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"distributionChange\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three changes",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-eco-levels": {
+  "title": "Levels of organisation",
+  "caption": "An individual is one organism; a population is all of one species in an area; a community is all the populations living there; an ecosystem is the community with its non-living surroundings.",
+  "alt": "Four panels: one rabbit; five rabbits; rabbits, a fox, a bird, grass and a flower; the same with the sun, a cloud, soil and a pond.",
+  "description": [
+   "Individual.",
+   "Population.",
+   "Community.",
+   "Ecosystem."
+  ],
+  "course": "biology",
+  "lesson": "Ecosystems and interdependence",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Ecosystems and interdependence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"ecoLevels\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four levels",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-extremophiles": {
+  "title": "Extremophiles",
+  "caption": "Extremophiles live in extreme places: bacteria around deep sea vents, at high temperature and pressure; microbes in hot springs near boiling; and microbes in very salty lakes.",
+  "alt": "Three panels: a dark chimney on the deep sea floor with orange bacteria around it; a steaming hot pool with orange microbes; a pink salt lake with white salt crystals and pink microbes.",
+  "description": [
+   "Deep sea vent.",
+   "Hot spring.",
+   "Salt lake."
+  ],
+  "course": "biology",
+  "lesson": "Adaptations",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Adaptations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"extremophiles\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three places",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-food-chain-g": {
+  "title": "A food chain",
+  "caption": "Grass (producer) → rabbit (primary consumer) → fox (secondary consumer) → eagle (tertiary consumer). The arrows show the direction biomass and energy move.",
+  "alt": "The sun above a clump of grass, then arrows to a rabbit, a fox and an eagle.",
+  "description": [
+   "Producer.",
+   "Primary consumer.",
+   "Secondary consumer.",
+   "Tertiary consumer."
+  ],
+  "course": "biology",
+  "lesson": "Food chains and predator–prey cycles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Food chains and predator–prey cycles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"foodChainG\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four levels",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-interdependence": {
+  "title": "Interdependence",
+  "caption": "Species depend on each other: bees pollinate flowers that feed them; birds spread seeds from berries they eat; trees shelter birds and insects. Removing one species affects others.",
+  "alt": "Three panels: a bee between two flowers; a bush of red berries with a bird flying off and a seedling growing from a dropped seed; a tree with a nest, a bird and a moth.",
+  "description": [
+   "Pollination.",
+   "Seed dispersal.",
+   "Shelter."
+  ],
+  "course": "biology",
+  "lesson": "Ecosystems and interdependence",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Ecosystems and interdependence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"interdependence\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three links",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-predator-prey": {
+  "title": "Predator and prey cycles",
+  "caption": "Model graph: hare (prey) numbers rise and fall in cycles; lynx (predator) numbers follow a little later and are lower.",
+  "alt": "A graph of number against time with a solid brown wave for hares and a smaller dashed red wave for lynx, its peaks just after the hare peaks. Small hare and lynx pictures mark the lines.",
+  "description": [
+   "Prey peak first.",
+   "Predator peak follows."
+  ],
+  "course": "biology",
+  "lesson": "Food chains and predator–prey cycles",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Abiotic and biotic factors"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Food chains and predator–prey cycles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: Abiotic and biotic factors",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"predatorPrey\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "predator peak lags",
+    "ok": true,
+    "detail": "predatorLags"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-quadrat-averages": {
+  "title": "Quadrat counts and averages",
+  "caption": "Five quadrats hold 3, 5, 2, 5 and 10 daisies. Mean = 25 ÷ 5 = 5; median (middle of 2, 3, 5, 5, 10) = 5; mode (most common) = 5.",
+  "alt": "A green field with five square quadrats containing small white daisies, labelled Q1 to Q5 with their counts. Beside it, three boxes for mean, median and mode, each giving 5.",
+  "description": [
+   "Mean = 5.",
+   "Median = 5.",
+   "Mode = 5."
+  ],
+  "course": "biology",
+  "lesson": "Food chains and predator–prey cycles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Food chains and predator–prey cycles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"quadratAverages\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "mean is 5",
+    "ok": true,
+    "detail": "mean5"
+   },
+   {
+    "name": "median is 5",
+    "ok": true,
+    "detail": "median5"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-water-cycle": {
+  "title": "The water cycle",
+  "caption": "Water evaporates from the sea and transpires from plants, condenses into clouds, falls as precipitation on land, and flows in rivers back to the sea, providing fresh water on the way.",
+  "alt": "The sun over the sea with wavy lines of rising vapour; clouds; rain falling on hills; a tree with vapour rising from its leaves; a river running to the sea past a rabbit.",
+  "description": [
+   "Evaporation.",
+   "Condensation.",
+   "Precipitation.",
+   "Transpiration.",
+   "Fresh water on land."
+  ],
+  "course": "biology",
+  "lesson": "The carbon and water cycles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The carbon and water cycles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"waterCycle\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four processes",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }

@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-carbon-cycle",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The carbon and water cycles",
+ "title": "The carbon cycle",
+ "caption": "Plants take in carbon dioxide by photosynthesis. Carbon passes to animals by feeding. Respiration by plants, animals and decomposers, and combustion of fossil fuels, return carbon dioxide to the air.",
+ "alt": "A sky with a cloud labelled CO₂. A green arrow from it to a tree; arrows up from the tree, a rabbit and decomposing remains in the soil; a black arrow up from a burning factory fed by a seam of fossil fuel underground.",
+ "description": [
+  "Photosynthesis in.",
+  "Respiration, decay and combustion out."
+ ],
+ "template": "carbonCycle",
+ "labels": [
+  "carbon dioxide",
+  "photosynthesis",
+  "respiration",
+  "feeding",
+  "decomposers",
+  "fossil fuels",
+  "combustion"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "oneWayIn",
+   "text": "one way in, three out"
+  }
+ ]
+}

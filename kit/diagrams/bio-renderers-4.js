@@ -3507,6 +3507,445 @@ T.classifyEvidence = (() => {
   };
 })();
 
+// ================================================================== 4.7.1–4.7.2 ecology
+const rabbitG = (x, y, s = 1, col = "#a8a29e") => E(x, y, 16 * s, 11 * s, { fill: col, stroke: C.ink, w: 1.1 }) + E(x - 14 * s, y - 6 * s, 8 * s, 7 * s, { fill: col, stroke: C.ink, w: 1.1 }) + E(x - 16 * s, y - 18 * s, 2.6 * s, 8 * s, { fill: col, stroke: C.ink, w: 1 }) + E(x - 11 * s, y - 18 * s, 2.6 * s, 8 * s, { fill: col, stroke: C.ink, w: 1 }) + E(x + 16 * s, y - 2 * s, 4 * s, 4 * s, { fill: WHITE, stroke: C.ink, w: 1 }) + E(x - 17 * s, y - 7 * s, 1.3 * s, 1.3 * s, { fill: C.ink, stroke: "none", w: 0 });
+const foxG = (x, y, s = 1) => P(`M${x + 16 * s} ${y - 2 * s} Q${x + 34 * s} ${y - 6 * s} ${x + 38 * s} ${y + 6 * s} Q${x + 26 * s} ${y + 6 * s} ${x + 16 * s} ${y + 4 * s} Z`, { fill: "#ea580c", op: 0.8, stroke: C.ink, w: 1 }) + E(x + 37 * s, y + 5 * s, 3 * s, 2.5 * s, { fill: WHITE, stroke: "none", w: 0 }) + [-10, -4, 6, 12].map((dx) => P(`M${x + dx * s} ${y + 6 * s} l0 ${12 * s}`, { stroke: C.ink, w: 2 * s })).join("") + E(x, y, 18 * s, 9 * s, { fill: "#ea580c", op: 0.8, stroke: C.ink, w: 1.1 }) + P(`M${x - 14 * s} ${y - 4 * s} L${x - 30 * s} ${y - 2 * s} L${x - 14 * s} ${y + 6 * s} Z M${x - 18 * s} ${y - 4 * s} L${x - 16 * s} ${y - 14 * s} L${x - 12 * s} ${y - 5 * s} Z`, { fill: "#ea580c", op: 0.85, stroke: C.ink, w: 1 }) + E(x - 19 * s, y - 1 * s, 1.3 * s, 1.3 * s, { fill: C.ink, stroke: "none", w: 0 });
+const grassG = (x, y, w = 40, h = 14) => { let o = ""; for (let i = 0; i <= w; i += 5) o += P(`M${x + i} ${y} q${(i % 10) - 3} ${-h * 0.6} ${(i % 10) - 1} ${-h}`, { stroke: GREEN, w: 1.6 }); return o; };
+const beeG = (x, y, s = 1) => E(x, y, 8 * s, 5 * s, { fill: YELLOW, stroke: C.ink, w: 1 }) + P(`M${x - 2 * s} ${y - 5 * s} l0 ${10 * s} M${x + 3 * s} ${y - 5 * s} l0 ${10 * s}`, { stroke: C.ink, w: 1.6 * s }) + E(x - 1 * s, y - 7 * s, 5 * s, 3 * s, { fill: BLUE, op: 0.15, stroke: C.soft, w: 0.8 }) + E(x + 4 * s, y - 7 * s, 5 * s, 3 * s, { fill: BLUE, op: 0.15, stroke: C.soft, w: 0.8 });
+const flowerG = (x, y, h = 40, col = FLESH, r = 6) => { let o = P(`M${x} ${y} L${x} ${y - h}`, { stroke: GREEN, w: 2 }); for (let i = 0; i < 6; i++) { const a = (i * Math.PI) / 3; o += E(x + r * Math.cos(a), y - h + r * Math.sin(a), r * 0.75, r * 0.75, { fill: col, op: 0.6, stroke: C.ink, w: 0.8 }); } return o + E(x, y - h, r * 0.55, r * 0.55, { fill: YELLOW, stroke: C.ink, w: 0.8 }); };
+const cloudG = (x, y, s = 1, col = WHITE) => [[-18, 4, 14], [0, -4, 18], [20, 4, 14]].map(([dx, dy, r]) => E(x + dx * s, y + dy * s, r * s, r * 0.8 * s, { fill: col, stroke: C.soft, w: 1 })).join("");
+const panels3 = (h) => [6, 204, 402].map((x) => R(x, 10, 192, h, { fill: C.panel, stroke: C.soft, w: 1 }, 8)).join("");
+
+// ------------------------------------------------------------------ levels of organisation in an ecosystem
+T.ecoLevels = (() => {
+  const G = { levels: ["individual", "population", "community", "ecosystem"] };
+  return {
+    w: 600, h: 230,
+    parts: { individual: "One organism: a single rabbit.", population: "All the rabbits living in the area.", community: "All the populations of different species living there.", ecosystem: "The community together with the non-living parts: light, water, soil, air." },
+    facts: { four: () => G.levels.length === 4 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const X = [6, 154, 302, 450];
+      X.forEach((x) => (s += R(x, 10, 144, 210, { fill: C.panel, stroke: C.soft, w: 1 }, 8)));
+      s += part("individual", this.parts.individual, rabbitG(80, 130, 1.4));
+      s += part("population", this.parts.population, [[200, 100], [246, 116], [210, 150], [256, 168], [190, 186]].map(([x, y]) => rabbitG(x, y, 0.9)).join(""));
+      s += part("community", this.parts.community, grassG(320, 190, 110, 16) + rabbitG(340, 150, 0.8) + rabbitG(400, 166, 0.8) + foxG(380, 104, 0.8) + birdG(336, 70, 0.6) + flowerG(424, 190, 34));
+      s += part("ecosystem", this.parts.ecosystem, sun(476, 50, 12) + cloudG(554, 54, 0.7) + R(456, 176, 132, 34, { fill: SOIL, op: 0.35, stroke: "none", w: 0 }) + E(560, 186, 22, 8, { fill: BLUE, op: 0.4, stroke: "none", w: 0 }) + grassG(462, 176, 70, 14) + rabbitG(500, 150, 0.7) + foxG(540, 120, 0.6) + flowerG(480, 176, 28));
+      t.push([78, 206, "one organism", { size: 10 }], [226, 206, "one species", { size: 10 }], [374, 206, "many species", { size: 10 }], [522, 206, "living + non-living", { size: 10 }]);
+      m.push(["individual", 78, 30, "T"], ["population", 226, 30, "T"], ["community", 374, 30, "T"], ["ecosystem", 522, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ what plants and animals compete for
+T.competitionFor = (() => {
+  const G = { plants: ["light", "space", "water", "mineral ions"], animals: ["food", "mates", "territory"] };
+  return {
+    w: 600, h: 260,
+    parts: { light: "A tall tree shades the small plants below it.", "mineral ions": "Roots compete for water and mineral ions in the soil.", food: "Two birds after the same worm.", mates: "Males compete for a female.", territory: "Each robin defends its own patch." },
+    facts: { counts: () => G.plants.length === 4 && G.animals.length === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(6, 10, 260, 240, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(272, 10, 322, 240, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      t.push([136, 30, "plants compete for", { size: 12, weight: 700 }], [433, 30, "animals compete for", { size: 12, weight: 700 }]);
+      s += R(16, 170, 240, 70, { fill: SOIL, op: 0.3, stroke: "none", w: 0 });
+      s += part("light", this.parts.light, sun(236, 58, 12) + treeG(90, 170, 130, 50) + P("M150 130 L240 130 L240 170 L150 170 Z", { fill: C.ink, op: 0.06, stroke: "none", w: 0 }) + plantG(170, 170, 30, 0.7) + plantG(210, 170, 22, 0.6));
+      s += part("mineral ions", this.parts["mineral ions"], P("M90 172 q-10 20 -26 36 M90 172 q6 26 -2 50 M90 172 q20 18 34 22 M170 172 q-6 14 -14 20 M170 172 q8 10 20 14", { stroke: "#78350f", w: 1.6 }) + [[60, 200], [120, 214], [150, 190], [196, 210]].map(([x, y]) => E(x, y, 3, 3, { fill: BLUE, op: 0.7, stroke: "none", w: 0 })).join(""));
+      s += part("food", this.parts.food, birdG(306, 90, 0.6) + birdG(366, 90, 0.6) + P("M326 130 q6 -6 12 0 q6 6 12 0", { stroke: "#f472b6", w: 3 }));
+      s += part("mates", this.parts.mates, E(490, 100, 14, 10, { fill: "#a16207", op: 0.5, stroke: C.ink, w: 1 }) + E(460, 100, 16, 11, { fill: "#a16207", op: 0.75, stroke: C.ink, w: 1 }) + E(520, 100, 16, 11, { fill: "#a16207", op: 0.75, stroke: C.ink, w: 1 }) + P("M450 90 l-6 -14 l8 6 M530 90 l6 -14 l-8 6", { stroke: C.ink, w: 1.6 }));
+      const robin = (x, y) => E(x, y, 12, 10, { fill: "#78716c", stroke: C.ink, w: 1 }) + E(x - 4, y + 2, 6, 6, { fill: "#f97316", stroke: "none", w: 0 }) + P(`M${x - 12} ${y - 2} l-6 2 l6 2`, { fill: C.ink, stroke: C.ink, w: 1 });
+      s += part("territory", this.parts.territory, R(290, 160, 140, 72, { fill: GREEN, op: 0.12, stroke: GREEN, w: 1.2, dash: "4 3" }, 6) + R(440, 160, 140, 72, { fill: GREEN, op: 0.12, stroke: GREEN, w: 1.2, dash: "4 3" }, 6) + robin(360, 196) + robin(510, 196));
+      t.push([136, 160, "light and space", { size: 10, fill: C.soft }], [136, 244, "water and mineral ions", { size: 10, fill: C.soft }]);
+      m.push(["light", 236, 86, "T"], ["mineral ions", 60, 178, "T"], ["food", 336, 60, "T"], ["mates", 490, 60, "T"], ["territory", 433, 150, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ interdependence
+T.interdependence = (() => {
+  const G = { links: 3 };
+  return {
+    w: 600, h: 260,
+    parts: { pollination: "Bees carry pollen between flowers; the flowers feed the bees nectar.", "seed dispersal": "Birds eat berries and spread the seeds in their droppings.", shelter: "A tree gives birds and insects somewhere to live." },
+    facts: { three: () => G.links === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += panels3(226);
+      s += part("pollination", this.parts.pollination, flowerG(70, 190, 90, FLESH, 10) + flowerG(140, 190, 70, FLESH, 9) + beeG(108, 110, 1.3) + P("M80 96 Q96 86 100 104", { stroke: C.soft, w: 1, dash: "3 3" }));
+      let bush = E(270, 140, 50, 40, { fill: GREEN, op: 0.35, stroke: C.ink, w: 1.1 }); [[250, 130], [270, 150], [290, 128], [262, 112]].forEach(([x, y]) => (bush += E(x, y, 5, 5, { fill: RED, stroke: C.ink, w: 0.8 })));
+      s += part("seed dispersal", this.parts["seed dispersal"], bush + birdG(350, 70, 0.8) + P("M352 82 Q370 140 340 196", { stroke: C.soft, w: 1, dash: "3 3" }) + E(340, 200, 3, 3, { fill: "#78350f", stroke: "none", w: 0 }) + plantG(370, 210, 18, 0.5));
+      s += part("shelter", this.parts.shelter, treeG(500, 210, 180, 60) + P("M530 96 q12 -8 24 0 q-12 10 -24 0 Z", { fill: SOIL, op: 0.7, stroke: C.ink, w: 1 }) + birdG(542, 84, 0.45) + mothG(470, 120, YELLOW, 0.6));
+      t.push([300, 250, "remove one species and others are affected", { size: 10.5, fill: C.soft }]);
+      m.push(["pollination", 102, 30, "T"], ["seed dispersal", 300, 30, "T"], ["shelter", 498, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ abiotic factors
+T.abioticFactors = (() => {
+  const G = { factors: 7 };
+  return {
+    w: 600, h: 300,
+    parts: { "light intensity": "Plants need light for photosynthesis.", temperature: "Affects the rate of reactions and which organisms can survive.", "moisture levels": "Water in the soil and air.", "soil pH": "Acidity and mineral content of the soil.", wind: "Wind intensity and direction.", "carbon dioxide": "Needed by plants for photosynthesis.", "oxygen levels": "Dissolved oxygen, needed by animals living in water." },
+    facts: { seven: () => G.factors === 7 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(6, 10, 588, 280, { fill: BLUE, op: 0.06, stroke: C.soft, w: 1 }, 8) + R(6, 200, 360, 90, { fill: SOIL, op: 0.3, stroke: "none", w: 0 }) + P("M366 200 L594 200 L594 290 L366 290 Z", { fill: BLUE, op: 0.3, stroke: "none", w: 0 });
+      s += part("light intensity", this.parts["light intensity"], sun(70, 60, 18));
+      s += part("temperature", this.parts.temperature, thermoI(160, 50, 60));
+      s += part("moisture levels", this.parts["moisture levels"], cloudG(270, 60, 0.9) + [250, 266, 282, 298].map((x) => P(`M${x} 84 l-4 12`, { stroke: BLUE, w: 1.6 })).join(""));
+      s += part("wind", this.parts.wind, P("M380 50 q30 -10 60 0 q20 6 30 -6 M390 70 q30 -10 70 0 M380 90 q30 -8 50 0", { stroke: C.soft, w: 2 }) + AR(470, 70, 500, 70, C.soft, 1.6));
+      s += plantG(250, 200, 70, 1.2) + plantG(300, 200, 50, 1);
+      s += part("carbon dioxide", this.parts["carbon dioxide"], text(210, 140, "CO₂", { size: 13, weight: 700, fill: C.a1 }) + AR(222, 146, 240, 156, C.a1, 1.2));
+      s += part("soil pH", this.parts["soil pH"], R(100, 230, 40, 30, { fill: WHITE, stroke: C.ink, w: 1.2 }, 3) + R(104, 244, 32, 14, { fill: "#a3e635", op: 0.6, stroke: "none", w: 0 }));
+      s += fishG(470, 250, C.a1, null, 1) + part("oxygen levels", this.parts["oxygen levels"], [[440, 230], [446, 214], [438, 222]].map(([x, y]) => E(x, y, 3, 3, { fill: WHITE, stroke: BLUE, w: 1 })).join("") + text(530, 228, "O₂", { size: 13, weight: 700, fill: BLUE }));
+      m.push(["light intensity", 70, 96, "T"], ["temperature", 160, 132, "T"], ["moisture levels", 274, 110, "T"], ["wind", 440, 110, "T"], ["carbon dioxide", 210, 170, "T"], ["soil pH", 120, 276, "T"], ["oxygen levels", 470, 276, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ biotic factors
+T.bioticFactors = (() => {
+  const G = { factors: 4 };
+  return {
+    w: 600, h: 200,
+    parts: { "availability of food": "More or less food changes how many can survive.", "new predators": "A new predator arrives and eats them.", "new pathogens": "A new disease spreads through the population.", outcompeting: "Another species takes the resources, until too few are left to breed." },
+    facts: { four: () => G.factors === 4 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const X = [6, 154, 302, 450];
+      X.forEach((x) => (s += R(x, 10, 144, 180, { fill: C.panel, stroke: C.soft, w: 1 }, 8)));
+      s += part("availability of food", this.parts["availability of food"], grassG(30, 150, 90, 20) + rabbitG(78, 120, 1));
+      s += part("new predators", this.parts["new predators"], foxG(200, 110, 0.9) + rabbitG(258, 132, 0.8) + AR(232, 124, 244, 128, RED, 1.2));
+      s += part("new pathogens", this.parts["new pathogens"], rabbitG(372, 118, 1.2, "#d6d3d1") + [[350, 96], [392, 104], [366, 136], [400, 132]].map(([x, y]) => E(x, y, 5, 5, { fill: GREEN, op: 0.7, stroke: C.ink, w: 0.8 })).join(""));
+      const squirrel = (x, y, col) => P(`M${x + 10} ${y + 6} Q${x + 30} ${y - 6} ${x + 22} ${y - 28} Q${x + 14} ${y - 14} ${x + 8} ${y - 2}`, { fill: col, op: 0.8, stroke: C.ink, w: 1 }) + E(x, y, 10, 12, { fill: col, op: 0.85, stroke: C.ink, w: 1 }) + E(x - 4, y - 14, 7, 6, { fill: col, op: 0.85, stroke: C.ink, w: 1 }) + E(x - 6, y - 15, 1.2, 1.2, { fill: C.ink, stroke: "none", w: 0 });
+      s += part("outcompeting", this.parts.outcompeting, squirrel(484, 120, "#c2410c") + squirrel(530, 110, "#78716c") + squirrel(560, 136, "#78716c"));
+      t.push([78, 176, "food supply", { size: 10 }], [226, 176, "a new predator", { size: 10 }], [374, 176, "a new disease", { size: 10 }], [522, 176, "grey outcompetes red", { size: 10 }]);
+      m.push(["availability of food", 78, 30, "T"], ["new predators", 226, 30, "T"], ["new pathogens", 374, 30, "T"], ["outcompeting", 522, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ three kinds of adaptation
+T.adaptationTypes = (() => {
+  const G = { kinds: 3 };
+  return {
+    w: 600, h: 240,
+    parts: { structural: "A body feature: the polar bear's thick fur, fat layer and small ears.", behavioural: "Something the organism does: swallows migrate south for the winter.", functional: "A process inside the body: a camel loses very little water in its urine." },
+    facts: { three: () => G.kinds === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += panels3(220);
+      s += part("structural", this.parts.structural, E(100, 130, 54, 32, { fill: WHITE, stroke: C.ink, w: 1.4 }) + E(52, 112, 22, 18, { fill: WHITE, stroke: C.ink, w: 1.4 }) + E(44, 98, 4, 4, { fill: WHITE, stroke: C.ink, w: 1 }) + E(38, 112, 1.6, 1.6, { fill: C.ink, stroke: "none", w: 0 }) + E(32, 116, 3, 2.5, { fill: C.ink, stroke: "none", w: 0 }) + [70, 90, 120, 140].map((x) => R(x - 7, 154, 14, 24, { fill: WHITE, stroke: C.ink, w: 1.2 }, 5)).join("") + R(20, 178, 160, 8, { fill: BLUE, op: 0.15, stroke: "none", w: 0 }));
+      s += part("behavioural", this.parts.behavioural, [[240, 80], [280, 100], [320, 76], [270, 130], [330, 120]].map(([x, y]) => birdG(x, y, 0.55)).join("") + AR(250, 160, 350, 180, C.a2, 1.6));
+      t.push([300, 196, "migrating south for winter", { size: 10 }]);
+      const camel = E(500, 130, 50, 24, { fill: "#d6a86a", stroke: C.ink, w: 1.3 }) + E(486, 104, 16, 12, { fill: "#d6a86a", stroke: C.ink, w: 1.3 }) + P("M540 120 Q560 100 560 74", { stroke: "#d6a86a", w: 10 }) + E(570, 72, 12, 7, { fill: "#d6a86a", stroke: C.ink, w: 1.2 }) + E(572, 69, 1.5, 1.5, { fill: C.ink, stroke: "none", w: 0 }) + [466, 482, 518, 534].map((x) => P(`M${x} 150 l0 32`, { stroke: C.ink, w: 2.4 })).join("");
+      s += part("functional", this.parts.functional, camel + E(460, 190, 6, 3, { fill: YELLOW, op: 0.9, stroke: "none", w: 0 }));
+      t.push([102, 206, "thick fur, small ears", { size: 10 }], [498, 206, "very little water lost", { size: 10 }]);
+      m.push(["structural", 102, 30, "T"], ["behavioural", 300, 30, "T"], ["functional", 498, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ living in a desert
+T.desertAdaptations = (() => {
+  const G = { cactus: 3 };
+  return {
+    w: 560, h: 270,
+    parts: { spines: "Leaves reduced to spines: less water lost and protection from animals.", "swollen stem": "Stores water; green, so it photosynthesises.", "long roots": "Spread wide or deep to collect as much water as possible.", "thick waxy cuticle": "Cuts water loss from the stem's surface." },
+    facts: { threeFeatures: () => G.cactus === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(10, 10, 540, 180, { fill: "#fef3c7", op: 0.6, stroke: "none", w: 0 }, 6) + R(10, 190, 540, 70, { fill: "#e7d3b0", op: 0.8, stroke: "none", w: 0 }) + sun(500, 50, 18);
+      s += part("swollen stem", this.parts["swollen stem"], R(250, 60, 56, 130, { fill: GREEN, op: 0.5, stroke: C.ink, w: 1.4 }, 26) + P("M250 120 L222 120 L222 86", { stroke: GREEN, w: 18, op: 0.5 }) + P("M306 110 L334 110 L334 80", { stroke: GREEN, w: 18, op: 0.5 }));
+      s += part("thick waxy cuticle", this.parts["thick waxy cuticle"], R(250, 60, 56, 130, { fill: "none", stroke: "#365314", w: 3 }, 26));
+      let sp = ""; for (let i = 0; i < 9; i++) { const y = 70 + i * 13, sd = i % 2 ? 1 : -1; sp += P(`M${278 + sd * 28} ${y} l${sd * 8} -4 M${278 + sd * 28} ${y} l${sd * 8} 4`, { stroke: C.ink, w: 1 }); }
+      s += part("spines", this.parts.spines, sp);
+      s += part("long roots", this.parts["long roots"], P("M278 190 Q200 200 90 210 M278 190 Q360 204 470 214 M278 190 Q270 220 282 250 M278 190 Q240 220 180 236", { stroke: "#78350f", w: 2 }));
+      m.push(["spines", 306, 70, "R"], ["swollen stem", 260, 150, "L"], ["thick waxy cuticle", 306, 170, "R"], ["long roots", 120, 208, "L"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ extremophiles
+T.extremophiles = (() => {
+  const G = { places: ["deep sea vent", "hot spring", "salt lake"] };
+  return {
+    w: 600, h: 256,
+    parts: { "deep sea vent": "Very hot, high-pressure water pouring from the sea floor: bacteria live here.", "hot spring": "Water near boiling point.", "salt lake": "Very high salt concentration." },
+    facts: { three: () => G.places.length === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += panels3(220);
+      const bugs = (pts, col) => pts.map(([x, y]) => bactG(x, y, col, 0.9, 0.7)).join("");
+      s += R(16, 20, 172, 200, { fill: "#1e3a8a", op: 0.55, stroke: "none", w: 0 }, 6) + part("deep sea vent", this.parts["deep sea vent"], P("M80 210 L92 150 L112 150 L124 210 Z", { fill: "#44403c", stroke: C.ink, w: 1.2 }) + P("M102 150 q-14 -30 4 -60 q14 -20 -4 -50", { stroke: "#57534e", w: 12, op: 0.6 }) + bugs([[70, 160], [132, 170], [140, 186], [64, 190]], "#f97316"));
+      s += part("hot spring", this.parts["hot spring"], P("M224 190 Q300 150 376 190 L376 210 L224 210 Z", { fill: BLUE, op: 0.4, stroke: C.ink, w: 1.2 }) + P("M260 140 q8 -14 0 -28 M300 136 q8 -14 0 -28 M340 140 q8 -14 0 -28", { stroke: C.soft, w: 1.6 }) + bugs([[270, 190], [300, 182], [330, 192]], "#f97316"));
+      s += part("salt lake", this.parts["salt lake"], R(420, 150, 156, 60, { fill: "#fda4af", op: 0.5, stroke: C.ink, w: 1.2 }, 6) + [[440, 140], [470, 144], [520, 138], [556, 144]].map(([x, y]) => P(`M${x - 6} ${y + 10} L${x} ${y} L${x + 6} ${y + 10} Z`, { fill: WHITE, stroke: C.soft, w: 1 })).join("") + bugs([[450, 180], [500, 172], [540, 190]], C.a2));
+      t.push([102, 246, "high temperature and pressure", { size: 10 }], [300, 246, "near boiling", { size: 10 }], [498, 246, "very salty", { size: 10 }]);
+      m.push(["deep sea vent", 102, 40, "T"], ["hot spring", 300, 40, "T"], ["salt lake", 498, 40, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a food chain
+T.foodChainG = (() => {
+  const G = { chain: ["grass", "rabbit", "fox", "eagle"] };
+  return {
+    w: 600, h: 200,
+    parts: { producer: "Grass makes glucose by photosynthesis.", "primary consumer": "The rabbit eats the producer.", "secondary consumer": "The fox eats the rabbit.", "tertiary consumer": "The eagle eats the fox." },
+    facts: { four: () => G.chain.length === 4 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += sun(40, 40, 14);
+      s += part("producer", this.parts.producer, grassG(46, 120, 80, 36));
+      s += AR(136, 110, 176, 110, C.ink, 2) + part("primary consumer", this.parts["primary consumer"], rabbitG(230, 110, 1.4));
+      s += AR(280, 110, 320, 110, C.ink, 2) + part("secondary consumer", this.parts["secondary consumer"], foxG(380, 110, 1.2));
+      s += AR(436, 110, 470, 110, C.ink, 2) + part("tertiary consumer", this.parts["tertiary consumer"], P("M490 110 Q510 80 530 100 Q550 80 570 110 Q550 100 530 114 Q510 100 490 110 Z", { fill: "#78350f", op: 0.8, stroke: C.ink, w: 1.1 }) + E(530, 98, 6, 6, { fill: WHITE, stroke: C.ink, w: 1 }) + P("M534 96 l8 4 l-8 2", { fill: YELLOW, stroke: C.ink, w: 1 }));
+      t.push([86, 146, "grass", { size: 11, weight: 700 }], [230, 146, "rabbit", { size: 11, weight: 700 }], [380, 146, "fox", { size: 11, weight: 700 }], [530, 146, "eagle", { size: 11, weight: 700 }], [300, 186, "arrows show the direction biomass and energy move", { size: 10.5, fill: C.soft }]);
+      m.push(["producer", 86, 66, "T"], ["primary consumer", 230, 66, "T"], ["secondary consumer", 380, 66, "T"], ["tertiary consumer", 530, 66, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ predator and prey cycles
+T.predatorPrey = (() => {
+  const yrs = Array.from({ length: 41 }, (_, i) => i);
+  const prey = (y) => 60 + 45 * Math.sin((y / 20) * 2 * Math.PI);
+  const pred = (y) => 22 + 12 * Math.sin(((y - 4) / 20) * 2 * Math.PI);
+  return {
+    w: 600, h: 280,
+    parts: { prey: "Hares: when there are lots, the lynx have plenty of food.", predators: "Lynx numbers rise a little later, then the hares fall, then the lynx fall." },
+    facts: { predatorLags: () => { const pk = (f) => yrs.slice(0, 20).reduce((a, b) => (f(b) > f(a) ? b : a), 0); return pk(pred) > pk(prey); } },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const X = (y) => 70 + y * 12, Y = (v) => 230 - v * 1.8;
+      s += P("M70 30 L70 230 L570 230", { stroke: C.ink, w: 1.6 });
+      s += part("prey", this.parts.prey, P("M" + yrs.map((y) => `${X(y)} ${Y(prey(y))}`).join(" L"), { stroke: "#a16207", w: 3 }));
+      s += part("predators", this.parts.predators, P("M" + yrs.map((y) => `${X(y)} ${Y(pred(y))}`).join(" L"), { stroke: RED, w: 3, dash: "6 4" }));
+      s += rabbitG(X(5) + 10, Y(prey(5)) - 20, 0.8, "#d6c49a") + lionG(X(9) + 6, Y(pred(9)) - 22, 0.7, false, "#d6d3d1");
+      t.push([320, 254, "time (years)", { size: 11 }], [40, 130, "number", { size: 11, anchor: "middle" }], [430, 40, "solid: hares (prey)", { size: 10.5, anchor: "start", fill: "#a16207" }], [430, 56, "dashed: lynx (predators)", { size: 10.5, anchor: "start", fill: RED }]);
+      m.push(["prey", X(25), Y(prey(25)), "T"], ["predators", X(30), Y(pred(30)) + 10, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ quadrat counts and averages
+T.quadratAverages = (() => {
+  const G = { counts: [3, 5, 2, 5, 10] };
+  const sorted = [...G.counts].sort((a, b) => a - b);
+  return {
+    w: 600, h: 250,
+    parts: { quadrat: "A square frame placed at random; count the daisies inside.", mean: "Add the counts and divide by the number of quadrats: 25 ÷ 5 = 5.", median: "The middle value when the counts are in order: 5.", mode: "The most common value: 5." },
+    facts: { mean5: () => G.counts.reduce((a, b) => a + b) / G.counts.length === 5, median5: () => sorted[2] === 5 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(10, 20, 330, 220, { fill: "#d9f99d", op: 0.5, stroke: C.soft, w: 1 }, 6);
+      const Q = [[40, 40], [140, 34], [250, 50], [70, 140], [200, 140]];
+      Q.forEach(([x, y], i) => {
+        let d = ""; for (let k = 0; k < G.counts[i]; k++) { const dx = 10 + ((k * 23) % 50), dy = 10 + ((k * 17) % 50); d += E(x + dx, y + dy, 4, 4, { fill: WHITE, stroke: C.ink, w: 0.8 }) + E(x + dx, y + dy, 1.6, 1.6, { fill: YELLOW, stroke: "none", w: 0 }); }
+        const frame = R(x, y, 70, 70, { fill: "none", stroke: C.ink, w: 2 });
+        s += (i === 0 ? part("quadrat", this.parts.quadrat, frame) : frame) + d;
+        t.push([x + 35, y + 80, `Q${i + 1}: ${G.counts[i]}`, { size: 10, weight: 700 }]);
+      });
+      t.push([470, 40, "daisies per quadrat", { size: 11, weight: 700 }], [470, 62, G.counts.join(", "), { size: 11 }], [470, 84, "in order: " + sorted.join(", "), { size: 10.5, fill: C.soft }]);
+      s += part("mean", this.parts.mean, R(380, 104, 180, 30, { fill: C.a1, op: 0.1, stroke: C.a1, w: 1 }, 6)) + part("median", this.parts.median, R(380, 144, 180, 30, { fill: C.a2, op: 0.1, stroke: C.a2, w: 1 }, 6)) + part("mode", this.parts.mode, R(380, 184, 180, 30, { fill: GREEN, op: 0.1, stroke: GREEN, w: 1 }, 6));
+      t.push([470, 120, "25 ÷ 5 = 5", { size: 11 }], [470, 160, "middle value = 5", { size: 11 }], [470, 200, "most common = 5", { size: 11 }]);
+      m.push(["quadrat", 40, 40, "L"], ["mean", 560, 119, "R"], ["median", 560, 159, "R"], ["mode", 560, 199, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the carbon cycle
+T.carbonCycle = (() => {
+  const G = { into: ["photosynthesis"], outOf: ["respiration", "decomposers", "combustion"] };
+  return {
+    w: 600, h: 360,
+    parts: { "carbon dioxide": "Carbon dioxide in the air.", photosynthesis: "Plants take in carbon dioxide and make glucose.", feeding: "Animals eat plants; carbon passes on in their food.", respiration: "Plants and animals release carbon dioxide.", decomposers: "Microorganisms feeding on dead remains and waste respire, releasing carbon dioxide.", combustion: "Burning fossil fuels and wood releases carbon dioxide.", "fossil fuels": "Coal, oil and gas formed from remains buried for millions of years." },
+    facts: { oneWayIn: () => G.into.length === 1 && G.outOf.length === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(6, 10, 588, 120, { fill: BLUE, op: 0.07, stroke: "none", w: 0 }, 8) + R(6, 250, 588, 104, { fill: SOIL, op: 0.25, stroke: "none", w: 0 });
+      s += part("carbon dioxide", this.parts["carbon dioxide"], cloudG(300, 60, 1.4) + text(300, 62, "CO₂", { size: 14, weight: 700, fill: C.a1 }));
+      s += treeG(110, 250, 130, 46) + rabbitG(260, 232, 1.3) + P("M410 250 L440 214 L470 250 Z", { fill: "#a8a29e", stroke: C.ink, w: 1.2 }) + R(452, 222, 10, 16, { fill: "#78716c", stroke: C.ink, w: 1 });
+      s += part("photosynthesis", this.parts.photosynthesis, AR(250, 70, 140, 150, GREEN, 2.2));
+      s += part("respiration", this.parts.respiration, AR(150, 140, 240, 84, C.a2, 2) + AR(270, 208, 290, 92, C.a2, 2));
+      s += part("feeding", this.parts.feeding, AR(160, 226, 228, 230, C.soft, 1.8));
+      s += P("M120 250 L120 290 L190 300", { stroke: C.soft, w: 1.6, dash: "4 3" }) + P("M260 250 L250 290 L206 300", { stroke: C.soft, w: 1.6, dash: "4 3" }) + E(200, 304, 30, 10, { fill: "#78350f", op: 0.5, stroke: C.ink, w: 1 });
+      s += part("decomposers", this.parts.decomposers, [[184, 300], [200, 310], [216, 300]].map(([x, y]) => bactG(x, y, "#f97316", 0.6, 0.8)).join("") + AR(230, 296, 330, 92, "#f97316", 2));
+      s += part("fossil fuels", this.parts["fossil fuels"], R(380, 300, 120, 30, { fill: C.ink, op: 0.75, stroke: "none", w: 0 }, 4) + P("M210 316 Q300 340 380 316", { stroke: C.soft, w: 1.4, dash: "3 4" }));
+      s += part("combustion", this.parts.combustion, AR(470, 296, 456, 254, C.soft, 1.4) + P("M432 214 q8 -14 0 -26 q14 10 8 26 Z", { fill: "#f97316", op: 0.8, stroke: "none", w: 0 }) + AR(450, 190, 360, 80, C.ink, 2));
+      m.push(["carbon dioxide", 300, 30, "T"], ["photosynthesis", 150, 40, "T"], ["respiration", 205, 166, "T"], ["feeding", 194, 220, "T"], ["decomposers", 200, 330, "T"], ["fossil fuels", 440, 346, "T"], ["combustion", 416, 140, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the water cycle
+T.waterCycle = (() => {
+  const G = { steps: ["evaporation", "condensation", "precipitation", "transpiration"] };
+  return {
+    w: 600, h: 300,
+    parts: { evaporation: "The sun heats the sea; water evaporates into water vapour.", condensation: "Water vapour cools and condenses into clouds.", precipitation: "Rain, snow or hail falls on the land.", transpiration: "Plants lose water vapour from their leaves.", "fresh water": "Rivers and lakes provide fresh water for land plants and animals, then drain into the sea." },
+    facts: { four: () => G.steps.length === 4 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += sun(560, 40, 18) + P("M6 230 L250 230 L330 160 L380 200 L594 200 L594 294 L6 294 Z", { fill: SOIL, op: 0.25, stroke: "none", w: 0 }) + R(400, 210, 194, 84, { fill: BLUE, op: 0.4, stroke: "none", w: 0 });
+      t.push([500, 270, "sea", { size: 11, weight: 700 }]);
+      s += part("evaporation", this.parts.evaporation, [450, 490, 530].map((x) => P(`M${x} 200 q-8 -20 0 -40 q8 -20 0 -40`, { stroke: BLUE, w: 1.6, dash: "4 3" })).join(""));
+      s += part("condensation", this.parts.condensation, cloudG(300, 60, 1.4, "#e5e7eb") + cloudG(130, 50, 1.2, "#d1d5db"));
+      s += AR(440, 84, 370, 66, C.soft, 1.4);
+      s += part("precipitation", this.parts.precipitation, [100, 120, 140, 160].map((x) => P(`M${x} 80 l-6 18 M${x + 6} 110 l-6 18`, { stroke: BLUE, w: 1.8 })).join(""));
+      s += treeG(220, 230, 100, 36) + part("transpiration", this.parts.transpiration, [200, 220, 240].map((x) => P(`M${x} 140 q-6 -14 0 -28`, { stroke: GREEN, w: 1.4, dash: "3 3" })).join(""));
+      s += part("fresh water", this.parts["fresh water"], P("M60 236 Q160 250 260 244 Q330 236 400 224", { stroke: BLUE, w: 6, op: 0.6 })) + rabbitG(80, 222, 0.8);
+      m.push(["evaporation", 490, 100, "T"], ["condensation", 300, 24, "T"], ["precipitation", 130, 140, "L"], ["transpiration", 220, 100, "T"], ["fresh water", 300, 270, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ microorganisms return materials
+T.decomposersReturn = (() => {
+  const G = { returns: ["carbon dioxide", "mineral ions"] };
+  return {
+    w: 560, h: 260,
+    parts: { "dead leaves": "Dead material and animal waste.", microorganisms: "Bacteria and fungi feed on it and respire.", "carbon dioxide": "Released into the air: used again in photosynthesis.", "mineral ions": "Released into the soil: taken up again by plant roots." },
+    facts: { two: () => G.returns.length === 2 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(10, 150, 540, 100, { fill: SOIL, op: 0.3, stroke: "none", w: 0 });
+      s += part("dead leaves", this.parts["dead leaves"], [[220, 150], [250, 146], [280, 152], [240, 158]].map(([x, y], i) => E(x, y, 16, 7, { fill: ["#a16207", "#ca8a04", "#78350f", "#b45309"][i], op: 0.7, stroke: C.ink, w: 1 })).join(""));
+      s += part("microorganisms", this.parts.microorganisms, [[220, 176], [250, 182], [278, 174]].map(([x, y]) => bactG(x, y, "#f97316", 0.9, 0.8)).join("") + P("M300 170 L300 140 M290 140 Q300 120 310 140 Z", { fill: "#fef3c7", stroke: C.ink, w: 1 }));
+      s += part("carbon dioxide", this.parts["carbon dioxide"], AR(250, 130, 250, 60, C.a1, 2) + text(250, 46, "CO₂", { size: 14, weight: 700, fill: C.a1 }));
+      s += plantG(420, 150, 90, 1.2) + P("M420 150 q-10 30 -30 50 M420 150 q10 30 30 46 M420 150 l0 60", { stroke: "#78350f", w: 1.6 });
+      s += part("mineral ions", this.parts["mineral ions"], [[320, 200], [350, 214], [380, 196], [340, 230]].map(([x, y]) => E(x, y, 4, 4, { fill: C.a2, op: 0.8, stroke: "none", w: 0 })).join("") + AR(300, 210, 390, 210, C.a2, 1.4));
+      s += AR(280, 46, 400, 80, GREEN, 1.4);
+      t.push([340, 54, "used in photosynthesis", { size: 10, fill: GREEN, anchor: "start" }]);
+      m.push(["dead leaves", 204, 150, "L"], ["microorganisms", 220, 190, "L"], ["carbon dioxide", 250, 80, "L"], ["mineral ions", 340, 230, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ what speeds up decay
+T.decayConditions = (() => {
+  const G = { fast: ["warm", "moist", "oxygen"] };
+  return {
+    w: 600, h: 250,
+    parts: { temperature: "Warm (not too hot): enzymes in microorganisms work faster.", water: "Moist: microorganisms need water.", oxygen: "Plenty of oxygen: most decomposers respire aerobically." },
+    facts: { three: () => G.fast.length === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += panels3(230);
+      const apple = (x, y, rot) => E(x, y, 20, 18, { fill: rot ? "#78350f" : RED, op: rot ? 0.6 : 0.8, stroke: C.ink, w: 1.2 }) + P(`M${x} ${y - 18} l2 -8`, { stroke: "#78350f", w: 2 }) + (rot ? [[-8, -4], [6, 4], [-2, 8]].map(([dx, dy]) => E(x + dx, y + dy, 4, 3, { fill: WHITE, op: 0.6, stroke: "none", w: 0 })).join("") : "");
+      s += part("temperature", this.parts.temperature, thermoI(40, 70, 50) + apple(100, 110, true) + thermoI(60, 160, 30) + apple(130, 194, false));
+      s += part("water", this.parts.water, [236, 252, 268].map((x) => P(`M${x} 70 l-3 10`, { stroke: BLUE, w: 1.6 })).join("") + apple(300, 110, true) + apple(300, 194, false));
+      s += part("oxygen", this.parts.oxygen, text(456, 104, "O₂", { size: 13, weight: 700, fill: BLUE }) + apple(510, 110, true) + R(470, 170, 80, 50, { fill: "#e5e7eb", op: 0.5, stroke: C.ink, w: 1.2 }, 6) + apple(510, 194, false));
+      t.push([300, 150, "top: fast decay; bottom: slow decay", { size: 10, fill: C.soft }], [102, 228, "warm vs cold", { size: 10 }], [300, 228, "moist vs dry", { size: 10 }], [498, 228, "air vs sealed", { size: 10 }]);
+      m.push(["temperature", 102, 30, "T"], ["water", 300, 30, "T"], ["oxygen", 498, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ compost heap
+T.compostBin = (() => {
+  const G = { optimum: true };
+  return {
+    w: 560, h: 260,
+    parts: { "air holes": "Let oxygen in for aerobic decay.", "garden waste": "Grass cuttings, leaves and vegetable peelings.", compost: "Dark, crumbly compost: a natural fertiliser for the garden.", lid: "Keeps heat and moisture in." },
+    facts: { optimum: () => G.optimum },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("lid", this.parts.lid, R(120, 40, 180, 16, { fill: "#166534", op: 0.8, stroke: C.ink, w: 1.2 }, 4));
+      s += P("M130 56 L290 56 L300 230 L120 230 Z", { fill: "#15803d", op: 0.35, stroke: C.ink, w: 1.4 });
+      s += part("garden waste", this.parts["garden waste"], [[160, 90], [200, 100], [240, 92], [180, 130], [230, 128], [260, 140]].map(([x, y], i) => E(x, y, 16, 6, { fill: [GREEN, "#a16207", "#ca8a04"][i % 3], op: 0.7, stroke: C.ink, w: 0.8 })).join(""));
+      s += part("compost", this.parts.compost, P("M124 180 L296 180 L300 230 L120 230 Z", { fill: "#3f2a14", op: 0.8, stroke: "none", w: 0 }));
+      s += part("air holes", this.parts["air holes"], [80, 110, 140, 170].map((y) => E(136, y, 3, 3, { fill: WHITE, stroke: C.ink, w: 1 }) + E(284, y, 3, 3, { fill: WHITE, stroke: C.ink, w: 1 })).join(""));
+      s += AR(310, 210, 380, 210, C.soft, 1.6) + E(450, 210, 50, 14, { fill: "#3f2a14", op: 0.8, stroke: C.ink, w: 1 }) + plantG(430, 200, 60, 1) + plantG(470, 200, 50, 0.9);
+      t.push([450, 246, "used as fertiliser", { size: 10.5 }], [210, 250, "warm, moist, plenty of oxygen", { size: 10.5, fill: C.soft }]);
+      m.push(["lid", 210, 30, "T"], ["air holes", 136, 110, "L"], ["garden waste", 240, 92, "R"], ["compost", 210, 206, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ biogas generator
+T.biogasGen = (() => {
+  const G = { gas: "methane" };
+  return {
+    w: 600, h: 250,
+    parts: { waste: "Animal dung and plant waste go in.", "anaerobic decay": "Microorganisms break it down with no oxygen.", methane: "Biogas, mostly methane, piped off as a fuel.", slurry: "The leftover slurry is used as fertiliser." },
+    facts: { methane: () => G.gas === "methane" },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(6, 150, 588, 94, { fill: SOIL, op: 0.25, stroke: "none", w: 0 });
+      s += part("waste", this.parts.waste, P("M40 120 L100 120 L100 160 L40 160 Z", { fill: "#78350f", op: 0.6, stroke: C.ink, w: 1.2 }) + P("M100 150 L180 190", { stroke: C.ink, w: 8, op: 0.5 }));
+      s += P("M180 120 Q300 70 420 120 L420 230 L180 230 Z", { fill: "#d6d3d1", stroke: C.ink, w: 1.6 });
+      s += part("anaerobic decay", this.parts["anaerobic decay"], P("M184 160 L416 160 L416 226 L184 226 Z", { fill: "#78350f", op: 0.55, stroke: "none", w: 0 }) + [[230, 190], [290, 200], [350, 186]].map(([x, y]) => bactG(x, y, "#f97316", 0.9, 0.9)).join("") + [[250, 140], [320, 130], [380, 144]].map(([x, y]) => E(x, y, 4, 4, { fill: WHITE, stroke: C.soft, w: 1 })).join(""));
+      s += part("methane", this.parts.methane, P("M300 92 L300 50 L520 50 L520 90", { stroke: C.ink, w: 6, op: 0.6 }) + R(500, 90, 40, 20, { fill: C.soft, stroke: C.ink, w: 1.2 }, 3) + P("M512 88 q8 -16 0 -30 q14 12 8 30 Z M528 88 q6 -12 0 -22 q10 8 6 22 Z", { fill: BLUE, op: 0.7, stroke: "none", w: 0 }));
+      s += part("slurry", this.parts.slurry, P("M420 210 L480 210 L480 230 L540 230", { stroke: C.ink, w: 8, op: 0.5 }) + E(560, 232, 26, 8, { fill: "#78350f", op: 0.6, stroke: C.ink, w: 1 }));
+      t.push([300, 216, "no oxygen", { size: 10, fill: WHITE }], [520, 128, "fuel for cooking", { size: 10 }]);
+      m.push(["waste", 70, 104, "T"], ["anaerobic decay", 300, 110, "T"], ["methane", 410, 36, "T"], ["slurry", 560, 214, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ environmental change and distribution (Higher)
+T.distributionChange = (() => {
+  const G = { factors: ["temperature", "water", "gases"] };
+  return {
+    w: 600, h: 250,
+    parts: { temperature: "As the climate warms, species move uphill or towards the poles.", "availability of water": "In a drought, wetland shrinks and species that need wet ground disappear.", "atmospheric gases": "Lichens that can't tolerate sulfur dioxide are absent near polluted cities." },
+    facts: { three: () => G.factors.length === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += panels3(230);
+      s += part("temperature", this.parts.temperature, P("M20 220 L102 60 L184 220 Z", { fill: "#a8a29e", op: 0.4, stroke: C.ink, w: 1.2 }) + P("M86 92 L102 60 L118 92 Z", { fill: WHITE, stroke: C.ink, w: 1 }) + P("M54 156 L150 156", { stroke: GREEN, w: 2, dash: "4 3" }) + P("M66 130 L138 130", { stroke: GREEN, w: 2.4 }) + AR(102, 150, 102, 134, GREEN, 1.4) + treeG(70, 156, 30, 9) + treeG(132, 156, 30, 9));
+      t.push([102, 212, "tree line moves uphill", { size: 10 }]);
+      s += part("availability of water", this.parts["availability of water"], E(300, 120, 70, 34, { fill: BLUE, op: 0.15, stroke: BLUE, w: 1.2, dash: "4 3" }) + E(300, 124, 34, 16, { fill: BLUE, op: 0.45, stroke: BLUE, w: 1.2 }) + flowerG(254, 120, 24, "#a855f7", 5) + P("M340 170 l6 -10 l6 10 l6 -10", { stroke: "#a16207", w: 1.4 }));
+      t.push([300, 212, "a drought shrinks the pond", { size: 10 }]);
+      let tree = R(494, 70, 12, 140, { fill: SOIL, op: 0.8, stroke: C.ink, w: 1 });
+      s += part("atmospheric gases", this.parts["atmospheric gases"], tree + [[488, 100], [510, 140], [488, 170]].map(([x, y]) => E(x, y, 10, 7, { fill: "#a3e635", op: 0.8, stroke: C.ink, w: 1 })).join("") + R(430, 40, 30, 50, { fill: "#57534e", stroke: C.ink, w: 1 }) + P("M444 40 q-6 -12 6 -20 q-4 -10 10 -12", { stroke: C.soft, w: 4, op: 0.6 }));
+      t.push([498, 212, "lichens: clean air only", { size: 10 }]);
+      m.push(["temperature", 102, 30, "T"], ["availability of water", 300, 30, "T"], ["atmospheric gases", 498, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ seasonal, geographic and human changes
+T.changeCauses = (() => {
+  const G = { kinds: 3 };
+  return {
+    w: 600, h: 240,
+    parts: { seasonal: "Changes with the seasons: geese arrive for the winter and leave in spring.", geographic: "Changes from place to place: cold north, warm south.", "human interaction": "Changes people cause, such as clearing forest for farmland." },
+    facts: { three: () => G.kinds === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += panels3(220);
+      s += part("seasonal", this.parts.seasonal, [[60, 90], [100, 100], [140, 86], [80, 124], [124, 120]].map(([x, y]) => birdG(x, y, 0.5)).join("") + E(70, 180, 14, 14, { fill: "none", stroke: C.ink, w: 1.4 }) + text(70, 181, "W", { size: 10, weight: 700 }) + AR(90, 180, 120, 180, C.soft, 1.2) + E(140, 180, 14, 14, { fill: "none", stroke: C.ink, w: 1.4 }) + text(140, 181, "S", { size: 10, weight: 700 }));
+      s += part("geographic", this.parts.geographic, R(250, 50, 100, 50, { fill: "#bfdbfe", op: 0.6, stroke: C.ink, w: 1 }) + R(250, 100, 100, 50, { fill: "#bbf7d0", op: 0.6, stroke: C.ink, w: 1 }) + R(250, 150, 100, 50, { fill: "#fde68a", op: 0.6, stroke: C.ink, w: 1 }));
+      t.push([300, 75, "cold", { size: 10 }], [300, 125, "mild", { size: 10 }], [300, 175, "warm", { size: 10 }]);
+      s += part("human interaction", this.parts["human interaction"], treeG(440, 180, 90, 26) + [480, 510, 540].map((x) => R(x, 170, 22, 10, { fill: SOIL, op: 0.8, stroke: C.ink, w: 1 }, 2)).join("") + R(430, 186, 140, 16, { fill: "#ca8a04", op: 0.4, stroke: "none", w: 0 }));
+      t.push([498, 214, "forest cleared for crops", { size: 10 }]);
+      m.push(["seasonal", 102, 30, "T"], ["geographic", 300, 30, "T"], ["human interaction", 498, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
 export const ANATOMY = T;
 function anatomyDraw(spec, W, narrow) {
   const tpl = T[spec.template];

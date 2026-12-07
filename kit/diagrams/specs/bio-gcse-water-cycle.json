@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-water-cycle",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The carbon and water cycles",
+ "title": "The water cycle",
+ "caption": "Water evaporates from the sea and transpires from plants, condenses into clouds, falls as precipitation on land, and flows in rivers back to the sea, providing fresh water on the way.",
+ "alt": "The sun over the sea with wavy lines of rising vapour; clouds; rain falling on hills; a tree with vapour rising from its leaves; a river running to the sea past a rabbit.",
+ "description": [
+  "Evaporation.",
+  "Condensation.",
+  "Precipitation.",
+  "Transpiration.",
+  "Fresh water on land."
+ ],
+ "template": "waterCycle",
+ "labels": [
+  "evaporation",
+  "condensation",
+  "precipitation",
+  "transpiration",
+  "fresh water"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "four",
+   "text": "four processes"
+  }
+ ]
+}

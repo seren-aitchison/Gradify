@@ -1799,6 +1799,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - COM-B: A model in which behaviour depends on capability, opportunity and motivation (https://getgradify.com/terms/com-b/)
 - Command word: The instruction word in a question that tells you what kind of answer is needed (https://getgradify.com/terms/command-word/)
 - Commensalism: A relationship in which one benefits and the other is unaffected (https://getgradify.com/terms/commensalism/)
+- Community: All the populations of different species living in a habitat (https://getgradify.com/terms/community/)
 - Compartment syndrome: Raised pressure in a closed fascial compartment that compromises tissue perfusion (https://getgradify.com/terms/compartment-syndrome/)
 - Compensation: The secondary respiratory or renal change that moves pH back towards normal after a primary disturbance (https://getgradify.com/terms/compensation/)
 - Complementarity: Bohr's idea that wave and particle aspects are both needed but can't be observed simultaneously in one experiment. (https://getgradify.com/terms/complementarity/)

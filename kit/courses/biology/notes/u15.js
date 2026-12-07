@@ -5360,6 +5360,510 @@ SRC: AQA, GCSE Biology (8461) Required practical handbook, "Decay": lipase as a 
 SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": lipases break down lipids into fatty acids | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperatures outside the optimal range affect the active site, and enzymes can denature | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 
+## Ecosystems and interdependence
+TIER: AI-checked
+S: A wood, a pond or a rock pool is full of organisms that depend on each other and on their surroundings. This lesson sets out the levels of organisation in ecology, from one organism to a whole ecosystem, what plants and animals compete for, and why removing one species can change a whole community.
+LV: GCSE · Foundation and Higher
+O: Describe how ecologists group living things, from a single organism up to a whole ecosystem
+O: Describe what plants and animals compete for, and suggest the factors organisms compete for in a given habitat
+O: Explain interdependence and what makes a community stable
+REQ: aqa-gcse-biology:4.7.1.1.a @1,3
+REQ: aqa-gcse-biology:4.7.1.1.c @1
+REQ: aqa-gcse-biology:4.7.1.1.d @1
+REQ: aqa-gcse-biology:4.7.1.1.b @2
+REQ: aqa-gcse-biology:4.7.1.1.e @2
+REQ: aqa-gcse-biology:4.7.1.1.f @3
+REQ: aqa-gcse-biology:4.7.1.1.g @3
+PRE: Photosynthesis
+H: From individual to ecosystem @1
+HOOK: When wolves were brought back to Yellowstone National Park in 1995, the rivers changed course. Wolves ate elk, so the elk stopped stripping riverside trees, the trees grew back, and their roots steadied the banks. One species reshaped a landscape.
+P: Ecologists study life at several levels:
+- An **individual**: one organism, such as a single rabbit.
+- A **population**: all the organisms of **one species** living in an area, such as all the rabbits in a field.
+- A **community**: all the **populations** of different species living in the same **habitat**.
+- An **ecosystem**: a community of living organisms (**biotic**) interacting with its **non-living** (**abiotic**) surroundings, such as light, water, soil and air.
+D: bio-gcse-eco-levels
+P: To survive and reproduce, every organism needs **materials** from its surroundings (such as water, oxygen, carbon dioxide and mineral ions) and from the **other living organisms** around it (such as food). Each species is **adapted** to the **conditions** of the place where it lives, which is why each habitat has its own community.
+!: "A population is all the living things in an area." A population is one species only; all the species together make a community.
+M1@1: What is a community? | All the populations living in one habitat | All the organisms of one species | The living and non-living parts together | One organism and where it lives | A community is all the populations of different species in a habitat; adding the abiotic parts makes an ecosystem.
+MATCH1@1: Match each term to its meaning. | Population = All the organisms of one species in an area ; Community = All the populations in a habitat ; Ecosystem = A community and its non-living environment ; Habitat = The place where an organism lives | Each level contains the one before it.
+K: **Individual** → **population** (one species) → **community** (all species) → **ecosystem** (community + **abiotic** surroundings). Organisms need materials from their **surroundings** and from **other organisms**.
+H: Competition @2
+P: Resources are limited, so organisms **compete** for them. Organisms that compete better are more likely to survive and reproduce.
+- **Plants** compete for **light**, **space**, soil **water** and **mineral ions**.
+- **Animals** compete for **food**, **mates** and **territory**.
+D: bio-gcse-competition-for
+P: Competition can be between members of the **same species** (for example, two oak seedlings) or between **different species** (for example, foxes and owls both eating mice).
+X: In a wood, bluebells flower in early spring. Suggest which resource they avoid competing for by doing this.
+> In early spring, the trees above haven't yet grown their leaves.
+> So the forest floor gets plenty of light.
+> By flowering early, bluebells avoid competing with the trees for light.
+M2@2: Which resource do animals compete for, but plants do not? | Mates | Water | Space | Mineral ions | Plants reproduce using pollen and seeds, so they don't compete for mates the way animals do.
+SA3@2: Suggest three factors that young trees growing close together in a forest compete for. | Light, because taller trees shade the smaller ones. Water from the soil. Mineral ions from the soil, and also space for their roots and branches. | Light ; Water ; Mineral ions or space
+K: **Plants**: **light**, **space**, **water**, **mineral ions**. **Animals**: **food**, **mates**, **territory**.
+H: Interdependence and stability @3
+P: Within a community, species **rely on one another** for things such as **food**, **shelter**, **pollination** and **seed dispersal**. This is called **interdependence**. Removing one species can affect the **whole community**.
+- If bees disappear, many flowering plants aren't pollinated and make fewer seeds, so animals that eat the seeds or fruit go hungry.
+D: bio-gcse-interdependence
+P: In a **stable community**, populations and the conditions around them are **in balance**, so population sizes stay roughly constant. Old woodlands and coral reefs are examples.
+P: In the exam you may need to **extract** data from **charts**, **graphs** or **tables** about how organisms in a community interact, and then **interpret** it: for example, a graph showing how the number of one species changes when another is removed.
+!: "If a predator is removed, its prey will just increase and everything else stays the same." Changes spread: more prey eat more of their food, which affects other species too.
+M3@3: Foxes are removed from an island where they ate rabbits. What is the most likely first effect? | The number of rabbits increases | The number of rabbits falls | The amount of grass increases | Nothing changes at all | With no predators, more rabbits survive, so the population rises; then grass may decrease.
+K: **Interdependence**: species depend on each other for **food**, **shelter**, **pollination** and **seed dispersal**; removing one affects the **whole community**. A **stable community**: species and factors **in balance**, population sizes roughly **constant**.
+EXAM3#biology-u15-89-e1@1: Describe the difference between a population, a community and an ecosystem. | 3 | A population is all the organisms of one species living in an area. A community is all the populations of different species living in that habitat. An ecosystem is a community interacting with the non-living parts of its environment. | Population: one species in an area ; Community: all the populations of different species ; Ecosystem: community plus non-living (abiotic) parts | Saying a population includes several species ; Confusing community and ecosystem ; Leaving out the abiotic parts |  | One mark for each correctly defined term.
+EXAM3#biology-u15-89-e2@3: Explain what would happen in a meadow community if a disease killed most of the bees. | 3 | Bees pollinate many flowering plants, so fewer flowers would be pollinated and fewer seeds and fruit would form. So there would be fewer new plants, and animals that eat the seeds, fruit or plants would have less food, so their numbers could fall. | Bees pollinate flowering plants ; Fewer seeds or fruit are made ; → So animals depending on those plants have less food and decrease | Saying plants would grow better ; Only saying 'the food chain is affected' ; Missing the role of pollination |  | Credit any valid chain of effects that shows interdependence.
+EV: established | Ecological communities are structured by competition, predation and mutualisms such as pollination and seed dispersal; removing key species can cause cascading effects.
+EV: established | The reintroduction of grey wolves to Yellowstone in 1995 is widely cited as an example of a trophic cascade, though the size of its effects on vegetation is still debated.
+T: Population | All the organisms of one species living in an area
+T: Community | All the populations of different species living in a habitat
+T: Ecosystem | The interaction of a community with the non-living parts of its environment
+T: Interdependence | The way species in a community depend on each other
+T: Stable community | A community whose population sizes stay roughly constant
+Q: What is a population? | All the organisms of one species living in an area.
+Q: What makes an ecosystem different from a community? | An ecosystem includes the non-living (abiotic) parts.
+Q: What do plants compete for? | Light, space, water and mineral ions.
+Q: What do animals compete for? | Food, mates and territory.
+Q: Give three ways species depend on each other. | Food, shelter, pollination and seed dispersal (any three).
+Q: What is a stable community? | One where populations and conditions are balanced, so population sizes stay roughly constant.
+SUM: Individual, population, community, ecosystem: each level contains the last.
+SUM: An ecosystem is a community interacting with its abiotic surroundings.
+SUM: Plants compete for light, space, water and mineral ions; animals for food, mates and territory.
+SUM: Species depend on each other: interdependence.
+SUM: In a stable community, population sizes stay roughly constant.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.1.1 "Communities" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 45.6 "Community Ecology": competition, predation and keystone species | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/45-6-community-ecology
+SRC: OpenStax, Biology 2e, section 46.1 "Ecology of Ecosystems" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems
+
+## Abiotic and biotic factors
+TIER: AI-checked
+S: Whether a species thrives in a place depends on non-living conditions such as light and temperature, and on living things such as food, predators and disease. This lesson lists these factors and shows how to explain what happens to a community when one of them changes.
+LV: GCSE · Foundation and Higher
+O: Name the abiotic factors that can affect a community
+O: Name the biotic factors that can affect a community
+O: Explain, using data, how a change in an abiotic or biotic factor would affect a community
+REQ: aqa-gcse-biology:4.7.1.2.b @1
+REQ: aqa-gcse-biology:4.7.1.3.b @2
+REQ: aqa-gcse-biology:4.7.1.2.a @3
+REQ: aqa-gcse-biology:4.7.1.2.c @3
+REQ: aqa-gcse-biology:4.7.1.3.a @3
+REQ: aqa-gcse-biology:4.7.1.3.c @3
+PRE: Ecosystems and interdependence
+H: Abiotic factors @1
+HOOK: Red squirrels once lived all over Britain. Since grey squirrels arrived from North America in the 1870s, red squirrels have vanished from most of England. The weather didn't change; a new species did.
+P: **Abiotic** factors are the **non-living** parts of the environment. Those that can affect a community are:
+- how bright it is (**light intensity**), which plants need for photosynthesis;
+- **temperature**;
+- how wet the soil and air are (**moisture levels**);
+- the **soil pH**, and the minerals the soil contains;
+- the **wind**: how strong it is and which way it blows;
+- the amount of **carbon dioxide**, which plants use;
+- **oxygen levels** in water, which matter to aquatic animals.
+D: bio-gcse-abiotic-factors
+P: For example, few plants grow on a dark forest floor; fish die in water with too little oxygen; acidic soils suit heather but not most crops.
+M1@1: Which is an abiotic factor? | Soil pH | A new predator | Availability of food | A new pathogen | Abiotic factors are non-living: soil pH is a chemical property of the soil.
+K: **Abiotic** (non-living): **light intensity**, **temperature**, **moisture**, **soil pH and minerals**, **wind**, **carbon dioxide** (plants), **oxygen** (aquatic animals).
+H: Biotic factors @2
+P: **Biotic** factors are the **living** parts of the environment. They include:
+- the **availability of food**;
+- the arrival of **new predators**;
+- **new pathogens** (disease-causing organisms);
+- one species **outcompeting** another, so that the numbers left are too few to breed successfully.
+D: bio-gcse-biotic-factors
+P: When **new predators** arrive, prey numbers fall; then the predators' own numbers depend on how many **prey** are left, so the two populations rise and fall together.
+D: bio-gcse-predator-prey
+P: The red squirrel is an example of the last one. Grey squirrels are bigger, eat a wider range of food, and carry a virus (squirrelpox) that kills red squirrels but not greys. So grey squirrels outcompete red squirrels.
+MATCH2@2: Sort each factor as abiotic or biotic. | Temperature = Abiotic ; A new disease = Biotic ; Oxygen in a pond = Abiotic ; Availability of food = Biotic | Abiotic factors are non-living; biotic factors involve living organisms.
+M2@2: Grey squirrels outcompete red squirrels. What does this mean? | Greys get more of the resources, so reds decline | Greys hunt down and eat the red squirrels | Reds and greys interbreed to form hybrids | Reds choose to move away to new habitats | Competing better for food and space means greys survive and breed, while red numbers fall.
+K: **Biotic** (living): **food availability**, **new predators**, **new pathogens**, being **outcompeted** until too few are left to breed.
+H: Explaining a change @3
+P: To explain how a change affects a community, follow it step by step: what does the change do directly, which organisms does that affect, and what happens to the species that depend on them?
+X: A fertiliser runs into a pond, and the oxygen level in the water falls.
+> Oxygen is an abiotic factor needed by aquatic animals for respiration.
+> Fish and other animals that need lots of oxygen die or leave.
+> Animals that ate those fish (such as herons) lose food, so their numbers may fall.
+> A few organisms that tolerate low oxygen, such as some worms, may increase.
+P: In the exam you may be given **charts, graphs or tables**. Read the axes carefully, describe the pattern with numbers from the data, then explain it using the factor that changed.
+NUM3@3: The number of red squirrels in a forest fell from 400 to 60 after grey squirrels arrived. Calculate the percentage decrease. | 85 | 0 | % | decrease = 400 − 60 = 340; percentage = 340 ÷ 400 × 100 = 85.
+SA3@3: A hot, dry summer lowers the water level in a river. Suggest how this might affect the fish in the river. | Less water means warmer water, which holds less dissolved oxygen. Fish need oxygen to respire, so some may die. There is also less space, so competition for food and space increases. | Warmer water holds less oxygen ; Fish need oxygen to respire, so some die ; Less space increases competition
+K: Explain a change in steps: the **factor** → its **direct effect** → effects on **other species**. Use numbers from **charts, graphs and tables**.
+EXAM3#biology-u15-90-e1@3: Explain how a new pathogen could affect a population of rabbits and the foxes that eat them. | 3 | The pathogen causes a disease that kills many rabbits, so the rabbit population falls. The foxes then have less food. So fewer foxes survive and breed, and the fox population falls. | The disease kills rabbits, so the rabbit population falls ; Foxes have less food ; → So the fox population falls | Saying the foxes catch the disease ; Saying the rabbits increase ; No link between rabbits and foxes |  | Accept the idea that some rabbits may be resistant and survive.
+EXAM2#biology-u15-90-e2@1: Give two abiotic factors that affect plants but are not listed as affecting aquatic animals. | 2 | Carbon dioxide level, needed for photosynthesis. Light intensity, also needed for photosynthesis. | Carbon dioxide level ; Light intensity | Giving a biotic factor ; Giving oxygen level ; Giving the same factor twice |  | Accept soil pH or mineral content, or wind, as the second factor.
+EV: established | Grey squirrels, introduced to Britain from the 1870s, have replaced red squirrels across most of England through competition and squirrelpox virus.
+EV: established | Low dissolved oxygen (hypoxia), often from nutrient pollution, reduces fish survival and changes aquatic communities.
+T: Abiotic factor | A non-living factor, such as light or temperature
+T: Biotic factor | A living factor, such as food, predators or disease
+T: Pathogen | A microorganism that causes disease
+T: Outcompete | To get more of the resources than another species
+Q: Name four abiotic factors. | Any four of: light intensity, temperature, moisture, soil pH and minerals, wind, carbon dioxide, oxygen.
+Q: Which abiotic factor matters for aquatic animals? | Oxygen level in the water.
+Q: Name four biotic factors. | Food availability, new predators, new pathogens, being outcompeted.
+Q: Why have red squirrels declined in Britain? | Grey squirrels outcompete them and carry a virus that kills them.
+Q: Why would fish die if a pond's oxygen fell? | They need oxygen for respiration.
+Q: How should you explain a change in a community? | Step by step: the factor, its direct effect, then effects on other species.
+SUM: Abiotic factors are non-living: light, temperature, moisture, soil, wind, carbon dioxide and oxygen.
+SUM: Biotic factors are living: food, predators, pathogens and competition.
+SUM: Being outcompeted can leave too few individuals to breed.
+SUM: Explain changes step by step, through the species that depend on each other.
+SUM: Use numbers from charts, graphs and tables when explaining a change.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.7.1.2 "Abiotic factors" and 4.7.1.3 "Biotic factors" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: The Wildlife Trusts, "Red squirrel" | secondary | 2026-12-06 | https://www.wildlifetrusts.org/wildlife-explorer/mammals/red-squirrel
+SRC: OpenStax, Biology 2e, section 44.2 "Biogeography": abiotic factors influencing distribution | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/44-2-biogeography
+
+## Adaptations
+TIER: AI-checked
+S: Polar bears, cacti and bacteria in boiling vents all survive where most life can't. This lesson explains the three kinds of adaptation, structural, behavioural and functional, works through how desert plants and animals survive, and introduces extremophiles.
+LV: GCSE · Foundation and Higher
+O: Describe adaptations as structural, behavioural or functional
+O: Explain how organisms are adapted to the conditions where they live
+O: Describe extremophiles and the extreme conditions they live in
+REQ: aqa-gcse-biology:4.7.1.4.b @1
+REQ: aqa-gcse-biology:4.7.1.4.a @2
+REQ: aqa-gcse-biology:4.7.1.4.c @3
+PRE: Abiotic and biotic factors
+H: Three kinds of adaptation @1
+HOOK: A camel can go a week without drinking, then drink over 100 litres in a few minutes. Most mammals would die from either.
+P: **Adaptations** are features that help an organism **survive** in the conditions where it normally lives. They come about by natural selection over many generations. There are three kinds:
+- **Structural**: features of the body's shape or structure. A polar bear has thick fur, a thick layer of fat and small ears to keep heat in.
+- **Behavioural**: the way an organism **acts**. Swallows **migrate** south to warmer places in winter; desert animals stay underground in the heat of the day.
+- **Functional**: processes inside the body, such as metabolism or reproduction. A camel produces very concentrated urine, so it loses little water; some desert plants open their stomata only at night.
+D: bio-gcse-adaptation-types
+!: "An animal adapts during its life by deciding to change." Adaptations are inherited features that evolved over many generations by natural selection.
+MATCH1@1: Match each adaptation to its type. | Thick fur on a polar bear = Structural ; Birds migrating for winter = Behavioural ; A camel making concentrated urine = Functional ; Hibernating through winter = Behavioural | Structural is body form, behavioural is what it does, functional is how its body works inside.
+M1@1: Which is a functional adaptation? | Producing very concentrated urine | Having small ears | Migrating to warmer places | Hunting at night | Functional adaptations are about processes inside the body, such as water balance.
+K: **Adaptations** help organisms **survive** in their normal conditions. **Structural** (body features), **behavioural** (actions), **functional** (body processes).
+H: Explaining adaptations @2
+P: To explain an adaptation, name the feature **and** say how it helps the organism survive the conditions. Think about which resource is scarce or which condition is harsh.
+P: **Desert plants**, such as cacti, must save water:
+- **Spines** instead of broad leaves, so there's less surface for water to evaporate from, and animals are put off eating them.
+- A **swollen stem** stores water and is green, so it can photosynthesise.
+- A **thick waxy cuticle** reduces water loss.
+- **Long, spreading roots** collect water from a wide or deep area after rain.
+D: bio-gcse-desert-adaptations
+P: **Arctic animals** must keep warm: thick fur and fat insulate; small ears and a compact body give a **small surface area to volume ratio**, so less heat is lost. White fur camouflages them against snow.
+X: Explain how the small ears of an Arctic fox help it survive.
+> The Arctic is very cold, so keeping warm is the main problem.
+> Small ears have a small surface area.
+> Less heat is lost from them, so the fox stays warm and uses less energy.
+M2@2: Why do cacti have spines instead of broad leaves? | To reduce water loss | To absorb more light | To store more water | To take in more carbon dioxide | Spines have a tiny surface area, so less water evaporates; they also deter animals.
+SA3@2: Suggest how a polar bear is adapted to live in the Arctic. | Thick white fur and a thick layer of fat insulate it, so it keeps warm. Small ears give a small surface area, so less heat is lost. White fur camouflages it against snow, helping it hunt. | Thick fur and fat insulate ; Small ears reduce heat loss ; White fur gives camouflage
+K: Explain an adaptation as **feature + how it helps survival**. Desert plants: **spines**, **swollen stems**, **waxy cuticle**, **long roots**. Arctic animals: **insulation**, **small surface area**, **camouflage**.
+H: Extremophiles @3
+P: Some organisms live in **extreme** environments: very **high temperature**, very high **pressure**, or very high **salt concentration**. They are called **extremophiles**.
+- **Bacteria** living around **deep sea vents** are extremophiles: the water there can be over 300 °C, at enormous pressure, in total darkness.
+- Other extremophiles live in a hot spring, a salt lake, or acid water.
+P: Their **enzymes** and cell membranes are adapted to keep working where other organisms' enzymes would be **denatured**. Many extremophiles belong to the archaea.
+D: bio-gcse-extremophiles
+M3@3: What is an extremophile? | An organism living in extreme conditions | An animal that moves to escape the cold | An organism found only in deserts | A bacterium that causes disease | Extremophiles survive very high temperature, pressure or salt concentration.
+K: **Extremophiles** live in **extreme** conditions: high **temperature**, **pressure** or **salt**. E.g. **bacteria** at **deep sea vents**. Their enzymes don't denature in these conditions.
+EXAM3#biology-u15-91-e1@2: Explain how a cactus is adapted to survive in a desert. | 3 | It has spines instead of leaves, so it has a small surface area and loses less water. Its swollen stem stores water for when there is no rain. Its long roots spread out to absorb as much water as possible when it does rain. | Spines reduce the surface area, so less water is lost ; Swollen stem stores water ; Long or spreading roots collect water | Saying spines are used to absorb water ; Listing features with no explanation ; Saying cacti need no water |  | Each mark needs the feature and how it helps.
+EXAM2#biology-u15-91-e2@3: Suggest why bacteria found in deep sea vents cannot survive at normal temperatures, and give the name for organisms like them. | 2 | Their enzymes are adapted to work at very high temperatures and pressure, so at normal temperatures they work too slowly to keep the bacteria alive. Organisms like this are called extremophiles. | Enzymes adapted to high temperature, so too slow at normal temperatures ; Extremophiles | Saying the bacteria would be denatured at normal temperatures ; Calling them pathogens ; Giving no name |  | Accept any reasonable suggestion linked to their enzymes or membranes.
+EV: established | Hydrothermal vent microorganisms include hyperthermophiles, some growing above 100 °C; their proteins and membranes are adapted to high temperature and pressure.
+EV: established | Camels conserve water through concentrated urine, dry faeces and tolerating a wide body-temperature range.
+T: Adaptation | A feature that helps an organism survive in its normal conditions
+T: Structural adaptation | A feature of an organism's body shape or structure
+T: Behavioural adaptation | A way an organism acts that helps it survive
+T: Functional adaptation | A process inside the body that helps an organism survive
+T: Extremophile | An organism that lives in extreme conditions
+Q: Name the three types of adaptation. | Structural, behavioural and functional.
+Q: Give a behavioural adaptation. | Migration, hibernation, or staying underground in the heat.
+Q: Why do cacti have a waxy cuticle? | To reduce water loss.
+Q: Why do Arctic animals have small ears? | Smaller surface area, so less heat is lost.
+Q: What is an extremophile? | An organism that lives in extreme conditions of temperature, pressure or salt.
+Q: Give an example of an extremophile. | Bacteria living in deep sea vents.
+SUM: Adaptations help organisms survive the conditions where they live.
+SUM: They can be structural, behavioural or functional.
+SUM: Desert plants reduce water loss and store water; Arctic animals reduce heat loss.
+SUM: Explain each adaptation by linking the feature to survival.
+SUM: Extremophiles, such as deep sea vent bacteria, live in extreme conditions.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.1.4 "Adaptations" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 22.1 "Prokaryotic Diversity": extremophiles | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity
+SRC: OpenStax, Biology 2e, section 44.3 "Terrestrial Biomes": adaptations of desert and tundra organisms | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/44-3-terrestrial-biomes
+
+## Food chains and predator–prey cycles
+TIER: AI-checked
+S: Every food chain starts with something that photosynthesises. This lesson covers producers and consumers, why predator and prey numbers rise and fall in cycles, and the simple statistics ecologists use when they count organisms with quadrats.
+LV: GCSE · Foundation and Higher
+O: Describe food chains, from producers to tertiary consumers, and the role of photosynthetic organisms
+O: Interpret graphs of predator and prey numbers rising and falling in cycles
+O: Use mean, median and mode when measuring the abundance of organisms
+REQ: aqa-gcse-biology:4.7.2.1.a @1
+REQ: aqa-gcse-biology:4.7.2.1.b @1
+REQ: aqa-gcse-biology:4.7.2.1.e @1
+REQ: aqa-gcse-biology:4.7.2.1.f @2
+REQ: aqa-gcse-biology:4.7.2.1.g @2
+REQ: aqa-gcse-biology:4.7.2.1.c @3
+REQ: aqa-gcse-biology:4.7.2.1.d @3
+PRE: Ecosystems and interdependence
+PRE: Photosynthesis
+H: Producers and consumers @1
+HOOK: The Hudson's Bay Company kept records of lynx and hare furs bought from trappers for nearly a century. The numbers rose and fell in a regular rhythm, about every ten years, and the lynx peaks always came just after the hare peaks.
+P: **Photosynthetic organisms**, such as green plants and algae, are the **producers** of **biomass** for almost all life on Earth. They use light energy to make glucose, and from it build all their other molecules.
+P: A **food chain** shows **feeding relationships**: what eats what.
+- Every food chain **begins with a producer**, which makes its own food: usually a **green plant** or **alga**, making **glucose** by **photosynthesis**.
+- **Primary consumers** eat the producer.
+- **Secondary consumers** eat the primary consumers.
+- **Tertiary consumers** eat the secondary consumers.
+P: The arrows point **from** the food **to** the organism that eats it: they show the direction that biomass and energy move.
+D: bio-gcse-food-chain-g
+!: "The arrow in a food chain means 'eats'." The arrow means 'is eaten by': it points towards the consumer, showing where the energy goes.
+SEQ1@1: Put this food chain in order, starting with the producer. | Seaweed ; Periwinkle snail ; Crab ; Seagull | The producer comes first, then primary, secondary and tertiary consumers.
+M1@1: In the chain grass → rabbit → fox → eagle, what is the fox? | A secondary consumer | A primary consumer | A producer | A tertiary consumer | The fox eats the rabbit, which is the primary consumer, so the fox is a secondary consumer.
+K: **Producers** (plants, algae) make **glucose** by **photosynthesis** and produce **biomass** for life on Earth. **Food chains**: producer → **primary** → **secondary** → **tertiary consumer**; arrows show where energy goes.
+H: Predators and prey @2
+P: **Predators** are consumers that hunt and **kill** other animals for food; the animals they catch are their **prey**.
+P: In a stable community, predator and prey populations go up and down in **cycles**:
+- When there are lots of prey, predators have plenty of food, so more survive and breed: **predator numbers rise**.
+- More predators eat more prey, so **prey numbers fall**.
+- With less food, fewer predators survive: **predator numbers fall**.
+- With fewer predators, more prey survive and breed: **prey numbers rise** again.
+P: On a graph, the predator peak comes **a little after** the prey peak, because it takes time for predators to breed. There are usually fewer predators than prey.
+D: bio-gcse-predator-prey
+M2@2: On a predator–prey graph, why does the predator peak come after the prey peak? | Predators take time to breed | Predators eat only the old prey | Prey breed more slowly | Predators hibernate each winter | Predator numbers only rise once their young are born, which takes time after food becomes plentiful.
+SA3@2: Explain why the number of lynx falls soon after the number of hares falls. | Lynx eat hares. When there are fewer hares, the lynx have less food. So fewer lynx survive and fewer young are born, and the lynx population falls. | Lynx depend on hares for food ; Less food, so fewer survive ; Fewer young are born, so numbers fall
+K: **Predators** kill and eat **prey**. Their numbers **rise and fall in cycles**; the **predator peak lags** behind the prey peak.
+H: Counting organisms @3
+P: Ecologists measure the **distribution** and **abundance** of species using **quadrats** (square frames placed at random) and **transects** (a line along which quadrats are placed). The required practical on sampling shows how.
+P: When you count organisms in several quadrats, summarise the results:
+- **Mean**: add all the values and divide by how many there are.
+- **Median**: the middle value when the values are put in order.
+- **Mode**: the value that occurs most often.
+D: bio-gcse-quadrat-averages
+X: Five quadrats contain 3, 5, 2, 5 and 10 daisies.
+> Total = 3 + 5 + 2 + 5 + 10 = 25, so mean = 25 ÷ 5 = 5 daisies per quadrat.
+> In order: 2, 3, 5, 5, 10, so the median is 5.
+> The value 5 appears twice, so the mode is 5.
+P: The mean here is an **arithmetic** mean. To see the **relationship** between abundance and another factor, **plot** your results: **draw** a graph, **selecting** a **scale** for each of the **axes** so the points fill more than half the grid, and label each axis with what it shows and the units.
+NUM3@3: Six quadrats contain 4, 7, 2, 9, 4 and 10 buttercups. Calculate the mean number per quadrat. | 6 | 0 | buttercups | total = 4 + 7 + 2 + 9 + 4 + 10 = 36; mean = 36 ÷ 6 = 6.
+M3@3: The counts in five quadrats are 1, 3, 3, 4 and 9. What is the median? | 3 | 4 | 9 | 1 | Put the values in order; the middle value is 3.
+K: **Quadrats** and **transects** measure **distribution** and **abundance**. **Mean** = total ÷ number; **median** = middle value; **mode** = most common. Choose sensible **scales** for graphs.
+EXAM3#biology-u15-92-e1@1: Describe the feeding relationships in the food chain: algae → water flea → minnow → pike. | 3 | The algae are the producers: they make glucose by photosynthesis. Water fleas are primary consumers that eat the algae. Minnows are secondary consumers that eat the water fleas, and pike are tertiary consumers that eat the minnows. | Algae are producers that photosynthesise ; Water fleas are primary consumers ; Minnows are secondary and pike tertiary consumers | Saying the pike is a producer ; Reversing the direction of the arrows ; Calling algae consumers |  | One mark for each correctly identified level.
+EXAM4#biology-u15-92-e2@2: Explain the pattern of predator and prey numbers in a stable community. | 4 | When prey numbers are high, predators have plenty of food, so more survive and breed and their numbers rise. More predators eat more prey, so prey numbers fall. With less food, predator numbers then fall. With fewer predators, prey numbers rise again, so both rise and fall in cycles, with predators lagging behind prey. | More prey means more food, so predators increase ; More predators eat more prey, so prey decrease ; Less food, so predators decrease ; → So numbers rise and fall in cycles, with predators lagging behind | Saying both always rise together ; Saying predators eat all the prey ; No link between the two populations |  | The final mark needs the cyclical pattern and the lag.
+EV: established | Snowshoe hare and Canada lynx populations show roughly ten-year cycles, recorded in Hudson's Bay Company fur records from the 19th and early 20th centuries.
+EV: established | Almost all biomass in ecosystems originates from photosynthesis by plants, algae and cyanobacteria.
+T: Producer | An organism that makes its own food by photosynthesis
+T: Consumer | An organism that gets its food by eating other organisms
+T: Predator | An animal that kills and eats other animals
+T: Prey | An animal that is killed and eaten by a predator
+T: Median | The middle value when data are arranged in order
+Q: What does every food chain begin with? | A producer, usually a green plant or alga.
+Q: What is a secondary consumer? | An organism that eats primary consumers.
+Q: Which way do the arrows in a food chain point? | From the food to the organism that eats it.
+Q: Why does the predator peak lag behind the prey peak? | Predators take time to breed after food increases.
+Q: How do you calculate a mean? | Add all the values and divide by how many there are.
+Q: What is the mode? | The value that occurs most often.
+SUM: Photosynthetic organisms produce the biomass for almost all life.
+SUM: Food chains start with a producer, then primary, secondary and tertiary consumers.
+SUM: Predators kill and eat prey; their numbers rise and fall in cycles.
+SUM: Predator peaks come after prey peaks.
+SUM: Mean, median and mode summarise counts from quadrats.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.1 "Levels of organisation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 45.6 "Community Ecology": predator–prey cycles in lynx and hare | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/45-6-community-ecology
+SRC: OpenStax, Biology 2e, section 46.1 "Ecology of Ecosystems": food chains and trophic levels | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems
+
+## The carbon and water cycles
+TIER: AI-checked
+S: The carbon in your body may once have been in a dinosaur, and the water you drink has fallen as rain countless times. This lesson explains how materials cycle through living and non-living parts of ecosystems, focusing on the carbon cycle, the water cycle and the role of microorganisms.
+LV: GCSE · Foundation and Higher
+O: Explain why materials must be recycled in ecosystems
+O: Describe the carbon cycle and the water cycle and explain why they matter to living organisms
+O: Explain the role of microorganisms in returning carbon and mineral ions
+REQ: aqa-gcse-biology:4.7.2.2.a @1,2
+REQ: aqa-gcse-biology:4.7.2.2.b @1
+REQ: aqa-gcse-biology:4.7.2.2.c @2
+REQ: aqa-gcse-biology:4.7.2.2.d @2
+REQ: aqa-gcse-biology:4.7.2.2.e @3
+PRE: Food chains and predator–prey cycles
+PRE: Aerobic and anaerobic respiration
+H: Nothing is wasted @1
+HOOK: The Earth gets almost no new carbon, nitrogen or water from space. For four billion years, life has been built from the same atoms, used over and over again.
+P: **Many different materials** cycle through the **living** (biotic) and **non-living** (abiotic) parts of an ecosystem: carbon, water, nitrogen and mineral ions among them.
+P: All the materials in the living world are **recycled**. When organisms die, or produce waste, the materials in them are broken down and released, so they can be used to build **new organisms**. Without recycling, the raw materials for life would run out.
+M1@1: Why must materials be recycled in ecosystems? | So they can build new organisms | Because new atoms keep arriving | So that organisms never die | Because decay destroys atoms | The supply of materials is fixed, so they must be reused to build future organisms.
+K: Materials **cycle** through **biotic** and **abiotic** parts of ecosystems. Everything is **recycled** to provide **building blocks** for future organisms.
+H: The carbon and water cycles @2
+P: In **the carbon cycle**, carbon in living things goes back into the air as **carbon dioxide**, ready for plants to take in during **photosynthesis**:
+- **Photosynthesis**: plants and algae take carbon dioxide from the air and make glucose. This is the main way carbon enters living things.
+- **Feeding**: animals eat plants, so carbon passes along food chains in carbohydrates, fats and proteins.
+- **Respiration**: plants, animals and microorganisms release carbon dioxide back into the air.
+- **Decay**: when organisms die, microorganisms feed on them and respire, returning carbon dioxide to the air.
+- **Combustion**: burning wood and **fossil fuels** (coal, oil and gas, formed from remains buried millions of years ago) releases carbon dioxide.
+D: bio-gcse-carbon-cycle
+P: **The water cycle** gives land plants and animals the **fresh water** they need; the water then drains back to the sea:
+- The sun heats the sea, and water **evaporates**.
+- Plants release water vapour from their leaves by **transpiration**.
+- Water vapour cools and **condenses** to form clouds.
+- Water falls as **precipitation** (rain, snow or hail) onto land, where living things use it, then runs into rivers and the sea.
+- Water is **continuously evaporated and precipitated**.
+D: bio-gcse-water-cycle
+!: "Plants make carbon dioxide only at night." Plants respire all the time; in daylight photosynthesis usually takes in more carbon dioxide than respiration gives out.
+M2@2: Which process removes carbon dioxide from the air? | Photosynthesis | Respiration | Combustion | Decay | Photosynthesis takes in carbon dioxide; the other three release it.
+SEQ2@2: Put the stages of the water cycle in order, starting at the sea. | Water evaporates from the sea ; Water vapour condenses into clouds ; Rain falls on the land ; Water runs in rivers back to the sea | Evaporation, condensation, precipitation, then drainage back to the sea.
+K: **Carbon cycle**: **photosynthesis** takes CO₂ in; **respiration**, **decay** and **combustion** return it. **Water cycle**: **evaporation**, **transpiration**, **condensation**, **precipitation**; provides **fresh water** on land.
+H: Microorganisms as recyclers @3
+P: **Microorganisms** (bacteria and fungi) are **decomposers**. They feed on dead leaves, dead animals and waste, breaking them down. As they do:
+- they **respire**, releasing **carbon dioxide** into the air, ready for photosynthesis;
+- they release **mineral ions** (such as nitrates) into the **soil**, which plant roots then absorb.
+D: bio-gcse-decomposers-return
+P: Without decomposers, dead material would pile up, carbon would be locked away, and soils would run out of the mineral ions plants need.
+M3@3: How do microorganisms return carbon to the atmosphere? | By respiring as they decay dead material | By photosynthesising in the soil | By burning fossil fuels | By making mineral ions | As decomposers feed and respire, they release carbon dioxide.
+SA3@3: Explain why decomposers are important for plants. | Decomposers break down dead organisms and waste. As they respire they release carbon dioxide, which plants use for photosynthesis. They also release mineral ions into the soil, which plants absorb through their roots. | Break down dead material and waste ; Release carbon dioxide used in photosynthesis ; Release mineral ions absorbed by roots
+K: **Microorganisms** (decomposers) return **carbon dioxide** to the air by **respiring** and **mineral ions** to the **soil**.
+EXAM4#biology-u15-93-e1@2: Describe how carbon from the air becomes part of an animal and is then returned to the air. | 4 | Plants take in carbon dioxide from the air for photosynthesis and use it to make glucose and other molecules. Animals eat the plants, so the carbon becomes part of the animal's body. The animal respires, releasing carbon dioxide. When the animal dies, microorganisms decay its body and respire, returning carbon dioxide to the air. | Plants absorb carbon dioxide by photosynthesis ; Animals eat plants, so carbon passes to them ; Respiration releases carbon dioxide ; Decomposers respire, returning carbon dioxide | Saying animals take in carbon dioxide by photosynthesis ; Saying decay destroys carbon ; Leaving out how carbon gets into the animal |  | Award marks for each correct stage in sequence.
+EXAM2#biology-u15-93-e2@2: Explain why the water cycle is important to organisms that live on land. | 2 | Water evaporates from the sea and falls as precipitation on the land. This provides fresh water, which land plants and animals need to survive. | Water evaporates from the sea and falls as rain on land ; → So land organisms get the fresh water they need | Saying plants make water ; Saying land animals drink sea water ; Describing the cycle without the importance |  | The second mark needs the link to fresh water for land organisms.
+EV: established | Photosynthesis, respiration, decomposition and combustion are the main fluxes of the global carbon cycle; fossil fuel burning adds carbon long held in rocks.
+EV: established | Decomposer bacteria and fungi mineralise organic matter, releasing carbon dioxide and inorganic nutrients such as ammonium and nitrate.
+T: Decomposer | A microorganism that breaks down dead organisms and waste
+T: Combustion | Burning, which releases carbon dioxide
+T: Precipitation | Water falling from clouds as rain, snow or hail
+T: Transpiration | The loss of water vapour from plant leaves
+Q: Why must materials be recycled? | To provide building blocks for future organisms.
+Q: Which process takes carbon dioxide out of the air? | Photosynthesis.
+Q: Name three processes that return carbon dioxide to the air. | Respiration, decay (by decomposers) and combustion.
+Q: What does the water cycle provide for land organisms? | Fresh water.
+Q: What two things do microorganisms return when they decay dead material? | Carbon dioxide to the air and mineral ions to the soil.
+Q: What are fossil fuels? | Coal, oil and gas, formed from remains buried millions of years ago.
+SUM: Materials cycle through living and non-living parts of ecosystems.
+SUM: Photosynthesis takes in carbon dioxide; respiration, decay and combustion return it.
+SUM: The water cycle provides fresh water on land through evaporation and precipitation.
+SUM: Decomposers return carbon dioxide to the air and mineral ions to the soil.
+SUM: Recycling provides the building blocks for new organisms.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.2 "How materials are cycled" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles": the water and carbon cycles | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
+SRC: Met Office, "The water cycle" | secondary | 2026-12-06 | https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/water-cycle
+
+## Decomposition
+TIER: AI-checked
+S: A banana left on a warm windowsill rots in days; one in the fridge lasts much longer. This lesson explains how temperature, water and oxygen affect the rate of decay, how gardeners and farmers speed decay up to make compost, and how anaerobic decay can make biogas fuel.
+LV: GCSE · Foundation and Higher
+O: Explain how temperature, water and oxygen affect the rate of decay
+O: Calculate rates of decay and move between tables and graphs of decay data
+O: Describe how compost and biogas are produced from decay
+REQ: aqa-gcse-biology:4.7.2.3.a @1
+REQ: aqa-gcse-biology:4.7.2.3.b @2
+REQ: aqa-gcse-biology:4.7.2.3.c @3
+REQ: aqa-gcse-biology:4.7.2.3.d @3
+PRE: The carbon and water cycles
+H: What controls the rate of decay @1
+HOOK: In 1991 hikers in the Alps found a man frozen in a glacier. "Ötzi" had died about 5,300 years earlier; the cold had stopped him decaying.
+P: Decay is carried out by **microorganisms** (bacteria and fungi) and by small animals such as earthworms. The **rate of decay** depends on the conditions the microorganisms need:
+- **Temperature**: decay is faster when it is **warm**, because the microorganisms' enzymes work faster. If it is too cold, they work very slowly; if too hot, the enzymes are **denatured** and decay stops.
+- **Water**: microorganisms need water, so decay is faster when material is **moist**. Dried food keeps for a long time.
+- **Oxygen**: most decomposers respire aerobically, so decay is faster when **oxygen** is available.
+D: bio-gcse-decay-conditions
+P: That is why we preserve food by freezing or refrigerating it (cold), drying it (no water) or vacuum-packing it (no oxygen).
+!: "Decay is fastest at the highest temperature." Above about 45–50 °C, most decomposers' enzymes denature and decay slows down.
+M1@1: Why does food decay slowly in a fridge? | Microorganisms' enzymes work slowly in the cold | There is no oxygen inside a fridge | The cold kills all the microorganisms | Food has no water in the fridge | Low temperatures slow enzymes; the microorganisms aren't killed, which is why food still decays eventually.
+MS1@1: Which conditions speed up decay? | Warm temperature ; Moisture ; Plenty of oxygen | Freezing temperature ; Very dry conditions ; No oxygen | Decomposers need warmth for their enzymes, water, and oxygen for aerobic respiration.
+K: Decay is fastest when **warm** (not too hot), **moist** and with plenty of **oxygen**, because **microorganisms** need these to grow and respire.
+H: Calculating rates of decay @2
+P: To work out how fast **biological** material decays, calculate the **rate** of **change**: the **rate of decay** is the change in a quantity divided by the time taken. For example, the mass lost by a compost heap per week, or the change in pH of milk per hour (as in the required practical on milk).
+X: A 200 g sample of leaves loses mass as it decays. After 4 weeks it has a mass of 120 g.
+> Mass lost = 200 − 120 = 80 g.
+> Rate of decay = 80 ÷ 4 = 20 g per week.
+D: bio-gcse-decay-graph
+P: You should be able to **translate** **numerical** data in a **table** into **graphical** form: **plot** and **draw** a **graph**, **selecting** a sensible **scale** for each of the **axes**, and read values from a graph back into numbers. A steeper line means a faster rate.
+NUM2@2: Grass cuttings in a compost bin lose 450 g in 15 days. Calculate the rate of decay in grams per day. | 30 | 0 | g per day | rate = 450 ÷ 15 = 30.
+M2@2: On a graph of mass against time for decaying material, what shows the fastest decay? | The steepest part of the line | The flattest part of the line | The highest point on the line | The lowest point on the line | The steeper the line, the more mass is lost per unit time.
+K: **Rate of decay** = change ÷ time (e.g. g per week). On a graph, a **steeper** line means **faster** decay. Choose sensible **scales**.
+H: Compost and biogas @3
+P: **Compost**: gardeners and farmers try to give decomposers the **best conditions** so that garden waste such as grass cuttings and leaves decays quickly. A compost bin is kept **warm** (a lid and dark sides), **moist**, and **aerated** (air holes, turning the heap). Gardeners spread the finished **compost** on the soil as a **natural fertiliser**, returning mineral ions for plants and crops.
+D: bio-gcse-compost-bin
+P: **Biogas**: when decay happens **without oxygen** (anaerobic decay), microorganisms produce **methane** gas. **Biogas generators** use this: animal dung and plant waste are put into a sealed tank, and the methane given off is collected and used as a **fuel**, for cooking, heating or making electricity. The leftover slurry can be used as fertiliser.
+D: bio-gcse-biogas-gen
+M3@3: Why are compost heaps turned regularly? | To add oxygen for aerobic decay | To cool the heap down | To let water drain out | To kill the microorganisms | Turning mixes air into the heap, so aerobic decomposers can respire and work fast.
+SA3@3: Suggest why a biogas generator must be sealed from the air. | Methane is only produced by anaerobic decay, which happens without oxygen. If air got in, aerobic decay would take place instead and little methane would form. The seal also stops the methane escaping before it can be collected. | Methane comes from anaerobic decay ; Oxygen would allow aerobic decay instead ; Stops methane escaping
+K: **Compost**: warm, moist, aerated waste decays fast; compost is a **natural fertiliser**. **Biogas generators**: **anaerobic decay** makes **methane**, used as a **fuel**.
+EXAM3#biology-u15-94-e1@1: Explain why food decays more slowly in a freezer than at room temperature. | 3 | Decay is carried out by microorganisms. In a freezer the low temperature makes their enzymes work very slowly, and the water is frozen so they can't use it. So the microorganisms grow and respire very slowly, and the food decays slowly. | Decay is carried out by microorganisms ; Low temperature slows their enzymes (or water is frozen) ; → So microorganisms grow and respire slowly, so decay is slow | Saying freezing kills all microorganisms ; Saying enzymes are denatured by cold ; Not mentioning microorganisms |  | Do not accept 'denatured' for the effect of cold on enzymes.
+EXAM3#biology-u15-94-e2@3: Describe how a gardener can make compost quickly. | 3 | Put plant waste in a bin with a lid to keep it warm, so the microorganisms' enzymes work faster. Keep it moist by adding water if it dries out. Turn the heap or have air holes so oxygen can get in for aerobic decay. | Keep it warm ; Keep it moist ; Turn the heap or have air holes so oxygen can get in | Saying make it as hot as possible ; Saying seal it from air ; Saying keep it dry |  | Each condition must be described as a practical action.
+EV: established | Decomposition rates increase with temperature and moisture up to optimum levels and are slower in anaerobic or very dry conditions.
+EV: established | Anaerobic digestion of organic waste produces biogas of about 50–70% methane, used as a renewable fuel.
+T: Decay | The breakdown of dead material by microorganisms
+T: Compost | Decayed plant material used as a natural fertiliser
+T: Biogas | A fuel gas, mainly methane, made by anaerobic decay
+T: Anaerobic | Without oxygen
+Q: Name three factors that affect the rate of decay. | Temperature, water and oxygen.
+Q: Why does decay stop if it gets too hot? | The microorganisms' enzymes are denatured.
+Q: How do you calculate a rate of decay? | Change in quantity divided by time taken.
+Q: Why do gardeners make compost? | To use as a natural fertiliser.
+Q: What gas does anaerobic decay produce? | Methane.
+Q: What is methane from a biogas generator used for? | As a fuel, for cooking, heating or generating electricity.
+SUM: Decay is fastest when warm, moist and with plenty of oxygen.
+SUM: Too hot, and decomposers' enzymes are denatured.
+SUM: Rate of decay = change ÷ time; steeper graphs mean faster decay.
+SUM: Compost is made in warm, moist, airy conditions and used as fertiliser.
+SUM: Anaerobic decay makes methane, collected as biogas fuel.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.3 "Decomposition" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: Royal Horticultural Society, "Composting" | guidance | 2026-12-06 | https://www.rhs.org.uk/soil-composts-mulches/composting
+SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles": decomposers | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
+
+## Environmental change and distribution
+TIER: AI-checked
+S: As the climate warms, some British butterflies are turning up further north every decade. This Higher lesson explains how changes in temperature, water and atmospheric gases shift where species live, and how to evaluate the impact of such changes from given information.
+LV: GCSE · Higher
+O: Describe how changes in temperature, water availability and atmospheric gases affect the distribution of species
+O: Describe changes as seasonal, geographic or caused by human interaction
+O: Weigh up, from given information, how far environmental changes have shifted where species live
+REQ: aqa-gcse-biology:4.7.2.4.b @1
+REQ: aqa-gcse-biology:4.7.2.4.c @2
+REQ: aqa-gcse-biology:4.7.2.4.a @3
+PRE: Abiotic and biotic factors
+PRE: Adaptations
+H: Environmental changes @1
+HOOK: The comma butterfly was almost confined to the Welsh borders in the 1920s. Today it is found right up into Scotland.
+P: The **distribution** of a species is **where** it is found. Changes in the environment can change distribution. Important changes include:
+- **Temperature**: as places get warmer, species that need warmth spread into them, and species that need cold move uphill or towards the poles. The tree line on mountains is moving higher.
+- **Availability of water**: in a drought, ponds and wetlands shrink, and species that need wet conditions disappear; more rain lets them spread.
+- **Composition of atmospheric gases**: for example, some lichens can't survive where the air contains **sulfur dioxide** pollution, so they are missing near polluted cities.
+D: bio-gcse-distribution-change
+P: All of these are changes in **abiotic** factors. Any of the factors from the earlier lesson can shift a species' range: **light intensity**, **temperature**, **moisture levels**, **soil pH**, **wind**, **carbon dioxide** and **oxygen levels**.
+D: bio-gcse-abiotic-factors
+M1@1: Why might a species of plant spread further up a mountain over many years? | Average temperatures have risen | The mountain has become higher | There is less light at the top | More predators live at the bottom | Warming lets plants that need warmer conditions survive at higher altitudes.
+K: **Distribution** = where a species lives. It changes with **temperature**, **availability of water** and **composition of atmospheric gases**.
+H: Seasonal, geographic and human changes @2
+P: Environmental changes can be:
+- **Seasonal**: changes through the year. Many birds, such as swallows, arrive in spring and leave in autumn; others, such as some geese, arrive for winter.
+- **Geographic**: changes from place to place, such as colder conditions further north or higher up, or saltier water near the sea.
+- **Human interaction**: changes we cause, such as clearing forest, draining wetlands, polluting the air or water, and climate change from burning fossil fuels.
+D: bio-gcse-change-causes
+MATCH2@2: Match each change to its type. | Geese arriving each winter = Seasonal ; Fewer species near the top of a mountain = Geographic ; Lichens absent near a power station = Human interaction ; Swallows leaving in autumn = Seasonal | Seasonal changes follow the year; geographic changes follow place; human changes come from our activities.
+M2@2: Which is an example of a change caused by human interaction? | Draining a wetland to build houses | Days getting shorter in autumn | Colder temperatures further north | Snow falling in winter | Draining wetlands is a human activity that changes the environment.
+K: Three kinds of change: **seasonal**, **geographic**, and **human interaction**.
+H: Evaluating the impact @3
+P: To **evaluate** the impact of an environmental change, use the information you are given:
+- Describe what has changed, and by how much, using numbers.
+- Explain how it affects the species, using what you know about its needs and adaptations.
+- Consider other possible causes, the size and reliability of the data, and whether the change helps some species while harming others.
+- Reach a **conclusion** that is supported by the evidence.
+X: A survey shows that a cold-loving mountain plant was found at 800 m and above in 1950, and only at 1,100 m and above in 2020. Average temperatures on the mountain rose by 1.2 °C.
+> Describe: the lowest altitude it grows at has risen by 300 m.
+> Explain: warmer temperatures lower down mean conditions no longer suit it, or other plants outcompete it there.
+> Consider: only two surveys; other factors such as grazing may have changed too.
+> Conclude: the evidence suggests warming has pushed the plant uphill, but more data would make this more certain.
+SA3@3: Lichens are counted on trees at different distances from a city centre. Few lichens grow near the centre; many grow 10 km away. Suggest an explanation. | Air near the city centre is more polluted, for example with sulfur dioxide from traffic and industry. Many lichens can't survive in polluted air. Further away the air is cleaner, so more lichens can grow. | City centre air is more polluted (e.g. sulfur dioxide) ; Lichens are sensitive to air pollution ; Cleaner air further away, so more lichens
+M3@3: When evaluating data on species distribution, why should you consider other possible causes? | Another factor might explain the change | It makes the conclusion shorter | Other causes are always more important | It stops the data being reliable | A change may coincide with several factors; considering them avoids an unsupported conclusion.
+K: **Evaluate**: describe the change with numbers, explain the effect on the species, consider **other causes** and **data quality**, then reach a supported **conclusion**.
+EXAM4#biology-u15-95-e1@3: A wading bird that feeds in wet meadows has become rarer in an area where many meadows have been drained for farming. Evaluate the evidence that draining the meadows caused the decline. | 4 | Draining meadows removes the wet habitat the bird needs to feed, so it is likely that this reduced the population. The decline happened in the same area as the draining, which supports the link. However, other factors such as predators, climate change or pesticides may also have changed, and correlation does not prove cause. Overall, draining is a likely cause, but data from undrained areas would make the conclusion stronger. | Draining removes the bird's wet feeding habitat ; The decline is in the same area as the draining ; Other factors may also be involved; correlation is not proof ; → A conclusion supported by the evidence | Stating it definitely proves the cause ; Giving no other factors ; No conclusion |  | Award the last mark only for a judgement that weighs the evidence.
+EXAM3#biology-u15-95-e2@1: Describe how changes in temperature, water and atmospheric gases can each affect the distribution of a species. | 3 | Warmer temperatures can let a species spread to places that were too cold, or push cold-loving species uphill or towards the poles. Less water, as in a drought, shrinks the area where species needing wet conditions can live. Pollutant gases such as sulfur dioxide stop sensitive species, like some lichens, growing in polluted areas. | Temperature change moves species, e.g. uphill or towards the poles ; Less water shrinks the area where species needing wet conditions can live ; Atmospheric gases, e.g. sulfur dioxide, exclude sensitive species | Describing only one factor ; Saying species choose to move ; Giving no example of an effect |  | One mark for each factor with a correct effect.
+EV: established | Many species' ranges in Britain have shifted northwards and to higher altitudes in recent decades, consistent with climate warming.
+EV: established | Lichen diversity on trees is a well-established bioindicator of sulfur dioxide air pollution.
+T: Distribution | Where a species is found
+T: Seasonal change | A change that follows the time of year
+T: Indicator species | A species whose presence or absence shows the level of pollution
+Q: What is meant by distribution? | Where a species is found.
+Q: Name three environmental changes that affect distribution. | Temperature, availability of water and composition of atmospheric gases.
+Q: Why are lichens missing near some cities? | They can't survive the air pollution, such as sulfur dioxide.
+Q: Give an example of a seasonal change in distribution. | Birds migrating, such as swallows arriving in spring.
+Q: Give two human activities that change species distribution. | Any two of: clearing forest, draining wetlands, pollution, climate change.
+Q: What should an evaluation end with? | A conclusion supported by the evidence.
+SUM: Distribution is where a species is found.
+SUM: Changes in temperature, water and atmospheric gases alter distribution.
+SUM: Changes may be seasonal or geographic, or come from human interaction.
+SUM: Evaluate by describing data, explaining effects and considering other causes.
+SUM: Conclusions must be supported by the evidence given.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.4 "Impact of environmental change" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: Butterfly Conservation, "The State of the UK's Butterflies 2022": range changes with climate | secondary | 2022-12-08 | https://butterfly-conservation.org/state-of-uk-butterflies-2022
+SRC: OpenStax, Biology 2e, section 47.2 "Threats to Biodiversity": climate change and species distribution | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/47-2-threats-to-biodiversity
+
 ## Sexual and asexual reproduction
 TIER: AI-checked
 S: Some living things need a partner to reproduce; others can copy themselves. This lesson compares sexual reproduction, where two gametes fuse, with asexual reproduction, where one parent makes identical copies, and weighs up the advantages of each, including organisms such as fungi and strawberries that can do both.
