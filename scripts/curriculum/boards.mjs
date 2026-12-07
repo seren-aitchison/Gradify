@@ -2,12 +2,15 @@
 // Every other exam board's specification for a subject, covered from the lessons Gradify already has (built for AQA),
 // with new writing only where nothing teaches a point. The handover is docs/handover/OTHER-BOARDS.md.
 //
-//   node scripts/curriculum/boards.mjs match <tab.csv> [--subject biology] [--all]
+//   node scripts/curriculum/boards.mjs match <tab.csv> [--subject biology] [--units u15] [--all]
 //        reads one subject tab of the private specification workbook, merges bullets that say the same thing across
 //        boards (one idea, many boards), runs the lesson matcher (engine.mjs `propose`) on each idea against every
 //        current lesson, and settles the clear matches without a model. --all keeps AQA's own specifications too.
-//   node scripts/curriculum/boards.mjs ask [--size 200]     batch files for a model: only the ideas the matcher
+//   node scripts/curriculum/boards.mjs ask [--size 400]     batch files for a model: only the ideas the matcher
 //        couldn't settle, near-identical ones merged, each with its candidate lessons' titles and objectives
+//   node scripts/curriculum/boards.mjs send [--model claude-opus-5-5] / collect   the ask files through the Batch API
+//        (needs ANTHROPIC_API_KEY), or answer them with subagents instead (docs/handover/OTHER-BOARDS.md)
+//   node scripts/curriculum/boards.mjs lesson <id>        one lesson's source, to extend it without reading its unit
 //   node scripts/curriculum/boards.mjs apply               read the model's replies (ask-NN.out.txt)
 //   node scripts/curriculum/boards.mjs plan                what to write: extend a lesson, or a new one, ranked by
 //        how many boards need it
@@ -68,15 +71,40 @@ function specIdOf(r, subject) {
 
 // ---------- match ----------
 const BOILER = /\b(higher tier|foundation tier|in bold|learning outcomes|should be able to|this (unit|topic|section) (covers|is)|see (section|appendix|page))\b/i;
+// exam admin, unit blurbs, grading criteria and table debris: settled as X without a model, and listed in
+// rule-x.txt for a skim (checked against a model's answers on 200 points: see docs/handover/OTHER-BOARDS.md)
+const JUNK = [/Error! Bookmark/, /\b\d+\s*marks\b|% of (the )?qualification|\bwritten exam(ination)?\b/i,
+  /\b(this unit (will|allows|gives|introduces)|in this unit|learning aim|synoptic|assessment (criteria|decisions?|objectives?)|specimen (question )?papers?|grade descriptors?|command words?|qualifications scotland)\b/i];
+// headers and footers that PDF extraction glued onto bullets ("… syllabus for 2026, 2027 and 2028. Subject content 9 …"):
+// an 8-word run found in five or more of one specification's bullets is page furniture. It is cut from either end of a
+// bullet, so the point is matched, asked and paid for on its own words
+const specKey = (r) => [r["Exam board / body"], r["Qualification"], r["Specification"], r["Code"]].join("|");
+const W = (t) => String(t).split(/\s+/).filter(Boolean), g8 = (w, i) => w.slice(i, i + 8).join(" ").toLowerCase();
+function furnitureOf(rows) {
+  const grams = new Map();
+  for (const r of rows) {
+    const w = W(r["Specification bullet"] || ""), seen = new Set(), k = specKey(r), m = grams.get(k) || grams.set(k, new Map()).get(k);
+    for (let i = 0; i + 8 <= w.length; i++) seen.add(g8(w, i));
+    for (const g of seen) m.set(g, (m.get(g) || 0) + 1);
+  }
+  return (r, text) => {
+    const m = grams.get(specKey(r)), w = W(text), hot = (i) => (m.get(g8(w, i)) || 0) >= 5;
+    let a = 0; while (a + 8 <= w.length && hot(a)) a++;
+    const start = a ? a + 7 : 0;
+    let b = w.length - 8; while (b >= start && hot(b)) b--;
+    const end = b < w.length - 8 ? b + 1 : w.length;
+    return w.slice(start, Math.max(start, end)).join(" ").replace(/^\d{1,3}\s+(?=[A-Z])/, "").trim();
+  };
+}
 const keyOf = (t) => [...new Set(tokens(t))].sort().join(" ");
 const jaccard = (a, b) => { const A = new Set(a.split(" ")), B = new Set(b.split(" ")); let n = 0; for (const x of A) if (B.has(x)) n++; return n / (A.size + B.size - n || 1); };
 async function match() {
   const file = args[1], subject = opt("subject", "biology");
   if (!file || !fs.existsSync(file)) throw new Error("usage: boards.mjs match <the subject tab as CSV> [--subject biology] [--all]");
-  const rows = table(file), specs = {}, ideas = new Map();
+  const rows = table(file), specs = {}, ideas = new Map(), clean = furnitureOf(rows), ruled = [];
   for (const [n, r] of rows.entries()) {
     if (!flag("all") && r["Exam board / body"] === "AQA") continue;
-    const kind = r["Kind"] || "Content", text = (r["Specification bullet"] || "").trim();
+    const kind = r["Kind"] || "Content", text = clean(r, (r["Specification bullet"] || "").trim());
     // skills are the same maths and working-scientifically everywhere; lead-ins ("… by:") and notes about tiers or
     // layout aren't points to teach
     if (kind === "Skill" || tokens(text).length < 3 || /:\s*$/.test(text) || BOILER.test(text)) continue;
@@ -84,11 +112,13 @@ async function match() {
     const spec = (specs[key] ||= { id: specIdOf(r, subject), board: r["Exam board / body"], qual: r["Qualification"], name: r["Specification"], bullets: 0 });
     spec.bullets++;
     const k = keyOf(text); if (!k) continue;
-    const idea = ideas.get(k) || { key: k, text, kind, members: [] };
+    const idea = ideas.get(k) || { key: k, text, kind, members: [], ...(JUNK.some((re) => re.test(text.slice(0, 90))) ? { junk: true } : {}) };
     idea.members.push({ spec: spec.id, ref: r["Ref"] || `row ${n + 2}`, section: r["Section"] || "", title: r["Section title"] || "" });
     ideas.set(k, idea);
   }
-  const lessons = (await lessonsOf([subject])).filter((x) => x.L?.objectives?.length);
+  // school boards are taught from the exam course (u15: AQA GCSE and A level), not the SciGradify university units
+  const units = String(opt("units", "u15")).split(",");
+  const lessons = (await lessonsOf([subject])).filter((x) => x.L?.objectives?.length && units.includes(x.u.id));
   const list = [...ideas.values()].map((x, i) => ({ id: `I${String(i + 1).padStart(5, "0")}`, ...x }));
   const res = propose(list.map((x) => ({ ref: x.id, text: x.text, section: `${x.members[0].spec} ${x.members[0].section}`, title: x.members[0].title })), lessons, { context: (s) => s.title || "" });
   const byRef = new Map(res.map((r) => [r.ref, r]));
@@ -99,10 +129,21 @@ async function match() {
     // lesson shares anything with it
     // anything sharing a tenth of its distinctive vocabulary with a lesson is checked: a false gap costs a lesson, a
     // check costs a line. Below that nothing teaches it, and it goes straight to the plan
-    x.status = c[0]?.band === "strong" ? "auto" : c[0]?.share >= 0.1 ? "ask" : "gap";
+    x.status = x.junk ? "rule" : c[0]?.band === "strong" ? "auto" : c[0]?.share >= 0.1 ? "ask" : "gap";
+    if (x.junk) { x.verdict = { v: "X", by: "rule" }; ruled.push(`${x.id} ${x.text.slice(0, 200)}`); delete x.junk; }
     if (x.status === "auto") x.verdict = { v: "Y", lesson: c[0].id, by: "matcher" };
     // a "gap" is still asked (with no candidates): many are exam admin or skills text, which the model marks X
   }
+  // a re-run keeps every answer already paid for (by the point's words), except a partly/not-taught point whose best
+  // candidate is a lesson written since: that one is asked again, so the new lesson gets the credit
+  const prev = fs.existsSync(STATE) ? load() : null, old = new Map((prev?.ideas || []).filter((x) => x.verdict?.by === "model").map((x) => [x.key, x.verdict]));
+  let kept = 0;
+  for (const x of list) {
+    const v = old.get(x.key); if (!v || x.status === "auto" || x.status === "rule") continue;
+    if (/[PN]/.test(v.v) && x.cands[0] && !prev.lessons[x.cands[0].id]) continue;
+    x.verdict = v; kept++;
+  }
+  if (prev) console.log(`kept ${kept} earlier answers`);
   // near-identical ideas with the same candidates are asked once: the first stands for the rest
   const asks = list.filter((x) => x.status === "ask");
   for (let i = 0; i < asks.length; i++) {
@@ -111,6 +152,7 @@ async function match() {
   }
   const lessonInfo = Object.fromEntries(lessons.map((x) => [x.id, { t: x.L.title, o: x.L.objectives, u: x.u.id }]));
   save({ subject, made: today(), lessons: lessonInfo, specs: Object.values(specs), ideas: list });
+  fs.writeFileSync(path.join(DIR, "rule-x.txt"), `Settled as not-content by rule (private). Skim; to ask one anyway, delete its verdict in state.json.\n${ruled.join("\n")}\n`);
   status();
 }
 
@@ -121,20 +163,39 @@ For each item, reply with ONE line, nothing else (no preamble), in this exact fo
   <item> P <lesson> <gap>      the lesson teaches part of it; <gap> = what's missing, at most 10 words, in your own words
   <item> N <topic>             no lesson teaches it; <topic> = what a lesson would need to teach, at most 10 words
   <item> X                     not biology content (exam admin, assessment info, general skills, a heading or cross-reference)
-Each item ends with its candidate lessons; [n] is how many specifications share it. Judge from the lesson objectives below; prefer Y when the point is a detail any good lesson on that topic covers.
+Each item ends with its candidate lessons (- when the matcher found none: then the answer is N or X, or Y/P with any lesson listed above). Judge from the lesson objectives below; prefer Y when the point is a detail any good lesson on that topic covers.
 Never copy the board's wording into <gap> or <topic>.`;
 function ask() {
-  // sorted by first candidate, so each batch carries as few lesson descriptions as possible
-  const s = load(), size = Number(opt("size", 150)), todo = s.ideas.filter((x) => (x.status === "ask" || x.status === "gap") && !x.rep && !x.verdict).sort((a, b) => (a.cands[0]?.id || "~").localeCompare(b.cands[0]?.id || "~", "en", { numeric: true }));
-  for (const f of fs.readdirSync(DIR).filter((f) => /^ask-\d+\.req\.txt$/.test(f))) fs.rmSync(path.join(DIR, f));
-  let n = 0;
-  for (let i = 0; i < todo.length; i += size) {
-    const batch = todo.slice(i, i + size), two = (x) => (x.status === "gap" ? [] : x.cands.slice(0, 2)), ids = [...new Set(batch.flatMap((x) => two(x).map((c) => c.id)))];
-    const L = ids.map((id) => { const l = s.lessons[id]; return `${id} ${l.t}: ${l.o.map((o, k) => `${k + 1}) ${o.slice(0, 90)}`).join(" ")}`; });
-    const I = batch.map((x) => `${x.id} [${new Set(x.members.map((m) => m.spec)).size}] ${x.text.replace(/\s+/g, " ").slice(0, 320)} | ${two(x).map((c) => c.id).join(" ") || "-"}`);
-    n++; fs.writeFileSync(path.join(DIR, `ask-${String(n).padStart(2, "0")}.req.txt`), `${ASK_HEAD(n)}\n\nLESSONS\n${L.join("\n")}\n\nITEMS\n${I.join("\n")}\n`);
+  // every lesson a batch's items name is described once in that batch, so batches are drawn to share as few lessons as
+  // possible: items ordered by their candidate pair, cut into batches, then each item moved to the batch that already
+  // describes its lessons (three passes; about 30% fewer lesson lines than cutting in order)
+  const s = load(), size = Number(opt("size", 400)), two = (x) => (x.status === "gap" ? [] : x.cands.slice(0, 2).map((c) => c.id));
+  const num = (id) => { const m = /u(\d+)-(\d+)/.exec(id || ""); return m ? Number(m[1]) * 1e4 + Number(m[2]) : 1e9; };
+  const pair = (x) => two(x).map(num).sort((a, b) => a - b);
+  const todo = s.ideas.filter((x) => (x.status === "ask" || x.status === "gap") && !x.rep && !x.verdict)
+    .sort((a, b) => { const p = pair(a), q = pair(b); return (p[0] ?? 1e9) - (q[0] ?? 1e9) || (p[1] ?? 1e9) - (q[1] ?? 1e9); });
+  const nb = Math.ceil(todo.length / size), at = todo.map((x, i) => Math.floor(i / size));
+  for (let pass = 0; pass < 3; pass++) {
+    const B = Array.from({ length: nb }, () => ({ n: 0, L: new Map() }));
+    todo.forEach((x, i) => { const b = B[at[i]]; b.n++; for (const l of two(x)) b.L.set(l, (b.L.get(l) || 0) + 1); });
+    todo.forEach((x, i) => {
+      const cur = B[at[i]], ls = two(x), freed = ls.filter((l) => cur.L.get(l) === 1).length; let best = -1, gain = 0;
+      B.forEach((b, j) => { if (j === at[i] || b.n >= size * 1.1) return; const g = freed - ls.filter((l) => !b.L.has(l)).length; if (g > gain) { gain = g; best = j; } });
+      if (best < 0) return;
+      for (const l of ls) { cur.L.set(l, cur.L.get(l) - 1); if (!cur.L.get(l)) cur.L.delete(l); B[best].L.set(l, (B[best].L.get(l) || 0) + 1); }
+      cur.n--; B[best].n++; at[i] = best;
+    });
   }
-  console.log(`${todo.length} items in ${n} batch files in ${path.relative(root, DIR)}/ (ask-NN.req.txt → write ask-NN.out.txt)`);
+  for (const f of fs.readdirSync(DIR).filter((f) => /^ask-\d+\.req\.txt$/.test(f))) fs.rmSync(path.join(DIR, f));
+  let lines = 0;
+  for (let n = 1; n <= nb; n++) {
+    const batch = todo.filter((x, i) => at[i] === n - 1), ids = [...new Set(batch.flatMap(two))].sort((a, b) => num(a) - num(b));
+    lines += ids.length;
+    const L = ids.map((id) => { const l = s.lessons[id]; return `${id} ${l.t}: ${l.o.map((o, k) => `${k + 1}) ${o.slice(0, 90)}`).join(" ")}`; });
+    const I = batch.map((x) => `${x.id} ${x.text.replace(/\s+/g, " ").slice(0, 320)} | ${two(x).join(" ") || "-"}`);
+    fs.writeFileSync(path.join(DIR, `ask-${String(n).padStart(2, "0")}.req.txt`), `${ASK_HEAD(n)}\n\nLESSONS\n${L.join("\n")}\n\nITEMS\n${I.join("\n")}\n`);
+  }
+  console.log(`${todo.length} items in ${nb} batch files (${lines} lesson descriptions) in ${path.relative(root, DIR)}/ (ask-NN.req.txt → write ask-NN.out.txt)`);
 }
 function apply() {
   const s = load(), byId = new Map(s.ideas.map((x) => [x.id, x])), bad = [];
@@ -152,29 +213,80 @@ function apply() {
   save(s); console.log(`${got} replies applied`); if (bad.length) console.log(`not understood (fix and apply again):\n  ${bad.join("\n  ")}`); status();
 }
 
+// ---------- send / collect: the ask files through the Batch API (half price, no agent overhead) ----------
+// Needs ANTHROPIC_API_KEY. Each ask-NN.req.txt is one request; its reply text becomes ask-NN.out.txt, then run apply.
+const BATCH = path.join(DIR, "batch.json"), client = async () => { const { default: Anthropic } = await import("@anthropic-ai/sdk"); return new Anthropic(); };
+async function send() {
+  const model = opt("model", "claude-opus-5-5"), files = fs.readdirSync(DIR).filter((f) => /^ask-\d+\.req\.txt$/.test(f) && !fs.existsSync(path.join(DIR, f.replace(".req.", ".out."))));
+  if (!files.length) return console.log("nothing to send: every ask file has an answer");
+  const requests = files.map((f) => ({ custom_id: f.replace(".req.txt", ""), params: { model, max_tokens: 32000, output_config: { effort: "medium" }, messages: [{ role: "user", content: fs.readFileSync(path.join(DIR, f), "utf8") }] } }));
+  const b = await (await client()).messages.batches.create({ requests });
+  fs.writeFileSync(BATCH, JSON.stringify({ id: b.id, model, files }, null, 2));
+  console.log(`batch ${b.id}: ${files.length} requests on ${model}. Then: node scripts/curriculum/boards.mjs collect`);
+}
+async function collect() {
+  const st = JSON.parse(fs.readFileSync(BATCH, "utf8")), c = await client();
+  let b; while ((b = await c.messages.batches.retrieve(st.id)).processing_status !== "ended") { console.log(`${b.processing_status}: ${b.request_counts.processing} still processing`); await new Promise((r) => setTimeout(r, 60_000)); }
+  let ok = 0;
+  for await (const r of await c.messages.batches.results(st.id)) {
+    const msg = r.result.type === "succeeded" ? r.result.message : null;
+    if (!msg || msg.stop_reason !== "end_turn") { console.warn(`${r.custom_id}: ${msg?.stop_reason || r.result.type}: send again`); continue; }
+    fs.writeFileSync(path.join(DIR, `${r.custom_id}.out.txt`), msg.content.filter((x) => x.type === "text").map((x) => x.text).join("")); ok++;
+  }
+  console.log(`${ok} answers written. Then: node scripts/curriculum/boards.mjs apply`);
+}
+
 // ---------- plan ----------
+// Everything the writer needs, in one file, so writing costs only writing: each group names its target lesson with
+// the objectives it already has, then the points to add (the model's gap note, the board's text for reference only,
+// never to copy). Points no lesson is near are clustered across boards by what they're about, so one new lesson
+// serves every board that needs it.
 const PRIORITY = { pearson: 3, ocr: 3, cambridge: 3, eduqas: 2, wjec: 2, ccea: 2, sqa: 2, ib: 1 };
 function plan() {
-  const s = load(), work = s.ideas.filter((x) => x.verdict && /[PN]/.test(x.verdict.v)), groups = new Map();
+  const s = load(), work = s.ideas.filter((x) => x.verdict && /[PN]/.test(x.verdict.v)), groups = new Map(), loose = [];
   for (const x of work) {
     const near = x.verdict.lesson || (x.cands[0]?.share >= 0.15 ? x.cands[0].id : null);
-    const target = x.verdict.v === "P" || (near && x.verdict.v === "N") ? near : `new: ${x.members[0].spec.split("-")[0]} ${x.members[0].section || x.members[0].title || "unplaced"}`;
-    const g = groups.get(target) || { target, items: [], specs: new Set(), weight: 0 };
-    g.items.push(x); for (const m of x.members) g.specs.add(m.spec); groups.set(target, g);
+    if (!near) { loose.push(x); continue; }
+    const g = groups.get(near) || groups.set(near, { target: near, items: [] }).get(near); g.items.push(x);
   }
-  for (const g of groups.values()) g.weight = [...g.specs].reduce((m, id) => m + (PRIORITY[id.split("-")[0]] || 1), 0) * g.items.length;
+  // cluster the loose points: greedy, by shared distinctive words in the gap note and the point
+  const bag = (x) => new Set(tokens(`${x.verdict.note || ""} ${x.verdict.note || ""} ${x.text}`));
+  const clusters = [];
+  for (const x of loose) {
+    const b = bag(x); let best = null, bs = 0.2;
+    for (const c of clusters) { let n = 0; for (const t of b) if (c.bag.has(t)) n++; const sc = n / Math.min(b.size, c.seed.size || 1); if (sc > bs) { bs = sc; best = c; } }
+    if (best) { best.items.push(x); for (const t of b) best.bag.add(t); } else clusters.push({ seed: b, bag: new Set(b), items: [x] });
+  }
+  for (const c of clusters) { const name = c.items.find((x) => x.verdict.note)?.verdict.note || c.items[0].text.slice(0, 60); groups.set(`new: ${name}`, { target: `new: ${name}`, items: c.items }); }
+  for (const g of groups.values()) {
+    g.specs = new Set(g.items.flatMap((x) => x.members.map((m) => m.spec)));
+    g.weight = g.items.reduce((m, x) => m + new Set(x.members.map((mm) => mm.spec)).size, 0) * Math.max(...[...g.specs].map((id) => PRIORITY[id.split("-")[0]] || 1));
+  }
   const ranked = [...groups.values()].sort((a, b) => b.weight - a.weight);
   const lines = [`# What to write so every board is covered (${today()})`, "",
-    "Private: lists board references. EXTEND = add a section (or a few lines and a question) to the lesson; NEW = write a lesson next to it.", ""];
+    "Private: quotes board text for reference. Write in Gradify's own words; never copy it.",
+    "EXTEND: print the lesson with `node scripts/curriculum/boards.mjs lesson <id>`, add what the points need (a short H section, terms, one question), republish under the same title.",
+    "NEW: one lesson for the group, next to its nearest lesson. Groups are ranked by boards × points × board priority.", ""];
   for (const g of ranked) {
     const L = s.lessons[g.target], newOne = !L || g.items.filter((x) => x.verdict.v === "N").length > 6;
-    lines.push(`## ${newOne ? "NEW" : "EXTEND"} ${L ? `${g.target} ${L.t}` : g.target}  (${g.items.length} points, ${g.specs.size} specifications)`);
-    lines.push(`Specifications: ${[...g.specs].join(", ")}`);
-    for (const x of g.items) lines.push(`- ${x.verdict.v} ${x.verdict.note ? `${x.verdict.note} | ` : ""}${x.text.replace(/\s+/g, " ").slice(0, 160)}  ·  ${x.members.map((m) => `${m.spec} ${m.ref}`).slice(0, 4).join("; ")}${x.members.length > 4 ? "; …" : ""}`);
+    lines.push(`## ${newOne ? "NEW" : "EXTEND"} ${L ? `${g.target} ${L.t}` : g.target}  (${g.items.length} points, ${g.specs.size} specifications, weight ${g.weight})`);
+    if (L) lines.push(`Has: ${L.o.map((o, k) => `${k + 1}) ${o}`).join(" ")}`);
+    if (!L) { const near = g.items.map((x) => x.cands[0]?.id).filter(Boolean); const top = near.sort((a, b) => near.filter((v) => v === b).length - near.filter((v) => v === a).length)[0]; if (top) lines.push(`Nearest lesson: ${top} ${s.lessons[top].t}`); }
+    lines.push(`Boards: ${[...g.specs].join(", ")}`);
+    for (const x of g.items) lines.push(`- ${x.verdict.v}${x.verdict.note ? ` ${x.verdict.note}` : ""} | ${x.text.replace(/\s+/g, " ").slice(0, 200)}  [${[...new Set(x.members.map((m) => m.spec.split("-")[0]))].join(" ")}]`);
     lines.push("");
   }
   fs.writeFileSync(path.join(DIR, "plan.md"), lines.join("\n"));
-  console.log(`${work.length} points to write in ${ranked.length} groups: ${ranked.filter((g) => s.lessons[g.target]).length} existing lessons to extend or neighbour, ${ranked.filter((g) => !s.lessons[g.target]).length} new topics. Plan: ${path.relative(root, path.join(DIR, "plan.md"))}`);
+  console.log(`${work.length} points to write in ${ranked.length} groups: ${ranked.filter((g) => s.lessons[g.target]).length} lessons to extend, ${ranked.filter((g) => !s.lessons[g.target]).length} new topics. Plan: ${path.relative(root, path.join(DIR, "plan.md"))}`);
+}
+
+// ---------- lesson: one lesson's source, without reading its whole unit (u15 is about 2 MB) ----------
+function lesson() {
+  const s = load(), id = args[1], l = s.lessons[id]; if (!l) throw new Error(`usage: boards.mjs lesson <id> (unknown ${id})`);
+  const src = fs.readFileSync(path.join(root, "kit/courses", s.subject, "notes", `${l.u}.js`), "utf8");
+  const at = src.indexOf(`\n## ${l.t}\n`); if (at < 0) throw new Error(`"${l.t}" not found in ${l.u}.js`);
+  const end = src.indexOf("\n## ", at + 4);
+  console.log(`# ${id} in kit/courses/${s.subject}/notes/${l.u}.js (republish the edited block under the same title)\n${src.slice(at + 1, end < 0 ? src.lastIndexOf("`") : end)}`);
 }
 
 // ---------- catalogue: each board's sections with the lessons that teach them ----------
@@ -215,6 +327,6 @@ function status() {
   for (const sp of s.specs) console.log(`    ${String(sp.id).padEnd(54)} ${String(sp.bullets).padStart(5)} bullets  (${sp.board}: ${sp.name})`);
 }
 
-const CMDS = { match, ask, apply, plan, catalogue, status };
-if (!CMDS[cmd]) { console.error("usage: boards.mjs match <tab.csv> | ask | apply | plan | catalogue | status"); process.exit(1); }
+const CMDS = { match, ask, send, collect, apply, plan, lesson, catalogue, status };
+if (!CMDS[cmd]) { console.error("usage: boards.mjs match <tab.csv> | ask | send | collect | apply | plan | lesson <id> | catalogue | status"); process.exit(1); }
 await CMDS[cmd]();
