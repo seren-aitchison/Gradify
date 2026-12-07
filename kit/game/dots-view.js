@@ -142,7 +142,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // Today: only what there is to do now, and a glimpse of the story it adds to
   // one contextual card at a time above the habits, the most urgent first; the rest wait behind "n more", and any of
   // them can be put away for the day. Focus mode keeps only the habits and today's three.
-  let sessionClub = null, liveF = null, gridHi = null, fvol = 7, toolsOpen = false, focusTask = null, waveAt = null, ctxMore = false, handAsk = null, focusProj = null, smallFor = null, projFor = null, pcKey = null;
+  let lastFocus = null, sessionClub = null, liveF = null, gridHi = null, fvol = 7, toolsOpen = false, focusTask = null, waveAt = null, ctxMore = false, handAsk = null, focusProj = null, smallFor = null, projFor = null, pcKey = null;
   function bannersNow() {
     const day = keyOf(now()), hid = D.ctxHide?.day === day ? new Set(D.ctxHide.keys) : new Set();
     const cal = D.sample ? [] : (D.cal || []).filter((e) => e.day === day);
@@ -351,7 +351,9 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         ${(() => { const s = d === keyOf(now()) && clubFor(t) ? sessionAt([clubFor(t)], Date.now()) : null; return s ? `<p class="dt-pstamp">${icon("flame")}Counts toward the ${esc(s.name)} stamp</p>` : ""; })()}
         <button type="button" class="dt-btn" data-go>${icon("share")}Post</button>
         <small class="dt-pnote">${icon("lock")}Your notes stay on this device. Change who sees ${esc(t.name)} on its page.</small></div>`, (box, close) => {
-      const cap = box.querySelector("[name=cap]"), row = () => postFor(t, d, { values: values(t), label, caption: cap.value, hue: hueOf(t, D.colours), lesson });
+      const cap = box.querySelector("[name=cap]");
+      if (lastFocus && lastFocus.hid === t.id && Date.now() - lastFocus.at < 2 * 36e5 && d === keyOf(now()) && !cap.value) cap.value = `${lastFocus.topic ? `${lastFocus.topic} · ` : ""}${lastFocus.min} min focus`.slice(0, 140);
+      const row = () => postFor(t, d, { values: values(t), label, caption: cap.value, hue: hueOf(t, D.colours), lesson });
       const pv = () => { box.querySelector(".dt-pv").innerHTML = cardHtml({ ...row(), id: "preview", user_id: soc.me.user_id, name: soc.me.display_name, mine: true, kudos: 0, verified: false }, { now: now() }); box.querySelector(".dt-cc").textContent = `${cap.value.length}/140`; };
       cap.addEventListener("input", pv); pv(); cap.focus();
       box.querySelector("[data-go]").addEventListener("click", async (e) => {
@@ -1190,15 +1192,23 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       return `<li class="${anchor ? "chained" : ""}${cue ? " cue" : ""}" style="${tint(t)}" data-trow="${esc(t.id)}">${anchor ? `<span class="dt-link2" aria-hidden="true">${icon("chain")}</span>` : ""}${icon(t.icon || "check")}<span><b>${esc(t.name)}${done ? proofBadge(proofFor(t, day)) : ""}</b>${note ? `<small>${esc(note.charAt(0).toUpperCase() + note.slice(1))}</small>` : ""}${t.kind === "logged" && !yesno && !twice && !D.sample ? `<button type="button" class="dt-editp" data-pick="${esc(t.id)}" aria-label="${esc(`Pick a value for ${what}`)}">${done ? "Edit" : "Pick"}</button>` : ""}${fl ? `<button type="button" class="dt-floorb${energy === "low" ? " low" : ""}" data-floor="${esc(t.id)}" aria-label="${esc(`${energy === "low" ? "Minimum" : "Rough day?"} Log the floor version of ${t.name}: ${fl}`)}">${energy === "low" ? "Minimum:" : "Rough day?"} <b>${esc(fl)}</b></button>` : ""}</span>${ctl2}</li>${chips}`;
     };
     const hr = new Date(now()).getHours(), tod = hr < 5 || hr >= 21 ? "night" : hr < 10 ? "dawn" : hr < 17 ? "day" : "dusk";
-    return `<article class="dt-card2 dt-today${c.perfect ? " perfect" : ""}" data-tod="${isToday ? tod : "day"}">
+    // done for today: everything ticked, so the board goes quiet (no nudges, offers or hints, just the dots)
+    const calm = isToday && !D.sample && c.perfect && c.total > 0;
+    // back after three or more quiet days: no backlog, one easy thing, and that's the whole day
+    const quiet = (() => { for (let k = 1; k <= 30; k++) { const d0 = keyOf(now() - k * DAY); if (list.some((x) => (x.values.get(d0) || 0) > 0)) return k - 1; } return 30; })();
+    const pickup = isToday && !D.sample && !pz && c.done === 0 && quiet >= 3 && c.total > 0;
+    const easy = pickup ? (c.items.find((x) => !x.done && x.tracker.kind === "logged" && !x.tracker.sensitive && x.tracker.options.length === 1) || c.items.find((x) => !x.done && x.tracker.kind === "logged" && !x.tracker.sensitive))?.tracker : null;
+    const quietRow = calm ? `<p class="dt-calmline">${icon("check")}<span><b>Done for today.</b> Nothing else needs you.</span></p>`
+      : pickup ? `<div class="dt-pickup">${icon("leaf")}<span><b>Pick back up</b><small>${quiet >= 30 ? "It's been a while" : `${quiet} quiet days`}: nothing to catch up on. One dot is a whole day.</small></span>${easy ? `<button type="button" class="dt-btn sm" ${easy.options.length === 1 ? `data-toggle="${esc(easy.id)}"` : `data-log="${esc(easy.id)}"`}>${esc(easy.name)}</button>` : ""}</div>` : "";
+    return `<article class="dt-card2 dt-today${c.perfect ? " perfect" : ""}${calm ? " calm" : ""}" data-tod="${isToday ? tod : "day"}">
       <div class="dt-thead"><h3><button type="button" class="dt-dayopen" data-dayview="${day}" aria-label="${esc(`Open ${isToday ? "today" : longDate(day)}`)}">${isToday ? "Today" : longDate(day)}${icon("calendar")}</button></h3><div class="dt-thr">${isToday && !D.sample ? `<button type="button" class="dt-zen" data-zen aria-pressed="${!!D.zen}" title="Focus mode: only today's habits">${icon(D.zen ? "sparkles" : "moon")}<span>${D.zen ? "Show all" : "Focus"}</span></button>` : ""}${D.zen ? "" : `${streak}${shield}`}${c.perfect ? `<span class="dt-pday">${icon("sparkles")}Perfect day</span>` : `<span class="dt-count"><b>${c.done}</b> of ${c.total}</span>`}</div></div>
       <div class="dt-tbar" role="progressbar" aria-label="Checked in" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></div>
       ${pzk ? `<p class="dt-pzline">${icon(pzk.icon)}<span><b>${esc(pzk.name)}</b>: ${isToday ? "today is" : "this day is"} set aside. No dot needed, and your streak is safe. Anything you log still counts.</span><button type="button" class="dt-link" data-unpause="${day}">End it</button></p>` : ""}
-      ${left ? `<p class="dt-left">${esc(left)}</p>` : ""}${isToday && !pz ? rescueHtml() : ""}
+      ${quietRow}${left && !pickup && !calm ? `<p class="dt-left">${esc(left)}</p>` : ""}${isToday && !pz && !calm && !pickup ? rescueHtml() : ""}
       ${!isToday ? `<p class="dt-backdate">${icon("calendar")}<span>Filling in <b>${esc(longDate(day))}</b>: tap a habit to log it on that day</span><button type="button" class="dt-link sm" data-cday="${days[6]}">Back to today</button></p>` : ""}
-      ${isToday && !D.sample && !energy ? energySugHtml(day) : ""}
+      ${isToday && !D.sample && !energy && !calm ? energySugHtml(day) : ""}
       ${isToday && !D.sample ? `<div class="dt-energy" role="radiogroup" aria-label="Energy today"><span>Energy</span>${ENERGY.map(([k, l, ic]) => `<button type="button" role="radio" aria-checked="${energy === k}" data-energy="${k}" title="${esc(l)}">${icon(ic)}<span>${esc(l.replace(" battery", ""))}</span></button>`).join("")}</div>` : ""}
-      ${isToday ? findsHtml(day) : ""}${isToday && !D.sample ? trimOffer(c, day, energy) : ""}
+      ${isToday && !calm && !pickup ? findsHtml(day) : ""}${isToday && !D.sample && !calm && !pickup ? trimOffer(c, day, energy) : ""}
       <div class="dt-cdays" role="radiogroup" aria-label="Day" data-peek>${days.map(pill).join("")}</div>
       <ul class="dt-checks">${(() => { const ord = energyOrder(chainOrder(c.items, chains), energy, (x) => !!floorOf(D.floors, x.tracker.id)), later = new Set(isToday ? D.later?.[day] || [] : []), trim = new Set(isToday ? D.trim?.[day] || [] : []), now1 = ord.filter((x) => (!later.has(x.tracker.id) && !trim.has(x.tracker.id)) || x.done), eve = ord.filter((x) => later.has(x.tracker.id) && !trim.has(x.tracker.id) && !x.done), aside = ord.filter((x) => trim.has(x.tracker.id) && !x.done);
         return `${Object.keys(D.buckets || {}).length && !D.sample ? bucketRows(now1, row) : now1.map(row).join("")}${eve.length ? `<li class="dt-eve" aria-hidden="true">${icon("moon")}This evening</li>${eve.map((x) => row(x).replace('<li class="', '<li class="later ')).join("")}` : ""}${aside.length ? `<li class="dt-aside">${icon("leaf")}<span>Set aside today · ${aside.length}<small>They still count if you get to them</small></span><button type="button" class="dt-link sm" data-untrim>Bring back</button></li>` : ""}`; })()}</ul>
@@ -2068,11 +2078,12 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     if (D.sample) return sampleNotice();
     const logged = pinned().filter((t) => t.kind === "logged" && !t.sensitive);
     const task = focusTask; focusTask = null;
+    let topic = (() => { try { const v = JSON.parse(localStorage.getItem("gradify.topic") || "null"); return v && Date.now() - v.at < 3 * 36e5 ? String(v.what) : ""; } catch { return ""; } })();
     let mode = D.fmode || "solo", mins = D.fmins || 25, train = D.ftrain || "50/10", hid = logged.some((t) => t.id === D.fhabit) ? D.fhabit : (logged.find((t) => t.id === "hours") || logged[0])?.id || "";
     sheet("", (box, close) => {
       const draw = () => {
         const st = trainState(train, Date.now()), bell = new Date(st.bell).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
-        box.innerHTML = `<header class="dt-sh">${icon("clock")}<b>Focus</b>${closeX}</header>${task ? `<p class="dt-ftask">${icon("checklist")}<span>On <b>${esc(task.text)}</b></span></p>` : ""}
+        box.innerHTML = `<header class="dt-sh">${icon("clock")}<b>Focus</b>${closeX}</header>${task ? `<p class="dt-ftask">${icon("checklist")}<span>On <b>${esc(task.text)}</b></span></p>` : ""}${topic ? `<p class="dt-ftask">${icon("book")}<span>Topic <b>${esc(topic)}</b></span><button type="button" class="dt-link sm" data-ftopicx aria-label="Not this topic">Clear</button></p>` : ""}
           <div class="dt-seg sm" role="radiogroup" aria-label="How"><button type="button" role="radio" aria-checked="${mode === "solo"}" data-fm="solo">On my own</button><button type="button" role="radio" aria-checked="${mode === "train"}" data-fm="train">${icon("train")}Study train</button></div>
           ${mode === "solo" ? `<div class="dt-seg sm" role="radiogroup" aria-label="Minutes">${[10, 25, 50].map((m) => `<button type="button" role="radio" aria-checked="${m === mins}" data-fmins="${m}">${m} min</button>`).join("")}</div>`
             : `<div class="dt-seg sm" role="radiogroup" aria-label="Train">${Object.entries(TRAINS).map(([k, v]) => `<button type="button" role="radio" aria-checked="${k === train}" data-ftrain="${k}">${v.name}</button>`).join("")}</div>
@@ -2085,7 +2096,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         box.querySelectorAll("[data-amb]").forEach((b) => b.addEventListener("click", () => { const r = box.querySelector(`[data-mix="${b.dataset.amb}"]`); r.value = Number(r.value) > 0 ? "0" : "60"; r.dispatchEvent(new Event("input")); const on = Number(r.value) > 0; b.closest(".dt-amb").classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); b.innerHTML = icon(on ? "pause" : "play"); }));
         for (const [k, f] of Object.entries(pickers)) box.querySelectorAll(`[data-${k}]`).forEach((b) => b.addEventListener("click", () => { f(b.dataset[k]); draw(); box.querySelector(`[data-${k}="${b.dataset[k]}"]`)?.focus(); }));
         box.querySelector("[data-fhabit]")?.addEventListener("change", (e) => { hid = e.target.value; });
-        box.querySelector("[data-fgo]").addEventListener("click", () => { D.fmode = mode; D.fmins = mins; D.ftrain = train; D.fhabit = hid; save(); close(); curtain({ mode, mins, train, habit: byId(hid), task }); });
+        box.querySelector("[data-ftopicx]")?.addEventListener("click", () => { topic = ""; try { localStorage.removeItem("gradify.topic"); } catch { /* fine */ } draw(); });
+        box.querySelector("[data-fgo]").addEventListener("click", () => { D.fmode = mode; D.fmins = mins; D.ftrain = train; D.fhabit = hid; save(); close(); curtain({ mode, mins, train, habit: byId(hid), task, topic }); });
       };
       draw();
     }, { label: "Focus" });
@@ -2118,7 +2130,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     }));
   }
   // the focus curtain: everything else folds away to one glowing dot, a ring counting down and, if you like, a sound
-  function curtain({ mode, mins, train, habit, task = null }) {
+  function curtain({ mode, mins, train, habit, task = null, topic = "" }) {
     const c = document.createElement("div"), hex = habit ? themeOf(habit, "obsidian").hex : "#7c77ff", R = 96, L = 2 * Math.PI * R;
     c.className = "dt-curtain"; c.setAttribute("role", "dialog"); c.setAttribute("aria-modal", "true"); c.setAttribute("aria-label", "Focus");
     c.innerHTML = `<div class="dt-cin" style="--h:${hex}"><svg class="dt-cring" viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="${R}" class="tr"/><circle cx="110" cy="110" r="${R}" class="pr" stroke-dasharray="${L}" stroke-dashoffset="0"/></svg>
@@ -2129,11 +2141,12 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     let end0 = t0 + mins * 60000, pausedAt = 0, cancelled = false;
     let snd = mixer(mixOf(D)), lock = null, credited = 0, lastPhase = null, timer = 0, done = false;
     navigator.wakeLock?.request("screen").then((l) => { lock = l; }).catch(() => {});
-    if (mode === "train") import("./live.js").then((L) => L.goLive({ what: `On the ${TRAINS[train].name}`, minutes: Math.ceil(trainState(train).left / 60000) })).catch(() => {});
+    if (mode === "train") import("./live.js").then((L) => L.goLive({ what: topic || `On the ${TRAINS[train].name}`, minutes: Math.ceil(trainState(train).left / 60000) })).catch(() => {});
+    else if (topic) import("./live.js").then((L) => L.goLive({ what: topic, minutes: mins })).catch(() => {});
     const close = () => {
       liveF = null; if (c.hidden) paint();
       clearInterval(timer); snd.stop(); lock?.release?.().catch(() => {}); c.remove(); document.documentElement.classList.remove("dt-curtained"); document.removeEventListener("keydown", key);
-      if (mode === "train") import("./live.js").then((L) => L.endLive()).catch(() => {});
+      if (mode === "train" || topic) import("./live.js").then((L) => L.endLive()).catch(() => {});
       // the minutes since the last bell (or the start) count too, from five up
       const tail = mode === "solo" ? (done ? 0 : (Date.now() - t0) / 60000) : (lastPhase === "focus" ? (TRAINS[train].focus * 60000 - trainState(train).left) / 60000 : 0);
       const extra = cancelled ? 0 : mode === "train" ? Math.min(tail, (Date.now() - t0) / 60000) : Math.max(0, tail - (pausedMs + (pausedAt ? Date.now() - pausedAt : 0)) / 60000);
@@ -2145,7 +2158,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       // focus inside an open club session: a dot is in, and posting it now earns the club's shared stamp
       const sc = sessionClub && Date.now() <= sessionClub.until + 15 * 60000 ? sessionClub : null; sessionClub = null;
       const day0 = keyOf(now()), canPost = sc && habit && total >= 5 && postable(habit, day0), open = canPost ? sessionAt([sc.club], Date.now()) : null;
-      toast(total >= 5 ? `Focus: ${Math.round(total)} minutes${habit ? ` toward ${habit.name}` : ""}${open ? `. Post now: it counts toward the ${open.name} stamp.` : canPost ? ". Post it while it's fresh." : ""}` : "Focus ended", { key: "dt-focus", ...(canPost ? { action: { label: "Post", run: () => openPost(habit, day0) } } : {}) });
+      if (habit && total >= 5) lastFocus = { hid: habit.id, topic, min: Math.round(total), at: Date.now() };
+      toast(total >= 5 ? `Focus: ${Math.round(total)} minutes${topic ? ` on ${topic}` : ""}${habit ? ` toward ${habit.name}` : ""}${open ? `. Post now: it counts toward the ${open.name} stamp.` : canPost ? ". Post it while it's fresh." : ""}` : "Focus ended", { key: "dt-focus", ...(canPost ? { action: { label: "Post", run: () => openPost(habit, day0) } } : {}) });
       back?.focus?.();
     };
     const key = (e) => { if (e.key === "Escape" && !c.hidden) minimise(); };

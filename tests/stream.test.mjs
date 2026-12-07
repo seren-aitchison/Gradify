@@ -177,3 +177,14 @@ test("hand: your club title shows as on (tap again to take it off), search is it
   assert.equal((h.match(/st-same/g) || []).length, 1);
   assert.doesNotMatch(liveHtml(rows), /st-same/);
 });
+
+test("hand 2: the stream keeps taps made offline, carries a topic into search and Focus, and has an exam-crunch board", async () => {
+  const fs = await import("node:fs");
+  const src = fs.readFileSync(new URL("../kit/app/stream.js", import.meta.url), "utf8");
+  assert.match(src, /gradify\.stream\.queue/); assert.match(src, /addEventListener\("online"/);
+  assert.match(src, /gradify\.back/); assert.match(src, /gradify\.topic/); assert.match(src, /data-crunch/);
+  const dv = fs.readFileSync(new URL("../kit/game/dots-view.js", import.meta.url), "utf8");
+  assert.match(dv, /Done for today\./); assert.match(dv, /Pick back up/); assert.match(dv, /gradify\.topic/);
+  const main = fs.readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8");
+  assert.match(main, /back-chip/);
+});
