@@ -509,3 +509,44 @@ export function snapValue(options = [[1, "Yes"]], v) {
   for (const x of vals) if (x <= v + 1e-9) best = x;
   return best;
 }
+
+// =====================================================================================================================
+// Craft: proof-of-work dots, energy-matched days, a note for next time, bookmarks on the year
+// =====================================================================================================================
+const STUDYISH = /study|revis|read|learn|paper|homework|essay|code|practi|write|draft|lesson|flashcard/i;
+/** a dot with evidence behind it: a focus block on that habit, a Gradify lesson or review that day (study habits), or a
+ *  pinned line. → null or { kind: "focus" | "lesson" | "line", line }. Plain dots stay plain: this only adds. */
+export function proofOf({ id, name = "", day, sessions = [], events = [], pin = "" } = {}) {
+  const mins = sessions.filter((s) => s.h === id && dayKey(s.t) === day).reduce((a, s) => a + (s.m || 0), 0);
+  if (mins >= 5) return { kind: "focus", line: `${mins} min focus` };
+  if (id === "hours" || id === "mock" || STUDYISH.test(name)) {
+    const n = events.filter((e) => e.t && dayKey(e.t) === day && e.k !== "game").length;
+    if (n) return { kind: "lesson", line: `${n} lesson${n === 1 ? "" : "s"} in Gradify` };
+  }
+  if (clean(pin, 80)) return { kind: "line", line: "a line on it" };
+  return null;
+}
+export const PROOF_XP = 5;
+
+// ---------- energy-matched days ----------
+export const ENERGY = [["low", "Low battery", "moon"], ["steady", "Steady", "sun"], ["high", "High battery", "flame"]];
+/** today's energy, if set today: "low" | "steady" | "high" | "" */
+export const energyToday = (e, day) => (e && e.day === day && ENERGY.some(([k]) => k === e.mode) ? e.mode : "");
+/** low battery puts habits with a floor first (the minimum viable dot is the plan); otherwise the order is kept */
+export function energyOrder(rows, mode, hasFloor) {
+  if (mode !== "low") return rows;
+  const done = (r) => !!r.done;
+  return rows.slice().sort((a, b) => (done(a) - done(b)) || ((hasFloor(b) ? 1 : 0) - (hasFloor(a) ? 1 : 0)));
+}
+
+// ---------- a note for next time ----------
+/** { text, made (ms), from } → shown once you're back: a later day, or two hours on */
+export const cleanHandoff = (text, from = "", t = Date.now()) => { const x = clean(text, 120); return x ? { text: x, from: clean(from, 60), made: t } : null; };
+export const handoffDue = (h, t = Date.now()) => !!h && (dayKey(h.made) !== dayKey(t) || t - h.made >= 2 * 3600e3);
+
+// ---------- bookmarks: single days that mattered ----------
+export const MARKS = [["start", "Term starts", "flag"], ["exam", "Exam", "pencil"], ["trip", "Trip", "route"], ["break", "Breakthrough", "sparkles"], ["other", "Something else", "star"]];
+export function cleanMark(kind, label = "") {
+  const k = MARKS.find(([x]) => x === kind); if (!k) return null;
+  const l = clean(label, 30) || (kind === "other" ? "" : k[1]); return l ? { kind, label: l } : null;
+}

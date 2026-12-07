@@ -218,3 +218,24 @@ test("flexible weekly habits rest on pace and miss only when the week runs out",
   const c = checkIn([{ tracker: t, values: v }, { tracker: { id: "water", name: "Water", options: [[1]], levels: [{ min: 1 }] }, values: new Map([["2026-12-08", 1]]) }], "2026-12-08");
   assert.equal(c.total, 1); assert.equal(c.perfect, true); assert.equal(c.items[0].rest, true);
 });
+
+test("proof-of-work: focus, a lesson or a line verifies a dot; plain dots stay plain", () => {
+  const d = k(1), t = now - DAY;
+  assert.deepEqual(L.proofOf({ id: "hours", day: d, sessions: [{ t, m: 25, h: "hours" }, { t, m: 20, h: "hours" }] }), { kind: "focus", line: "45 min focus" });
+  assert.equal(L.proofOf({ id: "hours", day: d, sessions: [{ t, m: 3, h: "hours" }] }), null);
+  assert.equal(L.proofOf({ id: "hours", day: d, events: [{ t, k: "lesson" }] }).kind, "lesson");
+  assert.equal(L.proofOf({ id: "workout", name: "Workout", day: d, events: [{ t, k: "lesson" }] }), null);
+  assert.equal(L.proofOf({ id: "c:1", name: "Read 10 pages", day: d, events: [{ t, k: "review" }] }).kind, "lesson");
+  assert.equal(L.proofOf({ id: "workout", day: d, pin: "5k in the rain" }).kind, "line");
+});
+
+test("energy, handoffs and bookmarks", () => {
+  assert.equal(L.energyToday({ day: k(0), mode: "low" }, k(0)), "low"); assert.equal(L.energyToday({ day: k(1), mode: "low" }, k(0)), "");
+  const rows = [{ id: "a", done: false }, { id: "b", done: false }, { id: "c", done: true }];
+  assert.deepEqual(L.energyOrder(rows, "low", (r) => r.id === "b").map((r) => r.id), ["b", "a", "c"]);
+  assert.deepEqual(L.energyOrder(rows, "high", () => true).map((r) => r.id), ["a", "b", "c"]);
+  const h = L.cleanHandoff("  open the methods doc  ", "Dissertation", now);
+  assert.equal(h.text, "open the methods doc"); assert.equal(L.handoffDue(h, now + 3600e3), false); assert.equal(L.handoffDue(h, now + 3 * 3600e3), true);
+  assert.equal(L.cleanHandoff(" "), null);
+  assert.deepEqual(L.cleanMark("exam"), { kind: "exam", label: "Exam" }); assert.equal(L.cleanMark("other"), null); assert.equal(L.cleanMark("nope"), null);
+});

@@ -31,7 +31,7 @@ import { sealCapsule, capsuleState, capsuleDays, capsuleSuggestions, opensIn, CA
 import { rhythmOf, rhythmLine, rhythmSvg, hourName, newSkill, dueSkills, checkSkill, skillLine, SKILL_STEPS, runwayOf, dailyMin, resetDue, weekOf, topThree, isMorning, briefOf } from "./rhythm.js";
 import { TRAINS, trainState, clock, hoursFor, chime, LAYERS, mixer, mixOf, bindSwipes, bindLoupe } from "./tactile.js";
 import { sessionAt } from "./rivals.js";
-import { newGoal, goalProgress, goalVelocity, goalRing, newTask, tasksOn, canAddTask, toggleTask, carryTasks, pruneTasks, MAX_TASKS, BUCKETS, bucketNow, bucketed, cleanPage, pageEmpty, PAGE_LIMITS, refIndex, linkRefs, mentionMatches, cleanCue, cueLine, voteLine, IDENTITY_IDEAS, CONTEXT_TAGS, leadInsights, BLUEPRINTS, applyBlueprint, weekStart, newProject, addMilestone, toggleMilestone, markMoved, projectStrip, reviewOf, reviewTitle, reviewsDue, vaultMarkdown, icsOf, icsBlocks, clockOf, fuzzy, parseDay, nextActionHint, setNext, markMovedNote, movedNote, lastMoved, weakDay, rescuePlans, rescueToday, WEEKDAYS as DAY_NAMES, topicHub, blueprintFrom, encodeBlueprint, decodeBlueprint, applyAnyBlueprint, dayLoad, flashback, skipLine, quickParse, snapValue } from "./lifeos.js";
+import { newGoal, goalProgress, goalVelocity, goalRing, newTask, tasksOn, canAddTask, toggleTask, carryTasks, pruneTasks, MAX_TASKS, BUCKETS, bucketNow, bucketed, cleanPage, pageEmpty, PAGE_LIMITS, refIndex, linkRefs, mentionMatches, cleanCue, cueLine, voteLine, IDENTITY_IDEAS, CONTEXT_TAGS, leadInsights, BLUEPRINTS, applyBlueprint, weekStart, newProject, addMilestone, toggleMilestone, markMoved, projectStrip, reviewOf, reviewTitle, reviewsDue, vaultMarkdown, icsOf, icsBlocks, clockOf, fuzzy, parseDay, nextActionHint, setNext, markMovedNote, movedNote, lastMoved, weakDay, rescuePlans, rescueToday, WEEKDAYS as DAY_NAMES, topicHub, blueprintFrom, encodeBlueprint, decodeBlueprint, applyAnyBlueprint, dayLoad, flashback, skipLine, quickParse, snapValue, proofOf, PROOF_XP, ENERGY, energyToday, energyOrder, cleanHandoff, handoffDue, MARKS, cleanMark } from "./lifeos.js";
 import { shareable, AUDIENCES, postFor, cardHtml, streamCss, clubFor, CLUBS, levelTitle, ghostPace, ghostLine, lifeShape } from "./stream.js";
 
 const KEY = "gradify.dots";
@@ -138,17 +138,40 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // Today: only what there is to do now, and a glimpse of the story it adds to
   // one contextual card at a time above the habits, the most urgent first; the rest wait behind "n more", and any of
   // them can be put away for the day. Focus mode keeps only the habits and today's three.
-  let ctxMore = false;
+  let ctxMore = false, handAsk = null;
   function bannersNow() {
     const day = keyOf(now()), hid = D.ctxHide?.day === day ? new Set(D.ctxHide.keys) : new Set();
     const cal = D.sample ? [] : (D.cal || []).filter((e) => e.day === day);
-    const all = [["plan", planHtml()], ["heavy", heavyBanner(cal)], ["first", firstStepHtml()], ["skills", skillsHtml()], ["runway", runwayHtml()], ["brief", briefHtml()], ["reset", resetCardHtml()], ["letters", lettersHtml()]];
+    const all = [["handoff", handoffHtml()], ["plan", planHtml()], ["heavy", heavyBanner(cal)], ["first", firstStepHtml()], ["skills", skillsHtml()], ["runway", runwayHtml()], ["brief", briefHtml()], ["reset", resetCardHtml()], ["letters", lettersHtml()]];
     return all.filter(([k, h]) => h && !hid.has(k));
   }
   function bannerSlot() {
     const list = bannersNow(); if (!list.length) return "";
     const shown = ctxMore ? list : list.slice(0, 1), rest = list.length - 1;
     return `<div class="dt-ban">${shown.map(([k, h]) => `<div class="dt-ban1">${h}<div class="dt-banbar"><button type="button" class="dt-link sm" data-ctxhide="${k}">Hide for today</button>${k === shown[0][0] && rest > 0 ? `<button type="button" class="dt-link sm" data-ctxmore aria-expanded="${ctxMore}">${ctxMore ? "Show one" : `${rest} more`}</button>` : ""}</div></div>`).join("")}</div>`;
+  }
+  // a note left for next time: shown once you're back (a later day, or two hours on) until you've read it
+  function handoffHtml() {
+    if (D.sample || !handoffDue(D.handoff, now())) return "";
+    const h = D.handoff;
+    return `<div class="dt-card2 dt-handoff">${icon("route")}<span><b>From last time${h.from ? `, after ${esc(h.from)}` : ""}</b>${linkRefs(esc(h.text))}</span><button type="button" class="dt-btn soft sm" data-handok>Got it</button></div>`;
+  }
+  // the ask, right after a task is ticked off or a focus block ends: optional, one line, gone when ignored
+  function handAskHtml() {
+    if (!handAsk || D.sample) return "";
+    return `<form class="dt-card2 dt-handask" data-handask><label for="dt-ha">${icon("pencil")}<span>Leave yourself a 5-second note for next time <small>after ${esc(handAsk.from)}</small></span></label>
+      <div class="dt-inline"><input id="dt-ha" name="h" maxlength="120" placeholder="Next: open the methods doc at para 3" autocomplete="off"><button class="dt-btn sm">Leave it</button><button type="button" class="dt-link sm" data-handno>Skip</button></div></form>`;
+  }
+  // high battery: the stretch, from your projects and North Stars
+  function stretchHtml() {
+    if (D.sample) return "";
+    const p = (D.projects || []).find((x) => !x.archived && x.next), g = goalsNow()[0];
+    if (!p && !g) return "";
+    const gp = g ? goalProgress(g, vOf, D.tasks || [], { now: now() }) : null;
+    return `<article class="dt-card2 dt-stretch">${glassHead("goals", "flame", "Stretch", "High battery: aim it at something big")}
+      ${p ? `<button type="button" class="dt-srow" data-proj="${esc(p.id)}">${icon("forge")}<span><b>${esc(p.name)}</b><small>${esc(p.next)}</small></span><i class="dt-chev" aria-hidden="true">›</i></button>` : ""}
+      ${g ? `<button type="button" class="dt-srow" data-goaledit="${esc(g.id)}">${icon("star")}<span><b>${esc(g.name)}</b><small>${Math.round(gp.share * 100)}% there</small></span><i class="dt-chev" aria-hidden="true">›</i></button>` : ""}
+      <button type="button" class="dt-btn sm" data-stretchgo>${icon("clock")}50 minutes of deep work</button></article>`;
   }
   // yesterday's "start with", until the first dot of today
   function firstStepHtml() {
@@ -159,8 +182,9 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
   function heavyBanner(cal) { const h = heavyHtml(cal); return h ? `<div class="dt-card2 dt-heavycard">${h}</div>` : ""; }
   function todayTabHtml() {
-    if (D.zen && !D.sample) return `<div class="dt-otop">${todayHtml()}${tasksHtml()}</div><p class="dt-note">Focus mode: streaks, XP and the rest are hidden for now. Nothing is lost.</p>`;
-    return `${firstDotHtml()}${introHtml()}<div class="dt-otop">${bannerSlot()}${todayHtml()}${tasksHtml()}${lineupHtml()}${questsHtml()}${glimpseHtml()}</div>
+    if (D.zen && !D.sample) return `<div class="dt-otop">${todayHtml()}${handAskHtml()}${tasksHtml()}</div><p class="dt-note">Focus mode: streaks, XP and the rest are hidden for now. Nothing is lost.</p>`;
+    const hi = energyToday(D.energy, keyOf(now())) === "high";
+    return `${firstDotHtml()}${introHtml()}<div class="dt-otop">${bannerSlot()}${todayHtml()}${handAskHtml()}${hi ? stretchHtml() : ""}${tasksHtml()}${lineupHtml()}${questsHtml()}${glimpseHtml()}</div>
       <p class="dt-note">Kept on this device.</p>`;
   }
   // the last four weeks in dots, and the way into the whole story
@@ -264,10 +288,10 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     if (c.future) return "fut";
     const e = eraOf(c.d);
     const pz = !c.lvl && pausedNow().get(c.d);
-    return `l${c.lvl}${c.perfect ? " pf" : ""}${pz ? ` pz pz-${pz}` : c.shield ? " sh" : ""}${!c.lvl && !c.shield && !c.today ? " miss" : ""}${msNow().has(c.d) ? " ms" : ""}${!D.sample && D.notes?.[c.d] ? " nt" : ""}${!D.sample && D.voice?.[c.d] ? " vm" : ""}${capsNow().has(c.d) ? " cap" : ""}${!D.sample && D.stamps?.[c.d] ? " evt" : ""}${c.today ? " now" : ""}${e ? " era" : ""}${e && e.from === c.d ? " eras" : ""}`;
+    return `l${c.lvl}${c.perfect ? " pf" : ""}${pz ? ` pz pz-${pz}` : c.shield ? " sh" : ""}${!c.lvl && !c.shield && !c.today ? " miss" : ""}${msNow().has(c.d) ? " ms" : ""}${!D.sample && D.notes?.[c.d] ? " nt" : ""}${!D.sample && D.voice?.[c.d] ? " vm" : ""}${capsNow().has(c.d) ? " cap" : ""}${!D.sample && D.marks?.[c.d] ? " bm" : ""}${!D.sample && D.stamps?.[c.d] ? " evt" : ""}${c.today ? " now" : ""}${e ? " era" : ""}${e && e.from === c.d ? " eras" : ""}`;
   }
   const eraStyle = (c) => { const e = !c.future && eraOf(c.d); return e ? ` style="--eh:${eraHex(e)}"` : ""; };
-  const dayTitle = (c) => `${longDate(c.d)}: ${c.shield ? "covered by a shield" : c.total ? `${c.done} of ${c.total}` : "nothing tracked"}${c.perfect ? ", a perfect day" : ""}${msNow().has(c.d) ? ` · ${msNow().get(c.d).join(", ")}` : ""}${eraOf(c.d) ? ` · ${eraOf(c.d).name}` : ""}`;
+  const dayTitle = (c) => `${longDate(c.d)}: ${c.shield ? "covered by a shield" : c.total ? `${c.done} of ${c.total}` : "nothing tracked"}${c.perfect ? ", a perfect day" : ""}${msNow().has(c.d) ? ` · ${msNow().get(c.d).join(", ")}` : ""}${eraOf(c.d) ? ` · ${eraOf(c.d).name}` : ""}${!D.sample && D.marks?.[c.d] ? ` · ${D.marks[c.d].label}` : ""}`;
   const SVIEWS = [["year", "Year"], ["month", "Month"], ["week", "Week"], ["cmp", "Compare"], ["orbit", "Orbit"], ["rings", "Rings"], ["life", "Lifetime"], ["club", "Clubs"]];
   function storyHeroHtml() {
     const y = storyNow(), st = y.stats, back = backNow().size, sv = SVIEWS.some(([k]) => k === D.sview) ? D.sview : "year";
@@ -613,12 +637,18 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     return `<div class="dt-clubs">${rows.map((r) => `<div class="dt-club"><span class="dt-wkname">${icon(r.ic)}<span>${esc(r.name)}</span></span><span class="dt-crail">${r.cells.map((n) => `<i class="l${n === 0 ? 0 : n <= 2 ? 1 : n <= 4 ? 2 : n <= 6 ? 3 : 4}" title="${n} of 7 days"></i>`).join("")}</span><b>${r.total}</b></div>`).join("")}</div>
       <p class="dt-note">The last 26 weeks, a cell a week: the more days, the deeper. Private trackers never count.</p>`;
   }
+  // bookmarks: single days that mattered (term starts, an exam, a trip, a breakthrough), flagged on the grid
+  function marksHtml() {
+    const ms = Object.entries(D.marks || {}).filter(([d]) => d.startsWith(String(year))).sort(([a], [b]) => (a < b ? -1 : 1));
+    if (!ms.length) return "";
+    return `<div class="dt-marks"><span class="dt-kick">Bookmarks</span>${ms.map(([d, m]) => `<button type="button" class="dt-mark" data-dayview="${d}">${icon(MARKS.find(([k]) => k === m.kind)?.[2] || "flag")}<span>${esc(m.label)}</span><small>${esc(new Date(`${d}T12:00`).toLocaleDateString("en-GB", { day: "numeric", month: "short" }))}</small></button>`).join("")}</div>`;
+  }
   // chapters: bookmarks across the year, kept on this device
   function erasHtml() {
     if (D.sample) return "";
     const list = erasNow().filter((e) => e.to >= `${year}-01-01` && e.from <= `${year}-12-31`);
     return `<div class="dt-eras"><span class="dt-kick">Chapters</span>${list.map((e) => `<button type="button" class="dt-era" data-era="${esc(e.id)}" style="--eh:${eraHex(e)}"><i></i>${esc(e.name)}<small>${esc(new Date(`${e.from}T12:00`).toLocaleDateString("en-GB", { day: "numeric", month: "short" }))} – ${esc(new Date(`${e.to}T12:00`).toLocaleDateString("en-GB", { day: "numeric", month: "short" }))}</small></button>`).join("")}
-      <button type="button" class="dt-era add" data-era="">${icon("pencil")}${list.length ? "New chapter" : "Name a chapter of your year"}</button></div>`;
+      <button type="button" class="dt-era add" data-era="">${icon("pencil")}${list.length ? "New chapter" : "Name a chapter of your year"}</button></div>${marksHtml()}`;
   }
   function openEra(id) {
     const cur = (D.eras || []).find((e) => e.id === id) || { id: "", name: "", from: keyOf(now() - 13 * DAY), to: keyOf(now()), hue: "plum" };
@@ -832,11 +862,12 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // ---------- the Day sheet: everything about one day, editable in place ----------
   function openDay(d) {
     if (!d || d > keyOf(now())) return;
-    let editing = null;
+    let editing = null, naming = false;
     sheet("", (box, close) => {
       const draw = () => {
         const l = listNow(), c = checkIn(l, d), sh = new Set(shields().used).has(d), back = backNow().has(d);
-        const xp = c.done * 10 + (c.perfect ? 50 : 0) + (back ? 25 : 0);
+        const proofs = c.items.filter((x) => x.done && proofFor(x.tracker, d)).length;
+        const xp = c.done * 10 + (c.perfect ? 50 : 0) + (back ? 25 : 0) + proofs * PROOF_XP;
         const badges = [c.perfect ? `<span class="dt-pday">${icon("sparkles")}Perfect day</span>` : "", sh ? `<span class="dt-shield">${icon("shield")}Shield</span>` : "", back ? `<span class="dt-back">${icon("route")}Comeback</span>` : ""].filter(Boolean).join("");
         const row = ({ tracker: t, v, done, after }) => {
           const th = themeOf(t), yesno = t.kind === "logged" && t.options.length === 1, cur = D.logs[t.id]?.[d];
@@ -848,7 +879,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
           const pinRow = canPin ? (editing === t.id ? `<form class="dt-pinf" data-dotpinf="${esc(t.id)}"><input name="pin" maxlength="80" value="${esc(pin)}" placeholder="One line on this dot: what clicked, where you were" aria-label="${esc(`A line on ${t.name}`)}" autocomplete="off"><button type="submit" class="dt-btn sm">Pin</button></form>`
             : pin ? `<button type="button" class="dt-pinned" data-dotpin="${esc(t.id)}" aria-label="${esc(`Edit the line on ${t.name}`)}">${icon("pencil")}<span>${esc(pin)}</span></button>`
             : `<button type="button" class="dt-pinadd" data-dotpin="${esc(t.id)}">${icon("pencil")}Pin a line</button>`) : "";
-          return `<li style="${tint(t)}" class="${yesno || t.kind !== "logged" ? "" : "scale"}${pb ? " pst" : ""}${pinRow ? " haspin" : ""}">${icon(t.icon || "check")}<span><b>${esc(t.name)}</b>${value ? `<small>${esc(value)}${t.sensitive ? " · private" : ""}</small>` : ""}</span>${ctl}${pb}${pinRow ? `<div class="dt-pinrow">${pinRow}</div>` : ""}</li>`;
+          return `<li style="${tint(t)}" class="${yesno || t.kind !== "logged" ? "" : "scale"}${pb ? " pst" : ""}${pinRow ? " haspin" : ""}">${icon(t.icon || "check")}<span><b>${esc(t.name)}${done ? proofBadge(proofFor(t, d)) : ""}</b>${value || (done && proofFor(t, d)) ? `<small>${esc([value, done && proofFor(t, d) ? `verified: ${proofFor(t, d).line}` : ""].filter(Boolean).join(" · "))}${t.sensitive ? " · private" : ""}</small>` : ""}</span>${ctl}${pb}${pinRow ? `<div class="dt-pinrow">${pinRow}</div>` : ""}</li>`;
         };
         const pct = c.total ? Math.round((c.done / c.total) * 100) : 0, era = eraOf(d), ms = d.startsWith(String(year)) ? msNow().get(d) || [] : [];
         const mood = c.items.find((x) => x.tracker.scale === "mood" && x.done);
@@ -858,12 +889,22 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
               <div class="dt-dsumt"><div><b>${c.done}</b> of ${c.total} checked in${xp ? ` · <em>+${xp} XP</em>` : ""}</div>${mood ? `<small>Felt ${esc(valueLabel(mood.tracker, mood.v).toLowerCase())} · private</small>` : ""}${era ? `<span class="dt-era sm" style="--eh:${eraHex(era)}"><i></i>${esc(era.name)}</span>` : ""}${badges ? `<div class="dt-dbadges">${badges}</div>` : ""}</div></div>
             ${ms.length ? `<ul class="dt-unlock">${ms.map((m) => `<li>${icon("sparkles")}<span>${esc(m)}</span></li>`).join("")}</ul>` : ""}
             ${flashHtml(d)}
+            ${D.sample ? "" : `<div class="dt-bmrow" role="group" aria-label="Bookmark this day">${icon("flag")}${MARKS.map(([k, l]) => `<button type="button" class="dt-chip2 sm" aria-pressed="${D.marks?.[d]?.kind === k}" data-bm="${k}">${esc(k === "other" && D.marks?.[d]?.kind === "other" ? D.marks[d].label : l)}</button>`).join("")}</div>
+              ${naming ? `<form class="dt-inline dt-bmf" data-bmf><input name="m" maxlength="30" placeholder="Name this day: first gig, moved flat…" autocomplete="off" aria-label="Name this day"><button class="dt-btn sm">Bookmark</button></form>` : ""}`}
             <ul class="dt-checks dt-drows">${c.items.map(row).join("")}</ul>
             <label class="dt-note2"><span>A line about the day <small>only on this device, never on a card</small></span>
               <textarea rows="2" maxlength="160" data-note placeholder="${D.sample ? "Notes are off in the sample year" : "What happened? How did it feel?"}" ${D.sample ? "disabled" : ""}>${esc(D.notes?.[d] || "")}</textarea></label>
             ${pageHtml(d)}
             ${D.sample ? "" : `<div class="dt-voice" data-voice><span class="dt-vlabel">${icon("mic")}<span>A voice note <small>ten seconds, kept on this device</small></span></span><span class="dt-vctl">${D.voice?.[d] ? `<button type="button" class="dt-btn soft" data-vplay>${icon("play")}Play</button><button type="button" class="dt-link" data-vdel>Delete</button>` : `<button type="button" class="dt-btn soft" data-vrec>${icon("mic")}Record</button>`}</span><i class="dt-vbar" hidden><b></b></i></div>`}</div>`;
         wireVoice(box, d, draw); wirePage(box, d, draw);
+        box.querySelectorAll("[data-bm]").forEach((b) => b.addEventListener("click", () => {
+          const k = b.dataset.bm, cur = D.marks?.[d]; D.marks = { ...(D.marks || {}) };
+          if (cur?.kind === k) delete D.marks[d];
+          else if (k === "other") { naming = true; draw(); box.querySelector("[data-bmf] input")?.focus(); return; }
+          else D.marks[d] = cleanMark(k);
+          naming = false; save(); paint(); draw(); box.querySelector(`[data-bm="${k}"]`)?.focus();
+        }));
+        box.querySelector("[data-bmf]")?.addEventListener("submit", (e) => { e.preventDefault(); const m = cleanMark("other", e.target.m.value); naming = false; if (m) { D.marks = { ...(D.marks || {}), [d]: m }; save(); paint(); } draw(); });
         box.querySelector("[data-flash]")?.addEventListener("click", (e) => { const to = e.currentTarget.dataset.flash; close(); setTimeout(() => openDay(to), 0); });
         box.querySelectorAll("[data-dtog]").forEach((b) => b.addEventListener("click", () => {
           const t = byId(b.dataset.dtog), on = (values(t).get(d) || 0) > 0, fed = Object.keys(feedNow()[t.id]?.[d] || {}).length > 0;
@@ -973,7 +1014,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const streak = st.run ? `<span class="dt-streak${st.today ? " lit" : ""}" title="${esc(`Best: ${st.best} days`)}">${icon("flame")}<b>${st.run}</b><span>day${st.run === 1 ? "" : "s"}</span></span>` : "";
     const shield = sh.n ? `<span class="dt-shield" title="${esc(`${sh.n} streak shield${sh.n === 1 ? "" : "s"}: a missed day won't break your streak`)}">${icon("shield")}<b>${sh.n}</b></span>` : "";
     const pz = pausedNow().get(day), pzk = pz && PAUSE_KINDS[pz], chains = anchors(), doneIds = new Set(c.items.filter((x) => x.done).map((x) => x.tracker.id));
-    const left = pz && !c.done ? "" : c.perfect ? "" : isToday && !st.today && st.run ? `Check in today to keep your ${st.run}-day streak going` : c.left.length ? `${c.left.length} to go: ${c.left.slice(0, 3).map((t) => t.name).join(", ")}${c.left.length > 3 ? ` and ${c.left.length - 3} more` : ""}` : "";
+    const energy = isToday && !D.sample ? energyToday(D.energy, day) : "";
+    const left = energy === "low" && !c.perfect ? "Low battery: one dot is a whole day, and the minimums count in full." : pz && !c.done ? "" : c.perfect ? "" : isToday && !st.today && st.run ? `Check in today to keep your ${st.run}-day streak going` : c.left.length ? `${c.left.length} to go: ${c.left.slice(0, 3).map((t) => t.name).join(", ")}${c.left.length > 3 ? ` and ${c.left.length - 3} more` : ""}` : "";
     const pill = (d, i) => { const ci = checkIn(list, d), p = Math.round(ci.pct * 100);
       return `<button type="button" role="radio" aria-checked="${d === day}" data-cday="${d}" aria-label="${esc(`${i === 6 ? "Today" : longDate(d)}: ${ci.done} of ${ci.total}`)}"><small>${i === 6 ? "Today" : new Date(`${d}T12:00`).toLocaleDateString("en-GB", { weekday: "short" })}</small><b>${Number(d.slice(8))}</b><i class="${iced.has(d) ? "ice" : ""}" style="--p:${iced.has(d) ? 100 : p}%"></i></button>`; };
     // every row ends in the same round tick: yes/no trackers tick in one tap, the others open the log sheet on that
@@ -998,7 +1040,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       const wkp = t.weekly ? weeklyPace(values(t), day, t.weekly.n, keyOf(now())) : null;
       const wkl = wkp ? (wkp.met ? `${wkp.done} of ${wkp.n} this week: done for the week` : `${wkp.done} of ${wkp.n} this week${!done && weeklyRest(values(t), day, t.weekly.n, keyOf(now())) ? ", on pace" : ""}`) : "";
       const note = [anchor ? `After ${anchor.name}` : cue1, isFloor(t, day) && done ? `Floor: ${floorOf(D.floors, t.id) || "the small version"}` : "", wkl, sub].filter(Boolean).join(" · ");
-      return `<li class="${anchor ? "chained" : ""}${cue ? " cue" : ""}" style="${tint(t)}" data-trow="${esc(t.id)}">${anchor ? `<span class="dt-link2" aria-hidden="true">${icon("chain")}</span>` : ""}${icon(t.icon || "check")}<span><b>${esc(t.name)}</b>${note ? `<small>${esc(note.charAt(0).toUpperCase() + note.slice(1))}</small>` : ""}${fl ? `<button type="button" class="dt-floorb" data-floor="${esc(t.id)}" aria-label="${esc(`Rough day? Log the floor version of ${t.name}: ${fl}`)}">Rough day? <b>${esc(fl)}</b></button>` : ""}</span>${ctl2}</li>${chips}`;
+      return `<li class="${anchor ? "chained" : ""}${cue ? " cue" : ""}" style="${tint(t)}" data-trow="${esc(t.id)}">${anchor ? `<span class="dt-link2" aria-hidden="true">${icon("chain")}</span>` : ""}${icon(t.icon || "check")}<span><b>${esc(t.name)}${done ? proofBadge(proofFor(t, day)) : ""}</b>${note ? `<small>${esc(note.charAt(0).toUpperCase() + note.slice(1))}</small>` : ""}${fl ? `<button type="button" class="dt-floorb${energy === "low" ? " low" : ""}" data-floor="${esc(t.id)}" aria-label="${esc(`${energy === "low" ? "Minimum" : "Rough day?"} Log the floor version of ${t.name}: ${fl}`)}">${energy === "low" ? "Minimum:" : "Rough day?"} <b>${esc(fl)}</b></button>` : ""}</span>${ctl2}</li>${chips}`;
     };
     const hr = new Date(now()).getHours(), tod = hr < 5 || hr >= 21 ? "night" : hr < 10 ? "dawn" : hr < 17 ? "day" : "dusk";
     return `<article class="dt-card2 dt-today${c.perfect ? " perfect" : ""}" data-tod="${isToday ? tod : "day"}">
@@ -1006,8 +1048,9 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <div class="dt-tbar" role="progressbar" aria-label="Checked in" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></div>
       ${pzk ? `<p class="dt-pzline">${icon(pzk.icon)}<span><b>${esc(pzk.name)}</b>: ${isToday ? "today is" : "this day is"} set aside. No dot needed, and your streak is safe. Anything you log still counts.</span><button type="button" class="dt-link" data-unpause="${day}">End it</button></p>` : ""}
       ${left ? `<p class="dt-left">${esc(left)}</p>` : ""}${isToday && !pz ? rescueHtml() : ""}
+      ${isToday && !D.sample ? `<div class="dt-energy" role="radiogroup" aria-label="Energy today"><span>Energy</span>${ENERGY.map(([k, l, ic]) => `<button type="button" role="radio" aria-checked="${energy === k}" data-energy="${k}" title="${esc(l)}">${icon(ic)}<span>${esc(l.replace(" battery", ""))}</span></button>`).join("")}</div>` : ""}
       <div class="dt-cdays" role="radiogroup" aria-label="Day">${days.map(pill).join("")}</div>
-      <ul class="dt-checks">${(() => { const ord = chainOrder(c.items, chains), later = new Set(isToday ? D.later?.[day] || [] : []), now1 = ord.filter((x) => !later.has(x.tracker.id) || x.done), eve = ord.filter((x) => later.has(x.tracker.id) && !x.done);
+      <ul class="dt-checks">${(() => { const ord = energyOrder(chainOrder(c.items, chains), energy, (x) => !!floorOf(D.floors, x.tracker.id)), later = new Set(isToday ? D.later?.[day] || [] : []), now1 = ord.filter((x) => !later.has(x.tracker.id) || x.done), eve = ord.filter((x) => later.has(x.tracker.id) && !x.done);
         return `${Object.keys(D.buckets || {}).length && !D.sample ? bucketRows(now1, row) : now1.map(row).join("")}${eve.length ? `<li class="dt-eve" aria-hidden="true">${icon("moon")}This evening</li>${eve.map((x) => row(x).replace('<li class="', '<li class="later ')).join("")}` : ""}`; })()}</ul>
       <p class="dt-swipehint">Swipe a habit right to log it, a little right for its floor, left for this evening.</p>
       <div class="dt-tfoot"><button type="button" class="dt-link" data-focus>${icon("clock")}Focus or join a study train</button><button type="button" class="dt-link" data-lifehappens>${icon("moon")}Life happens: pause a few days</button>${D.deadline?.day ? "" : `<button type="button" class="dt-link" data-deadline>${icon("flag")}Count down to an exam</button>`}<button type="button" class="dt-link" data-skills>${icon("sparkles")}Keep a skill fresh</button></div></article>${isToday ? burnoutHtml() : ""}`;
@@ -1329,6 +1372,9 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       draw();
     }, { label: "Review", cls: "dt-reviewsheet" });
   }
+  // ---------- proof-of-work: a dot with a focus block, a lesson or a line behind it ----------
+  const proofFor = (t, d) => (D.sample || t.kind === "auto" || t.sensitive ? null : proofOf({ id: t.id, name: t.name, day: d, sessions: D.sessions || [], events: realEvs, pin: D.pins?.[`${t.id}|${d}`] || "" }));
+  const proofBadge = (pf) => (pf ? `<span class="dt-ver" title="${esc(`Verified: ${pf.line}`)}">${icon("check")}<span class="sr">Verified: ${esc(pf.line)}</span></span>` : "");
   // ---------- this day last year, once there's a year to look back on ----------
   const firstEver = () => once("first", () => { let f = null; for (const t of pinned()) for (const [d, v] of values(t)) if (v > 0 && (!f || d < f)) f = d; for (const d of Object.keys(D.pages || {})) if (!f || d < f) f = d; return f; });
   function flashHtml(d) {
@@ -1573,7 +1619,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     for (const t of pinned().filter((x) => x.kind === "logged")) { const on = (values(t).get(day) || 0) > 0; add(`${t.options.length === 1 && on ? "Undo" : "Log"} ${t.name}`, t.icon || "check", () => (t.options.length === 1 ? logDay(t, day, on ? 0 : 1) : openLog(t.id)), t.options.length === 1 ? "today" : "pick a value", 10); }
     add("Go to Today", "check", () => { D.tab = "today"; save(); paint(); }); add("Go to Story", "sparkles", () => { D.tab = "story"; D.zoom = null; save(); paint(); }); add("Go to Life", "star", () => { D.tab = "life"; save(); paint(); });
     add("Start a focus timer", "clock", () => openFocus()); add("New goal", "star", () => openGoal()); add("New project", "forge", () => openProject());
-    add("Open today's page", "pencil", () => openDay(day)); add("Open the Library", "layers", () => openLibrary()); add(D.zen ? "Leave focus mode" : "Focus mode: just today's habits", "moon", () => { D.zen = !D.zen; D.tab = "today"; save(); paint(); }); add("Export the vault (Markdown)", "upload", () => exportVault("md"));
+    add("Open today's page", "pencil", () => openDay(day)); add("Open the Library", "layers", () => openLibrary()); for (const [k, l] of [["compact", "Compact"], ["balanced", "Balanced"], ["spacious", "Spacious"]]) add(`Density: ${l}`, "grid", () => { D.density = k; save(); paint(); }); add(D.zen ? "Leave focus mode" : "Focus mode: just today's habits", "moon", () => { D.zen = !D.zen; D.tab = "today"; save(); paint(); }); add("Export the vault (Markdown)", "upload", () => exportVault("md"));
     for (const p of (D.projects || []).filter((x) => !x.archived)) add(`Project: ${p.name}`, "forge", () => openProject(p.id));
     for (const t of pinned()) add(`See ${t.name}'s year`, t.icon || "check", () => { D.zoom = t.id; D.tab = "story"; save(); paint(); });
     for (const k of refIndex({ pages: D.pages || {}, notes: D.notes || {}, pins: D.pins || {} }).keys()) add(`Open ${k}`, k.startsWith("#") ? "link" : "people", () => openRef(k));
@@ -1692,7 +1738,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const th = themeFor(pageSurface(), "indigo"), zt = D.zoom && byId(D.zoom);
     if (D.zoom && !zt) D.zoom = null;
     el.style.cssText = `--dt-bg:${th.bg};--dt-card:${th.card};--dt-ink:${th.ink};--dt-mute:${th.mute};--dt-line:${th.line};--dt-track:${th.track};--dt-accent:${th.accent};--dt-accent2:${th.ramp[1]}`;
-    el.dataset.dark = th.dark ? "1" : ""; el.dataset.surface = pageSurface(); el.classList.toggle("dt-zenon", !!D.zen && D.tab === "today" && !D.sample);
+    el.dataset.dark = th.dark ? "1" : ""; el.dataset.surface = pageSurface(); el.classList.toggle("dt-zenon", !!D.zen && D.tab === "today" && !D.sample); el.dataset.density = ["compact", "spacious"].includes(D.density) ? D.density : "balanced";
     const view = { today: todayTabHtml, story: () => (zt ? trackerHtml(zt) : storyHtml()), life: lifeHtml, week: weekHtml, topics: topicsHtml, grade: gradeHtml }[D.tab]();
     el.innerHTML = `<header class="dt-top"><div><span class="dt-kick">Your year</span><h2>${year} in Gradify</h2></div>
         <span class="dt-topb"><button type="button" class="dt-btn soft dt-kbtn" data-palette aria-label="Command bar" title="Log, jump or jot (${/Mac|iPhone|iPad/.test(navigator.platform || "") ? "⌘" : "Ctrl "}K)">${icon("search")}<kbd>${/Mac|iPhone|iPad/.test(navigator.platform || "") ? "⌘" : "Ctrl "}K</kbd></button><button type="button" class="dt-btn soft dt-kbtn" data-library aria-label="Library" title="Library: tags, write-ups, blueprints and your vault">${icon("layers")}</button><button type="button" class="dt-btn" data-share>${icon("share")}Share</button></span></header>${playerHtml()}
@@ -1838,7 +1884,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // credit focus minutes to a habit for today: Study hours counts them up; a yes/no habit is done; a scale gets its first step
   function creditFocus(t, minutes) {
     if (!t || minutes < 5) return;
-    D.sessions = [...(D.sessions || []).slice(-300), { t: now() - minutes * 60000, m: Math.round(minutes) }];
+    D.sessions = [...(D.sessions || []).slice(-300), { t: now() - minutes * 60000, m: Math.round(minutes), h: t.id }];
+    handAsk = { from: `${t.name}, ${Math.round(minutes)} minutes` };
     const day = keyOf(now()); D.focusMin = { [day]: { ...(D.focusMin?.[day] || {}), [t.id]: (D.focusMin?.[day]?.[t.id] || 0) + Math.round(minutes) } };
     const total = D.focusMin[day][t.id], cur = D.logs[t.id]?.[day] || 0;
     const v = t.id === "hours" ? Math.max(cur, hoursFor(total, t.options)) : t.options.length === 1 ? 1 : cur || Math.min(...t.options.map(([x]) => x));
@@ -2144,6 +2191,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
           <ul class="dt-mlist">${trackers().map((t) => `<li style="${tint(t)}"><button type="button" class="dt-mrow" data-open="${esc(t.id)}">${icon(t.icon || "check")}<span>${esc(t.name)}</span><small>${t.kind === "auto" ? "Automatic" : t.kind === "habit" ? "Habit" : t.custom ? "Yours" : "You log it"}</small></button>
             <input type="checkbox" role="switch" data-pin="${esc(t.id)}" ${D.pinned.includes(t.id) ? "checked" : ""} aria-label="${esc(`Show ${t.name} on the overview`)}"></li>`).join("")}</ul>
           <div class="dt-field"><span>Theme</span><div class="dt-themes dt-tgrid2" role="radiogroup" aria-label="Theme"><button type="button" role="radio" aria-checked="${D.surface === "auto"}" data-mtheme="auto"><i class="auto" style="--a:#ffffff;--b:#08080c;--c:#1d1d1f"></i>Match the site</button>${BOARD_THEMES.map((k) => `<button type="button" role="radio" aria-checked="${D.surface === k}" data-mtheme="${k}"><i style="--a:${SURFACES[k].bg};--b:${SURFACES[k].card};--c:${SURFACES[k].ink}"></i>${SURFACES[k].name}</button>`).join("")}</div></div>
+          <div class="dt-field"><span>Density <small>compact for scanning, spacious for calm evenings</small></span><div class="dt-seg sm" role="radiogroup" aria-label="Density">${[["compact", "Compact"], ["balanced", "Balanced"], ["spacious", "Spacious"]].map(([k, l]) => `<button type="button" role="radio" aria-checked="${(D.density || "balanced") === k}" data-density="${k}">${l}</button>`).join("")}</div></div>
           <div class="dt-field"><span>My day ends at <small>for late nights: logs before then count for the day before</small></span><div class="dt-seg sm" role="radiogroup" aria-label="My day ends at">${[[0, "Midnight"], [2, "2am"], [3, "3am"], [4, "4am"]].map(([n, l]) => `<button type="button" role="radio" aria-checked="${(Number(D.dayEnds) || 0) === n}" data-dayends="${n}">${l}</button>`).join("")}</div></div>
           <label class="dt-switch"><span>Sounds and haptics <small>a soft chime with each dot</small></span><input type="checkbox" role="switch" data-sound-in ${D.sound !== false ? "checked" : ""}></label>
           ${soc.state === "ready" ? `<label class="dt-switch"><span>Morning brief on my lock screen <small>yesterday, today's three and any countdown, at your digest hour, when notifications are on. Private trackers stay out.</small></span><input type="checkbox" role="switch" data-briefpush ${D.briefPush ? "checked" : ""}></label>` : ""}
@@ -2152,6 +2200,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         box.querySelectorAll("[data-pin]").forEach((c) => c.addEventListener("change", () => { const id = c.dataset.pin; D.pinned = c.checked ? [...D.pinned.filter((x) => x !== id), id] : D.pinned.filter((x) => x !== id); save(); paint(); }));
         box.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => { close(); openSettings(b.dataset.open); }));
         box.querySelector("[data-new]").addEventListener("click", () => { close(); openNew(); });
+        box.querySelectorAll("[data-density]").forEach((b) => b.addEventListener("click", () => { D.density = b.dataset.density; save(); paint(); draw(); box.querySelector(`[data-density="${b.dataset.density}"]`)?.focus(); }));
         box.querySelectorAll("[data-dayends]").forEach((b) => b.addEventListener("click", () => { D.dayEnds = Number(b.dataset.dayends); save(); paint(); draw(); box.querySelector(`[data-dayends="${b.dataset.dayends}"]`)?.focus(); }));
         box.querySelector("[data-sound-in]").addEventListener("change", (e) => { D.sound = e.target.checked; save(); if (e.target.checked) chime(0); });
         box.querySelector("[data-briefpush]")?.addEventListener("change", (e) => { D.briefPush = e.target.checked; save(); if (D.briefPush) { briefSoon(); toast("Your brief will arrive with your morning notification. Turn notifications on in Settings if they're off.", { key: "dt-brief" }); } else soc.db.from("dot_briefs").delete().eq("for_day", keyOf(now() + DAY)).then(() => {}, () => {}); });
@@ -2340,7 +2389,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else if (ds.skok || ds.skshaky) { const id = ds.skok || ds.skshaky, ok = !!ds.skok; D.skills = (D.skills || []).map((x) => (x.id === id ? checkSkill(x, ok, { now: now() }) : x)); save(); paint(); const sk = D.skills.find((x) => x.id === id); toast(ok ? `${sk.name}: still got it. Next check-in ${skillLine(sk, now()).split("next ")[1]}.` : `${sk.name}: back to a check-in in three days. That's how it sticks.`, { key: "dt-skill" }); }
     else if ("reset" in ds) openReset();
     else if (ds.bk) { const k = `${checkDay || keyOf(now())}|${ds.bk}`; unfold.has(k) ? unfold.delete(k) : unfold.add(k); paint(); el.querySelector(`[data-bk="${ds.bk}"]`)?.focus(); }
-    else if (ds.task) { D.tasks = toggleTask(D.tasks || [], ds.task, now()); save(); paint(); const t = (D.tasks || []).find((x) => x.id === ds.task); if (t?.done) { navigator.vibrate?.(8); if (D.sound !== false) chime(2); } el.querySelector(`[data-task="${CSS.escape(ds.task)}"]`)?.focus(); }
+    else if (ds.task) { D.tasks = toggleTask(D.tasks || [], ds.task, now()); save(); paint(); const t = (D.tasks || []).find((x) => x.id === ds.task); if (t?.done) { navigator.vibrate?.(8); if (D.sound !== false) chime(2); handAsk = { from: t.text }; paint(); } el.querySelector(`[data-task="${CSS.escape(ds.task)}"]`)?.focus(); }
     else if (ds.taskdel) { D.tasks = (D.tasks || []).filter((x) => x.id !== ds.taskdel); save(); paint(); }
     else if ("goalnew" in ds) openGoal();
     else if (ds.goaledit) openGoal(ds.goaledit);
@@ -2362,6 +2411,11 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else if ("ctxtoday" in ds) openDay(keyOf(now()));
     else if ("palette" in ds) openPalette();
     else if ("library" in ds) openLibrary();
+    else if (ds.energy) { const day = keyOf(now()), was = energyToday(D.energy, day); D.energy = was === ds.energy ? null : { day, mode: ds.energy }; save(); paint(); el.querySelector(`[data-energy="${ds.energy}"]`)?.focus();
+      if (!was || was !== ds.energy) toast(ds.energy === "low" ? "Low battery: the minimums are the plan today." : ds.energy === "high" ? "High battery: a stretch is waiting under Today." : "Steady it is.", { key: "dt-energy" }); }
+    else if ("handok" in ds) { D.handoff = null; save(); paint(); }
+    else if ("handno" in ds) { handAsk = null; paint(); }
+    else if ("stretchgo" in ds) { D.fmins = 50; save(); openFocus(); }
     else if (ds.onboard) openOnboard(ds.onboard);
     else if (ds.ctxhide) { const day = keyOf(now()), cur = D.ctxHide?.day === day ? D.ctxHide.keys : []; D.ctxHide = { day, keys: [...new Set([...cur, ds.ctxhide])] }; save(); paint(); toast("Hidden until tomorrow.", { key: "dt-ctxhide", undo: () => { D.ctxHide = { day, keys: cur }; save(); paint(); } }); }
     else if ("ctxmore" in ds) { ctxMore = !ctxMore; paint(); el.querySelector("[data-ctxmore]")?.focus(); }
@@ -2410,6 +2464,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else if (ds.monthSeen) { D.monthSeen = ds.monthSeen; save(); paint(); el.querySelector("[data-tab][aria-selected=true]")?.focus(); }
   });
   el.addEventListener("submit", (e) => {
+    const ha = e.target.closest("[data-handask]");
+    if (ha) { e.preventDefault(); const h = cleanHandoff(ha.elements.h.value, handAsk?.from, now()); handAsk = null; if (h) { D.handoff = h; save(); toast("Saved. It'll be waiting when you're back.", { key: "dt-hand" }); } paint(); return; }
     const f = e.target.closest("[data-taskadd]"); if (!f) return;
     e.preventDefault(); const day = f.dataset.taskadd, text = f.elements.t.value, link = f.elements.link?.value || "";
     if (!canAddTask(D.tasks || [], day)) return toast("Three a day keeps it doable. Finish or remove one first.", { key: "dt-task" });
