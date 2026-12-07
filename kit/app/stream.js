@@ -14,7 +14,7 @@ const BLOCKED = "gradify.community.blocked";
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* fine */ } };
 const SCOPE = "gradify.stream.scope", STARTER = "gradify.stream.starter", DOTS = "gradify.dots", FOLDS = "gradify.stream.folds", CTAB = "gradify.stream.ctab";
-// what's folded away, kept between visits: { live, pacer }
+// what's folded away, kept between visits: { live, pacer, duo }
 const folds = () => read(FOLDS, {}), setFold = (k, v) => write(FOLDS, { ...folds(), [k]: v });
 // an address can open a club on a tab: #/community/stream?club=study&tab=season (from a push, a link, a share)
 const hashQ = () => { const i = location.hash.indexOf("?"); return new URLSearchParams(i >= 0 ? location.hash.slice(i + 1) : ""); };
@@ -45,13 +45,21 @@ export async function renderStream(C) {
     <button type="button" class="btn btn-ghost lg btn-sm st-moreb" hidden><span>Show older</span></button>
     <details class="st-priv"><summary>${icon("lock")}Private by design</summary><p>Only habits you share show here, and only to who you chose. Rate my day, Did I cry today? and Period never leave your device.</p></details></div>`;
   const list = C.body.querySelector(".st-list"), moreB = C.body.querySelector(".st-moreb"), club = C.body.querySelector(".st-club"), starter = C.body.querySelector(".st-starter");
+  // taps made with no connection (cheers, shelf changes) wait here and go when it's back
+  const QK = "gradify.stream.queue", offline = (err) => (typeof navigator !== "undefined" && navigator.onLine === false) || /Failed to fetch|NetworkError|Load failed|network/i.test(err?.message || "");
+  const queue = (a) => write(QK, [...read(QK, []), { ...a, at: Date.now() }].slice(-30));
+  // your topics (your shelf titles, every club), for the "Same topic" cue; read once, again after a shelf change
+  let myTopics = null;
   // friends in a study session right now (kit/game/live.js); quietly nothing if the table isn't there yet
   const liveBox = C.body.querySelector(".st-livebox"), drawLive = async () => {
     if (!liveBox.isConnected) return clearInterval(liveTick);
-    const [{ data, error }, ch, ct] = await Promise.all([C.db.rpc("dot_live_now"), C.db.rpc("dot_live_cheers_now"), C.db.rpc("dot_live_session_count")]);
+    const [{ data, error }, ch, ct, sh] = await Promise.all([C.db.rpc("dot_live_now"), C.db.rpc("dot_live_cheers_now"), C.db.rpc("dot_live_session_count"),
+      myTopics ? { data: null } : C.db.from("dot_shelf").select("title").eq("user_id", C.me.user_id)]);
+    if (!myTopics) myTopics = new Set(sh.error ? [] : (sh.data || []).map((r) => String(r.title).trim().toLowerCase()));
+    const mineNow = (data || []).find((r) => r.me)?.what, topics = new Set([...myTopics, ...(mineNow ? [String(mineNow).trim().toLowerCase()] : [])]);
     const cheers = ch.error ? null : new Map((ch.data || []).map((r) => [r.user_id, r]));
     for (const r of error ? [] : data || []) if (!r.me && r.user_id) seen.set(r.user_id, r.what ? `Studying ${String(r.what).slice(0, 30)} now` : "Studying now");
-    liveBox.innerHTML = error ? "" : liveHtml(data || [], { cheers, total: ct.error ? 0 : Number(ct.data) || 0, folded: !!folds().live });
+    liveBox.innerHTML = error ? "" : liveHtml(data || [], { cheers, total: ct.error ? 0 : Number(ct.data) || 0, folded: !!folds().live, topics });
   };
   // slipstreams open to you right now (the third migration): quietly nothing until it's there
   const slipBox = C.body.querySelector(".st-slipbox"), drawSlip = async () => {
@@ -106,6 +114,7 @@ export async function renderStream(C) {
   }
   // the Pacer: a steady rabbit on the weekly board (3, 5 or 7 days a week, or none), chosen on this device
   const PACE = "gradify.stream.pacer";
+  const PNAME = { 3: "Light", 5: "Steady", 7: "Push" }, CRUNCH = "gradify.stream.crunch";
   const pacerPace = () => { const v = read(PACE); return typeof v === "number" && (v === 0 || PACES.includes(v)) ? v : 5; };
   // inside a club, three tabs instead of one long scroll: the week's board, the season, and the people
   const CTABS = [["week", "This week", "calendar"], ["season", "Season", "trophy"], ["people", "People", "people"]];
@@ -124,9 +133,9 @@ export async function renderStream(C) {
       shelfOn ? C.db.rpc("dot_shelf_peers", { p_club: slug }) : { data: [] },
       shelfOn ? C.db.rpc("dot_shelf_club", { p_club: slug }) : { data: [] }]);
     shelfNow = shelfMine.error ? null : (shelfMine.data || [])[0] || null;
-    const joined = (mine || []).length > 0, pace = pacerPace(), top = withPacer((board || []).filter((r) => r.days_week || r.days_90 || r.me).slice(0, 10), pace);
+    const joined = (mine || []).length > 0, pace = pacerPace(), crunch = !!read(CRUNCH, false), top = withPacer((board || []).filter((r) => r.days_week || r.days_90 || r.me).slice(0, 10), pace).filter((r) => !crunch || r.me || r.pacer);
     // the 90-day pillars: the three most consistent members over the last 90 days
-    const pillars = [...(board || [])].filter((r) => r.days_90 > 0).sort((a, b) => b.days_90 - a.days_90).slice(0, 3);
+    const pillars = crunch ? [] : [...(board || [])].filter((r) => r.days_90 > 0).sort((a, b) => b.days_90 - a.days_90).slice(0, 3);
     if (sess?.live && !picked.has(slug)) clubTab = "week";
     if (joined) for (const r of board || []) if (!r.me && r.user_id) seen.set(r.user_id, seen.get(r.user_id) || `In ${name} with you`);
     club.innerHTML = `<article class="st-clubc${sess?.live ? " st-live-s" : ""}"><header><span class="st-hab">${icon(ic)}</span><div><h3>${esc(name)}</h3><small>${joined ? "You're in" : "Days, not hours"} · ${(board || []).length} on the board · resets every Monday</small></div>
@@ -134,15 +143,15 @@ export async function renderStream(C) {
       <div class="st-ctabs" role="tablist" aria-label="${esc(name)}" style="--i:${CTABS.findIndex(([k]) => k === clubTab)};--n:${CTABS.length}"><i class="st-ctpill" aria-hidden="true"></i>${CTABS.map(([k, l, ic2]) => `<button type="button" role="tab" id="st-ct-${k}" aria-controls="st-cp-${k}" aria-selected="${clubTab === k}" tabindex="${clubTab === k ? 0 : -1}" data-ctab="${k}">${icon(ic2)}${l}</button>`).join("")}</div>
       <div class="st-cpanel" role="tabpanel" id="st-cp-week" aria-labelledby="st-ct-week" ${clubTab === "week" ? "" : "hidden"}>
       ${sessionHtml(sess, { members: sc.data?.[0]?.members || 0, me: !!sc.data?.[0]?.me, club: slug })}
-      <div class="st-bhead${folds().pacer ? " folded" : ""}"><h4>This week</h4><button type="button" class="st-psum" data-pacefold aria-expanded="${!folds().pacer}">${icon("route")}${pace ? `${pace}/wk` : "No pacer"} · ${verified ? "Verified only" : "All days"}<i class="st-chev${folds().pacer ? "" : " up"}" aria-hidden="true"></i></button><div class="seg-chips st-pseg" role="group" aria-label="The Pacer's pace">${[...PACES, 0].map((p) => `<button type="button" class="chip" data-pace="${p}" aria-pressed="${p === pace}">${p ? `${p}/wk` : "No pacer"}</button>`).join("")}</div><div class="seg-chips st-vseg" role="group" aria-label="Which days count"><button type="button" class="chip" data-verified="0" aria-pressed="${!verified}">All days</button><button type="button" class="chip" data-verified="1" aria-pressed="${verified}">${icon("check")}Verified only</button></div></div>
-      ${top.length ? `<ol class="st-board">${top.map((r, i) => r.pacer ? `<li class="st-pacer"><span class="st-rank">${icon("route")}</span><span class="st-pav" aria-hidden="true">${icon("flame")}</span><b>Pacer<small>${r.pace} days a week, steady</small></b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>` : `<li class="${r.me ? "me" : ""}"><span class="st-rank">${i + 1 - top.slice(0, i).filter((x) => x.pacer).length}</span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>`).join("")}</ol>`
-        : `<p class="sub">${verified ? "No verified days this week yet. A post is verified when Gradify activity, like a lesson or a review, backs it up." : joined ? "No one has posted to this club this week. Post a check-in and you're top." : "Join to show on this week's board. It counts days, not hours, so everyone can be on top."}</p>`}</div>
+      <div class="st-bhead${folds().pacer ? " folded" : ""}"><h4>This week</h4>${verified || pace !== 5 || crunch ? `<button type="button" class="st-preset" data-preset>Reset</button>` : ""}<button type="button" class="st-psum" data-pacefold aria-expanded="${!folds().pacer}">${icon("route")}${pace ? `${PNAME[pace]} ${pace}/wk` : "No pacer"} · ${crunch ? "Just me" : verified ? "Verified only" : "All days"}<i class="st-chev${folds().pacer ? "" : " up"}" aria-hidden="true"></i></button><div class="seg-chips st-pseg" role="group" aria-label="The Pacer's pace">${[...PACES, 0].map((p) => `<button type="button" class="chip" data-pace="${p}" aria-pressed="${p === pace}">${p ? `${PNAME[p]} ${p}/wk` : "No pacer"}</button>`).join("")}</div><div class="seg-chips st-vseg" role="group" aria-label="Which days count"><button type="button" class="chip" data-verified="0" aria-pressed="${!verified}">All days</button><button type="button" class="chip" data-verified="1" aria-pressed="${verified}">${icon("check")}Verified only</button><button type="button" class="chip" data-crunch aria-pressed="${crunch}" title="Exam crunch: hide the ranks, keep you and the Pacer">${icon("moon")}Just me</button></div></div>
+      ${top.length ? `<ol class="st-board">${top.map((r, i) => r.pacer ? `<li class="st-pacer"><span class="st-rank">${icon("route")}</span><span class="st-pav" aria-hidden="true">${icon("flame")}</span><b>Pacer<small>${PNAME[r.pace] || "Steady"}: ${r.pace} days a week</small></b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>` : `<li class="${r.me ? "me" : ""}"><span class="st-rank">${crunch ? "" : i + 1 - top.slice(0, i).filter((x) => x.pacer).length}</span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>`).join("")}</ol>`
+        : `<p class="sub">${verified ? `No verified days this week yet: a post is verified when Gradify activity backs it up. <button type="button" class="linkish" data-verified="0">Show all days</button>` : joined ? "No one has posted to this club this week. Post a check-in and you're top." : "Join to show on this week's board. It counts days, not hours, so everyone can be on top."}</p>`}</div>
       <div class="st-cpanel" role="tabpanel" id="st-cp-season" aria-labelledby="st-ct-season" ${clubTab === "season" ? "" : "hidden"}>
       ${weeks.error ? "" : `${seasonHtml(weeks.data || [])}${stampsHtml(weeks.data || [])}${mosaicHtml(weeks.data || [], { club: slug })}`}</div>
       <div class="st-cpanel" role="tabpanel" id="st-cp-people" aria-labelledby="st-ct-people" ${clubTab === "people" ? "" : "hidden"}>
       ${pillars.length ? `<div class="st-pillars"><h4>${icon("award")}90-day pillars</h4><ol>${pillars.map((r, i) => `<li class="${r.me ? "me" : ""}"><span class="st-rank">${i + 1}</span>${avatar(r.user_id, r.display_name)}<span class="st-pname"><b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><small>${r.days_90} of 90 days</small></span><span class="st-bar" role="img" aria-label="${r.days_90} of 90 days"><i style="width:${Math.round((100 * Math.min(90, r.days_90)) / 90)}%"></i></span></li>`).join("")}</ol></div>` : ""}
       ${spot.error ? "" : spotlightHtml(spot.data || [])}${hall.error ? "" : hallHtml(hall.data || [])}
-      ${shelfOn && joined && !shelfMine.error ? shelfHtml(slug, { mine: shelfNow, peers: shelfPeers.data || [], titles: (shelfTitles.data || []).filter((t) => !shelfNow || t.title.toLowerCase() !== shelfNow.title.toLowerCase()).slice(0, 6) }) : ""}</div></article>`;
+      ${shelfOn && joined && !shelfMine.error ? shelfHtml(slug, { mine: shelfNow, peers: shelfPeers.data || [], titles: (shelfTitles.data || []).slice(0, 6) }) : ""}</div></article>`;
     for (const p of club.querySelectorAll(".st-cpanel")) if (!p.children.length) p.innerHTML = `<p class="sub">${p.id === "st-cp-season" ? "The season starts showing once the club has a week of days together." : "Pillars, comebacks and the shelf show up here as the club fills in."}</p>`;
   }
   // duels and accountability partners, with friends (shown on Following); quietly nothing before the migration
@@ -151,11 +160,21 @@ export async function renderStream(C) {
     if (scope !== "following") { duo.innerHTML = ""; return; }
     const [du, pa] = await Promise.all([C.db.rpc("dot_duels_mine"), C.db.rpc("dot_partners_mine")]);
     if (du.error || pa.error || scope !== "following") { duo.innerHTML = ""; return; }
-    const duels = (du.data || []).filter((d) => d.status === "pending" || !d.starts || new Date(`${d.starts}T12:00:00`).getTime() + 7 * 864e5 > Date.now() - 3 * 864e5);
+    const duels = (du.data || []).filter((d) => d.status === "pending" || !d.starts || new Date(`${d.starts}T12:00:00`).getTime() + 7 * 864e5 > Date.now() - 3 * 864e5), pals = pa.data || [];
+    if (!duels.length && !pals.length) {
+      duo.innerHTML = `<article class="st-clubc st-duo0"><span class="st-duo0t">${icon("trophy")}<span><b>Duels and partners</b><small>Race a friend for a week, or get a nudge.</small></span></span>
+        <span class="st-duo0b"><button type="button" class="btn btn-ghost lg btn-sm" data-duel-new><span>Duel</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-partner-add><span>Partner</span></button></span></article>`;
+      return;
+    }
+    // folded (remembered): one line; an open challenge keeps it open, as it needs an answer
+    if (folds().duo && !duels.some((d) => d.status === "pending")) {
+      duo.innerHTML = `<button type="button" class="st-lpill st-duof" data-duofold aria-expanded="false">${icon("trophy")}<b>Duels and partners</b><small>${duels.length ? `${duels.length} duel${duels.length === 1 ? "" : "s"}` : "No duels"} · ${pals.length} partner${pals.length === 1 ? "" : "s"}</small><i class="st-chev" aria-hidden="true"></i></button>`;
+      return;
+    }
     duo.innerHTML = `<article class="st-clubc st-duo-c"><div class="st-duels"><h4>${icon("trophy")}Duels</h4>
       ${duels.length ? `<ul>${duels.map((d) => duelHtml(d)).join("")}</ul>` : `<p class="sub">Seven days, one habit, a friend: a day you both do scores for both.</p>`}
       <button type="button" class="btn btn-ghost lg btn-sm" data-duel-new><span>Challenge a friend</span></button></div>
-      ${partnersHtml(pa.data || [])}</article>`;
+      ${partnersHtml(pals)}<button type="button" class="st-lfold st-duofx" data-duofold aria-expanded="true" aria-label="Fold duels and partners"><i class="st-chev up" aria-hidden="true"></i></button></article>`;
   };
   // pick a friend (mutual follows), then something
   async function pickFriend(title, then) {
@@ -201,6 +220,27 @@ export async function renderStream(C) {
       if (error) { say(error.message); return; }
       d.close?.(); clubHead();
     });
+  }
+  // one tap on a club title: on your shelf at once (one title per club, so it takes the old one's place), Undo to put it back
+  function shelfPick(slug, b) {
+    const title = b.dataset.shelfpick, kind = b.dataset.kind, off = b.getAttribute("aria-pressed") === "true", prev = shelfNow ? { ...shelfNow } : null;
+    const flip = (t) => club.querySelectorAll(".st-tchip").forEach((c) => { const x = c.querySelector("[data-shelfpick]"), on = !!t && x.dataset.shelfpick.toLowerCase() === t.toLowerCase(); c.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); x.querySelector(".st-tplus").textContent = on ? "✓" : "+"; });
+    flip(off ? null : title); haptic("light");
+    const put = (row) => C.db.from("dot_shelf").upsert({ user_id: C.me.user_id, club: slug, kind: row.kind, title: row.title, progress: Number(row.progress) || 0 });
+    const drop = () => C.db.from("dot_shelf").delete().eq("club", slug).eq("user_id", C.me.user_id);
+    (async () => {
+      const { error } = off ? await drop() : await put({ title, kind, progress: 0 });
+      if (error && offline(error)) { queue({ k: "shelf", slug, row: off ? null : { title, kind, progress: 0 } }); say(`You're offline: ${title} goes ${off ? "off" : "on"} your shelf when you're back.`); return; }
+      if (error) { haptic("error"); flip(prev?.title || null); say(error.message); return; }
+      myTopics = null; clubHead();
+      say(off ? `${title} is off your shelf.` : `${title} is on your shelf${prev && prev.title.toLowerCase() !== title.toLowerCase() ? `, in place of ${prev.title}` : ""}.`, { key: "st-shelf", ...(off ? {} : { action: { label: "Recall it tomorrow", run: () => {
+        const D = read(DOTS, {}), t = new Date(); t.setDate(t.getDate() + 1); const day = t.toLocaleDateString("en-CA"), text = `10-minute recall: ${title}`;
+        if (!(D.tasks || []).some((k) => k.text === text && !k.done)) write(DOTS, { ...D, tasks: [...(D.tasks || []), { id: `k:${Date.now().toString(36)}`, text, day, done: false }] });
+        say(`On tomorrow's list: ${text}.`, { key: "st-shelfq" });
+      } } }), undo: async () => {
+        const r = prev ? await put(prev) : await drop(); if (r.error) return false; myTopics = null; clubHead(); return true;
+      } });
+    })();
   }
   C.body.addEventListener("change", async (e) => {
     const r = e.target.closest("[data-shelfp]"); if (!r || !scope.startsWith("club:")) return;
@@ -293,6 +333,9 @@ export async function renderStream(C) {
 
   C.body.addEventListener("click", (e) => {
     const s = e.target.closest("[data-scope]"); if (s) { go(s.dataset.scope); return; }
+    if (e.target.closest("[data-duofold]")) { setFold("duo", !folds().duo); haptic("light"); drawDuo().then(() => duo.querySelector("[data-duofold]")?.focus()); return; }
+    if (e.target.closest("[data-preset]")) { verified = false; write(PACE, 5); write(CRUNCH, false); haptic("selection"); clubHead(); return; }
+    if (e.target.closest("[data-crunch]")) { write(CRUNCH, !read(CRUNCH, false)); haptic("selection"); clubHead(); return; }
     if (e.target.closest("[data-livefold]")) { setFold("live", !folds().live); haptic("light"); drawLive().then(() => liveBox.querySelector("[data-livefold]")?.focus()); return; }
     if (e.target.closest("[data-pacefold]")) { const b = club.querySelector(".st-bhead"), f = !folds().pacer; setFold("pacer", f); haptic("light"); b?.classList.toggle("folded", f); const p = b?.querySelector("[data-pacefold]"); if (p) { p.setAttribute("aria-expanded", String(!f)); p.querySelector(".st-chev")?.classList.toggle("up", !f); } return; }
     // a cheer lands at once; if the server says no, it goes back the way it was
@@ -303,6 +346,7 @@ export async function renderStream(C) {
       (async () => {
         const { error } = await C.db.from("dot_live_cheers").insert({ to_user: ch.dataset.cheer });
         if (!error) return;
+        if (offline(error)) { queue({ k: "cheer", to: ch.dataset.cheer }); say("You're offline: the cheer goes when you're back."); return; }
         haptic("error"); ch.classList.remove("pop"); ch.innerHTML = was;
         if (/54000|ten minutes/.test(`${error.code} ${error.message}`)) say("You cheered them a moment ago."); else { ch.disabled = false; say(error.message); }
       })();
@@ -331,7 +375,7 @@ export async function renderStream(C) {
       return;
     }
     if (e.target.closest("[data-shelfset]")) { setShelf(scope.slice(5)); return; }
-    const sp = e.target.closest("[data-shelfpick]"); if (sp) { setShelf(scope.slice(5), { title: sp.dataset.shelfpick, kind: sp.dataset.kind }); return; }
+    const sp = e.target.closest("[data-shelfpick]"); if (sp) { shelfPick(scope.slice(5), sp); return; }
     const ct = e.target.closest("[data-ctab]"); if (ct) { setClubTab(ct.dataset.ctab); return; }
     const v = e.target.closest("[data-verified]"); if (v) { verified = v.dataset.verified === "1"; haptic("selection"); clubHead(); return; }
     const pc = e.target.closest("[data-pace]"); if (pc) { write(PACE, Number(pc.dataset.pace)); haptic("selection"); clubHead(); return; }
@@ -353,5 +397,31 @@ export async function renderStream(C) {
     if (e.target.closest(".st-moreb")) { load(true); return; }
     act(e, null);
   });
-  draw(); load(); clubHead(); drawDuo();
+  async function flush() {
+    const q = read(QK, []); if (!q.length || navigator.onLine === false) return;
+    write(QK, []); const left = [];
+    for (const a of q) {
+      if (Date.now() - (a.at || 0) > 864e5) continue;   // a day old: let it go
+      const r = a.k === "cheer" ? await C.db.from("dot_live_cheers").insert({ to_user: a.to })
+        : a.row ? await C.db.from("dot_shelf").upsert({ user_id: C.me.user_id, club: a.slug, ...a.row }) : await C.db.from("dot_shelf").delete().eq("club", a.slug).eq("user_id", C.me.user_id);
+      if (r.error && offline(r.error)) left.push(a);
+    }
+    if (left.length) { write(QK, [...left, ...read(QK, [])]); return; }
+    say(`Back online: ${q.length === 1 ? "your saved tap" : `${q.length} saved taps`} went through.`); myTopics = null; clubHead(); drawLive();
+  }
+  const onLine = () => { if (!C.body.querySelector(".st")) { removeEventListener("online", onLine); return; } flush(); };
+  addEventListener("online", onLine);
+  // where you were: the scroll comes back when you return within a quarter of an hour
+  const SK = "gradify.stream.scroll";
+  let scrollT = 0; const onScroll = () => { if (!C.body.querySelector(".st")) { removeEventListener("scroll", onScroll); return; } clearTimeout(scrollT); scrollT = setTimeout(() => { try { sessionStorage.setItem(SK, JSON.stringify({ y: scrollY, s: scope, at: Date.now() })); } catch { /* fine */ } }, 150); };
+  addEventListener("scroll", onScroll, { passive: true });
+  // a topic you tap here goes with you: into search (with a way back) and into Focus on the dots board
+  C.body.addEventListener("click", (e) => {
+    const a = e.target.closest(".st-topic, .st-tsearch"); if (!a) return;
+    const what = a.classList.contains("st-tsearch") ? a.closest(".st-tchip")?.querySelector("[data-shelfpick]")?.dataset.shelfpick : a.textContent.trim();
+    const slug = scope.startsWith("club:") ? scope.slice(5) : "", cname = slug ? (CLUBS.find(([k]) => k === slug) || [])[1] : "";
+    try { sessionStorage.setItem("gradify.back", JSON.stringify({ href: `#/community/stream${slug ? `?club=${slug}&tab=${clubTab}` : ""}`, label: slug ? `${cname} · ${(CTABS.find(([k]) => k === clubTab) || [])[1] || ""}` : "Stream", at: Date.now() })); } catch { /* fine */ }
+    if (what) write("gradify.topic", { what: String(what).slice(0, 60), at: Date.now() });
+  }, true);
+  draw(); load().then(() => { try { const v = JSON.parse(sessionStorage.getItem(SK) || "null"); if (v && v.s === scope && Date.now() - v.at < 9e5 && v.y > 0) requestAnimationFrame(() => scrollTo(0, v.y)); } catch { /* fine */ } }); clubHead(); drawDuo(); flush();
 }

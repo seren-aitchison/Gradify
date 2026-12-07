@@ -1781,3 +1781,16 @@ html.dt-peeking { -webkit-user-select: none; user-select: none; }
 .dt-wread { margin-top: 8px; }
 .dt-tlist li:has(.dt-tfoc) { grid-template-columns: 20px minmax(0, 1fr) auto auto; gap: 8px 10px; }
 .dt-frbars > span { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+/* a post inside a club's open session: which stamp it counts toward */
+.dt-pstamp { display: flex; gap: 6px; align-items: center; margin: 0; padding: 8px 10px; border-radius: 12px; font-size: 13px; font-weight: 600; color: #a1520b; background: color-mix(in srgb, #f59e0b 14%, transparent); } .dt-pstamp svg { width: 14px; height: 14px; flex: none; }
+:root[data-theme="dark"] .dt-pstamp { color: #fbc36b; }
+/* back to the club a session's Focus came from */
+.dt-backc { width: max-content; justify-self: start; align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; margin: 0 0 10px; padding: 0 12px; border-radius: 12px; font-size: 13.5px; font-weight: 600; color: inherit; text-decoration: none; background: color-mix(in srgb, currentColor 6%, transparent); }
+.dt-backc:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+/* done for today: the board goes quiet */
+.dt-calmline { display: flex; gap: 8px; align-items: center; margin: 0; padding: 10px 12px; border-radius: 12px; font-size: 13.5px; color: #12775f; background: color-mix(in srgb, #1fae8c 12%, transparent); } .dt-calmline svg { width: 15px; height: 15px; flex: none; }
+:root[data-theme="dark"] .dt-calmline { color: #6fe0c3; }
+.dt-today.calm .dt-swipehint, .dt-today.calm .dt-keyhint { display: none; }
+/* pick back up after quiet days */
+.dt-pickup { display: flex; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, currentColor 5%, transparent); }
+.dt-pickup > svg { width: 18px; height: 18px; flex: none; opacity: .7; } .dt-pickup > span { display: grid; flex: 1; min-width: 0; } .dt-pickup b { font-size: 14px; } .dt-pickup small { font-size: 12.5px; opacity: .75; }
