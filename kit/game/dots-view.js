@@ -142,7 +142,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // Today: only what there is to do now, and a glimpse of the story it adds to
   // one contextual card at a time above the habits, the most urgent first; the rest wait behind "n more", and any of
   // them can be put away for the day. Focus mode keeps only the habits and today's three.
-  let liveF = null, gridHi = null, fvol = 7, toolsOpen = false, focusTask = null, waveAt = null, ctxMore = false, handAsk = null, focusProj = null, smallFor = null, projFor = null, pcKey = null;
+  let sessionClub = null, liveF = null, gridHi = null, fvol = 7, toolsOpen = false, focusTask = null, waveAt = null, ctxMore = false, handAsk = null, focusProj = null, smallFor = null, projFor = null, pcKey = null;
   function bannersNow() {
     const day = keyOf(now()), hid = D.ctxHide?.day === day ? new Set(D.ctxHide.keys) : new Set();
     const cal = D.sample ? [] : (D.cal || []).filter((e) => e.day === day);
@@ -2141,7 +2141,10 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       // a solo block given up on early still says something about which lengths stick
       else if (mode === "solo" && !done && extra >= 1) D.sessions = [...(D.sessions || []).slice(-300), { t: now() - extra * 60000, m: Math.round(extra), pl: mins, ...(task ? { k: task.id } : {}) }];
       const total = credited + (extra >= 5 ? extra : 0);
-      toast(total >= 5 ? `Focus: ${Math.round(total)} minutes${habit ? ` toward ${habit.name}` : ""}` : "Focus ended", { key: "dt-focus" });
+      // focus inside an open club session: a dot is in, and posting it now earns the club's shared stamp
+      const sc = sessionClub && Date.now() <= sessionClub.until + 15 * 60000 ? sessionClub : null; sessionClub = null;
+      const day0 = keyOf(now()), canPost = sc && habit && total >= 5 && postable(habit, day0);
+      toast(total >= 5 ? `Focus: ${Math.round(total)} minutes${habit ? ` toward ${habit.name}` : ""}${canPost ? ". Post it inside the session for the shared stamp." : ""}` : "Focus ended", { key: "dt-focus", ...(canPost ? { action: { label: "Post", run: () => openPost(habit, day0) } } : {}) });
       back?.focus?.();
     };
     const key = (e) => { if (e.key === "Escape" && !c.hidden) minimise(); };
@@ -2808,7 +2811,13 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   };
   setTimeout(tapIn, 0); window.addEventListener("hashchange", tapIn);
   // #focus=1 (an open club session on Stream): straight into the focus sheet, then the address is tidied
-  const focusIn = () => { if (!/(?:^#|&)focus=1\b/.test(location.hash)) return; history.replaceState(null, "", location.pathname + location.search); if (D.sample) return; D.tab = "today"; save(); paint(); openFocus(); };
+  const focusIn = () => {
+    if (!/(?:^#|&)focus=1\b/.test(location.hash)) return;
+    const q = new URLSearchParams(location.hash.slice(1)), until = Number(q.get("until")) || 0, club = (q.get("club") || "").replace(/[^a-z-]/g, "").slice(0, 24);
+    history.replaceState(null, "", location.pathname + location.search); if (D.sample) return;
+    sessionClub = club && until > Date.now() ? { club, until } : null;
+    D.tab = "today"; save(); paint(); openFocus();
+  };
   setTimeout(focusIn, 0); window.addEventListener("hashchange", focusIn);
   const bpIn = () => {
     const m = /(?:^#|&)bp=([A-Za-z0-9_-]+)/.exec(location.hash); if (!m) return;
