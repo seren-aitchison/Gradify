@@ -30,6 +30,16 @@ The "Gradify" environment allows docs.google.com, filestore.aqa.org.uk and api.a
 
 ## The loop
 
+**Default: one command, in the background** (needs the API key, and a clean git tree because `ship` commits):
+
+```bash
+node scripts/curriculum/boards.mjs auto --subject biology
+```
+
+It runs steps 1–6 below, then a second cycle (step 8), and then `catalogue`. It prints one line per step; the full
+output goes to the private `auto.log`. It stops at the first thing that needs a person, saying what and where. Read
+only its summary, then push. The table below is what it runs, for running a step by hand.
+
 | # | Command | Model | Notes |
 |---|---|---|---|
 | 1 | `match data/curriculum/workbook/sheet/Biology.csv` | none, 3s | merges ideas across boards, settles strong matches and exam admin; keeps earlier answers |

@@ -16,6 +16,8 @@
 //        points, an outline of each lesson to extend (writers add a patch of new lines only), a template for new lessons
 //   node scripts/curriculum/boards.mjs packets --api, then write-send / write-collect   the writers through the Batch API:
 //        each round checks every reply and resends only the refused drafts with their problems (at most 4 rounds)
+//   node scripts/curriculum/boards.mjs auto [--cycles 2] [--csv <tab.csv>]   the whole loop unattended on the Batch API: one
+//        line per step to the console, full output to auto.log; run it in the background
 //   node scripts/curriculum/boards.mjs check <NN>        merge a writer's patches, then the lesson gates and no 8 words from any board
 //   node scripts/curriculum/boards.mjs ship [--only 01]  every clean, unshipped draft on the latest main: one publish, one rebuild
 //   node scripts/curriculum/boards.mjs lesson <id>        one lesson's source, to extend it without reading its unit
@@ -201,6 +203,10 @@ function ask() {
     });
   }
   for (const f of fs.readdirSync(DIR).filter((f) => /^ask-\d+\.req\.txt$/.test(f))) fs.rmSync(path.join(DIR, f));
+  // earlier answers are already in state (apply, then match keeps them): archive their files, or send would take the new
+  // questions as answered and apply would read old item ids against the new numbering
+  const old = fs.readdirSync(DIR).filter((f) => /^ask-\d+\.out\.txt$/.test(f)), arch = path.join(DIR, "answered", new Date().toISOString().replace(/[:.]/g, "-"));
+  if (old.length) { fs.mkdirSync(arch, { recursive: true }); for (const f of old) fs.renameSync(path.join(DIR, f), path.join(arch, f)); }
   let lines = 0;
   for (let n = 1; n <= nb; n++) {
     const batch = todo.filter((x, i) => at[i] === n - 1), ids = [...new Set(batch.flatMap(two))].sort((a, b) => num(a) - num(b));
@@ -471,6 +477,42 @@ async function writeCollect() {
   console.log(`clean: ${clean.length} · to fix: ${fix.length}${fix.length ? " → write-send again (only those go)" : " → ship"}`);
 }
 
+// ---------- auto: the whole loop for one subject, unattended (Batch API) ----------
+// Every step's full output goes to auto.log (private); the console gets one line per step, so the session that runs it
+// reads a few dozen lines instead of every command's output. Stops at the first step that needs a person.
+async function auto() {
+  const { execFileSync } = await import("node:child_process"), log = path.join(DIR, "auto.log"), self = fileURLToPath(import.meta.url);
+  const csv = opt("csv", path.join(root, `data/curriculum/workbook/sheet/${SUBJECT[0].toUpperCase()}${SUBJECT.slice(1)}.csv`)), cycles = Number(opt("cycles", 2));
+  fs.mkdirSync(DIR, { recursive: true });
+  const run = (...a) => {
+    let out; try { out = execFileSync("node", [self, ...a, "--subject", SUBJECT], { cwd: root, encoding: "utf8", maxBuffer: 256e6, stdio: ["ignore", "pipe", "pipe"] }); }
+    catch (e) { out = `${e.stdout || ""}${e.stderr || ""}`; fs.appendFileSync(log, `\n$ ${a.join(" ")}\n${out}`); const why = out.split("\n").find((l) => /^\w*Error\b|error:/i.test(l.trim())) || out.trim().split("\n").at(-1);
+      console.log(`✗ ${a[0]} stopped: ${why.trim().slice(0, 300)}\n  full output: ${path.relative(root, log)}`); process.exit(1); }
+    fs.appendFileSync(log, `\n$ ${a.join(" ")}\n${out}`); return out;
+  };
+  const say = (step, out, re) => console.log(`${step}: ${(re ? out.match(re)?.[0] : null) || out.trim().split("\n").at(-1)}`);
+  for (let cycle = 1; cycle <= cycles; cycle++) {
+    console.log(`— cycle ${cycle}`);
+    say("match", run("match", csv), /verdicts:.*/);
+    say("ask", run("ask"), /^\d+ items in \d+ batch files/m);
+    const sent = run("send"); say("send", sent);
+    if (!/nothing to send/.test(sent)) { say("collect", run("collect")); say("apply", run("apply"), /verdicts:.*/); }
+    const planned = run("plan"); say("plan", planned, /^\d+ points to write in \d+ groups.*/m);
+    if (/^0 points to write/m.test(planned)) break;
+    say("packets", run("packets", "--api"));
+    for (let round = 1; round <= 5; round++) {
+      const w = run("write-send"); if (/nothing to send/.test(w)) break;
+      say(`write round ${round}`, run("write-collect"));
+    }
+    const left = fs.readdirSync(DIR).filter((f) => /^write-\d+\.problems\.txt$/.test(f)).map((f) => f.slice(6, -13));
+    if (left.length) console.log(`still refused after 4 rounds, for subagents: packets ${left.join(", ")}`);
+    const shipped = run("ship"); console.log(shipped.trim().split("\n").filter((l) => /^(published|✓|✗|nothing|packet)/.test(l)).join("\n"));
+    if (/✗/.test(shipped)) return;
+  }
+  const answered = run("status"); if (/open 0\b/.test(answered)) { say("catalogue", run("catalogue")); console.log("then: node scripts/curriculum/workbook.mjs data/curriculum/workbook/sheet, commit, push"); }
+  else say("status", answered, /verdicts:.*/);
+}
+
 // ---------- ship: every clean draft, on the latest main, in one publish and one rebuild ----------
 async function ship() {
   const { execSync } = await import("node:child_process"), sh = (c) => execSync(c, { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], maxBuffer: 256e6 });
@@ -552,6 +594,6 @@ function status() {
   for (const sp of s.specs) console.log(`    ${String(sp.id).padEnd(54)} ${String(sp.bullets).padStart(5)} bullets  (${sp.board}: ${sp.name})`);
 }
 
-const CMDS = { fetch: fetchSheet, check: () => checkDraft(), ship, "write-send": writeSend, "write-collect": writeCollect, match, ask, send, collect, apply, plan, packets, lesson, catalogue, status };
-if (!CMDS[cmd]) { console.error("usage: boards.mjs fetch <sheet id> | match <tab.csv> | ask | send | collect | apply | plan | packets [--per 8] | write-send | write-collect | check <NN> | ship | lesson <id> | catalogue | status   [--subject biology]"); process.exit(1); }
+const CMDS = { fetch: fetchSheet, check: () => checkDraft(), ship, "write-send": writeSend, "write-collect": writeCollect, auto, match, ask, send, collect, apply, plan, packets, lesson, catalogue, status };
+if (!CMDS[cmd]) { console.error("usage: boards.mjs fetch <sheet id> | match <tab.csv> | ask | send | collect | apply | plan | packets [--per 8] | auto | write-send | write-collect | check <NN> | ship | lesson <id> | catalogue | status   [--subject biology]"); process.exit(1); }
 await CMDS[cmd]();
