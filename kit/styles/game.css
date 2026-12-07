@@ -1349,7 +1349,7 @@ html.dt-louping, html.dt-louping body { -webkit-user-select: none; user-select: 
 .dt-pbig { display: grid; gap: 12px; } .dt-pbig .dt-btn { justify-self: start; }
 .dt-mls { list-style: none; margin: 0; padding: 0; display: grid; }
 .dt-mls li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 12px; align-items: center; padding: 10px 0; border-top: 1px solid var(--dt-line); }
-.dt-mls li span { display: grid; gap: 1px; } .dt-mls small { color: var(--dt-mute); font-size: 12px; }
+.dt-mls li > span { display: grid; gap: 1px; } .dt-mls .dt-tt { display: block; } .dt-mls small { color: var(--dt-mute); font-size: 12px; }
 
 /* insights: the day after, with and without */
 .dt-ins { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
@@ -1419,14 +1419,14 @@ html.dt-louping, html.dt-louping body { -webkit-user-select: none; user-select: 
 .dt-kbtn { padding: 10px 12px; } .dt-kbtn kbd { font: 600 12px var(--sans); color: var(--dt-mute); }
 @media (hover: none) { .dt-kbtn kbd { display: none; } }
 .dt-palsheet { align-self: flex-start; margin-top: 10vh; }
-.dt-pal { display: grid; gap: 10px; }
+.dt-pal { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; min-width: 0; }
 .dt-palin { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 12px; background: color-mix(in srgb, var(--dt-ink) 6%, transparent); }
 .dt-palin input { flex: 1; min-width: 0; border: 0; background: none; font: 500 17px var(--sans); color: var(--dt-ink); outline: none; }
 .dt-palin svg, .dt-palin .ico { width: 18px; height: 18px; color: var(--dt-mute); } .dt-palin kbd { font: 600 11px var(--sans); color: var(--dt-mute); padding: 2px 6px; border-radius: 6px; border: 1px solid var(--dt-line); }
-.dt-pal ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.dt-pal ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
 .dt-pal li { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; cursor: pointer; font-size: 15px; }
 .dt-pal li svg, .dt-pal li .ico { width: 17px; height: 17px; color: var(--dt-mute); flex: none; }
-.dt-pal li span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .dt-pal li small { color: var(--dt-mute); font-size: 12px; }
+.dt-pal li span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow-wrap: anywhere; } .dt-pal li small { color: var(--dt-mute); font-size: 12px; }
 .dt-pal li[aria-selected="true"] { background: color-mix(in srgb, var(--dt-accent) 10%, transparent); } .dt-pal li[aria-selected="true"] svg { color: var(--dt-accent); }
 .dt-pal li.none { color: var(--dt-mute); cursor: default; }
 @media (max-width: 560px) { .dt-goal { grid-template-columns: auto minmax(0, 1fr); } .dt-goal .dt-x2 { position: absolute; top: 8px; right: 8px; } .dt-goal { position: relative; } .dt-row2 { grid-template-columns: 1fr; } }
@@ -1446,3 +1446,40 @@ html.dt-louping, html.dt-louping body { -webkit-user-select: none; user-select: 
 @media (max-width: 520px) { .dt-kbtn { padding: 10px; } .dt-kbtn kbd { display: none; } }
 /* room under the board so the floating dock never sits on the last card when scrolled to the end */
 body:has(.dt-dock) .dt-board { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+/* ---------- Life OS, the next round: next actions, rescue plans, topic hubs, your blueprints, heavy days, skip plans, flashbacks ---------- */
+.dt-pnext { display: flex; align-items: center; gap: 6px; font-style: normal; font-size: 13px; font-weight: 600; color: var(--dt-ink); min-width: 0; }
+.dt-pnext .ico, .dt-pnext svg { width: 14px; height: 14px; color: var(--c); flex: none; } .dt-pnext.none { color: var(--dt-mute); font-weight: 500; }
+.dt-next { display: grid; gap: 8px; margin: 0 0 12px; padding: 14px; border-radius: 12px; background: color-mix(in srgb, var(--c) 8%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 28%, transparent); }
+.dt-next label { display: flex; align-items: center; gap: 6px; font: 600 13px var(--sans); color: color-mix(in srgb, var(--c) 75%, var(--dt-ink)); }
+.dt-next label .ico, .dt-next label svg { width: 15px; height: 15px; } .dt-next small { color: var(--dt-mute); font-size: 12px; }
+.dt-next.empty { box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--c) 55%, transparent); }
+.dt-plast { display: flex; gap: 8px; margin: 0 0 12px; font-size: 14px; } .dt-plast span { display: grid; gap: 2px; } .dt-plast b { font-size: 12px; color: var(--dt-mute); font-weight: 600; }
+.dt-plast .ico, .dt-plast svg { width: 15px; height: 15px; margin-top: 2px; color: var(--dt-mute); flex: none; }
+.dt-pmnote { margin: 0 0 12px; }
+.dt-rescue2 { display: grid; gap: 8px; margin-top: 4px; } .dt-rescue2 h4 { display: flex; align-items: center; gap: 6px; margin: 0; }
+.dt-plans { display: grid; gap: 8px; }
+.dt-plan { display: grid; gap: 2px; text-align: left; padding: 12px 14px; border: 0; border-radius: 12px; background: var(--dt-card); color: var(--dt-ink); font: inherit; cursor: pointer; box-shadow: inset 0 0 0 1px var(--dt-line); }
+.dt-plan b { font-size: 14px; } .dt-plan small { color: var(--dt-mute); font-size: 13px; }
+.dt-plan.on { background: color-mix(in srgb, var(--dt-accent) 9%, var(--dt-card)); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--dt-accent) 60%, transparent); }
+.dt-rplan { display: grid; gap: 10px; } .dt-rplan p { margin: 0; font-size: 15px; }
+.dt-hub { display: grid; gap: 12px; } .dt-hub h4 { margin: 6px 0 0; font-size: 13px; color: var(--dt-mute); font-weight: 600; }
+.dt-hubstat { display: flex; align-items: baseline; gap: 8px; } .dt-hubstat b { font: 700 32px/1 var(--sans); letter-spacing: -.02em; color: var(--c); } .dt-hubstat span { color: var(--dt-mute); font-size: 14px; }
+.dt-hubstrip i.m { box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--c) 60%, transparent); }
+.dt-lsub { margin: 14px 0 8px; font-size: 13px; color: var(--dt-mute); font-weight: 600; }
+.dt-mybps { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.dt-mybps li { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; box-shadow: inset 0 0 0 1px var(--dt-line); }
+.dt-mybps li > span:nth-child(2) { flex: 1; min-width: 0; display: grid; gap: 2px; } .dt-mybps small { color: var(--dt-mute); font-size: 12px; }
+.dt-bpname { margin: 0; font: 700 22px var(--sans); letter-spacing: -.015em; color: var(--dt-ink); }
+.dt-heavy { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: 12px; background: color-mix(in srgb, #ff8a00 8%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #ff8a00 25%, transparent); }
+.dt-heavy > .ico, .dt-heavy > svg { width: 17px; height: 17px; margin-top: 2px; color: #c96b00; flex: none; }
+.dt-heavy > span { display: grid; gap: 4px; min-width: 0; font-size: 14px; } .dt-heavy small { color: var(--dt-mute); font-size: 13px; }
+.dt-heavy ul { display: grid; gap: 6px; margin: 4px 0 0; padding: 0; list-style: none; }
+.dt-heavy li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 13px; } .dt-heavy li > b { min-width: 92px; font-variant-numeric: tabular-nums; }
+.dt-heavy li i { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 12px; font-style: normal; background: color-mix(in srgb, var(--acc, var(--dt-accent)) 12%, transparent); }
+.dt-heavy li i .ico, .dt-heavy li i svg { width: 13px; height: 13px; } .dt-heavy li em { color: var(--dt-mute); }
+.dt-skip { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 14px; color: var(--dt-ink); }
+.dt-skip svg, .dt-skip .ico { width: 15px; height: 15px; color: var(--dt-mute); flex: none; }
+.dt-flash { display: flex; align-items: center; gap: 12px; width: 100%; margin: 0 0 12px; padding: 12px 14px; border: 0; border-radius: 12px; text-align: left; cursor: pointer; font: inherit; color: var(--dt-ink);
+  background: color-mix(in srgb, #f055dd 6%, var(--dt-card)); box-shadow: inset 0 0 0 1px color-mix(in srgb, #f055dd 22%, transparent); }
+.dt-flash > svg { flex: none; } .dt-flash > span { display: grid; gap: 2px; min-width: 0; } .dt-flash b { font-size: 14px; } .dt-flash small { color: var(--dt-mute); font-size: 13px; }
+.dt-flash em { display: flex; align-items: center; gap: 5px; font-style: normal; font-size: 13px; } .dt-flash em .ico, .dt-flash em svg { width: 13px; height: 13px; }
