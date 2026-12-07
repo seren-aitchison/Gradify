@@ -123,3 +123,36 @@ export function briefOf({ yesterday = { done: 0, total: 0 }, streak = 0, top = [
   if (slips.length) lines.push(`${slips[0].name} is on ${slips[0].habit}${slips.length > 1 ? ` (and ${slips.length - 1} more)` : ""}: ride the slipstream.`);
   return { title: "Good morning", lines };
 }
+
+// ---------- the week in review ----------
+/** a day's depth, 0..1, the same as the year's "Effort" shading: how much of the day was in (40%), its focus minutes
+ *  (40%, full at 90) and whether a focus block was finished as planned (20%). A day with nothing in is 0, and is rest */
+export function dayEffort({ done = 0, total = 0, min = 0, ok = false } = {}) {
+  if (!done) return 0;
+  return 0.4 * (total ? Math.min(1, done / total) : 0) + 0.4 * Math.min(1, Math.max(0, min) / 90) + (ok ? 0.2 : 0);
+}
+/** 0..1 → the dot levels 0–4 (anything in is at least 1) */
+export const effortLevel = (score = 0) => (score <= 0 ? 0 : Math.max(1, Math.min(4, Math.ceil(score * 4))));
+const dayLong = (d) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", { weekday: "long" });
+/** the week, calmly: days [{ d, done, total }] (oldest first, up to today), focus Map(d → { min, ok, blocks }), back
+ *  Set(the days you came back after time away). { rows, daysIn, checkins, focusMin, blocks, comebacks, effort (0–100),
+ *  line (one short, kind sentence: never "missed" or "failed"), cta: { mins, label }, light } */
+export function weekReview(days = [], { focus = new Map(), back = new Set() } = {}) {
+  const rows = days.map((c) => {
+    const f = focus.get(c.d) || {}, min = Number(f.min) || 0, score = dayEffort({ done: c.done, total: c.total, min, ok: !!f.ok });
+    return { d: c.d, done: c.done || 0, total: c.total || 0, min, blocks: Number(f.blocks) || 0, score, lvl: effortLevel(score), back: back.has(c.d) && c.done > 0 };
+  });
+  const daysIn = rows.filter((r) => r.done).length, checkins = rows.reduce((a, r) => a + r.done, 0);
+  const focusMin = Math.round(rows.reduce((a, r) => a + r.min, 0)), blocks = rows.reduce((a, r) => a + r.blocks, 0);
+  const comebacks = rows.filter((r) => r.back).map((r) => r.d), effort = rows.length ? Math.round((100 * rows.reduce((a, r) => a + r.score, 0)) / rows.length) : 0;
+  const deepest = rows.filter((r) => r.min >= 5).sort((a, b) => b.min - a.min)[0];
+  let line;
+  if (comebacks.length) { const c = rows.find((r) => r.d === comebacks[0]); line = c.min >= 5 ? `Coming back on ${dayLong(c.d)} with ${Math.round(c.min)} minutes got the week moving.` : `You came back on ${dayLong(c.d)}. That's the part that counts.`; }
+  else if (blocks >= 3) line = `${blocks} focus blocks finished as planned: steady beats long.`;
+  else if (daysIn >= 5) line = `In dots ${daysIn} of ${rows.length} days: a calm, steady baseline.`;
+  else if (deepest) line = `${dayLong(deepest.d)} was your deepest day: ${Math.round(deepest.min)} minutes of focus.`;
+  else if (daysIn) line = `${daysIn} day${daysIn === 1 ? "" : "s"} in dots. Small weeks still count.`;
+  else line = "A lighter week. One easy dot is all it takes to pick back up.";
+  const light = daysIn <= 2 || (comebacks.length > 0 && daysIn <= 3);
+  return { rows, daysIn, checkins, focusMin, blocks, comebacks, effort, line, cta: light ? { mins: 10, label: "Start 10 easy minutes" } : { mins: 25, label: "Start a 25m block" }, light };
+}

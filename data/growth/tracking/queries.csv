@@ -173,13 +173,13 @@ q171,a level biology,UK,5,head,/a-level/biology/,existing
 q172,gcse biology past papers,UK,5,long,/gcse/biology/,existing
 q173,gcse physics equation sheet,UK,6,long,/gcse/physics/equations/,existing
 q174,a level maths formula booklet,UK,6,long,/a-level/maths/formulae/,existing
-q175,macbeth quotes,UK,7,head,watch only: set texts,not started
-q176,ozymandias analysis,UK,7,mid,watch only: set texts,not started
-q177,a christmas carol quotes,UK,7,long,watch only: set texts,not started
-q178,periodic table,both,8,head,watch only: reference tools,not started
-q179,unit circle,both,8,head,watch only: reference tools,not started
-q180,multiplication chart,both,8,head,watch only: reference tools,not started
-q181,how to memorize the unit circle,US,9,long,watch only: memorise pages,not started
+q175,macbeth quotes,UK,7,head,/set-texts/macbeth/quotes/,existing
+q176,ozymandias analysis,UK,7,mid,/poems/ozymandias/,existing
+q177,a christmas carol quotes,UK,7,long,/set-texts/a-christmas-carol/quotes/,existing
+q178,periodic table,both,8,head,/reference/periodic-table/,existing
+q179,unit circle,both,8,head,/reference/unit-circle/,existing
+q180,multiplication chart,both,8,head,/reference/multiplication-chart/,existing
+q181,how to memorize the unit circle,US,9,long,/how-to-memorise/unit-circle/,existing
 q182,ap score calculator,US,10,mid,watch only: AP,not started
 q183,ap biology unit 3,US,10,long,watch only: AP,not started
 q184,times tables games,UK,11,head,watch only: primary,not started
