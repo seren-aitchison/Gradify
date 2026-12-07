@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 541 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 546 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -84,26 +84,26 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.1.2.d | Carbohydrates | content | 13 | Awaiting verification | undefined | u15-134, u15-135 |
 | 3.1.2.e | Carbohydrates | content | 13 | Awaiting verification | undefined | u15-135 |
 | 3.1.2.f | Carbohydrates | content | 13 | Awaiting verification | undefined | u15-136 |
-| 3.1.3.a | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.3.b | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.3.c | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.3.d | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.3.e | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.3.f | Lipids | content | 14 | Awaiting verification | likely gap | none (nearest –) |
+| 3.1.3.a | Lipids | content | 14 | Awaiting verification | undefined | u15-151 |
+| 3.1.3.b | Lipids | content | 14 | Awaiting verification | undefined | u15-151 |
+| 3.1.3.c | Lipids | content | 14 | Awaiting verification | undefined | u15-151 |
+| 3.1.3.d | Lipids | content | 14 | Awaiting verification | undefined | u15-151 |
+| 3.1.3.e | Lipids | content | 14 | Awaiting verification | undefined | u15-151 |
+| 3.1.3.f | Lipids | content | 14 | Awaiting verification | undefined | u15-151 |
 | 3.1.3.g | Lipids | content | 14 | Awaiting verification | undefined | u15-136 |
-| 3.1.3.h | Lipids | skill | 14 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.4.1.a | General properties of proteins | content | 15 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.4.1.b | General properties of proteins | content | 15 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.4.1.c | General properties of proteins | content | 15 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.4.1.d | General properties of proteins | content | 15 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.4.1.e | General properties of proteins | content | 15 | Awaiting verification | likely gap | none (nearest –) |
+| 3.1.3.h | Lipids | skill | 14 | Awaiting verification | undefined | u15-151 |
+| 3.1.4.1.a | General properties of proteins | content | 15 | Awaiting verification | undefined | u15-152 |
+| 3.1.4.1.b | General properties of proteins | content | 15 | Awaiting verification | undefined | u15-152 |
+| 3.1.4.1.c | General properties of proteins | content | 15 | Awaiting verification | undefined | u15-152 |
+| 3.1.4.1.d | General properties of proteins | content | 15 | Awaiting verification | undefined | u15-152 |
+| 3.1.4.1.e | General properties of proteins | content | 15 | Awaiting verification | undefined | u15-152 |
 | 3.1.4.1.f | General properties of proteins | content | 15 | Awaiting verification | undefined | u15-136 |
-| 3.1.4.1.g | General properties of proteins | skill | 15 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.4.2.a | Many proteins are enzymes | content | 16 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.4.2.b | Many proteins are enzymes | content | 16 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.4.2.c | Many proteins are enzymes | content | 16 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.4.2.d | Many proteins are enzymes | skill | 16 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.4.2.RP1 | Many proteins are enzymes | practical | 17 | Awaiting verification | likely gap | none (nearest –) |
+| 3.1.4.1.g | General properties of proteins | skill | 15 | Awaiting verification | undefined | u15-152 |
+| 3.1.4.2.a | Many proteins are enzymes | content | 16 | Awaiting verification | undefined | u15-153 |
+| 3.1.4.2.b | Many proteins are enzymes | content | 16 | Awaiting verification | undefined | u15-153 |
+| 3.1.4.2.c | Many proteins are enzymes | content | 16 | Awaiting verification | undefined | u15-154 |
+| 3.1.4.2.d | Many proteins are enzymes | skill | 16 | Awaiting verification | undefined | u15-153 |
+| 3.1.4.2.RP1 | Many proteins are enzymes | practical | 17 | Awaiting verification | undefined | u15-155 |
 | 3.1.5.1.a | Structure of DNA and RNA | content | 18 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.5.1.b | Structure of DNA and RNA | content | 18 | Awaiting verification | likely gap | none (nearest –) |
 | 3.1.5.1.c | Structure of DNA and RNA | content | 18 | Awaiting verification | likely gap | none (nearest –) |

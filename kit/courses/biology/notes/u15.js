@@ -8391,6 +8391,351 @@ SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Food tests": B
 SRC: AQA, GCSE Combined Science: Trilogy 8464/B/1H mark scheme, November 2021: Biuret turns purple or lilac; iodine turns blue-black; Benedict's heated at 65 °C or above turns brick red, orange, brown, green or yellow | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-8464B1H-MS-NOV21.PDF
 SRC: OpenStax, Biology 2e, section 3.1 "Synthesis of Biological Macromolecules": hydrolysis breaks the bonds between monomers | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/3-1-synthesis-of-biological-macromolecules
 
+## Triglycerides and phospholipids
+TIER: AI-checked
+S: Lipids include the fats and oils that store energy and the phospholipids that form every cell membrane. This lesson covers how a triglyceride is built from glycerol and fatty acids, the difference between saturated and unsaturated fatty acids, and how swapping one fatty acid for a phosphate-containing group gives a phospholipid different properties.
+LV: A level · AS and A level
+O: Describe how a triglyceride is formed by condensation of glycerol and three fatty acids, making ester bonds
+O: Recognise saturated and unsaturated fatty acids from diagrams of their R-groups
+O: Explain how the structures of triglycerides and phospholipids give them different properties
+REQ: aqa-a-level-biology:3.1.3.a @1
+REQ: aqa-a-level-biology:3.1.3.b @1
+REQ: aqa-a-level-biology:3.1.3.c @1
+REQ: aqa-a-level-biology:3.1.3.d @2
+REQ: aqa-a-level-biology:3.1.3.h @2,3
+REQ: aqa-a-level-biology:3.1.3.e @3
+REQ: aqa-a-level-biology:3.1.3.f @3
+PRE: Monomers, polymers, condensation and hydrolysis
+H: Triglycerides and ester bonds @1
+HOOK: Olive oil and butter are both mostly triglycerides, built in exactly the same way. One pours at room temperature and the other doesn't, because of a single kind of bond in their tails.
+P: **Lipids** are a varied group of molecules that are largely non-polar, so they don't dissolve in water. Two groups matter here: **triglycerides** and **phospholipids**.
+P: A **triglyceride** is made when **three fatty acids** each join to a single **glycerol** molecule by **condensation**. A fatty acid has a carboxyl group, –COOH, attached to a hydrocarbon chain, written **R**; so a fatty acid is RCOOH.
+D: bio-triglyceride-formation
+- Each –OH group of glycerol reacts with the –COOH of one fatty acid.
+- Each reaction forms an **ester bond** and removes one molecule of **water**.
+- So making one triglyceride forms **three ester bonds** and releases **three molecules of water**. Hydrolysis, using three water molecules, reverses it.
+!: "A triglyceride is a polymer of fatty acids." It is one glycerol joined to just three fatty acids, not a long chain of repeating monomers.
+M1@1: How many molecules of water are released when one triglyceride is formed? | Three molecules | One molecule | Two molecules | Six molecules | Three fatty acids each join to glycerol by condensation, so three ester bonds form and three water molecules are released.
+SA1@1: Name the bond formed between glycerol and a fatty acid, and the type of reaction that forms it. | An ester bond, formed by a condensation reaction. | Ester bond ; Condensation reaction
+K: A **triglyceride** = one **glycerol** + **three fatty acids**, joined by **condensation**: **three ester bonds** and **three water** molecules.
+H: Saturated and unsaturated fatty acids @2
+P: Fatty acids differ in their **R-group**, the hydrocarbon chain. You need to recognise the two kinds from a diagram:
+D: bio-fatty-acids
+- A **saturated** fatty acid has **no C=C double bonds** in its chain: every carbon holds as many hydrogen atoms as it can. The chain is straight.
+- An **unsaturated** fatty acid has **one or more C=C double bonds**. Each double bond (in the usual cis form) puts a **kink** in the chain. One double bond makes it monounsaturated; more than one, polyunsaturated.
+P: The shape affects packing. Straight saturated chains pack closely together, so fats rich in them, such as butter, are **solid** at room temperature. Kinked unsaturated chains can't pack closely, so most fats rich in them, such as olive oil, are **liquid** oils.
+!: "Unsaturated means the fatty acid has no hydrogen." Unsaturated fatty acids have plenty of hydrogen; they have fewer than the maximum because of their C=C double bonds.
+M2@2: A diagram of a fatty acid shows one C=C double bond in its R-group. How is it described? | Monounsaturated | Saturated | Polyunsaturated | Hydrophilic | One C=C double bond makes a fatty acid unsaturated, and with only one it is monounsaturated.
+SA2@2: Explain why fats with many saturated fatty acids are solid at room temperature. | Saturated fatty acids have no C=C double bonds, so their chains are straight and pack closely together, making the fat solid. | No C=C double bonds ; Straight chains ; Pack closely together
+K: **Saturated** R-groups have **no C=C double bonds** and are straight; **unsaturated** R-groups have **one or more C=C double bonds**, which kink the chain.
+H: Phospholipids, and why the two differ @3
+P: In a **phospholipid**, one of the three fatty acids of a triglyceride is **replaced** by a **phosphate-containing group**. So a phospholipid has glycerol, **two fatty acids** and a phosphate-containing group.
+D: bio-lipids-compare-al
+P: This one change gives the two kinds of lipid different properties:
+- **Triglycerides** are entirely **hydrophobic**: they are non-polar and **insoluble** in water. This suits them as a long-term **energy store**: they are a source of energy that doesn't dissolve. Stored fat also provides **insulation**.
+- **Phospholipids** are **both hydrophilic and hydrophobic**. The phosphate-containing **head** is polar and attracts water, while the two fatty acid **tails** are hydrophobic.
+- So in a cell membrane phospholipids form a **bilayer**: heads face the water on either side, and tails point inwards, away from the water. The hydrophobic core stops water-soluble substances passing freely.
+!: "Phospholipids are hydrophobic, like triglycerides." A phospholipid's phosphate head is hydrophilic; only its fatty acid tails are hydrophobic.
+M3@3: How does the structure of a phospholipid differ from that of a triglyceride? | A phosphate group replaces one fatty acid | It has four fatty acids instead of three | Its fatty acids are joined by peptide bonds | It has no glycerol in its structure | A phospholipid has glycerol, two fatty acids and a phosphate-containing group instead of the third fatty acid.
+SA3@3: Explain why phospholipids form a bilayer in a cell membrane. | The phosphate head is hydrophilic, so it faces the water on either side, and the fatty acid tails are hydrophobic, so they point inwards, away from the water. | Phosphate head is hydrophilic and faces water ; Fatty acid tails are hydrophobic ; Tails point inwards, away from water
+K: A **phospholipid** has **two fatty acids** and a **phosphate-containing group**: a **hydrophilic head** and **hydrophobic tails**, so it forms a **bilayer**. **Triglycerides** are wholly hydrophobic and **insoluble**: an **energy store**.
+EXAM2#biology-u15-151-e1@1: Describe how a triglyceride is formed. | 3 | One glycerol molecule joins to three fatty acids in condensation reactions. Each reaction forms an ester bond. Three molecules of water are released. | One glycerol and three fatty acids ; Condensation forms ester bonds ; Three water molecules released | Calling the bond a glycosidic or peptide bond ; Saying water is used |  | One mark each for the molecules, the reaction and bond, and the water.
+EXAM2#biology-u15-151-e2@2: Give two differences between the structure of a triglyceride and the structure of a phospholipid. | 2 | A triglyceride has three fatty acids, but a phospholipid has only two. A triglyceride has no phosphate group, but a phospholipid has a phosphate-containing group in place of the third fatty acid. | Three fatty acids rather than two ; Phospholipid has a phosphate-containing group and a triglyceride has none | Saying a phospholipid has no glycerol ; Describing only one molecule |  | Each difference must compare the two molecules. One mark each.
+EXAM3#biology-u15-151-e3@3: Explain why phospholipids, but not triglycerides, can form a bilayer. | 3 | Phospholipids are both hydrophilic and hydrophobic: the phosphate group is polar and attracts water. The fatty acid tails are hydrophobic. Triglycerides are only hydrophobic, so they have no part that faces water. | Phospholipid has a hydrophilic or polar phosphate head ; Phosphate head attracts water while tails are hydrophobic ; Triglycerides are only hydrophobic or non-polar | Saying triglycerides have a phosphate group ; Saying fatty acids attract water |  | One mark for each property and one for the comparison with triglycerides.
+EV: established | A triglyceride forms from glycerol and three fatty acids joined by ester bonds in dehydration reactions that release three water molecules; saturated fatty acids have only single bonds and straight chains that pack tightly, so they are solid at room temperature, while cis double bonds kink unsaturated chains so that most are liquid (OpenStax 3.3).
+EV: established | A phospholipid has glycerol, two fatty acids and a phosphate group in place of the third; its head is hydrophilic and its tails hydrophobic, and in membranes they form a bilayer with heads outward; fats are a long-term energy store and provide insulation (OpenStax 3.3).
+EV: established | Phospholipids are both hydrophobic and hydrophilic because the phosphate group is charged and attracts water, while triglycerides are only hydrophobic (AQA AS/A-level Biology mark scheme 7401/1, June 2023).
+T: Triglyceride | A lipid made of one glycerol and three fatty acids joined by ester bonds
+T: Ester bond | The bond formed between glycerol and a fatty acid in a condensation reaction
+T: Saturated fatty acid | A fatty acid with no C=C double bonds in its R-group
+T: Unsaturated fatty acid | A fatty acid with one or more C=C double bonds in its R-group
+T: Phospholipid | A lipid with glycerol, two fatty acids and a phosphate-containing group
+T: Hydrophilic | Attracted to water
+T: Hydrophobic | Repelled by water
+Q: Which molecules make a triglyceride? | One glycerol and three fatty acids.
+Q: What bond joins a fatty acid to glycerol? | An ester bond.
+Q: What feature makes a fatty acid unsaturated? | One or more C=C double bonds in its R-group.
+Q: What replaces one fatty acid in a phospholipid? | A phosphate-containing group.
+Q: Which part of a phospholipid is hydrophilic? | The phosphate-containing head.
+Q: Why are triglycerides good energy stores? | They store energy and are insoluble in water.
+SUM: A triglyceride is glycerol + three fatty acids, joined by three ester bonds by condensation.
+SUM: Saturated R-groups have no C=C double bonds; unsaturated ones have one or more.
+SUM: A phospholipid has a phosphate-containing group in place of one fatty acid.
+SUM: Phospholipids have a hydrophilic head and hydrophobic tails, so form bilayers; triglycerides are wholly hydrophobic.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.3 "Lipids" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 3.3 "Lipids": ester bonds and three waters; saturated and unsaturated fatty acids and packing; phospholipid structure and bilayer; fats for energy storage and insulation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/3-3-lipids
+SRC: AQA, AS and A-level Biology 7401/1 mark scheme, June 2023, questions 03.2–03.3: triglycerides have three fatty acids, three ester bonds and no phosphate; phospholipids are hydrophobic and hydrophilic | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74011-MS-JUN23.PDF
+
+## Amino acids and protein structure
+TIER: AI-checked
+S: Proteins do more jobs in a cell than any other kind of molecule, and each job depends on the protein's exact shape. This lesson shows how amino acids join by peptide bonds into polypeptides, how the chain folds into four levels of structure, and which bonds hold each level in place.
+LV: A level · AS and A level
+O: Describe what every amino acid has in common, and how amino acids join by condensation into dipeptides and polypeptides
+O: Describe the four levels of protein structure, and explain which bonds hold each level in place
+O: Relate the structure of a protein to its function
+REQ: aqa-a-level-biology:3.1.4.1.a @1
+REQ: aqa-a-level-biology:3.1.4.1.b @1
+REQ: aqa-a-level-biology:3.1.4.1.c @2
+REQ: aqa-a-level-biology:3.1.4.1.d @2,3
+REQ: aqa-a-level-biology:3.1.4.1.e @3
+REQ: aqa-a-level-biology:3.1.4.1.g @3
+PRE: Monomers, polymers, condensation and hydrolysis
+H: Amino acids and peptide bonds @1
+HOOK: Twenty kinds of building block, strung together in different orders, give the enzymes that digest your food, the haemoglobin that carries your oxygen and the keratin in your hair.
+P: **Amino acids** are the **monomers** of proteins. Every amino acid has the same general structure, a central carbon atom bonded to four groups:
+- an **amine group**, –NH₂;
+- a **carboxyl group**, –COOH;
+- a hydrogen atom;
+- an **R group**, or side chain, which is different in each amino acid.
+D: bio-amino-acids
+P: The **twenty** amino acids common to all organisms differ **only in their R group**. R groups can be small or large, charged or uncharged, and attracted to water or not, so the order of amino acids in a chain decides how it will fold.
+P: Two amino acids join in a **condensation** reaction: the carboxyl group of one reacts with the amine group of the next, forming a **peptide bond** and releasing a molecule of water. Two amino acids make a **dipeptide**; many make a **polypeptide**.
+D: bio-peptide-bond
+!: "Amino acids differ in their amine and carboxyl groups." Every amino acid has the same amine and carboxyl groups; only the R group differs.
+M1@1: Which part of an amino acid differs between the twenty common amino acids? | The R group | The amine group | The carboxyl group | The central carbon atom | All amino acids share the amine group, carboxyl group and central carbon; only the R group changes.
+SA1@1: Describe how a dipeptide is formed. | Two amino acids join in a condensation reaction, forming a peptide bond and releasing a molecule of water. | Two amino acids ; Condensation reaction ; Peptide bond forms ; Water released
+K: An **amino acid** has an **amine group**, a **carboxyl group** and an **R group**; the 20 differ only in **R**. **Condensation** forms a **peptide bond**: two make a **dipeptide**, many a **polypeptide**.
+H: Four levels of structure @2
+P: A protein's structure is described at four levels:
+- **Primary structure**: the **sequence** of amino acids in the polypeptide chain.
+- **Secondary structure**: the chain coils into an **α-helix** or folds into a **β-pleated sheet**, held by **hydrogen bonds** between the C=O and N–H groups of the chain.
+- **Tertiary structure**: the whole chain folds further into a precise **3D shape**, held by bonds between **R groups**.
+- **Quaternary structure**: some proteins contain **more than one polypeptide** chain. Haemoglobin, for example, has four. A functional protein may therefore contain one polypeptide or several.
+P: Three kinds of bond between R groups hold the tertiary structure, and also hold separate chains together in quaternary structure:
+D: bio-disulfide-al
+- **Hydrogen bonds**: weak, but very numerous; easily broken by heat.
+- **Ionic bonds**: between R groups with opposite charges; affected by pH.
+- **Disulfide bridges**: strong covalent bonds between the sulfur atoms in the R groups of two **cysteine** amino acids.
+!: "Disulfide bridges form between any two amino acids." They form only between the sulfur-containing R groups of two cysteines.
+M2@2: Which bonds hold the secondary structure of a protein together? | Hydrogen bonds | Disulfide bridges | Peptide bonds only | Ester bonds | The α-helix and β-pleated sheet are held by hydrogen bonds between the C=O and N–H groups of the chain.
+SA2@2: Name the three kinds of bond that hold a protein's tertiary structure. | Hydrogen bonds, ionic bonds and disulfide bridges between R groups. | Hydrogen bonds ; Ionic bonds ; Disulfide bridges
+K: **Primary** = sequence; **secondary** = α-helix or β-pleated sheet (**hydrogen bonds**); **tertiary** = 3D fold (**hydrogen**, **ionic** and **disulfide** bonds); **quaternary** = more than one polypeptide.
+H: Structure decides function @3
+P: Proteins have a huge variety of functions in all organisms: **enzymes**, hormones such as insulin, **transport** proteins such as haemoglobin, **structural** proteins such as keratin, and **antibodies** for defence. Each job depends on the protein's precise **shape**.
+P: The chain runs from primary structure to function in steps. The **sequence** of amino acids decides where the hydrogen bonds, ionic bonds and disulfide bridges form, so it decides the **tertiary structure**. The tertiary structure gives the protein its **specific 3D shape**, such as an enzyme's active site, and that shape decides what the protein can bind to and do. If an enzyme's active site changes shape, its substrate no longer fits, so no enzyme-substrate complexes form.
+P: If heat or a change in pH breaks the bonds holding the tertiary structure, the shape changes and the protein loses its function: it is **denatured**. The peptide bonds, and so the primary structure, are not broken.
+!: "Denaturing a protein breaks it into amino acids." Denaturing breaks the bonds holding its 3D shape; the peptide bonds, and the sequence, stay intact.
+M3@3: How can changing one amino acid in the primary structure stop an enzyme working? | It can change the tertiary structure and active site | It removes every peptide bond in the enzyme's chain | It turns the enzyme into a lipid | It stops the enzyme from dissolving at all | A new R group can form different bonds, so the chain folds differently and the active site's shape changes.
+SA3@3: Explain why heating a protein can stop it from working. | Heat breaks the hydrogen bonds holding the tertiary structure, so the protein's 3D shape changes. It is denatured and loses its function. | Heat breaks hydrogen bonds ; The tertiary structure or 3D shape changes ; Denatured, so it loses its function
+K: The **sequence** decides where bonds form, so it decides the **tertiary structure** and **3D shape**, and the shape decides the **function**. Breaking those bonds **denatures** the protein.
+EXAM3#biology-u15-152-e1@1: Describe how amino acids are joined to form a polypeptide. | 3 | Amino acids join by condensation reactions. The carboxyl group of one reacts with the amine group of the next, forming a peptide bond. A molecule of water is released for each bond. | Condensation reactions ; Peptide bond between the carboxyl group and the amine group ; Water released | Calling the bond a glycosidic bond ; Saying water is used |  | One mark each for the reaction, the bond and the water.
+EXAM3#biology-u15-152-e2@2: Describe the structure of a protein with quaternary structure. | 5 | The primary structure is the sequence of amino acids joined by peptide bonds. The secondary structure is an α-helix or β-pleated sheet held by hydrogen bonds. The tertiary structure is the 3D folding held by hydrogen bonds, ionic bonds and disulfide bridges. The quaternary structure is two or more polypeptide chains. | Primary is the sequence of amino acids ; Secondary is an α-helix or β-pleated sheet held by hydrogen bonds ; Tertiary is the 3D folding ; Tertiary is held by hydrogen bonds, ionic bonds and disulfide bridges ; Quaternary is two or more polypeptide chains | Calling the primary structure the 3D shape ; Leaving out the bonds |  | Describe means give each level in turn. One mark for each point.
+EXAM3#biology-u15-152-e3@3: Explain how a change in the primary structure of an enzyme could stop it working. | 3 | A change in the sequence changes where hydrogen bonds, ionic bonds and disulfide bridges form. So the tertiary structure changes, and the active site has a different shape. The substrate no longer fits, so no enzyme-substrate complexes form. | Bonds form in different places ; Tertiary structure and active site change shape ; Substrate no longer fits or no enzyme-substrate complexes | Saying the enzyme is killed ; Saying the peptide bonds break |  | Explain means link each step. One mark for each.
+EV: established | An amino acid has a central carbon bonded to an amino group, a carboxyl group, a hydrogen and an R group; the 20 common amino acids differ in their R groups; peptide bonds form by dehydration between the carboxyl group of one and the amino group of the next (OpenStax 3.4).
+EV: established | Primary structure is the sequence; secondary is the α-helix and β-pleated sheet, held by hydrogen bonds between carbonyl and amino groups; tertiary structure arises from R-group interactions including hydrogen bonds, ionic bonds and disulfide bonds; quaternary structure is two or more polypeptides; haemoglobin has four chains; shape is critical to function and denaturation by heat or pH causes loss of function (OpenStax 3.4).
+EV: established | Mark points for protein structure: polymer of amino acids joined by peptide bonds formed by condensation; primary is the order of amino acids; secondary folding by hydrogen bonding; tertiary 3D folding by hydrogen, ionic and disulfide bonds; quaternary two or more chains (AQA specimen mark scheme 7402/1).
+T: Amino acid | The monomer of proteins: an amine group, a carboxyl group and an R group on a central carbon
+T: Peptide bond | The bond formed between two amino acids in a condensation reaction
+T: Polypeptide | A chain of many amino acids joined by peptide bonds
+T: Primary structure | The order of amino acids in a polypeptide chain
+T: Tertiary structure | The 3D folding of a polypeptide, held by bonds between R groups
+T: Disulfide bridge | A strong covalent bond between the sulfur atoms of two cysteines
+T: Denatured | Having lost the 3D shape, and so the function, after the bonds holding it break
+Q: What are the three groups on every amino acid's central carbon, besides hydrogen? | An amine group, a carboxyl group and an R group.
+Q: What bond joins two amino acids? | A peptide bond.
+Q: What is the primary structure of a protein? | The sequence of amino acids.
+Q: Name the two kinds of secondary structure. | The α-helix and the β-pleated sheet.
+Q: Which amino acid forms disulfide bridges? | Cysteine.
+Q: What is quaternary structure? | More than one polypeptide chain in a protein.
+SUM: Amino acids differ only in their R group and join by condensation, forming peptide bonds.
+SUM: Primary structure is the sequence; secondary is held by hydrogen bonds.
+SUM: Tertiary structure is held by hydrogen bonds, ionic bonds and disulfide bridges; quaternary is more than one chain.
+SUM: The sequence decides the 3D shape, and the shape decides the function.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.4.1 "General properties of proteins" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 3.4 "Proteins": amino acid structure and the 20 R groups; peptide bonds by dehydration; primary to quaternary structure and their bonds; haemoglobin's four chains; protein functions; denaturation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/3-4-proteins
+SRC: AQA, A-level Biology Paper 1 (7402/1) specimen mark scheme, version 1.1, question 11.2: the four levels of protein structure and their bonds | standard | 2015 | https://filestore.aqa.org.uk/resources/biology/AQA-74021-SMS.PDF
+
+## How enzymes work
+TIER: AI-checked
+S: Almost every reaction in a cell is catalysed by an enzyme. This lesson explains how an enzyme speeds up a reaction by lowering its activation energy, how the shape of its active site makes it specific, and how the lock-and-key model of enzyme action gave way to the induced-fit model.
+LV: A level · AS and A level
+O: Explain that an enzyme speeds up a reaction by lowering its activation energy
+O: Explain enzyme specificity in terms of the tertiary structure of the active site and the enzyme-substrate complex
+O: Describe the induced-fit model, and how it replaced the earlier lock-and-key model
+REQ: aqa-a-level-biology:3.1.4.2.a @1
+REQ: aqa-a-level-biology:3.1.4.2.b @3
+REQ: aqa-a-level-biology:3.1.4.2.d @1,3
+PRE: Amino acids and protein structure
+PRE: Enzymes
+H: Lowering the activation energy @1
+HOOK: A spoonful of sugar can sit in a jar for years without breaking down. Inside your gut, enzymes digest the same sugar in minutes, at body temperature.
+P: Enzymes are proteins that act as biological **catalysts**: they speed up reactions without being used up. Every reaction needs a certain amount of energy to start, the **activation energy**. An enzyme **lowers the activation energy** of its reaction.
+D: bio-activation-energy-al
+P: With a lower activation energy, far more molecules have enough energy to react at body temperature, so the reaction is much faster. The substrate and the products are the same with or without the enzyme; only the route between them changes.
+P: Enzymes catalyse a **wide** variety of reactions, and these reactions **determine** both structure and function, at every level from the **cellular** to the whole organism. Some are **intracellular**, working inside cells, such as DNA polymerase, which copies DNA. Others are **extracellular**, working outside cells: digestive enzymes such as amylase are released into the gut and break down food there.
+!: "Enzymes supply the energy a reaction needs." An enzyme doesn't add energy; it lowers the activation energy, so less is needed.
+M1@1: How does an enzyme increase the rate of a reaction? | It lowers the activation energy | It raises the temperature of the cell | It supplies energy to the substrate | It increases the activation energy | An enzyme provides a route with a lower activation energy, so more molecules can react.
+SA1@1: Explain why reactions catalysed by enzymes are fast at body temperature. | Enzymes lower the activation energy, so many more molecules have enough energy to react at body temperature. | Enzymes lower the activation energy ; More molecules have enough energy to react
+K: An **enzyme** is a **catalyst** that **lowers the activation energy** of its reaction, so the reaction is fast at body temperature. Enzymes work both **inside** and **outside** cells.
+H: The active site and specificity @2
+P: The **active site** is a small region of the enzyme where the substrate binds. Its shape is formed by the enzyme's **tertiary structure**: the way the polypeptide folds brings particular R groups together.
+D: bio-gcse-lock-and-key
+P: Only a substrate whose shape is **complementary** to the active site can bind to it. When it does, it forms an **enzyme-substrate complex**. The reaction happens, the products leave, and the enzyme is free to catalyse the reaction again.
+P: Because each active site has its own shape, each enzyme catalyses only one reaction, or one kind of reaction: enzymes are **specific**. Anything that changes the tertiary structure changes the active site, so the substrate can no longer bind.
+!: "An enzyme and its substrate have the same shape." Their shapes are complementary: they fit together, like a key and the inside of a lock, rather than matching.
+M2@2: Why does an enzyme catalyse only one reaction? | Only one substrate is complementary to its active site | It is used up after one reaction | Its primary structure contains one amino acid | Every enzyme has the same active site | The active site's shape, set by the tertiary structure, is complementary to only one substrate.
+SA2@2: Explain how the structure of an enzyme makes it specific. | The tertiary structure gives the active site a specific shape. Only a substrate with a complementary shape can bind and form an enzyme-substrate complex. | Tertiary structure gives the active site its shape ; Only a complementary substrate binds ; Forms an enzyme-substrate complex
+K: The **tertiary structure** shapes the **active site**; only a **complementary** substrate binds, forming an **enzyme-substrate complex**, so enzymes are **specific**.
+H: Changing models: from lock and key to induced fit @3
+P: Scientists build **models** to explain how enzymes work, and the model has **changed** as new evidence appeared.
+- The earlier **lock-and-key model** pictured the active site as a rigid shape that already exactly fits the substrate, as a key fits a lock.
+- The **induced-fit model**, the one used today, says the active site is not a perfect fit at first. When the substrate binds, the active site **changes shape slightly**, moulding around the substrate.
+D: bio-induced-fit
+P: In the induced-fit model, the change of shape puts **strain** on bonds in the substrate, distorting them so they break or form more easily. This is how the enzyme lowers the activation energy. The model also explains why the active site still has to be broadly complementary: only the right substrate can induce the fit.
+!: "In the induced-fit model, any substrate can bind because the active site changes shape." The active site changes only slightly, and only a substrate that is broadly complementary can induce that change.
+M3@3: How does the induced-fit model differ from the lock-and-key model? | The active site changes shape when the substrate binds | The substrate changes the enzyme's primary structure | The enzyme binds many different substrates | The active site is rigid and never changes | In induced fit the active site moulds around the substrate as it binds; in lock and key it is rigid.
+SA3@3: Explain how the induced-fit model accounts for an enzyme lowering the activation energy. | When the substrate binds, the active site changes shape slightly around it. This puts strain on bonds in the substrate, distorting them so they break more easily, which lowers the activation energy. | Active site changes shape when the substrate binds ; Puts strain on or distorts bonds in the substrate ; Lowers the activation energy
+K: **Lock and key**: a rigid active site. **Induced fit** (today's model): the active site **changes shape slightly** as the substrate binds, **straining its bonds** and lowering the activation energy.
+EXAM2#biology-u15-153-e1@1: Explain how enzymes increase the rate of reactions. | 2 | Enzymes lower the activation energy of a reaction. So more molecules have enough energy to react. | Lower the activation energy ; More molecules have enough energy to react | Saying enzymes supply energy ; Saying enzymes increase the temperature |  | One mark for activation energy and one for its effect.
+EXAM3#biology-u15-153-e2@2: Explain why an enzyme can only catalyse one type of reaction. | 3 | The enzyme has a specific tertiary structure, which gives its active site a specific shape. Only one substrate is complementary to the active site. So only that substrate can bind and form an enzyme-substrate complex. | Specific tertiary structure ; Active site complementary to only one substrate ; Only that substrate forms an enzyme-substrate complex | Saying the enzyme and substrate have the same shape ; Not mentioning the active site |  | Explain means give the reasons in order. One mark each.
+EXAM3#biology-u15-153-e3@3: Describe the induced-fit model of enzyme action. | 3 | The substrate binds to the active site. The active site changes shape slightly to mould around the substrate, forming an enzyme-substrate complex. This puts strain on bonds in the substrate, lowering the activation energy. | Substrate binds to the active site ; The active site changes shape around the substrate ; Strain on bonds lowers the activation energy | Describing a rigid active site ; Saying the substrate changes the enzyme permanently |  | Describe means give the steps in order. One mark each.
+EV: established | Enzymes are catalysts that lower the activation energy; the substrate binds the active site, forming an enzyme-substrate complex; enzymes are specific to their substrates; induced fit, in which the enzyme's structure shifts mildly on binding, is a more refined view than the lock-and-key model (OpenStax 6.5).
+EV: established | Mark points: the active site changes shape slightly when the substrate binds, distorting bonds in the substrate, and reduces the activation energy; a change in tertiary structure means the active site is no longer complementary (AQA AS/A-level Biology mark schemes 7402/1, November 2021, and 7402/3, June 2017).
+T: Activation energy | The energy needed to start a reaction
+T: Active site | The region of an enzyme where the substrate binds
+T: Enzyme-substrate complex | An enzyme with its substrate bound in the active site
+T: Specific | Catalysing only one reaction, or one kind of reaction
+T: Induced fit | The model in which the active site changes shape slightly as the substrate binds
+Q: What does an enzyme lower? | The activation energy needed for its reaction to start.
+Q: What gives the active site its shape? | The enzyme's tertiary structure.
+Q: What forms when a substrate binds to an active site? | An enzyme-substrate complex.
+Q: Which model of enzyme action is used today? | The induced-fit model.
+Q: How does the active site change in the induced-fit model? | It changes shape slightly around the substrate as it binds.
+SUM: Enzymes lower the activation energy, so reactions are fast at body temperature.
+SUM: The tertiary structure shapes the active site; only a complementary substrate binds.
+SUM: Binding forms an enzyme-substrate complex, so enzymes are specific.
+SUM: Induced fit replaced lock and key: the active site changes shape slightly as the substrate binds.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.4.2 "Many proteins are enzymes" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": activation energy; active site and enzyme-substrate complex; specificity; induced fit as a refinement of lock and key | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+SRC: AQA, A-level Biology 7402/1 mark scheme, November 2021: the active site changes shape slightly, distorting bonds in the substrate, and reduces activation energy | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
+
+## Factors that affect the rate of enzyme reactions
+TIER: AI-checked
+S: How fast an enzyme works depends on its surroundings. This lesson explains how temperature, pH, enzyme concentration, substrate concentration and competitive and non-competitive inhibitors change the rate of an enzyme-controlled reaction, in each case through enzyme-substrate complexes and the shape of the active site.
+LV: A level · AS and A level
+O: Explain how temperature and pH change how fast an enzyme works
+O: Explain the effects of enzyme concentration and substrate concentration on the rate
+O: Explain how competitive and non-competitive inhibitors reduce the rate
+REQ: aqa-a-level-biology:3.1.4.2.c @1,2,3
+PRE: How enzymes work
+H: Temperature and pH @1
+HOOK: A fever of just a few degrees can be dangerous, and so can a small change in the pH of your blood. Both put the shape of your enzymes at risk.
+P: **Temperature.** As temperature rises, enzyme and substrate molecules have more **kinetic energy**. They move faster and collide more often, so more **enzyme-substrate complexes** form each second and the rate increases.
+D: bio-enzyme-temperature
+P: Above the **optimum temperature**, the enzyme vibrates so much that **hydrogen bonds** and other bonds holding its tertiary structure break. The **active site changes shape**, so the substrate no longer fits and fewer enzyme-substrate complexes form. The enzyme is **denatured**, and the rate falls steeply.
+P: **pH.** Each enzyme works best at its own **optimum pH**. A change in pH changes the charges on the R groups, which breaks **ionic bonds** and hydrogen bonds in the tertiary structure. The active site changes shape, fewer enzyme-substrate complexes form, and at extreme pH the enzyme is denatured.
+D: bio-enzyme-ph
+!: "Enzymes are killed by high temperatures." Enzymes are molecules, not living things: they are denatured, meaning the active site loses its shape.
+M1@1: Why does the rate of an enzyme reaction fall above the optimum temperature? | Bonds break and the active site changes shape | The enzyme molecules move too slowly to collide | The substrate is turned into enzyme | The peptide bonds join more amino acids | Above the optimum, hydrogen bonds break, the active site changes shape and the enzyme is denatured.
+SA1@1: Explain how a change in pH can reduce the rate of an enzyme reaction. | A change in pH alters the charges on the R groups, breaking ionic and hydrogen bonds, so the active site changes shape and fewer enzyme-substrate complexes form. | Changes the charges on R groups ; Breaks ionic and hydrogen bonds ; Active site changes shape ; Fewer enzyme-substrate complexes
+K: Up to the **optimum temperature**, more **kinetic energy** means more **enzyme-substrate complexes**. Above it, or away from the **optimum pH**, bonds in the **tertiary structure** break, the **active site** changes shape and the enzyme is **denatured**.
+H: Enzyme and substrate concentration @2
+P: **Substrate concentration.** At low substrate concentration, many active sites are empty. Adding more substrate means more collisions and more enzyme-substrate complexes, so the rate rises. Eventually **all the active sites are occupied** at any moment: the rate **levels off**, and adding more substrate makes no difference.
+D: bio-michaelis-menten
+P: When the curve has levelled off, the **enzyme concentration** is the **limiting factor**. Adding more enzyme provides more active sites, so more enzyme-substrate complexes form and the rate rises again. If the substrate runs short instead, adding more enzyme has little effect, because the substrate is now limiting.
+!: "Adding more substrate always increases the rate." Once all the active sites are occupied, the rate stays the same however much substrate is added.
+M2@2: Why does the rate level off at high substrate concentrations? | All the active sites are occupied at any moment | The enzyme has been denatured by the substrate | The substrate has run out | The products have stopped forming completely | With every active site busy, extra substrate can't form more enzyme-substrate complexes.
+SA2@2: Explain why adding more enzyme increases the rate when substrate is in excess. | With substrate in excess, the enzyme concentration is limiting. More enzyme gives more active sites, so more enzyme-substrate complexes form. | Enzyme concentration is the limiting factor ; More active sites ; More enzyme-substrate complexes form
+K: More **substrate** gives more **enzyme-substrate complexes** until **all active sites are occupied**; then the **enzyme concentration** is **limiting**, and more enzyme raises the rate.
+H: Competitive and non-competitive inhibitors @3
+P: **Inhibitors** are molecules that reduce the rate of an enzyme reaction. There are two kinds:
+- A **competitive inhibitor** has a shape similar to the substrate. It binds to the **active site**, so it **competes** with the substrate. While it is bound, the substrate can't enter, so fewer enzyme-substrate complexes form.
+- A **non-competitive inhibitor** binds to the enzyme at a site **other than the active site**. This changes the enzyme's **tertiary structure**, so the **active site changes shape** and the substrate no longer fits.
+D: bio-enzyme-inhibition
+P: The difference shows when you add more substrate. With a competitive inhibitor, more substrate **out-competes** the inhibitor, so the rate rises back towards the maximum. With a non-competitive inhibitor, the affected active sites are the wrong shape whatever the substrate concentration, so the maximum rate stays **lower**.
+!: "A non-competitive inhibitor blocks the active site." It binds elsewhere on the enzyme, and changes the shape of the active site.
+M3@3: Increasing the substrate concentration overcomes the effect of an inhibitor. What kind of inhibitor is it? | Competitive | Non-competitive | A denaturing agent | A product of the reaction | More substrate out-competes a competitive inhibitor for the active site; a non-competitive inhibitor isn't affected.
+SA3@3: Explain how a non-competitive inhibitor reduces the rate of an enzyme reaction. | It binds to the enzyme at a site other than the active site, changing the tertiary structure, so the active site changes shape and fewer enzyme-substrate complexes form. | Binds at a site other than the active site ; Changes the tertiary structure ; Active site changes shape ; Fewer enzyme-substrate complexes form
+K: **Competitive** inhibitors bind the **active site** and are overcome by more substrate. **Non-competitive** inhibitors bind **elsewhere**, changing the **active site**'s shape; more substrate can't overcome them.
+EXAM3#biology-u15-154-e1@1: Explain why the rate of an enzyme-controlled reaction increases as the temperature rises towards the optimum. | 3 | As the temperature rises, the molecules gain kinetic energy. They move faster, so there are more collisions. So more enzyme-substrate complexes form each second. | More kinetic energy ; More collisions ; More enzyme-substrate complexes form | Saying the enzyme is denatured below the optimum ; Saying the enzyme has more energy to react |  | Explain means give the reasons in order. One mark each.
+EXAM2#biology-u15-154-e2@2: Explain why the rate of an enzyme reaction stops increasing at high substrate concentrations. | 2 | All the active sites are occupied at any moment. So the enzyme concentration is the limiting factor. | All active sites occupied ; Enzyme concentration is the limiting factor | Saying the substrate is used up ; Saying the enzyme is denatured |  | One mark for the active sites and one for the limiting factor.
+EXAM3#biology-u15-154-e3@3: Explain how a competitive inhibitor reduces the rate of an enzyme reaction, and why its effect is reduced at high substrate concentrations. | 3 | A competitive inhibitor has a shape similar to the substrate and binds to the active site. So fewer enzyme-substrate complexes form. At high substrate concentration, substrate molecules out-compete the inhibitor for the active sites. | Similar shape to the substrate, binds to the active site ; Fewer enzyme-substrate complexes form ; Substrate out-competes the inhibitor at high concentration | Saying it binds elsewhere on the enzyme ; Saying it denatures the enzyme |  | One mark for how it binds, one for the effect and one for the substrate.
+EV: established | Rates rise with temperature up to an optimal range, beyond which enzymes denature; enzymes work best within a certain pH range and extreme pH denatures them; competitive inhibitors compete with the substrate for the active site and are overcome by high substrate concentrations, while noncompetitive inhibitors bind elsewhere and change the enzyme's shape (OpenStax 6.5).
+EV: established | Mark points: with increasing substrate concentration more enzyme-substrate complexes form; at high concentrations all active sites are occupied, or enzyme concentration is the limiting factor (AQA A-level Biology 7402/1 mark scheme, June 2021).
+T: Optimum temperature | The temperature at which an enzyme's rate of reaction is highest
+T: Denatured | Having lost the shape of its active site, so it no longer works
+T: Limiting factor | The factor whose level is restricting the rate
+T: Competitive inhibitor | An inhibitor that binds to the active site, competing with the substrate
+T: Non-competitive inhibitor | An inhibitor that binds elsewhere and changes the shape of the active site
+Q: Why does the rate rise as temperature increases towards the optimum? | Molecules have more kinetic energy, so more enzyme-substrate complexes form.
+Q: Which bonds does a change in pH mostly affect? | Ionic and hydrogen bonds between R groups.
+Q: What limits the rate when all active sites are occupied? | The enzyme concentration.
+Q: Where does a competitive inhibitor bind? | The active site.
+Q: Where does a non-competitive inhibitor bind? | A site other than the active site.
+Q: Which kind of inhibitor can be overcome by more substrate? | A competitive inhibitor.
+SUM: Higher temperature means more enzyme-substrate complexes, until the enzyme denatures above the optimum.
+SUM: Away from the optimum pH, ionic and hydrogen bonds break and the active site changes shape.
+SUM: More substrate raises the rate until all active sites are occupied; then enzyme concentration limits it.
+SUM: Competitive inhibitors bind the active site; non-competitive inhibitors bind elsewhere and change its shape.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.4.2 "Many proteins are enzymes" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperature and pH optima and denaturation; competitive and noncompetitive inhibition, and overcoming competitive inhibition with substrate | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2021, question 01.4: more enzyme-substrate complexes with more substrate; all active sites occupied, or enzyme concentration limiting | standard | 2021-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
+
+## Required practical 1: how temperature affects an enzyme's rate
+TIER: AI-checked
+S: In this required practical you find out how one chosen factor, such as temperature, changes how fast an enzyme-catalysed reaction goes. This lesson walks through AQA's example with trypsin and milk, how to control the other variables, how to turn times into rates, and how to find an initial rate from a tangent.
+LV: A level · AS and A level
+O: Plan a practical to find how one factor changes how fast an enzyme works, keeping other factors fixed
+O: Process results by calculating rates from times, and find an initial rate by drawing a tangent
+O: Explain the results using enzyme-substrate complexes and denaturation
+REQ: aqa-a-level-biology:3.1.4.2.RP1 @1,2,3
+PRE: Factors that affect the rate of enzyme reactions
+H: The method: trypsin and milk @1
+HOOK: Cloudy milk turns clear in front of you, and a stopwatch tells you how fast an enzyme is working. Repeat it at five temperatures and you have a rate curve.
+P: In AQA's example, the enzyme is **trypsin**, a protease, and the substrate is **casein**, a protein in milk that makes a dilute milk solution cloudy. As trypsin digests the casein, the solution **goes clear**. The **independent variable** is **temperature**; the **dependent variable** is the **time taken** for the milk to clear.
+- Mark an X halfway down the side of each test tube, and add 10 cm³ of milk solution to each.
+- In other tubes, mix 2 cm³ of trypsin solution with 2 cm³ of **pH 7 buffer**.
+- Stand all the tubes in a **water bath** at 20 °C for 10 minutes, so the solutions reach that temperature.
+- Add the trypsin and buffer to the milk, bung the tube and invert it to mix, and **start the timer**. Return it to the water bath.
+- Stop the timer when you can first see the X through the solution.
+- Do **three repeats** at each temperature, then repeat at 30, 40, 50 and 60 °C.
+P: **Control variables** must stay the same at every temperature: the pH, set by the buffer; the volumes and concentrations of trypsin and milk; and the end point, the X. A thermostatically controlled water bath keeps each temperature constant. Enzymes such as trypsin can cause allergic reactions, so avoid skin contact and wear eye protection.
+!: "You can mix the enzyme and substrate first and then put them in the water bath." Each solution must reach the water-bath temperature before mixing, or the reaction starts at the wrong temperature.
+M1@1: Why are the trypsin and milk solutions left in the water bath for 10 minutes before mixing? | So they reach the temperature being tested | So the trypsin can digest the buffer | So the milk solution goes clear | So the X can be marked on the tube | The reaction must happen at the set temperature, so both solutions are brought to it before mixing.
+SA1@1: Give three variables that must be controlled in the trypsin and milk investigation of temperature. | The same pH buffer; the volume and concentration of trypsin; and the volume and concentration of milk solution. | Same pH buffer ; Volume or concentration of trypsin ; Volume or concentration of milk
+K: Independent variable: **temperature**. Dependent: **time** for the milk to **clear**. Control **pH** (buffer) and the **volumes and concentrations**; bring solutions to temperature **before mixing**.
+H: From times to rates @2
+P: A shorter time means a faster reaction, so times are converted to **rates**. The simplest rate is **1 ÷ time**, in s⁻¹. If the numbers are very small, use 1000 ÷ time instead. Calculate a **mean** time from the three repeats first, and leave out any clear anomaly.
+D: bio-gcse-amylase-ph-graph
+P: For example, in AQA's trial with amylase at different pH values, starch was broken down in 29 s at pH 5, which gives a rate of 1000 ÷ 29 = 34.5. Plot rate on the y-axis against the independent variable on the x-axis.
+P: If you measure the amount of product at intervals instead, you get a curve that starts steeply and then levels off as substrate is used up. The **initial rate** is the gradient of a **tangent** drawn to the curve at time zero: change in y ÷ change in x.
+D: bio-initial-rate-al
+!: "The longest time shows the fastest rate." The longest time means the slowest reaction: rate is inversely proportional to time.
+M2@2: The mean time for milk to clear at 40 °C is 50 s. What is the rate, as 1000 ÷ time? | 20 | 50 | 0.02 | 2 | 1000 ÷ 50 = 20; a shorter time would give a larger rate.
+SA2@2: Describe how to find the initial rate of reaction from a graph of product against time. | Draw a tangent to the curve at time zero and calculate its gradient, the change in y divided by the change in x. | Tangent at time zero ; Gradient is change in y divided by change in x
+K: **Rate = 1 ÷ time** (or 1000 ÷ time). The **initial rate** is the **gradient** of a **tangent** at time zero.
+H: Explaining the results @3
+P: The rate rises from 20 °C towards the **optimum**, then falls. Below the optimum, the molecules gain **kinetic energy**, collide more often and form more **enzyme-substrate complexes** each second. Above it, bonds holding trypsin's tertiary structure break, the **active site changes shape**, and the enzyme is **denatured**.
+D: bio-enzyme-temperature
+P: With only five temperatures, 10 °C apart, the true optimum could lie anywhere between the two readings either side of the highest rate. To find it more precisely, repeat the investigation at smaller intervals around that temperature. Judging when the X first appears is a source of **error**, so repeats and a clear end point make the results more reliable.
+!: "The temperature with the highest rate in the results is the exact optimum." It only shows the optimum is near that temperature; more readings at smaller intervals are needed to pin it down.
+M3@3: The highest rate was at 40 °C, with readings at 30 and 50 °C either side. What can you conclude? | The optimum is between 30 and 50 °C | The optimum is exactly 40 °C | Trypsin is denatured at 40 °C | Temperature has no effect on rate | The true optimum could lie anywhere between the readings either side of the highest rate.
+SA3@3: Explain why the rate of the trypsin reaction falls between 50 °C and 60 °C. | At high temperature, bonds in trypsin's tertiary structure break, so the active site changes shape; the enzyme is denatured and fewer enzyme-substrate complexes form. | Bonds in the tertiary structure break ; Active site changes shape ; Denatured ; Fewer enzyme-substrate complexes
+K: Below the **optimum**: more **kinetic energy**, more **enzyme-substrate complexes**. Above it: the **active site** changes shape and the enzyme is **denatured**. Smaller intervals pin down the optimum.
+EXAM3#biology-u15-155-e1@1: Describe a method to find how temperature affects how fast trypsin digests the protein in milk. | 5 | Put the milk solution and the trypsin, mixed with a pH buffer, in a water bath at the first temperature until they reach it. Mix them and start a timer. Record the time until the solution clears. Repeat three times at each temperature. Repeat at several different temperatures, keeping the volumes and concentrations the same. | Solutions brought to temperature in a water bath before mixing ; Use a buffer to keep pH the same ; Time until the solution clears ; Repeat three times at each temperature ; Same volumes and concentrations at several temperatures | Mixing before heating ; Not controlling pH |  | Describe means give the steps in order. One mark for each point.
+EXAM2#biology-u15-155-e2@2: Calculate the rate, as 1000 ÷ time, when the milk took 25 s to clear at 50 °C, and give one reason for doing three repeats. | 2 | The rate is 1000 ÷ 25 = 40. Repeats let you calculate a mean time. | Rate is 40 ; Calculate a mean time | Giving the time as the rate ; Saying repeats make results accurate without a reason |  | One mark for the calculation and one for the reason.
+EXAM3#biology-u15-155-e3@3: Suggest how the investigation could be improved to find the optimum temperature of trypsin more precisely. | 2 | Take readings at smaller temperature intervals, such as every 2 °C, around the temperature with the highest rate. Use a thermostatically controlled water bath to keep each temperature constant. | Smaller temperature intervals around the highest rate ; Thermostatically controlled water bath keeps each temperature constant | Repeating at the same temperatures only ; Changing the pH |  | Suggest means apply what you know to a new situation. One mark each.
+EV: established | AQA's example for this practical: trypsin digests casein in a dilute milk solution, which goes clear; milk and trypsin with pH 7 buffer are left in a water bath for 10 minutes, mixed, and timed until an X can be seen, three times at each of 20, 30, 40, 50 and 60 °C; enzymes such as trypsin can cause allergic reactions; a gradient at a point is found from a tangent (AQA A-level Biology required practical handbook).
+EV: established | AQA's amylase trial: starch broken down in 29 s at pH 5, so a rate of 1000 ÷ 29 = 34.5 (AQA GCSE Biology required practical handbook).
+T: Independent variable | The variable you change in an investigation
+T: Dependent variable | The variable you measure
+T: Control variable | A variable kept the same so that it can't affect the results
+T: Initial rate | The rate at the start of a reaction: the gradient of a tangent at time zero
+T: Tangent | A straight line touching a curve at one point, with the same gradient there
+Q: In the trypsin practical, what makes the solution go clear? | Trypsin digesting casein, the protein in milk.
+Q: What controls the pH in the practical? | A pH buffer.
+Q: How do you calculate a rate from a time? | Rate = 1 ÷ time (or 1000 ÷ time).
+Q: How do you find the initial rate from a curve? | Draw a tangent at time zero and find its gradient.
+Q: Why does the rate fall above the optimum temperature? | The enzyme is denatured: its active site changes shape.
+SUM: Change one variable, such as temperature, and time how long the reaction takes.
+SUM: Control pH with a buffer, and keep volumes and concentrations the same.
+SUM: Rate = 1 ÷ time; the initial rate is the gradient of a tangent at time zero.
+SUM: The rate rises to an optimum, then falls as the enzyme is denatured.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.4.2, required practical 1 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 1 (trypsin and milk at five temperatures) and "Graphing" (tangents) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK.PDF
+SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Amylase": sample results at pH 5 to 8 | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperature optima and denaturation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+
 ## Eukaryotic cell structure and organelles
 TIER: AI-checked
 S: Every animal, plant, fungus and protist is built from eukaryotic cells, each divided into membrane-bound compartments with separate jobs. This lesson goes organelle by organelle, then shows how cells specialise and are organised into tissues, organs and systems.

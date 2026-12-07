@@ -2,7 +2,7 @@
  "api": 1,
  "about": "Gradify's quality audit: structural scores for every written lesson (scripts/quality-audit.mjs). Not proof that students learn; see docs/QUALITY-CONSTITUTION.md.",
  "at": "2026-12-04",
- "lessons": 10129,
+ "lessons": 10134,
  "reviewed": 0,
  "overall": 82,
  "dims": {
@@ -49,14 +49,14 @@
   {
    "slug": "biology",
    "name": "Biology",
-   "lessons": 541,
+   "lessons": 546,
    "overall": 83,
    "dims": {
     "accuracy": 58,
     "completeness": 98,
     "clarity": 97,
     "progression": 54,
-    "application": 90,
+    "application": 89,
     "assessment": 93,
     "accessibility": 99,
     "engagement": 76,

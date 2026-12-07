@@ -1,0 +1,45 @@
+{
+ "id": "bio-disulfide-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Amino acids and protein structure",
+ "title": "A disulfide bridge",
+ "caption": "The R group of the amino acid cysteine contains sulfur. When two cysteines in a polypeptide lie close together, their sulfur atoms can bond: a disulfide bridge (shaded), a strong covalent bond that helps to hold the tertiary structure in place.",
+ "alt": "Structures of cysteine, and of two cysteines joined through their sulfur atoms by a disulfide bond.",
+ "description": [
+  "Cysteine: an amino acid whose R group contains a sulfur atom (–CH₂SH).",
+  "Two cysteines joined by a disulfide bond, –S–S–, between their R groups (shaded).",
+  "In a protein the two cysteines can be far apart in the chain; the bridge holds that fold in place."
+ ],
+ "renderer": "structures",
+ "panels": [
+  {
+   "smiles": "N[C@@H](CS)C(=O)O",
+   "label": "cysteine",
+   "sub": "R group contains sulfur",
+   "formula": "C3H7NO2S",
+   "groups": [
+    "thiol"
+   ]
+  },
+  {
+   "smiles": "N[C@@H](CSSC[C@H](N)C(=O)O)C(=O)O",
+   "label": "disulfide bridge",
+   "sub": "two cysteines joined by –S–S–",
+   "formula": "C6H12N2O4S2",
+   "groups": [
+    "disulfide"
+   ],
+   "highlight": [
+    {
+     "group": "disulfide",
+     "colour": "a2"
+    }
+   ]
+  }
+ ],
+ "bond": [
+  28,
+  24
+ ]
+}
